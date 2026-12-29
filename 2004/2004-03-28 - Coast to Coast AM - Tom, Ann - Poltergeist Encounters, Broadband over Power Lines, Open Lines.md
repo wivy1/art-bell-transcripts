@@ -872,10 +872,22 @@ And you know, all he would have had to do was say, "Hey, man, I want your car."
 Yeah, yeah.
 
 [00:57:35] Caller 3 (Steve):  
-Pointed a gun at me, and I just thank God he didn't shoot me in the head. But you know, when before just instant before he shot me, he turned his head to the left like he didn't want see the blood. He was going to pull me out of that car, lead me right in the middle of the highway, Imperial Highway, and jump in my car and go. And I've often wondered what he thought when he saw me driving down there. He probably thought he missed. Yeah, he probably did. If I hadn't seen that sign with that big beam of light that came out of nowhere, I would have never made it.
+Pointed a gun at me, and I just thank God he didn't shoot me in the head. But you know, when before just instant before he shot me, he turned his head to the left like he didn't want see the blood. He was going to pull me out of that car, lead me right in the middle of the highway, Imperial Highway, and jump in my car and go. And I've often wondered what he thought when he saw me driving down there. He probably thought he missed.
+
+[00:58:00] Art Bell:  
+Yeah, he probably did.
+
+[00:58:01] Caller 3 (Steve):  
+If I hadn't seen that sign with that big beam of light that came out of nowhere, I would have never made it.
 
 [00:58:08] Art Bell:  
-I'm with you, Steve. All right, that's an incredible story, man. Thank you. Yes, sir. Yeah, take care. That's an incredible story. Shot in cold blood, and for no-well, I guess probably as part of a would-be carjacking or something. Wow, what a story! And a beam of light down on emergency room to the left. I wonder who does the intervention, don't you? Who is it intervening in those kinds of cases? Who would that be? Would that be an angel? Would that be a relative of yours now passed on? Would that be God? Many possibilities. East of the Rockies, you're on the air. Hi.
+I'm with you, Steve. All right, that's an incredible story, man. Thank you.
+
+[00:58:13] Caller 3 (Steve):  
+Yes, sir.
+
+[00:58:13] Art Bell:  
+Yeah, take care. That's an incredible story. Shot in cold blood, and for no-well, I guess probably as part of a would-be carjacking or something. Wow, what a story! And a beam of light down on emergency room to the left. I wonder who does the intervention, don't you? Who is it intervening in those kinds of cases? Who would that be? Would that be an angel? Would that be a relative of yours now passed on? Would that be God? Many possibilities. East of the Rockies, you're on the air. Hi.
 
 [00:58:56] Caller 4 (Michael):  
 Hello. This is Michael in Norfolk, Virginia.
@@ -1202,10 +1214,10 @@ I was just curious about what, why are some people being born? I mean, is this a
 Probably, yeah, probably a genetic thing. I appreciate the call. One day we're going to be able to design human beings, and so I personally feel that the design of the human back could stand some reinforcement. That the vertebrae is not sufficiently strong to support the average person. Hence, you have many people like myself with back trouble. So I'm going to lobby for redesign of the back area. First-time caller line, you're on the air. Hello.
 
 [01:15:48] Caller 7:  
-Hi, Art.
+Hi, Art. How are you?
 
 [01:15:49] Art Bell:  
-How are you? All right, sir.
+All right, sir.
 
 [01:15:50] Caller 7:  
 I wanted to talk about BPL.
@@ -1214,7 +1226,13 @@ I wanted to talk about BPL.
 Oh, broadband over power lines.
 
 [01:15:54] Caller 7:  
-Yes. You talked about the emergency services being knocked out if this came on.
+You bet.
+
+[01:15:54] Art Bell:  
+Yes.
+
+[01:15:54] Caller 7:  
+You talked about the emergency services being knocked out if this came on.
 
 [01:16:00] Art Bell:  
 Yes.
@@ -2278,7 +2296,13 @@ Oh, I know the call.
 You? Oh, you do?
 
 [02:04:57] Caller 19:  
-Absolutely. Okay. That's why I bought one. I got them all over the place.
+Absolutely.
+
+[02:04:57] Art Bell:  
+Okay, the-
+
+[02:04:58] Caller 19:  
+That's why I bought one. I got them all over the place.
 
 [02:05:00] Art Bell:  
 Okay, this guy, in order to trap an entity, used four of these bug zappers in a, in sort of a box.
@@ -2539,7 +2563,19 @@ I did.
 Yeah, and he was telling how it was put together and held together, and the information was given to him from somebody from some other planet, or actually, I think another dimension.
 
 [02:19:19] Art Bell:  
-All right. Well, I think it's fair to say that someone at some time did have knowledge that has either been lost, or has all this time been hidden away from the rest of us. That things were done that were literally impossible. I mean, simply impossible. The Coral Castle in Florida is a very good example of that. In more modern times, that occasionally this power is stumbled upon, perhaps by somebody like the man who built the Coral Castle. And that might not surprise, or perhaps should not surprise us, that there were things that once were and were quite powerful and have been forgotten or hidden away from us. Certainly. Hi there. You're on the air, Coast to Coast AM with Art Bell. Hello. Hello. Hello. Yes, hello. Hello. You're on the air. This is your moment. So.
+All right. Well, I think it's fair to say that someone at some time did have knowledge that has either been lost, or has all this time been hidden away from the rest of us. That things were done that were literally impossible. I mean, simply impossible. The Coral Castle in Florida is a very good example of that. In more modern times, that occasionally this power is stumbled upon, perhaps by somebody like the man who built the Coral Castle. And that might not surprise, or perhaps should not surprise us, that there were things that once were and were quite powerful and have been forgotten or hidden away from us. Certainly. Hi there. You're on the air, Coast to Coast AM with Art Bell. Hello. Hello.
+
+[02:20:09] Caller 24:  
+Hello?
+
+[02:20:10] Art Bell:  
+Yes, hello.
+
+[02:20:11] Caller 24:  
+Hello.
+
+[02:20:11] Art Bell:  
+You're, you're, you're on the air. This is your moment. So.
 
 [02:20:14] Caller 24:  
 Who or what runs the universe?

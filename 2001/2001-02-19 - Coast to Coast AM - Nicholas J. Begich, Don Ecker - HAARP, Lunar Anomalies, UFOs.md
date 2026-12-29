@@ -2127,7 +2127,7 @@ I was able to get that picture from Popovich. She was going back to Russia. Was 
 Do you have that picture now?
 
 [03:10:19] Don Ecker:  
-Oh yes.
+Oh yes. Oh yeah.
 
 [03:10:19] Art Bell:  
 Can you send that? Would you send that to me?
@@ -2364,10 +2364,10 @@ All right.
 Is that better?
 
 [03:24:13] Art Bell:  
-Oh yes. Okay.
+Oh yes.
 
-[03:24:15] Don Ecker:  
-This is a very complex subject, and there's so much to it that you know, especially in a program like this, it's really tough to.
+[03:24:14] Don Ecker:  
+Okay. This is a very complex subject, and there's so much to it that you know, especially in a program like this, it's really tough to.
 
 [03:24:24] Caller 12 (Tim):  
 I wonder if I might go back to those two rocks that popped out of the crater on the moon.
@@ -2436,7 +2436,13 @@ Ladies and gentlemen, believe me, we went to the moon.
 Yeah. All right, west of the Rockies, you're on the air with Don Ecker. Good morning.
 
 [03:30:06] Caller 14 (Brian):  
-Hello, Art. Hello. Hi, my name is Brian. I'm in Honolulu.
+Hello, Art.
+
+[03:30:07] Art Bell:  
+Hello.
+
+[03:30:08] Caller 14 (Brian):  
+Hi, my name is Brian. I'm in Honolulu.
 
 [03:30:11] Art Bell:  
 Yes, Brian.

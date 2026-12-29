@@ -130,7 +130,7 @@ And your arm should have been gone then.
 Exactly. But I, like I said,
 
 [00:29:16] Art Bell:  
-Can you? Of course, at times like that, it's like time freezes.
+Can you, can you- Of course, at times like that, it's like time freezes.
 
 [00:29:21] Caller 2:  
 Yes,
@@ -1246,10 +1246,16 @@ Everything that comes to you.
 What about within the restraints of predestination? I mean, I just don't see how you can believe in both.
 
 [01:17:20] Caller 14 (Vic):  
-Well, it happens to work that way. It just, you know, you do freely what you want to do. Judas.
+Well, it happens to work that way. It just, you know-
+
+[01:17:26] Art Bell:  
+I just can't wrap my-
+
+[01:17:27] Caller 14 (Vic):  
+You do freely what you want to do. Judas-
 
 [01:17:30] Art Bell:  
-Well, then.
+Well, then, then-
 
 [01:17:30] Caller 14 (Vic):  
 Chose to do what he wanted to do.

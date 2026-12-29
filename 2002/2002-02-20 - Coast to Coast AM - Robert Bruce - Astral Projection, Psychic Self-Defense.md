@@ -167,7 +167,19 @@ Well, here in Colorado, we have Rocky Flats.
 They say. I wanted to add in there. They say. Uh huh. Now, yeah, I know about Rocky Flats, and of course, up in Washington State too, we've got a pretty big facility.
 
 [00:27:27] Caller 2 (Tawasi):  
-Well, last year they found one of the cores from a nuclear bomb that they hadn't accounted for and didn't really know where it was. They found it out there in Rocky Flats. Now, these guys at the Department of Energy are really smart. How do you lose a root-sized piece of nuclear waste?
+Well, last year they found one of the cores from a nuclear bomb that they hadn't accounted for and didn't really know where it was. They found it out there in Rocky Flats. Now, these guys at the Department of Energy are really smart.
+
+[00:27:43] Art Bell:  
+Yeah.
+
+[00:27:43] Caller 2 (Tawasi):  
+How do you lose
+
+[00:27:44] Art Bell:  
+A nuclear-
+
+[00:27:44] Caller 2 (Tawasi):  
+a grapefruit-sized piece of nuclear waste?
 
 [00:27:47] Art Bell:  
 I don't know, and I just, I'm. I appreciate your call, sir. I don't know. That's a big horror to think about. Hey, Fred, one of them's gone. How big? That's one of the big hundred kilotons. One of the really dirty ones, too. I don't know how you lose one of those. Anyway, I'm glad it's found. West of the Rockies, you're on the air. Hello.
@@ -998,7 +1010,13 @@ Where do you think it went?
 I have no idea where it calls home, some dark, black, dimensional backwater. I don't know where it went, but it was definitely thrown out of me, and I'd say severely damaged, drained of energy. It was, it couldn't get back into me.
 
 [01:32:30] Art Bell:  
-By the way, Robert, a lot of our top physicists, one of whom I'm due to interview again very shortly, Dr. Michio Kaku, has lectured and lectures constantly about other dimensions. Now, mainstream theoretical physics is beginning to really embrace the concept of multidimensional reality, as many as 11 or more dimensions. Do you believe that these entities, these life forces, or at one time life forces, or whatever they are, at various levels, reside in what we could loosely call another dimension, or is it something separate from even that?
+By the way, Robert, a lot of our top physicists, one of whom I'm due to interview again very shortly, Dr. Michio Kaku,
+
+[01:32:38] Robert Bruce:  
+Yes.
+
+[01:32:39] Art Bell:  
+has lectured and lectures constantly about other dimensions. Now, mainstream theoretical physics is beginning to really embrace the concept of multidimensional reality, as many as 11 or more dimensions. Do you believe that these entities, these life forces, or at one time life forces, or whatever they are, at various levels, reside in what we could loosely call another dimension, or is it something separate from even that?
 
 [01:33:20] Robert Bruce:  
 Yes, I think there are lower dimensional levels, very negative levels, where these things come from, which are they're below the normal spectrum of astral planes that you would normally project into, but they can, with an effort and with a reason, you know, enter our realms and manifest here, even in the physical dimension. I've seen them physically manifest over the years.

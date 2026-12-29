@@ -2068,7 +2068,19 @@ Good morning, Art and Professor Tiller.
 Hi.
 
 [02:08:19] Caller 14:  
-A waft of names have come to mind with regards to the work you've cited: Werner Heisenberg and his uncertainty principle, John Bell and his extrapolations of the EPR paradox and action at a distance, Brian Josephson and his application of the Josephson junction for SQUID technology, Evan Harris Walker, mathematical modeling,
+A waft of names have come to mind with regards to the work you've cited: Werner Heisenberg and his uncertainty principle, John Bell and his extrapolations of the EPR paradox and action at a distance,
+
+[02:08:31] William A. Tiller:  
+Mm-hmm.
+
+[02:08:31] Caller 14:  
+Brian Josephson and his application of the Josephson junction for SQUID technology,
+
+[02:08:35] William A. Tiller:  
+Mm-hmm.
+
+[02:08:36] Caller 14:  
+Evan Harris Walker, mathematical modeling,
 
 [02:08:38] William A. Tiller:  
 Right.
@@ -2440,7 +2452,7 @@ Your compassion for the whole.
 Those are all the components of intent. Yeah.
 
 [02:25:58] William A. Tiller:  
-They are. They are all part of it, and so the. I think in I don't know quite how well Ingo would do in this, but I think he could train himself because he has.
+They are. They are all part of it, and so the. I think in I don't know quite how well Ingo would do in this, but I think he could train himself because he has huge, huge capacity.
 
 [02:26:13] Art Bell:  
 I was going to say Ingo's going to he's going to care a lot more about your answer on this one than the last one.

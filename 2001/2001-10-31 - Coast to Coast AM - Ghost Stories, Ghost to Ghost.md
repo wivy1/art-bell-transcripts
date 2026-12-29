@@ -169,7 +169,19 @@ Yes, dying, while he was doing what he does best,
 And or liked best, or loved.
 
 [00:10:09] Caller 2 (Anthony):  
-Exactly, exactly. And we were visiting my grandparents' house. Now, my grandmother was just residing there, and this house had an added-on room that my grandfather had built, designed, and built. He was an architectural student from Georgia Tech. Right. Graduated from Georgia Tech, and this room he had built and designed. And when we had visited, we I would stay in that room and the extra bedroom in there.
+Exactly.
+
+[00:10:09] Art Bell:  
+That's the way to go.
+
+[00:10:10] Caller 2 (Anthony):  
+Exactly.
+
+[00:10:10] Art Bell:  
+Sure.
+
+[00:10:11] Caller 2 (Anthony):  
+And we were visiting my grandparents' house. Now, my grandmother was just residing there, and this house had an added-on room that my grandfather had built, designed, and built. He was an architectural student from Georgia Tech. Right. Graduated from Georgia Tech, and this room he had built and designed. And when we had visited, we I would stay in that room and the extra bedroom in there.
 
 [00:10:41] Art Bell:  
 Sure.
@@ -937,7 +949,13 @@ It'll just reboot itself.
 Yeah, I understand.
 
 [00:45:39] Caller 9 (Melanie):  
-Okay, and the day on my computer, day Dr. Evelyn Paglini was on your show was, I believe, a Thursday. Uh huh. Okay, so that Friday, the day my computer was changed to Saturday. Ha ha ha!
+Okay, and the day on my computer, day Dr. Evelyn Paglini was on your show was, I believe, a Thursday.
+
+[00:45:49] Art Bell:  
+Uh huh.
+
+[00:45:50] Caller 9 (Melanie):  
+Okay, so that Friday, the day on my computer was changed to Saturday. Ha ha ha!
 
 [00:45:57] Art Bell:  
 You really?
@@ -1696,7 +1714,7 @@ We went back in, and
 It didn't sound anything like this, did it? Listen. It wasn't that bad, was it?
 
 [01:23:11] Caller 16 (Steve):  
-No, no, it was definitely a male-
+No, no, it was definitely a male scream, though.
 
 [01:23:15] Art Bell:  
 Okay.

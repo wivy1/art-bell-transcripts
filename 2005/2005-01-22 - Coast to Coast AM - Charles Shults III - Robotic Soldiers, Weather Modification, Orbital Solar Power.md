@@ -2015,7 +2015,13 @@ My uncle wrote the first book of Nikola Tesla, John J. O'Neill. They were friend
 Really?
 
 [02:17:18] Caller 10:  
-And you wrote about my uncle in one of your books because my uncle discovered a bridge that appeared to be man-made on the moon, and you put it in your book. But anyway, to get to the question,
+And you wrote about my uncle in one of your books
+
+[02:17:22] Art Bell:  
+Well, that's -
+
+[02:17:22] Caller 10:  
+because my uncle discovered a bridge that appeared to be man-made on the moon, and you put it in your book. But anyway, to get to the question,
 
 [02:17:30] Art Bell:  
 Yes.

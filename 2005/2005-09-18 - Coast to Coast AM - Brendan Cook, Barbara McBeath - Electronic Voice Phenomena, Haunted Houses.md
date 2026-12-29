@@ -2147,10 +2147,16 @@ Where they were when they were alive. Yes.
 What they're familiar with, basically.
 
 [02:20:03] Art Bell:  
-Got it. West of the Rockies, you're on the air with the GIS. Hi. Good morning.
+Got it. West of the Rockies, you're on the air with the GIS. Hi.
+
+[02:20:06] Caller 10:  
+Good morning.
+
+[02:20:07] Art Bell:  
+Good morning.
 
 [02:20:07] Caller 10:  
-Good morning. Several years ago, I had talked to a late guest, Malachi Martin.
+Several years ago, I had talked to a late guest, Malachi Martin.
 
 [02:20:13] Art Bell:  
 Oh, yes.

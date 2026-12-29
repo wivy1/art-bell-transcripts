@@ -1243,7 +1243,19 @@ Sure. Well, it's a great story for sure. You know, these things are happening al
 All right. Thank you very much for the call, and take care. Let's go to the phones. We'll try to reestablish the top of the hour here, and if not, then we'll just keep going. Hello there. You're on the air.
 
 [01:33:31] Caller 8 (Tom):  
-Hey, Art. It's Tom from Florida. Hi. Yeah. I just hey, how you doing? But hopefully, your daughter gets better, feels better.
+Hey, Art. It's Tom from Florida.
+
+[01:33:33] Art Bell:  
+Hi.
+
+[01:33:33] Caller 8 (Tom):  
+Yeah, yeah, I just—hey, how you doing, bud?
+
+[01:33:35] Art Bell:  
+Good.
+
+[01:33:35] Caller 8 (Tom):  
+Hopefully, your daughter gets better, feels better quick.
 
 [01:33:37] Art Bell:  
 Thank you. Thank you.
@@ -1608,10 +1620,10 @@ Okay. Well, thank you very much for the call, and have a great night. Let's go t
 Hi, this is Ray in Citrus Heights. First of all, I want to tell you I have over 35 years' experience in both law enforcement and insurance fraud investigation, and your guest sounds totally credible. I believe every word she said.
 
 [01:55:29] Art Bell:  
-Okay. I guess she would say thank you. Okay.
+Okay. I guess she would say thank you.
 
 [01:55:33] Caller 15 (Ray):  
-One question I have is, she keeps referring to the creature as he. I would like to know: does she know for sure it's a male creature?
+Okay. One question I have is, she keeps referring to the creature as he. I would like to know: does she know for sure it's a male creature?
 
 [01:55:41] Art Bell:  
 I ask the same question, Elaine.

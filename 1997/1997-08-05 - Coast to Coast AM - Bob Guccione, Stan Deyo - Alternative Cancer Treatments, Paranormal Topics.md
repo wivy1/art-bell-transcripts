@@ -275,13 +275,19 @@ So that's what they wanted to do. But you wanted hydrazine, she wanted hydrazine
 An interesting side light here is that the doctors at Mount Sinai have been watching Kathy carefully. In the beginning, they all thought she was crazy. Then they began to say, Well, you know what's happening here? What's going on? Is she taking anything else? Now they stand around scratching their heads, saying, Well, look, there's got to be something to it. And one of the most prominent doctors at Mount Sinai, a man by the name of Lynn Ratner, who also teaches at Sinai, he's a very famous oncologist. He today has 25 patients on hydrazine sulfate, and guess what? They're all doing well, and a number of them have already shown tumor regression. He is beside himself with joy, and he is calling for national tests of hydrazine sulfate. This is right out of Mount Sinai.
 
 [00:22:27] Art Bell:  
-All right, you've got to know this morning. There's a lot of the there sitting there with cancer or somebody they know who has cancer.
+All right, you've got to know this morning. There's a lot of the audience out there sitting there with cancer or somebody they know who has cancer.
 
 [00:22:33] Bob Guccione:  
-I don't know a family in America that doesn't have someone somewhere suffering from cancer or who has already died of cancer.
+Art, I don't know a family in America that doesn't have someone somewhere suffering from cancer or who has already died of cancer.
 
 [00:22:41] Art Bell:  
-That's it. So what do you? It affects everyone. What do you tell them then? Where do they go? What do they do?
+That's it. So what do you -
+
+[00:22:42] Bob Guccione:  
+It affects everyone.
+
+[00:22:43] Art Bell:  
+What do you tell them then? Where do they go? What do they do?
 
 [00:22:48] Bob Guccione:  
 Well, I would suggest that they either get directly in touch with us. If they pick up the September issue of Penthouse, they'll see we do the whole story on Kathy, on hydrazine sulfate. We talk about the National Cancer Institute, where to get the drug, how to get in touch with people. Your doctor would have to call Joe Gold. He can't take a call from a patient. He can only take calls from doctors. But if the patient can't get a copy of September, they can write to us, General Media, at 277 Park Avenue in New York. We will send them a complete package. That is to say, all the articles and information that we have on hydrazine sulfate, including some a lot of technical stuff.
@@ -293,7 +299,7 @@ Give the address again, Bob.
 The address is General Media. That's the that's Penthouse Magazine. General Media two. And they can just address it to Penthouse Magazine, 277 Park Avenue, New York, New York. And we will, and they can address it to Kathy Keeton, or they can just say cancer on the envelope. And we have a little staff there that does nothing but send material. You know, take phone calls and send material to people who request it.
 
 [00:23:58] Art Bell:  
-How do we go about getting trials? That's got to be next.
+How do we go about getting large-scale trials? That's got to be next.
 
 [00:24:03] Bob Guccione:  
 Well, interestingly enough, this is what we are complaining about. Some years ago, between 1989 and 1993, UCLA University started national trials of 600 cancer patients on hydrazine sulfate.

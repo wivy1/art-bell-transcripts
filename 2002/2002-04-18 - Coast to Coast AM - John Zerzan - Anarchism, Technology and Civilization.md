@@ -953,7 +953,7 @@ You think they blamed you unfairly for what happened up there?
 Well, yeah, they had this whole scenario, and it was all Eugene, and it was somehow I was behind some of it, and you know, that's really not the way things really happen, especially among anarchists.
 
 [01:41:08] Art Bell:  
-Okay, well, let's talk a little bit about what's going on. Aren't you fighting a natural course of evolution? In other words, probably as isolated tribes early in human civilization, and if you look at how it occurred, we went from tribes to you know little organizations to little towns to little cities, and pretty soon cities and towns were trading with each other, products exchanging products and services, and then pretty soon regions began exchanging products, states you know one state to another when we had states, and then regions began to do trading, and then countries began to do trading back and forth, and soon, as you point out, it's headed toward a global economy. I mean, isn't this a natural evolution of our path?
+Okay, well, let's talk a little bit about what's going on. Aren't you fighting a natural course of evolution? In other words, we began probably as isolated tribes early in human civilization, and if you look at how it occurred, we went from tribes to you know little organizations to little towns to little cities, and pretty soon cities and towns were trading with each other, products exchanging products and services, and then pretty soon regions began exchanging products, states you know one state to another when we had states, and then regions began to do trading, and then countries began to do trading back and forth, and soon, as you point out, it's headed toward a global economy. I mean, isn't this a natural evolution of our path?
 
 [01:42:05] John Zerzan:  
 It's progressed that way, but I don't think it's natural in the sense that it's the course of nature. It has happened that way, and it has enveloped us. But a lot of things, a lot of things developed, and then we decided they weren't such a good idea. Take slavery in this country; that was developing in the way it developed, and hardly anyone thought that there was anything much amiss until there were various revolts. There were the abolitionists, but for decades and decades, people thought they were crazy to resist the institution of slavery.
@@ -1931,10 +1931,10 @@ Well, then, if on you know on September 12th, what was your attitude that we sho
 Well, there are various reasons and various levels of causation, I suppose. In other words, I think Islam and Christianity are both nature-hating religions fundamentally, and one competes with the other at times, and you know, so you don't get anything good out of that. You just get more death and destruction, and it goes on and on, and it's thousands of years old, and the oceans are full of the blood of all that idiocy, and people, and we still keep recycling it and reproducing it.
 
 [03:11:57] Art Bell:  
-Do you believe that we're headed for war?
+Do you believe that we're headed for all-out war?
 
 [03:12:01] John Zerzan:  
-Well, I don't see how they can be all at war because there's only one superpower. I mean, it's the war of just you know the U.S. bombing whoever it wants, and I don't know if that's a war. It's like Iraq-you can kill several hundred thousand Iraqis; they're lambs to the slaughter because they accept or they suffer under a certain regime, and here comes another regime that's bigger and stomps on them, and you know that's about it.
+Well, I don't see how they can be all-out war because there's only one superpower. I mean, it's the war of just you know the U.S. bombing whoever it wants, and I don't know if that's a war. It's like Iraq-you can kill several hundred thousand Iraqis; they're lambs to the slaughter because they accept or they suffer under a certain regime, and here comes another regime that's bigger and stomps on them, and you know that's about it.
 
 [03:12:27] Art Bell:  
 All right, promise to go to the lines. Let's do it. First-time caller line. You're on the air with John Zerzan. Hello.

@@ -303,7 +303,19 @@ Yeah, through the eyes. This is all done while staring.
 Gee, I wish they could pass that talent on.
 
 [00:36:10] David Jacobs:  
-But what this is is an egg-taking phenomenon. This is not. Whereas when I wrote my first book on the Secret Life, I thought that they were extremely interested in sexuality and all that, and human sexual response. They have no interest in that whatsoever. Now that I've learned more, and but it's all about facilitating the taking of ova from women and how that relates. I do not know.
+But what this is is an egg-taking phenomenon.
+
+[00:36:16] Art Bell:  
+Right.
+
+[00:36:16] David Jacobs:  
+This is not. Whereas when I wrote my first book on the Secret Life, I thought that they were extremely interested in sexuality
+
+[00:36:25] Art Bell:  
+Uh-huh.
+
+[00:36:26] David Jacobs:  
+and all that, and human sexual response. They have no interest in that whatsoever. Now that I've learned more, and but it's all about facilitating the taking of ova from women and how that relates. I do not know.
 
 [00:36:43] Art Bell:  
 And sperm from men as well, correct?
@@ -833,7 +845,13 @@ It is a global phenomenon, and we only talk about it in America because we know 
 Telepathy.
 
 [01:42:02] David Jacobs:  
-Telepathically, right? So the question then is: Is there an alien language at all? I mean, how do we get to that? Because whenever you hear grunts and squeaks, you'd think that if they're talking among themselves, that they wouldn't be speaking so that the person could understand English and tap into them.
+Telepathically, right?
+
+[01:42:03] Art Bell:  
+Yes.
+
+[01:42:04] David Jacobs:  
+So the question then is: Is there an alien language at all? I mean, how do we get to that? Because whenever you hear grunts and squeaks, you'd think that if they're talking among themselves, that they wouldn't be speaking so that the person could understand English and tap into them.
 
 [01:42:23] Art Bell:  
 All right.

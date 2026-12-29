@@ -578,7 +578,19 @@ We love you down here, Art.
 Thank you.
 
 [01:08:37] Caller 1:  
-And appreciate your program. Mr. Hopkins, I'm reading the book Abducted! by Debbie Jordan and Kathy Mitchell and it's a great comfort to me. I had an experience in 1966 when I was 12 years old. And I had a witness with me, my grandmother. And around 1980, I had the misfortune of talking with Dr. Philip Klass. And-
+And appreciate your program. Mr. Hopkins, I'm-
+
+[01:08:42] Budd Hopkins:  
+Mm-hmm.
+
+[01:08:43] Caller 1:  
+Reading the book Abduction by Debbie Jordan and Kathy Mitchell
+
+[01:08:48] Budd Hopkins:  
+Mm-hmm.
+
+[01:08:49] Caller 1:  
+And it's a great comfort to me. I had an experience in 1966 when I was 12 years old. And I had a witness with me, my grandmother. And around 1980, I had the misfortune of talking with Dr. Philip Klass. And-
 
 [01:09:14] Budd Hopkins:  
 You've given him a promotion. He's not a doctor.

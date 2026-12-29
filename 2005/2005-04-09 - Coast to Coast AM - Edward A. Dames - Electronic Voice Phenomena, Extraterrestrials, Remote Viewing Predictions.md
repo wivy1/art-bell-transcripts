@@ -1708,7 +1708,7 @@ Yeah.
 And to anything else is inference.
 
 [02:26:32] Art Bell:  
-But what does what do you think that phenomenon means? I mean, to cut off a part of a leaf or somebody's finger and then to still have the entire appendage appear.
+But what does what do you think that phenomenon means? I mean, to cut off a part of a leaf or somebody's finger and then to still have the entire appendage appear in Kirlian photography?
 
 [02:26:42] Edward A. Dames:  
 It means the pattern exists regardless of the material. It means the pattern, the template for that, whether it's a human being, a DNA, or a leaf, the pattern exists somewhere else that that is, for all intents and purposes, invisible, and that the manifestation of the pattern is light, and then matter, light energy, matter.

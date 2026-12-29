@@ -317,7 +317,13 @@ You know we don't remember.
 But you know, one of the instances. I mean, you know, there was a film a few years ago called "The Ghost and the Darkness" that came out, which was just a film, of course, but based on a true incident of these lions in a place called Tsavo in Africa that basically just started randomly killing 100 people, two of them for no particular reason at all. And the fact of the matter is lions don't normally do such a thing, and they believe by the end of it killed about 100 people.
 
 [00:19:21] Art Bell:  
-The lions killed. You know what? I think I remember that story, sir. Yeah, I do recall that story. In fact, they went on a real human-eating rampage. Now, listen. Can you hold on?
+The lions killed. You know what? I think I remember that story, sir.
+
+[00:19:25] Caller 4:  
+Mm-hmm.
+
+[00:19:26] Art Bell:  
+Yeah, I do recall that story. In fact, they went on a real human-eating rampage. Now, listen. Can you hold on?
 
 [00:19:33] Caller 4:  
 Absolutely.
@@ -1457,10 +1463,16 @@ Oftentimes, of course, we also deal with what I call raggedy ass bank robbers, a
 Just before the break here, I have one quick question for you. What year would you expect, Candice, that we would see the first female FBI director?
 
 [01:23:15] Candice DeLong:  
-Think probably within a decade.
+I think probably within a decade.
 
 [01:23:17] Art Bell:  
-Within a decade. So by say 2012.
+Within a decade.
+
+[01:23:18] Candice DeLong:  
+Mm-hmm.
+
+[01:23:19] Art Bell:  
+So by say 2012.
 
 [01:23:21] Candice DeLong:  
 Yes.
@@ -1469,13 +1481,13 @@ Yes.
 If we're all still here.
 
 [01:23:22] Candice DeLong:  
+Mm-hmm. Come on, Art.
+
+[01:23:24] Art Bell:  
 All right.
 
-[01:23:25] Art Bell:  
-Yeah.
-
 [01:23:25] Candice DeLong:  
-I don't know that she'll come up through the ranks as Louis Freeh did. But yeah, I can imagine within a decade we'll have a female director.
+Yeah, I don't know that she'll come up through the ranks as Louis Freeh did. But yeah, I can imagine within a decade we'll have a female director.
 
 [01:23:33] Art Bell:  
 Things really have changed. Hold it right there. We'll be right back. Top of the hour. I'm Art Bell.

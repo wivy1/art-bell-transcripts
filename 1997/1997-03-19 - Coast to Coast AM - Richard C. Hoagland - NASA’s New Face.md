@@ -1316,10 +1316,10 @@ I'm just telling you what this astronomer was able to photograph with a 16-inch 
 What astronomer?
 
 [01:38:50] Richard C. Hoagland:  
-Somewhere in Spain, I believe. And in the next break, what I'll do is I'll go over to our stack and I'll find out who the guy is, and I will read you his website, and everybody can log on, and you can take a look for yourself. This is just old ordinary, old-fashioned astronomy. The fact is that with a decent telescope, a six-inch telescope, and CCD technology, there are now six objects around the nucleus of Hale-Bopp, which is splendid confirmation of Tom's model. And the only reason I bring it up is because it should get better. If this, in fact, is a set of true observations, as the nights progress, these objects will drift farther apart. They'll become clearer in smaller telescopes, even in binoculars. Well,
+Somewhere in Spain, I believe. And in the next break, what I'll do is I'll go over to our stack and I'll find out who the guy is, and I will read you his website, and everybody can log on, and you can take a look for yourself. This is just old ordinary, old-fashioned astronomy. The fact is that with a decent telescope, a six-inch telescope, and CCD technology, there are now six objects around the nucleus of Hale-Bopp, which is splendid confirmation of Tom's model. And the only reason I bring it up is because it should get better. If this, in fact, is a set of true observations, as the nights progress, these objects will drift farther apart. They'll become clearer in smaller telescopes, even in binoculars. You'll see-
 
 [01:39:33] Art Bell:  
-I believe we are about two days from the closest pass to Earth.
+Well, I believe we are about two days from the closest pass to Earth.
 
 [01:39:37] Richard C. Hoagland:  
 That's right. All right. Now let me tell you how I know this thing has been sent to us by somebody.
@@ -1655,7 +1655,16 @@ Several hundred years ago, there was a change from the previous calendar to the 
 All right,
 
 [01:57:31] Richard C. Hoagland:  
-And in the process of the change, several weeks got lost, and people in Europe, particularly in France, got very upset and incensed. They thought that the church had taken from them, all right. Not realizing that your biological time is irrespective of the damn calendar. All right.
+And in the process of the change, several weeks got lost, and people in Europe, particularly in France, got very upset and incensed. They thought that the church had taken time from them, all right?
+
+[01:57:48] Art Bell:  
+Okay.
+
+[01:57:48] Richard C. Hoagland:  
+Not realizing that your biological time is irrespective of the damn calendar.
+
+[01:57:53] Art Bell:  
+All right.
 
 [01:57:53] Richard C. Hoagland:  
 And they got so upset that they started, you know, riots and demonstrations, and people got killed over this. And so the April 1st period was the time when the weeks disappeared literally into limbo. And so people who were operating on the old calendar and who didn't know that it was really the new calendar would be caught by other people and be made to appear to be the April Fool.
@@ -1946,7 +1955,13 @@ And it wasn't until the last week when things really fell into place, and I had 
 Okay.
 
 [02:13:54] Richard C. Hoagland:  
-But when I started looking at the perihelion time, and for a whole bunch of other reasons I'll get to in a few minutes, the Helsinki location in Finland, which is at 60 degrees 8 minutes north, in case anybody is wondering. The reason Helsinki is interesting is because 60 degrees is one of those magic tetrahedral latitudes that you get when you start placing those geometric objects inside planets. All right, you know we start out with the simplest so-called Platonic solid.
+But when I started looking at the perihelion time, and for a whole bunch of other reasons I'll get to in a few minutes, the Helsinki location in Finland, which is at 60 degrees 8 minutes north, in case anybody is wondering. The reason Helsinki is interesting is because 60 degrees is one of those magic tetrahedral latitudes that you get when you start placing those geometric objects inside planets.
+
+[02:14:25] Art Bell:  
+Mm-hmm.
+
+[02:14:26] Richard C. Hoagland:  
+All right, you know we start out with the simplest so-called Platonic solid.
 
 [02:14:31] Art Bell:  
 I thought it was just 19.5. That's the only.
@@ -2165,7 +2180,13 @@ About right. All right. Now let me give you the second data point. Since this is
 Right?
 
 [02:25:37] Richard C. Hoagland:  
-And I simply looked over, and I happened to notice Leo on the horizon. And I thought, holy cow! And I looked. I did the program, and I measured the angle, and it's exactly that angle, 19 minutes, 31 arc seconds. And that arc seconds will vary by a few arc seconds depending upon the exact time of perihelion, which they don't give us closer than a minute. NASA doesn't give it to us closer than a minute.
+And I simply looked over, and I happened to notice Leo on the horizon. And I thought, holy cow! And I looked.
+
+[02:25:45] Art Bell:  
+Right.
+
+[02:25:45] Richard C. Hoagland:  
+I did the program, and I measured the angle, and it's exactly that angle, 19 minutes, 31 arc seconds. And that arc seconds will vary by a few arc seconds depending upon the exact time of perihelion, which they don't give us closer than a minute. NASA doesn't give it to us closer than a minute.
 
 [02:26:03] Art Bell:  
 Right.
@@ -2339,7 +2360,13 @@ Certainly gone.
 Yeah. However, man-made mountains might survive.
 
 [02:43:17] Richard C. Hoagland:  
-Might. Man-made mountains, i.e. pyramids, massive mega architecture, millions of tons of limestone, sure, carefully stacked in precise geometrical and coded mathematical configurations,
+Might. Man-made mountains, i.e. pyramids, massive mega architecture, millions of tons of limestone,
+
+[02:43:26] Art Bell:  
+Sure.
+
+[02:43:26] Richard C. Hoagland:  
+Carefully stacked in precise geometrical and coded mathematical configurations,
 
 [02:43:31] Art Bell:  
 Maybe even faces on Mars designed to be seen from space.
@@ -3029,7 +3056,19 @@ Oh, sorry. Yes, Julian to Gregorian. We lost some weeks.
 Yes.
 
 [03:20:43] Caller 3:  
-This equates into some months, years, and that we are not 1997, but the year 2001. Roughly. Well, have you computed this actually, or do you know if anyone has?
+This equates into some months, years,
+
+[03:20:46] Richard C. Hoagland:  
+Mm-hmm.
+
+[03:20:46] Caller 3:  
+And that we are not 1997, but the year 2001, possibly?
+
+[03:20:51] Richard C. Hoagland:  
+Roughly.
+
+[03:20:52] Caller 3:  
+Well, have you computed this actually, or do you know if anyone has?
 
 [03:20:57] Richard C. Hoagland:  
 Yeah, there are people who have done it. I do not have access, off the top of my head, to that data, but it's easily accessible on the web.

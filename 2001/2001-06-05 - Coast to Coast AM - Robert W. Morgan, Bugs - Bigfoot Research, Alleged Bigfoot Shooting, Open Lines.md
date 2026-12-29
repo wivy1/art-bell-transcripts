@@ -1639,7 +1639,7 @@ Oh yeah. Well, we knew what to do. We went and got the shovels and started diggi
 Yeah. What about the hands and feet? He's asking. Were they leathery feeling? Can you remember any texture? Can you remember anything about it?
 
 [01:43:03] Bugs:  
-I can't remember other than their hands. I don't know how to describe them. It would be like somebody that had a pair of cowhide gloves on, with hair around them, and then in their palm area, just skin type showing. Kind of, I guess you would say, a leathery type hands, and their feet, bottom of their feet, were the same way. The only thing, like I say, the hands and the bottom, their feet were probably the only thing it wasn't covered with hair. And their face didn't-it wasn't completely covered with hair. But then again,
+Art, I can't remember other than their hands. I don't know how to describe them. It would be like somebody that had a pair of cowhide gloves on, with hair around them, and then in their palm area, just skin type showing. Kind of, I guess you would say, a leathery type hands, and their feet, bottom of their feet, were the same way. The only thing, like I say, the hands and the bottom, their feet were probably the only thing it wasn't covered with hair. And their face didn't-it wasn't completely covered with hair. But then again,
 
 [01:43:42] Art Bell:  
 Pretty close to how much hair there was there in number three.

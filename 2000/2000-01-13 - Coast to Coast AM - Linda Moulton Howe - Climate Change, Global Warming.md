@@ -1135,7 +1135,7 @@ Okay,
 Or anywhere in that region where it would be effective. And we would not only enrich those people, which would only decrease their population growth. But we'd enrich people in our own continents that need an economic base where they're at. And it's a type of thing where you could put tracers on that water and see if it was effective in suppressing the specific change.
 
 [01:53:08] Art Bell:  
-I see exactly what you're saying. Linda, would there be any Amelia? Would we ameliorate anything? Would anything change if we were to open up some sort of slice in an area in Central America, so the oceans could commingle at that point rather than?
+I see exactly what you're saying. Linda, would there be any amelio- would we ameliorate anything? Would anything change if we were to open up some sort of slice in an area in Central America, so the oceans could commingle at that point rather than?
 
 [01:53:24] Linda Moulton Howe:  
 Not to my knowledge at all. And in fact, sometimes when water bodies, when there's an opening, you can cause greater problems sometimes for marine life. I don't know enough about the whole Panama Isthmus, the water separation there, to know exactly whether anybody's even studied to an extent what would happen if that was opened wider. But it really wouldn't have any impact on the big machinery that we're talking about, such as the North Atlantic Drift.
@@ -2143,10 +2143,16 @@ Great appearance on Sean Hannity. Sliwa was soft, and and you handled. And Matt 
 I was actually trying to get Sean to come at me.
 
 [02:40:33] Caller 22 (John):  
-Ah!
+Uh-huh.
 
 [02:40:33] Art Bell:  
-In fact, I said it really on the air. I'm sure you heard it. Mm-hmm. And I said, "Come on, let's let's let's get into this a little bit." I mean, I know he's I know the way, for example, he feels about global warming, and I wanted to get into that with him, but they wanted
+In fact, I said it really on the air. I'm sure you heard it.
+
+[02:40:35] Caller 22 (John):  
+Mm-hmm.
+
+[02:40:36] Art Bell:  
+And I said, "Come on, let's let's let's get into this a little bit." I mean, I know he's I know the way, for example, he feels about global warming, and I wanted to get into that with him, but they wanted
 
 [02:40:48] Caller 22 (John):  
 All things considered. It was a confrontational and an interesting appearance.

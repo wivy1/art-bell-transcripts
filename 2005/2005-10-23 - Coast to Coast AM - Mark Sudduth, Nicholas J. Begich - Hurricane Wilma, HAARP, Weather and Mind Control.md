@@ -1239,7 +1239,13 @@ Yes, Dr. Begich. Seems to be that you rarely mention the Woodpecker Grid system 
 He mentioned it earlier tonight.
 
 [02:18:10] Caller 5:  
-Only when you had to pull it out of him, but the European Union wants to bring down HAARP. All of these countries want to bring down HAARP, but I think HAARP is the only thing that stands between the destruction of the United States and countering HAARP and countering Woodpecker Grid.
+Only when you had to pull it out of him, but the-
+
+[02:18:13] Art Bell:  
+No, I didn't.
+
+[02:18:13] Caller 5:  
+European Union wants to bring down HAARP. All of these countries want to bring down HAARP, but I think HAARP is the only thing that stands between the destruction of the United States and countering HAARP and countering Woodpecker Grid.
 
 [02:18:28] Nicholas J. Begich:  
 Yeah, well, you know, the Woodpecker we actually did mention even in the first publication of Angels Don't Play This HAARP as the analogy because the Russians were actually making overtures to the United States in the early '90s to jointly work on this exact kind of initiative using phased arrays for missile defense applications and other applications, and we rejected it at the time, and the reason we did is we were already advancing our own systems in that area and really the Russians' overture was made for the lack of resources, I would guess, more than anything else, and an interest in collaboration for other reasons. But yeah, absolutely, the Russians were sort of the leaders in the beginning of a lot of this. And even when you talk about energy systems targeting human beings, you know, the microwave beaming of the U.S. embassy is the classic example

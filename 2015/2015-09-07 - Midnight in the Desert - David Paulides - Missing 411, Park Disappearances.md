@@ -1189,7 +1189,19 @@ I have two quick things. Then response, I'll take off the air.
 Sure.
 
 [02:05:49] Caller 10 (Trey):  
-First of all, these seem sort of similar to like the ancient fairy and Wendigo stories. And second of all, as a boy, I remember going into the woods. I'm from the South, and I remember there were certain places that just didn't feel right, and things happened there as you grew up. There were murders, you know, whatnot. Sure. And even going on to my own son in Boy Scouts, when I'd take him hiking or camping, whatever, there was very few places, but some places you just felt as a parent that weren't right, that you didn't belong there. There was something there watching back.
+First of all, these seem sort of similar to like the ancient fairy and Wendigo stories. And second of all, as a boy, I remember going into the woods. I'm from the South, and I remember there were certain places that just didn't feel right, and things happened there as you grew up. There were murders, you know, whatnot.
+
+[02:06:06] Art Bell:  
+Sure.
+
+[02:06:07] Caller 10 (Trey):  
+And even going on to my own son in Boy Scouts, when I'd take him hiking or camping, whatever, there was very few places, but some places you just felt as a parent that weren't right, that you didn't belong there.
+
+[02:06:18] Art Bell:  
+Right.
+
+[02:06:18] Caller 10 (Trey):  
+There was something there watching back.
 
 [02:06:21] Art Bell:  
 I get it. Yeah.

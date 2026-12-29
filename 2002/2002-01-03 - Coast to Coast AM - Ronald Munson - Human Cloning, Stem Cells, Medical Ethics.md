@@ -605,10 +605,10 @@ Right.
 Not too far from there.
 
 [00:40:01] Art Bell:  
-I get the picture in my mind.
+I get the picture in my mind, yes.
 
 [00:40:03] Caller 8:  
-And part of the like the barn they turned into it's a Beard school. It's a high school, and it's a huge grounds. But we were walking the grounds and taking pictures.
+And part of the- like the barn they turned into it's a Beard school. It's a high school, and it's a huge grounds. But we were walking the grounds and taking pictures.
 
 [00:40:18] Art Bell:  
 Yeah.

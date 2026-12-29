@@ -2024,7 +2024,13 @@ Evening, Doctor Schwartz, or good morning.
 Good morning, Gary to Gary.
 
 [02:38:21] Caller 5 (Gary):  
-Yes, I was wanting to ask Doctor Schwartz about: Is there any way to maybe communicate with an infant who had, you know, died that would not be able to, would not have been able to communicate at the time of death? Yeah, at the time of death, he was, you know, very, very young, less than a month old.
+Yes, I was wanting to ask Doctor Schwartz about: Is there any way to maybe communicate with an infant who had, you know, died that would not be able to, would not have been able to communicate-
+
+[02:38:40] Art Bell:  
+At the time of death?
+
+[02:38:41] Caller 5 (Gary):  
+Yeah, at the time of death, he was, you know, very, very young, less than a month old.
 
 [02:38:47] Gary E. Schwartz:  
 And how long ago was this that he passed?

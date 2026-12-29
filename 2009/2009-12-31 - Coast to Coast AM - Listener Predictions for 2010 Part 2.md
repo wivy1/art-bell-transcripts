@@ -1983,8 +1983,8 @@ Good. That's what we're here for.
 [02:10:22] Caller 45:  
 Okay. All right. I think in the year 2010 that there will be a nuclear device that will be detonated either in the United States or another prominent country in the world. You know, somewhere in Europe, maybe UK.
 
-[02:10:41] Art Bell:  
-All right. Well, what I'll do is I'll put down nuclear device detonated somewhere. It's going to happen eventually. It is going to happen eventually, and I suppose if it's severe enough, it will finally, possibly, teach the world to stop doing this sort of thing. All right. Let's see. Prediction number 100 is coming up. That's an interesting one. Wild card line. You will be prediction number 100. Hello.
+[02:10:39] Art Bell:  
+Okay. All right. Well, what I'll do is I'll put down nuclear device detonated somewhere. It's going to happen eventually. It is going to happen eventually, and I suppose if it's severe enough, it will finally, possibly, teach the world to stop doing this sort of thing. All right. Let's see. Prediction number 100 is coming up. That's an interesting one. Wild card line. You will be prediction number 100. Hello.
 
 [02:11:15] Caller 46:  
 Yes.

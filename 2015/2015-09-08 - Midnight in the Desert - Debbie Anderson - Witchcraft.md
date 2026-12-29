@@ -1387,7 +1387,10 @@ Because it was offensive to witches.
 That's what exactly. So I wanted to get a take, the take on from a real witch here.
 
 [01:29:16] Art Bell:  
-Okay. See what she thinks.
+Okay.
+
+[01:29:17] Caller 5 (Maple):  
+See what she thinks.
 
 [01:29:19] Art Bell:  
 Are you back, Debbie? I just realized why I was calling her Linda earlier, because somebody named Linda was calling as I was trying to get hold of Debbie. So, there you have it. I'm going to continue trying to get her back. In the meantime, sir, there is not a whole lot I can do.
@@ -1888,10 +1891,13 @@ Well, but what I'm getting at, Debbie, is this: there's this black cat involved,
 I'm sorry.
 
 [01:52:18] Caller 13 (Sushi Dog):  
-There's a black cat.
+There's, there's a black cat-
 
 [01:52:20] Art Bell:  
 I don't think she ever said black.
+
+[01:52:20] Caller 13 (Sushi Dog):  
+That you call- that's involved.
 
 [01:52:22] Debbie Anderson:  
 Yes, yes, Bast is represented as the black cat.

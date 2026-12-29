@@ -2605,7 +2605,7 @@ I'm saying the real danger is on the Korean Peninsula.
 Oh, I hear you.
 
 [02:38:41] Edward A. Dames:  
-That's what I'm saying because it's a virtual compared to what we face in Korea. Iraq is a cakewalk.
+That's what I'm saying because it's a virtual- Compared to what we face in Korea, Iraq is a cakewalk with what we have-
 
 [02:38:49] Art Bell:  
 Yeah, you're saying this is going to occur roughly at the same time, really.

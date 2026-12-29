@@ -663,7 +663,13 @@ Longtime listener, first-time caller. My prediction is that I think that there w
 I'm sorry. Who will say? Oh, in other words, we're going to talk to, hear from a Bigfoot?
 
 [00:51:14] Caller 14 (Patrick):  
-No, we're going to somebody's going to have solid proof that a Bigfoot actually does exist, whether it be living or dead. There's going to be proof there that it does exist.
+No, we're going to- somebody's going to have solid proof that a Bigfoot actually does exist,
+
+[00:51:20] Art Bell:  
+Okay, proof.
+
+[00:51:21] Caller 14 (Patrick):  
+whether it be living or dead. There's going to be proof there that it does exist.
 
 [00:51:29] Art Bell:  
 Okay. You've never seen one, have you?

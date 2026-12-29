@@ -557,7 +557,13 @@ Okay. My name is Alan. I'm out of the New York area, I guess I listen to you on 
 And you're calling on a digital cellular phone.
 
 [00:38:04] Caller 10 (Alan):  
-That's correct. You guessed right. Or you know right. I'm a traveling salesman, and I passed through Gary, Indiana last week, and I heard something very strange.
+That's correct. You guessed right.
+
+[00:38:06] Art Bell:  
+Mm-hmm.
+
+[00:38:07] Caller 10 (Alan):  
+Or you know right. I'm a traveling salesman, and I passed through Gary, Indiana last week, and I heard something very strange.
 
 [00:38:14] Art Bell:  
 What was that?

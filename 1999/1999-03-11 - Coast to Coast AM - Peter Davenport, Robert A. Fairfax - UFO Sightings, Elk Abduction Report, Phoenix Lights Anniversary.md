@@ -253,10 +253,16 @@ Take care. That's right. If the owner scratches you, you may not heal. First-tim
 Hey, Art. I just want to tell you a little bit about the CMOS in your computer.
 
 [00:32:08] Art Bell:  
-Oh yes. Oh, really?
+Oh yes. Oh, oh, really? What-
+
+[00:32:09] Caller 3:  
+Um.
+
+[00:32:10] Art Bell:  
+Yes?
 
 [00:32:10] Caller 3:  
-Yes. 99% of the personal computers on the market have a real-time clock called the RTC,
+99% of the personal computers on the market have a real-time clock called the RTC,
 
 [00:32:16] Art Bell:  
 Right?
@@ -2618,10 +2624,10 @@ Yeah, it. I like. I say I listen to a lot of your bumper music, and I've got som
 Well, then send it along, and I'll listen.
 
 [02:48:15] Caller 19:  
-I've collected records for years. I've got vinyl. I've got vinyl, Art, coming out of my.
+I've collected records for years. I've got vinyl. I've got vinyl, Art, coming out of my... you know what.
 
 [02:48:20] Art Bell:  
-No. Yes.
+Uh-huh. Yes. Mm-hmm.
 
 [02:48:22] Caller 19:  
 But anyway, I'll do that, and I'll send it down to you. And
@@ -2954,10 +2960,10 @@ All right, stay right there. We'll be right back. This is Coast to Coast AM, and
 Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:59:51] Art Bell:  
-It's just over the hill. You can go out on any given night. You can see the lights lighting up that whole portion of the sky over there, over the hill from us. That's what's there. All right, back now. Let's see. Where were we? We were leaving a bicycle because we were scared to death, weren't we?
+It's just over the hill. You can go out on any given night. You can see the lights lighting up that whole portion of the sky over there, over the hill from us. That's what's there. All right, back now. Let's see. Where were we? We were leaving a bicycle because we were scared to death, weren't we? Right?
 
-[03:00:13] Caller 22:  
-Right? Yes, we did.
+[03:00:14] Caller 22:  
+Yes, we did.
 
 [03:00:15] Art Bell:  
 Okay.

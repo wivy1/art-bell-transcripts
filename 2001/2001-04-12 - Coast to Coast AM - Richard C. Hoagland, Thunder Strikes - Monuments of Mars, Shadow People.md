@@ -713,7 +713,7 @@ Yes, my mother's mother was a very, very powerful medicine woman, and especially
 Why and why do you know? How do you know about- You heard me read those emails, right?
 
 [00:53:31] Thunder Strikes:  
-Yes, I did. I found them very, very intriguing. All right. I think I've definitely. In fact, I know I've definitely got some answers for some of these people. To do so is quite interesting. So the first thing I need to say, Mr. Bell, is that I came into this journey and in learning about knowledge from these elders that are called Twisted Hairs, and the center of that elders' group are a group of very, very old and wise men and women that are called the Zero Chiefs. They spent their time studying the universe, studying the mysteries of the universe. Discovered the sigma value of nine, and really unveiled the true nature of zero, the universe. They were talking about dark matter and black holes and whatever before science was even invented, much less you know went that direction.
+Yes, I did. I found them very, very intriguing. All right. I think I've definitely. In fact, I know I've definitely got some answers for some of these people. To do so is quite interesting. So the first thing I need to say, Mr. Bell, is that I came into this journey and in learning about knowledge from these elders that are called Twisted Hairs, and the center of that elders' group are a group of very, very old and wise men and women that are called the Zero Chiefs. They spent their time studying the universe, studying the mysteries of the universe. Discovered the sigma value of nine, and really unveiled the true nature of zero, the universe. They were talking about dark matter and black holes and what have you before science was even invented, much less you know went that direction.
 
 [00:54:23] Art Bell:  
 No doubt, using some other kind of language.
@@ -1166,7 +1166,13 @@ So we might as well get used to it because we're going to be seeing more and mor
 Yes. And we're going to be seeing other entities. Much of this UFO, the little gray people, and the lizard people, and so forth. Those... they come from a dimensional planet that, if you want to look at it as the Great Spirit's grand design, was the experimental phase. I mean, you know, our people don't approach the symbolism of a god. We approach it as the everything, the universe, the sacred creation, the Great Spirit.
 
 [01:29:49] Art Bell:  
-Well, if the shadow people feed off negative energy, yes. Why are so many children that you wouldn't think would have that much negative energy?
+Well, if the shadow people feed off negative energy-
+
+[01:29:52] Thunder Strikes:  
+Yes.
+
+[01:29:53] Art Bell:  
+Why are so many children that you wouldn't think would have that much negative energy seeing them?
 
 [01:29:59] Thunder Strikes:  
 Well, what do you say about a child that's eight years old that kills his parents with a butcher knife? What about these kids going off in school and shooting each other? Art, we have a lot of evil in the world.

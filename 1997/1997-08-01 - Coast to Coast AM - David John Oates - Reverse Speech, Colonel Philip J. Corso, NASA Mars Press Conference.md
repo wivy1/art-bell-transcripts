@@ -257,19 +257,37 @@ Bonanza! I've done a lot of work preparing for this. We've got all new material,
 All right, here comes Neil Armstrong.
 
 [00:19:27] David John Oates:  
-Okay, here we go. That's step for man, one giant leap for mankind. And back was across. Man will spacewalk, and here it comes.
+Okay, here we go.
 
-[00:19:44] Art Bell:  
+[00:19:30] Neil Armstrong (recording):  
+That's one small step for man, one giant leap for mankind.
+
+[00:19:38] David John Oates:  
+And backwards, of course, "Man will spacewalk," and here it comes.
+
+[00:19:43] Neil Armstrong (recording):  
 Man will spacewalk.
 
 [00:19:45] David John Oates:  
 I mean, how do you explain that?
 
 [00:19:48] Art Bell:  
-You well, you don't. You don't. That's so clear. Yeah. And you actually found that before you even listen to the forward version. Before
+You-
+
+[00:19:48] Neil Armstrong (recording):  
+Man will spacewalk.
+
+[00:19:49] Art Bell:  
+Well, you don't. You don't. That's so clear.
+
+[00:19:51] David John Oates:  
+Yeah.
+
+[00:19:52] Art Bell:  
+And you actually found that before you even listened to the forward version.
 
 [00:19:57] David John Oates:  
-I listen to the forward version, and I should point out that for many years, not so much now, but for many, many years, I refused to listen to the tape forwards because I wanted to reduce my own bias in this. I mean, yeah, I ask all the questions everyone is asking now, and yeah, I know the mental process people are going through because I've been there. I've done it, and I used to listen to the tape backwards. And it was it took me many years to be fully convinced in this. And it was like over and over and over again, the contextual basis, the contextual basis. And then as I started to become very good at it was finding facts, names of people and events and things that they've done and thoughts they are having and feeling and the evidence is just totally overwhelming.
+Before I listened to the forward version, and I should point out that for many years, not so much now, but for many, many years, I refused to listen to the tape forwards because I wanted to reduce my own bias in this. I mean, yeah, I ask all the questions everyone is asking now, and yeah, I know the mental process people are going through because I've been there. I've done it, and I used to listen to the tape backwards. And it was it took me many years to be fully convinced in this. And it was like over and over and over again, the contextual basis, the contextual basis. And then as I started to become very good at it was finding facts, names of people and events and things that they've done and thoughts they are having and feeling and the evidence is just totally overwhelming.
 
 [00:20:50] Art Bell:  
 All right, so it is, and I agree with David. Reverse speech is real, and it is dangerous. But you're going to hear a lot of it tonight. Why is it dangerous? We'll talk about that beyond that which we've already said.

@@ -1459,10 +1459,10 @@ Here's the fundamental contradiction, though, with quote orthodoxy, is that they
 When were those councils after?
 
 [02:28:11] Michael Dimond:  
-No, they're at the during the first times of the first seven councils of the church. They say that we accept the first seven councils of the church because there's so many bishops that were present. Well, there are other councils that the quote orthodox do not accept that had an equal number of bishops at these false councils that they don't accept. By what authority do they not accept these other councils? That's the problem.
+No, they're at the during the first times of the first seven councils of the church. They say that we accept the first seven councils of the church because there's so many bishops that were present. Well, there are other councils that the quote orthodox do not accept that had an equal number of bishops at these false councils that they don't accept. By what authority do they not accept these other councils? That's the problem. That's why they're-
 
 [02:28:35] Caller 23 (Wayne):  
-That's one I am not aware of, but I am aware. Have you ever, by the way, yourself attended the Orthodox service of Pascha that is held on the Saturday night of Easter that goes into Sunday morning? It goes on for about nine hours.
+That one I am not aware of, but I am aware. Have you ever, by the way, yourself attended the Orthodox service of Pascha that is held on the Saturday night of Easter that goes into Sunday morning? It goes on for about nine hours.
 
 [02:28:55] Michael Dimond:  
 No, it's

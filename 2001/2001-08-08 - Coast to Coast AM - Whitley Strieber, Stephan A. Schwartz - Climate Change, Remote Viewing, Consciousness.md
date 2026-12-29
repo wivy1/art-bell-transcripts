@@ -769,7 +769,13 @@ Yes, we're getting better. We're getting a lot better.
 Question, right?
 
 [01:18:22] Stephan A. Schwartz:  
-You know, I mean, we're also in terrible danger because of this climate change stuff. But putting that to the side, sure, we're better. I mean, in my lifetime, I have seen, I have been involved in three major social transformations: the civil rights movement in the early '60s, and the change of the military from a conscription elitist organization to an all-volunteer meritocracy, and then later on in the '80s, in this, that was in the '70s, and then in the '80s, citizen diplomacy between the Soviet Union and the United States, and I can I know from personal experience, small groups of people can affect profound changes. I mean, it really is it's extraordinary what a small group of people with a clear intention can do.
+You know, I mean, we're also in terrible danger because of this climate change stuff. But putting that to the side, sure, we're better. I mean, in my lifetime, I have seen, I have been involved in three major social transformations: the civil rights movement in the early '60s,
+
+[01:18:40] Art Bell:  
+Yes.
+
+[01:18:41] Stephan A. Schwartz:  
+And the change of the military from a conscription elitist organization to an all-volunteer meritocracy, and then later on in the '80s, in this, that was in the '70s, and then in the '80s, citizen diplomacy between the Soviet Union and the United States, and I can I know from personal experience, small groups of people can affect profound changes. I mean, it really is it's extraordinary what a small group of people with a clear intention can do.
 
 [01:19:17] Art Bell:  
 And do you think this change can continue to massively occur without some gigantic crisis, whether it be the weather or another war or some really major worldwide struggle of some sort?

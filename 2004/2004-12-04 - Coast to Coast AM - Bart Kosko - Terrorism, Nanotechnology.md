@@ -291,10 +291,10 @@ A big guy.
 Oh, actually, there's nine of them.
 
 [00:34:27] Art Bell:  
-Well, all right. Just give me one.
+Well, all right. Just give me one. One of the-
 
 [00:34:29] Caller 4:  
-Actually, their headquarters is in Israel.
+But actually, their headquarters is in Israel.
 
 [00:34:32] Art Bell:  
 All right, well, get me one of the nine, and we'll rock and roll.
@@ -1943,7 +1943,7 @@ On the one hand, so they have to watch it carefully. And two, again, the reason 
 Well, it sure is a good thing we don't have reckless scientists around, huh?
 
 [02:39:35] Bart Kosko:  
-That is a good thing. I think we don't have as many as the movies suggest, but we do have mistakes and always be carelessness, and we have a lot more negligence than recklessness.
+That is a good thing. I think we don't have as many as the movies suggest, but we do have mistakes and there'll always be carelessness, and we have a lot more negligence than recklessness.
 
 [02:39:44] Art Bell:  
 Well, yes, absolutely true. But there is recklessness, right? And when you start talking about it at the levels, you know, of the consequences that might happen here when we start mixing it up. Well, let's go back to the phones. First-time caller line, you're on the air with Professor Kosko. Hello.

@@ -2421,10 +2421,16 @@ No, my brother just told me about that tonight.
 So there, there are... See, you really knew all the answers. You just missed the programs.
 
 [02:15:20] Caller 27:  
-Yeah. Do you ever intend to have anything similar along a similar vein in the future? That
+Yeah. Do you ever intend to have anything similar along a similar vein in the future that I can look forward to?
 
 [02:15:25] Art Bell:  
-I look, you can't tell what's going to happen. Sure, I may. I've got to run, sir. Thank you. We will continue to follow the story. Believe me, we're going to follow the story. It's an important story now, and we will stick with it as things develop. We'll have to see what happens.
+I, I, look, you can't tell what's going to happen. Sure, I may. I've got to run, sir. Thank you.
+
+[02:15:29] Caller 27:  
+Okay, thanks.
+
+[02:15:30] Art Bell:  
+We will continue to follow the story. Believe me, we're going to follow the story. It's an important story now, and we will stick with it as things develop. We'll have to see what happens.
 
 Here's yet another fax, important I think. This is from Reuters News in London. The streptococcus bacterium, which has killed six people in Britain this year by literally dissolving their fat and flesh, has a long and deadly history. In the 19th century, it caused a form of childbed fever that claimed mothers by the thousands, and other forms have caused epidemics of scarlet and rheumatic fever.
 

@@ -3830,10 +3830,22 @@ No, California, just near Santa Rosa, KSRO country.
 Oh, okay.
 
 [02:49:13] Caller 50 (Raleigh):  
-Ah, anyway, on the frogs. Yes. One thing that dawns on me is that those mutations. Those, what is the gestation period of a frog? How long are they in an egg and tadpole stage? This would have to be something that happened back then.
+Ah, anyway, on the frogs.
+
+[02:49:15] Art Bell:  
+Yes.
+
+[02:49:16] Caller 50 (Raleigh):  
+One thing that dawns on me is that those mutations. Those, what is the gestation period of a frog? How long have they been in an egg and tadpole stage?
+
+[02:49:27] Art Bell:  
+I d-
+
+[02:49:27] Caller 50 (Raleigh):  
+This would have to be something that happened back then, not-
 
 [02:49:29] Art Bell:  
-Answer is I don't know.
+I d- The answer is I don't know.
 
 [02:49:32] Caller 50 (Raleigh):  
 Okay. Also, you were talking about how would a mutated frog sound?

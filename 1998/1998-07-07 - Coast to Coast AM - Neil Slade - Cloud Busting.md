@@ -281,7 +281,13 @@ Government?
 Them, you know, them.
 
 [00:23:16] Caller 4 (Arianne):  
-Oh, them. Yeah, got it.
+Oh, them.
+
+[00:23:17] Art Bell:  
+Mm-hmm.
+
+[00:23:18] Caller 4 (Arianne):  
+Yeah, got it.
 
 [00:23:19] Art Bell:  
 Okay. No, I don't. The truth is, I don't have any more information. I just read it as it comes in. I guess I should qualify that so people understand it's just a simple, dry sense of humor. I don't know any more about it. I'm curious about it. I mean, you know, the best comment is, mmm, Japan sending a space probe to Mars. Mmm, Japan beginning their own manned program. Mmm. East of the Rockies, you're on the air. Good morning.
@@ -1097,7 +1103,13 @@ Yeah,
 And the key is, what do we use it for? How do we turn it on? How do we begin to access it?
 
 [01:03:09] Neil Slade:  
-Yeah. Okay. Well, you know, as I mentioned before, we've tried in our civilization has sort of stumbled along here. We've tried a lot of different ways to sort of get all the good stuff going. But now that we've been inside the brain and we can actually take pictures of it working from the inside with MRIs and PET scans, it really has allowed us to pinpoint how our the consciousness and thought processes and energy flows through the brain. Now, as you remember, about a week after I was on last December, you played a show or you had a woman on named Harlot.
+Yeah. Okay. Well, you know, as I mentioned before, we've tried in our civilization has sort of stumbled along here. We've tried a lot of different ways to sort of get all the good stuff going.
+
+[01:03:25] Art Bell:  
+Mm-hmm.
+
+[01:03:26] Neil Slade:  
+But now that we've been inside the brain and we can actually take pictures of it working from the inside with MRIs and PET scans, it really has allowed us to pinpoint how our the consciousness and thought processes and energy flows through the brain. Now, as you remember, about a week after I was on last December, you played a show or you had a woman on named Harlot.
 
 [01:04:01] Art Bell:  
 Yes.
@@ -1127,7 +1139,13 @@ Yes, and I have the explanation, the neuroscientist view of what this is. So I d
 My computer is always here.
 
 [01:05:51] Neil Slade:  
-Okay. If you look at the photo, and I'll describe it for people who don't have a computer. You, we have a side profile of your head, and you're looking to the left side, our left, and the entire area of where your frontal lobes sit is covered with a flash of light. It almost looks like you have gray hair, and we know you don't have gray hair.
+Okay. If you look at the photo, and I'll describe it for people who don't have a computer. You, we have a side profile of your head,
+
+[01:06:01] Art Bell:  
+Yes.
+
+[01:06:01] Neil Slade:  
+and you're looking to the left side, our left, and the entire area of where your frontal lobes sit is covered with a flash of light. It almost looks like you have gray hair, and we know you don't have gray hair.
 
 [01:06:18] Art Bell:  
 Yeah, I have a little in my mustache, but right, my yeah, that's right.
@@ -2408,7 +2426,13 @@ I have this on film.
 What?
 
 [02:39:19] Neil Slade:  
-This is a really funny story. I got to tell you this now. A this comes from a friend of a friend, and she took. Now, if you're a Scientology person, that's cool. Okay, whatever works for you. But this one person spent like $3,000, $4,000, taking Scientology classes for years.
+This is a really funny story. I got to tell you this now. A this comes from a friend of a friend, and she took. Now, if you're a Scientology person, that's cool. Okay, whatever works for you.
+
+[02:39:32] Art Bell:  
+Yeah.
+
+[02:39:32] Neil Slade:  
+But this one person spent like $3,000, $4,000, taking Scientology classes for years.
 
 [02:39:39] Art Bell:  
 Yes.

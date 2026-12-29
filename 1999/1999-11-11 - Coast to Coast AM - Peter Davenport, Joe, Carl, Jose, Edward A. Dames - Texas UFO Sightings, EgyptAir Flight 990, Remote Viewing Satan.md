@@ -217,7 +217,13 @@ That's fine. That's fine. But a relevant question here is: I'm really curious. I
 Not that I know of.
 
 [00:16:20] Art Bell:  
-Really? Yeah. Really. So, in other words, these reports then most of the time just sort of happen and get get buried,
+Really?
+
+[00:16:21] Joe:  
+Yeah.
+
+[00:16:23] Art Bell:  
+Really. So, in other words, these reports then most of the time just sort of happen and get get buried,
 
 [00:16:29] Joe:  
 And all of our recorded tapes, unless there's an incident, are erased every 15 days. So it's not like you can come back a few weeks later and look it up.
@@ -1158,10 +1164,16 @@ Gotcha.
 They observe something that they call an anomaly, and I use Peter Davenport's report. So this chain of custody, so to speak, at the unconscious level.
 
 [01:26:55] Art Bell:  
-Okay. Right. Yes. Okay. Okay.
+Okay.
+
+[01:26:55] Edward A. Dames:  
+Right?
+
+[01:26:56] Art Bell:  
+Yes. Okay.
 
 [01:26:57] Edward A. Dames:  
-That was not an alien object. We talked about alien objects before, but it was a real object, a single object, not three. Those were not lights. Those were control surfaces. That was an electrohydrodynamic vehicle.
+Okay. That was not an alien object. We talked about alien objects before, but it was a real object, a single object, not three. Those were not lights. Those were control surfaces. That was an electrohydrodynamic vehicle.
 
 [01:27:15] Art Bell:  
 A what?
@@ -1859,7 +1871,13 @@ Taken off
 And really taken off.
 
 [02:23:49] Edward A. Dames:  
-Yes. Yeah. If you're interested in the background and want to know more about what it's like or want to talk real time in our chat rooms, you can visit our website. All that information is there. The chat room is busy right now, and you can get to our website via yours, your Keith, Keith Rowland. Yeah,
+Yes.
+
+[02:23:49] Art Bell:  
+Uh-huh.
+
+[02:23:50] Edward A. Dames:  
+Yeah. If you're interested in the background and want to know more about what it's like or want to talk real time in our chat rooms, you can visit our website. All that information is there. The chat room is busy right now, and you can get to our website via yours, your Keith, Keith Rowland. Yeah,
 
 [02:24:11] Art Bell:  
 We've got a link up. We've got a link.

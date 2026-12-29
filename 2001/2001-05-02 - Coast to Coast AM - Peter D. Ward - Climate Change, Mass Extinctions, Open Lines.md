@@ -86,16 +86,16 @@ No? All right.
 I'm just part of my own legion.
 
 [00:28:03] Art Bell:  
-All right, that's good enough, isn't it?
+All right.
 
-[00:28:05] Caller 2:  
-Sure.
+[00:28:04] Caller 2:  
+That's good enough, isn't it?
 
 [00:28:05] Art Bell:  
-All right, good.
+Sure.
 
-[00:28:07] Caller 2:  
-Hey, thanks for the best bumper music in the business, by the way.
+[00:28:05] Caller 2:  
+All right, good. Hey, thanks for the best bumper music in the business, by the way.
 
 [00:28:10] Art Bell:  
 Oh well, I just play what I like.

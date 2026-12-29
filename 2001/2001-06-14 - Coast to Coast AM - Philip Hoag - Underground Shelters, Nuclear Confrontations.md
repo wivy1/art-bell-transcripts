@@ -1562,7 +1562,7 @@ Does it matter at this point?
 No, it doesn't.
 
 [01:51:33] Art Bell:  
-But wherever it came from, whoever sent it, obviously if they had an antidote, they'd be using it by now.
+But wherever it came from, whoever sent it, obviously if they had an antidote, they'd be using it by now. But-
 
 [01:51:39] Philip Hoag:  
 Maybe, maybe not. You know, when you look out there in the media and the establishment is obviously infatuated with population control.

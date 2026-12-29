@@ -1957,7 +1957,25 @@ I I think the I think that the the Bugs interview was tops. I mean, it doesn't g
 I heard the Bugs, and I wanted to know if that was true.
 
 [02:12:02] Art Bell:  
-So do I. Ever followed up on my my impression, sir, from having talked to Bugs was yeah, you bet it was true, absolutely true. And if I'd been that man, I would have made the same final choice at the behest, you recall, of his wife. She said, "No, you don't, buddy. You know I can see what trouble lies ahead, so no, you don't." And it's like you had to respect that. Wildcard line, you're on the air. Hello. Hello. Hello. Hi. Hi.
+So do I.
+
+[02:12:03] Caller 19:  
+Ever followed up on-
+
+[02:12:04] Art Bell:  
+My my impression, sir, from having talked to Bugs was yeah, you bet it was true, absolutely true. And if I'd been that man, I would have made the same final choice at the behest, you recall, of his wife. She said, "No, you don't, buddy. You know I can see what trouble lies ahead, so no, you don't." And it's like you had to respect that. Wildcard line, you're on the air. Hello.
+
+[02:12:34] Caller 20:  
+Hello.
+
+[02:12:34] Art Bell:  
+Hello. Hello.
+
+[02:12:35] Caller 20:  
+Hi.
+
+[02:12:36] Art Bell:  
+Hi.
 
 [02:12:37] Caller 20:  
 Am I on the air?

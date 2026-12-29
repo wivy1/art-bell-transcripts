@@ -71,7 +71,13 @@ I'm not sure, but I sent you a question. Would you go back in time and change th
 Okay, thank you. I I don't know. I wouldn't know how to respond to that. My response would be: we only have conjecture about the nature of time, right? We have Dr. Kaku. We have others of great scientific repute who comment on the possibility of time travel, and nobody's really absolutely sure what the consequences would be of changing an event. There are theories about it, but remember, it's theoretical physics. Key part there's theory, not fact yet; it's theoretical. So it could well be that you would set off a chain of events in changing an event of that magnitude that would end the world as we know it, or create a new universe, or you know, who knows? Who knows? But you would have to consider it, because so far that's all we know about what would happen if you did change something, filming something that's a little a little different. I suspect, although you could also argue that even the filming of that, were it to become general knowledge, read here another reason for keeping it secret, folks. Become general knowledge would indeed influence the entire timeline, and that something awful would happen. It may well be that we are not supposed to know or have videotape of the crucifixion at all, right? But would the Vatican at high levels do it and then keep it secret? Oh, probably, huh? West of the Rockies, you're on the air. Good morning.
 
 [00:28:08] Caller 2:  
-Oh well. Hello. Hey, how you doing, Art?
+Hello.
+
+[00:28:08] Art Bell:  
+Hello.
+
+[00:28:09] Caller 2:  
+Hey, how you doing, Art?
 
 [00:28:10] Art Bell:  
 Doing all right, sir. Where are you?

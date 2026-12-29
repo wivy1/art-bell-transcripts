@@ -2418,7 +2418,13 @@ Albert, I've enjoyed every one of your visits with Art, and I love to hear you g
 Thank you.
 
 [02:23:52] Caller 6 (William):  
-You intrigued me though in the first part of the interview. You spoke of what you were going to say that you thought angels really were. Like I'd be interested. Is that what we're going to become? Or do you want to give that definition now? I'd like to know what that might be.
+You intrigued me though in the first part of the interview. You spoke of what you were going to say that you thought angels really were.
+
+[02:23:59] Albert Taylor:  
+Uh-huh.
+
+[02:23:59] Caller 6 (William):  
+Like I'd be interested. Is that what we're going to become? Or do you want to give that definition now? I'd like to know what that might be.
 
 [02:24:04] Albert Taylor:  
 Sure. Well, I started having encounters with this thing that was, I guess people call it a being of light. Very. And when my first encounters terrified me, it this when it spoke to me, it everything it was rippled through me. And the one thing that really bothered me more than anything is I felt emotionally naked. Like it knew every little secret, every little part of me crevice that in the real world, nope, I could hide from people. I after I got past my fears of running from this thing, I began to accept it as maybe a spiritual guide, or maybe some type of being on an angelic, on of an angelic nature, sent from a source or creator, a god of some sort. And then, as I began to really become very close to this, because I truly, truly have a wonderful relationship with this thing, it's. I realized that it wasn't this, you know, speaking in thees and thous and thou shalt and all that type of thing. It started sounding a lot more like I would sound if I were highly evolved, let's say. It had a sense of humor, which really caught me by surprise, and I wrote about this in my paperback that's coming out next in April, in the epilogue, and when I was on my way to Greece, I had an experience with this thing. I was in New York, that really changed my concept of what it was, and it was because of something it said to me that it dawned on me. I mean, beyond a shadow of a doubt, oh my God, that's something I would say. Not not that he said something like me. I would say that.
@@ -3727,14 +3733,29 @@ Because I'm skeptical to begin with.
 [03:30:57] Caller 19:  
 Yes, and that's I'm a researcher also, and this these experiences have literally caused me to be a researcher because I had to know what was going on with me.
 
+[03:31:05] Albert Taylor:  
+Right.
+
 [03:31:05] Art Bell:  
-Right. Well, they are real.
+Well, they are real.
 
 [03:31:06] Albert Taylor:  
 Yeah.
 
 [03:31:06] Caller 19:  
-Oh yes, they are. I understand that. And everything is relative. Always remember that. I understand. All this paranormal phenomena. Everything is relative, and it all links together. And once you start finding those keys, which is what I have been doing for a long time, you start realizing that there is an agenda.
+Oh yes, they are.
+
+[03:31:07] Albert Taylor:  
+I understand that.
+
+[03:31:08] Caller 19:  
+And everything is relative. Always remember that.
+
+[03:31:10] Albert Taylor:  
+I understand.
+
+[03:31:11] Caller 19:  
+All this paranormal phenomena. Everything is relative, and it all links together. And once you start finding those keys, which is what I have been doing for a long time, you start realizing that there is an agenda.
 
 [03:31:21] Albert Taylor:  
 Right.

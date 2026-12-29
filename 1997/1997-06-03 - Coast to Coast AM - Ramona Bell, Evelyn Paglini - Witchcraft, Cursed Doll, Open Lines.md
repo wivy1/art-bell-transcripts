@@ -44,7 +44,19 @@ Okay, you worked for the NSA.
 Yeah, for 21 years.
 
 [00:26:30] Art Bell:  
-21 years for the NSA. Before we get into details, what's-I mean, you know-what's it like working for No Such Agency?
+21 years
+
+[00:26:32] Caller 1 (Jim):  
+Yes.
+
+[00:26:32] Art Bell:  
+for the NSA.
+
+[00:26:33] Caller 1 (Jim):  
+Mm-hmm.
+
+[00:26:34] Art Bell:  
+Before we get into details, what's-I mean, you know-what's it like working for No Such Agency?
 
 [00:26:43] Caller 1 (Jim):  
 It's pretty stressful, actually.
@@ -83,7 +95,13 @@ No, no, no, no, no. Not that bad. Okay. Just dissatisfied with a lot of waste th
 You were a whistleblower.
 
 [00:27:24] Caller 1 (Jim):  
-Well, sort of. I got a little boisterous in my discontent.
+Well, sort of.
+
+[00:27:26] Art Bell:  
+Mm-hmm.
+
+[00:27:26] Caller 1 (Jim):  
+I got a little boisterous in my discontent.
 
 [00:27:30] Art Bell:  
 Ah, so you went vocally postal.
@@ -461,10 +479,16 @@ How? All right, let's explore this. How are you able to change reality for peopl
 Well, I work with energy, and first I look at the energy, and then just help them shift it. I have lots of help. I bring in lots of kind of angelic types.
 
 [01:02:25] Art Bell:  
-Angelic types. So in other words, you are
+Angelic types?
+
+[01:02:27] Caller 3:  
+Mm-hmm.
+
+[01:02:28] Art Bell:  
+So in other words, you are-
 
 [01:02:29] Caller 3:  
-Physical entities.
+Nonphysical entities.
 
 [01:02:30] Art Bell:  
 Now wait a minute now. Wait a minute. Angelic. That sounds like you're talking about a white witch. And by that, I don't mean your skin color. I mean your practice of the art. In other words, you practice the good stuff.
@@ -485,7 +509,13 @@ The divine plan.
 Yeah, that's what I think of it, or how I see it.
 
 [01:03:07] Art Bell:  
-So, in other words, let's say, let's just say, for the sake of argument, that you wanted a boyfriend. Okay, could you do something and get that boyfriend?
+So, in other words, let's say, let's just say, for the sake of argument, that you wanted a boyfriend.
+
+[01:03:15] Caller 3:  
+Mm-hmm.
+
+[01:03:16] Art Bell:  
+Okay, could you do something and get that boyfriend?
 
 [01:03:20] Caller 3:  
 I've never had that problem. But
@@ -515,7 +545,13 @@ I understand. All right, well then let me try another question.
 Okay.
 
 [01:03:45] Art Bell:  
-Let's say you even witches have to go to the grocery store and shop, right? Okay, so you go to the grocery store and the bag boy is helping you out with the bags, and he suddenly gets cops and attitude and takes your shopping bag and throws it on the ground and says something awful to you. Now, could you give him a corn on his foot if you wanted to?
+Let's say you even witches have to go to the grocery store and shop, right?
+
+[01:03:49] Caller 3:  
+Mm-hmm.
+
+[01:03:50] Art Bell:  
+Okay, so you go to the grocery store and the bag boy is helping you out with the bags, and he suddenly gets cops and attitude and takes your shopping bag and throws it on the ground and says something awful to you. Now, could you give him a corn on his foot if you wanted to?
 
 [01:04:10] Caller 3:  
 I'm sure I could, but I would never do that. I would.
@@ -2107,7 +2143,13 @@ Wind of the east, water of the west, and mountains of the north. Of course, down
 Ah, there are mountains all about. Yes. What would that mean?
 
 [02:13:18] Caller 19 (Kane):  
-Nothing. It just you get it's just you know like you got the mountains all around. You got more of a focal point. A few times I've been down there.
+Nothing. It just you get it's just you know like you got the mountains all around. You got more of a focal point.
+
+[02:13:27] Art Bell:  
+Uh-huh.
+
+[02:13:27] Caller 19 (Kane):  
+A few times I've been down there.
 
 [02:13:31] Art Bell:  
 So what does that mean that Las Vegas would be an easier?

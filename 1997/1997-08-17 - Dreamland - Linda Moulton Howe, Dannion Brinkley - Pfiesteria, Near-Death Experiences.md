@@ -578,10 +578,10 @@ And I, you know, I just, I can't help but wonder how much of a curse it remains.
 Drives you crazy, Art.
 
 [01:39:25] Art Bell:  
-You know, that's what I thought. That's what I thought. I mean, to know things that about people almost instantaneously. Oh, in the
+You know, that's what I thought. That's what I thought. I mean, to know things that about people almost instantaneously.
 
 [01:39:35] Dannion Brinkley:  
-Range, you know, it's not like it's a range. I see details, the stuff that I describe to people that I'm seeing, but I see whole natures of people that sometimes that's good and sometimes that's bad. Right. But you know, I live in this world and I play the hand I'm dealt. I'm not a person that lives in a wishful world. I wish for a better world for people who are struggling to understand how to make the decisions about their moms and dads and how to raise their children and how to find their own spiritual link in a world that is quickly shifting. And I would like to, without any question, recommend The Quickening to everyone who is listening.
+Oh, in the range, you know, it's not like... It's a range. I see details, the stuff that I describe to people that I'm seeing, but I see whole natures of people that sometimes that's good and sometimes that's bad. Right. But you know, I live in this world and I play the hand I'm dealt. I'm not a person that lives in a wishful world. I wish for a better world for people who are struggling to understand how to make the decisions about their moms and dads and how to raise their children and how to find their own spiritual link in a world that is quickly shifting. And I would like to, without any question, recommend The Quickening to everyone who is listening.
 
 [01:40:21] Art Bell:  
 Thank you.

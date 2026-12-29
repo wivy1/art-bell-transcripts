@@ -278,7 +278,19 @@ Yeah, that's what he had.
 I hate red eyes. All right, listen, I've got to run. Thank you very much for the description. No red eyes. I've never. You know, certain things give people the gbs. Certain things don't bother other people. It happens that red eyes are my thing. Snakes, I don't mind. Spiders, I'm not afraid of. Red eyes, and I'm gone. That's it. Red eyes, I don't like. Wildcard line, you're on the air. Hello.
 
 [00:39:37] Loren Coleman:  
-Hi there. Hello. Hi, this is Loren Coleman. Loren Coleman. Yes, in Maine.
+Hi there.
+
+[00:39:38] Art Bell:  
+Hello.
+
+[00:39:39] Loren Coleman:  
+Hi, this is Loren Coleman.
+
+[00:39:40] Art Bell:  
+Loren Coleman!
+
+[00:39:42] Loren Coleman:  
+Yes, in Maine.
 
 [00:39:43] Art Bell:  
 The Loren Coleman.

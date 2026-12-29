@@ -1609,7 +1609,13 @@ Now people will say to me, and have said to me, "Well, everybody can't get out a
 All right.
 
 [01:43:41] Gary North:  
-The difficulty is, if President Clinton goes on the air and says, "Hillary, I've sent her down to the bank to get out some cash. We're heading back to Arkansas or whatever," he can't get on the air and say that. No national leader dares to get on the air and say such.
+The difficulty is, if President Clinton goes on the air and says, "Hillary, I've sent her down to the bank to get out some cash. We're heading back to Arkansas or whatever," he can't get on the air and say that.
+
+[01:43:57] Art Bell:  
+No.
+
+[01:43:57] Gary North:  
+No national leader dares to get on the air and say such a thing.
 
 [01:44:00] Art Bell:  
 Of course not. He has to say the exact opposite. The basics are sound. The economy is sound. They've got to cheerlead.

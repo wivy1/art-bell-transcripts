@@ -1852,7 +1852,7 @@ And you know, you know, we've visited cities since we've been out here, and you 
 Yep.
 
 [01:58:08] Caller 22 (D):  
-And I can understand someone withdrawing from society, and like with myself at times, I have to sit back and really think about well, what when the government does something or people's society do something, I have to sit back and think, well, how does this affect me? How do I feel about it?
+And I can understand someone withdrawing from society, and like with myself at times, I have to sit back and really think about well, what when the government does something or people as a society do something, I have to sit back and think, well, how does this affect me? How do I feel about it?
 
 [01:58:32] Art Bell:  
 Sure.

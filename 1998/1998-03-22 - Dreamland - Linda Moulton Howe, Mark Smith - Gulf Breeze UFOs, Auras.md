@@ -608,7 +608,13 @@ I know, I know.
 How does the energy or the mass get from one place to another? I don't know. With no visible means of support.
 
 [00:52:59] Art Bell:  
-I don't know. I have no idea. But I mean, you're absolutely right. And I'll tell you this: if I was dying, that's what I would. That's what I'd go for. Absolutely. That's what I would want. And so that tells you how strongly I believe it. Now, I will get a lot of angry faxes that will say, "Why do you dodge around it? Why don't you talk about it? It's the power of God." Maybe it is. I just-that's where I begin to ask questions. I don't know. It's a power. People who are very strong, religious types with great faith in the God of the Bible, as exactly as written in the Bible, will demand that that you say that that power comes from there. I can't respond to that. Can you?
+I don't know. I have no idea. But I mean, you're absolutely right. And I'll tell you this: if I was dying, that's what I would. That's what I'd go for.
+
+[00:53:08] Mark Smith:  
+Absolutely.
+
+[00:53:08] Art Bell:  
+And that's what I would want. And so that tells you how strongly I believe it. Now, I will get a lot of angry faxes that will say, "Why do you dodge around it? Why don't you talk about it? It's the power of God." Maybe it is. I just-that's where I begin to ask questions. I don't know. It's a power. People who are very strong, religious types with great faith in the God of the Bible, as exactly as written in the Bible, will demand that that you say that that power comes from there. I can't respond to that. Can you?
 
 [00:53:47] Mark Smith:  
 Well, Art, the only thing I can tell you is that every religion, and I think religions are great. Don't get me wrong, but every religion is man's cultural attempt in that particular culture. I don't care whether it's in the Middle East or in Asia or in you know the Bible Belt down south. Everybody wants to put God in a bottle and put that bottle on their altar in their church. I and I gotta tell you, I studied to be a priest. I did. I had a near death at birth experience, which I talk about in the book. In fact, that's how I know Dannion Brinkley. That's how I know Raymond Moody. Doctor Moody wrote the foreword to this book, and I met him. Oh gosh, probably 10 years ago now, down in Huntsville, Alabama, where I still have a house.

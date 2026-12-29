@@ -271,7 +271,13 @@ Keep an ear open.
 Thank you very much for the call. There are a lot of people doing this kind of thing out there, or claim to be. Scallion is one of the few, the very few, that I regard as the real McCoy, if there is such a thing. This is no doubt going to bring a million faxes to saying there is no real McCoy. Except the way the Bible says. Well, maybe that's right. But I find it difficult to ignore a hit rate of 87-point-something percent. And I've been watching now since we interviewed him about a year ago. Was it a year ago? More. About a year ago, I would guess very carefully, and I'm sorry, but I'm chilled every time I get the next report that underscores something he said. And the latest good chill came with Etna and Vesuvius, and he mentioned both of them. So, you know, as I said, take it for what- whatever you want, and/or disregard it. East of the Rockies, you're on the air. Hello.
 
 [00:32:10] Caller 4:  
-Hello, Art. Yes. I'm calling from Ohio.
+Hello, Art.
+
+[00:32:11] Art Bell:  
+Yes.
+
+[00:32:11] Caller 4:  
+I'm calling from Ohio.
 
 [00:32:13] Art Bell:  
 Ohio,
@@ -1330,10 +1336,10 @@ Turn your radio off, please.
 Yes, Art.
 
 [01:17:09] Art Bell:  
-There you go.
+There you go. Yes.
 
 [01:17:10] Caller 15:  
-Yes. Yeah, I'm calling from WGNS country.
+Yeah, I'm calling from WGNS country.
 
 [01:17:13] Art Bell:  
 Where?
@@ -1719,10 +1725,10 @@ My fax number?
 Yeah.
 
 [01:37:45] Art Bell:  
-I don't know if I should give it to a Steve, but yeah, I suppose I will. Yes. Okay.
+I don't know if I should give it to a Steve, but yeah, I suppose I will. Yes.
 
 [01:37:51] Caller 19 (Steve):  
-I spend a lot of time in Europe. I'm fortunate to be in business, and it relates to the Bosnia. Why I think Clinton feels he's going to send troops over there?
+Okay. I spend a lot of time in Europe. I'm fortunate to be in business, and it relates to the Bosnia. Why I think Clinton feels he's going to send troops over there?
 
 [01:38:01] Art Bell:  
 Yes.
@@ -1829,8 +1835,8 @@ Hi, Art. This is Chris comin’ atcha from KOGO.
 [01:40:49] Art Bell:  
 KOGO in San Diego. Yes, sir.
 
-[01:40:51] Caller 21 (Chris):  
-Well, I was trying to find a marker, so I could write down the 1-800 number for West of the Rockies. I finally got that, but I missed the 1-800 number you left for Gordon-Michael Scallion.
+[01:40:50] Caller 21 (Chris):  
+Yeah. Well, I was trying to find a marker, so I could write down the 1-800 number for West of the Rockies. I finally got that, but I missed the 1-800 number you left for Gordon-Michael Scallion.
 
 [01:41:01] Art Bell:  
 Oh, really?
@@ -2264,8 +2270,8 @@ Uh huh. 70, you say?
 [01:56:51] Art Bell:  
 Yes, sir.
 
-[01:56:52] Caller 26:  
-No, I wasn't on that. Well, I used to pick him up when I was a kid on my old Quaker Oats crystal set that I made, wrapped all the wire around the carton, and used to slide across there. And great reception every night.
+[01:56:51] Caller 26:  
+Okay. No, I wasn't on that. Well, I used to pick him up when I was a kid on my old Quaker Oats crystal set that I made, wrapped all the wire around the carton, and used to slide across there. And great reception every night.
 
 [01:57:07] Art Bell:  
 Tomorrow morning, I will tell you why November 2nd, the seventy-fifth anniversary, is such an absolutely amazing day. I can't say it this morning; it's a secret. Tomorrow morning, I can say, and I will.

@@ -781,10 +781,16 @@ I don't know if he's there. Are you there, Victor?
 Yes, I'm here.
 
 [01:19:02] Art Bell:  
-Victor, might I ask then? Can you give us any physical details of the base itself? In other words, what the hangars are like, what the buildings are like, anything at all about?
+Victor, might I ask then? Can you give us any physical details of the base itself? In other words, what the hangars are like, what the buildings are like, anything at all about Area 51?
 
 [01:19:13] Victor:  
-Are you referring to the Groom Dry Lake facility or to S-4?
+Are you referring to the Groom Dry Lake
+
+[01:19:17] Art Bell:  
+Sure.
+
+[01:19:17] Victor:  
+facility or to S-4?
 
 [01:19:18] Art Bell:  
 Either one that you're able to describe, actually.
@@ -850,7 +856,7 @@ They just handed me another note, and I- would you repeat the question?
 Okay. Yes. Sure. The question is, if oxygen is common, if they breathe as we do, then can you tell us?
 
 [01:23:19] Victor:  
-That I didn't say. I'm again. This is the this is one of the mysteries of the beings and their technology. Did we finish? Did I finish my comment earlier about Strieber's comment about the telepathy? This the issue. I'm sorry about the microbes. To a certain extent, the beings appear to be only symbolically biological. Now, what I mean by that is they're autopsied, they have the organs of a biological entity. They appear to function as a biological entity, but there is a lack of the chemical and physical functions one would expect in a biological entity. And this has led many individuals to consider them to be somehow not quite physical. That they are somehow hallucinatory, no matter how physical they may appear to be. But another way of looking at it, and this relates technology as well, is to just simply say that we are not capable of understanding how they have evolved or how they have changed themselves in their own environment. Because I mean, think about it. If you took a simple teenager's CD of today, you know the some rock with the Pink Floyd or the Smashing Pumpkins, and you took that CD and somehow transferred it back 100 years, there would be no science on the face of the Earth that would be able to tell you what that CD was for or how it operated.
+That I didn't say. I'm again. This is the this is one of the mysteries of the beings and their technology. Did we finish? Did I finish my comment earlier about Strieber's comment about the telepathy? This the issue. I'm sorry about the microbes. To a certain extent, the beings appear to be only symbolically biological. Now, what I mean by that is they, they, when they're autopsied, they have the organs of a biological entity. They appear to function as a biological entity, but there is a lack of the chemical and physical functions one would expect in a biological entity. And this has led many individuals to consider them to be somehow not quite physical. That they are somehow hallucinatory, no matter how physical they may appear to be. But another way of looking at it, and this relates technology as well, is to just simply say that we are not capable of understanding how they have evolved or how they have changed themselves in their own environment. Because I mean, think about it. If you took a simple teenager's CD of today, you know the some rock with the Pink Floyd or the Smashing Pumpkins, and you took that CD and somehow transferred it back 100 years, there would be no science on the face of the Earth that would be able to tell you what that CD was for or how it operated.
 
 [01:25:26] Art Bell:  
 Yes, it would be as-

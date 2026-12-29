@@ -140,7 +140,13 @@ No, let me use an example that I think the majority of people listening will be 
 All right, cut it short. If I can recall properly, in the last program there was an aha moment, which came in the second hour, in which you talked about geometric patterns, which would enable a person to, in effect, and I'm going to be simplistic here, but enter an altered state. And for example, with respect to Genesis, literally experience creation.
 
 [00:15:47] Stan Tenen:  
-Let's tell the story because people actually we got an enormous response to that show. Close to 500 inquiries, which I'm really quite overwhelmed with and I appreciate it, but I do have that. I asked this question. They asked this question. Can I tell a little more detail about this experience that's known in the Talmudic tradition, which most people don't know about? There's a famous story about Rabbi Akiva. Now, Rabbi Akiva was a great sage. He was one of the people attributed as one of the people that we believe wrote down some of the Kabbalistic, some of the more so-called mystical texts in Judaism, the Sefer Yetzirah, for instance. He was known to be an expert on the alphabet.
+Let's tell the story because people actually we got an enormous response to that show. Close to 500 inquiries, which I'm really quite overwhelmed with and I'm very appreciative of.
+
+[00:15:57] Art Bell:  
+But I do have that about right.
+
+[00:15:58] Stan Tenen:  
+But they asked this question. They asked this question. Can I tell a little more detail about this experience that's known in the Talmudic tradition, which most people don't know about? There's a famous story about Rabbi Akiva. Now, Rabbi Akiva was a great sage. He was one of the people attributed as one of the people that we believe wrote down some of the Kabbalistic, some of the more so-called mystical texts in Judaism, the Sefer Yetzirah, for instance. He was known to be an expert on the alphabet.
 
 [00:16:28] Art Bell:  
 Okay.
@@ -332,7 +338,7 @@ The research papers on which Drosnin is reporting were based on the Masoretic He
 How is it possible, Stan, that he came to one conclusion, as you pointed out earlier, fish in essence, with very specific predictions or prophecy, actual words predicting, for example, a Kennedy would be killed, whatever. And you, on the other hand, conclude that no, this is a process. By which you can divine these things once you enter this state. In other words, how, if there is a code, how do the two of you disagree?
 
 [00:49:16] Stan Tenen:  
-Right. Let me explain. In fact, you're putting your finger on a very important issue here. What the what Michael Drosnin and most of the other people reporting on the statistically detected codes have done, probably innocently, I don't really know, is they've confused two different findings. There are really two different groups of codes. There are codes that are of great, very high statistical probability, which spell out simple words like the word Torah, right, or the name of God, yes, which everyone agrees are not accidental and are very real, and no one has any explanation for. Then there are these shorter codes, so-called, that seem to correlate either rabbis' names or famous people's names with their birthdates or special events or some sort. These are not normal codes in the same sense. One, they're not really predictive. You need to know the event before you can find the pattern. Any scientist would say that's very, very shaky.
+Right. Let me explain. In fact, you're putting your finger on a very important issue here. What the what Michael Drosnin and most of the other people reporting on the statistically detected codes have done, probably innocently, I don't really know, is they've confused two different findings. There are really two different groups of codes. There are codes that are of great, very high statistical probability, which spell out simple words like the word Torah, right, or the name of God, yes, which everyone agrees are not accidental and are very real, and no one has any explanation for. Then there are these shorter codes, so-called, that seem to correlate either rabbis' names or famous people's names with their birthdates or special events or some sort. These are not normal codes in the same sense. One, they're not really predictive. You need to know the event before you can find the pattern. Any scientist will tell you that that's very, very shaky.
 
 [00:50:15] Art Bell:  
 Then that's not science.
@@ -833,10 +839,16 @@ It's also the principle of which anything is created in the world. Babies come i
 Just one second. Let me stop you and tell you what I think about in that situation, dual mounted fifty caliber machine guns, and a button convenient on my steering wheel, which I can press, totally peppering the car in front of me, and destroying it totally. This is not the kind of person who should reach out and try to have the experience you're talking about.
 
 [01:52:10] Stan Tenen:  
-Well, being honest with you, I bet you do it unconsciously in all every day in the things that you do do, and I bet that sometimes
+Well, on the other hand, I -
 
-[01:52:19] Art Bell:  
-It's a rocket launcher. By the way.
+[01:52:12] Art Bell:  
+Being honest with you.
+
+[01:52:13] Stan Tenen:  
+I bet you do it unconsciously in all - every day in the things that you do do, and I bet that -
+
+[01:52:20] Art Bell:  
+Sometimes it's a rocket launcher, by the way.
 
 [01:52:21] Stan Tenen:  
 All right. Well, I'm not saying you have. This is not related to you being violent or non-violent. This is a technique you can experiment with to demonstrate for yourself whether following these stages really does something or this is really BS.

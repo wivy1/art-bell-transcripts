@@ -707,7 +707,7 @@ Yeah. Well. Well, he said basically that you know he wasn't too surprised about 
 That's right.
 
 [00:53:05] Whitley Strieber:  
-And he says that their warning from the past is that these pulses arrive every 10,000 years or so on a very exact cycle, and that the Mayan calendar that points toward 2012 points toward the moment of the arrival of the next pulse, and that it will be preceded by a wave of cosmic dust that is kind of being pushed ahead of the pulse, and indeed this dust is entering the solar system now. Right or wrong, we'll know certainly by 2012, and if this happens, then we're going to see the sun get into a very intensely active state continuously. Now there will be no solar minimum; the activity level will just keep going up in pulses and in phases over the next 10 or 15 years.
+And he says that their warning from the past is that these pulses arrive every 10,000 years or so on a very exact cycle, and that the Mayan calendar that points toward 2012 points toward the moment of the arrival of the next pulse, and that it will be preceded by a wave of cosmic dust that is kind of being pushed ahead of the pulse, and indeed this dust is entering the solar system now. Right or wrong, we'll know certainly by 2012, and if this happens, then we're going to see the sun get into a very intensely active state continuously. Now there will be no solar minimum; the activity level will just keep going up in pulses and in phases over the next 10 or 15 years, if Paul is right.
 
 [00:53:58] Art Bell:  
 Well, you know, Whitley, I've observed that when comets come close to the sun, they cause a disturbance on the sun. When they occasionally collide with the sun, they cause a really big disturbance on the sun.
@@ -767,7 +767,13 @@ That's amazing. It's dangerous, even with. Be careful.
 Well, it's like dark filtered glasses. Of course, yeah. People should never do that. I'm stupid, but you know, there it is, and so I looked.
 
 [00:56:02] Whitley Strieber:  
-Yeah, and you can see them easily with your naked eye.
+Yeah.
+
+[00:56:02] Art Bell:  
+And, uh, it would-
+
+[00:56:03] Whitley Strieber:  
+Well, you can see them easily with your naked eye even now.
 
 [00:56:05] Art Bell:  
 Oh yes, oh yes.
@@ -1010,16 +1016,16 @@ I scared you. I'm sorry. Yeah. No, no. Nobody got to me, and I'll tell you every
 Okay.
 
 [01:10:05] Whitley Strieber:  
-Situation: Two ladies are they've gotten together for the first time in a number of years, and it's up in British, way up in British Columbia, and they decide they'll go sky watching about midnight, round midnight one night, and one of them says, "You know, it's kind of funny." They used to do a lot of star gazing up there because, of course, it's like it is out where you are. It's wonderful sky.
+Situation: Two ladies are they've gotten together for the first time in a number of years, and it's up in British, way up in British Columbia, and they decide they'll go sky watching about midnight, round midnight one night, and one of them says, "You know, it's kind of funny." They used to do a lot of star gazing up there because, of course, it's like it is out where you are. It's wonderful sky at night.
 
 [01:10:31] Art Bell:  
-So they were not looking for aliens.
+So they were not looking for aliens. They were-
 
 [01:10:34] Whitley Strieber:  
-No, they weren't even thinking about it. They were just going out.
+No, they weren't even thinking about it.
 
 [01:10:36] Art Bell:  
-Oh yes, we have beautiful skies here, and of course in British Columbia as well. When it's clear, it's awesome.
+They were just going out. Oh yes, we have beautiful skies here, and of course in British Columbia as well. When it's clear, it's awesome.
 
 [01:10:42] Whitley Strieber:  
 Yeah, and so they're going to go out and take a look at the sky.
@@ -1547,7 +1553,13 @@ Yeah.
 Larry King realized that there was something going on and had the courage to go against the government, actually.
 
 [01:51:03] Art Bell:  
-Yeah, completely. I mean, he set up a desk out in the middle of the no man's land out near where I live here, Area 51, and did a program there in the middle of the night. I so he. Yeah, he did right. Yeah, he's done a lot on this since he's got a whole new attitude. I guarantee you. Listen, more about your abduction experience. You write that you want to talk about the state police a little bit. That there maybe might have been witnesses to what happened to you.
+Yeah, completely. I mean, he set up a desk out in the middle of the no man's land out near where I live here, Area 51, and did a program there in the middle of the night. I so he. Yeah, he did right. Yeah, he's done a lot on this since he's got a whole new attitude. I guarantee you. Listen, more about your abduction experience. You write that you want to talk about the state police a little bit. That there may-
+
+[01:51:28] Whitley Strieber:  
+Yeah.
+
+[01:51:29] Art Bell:  
+Might have been witnesses to what happened to you.
 
 [01:51:31] Whitley Strieber:  
 Well, there was a witness, two witnesses actually, and I they didn't come forward until a year later. They were friends, in fact, very close friends. I at the time I haven't seen them in years, but we were quite close for a while, and back in those days. And I, he was a state policeman, and he and his wife were riding home that same night from a party, and they were about a mile and a half from our houses, passing a field, and he noticed what appeared to him to be a dirigible in the field. It was well after midnight, and he was concerned, you know, because there should obviously not be a dirigible around at that time.
@@ -2408,7 +2420,13 @@ I was out watching the Leonid meteor shower a few years ago, and I saw just that
 Well, it's a good say, Whitley. There is something apparently like that, or what?
 
 [02:45:12] Whitley Strieber:  
-Well, I didn't know about the satellite, but of course the in this particular case, in the case in British Columbia, these lights became much larger and eventually were virtually right at ground levels. So it certainly wasn't a satellite in that case. I would not be comfortable if I saw three stars moving, because that to me means the Grays. That's how they show up very often.
+Well, I didn't know about the satellite, but of course the in this particular case, in the case in British Columbia, these lights became much larger and eventually were virtually right at ground levels. So it certainly wasn't a satellite in that case. I would not be comfortable if I saw three stars-
+
+[02:45:40] Art Bell:  
+Moving in unison.
+
+[02:45:41] Whitley Strieber:  
+Moving, because that to me means the Grays. That's how they show up very often.
 
 [02:45:47] Art Bell:  
 The only sighting I've ever had, of course, is of a triangle, and damn, it was close. Let's see if I can squeeze one more in. First-time caller line, you're on the air with Whitley Strieber. Hello.

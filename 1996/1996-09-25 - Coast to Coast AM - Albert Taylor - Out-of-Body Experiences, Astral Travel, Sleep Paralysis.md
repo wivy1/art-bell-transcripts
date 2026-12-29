@@ -202,16 +202,25 @@ All right.
 A lot of other times during the paralysis, people feel like they're falling backwards or falling through the bed, and sometimes that that causes people to catch themselves and actually wake up out of this paralysis.
 
 [00:21:25] Art Bell:  
-In a start,
+In a start. Kind of like that.
 
 [00:21:26] Albert Taylor:  
-Kind of exactly,
+Exactly.
 
 [00:21:27] Art Bell:  
+Yeah.
+
+[00:21:27] Albert Taylor:  
 Exactly.
 
 [00:21:28] Art Bell:  
-That's happened to me. Yeah. Oh yes, that has happened.
+That's happened to me.
+
+[00:21:29] Albert Taylor:  
+Yeah.
+
+[00:21:30] Art Bell:  
+Oh yes, that has happened.
 
 [00:21:31] Albert Taylor:  
 I would imagine. You know, I've been touring all up and down California on a book tour, and I ask this question all the time. The first thing I ask is, "Has anyone felt paralyzed at night?" And you would be surprised that I would say at least 40% of the audience raise their hands.
@@ -1582,7 +1591,19 @@ As a matter of fact, the best thing to do is try to get rid of all your fears. W
 I was absolutely afraid to go back to sleep last night, and as a matter of fact, I stayed up all morning and slept through all of my classes. But yeah, I stayed up all night. And but after listening, you know, to the show so far, it's a bit comforting, and I think I will go to sleep tonight, and I'm almost looking forward to it happening again, just so that I have the opportunity to let myself go further than I did last night.
 
 [02:17:21] Albert Taylor:  
-I tell you, after a while, you will look forward. You will look for the paralysis. You will want to have it because it's a wonderful, wonderful thing. But this is. Let me. I wanted to say something before we broke last break, Art. Yes, sir. And that was about. See, a lot of people have this paralysis, and not everybody wants to have an OBE. Some people just want to get out of the paralysis. I have a cousin who I found. I was searching for people who were having paralysis.
+I tell you, after a while, you will look forward. You will look for the paralysis. You will want to have it because it's a wonderful, wonderful thing.
+
+[02:17:29] Art Bell:  
+Yeah.
+
+[02:17:29] Albert Taylor:  
+But this is. Let me. I wanted to say something before we broke last break, Art.
+
+[02:17:32] Art Bell:  
+Yes, sir.
+
+[02:17:33] Albert Taylor:  
+And that was about. See, a lot of people have this paralysis, and not everybody wants to have an OBE. Some people just want to get out of the paralysis. I have a cousin who I found. I was searching for people who were having paralysis.
 
 [02:17:45] Art Bell:  
 All right, good, good, good. Let me try that angle. Suppose I'm. I like that. Suppose I'm having paralysis and I want out. How do I come out?
@@ -2053,7 +2074,13 @@ I would say you could meet evil. You know that you can use that word. I would sa
 How do you discern the difference between the deceased traveling about and other OBEs?
 
 [03:06:00] Albert Taylor:  
-And that's kind of interesting. And it's not something that I would say. Okay, you know, look for the red light on the forehead or something like that. Right. It's not like that. You know things that you don't know in the physical. You're open to understanding and thought forms and under and experiences that are almost indescribable. It's very indescribable. It's very difficult to tell you how you get this knowing, but you do understand what is what. You or at least you get an inkling of what is what. And through that knowing, I'd say that that will enable you to deal with the situation accordingly.
+And that's kind of interesting. And it's not something that I would say. Okay, you know, look for the red light on the forehead or something like that.
+
+[03:06:09] Art Bell:  
+Right.
+
+[03:06:10] Albert Taylor:  
+It's not like that. You know things that you don't know in the physical. You're open to understanding and thought forms and under and experiences that are almost indescribable. It's very indescribable. It's very difficult to tell you how you get this knowing, but you do understand what is what. You or at least you get an inkling of what is what. And through that knowing, I'd say that that will enable you to deal with the situation accordingly.
 
 [03:06:40] Art Bell:  
 So it's not like they're wearing a little label.

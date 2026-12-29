@@ -1748,7 +1748,13 @@ Maybe a little longer. I've been listening to stuff you guys talk to on there an
 Sir, we've got very limited amount of time here.
 
 [02:43:08] Caller 15 (Bud):  
-The voices of the ghosts and all that. Right. I've never witnessed any of this stuff.
+The voices of the ghosts and all that.
+
+[02:43:09] Art Bell:  
+Right.
+
+[02:43:10] Caller 15 (Bud):  
+I've never witnessed any of this stuff.
 
 [02:43:12] Art Bell:  
 Oh well.

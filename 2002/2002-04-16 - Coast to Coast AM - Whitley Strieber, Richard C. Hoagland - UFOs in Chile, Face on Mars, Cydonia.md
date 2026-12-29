@@ -749,7 +749,13 @@ Oh, you're right. All right, listen. Okay. We are out of time. You and I need to
 I'll keep you up.
 
 [00:51:23] Art Bell:  
-Okay. Good. Thank you. Take care. The minute you hear about that, 24 people, huh? My my. All right. Well, there are new pictures of the face on Mars and the Cydonia region. Who best to talk about them? He who comes next, Richard C. Hoagland. Right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter.
+Okay. Good.
+
+[00:51:24] Whitley Strieber:  
+Bye-bye.
+
+[00:51:24] Art Bell:  
+Thank you. Take care. The minute you hear about that, 24 people, huh? My my. All right. Well, there are new pictures of the face on Mars and the Cydonia region. Who best to talk about them? He who comes next, Richard C. Hoagland. Right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter.
 
 [00:53:45] Jason Walker:  
 Radio Network News. I'm Jason Walker. Secretary of State Colin Powell says he wants to bring about an informal ceasefire in the Middle East before leaving the region this week.
@@ -2108,7 +2114,7 @@ Okay.
 It's very clear.
 
 [02:19:23] Richard C. Hoagland:  
-All right. One of the guys looking at the new image, a guy named Robert Harrison at a site called Cydonia Quest, sent us an email over the weekend saying, "You know, if you look at this in another way, the geometry is turned to the south as opposed to the north." And I looked and I looked and I thought, "Well, he's looking at something." So then, if you scroll further down, you'll see a GIF animation series we put together called "The D&M from a New Perspective." All right, and all we've done is to take the normal view and rotate it by, I think it was 28 degrees from the way the shot was taken on the surface.
+All right. One of the guys looking at the new image, a guy named Robert Harrison at a site called Cydonia Quest, sent us an email over the weekend saying, "You know, if you look at this in another way, the geometry is turned to the south as opposed to the north." And I looked and I looked and I thought, "Well, he's looking at something." So then, if you scroll further down, you'll see a GIF animation series we put together called "The D&M from a New Perspective." All right, and all we've done is to take the normal view and rotate it by, I think it was 28 degrees from the way the shot was taken on the surface of Mars.
 
 [02:20:03] Art Bell:  
 Right, right.

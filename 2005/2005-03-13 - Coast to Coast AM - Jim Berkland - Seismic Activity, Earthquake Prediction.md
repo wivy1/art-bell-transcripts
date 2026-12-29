@@ -1564,7 +1564,13 @@ Well, I was about to say, "Is it a piling on of ridicule, just sort of piling on
 Well, back in I mentioned I missed that first one in April of 1976, the first time I went public, and said, "Call me back in October," and as long as I missed, there was no problem. But then when I hit a double header on the first day of my October window on the day of the eclipse, that's when heavy hitters came in,
 
 [01:59:15] Art Bell:  
-Yeah, I can see that. Of course, in other words, if you miss, you just sink to the back of the you know, and then out from sight altogether. But if you hit, then you become a target.
+Yeah, I can see that. Of course, in other words, if you miss, you just sink to the back of the-
+
+[01:59:20] Jim Berkland:  
+Yeah. Sure.
+
+[01:59:21] Art Bell:  
+You know, and then out from sight altogether. But if you hit, then you become a target.
 
 [01:59:27] Jim Berkland:  
 Very much so. And then in 1990, I was written up in the Wall Street Journal, and of course they went to USGS for comments, and one of the geologists said, "We've known this fellow for his entire career, and he's been nothing but a clown." Now I'm listed in Who's Who in America and Who's Who in Science and Technology, and a bunch of other Who's Whos, and I'm a fellow in the Geological Society of America and a member of the Association of Engineering Geologists and Earthquake Engineering Research Institute, and on and on and on. And so I'm not a clown at all, and I. But that was a little too much. Well, I was still a county geologist, and they're demeaning me like that, so I went to Pete McCloskey, an attorney, and he wrote them a letter, and they got off my back. It cost me a bundle, but it was worth it.

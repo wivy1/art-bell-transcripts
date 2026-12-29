@@ -1184,13 +1184,25 @@ What? No, no, wait a minute.
 Okay.
 
 [01:10:28] Art Bell:  
-Let's begin at the beginning. You're talking about San Diego and New York, and you're also talking about the speed of light, because that's essentially pretty close to how fast you're going. Now, to go to somebody 1,500 light years away, at the speed of light, about the same speed you're talking now, would take 1,500 years. Yes.
+Let's begin at the beginning. You're talking about San Diego and New York, and you're also talking about the speed of light, because that's essentially pretty close to how fast you're going.
+
+[01:10:41] Caller 14 (Kurt):  
+Right.
+
+[01:10:42] Art Bell:  
+Now, to go to somebody 1,500 light years away,
+
+[01:10:47] Caller 14 (Kurt):  
+Right.
+
+[01:10:47] Art Bell:  
+at the speed of light, about the same speed you're talking now, would take 1,500 years. Yes.
 
 [01:10:55] Caller 14 (Kurt):  
 Well, but
 
 [01:10:56] Art Bell:  
-Yes,
+Yes, it would.
 
 [01:10:56] Caller 14 (Kurt):  
 Why can I speak with somebody in New York instant, and it be
@@ -1567,7 +1579,13 @@ Ah, yes, of course I am.
 Would you? I was thinking maybe you could have either Preston Nichols or maybe Peter Moon on the show.
 
 [01:30:32] Art Bell:  
-Well, I've had Preston in the past, and I've had a number of people actually that had to do with the project. They're all getting on up there, as am I. But yes, I will look into it.
+Well, I've had Preston in the past,
+
+[01:30:35] Caller 19 (Phil):  
+Okay.
+
+[01:30:35] Art Bell:  
+and I've had a number of people actually that had to do with the project. They're all getting on up there, as am I. But yes, I will look into it.
 
 [01:30:45] Caller 19 (Phil):  
 I literally just gone through all the Peter Moon books.
@@ -1926,7 +1944,19 @@ Well, I mean, I'm not disagreeing with you there. I'm just saying that I think t
 I do see where you're going. It's interesting.
 
 [01:44:03] Caller 23:  
-But I also think that technology for paranormal investigations will be a lot better. I mean, every year they're coming with better technology for that area, and the show name that I a name that I always thought would be simple, but it would be good as because your show is Midnight in the Desert. I always thought Ghosts in the Desert would be it's simple, but it would be good. But I like Dead Air as well.
+But I also think that technology for paranormal investigations will be a lot better. I mean, every year they're coming with better
+
+[01:44:11] Art Bell:  
+That's right.
+
+[01:44:11] Caller 23:  
+technology for that area.
+
+[01:44:13] Art Bell:  
+Mm-hmm.
+
+[01:44:14] Caller 23:  
+And the show name that I- a name that I always thought would be simple, but it would be good as because your show is Midnight in the Desert. I always thought Ghosts in the Desert would be it's simple, but it would be good. But I like Dead Air as well.
 
 [01:44:30] Art Bell:  
 All right, yeah, I think that's a little pedestrian. Ghosts in the Desert. If I were actually doing a show from a graveyard, then obviously Midnight in the Graveyard would be the clear and easy choice. Getting me into a graveyard, not so much. All right, so zillions of people calling. I'm going to try and go back and forth, maybe Skype to phone that kind of thing. Hello there, I believe it's Damon. Hello, Damon.

@@ -2141,10 +2141,10 @@ That's a fact.
 We always get on the phone and just have a great time. Just it's also so great too because all your listeners are, you know, they're so intelligent, and you just got the you have absolutely the best audience in the world.
 
 [02:57:09] Art Bell:  
-We do have a good audience. East of the Rockies, you're on the air with Sean David Morton.
+We do have a good audience. East of the Rockies, you're on the air with Sean David Morton. Hello.
 
 [02:57:13] Caller 18:  
-Hello. Yes, hello. The reason you have the best audience is because you have the best show.
+Yes, hello. The reason you have the best audience is because you have the best show.
 
 [02:57:18] Art Bell:  
 Well, that's kind. Where are you?

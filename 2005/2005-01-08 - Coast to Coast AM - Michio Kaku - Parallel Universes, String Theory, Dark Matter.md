@@ -636,7 +636,13 @@ Light and matter are stuck on each sheet of paper.
 Uh huh.
 
 [00:59:56] Michio Kaku:  
-Gravity freely goes between these universes because gravity is the warping of space, and therefore, by looking for invisible matter, we should see the outlines of objects in a shadow world. And the Hubble Space Telescope has given us beautiful, gorgeous maps of dark matter. And so, one theory is that dark matter is the presence of shadow matter, dark matter existing just above us.
+Gravity freely goes between these universes because gravity is the warping of space, and therefore, by looking for invisible matter, we should see the outlines, the outlines of objects in a shadow world.
+
+[01:00:08] Art Bell:  
+Mm-hmm.
+
+[01:00:09] Michio Kaku:  
+And the Hubble Space Telescope has given us beautiful, gorgeous maps of dark matter. And so, one theory is that dark matter is the presence of shadow matter, dark matter existing just above us.
 
 [01:00:23] Art Bell:  
 Shadow matter. So, in other words, this would be something you could conceivably, theoretically, I guess I have to say, you could theoretically see it. Only we haven't yet.

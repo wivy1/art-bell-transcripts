@@ -2565,10 +2565,16 @@ Her?
 Her. We saw her. She was looking for the spirit of her husband.
 
 [02:11:35] Art Bell:  
-Uh huh. And. Oh man.
+Uh huh.
+
+[02:11:36] Caller 28 (Mike):  
+And-
+
+[02:11:37] Art Bell:  
+Oh man.
 
 [02:11:38] Caller 28 (Mike):  
-If old man is right.
+It- "Oh man" is right.
 
 [02:11:40] Art Bell:  
 I mean, that's to me, that's going too far to have a truly frightening experience.

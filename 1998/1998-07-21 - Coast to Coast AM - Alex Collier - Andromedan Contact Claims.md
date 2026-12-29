@@ -1198,7 +1198,13 @@ Yes, sir. The guy in Beaverton is correct.
 Huh.
 
 [01:40:19] Alex Collier:  
-Hey, I wanted to read something. I once asked Vissaeus what the definition of what our future was going to be as a race. As I started to learn more and more about our history and who you know they perceive us to be. And Art, this was his response.
+Hey, I wanted to read something. I once asked Vissaeus what the definition of what our future was going to be as a race. As I started to learn more and more about our history and who you know they perceive us to be.
+
+[01:40:36] Art Bell:  
+Mm-hmm.
+
+[01:40:36] Alex Collier:  
+And Art, this was his response.
 
 [01:40:38] Art Bell:  
 Okay,
@@ -1477,7 +1483,13 @@ Okay,
 As it goes along.
 
 [01:56:30] Art Bell:  
-I see events, as I mentioned, spiraling out of control. I take it your view is that you said contact is imminent. Contact is close, and that before we fall off into the abyss, there will be intervention on their part.
+I see events, as I mentioned, spiraling out of control. I take it your view is that you said contact is imminent. Contact is close,
+
+[01:56:41] Alex Collier:  
+Yes.
+
+[01:56:41] Art Bell:  
+and that before we fall off into the abyss, there will be intervention on their part.
 
 [01:56:49] Alex Collier:  
 There already has been, Art.
@@ -2248,13 +2260,22 @@ I thought you just want to sit down and write this down. Whatever you're getting
 Yeah, that's what I was told by a psychic. I should be writing down a lot of this information, and I had a feeling it was just an inch of the truth. And what I'm finding is there's a lot of inch of the truth out there, and it's just a matter of putting the big puzzle together.
 
 [02:48:01] Alex Collier:  
-It's our time. Yeah, definitely. Our time is a race to put the pieces together.
+It's our time.
+
+[02:48:02] Caller 13 (Cynthia):  
+Yeah.
+
+[02:48:02] Alex Collier:  
+Definitely our time as a race to put the pieces together.
 
 [02:48:05] Caller 13 (Cynthia):  
-Yeah, definitely. Okay, I appreciate the information. Thank you.
+Yeah, definitely. Okay, I appreciate the information.
 
-[02:48:09] Art Bell:  
-Thank you very much for the call and take care. Wildcard line, you're on the air with Alex Collier. Hi.
+[02:48:08] Alex Collier:  
+You're welcome.
+
+[02:48:08] Art Bell:  
+Thank you. Thank you very much for the call and take care. Wildcard line, you're on the air with Alex Collier. Hi.
 
 [02:48:14] Caller 14 (Brad):  
 Hi, this is Brad in San Francisco.

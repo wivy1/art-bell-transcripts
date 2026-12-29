@@ -334,10 +334,10 @@ this weekend. That bothers me.
 Yeah, and you know what? And a weird, maybe Hoaglandish conspiracy thing. I kind of wonder about Shoemaker's early demise in all this too.
 
 [00:24:30] Art Bell:  
-Oh, really? Oh, really?
+Oh, oh really?
 
-[00:24:31] Caller 4:  
-Way out there.
+[00:24:30] Caller 4:  
+I know that's way out there.
 
 [00:24:32] Art Bell:  
 That is way out there.

@@ -711,7 +711,13 @@ No sound.
 No sound. That's what was most fascinating,
 
 [00:55:39] Art Bell:  
-Right. So then, either we have to have a lighter-than-air vehicle, or we have to have something which is evading normal gravity. And then this item, this craft, then I guess passed by, and then you also, then I guess saw USAF, you know, Air Force jet fighters take after this thing.
+Right. So then, either we have to have a lighter-than-air vehicle, or we have to have something which is evading normal gravity.
+
+[00:55:50] Sue Watson:  
+Right.
+
+[00:55:51] Art Bell:  
+And then this item, this craft, then I guess passed by, and then you also, then I guess saw USAF, you know, Air Force jet fighters take after this thing.
 
 [00:56:04] Sue Watson:  
 I think other witnesses saw that. I saw. I did not see that. I actually saw a very strange sight from the front of the right of the vehicle, and that was a laser that kind of went down toward the middle of the city, which I thought was just it. Just kind of went. I kind of screamed when it happened. Oh my gosh! Did you see that? I was not the one actually that saw the aircraft.

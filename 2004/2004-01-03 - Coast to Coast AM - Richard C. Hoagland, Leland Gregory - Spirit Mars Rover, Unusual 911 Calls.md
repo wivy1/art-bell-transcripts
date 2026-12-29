@@ -2207,10 +2207,13 @@ You know, I heard that. You know that that cop was playing him all the way.
 Oh yeah.
 
 [01:31:05] Art Bell:  
-I mean, playing him all the way. He knew he had one on his hands, and he just played that perfectly with him.
+I mean, playing him all the way. He knew he had one on his hands, and he just, he just played that perfectly.
 
-[01:31:11] Leland Gregory:  
-Yeah, yeah.
+[01:31:10] Leland Gregory:  
+He was just having fun with him, yeah.
+
+[01:31:11] Art Bell:  
+Yeah.
 
 [01:31:12] Leland Gregory:  
 And it's so funny because the guy sounds like Cliff Clavin.
@@ -2219,10 +2222,16 @@ And it's so funny because the guy sounds like Cliff Clavin.
 He knew he had...
 
 [01:31:16] Leland Gregory:  
-[unclear: a help you with this?]
+Can I help you with this, sir?
 
 [01:31:17] Art Bell:  
-Yeah. He knew he had a classic on his hands. Yeah, you could actually hear him playing it.
+Yeah. Well, he knew he had a classic on his hands.
+
+[01:31:19] Leland Gregory:  
+Yeah.
+
+[01:31:19] Art Bell:  
+You could actually hear him playing it.
 
 [01:31:22] Leland Gregory:  
 Well, that one is actually in Maine. That is used in police training.

@@ -2146,7 +2146,19 @@ How so?
 It's just something I'm noticing. When you were interviewing Harry Browne, you didn't ask him where he lived, and the gentleman that was talking about that.
 
 [02:20:20] Art Bell:  
-Excuse me, in Emmanuel McLittle's a bio which he sent to me, it specifies where he lives. So I didn't have to ask. It is part of the story.
+Excuse me, in Emmanuel McLittle's a bio which he sent to me,
+
+[02:20:27] Caller 13:  
+Uh-huh.
+
+[02:20:27] Art Bell:  
+It specifies where he lives.
+
+[02:20:30] Caller 13:  
+Uh-huh.
+
+[02:20:31] Art Bell:  
+So I didn't have to ask. It is part of the story.
 
 [02:20:36] Emmanuel McLittle:  
 Speaking about the apparent fixation.

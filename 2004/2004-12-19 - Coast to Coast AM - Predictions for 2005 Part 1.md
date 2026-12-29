@@ -1121,7 +1121,13 @@ Oh.
 However they say that. Merry Christmas, to say the least.
 
 [00:55:27] Art Bell:  
-Yes, thank you. Listen, before you make your prediction, since you're a Canadian, how much chance do you think there is that Canadian people will rise as one and beg to become U.S. citizens?
+Yes, thank you.
+
+[00:55:28] Caller 19:  
+My prediction-
+
+[00:55:29] Art Bell:  
+Listen, did you- before you make your prediction, since you're a Canadian, how much chance do you think there is that Canadian people will rise as one and beg to become U.S. citizens?
 
 [00:55:40] Caller 19:  
 That will never happen. Let me tell you something about the Canadian population.
@@ -1223,7 +1229,7 @@ I know that. Not wishful thinking. Tony Blair actually came out and apologized. 
 Yes.
 
 [00:59:25] Art Bell:  
-So you, but you think it's now going to lead to a reversal of positions, and he's going to pull?
+So you, but you think it's now going to lead to a reversal of positions, and he's going to pull troops out?
 
 [00:59:32] Caller 20 (Annie):  
 Yes, I really, really think he's seriously troubled. I really feel it.
@@ -1713,7 +1719,7 @@ I believe that my prediction is that aliens are not real, that they're really li
 Wait, wait, wait! Now, what we're after here is predictions. So, are you predicting that in the year 2005, aliens will be proven to be not real?
 
 [01:30:16] Caller 30 (David):  
-Not real, but not that they're not aliens, but they're either like a werewolf type creature.
+Not real, but not that they're not aliens, but they're either like a werewolf type creature, a vampire.
 
 [01:30:22] Art Bell:  
 I heard that, but are you predicting all of this will be discovered in 2005?

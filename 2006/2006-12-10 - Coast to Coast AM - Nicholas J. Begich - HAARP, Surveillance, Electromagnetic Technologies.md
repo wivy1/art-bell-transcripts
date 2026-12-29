@@ -822,8 +822,17 @@ Hi, so pleased to be on with you, Art. I've been listening to you for years, and
 [02:33:43] Unknown Speaker 1:  
 [unclear] for a minute, please.
 
+[02:33:43] Caller 18 (Jim):  
+Had to re-
+
 [02:33:45] Art Bell:  
-Okay. I guess we've got a two-way radio going on in the background there.
+Okay.
+
+[02:33:46] Caller 18 (Jim):  
+Had to respond-
+
+[02:33:46] Art Bell:  
+I guess we've got a two-way radio going on in the background there.
 
 [02:33:50] Caller 18 (Jim):  
 It's off. Had to respond to your talk about the founders when they were faced with the threat from pirates. They sent our marines over to the shores of Tripoli, and I believe they would be totally in favor of defending our country against terrorism the way it's being done.

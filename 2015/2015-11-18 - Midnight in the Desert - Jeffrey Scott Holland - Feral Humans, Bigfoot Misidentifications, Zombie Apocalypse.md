@@ -1237,7 +1237,7 @@ Well, a lot of people would say I would rather be dead than be faced with what t
 What can I say?
 
 [01:32:21] Art Bell:  
-Yeah, I know. Eureka, California. Hello, you're with us at the moment. Hello, Eureka. Going once, going twice, and gone like the wind. Nevada, you're on the air. Hello.
+Yeah, I know. Eureka, California. Hello, you're with us at the moment. Hello, Eureka. Going once, going twice, and gone like the wind. Pahrump, Nevada, you're on the air. Hello.
 
 [01:32:37] Caller 9:  
 Yes.

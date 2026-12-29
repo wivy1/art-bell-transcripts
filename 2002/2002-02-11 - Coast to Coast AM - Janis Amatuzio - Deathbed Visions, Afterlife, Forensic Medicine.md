@@ -1083,7 +1083,13 @@ Really,
 And unbelievable as it was to this physician, four years later there was not a tumor in his lung.
 
 [01:49:19] Art Bell:  
-Really, really, you have I mean when you hear that sort of thing, my father passed of melanoma, which got to his lungs just a couple of years ago, and it's unrelenting. It's just it's a horrible disease. There's no question about it. And I just how can you explain to me, doctor, how that can happen? How these things that we hear about that we call miracles can occur? How can you have melanoma and have tumors in your lungs
+Really, really, you have I mean when you hear that sort of thing, my father passed of melanoma, which got to his lungs just a couple of years ago, and-
+
+[01:49:35] Janis Amatuzio:  
+So sorry.
+
+[01:49:36] Art Bell:  
+It's unrelenting. It's just it's a horrible disease. There's no question about it. And I just how can you explain to me, doctor, how that can happen? How these things that we hear about that we call miracles can occur? How can you have melanoma and have tumors in your lungs
 
 [01:50:01] Janis Amatuzio:  
 And have them regress

@@ -989,7 +989,13 @@ I am telling you that that is what we have derived from our work, and using that
 So you think it fits the description?
 
 [01:17:20] Edward A. Dames:  
-Yes, I do, and I think that that's what's coming down. And I've talked last show that we did about the false prophet. The false prophet is not born of a woman. The false prophet in Revelation convinces the majority of people to follow what is called the Antichrist. The false prophet is television.
+Yes, I do, and I think that that's what's coming down. And I've talked last show that we did about the false prophet.
+
+[01:17:30] Art Bell:  
+Yes.
+
+[01:17:30] Edward A. Dames:  
+The false prophet is not born of a woman. The false prophet in Revelation convinces the majority of people to follow what is called the Antichrist. The false prophet is television.
 
 [01:17:43] Art Bell:  
 I remember that. Yes, the false prophet is television.
@@ -1982,7 +1988,13 @@ And second, has Major Ed ever remote viewed the Flight 800?
 All right, both good questions. With respect to the recent crop circles, it does seem to me you looked at that phenomena at one point. There were some spectacular recent ones, Ed, which I'm sure you know about. How would you answer that?
 
 [02:25:11] Edward A. Dames:  
-Two phenomena, enigmatic phenomena that my team members, my students, my team members, and myself have never been able to really understand have been animal mutilations and crop circles. They are extremely fascinating, but I'm sorry to say that I do not understand them. And you know, there's lots of mysteries in time and space, and I don't expect who wants to know everything. These are two things I don't understand. We have a plethora of information, but it's not coming together in any recognizable pattern.
+Two phenomena, enigmatic phenomena that my team members, my students, my team members, and myself have never been able to really understand have been animal mutilations and crop circles.
+
+[02:25:28] Art Bell:  
+Mm-hmm.
+
+[02:25:28] Edward A. Dames:  
+They are extremely fascinating, but I'm sorry to say that I do not understand them. And you know, there's lots of mysteries in time and space, and I don't expect who wants to know everything. These are two things I don't understand. We have a plethora of information, but it's not coming together in any recognizable pattern.
 
 [02:25:47] Art Bell:  
 All right. When the whole world was saying that they were certain that Flight 800 was shot from the sky, you did in fact remote view what had happened to Flight 800, and boy, you hit that one on the head. I remember that. You want to tell everybody?

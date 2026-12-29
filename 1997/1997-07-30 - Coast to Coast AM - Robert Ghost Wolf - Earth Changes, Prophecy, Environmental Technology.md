@@ -1086,10 +1086,16 @@ I think that we've forgotten a very simple message in our evolutionary process, 
 Okay.
 
 [02:49:43] Robert Ghost Wolf:  
-So it can create something new, and you can create the energy and the vibration of perfect health. You can do this. If you don't want to listen to Robert Ghost Wolf, you can read a book by Deepak Chopra. He'll talk about the same thing. Disease comes from an attitude or a lack of attitude.
+So it can create something new, and you can create the energy and the vibration of perfect health. You can do this. If you don't want to listen to Robert Ghost Wolf, you can read a book by Deepak Chopra. He'll talk about the same thing.
+
+[02:49:57] Caller 5 (Yolene):  
+Mm-hmm.
+
+[02:49:58] Robert Ghost Wolf:  
+Disease comes from an attitude or a lack of attitude.
 
 [02:50:03] Caller 5 (Yolene):  
-And though we've abused it over our attitude, we've abused over the centuries and got really negative. You know.
+Mm-hmm. And though we've abused it over- our attitudes we've abused over the centuries and got really negative. You know.
 
 [02:50:14] Robert Ghost Wolf:  
 We're called the children of the sun, and the dream has been perpetuated. Now there are many prophecies that it would seem were supposed to happen 10 years ago, but they did not happen, and a lot of people became despondent. But what people are starting to experience now is that these prophecies are in fact coming to be, they're coming to pass. So we've been given a window. We've been given a window to get our act together, so to speak.

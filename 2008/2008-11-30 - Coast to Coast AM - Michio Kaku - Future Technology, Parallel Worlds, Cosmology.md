@@ -407,7 +407,13 @@ Yeah, the story I think is probably bogus, but the idea itself is now being seri
 That's what it says here: 80%. And I, you know, in Jurassic Park, I think they filled in with frog DNA. Correct.
 
 [01:05:58] Michio Kaku:  
-That's right. Here, it turns out that we previously were looking at the bones of mammoths, but now we found that most of the DNA is in the hair. So, looking at the hair of the mammoth, they've been able to reconstruct huge chunks of the DNA of the mammoth. In the past, they only would get a letter here, a letter there. It's like trying to reconstruct Shakespeare, knowing only "to be or not to be." But now we have, you know, chapter and verse of Shakespeare pouring out of the hair DNA from the mammoth, and that has tempted some people to claim that at some point they may be able to construct enough of it to inject it into the cell of an ordinary elephant, remove the nucleus, put this DNA in instead, and then have an ordinary elephant give birth to a baby mammoth. That's the logic there, and it's not as far-fetched as it sounds because of the fact that a breakthrough was made by analyzing the hair of the mammoth and extracting huge chunks of their genome. In fact, the Neanderthal now, large portions of the Neanderthal DNA have now also been reconstructed using similar techniques, and some people are seriously thinking about resurrecting the Neanderthal.
+That's right. Here, it turns out that we previously were looking at the bones of mammoths, but now we found that most of the DNA is in the hair. So, looking at the hair of the mammoth, they've been able to reconstruct huge chunks of the DNA of the mammoth. In the past, they only would get a letter here, a letter there. It's like trying to reconstruct Shakespeare, knowing only "to be or not to be." But now we have, you know, chapter and verse of Shakespeare pouring out of the hair DNA from the mammoth,
+
+[01:06:32] Art Bell:  
+Wow.
+
+[01:06:32] Michio Kaku:  
+and that has tempted some people to claim that at some point they may be able to construct enough of it to inject it into the cell of an ordinary elephant, remove the nucleus, put this DNA in instead, and then have an ordinary elephant give birth to a baby mammoth. That's the logic there, and it's not as far-fetched as it sounds because of the fact that a breakthrough was made by analyzing the hair of the mammoth and extracting huge chunks of their genome. In fact, the Neanderthal now, large portions of the Neanderthal DNA have now also been reconstructed using similar techniques, and some people are seriously thinking about resurrecting the Neanderthal.
 
 [01:07:19] Art Bell:  
 Really?

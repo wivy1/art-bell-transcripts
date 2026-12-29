@@ -146,7 +146,7 @@ That would interfere with this process. So we want to keep the new remote viewer
 In the beginning, what kind of targets was the military interested in, or is that something you still cannot speak about?
 
 [00:13:18] Edward A. Dames:  
-We were interested almost exclusively in strategic weapons, very high level targets, and to some degree China, and mostly our targets were what's inside that building because at that time our technologies, our advanced technologies and exotic technologies were not good enough to see. I use that term mostly inside of buildings, either from space or from somewhere else.
+We were interested almost exclusively in strategic weapons, very high level targets, and mostly Russia, to some degree China, and mostly our targets were what's inside that building because at that time our technologies, our advanced technologies and exotic technologies were not good enough to see. I use that term mostly inside of buildings, either from space or from somewhere else.
 
 [00:13:51] Art Bell:  
 Matter of curiosity, Ed. During the program itself, when you would give, let's say, the military hierarchy an answer to what's inside that building, would they have enough confidence in what you said to dispatch human assets who might be at risk physically at risk to retrieve or to blow up or whatever, what's- what you have said is in that building. Did they have that kind of confidence in you?

@@ -741,7 +741,13 @@ Yes, I mean, there's a lot of stuff. I think that the water may, in fact, be the
 Oh, by the way, while we're on the subject of the ocean, pretty much if you take a look, the North Pole is melting. Oh, literally, literally, the North Pole is melting. It's changing the salinity of the water near it, and you know, if water is such a big factor as we think it is, I'm sorry, if water is as big a factor as we think it is, then surely ice at the north, entire part of the world changing into water, is going to be significant.
 
 [01:42:51] Stephan A. Schwartz:  
-It's going to be a huge effect. It's causing a change in the pH of the water. It's going to raise the water. It's going to dilute. Part of the result of diluting the salinity of the water is the breakdown of the world ocean current that carries, for instance, warm water up along France and England and Scotland. And they may experience in the in this era of coming global warming, they may get warmer, and then if this current breaks down, they will suddenly get much colder. This the breaking up of the Larsen B ice shelf, for instance, which occurred in 2002, was a chunk of ice as big as Rhode Island.
+It's going to be a huge effect. It's causing a change in the pH of the water. It's going to raise the water. It's going to dilute. Part of the result of diluting the salinity of the water is the breakdown of the world ocean current that carries, for instance, warm water up along France and England and Scotland.
+
+[01:43:15] Art Bell:  
+That's right.
+
+[01:43:16] Stephan A. Schwartz:  
+And they may experience in the in this era of coming global warming, they may get warmer, and then if this current breaks down, they will suddenly get much colder. This the breaking up of the Larsen B ice shelf, for instance, which occurred in 2002, was a chunk of ice as big as Rhode Island.
 
 [01:43:38] Art Bell:  
 I know they thought it would go very slowly. It went all at once.
@@ -1143,7 +1149,19 @@ Pfiesteria. Okay, that's it happened in red in North Carolina. It caused some re
 Well, it's kind of part of the larger picture, huh?
 
 [02:24:35] Caller 17 (J.K.):  
-Well, what's happening? There's too many hogs and chickens growing in United States. There's a problem of disposing with all the manure from these animals, and they had an international conference at the University of Arkansas in Fayetteville, Arkansas, a few years ago, talking about what to do with all this chicken litter-they call it chicken manure. What to do with it? You can only use about 2 tons per acre per year, and how to dispose of it? It's getting in our water systems and causing red tide and pollution, over nitrating the water. Yeah, you have you killing the Chesapeake Bay.
+Well, what's happening? There's too many hogs and chickens growing in United States. There's a problem of disposing with all the manure
+
+[02:24:43] Art Bell:  
+That's right.
+
+[02:24:43] Caller 17 (J.K.):  
+from these animals,
+
+[02:24:44] Art Bell:  
+That's right.
+
+[02:24:44] Caller 17 (J.K.):  
+and they had an international conference at the University of Arkansas in Fayetteville, Arkansas, a few years ago, talking about what to do with all this chicken litter-they call it chicken manure. What to do with it? You can only use about 2 tons per acre per year, and how to dispose of it? It's getting in our water systems and causing red tide and pollution, over nitrating the water. Yeah, you have you killing the Chesapeake Bay.
 
 [02:25:10] Art Bell:  
 Yeah, I'm absolutely aware of it, and it's part of the bigger picture that we've been talking exactly what we've been talking about, right, Stephan?

@@ -584,7 +584,13 @@ That's not in part. That's not what I mean. I mean that the people that actually
 Oh, oh. I'm sorry. An entirely different question. Well, that depends on your view of the afterlife, I suppose. Would they know what had happened to them?
 
 [00:37:04] Caller 5:  
-Yeah. Well, yes and no. My question is, like, let's say, as morbid as it is, you're there one second, and in the next, you're gone, among hundreds of thousands of others. Let's say it's a huge calamity.
+Yeah. Well, yes and no. My question is, like, let's say, as morbid as it is, you're there one second, and in the next, you're gone, among hundreds of thousands of others. Let's say it's a-
+
+[00:37:15] Art Bell:  
+I'm with you.
+
+[00:37:16] Caller 5:  
+a huge calamity.
 
 [00:37:17] Art Bell:  
 Yeah, I'm with you. Sure.
@@ -1070,7 +1076,13 @@ Actually, I would expect that more times than not, frankly.
 Yeah, we encounter that very frequently, and if I could ever really release everything that we have to the world, you would be amazed at how much we've captured. But again, we have a lot to consider legally.
 
 [01:18:10] Art Bell:  
-Of course. Yeah. Yeah, you've got to actually get releases from people, that sort of thing.
+Of course.
+
+[01:18:11] Joshua P. Warren:  
+Yeah.
+
+[01:18:11] Art Bell:  
+Yeah, you've got to actually get releases from people, that sort of thing.
 
 [01:18:15] Joshua P. Warren:  
 Right.

@@ -964,13 +964,25 @@ You're asking me why we haven't gone back to the moon. I could give you two poss
 Okay.
 
 [00:53:28] Art Bell:  
-Number one, we found absolutely nothing of interest on the moon. It's a barren, pitted rock. Two, we found something incredibly important on the moon that would change mankind's knowledge about its own origins, and we're not ready for that information to get out yet. Which one do you choose?
+Number one, we found absolutely nothing of interest on the moon. It's a barren, pitted rock.
+
+[00:53:36] Caller 12 (Christine):  
+Mm-hmm.
+
+[00:53:37] Art Bell:  
+Two, we found something incredibly important on the moon that would change mankind's knowledge about its own origins, and we're not ready for that information to get out yet. Which one do you choose?
 
 [00:53:54] Caller 12 (Christine):  
 I think the second one.
 
 [00:53:55] Art Bell:  
-The second one. The conspiratorial version.
+The second one.
+
+[00:53:56] Caller 12 (Christine):  
+Mm-hmm.
+
+[00:53:57] Art Bell:  
+The conspiratorial version.
 
 [00:53:59] Caller 12 (Christine):  
 Yeah.
@@ -1519,7 +1531,13 @@ I don't know if we were the date from hell or if they were.
 Yeah, I imagine they might call and be telling me the same story, huh?
 
 [01:11:14] Caller 17:  
-Probably, huh? Just thought you'd like that.
+Probably, huh?
+
+[01:11:16] Art Bell:  
+Yeah.
+
+[01:11:17] Caller 17:  
+Just thought you'd like that.
 
 [01:11:19] Art Bell:  
 Yep, very interesting. Thank you, and take care. At one, I'll tell you a story. At one time in Las Vegas, they used to have a big problem with prostitution in Las Vegas. Now prostitution in some Nevada counties is perfectly legal, and they have houses of prostitution that are legal. But it is not legal in Las Vegas. It diverts people from gambling, so they don't allow it there. And the sheriff used to round up all the prostitutes in town. When they decided finally they were going to do something about it, you know, they would go up and down the strip and they would round up every single prostitute they saw or thought might be a prostitute, and they would put them in buses and they would cart them outside of town. Yeah, I mean generally here they are in hot pants or whatever they're in, and high heels and all the rest of it, and they would cart them miles and miles and miles out of town, and just make them get off the bus and walk back to Las Vegas, and that-that was their punishment. There's another part to this story that I'll have to tell you sometime. First-time caller line, actually, date from hell line. You're on the air.
@@ -4201,7 +4219,13 @@ In Santa Monica, what do you call it? Palos Verdes down there in San Pedro.
 And what are they saying caused it?
 
 [03:09:16] Caller 44 (Jeff):  
-They don't know yet, but it just knocked out the whole area. The whole area was black. And I was thinking, oh boy, this could be the first symptoms of the Y2K stuff with controllers in the power station.
+They don't know yet, but it just knocked out the whole area. The whole area was black.
+
+[03:09:22] Art Bell:  
+Mm. Mm-hmm.
+
+[03:09:23] Caller 44 (Jeff):  
+And I was thinking, oh boy, this could be the first symptoms of the Y2K stuff with controllers in the power station.
 
 [03:09:31] Art Bell:  
 You know what I think? I think that. Thank you very much for the information. I think that if this kind of stuff begins to happen, they're not going to say. They're not going to tell us the truth. They're not going to tell us that it's Y2K related. I bet you they won't tell us. A lot of that information, I'll bet you, will be held back. But you know me; I think that way. First-time caller line, you're on the air. Hi.

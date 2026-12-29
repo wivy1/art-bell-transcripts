@@ -1802,7 +1802,13 @@ Hello.
 Am I on the air?
 
 [02:15:09] Art Bell:  
-I think you are. Yeah. I hope you are. If you're not, we're in trouble.
+I think you are. Yeah.
+
+[02:15:10] Caller 3:  
+Art.
+
+[02:15:10] Art Bell:  
+I hope you are. If you're not, we're in trouble.
 
 [02:15:12] Caller 3:  
 Art, this is the best show in America. Number one.

@@ -976,10 +976,16 @@ Yeah, yeah, but it's conservatives, and at this point, the investigation has gon
 And your point is?
 
 [01:41:19] Caller 7 (Nick):  
-Well, my point is, it's my question is, how do you respond to you know the moral hypocrisy? Because again, these are the same people who wanted to ban gay people from teaching? Who wanted to exclude non-Christian religions, you know, from public venues? And at the same time, there-it's now coming out that this
+Well, my point is, it's my question is, how do you respond to you know the moral hypocrisy? Because again, these are the same people who wanted to ban gay people from teaching? Who wanted to exclude non-Christian religions, you know, from public venues? And at the same time, there-it's now coming out that this bizarre-
 
 [01:41:50] Art Bell:  
-Alleged, yes, well, there's hypocrisy all over the world. I mean, my goodness,
+Alleged that, yes. Uh-huh. Well, there's
+
+[01:41:52] Caller 7 (Nick):  
+Alleged.
+
+[01:41:53] Art Bell:  
+hypocrisy all over the world. I mean, my goodness,
 
 [01:41:56] Caller 7 (Nick):  
 It's just-it. I'm sure there's a comment on, you know, the fact that again, these are you know the squarest of the squares. These are
@@ -1457,7 +1463,13 @@ Okay.
 Our policy is that we don't know, that there's not, you know, enough evidence to prove that there is an afterlife, and since we can only assume that there is not, it's better to err in the direction that there is not, and get the most out of every breath that you have right now, today, here and now, because you don't know what's afterwards, and you don't know when it'll end.
 
 [02:16:22] Caller 16 (Barbara):  
-I see. So then you don't believe that Anton is anywhere right now? You don't think his life went on?
+I see. So
+
+[02:16:23] Art Bell:  
+Pretty, pretty clear.
+
+[02:16:24] Caller 16 (Barbara):  
+then you don't believe that Anton is anywhere right now? You don't think his life went on?
 
 [02:16:29] Blanche Barton:  
 I believe that he's represented in a lot of people who respect his philosophy, and that if we have any hope of immortality, perhaps that's all we get. I'm not sure that there's any entity that survives, any consciousness that survives.

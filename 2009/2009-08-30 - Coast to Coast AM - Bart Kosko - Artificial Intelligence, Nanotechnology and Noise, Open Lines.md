@@ -94,13 +94,19 @@ Hello. Oh, hello, sir, I thought you were recording.
 No, no, I'm not. I'm not a recording. Turn your radio off, though.
 
 [00:27:34] Caller 2:  
-Okay, I'm doing that right now. Okay.
+Okay, I'm doing that right now.
+
+[00:27:36] Art Bell:  
+Okay.
+
+[00:27:36] Caller 2:  
+Okay.
 
 [00:27:37] Art Bell:  
 Good. Okay.
 
 [00:27:39] Caller 2:  
-I didn't know if Mister Bell wanted to just talk about only the H1 flu, or if he was interested in speaking about, he was talking about his daughter looking at someone at the ceiling and waving.
+Well, I didn't know if Mister Bell wanted to just talk about only the H1 flu, or if he was interested in speaking about, he was talking about his daughter looking at someone at the ceiling and waving.
 
 [00:27:55] Art Bell:  
 Well, first of all, the temptation is to get you, but I'm I am Mr. Bell.

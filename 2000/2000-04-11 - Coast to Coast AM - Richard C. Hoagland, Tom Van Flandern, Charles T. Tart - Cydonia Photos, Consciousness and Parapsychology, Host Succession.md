@@ -884,10 +884,10 @@ That's fine with me.
 Okay, good. You said you wouldn't now go up to the seventh floor or the tenth floor of the building and jump off. Right. All right. That's your consciousness speaking, isn't it? If it isn't, then what is it?
 
 [01:21:50] Charles T. Tart:  
-That's my consciousness speaking.
+That's my consciousness speaking. Yes.
 
-[01:21:51] Art Bell:  
-Yes. Ah. Then, do we define consciousness as having enough sense not to jump off a high building, whereas in your dream you might? Is that the only way we can define it, or how else might we define it?
+[01:21:52] Art Bell:  
+Ah. Then, do we define consciousness as having enough sense not to jump off a high building, whereas in your dream you might? Is that the only way we can define it, or how else might we define it?
 
 [01:22:09] Charles T. Tart:  
 That's one of the ways we can define it, and that's a good way to define it for certain purposes. Okay. It might be easier if we talked about states of consciousness. So, for instance, suppose you had to, somebody was coming out to visit you, and somebody told you ahead of time they're drunk. Well, you'd know you don't know exactly what their mind is like, but you know something about what being drunk is like, and you treat them in a certain way.
@@ -1784,7 +1784,13 @@ Partially frightened of. Okay, they tend to think of the few scientists who come
 They do have some cause for that fear.
 
 [02:48:27] Charles T. Tart:  
-Yeah. All right. Sure.
+Yeah.
+
+[02:48:28] Art Bell:  
+All right.
+
+[02:48:28] Charles T. Tart:  
+Sure.
 
 [02:48:29] Art Bell:  
 All right.
@@ -2081,10 +2087,16 @@ Where it ends up is pretty much where we are right now.
 Yep, where we keep the price high and create a very rich criminal syndicate supplying drugs that people want. It's the truth.
 
 [03:17:49] Art Bell:  
-Wildcard line, you're on the air with Professor Tart. Hi.
+Wildcard line, you're on the air with Professor Tart. Hi. Hello.
 
 [03:17:53] Caller 2 (Alan):  
-Hello, hello, Art. Yes. First, let me say I consider it a great honor to be able to get on your program in this last month.
+Hello, Art.
+
+[03:17:54] Art Bell:  
+Yes.
+
+[03:17:55] Caller 2 (Alan):  
+First, let me say I consider it a great honor to be able to get on your program in this last month.
 
 [03:18:03] Art Bell:  
 Thank you. Where are you?
@@ -2186,19 +2198,25 @@ And that you ask for the truth a lot, Art.
 East of the Rockies, you're on the air with Dr. Tart. Hi.
 
 [03:25:51] Caller 3 (Kenny):  
-Hi. Hello.
+Hi.
 
-[03:25:52] Art Bell:  
-Hello. Yes, on the air.
+[03:25:51] Art Bell:  
+Hello.
+
+[03:25:52] Caller 3 (Kenny):  
+Hello?
+
+[03:25:53] Art Bell:  
+Yes, on the air, on the air.
 
 [03:25:54] Caller 3 (Kenny):  
-On the air. This is Kenny.
+This is Kenny.
 
 [03:25:56] Art Bell:  
-Kenny. Kenny.
+Kenny.
 
-[03:25:57] Caller 3 (Kenny):  
-Yeah.
+[03:25:56] Caller 3 (Kenny):  
+Kenny, yeah.
 
 [03:25:57] Art Bell:  
 I thought you were killed. Oh, Kenny. Okay.
@@ -2356,8 +2374,14 @@ Hi, Michael.
 [03:47:12] Caller 4 (Michael):  
 Hey. Well, I don't mean to change the subject, and by the way, the two of you are a couple of excellent ex-Lutherans.
 
+[03:47:20] Charles T. Tart:  
+Thanks.
+
 [03:47:20] Art Bell:  
-Yeah, you're right about that. Yeah, yeah.
+Yeah, you're right about that.
+
+[03:47:21] Charles T. Tart:  
+Yeah, yeah.
 
 [03:47:22] Caller 4 (Michael):  
 Well, only because you just told us in the last hour. I thought I'd bring up the topic of synchronicity.
@@ -2861,7 +2885,13 @@ Well, we don't have much time. I thought I'd run the marker. Well, that's why I'
 We'll take them. Okay, go ahead.
 
 [04:27:13] Charles T. Tart:  
-Yeah, states of consciousness are somewhat contagious. We definitely influence each other's state. Yes. Okay. Also, and sometimes you should immunize yourself against it because the other person's state leaves a lot to be desired.
+Yeah, states of consciousness are somewhat contagious. We definitely influence each other's state. Yes.
+
+[04:27:20] Caller 9:  
+Okay. Also, has anyone ever-
+
+[04:27:21] Charles T. Tart:  
+And sometimes you should immunize yourself against it because the other person's state leaves a lot to be desired.
 
 [04:27:26] Caller 9:  
 Has anyone ever did research into loop ghost activity, and find out if some of the people, the ghost, for instance, a woman is killed by a man, and this ghost reappears, this image reappears periodically. Research to see if both people are actually dead, or if maybe one of them is still in prison, and maybe this will say a lot about the spirit, the ghost, etc.

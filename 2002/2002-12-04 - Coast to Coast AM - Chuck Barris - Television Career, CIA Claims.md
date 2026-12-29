@@ -1256,7 +1256,13 @@ Maybe you were always ahead of your time. I'm sure you've thought about that a l
 Well, it's not. It's not good at all. I've always considered I consider a lot of the stuff I did being ahead of my time, but I also consider them to be failures because being ahead of your time, in my opinion, is not anything to be proud of. Being right on the money is something to be proud of. I mean, when you can do a show that's a, or a book, or a company, or you create whatever you create, if it's hap, if it's a time for it to happen, great. If it's you're ahead of your time, you might as well be behind a time because it doesn't mean anything. And that's how I've always considered being ahead of my time, and I have, I know I have, but it amounts to a big goose egg as far as I'm concerned.
 
 [01:14:45] Art Bell:  
-Well, when you reflect back on it all, you know, would you really go back? I mean, you said earlier you'd be so different. Do you really think you'd be? I mean, even today, I hear in you what you described was in you back then, so it doesn't sound to me like you'd be.
+Well, when you reflect back on it all, you know, would you really go back? I mean, you said earlier you'd be so different. Do you really think you'd be? I mean, even
+
+[01:14:57] Chuck Barris:  
+No.
+
+[01:14:57] Art Bell:  
+even today, I hear in you what you described was in you back then, so it doesn't sound to me like you'd be.
 
 [01:15:01] Chuck Barris:  
 No, you're right, Art. I mean, I think that what I'm saying is I would like to be, after going through all this and learning things, I'd learn. I would like to go back if I got back. I would like to be this other kind of person because I think it's a better person.
@@ -1517,7 +1523,19 @@ Yes, I do. I don't know what great what percentage that is. It's a small percent
 Why do you think that's so?
 
 [01:27:34] Chuck Barris:  
-It's your fifteen minutes. It's that the strong desire of everybody to be to let you know what I think it is. I always thought it was. I always thought it was. Everybody wants to let their friends, their family, the people they associate with, the guys at the office, see them on television, see themselves on television in some form or other, and it's just five minutes, ten minutes, but boy, they can live off that for a long time because it's just something that happens in their life that they remember. I guess. And I think you know, people lie, steal, cheat, and do anything they can to get on television. We had people do the Dating Game who were on a wanted list. What? I mean, a guy was you know a bachelor. One of three bachelors was wanted by the police for some crime or something. Someplace he couldn't resist. Going down and crying out for television.
+It's your fifteen minutes. It's that the strong desire of everybody to be to let you know what I think it is. I always thought it was. I always thought it was. Everybody wants to let their friends, their family, the people they associate with, the guys at the office, see them on television, see themselves on television in some form or other, and it's just five minutes, ten minutes, but boy, they can live off that for a long time because it's just something that happens in their life that they remember. I guess. And I think you know, people lie, steal, cheat, and do anything they can to get on television. We had people do the Dating Game who were on a wanted list.
+
+[01:28:21] Art Bell:  
+What?
+
+[01:28:21] Chuck Barris:  
+I mean, a guy was you know a bachelor. One of three bachelors was wanted by the police for some crime or something someplace. He couldn't resist
+
+[01:28:30] Art Bell:  
+Oh, brother.
+
+[01:28:31] Chuck Barris:  
+going down and trying out for television.
 
 [01:28:33] Art Bell:  
 So what if I go to jail? It'll be worth it.
@@ -2324,7 +2342,13 @@ This is great. You know, great going back and remembering all this, love the Unk
 Oh, you're very welcome.
 
 [02:14:40] Caller 11:  
-Just me listening to trash without this. Well, haven't heard anything about Chuck's, you know, childhood background. Just wanted to see.
+Just me listening to trash without this, you know.
+
+[02:14:42] Art Bell:  
+Uh-huh. Well,
+
+[02:14:44] Caller 11:  
+Haven't heard anything about Chuck's, you know, childhood background. Just wondered if he could-
 
 [02:14:49] Art Bell:  
 Oh, you know, you're right about that. I suppose we should have done that right at the very beginning of the show. Chuck, he's right.

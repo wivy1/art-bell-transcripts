@@ -3491,7 +3491,7 @@ This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, hom
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:29:17] Art Bell:  
-Here I am once again, Mister Trilateral. You know what I've got? I've got plans. I've got the actual maps of where all the concentration camps are going to be located. You ought to see it. Looks like a rose garden or something. So many pins in the map. It's where we're going to take the uncooperative out there and retrain them, or ensure they never see the light of day. They'll be delivered there by black helicopter and trained by those that will report me and those like me. So there you are, Bixman. Take that and run with it. East over the Rockies, you are on the air.
+Here I am once again, Mister Trilateral. You know what I've got? I've got plans. I've got the actual maps of where all the concentration camps are going to be located. You ought to see it. Looks like a rose garden or something. So many pins in the map. It's where we're going to take the uncooperative out there and retrain them, or ensure they never see the light of day. They'll be delivered there by black helicopter and trained by those that will report directly to me and those like me. So there you are, Bixman. Take that and run with it. East over the Rockies, you are on the air.
 
 [02:30:13] Caller 49 (Ed):  
 Hi, Art Bell. This is Ed from Madison, Wisconsin, WTDY.

@@ -56,13 +56,19 @@ I don't know much about that, but in this dream, I was told that I was there was
 Oh, a what?
 
 [00:02:25] Caller 1:  
-A referee suit, like the
+A referee suit, like you-
 
 [00:02:26] Art Bell:  
-NFL referees.
+Like the NFL referees?
 
 [00:02:27] Caller 1:  
-Yeah, I don't know why. And he was telling me that they, whoever, were going to do something to me, and I was going to be able to sleep only like two to four hours a day, and be able to function quite well on this.
+Yeah, I don't know why.
+
+[00:02:29] Art Bell:  
+Uh-huh.
+
+[00:02:30] Caller 1:  
+And he was telling me that they, whoever, were going to do something to me, and I was going to be able to sleep only like two to four hours a day, and be able to function quite well on this.
 
 [00:02:47] Art Bell:  
 And has that occurred?
@@ -560,7 +566,13 @@ Right, and when they start dying back, they get very brittle, very skeletalty lo
 So kind of an eerie atmosphere, really.
 
 [00:23:59] K. T. Frankovich:  
-Absolutely, and it was very isolated, very secluded. The grass grew to about 2 or 3 feet high. The dogs loved it; they could run for miles and miles, and it was wonderful. It was absolutely wonderful. On this particular afternoon, I had already walked two of them. It was getting towards sunset, and I went back and got the two most aggressive ones of the pack. They were both males, both weighing approximately 100 pounds. Put them both on leashes, walked into the grove, and I walked through a clearing so that I could get to the other side of the grove, which meant that I was bordered by woods from the back property of MetroZoo, and this very thick grove, which nobody could see us in.
+Absolutely, and it was very isolated, very secluded. The grass grew to about 2 or 3 feet high. The dogs loved it; they could run for miles and miles, and it was wonderful. It was absolutely wonderful. On this particular afternoon, I had already walked two of them. It was getting towards sunset, and I went back and got the two most aggressive ones of the pack. They were both males, both weighing approximately 100 pounds.
+
+[00:24:32] Art Bell:  
+Mm-hmm.
+
+[00:24:32] K. T. Frankovich:  
+Put them both on leashes, walked into the grove, and I walked through a clearing so that I could get to the other side of the grove, which meant that I was bordered by woods from the back property of MetroZoo, and this very thick grove, which nobody could see us in.
 
 [00:24:56] Art Bell:  
 Yes, along with 200 pounds of dog.
@@ -596,7 +608,13 @@ And it sounded as if it were right on top of me, which was very startling becaus
 What were they doing?
 
 [00:26:38] K. T. Frankovich:  
-They totally ignored the sound. There was no indication that anyone was around. It was very quiet. They stood quietly, and again, we heard this, or I heard this, chop, and it was right on top of me. So I turned, and I looked through three rows of trees. Now, if you've ever been in a grove, there's a row of trees, and there's about 10 feet where they can mow the grass, and then there's another row of trees.
+They totally ignored the sound. There was no indication that anyone was around. It was very quiet. They stood quietly, and again, we heard this, or I heard this, chop, and it was right on top of me. So I turned, and I looked through three rows of trees.
+
+[00:27:04] Art Bell:  
+Right.
+
+[00:27:04] K. T. Frankovich:  
+Now, if you've ever been in a grove, there's a row of trees, and there's about 10 feet where they can mow the grass, and then there's another row of trees.
 
 [00:27:13] Art Bell:  
 Sure, it makes sense.
@@ -788,7 +806,13 @@ In what sense?
 Well, you said non-porous skin, not like our skin. Metallic, artificial in the sense that, as in a manufactured or a constructed half biological being or something. A lot of people have said that of the grays that they almost look manufactured.
 
 [00:39:00] K. T. Frankovich:  
-Okay, I can add a comment to that. I can understand that comment. If you look at a snake, an indigo snake, they also look manufactured because they are so shiny, so smooth. It doesn't look real. And if you stop yourself while you're trying to touch one, part of the hesitancy is that is it real? And if it wiggles, I'm gonna scream. And it's because it has that manufactured look to it.
+Okay, I can add a comment to that. I can understand that comment. If you look at a snake, an indigo snake, they also look manufactured
+
+[00:39:13] Art Bell:  
+Right.
+
+[00:39:13] K. T. Frankovich:  
+because they are so shiny, so smooth. It doesn't look real. And if you stop yourself while you're trying to touch one, part of the hesitancy is that is it real? And if it wiggles, I'm gonna scream. And it's because it has that manufactured look to it.
 
 [00:39:33] Art Bell:  
 Exactly.

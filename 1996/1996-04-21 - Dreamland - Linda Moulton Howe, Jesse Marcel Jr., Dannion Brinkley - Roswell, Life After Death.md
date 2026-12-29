@@ -329,7 +329,13 @@ I'm recalling our earlier interview, Dannion. And check me if I'm wrong, and I'm
 Yeah.
 
 [00:34:51] Art Bell:  
-Now, having you know, I wrote a book, Dannion, and that was painful enough. That was like revisiting my whole life. It was very painful. But at the level of revisiting your early life that you're talking about, it must have been a terror.
+Now, having you know, I wrote a book, Dannion, and that was painful enough. That was like revisiting my whole life. It was very painful. But-
+
+[00:35:01] Dannion Brinkley:  
+Right.
+
+[00:35:01] Art Bell:  
+At the level of revisiting your early life that you're talking about, it must have been a terror.
 
 [00:35:07] Dannion Brinkley:  
 Well, it had its moments.

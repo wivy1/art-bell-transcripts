@@ -2468,7 +2468,13 @@ Well, it's. Oh, you have.
 It is, but I mean, considering some of our politicians, does it surprise you that they know the way to hell?
 
 [02:25:18] Caller 14 (Andy):  
-Well, yeah, really, really. Furthermore, if that's the case, that would blow the lid off of a lot of things. I mean, we can keep a cap on UFOs and the reality of that, but hell itself being in the center of the Earth, it's the year 2000. You think by now somebody would have gone down there? Whether it's a-
+Well, yeah, really, really. Furthermore, if that's the case, that would blow the lid off of a lot of things. I mean, we can keep a cap on UFOs and the reality of that,
+
+[02:25:29] Art Bell:  
+Sure.
+
+[02:25:31] Caller 14 (Andy):  
+But hell itself being in the center of the Earth, it's the year 2000. You think by now somebody would have gone down there? Whether it's a-
 
 [02:25:39] Kathleen Keating:  
 Well, maybe they have, but they're not coming back.

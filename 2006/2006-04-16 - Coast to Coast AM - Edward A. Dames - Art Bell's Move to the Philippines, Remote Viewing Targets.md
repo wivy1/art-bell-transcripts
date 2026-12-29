@@ -2258,7 +2258,13 @@ Special Forces was in that underground bunker complex two weeks later because th
 And to be fair, look, remote viewers are not like psychics. They don't just have things arbitrarily come to them. And so yes, you do have to target, which is what Ed started to say. You do have to target something specific, like an airplane or an act, or somebody would have something to do with what was about to happen. It's not a psychic kind of epiphany thing that Ed does. Is that fair, Ed?
 
 [02:15:29] Edward A. Dames:  
-You have to tune your mental radio to a specific station. You have to know which the next catastrophe or next catastrophic terrorist attack with massive loss of life, let's say in Indonesia or something like that. You have to actually focus on a specific area or topic, a information, a pattern of information, and then pull pull that out. We're not psychics that stick our antenna up in the air and receive a zillion different radio signals at once and pick.
+You have to tune your mental radio to a specific station. You have to know which the next catastrophe or next catastrophic terrorist attack with massive loss of life, let's say in Indonesia or something like that. You have to actually focus on a specific area or topic, a information, a pattern of information, and then pull pull that out. We're not psychics that stick-
+
+[02:15:52] Art Bell:  
+Yeah.
+
+[02:15:52] Edward A. Dames:  
+Our antenna up in the air and receive a zillion different radio signals at once and pick.
 
 [02:15:56] Art Bell:  
 Yes, but a lot of people confuse you with psychics.

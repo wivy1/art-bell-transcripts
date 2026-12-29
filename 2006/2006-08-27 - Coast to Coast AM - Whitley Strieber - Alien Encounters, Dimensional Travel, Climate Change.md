@@ -159,7 +159,13 @@ Not by a long shot.
 Very reassuring. I thank you so much, Mr. Bell.
 
 [00:23:45] Art Bell:  
-Mary, thank you for calling and take care. So there you've got it. I'm telling you, hundreds and hundreds and hundreds of emails, just like the story you got from Mary, or more extensive. Now we've really stumbled into something. There's no question about it. I'm not sure exactly where it's going to go, but it's not going to be for lack of exploration that we halt. Another wild card line. You're on the air. Hello. Hello. Hello. Hi.
+Mary, thank you for calling and take care. So there you've got it. I'm telling you, hundreds and hundreds and hundreds of emails, just like the story you got from Mary, or more extensive. Now we've really stumbled into something. There's no question about it. I'm not sure exactly where it's going to go, but it's not going to be for lack of exploration that we halt. Another wild card line. You're on the air. Hello. Hello.
+
+[00:24:14] Caller 3 (Jason):  
+Hello.
+
+[00:24:15] Art Bell:  
+Hi.
 
 [00:24:16] Caller 3 (Jason):  
 Hi. This is Jason from Arcata, California. Humboldt.

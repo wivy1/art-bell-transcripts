@@ -1142,7 +1142,13 @@ What were they meeting about over the weekend?
 Mars Polar Lander. What happened? As you know,
 
 [01:56:24] Art Bell:  
-Oh really? All I've got is this story that they had a couple of signals that were so weak that they had to detect them. I guess after the fact in the data and that week.
+Oh really?
+
+[01:56:25] Richard C. Hoagland:  
+Yes.
+
+[01:56:25] Art Bell:  
+All I've got is this story that they had a couple of signals that were so weak that they had to detect them, I guess, after the fact in the data, and that weak.
 
 [01:56:38] Richard C. Hoagland:  
 Well, it's related to that, but it's much more interesting. And obviously, the kind of depth that you get, you know, on this program with people, you know, like ourselves, you're not going to get on CNN or Reuters or MSNBC. We have a link right now to the Denver Post story on MSNBC on our website and on your website. It's you know Mars Polar Lander back from the dead question mark Because a couple days ago, the Denver Post, which is close to the ground, a source is apparently Lockheed Martin. Yes. Got a leak that in fact on December 18th and on January 4th, if I can go back to my notes here, right? Ah, they in fact detected what may be a signal from Mars Polar Lander, and I understand what this means and why this could be a real bombshell in the next few hours.

@@ -812,7 +812,7 @@ Right.
 Now, surely it takes in the quiet times a simple planning procedure that if you live in the east of the city, use this route, and so on and so forth. That's the planning that I look for.
 
 [00:55:25] Art Bell:  
-Well, here's an interesting question for you. We live in the age of nuclear terrorism.
+All right, well, here's an interesting question for you. We live in the age of nuclear terrorism.
 
 [00:55:29] Ted Wright:  
 Yes.

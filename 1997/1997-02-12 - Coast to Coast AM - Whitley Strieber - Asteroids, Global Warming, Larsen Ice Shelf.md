@@ -930,11 +930,17 @@ All right.
 [01:37:11] Caller 3:  
 Whitley, you were talking a while ago about the Christian program that said you was a Satanist because you was involved with-
 
-[01:37:23] Art Bell:  
+[01:37:23] Whitley Strieber:  
 Yes.
 
-[01:37:24] Whitley Strieber:  
-Yes. Okay. They did- the broadcaster didn't say that, but some of his listeners certainly did.
+[01:37:24] Art Bell:  
+Yes.
+
+[01:37:24] Caller 3:  
+Okay.
+
+[01:37:25] Whitley Strieber:  
+They did- the broadcaster didn't say that, but some of his listeners certainly did.
 
 [01:37:30] Caller 3:  
 Okay, well, see, I was formerly in the occult very seriously, and some of the things that I had involved with, I can say this that you know, with certain things that you're involved with, that a lot of people look at it like sacrifice and all that. That's- there's- that's part of Satanism.

@@ -429,10 +429,10 @@ If you exist forever. What difference does it matter how long a time it is?
 That's true, I guess. But if there really is a hell, for example, how can you know how long you're suffering unless there's a sense of past, present, and future?
 
 [00:36:30] Barbara McBeath:  
-Attitude adjustment, I'd say.
+Got to have an attitude adjustment, I'd say.
 
 [00:36:34] Art Bell:  
-I guess so. And so apparently, ghosts have a sense of ownership, as in this is my room. Is it your view, you two, that ghosts hang where they passed?
+Yeah, I guess so. And so apparently, ghosts have a sense of ownership, as in this is my room. Is it your view, you two, that ghosts hang where they passed?
 
 [00:36:57] Barbara McBeath:  
 No, I do not believe that. I believe that they're linked to a location from their life.
@@ -1659,7 +1659,19 @@ Thank you.
 What I'd like to know is if you've ever had like a psychic or someone that is clairaudient go with you and see what they pick up?
 
 [02:04:20] Barbara McBeath:  
-If I knew that someone really had that ability legitimately, I'd have no problem in having somebody like that go.
+If I -
+
+[02:04:20] Art Bell:  
+Good question.
+
+[02:04:21] Barbara McBeath:  
+If I knew that someone really had that ability legitimately,
+
+[02:04:26] Caller 2 (Galadriel):  
+Mm-hmm.
+
+[02:04:27] Barbara McBeath:  
+I'd have no problem in having somebody like that go.
 
 [02:04:30] Caller 2 (Galadriel):  
 Yeah, but you haven't.

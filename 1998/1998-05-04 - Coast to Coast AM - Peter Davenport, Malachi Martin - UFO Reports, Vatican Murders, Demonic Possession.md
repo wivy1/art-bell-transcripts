@@ -602,7 +602,25 @@ Well, Father, I am not going to suggest that our president is the Antichrist, an
 No, he's not. A very naughty man.
 
 [00:53:40] Art Bell:  
-Many would. However, is it not reasonable to look at what the president is alleged to do on a fairly regular basis, and then look at the national poll of approval for this president, and make certain conclusions about the changed thinking and the acceptance level of what once would have been thought of surely as evil behavior by the American people? I mean, the acceptance of it.
+Many would. However, is it not reasonable to look at what the president is alleged to do on a fairly regular basis,
+
+[00:53:50] Malachi Martin:  
+Yes.
+
+[00:53:51] Art Bell:  
+and then look at the national poll of approval
+
+[00:53:55] Malachi Martin:  
+Yes.
+
+[00:53:55] Art Bell:  
+for this president,
+
+[00:53:56] Malachi Martin:  
+Yes.
+
+[00:53:57] Art Bell:  
+and make certain conclusions about the changed thinking and the acceptance level of what once would have been thought of surely as evil behavior by the American people? I mean, the acceptance of it.
 
 [00:54:16] Malachi Martin:  
 Absolutely. But, Art, you more than me, more than most of us, would should be, would be, do I'm sure appreciate the fact that there is now a growing gap between what the spin doctors create as the public mentality and what people are really thinking. And only if we had, do you remember the what was it at the QUBE, Q-U-B-E? Remember that QUBE business, the instant reaction through the television.

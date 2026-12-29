@@ -41,7 +41,13 @@ So many really good singers come from that kind of background, pop singers and f
 They get a little religion thrown in.
 
 [00:04:48] Art Bell:  
-Pointer Sisters, all of them, son of a preacher man, you know, did a lot of gospel singing, and so that's your that's where you began singing, huh?
+Pointer Sisters,
+
+[00:04:49] Gordon Lightfoot:  
+Yeah.
+
+[00:04:50] Art Bell:  
+all of them, son of a preacher man, you know, did a lot of gospel singing, and so that's your that's where you began singing, huh?
 
 [00:05:00] Gordon Lightfoot:  
 Yeah, I got started real early on. My mother was into having me take piano lessons as well, you know, at that time. So the singing and the piano lessons-I got right into it really young.
@@ -1185,7 +1191,19 @@ That's just so you know you can see that our navy yes is very much interested in
 There is in this country now. For example, I've got a story in front of me, Associated Press, just released today, September 30th, an anticipated collision over the Pacific this weekend, is seen as the first test of a national missile defense system that critics argue could increase, not reduce, the nuclear threat it aims to stop. Launching Saturday night from California, is a Minuteman missile that has the potential to carry a nuclear warhead anywhere in the 50 states. Some 4,300 miles away in the Pacific Ocean, a booster rocket will fire an interceptor if the two collide at a combined speed of 16,000 miles an hour. The force would reduce both missiles to harmless space dust at about 140 miles above the Earth. So we are working on this now, and there are some people, Paul, who think that it's not necessarily the Soviets or excuse me, the Russians that we are so worried about.
 
 [01:51:52] Paul Stonehill:  
-I think we're worried about beings or entities that take care of our spacecraft over Mars. As an example, it's my I you know look at another report a few days ago we lost yet another spacecraft and I've done a lot of research about the Phobos incident back in of 1989 and it's my deepest belief, shared by prominent Russian scientists, that there is something on Mars as an example that doesn't like what we're doing. We're sending our craft into forbidden territory.
+I think we're worried about beings or entities that take care of our spacecraft over Mars. As an example, it's my I you know look at another report a few days ago we lost yet another
+
+[01:52:08] Art Bell:  
+Yes.
+
+[01:52:09] Paul Stonehill:  
+spacecraft.
+
+[01:52:09] Art Bell:  
+Yes.
+
+[01:52:10] Paul Stonehill:  
+And I've done a lot of research about the Phobos incident back in of 1989 and it's my deepest belief, shared by prominent Russian scientists, that there is something on Mars as an example that doesn't like what we're doing. We're sending our craft into forbidden territory.
 
 [01:52:32] Art Bell:  
 A lot of us feel the very same way. It's been, I don't know, how many of them now that blow up or well, we get all kinds of excuses. The latest one I felt was the most uncredible, which is probably not a valid word, but not at all credible, that we simply made a mistake in math and sent it too close to Mars when it was out of radio contact. Pretty hard to buy, Paul.
@@ -1365,7 +1383,13 @@ Maybe the same beings that keep destroying the craft we send there.
 I would say so. It's a sentinel of some sort that does not want us buzzing around,
 
 [02:06:31] Art Bell:  
-Buzzing around. How's that, caller?
+Buzzing around.
+
+[02:06:32] Paul Stonehill:  
+Yeah.
+
+[02:06:33] Art Bell:  
+How's that, caller?
 
 [02:06:34] Caller 2 (Mike):  
 Okay, very good. I do appreciate it.
@@ -2045,8 +2069,8 @@ Hi, Art. This is Anthony in Fairbanks.
 [02:51:40] Art Bell:  
 Fairbanks, Alaska. Yes, sir.
 
-[02:51:43] Caller 14 (Anthony):  
-And I've got three quick questions for you.
+[02:51:42] Caller 14 (Anthony):  
+Yes. And I've got three quick questions for you.
 
 [02:51:44] Art Bell:  
 All right.

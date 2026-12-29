@@ -185,10 +185,10 @@ If you look at the of genetics, or is it not true that racial mixture produces a
 Now, one cannot one cannot make a blanket statement like that. You have to have a certain degree of homogeneity in order to have be able to say that this is strain A and this is strain B and compare them at all.
 
 [00:22:59] Art Bell:  
-Yes, but I really
+Yes, but I really wasn't-
 
 [00:23:00] William Pierce:  
-Need a certain.
+You need a certain-
 
 [00:23:01] Art Bell:  
 I really wasn't asking that.

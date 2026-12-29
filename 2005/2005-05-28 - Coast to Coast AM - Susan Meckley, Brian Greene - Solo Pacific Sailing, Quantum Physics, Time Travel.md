@@ -534,7 +534,13 @@ I guess 2005, I'm told, is the International Year of Physics in honor of Einstei
 Sure. He discovered four important things about the nature of matter, space, and time that have really influenced physics in the 100 years that have passed. Perhaps the least widely known of his results back then was that he found the first real, convincing evidence that atoms are real-that things, matter, is actually made up of little, tiny entities called atoms-and he found evidence for that idea being true. Then he found, with the special theory of relativity, that space and time are not what we think they are; that they behave in strange ways that are unfamiliar in everyday life, simply because we move too slowly for us to realize the true nature of space and time. But he revealed their true nature with the special theory of relativity.
 
 [00:47:56] Art Bell:  
-Already, I have a question. Moving back to atoms. Really, it was Einstein's work, wasn't it, that led ultimately to the atomic bomb?
+Already, I have a question. Moving-
+
+[00:47:57] Brian Greene:  
+Sure, please.
+
+[00:47:58] Art Bell:  
+Moving back to atoms. Really, it was Einstein's work, wasn't it, that led ultimately to the atomic bomb?
 
 [00:48:06] Brian Greene:  
 Absolutely, he had a follow-up paper to the one on relativity, in which he proposed this famous equation, E equals M C squared. And I think as most people are familiar with, the E stands for energy and the M stands for mass. And he basically showed that mass and energy are kind of like two sides of the same coin; they can be converted into one another. And because the conversion factor, if you will, C squared, the speed of light squared, is a huge number, a little bit of mass creates a huge amount of energy, and that's indeed what happens.

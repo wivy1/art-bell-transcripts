@@ -966,10 +966,10 @@ I saw the same study, and as I recall, that second rat then did it in record tim
 Yes.
 
 [01:09:03] Art Bell:  
-Ah, indicating that that knowledge was somehow physically, in that manner, transferred. Yeah, it's pretty strange stuff. If that's true, they said
+Ah, indicating that that knowledge was somehow physically, in that manner, transferred. Yeah, it's pretty strange stuff. If that's true, if it-
 
-[01:09:15] Caller 13 (Stephen):  
-That it was in the RNA.
+[01:09:14] Caller 13 (Stephen):  
+I think they said that it was in the RNA.
 
 [01:09:17] Art Bell:  
 Yeah, I've got you. But if it's true, through whatever means, we don't understand the science. They don't either.

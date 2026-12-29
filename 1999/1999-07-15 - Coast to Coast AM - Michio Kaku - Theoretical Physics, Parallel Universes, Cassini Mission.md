@@ -659,7 +659,19 @@ That's right, surprise, surprise, surprise. But the impact will be visible from 
 Which this comet, which was not scheduled to impact with Earth, but I mean, once we blow it into- now they're saying they're just going to make like a hole, Deep Impact. But what if the thing breaks apart? You can almost do the visual in a movie on that. Doctor, hold on, we'll pick up on that when we get back. We are going to do that. They are calling it Deep Impact, and I'm telling you, this is the stuff of which movies are made. It'll cost millions of taxpayer dollars, and you can see this face going white, this scientific face going white as he calculates the new chunk orbit. Faster than a speeding bullet, considerably faster actually, smashing into this comet. Big enough that I've heard of it before, and they're going to do this on July 4th, 2000 and something or another. And I just wonder about the advocacy of such a project. It's actually going to take several million taxpayer dollars to accomplish this July 4th celebration. We'll ask how advisable Dr. Kaku thinks it is in a moment.
 
 [00:48:26] Michio Kaku:  
-Create a crater, according to NASA, about the size of a football field, a 60-foot-deep hole, the size of a football field, created by this impact on July 4th, year 2005. Now the Europeans, on the other hand, are doing their parallel launch in a much more sophisticated way.
+Create a crater, according to NASA,
+
+[00:48:29] Art Bell:  
+Yes.
+
+[00:48:29] Michio Kaku:  
+about the size of a football field,
+
+[00:48:31] Art Bell:  
+Uh-huh.
+
+[00:48:32] Michio Kaku:  
+a 60-foot-deep hole, the size of a football field, created by this impact on July 4th, year 2005. Now the Europeans, on the other hand, are doing their parallel launch in a much more sophisticated way.
 
 [00:48:48] Art Bell:  
 Oh?

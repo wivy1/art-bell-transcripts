@@ -923,7 +923,13 @@ Sure.
 Huh. Okay. I would have thought that was fairly straightforward.
 
 [00:41:09] Art Bell:  
-If she said something like "It's my turn for revenge," that would be quite direct, but it is somewhat metaphoric, yeah.
+If she said something like "It's my turn for revenge," that would be quite direct, but-
+
+[00:41:16] David John Oates:  
+Right.
+
+[00:41:16] Art Bell:  
+But, but it is somewhat metaphoric, yeah.
 
 [00:41:19] David John Oates:  
 Okay. Well, maybe I've been doing this so long; I'm so used to the metaphors and think of them as normal. So here we have. Let's move on to the next one.
@@ -2437,7 +2443,13 @@ Okay, that's fine. Well, let's just.
 And I'm kind of curious whether everybody else is hearing this as I'm hearing it, or whether it's just me.
 
 [02:04:26] David John Oates:  
-Right. I heard a clear offer. If it's all for, see, this comes down to the very clear need for total accuracy in this, and I am so conservative in my documentation. I mean, I really, really am. I would must throw out at least 60 to 70% of the reversals that I initially hear. I want to make absolutely sure that what I hear, I can at least stake my reputation on.
+Right. I heard a clear offer. If it's all for, see, this comes down to the very clear need for total accuracy in this.
+
+[02:04:43] Art Bell:  
+Yes.
+
+[02:04:43] David John Oates:  
+And I am so conservative in my documentation. I mean, I really, really am. I would must throw out at least 60 to 70% of the reversals that I initially hear. I want to make absolutely sure that what I hear, I can at least stake my reputation on.
 
 [02:05:00] Art Bell:  
 Hear, hear.

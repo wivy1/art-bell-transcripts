@@ -1975,7 +1975,13 @@ And I think that's the key to it. Is just use the positive healing energy and le
 Well, it's yeah, it's a good theory, and essentially, certainly, that's what we were doing. Yep, that's a good theory. But everything about this right now, I mean, all of it is theories. We have not yet proven anything, not scientifically. Even though this graph will knock your socks off, and for those of you, as I said earlier, who have been around for years and years, you're not going to need any more proof than this. You may not have needed proof before this, but this is something that will cause you to suck your breath in and go, yikes, or something equivalent. First-time caller line, you're on the air. Hello.
 
 [02:25:15] Caller 29:  
-Hi, Art. Yes. I've got a question.
+Hi, Art?
+
+[02:25:16] Art Bell:  
+Yes.
+
+[02:25:17] Caller 29:  
+I've got a question.
 
 [02:25:19] Art Bell:  
 Where are you?

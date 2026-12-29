@@ -344,7 +344,13 @@ Well, you know, they do say that you know people who go in that violent way tend
 It was, and my partner happened to be off that night, and I texted him the picture of that girl, and he freaked out.
 
 [00:32:04] Art Bell:  
-Oh my God! Yeah. Do you still keep in touch with your partner, then?
+Oh my God!
+
+[00:32:05] Caller 1:  
+Yeah.
+
+[00:32:06] Art Bell:  
+Do you still keep in touch with your partner, then?
 
 [00:32:09] Caller 1:  
 Yeah, in fact, he was just texting me, and I told him to listen. He's still active duty out there, so hopefully he won't have to go through a psychological eval after this because they're going to figure out who this is.
@@ -932,7 +938,7 @@ You got the good guts for these kinds of stories, don't you?
 Okay. Go ahead. Yeah.
 
 [01:02:12] Caller 5 (Wendy):  
-After all these years, anyway. So he finally, the landlord does, you know, okay or crazy, but I'll go and I'll look around, I'll check everything. So sure enough, a hundred plus, you know how hot it gets out there, right? Regularly, and it's an old house, 100 plus years old, not quite 100 years old, but it was pushing 100 years old. Lots of little hacks everywhere to make it in the depression, so people could rent it as an apartment all over the place, right? So it's probably cheapy-parted, if you will. If you guys, if anyone knows what that means, still. But so he goes up to the attic, and it's over 110 degrees in the attic, and there's a sure enough, there's a faulty water heater up there.
+After all these years, anyway. So he finally, the landlord does, you know, okay, you're crazy, but I'll go and I'll look around, I'll check everything. So sure enough, a hundred plus, you know how hot it gets out there, right? Regularly, and it's an old house, 100 plus years old, not quite 100 years old, but it was pushing 100 years old. Lots of little hacks everywhere to make it in the depression, so people could rent it as an apartment all over the place, right? So it's probably cheapy-parted, if you will. If you guys, if anyone knows what that means, still. But so he goes up to the attic, and it's over 110 degrees in the attic, and there's a sure enough, there's a faulty water heater up there.
 
 [01:02:51] Art Bell:  
 Oh Lord!

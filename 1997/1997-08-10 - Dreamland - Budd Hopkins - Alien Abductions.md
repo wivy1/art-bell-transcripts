@@ -1094,7 +1094,13 @@ Oh, really?
 Productions, yeah, coming up, and these people have just been very, very willing to talk about what happened to them, and it's the things that happened to them individually and together. And there's a tremendous kind of bravery. They're in the field of show business, actually, but on a level that they're not stars or anything like that, where this could actually hurt their bookings. But they have felt that this is that they should do, and of course, doing this in the face of the debunking strategy, which is to just you know, it's not shoot the messenger, it's shoot the witness, really, is what the debunking strategy is. I have to just hand it to people, and I do not even suggest that they should come forward when they ask me. I say you know, you can you have to consider the risks because the risks are out there.
 
 [01:47:51] Art Bell:  
-Yeah, that's good advice. First-time caller line, you're on the air with Budd Hopkins. Hello. Hello. Hi. Where are you?
+Yeah, that's good advice. First-time caller line, you're on the air with Budd Hopkins. Hello.
+
+[01:47:56] Caller 3:  
+Hello.
+
+[01:47:57] Art Bell:  
+Hi. Where, where are you?
 
 [01:47:58] Caller 3:  
 I'm in Jefferson City, Missouri.

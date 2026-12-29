@@ -176,10 +176,10 @@ Well, Richard, unless we have absolutely-
 It's a theory on its way to confirmation.
 
 [00:05:43] Art Bell:  
-Okay. Right.
+Okay. Uh-huh.
 
 [00:05:44] Richard C. Hoagland:  
-As everything,
+Right? As everything,
 
 [00:05:44] Art Bell:  
 Let me ask, Richard. Let me ask, Richard. Hold it, hold it. Is there any other explanation for what happened to Mars that would make any sense at all?
@@ -1211,10 +1211,10 @@ Uh huh.
 And then I'd do tethered hovering a couple feet off the ground.
 
 [01:02:19] Art Bell:  
-Oh, that is a good idea. In other words, you would tie yourself to the ground. Right.
+Oh, that is a good idea. In other words, you would tie yourself to the ground, in essence.
 
-[01:02:23] James Cox:  
-Yeah, I would have a safety cord.
+[01:02:22] James Cox:  
+Right. Yeah, I'd have a safety cord.
 
 [01:02:26] Art Bell:  
 Okay.

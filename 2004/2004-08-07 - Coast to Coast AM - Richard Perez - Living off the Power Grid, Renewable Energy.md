@@ -2100,7 +2100,13 @@ All right. All right. Here's Garrett, and you can tell he's a member of the othe
 That's horsepucky. There is no industry in America to begin with. The lifetime isn't six to seven years; it's more on the order of 15 to 20. And there is no industry in America that has a better recycling history than the lead acid battery industry. Chances are the battery in your car has been in three or four other cars before you got it. The lead in that battery, the lead acid battery industry, has a much better recycling history than aluminum, glass, or any other consumer-type product. And if you go into a utility-intertie situation, where you're selling your solar back to the grid, gee, you know, you don't even have to have batteries. These are batteryless systems.
 
 [02:21:19] Art Bell:  
-Pretty good answer for Garrett. All right, wild card line, you're on the air with Richard Perez. Hello. Hello. Yes, hello.
+Pretty good answer for Garrett. All right, wild card line, you're on the air with Richard Perez. Hello. Hello.
+
+[02:21:25] Caller 14 (Linda):  
+Hello.
+
+[02:21:25] Art Bell:  
+Yes, hello.
 
 [02:21:26] Caller 14 (Linda):  
 Is this me?
