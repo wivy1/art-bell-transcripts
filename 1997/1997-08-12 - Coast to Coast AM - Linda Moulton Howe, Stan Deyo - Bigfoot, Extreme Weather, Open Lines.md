@@ -971,7 +971,13 @@ Okay. Now remember.
 Wait a minute. I got to get. Oh, okay. Mel Gibson is now listening. Go ahead.
 
 [01:16:29] Caller 11:  
-Okay, Mel Gibson is now listening. Yeah. Okay. Well, that's good. This deals with Elvis Presley.
+Okay, Mel Gibson is now listening?
+
+[01:16:31] Art Bell:  
+Yeah.
+
+[01:16:32] Caller 11:  
+Okay. Well, that's good. This deals with Elvis Presley.
 
 [01:16:34] Art Bell:  
 Well, he'll like it.

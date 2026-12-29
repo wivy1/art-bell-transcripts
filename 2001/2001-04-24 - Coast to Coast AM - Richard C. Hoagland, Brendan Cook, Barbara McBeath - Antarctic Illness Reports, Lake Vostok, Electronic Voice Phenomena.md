@@ -1182,10 +1182,10 @@ Well, I don't believe that everybody is stuck here. I think that we, in a lot of
 Well, so far it's Clem and the kids.
 
 [01:39:44] Barbara McBeath:  
-Clem and the kids. Yeah.
+Clem and the kids.
 
-[01:39:47] Art Bell:  
-All right. Where do we go from here?
+[01:39:46] Art Bell:  
+Yeah. All right. Where do we go from here?
 
 [01:39:50] Barbara McBeath:  
 On this one, we were at an old pioneer cemetery, and it was quite cold on this particular night. And Roger had asked Brendan a few times to go and let him get this coat for him out of the car because Brendan didn't have a coat. And you'll hear Roger say, "You should at least go get that coat for you." And Brendan just shook his head no. And this guy says, "What a jerk!" It's kind of a whispery.
@@ -1212,13 +1212,13 @@ Yes, I think that I'm hoping that this demonstrates that they are aware of us.
 Well, maybe there's something to the old expression "waking up dead," you know.
 
 [01:41:19] Barbara McBeath:  
-Yeah.
+Yes.
 
-[01:41:19] Art Bell:  
-Yeah. In other words, you don't even know. You just wake up.
+[01:41:20] Art Bell:  
+Yeah. In other words, you don't even know it. You just wake up.
 
 [01:41:24] Barbara McBeath:  
-Yeah.
+Yes.
 
 [01:41:24] Art Bell:  
 You're dead. You might find out about that later, maybe.

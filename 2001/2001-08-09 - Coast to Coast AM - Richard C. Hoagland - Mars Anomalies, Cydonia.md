@@ -1169,7 +1169,13 @@ And they are bombarding not only the Earth but other planets.
 Sure.
 
 [00:54:28] Richard C. Hoagland:  
-There are huge problems with that model, and we don't have time to get into them tonight. But there is a possible way to salvage the model if they're not solid chunks, but dust clouds of ice crystals, so they have no mass, but they have enough water to feed the second theory, which is a report from a British astrophysicist, actually he's Indian, named Wickramasinghe. I just love saying his name. He's a friend of Fred Hoyle's, who was a very brilliant British astrophysicist who, you know, propounded the steady state model of the universe back in the '50s and '60s. And Wickramasinghe and Hoyle together have worked for years on the idea of panspermia, that life exists in interplanetary space between the planets, even interstellar space, and that from time to time we are bombarded by comets or cometary stuff that seeds the Earth with viruses and other, you know, small life forms that, in fact, life on Earth began because it was seeded from outer space, and he at a conference in England recently, in the last couple three days, stood up and pointed to an experiment that I guess he was involved in, involving a stratospheric balloon that was lofted up to like 40, 45 miles, something like that. And up to such an altitude where there should not be any living anything from the ground, not get up above the-
+There are huge problems with that model, and we don't have time to get into them tonight. But there is a possible way to salvage the model if they're not solid chunks, but dust clouds of ice crystals, so they have no mass, but they have enough water to feed the second theory, which is a report from a British astrophysicist, actually he's Indian, named Wickramasinghe. I just love saying his name. He's a friend of Fred Hoyle's, who was a very brilliant British astrophysicist who, you know, propounded the steady state model of the universe back in the '50s and '60s. And Wickramasinghe and Hoyle together have worked for years on the idea of panspermia, that life exists in interplanetary space between the planets, even interstellar space, and that from time to time we are bombarded by comets or cometary stuff that seeds the Earth with viruses and other, you know, small life forms,
+
+[00:55:25] Art Bell:  
+Sure.
+
+[00:55:25] Richard C. Hoagland:  
+That, in fact, life on Earth began because it was seeded from outer space, and he at a conference in England recently, in the last couple three days, stood up and pointed to an experiment that I guess he was involved in, involving a stratospheric balloon that was lofted up to like 40, 45 miles, something like that. And up to such an altitude where there should not be any living anything from the ground, not get up above the-
 
 [00:55:53] Art Bell:  
 Is that a reasonable tenet?
@@ -1907,7 +1913,13 @@ I'll be damned. Yep, there they are.
 And there's nothing in between.
 
 [01:33:14] Art Bell:  
-And you've got them coded. The red dots indicating stain images. The yellow dots indicating light stain images, and the gray dots indicating knots.
+And you've got them coded. The red dots indicating stain images.
+
+[01:33:17] Richard C. Hoagland:  
+That's right.
+
+[01:33:18] Art Bell:  
+The yellow dots indicating light stain images, and the gray dots indicating non-stains.
 
 [01:33:22] Richard C. Hoagland:  
 That's the map, and Jill's coding. But as I said, we suggested that he do the map, and this became the central mystery all spring into the summer. We've had all kinds of internal discussions among ourselves.
@@ -2534,7 +2546,13 @@ And gases.
 Ashes, gas, yeah.
 
 [01:51:26] Richard C. Hoagland:  
-Gases, and that's where we think the Earth's atmosphere came from. In fact, we think the planetary atmospheres of so-called silicate worlds, you know, Earth-like worlds, all comes from volcanoes belching out their guts from the inside on the outside.
+Gases, and that's where we think the Earth's atmosphere came from. In fact, we think the planetary atmospheres of so-called silicate worlds,
+
+[01:51:34] Art Bell:  
+Yes.
+
+[01:51:34] Richard C. Hoagland:  
+You know, Earth-like worlds, all comes from volcanoes belching out their guts from the inside on the outside.
 
 [01:51:41] Art Bell:  
 Okay.
@@ -2740,8 +2758,8 @@ So, how much water, maybe?
 [01:59:58] Richard C. Hoagland:  
 Well, certainly enough to fill maybe the Mediterranean Sea.
 
-[02:00:02] Art Bell:  
-Enough certainly to support a manned base on Mars. No question about that. All right, well that's pretty interesting stuff. Take a look at the stains yourself. See what you think. It really does look like water up there. I'm Art Bell. This is Coast to Coast AM.
+[02:00:01] Art Bell:  
+Mm-hmm. Enough certainly to support a manned base on Mars. No question about that. All right, well that's pretty interesting stuff. Take a look at the stains yourself. See what you think. It really does look like water up there. I'm Art Bell. This is Coast to Coast AM.
 
 [02:00:44] Ross Mitchell (recording):  
 Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -2831,7 +2849,19 @@ Okay. So that's our end stop. That's our that's when Mars went to hell. You know
 Wow,
 
 [02:06:02] Richard C. Hoagland:  
-Half a billion years. Now, why is that number important? Because that's the same number as it took for the Earth to create all the advanced life we enjoy on Earth tonight. We had something called the Cambrian explosion of biological diversity. 540 million years ago, scientists, paleontologists, biologists, evolutionary guys, all say that's when we went from little bacteria that cover the Earth to suddenly a huge explosion of evolution, where all the advanced families, all the advanced forms we find now, big jump, so-called body plans of big guys, suddenly appear. And the Swedes think that it may have happened in as little as 5 million years, and it set the blueprint for everything that's happened in the last 540 million years.
+Half a billion years. Now, why is that number important? Because that's the same number as it took for the Earth to create all the advanced life we enjoy on Earth tonight. We had something called the Cambrian explosion of biological diversity. 540 million years ago, scientists, paleontologists, biologists, evolutionary guys, all say that's when we went from little bacteria that cover the Earth to suddenly a huge explosion of evolution, where all the advanced families, all the advanced forms we find now,
+
+[02:06:33] Art Bell:  
+Big jump.
+
+[02:06:34] Richard C. Hoagland:  
+So-called body plans of big guys,
+
+[02:06:36] Art Bell:  
+Yes, sir.
+
+[02:06:36] Richard C. Hoagland:  
+Suddenly appear. And the Swedes think that it may have happened in as little as 5 million years, and it set the blueprint for everything that's happened in the last 540 million years.
 
 [02:06:47] Art Bell:  
 It has always been a mystery. Yeah.
@@ -3515,7 +3545,13 @@ About 10 years ago, he published a book called The Snows of Olympus. That's back
 Right.
 
 [02:35:46] Richard C. Hoagland:  
-And he chose Mars, and he did scene after scene after scene, and he was entranced by Olympus Mons. Olympus Mons is this huge volcano, the size of Arizona or Kansas, Dorothy, sitting on the top of the Tharsis Bulge, at 19.5 degrees, by the way, that's also in this model.
+And he chose Mars, and he did scene after scene after scene, and he was entranced by Olympus Mons. Olympus Mons is this huge volcano, the size of Arizona or Kansas, Dorothy, sitting on the top of the Tharsis Bulge, at 19.5 degrees, by the way.
+
+[02:36:03] Art Bell:  
+Mm.
+
+[02:36:03] Richard C. Hoagland:  
+That's also in this model.
 
 [02:36:05] Art Bell:  
 Right.

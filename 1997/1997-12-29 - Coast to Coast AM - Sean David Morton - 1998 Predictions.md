@@ -695,10 +695,10 @@ Is that right?
 Yes, sir. Seven years is where we get our contractual law. It's where we get our bankruptcy law. You're only allowed to file personal bankruptcy once every seven years.
 
 [00:47:44] Art Bell:  
-That's true.
+That's true. That's true. That's true.
 
-[00:47:44] Sean David Morton:  
-That's true. That's true. It's where we get our statute of limitations laws. Everything that's not a capital crime, if you can run away from the police for seven years or more, you're free and clear.
+[00:47:46] Sean David Morton:  
+It's where we get our statute of limitations laws. Everything that's not a capital crime, if you can run away from the police for seven years or more, you're free and clear.
 
 [00:47:54] Art Bell:  
 Right.
@@ -1799,10 +1799,16 @@ Well, maybe the Vikings, but how are they going to get past the Pack?
 I think it'll be a great game. I think it'll be. I think it'll probably be the Forty Niners and the Kansas City Chiefs in the Super Bowl.
 
 [02:36:19] Art Bell:  
-And Kansas City?
+And Kansas City? What about the-
 
-[02:36:20] Sean David Morton:  
-What about? No, it's terrible. What about the Packers? I don't think I've. I don't think I've. I've never been too good at football predictions, but we'll see.
+[02:36:21] Sean David Morton:  
+I know, it's terrible.
+
+[02:36:22] Art Bell:  
+What about the Packers?
+
+[02:36:24] Sean David Morton:  
+I don't think I've. I don't think I've. I've never been too good at football predictions, but we'll see.
 
 [02:36:31] Art Bell:  
 Do you have any other than that nice, light-hearted predictions for '98?
@@ -2363,10 +2369,10 @@ Question is whether we're going to be here on it.
 Well, we're just the period. This is where everybody gets confused. The period that we're entering now is the pre-millennium. We're not entering the millennial period that's spoken of in prophecy, or even of the or by the Great Pyramid of Giza. We're entering a pre-millennial period, very, very briefly and very quickly. This is a good question. By 1999, the date that's given in the Pyramid of Giza, February 21st of 1999, is when the Kingdom of Heaven comes to Earth. That means the battle lines are going to be drawn about what it is that people believe and what it is they are willing to do and sacrifice to make their beliefs a physical thing on the planet. There will be a 40-year Exodus period that leads up. This is according to the biblical, according to the pyramid time coding, a 40-year Exodus period that will lead to the highest state of mankind and the lowest state of mankind. Literally, heaven on Earth and hell on Earth at the same time.
 
 [03:05:03] Art Bell:  
-Right.
+Right. Right.
 
-[03:05:03] Sean David Morton:  
-Right. And this 40-year Exodus period allows one entire generation to pass away, so a new generation will grow up educated in the laws of creation and the laws of freedom and how to think for yourself and fend for yourself, which then culminates in the birth of the next central messianic figure. Very clearly points to a person born in Bethlehem in 2 BC as being the first central messianic figure, and the next central messianic figure will be born somewhere in England and or around the area of Stonehenge in 2034 and take control of the planet through some sort of monarchical system by 2039, which would be the birth of the messianic figure, the Messiah.
+[03:05:04] Sean David Morton:  
+And this 40-year Exodus period allows one entire generation to pass away, so a new generation will grow up educated in the laws of creation and the laws of freedom and how to think for yourself and fend for yourself, which then culminates in the birth of the next central messianic figure. Very clearly points to a person born in Bethlehem in 2 BC as being the first central messianic figure, and the next central messianic figure will be born somewhere in England and or around the area of Stonehenge in 2034 and take control of the planet through some sort of monarchical system by 2039, which would be the birth of the messianic figure, the Messiah.
 
 [03:05:45] Art Bell:  
 All right, east of the Rockies, you're on the air, Sean David Morton. Hello,

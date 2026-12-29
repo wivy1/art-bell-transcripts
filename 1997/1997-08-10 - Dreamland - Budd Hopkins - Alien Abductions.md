@@ -1295,16 +1295,22 @@ Yeah, oh yes, yes, that's the Florida case, yes.
 Okay, I wanted to know what happened with that when she went to the emergency room. What did the doctors say?
 
 [01:59:08] Budd Hopkins:  
-The well, it's that's a complex story, but essentially they put something like 15 or 18 stitches in her, it's across her chin and below her lower lip and goes around the side of the face. I know the little girl. I've seen the scar, which is quite noticeable. Nobody knew what it was. It was sewn up. Perhaps they didn't actually need to do that because these things seem to almost heal miraculously. But the problem was that there was the suspicion that well the story that came out was the family that where this happened said that they had a big Labrador Retriever which is very sleepy and she the little girl remembered waking up and seeing this big face looking at her and that's all she remembered and so the family decided the dog must have taken one big thick claw, and scratched without waking her up. I should mention at that point. I mean, something that made absolutely no sense, and so there was the dog was under suspicion. But that literally made no sense to the doctors. This was a scalpel-like cut, and the scar is still there, and the little girl is still having experiences. But that's an extreme case in the sense that the scar is right on her face and quite noticeable and
+The well, it's that's a complex story, but essentially they put something like 15 or 18 stitches in her, it's across her chin and below her lower lip and goes around the side of the face. I know the little girl. I've seen the scar, which is quite noticeable. Nobody knew what it was. It was sewn up. Perhaps they didn't actually need to do that because these things seem to almost heal miraculously. But the problem was that there was the suspicion that well the story that came out was the family that where this happened said that they had a big Labrador Retriever which is very sleepy and she the little girl remembered waking up and seeing this big face looking at her and that's all she remembered and so the family decided the dog must have taken one big thick claw, and scratched without waking her up. I should mention at that point. I mean, something that made absolutely no sense, and so there was the dog was under suspicion. But that literally made no sense to the doctors. This was a scalpel-like cut, and the scar is still there, and the little girl is still having experiences. But that's an extreme case in the sense that the scar is right on her face and quite noticeable and quite long.
 
 [02:00:30] Caller 6:  
-Quite long. Does that happen often? Where-
+Does that happen often? Where-
+
+[02:00:32] Budd Hopkins:  
+No, that's-
+
+[02:00:33] Art Bell:  
+No.
 
 [02:00:33] Budd Hopkins:  
-No, that's extremely rare.
+It's extremely rare.
 
 [02:00:34] Art Bell:  
-No, extremely rare. Look, we're at the end of our time. Let me do something productive and give your address here, simply, folks. If you want to get hold of Budd, write to IF, Box 30233, New York, New York 10011. Is that correct, Budd?
+No, extre- All right. Look, we're at the end of our time. Let me do something productive and give your address here, simply, folks. If you want to get hold of Budd, write to IF, Box 30233, New York, New York 10011. Is that correct, Budd?
 
 [02:00:54] Budd Hopkins:  
 That's correct, and I thank you very much for presenting that.

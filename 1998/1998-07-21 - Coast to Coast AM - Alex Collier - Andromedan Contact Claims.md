@@ -1453,10 +1453,16 @@ Oh, believe me, I understand. Present ideas. Listen, present ideas that threaten
 I can imagine. But you know, Art, the bottom line is, and this is my bottom line. When I decided to go public, and I put it off as long as I could.
 
 [01:53:31] Art Bell:  
-How long? Years?
+How long? When-
 
 [01:53:33] Alex Collier:  
-That's a good question. 10, 15 years.
+Years.
+
+[01:53:33] Art Bell:  
+That's a good question. When-
+
+[01:53:33] Alex Collier:  
+I put it off 10, 15 years.
 
 [01:53:35] Art Bell:  
 Really?
@@ -1465,10 +1471,10 @@ Really?
 Yes, sir. Yep. And I still get reluctant to do it. I was terrified to do your show, honestly, because I know what this information does to people. I know it turns their world upside down.
 
 [01:53:57] Art Bell:  
-All right. Have you ever?
+All right. Have you ever, have you ever-
 
 [01:53:58] Alex Collier:  
-You know, I look at the world. I look at what we've been taught, and is the world heading in a direction that is creating freedom, self, and voluntary introspection, and unconditional love? And the answer is no. It's going completely in the opposite direction.
+But, but, but, but, you know, look at, you know, I look at the world. I look at what we've been taught, and is the world heading in a direction that is creating freedom, self, and voluntary introspection, and unconditional love? And the answer is no. It's going completely in the opposite direction.
 
 [01:54:20] Art Bell:  
 Well, now we get to the book I wrote, *The Quickening*. I wrote that over two years ago now, and I'm in many ways, you know, I have mixed emotions. I'm gratified that what I wrote seems to be accurate, but it scares the crap out of me. If you want to know the truth, I see what I wrote now. Right, we're right in the middle of it all coming true, day by day by day by day, it's happening all around us in every field of human endeavor. Things are spiraling up and out of control at an exponential rate. I call it the quickening. Call it whatever you want. It's real and it's happening now.

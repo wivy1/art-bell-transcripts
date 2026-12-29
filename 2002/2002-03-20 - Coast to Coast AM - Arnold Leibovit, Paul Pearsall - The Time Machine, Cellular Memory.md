@@ -947,7 +947,7 @@ Yes, oh yes, of course.
 And that is not any weird hypothesis, and it may be because of non-locality. It may be about electricity. I'm no world expert on all the explanations. I'm here only to ask. Please don't bite my finger. Look where I'm pointing. We as scientists, not just me, but Gary Schwartz, Linda Russek, dozens of other scientists have been trying to point out: listen to your heart. It thinks differently. Heart. There is no doubt. Your brain is an arrogant, pushy, sort of a health maintenance organization that's governed by trying to get things. And I don't mean to get vulgar on your show, but by the four Fs: food, fight, flee, and sex.
 
 [01:13:09] Art Bell:  
-Yep. Oh, yeah.
+Yep. Oh, yeah. Yep.
 
 [01:13:10] Paul Pearsall:  
 Not the heart. The heart is like a little child gently tugging at your sleeve.
@@ -1099,7 +1099,7 @@ This poor little child says, "Dr. Pearsall, can you see my scar? I have a little
 And her mom says, "You can tell the doctor everything." And she said, "Well, I know that my donor's name is Krista." Now she doesn't know her donor. We're able to check later to find out that the kid's name that she got the heart from was Christine, only called Krista by her parents.
 
 [01:19:43] Art Bell:  
-I, I, I.
+Ay yi yi.
 
 [01:19:43] Paul Pearsall:  
 How'd she know that? Well, that isn't even the story yet, because then the mother says, 'Go ahead.' I guess this was kind of an insult.

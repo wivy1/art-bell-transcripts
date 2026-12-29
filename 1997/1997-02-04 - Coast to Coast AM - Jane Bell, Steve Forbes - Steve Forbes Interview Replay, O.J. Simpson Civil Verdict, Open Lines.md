@@ -4080,7 +4080,13 @@ It is kind of a little bit interesting that that nice man has predicted earthqua
 Well, that's exactly where they're predicted for, actually.
 
 [02:40:01] Caller 60 (Will):  
-Say, by the way, that fellow, somebody called me from California. I used to ship, I used to rebuild '59 Cadillacs. Did over 30 of them in my life. I wished I had some of them now. But anyway, claims that it's a '57 Cadillac Eldorado that has in the front seat an ET, and it's loaded with hemp marijuana and bamboo. I don't know if that's true or not, but it's rather interesting.
+Say, by the way, that fellow, somebody called me from California. I used to ship, I used to rebuild '59 Cadillacs. Did over 30 of them in my life. I wished I had some of them now.
+
+[02:40:15] Art Bell:  
+Mm-hmm.
+
+[02:40:15] Caller 60 (Will):  
+But anyway, claims that it's a '57 Cadillac Eldorado that has in the front seat an ET, and it's loaded with hemp marijuana and bamboo. I don't know if that's true or not, but it's rather interesting.
 
 [02:40:30] Art Bell:  
 That might be more believable if it had been a vehicle from the '60s rather than the '50s. Wildcard line, you're on the air.

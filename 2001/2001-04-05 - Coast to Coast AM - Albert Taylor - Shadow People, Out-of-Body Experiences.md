@@ -1023,7 +1023,13 @@ Okay, and another thing, one thing, when you're in that state, it is very easy t
 All right. Well, listen. Thank you very much. That's provoking to me, and it sends me over the edge. Now, now here we go. You maintain that when leaving your body, and we did cover sort of getting up out of your body, I guess, and short of having a full-length mirror above your bed, and there'll be questions about that. Seeing yourself is a key, right?
 
 [01:03:06] Albert Taylor:  
-Mm hmm. So one of them, yes.
+Mm hmm.
+
+[01:03:07] Art Bell:  
+So-
+
+[01:03:08] Albert Taylor:  
+One of them, yes.
 
 [01:03:09] Art Bell:  
 One of them. So you maintain that it is ultra safe; that nothing can go wrong.
@@ -1032,7 +1038,19 @@ One of them. So you maintain that it is ultra safe; that nothing can go wrong.
 Yes.
 
 [01:03:19] Art Bell:  
-That while you're out of your body, if anything even begins to go wrong in any way with your physical body, boom, you're back in your body again, right?
+That while you're out of your body, if anything even begins to go wrong in any way with your physical body, boom,
+
+[01:03:26] Albert Taylor:  
+You're back.
+
+[01:03:26] Art Bell:  
+You're back in your body again,
+
+[01:03:27] Albert Taylor:  
+Yeah.
+
+[01:03:27] Art Bell:  
+right?
 
 [01:03:28] Albert Taylor:  
 Yes.
@@ -1791,16 +1809,16 @@ You know, it may not happen like that. We may just evolve into these things. Lik
 No hamburgers. No fries.
 
 [01:43:23] Albert Taylor:  
-No and yeah, no pork rinds.
+No and yeah, no pork rinds and things like that.
 
 [01:43:25] Art Bell:  
-No beer. No ribs. No glasses.
+No beer. No ribs. No glasses of wine.
 
 [01:43:30] Albert Taylor:  
 No Häagen-Dazs.
 
 [01:43:32] Art Bell:  
-No Häagen-Dazs. Oh, that's different. All right, first-time caller line. You're on the air with Doctor Albert Taylor. Hi.
+No Häagen-Dazs. Oh, that's terrible. All right, first-time caller line. You're on the air with Doctor Albert Taylor. Hi.
 
 [01:43:37] Caller 8 (Scott):  
 Hello.

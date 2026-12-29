@@ -79,7 +79,13 @@ That's right.
 But I have a question. Why don't we try to stop this? Why don't we put our energies out there for everyone, like we have been doing for Terence McKenna?
 
 [00:31:02] Art Bell:  
-I- oh, thank you for mentioning that. Well, it's an idea I'm considering. Yeah. But it's a very different thing than- I mean, it's hard to go wrong wishing somebody's tumor to get smaller, or wishing them to recover from a heart attack or, you know, whatever. That's one thing, and the good there is unmistakable. But when we start tampering with basic forces of the cosmos, then I get a little edgy. So I'm still thinking about it but I'm not rejecting the idea. I'm thinking about it, okay?
+I- oh, thank you for mentioning that. Well, it's an idea I'm considering.
+
+[00:31:07] Caller 1 (Torin):  
+Yeah, because-
+
+[00:31:07] Art Bell:  
+But it's a very different thing than- I mean, it's hard to go wrong wishing somebody's tumor to get smaller, or wishing them to recover from a heart attack or, you know, whatever. That's one thing, and the good there is unmistakable. But when we start tampering with basic forces of the cosmos, then I get a little edgy. So I'm still thinking about it but I'm not rejecting the idea. I'm thinking about it, okay?
 
 [00:31:30] Caller 1 (Torin):  
 One thing that I know is, I can't remember his name, but people refer to him as Doctor Doom, how he said that he saw like a spike-

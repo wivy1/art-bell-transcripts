@@ -439,19 +439,25 @@ So I think we have to look at the second big issue, not just the consequences of
 Let me stop you for a second. A solar hydrogen economy. Tell me as much as you know about how economically feasible, viable, and really clean it would be. In other words, you use solar power to separate and create the hydrogen, which you then store and then people use as fuel. Is there any hole in that idea anywhere?
 
 [00:53:07] Michio Kaku:  
-Well, the only hole is not a technical one. The only hole is economics.
+Well, the only hole is not a technical one. The only hole is economics. Okay?
 
 [00:53:11] Art Bell:  
 Okay.
 
 [00:53:12] Michio Kaku:  
-Right. Right now, solar hydrogen is within striking distance of electricity. It's not there yet. We're still talking about prices that are maybe 50 to 70% more expensive than what you can get from oil and coal.
+Right. Right now, solar hydrogen is within striking distance of electricity. It's not there yet. We're still talking about prices that are maybe 50 to 70% more expensive than
+
+[00:53:24] Art Bell:  
+Than-
+
+[00:53:24] Michio Kaku:  
+What you can get from oil and coal.
 
 [00:53:27] Art Bell:  
 50 to 70%.
 
-[00:53:28] Michio Kaku:  
-Yeah. However, that's because it has to be jump-started by mass production. Take a look at nuclear energy. The only reason why nuclear energy got off the ground is because the U.S. federal government subsidized, to the tune of about $100 billion, research and reactor safety, the nuclear fuel cycle, and jump-started nuclear. The same thing with solar hydrogen. If you give tax credits and research, and you jump-start this technology, then you could begin to create a mass-produced technology which would reduce the cost by about 50%, and make solar hydrogen competitive with electricity coming from the Middle East.
+[00:53:27] Michio Kaku:  
+However- Yeah. However, that's because it has to be jump-started by mass production. Take a look at nuclear energy. The only reason why nuclear energy got off the ground is because the U.S. federal government subsidized, to the tune of about $100 billion, research and reactor safety, the nuclear fuel cycle, and jump-started nuclear. The same thing with solar hydrogen. If you give tax credits and research, and you jump-start this technology, then you could begin to create a mass-produced technology which would reduce the cost by about 50%, and make solar hydrogen competitive with electricity coming from the Middle East.
 
 [00:54:08] Art Bell:  
 How do you sell this idea to an oil man?
@@ -885,13 +891,25 @@ And he said that gravity doesn't pull; space pushes. Okay, so if I have a bedshe
 No, well, no. What happened is the rock is making an indentation, so the marble is slowly circling toward and will eventually hit the rock. Right.
 
 [01:29:47] Michio Kaku:  
-That's right. So in other words, the bedsheet is pushing on the marble, not that gravity pulls, but the bedsheet pushes on the marble, deflecting it into the path of a circle. Okay. Yeah. So let's say I have a crumpled sheet of paper and put little ants on a crumpled sheet of paper.
+That's right. So in other words, the bedsheet is pushing on the marble,
+
+[01:29:51] Art Bell:  
+Well-
+
+[01:29:51] Michio Kaku:  
+Not that gravity pulls, but the bedsheet pushes on the marble, deflecting it into the path of a circle. Okay?
+
+[01:29:58] Art Bell:  
+Yeah.
+
+[01:29:58] Michio Kaku:  
+So let's say I have a crumpled sheet of paper and put little ants on a crumpled sheet of paper.
 
 [01:30:03] Art Bell:  
-You guys always use ants, right?
+You guys always use ants.
 
 [01:30:05] Michio Kaku:  
-Well, that's because we think that we are the ants. Well, the ants would say that it's impossible to walk in a straight line on a crumpled sheet of paper because there are forces, invisible forces, pulling you to the left, pulling you to the right. Now we know there's no pull at all. It's just the crumpled sheet of paper that pushes, pushes the ant to the left, pushes the ant to the right. Now this crumpled sheet of paper is space. Space is invisible. That's why we can't see this force of gravity, but it's caused by the curvature of space-time. So believe it or not, the reason why you're sitting in your chair in your living room is not because gravity pulls you to the floor, but because the Earth has warped the space around you, and the space around you pushes you down to the floor. Okay.
+Right. Well, that's because we think that we are the ants. Well, the ants would say that it's impossible to walk in a straight line on a crumpled sheet of paper because there are forces, invisible forces, pulling you to the left, pulling you to the right. Now we know there's no pull at all. It's just the crumpled sheet of paper that pushes, pushes the ant to the left, pushes the ant to the right. Now this crumpled sheet of paper is space. Space is invisible. That's why we can't see this force of gravity, but it's caused by the curvature of space-time. So believe it or not, the reason why you're sitting in your chair in your living room is not because gravity pulls you to the floor, but because the Earth has warped the space around you, and the space around you pushes you down to the floor. Okay.
 
 [01:30:51] Art Bell:  
 Are you sure about that?
@@ -1236,10 +1254,16 @@ So it was written. It was destined that you would then go back in time, and then
 Is there anything that would happen potentially to the traveler? In other words, if Dr. Kaku stepped through, would his memories of the past and where he had been versus where he is now be intact, or would he simply be part of a new reality in every way, including mentally? Just step into what you would feel has always been there.
 
 [01:55:03] Michio Kaku:  
-Well, I would disagree with the science fiction writers who say that your memory is going to change and your whole being is going to change if you create what is called a timequake that is go backwards in time and create a time paradox, which then ripples back on you into the future. Right.
+Well, I would disagree with the science fiction writers who say that your memory is going to change and your whole being is going to change if you create what is called a timequake, that is, go backwards in time
+
+[01:55:14] Art Bell:  
+Uh-huh.
+
+[01:55:14] Michio Kaku:  
+And create a time paradox, which then ripples back on you into the future. Right?
 
 [01:55:19] Art Bell:  
-Yeah.
+Yes.
 
 [01:55:19] Michio Kaku:  
 I think a much simpler solution to the problem is that time forks. Time simply forks into two rivers, and then you don't have any paradoxes. The quantum theory has within it the ability to bifurcate universes, and if the universe splits off, then basically you've altered somebody else's past.

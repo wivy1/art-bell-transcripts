@@ -1127,10 +1127,16 @@ Mm-hmm.
 Yeah, you go down to the southern part of the Philippines, and Abu Sayyaf may well grab you and chop your head off. But what I'm, you know, that's a political, contentious, military kind of thing. What I'm talking about is people who just decide to go berserk and go out and kill as many people as they can before they are themselves killed.
 
 [01:36:49] John Liebert:  
-Yeah.
+Yeah, right.
 
 [01:36:49] Art Bell:  
-Yeah. There's not much that going on, doctor, and I wonder why in that you know it's 94 million people or more now, so it's a big sample. Why don't they have it, and we have so much of it? Any thoughts?
+Yeah. There's not much that going on, doctor, and I wonder why in that you know it's 94 million people or more now, so it's a-
+
+[01:36:57] John Liebert:  
+Right.
+
+[01:36:57] Art Bell:  
+Big sample. Why don't they have it, and we have so much of it? Any thoughts?
 
 [01:37:04] John Liebert:  
 Well, you know, if you're looking at it from the perspective of transcultural psychiatry, comparing one society and culture to another, you know, you can dial back to the Society Islands back in the- there's a literature out of there back in the '70s during the Vietnam War when we were again during that period of time, we were interested in violence because-

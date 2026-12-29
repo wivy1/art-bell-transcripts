@@ -59,7 +59,13 @@ All right. Well, you had a very disproportionately large number of UFO sightings
 It's part of it. What it's kind of interesting. What happened was I had the near-death experience, and it blew me open into interdimensional mind, and I could receive telepathic messages and things of that nature. What's interesting here is there's also a real long history of UFO activity in the area.
 
 [00:05:15] Art Bell:  
-Now, see if it was just you, I'd say it sounds like you fell out there on the ranch, got a big bump on your head, and began seeing things. The trouble is, we've got a lot of high-class witnesses here, so maybe what you're saying has some weight. I mean, maybe you did. I don't know what you did. I mean, you know, a multiverse and an interdimensional mind; those are different, difficult concepts for the audience to grasp. And it sounds a little nutty on the face of it, but.
+Now, see if it was just you, I'd say it sounds like you fell out there on the ranch, got a big bump on your head, and began seeing things. The trouble is, we've got a lot of high-class witnesses here, so maybe what you're saying has some weight. I mean, maybe you did. I don't know what you did. I mean, you know, a multiverse and an interdimensional mind; those are different, difficult concepts for the audience to grasp. And it sounds a little nutty on the face of it, but -
+
+[00:05:46] James Gilliland:  
+Yeah.
+
+[00:05:47] Art Bell:  
+But.
 
 [00:05:50] James Gilliland:  
 Well, I can explain it, you know, with physics, because you know a lot of people think they're just a body and a personality, and they think that they're just this physical mass here, but the genome experiment proved that there's only 30,000 genes, and they expected to have at least 100,000 to actually operate this physical body. So the genome experiment brought to us that actually proved that there is an outside intelligence that is actually operating the physical body, because there's not enough genetic material to do it. So that's one thing. Now you have Michio Kaku on your show quite a bit, and he talks about you know the other dimensions.
@@ -449,10 +455,31 @@ Suddenly they would just sort of veer off, light up, and just shoot off into the
 It does. Robert, in the interest of time, I'm going to scoot and thank you so very much for being here.
 
 [00:29:22] Robert:  
-Hey, thanks for having me. And James, take care of yourself and be well.
+Hey, thanks for-
+
+[00:29:22] James Gilliland:  
+Thanks, Robert.
+
+[00:29:23] Robert:  
+Thanks for having me. And James, take care of yourself and be well.
+
+[00:29:26] James Gilliland:  
+All right.
 
 [00:29:26] Art Bell:  
-All right, James. I've got a fast last question, a real quick one, and that would be: you apparently use flashing lights. Now, CSETI does that as well. They believe that flashing lights attract UFOs. You use them? Why?
+All right, James. I've got a fast last question, a real quick one, and that would be: you apparently use flashing lights. Now, CSETI does that as well.
+
+[00:29:39] James Gilliland:  
+Yeah.
+
+[00:29:39] Art Bell:  
+They believe that flashing lights attract UFOs.
+
+[00:29:43] James Gilliland:  
+Mm-hmm.
+
+[00:29:44] Art Bell:  
+You use them? Why?
 
 [00:29:46] James Gilliland:  
 Well, actually, we had Steven Greer up here, and he came and did one of his trainings up here, and I lost track of how many UFOs we saw, and we actually got two enormous triangles on film.
@@ -875,7 +902,13 @@ Yeah, I've had lots of thoughts about that. There's a, you know, same thing in t
 And so you did, or having three jobs, you didn't.
 
 [01:02:42] Robert Zimmerman:  
-I didn't, and that's why I don't teach there anymore.
+I didn't, and that's why I don't -
+
+[01:02:43] Art Bell:  
+I see.
+
+[01:02:43] Robert Zimmerman:  
+Teach there anymore.
 
 [01:02:44] Art Bell:  
 I see.
@@ -1360,7 +1393,13 @@ All right.
 All right. Hey, thanks a lot, Art.
 
 [01:44:58] Art Bell:  
-Right, you're very welcome. Take care. You're on the air, Coast to Coast AM with Robert Zimmerman. Good morning.
+Right.
+
+[01:44:59] Robert Zimmerman:  
+Thank you.
+
+[01:44:59] Art Bell:  
+You're very welcome. Take care. You're on the air, Coast to Coast AM with Robert Zimmerman. Good morning.
 
 [01:45:04] Caller 3 (Galactra):  
 Good morning.

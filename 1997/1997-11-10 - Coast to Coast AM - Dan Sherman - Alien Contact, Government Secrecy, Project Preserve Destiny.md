@@ -1418,19 +1418,37 @@ Dan, did you see the movie Contact?
 I did.
 
 [01:50:03] Art Bell:  
-Okay, good. Good, finally. Somebody else is on. Do you remember the very end of the movie where they were uh huh,
+Okay, good. Good, finally. Somebody else is on. Do you remember the very end of the movie where they were questioning
 
-[01:50:18] Dan Sherman:  
-Jodie Foster.
+[01:50:17] Dan Sherman:  
+Uh-huh. Jodie Foster.
 
 [01:50:19] Art Bell:  
-Jodie Foster about the entire experience she had had. Remember that, and they were saying things like, "Do you have one shred of proof, anything tangible whatsoever, that could help us believe your story?"
+Jodie Foster about the entire experience she had had.
+
+[01:50:23] Dan Sherman:  
+Mm-hmm.
+
+[01:50:23] Art Bell:  
+Remember that?
+
+[01:50:24] Dan Sherman:  
+Mm-hmm.
+
+[01:50:24] Art Bell:  
+And they were saying things like, "Do you have one shred of proof, anything tangible whatsoever, that could help us believe your story?"
 
 [01:50:40] Dan Sherman:  
 And guess what her answer was?
 
 [01:50:42] Art Bell:  
-I know what her answer was. I'm wondering what yours is.
+I know what her answer was.
+
+[01:50:44] Dan Sherman:  
+Yeah.
+
+[01:50:44] Art Bell:  
+I'm wondering what yours is.
 
 [01:50:47] Dan Sherman:  
 It's a very, very good correlation to it, and of course they touched on the I think a lot in the spiritual aspect of equating it to it and faith and all that stuff.

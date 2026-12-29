@@ -1574,10 +1574,28 @@ It's just the way they've smudged the pixels around where they lay the feet end.
 Yeah. See.
 
 [02:05:10] Caller 9:  
-That's and the coloration on the feet. The feet look real. Yeah, they do. The legs are a different color. And it's just
+That's and the coloration on the feet. The feet look real.
+
+[02:05:15] Art Bell:  
+Yeah, they do.
+
+[02:05:15] Caller 9:  
+And then the legs are a different color. And it's just
 
 [02:05:19] Art Bell:  
-All right. Let's say for a second that you didn't believe that it was a fake picture. Let's say that you let's say you thought it was genuine. What would you say we were looking at?
+All right. Let's say for a second that you didn't believe that it was a fake picture. Let's say that you-
+
+[02:05:26] Caller 9:  
+Certainly, yeah.
+
+[02:05:27] Art Bell:  
+Let's say you thought it was genuine.
+
+[02:05:29] Caller 9:  
+Mm-hmm.
+
+[02:05:29] Art Bell:  
+What would you say we were looking at?
 
 [02:05:31] Caller 9:  
 Well, it's like an amorphous mass, really. When I first looked at it, just from your thumbnail,
@@ -3203,7 +3221,13 @@ Yes, ma'am.
 From Nashville.
 
 [03:13:27] Art Bell:  
-Oh, really? You know what? We just got the survey for Nashville today.
+Oh, really? You know what?
+
+[03:13:28] Caller 30 (Pat):  
+Yeah?
+
+[03:13:28] Art Bell:  
+We just got the survey for Nashville today.
 
 [03:13:31] Caller 30 (Pat):  
 Yes.

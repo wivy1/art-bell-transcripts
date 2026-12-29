@@ -677,7 +677,13 @@ Yes, Einstein taught us that energy, momentum, mass. That's basically what E = m
 Huh. So you could have a smaller object, like a pulsar, for example, rotating very, very, very quickly, and it would have additional gravity.
 
 [00:58:46] Lisa Randall:  
-Well, pulsars aren't necessarily small, but just the fact that light can - light experiences gravity. The fact that light bends in a gravitational field of a star or whatever. The fact that light bends is telling you that light doesn't have mass, but light does carry energy. So it's that energy that is responding to the gravitational field.
+Well, pulsars aren't necessarily small, but just the fact that light can - light experiences gravity. The fact that light bends in a gravitational field of a star or whatever. The fact that light bends is telling you that light doesn't have mass, but light does carry energy. So it's that energy that is responding
+
+[00:59:04] Art Bell:  
+Right.
+
+[00:59:04] Lisa Randall:  
+to the gravitational field.
 
 [00:59:07] Art Bell:  
 Right. Right. So even light, yes, and it does indeed bend, doesn't it?

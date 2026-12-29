@@ -286,7 +286,13 @@ Okay. My mother lived in Las Vegas, and her third husband left every morning at 
 Yes, that would have been the old dot matrix printer paper. Yes,
 
 [00:38:02] Caller 5:  
-Right. And on this paper, it's about 15 feet long. It talks about Majestic 12 and what they did and who they were and all kinds of different subjects. And at the very bottom of it is John Lear's name, dated 1979.
+Right. And on this paper, it's about 15 feet long. It talks about Majestic 12 and what they did and who they were and all kinds of different subjects. And at the very bottom of it is John Lear's name,
+
+[00:38:17] Art Bell:  
+Yes.
+
+[00:38:17] Caller 5:  
+Dated 1979.
 
 [00:38:20] Art Bell:  
 He said John Lear. Yes.
@@ -747,7 +753,13 @@ That's right, and that's why the Earth, I think, in the last 500 million years, 
 We have seen some rather large gamma ray bursts, some that really have shocked the scientists, and that's yet another way the Earth could be virtually scorched of all life, isn't it? In other words, a strong enough one, and life would cease.
 
 [01:18:20] Peter Ward:  
-Oh, sure. These gamma ray bursts are directed, and we can imagine them wiping out thousands of planets, just eliminating life from thousands of planets in their way. But the good news is, the majority of gamma ray bursts and the directionality are from the center of the galaxy. We are a long way. We are in the galactic outposts, and again, that's a very favorable place. I've had this argument with SETI. You know, you talked about Contact in the movie, and they've got the beautiful Jodie Foster. It turns out that Ellie, the heroine of that movie, is a real person, and her name-
+Oh, sure. These gamma ray bursts are directed, and we can imagine them wiping out thousands of planets.
+
+[01:18:26] Art Bell:  
+Mm-hmm.
+
+[01:18:26] Peter Ward:  
+Just eliminating life from thousands of planets in their way. But the good news is, the majority of gamma ray bursts and the directionality are from the center of the galaxy. We are a long way. We are in the galactic outposts, and again, that's a very favorable place. I've had this argument with SETI. You know, you talked about Contact in the movie, and they've got the beautiful Jodie Foster. It turns out that Ellie, the heroine of that movie, is a real person, and her name-
 
 [01:18:55] Art Bell:  
 I know. I've talked to her,

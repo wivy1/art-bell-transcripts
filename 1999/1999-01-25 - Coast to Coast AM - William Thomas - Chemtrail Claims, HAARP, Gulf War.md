@@ -1449,7 +1449,7 @@ The problem, of course, is going to be other than anecdotal evidence, which we h
 Yes.
 
 [02:08:24] Art Bell:  
-Other than anecdotal evidence, there's going to want hard proof.
+Other than anecdotal evidence, there's going to want hard proof. Now
 
 [02:08:31] William Thomas:  
 Absolutely. You guys, we're hearing this stuff doesn't hang around long enough to conveniently go to a lab. Though I do have indications of some lab tests being done and the results never being released. This is going to be, pardon me, but the real sticking point of this story.

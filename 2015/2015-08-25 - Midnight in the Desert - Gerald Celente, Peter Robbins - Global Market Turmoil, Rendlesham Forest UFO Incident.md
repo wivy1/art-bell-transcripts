@@ -121,7 +121,13 @@ When the South Tower was in flames.
 Yeah. Are you? Wow. So you're comparing this? It's an economic 9/11. Is that-
 
 [00:13:16] Gerald Celente:  
-What I’m comparing to is that they always throw- You pick up the New York Times this weekend. Matter of fact, I have it right here. And every day I read both the New York Times, Financial Times, Wall Street Journal, plus tons of other stuff, but hard copy. Here, this is from the front page of Saturday's New York Times. Now remember, the market started sinking really bad on Thursday, Friday. Here's the headline. Here's the headline across the front page of the Business Day. This week's market sell-off may not be such a bad thing. And then the very last line this guy writes, he says, "In the meantime, the best response for most investors trying to grapple with the latest bout of volatility is to take a deep breath."
+What I’m comparing to is that they always throw- You pick up the New York Times this weekend. Matter of fact, I have it right here. And every day I read both the New York Times, Financial Times, Wall Street Journal, plus tons of other stuff, but hard copy. Here, this is from the front page of Saturday's New York Times. Now remember, the market started sinking really bad on Thursday, Friday.
+
+[00:13:38] Art Bell:  
+Oh yeah.
+
+[00:13:38] Gerald Celente:  
+Here's the headline. Here's the headline across the front page of the Business Day. This week's market sell-off may not be such a bad thing. And then the very last line this guy writes, he says, "In the meantime, the best response for most investors trying to grapple with the latest bout of volatility is to take a deep breath."
 
 [00:13:58] Art Bell:  
 Yeah, yeah, that's what they're all saying.
@@ -250,7 +256,19 @@ Yeah,
 Very cool.
 
 [00:22:42] Gerald Celente:  
-I said, read the headlines, listen to business news broadcasts across the Western world. Financial fingers are all pointing to China as the culprit for both sparking the global equity market meltdown and for keeping it going. The first shot across the Dow, when it was trading some 2,000 points above Tuesday's close, was blamed on the People's Bank of China for cheapening its currency. Quote: China risks clash with U.S. as 1.9% devaluation surprises market. Financial Times, 12 August 2015. Omitted from the headline blame game in FT and other business news coverage was that U.S. equity markets, as I've mentioned to you before, have been downtrending since late July. Yet, as the global stock plunge accelerated over the next few weeks, with the yuan devaluation story fading from the news, the business media then blamed the sell-off on China's economic woes and how its slowing economy was impacting the global economy. In fact, even Republican President front-runner Donald Trump weighed in by warning that, quote, "China's taking our jobs. They're taking our money. They'll bring us down. We have nobody. We have nobody that has a clue."
+I said, read the headlines, listen to business news broadcasts across the Western world. Financial fingers are all pointing to China as the culprit for both sparking the global equity market meltdown and for keeping it going.
+
+[00:22:56] Art Bell:  
+Mm-hmm.
+
+[00:22:57] Gerald Celente:  
+The first shot across the Dow, when it was trading some 2,000 points above Tuesday's close, was blamed on the People's Bank of China for cheapening its currency. Quote:
+
+[00:23:06] Art Bell:  
+Right.
+
+[00:23:06] Gerald Celente:  
+China risks clash with U.S. as 1.9% devaluation surprises market. Financial Times, 12 August 2015. Omitted from the headline blame game in FT and other business news coverage was that U.S. equity markets, as I've mentioned to you before, have been downtrending since late July. Yet, as the global stock plunge accelerated over the next few weeks, with the yuan devaluation story fading from the news, the business media then blamed the sell-off on China's economic woes and how its slowing economy was impacting the global economy. In fact, even Republican President front-runner Donald Trump weighed in by warning that, quote, "China's taking our jobs. They're taking our money. They'll bring us down. We have nobody. We have nobody that has a clue."
 
 [00:23:55] Art Bell:  
 He basically, I think, said, "I told you so."
@@ -641,7 +659,13 @@ It is.
 But that he remembered all of them, wrote them out in 16 pages of notebook paper, got them right, and experts have been working with them. And who am I to say it's wrong? Although, again, I think, with respect, that this is something that was put in his head to create the impression, to create a bit of a shiny object and a sideshow to take the attention away from the more stoic, boring.
 
 [00:55:34] Art Bell:  
-All right. Well, I hate to ask this, but I'm going to ask it. Is it something that he said on the spot happened, or is this something that he mentioned much later?
+All right. Well, I hate to ask this, but I'm going to ask it.
+
+[00:55:37] Peter Robbins:  
+Yeah.
+
+[00:55:37] Art Bell:  
+Is it something that he said on the spot happened, or is this something that he mentioned much later?
 
 [00:55:46] Peter Robbins:  
 Ah, we get two things on that. Nick, who is the lead writer on the book, says it's a secret he kept for 30 years. But then we learn that he talked about it in hypnotic regression as early as 1994. And John Burroughs says that he never told him about it until October of 1997, which is 29 years and nine months later.
@@ -1618,7 +1642,19 @@ Art, it's great to hear you back.
 It's good to be here. Thank you.
 
 [02:09:51] Caller 7:  
-Two things. Number one, great stance last night about your announcement about the radios, stations, and everything. Shout out to the Art Bell Midnight in the Desert fans on Facebook. We're all talking about you right now.
+Two things. Number one, great stance last night about your announcement about the radios,
+
+[02:09:57] Art Bell:  
+Thank you.
+
+[02:09:57] Caller 7:  
+stations, and everything. Shout out to the Art Bell Midnight in the Desert fans on Facebook.
+
+[02:10:02] Art Bell:  
+Okay.
+
+[02:10:03] Caller 7:  
+We're all talking about you right now.
 
 [02:10:04] Art Bell:  
 Right.

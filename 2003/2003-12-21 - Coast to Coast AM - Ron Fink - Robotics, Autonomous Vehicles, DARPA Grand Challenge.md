@@ -1368,7 +1368,7 @@ It detects that its driver is impaired.
 Oh, so it has a driver.
 
 [00:59:30] Ron Fink:  
-Well, we can assume that it could in a commercial in a civilian.
+Well, we can assume that it could in a commercial- in a civilian setting.
 
 [00:59:34] Art Bell:  
 So it decides the driver is impaired with like a point two, God knows what, right? Totally-
@@ -3081,10 +3081,10 @@ I think the robot would have to allow that.
 Oh.
 
 [02:18:58] Ron Fink:  
-Now that's a tough one, isn't it?
+Now that's a tough one, isn't it? See?
 
 [02:19:00] Art Bell:  
-See, I intended it to be.
+I intended it to be.
 
 [02:19:03] Ron Fink:  
 And that is a good one. Very good question, ponder. And you can bet we'll be talking about this after this discussion is over.

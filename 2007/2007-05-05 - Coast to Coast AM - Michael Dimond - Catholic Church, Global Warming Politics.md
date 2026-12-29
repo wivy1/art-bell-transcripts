@@ -648,10 +648,10 @@ Baptized in RCC.
 What was that?
 
 [01:11:12] Art Bell:  
-She, her actual words were: "He was never baptized in RCC in the Roman Catholic Church."
+She, her actual words were: "He was never baptized in RCC."
 
-[01:11:19] Michael Dimond:  
-That's not true. I was baptized in the Roman Catholic Church,
+[01:11:17] Michael Dimond:  
+In the Roman Catholic Church. That's not true. I was baptized in the Roman Catholic Church,
 
 [01:11:23] Art Bell:  
 And is not even a valid RCC, much less a Benedictine. So,

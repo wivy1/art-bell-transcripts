@@ -106,9 +106,10 @@ Just go back one moment to the corpse during the autopsy. I have a line here fro
 [00:15:20] Linda Moulton Howe:  
 And the color of the mass taken from the skull appears very dark on the film, where human brain tissue would appear white.
 
-[00:15:28] Art Bell:  
+[00:15:28] George Wingfield:  
 That's right.
 
+[00:15:29] Art Bell:  
 Gee, we seem to go up and down and up and down on this thing. First, people seem to be leaning toward it as a fraud, but after listening to the two of you this evening, it sounds like. Well, it sounds like.
 
 [00:15:43] Linda Moulton Howe:  
@@ -508,7 +509,13 @@ You like sounds, Greg? I'll tell you, Linda Moulton Howe. Did you happen to hear
 [01:02:19] Greg Long:  
 No, I'd love to hear that. You know, I have a recording as well that I might send you. Art, I'll just send it to you later. It's also a Bigfoot cry up in Snohomish, Washington. Snohomish has historically been a very active area for Bigfoot.
 
-But the answer to your caller's question about whether Bigfoot is or whether we are what a successful genetic experiment-I guess you might say-sure, I really don't know how to answer that. Grover Krantz is someone you might want to invite here on your show. He's been studying Bigfoot for 20 years. He is an anthropologist at Washington State University.
+But the answer to your caller's question about whether Bigfoot is or whether we are what a successful genetic experiment-I guess you might say.
+
+[01:02:41] Art Bell:  
+Sure.
+
+[01:02:42] Greg Long:  
+I really don't know how to answer that. Grover Krantz is someone you might want to invite here on your show. He's been studying Bigfoot for 20 years. He is an anthropologist at Washington State University.
 
 [01:02:54] Art Bell:  
 Ah,

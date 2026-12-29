@@ -314,7 +314,13 @@ Gotcha.
 We turn our attention to that moment where we have that one frame, and we use that as a jump-off point, as a reference point for all the other associated and connected information, gaining closer and closer target contact. That specific event being a target, and we fill in all the blanks in a very rigorous way. That's that we teach. That's taught on the tapes, and that we use as a military team.
 
 [00:40:57] Art Bell:  
-Okay, but then in the next instant, could you look at the next instant in time, absolutely, and see if it was suddenly gone from the physical reality?
+Okay, but then in the next instant, could you look at the next instant in time -
+
+[00:41:01] Ed Dames:  
+Absolutely.
+
+[00:41:02] Art Bell:  
+And see if it was suddenly gone from the physical reality?
 
 [00:41:07] Ed Dames:  
 Absolutely, we can track it left using conventional timelines. We can go back in time to the moment prior. Where was it? When where was it prior to just showing up? Where was it when it disappeared?
@@ -398,7 +404,13 @@ Yes, it's outside of the it's outside of a belief system or any requirement that
 Of course.
 
 [00:50:58] Ed Dames:  
-So I began a series of projects again under the table, but I did go to my boss, who was the head of Science and Technology for the Defense Intelligence Agency. He was my senior rater in the military, and I said, "Look, we have a tool this remote viewing. At that time, it was coordinate remote viewing. It was not as exacting as it is today in PSI TECH, but it was still powerful. We have a tool that, for the first time, can look at something that has a phenomenon, the UFO phenomenon, in this case, that has heretofore been inscrutable, and gather some information on it. He was chomping at the bit personally because he was personally interested in this as I was.
+So I began a series of projects again under the table, but I did go to my boss, who was the head of Science and Technology for the Defense Intelligence Agency. He was my senior rater in the military, and I said, "Look, we have a tool this remote viewing. At that time, it was coordinate remote viewing. It was not as exacting as it is today in PSI TECH, but it was still powerful. We have a tool that, for the first time, can look at something that has a phenomenon, the UFO phenomenon, in this case, that has heretofore been inscrutable, and gather some information on it. He was chomping at the bit personally because he was personally -
+
+[00:51:40] Art Bell:  
+Interested.
+
+[00:51:40] Ed Dames:  
+Interested in this as I was.
 
 [00:51:42] Art Bell:  
 Sure,
@@ -527,7 +539,13 @@ Makes sense.
 So what we did was to remote view the contact protocols that are used for the for initial entry into a federation, and that is why we're heading for Polynesia because there's something there's both a place and a set of conditions that we must partake of that we've got to engage in order to initiate this contact that we know will happen.
 
 [01:02:41] Art Bell:  
-All right. In the movie Contact, they did it by receiving a radio, actually, eventually, albeit a television signal from elsewhere from Vega, I believe it was. I believe in Project Starman, you are contemplating the use of laser technology, aren't you?
+All right. In the movie Contact, they did it by receiving a radio, actually, eventually, albeit a television signal from elsewhere from Vega, I believe it was.
+
+[01:02:54] Ed Dames:  
+Mm-hmm.
+
+[01:02:55] Art Bell:  
+I believe in Project Starman, you are contemplating the use of laser technology, aren't you?
 
 [01:03:02] Ed Dames:  
 To a certain degree.

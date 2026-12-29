@@ -1303,10 +1303,16 @@ And I was the anchorman. The man before me on my side was a solicitor who has wo
 You mean they? You mean they didn't get Phil Klass over there?
 
 [02:04:46] Stanton Friedman:  
-No, no. The opposition was a writer, a very clever writer, who also seemed to be ignorant of the facts. I presented slides for 20 minutes. Anyway, what was important is the bottom line. Only members can vote. Anybody can go to the place, but the only members can vote on the topic at hand after the debate. And it was 207 to 140. 60% said, "Yea, verily, Earth is being visited by intelligent."
+No, no. The opposition was a writer, a very clever writer, who also seemed to be ignorant of the facts. I presented slides for 20 minutes. Anyway, what was important is the bottom line. Only members can vote. Anybody can go to the place, but the only members can vote on the topic at hand after the debate. And it was 207 to 140. 60% said, "Yea, verily, Earth is being visited by intelligent-"
 
 [02:05:14] Art Bell:  
-Congratulations, you won.
+Congratulations.
+
+[02:05:15] Stanton Friedman:  
+Life.
+
+[02:05:15] Art Bell:  
+So you, you won.
 
 [02:05:17] Stanton Friedman:  
 Yeah, you know what surprised me? I did 40 interviews during that two-week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that 98% of the English journalists knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get 60% under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I.

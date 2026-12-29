@@ -1370,10 +1370,16 @@ Exactly. All right. Well, I wanted to. I'm going to dig up because I have somewh
 You get that tape and play it for me.
 
 [01:01:32] Caller 11 (Super Dave):  
-And I'm going to try and find it for you. All right,
+And I'm going to try and find it for you, Art.
 
 [01:01:33] Art Bell:  
-All right. Take care. I know certainly Ed Dames made that prediction, and it came true. Say what you will, and much is said, of course, about Ed Dames, but many of his predictions have come true. Some haven't. Some have yet to manifest if they're going to. And let's see, is there really? Are there really any that? I'm not sure I could say there are any that absolutely have not occurred. But I know there are quite a few that have. And the jet stream was definitely one of them. Mutations of frogs and fish - that was definitely one of them. Another one of them. Very seriously difficult predictions to make that came true.
+All right.
+
+[01:01:34] Caller 11 (Super Dave):  
+All righty.
+
+[01:01:35] Art Bell:  
+Take care. I know certainly Ed Dames made that prediction, and it came true. Say what you will, and much is said, of course, about Ed Dames, but many of his predictions have come true. Some haven't. Some have yet to manifest if they're going to. And let's see, is there really? Are there really any that? I'm not sure I could say there are any that absolutely have not occurred. But I know there are quite a few that have. And the jet stream was definitely one of them. Mutations of frogs and fish - that was definitely one of them. Another one of them. Very seriously difficult predictions to make that came true.
 
 East of the Rockies, you're on the air. Hi.
 
@@ -1509,7 +1515,31 @@ Probably one of your younger listeners. Anyway, my grandpa, he said, "Oh, listen
 But anyway, my question is, how could I get into doing this pirate radio?
 
 [01:07:20] Art Bell:  
-Yeah, I think that I have to refrain from giving you specific instructions because I really don't want to get in more trouble than I'm in already, but there are lots of- Are you? You're on the internet, right? You said you had a computer. Go to one of the search engines, Yahoo, whatever, and just enter pirate radio. And
+Yeah, I think that I have to refrain from giving you specific
+
+[01:07:26] Caller 13:  
+Uh-huh.
+
+[01:07:26] Art Bell:  
+instructions because I really don't want to get in more trouble than I'm in already,
+
+[01:07:31] Caller 13:  
+Uh-huh.
+
+[01:07:32] Art Bell:  
+but there are lots of- Are you? You're on the internet, right? You said you had a computer.
+
+[01:07:35] Caller 13:  
+Yep.
+
+[01:07:36] Art Bell:  
+Go to one of the search engines,
+
+[01:07:39] Caller 13:  
+Mm-hmm.
+
+[01:07:41] Art Bell:  
+Yahoo, whatever, and just enter pirate radio. And
 
 [01:07:44] Caller 13:  
 Oh yeah, I've done that before. I got a couple of.
@@ -1663,10 +1693,28 @@ Okay. I heard a young man just a few minutes ago when I was looking the radio, t
 Right.
 
 [01:13:46] Caller 15 (Mel):  
-Just recently, I understand some winds have never been recorded that high before hit one of our islands. I think it was Guam.
+Just recently, I understand some winds have never been recorded that high before
+
+[01:13:49] Art Bell:  
+That's right.
+
+[01:13:49] Caller 15 (Mel):  
+hit one of our islands.
+
+[01:13:50] Art Bell:  
+That's-
+
+[01:13:51] Caller 15 (Mel):  
+I think it was Guam.
 
 [01:13:52] Art Bell:  
-Oh, listen. We have had winds on mountaintops. Yeah. In the Northeast, record-breaking winds that have never been recorded. Islands, as you point out, we've had typhoons that have reached record, proportions.
+Oh, listen. We have had winds on mountaintops.
+
+[01:13:57] Caller 15 (Mel):  
+Yeah.
+
+[01:13:57] Art Bell:  
+In the Northeast, record-breaking winds that have never been recorded. Islands, as you point out, we've had typhoons that have reached record, proportions.
 
 [01:14:09] Caller 15 (Mel):  
 Correct.
@@ -2211,7 +2259,7 @@ Sure,
 I think they can go to the mom and pop delis, the gas stations, offer them a means of advertising that right now is cut off to them. So I do think. Plus, there's another advantage to this.
 
 [01:41:51] Art Bell:  
-Now, gentlemen, women, now you're really stepping on toes because what you're talking about is not just the ability to broadcast information or music. You're talking about the ability to be licensed to actually carry commercial content.
+Now, wait a minute, wait a minute. Now you're really stepping on toes because what you're talking about is not just the ability to broadcast information or music. You're talking about the ability to be licensed to actually carry commercial content.
 
 [01:42:05] Pat Murphy:  
 Oh, absolutely.

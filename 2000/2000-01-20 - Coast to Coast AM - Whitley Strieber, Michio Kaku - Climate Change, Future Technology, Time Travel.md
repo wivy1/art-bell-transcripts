@@ -1464,10 +1464,13 @@ Shifting, right? And then Pluto would not be where you expect it to be. And then
 So in other words, we had better figure out how to get the heck off this planet before something like that does happen.
 
 [01:41:51] Michio Kaku:  
-That's right. We have plenty of time, but yes, there is this danger factor that the universe is a cosmic shooting gallery. There's lots of debris out there, lots of meteors, comets, and now we realize there're wandering black holes out there too. Incredible!
+That's right. We have plenty of time, but yes, there is this danger factor that the universe is a cosmic shooting gallery. There's lots of debris out there, lots of meteors, comets, and now we realize there're wandering black holes out there too.
 
-[01:42:07] Caller 2 (Dobbin):  
-Thanks a lot.
+[01:42:05] Art Bell:  
+Mm-hmm.
+
+[01:42:06] Caller 2 (Dobbin):  
+Incredible. Thanks a lot.
 
 [01:42:07] Art Bell:  
 You bet. Take care. East of the Rockies, you're on the air with Dr. Kaku. Hi.

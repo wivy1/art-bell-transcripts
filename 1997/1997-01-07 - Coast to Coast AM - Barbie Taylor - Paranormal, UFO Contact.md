@@ -2714,7 +2714,13 @@ All right, thanks.
 Right, you bet. Sure, why not? You can do that. I think that really is a very special song to me. Very special song. It is a weird night tonight, isn't it? Don't you feel it? It's like everything is, is like somebody's singing a song that is just a beat or two off tune. It's the only good analogy I can come up with. West of the Rockies, you're on the air. Good morning.
 
 [02:51:25] Caller 36 (Steve):  
-Good morning, sir. Hi. My name is Steve. I'm calling from Kauai.
+Good morning, sir.
+
+[02:51:26] Art Bell:  
+Hi.
+
+[02:51:27] Caller 36 (Steve):  
+My name is Steve. I'm calling from Kauai.
 
 [02:51:29] Art Bell:  
 Ah, Kauai. Yes, sir.

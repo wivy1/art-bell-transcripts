@@ -1227,7 +1227,19 @@ Right, but it's pretty amazing, eh?
 It is amazing. Of course, it is. A lot of what we've heard tonight, what we've talked about tonight is amazing. East of the Rockies. Very quickly, you're on the air, Jim in Lakewood.
 
 [02:37:35] Caller 31 (Jim):  
-Yes. Hi. What happened was I rented a place. It was an older house, a downstairs house, and I remember when I closed the door when I was leaving, I could feel that like when you have a magnet, you get like that reverse polarity. It felt like something jerked the door. That said, you know, like I couldn't close the door when I was leaving when I closed the deal with the landlady. Well, it was like a warning. And later on, what happened was I had like an infection and a blood infection, and I was in the downstairs, and the guy that rented upstairs with this lady that he, she was like 98 pounds, and he was like 250. He beat her to death, and I listened to her die. And I saw her apparition in my bedroom, and she said, "You know, don't come up to help me." And I thought, "Don't come up to help me." I thought I was like delirious because of the blood infection. Later on, the cops came the next day after he had killed her by kicking her so bad he fractured her liver, dragged her across the floor. I witnessed all of that by listening to it. Well, they said that he had upside down crosses and this and that, but you know what? I got out of that. She gave me strength because you know what? Right now, I am armed to say that if it ever comes again, evil ever comes again, I'm ready for it.
+Yes. Hi. What happened was I rented a place. It was an older house, a downstairs house, and I remember when I closed the door when I was leaving, I could feel that like when you have a magnet, you get like that reverse polarity. It felt like something jerked the door. That said, you know, like I couldn't close the door when I was leaving when I closed the deal with the landlady. Well, it was like a warning. And later on, what happened was I had like an infection and a blood infection, and I was in the downstairs, and the guy that rented upstairs with this lady that he, she was like 98 pounds, and he was like 250. He beat her to death, and I listened to her die.
+
+[02:38:15] Art Bell:  
+Oh my God.
+
+[02:38:15] Caller 31 (Jim):  
+And I saw her apparition in my bedroom, and she said, "You know, don't come up to help me." And I thought, "Don't come up to help me." I thought I was like delirious because of the blood infection. Later on, the cops came the next day after he had killed her by kicking her so bad he fractured her liver, dragged her across the floor.
+
+[02:38:34] Art Bell:  
+Oh my God.
+
+[02:38:35] Caller 31 (Jim):  
+I witnessed all of that by listening to it. Well, they said that he had upside down crosses and this and that, but you know what? I got out of that. She gave me strength because you know what? Right now, I am armed to say that if it ever comes again, evil ever comes again, I'm ready for it.
 
 [02:38:53] Art Bell:  
 Gotcha. All right. Well, I guess the best offense or defense, that is to say, is a good offense. All right, everybody, that's it. We're out of time. Ghost to Ghost AM. 2006. I'm Art Bell. It has been my pleasure to be your host. You all have a good night. See you next year with another version.

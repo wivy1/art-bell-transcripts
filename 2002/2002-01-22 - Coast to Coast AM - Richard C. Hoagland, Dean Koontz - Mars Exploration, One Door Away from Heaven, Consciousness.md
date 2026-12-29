@@ -818,7 +818,19 @@ It's a book I'm working on now called By the Light of the Moon, and it's again- 
 In all of these books that you write, this is kind of a question. I guess you don't have to answer. A while ago, you were stressing that we need to remain optimistic because of our beliefs about consciousness, and I tend to agree with that. But in the majority of your books, you're writing about some pretty scary negative stuff, and it's impossible not to believe, Dean, that you know there's a part of you, there's a part of your brain in which you know. I mean, some of this has got to be you. It comes from you, right?
 
 [02:16:23] Dean Koontz:  
-Oh, I think that it's very interesting you make that observation because just today my editor sent me this thing from a columnist. I think it was in the Fort Wayne Star Telegram or somewhere like that in Texas. He said he loves reading my books because they have this weird quality and they have these this darkness that you things that are in our real lives. They're not vampires and werewolves and that sort of thing, but things that can actually happen. And yet it's all wrapped up in a faith in humanity and an optimism about the future that takes you into this dark place, but in the end leaves you feeling uplifted and confident about things. And that's actually how I feel.
+Oh, I think that it's very interesting you make that observation because just today my editor sent me this thing from a columnist. I think it was in the Fort Wayne Star Telegram or somewhere like that in Texas. He said he loves reading my books because they have this weird quality and they have these this darkness that you-
+
+[02:16:42] Art Bell:  
+Yes.
+
+[02:16:43] Dean Koontz:  
+Things that are in our real lives. They're not vampires and-
+
+[02:16:45] Art Bell:  
+Yes.
+
+[02:16:46] Dean Koontz:  
+And werewolves and that sort of thing, but things that can actually happen. And yet it's all wrapped up in a faith in humanity and an optimism about the future that takes you into this dark place, but in the end leaves you feeling uplifted and confident about things. And that's actually how I feel.
 
 [02:17:02] Art Bell:  
 But still, you can't get there without knowing something about it.
@@ -872,7 +884,13 @@ It's I look I've considered all kinds of things about it. I've even said that th
 A lot of people would not understand all of this, and they would translate it to ego. And I can see how it could easily be seen that way, but that's not what it is. It's just something that happens, and you just know you are there, boy. You are doing it right.
 
 [02:22:41] Dean Koontz:  
-In fact, you're exactly right. It's attributed to ego, but it's exactly the opposite. When you have these periods, and when you come out of these periods, you feel like it had nothing to do with you in a way. It's very humbling.
+In fact, you're exactly right. It's attributed to ego, but it's exactly the opposite.
+
+[02:22:45] Art Bell:  
+Mm-hmm.
+
+[02:22:46] Dean Koontz:  
+When you have these periods, and when you come out of these periods, you feel like it had nothing to do with you in a way. It's very humbling.
 
 [02:22:55] Art Bell:  
 It is, yes.
@@ -1052,7 +1070,13 @@ And just out of the blue, one of these Spelkenfelter sisters said, "This is a to
 Well, as Jodie Foster said in Contact, you know, when you look up at the night sky and all those stars, and now we know all those planets around all those stars, uncountable numbers, really. The you know if they're not out there, what a great waste of space it would be. And so, what do you think about the possibility of visitation or of there being life out there?
 
 [02:36:48] Dean Koontz:  
-I think without question it's out there because the vastness of it requires that it be and we already are within the last few years we've begun to identify planets in solar systems within our own Milky Way that seem to be at the exact correct position from the sun from their sun to support life as this planet does and I think last I heard we're mounting up into the hundreds of those identifiable planets and we're looking at such a tiny portion of what's out there that we know there must be billions of planets in which it can be supported. As for visitation here, I can't say that all the UFO lore that makes a lot of sense to me, but and one reason is something I just hadn't crossed my mind until we were just talking about it. But the subject of nanotechnology, if nanotechnology works, and I think that it ultimately will, a very advanced civilization capable of traveling across the galaxy is probably going to have just great depth of nanotechnology, which would make it possible. Think about this: nanotechnology used in a medical fashion would ultimately make it possible for any species to become shape-changing, and any species with advanced nanotechnology in a medical application should be able to pass for us, and therefore I wonder if they're extremely advanced civilizations. Why we would even know they were here?
+I think without question it's out there because the vastness of it requires that it be and we already are within the last few years we've begun to identify planets in solar systems within our own Milky Way that seem to be at the exact correct position from the sun from their sun to support life as this planet does and I think last I heard we're mounting up into the hundreds of those identifiable planets.
+
+[02:37:17] Art Bell:  
+That's right.
+
+[02:37:18] Dean Koontz:  
+And we're looking at such a tiny portion of what's out there that we know there must be billions of planets in which it can be supported. As for visitation here, I can't say that all the UFO lore that makes a lot of sense to me, but and one reason is something I just hadn't crossed my mind until we were just talking about it. But the subject of nanotechnology, if nanotechnology works, and I think that it ultimately will, a very advanced civilization capable of traveling across the galaxy is probably going to have just great depth of nanotechnology, which would make it possible. Think about this: nanotechnology used in a medical fashion would ultimately make it possible for any species to become shape-changing, and any species with advanced nanotechnology in a medical application should be able to pass for us, and therefore I wonder if they're extremely advanced civilizations. Why we would even know they were here?
 
 [02:38:23] Art Bell:  
 Well, we wouldn't. That's the answer. It really is the answer. We wouldn't know. It's just like the average person when they hear a click on their line, they think, "Oh, my line is tapped." Well, the truth of the matter is that a good phone tap, you're never going to know it's there. Not a million years. There's not going to be a bunch of clicks and crunches and idle, mistaken conversation coming over your phone line. You're just going to have your phone line tapped, and there's not going to be even the slightest hint that it's being tapped. So, yeah, yeah, that makes sense. I mean, why would we necessarily even know they're here? They didn't want us to.
@@ -1262,7 +1286,13 @@ I have a lot of fans who are truck drivers and they listen to them on tape.
 Exactly, exactly. Do you have any? By the way, do you have any idea why? And this is a question that works for my program and your books. Why do you think people love to scare the hell out of themselves?
 
 [02:51:14] Dean Koontz:  
-Well, there's a lot of standard answers to that. I think in part it's that yeah, life is pretty scary. We never know what's coming two minutes from now. Suspense is the most natural thing. That's why it amazes me that a lot books with suspense in them or scary elements are always there's a contingent of the literary community always puts them down for that. And I think there's nothing more natural or true to life than suspense, because we live with it every minute of our lives, not knowing what's going to happen to us next. And because life has that quality to it, I think when you can go into a story and you can encounter some of your worst fears, but it's resolved within that story, you don't get that resolution in life. And so, it's something that gives you a little sense of hope and satisfaction. I think that's one reason people like to be scared.
+Well, there's a lot of standard answers to that. I think in part it's that yeah, life is pretty scary. We never know what's coming two minutes from now.
+
+[02:51:27] Art Bell:  
+That's right.
+
+[02:51:28] Dean Koontz:  
+Suspense is the most natural thing. That's why it amazes me that a lot books with suspense in them or scary elements are always there's a contingent of the literary community always puts them down for that. And I think there's nothing more natural or true to life than suspense, because we live with it every minute of our lives, not knowing what's going to happen to us next. And because life has that quality to it, I think when you can go into a story and you can encounter some of your worst fears, but it's resolved within that story, you don't get that resolution in life. And so, it's something that gives you a little sense of hope and satisfaction. I think that's one reason people like to be scared.
 
 [02:52:10] Art Bell:  
 Ah, well said. All right, hold on. We're at the bottom of the hour already. I'm Art Bell, my guest, the Honorable Dean Koontz. Stay right where you are. We'll be right back.

@@ -253,7 +253,10 @@ Babylon, Long Island, New York. All right.
 Sort of appropriate name, right?
 
 [00:37:26] Art Bell:  
-Yes, indeed. Yes.
+Yes, indeed.
+
+[00:37:27] Zecharia Sitchin:  
+Yes.
 
 [00:37:28] Caller 1:  
 Mr. Sitchin, in your Sumerian writings, where these non-human beings came down and talked to the Sumerians, they mention the planets as they telling how the origin of the Earth, how we were knocked out of orbit. Like these planets had a consciousness, and I was just wondering why these, why they would relate the story like that. Is it possible that they believe that planets have a consciousness to them? Some sort of intelligence?

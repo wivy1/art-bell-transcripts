@@ -1676,10 +1676,10 @@ Oh, probably yes.
 And you know, I mean, in ancient cultures, it was always the grandmother who was the ultimate shamanistic figure that everybody went to for advice. You know, we've lost sight of that, and even the women the women's movement they've lost sight of that. I think that in trying to copy what men are, they're off on the wrong track. They're supposed to set an example for us, know, I mean, we play with guns. We play with explosives. We create wars. We make war on each other. Why should a woman want to copy that and become a part of that?
 
 [01:57:30] Art Bell:  
-Yeah, well, they generally lead us on a different direction.
+Yeah, well, they generally don't.
 
-[01:57:34] Eric Burdon:  
-I believe.
+[01:57:32] Eric Burdon:  
+Lead us on a different direction, I believe.
 
 [01:57:34] Art Bell:  
 Why did you call your book? It's a good title. It's a great title, of course. "Don't Let Me Be Misunderstood." But why that title? How did you decide on that?

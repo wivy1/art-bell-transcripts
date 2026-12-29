@@ -668,10 +668,22 @@ Well, it would have to have a large negative pressure, so it would have to be a 
 Yeah, negative pressure. What kind of pressure? You're talking about some kind of energy and some kind of pressure that I'm not grasping.
 
 [00:53:50] Paul J. Steinhardt:  
-Okay, so imagine that I fill a balloon with gas, hot gas.
+Okay, so imagine that I fill a balloon with gas,
+
+[00:53:53] Art Bell:  
+Right.
+
+[00:53:53] Paul J. Steinhardt:  
+hot gas.
 
 [00:53:54] Art Bell:  
-Sure. Sure.
+Sure.
+
+[00:53:54] Paul J. Steinhardt:  
+Okay.
+
+[00:53:54] Art Bell:  
+Sure.
 
 [00:53:54] Paul J. Steinhardt:  
 So first of all, the particles of that gas have mass, and according to Einstein's theory that already contributes to their energy E equals mc squared.

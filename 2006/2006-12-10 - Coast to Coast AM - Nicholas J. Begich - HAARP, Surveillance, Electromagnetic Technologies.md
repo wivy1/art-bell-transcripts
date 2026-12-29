@@ -346,7 +346,19 @@ Right
 Now, and and even strengthened after the war. So
 
 [01:08:55] Nicholas J. Begich:  
-There was, but there was a difference. There was a declaration of war against specific states. We're having a declaration against individuals who travel around the planet with no state affiliation whatsoever. True, we have never had a congressional declaration of war in this instance. In those situations where a war is truly declared by the Congress of the United States, not by the president, as is provided in the Constitution, at that point, then the suspension of civil liberties is understood. But when it's done under the guise of accelerating fear and stripping of civil liberties, it's really what is this war about? If it's not about maintaining the integrity and character of the Constitution, and then we-
+There was, but there was a difference. There was a declaration of war against specific states.
+
+[01:09:00] Art Bell:  
+True.
+
+[01:09:00] Nicholas J. Begich:  
+We're having a declaration against individuals who travel around the planet with no state affiliation whatsoever.
+
+[01:09:07] Art Bell:  
+True.
+
+[01:09:07] Nicholas J. Begich:  
+We have never had a congressional declaration of war in this instance. In those situations where a war is truly declared by the Congress of the United States, not by the president, as is provided in the Constitution, at that point, then the suspension of civil liberties is understood. But when it's done under the guise of accelerating fear and stripping of civil liberties, it's really what is this war about? If it's not about maintaining the integrity and character of the Constitution, and then we-
 
 [01:09:35] Art Bell:  
 I don't think we're ever going to have another declared war. Do you?
@@ -799,10 +811,13 @@ Thank you. That time of year. My question is about tracking. But hey, just befor
 Coast to coast to coast across oceans. Yeah,
 
 [02:30:41] Caller 17 (Tim):  
-Yeah, all of them. Tonight, there's a 25 year girl that's bobbing in the Atlantic Ocean. You've probably seen it on CNN. Possibly she came off one of those training sailboats late Friday, and
+Yeah, all of them. Tonight, there's a 25-year-old girl that's bobbing in the Atlantic Ocean. You've probably seen it on CNN. Possibly she came off one of those training sailboats late Friday.
+
+[02:30:51] Art Bell:  
+Mm-hmm.
 
 [02:30:52] Caller 17 (Tim):  
-She's right at the very end of her survivability. So if there was a Christmas miracle like we got 10 years ago by finding that missing Learjet, that turned up what just shortly after the show. Remember that? That was probably
+And she's right at the very end of her survivability. So if there was a Christmas miracle like we got 10 years ago by finding that missing Learjet, that turned up what just shortly after the show. Remember that? That was probably
 
 [02:31:05] Art Bell:  
 I do.
@@ -817,7 +832,13 @@ Right.
 Well, I'm wondering, China. You know, everything's made in China now. I mean, the greatest population, and these chips, RF chips, cell phone components, is all coming out of China. You know, possibly these chips that we're talking about tonight. Can you see when it comes to the actual tracking, the satellite tracking themselves? Are they, is China, are they going to have an upper hand on us?
 
 [02:32:00] Nicholas J. Begich:  
-You know, the fact is, I think again, when you look at these microcircuits, you know, when our technology is exported off and we build in backdoors, so you can access that technology through, you know, for our national security reasons, I'm sure China applies the same basic principles. I mean, these are-you have the ability to do it. Why wouldn't you? In fact, China, when you look at the amount they spend on military, you know, it's always downplayed because it's only 10% of what we spend. But go to China and see what a dollar gets you. I mean, when we started the show, I remember Art was talking about a pack of cigarettes being 37 pesos, which is less than a buck. You know, when you go to China and you go buy labor, top scientists might cost you a couple thousand a month at the most. Here in the United States, it might cost you 10 or 20 thousand a month for that same level of expertise. And I would suggest, out of over 1 billion people in China, the level of science that you can develop in a centralized economy-you bring those scientists into closer and closer form, and the absolute best minds work for government. Information warfare is the warfare of the 21st century, and that includes penetrating every information system on the planet. The Chinese are not ignoring that. In fact, what has been published by the United States Senate in terms of defense intelligence that has been released tell us exactly that that this is in fact one of the major areas of science and development and military science all over the world, particularly in China.
+You know, the fact is, I think again, when you look at these microcircuits, you know, when our technology is exported off and we build in backdoors, so you can access that technology through, you know, for our national security reasons, I'm sure China applies the same basic principles. I mean, these are-you have the ability to do it. Why wouldn't you? In fact, China, when you look at the amount they spend on military, you know, it's always downplayed because it's only 10% of what we spend. But go to China and see what a dollar gets you. I mean, when we started the show, I remember Art was talking about a pack of cigarettes being 37 pesos,
+
+[02:32:38] Art Bell:  
+That's right.
+
+[02:32:39] Nicholas J. Begich:  
+which is less than a buck. You know, when you go to China and you go buy labor, top scientists might cost you a couple thousand a month at the most. Here in the United States, it might cost you 10 or 20 thousand a month for that same level of expertise. And I would suggest, out of over 1 billion people in China, the level of science that you can develop in a centralized economy-you bring those scientists into closer and closer form, and the absolute best minds work for government. Information warfare is the warfare of the 21st century, and that includes penetrating every information system on the planet. The Chinese are not ignoring that. In fact, what has been published by the United States Senate in terms of defense intelligence that has been released tell us exactly that that this is in fact one of the major areas of science and development and military science all over the world, particularly in China.
 
 [02:33:30] Art Bell:  
 All right, first-time caller line. It's Jim in Houston, Texas, for Dr. Begich.

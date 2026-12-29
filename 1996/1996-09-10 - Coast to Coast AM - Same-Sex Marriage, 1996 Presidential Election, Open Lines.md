@@ -2161,10 +2161,10 @@ Holy moly! I can't believe it. This is John from Juneau calling.
 Juneau, Alaska, K.
 
 [02:45:24] Caller 28 (John):  
-KJ or KINY. KINY in
+KJ or KINY.
 
 [02:45:26] Art Bell:  
-Juneau. Yes, sir.
+KINY in Juneau. Yes, sir.
 
 [02:45:28] Caller 28 (John):  
 Yeah. Well, I would just like to say, the this is America, and America was founded on a Judeo-Christian ethic, and.
@@ -2344,7 +2344,7 @@ Well, no. So we're talking about the Constitution. You're talking about the Foun
 Suppose there is none.
 
 [02:51:33] Caller 31 (Don):  
-What? What do you mean?
+What? What do you mean? There is-
 
 [02:51:34] Art Bell:  
 Offspring? No, no offspring. I mean, you're making an argument. The only reason to have marriage limited to heterosexuals is because of offspring or Generations to come, right?
@@ -2356,7 +2356,13 @@ Repropriate.
 Yeah.
 
 [02:51:48] Caller 31 (Don):  
-To have offspring. Yeah. That's obviously the gay lifestyle. You can't reappropriate nothing.
+To have offspring.
+
+[02:51:49] Art Bell:  
+Yeah, that's-
+
+[02:51:49] Caller 31 (Don):  
+Well, obviously, the gay lifestyle. You can't reappropriate nothing.
 
 [02:51:54] Art Bell:  
 Repropriate?
@@ -2929,7 +2935,13 @@ All right, I'll do that. In the meantime, I'm going to go get a cold compress an
 Go for it.
 
 [03:19:59] Art Bell:  
-Listen, where where are you? I'm sorry. Where where are you?
+Listen, where where are you?
+
+[03:20:00] Caller 39:  
+I'm sorry?
+
+[03:20:01] Art Bell:  
+Where where are you?
 
 [03:20:02] Caller 39:  
 I'm in Columbia, Missouri.

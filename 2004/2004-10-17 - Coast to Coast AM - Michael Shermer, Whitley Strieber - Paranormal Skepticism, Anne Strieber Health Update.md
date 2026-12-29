@@ -701,7 +701,25 @@ So you asked how you know how I became a skeptic. I actually used to believe a l
 Yes.
 
 [00:49:49] Michael Shermer:  
-And I remember seeing articles by about him by experimental psychologists, PhDs, who had tested him, and these were people that you know were really smart and well educated. And I wanted to be a PhD psychologist, and I thought, well, they say there's something to it. There must be something to it. And there was a paranormal lab set up at UCLA by Thelma Moss, and I thought, wow, okay, those people are they're really smart and educated, so there must be something to this. And then I saw the Amazing Randi, James Randi, on the Tonight Show with Johnny Carson, and he was doing all the same so-called paranormal tricks that the psychics were doing. And I thought, oh, well, there's something going on here. And Randi made an interesting point that I'll never forget, and that is that scientists are not trained to look for intentional deception. They're looking for unintentional deception by nature, camouflage and hidden patterns, and things like that. But sometimes people just cheat and lie, sometimes make stuff up, and scientists are no better than anybody else at detecting that. So that told me that we can all be fooled. And then the study of illusion and magic showed me how easy it is actually, and for any of us to be fooled. And then, when you get into the study of self-deception, it becomes even more powerful and obvious.
+And I remember seeing articles by about him by experimental psychologists, PhDs, who had tested him, and these were people that you know were really smart and well educated. And I wanted to be a PhD psychologist, and I thought, well, they say there's something to it. There must be something to it. And there was a paranormal lab set up at UCLA by Thelma Moss, and I thought, wow, okay, those people are they're really smart and educated, so there must be something to this. And then I saw the Amazing Randi, James Randi, on the Tonight Show with Johnny Carson, and he was doing all the same so-called paranormal tricks that the psychics were doing. And I thought, oh, well, there's something going on here. And Randi made an interesting point that I'll never forget, and that is that scientists are not trained to look for intentional deception. They're looking for unintentional deception by nature, camouflage and
+
+[00:50:42] Art Bell:  
+True.
+
+[00:50:43] Michael Shermer:  
+hidden patterns, and things like that.
+
+[00:50:44] Art Bell:  
+True.
+
+[00:50:44] Michael Shermer:  
+But sometimes people just cheat and lie,
+
+[00:50:47] Art Bell:  
+Sometimes.
+
+[00:50:47] Michael Shermer:  
+make stuff up, and scientists are no better than anybody else at detecting that. So that told me that we can all be fooled. And then the study of illusion and magic showed me how easy it is actually, and for any of us to be fooled. And then, when you get into the study of self-deception, it becomes even more powerful and obvious.
 
 [00:51:09] Art Bell:  
 I know a number of witches, doctor, and they fully believe their power is absolutely real. That the magic they do is very, very real. Have you ever encountered a witch? Looked into witchcraft at all?
@@ -773,7 +791,13 @@ Because that would require something completely different for thoughts to actual
 Well, I know it sounds fantastic, doctor, but have you been looking into the quantum world?
 
 [00:55:30] Michael Shermer:  
-Yes, in fact, I just reviewed this film, What the Bleep Do We Know? for Scientific American.
+Yes.
+
+[00:55:30] Art Bell:  
+Well, have you now?
+
+[00:55:30] Michael Shermer:  
+In fact, I just reviewed this film, What the Bleep Do We Know? for Scientific American.
 
 [00:55:36] Art Bell:  
 Yes,

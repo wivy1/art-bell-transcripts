@@ -773,7 +773,7 @@ And you didn't write this in a book that he might have read?
 I have. I am finalizing a book after 38 years. I've finally, but after, I'm finishing the last chapter. But he's never read anything like that.
 
 [00:55:07] Art Bell:  
-Got it. Okay.
+Got it. Okay. So-
 
 [00:55:08] Derrel Sims:  
 Never read it.

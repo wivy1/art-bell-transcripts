@@ -926,7 +926,13 @@ So, and these are all things that there's nothing we can really do to stop or pr
 Well, for some reason, the warning didn't occur. Have you looked into why that was so? I mean,
 
 [01:10:13] Charles Shults III:  
-I've heard a lot of accusations flying around, and you know, a lot of people feel that if a warning was not issued properly to the people who were in charge of warning the populations of those areas, then the people who did not issue those warnings are morally responsible for the death and the destruction, and I would have to agree. If somebody had the capability to make that warning and didn't pick up the phone and say, you know, you've got a real problem on your way, you've got an hour or twenty minutes or something to get out of the way. If that wasn't done, then the individual who is responsible for that is morally responsible for those deaths.
+I've heard a lot of accusations flying around, and-
+
+[01:10:16] Art Bell:  
+I bet.
+
+[01:10:17] Charles Shults III:  
+You know, a lot of people feel that if a warning was not issued properly to the people who were in charge of warning the populations of those areas, then the people who did not issue those warnings are morally responsible for the death and the destruction, and I would have to agree. If somebody had the capability to make that warning and didn't pick up the phone and say, you know, you've got a real problem on your way, you've got an hour or twenty minutes or something to get out of the way. If that wasn't done, then the individual who is responsible for that is morally responsible for those deaths.
 
 [01:10:49] Art Bell:  
 You would think they would have looked really hard into this because there was the hour and something you mentioned for a lot of the people, and somehow that warning either wasn't given or they didn't have the infrastructure in place to assure the warning. I don't know. It's like the news has blacked out on this subject.
@@ -1154,7 +1160,19 @@ It would flash into steam.
 Yes. Well, there you are, and so before you know it, like that picture we saw of the southeast, you would have a virtual man-made sort of weather system, right?
 
 [01:24:12] Charles Shults III:  
-That's right. You would use modified jets that had water injectors in the rear at the exhaust portion of their jet engines, and you would create artificial cloud cover to slow the hurricane's growth. And that's only one of three really interesting scenarios. Number three is the most important.
+That's right. You would use modified jets that had water injectors in the rear at the exhaust portion of their jet engines.
+
+[01:24:18] Art Bell:  
+Uh-huh.
+
+[01:24:19] Charles Shults III:  
+And you would create artificial cloud cover to slow the hurricane's growth. And that's only one of three really interesting scenarios.
+
+[01:24:24] Art Bell:  
+All right.
+
+[01:24:24] Charles Shults III:  
+Number three is the most important.
 
 [01:24:26] Art Bell:  
 All right. Fire away.
@@ -2315,7 +2333,13 @@ Actually, they feel pretty - I'll tell you why. Electric companies would not hav
 Okay. All right. Very good. Look, I want to cover. We started to cover Titan. You were talking about the atmosphere. I was playing the sound from the microphone, which I thought was totally incredible of the spacecraft going through Titan's atmosphere.
 
 [02:29:49] Charles Shults III:  
-Well, it's fascinating place. It's one of the most interesting worlds, and as I mentioned a little earlier, water is a mineral there because it's frozen solid. So the primary fluid in Titan's environment is liquid methane, and in fact, it looks like it rains and snows methane on Titan. They discovered what appeared to be large lakes or flat areas full of the fluid, and there was a lot of speculation in the beginning whether it rained hydrocarbons. And in fact, it does. The methane on Titan is being replenished because it's inside the moon, trapped in the ice as a clathrate. And so, the scientists are still kicking that one around. That's the answer to it, very simply in a nutshell.
+Well, it's fascinating place. It's one of the most interesting worlds, and as I mentioned a little earlier, water is a mineral there because it's frozen solid. So the primary fluid in Titan's environment is liquid methane, and in fact, it looks like it rains and snows methane on Titan.
+
+[02:30:05] Art Bell:  
+Wow.
+
+[02:30:05] Charles Shults III:  
+They discovered what appeared to be large lakes or flat areas full of the fluid, and there was a lot of speculation in the beginning whether it rained hydrocarbons. And in fact, it does. The methane on Titan is being replenished because it's inside the moon, trapped in the ice as a clathrate. And so, the scientists are still kicking that one around. That's the answer to it, very simply in a nutshell.
 
 [02:30:29] Art Bell:  
 It brings me to my friend's question: since we're generally talking about energy, methane is - where does methane rank in terms of possibilities for energy generation?
@@ -2414,10 +2438,16 @@ Thank you.
 You're welcome. My question is basically: if this machine put up there, is there any chance that if it had a decayed orbit, it caused any danger to the people on the Earth?
 
 [02:39:38] Art Bell:  
-Okay. All right. See, everybody is. I don't know if it's the Sunstroke book. I don't know if it's the genre of science fiction in our country, or just the fact that we've seen things go wrong so much.
+Okay. All right. See, everybody is. I don't know if it's the Sunstroke book. I don't know if it's the genre of science fiction in our country, or just the fact that we've seen things go wrong so much, Sir Charles.
 
 [02:39:52] Charles Shults III:  
-Well, sure, and a lot of it is. But people don't realize just how high geostationary orbit is. It's 22,300 miles above the Earth.
+Well, sure, and a lot of it is.
+
+[02:39:54] Art Bell:  
+But-
+
+[02:39:54] Charles Shults III:  
+People don't realize just how high geostationary orbit is. It's 22,300 miles above the Earth.
 
 [02:40:01] Art Bell:  
 Yes.

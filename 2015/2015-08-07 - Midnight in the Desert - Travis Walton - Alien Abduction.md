@@ -567,7 +567,7 @@ What do you mean? What star pattern?
 There was a yeah. This room was darkened and had points of light. Now, whether it was a planetarium-like projection or some viewing method of where it was actually at in real time, I don't know. But you know, it was very disorienting to have this pattern move.
 
 [00:50:06] Art Bell:  
-Isn't that interesting? I don't recall hearing this before.
+Isn't that interesting? I don't recall hearing this before. A star-
 
 [00:50:10] Travis Walton:  
 Well, it might have been, you know, like just a map that was moving. But when your sole points of reference are these points of light, it's kind of-I was already unsteady on my feet, so I decided to quit messing with that. And in hindsight, what if it was actually moving where the craft was? You know, turning it upside down or something could crash it or something. I don't know.
@@ -1849,13 +1849,13 @@ All right. Several people wanting to confirm you were taken aboard one craft and
 Yeah, of a different configuration. The more rounded, more polished one is the one that brought me back, and I did see two, possibly three of those in that big hangar-like structure, whether it was a larger craft or a building. He was pulling me along pretty rapidly. I was having a lot of trouble just keeping my footing, and he was in quite a bit of hurry. And it might have been for my own benefit that there was it was kind of a medical emergency, rather than trying to keep me from seeing too much.
 
 [02:32:41] Art Bell:  
-Got it. All right, we're coming toward the end. Sushi dog or somebody like that. You're on Skype and on the air. Hi.
+Got it. All right, we're coming toward the end. Sushi dog or somebody like that. You're on Skype and on the air. Hello-
 
-[02:32:50] Caller 22:  
-Yes. Hello.
+[02:32:49] Caller 22:  
+Hi, Art.
 
 [02:32:50] Art Bell:  
-Go ahead.
+Yes, hello. Go ahead.
 
 [02:32:51] Caller 22:  
 Yeah, this is for Travis. I'm curious about food and drink. From what I understand, he was gone for five days.

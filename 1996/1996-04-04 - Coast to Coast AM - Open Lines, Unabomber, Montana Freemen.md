@@ -71,7 +71,13 @@ That's correct.
 Uh huh. What, what is there?
 
 [00:27:19] Caller 1 (Dean):  
-We have two things. We have a UFO channel. That there's quite a few interested parties, as well as a Art Bell channel. Right now, we've got about 30 people in there listening to your show and chatting back and forth.
+We have two things. We have a UFO channel-
+
+[00:27:22] Art Bell:  
+Mm-hmm.
+
+[00:27:22] Caller 1 (Dean):  
+That there's quite a few interested parties, as well as a Art Bell channel. Right now, we've got about 30 people in there listening to your show and chatting back and forth.
 
 [00:27:38] Art Bell:  
 Hey guys. Well, okay. There's yet another one, sir. I thank you for the call. That's part of the growing internet weave. Sometimes it's a little difficult to see a revolution when you are right in the middle of it, but this one seems very easy to see, does it not to you? I'm talking about the internet, computers, and the way things are going right now. Have you noticed that you cannot listen to a program, you cannot view a CNN news show, or even the networks that don't yield up at some point a World Wide Web address? We are in the middle of a revolution, a very, very fast-moving revolution in America right now. I guess in the world. I have never in my life seen such a rapid increase in the use of the net. It is it is very. It's almost a living organism. Now, of course, it is not. But in many ways, it is like that. And I wonder how many of you have thought about it. This incredible interconnection that has occurred, not as a planned thing. In other words, there was no great master plan that somebody sat down and put together about how the whole world will be connected by computer with email and messaging and photographs and anything you want transferred back and forth. Nobody planned it out exactly. It just-it sort of happened, and it's happening very, very quickly now. It is a true dimensional jump. It's a revolution, and it's occurring right now. And like the frog or the lobster cooking in the pot that continually gets warmer, I think that we're not noticing it. I certainly am, and many of you may be, but I have never seen such a fast change in all my life, have you? It is-it is quite remarkable. This organism that is beginning to grow, called the Internet, amazing.
@@ -587,7 +593,13 @@ Well, what I'm saying is, there's a revolution going on as we speak, and it's re
 I, you're right. Like everything you hear is
 
 [00:52:56] Art Bell:  
-Suddenly the internet. Suddenly, it's a net everywhere. Yes,
+Suddenly the internet.
+
+[00:52:57] Caller 8 (Lyle):  
+Yeah.
+
+[00:52:57] Art Bell:  
+Suddenly, it's a net everywhere. Yes.
 
 [00:52:59] Caller 8 (Lyle):  
 And I've heard like people talk about viruses and stuff. I don't completely understand it. I wonder when you're hooked up to these big web things, is there someday someone you know, kind of evil with or not evil, just smart with nothing else to do, going to figure out how to get into everybody's computer and shut them down?
@@ -1177,7 +1189,13 @@ Yes.
 Now, why would a comet be emitting X-rays? I got- I'm-
 
 [01:41:13] Caller 18:  
-I have no idea. In fact, the thing that I think excited me more than the fact that X rays were coming from it was that it was announced, which and that is odd. And with all that we've been going through lately, trying to get information from NASA, I found it fascinating that here they've said the same sentence in in the let's see, it was the 12 o'clock news and the 1 o'clock news. And I turned on the television; nobody's saying anything there that I can tell, and no one has called your program yet.
+I have no idea. In fact, the thing that I think excited me more than the fact that X rays were coming from it was that it was announced, which and that is odd. And with all that we've been going through lately, trying to get information from NASA-
+
+[01:41:33] Art Bell:  
+Yes.
+
+[01:41:34] Caller 18:  
+-I found it fascinating that here they've said the same sentence in in the let's see, it was the 12 o'clock news and the 1 o'clock news. And I turned on the television; nobody's saying anything there that I can tell, and no one has called your program yet.
 
 [01:41:53] Art Bell:  
 Dear lady, that is fascinating, and you just called my program, and now you've set my mind racing.

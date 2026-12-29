@@ -831,10 +831,10 @@ Yeah, that's actually mild.
 Okay, that's coming through the wormhole. Now, if you want to send a message with a question for Seth, or even say nice things to him, you can go to `artbell.com`. There, you'll have to look for the wormhole. Now we're trying to get Keith to put it very prominently somewhere where you can see it, the wormhole, and you can type a message. It goes to Arizona. It goes through the wormhole, and it comes out right here on my computer in front of me, making it very easy for me to ask him the question. So there you have it. The wormhole at `artbell.com`, and I am indeed reading these like crazy. So, yeah, mild. I don't know about mild, but certainly not in agreement. When you read your emails, when you read feedback that comes to SETI, how much positive versus how much negative do you get?
 
 [01:41:09] Seth Shostak:  
-Well, the overwhelming, I would say, the positive greatly outweighs the negative, that's for sure. If I express skepticism in any sort of public forum, like this one, right, then I will get yeah, I will get a certain degree, a certain fraction, I should say, of the email the next day is going to be negative, and some of it is just people disagreeing, which is that's fine. I mean, that's what it's all about, really. Sometimes it's just you know sort of ad hominem attacks that you know the problem is is me as a human being kind of thing, and that's a little harder to take because after all, it's just an opinion. It would be like, well, never mind what it would be like. But and then occasionally there's the things that you actually get worried about because people get very emotional. I think that this is one of the more interesting aspects of the whole question of whether you know UFOs might be alien craft or not is why the subject is highly, highly emotional.
+Well, the overwhelming, I would say, the positive greatly outweighs the negative, that's for sure. If I express skepticism in any sort of public forum, like this one, right, then I will get yeah, I will get a certain degree, a certain fraction, I should say, of the email the next day is going to be negative, and some of it is just people disagreeing, which is that's fine. I mean, that's what it's all about, really. Sometimes it's just you know sort of ad hominem attacks that you know the problem is is me as a human being kind of thing, and that's a little harder to take because after all, it's just an opinion. It would be like, well, never mind what it would be like. But and then occasionally there's the things that you actually get worried about because people get very emotional. I think that this is one of the more interesting aspects of the whole question of whether you know UFOs might be alien craft or not is why the subject is highly, highly emotional. Yeah.
 
-[01:42:08] Art Bell:  
-Yeah. If they landed, would you fear for their safety?
+[01:42:10] Art Bell:  
+If they landed, would you fear for their safety?
 
 [01:42:15] Seth Shostak:  
 What the aliens?
@@ -1764,7 +1764,13 @@ Yep.
 Yeah, that's a good question. You might actually I'm going to give you an answer here, but you might want to consider, for example, going to one of the websites. Well, for example, Astronomy Magazine or Sky and Telescope Magazine, because they're going to have a lot about where to look for Comet ISON. In fact, it's going to. It still requires a telescope right now. It's not bright enough to see without a small telescope. If you're an amateur astronomer, you can find it. But you know, in a month from now, you should be able to see it without the telescope. Certainly with a pair of binoculars, but even with your naked eye, I think that depends. But probably, and you should get up early, you know, before dawn, look for Mars in the sky. That'll be fairly bright, and it's pretty close to Mars, so that's your guidepost to finding ISON.
 
 [03:01:13] Art Bell:  
-Okay, I have a question about ISON. How big is ISON compared to other comets? Do we know?
+Okay, I have a question about ISON. How big is ISON compared to other comets?
+
+[03:01:22] Seth Shostak:  
+Yeah.
+
+[03:01:22] Art Bell:  
+Do we know?
 
 [03:01:23] Seth Shostak:  
 I don't know that we know. It's hard to judge, you know, the actual size because you can't actually see it, you can't sort of see a little rock in space unless you have a spacecraft that's gone up there and taken a look at it. So I don't think that you can tell except indirectly by looking at you know how much of a tail it has and you know how luminous it is and stuff like that. So

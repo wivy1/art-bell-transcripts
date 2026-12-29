@@ -677,7 +677,13 @@ And so in the room there were several people watching this demonstration by Loui
 Really?
 
 [01:01:05] Michio Kaku:  
-I was shocked at the white building at Oak Ridge, Tennessee. Yeah. You can actually look up the file, where critical mass was attained in the wall.
+I was shocked at the white building at Oak Ridge, Tennessee.
+
+[01:01:08] Art Bell:  
+Yeah.
+
+[01:01:08] Michio Kaku:  
+You can actually look up the file, where critical mass was attained in the wall.
 
 [01:01:12] Art Bell:  
 Wow.

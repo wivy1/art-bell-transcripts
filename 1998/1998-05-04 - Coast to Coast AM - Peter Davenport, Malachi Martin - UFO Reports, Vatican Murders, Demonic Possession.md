@@ -875,7 +875,7 @@ I'm sorry. Pardon me, and everybody listening, please pardon me. And I, it's a v
 Thin ice, indeed.
 
 [01:09:58] Malachi Martin:  
-Thin ice. Thin ice of security, national security and international security.
+Thin ice. Thin ice of security. Security, national security and international security.
 
 [01:10:06] Art Bell:  
 Yes.
@@ -1703,7 +1703,13 @@ Well, there are undeniable changes going on. A 75 square mile portion of the Lar
 Is this the Arctic Circle?
 
 [01:49:53] Art Bell:  
-Antarctic. The Antarctic.
+Antarctic.
+
+[01:49:55] Malachi Martin:  
+Huh.
+
+[01:49:56] Art Bell:  
+The Antarctic.
 
 [01:49:57] Malachi Martin:  
 Well, that is very interesting. At least I find it very relevant and interesting. There is, you see, don't I think that all of us, without going to extremes, we all have a feeling that something huge

@@ -1253,7 +1253,13 @@ I don't know why we did not stop. There was no conversation going on. I don't kn
 Yes.
 
 [01:11:12] Stacey Rhodes:  
-Absolutely the same color. It would not come into focus. It was like watery or hazy.
+That's what it looked like.
+
+[01:11:12] Sue Watson:  
+Absolutely the same color.
+
+[01:11:14] Stacey Rhodes:  
+It would not come into focus. It was like watery or hazy.
 
 [01:11:21] Art Bell:  
 Yeah. You obviously agree on the details here. You obviously saw the same thing.

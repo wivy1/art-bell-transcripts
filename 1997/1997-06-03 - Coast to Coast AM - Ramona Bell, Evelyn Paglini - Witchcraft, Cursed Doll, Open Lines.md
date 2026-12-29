@@ -1325,10 +1325,10 @@ Yeah. How do you think the people in Orlando who are hearing this now, generally
 Well, Orlando can listen to such a wide variety of people. I mean, you know, we have a lot of talk shows during the daytime. Ed Hill and a couple other various.
 
 [01:39:19] Art Bell:  
-Yeah, but are they this weird? Probably, probably. I don't,
+Yeah, but are they, are they this weird? Probably, probably.
 
 [01:39:25] Caller 11:  
-I don't really think the program is weird. I think it's very entertaining.
+I don't, I don't really think the program is weird. I think it's very entertaining.
 
 [01:39:31] Art Bell:  
 You don't think it's weird? I'm doing something wrong then. Usually, that's the word that comes to mind. and worse.
@@ -1412,10 +1412,16 @@ Okay.
 Where are you?
 
 [01:44:36] Caller 13:  
-I'm in Columbus, Georgia. This is a professor. I can get you on the WZNZ, WWNZ. WWNZ.
+I'm in Columbus, Georgia. This is a professor. I can get you on the WZNZ.
 
 [01:44:41] Art Bell:  
-I know, but if you're in Columbus, you're kind of cheating a little.
+WWNZ. And, and-
+
+[01:44:43] Caller 13:  
+WWNZ.
+
+[01:44:44] Art Bell:  
+I know, but, but if you're in Columbus, you're kind of cheating a little.
 
 [01:44:47] Caller 13:  
 Well, I just wanted to give you a status report on how far it is reaching.

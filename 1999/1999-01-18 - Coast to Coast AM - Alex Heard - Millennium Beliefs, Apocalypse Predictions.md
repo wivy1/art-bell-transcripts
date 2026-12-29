@@ -1064,7 +1064,7 @@ You know, we used to chase the damn things in Volkswagen, in a Volkswagen.
 Not your best choice of vehicle.
 
 [00:51:56] Art Bell:  
-Why? It was the only one we had at the time. We were out of our mind. Actually, we chased some tornadoes all the way up into Oklahoma, you know, out of the Panhandle.
+Why? Well, it was the only one we had at the time. We were out of our mind. We- actually, we chased some tornadoes all the way up into Oklahoma, you know, out of the Panhandle.
 
 [00:52:07] Alex Heard:  
 Yeah.

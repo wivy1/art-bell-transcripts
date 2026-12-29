@@ -2272,6 +2272,9 @@ Oh, I see it. I clearly see it. Oh, my!
 [02:02:13] Glenn Kimball:  
 Are we seeing something thrilling or what?
 
+[02:02:14] Art Bell:  
+All right.
+
 [02:02:16] Art Bell:  
 All right, let's get everybody there. It's the second page of pictures. One, two, three, fourth one down. What kind of image are we looking at?
 

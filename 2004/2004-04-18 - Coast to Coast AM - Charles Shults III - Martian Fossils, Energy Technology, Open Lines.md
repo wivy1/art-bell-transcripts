@@ -629,7 +629,13 @@ Essentially, you make your receiver on the ground a part of the circuit, and the
 Gotcha.
 
 [00:59:55] Charles Shults III:  
-And so this means that unless you physically go up there and make some hardware changes, you couldn't turn it into a weapon. And there are other things you can do too. You can broadcast on a very broad area, and you can use, let's say, even a wire antenna with a rectifier on it to pick up the power. Now, this would mean that you would have a large area, perhaps in the Midwest, a farmland, or even over a desert, where the power density would be lower than that of sunlight, and yet it would arrive as useful electrical power at the antenna. And nobody would be in the area, and there'd be no damage, and there'd be no danger.
+And so this means that unless you physically go up there and make some hardware changes, you couldn't turn it into a weapon. And there are other things you can do too. You can broadcast on a very broad area, and you can use, let's say, even a wire antenna with a rectifier on it to pick up the power.
+
+[01:00:12] Art Bell:  
+Gotcha.
+
+[01:00:12] Charles Shults III:  
+Now, this would mean that you would have a large area, perhaps in the Midwest, a farmland, or even over a desert, where the power density would be lower than that of sunlight, and yet it would arrive as useful electrical power at the antenna. And nobody would be in the area, and there'd be no damage, and there'd be no danger.
 
 [01:00:28] Art Bell:  
 How much potential power would you imagine could be collected and then transmitted? Have you looked into that at all?
@@ -1261,8 +1267,8 @@ Well, you know, I've noticed something, and I don't know if anybody's ever taken
 [01:46:20] Art Bell:  
 Well, I don't know anybody personally. No.
 
-[01:46:22] Charles Shults III:  
-Okay. You don't. The people who are brilliant enough to follow this research through typically don't have the need to destroy with it. They're generally out after a result. Well, I'm not kill everybody.
+[01:46:20] Charles Shults III:  
+The people who are- Okay. You don't- The people who are brilliant enough to follow this research through typically don't have the need to destroy with it. They're generally out after a result. Well, I'm not kill everybody.
 
 [01:46:36] Art Bell:  
 Nor am I suggesting really that something like that would necessarily be the product of somebody doing it with intent. Although God knows there's probably those people out there too. I'm just thinking of a mistake, and that's all.

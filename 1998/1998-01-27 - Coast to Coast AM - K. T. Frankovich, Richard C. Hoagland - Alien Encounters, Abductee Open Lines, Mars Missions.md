@@ -1172,7 +1172,13 @@ I put my hand down, and so did she. And after several moments, I observed her tu
 Right.
 
 [01:04:53] K. T. Frankovich:  
-With the little one, and I said to Linda at this point, "Linda, they've just left. Hold on, I'm going outside. I want to see if they're still there." Of course, Linda is having a heart attack. Like, oh my god, I can't stand this. But I did go outside, and there was nothing. They were gone.
+With the little one, and I said to Linda at this point, "Linda, they've just left. Hold on, I'm going outside. I want to see if they're still there." Of course, Linda is having a heart attack.
+
+[01:05:05] Art Bell:  
+That's right.
+
+[01:05:05] K. T. Frankovich:  
+Like, oh my god, I can't stand this. But I did go outside, and there was nothing. They were gone.
 
 [01:05:12] Art Bell:  
 Not even any tracks?
@@ -1382,7 +1388,13 @@ Well, it's even more astounding because there was a secret meeting at NASA headq
 All right, hold tight. We'll be right back. Charles in Albuquerque, viente, viente in Spanish means come. It is the familiar or non formal friendly form of the word. In other words, come, friend. And so K. T. Frankovich was running along with somebody was saying there was something that was saying come, friend. In a moment, coming up once again, Richard C. Hoagland, and we are going to discuss Cydonia, something very early and very dear to his research. And now, of course, the incredible news that apparently what is at Cydonia is not natural. This from Tom Van Flandern, who was so conservative on the issue, will ask why the sudden courage. Are you having arthritis pain, Hoagland, in Albuquerque? And you mentioned it at the top of this fax that you sent, Richard. The sudden courage of Van Flandern with regard to what is at Cydonia. Where is it coming from?
 
 [01:17:59] Richard C. Hoagland:  
-Well, you know, this is such a complex political situation. We have the State of the Union tonight. I have talked with David Oates a few minutes ago. I actually woke him up after you called me and wanted me to do something on this issue. And the very last statement that Clinton made at the end of the speech has a remarkable reference to NASA in the most amazing context. And as you obviously are aware, David is working on it tomorrow, and should probably have the entire speech done sometime the next day or so. And I would strongly recommend that we do something together on this because it's looking more and more like we have two realities here. We have the reality that we're seeing on CNN and in the joint you know House Senate State of the Union address, and then we have the real reality behind the scenes that everybody in the know knows about, except us, the American people who should know. And this release from NASA, which was run by Gannett today, based on a letter issued by the acting administrator of NASA for spaceflight on January 9th, is just another data point that the fix is in. The human race is effectively quarantined. And my model for what's going on is that we've had for many, many years, 30 years, Art, we've had the in-crowd, the deep level at NASA that knew the secrets, and then everybody else who didn't. And how can you possibly have an agency where a tiny group of people know crucial things and the rest don't? The answer is control of information, control of data. If you control the data and you only give the twenty or thirty thousand honest people pre-digested pap, the things that you want them to know,
+Well, you know, this is such a complex political situation. We have the State of the Union tonight. I have talked with David Oates a few minutes ago. I actually woke him up after you called me and wanted me to do something on this issue. And the very last statement that Clinton made at the end of the speech has a remarkable reference to NASA in the most amazing context. And as you obviously are aware, David is working on it tomorrow,
+
+[01:18:26] Art Bell:  
+Of course.
+
+[01:18:26] Richard C. Hoagland:  
+and should probably have the entire speech done sometime the next day or so. And I would strongly recommend that we do something together on this because it's looking more and more like we have two realities here. We have the reality that we're seeing on CNN and in the joint you know House Senate State of the Union address, and then we have the real reality behind the scenes that everybody in the know knows about, except us, the American people who should know. And this release from NASA, which was run by Gannett today, based on a letter issued by the acting administrator of NASA for spaceflight on January 9th, is just another data point that the fix is in. The human race is effectively quarantined. And my model for what's going on is that we've had for many, many years, 30 years, Art, we've had the in-crowd, the deep level at NASA that knew the secrets, and then everybody else who didn't. And how can you possibly have an agency where a tiny group of people know crucial things and the rest don't? The answer is control of information, control of data. If you control the data and you only give the twenty or thirty thousand honest people pre-digested pap, the things that you want them to know,
 
 [01:19:42] Art Bell:  
 Right,

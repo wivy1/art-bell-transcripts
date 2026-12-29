@@ -1646,7 +1646,19 @@ Exactly. In other words, if they're not doing what they claim they're doing with
 Well, try my second-level conjecture question.
 
 [01:50:45] Richard C. Hoagland:  
-All right, let me get back to Giza, and then we'll answer that. I'll try to. So we've set up the computer to run the opening of the doorway in the pyramid.
+All right, let me get back to Giza, and then we'll answer that.
+
+[01:50:48] Art Bell:  
+All right.
+
+[01:50:48] Richard C. Hoagland:  
+I'll try to. So we've set up the computer to run the opening of the doorway-
+
+[01:50:55] Art Bell:  
+Yes.
+
+[01:50:55] Richard C. Hoagland:  
+-in the pyramid.
 
 [01:50:56] Art Bell:  
 Right.

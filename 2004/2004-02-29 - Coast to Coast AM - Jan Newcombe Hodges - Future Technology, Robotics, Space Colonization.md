@@ -1471,10 +1471,10 @@ Huh. And then there's this "What's your sign?" business. Life frequency mapping.
 Probably. Do I dare scare everyone?
 
 [01:22:31] Art Bell:  
-Yeah, sure. On this show, of course. Okay,
+Yeah, sure. On this show, of course.
 
 [01:22:34] Jan Newcombe Hodges:  
-You're familiar with frequencies. I know this. We take two speakers of a perfect sine wave, 1,000 cycles, and we point them at each other. What happens in the middle? They cancel each other out, essentially.
+Okay. You're familiar with frequencies. I know this. We take two speakers of a perfect sine wave, 1,000 cycles, and we point them at each other. What happens in the middle? They cancel each other out, essentially.
 
 [01:22:49] Art Bell:  
 Okay.
@@ -3294,13 +3294,13 @@ Yes.
 Turn it off.
 
 [02:50:28] Jan Newcombe Hodges:  
-Exactly, Art.
+Exactly, Art. Okay.
 
 [02:50:32] Art Bell:  
 This would be such a very different world, Jan.
 
 [02:50:35] Jan Newcombe Hodges:  
-Oh yeah.
+Oh yeah. Oh yeah.
 
 [02:50:36] Art Bell:  
 West of the Rockies, you're on the air with Jan Hodges, and not a lot of time. Hello.

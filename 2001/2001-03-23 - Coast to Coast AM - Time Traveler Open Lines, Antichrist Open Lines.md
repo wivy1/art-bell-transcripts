@@ -451,7 +451,19 @@ No, I'm not. I'm in the high desert.
 The high? You're in the high desert.
 
 [00:38:08] Caller 4:  
-Yeah. Well, we hardly have any clouds at all. Well, until this year.
+Yeah. Uh-huh.
+
+[00:38:08] Art Bell:  
+Well, we hardly have any clouds at all.
+
+[00:38:10] Caller 4:  
+I know.
+
+[00:38:10] Art Bell:  
+Well, until this year.
+
+[00:38:11] Caller 4:  
+Uh-huh.
 
 [00:38:12] Art Bell:  
 All right. Well, all right. I appreciate it. Figure it's a high desert. Anybody else out there with mini glowing cloud problems? At least it stops when it gets to you. That's something. On my Antichrist line, you're on the air.
@@ -1402,13 +1414,19 @@ The entire country is going to have rolling blackouts.
 The entire U.S.?
 
 [01:12:49] Caller 10 (Jason):  
-The entire U.S. It will happen within about eight months.
+The entire U.S.
+
+[01:12:50] Art Bell:  
+Wow.
+
+[01:12:50] Caller 10 (Jason):  
+And it will happen within about eight months.
 
 [01:12:52] Art Bell:  
 Eight months.
 
 [01:12:53] Caller 10 (Jason):  
-When that happens, there will be major pushes with legislators in Washington to develop alternate energy sources, so that we're not so dependent on foreign energy sources.
+Mm-hmm. When that happens, there will be major pushes with legislators in Washington to develop alternate energy sources, so that we're not so dependent on foreign energy sources.
 
 [01:13:11] Art Bell:  
 So you're telling me there's hope for idiots?
@@ -2212,7 +2230,13 @@ Now, I had decided to stash it, and I had on the side of the road. I stood for a
 Yes.
 
 [01:39:46] Caller 15:  
-However, I only coasted 2 or 3 yards. There seemed to be a force pushing me backwards, and at the same time, I felt this sensation. You know, whenever you've been on a swing, you know how you hit the high point of a swing, all of a sudden you get like a queasy little sensation in your stomach.
+However, I only coasted 2 or 3 yards. There seemed to be a force pushing me backwards.
+
+[01:39:52] Art Bell:  
+Uh-huh.
+
+[01:39:52] Caller 15:  
+And at the same time, I felt this sensation. You know, whenever you've been on a swing, you know how you hit the high point of a swing, all of a sudden you get like a queasy little sensation in your stomach.
 
 [01:40:02] Art Bell:  
 Oh yes.
@@ -2353,7 +2377,13 @@ Yes.
 But he never. I never caught the other two. Did he? Did he say what they were?
 
 [01:44:09] Art Bell:  
-Yeah, I caught one of them. It was March 25th of 2001.
+Yeah, I caught one of them.
+
+[01:44:10] Caller 16 (Steve):  
+Uh-huh.
+
+[01:44:11] Art Bell:  
+It was March 25th of 2001.
 
 [01:44:15] Caller 16 (Steve):  
 Okay, and anything significant?
@@ -2553,8 +2583,8 @@ I see.
 [01:55:11] Caller 17:  
 And the prions have been experimented on in Iraq. The Russians are preparing mixtures between anthrax and other viruses, and we must beware.
 
-[01:55:25] Art Bell:  
-Kicked out fifty of them. No wonder. All right. Well, I appreciate it. Thanks a lot for the cheery call. Prions of death coming from Iraq. Well, we don't destroy Iraq, you know. We don't do that. We just knock them down. And obviously, he's saying that's not enough. We just keep knocking. That we don't want. We don't want Saddam getting too weak. Less Iran, I think, is the way the foreign policy goes. Would take over. So, if they're depending us on us to completely destroy Iraq to save the world, I think the prions of death are going to win. Well, on the time traveler line, you are on the air. Top of the morning.
+[01:55:22] Art Bell:  
+Oh, God. No wonder we just kicked out fifty of them. No wonder. All right. Well, I appreciate it. Thanks a lot for the cheery call. Prions of death coming from Iraq. Well, we don't destroy Iraq, you know. We don't do that. We just knock them down. And obviously, he's saying that's not enough. We just keep knocking. That we don't want. We don't want Saddam getting too weak. Less Iran, I think, is the way the foreign policy goes. Would take over. So, if they're depending us on us to completely destroy Iraq to save the world, I think the prions of death are going to win. Well, on the time traveler line, you are on the air. Top of the morning.
 
 [01:56:07] Caller 18:  
 How you doing, Art?
@@ -2845,7 +2875,19 @@ Yes, sir.
 And so, if that were to happen, we'd want to know right away.
 
 [02:05:09] Caller 19:  
-Well, the vis. Sorry, the vision I had last was three days ago, and what happens is I just I black out, and then I like it's hard to explain. I open my eyes, and then I see these things. I don't see what's what was around me when I had blacked out.
+Well, the vis. Sorry, the vision I had last was three days ago.
+
+[02:05:15] Art Bell:  
+Yes.
+
+[02:05:15] Caller 19:  
+And what happens is I just I black out, and then-
+
+[02:05:22] Art Bell:  
+Right.
+
+[02:05:23] Caller 19:  
+I like it's hard to explain. I open my eyes, and then I see these things. I don't see what's what was around me when I had blacked out.
 
 [02:05:31] Art Bell:  
 Well, when you start to see these things, you have come out of your blackout state, and you're now conscious.
@@ -4669,7 +4711,13 @@ That's right, shooting at Americans.
 Oh, now where did she get that information, and have you heard this from any other source?
 
 [03:02:16] Art Bell:  
-Yes, it's one of those dark things that runs around the internet. So I've heard it from, you know, other internet sources. I kind of wish Kathleen was here tonight. She'd know how to deal with these people.
+Yes, it's one of those dark things that runs around the internet.
+
+[03:02:22] Caller 34 (Mary):  
+Oh, wow.
+
+[03:02:22] Art Bell:  
+So I've heard it from, you know, other internet sources. I kind of wish Kathleen was here tonight. She'd know how to deal with these people.
 
 [03:02:30] Caller 34 (Mary):  
 Yeah, that's pretty scary. That scared me more than the Antichrist thing. Tell you the truth.
@@ -5116,7 +5164,13 @@ Oh yes, and that's.
 So you even know when you're going to die? Because most gravestones say, "Oh boy." So any idea when you're going? How soon?
 
 [03:15:17] Caller 37:  
-I don't want to answer anything like that. In fact, that's the thing that makes this whole thing not worth even having gone through. I regret it the most. Space exploration goes, blow your mind.
+I don't want to answer anything like that.
+
+[03:15:19] Art Bell:  
+All right.
+
+[03:15:20] Caller 37:  
+In fact, that's the thing that makes this whole thing not worth even having gone through. I regret it the most. Space exploration goes, blow your mind.
 
 [03:15:33] Art Bell:  
 Really?

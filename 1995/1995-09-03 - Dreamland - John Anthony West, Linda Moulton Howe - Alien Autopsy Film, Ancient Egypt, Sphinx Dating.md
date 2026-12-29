@@ -429,7 +429,7 @@ Okay. How do you view Richard's work? in so many ways, particularly with the Cyd
 Well, there's been a ton of work done on Richard's work. My feeling is that obviously, I think Richard would be the first one to say so. The final proof of the pudding is going to be another Mars shot that actually with better photographs that says yes or no. Until that happens, the evidence is now, and there have been a lot of very highly qualified people who've been working on this. The evidence is good enough. So as far as I'm concerned, the burden of disproof is upon the opponent.
 
 [00:53:07] Art Bell:  
-With that kind of strong statement in mind, don't you find it a little curious that NASA continually resists a closer examination of Cydonia, even if there is another Mars shot, as you put it?
+Mm-hmm. With that kind of strong statement in mind, don't you find it a little curious that NASA continually resists a closer examination of Cydonia, even if there is another Mars shot, as you put it?
 
 [00:53:20] John Anthony West:  
 No, I don't find that the least bit surprising. I'd be surprised if we're the opposite. In other words, the establishment is always and invariably. I mean, the history of everything is an establishment that doesn't want to change its mind for a variety of very interesting and deplorable psychological reasons. So the fact that it gets out there at all is sort of amazing.
@@ -625,7 +625,13 @@ And in the heart of the book, I opened it and I just happened to open it right s
 Excuse me, excuse me, dear. How do you relate this to my guest?
 
 [01:08:54] Caller 3 (Karen):  
-Okay, the evolution of things from the spirit and all this. Okay, Nikola Tesla had an associate who said that even in the broadest of daylight, that once the intellect is triggered, and you go straight to the what would be the heart of the soul and the mind, that there would be a for an for an instant, even in brightest day, you will see a flash of energy in the eyes.
+Okay, the evolution of things from the spirit -
+
+[01:08:57] Art Bell:  
+Uh-huh.
+
+[01:08:58] Caller 3 (Karen):  
+And all this. Okay, Nikola Tesla had an associate who said that even in the broadest of daylight, that once the intellect is triggered, and you go straight to the what would be the heart of the soul and the mind, that there would be a for an for an instant, even in brightest day, you will see a flash of energy in the eyes.
 
 [01:09:18] Art Bell:  
 All right. Well, thank you. Crystal Gayle sang about brown eyes turning blue too. Any response to that? Make anything out of that more than I did?

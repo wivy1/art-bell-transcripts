@@ -3181,19 +3181,25 @@ I mean, even having purchased, and I presume you paid the money, right? Sixteen 
 Yeah.
 
 [02:08:48] Art Bell:  
-Yeah. Did this come from? I don't know. Like Nigeria?
+Yeah. Did this come from, I don't know, like Nigeria?
 
 [02:08:55] Caller 35 (Scott):  
-No, it was. I think it was in California somewhere.
+No, it was-
+
+[02:08:56] Art Bell:  
+No?
+
+[02:08:56] Caller 35 (Scott):  
+I think it was in California somewhere.
 
 [02:08:59] Art Bell:  
-Well, yeah,
+Well, it figures.
 
 [02:08:59] Caller 35 (Scott):  
-Santa Clara
+Yeah, Santa Clara.
 
 [02:09:01] Art Bell:  
-Figures,
+Figures. Santa Clara.
 
 [02:09:02] Caller 35 (Scott):  
 And I sent a message to Aaron. I kind of fell out of touch with him a while back, letting him know of your new program.
@@ -3282,8 +3288,8 @@ I have heard that. Yes.
 [02:11:01] Caller 36:  
 It. Yeah. It's. I was just curious if you had ever been there because it's right down the street. I stayed there a couple of times.
 
-[02:11:07] Art Bell:  
-And.
+[02:11:06] Art Bell:  
+I have. And?
 
 [02:11:08] Caller 36:  
 And I couldn't get a good night's sleep there. I won't stay there anymore because all night long I had something waking me up.

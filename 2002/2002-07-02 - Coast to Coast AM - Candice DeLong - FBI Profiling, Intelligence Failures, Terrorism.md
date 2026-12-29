@@ -1263,7 +1263,13 @@ Are you aware that on the Afghan-Pakistani border areas right now, there's a gig
 No, I did not know that.
 
 [01:58:42] Art Bell:  
-Yes, there is. That's pretty scary. Even hemorrhagic, other hemorrhagic diseases that are really weird, and a lot of people think they're testing.
+Yes, there is.
+
+[01:58:43] Candice DeLong:  
+That's pretty scary.
+
+[01:58:43] Art Bell:  
+Ebola, even hemorrhagic, other hemorrhagic diseases that are really weird, and a lot of people think they're testing.
 
 [01:58:55] Candice DeLong:  
 Well, if that's true, that is very scary because, to my knowledge, there have been no Ebola outbreaks outside of Africa.

@@ -654,7 +654,13 @@ Yes, I think so. Yeah,
 If we had access to all the secrecy, we could just cut right through the secrecy. There would be a number of things that would shock us. Do you think any of these things would be enough to convince a rational person that extraterrestrials are real?
 
 [01:38:17] Nick Pope:  
-Yes, I think so. I think I've always felt that if you could lay from end to end all the evidence and set it out for somebody to look at, not just piecemeal but collectively, I think the case would be compelling. I still think that I would characterize it as very strong evidence and not out and out proof, but I think it would move the debate on, and I think it would shift the belief system of even the most diehard skeptic.
+Yes, I think so. I think-
+
+[01:38:19] Art Bell:  
+Oh my.
+
+[01:38:19] Nick Pope:  
+I've always felt that if you could lay from end to end all the evidence and set it out for somebody to look at, not just piecemeal but collectively, I think the case would be compelling. I still think that I would characterize it as very strong evidence and not out and out proof, but I think it would move the debate on, and I think it would shift the belief system of even the most diehard skeptic.
 
 [01:38:50] Art Bell:  
 Oh, that's quite a statement. Listen, Nick, I really, really, I've got to go back to open lines. I really, really want to thank you for coming on with no notice whatsoever. I mean, here we had a caller, led to a newspaper article, then led to Nick Pope, and so what we'll do, Nick, is book you again for a future show, and we'll just do a whole show with you. How's that?

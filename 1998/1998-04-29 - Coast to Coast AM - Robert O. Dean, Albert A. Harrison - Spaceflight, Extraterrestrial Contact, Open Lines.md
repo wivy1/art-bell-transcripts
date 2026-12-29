@@ -1439,7 +1439,13 @@ But that's a far greater percentage than they would have measured years ago. Hol
 Well, I am here, and my guest is as well. His book is After Contact: The Human Response to Extraterrestrial Life. Aren't you curious? He is Professor Albert A. Harrison of UC Davis, and he'll be right back. All right. Back now to Professor Harrison. Professor, here's a really interesting fact, and I had never thought of this, but I guess I'm thinking of it now. Art, I am convinced that if aliens did land in, say, Times Square, New York City, Hollywood and Vine in L.A., or North Beach in San Francisco on, say, a Friday or Saturday night, and walked among the people there, they wouldn't even rate a raised eyebrow. But I am sure he goes on. The aliens would be shocked by the humans inhabiting these particular areas. Actually, that's really true, isn't it? In other words, it wouldn't even rate a raised eyebrow.
 
 [02:22:43] Albert A. Harrison:  
-Well, it I guess it would depend a lot on exactly what the aliens look like and the extent to which they could be confused with humans. But I think there's a really poignant point there, and that is that there's a lot. If I understand the facts, that there is a lot of poverty and misery, and indeed we need to look at those problems. I think an important thing to keep in mind about SETI is that it's privately funded at this point, and it uses a very small amount of the you know the gross national product.
+Well, it I guess it would depend a lot on exactly what the aliens look like and the extent to which they could be confused with humans. But I think there's a really poignant point there, and that is that there's a lot. If I understand the facts, that there is a lot of poverty and misery, and indeed we need to look at those problems. I think an important thing to keep in mind about SETI is that it's privately funded at this point, and it uses a very small amount of the,
+
+[02:23:13] Art Bell:  
+That's true.
+
+[02:23:14] Albert A. Harrison:  
+you know, the gross national product.
 
 [02:23:15] Art Bell:  
 That's true. No, I well I think the point might have been not so much poverty and all the rest of it as weirdness. In other words, if you came down at Hollywood and Vine in on a Friday night and you didn't look any weirder than, let us say, Mr. Spock on Star Trek. This factor is correct.
@@ -1994,10 +2000,16 @@ Dannion Brinkley is rather well. He just got back from Machu Picchu in Peru, and
 Okay. This, I mean, this is the first time I've really got to listen to your show for a while. Because normally I travel during the day. I don't travel at night. He was the one that had—he was sick, wasn't he?
 
 [02:55:48] Art Bell:  
-Ah, very sick, sir. Very. Yeah.
+Ah, very sick, sir. Very ill.
 
 [02:55:50] Caller 21:  
-Yeah. Okay. Yeah. I'm glad he's all right. We've. I've been praying for him and everything, and I heard him on your show one time, and that was last time I heard your show, and then tonight I was listening to it.
+Right, yeah.
+
+[02:55:51] Art Bell:  
+Yes.
+
+[02:55:51] Caller 21:  
+Yeah, okay. Yeah, I'm glad he's all right. We've. I've been praying for him and everything, and I heard him on your show one time, and that was last time I heard your show, and then tonight I was listening to it.
 
 [02:56:05] Art Bell:  
 Well, I'll tell you what. Give me a good big toot on the horn there.

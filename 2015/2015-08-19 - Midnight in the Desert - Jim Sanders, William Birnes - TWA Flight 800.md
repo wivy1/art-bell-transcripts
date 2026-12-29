@@ -1460,7 +1460,19 @@ Okay, that's right, gentlemen.
 Right,
 
 [01:39:05] Jim Sanders:  
-Exactly, because the cameraman didn't know. Apparently, didn't know. He there were quite a number of times when he swept left and then he swept right, in which you can see what's the contrail going up, but it's towards the last contrail. It he doesn't focus on it until after it had finished climbing. But by lifting the stills, you can see the progress of the missile. And then yeah, you're right. It's about two minutes before about halfway down. You know, you don't see the strike, and you finally see the about halfway down the 747 coming down. That's because he's sweeping back and forth, and does not focus on the contrail, so we don't see the hit. There's no missing two minutes anywhere. We have what for us is the original, but it's not the original. It's the best one that the FBI gave us. We don't know if it's number eleven or number one. We have that to give to the media along with all the documentation when they start asking for it. We're giving the audience a view.
+Exactly, because the cameraman didn't know. Apparently, didn't know. He there were quite a number of times when he swept left and then he swept right, in which you can see what's the contrail going up, but it's towards the last contrail. It he doesn't focus on it until after it had finished climbing. But by lifting the stills, you can see the progress of the missile. And then yeah, you're right. It's about two minutes before about halfway down. You know, you don't see the strike, and you finally see the about halfway down the 747 coming down. That's because he's sweeping back and forth,
+
+[01:39:48] Art Bell:  
+Mm-hmm.
+
+[01:39:49] Jim Sanders:  
+And does not focus on the contrail, so we don't see the hit. There's no missing two minutes anywhere.
+
+[01:39:57] Art Bell:  
+All right.
+
+[01:39:58] Jim Sanders:  
+We have what for us is the original, but it's not the original. It's the best one that the FBI gave us. We don't know if it's number eleven or number one. We have that to give to the media along with all the documentation when they start asking for it. We're giving the audience a view.
 
 [01:40:17] Art Bell:  
 Sure,
@@ -1838,10 +1850,10 @@ All right. Anything else, caller?
 No. I just appreciate you giving me the opportunity. Thanks very much.
 
 [02:12:02] Art Bell:  
-Ah, you're very welcome. Take care. Let's try Marty somewhere else out the country. Hello, Marty.
+Ah, you're very welcome. Take care. Let's try Marty somewhere outside the country. Hello, Marty.
 
 [02:12:09] Caller 19 (Marty):  
-Hi. Do you hear me?
+Hello, Art. Do you hear me?
 
 [02:12:10] Art Bell:  
 I hear you. We tried you before and it didn't work.

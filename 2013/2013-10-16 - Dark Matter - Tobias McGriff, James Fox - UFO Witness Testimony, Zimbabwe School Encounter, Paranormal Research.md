@@ -108,10 +108,13 @@ Nobody's perfect. Well, just the one. All right. So anyway, it's great to have y
 The good stuff.
 
 [00:26:07] Art Bell:  
-The good stuff, right? Well, the good stuff is the best stuff. So right,
+The good stuff, right? Well, the good stuff is the best stuff. So-
 
 [00:26:11] Tobias McGriff:  
-Right, yeah, just.
+Right, right, yeah, just-
+
+[00:26:12] Art Bell:  
+Yeah.
 
 [00:26:13] Art Bell:  
 Now it's also my understanding that you have put up a special website, actually for tonight. Is that really true?
@@ -1175,10 +1178,13 @@ Yeah, I've looked it up on the internet before. It's supposedly a alien. They wr
 I've never heard of that one. Have you, James?
 
 [02:45:40] James Fox:  
-No, and it's funny because a lot of times the explanation, the denial, or the explanation given by the Air Force of the military is more hard to believe than the potential event itself. A shaved monkey got hit by a truck. I mean, really? Is that the best excuse they can come up with? How about bluish test dummies falling out of the sky for impact? I mean, come on. Right. Yeah.
+No, and it's funny because a lot of times the explanation, the denial, or the explanation given by the Air Force of the military is more hard to believe than the potential event itself. A shaved monkey got hit by a truck. I mean, really? Is that the best excuse they can come up with? How about bluish test dummies falling out of the sky for impact? I mean, come on.
+
+[02:46:03] Tobias McGriff:  
+Right, yeah, I-
 
 [02:46:04] Art Bell:  
-Indeed. Do you remember the Air Force release, the official release about Roswell after all this happened? You remember that where they-
+Yeah. Indeed. Do you remember the Air Force release, the official release about Roswell after all this happened? You remember that where they-
 
 [02:46:12] James Fox:  
 Yeah.

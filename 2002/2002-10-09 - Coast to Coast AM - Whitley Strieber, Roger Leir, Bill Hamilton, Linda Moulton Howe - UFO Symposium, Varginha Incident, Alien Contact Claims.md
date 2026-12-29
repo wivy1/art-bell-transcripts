@@ -1358,7 +1358,13 @@ Now, Whitley just described you as a kind of a conservative researcher within uf
 Well, I attempt to be conservative, but I'm sure that some people would say that I'm quite radical.
 
 [01:49:46] Art Bell:  
-Now, all perspective, I suppose. All right, Bill, tell us this story of Burisch.
+Now, all perspective, I suppose.
+
+[01:49:48] Bill Hamilton:  
+Yes.
+
+[01:49:48] Art Bell:  
+All right, Bill, tell us this story of Burisch.
 
 [01:49:53] Bill Hamilton:  
 Well, let me give a little background. Of course, I've been interested in the Nevada Test Site, Area 51,
@@ -1679,7 +1685,7 @@ Yes, and one of the things that Dan seemed to stress when I asked him was the co
 Then these two represented two possible doors, two possible futures for mankind. Is that fair?
 
 [02:22:42] Bill Hamilton:  
-They do occur. Both occur during this change post catastrophe.
+They do occur. Both occur
 
 [02:22:45] Art Bell:  
 Both occur.
@@ -1688,7 +1694,13 @@ Both occur.
 Ah,
 
 [02:22:47] Art Bell:  
-So that-okay, so that tells us something then about the nature of time itself.
+So that tells us-
+
+[02:22:47] Bill Hamilton:  
+during this change post catastrophe.
+
+[02:22:51] Art Bell:  
+Okay, so that tells us something then about the nature of time itself.
 
 [02:22:56] Bill Hamilton:  
 Yes, apparently, and this is a very complex subject which I have discussed with others, both scientists and non scientists, and of course scientists. Some scientists or do not believe time travel is possible. Other scientists do believe it is possible.

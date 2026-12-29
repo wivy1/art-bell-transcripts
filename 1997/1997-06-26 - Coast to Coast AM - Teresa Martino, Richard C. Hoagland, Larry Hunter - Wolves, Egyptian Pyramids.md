@@ -137,7 +137,13 @@ Mm-hmm.
 And when I say bonded to me, I really mean that. If anybody else comes in this house, anybody, like a shot, he's gone. Now I passed by the part where he bloodied my hand and sent me to the hospital. He doesn't do that anymore, and I can pick him up. And we have bonded. I have bonded with this animal. But anybody else, anybody else, and he will be behind that bed, like an orange flash, and doesn't want anything to do with him. This is a wild feral animal, but he has bonded with me, and I guess you're telling me that's what can occur with the wolf.
 
 [00:10:22] Teresa Martino:  
-That's what happens with the wolf. Yeah. And I have a wolf den under my house. I have a wolf den. A 15-foot wolf den. Yeah, the wolves dug a big tunnel and then a den at the end of it, and they go down in there. And I've crawled down in there too. It's really cool. Except one time it collapsed and I was standing over the top of it during after a really heavy rain, and I kind of went through the top of the wolf den into the kind of chamber wolf kind of room underneath.
+That's what happens with the wolf. Yeah. And I have a wolf den under my house. I have a-
+
+[00:10:27] Art Bell:  
+A wolf den?
+
+[00:10:29] Teresa Martino:  
+A 15-foot wolf den. Yeah, the wolves dug a big tunnel and then a den at the end of it, and they go down in there. And I've crawled down in there too. It's really cool. Except one time it collapsed and I was standing over the top of it during after a really heavy rain, and I kind of went through the top of the wolf den into the kind of chamber wolf kind of room underneath.
 
 [00:10:57] Art Bell:  
 Yes.
@@ -779,7 +785,13 @@ I haven't heard very much lately. Those great fear that they would stray from Ye
 Yeah.
 
 [00:48:39] Art Bell:  
-Have you ever been in trouble with the wolf? In other words, as you develop a relationship with any wild animal, there are moments when you can certainly get in trouble. You misjudge, or the animal misjudges. You are both somewhat distrustful of each other. As much as you mentally try to communicate, there are occasions where you can make mistakes. Yeah. And when I look at, for example, page 66 with a photograph of a wolf with its teeth showing, a mistake with a wolf could be potentially fatal.
+Have you ever been in trouble with the wolf? In other words, as you develop a relationship with any wild animal, there are moments when you can certainly get in trouble. You misjudge, or the animal misjudges. You are both somewhat distrustful of each other. As much as you mentally try to communicate, there are occasions where you can make mistakes.
+
+[00:49:03] Teresa Martino:  
+Yeah.
+
+[00:49:04] Art Bell:  
+And when I look at, for example, page 66 with a photograph of a wolf with its teeth showing, a mistake with a wolf could be potentially fatal.
 
 [00:49:18] Teresa Martino:  
 It could be tough. They're actually they're much more into gesture, and they'll growl than physical violence. There, if they were as violent as people, there would be no packs. I mean, they wouldn't be able to work socially together. I mean, make no mistake, they're very, very powerful. In fact, Shoka, that's the tundra wolf, got kind of angry at me the other day because he wanted to go outside and go on his run. I run them on long lines, and he didn't want to have the leash on. And so I said, okay, well you'll have to wait until you decide you want and on. And I took the other ones out, and while I was opening the gate, he came out and very carefully grabbed the back of my sweater and pulled me over and dragged me, you know, 3 or 4 feet. They're tremendously powerful, but the thing that amazes me about them is they're very careful too. When Shoka first came, when he was very, very young. I put him in with the two big males, and you know they instantly adopted him and were very careful with him, and he regards them as his parents. The only time, I mean, when I get rescues that have been abused, because a lot of times what happens to animals that people fear is they beat them.
@@ -914,7 +926,13 @@ Sure.
 And I was really more into it in the personalities and the love of the animals and that partnership. The next book I'm working on is called Dancer on the Grass, and it's about the partnership between horses and people. And but I burned out of that big business thing, and a friend of mine was teaching up here, and she said I know exactly where you should go. And I called a couple people, and they invited me to come live with them with the wolf.
 
 [00:58:11] Art Bell:  
-I have had horses as well and love them. So wonderful. We've been down some of the same roads. All right, we're going to open the phone lines when we come back and let people ask you questions if that would be all right. Great. All right, Teresa Martino, T for Teresa Martino, is my guest. Her book, The Wolf, The Woman, The Wilderness, and it's really a good read, folks. I'm Art Bell, and from the high desert, this is the CBC Independent American Network.
+I have had horses as well and love them. So wonderful. We've been down some of the same roads. All right, we're going to open the phone lines when we come back and let people ask you questions if that would be all right.
+
+[00:58:22] Teresa Martino:  
+Great.
+
+[00:58:23] Art Bell:  
+All right, T Martino, T for Teresa Martino, is my guest. Her book, The Wolf, The Woman, The Wilderness, and it's really a good read, folks. I'm Art Bell, and from the high desert, this is the CBC Independent American Network.
 
 [00:59:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1156,11 +1174,23 @@ Good.
 [01:09:45] Caller 5:  
 Or this morning? Yeah, Art, it's a pleasure to get through to you. I can't believe it. I've been listening to you since January. There have been many topics that I've really tried to call all night to get through to you and haven't been able to. I pull for Federal Express.
 
-[01:10:02] Art Bell:  
-Oh yes, between Fort Wayne and Indianapolis. Now they don't call themselves Federal Express anymore. FedEx. FedEx. That's right. They don't want to be confused with the government.
+[01:09:59] Art Bell:  
+Oh yes.
 
-[01:10:09] Caller 5:  
-I don't blame them. I don't blame them a bit. I wanted to ask Miss Martino, and this is really maybe an offbeat question, but I think it's relative to what she is doing and what she's into. Since she has spent so much time in the wild and with wild creatures, by the way, how are you this evening?
+[01:09:59] Caller 5:  
+Between Fort Wayne and Indianapolis.
+
+[01:10:01] Art Bell:  
+Now they, they don't call themselves Federal Express anymore.
+
+[01:10:05] Caller 5:  
+FedEx.
+
+[01:10:05] Art Bell:  
+FedEx. That's right. They don't want to be confused with the government. I don't blame them.
+
+[01:10:10] Caller 5:  
+I don't blame them a bit. I wanted to ask Miss Martino, and this is really maybe an offbeat question, but I think it's relative to what she is doing and what she's into. Since she has spent so much time in the wild and with wild creatures, by the way, how are you this evening?
 
 [01:10:27] Teresa Martino:  
 Good.
@@ -1178,7 +1208,25 @@ It is a good question. I think we are absolutely part of the natural world. And 
 How do you think that our instinctual wildness and we were once certainly wild manifests itself today? It's pretty well suppressed. We're civilized, supposedly. But there are little feelings of wildness occasionally, and I can only imagine as you went back into the wilderness to spend a year, you really began to get in touch with it. What did that feel like?
 
 [01:11:57] Teresa Martino:  
-For me, it felt very natural. I think our definition of wilderness needs to be-it needs to be redefined. Wilderness, a lot of times, is equal to dangerous and unpredictable, and that's not it to me. A wilderness, you know, a wolf that's wild lives for the pack. It lives for the good of the pack, for the social group. Right. And humanity could, you know, learn a great lesson from looking at the wolf, the way they live. Horses live that way too in the wild. They live for the good of the herd. They do. Yeah. And I think with humanity, if you take a wild animal and you cage it and you domesticate it to a certain extent, it makes it crazy. You know what I'm saying? If you have a wild animal that's caged and is taken out of its natural environment. Yes, it loses some of itself and it can make it mentally unstable. And I think that's happened to humanity too.
+For me, it felt very natural. I think our definition of wilderness needs to be-it needs to be redefined. Wilderness, a lot of times, is equal to dangerous and unpredictable, and that's not it to me. A wilderness, you know, a wolf that's wild lives for the pack. It lives for the good of the pack, for the social group.
+
+[01:12:19] Art Bell:  
+Right.
+
+[01:12:20] Teresa Martino:  
+And humanity could, you know, learn a great lesson from looking at the wolf, the way they live. Horses live that way too in the wild. They live for the good of the herd.
+
+[01:12:28] Art Bell:  
+They do. Yes.
+
+[01:12:28] Teresa Martino:  
+Yeah. And I think with humanity, if you take a wild animal and you cage it and you domesticate it to a certain extent, it makes it crazy. You know what I'm saying? If you have a wild animal that's caged and is taken out of its natural environment.
+
+[01:12:47] Art Bell:  
+Yes.
+
+[01:12:47] Teresa Martino:  
+It, it loses some of itself and it can make it mentally unstable. And I think that's happened to humanity too.
 
 [01:12:56] Art Bell:  
 Yeah, I think a good part of humanity is mentally unstable. That's a fair comment. Wildcard line, you're on the air with T. Martino. Hi.
@@ -1756,8 +1804,23 @@ You bet.
 [01:58:14] Richard C. Hoagland:  
 And Hawass kicks him out.
 
+[01:58:16] Art Bell:  
+Naturally.
+
 [01:58:17] Larry Hunter:  
-Naturally. No, no. Hawass led the country during that time, Richard. Okay. He was under 21 felony count by Mohammed Bucker, who was then the chairman of antiquities, having replaced the one that had just Saint-Tropez. Telling accounts. For what? For not using the system of when they open up the museums to go inside, they were supposed to have guards and police escorting them in, and the documentation and the paperwork that was associated with it was skim if at all. And he left the country for several months without
+No, no. Hawass fled the country during that time, Richard.
+
+[01:58:21] Richard C. Hoagland:  
+Okay.
+
+[01:58:21] Larry Hunter:  
+He was under 21 felony count by Mohammed Bucker, who was then the chairman of antiquities, having replaced the one that had just Saint-Tropez.
+
+[01:58:31] Art Bell:  
+Felony counts. For what?
+
+[01:58:35] Larry Hunter:  
+For not using the system of when they open up the museums to go inside, they were supposed to have guards and police escorting them in, and the documentation and the paperwork that was associated with it was skim if at all. And he left the country for several months without
 
 [01:58:53] Art Bell:  
 A passport or a visa. So in other words, he had been not following procedure, and in Egypt, with regard to antiquities, they don't take that lightly.

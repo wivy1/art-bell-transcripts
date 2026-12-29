@@ -852,7 +852,19 @@ Well, there's a nice book out by John Taylor Gatto, the prize-winning teacher in
 That's right.
 
 [00:56:25] Wayne Green:  
-And wonderful book. Matter of fact, I just put together a list of 49 books that I recommend people read, and I'm going to advertise that in my next issue of 73. I also have another booklet here of the editorials that I haven't had space to run yet in the magazine, and I've got a 32-page booklet, very tiny type.
+And wonderful book. Matter of fact, I just put together a list of 49 books that I recommend people read, and I'm going to advertise that in my next issue of 73. I also have another booklet here of the editorials that I haven't had space to run yet in the magazine,
+
+[00:56:44] Art Bell:  
+No kidding.
+
+[00:56:44] Wayne Green:  
+and I've got a 32-page booklet,
+
+[00:56:47] Art Bell:  
+Unpublished-
+
+[00:56:47] Wayne Green:  
+very tiny type.
 
 [00:56:49] Art Bell:  
 Unpublished editorials by Wayne Green. That's almost like Beatles music never heard.

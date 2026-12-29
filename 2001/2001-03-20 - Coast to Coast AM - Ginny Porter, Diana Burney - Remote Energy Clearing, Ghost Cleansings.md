@@ -107,10 +107,16 @@ Hi.
 I'm calling from California.
 
 [00:17:54] Art Bell:  
-Yeah. In the dark.
+Yeah.
 
-[00:17:55] Caller 3:  
-Oh, yes. No, my lights are out.
+[00:17:54] Caller 3:  
+In the dark.
+
+[00:17:55] Art Bell:  
+Oh, yes. Mm-hmm.
+
+[00:17:56] Caller 3:  
+No, my lights are out.
 
 [00:17:58] Art Bell:  
 Well, no, not at this time of night.

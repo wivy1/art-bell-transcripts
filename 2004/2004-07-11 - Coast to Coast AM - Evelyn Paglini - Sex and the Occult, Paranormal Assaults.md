@@ -819,7 +819,13 @@ Then all you're doing is enhancing the sexual act and the bond between you. But 
 But the magic works either way, right?
 
 [01:07:54] Evelyn Paglini:  
-Power is neutral; it's only the intent.
+Power is neutral.
+
+[01:07:55] Art Bell:  
+Yeah.
+
+[01:07:55] Evelyn Paglini:  
+It's only the intent.
 
 [01:07:57] Art Bell:  
 Yeah, yeah. So the ethics can be good, or they can be wanting.

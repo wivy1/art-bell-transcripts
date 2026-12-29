@@ -1106,10 +1106,16 @@ Mm-hmm.
 Don't we have to be
 
 [01:22:58] Bonnie Ramthun:  
-Vigilant?
+Vigilant? Oh, you mean
 
 [01:22:59] Art Bell:  
-Oh, well, no, I didn't say vigilant. Oh, me. Now, if they're working, if other people are working on these things, then don't we, in a way, we have to work on them? We might not say we're working on them, or we might say we're working defensively, but there are offensive aspects to this kind of work as well, right?
+Well, no, I didn't say vigilant.
+
+[01:23:01] Bonnie Ramthun:  
+Oh, you mean
+
+[01:23:02] Art Bell:  
+No, if they're working, if other people are working on these things, then don't we, in a way, we have to work on them? We might not say we're working on them, or we might say we're working defensively, but there are offensive aspects to this kind of work as well, right?
 
 [01:23:18] Bonnie Ramthun:  
 I think so. That's one of the places I didn't get into, Art. I applied for a job at the United States Army Air Medical Research Center, and I didn't get in there. Darn it! I ended up flying helicopters instead, or flying in helicopters, which was a lot of fun doing helicopter crash investigation. But I tried to get in there because I thought, now what are they doing? You know, is it good? Is it bad?

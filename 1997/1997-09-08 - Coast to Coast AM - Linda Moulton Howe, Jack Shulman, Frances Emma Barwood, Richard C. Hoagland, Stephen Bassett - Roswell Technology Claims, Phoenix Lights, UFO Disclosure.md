@@ -1271,7 +1271,19 @@ All right. These are a lot of addresses. Here's what I recommend.
 Okay.
 
 [02:42:45] Art Bell:  
-Why don't you send the form as an attachment to Keith? That's K-E-I-T-H. Rowland. Keith R.
+Why don't you send the form as an attachment
+
+[02:42:49] Stephen Bassett:  
+Mm-hmm.
+
+[02:42:50] Art Bell:  
+to Keith? That's K-E-I-T-H.
+
+[02:42:53] Stephen Bassett:  
+Rowland.
+
+[02:42:54] Art Bell:  
+Keith R.
 
 [02:42:55] Stephen Bassett:  
 Yes.

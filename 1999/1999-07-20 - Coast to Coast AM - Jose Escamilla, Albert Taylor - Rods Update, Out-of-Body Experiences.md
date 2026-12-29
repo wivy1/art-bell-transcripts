@@ -1582,7 +1582,13 @@ Did you ever get to see What Dreams May Come?
 Yes, I did.
 
 [02:00:04] Art Bell:  
-Well, that describes what I think I believe. I interviewed the producer of that movie and-
+Well, that describes what I think I believe.
+
+[02:00:06] Albert Taylor:  
+Mm-hmm.
+
+[02:00:07] Art Bell:  
+I interviewed the producer of that movie and-
 
 [02:00:09] Albert Taylor:  
 Yeah, I heard that show.

@@ -113,7 +113,19 @@ What does it?
 That is actually where this thing becomes very interesting.
 
 [00:14:46] Art Bell:  
-In other words, it could have taken a path that would be 20 miles deep, or it could have come straight through, or it could have been any gradient in between. We don't really know how it got from A to B. Exactly.
+In other words, it could have taken a path that would be 20 miles deep, or it could have come straight through, or it could have been any gradient in between. We don't really know how it got from A to B.
+
+[00:14:58] Jan Lamprecht:  
+Exactly.
+
+[00:14:59] Art Bell:  
+Uh-huh.
+
+[00:15:00] Jan Lamprecht:  
+Exactly.
+
+[00:15:00] Art Bell:  
+Uh-huh.
 
 [00:15:01] Jan Lamprecht:  
 Now, the only way that they know, you see, what happens is scientists go through a series of steps before they arrive at their answer. And unfortunately, and this the steps they begin with is right back at a thing called gravity. But now, just before we touch on gravity, the point I need to make is just to elaborate a bit more on what you've said there is that you don't know the path. And as far as I know, I don't think scientists have ever sat down and said to themselves, "We will now take all this data that we have from these different earthquakes." And I mean, they have hundreds of thousands of incidents to work with.
@@ -416,10 +428,22 @@ It certainly is. That's you were going to say something else. We have a slight d
 What I wanted to say was, and when I saw that there was an answer to something that was theoretically impossible, and you know the first person who saw a lot of this was Dr. Van Flandern. I sent a copy of my book to him, and he browsed through it because he's a very busy man, and he said to me, the most important thing in your book is your seismology, and that is the thing that I always wanted as a result of my book. I actually wanted somebody who was a geologist or a geophysicist or a seismologist to just take that little model, take that idea, and theoretically match up the real data that we have with that model. Now, I of course did quite a few exercises of my own, and a friend of mine wrote a program to model some of my ideas, and we used that on that web page that I called Visual Seismology, comparing Hollow Earth and Solid Earth. And we took that thing and we played with it to show that theoretically that kind of thing can work.
 
 [00:42:43] Art Bell:  
-Your model, in other words, scientifically, your model would work as well as the next guy's theory. Yeah.
+Your model, in other words, scientifically, your model would work as well as the next guy's theory.
 
-[00:42:50] Jan Lamprecht:  
-Yeah. Okay. In fact, maybe even a lot better. And the point is, because scientists have always approached the problem from such a narrow point of view, always got to take care of that 6 trillion tons, they've never been really flexible in testing a wide variety of ideas. And so I'm quite sure when I look at my model closely and I study it really closely and I compare it to theirs, I am sure that there are a number of points where mine is far superior to theirs. And this is the thing I actually want them to test, but it's a real problem getting people to look at it. I have, over the years, had one or two open-minded guys have a look at it. There was one geologist who looked at my book, and he loved it. And there was one geophysicist that I managed to get to look at my chapter on seismology, and he actually commented that everything I said was very reasonable. There was nothing outlandish, nothing weird. I'm quite. I know the facts. I'm following the facts. I'm following the rules. I'm just thinking very differently. And as we get deeper into that, you will see that there are some interesting things. For example, at a certain distance from an earthquake, there is a thing called the shadow zone. It is an area on the surface of the earth that gets less seismic waves than the other areas. Now scientists try to explain that with their models, and I've got pictures of that on that web page explaining how they see it. But with this thing that I've told you, where you have increasing density and then decreasing density, you have a funny thing that happens: some waves go up and some go down and around the Earth, and this causes an area in between of less seismic waves. And you know what? If you get the parameters right, then it matches that shadow zone that they're talking about.
+[00:42:49] Jan Lamprecht:  
+Yeah.
+
+[00:42:49] Art Bell:  
+Yeah, okay.
+
+[00:42:49] Jan Lamprecht:  
+In fact, in fact, maybe even a lot better.
+
+[00:42:53] Art Bell:  
+Uh-huh.
+
+[00:42:53] Jan Lamprecht:  
+And the point is, because scientists have always approached the problem from such a narrow point of view, always got to take care of that 6 trillion tons, they've never been really flexible in testing a wide variety of ideas. And so I'm quite sure when I look at my model closely and I study it really closely and I compare it to theirs, I am sure that there are a number of points where mine is far superior to theirs. And this is the thing I actually want them to test, but it's a real problem getting people to look at it. I have, over the years, had one or two open-minded guys have a look at it. There was one geologist who looked at my book, and he loved it. And there was one geophysicist that I managed to get to look at my chapter on seismology, and he actually commented that everything I said was very reasonable. There was nothing outlandish, nothing weird. I'm quite. I know the facts. I'm following the facts. I'm following the rules. I'm just thinking very differently. And as we get deeper into that, you will see that there are some interesting things. For example, at a certain distance from an earthquake, there is a thing called the shadow zone. It is an area on the surface of the earth that gets less seismic waves than the other areas. Now scientists try to explain that with their models, and I've got pictures of that on that web page explaining how they see it. But with this thing that I've told you, where you have increasing density and then decreasing density, you have a funny thing that happens: some waves go up and some go down and around the Earth, and this causes an area in between of less seismic waves. And you know what? If you get the parameters right, then it matches that shadow zone that they're talking about.
 
 [00:44:52] Art Bell:  
 Well, I like the quote on I'm on your web page right now, and today's quote says it is a good morning exercise for a research scientist to discard a hypothesis every day before breakfast. It keeps him young. Konrad Lorenz.

@@ -444,7 +444,7 @@ Lecturing. That's where I make my money. That's what butters the bread.
 Mm-hmm. When you lecture, what do you lecture about?
 
 [01:10:53] Terence McKenna:  
-I lecture about technology, shamanism, hallucinogen, human evolution, language as a virus from outer space, syntactical aliens, the epistemic balkanization, stuff like that.
+I lecture about technology, shamanism, hallucinogens, human evolution, language as a virus from outer space, syntactical aliens, the epistemic balkanization, stuff like that.
 
 [01:11:11] Art Bell:  
 Sheesh. That's a lot to lecture about. Do you generally serve up a smorgasbord when you do a lecture of all of these things, or do you do specific lectures, or both?

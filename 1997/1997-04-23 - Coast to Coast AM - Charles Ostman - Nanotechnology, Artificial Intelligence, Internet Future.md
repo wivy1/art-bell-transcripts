@@ -352,13 +352,13 @@ Well, not exactly a virus, but something capable of spawning viruses as its own 
 There you are.
 
 [00:34:58] Charles Ostman:  
-And now listen to this. In other words,
+And now listen to this.
 
 [00:35:00] Art Bell:  
-Reactive. Yes.
+In other words, reactive. It would-
 
 [00:35:02] Charles Ostman:  
-And actually, I'm sorry to have my notes here in front of me. I'm rather clumsy because I have such a plethora of different kinds of material I have to have in the world of security. In fact, I'm addressing a visiting group of Japanese dignitaries on this exact topic, right now there are a handful of folks here in this country. Finally, after many, many years of sort of not getting around to it, they finally are beginning to recognize this as a strategic implementation of power. Oh
+Yes. And actually, sorry I don't have my notes here in front of me. I'm rather clumsy because I have such a plethora of different kinds of material I have to have in the world of security. In fact, I'm addressing a visiting group of Japanese dignitaries on this exact topic, right now there are a handful of folks here in this country. Finally, after many, many years of sort of not getting around to it, they finally are beginning to recognize this as a strategic implementation of power. Oh
 
 [00:35:26] Art Bell:  
 Yes,
@@ -502,7 +502,7 @@ Well, there you go. That's a small example. The point being that the entire coun
 And how will they do that?
 
 [00:52:19] Charles Ostman:  
-Well, there's a talk about a hotbed of intrigue. It's wide open. There's all kinds of ideas floating around out there. Part of why CORBA is becoming interesting is because CORBA is more than just smart data packets. These are function packets, and if I have function packets that represent stuff that I've created or stuff that I want, or things that I have access to, or could have access to under certain conditions, every time I activate one of these entities, there's a fee. It's like okay, instead of going to the store and buying a disk that you put in your machine, you buy the permission to activate some functionality that's out there in this ubiquitous fabric. And that is where the sentient centers really started to take off. Now, I wanted to do some factual information. There's a guy by the name of Dr. Hugo de Garis. I've spoken with him a few times. I'm quite familiar with his work. He's being financed by NTT, which is the second largest telco in the world, something as large as the ten.
+Well, there's a talk about a hotbed of intrigue. It's wide open. There's all kinds of ideas floating around out there. Part of why CORBA is becoming interesting is because CORBA is more than just smart data packets. These are function packets, and if I have function packets that represent stuff that I've created or stuff that I want, or things that I have access to, or could have access to under certain conditions, every time I activate one of these entities, there's a fee. It's like okay, instead of going to the store and buying a disk that you put in your machine, you buy the permission to activate some functionality that's out there in this ubiquitous fabric. And that is where the sentient centers really started to take off. Now, I wanted to do some factual information. There's a guy by the name of Dr. Hugo de Garis. I've spoken with him a few times. I'm quite familiar with his work. He's being financed by NTT, which is the, I think it's the second largest telco in the world, certainly the largest in Japan.
 
 [00:53:16] Art Bell:  
 Yes.
@@ -514,10 +514,13 @@ His project is, I'm not kidding, building self-replicating synthetic brains.
 What?
 
 [00:53:25] Charles Ostman:  
-I am not kidding. I can send you the documents.
+I am not kidding. I can send you the documentation.
 
 [00:53:27] Art Bell:  
-Self-replicating synthetic brain.
+Self-replicating synthetic brains.
+
+[00:53:28] Charles Ostman:  
+Synthetic brains.
 
 [00:53:30] Charles Ostman:  
 He wants to build a 10 billion neuron synthetic brain by the year 25, and they're well on their way. And he's like one of a whole plethora of people who are looking at this process.

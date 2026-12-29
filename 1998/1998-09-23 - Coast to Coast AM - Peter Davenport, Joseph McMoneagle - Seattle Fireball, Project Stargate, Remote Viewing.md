@@ -217,10 +217,10 @@ Well, prophet in the sense that that's how we regard - a lot of people on the fa
 Was he viewed as indeed what Christians believe him to be, the Son of God? I'm going to get you in trouble, I'm sure, if I can.
 
 [00:23:49] Joseph McMoneagle:  
-No, I think the answer is yes, in that we all are the creations of the Creator. I mean, he as a representative of the Creator on Earth was certainly a son or a construct of the Creator.
+No, I think the answer is yes, in that we all are the creations of the Creator. I mean, he as a representative of the Creator on Earth was certainly a son or a construct of the Creator. So-
 
 [00:24:10] Art Bell:  
-So is this Joe McMoneagle, the remote viewer, saying this or Joe McMoneagle, the true believer?
+Is this Joe McMoneagle, the remote viewer, saying this or Joe McMoneagle, the true believer?
 
 [00:24:21] Joseph McMoneagle:  
 Actually, it's me reporting what was report- or trying to report what was what I can remember about the events of the session.

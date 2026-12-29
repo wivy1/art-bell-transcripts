@@ -209,7 +209,13 @@ So you lean toward that direction.
 Oh, absolutely! I, you know, the evidence is there. You know, when you discuss this, I discuss this with some of my colleagues in parapsychology, and frankly, not everybody comes from a perspective you can call dualism or even pluralism that consciousness is more than just the brain. People in my field, even though we're dealing with psychic ability, many people are more materialist and believe and don't believe in survival possibility at all. They think that ESP kind of covers all the experiences that we have that we would call evidence for life after death.
 
 [00:20:13] Art Bell:  
-Now that's what the search is all about, Loyd. So, I know that touching on another area that that would provide evidence of an afterlife or of something after would be ghosts, and it's yet another area. You're into all of these areas, and so you're like the perfect guy to ask about this. You have obviously investigated ghosts. Would you conclude, with all the investigating you've done, that they are there really are ghosts?
+Now that's what the search is all about,
+
+[00:20:15] Loyd Auerbach:  
+Right.
+
+[00:20:16] Art Bell:  
+Loyd. So, I know that touching on another area that that would provide evidence of an afterlife or of something after would be ghosts, and it's yet another area. You're into all of these areas, and so you're like the perfect guy to ask about this. You have obviously investigated ghosts. Would you conclude, with all the investigating you've done, that they are there really are ghosts?
 
 [00:20:45] Loyd Auerbach:  
 Yes. Well, first let's define that.
@@ -647,7 +653,13 @@ Now that you've taught me how to do it, look out! I'm kidding, kind of. I think 
 No, but we've had in our relatively recent history over the last 40 years, we've had a few, very few poltergeist agents who, when they were identified and worked with by the researcher, they were able to consciously to shift the activity over to a more conscious activity for a time. It kind of burned itself out usually, but it was still possible to get if they gained acceptance and took responsibility for it and kind of played with it. They could do it consciously, and the unconscious stuff stopped.
 
 [00:55:19] Art Bell:  
-All right. It is generally thought, Loyd, that young teenage girls just coming into it have more capabilities in these areas, conscious or unconscious, generally more of this stuff happens around them. True or false?
+All right. It is generally thought, Loyd, that young teenage girls just coming into it
+
+[00:55:25] Loyd Auerbach:  
+Uh-huh.
+
+[00:55:26] Art Bell:  
+have more capabilities in these areas, conscious or unconscious, generally more of this stuff happens around them. True or false?
 
 [00:55:38] Loyd Auerbach:  
 Well, I think we can thank Stephen King for creating that stereotype. Does that answer your question?

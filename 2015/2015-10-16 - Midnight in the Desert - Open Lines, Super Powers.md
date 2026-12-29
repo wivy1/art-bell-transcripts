@@ -1513,10 +1513,10 @@ Where do you people come from? And this sound would attract. I take it big feet.
 I just use it mostly when I go camp, and it just keeps anything that might come close to me that's furry away.
 
 [01:26:02] Art Bell:  
-I bet it does. I bet the wolves and the mountain lions run for their lives. All right, sir. Thank you. That's technically not a superpower, and technically it's a violation of my line policy. Steve. You're on the air on Skype. Hello. Steve?
+I bet it does. I bet the wolves and the mountain lions run for their lives. All right, sir. Thank you. That's technically not a superpower, and technically it's a violation of my line policy. Steve. You're on the air on Skype. Hello.
 
 [01:26:19] Caller 23 (Steve):  
-Me?
+Steve, me?
 
 [01:26:20] Art Bell:  
 Steve, you. Yes.

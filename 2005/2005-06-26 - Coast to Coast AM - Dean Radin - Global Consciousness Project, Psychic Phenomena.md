@@ -47,10 +47,10 @@ Hello.
 It is so great to talk to you tonight.
 
 [00:13:18] Art Bell:  
-Well, thank you.
+Well, thank you. What, what's up?
 
 [00:13:18] Caller 2:  
-Let me express my sympathies for the loss of your cat. I too am a cat lover.
+Let me express, let me express my sympathies for the loss of your cat. I too am a cat lover.
 
 [00:13:28] Art Bell:  
 Thank you.
@@ -866,7 +866,13 @@ So, it's something like things that attract a very large scale of attention by l
 Hey, Dean, do you think that if we had instead of one computer at each location, we had two computers at each location, with one of the computers in each case being inside a Faraday cage. Do you think the output would be any different at all?
 
 [00:55:00] Dean Radin:  
-No, and the reason I say that is because the random number generators are actually built inside metal boxes, so the guts of the generator, which is based on quantum noise,
+No, and the reason I say that is because the random number generators are actually built inside metal boxes.
+
+[00:55:07] Art Bell:  
+Huh.
+
+[00:55:07] Dean Radin:  
+So the guts of the generator, which is based on quantum noise,
 
 [00:55:12] Art Bell:  
 Are shielded.
@@ -887,7 +893,13 @@ Huh?
 What that means is that whatever's going on is acting as though it's an external effect, which is consistent with the idea that there's something out there which is impressing itself into the generator.
 
 [00:55:55] Art Bell:  
-God, isn't that fascinating? Isn't that fascinating? Anybody have any guesses about how that could be happening? I suppose it jumps right up into the quantum world, huh?
+God, isn't that fascinating?
+
+[00:55:57] Dean Radin:  
+Mm-hmm.
+
+[00:55:57] Art Bell:  
+Isn't that fascinating? Anybody have any guesses about how that could be happening? I suppose it jumps right up into the quantum world, huh?
 
 [00:56:06] Dean Radin:  
 It's something to do with quantum mechanics, probably, and it is acting as though it was a field. I mean, we talk about field consciousness, and we use that initially as kind of a metaphor, but it seems to behave in that way. It's as though the medium itself, physical medium that we live in, is not purely like classical physics has said, but it involves something else. Whether the something else is mind or consciousness, we don't quite know. But the medium itself seems to be modulated in some way, because otherwise, all of the usual ways of thinking about electromagnetic interference and so on, they just don't work by design. The random generator is hidden from all that.
@@ -1454,7 +1466,13 @@ In retirement, because he has other duties he doesn't have to do anymore. So tha
 I'd be interested in that. What should you do next?
 
 [01:38:48] Dean Radin:  
-Well, part of the issue is looking at things like these impulse events. You know, given now that we have almost eight years of data, we're able to look at long-term trends. We're beginning to look at things like environmental issues and whether they make a difference. For a long time, we've been discussing the notion of having a parallel network. I mean, in order to really nail down the issue of what is causing this effect, is it us, the experimenters, or is it the world? One way to do that would be to have a completely parallel network that we don't look at the data until we've already analyzed the data in the first network.
+Well, part of the issue is looking at things like these impulse events.
+
+[01:38:53] Art Bell:  
+Mm-hmm.
+
+[01:38:54] Dean Radin:  
+You know, given now that we have almost eight years of data, we're able to look at long-term trends. We're beginning to look at things like environmental issues and whether they make a difference. For a long time, we've been discussing the notion of having a parallel network. I mean, in order to really nail down the issue of what is causing this effect, is it us, the experimenters, or is it the world? One way to do that would be to have a completely parallel network that we don't look at the data until we've already analyzed the data in the first network.
 
 [01:39:34] Art Bell:  
 Yeah, that'd be good.
@@ -1748,7 +1766,13 @@ Are a way of describing what happened without saying exactly what it was.
 Right. No question about it.
 
 [01:56:40] Dean Radin:  
-And then the next day, September 10, 2001, at 5 p.m. Eastern time, somebody writes, "It is of something falling. It will be a chaotic scene." Another person says, "Intense, too hot to handle, blasting. Is the coast clear? They were checking the coast." And then the last one that matched was a series of 11 trials that a person entered one hour before the first airplane crashed into the World Trade Center, and these are the words: "White House, gone in the blink of an eye, scalded, man's folly, band red, surging, palace, not easily conned, U.S. power base, flexing muscles and surprise."
+And then the next day, September 10, 2001, at 5 p.m. Eastern time, somebody writes, "It is of something falling. It will be a chaotic scene."
+
+[01:56:52] Art Bell:  
+Wow.
+
+[01:56:52] Dean Radin:  
+Another person says, "Intense, too hot to handle, blasting. Is the coast clear? They were checking the coast." And then the last one that matched was a series of 11 trials that a person entered one hour before the first airplane crashed into the World Trade Center, and these are the words: "White House, gone in the blink of an eye, scalded, man's folly, band red, surging, palace, not easily conned, U.S. power base, flexing muscles and surprise."
 
 [01:57:26] Art Bell:  
 Wow!
@@ -1937,16 +1961,28 @@ Yes, sir.
 It's amazing, Dean, that you guys can't check animals for this kind of thing.
 
 [02:06:52] Art Bell:  
-Hard enough to check humans.
+Hard enough to check humans. They don't--
 
 [02:06:54] Caller 17 (Stephen):  
-I understand that.
+I understand that, but--
 
 [02:06:55] Art Bell:  
 Even humans don't have the words.
 
 [02:06:58] Caller 17 (Stephen):  
-I know, but I had a thing happen to me. 18th of May, my dog has been, of course, sick, and she went outside to lay in the veranda, lay in the backyard for a while. And when I went outside to look for her, I couldn't find her, and found her laying next to her brother's grave. So I got her up, and of course she was close to 12 years old. I brought her back inside. Was about to stir up some chicken breasts for her, and she looked at me, and she died just right there. She laid her head down and died.
+I know, but I had a thing happen to me. 18th of May, my dog has been, of course, sick, and she went outside to lay in the veranda, lay in the backyard for a while. And when I went outside to look for her, I couldn't find her,
+
+[02:07:11] Art Bell:  
+Mm-hmm.
+
+[02:07:11] Caller 17 (Stephen):  
+And found her laying next to her brother's grave.
+
+[02:07:16] Art Bell:  
+Mm-hmm.
+
+[02:07:17] Caller 17 (Stephen):  
+So I got her up, and of course she was close to 12 years old. I brought her back inside. Was about to stir up some chicken breasts for her, and she looked at me, and she died just right there. She laid her head down and died.
 
 [02:07:32] Art Bell:  
 Right there, yeah.
@@ -2318,7 +2354,13 @@ You know about that? And something called Spiricom?
 Yes.
 
 [02:24:16] Art Bell:  
-I've run into a lot of things in my career doing what I do and looking into these kinds of things here, and I, it's a little painful to listen to all the Spiricom tapes, but I've done it, and I'm telling you, I had hair standing up on the back of my neck all the way through that. It's some of the most remarkable, amazing work, and I do think it's that. I don't think it was any kind of a hoax or anything. It was just astounding what Meeks did, and I wonder how you feel about that.
+I've run into a lot of things in my career doing what I do and looking into these kinds of things here, and I, it's a little painful to listen to all the Spiricom tapes, but I've done it, and I'm telling you, I had hair standing up on the back of my neck
+
+[02:24:35] Dean Radin:  
+Mm-hmm.
+
+[02:24:35] Art Bell:  
+all the way through that. It's some of the most remarkable, amazing work, and I do think it's that. I don't think it was any kind of a hoax or anything. It was just astounding what Meeks did, and I wonder how you feel about that.
 
 [02:24:52] Dean Radin:  
 That's a tricky one. Oftentimes in the EVP world, electronic voice phenomena world,

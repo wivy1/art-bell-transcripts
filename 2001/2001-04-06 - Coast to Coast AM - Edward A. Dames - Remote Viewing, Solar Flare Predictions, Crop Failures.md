@@ -1322,7 +1322,25 @@ So that we could take it into the woods, and let's not only make it portable, le
 Right.
 
 [01:35:05] Edward A. Dames:  
-And then let's tune it so we can tune it and all and make all kinds of things, a whole menagerie, and what humans call the cryptozoological menagerie, cryptozoology, all these weird things-Bigfoot, chupacabras, the skunk apes. Let's tune this thing, take it around to people's backyards, and turn it on with a different creature every different night. And because these creatures have mass, temporarily have mass, right? You're going to have and smells-they have chemicals associated with them too, because that's what chemicals are. What they're mass in a certain tuned to a certain wavelength. So there's going to be footprints, there's going to be smells, there's going to be sounds until you turn this off.
+And then let's tune it so we can tune it and all and make all kinds of things, a whole menagerie, and what humans call the cryptozoological menagerie. Cryptozoology?
+
+[01:35:17] Art Bell:  
+Yes.
+
+[01:35:17] Edward A. Dames:  
+All these weird things-Bigfoot,
+
+[01:35:19] Art Bell:  
+Yes.
+
+[01:35:19] Edward A. Dames:  
+chupacabras,
+
+[01:35:20] Art Bell:  
+Right.
+
+[01:35:20] Edward A. Dames:  
+the skunk apes. Let's tune this thing, take it around to people's backyards, and turn it on with a different creature every different night. And because these creatures have mass, temporarily have mass, right? You're going to have and smells-they have chemicals associated with them too, because that's what chemicals are. What they're mass in a certain tuned to a certain wavelength. So there's going to be footprints, there's going to be smells, there's going to be sounds until you turn this off.
 
 [01:35:47] Art Bell:  
 It's going to be as real is until somebody throws the off switch.

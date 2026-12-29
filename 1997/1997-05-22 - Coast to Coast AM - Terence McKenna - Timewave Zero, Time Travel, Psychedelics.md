@@ -805,7 +805,7 @@ You don't do much with it. All right. Well, 20/20, about a week ago, did a truly
 Well, you know, we have memories, and we've never located, though we believe they are in the brain. We've never proven or demonstrated that. My friend Rupert Sheldrake, the British physicist, he believes everything has a kind of memory: objects, organs, ideologies, and that these things surround objects like auras and follow them through time. That correct can't move a heart or an organ from one body to another without some of the dare we say it karma associated with it coming with it. I don't see how it could be any other way.
 
 [01:28:29] Art Bell:  
-Sure, we dare say that no problem, and I think it's fascinating. So it, again, is really evidence of. I don't know if I dare use the word soul, because I'm not sure that is the soul. But it certainly is some sort of transference that is occurring, that indicates that maybe our soul or our being, is in no central location, but rather, a total part of it. Yes.
+Sure, we dare say that no problem, and I think it's fascinating. So it, again, is really evidence of. I don't know if I dare use the word soul, because I'm not sure that is the soul. But it certainly is some sort of transference that is occurring, that indicates that maybe our soul or our being, is in no central location, but rather, a total part of us, yes?
 
 [01:29:02] Terence McKenna:  
 Yes, absolutely. Yes.
@@ -841,7 +841,13 @@ Wait. In the past?
 Yes. In other words, they invite you to numbers are being flashed on the screen. They invite you to concentrate on the numbers being odd or even, and then they demonstrate that to a small percentage, people can actually push this in the direction they want it to go.
 
 [01:34:18] Art Bell:  
-So what does that suggest? It is really the same thing I described to you, just a different method. Same thing, though.
+So what does that suggest?
+
+[01:34:20] Terence McKenna:  
+Well-
+
+[01:34:20] Art Bell:  
+It is really the same thing I described to you, just a different method. Same thing, though.
 
 [01:34:24] Terence McKenna:  
 Well, but then there's another wrinkle. They tell the people they're generating the numbers in real time, but they've actually made a tape three weeks before and put it in a vault, and the people are still able to push it the way they want.
@@ -1191,8 +1197,11 @@ I just want to say I really like it.
 [01:54:31] Terence McKenna:  
 Oh yeah, well that's a thing I did a few years ago with a band called Space Time Continuum. Yeah.
 
-[01:54:38] Art Bell:  
-Yeah. What was the essence of it, Terence?
+[01:54:38] Caller 6:  
+Yeah, um-
+
+[01:54:39] Art Bell:  
+What was the essence of it, Terence?
 
 [01:54:42] Terence McKenna:  
 Well, it was a rave in San Francisco, and I talked about, if you can imagine this, I talked about the impact of psilocybin on human evolution to a backbeat. This is something we haven't gotten into here, Art, but I have a whole other rap on how mushrooms actually impacted and caused the breakthrough to self-reflecting human consciousness. We'll have to save that one for another time.
@@ -2328,7 +2337,13 @@ Right. Well, I think.
 I mean, you could, but
 
 [02:59:34] Caller 27:  
-Yeah, I mean, I think he just had some very interesting ideas, and regardless, I hate to see you know mind-expanding ideas always linked to not always linked, but you know in this case so frequently linked to the use of psychedelics because you know there are other things that you can do to expand your mind and of course have new experiences and things like that as well, and I- it-
+Yeah, I mean, I think he just had some very interesting ideas, and regardless, I hate to see you know mind-expanding ideas always linked to not always linked, but you know in this case so frequently linked to the use of psychedelics because you know there are other things that you can do to expand your mind and-
+
+[02:59:53] Art Bell:  
+Of course.
+
+[02:59:54] Caller 27:  
+Have new experiences and things like that as well, and I- it-
 
 [02:59:57] Art Bell:  
 I would say, in fact, the great majority of my guests, who have talked of similar spiritual things, have made very strong claims that the very same things can be achieved without the use of psychedelics. This was merely another view.

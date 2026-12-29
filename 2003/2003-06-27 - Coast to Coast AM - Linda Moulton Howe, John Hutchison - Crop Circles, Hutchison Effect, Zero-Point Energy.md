@@ -1651,10 +1651,16 @@ No, no, no. It doesn't return to its original shape.
 So a metal bar then might just be sort of a conglomeration of mass of stuff.
 
 [01:45:06] John Hutchison:  
-That's right. Yes, that's stainless steel, brass, ordinary steel, a lot of aluminium pieces, and yeah,
+That's right. Yes, that's stainless steel, brass,
+
+[01:45:09] Art Bell:  
+Wow.
+
+[01:45:10] John Hutchison:  
+Ordinary steel, a lot of aluminium pieces, and-
 
 [01:45:17] Art Bell:  
-I'm very interested in where your experiments ranged with materials. I mean,
+Yeah, I'm very interested in where your experiments ranged with materials. I mean,
 
 [01:45:23] John Hutchison:  
 Okay, plastics, water. Although the water was never tested, the other samples were heavily tested by the Ontario group, George Hathaway, well-known scientists, along with Colonel Alexander.

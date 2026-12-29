@@ -139,7 +139,13 @@ All right, so obviously both sides were into optical illusion, a psyops kind of 
 Exactly.
 
 [00:12:37] Art Bell:  
-Uh huh. No, that makes sense. Right. You would absolutely want to do that if it would save lives.
+Uh huh. No, that makes sense.
+
+[00:12:39] Marshall Barnes:  
+Right.
+
+[00:12:39] Art Bell:  
+You would absolutely want to do that if it would save lives.
 
 [00:12:42] Marshall Barnes:  
 Exactly. Now, so the next step. I mean, they did everything, but go for real, true invisibility the way you know it's described in the story.
@@ -1915,10 +1921,16 @@ Right, but they did have the sonic booms all the time. Just a thought.
 Well, it may be that if air is literally displaced because of some result of an experiment, it could produce something like a sonic boom.
 
 [01:56:18] Caller 23:  
-Right, and he was supposedly bouncing it off of a tower on top of Pike's Peak. Huh.
+Right, and he was supposedly bouncing it off of a tower on top of Pike's Peak.
 
-[01:56:26] Art Bell:  
-Interesting. No, I'm not familiar with that, but that's very interesting. Here are a few additional ways to annoy people. Wander around the restaurant asking other diners for their parsley. Leave tips in Bolivian currency. As much as possible, skip rather than walk. Oh, that'll do it. Stand over someone's shoulder, mumbling as they read. Leave your turn signal on for 50 miles. Drive half a block. Name your dog "Dog." Inform others that they exist only in your imagination. Ask people what gender they are. Lick the filling out of all the Oreos and place the cookie parts back in the tray. Routinely handcuff yourself to furniture, informing the curious that you don't want to fall off in case the big one comes. Follow a few paces behind someone, spraying everything they touch with a can of Lysol. While making presentations, occasionally bob your head like a parakeet. Lie obviously about trivial things like the time of day, or make beeping noises when a large person backs up. East of the Rockies, you're on the air.
+[01:56:25] Art Bell:  
+Huh. Interesting.
+
+[01:56:28] Caller 23:  
+Crazy.
+
+[01:56:28] Art Bell:  
+No, I'm not familiar with that, but that's very interesting. Here are a few additional ways to annoy people. Wander around the restaurant asking other diners for their parsley. Leave tips in Bolivian currency. As much as possible, skip rather than walk. Oh, that'll do it. Stand over someone's shoulder, mumbling as they read. Leave your turn signal on for 50 miles. Drive half a block. Name your dog "Dog." Inform others that they exist only in your imagination. Ask people what gender they are. Lick the filling out of all the Oreos and place the cookie parts back in the tray. Routinely handcuff yourself to furniture, informing the curious that you don't want to fall off in case the big one comes. Follow a few paces behind someone, spraying everything they touch with a can of Lysol. While making presentations, occasionally bob your head like a parakeet. Lie obviously about trivial things like the time of day, or make beeping noises when a large person backs up. East of the Rockies, you're on the air.
 
 [01:58:18] Caller 24:  
 Oh, you had Mr. Marshall on about the Philadelphia experiment. Yes,
@@ -2743,7 +2755,7 @@ And and that's why I think a lot of the people that have had some of these out o
 Are afraid to come forward.
 
 [02:33:24] Caller 36 (Andy):  
-Don't come forward.
+Don't come forward, right?
 
 [02:33:25] Art Bell:  
 That's right. No, that's right.
@@ -3946,13 +3958,13 @@ All right.
 Mm-hmm. I've got a question posed for your listeners, and maybe you might have the answer to yourself. Is there another feed on the satellite dish besides those two?
 
 [03:12:49] Art Bell:  
-No, I mean you knew of one, I didn't even know of. Yeah.
+No, I mean you knew of one I didn't even know of, so-
 
-[03:12:54] Caller 52 (Bob):  
-I've been going to the internet trying to get data, you know, like your affiliates and comparing your affiliates to all the audio carriers that are on the satellite dish. Ah,
+[03:12:53] Caller 52 (Bob):  
+Yeah. I've been going to the internet trying to get data, you know, like your affiliates and comparing your affiliates to all the audio carriers that are on the satellite dish.
 
-[03:13:03] Art Bell:  
-Now we are on RealAudio on the internet.
+[03:13:04] Art Bell:  
+Ah, now we are on RealAudio on the internet.
 
 [03:13:06] Caller 52 (Bob):  
 Yeah, I understand that, see, but I'm not fortunate enough at the present time to have a PC in the house right now.

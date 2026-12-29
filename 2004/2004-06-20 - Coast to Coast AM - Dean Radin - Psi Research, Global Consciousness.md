@@ -1980,7 +1980,13 @@ Right.
 And what we find are not only heart rate, but skin conductance, brain waves, respiration, blood flow. There's a systemic physiological change that we can measure in the patient when the partner is thinking about them versus not thinking about them.
 
 [02:08:01] Art Bell:  
-That's a wow. That's a definite wow. Yeah. And with what kind of numbers? What kind of reliability? How often?
+That's a wow. That's a definite wow.
+
+[02:08:03] Dean Radin:  
+Yeah.
+
+[02:08:04] Art Bell:  
+With what kind of numbers? What kind of reliability? How often?
 
 [02:08:09] Dean Radin:  
 Well, we've run now, what we're on our fifteenth couple.

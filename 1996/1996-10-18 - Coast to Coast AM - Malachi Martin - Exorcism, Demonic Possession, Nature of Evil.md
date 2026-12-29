@@ -3457,7 +3457,13 @@ It's a knowing, caller. That's not a hard answer.
 It's a knowing.
 
 [04:16:36] Art Bell:  
-All right. I would say to that person, just being a layman, seek somebody out, eh?
+All right. I would say to that person, just being a layman,
+
+[04:16:43] Malachi Martin:  
+Yep.
+
+[04:16:43] Art Bell:  
+seek somebody out, eh?
 
 [04:16:45] Malachi Martin:  
 That's right. That's right, I would.

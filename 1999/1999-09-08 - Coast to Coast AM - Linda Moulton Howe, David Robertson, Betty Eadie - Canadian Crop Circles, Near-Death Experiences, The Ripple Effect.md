@@ -1028,7 +1028,13 @@ Who wrote me letters and shared their experiences with me, and they met Christ. 
 Got you. Of course, that would be natural. But of the Buddhists, you're telling me they met Christ, not Buddha?
 
 [01:49:39] Betty Eadie:  
-Right. That's true. And yet, many people have met Buddha. But more people - I'm just talking about the letters that I have collected, and people that I have met. More of these people have met Christ. I received a phone call from a woman that was terrified, and she says, "My God, Betty, my mother died, and she saw Jesus." And I said, "What a wonderful thing!" I mean, I said, "Don't worry about it. I experienced him in my experience." She says, "But you don't understand. My mother's Jewish."
+Right. That's true. And yet, many people
+
+[01:49:43] Art Bell:  
+Huh.
+
+[01:49:43] Betty Eadie:  
+have met Buddha. But more people - I'm just talking about the letters that I have collected, and people that I have met. More of these people have met Christ. I received a phone call from a woman that was terrified, and she says, "My God, Betty, my mother died, and she saw Jesus." And I said, "What a wonderful thing!" I mean, I said, "Don't worry about it. I experienced him in my experience." She says, "But you don't understand. My mother's Jewish."
 
 [01:50:11] Art Bell:  
 I've got you. All right, hold it right there, boy. We've got to talk that one over a little bit. I really, really have a hard time with that. Why would that happen? Is the clear implication that the Christian view of Christ and God is the real and only view? Is that it? We'll ask. This is Coast to Coast AM.
@@ -2035,7 +2041,13 @@ Just like you're talking to me.
 So much easier up there.
 
 [03:10:45] Betty Eadie:  
-Just like you're talking to me. Oh. You don't have to have a formal prayer. It can be just in your heart. Many people have just cried out to God like, "Oh, God, help me!" in moments of terror, and He has been there. All you need is a desire to have Him by your side and His will to be done, and it will be done.
+Just like you're talking to me.
+
+[03:10:47] Caller 6:  
+Oh.
+
+[03:10:47] Betty Eadie:  
+You don't have to have a formal prayer. It can be just in your heart. Many people have just cried out to God like, "Oh, God, help me!" in moments of terror, and He has been there. All you need is a desire to have Him by your side and His will to be done, and it will be done.
 
 [03:11:04] Caller 6:  
 Oh, it's that easy.

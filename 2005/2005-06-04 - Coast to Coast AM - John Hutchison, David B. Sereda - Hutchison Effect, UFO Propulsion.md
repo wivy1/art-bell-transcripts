@@ -404,10 +404,10 @@ No, we don't.
 And you've discovered a number of things experimentally, right?
 
 [00:42:04] John Hutchison:  
-That's right.
+That's right, Art.
 
 [00:42:05] Art Bell:  
-All right. All right. Let's very quickly, John. What the heck is the Hutchison effect? What is it really?
+All right. Let's very quickly, John. What the heck is the Hutchison effect? What is it really?
 
 [00:42:11] John Hutchison:  
 In a nutshell? 

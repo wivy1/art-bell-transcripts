@@ -1084,7 +1084,7 @@ Oh, you're not too easy to hear, sir. You're going to have to yell at us.
 Okay, is that better?
 
 [01:01:53] Art Bell:  
-That's a little better. Yeah.
+That's a little better. Yeah. Where-
 
 [01:01:54] Caller 5:  
 All right.
@@ -1252,7 +1252,13 @@ This is very exciting. I'm just concerned that it's such a paradigm shift.
 That - yeah.
 
 [01:08:36] Caller 7 (Ned):  
-And maybe, yeah.
+And maybe-
+
+[01:08:37] Paul Moller:  
+That's-
+
+[01:08:37] Caller 7 (Ned):  
+Yeah.
 
 [01:08:37] Paul Moller:  
 And that's hard. That's hard to get them to make that shift. And of course, you know, it was also a very big shift when the automobile was invented. They were running around with people and lanterns, running and walking in front of them. They were required to run in front of them with a lantern or something like that.

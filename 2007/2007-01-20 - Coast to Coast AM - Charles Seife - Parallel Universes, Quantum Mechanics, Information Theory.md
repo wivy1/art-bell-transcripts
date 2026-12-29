@@ -125,10 +125,10 @@ Thank you so much for having me.
 You bet. What road would you like to go down? I guess it's the information superhighway we're bounding down, right?
 
 [00:41:26] Charles Seife:  
-Yes, and I invented it.
+Yes, and I invented it. Just kidding.
 
 [00:41:29] Art Bell:  
-Just congratulations.
+Congratulations.
 
 [00:41:30] Charles Seife:  
 Thanks. Yeah, the idea of information was the subject of my latest book, and it is a fascinating topic. So much more than just computers.

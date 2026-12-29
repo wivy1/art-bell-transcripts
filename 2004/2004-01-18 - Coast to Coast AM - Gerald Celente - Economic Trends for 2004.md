@@ -335,7 +335,13 @@ Oh yes.
 And I wanted to hear what your plan is since you don't believe in full disclosure.
 
 [00:36:41] Art Bell:  
-Well, you're not talking to somebody with a plan. I don't have a plan.
+Well, you're not talking to somebody with a plan.
+
+[00:36:44] Caller 4 (Jamie):  
+Oh.
+
+[00:36:44] Art Bell:  
+I don't have a plan.
 
 [00:36:46] Caller 4 (Jamie):  
 You're in a bit of a pickle, then.
@@ -1490,7 +1496,7 @@ Excuse me.
 Could it come to that?
 
 [01:56:49] Gerald Celente:  
-Yes. It could. Really, I don't know, but yes, it could if there is a big enough fallout. This, this, this. Look, the only reason gold prices pulled back from their $430 high that they just hit recently is the G7 and the European Union are scrambling to prop up the dollar. You know, you go back. I've been following gold, by the way. This is how I got in the business since the mid-1970s when Jimmy Carter was president. I used to be a lobbyist down in Washington, and he and I was following the Iran. You know, I knew the history of Iran. You know how they had the SAVAK, the secret police, and the Shah. You know what a miserable cat this guy was.
+Yes. It could. Will it? I don't know, but yes, it could if there is a big enough fallout. This, this, this. Look, the only reason gold prices pulled back from their $430 high that they just hit recently is the G7 and the European Union are scrambling to prop up the dollar. You know, you go back. I've been following gold, by the way. This is how I got in the business since the mid-1970s when Jimmy Carter was president. I used to be a lobbyist down in Washington, and he and I was following the Iran. You know, I knew the history of Iran. You know how they had the SAVAK, the secret police, and the Shah. You know what a miserable cat this guy was.
 
 [01:57:34] Art Bell:  
 You were a wait a minute. You were a lobbyist.
@@ -1514,7 +1520,25 @@ I'm serious. What happened was Jimmy Carter comes back from spending New Year's 
 Yeah.
 
 [01:57:53] Gerald Celente:  
-He and Rosalynn went there, and I'm watching this thing unfolding, and there's millions of people taking to the streets. Remember, the CIA overthrew the democratically elected government of Iran back in 1953, and they hated this guy. So the demonstrations are going on. Jimmy Carter steps out. You know, remember the helicopters used to show us. You know, the helicopter land on the White House lawn and come out, walk up to the microphones,
+He and Rosalynn went there, and I'm watching this thing unfolding, and there's millions of people taking to the streets. Remember, the CIA overthrew the democratically elected government of
+
+[01:58:03] Art Bell:  
+Mm.
+
+[01:58:03] Gerald Celente:  
+of Iran back in 1953.
+
+[01:58:06] Art Bell:  
+Mm-hmm.
+
+[01:58:07] Gerald Celente:  
+And they hated this guy.
+
+[01:58:08] Art Bell:  
+Mm-hmm.
+
+[01:58:09] Gerald Celente:  
+So the demonstrations are going on. Jimmy Carter steps out. You know, remember the helicopters used to show us. You know, the helicopter land on the White House lawn and come out, walk up to the microphones,
 
 [01:58:18] Art Bell:  
 Sure.
@@ -1853,7 +1877,13 @@ I do.
 I thought when
 
 [02:17:36] Gerald Celente:  
-I really, really do. I believe if the United States pulled back and took care of the things going on in this country rather than in the other countries, and stop getting in bed, you know, with these other dictators, you know, like in Saudi Arabia, Kuwait, the rest of them, you know, and just you guys do what the hell you want to do, leave us alone. They're going to leave us alone. I really believe that.
+I really, really do. I believe if the United States pulled back and took care of the things going on in this country rather than in the other countries, and stop getting in bed, you know, with these other dictators, you know, like in Saudi Arabia, Kuwait, the rest of them, you know, and just you guys do what the hell you want to do, leave us alone. They're going to leave us alone.
+
+[02:17:58] Art Bell:  
+All right.
+
+[02:17:58] Gerald Celente:  
+I really believe that.
 
 [02:17:59] Art Bell:  
 I can hear that. All right, wildcard line. You're on the air with Gerald Celente. Hello.
@@ -2201,7 +2231,13 @@ In Iraq.
 Yes.
 
 [02:34:41] Gerald Celente:  
-And the caller, you know, mentioned that he's at the higher command level. Let's go down to the combat troops. And those are the ones that really make the difference. When at the end of the day, right. A lot of them are going to be very tired. Actually, excuse me, finish right. A lot of them are going to be very tired at the end of the day of fighting a war for which they think they've already won. Now, as trend forecasters, what we're saying is, and I mentioned this when I began this whole thing, we said the United States will be worn out of Iraq, so we're not looking at tomorrow or next year. We're looking down the line, and they're going to find less and less willing people to go there because of the reasons that no, there were no weapons of mass destructions. Yes, Saddam Hussein is gone. No, I don't want to be here anymore. You're at a different level than the combat troops.
+And the caller, you know, mentioned that he's at the higher command level.
+
+[02:34:48] Art Bell:  
+Yes.
+
+[02:34:48] Gerald Celente:  
+Let's go down to the combat troops. And those are the ones that really make the difference. When at the end of the day, right. A lot of them are going to be very tired. Actually, excuse me, finish right. A lot of them are going to be very tired at the end of the day of fighting a war for which they think they've already won. Now, as trend forecasters, what we're saying is, and I mentioned this when I began this whole thing, we said the United States will be worn out of Iraq, so we're not looking at tomorrow or next year. We're looking down the line, and they're going to find less and less willing people to go there because of the reasons that no, there were no weapons of mass destructions. Yes, Saddam Hussein is gone. No, I don't want to be here anymore. You're at a different level than the combat troops.
 
 [02:35:45] Caller 11:  
 Well, let me say something. As far as there not being weapons of mass destruction, and I was involved with the Fifth Reconnaissance Squadron for several years, and that kind of information just isn't made public.

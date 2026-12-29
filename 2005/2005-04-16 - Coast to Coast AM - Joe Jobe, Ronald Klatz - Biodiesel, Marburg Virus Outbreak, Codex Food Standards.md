@@ -2248,10 +2248,16 @@ Almost none. But if you don't die of cancer, you can add an extra three, four, m
 Ma'am.
 
 [02:52:25] Caller 9:  
-Yeah, and also I another the other comment was I was watching local news today, and they had mentioned something about finding some sort of cancer-causing agents in toothpaste, and I'm wondering what your opinion is on that. And also, I'll get my question done and hang up. Do you foresee in the future, along with stem cell research, some sort of booster shot you could take in adulthood, basically like for a body cleansing? And that's my comment. And I'll hang up.
+Yeah, and also I another the other comment was I was watching local news today, and they had mentioned something about finding some sort of cancer-causing agents in toothpaste, and I'm wondering what your opinion is on that. And also, I'll get my question done and hang up. Do you foresee in the future, along with stem cell research, some sort of booster shot you could take in adulthood, basically like for a body cleansing? And that's my comment.
+
+[02:52:58] Art Bell:  
+Okay.
+
+[02:52:58] Caller 9:  
+And I'll hang up. Thanks.
 
 [02:52:59] Art Bell:  
-All right, you bet, doctor.
+All right, you bet. Doctor?
 
 [02:53:02] Ronald Klatz:  
 Okay, which one, Art?

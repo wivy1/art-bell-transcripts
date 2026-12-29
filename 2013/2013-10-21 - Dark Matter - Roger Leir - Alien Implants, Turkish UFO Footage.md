@@ -362,10 +362,10 @@ Oh, please,
 And stuff like that. We had one the other day that got me through the website, and he said he's a video analyst, and this has been photoshopped because you can see where the 009. When you analyze it, looks like it's below the other. Well, in the first place, I wrote him back and I said, you know, I thank you for the time that you took for your analysis, but number one, please give me your credentials, and number two, please tell me where you got a copy of the original film from, because there's only two copies in the world. Without, I never heard from him again.
 
 [00:59:46] Art Bell:  
-Well, I'm about 6 minutes and 40 seconds into it. This is astounding stuff, folks. Wow, what a good lens. I mean, that thing's way out there, and when you get the camera just right, you're able to get very close to it. Wow!
+Well, I'm about 6 minutes and 40 seconds into it. This is astounding stuff, folks. Wow, what a good lens. I mean, that thing's way out there, and when you get the camera just right, you're able to get very close to it. Wow! Ah, really something.
 
 [01:00:03] Roger Leir:  
-Yeah, now we surveyed the whole area before we ever filmed anything. We looked for oil derricks, we looked for other platforms, light sources, ships, reflective objects, and there was nothing. I mean, there was nothing out over the water. Now I don't know if you saw the part yet, but there was a dog standing there on the beach, looking at the object, and he's just barking his barker off.
+Yeah, now we, we, we surveyed the whole area before we ever filmed anything. We looked for oil derricks, we looked for other platforms, light sources, ships, reflective objects, and there was nothing. I mean, there was nothing out over the water. Now I don't know if you saw the part yet, but there was a dog standing there on the beach, looking at the object, and he's just barking his barker off.
 
 [01:00:31] Art Bell:  
 Ah, yes, yes, I saw. Absolutely saw it. That's a well. That's just a remarkable video, and I don't know why it's the first time that I've ever seen it. Well, I was out of the country, and now I'm down to the still photographs, which wow. These I guess are frame grabs. Is that what I'm looking at?
@@ -1188,7 +1188,13 @@ Yes.
 And I drive a semi truck, and I don't have a computer, so I was wondering if it's after a week or so that I get home to look at some of these pictures on the internet.
 
 [02:43:06] Art Bell:  
-Will it still be there? I would say in a week. Yes, it will still be there. There's a lot of material in the video that you know we were talking about. Listen to me. You can see the craft again and again and again. This thing goes on for, I don't know, 6 minutes and 40 some odd seconds. And believe me, sir, you can see the craft. You can see the occupants, or that there are occupants inside, and yes, I think in a week you'll still be able to see it.
+Will it still be there?
+
+[02:43:06] Caller 4 (Benjamin):  
+Is it-
+
+[02:43:08] Art Bell:  
+I would say in a week. Yes, it will still be there. There's a lot of material in the video that you know we were talking about. Listen to me. You can see the craft again and again and again. This thing goes on for, I don't know, 6 minutes and 40 some odd seconds. And believe me, sir, you can see the craft. You can see the occupants, or that there are occupants inside, and yes, I think in a week you'll still be able to see it.
 
 [02:43:35] Roger Leir:  
 I think you'll also be able to see it through my website, which is `alienscalpel.com`, `alienscalpel.com`, and you can go and look at the Kumburgaz footage there, and also the analysis. And I might mention also, Art, that on the analytical section from Mario, that was done in Chile, down towards the bottom of it, there is a drawing that was made by David Chace from an abduction case, which is very interesting, and he was able to draw the beings that the abductee saw on the ship. They were a mixture of praying mantis and grays, and these the analyst chose these because out of a number of different pictures that he saw, these most resembled the ones that were on the ship.
@@ -1488,7 +1494,7 @@ Yes. Oh, yes.
 Yes, I am.
 
 [03:16:15] Caller 12 (Jack):  
-I've been a fan for years.
+Hello, Doctor Leir. I've been a fan of yours for years.
 
 [03:16:18] Art Bell:  
 Go ahead, Jack.

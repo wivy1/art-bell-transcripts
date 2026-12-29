@@ -1151,10 +1151,10 @@ All right. Well, what about this? The environmentalists out there who are alread
 There will be a certain amount that will. I think we can make some of them happy, and the way we can do that is because our emissions level with our engine operating in the conditions is so low that at least that part of our operation can be defended. There's certainly going to be people that don't want something flying over their heads, but I'm afraid that they're going to have to live with it.
 
 [01:55:20] Art Bell:  
-So you think you'd be able to make a pretty good case for the environmentalists versus the present automobile setup that we've got right now? Right?
+So you think you'd be able to make a pretty good case for the environmentalists versus the present automobile setup that we've got right now?
 
-[01:55:30] Paul Moller:  
-Because the automobile today is enough, and not a lot of people know that. But 90% of the emissions, actually over 90% of the emissions, occur in slow traffic or stopped in traffic. The automobile is actually pretty efficient. The modern car going down the highway at, you know, 60, 70 miles an hour, but it's terribly inefficient as a Skycar would be if it was idling. But there's no such a thing as idling with a Skycar. You're either flying very fast or you're stopped and the engine's no longer running when you land on the ground. So we have a situation where the engine is a very low pollutant device in the first place, plus it's operated much more efficiently.
+[01:55:29] Paul Moller:  
+Right, because the automobile today is enough, and not a lot of people know that. But 90% of the emissions, actually over 90% of the emissions, occur in slow traffic or stopped in traffic. The automobile is actually pretty efficient. The modern car going down the highway at, you know, 60, 70 miles an hour, but it's terribly inefficient as a Skycar would be if it was idling. But there's no such a thing as idling with a Skycar. You're either flying very fast or you're stopped and the engine's no longer running when you land on the ground. So we have a situation where the engine is a very low pollutant device in the first place, plus it's operated much more efficiently.
 
 [01:56:09] Art Bell:  
 All right, Miles in Lubbock, Texas. Pretty good question. Miles says, "Hey, it's daylight. I want to check my cattle. Can I fly around the ranch at 15 or 20 miles an hour forward speed, or cruise over the hill to the next ranch at 80 to 100 miles away for coffee or whatever?"

@@ -1249,7 +1249,13 @@ I have no conscious recollection of living before.
 Right.
 
 [01:37:39] Art Bell:  
-So that which came before me is, in essence, dead. If the consciousnesses that came prior to me are not able to manifest themselves and think consciously or be aware, I don't know how we define what that is. I'm aware. Then those prior lives are no use. Well, no, no, no. I wouldn't say of no use because you know I understand karma. But. But they are not conscious in the sense that we experience consciousness now. Certainly, I have no conscious recollection of memories from a prior life,
+So that which came before me is, in essence, dead. If the consciousnesses that came prior to me
+
+[01:37:51] Albert Taylor:  
+Mm-hmm.
+
+[01:37:52] Art Bell:  
+Are not able to manifest themselves and think consciously or be aware, I don't know how we define what that is. I'm aware. Then those prior lives are no use. Well, no, no, no. I wouldn't say of no use because you know I understand karma. But. But they are not conscious in the sense that we experience consciousness now. Certainly, I have no conscious recollection of memories from a prior life,
 
 [01:38:24] Albert Taylor:  
 And that's without doing anything. But there are past life regressions and hypnotherapy that you can draw up these memories. I know, and these things are there. And this is what I tell people: How many times have you had a dream where you didn't remember until days after the after you actually had the dream because something happened that day, and then all of a sudden it came, and you said, "I dreamt about this." Well, first of all, that memory of that dream was somewhere. You didn't have conscious recall of it, but it was there. So something triggered it, just like if you really seek and you do hypnosis or meditation or things like that, you can trigger these memories. And to me, I like I said, I didn't believe any of this until it actually happened, and then I was astounded at the actual capability to recall memories that Albert Taylor has never experienced.
@@ -1618,7 +1624,13 @@ And my first response was to fight it, to try to move my body, to try to you kno
 Horrific noise.
 
 [02:14:11] Caller 3 (Jared):  
-Oh, it was awful, and it kept getting louder and louder the more I you know, got sucked into it, so to speak, my, I got this really odd sensation that my body was vibrating, and I began to, you know, feel this sense of levitation. The experience got so bizarre that immediately, as soon as I felt the levitation, I began to fight it, you know, just all of a sudden I started fighting it because I had to get out of this, you know, it was so, you know, weird, is very foreign to me. I started fighting and fighting, and finally, I snapped out of it and I jumped out of bed, turned on, turned all the lights on, and started calling people. And I called a friend of mine who has petit mal epilepsy, and he was telling me that you know things like that happen to him all the time.
+Oh, it was awful, and it kept getting louder and louder the more I you know, got sucked into it, so to speak, my, I got this really odd sensation that my body was vibrating, and I began to, you know, feel this sense of levitation.
+
+[02:14:28] Albert Taylor:  
+Mm-hmm.
+
+[02:14:29] Caller 3 (Jared):  
+The experience got so bizarre that immediately, as soon as I felt the levitation, I began to fight it, you know, just all of a sudden I started fighting it because I had to get out of this, you know, it was so, you know, weird, is very foreign to me. I started fighting and fighting, and finally, I snapped out of it and I jumped out of bed, turned on, turned all the lights on, and started calling people. And I called a friend of mine who has petit mal epilepsy, and he was telling me that you know things like that happen to him all the time.
 
 [02:14:58] Caller 3 (Jared):  
 Huh. But my, what my question is is if you let yourself go into you know the levitation and what have you, can you get so enthralled into that? I mean, can you get so enthralled into where you don't want to go back into your body, or to where you just don't ever go back into your body?
@@ -1687,7 +1699,19 @@ Hi, Mr. Taylor.
 Hi.
 
 [02:18:53] Caller 4 (Brent):  
-This is Brent in Fort Myers, Florida. Hi. I work in a sleep disorder center, and we have our patients fill out a very detailed questionnaire. And I'm always impressed by the number of people that say they experience sleep paralysis. Also, I was wondering, has there been any studies done to correlate REM sleep with out-of-body experiences?
+This is Brent in Fort Myers, Florida.
+
+[02:18:55] Albert Taylor:  
+Hi.
+
+[02:18:55] Caller 4 (Brent):  
+I work in a sleep disorder center, and we have our patients fill out a very detailed questionnaire. And I'm always impressed by the number of people that say they experience sleep paralysis.
+
+[02:19:08] Albert Taylor:  
+Mm-hmm.
+
+[02:19:09] Caller 4 (Brent):  
+Also, I was wondering, has there been any studies done to correlate REM sleep with out-of-body experiences?
 
 [02:19:17] Albert Taylor:  
 The Monroe Institute is, as I say, they have done about the most extensive research that I can think of regarding altered states of consciousness, because that's basically what we're talking about. If you wanted to, they have, I believe there's website information, or you can write to the Monroe Institute if you want to,
@@ -1756,7 +1780,19 @@ Mm-hmm.
 Can that be helped?
 
 [02:20:59] Albert Taylor:  
-Without being specific and saying asthma, I can share this with you. Three, no, five years ago, I was diagnosed. I had major attack of multiple sclerosis, and I had two major attacks ended in landed me in the hospital. The prognosis was very bad. I was supposed to have equal. I had equilibrium problems. I wasn't able to even ride a bike, let alone drive a car. I had eye jitters, double vision, and through MRIs, I had damage to the occipital lobe. And my doctor said that eventually I would end up in a wheelchair. I don't want to. I don't harp on this as much because everybody is different. But I can say this: while out of body, you have incredible capability. I mean, you have to find out what you are, but you have the capability to send healing energy to your body. And I would say this now, whatever way you want to explain it, here it is. Five years later, absolutely no eye jitter, absolutely no equilibrium problems. I am not in a wheelchair. I drive fine, and I haven't had any repeat attacks of MS whatsoever.
+Without being specific and saying asthma, I can share this with you. Three, no, five years ago, I was diagnosed. I had major attack of multiple sclerosis,
+
+[02:21:14] Art Bell:  
+Mm.
+
+[02:21:14] Albert Taylor:  
+And I had two, two major attacks ended in landed me in the hospital. The prognosis was very bad. I was supposed to have equal. I had equilibrium problems. I wasn't able to even ride a bike, let alone drive a car. I had eye jitters, double vision, and through MRIs, I had damage to the occipital lobe. And my doctor said that eventually I would end up in a wheelchair. I don't want to. I don't harp on this as much because everybody is different. But I can say this: while out of body, you have incredible capability. I mean, you have to find out what you are, but you have the capability to send healing energy to your body. And I would say this now, whatever way you want to explain it, here it is. Five years later,
+
+[02:22:01] Art Bell:  
+Mm.
+
+[02:22:01] Albert Taylor:  
+Absolutely no eye jitter, absolutely no equilibrium problems. I am not in a wheelchair. I drive fine, and I haven't had any repeat attacks of MS whatsoever.
 
 [02:22:12] Art Bell:  
 How did you do it?
@@ -1798,7 +1834,13 @@ Back now to Al Taylor. Al, are you there?
 Yes, I am.
 
 [02:32:41] Art Bell:  
-All right. I want to touch on something you sort of touched on a moment ago. Then we'll go right back to the lines, and that is this. Apparently, once you, if you're able to give in and begin to do it, is such a joyful experience. Is there some little danger that you'll get out there And won't want to come back?
+All right. I want to touch on something you sort of touched on a moment ago. Then we'll go right back to the lines, and that is this. Apparently, once you, if you're able to give in and begin to do it, is such a joyful experience.
+
+[02:32:54] Albert Taylor:  
+Mm-hmm.
+
+[02:32:55] Art Bell:  
+Is there some little danger that you'll get out there and won't want to come back?
 
 [02:33:02] Albert Taylor:  
 Well, I would say yes. You would not want to come back because it's like going to Disneyland, and all of a sudden, you know, you have to leave. You still have a lot of more rides you want to get on. It is that it's so much fun. But be aware that you can do it again and again. I'm still having consciously controlled OBEs, and that's what my second book is going to be about: is my continuing travels. So, you know, you don't have to cram it all in one thing, or think I got to do it now. You can continue to have these experiences throughout your life.
@@ -2140,7 +2182,13 @@ Mm hmm. That's it. That's very interesting.
 You know, go ahead and share that with you and see what you thought about that.
 
 [02:49:19] Albert Taylor:  
-Well, I've heard a lot. I've heard some similar stories where people have gone and experienced things with a child or their mother or dead aunt or whatever. Or you know, guides come. Guides are there for you, but they don't always present themselves exactly as you would think. Like if it's if they feel that they are a male entity or female, they may present themselves to you as a child, so you feel less threatened, so you feel comfortable, and you know that that happens quite often. And the fact that it manifests physically by healing you also tells me that it's possibly an angelical kind of encounter or a guide type of thing, or it could be something someone who is that you know, because I believe in reincarnation, you know, it could be a soulmate of yours that is still on the other side that is caring for you or loves you and is able to help you.
+Well, I've heard a lot. I've heard some similar stories where people have gone and experienced things with a child or their mother or dead aunt or whatever. Or you know, guides come. Guides are there for you, but they don't always present themselves exactly as you would think. Like if it's if they feel that they are a male entity or female, they may present themselves to you as a child, so you feel less threatened, so you feel comfortable,
+
+[02:49:47] Caller 7 (Debbie):  
+Mm-hmm.
+
+[02:49:47] Albert Taylor:  
+And you know that that happens quite often. And the fact that it manifests physically by healing you also tells me that it's possibly an angelical kind of encounter or a guide type of thing, or it could be something someone who is that you know, because I believe in reincarnation, you know, it could be a soulmate of yours that is still on the other side that is caring for you or loves you and is able to help you.
 
 [02:50:17] Caller 7 (Debbie):  
 Boy, that would be so neat.
@@ -2599,13 +2647,31 @@ And a pleasure to speak with you, and a pleasure to meet you, Al.
 Great.
 
 [03:20:21] Caller 10 (Don):  
-Thank you. I have a question. I had an out-of-body experience about 10 years ago, and I did it intentionally after reading Robert Monroe's book. And
+Thank you. I have a question. I had an out-of-body experience about 10 years ago,
 
-[03:20:32] Caller 10 (Don):  
-Well, I tried for about a year to have one, and you fall asleep 99% of the time.
+[03:20:27] Albert Taylor:  
+Mm-hmm.
+
+[03:20:27] Caller 10 (Don):  
+And I did it intentionally after reading Robert Monroe's book.
+
+[03:20:31] Albert Taylor:  
+Mm-hmm.
+
+[03:20:31] Art Bell:  
+Mm-hmm.
+
+[03:20:31] Caller 10 (Don):  
+And, um, well, I tried for about a year to have one, and you fall asleep 99% of the time.
 
 [03:20:36] Albert Taylor:  
-Mm-hmm. That's good. You were close.
+Mm-hmm.
+
+[03:20:36] Caller 10 (Don):  
+I fought that.
+
+[03:20:37] Albert Taylor:  
+That's good. You were close.
 
 [03:20:38] Caller 10 (Don):  
 Oh yeah, and I finally achieved it. And after leaving my body, let me tell you, seeing your own body laying there is quite a shock.
@@ -2896,7 +2962,13 @@ And the strangest thing is, now that I'm married, my wife has black hair, and my
 It has a lot to do with it.
 
 [03:43:38] Caller 13 (Hal):  
-Like when you're talking about how you were hearing-you know-you hear your name called, and then the roar too. When I fell asleep, just loudest roar I've ever heard. It sounded just like when I was in the military with the jet engine.
+Like when you're talking about how you were hearing-you know-you hear your name called,
+
+[03:43:43] Albert Taylor:  
+Mm-hmm.
+
+[03:43:44] Caller 13 (Hal):  
+And then the roar too. When I fell asleep, just loudest roar I've ever heard. It sounded just like when I was in the military with the jet engine.
 
 [03:43:51] Art Bell:  
 So, what did this man visit his future?

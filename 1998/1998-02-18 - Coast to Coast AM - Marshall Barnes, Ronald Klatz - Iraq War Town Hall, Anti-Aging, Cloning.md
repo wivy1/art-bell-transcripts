@@ -2549,7 +2549,7 @@ He connects lifestyle largely with onset of AIDS, the actual AIDS.
 Well, how does he account for the transmission through newborn children?
 
 [03:23:15] Art Bell:  
-I forget. I interviewed that. I'm sorry, I forget. That's a really damn good question. When we do finally cure AIDS, will we have collected a great deal more knowledge about the immune system itself?
+I forget. I interviewed the fellow and I- I'm sorry, I forget. That's a really damn good question. When we do finally cure AIDS, will we have collected a great deal more knowledge about the immune system itself?
 
 [03:23:34] Ronald Klatz:  
 Incredible amounts of information about how the immune system works. That is the only bright light I can see behind AIDS. As a matter of fact, I credit the AIDS epidemic with the slow onset or the slow development of anti-aging, because prior to the AIDS epidemic, anti-aging medicine was ready to explode into the public consciousness and into the scientific consciousness as a ripe area for research, AIDS came along and really siphoned off a lot of the research funds for new areas of endeavor, which anti-aging medicine was really, I think, one of the primary focuses of new research.

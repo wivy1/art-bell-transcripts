@@ -419,7 +419,7 @@ Mm-hmm. But very small.
 Very small.
 
 [00:32:51] Art Bell:  
-Yes, sir.
+Yes, uh-huh.
 
 [00:32:52] Larry Wilson:  
 And so we're constantly in this junkyard of cosmic debris,
@@ -427,8 +427,8 @@ And so we're constantly in this junkyard of cosmic debris,
 [00:33:03] Art Bell:  
 Right? But generally, it burns in the atmosphere.
 
-[00:33:06] Larry Wilson:  
-When I was in Vietnam back in the late '60s, as a soldier, I remember at night watching the shooting stars. I marvelled back then at how many there actually were when there was no other light source.
+[00:33:05] Larry Wilson:  
+Right. When I was in Vietnam back in the late '60s, as a soldier, I remember at night watching the shooting stars. I marvelled back then at how many there actually were when there was no other light source.
 
 [00:33:24] Art Bell:  
 Yes, I have. I'm out here in the middle of the desert, and we see them like that here. There are many, as you point out, even at times of non-meteor showers, there are many, but they're small, and as long as they burn up, they're harmless. The ones we're talking about, or the ones you're talking about, are big and very harmful.

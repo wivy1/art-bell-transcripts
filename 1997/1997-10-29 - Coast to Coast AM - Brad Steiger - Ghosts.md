@@ -560,7 +560,13 @@ There are people who are ghost magnets, you know, who seem to attract them. I'm 
 Maybe you ought to tell that whole story.
 
 [00:57:27] Brad Steiger:  
-Well, that was, it's a very detailed story, but I'll just finish this, and then I can go put it in context. All right. At any rate, it began, the ghost began to form in front of us. No, I don't see anything because he had been writing me. Finally, then, when it got solid, more solid, and he was about to pull out his police special, that's when I said yes. Really? And that was the only time I put my hand inside a ghost. Putting it in dry ice, it was just very cold inside there.
+Well, that was, it's a very detailed story, but I'll just finish this, and then I can go put it in context. All right. At any rate, it began, the ghost began to form in front of us. No, I don't see anything because he had been writing me. Finally, then, when it got solid, more solid, and he was about to pull out his police special, that's when I said yes.
+
+[00:57:50] Art Bell:  
+Really?
+
+[00:57:51] Brad Steiger:  
+And that was the only time I put my hand inside a ghost. Putting it in dry ice, it was just very cold inside there.
 
 [00:57:59] Art Bell:  
 Where? Where were you roughly?
@@ -578,7 +584,13 @@ That's how the police got involved. So the manifestations after the one person w
 I'm sure. You actually put your hand into this manifestation?
 
 [01:01:18] Brad Steiger:  
-I thought it was a wonderful opportunity, and I couldn't resist. The manifestation was materializing, taking first it started as like swirling mist. Yeah. Then it acquired more body, more body, more body, and then it was kind of like a sparkling outline of a man. And I couldn't resist. I had to put my hand inside, and it was very cold. But see here again, I guess I really felt it was some sort of repetitive pattern. I didn't fear, you know, the ghost was going to grab me, that you know, that sort of thing. I felt
+I thought it was a wonderful opportunity, and I couldn't resist. The manifestation was materializing, taking first- first it started as like swirling mist.
+
+[01:01:31] Art Bell:  
+Yeah.
+
+[01:01:32] Brad Steiger:  
+Then it acquired more body, more body, more body, and then it was kind of like a sparkling outline of a man. And I couldn't resist. I had to put my hand inside, and it was very cold. But see here again, I guess I really felt it was some sort of repetitive pattern. I didn't fear, you know, the ghost was going to grab me, that you know, that sort of thing. I felt
 
 [01:02:02] Art Bell:  
 Was this incident, Brad, before or after the incident that was really scary that you've told me about, where you were lifted off the ground?
@@ -704,10 +716,10 @@ To talk with Art Bell on Coast to Coast AM from outside the U.S. First dial your
 That's what it is. Good morning, everybody. My guest is Brad Steiger, so you're in for a real treat. If you're just joining us at this hour, buckle down; it should be a good one. Seems like I've got a couple of announcements that I'm supposed to be making tonight, and I we will have Ghost to Ghost AM tomorrow night, and then possibly also heading into Friday night, Saturday morning, in view of the fact that Halloween, officially of course, is on Friday. Ghost to Ghost AM, for those of you that have never heard it, is a rendering of true ghost stories by all of you, and that is a night we do not have a guest. Perhaps a couple of nights in which we do not have a guest, and it is one of the more chilling things I guarantee you will ever hear, because so many people have experienced that which you're hearing about tonight from Brad Steiger. We'll get back to Brad in a moment. All right, back now to Brad Steiger, and we were talking earlier about Egypt. As you know, I got an opportunity to lie in the sarcophagus in Egypt, and Brad told the story about a woman who had been on tour with him, who had come up to the King's Chamber as part of the group? It's kind of a strange story, folks. And she suddenly just and of course, as leader of the group, Brad, you know, I'm sure panicked severely. And they were calling the embassy husband back in the states that you know this woman had virtually disappeared from the King's Chamber. It was a very odd story, and the end of it was that she was found about two weeks later. Get this, living with a very nice Egyptian couple who had taken her in. Apparently, it found her wandering on the streets, I would presume, of Cairo, which is adjacent to Giza, where the pyramids are and the Sphinx, and had taken her in. And this was two weeks later, and so somebody just faxed the following, and I want to read this to you, Brad. Mm-hmm. Art, great show. I have a comment about the woman disappearing from the King's Chamber. I remember a previous guest talking about how an opened might allow the blowing wind to produce a particular resonance. Could it be that this is what the sound was, and that the woman was then, in effect, teleported somewhere, kind of like the Stargate nature of the Great Pyramid that has been alluded to by many. Maybe different reasons. Brad says he assumes she ran out. Was she ever asked? That's from Dave in Milwaukee.
 
 [01:17:27] Brad Steiger:  
-Yeah, that's a it's a good response. It's a good the sound. Again, I'm you know a country boy from the plains and have heard wind howl in a lot of different directions and sounds, mournful, high, so forth. This was quite unexpected for me to analyze the sound because we did get it on tape. We were I traveled with the tape recorder. I was picking up street sounds, everything. I like to do that, and so the tape recorder picked up the strange manifestation too. As I say, that some years, I think really, what probably happened was the emotionality in the tension of it became such that she probably could not, yeah, yeah, could not, and somehow managed to run out of there and down. Suddenly capturing everyone's attention, and everyone's looking around. Where is it coming from? What is it? You know, what's going to happen next?
+Yeah, that's a it's a good response. It's a good the sound. Again, I'm you know a country boy from the plains and have heard wind howl in a lot of different directions and sounds, mournful, high, so forth. This was quite unexpected for me to analyze the sound because we did get it on tape. We were I traveled with the tape recorder. I was picking up street sounds, everything. I like to do that, and so the tape recorder picked up the strange manifestation too. As I say, that some years, I think really, what probably happened was the emotionality in the tension of it became such that she probably could not, yeah, yeah, could not, and somehow managed to run out of there and down. Suddenly capturing everyone's attention, and everyone's looking around. Where is it coming from? What is it? You know, what's going to happen next? So-
 
 [01:18:31] Art Bell:  
-So. Well, his question was: Was she ever later? It was a recollection.
+Well, his question was: Was she ever later? It was a recollection.
 
 [01:18:35] Brad Steiger:  
 That's the strange part. She didn't really. We of course were just overjoyed to find her.
@@ -1043,7 +1055,13 @@ Now, you might remember one time I was talking about working with someone who ha
 Yeah.
 
 [01:52:19] Brad Steiger:  
-And you said one of your commercials is we all electric things. Well, we are electromagnetic things. And you remember I described how that poltergeist followed the telephone line all the way from where they were to where I was, and began tearing up my office. This is an electromagnetic. Certainly, one facet of it is electromagnetic. What our friend in Ohio was describing, and we just started to get into it when the commercial came, the break came. Again, his father was a big man. Yes. They were children.
+And you said one of your commercials is we all electric things. Well, we are electromagnetic things. And you remember I described how that poltergeist followed the telephone line all the way from where they were to where I was, and began tearing up my office. This is an electromagnetic. Certainly, one facet of it is electromagnetic. What our friend in Ohio was describing, and we just started to get into it when the commercial came, the break came. Again, his father was a big man.
+
+[01:52:54] Art Bell:  
+Yes.
+
+[01:52:54] Brad Steiger:  
+They were children.
 
 [01:52:55] Art Bell:  
 Yes.
@@ -1097,7 +1115,13 @@ Oh, Joy, it's so great to hear from you again, and thanks for calling in and ver
 That is an amazing story.
 
 [01:59:03] Brad Steiger:  
-Well, there were so many things that happened. I don't even know if Joy knows this. I went back to my hotel room one time and I opened the door and I thought I was in a strange room. There was a obviously judging by certain physical characteristics, an Egyptian woman or at least a Middle Eastern woman. And I opened the door and she was so angry. And I said, "I apologize. I'm sorry. I'm sorry. I'm terribly sorry. I must have the wrong room." But I thought, you know, I have my key, and then the woman disappeared before my eyes. Really? Again, I walked in at the wrong time in one dimension, I guess.
+Well, there were so many things that happened. I don't even know if Joy knows this. I went back to my hotel room one time and I opened the door and I thought I was in a strange room. There was a obviously judging by certain physical characteristics, an Egyptian woman or at least a Middle Eastern woman. And I opened the door and she was so angry. And I said, "I apologize. I'm sorry. I'm sorry. I'm terribly sorry. I must have the wrong room." But I thought, you know, I have my key, and then the woman disappeared before my eyes. So-
+
+[01:59:45] Art Bell:  
+Really?
+
+[01:59:46] Brad Steiger:  
+So again, I walked in at the wrong time in one dimension, I guess.
 
 [01:59:50] Art Bell:  
 Well, you know, Brad, these are civilizations, as you well know from having been to Egypt, that are far older than ours, and if the presence of human beings in civilizations, you know, for hundreds or thousands of years, thousands of years in this case, even before Christ, if their presence and their absence, as we come and go as mortal beings, generates these spirits and these things, then these very ancient civilizations, you might imagine, would have more paranormal occurrences than we have.
@@ -1568,10 +1592,34 @@ Right. All right. Please then write this, or if it's easier for you, put it on a
 All right. Okay.
 
 [02:17:52] Art Bell:  
-All right. I really appreciate it, Jan. Thank you so much for the call. Well, that great case. Great. And she actually requested, yeah, to get her faculties back.
+All right. I really appreciate it, Jan. Thank you so much for the call. Well, that-
+
+[02:17:56] Brad Steiger:  
+Great case. Great-
+
+[02:17:57] Art Bell:  
+Whew. And she actually requested-
+
+[02:18:01] Brad Steiger:  
+Yeah. Yeah.
+
+[02:18:02] Art Bell:  
+To get, to get her faculties back.
 
 [02:18:04] Brad Steiger:  
-Mm hmm, mm hmm. She actually knew she was brain dead. Right. That's it's a very interesting case. Woof. All right. And she told it so, both inarticulate and a very calm and matter of fact way.
+Mm hmm, mm hmm.
+
+[02:18:06] Art Bell:  
+She actually knew she was brain dead.
+
+[02:18:08] Brad Steiger:  
+Right. That's- it's a very interesting case.
+
+[02:18:11] Art Bell:  
+Woof. All right.
+
+[02:18:12] Brad Steiger:  
+And she told it so, both inarticulate and a very calm and matter of fact way.
 
 [02:18:17] Art Bell:  
 I know. I sat here listening to the two of you, almost feeling left out. But I, you know, I don't necessarily wish to have a near-death experience. East of the Rockies, you're on the air with Brad Steiger. Good morning.
@@ -1775,7 +1823,13 @@ Surely, surely. It's again one that one I reflect upon many, many times. This wa
 So you had to sort of help push it close. Push it up, yeah.
 
 [02:37:46] Brad Steiger:  
-Right. And then you would hit that rough spot and give it another push. Well, while I was investigating and recording impressions and letting the medium record impressions, and I was taping it all, I noticed that, and again, I mentioned my friend Glenn, who was with me. Yes. He noticed that and tapped to me that the door was closing. The door was going uphill and was pushing itself over that rough ridge, and would was trying to close. Now Glenn and the other man with us, the journalist, each weighed a good 200 pounds. Art, it took their combined strength to keep that door from closing. It was just literally bowing.
+Right. And then you would hit that rough spot and give it another push. Well, while I was investigating and recording impressions and letting the medium record impressions, and I was taping it all, I noticed that, and again, I mentioned my friend Glenn, who was with me.
+
+[02:38:05] Art Bell:  
+Yes.
+
+[02:38:07] Brad Steiger:  
+He noticed that and tapped to me that the door was closing. The door was going uphill and was pushing itself over that rough ridge, and would was trying to close. Now Glenn and the other man with us, the journalist, each weighed a good 200 pounds. Art, it took their combined strength to keep that door from closing. It was just literally bowing.
 
 [02:38:40] Art Bell:  
 Oh, my.
@@ -2042,7 +2096,19 @@ But as you say, so, so keenly spiritually inspired that they can speak to us as 
 Indeed, first-time caller line, you're on the air with Brad Steiger. Good morning.
 
 [02:57:56] Caller 8 (Lee):  
-Good morning, Art and Brad. This is Lee from San Diego County. Yes. And I can speak to the loveliness of the lady Ramona because I met her this weekend.
+Good morning, Art and Brad.
+
+[02:57:57] Brad Steiger:  
+Hi.
+
+[02:57:57] Caller 8 (Lee):  
+This is Lee from San Diego County.
+
+[02:58:00] Art Bell:  
+Yes.
+
+[02:58:00] Caller 8 (Lee):  
+And I can speak to the loveliness of the lady Ramona because I met her this weekend.
 
 [02:58:05] Art Bell:  
 So yes, you did.

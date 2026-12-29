@@ -2083,10 +2083,10 @@ Very good question.
 Or does it draw its energy from like a power pack or you know batteries or?
 
 [02:31:25] Art Bell:  
-Or is it proprietary information? Yeah,
+Or is it proprietary information?
 
 [02:31:28] Caller 6:  
-No, that could be too.
+Yeah. No, that could be too.
 
 [02:31:29] Art Bell:  
 Yeah, that's right, Ray.

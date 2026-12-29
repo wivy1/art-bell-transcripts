@@ -581,7 +581,10 @@ A big freeze. That's a good place to hold up. Hold it right there, professor. We
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:05:45] Art Bell:  
-Professor Michio Kaku is here, and we're about to talk about the big freeze. Or maybe you could make a little more dramatic, grab that old movie title and call it the Big Chill. But the implications are chilling, indeed. We'll talk about it in a second. You know, I think it was the last program we did together, and the theory had just been proffered, which I asked the professor about, that everything was actually moving away from everything, and that one day we would look out, and other than the close-in planets and maybe our own star, everything else in the distant future would be virtually gone. We would be alone, more alone and frozen than ever. Is that what we're talking about?
+Professor Michio Kaku is here, and we're about to talk about the big freeze. Or maybe you could make a little more dramatic, grab that old movie title and call it the Big Chill. But the implications are chilling, indeed. We'll talk about it in a second.
+
+[01:06:05] Art Bell:  
+I think it was the last program we did together, and the theory had just been proffered, which I asked the professor about, that everything was actually moving away from everything, and that one day we would look out, and other than the close-in planets and maybe our own star, everything else in the distant future would be virtually gone. We would be alone, more alone and frozen than ever. Is that what we're talking about?
 
 [01:06:36] Michio Kaku:  
 Yeah, in principle, the WMAP satellite has shown us that the rate of expansion of the universe is accelerating. This dark energy, which makes up 73% of the matter-energy content of the universe, is anti-gravity. It's pushing the galaxies apart. So we have the gravity of Newton, but then we have the anti-gravity of Einstein, which is pushing the galaxies apart and creating an accelerating universe. So the universe is getting bigger and bigger, faster and faster. And at some point, it could be quite lonely. At some point, all the galaxies will be so far away we won't be able to see them, and our galaxy and our neighboring galaxies could be perhaps alone in the universe. And it'd be quite cold then too. The universe will be much colder than it is today. The stars will gradually blink out. The universe will be quite dark. The stars will exhaust their nuclear fuels. Even black holes will gradually evaporate most of their energy. And of course, this is trillions of years in the future.
@@ -1616,7 +1619,19 @@ That's right. In fact, just two weeks ago, it was announced that the largest ice
 Yes.
 
 [02:11:45] Michio Kaku:  
-And pieces of it now are beginning to create icebergs, which could actually affect shipping in that area. And this week, it was announced that the Patagonian ice fields of South America, near the South Pole, one of the largest ice fields on the surface of the Earth, its rate of melting has doubled since the '50s, and it loses ice at the rate of 10 cubic miles per year,
+And pieces of it now are beginning to create icebergs, which could actually affect shipping in that area.
+
+[02:11:52] Art Bell:  
+Mm-hmm.
+
+[02:11:52] Michio Kaku:  
+And this week, it was announced that the Patagonian ice fields of South America,
+
+[02:11:58] Art Bell:  
+That's right.
+
+[02:11:58] Michio Kaku:  
+near the South Pole, one of the largest ice fields on the surface of the Earth, its rate of melting has doubled since the '50s, and it loses ice at the rate of 10 cubic miles per year,
 
 [02:12:14] Art Bell:  
 And actually contributes to sea rise even.

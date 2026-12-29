@@ -1877,7 +1877,13 @@ So, liquidation.
 You could say that. I did. I spent a good portion of time just before talking with your producers in a South American country picking off rebels at a long distance, and I got paid by the rebel. Got it.
 
 [01:41:32] Art Bell:  
-Wait, wait a minute! Picking off rebels at a distance, and you were paid by-
+Wait, wait a minute! Picking off rebels at a distance?
+
+[01:41:36] Gabriel:  
+Mm-hmm.
+
+[01:41:36] Art Bell:  
+And you were paid by-
 
 [01:41:38] Gabriel:  
 Was paid for by the rebel, by not the rebels. I was paid by the rebel.
@@ -2168,7 +2174,7 @@ Get mugged, pick fights. I don't pick fights, but they just come to me.
 Oh, if you're looking for a fight, if you're out there looking for a fight, you can usually find one.
 
 [01:55:52] Gabriel:  
-And you'd be surprised how many times that the safety in numbers routine camouflages one's own stupidity.
+Mm-hmm. And you'd be surprised how many times that the safety in numbers routine camouflages one's own stupidity.
 
 [01:56:00] Art Bell:  
 Really,
@@ -3335,7 +3341,19 @@ Hundred, five hundred, eight hundred, and a thousand. You are not sniper trained
 Really?
 
 [02:46:33] Caller 7 (Derek):  
-Why don't you tell me what the wind deflection would be at 400 yards with a 10 mile an hour wind? The most basic question that you have to be able to answer in any sniping advanced marksmanship situation. What is the wind deflection of a 168 grain bullet or a typical match load? You said you use PMC ammunition, which is of generally such poor quality that I can't even imagine why anybody would use that for a sniping application. But maybe you could tell me what the 10 mile an hour wind deflection is. Say again.
+Why don't you tell me what the wind deflection would be at 400 yards with a 10 mile an hour wind? The most basic question that you have to be able to answer in any sniping advanced marksmanship situation.
+
+[02:46:45] Gabriel:  
+Mm-hmm.
+
+[02:46:46] Caller 7 (Derek):  
+What is the wind deflection of a 168 grain bullet or a typical match load? You said you use PMC ammunition, which is of generally such poor quality that I can't even imagine why anybody would use that for a sniping application. But maybe you could tell me what the 10 mile an hour wind deflection is.
+
+[02:47:01] Gabriel:  
+What you have available, sir.
+
+[02:47:03] Caller 7 (Derek):  
+Say again?
 
 [02:47:04] Gabriel:  
 It's what you have available.

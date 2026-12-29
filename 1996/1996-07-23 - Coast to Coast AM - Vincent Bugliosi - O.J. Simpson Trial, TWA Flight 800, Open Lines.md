@@ -349,7 +349,13 @@ Oh, once the trial was underway. Yeah, there was a little bit of that, but it wa
 Well, I'm recalling the anonymous letter.
 
 [00:42:51] Vincent Bugliosi:  
-Yeah, right. But I mean, he was under the impression that perhaps this woman was going to write a book. Now, whether she was or not, I don't know. But there was some evidence that went in that direction. And yes, the defense wanted to get rid of her, of course, because she was perceived to be pro-prosecution. But Ito Ito didn't just willy-nilly discharge her.
+Yeah, right. But I mean, he was under the impression that perhaps this woman was going to write a book.
+
+[00:42:56] Art Bell:  
+That's right.
+
+[00:42:56] Vincent Bugliosi:  
+Now, whether she was or not, I don't know. But there was some evidence that went in that direction. And yes, the defense wanted to get rid of her, of course, because she was perceived to be pro-prosecution. But Ito Ito didn't just willy-nilly discharge her.
 
 [00:43:09] Art Bell:  
 All right, look, we're at the top of the hour. Give me 30 more minutes because I've got a couple more questions.
@@ -2861,7 +2867,13 @@ Is probably nine. I'm 95% sure that it's a Florida black panther. They're about 
 Like house cat on steroids. Well, I've never heard that expression before, but I can picture that since I have a wild feral cat that I'm taming right now, who shredded me at one point, and I you know it's like he was on steroids. So yes, I can picture that, but what I can't picture is it tearing up a Lexus.
 
 [03:00:35] Caller 31:  
-Oh, he's probably trying to get. He was probably very hungry and trying to get one of those pets that he was trying to eat and that was hiding underneath the car, and trying to get to it, he probably scratched it. That would be my guess.
+Oh, he's probably trying to get. He was probably very hungry and trying to get one of those pets that he was trying to eat and that was hiding underneath the car, and trying to get to it, he probably scratched it.
+
+[03:00:48] Art Bell:  
+Mm-hmm.
+
+[03:00:49] Caller 31:  
+That would be my guess.
 
 [03:00:50] Art Bell:  
 Good deep scratches. That's a lot of power.

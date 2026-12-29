@@ -1596,10 +1596,10 @@ Yeah.
 Okay. Try and get closer to the little hole in the top of the laptop where the mic is.
 
 [01:22:49] Caller 16:  
-Can you hear me now?
+Can you hear me now? Better?
 
 [01:22:50] Art Bell:  
-Better. I hear you. Yes.
+I hear you. Yes.
 
 [01:22:51] Caller 16:  
 Okay. Because this isn't actually my computer, but I swear I'm a shapeshifter.
@@ -2388,10 +2388,10 @@ Ah, the Seres. Yes.
 That was a great show. Can I plug a group really quick?
 
 [01:53:55] Art Bell:  
-Ah, you can. Sure.
+Ah, you can.
 
 [01:53:57] Caller 26 (Sunny):  
-It's Art Bell Fans Under Cover of the Night. Larkin Walken runs it, she's awesome. Everybody in there is pretty awesome.
+Sure, it's Art Bell Fans Under Cover of the Night. Larkin Walken runs it, she's awesome. Everybody in there is pretty awesome.
 
 [01:54:03] Art Bell:  
 The name of the group, one more time, please.
@@ -2753,7 +2753,7 @@ By the way, the other host that tried that it didn't work so out so well for him
 No, huh? No rain.
 
 [02:10:44] Caller 31 (Doctor Strange):  
-Anyway, is my story what I called about? Is about Lake Erie monster.
+Anyways, my story, what I called about, is about Lake Erie monster.
 
 [02:10:51] Art Bell:  
 Okay.

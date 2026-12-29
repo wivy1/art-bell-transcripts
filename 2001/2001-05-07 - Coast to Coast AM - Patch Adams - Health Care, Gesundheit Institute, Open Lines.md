@@ -596,7 +596,13 @@ He knows about oil.
 Well, you don't need much compassion to know about oil, and he's already kissing oil butt. What an embarrassment! I mean, such a shameful embarrassment to intelligence to what could be. That's what I'm saying. I'm not going to sit back and say, "Well, things have all war's always been." So I'm supposed to just go along with war. Well, capitalism won the Cold War, so I'm supposed to just go along with that. I don't go along with things that aren't that don't feel right to me. I don't go along with the fact that people are denied care. I don't go along with the fact that that 60% of our school teachers have to have second jobs, and professional sports figures are multimillionaires playing with their balls. I don't. I don't have to go along with that. I can condemn it.
 
 [00:43:11] Art Bell:  
-You can, and you are. I just did. But you can't keep doing it because we've got a break. You can do it tomorrow when we get back. Good morning. Well, I told you, be wild, one. Patch Adams is my guest. I'm Art Bell. This is Coast to Coast AM in the night time.
+You can, and you are.
+
+[00:43:13] Patch Adams:  
+I just did.
+
+[00:43:15] Art Bell:  
+But you can't keep doing it because we've got a break. You can do it some more when we get back. Good morning. Well, I told you, be wild, one. Patch Adams is my guest. I'm Art Bell. This is Coast to Coast AM in the night time.
 
 [00:44:54] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1304,7 +1310,13 @@ I talked the song.
 It's very. Is it like a dedication?
 
 [01:42:13] Caller 4 (John):  
-No, no, no, no. It's got your name in it. It's very funny. It is. It goes like this: It goes. I saw a dead goat just the other night. When I picked it up, it was awful light. It had two small holes poked inside its throat. Yeah. Its blood was gone, and that was all she wrote. Blame it on the chupacabra, the barnyard fiend. Blame it on the chupacabra, hemoglobin weaned. You can keep your goats out if you please. For me, I'll keep them under lock and key. Blame it on the chupacabra, the barnyard fiend. It says, well, I heard Art Bell on the radio, said they heard two more down in Mexico, that they have bloodshot eyes, bat-like wings, and when they suck, the native says it stings. Yeah, yeah,
+No, no, no, no. It's got your name in it. It's very funny. It is. It goes like this: It goes. I saw a dead goat just the other night. When I picked it up, it was awful light. It had two small holes poked inside its throat.
+
+[01:42:25] Art Bell:  
+Yeah.
+
+[01:42:26] Caller 4 (John):  
+Its blood was gone, and that was all she wrote. Blame it on the chupacabra, the barnyard fiend. Blame it on the chupacabra, hemoglobin weaned. You can keep your goats out if you please. For me, I'll keep them under lock and key. Blame it on the chupacabra, the barnyard fiend. It says, well, I heard Art Bell on the radio, said they heard two more down in Mexico, that they have bloodshot eyes, bat-like wings, and when they suck, the native says it stings. Yeah, yeah,
 
 [01:42:54] Art Bell:  
 That's very good, sir. Have you looked yet at the creature that, who knows, might be a chupacabra that I've got up?

@@ -551,10 +551,10 @@ Well, that's fairly fair. There is there are two kinds of modeling. There's mode
 All right, your book is Useless Arithmetic. That's pretty strong stuff. Useless Arithmetic, is that correct?
 
 [00:42:11] Orrin Pilkey:  
-Ah, that's right. Yeah, that's a that kind of tells it in a nutshell. You know, that gives our view of the validity of accuracy of quantitative models.
+Ah, that's right. Yeah, that's a that kind of tells it in a nutshell. You know, that gives our view of the validity of accuracy of quantitative models, so.
 
-[00:42:26] Art Bell:  
-So, all right, let's begin not with Yucca Mountain, but with global warming. Now, we've all been fed all kinds of information on global warming and what we can expect, how many degrees of warming in such and you know in so many years, we can expect. And you think it's? I take it you think the models are simply wrong.
+[00:42:30] Art Bell:  
+Mm-hmm. All right, let's begin not with Yucca Mountain, but with global warming. Now, we've all been fed all kinds of information on global warming and what we can expect, how many degrees of warming in such and you know in so many years, we can expect. And you think it's? I take it you think the models are simply wrong.
 
 [00:42:52] Orrin Pilkey:  
 Well, I think the model, the mathematical models that are used to predict global change, are. I mean, I agree with the general picture that the UN committee, which is about to come out with a new report in the next week or two, with their general conclusion that you know we're going into global warming. Global warming is a fact; we can measure it, and global change is a fact. And I, but the problem is just the way you stated it. Is you know, the when the models say that we're going to go up so many degrees, and the water temperatures are going to go up so many degrees, and temperature and sea level is going to rise so many inches or feet. We have to take those numbers with a grain of salt-a large grain of salt. We just we can't quantitatively predict, but we can look at these models, and the models have been valuable in telling us that global change is upon us, and we can't ignore it. We've got to do something about it.
