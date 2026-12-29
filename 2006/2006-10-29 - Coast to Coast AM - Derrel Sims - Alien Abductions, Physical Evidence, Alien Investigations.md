@@ -903,13 +903,19 @@ Well, no, wait a minute.
 That's a very strange response.
 
 [02:08:34] Derrel Sims:  
-It was.
+It was. It is.
 
 [02:08:35] Art Bell:  
-Can you tell us what? Hold on,
+Can you tell us what- Hold on.
 
 [02:08:36] Derrel Sims:  
-Yes, sir, I can, and I'm happy to share any of the information.
+Yes, sir, I can.
+
+[02:08:37] Art Bell:  
+Can you-
+
+[02:08:37] Derrel Sims:  
+And I'm happy to, happy to share any of the information.
 
 [02:08:40] Art Bell:  
 All right, then what lab? What lab gave you that report?

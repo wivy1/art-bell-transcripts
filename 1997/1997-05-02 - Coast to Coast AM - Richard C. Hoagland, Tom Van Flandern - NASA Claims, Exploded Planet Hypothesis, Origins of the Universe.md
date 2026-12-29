@@ -1658,10 +1658,10 @@ Not only was it on the equator, which is where you built something if you were w
 Yes.
 
 [02:06:02] Tom Van Flandern:  
-Not only that, but the present face is tipped some 20 or 30 degrees
+Not only that, but the present face is tipped some 20 or 30 degrees off vertical.
 
 [02:06:08] Art Bell:  
-Off vertical. Huh.
+Huh.
 
 [02:06:09] Tom Van Flandern:  
 But the orientation of the face before the shift was perfectly right, right up and down.
@@ -1878,13 +1878,13 @@ I mean, you'll notice that Tom and I do not agree on everything tonight.
 Right.
 
 [02:18:25] Richard C. Hoagland:  
-But we both respect each other.
+But we both respect each other. All right?
 
-[02:18:27] Art Bell:  
-All right.
+[02:18:27] Tom Van Flandern:  
+That's right.
 
 [02:18:28] Richard C. Hoagland:  
-That's right. It's because we're both following a process, or we're trying to. And what we're simply asking NASA to do is follow a process.
+It's because we're both following a process, or we're trying to. And what we're simply asking NASA to do is follow a process.
 
 [02:18:35] Art Bell:  
 All right, but what I think they are concerned about, Richard, is that I'll be the NASA guy. You be Richard C. Hoagland. That's easy for you. They're afraid that I'll have to sit here, and you'll say, "Look, you guys have been lying to the American people. You're lying to them now. You have spacecraft that are zipping around out there and can do all this stuff. You have anti gravity. You have all the rest of it-"
@@ -1952,17 +1952,15 @@ Exactly, it sounds exactly like the kind of object movement that you were discus
 Well, the first step is to verify the source.
 
 [02:21:48] Art Bell:  
-Mm-hmm. And
+Mm-hmm.
 
 [02:21:48] Richard C. Hoagland:  
-So the what I would because we had a hoax before. Remember the hoax discovery audio.
+And so the- what I would- because we had a hoax before. Remember the hoax Discovery audio?
 
 [02:21:54] Art Bell:  
-You never know,
+You never know, of course.
 
 [02:21:55] Richard C. Hoagland:  
-Of course.
-
 Well, there was an example several years ago of a claim that astronauts were seeing something really extraordinary, and it turned out later it was a hoax. So you must be very cautious about air to ground because you can have all kinds of things happening that is not real.
 
 [02:22:13] Art Bell:  
@@ -2735,10 +2733,16 @@ Yes, absolutely. I mean, we live in a virtual reality world. In other words, if 
 Okay, which leads me to my next third question. Now, would it be possible for the all the guys at Mission Control, civilian employees, they're monitoring their little monitors at some point during the mission, to be switched over to false data from a false origin, and the original data being under
 
 [03:03:54] Richard C. Hoagland:  
-We understand. Look, caller, we exactly. Not only is that possible, but that's one of the things that I'm most concerned about. And when I was at the Cape covering Mars Surveyor, I happened to run into a computer programmer from JPL who got very interested in what we've been discussing. And we raised in a car traveling from one spot on the Cape for about an hour to another spot exactly those questions. And I asked him to start looking, you know, for that kind of problem. And so far, that's all I can say because I don't obviously want to reveal his identity, but it's very similar to what I call the mad programmer in Jurassic Park. Right. Remember the guy? Oh, of course,
+We understand. Look, caller, we exactly. Not only is that possible, but that's one of the things that I'm most concerned about. And when I was at the Cape covering Mars Surveyor, I happened to run into a computer programmer from JPL who got very interested in what we've been discussing. And we raised in a car traveling from one spot on the Cape for about an hour to another spot exactly those questions. And I asked him to start looking, you know, for that kind of problem. And so far, that's all I can say because I don't obviously want to reveal his identity, but it's very similar to what I call the mad programmer in Jurassic Park.
+
+[03:04:34] Art Bell:  
+Right.
+
+[03:04:35] Richard C. Hoagland:  
+Remember the guy sitting there?
 
 [03:04:36] Art Bell:  
-Yes, I do. Yes.
+Oh, of course. Yes, I do. Yes.
 
 [03:04:38] Richard C. Hoagland:  
 Who plays what is it? Needham Norton on Seinfeld.

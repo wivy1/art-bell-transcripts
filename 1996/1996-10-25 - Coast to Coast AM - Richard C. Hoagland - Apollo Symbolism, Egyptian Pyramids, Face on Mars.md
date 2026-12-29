@@ -284,7 +284,19 @@ You and I have shared this interest in Egypt by way of Hancock and Bauval in the
 Yes.
 
 [00:21:16] Richard C. Hoagland:  
-I shared it long before because as we looked at the Mars data from Cydonia, the most obvious comparison one can make with the face on Mars is the Sphinx in Egypt. Most of the people who write to me or fax me or in correspondence note at some point or other this incredible similarity. Sure. It just looks in those images from NASA like the face of the Sphinx. Now it doesn't look like it in specific detail, but there's this overwhelming impression that is left in people's minds that there's some connection, some relatedness.
+I shared it long before because as we looked at the Mars data from Cydonia, the most obvious comparison one can make with the face on Mars is the Sphinx in Egypt. Most of the people who write to me or fax me or in correspondence note at some point or other this incredible similarity.
+
+[00:21:35] Art Bell:  
+Sure.
+
+[00:21:35] Richard C. Hoagland:  
+It just looks in those images from NASA like the face of the Sphinx.
+
+[00:21:40] Art Bell:  
+Sure.
+
+[00:21:40] Richard C. Hoagland:  
+Now it doesn't look like it in specific detail, but there's this overwhelming impression that is left in people's minds that there's some connection, some relatedness.
 
 [00:21:50] Art Bell:  
 I agree.

@@ -588,13 +588,37 @@ And in fact, another one of these indicators is astrology. When God decided to m
 Maurice, you have described God as love and energy. Is there? Would you describe God as an entity?
 
 [01:21:43] Maurice Cotterell:  
-God is electromagnetic energy. When I plug my computer into the wall, into electromagnetic energy, my computer comes alive. Electrical voltages cause currents to flow. My computer is capable of performing miracles. I can see pictures of elephants and crocodiles. I can do calculations. I can compile drawings. I can-
+God is electromagnetic energy. When I plug my computer into the wall, into electromagnetic energy, my computer comes alive.
+
+[01:21:54] Art Bell:  
+Yeah.
+
+[01:21:54] Maurice Cotterell:  
+Electrical voltages cause currents to flow. My computer is capable of performing miracles. I can see pictures of elephants and crocodiles.
+
+[01:22:02] Art Bell:  
+Mm-hmm.
+
+[01:22:03] Maurice Cotterell:  
+I can do calculations. I can compile drawings. I can listen-
 
 [01:22:06] Art Bell:  
 Wait, Maurice. When you plug your computer in, it turns on. It's not alive.
 
 [01:22:12] Maurice Cotterell:  
-It is alive. When just hang on a second. Let me finish. When I unplug my computer, it goes dead. It's dead. There's no life in it because there's no God in it.
+It is alive. When-
+
+[01:22:13] Art Bell:  
+Uh-huh.
+
+[01:22:14] Maurice Cotterell:  
+When- just hang on a second. Let me finish.
+
+[01:22:16] Art Bell:  
+Okay.
+
+[01:22:16] Maurice Cotterell:  
+When I unplug- when I unplug my computer, it goes dead. It's dead. There's no life in it because there's no God in it.
 
 [01:22:23] Art Bell:  
 It's-
@@ -672,10 +696,10 @@ And this is why Red Indians believe that everything had spirit. You know, whethe
 Is there, if there is God, then is there the devil, Lucifer?
 
 [01:26:23] Maurice Cotterell:  
-As I explained, not in the sense that you're suggesting, but we are half God and half devil. The body is the opposite of God; is its mass rather than energy.
+As I explained, not in the sense that you're suggesting, but we are half God and half devil. The body is the opposite of God; it's mass rather than energy. So the body-
 
 [01:26:33] Art Bell:  
-So we are both God and the devil.
+Then we are both God and the devil.
 
 [01:26:36] Maurice Cotterell:  
 We are both God and the devil. We're 50% of both, unless our energy levels get so low that our battery voltage drains away completely, and then I guess it's foreseeable that we become almost all devil.

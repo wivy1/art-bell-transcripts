@@ -1541,7 +1541,13 @@ Consequently, big drug companies are very interested in breeding the kinds of pi
 How much of that is going on right now?
 
 [02:04:42] Ronald Munson:  
-There is a considerable amount of it that's going on, even though some people, as I say, in Europe have called for a moratorium. Said, let's stop and assess the dangers here. But we don't know of cases in which there have been any species-jumping viruses that have mutated yet or recombined yet.
+There is a considerable amount of it that's going on,
+
+[02:04:44] Art Bell:  
+Really?
+
+[02:04:44] Ronald Munson:  
+Even though some people, as I say, in Europe have called for a moratorium. Said, let's stop and assess the dangers here. But we don't know of cases in which there have been any species-jumping viruses that have mutated yet or recombined yet.
 
 [02:05:06] Art Bell:  
 Yet.
@@ -1907,7 +1913,13 @@ Well, at what percentage of human full human DNA do your moral objections begin?
 I have no answer to the question. And indeed, I would say that we still have we still haven't dealt with the problems of our neighboring species, which some people say are sibling species like the chimps.
 
 [02:30:39] Art Bell:  
-Well, yeah, we but we lose to us. Yes, that there's advocates, but, Professor, they are used in all kinds of medical experiments, with just a 2% difference.
+Well, yeah, we- but we-
+
+[02:30:40] Ronald Munson:  
+Sufficiently close to us. I mean, we-
+
+[02:30:43] Art Bell:  
+Yes, that there's advocates, but, Professor, they are used in all kinds of medical experiments, with just a 2% difference.
 
 [02:30:53] Ronald Munson:  
 Not so much anymore, I'm pleased to say. And it may well be, goes back to a principle of yours, it may be that they are not used so much anymore, not because they are almost sibling species, but because they are so expensive. Well, I think this might be a case, though, in which what is right turns out to be also what is prudent, and what is prudent turns out to be what is right.

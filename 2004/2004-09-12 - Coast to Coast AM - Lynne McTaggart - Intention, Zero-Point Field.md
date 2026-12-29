@@ -313,16 +313,13 @@ Well, and you know, actually, what I said was, wouldn't it be something if compu
 That's exactly what you said.
 
 [00:25:23] Art Bell:  
-And
+Mm-hmm.
 
 [00:25:24] Caller 5:  
-Isn't that prophetic?
+And isn't that prophetic?
 
 [00:25:25] Art Bell:  
-No, I don't know. I hope not.
-
-[00:25:27] Caller 5:  
-I hope not.
+No, I don't know. I hope not. I hope not.
 
 [00:25:30] Caller 5:  
 And look here, I really appreciate you directing me to Panasonic's blue laser.
@@ -511,10 +508,10 @@ No, in Siberia.
 Oh, but then after that, you said something about some freaky hole in Nevada.
 
 [00:33:55] Art Bell:  
-Yes, that's right. That was a sort of a different story. But yes, there was a hole allegedly discovered here in Nevada.
+Yes, that's right. That was a sort of a different story. But yes, there was a hole allegedly discovered here in Nevada. And-
 
 [00:34:04] Caller 10 (John):  
-And what about?
+Whereabouts?
 
 [00:34:05] Art Bell:  
 Well, that's just it. I don't know the exact location. That was a sort of Mel's Hole Part Two, and we did I think two shows devoted to exactly that. And that was a pretty freaky story. And so if you go back in the archives, if you're able to do that, you can listen to that show and hear all about it. But it was pretty strange, not to be confused though with the hole in Siberia the scientists drilled. East of the Rockies, you're on the air. Hello.
@@ -1189,7 +1186,19 @@ Does
 And we are trying to do that in local places where people are setting up little groups to practice some of this together. You know, groups of eight and ten and twenty in their community, and we are holding conferences, which are educative conferences and workshops and things. And as I said, we have a big conference coming up on in October, on 9th and 10th of October, which brings a lot of experts together who are trying to teach people and hold workshops to help people expand their consciousness and expand their ability in remote viewing, cosmic consciousness, and understanding how to do forecasting through their dreams and you know how to live a more holistic life.
 
 [01:59:51] Art Bell:  
-Lynne, I guess I've got to bring up this topic with you. How do you feel about mass experiments? I toyed with some experiments. I think you're probably aware that just frankly, at the end of it all, scared the hell out of me. I realized that what we were doing was working, but then I, you know, asking millions of people to change the weather, for example, or to manipulate the course of a hurricane-something I've definitely stopped doing. That kind of scale, too, too early for that kind of thing, I would think. What about you?
+Lynne, I guess I've got to bring up this topic with you. How do you feel about mass experiments? I toyed with some experiments. I think you're probably aware that just frankly, at the end of it all, scared the hell out of me. I realized that what we were doing was working, but then I, you know, asking millions of people to change the weather, for example, or to-
+
+[02:00:14] Lynne McTaggart:  
+Yes.
+
+[02:00:15] Art Bell:  
+Manipulate the course of a hurricane-something I've definitely stopped doing. That kind of scale-
+
+[02:00:21] Lynne McTaggart:  
+Yeah.
+
+[02:00:21] Art Bell:  
+Too, too early for that kind of thing, I would think. What about you?
 
 [02:00:26] Lynne McTaggart:  
 Well, I'm some of the experiments we're working on. We're going to need a bunch of people, but we want to work on a very controlled basis. You know, working with scientists, and I say I agree with you. It's very scary to try to do it with millions of people, but I think you know if you, it has to be very carefully targeted, like saying, "I'm going to target at a very specific, say, a little hospital or something like that, and target people who have a very specific problem that you can quantify and try to change, and work on certain people doing something very, very specific together, and have that, you know, as I say, controlled in lots of different scientific ways, because we have to understand the power. I mean, I understand from your experiments that you know the weather changed drastically, that you had great, incredible, almost human success. Is that right?
@@ -1780,10 +1789,10 @@ It's hard to get our minds around, but that's possibly the way it works. And als
 Lynne.
 
 [02:52:26] Lynne McTaggart:  
-I think it's lighter bandwidth.
+I think it's wider bandwidth.
 
 [02:52:28] Art Bell:  
-I've got to stop you. We're out of time. Show's over. We gotta go. It's been a joy having you on the air.
+Lynne, I've got to stop you. We're out of time. Show's over. We gotta go. It's been a joy having you on the air.
 
 [02:52:34] Lynne McTaggart:  
 Well, thank you very much, Art. It's been great to be here.

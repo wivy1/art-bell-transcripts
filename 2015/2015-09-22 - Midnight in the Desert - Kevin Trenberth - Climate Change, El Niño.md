@@ -650,7 +650,7 @@ Okay, caller.
 Okay, but the next thing I want to touch on too is you know I, you know as a diesel technician, you know I see the bottom line of all these, you know, emission choke holds that everybody's the government is requiring of the automotive manufacturing companies. What I don't see anybody talking about is the agricultural industry, and but I went. What I mean by that is the agriculture in raising and slaughtering livestock and producing methane. And from what I understand, in a few documentaries and a lot of literature that I've read, that the methane that these farms are producing is actually putting a lot more methane in the atmosphere, which causes what you're saying is a more powerful, but short, um, greenhouse gas-
 
 [01:43:33] Art Bell:  
-But shorter-lived, he said.
+But short- but shorter-lived, he said.
 
 [01:43:34] Caller 6 (Steve):  
 Right, right, shorter-lived. That means. But what I'm saying is,
@@ -668,7 +668,7 @@ I mean from what I understand, I mean these come these farms and whatnot that ar
 Okay, well-
 
 [01:45:12] Caller 6 (Steve):  
-And nobody's trying to do anything.
+And nobody's trying- nobody's trying to do anything about it.
 
 [01:45:14] Art Bell:  
 Were you listening though? He said not really true because it has a certain life, which is not nearly as long. Correct, doctor?
@@ -885,7 +885,7 @@ So you're suggesting that ocean levels are lower?
 Yes.
 
 [02:04:21] Art Bell:  
-Huh. It's simply not true, Doctor.
+Uh-huh. It's simply not true. Doctor?
 
 [02:04:27] Kevin Trenberth:  
 At least not on the global basis. But of course, people do build barriers of various kinds, and that's what I would look for.
@@ -1010,8 +1010,8 @@ Well, actually, the number that I've seen more recently is 18 years, and-
 [02:10:29] Kevin Trenberth:  
 In fact, the- well, it's not true because it starts-
 
-[02:10:34] Caller 14 (David):  
-No global warming-
+[02:10:33] Caller 14 (David):  
+No glo- no global warming-
 
 [02:10:34] Art Bell:  
 Okay, caller, let him finish. Let him finish, please.
@@ -1060,6 +1060,9 @@ Comment, Art, on settled science. I wonder if Dr. Trenberth is familiar with som
 
 [02:14:47] Kevin Trenberth:  
 I know Richard Lindzen, but yeah, most of those people who have signed that thing are not climate scientists, and they're not necessarily well informed and as you know, with the petition-
+
+[02:15:01] Caller 15:  
+Well, how about Richard Lindzen?
 
 [02:15:02] Art Bell:  
 Caller, hold on. Let him finish.

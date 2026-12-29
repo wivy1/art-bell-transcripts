@@ -131,7 +131,13 @@ And ADCs during sleep tend to be remembered for a lifetime, whereas dreams kind 
 Okay, so in the sleep state, it's really imprinted on the brain, isn't it?
 
 [00:16:54] Allan Botkin:  
-Well, yes. When a person has an ADC, there's a certain clarity to it that's unforgettable. Yeah.
+Well, yes. When a person has an ADC, there's a certain clarity to it
+
+[00:17:02] George Noory:  
+Mm-hmm.
+
+[00:17:02] Allan Botkin:  
+That's unforgettable. Yeah.
 
 [00:17:07] George Noory:  
 Do you have to use in order to generate this any special instruments, or is this something you with your techniques, your verbal techniques, to induce the ADCs?
@@ -400,7 +406,13 @@ Has this always been a positive experience for people, or do they ever come away
 Out of the 2,000-plus ADCs that I and my colleagues have induced, they're always positive, always 100%. Although there are times when a subject will misinterpret the experience. For example, I had I was working with one guy who was working on the death of his brother, and when after some preliminary EMDR and we went for the induction, he closed his eyes and he suddenly opened his eyes, and he was frightened. And he said, "There's some kind of giant claw around my neck. Something's trying to choke me." Which was certainly something I had never heard before. That anything negative- I'd probably done 1,000 induced after-death communications at that point. So I reassured him and encouraged him to go back to see what it was. And he did. And when he closed his eyes this time, the next time he found that he discovered that it wasn't some giant claw trying to choke him. What it was his brother was giving him a hug. So, you know, I've learned a lot of lessons like that. Anytime something negative comes up, I simply encourage them to go back and get it straightened out.
 
 [00:49:37] George Noory:  
-You heard the email I just read from a woman named Sheila. Yeah, that was very powerful. What can you say to her right now, Allan?
+You heard the email I just read from a woman named Sheila.
+
+[00:49:40] Allan Botkin:  
+Yeah, that was very powerful.
+
+[00:49:41] George Noory:  
+What can you say to her right now, Allan?
 
 [00:49:44] Allan Botkin:  
 Oh, I can say there is hope. I've worked with many cases where it's not just standard grief, but it's a traumatic loss like Sheila's, and you know, it's not just the sense of disconnection from somebody loved. It's those awful images I'm sure she has in her head, and I just want to tell her that there's hope, and hopefully she can connect with somebody who knows how to do this procedure. I go into the website again, and we'll try to get her hooked up. And what's wonderful about these induced after death communications is the image that one gets in the IADC in all cases replaces the negative image. In other words, people even have a hard time after seeing the wonderful ADC image. They have a hard time even bringing up the old negative image.
@@ -451,7 +463,13 @@ It is true, though, that people will frequently present just with anger, and it 
 Are you able, Allan, to do any of this via phone, or do you all do you have to do it face to face?
 
 [00:54:24] Allan Botkin:  
-Oh, it has to be face to face. Yeah, only way it works. That's the only way it can work. To provide the EMDR, there's a particular rhythmic fashion, you know, the bilateral stimulation thing that you need to do, and you need to observe the client as you're doing this to make sure they're doing it right. I don't, I can't see doing it over the phone.
+Oh, it has to be face to face. Yeah.
+
+[00:54:28] George Noory:  
+Only way it works.
+
+[00:54:29] Allan Botkin:  
+That's the only way it can work. To provide the EMDR, there's a particular rhythmic fashion, you know, the bilateral stimulation thing that you need to do, and you need to observe the client as you're doing this to make sure they're doing it right. I don't, I can't see doing it over the phone.
 
 [00:54:52] George Noory:  
 How will science handle this? Will they jump into it and try to get this thing?
@@ -649,7 +667,13 @@ Well, as I said before, I think there's, you know, the two general categories of
 I always see spiders. I don't know why, but I always do.
 
 [01:17:38] Allan Botkin:  
-We'll talk about that later. Yeah, yeah. Actually, I don't put a whole lot of stock in those kind of approaches myself. But you know, psychological theories, like I say, just don't seem to hold up. There is a tremendous consistency between individuals when it comes to their IADC experiences or ADC or NDE, all of these experiences, which I think are essentially the same phenomenon, people are reporting seeing essentially the same thing. That's very that doesn't seem to fit with our normal modes of perception. And as I said before, physiological theories tend to hold some more promise because you know our brains are similar in terms of structure and function, and maybe there's a part of the brain that kicks in for us when we need it the most. That provides that kind of experience that heals us. But I have to tell you some preliminary work we've been doing, which argues against both psychological and physiological explanation.
+We'll talk about that later.
+
+[01:17:40] George Noory:  
+Yeah, yeah.
+
+[01:17:41] Allan Botkin:  
+Actually, I don't put a whole lot of stock in those kind of approaches myself. But you know, psychological theories, like I say, just don't seem to hold up. There is a tremendous consistency between individuals when it comes to their IADC experiences or ADC or NDE, all of these experiences, which I think are essentially the same phenomenon, people are reporting seeing essentially the same thing. That's very that doesn't seem to fit with our normal modes of perception. And as I said before, physiological theories tend to hold some more promise because you know our brains are similar in terms of structure and function, and maybe there's a part of the brain that kicks in for us when we need it the most. That provides that kind of experience that heals us. But I have to tell you some preliminary work we've been doing, which argues against both psychological and physiological explanation.
 
 [01:18:47] George Noory:  
 All right.
@@ -772,7 +796,13 @@ Well, the new part could be the science is beginning to open their eyes a little
 Well, if we're going to be scientific about it, I don't think that Dr. Botkin would be the most objective person to deal with it in a scientific basis because he claims complete ignorance about these other areas. But history tells us that people who involve themselves with this kind of investigation do have extremely negative results after the positive ones, the initial positive ones. In fact, we've had a number of guests over the past seven years on the Art Bell program who have talked about some of the dangers here.
 
 [01:31:05] George Noory:  
-Dangers? Have you seen any dangers in the 2,000 people that you've looked at? Well, let's get this from Doctor Botkin for a moment.
+Dangers? Have you seen any dangers in the 2,000 people that you've looked at?
+
+[01:31:08] Caller 1 (Michael):  
+Well, for example
+
+[01:31:10] George Noory:  
+Well, let's get this from Doctor Botkin for a moment.
 
 [01:31:13] Allan Botkin:  
 Well, I can clearly point out that of the 2,000-plus IADCs we've conducted, they've all been wonderful, positive healing experiences. Now, what I'm offering here, experience itself is not new, and I'm sure people have had ADCs from the beginning of time. The only thing really that I'm offering that's different is a procedure that reliably induces the experience.
@@ -862,10 +892,16 @@ Yeah, I understand.
 It's not that I call upon him or something like that. It's like I can't explain it, you know. It's like, don't go that way, you know.
 
 [01:36:50] George Noory:  
-But you have the ability to do this.
+But you have the ability to do this to yourself?
 
 [01:36:54] Caller 3:  
-Not when I want to. Okay, so it comes to me, but it's so aware that you know. In the letter he wrote to me, told me that he took off because it was better and didn't sign a birth certificate for my father because it was better to be a bastard than a Lakota then.
+Not when I want to.
+
+[01:36:56] George Noory:  
+Okay, so
+
+[01:36:56] Caller 3:  
+It kind of comes to me, but it's so aware that you know. In the letter he wrote to me, told me that he took off because it was better and didn't sign a birth certificate for my father because it was better to be a bastard than a Lakota then.
 
 [01:37:11] George Noory:  
 Now this, Allan, is obviously not what you do, but again, in his mind, it shows you that he believes there's something else out there.
@@ -1176,8 +1212,17 @@ Great.
 [01:56:46] Caller 9:  
 I just wanted to relate a little bit of an experience. I'll try to be quick. A couple of years ago, I lost my best friend to cancer, and I was the primary caregiver. And after he died, it was the grief was really really hit me hard. And about a month after he died, I was asleep. It was in the middle of the night, and I had an experience. He showed me his death from his perspective, and he also showed me that I guess when he crossed over wherever it was that he went, that it was a good place. And I woke up. When I looked at the clock, it was 3:10 a.m. and he had passed away at 3:10 p.m. 30 days prior. And I don't know if it was an actual ADC experience or what. I've never been able to remember my dreams. This is the only dream that I've ever been able to remember, but it sure helped me a lot in the grieving process. And I just wanted to kind of get Doctor Botkin's feelings or thoughts about that.
 
+[01:57:54] George Noory:  
+Absolutely. Go ahead.
+
 [01:57:55] Allan Botkin:  
-Well, that certainly sounds like an ADC to me. Okay, and I'm sure it had a profound effect on your whole grieving process
+Well, that certainly sounds like an ADC to me.
+
+[01:57:58] Caller 9:  
+Okay.
+
+[01:57:59] Allan Botkin:  
+And I'm sure it had a profound effect on your whole grieving process
 
 [01:58:07] George Noory:  
 And a self-induced one, I guess.

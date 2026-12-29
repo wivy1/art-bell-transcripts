@@ -1130,7 +1130,13 @@ If your lips are touching the phone, you're close enough.
 I'm close enough. Can I kiss you?
 
 [01:06:23] Art Bell:  
-That's much better. Yes. All right. So if we're in between what we are now and what we're going to be, or what's going to happen, what are we headed toward? Flat out, I want to know.
+That's much better. Yes. All right. So-
+
+[01:06:25] Alan Mesher:  
+Good.
+
+[01:06:25] Art Bell:  
+So if we're in between what we are now and what we're going to be, or what's going to happen, what are we headed toward? Flat out, I want to know.
 
 [01:06:34] Alan Mesher:  
 Well, flat out, no one absolutely knows. No one can say that. But what I can say about it is this: I think that the new system that the world will enter into, or the new order it will become, will be defined by certain concepts. One is inclusion. I think inclusion is critical. I think we're going to enter a time where people will learn to get along. Do you remember back when we had the riots and a little after riots when the police attacked that guy Rodney King and they caught it on video camera and he was screaming, "Why can't we get along? Why can't we get along?"
@@ -1412,7 +1418,13 @@ Again, back to Alan Mesher. We'll spend the next hour with him, then do some ope
 Yes.
 
 [01:28:11] Art Bell:  
-You were describing that a moment ago. Yeah. How does one come to the conclusion that one can heal?
+You were describing that a moment ago.
+
+[01:28:13] Alan Mesher:  
+Yes.
+
+[01:28:16] Art Bell:  
+How does one come to the conclusion that one can heal?
 
 [01:28:22] Alan Mesher:  
 Well, a lot of people feel they can. You know, it's interesting, Art, because I've been with you before and with Mike when he was on, and we get a lot of calls from people who said- who always say, "I feel like I'm a healer, but I just don't know- how do I go about doing it?"

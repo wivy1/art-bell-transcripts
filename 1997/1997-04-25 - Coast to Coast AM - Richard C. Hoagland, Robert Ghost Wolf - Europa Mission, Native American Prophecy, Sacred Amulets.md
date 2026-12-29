@@ -1904,9 +1904,12 @@ As there, I don't know of anything that has happened to that extent.
 Do you think that might be a good idea?
 
 [03:41:03] Robert Ghost Wolf:  
-I think if it was done in the right manner, it would be the right idea. You know, it's like talking about depression in people. You know, frequencies are one thing. That's a left brain perception. Right brain perception is as we lose our ability to dream and have hope, we then develop a frequency of self-defeatism. We start losing our belief systems. And when we talked earlier also about the energies and frequencies about medicine people here, as well as medicine people in China going and looking at buildings, to go into an ancient site like that, you would have to find out if it was for the best interest and the highest interest, not to just decide I'm going to take my backhoe and dig into this and find out what's going to happen. From the Native American aspect, I'd like to give a warning that you have to be careful when you open up old things because there are things there that were put to sleep for a reason. Yes.
+I think if it was done in the right manner, it would be the right idea. You know, it's like talking about depression in people. You know, frequencies are one thing. That's a left brain perception. Right brain perception is as we lose our ability to dream and have hope, we then develop a frequency of self-defeatism. We start losing our belief systems. And when we talked earlier also about the energies and frequencies about medicine people here, as well as medicine people in China going and looking at buildings, to go into an ancient site like that, you would have to find out if it was for the best interest and the highest interest, not to just decide I'm going to take my backhoe and dig into this and find out what's going to happen. From the Native American aspect, I'd like to give a warning that you have to be careful when you open up old things because there are things there that were put to sleep for a reason.
 
-[03:42:02] Art Bell:  
+[03:42:02] Caller 10 (Bill):  
+Yes.
+
+[03:42:04] Art Bell:  
 And by the way, thank you, caller. Things that were put to sleep for a reason. That's yeah, I like that answer. We now have a full link to Robert Ghost Wolf's Sacred Amulets site. So you will see there the sacred amulets and much more. Correct.
 
 [03:42:21] Robert Ghost Wolf:  

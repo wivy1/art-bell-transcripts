@@ -2051,7 +2051,13 @@ Yes, I had a question also about smoking.
 Okay.
 
 [02:47:20] Caller 13:  
-I've been trying to sort of patch together my own version of a longevity program now for some time, but I feel that I'm subverting my efforts with the cigarettes, and I've been trying for two years to quit smoking. So at this point, what I'd really like to do is better understand the physiology of nicotine addiction, and I've gotten two explanations. One being that what happens with the nicotine addiction is that the nicotine molecule binds to the acetylcholine receptors on the cell, inducing the cell to produce more receptors, and then when the nicotine is withdrawn, the cell is flooded with acetylcholine, causing the withdrawal symptoms. The other explanation I've gotten is that, for some reason or other that I don't understand, dopamine levels go down when nicotine is withdrawn. And so, what I was thinking was, if I could determine what the actual mechanics are that are involved in the withdrawals that I have when I try to quit smoking, maybe I could find a supplement that would either maybe block acetylcholine, boost dopamine, something like that. And I'm wondering if the doctor has any advice for me.
+I've been trying to sort of patch together my own version of a longevity program now for some time, but I feel that I'm subverting my efforts with the cigarettes, and I've been trying for two years to quit smoking. So at this point, what I'd really like to do is better understand the physiology of nicotine addiction, and I've gotten two explanations. One being that what happens with the nicotine addiction is that the nicotine molecule binds to the acetylcholine receptors on the cell, inducing the cell to produce more receptors, and then when the nicotine is withdrawn, the cell is flooded with acetylcholine, causing the withdrawal symptoms. The other explanation I've gotten is that, for some reason or other that I don't understand, dopamine levels go down when nicotine is withdrawn. And so, what I was thinking was, if I could determine what the actual mechanics are that are involved in the withdrawals that I have when I try to quit smoking, maybe I could find a supplement that would either maybe block acetylcholine, boost dopamine,
+
+[02:48:34] Art Bell:  
+Mm-hmm.
+
+[02:48:35] Caller 13:  
+Something like that. And I'm wondering if the doctor has any advice for me.
 
 [02:48:38] Art Bell:  
 Could this really be true? I saw these chief executive officers of tobacco companies sit right in front of Congress and say, "Why, there's no addictive-" Anyway, forget that, Doctor. Can you address her question?

@@ -2784,7 +2784,10 @@ Yes. How far back in time have you traveled?
 [03:07:44] Al Bielek:  
 Myself?
 
-[03:07:46] Caller 25:  
+[03:07:44] Caller 25:  
+Al?
+
+[03:07:46] Art Bell:  
 Yes.
 
 [03:07:48] Al Bielek:  

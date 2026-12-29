@@ -1546,10 +1546,10 @@ Well, I understand water, food, cooking bags, all that. But when Michael Scallio
 All right, all right. Yeah, that's fine. What is the Ring of Fire, first of all?
 
 [02:06:42] Charles Watson:  
-The Ring of Fire is just the, if you take the Pacific, it's just the margin of the Pacific. Okay, so you'd look at Japan and Philippines and New Guinea and so on and so forth on the west and then on the east would be North America and South America and that's basically what they call the Ring of Fire. Then
+The Ring of Fire is just the, if you take the Pacific, it's just the margin of the Pacific. Okay, so you'd look at Japan and Philippines and New Guinea and so on and so forth on the west and then on the east would be North America and South America and that's basically what they call the Ring of Fire.
 
 [02:06:56] Art Bell:  
-On up to Alaska.
+Then on up to Alaska.
 
 [02:06:57] Charles Watson:  
 Yeah, Alaska and Seattle. Right. And it goes all the way around.
@@ -1558,7 +1558,13 @@ Yeah, Alaska and Seattle. Right. And it goes all the way around.
 All right. What,
 
 [02:07:03] Charles Watson:  
-As far as we know, what I could suggest-that's right. I mean, the preparedness is that. I don't know if you're under one of these 8.5. I'm not sure exactly what you can do, and we might want to call the people down there in New Guinea and ask them how it felt. But I think that the idea would be to just have as much preparedness products as you can have. You know, like flashlights, food and water for a number of days.
+As far as we know, what I could suggest-
+
+[02:07:05] Art Bell:  
+That's right.
+
+[02:07:06] Charles Watson:  
+I mean, the preparedness is that. I don't know if you're under one of these 8.5. I'm not sure exactly what you can do, and we might want to call the people down there in New Guinea and ask them how it felt. But I think that the idea would be to just have as much preparedness products as you can have. You know, like flashlights, food and water for a number of days.
 
 [02:07:32] Art Bell:  
 But if you're roughly near the epicenter of an 8.5, it's

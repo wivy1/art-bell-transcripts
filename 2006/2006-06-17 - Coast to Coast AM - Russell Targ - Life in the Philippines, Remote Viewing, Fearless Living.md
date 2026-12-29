@@ -149,7 +149,13 @@ Oh yes, it's at the back of the city.
 Bonifacio, Bonifacio.
 
 [00:23:45] Caller 3 (Nena):  
-Yeah, it's yeah Fort Bonifacio. It's a fantastic, fantastic place. Okay. I'm really, really happy that you put Manila on the map, and-
+Yeah, it's yeah Fort Bonifacio.
+
+[00:23:47] Art Bell:  
+Ah, okay.
+
+[00:23:47] Caller 3 (Nena):  
+It's a fantastic, fantastic place. I'm really, really happy that you put Manila on the map, and-
 
 [00:23:54] Art Bell:  
 Oh well, listen here now. I'm not going to begin taking credit for that. Manila was on the map a long time before I got here.
@@ -277,8 +283,11 @@ Thank you so much. It's been really fun. I also was in the Air Force as an aeria
 [00:33:55] Art Bell:  
 Okay, there are a number of very good answers to that question. One is security, of course. Living in a condominium up on the 19th floor is a very secure place to be. We have guards downstairs. It's a very nice area.
 
-[00:34:08] Art Bell:  
-Huh. The other reason, hon, is that I live in the middle of a very high-tech area here. In other words, we needed an area where we could eventually establish what's called an ISDN line. MTV, virtually right across the street from me. So there you go. I'd say it's a high-tech area. It's a secure area, and those are the reasons that I decided to move here. Okay. Does that answer your question? I presume it does. I don't think we have enough time to you know ask let anybody else ask a question. So what we'll do is break here and come back and do one actually three hours with Russell Targ. We'll be right back.
+[00:34:08] Caller 7 (Michelle):  
+Uh-huh.
+
+[00:34:09] Art Bell:  
+The other reason, hon, is that I live in the middle of a very high-tech area here. In other words, we needed an area where we could eventually establish what's called an ISDN line. MTV, virtually right across the street from me. So there you go. I'd say it's a high-tech area. It's a secure area, and those are the reasons that I decided to move here. Okay. Does that answer your question? I presume it does. I don't think we have enough time to you know ask let anybody else ask a question. So what we'll do is break here and come back and do one actually three hours with Russell Targ. We'll be right back.
 
 [00:34:59] Art Bell:  
 Welcome back, everybody. We'll get it together. We're having quite a time of it. I think a lot of it has to do with the traffic going on in the United States. Everybody calling their father. Are you calling Dad? Anyway, we're about to delve into the world of remote viewing. It's a fascinating world, as I think you all know. The power of the mind is, I think, the most fascinating frontier that we all have in front of us. The power of the mind is perhaps, and I know this is a strong, outrageous statement, but I think the power of the mind may turn out to be the most powerful force in the universe. You think that's too strong a statement? I don't. Russell Targ is a physicist and an author who was a pioneer in the development of the laser. That's right, the laser and co-founder of the previously secret Stanford Research Institute's investigation into psychic abilities In the 1970s and 1980s, he did graduate work in physics at Columbia University, and he is co-author of seven books dealing with the scientific investigation of psychic abilities and transformation of consciousness. Most recently, *The End of Suffering* that's his new book, and that also is a very optimistic book title, I'd say. *The End of Suffering: A Guide to Fearless Living*. Targ retired from Lockheed Martin Missiles and Space Company as a senior staff scientist. So this is quite a switch for him, where he developed airborne laser systems. Good lord! He now pursues ESP research in Palo Alto. That's really quite a change, isn't it? Palo Alto, California, and publishes special editions of classic books in psychic research. So, I guess I would say, welcome to my guest, Russell Targ. Russell, welcome to the program.
@@ -850,13 +859,13 @@ And I participated in the whole thing. Friday, when I got there, just before I s
 The gorilla of your dreams.
 
 [02:04:30] Caller 10 (Karen):  
-And in it, well, I don't know that it was in a dream. It's when I sat down, I saw the image. The next day is when it showed up in the envelope. So I was like a day ahead.
+And in it, well, I don't know that it was in a dream. It's when I sat down, I saw the image. The next day is when it showed up in the envelope. So I was like a day ahead
 
 [02:04:41] Russell Targ:  
 Yeah, I -
 
 [02:04:42] Caller 10 (Karen):  
-What was in the envelope.
+of what was in the envelope.
 
 [02:04:43] Russell Targ:  
 Yeah, people often talk about the girl of their dreams. So I was just joking with you. Yep, you had the opportunity to see the future, and as you get into a remote viewing session, your mind opens up. The good remote viewing teacher will basically give you permission to expand your awareness and have these different experiences.
@@ -868,7 +877,13 @@ Well, I at the end of the whole session, as I was leaving, I was one of the last
 Professor, the reason it's so much fun teaching remote viewing is that remote viewing is so easy to do, and that's what led to the fact that there's now more than 1 million remote viewing sites on Amazon. Now, the New York Times doesn't know that remote viewing exists yet, but more and more of the rest of the world is catching on.
 
 [02:05:38] Caller 10 (Karen):  
-Right. The feeling that comes over you when you have this settle in on you, and I noticed this from the very first time it happened. It's almost like I kind of liken it to what was in Scripture, where Jesus said, "It's not me that does this, but the Father through me." It almost felt like there was someone else right there, totally all over you, and they were feeding the information to you. That's what it feels like.
+Right. The feeling that comes over you when you have this settle in on you, and I noticed this from the very first time it happened. It's almost like I kind of liken it to what was in Scripture, where Jesus said, "It's not me that does this, but the Father through me." It almost felt like there was someone else right there, totally all over you,
+
+[02:06:00] Art Bell:  
+Well, that's an interesting parallel.
+
+[02:06:00] Caller 10 (Karen):  
+and they were feeding the information to you. That's what it feels like.
 
 [02:06:04] Art Bell:  
 Yeah.
@@ -1066,10 +1081,13 @@ Hey, what's up, Art? What's up, Russell?
 You at the moment, sir?
 
 [02:25:56] Caller 17 (Big John):  
-Yeah, this is a Big John calling from Phoenix, Arizona.
+Yeah, this is Big John calling from Phoenix, Arizona.
+
+[02:25:59] Art Bell:  
+Uh-huh.
 
 [02:26:00] Caller 17 (Big John):  
-Huh. I got a question. Do you have to be in the awake state or dream state to do RV?
+I got a question. Do you have to be in the awake state or dream state to do RV?
 
 [02:26:07] Russell Targ:  
 In general, you can't do it when you're asleep because it's an intellectual activity. In the dream state, every kind of crazy monster in your subconscious will come bubbling up. You may have a precognitive dream, and we can help you learn to separate out all the anxiety dreams from the precognitive dreams. If you want to do remote viewing, you have to be awake and paying attention.

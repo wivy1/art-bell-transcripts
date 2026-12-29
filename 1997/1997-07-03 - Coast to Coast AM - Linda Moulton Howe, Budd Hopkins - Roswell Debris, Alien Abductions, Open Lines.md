@@ -1022,10 +1022,10 @@ Uh huh. You have your radio on, don't you?
 Yes.
 
 [01:46:36] Art Bell:  
-All right, that's a no-no. Turn that off first. Okay. Okay.
+All right, that's a no-no. Turn that off first. Okay?
 
-[01:46:41] Caller 7:  
-It's going off.
+[01:46:40] Caller 7:  
+Okay. It's going off.
 
 [01:46:42] Art Bell:  
 Okay. Go ahead.
@@ -1217,16 +1217,10 @@ I would put Strange Days and Seven in the same category as. I don't know how to 
 Yes, it does. It does. Yep.
 
 [01:59:46] Caller 10:  
-I have a happy Fourth of July.
+Have a happy Fourth of July, sir.
 
 [01:59:47] Art Bell:  
-All right, thank you. Well, there's good promo for Strange Days, strange movie indeed.
-
-[01:59:51] Caller 10:  
-Oh, it really is. And so is Seven.
-
-[01:59:54] Art Bell:  
-Both movies. He's right about that. That sort of leave you stunned, thoughtful, stunned, affected, all of that. Indeed. Wildcard line, you're on the air. Good morning.
+All right, thank you. Well, there's good promo for Strange Days, strange movie indeed. Oh, it really is. And so is Seven. Both movies. He's right about that. That sort of leave you stunned, thoughtful, stunned, affected, all of that. Indeed. Wildcard line, you're on the air. Good morning.
 
 [02:00:12] Caller 11:  
 Good morning. First, I have to tell you, I'm here at Ground Zero in Phoenix.
@@ -1993,7 +1987,7 @@ There she is.
 Hey, oh thanks. At 2:30, did you go out and talk to Mona?
 
 [02:41:08] Art Bell:  
-I know.
+Uh, no.
 
 [02:41:09] Caller 24 (Ten):  
 Did you know what? I was at your house. This is so weird. You know, and you know what? You're wrinkling up your nose thinking about that fetus thing you read. Drinking orange juice, you and me, you and Mona, standing right by the table, and we were going, "Ew."

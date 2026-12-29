@@ -405,13 +405,22 @@ Everything that's happened to you in your life makes you the person that you are
 You know, I mean, even if you look at the workings of the body, just for a moment, my God, it's fabulous. You know, the bones within our bodies. Every two years, you have completely new skeletal system.
 
 [00:26:00] Art Bell:  
-So we're just running around thinking that we're orchestrating what's happening, but we're not. In the larger picture, we are not.
+So we're just running around thinking that we're orchestrating what's happening, but we're not.
+
+[00:26:04] Joy Gilbert:  
+Yeah.
+
+[00:26:05] Art Bell:  
+In the larger picture, we are not.
+
+[00:26:07] Joy Gilbert:  
+Absolutely.
 
 [00:26:08] Art Bell:  
-Absolutely. Absolutely.
+Hmm.
 
-[00:26:10] Joy Gilbert:  
-This is the dream. This is the dreamer is dreaming. We are the dream, and we are also the dreamer simultaneously. So we're participating in the dream. You know, we create the phenomenal world in order to experience ourselves.
+[00:26:09] Joy Gilbert:  
+Absolutely. This is the dream. This is the dreamer is dreaming a dream, and we are the dream, and we are also the dreamer simultaneously. So we're participating in the dream. You know, we create the phenomenal world in order to experience ourselves.
 
 [00:26:26] Art Bell:  
 What do you think constitutes what we call reality?
@@ -1210,13 +1219,13 @@ You have to be it. Yeah. You have to be there all the time, you know.
 Well, do you think that some people go through life with no conscious or semi-conscious recollections like you've had?
 
 [01:03:33] Joy Gilbert:  
-Yes. Absolutely.
+Yeah. Absolutely.
 
 [01:03:37] Art Bell:  
 Is that good or a loss for them?
 
 [01:03:39] Joy Gilbert:  
-I don't think it's one one or the other. I think that each of us have an agreed upon moment to remember who it is that we are, and how it is we came to be here, and what our lineage is, and you know all the things that I've shared with you tonight about my perception of what's happening here. Sure, you know each of us have an agreed upon moment in the time space continuum, and everything in creation is based on balance. Creation is tremendously efficient. You know, creation is just you know, I mean everything. Energy is completely balanced in creation all the time, and so each person has a moment in time, and that moment when it comes may be terrifying. Yes, maybe like me telling you that I felt like a moth being drawn into a flame, was that small and that insignificant, and yet moving into the light, if you will, has been-I've been immersed in a joy that overshadows and is sustained in all my life experiences, including the loss of loved ones. You know things that happen in my life, just like that happen in your life, Art, or that happen in anyone else's. They just don't have any impact on me anymore. They don't have the-they don't affect me profoundly. They affect me, but I see beyond the veil of phenomenal existence, the perfection and beauty of creation.
+I don't think it's one or the other. I think that each of us have an agreed upon moment to remember who it is that we are, and how it is we came to be here, and what our lineage is, and you know all the things that I've shared with you tonight about my perception of what's happening here. Sure, you know each of us have an agreed upon moment in the time space continuum, and everything in creation is based on balance. Creation is tremendously efficient. You know, creation is just you know, I mean everything. Energy is completely balanced in creation all the time, and so each person has a moment in time, and that moment when it comes may be terrifying. Yes, maybe like me telling you that I felt like a moth being drawn into a flame, was that small and that insignificant, and yet moving into the light, if you will, has been-I've been immersed in a joy that overshadows and is sustained in all my life experiences, including the loss of loved ones. You know things that happen in my life, just like that happen in your life, Art, or that happen in anyone else's. They just don't have any impact on me anymore. They don't have the-they don't affect me profoundly. They affect me, but I see beyond the veil of phenomenal existence, the perfection and beauty of creation.
 
 [01:05:13] Art Bell:  
 They have told you many things, haven't they? How do you know they're not lying?

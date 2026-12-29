@@ -562,10 +562,16 @@ Of course, people who work in demography, you know, they vary in their calculati
 Wouldn't it? Wouldn't it make sense though that in your field you would begin to encounter more and more people with a population boom, who are in the beginning stage, down for the first time, as it were?
 
 [00:54:27] Michael Newton:  
-Yes, and I must tell you that that too is in the book. I show figures that that indicate very definitely that when I was doing my study, I had an awful lot of beginner souls, and that's absolutely right. It makes me kind of nervous about what's going on in the world, but it's very true, Art. That that I feel just based on the clients who I've seen over the years, that there is a very high percentage of beginner or, shall we say, upper beginner, lower intermediate type souls. Yes.
+Yes, and I must tell you that that too is in the book. I show figures that that indicate very definitely that when I was doing my study, I had an awful lot of beginner souls, and that's absolutely right. It makes me kind of nervous about what's going on in the world, but it's very true, Art. That that I feel just based on the clients who I've seen over the years, that there is a very high percentage of beginner or, shall we say, upper beginner,
+
+[00:54:53] Art Bell:  
+Hmm.
+
+[00:54:54] Michael Newton:  
+Lower intermediate type souls. Yes.
 
 [00:54:56] Art Bell:  
-All right, Doctor. We are once again at the top of the hour, so I'm going to ask you to pause the doctor's book, Journey of Souls. Well, I could go on forever with my questions and hog the airtime, but I am now going to turn Doctor Newton over to the audience. How's that, Doctor? Can I do that?
+All right, Doctor. We are once again at the top of the hour, so I'm going to ask you to pause. The doctor's book, Journey of Souls. Well, I could go on forever with my questions and hog the airtime, but I am now going to turn Doctor Newton over to the audience. How's that, Doctor? Can I do that?
 
 [00:55:13] Michael Newton:  
 I guess you can. At this hour, it's your show, Art.

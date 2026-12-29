@@ -538,7 +538,19 @@ Okay, I was at the ISI, which is the Information Sciences Institute in Southern 
 Yeah.
 
 [01:04:14] Charles Ostman:  
-They participate, they strategize, they negotiate, and they resolve complex problems with human interaction, as if you were actually in the battlefield. That's like one layer. The next layer says.
+They participate, they strategize, they negotiate, and they resolve complex problems
+
+[01:04:21] Art Bell:  
+Yeah.
+
+[01:04:21] Charles Ostman:  
+With human interaction,
+
+[01:04:22] Art Bell:  
+Yeah.
+
+[01:04:23] Charles Ostman:  
+As if you were actually in the battlefield. That's like one layer. The next layer says.
 
 [01:04:25] Art Bell:  
 Yeah, but do they worry about their strategies and their planning killing people? That is to say, artificial people on the battlefield.
@@ -1194,10 +1206,16 @@ Correct.
 Would that mean, for example, translation? You send a probe to Mars.
 
 [01:56:01] Charles Ostman:  
-Oh no, not to Mars. Here on Earth. Let me.
+Oh no, not to Mars. Here on Earth. Let me explain.
 
-[01:56:05] Art Bell:  
-Well, okay, but I was just expanding a little bit. Okay. In other words, what don't you have on Mars that you need? You don't have water on the surface. You don't have a lot of atmosphere.
+[01:56:06] Art Bell:  
+Well, okay, but I was just expanding a little bit. In other words-
+
+[01:56:09] Charles Ostman:  
+Well, okay.
+
+[01:56:09] Art Bell:  
+In other words, what don't you have on Mars that you need? You don't have water on the surface. You don't have a lot of atmosphere.
 
 [01:56:13] Charles Ostman:  
 Atmosphere,

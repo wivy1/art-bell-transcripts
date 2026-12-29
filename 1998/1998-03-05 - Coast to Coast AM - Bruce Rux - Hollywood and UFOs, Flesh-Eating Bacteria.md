@@ -1084,7 +1084,13 @@ All right, I'll tell you what. Hold it there. I'll watch the video. But in the m
 Are you over?
 
 [01:06:08] Art Bell:  
-Is Bruce Rux? They got us. Yeah. Somebody out there threw a switch, Bruce, and they got us. Now it was just a disconnect. Listen, he the caller was asking whether you thought Tim McVeigh, with regard to the Oklahoma City tragedy, might have been one of these mind control types that we talked about.
+Is Bruce Rux? They got us.
+
+[01:06:11] Bruce Rux:  
+Yeah.
+
+[01:06:11] Art Bell:  
+Somebody out there threw a switch, Bruce, and they got us. Now it was just a disconnect. Listen, he the caller was asking whether you thought Tim McVeigh, with regard to the Oklahoma City tragedy, might have been one of these mind control types that we talked about.
 
 [01:06:29] Bruce Rux:  
 I'm really not sure. That whole setup just really stinks to high heaven. I don't know what exactly went on there. It's like trying to figure out Waco. It's very, very difficult to untangle. I personally find it very difficult to believe that that fertilizer bomb out front could have done what it was supposed to have done. I don't know whether he could have been part of something like that or not. It is possible.
@@ -1849,7 +1855,13 @@ Oh, that's all right. If you have a quick question, go ahead.
 Well, a quick question is. Well, I have a question to you, Art. By the way, the question is: if you tried to get on TV, do you think you would be stopped?
 
 [01:34:26] Art Bell:  
-No, I'm trying to stop myself from going on TV. Oh, that's right. Got so many offers right now; it's ridiculous, and I don't want to go on TV. I don't like TV.
+No, I'm trying to stop myself from going on TV.
+
+[01:34:29] Caller 9:  
+Oh, is that right?
+
+[01:34:30] Art Bell:  
+I've got so many offers right now; it's ridiculous, and I don't want to go on TV. I don't like TV.
 
 [01:34:33] Caller 9:  
 Well, I mean, you'll be reaching so many people in the world.
@@ -2128,7 +2140,13 @@ As I was sitting there struggling with a project that had been in what we call d
 Oh, of course.
 
 [01:45:35] Caller 12 (Dusty Garza):  
-And immediately sat and started writing a script. We picked it as a very cool vehicle to tell a story full of very interesting characters and in particular Latino characters, because I myself am a Latino director. Right. And I got to tell you, Bruce, I really, you know, at least in my particular case, and I'm not gonna poop on your theories because
+And immediately sat and started writing a script. We picked it as a very cool vehicle to tell a story full of very interesting characters and in particular Latino characters, because I myself am a Latino director.
+
+[01:45:49] Art Bell:  
+Right.
+
+[01:45:50] Caller 12 (Dusty Garza):  
+And I got to tell you, Bruce, I really, you know, at least in my particular case, and I'm not gonna poop on your theories because
 
 [01:45:58] Art Bell:  
 Wait wait a minute before you do or don't poop.
@@ -2751,7 +2769,13 @@ Right. I mean, they had to have people watch it. If there was a purpose to makin
 Well, but that could be said of so many movies. Oh yeah, I personally said that after suffering through any number of bad movies, and I, I'm, I don't know if I put that in the category. I mean, I laughed. It was a comedy. It was funny.
 
 [02:14:55] Caller 20 (Murph):  
-Well, I don't know. I had another crazy notion. I got that. What if all of that all of Nostradamus and the Edgar Cayces of the world? What if all the information they were receiving were all the bad movies and press coverage from the theater?
+Well, I don't know. I had another crazy notion.
+
+[02:14:58] Art Bell:  
+I got that.
+
+[02:14:59] Caller 20 (Murph):  
+What if, what if, what if, what if all of that all of Nostradamus and the Edgar Cayces of the world? What if all the information they were receiving were all the bad movies and press coverage from the theater?
 
 [02:15:10] Art Bell:  
 Novel concept. Make a movie out of it. You can tell it's getting late.

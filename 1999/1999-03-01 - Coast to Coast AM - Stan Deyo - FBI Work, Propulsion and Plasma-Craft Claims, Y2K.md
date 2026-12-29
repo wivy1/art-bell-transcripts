@@ -283,7 +283,13 @@ When Hoover is gone-
 So you can understand it, years, a couple years later, anyway. When I was in a public eating place down in Melbourne, and I ran into another American, older, with gray hair, and he was a tourist down there, and he says, 'Oh, hey, your accent, you're from America, aren't you?' And I said, 'Yes.' I didn't know him from a bar soap, and he says, 'Yeah, so am I. I'm down here on holidays. Whereabouts you from?' And I said, 'Dallas, Texas.' He says, 'Oh, no, no, no, you're not. You're from Colorado, probably close to Colorado Springs.' I said, 'No, I'm not. You're wrong.' And he says, "Don't tell me I'm wrong." He said, "I work for the FBI." And I kind of must have gone a little bit pale. And he says, "You know, that's my job. I listen to people's accents and word usage, and I analyze phone calls for terrorist bomb threats, and I can tell them probably down to the town where these people come from." I said, "Ah, yes. Well, gee, you're wrong in this case." I said, "The only time I was there in Colorado Springs was two years at the academy, the Air Force Academy." He says, "Well, my boy," he says, "that is your accent. It overrode every other thing you had before that." And sometimes, I guess after that, I wondered, and I never saw the guy again. He walked off. He really wasn't after me. He was just a fluke, scared the life out of me. But anyway, I wondered if the deal at the academy didn't change my accent. You know, with all the programming, I certainly don't sound like most everybody else in my family anymore.
 
 [00:40:37] Art Bell:  
-All right. Well, you know a lot about propulsion systems. You know a lot about what we were doing. What can you tell the audience about what you really do know? Now, bear in mind, everybody, this information goes back a ways. We're talking about information that Stan got. What year roughly?
+All right. Well,
+
+[00:40:37] Stan Deyo:  
+Who knows?
+
+[00:40:37] Art Bell:  
+You know a lot about propulsion systems. You know a lot about what we were doing. What can you tell the audience about what you really do know? Now, bear in mind, everybody, this information goes back a ways. We're talking about information that Stan got. What year roughly?
 
 [00:40:55] Stan Deyo:  
 Nineteen. Well, it started 1971.
@@ -1062,19 +1068,40 @@ Pre-dawn, and I thought the Leonid shower this last time might have been it, but
 But do you remember?
 
 [01:59:18] Stan Deyo:  
-We have another window, right? In November.
+We have another window.
+
+[01:59:19] Caller 5:  
+Right.
+
+[01:59:19] Stan Deyo:  
+In November.
 
 [01:59:21] Caller 5:  
 But do you remember even before the Leonid shower? I think you mentioned it. I'm almost positive it was on your site. Now I may be wrong. I live in California. I'm calling from San Jose. There was a pre-dawn, and I could. I'll look at my archives, and if I find the article, I'll email to you. There was a pre-dawn event like that. Do you remember? Like it was about maybe, oh shoot, maybe two years ago or a year ago.
 
 [01:59:45] Stan Deyo:  
-There was something. Remember? I think it was toward dusk, actually. I think it was toward sundown and before sundown, and a lot of motorists were seeing the things falling and burning across the sky.
+There was something.
+
+[01:59:46] Caller 5:  
+Remember?
+
+[01:59:47] Stan Deyo:  
+But I think it was toward dusk, actually. I think it was toward sundown and before sundown, and a lot of motorists were seeing the things falling and burning across the sky.
 
 [01:59:56] Caller 5:  
 Okay, so the time wasn't correct then. You're saying pre-dawn.
 
+[01:59:58] Stan Deyo:  
+Right.
+
 [01:59:59] Stan Deyo:  
-Everything else was correct. Absolutely, what I saw in the dream has come to pass. And this last part was like a curtain of burning embers with flames coming. It was just huge all across the western sky. It wasn't something that a few people in a had to be in the right place to see. To me, it just lit up everything.
+Everything else was correct. Absolutely, what I saw in the dream has come to pass.
+
+[02:00:03] Caller 5:  
+Right.
+
+[02:00:03] Stan Deyo:  
+And this last part was like a curtain of burning embers with flames coming. It was just huge all across the western sky. It wasn't something that a few people in a had to be in the right place to see. To me, it just lit up everything.
 
 [02:00:19] Art Bell:  
 All right.
@@ -1245,10 +1272,10 @@ Are you aware of the opening live show that's going to open some previously unop
 Yes, I'm aware of that. I we are going to see it here. They've been billing it here. It will be live. Okay. Was it Wednesday night? Isn't it the Wednesday night when it comes on?
 
 [02:09:24] Art Bell:  
-Well, it's going to be tonight here, which will be Tuesday night in the States. So I would assume if you're going to see it live, you're going to see it during the day
+Well, it's going to be tonight here, which will be Tuesday night in the States. So I would assume if you're going to see it live, you're going to see it-
 
-[02:09:33] Stan Deyo:  
-Wednesday.
+[02:09:32] Stan Deyo:  
+During the day Wednesday.
 
 [02:09:34] Art Bell:  
 Yeah.

@@ -16,7 +16,13 @@ Quite all right. Always my pleasure, Art.
 Okay. When I read this, as I said on the air, Ed, it stopped me cold in my tracks. Spores that begin in Africa, spread around the world. That sounds an awful lot like what you said.
 
 [00:04:26] Edward A. Dames:  
-Well, what I said was that a plant pathogen, the spores of which a fungal pathogen would begin in Africa and then migrate to South America. Yes, yes, it is.
+Well, what I said was that a plant pathogen, the spores of which a fungal pathogen would begin in Africa and then migrate to South America.
+
+[00:04:35] Art Bell:  
+This is fungus?
+
+[00:04:37] Edward A. Dames:  
+Yes, yes, it is.
 
 [00:04:38] Art Bell:  
 And it's spores.
@@ -146,7 +152,7 @@ Well, I as well.
 And through it all, you still recommend that people acquire the remote viewing talent or ability.
 
 [00:27:30] Edward A. Dames:  
-It's a skill,
+It's a skill. It's a skill.
 
 [00:27:30] Art Bell:  
 And look for them. Look for themselves. A skill. All right.
@@ -409,7 +415,13 @@ All right, this resistance in space that you're talking about, David, is this wh
 That's there's a competition between dark energy and dark matter, and the expansion force actually wins the competition. So gravity is the weaker of the two forces. So now, what Boyd Bushman says is they've already discovered force number six, seven, eight, and nine, and what force seven, eight, see, they anti-gravity they've had since Roswell, and what I'm going to play for the audience is an actual audio clip of Boyd Bushman. Now, looking at his credibility, and what he's about to say here, is he personally is friends with a Navy doctor who he says because I knew you were coming, meaning me, he was gonna he called a friend of his who's a Navy doctor during the time of Roswell, and this particular Navy doctor treated a pilot who actually shot down the Roswell UFO. The question is with what and how. So, can I play the clip, or should we do it later?
 
 [00:58:17] Art Bell:  
-Just a couple of things that I want to clarify. Yeah. Does he verify Area 51 in the in sense that it was an area where, as Bob Lazar told us all, they were testing alien craft?
+Just a couple of things that I want to clarify.
+
+[00:58:19] David B. Sereda:  
+Yeah.
+
+[00:58:22] Art Bell:  
+Does he verify Area 51 in the sense that it was an area where, as Bob Lazar told us all, they were testing alien craft?
 
 [00:58:41] David B. Sereda:  
 Absolutely. I mean, that is affirmative, 100% affirmative. That he, in fact, that was one of the most shocking things he said initially when I asked him about, you know, some of these UFOs people are seeing. Are they ours? And he immediately goes into Area 51, which, of course, officially doesn't exist. So here is a Lockheed senior scientist with, you know, top secret clearance, who designed the Stinger missile for General Dynamics, and he's moved on to Lockheed for 20 years, and he's telling you that not only does it exist, but because so many people were encroaching in on it, they moved it, and he tells you in the film where they moved it, so it's like he wants us to know this stuff.
@@ -434,7 +446,13 @@ Oh yeah, I mean, when you talk physics with somebody like this, like I mean, he 
 All right, let's come back to the Roswell craft for a moment. We were talking about the fact that he claims to know who shot it down and how it was shot down.
 
 [01:02:34] David B. Sereda:  
-Yes. Now, what he's saying? No, you have to remember this is post World War II. You know, we just dropped the nuclear bombs on Hiroshima and Nagasaki in August of 1945. So, in 1947, July, you know, we're still living in the post World War II era. So, we see an enemy aircraft in our airspace. We don't know that it's not Hitler. We don't know that it's not somebody. You know, one of our allies or one of our enemies? We don't know. There's no radio contact, and the way he describes this thing is it's spherical. But remember, his friend is a navy doctor who treated the pilot who shot down the Roswell craft. Because as when I play this, you'll understand that. So we have golden testimony from Boyd Bushman and his friend, who today is still a medical doctor and is a navy was a navy doctor, treated the pilot. So the question is, why did he treat the pilot? And I mean, it's really incredible what he's saying here. I mean, it's it doesn't surprise me. In fact, the fact that an alien craft would be flying in our airspace in a post World War II environment and not expect to be shot at is quite amazing in itself. But then when you think of what could we shoot it down with? Because bullets only travel at 1,500 miles an hour, and if you go back to Kenneth Arnold's sighting between Mount Adams and Mount Rainier, he estimated these crafts to be doing 1,800 miles an hour. So that's faster than a bullet. So a bullet would never hit anything like that. And then after his sighting, you go to Western Idaho. United Airlines pilots see the same chevron-shaped flying saucers in Western Idaho. Then in Portland, Oregon, they're seen again on July Fourth, Independence Day. They were seen all over the city. So these things are moving all over the country. There is somebody in our airspace that's not supposed to be there. In fact, very recently released FBI FOIA documents on their website. There are numerous accounts of these saucers, even in the Eastern Seaboard. They're flying all over the country.
+Yes. Now, what he's saying? No, you have to remember this is post World War II. You know, we just dropped the nuclear bombs on Hiroshima and Nagasaki
+
+[01:02:42] Art Bell:  
+Right.
+
+[01:02:42] David B. Sereda:  
+In August of 1945. So, in 1947, July, you know, we're still living in the post World War II era. So, we see an enemy aircraft in our airspace. We don't know that it's not Hitler. We don't know that it's not somebody. You know, one of our allies or one of our enemies? We don't know. There's no radio contact, and the way he describes this thing is it's spherical. But remember, his friend is a navy doctor who treated the pilot who shot down the Roswell craft. Because as when I play this, you'll understand that. So we have golden testimony from Boyd Bushman and his friend, who today is still a medical doctor and is a navy was a navy doctor, treated the pilot. So the question is, why did he treat the pilot? And I mean, it's really incredible what he's saying here. I mean, it's it doesn't surprise me. In fact, the fact that an alien craft would be flying in our airspace in a post World War II environment and not expect to be shot at is quite amazing in itself. But then when you think of what could we shoot it down with? Because bullets only travel at 1,500 miles an hour, and if you go back to Kenneth Arnold's sighting between Mount Adams and Mount Rainier, he estimated these crafts to be doing 1,800 miles an hour. So that's faster than a bullet. So a bullet would never hit anything like that. And then after his sighting, you go to Western Idaho. United Airlines pilots see the same chevron-shaped flying saucers in Western Idaho. Then in Portland, Oregon, they're seen again on July Fourth, Independence Day. They were seen all over the city. So these things are moving all over the country. There is somebody in our airspace that's not supposed to be there. In fact, very recently released FBI FOIA documents on their website. There are numerous accounts of these saucers, even in the Eastern Seaboard. They're flying all over the country.
 
 [01:04:37] Art Bell:  
 All right, all that said, David, how did we shoot it down?
@@ -548,7 +566,13 @@ What's that?
 I'm looking at it right now.
 
 [01:13:32] David B. Sereda:  
-Yeah, you're looking at it right now. I mean, that's it. That's and that that are is what every. I mean, it's the classic saucer shape. What I saw in 1968 in Berkeley, right off the hill from the Lawrence Berkeley National Lab, was a silver metallic saucer hovering there. And now I think when he's holding that thing up, I'm going, oh my god, Boeing Convair. In fact, I even remember my friend and I when we were looking at the saucer with this crowd of people on the street pretending we could see USA written on it because we were Star Trek fans and we thought, no, you can't see anything on there. The sun's just shining off of this shimmering steel. And now I'm looking at this diagram that is personalized. It has a person behind it who is verifying that yes, this was at Wright-Patterson Air Force Base, and this was the first test flights of the reverse-engineered saucer at Roswell, most likely from 1959, and he just keeps going from there. It just gets deeper and deeper and deeper the levels of disclosure. So we have a statement by Ben Rich once again, the former head of Lockheed Skunk Works, who says there are two types of UFOs, ours and theirs. Now that that is very that is very confirmed by Boyd Bushman. It's very-
+Yeah, you're looking at it right now. I mean, that's it. That's- And that, that, Art, is what every- I mean, it's the classic saucer shape. What I saw
+
+[01:13:40] Art Bell:  
+It is.
+
+[01:13:40] David B. Sereda:  
+In 1968 in Berkeley, right off the hill from the Lawrence Berkeley National Lab, was a silver metallic saucer hovering there. And now I think when he's holding that thing up, I'm going, oh my god, Boeing Convair. In fact, I even remember my friend and I when we were looking at the saucer with this crowd of people on the street pretending we could see USA written on it because we were Star Trek fans and we thought, no, you can't see anything on there. The sun's just shining off of this shimmering steel. And now I'm looking at this diagram that is personalized. It has a person behind it who is verifying that yes, this was at Wright-Patterson Air Force Base, and this was the first test flights of the reverse-engineered saucer at Roswell, most likely from 1959, and he just keeps going from there. It just gets deeper and deeper and deeper the levels of disclosure. So we have a statement by Ben Rich once again, the former head of Lockheed Skunk Works, who says there are two types of UFOs, ours and theirs. Now that that is very that is very confirmed by Boyd Bushman. It's very-
 
 [01:14:47] Art Bell:  
 All right. And by the way, everybody, if you go to the website, not only can you see this diagram, but if you go down below that, there is a photograph of Boyd Bushman, who looks quite distinguished, and so that's the man, and that's the diagram. Think what you will. There it is. Diameter 40 feet. Maximum speed. It's hard to read for me. Mach 1.2. Is that correct?
@@ -742,7 +766,19 @@ Sure. Yeah, let's go.
 All right, good. All right, let's do it. Andy, you're Andy in Florida. You're on the air with David Sereda. Hi.
 
 [01:46:19] Caller 1 (Andy):  
-Well, hi, Art. Hi, David. I've been listening for 20 years, by the way. I love your show. Thank you. Had to say that. I first time called it. I wanted to confirm. I was really shocked when David talked about nuclear-powered flying saucers in 1976, I had finished my. I had just entered University of Colorado, and my major was physics. And I flew on an airplane, Swissair flight from New York City to Zurich, Switzerland. The man next to me saw that I was reading a physics book, and he opened his briefcase and he showed me diagrams of a flying saucer, and showed me photographs of flying of a flying saucer that he said he helped develop. And he said he was on this flight because the government was deporting him from the United States back over to Europe that he had been captured during the war. And the interesting thing about his flying saucer was that it was nuclear-powered. Wow. And he said that was one of the problems with you know the general public wouldn't be able to deal with flying objects around that were nuclear powered, but he did tell me that it would go supersonic. It was over Mach 1, and he said it could lift a payload, a hover, and lift a payload larger than the sky cranes of those days.
+Well, hi, Art. Hi, David. I've been listening for 20 years, by the way. I love your show.
+
+[01:46:24] Art Bell:  
+Thank you.
+
+[01:46:25] Caller 1 (Andy):  
+Had to say that. I first time called it. I wanted to confirm. I was really shocked when David talked about nuclear-powered flying saucers in 1976, I had finished my. I had just entered University of Colorado, and my major was physics. And I flew on an airplane, Swissair flight from New York City to Zurich, Switzerland. The man next to me saw that I was reading a physics book, and he opened his briefcase and he showed me diagrams of a flying saucer, and showed me photographs of flying of a flying saucer that he said he helped develop. And he said he was on this flight because the government was deporting him from the United States back over to Europe that he had been captured during the war. And the interesting thing about his flying saucer was that it was nuclear-powered.
+
+[01:47:09] David B. Sereda:  
+Wow.
+
+[01:47:09] Caller 1 (Andy):  
+And he said that was one of the problems with you know the general public wouldn't be able to deal with flying objects around that were nuclear powered, but he did tell me that it would go supersonic. It was over Mach 1, and he said it could lift a payload, a hover, and lift a payload larger than the sky cranes of those days.
 
 [01:47:29] Art Bell:  
 All right, have you seen the documents, caller, that are up on Coast to Coast right now?
@@ -802,16 +838,16 @@ All right, David. All right, here comes Bill from Long Island, New York. You're 
 Mr. Sereda. John, what's the name? The plane manufacturer, Learjet. John.
 
 [01:51:19] David B. Sereda:  
-Yeah, yeah, John.
+Yeah, yeah, John-
 
-[01:51:20] Caller 2 (Bill):  
-John-
+[01:51:20] Art Bell:  
+John Lear.
 
 [01:51:20] David B. Sereda:  
-Lear.
+John Lear, yeah.
 
 [01:51:21] Caller 2 (Bill):  
-Yeah, he maintained that we had a second, you know, program with going to the moon and stuff. And this, Mr. Bushman's revelations, sort of give credibility to that claim by Mr. Lear. And I'd like to hear your comments on that. Whether you believe this put Mr. Bushman in any kind of danger?
+He maintained that we had a second, you know, program with going to the moon and stuff. And this, Mr. Bushman's revelations, sort of give credibility to that claim by Mr. Lear. And I'd like to hear your comments on that. Whether you believe this put Mr. Bushman in any kind of danger?
 
 [01:51:49] David B. Sereda:  
 I don't think it puts him or me in any kind of danger, and here's why I believe that. I believe, just like the telephone, if you think of the bell curve and Alexander Graham Bell, you know, by the time these scientists have perfected and reperfected this type of technology in a research lab, and they've moved on to things that are much more, you know, advanced of this, and I think you know Boyd is pointing to the seventh, eighth, and ninth force, and that the sixth is anti-gravity. If we've had this since the 1950s, then it's time that it gets out because humanity can benefit from this. We can solve zero-point energy and global warming with this knowledge, we can move on to a higher level of civilization, and I think he wants that for the world. The only people who are going to be threatened by it are oil companies that are going to go out of business anyway because the oil.
@@ -1077,10 +1113,16 @@ Hey, David. Hey, Art. How you guys doing?
 All right.
 
 [02:26:18] David B. Sereda:  
-How are you?
+Good. How are you?
 
 [02:26:20] Caller 10 (John):  
-All right. Hey, Art. Love your show, man. Listen, I just got one simple question. I've heard you on the show with Art before a lot, David, and I've heard you talk about your film From Here to Andromeda many times, but I never heard you mention Mr. Bushman before. So my question is, all the times you've talked about your film before, why haven't you mentioned Mr. Bushman? How come he hasn't come to the forefront of the discussion? And you basically-that's my question.
+All right. Hey, Art. Love your show, man. Listen,
+
+[02:26:22] Art Bell:  
+Thank you.
+
+[02:26:23] Caller 10 (John):  
+I just got one simple question. I've heard you on the show with Art before a lot, David, and I've heard you talk about your film From Here to Andromeda many times, but I never heard you mention Mr. Bushman before. So my question is, all the times you've talked about your film before, why haven't you mentioned Mr. Bushman? How come he hasn't come to the forefront of the discussion? And you basically-that's my question.
 
 [02:26:48] David B. Sereda:  
 Well, basically because as I've been talking about the film, I've been filming. I just finished editing today. It's a four-hour film, which means it has four one-hour segments or parts. You know, people aren't going to watch it all at once, and this thing really moves. There's never a dull moment. It's moving, so that's the answer to the question. I didn't know I was going to get an interview with Boyd Bushman. I didn't, you know, in the eight-month period or so that I've known him, I didn't understand what he was going to give me until I got on a plane, flew to Dallas, and met him, and went, "Oh my God, you know, this guy's giving me everything here." So that answers it.

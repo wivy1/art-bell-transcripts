@@ -619,7 +619,19 @@ All right, I don't want to bore my audience nor you, so I'll keep this very shor
 Sounds to me like she was watching the procedure.
 
 [00:54:43] Art Bell:  
-Yeah. Oh, she was. Yes. Yes. I know.
+Yeah. Oh, she was. Yes.
+
+[00:54:45] Janis Amatuzio:  
+Yes.
+
+[00:54:45] Art Bell:  
+Yes.
+
+[00:54:46] Janis Amatuzio:  
+Yes.
+
+[00:54:46] Art Bell:  
+I know.
 
 [00:54:47] Janis Amatuzio:  
 That is just fascinating.
@@ -1517,8 +1529,11 @@ Wonderful show, Art and Doctor. Thank you. Wonderful. Anyway, I have a story abo
 
 At about 10 o'clock, my mom came in, woke me up crying, and said that Wendell and Dan had gotten a car accident, and Wendell was killed at 1:29 in the morning. Wow. And then, the accident happened in front of my girlfriend's house, and by the time I brought her back, they'd already removed the wreckage. Dan, who was the driver, had popped out of the windshield and landed in a pile of hay. And when I asked him, "Does he remember what happened?" he said that somebody grabbed a hold of him, carried him out of the windshield, and set him on the hay. That's God's honest truth story.
 
-[02:16:15] Art Bell:  
-Wow. Oh no, I believe it.
+[02:16:15] Janis Amatuzio:  
+Wow.
+
+[02:16:16] Art Bell:  
+Oh no, I believe it.
 
 [02:16:17] Caller 9 (Roger):  
 And I went from, like you said, a disbeliever or non-interest to a definite believer, because, I'm, you know, I was a football player, in the army and everything, and been always serious about things, and it just convinced me.

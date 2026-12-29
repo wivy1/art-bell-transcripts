@@ -758,10 +758,22 @@ But he arrived at that in a different process. He arrived at through his intuiti
 Fascinating. Caller?
 
 [01:12:55] Caller 3:  
-Yes, certainly. A quick comment on that. I would like to say that you know there's certainly evidence that the way that Terence has been approaching this through chemicals is certainly one of the ways that the Maya approached it as well, and that this is something that's you know very ancient in our in many cultures. This use of hallucinogens. So, so the fact that Terence has hit upon these insights may give us some insight as to how the Mayas came up with these insights. You know that perhaps there's something in that experience, not that it's the only way to approach the experience, that may lead to some of these ideas that have been converged upon by many of these different researchers.
+Yes, certainly. A quick comment on that. I would like to say that you know there's certainly evidence that the way that Terence has been approaching this through chemicals is certainly one of the ways that the Maya approached it as well, and that this is something that's you know very ancient in our in many cultures. This use of hallucinogens. So, so the fact that Terence has hit upon these insights may give us some insight as to how the Mayas came up with these insights. You know that perhaps there's something in that experience, not that it's the only way to approach the experience, that may lead to some of these ideas that have been converged upon by many of these different researchers. So-
 
 [01:13:27] John Major Jenkins:  
-So, right? Well, our universe basically is a complex interweaving of multi dimensions. Right, and the one thing I point out in my book, there's a large chapter on the shamanistic techniques of vision journeys. And this early site, this early Mayan site that I write about, called Izapa. Well, two things happened there. The early Izapans invented this Long Count calendar, which pinpoints 2012 as a transformative time. They also created the Maya creation myth, which is the mythological telling of that astronomical process. The third factor in this early Maya context at Izapa is that that was the place where a very early mushroom cult existed in Mesoamerica. Were utilizing these tools of vision to have an understanding of the very complex nature of reality and what I call the galactic cosmology, which is basically about our changing relationship to the galactic center. Was then incorporated and built into their basic institutions, such as king accessions. For example, the Maya institution of king accessions is like the ball game, another metaphor for this astronomical process of the solar king, the December solstice sun, moving into union with his throne in the womb of the great mother.
+Right. Well, our universe basically is a complex interweaving of multi dimensions.
+
+[01:13:33] Caller 3:  
+Right.
+
+[01:13:34] John Major Jenkins:  
+And-
+
+[01:13:34] Caller 3:  
+Right.
+
+[01:13:35] John Major Jenkins:  
+The one thing I point out in my book, there's a large chapter on the shamanistic techniques of vision journeys. And this early site, this early Mayan site that I write about, called Izapa. Well, two things happened there. The early Izapans invented this Long Count calendar, which pinpoints 2012 as a transformative time. They also created the Maya creation myth, which is the mythological telling of that astronomical process. The third factor in this early Maya context at Izapa is that that was the place where a very early mushroom cult existed in Mesoamerica. Were utilizing these tools of vision to have an understanding of the very complex nature of reality and what I call the galactic cosmology, which is basically about our changing relationship to the galactic center. Was then incorporated and built into their basic institutions, such as king accessions. For example, the Maya institution of king accessions is like the ball game, another metaphor for this astronomical process of the solar king, the December solstice sun, moving into union with his throne in the womb of the great mother.
 
 [01:14:56] Caller 3:  
 That's really interesting. I have another quick question, or just a quick comment.

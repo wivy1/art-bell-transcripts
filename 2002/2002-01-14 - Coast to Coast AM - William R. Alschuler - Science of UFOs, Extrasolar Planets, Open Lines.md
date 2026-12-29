@@ -418,7 +418,13 @@ You're talking about the one that went in the freezer.
 No, these people had.
 
 [00:31:05] Art Bell:  
-Oh, oh, oh, oh, oh, oh. Okay. Yes. Blood samples. Yes, yes, yes, yes, yes. All right, I know now what you're talking about. Yeah, that was Bigfoot. And the guy, how did that end up? The guy refused to allow. We had to. I remember now. We had Linda Moulton Howe, and some others contact this man. You know, I had permission to give the number, and I did. And Linda and some others contacted him. And once again, this man had lowered the body, if I'm remembering the story correctly, into this shelter. Wasn't a basement, was a bomb shelter actually, a shelter. And in the end, he refused to allow a vet to examine the body. That was pretty interesting, you know. People, as you might imagine, when they think that they may have committed some sort of crime, get very, very hesitant to proceed. As they consider it, they consider that they may be charged with the crime, and in fact, they might. Can't deny they might be. First-time caller line, you're on the air. Good morning.
+Oh, oh, oh, oh, oh, oh. Okay. Yep.
+
+[00:31:07] Caller 8:  
+People had blood samples and-
+
+[00:31:08] Art Bell:  
+Yes, yes, yes, yes, yes. All right, I know now what you're talking about. Yeah, that was Bigfoot. And the guy, how did that end up? The guy refused to allow. We had to. I remember now. We had Linda Moulton Howe, and some others contact this man. You know, I had permission to give the number, and I did. And Linda and some others contacted him. And once again, this man had lowered the body, if I'm remembering the story correctly, into this shelter. Wasn't a basement, was a bomb shelter actually, a shelter. And in the end, he refused to allow a vet to examine the body. That was pretty interesting, you know. People, as you might imagine, when they think that they may have committed some sort of crime, get very, very hesitant to proceed. As they consider it, they consider that they may be charged with the crime, and in fact, they might. Can't deny they might be. First-time caller line, you're on the air. Good morning.
 
 [00:32:20] Caller 9 (Nick):  
 Morning.
@@ -891,7 +897,13 @@ It looks like, from the statistics, that there are so many discovered among the 
 Right.
 
 [00:55:05] William R. Alschuler:  
-That probably two thirds of the stars near us, which are reasonably like the sun, have planets. Something like that. It's a really high percentage, and it's possible it's higher because, in the case where, a planetary system around another star, isn't set edge onto us, so that we're looking at the orbits sort of edge on, but face on, so we're looking down on or up at this system, in that case, you can't detect the motion by the technique I described. So we're missing some, would be a way of saying it. There's some out there we can't detect just because of that,
+That probably two thirds of the stars near us, which are reasonably like the sun, have planets. Something like that.
+
+[00:55:12] Art Bell:  
+Wow.
+
+[00:55:12] William R. Alschuler:  
+It's a really high percentage, and it's possible it's higher because, in the case where, a planetary system around another star, isn't set edge onto us, so that we're looking at the orbits sort of edge on, but face on, so we're looking down on or up at this system, in that case, you can't detect the motion by the technique I described. So we're missing some, would be a way of saying it. There's some out there we can't detect just because of that,
 
 [00:55:40] Art Bell:  
 Because of the orientation of it. So the likelihood then of let's see, you said that of the nearby stars, right? Two thirds of those
@@ -1380,7 +1392,13 @@ In the radio region.
 Oh, SETI@home.
 
 [01:22:52] William R. Alschuler:  
-SETI@home. Also, the SETI League, which is run, I believe, by a chap named Paul Shuch. Right. And you can find that on the web at `www.setileague.org`.
+SETI@home. Also, the SETI League, which is run, I believe, by a chap named Paul Shuch.
+
+[01:22:59] Art Bell:  
+Right.
+
+[01:22:59] William R. Alschuler:  
+And you can find that on the web at `www.setileague.org`.
 
 [01:23:02] Art Bell:  
 And in fact, they are shifting their efforts toward light. It is my understanding.

@@ -550,7 +550,7 @@ Mad cow disease. The feline.
 Cats have died of mad cow disease.
 
 [00:36:46] Ann N. Martin:  
-Oh yes. Oh yes, oh yes. In England, and I think there have been cases in, I believe it's not Denmark. There are other countries that cats have developed this disease. None reported in the U.S. or Canada that we know of.
+Oh yes. Oh yes. In England, and I think there have been cases in, I believe it's not Denmark. There are other countries that cats have developed this disease. None reported in the U.S. or Canada that we know of.
 
 [00:37:09] Art Bell:  
 Let me tell you a little story, Ann, because I think it relates. Linda Moulton Howe on this program reported last week on a strange, stupid little microorganism that's half plant and half animal, if you can imagine that, that lurks in a hibernated, I guess it'd be the best way to put it, state either at the bottom of fresh or salt water, when enough pollutants and runoff from pig farming and all the other things going on on the Carolina coast finally reach these little dormant organisms, they suddenly spring to life like little time bombs.

@@ -218,10 +218,22 @@ Scream and talk.
 Exactly. Listen, this is the first one. I think it's a little less credible. Pretty horrible stuff. Now, to me, that one-that one, one, Dan, has always sounded kind of like a human in the tortures of hell somewhere, something like that.
 
 [00:08:22] Dan Doty:  
-I think I've heard that sound before too. You do from a movie called Legend of Boggy Creek.
+I think I've heard that sound before too.
+
+[00:08:25] Art Bell:  
+You do?
+
+[00:08:26] Dan Doty:  
+From a movie called Legend of Boggy Creek.
 
 [00:08:28] Art Bell:  
-Could be. It sounds like you just never know. It could be, but it always sounded to me like a human being going through some horrible torture, and humans can almost sound animalistic. Now comes the second one. Now this sound, this sound, by every Bigfoot expert I've talked to, is said to be the genuine sound of a real Bigfoot. Definitely not something you'd want to meet in the middle of the woods or anywhere else, anytime, ever. A horrible sound, indeed. Have you ever heard anything like that?
+Could be.
+
+[00:08:30] Dan Doty:  
+It sounds like it.
+
+[00:08:30] Art Bell:  
+I mean, you just never know. It could be, but it always sounded to me like a human being going through some horrible torture, and humans can almost sound animalistic. Now comes the second one. Now this sound, this sound, by every Bigfoot expert I've talked to, is said to be the genuine sound of a real Bigfoot. Definitely not something you'd want to meet in the middle of the woods or anywhere else, anytime, ever. A horrible sound, indeed. Have you ever heard anything like that?
 
 [00:09:22] Dan Doty:  
 Actually, just hello.
@@ -254,13 +266,13 @@ I didn't say anything at that point. I don't know why. I just didn't open my mou
 You didn't open your mouth.
 
 [00:10:04] Dan Doty:  
-You just basically said, "Come on, we're going in."
+He just basically said, "Come on, we're going in."
 
 [00:10:06] Art Bell:  
 We're going in.
 
 [00:10:07] Dan Doty:  
-Right. And we maybe got 15 feet down the path into the woods, and he just turns completely pale on me. And I just go, "Hey, you know what's wrong?" He just said, "I don't know. I just got the feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to left. He put his to the right. I didn't see anything. Next thing you know, I hear a screaming Jesus Christ. He's as big as a house, and I wasn't going to go. Well, let me examine this closely. We both darted back out real quick.
+Right. And we maybe got 15 feet down the path into the woods, and he just turns completely pale on me. And I just go, "Hey, you know what's wrong?" He just said, "I don't know. I just got the feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to the left. He put his to the right. I didn't see anything. Next thing you know, I hear a screaming Jesus Christ. He's as big as a house, and I wasn't going to go. Well, let me examine this closely. We both darted back out real quick.
 
 [00:10:47] Art Bell:  
 So that was encounter number one, huh?
@@ -542,7 +554,7 @@ Did you guys go out there with guns and cameras, or just cameras?
 Just cameras.
 
 [00:17:06] Art Bell:  
-Just cameras. Or that's gutsy.
+Just cameras. Boy, that's gutsy.
 
 [00:17:09] Dan Doty:  
 I know.
@@ -554,7 +566,13 @@ That's gutsy because I mean, obviously Ace did meet up with one.
 Right? I got close a few times, but I never could get close enough for it to come out in the open.
 
 [00:17:22] Art Bell:  
-Now it's really interesting because in the first encounter, you're the guy who saw the Bigfoot, but in the second encounter, on shifts with you guys waiting out in the woods during the day, he's the guy who got the photographs.
+Now it's really interesting because in the first encounter, you're the guy who saw the Bigfoot, but in the second encounter, on shifts with you guys waiting out in the woods
+
+[00:17:31] Dan Doty:  
+Mm-hmm.
+
+[00:17:32] Art Bell:  
+During the day, he's the guy who got the photographs.
 
 [00:17:35] Dan Doty:  
 I think it's just because he knew how to do a little better at hunting than I am.

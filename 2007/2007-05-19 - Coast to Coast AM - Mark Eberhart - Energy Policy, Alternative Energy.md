@@ -1324,8 +1324,8 @@ Okay, Nigel in Texas asks, "How viable is using hemp as a fuel source?"
 [01:41:13] Mark Eberhart:  
 I've heard people talk about hemp again. That's that would be a cellulosic ethanol, and that should be if we spend more time actually exploring how to use cellulose, which would include hemp. That's a reasonable thing to do. That would make a large number of things we could then start using to make alcohol. Yeah.
 
-[01:41:40] Art Bell:  
-Fusion, hot fusion, and cold fusion. I guess cold fusion is still.
+[01:41:39] Art Bell:  
+Mm-hmm. Fusion, hot fusion, and cold fusion. I guess cold fusion is still.
 
 [01:41:47] Mark Eberhart:  
 There are still people exploring cold fusion. The last I saw, I do not know many people who still believe that they're seeing anything. But there are some people who are still looking, and I commend them to continue to look because if that if they can find a way to do that, that is wonderful. It would be a tremendous energy resource. Hot fusion is a potentially tremendous energy resource. The problem with it is that we've always said it's like 20 years off, and it's been that way for the last 50 years. There are a lot of programs now which are trying to generate fusion energy in a usable way, and they should continue. It's just not going to be something that's going to be producing energy anytime in the next 20 or 30 years.
@@ -1346,7 +1346,13 @@ On this program and others like it, Doctor, we hear frequently about somebody's 
 I've never. Part of my book goes into some detail on perpetual motion machines and machines are claimed to make great energy strides, and historically none of these have ever proved out. I cannot imagine why anybody would suppress such information. If one stumbled upon something, for instance, cold fusion, if cold fusion had in fact been viable, it would have been impossible to squelch it or to hide it. So, I am not a conspiracy theorist as far as this kind of thing is concerned.
 
 [01:45:23] Art Bell:  
-I'm not really either, doctor, but I can imagine a motive. I mean, after all, I mean I'm with you. These are not big, nasty oil companies. They're providing us with what we must have. But, if something got in their way, if something threatened their income, I can imagine a motive to slow it up.
+I'm not really either, doctor, but I can imagine a motive. I mean, after all, I mean I'm with you. These are not big, nasty oil companies. They're providing us with what we must have.
+
+[01:45:35] Mark Eberhart:  
+Mm-hmm.
+
+[01:45:35] Art Bell:  
+But, but, but if something got in their way, if something threatened their income, I can imagine a motive to slow it up.
 
 [01:45:49] Mark Eberhart:  
 Sure. Then I have to turn to just basic science, and the fact is that energy is a conserved quantity, and often when you hear these stories, it just they don't conform with the laws of thermodynamics, and so you say they're counter to the laws of science, and I cannot conceive of anything short of something like cold fusion That would supply tremendous amounts of energy that wouldn't be of the form of oil or coal or something like that. So, short of cold fusion, I can't think of something that would work in that way. So, I'm always questioning when somebody says I add this to water and I get energy out. It's not consistent with the laws of science.

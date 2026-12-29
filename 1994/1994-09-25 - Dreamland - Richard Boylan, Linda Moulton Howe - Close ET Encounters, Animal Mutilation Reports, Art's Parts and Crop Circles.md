@@ -515,7 +515,13 @@ Him and his brother. So two people.
 Yeah.
 
 [00:56:00] Art Bell:  
-Wow. I'm sure that you looked carefully at these two. Yeah. How did you judge their credibility to be?
+Wow. I'm sure that you looked carefully at these two.
+
+[00:56:06] Richard Boylan:  
+Yeah.
+
+[00:56:06] Art Bell:  
+How did you judge their credibility to be?
 
 [00:56:10] Richard Boylan:  
 Excellent. This fellow is a highly respected international businessman, interestingly enough, has been over to Europe and particularly Russia and is helping them make the transition to democracy and setting up a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that most experiencers seem to get.
@@ -1006,7 +1012,7 @@ Yes, but I already see that happening now. I noticed with all the people who att
 All right, east of the Rockies, you're on the air with Doctor Boylan. Where are you calling from, please?
 
 [01:42:28] Caller 10:  
-Yeah, sir, I'm calling from Ohio. Listen to WMAN in Mansfield.
+Yes, Art, I'm calling from Ohio, listening to WMAN in Mansfield.
 
 [01:42:32] Art Bell:  
 Yes, sir.
@@ -1014,8 +1020,8 @@ Yes, sir.
 [01:42:33] Caller 10:  
 Yeah. Okay. My question. I have two quick questions for your guest. The first one is: Are the ETs warning of nuclear explosions and Earth shifting on its axis?
 
-[01:42:44] Richard Boylan:  
-There a number of experiencers have been shown scenarios, telepathically shown scenarios of the future. In some of these scenarios, nuclear explosions going off have been featured. Now, what is unclear to this researcher, anyway, is whether the ETs are showing them the absolute future. By golly, that's what's ahead for us, or whether they're showing them the probabilistic future. In other words, if you guys don't clean up your act and start treating each other better, that's what's going to happen. It's not terribly clear which of those is the case. As far as pole shift, I've not seen that specifically shown experiencers in these future forecasts by the ETs, but certainly major geophysical calamities, shakings, land subsidence. It's not clear whether that might be associated with a pole shift or not. So I can't give you a definitive answer on that second part.
+[01:42:46] Richard Boylan:  
+Okay. There- a number of experiencers have been shown scenarios, telepathically shown scenarios of the future. In some of these scenarios, nuclear explosions going off have been featured. Now, what is unclear to this researcher, anyway, is whether the ETs are showing them the absolute future. By golly, that's what's ahead for us, or whether they're showing them the probabilistic future. In other words, if you guys don't clean up your act and start treating each other better, that's what's going to happen. It's not terribly clear which of those is the case. As far as pole shift, I've not seen that specifically shown experiencers in these future forecasts by the ETs, but certainly major geophysical calamities, shakings, land subsidence. It's not clear whether that might be associated with a pole shift or not. So I can't give you a definitive answer on that second part.
 
 [01:43:47] Caller 10:  
 Okay. What, at what point in time do you think we'll see a widespread alien presence on Earth?

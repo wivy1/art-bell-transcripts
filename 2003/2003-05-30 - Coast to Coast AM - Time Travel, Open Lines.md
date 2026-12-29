@@ -1214,7 +1214,13 @@ Oh, isn't that interesting? Isn't that interesting? Because there's something ca
 Yeah, my mind. I felt I was myself in the 1960s visiting the 1990s, but I wasn't. It wasn't flickering. It was just in my hand. I was just looking at each frame.
 
 [01:13:01] Art Bell:  
-Well, you were producing a flicker rate, you see. Yeah. You were actually were. Believe me.
+Well, you were producing a flicker rate, you see.
+
+[01:13:04] Caller 11:  
+Yeah.
+
+[01:13:05] Art Bell:  
+You were actually were. Believe me.
 
 [01:13:06] Caller 11:  
 Yeah, I was. But the thing is that afterwards, I have tried to do this again, and it has not worked.
@@ -3173,7 +3179,13 @@ I think that's what they're trying to measure.
 Well, they're getting readings indicating they're measuring something which seems to coincide with mass occurrences, you know, like nine eleven or other giant things that affect consciousness throughout the world.
 
 [02:43:01] Caller 28 (Jay):  
-Yeah, but I think that they are trying to measure the non physical physically, and that is difficult to do. It is. You can't use a physical yardstick to measure something that's immortal.
+Yeah, but I think that they are trying to measure the non physical physically, and that is difficult to do.
+
+[02:43:09] Art Bell:  
+It is, yeah.
+
+[02:43:09] Caller 28 (Jay):  
+You can't use a physical yardstick to measure something that's immortal.
 
 [02:43:14] Art Bell:  
 Extremely difficult to do, but they may be on to it.

@@ -821,13 +821,19 @@ Good for you.
 I want to let you know, I've been listening to you for about two years and a half, and I'm calling from Reno.
 
 [01:18:25] Art Bell:  
-Reno. KOH. Of course.
+Reno.
+
+[01:18:27] Caller 14:  
+KOH.
+
+[01:18:27] Art Bell:  
+Of course.
 
 [01:18:28] Caller 14:  
 And I have some sad news.
 
 [01:18:30] Art Bell:  
-Oh.
+Uh-oh.
 
 [01:18:31] Caller 14:  
 I'm no longer listening to you, and I'll tell you why.
@@ -1735,10 +1741,10 @@ Well, you're going to see them. There'll be photographs of my cats in there.
 Oh, are they?
 
 [02:16:52] Art Bell:  
-Oh, come on now. Would I write a book with-
+Oh, come on now. Would I write a book without including-
 
 [02:16:53] Caller 24 (Jim):  
-I know. I a lady that lives next door to me. She got about 15 or 20 cats.
+Hey, look, I got a lady that lives next door to me. She got about 15 or 20 cats.
 
 [02:16:58] Art Bell:  
 Yeah.
@@ -2264,13 +2270,13 @@ But you don't learn until you get, say, into your mid-40s or early 50s, where yo
 East of the Rockies, you're on the air.
 
 [02:36:23] Caller 31:  
-Hi, Art. First of all, that young man that called sounds very encouraging, and I'd like to see young people like that in Washington. You know, after they did some heavy reading on, like the CFR and the, you know, trilaterals and that. I like-
+Hi, Art. First of all, that young man that called sounds very encouraging, and I'd like to see young people like that in Washington. You know, after they did some heavy reading on, like the CFR and the, you know, trilateralists and that. I'd like to see him in Washington.
 
 [02:36:39] Art Bell:  
-You want- you actually like to see him go and join the CFR?
+You want- you actually like to see him go and join the CFR, huh?
 
 [02:36:42] Caller 31:  
-No, I- no, no, no, no. You near me. I said I'd like to see him.
+No, I- no, no, no, no. You didn't hear me. I said I'd like to see him read about it.
 
 [02:36:45] Art Bell:  
 Well, maybe after they read about the CFR, they would decide they liked it, and they would. And, and, and one world and one government and one everything sounds good, and they'd like to be part of that. So they go.
@@ -2791,16 +2797,10 @@ Well, that's a good question. But I just always assumed, like in my mother's day
 You mean in the polite old days?
 
 [03:07:11] Caller 39 (Brian):  
-Right?
-
-[03:07:12] Art Bell:  
-And
-
-[03:07:12] Caller 39 (Brian):  
-So it just becomes something that's just- it's-
+Right. And so it's just become something that's just-
 
 [03:07:15] Art Bell:  
-True. These days, should that occur, why, it doesn't even interrupt the chewing,
+It's true. These days, should that occur, why, it doesn't even interrupt the chewing.
 
 [03:07:19] Caller 39 (Brian):  
 Right?

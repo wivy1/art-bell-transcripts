@@ -555,10 +555,10 @@ I'm not sure what you mean by that.
 I mean there's no chance, none, after Fukushima, as bad as it is.
 
 [00:56:47] Andrew Karam:  
-Oh, exactly.
+Oh, okay. I see what you mean.
 
 [00:56:47] Art Bell:  
-What do you mean? Politically, I mean, in terms of what people would say. Let's say they announced a new nuclear plant. I don't know, somewhere near New York City, let's say, or safely away from New York City, but still close. There's no way, Andy. There's no way.
+You- politically, I mean, in terms of what people would say. Let's say they announced a new nuclear plant. I don't know, somewhere near New York City, let's say, or safely away from New York City, but still close. There's no way, Andy. There's no way.
 
 [00:57:05] Andrew Karam:  
 Yeah, it would be a difficult sell, and now the nuclear power industry was really getting excited about the fact that you know even a lot of prominent environmentalists were starting to support nuclear power or at least to test at least.
@@ -1212,13 +1212,13 @@ Not particularly.
 No.
 
 [01:44:11] Andrew Karam:  
-Yeah, it's one of those things where the Dutch enrich uranium and the Japanese do, and the British do, but we trust them. Iran hasn't yet earned our trust.
+Yeah, it's one of those things where the Dutch enrich uranium and the Japanese do, and the British do, but we trust them. Iran hasn't yet learned our trust.
 
 [01:44:21] Art Bell:  
 Uh huh. That's true.
 
 [01:44:22] Andrew Karam:  
-Iran hasn't earned our trust. I should say.
+Or it hasn't earned our trust, I should say.
 
 [01:44:24] Art Bell:  
 There you go. Greg in Alabama, you're on the air with Andy Karam. Hi.

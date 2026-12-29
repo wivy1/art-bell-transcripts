@@ -3656,10 +3656,10 @@ Wonder if he'd hang up on Mel Gibson.
 Well, I don't know if he would or not. No.
 
 [03:20:12] Art Bell:  
-All right, sir.
+All right, sir. Well-
 
 [03:20:12] Caller 29:  
-Well, what he said was that, "Hey, folks, if I talk about this, they'll pull the plug on me."
+What he said was that, "Hey, folks, if I talk about this, they'll pull the plug on me."
 
 [03:20:18] Art Bell:  
 Oh, really?

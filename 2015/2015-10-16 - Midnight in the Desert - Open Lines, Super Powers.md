@@ -1969,7 +1969,13 @@ Sure.
 She's here. My sister-in-law's right here.
 
 [01:48:39] Art Bell:  
-Put her on. Put her on.
+Put her on.
+
+[01:48:39] Caller 27 (Mike):  
+I'll put her on.
+
+[01:48:40] Art Bell:  
+Put her on.
 
 [01:48:42] Caller 27 (Mike's sister-in-law):  
 Hello.

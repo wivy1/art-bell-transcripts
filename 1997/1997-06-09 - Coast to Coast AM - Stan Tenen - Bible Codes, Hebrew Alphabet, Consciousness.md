@@ -493,7 +493,13 @@ All right,
 So like looking at the Grand Canyon.
 
 [00:55:46] Art Bell:  
-Right, right. I understand. So what you're saying then is that the meaning of what you have discovered is that each of us, if we follow this path, can come to enter an altered state. I'm using words that I think my audience will understand. An altered state that will allow us to experience what those who wrote the text experienced.
+Right, right. I understand. So what you're saying then is that the meaning of what you have discovered
+
+[00:55:53] Stan Tenen:  
+Yes.
+
+[00:55:53] Art Bell:  
+Is that each of us, if we follow this path, can come to enter an altered state. I'm using words that I think my audience will understand. An altered state that will allow us to experience what those who wrote the text experienced.
 
 [00:56:13] Stan Tenen:  
 Exactly. And let me even put it in simpler terms. I'm going to age date myself here, but I remember back in the 1960s there were Arthur Murray dance studios all over the country, and they literally would teach you ballroom dancing by having you step in footprints painted on the ballroom floor. Remember that?

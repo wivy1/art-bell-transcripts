@@ -2618,7 +2618,13 @@ Well, they just devalued the yuan, which means they're trying to improve their e
 Well, it's China and Europe, so
 
 [02:01:12] Art Bell:  
-Yeah, yeah, that's right. Oh, that's right. You guys, you know, it's kind of looking like you Brits holding on to the pound was not such a bad idea after all. What do you think?
+Yeah, yeah, that's right. Oh, that's right. You guys, you know, it's kind of looking like you Brits holding on to the pound was not
+
+[02:01:21] Caller 22 (Nicholas):  
+Mm-hmm.
+
+[02:01:21] Art Bell:  
+Such a bad idea after all. What do you think?
 
 [02:01:24] Caller 22 (Nicholas):  
 Well, I was pro-euro when it came out. Now I think I was wrong. So you know, it's like the pound's a good thing. I mean, you've only got to see what happened in Ireland. They had their zombie hotels and stuff. You know, they ended up with I think 15% unemployment. Although it's improved, it's like they've you know made a good you know bed of it. But you know, I think in Greece it's just

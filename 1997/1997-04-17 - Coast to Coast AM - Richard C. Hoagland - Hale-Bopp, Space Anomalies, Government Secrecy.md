@@ -224,7 +224,13 @@ Including Bill Clinton having problems with his knees, including the Old Navy bu
 I do because I fielded so many of the responses that came in after that. Yeah, so did we. Hundreds and hundreds of responses, and they ranged, by the way, from split down the middle, about fifty-fifty. I would say people who said, "Yes, you know, I called that number and I got a back door by hitting the asterisks pound sign or whatever, and I got a message," to people who went into the store and were apparently taken seriously, and then I would say there was another half who, when they approached the you know the store owner, got a response like, "Oh no, here comes another one," or something to that effect. And so it was a great mixed response. But I was shocked because frankly, you couldn't see me when you came out with this Old Navy store business. I was sitting here shaking my head, going, "Oh, Richard, what are we doing? What are we doing?" And yet it came back mixed. And so there I was shaking my head at the responses, going, "What the hell? What is going on?"
 
 [00:28:24] Richard C. Hoagland:  
-Yeah. Well, the way you bury a signal is to mix it in with noise. A signal is only a signal if you recognize it is a signal. If you're communicating in code, that's why codes exist. Art, during World War II, in an effort to foil the Japanese, the U.S. government, the army hired Navajo code talkers. Right. And because Navajo is not exactly a household language in Japan, our codes, unlike the Japanese code and unlike the Enigma code of the Germans, remained unbroken throughout the war.
+Yeah. Well, the way you bury a signal is to mix it in with noise. A signal is only a signal if you recognize it is a signal. If you're communicating in code, that's why codes exist. Art, during World War II, in an effort to foil the Japanese, the U.S. government, the army hired Navajo code talkers.
+
+[00:28:49] Art Bell:  
+Right.
+
+[00:28:50] Richard C. Hoagland:  
+And because Navajo is not exactly a household language in Japan, our codes, unlike the Japanese code and unlike the Enigma code of the Germans, remained unbroken throughout the war.
 
 [00:29:04] Art Bell:  
 By the way, Richard, we are now on KTNN. It's a radio station in Window Rock, Arizona, of 50,000 watts on 660. Right, right. It's right in the middle of the Navajo capital.

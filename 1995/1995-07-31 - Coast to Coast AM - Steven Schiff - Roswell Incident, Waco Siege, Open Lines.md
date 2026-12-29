@@ -253,10 +253,16 @@ Did the Journal contact your office or talk to you prior to the article?
 No, they got it from the press release, and, and the -
 
 [00:19:42] Art Bell:  
-Gee. Same press release.
+Gee.
+
+[00:19:43] Steven Schiff:  
+Well, really, this is a quote.
+
+[00:19:43] Art Bell:  
+Same, same press release.
 
 [00:19:45] Steven Schiff:  
-I'm going to take an extra second, if you don't mind, just read this to you.
+I'm, I'm going to take an extra second, if you don't mind, just read this to you.
 
 [00:19:47] Art Bell:  
 No, no, go ahead.

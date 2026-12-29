@@ -500,13 +500,19 @@ Well, that would be a fair assessment in some quarters. However, I think, frankl
 Well, they have been, of course. When did you actually receive the device known as the transcapacitor?
 
 [00:53:54] Jack Shulman:  
-Well, it wasn't given to us as a device. What happened is, after a period of time during which I had very bluntly stated to the consultant that I was disinterested in pursuing any course of investigation, in other words, cough up something physical or go away. Produce something that would, in fact, entice me into believing that this was anything more than just hearsay.
+Well, it wasn't given to us as a device. What happened is, after a period of time during which I had very bluntly stated to the consultant that I was disinterested in pursuing any course of investigation-
+
+[00:54:09] Art Bell:  
+In other words, cough up something physical or go away.
+
+[00:54:12] Jack Shulman:  
+Yeah. Produce something that would, in fact, entice me into believing that this was anything more than just hearsay.
 
 [00:54:16] Art Bell:  
-Of course.
+Of course. Of course.
 
 [00:54:17] Jack Shulman:  
-Of course. He came back to us with a very succinct sampling of materials that were from an outside source, whom he described as a genuine and very, very careful pack rat. I think you know what I mean by a pack rat-one of those people who accumulates just about anything and everything around them and keeps them in his home or her home.
+He came back to us with a very succinct sampling of materials that were from an outside source, whom he described as a genuine and very, very careful pack rat. I think you know what I mean by a pack rat-one of those people who accumulates just about anything and everything around them and keeps them in his home or her home.
 
 [00:54:38] Art Bell:  
 I'm one of them, so I know.

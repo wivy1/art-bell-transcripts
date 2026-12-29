@@ -3172,7 +3172,13 @@ Well, yeah, and again, if there was, if there was, I mean, if there's anything t
 Yeah.
 
 [03:13:43] Jimmy Chunga:  
-You know, we're very, very critical of our own work. We're far more critical than you guys are of our work. Right. And if we felt it was necessary to use one of those shields, we definitely would. But we just don't find it necessary.
+You know, we're very, very critical of our own work. We're far more critical than you guys are of our work.
+
+[03:13:49] Art Bell:  
+Right.
+
+[03:13:49] Jimmy Chunga:  
+And if we felt it was necessary to use one of those shields, we definitely would. But we just don't find it necessary.
 
 [03:13:56] Art Bell:  
 Well, I can see it could be done as sort of a safety factor, but again, having listened to what we heard tonight, there was no way that was radio. No way. You're on the air, Dark Matter with GIS. Hi.

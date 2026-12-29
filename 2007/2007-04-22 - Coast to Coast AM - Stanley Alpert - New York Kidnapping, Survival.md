@@ -457,10 +457,28 @@ It is wonderful.
 Anyways, let's get to what I want to talk about. You know I don't know if you follow sports at all, but there's this guy Gary Sheffield for the Detroit Tigers, and he's been playing awful lately. And I'm beginning to think maybe like something, some person put some voodoo on him, or voodoo hex, or even maybe an alien took over his body because he's playing like unbelievably bad. Like he's never played this bad. He's been playing good his whole career. He gets to Detroit now. He's god awful.
 
 [00:37:11] Art Bell:  
-Yeah, you know a lot of baseball players, as you well know, go into slumps, and they're very, very superstitious. Yeah. Now I guess the fans are too.
+Yeah.
+
+[00:37:11] Caller 10 (Hector):  
+God awful.
+
+[00:37:12] Art Bell:  
+You know a lot of baseball players, as you well know, go into slumps, and they're very, very superstitious.
+
+[00:37:19] Caller 10 (Hector):  
+Yeah.
+
+[00:37:19] Art Bell:  
+Now I guess the fans are too.
 
 [00:37:22] Caller 10 (Hector):  
-Yeah. One more thing, Art. If you're ever in town, I'd like to have you over for a beer. Take care. Bye.
+Yeah. One more thing, Art?
+
+[00:37:23] Art Bell:  
+Yeah.
+
+[00:37:23] Caller 10 (Hector):  
+If you're ever in town, I'd like to have you over for a beer. Take care. Bye.
 
 [00:37:29] Art Bell:  
 All right. You take care, and thank you very much. Very, very, very superstitious, you know. If you get something and you have a very, very good game, no matter what position you play, you're liable to keep it exactly the same. It turns into a compulsion. In fact, wearing the same everything that sort of thing. Wild card line, you're on the air.

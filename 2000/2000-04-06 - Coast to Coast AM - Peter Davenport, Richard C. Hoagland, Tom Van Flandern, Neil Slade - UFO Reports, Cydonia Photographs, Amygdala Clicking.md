@@ -791,10 +791,10 @@ Yeah.
 Good 911 center. So, you saw two objects, cylindrical like flying saucers, right?
 
 [00:28:45] Caller 9 (Bosco):  
-Yes, sir.
+Yes, sir. Mm hmm.
 
 [00:28:46] Art Bell:  
-Mm hmm. In Dallas earlier today.
+In Dallas earlier today.
 
 [00:28:49] Caller 9 (Bosco):  
 Yes, sir.
@@ -1477,10 +1477,10 @@ I'm right with you.
 All right. So it was more than one brain.
 
 [01:10:59] Neil Slade:  
-Yes, absolutely. Amygdala being the switch that is, it's like the light switch on your wall, and when you mentally click this switch forward, it sends energy from the inner part and the lower parts of your brain, shunts the energy forward to the forward part of the brain.
+Yes, absolutely. Amygdala being the switch that is, it's like the light switch on your wall, and when you mentally click this switch forward, it sends energy from the inner part and the lower parts of your brain, shunts the energy forward to the forward part of the brain. Okay?
 
-[01:11:19] Art Bell:  
-Okay. Yes.
+[01:11:20] Art Bell:  
+Yes.
 
 [01:11:21] Neil Slade:  
 Now I'll ask you and your listeners this: Have you ever heard a sound inside your head that sounded real, but you knew it was inside your own head?
@@ -1896,11 +1896,11 @@ No.
 [01:38:09] Neil Slade:  
 Let me explain that to you. Since I'm a musician, okay, I'm very familiar with this. Let's say you have two strings, like two violin strings or two piano strings, two guitar strings.
 
-[01:38:20] Art Bell:  
-Sure.
+[01:38:19] Art Bell:  
+Sure. Sure.
 
 [01:38:21] Neil Slade:  
-Sure. Both perfectly still, okay, but they're in proximity to each other.
+Both perfectly still, okay, but they're in proximity to each other.
 
 [01:38:27] Art Bell:  
 Right.

@@ -218,7 +218,13 @@ Yeah. Don't, yeah, that's right.
 So it's not at M13, but it is past several hundred stars. Now that means several hundred suns with the possibility of planets around those suns, getting more and more likely as we discover more planets around more stars, right?
 
 [00:11:11] Seth Shostak:  
-Right. That's true. That stars do have planets. We know that now, and as you point out, more and more of them are found to have planets. But those stars are not in the direction in which this beam was pointed. Keep that in mind.
+That's true that stars do have planets. We know that now, and as you point out, more and more of them are found to have planets. But-
+
+[00:11:18] Art Bell:  
+But?
+
+[00:11:18] Seth Shostak:  
+Those, those stars are not in the direction in which this beam was pointed. Keep that in mind.
 
 [00:11:23] Art Bell:  
 Okay.

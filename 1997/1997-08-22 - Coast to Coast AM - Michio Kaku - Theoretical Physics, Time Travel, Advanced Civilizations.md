@@ -1682,8 +1682,8 @@ I was wondering what were your thoughts on the possibilities of the transporter 
 [02:48:31] Art Bell:  
 Oh yes.
 
-[02:48:33] Michio Kaku:  
-Everyone I've ever talked to thinks that warp drive is impossible, but the transporter is within realm of possibility.
+[02:48:32] Michio Kaku:  
+Okay. Everyone I've ever talked to thinks that warp drive is impossible, but the transporter is within realm of possibility.
 
 [02:48:42] Art Bell:  
 I've heard IBM is working on such as

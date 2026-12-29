@@ -87,7 +87,13 @@ Of course, I. Now, fortunately, of course, I remember that. You know, it's the i
 I was just wondering. I hadn't heard anything else, and I was wondering if you figured out what had happened.
 
 [00:17:21] Art Bell:  
-No, of course not. Well, no. We figured out a couple of things. For one, according to the company that was maintaining the satellite that went bonkers, the satellite at that very instant began to tumble in space. Now, when that occurs, of course, you lose lock. In other words, baby, you're off the air. When the antenna begins to turn, you're suddenly just off the air. Now, it was at least, at the very least, highly coincidental that right in the middle of that fellow screaming bloody murder about Area 51, that the satellite just, you know, satellites just rarely tumble in space, but it chose that exact second to do it, and that's no lie.
+No, of course not. Well -
+
+[00:17:23] Caller 2 (Joe):  
+No?
+
+[00:17:23] Art Bell:  
+We figured out a couple of things. For one, according to the company that was maintaining the satellite that went bonkers, the satellite at that very instant began to tumble in space. Now, when that occurs, of course, you lose lock. In other words, baby, you're off the air. When the antenna begins to turn, you're suddenly just off the air. Now, it was at least, at the very least, highly coincidental that right in the middle of that fellow screaming bloody murder about Area 51, that the satellite just, you know, satellites just rarely tumble in space, but it chose that exact second to do it, and that's no lie.
 
 [00:18:11] Caller 2 (Joe):  
 Well, that's interesting.
@@ -254,7 +260,13 @@ There's a lot fishy about it.
 Okay, now there's the story. I don't even know if you posted it or Lex posted it or George, but it's about and it's an old story from Alex Jones' website about bombs going off in Building Number Seven. I don't know if you've read it, but it is an old story. And firemen don't lie, and a lot of firemen were told to leave and not come back to that building when they started asking questions.
 
 [00:31:14] Art Bell:  
-I read the story. I read the story, Kathy.
+I read the story.
+
+[00:31:14] Caller 8 (Kathy):  
+Hundreds of them.
+
+[00:31:15] Art Bell:  
+I read the story, Kathy.
 
 [00:31:16] Caller 8 (Kathy):  
 Yeah.
@@ -266,10 +278,22 @@ Okay, I read it.
 I know.
 
 [00:31:19] Art Bell:  
-And he thought he heard bombs going off in Building Seven. Now that's very different than having seen them,
+And he thought he heard bombs going off -
+
+[00:31:22] Caller 8 (Kathy):  
+He thought.
+
+[00:31:22] Art Bell:  
+- in Building Seven. Now that's very different than having seen them -
 
 [00:31:26] Caller 8 (Kathy):  
-Yeah, or something like that. Art from people having tapes of those first hours and days, how the news changed and how the news came out, and how it was hushed about the pancake explosion, and how fast they got rid of all that steel, and how it went to Asia, and how it was used very quickly for stainless steel sinks, how pieces of people's bodies went over to the island across in Staten Island. And now finding pieces of it and going into forensics. Now, Art, something is very wrong, and you say that our government would not be behind 3,000 people. Art!
+Yeah, but -
+
+[00:31:26] Art Bell:  
+- or something like that.
+
+[00:31:27] Caller 8 (Kathy):  
+Art, Art, from people having tapes of those first hours and days, how the news changed and how the news came out, and how it was hushed about the pancake explosion, and how fast they got rid of all that steel, and how it went to Asia, and how it was used very quickly for stainless steel sinks, how pieces of people's bodies went over to the island across in Staten Island. And now finding pieces of it and going into forensics. Now, Art, something is very wrong, and you say that our government would not be behind 3,000 people. Art!
 
 [00:32:02] Art Bell:  
 That's right. That's-
@@ -604,10 +628,10 @@ All right, Colm. The hour's up. That's it. Boy, it went that fast. Colm, thank y
 Well, thank you so much, Art. It's great to connect with you again.
 
 [01:18:55] Art Bell:  
-We'll have to have you back for a whole show.
+We'll have to have you back for a whole show. I could do a whole show plus with you.
 
 [01:18:57] Colm Kelleher:  
-I - yeah, I'd love to. Plus with you.
+Yeah, I'd love to, actually. I'd love to.
 
 [01:18:58] Art Bell:  
 All right, we'll do that. Colm, thank you. Good night. And George, you're coming up next.
@@ -1250,7 +1274,13 @@ All right, Stanley in New York, your turn with George Knapp.
 Yeah. Good morning, George, and good morning, Art. I was curious in terms of percentage wise, and by the way, as far as people eventually coming out with stories, they will reach their well inevitable death on deathbeds, and maybe then we'll be able to get deathbed confessions from people who have worked who have nothing to lose anymore. At that point, so that's maybe when we'll really get some great insight information. But up until then, what percentage possibility would you say that this is simply a matter of human beings having great creative minds and things happening optically to their eyes, to their minds, to the connection, and that there is virtually nothing going on in terms of percentage? Is there a chance that absolutely nothing extraterrestrial is going on? It's a figment of our imagination.
 
 [02:29:24] Art Bell:  
-All right, that's actually a pretty yeah. That's a good question. All right, George.
+All right, that's actually a pretty -
+
+[02:29:25] Caller 20 (Stanley):  
+I'll listen off the air.
+
+[02:29:26] Art Bell:  
+Yeah, that's a good question. All right, George.
 
 [02:29:28] George Knapp:  
 Well, I would say 90 to 95% is the term that most serious researchers would use to say how many can be explained away through prosaic means: clouds, planets, planes, weather balloons, whatever. And in fact, when I went to Russia over there, the back in the early '90s, the Russian files that I accessed, their military conducted a 10-year nationwide study, tens of thousands of cases. They reached the same sort of conclusion that 90 to 95% could be explained. As I said a couple of minutes ago, it's that other 5 to 10% that's interesting. And how many do you need? I mean, one would be enough. There's there are some very good cases that cannot be explained away. There are some very good ones that have been well documented, and where physical effects and radar sightings and film and things of that sort that exist that are not in the imagination.
@@ -1271,7 +1301,13 @@ Hi, good morning, George and Art.
 Morning.
 
 [02:31:00] Caller 21 (Paul):  
-I have been listening for years in hopes of hearing a story like mine, and I haven't yet. Real short. We were on the beach, and me and my ex-wife, and we were stalked by a flying saucer. It was a short distance off the water, and it was matching our direction and our speed, and whichever way we turned, it matched it just instantly. And I had I was a law enforcement officer at the time, and I had really good instincts, and I had a good sense of fear, and I really felt at that point that we were going to be abducted, and I sensed a real evil. We hid for a while, and it eventually took off. But I tell you, it was one of the most frightening experiences for me and her, and I haven't heard a story like that. I've heard of abduction stories, but I've never heard of near abduction stories. And also, I there was seemed to be a real strong psychic connection at that point in time, just a real deep fear and a real connection that I've never had, you know, since. And I was wondering if there was any other stories that are or something else that like that because I like.
+I have been listening for years in hopes of hearing a story like mine, and I haven't yet. Real short. We were on the beach, and me and my ex-wife, and we were stalked by a flying saucer. It was a short distance off the water, and it was matching our direction and our speed, and whichever way we turned, it matched it just instantly. And I had I was a law enforcement officer at the time, and I had really good instincts, and I had a good sense of fear, and I really felt at that point that we were going to be abducted, and I sensed a real evil. We hid for a while, and it eventually took off. But I tell you, it was one of the most frightening experiences for me and her, and I haven't heard a story like that. I've heard of abduction stories, but I've never heard of near abduction stories. And also, I there was seemed to be a real strong psychic connection at that point in time, just a real deep fear and a real connection that I've never had, you know, since. And I was wondering if there was any other stories that are or something else that like that because I -
+
+[02:32:19] Art Bell:  
+Okay.
+
+[02:32:19] Caller 21 (Paul):  
+I like -
 
 [02:32:21] Art Bell:  
 All right, all right. Have you heard of any UFOs? Actually, I have. I've had calls, George, from people who have told me that story that they've been they've had their speeds and directions and turns matched by UFOs.

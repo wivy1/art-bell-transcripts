@@ -682,10 +682,16 @@ Dave?
 Yes.
 
 [00:32:28] Art Bell:  
-Okay. All right.
+Okay, Dave.
 
 [00:32:29] Caller 7 (Dave):  
-And we were up camping in White Pines, up at the northern end of Illinois. Right. And we had just finished a late dinner, and we were sitting around a roaring campfire. Starting to get cool out. And we decided to do what most people do around a campfire: see if we could drum up a few ghost stories. Okay. So we're sitting around, and everybody's trying to think, and all of a sudden, there's a rustling behind us in the dark, in the trees and such, and we look over, and out comes this little black cat.
+All right. And we were up camping in White Pines, up at the northern end of Illinois.
+
+[00:32:35] Art Bell:  
+Right.
+
+[00:32:36] Caller 7 (Dave):  
+And we had just finished a late dinner, and we were sitting around a roaring campfire. Starting to get cool out. And we decided to do what most people do around a campfire: see if we could drum up a few ghost stories. Okay. So we're sitting around, and everybody's trying to think, and all of a sudden, there's a rustling behind us in the dark, in the trees and such, and we look over, and out comes this little black cat.
 
 [00:33:05] Art Bell:  
 Yes.

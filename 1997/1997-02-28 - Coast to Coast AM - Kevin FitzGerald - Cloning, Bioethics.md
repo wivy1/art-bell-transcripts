@@ -988,16 +988,22 @@ In the follow-up book, only at this point, I believe, to Jurassic Park, it was c
 Right. I read the book.
 
 [01:46:31] Art Bell:  
-Oh, you read the book.
+Oh, you read the book. Oh, okay.
 
 [01:46:32] Kevin FitzGerald:  
 Oh, yeah. Oh, sure.
 
 [01:46:33] Art Bell:  
-Great.
+Great, great.
 
 [01:46:33] Kevin FitzGerald:  
-I read the book. Great. I love that science fiction stuff, but and that that whole idea of the chaos theory and how it interacts with all this, but I mean it is interesting in one sense because I think for the human species in particular, our evolution has you know our sort of natural evolution or our physiological evolution has in many ways been overtaken by our cultural evolution, and so if you think about this, yeah, we could be losing a richness as cultures disappear as they interact. On the other hand, we could also gain a richness through this kind of global communication if cultures are not lost but are shared and if diversity is something which is then made available for many people to at least be exposed to, so that people in Japan are much more exposed to the way of life here, and we are much more exposed to the way of life in Ecuador and Ecuadorians, to people in Kenya and that sort of thing. I mean that may actually increase our richness and increase our diversity.
+I read the book.
+
+[01:46:34] Art Bell:  
+Great.
+
+[01:46:35] Kevin FitzGerald:  
+I love that science fiction stuff, but and that that whole idea of the chaos theory and how it interacts with all this, but I mean it is interesting in one sense because I think for the human species in particular, our evolution has you know our sort of natural evolution or our physiological evolution has in many ways been overtaken by our cultural evolution, and so if you think about this, yeah, we could be losing a richness as cultures disappear as they interact. On the other hand, we could also gain a richness through this kind of global communication if cultures are not lost but are shared and if diversity is something which is then made available for many people to at least be exposed to, so that people in Japan are much more exposed to the way of life here, and we are much more exposed to the way of life in Ecuador and Ecuadorians, to people in Kenya and that sort of thing. I mean that may actually increase our richness and increase our diversity.
 
 [01:47:48] Art Bell:  
 But we may not have the answer to that in our lifetime. Certainly,

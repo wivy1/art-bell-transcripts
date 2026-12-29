@@ -2659,10 +2659,10 @@ And I guess my feelings are is that our society's changed so much in the past, y
 Yeah. Well, I agree with that. It's no single. It is no single thing, but something is drastically, drastically changed, and it may be a you know many, many things.
 
 [02:28:41] Caller 35 (Bob):  
-Yeah. You know, I think a lot of it's to do with the, oh, we're not allowed as parents to discipline our children the way we used to, back then. Yeah.
+Yeah. You know, I think a lot of it's to do with the, oh, we're not allowed as parents to discipline our children the way we used to, back then.
 
 [02:28:50] Art Bell:  
-I get arrested now.
+Yeah. Might get arrested now.
 
 [02:28:51] Caller 35 (Bob):  
 Yeah. Or your kids taken away from you.

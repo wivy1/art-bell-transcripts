@@ -146,7 +146,13 @@ I do.
 How did you become involved with James?
 
 [00:09:10] Russ:  
-How did I become involved with James? I heard his interview on the Art Bell program about three years ago, three, four years ago.
+How did I become involved with James? I heard his interview on the Art Bell program.
+
+[00:09:15] Art Bell:  
+Ah.
+
+[00:09:15] Russ:  
+About three years ago, three, four years ago.
 
 [00:09:17] Art Bell:  
 Right?
@@ -251,7 +257,7 @@ Any supposition about why such an object would be interested in the largest moun
 Well, I think the lava lends credence to the fact that there's underground lava tubes and lava caves and places for things to happen underground. That's your best place to hide from inquiring eyes.
 
 [00:14:38] Art Bell:  
-Have you been at all curious enough to perhaps take a trip up the mountain and start looking?
+Mm-hmm. Have you been at all curious enough to perhaps take a trip up the mountain and start looking?
 
 [00:14:46] Russell:  
 We traversed the mountain on the way there and on the way back on the back dirt roads and stuff. And it you know very rugged area, very rugged area up there. And the videos that James has of lights on the mountain,
@@ -551,7 +557,13 @@ And be sure and include me.
 Absolutely. We're trying to set up live cam monitoring up there to move a database forward on you know the level of activity.
 
 [00:34:53] Art Bell:  
-Now that absolutely makes sense. Get a webcam up there, absolutely, or something. Yeah, absolutely. Although it's very difficult seeing these things at night with a webcam, and the kind of resolution you need is pretty heavy duty compared to what the eye is capable of.
+Now that absolutely makes sense. Get a webcam up there.
+
+[00:34:58] Steve Moreno:  
+Absolutely.
+
+[00:34:58] Art Bell:  
+Or something. Yeah, absolutely. Although it's very difficult seeing these things at night with a webcam, and the kind of resolution you need is pretty heavy duty compared to what the eye is capable of.
 
 [00:35:14] Steve Moreno:  
 That's true, but we've really discovered there's some new systems out now that are pretty cost effective, and we're just looking for some funding. You know, $5,000 can set us up up there, and we're trying to fund it out of pocket if necessary. We have some interest from Orange County MUFON; they may help to fund us. They want to see something initially set up up there. So, we've got tracking systems and monitoring systems. We're trying to set up an independent small booth that would monitor not only just the video capture, but also other elements like possibly ionic content in the air, other elements that could be related to plasma anomalies up there.

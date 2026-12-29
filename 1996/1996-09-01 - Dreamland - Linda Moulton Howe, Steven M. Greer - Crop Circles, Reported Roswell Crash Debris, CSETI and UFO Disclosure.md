@@ -74,7 +74,13 @@ Well, nobody that I've talked to, but I mean, we haven't done an extensive searc
 Did anybody in the lab have any ideas what it might have been made to do?
 
 [00:04:35] Larry Callis (recording):  
-No, but as I say, I haven't really talked to that many people because, really, I mean, this was not part of our you know our original agreement. I mean, we just sort of noticed this and decided to take a look at it. But
+No, but as I say, I haven't really talked to that many people because, really, I mean, this was not part of our you know our original agreement. I mean, we just sort of noticed this and decided to take a look at it.
+
+[00:04:48] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:04:48] Larry Callis (recording):  
+But-
 
 [00:04:50] Linda Moulton Howe (recording):  
 Well, it becomes relevant to a certain degree now that we've got pieces of bismuth and magnesium about 20 to 25 layers of 1 to 4 microns, ranging up to 100 to 200 microns. The magnesium layer is thicker, and the bismuth is very thin, and it alternates in the pieces that we've got.
@@ -92,7 +98,7 @@ So the materials in what they have at the museum are not quite as exotic with re
 Yeah, we're back.
 
 [00:06:28] Art Bell:  
-Boil, boil, boil, boy.
+Boy, oh boy, oh boy, oh boy.
 
 [00:06:30] Linda Moulton Howe:  
 Yeah, we're back to construction again, and it as he's pointing out, we may never be able to separate something out in terms of extraterrestrial versus terrestrial in terms of isotopes and elements. We could be dealing with an intelligence that's using elements from our own planet to construct things we don't know, but if we are up against construction that is unusual, and I'm going to be doing more research on this thin layered metallic structure, see what more I can find out. We may come into this from another angle that the structure of these things may have a similarity that is going to point us in the direction of function. Perhaps they are different elements. There's copper and silver in one. There's bismuth and magnesium in ours with a little lead. So they're not the same elements, but we're still at that alternating layers, and they're only microns thick.
@@ -149,16 +155,22 @@ Yes. The first two to appear, one is a little smaller than the other. The larger
 And so now the question is, what are these objects? And if they are the objects that have been making the formations for the last seven, eight, nine, maybe ten years, in fact, are they someone's technology, or are they in fact some kind of non-human intelligence interaction with these formations?
 
 [00:12:25] Colin Andrews (recording):  
-Well, that that's right. I mean, I think if we can confirm fairly urgently, fairly soon, the authenticity of this footage, this is going to open up a huge can of worms because I have already established that there was a major NATO military exercise in that area that night. There was a military presence that general area that night? And of course, people are already beginning to wonder. Well, you know, are these spheres some part of our technology? And are the military directly involved? Well, if they are, there's something here new for us all, for sure. Right. Right.
+Well, that that's right. I mean, I think if we can confirm fairly urgently, fairly soon, the authenticity of this footage, this is going to open up a huge can of worms because I have already established that there was a major NATO military exercise in that area that night. There was a military presence that general area that night? And of course, people are already beginning to wonder. Well, you know, are these spheres some part of our technology? And are the military directly involved? Well, if they are, there's something here new for us all, for sure.
 
-[00:13:03] Linda Moulton Howe (recording):  
-Advanced technology, regardless of whether it's human made or other intelligence made.
+[00:13:02] Linda Moulton Howe (recording):  
+Right. Right. Advanced technology, regardless of whether it's human made
+
+[00:13:06] Colin Andrews (recording):  
+Yeah.
+
+[00:13:07] Linda Moulton Howe (recording):  
+Or other intelligence made.
 
 [00:13:09] Colin Andrews (recording):  
-That's right. I have engaged an agency in England at a personal cost to investigate the cameraman, and I'm saying that publicly, of course, for the first time. But I think that's a responsible thing to do. And beyond that, you know, I would want to engage the very best people in the world to analyze this footage, as far as the man is concerned, I think we need to be a little more satisfied as to what motive might be and what he's up to, basically. Well,
+That's right. I have engaged an agency in England at a personal cost to investigate the cameraman, and I'm saying that publicly, of course, for the first time. But I think that's a responsible thing to do. And beyond that, you know, I would want to engage the very best people in the world to analyze this footage, as far as the man is concerned, I think we need to be a little more satisfied as to what motive might be and what he's up to, basically.
 
-[00:13:38] Linda Moulton Howe (recording):  
-Is it true that he is a student registered at Nottingham University?
+[00:13:37] Linda Moulton Howe (recording):  
+Well, is it true that he is a student registered at Nottingham University?
 
 [00:13:43] Colin Andrews (recording):  
 No, it is true that he was a student at Nottingham University, but that is not where he is now. He is a man that has studied American studies, and he is a man that has certainly some very good contacts in the television and video business. But having had a discussion with him and listened to his case as to why he was there, he has been totally shocked by what has happened. He also tells me that there were a number of military people leaving the area, it looked as if they were map reading on a map reading exercise, and that actually is not that unusual in that part of the country. It's a military area, but the last person to leave this particular team of military personnel looked at him as as they passed and said, "Did you get what you came for?" That could mean almost anything, of course. It alarmed him to because he is of the opinion that they observed or might have been part of in some way what was going on in the field and knew that he had filmed it.
@@ -236,7 +248,7 @@ But I can tell you that they would come with a full Secret Service detail, et ce
 All right, let me stop you for one second. There, there is a new NBC series coming up this fall called Dark Skies.
 
 [00:29:16] Steven M. Greer:  
-Yes, I think.
+Yes, I've seen previews.
 
 [00:29:17] Art Bell:  
 Matter of fact, I'm going to be advertising it. I've seen the two-hour first episode because we're dealing directly with NBC, and I will only say this to you: it is contended, and this is really nothing new, that there is a group, a subgroup below our federal government, of the highest levels of it, that has been controlling this kind of information for years and years and years. Is that roughly what you contend? That's what it sounds like.
@@ -272,13 +284,25 @@ That's Correct. And we are doing that deliberately. And I will say to you that t
 19\. All right, let's say I'm one of those people, Doctor, and I said, "You look, I signed a secrecy agreement. How would you appeal to me and say there's a higher reason for you to come forward?"
 
 [00:37:17] Steven M. Greer:  
-Well, we have found we haven't had to do that once they understand that we have a credible strategy in place to make good use of their information. Now, let me just say that no one has really voiced that concern because they realize that action is not going to be taken against a couple of dozen heroes of our country and of other countries. In other words, they come out all at once. Yeah, safety. They're not that concerned about
+Well, we have found we haven't had to do that once they understand that we have a credible strategy in place to make good use of their information. Now, let me just say that no one has really voiced that concern because they realize that action is not going to be taken against a couple of dozen heroes of our country and of other countries.
+
+[00:37:36] Art Bell:  
+In other words, safe-
+
+[00:37:36] Steven M. Greer:  
+When they come out all at once.
+
+[00:37:37] Art Bell:  
+Yeah, safe- safety in-
+
+[00:37:38] Steven M. Greer:  
+They're not that concerned about-
 
 [00:37:39] Art Bell:  
 Safety in numbers.
 
 [00:37:41] Steven M. Greer:  
-They're safety in numbers, but the other thing is that most of these people have realized a long time ago that the justification for this type of program ended some time ago, and certainly it ended with the determination of the Cold War. And what we have advised the White House, and what we have advised other national security leaders in this country and elsewhere, is that with the end of the Cold War, the rationale for many of these deep black projects has ended, and that it is essential that we move in the direction of a certain type of glasnost within our own system on this and other related subjects, and the implications are not hard for these people to understand. That the technology, for example, related to these extraterrestrial devices, would obviate the need to continue to use polluting sources of energy. Well, I mean, quite frankly, to to quote from Al Gore's book title, "Earth is in the balance." Here we're talking about whether or not we're going to have a sustainable civilization on this planet.
+There's safety in numbers, but the other thing is that most of these people have realized a long time ago that the justification for this type of program ended some time ago, and certainly it ended with the determination of the Cold War. And what we have advised the White House, and what we have advised other national security leaders in this country and elsewhere, is that with the end of the Cold War, the rationale for many of these deep black projects has ended, and that it is essential that we move in the direction of a certain type of glasnost within our own system on this and other related subjects, and the implications are not hard for these people to understand. That the technology, for example, related to these extraterrestrial devices, would obviate the need to continue to use polluting sources of energy. Well, I mean, quite frankly, to to quote from Al Gore's book title, "Earth is in the balance." Here we're talking about whether or not we're going to have a sustainable civilization on this planet.
 
 [00:38:42] Art Bell:  
 All right, doctor, you've got to hold it right there. We're at the bottom of the hour. Stand by. We'll be right back to you. CSETI's Steven Greer, Doctor Steven Greer, back. This is Dreamland.
@@ -454,10 +478,16 @@ Okay, but let's go with that and let's say it's Memorex and let's say there is a
 Look, doctor, that means that we're dealing with a group that, for whatever their motivations, if certainly if they're willing to go to these lengths to mislead us with regard to the intentions of them, then we're dealing with a group that isn't about to say, "Project Starlight, O.G., we give up. You're right. We're going to have to tell you all the secrets." I mean, this is this is a Nazi-like group.
 
 [01:07:15] Steven M. Greer:  
-Well, I wouldn't. I don't want to characterize these activities except to say that extraordinary things have been done. Let me give you. There's a man that I'm working with who's a very senior and respected military person, has been involved in various special access projects, and his what he what I'm about to tell you has been corroborated corroborated by three or four other people, and that is that the technology exists and has existed for quite some time. And if this is off the shelf technology that can fit into a helicopter, into a panel truck, and on an antenna in a city, where if they want to target you or anyone in your building with an experience, you'll have it. You'll think it's real, and you'll pass a lie detector test. In fact, what I was told is that if they wanted you to have a personal conversation with your personal God, you would have it, and you would believe it was real, and you would pass a lie detector test. It was real that it is that good and that seamless. And all I'm saying is that we have to be very careful about these sort of subjective experiences people report, taking that extrapolated it onto the genuine extraterrestrial phenomenon, and then making all kinds of sweeping xenophobic and fearsome conclusions and fantasies around it. We have to be very, very careful that we do not become mouthpieces of disinformation and deception. And I, to what end, to what
+Well, I wouldn't. I don't want to characterize these activities except to say that extraordinary things have been done. Let me give you. There's a man that I'm working with who's a very senior and respected military person, has been involved in various special access projects, and his what he what I'm about to tell you has been corroborated corroborated by three or four other people, and that is that the technology exists and has existed for quite some time. And if this is off the shelf technology that can fit into a helicopter, into a panel truck, and on an antenna in a city, where if they want to target you or anyone in your building with an experience, you'll have it. You'll think it's real, and you'll pass a lie detector test. In fact, what I was told is that if they wanted you to have a personal conversation with your personal God, you would have it, and you would believe it was real, and you would pass a lie detector test. It was real that it is that good and that seamless. And all I'm saying is that we have to be very careful about these sort of subjective experiences people report, taking that extrapolated it onto the genuine extraterrestrial phenomenon, and then making all kinds of sweeping xenophobic and fearsome conclusions and fantasies around it. We have to be very, very careful that we do not become mouthpieces of disinformation and deception. And I, I honestly haven't-
 
-[01:08:36] Art Bell:  
-End, Doctor? To what end would they be doing this?
+[01:08:35] Art Bell:  
+To what end? To what end, Doctor?
+
+[01:08:37] Steven M. Greer:  
+Yes.
+
+[01:08:37] Art Bell:  
+To what end would they be doing this?
 
 [01:08:40] Steven M. Greer:  
 Well, it serves a very good end. Number one, so many of these stories seem so preposterous on on the front of on on just prima facie basis that most scientists won't even consider the subject matter because it has that kind of profound turning off effect. Number two, and I think this is more important, is that this kind of virulent disinformation that's very frightening and very xenophobic has the intended effect of causing people to have one of two responses to this: one is to be turned off by it and leave it alone, or two, is to believe, sort of a meta story here that somehow we need this covert entity to fight a secret war with these extraterrestrials. And to this end, I would say that what Eisenhower said was true: his last speech to the nation, when he essentially said, "Beware of the military-industrial complex." And I'm not putting all military people at all in this, but there is an element that will do almost nothing to keep from maintaining control over something like this, and also of this deceiving and misleading people, I think we have to be very careful. And people say, "Well, how could this be done?" I said, "Well, look, you don't be so naive. We put plutonium on the oatmeal of children.
@@ -529,10 +559,10 @@ Listen, doctor, I like your optimism, but frankly, if I were part of this secret
 Well, that may be true, but what I'm saying is, I don't think you understand the measures that we have in place to prevent that. And I'm not going to go into our security arrangements over the phone on a live show. No, no, don't. I'll just say we have those things in place, and they've been effective. We have not had, and this is what's interesting to anyone in your audience who's listening to this, who may be a someone who's a witness who has been in some of these covert projects. Not a single person with whom we are working, who is one of these people who are witness, have been harassed, have been approached, have been told to shut up.
 
 [01:19:03] Art Bell:  
-And
+Uh-huh.
 
 [01:19:04] Steven M. Greer:  
-I and I think there's a reason for that. Two reasons. One is that we're approaching the point where I think a majority of the people in this covert control group are in favor of this thing being disclosed. But more importantly, we have the system set in motion where there is a significant degree of protection simply by the numbers of people involved and the people who are in the loop.
+And I, and I think there's a reason for that. Two reasons. One is that we're approaching the point where I think a majority of the people in this covert control group are in favor of this thing being disclosed. But more importantly, we have the system set in motion where there is a significant degree of protection simply by the numbers of people involved and the people who are in the loop.
 
 [01:19:27] Art Bell:  
 All right. If you had to guess, Doctor, do you think your phone is tapped?

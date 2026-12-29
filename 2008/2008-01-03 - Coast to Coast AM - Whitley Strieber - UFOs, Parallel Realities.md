@@ -1065,10 +1065,16 @@ Is it possible that you were going down normal streets, but something or someone
 Our brains,
 
 [01:38:06] Art Bell:  
-Your brains, yes.
+Your brains, yes. Both.
 
 [01:38:07] Whitley Strieber:  
-Both. But remember this, or I haven't said this yet. This didn't happen. It started the night before with an event so bizarre that I'm telling you, here's what happened the night before.
+But remember this, or I haven't said this yet. This didn't happen. It started the night before with-
+
+[01:38:15] Art Bell:  
+Oh.
+
+[01:38:16] Whitley Strieber:  
+An event so bizarre that I'm telling you, here's what happened the night before.
 
 [01:38:26] Art Bell:  
 Oh, indeed, you didn't tell me that.

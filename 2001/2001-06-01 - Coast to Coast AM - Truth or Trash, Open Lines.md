@@ -1375,7 +1375,16 @@ Definitely the truth. It is the truth. Definitely the truth, and a little more t
 Knocked him out. Well, he certainly would never live it down. Knocked out. Did we get it? All right, sir. Thank you.
 
 [01:05:02] Caller 23 (Clifford):  
-Oh, I enjoy your show, Art. You help me. I've been with you now for almost four years. I've enjoyed great. Thank you, sir. I got to go. Bye, bye. Ciao, ciao.
+Oh, I enjoy your show, Art. You help me. I've been listening to you now for almost four years, and I enjoy it great.
+
+[01:05:08] Art Bell:  
+Thank you, sir. I gotta go.
+
+[01:05:09] Caller 23 (Clifford):  
+Bye-bye.
+
+[01:05:10] Art Bell:  
+Ciao, ciao. More to come.
 
 [01:07:10] Art Bell:  
 This is just a laid-back Friday night, Saturday morning. We're playing Truth or Trash, no paranormal stories, but remember, you're allowed to lie. The big one. Only the very best of stories get submitted to a jury for judgment. Three out of five. Your job, should you decide to accept it, is to try and fool the jury. Tell a big one or tell a true one. All right, so let's give this one a try. Wildcard line, you're on the air. Hello, what is your first name, please?
@@ -2992,7 +3001,13 @@ Never said a word.
 Too afraid.
 
 [01:56:17] Art Bell:  
-I don't. I don't blame you at all, Jim. Thank you very much for absolutely stumping the panel. Big time. That was some story. Oh my God! Can you imagine looking down, seeing the imprint of your little three-year-old sister? Oh my!
+I don't. I don't blame you at all, Jim. Thank you very much for-
+
+[01:56:21] Caller 59 (Jim):  
+Thank you.
+
+[01:56:21] Art Bell:  
+For absolutely stumping the panel. Big time. That was some story. Oh my God! Can you imagine looking down, seeing the imprint of your little three-year-old sister? Oh my!
 
 [01:56:59] Art Bell:  
 Here we go. Wildcard line, you're on the air. You have some sort of story for us, don't you?

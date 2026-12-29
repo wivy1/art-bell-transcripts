@@ -2039,7 +2039,13 @@ I have a short one for you. It's rather interesting.
 Sure.
 
 [02:16:04] Caller 30 (Ray):  
-It happened to my wife before we got married. She was living in Massachusetts, and I was in Florida, and she was living in the YWCA. Right. And she walked into, I believe it was either the library or the sitting room, a quiet sitting room in there, and she heard what sounded like a rocking chair going back and forth. You know the creaking-
+It happened to my wife before we got married. She was living in Massachusetts, and I was in Florida, and she was living in the YWCM, YWCA.
+
+[02:16:17] Art Bell:  
+Right.
+
+[02:16:18] Caller 30 (Ray):  
+And she walked into, I believe it was either the library or the sitting room, a quiet sitting room in there, and she heard what sounded like a rocking chair going back and forth. You know the creaking-
 
 [02:16:36] Art Bell:  
 Sure.

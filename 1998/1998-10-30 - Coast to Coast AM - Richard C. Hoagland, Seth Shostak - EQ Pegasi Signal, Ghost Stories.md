@@ -711,7 +711,13 @@ Yeah, 3 dB is a factor two, but remember his dish is half the size, so that's on
 Did you see his screen print?
 
 [01:06:05] Seth Shostak:  
-I did. Yeah, and you know, it looks like a signal, but that per se, of course, I don't take that as very strong evidence for ET because you know I can get signals by tuning any receiver on Earth. I get signals.
+I did. Yeah, and you know, it looks like a signal, but that per se, of course, I don't take that as very strong evidence for ET-
+
+[01:06:17] Art Bell:  
+Right.
+
+[01:06:17] Seth Shostak:  
+Because you know I can get signals by tuning any receiver on Earth. I get signals.
 
 [01:06:21] Art Bell:  
 Can you get signals that would come and go the way he described? Five times he said he moved the dish off point.

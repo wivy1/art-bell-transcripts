@@ -164,7 +164,7 @@ I'm not sure if we have cameras or not, but I know there's hallways with windows
 Well, what do you have to say about this story? I mean, it sounds pretty bad.
 
 [00:27:55] Caller 2:  
-Well, I'm not sure, but at the end fall or every four years a contract comes up, and it seems like we get a lot of bad publicity every time that we have a contract coming up. Plus, I know that there's like 700,000 people. That's about the size of the city of Pittsburgh, I guess, that work for the post office. There's going to be a few bad people in there.
+Well, I'm not sure, but at the- in fall, or every four years a contract comes up, and it seems like we get a lot of bad publicity every time that we have a contract coming up. Plus, I know that there's like 700,000 people. That's about the size of the city of Pittsburgh, I guess, that work for the post office. There's going to be a few bad people in there.
 
 [00:28:19] Art Bell:  
 No doubt about it. But boy, they had some pretty awful pictures. You know, pillaging mail, pulling stuff out of envelopes, $20 bills sent to kids, that kind of thing.
@@ -394,7 +394,7 @@ And yeah, yeah, that's right. And so you've actually seen this now with your own
 I've seen people get caught and get escorted out. And let me tell you, these are good paying jobs. These jobs pay thirty, forty thousand dollars a year, and people are so stupid that they're opening up and trying to rip off the mail. Some of them get caught.
 
 [00:37:40] Art Bell:  
-They're also very carefully screened before they're employed, aren't they?
+They're also, they're also very carefully screened before they're employed, aren't they?
 
 [00:37:44] Caller 5:  
 No,
@@ -728,10 +728,10 @@ What kind of behind-the-scenes pressure have you been getting from the governor 
 None at all. The governor knows that he's not in this loop. We are the Colorado legislature expressing the will of our people through their representatives. It's sort of representative government at its most primal level, and I can tell you the feelings that I've had in this thing are very primal feelings. It's hard to describe, and I hope that some of your listeners share that feeling. But I haven't seen any resistance, whatever. I think there's an advantage in that many of the bureaucrats they think it's sort of a flea, and they just don't think it's worthy of their time.
 
 [01:10:27] Art Bell:  
-A flea, but
+A flea, huh?
 
 [01:10:28] Charles Duke:  
-I can yeah, but I can tell you that the state of California told me today that they expect to introduce the same resolution next week.
+But I can- yeah, but I can tell you that the state of California told me today that they expect to introduce the same resolution next week.
 
 I was told that it was introduced in Texas last week. I'm still trying to confirm that. I'm getting calls from Massachusetts and New York and Minnesota and New Jersey and other states around the union that are intending to take serious efforts trying to get it passed in their states.
 
@@ -950,7 +950,13 @@ Ah, yes, Art Bell.
 Yes.
 
 [01:22:05] Caller 10:  
-Hello. Good morning. Hello. Thank you for having Representative Charlie Duke on.
+Hello. Good morning.
+
+[01:22:07] Art Bell:  
+Hello.
+
+[01:22:07] Caller 10:  
+Thank you for having Representative Charlie Duke on.
 
 [01:22:11] Art Bell:  
 Sure, he's right here.
@@ -2837,7 +2843,13 @@ Ah, okay. What is the flagship of Phoenix, Oregon?
 Medford.
 
 [02:54:16] Art Bell:  
-Medford. Okay. O P E. Very good. Thank you very much for the call. Then you'd have a chip on your shoulder. Chips inserted in our brains, in through our ear with four-inch needles and all the rest of it. It's terrible stuff. Take me away in a black helicopter.
+Medford.
+
+[02:54:17] Caller 37:  
+K O P E.
+
+[02:54:17] Art Bell:  
+Oh, K O P E. Very good. Thank you very much for the call. Then you'd have a chip on your shoulder. Chips inserted in our brains, in through our ear with four-inch needles and all the rest of it. It's terrible stuff. Take me away in a black helicopter.
 
 All right, everybody. Now I'm reserving away the toll-free line. Hear me now. That gentleman may have already been dialing. I'm reserving away the toll-free line for listeners of my new affiliate WBLY, you join now, coming up on 100 affiliates in Springfield, Ohio.
 
@@ -3177,7 +3189,7 @@ Yeah,
 Something that you just doesn't make any sense.
 
 [03:08:32] Art Bell:  
-Grunge to me always indicated exactly that-grungy, something not favorable, something awful, and bad.
+Well, grunge to me always indicated exactly that-grungy, something not favorable, something awful, and bad.
 
 [03:08:42] Caller 44 (Sir Charles):  
 Grunge, and it is in a sense, it is much like the hippie music of the '60s, in that the hippies were the kids who didn't go to Vietnam, who could afford the college deferments.

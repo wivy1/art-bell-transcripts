@@ -844,7 +844,7 @@ That's right. I tell you what, really. That's actually it's kind of a depressing
 Oh, it is when you think about it.
 
 [00:57:50] Gregory Little:  
-I came to believe that, but what really saved me was the newest, at least I won't call it research, but speculations by Stephen Hawking and others that shows us that energy that goes into a black hole doesn't necessarily stay there forever. There's an outer shell that appears around the black hole where energy comes from, and I my vision of this is like a cosmic cleansing in there. That some sort of purified energy, everything that goes into a black hole eventually comes out, and it's different somehow.
+I came to believe that, but what really saved me was the newest, at least I won't call it research, but speculations by Stephen Hawking and others that shows us that energy that goes into a black hole doesn't necessarily stay there forever. There's an outer shell that appears around the black hole where energy comes from, and I my vision of this is like a cosmic cleansing in there. That some sort of purified energy, everything that goes into a black hole eventually comes out, and it's different somehow. It's been-
 
 [00:58:24] Art Bell:  
 Maybe we could call it a purgahole.

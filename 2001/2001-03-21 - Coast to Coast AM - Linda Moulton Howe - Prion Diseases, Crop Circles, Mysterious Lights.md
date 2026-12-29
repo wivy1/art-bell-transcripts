@@ -116,10 +116,10 @@ Certainly is. Good morning, everybody. It's great to be here. As I told you, we'
 Hello, Art. This is Victor from Amsterdam.
 
 [00:26:40] Art Bell:  
-Hello.
+Hello. From Amsterdam?
 
-[00:26:41] Caller 3 (Victor):  
-I'm from Amsterdam, Netherlands.
+[00:26:42] Caller 3 (Victor):  
+Amsterdam, Netherlands.
 
 [00:26:43] Art Bell:  
 You're in the Netherlands.
@@ -401,7 +401,13 @@ I know it's weird when we talk to our relatives stateside. We always have to loo
 Well, listen. I lived on the island of Okinawa for a little better than 10 years, so I know what it's like to live on an island, but not an island as small as Guam. How many? How many people are on Guam?
 
 [00:34:33] Caller 6 (Annie):  
-About 150,000. That's pretty. A lot of them are military. There's both an Air Force base on the north point and the big Navy base on the kind of mid to southern side of the island.
+About 150,000.
+
+[00:34:35] Art Bell:  
+Well, that's pretty-
+
+[00:34:35] Caller 6 (Annie):  
+Um, a lot of them are military. There's both an Air Force base on the north point and the big Navy base on the kind of mid to southern side of the island.
 
 [00:34:46] Art Bell:  
 Well, I've got a question for you. How long have you been there now?
@@ -1163,7 +1169,7 @@ I can't get- your website won't let me go any further, Linda. It's too crowded.
 Too many people trying to get in.
 
 [02:10:07] Art Bell:  
-Yeah. So anyway, you.
+Too many people, yeah. So anyway, you got-
 
 [02:10:08] Linda Moulton Howe:  
 Well, it'll clear up, and at about 1:30, three of us thought that we saw an orange beam pop into view in all of that black fog. I saw it. Everybody said at the same time, "Oh my God, do you see that beam?" Well, I don't know. Maybe it was because we'd been up for 18 hours and it was cold, but it was exciting. I just said to the darkness, "Whatever you are, why don't you come closer so we can see what you are clearly?" And I'm saying I'm admitting this. I said this out loud. Everybody heard me, and I did it sort of in a lighthearted way. And immediately, because I raised the infrared scope back up to my eye as I said it, immediately the oval flared up extremely bright in this lens, and it turned into a square, a flickering brightness. And at the time, I thought to myself, "My gosh, this looks just like if I had a perfect square mirror, and I were, I was showing it up to the sun, and the reflection off of a square mirror-that's what it looked like-jumped into the scope."
@@ -1469,7 +1475,7 @@ Thank you, Linda.
 Okay, thank you, West of the Rockies. You're on the air with Linda Moulton Howe. Hello.
 
 [02:38:34] Caller 10 (Dave):  
-Good morning, all. Good morning, Linda.
+Good morning, Art. Good morning, Linda.
 
 [02:38:36] Linda Moulton Howe:  
 Hello.

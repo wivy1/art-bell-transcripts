@@ -254,13 +254,13 @@ So you concur with him on that then?
 Oh yes, that is definitely a crinoid in the middle of that thing. There's no question about that. But if you look at the page on my site, you'll see I've also got many others that are on that same sheet marked out. Now we did an unscientific test. We printed out a copy of that page of the fossils, and we took it to local business establishments like a laundromat, for instance, and we showed it to people and said, "How many fossils do you see?" And people from all age groups looked at it and picked out anywhere from 3 to 14 fossils and signed their names, saying how many they found. Now here's the interesting thing: when we told them this is a picture from Mars, many of them backed away and retracted.
 
 [00:27:39] Art Bell:  
-Oh,
+Oh-ho.
 
 [00:27:40] Charles Shults III:  
-I'm-
+Yes.
 
-[00:27:42] Art Bell:  
-Ah, well.
+[00:27:40] Art Bell:  
+I'm- well, hmm.
 
 [00:27:43] Charles Shults III:  
 And it says more about human psychology than Mars.

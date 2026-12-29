@@ -1325,10 +1325,10 @@ Yeah. And what I wanted to say, Art, about the school shooting, I have studied h
 So you really think that nothing has changed? That this kind of violence has always been there to this degree. You really believe that?
 
 [02:09:44] Caller 28 (Kathy):  
-Well, I mean, not in this country because we're such a new country. But if you read, you know, if you study, like, well, read like the, I mean, the things that happened during the French Revolution, even you know the American Revolution. Oh yeah.
+Well, I mean, not in this country because we're such a new country. But if you read, you know, if you study, like, well, read like the, I mean, the things that happened during the French Revolution, even you know the American Revolution.
 
-[02:09:58] Art Bell:  
-Yes, yes.
+[02:09:57] Art Bell:  
+Oh yes. Yes, yes.
 
 [02:09:58] Caller 28 (Kathy):  
 Yeah, just horrible things that were done to children. I mean, you used to have children hung who were starving for stealing bread because they were hungry. They were orphans, and they were put in workhouses. And I know I'm sound like I'm kind of rambling because I'm a little nervous. But I have a son that's 14, and he's in school. And one thing I just wonder if maybe also where weeks, you know, I mean, this. I'm just like if four people would have rushed this guy. How many people would he have killed? And it's like a question: Do you want to be the one? Do you want your kid to be the one to rush him and maybe make a sacrifice so he can't kill more people? It's almost like a victim mentality. You know what I'm saying?
@@ -1535,7 +1535,7 @@ Gun crime, yes.
 I think probably so. Yes.
 
 [02:25:40] Caller 34:  
-I mean, like I understand. I mean, like sometimes as Canadians don't, you know, we don't get ya, you know. But I mean, we hear your pride. We also have our pride ourselves. But we, I think the thing that we just don't get is the amount of guns and how proud America is of guns and look at what America is turning to. I mean, it's just quite sad looking at the news every day. Nobody watches the news more than I do.
+I mean, like I understand. I mean, like sometimes us Canadians don't, you know, we don't get ya, you know. But I mean, we hear your pride. We also have our pride ourselves. But we, I think the thing that we just don't get is the amount of guns and how proud America is of guns and look at what America is turning to. I mean, it's just quite sad looking at the news every day. Nobody watches the news more than I do.
 
 [02:26:09] Art Bell:  
 Okay, well, sir, hold on a sec. What is your murder rate per hundred thousand or whatever in Canada?

@@ -231,13 +231,13 @@ Okay. Yes, I worked in medical records.
 Okay.
 
 [00:24:30] Caller 2 (Joyce):  
-And I went up to get to pick up some records.
+And I went up to get- to pick up some records that they needed.
 
 [00:24:32] Art Bell:  
 I've got you. Yes. Now, now there was a wooden door only, no button.
 
 [00:24:37] Caller 2 (Joyce):  
-Yeah.
+Yeah, and I-
 
 [00:24:38] Art Bell:  
 And what about the surroundings? What about? I mean, did it otherwise appear the same? Was the furniture different? The people? What?
@@ -1143,7 +1143,7 @@ I have no idea, sir. No idea. Somebody out there will tell us, I'm sure.
 Okay.
 
 [01:12:57] Art Bell:  
-A blue cat. Wow. All right, thank you very much. Somebody will help us out there, and in the meantime, Russellville, rise up! You don't watch radio station going off at midnight, do you? Art, prompted by your show on crop circles last night, I put together a little program that spins the newest circle. Oh gosh, yes, that's the other thing. We've got the newest Stonehenge crop circle on the website, and it is a beauty. It's a beauty. So, if you want to see the newest Stonehenge crop circle, hurry to my website at `www.artbell.com`. Anyway, to continue, prompted by your show on crop circles last night, I put together a little program that spins the newest circle. Thank you. These don't end one on your site. It is a Windows program that is 1.2 megabytes in size, so it is a little big. I will email it to you if you like, so that Keith can offer it on the site. It allows spinning the circle at variable rates from one to sixty frames per second. I'm not sure that's fast enough. There is an interesting helix revealed, nonetheless. Interested? Question mark. Well, hell yes. Now, my mailbox has been notoriously full lately, so if it is, send it to `webmaster@primenet.com`. And of course, I knew somebody would do that. I knew somebody would do that, and you have done it. And you are Dave in Milwaukee. Dave, thank you, and we will look forward to getting that program. West of the Rockies, you're on the air. Hi.
+A blue cat. Wow. All right, thank you very much. Somebody will help us out there, and in the meantime, Russellville, rise up! You don't want your radio station going off at midnight, do you? Art, prompted by your show on crop circles last night, I put together a little program that spins the newest circle. Oh gosh, yes, that's the other thing. We've got the newest Stonehenge crop circle on the website, and it is a beauty. It's a beauty. So, if you want to see the newest Stonehenge crop circle, hurry to my website at `www.artbell.com`. Anyway, to continue, prompted by your show on crop circles last night, I put together a little program that spins the newest circle. Thank you. These don't end one on your site. It is a Windows program that is 1.2 megabytes in size, so it is a little big. I will email it to you if you like, so that Keith can offer it on the site. It allows spinning the circle at variable rates from one to sixty frames per second. I'm not sure that's fast enough. There is an interesting helix revealed, nonetheless. Interested? Question mark. Well, hell yes. Now, my mailbox has been notoriously full lately, so if it is, send it to `webmaster@primenet.com`. And of course, I knew somebody would do that. I knew somebody would do that, and you have done it. And you are Dave in Milwaukee. Dave, thank you, and we will look forward to getting that program. West of the Rockies, you're on the air. Hi.
 
 [01:14:56] Caller 13 (Kev):  
 Yeah, doing, Art.
@@ -1203,7 +1203,13 @@ So I don't even want to get into the deterrent argument for that very reason. It
 I hear you. I agree. Yeah, I just saw that movie Phenomenon. That that was a great movie.
 
 [01:15:55] Art Bell:  
-That was a great movie. Yeah. As you point out, I think it's one of the better movies, and the subject was handled so well in that movie. I mean, well, I you know I don't want to go through the plot line to ruin it for anybody, but it involved a man having contact with a spaceship, and then beginning to have an IQ that gets bigger and bigger and bigger and bigger. And I don't want to say any more about the film than that, but it was extraordinarily well done. How's that?
+That was a great movie.
+
+[01:15:57] Caller 13 (Kev):  
+Yeah.
+
+[01:15:57] Art Bell:  
+As you point out, I think it's one of the better movies, and the subject was handled so well in that movie. I mean, well, I you know I don't want to go through the plot line to ruin it for anybody, but it involved a man having contact with a spaceship, and then beginning to have an IQ that gets bigger and bigger and bigger and bigger. And I don't want to say any more about the film than that, but it was extraordinarily well done. How's that?
 
 [01:16:39] Caller 13 (Kev):  
 That pretty much covers it. You said that very well without ruining the end of it. Also has kind of a surprising end to it. I might add to that, sort of at some point.
@@ -1512,7 +1518,19 @@ Well, I mean, there are two possibilities, eh?
 Yeah, that's true. That last call you just had was quite something.
 
 [01:29:40] Art Bell:  
-I know, I know. And so, I will. Even an older, changed madman voice, I would remember. Yeah. I would recognize. And you know, holding a special timeline open this morning, I mean, I figure either Madman has fried himself, or he might be calling.
+I know, I know. And so, I will. Even an older, changed madman voice, I would remember.
+
+[01:29:49] Caller 15:  
+Yeah.
+
+[01:29:49] Art Bell:  
+I would recognize.
+
+[01:29:51] Caller 15:  
+I bet.
+
+[01:29:51] Art Bell:  
+And you know, holding a special timeline open this morning, I mean, I figure either Madman has fried himself, or he might be calling.
 
 [01:30:01] Caller 15:  
 Very true. Do you really believe that time travel is possible, or will be possible?

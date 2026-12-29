@@ -133,7 +133,19 @@ Yeah, oh Bonnie Crystal, yes.
 Yeah, you had a rerun last night. I understand. Iridium went under. Have you heard from her?
 
 [00:26:42] Art Bell:  
-Well, they're still operating, sir. I believe they're in reorganization. It doesn't have anything to do with whether the phone works. She's back now.
+Well, they're still operating, sir.
+
+[00:26:45] Caller 2 (Cliff):  
+Mm-hmm.
+
+[00:26:46] Art Bell:  
+I believe they're in reorganization. Doesn't have anything to do with whether the phone works.
+
+[00:26:49] Caller 2 (Cliff):  
+Mm-hmm.
+
+[00:26:49] Art Bell:  
+She's back now.
 
 [00:26:49] Caller 2 (Cliff):  
 Oh, back?

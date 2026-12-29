@@ -695,10 +695,16 @@ Amelia, is it like an OBE?
 It is because this is the same thing as remote viewing. It's a form of remote viewing.
 
 [01:16:08] Art Bell:  
-All right. Well, there have always been certain-
+All right. Well, there have always been certain- I had one spon-
 
 [01:16:11] Amelia Kinkade:  
-And you can leave your body and go into the body of the animal. That there's no other way to do a medical scan except to leave your body.
+And you, you can leave your body-
+
+[01:16:13] Art Bell:  
+I had one spontaneous-
+
+[01:16:13] Amelia Kinkade:  
+And go into the body of the animal. That there's no other way to do a medical scan except to leave your body.
 
 [01:16:18] Art Bell:  
 Okay. How do you get past the fear part? I had one spontaneous OBE, but I've had several near OBEs, and there's a certain threshold that you've got to get past to make that jump, and there's a little bit of fear associated with it. I mean, when you leave your body and or enter the body of another, there's some fear associated with that. How do you get past that?
@@ -1561,10 +1567,22 @@ Well, maybe you haven't. Now, should the other cats at some point, Amelia, be te
 I would, but at this point, just because they've been exposed to it does not mean they're going to get it.
 
 [02:33:49] Art Bell:  
-How soon would she likely know if they have- if they've got it?
+How soon would she likely know if they- if they have- if they've got it?
 
 [02:33:55] Amelia Kinkade:  
-If there are any symptoms, if you're looking for runny noses, runny eyes, upset tummies.
+If there are any symptoms-
+
+[02:33:57] Art Bell:  
+Symptoms.
+
+[02:33:57] Amelia Kinkade:  
+If you're looking for runny noses, runny eyes-
+
+[02:34:01] Art Bell:  
+Mm-hmm.
+
+[02:34:01] Amelia Kinkade:  
+Upset tummies.
 
 [02:34:03] Art Bell:  
 Okay, a cat that gets this kind of leukemia will have what kind of lifespan ahead of it?

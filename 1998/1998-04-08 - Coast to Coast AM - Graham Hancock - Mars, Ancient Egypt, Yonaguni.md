@@ -356,10 +356,10 @@ It is very interesting because he makes references to the tunnels, in page 73 an
 I've always felt that in this respect and in other respects of his analysis of Giza, that James Hurtak, by some means which I don't fully understand, managed to be very far ahead of the game back there in the early '70s when he wrote that book.
 
 [00:52:22] Caller 2 (Marshall):  
-Yes, in '73 actually when he published this book. Yeah,
+Yes, in '73 actually when he published this book.
 
-[00:52:25] Graham Hancock:  
-Yeah, no, it's quite extraordinary. He's he also highlights the connection with Orion, which really didn't get properly into the public domain until Robert finally put the pieces together, and Robert Bauval, and came up with the Orion correlation theory, which makes sense of all that. Now, Hurtak didn't speak of an Orion correlation, but he did speak of a connection between the pyramid and Orion, and he did so way back in '73. So, again, I don't know how he did it, but it's a great achievement.
+[00:52:24] Graham Hancock:  
+Yeah. Yeah, no, it's quite extraordinary. He's he also highlights the connection with Orion, which really didn't get properly into the public domain until Robert finally put the pieces together, and Robert Bauval, and came up with the Orion correlation theory, which makes sense of all that. Now, Hurtak didn't speak of an Orion correlation, but he did speak of a connection between the pyramid and Orion, and he did so way back in '73. So, again, I don't know how he did it, but it's a great achievement.
 
 [00:52:54] Caller 2 (Marshall):  
 Right, right. When did they first start to make extensive excavation or research the tunnels under the pyramid and the Sphinx?
@@ -407,10 +407,13 @@ Gainesville, Georgia. My name is Joanne.
 Hi, Joanne.
 
 [00:58:36] Caller 3 (Joanne):  
-I have a very important question. I was intrigued with The Sign and the Seal, and I was wondering what, if anything, does Mr. Hancock know about the Israelis' plans for rebuilding of the Third Temple? Ah.
+I have a very important question. I was intrigued with The Sign and the Seal, and I was wondering what, if anything, does Mr. Hancock know about the Israelis' plans for rebuilding of the Third Temple?
 
-[00:58:49] Graham Hancock:  
-Well, the answer to your question is not very much. I doubt. I've always doubted that the government of Israel would put itself directly behind any attempt to build the Third Temple, because the issue is so explosive politically. But there's no doubt that there are important groups in Israel which are absolutely determined to build the Third Temple, and which indeed have fully developed architectural plans in place, and are just waiting for their moment.
+[00:58:47] Art Bell:  
+Ah.
+
+[00:58:48] Graham Hancock:  
+Hmm. Well, the answer to your question is not very much. I doubt. I've always doubted that the government of Israel would put itself directly behind any attempt to build the Third Temple, because the issue is so explosive politically. But there's no doubt that there are important groups in Israel which are absolutely determined to build the Third Temple, and which indeed have fully developed architectural plans in place, and are just waiting for their moment.
 
 [00:59:22] Caller 3 (Joanne):  
 Do you know, have any information, or know anything about the so-called unblemished red heifer that has been born?

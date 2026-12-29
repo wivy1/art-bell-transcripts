@@ -924,10 +924,10 @@ Great.
 Okay. Now, this particular brain that I've made is looking at me, and it looks around my laboratory, and it knows that something's very wrong because it thinks that it's the same Art Bell that's still asleep in the bed.
 
 [01:18:29] Art Bell:  
-It wouldn't know otherwise, would it? It wouldn't know-
+It wouldn't know otherwise, would it? It- it wouldn't-
 
 [01:18:31] Edward A. Dames:  
-All the memories, every single memory from the time that you remember anything to the moment that you fell asleep is there in duplicate. Except the situation now is very different. You're not in your room. You're in my lab.
+It wouldn't know. All the memories, every single memory from the time that you remember anything to the moment that you fell asleep is there in duplicate. Except the situation now is very different. You're not in your room. You're in my lab.
 
 [01:18:45] Art Bell:  
 Yeah. Except when you woke me up and explained all this to me, I'd be pissed.
@@ -1277,7 +1277,19 @@ Transluminonics, and it's a name. I'll tell you how it's derived. The word super
 Okay, well, you- now we're talking about the Big Bang, really. I mean, we're- in other words, prior to the Big Bang, theoretical physicists say, and I will never understand, that there was nothing. There was not time. There was not space. There was nothing. Nothing is an impossible concept.
 
 [01:55:12] Edward A. Dames:  
-I disagree. Nothing itself was something. There was mind, Art. Mind existed, and there was some- there was- there's-
+I disagree.
+
+[01:55:14] Art Bell:  
+Nothing itself is something, Ed.
+
+[01:55:14] Edward A. Dames:  
+I believe that there was mind, Art.
+
+[01:55:17] Art Bell:  
+Mind.
+
+[01:55:17] Edward A. Dames:  
+Mind existed, and there was some- there was- there's-
 
 [01:55:19] Art Bell:  
 Outside of time and space, right?
@@ -1970,9 +1982,15 @@ These children were raised and completely under state control. Well, to make a l
 Right.
 
 [02:40:45] Edward A. Dames:  
-The child was never supposed to cheat on a test. Right. They were supposed to become automatons of the state, and so the project was disbanded completely because- And do you know what the conclusion was? Was this-
+The child was never supposed to cheat on a test. Right. They were supposed to become automatons of the state, and so the project was disbanded completely because- And do you know what the conclusion was?
 
 [02:41:00] Art Bell:  
+What?
+
+[02:41:00] Edward A. Dames:  
+It was this-
+
+[02:41:01] Art Bell:  
 What?
 
 [02:41:01] Edward A. Dames:  
@@ -2210,10 +2228,10 @@ If that's true, then we should take great exception with something like biblical
 Good point.
 
 [02:59:12] Edward A. Dames:  
-We should have thrown the Bible away a long time ago. You know,
+We should have thrown the Bible away a long time ago.
 
 [02:59:14] Art Bell:  
-Very good, very good point.
+You know, very good, very good point, Ed.
 
 [02:59:16] Edward A. Dames:  
 Actually, that's my vice president's point. She often points that out.
