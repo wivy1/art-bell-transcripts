@@ -1893,7 +1893,7 @@ Right.
 Allow us to now ask questions about what's the afterlife like in a way that we can confirm it scientifically as opposed to just getting you know the mediums' stories.
 
 [01:55:25] Art Bell:  
-Well, I don't know how you're going to confirm it. I mean, if somebody says, look, you know it's great up here. There's McDonald's and Burger King, and we live in nice neighborhoods, and blah blah blah. Or we're floating around on clouds with wings. Or how are you going to confirm?
+Well, I don't know how you're going to confirm it. I mean, if somebody says, look, you know it's great up here. There's McDonald's and Burger King, and we live in nice neighborhoods, and blah blah blah. Or we're floating around on clouds with wings. Or how are you going to confirm whatever?
 
 [01:55:40] Gary E. Schwartz:  
 Let me explain how we do this. And again, it's, I must admit, it's a little clever. You ready?

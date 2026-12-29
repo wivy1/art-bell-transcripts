@@ -1106,13 +1106,19 @@ Sure. The amazing thing is we all have five exit points. Now you could say to me
 So we don't even get as many as cats.
 
 [01:31:49] Sylvia Browne:  
-No, we don't get nine lives.
+No, we don't get nine lives. It's a shame.
 
-[01:31:51] Art Bell:  
-It's a shame. We get five. We get five, and you could go. These are predetermined times
+[01:31:53] Art Bell:  
+We get five.
+
+[01:31:54] Sylvia Browne:  
+We get five.
+
+[01:31:54] Art Bell:  
+And you could go. These are predetermined times when it-
 
 [01:31:58] Sylvia Browne:  
-When it. If you go back to the original, and I know people don't like to hear this, but you wrote your chart the same as you did when you were in college or whatever. You wrote your program. Of course, I've always wondered, and I don't drink or take drugs, but I always wondered if they had something over there that they gave me that I chose all this stuff that I've chosen, but neither here nor there. Looking back on it in retrospect, I understand why I had the life that I lived or have lived. It's because it made me stronger. Having a mother that was kind of you know goofy or whatever, I learned and I because of that because of her I think I became a better mother. See, you can always turn a negative into a positive instead of walking around being whiny and crying about it all the time.
+Yeah, if you go back to the original, and I know people don't like to hear this, but you wrote your chart the same as you did when you were in college or whatever. You wrote your program. Of course, I've always wondered, and I don't drink or take drugs, but I always wondered if they had something over there that they gave me that I chose all this stuff that I've chosen, but neither here nor there. Looking back on it in retrospect, I understand why I had the life that I lived or have lived. It's because it made me stronger. Having a mother that was kind of you know goofy or whatever, I learned and I because of that because of her I think I became a better mother. See, you can always turn a negative into a positive instead of walking around being whiny and crying about it all the time.
 
 [01:32:45] Art Bell:  
 So you had a hard childhood.

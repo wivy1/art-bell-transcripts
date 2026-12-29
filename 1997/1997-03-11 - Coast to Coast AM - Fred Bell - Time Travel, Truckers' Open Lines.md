@@ -233,10 +233,22 @@ And her aura, and it is quite a remarkable photograph.
 Right.
 
 [00:13:24] Art Bell:  
-Showing. gosh, it's almost hard to explain. It's like the. it's almost like the Alaskan northern lights around her. Right. Right. Very hard to describe. You've got to see it. And so that is what magnetic
+Showing. gosh, it's almost hard to explain. It's like the. it's almost like the Alaskan northern lights
+
+[00:13:36] Fred Bell:  
+Right.
+
+[00:13:36] Art Bell:  
+Around her.
+
+[00:13:37] Fred Bell:  
+Right.
+
+[00:13:37] Art Bell:  
+Very hard to describe. You've got to see it. And so that is what? Magnetic radiation?
 
 [00:13:43] Fred Bell:  
-Radiation. Well, that's it's the magnetic. It's magnetic on one frequency. Remember, you know, everything is vibration. So you can have sound at one frequency, light, color at another.
+Well, that's it's the magnetic. It's magnetic on one frequency. Remember, you know, everything is vibration. So you can have sound at one frequency, light, color at another.
 
 [00:13:52] Art Bell:  
 Correct.
@@ -2597,11 +2609,11 @@ You're good.
 [02:08:36] Art Bell:  
 The answer is no.
 
-[02:08:39] Caller 16:  
-Okay, because I was wondering if there'd be a way to pressure them into
+[02:08:37] Caller 16:  
+Okay, because I was wondering if there'd be a way to pressure them into taking it here.
 
-[02:08:42] Art Bell:  
-Taking. Well, if they were Chancellor, we'd say to take a, you take the show now. So the answer is no. Your town is one we need to get into, as you know. We're in Cleveland.
+[02:08:40] Art Bell:  
+No. Well, if they were Chancellor, we'd say to take- hey, you take the show now. So the answer is no. Your town is one we need to get into, as you know. We're in Cleveland.
 
 [02:08:52] Caller 16:  
 You're in Cleveland. You're in Richmond. You're in Chicago.

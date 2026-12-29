@@ -293,10 +293,19 @@ Yes, I was. I clicked on your web page.
 Right.
 
 [00:35:09] Caller 2:  
-And the object, the picture to the right, I blew it up, and just like the object off the coast of California, there's another object just just as big, west off the coast of Canada and south from
+And the object, the picture to the right, I blew it up, and just like the object off the coast of California, there's another object just just as big, west off the coast of Canada
+
+[00:35:22] Art Bell:  
+You-
+
+[00:35:22] Caller 2:  
+and south from Alaska.
+
+[00:35:23] Peter Davenport:  
+Yes.
 
 [00:35:23] Art Bell:  
-Alaska. You're correct. Peter and I both noticed it, but we have not referenced it because, do you agree, caller, that the optical photograph, though in a slightly different scale shows the same object that is pictured in the infrared photograph?
+You're correct. Peter and I both noticed it, but we have not referenced it because, do you agree, caller, that the optical photograph, though in a slightly different scale shows the same object that is pictured in the infrared photograph?
 
 [00:35:40] Caller 2:  
 Yes.
@@ -1421,7 +1430,7 @@ Absolutely not.
 No, absolutely not. There would be no reason for NORAD to close its doors unless it was undergoing an exercise or the real thing. A terrorist attack would have minimal effect on NORAD, and NORAD is not in the business of dealing with terrorist attacks.
 
 [01:35:36] Art Bell:  
-I'm going to ask you the same question that I asked Peter Davenport, and that is, if something really was going on, whatever the hell it would be, that would cause this alert, would the American public be told the truth?
+All right. I'm going to ask you the same question that I asked Peter Davenport, and that is, if something really was going on, whatever the hell it would be, that would cause this alert, would the American public be told the truth?
 
 [01:35:52] Edward A. Dames:  
 No, it wouldn't. Not in this case. Not in the case. If this is what I suspect that it could potentially be, we would not be told.

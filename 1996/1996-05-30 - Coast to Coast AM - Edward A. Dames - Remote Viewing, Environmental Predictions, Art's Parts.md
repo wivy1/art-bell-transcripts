@@ -1005,7 +1005,13 @@ Do you know what? Did you have the same eerie feeling of hearing something that 
 Yes, sir. I've known it for many years. It was coming in visions and visions and visions, and I said, "What in the world? Am I losing my mind here?"
 
 [01:53:58] Art Bell:  
-Well, that's what a lot of people are going to say about us for even talking about this. Are you losing your minds? I hope not.
+Mm-hmm.
+
+[01:53:59] Caller 12 (Dorothy):  
+It's happening all over. There-
+
+[01:54:00] Art Bell:  
+Well, that's what a lot of- that's what a lot of people are going to say about us for even talking about this. Are you losing your minds? I hope not.
 
 [01:54:07] Caller 12 (Dorothy):  
 Well, I'm in California now. I came to witness a real earthquake.

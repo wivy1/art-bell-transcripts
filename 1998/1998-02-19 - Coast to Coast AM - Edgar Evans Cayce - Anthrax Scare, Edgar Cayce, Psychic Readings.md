@@ -565,7 +565,7 @@ Sure.
 And I'm a registered nurse, so I went to the A.R.E. to get help for her, and in fact she was healed. And Edgar Cayce had these things that he said you should do for psoriasis, and it got better.
 
 [00:49:46] Art Bell:  
-So then, Mr. Cayce, a lot of the things that your father said as he took readings, then later applied to other people in some way and some help.
+So then, Mr. Cayce, a lot of the things that your father said as he took readings, then later applied to other people in some way and some helpful way.
 
 [00:49:58] Edgar Evans Cayce:  
 Yes, other people. That's psoriasis, Martha. That's psoriasis. A good example. In fact, there's a doctor up in Pennsylvania, I believe, that has treated a number of people by putting together a lot of the readings that Edgar Cayce gave on people with psoriasis and making up a sort of regimen of treatment, and he's had great success in, as you say, curing people who have psoriasis.

@@ -420,7 +420,13 @@ Well, the word is that it's 200,000 is a number that's being-
 Bandied about?
 
 [00:33:36] Jeffrey Nyquist:  
-Yeah, bandied about 200,000. That's about 18 divisions. The United States Army currently has 10 divisions.
+Yeah, bandied about 200,000. That's about 18 divisions.
+
+[00:33:40] Art Bell:  
+Mm-hmm.
+
+[00:33:41] Jeffrey Nyquist:  
+The United States Army currently has 10 divisions. We have a division and a half-
 
 [00:33:45] Art Bell:  
 Wait a minute! Wait a minute! Back up.

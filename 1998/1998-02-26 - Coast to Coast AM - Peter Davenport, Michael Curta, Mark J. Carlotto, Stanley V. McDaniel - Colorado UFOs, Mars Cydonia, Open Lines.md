@@ -1001,13 +1001,19 @@ No, I apologize.
 That's quite all right. What's going on?
 
 [01:34:19] Caller 1:  
-Oh, what's going on? Oh, I seen the spaceship December the 3rd, 1989, in Lockheed when I was working there. Right now I'm
+Oh, what's going on? Oh, I seen the spaceship December the 3rd, 1989, in Lockheed when I was working there. Right now I'm-
 
 [01:34:29] Art Bell:  
-Lockheed.
+Lockheed?
 
 [01:34:30] Caller 1:  
-Yeah. Spaceship. Yeah. 9:03 in the morning. Yeah, there's other people seen it too.
+Yeah.
+
+[01:34:31] Art Bell:  
+Spaceship?
+
+[01:34:32] Caller 1:  
+Yeah. 9:03 in the morning. Yeah, there's other people seen it too. And-
 
 [01:34:38] Art Bell:  
 How do you know it was a spaceship?
@@ -2168,10 +2174,10 @@ Well, I'm not too sure about your history. As I understand it, you originally, w
 Years and years ago. But it has been, you know, into the paranormal now for many years.
 
 [02:36:56] Caller 15 (Michael Hemmingson):  
-And hasn't
+And hasn't your-
 
 [02:36:56] Art Bell:  
-Your and by the way, I might add, it moved over there as a natural course of events, slowly with what the audience wanted, I just and I wanted it too. It was you know a happy little marriage where we just began to tackle topics that other people don't tackle.
+And by the way, I might add, it moved over there as a natural course of events, slowly with what the audience wanted, I just and I wanted it too. It was you know a happy little marriage where we just began to tackle topics that other people don't tackle.
 
 [02:37:11] Caller 15 (Michael Hemmingson):  
 Right.

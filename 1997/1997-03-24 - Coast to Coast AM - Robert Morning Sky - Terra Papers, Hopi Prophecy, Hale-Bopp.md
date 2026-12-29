@@ -2542,7 +2542,7 @@ Well, it's not so much the wooden ark, but the size.
 Well, that just takes a lot of work.
 
 [03:09:55] Caller 32:  
-Yeah, the whole undertaking-you know-that he would have had to go through-it's just kind of an idea. Think about.
+Yeah, the whole undertaking-you know-that he would have had to gone through-it's just kind of an idea. Think about.
 
 [03:10:03] Art Bell:  
 All right. Well, I appreciate it. Thank you. I think an ark could have been built. They had craftsmen capable of that even then. I guess. First time caller line, you're on the air. Hi.

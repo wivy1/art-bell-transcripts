@@ -2615,19 +2615,19 @@ And cost me $1.24 to send it to you. And this is the hardback. This is not paper
 All right.
 
 [03:25:08] Dannion Brinkley:  
-And
+And-
 
 [03:25:08] Art Bell:  
-The address is... $16.24 in a check made out to Dannion Brinkley, right?
+The address is... The address is $16.24 in a check made out to Dannion Brinkley, right?
 
 [03:25:15] Dannion Brinkley:  
 Well, yes.
 
 [03:25:16] Art Bell:  
-Okay.
+Okay. Send, send to?
 
 [03:25:16] Dannion Brinkley:  
-Send Post Office Box 1919, Aiken, A-I-K-E-N, 29, Aiken, South Carolina 29802, and who to send it to? But I want those the people who I never realized are so many people, and the letters that I've gotten since people read them-I mean, the things that they've come back and said how it helped them deal with the issues and that stuff. But I'm trying to touch us. I'm not so much trying to sell books.
+Post Office Box 1919, Aiken, A-I-K-E-N, 29, Aiken, South Carolina 29802, and who to send it to? But I want those the people who I never realized are so many people, and the letters that I've gotten since people read them-I mean, the things that they've come back and said how it helped them deal with the issues and that stuff. But I'm trying to touch us. I'm not so much trying to sell books.
 
 [03:25:42] Art Bell:  
 I know, I know, but still-

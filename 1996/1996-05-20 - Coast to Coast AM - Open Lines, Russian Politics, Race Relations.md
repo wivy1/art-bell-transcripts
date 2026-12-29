@@ -295,10 +295,10 @@ Yeah, and the other thing. Oh man, you were talking about it.
 You Forgot.
 
 [00:34:40] Caller 5 (Robert):  
-Oh, that guy that killed
+Oh, that guy that killed himself?
 
 [00:34:42] Art Bell:  
-Himself. Yes, Admiral Boarder.
+Yes, Admiral Boorda.
 
 [00:34:43] Caller 5 (Robert):  
 Yeah. Well, it's kind of funny. I mean, most people don't kill themselves by shooting themselves in the chest.
@@ -1336,13 +1336,28 @@ You don't, huh?
 No.
 
 [01:25:24] Art Bell:  
-All right. Let's find out why Douglas thinks they are. Douglas, you're on the air, and and what is our other caller's name? Curtis. Curtis. It's Curtis and Douglas. All right. Be my guest. The air is yours.
+All right. Let's find out why Douglas thinks they are. Douglas, you're on the air, and what is our other caller's name?
+
+[01:25:31] Caller 24 (Curtis):  
+Curtis.
+
+[01:25:32] Art Bell:  
+Curtis. It's Curtis and-
+
+[01:25:34] Caller 24 (Curtis):  
+From San Diego.
+
+[01:25:35] Art Bell:  
+And Douglas. All right. Be my guest. The air is yours.
+
+[01:25:40] Caller 23 (Douglas):  
+Okay.
 
 [01:25:40] Caller 24 (Curtis):  
-Okay. What is your problem with the racial aspect that we're talking about here? From the There's
+Okay. What is your problem with the racial aspects that we're talking about here, from the-
 
 [01:25:46] Caller 23 (Douglas):  
-No need to be antagonistic. It's not my problem. And if you're trying to cast aspersions upon me, make this an ad hominem argument.
+There's no need to be antagonistic. It's not my problem. And if you're trying to cast aspersions upon me, make this an ad hominem argument.
 
 [01:25:56] Art Bell:  
 Okay. Well, he hasn't said anything to you yet.
@@ -1684,13 +1699,13 @@ That is the way you stop it, because people will know that if they are not as br
 Inferior race. So you really believe that?
 
 [01:36:31] Caller 24 (Curtis):  
-Yes. I think people that think the way this gentleman thinks are a very small percentage in this country. I think this man has too much time on his hands. I think you had to open up your eyes and take a good look around you at God's green earth. It was only when
+Yes. I think people that think the way this gentleman thinks are a very small percentage in this country. I think this man has too much time on his hands. I think you ought to open up your eyes and take a good look around you at God's green earth. You're missing out on a lot of things that are going on.
 
 [01:36:47] Caller 23 (Douglas):  
-I opened up my eyes that I developed this theory. For most of my life, I didn't have this theory. So
+It was only when I opened up my eyes that I developed this theory. For most of my life, I didn't have this theory.
 
 [01:36:55] Caller 24 (Curtis):  
-What changed it?
+So what changed it?
 
 [01:36:57] Art Bell:  
 Yeah, I'm curious too.
@@ -1947,23 +1962,26 @@ Originally, yep.
 [01:47:48] Caller 26 (Paul):  
 Well, and I guess Chris had a whole bunch of surprises when he landed here because you know the way I understand it is the Indians, the Native Americans, populated the land and they landed at Plymouth Rock and they said, "Move over, move over, and move over, and move over, move over," and ended up over on Alcatraz.
 
-[01:48:03] Caller 26 (Paul):  
-Well,
-
 [01:48:03] Caller 25 (Jim):  
-Look, you only have two choices. I mean, either you believe in creation or you believe in evolution. All right, now
+Well, look, you only have two choices. I mean, either you believe in creation or you believe in evolution, and-
+
+[01:48:08] Art Bell:  
+All right.
 
 [01:48:08] Caller 26 (Paul):  
-That's a whole other ball
+Oh, now that's a whole nother ball game.
 
 [01:48:10] Art Bell:  
-Game. It sure is. Yeah, it sure is. The difference
+It sure is. Yeah, it sure is.
 
-[01:48:12] Caller 26 (Paul):  
-Between black and
+[01:48:11] Caller 26 (Paul):  
+We're talking about the difference between black and whites-
+
+[01:48:13] Caller 25 (Jim):  
+I know, but-
 
 [01:48:13] Art Bell:  
-Whites. I know, but let me stop you both. Let me stop you both for a second and ask this. You said you believe whites should rule, correct?
+Let me stop you both. Let me stop you both for a second and ask this. You said you believe whites should rule, correct?
 
 [01:48:21] Caller 25 (Jim):  
 Yes.
@@ -2554,14 +2572,21 @@ I believe that everybody is different. We have our different ethical backgrounds
 Well, if I understand correctly, you hate people because they're black. I mean, if you're a white supremacist.
 
 [02:16:55] Caller 36 (Rick):  
-I see there is a Difference between us. But is not difference. I mean, difference is what makes this world as beautiful as it is. If everything was one color, then you know we'd all be blind. I would have no problem with them if we were all equal. No, I'm talking about being blind and all things being one color.
+I see there is a difference between us.
+
+[02:16:58] Caller 35 (Leonard):  
+But is not difference- I mean, difference is what makes this world as beautiful as it is. If everything was one color, then you know we'd all be blind.
+
+[02:17:08] Caller 36 (Rick):  
+I would have no problem with them if we were all equal.
+
+[02:17:11] Caller 35 (Leonard):  
+No, I'm talking about being blind and all things being one color.
 
 [02:17:16] Caller 36 (Rick):  
-No, it can't be that
+No, it can't be that way.
 
 [02:17:18] Caller 35 (Leonard):  
-Way.
-
 Well, it can't be that way. I mean, because it takes all kinds to make this world what it is. I mean, if you look at World War II and what happened with the Allied effort, I mean, there were people down in Solomon Islands, in down in Australia, the Aborigines. I mean, you had people all over. I mean, and doing different things to try and make this place livable for all people, not just one people.
 
 [02:17:54] Caller 36 (Rick):  
@@ -2903,10 +2928,10 @@ But I just love how everybody dabbles around it. You know, you've seen the Alien
 Many times.
 
 [02:32:35] Caller 41:  
-And I would definitely agree that with one of your, I don't know who it was that you had on, but they were saying that there's two possibilities with it that there's it's either a fake or it's real, of course. Why
+And I would definitely agree that with one of your, I don't know who it was that you had on, but they were saying that there's two possibilities with it that there's it's either a fake or it's real, of course. And I-
 
 [02:32:46] Art Bell:  
-Don't we Call it the Alien autopsy, the director's cut?
+Why don't we call it the Alien autopsy, the director's cut?
 
 [02:32:51] Caller 41:  
 Yeah, I saw the director's cut.

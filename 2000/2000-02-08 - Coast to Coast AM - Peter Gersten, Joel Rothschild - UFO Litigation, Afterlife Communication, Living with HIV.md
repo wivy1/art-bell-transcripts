@@ -1481,16 +1481,16 @@ Yep, absolutely. And I'm very sad to admit that. And you know, a lot of friends 
 Were there ever moments when you wished that presence that you felt, those voices that you heard were not happening?
 
 [01:58:39] Joel Rothschild:  
-Yes, absolutely. Another another on the mark question, boy. There was a time when, like that that story with the girl that was pregnant, there was a couple other experiences where I had a message similar to the sixth sense, someone, and after the experience, I was drained, almost felt physically jet lagged, and there was a period of a time where I I I wished it wasn't
+Yes, absolutely. Another another on the mark question, boy. There was a time when, like that that story with the girl that was pregnant, there was a couple other experiences where I had a message similar to the sixth sense, someone, and after the experience, I was drained, almost felt physically jet lagged, and there was a period of a time where I I I wished it wasn't happening.
 
 [01:59:11] Art Bell:  
-Happening. Where it was taking your energy.
+Where it was taking your energy.
 
 [01:59:13] Joel Rothschild:  
-Yeah. Yeah.
+Yep.
 
 [01:59:14] Art Bell:  
-All right, hold on. You good for one more hour?
+Yeah. All right, hold on. You good for one more hour?
 
 [01:59:16] Joel Rothschild:  
 Sure.

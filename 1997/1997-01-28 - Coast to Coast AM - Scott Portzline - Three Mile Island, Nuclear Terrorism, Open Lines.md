@@ -1049,10 +1049,10 @@ My guest is Scott Portzline. For 13 years, he has studied the Three Mile Island 
 Yes, I am.
 
 [01:24:19] Art Bell:  
-Right, Scott. No guarantees on the audience. These are open lines, so. Oh, that's
+Right, Scott. No guarantees on the audience. These are open lines, so-
 
 [01:24:25] Scott Portzline:  
-Fine. I get my dander up because when somebody accuses me, not know what I'm talking about. I definitely don't know all the safety issues, but as you saw, we ended up agreeing on more things than we disagreed. And he started out with an absurd statement that most plants are built underground. I don't know of one.
+Oh, that's fine. I get my dander up because when somebody accuses me, not know what I'm talking about. I definitely don't know all the safety issues, but as you saw, we ended up agreeing on more things than we disagreed. And he started out with an absurd statement that most plants are built underground. I don't know of one.
 
 [01:24:42] Art Bell:  
 Okay. First-time caller line. You're on the air with Scott Portzline. Hi.
@@ -2093,25 +2093,25 @@ Yeah, well, we would deserve it too.
 All right, thanks. Y'all, consider the morality of burdening our children in so many generations-more than all of recorded human history-into the future. We are selfish, aren't we? East of the Rockies, you're on the air. Hi.
 
 [02:19:57] Caller 16 (Mike):  
-Hey, how's it going, right? This is Mike from the Rockies again.
+Hey, how's it going, Art? This is Mike from Milwaukee again.
 
 [02:19:59] Art Bell:  
 Hi, Mike. You didn't call earlier, did you?
 
 [02:20:02] Caller 16 (Mike):  
-Oh, yeah, I called
+Oh, yeah, I called in.
 
 [02:20:03] Art Bell:  
-Him. No, just one call per show. I say again, west of the Rockies, you're on the air. yes,
+No, just one call per show. I say again, west of the Rockies, you're on the air.
 
 [02:20:09] Caller 30 (Stu):  
-This is Stu in Phoenix.
+Yes, this is Stu in Phoenix.
 
 [02:20:10] Art Bell:  
-Hi, Stu. Yeah,
+Hi, Stu.
 
 [02:20:11] Caller 30 (Stu):  
-Just a step away from the Three Mile Island program for a minute. I tried to call you last night. Somebody had apparently emailed you about TV program dealing with the essence of the soul.
+Yeah, just a step away from the Three Mile Island program for a minute. I tried to call you last night. Somebody had apparently emailed you about TV program dealing with the essence of the soul.
 
 [02:20:25] Art Bell:  
 That's correct.

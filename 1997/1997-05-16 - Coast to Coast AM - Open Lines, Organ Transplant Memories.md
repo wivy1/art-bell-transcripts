@@ -3183,7 +3183,13 @@ Yeah. Honestly, I swear.
 I mean, I could understand it if they were ingesting lighter fluid, stuff like that. But I mean, how does shredded wheat put you into flames? Especially if you- I mean, nobody can take shredded wheat without milk, right?
 
 [02:46:34] Caller 33 (Cindy):  
-He didn't say. He just said that that seemed to be the only thing that all the people had in common was that they ate shredded wheat, and most of them ate a lot of it. This even happened to a 17-year-old schoolgirl walking home from school one day. She just burst into flames.
+He didn't say. He just said that that seemed to be the only thing that all the people had in common was that they ate shredded wheat, and most of them ate a lot of it.
+
+[02:46:46] Art Bell:  
+Huh.
+
+[02:46:46] Caller 33 (Cindy):  
+This even happened to a 17-year-old schoolgirl walking home from school one day. She just burst into flames.
 
 [02:46:53] Art Bell:  
 I don't want to believe that can occur.

@@ -1031,16 +1031,28 @@ Yeah, I certainly. So you don't even given the. You admit there could be a timel
 We always know there's a timeline problem. We know that now.
 
 [01:13:59] Art Bell:  
-Well, see, that's a little bit of hope. Where before you were so sure, Ed, about even the when of it, really, that it was depressing to listen to. I mean, I guess this is going to happen, but you know, if it happens a generation or so from now, that's a big difference for most of us.
+Well, see, that's a little bit of hope. Where before you were so sure, Ed, about even the when of it, really, that it was depressing to listen to. I mean, I guess this is going to happen, but you know, if it happens a generation or so
+
+[01:14:15] Edward A. Dames:  
+No.
+
+[01:14:15] Art Bell:  
+from now, that's a big difference for
+
+[01:14:17] Edward A. Dames:  
+No.
+
+[01:14:17] Art Bell:  
+most of us.
 
 [01:14:18] Edward A. Dames:  
-Well, it's not going to be a generation; it's going to be within the next five years to a decade max. That's I'll hang
+No, well, it's not going to be a generation; it's going to be within the next five years to a decade max. That's- I'll hang my hat on that.
 
 [01:14:25] Art Bell:  
-My hat. Okay, all right. Hanging your hat on that. Fine.
+And- Okay. Oh, all right. Hanging your hat on that. Five years to a decade.
 
 [01:14:28] Edward A. Dames:  
-Hanging my hat. There's one thing. I don't want to interrupt you for one thing. I have a bone to pick with your your with the Bugsport cartoonist Ted Bastien. His last week's Bugsport, which is still on your website on remote viewing, he's got me remote viewing a gray, and then the gray uses me my ectoplasm as a not only a coat rack but a hat rack too.
+Speaking about hanging a hat, there's one thing. I'm going to interrupt you for one thing. I have a bone to pick with your your with the Bugsport cartoonist Ted Bastien. His last week's Bugsport, which is still on your website on remote viewing, he's got me remote viewing a gray, and then the gray uses me my ectoplasm as a not only a coat rack but a hat rack too.
 
 [01:14:51] Art Bell:  
 Really?

@@ -418,7 +418,7 @@ Yeah, that's what it does.
 I'd rather be nefarious than legendary.
 
 [00:43:06] Art Bell:  
-Well, to some, I'm sure you are nefarious. It's great. Why? It's how long, George, since we have spoken?
+Well, to some, I'm sure you are nefarious. It's great. Boy, it's- how long, George, since we have spoken?
 
 [00:43:14] George Knapp:  
 Gosh, a couple of years, four or five years,

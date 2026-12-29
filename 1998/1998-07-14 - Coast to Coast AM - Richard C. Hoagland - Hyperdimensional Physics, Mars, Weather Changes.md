@@ -298,7 +298,13 @@ And obviously now you know where I think we should vote. Well, it looks like the
 Brother,
 
 [00:19:23] Richard C. Hoagland:  
-At ten followed by thirty-one zeros. In favor of intelligence. In other words, it's a lead pipe. Since there is no way to escape from the fact that Cydonia is artificial. Period. End of discussion. Let's move on to what the hell does it mean? So the fact that the Japanese are sending a mission and are talking manned mission and are sending a mission five months early to put it in parking orbit so they absolutely positively can get this thing launched in space in case their launch site goes away is some indication maybe finally that somebody besides us crazies thinks this is important for the human condition. Or at least,
+At ten followed by thirty-one zeros. In favor of intelligence. In other words, it's a lead pipe. Since there is no way to escape from the fact that Cydonia is artificial. Period. End of discussion. Let's move on to what the hell does it mean? So the fact that the Japanese are sending a mission and are talking manned mission,
+
+[00:19:44] Art Bell:  
+Mm-hmm.
+
+[00:19:44] Richard C. Hoagland:  
+And are sending a mission five months early to put it in parking orbit so they absolutely positively can get this thing launched in space in case their launch site goes away is some indication maybe finally that somebody besides us crazies thinks this is important for the human condition. Or at least,
 
 [00:20:03] Art Bell:  
 Well, you know, look. With regard to our origins, I there are fewer important questions. Maybe whether there's life after death, and we may find that out when we know more about our origins, so it could all be answered at once. It's an important question, and I can understand the Japanese feel that way about it. So anyway, it was a mystery, and I had to ask you about it. Here's another little item for you. As you know, there were movies recently, Deep Impact, then Armageddon, and now a UPI story in front of me, dated July 14th today. A new NASA program to detect, track, and characterize potentially dangerous asteroids and comets that could approach Earth is being set up at NASA's Jet Propulsion Laboratory in Pasadena. NASA's Near Earth Object Program Office will try to locate at least 90% of the estimated 2,000 asteroids and comets that have approached the Earth and are larger than about two thirds of a mile in diameter by the end of the decade. So now, all of a sudden, they're in a big rush, Richard, to identify at least 90% of these. It was no big deal. What are we to imagine that Deep Impact and similar end of the world movies have driven NASA to suddenly cut loose the money to do this or what?

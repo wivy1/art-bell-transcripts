@@ -906,17 +906,35 @@ Oh.
 [01:08:35] Edward A. Dames:  
 But the point is, and one of the other instances that Colm was talking about.
 
-[01:08:40] Art Bell:  
-Oh well, that's not good at all, Ed. Just to show us that we are butchers. Yeah. Oh, that's not that's not good.
+[01:08:53] Art Bell:  
+Oh well, that's not good at all, Ed. Just to show us that we are butchers?
 
-[01:08:45] Edward A. Dames:  
-Colm talked about another instance, and in fact, that's on the National Institute for Discovery Science website. You can see an eyeball one on another case, and the eyeball of the cow has been removed and is looking back at butchered animals,
+[01:08:56] Edward A. Dames:  
+Yeah.
 
-[01:09:01] Art Bell:  
+[01:08:56] Art Bell:  
+Oh, that's not-
+
+[01:08:56] Edward A. Dames:  
+Colm-
+
+[01:08:57] Art Bell:  
+That's not good.
+
+[01:08:58] Edward A. Dames:  
+Well, Colm talked about another instance, and in fact, that's on the National Institute for Discovery Science website. You can see an eyeball one on another case, and the eyeball of the cow has been removed and is looking back
+
+[01:09:12] Art Bell:  
+At the cow.
+
+[01:09:12] Edward A. Dames:  
+At the butchered animal.
+
+[01:09:13] Art Bell:  
 That is correct. Yeah.
 
-[01:09:02] Edward A. Dames:  
-Okay, it's the point that's being made here is that we have turned into butchers, and we're being cloyed about that. It is not like we slaughter an animal and say prayers and are appreciative of that animal. Most people who are bitten into a hamburger, some people have never even seen the cow, the the cow. They've never people who grow up in the city have never seen anything other than a picture of what makes the meat that they're biting into. There's no respect for life. There's no appreciation for it. Okay.
+[01:09:14] Edward A. Dames:  
+Okay, it's- but the point that's being made here is that we have turned into butchers, and we're being cloyed about that. It is not like we slaughter an animal and say prayers and are appreciative of that animal. Most people who are bitten into a hamburger, some people have never even seen the cow, the the cow. They've never people who grow up in the city have never seen anything other than a picture of what makes the meat that they're biting into. There's no respect for life. There's no appreciation for it. Okay.
 
 [01:09:37] Art Bell:  
 Well, that's that's a that's a worry. If that's the message, if that's really the message, that's a really worrisome message, Ed, because that's the kind of message you send before you, before you, before you act.

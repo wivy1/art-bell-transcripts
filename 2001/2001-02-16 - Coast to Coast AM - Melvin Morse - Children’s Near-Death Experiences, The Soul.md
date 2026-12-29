@@ -2036,10 +2036,10 @@ Okay.
 All right. Thank you very much for the call. Now, what I took out of that, Doctor, that was interesting was that most people, by way of premonition, or just you know, if it's a woman, feminine intuition, whatever you want to call it, know they're going to die.
 
 [02:05:36] Melvin Morse:  
-Yes, I agree. Yeah, that's you know that's the more exciting part of my research to me. You know that this same area of the brain that allows us to have the near-death experience is the same area of the brain that is that accounts for our everyday intuition. Yeah, the intuition is
+Yes, I agree. Yeah, that's you know that's the more exciting part of my research to me. You know that this same area of the brain that allows us to have the near-death experience is the same area of the brain that is that accounts for our everyday intuition. Yeah, the intuition is not-
 
 [02:05:51] Art Bell:  
-Not. See, I'm going to say this one more time. Why is all of this all that exciting if there's a brief spurt and then followed by blackness or just being a memory circulating out in the ether eternally, but nothing that resembles consciousness? Why is it exciting? Because it's a short little thing.
+But see, I'm going to say this one more time. Why is all of this all that exciting if there's a brief spurt and then followed by blackness or just being a memory circulating out in the ether eternally, but nothing that resembles consciousness? Why is it exciting? Because it's a short little thing.
 
 [02:06:12] Melvin Morse:  
 You know, I guess I've been around so many children that have near-death experiences that have emphasized to me. They say it again and again that what they learn from their near-death experience is that life is for living and the light is for later.

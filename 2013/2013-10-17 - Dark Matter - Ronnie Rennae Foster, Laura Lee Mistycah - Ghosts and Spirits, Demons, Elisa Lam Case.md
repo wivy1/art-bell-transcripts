@@ -1229,7 +1229,13 @@ It depends on who you asked and which.
 Well, the leaders, and then they would say, "we don't have leaders."
 
 [01:43:58] Laura Lee Mistycah:  
-Well, this is true, and because it's an underground movement, and as soon as you have a leader, then they would be a target. And so it was very well organized that way, where there's no leader, everybody is just following this idea of the banksters ruining everybody's lives. Right.
+Well, this is true, and because it's an underground movement, and as soon as you have a leader, then they would be a target. And so it was-
+
+[01:44:08] Art Bell:  
+Good point.
+
+[01:44:09] Laura Lee Mistycah:  
+It was very well organized that way, where there's no leader, everybody is just following this idea of the banksters ruining everybody's lives. Right.
 
 [01:44:23] Art Bell:  
 Well, they weren't wrong about that, were they?

@@ -2020,10 +2020,10 @@ Okay. Clothing. Have the right clothing. Sleeping bags are cheap. Get a couple s
 Got it. All right. Real quick, Stockton, California. You've been waiting. Thank you. You're on the air.
 
 [02:23:16] Caller 5:  
-Hey, Cody. Great show. I just have one quick question. Are you big into hunting? Oh, and also, what is like your diet when whether or not you're outdoors or in the bush, or not?
+Hey, Cody. Great show. I just have one quick question. Are you big into hunting at all? And also, what is like your diet when whether or not you're outdoors or in the bush, or not?
 
 [02:23:27] Art Bell:  
-Okay.
+Hmm. Okay.
 
 [02:23:29] Cody Lundin:  
 In the bush is variable. It depends on what course I'm doing. Some have food, some don't, and I eat quite a bit. I eat like six times a day. I love to train. You know, I love to train a lot, so I eat lots of protein. Very simple sprouted breads. You know, I have a pretty simple monotone diet: sweet potatoes, protein, sprouted bread, and then repeat process. You know, vegetables for dinner with more protein. I'm not a paleo diet. I'm not doing that, but I have a pretty boring diet.

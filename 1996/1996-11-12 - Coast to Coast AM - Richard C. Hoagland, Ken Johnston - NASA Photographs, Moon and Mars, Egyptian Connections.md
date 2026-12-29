@@ -1160,7 +1160,7 @@ Yeah.
 And everything they say-
 
 [01:44:06] Caller 1:  
-Well, no, they're not. They're not off. You're trying to make this huge leap from the fact that I agree there are things that the general public is not privy to, but that doesn't mean that because we're not told everything, you make this huge leap as to what it is that we're not being told.
+Well, no, they're not. They're not off. You're trying to make this huge leap from the fact that obviously I agree there are things that the general public is not privy to, but that doesn't mean that because we're not told everything, you make this huge leap as to what it is that we're not being told.
 
 [01:44:27] Art Bell:  
 All right, let let me stop you.

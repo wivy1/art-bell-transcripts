@@ -334,13 +334,19 @@ Laying. As far as I was concerned, dead on the ground, within about two and a ha
 God, and you were as sick as a dog. How long did that last?
 
 [00:34:20] Jonathan Reed:  
-Probably about two and a half hours. I couldn't get up. I would try to get up. I would fall back down. I'd try to slow down my breathing, and I would be gasping for breath. I felt like something had instantly hit me, had overcome me, had taken over my whole body at the second that the impact of the branch hit his skull. And again, this didn't make any sense to me. It didn't make any logical sense. Prior to this, I was feeling just fine. It was just a normal day. But the
+Probably about two and a half hours. I couldn't get up. I would try to get up. I would fall back down. I'd try to slow down my breathing, and I would be gasping for breath. I felt like something had instantly hit me, had overcome me, had taken over my whole body at the second that the impact of the branch hit his skull. And again, this didn't make any sense to me. It didn't make any logical sense. Prior to this, I was feeling just fine. It was just a normal day. But the second-
 
 [00:34:59] Art Bell:  
 Something transmitted to you through that.
 
 [00:35:03] Jonathan Reed:  
-Yes, and the closest thing that I can relate it to that other people have since identified to me is the same feeling that people have said when they had had some kind of radiation poisoning.
+Yes, and
+
+[00:35:04] Art Bell:  
+Yeah.
+
+[00:35:04] Jonathan Reed:  
+The closest thing that I can relate it to that other people have since identified to me is the same feeling that people have said when they had had some kind of radiation poisoning.
 
 [00:35:20] Art Bell:  
 Wow!

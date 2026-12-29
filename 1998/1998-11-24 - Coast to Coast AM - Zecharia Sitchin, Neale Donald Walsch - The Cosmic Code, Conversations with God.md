@@ -1817,7 +1817,13 @@ Yes. I love your pictures, and I have you on sound as well.
 Well, cross your fingers, knock on wood. We should have streaming videos soon. So in other words, you can actually see me like on television.
 
 [03:05:29] Caller 18 (Terry):  
-Oh. That would be neat.
+Oh.
+
+[03:05:30] Art Bell:  
+Hmm.
+
+[03:05:32] Caller 18 (Terry):  
+That would be neat.
 
 [03:05:33] Art Bell:  
 That would be neat, but I'm not supposed to talk about it. So.

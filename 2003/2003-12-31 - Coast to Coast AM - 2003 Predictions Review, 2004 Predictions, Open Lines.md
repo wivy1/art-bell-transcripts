@@ -1609,10 +1609,10 @@ Okay. I predict that on Coast to Coast, this will be the first time it'll be exp
 You have your radio on in the background, don't you?
 
 [01:06:56] Caller 24:  
-See that you know.
+It's way in the other room. I didn't think you'd hear that. I cut the one off.
 
 [01:06:57] Art Bell:  
-But see, it's not a matter of me hearing it; it's that you're hearing it, and it's confusing you and making you pause.
+See, that- you know, but see, it's not a matter of me hearing it; it's that you're hearing it, and it's confusing you and making you pause.
 
 [01:07:04] Caller 24:  
 No, no, no, no, no! I'm not even listening to that. If you're not hearing it, that's fine. I want to predict. I want to predict that something will come up in this election year.

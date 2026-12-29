@@ -1142,22 +1142,16 @@ Well, that would fit in with what I've been told about a spirit and the time fra
 No, just sense the presence and the temperature. It was definitely it was a like a bone chilling cold.
 
 [01:20:10] Sue Kovach:  
-Yeah, that's real common also. Feeling cold.
+Yeah, that's real common also. Feeling cold. Huh. Interesting.
 
 [01:20:16] Art Bell:  
 Very interesting. I very much appreciate your call, sir.
 
-[01:20:20] Sue Kovach:  
-Thank you very much, Art.
+[01:20:20] Caller 4:  
+Thank you very much, Art. Have a good night.
 
 [01:20:21] Art Bell:  
-Have a good night.
-
-[01:20:22] Caller 4:  
-You too.
-
-[01:20:23] Art Bell:  
-Take care. I'm really shocked that so many are coming forward. Even on the vote, I'm just absolutely shocked. West of the Rockies, you're on the air with Sue Kovach and Art Bell. Hi.
+Right. You too. Take care. I'm really shocked that so many are coming forward. Even on the vote, I'm just absolutely shocked. West of the Rockies, you're on the air with Sue Kovach and Art Bell. Hi.
 
 [01:20:33] Caller 5:  
 Hello, Art.

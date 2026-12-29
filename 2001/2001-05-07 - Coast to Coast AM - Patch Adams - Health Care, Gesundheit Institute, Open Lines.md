@@ -152,10 +152,10 @@ That's right. That's right.
 And I was one of those people. I was a happy-go-lucky, playful kid until those two years. Then the last hospitalization, I changed my life forever. I looked around. I didn't see a staff any happier than the patients.
 
 [00:14:10] Art Bell:  
-When it came on, when this came on to you, I mean, you were pretty much happy-go-lucky, and then boom. Is it like a big curtain coming down in your life? Do you have any
+When it came on, when this came on to you, I mean, you were pretty much happy-go-lucky, and then boom. Is it like a big curtain coming down in your life? Do you have any memory?
 
 [00:14:21] Patch Adams:  
-Long enough ago to where I mostly philosophize about it than have a fully clear memory? I was a happy go lucky nerd kid. My father died. We were uprooted, came back to America, and the hate and the racism it was everywhere. People being denied eating at food counters and going to the bathroom and drinking fountains. It was inexcusable.
+Well, it was long enough ago to where I mostly philosophize about it than have a fully clear memory. I was a happy go lucky nerd kid. My father died. We were uprooted, came back to America, and the hate and the racism it was everywhere. People being denied eating at food counters and going to the bathroom and drinking fountains. It was inexcusable.
 
 [00:14:49] Art Bell:  
 Yes,
@@ -848,10 +848,10 @@ Okay, yeah, but you were suicidal. Do you think that if you had not committed yo
 I mean, that's speculation.
 
 [00:59:52] Art Bell:  
-What is
+Well, it is, and only you-
 
 [00:59:53] Patch Adams:  
-Years ago,
+Forty years ago.
 
 [00:59:54] Art Bell:  
 And only you can answer that. I mean, did that save you?
@@ -1922,7 +1922,7 @@ But you know, there were a couple of days. I just, you know, I'm just explaining
 Well, it's a pretty obvious thing. I've only been saying it for the last million years. `www.artbell.com`. That's not a real hard one.
 
 [02:14:52] Caller 12 (The Shadow):  
-Right. And then I
+Right. And then I remember-
 
 [02:14:53] Art Bell:  
 `artbell.com`. I mean, come on.
@@ -1931,10 +1931,16 @@ Right. And then I
 Right. I remembered mindspring.
 
 [02:14:57] Art Bell:  
-No, no, no. That's my email address. Right. Is my website.
+No, no, no. That's my email address.
+
+[02:14:59] Caller 12 (The Shadow):  
+Right.
+
+[02:15:00] Art Bell:  
+`artbell.com` is my website.
 
 [02:15:01] Caller 12 (The Shadow):  
-I know that now, but that's what I was thinking at that time. You know that maybe it's `mindspring.com`.
+Right. I know that now, but that's what I was thinking at that time. You know that maybe it's `mindspring.com`.
 
 [02:15:07] Art Bell:  
 Well, that's because you were a newbie and didn't know what you were doing.
@@ -3062,13 +3068,13 @@ You should know that the Coriolis effect has been proven wrong. Water can spiral
 Well, I've never heard that.
 
 [03:07:06] Caller 29 (Lenny):  
-Well, it is. You could ask Michio Kaku or some of your more knowledgeable computer people could email you the facts. But it has been proven wrong
+Well, it is. You could ask Michio Kaku or some of your more knowledgeable computer people could email you the facts. But it has been proven wrong.
 
 [03:07:14] Art Bell:  
-As a natural circumstance. Yes,
+As a natural circumstance?
 
 [03:07:16] Caller 29 (Lenny):  
-As a natural circumstance.
+Yes, as a natural circumstance.
 
 [03:07:17] Art Bell:  
 I've but I've watched water go down tubs and I've watched it go down drains and I've watched it go down so many things and I've never seen it go the other way.

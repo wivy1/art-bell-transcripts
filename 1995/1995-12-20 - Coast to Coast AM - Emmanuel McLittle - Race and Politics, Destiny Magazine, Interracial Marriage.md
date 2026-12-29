@@ -2929,10 +2929,16 @@ It's a distraction because it's painful in there.
 Mm-hmm.
 
 [02:50:42] Emmanuel McLittle:  
-The discoveries are painful. The truth that you are not is painful. A reality that you didn't create is painful. The brick wall that will smash your head is you don't acknowledge this reaction reality is painful, and we all want to avoid pain.
+The discoveries are painful. The truth that you are not is painful. A reality that you didn't create is painful. The brick wall that will smash your head if you don't acknowledge this reaction reality is painful, and we all want to avoid pain.
 
 [02:51:03] Caller 21:  
-So in a sense, in a sense, ignorance is bliss.
+So in a sense-
+
+[02:51:03] Emmanuel McLittle:  
+But you cannot.
+
+[02:51:04] Caller 21:  
+In a sense, ignorance is bliss.
 
 [02:51:07] Emmanuel McLittle:  
 Sort of a high.

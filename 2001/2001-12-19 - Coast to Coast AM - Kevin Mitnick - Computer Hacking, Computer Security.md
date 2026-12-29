@@ -854,7 +854,13 @@ And because if you try to, you know, information just always has a way of becomi
 But again, between those times, a lot of the hacker wannabes grab onto it and do a lot of damage.
 
 [01:17:47] Kevin Mitnick:  
-That is true. It's a double-edged sword. When you publish information, especially when it comes to security vulnerabilities, if that vulnerability, well, the good thing is hopefully the people that are the security staff or the system administrators are really are exercising, you know, some you know watch over their systems. All right, vigilant. So, with that said, they should be applying the security patches. You know, the patches which are the fixes to these security problems. They should be.
+That is true. It's a double-edged sword. When you publish information, especially when it comes to security vulnerabilities, if that vulnerability, well, the good thing is hopefully the people that are the security staff or the system administrators are really are exercising, you know, some you know watch over their systems.
+
+[01:18:09] Art Bell:  
+All right. Do you-
+
+[01:18:10] Kevin Mitnick:  
+Being vigilant. So, with that said, they should be applying the security patches. You know, the patches which are the fixes to these security problems. They should be.
 
 [01:18:19] Art Bell:  
 But these guys aren't going to the manufacturers and saying, "Hey, guys, look, you got a problem." They're posting something. Hey, guys, guess what I found? Look at this. Try it. That's what's really going on there.
@@ -2234,7 +2240,13 @@ Yeah, well, you know, Kevin, there are others who would say, but a lot of things
 That sounds like something that would come from the prosecutor.
 
 [02:35:14] Art Bell:  
-I know. That's what I say, though. A lot of people do say that sort of thing, and imagine, yeah, but imagine their fear of turning you loose on a, you know, by then probably a 3 gigahertz machine, a million times more powerful than what you did before. I mean, they're that's how they're going to think, right?
+Oh, I know. I know. That's what I say, though. A lot of people do say that sort of thing, and-
+
+[02:35:19] Kevin Mitnick:  
+See, in hacking, you grow out of it.
+
+[02:35:19] Art Bell:  
+Imagine- yeah, but imagine their fear of turning you loose on a, you know, by then probably a 3 gigahertz machine, a million times more powerful than what you did before. I mean, they're that's how they're going to think, right?
 
 [02:35:37] Kevin Mitnick:  
 Of course, they'll think, you know, that they'll think recidivism, and I, oh, that's great, and I understand that, and they can go ahead and think like that, or anyone could think like that, but I know in my heart that I've grown out of this. It's it was fun. I did it. I did it for the thrill. I did it for the challenge. I did it for the intellectual curiosity. I mean, curiosity was a huge factor, of course. And now, I can take these same skills that I have and use it to help people protect themselves against, you know, security problems. Because in today's world, which is a lot different, as you know, Art, from, you know, back in the mid-'80s or even early '80s, the world has changed with computer security. It's a business enabler. There was no internet back then. Was the ARPANET. I don't know if you've used the ARPANET back then, but it was totally different.

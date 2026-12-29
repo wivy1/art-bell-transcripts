@@ -3634,10 +3634,10 @@ Yes, it would.
 So?
 
 [02:26:26] Caller 65:  
-Passive takeover.
+In a passive takeover.
 
 [02:26:29] Art Bell:  
-Once U.S. South. Boy, I'll tell you that'll be something. All right, all right. So you believe Castro will die? You believe the parties taking over will align themselves with Mexico and then demand some U.S. territory as theirs?
+Wants U.S. South. Boy, I'll tell you that'll be something. All right, all right. So you believe Castro will die? You believe the parties taking over will align themselves with Mexico and then demand some U.S. territory as theirs?
 
 [02:26:47] Caller 65:  
 Well, I don't know whether you could say demand. They'll just declare they have enough people there. They'll just declare that it is theirs. I have enough people in place, and there, they'll just say, "Hey, you're part of us now."

@@ -197,7 +197,7 @@ And I'm not a Trav-T tech of time. I'm like I said, I'm an agriculturist. I've I
 All right. Nevertheless, you're aware of what this
 
 [00:10:10] Single Seven:  
-Right. I've been briefed on
+Right. I've been briefed on the mission.
 
 [00:10:12] Art Bell:  
 Climate team is doing, and what is it that turned you against their mission so much so that you're now a rogue traveler?
