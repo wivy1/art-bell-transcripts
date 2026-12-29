@@ -938,7 +938,19 @@ I could perhaps grasp that we are getting close on many fronts in terms of under
 And progress is accelerating. It's kind of Moore's law, you know, the law of the computer capacity doubles every 18 months. It's that concept writ large, and I think we are close. And that's one of the most because for my theory to be hold any water, intelligence has to evolve far beyond the human level of intelligence.
 
 [01:13:50] Art Bell:  
-All right, let's say that life is rare, but it's out there, much as we were seeded, or however you view it. There are many who think that planets like ours come and this is the important part. Also go yep on a somewhat regularly scheduled basis, and it's kind of a race to see whether we develop technologically to the point that we can control our own fate, or one of the many things that could get us gets us.
+All right, let's say that life is rare, but it's out there, much as we were seeded, or however you view it.
+
+[01:13:57] James Gardner:  
+Mm-hmm.
+
+[01:13:58] Art Bell:  
+There are many who think that planets like ours come and this is the important part. Also go.
+
+[01:14:06] James Gardner:  
+Yep.
+
+[01:14:07] Art Bell:  
+On a somewhat regularly scheduled basis, and it's kind of a race to see whether we develop technologically to the point that we can control our own fate, or one of the many things that could get us gets us.
 
 [01:14:23] James Gardner:  
 I really agree with that viewpoint.
@@ -1457,7 +1469,13 @@ Very interesting. I have a lot of folks who love the science, the edgy science o
 You want to try to answer that one now?
 
 [01:50:11] James Gardner:  
-I guess basically what I said before, which is that I'm intent upon exploring this as a scientific hypothesis, and that means using the methods of science, sticking within the framework of science. Because I think there's something terribly exciting from purely a scientific perspective to be learned here. This is the this is what you know. This is what Brian Greene, the physicist and superstring theory, he calls it the deepest problem in all of science: Why is the universe life-friendly? And I'm determined to push the frontier and try to explore that.
+I guess basically what I said before, which is that I'm intent upon exploring this as a scientific hypothesis, and that means using the methods of science, sticking within the framework of science. Because I think there's something terribly exciting from purely a scientific perspective to be learned here. This is the this is what you know. This is what Brian Greene, the physicist and superstring theory, he calls it the deepest problem in all of science:
+
+[01:50:42] Art Bell:  
+Yes.
+
+[01:50:43] James Gardner:  
+Why is the universe life-friendly? And I'm determined to push the frontier and try to explore that.
 
 [01:50:48] Art Bell:  
 James, do you think we have immortal souls?

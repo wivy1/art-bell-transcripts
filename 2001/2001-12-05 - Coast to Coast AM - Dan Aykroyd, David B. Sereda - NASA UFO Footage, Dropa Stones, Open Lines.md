@@ -1678,7 +1678,13 @@ Yeah, what are we all? We're supposed to respect the teacher, the cop on the str
 We want to talk to that entity. That's right.
 
 [02:29:02] Dan Aykroyd:  
-And you'd have that breakdown in society and that disrespect for authority. People not going to work. People not going to church. Well, this is the theory, anyway. I think humankind at this point today, in the year 2001, with all that's happening on the planet, with 50% of the people in polls taken all the time believing in paranormal and supernatural events, that there is much more beyond the four dimensions that we live in, much more than we see. I think people are ready to handle it, and I think that Brookings Report was done in you know a half a century ago, and times have changed, technologies changed, and I think people are ready for a revelation.
+And you'd have that breakdown in society and that disrespect for authority. People not going to work. People not going to church. Well, this is the theory, anyway. I think humankind at this point today, in the year 2001, with all that's happening on the planet, with 50% of the people in polls taken all the time believing in paranormal and supernatural events, that there is much more beyond the four dimensions that we live in,
+
+[02:29:27] Art Bell:  
+You bet.
+
+[02:29:27] Dan Aykroyd:  
+Much more than we see. I think people are ready to handle it, and I think that Brookings Report was done in you know a half a century ago, and times have changed, technologies changed, and I think people are ready for a revelation.
 
 [02:29:46] Art Bell:  
 Well, to some degree, perhaps, Dan, but I'll tell you, I talk to a number of fundamentalists on this program all the time. They're not ready.

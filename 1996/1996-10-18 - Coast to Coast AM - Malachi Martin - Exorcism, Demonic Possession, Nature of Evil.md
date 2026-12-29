@@ -1066,7 +1066,19 @@ Can you hear me?
 Yes, very well. Thank you.
 
 [02:08:37] Malachi Martin:  
-Good. If you are in that condition, if you think you fulfill all those conditions in your life, you should apply to the local bishop, the bishop of the diocese in which you live. I don't know what that diocese is. I don't need to know. San Francisco diocese. San Francisco. Yeah. Well, there may be a difficulty there because. lot of the clergy in San Francisco have given up any belief in the existence of evil, above all in the existence of evil spirits, and I wouldn't at all be surprised if the Archbishop of San Francisco is among those.
+Good. If you are in that condition, if you think you fulfill all those conditions in your life, you should apply to the local bishop, the bishop of the diocese in which you live. I don't know what that diocese is. I don't need to know.
+
+[02:08:54] Caller 1 (Eva):  
+San Francisco diocese.
+
+[02:08:55] Malachi Martin:  
+San Francisco, yeah. Well, there may be a difficulty there because
+
+[02:09:00] Caller 1 (Eva):  
+Yeah.
+
+[02:09:01] Malachi Martin:  
+A lot of the clergy in San Francisco have given up any belief in the existence of evil, above all in the existence of evil spirits, and I wouldn't at all be surprised if the Archbishop of San Francisco is among those.
 
 [02:09:18] Caller 1 (Eva):  
 Yeah.

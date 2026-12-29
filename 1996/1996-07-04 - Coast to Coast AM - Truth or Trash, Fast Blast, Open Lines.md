@@ -2624,10 +2624,16 @@ And guess what come out?
 Your Japanese fighting fish.
 
 [01:48:00] Caller 71 (Angel Eyes):  
-Yes, sir. Alive, one piece.
+Yes, sir. He come out in one piece.
 
-[01:48:03] Art Bell:  
-He oh, that's that's like Alien. It's, you know. That must have been truly disgusting to watch.
+[01:48:02] Art Bell:  
+Alive? He- Oh, that's that's like, that's like Alien.
+
+[01:48:08] Caller 71 (Angel Eyes):  
+It's, uh, you know.
+
+[01:48:10] Art Bell:  
+That must have been truly disgusting to watch.
 
 [01:48:11] Caller 71 (Angel Eyes):  
 Yeah, it was. After the water, you know, we had to drain out most of the water for the blood.

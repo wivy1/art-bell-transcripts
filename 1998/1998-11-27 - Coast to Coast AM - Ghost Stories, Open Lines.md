@@ -670,7 +670,7 @@ Yes.
 Kind of like an adobe little house, like you would see part of a ranch or a very small village. And this woman appeared in the door, and she was what you would call old. She's probably about a 20-year-old, really beautiful señorita. I mean, she was just gorgeous with long, flowing hair, and a smile that would melt your heart. I mean, this was like, wow, you know what's going on. Anyway, she beckoned to me to come to the door, and as soon as my foot hit the threshold of this little house, I was kind of transported into her, if you know what I mean. It's like she melded with me, for want of a better word.
 
 [00:49:12] Art Bell:  
-Mmm.
+Mmm. Spock-
 
 [00:49:12] Caller 6:  
 We were like one person.
@@ -2191,7 +2191,13 @@ We were playing. He said we were playing with fire too close to gasoline, and he
 Would be released. Yes.
 
 [02:20:39] Caller 20:  
-Would be released, and he explained to us that those were a couple bodies, and there are a couple other spirits and other houses out there, in Village de L'Est, that are haunted. You know, and-
+Would be released.
+
+[02:20:39] Art Bell:  
+Mm-hmm.
+
+[02:20:40] Caller 20:  
+And he explained to us that those were a couple bodies, and there are a couple other spirits and other houses out there, in Village de L'Est, that are haunted. You know, and-
 
 [02:20:51] Art Bell:  
 As I said earlier, even at the best of times, sir, in your city, it's a haunted kind of place. Now, I think that the book that I read that kind of parallels what he just said - actually, it comes pretty close to it - is called Speaker for the Dead. If you ever get a chance to read Speaker for the Dead, definitely do it. In fact, I've been meaning to interview the author of that book for some time, and I almost I had it lined up, and I don't know what I did. It must have slipped by me. I'll get on that again. Good morning. You're on the air in what we call Ghost to Ghost AM. Where are you, please?
@@ -2503,13 +2509,19 @@ Well, this is so great. First of all, I guess to start the whole thing, I've bee
 There may be some people who don't know what the Underground Railroad is.
 
 [02:38:36] Caller 24 (Jo):  
-The Underground Railroad was all of the connections that were made from the South all the way up to Canada to help the slaves escape from the South. So this was a home that was built while it was being built. He was an abolitionist, and he actually built his home to provide for this, so that he would help keep the slaves in a safe area. Even though they wouldn't just hide in these little cubby holes or anything for a long period of time, only if the sheriffs would come would they need to hide. But they had it all protected, so that they could help to have one that was safe, and they would move on to another station closer and closer. Like up through the route, came through Silver Creek, Buffalo, that kind of area, and then up into Canada until they were free in the country.
+The Underground Railroad was all of the connections that were made from the South all the way up to Canada to help the slaves escape from the South. So this was a home that was built while it was being built. He was an abolitionist, and he actually built his home to provide for this, so that he would help keep the slaves in a safe area. Even though they wouldn't just hide in these little cubby holes or anything for a long period of time, only if the sheriffs would come would they need to hide. But they had it all protected, so that they could help to have one that was safe, and they would move on to another station closer and closer. Like up through the route, came through Silver Creek, Buffalo, that kind of area, and then up into Canada until they were free.
 
 [02:39:31] Art Bell:  
 Right.
 
+[02:39:31] Caller 24 (Jo):  
+In the country.
+
+[02:39:32] Art Bell:  
+Right.
+
 [02:39:32] Caller 24 (Jo):  
-Right. So, and this is, and it's written up in all the books and everything because it's one of the few places left standing, which makes us kind of nervous because it is old and it's huge and it has all its little hiding places and beautiful wood. And the reason I chose it was because I love antiques. And I knew it was haunted from the stories that I'd heard in the small town. You know, people talk. But it didn't bother me because that kind of thing doesn't bother me. But we had, first, right away, we were doing our- As we moved in, my one-year-old - we were doing all the painting and, you know, refurbishing the home and doing things that we needed to do to fix it up. But right away we could tell that there was an entity there.
+So, and this is, and it's written up in all the books and everything because it's one of the few places left standing, which makes us kind of nervous because it is old and it's huge and it has all its little hiding places and beautiful wood. And the reason I chose it was because I love antiques. And I knew it was haunted from the stories that I'd heard in the small town. You know, people talk. But it didn't bother me because that kind of thing doesn't bother me. But we had, first, right away, we were doing our- As we moved in, my one-year-old - we were doing all the painting and, you know, refurbishing the home and doing things that we needed to do to fix it up. But right away we could tell that there was an entity there.
 
 [02:40:25] Art Bell:  
 Right.

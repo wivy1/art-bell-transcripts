@@ -2344,7 +2344,13 @@ Other members of the immediate family and prominent friends and associates.
 You mean, in the middle of the night, the husband is liable to find his wife gorging herself upon him?
 
 [01:57:30] J. Gordon Melton:  
-Something like that. It's usually the other way around that the husband is likely to come back and gorge himself on the wife. There's actually a tradition in gypsy culture that of husbands coming back and having sex with their wives, and there's this kind of interesting connection. If during the first year after a woman becomes a widow, if she becomes pregnant, it is generally attributed to the action of her husband having become a vampire and coming back and raped her.
+Something like that. It's usually the other way around that the husband is likely to come back and gorge himself on the wife.
+
+[01:57:38] Art Bell:  
+Oh.
+
+[01:57:38] J. Gordon Melton:  
+There's actually a tradition in gypsy culture that of husbands coming back and having sex with their wives, and there's this kind of interesting connection. If during the first year after a woman becomes a widow, if she becomes pregnant, it is generally attributed to the action of her husband having become a vampire and coming back and raped her.
 
 [01:58:06] Art Bell:  
 Ooh,

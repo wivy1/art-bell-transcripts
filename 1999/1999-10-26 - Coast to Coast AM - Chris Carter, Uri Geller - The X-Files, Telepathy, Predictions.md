@@ -421,7 +421,13 @@ I think you're right.
 Huh. So, I really want to thank you for coming and being on the program tonight.
 
 [00:36:25] Chris Carter:  
-My pleasure. I know. I owe you.
+My pleasure.
+
+[00:36:25] Art Bell:  
+I know.
+
+[00:36:26] Chris Carter:  
+I owe you.
 
 [00:36:27] Art Bell:  
 No, actually, I well, yeah, you do owe me because I was on Millennium. I love that show. I love doing that show. And by the way, we talked for just a second before we were on the air, and you told me that once you were in one of your own episodes, and you strolled on there, suggesting that they were all over highly paid people.

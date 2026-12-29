@@ -1708,11 +1708,23 @@ All right. Where is your current book available, Guy?
 [01:51:06] Guy Finley:  
 The Intimate Enemy is available in every major chain has it. It came out September 1. They should be on the shelves. If they're not, they'll certainly be there, or they can be ordered.
 
-[01:51:16] Art Bell:  
-Sometimes it takes a little time. So if people go in and don't find it, they've got to ask. Yes. For it to be ordered.
+[01:51:26] Art Bell:  
+Sometimes it takes a little time. So if
 
-[01:51:22] Guy Finley:  
-And of course, our people can visit my website at `www.guyfinley.com`. All lowercase, one word, Guy Finley, and my foundation up there. All of these things are available.
+[01:51:28] Guy Finley:  
+Yes.
+
+[01:51:28] Art Bell:  
+People go in and don't find it, they've got to ask
+
+[01:51:30] Guy Finley:  
+Yes.
+
+[01:51:31] Art Bell:  
+For it to be ordered.
+
+[01:51:31] Guy Finley:  
+Yes. And of course, Art, people can visit my website at `www.guyfinley.com`. All lowercase, one word, Guy Finley, and my foundation up there. All of these things are available.
 
 [01:51:37] Art Bell:  
 Right, and we've got a link on our site as usual to yours.

@@ -3033,7 +3033,13 @@ This is Art?
 What do you think?
 
 [03:16:45] Caller 28:  
-Okay, great. I just wanted to say I've been listening to you for a while too, and this is the second time I've called. Last time I spoke with you was I was living in St. Louis, and it was on Halloween. You're asking about death and things like that. We were talking about ghosts, right? We were talking about ghosts.
+Okay, great. I just wanted to say I've been listening to you for a while too, and this is the second time I've called. Last time I spoke with you was I was living in St. Louis, and it was on Halloween. You were asking about death and things like that.
+
+[03:17:03] Art Bell:  
+We were talking about ghosts.
+
+[03:17:05] Caller 28:  
+Right, we were talking about ghosts.
 
 [03:17:06] Art Bell:  
 Oh yeah.

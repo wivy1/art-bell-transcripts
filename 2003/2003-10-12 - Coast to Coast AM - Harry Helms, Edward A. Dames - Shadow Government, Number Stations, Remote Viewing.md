@@ -2348,7 +2348,19 @@ Well, all right. Qualify that or explain that. What does it matter? Because the 
 The loss of, in terms of biblical revelation, a third of the fishes in the sea, a third of the trees on land and plants, and a third of the people.
 
 [02:40:58] Art Bell:  
-That's a lot. Yeah, I guess in a way, then it doesn't matter. No. Except except for two thirds of the people that are left.
+That's a lot. Yeah, I guess in a way, then it doesn't matter.
+
+[02:41:04] Edward A. Dames:  
+No.
+
+[02:41:04] Art Bell:  
+Except for-
+
+[02:41:05] Edward A. Dames:  
+I mean, no.
+
+[02:41:05] Art Bell:  
+Except for two thirds of the people that are left.
 
 [02:41:08] Edward A. Dames:  
 Well, eventually it'll matter when you have to put when you have to rebuild. Of course, it'll matter. So I'm you know I'm not being curt purposely. I'm just saying that we'll worry about that then.

@@ -1001,7 +1001,13 @@ Yes, absolutely.
 All right, can I ask you gals about suicide, please? There are many, many stories told about those who take their own lives. Now, I don't know how I feel about it myself. I guess I've frequently said to myself, and I don't know if this is wrong or not. Maybe you gals can tell me. And that is, if you had a disease that was horribly painful and was going to be a long, drawn out death, then I don't know that taking your life is that irrational. And I'll leave it at that and throw it back in your court. What happens with suicide?
 
 [01:26:53] Ronnie Rennae Foster:  
-Well, let me first say that most suicides do not cross. Okay, they get stuck, and they get stuck in something we call a time loop. However,
+Well, let me first say that most suicides do not cross. Okay, they get stuck,
+
+[01:27:01] Art Bell:  
+Wonderful.
+
+[01:27:01] Ronnie Rennae Foster:  
+And they get stuck in something we call a time loop. However,
 
 [01:27:05] Art Bell:  
 What kind of justice is that? I'm sorry, but in the case that I just described to you,
@@ -1382,10 +1388,10 @@ Yes, but one God.
 But one God and no hell.
 
 [01:54:10] Ronnie Rennae Foster:  
-No hell unless you want it. But no, God will never, ever, ever, ever, ever send one of His children to hell. It doesn't happen. So that's part of it.
+No hell unless you want it. But no, God will never, ever, ever, ever, ever send one of His children to hell. It doesn't happen. So that's, that's part of it.
 
-[01:54:22] Art Bell:  
-Have you ever been able to discern much from an alien spirit?
+[01:54:21] Art Bell:  
+Okay. Have you ever been able to discern much from an alien spirit?
 
 [01:54:29] Laura Lee Mistycah:  
 From like information-wise, or

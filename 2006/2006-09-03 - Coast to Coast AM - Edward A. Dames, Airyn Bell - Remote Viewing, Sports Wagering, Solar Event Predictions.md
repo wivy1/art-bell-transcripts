@@ -1487,7 +1487,7 @@ I'm on my emergency number, and it looks like somebody didn't like that conspira
 All right, let's caller. Hang on for just a second. You were saying you didn't want to believe it was a conspiracy, but and that's when you went off.
 
 [02:32:15] Edward A. Dames:  
-JFK was shot through the Adam's apple with a flakette from the panel, the front panel of his car, by a remote control. That was one of the things that killed him. Not just the high velocity round.
+JFK was shot through the Adam's apple with a flechette from the panel, the front panel of his car, by a remote control. That was one of the things that killed him. Not just the high velocity round.
 
 [02:32:31] Art Bell:  
 Okay, and then there was one other. It was JFK, Marilyn Monroe, and one other.

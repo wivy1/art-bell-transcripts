@@ -641,7 +641,7 @@ I'm not certain that's true, Art. I don't necessarily agree with that. I think t
 Well, I don't know, Ed. If I were a natural psychic, I've had one grand experience in my life, only one. But if I were a natural psychic and I were experiencing these things on and off, without control, I might be tempted to seek out somebody like yourself to find out what I've got and try to control it. And that that is what you can do, isn't it?
 
 [00:57:47] Ed Dames:  
-That is essentially what we do. Yes, those kinds of things. But we attract people from all walks of life who would like to believe they're psychic. Some of whom are very naturally gifted, and some who are not. And I think we do have pretty good cross section of society represented.
+That is essentially what we do. Yes, those kinds of things. But we attract people from all walks of life who would like to believe they're psychic. Some of whom are very naturally gifted, and some who are not. And I think we do have a pretty good cross section of society represented.
 
 [00:58:14] Art Bell:  
 Okay, can you take somebody who is as psychic as a rock, your phrase, and train them to be as psychic as a good natural?
@@ -833,7 +833,7 @@ Thanks. Do you want me to put my Doctor Doom hat on now?
 Doctor Doom hat, yeah. But before we do that, I guess let's slide into it slowly. Have you ever remote viewed good old Area 51?
 
 [01:24:07] Ed Dames:  
-No, no, I haven't. And if there's a specific facility or the way to really do this precisely for soon, I think by December enough people will be skilled to be able to really put together accurate pictures of
+No, no, I haven't. And if there's a specific facility or... The way to really do this precisely for... Soon, I think by December enough people will be skilled to be able to really put together accurate pictures of
 
 [01:24:27] Art Bell:  
 What's up there.
@@ -935,10 +935,10 @@ By this time next year, we will be in the midst of a global economic collapse th
 All right. On a previous program, you mentioned that there was something that came from Comet Hale-Bopp that was a cylinder, believe a cylinder or a cylindrical object that
 
 [01:36:17] Ed Dames:  
-We call an artificial component that detached, that
+We call an artificial component that detached. Uh-huh.
 
 [01:36:20] Art Bell:  
-Detached and was headed toward Earth. Can you tell us any? And that had in it a plant pathogen.
+That detached and was headed toward Earth. Can you tell us any? And that had in it a plant pathogen.
 
 [01:36:29] Ed Dames:  
 It has a, it has something that is either a plant pathogen. It looks like it's organic. It's either a carrier, an inducer, or a producer or facilitator for what will become a plant pathogen. We are tracking its position, and we it's about five to seven months out. It detached from the comet as package, a special delivery package, if you will, and it is in route now, and we're keeping tabs on it.
@@ -2000,7 +2000,7 @@ I think the Catholic Church would agree with you. And one of their catechisms, a
 So, Ed, do you think a lot about that? When I mean, here you're going forth with a project. You might call it even Project Contact. You're calling it Project Starman, but the end result is going to be Contact if it works. Are you sure what you're going to connect with?
 
 [02:44:41] Ed Dames:  
-Yes, sure. I'm as I bet my life on it, Art.
+Yes, sure. I'm as... I'd bet my life on it, Art.
 
 [02:44:48] Art Bell:  
 Maybe you're doing that.

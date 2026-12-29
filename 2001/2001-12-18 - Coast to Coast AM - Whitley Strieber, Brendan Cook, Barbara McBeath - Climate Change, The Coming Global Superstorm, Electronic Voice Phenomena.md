@@ -267,7 +267,13 @@ The sunspot level is at 210 right now.
 That's correct. Yes.
 
 [00:24:56] Whitley Strieber:  
-Which is way higher than it should be. Right. And but this is reflected in a very unexpected place, which is on Mars. Mars is melting.
+Which is way higher than it should be.
+
+[00:24:59] Art Bell:  
+Right.
+
+[00:24:59] Whitley Strieber:  
+And but this is reflected in a very unexpected place, which is on Mars. Mars is melting.
 
 [00:25:08] Art Bell:  
 I know.
@@ -750,7 +756,13 @@ You got a photograph.
 Yeah, in fact, it was after it landed on my back. I-
 
 [01:04:38] Art Bell:  
-Landed on your back? Well, all right. I'm on my way to the website. Let's see. I'm going to go to my website. I'm going to go to program. I'm going to go to tonight's guest info, and I'm going to go to your website. And I am on your website. Where do I go?
+Landed on your back?
+
+[01:04:40] Brendan Cook:  
+Well, I had got-
+
+[01:04:40] Art Bell:  
+All right. I'm on my way to the website. Let's see. I'm going to go to my website. I'm going to go to program. I'm going to go to tonight's guest info, and I'm going to go to your website. And I am on your website. Where do I go?
 
 [01:04:55] Brendan Cook:  
 If you click on EVP,
@@ -1674,7 +1686,13 @@ Might not be too far off either.
 Yeah, that's right. All right, number fifteen.
 
 [01:55:47] Brendan Cook:  
-All right. Well, we're still in the same military fort. Okay. In fact, I think the majority of these were recorded on the same night.
+All right. Well, we're still in the same military fort.
+
+[01:55:50] Art Bell:  
+Okay.
+
+[01:55:50] Brendan Cook:  
+In fact, I think the majority of these were recorded on the same night.
 
 [01:55:54] Art Bell:  
 Really? This was a fertile night.

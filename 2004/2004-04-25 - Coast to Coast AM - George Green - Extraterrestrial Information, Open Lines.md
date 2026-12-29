@@ -2912,7 +2912,13 @@ What I'm wondering, you know, we've heard him speak about quantum mechanics and 
 Sure.
 
 [02:37:03] Caller 33 (Joe):  
-And I was sort of curious. I don't recall you ever speaking to Major Dames or any of the other remote viewers about whether or not the way they speak of remote viewing, how it has no bearing on time, if they've ever wondered if maybe they're dipping into others of these quantum dimensions or realities or whatever the word is. Sure. Sure. Has anyone ever talked about that? Have you ever thought about asking them about that?
+And I was sort of curious. I don't recall you ever speaking to Major Dames or any of the other remote viewers about whether or not the way they speak of remote viewing, how it has no bearing on time, if they've ever wondered if maybe they're dipping into others of these quantum dimensions or realities or whatever the word is.
+
+[02:37:23] Art Bell:  
+Sure. Sure.
+
+[02:37:24] Caller 33 (Joe):  
+Has anyone ever talked about that? Have you ever thought about asking them about that?
 
 [02:37:30] Art Bell:  
 I don't know if I've directly asked him specifically about that, but I would be happy to do so. It's a logical question.

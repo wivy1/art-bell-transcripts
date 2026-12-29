@@ -446,7 +446,13 @@ If you mean play with someone while they're in their dream state, yes, you can d
 Well.
 
 [00:47:57] Albert Taylor:  
-If you want to spy on someone, yes, yes, you can do also.
+If you want to spy on someone,
+
+[00:47:58] Art Bell:  
+Yes?
+
+[00:47:59] Albert Taylor:  
+Yes, you can do that also.
 
 [00:48:00] Art Bell:  
 Yes, mistress.

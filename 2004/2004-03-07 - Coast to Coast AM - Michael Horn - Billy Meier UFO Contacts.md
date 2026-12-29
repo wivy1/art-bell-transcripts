@@ -786,7 +786,13 @@ That you get it right.
 Yeah, because people are going to, you know, be saying.
 
 [01:09:26] Art Bell:  
-And people are, and people are just waiting to jump on any misstatement you make. Yeah. Anything at all.
+And people are, and people are just waiting to jump on any misstatement you make.
+
+[01:09:30] Michael Horn:  
+Yep.
+
+[01:09:31] Art Bell:  
+Any, anything at all.
 
 [01:09:32] Michael Horn:  
 Well, let me. Here we go. I got it, and I think we'll be able to control it from here on out. All right. Ozone. This is written by Joel Greenberg, the science editor at the L.A. Times, and it says ozone hole damages food chain. Now this is 1992. 17 years later, the expanding hole in the ozone layer above the South Pole is significantly reducing the growth of phytoplankton, minute floating plants that form the foundation of the Antarctic food chain. Researchers reported last week, 17 years after Meier was told this, the effect is the first direct evidence that the abnormally high levels of ultraviolet light coming through the ozone hole is having an impact on Antarctic populations. Said geographer Raymond C. Smith of UC Santa Barbara, who headed the team, and it goes on to just elaborate on this.
@@ -1760,7 +1766,13 @@ But I mean, why let him wander off by himself?
 Well, part of it was the protocols that they set up. They said, sure, there are going to be other people that you can photograph the ships. Many, as I say, there's 100 witnesses to the ships, but they said, look, our meetings are strictly going to be with you and with you alone. For you know, too many cooks spoil the broth. But for instance, Guido Moosbrugger, who's the author of that book, the new edition, And Still They Fly. He took photos of their ships. Freddie, this guy who's a cook over there in Switzerland that I said was outside, he and 15 other people were sitting around snapping photos. Again, the UFO part of it has become for the Europeans old news. It's not old news to us because we're still trying to prove it, and this is part of the plan-the controversy around it. And look, if you think I'm in a funny position, Billy Meier, for all these years, people, even when they have this stuff showing up in these incredible photos, oh, it's a hoax. You're a faker. Where they're shooting at, and the guy’s had a life of misery because of this. So anybody, look, if Meier turns out to be a true prophet, if this stuff is true, and I think anybody that studies it is going to be able to validate it for themselves, you've got the a clear message here. Being a prophet is not a high, you know, on anybody's list of gigs.
 
 [02:18:49] Art Bell:  
-It's never been a good thing to be. Never. But you know, at best, Billy Meier is a messenger, not a prophet.
+It's never been a good thing to be.
+
+[02:18:51] Michael Horn:  
+Never.
+
+[02:18:51] Art Bell:  
+But you know, at best, Billy Meier is a messenger, not a prophet.
 
 [02:18:56] Michael Horn:  
 Call it what you like; it's fine.

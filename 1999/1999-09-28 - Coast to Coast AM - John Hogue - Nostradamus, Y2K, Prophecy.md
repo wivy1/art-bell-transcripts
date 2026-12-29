@@ -385,7 +385,13 @@ Yes.
 Well, 1955, I had an alien encounter. I know people think you're nuts, you know, but
 
 [00:33:43] Art Bell:  
-No, I don't think you're nuts. Well, not yet, anyway. Tell me about it. Not yet. Tell me about it.
+No, I don't think you're nuts. Well, not yet, anyway. Tell me-
+
+[00:33:47] Caller 4 (Andrew):  
+Not yet.
+
+[00:33:48] Art Bell:  
+Tell me about it.
 
 [00:33:48] Caller 4 (Andrew):  
 Well, what happened is I kept seeing people run past me so fast you couldn't make them out, and I chased one, and he just disappeared. You know, went ran went around a corner, and next thing you know, while I was blocking the sidewalk, a couple days later they ran the other way. You just leave a wind with you, swoosh, you know. And then one day I was in a grocery store, a few blocks from my house,

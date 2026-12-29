@@ -1262,7 +1262,13 @@ I know it's the same over here.
 Is it really? Is it the same in the Netherlands?
 
 [02:20:48] Eltjo Haselhoff:  
-It is the same over here. We have you know people are getting used to it. I mean, I'll tell you, there are photographs. I remember, for example, there's a photograph from 1996. It was the Triple Julia Set. They called it. It was three sort of spiraling arms made of circles. It was the most awesome crop formation that we had ever seen. It was such an incredible thing. Now five years later, if we look back at that photograph, it's like, was that all? You know, it's nothing compared to the last Milk Hill one because it only had 196 circles. You sort of getting, you know, used to it. I mean, so it's a process, a slow process, a psychology process, and I don't think it would have worked out if it would have gone backwards. I mean, it would have caused major panic, and we would have panicked first, and then we would have lost all the attention.
+It is the same over here. We have you know people are getting used to it. I mean, I'll tell you, there are photographs. I remember, for example, there's a photograph from 1996. It was the Triple Julia Set. They called it. It was three sort of spiraling arms made of circles.
+
+[02:21:03] Art Bell:  
+That's right.
+
+[02:21:03] Eltjo Haselhoff:  
+It was the most awesome crop formation that we had ever seen. It was such an incredible thing. Now five years later, if we look back at that photograph, it's like, was that all? You know, it's nothing compared to the last Milk Hill one because it only had 196 circles. You sort of getting, you know, used to it. I mean, so it's a process, a slow process, a psychology process, and I don't think it would have worked out if it would have gone backwards. I mean, it would have caused major panic, and we would have panicked first, and then we would have lost all the attention.
 
 [02:21:33] Art Bell:  
 Well, there was the Brookings Report, professor, which said that the group most disturbed by alien contact would be scientists. They would be absolutely flummoxed and upset, and I wonder if you believe that would still be true today. I've often wondered about that.

@@ -560,7 +560,13 @@ I think it happens on an everyday experience. I think what happens with some peo
 Is there any correlation, Jeffrey, between great success and great tragedy? And I'm almost asking this from a personal perspective because I have had-
 
 [00:51:22] Jeffrey Wands:  
-I absolutely think so. And I think what will happen sometimes is that-that's where we get into the idea of what you're working out before, where you get these people that go through these horrible, horrible things in this lifetime, and then they're able to overcome it and you know get to a higher level as far as success. And if you look at most, I would say, successful people or people that I've come in contact with who have changed their life through tragedy. I mean, I'll never forget this. I had this lovely woman who lost three sons, and on top of that, we want to talk about a triple whammy. She lost most of her family in the Holocaust.
+I absolutely think so. And I think what will happen
+
+[00:51:24] Art Bell:  
+Really?
+
+[00:51:25] Jeffrey Wands:  
+Sometimes is that-that's where we get into the idea of what you're working out before, where you get these people that go through these horrible, horrible things in this lifetime, and then they're able to overcome it and you know get to a higher level as far as success. And if you look at most, I would say, successful people or people that I've come in contact with who have changed their life through tragedy. I mean, I'll never forget this. I had this lovely woman who lost three sons, and on top of that, we want to talk about a triple whammy. She lost most of her family in the Holocaust.
 
 [00:51:57] Art Bell:  
 Oh my God!
@@ -753,7 +759,7 @@ Fine. Let's go with consciousness. Do you think you're actually receiving active
 I think some cases you will get residual, but in most cases, because in my experiences the soul continues its journey, it would be very much so that you're getting a continual connection.
 
 [01:09:37] Art Bell:  
-So you think it's contemporary, current, real, conscious information from the other side?
+Huh. So you think it's contemporary, current, real, conscious information from the other side?
 
 [01:09:42] Jeffrey Wands:  
 Oh, very much so, because I've had things come through where somebody will say to me - the perfect example of this is recently, you know, I had a woman that her dad had passed away, and she was trying to get pregnant. And during the session, he came through and said, "You know, you're going to be pregnant in three weeks," and she was.
@@ -1092,10 +1098,16 @@ Yes.
 You know the Lou Gehrig's disease, and in two of those situations, those people killed themselves because of the fact that they didn't want the end result of that terrible disease.
 
 [01:45:51] Art Bell:  
-Is there any? Can you get right? No, that's I agree. That may be rational, Jeffrey.
+Is there any- Can you get-
+
+[01:45:52] Jeffrey Wands:  
+They were very rational about-
+
+[01:45:53] Art Bell:  
+Right. No, that's really- I agree. That may be rational, Jeffrey.
 
 [01:45:58] Jeffrey Wands:  
-I mean, not that I'm encouraging suicide, but
+I mean, not that I'm encouraging suicide by any means.
 
 [01:46:00] Art Bell:  
 No, no, no, no, no, no. My question is with regard to the other side or whatever you know about the other side. What would be the path on the other side for somebody who had done that?

@@ -239,7 +239,7 @@ Thank you.
 I understood that.
 
 [00:34:05] Art Bell:  
-And he claims, most fascinating discovery, that these codes translate into geometric patterns
+And he claims, a most fascinating discovery, that these codes translate into geometric patterns
 
 [00:34:13] Malachi Martin:  
 Ah.
@@ -512,7 +512,7 @@ Well, that is the difficulty that we do find the those in charge of things, and 
 Yes.
 
 [00:54:12] Malachi Martin:  
-Also saw that the direction of their actions and decisions, which they had power to take within the bureaucracy, was evil, humanly, just humanly. I've seen that happen, but yes, there are people in very high places as well as in normally high places who are perfectly possessed. There's no doubt about that.
+Also saw that the direction of their actions and decisions, which they had power to take within the bureaucracy, was evil, humanly, just humanly, just humanly. I've seen that happen, but yes, there are people in very high places as well as in normally high places who are perfectly possessed. There's no doubt about that.
 
 [00:54:40] Art Bell:  
 And they will never be saved.
@@ -2567,10 +2567,16 @@ Yeah, the difficulty today in America, my friend, it's terribly hard to say how 
 This, Father, has got to be the fifth time tonight I've heard vampirism mentioned.
 
 [02:48:19] Malachi Martin:  
-Yes, I know, I know, because it is one spreading evil. It is still spreading. It's a new thing, and it's part of the lust for blood. And there is a vampirism as it is practiced today is a means of worship of Satan when it's really practiced.
+Yes, I know, I know, I know, because it is one spreading evil. It is still spreading. It's a new thing, and it's part of the lust for blood. And there is a vampirism as it is practiced today is a means of worship of Satan when it's really practiced.
 
 [02:48:44] Art Bell:  
-All right. Blood, murder,
+All right.
+
+[02:48:44] Malachi Martin:  
+Blood.
+
+[02:48:45] Art Bell:  
+Murder, murder,
 
 [02:48:46] Malachi Martin:  
 Yes,

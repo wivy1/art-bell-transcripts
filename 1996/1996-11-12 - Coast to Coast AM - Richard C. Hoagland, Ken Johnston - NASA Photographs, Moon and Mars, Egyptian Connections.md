@@ -191,7 +191,19 @@ And Ken, I found out today from Gordon Gordon Much, our esteemed director and ca
 Oh, very good.
 
 [00:24:34] Richard C. Hoagland:  
-Zarrella was handed a copy of the poster, as were many others, primarily due to Ken Johnston's yeoman efforts. Ken makes a very good guerrilla warrior. because with all of this attention on this woman trying to take down the poster, after I successfully battled her to a standstill, I'll get to how I did that in a minute. There was a lot of interest that had not been there before, and if you stand looking at this thing objectively, you've never seen these pictures before. You've heard about the face on Mars, you've heard about the pyramids, but you haven't really seen anything up close and personal. Right. When you look at this, it is truly incredibly impressive.
+Zarrella was handed a copy of the poster, as were many others, primarily due to Ken Johnston's yeoman efforts. Ken makes a very good guerrilla warrior. because with all of this attention on this woman trying to take down the poster, after I successfully battled her to a standstill, I'll get to how I did that in a minute. There was a lot of interest that had not been there before, and if you stand looking at this thing objectively, you've never seen these pictures before. You've heard about the face on Mars, you've heard about the pyramids, but you haven't really seen anything up close
+
+[00:25:08] Art Bell:  
+Right.
+
+[00:25:08] Richard C. Hoagland:  
+And personal.
+
+[00:25:09] Art Bell:  
+Right.
+
+[00:25:10] Richard C. Hoagland:  
+When you look at this, it is truly incredibly impressive.
 
 [00:25:14] Art Bell:  
 All right, what does it say to the person who looks at it? We can't look at it right now.

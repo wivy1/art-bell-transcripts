@@ -1433,7 +1433,13 @@ But they're socialists. That's how they're going to pull it off. They're going t
 I don't know four or five.
 
 [01:27:13] Art Bell:  
-Four or five bucks. Oh, you bet. That they're going to use that to do it. And they've got the money to do it because they're socialist states. Here, supply and demand dictates price of oil. Period. Period. Period. Period. Period. That's supply and demand. And so it is where it is right now. And that's all there is to it.
+Four or five bucks.
+
+[01:27:14] Mark McLaughlin:  
+Yeah.
+
+[01:27:14] Art Bell:  
+Oh, you bet. That- they're going to use that to do it. And they've got the money to do it because they're socialist states. Here, supply and demand dictates price of oil. Period. Period. Period. Period. Period. That's supply and demand. And so it is where it is right now. And that's all there is to it.
 
 [01:27:32] Mark McLaughlin:  
 I know you scare me because I mean I realize you're an open-minded individual.
