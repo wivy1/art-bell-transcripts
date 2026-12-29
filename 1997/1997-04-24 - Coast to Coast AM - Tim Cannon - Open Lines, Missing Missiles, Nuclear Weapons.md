@@ -1498,7 +1498,13 @@ Well, you mean whether you should or not call them knuckleheads?
 Would Evan Noel, if I did, would it be inappropriate to call a woman a knucklehead?
 
 [01:09:38] Art Bell:  
-Well, I don't know if inappropriate would be the right phrase. But if you call her a knucklehead, what she might do is hit you. Okay. And hitting her back. Now that would be inappropriate.
+Well, I don't know if inappropriate would be the right phrase. But if you call her a knucklehead, what she might do is hit you.
+
+[01:09:49] Caller 22:  
+Okay.
+
+[01:09:50] Art Bell:  
+And hitting her back. Now that would be inappropriate.
 
 [01:09:52] Caller 22:  
 I would just
@@ -1507,7 +1513,7 @@ I would just
 Sell it. You know, if I were you, I would bite my tongue and not call him anything.
 
 [01:09:57] Caller 22:  
-Okay, just check it.
+Okay, just checking.
 
 [01:09:58] Art Bell:  
 Yeah, well, just answering. On our international line, you are on the air. Good morning.

@@ -2545,7 +2545,7 @@ And what's the meaning of life?
 Ah, actually, I do know the answer to that. Women. The answer is women.
 
 [01:48:57] Caller 35 (David):  
-Well, only two good thoughts in this world, right? Women, and I guess money. And has that perfect Ten? Has she ever sent you a picture of her?
+Well, only two good thoughts in this world, right? Women, and I guess money. And has that perfect Ten? Has she ever sent you a picture of her, or what?
 
 [01:49:08] Art Bell:  
 Oh yes.

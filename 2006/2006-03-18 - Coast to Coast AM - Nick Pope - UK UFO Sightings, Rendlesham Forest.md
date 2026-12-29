@@ -1555,7 +1555,13 @@ But well, actually, there isn't Roswell material. I interviewed Jesse Marcel Jun
 Yeah, I'm just trying to think of that I-beam and
 
 [01:19:33] Art Bell:  
-The I-beam. Yes, and he described the hieroglyph. He described them actually as hieroglyphic-like.
+The I-beam. Yes.
+
+[01:19:34] Nick Pope:  
+Yeah.
+
+[01:19:34] Art Bell:  
+And he described the hieroglyph. He described them actually as hieroglyphic-like. And -
 
 [01:19:41] Nick Pope:  
 Yes, I have seen the - I've seen the representation of that, but I'm afraid I can't recall the details well enough to say how much it has in common.

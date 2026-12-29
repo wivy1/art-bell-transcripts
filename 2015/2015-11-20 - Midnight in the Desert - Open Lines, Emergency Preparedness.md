@@ -1567,10 +1567,10 @@ Yeah, it is. I mean, I'm you know I'm a little long in the tooth. Most people ta
 That's okay.
 
 [01:32:08] Caller 17 (Tom):  
-You know, I wanted to have a little adventure. My last 30 years of productivity or
+You know, I wanted to have a little adventure. My last 30 years of productivity or so.
 
 [01:32:15] Art Bell:  
-It? Okay, yes. What's it like living in China? Can you tell me? And everybody?
+What's it- Okay, yes. What's it like living in China? Can you tell me? And everybody?
 
 [01:32:19] Caller 17 (Tom):  
 It is constant. Oh, well, let me tell you, it's constant people. There's so many people wherever you go. I mean, of course, it's just so crowded. The buses and the subways. You know, if you hit it a bad time, you know, you've seen the probably seen the YouTube videos. They're packed like sardines. The food is very good. I mean, if you like Chinese, of course. So I get my chow mein and chow fun, whatever you know, when I can. And but what it's like, it's you know, I'm sort of an oddity because I'm a Westerner, and the section that I live in is far. It's far west of like Tiananmen Square downtown. So even though where I live, it still looks like a big giant megapolis. But it's actually considered like the suburb of Beijing. And so where I live is, I'm one of probably about eight, I don't know, four or five Westerners living in this area. So when I walk out, you know, you get the stares and you get, you know, people are constantly looking at you. But I mean, for the most part, what it's like, it's been a bit of a culture shock. I got to tell you, I kind of missed the blue skies of Pennsylvania where I'm from, and I missed the pretty gardens and you know the slow traffic. The traffic is horrible.
@@ -2146,10 +2146,10 @@ Yes, and you know, if we're not producing electricity, then we can't pump gasoli
 Right.
 
 [02:00:20] Caller 24:  
-You know, it begins to get complicated very fast, and we don't have the transportation to distribute the things that we need. And you know, there are a lot of things that could go wrong. The these are
+You know, it begins to get complicated very fast, and we don't have the transportation to distribute the things that we need. And you know, there are a lot of things that could go wrong. The-
 
 [02:00:33] Art Bell:  
-Reasons why you have to watch educational shows like The Walking Dead.
+These are reasons why you have to watch educational shows like The Walking Dead.
 
 [02:00:38] Caller 24:  
 Yes, yes, because we've got all these scenarios to play out there. Yeah, I've been doing this since I was a little kid. I was 10 years old when I first started getting really interested in radio, and got my parents to buy me a couple of walkie-talkies for Christmas one year. And

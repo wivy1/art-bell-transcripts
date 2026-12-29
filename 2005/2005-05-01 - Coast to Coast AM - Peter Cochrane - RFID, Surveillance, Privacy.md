@@ -600,13 +600,13 @@ As a general rule, not yet. But the telephones with GPS on board are coming rath
 They're coming, and that would, of course, pinpoint your location right down to a-
 
 [00:54:30] Peter Cochrane:  
-Meter or so. Yeah.
+A meter or so. Yeah.
 
 [00:54:31] Art Bell:  
 A meter or so.
 
-[00:54:33] Peter Cochrane:  
-If you're inside a building and you can't see the GPS satellite system, then it would give the last known location, which would be on the entry of the building, of course.
+[00:54:32] Peter Cochrane:  
+Indeed. Yeah. If you're inside a building and you can't see the GPS satellite system, then it would give the last known location, which would be on the entry of the building, of course.
 
 [00:54:42] Art Bell:  
 Huh? Do you view all of this technology as a good thing or bad thing or neutral? Are you neutral? How do you feel about it?

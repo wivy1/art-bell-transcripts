@@ -152,7 +152,7 @@ Oh yeah, yeah, Cayce.
 Like what?
 
 [00:07:58] Gregory Little:  
-Well, almost everything. These dates Cayce's given now. I mean, there's a tremendous amount of information in DNA analysis, and I can explain that pretty simply. I don't think you have enough time for that before your break. But DNA analysis has essentially shown that all of Cayce's migration patterns are true. Secondly, we have new digs that have occurred where archaeologists have gone beneath the Clovis layer, and that's kind of interesting. When the Clovis barrier was broken, archaeologists went back to the sites where they had found Clovis and dug deeper and found more and more layers.
+Well, almost everything. These dates Cayce's given now. I mean, there's a tremendous amount of information in DNA analysis, and I can explain that pretty simply. I don't think you have enough time for that before your break. But DNA analysis has essentially shown that all of Cayce's migration patterns are true. Secondly, we have new digs that have occurred where archaeologists have gone beneath the Clovis layer, and that's kind of interesting that when the Clovis barrier was broken, archaeologists went back to the sites where they had found Clovis and dug deeper and found more and more layers.
 
 [00:08:33] Art Bell:  
 Again, so that everybody understands Clovis, the Clovis layer represents the 9,000-year-old level. If you were to dig down, you're going to get to 9,000 years. Well, 9,000 BC, right?

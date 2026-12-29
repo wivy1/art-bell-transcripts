@@ -407,10 +407,10 @@ Yes.
 It fell on Chile and Bolivia. That contained a half a pound of plutonium.
 
 [00:54:01] Art Bell:  
-Yeah, there were a whole bunch military folks swarming around down
+Yeah, there were a whole bunch military folks swarming around down there.
 
 [00:54:04] Karl Grossman:  
-There. Well, what the Soviets and now Russia does mostly is to send up actual reactors, actual nuclear reactors, which they may go critical. In other words, the chain reaction only begins when they're up there. But the problem is, I mean, Newton's law of gravity is still operable. What goes up can easily come down. And the cosmos that you're speaking of is the Cosmos 954. And in 1978, that fell over the Northwest Territories of Canada. They didn't know where it was going to fall. Ultimately, it fell over Canada and it splattered tens of thousands of square miles of the Northwest Territory with. With nuclear debris. I mean, 6 out of 41 is their record of mishaps with nuclear space shots. Ours is 3 now out of 26.
+Well, what the Soviets and now Russia does mostly is to send up actual reactors, actual nuclear reactors, which they may go critical. In other words, the chain reaction only begins when they're up there. But the problem is, I mean, Newton's law of gravity is still operable. What goes up can easily come down. And the cosmos that you're speaking of is the Cosmos 954. And in 1978, that fell over the Northwest Territories of Canada. They didn't know where it was going to fall. Ultimately, it fell over Canada and it splattered tens of thousands of square miles of the Northwest Territory with. With nuclear debris. I mean, 6 out of 41 is their record of mishaps with nuclear space shots. Ours is 3 now out of 26.
 
 [00:54:56] Art Bell:  
 No, nowhere near 100,000 to 1.

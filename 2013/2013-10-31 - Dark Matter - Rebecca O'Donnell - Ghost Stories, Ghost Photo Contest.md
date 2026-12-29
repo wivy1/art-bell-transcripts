@@ -100,7 +100,19 @@ Oh, relax. So, in other words, it's like an alien ghost story.
 Okay. Yeah. I also want to give a shout out to BellGab. To all those guys out there,
 
 [00:12:48] Art Bell:  
-The BellGab people. Yes, indeed. What a what do I call them? Vicious but vaguely lovable. That's a brilliant, apt description.
+Oh, the BellGab people. Yes, indeed.
+
+[00:12:50] Caller 1 (Osage):  
+Yeah. Yeah.
+
+[00:12:51] Art Bell:  
+What a-what do I call them? Vicious but vaguely lovable. That's
+
+[00:12:56] Caller 1 (Osage):  
+Yeah.
+
+[00:12:56] Art Bell:  
+Brilliant, an apt description.
 
 [00:12:58] Caller 1 (Osage):  
 Yeah. Well, the story had to do. Whenever I was in the military, it was the 2002, 2003. I was stationed overseas in Korea. I was at a Camp Stanley base, which is kind of far north.

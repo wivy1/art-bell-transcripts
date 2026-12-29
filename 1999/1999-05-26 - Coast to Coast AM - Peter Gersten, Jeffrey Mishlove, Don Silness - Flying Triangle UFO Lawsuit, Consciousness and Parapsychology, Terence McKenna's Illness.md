@@ -2193,7 +2193,7 @@ a dark object that was moving slowly along and silently.
 Yes,
 
 [02:50:37] Caller 8:  
-We'll talk about that another time because right now you've been in the long. I've been on here for what 45 minutes, and I think that's wonderful. I heard a lot of things up close, but we must really begin to discriminate. You used that word some half hour ago between science and surrealism, and we are not talking science when we're talking Hinduism. I have a something I must recommend. recommend a small book, small booklet. It's really not a
+We'll talk about that another time because right now you've been in the long. I've been on here for what 45 minutes, and I think that's wonderful. I heard a lot of things up close, but we must really begin to discriminate. You used that word some half hour ago between science and surrealism, and we are not talking science when we're talking Hinduism. I have something I must recommend, a small book, small booklet. It's really not a
 
 [02:51:10] Art Bell:  
 How, sir. How do you know that?

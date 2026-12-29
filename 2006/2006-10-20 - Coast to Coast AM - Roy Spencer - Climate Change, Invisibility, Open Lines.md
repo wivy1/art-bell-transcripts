@@ -1559,7 +1559,25 @@ Yes, he is real. Well, well, let me qualify that. He's real in the sense that, a
 He is so hilarious.
 
 [01:49:59] Art Bell:  
-He is, isn't he? And I, you know, years ago, I used to think, yeah, it's a Phil Hendrie or it's somebody like that with some put-on deal. But I have come to believe, and I've had private emails from J.C. and his errant wife, Edna, and believe me, they're real. I mean, I'm sorry to have to say that, but he's got a wife. Had a wife. She apparently, according to J.C., has run off with a trucker. But his attitude about sex, you know, I mean,
+He is, isn't he? And I, you know, years ago, I used to think, yeah, it's a Phil Hendrie or it's somebody like that with some put-on deal. But I have come to believe, and I've had private emails from J.C. and his errant wife, Edna, and believe me, they're real. I mean, I'm sorry to have to say that, but -
+
+[01:50:22] Caller 18 (Debbie):  
+He's got a wife?
+
+[01:50:24] Art Bell:  
+Had a wife.
+
+[01:50:25] Caller 18 (Debbie):  
+He had -
+
+[01:50:25] Art Bell:  
+She apparently, according to J.C., has run off with a trucker.
+
+[01:50:29] Caller 18 (Debbie):  
+Oh, that's right.
+
+[01:50:29] Art Bell:  
+But his attitude about sex, you know, I mean -
 
 [01:50:34] Caller 18 (Debbie):  
 He is just so laughable. Okay, the reason that I called that was really fun for you to put him on with the audience tonight. That was cool.

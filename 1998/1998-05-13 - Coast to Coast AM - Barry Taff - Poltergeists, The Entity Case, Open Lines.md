@@ -1547,16 +1547,16 @@ Colorado. Okay.
 Yeah, I was calling because I had a question, Doctor. Do you really believe that these creatures or manifestations are interdimensional travelers?
 
 [02:25:42] Barry Taff:  
-I mean, regarding UFOs or
+I mean, regarding UFOs?
 
-[02:25:46] Caller 10:  
-Any of it, really.
+[02:25:46] Art Bell:  
+Or any of it, really.
 
-[02:25:46] Barry Taff:  
-Well, you see,
+[02:25:47] Barry Taff:  
+Well, you see-
 
 [02:25:47] Caller 10:  
-Interdimensional travel doesn't necessarily mean UFOs.
+Well, interdimensional travel doesn't necessarily mean UFOs.
 
 [02:25:50] Barry Taff:  
 Well, no, I mean you have to be specific. You say, in terms of the paranormal, you do things with apparitions and ghosts.

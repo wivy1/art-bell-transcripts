@@ -815,7 +815,13 @@ All right.
 I don't know. In a way, Professor, it would be kind of sad if we were it, because I just you know I look around at what we're doing to our planet right now, and I read stories every night about the way you know our bees are disappearing, our birds are disappearing. We're polluting just about everything we have. Our atmosphere and our climate is beginning to change. All of these things that point to the fact that we may not be around very much longer.
 
 [01:17:33] Richard Massey:  
-Yeah, it really makes you feel that the Earth is a very precious place that we ought to look after. It may be foggy here in Britain today, but it's certainly getting warmer and warmer as the years go by, and there's no snow certainly these days in winter.
+Yeah, it really makes you feel that the Earth is a very precious place that we ought to look after.
+
+[01:17:39] Art Bell:  
+I'll say.
+
+[01:17:39] Richard Massey:  
+And it may be foggy here in Britain today, but it's certainly getting warmer and warmer as the years go by, and there's no snow certainly these days in winter.
 
 [01:17:49] Art Bell:  
 Well, hang on. Some ocean currents change, and it could really, really get quite chilly there. Actually,

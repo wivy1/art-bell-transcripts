@@ -495,10 +495,16 @@ Why are they attacking Bill Clinton?
 Oh, well, look, they're attacking. There have been, as you point out, people on both sides that have smoked pot. We are now bringing a generation into power that smoked pot. So what?
 
 [00:36:00] Caller 5 (Charlie Liberal):  
-Exactly. And for them to attack Bill Clinton's people on this is absolutely ridiculous. They're trying to make Bill Clinton out to be some type of hippie, long hair type of deal. Well, now in
+Exactly. And for them to attack Bill Clinton's people on this is absolutely ridiculous. They're trying to make Bill Clinton out to be some type of hippie, long hair type of deal, and it's not gonna work.
 
 [00:36:12] Art Bell:  
-Bill Clinton's case, it was. I mean, come on. I didn't inhale. You know, I took the smoke in my mouth, but I didn't inhale.
+Well, now in Bill Clinton's case-
+
+[00:36:14] Caller 5 (Charlie Liberal):  
+Hmm.
+
+[00:36:15] Art Bell:  
+It was. I mean, come on. I didn't inhale. You know, I took the smoke in my mouth, but I didn't inhale.
 
 [00:36:20] Caller 5 (Charlie Liberal):  
 All he was saying is that he didn't. All Clinton was saying is that he didn't know how to smoke marijuana, which is absolutely which is absolutely accurate. A lot of people, when they when I know when I tried to smoke a cigarette for the first time, I don't smoke now, but when I tried to smoke a cigarette, I couldn't do it. I was choking; it's coming out my nose and everything. So, you know,
@@ -1005,10 +1011,10 @@ You know, I just wanted to call you and comment on that nitwit Charlie from Sout
 Yes. And
 
 [00:54:44] Caller 11 (Scott):  
-What is so difficult about seeing that these people in the White House, the thing they're doing wrong is not admitting that what they did was wrong. All they're doing is saying, "So what? I smoked pot back in the '70s." Well, I, I
+What is so difficult about seeing that these people in the White House, the thing they're doing wrong is not admitting that what they did was wrong. All they're doing is saying, "So what? I smoked pot back in the '70s." But they're not acknowledging that what they did was wrong.
 
-[00:55:00] Art Bell:  
-Frankly think it's close to the time when both sides regarding pot ought to drop the whole thing. That's the only part that I thought he was right about. We've got a whole generation. Look, a lot of people that smoke pot. Let's get down to cases here. All right, a lot of people that, when they were in their teens, smoked pot because it was a thing to do, have now grown up, become wiser, and have become conservatives. Another group of them never got wiser, remained liberals. Both sides, probably the majority of them, or a good half half of them anyway, of the whole generation, smoke pot. So it's probably time to stop on both sides. I really do agree with that. The only thing that I found ridiculous, like the rest of the country, is the "I didn't inhale" part.
+[00:54:58] Art Bell:  
+Well, I, I frankly think it's close to the time when both sides regarding pot ought to drop the whole thing. That's the only part that I thought he was right about. We've got a whole generation. Look, a lot of people that smoke pot. Let's get down to cases here. All right, a lot of people that, when they were in their teens, smoked pot because it was a thing to do, have now grown up, become wiser, and have become conservatives. Another group of them never got wiser, remained liberals. Both sides, probably the majority of them, or a good half half of them anyway, of the whole generation, smoke pot. So it's probably time to stop on both sides. I really do agree with that. The only thing that I found ridiculous, like the rest of the country, is the "I didn't inhale" part.
 
 [00:55:49] Caller 11 (Scott):  
 Oh yeah. What kind of character is that showing our president?
@@ -1065,19 +1071,55 @@ Okay, I'm sorry.
 That what I really am worried about more than anything else. The crime argument aside, is that we would end up with a whole lot more addicts. Now, argue against that.
 
 [00:58:54] Caller 12:  
-Argue against that. Yeah, sure. The the yes argument against that is that legalization, regulation, and taxation end up with the weakening of substances, not the strengthening of substances. Smart people want a buzz; they don't want to get inebriated. Art and the proof, the historical proof is here.
+Argue against that. Yeah, sure. The the yes argument against that is that legalization, regulation, and taxation end up with the weakening of substances, not the strengthening of substances. Smart people want a buzz; they don't want to get inebriated, Art. And the proof-
+
+[00:59:17] Art Bell:  
+Now, wait a minute.
+
+[00:59:18] Caller 12:  
+the historical proof is here.
 
 [00:59:20] Art Bell:  
-Un momento, please. The buzz people are smoking pot. All right, I don't want to have that argument. Hate
+Un momento, please.
+
+[00:59:21] Caller 12:  
+Mm-hmm.
+
+[00:59:21] Art Bell:  
+The buzz people are smoking pot. All right, I don't want to have that argument with you.
 
 [00:59:25] Caller 12:  
-The buzz.
+Hey, the buzz people are drinking beer and drinking wine coolers, too.
 
 [00:59:26] Art Bell:  
-Now, now, let me finish. Let me finish. All right, and agreed, agreed, agreed, agreed. Wine, whatever. Buzz people; those are buzz people. But I'm talking about heroin addicts, cocaine addicts, people who require increasing dosages to be satisfied with the high they achieve, right? Those people are a separate category, and those drugs, brother, are a separate category. And if you don't think cheap, easy drugs in that class would turn a nation into a nation of two or three times the number of addicts we have now, then you're just not thinking straight. Well,
+Now, now, no, let me finish. Let me finish. All right, and agreed, agreed, agreed, agreed. Wine, whatever. Buzz people; those are buzz people. But I'm talking about heroin addicts-
+
+[00:59:36] Caller 12:  
+Mm-hmm.
+
+[00:59:37] Art Bell:  
+cocaine addicts-
+
+[00:59:38] Caller 12:  
+Mm-hmm.
+
+[00:59:39] Art Bell:  
+people who require increasing dosages-
+
+[00:59:42] Caller 12:  
+Mm-hmm.
+
+[00:59:42] Art Bell:  
+to be satisfied with the high they achieve, right?
+
+[00:59:46] Caller 12:  
+Right.
+
+[00:59:46] Art Bell:  
+Those people are a separate category, and those drugs, brother, are a separate category. And if you don't think cheap, easy drugs in that class would turn a nation into a nation of two or three times the number of addicts we have now, then you're just not thinking straight.
 
 [01:00:02] Caller 12:  
-How about this? We tax it, and we take the money from that taxation. We put it into treatment. We put it into education, rather than taking that money and put it in into a dealer's pocket.
+Well, how about this? We tax it, and we take the money from that taxation. We put it into treatment. We put it into education, rather than taking that money and put it in into a dealer's pocket.
 
 [01:00:14] Art Bell:  
 Okay. Well, you have not convinced me that we would not end up with two or three times the addicts that we have now. Alcohol alone counts for about $100 billion in lost to the economy every year. Multiply that by many times, many times, and you've got the situation you'd end up with if you had all drugs legalized. You ask me why don't I vote for Harry Browne. My answer was drugs. It remains drugs. I'm considering and thinking about this whole thing, but every time I go into a deep thought pattern about it, I come up with this answer and I can't get past it. First-time caller line, you're on the air. Hi.
@@ -3533,10 +3575,10 @@ Now, wait. Let me rephrase that. At the presidential level, with the two candida
 No, I don't think so either. It should have been a clue to everybody in the country when Mary Magdalene married James Carville after you know the last election that somebody was getting in whatever.
 
 [02:32:44] Art Bell:  
-You're absolutely right, and you know if I see them together one more time, saying, "But oh dear, oh dear, I'm going to throw up." No, I can't
+You're absolutely right, and you know if I see them together one more time, saying, "But oh dear, oh dear," I'm going to throw up. I'm gonna hurl.
 
-[02:32:54] Caller 40:  
-Stand. Like I can't stand the clenched teeth talking anyway.
+[02:32:53] Caller 40:  
+No, I can't stand. Like I can't stand the clenched teeth talking anyway.
 
 [02:32:56] Art Bell:  
 I mean, it's like the political act from hell. They're constantly guests on Meet the Press, and I, it's just it's ugly to watch.

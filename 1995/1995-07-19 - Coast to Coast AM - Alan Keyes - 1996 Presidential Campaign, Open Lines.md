@@ -632,7 +632,7 @@ No, I'm just saying this in purely compensatory grounds.
 Yeah, I understand, but I mean it seems so ridiculously complicated and socialist to me that I just can't figure out where you got such a thing.
 
 [01:07:17] Caller 1 (the Economist):  
-No, if one person is made worse off due to a policy goal that requires racial equality, then that person -
+No, if one person is made worse off due to a policy goal that requires racial equality, then that person should be-
 
 [01:07:25] Art Bell:  
 God's sakes, we're going to end up compensating everybody for everything. Now that's ridiculous.
@@ -835,7 +835,7 @@ It's MAMBLA. NAMBLA.
 [01:19:16] Caller 4:  
 Why don't the BTF go on something like that then?
 
-[01:19:16] Art Bell:  
+[01:19:18] Art Bell:  
 You know, that's a really good question. I don't have a really good answer.
 
 [01:19:21] Caller 4:  
@@ -845,10 +845,10 @@ Yeah.
 Thank you very much. Where are you, by the way?
 
 [01:19:24] Caller 4:  
-Oh, San Francisco,
+Oh, San Francisco Al calling in to you.
 
 [01:19:25] Art Bell:  
-California. All right, thank you. You know, he's got an awfully good point. I mean, NAMBLA is an organization devoted to - by its name tells it all - the North American Man-Boy Love Association. So I wonder if the BATF has investigated that. Rolled some tanks on their headquarters or something.
+San Francisco. All right, thank you. You know, he's got an awfully good point. I mean, NAMBLA is an organization devoted to - by its name tells it all - the North American Man-Boy Love Association. So I wonder if the BATF has investigated that. Rolled some tanks on their headquarters or something.
 
 East of the Rockies, you're on the air. Hi.
 
@@ -1083,7 +1083,13 @@ Well, yes, in a way, because-
 Well, you can't be in a way with- We're talking about life and death here. Either you're going to strap her in, as you just said, and roll her into the river the way they were-
 
 [01:36:57] Caller 7 (Joe):  
-That's the way they should - should. They should let it go. You know, my father was a police officer for 30 years back home in my hometown, and he said when anybody takes their own life or shoots somebody else, at the time they do it, they're crazy.
+That's the way they should - should. They should let it go.
+
+[01:36:59] Art Bell:  
+You know.
+
+[01:37:00] Caller 7 (Joe):  
+You know, my father was a police officer for 30 years back home in my hometown, and he said when anybody takes their own life or shoots somebody else, at the time they do it, they're crazy.
 
 [01:37:13] Art Bell:  
 All right, thank you. Well, you know there is something to that. At that moment, whenever they pull the trigger, tighten the carotid artery, choke the life out of somebody, you know, roll them into the river, whatever. At that moment, they are crazy. And so, I am asking and have been asking, should we? Is, is temporary insanity? Should temporary insanity be a legal defense? Yes or no? You're saying really whether or not we ought to be executing crazy people. I mean, I think she probably was at the moment she did that. I think she was nuttier than a fruitcake. And now, so how does that bear on what the punishment really ought to be?
@@ -1160,13 +1166,13 @@ Charlie, Charles, you hear that music?
 What about it?
 
 [01:40:30] Art Bell:  
-I have a break coming up now. I might be tempted to let you debate somebody on this, because you're so obnoxiously...
+I have a break coming up now. I might be tempted to let you debate somebody on this, because you're so obnoxiously incorrect.
 
 [01:40:38] Caller 8 (Charles):  
-Well, you can find somebody intelligent enough.
+Well, if you can find somebody intelligent enough, that might be kind of difficult.
 
 [01:40:39] Art Bell:  
-Oh, all right. Well, it's going to be difficult. Hold on, hold on. Stay right where you are. Any intelligent folk who would like to debate debate the man who, like the president, makes no sense at all on this, come now. We'll do it after the break.
+Well, all right. Hold on, hold on. Stay right where you are. Any intelligent folk who would like to debate debate the man who, like the president, makes no sense at all on this, come now. We'll do it after the break.
 
 [01:41:27] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -1260,13 +1266,19 @@ Regardless of their color.
 It's true.
 
 [01:45:15] Caller 9 (DJ):  
-Why does anyone deserve or need preferential treatment? Charlie, explain to me why bigotry needs preferential treatment.
+Why does anyone deserve or need preferential treatment?
+
+[01:45:19] Caller 8 (Charles):  
+Unfortunately, there happens to be something called bigotry.
+
+[01:45:21] Caller 9 (DJ):  
+Charlie, explain to me why someone needs preferential treatment.
 
 [01:45:26] Caller 8 (Charles):  
-There happens to be something called bigotry. There happens to be something called bigotry. That's still exists in this country.
+There happens to be something called bigotry that still exists in this society.
 
 [01:45:30] Caller 9 (DJ):  
-It has always been there, and it will always be there.
+And it has always been there, and it will always be there.
 
 [01:45:32] Caller 8 (Charles):  
 Well, I don't- well, I think it's that-
@@ -1436,13 +1448,13 @@ And why should a white person go out and be in fear that they are not going to g
 Let me tell you,
 
 [01:49:31] Caller 9 (DJ):  
-I don't care what the color of someone's skin is.
+I don't care what the color of someone's skin is. That's not the issue.
 
 [01:49:33] Caller 8 (Charles):  
-That's not the issue. That's good for you. Unfortunately, there are a lot of people in society that do.
+Well, that's good. That's good for you. Unfortunately, there are a lot of people in society that do.
 
-[01:49:39] Caller 9 (DJ):  
-How do you know what color that- You have no idea what color my skin is.
+[01:49:37] Caller 9 (DJ):  
+How do you know what's good for me, Charlie? You have no idea what color my skin is.
 
 [01:49:41] Caller 8 (Charles):  
 I don't give a damn what color your skin is, but unfortunately, there are a lot of people in society that do. That's what the problem is. As soon as we get rid of racism in society, we won't need to protect people on that level.
@@ -1749,10 +1761,10 @@ Okay, I want to talk to you about grenades.
 Grenades, all right.
 
 [02:13:04] Caller 13 (Doug):  
-Yes, during the Waco hearings, it seemed awfully-
+Yes, during the Waco hearings, it seemed awfully conveni-
 
-[02:13:06] Art Bell:  
-Category on grenades do you want? $100, $200, $500?
+[02:13:07] Art Bell:  
+Which category on grenades do you want? $100, $200, $500?
 
 [02:13:10] Caller 13 (Doug):  
 I'll take grenades for $500.

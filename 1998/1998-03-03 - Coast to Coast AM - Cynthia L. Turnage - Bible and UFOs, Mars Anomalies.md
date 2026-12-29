@@ -251,10 +251,10 @@ Wow.
 You probably need to have my husband on this show sometime and let him tell you about his amazing, fascinating work that he's doing to clean up this planet. He's going to clean up all the wastewater, the sewage treatment. He oxygenates the water, and that breaks down the bacteria in it. And oxygenating this water of life stuff that he's making also is good for the human body. We've been drinking it now for a couple of years.
 
 [00:10:50] Art Bell:  
-Well, you're quite a team. Anyway, remaining with that first book for a moment, a lot of people are very concerned about this. I mean, about
+Well, you're quite a team. Anyway, remaining with that first book for a moment, a lot of people are very concerned about this. I mean-
 
 [00:11:01] Cynthia L. Turnage:  
-The sex dealings.
+About the sex dealings?
 
 [00:11:02] Art Bell:  
 Of course. For example, is there are there indications that these sexual unions have produced offspring?

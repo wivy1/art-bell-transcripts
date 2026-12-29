@@ -2581,7 +2581,7 @@ Wow.
 Signs. No nothing. And I we slowly. I stop the car and my friend is going, "Weren't we just at Denny's, you know?" And I didn't know quite how to proceed. I said, "Well, you know, I have not a clue where we are. So we just have to keep driving and see if we come to a sign or something, and know where we are." And we had lost two hours of time. I have no clue where that went. But when we finally got to signs, we were on the other side of some place called China Lake, and it's toward the border of California. And
 
 [02:32:40] Art Bell:  
-It's very close to me. I know where.
+It's very close to me. I know where China Lake is.
 
 [02:32:42] Caller 41 (Kate):  
 Oh, and it was just too strange. So we had to get our bearings, drive all the way to San Diego, and then back up to San Bernardino because it was the only way I knew how to get back where I lived. But and we were quite shaken. And thank goodness her mother was very understanding.

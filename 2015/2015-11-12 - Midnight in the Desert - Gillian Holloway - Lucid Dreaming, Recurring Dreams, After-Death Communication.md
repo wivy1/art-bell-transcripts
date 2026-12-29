@@ -1663,8 +1663,11 @@ Okay, let's go to Deborah Ann on Skype. Hello.
 [01:44:35] Caller 10 (Deborah Ann):  
 Hi. You were talking about wondering if people survived impact when they hit the bottom of falling dreams. I've actually had a semi-reoccurring dream or sequence of dreams that have happened over a pretty good span of my life where I'm the passenger in a car, different car every time, different driver every time, different road. Every time, and it always goes off the cliff, straight down, and slams in the ground. And I wake up upon impact. But I actually do make the impact and then wake up.
 
-[01:45:16] Gillian Holloway:  
-Are you making a connection, Deborah Ann, with anything in your life, or are you worried that this is precognitive?
+[01:45:14] Art Bell:  
+Wow.
+
+[01:45:14] Gillian Holloway:  
+Mm. Are you making a connection, Deborah Ann, with anything in your life, or are you worried that this is precognitive?
 
 [01:45:23] Caller 10 (Deborah Ann):  
 No, neither. I don't really give much significance to dreams, but it scared the heck out of me when I was a kid.

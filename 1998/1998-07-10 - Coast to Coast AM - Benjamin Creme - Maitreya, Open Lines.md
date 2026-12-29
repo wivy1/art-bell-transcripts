@@ -680,7 +680,7 @@ based, as he put it, on righteousness and truth.
 Benjamin, there's also one coming who might be called Maitreya, is going to be the Antichrist, and there are many I bet who believe that what you're talking about may be the emergence or the appearance of the Antichrist. So we'll ask you about that when we get back. And also, it is true that you believe Maitreya, as you call him, is here on Earth right now, correct?
 
 [00:56:36] Benjamin Creme:  
-Right now, living in London, in
+Right now, living in London, England.
 
 [00:56:38] Art Bell:  
 Living in London. All right. Okay. We're going to break here at the bottom of the hour. Zillions of you have requested Benjamin Creme, and tonight he's here. I'm Art Bell, and this is Coast to Coast AM.

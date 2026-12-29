@@ -1158,10 +1158,16 @@ A familiar, as in an animal, right?
 A familiar can and usually is in the creation of an animal, and that you would send out to do your bidding. Now, it can be to warn an individual. It can be to protect. It can be to spy, meaning to gather information, and it also can be done to harm. But yes, in ceremonial and ritualistic magic, you create a thought form, you infuse it with the life force, you implant it into the image or the shape of an animal or a being, and then you send it out to do your bidding.
 
 [01:41:39] Art Bell:  
-Could I, for the sake of an analogy, compare you, for example, to a lawyer? In other words, the average person can, I suppose, deal with things up to a certain level. But at a certain level, if you need the help of an attorney, somebody who really knows what they're doing, somebody who can practice at the higher levels, then would I come to you as I would come to a lawyer, a professional, somebody who really
+Could I, for the sake of an analogy, compare you, for example, to a lawyer? In other words, the average person can, I suppose, deal with things up to a certain level. But at a certain level, if you need the help of an attorney, somebody who really knows what they're doing, somebody who can practice at the higher levels, then would I come to you as I would come to a lawyer, a professional, somebody who really-
 
-[01:42:06] Evelyn Paglini:  
-To an expert. Yeah, you have to come to a person that knows what they're dealing with. Is it voodoo? Is it Santeria? Is it Satanism? Is it witchcraft? Okay, what are they using? What is their determination? What are they going after? And so you have to have a practitioner to fight a practitioner.
+[01:42:04] Evelyn Paglini:  
+You have to come to an expert. Yeah, you have to come
+
+[01:42:07] Art Bell:  
+Yeah.
+
+[01:42:07] Evelyn Paglini:  
+To a person that knows what they're dealing with. Is it voodoo? Is it Santeria? Is it Satanism? Is it witchcraft? Okay, what are they using? What is their determination? What are they going after? And so you have to have a practitioner to fight a practitioner.
 
 [01:42:29] Art Bell:  
 All those things you named are-they're all really using the same forces of nature, natural forces of nature, and maybe I guess some unnatural in some ways.

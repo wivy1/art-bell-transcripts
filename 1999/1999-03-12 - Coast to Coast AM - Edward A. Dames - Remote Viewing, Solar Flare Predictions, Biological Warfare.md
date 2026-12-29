@@ -182,9 +182,15 @@ Shoot.
 You disagreed with our nation's policy with regard, no doubt, to your mission, which had to do with remote viewing, or how you were being tasked, or
 
 [00:16:18] Edward A. Dames:  
-No, no, it had nothing to do with remote viewing. That was just a matter of frustration. It had to do with two separate things. One was the number of lives that we Desert Storm, what I believe to be unnecessarily.
+No, no, it had nothing to do with remote viewing. That was just a matter of frustration. It had to do with two separate things. One was the number of lives that we took in Desert Storm, what I believe to be unnecessarily.
 
 [00:16:34] Art Bell:  
+The American people-
+
+[00:16:35] Edward A. Dames:  
+The numbers of-
+
+[00:16:35] Art Bell:  
 The American people don't know, do they?
 
 [00:16:37] Edward A. Dames:  
@@ -305,7 +311,7 @@ You know, when you first began talking about this, Ed, people scoffed. I mean, t
 It's going to become grim. There's going to be a series of events that are connected with this particular solar cycle that go anywhere from electrical grid knockouts to much, much more serious damage to the environment, and that is why I moved my company. Because once these kinds of things start happening, it's going to be you know we're facing the possibility of a Mad Max scenario in populated areas. And I chose not to be there. That simple.
 
 [00:28:00] Art Bell:  
-Here's a headline. I can hold it up, and I will for my cameras from `ABCNews.com`. It says, "Superflares Can Zap Planets." Now it says why are we confident the sun will burn reliably for a few billion more years? Well, some suns it seems have hiked up hiccup. They now learn, and a Yale University astronomer Bradley Schaefer: "I'm calling them super flares." You start looking at the underlying star, and you find they really are disturbingly similar to our sun. That is, these suns they are now observing throwing out flares that sterilize or destroy planets. They're stars just like our star, like our sun. Now, and in a million years, I never would have guessed we would have. All of a sudden, we have this plethora of headlines like this. Here's another one: Shapes on sun predict solar explosions. This S shape that they're now saying, well, it looks like when we see this S shape, there's going to be an ejecta, meaning portions of the sun itself are blown out in one direction or another. Hopefully, not toward us, but I mean it's everywhere. All of a sudden, it's everywhere.
+Here's a headline. I can hold it up, and I will for my cameras from `ABCNews.com`. It says, "Superflares Can Zap Planets." Now it says why are we confident the sun will burn reliably for a few billion more years? Well, some suns it seems have hiked up hiccup. They now learn, and a Yale University astronomer Bradley Schaefer says, quote, "I'm calling them super flares." You start looking at the underlying star, and you find they really are disturbingly similar to our sun. That is, these suns they are now observing throwing out flares that sterilize or destroy planets. They're stars just like our star, like our sun. Now, and in a million years, I never would have guessed we would have. All of a sudden, we have this plethora of headlines like this. Here's another one: Shapes on sun predict solar explosions. This S shape that they're now saying, well, it looks like when we see this S shape, there's going to be an ejecta, meaning portions of the sun itself are blown out in one direction or another. Hopefully, not toward us, but I mean it's everywhere. All of a sudden, it's everywhere.
 
 [00:29:19] Edward A. Dames:  
 Well, they will be blown out toward us, and that's what I've been. That's what I started to. That's what Chicken Little said a couple myself a couple of years ago, and that's a very difficult thing as a businessman who is trying to sell this very wonderful tool. You know, do I or do I not tell the public what we are perceiving?
@@ -440,7 +446,7 @@ You're really sure about that, huh?
 Yes, absolutely sure. In fact, anyone we have over 10,000 people that have purchased our tapes, and many of them advanced stages of training. I train on the internet for free. Advanced skills. We help our advanced trainees find missing children, and in some, in a present case, the body of a child that we know is killed. But we're going to that. That's the kind of thing that we do in advanced training. Many of those students could have done the same thing I did had they turned their attention to this particular target. Any of them, because it's a standardized procedure, just like in the military, everything standardized. We do it the same way. The techniques are rigorous and they're rigid, but they come up with the same truth each time.
 
 [00:40:24] Art Bell:  
-You know, I'm looking at that photograph right now, Ed, and it looks to me like thing with this squiggly tail and what looks like a horrid little mouth. It almost it looks to me like it has depth. I mean, it would have fooled the best of any of us because it looks further into the picture. Now it's obviously not really three-dimensional. It's only two-dimensional, and maybe it's just an optical illusion. But it looks further away than the close wall. And boy, it really looks like it's there.
+You know, I'm looking at that photograph right now, Ed, and it looks to me like this horrid little thing with this squiggly tail and what looks like a horrid little mouth. It almost it looks to me like it has depth. I mean, it would have fooled the best of any of us because it looks further into the picture. Now it's obviously not really three-dimensional. It's only two-dimensional, and maybe it's just an optical illusion. But it looks further away than the close wall. And boy, it really looks like it's there.
 
 [00:40:58] Edward A. Dames:  
 It's an it is there. It is real. It is really on the film. And but it's an insect, a small insect, either a mosquito or a spider.
@@ -1229,7 +1235,13 @@ Kind of that kind of burn through a fuselage could be produced by high power mic
 All right.
 
 [01:23:55] Edward A. Dames:  
-I mean, now to a certain degree, a fuselage, of course, would turn that into- Once you hit metal with a microwave, you know you get an electric current. But still, some of it penetrates the cabin. That sounds, in that case, like HPM.
+I mean, now to a certain degree, a fuselage, of course, would turn that into electrical energy. Once you hit metal with a microwave,
+
+[01:24:03] Art Bell:  
+Right.
+
+[01:24:03] Edward A. Dames:  
+you know you get an electric current. But still, some of it penetrates the cabin. That sounds, in that case, like HPM.
 
 [01:24:11] Art Bell:  
 All right, I'd appreciate it if you'd look into that one. There may be some prizes, some surprises waiting you there. All right, listen, we're going to pause, and when we come back, we're going to talk about Project Starman. So don't go away. I'm Art Bell, and this is Coast to Coast AM. PSI TECH's Major Ed Dames, who is going to tell us about Project Starman. This is something we've been sort of hearing about for, I think, about a year and a half. Ed, I think a year and a half ago was when you first mentioned Project Starman, and early into the whole thing, you said you can't talk about it yet. And then you opened up a little bit on Starman, and I recall you saying that it was a project for contact.
@@ -1367,7 +1379,7 @@ Okay. All right.
 We really want to get it in this remaining 15 minutes of this hour, if we can.
 
 [01:31:33] Edward A. Dames:  
-Okay, let's go. SETI, in terms of radio SETI, right? Turns out, has it backwards. We need to establish contact first, and then communications. And that we to make a long story short, we've hit pay dirt in Project Starman. All of these things, these anomalous things that we call UFOs, that we can't understand, that flit around. It turns out, are projections by many different cultures in a federation who do not explore other worlds. At least one evolution from let's say 1,000 years ahead of us or 100 years ahead of us to 100,000 years ahead of us. Those worlds use a set technology that's standardized to explore the universe, and it's not spaceships traveling from one star to another light years away. It's a technology which is fascinating. They can project a tool, an opening, a time-space opening to a world that is distant. And one time on your show, I mentioned that I told you that the Billy Meier UFO cases were entirely fabricated, but that the Carlos Diaz so-called plasma ship was a real thing. Are you familiar with this?
+Okay, let's go. SETI, in terms of radio SETI, right? Turns out, has it backwards. We need to establish contact first, and then communications. And that we to make a long story short, we've hit pay dirt in Project Starman. All of these things, these anomalous things that we call UFOs, that we can't understand, that flit around. It turns out, are projections by many different cultures in a federation who do not explore other worlds. At least one window of evolution from let's say 1,000 years ahead of us or 100 years ahead of us to 100,000 years ahead of us. Those worlds use a set technology that's standardized to explore the universe, and it's not spaceships traveling from one star to another light years away. It's a technology which is fascinating. They can project a tool, an opening, a time-space opening to a world that is distant. And one time on your show, I mentioned that I told you that the Billy Meier UFO cases were entirely fabricated, but that the Carlos Diaz so-called plasma ship was a real thing. Are you familiar with this?
 
 [01:32:59] Art Bell:  
 Yes.

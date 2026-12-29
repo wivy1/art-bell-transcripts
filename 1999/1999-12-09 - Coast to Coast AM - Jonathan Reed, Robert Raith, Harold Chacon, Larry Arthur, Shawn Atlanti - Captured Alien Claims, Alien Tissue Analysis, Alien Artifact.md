@@ -562,7 +562,13 @@ But Gary and I, during our nine-day ordeal, took a lot of the evidence I had and
 Good for you.
 
 [01:01:39] Jonathan Reed:  
-One of the samples that we had sent, Gary mailed unknowingly to me to these people. They took it, did what they have to, and preserved it. The samples that were tested is what Gary had sent away. Otherwise, we wouldn't have anything.
+One of the samples that we had sent, Gary mailed unknowingly to me to these people. They took it, did what they have to, and preserved it.
+
+[01:01:51] Art Bell:  
+Mm-hmm.
+
+[01:01:51] Jonathan Reed:  
+The samples that were tested is what Gary had sent away. Otherwise, we wouldn't have anything.
 
 [01:01:58] Art Bell:  
 I understand. All right, Doctor Chacon, again, you got the samples. You began the testing. What did you find?

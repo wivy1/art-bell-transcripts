@@ -836,10 +836,10 @@ Then
 All of a sudden we have a way of growing hydrogen literally as a farm, as a farmable commodity, as opposed to digging holes in the ground and getting oil. This is something I think is very valuable, and he's willing to finance this through his own private company.
 
 [01:03:03] Art Bell:  
-Well, something like that, or better, had better, it better come long and soon. We're really headed
+Well, something like that, or better, had better, it better come long and soon. We're really headed for rough seas.
 
 [01:03:10] Charles Ostman:  
-For. Oh, I agree. In fact, to give you a kind of a snapshot, I've been to many, many meetings. Some of which I probably won't talk about on the air, but one which I will. I was at the Woodrow Wilson Institute in Washington D.C. about a year ago, and I happened to share the stage with Richard Smalley, who actually won the Nobel Prize for his work in fullerene chemistry, and a lot of other people were there. But the whole context of the meeting was: we know energy is a problem. We see peak oil. We know it loud and clear. Even military people were there, and they believe me; they all saw the same thing.
+Oh, I agree. In fact, to give you a kind of a snapshot, I've been to many, many meetings. Some of which I probably won't talk about on the air, but one which I will. I was at the Woodrow Wilson Institute in Washington D.C. about a year ago, and I happened to share the stage with Richard Smalley, who actually won the Nobel Prize for his work in fullerene chemistry, and a lot of other people were there. But the whole context of the meeting was: we know energy is a problem. We see peak oil. We know it loud and clear. Even military people were there, and they believe me; they all saw the same thing.
 
 [01:03:36] Art Bell:  
 So, what can you do about it?
@@ -1961,10 +1961,10 @@ You'd be on your way.
 The flip side says, could the same general direction technology end up becoming some kind of a weapon that we don't even know about?
 
 [02:04:02] Art Bell:  
-Of course, that's the
+Of course.
 
 [02:04:03] Charles Ostman:  
-Flip side of that coin.
+Yes. That's the flip side of that coin, yeah.
 
 [02:04:06] Art Bell:  
 All right, East of the Rockies, you're on the air with Charles Ostman. Good morning.
@@ -2511,9 +2511,6 @@ We'll be back in a moment.
 
 [02:32:13] Art Bell:  
 In the middle of the night, in the darkness. This is Coast to Coast AM. Charles Ostman is here, and we're talking about nanotechnology.
-
-[02:33:13] Unknown Speaker 1:  
-Talk
 
 [02:34:15] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

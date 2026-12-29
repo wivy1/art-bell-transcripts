@@ -1010,10 +1010,10 @@ That's right.
 Container, as Budd pointed out. Well, with an adult hybrid, he is already inserting pre-dead material, so to speak. In other words, you don't have to take the sperm and the egg and take them out and then you know and then alter it.
 
 [01:46:03] Art Bell:  
-Because you've got the real McCoy, right? He's
+Because you've got the real McCoy right there.
 
 [01:46:05] David Jacobs:  
-Already altered, and so we do see that between adult hybrids and and women and and men.
+He is already altered, and so we do see that between adult hybrids and and women and and men.
 
 [01:46:14] Art Bell:  
 I just even imagine this. All right, hold on. We're at a break point. Doctor David Jacobs is my guest, and what we're talking about is abduction, and maybe we're talking about a lot more than that. Are we talking about a new world? Are we talking about a change in human beings forever and ever? I wonder. You know, every once in a while, a piece of bumper music is so good and it fits so well. You really have to use it twice, in conjunction with what we've been talking about. Listen to the words here.

@@ -1202,7 +1202,13 @@ Yeah, and Strange Universe and the whole nine.
 So in other words, anything that I would pry out of you now about these two things would be utterly new.
 
 [01:28:57] Pamela Stonebrooke:  
-Oh yeah. I've got a lot of new things, but like I say, I don't want to disclose everything because I'm also writing a book and my co-author's in Hong Kong and I didn't have a chance to call him and say, "What could I talk about?"
+Oh yeah.
+
+[01:28:59] Art Bell:  
+Aw, come on.
+
+[01:29:00] Pamela Stonebrooke:  
+Yeah, I've got a lot of new things, but like I say, I don't want to disclose everything because I'm also writing a book and my co-author's in Hong Kong and I didn't have a chance to call him and say, "What could I talk about?"
 
 [01:29:10] Art Bell:  
 Believe me, believe me when I tell you that anything that you would say now.
@@ -2018,7 +2024,13 @@ Is that right?
 Yeah.
 
 [01:55:01] Caller 4 (Bart):  
-Oh well. Please, please continue. I'm a verbal advocate for your show. It's not very well known here actually. So, but anyway, I'm just finding it very hard to believe. I'm not really. I shouldn't find finding the state of sexism and whatnot today. But for me, quite honestly, it's really not that hard for me to understand, listening to her story and where she's at, she's spent obviously a lot of time reflecting on whether it be mystical things or whatnot. And I just be myself returned from year traveling abroad, India and Asia, and for somebody that's actually doing enough soul searching reflect, she's made some good comments. I've heard her talk about reflecting.
+Oh well. Please, please continue. I'm a verbal advocate for your show. It's not very well known here actually. So, but anyway, I'm just finding it very hard to believe. I'm not really. I shouldn't find finding the state of sexism and whatnot today.
+
+[01:55:17] Pamela Stonebrooke:  
+Mm-hmm.
+
+[01:55:17] Caller 4 (Bart):  
+But for me, quite honestly, it's really not that hard for me to understand, listening to her story and where she's at, she's spent obviously a lot of time reflecting on whether it be mystical things or whatnot. And I just be myself returned from year traveling abroad, India and Asia, and for somebody that's actually doing enough soul searching reflect, she's made some good comments. I've heard her talk about reflecting.
 
 [01:55:46] Art Bell:  
 But this is not like an Indian or Asian girl, sir.
@@ -2888,7 +2900,13 @@ Pamela, I'm a little even talking about. I get chills down my spine.
 I know the feeling.
 
 [02:24:01] Caller 11:  
-There was one every. Where do I start? When I was 15, 16 years old, somewhere around there, I fumbled around with astral projection. And heck, I didn't know any better. And then one night, I thought it was all in my head. A dark-haired guy, I mean, really clean-cut, dressed. And like I said, this is going to sound crazy, but he came up in my mind or whatever and said, "What do you think you're doing?" And then I got this fear, tremendous fear. There was this. It almost looked like a tyrant. I want to say a Tyrannosaurus Rex, but six feet tall.
+There was one every. Where do I start?
+
+[02:24:04] Art Bell:  
+I don't know.
+
+[02:24:05] Caller 11:  
+Um, when I was 15, 16 years old, somewhere around there, I fumbled around with astral projection. And heck, I didn't know any better. And then one night, I thought it was all in my head. A dark-haired guy, I mean, really clean-cut, dressed. And like I said, this is going to sound crazy, but he came up in my mind or whatever and said, "What do you think you're doing?" And then I got this fear, tremendous fear. There was this. It almost looked like a tyrant. I want to say a Tyrannosaurus Rex, but six feet tall.
 
 [02:24:45] Pamela Stonebrooke:  
 Oh my God! And it's the same kind of sort of teeth feature too.

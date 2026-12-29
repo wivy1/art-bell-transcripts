@@ -1340,7 +1340,13 @@ Hi, Roswells, Art.
 Thank you.
 
 [02:53:11] Caller 8 (Harold):  
-My see, I have never told this to anybody before because I thought I was nuts. After hearing last night's program and hearing this stuff tonight, I don't think that I'm so nuts. As a child, you know, I'm almost 50 years old, so there was no technology. We had three channels, like everybody else did. And I remember being outside, and I was probably four or five years old. And when I looked up into the stars, there were three beams of light chasing each other across the sky. And I went into the house and told my parents about what I saw and told them to come outside to see this,
+My see, I have never told this to anybody before because I thought I was nuts. After hearing last night's program and hearing this stuff tonight, I don't think that I'm so nuts. As a chi-
+
+[02:53:26] Art Bell:  
+Okay.
+
+[02:53:27] Caller 8 (Harold):  
+As a child, you know, I'm almost 50 years old, so there was no technology. We had three channels, like everybody else did. And I remember being outside, and I was probably four or five years old. And when I looked up into the stars, there were three beams of light chasing each other across the sky. And I went into the house and told my parents about what I saw and told them to come outside to see this,
 
 [02:54:01] Art Bell:  
 Right?

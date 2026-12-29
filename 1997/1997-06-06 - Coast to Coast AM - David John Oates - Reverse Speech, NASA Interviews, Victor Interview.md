@@ -506,19 +506,37 @@ Right. Well, actually, I was forced into that because two weeks after the fire, 
 Perhaps differently than you would expect in believing that there really is a lot of goodness in the world. And that's been an outcome that I think we certainly didn't wouldn't have anticipated with this.
 
 [00:50:38] David John Oates:  
-And backwards he says, nice little girl, let me look, let me nurse you, you get down on my fire. And there's a little bit of give from the twelve before the nice little girl and let me look. Nice little girl, let me look, let me nurse you, you get down on my fire. All right, let's hear it. Nice little girl, let me look, let me nurse you, you get down
+And backwards he says, nice little girl, let me look, let me nurse you, you get down on my fire. And there's a little bit of give from the twelve before the nice little girl and let me look.
 
-[00:50:59] Art Bell:  
-I heard it. Yes, yes,
+[00:50:51] Art Bell:  
+All right.
 
-[00:51:00] David John Oates:  
+[00:50:51] David John Oates:  
+Nice little girl, let me look, let me nurse you, you get down on my fire.
+
+[00:50:54] Art Bell:  
+All right, let's hear it.
+
+[00:50:56] John Ramsey (recording):  
+Nice little girl, let me look, let me nurse you, you get down
+
+[00:51:01] Art Bell:  
+Yeah, I heard it.
+
+[00:51:02] David John Oates:  
+Yes.
+
+[00:51:02] John Ramsey (recording):  
 In the new, the new receipt. You get down like I.
 
-[00:51:07] Art Bell:  
+[00:51:07] David John Oates:  
 Extremely clear reversal.
 
-[00:51:10] David John Oates:  
-Yes, yes, it is. And as I say, once every 10 seconds of speech, I keep on saying that over and over again. But it's just the reality of the situation, and I personally believe that once this technology is accepted, it will cause monumental shockwaves throughout society because it means that the human mind is no longer private, and all the secrets that we have been trying to find for decades, certainly ever since the tape recorder has been invented, is now available for anyone to come and hear.
+[00:51:09] Art Bell:  
+Yes, yes, it is.
+
+[00:51:11] David John Oates:  
+And as I say, once every 10 seconds of speech, I keep on saying that over and over again. But it's just the reality of the situation, and I personally believe that once this technology is accepted, it will cause monumental shockwaves throughout society because it means that the human mind is no longer private, and all the secrets that we have been trying to find for decades, certainly ever since the tape recorder has been invented, is now available for anyone to come and hear.
 
 [00:51:41] Art Bell:  
 Well, David, are you surprised that they tried to burn you out?
@@ -1850,10 +1868,7 @@ Nuke it! They're all saying it's out there.
 Are you still with us, huh?
 
 [02:00:24] Art Bell:  
-Yeah, I am barely.
-
-[02:00:26] Art Bell:  
-David. Coming up, we've got Victor is a man who used a voice changer.
+Yeah, I am, barely. David, coming up, we've got Victor is a man who used a voice changer.
 
 [02:00:32] David John Oates:  
 Yes.
@@ -1997,13 +2012,31 @@ All right.
 The dog and pony show of a medical team and the physical abilities of these beings is one of the constant sources of paranoia and chaos within the administration of these programs.
 
 [02:13:08] David John Oates:  
-He does obviously doesn't like the way they're treated because backwards he says E.T. was here to live and walk. In other words, they're not being treated the way they're meant to be. Okay. E.T. was here to live and walk. Yes. Right. And then he says the source, it's not earth
+He does obviously doesn't like the way they're treated because backwards he says E.T. was here to live and walk. In other words, they're not being treated the way they're meant to be. Okay?
 
-[02:13:37] Art Bell:  
-Sorry yeah regular speed again please on that one
+[02:13:22] Art Bell:  
+E.T. was here to live and walk, yes.
+
+[02:13:24] David John Oates:  
+Right. And then he says the source, it's not Earth.
+
+[02:13:34] Art Bell:  
+The s-
+
+[02:13:37] David John Oates:  
+Sorry? Yeah.
+
+[02:13:38] Art Bell:  
+Regular speed again, please, on that one.
 
 [02:13:40] David John Oates:  
-Here we go the source it's not earth it's we go. The source, not Earth. The source, it's not Earth. It's not Earth. Speaks for itself. Then he, then is then there's a really fascinating one. He's talking about the when they're autopsied, they've got organs that not do regular biological functions. I'm not too sure what he means by that.
+Here we go the source it's not earth it's we go. The source, not Earth.
+
+[02:13:47] Art Bell:  
+The source, it's not Earth.
+
+[02:13:48] David John Oates:  
+It's not Earth. Speaks for itself. Then he, then is then there's a really fascinating one. He's talking about the when they're autopsied, they've got organs that not do regular biological functions. I'm not too sure what he means by that.
 
 [02:14:08] Victor (recording):  
 The issue here is that no one who has ever been in the presence of these beings has not felt as if thoughts, not his own, were entering his brain.
@@ -2597,10 +2630,10 @@ He's talking about the alien fingers and backwards. Backwards. It says, and we h
 And we hurt them all. Yes, I heard.
 
 [02:43:41] David John Oates:  
-And the other one he had was they laid with abuse. You know, and it's a real indictment on our society. Oh well, you know, I'm at least
+And the other one he had was they laid with abuse. You know, and it's a real indictment on our society. Oh well, you know, on at least our government.
 
-[02:43:50] Art Bell:  
-Our. It's also, it is also, by the way, consistent with what Mr. Strieber's reaction was when he saw the video.
+[02:43:51] Art Bell:  
+It's also, it is also, by the way, consistent with what Mr. Strieber's reaction was when he saw the video.
 
 [02:43:58] David John Oates:  
 Right.
@@ -3176,13 +3209,25 @@ Well, thank you very much.
 All right, thank you, caller. First-time caller line. You're on the air with David Oates. Hi.
 
 [03:07:35] Caller 10:  
-Hi, Art. Hey, hey, I just wanted to say I remember one time you said that you wouldn't believe in aliens unless one kicked you in the shin. That's right. Well, I don't know about you, but I just felt like one just kicked me in the shin.
+Hi, Art. Hey, hey, I just wanted to say I remember one time you said that you wouldn't believe in aliens unless one kicked you in the shin.
+
+[03:07:44] Art Bell:  
+That's right.
+
+[03:07:45] Caller 10:  
+Well, I don't know about you, but I just felt like one just kicked me in the shin.
 
 [03:07:49] Art Bell:  
 Well, yeah, you can't listen to all of this without feeling that way. There's no question about it. And this is not quite getting kicked in the shin physically, but it's as close as you're going to get, I think.
 
 [03:08:00] Caller 10:  
-And also, I've always been a little bit cynical about the government, but I'm a lot more cynical right now. And I think with programs like this, I think that this just takes a lot of the trust and the belief in the government and what's going on and I just hope there's some way that all the Americans that are listening right now can affect NASA in some way from putting pressure on the legislators to really put some pressure on NASA. But right now, Art, my mind is so blown. I swear that I don't know how many cigarettes I've smoked just trying to calm myself down. But I'm thoroughly amazed and I just want to say God bless you and God bless David there. Oh wow, you guys are just amazing and I'm so I'm just so blown away that's really all I can say and I just got to get going. All right, thank you.
+And also, I've always been a little bit cynical about the government, but I'm a lot more cynical right now. And I think with programs like this, I think that this just takes a lot of the trust and the belief in the government and what's going on and I just hope there's some way that all the Americans that are listening right now can affect NASA in some way from putting pressure on the legislators to really put some pressure on NASA. But right now, Art, my mind is so blown. I swear that I don't know how many cigarettes I've smoked just trying to calm myself down. But I'm thoroughly amazed and I just want to say God bless you and God bless David there. Oh wow, you guys are just amazing and I'm so I'm just so blown away that-
+
+[03:08:53] Art Bell:  
+I hear you.
+
+[03:08:54] Caller 10:  
+Really all I can say and I just got to get going. All right, thank you.
 
 [03:08:56] David John Oates:  
 I understand how he feels. I tell you what, since my house burned down two months ago, my whole life has been turned upside down. I've seen things that I used to read about in conspiracy books, and here I am living it.
@@ -3290,10 +3335,10 @@ Now, are you using a computer processor to help you with this?
 Oh, I would love to. I believe it's possible to develop computer programming that can automatically find the reversals. And you know, we're still playing with sticks and clubs right now, and you know it's taken me 14 years to get to this level just with my years. I've had a bit of help in this. I'm a ham radio operator, so I'm fairly used to hearing. Well, Art would know what I mean when I say single sideband signals. They sound very similar to reversals, so I had a head start. But I think that we can get a computer program to find the reversals, and then we're really into some very serious business. And I would love if someone's got any ideas or funds to fund such a project. I would love to speak to them, and you can call me on my 1-800 number. Let me get that out one more time.
 
 [03:15:39] Caller 12 (Ken):  
-Yes, please do.
+Yes, please do. I'm gonna copy it down while you're saying it.
 
-[03:15:39] David John Oates:  
-I'm very happy you're done with your singing. Okay, it's 1-800-669-5789, and I'll say it again: 1-800-669-5789, and there'll be someone at the office in an hour from now, and we would love to speak with him.
+[03:15:41] David John Oates:  
+Okay, it's 1-800-669-5789, and I'll say it again: 1-800-669-5789, and there'll be someone at the office in an hour from now, and we would love to speak with him.
 
 [03:15:59] Caller 12 (Ken):  
 Well, I want to thank you, Art, for having this man on the program as many times as you have. Obviously, both of you are committed to discerning the truth in many aspects. Some of them kind of weird, but this one isn't weird. This one works.

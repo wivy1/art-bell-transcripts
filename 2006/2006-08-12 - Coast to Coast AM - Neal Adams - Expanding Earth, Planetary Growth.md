@@ -730,10 +730,28 @@ Into this theory as nonsense.
 Nonsense.
 
 [01:31:43] Neal Adams:  
-I don't like to say what people say and theorize about as nonsense, but I can't think of a thing to label it other than nonsense. If everything we know starts really small and grows, you started really small, and you a seed or a crystal, for example, starts with a seed crystal. It doesn't actually grow, but essentially adds material from some source. An elephant, a tree, you, me. It's reasonable to say that the universe did the same thing. I don't know why it wouldn't be reasonable, especially if there is some kind of a seed that creates it. So you're faced with this question, and there's lots of questions. Believe me, this is a very long conversation, and I apologize for trying to jump over things very quickly. But if you believe that all the matter in the universe always existed, always will exist, same amount, no less, no more, that's one way to think, and that's -
+I don't like to say what people say and theorize about as nonsense, but I can't think of a thing to label it other than nonsense. If everything we know starts really small and grows, you started really small, and you a seed or a crystal, for example, starts with a seed crystal. It doesn't actually grow, but essentially adds material from some source. An elephant, a tree, you, me. It's reasonable to say that the universe did the same thing. I don't know why it wouldn't be reasonable, especially if there is some kind of a seed that creates it. So you're faced with this question, and there's lots of questions. Believe me, this is a very long conversation, and I apologize for trying to jump over things very quickly. But if you believe that all the matter in the universe always existed, always will exist.
+
+[01:32:40] Art Bell:  
+Mm-hmm.
+
+[01:32:40] Neal Adams:  
+Same amount.
+
+[01:32:42] Art Bell:  
+Mm-hmm.
+
+[01:32:42] Neal Adams:  
+No less, no more, that's one way to think, and that's fine.
 
 [01:32:47] Art Bell:  
-The steady-state theory, right?
+That's the steady-state-
+
+[01:32:49] Neal Adams:  
+Right.
+
+[01:32:49] Art Bell:  
+theory, right?
 
 [01:32:50] Neal Adams:  
 Now, if you think, on the other hand, that the universe was devoid of matter, and that at through some process a piece of matter was created, say, out of pre-matter or this stuff that Carl David Anderson didn't describe, but essentially made these two pieces. If you think that a piece of matter was made, and another piece, and another piece, and another piece, until we have the universe that we have today, who turned off the off switch?

@@ -393,10 +393,22 @@ All right, doctor, I'm going to have to ask you to hold it right there. We've go
 E now, and Doctor Brian O'Leary, Doctor, can you tell us anything at all about this comet, this Hale-Bopp?
 
 [00:33:44] Dr. Brian O'Leary:  
-Well, no, Art. I wish I could. It sounds like our some of our questions are mismatched, but that's okay. But I can make some recommendations of people for you to interview about that. You see, what happens to me is is that if I focus on an area like free energy or zero point energy or the UFO question or the face on Mars, right? I really focus on it for quite a while, and then I'm not as aware of all the breaking
+Well, no, Art. I wish I could. It sounds like our some of our questions are mismatched, but that's okay. But I can make some recommendations of people for you to interview about that. You see, what happens to me is is that if I focus on an area like free energy or zero point energy
+
+[00:34:01] Art Bell:  
+Right.
+
+[00:34:01] Dr. Brian O'Leary:  
+Or the UFO question or the face on Mars,
+
+[00:34:03] Art Bell:  
+Right.
+
+[00:34:04] Dr. Brian O'Leary:  
+I really focus on it for quite a while, and then I'm not as aware of all the breaking stories.
 
 [00:34:10] Art Bell:  
-Stories. All right, well that one's breaking. There's a big one out there beyond the orbit of Jupiter, and it's going to miss us by quite a bit, 1 to 1.5 AU somewhere in there. But it's a big one. I thought I would ask. Let us then go back to what you do talk about. I've got a fax here from Phoenix, Arizona. Please ask Dr. O'Leary what he thinks of Hoagland's Mars mission work, the face on Mars, the monuments of Mars.
+All right, well that one's breaking. There's a big one out there beyond the orbit of Jupiter, and it's going to miss us by quite a bit, 1 to 1.5 AU somewhere in there. But it's a big one. I thought I would ask. Let us then go back to what you do talk about. I've got a fax here from Phoenix, Arizona. Please ask Dr. O'Leary what he thinks of Hoagland's Mars mission work, the face on Mars, the monuments of Mars.
 
 [00:34:33] Dr. Brian O'Leary:  
 Okay, that that I can address quite well because that's an area that I've been quite involved, heavily involved in the research. And by the way, I want to let your listeners know that Dick Hoagland is one of several researchers who have looked at this in great detail and have published papers in the peer-reviewed literature.

@@ -692,10 +692,16 @@ Yeah, it's not exactly hardening, but amongst the police officers that are in th
 Yeah, they're good people.
 
 [00:32:36] Beverly Jaegers:  
-They are good people, absolutely, and I'm proud to be working with them. And they're doing
+They are good people, absolutely, and I'm proud to be working with them.
 
-[00:32:40] Art Bell:  
-A terribly hard job. Really, really a hard job.
+[00:32:41] Art Bell:  
+And they're doing a terribly hard job.
+
+[00:32:43] Beverly Jaegers:  
+Yeah.
+
+[00:32:43] Art Bell:  
+Really, really a hard job.
 
 [00:32:45] Beverly Jaegers:  
 One of the worst we ever had was a drug enforcement undercover girl who had been sliced with razors, and that was horrendous because, in a way, it was one of us. We have worked several cases of police down, and none of us take that lightly.

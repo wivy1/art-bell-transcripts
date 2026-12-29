@@ -328,10 +328,10 @@ Okay. This calls for speculation on your part, Colm, but I'd really like to know
 Well, we are definitely seeing an escalation in the reports that we're getting. Certainly, in the last since this 24-hour hotline started, we're getting a real escalation in the number of reports, and it has to be beyond random, a random events. There is a random events, so I can only speculate that if these intensify and intensify, there's going to be a critical mass of people who have had direct experience with these objects. So it seems to me that it's almost like these objects are interacting with people in the at the individual level. Most of the events that are being reported to us are happening outside population centers, rather than in the big cities where critical masses would be reached more quickly. So therefore, if there is some kind of a contact occurring. It seems to be at the individual level, but maybe from a long-term perspective, it's a critical mass of individuals rather than a group in a city, so to speak,
 
 [00:35:27] Art Bell:  
-That are
+All right.
 
 [00:35:27] Colm Kelleher:  
-Necessary.
+Are necessary.
 
 [00:35:28] Art Bell:  
 Well, if people out there want to help out, and increasingly now with the professionals coming forth, like the pilots in Texas and the police officers in Illinois, so many others, then certainly the average person I think could be ready to step forward and help us. NIDS has a 24-hour hotline. You all have the resources to send qualified people into the field to do serious investigations. Put it there like your 911 number, and just let it sit there until you need it, because these are the people who can get the job done. They've got the resources, they've got the talent, the scientific credentials, all of it. And will it cost you anything? No, just a phone call. And having said that, what where where is NIDS headed? Same direction.
@@ -702,16 +702,22 @@ A gunshot.
 Right.
 
 [01:09:12] Matthew Alper:  
-And if you suffer damage to this part of the brain, you'll lose, for instance, your ability to comprehend certain words, or the way you can the manner in which you can comprehend words. So, for instance, certain linguistic aphasia, you might suffer a brain trauma, and be able to read words and understand words that you read, but not understand the same
+And if you suffer damage to this part of the brain, you'll lose, for instance, your ability to comprehend certain words, or the way you can the manner in which you can comprehend words. So, for instance, certain linguistic aphasia, you might suffer a brain trauma, and be able to read words and understand words that you read, but not understand the same words as they're spoken.
 
 [01:09:33] Art Bell:  
-Words as they're spoken. I've got the spirit of that. Can you cite even one case in which somebody had head trauma of any kind
+Okay, I think I've got the- I've got the spirit of that. Can you cite even one case in which somebody had head trauma of any kind
 
 [01:09:41] Matthew Alper:  
-And
+Mm-hmm.
 
 [01:09:42] Art Bell:  
-Was a deep believer? a very spiritual person who who suddenly lost it when they hit their head.
+And was a deep believer,
+
+[01:09:46] Matthew Alper:  
+No, but I've heard-
+
+[01:09:46] Art Bell:  
+A very spiritual person who suddenly lost it when they hit their head?
 
 [01:09:49] Matthew Alper:  
 Okay, well this this not not that, but this is what I've heard. And as a matter of fact, one of the first people to notify me, and he heard about me through a friend who had listened to me on your radio show.
@@ -1671,16 +1677,16 @@ Right.
 You know, is what is its destructive potential? I open the book. The opening quote in the book is "Great is the truth, and mighty above all things." And it's actually a quote. It's a scripture. It's a scripture from the apocrypha, which were the books of the New Testament that were banished. They were, you know, basically taken out of the Bible, and they're therefore called apocryphal, meaning false. But they were once part of the Bible, and I borrowed that for the reason that it was stricken from the Bible. I thought that that was sort of poetic, as well as that's the philosophy I've decided to ascribe to. That if it's true that there is no God, if it's true there's no spiritual reality, that it's the way we've been wired by natural selection, by nature, what I call nature's white lie. My feeling is that the truth is more powerful than anything, and we have to embrace the truth. And just like, as much as we can say with any white lie, like, would we rather live in ignorant bliss or would we rather be knowing creatures? And again, I subscribe to the philosophy, "Know thyself."
 
 [02:10:07] Caller 1:  
-Right. Know
+Right. Know reality.
 
 [02:10:08] Matthew Alper:  
-The reality. That the greatest power is in true, in knowledge and wisdom, and in knowing, even if it's a painful truth, it's to our best advantage to know nonetheless, and then to decide what do we want to do with this.
+That the greatest power is in true, in knowledge and wisdom, and in knowing, even if it's a painful truth, it's to our best advantage to know nonetheless, and then to decide what do we want to do with this.
 
 [02:10:21] Caller 1:  
-Yes, I agree. Nor we stand know the reality of our own situation.
+Yes, I agree. Know where we stand. Know the reality of our own situation.
 
 [02:10:26] Matthew Alper:  
-That's right, and then then we can choose. Maybe we'll decide, hey, we know there's an impulse, and there might not be a God, but let's pray to him because it makes us feel good. Maybe we'll become more religious. I don't know, but I think at least we step back.
+Mm-hmm. That's right, and then we can choose. Maybe we'll decide, hey, we know there's an impulse, and there might not be a God, but let's pray to him because it makes us feel good. Maybe we'll become more religious. I don't know, but I think at least we step back.
 
 [02:10:39] Caller 1:  
 May make us value life even more.

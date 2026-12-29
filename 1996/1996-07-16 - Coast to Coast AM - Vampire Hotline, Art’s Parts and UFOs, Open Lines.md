@@ -1057,10 +1057,10 @@ I would say that on an etheric level, I probably still am, but I'm. I'm.
 Well, all right.
 
 [01:19:55] Caller 15:  
-Not. I'm not. All
+Not. I'm not.
 
 [01:19:56] Art Bell:  
-Right. All right. All right. After you didn't like what they said, let's hear what you've got to say. What is a vampire?
+All right. All right. All right. After you didn't like what they said, let's hear what you've got to say. What is a vampire?
 
 [01:20:04] Caller 15:  
 Yes.
@@ -1159,19 +1159,19 @@ Oh yeah.
 And all right.
 
 [01:23:06] Caller 15:  
-Obviously, I won't give
+Obviously, I won't give my name. I don't even want to give my location.
 
 [01:23:07] Art Bell:  
-My name. I don't even want to give it away. This is amazing. I said no. Don't. No, I wouldn't do that. I wouldn't really.
+This is amazing. I said no. Don't. No, I wouldn't do that. I wouldn't really.
 
 [01:23:11] Caller 15:  
-There's a lot. There's a lot of vampires in the healthcare field. There's a lot of vampires working graveyard shift. So third shift, brave shift, whatever you want to call
+There's a lot. There's a lot of vampires in the healthcare field. There's a lot of vampires working grave shift. So third shift, grave shift, whatever you want to call it.
 
 [01:23:18] Art Bell:  
-It. I'd never thought of that. Oh
+I'd never thought of that.
 
 [01:23:20] Caller 15:  
-Yes.
+Oh, yeah.
 
 [01:23:21] Art Bell:  
 Now, in movies about vampires, they will show vampires going out and let's say I think I saw the Anne Rice movie, Interview with the Vampire, and really the vampire didn't want to kill people, so the vampire would go out and first take the blood of rats, take the blood of animals, small animals, that kind of thing, but inevitably, inevitably was drawn to human blood.
@@ -1759,10 +1759,10 @@ Right.
 And he told me about this alien kind of guy last night or tonight when he come into work.
 
 [01:46:53] Art Bell:  
-So all right. So then there is something to this story. There is something
+So all right. So then there is something to this story.
 
 [01:46:56] Caller 19 (Kevin):  
-In Nashville. He said that all the cab drivers were talking about it.
+There is something in Nashville. He said that all the cab drivers were talking about it.
 
 [01:46:59] Art Bell:  
 Uh huh.
@@ -1870,19 +1870,19 @@ You're claiming you're a vampire.
 Please don't. Do not use that word. That word was brought forth by your own history and folklore.
 
 [01:51:37] Art Bell:  
-It's all I knew. What should I call
+It's all I knew. What should I call you?
 
 [01:51:40] Caller 21:  
-You? My soul is damned. I don't enjoy this, Mister. But I.
+My soul is damned. I don't enjoy this, Mister, but I-
 
 [01:51:44] Art Bell:  
-All right. Then why don't
+All right. Then why-
 
 [01:51:45] Caller 21:  
-Enjoy
+I don't enjoy this at all.
 
 [01:51:45] Art Bell:  
-This at all. Then why did you get into it then?
+All right. Then why did you get into it then?
 
 [01:51:48] Caller 21:  
 I had no choice.
@@ -2809,10 +2809,10 @@ I'd like to do an interview because I'm writing a book about my experiences.
 What experiences are those?
 
 [02:25:03] Caller 34 (Chris):  
-I called a while ago. I was the person who was born in England and
+I called a while ago. I was the person who was born in England and shot.
 
 [02:25:07] Art Bell:  
-shot. No, you're only allowed to call once. You're now breaking the rules of the program.
+No, you're only allowed to call once. You're now breaking the rules of the program.
 
 [02:25:11] Caller 34 (Chris):  
 No, this was like a while ago, not tonight.

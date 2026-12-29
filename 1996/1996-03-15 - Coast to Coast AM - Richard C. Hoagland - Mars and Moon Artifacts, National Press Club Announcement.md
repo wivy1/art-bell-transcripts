@@ -94,7 +94,13 @@ All right. How do we know this is a legitimate New York Times article? How can w
 Well, let me tell you. This came to me from one of our researchers. The clue that this actually existed came to me from one of the former NASA aerospace employees who is going to be standing up with us at the press club on Thursday. I had asked all our participants, which include scientists and engineers and photographic experts and geologists and construction people. I mean, we have a large panoply of experts who are going to be standing there in front of the press for two hours, going through this remarkable data.
 
 [00:11:15] Art Bell:  
-All right, and one of those people, Richard. Hold it, just before the show tonight, I asked you if there's a headline to what's coming. What would that headline be? And you said, "Experts to testify on 30 years of cover-up." Is that about?
+All right.
+
+[00:11:15] Richard C. Hoagland:  
+And one of those people-
+
+[00:11:17] Art Bell:  
+Richard, hold it, just before the show tonight, I asked you if there's a headline to what's coming. What would that headline be? And you said, "Experts to testify on 30 years of cover-up." Is that about?
 
 [00:11:29] Richard C. Hoagland:  
 That's it.

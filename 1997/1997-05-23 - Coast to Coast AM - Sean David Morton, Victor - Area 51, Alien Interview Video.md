@@ -8,7 +8,13 @@
 From the high desert and the great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many prolific time zones. From the Hawaiian and Tahitian island chains in the West, exotic territory, to the Caribbean, more exotic territory, the U.S. Virgin Islands, everything in between, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. Good morning. It is going to be an interesting night. My guests are going to be Sean David Morton, who is, you know, I'll let him describe himself here in a moment, but he's an investigator. He is a prophet. He is a fascinating individual who knows a lot about Area 51. Now, that's going to lead directly into sort of a joint interview of Victor, the mysterious Victor. Victor allegedly smuggled a video out of Area 51, no small feat, of an interrogation. I wonder if that's the right question. An interview, an either it was an interview or an interrogation, according to Whitley Strieber, who saw the entire video. It was a not very gentle interrogation of this alien. Now, we put one photograph on our website. I don't know, month or two ago, and they promised an interview with Victor, and that'll be at midnight. And then they sent a second photograph, which we have on my website right now. So if ever you, if you've been procrastinating and have not yet seen this photograph, I suggest you take a look. We will describe both photographs for you as best we're able prior to the interview with Victor, because I know that not all of you have computers and can get on the internet. But for those of you that are able to, you better get up there right now. It is `www.artbell.com`, `www.artbell.com`, and you will prominently see the link that takes you to the alien photographs, snappied, if you will, from a three-minute piece of footage smuggled out of Area 51. And so we will try and divine what we are able to from Victor about the mysterious Area 51, about the alien. And we will divine what we can from Sean Morton about the status of Area 51, because there is an article out now that would seem to suggest Area 51 has moved. I certainly don't see evidence of that, but there is an article. So we'll be underway in just a moment here. All right. Now, I said he was an investigator and a prophet. Is that about right, Sean?
 
 [00:04:01] Sean David Morton:  
-Yes, that would be right. Yes, that'd be about right. And the reason I would use the term prophet specifically is because originally the Old Testament said that it meant teacher of righteousness. So I didn't want people to think I have a big head about that.
+Yes, that would be right. Yes.
+
+[00:04:04] Art Bell:  
+That'd be about right.
+
+[00:04:05] Sean David Morton:  
+And the reason I would use the term prophet specifically is because originally the Old Testament said that it meant teacher of righteousness. So I didn't want people to think I have a big head about that.
 
 [00:04:14] Art Bell:  
 All right. Is it reasonable to ask you how you divine the information that you have?
@@ -1610,13 +1616,25 @@ Well, I mean, it would be it would just be my opinion, but I was one of the firs
 Well, we know about a number of cases in which the FBI was involved in a sting that either got close to or was in fact executed, not necessarily in Oklahoma, but elsewhere, and so that is an imaginable scenario. But you think they're going to? They have blown their case.
 
 [02:45:06] Sean David Morton:  
-I believe so, and I think McVeigh's going to walk, and I think the reason he's going to walk is because they've basically decided to, you know, let him stand alone as the lone nut, rather than grouping him in with a large group of people, possibly foreign, possibly having to do maybe possibly with the Iraqis and Iranians, and there's a lot of other evidence to this case that proves that McVeigh-
+I believe so, and I think McVeigh's going to walk.
+
+[02:45:09] Art Bell:  
+Wow.
+
+[02:45:09] Sean David Morton:  
+And I think the reason he's going to walk is because they've basically decided to, you know, let him stand alone as the lone nut, rather than grouping him in with a large group of people, possibly foreign, possibly having to do maybe possibly with the Iraqis and Iranians, and there's a lot of other evidence to this case that proves that McVeigh... not act alone.
 
 [02:45:27] Art Bell:  
 Okay, but let's delineate here. This is your opinion versus what you have divined.
 
 [02:45:33] Sean David Morton:  
-My opinion. Okay, just a personal opinion.
+My opinion.
+
+[02:45:34] Art Bell:  
+Okay.
+
+[02:45:34] Sean David Morton:  
+Just a personal opinion.
 
 [02:45:35] Art Bell:  
 Okay. East of the Rockies, you're on the air with Sean David Morton. Hi.

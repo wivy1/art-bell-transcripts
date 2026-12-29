@@ -1849,10 +1849,10 @@ This ether was an invisible. Sure, it was an invisible essence, as it were-the b
 But the relativity people said there was no ether, and this was a gigantic mistake that led to our not understanding the ether. We're only beginning to understand it now, thanks to the work of people like Wilhelm Reich in the 1940s and '50s,
 
 [03:01:31] George Noory:  
-And you're going to teach me about it, and
+And you're going to teach me about it next.
 
 [03:01:33] Eugene Mallove:  
-More recently, yes, and more recently, the Correas in Canada and Harold Aspden in England, and many other people who speculate about it. We will find out eventually what the real theory of the ether is.
+And more recent- yes, and more recently, the Correas in Canada and Harold Aspden in England, and many other people who speculate about it. We will find out eventually what the real theory of the ether is.
 
 [03:01:46] George Noory:  
 All right, let's go to some more calls. First-time caller, Boston, Massachusetts. Harvey, welcome to Coast to Coast. Good morning, Harvey.

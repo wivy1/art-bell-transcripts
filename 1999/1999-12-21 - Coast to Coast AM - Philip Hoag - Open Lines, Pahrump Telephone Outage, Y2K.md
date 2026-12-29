@@ -113,7 +113,19 @@ No, I know, but now I recognize her. Yeah, black hair, long black hair,
 Long black hair. That's right.
 
 [00:09:36] Caller 1:  
-Oh my God! And she's. I could give a dollar to my mother. Yeah, that was my mother. Oh, Thomas, be walking again one day.
+Oh my God!
+
+[00:09:36] Art Bell:  
+And she's-
+
+[00:09:37] Caller 1:  
+I thought that she was- was that Ramona?
+
+[00:09:39] Art Bell:  
+Yeah, that was Ramona.
+
+[00:09:39] Caller 1:  
+Oh, I could kick myself! Oh, tell her thank you very much. Tell her I'll be walking again one day.
 
 [00:09:47] Art Bell:  
 Ah ha ha!

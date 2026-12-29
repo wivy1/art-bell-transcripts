@@ -2013,7 +2013,13 @@ No.
 You know, this next clip that Barbara is going to explain, you can hear a little bit of that overlapping.
 
 [02:15:46] Barbara McBeath:  
-Again. Well, it this next one is just bizarre. It's just kind of cheesy.
+Mm-hmm.
+
+[02:15:47] Art Bell:  
+Again? All right.
+
+[02:15:48] Barbara McBeath:  
+Well, it- this next one is just bizarre. It's just kind of cheesy.
 
 [02:15:56] Art Bell:  
 Why do you say cheesy?

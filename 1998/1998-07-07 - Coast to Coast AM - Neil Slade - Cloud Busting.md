@@ -1706,10 +1706,10 @@ I understand.
 The thought process actually will find exactly where your amygdala is.
 
 [01:49:39] Art Bell:  
-So you actually you just sit there and concentrate on these general areas and concentrate on flipping a couple of switches and
+So you actually you just sit there and concentrate on these general areas and concentrate on flipping a couple of switches forward.
 
 [01:49:47] Neil Slade:  
-Forward. It takes very little concentration, as a matter of fact.
+And it takes very little concentration, as a matter of fact.
 
 [01:49:50] Art Bell:  
 Okay.

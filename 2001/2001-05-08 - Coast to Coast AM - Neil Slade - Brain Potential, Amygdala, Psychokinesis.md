@@ -635,7 +635,7 @@ Where do you get a load of this? Are they then allowed to acupuncture the brain,
 I, you know, I think once you get your acupuncture license, it's you know, no holds barred.
 
 [00:59:59] Art Bell:  
-Real, Knowles barn, cute Neil. So, when did you do this?
+Real- No holds barred. Cute, Neil. So, when did you do this?
 
 [01:00:10] Neil Slade:  
 Oh, I've done. It's been done recent. You know, I've did some of my own points as recently as a couple weeks ago.

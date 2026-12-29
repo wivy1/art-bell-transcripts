@@ -973,10 +973,10 @@ Do you?
 That was one thing I told them when the first thing went up there before I seen them. I said, hey, I've got something I want to give you. I want to give you my love, unconditional love. If you'd please take it. If not, let's just be friends. And the guy spoke to me. Said we want your love. We've had it for years.
 
 [00:38:26] Art Bell:  
-And
+Hmm.
 
 [00:38:26] Stan Johnson:  
-Knew it. So that's far they are. What I'm telling. And the only reason this worlding destroyed already is because of the space people, the other people on other planets. And the you seen that face on Mars that they showed around? There's no face on Mars.
+And knew it. So that's far they are. What I'm telling. And the only reason this world ain't destroyed already is because of the space people, the other people on other planets. And the you seen that face on Mars that they showed around? There's no face on Mars.
 
 [00:38:44] Art Bell:  
 Oh yes, there is.
@@ -1331,10 +1331,10 @@ Seven, and they are-I don't know. There's several thousand all over the United S
 How often do you see them?
 
 [00:51:32] Stan Johnson:  
-Now I haven't. I've been pretty busy here lately, and I haven't because I got to stay here and watch the telephone all the time on account of the book where they're calling from other radio stations of where I gave out the book. But anyway, I haven't talked to them now for about oh, I'd say six
+Now I haven't. I've been pretty busy here lately, and I haven't because I got to stay here and watch the telephone all the time on account of the book where they're calling from other radio stations of where I gave out the book. But anyway, I haven't talked to them now for about oh, I'd say six weeks.
 
 [00:51:56] Art Bell:  
-Weeks. Six weeks. And the other question about their sexual organs-are they similar to humans?
+Six weeks. And the other question about their sexual organs-are they similar to humans?
 
 [00:52:01] Stan Johnson:  
 They're just exactly the same.

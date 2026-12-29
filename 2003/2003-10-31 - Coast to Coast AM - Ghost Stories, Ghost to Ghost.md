@@ -901,13 +901,7 @@ Yes, than that.
 Well, that's wonderful, and that's right. I think that our loved ones, when they get to the other side, depending on what they're able to do, they get messages back, and that was one of those.
 
 [00:48:21] Caller 6 (Cindy):  
-And just a quick and brief note: how weird this is. Last night I was watching TV, and I was wondering if maybe my story would get on your show. Last night I was watching television, and there was a little clip for a show coming up, and on this clip it's about the red Wienermobile.
-
-[00:48:37] Art Bell:  
-And
-
-[00:48:38] Caller 6 (Cindy):  
-When I saw it last night, I just knew. I said, "I'll be on your show tonight telling this story."
+And just a quick and brief note: how weird this is. Last night I was watching TV, and I was wondering if maybe my story would get on your show. Last night I was watching television, and there was a little clip for a show coming up, and on this clip it's about the red Wienermobile. And when I saw it last night, I just knew. I said, "I'll be on your show tonight telling this story."
 
 [00:48:43] Art Bell:  
 And so you have been. Thank you.
@@ -943,13 +937,19 @@ And I'm a director of nursing for an assisted living facility.
 Oh yes.
 
 [00:49:53] Caller 7 (Colleen):  
-And where I work is a very old building. It's over 100 years old. We celebrated our 100-year anniversary this past June, and the original structure of the building was a gift from a former governor of Maine to his daughter, who was a young bride at the time, and the home has two large wings on either side of it, and this is where the residents live in this assisted living building. Right after I started working there, the residents, several of them, would come to me and complain of a young boy that kept pestering them, bothering them, telling them to go places they weren't supposed to go, pushing, you know, going in the elevator and the buttons would go up and down, and he would climb up on top of their dressers and taunt them, and he was just a bothersome.
+And where I work is a very old building. It's over 100 years old. We celebrated our 100-year anniversary this past June, and the original structure of the building was a gift from a former governor of Maine to his daughter, who was a young bride at the time, and the home has two large wings on either side of it, and this is where the residents live in this assisted living building. Right after I started working there, the residents, several of them, would come to me and complain of a young boy that kept pestering them, bothering them, telling them to go places they weren't supposed to go, pushing, you know, going in the elevator and the buttons would go up and down, and he would climb up on top of their dressers and taunt them, and he was just a bothersome kid.
 
-[00:50:40] Art Bell:  
-A young boy out of nowhere. I mean, this is a place where older people are assisted living, right? So
+[00:50:38] Art Bell:  
+A young boy out of nowhere. I mean, this is a place where older people are assisted living, right? So-
 
-[00:50:47] Caller 7 (Colleen):  
-Right. There shouldn't be any children. At first, I thought it was a family visiting, and this little boy was part of the family. So as I would go up to investigate this little boy who was bugging them so much, I would say, "Well, please tell me where he is, and I'll go talk to the family and see if they can keep him in better control."
+[00:50:46] Caller 7 (Colleen):  
+Right.
+
+[00:50:46] Art Bell:  
+There shouldn't be any children.
+
+[00:50:46] Caller 7 (Colleen):  
+Well, at first, I thought it was a family visiting, and this little boy was part of the family. So as I would go up to investigate this little boy who was bugging them so much, I would say, "Well, please tell me where he is, and I'll go talk to the family and see if they can keep him in better control."
 
 [00:51:03] Art Bell:  
 Sure.
@@ -1369,13 +1369,7 @@ No, it's not.
 I'm not even Mexican, and I don't, but I know that's not smart.
 
 [01:13:33] Caller 11 (Steve):  
-Yes, it's not smart.
-
-[01:13:35] Art Bell:  
-And
-
-[01:13:37] Caller 11 (Steve):  
-So this went on, and he kept doing this, kept doing this, and he wanted to be confrontational with this thing.
+Yes, it's not smart. And so this went on, and he kept doing this, kept doing this, and he wanted to be confrontational with this thing.
 
 [01:13:46] Art Bell:  
 Yeah.
@@ -1396,10 +1390,10 @@ Yes.
 And he asked a question. I don't think he should have asked. He asked the güija, "Do you know when I'm going to die?"
 
 [01:14:20] Art Bell:  
-And
+Uh-huh.
 
 [01:14:21] Caller 11 (Steve):  
-It was matter of fact. It spelled out "Claro que si," which is, of course. And he called it a liar again.
+And it was matter of fact. It spelled out "Claro que si," which is, of course. And he called it a liar again.
 
 [01:14:29] Art Bell:  
 Yeah.
@@ -1519,16 +1513,34 @@ And reluctantly, she, you know, got on the plane with her husband, and they took
 Sure.
 
 [01:18:41] Caller 12 (Brad):  
-And my brother-in-law had he'd worked on Wall Street for a while, so needless to say, he was commodities trader. He had a lot of money, and he bought a Concord watch before he left. It was a brand new watch, and they're quite expensive.
+And my brother-in-law had he'd worked on Wall Street for a while, so needless to say, he was commodities trader. He had a lot of money, and he bought a Concord watch before he left.
+
+[01:18:51] Art Bell:  
+Mm-hmm.
+
+[01:18:51] Caller 12 (Brad):  
+And it was a brand new watch, and they're quite expensive.
 
 [01:18:54] Art Bell:  
-And
+Mm-hmm.
 
 [01:18:54] Caller 12 (Brad):  
-He noticed that the watch had stopped, and you know, shortly thereafter, they're getting gathered or whatever. And my mom called and you know let them know that my grandfather had indeed passed away, and that and you know, they were starting to get the details and everything, and found out that they he passed away at exactly the same time as my brother-in-law's watch had stopped. Huh. And the spookiest part of all is my grandfather was a watchmaker for 40 years. He spent you know fixing watches.
+And he noticed that the watch had stopped, and you know, shortly thereafter, they're getting gathered or whatever. And my mom called and you know let them know that my grandfather had indeed passed away.
+
+[01:19:06] Art Bell:  
+Mm-hmm.
+
+[01:19:06] Caller 12 (Brad):  
+And that and you know, they were starting to get the details and everything, and found out that they he passed away at exactly the same time as my brother-in-law's watch had stopped.
+
+[01:19:16] Art Bell:  
+Huh.
+
+[01:19:16] Caller 12 (Brad):  
+And the spookiest part of all is my grandfather was a watchmaker for 40 years. He spent you know fixing watches.
 
 [01:19:26] Art Bell:  
-His way of sending a message.
+His way of sending a message, huh?
 
 [01:19:27] Caller 12 (Brad):  
 Yeah, and you know it's not scary, but it's spooky, and it's a trick that he would pull.
@@ -2764,7 +2776,7 @@ Says ectoplasm. He says this was really, really hard to do. And he said, "I had 
 You're not pulling my leg.
 
 [02:34:48] Caller 26 (Dwayne):  
-No,
+No, this-
 
 [02:34:49] Art Bell:  
 He said, "Ectoplasm. It's really hard to do."
@@ -3052,22 +3064,34 @@ And my mother, you know, of course the hair on the back of her neck stands up. S
 Oh,
 
 [02:45:52] Caller 28 (Aaron):  
-Yeah. But here's the point of it. I got to thinking about it. I used to read the Bible a lot, and I used to, and I still do, by the way. But I always kind of admired the gentleman who had the fight with Satan in the graveyard, knocked him over a gravestone, and I got to thinking about it. I had kind of wanted to do the same thing.
+Yeah. But here's the point of it. I got to thinking about it. I used to read the Bible a lot, and I used to, and I still do, by the way. But I always kind of admired the gentleman who had the fight with Satan in the graveyard, knocked him over a gravestone.
 
-[02:46:18] Art Bell:  
-And do you think you? Do you think you?
+[02:46:13] Art Bell:  
+Uh-huh.
+
+[02:46:14] Caller 28 (Aaron):  
+And I got to thinking about it. I had kind of wanted to do the same thing. And-
+
+[02:46:20] Art Bell:  
+Do you think you-
 
 [02:46:21] Caller 28 (Aaron):  
+What-
+
+[02:46:21] Art Bell:  
+Do you think you-
+
+[02:46:22] Caller 28 (Aaron):  
 I think I brought that on myself.
 
-[02:46:22] Art Bell:  
-That's what I was going to ask you. You could have brought it on yourself.
+[02:46:23] Art Bell:  
+That's what I was going to ask you. You think you brought it on yourself.
 
-[02:46:25] Caller 28 (Aaron):  
-I did. I think.
+[02:46:26] Caller 28 (Aaron):  
+I did.
 
-[02:46:26] Art Bell:  
-Well, have you been listening to these Ouija stories?
+[02:46:27] Art Bell:  
+I think- Well, have you been listening to these Ouija stories?
 
 [02:46:29] Caller 28 (Aaron):  
 Yeah, that's a very bad idea.
@@ -3336,17 +3360,17 @@ Yes.
 [02:57:43] Caller 30 (Cynthia):  
 I was a new Christian, and the book was about a young boy who was raised in a very Christian family, very goody two shoes his whole life. And when he was a teenager, he really rebelled and ended up getting into Satanism, and how he reverts back into Christianity.
 
-[02:57:58] Art Bell:  
+[02:58:00] Art Bell:  
 So you see, your mind was in that set.
 
-[02:58:01] Caller 30 (Cynthia):  
-It could be,
+[02:58:04] Caller 30 (Cynthia):  
+It could be, but in-
 
-[02:58:02] Art Bell:  
-But it could easily be.
+[02:58:05] Art Bell:  
+Yeah, could easily be.
 
-[02:58:05] Caller 30 (Cynthia):  
-This book. One thing I really remembered is it had the prayer that you're supposed to say if you feel evil or demons after you, and it's Satan, get thee behind me. And I said that.
+[02:58:07] Caller 30 (Cynthia):  
+This book, one thing I really remembered is it had the prayer that you're supposed to say if you feel evil or demons after you, and it's Satan, get thee behind me. And I said that.
 
 [02:58:18] Art Bell:  
 Satan, get thee behind me.

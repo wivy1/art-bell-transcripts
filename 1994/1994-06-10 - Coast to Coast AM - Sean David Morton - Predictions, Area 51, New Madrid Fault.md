@@ -2024,10 +2024,10 @@ They would, because I know grandfather Thomas Banyacya very well. I was just on 
 Yes,
 
 [02:26:48] Sean David Morton:  
-That we will destroy the planet, and the great shakings will begin to destroy pretty much everything. And they say that we've already gone through the first and second world war, and the gourd of ashes, which would burn the Earth, which is
+That we will destroy the planet, and the great shakings will begin to destroy pretty much everything. And they say that we've already gone through the first and second world war, and the gourd of ashes, which would burn the Earth, which is the atomic bomb.
 
-[02:27:02] Art Bell:  
-Bottom of the hours. Hold that thought. We'll be right back. Otherwise, it's going to be a great future, everybody. This is Coast to Coast AM.
+[02:27:01] Art Bell:  
+All right, we're at the bottom of the hour, so hold that thought. We'll be right back. Otherwise, it's going to be a great future, everybody. This is Coast to Coast AM.
 
 [02:27:36] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222 or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.

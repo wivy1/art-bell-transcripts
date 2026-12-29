@@ -1301,10 +1301,10 @@ So all it means is it's like voodoo. It means that the person taking the placebo
 Yes, and there are even surgical placebo studies that show the same result, where they did false, they did surgeries, but they that is they made the incision, but they didn't actually do anything. And there are two studies that I can think of right off the top.
 
 [01:19:22] Art Bell:  
-Boy, that's really nasty. You mean you cut somebody open
+Boy, that's really nasty. You mean you cut somebody open-
 
-[01:19:25] Stephan A. Schwartz:  
-A human experimentation committee today? But anyway, they did do it. One was for angina pectoris. Angina pectoris, you know, they did a ligation.
+[01:19:24] Stephan A. Schwartz:  
+Yeah, they would be very hard to get through a human experimentation committee today. But anyway, they did do it. One was for angina pectoris. Angina pectoris, you know, they did a ligation.
 
 [01:19:34] Art Bell:  
 You mean when they just cut the person open and then the person finds out what's going on? They sew them up and don't do a damn thing, and they get better.

@@ -1889,7 +1889,13 @@ There is a theory that the resurrection of Jesus was actually a case of misdiagn
 Awfully, awfully big coincidence, though. I mean, you don't frequently, you know, predict those things.
 
 [02:01:40] Tess Gerritsen:  
-No, fairly rare. You can't predict them, but we do know that misdiagnosed death has happened again and again through history. So that may in itself may not be a miracle. You know, I think the Bible has. If you take it as a point of philosophy, it has some very fine things to say. And certainly, if you are going to take Jesus's word, he has he was a powerful a philosopher. But taking the next, you know, the next step further, all did these miracles actually occur? Is there a designer, a supernatural designer who created mankind, who created the world?
+No, you can't.
+
+[02:01:42] Art Bell:  
+Fairly rare.
+
+[02:01:43] Tess Gerritsen:  
+You can't predict them, but we do know that misdiagnosed death has happened again and again through history. So that may in itself may not be a miracle. You know, I think the Bible has. If you take it as a point of philosophy, it has some very fine things to say. And certainly, if you are going to take Jesus's word, he has he was a powerful a philosopher. But taking the next, you know, the next step further, all did these miracles actually occur? Is there a designer, a supernatural designer who created mankind, who created the world?
 
 [02:02:18] Art Bell:  
 Yeah, but the problem is that if some of it is a lie, then it all could be.

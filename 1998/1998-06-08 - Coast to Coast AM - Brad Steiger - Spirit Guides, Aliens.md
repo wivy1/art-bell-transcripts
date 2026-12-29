@@ -1375,13 +1375,13 @@ Yeah.
 And, but I was wondering what maybe I could do because it usually only lasts like a few seconds. I was wondering what maybe I could do to, you know, to draw out the contact and maybe find out, you know, what they're trying to tell me.
 
 [01:50:49] Brad Steiger:  
-Yeah, that would be what I would do, but again, I would do it very cautiously because the deceivers are out there. The best shots are here
+Yeah, that would be what I would do, but again, I would do it very cautiously because the deceivers are out there. The disruptors.
 
 [01:50:58] Art Bell:  
-For Halloween.
+See, that's what scares the hell out of me.
 
 [01:51:00] Brad Steiger:  
-I'm just going to say it as simply as I can. Surround yourself with the golden light or white light or protection. You know, if you want to say a prayer, but emphasize that you want only the positive. And if there is a communication, don't fall for any you know grandiose promises or claims. If they are benevolent, then first of all, they're not going to be bothering you. That's kind of one. But if you're aware of them, as many of us are from time to time, then you know natural human curiosity wants to know what do you want? You know, what's next. So proceed with caution, and don't be deceived. But surround yourself with the white light of protection, and let it know that you want only. Let them know you want only the good and what is of God, Great Spirit, the Oneness.
+So again, I'm just going to say it as simply as I can. Surround yourself with the golden light or white light or protection. You know, if you want to say a prayer, but emphasize that you want only the positive. And if there is a communication, don't fall for any you know grandiose promises or claims. If they are benevolent, then first of all, they're not going to be bothering you. That's kind of one. But if you're aware of them, as many of us are from time to time, then you know natural human curiosity wants to know what do you want? You know, what's next. So proceed with caution, and don't be deceived. But surround yourself with the white light of protection, and let it know that you want only. Let them know you want only the good and what is of God, Great Spirit, the Oneness.
 
 [01:52:07] Caller 6:  
 I see. Thank you very much.

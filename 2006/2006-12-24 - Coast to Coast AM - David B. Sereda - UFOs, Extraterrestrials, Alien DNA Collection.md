@@ -473,8 +473,14 @@ Well, there's two meanings to singularity. They both actually mean the same thin
 [01:07:05] Art Bell:  
 The Phoenix Lights, wait a minute, Phoenix Lights.
 
-[01:07:08] David B. Sereda:  
-I've made a major, major breakthrough in the Phoenix Lights case, and that that breakthrough will once again point back to the builders of the Great Pyramids.
+[01:07:07] David B. Sereda:  
+The Phoenix Lights. I've made a major, major breakthrough in the Phoenix Lights case.
+
+[01:07:10] Art Bell:  
+Let's hear it.
+
+[01:07:12] David B. Sereda:  
+And that that breakthrough will once again point back to the builders of the Great Pyramids.
 
 [01:07:17] Art Bell:  
 Describe the breakthrough.

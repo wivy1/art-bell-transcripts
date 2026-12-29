@@ -1567,16 +1567,16 @@ Sure.
 So not only are you the last to know, but every other person in the world knows before you know. So if I were an American citizen, I'd be a little bit upset.
 
 [02:12:48] Art Bell:  
-You're making a really good point, sir. I appreciate your call. Thank you. Yes. You know, not only are we the last to know. I mean, that's very serious. Isn't that interesting? I say again, of all of the Y2K problems that did not manifest themselves, you would think two areas-the two areas where we did get significant numbers of reports of problems-are where, in the nuclear power industry, one, and in the defense intelligence industry-I'll call it an industry-that for three days we were nearly blind. all because of Y2K. Now everybody's toaster seems to be doing okay, and VCRs, oh, they're trucking along. Even the majority of the PCs are okay. But in the two most critical areas a person could possibly imagine, they had trouble. That's worth a little thought. West of the Rockies. You're on the air.
+You're making a really good point, sir. I appreciate your call. Thank you. Yes. You know, not only are we the last to know. I mean, that's very serious. Isn't that interesting? I say again, of all of the Y2K problems that did not manifest themselves, you would think two areas-the two areas where we did get significant numbers of reports of problems-are where, in the nuclear power industry, one, and in the defense intelligence industry-I'll call it an industry-that for three days we were nearly blind. all because of Y2K. Now everybody's toaster seems to be doing okay, and VCRs, oh, they're trucking along. Even the majority of the PCs are okay. But in the two most critical areas a person could possibly imagine, they had trouble. That's worth a little thought. West of the Rockies. You're on the air. Hi.
 
-[02:13:54] Caller 14:  
-Hi.
+[02:13:56] Caller 14:  
+Hey, Art.
 
 [02:13:56] Art Bell:  
-Hey,
+Hey.
 
 [02:13:57] Caller 14:  
-Art. Hey. How you doing?
+Hey, how you doing?
 
 [02:13:58] Art Bell:  
 Okay.

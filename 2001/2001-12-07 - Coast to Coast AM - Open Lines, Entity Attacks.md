@@ -1732,10 +1732,16 @@ You're lucky to still be alive now.
 That's correct. A month later, I was in the hospital in San Francisco, and the same thing happened to me again. I'm supposed to be there for a couple days. I was there for three weeks in the hospital. What happened was on the third night, my heart stopped. Yeah, it just stopped. I didn't know it stopped because immediately off to the right, there was the same entity again. It reminded me of the headless what's called
 
 [01:29:19] Art Bell:  
-Headless Horseman. Yes,
+Headless Horseman?
 
-[01:29:23] Caller 16 (Paul):  
-I mean, nothing. I mean, the hood, the hood. Oh, no face. Just and it said it's time to come with me now. I looked at him. I looked at him. I said, "I'm not scared of you, whoever you are, and I'm not coming with you." Immediately, it said that it was coming towards me.
+[01:29:21] Caller 16 (Paul):  
+Yes, uh-huh. I mean, nothing. I mean, the hood, the hood.
+
+[01:29:25] Art Bell:  
+Oh.
+
+[01:29:26] Caller 16 (Paul):  
+No face. Just and it said it's time to come with me now. I looked at him. I looked at him. I said, "I'm not scared of you, whoever you are, and I'm not coming with you." Immediately, it said that it was coming towards me.
 
 [01:29:41] Art Bell:  
 Yeah.

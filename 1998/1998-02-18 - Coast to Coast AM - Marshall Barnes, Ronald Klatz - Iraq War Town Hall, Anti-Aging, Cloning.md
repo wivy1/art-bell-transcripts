@@ -1787,7 +1787,7 @@ You mentioned earlier that baby boomers will have an unlimited demand for whatev
 I think socialism has proven itself to be a flawed philosophy for many of the economies of the world. I mean, I suppose there's a few that it might work in, but certainly it hasn't worked well for the Russians. I don't think it works well in the United States. I think that the free market is provides the greatest good for the greatest numbers.
 
 [02:32:47] Art Bell:  
-Then there's really no getting away from the fact, though, that anti-aging and cloning technology are going to be available to those of means.
+Then there's really no getting away from the fact, though, that anti-aging and cloning technology are going to be available to those of means. Correct?
 
 [02:32:57] Ronald Klatz:  
 Well, certainly, but then so were cellular telephones only available to those of means initially, and the prices come down. I mean, anti-aging therapy and an anti-aging medicine program. 20 years ago, would have cost the same thing we do today for say $4,000. You couldn't have gotten it 20 years ago, but if you even tried, you would have spent fifty to one hundred thousand dollars.

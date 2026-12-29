@@ -1939,13 +1939,19 @@ Not. No. Keith has some pictures, classic pictures of what people have said is B
 That's okay. I just wondered that would make it a little bit easier for us, but no, it's not a problem. We could probably have an answer back for you in five, seven days.
 
 [02:36:45] Art Bell:  
-Five to seven days.
+Five to seven days. Well-
 
-[02:36:47] Ed Dames:  
-Well, it could be faster, but it's just-
+[02:36:48] Ed Dames:  
+It could be faster, but it's just-
 
 [02:36:49] Art Bell:  
-Be my guest. That's absolutely something I would love to have you look at.
+Be my guest.
+
+[02:36:51] Ed Dames:  
+Okay.
+
+[02:36:51] Art Bell:  
+That's absolutely something I would love to have you look at.
 
 [02:36:54] Ed Dames:  
 Well, we'll do.

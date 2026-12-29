@@ -4509,10 +4509,10 @@ Yeah, that's mighty generous to call that pathetic little whining noise I keep h
 Wild card line, your turn. You're on the air.
 
 [02:54:18] Caller 149:  
-The meek shall inherit the earth, but the strong shall move
+The meek shall inherit the earth, but the strong shall move on.
 
 [02:54:22] Art Bell:  
-On. No doubt. They always do, don't they? East of the Rockies, you're on the air. Hello. No, no, no serenades. West of the Rockies, you're on the air.
+No doubt. They always do, don't they? East of the Rockies, you're on the air. Hello. No, no, no serenades. West of the Rockies, you're on the air.
 
 [02:54:32] Caller 150:  
 Yes. Can you please tell Stan Freberg next time he's on? I've been waiting. I've sent a self-addressed stamped envelope for the report.

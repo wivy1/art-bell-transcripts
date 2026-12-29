@@ -3228,10 +3228,10 @@ No crashing, no. You know, I mean, I could hear something if I didn't get things
 If it would hit sides, yeah.
 
 [02:04:00] Mel Waters:  
-But then eventually that sound would give up too.
+But then eventually that sound would give up too, so, you know.
 
-[02:04:02] Art Bell:  
-So, by the way, going back, do you have any idea what this hole originally was? Was it anything? Was it something that anybody dug? Do you think? Was it something that was naturally always there, or what do you think it was?
+[02:04:03] Art Bell:  
+By the way, going back, do you have any idea what this hole originally was? Was it anything? Was it something that anybody dug? Do you think? Was it something that was naturally always there, or what do you think it was?
 
 [02:04:19] Mel Waters:  
 As far as I can determine, and you know, everyone that I'd spoken with said that hole has always been associated with that property. One person that I talked to says, "Well, as far as we know, the hole there, you know, on your property's been there as long as the whale bone has been in the tree out there in Ellensburg." We've got a- Ellensburg is a strange place. We've got a tree out in Ellensburg, yes, in someone's yard,
@@ -4572,7 +4572,13 @@ Or I will be 68 in June. I don't, you know, I mean, I've I had a simple life bef
 So, where did you get that gun?
 
 [02:51:50] Mel Waters:  
-That I dug up on the property. You know, I planted various things out there, and you know, from time to time, you know, when I'm clearing a piece of land to plant on, you know, I'll dig up rocks and I'll dig up metal and all kinds of things there, and I found this
+That I dug up on the property. You know, I planted various things out there, and you know, from time to time, you know, when I'm clearing a piece of land to plant on, you know, I'll dig up rocks and I'll dig up metal and
+
+[02:52:03] Art Bell:  
+Well, sure.
+
+[02:52:04] Mel Waters:  
+All kinds of things there, and I found this
 
 [02:52:06] Art Bell:  
 A gun,

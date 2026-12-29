@@ -260,10 +260,7 @@ No, it's a very dangerous idea. Here we, to, basically say that I'm from the Con
 Mm-hmm. That's going to get you in trouble right away.
 
 [00:15:11] Caller 1 (Robert):  
-First of all-
-
-[00:15:12] Caller 1 (Robert):  
-It's going to get me in trouble. We did settle the slavery issue when Robert E. Lee was president.
+First of all- it's going to get me in trouble. We did settle the slavery issue when Robert E. Lee was president.
 
 [00:15:17] Art Bell:  
 So you're saying then that the Confederate States did not maintain slavery?
@@ -575,7 +572,7 @@ And he told me, and or to most of your audience, you know how to pray, how to ac
 What?
 
 [00:24:45] Caller 3:  
-Tired. I've gone like you know. I'm running illegal. I'm going like 23, 24 days in a row.
+I'm tired. I've gone like you know. I'm running illegal. I'm going like 23, 24 days in a row.
 
 [00:24:50] Art Bell:  
 I hear a lot of truckers do that.
@@ -779,10 +776,16 @@ Well, there was one that I went to where Martin Luther King didn't exist.
 Oh.
 
 [00:30:37] Caller 4:  
-Malcolm X didn't. These would be radical.
+Malcolm X didn't
+
+[00:30:38] Art Bell:  
+These would be
+
+[00:30:39] Caller 4:  
+become a radical.
 
 [00:30:39] Art Bell:  
-Very, very different. Very different then.
+very, very different. Very different then.
 
 [00:30:41] Caller 4:  
 Right. So the civil rights movements didn't happen.
@@ -1685,13 +1688,19 @@ Yeah, actually, the name of his paper. You can find it. You can find some inform
 Tipler cylinders. What specifically were they physically?
 
 [01:33:07] David Anderson:  
-It was his. Was a theoretical model of a large, massive spinning cylinder.
+It was- his was a theoretical model of a large, massive spinning cylinder.
 
 [01:33:12] Art Bell:  
 Cylinder.
 
 [01:33:13] David Anderson:  
-Yes. God. And actually, we have a.
+Yes.
+
+[01:33:14] Art Bell:  
+God.
+
+[01:33:15] David Anderson:  
+And actually, we have a-
 
 [01:33:16] Art Bell:  
 You know what that reminds me of. I'm sure there's no way in the world you miss seeing the movie Contact.
@@ -2216,16 +2225,16 @@ Mike, it's a wonderful question. The answer is no, we have not. But yeah, it wou
 Maybe a little LCD model.
 
 [02:11:00] David Anderson:  
-Actually, based on the model, I don't think we would see anything. But you know what? It might be worth talking about with the team here just to try it, just to rule it out as a possibility. All right.
+Actually, based on the model, I don't think we would see anything. But you know what? It might be worth talking about with the team here just to try it, just to rule it out as a possibility.
 
 [02:11:15] Caller 7 (Mike):  
-Thank you.
+All right. Thank you.
 
 [02:11:16] David Anderson:  
 You're quite welcome, Mike.
 
-[02:11:19] Art Bell:  
-He's got an awfully good point. In a way, theoretically, if the object is moving into the future or moving into the past, its ability to be picking up what's broadcast live should be to some degree compromised, shouldn't it?
+[02:11:17] Art Bell:  
+Thank you. He's got an awfully good point. In a way, theoretically, if the object is moving into the future or moving into the past, its ability to be picking up what's broadcast live should be to some degree compromised, shouldn't it?
 
 [02:11:38] David Anderson:  
 Well, actually, this is a real common, I'll call it a little bit of a common misconception. Is that I'm going to go back and use a simpler example. If we look at special relativity, let's talk about the twin, the astronaut who flies off to a distant star and returns. She did not travel into the future. She experienced a accelerated time rate or a decelerated time rate, I should say, with regards to the person left behind. With that said, is that you know those types of things? Like some people have said, when you slow down time, wouldn't that another common misconception is that astronaut who's traveling to the distant star, her time rate slows so much, wouldn't that mean that her temperature would slow down and her you know the temperature would go to absolute zero and she would die? Or the answer is no. I mean, the laws of special relativity and general relativity really wouldn't allow that. But like I said, Mike brings up such a wonderful point. It might be worth a try just to know it is or isn't.

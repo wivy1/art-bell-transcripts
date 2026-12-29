@@ -1355,10 +1355,16 @@ That's right. Maybe our genetic code is breaking down and we're devolving.
 Maybe it is. You know, they said that's why the Grays were abducting us because their genetic code was breaking down. So maybe that happens to every society after a while.
 
 [02:20:09] Caller 9 (Dave):  
-Perhaps. Maybe we'll have to go out and find a new genetic strain to boost ours up because I'm telling you, this is getting to the point where every day you turn on the TV, you find a school shooting, you find some kid throwing another kid off a building,
+Perhaps. Maybe we'll have to go out and find a new genetic strain to boost ours up because I'm telling you, this is getting to the point where every day you turn on the TV, you find a school shooting, you find some kid throwing another kid off a building.
 
 [02:20:23] Art Bell:  
-Some new horror. Yeah. Some new horror, exactly. I agree with you. All right, thank you. I don't know about our genetic code changing, but maybe it's frizzling at the ends. Who knows? I just know something has certainly radically changed. I had a quote earlier in the show. I wonder what I did with it. I'm still trying to figure out what to do about the shadow people. By the way, like, what do you do? Pick up the phone book. Shadow, shadow people, shadow people expert. Here we go. There's the number. I mean, there's no such thing. I got thousands of emails about that. What am I going to do about that? Who is the expert? Who do you talk to about that? Anyway, Wildcard line, you're on the air. Good morning.
+Some new horror. Yeah.
+
+[02:20:24] Caller 9 (Dave):  
+Some new horror, exactly.
+
+[02:20:26] Art Bell:  
+I agree with you. All right, thank you. I don't know about our genetic code changing, but maybe it's frazzling at the ends. Who knows? I just know something has certainly radically changed. I had a quote earlier in the show. I wonder what I did with it. I'm still trying to figure out what to do about the shadow people. By the way, like, what do you do? Pick up the phone book. Shadow, shadow people, shadow people expert. Here we go. There's the number. I mean, there's no such thing. I got thousands of emails about that. What am I going to do about that? Who is the expert? Who do you talk to about that? Anyway, Wildcard line, you're on the air. Good morning.
 
 [02:21:08] Caller 10 (Chris):  
 Oh, good morning to you, Art.
