@@ -109,7 +109,7 @@ Well, I suppose it's inevitable, but it was only a partial exchange. We didn't t
 Oh no, the Earth is not destined to die like that.
 
 [00:14:29] Art Bell:  
-All right, all right. Well, that's a good peek into the future, I guess. How does it feel to be an angel?
+Mm-hmm. All right, all right. Well, that's a good peek into the future, I guess. How does it feel to be an angel?
 
 [00:14:37] Caller 1 (Daniel):  
 It feels great, except that no one believes you if you try telling them.

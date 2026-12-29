@@ -1761,7 +1761,13 @@ However, and what I get, and what you get, so you know maybe there is something 
 He forgot to mention cutting out sugar and white flour.
 
 [01:44:52] Art Bell:  
-Sugar and white flour. Oh yeah, that's right. You got to cut out sugar and white flour too. Gracious. And probably go down and have all your amalgam fillings pulled.
+Sugar and white flour. Oh yeah, that's right. You got to cut out sugar and white flour too.
+
+[01:44:55] Wayne Green:  
+My goodness gracious.
+
+[01:44:57] Art Bell:  
+And probably go down and have all your amalgam fillings pulled.
 
 [01:45:00] Wayne Green:  
 Well, absolutely. Of course, if you want to poison your body and you know force the immune system to be weakened, okay.
@@ -1869,7 +1875,19 @@ Oh yes. It's terribly addictive. Absolutely.
 And of course, they, as it's been pointed out, the drug, pardon me, they're going to say the drug companies, the tobacco companies know that.
 
 [01:47:20] Art Bell:  
-Well, yeah, and they're beginning to admit it. And I didn't need to hear it from them. I'm no dummy. I know. Without it, I start going crazy.
+Well, yeah, and they're beginning to admit it.
+
+[01:47:23] Wayne Green:  
+Right.
+
+[01:47:23] Art Bell:  
+And I didn't need to hear it from them.
+
+[01:47:25] Wayne Green:  
+Right.
+
+[01:47:25] Art Bell:  
+I'm no dummy. I know. Without it, I start going crazy.
 
 [01:47:28] Wayne Green:  
 Right.
@@ -1950,7 +1968,13 @@ Sure.
 So you're even popping for the postage.
 
 [01:49:37] Wayne Green:  
-Oh, sure. Here's one. What does it change? Here's one: the Wayne Green, Peter Rabbit Road, Peter Rabbit, New Hampshire.
+Oh, sure. Here's one.
+
+[01:49:39] Art Bell:  
+Well, there's a change. Wow.
+
+[01:49:40] Wayne Green:  
+Here's one to Wayne Green, Peter Rabbit Road, Peter Rabbit, New Hampshire.
 
 [01:49:43] Art Bell:  
 Ah.
@@ -2180,7 +2204,13 @@ I have a couple of comments. The second one has to do with electrons, but the fi
 And you get sick. Well, I don't know if you got sick from the plane or from all the viruses dying off. The only way to tell that is for you to take try this stuff again, you know, and not go anywhere. But you know, just keep on doing with your regular business. Don't go on a trip.
 
 [01:57:48] Art Bell:  
-Now, wait a wait a moment. Wait a moment. Viruses are viruses. That includes the flu and cold virus, various forms. Yeah. And either it did or did not protect me from it. In the case, in this case, the answer is not. So when I look now, now wait a minute. Now wait a minute. When I stay home, I don't get sick. When I fly, when I fly, I get sick.
+Now, wait a wait a moment. Wait a moment. Viruses are viruses. That includes the flu and cold virus, various forms.
+
+[01:57:57] Caller 5:  
+Yeah.
+
+[01:57:57] Art Bell:  
+And either it did or did not protect me from it. In the case, in this case, the answer is not. So when I look now, now wait a minute. Now wait a minute. When I stay home, I don't get sick. When I fly, when I fly, I get sick.
 
 [01:58:14] Caller 5:  
 That may be. That
@@ -3086,7 +3116,13 @@ Actually, I'm listening to the station out of Cleveland, or was. Okay.
 Yeah.
 
 [02:30:06] Caller 7 (Will):  
-But anyway, we've gone through a whole lot of things. In fact, when you mentioned the 2012, there, I glanced at my clock, and it was 17:12 Eastern time. So I. A little worried there for a few minutes. Ah. Anyway, we've gone through a lot of things, so I'll go real fast. A fellow was calling about viruses earlier, and I just had an idea for you: renal viruses, and that's what they say that AIDS virus is a type of a clone of a renal virus. Rhinovirus.
+But anyway, we've gone through a whole lot of things. In fact, when you mentioned the 2012, there, I glanced at my clock, and it was 17:12 Eastern time. So I got a little worried there for a few minutes.
+
+[02:30:18] Art Bell:  
+Ah.
+
+[02:30:19] Caller 7 (Will):  
+Anyway, we've gone through a lot of things, so I'll go real fast. A fellow was calling about viruses earlier, and I just had an idea for you: renal viruses, and that's what they say that AIDS virus is a type of a clone of a renal virus. Rhinovirus.
 
 [02:30:38] Art Bell:  
 Rhino,
@@ -3794,7 +3830,13 @@ I believe it's a sad, sad fact, but I believe the truth is in our doggone wallet
 Yeah.
 
 [03:03:51] Caller 12:  
-It's really sad that it's that way. There's hardly any truth anymore in the whole world. And Wayne, I really appreciate your knowledge. You just you amaze me. The things you come up with. You're one of those people that would really be an honor and a pleasure to know personally. And every time you come on Art's show, I get really enthused. I've been sick with a nagging cold when you came on the night and already announced that you was going to be on. I thought, oh boy, this is going to be great. Are you located? I didn't fall asleep three times during the show.
+It's really sad that it's that way. There's hardly any truth anymore in the whole world. And Wayne, I really appreciate your knowledge. You just you amaze me. The things you come up with. You're one of those people that would really be an honor and a pleasure to know personally. And every time you come on Art's show, I get really enthused. I've been sick with a nagging cold when you came on tonight and Art announced that you was going to be on. I thought, oh boy, this is going to be great.
+
+[03:04:22] Wayne Green:  
+Where are you located?
+
+[03:04:22] Caller 12:  
+I'll be darned if I didn't fall asleep three times during the show.
 
 [03:04:24] Art Bell:  
 Where are you, sir?

@@ -902,7 +902,13 @@ at all. I mean,
 No, they don't.
 
 [01:30:42] Gordon-Michael Scallion:  
-They're happy, and you know, their family unit is there, and you know and then so the first time I went was in the early '80s, and then when I went in the '90s again, I started seeing satellite dishes popping up on these little shanties.
+They're happy, and you know, their family unit is there, and you know and then so the first time I went was in the early '80s, and then when I went in the '90s again, I started seeing satellite dishes popping up
+
+[01:30:57] Art Bell:  
+That's right.
+
+[01:30:57] Gordon-Michael Scallion:  
+on these little shanties.
 
 [01:30:59] Art Bell:  
 Sure.

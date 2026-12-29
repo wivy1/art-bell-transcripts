@@ -1737,7 +1737,13 @@ That's right.
 What's your book standing now?
 
 [02:13:49] Art Bell:  
-He reached around and unlatched. It was so cool. I couldn't believe he did it. He, I mean, the Colosseum was closing. We, last day there, right in Rome. Yeah. And I was dying to see the Colosseum, and so Bob reached around and caught this latch on a metal gate and opened the gate, and Ramona and myself went slipping through, just like we knew exactly what we were doing. And he closed it, and we went into the Colosseum when it was virtually empty. Well, you can see that in the photographs.
+He reached around and unlatched. It was so cool. I couldn't believe he did it. He, I mean, the Colosseum was closing. We, last day there, right in Rome.
+
+[02:13:59] Caller 13 (Dan):  
+Yeah.
+
+[02:14:00] Art Bell:  
+And I was dying to see the Colosseum, and so Bob reached around and caught this latch on a metal gate and opened the gate, and Ramona and myself went slipping through, just like we knew exactly what we were doing. And he closed it, and we went into the Colosseum when it was virtually empty. Well, you can see that in the photographs.
 
 [02:14:20] Caller 13 (Dan):  
 I love that. That's the kind of venturesome spirit that I really identify with.

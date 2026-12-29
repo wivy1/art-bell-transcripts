@@ -515,8 +515,8 @@ I do.
 [00:35:38] Art Bell:  
 I understand. Witches believe in, well, earth, fire.
 
-[00:35:44] Tish Owen:  
-Definitely.
+[00:35:43] Tish Owen:  
+Right. Definitely.
 
 [00:35:46] Art Bell:  
 Let me tell you something, just so we know what we're doing here. I my wife, who has passed now, was a witch. So I know something about what I'm talking about.
@@ -2621,8 +2621,8 @@ I'm a breathing coach now, but it really does. It really does work. I promise.
 [02:15:13] Art Bell:  
 All right, let's go to Jackson, Tennessee. Hey, that'd be close to you, I suppose.
 
-[02:15:18] Tish Owen:  
-Down the road. Yeah.
+[02:15:17] Tish Owen:  
+Ooh, down the road. Yeah.
 
 [02:15:19] Art Bell:  
 Hello.

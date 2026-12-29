@@ -239,10 +239,16 @@ From the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art
 Back now to scientist and author Gregg Braden. Welcome back, Gregg.
 
 [00:20:39] Gregg Braden:  
-It's a pleasure to be back, Art. I have to say that was the fastest 20 minutes of discussion I think we've had in a long time. By very quickly.
+It's a pleasure to be back, Art. I have to say that was the fastest 20 minutes of discussion I think we've had in a long time. Went by very quickly.
 
 [00:20:47] Art Bell:  
-Yes. Well, it's. I think it's at the very root of everything else that we talk about. I mean, we can discuss the evidence for past civilizations, and I think there's damn good evidence. We can discuss the fact that they may have left artifacts on the moon. They might have had space travel. Might have had genetic altering capabilities. We could discuss the possibility of extraterrestrial visitors who have tampered with our genetics, or may even be our creators for all we know. But whatever we're talking about, the Hall of Records, you name it, it all comes down to the same thing: is society prepared to accept this knowledge without toppling?
+Yes. Well, it's. I think it's at the very root of everything else that we talk about. I mean, we can discuss the evidence for past civilizations, and I think there's damn good evidence.
+
+[00:21:01] Gregg Braden:  
+Mm-hmm.
+
+[00:21:01] Art Bell:  
+We can discuss the fact that they may have left artifacts on the moon. They might have had space travel. Might have had genetic altering capabilities. We could discuss the possibility of extraterrestrial visitors who have tampered with our genetics, or may even be our creators for all we know. But whatever we're talking about, the Hall of Records, you name it, it all comes down to the same thing: is society prepared to accept this knowledge without toppling?
 
 [00:21:28] Gregg Braden:  
 Art, this is exactly the place. Actually, I thought we might end up here in about four hours in our discussion, and so we're beginning here. Who knows where we'll go? I believe this is the opportunity of discussions like this and of a program like yours. And I agree with you. I believe there are more people who are ready to embrace the possibility of a heritage much greater than we've ever been led to believe. Relatively few people who believe we're not ready for it, and those few, in many instances, are the ones who are dictating the policies that are preventing us from accessing that heritage. And I believe, and I've seen this in my own program. This is the 12th year now that I've offered these programs in one form or another. They watch the programs, they listen to shows like this.

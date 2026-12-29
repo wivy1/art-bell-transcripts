@@ -292,8 +292,8 @@ Well, we've tried. You know, many of my friends work with atom smashers, and lik
 [00:32:23] Art Bell:  
 All right, here's another approach. Would it theoretically be possible to magnify or amplify, better word, amplify gravity?
 
-[00:32:37] Michio Kaku:  
-Well, amplification of gravity is quite difficult. Every piece of matter in the universe has gravity associated with it.
+[00:32:35] Michio Kaku:  
+Mm-hmm. Well, amplification of gravity is quite difficult. Every piece of matter in the universe has gravity associated with it.
 
 [00:32:45] Art Bell:  
 Right.
@@ -824,7 +824,13 @@ Then it's going to level off by about 2060, 2070. It's going to level off at abo
 Quite true.
 
 [01:29:42] Michio Kaku:  
-In fact, Germany, Italy, Japan, Singapore, and large portions of Europe actually have a negative replacement rate at the present time. Their population is actually shrinking. The United States, by the way, would also have the same effect in a negative replacement rate, except for immigration. Immigration is the only thing that's keeping the United States population growing, or else we would go the same way as Europe does. So, if the population seals off at 11 billion late in the 21st century, it means, of course, we're going to be producing much more carbon dioxide gases. And think of all these people who want refrigerators.
+In fact, Germany, Italy, Japan, Singapore, and large portions of Europe actually have a negative replacement rate at the present time. Their population is actually shrinking. The United States, by the way, would also have the same effect in a negative replacement rate, except for immigration. Immigration is the only thing that's keeping the United States population growing, or else we would go the same way as Europe does. So, if the population seals off at 11 billion late in the 21st century, it means, of course, we're going to be producing much more carbon dioxide gases.
+
+[01:30:14] Art Bell:  
+Oh yes.
+
+[01:30:14] Michio Kaku:  
+And think of all these people who want refrigerators.
 
 [01:30:17] Art Bell:  
 Oh yes,
@@ -1133,7 +1139,19 @@ Art Bell is taking your calls in the Kingdom of Nye from east of the Rockies at 
 Once again, here I am. It may seem like I'm taking calls, but I haven't really been very diligent yet, have I? We're going to, I promise, get more to the lines this hour. It's hard. It's really hard. One question promotes another, you know. All right, back now to Dr. Kaku in New York, Doctor, the obvious question is if such a computer is developed, and it were to have access to the internet, no doubt eventually becoming smarter than even we are, finding backdoors into launch facilities, biological facilities, who knows what all. And the computer decided that we were on a track that would end us as a Type Zero civilization-an event more likely than not. You have already said, wouldn't this dispassionate intelligence begin to take action?
 
 [02:06:42] Michio Kaku:  
-I think there is a distinct danger of that. Most artificial intelligent robots were in fact pioneered by the Pentagon, and these robots were made not to save humanity, but to kill other humans. Now let's be very clear about where we are today with artificial intelligence theory. On Mars, we have the Mars rover, a very advanced robot. Actually, the Mars rover has the intelligence of a retarded cockroach. A retarded cockroach. If you raise your hand to swat a cockroach, the hand, the cockroach scans your hand, recognizes danger, and hides. Right. If a Martian were to raise his or her hand to the Mars rover, the Mars rover would scan the hand for hours, not understanding there's a hand up there about to swat it. So you have to realize that our most advanced robots, which are called insectoids or bugbots, pioneered at MIT's Artificial Intelligence Laboratory, right, are still very primitive. However, as you point out, now into the future, 30, 40, 50 years into the future, when robots get common sense, the ability to chit chat with us and understand our lingo, then they become dangerous. Isaac Asimov wrote about the three laws of robotics by which we have to make sure they don't harm us. Okay. Now, however, the people I interviewed in artificial intelligence theory have a different spin on the whole question. They don't see this necessarily as a danger. They see this as an opportunity that at some point we may be creating Homo Superior.
+I think there is a distinct danger of that. Most artificial intelligent robots were in fact pioneered by the Pentagon, and these robots were made not to save humanity, but to kill other humans. Now let's be very clear about where we are today with artificial intelligence theory. On Mars, we have the Mars rover, a very advanced robot. Actually, the Mars rover has the intelligence of a retarded cockroach. A retarded cockroach. If you raise your hand to swat a cockroach, the hand, the cockroach scans your hand, recognizes danger, and hides. Right. If a Martian were to raise his or her hand to the Mars rover, the Mars rover would scan the hand for hours, not understanding there's a hand up there about to swat it. So you have to realize that our most advanced robots, which are called insectoids or bugbots, pioneered at MIT's Artificial Intelligence Laboratory, right, are still very primitive. However, as you point out, now into the future, 30, 40, 50 years into the future, when robots get common sense, the ability to chit chat with us
+
+[02:07:50] Art Bell:  
+Mm-hmm.
+
+[02:07:50] Michio Kaku:  
+And understand our lingo,
+
+[02:07:52] Art Bell:  
+Yes.
+
+[02:07:52] Michio Kaku:  
+Then they become dangerous. Isaac Asimov wrote about the three laws of robotics by which we have to make sure they don't harm us. Okay. Now, however, the people I interviewed in artificial intelligence theory have a different spin on the whole question. They don't see this necessarily as a danger. They see this as an opportunity that at some point we may be creating Homo Superior.
 
 [02:08:17] Art Bell:  
 Yes.
@@ -1472,13 +1490,19 @@ One other interesting question, and I don't know there's an answer to it, but as
 Well, I'll have to look that up. I mean, I was not aware of the fact that there was an increase in solar cycle activity. However, it'd be very, very easy for me to simply call my friends who are professional meteorologists
 
 [02:41:55] Art Bell:  
-Very recent.
+It's very recent.
 
 [02:41:56] Michio Kaku:  
-And find out precisely what's happening with the solar cycle.
+And find out precisely what's happening with the
+
+[02:41:59] Art Bell:  
+Okay.
+
+[02:41:59] Michio Kaku:  
+Sunspot cycle.
 
 [02:42:00] Art Bell:  
-It is in fact very recent, Doctor.
+All right. It is in fact very recent, Doctor.
 
 [02:42:04] Michio Kaku:  
 Uh-huh.
@@ -1517,10 +1541,16 @@ Well, I believe back in Reston, Virginia, they did have a form of it that was ai
 Uh huh. And that's the danger because you know these viruses mutate at an incredible rate. You know, 1 million times faster than the rate at which we evolve. And so that's the danger that one of these days, one of these genes is going to incorporate a gene for being airborne, like the rhinovirus, the cold virus. In which case, we're in deep trouble if that happens.
 
 [02:47:49] Art Bell:  
-I recall a 60 Minutes segment in which a scientist, in reviewing what had occurred at Reston, Virginia, said, "Genetically, we were that close," and he held his fingers as close as he could get to having airborne Ebola.
+I recall a 60 Minutes segment in which a scientist, in reviewing what had occurred at Reston, Virginia, said, "Genetically, we were that close," and he held his fingers as close as he could get
 
-[02:48:09] Michio Kaku:  
-And you know, at Fort Detrick, where the United States military, you know, looks at germ warfare, there were incidences, in fact, where one of them almost escaped. So we often live under the sword of Damocles: the fact that for those nations that engage in germ warfare and creating designer germs,
+[02:48:04] Michio Kaku:  
+Mm-hmm.
+
+[02:48:04] Art Bell:  
+To having airborne Ebola.
+
+[02:48:08] Michio Kaku:  
+Mm-hmm. And you know, at Fort Detrick, where the United States military, you know, looks at germ warfare, there were incidences, in fact, where one of them almost escaped. So we often live under the sword of Damocles: the fact that for those nations that engage in germ warfare and creating designer germs,
 
 [02:48:28] Art Bell:  
 You bet.
@@ -1733,7 +1763,13 @@ And what happens to the laws of physics if, in some sense, some laws seem to be 
 Witness also the Finnish experiments.
 
 [03:07:22] Michio Kaku:  
-Right. Then we'd be we would be in a very bad situation because reproducibility is the foundation of modern science. That any laboratory in Russia, the Americas, or wherever, we could perform an experiment and on demand reproduce a certain result. And if it depended upon a certain experimenter's skill to create that result, then it's suspect. You know, we want to get it down to the point where anyone can reproduce that particular experiment.
+Right. Then we'd be we would be in a very bad situation because reproducibility is the foundation of modern science.
+
+[03:07:30] Art Bell:  
+Precisely.
+
+[03:07:30] Michio Kaku:  
+That any laboratory in Russia, the Americas, or wherever, we could perform an experiment and on demand reproduce a certain result. And if it depended upon a certain experimenter's skill to create that result, then it's suspect. You know, we want to get it down to the point where anyone can reproduce that particular experiment.
 
 [03:07:51] Art Bell:  
 It's suspect, but if it continues, if we continue to get

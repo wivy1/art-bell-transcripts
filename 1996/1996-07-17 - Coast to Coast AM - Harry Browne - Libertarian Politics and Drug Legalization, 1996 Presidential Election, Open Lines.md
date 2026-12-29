@@ -484,13 +484,13 @@ Right.
 They in turn will find agencies that they will have confidence in, and those agencies probably will be backed up by insurance. So that if something does happen to you as a result of taking a medicine, you probably will be automatically insured by the product rather than your own insurance policy. The FDA does not take care of people when it makes mistakes. It just says, "Oops," and next time we'll do better. But private companies are put in the position where you will not do business with them unless they can prove to you that what they are offering you is safe.
 
 [01:23:05] Art Bell:  
-Okay. So your position is, as a libertarian, there would be a period of anarchy is too strong a word, perhaps disruption. enjoyment of irresponsible, pagan-like behavior, no doubt for a while. But you think that-
+Okay. So your position is, as a libertarian, there would be a period of anarchy is too strong a word, perhaps disruption, enjoyment of irresponsible, pagan-like behavior, no doubt for a while. But you think that-
 
 [01:23:22] Harry Browne:  
-Batters dancing in the street?
+Satyrs dancing in the street?
 
 [01:23:24] Art Bell:  
-Nah, that's right. That it would eventually though straighten itself out.
+That's right. That it would eventually though straighten itself out.
 
 [01:23:29] Harry Browne:  
 No, I don't really think there would be. For one thing, let's just walk through this. I'm running for president. You know what I stand for. Somehow, against all the odds, I get elected in November, and immediately the press says, "Well, he's going to change his stand now, now that he has to face reality and actually do something about government." But I don't. By January, people begin to realize that I'm serious. They begin to realize it because of the proposals I make to Congress, and so on. But it's going to take several months to get those through Congress. But during that time, it becomes apparent that one way or another, this is going to happen. That Congress is eventually going to cave in. That Congress is going to have to do something to accommodate these demands because this is why I was elected. So along the way, what's happening, of course, is that American companies realize what's coming ahead and they want to get ahead of their competitors. So they immediately start trying to expand their workforce to accommodate this, and they start recruiting people who may be on welfare now, may be working for the government now. In other words, the expectation of what's going to happen in the future will bring it into them, and the orderliness that would take place after this period of anarchy, as you say, will actually be brought into the present. This is the way things always work in the economy. The price of an investment today does not reflect the value of that investment today. It reflects the anticipated value of that investment in the future, and that's the way business works. So you would have an automatic transition period, except it would be the marketplace that would be providing the transition, and not the politicians.

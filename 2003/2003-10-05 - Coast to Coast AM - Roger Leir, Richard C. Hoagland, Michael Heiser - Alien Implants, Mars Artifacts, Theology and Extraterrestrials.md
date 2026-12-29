@@ -209,7 +209,7 @@ Oh yeah, well I'll tell you. At one point, I felt you know privileged to be ther
 Shaking shaking your head every now and then, like, oh yeah, I got it.
 
 [00:19:26] Roger Leir:  
-Yeah, man, that's they're talking about multi-toss tests on this test and that.
+Yeah. Yeah, man. That's it. You know, and they're talking about multi-toss tests on this test and that.
 
 [00:19:33] Art Bell:  
 Yeah. Well, all right. Well, let's get to the bottom line because I do have a lot of other stuff I want to ask you about. I mean, the bottom line here is
@@ -1010,7 +1010,13 @@ Well, I, you know, I think a lot of people are up on the Mars face, and I think 
 In a sequence of shock, how many times can you be shocked, Art? In other words, how many times do you have to have observations of this object on the northern Martian desert?
 
 [01:01:53] Art Bell:  
-I'll be honest with you, Richard. I was done with the face, as you know. I had been pretty much done. I was concentrating on the underground cities. Yes. Totally blew my toast away.
+I'll be honest with you, Richard. I was done with the face, as you know. I had been pretty much done. I was concentrating on the underground cities,
+
+[01:02:01] Richard C. Hoagland:  
+Yes.
+
+[01:02:01] Art Bell:  
+which totally blew my toast away.
 
 [01:02:03] Richard C. Hoagland:  
 Yes.

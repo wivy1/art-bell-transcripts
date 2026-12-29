@@ -1051,7 +1051,13 @@ Certainly build that. It was another example of just how good Survivor was. Was 
 That's right.
 
 [00:58:52] Burt Kearns:  
-Just that music. That's right. There was nothing. You know, it was. I was surprised to find myself really touched and moved by the dramatics of it all. They know how to you know push the right buttons.
+Just that music.
+
+[00:58:53] Art Bell:  
+That's right.
+
+[00:58:53] Burt Kearns:  
+And it was, there was nothing. You know, it was. I was surprised to find myself really touched and moved by the dramatics of it all. They know how to you know push the right buttons.
 
 [00:59:03] Art Bell:  
 So obviously, there's going to be a Survivor three and four probably.

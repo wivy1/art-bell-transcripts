@@ -574,7 +574,13 @@ And that's where they should stop it. And I think that's really the key of this 
 Yeah, you don't honestly believe, do you, sir? They're going to stop at that?
 
 [00:48:33] Caller 11:  
-No, of course not. Yeah, of course. But however, I think that the important thing is there's a great example of this is it has to do with science being responsible in telling us the public on what they're doing in a careful way so that people don't have the imagination that Osama bin Laden or anyone else can go out and create copies and copies and copies of themselves. It's a heck of a lot easier and a whole lot cheaper just to grab the kids out of kindergarten at the school down the street in their respective countries and put them in their armies, and that's what they will do if they want to raise an army. So, from that aspect, I don't think people need to fear. From the other side of things, from the from how it can impact man in a positive nature.
+No, of course not.
+
+[00:48:34] Art Bell:  
+Yeah, of course.
+
+[00:48:35] Caller 11:  
+But however, I think that the important thing is there's a great example of this is it has to do with science being responsible in telling us the public on what they're doing in a careful way so that people don't have the imagination that Osama bin Laden or anyone else can go out and create copies and copies and copies of themselves. It's a heck of a lot easier and a whole lot cheaper just to grab the kids out of kindergarten at the school down the street in their respective countries and put them in their armies, and that's what they will do if they want to raise an army. So, from that aspect, I don't think people need to fear. From the other side of things, from the from how it can impact man in a positive nature.
 
 [00:49:12] Art Bell:  
 But sir, you could clone an army. You could clone an army of the fiercest killing machines the world has ever seen. And if you don't think they're going to want to do that, then you really are kind of naive in my opinion.
@@ -1762,7 +1768,13 @@ Our lifetimes.
 You think?
 
 [01:41:20] Art Bell:  
-Yeah. Yeah, I think probably in some very quiet labs it's already going on now. May have already gone on. Yeah. That's how fast it's moving. So.
+Yeah. Yeah, I think probably in some very quiet labs it's already going on now. May have already gone on.
+
+[01:41:29] Caller 23 (Scott):  
+Yeah.
+
+[01:41:30] Art Bell:  
+That's how fast it's moving. So.
 
 [01:41:33] Caller 23 (Scott):  
 Well, I appreciate it, Art.
@@ -2401,7 +2413,13 @@ December 14th, of course, the night of the 13th, 14th, is the Geminid meteor sho
 Yeah, but fireballs are really cool.
 
 [02:15:59] Caller 33:  
-Oh, they are. They are. And then on the evening, or towards sunset of the 14th, your listeners on the East Coast are going to see a partial solar eclipse as the sun sets. Of course, the sun will be higher as you get west, but there will be a partial solar eclipse. Depending on how far north you live, it'll be better the further south the listeners are.
+Oh, they are.
+
+[02:16:00] Art Bell:  
+Yeah.
+
+[02:16:00] Caller 33:  
+They are. And then on the evening, or towards sunset of the 14th, your listeners on the East Coast are going to see a partial solar eclipse as the sun sets. Of course, the sun will be higher as you get west, but there will be a partial solar eclipse. Depending on how far north you live, it'll be better the further south the listeners are.
 
 [02:16:23] Art Bell:  
 Up to about what percent? Do you know?

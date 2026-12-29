@@ -582,7 +582,19 @@ I don't know. I did have a class in New York a number of years ago, and it was a
 Okay. And I suppose if you were able to dream lotto numbers and you actually did hit the lotto in that way, you probably would be very smart not to advertise it.
 
 [01:05:10] Laurie Nadel:  
-I would. I would think so. Yes, indeed. I think that raises another very interesting question. I think, and in fact, I know that there were many people who have what we would consider to be extraordinary abilities in this domain, and they use it for positive purposes, for helping people, or for helping people to heal, for helping people to get answers, perhaps about the source of a problem that could have been personal or professional, and something which may not be accessible by the conscious mind or by logical means alone. And many people work with humility and without a lot of flair, and they have these abilities, and it's not that they take them for granted, but the people in our culture seem to take it for granted. And I-
+I would. I would think so.
+
+[01:05:12] Art Bell:  
+Mm-hmm.
+
+[01:05:13] Laurie Nadel:  
+Yes, indeed.
+
+[01:05:15] Art Bell:  
+Okay.
+
+[01:05:15] Laurie Nadel:  
+And I think that raises another very interesting question. I think, and in fact, I know that there were many people who have what we would consider to be extraordinary abilities in this domain, and they use it for positive purposes, for helping people, or for helping people to heal, for helping people to get answers, perhaps about the source of a problem that could have been personal or professional, and something which may not be accessible by the conscious mind or by logical means alone. And many people work with humility and without a lot of flair, and they have these abilities, and it's not that they take them for granted, but the people in our culture seem to take it for granted. And I-
 
 [01:06:08] Art Bell:  
 Doctor, is there any reason if it can be used for good, if it can be used for healing, then why can it not be used for bad, for even making somebody sick? One would have to assume, if it can be used, for example, to heal, then it could be used to affect the health of somebody else negatively, if you wanted to.

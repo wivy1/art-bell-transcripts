@@ -191,10 +191,22 @@ Hopefully, it'll go out on the wire services. If any listeners want it to get...
 All right. I'll tell you what. I'd like to hold you over just a little bit past the bottom of the hour, if you're able to do that. All right. You know that we've got Steven Greer coming up next hour. You know Steven?
 
 [00:19:35] Leslie Kean:  
-I certainly do, and I've actually referenced a witness in my story who's coming forward as one of Steven's witnesses next week. Oh. We'll be talking about one of the cases that I do write about in the story.
+I certainly do, and I've actually referenced a witness in my story who's coming forward as one of Steven's witnesses next week,
+
+[00:19:41] Art Bell:  
+Oh.
+
+[00:19:41] Leslie Kean:  
+Who will be talking about one of the cases that I do write about in the story.
 
 [00:19:44] Art Bell:  
-Oh, oh, all right. There's a connection there. Okay, hold on, Leslie. I'm Art Bell from the High Desert. Can you imagine being on an aircraft and having something with windows descend from space, virtually bending the atmosphere, whatever that means, as a pilot or a passenger?
+Oh, oh, all right.
+
+[00:19:46] Leslie Kean:  
+So there's a connection there.
+
+[00:19:47] Art Bell:  
+Okay, hold on, Leslie. I'm Art Bell from the High Desert. Can you imagine being on an aircraft and having something with windows descend from space, virtually bending the atmosphere, whatever that means, as a pilot or a passenger?
 
 [00:22:03] Art Bell:  
 It certainly is. Good morning, my guest is Leslie Kean. That's actually spelled K-E-A-N, and she's got a brand-new article for the Providence, Rhode Island Journal, *Providence Journal* in Rhode Island, that may hit the wire services, and you're sort of hearing about it here first. My webmaster, I believe, is in transit from point A to point B, and so it's- we'll get that link up on our website for you shortly. What a feeling, indeed! Can you imagine encountering something in the air in one of those big jets? Now, here's the way you want to think about it, perhaps. Our government concluded Project Blue Book a long time ago, and basically, the conclusion of Blue Book was: whatever these things are, these UFOs, many of which they could not account for, they're not a threat to national security. Remember that? Well, they hover over missile silos. They've turned off ICBMs. They've started countdowns in Russia. They've been over countless military bases and nuclear installations and nuclear generating facilities, but not to worry, because they're not a threat to national security. If that's not a threat to national security, then what is? If things traveling through your airspace without permission are not a threat to national security, then what is? And the UFO community has pretty much always assumed that our government would have interest in incidents of these sorts, because, well, by God, they actually are a threat to national security. Then another avenue you might want to take to be listened to, if national security isn't a problem, would be air safety, the safety of all of you out there. That's what this article is really all about.
@@ -710,7 +722,7 @@ Do you remember President Reagan and I think he may have been addressing the Uni
 I recall it vividly.
 
 [01:54:23] Caller 2 (Ron):  
-A lot of people, of course, being here from Illinois, and President Reagan was originally from here. A lot of people liked President Reagan just for that fact, of course, from Illinois. But a lot of people always felt that he really did know something and that he really wanted to come clean to the country, but just couldn't. Or if he did, well, he would have really blown things away at the time. And- but-
+A lot of people, of course, being here from Illinois, and President Reagan was originally from here. A lot of people liked President Reagan just for that fact, of course, from Illinois. But a lot of people always felt that he really did know something and that he really wanted to come clean to the country, but just couldn't. Or if he did, well, he would have really blown things away at the time. And- but I always thought that-
 
 [01:54:49] Art Bell:  
 I know that Carter made inquiries, and I believe Dr. Greer when he said that he believes the information was withheld from President Carter. I do agree with you that President Reagan, who I really loved, I thought he was a great president. President Reagan probably had the information, but he was a great patriot from the old school, and I think that he probably, if he was told for the good of the nation, he had to hold on to it, he would have very reluctantly.

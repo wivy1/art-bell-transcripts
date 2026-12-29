@@ -317,13 +317,19 @@ Now he also tried to get someone named John Wheeler interested in these experime
 Right. Well, we can imagine a bunch of motivations for that kind of action. I really can. I mean, paradigms, careers, or black projects that are presently underway. That you, you know, science, Richard, as you well know, tends to be a very parallel thing. People developing similar things at similar times. So you can imagine a lot of motivations for suppression.
 
 [00:20:47] Richard C. Hoagland:  
-Well, if you extend this model a little further, and you get the idea that maybe these guys knew that what Bruce was doing was right, and that there was an in-crowd that knew he was right, it means that the physics that all high school kids grow up learning, and all grad students grow up learning at the college level, the university level, is wrong. It just doesn't work, and you only learn this when you go to get a job in the military-industrial complex and start working on how to fling missiles at other countries so you can kill millions of people.
+Well, if you extend this model a little further, and you get the idea that maybe these guys knew that what Bruce was doing was right, and that there was an in-crowd that knew he was right, it means that the physics that all high school kids grow up learning, and all grad students grow up learning at the college level, the university level, is wrong. It just doesn't work, and you only learn this when you go to get a job in the military-industrial complex and start working on how to fling missiles at other countries so you can kill
+
+[00:21:26] Art Bell:  
+Right.
+
+[00:21:27] Richard C. Hoagland:  
+Millions of people.
 
 [00:21:28] Art Bell:  
 Right.
 
 [00:21:28] Richard C. Hoagland:  
-Right. And then you find out, my God, if you fling missiles under Newtonian or relativistic models, they will not land where you fling them. Now, let me put together. You know, I'm kind of going to hop around here for a couple of seconds.
+And then you find out, my God, if you fling missiles under Newtonian or relativistic models, they will not land where you fling them. Now, let me put together. You know, I'm kind of going to hop around here for a couple of seconds.
 
 [00:21:43] Art Bell:  
 Well, you're squarely in the middle of a national security area. So if you're wondering why there'd be a cover-up here, you've already said it.
@@ -400,7 +406,13 @@ And plants grow up, and we're told the plants grow up because they're reaching f
 Yes.
 
 [00:26:35] Richard C. Hoagland:  
-Is it not possible? I'm kind of recapitulating what went on in Bruce's mind. He said to himself that maybe plants are operating on a gravity vector, on a gravity principle. Interesting. This was before spaceflight. All right. Before you could actually put tomato seeds and other things in the shuttle,
+Is it not possible? I'm kind of recapitulating what went on in Bruce's mind. He said to himself that maybe plants are operating on a gravity vector, on a gravity principle.
+
+[00:26:46] Art Bell:  
+Interesting.
+
+[00:26:47] Richard C. Hoagland:  
+This was before spaceflight. All right. Before you could actually put tomato seeds and other things in the shuttle,
 
 [00:26:52] Art Bell:  
 Sure.

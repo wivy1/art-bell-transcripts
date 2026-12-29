@@ -167,10 +167,16 @@ A description or plans.
 Yeah, of course. Yeah, be my guest.
 
 [00:32:12] Caller 1:  
-Okay, because I have family members who suffer from similar problems, and basically, if you can sometimes get something that can be adjustable enough that you can wind up relieving the pressure points, it can help. Now, I don't know if that's your specific problem, but I know that when you have compacted discs, you can get in really bad pain sometimes.
+Okay, because I have family members who suffer from similar problems, and basically, if you can sometimes get something that can be adjustable enough that you can wind up relieving the pressure points, it can help. Now, I don't know if that's your specific problem, but I know that when you have compacted discs, you can get in really bad pain sometimes, so...
 
-[00:32:38] Art Bell:  
-Well, it's been a while, and I feel that I'm being healed, sir. So wonderful. Anyway, don't be afraid to email that to me. I appreciate it. Thank you.
+[00:32:37] Art Bell:  
+Mm-hmm. Well, it's been a while, and I feel that I'm being healed, sir. So...
+
+[00:32:45] Caller 1:  
+Wonderful.
+
+[00:32:46] Art Bell:  
+Anyway, don't be afraid to email that to me. I appreciate it. Thank you.
 
 [00:32:52] Caller 1:  
 Will do.
@@ -206,7 +212,13 @@ The reason why I'm calling you is because every night before Coast to Coast come
 Thank you for saying that.
 
 [00:34:04] Caller 2 (Heather):  
-But George is great. We love George. But before the show comes on, the news comes on, and they said that they had an earthquake, a three-point something in Washington.
+But George is great. We love George.
+
+[00:34:05] Art Bell:  
+Good.
+
+[00:34:05] Caller 2 (Heather):  
+But before the show comes on, the news comes on, and they said that they had an earthquake, a three-point something in Washington.
 
 [00:34:15] Art Bell:  
 Washington.

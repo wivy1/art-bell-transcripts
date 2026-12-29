@@ -296,7 +296,13 @@ No, that's absolutely right, Whitley, and then I also believe there's an observa
 Well, exactly, but the thing that most one of the most interesting things about the whole idea of quantum events taking place at a large on a larger scale has been recent. It's been recently discovered. Previously, it was always believed that quantum events and things like superposition and indeterminacy and quantum entanglement only happened on a very, very, very small scale, like the things that like photons and electrons and nothing larger. Recently, it's been discovered that a fullerene, which is an actual particle, it's certainly not large, but by our standards, but in terms and compared to a photon, it's enormous. It can also be observed in superposition. This means that physical matter actually can go into superposition, and what that means in terms of our perception and our experience of the world, nobody actually knows.
 
 [00:44:18] Art Bell:  
-In other words, Starfire, if I may interrupt, with regard to what Leo asked, do these time shifts happen to some people more than others? Do some people remain mostly in one timeline while others are shifting sort of back and forth or observing things that are changing?
+Mm-hmm.
+
+[00:44:19] Whitley Strieber:  
+In other words-
+
+[00:44:19] Art Bell:  
+All right. Starfire, if I may interrupt, with regard to what Leo asked, do these time shifts happen to some people more than others? Do some people remain mostly in one timeline while others are shifting sort of back and forth or observing things that are changing?
 
 [00:44:36] Starfire Tor:  
 Okay, with the time shift, it's happening to everyone, whether you're consciously aware of it or not. There's nothing you can do about it. But there are some people, like who experience a time shift, Living Dead event, that are having memories of at least two different timelines. How can your brain both have a memory of Nelson Mandela being alive and Nelson Mandela being dead? These are very final outcomes. So this is where someone's brain, somehow for some reason, the assimilation that the core matrix does to cause people to never notice that timelines are changing, to always think that whatever's around them is the way it's always been, but that's not true. That's an illusion. Whitley, when he first had his sort of time jump, when he was walking and he contacted me about it, that was sort of a first awareness, and he thought of me, and from that point on, he began having more and more and more of these types of time slips that we began to document. You would be the same, Art. You wouldn't just be having a singular, dual timeline memory conflict. You would be having other weird things happening too. But the way that my research begins is, I take a phenomenon like why do masses of people think that a very alive Nelson Mandela actually had died, and these are people from all over the world, do not communicate with each other, do not know what's going on, but they're contacting me independently, privately, to tell me this.
@@ -474,7 +480,19 @@ No?
 No. I have not. I've shared it with academia, you know, but I have not yet decided on the vehicle that I want to release this. I intend to release this, I want to share this. The reason I talk to the public is I do want to turn on the light switch in their brain. I just don't want to be one of those people who just has an opinion. You know, I've done some interesting research, and here's my opinion. No, my opinions are based on hard evidence. So that when I do come across anecdotal information, I have created a scientific criteria to investigate the anomaly or the experience.
 
 [01:09:35] Art Bell:  
-All right. Well, what you've told me is absolutely incredible. I mean, fine. It does sound like hard evidence. Now, how many people have you shared this with, and what have they said when you've presented them with the evidence?
+All right. Well, what you've told me is absolutely incredible. I mean, fine.
+
+[01:09:38] Starfire Tor:  
+Yep.
+
+[01:09:38] Art Bell:  
+It does sound like hard evidence.
+
+[01:09:40] Starfire Tor:  
+Well, it is.
+
+[01:09:40] Art Bell:  
+Now, how many people have you shared this with, and what have they said when you've presented them with the evidence?
 
 [01:09:48] Starfire Tor:  
 I've shared it with about 50 or 60 people.

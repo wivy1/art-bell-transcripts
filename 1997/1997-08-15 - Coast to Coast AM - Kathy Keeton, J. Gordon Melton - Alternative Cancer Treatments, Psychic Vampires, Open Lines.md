@@ -671,10 +671,16 @@ I probably should be, but I don't know what it is or how you spell it or anythin
 All right. Yes, I can certainly tell you how to spell it. It's H Y D R A Z I N E sulfate, S U L F A T E. And by the way, the web page link is up right now, so so you can go up on the web and or go to the library and go up on the web or get the September issue of Playhouse of Playboy.
 
 [00:29:10] Kathy Keeton:  
-Playhouse.
+Penthouse.
 
 [00:29:12] Art Bell:  
-Sheesh. Wow. And you'll be able to get the whole story. That's the one on the stands now. So there you are. East of the Rockies, you're on the air. Hello.
+Penthouse. Sheesh.
+
+[00:29:13] Kathy Keeton:  
+Wow.
+
+[00:29:13] Art Bell:  
+And you'll be able to get the whole story. That's the one on the stands now. So there you are. East of the Rockies, you're on the air. Hello.
 
 [00:29:24] Caller 3:  
 Hey, Art, you know your St. Louis audience has pretty much been wiped out.
@@ -1226,7 +1232,7 @@ Okay, extinguish thy radio.
 I will.
 
 [00:57:36] Art Bell:  
-Okay. Where are you? Waiting for it to go down.
+Okay. Waiting for it to go down.
 
 [00:57:40] Caller 12:  
 Down.
@@ -3721,10 +3727,22 @@ Does that intimidate you?
 Not one bit. I've killed one of those before.
 
 [02:45:35] Art Bell:  
-You've killed a vampire hunter? Where? What? Oh God! All right.
+You've killed a vampire hunter?
 
-[02:45:40] Caller 31:  
-Well, so I'm not intimidated.
+[02:45:37] Caller 31:  
+Yes.
+
+[02:45:37] Caller 29:  
+Where?
+
+[02:45:38] Caller 31:  
+What?
+
+[02:45:38] Art Bell:  
+Oh God! All right. Well.
+
+[02:45:42] Caller 31:  
+So I'm not intimidated.
 
 [02:45:44] Caller 29:  
 Where did you do this?

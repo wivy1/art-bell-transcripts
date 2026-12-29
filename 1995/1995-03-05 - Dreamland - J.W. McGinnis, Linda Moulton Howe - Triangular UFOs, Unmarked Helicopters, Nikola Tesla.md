@@ -565,10 +565,10 @@ Oh, is that so? That you may be exactly right. Government frequencies, I believe
 Yeah.
 
 [00:46:55] Art Bell:  
-All right, I'll look forward to that, and I'll- I'll make-
+All right, I'll look forward to that, and I'll- I'll make it public.
 
 [00:46:57] J.W. McGinnis:  
-I'll give you those- I'll give you those frequencies because I guess you're right. People ought to know about them. But this is something that we have a number of satellites, for instance, that they're constantly bombarding everything beneath them with a radio signal, and some of it can be harmful and can be persuasive. It can change your behavioral pattern.
+Okay, and I'll- I'll give you those- I'll give you those frequencies because I guess you're right. People ought to know about them. But this is something that we have a number of satellites, for instance, that they're constantly bombarding everything beneath them with a radio signal, and some of it can be harmful and can be persuasive. It can change your behavioral pattern.
 
 [00:47:20] Art Bell:  
 All right, now there is a great controversy, Mr. McGinnis, in America now about just the regular carriers of electricity, and people are suggesting that it may cause cancer.
@@ -665,10 +665,16 @@ Oh, so, so let me understand. You are actually talking about controlling some ma
 It goes into all fields, not only you know physical beings and controlling that, but also controlling thoughts. And they talk about these- what we would- I guess you would call them phase conjugate beams. We could talk about scalar waves. That the waves in themselves are harmless until they get to where they cross.
 
 [00:53:54] Art Bell:  
-What is- what is a- first of all, What is a scalar wave? I've heard a lot of people refer to scalar waves. What are they? Well,
+What is- what is a- first of all, What is a scalar wave? I've- I've heard a
 
-[00:54:00] J.W. McGinnis:  
-It's one of these real hard things to define because for years and years people were even saying they didn't exist, and you're talking to somebody who felt that way.
+[00:53:59] J.W. McGinnis:  
+Well,
+
+[00:53:59] Art Bell:  
+lot of people refer to scalar waves. What are they?
+
+[00:54:01] J.W. McGinnis:  
+Well, it's- it's one of these real hard things to define because for years and years people were even saying they didn't exist, and you're talking to somebody who felt that way.
 
 This is a wave that is so subtle, you don't see it, but you cannot hide from it. It'll go through any metal. It'll go through anything, and it'll arrive at any you know predisposed place that you want to send it.
 
@@ -1106,10 +1112,10 @@ And you're saying that these particles are the particles that Project HAARP is t
 Right.
 
 [01:20:24] Art Bell:  
-Oh, no kidding. They-
+Oh, no kidding.
 
-[01:20:26] J.W. McGinnis:  
-They will be exciting it. Following that that Project Argus, we had Project Starfish that happened in '62. Again, these experiments and these are American scientists. These people should be concerned about what is going on out there. The Van Allen belt. We're not really sure of everything that it is doing and how it is benefiting us. But to be just unleashing these tremendous bolts of energy in those areas leads you to believe that somebody in the Defense Department or the Energy Department or the government itself is intent at somehow making some grand play where they will somehow be in charge of the communication systems and other systems worldwide that are very reliant. We're talking about energy systems that can be shut down through the magnification of this project. It's a very, very complicated project. It shouldn't be dealt on without, you know, having ample time to get into all of these specifics.
+[01:20:25] J.W. McGinnis:  
+They- they- they will be exciting it. Following that that Project Argus, we had Project Starfish that happened in '62. Again, these experiments and these are American scientists. These people should be concerned about what is going on out there. The Van Allen belt. We're not really sure of everything that it is doing and how it is benefiting us. But to be just unleashing these tremendous bolts of energy in those areas leads you to believe that somebody in the Defense Department or the Energy Department or the government itself is intent at somehow making some grand play where they will somehow be in charge of the communication systems and other systems worldwide that are very reliant. We're talking about energy systems that can be shut down through the magnification of this project. It's a very, very complicated project. It shouldn't be dealt on without, you know, having ample time to get into all of these specifics.
 
 But I am going to tell you that at our conference that will be held in July, we will have a staff of experts here that will be making a presentation about
 

@@ -120,7 +120,13 @@ The Washington Times, it turns out, which never sends a reporter or an entertain
 All right, so NASA, NASA was in fact a consultant on this film, right?
 
 [00:09:27] Richard C. Hoagland:  
-More than a consultant. Again, our source, who is a nationally recognized entertainment writer, has been in the business for 14, 15 years. Knows what he's doing.
+More than a consultant.
+
+[00:09:29] Art Bell:  
+More than a-
+
+[00:09:29] Richard C. Hoagland:  
+Again, our source, who is a nationally recognized entertainment writer, has been in the business for 14, 15 years. Knows what he's doing.
 
 [00:09:37] Art Bell:  
 Right.
@@ -2205,7 +2211,13 @@ I have a very, very, very busy life. I just I find time. You know, I have to hav
 Yeah.
 
 [02:07:30] Chad Martin:  
-And so, even though I'm really not away from everything, because that damn phone just won't stop ringing. Well, it's just too interesting. I can't let it go.
+And so, even though I'm really not away from everything, because that damn phone just won't stop ringing.
+
+[02:07:36] Art Bell:  
+Well, have-
+
+[02:07:37] Chad Martin:  
+It's just too interesting. I can't let it go, Art.
 
 [02:07:38] Art Bell:  
 Have others? I, it's like a compulsion.
@@ -2412,10 +2424,10 @@ Yeah.
 Right. How often do you pack up and?
 
 [02:15:30] Chad Martin:  
-Well, I'll tell you. After I went up there for a week over the millennium, I came back and I just I couldn't get out of my head. I was trying to concentrate on my work and I just couldn't do it. And I only lasted about three, four weeks. I took off again, and I stayed up there five, six, seven days. Seven days. I'm not really sure how many days. After a while, it's surreal. I mean,
+Well, I'll tell you. After I went up there for a week over the millennium, I came back and I just I couldn't get out of my head. I was trying to concentrate on my work and I just couldn't do it. And I only lasted about three, four weeks. I took off again, and I stayed up there five, six, seven days. Seven days. I'm not really sure how many days. After a while, it's surreal. I-
 
 [02:15:52] Art Bell:  
-Don't you get sunburned standing there?
+I mean, don't you get sunburned standing there?
 
 [02:15:54] Chad Martin:  
 Right now my nose is about to peel off my face. I forgot to put my sunscreen on.

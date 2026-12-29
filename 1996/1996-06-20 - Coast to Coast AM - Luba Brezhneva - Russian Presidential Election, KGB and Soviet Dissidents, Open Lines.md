@@ -151,7 +151,13 @@ How did you avoid that? With your uncle being who he was.
 I never was welcome in the party because I was the kind of dissident. I was rebellious person, and I was in big conflict with KGB and with my uncle.
 
 [00:19:31] Art Bell:  
-But still, the name is the same, and they must have tried to treat you with some deference. But you say not. They treated you instead with interrogations and beatings, and your uncle never had a word to say about that.
+But still, the name is the same, and they must have tried to treat you with some deference. But you say not. They treated you instead with interrogations and
+
+[00:19:48] Luba Brezhneva:  
+Yeah.
+
+[00:19:48] Art Bell:  
+beatings, and your uncle never had a word to say about that?
 
 [00:19:55] Luba Brezhneva:  
 He promised to help me, and at least because first of all he didn't know anything about beating.
@@ -388,9 +394,27 @@ This is a very, very unusual opportunity for you to speak with Luba Brezhnev. Sh
 Yes, that's absolutely true. And you mean that they can give their vote to the communists, so it will be desperate things that they will do.
 
 [00:44:24] Art Bell:  
-Well, that would be a desperate thing, certainly. But whether the communists are in control or whether it's Yeltsin, whoever it is, Russia is failing economically, and something has got to give-a civil war, expansionism, something. Yes,
+Well, that would be a desperate thing, certainly. But whether the communists are in control or whether it's Yeltsin, whoever it is, Russia is failing economically,
+
+[00:44:38] Luba Brezhneva:  
+Yeah.
+
+[00:44:38] Art Bell:  
+and something has got to give-a civil war, expansionism,
+
+[00:44:42] Luba Brezhneva:  
+Mm-hmm.
+
+[00:44:43] Art Bell:  
+something.
 
 [00:44:44] Luba Brezhneva:  
+Yeah.
+
+[00:44:44] Art Bell:  
+Sure.
+
+[00:44:45] Luba Brezhneva:  
 Something dangerous.
 
 [00:44:46] Art Bell:  
@@ -606,10 +630,22 @@ That's right. That's right. But now they might not live to eat it.
 Yeah.
 
 [00:59:06] Art Bell:  
-So, I understand why some of the Russian people want, yeah, what they used to have. And
+So, I understand why some of the Russian people want, yeah, what they used to have.
+
+[00:59:13] Luba Brezhneva:  
+Mm-hmm.
+
+[00:59:13] Art Bell:  
+And-
 
 [00:59:14] Luba Brezhneva:  
-Yeah, they have the nostalgia of this old good days because not only because it was the time of their youth or you know their love or their life, but because they really have nostalgia because you know it's any system you know has some positive sides too. It seems to me even if I hated communism and socialism, this stupid idea. But anyway, we cannot deny this. Even Soviet system had some positive sides. Everybody had a job. Everybody had a roof above their heads. Everybody had some bread, some food, or some clothes. They had something. Now most of people don't have anything.
+Yeah, they have the nostalgia
+
+[00:59:16] Art Bell:  
+Sure.
+
+[00:59:16] Luba Brezhneva:  
+of this old good days because not only because it was the time of their youth or you know their love or their life, but because they really have nostalgia because you know it's any system you know has some positive sides too. It seems to me even if I hated communism and socialism, this stupid idea. But anyway, we cannot deny this. Even Soviet system had some positive sides. Everybody had a job. Everybody had a roof above their heads. Everybody had some bread, some food, or some clothes. They had something. Now most of people don't have anything.
 
 [00:59:59] Art Bell:  
 All right, Luba, hold on. We'll be right back to you. Luba Brezhnev is my guest. If you have a question, we're going to devote the next half hour heavily to the phones.

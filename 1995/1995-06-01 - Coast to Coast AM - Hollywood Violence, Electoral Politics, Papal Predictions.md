@@ -1750,10 +1750,10 @@ Oh, you shouldn't call the Pope a jerk.
 Well, first of all, this guy's not the Pope, right? He's a preacher. But these people who who are seeking, I think the guy obviously has a marijuana problem or something.
 
 [02:11:58] Art Bell:  
-You mean the person who wrote this? Well, it's purported to be Pope John Pope John Twenty Third, right?
+You mean the person who wrote this? Well, it's purported to be Pope John, Pope, Pope John Twenty Third, right?
 
 [02:12:03] Caller 30 (Charles):  
-Let me tell you something. You have people spending millions of dollars. I have an uncle who spends like $300 a month to some psychic or something trying to try to tell him the future.
+Let me, let me tell you, let me tell you something. You, you have people spending millions of dollars. I have an uncle who spends like $300 a month to some psychic or something trying to try to tell him the future.
 
 [02:12:14] Art Bell:  
 Yeah.
@@ -2493,7 +2493,7 @@ The way you wish. Well, I see. No,
 It's Bob Frissell's book. Nothing in This Book Is True, but It's Exactly How Things Are.
 
 [02:41:44] Art Bell:  
-Sounds like a play on Rush's book, but no, I haven't read it. No.
+Sounds like a play on Rush's book, but no, I haven't read it. No. Uh-uh.
 
 [02:41:47] Caller 41:  
 Yes, by Bob Frissell, and it's available from Frog Limited Press.
@@ -2862,7 +2862,13 @@ It's a wimpy time of year to come, and I actually I wanted to come. I really wan
 Yeah, definitely. Alaska should be experienced in the winter and in Fairbanks.
 
 [02:56:09] Art Bell:  
-That's right. Yeah,
+That's right.
+
+[02:56:10] Caller 46 (Rob):  
+To boot.
+
+[02:56:10] Art Bell:  
+Yeah.
 
 [02:56:11] Caller 46 (Rob):  
 If you're going to come, you know why be a softie about it?

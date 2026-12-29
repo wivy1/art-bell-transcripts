@@ -650,7 +650,13 @@ Yeah, it's friction of the land will cause it to jog one way or the other. But t
 I know they're doing computer modeling to see what buildings might or might not hold up under certain conditions.
 
 [00:58:22] Lyn Whitlake:  
-Things like TV towers and radio towers, things like this, these will come down too.
+Things like TV towers and radio towers,
+
+[00:58:24] Art Bell:  
+Yes.
+
+[00:58:25] Lyn Whitlake:  
+things like this, these will come down too.
 
 [00:58:27] Art Bell:  
 That's quite true. So local broadcast facilities probably will go away. I would imagine there's some sort of emergency broadcasting facilities that are ready to be set up. I have no idea, but I would think that. You do the weather on one of our affiliates, KAOK in Lake Charles. A radio weatherman, Lyn, is kind of unusual.

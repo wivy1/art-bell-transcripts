@@ -293,7 +293,19 @@ And I've read a book called Area 51 by this gentleman named Robert Doherty.
 Yes.
 
 [00:34:39] Caller 3:  
-And I mean, it talks about how they're saying is is that like he's saying like the Sphinx would actually be communication beacons for aliens through the tops or some way metal instead of brick, talking about how some aliens might have been down on this earth so many years ago. That's one great theory. That might have helped with history without us really knowing it. And I thought that was pretty neat. And another book I've got when you were talking about with one of your experts has talked about what's going on in Antarctica.
+And I mean, it talks about how they're saying is is that like he's saying like the Sphinx would actually be communication beacons for aliens through the tops or some way metal instead of brick, talking about how some aliens might have been down on this earth so many years ago.
+
+[00:34:56] Art Bell:  
+That's one great theory, of course.
+
+[00:34:58] Caller 3:  
+That might have helped with history.
+
+[00:35:00] Art Bell:  
+Mm.
+
+[00:35:00] Caller 3:  
+Without us really knowing it. And I thought that was pretty neat. And another book I've got when you were talking about with one of your experts has talked about what's going on in Antarctica.
 
 [00:35:10] Art Bell:  
 Yes.

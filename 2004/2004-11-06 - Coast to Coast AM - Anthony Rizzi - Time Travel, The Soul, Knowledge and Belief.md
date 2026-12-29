@@ -26,7 +26,7 @@ Yes, hi, Art. This is Wade calling from Louisville, Kentucky. Listen to you on 1
 Yes, sir.
 
 [00:18:40] Caller 1 (Wade):  
-Yes, I was heard where you mentioned the story about the psychic teleportation. Have you read the actual report on the Federation of American Scientists?
+Yes, I was- I heard where you mentioned the story about the psychic teleportation. Have you read the actual report on the Federation of American Scientists?
 
 [00:18:50] Art Bell:  
 I have not yet, but I'm going to do that, and I'm going to try to get a guest on to talk about it.

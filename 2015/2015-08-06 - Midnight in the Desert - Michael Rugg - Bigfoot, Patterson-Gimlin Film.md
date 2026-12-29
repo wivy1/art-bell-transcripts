@@ -814,10 +814,10 @@ It's a very good point. I mean, even the police tell you, you know, eyewitnesses
 That's why science ignores all the witnesses of the paranormal. It's decided a priori ahead of time.
 
 [01:03:00] Art Bell:  
-Thank you.
+Thank you. Thank you, Mike.
 
 [01:03:01] Michael Rugg:  
-Most people are all liars and fools.
+That most people are all liars and fools.
 
 [01:03:02] Art Bell:  
 Yeah. Thank you. That's right. That's exactly what they do. Okay. You know, is Patterson the best evidence for Bigfoot?
