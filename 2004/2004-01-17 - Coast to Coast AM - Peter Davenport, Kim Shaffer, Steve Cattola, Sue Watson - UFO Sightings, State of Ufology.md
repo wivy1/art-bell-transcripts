@@ -543,10 +543,10 @@ Well, as I've said to others, welcome to the club. You've seen either I think a 
 I would say.
 
 [00:42:04] Art Bell:  
-Yeah. All right.
+Yeah. All right. Well-
 
 [00:42:06] Steve Cattola:  
-Well, we have heard the latest in this dark energy theory that is floating around.
+We have heard the latest in this dark energy theory that is floating around.
 
 [00:42:11] Art Bell:  
 Oh, you betcha. Listen, buddy. Thank you. We're at a wrap point here for this hour, but Steve, thank you for coming on.
@@ -1624,7 +1624,13 @@ Good evening.
 Hi, this is Bob calling from Dayton.
 
 [02:21:59] Art Bell:  
-Dayton, Ohio. Okay. Hey, Bob.
+Dayton, Ohio. Okay.
+
+[02:22:00] Caller 3 (Bob):  
+Yes.
+
+[02:22:00] Art Bell:  
+Hey, Bob.
 
 [02:22:03] Caller 3 (Bob):  
 I really believe, and I get evidence of this every day. The people I talk to and things like that. I really think that society's is shaped in a certain way, and I think the government takes advantage of that. I see it. I ask, talk to people every day. I ask them questions and things like that, and people really just are not fascinated anymore. Nobody's really free thinking.

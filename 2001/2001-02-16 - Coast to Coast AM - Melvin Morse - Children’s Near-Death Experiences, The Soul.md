@@ -206,10 +206,10 @@ Oh yes.
 I really had an idea. Well, first of all, you know, the critical care physician is fairly arrogant. Very, you've got to have a strong personality.
 
 [00:18:19] Art Bell:  
-Doctors? Arrogant?
+Doctors? Arrogant? Really?
 
-[00:18:20] Melvin Morse:  
-Really? Well, you do. You have to think a lot of yourself, and that was kind of my mindset. You know, I really thought I was sort of this hotshot critical care physician. We would fly into places, and we went to Pocatello, Idaho, and picked up a young girl who had been in a community swimming pool, documented as being underwater for 19 minutes.
+[00:18:22] Melvin Morse:  
+Well, you do. You have to think a lot of yourself, and that was kind of my mindset. You know, I really thought I was sort of this hotshot critical care physician. We would fly into places, and we went to Pocatello, Idaho, and picked up a young girl who had been in a community swimming pool, documented as being underwater for 19 minutes.
 
 [00:18:43] Art Bell:  
 Wow!
@@ -368,7 +368,7 @@ But well, let me just give you one piece of evidence. It'll just tweak your imag
 What?
 
 [00:30:11] Melvin Morse:  
-Absolutely. And there's no doubt that's when it happens. You know, in my studies, you could argue, of course, you know, maybe this child heard some things here and there. She wasn't really comatose. You know, blah blah blah. But I mean, he's able to vary his centrifuge runs to the
+Absolutely. And there's no doubt that's when it happens. You know, in my studies, you could argue, of course, you know, maybe this child heard some things here and there. She wasn't really comatose. You know, blah blah blah. But I mean, he's able to vary his centrifuge runs to the point
 
 [00:30:27] Art Bell:  
 Yes. I understand. What sort of physiological reason would there be for that, or don't we know?
@@ -689,7 +689,13 @@ All right. Well, it is. Trust me when I tell you, one of the largest electromagn
 I was unaware of that. I honestly don't know.
 
 [00:49:18] Art Bell:  
-Oh my yes. I guess you're just used to ordering them and looking at the results. Correct.
+Oh my yes. I guess you're just used to ordering them and looking at the results.
+
+[00:49:23] Melvin Morse:  
+Correct.
+
+[00:49:24] Art Bell:  
+Not operating them, you know.
 
 [00:49:24] Melvin Morse:  
 Exactly. Right.
@@ -1019,10 +1025,10 @@ But nothing more than that.
 Yeah, but I'm okay now. That's a pretty serious sentence. I'm okay now. That implies I'm conscious and I'm okay. Otherwise, if you were just getting sort of some sort of echo that was hanging in the ether, it would be some little replay of something that had been, or it wouldn't be a contemporary message of that kind. Not I'm okay now.
 
 [01:11:04] Melvin Morse:  
-But it's so stereotypical, and they always say pretty much the same thing, and you only you know you hear that again and again and again. It does actually make me think more of you know, when I drive down the highway and I see a memorial sign, you know, that says, you know, such and such was killed by a drunk driver on the right.
+But it's so stereotypical, and they always say pretty much the same thing, and you only you know you hear that again and again and again. It does actually make me think more of you know, when I drive down the highway and I see a memorial sign, you know, that says, you know, such and such was killed by a drunk driver on the spot.
 
-[01:11:22] Art Bell:  
-Right. Right.
+[01:11:21] Art Bell:  
+Right. Right. Right.
 
 [01:11:22] Melvin Morse:  
 You know, actually, it reminds me more of that. You know, there's one thing that we haven't discussed that I've got to you know, twist your brain around with.
@@ -1157,7 +1163,19 @@ Well, so then many years later, this was a he was in the Gallipoli area in Turke
 Yes, but it must have been commemorating some historical event.
 
 [01:19:20] Melvin Morse:  
-Exactly, it was. In fact, this was a I've forgotten you know some you know sort of a hero in Australia. I've forgotten exactly who it was. Right. And so you have the entire consciousness of Australia, you know, with a very, you know, the many tragic deaths at Gallipoli, and they've memorialized it into their mind, into this postage stamp image that an artist created, and here you have a archaeologist who taps into that same idealized vision, but instead in his, you know, the way he interprets it is he actually sees it as the person, you know, out on the field gathering up bodies, but he couldn't actually be seeing it. You know, it's not as simple as that. He actually saw, you know, the ghost, you know, of that person, because if that was true, why wouldn't he have seen the person's face and you know many different views and you know etc. No, he only saw that very stylized you know version of this person that was then later commemorated on the postage stamp. So he was tapping into an idealized vision. You know, do you see what I'm saying?
+Exactly, it was. In fact, this was a I've forgotten you know some you know sort of a hero in Australia.
+
+[01:19:28] Art Bell:  
+Right.
+
+[01:19:28] Melvin Morse:  
+I've forgotten exactly who it was.
+
+[01:19:30] Art Bell:  
+Right.
+
+[01:19:30] Melvin Morse:  
+And so you have the entire consciousness of Australia, you know, with a very, you know, the many tragic deaths at Gallipoli, and they've memorialized it into their mind, into this postage stamp image that an artist created, and here you have a archaeologist who taps into that same idealized vision, but instead in his, you know, the way he interprets it is he actually sees it as the person, you know, out on the field gathering up bodies, but he couldn't actually be seeing it. You know, it's not as simple as that. He actually saw, you know, the ghost, you know, of that person, because if that was true, why wouldn't he have seen the person's face and you know many different views and you know etc. No, he only saw that very stylized you know version of this person that was then later commemorated on the postage stamp. So he was tapping into an idealized vision. You know, do you see what I'm saying?
 
 [01:20:30] Art Bell:  
 Yes.
@@ -1352,7 +1370,19 @@ I don't really, I don't crave getting old. That's for sure.
 So that would be the ultimate goal of somebody who thinks that there's a very good chance that even though you would have this experience when you die, essentially there'd be lights out after that.
 
 [01:34:46] Melvin Morse:  
-Well, I am a physician. You know, my goal is to write to prolong life as long as possible. Yeah, what's after death? I, you know, I don't know. Yeah, but I agree with you. Probably, well, I don't know. It's hard to say. Yeah. I mean, you've actually opened the crack in my thinking. I'm gonna, you know, I don't know. I think we just have to, you know, wait and see what more we learn about these experiences. I think there's a lot we could do right now to look into what you're saying. There's a guy named Michael Persinger up in Canada. Yeah. He's learned to stimulate this area of the brain. Yeah. He's actually been able to induce this God experience. Yes. What have you?
+Well, I am a physician. You know, my goal is to write to prolong life as long as possible. Yeah, what's after death? I, you know, I don't know. Yeah, but I agree with you. Probably, well, I don't know. It's hard to say. Yeah. I mean, you've actually opened the crack in my thinking. I'm gonna, you know, I don't know. I think we just have to, you know, wait and see what more we learn about these experiences. I think there's a lot we could do right now to look into what you're saying. There's a guy named Michael Persinger up in Canada.
+
+[01:35:21] Art Bell:  
+Yes.
+
+[01:35:21] Melvin Morse:  
+He's learned to stimulate this area of the brain. He's actually been able to induce this God experience.
+
+[01:35:27] Art Bell:  
+Yes.
+
+[01:35:28] Melvin Morse:  
+What have you?
 
 [01:35:29] Art Bell:  
 Yes, I've been hearing about that.

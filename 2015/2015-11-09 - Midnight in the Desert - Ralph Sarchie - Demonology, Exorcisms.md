@@ -161,10 +161,10 @@ Well, just for the record, I'm still young, so that's the way I look at it. But 
 Well, I recall talking to Father Martin all those years ago now, Ralph, and he was saying that there was hundreds of percent of increase in demonic activity in New York, particularly because that was his area, and that it was on the increase, and perhaps it's been increasing ever since he made that statement. I'm sure he told you the same thing.
 
 [00:19:58] Ralph Sarchie:  
-Well, yeah, of course, you know I've seen it, and it goes back to what I said earlier: the more you push God out of society, and there is no denying that's happening. There's something else that's got to fill that void, and the only thing that's going to fill that void is the devil. And the more you push God out, the more He steps in. And this isn't something that I haven't been expecting. It isn't something that Father Martin didn't speak about and warn me about, warn everybody about. He's been warning us since, you know, he first appeared on your show. Yes.
+Well, yeah, of course, you know I've seen it, and it goes back to what I said earlier: the more you push God out of society, and there is no denying that's happening. There's something else that's got to fill that void, and the only thing that's going to fill that void is the devil. And the more you push God out, the more He steps in. And this isn't something that I haven't been expecting. It isn't something that Father Martin didn't speak about and warn me about, warn everybody about. He's been warning us since, you know, he first appeared on your show.
 
-[00:20:39] Art Bell:  
-All right. Well, here's something that I'd like to throw in it because I think it's important, Ralph. I spent a lot of years in my life in Asia, and I particularly spent a lot of years now, most recently in the Philippines. The Philippines is virtually, I think 90%, at least, Catholic, something like that. And when I say Catholic, I mean the Filipinos are really Catholic by anybody's standards. They're really Catholic. In fact, at Christmas time, Ralph, they start by putting the decorations on all official city stuff. In fact, they hang decorations on stoplights. You know, it's all over the city. It's just decorated everywhere. You know, they're a very, very religious society. And what they don't have is people killing cops. They don't have serial killers. They don't have these seemingly inexplicable crimes, murders-they just don't have them compared to the U.S. And so there's your difference, Ralph.
+[00:20:38] Art Bell:  
+Yes. All right. Well, here's something that I'd like to throw in it because I think it's important, Ralph. I spent a lot of years in my life in Asia, and I particularly spent a lot of years now, most recently in the Philippines. The Philippines is virtually, I think 90%, at least, Catholic, something like that. And when I say Catholic, I mean the Filipinos are really Catholic by anybody's standards. They're really Catholic. In fact, at Christmas time, Ralph, they start by putting the decorations on all official city stuff. In fact, they hang decorations on stoplights. You know, it's all over the city. It's just decorated everywhere. You know, they're a very, very religious society. And what they don't have is people killing cops. They don't have serial killers. They don't have these seemingly inexplicable crimes, murders-they just don't have them compared to the U.S. And so there's your difference, Ralph.
 
 [00:21:56] Ralph Sarchie:  
 Yes, it's a proven fact. There are a lot of things in this world that I believe are proven facts, but they're ignored because they don't fit with what needs to be done to bring about certain events. And I'm sure you know what I'm talking about. You know, the event of ushering in the one world religion and the new world order, which is a stepping stone to the Antichrist, and everything that I see going on from religion to politics.
@@ -1478,10 +1478,10 @@ Oh, that's ugly. All right, let's go to the. Okay,
 It's a family show, so I don't want to go there.
 
 [02:15:22] Art Bell:  
-Yeah. Oh, absolutely. Okay, so on Skype, you're on the air. Hello.
+Yeah. Oh, absolutely. Okay, so on Skype, you're on the air. Hello. Hello.
 
 [02:15:29] Caller 16:  
-Hello. Art, how you doing?
+Art, how you doing?
 
 [02:15:30] Art Bell:  
 I'm well. A little differently than when I began the show. Go ahead.

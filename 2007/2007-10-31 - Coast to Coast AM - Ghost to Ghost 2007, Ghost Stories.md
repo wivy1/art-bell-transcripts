@@ -424,7 +424,13 @@ Okay. Well, I'm an archaeologist. I don't have a PhD, but I do have a master's. 
 In other words, something was taking all the energy, at least temporarily, from whatever you brought in that had it.
 
 [00:34:40] Caller 8 (Bill):  
-Yes, there it was. Right. And our little base camp that we had set up, we had a cook and everything. The first night there, our equipment of personal equipment we found in trees and scattered all over the place, so we thought it might have been animals or something.
+Yes, sir, it was.
+
+[00:34:41] Art Bell:  
+Right.
+
+[00:34:41] Caller 8 (Bill):  
+And our little base camp that we had set up, we had a cook and everything. The first night there, our equipment of personal equipment we found in trees and scattered all over the place, so we thought it might have been animals or something.
 
 [00:34:55] Art Bell:  
 Mm-hmm.
@@ -1075,7 +1081,19 @@ Thank you so much.
 Take care. That's a freaky one. Can you imagine that having a dual dream about your daughter raising up out of the bed and being slammed to the floor, and then going in the other room and finding her, albeit asleep, on the floor? Oh my God! Wildcard line, you're on the air. Good morning.
 
 [01:26:02] Caller 21:  
-Excuse me. I was drinking. I wasn't expecting you to pick up. Drinking orange juice got stuck. Okay. Hi there. Hi. I got a good one for you.
+Excuse me. I was drinking. I wasn't expecting you to pick up. Drinking orange juice got stuck.
+
+[01:26:08] Art Bell:  
+Okay.
+
+[01:26:09] Caller 21:  
+Hi there.
+
+[01:26:09] Art Bell:  
+Hi.
+
+[01:26:11] Caller 21:  
+I got a good one for you.
 
 [01:26:12] Art Bell:  
 Fire away.
@@ -1810,10 +1828,10 @@ Hello. Yes, sir.
 This is Jared. I'm right now. I'm just east of Dallas, and or Houston actually. And I thought I know you hate cell phones, but this one's about a cat, and I knew you'd enjoy this one. I lived in a 31-foot Boles Aero trailer, and I had a cat. Lived by myself in Bellingham, Washington, and I'd come home after work, and after locking my door, and the door would be open, and the cat would be out, and this went on for days. And I'd go on for a weekend. I'd come home, and I'll be darned if that door would be open. Nothing would be missing or stolen, but the cat would be out.
 
 [02:28:45] Art Bell:  
-So
+Mm-hmm.
 
 [02:28:46] Caller 39 (Jared):  
-I figured, well, maybe that crazy cat is opening the door from the inside by getting up on the couch. So I fixed it so it absolutely could not do that. Well, I came home one night after work, and the door was closed. So I was thrilled about that, you know, because nothing like coming home and finding your darned house open for the world to get into. And but the cat was gone, and I was thinking, well, where in the world did that cat go? Well, those old travel trailers, they have a rear bathroom, and so you go to the bathroom, and there's twin beds on either side. I don't know if you know that kind of trailer, but there's these big drawers that pull out for your clothes and whatnot.
+So I figured, well, maybe that crazy cat is opening the door from the inside by getting up on the couch. So I fixed it so it absolutely could not do that. Well, I came home one night after work, and the door was closed. So I was thrilled about that, you know, because nothing like coming home and finding your darned house open for the world to get into. And but the cat was gone, and I was thinking, well, where in the world did that cat go? Well, those old travel trailers, they have a rear bathroom, and so you go to the bathroom, and there's twin beds on either side. I don't know if you know that kind of trailer, but there's these big drawers that pull out for your clothes and whatnot.
 
 [02:29:28] Art Bell:  
 And

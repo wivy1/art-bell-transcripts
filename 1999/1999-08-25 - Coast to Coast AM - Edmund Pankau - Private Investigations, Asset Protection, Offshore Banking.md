@@ -496,10 +496,16 @@ How you doing, Jeff?
 Pretty good. Just want to talk briefly about Bigelow's plan to put a space hotel on orbit.
 
 [00:32:36] Art Bell:  
-Actually, better than orbit, if you recall, because it'll go to the moon and back. Yes.
+Actually, better than orbit, if you recall, because it'll go to the moon
+
+[00:32:39] Caller 5 (Jeff):  
+Mm-hmm.
+
+[00:32:39] Art Bell:  
+And back. Yes.
 
 [00:32:40] Caller 5 (Jeff):  
-I've actually talked to Gene Meyers, and I've sent a packet out to Bob Bigelow, and I think that the perfect proof concept, a way for him to save money, because as you know, $500 million is not a lot of money in the aerospace business, compared to what Boeing has.
+Yes. I've actually talked to Gene Meyers, and I've sent a packet out to Bob Bigelow, and I think that the perfect proof concept, a way for him to save money, because as you know, $500 million is not a lot of money in the aerospace business, compared to what Boeing has.
 
 [00:32:53] Art Bell:  
 No, but it's a real good start, though.
@@ -700,7 +706,7 @@ Well, there's a couple things. First off, you know, this paralegal is basically 
 It even says also their bowel habits.
 
 [00:50:25] Edmund Pankau:  
-Ah yes, we're talking anal retentive here. Yes.
+Ah yes. Yes, we're talking anal retentive here. Yes.
 
 [00:50:30] Art Bell:  
 Oh man! Oh man! I've never seen anything like this in my life. Anyway, that's something for us to deal with. I take it you've probably seen that and worse in the work you do.
@@ -1630,10 +1636,16 @@ Learn something new every day.
 I guess so. But we, of course, being the land of the free and the fairly rich, we have no such law.
 
 [01:51:13] Edmund Pankau:  
-We don't have that law yet, but we do have the back door to that law through our tax code. And they're going to presume it's like if you're in an airport and you hear the announcement that says, "Warning: It is illegal to carry more than $10,000 cash out of the country without reporting it."
+We don't have that law yet, but we do have the back door to that law through our tax code. And they're going to presume it's like if you're in an airport and you hear the announcement that says, "Warning: It is illegal to carry more than $10,000 cash out of the country
+
+[01:51:31] Art Bell:  
+Right.
+
+[01:51:31] Edmund Pankau:  
+Without reporting it."
 
 [01:51:32] Art Bell:  
-Right. Right.
+Right.
 
 [01:51:33] Edmund Pankau:  
 The only time they play that message is when they know someone's in the airport carrying that much money, and they make the announcement so that they'll have evidence in court that you're aware of that.
@@ -1843,7 +1855,13 @@ Yeah, you know that was actually brought up the other night when I had Gary Nort
 Well, I wouldn't want to be having them owe me money at the end of the year. I'd much rather be owing them money.
 
 [02:06:55] Art Bell:  
-That's a way to think about it. Yeah, that's true. All right, east of the Rockies, you're on the air with Ed Pankau. Hi.
+That's a way to think about it.
+
+[02:06:57] Edmund Pankau:  
+Yeah.
+
+[02:06:57] Art Bell:  
+That's true. All right, east of the Rockies, you're on the air with Ed Pankau. Hi.
 
 [02:07:03] Caller 7 (Dale Myers):  
 Yes, I'm Dale Myers, and I've got a question for him. If I was to be looking for a person, how would I go about doing it on a fixed budget?

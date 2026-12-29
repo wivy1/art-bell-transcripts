@@ -621,10 +621,16 @@ In Illinois, Stelle
 Illinois, Stelle, Illinois. Why would you found two towns? Why did you do that?
 
 [01:08:24] Richard Kieninger:  
-Well, so people would have a place to practice the philosophy, pretty much untrammeled by society at large, and mostly to develop an educational system for children, which would, let's say, tweak their brains at the time that the actual neurological development was occurring. We were talking about very young children, you know, under the age of one through six.
+Well, so people would have a place to practice the philosophy, pretty much untrammeled by society at large, and mostly to develop an educational system for children, which would, let's say, tweak their brains at the time that the actual neurological development was occurring. We were talking about very young children, you know, under the age of one
+
+[01:08:53] Art Bell:  
+Yes.
+
+[01:08:54] Richard Kieninger:  
+Through six.
 
 [01:08:54] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:08:56] Richard Kieninger:  
 We developed a very effective system for raising children and educating them
@@ -876,10 +882,16 @@ Okay, and the brotherhoods really see that that whatever happens to us, our cons
 All right. Well, let me hit you with the big one that I always hit people with, who say our consciousness continues and that we reincarnate. And that has always been a fascinating concept to me, Richard. But I have no conscious recollection of a prior life or prior lives. I'm not saying I haven't had them, but I have no conscious recollection of them. So therefore, how has my consciousness from some prior life continued into this present life?
 
 [01:31:29] Richard Kieninger:  
-Well, very frequently, if you have a concern or a problem you're trying to solve and something that needs to be changed in your life or a business concern.
+Well, very frequently, if you have a concern or a problem you're trying to solve and something that needs to be changed in your life or a
+
+[01:31:38] Art Bell:  
+Yes.
+
+[01:31:39] Richard Kieninger:  
+Business concern.
 
 [01:31:40] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:31:42] Richard Kieninger:  
 Very frequently, an idea springs to mind almost unbidden, which solves that problem. In many cases, you're consulting during the dream state or when you're asleep. Information that that you know from prior experience.
@@ -891,7 +903,13 @@ Why shouldn't I suggest to you that it's simply deductive reasoning of an intell
 Yeah, and probably most such things are just exactly that. But
 
 [01:32:16] Art Bell:  
-But when we talk about see what you're talking about is a more subtle thing than consciousness. Consciousness is what you and I feel right now. Yeah. Boom, boom, boom. The table in front of me. Richard, who I've got on the phone. The radio program. The house around me. Where I live here in the desert. All the things that make up my consciousness presently.
+But when we talk about see what you're talking about is a more subtle thing than consciousness. Consciousness is what you and I feel right now.
+
+[01:32:26] Richard Kieninger:  
+Yeah.
+
+[01:32:26] Art Bell:  
+Boom, boom, boom. The table in front of me. Richard, who I've got on the phone. The radio program. The house around me. Where I live here in the desert. All the things that make up my consciousness presently.
 
 [01:32:39] Richard Kieninger:  
 And that's not a brain function, incidentally.

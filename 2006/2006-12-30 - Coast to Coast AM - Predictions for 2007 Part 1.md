@@ -2052,11 +2052,20 @@ All right, I got it. Well, too bad for you because I put down Chargers win Super
 [02:25:48] Caller 47 (Lynn):  
 Art, a quick question before my prediction.
 
+[02:25:50] Art Bell:  
+Mm-hmm.
+
 [02:25:51] Caller 47 (Lynn):  
 Have you ever been a long-time listener to a talk show?
 
 [02:25:55] Art Bell:  
-Oh yes. Well. Oh yeah. Oh my goodness, yes.
+Oh yes.
+
+[02:25:56] Caller 47 (Lynn):  
+Well-
+
+[02:25:56] Art Bell:  
+Oh yeah. Oh my goodness, yes.
 
 [02:25:59] Caller 47 (Lynn):  
 For like years.
@@ -2135,10 +2144,10 @@ It happens to me all the time. It's like a gift or something, and I opened the p
 Got it. All right. It is now officially recorded as prediction number forty nine. And let's see if any other poor people have been waiting. Not that long, but let's go to Craig in Idaho. Craig, you're on the air.
 
 [02:30:38] Caller 50 (Craig):  
-Hi, good afternoon, good morning, I should say.
+Hi, good afternoon, good morning, I should say. Yes.
 
 [02:30:41] Art Bell:  
-Yes. Yes.
+Yes.
 
 [02:30:41] Caller 50 (Craig):  
 My prediction is that the United States will actually officially announce a trade union with Canada and Mexico, making a North American trade group, and that the U.S. dollar will become the basis currency for all three nations.

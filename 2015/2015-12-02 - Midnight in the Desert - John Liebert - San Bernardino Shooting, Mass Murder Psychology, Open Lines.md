@@ -113,7 +113,7 @@ All right. Now we're
 Probably not the best.
 
 [00:29:58] Art Bell:  
-Okay, we're going to try and experiment. Can you just pick that up? You know that camera and talk into it. All right, now talk into it.
+Okay, we're going to try an experiment. Can you just pick that up? You know that camera and talk into it. All right, now talk into it.
 
 [00:30:07] John Liebert:  
 Is that any better?
@@ -392,13 +392,13 @@ That happened in Croatia too. Russia didn't attack them because everybody had a 
 Well, so you know where you live, you know where you live. You can't have a gun.
 
 [00:49:58] Caller 5 (Joe):  
-Oh no, not here. But they have the real bad people have guns, and they
+Oh no, not here. But they have the real, real bad people have guns, and-
 
 [00:50:03] Art Bell:  
-Always do.
+They always do.
 
 [00:50:04] Caller 5 (Joe):  
-Yes, yes, they do, and they'll kill you know. But the police are afraid to go where they're at. There's little like, even in a big city like this, they call it a village, and they will. They will attack the police. So, but they deal with them swiftly. You know, they put a bullet in their head. So I'm careful here. I teach English. I'm your age, Art. I haven't given up. I haven't died yet. So I'm still working, and I think it's a
+Yes, yes, they do, and they'll kill you, you know. But the police are afraid to go where they're at. There's little like, even in a big city like this, they call it a village, and they will. They will attack the police. So, but they deal with them swiftly. You know, they put a bullet in their head. So I'm careful here. I teach English. I'm your age, Art. I haven't given up. I haven't died yet. So I'm still working, and I think it's a
 
 [00:50:32] Art Bell:  
 Every day you wake up, new surprise.
@@ -1631,13 +1631,19 @@ Why? Sure, appreciate it. But I just feel like we need to take our country back.
 Well, these are slightly different subjects. If you want to talk about economics, yes, jobs have gone to other countries, but that's because you know it's cheaper for the companies to do that. Simply that it's you know I don't mix the two. You can say yeah, there's not as many jobs here as there might have been, but is that why people are shooting up? You know, it become the Wild West around this country. I don't think that's it.
 
 [02:15:29] Caller 16:  
-No, no, sir, and I'm just saying it just seems like the country has went in a whole different direction. Well, that's for sure. What I grew up in, I was born in the mid '70s, and it just things were a whole lot different. It was very easy to get a job, you know. In those days, it seemed like in the seventies, eighties, and even nineties. But things have just changed so much.
+No, no, sir, and I'm just saying it just seems like the country has went in a whole different direction.
+
+[02:15:37] Art Bell:  
+Well, that's for sure.
+
+[02:15:38] Caller 16:  
+What I grew up in, I was born in the mid '70s, and it just things were a whole lot different. It was very easy to get a job, you know. In those days, it seemed like in the seventies, eighties, and even nineties. But things have just changed so much.
 
 [02:15:55] Art Bell:  
-But something else is going on
+But something else is going on.
 
 [02:15:56] Caller 16:  
-With what happened today.
+You know, and that has nothing to do with what happened today.
 
 [02:15:58] Art Bell:  
 Yeah, it doesn't. And but, sir, again, something really basic has changed. There are plenty of societies with fewer jobs by far than we have here, and yet they don't go out and do these mass killings. So there is some other factor that we're not thinking about.

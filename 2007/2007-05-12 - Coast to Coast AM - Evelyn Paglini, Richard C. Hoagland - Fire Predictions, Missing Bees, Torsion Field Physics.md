@@ -159,13 +159,19 @@ Right.
 Or I may use the element of air in order to send a message on the wings. In other words, each time I'm calling upon an element, it's because I'm using it. But before it comes into power and gives me that direction, it will give me images of what is happening, of the element, meaning water. I will see raging water, walls of water. I will see flooding. Okay, I'll see landslides. I'll see levees breaking. Those all happen in seconds.
 
 [00:17:38] Art Bell:  
-And then if you go back to the Virginia Tech shootings, where you saw young people in numbers that would I think what was it you said in numbers that we've never seen
+And then if you go back to the Virginia Tech shootings, where you saw young people in numbers that would I think what was it you said in numbers that we've never seen before.
 
 [00:17:50] Evelyn Paglini:  
-That we've never seen before.
+That we've never seen before. Yes.
 
-[00:17:51] Art Bell:  
-Yes, right. Yeah, and you got images of that.
+[00:17:52] Art Bell:  
+That's right.
+
+[00:17:53] Evelyn Paglini:  
+Yeah.
+
+[00:17:54] Art Bell:  
+And you got images of that?
 
 [00:17:56] Evelyn Paglini:  
 I got images of that. That's what it reminded me of Columbine. Because I had seen one. I had seen some kids trying to jump out the window, and I had seen them ducking under chairs, and that reminded me of Columbine. That was the only image that froze in my mind, and that's the only reference I could make, even though I saw other scenes of other people killing children. But that was the one that stuck out the most. But I says, yes, but there's more coming. It may not be in schools, but there are other people that are going to be killing children. I says, what is going on here? I don't understand why this mass of carnage is taking place. Why this evil seems to be setting in amongst certain people, where they're going out and doing these dastardly deeds that that you can't wrap your mind around.
@@ -375,10 +381,16 @@ Hi.
 I had a chance to speak with you in 1995, 1997. I want your listeners, Art, there to know is that Evelyn is very sincere. There was a trials and tribulations that I was going through at the time. She actually called me on several different occasions using her dime, and had 10-, 15-, 20-minute talks with me to help me get through some trials and tribulations, and I want to know that I want to let Evelyn know that you were successful in getting me through that period of time. I would like to say this, Evelyn. Have you seen this thing that's coming around the world? It's a major movement. It's called the Worldwide Movement for Justice, and it looks like it's going to affect Hillary Clinton because of Bill Clinton when he was governor of Arkansas and the program, the blood program that he had, where he was getting blood from prisoners from various prisons, selling that blood to the West Coast and Canada, and it caused people to be infected with HIV virus. And my mother was one, and she died on April the 9th, 1993. Do you see this worldwide movement for justice? It's on YouTube right now. Do you see it bringing her down before this year is over?
 
 [00:30:12] Evelyn Paglini:  
-Sir, I would have to look into it. I have not heard about this at all. Yeah, I certainly will do so.
+Sir, I would have to look into it. I have not heard about this at all.
+
+[00:30:16] Art Bell:  
+Yeah, I hadn't.
+
+[00:30:16] Evelyn Paglini:  
+But I certainly will do so.
 
 [00:30:18] Art Bell:  
-You mentioned that I think last week, and I hadn't heard of it either. But I'm glad you were able to assist him. Deborah, in Milwaukee, Wisconsin.
+He mentioned that I think last week, and I hadn't heard of it either. But I'm glad you were able to assist him. Deborah, in Milwaukee, Wisconsin.
 
 [00:30:26] Caller 2 (Deborah):  
 Good evening, Art, and good evening, Evelyn.

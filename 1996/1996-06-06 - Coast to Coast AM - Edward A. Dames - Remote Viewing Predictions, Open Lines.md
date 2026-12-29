@@ -701,7 +701,13 @@ In regards to the rebroadcast that you just did?
 Yes.
 
 [01:02:36] Caller 7:  
-Just scary stuff to say the very least. What I'm curious about, I had called you probably about two weeks ago in regards to if you had any more information about the HAARP project, and I didn't hear the first broadcast that the gentleman had done before in regards to if there was any information if they are aware of possibly effects from the HAARP project because they had initially lit that thing off. I know. At the
+Just scary stuff to say the very least. What I'm curious about, I had called you probably about two weeks ago in regards to if you had any more information about the HAARP project, and I didn't hear the first broadcast that the gentleman had done before in regards to if there was any information if they are aware of possibly effects from the HAARP project because they had initially lit that thing off.
+
+[01:03:06] Art Bell:  
+I know.
+
+[01:03:06] Caller 7:  
+At the-
 
 [01:03:07] Art Bell:  
 Well, one can imagine anything, and believe me, people are. My understanding is HAARP right now is not active. I could be wrong about that, but it certainly was active. Well, the weather across the country stinks. It's been very violent. Alaska very dry. The weather very out of sorts. So it's going to be a natural thing for people to blame it on HAARP, and that that may be unfair, or maybe not. But I understand why you speculate.

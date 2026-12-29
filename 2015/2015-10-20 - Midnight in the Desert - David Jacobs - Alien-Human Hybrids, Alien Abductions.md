@@ -961,7 +961,7 @@ Professor Jacobs.
 Professor Jacobs, my apologies. These hubrids. I was curious to know how human are they? Do they have any type of emotions? I mean, is it possible their human side could overtake their other side and they decide they want to be human more than whatever it is they are? And the second question is about DNA. I think you touched on a little bit earlier about the genome. I was just wondering if there is any evidence or you know anomalies with these hybrids. If they've done a lot of DNA testing, and your thoughts on that?
 
 [01:55:17] David Jacobs:  
-Yeah, we've done no DNA testing with hybrids. That's the one thing. That's the holy grail. That's what we want. We want DNA. I got to have DNA. Please send me some DNA. Let's see. The first part of your question was what again? The-
+Yeah, we've done no DNA testing with hybrids. That's the one thing. That's the holy grail. That's what we want. We want DNA. I got to have DNA. Please send me some DNA. The thing is, though- Let's see. The first part of your question was what again? The-
 
 [01:55:36] Caller 6 (Don):  
 The hubrids, how human are they? Do you think it's possible they could-

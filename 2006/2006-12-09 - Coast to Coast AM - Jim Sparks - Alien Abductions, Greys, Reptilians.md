@@ -833,7 +833,13 @@ No, I said. Oh, I mean.
 Oh yeah, yeah, yeah. About that.
 
 [01:45:19] Jim Sparks:  
-Yeah, and the response was, what they did was made money and weapons with it. You know, so they gave technology. Look, I'm not going to go into conspiracy stuff and things of that nature, because these experiences I've seen human beings, I've seen military individuals on board, and I. Oh. Yep, that's been there, and it's a big part of it. I've also seen. Well, anyway, the explanation for that is that's what how we went about it. There's a strong environmental concern, which I can get into what led to that, because it's pretty exciting what led to that, because it was a mass abduction with lots of people, and I got to walk around free and be part of it. Was one of the first times I got to do anything, and it took years to get to that point. And I can share it with you. There's time tonight,
+Yeah, and the response was, what they did was made money and weapons with it. You know, so they gave technology. Look, I'm not going to go into conspiracy stuff and things of that nature, because these experiences I've seen human beings, I've seen military individuals on board, and I-
+
+[01:45:37] Art Bell:  
+Oh.
+
+[01:45:38] Jim Sparks:  
+Yep, that's been there, and it's a big part of it. I've also seen. Well, anyway, the explanation for that is that's what how we went about it. There's a strong environmental concern, which I can get into what led to that, because it's pretty exciting what led to that, because it was a mass abduction with lots of people, and I got to walk around free and be part of it. Was one of the first times I got to do anything, and it took years to get to that point. And I can share it with you. There's time tonight,
 
 [01:46:11] Art Bell:  
 And you're telling me then that our government has ongoing contact, ongoing agreements with these extraterrestrials. Is that so?
@@ -979,7 +985,13 @@ Instantly when I did that, boom! I blacked out.
 Wow!
 
 [02:11:26] Jim Sparks:  
-When I came to, I was in what looked like a foyer, but a huge foyer, huge hallway, and all of those people. Now, see, when I say 90% or better, there's these periods like that where I'm here and then I'm somewhere else, and and and. But most of the time in those in the experiences, it's like 98%. I remember everything, but when it was experiences like this, I black out. So I think what happened was they pulled us with this light somehow, but we were all standing in this foyer or hallway thing. All the people that were on the ground, and I was in the front of all of them. And to my right was this guy that I was telling you about-the one he said he was driving his car, right? Sure. And the one of the E.T.s or Greys telepathically said, "Lead them." Now I'm thinking, "Lead them." It's almost like I knew what to do, but I didn't know what to do. And the only thing I can think to do was just walk forward.
+When I came to, I was in what looked like a foyer, but a huge foyer, huge hallway, and all of those people. Now, see, when I say 90% or better, there's these periods like that where I'm here and then I'm somewhere else, and and and. But most of the time in those in the experiences, it's like 98%. I remember everything, but when it was experiences like this, I black out. So I think what happened was they pulled us with this light somehow, but we were all standing in this foyer or hallway thing. All the people that were on the ground, and I was in the front of all of them. And to my right was this guy that I was telling you about-the one he said he was driving his car, right?
+
+[02:12:17] Art Bell:  
+Sure.
+
+[02:12:18] Jim Sparks:  
+And the one of the E.T.s or Greys telepathically said, "Lead them." Now I'm thinking, "Lead them." It's almost like I knew what to do, but I didn't know what to do. And the only thing I can think to do was just walk forward.
 
 [02:12:36] Art Bell:  
 Okay. They're almost treating you like a trustee in jail.
@@ -1107,7 +1119,13 @@ Yes, sir.
 Is Doug willing to back up your story?
 
 [02:27:47] Jim Sparks:  
-Sure. I haven't. When was last time I talked to Doug? I guess it was about five, six weeks ago. Oh, he's a neat guy. He started this thing where this filter that you can, this water thing that it doesn't even require electricity. He took it over there when that tsunami hit, where you can put. I mean, it works. The military is trying to get them to make small ones for like going to these things. I run into these people because of this phenomena where it purifies 30 gallons of water. You can put it in a cesspool and it'll purify 30 gallons of water an hour. Wow. It's solar powered, or you can plug it in. And and they flew and he has an airplane and they flew it over there where that where all that trouble was, like fifty of these things, and
+Sure. I haven't. When was last time I talked to Doug? I guess it was about five, six weeks ago. Oh, he's a neat guy. He started this thing where this filter that you can, this water thing that it doesn't even require electricity. He took it over there when that tsunami hit, where you can put. I mean, it works. The military is trying to get them to make small ones for like going to these things. I run into these people because of this phenomena where it purifies 30 gallons of water. You can put it in a cesspool and it'll purify 30 gallons of water an hour.
+
+[02:28:20] Art Bell:  
+Wow.
+
+[02:28:21] Jim Sparks:  
+It's solar powered, or you can plug it in. And and they flew and he has an airplane and they flew it over there where that where all that trouble was, like fifty of these things, and
 
 [02:28:32] Art Bell:  
 Close to me actually. So, so Doug, Doug will back up what you say. I mean, this is so incredible. The whole thing is so incredible to find somebody that was actually on the craft with you. My God! It's cool, isn't it?
@@ -1119,7 +1137,13 @@ And and and so, but I let this thing flower. So I was being really tight lipped 
 Yes, I do.
 
 [02:29:20] Jim Sparks:  
-But he started talking to me, and I and he then then I told him why I was there, and and you know I was into this concern over the environment, and I can get into that with you a little bit too, because one of the first things they said to a to stop, if you want to stop this mess from happening, there's a way to do it, and I can get into that. But I'm talking about the destruction. Yes. Still a shot at it, but we're getting close to the point of no return. But and we really are. But the point of no return. Once we hit it, it'll just be a slow, slow, slow degrading process. That well,
+But he started talking to me, and I and he then then I told him why I was there, and and you know I was into this concern over the environment, and I can get into that with you a little bit too, because one of the first things they said to a to stop, if you want to stop this mess from happening, there's a way to do it, and I can get into that. But I'm talking about the destruction.
+
+[02:29:46] Art Bell:  
+Yes.
+
+[02:29:46] Jim Sparks:  
+Still a shot at it, but we're getting close to the point of no return. But and we really are. But the point of no return. Once we hit it, it'll just be a slow, slow, slow degrading process. That well,
 
 [02:30:01] Art Bell:  
 There are a number of scientists who think that we may already have reached it.
@@ -1316,7 +1340,13 @@ Addressing the first question regarding family members, Annie, in in the in the 
 Okay. So she had been abducted.
 
 [02:48:59] Jim Sparks:  
-Yeah, she had been abducted. So, but she did. She wasn't forthcoming about that in the early years because, quite frankly, I was scaring everybody with my, you know, just straightforwardness about it. I hear you. Answer the question, yes.
+Yeah, she had been abducted. So, but she did. She wasn't forthcoming about that in the early years because, quite frankly, I was scaring everybody with my, you know, just straightforwardness about it.
+
+[02:49:07] Art Bell:  
+I hear you.
+
+[02:49:07] Jim Sparks:  
+But to answer the question, yes.
 
 [02:49:10] Art Bell:  
 All right, and on threats to keep your mouth shut.

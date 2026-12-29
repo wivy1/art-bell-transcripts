@@ -472,10 +472,16 @@ I was wondering about the geological effects the Earth has been going through re
 Did you, sir, hear about the volcano in Africa earlier today?
 
 [00:50:55] Caller 9 (David):  
-Blowing it on the news. Yes. Unbelievable, a volcano in Africa.
+I just-
 
-[00:50:59] Art Bell:  
-Yes. Yes.
+[00:50:55] Art Bell:  
+Blowing its-
+
+[00:50:56] Caller 9 (David):  
+I just did on the news, yes.
+
+[00:50:57] Art Bell:  
+Unbelievable, a volcano in Africa. Yes. Yes.
 
 [00:51:00] Caller 9 (David):  
 And there's been predictions by your staff, as I am heard.
@@ -745,7 +751,13 @@ Well, you know, I was going to say that he probably knew it anyway. I'm sorry fo
 Yeah. Well, thanks, Lord, and I'm glad I got through to be able to say that. Maybe he somehow heard me.
 
 [01:04:11] Art Bell:  
-You know what? There's a really good chance of that, actually. Thank you. I'm increasingly believing that. The story about the columnist back in the Midwest is very interesting. He is actually chronicling his own death. Something that I guess I could see happening. You know, somebody who's dying has a very fatal disease, but it's going to take a while. And they begin to chronicle what's going on, and what has begun to happen to him is that he's seeing people he doesn't know. And I'm not talking about in the waking hours. He is actually beginning to see visions of people that he doesn't know. Now the hospice people are saying this is not at all unusual that people in the last stages of life do that. They begin seeing people they don't know, as if they are truly there, physically in every way you can imagine. West of the Rockies, you're on the air. Hello. Yes, you do.
+You know what? There's a really good chance of that, actually. Thank you. I'm increasingly believing that. The story about the columnist back in the Midwest is very interesting. He is actually chronicling his own death. Something that I guess I could see happening. You know, somebody who's dying has a very fatal disease, but it's going to take a while. And they begin to chronicle what's going on, and what has begun to happen to him is that he's seeing people he doesn't know. And I'm not talking about in the waking hours. He is actually beginning to see visions of people that he doesn't know. Now the hospice people are saying this is not at all unusual that people in the last stages of life do that. They begin seeing people they don't know, as if they are truly there, physically in every way you can imagine. West of the Rockies, you're on the air. Hello.
+
+[01:05:07] Caller 14:  
+Ooh, I gotta turn off my radio.
+
+[01:05:08] Art Bell:  
+Yes, you do.
 
 [01:05:08] Caller 14:  
 I was responding to your earlier stupid things Americans do.

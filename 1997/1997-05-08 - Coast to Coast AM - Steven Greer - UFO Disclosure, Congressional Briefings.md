@@ -359,7 +359,25 @@ Astronomer who was there, who has been one of the editors for Sky & Telescope an
 Who handles this information, Doctor? When when when you talk about dozens of signals, it's incredible to me that we've got to hear this from Doctor Greer that we can't hear it from Tom Brokaw. Well,
 
 [00:44:56] Steven Greer:  
-You know, it's one of these things where the through a series of processing and review, but again, this man insisted that they never found an explanation for these signals, and that they could not explain them as being either natural or man-made. And yet you hear nothing about it. It's one of these things like so many things in the UFO world. You have these dome discs and huge triangles flying over Mexico City in broad daylight. Oh yes, with literally hundreds of thousands of people seeing it, and Tom Berucar doesn't talk about that either. Your point. The whole thing is really quite astonishing. And one of the questions that that we often get asked overseas is how can these things not be reported by the world-dominant U.S. press? And it does bring up a very serious question: of you know, has the media or the fourth estate fallen asleep at the wheel? You know, they're supposed to provide certain checks and balances in our democracy, but I'm not altogether sure they do anymore. They seem to think a big story is you know, what kind of love affair Bill Clinton had 20 or 30 years ago. Who cares? Yeah, you know, these are big issues facing our country and the world, and they seem to consistently stay off the radar scope of both the media and the scientific and political establishment.
+You know, it's one of these things where the through a series of processing and review, but again, this man insisted that they never found an explanation for these signals, and that they could not explain them as being either natural or man-made. And yet you hear nothing about it. It's one of these things like so many things in the UFO world. You have these dome discs and huge triangles flying over Mexico City in broad daylight.
+
+[00:45:26] Art Bell:  
+Oh yes.
+
+[00:45:27] Steven Greer:  
+With literally hundreds of thousands of people seeing it, and Tom Brokaw doesn't talk about that either.
+
+[00:45:33] Art Bell:  
+You're quite right.
+
+[00:45:33] Steven Greer:  
+The whole thing is really quite astonishing. And one of the questions that that we often get asked overseas is how can these things not be reported by the world-dominant U.S. press? And it does bring up a very serious question: of you know, has the media or the fourth estate fallen asleep at the wheel? You know, they're supposed to provide certain checks and balances in our democracy, but I'm not altogether sure they do anymore. They seem to think a big story is you know, what kind of love affair Bill Clinton had 20 or 30 years ago. Who cares?
+
+[00:46:07] Art Bell:  
+Yeah.
+
+[00:46:07] Steven Greer:  
+You know, these are big issues facing our country and the world, and they seem to consistently stay off the radar scope of both the media and the scientific and political establishment.
 
 [00:46:16] Art Bell:  
 All right, then you had somebody testify, a high-level person who was in a U.S. Military Command Center, and what exactly did he report, please?

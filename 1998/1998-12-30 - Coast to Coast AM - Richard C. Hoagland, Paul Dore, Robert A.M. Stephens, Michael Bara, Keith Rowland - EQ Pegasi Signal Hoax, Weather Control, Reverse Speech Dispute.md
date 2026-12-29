@@ -1691,13 +1691,13 @@ I send it.
 He can send Enterprise to Keith, and he'll forward it to me.
 
 [01:10:32] Art Bell:  
-All right. Why don't we use Keith's
+All right. Why don't we use Keith-
 
 [01:10:34] Paul Dore:  
-Old electronic thing,
+Well, it's all electronic, everything, of course.
 
 [01:10:35] Art Bell:  
-Of course? Yeah. Why don't we use Keith Rowland as a go-between, Paul? If Richard can certainly send his email address, in fact Keith Rowland knows it. Keith Rowland can send you the email address if it's okay with Richard.
+Yeah. Why don't we use Keith Rowland as a go-between, Paul? If Richard can certainly send his email address, in fact Keith Rowland knows it. Keith Rowland can send you the email address if it's okay with Richard.
 
 [01:10:48] Richard C. Hoagland:  
 Keith is too burdened. He's running two ships simultaneously. Let's make Mike Bara the Lunar Anomalies email the go-between.

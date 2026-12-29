@@ -402,14 +402,20 @@ Oh yes, yes, I know. Yes.
 [00:53:53] Art Bell:  
 Why do you? Why do you think that is? Why? I mean, it's not just simple dislike, Ed.
 
-[00:53:58] Edward A. Dames:  
-I think
+[00:53:59] Edward A. Dames:  
+I think because-
 
 [00:53:59] Art Bell:  
-Because passionate,
+It's passionate,
 
-[00:54:00] Edward A. Dames:  
+[00:54:01] Edward A. Dames:  
+Yeah.
+
+[00:54:01] Art Bell:  
 Deep,
+
+[00:54:02] Edward A. Dames:  
+Yeah.
 
 [00:54:02] Art Bell:  
 Throbbing dislike.

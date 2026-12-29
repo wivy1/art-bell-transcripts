@@ -1245,7 +1245,13 @@ Well, I oh, I was lying in bed. It was actually, you know, really late. I was li
 Sometimes when I look in the mirror, it looks like a dark, evil entity looking back to me.
 
 [01:26:31] Caller 15 (Brad):  
-Oh, I'm quite familiar with that phenomenon as well. But you know, years later, you know, I thought that maybe it was just stress, you know, from around the time that my you know my father was really ill at the time. Yeah. And it never happened again. But then, you know, I have since you know that relationship had ended, and the mirror was out of my house, and you know, I had moved into a new house. And then there was another one other experience that I had where it seemed as if a mirror in my home was releasing some sort of just shadow, malevolent cloud into my home. And you know, Doctor Weatherly spoke very, very briefly on your interview on Midnight in the Desert about mirrors as some sort of entry point for shadow creatures. But it was really brief, and I was just.
+Oh, I'm quite familiar with that phenomenon as well. But you know, years later, you know, I thought that maybe it was just stress, you know, from around the time that my you know my father was really ill at the time.
+
+[01:26:45] Art Bell:  
+Yeah.
+
+[01:26:45] Caller 15 (Brad):  
+Um, and it never happened again. But then, you know, I have since you know that relationship had ended, and the mirror was out of my house, and you know, I had moved into a new house. And then there was another one other experience that I had where it seemed as if a mirror in my home was releasing some sort of just shadow, malevolent cloud into my home. And you know, Doctor Weatherly spoke very, very briefly on your interview on Midnight in the Desert about mirrors as some sort of entry point for shadow creatures. But it was really brief, and I was just.
 
 [01:27:24] Art Bell:  
 Well, mirrors are entry points here for all kinds of things. So, you know, expect anything. I mean, we all know in the paranormal world that mirrors are, well, virtually capable of anything. To be honest with you. So, I can imagine that about anything happened to you. Little bit of fog, twice in a lifetime. Nothing too much to worry about, in my opinion. But you never know. Mirrors are. I'll stop there. I actually had a couple of experiences, and I don't really want to talk about it. But you know, I've had one with a shadow person. Finally, all those years talking about it, I had a an experience with a shadow person. Christopher, overseas somewhere. Hello. Hello, hello. It's the sniffer. Christopher, the sniffer. Hey, Christopher. Yes, hello.
@@ -1861,7 +1867,13 @@ The government. The government's trying to start a precedent.
 I'd say that's very likely.
 
 [02:03:00] Caller 25 (Kyle):  
-The government started trying to start a precedent. They're trying to say that, oh yeah, these terrorists are doing these things, so we need to get into this iPhone or whatever,
+The government started trying to start a precedent. They're trying to say that, oh yeah, all these, these terrorists are doing these things, so we need to get into this iPhone
+
+[02:03:10] Art Bell:  
+Yes.
+
+[02:03:10] Caller 25 (Kyle):  
+Or whatever,
 
 [02:03:11] Art Bell:  
 Right?
@@ -2087,7 +2099,7 @@ And it got me thinking that you know, you know, atoms have a lot of space in bet
 There could be some foundation to that, I suppose, but that's quite a separation, atoms.
 
 [02:13:11] Caller 28 (Camintosh):  
-Yeah, I mean, we don't have that yet, but I could just I could put that all together in my mind and think, wow, we're just starting.
+Yeah, I mean, we don't have that yet, but I could just I could put that all together in my mind and think, wow, we're, we're just starting.
 
 [02:13:17] Art Bell:  
 Oh, we are

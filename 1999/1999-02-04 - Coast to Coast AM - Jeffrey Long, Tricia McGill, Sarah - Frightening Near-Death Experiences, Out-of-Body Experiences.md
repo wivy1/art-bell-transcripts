@@ -439,7 +439,7 @@ Oh.
 Yes.
 
 [00:30:47] Art Bell:  
-Did you at all? I mean, I'm sure you just had raw fear, so you didn't have time to intellectualize. But at some point, you must have wondered, Am I dead? Have I gone into another dimension? Have I time slipped? Something or another. Did you think about any of that? In other words, why you were here, where you were, all of that.
+My, my. Did you at all? I mean, I'm sure you just had raw fear, so you didn't have time to intellectualize. But at some point, you must have wondered, Am I dead? Have I gone into another dimension? Have I time slipped? Something or another. Did you think about any of that? In other words, why you were here, where you were, all of that.
 
 [00:31:13] Sarah:  
 Only before the creature started coming toward me, did I think about anything like that. Once I realized that this was something that was coming toward me and had an intention of dealing with me, there was nothing but terror in my mind. You know, and I was just in awe because I'd never seen anything like this ever, it was so fantastic, so much beyond the realm of anything in ordinary reality, especially because nothing, there was nothing else around it to compare it to. It's just black and this thing.
@@ -868,13 +868,13 @@ I don't know if I wanted to hear that, but when you said it, I couldn't resist. 
 Well, not only that, it got worse. In that, as I got close to this doorway, I was in kind of the center of the hall, and I looked in and saw this scene, and I was like, whoa. And then I went toward this door. I kind of floated toward it, and there was a sucking sensation near this door, kind of like a whirlpool, and I got actually sucked into the hell, and I was kind of catapulted above it, and I was floating above this scene, which is one reason why I can describe it in such great detail is because I was in there for a while, listening to it, looking at it, just again horrified and awed by what I was witnessing, because the scenes of torment were so incredibly imaginative and different. There was every imaginable thing going on in there. You know, it was just that you can think of in terms of torture and human misery. It was happening in there.
 
 [00:53:05] Art Bell:  
-And you were sucked into.
+And you were sucked into it.
 
 [00:53:06] Sarah:  
 And I was sucked into it. Yeah.
 
 [00:53:07] Art Bell:  
-But you were above it.
+But you were above it, seeing it.
 
 [00:53:09] Sarah:  
 And I was above it. Yes. I didn't have to. It wasn't as if anything was reaching for me. It was more as if I was observing it.
@@ -1332,8 +1332,8 @@ Dannion Brinkley tells me the same thing all the time. I mean, he just says, I'm
 [01:16:55] Sarah:  
 I'm not. No, it's not that I necessarily want to go quickly into that experience again. Okay.
 
-[01:17:01] Art Bell:  
-Right. Right.
+[01:17:00] Art Bell:  
+Right. Right. Right.
 
 [01:17:01] Sarah:  
 But the point is, when it comes, I have an acceptance of it that I wish I could communicate to other people because it is such a joy. Because nothing in your in my ordinary life now, no matter how hard it gets, can really shake my idea of who I am, and I know that even death will not dissolve my awareness of who I am. And I think that is one of the biggest things that people worry about when they die. They feel like they're going to disintegrate and disappear. and
@@ -1974,10 +1974,16 @@ Wow.
 Yeah.
 
 [02:07:41] Art Bell:  
-Okay. First-time caller line. You're on the air with Dr. Jeff Long and Tricia McGill. Hi. Hello.
+Okay. First-time caller line. You're on the air with Dr. Jeff Long and Tricia McGill. Hi.
+
+[02:07:47] Caller 4 (Bridget):  
+Hello.
+
+[02:07:47] Art Bell:  
+Hello.
 
 [02:07:48] Caller 4 (Bridget):  
-Hello. Hello. This kind of ties in with a bunch of different things that Dr. Long was talking about, and Tricia also.
+Hello. This kind of ties in with a bunch of different things that Dr. Long was talking about, and Tricia also.
 
 [02:07:53] Art Bell:  
 Where are you?

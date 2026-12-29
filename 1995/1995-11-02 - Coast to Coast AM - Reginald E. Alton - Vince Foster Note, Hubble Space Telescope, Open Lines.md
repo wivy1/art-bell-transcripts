@@ -678,7 +678,19 @@ Okay. Anyway, you do a great show.
 Well, it's eclectic.
 
 [00:54:11] Caller 8:  
-And well, I got to ask you one quick question. All right. You mentioned Howard Sterns. Yes. Who I can't really stand myself either. What is your opinion of Don Imus?
+And well, I got to ask you one quick question.
+
+[00:54:17] Art Bell:  
+All right.
+
+[00:54:17] Caller 8:  
+You mentioned Howard Sterns.
+
+[00:54:19] Art Bell:  
+Yes.
+
+[00:54:20] Caller 8:  
+Who I can't really stand myself either. What is your opinion of Don Imus?
 
 [00:54:25] Art Bell:  
 Don Imus is also somewhat irreverent, not like Stern, and he's funny. You know, he's funny. Even Stern, frankly, is funny. But Stern, I mean, you can imagine. I'm in a little farming town. All right. Well,
@@ -2880,7 +2892,25 @@ Listen, just a couple notes on the Vince Foster thing in media.
 Sure.
 
 [03:01:45] Caller 31 (John):  
-About I think it was a week ago Sunday, the New York Times did a real hatchet job on Chris. Chris Ruddy. Yeah. Along with 60 Minutes. Yeah, and that was just interestingly a couple of days before he was on your show with the new evidence, but also on the good side, the day before yesterday, Rush did a segment, and I know I heard it. Yeah. Well, I was glad because he had so many listeners, and I thought, geez, finally catching up to Art here. So the other good thing today is that I finally did turn a regular news channel. A rather sarcastic statement from Senator D'Amato about these hearings and how it seemed rather odd that nobody in Hillary Clinton's office was able to recall any of these telephone conversations.
+About I think it was a week ago Sunday, the New York Times did a real hatchet job on Chris...
+
+[03:01:55] Art Bell:  
+Chris Ruddy?
+
+[03:01:56] Caller 31 (John):  
+Yeah.
+
+[03:01:57] Art Bell:  
+Along with 60 Minutes.
+
+[03:02:00] Caller 31 (John):  
+Yeah, and that was just interestingly a couple of days before he was on your show with the new evidence, but also on the good side, the day before yesterday, Rush did a segment, and...
+
+[03:02:12] Art Bell:  
+I know, I, I heard it.
+
+[03:02:13] Caller 31 (John):  
+Yeah. Well, I was glad because he has so many listeners, and I thought, geez, finally catching up to Art here. So the other good thing today is that I finally did turn a regular news channel. A rather sarcastic statement from Senator D'Amato about these hearings and how it seemed rather odd that nobody in Hillary Clinton's office was able to recall any of these telephone conversations.
 
 [03:02:34] Art Bell:  
 Well, Senator D'Amato's sarcastic about a lot of things, but yeah, you're right.

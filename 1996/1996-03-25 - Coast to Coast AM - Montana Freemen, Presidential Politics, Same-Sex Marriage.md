@@ -437,7 +437,13 @@ Michael Crichton's *Andromeda Strain*.
 Oh, I saw that many times.
 
 [00:51:58] Caller 7:  
-Yes. Okay, the other one's *The Quiet Earth*.
+Yes.
+
+[00:51:59] Art Bell:  
+Yes.
+
+[00:51:59] Caller 7:  
+Okay, and the other one's *The Quiet Earth*.
 
 [00:52:01] Art Bell:  
 *The Quiet Earth*. It seems like I may have seen that.
@@ -2777,13 +2783,25 @@ Not a word. That's because he hasn't bombed anybody lately since they published 
 Yeah. Well, yeah. I was investigated along with, I guess, anybody else that has the initials N R.
 
 [02:32:34] Art Bell:  
-You were investigated as possibly being the Unabomber. That's correct. Really?
+You were investigated as possibly being the Unabomber?
+
+[02:32:37] Caller 31 (Nate):  
+That's correct.
+
+[02:32:38] Art Bell:  
+Really?
 
 [02:32:38] Caller 31 (Nate):  
-Yeah. And in fact, anyone that had the initials.
+Yeah. And in fact, anyone that had the initials N R.
 
 [02:32:41] Art Bell:  
-Well, yeah, I understand. Are you the Unabomber? No, you're not.
+Well, yeah, I understand. Are you the Unabomber?
+
+[02:32:43] Caller 31 (Nate):  
+No.
+
+[02:32:44] Art Bell:  
+You're not.
 
 [02:32:44] Caller 31 (Nate):  
 No.

@@ -97,7 +97,13 @@ Well, overall, I agree with that earlier factor, whatever, that it was pretty mu
 Yes.
 
 [00:32:47] Caller 2 (Jack):  
-And what they showed, you know, possible UFO and unknown whatever, to me looked like the Enterprise, you know, from Star Trek on edge, like in profile. That's what reminded me of. No kidding. That's what it very much remind me of one thing that there's a anthropology anthropology anthropology professor from Rutgers on, and to me, basically what he was saying was he doesn't believe there's any life anywhere in the entire universe except our planet.
+And what they showed, you know, possible UFO and unknown whatever, to me looked like the Enterprise, you know, from Star Trek on edge, like in profile. That's what it reminded me of.
+
+[00:32:57] Art Bell:  
+No kidding.
+
+[00:32:58] Caller 2 (Jack):  
+That's what it very much reminded me of. One thing though, there's a anthropology anthropology anthropology professor from Rutgers on, and to me, basically what he was saying was he doesn't believe there's any life anywhere in the entire universe except our planet.
 
 [00:33:17] Art Bell:  
 No kidding.
@@ -1780,7 +1786,25 @@ On the arts part, I was thinking that the the Dan was that the gentleman's name,
 Yes.
 
 [01:47:58] Caller 20:  
-Uh huh. The bismuth. I'm a psychic, and this was not my reading, but another psychic's reading. Yes. And this was what she said to me. What she said, and she didn't know anything about Art's Parts. I just asked her to concentrate while I was transmitting.
+Uh huh. The bismuth. I'm a psychic, and-
+
+[01:48:03] Art Bell:  
+You're a psychic.
+
+[01:48:04] Caller 20:  
+This was not my reading, but another psychic's reading.
+
+[01:48:07] Art Bell:  
+Yes.
+
+[01:48:07] Caller 20:  
+And this was what she said to me.
+
+[01:48:10] Art Bell:  
+What?
+
+[01:48:10] Caller 20:  
+She said, and she didn't know anything about Art's Parts. I just asked her to concentrate while I was transmitting.
 
 [01:48:16] Art Bell:  
 All right. So she said what?
@@ -2797,10 +2821,10 @@ Well, I'd like to give some. Well, you know, you have to keep up the jargon beca
 What do you mean?
 
 [02:26:04] Caller 34 (Chris):  
-Well, if you talk like you did in the 1750s, nobody will think you're a normal person. Oh,
+Well, if you talk like you did in the 1750s, nobody will think you're a normal person. You can't function in society.
 
-[02:26:14] Art Bell:  
-Oh! I see. So you're addressing the guy who called up and said that he just didn't buy the way people were were talking.
+[02:26:12] Art Bell:  
+Oh! Oh! I see. So you're addressing the guy who called up and said that he just didn't buy the way people were were talking.
 
 [02:26:21] Caller 34 (Chris):  
 Yeah.
@@ -4024,7 +4048,13 @@ I think I do. Yes,
 And we should rename him Deepak Chupacabra.
 
 [03:21:23] Art Bell:  
-Ah, Chupas in Nashville. Have you heard? Yeah. Yeah, Chupas in Nashville. All right, first-time caller line. You're on the air. Hello.
+Ah, Chupas in Nashville. Have you heard?
+
+[03:21:26] Caller 53:  
+Yeah.
+
+[03:21:27] Art Bell:  
+Yeah, Chupas in Nashville. All right, first-time caller line. You're on the air. Hello.
 
 [03:21:32] Caller 54:  
 Hi.

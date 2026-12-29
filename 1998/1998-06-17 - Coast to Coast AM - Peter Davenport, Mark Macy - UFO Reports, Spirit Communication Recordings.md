@@ -3035,10 +3035,10 @@ Depend on me having Harry Browne on again. I don't know. I'll have him on again.
 I just got the literature in the mail there from the party, and you know we need to encourage everybody to get involved.
 
 [04:06:18] Art Bell:  
-Yeah, I will always have Harry Browne on again. Okay.
+Yeah, I will always have Harry Browne on again.
 
-[04:06:22] Caller 25 (Neil):  
-Have a good night, partner.
+[04:06:21] Caller 25 (Neil):  
+Okay. Have a good night, partner.
 
 [04:06:23] Art Bell:  
 You too. Take care. West of the Rockies, you're on the air. Good morning.
@@ -3551,10 +3551,10 @@ It could have been. I'm telling you, it was really cool. It's one of the lowest 
 Well, they're probably big fans of yours, Art.
 
 [04:33:20] Art Bell:  
-Well, let me tell you something about my uplink. I don't know about their being fans, but I can tell you this: I transmit on what's called Ku band to get the signal from here to there.
+Well, let me tell you something about my uplink. I don't know about their being fans, but I can tell you this: I transmit on what's called Ku band to get the signal from here to there. Okay?
 
 [04:33:32] Caller 34 (Rob):  
-Okay. Yes, sir.
+Yes, sir.
 
 [04:33:33] Art Bell:  
 And when jet aircraft pass through my signal, it turns on their threat receivers.

@@ -1128,7 +1128,10 @@ Hi, Dave.
 Hi, and I was wondering if, well, you were talking about the past, sophisticated civilization.
 
 [01:27:06] Whitley Strieber:  
-Yeah. Yes.
+Yeah.
+
+[01:27:06] Art Bell:  
+Yes.
 
 [01:27:07] Caller 7 (Dave):  
 And in light of the things on Mars and on the Moon, did you see any correlations between the statement at the end of Transformation and the ancient language thing?

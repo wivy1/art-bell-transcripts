@@ -686,7 +686,13 @@ Oh yes, at the present moment, it's usually directive. That is, that I'm in char
 Yes,
 
 [01:03:56] Malachi Martin:  
-I, the amount, the incidence of possession, and therefore of exorcism, has increased between 750 to 800%. Wow! Enormous, and this is only in the northeast corner, Art, in the northeast corner. The increases, and then the amount of covens that have sprung up, genuine covens,
+I, the amount, the incidence of possession, and therefore of exorcism, has increased between 750 to 800%.
+
+[01:04:11] Art Bell:  
+Wow!
+
+[01:04:12] Malachi Martin:  
+Enormous, and this is only in the northeast corner, Art, in the northeast corner. The increases, and then the amount of covens that have sprung up, genuine covens,
 
 [01:04:23] Art Bell:  
 Yes,
@@ -704,7 +710,13 @@ Yes, there are Wicca covens, and these are coven is a general term for a group o
 Huh. You know, many people involved, Father, in Wicca, will tell me constantly that they are not of the dark side.
 
 [01:05:00] Malachi Martin:  
-Oh yeah, there is a white Wicca they call it, and it's really nature worship and that sort of business. You know, it's innocent in that sense. It's a reversal to the gods of nature and the gods of nature, as such. And that course has its own liabilities as regards belief in God itself. In God himself, but as for the white Wiccan, I know the chief Wiccan in Long Island. She's a very respectable lady, and she holds classes teaching people how to be how to enter Wicca, white Wicca. They will have nothing to do with any other form of it at all. But that's not what we're talking about, really. It's a nature worship, and a lot of people are in it. Many, many who are in it because of disillusionment with religion, Judaism, Christianity, Catholicism, Presbyterianism. Yes. Presbyterianism, you know what I mean? They've had it up to there, as we say, with a form of religion. Therefore, they find this consoling, and they love animals, and therefore, they never have sacrifices of little animals, dogs, or cats, or birds, or horses, or anything like that. It's a nature worship, and it's see. If we use the word paganism, Art, it has connotations for the ear that are sort of bad. You know, these are what the ancient Romans and ancient Greeks and all those people practiced.
+Oh yeah, there is a white Wicca they call it, and it's really nature worship and that sort of business. You know, it's innocent in that sense. It's a reversal to the gods of nature and the gods of nature, as such. And that course has its own liabilities as regards belief in God itself. In God himself, but as for the white Wiccan, I know the chief Wiccan in Long Island. She's a very respectable lady, and she holds classes teaching people how to be how to enter Wicca, white Wicca. They will have nothing to do with any other form of it at all. But that's not what we're talking about, really. It's a nature worship, and a lot of people are in it. Many, many who are in it because of disillusionment with religion, Judaism, Christianity, Catholicism,
+
+[01:06:01] Art Bell:  
+Yes.
+
+[01:06:02] Malachi Martin:  
+Presbyterianism, you know what I mean? They've had it up to there, as we say, with a form of religion. Therefore, they find this consoling, and they love animals, and therefore, they never have sacrifices of little animals, dogs, or cats, or birds, or horses, or anything like that. It's a nature worship, and it's see. If we use the word paganism, Art, it has connotations for the ear that are sort of bad. You know, these are what the ancient Romans and ancient Greeks and all those people practiced.
 
 [01:06:35] Art Bell:  
 Is it as dangerous for one's soul as even the darker forms of Wicca?
@@ -830,7 +842,13 @@ And that means that you're under attack. That means that they want also to affec
 And you know that person when you're in their presence.
 
 [01:18:17] Malachi Martin:  
-Exactly. They don't make you horse laugh every moment of the day. Sure. They do give you this, and when they leave, it goes with them, and you don't want them to go. It's a it's you know you can see and it's the simplest people have it.
+Exactly. They don't make you horse laugh every moment of the day.
+
+[01:18:21] Art Bell:  
+Sure.
+
+[01:18:22] Malachi Martin:  
+They do give you this, and when they leave, it goes with them, and you don't want them to go. It's a it's you know you can see and it's the simplest people have it.
 
 [01:18:30] Art Bell:  
 And the opposite is true as well. When you are in the presence of a perfectly possessed person, you know it. You don't wonder about it. You know it.
@@ -901,11 +919,23 @@ All right, let us go to the lines on my special line. You're on the air with Fat
 [01:29:03] Caller 1:  
 Good morning, and thank you for taking my call.
 
+[01:29:05] Malachi Martin:  
+Good morning.
+
 [01:29:06] Art Bell:  
-Oh, you're going to have to speak up. I can barely hear you. Where are you? Barely hear.
+Oh, you're going to have to speak up. I can barely hear you. Where are you?
+
+[01:29:09] Malachi Martin:  
+Barely hear.
 
 [01:29:09] Caller 1:  
-Oh, okay. I'm in Seattle, Washington.
+Oh, okay.
+
+[01:29:10] Malachi Martin:  
+Oh, now I hear.
+
+[01:29:10] Caller 1:  
+I'm in Seattle, Washington.
 
 [01:29:12] Art Bell:  
 Yes.
@@ -932,7 +962,13 @@ Well, that's not exactly the picture of things. The essence of it. It would take
 Oh, you are the first person I have ever heard say that.
 
 [01:32:17] Malachi Martin:  
-They are fulfilling his will now. There's this about it, that God is infinitely patient because He's God, and He has an individual knowledge of each person's soul and being. He knows my every thought, and He knows the marrow of my bones. And the point is that He measures His graces to suit what I need. But there is no way on earth. If I practice Love of my neighbor and love of myself too. I don't mutilate myself. I don't desecrate my body, desecrate my soul, with evil or my body with excess. And I do my duty, and I live a normally good life. There is no way on earth that God would even dream of punishing me with hellfire. No way at all. So, but that's really I've cut it down to the essentials, ma'am. Yes. That's the essentials of it. This God is is love.
+They are fulfilling his will now. There's this about it, that God is infinitely patient because He's God, and He has an individual knowledge of each person's soul and being. He knows my every thought, and He knows the marrow of my bones. And the point is that He measures His graces to suit what I need. But there is no way on earth. If I practice Love of my neighbor and love of myself too. I don't mutilate myself. I don't desecrate my body, desecrate my soul, with evil or my body with excess. And I do my duty, and I live a normally good life. There is no way on earth that God would even dream of punishing me with hellfire. No way at all. So, but that's really I've cut it down to the essentials, ma'am.
+
+[01:33:21] Caller 1:  
+Yes.
+
+[01:33:21] Malachi Martin:  
+But that's the essentials of it. This God is is love.
 
 [01:33:28] Art Bell:  
 Well, I hope that helps you. Obviously, it's an answer you've never received before.
@@ -1073,7 +1109,13 @@ Would it be better if the church went back to the old traditions?
 Yes, but I think now, but that's impossible. They can't go back, unfortunately. What will happen will be some new form. But unfortunately, I say unfortunately because you can see my prejudice there. They, it would be better, but they can't. They've gone so far.
 
 [01:38:33] Caller 3:  
-Yeah. Okay, because at one time I was a Catholic. Mm. Matter of fact, with my religion, I pull some of my favorite saints into it too. Because, as you know, with Wicca, we encompass a lot of different religions.
+Yeah. Okay, because at one time I was a Catholic.
+
+[01:38:37] Malachi Martin:  
+Mm-hmm.
+
+[01:38:38] Caller 3:  
+Matter of fact, with my religion, I pull some of my favorite saints into it too. Because, as you know, with Wicca, we encompass a lot of different religions.
 
 [01:38:47] Malachi Martin:  
 I know you do. I know you do.
@@ -2051,7 +2093,13 @@ Listen, I've tried to get through to Father Malachi many times. I have many ques
 Yes.
 
 [02:19:43] Caller 11 (Keith):  
-I am not a bad person. I teach my son right from wrong. But I have many questions. Number one, I have a mentally retarded brother. Yes. Who has no understanding of right and wrong? Who has no understanding of God and evil? Where is his place in immortality?
+I am not a bad person. I teach my son right from wrong. But I have many questions. Number one, I have a mentally retarded brother,
+
+[02:19:54] Malachi Martin:  
+Yes.
+
+[02:19:55] Caller 11 (Keith):  
+who has no understanding of right and wrong, who has no understanding of God and evil. Where is his place in immortality?
 
 [02:20:05] Malachi Martin:  
 Where is his place?
@@ -2093,7 +2141,13 @@ And you would not believe the horrors we see coming in with young children that 
 I can believe it.
 
 [02:21:16] Caller 11 (Keith):  
-I mean, I actually saw a two-year-old that the father had taken the child and actually broken its back over its knee. My God. You know how do you explain that? I mean,
+I mean, I actually saw a two-year-old that the father had taken the child and actually broken its back over its knee.
+
+[02:21:24] Art Bell:  
+My God.
+
+[02:21:25] Caller 11 (Keith):  
+You know, how do you explain that? I mean,
 
 [02:21:27] Malachi Martin:  
 Well, you don't. There's a thing called evil. There's a thing called evil in this world, and evil runs rampant in certain families, and the suffering and the pain and the horrible experiences trust on the weak and the helpless. It has only served always to drive me into the arms of my Lord, Jesus, and God. I know it exists, and I want to escape it, and I hope never to indulge in it or fall into it. And I hope to cure people practicing it, but that it's there is a fact of life. That's the world. There is a long story behind that, a long, long cosmic story, which you know probably as well as I could explain it. But it's the existence of evil.
@@ -2231,7 +2285,13 @@ No, no, no, no, no. We won't be missing you. We're going to make sure that you c
 So everything down here doesn't count.
 
 [02:25:40] Malachi Martin:  
-Well, it does count because it's down here that I work out my salvation. It counts. Oh yes, it counts. My goodness, and that's one of the. If I could say it, I don't want to be trumpeting this as triumphantly or invidiously, but one of the biggest differences between the early Protestants, at least, and Catholics was this: that, as you know, Luther, for instance, will say that you can do nothing to save yourself; you're justified by faith alone. Whereas Catholics have always said, "No, no, you merit. You can merit punishment. You can merit heaven, and similarly, I must tell you, sir, that if I were in your place in the surgical ward, I would have a little baby family of about 3,000 already that I would have baptized with water, or at least baptized somewhere or other, and that I would have prayed to that their sufferings would be united with the sufferings of my Lord Jesus, because that's where I can save souls.
+Well, it does count because it's down here that I work out my salvation.
+
+[02:25:44] Caller 11 (Keith):  
+Mm-hmm.
+
+[02:25:45] Malachi Martin:  
+It counts. Oh yes, it counts. My goodness, and that's one of the. If I could say it, I don't want to be trumpeting this as triumphantly or invidiously, but one of the biggest differences between the early Protestants, at least, and Catholics was this: that, as you know, Luther, for instance, will say that you can do nothing to save yourself; you're justified by faith alone. Whereas Catholics have always said, "No, no, you merit. You can merit punishment. You can merit heaven, and similarly, I must tell you, sir, that if I were in your place in the surgical ward, I would have a little baby family of about 3,000 already that I would have baptized with water, or at least baptized somewhere or other, and that I would have prayed to that their sufferings would be united with the sufferings of my Lord Jesus, because that's where I can save souls.
 
 [02:26:41] Art Bell:  
 Well, I'm curious about something, caller. You advertised yourself as an atheist when you first called.

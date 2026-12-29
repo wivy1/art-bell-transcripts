@@ -1205,7 +1205,19 @@ Very nice. Okay, so they found that that actually took place, but then they took
 Gotcha.
 
 [01:53:01] Donna Good Higbee:  
-And the actual Schumann resonance jumped to the level of the man and locked in. Really. So we influence the earth; the earth influences us. It's a two-way street.
+And the actual Schumann resonance jumped to the level of the man and locked in.
+
+[01:53:06] Art Bell:  
+Really.
+
+[01:53:06] Donna Good Higbee:  
+So we influence the earth; the earth influences us.
+
+[01:53:09] Art Bell:  
+Influences us.
+
+[01:53:11] Donna Good Higbee:  
+It's a two-way street.
 
 [01:53:12] Art Bell:  
 But what's the interesting here is, you know, it's very interesting. You point out that the man was able to actually change his frequency. Fine, but if the Schumann resonance frequency changes and goes above a certain bar, then the thinking of the entire world could be suddenly modified. Could it?

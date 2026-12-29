@@ -507,10 +507,10 @@ Wouldn't surprise me.
 I mean, the CIA, the 60 Minutes did a big story way back when that the CIA was supplying those things to the Afghani freedom fighters when they were taking on the Soviets. I mean, you got to imagine there was a few of those things left around after it was all over.
 
 [00:53:18] Art Bell:  
-Stinger missiles. Yeah, that's right. They were left with many of them, and you could be absolutely right. It could have been that kind of threat.
+Stinger missiles. Yeah, that's right. They were left with many of them, and you could be absolutely right. It could have been that kind of threat. Sure.
 
 [00:53:25] Caller 6 (Greg):  
-Sure. And they got heads up on that, and then they just decided to turn that plane to get it out of the possible target range of a Stinger.
+And they got a heads up on that, and then they just decided to turn that plane to get it out of the possible target range of a Stinger.
 
 [00:53:33] Art Bell:  
 Makes sense to me.
@@ -1646,13 +1646,25 @@ Art, it is. I've been down to as close as I can get, Art. I got to tell you, you
 I know. I listen. I appreciate your call. I saw exactly what you're describing. One of the reporters from Fox got escorted in just very nearly Ground Zero, and they took video of blocks in either direction, and it was un-blanking-believable. It was just not. It was surreal. The damage was so comprehensive, so awful. It was absolutely surreal. God, it was incredible. That that almost brought me there. This whole thing over the voting in the aircraft to do with those very very very brave patriotic Americans did in that aircraft that got me pretty close. I tend to internalize things and I don't cry very frequently about anything. On my international line, you're on the air. Hello. Well, we lost you. That's too bad. East of the Rockies, you're on the air. Hello.
 
 [02:19:50] Caller 22 (Sarah):  
-Hi, Art. Hello. Okay, this is Sarah from Houston.
+Hi, Art.
+
+[02:19:50] Art Bell:  
+Hello.
+
+[02:19:51] Caller 22 (Sarah):  
+Okay, this is Sarah from Houston.
 
 [02:19:52] Art Bell:  
 Hi, Sarah.
 
 [02:19:54] Caller 22 (Sarah):  
-I'm actually part Arab American. I'm part Syrian. Okay. And I was just looking at some pictures on my wall, and actually I'm half Syrian, half Mexican. And the funny part is, is that one of the first callers from I think it was Yuba City.
+I'm actually part Arab American. I'm part Syrian.
+
+[02:19:58] Art Bell:  
+Okay.
+
+[02:19:58] Caller 22 (Sarah):  
+And, um, and I was just looking at some pictures on my wall, and actually I'm half Syrian, half Mexican. And the funny part is, is that one of the first callers from I think it was Yuba City.
 
 [02:20:09] Art Bell:  
 Yes.

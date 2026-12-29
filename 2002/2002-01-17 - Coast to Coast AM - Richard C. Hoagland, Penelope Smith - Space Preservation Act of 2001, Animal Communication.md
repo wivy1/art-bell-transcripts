@@ -411,7 +411,13 @@ And there is a definite CYA operation in terms of classifying things under natio
 Sure.
 
 [00:25:59] Richard C. Hoagland:  
-Whenever bureaucracy now doesn't want to be embarrassed, it puts a classified stamp on something. Therefore, no one can get at it. That's right. So you have this runaway, and you know, Steve Bassett has talked about this at great length on your show that we need to redo, or reassess, or rethink the national security state that we got into back in 1947, because with the Cold War over and the threats of a totally different nature, these kinds of public policy issues need to be publicly discussed. Now, suppose we are confronting this huge change of the physics of the solar system that is adversely going to affect us here on Earth. How long can you keep it secret? You know, at some point, you know the mainstream is going to get wind of it. And as I said before, when they find that government has lied to them, look at the Enron.
+Whenever bureaucracy now doesn't want to be embarrassed, it puts a classified stamp on something. Therefore, no one can get at it.
+
+[00:26:06] Art Bell:  
+That's right.
+
+[00:26:06] Richard C. Hoagland:  
+So you have this runaway, and you know, Steve Bassett has talked about this at great length on your show that we need to redo, or reassess, or rethink the national security state that we got into back in 1947, because with the Cold War over and the threats of a totally different nature, these kinds of public policy issues need to be publicly discussed. Now, suppose we are confronting this huge change of the physics of the solar system that is adversely going to affect us here on Earth. How long can you keep it secret? You know, at some point, you know the mainstream is going to get wind of it. And as I said before, when they find that government has lied to them, look at the Enron.
 
 [00:26:48] Art Bell:  
 Well, they already are.
@@ -1278,7 +1284,13 @@ And we have the world's premier animal communicator on tonight, Penelope Smith. 
 You would see a body that doesn't look so distinct as how we see it, and they aren't using only their sight to see you. They're perceiving your energy, your feelings, your smell, your touch, your taste, everything all together. So it's more of a complete sensing rather than. See, we're very visual. We're very focused visually, and while a cat has good vision for movement, doesn't have the same kind of vision we have. So they have a whole different energetic sense, and all animals are very tuned in energetically, so they can spot you by your energy.
 
 [01:39:27] Art Bell:  
-Now, is that true of dogs too? It is. So
+Now, is that true of dogs too?
+
+[01:39:29] Penelope Smith:  
+Mm-hmm.
+
+[01:39:29] Art Bell:  
+It is. So-
 
 [01:39:30] Penelope Smith:  
 Well, dogs have a different vision than cats, and dogs generally, except for the sight hounds, have very poor vision.

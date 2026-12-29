@@ -2264,10 +2264,16 @@ Yes, very much so.
 How do you compare what he went through to what you went through? And also, Art, do you expect to have him on as a guest in the future sometime?
 
 [02:37:56] Art Bell:  
-I can certainly go back to Travis if you think there's a need for it. We had his story told in great detail, not just with Travis, you'll recall, but with Travis's boss as well. I mean, that's a really well-witnessed case. Yes. But so, Whitley, yeah, go ahead on it
+I can certainly go back to Travis if you think there's a need for it. We had his story told in great detail, not just with Travis, you'll recall, but with Travis's boss as well. I mean, that's a really well-witnessed case.
 
-[02:38:15] Whitley Strieber:  
-First about the Travis Walton story. A, I've met Travis Walton, and I would stand by that as being an entirely true story. He is telling it as best he can.
+[02:38:11] Whitley Strieber:  
+Yes.
+
+[02:38:12] Art Bell:  
+But so, Whitley, yeah, go ahead, go ahead and comment on it.
+
+[02:38:13] Whitley Strieber:  
+What I would say first about the Travis Walton story. A, I've met Travis Walton, and I would stand by that as being an entirely true story. He is telling it as best he can.
 
 [02:38:27] Art Bell:  
 Yeah,

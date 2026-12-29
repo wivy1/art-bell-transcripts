@@ -1571,7 +1571,19 @@ Nevertheless, Michael,
 You know, we'll get a negative and someone's gonna look. The best I can say is that the better people than I saw them and they examined them. It's 30 years later. Does Meier still have them? I don't know, because I simply don't. That's not my area of expertise. Finding their negatives.
 
 [02:08:11] Art Bell:  
-Well, if people are involved in a big controversy with our friend there, you might as well go ahead and try to get some negatives. They must exist.
+Well, but you're-
+
+[02:08:11] Michael Horn:  
+If people want to dismiss it-
+
+[02:08:12] Art Bell:  
+You're involved in a big controversy with our friend there.
+
+[02:08:14] Michael Horn:  
+Yeah, well-
+
+[02:08:15] Art Bell:  
+You might as well go ahead and try to get some negatives. They must exist.
 
 [02:08:19] Michael Horn:  
 You know, I'll ask. I'm going to be there in May. I'll see if they have it.

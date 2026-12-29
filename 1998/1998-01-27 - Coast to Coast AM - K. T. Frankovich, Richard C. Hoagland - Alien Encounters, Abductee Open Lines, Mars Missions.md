@@ -44,10 +44,10 @@ I have questions about implantations. I'm not sure. I've thought perhaps, maybe 
 Kind of like the abduction in Lake County.
 
 [00:02:02] Caller 1:  
-I suppose that
+I suppose-
 
 [00:02:03] Art Bell:  
-Video. Yeah.
+That video, yeah.
 
 [00:02:04] Caller 1:  
 I don't know much about that, but in this dream, I was told that I was there was a little white man, about 3 foot tall, but he was sort of human. But I couldn't quite ever focus on him completely. Of all things, wearing a referee suit.
@@ -140,7 +140,13 @@ Sure.
 Take care. Can you imagine that?
 
 [00:04:56] Caller 2:  
-Morning, Art. Hi. I actually sent you a fax late last night. Wondering if you got it.
+Morning, Art.
+
+[00:04:57] Art Bell:  
+Hi.
+
+[00:04:58] Caller 2:  
+I, uh, I actually sent you a fax late last night. Wondering if you got it.
 
 [00:05:03] Art Bell:  
 Now consider that question.
@@ -278,7 +284,13 @@ Yes, I heard some AM 810 yesterday in the morning from when I was near Tokyo.
 Remarkable, absolutely remarkable. All right, my friend, thank you. And what is the next stop for you?
 
 [00:10:06] Caller 3 (Norm):  
-Next stop is Los Angeles. Los Angeles. That'll be Saturday.
+Next stop is Los Angeles.
+
+[00:10:08] Art Bell:  
+Los Angeles.
+
+[00:10:08] Caller 3 (Norm):  
+That'll be Saturday.
 
 [00:10:10] Art Bell:  
 I imagine you'll get down and kiss the ground after Kyoto.
@@ -431,7 +443,13 @@ Yes.
 And we started running and the next thing I knew I was this. This was a Sunday. I was standing in my grandmother's kitchen. Okay. This is hard to.
 
 [00:16:40] Art Bell:  
-I think you've got your radio on. That makes it really hard. You turn off your radio. Shut it off all the way. Yeah.
+I think you've got your radio on. That makes it really hard. You turn off your radio.
+
+[00:16:45] Caller 5 (Pete):  
+I shut it off all the way.
+
+[00:16:46] Art Bell:  
+Yeah.
 
 [00:16:46] Caller 5 (Pete):  
 Okay. I was standing. This is like on a Thursday. I'm standing in my grandmother's kitchen, and I started to realize she's standing there talking to me and going, "You've been a zombie for four days. What in the world is wrong with you?"
@@ -461,7 +479,13 @@ And virtually was not there. Was somewhere else. Remember?
 Yeah. Okay. So, anyhow, what had happened was we're standing there, and my grandmother's going off. I mean, you've been walking around this house for three days. There you are. You're not talking to nobody. What's going on with you? Da da da da da da. And I was like, well, you know, she goes, you come home the other night at six in the morning. You left your brother and your cousin somewhere up there. They couldn't find you. She goes, you come home covered. And she said I was covering like a silicone. From what my uncle told me, it was like a silicone oil.
 
 [00:17:56] Art Bell:  
-Ooh. Yeah, and it was like being slimed.
+Ooh.
+
+[00:17:57] Caller 5 (Pete):  
+Yeah, and it-
+
+[00:17:58] Art Bell:  
+Like being slimed.
 
 [00:17:59] Caller 5 (Pete):  
 Yeah, it was something like that, I guess. I don't remember any of that because I wasn't remembering anything. I just know that she said she took, she had to strip me down, shawl me down. Now the weird thing about it was, a couple days later, I started to get a little pain in my chest.
@@ -677,10 +701,10 @@ Would you call them fingers or?
 Fingers. Yes. Well, I would say five fingers and one thumb. The hand looked very much like the hand of an orangutan. Do you know how the long fingers are?
 
 [00:31:07] Art Bell:  
-Of course, yes.
+Of course, yes. Of course.
 
 [00:31:08] K. T. Frankovich:  
-Of course. Okay. What fascinated me immediately was in your apes and your primates, the thumb is located in a different position than the human.
+Okay. What fascinated me immediately was in your apes and your primates, the thumb is located in a different position than the human.
 
 [00:31:18] Art Bell:  
 Yes.
