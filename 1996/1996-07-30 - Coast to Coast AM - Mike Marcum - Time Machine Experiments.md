@@ -1246,7 +1246,13 @@ Never thought about it. So
 Basically, oh well, I take that back. I kind of have, but I just figured, well, damn, I am, and not not.
 
 [00:40:14] Art Bell:  
-Case or oss or oss. Yeah. Uh huh. All right, Mike, hold on because the phones here are going nuts. The people remember you, obviously. They want to talk to you. Stay right where you are, and we'll be back to you after the news. All right?
+Que sera, sera.
+
+[00:40:16] Mike Marcum:  
+Yeah.
+
+[00:40:16] Art Bell:  
+Uh huh. All right, Mike, hold on because the phones here are going nuts. The people remember you, obviously. They want to talk to you. Stay right where you are, and we'll be back to you after the news. All right?
 
 [00:40:27] Mike Marcum:  
 Okay.

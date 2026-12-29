@@ -136,7 +136,19 @@ I have a couple questions though for you, Art.
 Sure.
 
 [00:32:31] Caller 2 (Ted):  
-One question: I know you were a long-term Nevada resident, and my wife and I have gone out there on vacation many times. We even stayed a couple times in Pahrump. I'm curious about all the nuclear tests they did for many years north of Las Vegas. Remember the explosions used to do in-ground?
+One question: I know you were a long-term Nevada resident, and my wife and I have gone out there on vacation many times. We even stayed a couple times in Pahrump. I'm curious about all the nuclear tests they did for many years north of Las Vegas.
+
+[00:32:46] Art Bell:  
+Mm-hmm.
+
+[00:32:46] Caller 2 (Ted):  
+Remember the
+
+[00:32:47] Art Bell:  
+Of course.
+
+[00:32:48] Caller 2 (Ted):  
+explosions used to do in-ground and above ground?
 
 [00:32:50] Art Bell:  
 Do I remember, sir? I was on KDWN in Las Vegas, and I used to announce the countdown to when they'd light one off, and our building would shake, and you know, we'd warn everybody to get off, you know, difficult places and off high ledges and buildings and all of that. So, do I remember? Yes, very well.
@@ -768,10 +780,16 @@ Got us into it. But if you remember back,
 And then we're going to be back. I mean, if we do leave under whatever circumstances we leave, inevitably we're going to be back, and we're going to be fighting Iran with perhaps Iraq as its ally.
 
 [01:45:30] Caller 6 (Bruce):  
-Exactly. Yeah, and we got a beachhead there. Why leave it?
+Exact-
+
+[01:45:30] Art Bell:  
+And so-
+
+[01:45:31] Caller 6 (Bruce):  
+Yeah, and we got a beachhead there. Why leave it?
 
 [01:45:35] Art Bell:  
-I really agree with this, and I wonder if not that we have referendum. America doesn't have referendums on things like this, but if we did, and the American people were actually forced to really think about this, how do you think? How do you think they would vote?
+I really agree with this, and I wonder if- not that we have referen- America doesn't have referendums on things like this, but if we did, and the American people were actually forced to really think about this, how do you think? How do you think they would vote?
 
 [01:45:53] Caller 6 (Bruce):  
 I think they would vote to stay and win. The problem is they want it done yesterday. That's not how the real world works. If you want to become a doctor, you have to go through years and years of medical school and training. You just don't do it overnight. They want the war to be three months. We win, come home, and that's the end of it. It doesn't work that way. It does not work that way.

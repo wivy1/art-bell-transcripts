@@ -317,7 +317,13 @@ Well, we haven't had that situation. We just can't do it. We have a great respon
 Of course.
 
 [00:40:24] Brian Shock:  
-And the authorities might even want to investigate some of our earlier patients. Perhaps try to autopsy them. In fact, something like that almost happened a few years ago.
+And the authorities might even want to investigate some of our earlier patients. Perhaps try to autopsy them.
+
+[00:40:32] Art Bell:  
+Uh-huh.
+
+[00:40:32] Brian Shock:  
+In fact, something like that almost happened a few years ago.
 
 [00:40:36] Art Bell:  
 Can you tell that story?
@@ -698,7 +704,13 @@ All right. Here's something to consider. Somebody faxes this, Barry in Arizona. 
 Well, it's an interesting question. I don't. I really don't have any sense of that happening because, as I said, bringing someone out of cryonic suspension is a real trick, a real technological trick, and we're just not going to make that jump without all the intermediate steps. Among those intermediate steps will probably be technologies that can deal with any sort of bacteria or virus that we have today.
 
 [01:16:26] Art Bell:  
-All right. Let's. You know, it's one thing we haven't really talked about, and that is what I keep calling reanimation. Has there ever been a reanimation, or how close have we come? What have we actually done, other than the story I told you about the lady?
+All right. Let's. You know, it's one thing we haven't really talked about, and that is what I keep calling reanimation.
+
+[01:16:33] Brian Shock:  
+Mm-hmm.
+
+[01:16:35] Art Bell:  
+Has there ever been a reanimation, or how close have we come? What have we actually done, other than the story I told you about the lady?
 
 [01:16:45] Brian Shock:  
 Right. Well, okay. Here's what the research has done so far. It is possible to take animals and people down very near to the freezing point and revive them without any serious damage.

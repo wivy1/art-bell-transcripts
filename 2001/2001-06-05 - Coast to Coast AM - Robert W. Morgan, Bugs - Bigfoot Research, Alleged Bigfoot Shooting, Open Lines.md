@@ -1951,7 +1951,13 @@ Okay. There we go, Robert. Yeah. All right. So then we're left with. I'm really 
 Yeah. Well, I, you know, I can't blame him with that. But, I, you know, his reactions and everything else shows a lot of humanity was brought out in this guy. And he realizes what he's done, and he's really, really sorry for it.
 
 [01:58:43] Art Bell:  
-And I believe he's exactly who he sounds like he is. Yeah. I. Simple as that. Simple as that. I've thought it all these years, and I think it even more so now.
+And I believe he's exactly who he sounds like he is.
+
+[01:58:46] Robert W. Morgan:  
+Yeah, I agree with you.
+
+[01:58:47] Art Bell:  
+Simple as that. Simple as that. I've thought it all these years, and I think it even more so now.
 
 [01:58:51] Robert W. Morgan:  
 But God, you know, if we could get out there and get these bones before they're totally dissolved and the rodentia gets to them and everything like that.
@@ -2014,7 +2020,13 @@ Yes,
 Or it could be from the family that's left. If there was more of a family, he seems to think that there's more of them out there. With what you know about Bigfoot, would it have that kind of memory, or would it act instinctually, or some something in between? And that says a lot about what Bigfoot is and isn't.
 
 [02:01:57] Robert W. Morgan:  
-No, I think they're extremely intelligent. I have had them. I've had them are give me gifts when they happen to have seen me stop. One time I stopped. This is an example. One time I stopped in the middle of the woods with a young boy that was with us, and he was just fiddling around, and he had found a dead turkey. So you know, a wild turkey. So I knelt beside the kid and I showed him the turkey feathers and this and that and the like. When we got back to camp, and after that, we were always given gifts of turkey feathers that would be inserted into the ground a good inch to an inch and a half. This is reaching out, you know. This is saying, oh wow, you guys are interested in that. Here, let me show you. Here, let me give you a gift. Now, now this doesn't come from some animal.
+No, I think they're extremely intelligent. I have had them. I've had them are give me gifts when they happen to have seen me stop. One time I stopped. This is an example. One time I stopped in the middle of the woods with a young boy that was with us, and he was just fiddling around, and he had found a dead turkey. So you know, a wild turkey. So I knelt beside the kid and I showed him the turkey feathers and this and that and the like. When we got back to camp, and after that, we were always given gifts of turkey feathers that would be inserted into the ground a good inch to an inch and a half.
+
+[02:02:33] Art Bell:  
+Hmm.
+
+[02:02:34] Robert W. Morgan:  
+This is reaching out, you know. This is saying, oh wow, you guys are interested in that. Here, let me show you. Here, let me give you a gift. Now, now this doesn't come from some animal.
 
 [02:02:44] Art Bell:  
 No, no, no.

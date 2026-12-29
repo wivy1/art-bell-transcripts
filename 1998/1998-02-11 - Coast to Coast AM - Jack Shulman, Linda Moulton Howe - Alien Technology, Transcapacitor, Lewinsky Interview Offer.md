@@ -389,7 +389,7 @@ With the atomic bombs that you guys have been talking about, I heard ex Presiden
 Whether or not he considers it a good idea, our president just authorized it.
 
 [00:37:01] Caller 8 (Frenchy):  
-You know why? You know why not?
+You know why? You know why, Art?
 
 [00:37:05] Art Bell:  
 Because he thinks they're going to use biologicals against us, and if they do, then I too would be in favor of nukes.

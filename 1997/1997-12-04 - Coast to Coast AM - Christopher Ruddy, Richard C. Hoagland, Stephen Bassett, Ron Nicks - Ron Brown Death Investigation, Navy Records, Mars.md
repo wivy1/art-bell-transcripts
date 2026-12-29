@@ -1315,16 +1315,34 @@ Well, you know, if you kind of look at it, what I mean by looking at it abstract
 Indeed.
 
 [02:32:25] Ron Nicks:  
-Okay. So the question is, well, where do we have red stuff here, and what is it? Well, our Triassic or Mesozoic red beds, at times when this land was much more lush and wet than it is now, at least in the desert Southwest. Golly, there they are. Like I said, that's the abstracting, as opposed to getting down to the nitty gritty and discussing some particular detail of the chemistry of a particular rock. I approach it from a little different angle, and in general, that's an example of the way I look at these things. In my looking, I have come a path of more and more and more being convinced that I'm looking at something for which I have no natural analog,
+Okay. So the question is, well, where do we have red stuff here, and what is it? Well, our Triassic or Mesozoic red beds, at times when this land was much more lush and wet than it is now, at least in the desert Southwest. Golly, there they are. Like I said, that's the abstracting, as opposed to getting down to the nitty gritty and discussing some particular detail of the chemistry of a particular rock. I approach it from a little different angle, and in general, that's an example of the way I look at these things. In my looking, I have come a path of more and more and more being convinced that I'm looking at something for which I have no natural analog here, Art. Um, uh-
 
 [02:33:12] Art Bell:  
-Your honor.
+Now-
 
 [02:33:13] Ron Nicks:  
 No physical analog.
 
 [02:33:14] Art Bell:  
-No. You're looking at again the raw data, not the enhanced both stuff that Richard does. Both. Both. All right. But mainly coming to your conclusions based on the raw data, or at least the ones that you're willing to put your name to.
+Now, you're looking at, again, the raw data, not-
+
+[02:33:17] Ron Nicks:  
+Yes.
+
+[02:33:17] Art Bell:  
+Not the enhanced-
+
+[02:33:18] Ron Nicks:  
+Both.
+
+[02:33:19] Art Bell:  
+Stuff that Richard does.
+
+[02:33:20] Ron Nicks:  
+Both.
+
+[02:33:21] Art Bell:  
+Both. All right. But mainly coming to your conclusions based on the raw data, or at least the ones that you're willing to put your name to.
 
 [02:33:31] Ron Nicks:  
 That's correct. If I see something that Richard has done that looks like a cheap whiz, I will go back and look at the raw data and see if I can see a hint of that in the raw data to see that well, okay, it's only amplified here or it's brighter or the edges sharper or whatever in what he's done, but I can still see this thing in the raw data. That's the type of a test I do on it. You know, maybe it's been emphasized by some high-resolution program or whatever. I still want to go back to the raw data, the raw image, if you will. And from that point, if I can see it in that and I can see it in what Richard's done, I say to myself, well, he hasn't added it to it. He hasn't done anything. It's there, but he's whatever he's done is enhance what I can still see in the raw data.

@@ -197,7 +197,13 @@ I understand, and that's really what counts in the end. You've got to be able to
 And that's kind of where I'm at, and that's what gets me in some trouble too.
 
 [00:17:43] Art Bell:  
-Yeah, I understand. So anyway, what day in March was it that all of this began to manifest itself over the Phoenix skies, Arizona? Really?
+Yeah, I understand. So anyway, what day in March was it that all of this began to manifest itself over the Phoenix skies?
+
+[00:17:54] Frances Emma Barwood:  
+Well-
+
+[00:17:54] Art Bell:  
+Arizona, really.
 
 [00:17:55] Frances Emma Barwood:  
 First of all, let me tell you that I did not see it, and I'm so upset with myself because I was in a meeting, but apparently it was on March 13th. It was a Thursday, and apparently it was somewhere between 8:30 and 9:30. And I saw it when I got home. I got home about 20 minutes to 10, and at the 10 o'clock news, they had it on all of the news channels with the videos.
@@ -3032,7 +3038,13 @@ UFO encounter. Yeah.
 Oh, really?
 
 [03:00:10] Caller 28 (Bob):  
-Mm-hmm. They were also showing clips from Close Encounters of the Third Kind.
+Mm-hmm.
+
+[03:00:11] Art Bell:  
+The-
+
+[03:00:11] Caller 28 (Bob):  
+And they were also showing clips from Close Encounters from the Third Kind.
 
 [03:00:15] Art Bell:  
 Really?
@@ -3197,7 +3209,7 @@ Holy cow!
 It was hovering over a major U.S. city. Phoenix is a major U.S. city by any measure, and this poor city council lady, all she did was go to the city council and ask that there be some sort of investigation, and you know the usual has happened to her.
 
 [03:09:02] Caller 30 (Morris):  
-Right. Huh. So now, see, that amazes me because if as many people supposedly has seen has seen this, excuse me, and have the proof-
+Right. Huh. So now, see, that amazes me because if as many people supposedly has seen has seen this, excuse me, and has a proof-
 
 [03:09:13] Art Bell:  
 Mm-hmm. Oh yeah, it's been on.

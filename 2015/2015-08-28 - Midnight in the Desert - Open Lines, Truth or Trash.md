@@ -3773,7 +3773,13 @@ And everyone here who is not a Time Traveler, please sign up. It will cost you Â
 All right, thank you. It's very kind, Richard. Now your story.
 
 [02:10:15] Caller 48 (Richard):  
-Well, Art, here's the story. Until I was 14, I did not realise that my parents weren't my parents. They were my grandparents. So, a lot of your people won't know who this person even is, but back in the day, I was terrified by a guy called Frankenstein in the old black and white movies, and a guy called Boris Karloff. So I used to go to England from Northern Ireland, and I used to go to England, and I used to see a man who I thought was my brother, but he wasn't my brother. He was actually my father. I didn't realise this, but my father had been a stage hypnotist. And one day he said to me, "Let's go. We're going to go and have lunch with a man, and his name is Bill Pratt, and we're going to go and have lunch with him."
+Well, Art, here's the story. Until I was 14, I did not realise that my parents weren't my parents. They were my grandparents. So, a lot of your people won't know who this person even is, but back in the day, I was terrified by a guy called Frankenstein in the old black and white movies, and a guy called Boris Karloff.
+
+[02:10:45] Art Bell:  
+Mm-hmm.
+
+[02:10:47] Caller 48 (Richard):  
+So I used to go to England from Northern Ireland, and I used to go to England, and I used to see a man who I thought was my brother, but he wasn't my brother. He was actually my father. I didn't realise this, but my father had been a stage hypnotist. And one day he said to me, "Let's go. We're going to go and have lunch with a man, and his name is Bill Pratt, and we're going to go and have lunch with him."
 
 [02:11:15] Art Bell:  
 Mm-hmm.

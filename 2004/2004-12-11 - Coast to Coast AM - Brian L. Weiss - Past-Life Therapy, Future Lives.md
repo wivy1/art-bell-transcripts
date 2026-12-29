@@ -1204,7 +1204,13 @@ And vastly reduced, and it seems that, but people were happy. Now, people could 
 Desert museums.
 
 [01:58:14] Brian L. Weiss:  
-Yeah, they had to remember what deserts are, so they had museums of deserts. So much more detail in the book, but I'm just -
+Yeah, they had to remember
+
+[01:58:16] Art Bell:  
+Wow.
+
+[01:58:16] Brian L. Weiss:  
+what deserts are, so they had museums of deserts. So much more detail in the book, but I'm just -
 
 [01:58:23] Art Bell:  
 That would imply, I guess, man's control of the elements, huh?

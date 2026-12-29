@@ -206,13 +206,19 @@ Well, no, of course I've heard of them, but I mean, no, no.
 They are- the Basque are very well known in your state. In fact, the university up there of Nevada at Reno has a huge section on the Basque.
 
 [00:07:36] Art Bell:  
-I bet. Yeah. Well, so he took it home. It's not that weird. I mean, it was burning.
+I bet. Yeah. Well, so he took it home.
+
+[00:07:40] Mel Waters:  
+He took-
+
+[00:07:40] Art Bell:  
+It's not that weird. I mean, it was burning.
 
 [00:07:42] Mel Waters:  
-Yeah.
+Yeah, and he-
 
 [00:07:42] Art Bell:  
-And now ice burning is weird.
+Now ice burning is weird.
 
 [00:07:44] Mel Waters:  
 Yeah. Yes. And he just he took this home and set it in his wood stove and it kept him toasty warm throughout the winter.
@@ -1738,7 +1744,13 @@ You swing your binoculars, and there's nothing there, and it will track it, and 
 Ditto, I think, for cats.
 
 [01:39:56] Edward A. Dames:  
-Probably. Yeah, but a bird is it has to react pretty fast. Very quickly. Cats have to react quickly because they catch birds.
+Probably. Yeah, but a bird is it has to react pretty fast.
+
+[01:40:00] Art Bell:  
+Very quickly.
+
+[01:40:00] Edward A. Dames:  
+Cats have to react quickly because they catch birds.
 
 [01:40:02] Art Bell:  
 That's right. Yes, that's right. But you'll see cats frequently, you know, chase briefly something imaginary, and there's nothing at all to have caused that motion. There's nothing that the human saw that moved quickly at all, but the cat saw it, and I've seen that a million times with cats because I've got them.

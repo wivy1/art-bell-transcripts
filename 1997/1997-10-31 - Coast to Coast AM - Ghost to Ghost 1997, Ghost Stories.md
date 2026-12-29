@@ -13,10 +13,10 @@ From the high desert in the Great American Southwest, I bid you once again good 
 Yeah, I'm in Cave Junction, Oregon.
 
 [00:15:37] Art Bell:  
-Cave Junction, Oregon.
+Cave Junction, Oregon. All right.
 
-[00:15:38] Caller 1:  
-Right. Yeah. My mother was a faith healer, and I've seen a lot of things over the years. I'm years old. That they don't scare me anymore, but I've had several of them happen. One of them that really sticks out in my mind several years ago when my would-be wife and I were together. We were at my mother's house sleeping on the floor, and I woke up about 3 o'clock in the morning, and I seen this mist at the end of the bed, and it was a great mist. And so I lit up a cigarette, and I'm watching it, and it's moving back and forth, and it looked like the Grim Reapers would look like. And my wife woke up, seen it, hollered, and it went away. A week later, she come become very ill, and we took her to the doctor. They said it was an inflamed ovary. I took her home. We took her back again in another week, and they said it was stomach flu. And finally, something just told me to take her to another doctor, and her appendix broke had been broke for two weeks, and she almost died.
+[00:15:39] Caller 1:  
+Yeah. My mother was a faith healer, and I've seen a lot of things over the years. I'm 46 years old, and they don't scare me anymore, but I've had several of them happen. One of them that really sticks out in my mind several years ago when my would-be wife and I were together. We were at my mother's house sleeping on the floor, and I woke up about 3 o'clock in the morning, and I seen this mist at the end of the bed, and it was a great mist. And so I lit up a cigarette, and I'm watching it, and it's moving back and forth, and it looked like the Grim Reapers would look like. And my wife woke up, seen it, hollered, and it went away. A week later, she come become very ill, and we took her to the doctor. They said it was an inflamed ovary. I took her home. We took her back again in another week, and they said it was stomach flu. And finally, something just told me to take her to another doctor, and her appendix broke had been broke for two weeks, and she almost died.
 
 [00:16:39] Art Bell:  
 Oh, that's much too long. Two weeks is much too long.
@@ -1522,10 +1522,10 @@ Anybody out there ever try to make a deal with the devil? I've already talked to
 Good morning, Art. This is Mike. I'm calling from L.A. I used to live up in the Truckee area. That's near Donner Pass, where the cannibals were.
 
 [02:34:45] Art Bell:  
-Oh yes. Well, you know, when you say cannibals, be kind, because of course they were not cannibals by choice. Right.
+Oh yes. Well, you know, when you say cannibals, be kind, because of course they were not cannibals by choice.
 
 [02:34:54] Caller 17 (Mike):  
-They were nice cannibals.
+Right. They were nice cannibals.
 
 [02:34:55] Art Bell:  
 Well, they were cannibals without any other choice. You know, we dealt with that one night. If you were stranded, if you were going to die, and the only choice was to eat or not eat, what would you do?
@@ -1606,9 +1606,21 @@ You're in Taiwan. Oh, no kidding.
 Yes. Town by the name of Kaohsiung.
 
 [02:39:23] Art Bell:  
-Kaohsiung. Kaohsiung, Taiwan. Where is that with respect to Taipei? Yes.
+Kaohsiung.
 
-[02:39:29] Caller 18 (Bill):  
+[02:39:23] Caller 18 (Bill):  
+Taiwan.
+
+[02:39:24] Art Bell:  
+Kaohsiung, Taiwan. Where is that with respect to-
+
+[02:39:28] Caller 18 (Bill):  
+Taipei?
+
+[02:39:29] Art Bell:  
+Yes.
+
+[02:39:30] Caller 18 (Bill):  
 It's south.
 
 [02:39:32] Art Bell:  
@@ -2020,7 +2032,13 @@ Right. That'd be all right. It's that would be better to think. It's getting stu
 That's right. Yeah, who wouldn't? That would be awful. I've got two ghost stories. My first one.
 
 [03:16:34] Art Bell:  
-Well, I can only allow one. Your best. That's fine. Yeah.
+Well, I can only allow one. Your best.
+
+[03:16:36] Caller 23:  
+That's fine. Yeah.
+
+[03:16:37] Art Bell:  
+Your best.
 
 [03:16:37] Caller 23:  
 All right. I can shorten this one.
@@ -2305,7 +2323,13 @@ Correct.
 It's like a telephone number. It's got letters and numbers.
 
 [03:42:11] Art Bell:  
-Right. It is unique. There is none other to match it in the world, like a fingerprint. Yes.
+Right. It is unique. There is none other to match it in the world, like a fingerprint.
+
+[03:42:14] Caller 27:  
+Right.
+
+[03:42:15] Art Bell:  
+Yes.
 
 [03:42:16] Caller 27:  
 Exactly. Now, one of the things that oh, probably every ham goes through every ham's mind at some point is that somebody might, and they always call it bootlegging. Somebody might bootleg his call sign.

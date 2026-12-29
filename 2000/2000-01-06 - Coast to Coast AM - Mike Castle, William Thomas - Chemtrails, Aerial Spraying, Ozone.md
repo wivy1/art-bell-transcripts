@@ -556,7 +556,7 @@ Okay, Mike. Hold on. Mike Castle is my guest. He's well qualified to speak upon 
 All right, we are in search of an aircraft that will go up to altitude. Probably a Learjet, and that would be ideal because you could get to the location fairly quickly. But there are other aircraft that could get to altitude, and we're looking to actually put together a mission to get some of this stuff, whatever in the hell it is, at altitude and analyze it and find out what it is, and maybe that will tell us what they're using it for. Is that likely, Mike? That if we actually get it, we analyze a clean sample, we find out exactly what it is. Would that tell us what it's being used for, or would it still be kind of, pardon the pun, up in the air?
 
 [00:53:38] Mike Castle:  
-No, I think aren't there. If we in fact had the analytical information, we could make a much more reasonable postulation on what it's being used for. There's not too many things that they would be using those types of materials for, other than the things we just spoke about.
+No, I think, Art, there- if we in fact had the analytical information, we could make a much more reasonable postulation on what it's being used for. There's not too many things that they would be using those types of materials for, other than the things we just spoke about.
 
 [00:53:59] Art Bell:  
 Again, you wouldn't lean toward, for example, the mass inoculation theory. You wouldn't see iron compounds and bacteria as any sort of mass inoculation because people have speculated heavily about that.

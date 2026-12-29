@@ -262,7 +262,7 @@ No, I'm not.
 So, ah, you know, you're out there. You're a high-ranking official.
 
 [00:25:44] Art Bell:  
-No, I am. What I am is a spokesperson, sir, a talking head. That's what I am. People like Dr. Greer. They're the ones that are out in front.
+No, I- I am a- what I am is a spokesperson, sir, a talking head. That's what I am. People like Dr. Greer. They're the ones that are out in front.
 
 [00:25:54] Caller 4:  
 Well, do me a favor. If I can't get in tomorrow night, ask Dr. Greer about the whole DMT connection, because I really believe that that's part of the riddle. You know, McKenna said, "Hey, there's no more standing on these lonely hilltops."

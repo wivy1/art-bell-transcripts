@@ -518,10 +518,10 @@ Now, about a couple of months ago, I was trying to apply for a job, and it turns
 Oh no.
 
 [00:38:17] John Draper:  
-And now
+And, uh-
 
 [00:38:18] Art Bell:  
-Now we're to computers. Everybody I don't know that we're talking computers here, right?
+Now, now we're to computers. Everybody ought to know that we're talking computers here, right?
 
 [00:38:21] John Draper:  
 Yeah. And in this hacking mailing list, somebody was actually like saying a lot of derogatory terms about me that came to my attention. And I took these messages and passed them to my attorney. And my my attorney to ask him for advice. I basically wanted to ask him if I had any legal grounds for a lawsuit.
@@ -3070,7 +3070,13 @@ All right. Excellent, Captain. Here we go. First-time caller line, you're on the
 Ah, I'm calling from Hawaii.
 
 [01:59:23] Art Bell:  
-From Hawaii. All right.
+From Hawaii.
+
+[01:59:24] Caller 13:  
+Yeah.
+
+[01:59:24] Art Bell:  
+All right.
 
 [01:59:26] Caller 13:  
 Now, my question had to do with red boxes and AT&T.
@@ -3510,7 +3516,13 @@ That was, yeah. They had like a busy signal going on, but everybody was calling 
 Was this like where they talked over the busy signal?
 
 [02:09:19] Caller 17:  
-Yeah, but then somebody was always monitoring, calling up and saying, "Well, if you're not going to talk, you know, clear the line." And that that was going on. But I just wondered if he was around that time. My comment was also about AT&T. I had tried to let them know I had a skill of possibly crashing a certain new system that they were putting together, and well, I wanted to test it, so I called up AT&T and they gave me the New Jersey address, phone number in New Jersey. I talked to people in New Jersey, got carted around about five different names and people, and then they wound up sending me over to Dallas. I called up Dallas, another five people transferred me over, and then they said, "Well, write a letter to our personnel department and tell us what your service is that you can do, and if we're looking for something like that, we'll call you." And I said, "Yeah, they're going to say, let's find somebody who can crash our system, go through the file."
+Yeah, but then somebody was always monitoring, calling up and saying, "Well, if you're not going to talk, you know, clear the line." And that that was going on. But I just wondered if he was around that time. My comment was also about AT&T. I had tried to let them know I had a skill of possibly crashing a certain new system that they were putting together.
+
+[02:09:46] Art Bell:  
+Oh, no.
+
+[02:09:46] Caller 17:  
+And, well, well, I wanted to test it, so I called up AT&T and they gave me the New Jersey address, phone number in New Jersey. I talked to people in New Jersey, got carted around about five different names and people, and then they wound up sending me over to Dallas. I called up Dallas, another five people transferred me over, and then they said, "Well, write a letter to our personnel department and tell us what your service is that you can do, and if we're looking for something like that, we'll call you." And I said, "Yeah, they're going to say, let's find somebody who can crash our system, go through the file."
 
 [02:10:24] Art Bell:  
 Actually, that's a very important service. Don't underrate that service. I would think they'd be very interested in it. Thank you. That's why I think they ought to give the Captain a job after all these years. Captain Crunch working for the phone company. I mean, it would even be a good PR thing.
@@ -3780,7 +3792,13 @@ Yeah.
 We were all just together at this party, and it was down in L.A.
 
 [02:16:46] Art Bell:  
-Well, think of these as the good old days, don't you? Yeah. Uh huh. East of the Rockies, here with Captain Crunch. Hello.
+Well, think of these as the good old days, don't you?
+
+[02:16:49] John Draper:  
+Yeah.
+
+[02:16:50] Art Bell:  
+Uh huh. East of the Rockies, you're on here with Captain Crunch. Hello.
 
 [02:16:54] Caller 20:  
 Yes, Art.
@@ -3914,7 +3932,7 @@ Well, okay. There are several different versions of PGP. There are U.S. domestic
 Really?
 
 [02:22:23] John Draper:  
-Uh-huh. That's right. The our government has encryption is classified as a weapon, as a weapon, and a lot of companies that get licenses, export cryptography software for handling credit card transactions and things like that actually have to become a weapons dealer legally in order for them to be able to have the ability to or the permission to sell this kind of technology overseas. Weapons dealer. Now, PGP was originally written and developed overseas, and in that case, a lot of the tight encryption. Now, these are earlier versions of PGP. 2.3, I think, is one of them. Or 2.1 or 2.2. Did not range.
+Uh-huh. That's right. The our government has encryption is classified as a weapon, as a weapon, and a lot of companies that get licenses, export cryptography software for handling credit card transactions and things like that actually have to become a weapons dealer legally in order for them to be able to have the ability to or the permission to sell this kind of technology overseas. Weapons dealer. Now, PGP was originally written and developed overseas, and in that case, a lot of the tight encryption. Now, these are earlier versions of PGP. 2.3, I think, is one of them. Or 2.1 or 2.2, in that range.
 
 [02:23:12] Art Bell:  
 Do they have varying? Do they have varying degrees of safety. That's really the question.

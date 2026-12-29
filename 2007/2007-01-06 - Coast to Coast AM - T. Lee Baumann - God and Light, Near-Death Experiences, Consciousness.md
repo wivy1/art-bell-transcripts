@@ -247,7 +247,13 @@ Never.
 Oh come on! Seriously? You've had Alex Jones on.
 
 [00:27:49] Art Bell:  
-I'm trying to be serious. Yes, okay. Never had him on. George has had him on any number of times.
+I'm trying to be serious. Yes.
+
+[00:27:51] Caller 5 (Greg):  
+Oh, okay.
+
+[00:27:52] Art Bell:  
+Never had him on. George has had him on any number of times.
 
 [00:27:54] Caller 5 (Greg):  
 Maybe you still have information on this. He said prior to 9/11 in 2000 that there were death camps in Indiana, and also that foreign troops in Texas were going to take over the country.
@@ -840,7 +846,13 @@ So God equals light.
 Yes, and it goes on and on like that.
 
 [01:18:51] Art Bell:  
-All right, but we can't. We're at a break point. I understand. Hold tight, Doctor. Top of the hour. Take a nice deep breath, and we'll come back and continue. Doctor Lee Baumann is my guest.
+All right, but we can't. We're at a break point.
+
+[01:18:53] T. Lee Baumann:  
+I understand.
+
+[01:18:54] Art Bell:  
+Hold tight, Doctor. Top of the hour. Take a nice deep breath, and we'll come back and continue. Doctor Lee Baumann is my guest.
 
 In the darkness at the moment, here in the high desert. How you doing, everybody? I'm Art Bell. Now there's a mysterious place, Africa. I spent some time there, and let me tell you, it's not like anything you've ever experienced. If you ever get a chance, and you can travel in this world, in this life, take the opportunity. Jump at the opportunity, and see a little bit of what the rest of the world is like. Doctor Lee Baumann is my guest. We're talking about God and light, perhaps one and the same. Doctor, you discuss a lot, I guess, in your books about design, intelligent design, and you obviously believe, I guess, in intelligent design. Is that fair to say?
 
@@ -1046,7 +1058,13 @@ If first of all, you have to understand that time slows or even stops at light s
 Right.
 
 [01:36:20] T. Lee Baumann:  
-So, from that standpoint, you can actually say that Twin A has traveled into Twin B's future. True. Some would argue that that's a form of time travel, and others would not. But that is definitely possible, and I think it's just a matter of time before that occurs.
+So, from that standpoint, you can actually say that Twin A has traveled into Twin B's future.
+
+[01:36:30] Art Bell:  
+True.
+
+[01:36:31] T. Lee Baumann:  
+Some would argue that that's a form of time travel, and others would not. But that is definitely possible, and I think it's just a matter of time before that occurs.
 
 [01:36:41] Art Bell:  
 Without a doubt. What about the other kind of time travel, where? some type of warp or folding is accomplished here on Earth via some sort of machine,

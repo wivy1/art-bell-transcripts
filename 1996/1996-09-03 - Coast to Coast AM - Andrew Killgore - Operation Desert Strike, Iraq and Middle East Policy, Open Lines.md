@@ -488,13 +488,19 @@ I don't think I. If you could get him, but I understand he go. He doesn't stay i
 Well, if the Israelis could get the mechanic, we could get Saddam.
 
 [00:51:54] Andrew Killgore:  
-No, I. What you know, we do have a law.
+N- I don't- I- what- you know, we have- do have a law.
 
 [00:51:59] Art Bell:  
 Yes, we do.
 
 [00:52:00] Andrew Killgore:  
-We do have a law. We do have a law, and it's basically, despite the fact that it would be awfully nice if Saddam Hussein wasn't there, I think that law is a good law because if we can assassinate foreign leaders, foreigners can assassinate our leaders.
+We do have a law.
+
+[00:52:00] Art Bell:  
+We- we do have a law.
+
+[00:52:01] Andrew Killgore:  
+And it's- it's basically, despite the fact that it would be awfully nice if Saddam Hussein wasn't there, I think that law is a good law because if we can assassinate foreign leaders, foreigners can assassinate our leaders.
 
 [00:52:18] Art Bell:  
 So your answer is no.

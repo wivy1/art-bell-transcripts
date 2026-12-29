@@ -38,7 +38,19 @@ It's true. You start to feel like a fool when you start hitting light switches a
 Well, I too, sir. Thank you very much. I listened to my own guests on this subject, and I don't know. It was a few years ago. I one day I went and said, "Hun, I'm going to try something." I went out and threw off the master switch, came in the house, and I probably have more electronics than just about anybody you know, and so for me it was particularly dramatic. But I mean, even the things, the very basic things that he just mentioned. I mean, it's an eerie, strange, quiescent sort of-you know-stands the hair on the back of your neck up kind of feeling to go into a house like that. It's D E A D dead. West of the Rockies, you're on the air. Hi.
 
 [00:16:49] Caller 2 (Neil):  
-Hi, Art. This is Neil from San Diego. Yes, I wanted to talk about the track of the three hurricanes, Ivan, Frances, and Charley. That I was looking at a website, and they stated that the tracks all followed a pattern through all the counties that were won by George Bush in the election in 2000, and then up on top was a quote from a high-ranking general from the Pentagon, and I guess he said that to paraphrase something that the public should not rule out that the Defense Department has the ability to control the weather, and so what I've come to the conclusion is that the people in the Pentagon might think that this present president is in bad taste, so to speak.
+Hi, Art. This is Neil from San Diego. Yes, I wanted to talk about the track of the three hurricanes, Ivan, Frances, and Charley. That I was looking at a website, and they stated that the tracks all followed a pattern through all the counties that were won by George Bush in the election in 2000, and then up on top
+
+[00:17:23] Art Bell:  
+Yeah.
+
+[00:17:24] Caller 2 (Neil):  
+was a quote from a high-ranking general
+
+[00:17:27] Art Bell:  
+Yes.
+
+[00:17:28] Caller 2 (Neil):  
+from the Pentagon, and I guess he said that to paraphrase something that the public should not rule out that the Defense Department has the ability to control the weather, and so what I've come to the conclusion is that the people in the Pentagon might think that this present president is in bad taste, so to speak.
 
 [00:18:03] Art Bell:  
 Uh huh. So the Pentagon, in a demonstration of power to the American people, and demonstrating their feelings about the current sitting president, just took those hurricanes over the exact counties that had gone for Bush. Well, some things are a little bit too much of a stretch for even me to embrace. So I'm not going to grab that one. But if you want to, you're welcome to it. First-time caller line, you're on the air. Hello.
@@ -1522,7 +1534,13 @@ Fantastic. So
 Yes.
 
 [01:40:09] David Darling:  
-Yeah, I mean, that's one possibility that you've got sort of some. Well, this is kind of like the 2001 scenario, isn't it, where you get the black monolith that passes on some kind of. But you know, it has been suggested by one pretty mainstream scientist, Paul Davies, who's at the Australian University, that you know there's a lot of our DNA that doesn't seem to do a whole lot. It's called junk DNA, and it's just there. You know, and he says, well, that would be a great place, a great place to put a message. You know, you can store a heck of a lot of information in DNA. I mean, enough to all the instructions for a human being.
+Yeah, I mean, that's one possibility that you've got sort of some. Well, this is kind of like the 2001 scenario, isn't it, where you get the black monolith that passes on some kind of. But you know, it has been suggested by one pretty mainstream scientist, Paul Davies, who's at the Australian University, that you know there's a lot of our DNA that doesn't seem to do a whole lot. It's called junk DNA, and it's
+
+[01:40:32] Art Bell:  
+That's right.
+
+[01:40:33] David Darling:  
+just there. You know, and he says, well, that would be a great place, a great place to put a message. You know, you can store a heck of a lot of information in DNA. I mean, enough to all the instructions for a human being.
 
 [01:40:46] Art Bell:  
 Oh, brother.
@@ -1877,7 +1895,19 @@ Well, I interview this really wonderful fellow who wrote a book called The God P
 All right.
 
 [02:00:40] Art Bell:  
-He contends that we are programmed to worship. That the human brain is programmed to worship, and sure enough, you know he's right. If you go and you meet with a jungle tribe that's never been exposed to modern civilization, you know they're sacrificing something to something, or worshiping the sun, or worshiping something that we're programmed to worship. And I wonder if that might be in some of that junk DNA.
+He contends that we are programmed to worship. That the human brain is programmed to worship, and sure enough, you know he's right. If you go and you meet with a jungle tribe that's never been exposed to modern civilization, you know they're sacrificing something to something, or worshiping the sun, or worshiping something
+
+[02:01:00] David Darling:  
+Mm-hmm.
+
+[02:01:00] Art Bell:  
+that we're programmed
+
+[02:01:02] David Darling:  
+Yeah.
+
+[02:01:03] Art Bell:  
+to worship. And I wonder if that might be in some of that junk DNA.
 
 [02:01:08] David Darling:  
 Yeah, possibly. That's an idea I hadn't thought of before. You know, I mean, I think that we have most people anyway. I guess you know, atheists would be the obvious exception. But I mean, most people have to believe in something. The possibility that when you die, that's it, you just snuffed out like a candle. I think is just not acceptable to most people. So was somebody in the past once said, if there isn't a God, we'd have to invent Him or Her or It, and that's probably true, you know. But that doesn't that says nothing about whether there really is a God or not. You know, that's just like what we would have to believe anyway.
@@ -1898,7 +1928,13 @@ Yeah, well, I mean, the brain obviously does a whole lot. It handles memory, int
 Yes,
 
 [02:02:43] David Darling:  
-All those kind of things. You know, it's survival. You know, but too much consciousness is not good. I mean, we only need to be aware of a little bit that's going on. It doesn't help us to survive to know in detail what's happening throughout the universe. You know, we just are kind of evolved to just tap into a small bit of what we need to survive, and I think that's what the brain's primary function is: is to reduce the consciousness that's available. And then when you die, when the brain effectively ceases to operate, that safety valve, if you like, is then no longer needed and is discarded. And all of a sudden, you, when you cease to exist, so kind of the language becomes difficult here. But instead of you, there suddenly is everything, and that corresponds with many near-death experiences where people
+All those kind of things. You know, it's survival. You know, but too much consciousness is not good. I mean, we only need to be aware of a little bit that's going on. It doesn't help us to survive to know in detail what's happening throughout the universe. You know, we just are kind of evolved to just tap into a small bit of what we need to survive, and I think that's what the brain's primary function is: is to reduce the consciousness that's available. And then when you die, when the brain effectively ceases to operate,
+
+[02:03:15] Art Bell:  
+Yes.
+
+[02:03:15] David Darling:  
+that safety valve, if you like, is then no longer needed and is discarded. And all of a sudden, you, when you cease to exist, so kind of the language becomes difficult here. But instead of you, there suddenly is everything, and that corresponds with many near-death experiences where people
 
 [02:03:34] Art Bell:  
 Actually it does.

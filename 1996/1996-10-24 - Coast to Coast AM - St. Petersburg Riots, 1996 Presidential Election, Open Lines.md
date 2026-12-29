@@ -922,7 +922,19 @@ Do you know that there was a story about six months ago, sir, that fertility rat
 Yeah. Well, the magnetic radiate, the magnetic field could affect, you know, the fertility and the whether you have a correctly correct child or a deformed one.
 
 [00:53:06] Art Bell:  
-Well, it would certainly do us quickly, wouldn't it? The dinosaurs, we think, went very quickly. And without the ability to procreate, should something suddenly affect that? Think about it. We would be gone in one generation-a cosmic blink of the eye. That's how fast we'd be gone. If we couldn't, if we suddenly could, for any reason, not procreate ever, that'd be it. In one generation, there would be nobody left. Empty planet. Where'd they go? East of the Rockies. You're on the air. Hey. Hey. Desert. It is.
+Well, it would certainly do us quickly, wouldn't it? The dinosaurs, we think, went very quickly. And without the ability to procreate, should something suddenly affect that? Think about it. We would be gone in one generation-a cosmic blink of the eye. That's how fast we'd be gone. If we couldn't, if we suddenly could, for any reason, not procreate ever, that'd be it. In one generation, there would be nobody left. Empty planet. Where'd they go? East of the Rockies. You're on the air.
+
+[00:53:53] Caller 14:  
+Hey.
+
+[00:53:54] Art Bell:  
+Hey.
+
+[00:53:55] Caller 14:  
+This Art?
+
+[00:53:56] Art Bell:  
+It is.
 
 [00:53:57] Caller 14:  
 Oh, weird. I guess it's at a different time than mine.
@@ -2772,7 +2784,13 @@ Oh yeah, oh yeah. Like like this cat, we got her when she was about a year old. 
 Yeah.
 
 [02:09:37] Caller 38:  
-And typical. We felt sorry, and we took her in, but we couldn't get her to come when you called Kitty Kitty Kitty. She wouldn't look at you.
+And
+
+[02:09:38] Art Bell:  
+Typical.
+
+[02:09:39] Caller 38:  
+We felt sorry, and we took her in, but we couldn't get her to come when you called Kitty Kitty Kitty. She wouldn't look at you.
 
 [02:09:48] Art Bell:  
 I know. Comet won't do that either.

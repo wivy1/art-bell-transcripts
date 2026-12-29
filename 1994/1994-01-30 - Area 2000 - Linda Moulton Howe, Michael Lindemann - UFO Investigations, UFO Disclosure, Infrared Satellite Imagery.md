@@ -323,10 +323,16 @@ From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 [00:26:45] Art Bell:  
 Good evening, everybody. I'm Art Bell. This is Area 2000. Linda Moulton Howe is here in the studio with us this evening, and I've just told you, and I'll tell you again about the big, big book giveaway beginning at 9 o'clock in the morning and going until we've given away 50 of her brand new books. Glimpses of Other Realities.
 
-All right, Linda. Indeed, we've got Michael Lindemann coming up in just a moment. So, go ahead. I think he's got a way of introducing himself.
+All right, Linda. Indeed, we've got-
+
+[00:27:10] Linda Moulton Howe:  
+Michael Lindemann.
+
+[00:27:11] Art Bell:  
+Michael Lindemann coming up in just a moment. So, go ahead. I think he's got a way of introducing himself.
 
 [00:27:17] Linda Moulton Howe:  
-Dear friend and colleague, and he and I have spent many hours discussing the poetry. Why is there so much angry denial about the possibility of another intelligence being involved with our planet in some way?
+He's a dear friend and colleague, and he and I have spent many hours discussing the poetry. Why is there so much angry denial about the possibility of another intelligence being involved with our planet in some way?
 
 And when I was getting to the area of what's called an epilogue in a book, where you try at least to wrap up some of the thoughts and maybe leave readers with some kind of a launching off point. In my case, to the next book. Michael had written something for a presentation he was given, and he had read it to me. And I asked him, I said, "I think that that is such a concise and focused summary for this moment right now. Could I use this as your quote in my epilogue?"
 
@@ -875,7 +881,13 @@ Yes, that generally would be my view.
 I choose the latter view. That does not actually make for a prettier picture in the short run. We must face the fact that things are going to get very, very dicey, and if you throw aliens in that,
 
 [01:12:12] Art Bell:  
-Well, that's crazier. Exactly. Okay. Now I want to do that. I want to throw aliens into it. At some point in a disintegrating social structure, would the revelation of an alien presence be possibly unifying if things were really rough?
+Well, that's-
+
+[01:12:13] Michael Lindemann:  
+Crazier.
+
+[01:12:14] Art Bell:  
+Exactly. Okay. Now I want to do that. I want to throw aliens into it. At some point in a disintegrating social structure, would the revelation of an alien presence be possibly unifying if things were really rough?
 
 [01:12:30] Michael Lindemann:  
 My belief is that they will hope against hope that that will be its function, and that makes their job of handling the aliens so very, very delicate.

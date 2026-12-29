@@ -173,7 +173,19 @@ This has helped produce a revenue stream for our organization, which has clawed 
 We felt the true issues were not being expressed, and that the truth was not forthcoming from our government and from many of the agencies that our government runs.
 
 [00:20:40] Art Bell:  
-Okay, let's focus on Nikola Tesla for now, if we could, and we'll get to the rest of this. First of all, who was Nikola Tesla?
+Okay, let's focus on Nikola Tesla for now, if we could, and
+
+[00:20:44] J.W. McGinnis:  
+Okay.
+
+[00:20:45] Art Bell:  
+we'll get to the rest of this.
+
+[00:20:46] J.W. McGinnis:  
+Now-
+
+[00:20:46] Art Bell:  
+First of all, who was Nikola Tesla?
 
 [00:20:49] J.W. McGinnis:  
 Well, first off, and I always get questions about this: His lineage is always questioned. Was he Croatian or was he Serbian? The man was a Serbian. His father was a Serbian priest. His mother was a Serbian woman. Her name was Mandić, and these are facts. However, those people that are Croatian can claim him, because in the village in which he was born in Smiljan, in an area that at the time was known as the Austro-Hungarian Empire, when it later became a federation that was known as Yugoslavia, the area where Tesla was born did indeed wind up into the geographical bounds of Croatia.
@@ -479,7 +491,13 @@ Well, Tesla is responsible for radio. Tesla is responsible for the Tesla coil, a
 But he also had other items that got into neon light and got into X-ray, got into devices that were used for therapy on sore muscles and other injuries that the body might have maintained. His inventions just go on and on. The power delivery system that we use worldwide is Tesla's. It's the AC power transmission system.
 
 [00:43:04] Art Bell:  
-You said he was responsible for radio. Where does Marconi fit in here?
+You said he was responsible for radio.
+
+[00:43:06] J.W. McGinnis:  
+Oh, yeah.
+
+[00:43:06] Art Bell:  
+Where does Marconi fit in here?
 
 [00:43:08] J.W. McGinnis:  
 Marconi got disallowed. Marconi, on three different occasions, applied for priority in radio and was turned down by patent examiners. And again, Marconi had special influence. His influence was Thomas Edison. Art, the law at the time was when you get rejected by the patent office, you've got, I believe it's 90 days to resubmit for priority. In the case of Marconi, it was one year. And then because of a letter that was endorsed by Edison, which gave him a special privilege, so he endorsed Marconi's attempt.
@@ -573,8 +591,8 @@ Yeah, we're being cooked, and at the same time, we're strangling ourselves. We'r
 [00:48:19] Art Bell:  
 All right. Well, it would make some sense to me that if electrical fields can cause cancer, maybe maybe there is some manipulation of them that might cure it as well. Did he do any work in those areas?
 
-[00:48:33] J.W. McGinnis:  
-He developed resonant frequencies, and what we find is that we can take a variety of different cancers, and they do have a resonant frequency. And how you deal with them is you deal with them with a more telec frequency, you put it the same frequency, you elevate it, you overpower it, and what happens is the cell itself is destroyed, leaving intact the subdermous tissue that connects with it.
+[00:48:32] J.W. McGinnis:  
+Well, yes. He developed resonant frequencies, and what we find is that we can take a variety of different cancers, and they do have a resonant frequency. And how you deal with them is you deal with them with a more telec frequency, you put it the same frequency, you elevate it, you overpower it, and what happens is the cell itself is destroyed, leaving intact the subdermous tissue that connects with it.
 
 [00:49:00] Art Bell:  
 So you're suggesting you can find the frequency, for example, of a tumor cellular material, and radiate that frequency and destroy the tumor while not destroying adjacent healthy tissue.

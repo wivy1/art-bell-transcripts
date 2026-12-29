@@ -842,7 +842,13 @@ Oh, really?
 Yes.
 
 [01:49:35] Art Bell:  
-All right. Well that should make it easy then. I'd very much like to have the inside story on that virus because I have the kind of concerns that you're expressing about it also, Ed. And a lot of very reputable scientists have come out with tremendous concerns. Is just sort of it's kind of lately moved into the background. Some of the early predictions of the mutation of the virus did not come true, but you're saying, hold on, they're about to.
+All right. Well that should make it easy then. I'd very much like to have the inside story
+
+[01:49:41] Edward A. Dames:  
+Oh, yeah.
+
+[01:49:41] Art Bell:  
+on that virus because I have the kind of concerns that you're expressing about it also, Ed. And a lot of very reputable scientists have come out with tremendous concerns. Is just sort of it's kind of lately moved into the background. Some of the early predictions of the mutation of the virus did not come true, but you're saying, hold on, they're about to.
 
 [01:50:05] Edward A. Dames:  
 Yeah, this is the later reaction there, and well, what you're not hearing from the from some of the insiders who are who do know how dangerous the situation but our news outlets squelch their opinions and analyses. So you're not getting the scoop.
@@ -931,14 +937,14 @@ Welcome. Hopefully, we'll get to do an interview with you from Ukraine. You obvi
 [01:57:48] Edward A. Dames:  
 Correct. Yes. As much as I can. Well, I've already started actually, because I had, like, again, I had that problem in my village where everybody's breaking out with a skin rash, thinking that it's something in the air, like pollen or whatever, and it's not. It's the water. They're showering with water that's got some nasty things in it.
 
-[01:58:09] Art Bell:  
-Well, maybe just a simple test of the water might be in order. Who knows?
+[01:58:08] Art Bell:  
+Mm-hmm. Well, maybe just a simple test of the water might be in order. Who knows?
 
 [01:58:13] Edward A. Dames:  
-That would be the first thing I do.
+That would be the first thing I do, yes.
 
 [01:58:16] Art Bell:  
-Yes. As a matter of fact, for yourself, be very careful of that. Something we also have to be aware of here, where I am. So, all right, Ed. Coming up after the break, we're going to take some calls, and as I said, I love it when people ask you to take on this or that, and you know eventually something that is suggested is going to hit your fancy, and you're going to take it on. Are you up for that?
+As a matter of fact, for yourself, be very careful of that. Something we also have to be aware of here, where I am. So, all right, Ed. Coming up after the break, we're going to take some calls, and as I said, I love it when people ask you to take on this or that, and you know eventually something that is suggested is going to hit your fancy, and you're going to take it on. Are you up for that?
 
 [01:58:41] Edward A. Dames:  
 Well, I'm up for that, but keep in mind now I'm in transition, like you are, and you know how long it takes to move. Also, I'm getting married, and it's like right out of My Big Fat Greek Wedding. 300 villagers at a wedding with a guy that doesn't speak Russian - that's going to be a trip. And then setting up a household, so I'll be out of the net for a while. I will take on locating you and tracking you down like the dog that you are, finding, well, where you live. We'll do that. That's fun. But I'm gonna - I will take other challenges, but we'll have to put them on the back burner. My team likes to do this.

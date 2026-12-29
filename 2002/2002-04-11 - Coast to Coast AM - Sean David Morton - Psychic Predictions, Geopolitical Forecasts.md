@@ -824,7 +824,13 @@ Right. This is what I found out. Now, this was '94 when he was talking about thi
 An actual nuclear device, or just a dirty bomb?
 
 [01:19:01] Sean David Morton:  
-Like a dirt? Well, no, a nuclear device, like a suitcase bomb.
+Like a dirt- well, no, a nuclear device, like a- like a-
+
+[01:19:04] Art Bell:  
+All right. Like a suitcase nuke.
+
+[01:19:05] Sean David Morton:  
+Like a suitcase bomb.
 
 [01:19:06] Art Bell:  
 Okay.
@@ -863,7 +869,7 @@ Sounds about right.
 Whereas something pumped up with red mercury would take out a 3-mile radius with a kill factor of two fifty to 500,000.
 
 [01:21:14] Art Bell:  
-Well, that's a big change.
+Well, that- that's a big- that's a big change.
 
 [01:21:17] Sean David Morton:  
 It's a big- it's a big pump,
@@ -902,13 +908,13 @@ We went through a lieutenant colonel to speak to her. To this colonel was joking
 Do you know what agency?
 
 [01:21:55] Sean David Morton:  
-I can't. I can't say. Look, I don't want to blow it with these guys because they're in the process of like running a security check on me now, and I'm already crazy enough. They're going to find out I messed around with Area 51 probably back in the '90s.
+I can't. I can't say. Look, I don't want to blow it with these guys because they're in the process of like running a security check on me now, and I'm already crazy enough. They're going to find out I messed around with Area 51 probably back in the '90s, and-
 
 [01:22:06] Art Bell:  
-And oh, that'll help.
+Oh, that'll help.
 
 [01:22:06] Sean David Morton:  
-Oh yeah. Oh yeah. Oh yeah. Yeah, you're the kid with the camera that we shot at on the hill that exposed our most top secret above ground.
+Oh yeah. Oh yeah. Oh, you're- yeah, you're the kid with the camera that we shot at on the hill that exposed our most top secret above ground.
 
 [01:22:13] Art Bell:  
 Yeah, that's why you know now you know that's going to be in your folder.

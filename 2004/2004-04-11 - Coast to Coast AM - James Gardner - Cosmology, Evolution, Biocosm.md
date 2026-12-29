@@ -1706,7 +1706,13 @@ Hi. Thanks a lot for having me on.
 Sure.
 
 [02:04:03] Caller 17 (Ian):  
-My question is, I suppose part question, part statement, but it relates to religion again, pointing the way, of course, to science. And that I know that Dr. Hugh Ross, he's a believer. When looking at Revelation, notes that, or he advances that there are certain specific physics involved that reshape the world during the second coming, and when referring to those that are risen in Christ, refer to. He also advances that because the physical changes in the world have to advance or enlarge, that our bodies will also have to. And in keeping with the notion of evolution, for lack of a better definition, I wonder if perhaps this is again information pointing to something prophesied about. And with respect to,
+My question is, I suppose part question, part statement, but it relates to religion again, pointing the way-
+
+[02:04:11] Art Bell:  
+Of course.
+
+[02:04:11] Caller 17 (Ian):  
+To science. And that I know that Dr. Hugh Ross, he's a believer. When looking at Revelation, notes that, or he advances that there are certain specific physics involved that reshape the world during the second coming, and when referring to those that are risen in Christ, refer to. He also advances that because the physical changes in the world have to advance or enlarge, that our bodies will also have to. And in keeping with the notion of evolution, for lack of a better definition, I wonder if perhaps this is again information pointing to something prophesied about. And with respect to,
 
 [02:05:03] Art Bell:  
 We only have a short time here, so.

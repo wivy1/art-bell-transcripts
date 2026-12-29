@@ -1684,10 +1684,16 @@ Hi, John.
 I was wondering if you heard anything from the gentleman that called from Washington last week, and he was telling the story about the hole in Mel's hole.
 
 [02:46:06] Art Bell:  
-Oh, well, yes. We've got the final chapter of Mel's Hole, and I read that fax several times. He has leased, or well, actually leased his hole. In other words, put another way, he's taken the money and has run. Yes.
+Oh, well, yes. We've got the final chapter of Mel's Hole, and I read that fax several times. He has leased, or well, actually leased his hole. In other words, put another way, he's taken the money and has run.
 
-[02:46:24] Caller 16 (John):  
-Yep. No word from him.
+[02:46:23] Caller 16 (John):  
+He has?
+
+[02:46:24] Art Bell:  
+Yep.
+
+[02:46:25] Caller 16 (John):  
+No word from him.
 
 [02:46:26] Art Bell:  
 That's the word.
@@ -1747,16 +1753,40 @@ I want to talk about paramilitary types. We had a skinhead in Georgia convicted 
 Might be. How do you link the two?
 
 [02:48:31] Caller 17 (Jim):  
-Well, skinheads and paramilitary.
+Well, skinheads and, and militias-
 
-[02:48:35] Art Bell:  
-Well, no, I don't. I don't necessarily link them. You can have gut. You do.
+[02:48:34] Art Bell:  
+Paramilitary? Well, well, no, I don't. I don't necessarily link them.
 
-[02:48:39] Caller 17 (Jim):  
-Sure. Well,
+[02:48:38] Caller 17 (Jim):  
+I do.
+
+[02:48:38] Art Bell:  
+You can have gu- You do?
+
+[02:48:40] Caller 17 (Jim):  
+Sure.
 
 [02:48:41] Art Bell:  
-Don't you think that's a little unfair? I mean, not at all. Not at all. You think everybody involved in paramilitary activities is haters of the government and/or skinheads, or people who would go out and kill blacks or other racial minorities-that's an incredibly unfair connection.
+Well, don't you think that's a little unfair? I mean-
+
+[02:48:44] Caller 17 (Jim):  
+Not at all.
+
+[02:48:45] Art Bell:  
+No?
+
+[02:48:45] Caller 17 (Jim):  
+Not at all.
+
+[02:48:46] Art Bell:  
+You think everybody involved in paramilitary activities
+
+[02:48:51] Caller 17 (Jim):  
+No.
+
+[02:48:51] Art Bell:  
+is haters of the government and/or skinheads, or people who would go out and kill blacks or other racial minorities-that's an incredibly unfair connection.
 
 [02:49:01] Caller 17 (Jim):  
 All right, the only the only intelligent militia person I ever heard on your show, and I used to call in quite a bit, was some guy from the three tri-state militia.
@@ -2077,7 +2107,13 @@ You're damn right.
 And you know, I was looking hypothetically.
 
 [03:02:54] Art Bell:  
-Can Can I before you? I am going to interrupt you for a second. So keep your thought. I want to reflect back on just before the top of the hour. Some dweeb called me up, and there's a preparedness conference apparently going on down in, I guess, San Diego. Now whether that's true or not, I don't know. I suppose there is. But you know, to call up and to try to equate those who would go to a preparedness conference and label all of them as salivating militia people who are ready to go out and blow things up and kill people really pisses me off, and I really mean that. It makes me almost as angry as somebody who said that I'm dead. There is absolutely no reason to come on the air and make that kind of asinine apples oranges kind of comparison, and I started stewing about that during the news. Because you're prepared, or because you exercise your Second Amendment right to own a weapon, or you go get food storage, or you do the many get a radio, or you know flashlights, or a generator, or the many things that you can do and find at a preparedness gathering conference, whatever it is, to suggest these are people who are going to go out and blow up things, really, really, really makes me angry, and so I just wanted to say that. All right, sir. Well, it's
+Can- can I, before you- I am going to interrupt you for a second.
+
+[03:02:57] Caller 24 (Renegade):  
+Okay.
+
+[03:02:58] Art Bell:  
+So keep your thought. I want to reflect back on just before the top of the hour. Some dweeb called me up, and there's a preparedness conference apparently going on down in, I guess, San Diego. Now whether that's true or not, I don't know. I suppose there is. But you know, to call up and to try to equate those who would go to a preparedness conference and label all of them as salivating militia people who are ready to go out and blow things up and kill people really pisses me off, and I really mean that. It makes me almost as angry as somebody who said that I'm dead. There is absolutely no reason to come on the air and make that kind of asinine apples oranges kind of comparison, and I started stewing about that during the news. Because you're prepared, or because you exercise your Second Amendment right to own a weapon, or you go get food storage, or you do the many get a radio, or you know flashlights, or a generator, or the many things that you can do and find at a preparedness gathering conference, whatever it is, to suggest these are people who are going to go out and blow up things, really, really, really makes me angry, and so I just wanted to say that. All right, sir. Well, it's
 
 [03:04:28] Caller 24 (Renegade):  
 True. And look at it again.
@@ -2326,10 +2362,10 @@ Yep, yep,
 Yep. And so we've been trying to prepare for that sort of thing ever since. I just thought I'd throw that in.
 
 [03:13:17] Art Bell:  
-Well, what sort of mad bomber are you? Oh,
+Well, what sort of mad bomber are you?
 
 [03:13:20] Caller 27 (Glenn):  
-I'm terrible. I might even go to preparedness expo when it comes here.
+Oh, I'm- I'm terrible. I might even go to preparedness expo when it comes here.
 
 [03:13:25] Art Bell:  
 Yeah, good for you. Good for you. And that's it. Good for you.

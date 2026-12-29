@@ -2448,7 +2448,13 @@ El Paso, Texas.
 El Paso. All right.
 
 [02:42:33] Caller 7:  
-You brought back some scary memories for us, Art. A while back, we had a meteorite that exploded in the atmosphere over the eastern section of the city.
+You brought back some scary memories for us, Art.
+
+[02:42:36] Art Bell:  
+Hmm.
+
+[02:42:36] Caller 7:  
+We- not a whi- a while back, we had a meteorite that exploded in the atmosphere over the eastern section of the city.
 
 [02:42:43] Art Bell:  
 That's true. I remember that it occurred not too far distant from the one that exploded in Greenland.

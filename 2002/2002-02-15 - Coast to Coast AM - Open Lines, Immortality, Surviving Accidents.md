@@ -1378,7 +1378,13 @@ Exactly, and then it seems like if you had that, you could pick when you wanted 
 And that raises some pretty interesting questions. Have you ever wondered yourself if you could do that, if you could pick when you wanted to die? What do you think people would most? What would you do?
 
 [01:23:42] Caller 16:  
-What would I do? I think that I would probably try and learn as much as I possibly could, and once I got to a point where I felt like I had helped as many people as I possibly could through the knowledge that I gained through doing that, I would just stop doing the cell regeneration on myself and just slowly grow old like I'm supposed to and die of whatever it is that takes me.
+What would I do?
+
+[01:23:43] Art Bell:  
+Yes.
+
+[01:23:43] Caller 16:  
+I think that I would probably try and learn as much as I possibly could, and once I got to a point where I felt like I had helped as many people as I possibly could through the knowledge that I gained through doing that, I would just stop doing the cell regeneration on myself and just slowly grow old like I'm supposed to and die of whatever it is that takes me.
 
 [01:24:07] Art Bell:  
 That, my dear, is exactly the choice that last night's microbiologist told me we'll have in the next 10 or 20 years. So, how old are you now?
@@ -2005,7 +2011,13 @@ Yes, sir. Huh. That's when they're having problems with the rotors and had to ke
 And you were in it.
 
 [01:54:55] Caller 23:  
-Mm-hmm. I just took my break from tank driving for 18 hours, and just jumped in there. And some semi came after us, aimed right at us. And after we bounced around a quarter mile down the roadies out there, I killed Americans. I killed Americans. And if I could have got up, I would have. Never mind.
+Mm-hmm. I just took my break from tank driving for 18 hours, and just jumped in there. And some semi came after us, aimed right at us. And after we bounced around a quarter mile down the road, he's out there, "I killed Americans. I killed Americans."
+
+[01:55:14] Art Bell:  
+Oh, God.
+
+[01:55:15] Caller 23:  
+And if I could have got up, I would have. Never mind.
 
 [01:55:19] Art Bell:  
 Clocked him at least, yeah. Oh.

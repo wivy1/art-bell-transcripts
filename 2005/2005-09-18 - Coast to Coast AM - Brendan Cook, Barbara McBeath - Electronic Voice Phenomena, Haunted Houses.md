@@ -2153,7 +2153,16 @@ Oh, this is a very serious subject, and the audience should understand this is a
 Oh, yes, it is very worldwide.
 
 [02:19:43] Art Bell:  
-Yes, and in Germany, do the Germans receive the bulk of their EVPs in German? Yes, they do. And so that goes on from country to country. In other words, people seem to geographically remain where they were
+Yes, and in Germany, do the Germans receive the bulk of their EVPs in German?
+
+[02:19:49] Brendan Cook:  
+They do.
+
+[02:19:49] Barbara McBeath:  
+Yes.
+
+[02:19:49] Art Bell:  
+They do. And so that goes on from country to country. In other words, people seem to geographically remain where they were
 
 [02:19:59] Barbara McBeath:  
 Where they were when they were alive. Yes.

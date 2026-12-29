@@ -245,7 +245,13 @@ You really think we could? Do you really think that we could get a piece of vide
 Yeah, it's a reasonable question. I actually, many people pose that to me in the field of UFO research, and as a consequence, I've devoted a great deal of thought to this. What we really need is just a handful of people across the country who have not only digital camcorders mounted on, let's say, a shoulder mount camera type device, but one that is mounted together with a film type camera, either 8 mm or 16 mm. Once we have that, we have not only the digital image, which would be high resolution, but celluloid images as well. Then we're going to have evidence that will be, in my judgment, undeniable. In fact, I think it has happened on a few occasions. But the American press, being what they are, have been very successful in ignoring this phenomenon.
 
 [00:39:18] Art Bell:  
-If we did have the real McCoy, undeniably somehow, the real McCoy, and all of that came true, as unlikely as I think that may be, but let's say it did. What do you estimate the reaction of the American public, specifically the American public, oh, yeah, the world obviously, but specifically the American public would be?
+If we did have the real McCoy, undeniably somehow, the real McCoy, and all of that came true, as unlikely as I think that may be, but let's say it did.
+
+[00:39:31] Peter Davenport:  
+Mm-hmm.
+
+[00:39:32] Art Bell:  
+What do you estimate the reaction of the American public, specifically the American public, oh, yeah, the world obviously, but specifically the American public would be?
 
 [00:39:41] Peter Davenport:  
 Yeah, it's very difficult to know for sure, but frankly, I think, thanks largely to your program, I don't think they would be shocked by it. I think they would be intrigued. I think they would be interested, just the way they are when there are major scientific breakthroughs that are announced through the news media. For example, the recent cloning claim by the Raelians.

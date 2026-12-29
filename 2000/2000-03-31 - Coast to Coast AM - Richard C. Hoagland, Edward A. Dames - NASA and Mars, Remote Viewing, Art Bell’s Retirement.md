@@ -214,7 +214,13 @@ Exactly. Now we in this culture are very curious. I mean, here we have the prosp
 Absolutely.
 
 [00:17:34] Richard C. Hoagland:  
-And nobody gives a damn. I do. I mean, really, except for the people who listen to this show.
+And nobody gives a damn.
+
+[00:17:36] Art Bell:  
+I do.
+
+[00:17:36] Richard C. Hoagland:  
+I mean, really, except for the people who listen to this show.
 
 [00:17:39] Art Bell:  
 Oh, that's a lot of people.
@@ -268,7 +274,13 @@ Which is separate from the braking rockets when you're just a few hundred feet a
 Right
 
 [00:21:07] Richard C. Hoagland:  
-You're history so you got to slow down. Yep. Oberg's claim was that the testing of those engines not only was bad, but that the test conditions had been changed so that they ultimately could pass the altered tests and NASA covered that up.
+You're history so you got to slow down.
+
+[00:21:09] Art Bell:  
+Yep.
+
+[00:21:10] Richard C. Hoagland:  
+Oberg's claim was that the testing of those engines not only was bad, but that the test conditions had been changed so that they ultimately could pass the altered tests and NASA covered that up.
 
 [00:21:23] Art Bell:  
 And NASA knew the mission would fail and covered that up. That's what Oberg charged in the story.
@@ -1366,7 +1378,13 @@ Well, you know, truth is truth, and this TRV is just one perceptual mechanism, a
 You say you remote-viewed your own death. You said you can't visualize what angels look like. Can you visualize what your own soul looks like?
 
 [02:25:06] Ed Dames:  
-Yes, yes, to some degree, yes. Wow. Soul, a soul is like an amorphous, scintillating light that's tended by something like bees, and those bees appear to be. I don't know what they are actually. They might be angels, but it seems it's like a scintillating body of light, and it's different for different people.
+Yes, yes, to some degree, yes.
+
+[02:25:08] Art Bell:  
+Wow.
+
+[02:25:09] Ed Dames:  
+Soul, a soul is like an amorphous, scintillating light that's tended by something like bees, and those bees appear to be. I don't know what they are actually. They might be angels, but it seems it's like a scintillating body of light, and it's different for different people.
 
 [02:25:30] Caller 9 (John):  
 Think he'd be quite fascinated if you read some of the later works of Castaneda. He goes into great detail in describing what the energy body or the luminous cocoon, as he describes it, surrounds each living thing. It's very interesting. He might be interested in looking at that.

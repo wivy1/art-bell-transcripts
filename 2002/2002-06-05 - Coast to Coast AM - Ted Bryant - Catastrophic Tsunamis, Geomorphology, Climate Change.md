@@ -19,7 +19,13 @@ This is a pretty interesting story. The amount of ice around the world's highest
 Indeed so. Tomorrow night it's going to be interesting, I've got to admit. I mean, what if he's right? What if he's right? Then we have this giant UFO sighting. Well, there are a lot of people all prepared to call me up, of course, and give me the immediate as it happens kind of report. And naturally, we'll have that on the air here. Right in my own backyard. Well, if it's that high and that big, I'm just 65 miles away, so we'll see it from here, right? It happens. It's just I like looking a little behind an event of this sort, trying to figure out psychology, but it doesn't work for me. I can't figure it out. Why did? Why do? Why would he do something in the short term like this? So we'll see. Interesting to speculate about, though. It literally begs speculation, doesn't it? Stay right where you are. The speculators and competitors are coming up next, as we've got a little bit of open line directly ahead of us. Now, by the way, the scientist that I've got coming up, Ted Bryant, at the top of the hour. Any of you have read my book, The Coming Global Superstorm? He says he can talk about a storm that is bigger than mine. So that should be interesting. We'll see what he has to say. He's an expert in the area of climatology and particularly tsunamis. Particularly tsunamis. All right, so let's go to the line. See what's out there. Wildcard line, you're on the air. Hello.
 
 [00:21:00] Caller 1:  
-Hi, Art. You know, if Kreskin misses tomorrow night, he's going to be zero for two in the prediction department. Oh. Right after George Bush was elected president,
+Hi, Art. You know, if Kreskin misses tomorrow night, he's going to be zero for two in the prediction department.
+
+[00:21:05] Art Bell:  
+Oh?
+
+[00:21:06] Caller 1:  
+Right after George Bush was elected president,
 
 [00:21:09] Art Bell:  
 Which he did predict, I believe.

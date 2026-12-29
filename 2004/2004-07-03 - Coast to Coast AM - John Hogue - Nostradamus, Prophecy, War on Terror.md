@@ -53,7 +53,13 @@ Well, I don't know about that, but about the sun affecting our climate, surely i
 Exactly. Yeah. You're talking about predictions and stuff. And when I was younger, I used to really make my teachers nervous.
 
 [00:18:14] Art Bell:  
-Nervous? Oh, yeah. That would be a pleasant habit to have in school if you were able to do that. You made them nervous by what? Making accurate predictions?
+Nervous? Oh, yeah?
+
+[00:18:16] Caller 1:  
+Yeah.
+
+[00:18:16] Art Bell:  
+That would be a pleasant habit to have in school if you were able to do that. You made them nervous by what? Making accurate predictions?
 
 [00:18:23] Caller 1:  
 No, I'd actually- when we're in class, sitting in class, I'd always bring up everything he's going to do before they do it. And they really got really nervous with me. For a while, I stopped doing that. I cut that out. But-
@@ -542,7 +548,13 @@ Remarkable hits. Really, I have. I mean, so there are talented people, and I'm g
 Yes, Art. Well, I tell you, to answer that question, I have to ask you a question about the moment. What were- what space were you in the moment when you had this epiphany?
 
 [00:49:53] Art Bell:  
-Huh? I was watching CBS Evening News. I was sitting on my couch. You know, the audience has heard this. I don't want to bore them, but it was so strong that when it happened, it brought me to my knees, and then of course the event occurred immediately. Someone hit my car. You know, so I don't want to tell the whole story.
+Huh? I was watching CBS Evening News.
+
+[00:50:00] John Hogue:  
+Hmm. Well-
+
+[00:50:02] Art Bell:  
+I was sitting on my couch. You know, the audience has heard this. I don't want to bore them, but it was so strong that when it happened, it brought me to my knees, and then of course the event occurred immediately. Someone hit my car. You know, so I don't want to tell the whole story.
 
 [00:50:16] John Hogue:  
 Anyways, well, well, no, no, the details. If I'd be more specific, the details are not as important as the space that you were in the moment that you could see what was coming. Were you in a kind of a gap? Were you?
@@ -1075,16 +1087,22 @@ Right? Are we going to be then the occupiers, being chipped away at in a war of 
 Well, if we perceive that we need that it is an imperative for the survival of our Western civilization that we need the fossil fuels to run it, and since it appears that I'm not saying this is what it is. This is one thing I throw out there for people to consider. That since I mean, even talking on your show years ago, back '99, I was saying how there's indications that the oil reserves that the affordable to extract from the earth are about to run out, and at that time it was not talked about a lot, but now it's becoming common conversation that the easily drillable oil is no longer around except for Iraq and Saudi Arabia.
 
 [01:46:23] Art Bell:  
-Yeah, peak oil, right? Yeah,
+Yeah, peak oil. Right.
 
-[01:46:25] John Hogue:  
-And so-
+[01:46:24] John Hogue:  
+Yeah. And-
 
 [01:46:26] Art Bell:  
-Are you saying we're in Iraq for the oil?
+So are you saying we're in Iraq for the oil?
 
 [01:46:28] John Hogue:  
-I think that yes, yes, I do, and it is because why? Why else would we be there? I often put to people, "What other reason are we there? Why would we ever be in the Middle East before 1950?"
+I think that yes, I do.
+
+[01:46:31] Art Bell:  
+Thank you.
+
+[01:46:32] John Hogue:  
+And it is because why? Why else would we be there? I often put to people, "What other reason are we there? Why would we ever be in the Middle East before 1950?"
 
 [01:46:42] Art Bell:  
 You're getting no argument from me. Hold on, John. Yeah, why? Why else would we be there? Well, maybe the weapons of mass destruction, the freedom for the people of Iraq from a brutal dictator. But there are so many brutal dictators all over the world that it does cause one to imagine that the possibility of our being there for and because of the oil is really strong. What do you think? It's a full moon hanging over a beautiful desert tonight. I'm Art Bell and this is Coast to Coast AM.
@@ -1477,13 +1495,19 @@ Well, in the first place, what we know at this point, and this is the same with 
 I know, I was there too. Well, so we've gone to Plan B.
 
 [02:20:05] John Hogue:  
-Yeah, Plan B is Iran. And he's coming soon too.
+Yeah.
+
+[02:20:05] Art Bell:  
+Plan B. Is Iran-
+
+[02:20:06] John Hogue:  
+Plan C's coming soon too.
 
 [02:20:08] Art Bell:  
-Is it? Well, okay. Is Iran? Is Iran on the list? I mean, is this only?
+Is it? Well, okay. Is Iran? Is Iran on the list? I mean, is this only-
 
-[02:20:15] John Hogue:  
-I mean, I think the president in his first in his Axis of Evil speech is quite historic speech. He basically laid down the gauntlet, and it has a prophetic parallel too, because Nostradamus talked about three a triumvirate of nations that attacked the Western princes and kings. He spoke in 16th century terms. These Eastern kings allied and using subterfuge and secrecy uses words to make a long story short that sound like a 16th century man trying to describe a terrorist triumvirate of nations. I've been writing about that since 1994. Iran being one of the nations involved, North Korea being the other, and I thought it was very interesting where our president was actually somewhat fulfilling prophecies that were predicted for centuries ago. So it could very well be a triumvirate, and I think in his second term the president will hopefully use political pressure, but probably if has to, he will use military pressure in those areas. He's out to end what he believes are a triumvirate of terrorist nations, and if Nostradamus's prophecies are accurately interpreted in this issue, the East Kings of the East will tremble and soon be annihilated. It says in the Epistle to Henry the Second, this letter that Nostradamus wrote to his king in 1558, and then it brings forth the real bigger issue coming down the road, and that is the breakdown of a friendship between the great northern brothers who are not yet brothers. That's the riddle. He calls them friends by using a strange spelling of demi spelled demis, and he uses it like demi, but it's spelled like the Latin demis, which means to separate and to be divided in half, to divide. And if you get to know Nostradamus's strange languages over years, you realize that he's trying to say there's a link between these brothers of the north. He uses constellations in the northern hemisphere above their skies, and that would be America and Russia. America and Russia, and that they are that down the road they are undermined by a Barbare power. Now Barbare can mean Tripollian or Libyan, North African, and that can also mean Middle Eastern in Nostradamus in a greater extent. Terrorists from North Africa, something like that, could be applied as an interpretation. This is just the first stage. It's 27-year war, and especially where history is moving so fast right now. 27-year war in this day and age would be like a 270-year war in any other era.
+[02:20:14] John Hogue:  
+Certainly. I mean, I think the president in his first in his Axis of Evil speech is quite historic speech. He basically laid down the gauntlet, and it has a prophetic parallel too, because Nostradamus talked about three a triumvirate of nations that attacked the Western princes and kings. He spoke in 16th century terms. These Eastern kings allied and using subterfuge and secrecy uses words to make a long story short that sound like a 16th century man trying to describe a terrorist triumvirate of nations. I've been writing about that since 1994. Iran being one of the nations involved, North Korea being the other, and I thought it was very interesting where our president was actually somewhat fulfilling prophecies that were predicted for centuries ago. So it could very well be a triumvirate, and I think in his second term the president will hopefully use political pressure, but probably if has to, he will use military pressure in those areas. He's out to end what he believes are a triumvirate of terrorist nations, and if Nostradamus's prophecies are accurately interpreted in this issue, the East Kings of the East will tremble and soon be annihilated. It says in the Epistle to Henry the Second, this letter that Nostradamus wrote to his king in 1558, and then it brings forth the real bigger issue coming down the road, and that is the breakdown of a friendship between the great northern brothers who are not yet brothers. That's the riddle. He calls them friends by using a strange spelling of demi spelled demis, and he uses it like demi, but it's spelled like the Latin demis, which means to separate and to be divided in half, to divide. And if you get to know Nostradamus's strange languages over years, you realize that he's trying to say there's a link between these brothers of the north. He uses constellations in the northern hemisphere above their skies, and that would be America and Russia. America and Russia, and that they are that down the road they are undermined by a Barbare power. Now Barbare can mean Tripollian or Libyan, North African, and that can also mean Middle Eastern in Nostradamus in a greater extent. Terrorists from North Africa, something like that, could be applied as an interpretation. This is just the first stage. It's 27-year war, and especially where history is moving so fast right now. 27-year war in this day and age would be like a 270-year war in any other era.
 
 [02:23:05] Art Bell:  
 Absolutely.

@@ -161,7 +161,19 @@ All right, I want to drag you back for a second before we get into that. I sent 
 Number of things.
 
 [00:16:29] Art Bell:  
-Yeah, one thing that you and I have never really covered on the air extensively is our environment, and there are several things going on in the environment right now that have me shaking my head. One is the weather. We talked about that. Yep, incredible weather. Another,
+Yeah, one thing that you and I have never really covered on the air extensively is our environment.
+
+[00:16:36] Richard C. Hoagland:  
+Uh-huh.
+
+[00:16:37] Art Bell:  
+And there are several things going on in the environment right now that have me shaking my head. One is the weather. We talked about that.
+
+[00:16:43] Richard C. Hoagland:  
+Yep.
+
+[00:16:44] Art Bell:  
+Incredible weather. Another,
 
 [00:16:48] Richard C. Hoagland:  
 I call it hyperdimensional weather.
@@ -2709,6 +2721,9 @@ They killed Kennedy.
 
 [02:58:23] Richard C. Hoagland:  
 But Kennedy was 30 years ago. All right, and we have progressed light years culturally, globally beyond. Remember the Cold War is gone. The evil empire is gone.
+
+[02:58:32] Art Bell:  
+Mm.
 
 [02:58:33] Richard C. Hoagland:  
 There is a brilliant object out there tonight that is coming on a timetable that somebody has set on a course to tell us some important clues. Now let me tell you how it impacts immediate history. All right, because I've now run the same calculations for the summit. Guess what?

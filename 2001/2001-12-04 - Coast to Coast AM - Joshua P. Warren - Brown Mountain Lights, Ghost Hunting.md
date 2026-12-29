@@ -796,8 +796,8 @@ Why would they propagate such losers? And by the way, looking at the present wor
 [00:49:42] Joshua P. Warren:  
 One would certainly think. And well, I tell you what makes Lael's story even more peculiar is that he had a little shop in the vicinity called the Outer Space Rock Shop Museum, and he used the funds from this shop in order to do his research. In the back room of his shop, he had a small mummified body, which he claimed.
 
-[00:50:03] Art Bell:  
-What?
+[00:50:02] Art Bell:  
+What? What?
 
 [00:50:04] Joshua P. Warren:  
 Yes, a small mummified body, which he claimed was the body of an alien.

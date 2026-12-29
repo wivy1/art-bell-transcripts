@@ -1673,10 +1673,10 @@ Hold on, Ky. Ky, hold on. We've got to take a break. Be right back.
 Ky Michaelson is my guest, an internationally known stuntman, rocket builder. He's the guy who built most of the rockets for *October Sky*, which was one of the best movies I've ever seen. He's really something. He's people jumping off buildings and building rockets on wheelchairs and bicycles and you name it. He's built a lot of rockets. Now he's building one that's going space and coming back. We'll get right back to him.
 
 [01:51:30] Art Bell:  
-Now I have no idea whether it was Ky Michaelson's company or some other company, but I was contacted some time ago. It has not come to fruition yet, but a company was going to launch some stuff into space, and they contacted me, and they wanted me to be the spokesperson for their commercials. And they said we would be willing to launch something for you into space, you know, for doing this. And my wife and I talked about it. We're going to have our first, the first gold wedding bands, simple gold wedding bands that we got when we got married. We're going to have those put together, one inside the other, into the eternity symbol, and launch those. In fact, we've done that. They're ready. And I was just wondering if you know, are there others working on? Oh
+Now I have no idea whether it was Ky Michaelson's company or some other company, but I was contacted some time ago. It has not come to fruition yet, but a company was going to launch some stuff into space, and they contacted me, and they wanted me to be the spokesperson for their commercials. And they said we would be willing to launch something for you into space, you know, for doing this. And my wife and I talked about it. We're going to have our first, the first gold wedding bands, simple gold wedding bands that we got when we got married. We're going to have those put together, one inside the other, into the eternity symbol, and launch those. In fact, we've done that. They're ready. And I was just wondering if you know, are there others working on-
 
 [01:52:14] Ky Michaelson:  
-Yes, there's a number of people, and you know, but most of them have been discouraged, like I say, in the licensing process. And as a matter of fact, you know, Art, the you can be my guest and come out when we launch.
+Oh yes, there's a number of people, and you know, but most of them have been discouraged, like I say, in the licensing process. And as a matter of fact, you know, Art, the you can be my guest and come out when we launch.
 
 [01:52:27] Art Bell:  
 I'd love.
@@ -1694,16 +1694,22 @@ Black Rock. That's about 120 miles north of Reno.
 I can do that. I can do that. Now when?
 
 [01:52:40] Ky Michaelson:  
-I I can't off the air. I can give you the date.
+I, I, I can't. Off the air I can give you the date.
 
 [01:52:43] Art Bell:  
-Oh, you you can't air.
+Oh, you, you can't-
 
 [01:52:44] Ky Michaelson:  
-I can't because we can only have 45 people out there.
+On the air I can't because we can only have 45 people out there.
 
 [01:52:47] Art Bell:  
-Is that all? Yep. Why?
+Is that all?
+
+[01:52:48] Ky Michaelson:  
+Yep.
+
+[01:52:49] Art Bell:  
+Why?
 
 [01:52:50] Ky Michaelson:  
 Because of the danger. You know, really interesting. You know, I had the space transportation department came out to Black Rock, and I asked them what their main concern. There's no. I mean, there is nothing, nothing out there. And I said, so how many stop signs have you seen on the way up here? Just got to be facetious. Yeah. I said, you tell me what your main concern is. Yeah. And he says, protecting the public. I said, don't give me that garbage. If that's the case, you would stop every air show where they send supersonic fighter planes over the heads of 100,000 people.

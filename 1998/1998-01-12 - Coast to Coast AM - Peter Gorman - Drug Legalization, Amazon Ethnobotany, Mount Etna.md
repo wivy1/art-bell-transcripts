@@ -935,7 +935,13 @@ Does it really?
 Yeah. Oh, we'll see. It went up past the two-month line. It really, it's a real change. So, I'm excited. I'm going to be renting my sister-in-law's riverboat, one of the biggest riverboats in all of Peruvian Amazonia, about 120 feet long and 30 feet wide with three decks, and you know, I'm going to do some plant collecting out there and some fossil collecting and some artifact collecting and play with my kids and you know.
 
 [01:32:05] Art Bell:  
-Yeah, I know. I think, have a good time. I know. I wish I could go. All right, here we go. I promised them phone action this hour, so it's here. West of the Rockies, you're on the air with Peter Gorman. Where are you, please?
+Yeah, I know.
+
+[01:32:06] Peter Gorman:  
+I think, have a good time.
+
+[01:32:07] Art Bell:  
+I know. I wish I could go. All right, here we go. I promised them phone action this hour, so it's here. West of the Rockies, you're on the air with Peter Gorman. Where are you, please?
 
 [01:32:17] Caller 5 (Shadow Raven):  
 Yeah, I'm in California. This is Shadow Raven, and I was wondering. Somebody called earlier, and they were talking about hallucinogens, how they're getting stronger. I've heard just a little bit about something called Snowflake, and from what I heard about it, it's pretty darn strong. I was wondering if you knew anything about it.
@@ -1781,7 +1787,13 @@ Not possible. I'll tell you what. It is erupting.
 Yeah, I did. I saw it on your web page. I saw the BBC news.
 
 [02:29:26] Art Bell:  
-Were those cool photographs or what? Great. You can go up there and actually see the live cam. And I would imagine beginning at about this time of the morning, we're going to begin getting live shots of Etna.
+Were those cool photographs or what?
+
+[02:29:29] Caller 22:  
+Great.
+
+[02:29:29] Art Bell:  
+You can go up there and actually see the live cam. And I would imagine beginning at about this time of the morning, we're going to begin getting live shots of Etna.
 
 [02:29:41] Caller 22:  
 Yeah, the reason why I called was because there's a web page called Eye on the World, and it has. If you

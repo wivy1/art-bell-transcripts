@@ -203,7 +203,7 @@ Yes.
 And they say, here's the opening paragraph in that report: "Far, far beyond the solar system's nine known planets, a body as massive as Mars may once have been part of our system, and it might still be there."
 
 [00:19:16] Art Bell:  
-Ah, you know, I read the same story. Ah, you are. Yes, I know. I read exactly the same story, and when I read it, I thought of you. Actually, they say that, "Might still be there." Absolutely fascinating, Zecharia. We're at the bottom of the hour, so hold on. That's plenty to digest for one segment. Oh my! So our genetic makeup is all recorded, duly recorded. Now they're done. But there's these genes that they can't account. These alien genes is what they're calling them. And then there's that alien exorcism in the New York Times. Oh my! I'm sure Zecharia's smiling. I'm Art Bell. This is Coast to Coast AM.
+Ah, you know, I read the same story. Ah, you are. Yes, I know. I read exactly the same story, and when I read it, I thought of you. Actually, they say that, "Might still be there." Absolutely fascinating, Zecharia. We're at the bottom of the hour, so hold on. That's plenty to digest for one segment. Oh my! So our genetic makeup is all recorded, duly recorded. Now they're done. But there's these genes that they can't account. These alien genes is what they're calling them. And then there's that alien exorcism in the New York Times. Oh my, my! I'm sure Zecharia's smiling. I'm Art Bell. This is Coast to Coast AM.
 
 [00:20:17] Ross Mitchell:  
 Wanna take a ride? The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -476,7 +476,13 @@ Maybe there'd be a correction.
 Well, at the very least, if you don't call, I guarantee you, a lot of my listeners will. Zecharia Sitchin, as always, it is an incredible pleasure to have you here. And every time you're here for one hour, I always say, "Hey, Zecharia, how come I always only get one hour?" And you always say, "Oh, Art, next time we'll have more time."
 
 [00:39:43] Zecharia Sitchin:  
-Well, you know, there is the time difference. Yeah. It's already 2 a.m. in New York.
+Well, you know, there is the time difference.
+
+[00:39:47] Art Bell:  
+Yeah.
+
+[00:39:47] Zecharia Sitchin:  
+Now it's already 2 a.m. in New York.
 
 [00:39:50] Art Bell:  
 Well, say the words anyway.
@@ -797,7 +803,13 @@ Yeah.
 And the hair was burned off of mine, but it was like consuming battery acid. I was burning from the inside and out. Not only burning from the inside and out, I could not move. I couldn't see. The lightning had put a ball of fire that went around the room. It burnt my eyes so bad, and here I am, Art.
 
 [00:57:09] Art Bell:  
-I've seen this happen to cartoon characters. You know, they come out smoking and singed. Well, for a real human with real lightning, it's not so humorous. And it stopped you. Oh. In other words, they found you. They called. What'd they do?
+I've seen this happen to cartoon characters. You know, they come out smoking and singed. Well, for a real human with real lightning, it's not so humorous. And it stopped you.
+
+[00:57:20] Dannion Brinkley:  
+Oh.
+
+[00:57:20] Art Bell:  
+In other words, they found you. They called. What'd they do?
 
 [00:57:24] Dannion Brinkley:  
 Went next door and called the paramedics.
@@ -977,7 +989,19 @@ Yep. Yep. Yep.
 Well, when she hit my chest and I didn't feel it, when she hit my chest and I didn't feel it, that was the end of all that life stuff. All of a sudden, I'm back in that blue-gray place, and I'm floating, and I roll over, like a- like rolling over or changing perspective is a better term. And I see her frantically working on me. I see myself. Tommy gets there. I didn't know what auras were then, Art. I never heard of an aura, and I wouldn't have given a crap what an aura was.
 
 [01:07:48] Art Bell:  
-Yeah, I want to understand this though. Here you are now, out again of your body after getting whacked, and you didn't feel it so obviously. You were gone again, but yes. Were you? You were in the room above the room. You were observing this from what sort of vantage point?
+Yeah, I want to understand this though. Here you are now, out again of your body
+
+[01:07:54] Dannion Brinkley:  
+Right.
+
+[01:07:54] Art Bell:  
+After getting whacked, and you didn't feel it, so obviously you were gone again, but-
+
+[01:07:57] Dannion Brinkley:  
+Yes.
+
+[01:07:59] Art Bell:  
+Were you- you were in the room above the room. You were observing this from what sort of vantage point?
 
 [01:08:06] Dannion Brinkley:  
 I'd have to say I was. I mean, when you start to think about it from those points, I was to the left, where the doorway, the bed. You came in down the hallway, then there was the doorway, and then there was the bed, which was like perpendicular to the doorway. And I was on the floor then. The doorway was to my right, and to my dead right, to the person lying there, to his right. And I was from a vantage point above the door, which was my left, the real me.

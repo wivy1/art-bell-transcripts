@@ -989,13 +989,25 @@ The ark is real. The ark of the covenant is real. So we want to know now: is it 
 You do that, Ed. You would then have the ability to, prior to making that information public, going there. Would you do that?
 
 [01:13:46] Edward A. Dames:  
-No, I want to make the information accessible to the public as soon as we get it. As soon as we're going to home in on this.
+No, I want to make the information accessible to the public as soon as we get it. As soon as- we're going to home in on this.
 
 [01:13:55] Art Bell:  
 Are you sure you would be doing a good thing?
 
 [01:13:57] Edward A. Dames:  
-I can't to be sure. Would be to go into my mind. Mine is a very fallible thing. The wonderful thing about technical remote viewing is that it you have to leave your ego and your intellectualization and your ratiocination outside of a remote tuning session-you have to drop all that behind. It's direct knowledge. So, for in a case like this, to make that kind of decision, you have to kind of go by your feelings, by your heart, so to speak. And it feels right to me. Okay. Feels like it's right for this thing to see the light of day. All right, Ed. If it's not, it's not meant to be.
+I can't to be sure. Would be to go into my mind. Mine is a very fallible thing. The wonderful thing about technical remote viewing is that it you have to leave your ego and your intellectualization and your ratiocination outside of a remote viewing session-you have to drop all that behind. It's direct knowledge. So, for in a case like this, to make that kind of decision, you have to kind of go by your feelings, by your heart, so to speak. And it feels right to me.
+
+[01:14:31] Art Bell:  
+Okay.
+
+[01:14:31] Edward A. Dames:  
+Feels like it's right for this thing to see the light of day.
+
+[01:14:34] Art Bell:  
+All right, Ed.
+
+[01:14:34] Edward A. Dames:  
+If it's not, it's not meant to be.
 
 [01:14:38] Art Bell:  
 Well, that's a good point. Hold it right there. We'll be right back. I'm Art Bell. This is Coast to Coast AM. Ed Dames will be right back with your phone calls.

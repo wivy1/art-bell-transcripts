@@ -1779,6 +1779,12 @@ That's better.
 I wanted to ask one more thing about the. Did you ever hear about the mark of the beast being a chip?
 
 [02:09:46] Art Bell:  
+Oh, oh-
+
+[02:09:46] Caller 7 (Barbara):  
+Microchip.
+
+[02:09:47] Art Bell:  
 Oh yes, everybody's heard about that. Thank you. Oh yeah, that the mark of the beast will be a chip implanted into us against our will, or that we will be-
 
 [02:10:00] Edward A. Dames:  

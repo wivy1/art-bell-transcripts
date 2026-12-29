@@ -595,7 +595,7 @@ Yes, they are. They are abrupt. The beginnings of those, I believe, occurred in 
 And when this comes, there will be high winds. There will be volcanic action. I guess there will be tectonic movement.
 
 [01:21:21] Gordon-Michael Scallion:  
-Right. Tectonic movement, as I just read from Notes from the Cosmos, is directed by magnetic forces. Electromagnetic forces is what is the driving force, and it's all this is. It generally affects the basic elements: Earth, air, water, fire. And those things are put out of proportion in any fashion, any one of them, you then increase pressures and then have tectonic plates move. And so we're going to, and of course anywhere in the world where there is stress, you get it. And of course most of our populations are on coastal areas.
+Correct. Tectonic movement, as I just read from Notes from the Cosmos, is directed by magnetic forces. Electromagnetic forces is what is the driving force, and it's all this is. It generally affects the basic elements: Earth, air, water, fire. And those things are put out of proportion in any fashion, any one of them, you then increase pressures and then have tectonic plates move. And so we're going to, and of course anywhere in the world where there is stress, you get it. And of course most of our populations are on coastal areas.
 
 [01:22:06] Art Bell:  
 That's right.
@@ -610,7 +610,13 @@ Well, you must have looked at your own situation selfishly, at least. New Hampsh
 Yeah, I would like very much to tell you and your listeners that I made this conscious decision years ago as a result of what I saw. Unfortunately, as I stated in my book, that's not what happened. I had a series of dreams that showed me a map and told me to go to this specific area. Didn't say why. He just said you need to go to this area, and I didn't pay attention to it, and then it just repeated itself. And finally, I gave up. And basically, you know, I've always lived in a city, and a rural life was not something that was part of my plan, you know. And my plan was to be on the water always. And so I came up here. I looked at it, and I said, "No, I'm. This is not for me. This is way too isolated." And then you know, it just it never stopped. The dreams were at least once, if not twice a week. After about a year, we found that things in our lives had changed, and we needed to move. And so I said, "Well, this is the perfect opportunity to go back to the Gulf Coast of Florida and live there." Even though I had that experience there, I still felt good in the sun and I enjoyed the salt water and I enjoyed sailing. I wanted to go back with my family. And fears just weren't open to me. And then finally, in desperation, we left the other house. And in desperation, we went back up here, and drove by a place, and all of a sudden, I found myself tearing up this driveway, not knowing why. And the person came out, and I said, "do you know any land or property for sale?" He said, "yeah." He said, "This place is." And so, looking back with hindsight now, I could see the reasons why this helped me learn about community, self-sufficiency, gardening. It led me to live the things that I will in the future be talking about. So instead of talking about it, I actually live these things.
 
 [01:25:04] Art Bell:  
-When you and I did a show previously, you said you saw on the West Coast visions of shattered glass. You saw thousands or millions of refugees coming from California over the mountains. Does that vision remain the same?
+When you and I did a show previously, you said you saw on the West Coast visions of shattered glass. You saw thousands or millions of refugees coming from California over the mountains.
+
+[01:25:20] Gordon-Michael Scallion:  
+Mm-hmm.
+
+[01:25:21] Art Bell:  
+Does that vision remain the same?
 
 [01:25:24] Gordon-Michael Scallion:  
 Yes, that's and even non-visual. And simply just look at recent occurrences that have occurred in cities, we can see what happens when the ground shakes. You can get a building to sway if you've engineered it correctly, like in Japan and some of the new construction in the West Coast. That we can take a force, you know, six, seven, or even an eight earthquake. Well, the quakes I see are going to be ten, twelve, fifteen in the future. So, but when these buildings start swaying and you get winds that whip up two, three hundred miles an hour, you're going to see these glass panes popping out, and I would see them in the streets. Just it would fill up the streets, and you couldn't. It would bury cars and shattered glass. And then I saw caravans of cars, lights on at night heading over the desert in California into what I call tent cities established on the border of California and Nevada and they're just streams of traffic on the highways and just tents set up by it. You know, it's like the military was banging huge tents, you know, thousands of tents.
@@ -1176,7 +1182,13 @@ And oh, that's scary stuff.
 Yes, it is, and I think that it will occur as he has suggested. It will occur.
 
 [02:17:13] Caller 7 (Ray):  
-The way things are going, I'm thinking that too. Hey, I was just I was wondering, have you heard anything lately from the Wave Rider? Anything about him?
+The way things are going, I'm thinking that too.
+
+[02:17:16] Art Bell:  
+Mm-hmm.
+
+[02:17:17] Caller 7 (Ray):  
+Hey, I was just - I was wondering, have you heard anything lately from the Wave Rider? Anything about him?
 
 [02:17:25] Art Bell:  
 I have had a fax of concern from his friend in Texas, but nothing directly from the Wave Rider himself. And his friend now fears he is dead.
@@ -1383,7 +1395,7 @@ I was wondering if that might be related to the polar shift that Mister Scallion
 Well, what Mister Scallion is suggesting is that Earth magma is moving; that there are changes going on within the Earth that are occurring because of what's going on on the Sun, and that a lot of the warming is due to magma below our ocean, and it's entirely plausible. Particularly if you listen to people like Stan Deyo, who look at maps of the ocean and see this tremendous heating where there ought to be none.
 
 [02:25:46] Caller 12 (Ben):  
-Well, I just I didn't know. Usually, when it the ecology of the planet, it's like the it's like a domino effect. You start messing with one thing, and it tends to cause a chain reaction, leads to something bigger.
+Mm-hmm. Well, I just - I didn't know. Usually, when it - the ecology of the planet, it's like the it's like a domino effect. You start messing with one thing, and it tends to cause a chain reaction, leads to something bigger.
 
 [02:25:57] Art Bell:  
 That's right.
@@ -1425,7 +1437,13 @@ It all sort of adds up to a meteor impact, a large meteor impact in the Pacific 
 Right,
 
 [02:28:23] Caller 13 (Ron):  
-A lot of the areas that would be inundated. It also, I mean, it ties in with a lot of people, like Mr. Cayce talking about Carolinas being changed in the twinkling of an eye. I think he said it was. It would be like if a meteor hit this large. It'd be very large earthquakes. It would put out electromagnetic pulses. I think a Russian scientist called it a magnetohydrodynamic pulse,
+A lot of the areas that would be inundated. It also, I mean, it ties in with a lot of people, like Mr. Cayce talking about Carolinas being changed in the twinkling of an eye, I think he said.
+
+[02:28:36] Art Bell:  
+Mm-hmm.
+
+[02:28:36] Caller 13 (Ron):  
+It was - it would be like if a meteor hit this large. It'd be very large earthquakes. It would put out an electromagnetic pulse. I think a Russian scientist called it a magnetohydrodynamic pulse,
 
 [02:28:51] Art Bell:  
 Right.

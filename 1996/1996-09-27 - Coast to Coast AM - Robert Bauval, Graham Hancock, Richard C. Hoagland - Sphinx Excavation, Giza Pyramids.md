@@ -73,11 +73,17 @@ Rory Milliken is the representative of the Canadian government.
 [00:15:08] Richard C. Hoagland:  
 He's the Canadian government rep, yes.
 
-[00:15:09] Art Bell:  
-He was there at the meeting.
+[00:15:09] Graham Hancock:  
+He was there at the meeting?
 
 [00:15:09] Richard C. Hoagland:  
-He was at the meeting, yes. What I said was that I saw myself in a position to provide information I thought would be important for Doctor Schor in his investigations, because of the high-level connections between this government, the American government, and Egypt that can be proven now through the NASA connection, up to and including certain NASA personnel that were pivotally important. You know, there's a key Egyptian whose name I don't really want to mention a lot tonight, who shows up
+He was at the meeting, yes.
+
+[00:15:11] Graham Hancock:  
+Good.
+
+[00:15:13] Richard C. Hoagland:  
+What I said was that I saw myself in a position to provide information I thought would be important for Doctor Schor in his investigations, because of the high-level connections between this government, the American government, and Egypt that can be proven now through the NASA connection, up to and including certain NASA personnel that were pivotally important. You know, there's a key Egyptian whose name I don't really want to mention a lot tonight, who shows up
 
 [00:15:43] Graham Hancock:  
 Well, let's share that with the public, Richard.

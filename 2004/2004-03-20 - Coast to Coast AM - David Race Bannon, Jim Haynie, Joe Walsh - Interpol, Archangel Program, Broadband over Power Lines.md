@@ -941,7 +941,13 @@ Right, and well said, Art. Within the law, and there are certainly states that s
 Would you? Would it be your opinion, Doctor, that perhaps for this crime, for child pornography, for the trafficking in children, when convicted of that crime, that perhaps the death penalty should be applied?
 
 [01:42:54] David Race Bannon:  
-Well, based on what I used to do for a living and on all of the training, I think so emphatically. I truly believe that some of these individuals are evil to their core. You know, you've heard, Art, how people say that oh, you know, everyone's decent, only their actions are evil. Yeah. Not these guys. I've looked into their eyes. I've seen their actions. I've had to work undercover with them, and they are evil in their very souls.
+Well, based on what I used to do for a living and on all of the training, I think so emphatically. I truly believe that some of these individuals are evil to their core. You know, you've heard, Art, how people say that oh, you know, everyone's decent, only their actions are evil.
+
+[01:43:13] Art Bell:  
+Yes.
+
+[01:43:13] David Race Bannon:  
+Not these guys. I've looked into their eyes. I've seen their actions. I've had to work undercover with them, and they are evil in their very souls.
 
 [01:43:24] Art Bell:  
 And that's such an interesting, really interesting comment. I mean, so then, this lust they have for children is it goes across and controls literally everything they do all their lives, and you see in that you really see in those people what we would recognize as the real McCoy, real real evil.

@@ -1543,7 +1543,19 @@ The only thing that I've never heard about a rod is that it makes noise. Rods ha
 Yeah, I was watching a TV show, and I think I might have seen one. It was a live show, and it looked like one. It just you know passed through the screen.
 
 [01:43:54] Art Bell:  
-That's right. So that's how Jose has found many of those the rods that he has documented on TV shows and movies. The camera catches them before the human eye. Right. Then of course you can slow it down, and you can see the rods. So the answer to your question is, of course, I think he has a very, very, very compelling case. Jose Escamilla is a very interesting person. He has made what I consider to be a valid discovery about an apparent life form that coexists on this planet with us, all around us. Increasingly, people begin are beginning to see these things as well, or catch glimpses of them. Wildcard line, you're on the air. Hello.
+That's right. So that's how Jose has found many of those the rods that he has documented on TV shows and movies. The camera catches them
+
+[01:44:05] Caller 27 (Dan):  
+Uh-huh.
+
+[01:44:06] Art Bell:  
+before the human eye.
+
+[01:44:07] Caller 27 (Dan):  
+Right.
+
+[01:44:08] Art Bell:  
+Then of course you can slow it down, and you can see the rods. So the answer to your question is, of course, I think he has a very, very, very compelling case. Jose Escamilla is a very interesting person. He has made what I consider to be a valid discovery about an apparent life form that coexists on this planet with us, all around us. Increasingly, people begin are beginning to see these things as well, or catch glimpses of them. Wildcard line, you're on the air. Hello.
 
 [01:44:38] Caller 28 (Susan):  
 Hi, Art. This is Susan from Denver. KHOW 630.
@@ -1993,10 +2005,16 @@ Finding ways around it,
 Right.
 
 [02:05:53] Caller 33 (Dennis):  
-The only thing I can think of as to why they would want to do that is, it's not in our interest to know that.
+The only thing I can think of as to why they would want to do that is, it's not in our interest to know that. Okay. Why?
 
-[02:06:00] Art Bell:  
-Okay, I agree with you. The only thing I can come up with... Well, everybody says there should be absolute total openness, and I'm sorry, but that's generally bunk. There are some things that the public should not be told about, and I could think of several categories, but I happen to agree with that scenario, which does not make me popular.
+[02:06:01] Art Bell:  
+I agree with you.
+
+[02:06:03] Caller 33 (Dennis):  
+The only thing I can come up with...
+
+[02:06:04] Art Bell:  
+I mean, you know, everybody says there should be absolute total openness, and I'm sorry, but that's generally bunk. There are some things that the public should not be told about, and I could think of several categories, but I happen to agree with that scenario, which does not make me popular.
 
 [02:06:20] Caller 33 (Dennis):  
 The only thing I can think of is that we happen to be in a contested region of space.
@@ -2170,7 +2188,13 @@ I just want to let you know about my cat.
 What about your cat?
 
 [02:11:38] Caller 36 (AJ):  
-He was. It's tomcat. It's black and white, named Sylvester. And I was sitting there at my desk and working, and I took a little break. Just turned around, was watching him laying on the floor, and all of a sudden he meowed like if you stepped on his tail or something.
+He was. It's tomcat. It's black and white, named Sylvester.
+
+[02:11:41] Art Bell:  
+Mm-hmm.
+
+[02:11:42] Caller 36 (AJ):  
+And I was sitting there at my desk and working, and I took a little break. Just turned around, was watching him laying on the floor, and all of a sudden he meowed like if you stepped on his tail or something.
 
 [02:11:54] Art Bell:  
 Right.
@@ -2650,7 +2674,19 @@ Now, do you really think that I believe your pig says 19.5?
 No, no, no, that- can you hear- can you- it? Can you hear? Can you get? Can you hear that?
 
 [02:40:35] Art Bell:  
-That's a pig. Yeah. Can you hear it? That's a pig. Let's hear it again.
+That's a pig?
+
+[02:40:36] Caller 42 (Jerry):  
+Yeah. Can you hear it?
+
+[02:40:37] Art Bell:  
+That's a pi-
+
+[02:40:39] Caller 42 (Jerry):  
+Come on.
+
+[02:40:40] Art Bell:  
+Let's hear it again.
 
 [02:40:41] Caller 42 (Jerry):  
 Oh, I can't get you to do it again. Come on, Hannah. Hannah, come on, come on, come on, Hannah. Well, where's Uncle Jerry? Where's Uncle Jerry? Come on, Uncle. Come on, babe. Can you hear that?

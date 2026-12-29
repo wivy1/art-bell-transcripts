@@ -240,7 +240,13 @@ Well, that's true.
 So bringing them down, it is true that you can harden systems, but you pay a tremendous price for that. And so it gets much like we did with the Soviets. It's just too expensive to harden everything, so you can't protect them. Tremendous amounts of pulse power induced into electrical grids. We know will burn out selected electrical equipment. You can short things out. I mean,
 
 [00:26:51] Art Bell:  
-May I stop you? Is there a way to induce a gigantic pulse, for example, into a nation's electrical system, short of a nuclear detonation?
+May I stop you? Is there a way to induce a gigantic pulse, for example, into a nation's electrical system, short of a-
+
+[00:27:03] John B. Alexander:  
+Nuclear?
+
+[00:27:04] Art Bell:  
+A nuclear detonation?
 
 [00:27:06] John B. Alexander:  
 Sure, and one of the things we have now, of course, is with precision weapons, you can fly very close to your target, so that electrical pulse can be produced, you know, by standard explosives as well as by nuclear. It's just more exaggerated in the nuclear one. And that, of course, we found out after World War II as kind of an unexpected side effect. But you get a huge footprint. One of the problems, excuse me, with such systems is that you got to be quite a ways away from them yourself, or you have this tremendous fratricide issue because your equipment can be as subjected to the pulse as is the adversaries.
@@ -467,7 +473,7 @@ Of course. That would have been an alternative prior to the rocket, right? Do yo
 No, I have a guess there, but it's no better than anybody else's. I come down on the side of a very unfortunate accident.
 
 [00:54:43] Art Bell:  
-Do you buy the conventional explanation? They're leaning toward the heated air conditioning units causing some.
+Do you buy the conventional explanation? They're leaning toward the heated air conditioning units causing some sort of-
 
 [00:54:54] John B. Alexander:  
 I'm not sure what specific unit, but my guess is that you talked before about fuel air. That's basically what you're talking about is a fuel-air explosion set off by something. But again, I I like to get into any detail because I do not have any more knowledge than and probably less than many other people listening.

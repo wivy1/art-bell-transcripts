@@ -209,7 +209,13 @@ Yes, to a large extent, the career of Casaroli is mirrored in the what we say in
 Mhm.
 
 [00:24:20] Malachi Martin:  
-That was the name that he this man had. To a large extent, the effect was disastrous because he implemented the policy of live and let live with the communist regimes and established relations with them. It was the first time that you'd find a cardinal of the Holy Roman Catholic Church clinking glasses in the Kremlin with those who, at that same time, were persecuting his fellow co-religionists throughout the Soviet Empire.
+That was the name that he this man had. To a large extent, the effect was disastrous because he implemented the policy of live and let live with the communist regimes
+
+[00:24:33] Art Bell:  
+Mm-hmm.
+
+[00:24:34] Malachi Martin:  
+And established relations with them. It was the first time that you'd find a cardinal of the Holy Roman Catholic Church clinking glasses in the Kremlin with those who, at that same time, were persecuting his fellow co-religionists throughout the Soviet Empire.
 
 [00:24:51] Art Bell:  
 Well, going back even further, there was also the sound of clinking glasses with the Nazis, was there not?
@@ -347,7 +353,13 @@ Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-8
 And my guest from New York City is Father Malachi Martin. Will we get back to where we began? I rather doubt it. He rather doubts it. He suggests the changes in the Vatican and the Church are irreversible. And so I've got a couple of questions about all of that. His book, the one we're discussing at the moment, "Windswept House," is interestingly a novel. It's supposed to be fiction, but it's not. We'll ask him why he wrote it that way in a few moments. At any rate, that's kind of what's ahead for tonight. More Father Malachi Martin. We are going to get phones fairly quickly. In the past, I've kept the good father away from the phones. Tonight, that will not be the case. I have a few more questions, and then we're going to open it up. So stay right where you are. Well, all right. To summarize the first hour with Father Martin, Father Martin is a conservative within the church, even a fundamentalist. He suggests that the church has irreversibly begun to move away from all of its original teachings and tenets, irreversibly so once again, and that this will produce changes, of course, in society because the church, not only the Catholic Church, but churches and religions worldwide, have been pillars on which societal behavior is based, and I think that pretty well sums it up. "Windswept House" is a novel. It is fiction, except it isn't fiction, is it, Father?
 
 [00:45:25] Malachi Martin:  
-No, it's not. But it's far easier and allows some room for your imagination, and therefore for explanation of what is happening, the dire happening to the Roman Catholic Church, which up to, what, 40 years ago, was a monolith in society, Europe and the Americas especially, but worldwide too. And to describe this, of course, you're going to walk on several people's feet, and you're going to have to discuss existing people, which one must always do with reverence, with a certain respect because they are there, and their office, they hold high office. So the mode of we actually, Art, you know, in America we've invented this. The man who really made it work was Norman Mailer, but even an American writer like Taylor Caldwell, she used what we now call faction. It's not fiction and it's not fact. It's mirroring the factual situation by imaginative processes, and this is an example of what they call a faction.
+No, it's not. But it's far easier and allows some room for your imagination, and therefore for explanation of what is happening, the dire happening to the Roman Catholic Church, which up to, what, 40 years ago, was a monolith in society, Europe and the Americas especially, but worldwide too. And to describe this, of course, you're going to walk on several people's feet,
+
+[00:46:02] Art Bell:  
+Mm-hmm.
+
+[00:46:03] Malachi Martin:  
+And you're going to have to discuss existing people, which one must always do with reverence, with a certain respect because they are there, and their office, they hold high office. So the mode of we actually, Art, you know, in America we've invented this. The man who really made it work was Norman Mailer, but even an American writer like Taylor Caldwell, she used what we now call faction. It's not fiction and it's not fact. It's mirroring the factual situation by imaginative processes, and this is an example of what they call a faction.
 
 [00:46:48] Art Bell:  
 Well, would you go so far as to say that within portions of the Vatican there is virtually a Satanism?
@@ -365,7 +377,13 @@ Because eventually, first of all, there is a thing called scandal. Scandal in th
 Well, unless you expect this movement to remain underground for nearly all eternity ahead, isn't there going to have to be a shock?
 
 [00:49:03] Malachi Martin:  
-Oh yes, oh yes, ultimately yes. There's no doubt about it. And I could say this: I dislike predictions, in spite of the fact that my name Malachi is the name of a prophet, a minor prophet in the Hebrew Bible. I dislike predicting that this can't go on for long within the Catholic Church. Something is going to give. It's going to implode. Something is going to give. That will be the day of reckoning.
+Oh yes, oh yes, ultimately yes. There's no doubt about it. And I could say this: I dislike predictions, in spite of the fact that my name Malachi is the name of a prophet, a minor prophet in the Hebrew Bible. I dislike predicting that this can't go on for long within the Catholic Church. Something is going to give. It's going to implode. Something is going to give.
+
+[00:49:30] Art Bell:  
+Do you-
+
+[00:49:30] Malachi Martin:  
+That will be the day of reckoning. Sorry, Art.
 
 [00:49:31] Art Bell:  
 Can you imagine the mechanism by which something will give?
@@ -603,7 +621,13 @@ Because the cardinal who showed it to me had been present at a meeting held by P
 Mm-hmm.
 
 [01:11:53] Malachi Martin:  
-And he also had a different outlook on life, which, in 2 years later, opening the Vatican Council, he echoed very succinctly and almost contemptuously in the middle of his speech on October 11, 1962, in St. Peter's, to the assembled bishops who had come for the Vatican Council and the visitors. The place was crowded, a huge basilica. He derided, contemptuously, the people he called prophets of doom. And there was no doubt in any of our minds he was talking about the three prophets of Fatima. He was against that.
+And he also had a different outlook on life, which, in 2 years later, opening the Vatican Council, he echoed very succinctly and almost contemptuously in the middle of his speech on October 11, 1962, in St. Peter's, to the assembled bishops who had come for the Vatican Council and the visitors. The place was crowded, a huge basilica. He derided, contemptuously, the people he called prophets of doom. And there was no doubt in any of our minds he was talking about the three prophets of Fatima.
+
+[01:12:41] Art Bell:  
+Mm-hmm.
+
+[01:12:42] Malachi Martin:  
+He was against that.
 
 [01:12:44] Art Bell:  
 There are those within the church who minimize what is contained in the third secret,
@@ -819,7 +843,19 @@ I have had over the years many, many guests on what is called an out-of-body exp
 Yeah.
 
 [01:30:43] Art Bell:  
-I have heard many descriptions of how this occurs. That frequently there is a feeling of being paralyzed and a large humming sound, and then people will find themselves outside their body. I was lying in a hotel room in Paris, and something happened to me, Father. It's there was no humming, there was no feeling of being paralyzed, but never in my life have I experienced this, and I have a hard time finding words to describe. But I'll do the best I can. Suddenly, I, without question, accelerated at an indescribable speed up, straight up into a place that didn't have form and didn't have things that I saw, but it had indescribable joy. It had the most satisfying, incredible feeling I've ever felt. It was very short. I was very shocked, very surprised by it. It was brief, and I came. A shop. I came right back that fast, and I woke up my poor wife and sat there saying, "Honey, I don't know. This was you know I've had in my life flying dreams before, and when I wake up, I recognize that I have been dreaming. No, I did not dream. This is something that happened to me.
+I have heard many descriptions of how this occurs. That frequently there is a feeling of being paralyzed and a large humming sound, and then people will find themselves outside their body.
+
+[01:30:55] Malachi Martin:  
+That's right.
+
+[01:30:56] Art Bell:  
+I was lying in a hotel room in Paris,
+
+[01:30:59] Malachi Martin:  
+Yes.
+
+[01:31:00] Art Bell:  
+And something happened to me, Father. It's there was no humming, there was no feeling of being paralyzed, but never in my life have I experienced this, and I have a hard time finding words to describe. But I'll do the best I can. Suddenly, I, without question, accelerated at an indescribable speed up, straight up into a place that didn't have form and didn't have things that I saw, but it had indescribable joy. It had the most satisfying, incredible feeling I've ever felt. It was very short. I was very shocked, very surprised by it. It was brief, and I came. A shop. I came right back that fast, and I woke up my poor wife and sat there saying, "Honey, I don't know. This was you know I've had in my life flying dreams before, and when I wake up, I recognize that I have been dreaming. No, I did not dream. This is something that happened to me.
 
 [01:32:21] Malachi Martin:  
 No, no, that was an out-of-body experience in the technical sense of the word. Not that you left your body, but it does happen. It would be very interesting. Sometime you must scribble on a bit of paper the name of the place you were sleeping in. And what part of Paris?
@@ -903,7 +939,19 @@ If I were to sort of abandon any strict control and give you what I think, and t
 My God.
 
 [01:39:09] Malachi Martin:  
-Now, but add this in to the factor. This following thing in: you have an angel, a guardian angel. You also have a birthday angel. The latter was assigned to you on your birthday. The guardian angel was assigned to you when you were just a little zygote clinging to the endometrial wall of your mother's womb. They accompany you. Some people they start talking to them very early on. Other people they don't. It all depends on the angel, and depends on one oneself. I would classify this as belonging to your angel's messages, molding you. And it may be that you will be demand God will demand something special of you, since He's given you something special. I do not know, sir. I don't know you, and probably will never talk.
+Now, but add this in to the factor. This following thing in: you have an angel, a guardian angel. You also have a birthday angel. The latter was assigned to you on your birthday. The guardian angel was assigned to you when you were just a little zygote clinging to the endometrial wall of your mother's womb.
+
+[01:39:34] Caller 2:  
+Mm.
+
+[01:39:36] Malachi Martin:  
+They accompany you. Some people they start talking to them very early on.
+
+[01:39:43] Caller 2:  
+Mm-hmm.
+
+[01:39:44] Malachi Martin:  
+Other people they don't. It all depends on the angel, and depends on one oneself. I would classify this as belonging to your angel's messages, molding you. And it may be that you will be demand God will demand something special of you, since He's given you something special. I do not know, sir. I don't know you, and probably will never talk.
 
 [01:40:06] Art Bell:  
 Sir, we've got to hold it there. I'm afraid.
@@ -1062,10 +1110,28 @@ I have three questions for you, Father Martin, and they stem from your book, "Ho
 Fine.
 
 [01:50:28] Caller 4 (Michael):  
-What is about the church itself? If it's just, I was always raised with the thought that the church is the collective sum of the congregation, that the practices within it also, and the people that make it up.
+What is about the church itself? If it's just, I was always raised with the thought that the church is the collective sum of the congregation, that the practices within it also,
+
+[01:50:38] Malachi Martin:  
+No.
+
+[01:50:38] Caller 4 (Michael):  
+And the people that make it up.
 
 [01:50:40] Malachi Martin:  
-No, it's not quite that. It is. It is the assembled people who are in the state of grace, sanctifying grace in this life, and those who are in purgatory, and those who are in heaven already. Okay. They, as the mystical body of Christ, because it's Christ who coagulates them all into a mystical being. And that is the church. Now we have also got an external organization, which Art and I have been discussing tonight, in its sorry condition. But that's only the external organization. The church itself is this mystical body of believers on earth, in purgatory, and in heaven. And they have, through their prelates, through their authentic prelates, they have the power of control of evil, if they want to use it.
+No, it's not quite that. It is. It is the assembled people who are in the state of grace, sanctifying grace in this life, and those who are in purgatory,
+
+[01:50:49] Caller 4 (Michael):  
+Mm-hmm.
+
+[01:50:49] Malachi Martin:  
+And those who are in heaven already.
+
+[01:50:51] Caller 4 (Michael):  
+Okay.
+
+[01:50:52] Malachi Martin:  
+They, as the mystical body of Christ, because it's Christ who coagulates them all into a mystical being. And that is the church. Now we have also got an external organization, which Art and I have been discussing tonight, in its sorry condition. But that's only the external organization. The church itself is this mystical body of believers on earth, in purgatory, and in heaven. And they have, through their prelates, through their authentic prelates, they have the power of control of evil, if they want to use it.
 
 [01:51:26] Caller 4 (Michael):  
 Now, how is it manifested through those priests, bishops, cardinals, monsignors to give you, I should say, you as an exorcist, the power to combat such evil?
@@ -1560,7 +1626,19 @@ On Fatima, Father Malachi, can you tell us if our country, the United States, is
 No, it's not mentioned specifically, but something very relevant to the states is mentioned.
 
 [02:14:54] Caller 8 (Barbara):  
-I see. I wanted to call on your professional experience as an exorcist get your opinion about what happened here. I'll try to be fast. I know the airtime is precious. It concerns my mother. She's 83 and good health, but she is demented. I took her to the front room for her afternoon nap. This is a couple of months ago. Put her on the sofa. I left. I was halfway down the hall when I heard a horrible shriek. I ran back to the room and she was in total body violent convulsions. I had never seen
+I see. I wanted to call on your professional experience as an exorcist to get your opinion about what happened here. I'll try to be fast. I know the airtime is precious.
+
+[02:15:04] Art Bell:  
+Please.
+
+[02:15:05] Caller 8 (Barbara):  
+It concerns my mother. She's 83 and good health, but she is demented.
+
+[02:15:11] Malachi Martin:  
+Yeah.
+
+[02:15:11] Caller 8 (Barbara):  
+I took her to the front room for her afternoon nap. This is a couple of months ago. Put her on the sofa. I left. I was halfway down the hall when I heard a horrible shriek. I ran back to the room and she was in total body violent convulsions. I had never seen
 
 [02:15:27] Malachi Martin:  
 Violent convulsion.

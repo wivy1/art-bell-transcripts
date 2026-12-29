@@ -88,8 +88,8 @@ I know. If it's verbatim and you can prove when you wrote what you wrote, there 
 [00:05:13] Bruce Wallace:  
 Well, there's different ways to win a war, and I think it's I've got plenty of time to exercise that option. But I'm relying on other tactics before then.
 
-[00:05:31] Art Bell:  
-When you first when you sent me the first fax, you said if you're unable to reach me due to my death or disappearance, you please please contact following people and tell them to be careful. And you list five people here. Why should those people suddenly have to be careful? Why should those people be notified if you're dead?
+[00:05:27] Art Bell:  
+Mm-hmm. When you first- when you sent me the first fax, you said if you're unable to reach me due to my death or disappearance, you please please contact following people and tell them to be careful. And you list five people here. Why should those people suddenly have to be careful? Why should those people be notified if you're dead?
 
 [00:05:53] Bruce Wallace:  
 Well, because they need to be careful because they know it's kind of I guess an analogy might be. And without getting political, but might be something like on the Vince Foster case.

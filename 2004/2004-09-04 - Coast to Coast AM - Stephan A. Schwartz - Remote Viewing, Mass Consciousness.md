@@ -393,7 +393,13 @@ But you couldn't go like crawl into bed and just ignore this, could you?
 No way. There's too much noise. There's some like metal framing around the outside of my house and it's rattling like hell. So.
 
 [00:25:41] Art Bell:  
-Yeah. Yeah. You don't go to sleep during that. Yeah. All right.
+Yeah. Yeah. You don't go to sleep during that.
+
+[00:25:45] Caller 8:  
+Yeah.
+
+[00:25:45] Art Bell:  
+All right.
 
 [00:25:46] Caller 8:  
 It's really hard.
@@ -1019,7 +1025,19 @@ It is, and I'm a little like a bulldog with a piece of red meat in my mouth when
 We'll be right back.
 
 [01:07:52] Art Bell:  
-Stephan, I discovered or stumbled into all of this that we're now talking about, I guess, back with this incredible series of experiments that I did that proved to me personally, and I think most of the audience who went through it and listened to it on the radio, that this is absolutely real. This whatever it is we're talking about right now, it's not BS. It's real. It's absolutely real. And how much we have yet to do? I have a feeling we're just on the very outer fringes of beginning to even discover that it's a real force. It's a real thing. But understanding it, not yet, and being able to direct it, I don't think we're quite ready for that yet. But maybe you feel differently. Do you?
+Stephan, I discovered or stumbled into all of this that we're now talking about, I guess, back with this incredible series of experiments that I did that proved to me personally, and I think most of the audience who went through it and listened to it on the radio, that this is absolutely real. This whatever it is we're talking about right now,
+
+[01:08:20] Stephan A. Schwartz:  
+Right.
+
+[01:08:20] Art Bell:  
+It's not BS. It's real.
+
+[01:08:22] Stephan A. Schwartz:  
+No.
+
+[01:08:22] Art Bell:  
+It's absolutely real. And how much we have yet to do? I have a feeling we're just on the very outer fringes of beginning to even discover that it's a real force. It's a real thing. But understanding it, not yet, and being able to direct it, I don't think we're quite ready for that yet. But maybe you feel differently. Do you?
 
 [01:08:44] Stephan A. Schwartz:  
 I think that remote viewing has gone from an obscure laboratory protocol into a social movement. There's now you know just do a Google. I mean, there's like 140,000 websites that come up on a remote do quote remote viewing end quote.

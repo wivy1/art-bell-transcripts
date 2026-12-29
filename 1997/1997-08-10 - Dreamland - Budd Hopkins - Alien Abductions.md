@@ -668,7 +668,13 @@ And came back out and guess the whole thing is a joke.
 Yeah.
 
 [01:10:23] Art Bell:  
-Now, with respect to abductions, Budd, with respect to Phoenix and all the other sightings, Las Vegas recently, it's happening more and more. Yes. They want to be seen. They want to be noticed. Do you think they're sitting up there saying, "Well, where the hell's our press?"
+Now, with respect to abductions, Budd, with respect to Phoenix and all the other sightings, Las Vegas recently, it's happening more and more and more and more.
+
+[01:10:33] Budd Hopkins:  
+Yes.
+
+[01:10:34] Art Bell:  
+They want to be seen. They want to be noticed. Do you think they're sitting up there saying, "Well, where the hell's our press?"
 
 [01:10:42] Budd Hopkins:  
 Well, Art, it's very, very hard, of course, to know exactly how an alien would think. I mean, that's one of the problems we have.
@@ -803,7 +809,13 @@ Here. Well, the book is so complex. As I said, there's virtually a cast of thous
 Nevertheless, the environment was mentioned.
 
 [01:27:17] Budd Hopkins:  
-Yeah. Oh yes. All right. That that has come up many times, but we don't know whether that's a real thing. As I pointed out, nobody likes to stay in a hotel that's dirty. From the aliens' point of view, that they would obviously favor a healthy environment on this planet.
+Yeah. Oh yes.
+
+[01:27:17] Art Bell:  
+All right.
+
+[01:27:18] Budd Hopkins:  
+That that has come up many times, but we don't know whether that's a real thing. As I pointed out, nobody likes to stay in a hotel that's dirty. From the aliens' point of view, that they would obviously favor a healthy environment on this planet.
 
 [01:27:36] Art Bell:  
 Much to cover, but Budd, look. Beginning in about 1989, we started to get relatively simple crop circles, now this year they become more and more complex and more frequent. Until this year, we have had the most complex, the most frequent crop circles. It's absolutely going crackers in Europe right now. Even in this country, crop circles. And I know that it doesn't relate to abduction necessarily, but it somehow I think it may be connected to the environmental issue. And that's just a very loose guess. Have you thought about that at all?

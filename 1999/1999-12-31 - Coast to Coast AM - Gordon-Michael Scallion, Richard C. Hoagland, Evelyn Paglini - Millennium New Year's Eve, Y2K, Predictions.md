@@ -571,8 +571,8 @@ May 5th, 2000.
 [01:13:33] Gordon-Michael Scallion:  
 To take hold somewhere around March. We start to see some of the effects. By April, it's swinging pretty close. When we get into May, we're sitting there with a with with a grouping of planets. We've got Saturn, Jupiter, Venus, Mercury, Mars on one side of the sun, and then on the other side of the sun, we've got the Earth and Pluto. And so, all of those planets will affect not necessarily the Earth directly, but I believe they will affect the sun. So as we're hitting this solar cycle 23 peak, where the sun is really starting to go ballistic as part of its natural cycle, now you've got all these planets lining up, you know, adding their own energy.
 
-[01:14:24] Art Bell:  
-Boy, you know, I was about to jump on you and say, come on, the gravitational effect, even in that sort of alignment, could not affect Earth. But I've heard so many people speak on angular momentum and the effect of the planets on the sun that that really resonates.
+[01:14:23] Art Bell:  
+Uh-huh. Boy, you know, I was about to jump on you and say, come on, the gravitational effect, even in that sort of alignment, could not affect Earth. But I've heard so many people speak on angular momentum and the effect of the planets on the sun that that really resonates.
 
 [01:14:41] Gordon-Michael Scallion:  
 And this is what I what I believe will happen is that we will see sunspot count that will be you know 500 and up. We're going to see major flares, and those are the things that couple to the Earth now.

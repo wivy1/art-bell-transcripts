@@ -592,7 +592,13 @@ Exactly. All right. Hold tight. If the glove doesn't fit, you must acquit. I don
 And, Professor, I get messages as I do the program. Here is one for you from Tammy in Texas, who says, "Art, would you please ask Dr. Hutter what he thinks about Stephen Hawking's prediction that AI will be the end of humankind? How would this occur?" Thank you.
 
 [01:02:47] Marcus Hutter:  
-It could be, as I said before, but it depends on how we approach it, which is maybe only partly in our control, but maybe we have some control over it. So to give you some scenarios, how the future could look like. So we could, you know, develop AI artificially. We have suddenly the super intelligent systems which are so smart they feel that humans are dangerous. They kill us all, like Terminator-like scenario. Okay, so that's one scenario. Another scenario is that we enhance ourselves. So for instance, maybe we already enhance ourselves. We have all smartphones. We can look up all the knowledge in the world in seconds. We don't do simple calculations anymore. That's all in our smartphone. So next step is, and experimentally it's already possible that they implant chips in our brain, and rather than viewing at the result and speaking or typing, we just think about the question and the questions get answered. Okay, and if you do that early on, if you implant it early on your life, it will become extremely natural. Yeah. It's like with an exoskeleton. So if you have ever used an exoskeleton, after a while it feels like this is your own body.
+It could be, as I said before, but it depends on how we approach it, which is maybe only partly in our control, but maybe we have some control over it. So to give you some scenarios, how the future could look like. So we could, you know, develop AI artificially. We have suddenly the super intelligent systems which are so smart they feel that humans are dangerous. They kill us all, like Terminator-like scenario. Okay, so that's one scenario. Another scenario is that we enhance ourselves. So for instance, maybe we already enhance ourselves. We have all smartphones. We can look up all the knowledge in the world in seconds. We don't do simple calculations anymore. That's all in our smartphone. So next step is, and experimentally it's already possible that they implant chips in our brain, and rather than viewing at the result and speaking or typing, we just think about the question and the questions get answered. Okay, and if you do that early on, if you implant it early on your life, it will become extremely natural.
+
+[01:03:57] Art Bell:  
+Yeah.
+
+[01:03:57] Marcus Hutter:  
+It's like with an exoskeleton. So if you have ever used an exoskeleton, after a while it feels like this is your own body.
 
 [01:04:04] Art Bell:  
 Okay.
@@ -829,7 +835,13 @@ Not really. I mean, Moore's law says that computing speed and power and memory d
 Yes.
 
 [01:30:46] Marcus Hutter:  
-But the contest itself, there is no limit. Well, there is a limit actually. Yeah. Unlike with Moore's law, there may be no limit, right? So in this sense, it's quite unlike Moore's law.
+But the contest itself, there is no-
+
+[01:30:50] Art Bell:  
+Limit.
+
+[01:30:51] Marcus Hutter:  
+Well, there is a limit actually. Yeah. Unlike with Moore's law, there may be no limit, right? So in this sense, it's quite unlike Moore's law.
 
 [01:30:59] Art Bell:  
 Well, there may be a practical limit, or maybe I shouldn't say that. With today's technology, never say that, I guess. All right, let's go to the phones and hello there. You are on the air from Ontario, I believe.

@@ -119,10 +119,10 @@ I kind of woke up like in a park, and it was a park I grew up in. The only thing
 Well, that's a pretty big hint.
 
 [00:26:10] Caller 2:  
-And well, the weird part was the first person who met me was my grandfather. And when I saw him, he looked like he did when we were, when I, the last time I saw him. But as time went by, everybody changed, and we all just kind of became the same. Like we were all, you know, about the same age, and everything was just really good. I mean, it's one of them things that I just don't want to love.
+And well, the weird part was the first person who met me was my grandfather. And when I saw him, he looked like he did when we were, when I, the last time I saw him. But as time went by, everybody changed, and we all just kind of became the same. Like we were all, you know, about the same age, and everything was just really good. I mean, it- it's one of them things that it- I just felt a lot of love there.
 
 [00:26:33] Art Bell:  
-In other words, when you first got there, for example, you met your grandfather who had passed, and he looked at first as you remembered him, but then changed until eventually everybody else, everybody still recognizable, was about the same age.
+So, in other words- in other words, when you first got there, for example, you met your grandfather who had passed, and he looked at first as you remembered him, but then changed until eventually everybody else, everybody still recognizable, was about the same age.
 
 [00:26:50] Caller 2:  
 Yeah, you know who everybody was. You just they everybody was the same though.

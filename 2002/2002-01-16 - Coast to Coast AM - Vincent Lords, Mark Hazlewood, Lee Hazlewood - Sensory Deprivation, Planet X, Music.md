@@ -74,7 +74,7 @@ Yeah.
 Nine days of absolute sensory deprivation. Could you see or hear anything at all?
 
 [00:10:48] Vincent Lords:  
-They had what we call the visaport, which was where the oxygen was being pumped in, where the public was invited to look down into the coffin to verify it was there.
+They had what we call the visaport, which was where the oxygen was being pumped in, where the public was invited to look down into the coffin to verify I was there.
 
 [00:10:58] Art Bell:  
 Huh.
@@ -797,7 +797,7 @@ You're very welcome. You're here because you've got, I think, some potentially r
 That's exactly what we're talking about.
 
 [00:42:17] Art Bell:  
-I thought so. What is Planet X?
+Uh-huh. I thought so. What is Planet X?
 
 [00:42:23] Mark Hazlewood:  
 Planet X is Roman numeral number ten,

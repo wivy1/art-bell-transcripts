@@ -1435,7 +1435,7 @@ All right, so in their case, what is the what evidence exists of yes? Okay, thei
 Well, their subconscious. We see reflections of separated subconsciouses in a number of different afterlife reports. We see that in the light phase of near-death experiences. We also see that in reports of haunting ghosts.
 
 [02:02:44] Art Bell:  
-You think that produces such? I don't know. Some of them are so unrested that they simply cannot proceed as they should. Otherwise, and they become ghosts.
+You think that produces such? I don't know. Some of them are so unrested that they simply cannot proceed as they should otherwise, and they become ghosts?
 
 [02:02:56] Peter Novak:  
 No, I think that these are actually separated halves of a human mind.
@@ -2059,7 +2059,7 @@ Yes.
 I wonder if you are familiar with Jane Roberts' work.
 
 [02:39:43] Peter Novak:  
-Oh, Seth. Yeah. Yeah.
+Ah, Seth. Yeah. Mm-hmm.
 
 [02:39:45] Caller 17:  
 Yeah. Right, Seth. Well, of course she's dead now, but her books are still being finished. They're doing work in Yale University right now, completing the rest of the works. They figure it's going to take them several years.

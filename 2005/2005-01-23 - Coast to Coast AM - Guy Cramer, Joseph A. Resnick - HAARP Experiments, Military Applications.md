@@ -814,7 +814,13 @@ Exactly. Well, we do. We do.
 The people that I work with and people that I'm affiliated with recognize that, and that's good. They like you.
 
 [01:02:04] Art Bell:  
-Huh. I hope that's true, and I hope that is true. Well, that's good. It really is sincerely true, then.
+Huh. I hope that's true, and I hope that -
+
+[01:02:09] Joseph A. Resnick:  
+It is true.
+
+[01:02:09] Art Bell:  
+Well, that's good. It really is sincerely true, then, huh?
 
 [01:02:12] Joseph A. Resnick:  
 I can only report historical information to you, Art.

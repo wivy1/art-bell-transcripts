@@ -678,10 +678,10 @@ Well, this is hard hard to say. I mean, I don't think first of all, no one has s
 Nick, our weather is already turning really bad on us now. Could it be that HAARP is an attempt at remediation? Have you considered that? I mean, all possibilities remain open.
 
 [01:04:23] Nicholas J. Begich:  
-Well, I mean that's a possibility, but if that's happening, it certainly isn't working very well. Number one,
+Well, I mean that's a possibility, but if that's happening, it certainly, um, uh, it certainly isn't working very well, number one, 'cause it's getting worse.
 
-[01:04:30] Art Bell:  
-Well, that's not to suggest that they're doing a crappy job if that's what they're doing.
+[01:04:31] Art Bell:  
+Well, that- I was about to suggest that. They're- they're doing a crappy job if that's what they're doing.
 
 [01:04:36] Nicholas J. Begich:  
 But let's look at a couple of things that that are again referenced in our newest work. It's one was a quote. Do you remember when the bad tornadoes hit Oklahoma? I think it was last summer or the summer.

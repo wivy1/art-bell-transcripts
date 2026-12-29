@@ -320,7 +320,7 @@ What percentage again, please? I'm sorry,
 60 to 80%.
 
 [00:38:21] Art Bell:  
-My God, that's incredible.
+My God, that's incredible. Uh, that-
 
 [00:38:23] Dennis McKenna:  
 Oh yeah, this totally wipes out the result of any other kind of treatment. I mean, it is completely, you know, it's remarkable. It absolutely is remarkable.
@@ -614,7 +614,19 @@ Yeah. Yeah.
 Yes?
 
 [01:05:24] Dennis McKenna:  
-I have, and also abduction experiences. People claim that high doses of DMT are not unlike abduction experiences. I mean, I don't know if that's true. You know, I haven't had that kind of experience on DMT. Although I will say, you know, the ones I've had are often quite, you know, science fictionish in a way. I mean, you see machines, you see entities that appear to be aliens or
+I have, and also abduction experiences.
+
+[01:05:29] Art Bell:  
+Right.
+
+[01:05:29] Dennis McKenna:  
+People claim that high doses of DMT are not unlike abduction experiences.
+
+[01:05:35] Art Bell:  
+Mm-hmm. That's true.
+
+[01:05:35] Dennis McKenna:  
+I mean, I don't know. You know, I haven't had that kind of experience on DMT. Although I will say, you know, the ones I've had are often quite, you know, science fictionish in a way. I mean, you see machines, you see entities that appear to be aliens or
 
 [01:05:55] Art Bell:  
 Uh-huh.
@@ -1076,7 +1088,13 @@ They would, they would, and don't rule it out. All right, let's go to Lipska. Is
 Yes.
 
 [01:48:01] Art Bell:  
-Hello. Hello, hello. Okay, you're not very loud, so you're going to have to get closer to your microphone or something.
+Hello.
+
+[01:48:02] Caller 5 (Lipska):  
+Hello, hello, Art. I had a question for the doctor.
+
+[01:48:03] Art Bell:  
+I- okay, you're not very loud, so you're going to have to get closer to your microphone or something.
 
 [01:48:09] Caller 5 (Lipska):  
 Is this better?

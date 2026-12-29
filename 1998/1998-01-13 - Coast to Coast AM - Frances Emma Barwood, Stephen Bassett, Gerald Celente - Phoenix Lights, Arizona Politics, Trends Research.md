@@ -44,13 +44,19 @@ Okay, you told me some things earlier tonight. We are not going to repeat. Howev
 That is pretty fair.
 
 [00:11:15] Art Bell:  
-Fair. You are going to. I know that your co-campaign manager is Steve Bassett, and we all know Steve very well.
+Fair. You are going to. I know that your co-campaign manager is Steve Bassett, and-
 
-[00:11:27] Frances Emma Barwood:  
-And Steve is here, and he's right there,
+[00:11:26] Frances Emma Barwood:  
+Right.
 
-[00:11:30] Art Bell:  
-Right? How much of your campaign is going to embrace the concept of open government? Of oh, well, let me even back up. Let's go back to the whole March 13th fiasco, and if you were now the Secretary of State of Arizona, or had been, no, let's just say if you get into office, Frances, what will you be able to do about initiating some you know kind of action to find out what the hell did happen March 13th. Will you be in a better position?
+[00:11:26] Art Bell:  
+We all know Steve very well.
+
+[00:11:28] Frances Emma Barwood:  
+And Steve is here.
+
+[00:11:29] Art Bell:  
+And he's right there, right. How much of your campaign is going to embrace the concept of open government? Of oh, well, let me even back up. Let's go back to the whole March 13th fiasco, and if you were now the Secretary of State of Arizona, or had been, no, let's just say if you get into office, Frances, what will you be able to do about initiating some you know kind of action to find out what the hell did happen March 13th. Will you be in a better position?
 
 [00:12:07] Frances Emma Barwood:  
 Well, absolutely. Secretary of State is the second highest office in the state of Arizona, and it is very pivotal part of the state. You know, as a city councilwoman, I asked, and you know, was kind of slapped down because all I was was a councilwoman.

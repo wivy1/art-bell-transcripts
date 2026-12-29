@@ -107,13 +107,19 @@ Well, Art, I'm not trying to be an alarmist, but I didn't say anything until I w
 All right. One other thing I want to touch base with you on that is earthquakes. We've got a large number of people in the business of predicting earthquakes. A geologist Jim Berkland I had on the show last night, a Jack Coles who has sent information about tremendous spikes. There are people beginning to talk about a West Coast U.S. earthquake pretty soon.
 
 [00:19:30] Stan Deyo:  
-Well, we're in the window for or one of the windows for earthquake activity planetary wide, I haven't done a short-term look like I normally do with the thermals to see what the earthquake stuff looks like for the next five days. But I am sure that the earthquake activity globally has been down 30 or 40% for the last five days, which indicates to me that something is building somewhere. Yeah. You know, some sixes are. In fact, we've already had one just 24 hours ago in the mid-Indian Ocean. I think there's a couple of other places in the Kermadec Islands north of New Zealand, and these are signs of pressure releasing suddenly.
+Well, we're in the window for or one of the windows for earthquake activity planetary wide, I haven't done a short-term look like I normally do with the thermals to see what the earthquake stuff looks like for the next five days. But I am sure that the earthquake activity globally has been down 30 or 40% for the last five days, which indicates to me that something is building somewhere.
+
+[00:19:59] Art Bell:  
+Yeah.
+
+[00:19:59] Stan Deyo:  
+Um, you know, some sixes are. In fact, we've already had one just 24 hours ago in the mid-Indian Ocean. I think there's a couple of other places in the Kermadec Islands north of New Zealand, and these are signs of pressure releasing suddenly.
 
 [00:20:16] Art Bell:  
-All right, Stan. I'm going to break away at this point. I just wanted to get an update, and you sure did give us that. I really appreciate it, and we'll get back to you soon. We'll do a show soon.
+All right, Stan. I'm going to break away at this point. I just wanted to get an update, and you sure did give us that. I really appreciate it, and we'll get back to you soon. We'll do a show soon. All right?
 
-[00:20:26] Stan Deyo:  
-All right. Okay, Art. Sounds good. Take care now.
+[00:20:27] Stan Deyo:  
+Okay, Art. Sounds good. Take care now.
 
 [00:20:28] Art Bell:  
 Take care, my friend. That's Stan Deyo in Perth, Australia. Not for long though. We'll be back.
@@ -1328,10 +1334,16 @@ Compare notes. Yeah,
 And the only people there are a lot of people who I have worked with. I have led groups, lucid dream groups, and many people catch on very, very quickly. Other people don't quite catch on, and but if you analyze and if you work with them for a while, you can find out why. For instance, as you said in your own case, there's some fears. In my case, there were some belief systems that I had to that were blocking my way. There also are some.
 
 [02:09:03] Art Bell:  
-Would that be your traditional academic background as a psychologist that held you back?
+Would that be your traditional academic background as a
+
+[02:09:09] J. Timothy Green:  
+Correct.
+
+[02:09:09] Art Bell:  
+psychologist that held you back?
 
 [02:09:11] J. Timothy Green:  
-Absolutely. I see. I've gone at this for many years from kind of a research academic orientation. And actually, I was raised Catholic, and I was very interested in spiritual experiences. But I was also in Catholicism given this very clear message that although saints and Christ did this, it would never happen to me, unless of course I was a saint, and I obviously was not a saint. So, normal people-I was given a very strong message that normal people this does not happen to. And as I grew up and started studying psychology and all of these others, I found you wouldn't believe how many people have these experiences. In fact, when you start, when I started my original study, I would just start talking about this, and almost everyone had a story to tell me.
+Absolutely. I- see, I'd gone at this for many years from kind of a research academic orientation. And actually, I was raised Catholic, and I was very interested in spiritual experiences. But I was also in Catholicism given this very clear message that although saints and Christ did this, it would never happen to me, unless of course I was a saint, and I obviously was not a saint. So, normal people-I was given a very strong message that normal people this does not happen to. And as I grew up and started studying psychology and all of these others, I found you wouldn't believe how many people have these experiences. In fact, when you start, when I started my original study, I would just start talking about this, and almost everyone had a story to tell me.
 
 [02:10:02] Art Bell:  
 Oh, I oh I believe it. Trust me, when we open up these phone lines, it'll be filled with nothing but. So that's how I know how common it is.
@@ -2096,7 +2108,19 @@ Well, it's a very unspoiled part of the continent. I've spent some time in Toron
 Somehow, I thought of Nova Scotia kind of like the Antarctic.
 
 [03:00:50] Caller 12:  
-Oh, really? No, it's not that bad. No. Up in Newfoundland, it's which isn't too far from us. It's cold most of the year, but it's not too bad here.
+Oh, really?
+
+[03:00:51] Art Bell:  
+No, huh?
+
+[03:00:51] Caller 12:  
+It's not- it's not that bad.
+
+[03:00:53] Art Bell:  
+No?
+
+[03:00:54] Caller 12:  
+Up in Newfoundland, it's which isn't too far from us. It's cold most of the year, but it's not too bad here.
 
 [03:00:59] Art Bell:  
 I see. All right. Well, what's on your mind?
@@ -2171,7 +2195,13 @@ Hi, Joe.
 How you doing?
 
 [03:05:08] Art Bell:  
-That's one oh, uh, one oh five one Hot Talk. Ah. Extinguish your Hot Talks radio there.
+That's one oh, uh, one oh five one Hot Talk.
+
+[03:05:11] Caller 13 (Joe):  
+Huh?
+
+[03:05:12] Art Bell:  
+Extinguish your Hot Talks radio there.
 
 [03:05:14] Caller 13 (Joe):  
 Okay, I did.

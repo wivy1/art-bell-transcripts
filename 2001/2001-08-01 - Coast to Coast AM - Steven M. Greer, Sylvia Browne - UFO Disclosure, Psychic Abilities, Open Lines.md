@@ -194,7 +194,13 @@ With regard to the ones at Malmstrom Air Force Base, right? With regard to our I
 That's right. And in fact, they are all independent, and one failing should never affect another one because they have redundancy of systems. And in fact, the Boeing officials who had manufactured these missiles were in the process of investigating it to find out what happened, and the Air Force stopped the investigation. We have a letter from this technician and scientist with Boeing stating that the Air Force interrupted the investigation because they didn't want this looked into any further.
 
 [00:26:26] Art Bell:  
-I interviewed the people from Boeing. I know that's true. Yep. I know for fact that's true. Now,
+I interviewed the people from Boeing. I know that's true.
+
+[00:26:29] Steven M. Greer:  
+Yep.
+
+[00:26:29] Art Bell:  
+I know for a fact that's true. Now,
 
 [00:26:31] Steven M. Greer:  
 Yep.
@@ -1267,7 +1273,19 @@ Once again, Sylvia Browne. Sylvia, a very, very good friend of mine, who had som
 Yes, when I was 19. But my grandmother, who had died a year before that, said, "You will get to that point, but she said you'll eventually know how to turn down the light because I can sympathize, empathize with this person totally because I know who had an ulcer, who was getting divorced? Who was going to die? I mean, it just got to be horrifying, you know. And you almost become agoraphobic at that point.
 
 [01:51:21] Art Bell:  
-Exactly. In other words, anybody's life is full of enough hell on earth as it is without getting everybody else bombarded by it. Right. So what? What in the world do you do?
+Exactly. In other words, anybody's life is full of enough hell on earth as it is
+
+[01:51:27] Sylvia Browne:  
+Yeah.
+
+[01:51:27] Art Bell:  
+Without getting everybody else's.
+
+[01:51:28] Sylvia Browne:  
+Without getting bombarded by it.
+
+[01:51:30] Art Bell:  
+Right. So what? What in the world do you do?
 
 [01:51:33] Sylvia Browne:  
 I just I don't know how to explain it to you, but I just I never can turn it off totally, but I turn it down. I turn the light down, and then when somebody asks me the question, it seems like the light comes on. Then,
@@ -2382,7 +2400,13 @@ I landed on that.
 Aye.
 
 [02:47:47] Caller 9 (Keith):  
-First. Yeah. It tipped over. I landed on my back the second time. To this day, I have two slipped discs, and I still feel the pain. Yep. Does not go away, Art.
+First. Yeah. It tipped over. I landed on my back the second time. To this day, I have two slipped discs, and I still feel the pain.
+
+[02:47:57] Art Bell:  
+Yep.
+
+[02:47:58] Caller 9 (Keith):  
+Does not go away, Art.
 
 [02:47:59] Art Bell:  
 Yeah, I know. That's what the doctors told me. It will not go away. It won't get better by itself. They said.

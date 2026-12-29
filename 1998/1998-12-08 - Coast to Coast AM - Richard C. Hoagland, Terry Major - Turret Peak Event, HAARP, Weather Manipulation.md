@@ -511,7 +511,7 @@ Well, here's where you and I - I'm not exactly sure about all of this, Richard. 
 Look, Art, just look at the correlations.
 
 [00:34:53] Art Bell:  
-What I am sure of is the incidents that did occur that are impossibly coincidental. Impossibly,
+What I am sure of is the incidents that did occur that are impossibly coincidental. Impossibly coincidental.
 
 [00:35:00] Richard C. Hoagland:  
 The whole pattern cannot be coincidence. You got it. You can't take a part of the pattern out and then reject the rest of it.

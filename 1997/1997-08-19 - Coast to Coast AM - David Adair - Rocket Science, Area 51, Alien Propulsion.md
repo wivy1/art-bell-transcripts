@@ -1292,7 +1292,13 @@ And I'm going. It hit me right then. I went, "Oh God, it's not heat sensitive al
 It was responding to what you were thinking.
 
 [01:43:37] David Adair:  
-It's a symbiotic engine. Ooh! And I just realized, oh God, this thing is a symbiotic engine. But my Lord, I knew right there. I know this is not ours. And so, what? What the firing order is on that? The way it works, when a pilot straps into this thing, or crew member, or even if there is a crew member, this thing could be an ascendant entity of its own. A pilot or crew would strap in, and their mental waves would blend with this engine, and that is the firing circuits. That's why they couldn't find any firing circuits on the thing. The crew walking around is the firing circuits. They're like the spark plug wires of an engine.
+It's a symbiotic engine.
+
+[01:43:38] Art Bell:  
+Ooh!
+
+[01:43:39] David Adair:  
+And I just realized, oh God, this thing is a symbiotic engine. But my Lord, I knew right there. I know this is not ours. And so, what? What the firing order is on that? The way it works, when a pilot straps into this thing, or crew member, or even if there is a crew member, this thing could be an ascendant entity of its own. A pilot or crew would strap in, and their mental waves would blend with this engine, and that is the firing circuits. That's why they couldn't find any firing circuits on the thing. The crew walking around is the firing circuits. They're like the spark plug wires of an engine.
 
 [01:44:21] Art Bell:  
 I understand.
@@ -2264,7 +2270,13 @@ That's a shame.
 It is, and I thought the audience ought to know. All right, wildcard line. You're on the air with David Adair. Hello.
 
 [02:51:00] Caller 9:  
-I just really thank you for the quality of your work tonight, Art. Thank you. And I have a question. What might I tune? I'm in WAI, and I have lost the current live show. Where might I tune to? And the question for your guest is: If you were able to adapt this to cold fusion and not operating 1 million degrees, might you be able to make the mythical greater than unity engine that would free all of mankind from the energy lords and gods that that really run our society?
+I just really thank you for the quality of your work tonight, Art.
+
+[02:51:03] Art Bell:  
+Thank you.
+
+[02:51:04] Caller 9:  
+And I have a question. What might I tune my- I'm in WAI, and I have lost the current live show. Where might I tune to? And the question for your guest is: If you were able to adapt this to cold fusion and not operating 1 million degrees, might you be able to make the mythical greater than unity engine that would free all of mankind from the energy lords and gods that that really run our society?
 
 [02:51:29] Art Bell:  
 Well, actually, that's a very good question. I cannot tell you where to tune. They go to their morning show, of course, as a natural course of events, caller. If you had a computer, you could listen to us on RealAudio.
@@ -2960,7 +2972,19 @@ Right. And one other thing too. Would you mind maybe perhaps getting in touch wi
 No, I'll be glad to talk to the guys. Like I said, I only had one problem that he said, and but.
 
 [03:23:04] Art Bell:  
-I have one other question. Thank you, caller. We're so short on time. Yeah, hang and call me on the engine. Yes. On the engine, David. Were there any markings?
+I have one other question. Thank you, caller. We're so short on time.
+
+[03:23:08] David Adair:  
+Yeah, have him call me.
+
+[03:23:09] Art Bell:  
+On the engine.
+
+[03:23:10] David Adair:  
+Yes, sir.
+
+[03:23:10] Art Bell:  
+On the engine, David. Were there any markings?
 
 [03:23:14] David Adair:  
 Boy, I wonder if we about forgot that this thing was covered with it.

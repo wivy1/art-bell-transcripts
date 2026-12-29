@@ -82,14 +82,14 @@ Really?
 [00:17:57] Sean David Morton:  
 The thing then begins to happen where we see these discs actually being used in concert with helicopters.
 
-[00:18:03] Art Bell:  
-Was that a higher sound, as you just demonstrated to me?
+[00:18:04] Art Bell:  
+Uh-huh. Was that a higher sound, as you just demonstrated to me?
 
 [00:18:09] Sean David Morton:  
-It was a.
+It was a-
 
 [00:18:10] Art Bell:  
-Was there a bass content?
+Or was there a bass content to it?
 
 [00:18:11] Sean David Morton:  
 It was kind of a high pitched, trilling sound. And at first we thought it was a- you know, at first we thought it could have been some sort of strange bug or something. But then we realized that when the cameras didn't work and all of the things that we had on us, because I mean everything just stopped working. All the video cameras that they had on us just went dead. And we'd left the car actually down at the bottom of the hill. I was sort of curious as to whether or not the we could actually start the cars up too.
@@ -191,7 +191,13 @@ I believe there is a similar area in the Pacific somewhere, just about opposite 
 Bermuda Triangle. Well, one of the ways that we first found it was a weather satellite was actually coming down, was decelerating in orbit, and the thing disappeared while NASA was tracking it in about 1967 or so. And then about four days later, suddenly this thing pops up on the radar screens. Everybody goes crazy. They think it's a rocket or a missile or something, and they find it's their weather satellite that had in fact vanished about four days before. The theory was that this thing had actually fallen into a wrinkle in time space. Now, here's my theory on this. My theory on this is is that with these Atlantean civilizations, these ancient civilizations, I believe that the pyramids themselves, and this is one of the things that Cayce had described rather vaguely in one of his readings, and is described in more detail by people like Phylos the Thibetan. Obviously, this is channeled material, but I think it's unusual that there were pyramids that were actually set up at the corners of this continent, and that the pyramids themselves were gigantic power sources that connected into an interdimensional power source, literally a like a scalar wave type of energy, and they would actually absorb energy directly from the sun, where you would actually have a faceted geodesic crystal at the top that would look like a flower, if you will, that would then gather solar energy and then transmit this energy over very, very large spaces. Well, the idea being is that if you had three pyramids, very, very large pyramids. Now we're talking about a 1,600-foot pyramid that we have witnesses and we have some sensing radar on that seems to once again come and go. Is it possible that actually one of these pyramids is some kind of electromagnetic device that actually transmits energy over an entire continent, very much like we like a Tesla technology that would actually remotely transmit energy? And was it possible that energy became that the greed of the people at the time began using the energy and the misuse of that energy led to a period of time when literally the continent, due to the electromagnetic fields, possibly the edges of the continent itself may have actually winked out.
 
 [00:35:11] Art Bell:  
-Well, I've heard similar theories. Some of them suggest that this power was used to perhaps attempt to avert a cyclical catastrophic event, perhaps every 12,500 years, or conversely, perhaps caused one.
+Well, I've heard similar theories. Some of them suggest that this power was used to perhaps attempt to avert a cyclical catastrophic event, perhaps every 12,500 years,
+
+[00:35:25] Sean David Morton:  
+Right.
+
+[00:35:25] Art Bell:  
+Or conversely, perhaps caused one.
 
 [00:35:29] Sean David Morton:  
 Well, this would explain a lot of things. It would explain if this pyramid, which is spotted one day and then is not spotted another, if this pyramid is literally flexing between dimensional spaces, and when it gets on this side of the dimensional line, if you will, it does seem to kick out a beam of energy. People before they actually vanish into the Bermuda Triangle seem to go insane. That's the first thing that occurs. These pilots begin singing Daisy into their headphones and start spinning around in a circle and eject for no particular reason, pointing directly to some kind of electromagnetic field that actually scrambles the human brain directly before these craft actually disappear. One other thing, and you will find this, and I think this is one of the most fascinating pieces of evidence that was reported on in the old Omni magazine. Discover magazine has done it a couple of times. I actually stumbled across an Apollo 11 photo that I thought looked very, very interesting. Has to do with the actual fate of Flight 19. And for those of anybody that's seen Close Encounters…
@@ -641,7 +647,13 @@ It is quite possible, though. I mean, you know, on the upside of that, that we'r
 Gosh, we only got about 45 minutes here, but oh, by the way, let's stop. I want to give you a chance in that time remaining to plug your newsletter.
 
 [01:45:49] Sean David Morton:  
-Oh, thank you, thank you, thank you. Yeah, I have very fat cats, and unless I plug the newsletter, they don't get fed. So, yeah, we're actually running a special on the show tonight, just very briefly, and then we'll get back to it. Just for this program, we've actually opened up all the phone banks. We've done with a much larger company. They'll be standing by all weekend, and the newsletter is $60 for a 12-issue, one-year subscription. It's 16 pages. It's full color. I think it's one of the actually one of the best things out there. And actually, I think if they buy my newsletter and After Dark, you're pretty much set because I try to tell you what's going to happen in the future. And After Dark comes along. And by the way, I want to mention Lex Lonehood and Lisa Lyon, who are your editors and writers at After Dark. Thank you. Because they're top notch, and that magazine is great looking. And I really, really, very much appreciated the articles that they did this last month. So thank you, and also, you know, a shout-out to them and some props because they really do a great job month after month for you.
+Oh, thank you, thank you, thank you. Yeah, I have very fat cats, and unless I plug the newsletter, they don't get fed. So, yeah, we're actually running a special on the show tonight, just very briefly, and then we'll get back to it. Just for this program, we've actually opened up all the phone banks. We've done with a much larger company. They'll be standing by all weekend, and the newsletter is $60 for a 12-issue, one-year subscription. It's 16 pages. It's full color. I think it's one of the actually one of the best things out there. And actually, I think if they buy my newsletter and After Dark, you're pretty much set because I try to tell you what's going to happen in the future. And After Dark comes along. And by the way, I want to mention Lex Lonehood and Lisa Lyon, who are your editors and writers at After Dark.
+
+[01:46:32] Art Bell:  
+Thank you.
+
+[01:46:32] Sean David Morton:  
+Because they're top notch, and that magazine is great looking. And I really, really, very much appreciated the articles that they did this last month. So thank you, and also, you know, a shout-out to them and some props because they really do a great job month after month for you.
 
 [01:46:45] Art Bell:  
 But tonight's special on the Delphi Association.
@@ -812,10 +824,16 @@ Well, if we shall speaketh of biblical things, then I'm not a prophet, but I loo
 Well, a big thing happened in this just yesterday. One of the things that we've been tracking, and this goes all the way back to my predictions of from the October Delphi Associates newsletter. My prediction was is that Ariel Sharon would become the prime minister of Israel, which of course nobody thought that he would. And my prediction was is that you would have Sharon become prime minister, that this would galvanize the Islamic Jihad, which are the various forces against Israel. And one of the things that we were tracking in terms of a Nostradamus prophecy, and I'm and this goes out to my friend Robert Egan, who's kind of my Nostradamus expert. Robert is was diagnosed with terminal cancer, and we're trying to get as much information and as many things as he knows about Nostradamus and the various quatrains down because he's dropped about 150 pounds and he's just not doing well. So I just want to send our love out to him and I hope he gets better. You know, well I don't know if he's going to get better, but I hope something can be done. He called me today with a Nostradamus quatrain we've been tracking because yesterday, according to this quatrain, I'm not going to bore you with the specifics on it, but it had to do with the breaking of the Orient House. That my prediction was that you would see an apartheid state in Israel. That in essence you'll just have like a super highway that'll just go from Gaza through to the West Bank, sort of like in East Berlin. It just goes through an area where you won't be able to get off of it. And the big thing was is that yesterday Israeli police broke into in Jerusalem their headquarters, which was actually called Tenant House, which is actually a phrase that's actually used in the quatrain. But they broke the Tenet accord yesterday by going into East Jerusalem into I'm sorry, what's called the Orient House, basically broke up the Palestinian headquarters there.
 
 [02:03:59] Art Bell:  
-That's right. And nobody ever thought they'd go in there either.
+That's right.
+
+[02:03:59] Sean David Morton:  
+And, um-
+
+[02:04:01] Art Bell:  
+Nobody ever thought they'd go in there either.
 
 [02:04:02] Sean David Morton:  
-In essence, they put an end to the Tenet accord. So this was the final straw. This was the one toehold that the Palestinians had left to establishing some kind of presence in Jerusalem.
+In essence, they put an end to the Tenet accords. So this was the final straw. This was the one toehold that the Palestinians had left to establishing some kind of presence in Jerusalem.
 
 [02:04:14] Art Bell:  
 I know, but there are other bigger moves going on behind the scenes. Iraqis are moving into Jordan.

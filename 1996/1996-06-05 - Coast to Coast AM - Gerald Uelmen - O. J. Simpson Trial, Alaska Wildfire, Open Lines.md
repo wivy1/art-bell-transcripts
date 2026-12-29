@@ -1778,7 +1778,13 @@ Okay.
 But I've never heard that in our church, and we also do not. We are not married in the temple, so that we will be married to our spouse in heaven. I don't know if you know anything much about the Mormon Church, but they do do that.
 
 [02:15:48] Art Bell:  
-I can't say that I know a lot about it. No. Anyway, I'm glad you enjoyed the show. It was a very unusual program. It was a very unusual program. I have never had quite such a chain of coincidences occur, and I guess that's occurring as we get a larger audience. It was just absolutely amazing. To hear from his niece and then from the black man that he ordained that began the whole mess. All in the same show was a little much. I said it last night. It almost seemed like intervention, you know, from somewhere or another. West of the Rockies, you're on the air. Hello.
+I can't say that I know a lot about it. No.
+
+[02:15:51] Caller 25:  
+Uh-huh.
+
+[02:15:51] Art Bell:  
+Anyway, I'm glad you enjoyed the show. It was a very unusual program. It was a very unusual program. I have never had quite such a chain of coincidences occur, and I guess that's occurring as we get a larger audience. It was just absolutely amazing. To hear from his niece and then from the black man that he ordained that began the whole mess. All in the same show was a little much. I said it last night. It almost seemed like intervention, you know, from somewhere or another. West of the Rockies, you're on the air. Hello.
 
 [02:16:34] Caller 26:  
 Hello, Art. Look, greetings from K7Land.
@@ -2732,7 +2738,13 @@ I don't know. They seem to be piling on more and more stuff every time you turn 
 Oh, that's probably never going to happen. That's a promise made that will not be kept. If you haven't learned by now, Clinton says things he doesn't mean.
 
 [02:56:37] Caller 40 (David):  
-I tend to agree with that. I do think he's going to get reelected though. Oh yeah, I think it'll probably be the best thing the country's ever had for it.
+I tend to agree with that. I do think he's going to get reelected though.
+
+[02:56:41] Art Bell:  
+Oh yeah.
+
+[02:56:41] Caller 40 (David):  
+I think it'll probably be the best thing the country's ever had for it.
 
 [02:56:44] Art Bell:  
 Well, it may be in a twisted, sick kind of way.

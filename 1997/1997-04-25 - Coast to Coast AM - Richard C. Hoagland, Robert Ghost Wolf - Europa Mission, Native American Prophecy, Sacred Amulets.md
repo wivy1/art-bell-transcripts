@@ -918,7 +918,7 @@ In Illinois,
 Heartland.
 
 [01:34:38] Art Bell:  
-Well, hardly.
+Well, heartland.
 
 Where exactly is this pyramid?
 

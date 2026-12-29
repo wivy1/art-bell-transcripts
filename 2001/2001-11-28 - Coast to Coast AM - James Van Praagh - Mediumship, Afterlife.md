@@ -1037,19 +1037,19 @@ I'm sure. Stay right there. Here's an angel. And her name is Crystal Gayle. “W
 Once again, James Van Praagh. James, so there is a way of having a conversation with somebody where you sort of lead them into a question, and based on their response, if you're just a basically intuitive person, you can sort of lead them into information that they think they're getting, right?
 
 [00:58:51] James Van Praagh:  
-Oh, sure. I think it's a great question. Magicians can do that. I think... wonderful. That's a wonderful thing to do. I mean, wonderful technique.
+Oh, sure. I think it's a great- magicians can do that. I think... wonderful. That's a wonderful thing to do. I mean, wonderful technique.
 
 [00:58:57] Art Bell:  
-Magic.
+Magic. It's-
 
 [00:58:58] James Van Praagh:  
-It's... I'd say it's magic.
+I'd say it's magic.
 
 [00:58:59] Art Bell:  
-Magic.
+Magic, yeah.
 
 [00:59:00] James Van Praagh:  
-Yeah. Definitely.
+Definitely.
 
 [00:59:01] Art Bell:  
 Parlor trick.

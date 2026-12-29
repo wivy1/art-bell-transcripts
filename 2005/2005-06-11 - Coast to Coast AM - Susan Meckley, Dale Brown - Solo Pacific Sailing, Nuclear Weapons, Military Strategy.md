@@ -748,7 +748,13 @@ When you run out to the airplanes, you know the klaxon goes off. You run out to 
 You were carrying nuclear weapons.
 
 [00:44:47] Dale Brown:  
-Yes, absolutely. We had both gravity weapons and missiles, plus a full load of fuel. We were half a million pounds gross weight, getting ready for takeoff.
+Yes, absolutely. We had both gravity weapons and missiles, plus a full load of fuel. We were half a million pounds gross weight.
+
+[00:44:59] Art Bell:  
+My God.
+
+[00:44:59] Dale Brown:  
+Getting ready for- for takeoff.
 
 [00:45:01] Art Bell:  
 Oh my God, Dale, what's it like to be? I don't even know where to begin. Just to be carrying nuclear weapons alone has got to be a kind of a strange, unsettling situation to be in. I mean, you're going to try and get to a target. For example, all right, here's a good question. Let's say that the real thing happened. What were your calculated chances of making it to your target, dropping your weapons, and then getting out alive?

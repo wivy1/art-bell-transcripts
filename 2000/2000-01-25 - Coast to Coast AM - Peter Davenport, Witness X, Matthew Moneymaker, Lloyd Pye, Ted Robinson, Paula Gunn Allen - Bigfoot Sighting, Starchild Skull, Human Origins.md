@@ -1832,7 +1832,7 @@ I don't know what that's about. I honestly don't. Unless they're trying to defen
 What would be the motivation in mating with human beings to produce Creatures that are part human and part something else.
 
 [02:09:04] Paula Gunn Allen:  
-I think it's a kind of a, but for one reason, the one thing people fall in love or get horny, then this is just a consequence.
+I think it's a kind of a, but just for one reason, for one thing, people fall in love or get horny, and then this is just a consequence.
 
 [02:09:14] Art Bell:  
 In other words, in other words, they just like earth chicks.

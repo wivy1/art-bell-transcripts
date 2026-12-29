@@ -1399,7 +1399,13 @@ Yeah, exactly. We've got to remember it could go either way. Now there are two a
 I've never met a— I've never encountered visitors that weren't tough as nails.
 
 [01:17:04] Art Bell:  
-Yeah, well, what I liked about that movie was the hard bit, hard bitten beginning. You remember those aliens? They didn't want to make deals with us. They didn't want to. No. They didn't want our minerals. They didn't want Earth women. They wanted us dead. That's all they wanted.
+Yeah, well, what I liked about that movie was the hard bit, hard bitten beginning. You remember those aliens? They didn't want to make deals with us. They didn't want to.
+
+[01:17:19] Whitley Strieber:  
+No.
+
+[01:17:20] Art Bell:  
+They didn't want our minerals. They didn't want Earth women. They wanted us dead. That's all they wanted.
 
 [01:17:27] Whitley Strieber:  
 Well, that's not. It's not obvious that that's what these visitors want, or we'd probably already be dead.
@@ -2123,7 +2129,13 @@ Yeah.
 Years ago, I saw them all. That was all I ever saw.
 
 [02:12:33] Caller 11 (Dina):  
-Yeah, well, they wore silver suits, and they lined up alongside of me. Five of them lined up along my right side. One crouched at my foot. One crouched on the left side of me, and I think there were three in the doorway. There were nine altogether. And these ones on the right put their fingertips down. They spun me out of my body in a ball of light. Scared the living crap out of me. Oh my God! I wasn't expecting that. But you know, then I remember I listened to Damien talk about a ball of light came in the room, and a woman stuck her head out of it.
+Yeah, well, they wore silver suits, and they lined up alongside of me. Five of them lined up along my right side. One crouched at my foot. One crouched on the left side of me, and I think there were three in the doorway. There were nine altogether. And these ones on the right put their fingertips down. They spun me out of my body in a ball of light. Scared the living crap out of me.
+
+[02:12:54] Whitley Strieber:  
+Oh my goodness, imagine.
+
+[02:12:54] Caller 11 (Dina):  
+I mean, I wasn't expecting that. But you know, then I remember I listened to Damien talk about a ball of light came in the room, and a woman stuck her head out of it.
 
 [02:13:04] Art Bell:  
 I think you mean Dannion, Dannion Brinkley.

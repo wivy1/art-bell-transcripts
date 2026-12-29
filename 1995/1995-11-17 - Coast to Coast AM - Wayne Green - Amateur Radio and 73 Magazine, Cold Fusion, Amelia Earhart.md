@@ -787,7 +787,13 @@ What happened to us in every field that you can think of? In electronics, we inv
 That's right.
 
 [00:50:57] Wayne Green:  
-So what's wrong with us? Well, that's another half hour. But I mean, I have proposed solutions. Now, I mentioned that I was a member of the Economic Development Commission in New Hampshire,
+So what's wrong with us? Well, that's another half hour.
+
+[00:51:05] Art Bell:  
+But I mean-
+
+[00:51:05] Wayne Green:  
+I have proposed solutions. Now, I mentioned that I was a member of the Economic Development Commission in New Hampshire,
 
 [00:51:11] Art Bell:  
 Right?

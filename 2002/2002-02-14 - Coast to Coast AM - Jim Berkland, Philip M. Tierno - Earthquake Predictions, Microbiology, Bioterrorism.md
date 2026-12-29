@@ -1290,8 +1290,14 @@ Sure.
 [02:09:53] Philip M. Tierno:  
 They may reappear, but it's unlikely that they would have survived that amount of time, unless they were, let's say, in the amber of some fossil or-
 
-[02:10:06] Art Bell:  
-How about frozen? How about frozen?
+[02:10:09] Art Bell:  
+How about frozen?
+
+[02:10:09] Philip M. Tierno:  
+In a rock.
+
+[02:10:10] Art Bell:  
+How about frozen?
 
 [02:10:11] Philip M. Tierno:  
 We have evidence of frozen organisms.

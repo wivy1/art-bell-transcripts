@@ -566,10 +566,16 @@ That's right. Microsoft Network. Yep.
 And at the very time that everybody's writing these articles about this, everybody at the same time is getting flooded with all these discs from America Online. You get them in magazines, you get them unsolicited in the mail, and all of these opportunities to sign on through a competitor to Microsoft. We have never had a situation in this country where one company has tied everything up and been able to control the market, and yet we hear about it over and over and over again. Gee, if it weren't for the government, we'd have this terrible situation. Standard Oil was lowering the price of oil day by day by day at the turn of the century until the Federal Trade Commission moved in and stopped Standard Oil from lowering their prices and broke up Standard Oil. And then the oil prices stabilized instead of continuing to go down. Everything that government does turns out to be the opposite of what well-intentioned people want.
 
 [01:15:23] Art Bell:  
-Milk, milk, sugar. There's plenty of other examples. Oh my
+Milk, milk, sugar. There's plenty of other examples.
 
 [01:15:27] Harry Browne:  
-Gosh, sugar! The price of sugar is way higher today than it should be because the federal government is keeping foreign sugar out of the market.
+Oh my gosh, sugar! The price of sugar is
+
+[01:15:29] Art Bell:  
+Yes.
+
+[01:15:29] Harry Browne:  
+way higher today than it should be because the federal government is keeping foreign sugar out of the market.
 
 [01:15:34] Art Bell:  
 All right, west of the Rockies, you're on the air with Harry Browne. Hi.

@@ -2966,10 +2966,16 @@ Right.
 All right. And there's a good side and an evil side. Now, what I'm going to present here, I hope, will make some sense. I've been thinking about this for about two months now. Excuse me. And quite simply, where the Earth-Solar System is located in the universe, you've seen that picture of the universe where "You are here"?
 
 [02:28:07] Art Bell:  
-We are in the suburbs.
+Yeah, we're- we're- we are in the suburbs.
 
-[02:28:08] Caller 42:  
-Exactly. And what I was thinking, just first thought, was quite simply, if God had an evil side, where would He want to send it? As far away from His center core as possible, wouldn't He?
+[02:28:09] Caller 42:  
+Exactly.
+
+[02:28:10] Art Bell:  
+Mm-hmm.
+
+[02:28:11] Caller 42:  
+And what I was thinking, just first thought, was quite simply, if God had an evil side, where would He want to send it? As far away from His center core as possible, wouldn't He?
 
 [02:28:24] Art Bell:  
 I guess so.
@@ -4193,7 +4199,13 @@ And they disappeared.
 Well, why didn't you take the negatives in?
 
 [03:16:39] Caller 57:  
-I don't know. That wasn't me. That was just, you know, my friends.
+I don't know. That wasn't me.
+
+[03:16:42] Art Bell:  
+I see.
+
+[03:16:42] Caller 57:  
+That was just, you know, my friends.
 
 [03:16:43] Art Bell:  
 Well, generally, more copies are made from negatives, not from prints.

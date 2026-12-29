@@ -1727,10 +1727,10 @@ He is charging that NASA damn well knew that the Polar Lander was not going to m
 That this is James Oberg again.
 
 [02:06:31] Art Bell:  
-Yes. Well,
+Yes. Mm-hmm.
 
-[02:06:34] John Brandenburg:  
-He's a very sober guy. I'm, you know, he's a you know big proponent of a human mission to Mars. I no doubt he's very frustrated, but he has a lot of- I consider him a very credible person.
+[02:06:33] John Brandenburg:  
+Well, he's a very sober guy. I'm, you know, he's a you know big proponent of a human mission to Mars. I no doubt he's very frustrated, but he has a lot of- I consider him a very credible person.
 
 [02:06:49] Art Bell:  
 Remember when you all said, "The red light, the red warning light is on."

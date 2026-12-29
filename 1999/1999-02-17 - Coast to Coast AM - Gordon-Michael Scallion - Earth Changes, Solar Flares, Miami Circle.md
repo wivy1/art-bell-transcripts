@@ -394,7 +394,13 @@ I think in part it's fair. Yes, the Sun, because of its mass and its dynamics, y
 You bet.
 
 [00:40:48] Gordon-Michael Scallion:  
-And that energy, you know, comes to the Earth. Now we're more familiar with it as sunlight, you know, and so we see that, and we may know a little bit about cosmic rays and things of this nature. But what is not understood is that the Earth receives that energy, and then it sends it back. It's sinusoidal in form. It's a wave that comes to the Earth and goes back and forth. And it's not only heat and light. It's gravity and magnetism, and color, and sound. I mean, there's seven layers, or bands or rays that's exchanging between the sun and the earth. So anything that goes on in the sun, is going to go on in the earth.
+And that energy, you know, comes to the Earth. Now we're more familiar with it as sunlight, you know, and so we see that, and we may know a little bit about cosmic rays and things of this nature. But what is not understood is that the Earth receives that energy, and then it sends it back. It's sinusoidal in form. It's a wave that comes to the Earth and goes back and forth.
+
+[00:41:11] Art Bell:  
+Mm-hmm.
+
+[00:41:12] Gordon-Michael Scallion:  
+And it's not only heat and light. It's gravity and magnetism, and color, and sound. I mean, there's seven layers, or bands or rays that's exchanging between the sun and the earth. So anything that goes on in the sun, is going to go on in the earth.
 
 [00:41:28] Art Bell:  
 Makes sense. What do you know, or what can you tell us about what you believe to be the makeup of the inner earth itself? There's much argument about that, and we've talked about it before, but it bears touching on. In other words, what really is down, going toward the core of the earth? Can you draw a picture of that?

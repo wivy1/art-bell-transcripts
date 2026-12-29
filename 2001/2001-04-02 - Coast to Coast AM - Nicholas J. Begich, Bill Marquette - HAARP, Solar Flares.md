@@ -995,10 +995,25 @@ Okay, sorry. Is this better?
 Yes.
 
 [02:02:19] Caller 4:  
-Okay, for Doctor Begich, something you. I live in Orange County, California, and something you said reminded me of an aberration I saw we a few weeks ago, in the sky almost directly above, just before dark. It looked like heat lightning. Only there wasn't a cloud in the sky. And that made it so eerie.
+Okay, for Doctor Begich, something you. I live in Orange County, California, and something you said reminded me of an aberration I saw we a few weeks ago, in the sky almost directly above, just before dark. It looked like heat lightning. Only there wasn't a cloud in the sky.
+
+[02:02:39] Nick Begich:  
+Hmm.
+
+[02:02:40] Art Bell:  
+Ooh.
+
+[02:02:40] Caller 4:  
+And that made it so eerie.
 
 [02:02:42] Nick Begich:  
-Interesting. Yeah, I don't. I don't know what that might be. You know, one of the things that needs to be kept in mind as well is there's a lot of things being observed and drawing conclusions or quick conclusions. A lot of people are doing that, and I think we can sort of back off a little bit, wait a little bit, and chances are, paper shows up eventually that proves what many of these things are. It's like the flashes, and what we were talking about earlier, the space shuttle visual image of that ball of energy, sort of leaving the planet, and then later finding a patent that says, "Hey, that's exactly what you'd expect to see." You know, that then you start to see how these things link together, and I think over time we'll see how many of these unusual observations link together. I mean, just a few years ago, there were some observations above storm clouds where energy discharged up into the ionosphere, sprites.
+Interesting. Yeah, I don't. I don't know what that might be. You know, one of the things that needs to be kept in mind as well is there's a lot of things being observed and drawing conclusions or quick conclusions. A lot of people are doing that, and I think we can sort of back off a little bit, wait a little bit, and chances are, paper shows up eventually that proves what many of these things are. It's like the flashes, and what we were talking about earlier, the space shuttle visual image of that ball of energy, sort of leaving the planet,
+
+[02:03:12] Art Bell:  
+Yep.
+
+[02:03:13] Nick Begich:  
+and then later finding a patent that says, "Hey, that's exactly what you'd expect to see." You know, that then you start to see how these things link together, and I think over time we'll see how many of these unusual observations link together. I mean, just a few years ago, there were some observations above storm clouds where energy discharged up into the ionosphere, sprites.
 
 [02:03:34] Art Bell:  
 Sprites, yes.
@@ -1043,7 +1058,13 @@ Same telephone number.
 Absolutely.
 
 [02:06:25] Art Bell:  
-All right. All right. So that's 888-690-1277. It'd be a good thing for you to read up on, folks. That's 888-690-1277. Doctor Begich, as always, thank you, my friend. And I guess you better duck up there. It sounds like the winds, 100-mile-an-hour winds. Oh my!
+All right. All right. So that's 888-690-1277. It'd be a good thing for you to read up on, folks. That's 888-690-1277. Doctor Begich, as always, thank you, my friend. And I guess you-
+
+[02:06:42] Nick Begich:  
+Thank you.
+
+[02:06:42] Art Bell:  
+I guess you better duck up there. It sounds like the winds, 100-mile-an-hour winds. Oh my!
 
 [02:06:46] Nick Begich:  
 Yeah, it's getting a little intense.
@@ -1424,10 +1445,10 @@ Well, Ronald Reagan was a great communicator, and he started out in radio.
 Okay, I know.
 
 [02:23:07] Caller 10 (Chris):  
-And can you imagine a ticket that goes like this: Art Bell for president with Richard Hoagland as vice president, and if you won, you could put Richard Hoagland in charge of NASA. What irony that would be! I mean, that's a nice position. It would almost-
+And can you imagine a ticket that goes like this: Art Bell for president with Richard Hoagland as vice president, and if you won, you could put Richard Hoagland in charge of NASA. What irony that would be! I mean, that's a nice position.
 
-[02:23:22] Art Bell:  
-It would almost be worth it just for that.
+[02:23:20] Art Bell:  
+It would almost- It would almost be worth it just for that.
 
 [02:23:24] Caller 10 (Chris):  
 Oh, absolutely!
@@ -1973,10 +1994,16 @@ She thought I was nuts. She had a real problem with it. She was fairly religious
 Evil.
 
 [02:43:52] Caller 15:  
-Evil. And yeah, so that so for those two, I just learned to keep it quiet and doing what I do. Doubly so. I mean, I'm a normal guy and I can't have that kind of thing. I've got a wife and two kids that don't know. And I to hear people talking about it. I don't know if it's the same thing. I can't say for sure, but a lot of it sounds so, so similar. I know it's spooky. I know-
+Evil. And yeah, so that so for those two, I just learned to keep it quiet and doing what I do. Doubly so. I mean, I'm a normal guy and I can't have that kind of thing. I've got a wife and two kids that don't know. And I to hear people talking about it. I don't know if it's the same thing. I can't say for sure, but a lot of it sounds so, so similar.
+
+[02:44:26] Art Bell:  
+I know.
+
+[02:44:28] Caller 15:  
+It's spooky. I know-
 
 [02:44:29] Art Bell:  
-I don't know what I'm going to do about this. I've got to find somebody who knows about it. I appreciate your call, sir. And to my audience, I would- I guess I would ask if there is anybody out there who really knows about this phenomena and really has studied this phenomena. Anybody you could recommend to me as a guest on this phenomena? Email me at `artbell@mindspring.com`. `artbell@mindspring.com`, or if you are yourself, somebody who has investigated this phenomena, I want to talk to you. We've really opened a door here that is not going to close until we get some closure. East of the Rockies, you're on the air. Hi.
+I know. I don't know what I'm going to do about this. I've got to find somebody who knows about it. I appreciate your call, sir. And to my audience, I would- I guess I would ask if there is anybody out there who really knows about this phenomena and really has studied this phenomena. Anybody you could recommend to me as a guest on this phenomena? Email me at `artbell@mindspring.com`. `artbell@mindspring.com`, or if you are yourself, somebody who has investigated this phenomena, I want to talk to you. We've really opened a door here that is not going to close until we get some closure. East of the Rockies, you're on the air. Hi.
 
 [02:45:18] Caller 16:  
 Hi. Let me turn the radio off.

@@ -77,7 +77,13 @@ I know, but some people.
 You know, if you're really bad, that's where you're going. You'll find out.
 
 [00:16:53] Caller 1 (Raymond):  
-I hope I don't find out. But some people feel that they, you know, they might stumble upon it. They feel they heard hell noises. Yeah. Accidentally.
+I hope I don't find out. But some people feel that they, you know, they might stumble upon it. They feel they heard hell noises.
+
+[00:16:59] Art Bell:  
+Yeah.
+
+[00:17:00] Caller 1 (Raymond):  
+Accidentally.
 
 [00:17:01] Art Bell:  
 Oh yes, I have, as you well know, or maybe you don't know. I have hell. Did you know I have hell noises?
@@ -98,7 +104,13 @@ The alleged Siberian hole. Oh my God! Listen. You know, that sounds like a place
 Yeah, maybe I'm wrong. Maybe it doesn't.
 
 [00:17:38] Art Bell:  
-It sounds like Grand Central Station, actually. Yep. So, with a lot of unhappy people waiting for trains or something, I don't know. It doesn't sound good. It sounds like a place.
+It sounds like Grand Central Station, actually.
+
+[00:17:41] Caller 1 (Raymond):  
+Yep.
+
+[00:17:42] Art Bell:  
+So, with a lot of unhappy people waiting for trains or something, I don't know. It doesn't sound good. It sounds like a place.
 
 [00:17:49] Caller 1 (Raymond):  
 Yeah, you may be right.
@@ -302,7 +314,13 @@ Unbreakable.
 And it's like one of my buddy's girlfriends. I didn't know like she reads people. I never knew that. Yeah. And she told me when she was staring at me and she was like, "You have someone that watches over you." And I thought, you know, she was weird, you know. But then after a while, I started thinking about all this stuff and went, "Well, maybe this is true."
 
 [00:29:02] Art Bell:  
-Well, listen, sir, I don't know what to tell you. Try not to test it. Yeah. All right. Take care. Try not to test that a lot. That sure sounds like Unbreakable though. That'd be something? You imagine that? Did you see the movie Unbreakable? I guess that it would begin to dawn on you slowly, the way it did in that movie. You know, and you'd go home and you'd ask your wife or your lover or whatever. Can you remember the last time I was sick? That's how it began. Then he went in and talked to his boss. Can you remember the last time I had a sick day? And it took off from there. Unbreakable was an interesting movie. No matter what would happen to you, you just you know you would not. I believe he came out of a totally fatal train wreck, was the only one to walk away and did it without a scratch. You know that kind of a story. West of the Rockies, you're on the air. Hello.
+Well, listen, sir, I don't know what to tell you. Try not to test it.
+
+[00:29:06] Caller 4:  
+Yeah.
+
+[00:29:06] Art Bell:  
+Yeah. All right. Take care. Try not to test that a lot. That sure sounds like Unbreakable though. That'd be something? You imagine that? Did you see the movie Unbreakable? I guess that it would begin to dawn on you slowly, the way it did in that movie. You know, and you'd go home and you'd ask your wife or your lover or whatever. Can you remember the last time I was sick? That's how it began. Then he went in and talked to his boss. Can you remember the last time I had a sick day? And it took off from there. Unbreakable was an interesting movie. No matter what would happen to you, you just you know you would not. I believe he came out of a totally fatal train wreck, was the only one to walk away and did it without a scratch. You know that kind of a story. West of the Rockies, you're on the air. Hello.
 
 [00:29:57] Caller 5 (Dan):  
 Hi, Art.

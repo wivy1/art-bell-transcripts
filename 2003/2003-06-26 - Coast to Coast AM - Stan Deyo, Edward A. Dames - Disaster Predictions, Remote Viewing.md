@@ -1072,7 +1072,7 @@ No, but it can be controlled again because it.
 It would appear as though they got it under control. It's amazing, but I just I feel like the other shoe is going to fall.
 
 [01:38:31] Edward A. Dames:  
-The other shoe is the avian-borne diseases, aren't because again, here in the case of SARS, we're talking about humans transmitting it to another human. Human to human contact is required.
+The other shoe is the avian-borne diseases, Art, because again, here in the case of SARS, we're talking about humans transmitting it to another human. Human to human contact is required.
 
 [01:38:42] Art Bell:  
 Yes.

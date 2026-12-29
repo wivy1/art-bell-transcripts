@@ -1880,7 +1880,13 @@ Yes,
 I don't even know, I don't even know right now that I want to talk about it much more. I we'll stop it. Let's go to the phones. All right. Okay. First-time caller line, you're on the air with David Oates. Hi.
 
 [01:54:19] Caller 3 (J.T.):  
-Yes, Art. How you doing? The best of holidays to you and your family, David. You as well.
+Yes, Art. How you doing? The best of holidays to you and your family.
+
+[01:54:23] Art Bell:  
+Thank you.
+
+[01:54:23] Caller 3 (J.T.):  
+David, you as well.
 
 [01:54:24] David John Oates:  
 Thank you, sir.

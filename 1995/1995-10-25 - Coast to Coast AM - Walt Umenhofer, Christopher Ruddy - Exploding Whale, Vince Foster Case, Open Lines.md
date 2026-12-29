@@ -1836,7 +1836,7 @@ Well, I mean, this was big news a couple weeks ago. You're telling me about a bo
 Well, hopefully, hopefully, we managed to quiet that one down. I hope to hell that's true. I brought a information person on national militia information person who tried to say it's a bad idea. Don't do it. And with any luck, enough people will not do it, so we won't have trouble.
 
 [02:19:24] Caller 19:  
-Oh, okay. Well, all right, Art. Well, I appreciate talking to you. Maybe you know you turned me around a little bit there. I don't know. You know, it kind of makes me nervous. Don't got to tell you.
+Oh, okay. Well, all right, Art. Well, I appreciate talking to you. Maybe I- you know, you turned me around a little bit there. I don't know. You know, it kind of makes me nervous though. Got to tell you.
 
 [02:19:34] Art Bell:  
 Well, it ought to. We live in strange times. I've never said there's little green guys. I've never met one. I've seen a UFO. Is it possible the government would know and wouldn't tell us? Of course, it's possible. Of course, it's possible. Let's see now. How long did the government keep their secret about the plutonium they fed in some cases to children? How long was that? Our government could they keep that quiet for all those years? Not only yes, but hell yes, they did. They did. We didn't find out until Hazel O'Leary walked out, presumably without permission from on high, and told everybody. So, could it be they would keep a secret? Well, of course it could be. West of the Rockies, you're on the air,

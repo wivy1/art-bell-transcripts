@@ -389,10 +389,16 @@ How much of a problem at the time you began your training was your ego?
 I don't have one. Ask Paul.
 
 [00:54:45] Art Bell:  
-Right? Paul has no ego.
+That right, Paul? He has no ego, huh?
 
 [00:54:47] Paul H. Smith:  
-Ingo has no ego whatsoever. No, we never encountered that the whole time.
+Ingo has no ego whatsoever. No.
+
+[00:54:49] Art Bell:  
+No.
+
+[00:54:50] Paul H. Smith:  
+No, we never encountered that the whole time.
 
 [00:54:52] Ingo Swann:  
 I have a temper and can insist on my way and a few things, but other than that, I'm a very nice person.

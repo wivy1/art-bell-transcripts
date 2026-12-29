@@ -814,7 +814,13 @@ You mean the Freemen?
 Yes.
 
 [00:59:58] Art Bell:  
-They are a group of farmers in Montana, who had, for one reason or another, bad luck and lost their farms, and they were about to be foreclosed on, and a lot of other things. They had tax troubles, and so they decided they were going to get they were going to hold themselves up. Yeah. And they began to issue liens, in other words, become a law unto themselves, and issued liens against certain public officials and state officials, and then began to write checks against the liens.
+They are a group of farmers in Montana, who had, for one reason or another, bad luck and lost their farms, and they were about to be foreclosed on, and a lot of other things. They had tax troubles, and so they decided they were going to get they were going to hole themselves up.
+
+[01:00:19] Caller 14:  
+Yeah.
+
+[01:00:19] Art Bell:  
+And they began to issue liens, in other words, become a law unto themselves, and issued liens against certain public officials and state officials, and then began to write checks against the liens.
 
 [01:00:35] Caller 14:  
 Ah.

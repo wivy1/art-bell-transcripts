@@ -595,10 +595,10 @@ Really?
 Yeah.
 
 [00:54:20] Art Bell:  
-Well, we haven't had to really do too much of that here either, Casey. Yeah,
+Well, we haven't had to really do too much of that here either. Occasionally.
 
-[00:54:24] Caller 9 (Bob):  
-I can imagine.
+[00:54:23] Caller 9 (Bob):  
+Yeah, I can imagine.
 
 [00:54:25] Art Bell:  
 Anyway, what's up?

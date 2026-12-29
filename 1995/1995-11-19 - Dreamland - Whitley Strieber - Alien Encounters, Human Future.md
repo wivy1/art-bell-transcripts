@@ -1033,7 +1033,13 @@ Oh, really?
 Yes.
 
 [01:21:06] Whitley Strieber:  
-Well, that's really interesting that you've been given anything. I was given a little black stone that's beautifully carved. It's a little egg shaped black stone, but it's not. It's nothing. There's nothing unusual about it in terms of it. Might be able to say it's definitely an artifact from another world.
+Well, that's really interesting that you've been given anything. I was given a little black stone that's beautifully carved. It's a little egg shaped black stone.
+
+[01:21:18] Art Bell:  
+Hmm.
+
+[01:21:19] Whitley Strieber:  
+But it's not- It's nothing- There's nothing unusual about it in terms of my being able to say it's definitely an artifact from another world.
 
 [01:21:26] Caller 5 (Dorothy):  
 Well, mine are blue and they definitely vibrate. They tingle if you hold them in your hand. They get extremely hot, and you can feel.

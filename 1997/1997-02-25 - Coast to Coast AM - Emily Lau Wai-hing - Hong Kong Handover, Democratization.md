@@ -1346,7 +1346,13 @@ Well, maybe Washington is littered with these endless bottomless pits.
 Yes. I can't. I gotta get my breath because I can't believe I got through. Because I've been dying because I've been hearing people bad-mouthing, you know, his story and stuff like that.
 
 [02:17:21] Art Bell:  
-Yeah. Well, I mean, you know, it's a wild story, so people tend to disbelieve, and it's their right to do so. In fact, I'm not even sure myself. I, you know, I tried to ask him as many questions as I could think of. Yeah.
+Yeah. Well, I mean, you know, it's a wild story, so people tend to disbelieve, and it's their right to do so. In fact, I'm not even sure myself. I, you know, I tried to ask him as many questions as I could think of, and-
+
+[02:17:31] Caller 15 (Todd):  
+Yeah.
+
+[02:17:33] Art Bell:  
+Yeah.
 
 [02:17:33] Caller 15 (Todd):  
 No, I totally believed him because I've been to a hole similar, and he was like explaining how you know wide it was and like enough for a refrigerator and stuff like that.

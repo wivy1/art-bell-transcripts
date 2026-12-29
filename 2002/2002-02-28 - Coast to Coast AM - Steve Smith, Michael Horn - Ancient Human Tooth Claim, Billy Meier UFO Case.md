@@ -1476,7 +1476,13 @@ And it is within us,
 And it is in the original sin gene.
 
 [02:00:42] Michael Horn:  
-Well, it's the original sin was the alteration, the limiting on the lifespan. Now we will, in the process of this, and you're going to have Richard Hoagland. We will make discoveries of previous human habitation of Mars. The structures and the artifacts that we see from Earth are only literally the surface of the.
+Well, it's the original sin was the alteration, the limiting on the lifespan.
+
+[02:00:47] Art Bell:  
+Yeah, I've got you.
+
+[02:00:49] Michael Horn:  
+Now we will, in the process of this, and you're going to have Richard Hoagland on. We will make discoveries of previous human habitation of Mars. The structures and the artifacts that we see from Earth are only literally the surface of the tip.
 
 [02:01:03] Art Bell:  
 Boy, it sure looks headed that way. We've got new news on Mars tonight. Richard will be here to update it tomorrow night. It's true, water, water, water everywhere on Mars.

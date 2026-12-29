@@ -854,7 +854,13 @@ Oh.
 But nothing happened. I was too distracted. Too much was going on, so I just couldn't couldn't relax, couldn't concentrate, so nothing happened.
 
 [01:07:27] Art Bell:  
-Well, I'll tell you what. I'm with you. I would have ended it. I might have ended it long before you did. Going back into the altered state a second time was pretty gutsy, I would say.
+Well, I'll tell you what. I'm with you. I would have ended it. I might have ended it long before you did.
+
+[01:07:33] Caller 8 (Kelly):  
+Mm-hmm.
+
+[01:07:34] Art Bell:  
+Going back into the altered state a second time was pretty gutsy, I would say.
 
 [01:07:39] Caller 8 (Kelly):  
 Yeah.
@@ -1172,7 +1178,13 @@ Yeah.
 I wonder if anybody's actually gone back and studied that.
 
 [01:19:34] Caller 11 (Tom):  
-That's really cool. Yeah, maybe somebody who has can call in and check it out. Another thing you were talking about is the mirrors and with crossing over, contacting people.
+That's really cool. Yeah, maybe somebody who has can call in and check it out. Another thing you were talking about is the mirrors.
+
+[01:19:41] Art Bell:  
+Oh, yes.
+
+[01:19:41] Caller 11 (Tom):  
+And with crossing over, contacting people.
 
 [01:19:46] Art Bell:  
 Yeah, you heard the guy with the video camera angle, right?
@@ -1196,13 +1208,19 @@ And in my own experiences with the mirrors, in my own house is haunted, and it i
 You swear? You swear to me this is true?
 
 [01:20:38] Caller 11 (Tom):  
-Absolutely, absolutely. My wife has seen it. I have seen it. Her mother has seen it. As a matter of fact, the home that I live in has been in my wife's family for nearly 100 years. Her father was actually born in that house, and he passed away in that house.
+Absolutely, absolutely. My wife has seen it. I have seen it. Her mother has seen it. As a matter of fact, the home that I live in has been in my wife's family for nearly 100 years. Her father was actually born in that house.
+
+[01:20:54] Art Bell:  
+All right.
+
+[01:20:54] Caller 11 (Tom):  
+And he passed away in that house.
 
 [01:20:56] Art Bell:  
 Can you describe the image that you see or have seen?
 
-[01:21:00] Caller 11 (Tom):  
-As a matter of fact, the image that we have seen many, many times is of my deceased father-in-law, and it's not a clear-cut image. It's more outlined.
+[01:20:59] Caller 11 (Tom):  
+Yes. As a matter of fact, the image that we have seen many, many times is of my deceased father-in-law, and it's not a clear-cut image. It's more outlined.
 
 [01:21:13] Art Bell:  
 You know that to be true from photographs, or I don't know what.
