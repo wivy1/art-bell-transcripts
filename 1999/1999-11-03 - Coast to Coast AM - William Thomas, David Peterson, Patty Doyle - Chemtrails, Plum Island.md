@@ -1051,7 +1051,31 @@ Oh, yes. My name is Diane, and I'm calling from Long Island, New York.
 Okay, Diane, you're going to have to screech at us a little bit, but go ahead.
 
 [01:43:26] Caller 4 (Diane):  
-Okay, I was born and raised in Orient Point, Long Island, which is the very tippy end of the North Fork, as you said, it's 2 miles away from Plum Island. And my father worked on Plum Island when I was a kid. Oh, really? Yes, he did. He worked in the laundry, and he came home with some stories. There's restricted areas over there where nobody was allowed. And if the workers wandered into them, they were escorted out by the security system over there, which was very that was strange. I was not allowed. Well, the whole families were not allowed to go to things like zoos, zoos and circuses, because we were told that we were in danger of spreading diseases to the other animals. Really? Yeah, this was. I never went to a zoo until I was in my thirties, and my husband and I went to the Bronx Zoo. And then I went to the circus later. It was like this whole. None of the families could do things like that.
+Okay, I was born and raised in Orient Point, Long Island, which is the very tippy end of the North Fork,
+
+[01:43:38] Art Bell:  
+Right.
+
+[01:43:38] Caller 4 (Diane):  
+As you said, it's 2 miles away from Plum Island.
+
+[01:43:41] Art Bell:  
+Mm-hmm.
+
+[01:43:42] Caller 4 (Diane):  
+And my father worked on Plum Island when I was a kid.
+
+[01:43:45] Art Bell:  
+Oh, really?
+
+[01:43:46] Caller 4 (Diane):  
+Yes, he did. He worked in the laundry, and he came home with some stories. There's restricted areas over there where nobody was allowed. And if the workers wandered into them, they were escorted out by the security system over there, which was very that was strange. I was not allowed. Well, the whole families were not allowed to go to things like zoos, zoos and circuses, because we were told that we were in danger of spreading diseases to the other animals.
+
+[01:44:26] Art Bell:  
+Really?
+
+[01:44:27] Caller 4 (Diane):  
+Yeah, this was- I never went to a zoo until I was in my thirties, and my husband and I went to the Bronx Zoo. And then I went to the circus later. It was like this whole. None of the families could do things like that.
 
 [01:44:38] Art Bell:  
 Have you ever heard of this, William?
@@ -1102,7 +1126,16 @@ This is really, I think, very important. This is actually the scariest show I've
 Yeah. Too.
 
 [01:48:14] Caller 5 (Joy):  
-Last winter, I saw a whole bunch of chemtrails after you first started doing this, doing all of this coverage, and we had like about seven or eight go over our skies. And I live in Santa Cruz in the mountains, and you just don't see that. And we live in a flight line. There's nothing like this, and it covered the skies entirely after a while. And the next day, both my husband and I came down with 104 fevers. We got really sick. I mean, really, really sick. and right after that, when we got that, said we were so sick we couldn't even get to the doctors. I called my doctor, you know, the after hours number, and I said, "These are our symptoms," and he prescribed for us something which was totally strange. And do you know what that was? Without even seeing us, what?
+Last winter, I saw a whole bunch of chemtrails after you first started doing this, doing all of this coverage, and we had like about seven or eight go over our skies. And I live in Santa Cruz in the mountains, and you just don't see that. And we live in a flight line. There's nothing like this, and it covered the skies entirely after a while. And the next day, both my husband and I came down with 104 fevers. We got really sick. I mean, really, really sick. and right after that, when we got that, said we were so sick we couldn't even get to the doctors. I called my doctor, you know, the after hours number, and I said, "These are our symptoms," and he prescribed for us something which was totally strange. And-
+
+[01:49:06] Art Bell:  
+Do you know what that was?
+
+[01:49:07] Caller 5 (Joy):  
+Without even seeing us.
+
+[01:49:08] Art Bell:  
+What?
 
 [01:49:09] Caller 5 (Joy):  
 It was called Symmetrel, and it's a drug that's used for Parkinson's disease.
@@ -1384,10 +1417,16 @@ Yes. Name's Gord. I'm from Toronto. I'm a scientist. I'm retired now. I work in 
 Right.
 
 [02:04:01] Caller 10 (Gord):  
-What I wanted to bring out, which he hasn't brought out, is this whole business of emerging viruses, which I've examined rather closely. And I got to say, I think that's a lot of hooey. This emerging virus thing seems to be more of a cover than a reality. So you think they're emerging, but they're not emerging? No, they're emerging from labs.
+What I wanted to bring out, which he hasn't brought out, is this whole business of emerging viruses, which I've examined rather closely. And I got to say, I think that's a lot of hooey. This emerging virus thing seems to be more of a cover than a reality.
+
+[02:04:19] Art Bell:  
+So you think they're emerging, but they're not emerging in the-
+
+[02:04:22] Caller 10 (Gord):  
+No, they're emerging from labs.
 
 [02:04:23] Art Bell:  
-Yeah, emerging from labs.
+Yeah, yeah, emerging from labs.
 
 [02:04:25] Caller 10 (Gord):  
 That's where they're emerging from. If you look at it very closely, they cite Several factors as being dominant in the emerging scenario: the changing global climate, the increase in air traffic, and the disturbance of jungles by man's activity, bringing these things to the surface and whatnot. Now, if you look at that closely, we have Vietnam was a jungle that was severely disturbed, and there's a lot of air traffic out of there. There was no emerging viruses. Very strange. You think they could emerge from Vietnam, but they didn't. I think the reason was they didn't know how to emerge it back then. We didn't hadn't invented the methodology for these viruses to emerge. Certainly, we didn't have any. If you look at the climate climatological thing, all that really is is a shift of a fraction of a degree upwards in average annual temperatures. That's right. Yes, doesn't amount to a environmental change that would allow, say, an AIDS-like virus or a monkey virus or an Ebola virus to exist in say Toronto or northern Finland, and yet you're getting those diseases up there. Now we've always had terrible diseases coming out of jungles, but they don't spread. They people go there, they get them, and they get infected.

@@ -424,8 +424,8 @@ In your mind.
 [01:02:33] John Mack:  
 In my mind.
 
-[01:02:36] Art Bell:  
-As a reasonable person.
+[01:02:34] Art Bell:  
+Uh-huh. As a reasonable person.
 
 [01:02:38] John Mack:  
 Ah, boy.

@@ -972,10 +972,10 @@ Well, we're the only emergency broadcast station in the state, and the people we
 Total bummer.
 
 [01:11:11] Caller 12 (Don):  
-Yeah, it is. But another thing I was wanting to ask you is the
+Yeah, it is. But another thing I was wanting to ask you is...
 
 [01:11:15] Art Bell:  
-People in Russellville should Russellville, right?
+The people in Russellville should... Russellville, right?
 
 [01:11:18] Caller 12 (Don):  
 Uh huh.

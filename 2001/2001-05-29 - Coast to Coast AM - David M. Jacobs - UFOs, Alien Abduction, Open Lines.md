@@ -1550,7 +1550,13 @@ Hi.
 Hi.
 
 [02:21:20] Caller 8:  
-Hi. Hi. I'm here.
+Hi. Oh...
+
+[02:21:20] Art Bell:  
+Hi.
+
+[02:21:21] Caller 8:  
+I'm here.
 
 [02:21:21] Art Bell:  
 Oh yes, you're there.

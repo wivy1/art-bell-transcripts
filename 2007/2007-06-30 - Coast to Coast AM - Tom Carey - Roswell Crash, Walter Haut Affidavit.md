@@ -767,7 +767,13 @@ Not to this witness. If anything like that would have transpired, I would suspec
 Well, that's probably the right word.
 
 [01:29:52] Tom Carey:  
-When it was in the care of our military at Wright-Patterson or we, you know, perhaps it was loaned elsewhere. We don't know, but as far as we're concerned, that gets into the area of speculation because we're asked that question occasionally. You know where where were they from? Why were they here?
+When it was in the care of our military at-
+
+[01:29:58] Art Bell:  
+Mm.
+
+[01:29:59] Tom Carey:  
+Either at the Wright-Patterson or we, you know, perhaps it was loaned elsewhere. We don't know, but as far as we're concerned, that gets into the area of speculation because we're asked that question occasionally. You know where where were they from? Why were they here?
 
 [01:30:21] Art Bell:  
 I'm sorry again. How many how many bodies total?

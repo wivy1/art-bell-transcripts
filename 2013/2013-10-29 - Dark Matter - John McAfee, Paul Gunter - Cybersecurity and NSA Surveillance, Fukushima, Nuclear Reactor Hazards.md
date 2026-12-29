@@ -1504,13 +1504,19 @@ Okay, well, did you get-
 Andrew Karam?
 
 [03:17:09] Art Bell:  
-Yes, uh-huh.
+Yes, uh-huh. Andrew Karam.
 
 [03:17:10] Paul Gunter:  
-I'm sorry.
+No, I'm sorry.
 
 [03:17:11] Art Bell:  
-Okay, well, we had him on as a guest, and he would be your polar opposite, actually. Oh, and I'm-
+Okay, well, we had him on as a guest, and he would be your polar opposite, actually.
+
+[03:17:17] Paul Gunter:  
+Oh.
+
+[03:17:18] Art Bell:  
+And I'm-
 
 [03:17:19] Paul Gunter:  
 We should debate sometime.

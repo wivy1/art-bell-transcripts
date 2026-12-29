@@ -218,7 +218,13 @@ Bring it out. Let's bring it out.
 Tell me, do you believe that President Bush ordered the 9/11 attacks?
 
 [00:19:06] Caller 5:  
-I don't know whether he knew or not, but I believe it's very possible that people like sinister Carl- Cheney, Wolfowitz and the rest of them have that ability to reprise this Operation Northwoods, which had a plan to.
+I don't know whether he knew or not, but I believe it's very possible that people like sinister Carl-
+
+[00:19:13] Art Bell:  
+All right.
+
+[00:19:14] Caller 5:  
+Cheney, Wolfowitz and the rest of them have that ability to reprise this Operation Northwoods, which had a plan to.
 
 [00:19:20] Art Bell:  
 All right, all right. I already got that. Thank you very much. I'm going to show you something. I think it's reprehensible. Those people, as a matter of fact, is absolutely reprehensible. Those people who think that Bush ordered somehow this whole operation and the airplanes-I might add-to attack and kill thousands of Americans-that our own president did that. I'm not a big Bush fan at all. On the other hand, I'm not a big Bush opponent either. However, as I said last night, and I'll reiterate right now, I don't for one second think that this president or any other president ordered an attack that would kill thousands of Americans. And I think it's sad for those who did die that it is represented by some. I mentioned the Rense site last night, so I'm going to carry through with it right now. This is the kind of thing that I'm talking about. I just took a picture of a headline from a story that came from the Rense site. That's why I mentioned it last night. This was originally printed 9/17/04, and you'll be able to read the headline for yourself. Government insider says Bush authorized 9/11 attacks. I think the headline should be clearly legible for you to read. So if you go to `coasttocoastam.com` right now, you'll be able to see exactly what I mean in a moment or so. From the High Desert, this is Coast to Coast AM.

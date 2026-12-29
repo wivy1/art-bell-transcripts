@@ -415,7 +415,7 @@ No, wait a minute. We never say what the hell about that. It would, wouldn't it?
 Of course, yeah. If people think, but this is looking at a basic thing and a signal from a terminal across the internet to the nervous system. So it's looking at causing changes on the nervous system across the Atlantic.
 
 [00:32:46] Art Bell:  
-So essentially, then streaming thoughts.
+So essentially, essentially then, streaming thoughts.
 
 [00:32:50] Kevin Warwick:  
 Ultimately, yeah, yeah. I mean, we'll be just streaming feelings as far as our experiment, but thoughts-that's what we're looking at future-wise. Yeah, of course.

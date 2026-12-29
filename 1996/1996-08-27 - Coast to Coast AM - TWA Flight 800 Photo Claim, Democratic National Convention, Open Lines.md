@@ -644,16 +644,16 @@ It. You people spend millions of dollars brainwashing the American people. You'v
 You don't. Oh well, listen. That's that's that's. Do you think there ought to be? Do you think there ought to be a cutoff after a certain point or not?
 
 [01:08:23] Caller 14:  
-I think that if these people, okay, yes, people, when Adam and Eve screwed up, God put us out in the wilderness and said we have to toil. There, I don't see anything wrong with making able-bodied people find a job. The Democratic Party-I'm sure all our leaders don't feel any remorse with able-bodied people earning their own way. That's not what we're talking about. So, in other words, then-in
+I think that if these people, okay, yes, people, when Adam and Eve screwed up, God put us out in the wilderness and said we have to toil. There, I don't see anything wrong with making able-bodied people find a job. The Democratic Party-I'm sure all our leaders don't feel any remorse with able-bodied people earning their own way. That's not what we're talking about, Mr. Bell.
 
 [01:08:47] Art Bell:  
-Other words, then-all
+So, in other words, then, in other words, then, all right.
 
 [01:08:48] Caller 14:  
-Right. That good nutrition.
+We're talking about health insurance. We're talking about good nutrition. We're talking about-
 
 [01:08:50] Art Bell:  
-We're talking about one thing at a time. Come on, the president signed the bill. Is it a good bill or not?
+One- look, one thing at a time. Come on, the president signed the bill. Is it a good bill or not?
 
 [01:08:56] Caller 14:  
 No, it's not a good bill.

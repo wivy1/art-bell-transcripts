@@ -410,7 +410,19 @@ Huh.
 That's a very joyous occasion. Of course, baptisms are fun too, but then you've got the baby there. Unless you're talking about baptizing adults, but you can do it all.
 
 [00:31:31] Art Bell:  
-Forgiveness of sin. Mm-hmm. Visiting correctional facilities. Now there's been something I've been wishing for all my life. Oh. I've been wanting to tour prisons all over America. Here.
+Forgiveness of sin.
+
+[00:31:33] Caller 5 (Marcia):  
+Mm-hmm.
+
+[00:31:34] Art Bell:  
+Visiting correctional facilities. Now there's been something I've been wishing for all my life.
+
+[00:31:38] Caller 5 (Marcia):  
+Oh.
+
+[00:31:38] Art Bell:  
+I've been wanting to tour prisons all over America, and here I can-
 
 [00:31:42] Caller 5 (Marcia):  
 This would be the way to do it. This would give you the open door. No, seriously, I think you would approve of the doctrine of this church. It believes in only one thing.

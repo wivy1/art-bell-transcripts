@@ -596,10 +596,10 @@ Wait, wait, wait, wait, wait, Doctor, wait. You're saying that the President of 
 Oh, they absolutely know about this, and they are wondering whether it is some kind of a weapon, and that he's not yet ready to make a national choice, but it is time to make that choice. The reality is, it's not a weapon, but the point is that the the my interpretation of this session is that it's being perceived that that's a possibility.
 
 [00:58:27] Art Bell:  
-They will look at it that way. Of course, they will look
+They will look at it that way, of course.
 
 [00:58:28] Courtney Brown:  
-At it that way. Now, it's made of materials which are borrowed technology.
+They will look at it that way. Now, it's made of materials which are borrowed technology.
 
 [00:58:33] Art Bell:  
 Borrowed.

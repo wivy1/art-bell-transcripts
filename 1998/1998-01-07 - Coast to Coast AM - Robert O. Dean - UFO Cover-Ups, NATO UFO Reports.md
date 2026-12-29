@@ -1242,10 +1242,25 @@ I Stargate basically is an out-of-pocket effort, and Cecilia and I have been doi
 Okay, free of charge, huh?
 
 [01:04:41] Robert O. Dean:  
-Yeah, that's at 888-388. Hold on. 888. Excuse me, Art. Hold on. That's right. This lady is standing here yelling in my ear. Hold on a minute.
+Yeah, that's at 888-388. Hold on.
+
+[01:04:47] Art Bell:  
+888.
+
+[01:04:48] Robert O. Dean:  
+Excuse me, Art. Hold on.
+
+[01:04:49] Art Bell:  
+That's right.
+
+[01:04:49] Robert O. Dean:  
+This lady is standing here yelling in my ear. Hold on a minute.
+
+[01:04:52] Art Bell:  
+Okay.
 
 [01:04:54] Cecilia:  
-Okay. Art?
+Art?
 
 [01:04:55] Art Bell:  
 Yes.

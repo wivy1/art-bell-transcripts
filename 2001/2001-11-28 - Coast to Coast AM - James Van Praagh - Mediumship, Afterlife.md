@@ -203,7 +203,19 @@ Yes, of course. Yes, yes, yes.
 Has anything ever been further discovered about that?
 
 [00:16:01] Art Bell:  
-Yes. Nearly as I can tell, with all of the evidence that I have in hand, and it's a fair amount, it appears to have been, at least insofar as the injuries that we documented were concerned, it appears to have been an old-fashioned fight. Uh huh. I mean, a roundhouse fight. Fight. Now there may be something else, well beyond that, of course. But what I have evidence of is that there was a fight.
+Yes. Nearly as I can tell, with all of the evidence that I have in hand, and it's a fair amount, it appears to have been, at least insofar as the injuries that we documented were concerned, it appears to have been an old-fashioned fight.
+
+[00:16:19] Caller 3 (Frank):  
+Uh huh.
+
+[00:16:20] Art Bell:  
+I mean, a roundhouse-
+
+[00:16:22] Caller 3 (Frank):  
+Fight.
+
+[00:16:23] Art Bell:  
+Fight. Now there may be something else, well beyond that, of course. But what I have evidence of is that there was a fight.
 
 [00:16:31] Caller 3 (Frank):  
 Yes. Okay. Can I put in a plug for one of your products?

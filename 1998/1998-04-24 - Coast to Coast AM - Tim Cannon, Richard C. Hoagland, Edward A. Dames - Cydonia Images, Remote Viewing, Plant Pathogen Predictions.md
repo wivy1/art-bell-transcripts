@@ -1798,14 +1798,20 @@ No. No.
 [02:51:40] Caller 8 (Pete):  
 Okay. Can you elaborate to some extent?
 
-[02:51:48] Edward A. Dames:  
-Extremely bizarre.
+[02:51:45] Edward A. Dames:  
+It's too complex. Again, it is extremely bizarre.
 
 [02:51:49] Caller 8 (Pete):  
-Are you saying you're not you entirely don't understand?
+Are you saying you're not- you entirely don't understand the-
 
 [02:51:52] Edward A. Dames:  
-That's correct. I don't entirely understand. I know that it was as if a vehicle, a robotic vehicle, leaked antimatter fuel. Didn't explode, but leaked antimatter fuel at that particular point in time, space.
+That's correct.
+
+[02:51:53] Caller 8 (Pete):  
+Okay.
+
+[02:51:53] Edward A. Dames:  
+I don't entirely understand. I know that it was as if a vehicle, a robotic vehicle, leaked antimatter fuel. Didn't explode, but leaked antimatter fuel at that particular point in time, space.
 
 [02:52:14] Caller 8 (Pete):  
 Wow. Was it malevolent in intent?

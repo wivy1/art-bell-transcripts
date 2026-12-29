@@ -2144,10 +2144,10 @@ Well, one of the things that just pops in my head is to make sure that you're ge
 And the other thing I suggest is it sounds like because you are so sensitive, you're picking up energy cords from these people because people put can put energy cords in you, and then they can affect you. They can suck your energy. So there are protocols to cut those energy cords, so they're not attached to you. And then the other thing I suggest is taking a look at what that Kryahgenetics Egg looks like, because that is a protection, and that will suck off all the emotional debris that you've picked up. And as a sensitive, you know, you tend to pick up a lot, and it will keep you more calm and it'll keep you more balanced.
 
 [02:49:15] Caller 11 (Kelly):  
-Wonderful, that is excellent advice. Thank you. And yes, I do use the, I use like a magic bubble type, a type of thing, you know. To keep me protected, mainly, and also just to, you know, because people can, like you said, you know, can psychically attack you without even really knowing it. So, so yeah, I do try that, and I am going to get your book. It sounds awesome. Thank you, ladies. Thank you very much, Art. I appreciate it. Thank you.
+Wonderful, that is excellent advice. Thank you. And yes, I do use the, I use like a magic bubble type, a type of thing, you know. To keep me protected, mainly, and also just to, you know, because people can, like you said, you know, can psychically attack you without even really knowing it. So, so yeah, I do try that, and I am going to get your book. It sounds awesome. Thank you, ladies. Thank you very much, Art. I appreciate it.
 
 [02:49:43] Art Bell:  
-Right, take care. I want a magic bubble.
+Thank you. Right, take care. I want a magic bubble.
 
 [02:49:47] Laura Lee Mistycah:  
 Okay,

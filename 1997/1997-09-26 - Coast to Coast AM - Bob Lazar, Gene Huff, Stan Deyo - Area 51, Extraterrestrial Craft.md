@@ -302,10 +302,34 @@ They would, you know, essentially be judge, jury, and executioner. As far as the
 Boy, and can you remember any of the wording? I mean, you said you signed something that would allow them, if you blab, to be judge, jury.
 
 [00:35:58] Bob Lazar:  
-Well, I had signed something like that. I mean, that may be a slight exaggeration of how the wording was, but certainly I signed. I'm trying to remember what it was like a 10-10 agreement. If you've heard that before, I don't remember the exact title of the document, but you know, it says if you violate, you know, national security secrets, you're, you know, it's 10 years in jail and a $10,000 fine. Does that sound familiar to you? It does. I've signed something like that before, but this was certainly far above and beyond that, which was kind of shocking, actually. But at the time, you know, you pretty much just blow it off and say all this means is that I'm going to be involved in something, you know, extremely interesting, and you know, it's great. So what? You know, I'm not. I have no intention of violating any rules or, you know, causing any problems. So it is, no sweat.
+Well, I had signed something like that. I mean, that may be a slight exaggeration of how the wording was, but certainly I signed. I'm trying to remember what it was like a 10-10 agreement. If you've heard that before, I don't remember the exact title of the document, but you know, it says if you violate, you know, national security secrets, you're, you know, it's 10 years in jail and a $10,000 fine. Does that sound familiar to you?
+
+[00:36:25] Art Bell:  
+It does.
+
+[00:36:25] Bob Lazar:  
+You must have heard that before.
+
+[00:36:26] Art Bell:  
+It does.
+
+[00:36:26] Bob Lazar:  
+I've signed something like that before, but this was certainly far above and beyond that, which was kind of shocking, actually. But at the time, you know, you pretty much just blow it off and say all this means is that I'm going to be involved in something, you know, extremely interesting, and you know, it's great. So what? You know, I'm not. I have no intention of violating any rules or, you know, causing any problems. So it is, no sweat.
 
 [00:36:52] Art Bell:  
-I understand. I mean, by that time you're being you're probably tantalized thinking this. Oh, really? I was, you know, this is pumped up. Going to be real fun.
+I understand. I mean, by that time you're being- you're probably tantalized thinking this-
+
+[00:36:57] Bob Lazar:  
+Oh, really, I was, you know, it's-
+
+[00:36:59] Art Bell:  
+This is-
+
+[00:36:59] Bob Lazar:  
+Certainly pumped up about-
+
+[00:36:59] Art Bell:  
+Going to be real fun.
 
 [00:37:01] Bob Lazar:  
 Exactly.
@@ -359,7 +383,7 @@ Oh jeez. All right. Well, anyway, so onward to Area S-4. S-4, I guess is is it a
 It's a quite a bumpy little ride. It's a dirt road down there, follows along the base of the mountain, and coming up to the facility, it's right off of Papoose Dry Lake Bed. And there's a small mountain range on the side, and built right into the side of the mountain is the installation itself, the S-4 installation, and it's composed of hangar doors around one side, and then, I guess I believe on the east, no, on the south facing side, there's a is the main entrance into the facility.
 
 [00:40:31] Art Bell:  
-Were the windows on the bus darkened, or could you see out as you?
+Were the windows on the bus darkened, or could you see out as you went there?
 
 [00:40:36] Bob Lazar:  
 No, you could. The only place you could see out was the front on the bus. Most of the times I had gone down there was the driver, a security guard, and Dennis Mariani. The security guard almost always stood right up front, not sitting down, but holding that bar, you know, which is right by the door on those buses.
@@ -1568,7 +1592,7 @@ The other mode is the delta configuration, and this is how it normally travels t
 Ah,
 
 [02:39:51] Bob Lazar:  
-The gravity amplifiers are all brought up to power, and they're focused on a single point. This point now becomes an area of intense gravitational distortion, many, many times more than what we were talking about before. And this is where the true warp drive comes into effect. This is where you actually then you begin to distort space and time, and instead of the craft actually flying, you're basically distorting the fabric of space around the craft and move without actually traveling. You're not moving.
+The gravity amplifiers are all brought up to power, and they're focused on a single point. This point now becomes an area of intense gravitational distortion, many, many times more than what we were talking about before. And this is where the true warp drive comes into effect. This is where you actually then you begin to distort space and time, and instead of the craft actually flying, you're basically distorting the fabric of space around the craft and move without actually traveling. You're not moving in a way.
 
 [02:40:35] Art Bell:  
 So if I'm visualizing this correctly, it's kind of like the other mode, except far more intense, and you're constantly moving toward this warp or with this warp. I don't know which way to think about it.

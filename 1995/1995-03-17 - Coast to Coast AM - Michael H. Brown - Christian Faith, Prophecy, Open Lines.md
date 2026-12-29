@@ -318,10 +318,10 @@ We're starting to see just how wayward our society has become, and I think, quit
 Oh, boy!
 
 [00:31:23] Michael H. Brown:  
-As far as actual warnings, I mean, I-
+As far as actual warnings, I mean-
 
-[00:31:29] Art Bell:  
-Had, I had on the show not long ago Michael Scallion, Michael Gordon, Gordon-Michael Scallion. I'm sure you know of him.
+[00:31:30] Art Bell:  
+I had, I had on the show not long ago Michael Scallion, Michael Gordon, Gordon-Michael Scallion. I'm sure you know of him.
 
 [00:31:36] Michael H. Brown:  
 I've heard of him.

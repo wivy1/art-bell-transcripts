@@ -1895,7 +1895,13 @@ That in terms of when that first button gets pushed.
 Well, safe in the limited sense that you can reliably, for instance, edit out the gene that might predispose you to Alzheimer's, or edit in the gene that might you know tend to give your progeny greater intellectual capability. I don't think that's safe at all, necessarily in a long-term sense, in a more basic sense. But I mean, safe simply in the limited sense of having a predictable outcome in terms of the kid.
 
 [02:27:40] Art Bell:  
-Well, once the real manipulation begins, the span of time between curing some early diseases and doing godlike things, oh, that's going to be small. Relatively, very small. Once we're on board, oh boy.
+Well, once the real manipulation begins, the span of time between curing some early diseases and doing godlike things, oh, that's going to be small. Relatively, very small.
+
+[02:27:52] James Gardner:  
+I think it will be relatively small. Yeah.
+
+[02:27:55] Art Bell:  
+Once we're on board, oh boy.
 
 [02:27:58] James Gardner:  
 Yeah, I agree, and that's you know that's I wrote in one of my papers for Complexity that you know conceivably that could be a an evolutionary watershed as profound as the Cambrian explosion, which is when multicellular animals first developed.

@@ -1510,10 +1510,22 @@ Oh, that's right.
 It's not pretty at all.
 
 [01:40:16] Art Bell:  
-That's right. We're so short on time. You have talked, I think it was you, have talked about the concept of putting, you know, sort of a 2001 obelisk on a moon that that might be a reasonable way for an alien race to monitor. That's right. The emergence. They
+That's right. We're so short on time. You have talked, I think it was you, have talked about the concept of putting, you know, sort of a 2001 obelisk on a moon that that might be a reasonable way for an
+
+[01:40:34] Michio Kaku:  
+That's right.
+
+[01:40:35] Art Bell:  
+alien race to monitor
+
+[01:40:36] Michio Kaku:  
+That's right.
+
+[01:40:37] Art Bell:  
+the emergence of life.
 
 [01:40:38] Michio Kaku:  
-Would do it to monitor us.
+They would do it to monitor us.
 
 [01:40:39] Art Bell:  
 Have you heard about this recent story about this incredible gigawatt transmission from a very, very specific place on the north pole of Jupiter? X-rays, massive massive gigawatts of X-rays that about every 45 minutes issue a burst.

@@ -926,7 +926,7 @@ Yeah, usually it's the bootleggers are considered people who are just doing the 
 These pirates, they're a whole different breed, aren't they?
 
 [01:06:25] Andrew Yoder:  
-Yeah, for the most part, though the pirates try to stay on frequencies where nobody else uses, and stay away from people. They aren't trying to cause interference or
+Yeah, for the most part, though the pirates try to stay on frequencies where nobody else uses, and stay away from people. They aren't trying to cause interference or anything like that.
 
 [01:06:39] Art Bell:  
 No. They're trying to be heard, right?

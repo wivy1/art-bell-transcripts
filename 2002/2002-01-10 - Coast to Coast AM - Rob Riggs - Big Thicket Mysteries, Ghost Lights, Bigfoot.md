@@ -1963,7 +1963,19 @@ Right.
 So that is you know that happens,
 
 [01:52:34] Art Bell:  
-And as friendly as they've said to have been, I know of a case which I can't fully discuss in the center part of the country. I better not say any more than that. The south central part of the country, where somebody harmed a Bigfoot, and they are suffering now every day through, get this, having stones thrown at them by what appears to be the relatives of this creature that they injured. I can't talk any more about this case, I guess, than that right now. But I'm really serious. This is really serious. They're being stoned, literally,
+And as friendly as they've said to have been,
+
+[01:52:38] Rob Riggs:  
+Mm-hmm.
+
+[01:52:39] Art Bell:  
+I know of a case which I can't fully discuss in the center part of the country. I better not say any more than that.
+
+[01:52:50] Rob Riggs:  
+Mm-hmm.
+
+[01:52:52] Art Bell:  
+The south central part of the country, where somebody harmed a Bigfoot, and they are suffering now every day through, get this, having stones thrown at them by what appears to be the relatives of this creature that they injured. I can't talk any more about this case, I guess, than that right now. But I'm really serious. This is really serious. They're being stoned, literally,
 
 [01:53:23] Rob Riggs:  
 Literally.

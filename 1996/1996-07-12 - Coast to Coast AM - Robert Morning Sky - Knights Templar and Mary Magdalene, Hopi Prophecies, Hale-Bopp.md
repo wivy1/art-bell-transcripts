@@ -2013,7 +2013,13 @@ Well, we're all glad to hear that. In the first half hour, we did talk to some p
 Relatively, minus a whole lot of trees.
 
 [02:31:36] Art Bell:  
-All right, thank you, dear. Uh huh. Be well. West of the Rockies, you're on the air with Robert Morning Sky.
+All right, thank you, dear.
+
+[02:31:38] Caller 36 (Susie):  
+Uh huh.
+
+[02:31:39] Art Bell:  
+Be well. West of the Rockies, you're on the air with Robert Morning Sky.
 
 [02:31:43] Caller 37:  
 The first time, the first time I ever heard of the Knights Templar was a guy on the radio. He plays on the radio. He broadcasts on shortwave, regular radio, TV, satellite. All he runs his program at the same time over all of it.

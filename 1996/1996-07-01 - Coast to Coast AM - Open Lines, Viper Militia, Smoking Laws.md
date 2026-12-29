@@ -2096,10 +2096,10 @@ Yeah,
 Absolutely insane.
 
 [02:09:24] Caller 35 (Mike):  
-A lot of people are trying to make this like California West. I
+A lot of people are trying to make this like California West. I mean-
 
 [02:09:28] Art Bell:  
-Mean, all right, listen, I've got to run, sir. I know you were part of the West, and now it's like you're part of California.
+All right, listen, I've got to run, sir. I know you were part of the West, and now it's like you're part of California.
 
 [02:10:45] Art Bell:  
 Good morning, everybody. Well, here we go. Hi, Art. Yes, it is true. You cannot smoke in public in Mesa, Arizona. About the only place you can smoke is in your home, which may be short-lived. Only bars have an exception. My idea is that if you cannot smoke in public, then how come the stores there sell cigarettes? What do you do with them? Well, I just got a call from somebody who lives in Mesa who said, "You can smoke." Actually, you can walk down the sidewalk and smoke. Is that true or not? That you can't smoke in line, even if you're outside waiting to get into a restaurant or, you know, a movie or something like that. You're not allowed to smoke, even outside. But you, I'm led to understand you can smoke on the sidewalk. Is that true, or is that false? I guess I'd better try to hear from some people in Mesa. Let me hold open the line for Mesa. I want to talk to Mesa, Mesa people. Is it true? Can you or can you not go down the sidewalk and smoke?

@@ -1045,10 +1045,16 @@ And you know, this is the kind of story that you hear about almost as an urban l
 Yeah, spring fever. Yeah.
 
 [00:58:53] Art Bell:  
-Spring fever. Mm-hmm. That kind of thing. Well, obviously something very, very serious occurred there.
+Spring fever.
+
+[00:58:54] Joyce Murphy:  
+Mm-hmm.
+
+[00:58:55] Art Bell:  
+That kind of thing. Well, obviously something very, very serious occurred there.
 
 [00:58:58] Joyce Murphy:  
-I wish I hadn't sprained yet.
+Well, it's not even spring yet.
 
 [00:59:00] Art Bell:  
 How do we follow up on this? You think, Joyce? Somebody somewhere has got to be looking into what this so-called compound is in their blood.

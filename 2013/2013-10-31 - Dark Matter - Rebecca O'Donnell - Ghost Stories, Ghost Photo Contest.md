@@ -2283,7 +2283,7 @@ Well, the story is, is that 10 years later, almost 10 years later, after that, a
 Sorry for all that, sir. But your story,
 
 [03:16:59] Caller 34 (Joe):  
-Of course, of course. I what happens is I'm sitting there one night with my mother, and she's telling me the story. She says I'm sitting in my house. Basically, what happened was, a man from down the street said that he had seen my father walk into his house, and then he came down to tell my mom that she needs to look into his shirt pocket for a note. She looks into his shirt pocket for a note. She finds the note. My brother goes to college based on the note. It takes more.
+Of course, of course. I what happens is I'm sitting there one night with my mother, and she's telling me the story. She says I'm sitting in my house. Basically, what happened was, a man from down the street said that he had seen my father walk into his house, and then he came down to tell my mom that she needs to look into his shirt pocket for a note. She looks into his shirt pocket for a note. She finds the note. My brother goes to college based on the note. It takes more than-
 
 [03:17:49] Art Bell:  
 He's gone. Well, there is a lesson in it for you. You have to get to the point, to your point, to your story before the phones give out. Adam in Canada, you're on the air. Hello.

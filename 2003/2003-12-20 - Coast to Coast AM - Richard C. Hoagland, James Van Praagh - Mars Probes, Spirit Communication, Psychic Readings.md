@@ -1226,25 +1226,43 @@ And it's amplified 10 times, 20 times stronger of every thought you had of someo
 So in other words, it's a torture chamber.
 
 [01:12:39] James Van Praagh:  
-Depending on how you lived your life, it could be heaven or hell.
+Depending on how you lived your life.
+
+[01:12:40] Art Bell:  
+Yeah.
+
+[01:12:41] James Van Praagh:  
+It could be heaven or hell.
 
 [01:12:42] Art Bell:  
-There you go.
+Yeah.
 
-[01:12:44] James Van Praagh:  
-And guess what? You're the judge and the jury.
+[01:12:43] James Van Praagh:  
+There you go. And guess what? You're the judge and the jury.
 
 [01:12:46] Art Bell:  
-Really? Yes, no doubt. In other words, you judge
+Really? Yes, no doubt.
+
+[01:12:47] James Van Praagh:  
+Uh-huh.
+
+[01:12:48] Art Bell:  
+In other words, you judge-
 
 [01:12:49] James Van Praagh:  
-That says you go here, you go there.
+There's no God that says you go here, you go there.
 
 [01:12:51] Art Bell:  
 You judge yourself. Yes, I think that I mean that just stands up in my mind.
 
+[01:12:56] James Van Praagh:  
+Mm-hmm.
+
+[01:12:57] Art Bell:  
+I don't-
+
 [01:12:57] James Van Praagh:  
-I've done thousands and thousands of readings from all around the world, and I've had many times. I've never had a spirit say that's not the way. They've often said I'm very ashamed of how I live my life. I'm ashamed of what I thought about someone, and they often say it wasn't the big thoughts, the little things, the little things. Really. For instance, I was very proud about smiling at someone one day and wishing them a happy day because I knew it changed their way of thinking. Very interesting. It's like a rippling effect, and we see how we affect others by our thoughts and our words, our expressions to them, how we behave to them.
+Well, I've done thousands and thousands of readings from all around the world, and I've had many times. I've never had a spirit say that's not the way. They've often said I'm very ashamed of how I live my life. I'm ashamed of what I thought about someone, and they often say it wasn't the big thoughts, the little things, the little things. Really. For instance, I was very proud about smiling at someone one day and wishing them a happy day because I knew it changed their way of thinking. Very interesting. It's like a rippling effect, and we see how we affect others by our thoughts and our words, our expressions to them, how we behave to them.
 
 [01:13:34] Art Bell:  
 Well, I admit I've done a lot of things in my life that I'm not looking forward to reliving. I'm actually rather pleased that they passed, is my attitude.
@@ -2087,10 +2105,16 @@ Well, or the Creator, if you wish.
 I think it's a force. I think it's a force which the closest thing we have to understanding that force in this dimension is love, and I think that's really what it is. I don't know how to describe it. That's really, I think, what it is: that loving force.
 
 [02:12:05] Art Bell:  
-Is that the creative force? Do you think
+Is that the creative force? Do you think it's-
 
 [02:12:07] James Van Praagh:  
-It's creative force, loving force? We can call it many things: loving, creative force. Sure, the life essence, the prana, energy of life. I think it's all of that.
+The creative force, loving force. We can call it many things: loving, creative force. Sure, the life essence, the prana.
+
+[02:12:14] Art Bell:  
+Mm-hmm.
+
+[02:12:15] James Van Praagh:  
+Energy of life. I think it's all of that.
 
 [02:12:17] Art Bell:  
 All right. Let's see what we get. First-time caller line. You're on the air with James Van Praagh. Hello.

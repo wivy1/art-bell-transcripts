@@ -1121,10 +1121,10 @@ And as what that entails is people giving up cherished beliefs. And as Thomas Ku
 It's true,
 
 [01:56:19] J. Timothy Green:  
-And so that has been a wonderful, wonderful thing in kind of acclimating people to the fact that at the point of apparent physical death, many people have a profound spiritual experience. But now I think we're in a position to say that it. The more important than that is that it doesn't have to be at the point of apparent physical death. It can. This it can
+And so that has been a wonderful, wonderful thing in kind of acclimating people to the fact that at the point of apparent physical death, many people have a profound spiritual experience. But now I think we're in a position to say that it. The more important than that is that it doesn't have to be at the point of apparent physical death. It can. This can-
 
 [01:56:46] Art Bell:  
-Be done during life.
+It can be done during life.
 
 [01:56:48] J. Timothy Green:  
 It can be absolutely.

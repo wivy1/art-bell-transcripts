@@ -164,7 +164,19 @@ Yes.
 Okay, because I'm reading this book by David Icke that talks about like there's a Nordic race.
 
 [00:12:52] Michael Horn:  
-Well, yeah. Go ahead. Go ahead. Go ahead. Okay, what I was going to say is this: there are many reports in different books of different types of races. Some of those things, you know, this idea of a Nordic race, you could say that these Plejaren, some of them look kind of Nordic. The men, many of the men have beards. You can see, if you look at the drawings there, that they look very human-like. Where I would part company with the David Ickes and people, you know, about reptilians and bloodlines and all sorts of stuff that I know that it's very interesting reading, but I've never seen any substantial proof myself. But I'm not a big reader of his stuff. I've got enough to deal with this case,
+Well-
+
+[00:12:52] Caller 3 (Adam):  
+And-
+
+[00:12:52] Michael Horn:  
+Yeah. Go ahead.
+
+[00:12:53] Caller 3 (Adam):  
+Go ahead, go ahead.
+
+[00:12:54] Michael Horn:  
+Okay, what I was going to say is this: there are many reports in different books of different types of races. Some of those things, you know, this idea of a Nordic race, you could say that these Plejaren, some of them look kind of Nordic. The men, many of the men have beards. You can see, if you look at the drawings there, that they look very human-like. Where I would part company with the David Ickes and people, you know, about reptilians and bloodlines and all sorts of stuff that I know that it's very interesting reading, but I've never seen any substantial proof myself. But I'm not a big reader of his stuff. I've got enough to deal with this case,
 
 [00:13:30] Caller 3 (Adam):  
 Yeah. That was actually my question about the reptilians and dealing with the Illuminati, and if all this information has come from one source, is it have you ever considered the possibility, or is this one-arm guy? I forgot his name-

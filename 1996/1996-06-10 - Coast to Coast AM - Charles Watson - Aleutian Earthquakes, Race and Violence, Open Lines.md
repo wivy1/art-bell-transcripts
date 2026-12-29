@@ -3553,16 +3553,16 @@ So, well, there definitely is a debate going. Yes. He needs to get more support 
 Yeah.
 
 [03:04:42] Caller 42 (Mike):  
-But on the other hand, well,
+But on the other hand-
 
 [03:04:45] Art Bell:  
-On the
+Well, on the other hand,
 
 [03:04:46] Caller 42 (Mike):  
-Other hand,
+But I think-
 
 [03:04:46] Art Bell:  
-There there are degrees of dignity, and I guess I don't want to go too far with this, but dying with a diaper on, not in control of any of your own bodily processes. That's not much dignity either. 
+there are degrees, sir, of dignity, and I guess I don't want to go too far with this, but dying with a diaper on, not in control of any of your own bodily processes. That's not much dignity either. 
 
 So, my take on this is that it is your life. It is my life, and I can tell you this: no government would stand in my way if I decided that I was going to take my life. And I'm certainly not here telling you I am. But if I decided I was going to, no government has a right to step in my way. That's my take on it. So, in some ways, Kevorkian is a hero. I certainly don't want what Kevorkian is doing to become the way it is done. There needs to be structure. There needs to be several doctors that concur. There needs to be, eventually, and Kevorkian even agrees with this. There needs to be a lot of safeguards in place, so that we don't begin to get murders, convenient dispossessions of the older and no longer enjoyed, you know that sort of thing, and that's the slippery slope that you've got to worry about. 
 

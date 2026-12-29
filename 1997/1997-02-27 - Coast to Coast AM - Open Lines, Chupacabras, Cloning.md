@@ -3190,7 +3190,13 @@ Yes, I've had lots of raking to do, though, with all the branches and tree limbs
 Yes, you may. If you were a dictator from beautiful Oahu, what would you do?
 
 [02:46:29] Caller 68 (Christine):  
-Art, if I were a dictator, I would make some wage changes. I would give teachers more money, and have athletes and actors and nurses and ambulance drivers earn what teachers earn, actually more than that because there's probably...
+Art, if I were a dictator, I would make some wage changes. I would give teachers more money, and have athletes and actors and nurses and ambulance drivers earn what teachers earn, actually more than that because
+
+[02:46:49] Art Bell:  
+Mm-hmm.
+
+[02:46:50] Caller 68 (Christine):  
+There's probably...
 
 [02:46:51] Art Bell:  
 How much would you... Well, how much would you pay them?

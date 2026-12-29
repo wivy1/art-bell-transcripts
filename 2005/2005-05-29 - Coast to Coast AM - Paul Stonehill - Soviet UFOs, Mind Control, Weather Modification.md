@@ -1478,7 +1478,13 @@ Aurora, Indiana. I am very honored to be on talking to you and Mr. Stonehill.
 Thank you.
 
 [02:42:50] Caller 17 (George):  
-Well, Mr. Stonehill, Nikola Tesla was doing some experiments, I think, around that time, and I'm wondering if that now also, I think, possibly a small antimatter meteor could have come down there. What are your views on that?
+Well, Mr. Stonehill, Nikola Tesla was doing some experiments, I think, around that time.
+
+[02:43:00] Paul Stonehill:  
+Mm-hmm.
+
+[02:43:01] Caller 17 (George):  
+And I'm wondering if that now also, I think, possibly a small antimatter meteor could have come down there. What are your views on that?
 
 [02:43:12] Paul Stonehill:  
 My views is that I list his research in the Tunguska chapter and what he was doing. Nikola Tesla. So I'm not against it, but I want people to make up their own mind.

@@ -554,10 +554,28 @@ Well, let's say January 3, because that's when they come back to work from Monda
 First-time callers call area 702-727-1222.
 
 [00:55:14] Gary North:  
-Bank is compliant. Now these banks exchange trillions of dollars a day one with another. The wire systems that do the exchanging are not compliant. Now how does a bank that gets compliant keep itself compliant if it has to interact with 12,999 other banks, not knowing whether any of those other banks are compliant? Because if you take very bad data into your system, you've messed your system up.
+Bank is compliant. Now these banks exchange trillions of dollars a day one with another. The wire systems that do the exchanging are not compliant. Now how does a bank that gets compliant keep itself compliant if it has to interact with 12,999 other banks, not knowing whether any of those other banks are compliant?
+
+[00:55:38] Art Bell:  
+Answer is it can't.
+
+[00:55:39] Gary North:  
+Because if you take their bad data into your system,
+
+[00:55:40] Art Bell:  
+Yep, yep, yep.
+
+[00:55:41] Gary North:  
+you've messed your system up.
 
 [00:55:42] Art Bell:  
-I understand. It's a systemic problem. Well, I think it was Britain's Major who said that one day it's all going to come tumbling down. That overnight trillions of dollars are exchanged by computers and satellite, and one day there is going to be a problem, and it's all going to come tumbling down. Without that exchange of money, everything stops.
+I understand.
+
+[00:55:44] Gary North:  
+It's a systemic problem.
+
+[00:55:45] Art Bell:  
+Well, I think it was Britain's Major who said that one day it's all going to come tumbling down. That overnight trillions of dollars are exchanged by computers and satellite, and one day there is going to be a problem, and it's all going to come tumbling down. Without that exchange of money, everything stops.
 
 [00:56:02] Gary North:  
 Yes, everything stops. It's the collapse of the division of labor. That's really what we're talking about. It's a collapse of the modern division of labor. That's the great threat to us. That is what we're looking at.

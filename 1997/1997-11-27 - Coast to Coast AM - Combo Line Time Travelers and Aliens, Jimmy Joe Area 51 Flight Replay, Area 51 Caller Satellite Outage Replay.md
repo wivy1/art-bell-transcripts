@@ -1999,7 +1999,7 @@ In other words, there will be continuing conflicts, more minor conflicts.
 Yeah, there's like two. Well, now wait. Okay, where are you? Let's see. Gulf War was what, '90.
 
 [01:38:15] Art Bell:  
-Well, it. I know it's hard to remember.
+Well, it- I know it's hard to remember when you're in 2018, but-
 
 [01:38:18] Caller 18:  
 Something. Okay, so there was something in there, and then there's like two more. That third thing, one was with Iraq, and one is. Ah, should have paid more attention.
@@ -2041,13 +2041,25 @@ Yeah.
 I'm telling you, man. I'm sitting here.
 
 [01:41:48] Art Bell:  
-Wait a minute. Where are where? First of all, I
+Wait a minute. Where are- where- first of all-
 
 [01:41:50] Caller 19 (Rebecca):  
-Just called you a minute ago, and I told you that I'm not hung up on me. Yeah.
+I just called you a minute ago, and I told you that I'm not hung up on me.
+
+[01:41:52] Art Bell:  
+What is your- what is your- what- ma'am.
+
+[01:41:54] Caller 19 (Rebecca):  
+Yeah?
 
 [01:41:55] Art Bell:  
-I'm not hung up on me. Rebecca. And where are you, Rebecca?
+I did not hang up on you. What is your first name?
+
+[01:41:58] Caller 19 (Rebecca):  
+Rebecca.
+
+[01:41:59] Art Bell:  
+And where are you, Rebecca?
 
 [01:42:00] Caller 19 (Rebecca):  
 I'm sitting in my living room. The walls are red, and my palms are sweaty. I don't.

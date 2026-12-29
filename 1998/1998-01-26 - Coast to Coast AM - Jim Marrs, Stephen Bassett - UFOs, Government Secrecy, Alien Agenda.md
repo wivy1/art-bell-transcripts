@@ -1274,7 +1274,7 @@ That part of it, or like it was attached?
 It was attached to the side of this one that was really gigantic. It had rounded edges on it.
 
 [02:22:21] Art Bell:  
-Uh-huh. All right. Well, we've heard that before. Has hasn't there been something about a triangle craft that lighter craft that carries other craft.
+Uh-huh. All right. Well, we've heard that before. Hasn't there been something about a triangle craft that, lighter-than-air type triangle craft that carries other craft?
 
 [02:22:35] Jim Marrs:  
 Ah, yeah, there's something like that. Of course, you know the thing that went over Phoenix apparently was kind of a boomerang shaped or in the form of a triangle. Let me ask the caller this: Have you ever tried? You say you're a contactee. Have you ever tried attempted to like carry on a, I guess, a normal conversation with these folks?

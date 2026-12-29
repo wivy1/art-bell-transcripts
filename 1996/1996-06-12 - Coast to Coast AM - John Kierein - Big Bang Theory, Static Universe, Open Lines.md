@@ -2188,16 +2188,16 @@ I'm listening to you on RealAudio, and I'm chatting on mIRC, and I was wondering
 Well, we're going to get that on the air. What they think is, it is quite anomalous, the bismuth magnesium layered parts, and they think that the conjecture is that it may be some sort of superconductor or some sort of energy gathering device, so that literally the skin of the craft gathered energy, maybe the kind of energy we were talking about earlier tonight as it traveled. That is the conjecture. If you want to see the pure science, it's on my web page. Have you looked there yet?
 
 [02:37:24] Caller 33 (Charles):  
-I haven't been there yet tonight. I've been on
+I haven't been there yet tonight. I've been on IRC.
 
-[02:37:25] Art Bell:  
-IRC. Well, chat less and look more. I
+[02:37:26] Art Bell:  
+Well, chat less and look more.
 
 [02:37:31] Caller 33 (Charles):  
-Was doing both, but they've had a good discussion
+I was doing both, but they've had a good discussion tonight.
 
 [02:37:33] Art Bell:  
-Tonight. I see. All right. Well, do go take a look at that. The real science is up there, and so those who have criticized the real science has not been done on this can go take a flying leap because it's up there. We said we would produce it, and we have. Go take a look. `www.artbell.com`. I am Art Bell, and we will be back.
+I see. All right. Well, do go take a look at that. The real science is up there, and so those who have criticized the real science has not been done on this can go take a flying leap because it's up there. We said we would produce it, and we have. Go take a look. `www.artbell.com`. I am Art Bell, and we will be back.
 
 [02:39:43] Art Bell:  
 Good morning, everybody. It's good to be with you. It's in fact great to be with you. A couple of faxes I want to call to your attention. One, art Arizona is not at fault regarding the time change. It's the rest of the nation that's screwed up as far as the hours go. The rest of the nation, if they were smart, they'd say the heck with it and do the same thing as Arizona. Now, who really wants to mess with changing the hours twice a year? Doug in the Arizona desert. Doug, you've got a good point. I frankly am sick. I've got clocks in my whole house. Every twice a year, I've got to spend about half the night redoing computers, fax machines, VCRs, clocks, you name it. I go through and I've probably got to 40 or 50 clocks of one sort or another, and they're all critical and all have to be changed. So you've got a very good point, Doug. It's just that most of the nation is doing one thing, and Arizona is doing something else. Arizona may be smarter, but the difference between us, I we really ought to iron this out. I really do think now that would be worth doing. Who would we talk to about this? Ironing out this hours thing really is a pain in the neck. Art, in response to your comments about my previous facts, if God did create everything, then He surely has the responsibility to make sure that nothing bad happens, and not to simply create and run. He should micromanage if He exists. Too many times people make excuses for a God not intervening in a crisis. Mark, the atheist, Louisiana. Mark, why must it be your way? Why? Why? How are you able to judge and know the way God should be? Where did you get that insight and power, Mark? If God decided to create and then not micromanage, but allow something called free will, who are you, Mark, to suggest that he's got it all screwed up? Just wondering. East of the Rockies, you're on the air.

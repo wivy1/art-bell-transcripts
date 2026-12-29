@@ -539,10 +539,10 @@ Fascinating. I've not heard Ted.
 See, that's interesting. I've never heard of the term photon belt, but it's interesting. Several of the messages. Again, I'm not a scientist, and all that we do is we analyze, on and research what we think are the major prophecies, the major prophets, the major apparitions.
 
 [00:54:20] Art Bell:  
-And you
+And you have said-
 
 [00:54:21] Ted Flynn:  
-Have said, world, write them down.
+throughout the world, write them down.
 
 [00:54:22] Art Bell:  
 Yes, you have said, Ted, there will be no scientific explanation for what occurs.

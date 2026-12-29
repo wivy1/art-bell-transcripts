@@ -452,7 +452,13 @@ I had had papers with it describing it.
 And where did it come from?
 
 [01:15:02] Philip J. Corso:  
-It came from Roswell. Roswell. Now, when we moved to the integrated circuit, the size of a chip, Trudeau gave me instructions. Find out who in the industry is working on similar, like a transistor has already started.
+It came from Roswell.
+
+[01:15:03] Art Bell:  
+Roswell.
+
+[01:15:04] Philip J. Corso:  
+Now, when we moved to the integrated circuit, the size of a chip, then General Trudeau gave me instructions. Find out who in the industry is working on similar, like a transistor has already started.
 
 [01:15:20] Art Bell:  
 Right.

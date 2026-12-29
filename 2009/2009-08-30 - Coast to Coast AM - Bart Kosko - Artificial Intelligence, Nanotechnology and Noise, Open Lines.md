@@ -697,7 +697,13 @@ But once we can do that, Professor, we have AI. We, or I would think we have AI 
 I think you're right in this sense. That once you have that kind of entity in the chip, assuming we could verify this in a legal chain of custody, you would make sure we secure all legal rights for that person. And there's complications because, of course, you can make copies of that, and you can steal it and manipulate it in a variety of ways. But the key thing is that you don't die; that there is a backup. You don't live forever because energy won't last forever in this universe. But you do a pretty good engineering approximation of that.
 
 [01:48:47] Art Bell:  
-Wait a minute, copies. So each copy would be self-aware and conscious? Yeah, that's a problem. That's very confusing.
+Wait a minute, copies. So each copy would be self-aware and conscious?
+
+[01:48:54] Bart Kosko:  
+Yeah, that's a problem with it.
+
+[01:48:55] Art Bell:  
+That's very confusing.
 
 [01:48:57] Bart Kosko:  
 It is. It is confusing. Something an upcoming work I exploit in fiction, but that's certain. That's certainly possible. That existence is one thing, as we say, and uniqueness is another. You would still exist, but it doesn't mean you would be the only such Art Bell that would exist. And that could be a problem. It would be like an information theoretic clone, in effect. That's why I said if you did it while you were alert, the chipping away your brain, it overcomes that as you transfer into the chip. But the fact is, once you're in that chip, the technology would be relatively trivial, I would think, to back up the bit stream and its other properties that are there, and then what we make of those are very different matters.

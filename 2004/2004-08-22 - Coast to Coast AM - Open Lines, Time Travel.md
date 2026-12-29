@@ -1600,7 +1600,13 @@ We have a $17 million budget on this base.
 Yes, would that be President Bush?
 
 [02:07:12] Caller 22:  
-Yes, it would. Uh-huh. We gave him a. We told him that we were asking for an additional $24 million a year, and he told us he was cutting our budget by half.
+Yes, it would.
+
+[02:07:13] Art Bell:  
+Uh-huh.
+
+[02:07:14] Caller 22:  
+We gave him a- We told him that we were asking for an additional $24 million a year, and he told us he was cutting our budget by half.
 
 [02:07:23] Art Bell:  
 Oh, not a good idea when you got a big secret like that.

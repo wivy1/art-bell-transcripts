@@ -2512,7 +2512,7 @@ Oh yeah.
 What satellites or what?
 
 [02:51:11] Jim Berkland:  
-Gravimeters. The gravity of the Earth decreases when you get further away from the core, from the center of the Earth, and they can actually see within two hours of the full moon, the Earth bulges up, and ocean.
+Gravimeters. The gravity of the Earth decreases when you get further away from the core, from the center of the Earth, and they can actually see within two hours of the full moon, the Earth bulges up, and ocean tides aren't quite-
 
 [02:51:27] Art Bell:  
 That's eerie to even think about. That's really weird.

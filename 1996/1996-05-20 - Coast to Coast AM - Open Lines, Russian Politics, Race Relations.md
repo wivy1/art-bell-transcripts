@@ -801,10 +801,7 @@ Yes, Mike.
 Listen, I really enjoyed. I loved the Pournelle interview that you did on Friday or a couple Fridays ago.
 
 [01:05:13] Art Bell:  
-Doctor Pournelle,
-
-[01:05:13] Caller 15 (Mike):  
-Yeah.
+Doctor Pournelle, yes.
 
 [01:05:14] Caller 15 (Mike):  
 Yeah, really thought it was great. Has anybody called in about the DCX rocket yet?

@@ -953,10 +953,22 @@ Well, I guess batten down the hatches, hon, and we'll see what happens. That's a
 Yours is working?
 
 [00:40:24] Art Bell:  
-Mine was working. I don't know if it is now. Joe, thanks.
+Mine was working. I don't know if it is now.
+
+[00:40:28] Caller 9 (Joe):  
+Hmm.
+
+[00:40:29] Art Bell:  
+All right?
+
+[00:40:29] Caller 9 (Joe):  
+Okay.
+
+[00:40:30] Art Bell:  
+Joe, thanks.
 
 [00:40:31] Caller 9 (Joe):  
-Good talking to you.
+Good talking to you, Art.
 
 [00:40:32] Art Bell:  
 Take care. All right. Listen, folks. Here's where I'm going to call a halt to it. I cannot talk to you, Pahrump, about it all night. I want to thank you all. We're going to go to tape here at the top of the hour, and it looks like we're not going to get our phone service through. So, for those of you who kept me going for an hour here in Pahrump, thank you. For everybody else, see you tomorrow night. But a good tape show coming up next.

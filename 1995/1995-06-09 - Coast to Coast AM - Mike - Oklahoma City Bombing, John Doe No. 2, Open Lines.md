@@ -1180,7 +1180,13 @@ Yes, Mark.
 Grew up with Mike Fortier, who was Army buddy with Tim McVeigh, and I just wondering how he is connected in this, if you know anything that's going on with him, as far as you know, he hasn't been charged with anything yet. He's supposed to testify. I just wondering how he plays in all this.
 
 [01:23:26] Art Bell:  
-Mike Fortier. Mm-hmm. Any comments at all, Mike?
+Mike Fortier?
+
+[01:23:27] Caller 9 (Mark):  
+Mm-hmm.
+
+[01:23:28] Art Bell:  
+Any comments at all, Mike?
 
 [01:23:31] Mike:  
 Basically, as far as I can even comment on that, that I you know would be comfortable in doing is I did a little surveillance on Mr. Fortier when he was in town. Confirmed he was in town. Where it went from there, basically, was back in Kingman, Arizona.

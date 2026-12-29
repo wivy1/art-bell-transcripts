@@ -1223,7 +1223,13 @@ And 9 out of 10 of those space shots were military oriented. They recognized a l
 That's certain. You can bet on that.
 
 [01:21:39] Philip Hoag:  
-Now, there's one other thing too. Well, just to give you an idea, the Russians have a multi-layered missile defense system. They've kind of camouflaged their ABMs. They've kind of written them off and represented them to the West as surface-to-air missiles. But they've got a very effective multi-layered defense system of interceptors, and they use small nuclear devices, low-yield nuclear warheads that are very effective because you only have to
+Now, there's one other thing too. Well, just to give you an idea, the Russians have a multi-layered missile defense system. They've kind of camouflaged their ABMs. They've kind of written them off and represented them to the West as surface-to-air missiles. But they've got a very effective multi-layered defense system of interceptors, and they use small nuclear devices, low-yield nuclear warheads.
+
+[01:22:09] Art Bell:  
+Right.
+
+[01:22:10] Philip Hoag:  
+That are very effective because you only have to
 
 [01:22:13] Art Bell:  
 Get close.

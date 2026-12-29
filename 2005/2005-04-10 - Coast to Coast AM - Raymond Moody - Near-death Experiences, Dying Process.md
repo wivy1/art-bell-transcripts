@@ -41,10 +41,10 @@ And sir, I'd like to ask you. I'm from a military family. I'd like to ask you ab
 What do you mean, you guys?
 
 [00:19:45] Caller 1:  
-Well, the military, Marines. You can, you
+Well, the military, Marines. You can, you know-
 
 [00:19:48] Art Bell:  
-Know, Semper Fi is, of course, a Marine expression, as you.
+Semper Fi is, of course, a Marine expression, as you.
 
 [00:19:51] Caller 1:  
 Yeah, but it's regarding the oath or something along the. In, in, in.
@@ -53,10 +53,16 @@ Yeah, but it's regarding the oath or something along the. In, in, in.
 I'm not clear on what you're asking.
 
 [00:19:57] Caller 1:  
-Well, you know, you got to sign away your constitutional rights to fight, protect the Constitution, and then everybody's letting the Constitution be eroded anyway. It's an odd.
+Well, you know, you got to sign away your constitutional rights to fight, protect the Constitution, and then everybody's letting the Constitution be eroded anyway. It's an odd dichotomy.
 
 [00:20:06] Art Bell:  
-Well, that's a very broad political. This is dichotomy. I mean, yeah, it is. Of course, the Constitution is being eroded. You know, in the broader sense, as we fight terrorism, the natural outcome of terrorism is going to be an erosion of personal rights. To fight it, we've got to search where we did not previously search. To fight it, we've got to be able to come up with all kinds of new technology, face face recognition programs, that sort of thing. There's got to be tighter controls at the border, and those things that you consider to be your right of privacy are certainly becoming eroded as we fight terrorism. Just no question about it. But I don't see any contradiction with regard to somebody taking an oath to, you know, join one of the U.S. armed services, and protect the Constitution. Not, maybe in the very broadest sense, but in the meantime, believe me, a soldier still follows orders. When you're in the military, that's what you do. You follow orders, and you let policy be decided in Washington. That's just how it works. Good morning.
+Well, that's a very broad political comment.
+
+[00:20:08] Caller 1:  
+It's a dichotomy.
+
+[00:20:09] Art Bell:  
+I mean, yeah, it is. Of course, the Constitution is being eroded. You know, in the broader sense, as we fight terrorism, the natural outcome of terrorism is going to be an erosion of personal rights. To fight it, we've got to search where we did not previously search. To fight it, we've got to be able to come up with all kinds of new technology, face face recognition programs, that sort of thing. There's got to be tighter controls at the border, and those things that you consider to be your right of privacy are certainly becoming eroded as we fight terrorism. Just no question about it. But I don't see any contradiction with regard to somebody taking an oath to, you know, join one of the U.S. armed services, and protect the Constitution. Not, maybe in the very broadest sense, but in the meantime, believe me, a soldier still follows orders. When you're in the military, that's what you do. You follow orders, and you let policy be decided in Washington. That's just how it works. Good morning.
 
 [00:23:14] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

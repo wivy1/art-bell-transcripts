@@ -1901,10 +1901,10 @@ So your mind managed to stay open then, huh?
 Mm-hmm. And on a different note, about a year and a half ago, I just simply got on the internet, and are you? I'm sure you're familiar with Stanton Friedman.
 
 [02:33:16] Art Bell:  
-I've heard of him.
+I've heard of him, yes.
 
 [02:33:17] Caller 18 (Kerry):  
-Yes. Yes. Well, I typed three simple basic answers on the internet, and told my wife, "Well, don't you know, send it to him." Well, she inadvertently sent it to him.
+Yes. Well, I typed three simple basic answers on the internet, and told my wife, "Well, don't you know, send it to him." Well, she inadvertently sent it to him.
 
 [02:33:30] Art Bell:  
 Inadvertently.

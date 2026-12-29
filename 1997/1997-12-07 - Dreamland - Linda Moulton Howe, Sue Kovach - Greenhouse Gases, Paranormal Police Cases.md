@@ -746,7 +746,13 @@ Yes, we have them here in my state. We have a haunted hotel to the north of us. 
 Yeah. Well, generally it can involve some type of unfinished business or a question or this entity simply not knowing that it's dead. Talking to it.
 
 [01:00:59] Art Bell:  
-Yeah. The police deal with unfinished business a lot, don't they? Right. They deal with sudden death. They deal with tragic death. They deal with all those kinds of things. So it would make all the sense in the world to me that they would have more than the average person's share of these kinds of things. Getting them to talk about it, that's the trick. Wildcard line, you're on the air with Sue Kovach. Hello.
+Yeah. The police deal with unfinished business a lot, don't they?
+
+[01:01:04] Sue Kovach:  
+Right.
+
+[01:01:04] Art Bell:  
+They deal with sudden death. They deal with tragic death. They deal with all those kinds of things. So it would make all the sense in the world to me that they would have more than the average person's share of these kinds of things. Getting them to talk about it, that's the trick. Wildcard line, you're on the air with Sue Kovach. Hello.
 
 [01:01:22] Caller 2:  
 Hello, Art.

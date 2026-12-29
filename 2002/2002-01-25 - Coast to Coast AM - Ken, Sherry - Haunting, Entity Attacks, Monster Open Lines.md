@@ -2578,13 +2578,37 @@ One going one way, one going the other, and there's only about 10 feet, 15 feet 
 So,
 
 [02:17:17] Caller 12 (Dave):  
-This thing, I'm going up to it, and the train is going to my right, toward my right. I see the caboose coming. I'm timing myself. Okay, I'm going to get this sucker. I'm going to go right. I'm going to, I'm going to kiss this caboose right on the side, and I'm timing that. I'm coming up to that big thing, and I'm going. I'm going. I must be going 15, 20 miles an hour in my, you know. Oh, all of a
+This thing, I'm going up to it, and the train is going to my right, toward my right. I see the caboose coming. I'm timing myself. Okay, I'm going to get this sucker. I'm going to go right. I'm going to, I'm going to kiss this caboose right on the side, and I'm timing that. I'm coming up to that big thing, and I'm going. I'm going. I must be going 15, 20 miles an hour in my, in my, you know, it's-
 
-[02:17:37] Art Bell:  
-Sudden you're doing this on a run, then. Another one. Right. Oh man.
+[02:17:36] Art Bell:  
+Oh, you're doing-
+
+[02:17:37] Caller 12 (Dave):  
+All of a sudden-
+
+[02:17:38] Art Bell:  
+You're doing this on a run, then. In other words-
+
+[02:17:40] Caller 12 (Dave):  
+Right!
+
+[02:17:40] Art Bell:  
+Oh, man.
 
 [02:17:41] Caller 12 (Dave):  
-I'm, I'm, I'm, I'm just, I'm blitzing it. Okay, my boy. Stupid, stupid kid. Man, it's okay. I'm, and and and I've crossed this track a thousand times. I know. I should know better.
+I'm, I'm, I'm, I'm just, I'm blitzing it. Okay, my boy.
+
+[02:17:43] Art Bell:  
+Stupid, stupid kid.
+
+[02:17:45] Caller 12 (Dave):  
+Man, it's- okay. I'm, and and and I've crossed this track a thousand times.
+
+[02:17:49] Art Bell:  
+I know.
+
+[02:17:50] Caller 12 (Dave):  
+I should know better.
 
 [02:17:51] Art Bell:  
 Yes, indeed.

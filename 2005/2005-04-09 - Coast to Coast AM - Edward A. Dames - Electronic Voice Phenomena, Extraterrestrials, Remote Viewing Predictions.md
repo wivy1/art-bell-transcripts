@@ -1806,8 +1806,20 @@ Me, sir?
 [02:36:07] Art Bell:  
 Hello? Yes, you, sir.
 
+[02:36:08] Caller 18:  
+Hello.
+
+[02:36:09] Art Bell:  
+Hi.
+
 [02:36:09] Caller 18:  
-Hi, Mr. Bell, Mr. Dames. I have a question for you. Mister Dames, are you familiar with an author? I'm probably going to murder his name, Zecharia Sitchin. Is that it?
+Mr. Bell, Mr. Dames. I have a question for you.
+
+[02:36:11] Art Bell:  
+Mm-hmm.
+
+[02:36:12] Caller 18:  
+Mister Dames, are you familiar with an author? I'm probably going to murder his name, Zecharia Sitchin. Is that it?
 
 [02:36:18] Edward A. Dames:  
 Yeah, I am. I am.

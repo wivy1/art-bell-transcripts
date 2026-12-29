@@ -873,7 +873,7 @@ That's right, and you know they make a really awful hiss like a and just scare t
 And they'd probably gnash their teeth like that commercial I have about grinding. You know.
 
 [00:51:47] Caller 16 (Abe):  
-Yeah, now you know, and I think you know, you put that once in humanity, then you know they'd write about it and they'd say, you know, listen to what you know God's saying to you because if
+Yeah, now you know, and I think you know, you put that once in humanity, then you know they'd write about it and they'd say, you know, listen to what you know God's saying to you because if you don't-
 
 [00:52:00] Art Bell:  
 You are absolutely right, sir. I mean, it wouldn't take but once. Look what happened to Salt Lake City. Do you want this to happen to you?

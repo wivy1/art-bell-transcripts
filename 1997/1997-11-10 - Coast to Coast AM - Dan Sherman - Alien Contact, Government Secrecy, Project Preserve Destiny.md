@@ -1397,7 +1397,7 @@ I would like to say, hi to all the two-way communicators worldwide. Okay. I alwa
 Bye. Okay. Well, I'm not sure I understand the questions. When did they begin? When did they end?
 
 [01:56:49] Dan Sherman:  
-Well, I can kind of elaborate a little bit on when the actual communication phase began. My commander said we weren't at our prime as communicators until we were about 25 years old, and that's about the time that I was recruited into it.
+Well, I can kind of elaborate a little bit on when the actual communication phase began. My commander said that physiologically we weren't at our prime as communicators until we were about 25 years old, and that's about the time that I was recruited into it.
 
 [01:57:11] Art Bell:  
 That's right. That timeline would be just about right.

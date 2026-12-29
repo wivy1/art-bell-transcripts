@@ -1363,10 +1363,13 @@ Well, I guess they've got a computer or had a computer at Princeton. I think the
 When you have doubt in the law, a standard response is to say, "Show me the case law." Here, to a statistician, you say, "Show me the chi-square test." There are ways for testing for randomness. I literally teach those, and just taught them this past spring. And if that, what you said is the case, it shouldn't be that hard to show that it differs from uniform probability or pure randomness. I have not seen that, but I would like to.
 
 [02:27:16] Art Bell:  
-Look into it.
+Look into it. It's fascinating.
 
-[02:27:17] Art Bell:  
-It's fascinating. Okay. Bart in Lancaster, Pennsylvania. You're on the air with Bart Kosko.
+[02:27:18] Bart Kosko:  
+Okay.
+
+[02:27:19] Art Bell:  
+Bart in Lancaster, Pennsylvania. You're on the air with Bart Kosko.
 
 [02:27:23] Caller 8 (Bart):  
 Hi, my extreme pleasure to speak to both of you gentlemen.

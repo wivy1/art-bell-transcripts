@@ -1832,7 +1832,7 @@ Marvelous passages of inspiration and guidance that are eternal.
 Yes.
 
 [02:57:41] Brad Steiger:  
-But as spiritually inspired that they can speak to us as individuals.
+But as you say, so, so keenly spiritually inspired that they can speak to us as individuals.
 
 [02:57:52] Art Bell:  
 Indeed, first-time caller line, you're on the air with Brad Steiger. Good morning.

@@ -254,7 +254,13 @@ Yeah, and usually this happens when I'm by myself. And actually, the really weir
 Have you seen these beings? I presume so.
 
 [00:32:16] Caller 4 (Jennifer):  
-In the shadows, yes, I see them all the time. It's actually really pretty much one one being, not really a whole bunch.
+In the shadows, yeah.
+
+[00:32:17] Art Bell:  
+Yes.
+
+[00:32:17] Caller 4 (Jennifer):  
+I see them all the time. It's actually really pretty much one one being, not really a whole bunch.
 
 [00:32:25] Art Bell:  
 What have you done about this?

@@ -192,10 +192,10 @@ Produce six fingers and six hands.
 No way, no way, and it doesn't enlarge your head and doesn't make you look like that. These creatures are creatures, and as far as we know, they are definitely not latex dummies. There may be other explanations, but I don't buy any of the ones I've just mentioned.
 
 [00:22:20] Art Bell:  
-All right, well, we're out of time. I want to thank you both. It has been a very meaningful, important report ahead of the broadcast here in America. So, thank you
+All right, well, we're out of time. I want to thank you both. It has been a very meaningful, important report ahead of the broadcast here in America. So, thank you both.
 
 [00:22:29] Linda Moulton Howe:  
-Think, Art, we have to continue to keep an open mind on this. We may finally be seeing autopsy film from something that is non-human, but the question is now with the cameraman's story placing it on the plains of St. Augustine outside of Socorro, we have yet a entirely new story here.
+Yeah, I think, Art, we have to continue to keep an open mind on this. We may finally be seeing autopsy film from something that is non-human, but the question is now with the cameraman's story placing it on the plains of St. Augustine outside of Socorro, we have yet a entirely new story here.
 
 [00:22:50] Art Bell:  
 Indeed,
@@ -832,12 +832,12 @@ Thank you.
 No, I'm completely ignorant of that, and again, can only suggest that it is a major coincidence. Or again, we just simply allow it to speak with me.
 
 [01:54:27] Art Bell:  
-Hello. Good afternoon.
+Hello.
+
+[01:54:28] Caller 9:  
+Good after- Good evening, Mister Bob.
 
 [01:54:30] Art Bell:  
-Good evening, Mister Bob.
-
-[01:54:31] Caller 9:  
 Good evening, sir.
 
 [01:54:31] Art Bell:  

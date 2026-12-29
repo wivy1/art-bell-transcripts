@@ -2177,7 +2177,19 @@ You know, the brain is a physical organ, and it's going to respond to physical m
 Yeah, I can already see a product here: a helmet, a brain massager.
 
 [02:24:29] Neil Slade:  
-Well, you know, they have developed helmets that you wear that have magnetic currents flowing through them, and there have been some very good evidence that this has a good result on all kinds of mental functions. I don't have a lot of information on that, but I have seen some of that evidence. And so, magnetic current and probably all kinds of electro, electronic current would have effects on the brain. We don't understand it completely at this point, but it seems a very high likelihood that in the future we will be harnessing that kind of energy to do specific things.
+Well, you know, they have developed helmets that you wear that have magnetic currents flowing through them, and there have been some very good evidence that this has a good result on all kinds of mental functions. I don't have a lot of information on that, but I have seen some of that evidence. And so, magnetic current...
+
+[02:25:05] Art Bell:  
+Fascinating.
+
+[02:25:05] Neil Slade:  
+And probably all kinds of electro, electronic current would have effects on the brain. We don't understand it completely at this point, but it seems a very high likelihood that in the future we will be harnessing that kind of energy to...
+
+[02:25:24] Art Bell:  
+Let me ask you...
+
+[02:25:25] Neil Slade:  
+Do specific things.
 
 [02:25:26] Art Bell:  
 Since we're on the subject, electroshock therapy, it's a massive dose of what we're discussing right now. Yeah, it's generally used in psychiatric cases where all else has failed. They try just about everything in the book, nothing works. And contrary to what a lot of people think, occasionally electroshock therapy appears, Neil, and I've seen it happen personally, so I know it's true. It takes somebody who is apparently psychotic, lost, maybe even dying, and somehow rewires what's going on in the brain, you hear a lot of stories, horror stories about electroshock therapy. But I tell you, I've seen miracles occur as well.

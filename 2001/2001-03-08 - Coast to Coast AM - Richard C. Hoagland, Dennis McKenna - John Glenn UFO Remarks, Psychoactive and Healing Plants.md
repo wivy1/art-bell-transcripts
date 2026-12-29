@@ -1283,7 +1283,13 @@ I take it you would consider yourself politically a libertarian.
 I'm not. No, I'm not a libertarian. I mean, I about the only thing I agree with the libertarian agenda is the notion that these substances should be regulated in a sane way. No, I think government has a place in people's lives. You know, I'm basically a liberal, I guess. I think government should be concentrating on helping people and you know making people's lives better. If you pay taxes, why not get some benefit from it? I mean, what bothers me is that my taxes go for you know the war in Colombia, which is not being talked about in the media and is a war, you know, or the missile defense system. You know, this completely absurd technological boondoggle that most of the experts say will never work. I mean, these are the things that I would rather not have my taxes spent on.
 
 [02:05:53] Art Bell:  
-Well, I agree with you completely. Although you're certainly your view with regard to these substances is very libertarian, and you say otherwise, you're a liberal, which would generally mean to a lot of people that you want government involved in your life, in a lot of areas.
+Well, I agree with you completely. Although you're certainly your view with regard to these substances is very libertarian.
+
+[02:06:01] Dennis McKenna:  
+Yeah.
+
+[02:06:01] Art Bell:  
+And you say otherwise, you're a liberal, which would generally mean to a lot of people that you want government involved in your life, in a lot of areas.
 
 [02:06:11] Dennis McKenna:  
 But not in my personal life. I don't want them telling me, you know, I want them to be concerned with the public health aspects of drug use, and all of these other things. But I don't really want them to say, you know, if you smoke this herb or if you drink this plant, you're going to jail. And I think, you know, it's just absurd. I'd rather have them giving, you know, a more intelligent level of support to that sort of thing.

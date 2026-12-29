@@ -780,7 +780,13 @@ Hi, welcome back into my home, Art Bell.
 Thank you.
 
 [02:30:08] Caller 8:  
-I have a question for you, Linda. You know, I'm on the West Coast. I'm actually on one of the San Juan Islands off of Washington's coast. Now, the news forecasters and everybody have been talking about the big one, the big one, the big one, and I've lived here since 1978, and the big one's always been discussed, but it seems like it's ramped up quite a bit. Michio Kaku was interviewed on CNN about this, and he said he would not live here if he had a young child.
+I have a question for you, Linda. You know, I'm on the West Coast. I'm actually on one of the San Juan Islands off of Washington's coast. Now, the news forecasters and everybody have been talking about the big one, the big one, the big one, and I've lived here since 1978, and the big one's always been discussed, but it seems like it's ramped up quite a bit.
+
+[02:30:39] Linda Moulton Howe:  
+They have.
+
+[02:30:39] Caller 8:  
+Michio Kaku was interviewed on CNN about this, and he said he would not live here if he had a young child.
 
 [02:30:48] Linda Moulton Howe:  
 Right, I heard the interview. Yes,

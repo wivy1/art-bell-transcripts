@@ -1195,10 +1195,22 @@ I do understand what you're saying.
 Yeah, I'm just I'm trying. I'm trying to use, if any of you were insulted by what I've just said, I'm just trying to use an analogy to give you a point that are a lot of what is a lot of what motivates all countries, not just ours, is and what guides the engine of predictability makes us victims of bad prophecies. Is that we do we're programmed to any means to justify the end if it's for the survival of our culture? Because of course, I mean, even Adolf Hitler used that with Lebensraum.
 
 [02:02:03] Art Bell:  
-Do you see that now, honestly, John? Do you see that changing? And if the answer is no, then I don't see how your glass can possibly be half full because we're firmly in the cycle. Firmly in the cycle, we're going to do what's in our best interest. You're just not kidding.
+Do you see that now, honestly, John? Do you see that changing? And if the answer is no, then I don't see how your glass can possibly be half full because we're-
+
+[02:02:15] John Hogue:  
+We'll have to change.
+
+[02:02:16] Art Bell:  
+Firmly in the cycle. Firmly in the cycle, we're going to do what's in our best interest. You're just not kidding.
 
 [02:02:22] John Hogue:  
-Well, the key is in our best interests. Yes. When the point comes that we can't sustain a life of getting dragged down into other people's oil and other people's problems, when it gets to a point where it just we get tired of that, you will also see. I and I predicted on your show that in the next by after 2008 in the next cycle of elections, you will see a very strong movement in this country to pull back from responsibilities like this to find ways to get free of other people's energy sources that are just running as amuck, and you will see a lot of America's involvement in as a global superpower dramatically dwindle in the next five years.
+Well, the key is in our best interests.
+
+[02:02:24] Art Bell:  
+Yes.
+
+[02:02:25] John Hogue:  
+When the point comes that we can't sustain a life of getting dragged down into other people's oil and other people's problems, when it gets to a point where it just we get tired of that, you will also see. I and I predicted on your show that in the next by after 2008 in the next cycle of elections, you will see a very strong movement in this country to pull back from responsibilities like this to find ways to get free of other people's energy sources that are just running as amuck, and you will see a lot of America's involvement in as a global superpower dramatically dwindle in the next five years.
 
 [02:03:10] Art Bell:  
 Wow!

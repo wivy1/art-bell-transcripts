@@ -962,7 +962,13 @@ Back now to David Sereda, and I've got some things I've got to sort of get strai
 No, it is. Crystal is a semiconductor, and they like you have PNP or NPN transistors. Transistors get really complicated, but they started with germanium. They went to quartz, and you know, John Bardeen, Will Brattain, and one other physicist were the true fathers of the first transistor, which is 1947, by the way, and when it was invented, and the way they make them now, it's smaller and smaller and smaller. So, any a semiconductor is a material, basically different types of crystal that has electrons, unbound electrons that are not bound to the nucleus of an atom, floating up on their surfaces, which makes them good amplifiers. So, transistors amplify the signals, and the crystal oscillators generate frequencies.
 
 [01:16:11] Art Bell:  
-Well, they do that. All right, let's go back to Colonel Corso for a moment because I'm getting so many mixed messages. I interviewed Colonel Corso before he passed, as you know, many series of interviews actually, and he claimed that he turned over to private industry, piece by piece by piece, technology gleaned from crashed UFOs, crashed the Roswell crash, frankly, and that a lot of what we have today is thanks to that. Now, I've had a lot of criticism lately of Colonel Corso, people not believing his story. Where do you come down?
+Well, they do that. All right, let's go back to Colonel Corso for a moment because I'm getting so many mixed messages. I interviewed Colonel Corso before he passed, as you know,
+
+[01:16:21] David B. Sereda:  
+Yeah, I remember that. I remember that.
+
+[01:16:22] Art Bell:  
+Many, a series of interviews actually, and he claimed that he turned over to private industry, piece by piece by piece, technology gleaned from crashed UFOs, crashed the Roswell crash, frankly, and that a lot of what we have today is thanks to that. Now, I've had a lot of criticism lately of Colonel Corso, people not believing his story. Where do you come down?
 
 [01:16:55] David B. Sereda:  
 Well, see, you know, we live in an age where you can counter everything. You can say like when Boyd Bushman's story leaked prematurely over the internet about his photos of the alien. You know, it's you really got to go deep. I go really deep in my investigations. I mean, I studied the transistor, semiconductors, electronics. I make my own super inductive coils.

@@ -1207,7 +1207,13 @@ That's the place, all right. Good morning, everybody. Richard C. Hoagland is my 
 I'm a registered geologist in the states of California and Oregon. Members of the member of the American Institute of Professional Geologists. I've worked for over 30 years in the field as a geologist, and also in the office, if you will, managing geologic works for the Department of Energy, as well as private concerns, building structures, doing the geologic investigation necessary to build bridges and dams and power lines and pipelines and high rise buildings and things like that.
 
 [02:29:07] Art Bell:  
-So you're a rigor geologist. Yes. All right. You somehow got mixed up with Richard. Been documenting what he believes to be ruins of any three, take your choice, prior civilization, somebody from elsewhere, or perhaps even us. But ruins nevertheless, ruins on Mars.
+So you're a rigor geologist.
+
+[02:29:09] Ron Nicks:  
+Yes.
+
+[02:29:10] Art Bell:  
+All right. You somehow got mixed up with Richard. Richard Hoagland has been documenting what he believes to be ruins of any three, take your choice, prior civilization, somebody from elsewhere, or perhaps even us. But ruins nevertheless, ruins on Mars.
 
 [02:29:31] Richard C. Hoagland:  
 Let me stop you there. It's not just me. I've had a whole team of people, people like Mark Carlotto and Erol Torun, doing mapping and

@@ -1974,7 +1974,13 @@ Yeah, I agree. That child, that child's voice sounded like a five or a six-year-
 Yeah, I was thinking even younger.
 
 [02:20:57] Art Bell:  
-Really? Who are we to know the nature of the other side? And admittedly, we don't. But hearing that is just so unnerving and so worrisome. Why would a child be either lonely, scared, or cold on the other side? You know, anybody want to take a shot at that one?
+Really?
+
+[02:20:58] Barbara McBeath:  
+Mm-hmm.
+
+[02:21:00] Art Bell:  
+Again, who are we to know the nature of the other side? And admittedly, we don't. But hearing that is just so unnerving and so worrisome. Why would a child be either lonely, scared, or cold on the other side? You know, anybody want to take a shot at that one?
 
 [02:21:22] Barbara McBeath:  
 You know, I had a friend talking to me about this, and she said maybe one of the reasons that we get so many children is that the families are mourning and won't let them go.

@@ -235,7 +235,13 @@ Uh huh. Well, have a good summer.
 All right.
 
 [00:18:31] Art Bell:  
-All right. Take care. Uh huh. West of the Rockies, you're on the air. Hello.
+All right. Take care.
+
+[00:18:31] Caller 4:  
+Thank you, sir.
+
+[00:18:32] Art Bell:  
+Uh huh. West of the Rockies, you're on the air. Hello.
 
 [00:18:34] Caller 5 (Edna):  
 Oh hi, Art. This is Edna. I'm in Montrose, California, which is near L.A.

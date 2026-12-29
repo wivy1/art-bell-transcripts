@@ -1300,7 +1300,31 @@ The funny thing about it is, I was in a room where there were lots of like littl
 Ooh.
 
 [01:28:29] Caller 3 (Trina):  
-They covered the room. The entire room was covered with these little hands, but one huge gray hand came out from the middle and grabbed my leg. But I was paralyzed, so I couldn't get away from it, and it was the scariest thing I have ever experienced in my life.
+They covered the room. The entire room was covered with these little hands, but one huge gray hand came out from the middle
+
+[01:28:38] Art Bell:  
+Ah.
+
+[01:28:39] Caller 3 (Trina):  
+and grabbed my leg.
+
+[01:28:40] Art Bell:  
+Ah.
+
+[01:28:40] Caller 3 (Trina):  
+But I was paralyzed,
+
+[01:28:42] Art Bell:  
+Yeah, for sure.
+
+[01:28:43] Caller 3 (Trina):  
+so I couldn't get away from it,
+
+[01:28:46] Art Bell:  
+Mm-hmm.
+
+[01:28:46] Caller 3 (Trina):  
+and it was the scariest thing I have ever experienced in my life.
 
 [01:28:50] Art Bell:  
 Okay, Trina, did it snap you back to your body?

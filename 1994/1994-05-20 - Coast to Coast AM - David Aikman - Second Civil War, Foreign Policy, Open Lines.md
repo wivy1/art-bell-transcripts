@@ -726,13 +726,25 @@ Yes, sir.
 I just want to ask him if he had any idea about the whole Linda Thompson thing and if what he thinks about it.
 
 [00:56:40] Art Bell:  
-Interestingly, and this is interesting, he's not heard of Linda Thompson. oh. But that in itself is sort of interesting, since he works for Time Magazine. That it would seem apparent, then that Washington is not aware of what's going on out here, and it's serious stuff.
+Interestingly, and this is interesting, he's not heard of Linda Thompson.
+
+[00:56:45] Caller 8 (Derek):  
+Uh-oh.
+
+[00:56:46] Art Bell:  
+But that in itself is sort of interesting, since he works for Time Magazine. That it would seem apparent, then that Washington is not aware of what's going on out here, and it's serious stuff.
 
 [00:56:57] David Aikman:  
 Well, you're absolutely right, and I confess to my shame that I had not heard of this movement, but that probably tells you more about the kind of reporting we get in our inner inside the Beltway newspapers than it does about what's really going on. I've been struck by your discussion of this on the program, Art, and of course by people calling in. And I think, as usual, Washington is simply out of touch with the hinterland, and probably it should wake up earlier rather than later.
 
 [00:57:29] Art Bell:  
-All right, caller. Uh huh. Thank you. Yeah, it's really, really strange, David. I tell you, a call like that, an actual call to arms and a threat to hang representatives, would seem to me that it ought to get somebody's attention.
+All right, caller.
+
+[00:57:30] Caller 8 (Derek):  
+Uh-huh.
+
+[00:57:31] Art Bell:  
+Thank you. Yeah, it's really, really strange, David. I tell you, a call like that, an actual call to arms and a threat to hang representatives, would seem to me that it ought to get somebody's attention.
 
 [00:57:44] David Aikman:  
 Yeah. I think it should.

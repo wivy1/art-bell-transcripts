@@ -1145,7 +1145,13 @@ Yes,
 And if they saw you know I Love Lucy and all the soap operas, they would probably say you know leave these guys alone.
 
 [01:56:04] Art Bell:  
-I mean, even if they got the recent stuff, which of course they wouldn't, they'd see us in Iraq. Mm-hmm. They'd see how we're handling the energy situation and what's likely to occur with the energy situation-that is, say, wars-and I suppose they'd say, "Fred, it's another one. Zap, push the button."
+I mean, even if they got the recent stuff, which of course they wouldn't, they'd see us in Iraq.
+
+[01:56:09] Michio Kaku:  
+Mm-hmm.
+
+[01:56:10] Art Bell:  
+They'd see how we're handling the energy situation and what's likely to occur with the energy situation-that is, say, wars-and I suppose they'd say, "Fred, it's another one. Zap, push the button."
 
 [01:56:27] Michio Kaku:  
 Well, that's also possible too. I mean, if we're ants in an anthill, what we have to worry about is being paved over by the workers next door.

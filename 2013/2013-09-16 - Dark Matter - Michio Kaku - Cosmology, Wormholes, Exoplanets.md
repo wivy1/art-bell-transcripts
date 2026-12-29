@@ -245,7 +245,7 @@ That's right. TEPCO, the utility, has now admitted that they bungled the cleanup
 Wow, self defense forces or U.S. military?
 
 [00:52:15] Michio Kaku:  
-Self defense forces. You realize that a quarter of a million people were involved in that cleanup operation. A quarter of a million people. It was the largest engineering feat of its type ever.
+Self defense forces. You realize that a quarter of a million people were involved in that cleanup operation. A quarter of a million people. It was the largest engineering feat of its type ever attempted.
 
 [00:52:27] Art Bell:  
 And a lot of them died. A lot of them died too. Right.

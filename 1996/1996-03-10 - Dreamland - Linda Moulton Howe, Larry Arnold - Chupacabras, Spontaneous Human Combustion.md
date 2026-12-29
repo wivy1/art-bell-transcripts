@@ -478,7 +478,13 @@ And
 It's not entirely dust.
 
 [00:53:07] Art Bell:  
-This throws a lot of myths. Is there any evidence to indicate whether there's a commonality of where the fire on the human body starts, and it would seem particularly difficult, even if somehow the human body got ablaze, burn down, or it would stop at start at some top part of the body and then burn down.
+This throws a lot of myths.
+
+[00:53:09] Larry Arnold:  
+Yes, it does.
+
+[00:53:10] Art Bell:  
+Is there any evidence to indicate whether there's a commonality of where the fire on the human body starts, and it would seem particularly difficult, even if somehow the human body got ablaze, burn down, or it would stop at start at some top part of the body and then burn down.
 
 [00:53:34] Larry Arnold:  
 You know, you would make a great fire investigator. You're asking the kind of questions that unfortunately some well-paid fire professionals in this country and overseas have refused to ask themselves. In many of the classic cases of spontaneous human combustion, the point of origin of the energy discharge appears to be in the solar plexus area, that is, in the lower abdominal region.

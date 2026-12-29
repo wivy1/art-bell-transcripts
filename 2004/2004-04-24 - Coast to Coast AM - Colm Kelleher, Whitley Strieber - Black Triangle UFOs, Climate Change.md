@@ -586,7 +586,7 @@ Gotcha. Area code 702-798-1700. Right.
 Yes.
 
 [01:29:19] Art Bell:  
-All right. Now, what sorts of things typically rise to the level where you would dispatch somebody on scene?
+All right. Now, what sorts of things, Colm, typically rise to the level where you would dispatch somebody on scene?
 
 [01:29:30] Colm Kelleher:  
 We would really like to prioritize multiple witness sightings. That is more than obviously two or three, four people, if possible. If there's any level or suggestion of physical evidence, that would help enormously. In other words, sometimes these objects interact with the vegetation. Sometimes things drop off these objects. Anything to do with physical evidence, will get our interest big time. But you know, I have to say, over 90% of the cases that come into us are lights in the sky, essentially.

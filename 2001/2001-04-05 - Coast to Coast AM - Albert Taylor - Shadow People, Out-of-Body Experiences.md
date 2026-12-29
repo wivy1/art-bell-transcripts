@@ -1464,10 +1464,22 @@ Yeah, Mr. Taylor, I know you. You are a director at a- in the city of Anaheim at
 That's pretty good.
 
 [01:32:34] Caller 4:  
-I turned you on to the Art Bell show a few years ago, and I've heard you on this show a number of times. The last time, a couple times ago maybe, you had Art Bell calling you doctor, and now you're not a doctor. You just have an MBA, and you worked at an MDC when I spoke to you personally, and now you work at Lockheed. Sir, you are a fraud. I think you're a fraud.
+I turned you on to the Art Bell show a few years ago, and I've heard you on this show a number of times. The last time, a couple times ago maybe, you had Art Bell calling you doctor, and now you're not a doctor. You just have an MBA, and you worked at an MDC when I spoke to you personally, and now you work at Lockheed. Sir, you are a fraud.
+
+[01:32:58] Albert Taylor:  
+I think you misunderstand.
+
+[01:32:58] Caller 4:  
+You're a fraud.
 
 [01:32:59] Albert Taylor:  
-I don't work at Lockheed, and I do have a PhD. I don't.
+I don't work at Lockheed, and I do have a PhD.
+
+[01:33:01] Caller 4:  
+You're a fraud.
+
+[01:33:02] Albert Taylor:  
+I don't-
 
 [01:33:02] Art Bell:  
 Caller. Caller, hold on. Right. Go ahead, Albert.

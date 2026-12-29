@@ -788,10 +788,22 @@ Or somebody else might say that there's intel that we've got that would indicate
 Well, again, think about they could release anything. They could release botulism. They could release polio. They could release Ebola. Ebola would be the principal weapon. But you don't hear anything about that because there's no vaccine produced by these pharmaceutical industrialists that have created this entire scam. They plan this for years.
 
 [01:29:10] Art Bell:  
-All right, you know I want to go back for a second. I mean, the FBI coming to you as a suspect in the anthrax mailings-that's serious stuff. Now, why did they come to you? Just because you walked into that office and warned? No. Okay, then why?
+All right, you know I want to go back for a second. I mean, the FBI coming to you as a suspect in the anthrax mailings-that's serious stuff. Now, why did they come to you? Just because you walked into that office and warned?
+
+[01:29:23] Leonard Horowitz:  
+No. No.
+
+[01:29:24] Art Bell:  
+Okay, then why?
 
 [01:29:25] Leonard Horowitz:  
-Well, first of all, yes, indeed, I walked into the office, and so basically, and I kept hounding them. You know what? I even went to the extent that I hired a computer whiz to send a little what they call a spider into the FBI's government offices, collecting the email addresses of FBI agents, and I sent every single one of them, about 1,500 to 1,800 of them, a 25-page documented report citing the Battelle Memorial Institute.
+Well, first of all, yes, indeed, I walked into the office,
+
+[01:29:28] Art Bell:  
+I know.
+
+[01:29:28] Leonard Horowitz:  
+And so basically, and I kept hounding them. You know what? I even went to the extent that I hired a computer whiz to send a little what they call a spider into the FBI's government offices, collecting the email addresses of FBI agents, and I sent every single one of them, about 1,500 to 1,800 of them, a 25-page documented report citing the Battelle Memorial Institute.
 
 [01:29:54] Unknown Speaker 1 (recording):  
 First-time callers, area code 775-727-1222.

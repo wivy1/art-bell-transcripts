@@ -851,7 +851,13 @@ Well, in a way, I think it's becoming legal because I think where we're going to
 Well, you were about to move on to some other.
 
 [02:15:24] Terence McKenna:  
-Well, I was going to mention a thing about coffee that points out the contradictions in the way the culture approaches drugs, and that is, medically, coffee has a very dubious profile. It's probably right behind tobacco in terms of liver cancer and this sort of thing. But every labor contract in the Western world makes a place in it for the workers' right twice a day to stop and load up on this drug. This is the coffee break, and it's thought indispensable to civilized life. Well, why don't we have a cannabis break?
+Well, I was going to mention a thing about coffee that points out the contradictions in the way the culture approaches drugs.
+
+[02:15:31] Art Bell:  
+Let me tell you-
+
+[02:15:31] Terence McKenna:  
+And that is, medically, coffee has a very dubious profile. It's probably right behind tobacco in terms of liver cancer and this sort of thing. But every labor contract in the Western world makes a place in it for the workers' right twice a day to stop and load up on this drug. This is the coffee break, and it's thought indispensable to civilized life. Well, why don't we have a cannabis break?
 
 [02:16:04] Art Bell:  
 I don't know. We'll get to that. But coffee is indispensable. I drink copious amounts of it to achieve each program that I do. So then, I guess I am perfectly suited for the industrial process of the manufacturing of objects, television programs, production schedules. You name it.

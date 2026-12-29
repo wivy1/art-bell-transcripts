@@ -1181,16 +1181,16 @@ But James, that was the tether was glowing.
 No, the tether was sunlit.
 
 [01:50:17] David B. Sereda:  
-According to the report, it was it had a sheath of gas around it, and I have that actual report from NASA's website. And also,
+According to the report, it was it had a sheath of gas around it, and I have that actual report from NASA's website. And also, as far as the camera-
 
 [01:50:25] James Oberg:  
 You better send that to me, David, because I don't believe it.
 
 [01:50:28] David B. Sereda:  
-Well,
+Well, I'll send it to you.
 
 [01:50:28] James Oberg:  
-I'll send. I watched the tether. I was. None of what you're saying about that mission is anything remotely similar to reality, and anybody can verify that by checking on all the open data. I have the data. You just throw words around like zero point energy on the tether or charged ions causing electric sparks. That's just gobbledygook. You mean you just throw words around because I guess you want to impress people, but those kind of words don't apply to the. No, you know. Tether had a spark. The tether had a spark, David, because it was a wire moving through a magnetic field, the Earth's magnetic field, that created the charge on it. Nothing to do with zero point energy. You made that up.
+I watched the tether. I was. None of what you're saying about that mission is anything remotely similar to reality, and anybody can verify that by checking on all the open data. I have the data. You just throw words around like zero point energy on the tether or charged ions causing electric sparks. That's just gobbledygook. You mean you just throw words around because I guess you want to impress people, but those kind of words don't apply to the. No, you know. Tether had a spark. The tether had a spark, David, because it was a wire moving through a magnetic field, the Earth's magnetic field, that created the charge on it. Nothing to do with zero point energy. You made that up.
 
 [01:51:06] David B. Sereda:  
 No, I didn't make it up, James. It's on the company called Tethers Unlimited that makes tethers. I've researched the data on why they made the tether. There's different reasons they make tethers, but the idea was to produce energy for the space station, potentially for the space station. James, James, I-

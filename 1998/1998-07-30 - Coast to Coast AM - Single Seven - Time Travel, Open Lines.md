@@ -1156,16 +1156,28 @@ Well, my second question is more of a pop culture question. I'm a big fan of roc
 Good question.
 
 [00:57:07] Single Seven:  
-Rock and roll? No, I'm sorry. No? No, there. I mean, I've listened to rock and roll as they play it on some of the nostalgic nets, but what we do for entertainment there is neuro-augmentation. It's I don't know how to explain it quite. Neural augmentation. Yes, it's like you have now is the internet. Just picture the internet. If you could take a plug, plug it into your mind, and here and communicate that way with the thoughts of others. It's very interesting for sex as well.
+Rock and roll? No, I'm sorry.
+
+[00:57:11] Art Bell:  
+No?
+
+[00:57:12] Single Seven:  
+No, there- I mean, I've listened to rock and roll as they play it on some of the nostalgic nets, but what we do for entertainment there is neuro-augmentation. It's- I don't know how to explain it quite right.
+
+[00:57:28] Art Bell:  
+Neural, neural augmentation.
+
+[00:57:30] Single Seven:  
+Yes, it's like you have now is the internet. Just picture the internet. If you could take a plug, plug it into your mind, and hear and communicate that way with the thoughts of others. It's very interesting for sex as well.
 
 [00:57:53] Art Bell:  
 Ah, indeed, it causes one's mind to wobble. West of the Rockies, you're-
 
 [00:58:00] Single Seven:  
-Big, big entertainment in our culture is switching partners. You know, a man consoler woman feels and sigh.
+Big, big entertainment in our culture is switching partners. You know, a man can feel what a woman feels and-
 
-[00:58:09] Art Bell:  
-Oh, brother. West of the Rockies, you're on the air with Jonathan.
+[00:58:07] Art Bell:  
+Cyber- Cy- Oh, brother. West of the Rockies, you're on the air with Jonathan.
 
 [00:58:14] Caller 9 (Cindy):  
 Hi, this is Cindy from Southern New Mexico.

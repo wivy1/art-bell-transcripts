@@ -2038,7 +2038,7 @@ If they get Bin Laden, and we, a lot of people will may or may not agree, it's n
 Our government firmly believes that. You're absolutely right. Yes.
 
 [02:01:40] Caller 29:  
-So I mean, why do you think our government is so hip on just getting Bin Laden when they should?
+So I mean, why do you think our government is so hip on just getting Bin Laden when they should be-
 
 [02:01:48] Art Bell:  
 Well, I think he's a good beginning because I think they believe that he ordered the attacks on September 11th, sir. And so I think there's good reason to get bastard and do whatever.

@@ -788,7 +788,13 @@ I'm all for it. Let's look. Let's do it. This what is radio but one great experi
 Absolutely.
 
 [01:17:52] Art Bell:  
-You have described how it's done. Give us the capsule version again for those who just does went. Uh huh. I'm paying attention now. Describe it one more time before the top of the hour.
+You have described how it's done. Give us the capsule version again for those who just went, "Aha, I'm paying attention now."
+
+[01:18:00] Mark Smith:  
+Okay.
+
+[01:18:01] Art Bell:  
+Describe it one more time before the top of the hour.
 
 [01:18:03] Mark Smith:  
 Get somebody to stand in front of a plain white wall. Use ambient or offset lighting, not too bright. Get them to breathe deeply and 18 inches in front of that white wall. And you want to stand. The viewer wants to stand 8 to 10 feet away. Cut them out like a two-dimensional cardboard figure. Don't look at the person. Look past them. Check out the texture of the paint on the wall, and then say breathe deeply and rock gently from side to side. Be aware that anywhere from a quarter inch to maybe one inch around their head and shoulder area, and that's the area you want to be looking. Look around their head and shoulder area. You'll see a lightish white, silver, or clear. Might see yellow, gold envelope halo, if you will, that surrounds their head and shoulders.

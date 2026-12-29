@@ -58,7 +58,7 @@ Now that's a good question. It was back in the year 1981 when I thought I was co
 Wait a minute. You mean yourself?
 
 [00:03:29] Steven Gibbs:  
-Yeah, from myself, from some alternate future universe. But I then later found that- well, it started out that with a letter that was dropped off at a video department store. That- how can I put it? That was delivered to me by a man who worked at this video arcade store, and he claimed that somebody dropped it off on this- on his counter there while I was gone, and I later stopped back.
+Yeah, from myself, from some alternate future universe. But I then later found that- well, it started out that with a letter that was dropped off at a video department store. That- how can I put it? That was delivered to me by a man who worked at this video arcade store, and he claimed that somebody dropped it off on this- on his counter there while I was gone, and I later stopped back, and he said-
 
 [00:04:25] Art Bell:  
 No, no, wait. Who was the letter? Was this letter to you?

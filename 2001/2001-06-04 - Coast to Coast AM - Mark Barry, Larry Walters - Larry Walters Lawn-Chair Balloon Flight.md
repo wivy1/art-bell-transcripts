@@ -546,7 +546,13 @@ Yes.
 I'm going to stop it right there, and I'll let listeners listen to the rest of it. I'm afraid it's getting hard to listen because he's going out of range there with the CB. But if they want to listen to it, they're welcome to go to my website. There's about three or four more minutes there as he's talking with those agencies, but it's getting out of range.
 
 [00:30:59] Art Bell:  
-Yeah, they just couldn't get it through their heads, could they? No. That he didn't take off from any airport, and he's sitting up there in his lawn chair trying to figure out the closest airport he could name that would make them happy.
+Yeah, they just couldn't get it through their heads, could they?
+
+[00:31:02] Mark Barry:  
+No.
+
+[00:31:03] Art Bell:  
+That he didn't take off from any airport, and he's sitting up there in his lawn chair trying to figure out the closest airport he could name that would make them happy.
 
 [00:31:12] Mark Barry:  
 Right, and they're going, okay, what kind of avionics do you have? You know, do you have this type of frequency? And he's like, no, you don't understand. I've got a CB in my hand. And he goes, well, what's the color of your balloon? He goes, it's not a balloon, sir. It's multiple balloons. He goes, are you telling me? And he goes on and on and on, and so it's just hilarious.

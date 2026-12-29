@@ -3561,10 +3561,13 @@ No, not to Clinton, but to these people in his cabinet that were in his cabinet,
 Yeah, well,
 
 [02:26:18] Caller 44 (Dick):  
-But I think that the people would enjoy listening to Linda. Her name is Linda. No, not Linda. Jean Duffey. I'm sorry, Jean Duffey.
+But I think that the people would enjoy listening to Linda. Her name is Linda. No, not Linda. Jean Duffey. I'm sorry.
 
 [02:26:25] Art Bell:  
-Huh? I think that your listeners would really respond to that art.
+Jean Duffey, huh?
+
+[02:26:26] Caller 44 (Dick):  
+I think that your listeners would really respond to that, Art.
 
 [02:26:28] Art Bell:  
 Why? You know, to me, these things have got to either be connected to Clinton, or they just don't have the meaning that you think they have, or that people think they have. Now,

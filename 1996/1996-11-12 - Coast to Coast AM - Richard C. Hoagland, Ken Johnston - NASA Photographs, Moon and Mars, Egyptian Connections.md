@@ -758,10 +758,10 @@ They represent someone who is no longer home.
 Yes.
 
 [01:15:36] Richard C. Hoagland:  
-They're very, very, very safe. A ruin never attacked anybody. It's the knowledge that we are not alone that people seem to be threatened by, mostly people in positions of authority and power and influence, not the rank and file. The rank and file gets on trains and goes 10,000 miles to find out. That's why I want to see the next talkies. Some
+They're very, very, very safe. A ruin never attacked anybody. It's the knowledge that we are not alone that people seem to be threatened by, mostly people in positions of authority and power and influence, not the rank and file. The rank and file gets on trains and goes 10,000 miles to find out. That's why I wanted Dana and Nick to talk to you tonight.
 
-[01:15:59] Art Bell:  
-Of them do. Some of them call up talk shows and say, "You're doing the devil's work. You're going straight to hell, and you're going to burn in hell for the rest of your life for what you're doing and what you're saying. It's heresy." Now there are. You've got to understand there are those people out there, Richard. I hear from them all the time. I know what I'm talking about.
+[01:15:58] Art Bell:  
+Some of them do. Some of them do. Some of them call up talk shows and say, "You're doing the devil's work. You're going straight to hell, and you're going to burn in hell for the rest of your life for what you're doing and what you're saying. It's heresy." Now there are. You've got to understand there are those people out there, Richard. I hear from them all the time. I know what I'm talking about.
 
 [01:16:18] Richard C. Hoagland:  
 Well, I'm not saying they don't exist. I'm saying that you don't predicate an entire culture based on the fearful minority who are fearful of any kind of change and are threatened by, you know, an expanding, evolving, realistic portrayal of who we are, where we will come from, and where we are going.

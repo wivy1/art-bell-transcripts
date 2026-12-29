@@ -413,7 +413,7 @@ It is. Good morning. He's a myth. He's a legend. He's Kevin Mitnick, and we've n
 Hey, thank you, Art. It's an honor to be here.
 
 [00:47:03] Art Bell:  
-Oh, it's great. Have you? I've heard so much about you over the years. Your reputation certainly, definitely precedes you on this program. Boy, you've really got some. How did you get such a reputation, anyway?
+Oh, it's great to have you. I've heard so much about you over the years. Your reputation certainly, definitely precedes you on this program. Boy, you've really got some. How did you get such a reputation, anyway?
 
 [00:47:17] Kevin Mitnick:  
 I guess over the years, from my, I've been involved in you know telephones and I think we also have something in common. I'm also an amateur radio operator, and since I was a young boy, I was into CBs, ham radio, electronics, and in computers and telephones, and I fell into kind of a hobby, if you will, of exploring these types of systems and

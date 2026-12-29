@@ -1107,7 +1107,7 @@ But the general did. I was in front of it at that point. So perhaps you know, ma
 So the powers that be, for lack of a better phrase, are allowing all of this to be said because, in their view, the public isn't going to believe it anyway. However,
 
 [02:01:42] General A:  
-They're not prepared to accept it.
+They're not prepared to accept it. Let's put it that way.
 
 [02:01:46] Art Bell:  
 They're not prepared to accept it. And yet, there's got to be some underlying motive beyond that to allow somebody like yourself to come on the air, general, and say these things. And I can only imagine that it's some sort of slow information channeling.

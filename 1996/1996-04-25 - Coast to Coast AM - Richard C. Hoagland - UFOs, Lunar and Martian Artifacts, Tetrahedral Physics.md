@@ -3130,7 +3130,13 @@ Well, the reference point is you have to put one point of the tetrahedron, which
 Uh huh.
 
 [03:03:39] Richard C. Hoagland:  
-The rotation defines latitude. Uh huh. It gives you a polar axis. If you put one point on the polar axis, the other three points will lie either at 19.5 north or south, above or below the equator in this rotating sphere.
+The rotation defines latitude.
+
+[03:03:42] Caller 11 (Gary):  
+Uh huh.
+
+[03:03:43] Richard C. Hoagland:  
+It gives you a polar axis. If you put one point on the polar axis, the other three points will lie either at 19.5 north or south, above or below the equator in this rotating sphere.
 
 [03:03:55] Art Bell:  
 So it's that one reference point that

@@ -1628,10 +1628,10 @@ Yep. I think so.
 No baggage. Think so.
 
 [01:50:41] Art Bell:  
-I know he does. East of the Rockies, you're on the air with a
+I know he does. East of the Rockies, you're on the air with-
 
 [01:50:46] Caller 6:  
-Question for Jim in regards to his predictions for an earthquake. My question is, how is that going to affect as far as like tidal surges and tidal waves along coastal areas?
+A question for Jim in regards to his projections for an earthquake. My question is, how is that going to affect as far as like tidal surges and tidal waves along coastal areas?
 
 [01:50:58] Jim Berkland:  
 Well, any large earthquake on the floor of the sea that has mainly up and down motion is capable. The Andreas can't produce a tidal wave because it's sideways. It's something like if you play by the edge and just pull it out, no problem. If you pick it up and move it straight up, full face, it's going to flood out in your sink. So that same thing happens on the floor of the ocean. The in eighteen 1964 with the Alaskan quake, 47 feet of differential motion of the islands were changed. So along California, our main concern about tsunamis are from South America and from Alaska.

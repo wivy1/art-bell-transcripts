@@ -1943,7 +1943,7 @@ It was the wildest thing I had ever seen.
 No, you're about the second. I would say 24, 25 reports of what you've just said from the same area. So I believe exactly what you're saying.
 
 [03:06:07] Caller 14 (Kathy):  
-Yeah, and it was just wild. And then again today they started, but they started late, about 7 p.m. And I got some pictures of some nice X's that were just falling, just like oozing out of the sky. And I thought this was so bizarre. I'm just so fascinated with this. And from being out in the outdoors a lot, I've been getting a lot of sore throats, this, that, and whatnot. But I feel the cure of taking my allergy pills and smoking has helped it from progressing.
+Yeah, and it was just wild. And then again today they started, but they started late, about 7 p.m. And I got some pictures of some nice X's that were just falling, just like oozing out of the sky. And I thought this was so bizarre. I'm just so fascinated with this. And from being out in the outdoors a lot, I've been getting a lot of sore throats, this, that, and whatnot. But I feel the cure of taking my over-the-counter antibio- allergy pills and smoking has helped it from progressing.
 
 [03:06:47] Art Bell:  
 I hear you. All right, all right. Thank you very much. I've got an email here I should read. "Art, I am Will's co-researcher." Erminia, is it?

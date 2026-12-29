@@ -655,7 +655,7 @@ There was - Would you categorically state there was a man named Jesus who walked
 Well, you're talking. I'm going to answer two ways. Number one, my personal belief, yes. Okay? Now I'm going to speak as a historian. There is such an abundance of manuscripts that phenomenologically and rhetorically speaking, that there is an extremely high probability that not only existed, but that he did many things that we are still unaware of.
 
 [00:54:54] Art Bell:  
-Your book invites the first question, the obvious question: Hidden Stories of the Childhood of Jesus. Hidden stories?
+Mm-hmm. Your book invites the first question, the obvious question: Hidden Stories of the Childhood of Jesus. Hidden stories?
 
 [00:55:04] Glenn Kimball:  
 Well, I use the word hidden because three times in Jesus's life he said that in the end, before I come again, that which was hidden will ultimately be made manifest. And I use the word hidden because of the reference of Jesus three times in his life.

@@ -1231,7 +1231,13 @@ We use twice the amount of energy in transportation for mile traveled or whateve
 Right.
 
 [01:37:22] Eugene Linden:  
-And a larger. We've got a recession going now, right? Yes, right. And then we had 9/11 with $600 billion hit to the New York economy alone.
+And a larger. We've got a recession going now, right?
+
+[01:37:27] Art Bell:  
+Yes, right.
+
+[01:37:27] Eugene Linden:  
+And then we- and then we had 9/11 with $600 billion hit to the New York economy alone.
 
 [01:37:31] Art Bell:  
 Right again.

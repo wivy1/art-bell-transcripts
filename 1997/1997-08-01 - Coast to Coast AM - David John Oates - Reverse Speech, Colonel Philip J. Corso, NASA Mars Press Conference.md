@@ -1477,7 +1477,7 @@ And he obviously did have a light cutting torch. Reversal simply says it severs 
 Severs muscles. Severs muscles.
 
 [01:45:27] David John Oates:  
-Do you hear that one? Okay.
+Do you hear that one okay?
 
 [01:45:28] Art Bell:  
 I heard severs and muscles. I wasn't as sure about your.

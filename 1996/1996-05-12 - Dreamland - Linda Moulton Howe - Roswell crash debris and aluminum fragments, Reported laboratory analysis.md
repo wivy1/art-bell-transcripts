@@ -86,7 +86,13 @@ Yes, I hear you.
 Yeah.
 
 [00:05:27] Art Bell:  
-All right. So we were on the smaller pieces, and you said they weighed 160 grams each.
+All right. So we were on the smaller pieces,
+
+[00:05:29] Linda Moulton Howe:  
+Right.
+
+[00:05:30] Art Bell:  
+And you said they weighed 160 grams each.
 
 [00:05:33] Linda Moulton Howe:  
 Yeah, the five. And out of the 10 pieces that you sent, 8 of the 10 had a common denominator of each being 6 millimeters wide. So there were five that were perfectly square. There were two elliptical that were 6 millimeters by 8 millimeters, and the circle was 6 millimeters in diameter. So 6 millimeter seemed to be a constant at least in some of these dimensions, now on the, we'll call it the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual that anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawed off from something that's unknown. He thought that was strange that it should measure so exactly.

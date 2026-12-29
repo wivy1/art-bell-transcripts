@@ -20,10 +20,10 @@ It is. It goes well, sir. Where are you?
 I'm over in Atlanta, Georgia here, and my name is Robert. And I wanted to find out to ask you a question. What's it like over there? And how's everything going?
 
 [00:14:55] Art Bell:  
-Well, everything is going great. How is it over there? The weather is hot, Robert. It's typically in the 90s, but so is the humidity. So when you walk outside, Robert, you want to have a shower in about an hour. It's really get
+Well, everything is going great. How is it over there? The weather is hot, Robert. It's typically in the 90s, but so is the humidity. So when you walk outside, Robert, you want to have a shower in about an hour. It's really hot.
 
 [00:15:12] Caller 1 (Robert):  
-Your own personal sauna there.
+Get your own personal sauna there.
 
 [00:15:14] Art Bell:  
 Now, here's what I've noticed, Robert. You know, the Filipinos who are out walking around on the street in the sun, you will look and you will not see one bead of sweat on their forehead. When I walk out and walk around in the sun, I've got to take a rag with me to wipe it all off, Robert, because it just pours off of me. But I think I'm going to get used to it, and I've noticed that in the last month or so, I'm not sweating as much as I did at first.

@@ -2390,7 +2390,7 @@ I'm a constant listener of you. I'm calling from Waukesha, Wisconsin. Listen to 
 Yes, sir.
 
 [02:18:12] Caller 24:  
-What I had a question for you, Doctor Paglini, is I'm a gentleman that has gone through very bad relationships in my life, and I was with an ex-wife that actually beat on me and treated me terrible, and a lot of other women that treated me bad too. And I'm just trying to figure out a way I can bring the one that is the woman in my life to bring me happiness and goodness into my life from now on, instead of being with somebody or different women with this negativity around me, that you know, somebody positive in my life, and I'm trying to think how I could do it.
+What I had a question for you, Doctor Paglini, is I'm a gentleman that has gone through very bad relationships in my life, and I was with an ex-wife that actually beat on me and treated me terrible, and a lot of other women that treated me bad too. And I'm just trying to figure out a way I can bring the one that is the woman in my life to bring me happiness and goodness into my life from now on, instead of being with somebody or different women with this negativity around me, that you know, somebody positive in my life, and I'm trying to think how I could do it the best way.
 
 [02:18:51] Evelyn Paglini:  
 I had mentioned earlier to concentrate on the attributes and the qualities of the individual that you want to attract to you. Most people will say I want a specific height, weight, coloring, and they forget to come from the soul and the heart. So what you are attracting and manifesting is that what you are fearing. You're constantly

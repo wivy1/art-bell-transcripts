@@ -845,7 +845,13 @@ Right.
 It's the same force that he uses to make that newspaper reach the flashpoint. And that power and force is in your human brain. And that's why I brought this video for people to see. Here's a person who has learned to focus his brain, mind, energy on healing.
 
 [01:16:21] Art Bell:  
-Well, I... You're preaching to the choir to me. I know you're right. I know the brain is very powerful, but for the skeptics out there,
+Well, I... Look, you know...
+
+[01:16:21] Neil Slade:  
+And creating healing for...
+
+[01:16:23] Art Bell:  
+Yeah, you're preaching to the choir to me. I know you're right. I know the brain is very powerful, but for the skeptics out there,
 
 [01:16:33] Neil Slade:  
 Yeah.

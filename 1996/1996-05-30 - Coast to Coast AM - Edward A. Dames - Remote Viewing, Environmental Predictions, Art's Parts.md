@@ -232,7 +232,19 @@ Wichita, Kansas.
 Very good.
 
 [00:32:32] Caller 4 (Corey):  
-And all I was going to say is how wonderful you are. And I am taking this anthropology class at Wichita State University, and I got turned on to you by my anthropology teacher.
+And all I was going to say is how wonderful you are.
+
+[00:32:37] Art Bell:  
+Well, I don't know about wonderful.
+
+[00:32:38] Caller 4 (Corey):  
+And I am taking this anthropology class
+
+[00:32:43] Art Bell:  
+Mm-hmm.
+
+[00:32:44] Caller 4 (Corey):  
+at Wichita State University, and I got turned on to you by my anthropology teacher.
 
 [00:32:49] Art Bell:  
 No kidding.
