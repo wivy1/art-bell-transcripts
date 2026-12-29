@@ -723,7 +723,13 @@ It really does.
 Never heard that before.
 
 [00:50:39] Art Bell:  
-I know. Well, you've got to stop and listen and apply it, and then also, boom, there it is.
+I know. Well, you've got to stop and listen and apply it, and then all of a sudden-
+
+[00:50:42] Albert Taylor:  
+Definitely.
+
+[00:50:43] Art Bell:  
+Ba-boom, there it is.
 
 [00:50:44] Albert Taylor:  
 Definitely, because of you, my collection of music is growing.
@@ -1359,13 +1365,25 @@ Now, how can you imagine pinch? How can you imagine that something astrally is a
 I wouldn't want that to happen to me.
 
 [01:24:19] Art Bell:  
-Right? No, even-
+Right? No, no-
+
+[01:24:20] Albert Taylor:  
+Even-
+
+[01:24:21] Art Bell:  
+But I mean, how-
 
 [01:24:21] Albert Taylor:  
-I mean, I don't want anybody coming in astrally and pinching.
+I don't want anybody coming in astrally and pinching me.
 
 [01:24:24] Art Bell:  
-No, no, no, no. I understand that, but my question is, how do you manage to move from the astral enough to the physical to be able to do that?
+No, no, no, no. I understand that.
+
+[01:24:25] Albert Taylor:  
+Physically.
+
+[01:24:26] Art Bell:  
+I understand that, but my question is, how do you manage to move from the astral enough to the physical to be able to do that?
 
 [01:24:36] Albert Taylor:  
 Practice, Robert, and it depends on this too. There's one thing that matters that is not- that we have very little control over in this lifetime, and that one thing is the particular evolutionary state of our soul. Our souls are different levels of evolution. They've evolved to a certain point. The more evolved a particular soul is, the more talents it has, the more capabilities it has, and it could branch into everything from being able to move physical objects in the astral to healing and a bunch of other things. So not everyone who has an out-of-body experience is going to be able to do the same thing. Some people will barely be able to move around the room. Some people will be able to move around a lot. I was just at this conference where an individual was telling me he, she, no, if she was telling me that she was able to move the blinds in her bedroom. I haven't seen anybody do that yet, but she was explaining to me that she had gotten to that point. So it just depends on the evolutionary state of the person, and in the physical, it depends on the amount of practice and where they're really focused on how much they think they can do consciously.
@@ -1944,7 +1962,13 @@ I see. Well, I do have a question for your guest.
 Sure.
 
 [01:48:37] Caller 9:  
-He mentioned that he was going to be in England, and I was wondering if he might be able to give me a time and a place.
+He mentioned that he was going to be in England.
+
+[01:48:39] Albert Taylor:  
+Mm-hmm.
+
+[01:48:40] Caller 9:  
+And I was wondering if he might be able to give me a time and a place.
 
 [01:48:43] Albert Taylor:  
 I can tell you this: I have been invited. The invitation was only offered last month or so. I have accepted, and as soon as I know more about it, it will definitely be on my website at `www.alberttaylor.com`, and that's the quickest way I can offer for you to find out.

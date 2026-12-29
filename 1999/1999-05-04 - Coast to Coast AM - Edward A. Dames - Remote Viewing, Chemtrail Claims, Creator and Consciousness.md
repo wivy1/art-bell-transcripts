@@ -2639,10 +2639,10 @@ Interesting.
 Okay, I didn't describe anything like that at the time. I do understand what you're talking about, though. But I didn't. I did not describe that, nor use that as targeting material.
 
 [03:23:56] Art Bell:  
-Could there be a spiritual event of that magnitude?
+Could there be a spiritual event of that magnitude, Ed?
 
 [03:24:02] Edward A. Dames:  
-I'll be the first person to say anything's possible from what I've seen. Anything and beyond anything that I could imagine.
+I'll be the first person to say anything's possible from what I've seen, Art. Anything and beyond anything that I could imagine.
 
 [03:24:11] Art Bell:  
 Fascinating. All right, east of the Rockies, you're on the air with Major Ed Dames and Art Bell. Good morning.

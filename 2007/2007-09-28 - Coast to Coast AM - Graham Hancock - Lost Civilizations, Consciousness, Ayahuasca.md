@@ -352,7 +352,13 @@ Hey, yeah, this is Ed from Johnson City, Tennessee.
 Hello, Ed.
 
 [00:36:30] Caller 6 (Ed):  
-Yes, about the North American Treaty. You know, we have enough trouble having the 50 states trying to get along. You know, and I can imagine having two other, you know, nations, and but well, especially a third world country in the south, trying to, you know, get together with our type of government.
+Yes, about the North American Treaty.
+
+[00:36:33] Art Bell:  
+Mm-hmm.
+
+[00:36:34] Caller 6 (Ed):  
+You know, we have enough trouble having the 50 states trying to get along. You know, and I can imagine having two other, you know, nations, and but well, especially a third world country in the south, trying to, you know, get together with our type of government.
 
 [00:36:52] Art Bell:  
 Okay, but we need a place to have relatively cheap labor. In other words, we need a place to compete in a world where others are joining as blocs. So how do we compete if we don't do it?

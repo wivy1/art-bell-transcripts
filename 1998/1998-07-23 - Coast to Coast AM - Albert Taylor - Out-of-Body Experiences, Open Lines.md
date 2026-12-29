@@ -533,7 +533,13 @@ Okay.
 And M. C. Escher, the Dutch artist. Are you familiar with him?
 
 [00:36:04] Art Bell:  
-No, and I don't have time to become familiar with him because we're coming up on the top of the hour. I appreciate the call. By the way, he began the call by saying, "How's your dash?" And if you've ever looked at a tombstone, you'll notice it gives the name and a year and the dash and then the year of death. The dash refers to that period of life, as in now. How's your dash? We'll be right back.
+No, and I don't have time to become
+
+[00:36:05] Caller 9 (Eric):  
+Oh, okay.
+
+[00:36:06] Art Bell:  
+familiar with him because we're coming up on the top of the hour. I appreciate the call. By the way, he began the call by saying, "How's your dash?" And if you've ever looked at a tombstone, you'll notice it gives the name and a year and the dash and then the year of death. The dash refers to that period of life, as in now. How's your dash? We'll be right back.
 
 [00:36:44] Ross Mitchell (recording):  
 Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 1-800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
@@ -2915,10 +2921,10 @@ All right. We'll see. Wait a minute. First of all, I don't know that God and the
 To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:59:56] Art Bell:  
-East of the Rockies, you're on the air. Hi. Hello.
+East of the Rockies, you're on the air. Hi. Hello. Hello?
 
-[03:00:00] Caller 38 (Mark):  
-Hello. How you doing?
+[03:00:01] Caller 38 (Mark):  
+How you doing?
 
 [03:00:02] Art Bell:  
 How am I doing? I'm doing okay.

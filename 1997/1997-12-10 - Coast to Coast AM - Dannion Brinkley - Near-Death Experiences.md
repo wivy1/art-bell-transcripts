@@ -175,8 +175,8 @@ Hit me on the right, left side of my neck, just behind my ear.
 [00:16:49] Art Bell:  
 Just behind your ear.
 
-[00:16:52] Dannion Brinkley:  
-And it went in my ear and down my spine, welding the nails of the heels of the shoes to the floor, throwing me in the air and suspended me in the air. And from that moment on,
+[00:16:50] Dannion Brinkley:  
+Mm-hmm. And it went in my ear and down my spine, welding the nails of the heels of the shoes to the floor, throwing me in the air and suspended me in the air. And from that moment on,
 
 [00:17:02] Art Bell:  
 Your shoes. Let me get this straight. Your shoes were welded to the floor, and then you were actually apparently then blown out of your shoes.

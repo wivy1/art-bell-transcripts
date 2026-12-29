@@ -391,10 +391,10 @@ Was the O.J. Simpson case, Professor, your the highlight of your career?
 Well, from the standpoint of being a law professor, the opportunity to be right in the middle of a case that we're going to talk about for the next 25 years
 
 [00:43:06] Art Bell:  
-Just about has to be, I guess, huh? Yeah,
+Just about has to be, I guess, huh?
 
 [00:43:08] Gerald Uelmen:  
-It was it was a tremendous opportunity.
+Yeah, it was it was a tremendous opportunity.
 
 [00:43:10] Art Bell:  
 Professor Uelmen, we're out of time. Bless your heart for being here. Get a good night's sleep, and thank you.
@@ -1760,7 +1760,13 @@ No, not specifically.
 Okay. According to what I was taught when I was a child, I am not able to go now, of course, because I'm ill and I've been away from Wichita and to Oklahoma for so many years, and I would have to drive like over 100 miles to get to church and back. But I'm disabled and can't do anything now. But anyway, I did not realize that the Mormon Church believed that they cannot ordain a black person. Is that true?
 
 [02:15:04] Art Bell:  
-Well, that was apparently true. That was about 20 years ago, and that's what led to the, I guess, the whole controversy that you heard about last night. Yeah.
+Well, that was apparently true. That was about 20 years ago, and that's what led to the, I guess, the whole controversy that-
+
+[02:15:15] Caller 25:  
+Mhm.
+
+[02:15:16] Art Bell:  
+You heard about last night. Yeah.
 
 [02:15:18] Caller 25:  
 Mhm. Well, now we claim Joseph Smith as our leader, not Brigham Young.
@@ -3500,10 +3506,10 @@ I see.
 And when you said Wasilla and a threat to Homer,
 
 [03:24:06] Art Bell:  
-I believe Wasilla is close to being threatened. Yes.
+I believe Wasilla is close to being threatened. Yes. Mhm.
 
 [03:24:10] Caller 50:  
-Huh. Well, that that kind of got my attention. I also have a question for you.
+Uh-huh. Well, that that kind of got my attention. I also have a question for you.
 
 [03:24:14] Art Bell:  
 Sure.

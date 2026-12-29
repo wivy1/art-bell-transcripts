@@ -791,7 +791,19 @@ I didn't realize that that was going on at this moment in time. I'd heard someth
 Real high, real high right now, Matthew. Real high right now. We, the sun, just went through a polarization flip. Oh, I don't know, about four weeks ago, I think now, and now on the other side of that flip, it's really going berserk. And so, you know, there are scientists in Israel, Matthew, who believe that the dinosaurs were not killed by some big rock that smacked into Earth, but rather by a sudden flaring of our sun and radiation. Do you know that?
 
 [00:57:31] Matthew Stein:  
-Yeah, I've also heard the possibility simply of a pole shift and causing a change in the radiation belts around the planet that allowed a huge amount of solar radiation to come down to the planet that the dinosaurs couldn't handle. I mean, there's a lot of different theories and possibilities, and certainly something like that is a possibility in my future. Though I don't claim to have received specific inside information on that, but I do believe I've been told that as many more and more people will be needing this book, both from the point of view of helping to become more sustainable on the planet, and also from the point of view of being prepared in the event that some mid range or long range disruption in technology happens.
+Yeah, I've also heard the possibility simply of a pole shift and causing a change in the radiation belts around the planet that allowed a huge amount of solar radiation to come down to the planet that the dinosaurs couldn't handle. I mean, there's a lot-
+
+[00:57:47] Art Bell:  
+That's right.
+
+[00:57:47] Matthew Stein:  
+of different theories and possibilities, and-
+
+[00:57:49] Art Bell:  
+That's right.
+
+[00:57:50] Matthew Stein:  
+certainly something like that is a possibility in my future. Though I don't claim to have received specific inside information on that, but I do believe I've been told that as many more and more people will be needing this book, both from the point of view of helping to become more sustainable on the planet, and also from the point of view of being prepared in the event that some mid range or long range disruption in technology happens.
 
 [00:58:21] Art Bell:  
 You've also talked about the weather.

@@ -251,7 +251,13 @@ I was yes, I did see that. It was a bit what wildlife people call anthropomorphi
 In other words, a bear would not stalk in that continued way.
 
 [00:21:55] Don Zaidle:  
-No. Well, I mean, that's one of the things about nature. You know, never say never. But the likelihood is so far remote as to be almost nil. No. If the bear wanted to come for them, he would lumber right into camp, take care of business, pick his teeth with one of your ribs, and lumber off and sleep off his
+No. Well, I mean, that's one of the things about nature. You know, never say never. But the likelihood is so far remote as to be almost nil.
+
+[00:22:07] Art Bell:  
+Mm-hmm.
+
+[00:22:08] Don Zaidle:  
+No. If the bear wanted to come for them, he would lumber right into camp, take care of business, pick his teeth with one of your ribs, and lumber off and sleep off his
 
 [00:22:17] Art Bell:  
 Pick his teeth with one of your ribs. Well,
@@ -1323,7 +1329,25 @@ Right.
 Around 2 a.m., the group was awakened by something sniffing around their sleeping bags, and it was a monster grizzly. It looked like a Brahma bull in a fur coat, looking like looking for a late night snack. The bear took a tentative bite out of Paul Dunn's bedroll, tore the back off of his sweatshirt in the process, and Dunn had been trying to follow procedure and play dead, but that was just a bit much. He exploded out of the nylon shroud and scurried up a tree, and in about 500 milliseconds flat, and he's followed in short order by the rest of the campers, scattering into the blackness and up trees. All but one of them, that is. Whether 19-year-old Michele Koons was too frightened to get out of her sleeping bag or unable because of a stuck zipper remains a point of disagreement to this day. One report said that Dunn yelled for her to unzip her bag and get out, and she yelled back that she couldn't because the bear had the zipper in its mouth. But whether this was the cause or an effect of her inability to escape is pretty academic. In a scene right out of a cheap horror movie, the bear picked the woman up in its jaws, sleeping bag and all, and carried her screaming into the dark woods, flickering orange illumination of the campfire lending a surreal stop-motion effect to the proceedings. Then it started eating her.
 
 [01:22:33] Art Bell:  
-It's started eating her alive. Alive. Yes. This is not a myth, is it? It's not a ghost story. This is real.
+It started eating her.
+
+[01:22:35] Don Zaidle:  
+Alive.
+
+[01:22:36] Art Bell:  
+Alive.
+
+[01:22:37] Don Zaidle:  
+Yes.
+
+[01:22:38] Art Bell:  
+This is not a myth, is it?
+
+[01:22:40] Don Zaidle:  
+No.
+
+[01:22:40] Art Bell:  
+It's not a ghost story. This is real.
 
 [01:22:41] Don Zaidle:  
 This is the real deal. I and the others listened, terrified, as she screamed out the details of her own death.
@@ -2000,7 +2024,13 @@ Am I on?
 Yes, you are. You're on.
 
 [02:13:56] Caller 12:  
-Oh. Yes, Don. Yes. You're telling a tale that really needs to be told.
+Oh. Yes, Don.
+
+[02:13:58] Don Zaidle:  
+Yes.
+
+[02:13:59] Caller 12:  
+You're telling a tale that really needs to be told.
 
 [02:14:02] Don Zaidle:  
 Well, thank you, partner.
@@ -2114,7 +2144,7 @@ All right. I can see this is going to take some dialogue, so hold on during the 
 Okay.
 
 [02:19:50] Art Bell:  
-I mean we're talking about training here. We're talking about kills that are brought to owners. I don't think that's exactly here, Daddy. Look what I killed. Take a look at this. Do you want to play with it? I don't think that's a sign of intelligence. I'm that's we'll be right back.
+I mean we're talking about training here. We're talking about kills that are brought to owners. I don't think that's exactly here, Daddy. Look what I killed. Take a look at this. Do you want to play with it? I don't think that's a sign of intelligence. I'm Art- that's- we'll be right back.
 
 [02:20:42] Ross Mitchell:  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.

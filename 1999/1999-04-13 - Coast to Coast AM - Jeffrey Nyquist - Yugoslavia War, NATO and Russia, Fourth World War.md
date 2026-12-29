@@ -36,7 +36,13 @@ Yes.
 What would that be?
 
 [00:08:26] Art Bell:  
-Well, I mean, it depends on how you look at it. Certainly, we've been to the brink with them. Cuba, the Bay of Pigs, of course. There were various communiques that went back and forth during the Vietnam War, with regard to what Russia would do if we did the following. So, in a way, yes. I know what you are suggesting. I guess I do: That we are the ones who threaten it.
+Well, I mean, it depends on how you look at it. Certainly, we've been to the brink with them.
+
+[00:08:30] Jeffrey Nyquist:  
+Mm-hmm.
+
+[00:08:31] Art Bell:  
+Cuba, the Bay of Pigs, of course. There were various communiques that went back and forth during the Vietnam War, with regard to what Russia would do if we did the following. So, in a way, yes. I know what you are suggesting. I guess I do: That we are the ones who threaten it.
 
 [00:08:55] Jeffrey Nyquist:  
 Well, what I'm- no, what I'm saying is that every one of the leading Russian leaders has basically made the global war threat in the last few weeks.
@@ -294,7 +300,13 @@ Yeah, they just don't. And of course, you know, the cancer rate did go up in the
 Well, don't they have, though, in their arsenal, some very big, very dirty bombs, intentionally dirty?
 
 [00:23:00] Jeffrey Nyquist:  
-I don't know. You know, nobody knows for sure. But there'd be no reason for it. You see, the purpose of war is to win, not to contaminate the environment.
+I don't know. You know, nobody knows for sure. But there'd be no reason for it. You see, the purpose of war is to win,
+
+[00:23:08] Art Bell:  
+Yes.
+
+[00:23:08] Jeffrey Nyquist:  
+not to contaminate the environment.
 
 [00:23:10] Art Bell:  
 Right. I agree with you. If war is possible, if MAD is no longer true, mutual assured destruction, then you would of course be correct. The only motivation for going to war, of that sort, would be to win and to have something left to eventually occupy and dominate.
@@ -636,7 +648,19 @@ Yeah.
 And even if Y2K doesn't do it, that certainly would. All right, we will get to the phones shortly. Hold on, Jeff. Jeffrey Nyquist is my guest, and in a moment when we come back, I'm going to ask Jeff about what the president thought he was doing when he began all of this, because you will recall he said, "We will do this from the air. We will not introduce ground troops." Morning, I'm Art Bell. Jeffrey Nyquist is here. Jeffrey, a couple of quick ones. One, there are a multitude of reports that our president was advised heavily by those who advise presidents, national security advisors, and military people, generals, and so forth, that an air war campaign in Yugoslavia would not do the job, and that he went ahead with this strategy anyway. Any input on that?
 
 [00:50:48] Jeffrey Nyquist:  
-Yeah, that's true. The stories have been out that first the CIA warned the president that this was a no-win kind of situation. Then the military itself told him that they really didn't want do this. They didn't think it would be successful. But the Secretary of State thought it would, and of course she sports herself as an expert in this part of the world. And the Russians were about to ask for this large sum of money to be released that the IMF had promised them last summer.
+Yeah, that's true. The stories have been out that first the CIA warned the president that this was a no-win kind of situation.
+
+[00:50:56] Art Bell:  
+Mm-hmm.
+
+[00:50:56] Jeffrey Nyquist:  
+Then the military itself told him that they really didn't want to do this. They didn't think it would be successful.
+
+[00:51:02] Art Bell:  
+Mm-hmm.
+
+[00:51:03] Jeffrey Nyquist:  
+But the Secretary of State thought it would, and of course she sports herself as an expert in this part of the world. And the Russians were about to ask for this large sum of money to be released that the IMF had promised them last summer.
 
 [00:51:18] Art Bell:  
 Oh yes, I recall.
@@ -1059,7 +1083,13 @@ Mm-hmm.
 Mm-hmm.
 
 [01:20:35] Caller 6 (John):  
-Now, catch this one: the Air Force, our Air Force, has purchased three of the generators. They are eighteen inches, as like a pipe, eighteen inches by a long five-inch diameter, and for testing in its missile defense program. Now, was it a Russian weapon we used? And they show this thing.
+Now, catch this one: the Air Force, our Air Force, has purchased three of the generators. They are eighteen inches, as like a pipe, eighteen inches by a long five-inch diameter, and for testing in its missile defense program.
+
+[01:20:51] Art Bell:  
+Hmm.
+
+[01:20:52] Caller 6 (John):  
+Now, was it a Russian weapon we used? And they show this thing.
 
 [01:20:58] Jeffrey Nyquist:  
 No, I don't think so.

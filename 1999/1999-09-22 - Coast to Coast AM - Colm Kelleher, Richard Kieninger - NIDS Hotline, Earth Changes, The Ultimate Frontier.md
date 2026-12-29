@@ -1497,7 +1497,13 @@ Did you see the? Did you see Romeo and Juliet with? I'm trying to think of that 
 The recent one that just came out?
 
 [02:07:03] Art Bell:  
-No, not the recent. Not the most recent one. huh. Oh God, what was her name? It's gonna kill me now.
+No. No, not the recent. Not the most recent one.
+
+[02:07:06] Caller 5 (Juliet):  
+Uh-huh.
+
+[02:07:07] Art Bell:  
+Oh God, what was her name? It's gonna kill me now.
 
 [02:07:11] Caller 5 (Juliet):  
 I don't remember.
@@ -2545,7 +2551,13 @@ Hey, Art. How you doing? This is Steve from Phoenix. I used to call you all the 
 I recall.
 
 [03:06:50] Caller 21 (Steve):  
-You do. How you doing? Did you get my pages on evil people incorporated? Kind of a spoof. I emailed them to you. A bunch of them. I found them on the internet. They were very, very tongue in cheek. When? Oh gosh, about two months ago, month and a half ago.
+You do. How you doing? Did you get my pages on evil people incorporated? Kind of a spoof. I emailed them to you. A bunch of them. I found them on the internet. They were very, very tongue in cheek.
+
+[03:07:02] Art Bell:  
+When?
+
+[03:07:03] Caller 21 (Steve):  
+Oh gosh, about two months ago, month and a half ago.
 
 [03:07:06] Art Bell:  
 Well, I'm sorry, I don't recall.

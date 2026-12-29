@@ -700,10 +700,10 @@ So then, for success, psi ability actually may be more important than raw IQ?
 No, no, you're not going to get me there, are you?
 
 [01:10:00] Stephan A. Schwartz:  
-I would say that...
+I would say to you that...
 
 [01:10:01] Art Bell:  
-Well, I thought I'd walk you out the plane.
+Well, I thought I'd walk you out the plank.
 
 [01:10:02] Stephan A. Schwartz:  
 It takes both of them.
@@ -1552,7 +1552,13 @@ Right, sure, but I agree with you, and it's honest of you to acknowledge it, but
 How?
 
 [02:36:56] Stephan A. Schwartz:  
-Well, you know, imagine that we would put into hydrogen fuel cells the money we're going to put into missile defense. Just imagine what that would look like. We'd all be in within 10 years. We'd all be driving. I don't know. We'd be driving some kind of super fuel cell thing, and Mercedes would be making their version, and Toyota would be making their version, and it would have the same kind of characteristics that they always have. We're not. The future is not a position of scarcity, and that's the whole thing. We always have fear, and that's the way it gets defeated is that people think of it as scarcity. There's no reason that there has to be scarcity.
+Well, you know, imagine that we would put into hydrogen fuel cells the money we're going to put into missile defense. Just imagine what that would look like. We'd all be in within 10 years. We'd all be driving. I don't know. We'd be driving some kind of super fuel cell thing, and Mercedes would be making their version, and Toyota would be making their version, and it would have the same kind of characteristics that they always have. We're not. The future is not a position of scarcity, and that's the whole thing. We always have fear, and that's the way it gets defeated is that people
+
+[02:37:31] Art Bell:  
+That's right.
+
+[02:37:31] Stephan A. Schwartz:  
+think of it as scarcity. There's no reason that there has to be scarcity.
 
 [02:37:35] Art Bell:  
 That's right. No, I that's the answer, exact answer that I wanted. Everybody fears that the kind of thing you're saying means all the fun goes out of life.

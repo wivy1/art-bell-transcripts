@@ -2029,10 +2029,10 @@ Yeah.
 And our government has always, let's face it, had to deal with religion. Even though we have this separation, it's just a fact of life.
 
 [02:47:46] Peter Davenport:  
-Yeah, right.
+Yep.
 
 [02:47:47] Art Bell:  
-And so religion is a big factor in ufology, probably a big factor in the secrecy behind it. And there's almost no way to imagine that it could not be so.
+Right? And so religion is a big factor in ufology, probably a big factor in the secrecy behind it. And there's almost no way to imagine that it could not be so.
 
 [02:48:01] Peter Davenport:  
 Absolutely, resolution of the UFO phenomenon is going to say a great deal about religion. Perhaps there's. I feel that's the case. Yeah, it is a very big issue, and I agree. This may be the reason that government does not want us even thinking along the lines of UFOs, and I think they spend a lot to disseminate disinformation to keep our minds off of it or to stir the pot and muddle it terribly.
@@ -2041,7 +2041,7 @@ Absolutely, resolution of the UFO phenomenon is going to say a great deal about 
 Well, Brookings, of course, reached certain conclusions. I really don't believe, Peter, that Brookings was wrong then or is wrong now. In other words, I feel that a complete disclosure would be so upsetting to a lot of people's faith systems that there would be disruption at a level that government couldn't begin to control or tolerate.
 
 [02:49:00] Peter Davenport:  
-Yeah, that is possible. But I go back to the point I made when we were last together in November. Art, good, bad, or indifferent outcome. I feel the government has a responsibility to its citizens to let them know the truth. After all, there may be somebody in that population, somebody among those citizens, who may come up with the solution to the problem.
+Yeah, that is possible. But I go back to the point I made when we were last together in November. Art, good, bad, or indifferent outcome. I feel the government has a responsibility to its citizens to let them know the truth. After all, there may be somebody in that population, somebody among those citizens, who may come up with the solution to the problem, if there is -
 
 [02:49:25] Art Bell:  
 Well, perhaps, but no matter the apparent or perceived consequences, the truth, no matter what.

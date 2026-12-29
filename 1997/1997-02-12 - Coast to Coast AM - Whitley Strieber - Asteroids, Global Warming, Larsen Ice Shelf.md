@@ -2351,7 +2351,13 @@ King Arthur.
 Well, I don't know about King, member of the Roundtable at least.
 
 [03:13:34] Caller 28 (Mitch):  
-A blast from the not too distant past. This is Mitch, the Magic Christian, calling from Ventura, California.
+A blast from the not too distant past. This is Mitch, the Magic Christian,
+
+[03:13:38] Art Bell:  
+Hey.
+
+[03:13:39] Caller 28 (Mitch):  
+calling from Ventura, California.
 
 [03:13:40] Art Bell:  
 It has been a while. How you doing?

@@ -1247,7 +1247,13 @@ In which case, the only time that you had to have an influence on the system was
 Correct.
 
 [01:22:07] Dean Radin:  
-And this raises actually an interesting relationship back to the Global Consciousness Project, where the random generators are true noise generators. So they are producing random numbers in real time, not algorithmically driven.
+And this raises actually an interesting relationship back to the Global Consciousness Project, where the random generators are true noise generators. So they are producing random numbers in real time,
+
+[01:22:19] Art Bell:  
+Gotcha.
+
+[01:22:20] Dean Radin:  
+not algorithmically driven.
 
 [01:22:21] Art Bell:  
 Right.
@@ -1463,7 +1469,13 @@ Right.
 And the results of it?
 
 [01:34:40] Dean Radin:  
-Well, it was we call it data torture. You take the data and you torture it until it gives you a good result. They weren't outstanding results, but there was some evidence that in a simple card guessing game, that the receivers, who I believe were back on Earth, some of them were able to successfully describe the cards that Edgar Mitchell was looking at, but it wasn't an outstandingly successful experiment.
+Well, it was we call it data torture. You take the data and you torture it until it gives you a good result.
+
+[01:34:48] Art Bell:  
+Uh-huh.
+
+[01:34:48] Dean Radin:  
+They weren't outstanding results, but there was some evidence that in a simple card guessing game, that the receivers, who I believe were back on Earth, some of them were able to successfully describe the cards that Edgar Mitchell was looking at, but it wasn't an outstandingly successful experiment.
 
 [01:35:06] Art Bell:  
 All right. Well, I just want to continue for one moment. I very briefly several weeks ago discussed this with you on the phone, but after my experience with the PEAR program, I began just for the fun of it. I thought at the time, and it was just fun, you know, a kind of a lighthearted thing. There was a deficit of rain in Florida. They were having a terrible drought and fires. It was a mess. And I thought, wouldn't it be fun to conduct a gigantic mass experiment and see if we could affect the weather where there was no rain forecast. Let's get millions of people thinking about it. And so I did it, a very serious attempt. You know, I said, all right, coming up in this break, all of us, millions of us, are going to concentrate on rain for this part of Florida. And within hours, actually even less than hours in that case, by God, out of nowhere, clouds came, a system formed, it rained. It shocked me, but I thought, coincidence. Tried it again in Texas, created rain again within hours in Texas. Tried it in Western Canada, British Columbia, where they had a drought and dangerous conditions. By God, we created rain, and we tried a whole series of experiments, and they were all, to a great degree, successful. And then I began to worry, and I began to think, you know, I don't know what the hell I'm doing. I don't have a clue what I'm doing, and I have no idea what forces I'm messing with, or what I'm doing, or what could be wrong. And I always envisioned the possibility of some terrible error. People were calling me and saying, "Oh, there's a horrible hurricane headed toward Florida. Can't you keep it away from Florida?" And I began to think and worry that, oh, well, we might try that, and we might keep it away from Florida, and the damn thing might build to a force five and kill thousands. And since I don't know what I'm doing, I'm going to stop, and I did for years and years and years. I just I gave it up. I stopped because I didn't understand it. Any thoughts on that?
@@ -1877,7 +1889,13 @@ Geomagnetic field.
 Okay.
 
 [02:15:36] Dean Radin:  
-It's pseudorandomly fluctuating day to day. Let's say we discovered that if the sun is in this configuration and you have a geomagnetic storm and it happens to be 3 o'clock in the morning and your physiological temperature is such and such, you probably should not do a remote viewing because the likelihood is it's not going to be very good.
+It's pseudorandomly fluctuating day to day.
+
+[02:15:40] Art Bell:  
+Mm-hmm.
+
+[02:15:40] Dean Radin:  
+Let's say we discovered that if the sun is in this configuration and you have a geomagnetic storm and it happens to be 3 o'clock in the morning and your physiological temperature is such and such, you probably should not do a remote viewing because the likelihood is it's not going to be very good.
 
 [02:15:55] Art Bell:  
 Is that in fact evid- or advice that you would give?
@@ -2120,7 +2138,13 @@ Oh, thank you.
 Where are you?
 
 [02:33:57] Caller 11:  
-I'm calling from just outside Toronto, Mississauga. Okay. Okay. I'm wondering if you've heard this theory before. I read about this a long time ago. Time-Life Books put out a series of books on the supernatural. You have two particles that are like they're the twin particles, similar to like binary stars. Now they're separated, but they're still joined through a link through like fourth dimensional space, like subspace. Now if one particle happens to be in the vicinity of, say, a plane crash. All right, the signal of this plane crash travels, you know, a long subspace to the other particle, which happens to be picked up by someone's brain, like the magnetic field of their brain, say to the temporal lobe or whatever. So this person is now viewing from a distance, viewing the plane crash. Does this theory sound familiar to you? Does it make sense to you?
+I'm calling from just outside Toronto, Mississauga.
+
+[02:34:01] Art Bell:  
+Okay.
+
+[02:34:02] Caller 11:  
+Okay. I'm wondering if you've heard this theory before. I read about this a long time ago. Time-Life Books put out a series of books on the supernatural. You have two particles that are like they're the twin particles, similar to like binary stars. Now they're separated, but they're still joined through a link through like fourth dimensional space, like subspace. Now if one particle happens to be in the vicinity of, say, a plane crash. All right, the signal of this plane crash travels, you know, a long subspace to the other particle, which happens to be picked up by someone's brain, like the magnetic field of their brain, say to the temporal lobe or whatever. So this person is now viewing from a distance, viewing the plane crash. Does this theory sound familiar to you? Does it make sense to you?
 
 [02:34:45] Dean Radin:  
 Yeah, this is the experiment is the EPR paradox.

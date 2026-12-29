@@ -143,7 +143,13 @@ Not only is it because it's a high office, and because I'm taking on something t
 Again, referencing the great pressure you're under right now, without detailing it, Frances, if you don't respond to the pressure you're under to not do this, which obviously you haven't, because you went and announced. If you don't cave in, what do you personally think will happen?
 
 [00:19:36] Frances Emma Barwood:  
-Well, that's going to be, you know, I wish I knew, but I'm hoping that the majority of the people of Arizona do feel the way that an awful lot of the people I've talked to feel, and that's that we need to have openness of government. You know, it's become a them, excuse me, a them against us attitude, and that's pretty sad. So we need to get back the way it was that, you know, when I was a teenager in the '50s, sure, where we went and he said, "We're here from the government. We're here to help you." It was a good thing. Now, when you hear that phrase, everybody kind of gets real nervous.
+Well, that's going to be, you know, I wish I knew, but I'm hoping that the majority of the people of Arizona do feel the way that an awful lot of the people I've talked to feel, and that's that we need to have openness of government. You know, it's become a them, excuse me, a them against us attitude, and that's pretty sad. So we need to get back the way it was that, you know, when I was a teenager in the '50s,
+
+[00:20:04] Art Bell:  
+Sure.
+
+[00:20:04] Frances Emma Barwood:  
+Where we went and he said, "We're here from the government. We're here to help you." It was a good thing. Now, when you hear that phrase, everybody kind of gets real nervous.
 
 [00:20:12] Art Bell:  
 That's right. Go help somebody else.
@@ -848,7 +854,13 @@ Yes, sir. And I've been away from the phone for about 40 minutes. I had to go ov
 Okay, well you're on the air now, so go ahead and ask what you would like.
 
 [01:36:42] Caller 2 (Ron):  
-Okay, well I got something. I've been trying to get in here to let you guys know that something that everybody seemed to overlook. You know, here a while back when we were in Iraq, and we know that Saddam Hussein had one of the most sophisticated biological warfare laboratories in the world, and we're currently still trying to bust this down. A lot of people figured that Saddam Hussein had lit them oil fields to hide himself underneath the smokescreen from our aircraft because we were claiming our air superiority. But I have a whole different perspective on that. My perspective is that Saddam Hussein has released a lot of his chemical and biological weapons by using the thermal draft and the smoke from the heat of the, and you know that there would spread that all amongst the world there, and it
+Okay, well I got something. I've been trying to get in here to let you guys know that something that everybody seemed to overlook. You know, here a while back when we were in Iraq, and we know that Saddam Hussein had one of the most sophisticated biological warfare laboratories in the world.
+
+[01:37:01] Art Bell:  
+That's right.
+
+[01:37:01] Caller 2 (Ron):  
+And we're currently still trying to bust this down. A lot of people figured that Saddam Hussein had lit them oil fields to hide himself underneath the smokescreen from our aircraft because we were claiming our air superiority. But I have a whole different perspective on that. My perspective is that Saddam Hussein has released a lot of his chemical and biological weapons by using the thermal draft and the smoke from the heat of the, and you know that there would spread that all amongst the world there, and it
 
 [01:37:33] Art Bell:  
 It is possible, Gerald. What do we? We don't know a whole lot, do we? They play a shell game over there. The UN tries to inspect to find out what Saddam has. We don't find anything. We play a game with them. We seem to be taunting the Iraqis, spoiling for another fight. How do you add all this up? Are we about to go back at it with Saddam?
@@ -1073,7 +1085,19 @@ Yes, we do, Art. And let's also remember that Asia is the world's Japan is the w
 Well, I tell you not to listen to the. For example, Robert Reich was interviewed the other day on CNN. CNNfn. I watch that a lot, and he was asked about the effect of the Asian crisis on American the American economy said ah, a quarter, maybe a half percent less growth. Otherwise, not much effect.
 
 [02:02:23] Gerald Celente:  
-Yeah, I've been surprised actually at some of the things that Robert Reich is talking about. He was talking also about the Social Security problem and showed why it wouldn't be a problem because of our continued growth, GDP growth. And I don't know where he's coming up with these numbers. You know, a year ago they were calling this a Nirvana economy. Remember that one, the new paradigm.
+Yeah, I've been surprised actually at some of the things that Robert Reich is talking about. He was talking also about the Social Security problem and showed why it wouldn't be a problem because of our continued growth, GDP growth. And I don't know where he's coming up with these numbers. You know, a year ago they were calling this a Nirvana economy.
+
+[02:02:44] Art Bell:  
+Mm-hmm.
+
+[02:02:44] Gerald Celente:  
+Remember that one?
+
+[02:02:45] Art Bell:  
+Of course.
+
+[02:02:45] Gerald Celente:  
+The new paradigm.
 
 [02:02:47] Art Bell:  
 Oh yes,

@@ -1544,7 +1544,13 @@ Well, and there are other people in other countries that are doing this, and the
 Okay, that itself is really worthwhile. So you're telling me EVP research is going on all over the world, right?
 
 [01:25:10] Brendan Cook:  
-Oh, that's correct. Oh yeah, definitely. In fact, there's a lot of really decent research going out of Germany.
+Oh, that's correct.
+
+[01:25:11] Barbara McBeath:  
+Oh yeah.
+
+[01:25:11] Brendan Cook:  
+Yes, definitely. In fact, there's a lot of really decent research going out of Germany.
 
 [01:25:17] Art Bell:  
 Germany.
@@ -2971,8 +2977,11 @@ We've got we picked up what sounded like drums in the prison. That prison, one o
 [02:44:36] Art Bell:  
 All right. Your website again is `ghostpix.com`, G-H-O-S-T-P-I-X, right, dot com. And your challenge is go up there and suck up the bandwidth and let's see if we really got
 
-[02:44:51] Brendan Cook:  
-See how we hold up. Yeah. Download all our videos and just have fun with them.
+[02:44:51] Barbara McBeath:  
+Yeah. See how we hold up.
+
+[02:44:52] Brendan Cook:  
+Yeah. Download all our videos and just have fun with them.
 
 [02:44:57] Art Bell:  
 West of the Rockies, you're on the air with GIS. Hello.

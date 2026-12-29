@@ -581,7 +581,13 @@ And they have the company firewall, but they still have to allow the public to c
 Well, Kevin, when I go onto a secure site and I see VeriSign with a little check there, am I basically safe?
 
 [00:46:53] Kevin Mitnick:  
-No, not really. I mean, there's a there's attacks that can be done. What you're talking about is using what we call the Secure Sockets Layer protocol with the little lock.
+No, not really. I mean, there's a there's attacks that can be done. What you're talking about is using what we call the Secure Sockets Layer
+
+[00:47:01] Art Bell:  
+Yeah, yeah, yeah.
+
+[00:47:01] Kevin Mitnick:  
+protocol with the little lock.
 
 [00:47:03] Art Bell:  
 That's right.
@@ -1499,7 +1505,13 @@ Right. You know, think about the.
 In other words, instead of capturing Starbucks, there's a guy with a computer sitting a few feet away from you, and you're capturing what he's putting out. He's saying, "Here I am. I'm a wireless point. I'm available."
 
 [01:49:13] Kevin Mitnick:  
-Yeah, you're basically a rogue access point, and you're man in the middle. So what you're doing is you're saying, "Oh, I'm T-Mobile. Connect to me." You're handing that user an IP address, which is now connected to your computer.
+Yeah, you're basically a rogue access point,
+
+[01:49:16] Art Bell:  
+Got it.
+
+[01:49:16] Kevin Mitnick:  
+and you're man in the middle. So what you're doing is you're saying, "Oh, I'm T-Mobile. Connect to me." You're handing that user an IP address, which is now connected to your computer.
 
 [01:49:26] Art Bell:  
 Yikes!
@@ -1916,7 +1928,7 @@ Oh God, no! I guess that'd be too obvious. Page not found actually would be bett
 Maybe a link to one of their re-education camps, or something.
 
 [02:14:16] Art Bell:  
-Your name, yeah, and a cookie, and some milk.
+Oh, God. Your name, yeah, and a cookie, and a cookie and some milk.
 
 [02:14:20] Kevin Mitnick:  
 There you go.

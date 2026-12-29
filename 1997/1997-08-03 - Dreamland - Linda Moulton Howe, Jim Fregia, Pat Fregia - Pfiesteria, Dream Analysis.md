@@ -587,7 +587,7 @@ Okay. I'm told though he comes with trickery. At any rate, you mentioned monster
 That's a tough thing. That's a tough thing. You know, you're dealing with individual dreams here.
 
 [01:11:58] Jim Fregia:  
-You have- You have some very good questions.
+You have- You have- Yeah. You have some very good questions.
 
 [01:12:02] Pat Fregia:  
 Yes, you do.
@@ -1559,10 +1559,10 @@ For whoever inside the door.
 All right. Thank you very much. Here's one for you two by fax. Art and team, I've had this dream once or twice a year since I was a teen. I'm 43 now. In the beginning, it used to upset me terribly, but I've had it so many times, it's just now a curiosity. The places, situations are always different, but the theme, always the same. Dead bodies, usually hundreds of them, and somehow it's my responsibility to dispose of them. I never remember what caused the deaths, but I know that I don't want them found. Sometimes I stuff them in garbage bags, and put them in with the trash, in which case they break through the plastic bags. In a lot of dreams, I bury them, and they come to the surface, or someone inadvertently digs them up. Anyway, almost always they are discovered. Any thoughts?
 
 [02:36:54] Pat Fregia:  
-Yes, this is not an uncommon dream. This is another one of those dreams that you would be absolutely amazed.
+Yes, this is not an uncommon dream. This is another one of those dreams that you would be absolutely amazed how-
 
-[02:36:59] Art Bell:  
-Why? I'm not hearing you too, honey.
+[02:37:00] Art Bell:  
+All right, I'm not hearing you too well, hon. Could you-
 
 [02:37:01] Pat Fregia:  
 How many people have this dream? You would be amazed how many people have this same dream.

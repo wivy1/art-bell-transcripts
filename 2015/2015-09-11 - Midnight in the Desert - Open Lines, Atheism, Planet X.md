@@ -163,7 +163,7 @@ Yes, Art.
 Okay. All right.
 
 [00:11:41] Caller 5 (Ronald):  
-All the research I've done.
+From all the research I've done.
 
 [00:11:42] Art Bell:  
 All right. All right. Can't beat that. Not that kind of research. All right. So, ma'am, go right ahead.
@@ -687,7 +687,7 @@ No.
 No.
 
 [00:35:45] Art Bell:  
-No. All right, but yourself and your wife off to a place where you think you might survive this thing. That's how are you going to feel if it doesn't happen?
+No. All right, but yourself and your wife off to a place where you think you might survive this thing that's- How are you going to feel if it doesn't happen?
 
 [00:35:54] Caller 5 (Ronald):  
 Actually, I'll feel happy because I have an after plan too, and we'll treat it like a nice two-week vacation, and maybe we will get into Telos. But at least I know I will give myself the best chance to survive. I'm not tied down to a job. I can. I'm a writer, a movie maker. I write books about this kind of thing and make movies about it.
@@ -3100,7 +3100,13 @@ Okay, have you ever done any study? I know a Whitley Strieber has, I do believe,
 A little bit. I know what archons are. Yes.
 
 [02:16:22] Caller 32:  
-Now I would be very interested, maybe in the future, of you having an archonic guest on. It's a very interesting subject that ties into both of these topics, actually.
+Now I would be very interested, maybe in the future, of you having an archonic guest on.
+
+[02:16:27] Art Bell:  
+Archonic guest.
+
+[02:16:28] Caller 32:  
+It's a very interesting subject that ties into both of these topics, actually.
 
 [02:16:33] Art Bell:  
 Okay, I'll search somebody out. Sure, you know the first four days of the week we devote to guests. Some of them, and by the way, this is what I do on my program, and what I've always done, and that is sort of go between what some people would call crazy or wild and science, and then something else that's a little crazy and wild, and back and forth, and that's what I have always done in all the years that I've been on the air. Let's go to I don't know Danville, Virginia, on the phone. Hello.

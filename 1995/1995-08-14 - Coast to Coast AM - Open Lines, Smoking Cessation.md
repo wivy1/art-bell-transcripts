@@ -3057,7 +3057,7 @@ Yes, it should.
 I know that when we worked it, there was a very high security on what we'd done.
 
 [02:33:25] Art Bell:  
-Can you tell me secrets?
+Mm-hmm. Can you tell me secrets?
 
 [02:33:29] Caller 40 (Bill):  
 Like what?
@@ -3445,7 +3445,13 @@ Also, on these opinion polls.
 Yes.
 
 [02:46:25] Caller 46 (Bill):  
-You've heard the old saying: there are three kinds of lies: lies, damn lies, and statistics. I think that really applies in this case. You can shape an opinion poll to say anything you want it to say.
+You've heard the old saying: there are three kinds of lies: lies, damn lies, and statistics.
+
+[02:46:31] Art Bell:  
+Hmm.
+
+[02:46:31] Caller 46 (Bill):  
+Yeah, I think that really applies in this case. You can shape an opinion poll to say anything you want it to say.
 
 [02:46:37] Art Bell:  
 I do not believe that Bob Dole is as popular as they say.

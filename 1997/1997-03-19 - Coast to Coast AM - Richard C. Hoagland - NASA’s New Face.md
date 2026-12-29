@@ -362,7 +362,13 @@ We could, in very short order, repair the damage caused by a 20, 30 years of chl
 Richard, could the HAARP project have as one of its unstated goals this kind of research?
 
 [00:30:41] Richard C. Hoagland:  
-No, because the HAARP is microwave and low frequency radio waves, and you can't produce ozone with that. It really is a quantum problem. You require the high level, high energy ultraviolet. But what I'm saying is that if we were to stop making weapons of war and think of more efficient ways to kill people, and use that same genius and innovative engineering to now take that technology which is almost off the shelf and apply it to this problem which affects every man, woman, and child directly or indirectly, because if the food chain, if the whales along the southern fringe of the Antarctic continent don't get the proper amount of krill, because the plankton are being killed by exposure to ultraviolet coming down through the ozone hole over the Antarctic, then that propagates through an enormous amount of the food chain in the southern waters around the South Pole, and on and on and on. I mean, everyone knows the Greenpeace slogans, the environmental litany. Yeah. We know the biosphere is intricately and inextricably interconnected.
+No, because the HAARP is microwave and low frequency radio waves, and you can't produce ozone with that. It really is a quantum problem. You require the high level, high energy ultraviolet. But what I'm saying is that if we were to stop making weapons of war and think of more efficient ways to kill people, and use that same genius and innovative engineering to now take that technology which is almost off the shelf and apply it to this problem which affects every man, woman, and child directly or indirectly, because if the food chain, if the whales along the southern fringe of the Antarctic continent don't get the proper amount of krill, because the plankton are being killed by exposure to ultraviolet coming down through the ozone hole over the Antarctic, then that propagates through an enormous amount of the food chain in the southern waters around the South Pole, and on and on and on. I mean, everyone knows the Greenpeace slogans, the environmental litany.
+
+[00:31:44] Art Bell:  
+Yeah.
+
+[00:31:44] Richard C. Hoagland:  
+We know the biosphere is intricately and inextricably interconnected.
 
 [00:31:49] Art Bell:  
 What is going to happen if we do not take the kind of steps you outlined and we continue to lose ozone? What is going to happen?
@@ -1166,7 +1172,13 @@ Oh, really?
 Yes.
 
 [01:20:18] Art Bell:  
-So you can even wind it all into that. All right. Let me only qualify Bill Cooper in the following way. I followed him for years. I've never had him as a guest, and aside from an early disagreement that I had with him, I have found that through the years, Richard, he has talked about more and more and more things, and has, in each case, almost reflected back to this these 1970s briefings that he supposedly had, which become the source for so much stuff that nobody could remember all of it. Yep. That's the problem I've had with Mister Cooper,
+So you can even wind it all into that. All right. Let me only qualify Bill Cooper in the following way. I followed him for years. I've never had him as a guest, and aside from an early disagreement that I had with him, I have found that through the years, Richard, he has talked about more and more and more things, and has, in each case, almost reflected back to this these 1970s briefings that he supposedly had, which become the source for so much stuff that nobody could remember all of it.
+
+[01:20:54] Richard C. Hoagland:  
+Yep.
+
+[01:20:55] Art Bell:  
+That's the problem I've had with Mister Cooper,
 
 [01:20:58] Richard C. Hoagland:  
 And the problem with people like Bill is that the more conspiracy you pile, and more conspiracy without any tangible mechanism of testing. Remember, the cornerstone of what I and my colleagues are trying to do is to provide information that can be tested.
@@ -2450,10 +2462,16 @@ All right. My understanding of a pole shift is that if it occurred, A, it would 
 Yep.
 
 [02:42:48] Art Bell:  
-B, it would produce geologic changes, winds in the area of 800 miles an hour, possibly. Yep. Virtually erasing most vestiges of any civilization, even industrial that might be present.
+B, it would produce geologic changes, winds in the area of 800 miles an hour, possibly.
+
+[02:42:54] Richard C. Hoagland:  
+Yep.
+
+[02:42:54] Art Bell:  
+Virtually erasing most vestiges of any civilization, even industrial that might be present. Yes?
 
 [02:43:02] Richard C. Hoagland:  
-Yes. And any artifacts.
+And any artifacts.
 
 [02:43:03] Art Bell:  
 Yes.
@@ -3359,7 +3377,19 @@ You are right about that, and I, you know, Yeltsin is really pissed about our ex
 And this is going to be a touch and go.
 
 [03:28:57] Art Bell:  
-I do agree with that. I really do agree. This is a critical, critical summit, and the president said, "I must go to Helsinki." Like any other time, he would have put it off. Yeah, but no way. I've got to go to Helsinki. So that I know to be true. What's going to happen to all the Old Navy stores later? I have no idea about that.
+I do agree with that. I really do agree. This is a critical, critical summit, and the president said, "I must go to Helsinki."
+
+[03:29:07] Richard C. Hoagland:  
+That's right.
+
+[03:29:08] Art Bell:  
+Like any other time, he would have put it off.
+
+[03:29:11] Richard C. Hoagland:  
+Yep.
+
+[03:29:11] Art Bell:  
+But, but no way. I've got to go to Helsinki. So that much I know to be true. What's going to happen to all the Old Navy stores later? I have no idea about that.
 
 [03:29:22] Richard C. Hoagland:  
 Come on, Art. Go find an Old Navy store and tell me what happened.

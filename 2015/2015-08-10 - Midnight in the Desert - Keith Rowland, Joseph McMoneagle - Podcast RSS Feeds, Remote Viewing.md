@@ -459,7 +459,13 @@ Okay. All right. Somewhere down line, it did become Stargate for the CIA, didn't
 That's correct. Every time managerial authority was altered or changed, they changed the name of the project because they couldn't have an Army project name on a DIA project, and they couldn't have a DIA name on a CIA project. That sort of thing.
 
 [00:38:58] Art Bell:  
-I was honored to have interviewed in earlier years, Robert Monroe, the Monroe Institute, and I guess you went to the Monroe Institute, correct?
+I was honored to have interviewed in earlier years, Robert Monroe, the Monroe Institute, and I -
+
+[00:39:08] Joseph McMoneagle:  
+Uh-huh.
+
+[00:39:08] Art Bell:  
+I guess you went to the Monroe Institute, correct?
 
 [00:39:13] Joseph McMoneagle:  
 That's correct. Yes, the Army sent me here. In fact, on a couple of occasions, and I ended up working with Bob on long weekends for approximately 14 months in his lab, with the idea that he would teach me to control my out-of-body events, which were occurring spontaneously since my near-death experience in 1970. He also we also expected him to help me reduce some of the problems I was having with my cool down prior to remote viewing, because they were become my cool down periods are becoming extensive as a result of so much remote viewing.

@@ -1157,10 +1157,10 @@ Sure.
 That is then sent by instruction to a inkjet printer that has polymers that is plastics instead of ink in the inkjet, and those liquid polymers are put in layer by layer, very thin layers, until they build a precise replica of the anatomical part that the surgeon is going to operate on, be it the skull or the hand or the foot or whatever.
 
 [01:40:37] Art Bell:  
-Wow.
+Wow. Wow.
 
 [01:40:37] Douglas Mulhall:  
-Wow. And they're cheap and they're fast. They they can they can be done in a matter of hours, and they are frequently used now by surgeons today to do that. Also, prototypes for car parts, small car parts, are all being manufactured this way. So this isn't something that's in the future. This is something. It's called desktop manufacturing or rapid prototyping, and it is occurring right now. And guess what? The big development since I was last on your program is that they have developed something known as organic electronics. Organic electronics
+And they're cheap and they're fast. They they can they can be done in a matter of hours, and they are frequently used now by surgeons today to do that. Also, prototypes for car parts, small car parts, are all being manufactured this way. So this isn't something that's in the future. This is something. It's called desktop manufacturing or rapid prototyping, and it is occurring right now. And guess what? The big development since I was last on your program is that they have developed something known as organic electronics. Organic electronics
 
 [01:41:14] Art Bell:  
 What?

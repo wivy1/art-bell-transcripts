@@ -1687,10 +1687,16 @@ Yes.
 It's We have to study these things. We have this hunger that lives inside of us to find out who we are and where we came from and how we got here and what we are made of. I think that the main argument is from my side of the line as an individual who's very intimately involved in this in my life, is that these sites have to be preserved? They can't just be looted, and I think that's been the history of it. It's been a history for 500 years here in this hemisphere, and pretty much the rest of the world. I think that we have to keep them contained, and that we have to make this information available to everyone because everyone has the right to know.
 
 [01:42:28] Art Bell:  
-Well, if everyone knew where it was right now, number one, it would be looted, as you just pointed out. But number two, wouldn't there likely be indigenous peoples, or our own government, or any number of organizations that would attempt to it cold.
+Well, if everyone knew where it was right now, number one, it would be looted, as you just pointed out. But number two, wouldn't there likely be indigenous peoples, or our own government, or any number of organizations that would attempt to stop it cold.
 
-[01:42:45] Robert Ghost Wolf:  
-Absolutely. Yeah. And I would also add that sometimes they'll use any measure they have to stop it.
+[01:42:46] Robert Ghost Wolf:  
+Absolutely.
+
+[01:42:47] Art Bell:  
+Yeah.
+
+[01:42:48] Robert Ghost Wolf:  
+And I would also add that sometimes they'll use any measure they have to stop it.
 
 [01:42:53] Art Bell:  
 I know. I just thought I'd bring that up so people understand why we're not telling them where it is. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.

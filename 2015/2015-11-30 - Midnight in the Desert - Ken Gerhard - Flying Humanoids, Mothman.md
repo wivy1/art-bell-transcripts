@@ -100,7 +100,7 @@ I would say.
 And that speaks to your point. That speaks to your point. They are presumably they are highly intelligent. They're not merely apes. All of the major great apes have been discovered as of 1902. So these are hominins, probably you know our closest, obviously our closest relatives on the planet. There have been indications of potential language, a basal language. There have been indications of sort of a rudimentary tool use in terms of you know stones and rocks. No indication that they use fire. But it's my personal belief that a lot of these. These could be adaptations that are basically that these beings have evolved to avoid contact with humans. That we they deem us as their primary competition, and thus they've chosen to live in the most remote areas. They've chosen to live kind of a nocturnal lifestyle. They seem to move around a lot at night, and they are very skillful and adept at avoiding contact with us.
 
 [00:19:57] Art Bell:  
-Do you think there is any question at all about Bigfoot being a reality?
+Mm-hmm. Do you think there is any question at all about Bigfoot being a reality?
 
 [00:20:08] Ken Gerhard:  
 I'm convinced, Art, that Bigfoot is a reality.
@@ -121,7 +121,13 @@ And the Patterson film. And some ambiguous hair samples and so forth.
 Oh, by the way, how do you come down? How do you come down on the Patterson film?
 
 [00:20:51] Ken Gerhard:  
-The first time I saw the Patterson film, Art, on an instinctive level, I thought that's got to be real. I mean, the movements are so fluid and natural. I've watched it obviously countless times throughout the course of my life, and it always comes back to the fact that we're talking about an era, 1967, when costume technology was not that advanced. And if you compare the movements and the size and the bulk of the figure in the Patterson film, the fluidity of this creature, and you can actually see its muscles moving and flexing, the hair flow pattern is very natural. All of it works in concert together. And you know, and then if you go and look at any movie from that time period, like the Planet of the Apes movies, and you realize how you know primitive costume technology was in those days, you know, I'm convinced the Patterson film is real. I guess it'll always be kind of a inconclusive. You know, there's no one's going to be able to prove it either way. They've never produced a suit, but you know, then again, the creature got away. It did leave footprints, and so you know that that kind of added to the evidence as well.
+The first time I saw the Patterson film, Art, on an instinctive level, I thought that's got to be real. I mean, the movements are so fluid and natural.
+
+[00:20:59] Art Bell:  
+Mm-hmm.
+
+[00:21:00] Ken Gerhard:  
+I've watched it obviously countless times throughout the course of my life, and it always comes back to the fact that we're talking about an era, 1967, when costume technology was not that advanced. And if you compare the movements and the size and the bulk of the figure in the Patterson film, the fluidity of this creature, and you can actually see its muscles moving and flexing, the hair flow pattern is very natural. All of it works in concert together. And you know, and then if you go and look at any movie from that time period, like the Planet of the Apes movies, and you realize how you know primitive costume technology was in those days, you know, I'm convinced the Patterson film is real. I guess it'll always be kind of a inconclusive. You know, there's no one's going to be able to prove it either way. They've never produced a suit, but you know, then again, the creature got away. It did leave footprints, and so you know that that kind of added to the evidence as well.
 
 [00:22:01] Art Bell:  
 Ken, you know what really bothers me? If we were to get the equivalent of the Patterson film today, and we got it digitally, nobody would believe it. And I say that because we live in a time of CGI that is so good that it can be made to be better than the real thing because they get all the exact angles they want. I saw the recent earthquake film, and do you see that San Andreas?

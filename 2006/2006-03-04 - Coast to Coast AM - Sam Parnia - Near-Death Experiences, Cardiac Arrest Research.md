@@ -1193,13 +1193,13 @@ Oh, okay.
 And then we will go back and tell them whether we've been successful, whether we're still trying, and unfortunately, whether we hadn't been successful.
 
 [01:39:49] Art Bell:  
-Ah, that must be very difficult. Very difficult.
+Ah, that must be very difficult. Very difficult part of the job.
 
 [01:39:52] Sam Parnia:  
 Very difficult. Usually, the relatives are more in a state of shock. I have to say.
 
 [01:39:56] Art Bell:  
-Yes.
+Yes. Yes.
 
 [01:39:57] Sam Parnia:  
 But it is very difficult. Obviously, it's not good news.
@@ -1376,7 +1376,13 @@ Yes, I describe it really as everything that we experience-the whole subjective 
 And these are probably the things that compel you to believe that these NDEs are real. The mystery of this.
 
 [01:57:29] Sam Parnia:  
-It depends what you mean by real. I think, you know, I think that, like I explained earlier, we're at a very interesting point in science where we can actually test the validity of these claims, and these may indicate to us that actually, indirectly, they may indicate that mind or consciousness is a separate scientific entity that hasn't yet been discovered.
+It depends what you mean by real. I think, you know, I think that, like I explained earlier, we're at a very interesting point in science where we can actually test the validity of these claims, and these may indicate to us that actually, indirectly, they may indicate that mind or consciousness is a separate -
+
+[01:57:47] Art Bell:  
+Yes.
+
+[01:57:48] Sam Parnia:  
+- scientific entity that hasn't yet been discovered.
 
 [01:57:50] Art Bell:  
 Yes, yes. Is there any work going on? I mean, anything with electrical activity going on? It seems to me, if there is a consciousness, that it's operating at some level with some. God, what would I word? I use some, some, something that we're ultimately going to be able to measure with an instrument. In other words, are you familiar, for example, with the experiments going on at Princeton University in consciousness?

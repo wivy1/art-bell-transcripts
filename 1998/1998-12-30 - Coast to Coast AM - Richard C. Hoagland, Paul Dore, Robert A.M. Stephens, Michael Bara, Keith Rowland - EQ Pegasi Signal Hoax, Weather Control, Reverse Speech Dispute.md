@@ -365,7 +365,13 @@ All right, Richard, hold it. Let him say what he wants to say. Then you can read
 It said on behalf of Richard C. Hoagland and Art Bell for subsequent play on the Art Bell show, and like I said, there's no way I'm going to do a taped interview because everything gets distorted. I've seen it. Can I just go back to O.J. Simpson's story? You say-
 
 [00:21:52] Richard C. Hoagland:  
-No, sir. You may not. Let me finish, okay? No, there's a joke. There was a joke in the New Yorker many years ago. It's a cartoon written by one of their eloquent cartoonists, which depicts two dogs sitting in front of a computer terminal. One dog says to the other, "Go on, type something." On the internet, nobody knows you're a dog. The problem with the internet, the problem with this entire discussion this evening, is it's soap opera. It's virtual reality soap opera. You have been pointing fingers from the other side.
+No, sir. You may not. Let me finish, okay?
+
+[00:21:55] Paul Dore:  
+No, let me finish.
+
+[00:21:55] Richard C. Hoagland:  
+There's a joke. There was a joke that appeared in the New Yorker many years ago. It's a cartoon written by one of their eloquent cartoonists, which depicts two dogs sitting in front of a computer terminal. One dog says to the other, "Go on, type something." On the internet, nobody knows you're a dog. The problem with the internet, the problem with this entire discussion this evening, is it's soap opera. It's virtual reality soap opera. You have been pointing fingers from the other side.
 
 [00:22:21] Paul Dore:  
 That's your website, is it?
@@ -2253,7 +2259,7 @@ Okay, one at a time.
 Okay,
 
 [01:43:19] Richard C. Hoagland:  
-There's a difference.
+There's a difference between-
 
 [01:43:19] Robert A.M. Stephens:  
 I'm sorry. Go ahead. Go ahead, Richard. I'm sorry.

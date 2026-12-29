@@ -1594,7 +1594,7 @@ No trace, because the record doesn't go to that big Cray computer in Phoenix, Ar
 No kidding. Here's another question for you, Ed. I'm just so full of questions. We just recently changed our currency, and you know they did it ostensibly. They said because of forgery of you know going on in Lebanon and so forth and so on. And so the currency is different now, and it has this little metal strip that runs down,
 
 [01:47:50] Edmund Pankau:  
-Yeah, Mylar strip.
+Yeah, Mylar strip, yes.
 
 [01:47:51] Art Bell:  
 Yeah, and I'm told that border checkpoints and anybody else who has the technology can literally tell how much money you're carrying with you. Is that true?

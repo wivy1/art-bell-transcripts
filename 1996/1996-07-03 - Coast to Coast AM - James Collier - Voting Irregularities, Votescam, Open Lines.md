@@ -3877,10 +3877,10 @@ Yeah. Well, that's the way it is around here. There are virtually no bees. There
 Right.
 
 [02:53:09] Caller 39:  
-There's a lake up the road. It used to be so loud last year with the frogs that you could not hear yourself think. Now the frogs
+There's a lake up the road. It used to be so loud last year with the frogs that you could not hear yourself think. There's no frogs.
 
 [02:53:17] Art Bell:  
-Are gone. Yeah.
+Now the frogs are gone. Yeah.
 
 [02:53:18] Caller 39:  
 No frogs.

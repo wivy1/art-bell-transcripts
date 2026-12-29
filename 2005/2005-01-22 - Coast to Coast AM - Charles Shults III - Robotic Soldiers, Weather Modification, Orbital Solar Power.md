@@ -1049,7 +1049,19 @@ Till it happens. Now all these countries get together after the tsunami and say,
 That's just human nature. Yes, it's unreal until you actually see the event.
 
 [01:19:51] Art Bell:  
-It's not very comforting. That's true. As long as we're on the subject of disastrous things, hurricanes are too. And it says here that you might have some offering of how. I mean, it was bad, bad, bad, bad in Florida this last hurricane season. Really bad, and a lot of people just about threw up their hands and said, "We're out of here."
+It's not very comforting.
+
+[01:19:54] Charles Shults III:  
+That's true.
+
+[01:19:56] Art Bell:  
+As long as we're on the subject of disastrous things, hurricanes are too. And it says here that you might have some offering of how. I mean, it was bad, bad, bad, bad in Florida this last hurricane season. Really bad.
+
+[01:20:11] Charles Shults III:  
+Indeed it was.
+
+[01:20:11] Art Bell:  
+And a lot of people just about threw up their hands and said, "We're out of here."
 
 [01:20:15] Charles Shults III:  
 Well, as you know, I live in Orlando, and three hurricanes went right over my head this last season.

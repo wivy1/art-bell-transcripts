@@ -1645,14 +1645,14 @@ Is it God's word?
 [01:47:00] Malachi Martin:  
 Yeah, it would be. That's why I said to Art that theoretically it sounds possible. Practically speaking, he couldn't be cloned.
 
-[01:47:08] Art Bell:  
+[01:47:08] Caller 7 (Ron):  
 Well,
 
-[01:47:09] Malachi Martin:  
-Why?
+[01:47:08] Malachi Martin:  
+You know.
 
 [01:47:09] Caller 7 (Ron):  
-Why? Why would all the
+Why- why- why would all the-
 
 [01:47:11] Art Bell:  
 Unless God chose that as the method? As the method. Now, I just thought, sort of idly, what a great joke on the scientists. But

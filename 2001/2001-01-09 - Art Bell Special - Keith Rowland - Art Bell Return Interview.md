@@ -302,13 +302,19 @@ There was a few things that happened that we just kind of need to clear up about
 Now people think... Yeah, that's right. People think that was Premiere, and that's not true. That was me. I immediately requested when I was off the air that my material come down, all my material come down from the website, and I did that for a number of reasons. One, of course, I was striving to be as non-public as I could, but also, you know, it was Mike Siegel, and Mike Siegel does not need to live with the images of Art Bell and all his personal doings and all the rest of that on the website. So no, I felt that should come down, and I called you and asked you to take it down and talk to Premiere about it, and they agreed. And so down it came.
 
 [00:16:50] Keith Rowland:  
-So even though there was a lot of other fan sites out there that had stuff about you out there, we pretty much had to, you know, take it off the website as the official website.
+So even though there was a lot of other fan sites out there that had stuff about you out there, we pretty much had to, you know, take it off the website as
+
+[00:16:57] Art Bell:  
+That's right.
+
+[00:16:58] Keith Rowland:  
+the official website.
 
 [00:16:59] Art Bell:  
 That's right.
 
 [00:16:59] Keith Rowland:  
-That's right. And well, in addition to that, as you recall, there was many hours and hours of archives of old programs over on broadcast.com.
+And well, in addition to that, as you recall, there was many hours and hours of archives of old programs over on broadcast.com.
 
 [00:17:07] Art Bell:  
 Yes.

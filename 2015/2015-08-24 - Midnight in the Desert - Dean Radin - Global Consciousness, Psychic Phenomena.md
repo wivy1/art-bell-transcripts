@@ -658,10 +658,10 @@ No, I think it would also give rise to strapping me to a wood post and putting l
 Even in the modern world,
 
 [00:52:41] Art Bell:  
-Even- that's right.
+Even- even, that's right.
 
 [00:52:43] Dean Radin:  
-Even, I mean, maybe not in the United States. We hope, but in other countries where there's still pretty high superstition, there is fear of witches, and people are killed.
+Yep. Even, I mean, maybe not in the United States. We hope, but in other countries where there's still pretty high superstition, there is fear of witches, and people are killed.
 
 [00:52:52] Art Bell:  
 Oh, absolutely. Well, look, even in the United States, we think we're so advanced in some ways. We are, but our human emotions are pretty much as they always were. I grant you, we're tolerating more, but somebody with that kind of power, for example, the ability to read one's mind-no way. That would simply not be tolerated. So you have to imagine if there are people capable of this, they're keeping it to themselves. Fair?
@@ -757,10 +757,10 @@ It is towards the end of reaching a state of meditation called samadhi, which is
 Wow!
 
 [01:00:26] Dean Radin:  
-So we have some anecdotal evidence, reporting evidence that what the classical yoga is talking about is that we're pretty sure that psychic abilities are arising from a very deep part of ourselves. And if you think of this as a mind matter interaction, very deep in the physical world and very deep in the mental world are more or less the same. That's the assumption here. And so if you train your mind to dive very deeply into your mental space, you're actually also diving into physical space, and so one of the way, one of the reasons why you're able to start having amazing synchronicities and some psychic abilities, is because, as we know, deep down in the physical world, the quantum world, it's non-local. We're no longer dealing with things that are in space or time. It's somehow beyond space-time. Well, every psychic ability, every mystical experience, the one thing that makes it strange, is that it is beyond space-time. Right.
+So we have some anecdotal evidence, reporting evidence that what the classical yoga is talking about is that we're pretty sure that psychic abilities are arising from a very deep part of ourselves. And if you think of this as a mind matter interaction, very deep in the physical world and very deep in the mental world are more or less the same. That's the assumption here. And so if you train your mind to dive very deeply into your mental space, you're actually also diving into physical space, and so one of the way, one of the reasons why you're able to start having amazing synchronicities and some psychic abilities, is because, as we know, deep down in the physical world, the quantum world, it's non-local. We're no longer dealing with things that are in space or time. It's somehow beyond space-time. Well, every psychic ability, every mystical experience, the one thing that makes it strange, is that it is beyond space-time. Right?
 
 [01:01:34] Art Bell:  
-Yes.
+Yes. Yes.
 
 [01:01:34] Dean Radin:  
 You have connections with people at a distance, either in space or in time. We give it different names, like telepathy and clairvoyance, but all of them are considered weird because they don't seem to fit in ordinary space-time.

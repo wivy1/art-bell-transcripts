@@ -817,7 +817,7 @@ Personally. All right. Area code 321-504-3089. Now, suppose somebody calls you a
 Well, what we want to do is having a good relation with this potential buyer. I will go, or maybe Paul will go, and we will kind of safeguard the-
 
 [00:38:01] Art Bell:  
-But you're willing. You are willing, though, even though.
+But you're willing. You are willing, though, even though you-
 
 [00:38:04] James Hughes:  
 Yeah. Yes, but but you know what you can do.
@@ -1389,7 +1389,7 @@ And you'd need the dolphin vote.
 Well, of course, and this is just an extension of the process of inclusion that we've been engaged in, Republican and Democrat, for the last 40 years. And that's one of the philosophical underpinnings deep underneath science fiction.
 
 [01:17:15] Art Bell:  
-But here's why the dolphins would never get the vote because they would generally tend toward the the Democrat. Of course.
+But here's why the dolphins would never get the vote because they would generally tend toward the the Democrat. Of course. And-
 
 [01:17:23] David Brin:  
 I don't know. How do you know they won't be great entrepreneurs? Or you balance them by uplifting chimpanzees.

@@ -508,7 +508,13 @@ Yes,
 She's a media person, and I will just give the if anybody's interested in getting in touch with us about this information. There's a phone number here: 212-645-5278, and they can receive information. That's the Office of Intruders Foundation. But it's going to be a one-day conference. I think it's going to be extremely helpful, just focused on the UFO issue, on the UFO abduction issue.
 
 [00:59:38] Art Bell:  
-All right. Well, it sounds like a good group. I'm familiar with everybody. One other issue I want to ask you about, and that's ufology itself. Right now, it's sort of tearing itself to pieces. I see fights going on now, vitriolic fights over the internet and elsewhere, as I've never seen before. It's like there are paid disinformation agents or troublemakers out there right now. I've never, in all the years I've been covering this, I've never seen it as intense as it is right now. That must mean something.
+All right. Well, it sounds like a good group. I'm familiar with everybody. One other issue I want to ask you about, and that's ufology itself.
+
+[00:59:47] Budd Hopkins:  
+Uh-huh.
+
+[00:59:47] Art Bell:  
+Right now, it's sort of tearing itself to pieces. I see fights going on now, vitriolic fights over the internet and elsewhere, as I've never seen before. It's like there are paid disinformation agents or troublemakers out there right now. I've never, in all the years I've been covering this, I've never seen it as intense as it is right now. That must mean something.
 
 [01:00:16] Budd Hopkins:  
 Well, I also, you know, I think we have to thank the internet for making all of this possible. Because you know, 5 years ago, before people were easily logging on, if you were angry at somebody, you more or less sat home and stewed in your own juice or wrote a letter or something.

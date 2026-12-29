@@ -653,7 +653,13 @@ Oh, Pharmaceuticals as director of-
 Ethnopharmacology.
 
 [00:48:09] Art Bell:  
-Thank you. You're going to help me right through this. Then went back to Minnesota, I guess, in 1993 to join the Aveda Corporation, right. Manufacturer of a natural cosmetics product as senior research pharmacologist.
+Thank you. You're going to help me right through this. Then went back to Minnesota, I guess, in 1993 to join the Aveda Corporation?
+
+[00:48:17] Dennis McKenna:  
+Right.
+
+[00:48:17] Art Bell:  
+Manufacturer of a natural cosmetics product as senior research pharmacologist.
 
 [00:48:22] Dennis McKenna:  
 Pharmacognosist.

@@ -805,10 +805,22 @@ That's also as much a possibility as the other side.
 Or even unwanted, and certainly there are enough entities and things seen that are unexplainable, that that could be part of it. So, I certainly wouldn't rule it out. East of the Rockies, you're on the air with Art Bell and Martin Caidin. Hi.
 
 [01:14:37] Caller 4:  
-Yeah, Martin. Go ahead. How about them two P-51s that were chasing UFOs down near Fort Knox, and the two P-51s were picked up in a bushel basket. Do you recall that?
+Yeah, Martin.
+
+[01:14:38] Martin Caidin:  
+Go ahead.
+
+[01:14:39] Caller 4:  
+How about them two P-51s that were chasing UFOs down near Fort Knox, and the two P-51s were picked up in a bushel basket. Do you recall that?
 
 [01:14:52] Martin Caidin:  
-I recall that, but some of your facts were a little askew. This was 1947. Yeah. There were two P-51Ds of the Air National Guard?
+I recall that, but some of your facts were a little askew. This was 1947.
+
+[01:14:57] Caller 4:  
+Yeah.
+
+[01:14:57] Martin Caidin:  
+There were two P-51Ds of the Air National Guard.
 
 [01:15:01] Caller 4:  
 That's true.
