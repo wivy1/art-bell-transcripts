@@ -949,7 +949,19 @@ So I would see its position light.
 Yes. Of course.
 
 [01:27:26] Caller 9 (Jay):  
-Well, it stayed the bright white light. Okay. And I would find it very interesting to listen to the playbacks on the approach control for Chicago for that period of time, exactly because what happened on radar, what story was you know? Right after that, what happened was that this bright white light accelerated to the airplane that was the last in the line.
+Well, it stayed the bright white light. Okay. And I would find it very interesting to listen to the playbacks on the approach control for Chicago.
+
+[01:27:43] Art Bell:  
+Mm-hmm. For that period of time.
+
+[01:27:46] Caller 9 (Jay):  
+Exactly, because-
+
+[01:27:47] Art Bell:  
+Find out if they had something on radar or what the story was, you know.
+
+[01:27:47] Caller 9 (Jay):  
+What happened- Right. After that, what happened was that this bright white light accelerated to the airplane that was the last in the line.
 
 [01:28:04] Art Bell:  
 Yes.
@@ -2194,7 +2206,31 @@ This is what he did. And I turned around, and he was literally stiff, and came u
 Now, now, let's see if I'm understanding correctly. Was this your husband, your drunken husband, now ex-husband? Becoming the devil, coming up out of a drunken state and becoming the devil.
 
 [02:17:22] Caller 31:  
-Yes. The room was very, very dark and I couldn't even see him when I walked in and then there was this kind of an orangey glow and his eyes were bright, shining red, piercing red. It was like laser beams. Very bad. Yeah. Oh my God. It needless to say, I was absolutely and totally petrified and I just all of a sudden everything kind of went blank and I just stood there and this unbelievable power came over me. I'm not. I mean, I've always had faith and I've always believed, but this, you know, I've never been a real quote religious person. And all of a sudden, this power came over me, and he came straight at me, and I said, "You have no power over me. You know it. I know it. And you cannot hurt me, but I can hurt you." And all these things came out of my mouth that I was saying. I mean, I was quoting things. And.
+Yes. The room was very, very dark and I couldn't even see him when I walked in and then there was this kind of an orangey glow.
+
+[02:17:31] Art Bell:  
+Mm-hmm.
+
+[02:17:32] Caller 31:  
+And his eyes were bright, shining red, piercing red.
+
+[02:17:37] Art Bell:  
+Mm.
+
+[02:17:38] Caller 31:  
+It was like laser beams.
+
+[02:17:39] Art Bell:  
+Very bad, yeah.
+
+[02:17:40] Caller 31:  
+Oh my God. It needless to say, I was absolutely and totally petrified and I just all of a sudden everything kind of went blank and I just stood there and this unbelievable power came over me. I'm not. I mean, I've always had faith and I've always believed, but this, you know, I've never been a real quote religious person.
+
+[02:18:09] Art Bell:  
+Mm-hmm.
+
+[02:18:10] Caller 31:  
+And all of a sudden, this power came over me, and he came straight at me, and I said, "You have no power over me. You know it. I know it. And you cannot hurt me, but I can hurt you." And all these things came out of my mouth that I was saying. I mean, I was quoting things. And.
 
 [02:18:35] Art Bell:  
 Did you end up hitting him with a frying pan?

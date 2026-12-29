@@ -383,13 +383,19 @@ Gathering cow chips.
 Right.
 
 [00:32:49] Art Bell:  
-For what? Well,
+For what?
 
 [00:32:51] Caller 5 (Mike):  
-That's just what he's gathering cow chips to make it fit in his crock, and that is what Ed Dames' predictions are a crock.
+Well, that's just what he's gathering cow chips to make it fit in his crock, and that is what Ed Dames' predictions are.
+
+[00:33:02] Art Bell:  
+A crock.
+
+[00:33:03] Caller 5 (Mike):  
+With the, the content.
 
 [00:33:04] Art Bell:  
-You think it's a crock.
+You think it's- you think it's a crock.
 
 [00:33:06] Caller 5 (Mike):  
 Yeah, big crock.
@@ -1274,10 +1280,10 @@ To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colo
 Well, here again, I am. Mark writes. Art, get to the point. Ask him point blank what's the event. You waste a lot of time with these delaying tactics. Your biggest fault as an interviewer. Let the man speak. Actually, I thought it was one of my assets. I mean, you don't do as many shows with Richard C. Hoagland as I have done without learning something. Yeah, yeah, yeah. All right, we're about to get to it. The Freeplay radio. Now here's an item that you should have for the discontinuity or anything of even a lesser importance. And I can't think of anything you could give somebody for Christmas in your family. Now maybe two, three, four children, whatever you've got, scattered around the country the way they are these days. It is the perfect gift for Christmas, and I mean perfect. A Freeplay radio. It's got a mechanism inside called the Baylis clockwork generator. On the outside there is a crank. You turn this crank with human power for 30 seconds, and this full size portable radio plays at room volume for 30 minutes. No batteries. No plug into the wall. No sunshine required. So in other words, if it's storming out there, this radio will always let you know what's going on when the power goes out. What better present could you possibly give to your children or your parents than a Baygen radio? I'm serious about this. Again, it's seven pounds in weight, so it's a full size portable, built like a tank. In South Africa, was designed by Trevor Baylis in Great Britain. And here's the Christmas deal: until they're gone, you buy one Baygen, we'll deliver it to your door for $119.95, you buy two Baygen radios, you and a friend maybe. They're just $109.95, and if you buy three or more Baygen radios, the price drops to $99.95 each. Moreover, the C. Crane Company will gift wrap when you buy three or more. You'll find them coming gift wrapped to you, so you and your family can feel better with a Baygen, and you do feel better. You know, even if you don't use it every day, which you can, and just keep it in the closet, you feel better when you've got one. What a great Christmas gift! Call the C. Crane Company at 7:30 a.m. in the morning at 1-800-522-8863, 1-800-522-8863. The C. Crane Company. In today's, the serious part is coming up. We are going to discuss the nature of the discontinuity, and it is going to disturb many people. If you're one of them, turn away. Go listen to something else. Get the children out of the room. Blah blah blah. 'Cause I suppose unless you can think of some cool way to delay it just a little longer, Ed, we're going to have to tell them.
 
 [01:47:06] Edward A. Dames:  
-Yeah, it is going to frighten a lot of people, anger a lot of people. It'll be laughed off by those who just view your program merely as entertainment, and it is entertaining. But it may save a number of lives too, and that's why I'm
+Yeah, it is going to frighten a lot of people, anger a lot of people. It'll be laughed off by those who just view your program merely as entertainment, and it is entertaining. But it may save a number of lives too, and that's why I'm doing this.
 
 [01:47:22] Art Bell:  
-Doing this. My program is no single thing ever, Ed. It ranges from the serious to the bizarre to the funny to the whatever it is I feel like doing that night. And so, people different nights have different comments about my program. I refuse to be put in any single niche. And sometimes it's entertaining. Now, sometimes it's damn scary too. And this is, I guess, one of those times. What's going to happen?
+My program is no single thing ever, Ed. It ranges from the serious to the bizarre to the funny to the whatever it is I feel like doing that night. And so, people different nights have different comments about my program. I refuse to be put in any single niche. And sometimes it's entertaining. Now, sometimes it's damn scary too. And this is, I guess, one of those times. What's going to happen?
 
 [01:47:49] Edward A. Dames:  
 A very massive solar event, a historically unprecedented solar event, probably an extremely large flare of tremendous proportions.
@@ -2008,8 +2014,8 @@ Well, if it's a light event, the pilots might be blinded, and that would be a ba
 [02:49:43] Art Bell:  
 Dear Art, just a thought. You know, God promised Noah that He would never again cleanse the earth with water. Next time, it'll be by fire. From Peacock, Illinois, I guess he's agreeing with you, Ed. What about the animals? Is there anything we can do to save them from Huntington Beach, California? Comes a question. Is it possible? Does he see any future at all for the animals which will be above ground?
 
-[02:50:18] Edward A. Dames:  
-You know, it's our own hides when it comes down to this kind of thing. And responsibilities extend to, you know, what I'm doing tonight and taking care of my own family. And I guess, you know, I'm looking at my cat right now, and I hope I can I hope I can save him. I don't know.
+[02:50:16] Edward A. Dames:  
+Too much to worry about, Art. I- you know, it's our own hides when it comes down to this kind of thing. And responsibilities extend to, you know, what I'm doing tonight and taking care of my own family. And I guess, you know, I'm looking at my cat right now, and I hope I can I hope I can save him. I don't know.
 
 [02:50:41] Art Bell:  
 You once told us all that you viewed Christ once went back and viewed the event of Christ on Earth, and that that was a common target for remote viewers, and that indeed Christ had been on Earth. Sherwood, Oregon. John asks, "I think you better ask Ed if he's viewed Christ's second coming. If not, then I sure hope he does soon."

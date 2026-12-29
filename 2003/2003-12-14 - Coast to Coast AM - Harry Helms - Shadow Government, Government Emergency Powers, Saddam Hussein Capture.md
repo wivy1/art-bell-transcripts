@@ -836,7 +836,13 @@ Mm-hmm.
 And proceed.
 
 [00:40:24] Caller 19:  
-Hello. Yes. Hey, I'm just wondering. I'm kind of still baffled. Why did they even go after Saddam Hussein? Like why?
+Hello.
+
+[00:40:24] Art Bell:  
+Yes.
+
+[00:40:25] Caller 19:  
+Hey, yeah, I'm just wondering. I'm kind of still baffled. Why did they even go after Saddam Hussein? Like why?
 
 [00:40:32] Art Bell:  
 Why did they go after him?

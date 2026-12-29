@@ -1046,10 +1046,22 @@ And each year, it's going to become more refined. Now, where does this take us? 
 You know, I have not yet experienced it, Sir Charles, but I would like to.
 
 [01:08:10] Charles Shults III:  
-Okay, I can tell you it's a very interesting experience when you put one of those headsets on, you get a sense of dislocation. Your sense of self appears to be out where the television cameras are. We often visualize ourselves as somewhere behind our eyes, in the middle of our head. Our sense of self seems to reside there, right? Or our presence. And when you put a couple of cameras on, let's say a robot, and you put on a helmet so that you have two visual screens, and you see in stereo whatever movement the robot has seems to carry your sense of self with the robot. If you happen to go into a room while you're driving one of these robots around, and you see some guy sitting in a chair, and you're going, "Well, who is that?" That's you sitting over there running the robot, and suddenly you realize your sense of self is where the robot is, and not where you are.
+Okay, I can tell you it's a very interesting experience when you put one of those headsets on, you get a sense of dislocation. Your sense of self appears to be out where the television cameras are. We often visualize ourselves as somewhere behind our eyes, in the middle of our head.
+
+[01:08:27] Art Bell:  
+Yes.
+
+[01:08:27] Charles Shults III:  
+Our sense of self seems to reside there.
+
+[01:08:29] Art Bell:  
+Right.
+
+[01:08:30] Charles Shults III:  
+Or our presence. And when you put a couple of cameras on, let's say a robot, and you put on a helmet so that you have two visual screens, and you see in stereo whatever movement the robot has seems to carry your sense of self with the robot. If you happen to go into a room while you're driving one of these robots around, and you see some guy sitting in a chair, and you're going, "Well, who is that?" That's you sitting over there running the robot, and suddenly you realize your sense of self is where the robot is, and not where you are.
 
 [01:08:59] Art Bell:  
-To what degree did you really feel that? I'm quite fascinated. In other words,
+To what degree did you really feel that? I'm quite fascinated. In other words, you're-
 
 [01:09:07] Charles Shults III:  
 Well, it was greatly influenced by how well the robot moved when you controlled it. But imagine how it would be when you look at people playing video games and dodging right and left.

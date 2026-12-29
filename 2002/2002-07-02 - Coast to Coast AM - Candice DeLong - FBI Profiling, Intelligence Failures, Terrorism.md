@@ -278,7 +278,7 @@ Ah, the monster in Honolulu.
 Yes, sir. Art, what I'd like to do, if it's okay, is I want to offer a short commentary on a particular alien contact case.
 
 [00:39:32] Art Bell:  
-A alien contact case.
+A healing contact case?
 
 [00:39:33] Caller 7:  
 Alien contact case.
@@ -1066,10 +1066,16 @@ Oh, you've got one of the best labs in the world. The reputation says.
 Yes, yes. We were getting a lot of information in the early days of the anthrax case. We were talking to PhD bio experts all over the world and getting information from them. We were asking them questions, and they were giving us answers. And we, if we had 10 PhDs in a room with 30 years' experience with anthrax, we were getting oftentimes two different opinions: 5 in one camp and 5 in the other. So it was a problem in the beginning with wrong information.
 
 [01:43:30] Art Bell:  
-Outside the FBI lab.
+Mm-hmm. Uh, which came from outside
+
+[01:43:33] Candice DeLong:  
+Outside.
+
+[01:43:33] Art Bell:  
+the FBI lab.
 
 [01:43:34] Candice DeLong:  
-Yes.
+Yes. Mm-hmm.
 
 [01:43:36] Art Bell:  
 Now, now, what does the fact that, as a profiler, what does the fact that it was extremely sophisticated and well done, what does that tell you about who did it?
@@ -1914,13 +1920,13 @@ Yeah, I would like to ask Candice how she feels about biological attacks. I worr
 Well, it's scary. I was reading. There's a book out called I forget the author, but it's called Germs, and it came out right around nine eleven, and in many ways it was very reassuring. You know, for one thing, the delivery system that would be necessary, like, say, if you were going to put a bunch of Ebola or anthrax on a missile. When the missile explodes, you're going to destroy the vast majority, some like 99% of your agent, your chemical or your bi- your biological agent.
 
 [02:51:54] Art Bell:  
-If it's in a missile, yeah. If
+If it's in a missile, yeah.
 
 [02:51:55] Candice DeLong:  
-It's in a missile, there are other delivery systems. It is scary. Well,
+If it's in a missile. There are other delivery systems. It is scary.
 
 [02:52:01] Art Bell:  
-When you're dealing with people that have already demonstrated they will sacrifice their life to take ours and as large a number as possible, then biologicals make some horrid sense.
+Well, when you're dealing with people that have already demonstrated they will sacrifice their life to take ours and as large a number as possible, then biologicals make some horrid sense.
 
 [02:52:14] Candice DeLong:  
 Yes, I think the from what I understand, the thing we have to fear most is smallpox.

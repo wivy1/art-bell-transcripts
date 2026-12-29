@@ -1328,7 +1328,13 @@ Is that the most recent one with the several rings?
 Yeah, it's like a ripple effect going out.
 
 [01:42:34] Michael Theroux:  
-Yeah, I did see that. I don't have any explanation for that, but again, it does look similar to some of the things they've described. I have a link on, like I said, on my website that shows many examples of what you will see looking at NEXRAD radar images, and there are many anomalies that they cover. There's also a link to the journal called NEXRAD Now, and it's for technicians that deal with NEXRAD. And in many of the journals, you can click on the articles and look at it and see the problems that they're dealing with this new radar system.
+Yeah, I did see that. I don't have any explanation for that,
+
+[01:42:38] Art Bell:  
+No?
+
+[01:42:39] Michael Theroux:  
+but again, it does look similar to some of the things they've described. I have a link on, like I said, on my website that shows many examples of what you will see looking at NEXRAD radar images, and there are many anomalies that they cover. There's also a link to the journal called NEXRAD Now, and it's for technicians that deal with NEXRAD. And in many of the journals, you can click on the articles and look at it and see the problems that they're dealing with this new radar system.
 
 [01:43:18] Art Bell:  
 But it's also, I mean, just separate ourselves now from the NEXRAD argument for a second. Weather control would be an obvious area of inquiry that governments would be doing. I mean, that's not really hard to imagine, huh?
@@ -2296,7 +2302,25 @@ Get the picture?
 Yes, very clearly.
 
 [02:58:03] Caller 14 (Joe):  
-Okay. So now, Michael, when I'm listening to you, I'm listening to an individual who you know has never really seen something, broad daylight, eight ten hours, right? And they know what they see. You know, they have good visibilities. They're normal people, and then everybody takes the word of the Air Force as opposed to them, and that's what I think Art has a real touch for, and that's the incredible frustration of normal, ordinary, decent, law-abiding people that have their head screwed on right, and ultra conservatives. They see this, they know what they've seen, and they get a bunch of crap out of the government.
+Okay. So now, Michael, when I'm listening to you, I'm listening to an individual who you know has never really seen something, broad daylight, eight ten hours, right? And they know what they see. You know, they have good visibilities. They're normal people, and then everybody takes the word of the Air Force as opposed to them, and that's what I think Art has a real touch for, and that's the incredible frustration of normal, ordinary, decent, law-abiding people that have their head screwed on right,
+
+[02:58:42] Art Bell:  
+Yep.
+
+[02:58:43] Caller 14 (Joe):  
+and ultra conservatives. They see this, they know what they've seen,
+
+[02:58:48] Art Bell:  
+Yep.
+
+[02:58:48] Caller 14 (Joe):  
+and they get a bunch of crap
+
+[02:58:50] Art Bell:  
+I know.
+
+[02:58:50] Caller 14 (Joe):  
+out of the government.
 
 [02:58:50] Art Bell:  
 No, no, the caller's got a really good point. Now I had a really clear close-up sighting of something that was completely inexplicable. When you have finally seen one of these things yourself, close up, it changes you. It has to change you. You have to begin imagining things that you didn't imagine before because you had the experience. And so, that caller is absolutely correct. The individual that he described with the head screwed on fairly straight-I don't necessarily put myself in that category-but there are many of them. And then the government and the Air Force. We might as well ask you about, for example, the great Roswell case closed news conference with Colonel Haynes. Remember Colonel Haynes?

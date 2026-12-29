@@ -338,10 +338,10 @@ Uh-huh.
 Even at night. Now I've been noticing them in the moonlight.
 
 [00:31:28] Art Bell:  
-Ah, I know. And we're going to be covering that with William Thomas tomorrow night. We're going to be talking all about chemtrails. But I know in the Northwest, particularly in Seattle, you know, which is famous for its nice blue skies, it's been ridiculous. So I know it's going on.
+Ah, I know. And we're going to be covering that with William Thomas tomorrow night. We're going to be talking all about chemtrails. But I know in the Northwest, particularly in Seattle, you know, which is famous for its nice blue skies, it's been ridiculous. So I know it's going on everywhere.
 
 [00:31:47] Caller 1 (Chris):  
-I heard last night the guy from Seattle. Yeah, it's been like that. Anyway, I'll listen tomorrow night. Thanks.
+I heard last night the- I think the guy from Seattle. Yeah, it's been like that. Anyway, I'll listen tomorrow night. Thanks.
 
 [00:31:54] Art Bell:  
 All right, take care. Yeah, we'll cover that as extensively and update you as best we can. William Thomas is doing more of the real research than anybody else I know, both on the investigative and scientific side. We'll get some information tomorrow night. Wildcard line, you're on the air. Hello.

@@ -3128,7 +3128,7 @@ Because I know, but what do you think it is for your important friends? Some peo
 Well, I think very probably it's something prehistoric.
 
 [02:13:42] Caller 38 (Chris):  
-Yeah, prehistoric.
+Yeah, plesiosaurus.
 
 [02:13:43] Art Bell:  
 Sure.

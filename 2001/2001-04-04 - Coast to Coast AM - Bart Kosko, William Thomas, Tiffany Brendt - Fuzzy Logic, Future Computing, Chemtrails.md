@@ -1601,13 +1601,19 @@ No, I wouldn't. But who am I? What about- you mentioned cloning? Now the Raelian
 You're gonna have to refresh me on that.
 
 [01:32:23] Art Bell:  
-Oh, you don't. All right, the Raelians probably are going to be the first. Oh yes,
+Oh, you don't. All right, the Raelians probably are going to be the first.
 
 [01:32:27] Bart Kosko:  
-I'm sorry. I do know. Yes,
+Oh yes, I'm sorry. I do know. Yes.
 
 [01:32:28] Art Bell:  
-They're going to be the first to clone a little 10-year-old girl. Correct. They actually believe that it's going to be possible and soon to clone, and then use the process you're talking about to replace the brain of the clone with the present brain of the needy person. We'll put it that way.
+They're going to be the first to clone a little 10-year-old girl.
+
+[01:32:31] Bart Kosko:  
+Correct.
+
+[01:32:32] Art Bell:  
+They actually believe that it's going to be possible and soon to clone, and then use the process you're talking about to replace the brain of the clone with the present brain of the needy person. We'll put it that way.
 
 [01:32:53] Bart Kosko:  
 I think they've got some pretty good odds on the first act and very bad odds on the second. And I would point out though, what they're really talking about is just another form of reproduction. You know, people have all kinds of silly ideas about sex as it is. This is really no different than that, and I think the argument for having children to replace to give children to infertile couples, you know, is a compelling one. And you'll see that being the innering edge of the wedge here.

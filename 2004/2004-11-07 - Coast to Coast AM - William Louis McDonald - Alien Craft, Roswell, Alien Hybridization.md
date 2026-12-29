@@ -373,13 +373,31 @@ Oh, my local time is 1:49 a.m.
 1:49 in the morning. Yes. All right. Well, listen. Bless your heart for calling. Thank you. And in a way, the sky is on fire. In a way, the sun certainly can. There's no way to say that it has not been in just a complete, a sort of a tantrum. I mean, to go from absolute zero, which produced conditions that were incredible, within the space of just a few days, to erupting at X magnitude flares and coronal mass ejections streaming toward Earth. All of this is pretty interesting stuff if you are a sun watcher. West of the Rockies, you're on the air. Hi.
 
 [00:36:12] Caller 7:  
-Hello. Hello. Let me-
+Hello.
+
+[00:36:13] Art Bell:  
+Hello.
+
+[00:36:14] Caller 7:  
+Um, let me turn-
 
 [00:36:15] Art Bell:  
-Turn off your radio. That's right.
+Turn off your radio.
+
+[00:36:16] Caller 7:  
+Right.
+
+[00:36:17] Art Bell:  
+That's right.
 
 [00:36:18] Caller 7:  
-Okay, Art. Yes. The reason I'm calling is to tell you that those EVP tapes-
+Okay, Art.
+
+[00:36:19] Art Bell:  
+Yes.
+
+[00:36:19] Caller 7:  
+The reason I'm calling is to tell you that those EVP tapes-
 
 [00:36:23] Art Bell:  
 Yes.

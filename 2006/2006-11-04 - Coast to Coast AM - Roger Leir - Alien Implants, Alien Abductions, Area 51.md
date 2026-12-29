@@ -128,10 +128,16 @@ Yeah, you know, I had an entire spiel here for you, and then the Cuba thing came
 Huh.
 
 [00:19:24] Caller 2 (Don):  
-I was at the supermarket when I happened upon a elderly gentleman there in front of the meat counter. He had a loaf of bread and a little package of ham and a an oxygen bottle in his cart, and he had locked into position and appeared that he would not make it to the checkout. And this clicked something in my brain, just like a switch. And as well as I decided on that spot that I would not go through this with myself and my children. And
+I was at the supermarket when I happened upon a elderly gentleman there in front of the meat counter. He had a loaf of bread and a little package of ham and a an oxygen bottle in his cart, and he had locked into position and appeared that he would not make it to the checkout. And this clicked something in my brain, just like a switch. And
+
+[00:19:52] Art Bell:  
+As well it sh-
+
+[00:19:52] Caller 2 (Don):  
+I decided on that spot that I would not go through this with myself and my children. And I budgeted
 
 [00:20:01] Art Bell:  
-Yeah, look, and that's not to say, sir, that look, I know it sounds very dire what you're saying, and it is dire, but not everybody, to be fair, does go through that. It's not inevitable.
+Yeah, well, and that's not to say, sir, that look, I know it sounds very dire what you're saying, and it is dire, but not everybody, to be fair, does go through that. It's not inevitable.
 
 [00:20:13] Caller 2 (Don):  
 Oh yes, I'm aware, but I decided I would cut my losses, and I budgeted my package of cigarettes out over the weekend there until Sunday night. I held one back so that I would have one for the end of the barbecue there, and on Monday the new leaf would fall. You see, so I go to retrieve the cigarette, and I arrive much to my dismay and find out that Sally, my wife, has smoked my last cigarette.
@@ -782,10 +788,10 @@ Exactly. I don't have anybody come in.
 Huh. Okay.
 
 [01:26:33] Roger Leir:  
-Yeah. They when they you know come up with some form of you know radiological physical evidence, then we can take it from there. But that's only the beginning. There's a long procedure that they have to do. I all right. I run about three, four, five hundred emails behind a month. I get
+Yeah. They when they you know come up with some form of you know radiological physical evidence, then we can take it from there. But that's only the beginning. There's a long procedure that they have to do. Art, I run about three, four, five hundred emails behind a month. I get
 
 [01:26:55] Art Bell:  
-People who think they have something.
+Of people who think they have something and they're contacting you.
 
 [01:26:57] Roger Leir:  
 People, you don't know how many people think they have something?

@@ -113,7 +113,13 @@ Of course, like I said, some of the fans of Father Martin get upset when you men
 Have you heard anything about how his life ended?
 
 [00:15:06] Jack Ashcraft:  
-Yeah, there's a lot of rumor there. I know. You know, there's some, apparently some very shady characters around him, and I do know that from what I've heard. This is just rumor; I don't know for sure, but he was getting ready to, along with another priest, expose a particular individual who was a, I believe, a bishop, and then he met his unfortunate and sudden demise. It was suspicious, to say the least.
+Yeah, there's a lot of rumor there.
+
+[00:15:08] Art Bell:  
+I know.
+
+[00:15:09] Jack Ashcraft:  
+You know, there's some- there were apparently some very shady characters around him, and I do know that from what I've heard. This is just rumor; I don't know for sure, but he was getting ready to, along with another priest, expose a particular individual who was a, I believe, a bishop, and then he met his unfortunate and sudden demise. It was suspicious, to say the least.
 
 [00:15:47] Art Bell:  
 Wow! You are adding to what I had heard. I heard that the fall itself down the steps was suspicious. Now, what you have added is a possible motive for it.

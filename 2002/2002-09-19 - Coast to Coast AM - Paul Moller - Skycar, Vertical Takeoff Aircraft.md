@@ -1178,7 +1178,13 @@ Well, I have to be you know I have to be honest. There's no way that I'm going t
 Yeah, it does.
 
 [01:58:37] Paul Moller:  
-I've already made a presentation to Ford, and I've had really both Honda and BMW visit me.
+I've already made a presentation to Ford, and I've had-
+
+[01:58:40] Art Bell:  
+Really?
+
+[01:58:41] Paul Moller:  
+Both Honda and BMW visit me.
 
 [01:58:42] Art Bell:  
 Oh, really? Oh, yeah. Most people in your position, or a lot anyway, over the over history, have tried to fight them. So instead of fighting them, you're going to join them.

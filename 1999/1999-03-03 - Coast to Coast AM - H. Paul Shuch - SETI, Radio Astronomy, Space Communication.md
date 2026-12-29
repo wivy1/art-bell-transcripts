@@ -1417,7 +1417,13 @@ Your longitude equals your right ascension. Your latitude plus, actually, it's 9
 Okay.
 
 [02:02:54] H. Paul Shuch:  
-And now the only additional piece of information you need is time. You need an accurate clock. Well, hey, the internet is an accurate clock. We can get very precise time off the internet.
+And now the only additional piece of information you need is time. You need an accurate clock.
+
+[02:03:00] Art Bell:  
+Okay.
+
+[02:03:00] H. Paul Shuch:  
+Well, hey, the internet is an accurate clock. We can get very precise time off the internet.
 
 [02:03:04] Art Bell:  
 We can, and I have above me a Zeit clock, which is connected, you know, by radio to the atomic clock in Boulder.

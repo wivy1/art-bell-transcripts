@@ -2079,7 +2079,7 @@ Yeah, yeah, that's right. Well, all right. Thank you very much. These are things
 Wildcard line, you're on the air. Hello.
 
 [03:06:21] Caller 25 (Charlotte):  
-Good morning.
+Good morning, Art Bell.
 
 [03:06:22] Art Bell:  
 Good morning. Yes.

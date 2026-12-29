@@ -517,13 +517,25 @@ And I said to myself, "Aha!"
 But it's a bulge, isn't it?
 
 [00:31:15] Richard C. Hoagland:  
-Oh yeah, it's definitely a slight- Well, it's glinting so that you get this blooming effect.
+Oh yeah,
+
+[00:31:15] Art Bell:  
+A physical bulge.
+
+[00:31:16] Richard C. Hoagland:  
+It's definitely a slight- Well, it's glinting so that you get this blooming effect.
 
 [00:31:22] Art Bell:  
-Ah, so it's not really a bulge. No, yeah, I see what you're saying. All right,
+Ah, so it's not really a bulge. It's-
+
+[00:31:25] Richard C. Hoagland:  
+No.
+
+[00:31:25] Art Bell:  
+Yeah, I see what you're saying.
 
 [00:31:26] Richard C. Hoagland:  
-And around it, you see it's darker.
+All right, and around it, you see it's darker.
 
 [00:31:28] Art Bell:  
 Yes.
@@ -1311,8 +1323,8 @@ You're not going to get ice once it melts. It's a good idea, but no cigar. No, t
 [01:11:15] Art Bell:  
 Well, with the wind and with the sand blowing, of course, it gets scoured up.
 
-[01:11:19] Richard C. Hoagland:  
-Blasted.
+[01:11:18] Richard C. Hoagland:  
+It gets sandblasted.
 
 [01:11:20] Art Bell:  
 Yeah, absolutely.

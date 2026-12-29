@@ -131,7 +131,13 @@ Yes.
 All right. I've had a whole bunch of a whole string of guests, experts on OBEs, and I had one very brief, uninvited OBE myself, and so I know there's something to it because it happened to me. Anyway, bottom line, all of these guests inevitably say nothing bad can ever happen to you when you're out of your body. Don't worry about it. Enjoy it. Explore it. Use it. And I've always thought, well, if you're out of your body, would that not be some sort of possible invitation for somebody out there looking for one to take over?
 
 [00:13:53] Bob Larson:  
-You got it. That's exactly what can and does happen. In fact, I've encountered many cases of possession that occurred when people, for whatever reason, had OBEs, because at that point, the animation of the will or the process of the moral defense of human nature is sort of in neutral.
+You got it. That's exactly what can and does happen. In fact, I've encountered many cases of possession that occurred when people, for whatever reason, had OBEs, because-
+
+[00:14:03] Art Bell:  
+Really?
+
+[00:14:03] Bob Larson:  
+At that point, the animation of the will or the process of the moral defense of human nature is sort of in neutral.
 
 [00:14:15] Art Bell:  
 So then, these guests that I've had, they're all. I've challenged them again and again and again on this point, and they always say, "No, no, it's safe." You're saying, "No, no, it is not safe."
@@ -185,7 +191,13 @@ Well, a demon specifically is a fallen angel, part of according to Revelation ch
 But God never seems to manifest Himself even through others in the way that demons do, or is it simply not as dramatic?
 
 [00:17:43] Bob Larson:  
-Well, God does, but God never takes over. God is a creature of love, so He submits Himself to our will, and we, by moral choice, then choose to do good as an expression of Him. But evil is not quite so nice about how they go about it.
+Well, God does, but God never takes over. God is a creature of love, so He submits Himself to our will, and we, by moral choice, then choose to do good as an expression of Him. But evil-
+
+[00:17:59] Art Bell:  
+Right.
+
+[00:18:00] Bob Larson:  
+Is not quite so nice about how they go about it.
 
 [00:18:02] Art Bell:  
 God is the one who gave us free will, so He would obviously not be the one to take it away with possession. Correct. Okay. Well, that makes sense.
@@ -695,7 +707,13 @@ Now let me tell you, I got the wrong person. Let me tell you who this is. This i
 He didn't even sound human.
 
 [01:07:19] Bob Larson:  
-No, he wasn't. I did not know who he was. He was in the audience of about 1,600 people. Really well dressed young fellow, African American. I went out to him, and he exploded. Got him up on stage. This unearthly voice spoke out of him. I did not know who he was until the whole exorcism is over with, and he told me that a couple years ago he had a number one hit record in America.
+No, he wasn't. I did not know who he was. He was in the audience of about 1,600 people. Really well dressed young fellow, African American. I went out to him,
+
+[01:07:34] Art Bell:  
+Really?
+
+[01:07:35] Bob Larson:  
+And he exploded. Got him up on stage. This unearthly voice spoke out of him. I did not know who he was until the whole exorcism is over with, and he told me that a couple years ago he had a number one hit record in America.
 
 [01:07:50] Art Bell:  
 One more time, this one I want to hear one more time. This is not a human voice.
@@ -716,7 +734,13 @@ Mine. Mine.
 Oh God. Legal authority. What does that mean? Legal authority. What do you mean by that?
 
 [01:08:32] Bob Larson:  
-Well, the mercy and the goodness and the love of God protects us from evil, even sometimes when we're stupid enough to put ourselves in the firing line of evil. But God is a loving, merciful God. However, demons are looking for legal right. They're looking for a technicality by which they can enter into somebody. And so, when you cast out a demon, you must find out does it have a right to be there. Sometimes they don't have a right. Sometimes they just sort of slip in or sneak in because the person is quite morally vulnerable. But sometimes they literally do have a legal right in that the person has done something, or as I said earlier, there has been some curse brought down through the family line that gave them the right. You're going to play one in a moment, Mary, in which there was a curse, an ancient curse going back, where some people in the family had sold their souls in the midst of a famine, and as a result, has followed the family line. So that is a legal right. The demon, there was a pact made, and you have to break that pact.
+Well, the mercy and the goodness and the love of God protects us from evil, even sometimes when we're stupid enough to put ourselves in the firing line of evil. But God is a loving, merciful God. However, demons are looking for legal right. They're looking for a technicality by which they can enter into somebody. And so, when you cast out a demon, you must find out does it have a right to be there. Sometimes they don't have a right. Sometimes they just sort of slip in or sneak in because the person is quite morally vulnerable. But sometimes they literally do have a legal right in that the person has done something, or as I said earlier, there has been some curse brought down through the family line that gave them the right. You're going to play one in a moment, Mary, in which there was a curse, an ancient curse going back, where some people in the family had sold their souls in the midst of a famine,
+
+[01:09:33] Art Bell:  
+What?
+
+[01:09:34] Bob Larson:  
+And as a result, has followed the family line. So that is a legal right. The demon, there was a pact made, and you have to break that pact.
 
 [01:09:44] Art Bell:  
 Matt writes, I get these computer messages as the program goes on, and asks, "Can a person?" Interesting question. Can a person who is a Christian be possessed by a demon? And if so, how can Christ and a demon dwell in the same spot?
@@ -1727,7 +1751,13 @@ Yeah, I heard that part. It kind of sounds like sending an enemy soldier back to
 Yeah, it's a good point. It is a good point, and he did say that they can then inhabit if they find a likely subject. They can inhabit a human body again. It can happen again. It's not like they're sent away forever.
 
 [02:19:42] Caller 9 (Kevin):  
-Yeah, I also had another question that I've thought about, and it kind of relates to a lot of different things going on, including all the alien sightings, the Earth changes, the demons, and all of the what seems to be craziness coming out in our world. Nobody has ever addressed our galactic position.
+Yeah, I also had another question that I've thought about, and it kind of relates to a lot of different things going on, including all the alien sightings, the Earth changes,
+
+[02:19:58] Art Bell:  
+Yes.
+
+[02:19:59] Caller 9 (Kevin):  
+The demons, and all of the what seems to be craziness coming out in our world. Nobody has ever addressed our galactic position.
 
 [02:20:10] Art Bell:  
 Well, our galactic position is rather remote. If you look at where the Earth and our Sun is compared to the rest of everything, we're kind of in the suburbs here.

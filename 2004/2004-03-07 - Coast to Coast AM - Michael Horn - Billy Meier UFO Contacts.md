@@ -1898,7 +1898,13 @@ That's what I'm trying to do. I've been trying to start a grassroots organizatio
 All right. Well, if there's enough support for any organization or anything you're trying to do, it will grow. But again, the purpose of the examination of this program is not to put the United States on trial or anything else. It's just to present the information and try and decide if the whole Meier story has substance to it, and it does seem like it does. I understand that what you said about the U.S. is going to put a lot of people off, but I'm not here to judge. First-time caller line, you're on the air with Michael Horn. Hello.
 
 [02:27:31] Caller 6:  
-Yeah. Hi. Hi. I had a question for your guest about he was talking about the Palestinian conflict. There, I was wondering what was the outcome prediction on that.
+Yeah. Hi.
+
+[02:27:32] Art Bell:  
+Hi.
+
+[02:27:32] Caller 6:  
+I had a question for your guest about he was talking about the Palestinian conflict. There, I was wondering what was the outcome prediction on that.
 
 [02:27:46] Michael Horn:  
 Okay, you asked it, so I'm going to give it to you the way I've read it.

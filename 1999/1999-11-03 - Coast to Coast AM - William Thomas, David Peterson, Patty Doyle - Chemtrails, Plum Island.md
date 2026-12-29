@@ -372,7 +372,13 @@ Yes.
 Now, that's not true. It certainly has not been moved. There may be a new facility in Utah. I have no idea, but I can assure you, Area 51 is every bit as active as it ever was. The article saying that that had changed was disinformation. So what else do you have?
 
 [00:41:16] David Peterson:  
-Okay, so I asked for documentation. Do you have documentation that you are not allowed to question these changes? Simple answer was yes. But the most alarming question was number seven, which I wrote: Where did the orders for this operation originate? Okay, what I got for an answer was, and these words are all run together, no spacing. Can't ensure accuracy. Now, each letter of the beginning of each word is capitalized.
+Okay, so I asked for documentation. Do you have documentation that you are not allowed to question these changes? Simple answer was yes. But the most alarming question was number seven, which I wrote: Where did the orders for this operation originate?
+
+[00:41:34] Art Bell:  
+Mm-hmm.
+
+[00:41:35] David Peterson:  
+Okay, what I got for an answer was, and these words are all run together, no spacing. Can't ensure accuracy. Now, each letter of the beginning of each word is capitalized.
 
 [00:41:52] Art Bell:  
 CIA.
@@ -1327,7 +1333,7 @@ Oh, Art, I love your new twenty-five twenty-five song. I was going about fax and
 It seems to fit.
 
 [01:56:49] Caller 9 (Dave):  
-Yeah, then it's a. Any rate, I think you can skip publishing on the pilot and save him the hassle. Treat this like UFOs and just go and accept that it exists? It's obvious. We've got everything from pictures to testimonies. Yesterday in Phoenix, driving north to south, watched two guys go over and doing it at the southeast corner of the terminal control area here at Sky Harbor.
+Yeah, then it's a. Any rate, I think you can skip publishing on the pilot and save him the hassle. Why don't we treat this like UFOs and just go and accept that it exists? It's obvious. We've got everything from pictures to testimonies. Yesterday in Phoenix, driving north to south, watched two guys go over and doing it at the southeast corner of the terminal control area here at Sky Harbor.
 
 [01:57:19] Art Bell:  
 Doing what?
@@ -1444,10 +1450,10 @@ But of course, one might argue we live in the jet age now.
 Yes, but Vietnam was in the jet age also. Yes, it was, and there was a lot of jets going along. We just don't get that sort of thing happening. And when these viruses come into these new territories, they generally don't infect populations. This is an entirely new phenomenon. What is it? Has viruses suddenly learned to do something different?
 
 [02:06:21] Art Bell:  
-Well, those are all very valid questions, sir, and I'm sure you agree, will. I
+Well, those are all very valid questions, sir, and I'm sure you agree, Will.
 
 [02:06:26] William Thomas:  
-Do, and it's a very important point. And I'm delighted that this has been brought up. It must be aired publicly. If we look at the mycoplasma fermentans going around with Gulf War illness now in the population, the new pneumonias, AIDS, chronic fatigue, respiratory distress, lupus, meningitis. These outbreaks are occurring in the wake of chemtrails and otherwise. And if we look behind them, we find in most cases mycoplasma. And we find U.S. Patent 5242820, awarded September 7, '93 to Dr. Lo, working for the U.S. military, by the way, linking all of these outbreaks and diseases with mycoplasma. If we look at mycoplasma experimentation in the Huntsville prison among the inmates there in 1968, we find more than 230 nearby residents living around the prison stricken with CFIDS, MS, lupus, fibromyalgia, cancers, meningitis, Epstein-Barr, exactly the diseases we are seeing, again, in the wake of the chemtrails. And all of them, all of them link to mycoplasma. Mycoplasma has been looked at and played with by the bioweaponers since the 1970s, since the Vietnam era. And I agree with the caller tonight. These are primarily escaped from labs, and they are escaped from vaccines, and they are in no way natural. Dr. Garth Nicolson agrees. They're
+I do, and it's a very important point. And I'm delighted that this has been brought up. It must be aired publicly. If we look at the mycoplasma fermentans going around with Gulf War illness now in the population, the new pneumonias, AIDS, chronic fatigue, respiratory distress, lupus, meningitis. These outbreaks are occurring in the wake of chemtrails and otherwise. And if we look behind them, we find in most cases mycoplasma. And we find U.S. Patent 5242820, awarded September 7, '93 to Dr. Lo, working for the U.S. military, by the way, linking all of these outbreaks and diseases with mycoplasma. If we look at mycoplasma experimentation in the Huntsville prison among the inmates there in 1968, we find more than 230 nearby residents living around the prison stricken with CFIDS, MS, lupus, fibromyalgia, cancers, meningitis, Epstein-Barr, exactly the diseases we are seeing, again, in the wake of the chemtrails. And all of them, all of them link to mycoplasma. Mycoplasma has been looked at and played with by the bioweaponers since the 1970s, since the Vietnam era. And I agree with the caller tonight. These are primarily escaped from labs, and they are escaped from vaccines, and they are in no way natural. Dr. Garth Nicolson agrees. They're
 
 [02:08:01] Art Bell:  
 Emerging from labs, not simply emerging.

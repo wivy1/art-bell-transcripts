@@ -1265,13 +1265,19 @@ And by the way, I listen to the show every night. There's not a darn station in 
 Well, there will be shortly.
 
 [02:04:15] Caller 2:  
-I certainly hope so. Maybe WBAL, something like that. Yeah. So, Mister Said, you really are my kind of guy. I just wanted to let you know that I'm sending Art an email, and I'll be corresponding with you. I want to contribute some webmaster services to get you a big website going with everything that you're doing. Perfect.
+I certainly hope so. Maybe WBAL, something like that. Yeah. So, Mister Said, you really are my kind of guy. I just wanted to let you know that I'm sending Art an email, and I'll be corresponding with you. I want to contribute some webmaster services to get you a big website going with everything that you're doing.
+
+[02:04:34] Boris Said:  
+Fantastic.
 
 [02:04:35] Art Bell:  
 Oh, now there's a good idea, Boris. You do need a website.
 
-[02:04:38] Caller 2:  
-Yes. And that that is my business, and you know we'll be able to incorporate video and audio. Ironically, I've been building a 3D multi-user virtual reality model of Giza, and it'll be interesting. We'll be able to have people, you know, explore, walk up, meet each other, and discuss the issues together, you know, simultaneously.
+[02:04:38] Boris Said:  
+Yes.
+
+[02:04:39] Caller 2:  
+And that that is my business, and you know we'll be able to incorporate video and audio. Ironically, I've been building a 3D multi-user virtual reality model of Giza, and it'll be interesting. We'll be able to have people, you know, explore, walk up, meet each other, and discuss the issues together, you know, simultaneously.
 
 [02:04:55] Boris Said:  
 Well, it's an area I know nothing about.
@@ -1715,13 +1721,19 @@ She was just there, and just did. In fact, we'll be doing a story this week on D
 Oh, super.
 
 [02:26:41] Art Bell:  
-East of the Rockies, you're on the air with Boris Said.
+East of the Rockies, you're on the air with Boris Said. Hi.
 
 [02:26:43] Caller 10:  
-Hi.
+Hello.
 
 [02:26:44] Art Bell:  
-Hello. Hello. Where are you, sir?
+Hello.
+
+[02:26:44] Boris Said:  
+Hello.
+
+[02:26:45] Art Bell:  
+Where are you, sir?
 
 [02:26:46] Caller 10:  
 I'm in Austin.
@@ -2786,10 +2798,10 @@ All right. We're working on it. When you get it, Boris, get it to me, and we'll 
 I will get it to you, Art, as soon as I have it.
 
 [03:11:21] Art Bell:  
-All right, good. West of the Rockies, you're on the air with Boris Said.
+All right, good. West of the Rockies, you're on the air with Boris Said. Hello.
 
 [03:11:25] Caller 25:  
-Hello. Oh, thank you. I'm calling from Phoenix.
+Oh, thank you. I'm calling from Phoenix.
 
 [03:11:27] Art Bell:  
 Yes.
@@ -2939,7 +2951,13 @@ Well, see, you've got just one more degree to go, and then you'll know it all.
 Oh, that's true. Yeah.
 
 [03:18:16] Art Bell:  
-All right. Thank you very much for the call. We're short on time. East of the Rockies, you're on there with Boris Said. Hello. Going once, going twice. Hello. Yes, hello. Hello. I guess not. We lost a mark. Yep. West of the Rockies, you're on there with Boris Said. Hi.
+All right. Thank you very much for the call. We're short on time. East of the Rockies, you're on there with Boris Said. Hello. Going once, going twice. Hello. Yes, hello. Hello. I guess not.
+
+[03:18:29] Boris Said:  
+We lost him, Art.
+
+[03:18:29] Art Bell:  
+Yep. West of the Rockies, you're on there with Boris Said. Hi.
 
 [03:18:33] Caller 27:  
 Yes. Good morning, gentlemen. Boris, you know, you may be right with the sonic idea. I've always had a speculation that moving those large granite pieces on the pyramid could have been done with a harmonic vibration, and once they've got the giant boulder moving, they could through vibration they could move it through more physical aspects easier.

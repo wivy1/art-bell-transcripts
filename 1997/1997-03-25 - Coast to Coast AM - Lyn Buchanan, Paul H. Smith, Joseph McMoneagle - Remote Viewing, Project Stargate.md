@@ -2299,10 +2299,10 @@ Oh, absolutely. Mm-hmm.
 All right, west of the Rockies, you're on the air with Lyn Buchanan. Hello.
 
 [03:10:08] Caller 13:  
-Oh, how are you doing, Art?
+Oh, how are you doing, Art? Again.
 
-[03:10:09] Art Bell:  
-Again. Fine.
+[03:10:10] Art Bell:  
+Fine.
 
 [03:10:10] Caller 13:  
 This is [unclear: Dal]. Thanks a lot for taking the phone call.
@@ -2317,7 +2317,13 @@ I'm in Paso Robles, California. KPRL.
 All right.
 
 [03:10:20] Caller 13:  
-Question there, Mr. Buchanan. Yeah. First of all, are we evolving and learning to use our gray matter in our upper part of our brains now? Are we actually learning how to use the part that this that they don't understand that that's that's being utilized? From what I gather, the gray matter in front of your mind is the part that they have no knowledge of what it does. Are we starting to evolve to use this now?
+Question there, Mr. Buchanan.
+
+[03:10:22] Lyn Buchanan:  
+Yeah.
+
+[03:10:22] Caller 13:  
+First of all, are we evolving and learning to use our gray matter in our upper part of our brains now? Are we actually learning how to use the part that this that they don't understand that that's that's being utilized? From what I gather, the gray matter in front of your mind is the part that they have no knowledge of what it does. Are we starting to evolve to use this now?
 
 [03:10:56] Art Bell:  
 Or I will add, are we devolving? I've wondered about that.

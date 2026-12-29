@@ -732,7 +732,13 @@ Hi, Art. This is Jeff in Yuba City.
 Hello, Jeff.
 
 [01:10:50] Caller 10 (Jeff):  
-I have a large Arab American population in our area, and I have a teenage boy, and I'm I don't want him to have misdirected anger and such. But the media shows Palestinians dancing in the streets over this psychotic, horrendous act. You know where they've killed innocent women and children, and I don't know how to explain to him that he shouldn't hate these people the way they hate us. They're showing women and children partying over the death of our loved ones, and I. If anyone has any suggestions on how this is supposed to be justified in the eyes of my child, I would love to hear.
+I have a large Arab American population in our area, and I have a teenage boy, and I'm I don't want him to have misdirected anger and such. But the media shows Palestinians dancing in the streets over this psychotic, horrendous act. You know where they've killed innocent women and children,
+
+[01:11:16] Art Bell:  
+Yes.
+
+[01:11:16] Caller 10 (Jeff):  
+And I don't know how to explain to him that he shouldn't hate these people the way they hate us. They're showing women and children partying over the death of our loved ones, and I. If anyone has any suggestions on how this is supposed to be justified in the eyes of my child, I would love to hear.
 
 [01:11:37] Art Bell:  
 Well, you know, I think what you might have to do is sit down and talk to your child about hatred, about human instincts, and about hatred. And I don't know how else you do it because you're right. The images are going to absolutely provoke that in a primitive part of our brain. There's going to be a reactionary lynch mob mentality instantly, and I don't know how you. I don't know how you. You just have to sit down and talk to them about hate and morality and I don't know.
@@ -1976,7 +1982,13 @@ I have a friend that lives in Florida. Her husband is a air traffic controller, 
 Then another thing. I don't know if Americans, particularly in cities, are ever going to look up in the sky and see a big airliner and not wonder.
 
 [02:38:59] Caller 26 (Rita):  
-I know. I know. I will. On another note, my family. We had won a trip to Disneyland through the Coca-Cola Company, Nestle's Corporation, and Albertson's Grocery Store.
+I know. I know. I will.
+
+[02:39:03] Art Bell:  
+Yeah. Hey-
+
+[02:39:04] Caller 26 (Rita):  
+On another note, my family. We had won a trip to Disneyland through the Coca-Cola Company, Nestle's Corporation, and Albertson's Grocery Store.
 
 [02:39:15] Art Bell:  
 No,

@@ -590,7 +590,13 @@ Well, I doubt if they would step in to stop like a war, but if the I would be if
 Well, as you look around, just changing the subject a little bit for a second, as you look around at the state of our world right now, environmentally, particularly environmentally, I wonder how close you think we are to the beginning of a terminal stage.
 
 [01:32:07] Whitley Strieber:  
-Oh, we're in a terminal stage already, Art. We've been in one for a couple of years, and I'll tell you why. A couple of years ago, it was discovered that the great engine of the Gulf Stream, of the North Atlantic Oscillation, the of that current that the where cold water goes down from the surface in the northern ocean and underneath and this circulation keeps all keeps the world's ocean currents going was failing. That there had been 12 great columns of water there, and now there were only two. And when those stop, then over a period of months or years, this the whole flow of the Gulf Stream will stop too, radically destabilizing the climate. And in addition to that, there's another problem that's come up, and that is that the Caribbean has apparently grown too warm to sustain the monsoon that goes over the Amazon every year, and the Amazon has now been dry for three years. And there was a terrible drought in the Amazon. And incidentally, one of the things that we need to do, the Coast community needs to do, and the unknowncountry dot com community needs to do, is we need to collectively do our thing in order to try to get that monsoon moving again, because if it doesn't, and that forest dies, then life on this planet is going to change, and there will be fewer human beings as a result. In significant quantities over time, we will see a dieback of this species because of the drastic climate changes that this will cause. The Amazon is the heart of the environment. If the heart if it has a heart attack, we're going to suffer serious, serious problems.
+Oh, we're in a terminal stage already, Art. We've been in one for a couple of years, and I'll tell you why. A couple of years ago, it was discovered that the great engine of the Gulf Stream, of the North Atlantic Oscillation, the of that current that the where cold water goes down from the surface in the northern ocean and underneath and this circulation keeps all keeps the world's ocean currents going was failing. That there had been 12 great columns of water there, and now there were only two. And when those stop, then over a period of months or years, this the whole flow of the Gulf Stream will stop too, radically destabilizing the climate. And in addition to that, there's another problem that's come up, and that is that the Caribbean has apparently grown too warm to sustain the monsoon that goes over the Amazon every year, and the Amazon has now been dry for three years.
+
+[01:33:19] Art Bell:  
+Yes, I'm aware of that.
+
+[01:33:19] Whitley Strieber:  
+And there was a terrible drought in the Amazon. And incidentally, one of the things that we need to do, the Coast community needs to do, and the unknowncountry dot com community needs to do, is we need to collectively do our thing in order to try to get that monsoon moving again, because if it doesn't, and that forest dies, then life on this planet is going to change, and there will be fewer human beings as a result. In significant quantities over time, we will see a dieback of this species because of the drastic climate changes that this will cause. The Amazon is the heart of the environment. If the heart if it has a heart attack, we're going to suffer serious, serious problems.
 
 [01:34:13] Art Bell:  
 Well, it certainly feels now as though, as you point out, we're you know at some beginning stage of the terminal point in all of this. And -
@@ -850,16 +856,16 @@ He makes a very, very good point, Whitley. There are just a lot of people out th
 The weight of that is what we have to bear. If those of our of us who are on the active side of this particular human triad - that those of us who are trying to do something-are strong enough, we will succeed. And if we're not, their inertia will bring the whole species down. There's no question about that. That's really the crossroads we're at right now.
 
 [02:15:17] Art Bell:  
-And you're more of an optimist than I am. First-time caller line, you're on the air with Whitley Strieber.
+And you're more of an optimist than I am. First-time caller line, you're on the air with Whitley Strieber. Hi.
 
 [02:15:22] Caller 12 (Jody):  
-Hi. Hi. Are you talking to me?
+Hi. Are you talking to me?
 
 [02:15:25] Art Bell:  
 I am.
 
 [02:15:26] Whitley Strieber:  
-We -
+We sure are.
 
 [02:15:26] Caller 12 (Jody):  
 Hi, Art. Hi, Whitley. This is Jody from Washington State. Yes, I want to talk about the blues. They're aliens. They're smaller than the Grays.
@@ -915,12 +921,12 @@ Fascinating show, and I have to say, I think I'm bordering on a skeptic. Some ni
 They're not at random. I would not say that they were at random at all. I don't have that impression, and I have some rather surprising things to say about that. We made a list of all of the people who had written us letter mails who had given us return addresses and names. It was quite a long list, and we had - I mean, not everyone who had written, but everyone who had written with describing an experience. And to our surprise, many, many of these names appeared to be Scots or Irish names-people from the Celtic countries, in other words - and of course, the fairy lore, which is not there's nothing to do with Tinker Bell. It's a lot more intense than that. Comes from those countries as well, and if you read that lore, you find a lot in it, as Jacques Vallée, the great UFO researcher, did, that is similar to the modern close encounter experience. And you also find in the experience that it moves down generations. If one member of a family has it, almost or quite often, older members of that same family will have it too. And sometimes I've had see I once a family showed up with four generations in tow: a baby, the young mother, the grandmother, and the great-grandmother, all who had had close encounter experiences dating back to the '30s. So it follows families, and it seems to have a Celtic orientation. There's a certain number of American Indians in that as well. The other thing is this: when you get a group of these people together, and I've been in many groups of them, there is a mildness to them, almost as if they've been chosen because they're not aggressive people. They're very mild people. They don't raise their fists to anybody, and it's like they're looking for certain types of people. And there's definitely some kind of process going on with regard to choosing them. It's not random.
 
 [02:27:13] Art Bell:  
-All right, first-time caller line, you're on the air with Whitley.
+All right, first-time caller line, you're on the air with Whitley. Hi.
 
 [02:27:17] Caller 14 (James):  
-Hi. Hi, this is James from Bremerton, Washington.
+Hi, this is James from Bremerton, Washington.
 
-[02:27:20] Whitley Strieber:  
+[02:27:20] Art Bell:  
 Yes, James.
 
 [02:27:21] Caller 14 (James):  

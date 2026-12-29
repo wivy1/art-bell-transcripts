@@ -398,13 +398,13 @@ Well, she is withstanding some withering criticism from state agencies and fello
 Do we have time?
 
 [00:35:14] Rodney Barker:  
-Well, let me tell you this: This organism likes warm weather. Its main season is spring, summer, and fall, and that is also the height of tourist season in
+Well, let me tell you this: This organism likes warm weather. Its main season is spring, summer, and fall, and that is also the height of tourist season in North Carolina.
 
 [00:35:26] Art Bell:  
-North Carolina. In other words, we're coming into that season right now. Yeah.
+In other words, we're coming into that season right now.
 
-[00:35:30] Rodney Barker:  
-And if they have another summer like they had in '95, where another tens of millions of fish died, North Carolina is in real trouble.
+[00:35:28] Rodney Barker:  
+Yeah. Yeah. And if they have another summer like they had in '95, where another tens of millions of fish died, North Carolina is in real trouble.
 
 [00:35:39] Art Bell:  
 All right, I'm going to restrict my line east of the Rockies to North Carolina, is what I'm going to do. Stay put. You can rest for a few minutes, Rodney. If you're in North Carolina, your number is 1-800-825-5033, 1-800-825-5033. Everybody else, please hold off. This is such a giant magnitude story that we better do a little investigative reporting here, back into the state of North Carolina, where we are heard, while absolutely widely. So stay right where you are. There is more to come. This is CBC.
@@ -964,8 +964,8 @@ Yes, sir.
 [01:23:41] Caller 5 (Robert):  
 First of all, that golden eagle food-I tried that, and they've come a long way from K rations.
 
-[01:23:48] Art Bell:  
-Yeah, no kidding. Yeah, I know.
+[01:23:47] Art Bell:  
+Yeah. Yeah, no kidding. Yeah, I know.
 
 [01:23:51] Caller 5 (Robert):  
 Yes. Good evening, sir.
@@ -1112,10 +1112,22 @@ The Cape Fear's got its problems too. I mean, all those all those coastal rivers
 All right, caller. So the word is you don't have to move, but stay informed.
 
 [01:30:29] Caller 6 (Steve):  
-Okay. One more quick question for you. Sure. How much do you think it's going to get worse?
+Okay. One more quick question for you.
+
+[01:30:31] Art Bell:  
+Sure.
+
+[01:30:31] Caller 6 (Steve):  
+How much do you think it's going to get worse?
 
 [01:30:34] Art Bell:  
-All right. Again, that goes back to if we do nothing. Yeah. What are we facing?
+All right. Again, that goes back to if we do nothing.
+
+[01:30:39] Rodney Barker:  
+Yeah.
+
+[01:30:40] Art Bell:  
+What are we facing?
 
 [01:30:41] Rodney Barker:  
 Well, I can say to you this: is that there was. I mean, if we look back in time, the population sort of shifts, move from rural to urban. Now the population shift is moving to the coastlines. You look at what states are growing the fastest; it is our coastal states, and that is clearly the target area. Those coastal waters are the breeding zones for these new organisms. The states are going to have more and more people to them, which is put more and more pollution and population pressures.

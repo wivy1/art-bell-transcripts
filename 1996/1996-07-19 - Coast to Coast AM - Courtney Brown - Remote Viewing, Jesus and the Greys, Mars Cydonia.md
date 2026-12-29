@@ -1652,7 +1652,19 @@ Yes,
 And when the actual ET stuff really hits in the very near future, when we really all are as a planet talking about our interplanetary neighbors, then everybody will say, "Wow, remote viewing isn't a parlor trick. Consciousness really matters. This stuff was all known and published in advance of it actually occurring. That means that the understanding of who we are as beings, the nature of our soul leaves the realm of idlers and enters the realm of the mainstream, and that is one of the most exciting planetary changes that we're going to be seeing.
 
 [02:52:10] Art Bell:  
-The Martians are here. This is all right now. This is I want a serious answer to this question, if I can get it. There are we have two choices apparently to accept them and allow them to, in effect, immigrate and come above ground as they apparently want to do, according to you, or to reject them, to fight them, to react as humans so frequently do violently. If that is the case, would they like a cornered animal fight?
+The Martians are here.
+
+[02:52:12] Courtney Brown:  
+Yeah.
+
+[02:52:12] Art Bell:  
+This is- all right, now, this is- I want a serious answer to this question, if I can get it.
+
+[02:52:17] Courtney Brown:  
+Mm-hmm.
+
+[02:52:17] Art Bell:  
+There are- we have two choices apparently to accept them and allow them to, in effect, immigrate and come above ground as they apparently want to do, according to you, or to reject them, to fight them, to react as humans so frequently do violently. If that is the case, would they like a cornered animal fight?
 
 [02:52:46] Courtney Brown:  
 I don't think so. They don't have anything in their makeup to. They're not an aggressive, hostile species. They're so desperate right now. There'd be no benefit for them to do something like that.

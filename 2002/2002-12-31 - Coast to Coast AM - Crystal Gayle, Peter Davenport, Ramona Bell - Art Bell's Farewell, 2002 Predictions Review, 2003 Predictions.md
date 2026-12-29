@@ -776,7 +776,13 @@ Yeah, do you hear that? She's not a jealous type. They signed a bunch of the che
 Well, sorry about Deion Sanders, but they can do without him.
 
 [01:21:15] Art Bell:  
-Well, now you can say all that in a minute. You're going on the air after 12 o'clock. All right, we'll take a picture too. They've got a shot Super Bowl too. It's going to be hell of a playoff year, I'll tell you what. West of the Rockies, you are on the air. Hi. Hi. Hi.
+Well, now you can say all that in a minute. You're going on the air after 12 o'clock. All right, we'll take a picture too. They've got a shot Super Bowl too. It's going to be hell of a playoff year, I'll tell you what. West of the Rockies, you are on the air. Hi.
+
+[01:21:33] Caller 12:  
+Hi.
+
+[01:21:33] Art Bell:  
+Hi.
 
 [01:21:34] Caller 12:  
 Art?

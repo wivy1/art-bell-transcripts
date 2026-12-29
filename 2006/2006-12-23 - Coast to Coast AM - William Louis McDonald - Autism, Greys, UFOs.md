@@ -140,13 +140,31 @@ And
 Any loss of time or any other indication that something?
 
 [00:32:36] Caller 3 (Will):  
-When I got back in into the barracks, and the thing about it was, as quickly as it came, it left. And when I got back in the barracks, my friend said, "Where have you been, man? It took you that long to skate around there." And I'm going, "What are you talking about?" And he said, "You've been gone a long time, man."
+When I got back in into the barracks, and the thing about it was, as quickly as it came, it left. And when I got back in the barracks, my friend said, "Where have you been, man?"
+
+[00:32:51] Art Bell:  
+Uh-huh.
+
+[00:32:52] Caller 3 (Will):  
+"It took you that long to skate around there." And I'm going, "What are you talking about?"
+
+[00:32:56] Art Bell:  
+Mm-hmm.
+
+[00:32:57] Caller 3 (Will):  
+And he said, "You've been gone a long time, man."
 
 [00:32:59] Art Bell:  
 How long?
 
 [00:32:59] Caller 3 (Will):  
-He He didn't say how long. He just said I've been gone a long time, and after that I start dreaming about you know spaceships and stuff like this, and real vivid dreams.
+He He didn't say how long. He just said I've been gone a long time, and after that I start dreaming about you know spaceships and stuff like this,
+
+[00:33:13] Art Bell:  
+Mm-hmm.
+
+[00:33:14] Caller 3 (Will):  
+and real vivid dreams.
 
 [00:33:16] Art Bell:  
 Well, look, these experiences, these things that that like the thing that happened to you, these things are common all over the world. Here in the Philippines and everywhere else in the world, it's not just the United States. We hear about things that occur in the U.S. of course, because the U.S. covers U.S. news doesn't cover what happens, for example, very frequently in the Philippines, unless, oh, for example, a big typhoon hits and thousands die, that gets covered. Aside from that, though, this kind of story, whether it comes from the Philippines or India or anywhere else in the world, simply does not get covered. In fact, usually they don't get covered in the U.S. either. So, the unusual, the paranormal, is normal around the world. The Philippines happens to be a very, very paranormal place. There are beliefs here you just would have trouble digesting. They are so paranormal. It strikes me that a program of this sort would be an enormous success here in the Philippines. Now, my Tagalog is not good enough to be doing that here in the Philippines, but it would be enormously successful. Maybe English would work. Most Filipinos speak English. It is the second language here. There are a lot of things about the Philippines that deserve to make this country an enormous success. Filipinos are very, very, very hard workers, extremely hard workers. In fact, they are called the world's helpers. About a fourth or a fifth of the Filipinos are out of the country at any given time. If you, for example, go on a cruise, you will notice that most of the service workers are Filipinos. Extremely hard workers, very polite, wonderful people. The Philippines' best asset would be its people. Without any shadow of a doubt, they are happy. They're hard workers, and why the Philippines is not a richer country, I have no idea. Eventually, it's going to be. Certainly, is going to be. It's going to follow the rest of Asia, and do very well indeed. Wildcard line three, Scott in Florida, you are upon the air. Hi,

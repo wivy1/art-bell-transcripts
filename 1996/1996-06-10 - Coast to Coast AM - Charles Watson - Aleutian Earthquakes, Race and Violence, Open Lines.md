@@ -630,7 +630,13 @@ Because it's really it's happening now. This is what's going on, and it's when y
 Yeah, when it goes quiet and it stays quiet for a long time in a particular area, is there more reason to be then concerned? Do you think? Is that a reasonable assumption?
 
 [00:37:11] Charles Watson:  
-Yeah, yeah. Standard plate tectonic says that the plates are in constant motion, and so that you always have these plates that are moving, and they have to relieve the strain of you know because some you know they bind and they don't quite move and they build up strain and then they go, and so that process of building strain is always going on. Places like Parkfield or famous place called San Juan Bautista along the San Andreas Fault.
+Yeah, yeah. Standard plate tectonic says that the plates are in constant motion, and so that you always have these plates that are moving, and they have to relieve the strain of you know because some you know they bind and they don't quite move and they build up strain and then they go,
+
+[00:37:32] Art Bell:  
+Mm-hmm.
+
+[00:37:33] Charles Watson:  
+and so that process of building strain is always going on. Places like Parkfield or famous place called San Juan Bautista along the San Andreas Fault.
 
 [00:37:42] Art Bell:  
 I know where it is. Yes,
@@ -2144,7 +2150,13 @@ And this will be something that we'll just be able to with the naked eye, or
 Oh yes,
 
 [02:00:43] Caller 20 (Aaron):  
-Right on. Let's see it. Let's go. Yeah, I'm just curious because, like NASA, or you know, you don't hear anything. No, no, nobody has covered Hale-Bopp but you, and I'm they will part of chupacabra and wanting to hear about Hale-Bopp.
+Right on.
+
+[02:00:45] Art Bell:  
+Mm-hmm.
+
+[02:00:46] Caller 20 (Aaron):  
+Let's see it. Let's go. Yeah, I'm just curious because, like NASA, or you know, you don't hear anything. No, no, nobody has covered Hale-Bopp but you, and I'm they will part of chupacabra and wanting to hear about Hale-Bopp.
 
 [02:00:59] Art Bell:  
 Well, what do you want to know about Hale-Bopp? I mean, you know, it's gonna smack right into Earth, right? You heard that?

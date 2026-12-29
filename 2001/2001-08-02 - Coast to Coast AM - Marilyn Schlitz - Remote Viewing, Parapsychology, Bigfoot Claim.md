@@ -1856,19 +1856,25 @@ Yep.
 So if you can influence that,
 
 [01:30:11] Marilyn Schlitz:  
-Yep, exactly. So what we're trying to do in these experiments is look at physiology as the random variable instead of a random generator operating in a machine. We've invited people to come into the laboratory and, like, electrodermal activity, the sweat in one's skin, for example, is an indicator of autonomic nervous system activity.
+Yep, exactly. So what we're trying to do in these experiments is look at physiology as the random variable instead of a random generator operating in a machine. We've invited people to come into the laboratory and, like, electrodermal activity, the sweat in one's skin,
+
+[01:30:26] Art Bell:  
+Right.
+
+[01:30:26] Marilyn Schlitz:  
+for example, is an indicator of autonomic nervous system activity.
 
 [01:30:30] Art Bell:  
-Sure. They use it in lie
+Sure. They use it in lie detectors, right?
 
-[01:30:31] Marilyn Schlitz:  
-Detectors, right?
-
-[01:30:32] Art Bell:  
+[01:30:32] Marilyn Schlitz:  
 Exactly.
 
+[01:30:33] Art Bell:  
+Right.
+
 [01:30:33] Marilyn Schlitz:  
-Right. The same things for lie detector tests. It's a measure of autonomic activity, and so we set up these experiments to look at staring. The idea that you know people have this experience of driving in their car, and they feel somebody might be looking at them.
+The same things for lie detector tests. It's a measure of autonomic activity, and so we set up these experiments to look at staring. The idea that you know people have this experience of driving in their car, and they feel somebody might be looking at them.
 
 [01:30:48] Art Bell:  
 Right,
@@ -2135,7 +2141,13 @@ Not exactly, no. Although I just saw this movie A.I., and
 Was it good? I haven't seen it yet.
 
 [01:50:21] Marilyn Schlitz:  
-Not particularly. Sorry, sorry to whoever made that movie. I forget the power of radio.
+Not particularly.
+
+[01:50:22] Art Bell:  
+Not particularly, huh?
+
+[01:50:23] Marilyn Schlitz:  
+Sorry, sorry to whoever made that movie. I forget the power of radio.
 
 [01:50:28] Art Bell:  
 Well, isn't consciousness to some degree a matter of speed of processing and the amount of storage?
@@ -2429,7 +2441,13 @@ You know, there are no data yet to answer your question.
 Rats.
 
 [02:11:10] Marilyn Schlitz:  
-Yeah, well, rats. That would be the place to start probably. Is looking at rats, but I think that you know when you mention animals, I think about Rupert Sheldrake's work looking at whether pets can detect when their parents are coming or their owners are coming home. Rupert has this fascinating new project that, again, it's pretty anecdotal at this stage, but of a psychic parrot. It's a pretty amazing thing, but I understand what you're saying. We're talking about the old part of the brain. What there are some experiments now underway in this area of consciousness studies and sort of the frontiers of consciousness that are looking at brain physiology and how it correlates with psi experiences. Before we were talking about the metaphor of the brain is kind of the radio, and then this kind of information transfer happens like the radio waves. If it's like that, it's probably not quite like that. That metaphor is faulty. But if it is like that, then we have the capacity to really do remarkable things.
+Yeah, well, rats. That would be the place to start probably. Is looking at rats, but I-
+
+[02:11:15] Caller 10:  
+Okay.
+
+[02:11:16] Marilyn Schlitz:  
+But I think that you know when you mention animals, I think about Rupert Sheldrake's work looking at whether pets can detect when their parents are coming or their owners are coming home. Rupert has this fascinating new project that, again, it's pretty anecdotal at this stage, but of a psychic parrot. It's a pretty amazing thing, but I understand what you're saying. We're talking about the old part of the brain. What there are some experiments now underway in this area of consciousness studies and sort of the frontiers of consciousness that are looking at brain physiology and how it correlates with psi experiences. Before we were talking about the metaphor of the brain is kind of the radio, and then this kind of information transfer happens like the radio waves. If it's like that, it's probably not quite like that. That metaphor is faulty. But if it is like that, then we have the capacity to really do remarkable things.
 
 [02:12:18] Caller 10:  
 Okay. Now the consideration: Have you ever considered the fact that when people communicate and their minds are wandering off in other directions, communication is highly imperfect? However, when they are thinking about what they are saying, communication becomes very clear.

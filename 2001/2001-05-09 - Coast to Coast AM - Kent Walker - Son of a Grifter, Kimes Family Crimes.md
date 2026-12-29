@@ -1646,7 +1646,13 @@ How long have you been married?
 Been married for 17 years.
 
 [01:59:28] Art Bell:  
-17 years. So your wife knew, probably always knew this moment could come.
+17 years.
+
+[01:59:29] Kent Walker:  
+Yeah.
+
+[01:59:30] Art Bell:  
+So your wife knew, probably always knew this moment could come.
 
 [01:59:35] Kent Walker:  
 Well, I learned at a young age to hide things, to keep it inside. You know, when I was younger, when I told people things that was going on, they thought I was a troubled young man.

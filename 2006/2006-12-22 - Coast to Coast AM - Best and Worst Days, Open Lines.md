@@ -384,7 +384,7 @@ Lead singer of The Doors.
 Oh yeah, of course.
 
 [00:53:24] Caller 8 (Tim):  
-He was killed. Suppose he was killed in France.
+Supposedly he was killed. Supposedly he was killed in France.
 
 [00:53:26] Art Bell:  
 You're sure it was Jim Morrison? Yeah, I've been to his gravesite outside Paris in the suburbs of Paris.
@@ -1173,13 +1173,19 @@ Hi, Art. I've been a religious listener for, I guess, close to a year now. When 
 Okay, we don't have much time.
 
 [02:18:32] Caller 27 (Bradley):  
-Okay, I'm almost done. And I was led to one I was not going to look at because it was only half the price, and it turned out to be in excellent condition. And I couldn't believe that I had come across this until I realized it was my recently deceased brother's birthday, and this is a story for those people who who would just believe. I can offer no more proof, but I know very
+Okay, I'm almost done. And I was led to one I was not going to look at because it was only half the price, and it turned out to be in excellent condition. And I couldn't believe that I had come across this until I realized it was my recently deceased brother's birthday, and this is a story for those people who who would just believe. I can offer no more proof, but I know how I came across that.
 
 [02:18:59] Art Bell:  
-Quick, very quick.
+Very quick, very quick.
 
 [02:19:00] Caller 27 (Bradley):  
-That's it. The story's over. Okay.
+That's it. The story's over.
+
+[02:19:01] Art Bell:  
+Okay.
+
+[02:19:02] Caller 27 (Bradley):  
+Okay.
 
 [02:19:02] Art Bell:  
 All right. Thank you very, very much for the call, and take care. We're doing best and worst days, and we're doing open lines. Anything you want to talk about is absolutely fair game. In a moment, I'll tell you about the book I'm reading right now and kind of a little surprise that I got as I was reading it. That kind of stuff happens to me. So stay right where you are. You're listening to Coast to Coast AM from all the way on this side of the world. I'm Art Bell. The current book I'm reading, I picked up. It's called The Mephisto Club, and it's by Tess Gerritsen. Remember, remember that book I recommended to you all? I don't know, about a year ago, called Gravity. So many of you read it by Tess Gerritsen. Tess has since I read that book and fell so in love with it, been on the show a couple of times. Well, she's got a new book. She's a New York Times bestselling author, Tess Gerritsen. Called The Mephisto Club, and I'm just starting the book. I'm probably an eighth of the way through it, and oh my, what a surprise! In the book, they were talking about how long a person might hear or have cognition even after something as awful as a beheading. Well, Tess Gerritsen-I can't recall the page number right now-but she said people are able to hear. For example, in the old days when they were guillotined, they're able to actually hear after their guillotine, perhaps even move their mouth, though no sound would, of course, come out. And in the book, the character said, "Where did you hear that?" And Tess wrote, "Well, I heard it on the Art Bell show." And I-I would have fallen off the bed had I not been lying on it. So there you have it. Tess Gerritsen put me in her book. I thought that was kind of cool, and I ran into it totally by accident. We'll be right back.

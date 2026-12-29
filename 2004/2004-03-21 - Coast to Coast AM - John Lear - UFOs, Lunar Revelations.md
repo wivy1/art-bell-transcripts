@@ -104,7 +104,13 @@ You know, I had never been around the world. I knew a little bit about it, but i
 I know you've won up the Reno Air Show. Excuse me, you've been participating in the Reno Air Show a lot.
 
 [00:12:48] John Lear:  
-Yeah, in 1967, I raced the sport biplane class. In 1968, I raced the Douglas B-26, which is was a medium bomber, and it was the largest airplane ever raced at Reno. And I came in fifth out of six airplanes, having passed a North American P-51. At which point, I understand that there is three fighter pilots that committed suicide off the back of the grandstands, having a bomber pass a fighter. Yeah, that is just a no-no.
+Yeah, in 1967, I raced the sport biplane class. In 1968, I raced the Douglas B-26, which is was a medium bomber, and it was the largest airplane ever raced at Reno. And I came in fifth out of six airplanes, having passed a North American P-51. At which point, I understand that there is three fighter pilots that committed suicide off the back of the grandstands, having a bomber pass a fighter.
+
+[00:13:15] Art Bell:  
+Yeah, that is a-
+
+[00:13:15] John Lear:  
+That is just a no-no.
 
 [00:13:17] Art Bell:  
 Yes. Yeah. So, all your life flying, really?
@@ -113,7 +119,13 @@ Yes. Yeah. So, all your life flying, really?
 Yeah.
 
 [00:13:23] Art Bell:  
-Are you flying now? You're not, are you? How much do you miss it?
+Are you flying now? You're not, are you?
+
+[00:13:25] John Lear:  
+No.
+
+[00:13:26] Art Bell:  
+How much do you miss it?
 
 [00:13:28] John Lear:  
 Pardon? No, not at all.
@@ -734,10 +746,10 @@ You, Ben.
 Now, as to what NASA knows, they know everything. I mean, they know Venus is a normal planet like Earth. It doesn't have all that you know glowing hot molten lava and 90 bars of pressure, and you know it's ridiculous. They know everything on the that's on the moon. They know Mars. You know, for all I know, and I certainly at one time did think that we already had some kind of a base on Mars and the reason I thought that is I was going to get to talk to somebody who went there. Now when you go either to the moon or these supposed bases we have on the moon or Mars, it's a one-way trip. You cannot come back because they don't want any chance of anybody finding out about it. And for some reason this guy had come back and I was going to get a chance to talk to him. He lived in I think south of San Francisco somewhere, and we got right down to where I was going to get to meet this guy, and then all of a sudden, you know, called the number and it was a although it was the same number, you know, we had been using now it changed. There was a family using that number, and they said they had had it for 15 years, and so on and so on. But they know all that stuff. They know, for instance, the spaceships in the rings of Saturn.
 
 [01:10:12] Art Bell:  
-Yes. Okay.
+Yes.
 
 [01:10:13] John Lear:  
-Now, the other day, Yankee Yo-Yo posted a story with this message, and it's a continuing assault on Richard C. Hoagland. He says to the Fantastic Forum, "Hey, you guys, did you hear that Richard C. Hoagland thinks there's a UFO ticking and purring in the rings of Saturn?" So I wrote back that if Richard C. Hoagland said this, then it was confirmed by Norm Bergrun in his book The Ringmakers of Saturn, published in 1986. Now, before I tell you what Bergrun said, let me read you a small portion of his bona fides. This is Norm Bergrun, B.S.M.E. Cornell, LL.B. LaSalle, postgraduate studies Stanford, U.S. Navy, '44 to '46, thermodynamics with Douglas Aircraft, aero research scientist with N.A.C.A. Ames Laboratories, supervisor, flight test manager, flight test analysis manager, test plans manager, re-entry test operations, staff scientist, satellite systems, Lockheed Missiles and Space Company.
+Okay. Now, the other day, Yankee Yo-Yo posted a story with this message, and it's a continuing assault on Richard C. Hoagland. He says to the Fantastic Forum, "Hey, you guys, did you hear that Richard C. Hoagland thinks there's a UFO ticking and purring in the rings of Saturn?" So I wrote back that if Richard C. Hoagland said this, then it was confirmed by Norm Bergrun in his book The Ringmakers of Saturn, published in 1986. Now, before I tell you what Bergrun said, let me read you a small portion of his bona fides. This is Norm Bergrun, B.S.M.E. Cornell, LL.B. LaSalle, postgraduate studies Stanford, U.S. Navy, '44 to '46, thermodynamics with Douglas Aircraft, aero research scientist with N.A.C.A. Ames Laboratories, supervisor, flight test manager, flight test analysis manager, test plans manager, re-entry test operations, staff scientist, satellite systems, Lockheed Missiles and Space Company.
 
 [01:11:10] Art Bell:  
 Wow!
@@ -1586,7 +1598,13 @@ So there is transmission of sound on the moon.
 If there's atmosphere, somebody just brought up a good point that if there was atmosphere. Well, I have to bring it up later. I've got my Teflon mind going again.
 
 [02:13:01] Art Bell:  
-All right, you're watching, no doubt, feedback up on the forum or something, aren't you? Yes, I can tell. First-time caller line. You're on the air with John Lear. Good morning.
+All right, you're watching, no doubt, feedback up on the forum or something, aren't you?
+
+[02:13:05] John Lear:  
+Right.
+
+[02:13:05] Art Bell:  
+Yes, I can tell. First-time caller line. You're on the air with John Lear. Good morning.
 
 [02:13:12] Caller 5:  
 Hello.

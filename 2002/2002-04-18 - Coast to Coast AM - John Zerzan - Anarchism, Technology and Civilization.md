@@ -520,8 +520,14 @@ Did you swim to Europe?
 [01:03:54] John Zerzan:  
 Well, you know somebody asked me that in London.
 
+[01:03:58] Art Bell:  
+Yeah.
+
+[01:03:58] John Zerzan:  
+Did you swim here?
+
 [01:03:59] Art Bell:  
-Yeah. Did you swim here? Yeah. Did you?
+Yeah. Did you?
 
 [01:03:59] John Zerzan:  
 Nope. I flew.
@@ -629,7 +635,19 @@ Ted is probably listening to you right now.
 I don't know if he has that good shot.
 
 [01:13:06] Art Bell:  
-He does. I'd say he's listening. I get you wouldn't believe the correspondence I get from prisoners. So they listen to me. Uh huh. Good. Now you believe that civilization has been a failure, and that the system is fast collapsing. On some points we may agree. I don't know about civilization being a failure. Why do you believe that? What is it about our system that you would grade if you were a teacher as a failure?
+He does. I'd say he's listening. I get you wouldn't believe the correspondence I get from prisoners. So they listen to me.
+
+[01:13:12] John Zerzan:  
+Uh-huh.
+
+[01:13:13] Art Bell:  
+Uh huh.
+
+[01:13:14] John Zerzan:  
+Good.
+
+[01:13:16] Art Bell:  
+Now you believe that civilization has been a failure, and that the system is fast collapsing. On some points we may agree. I don't know about civilization being a failure. Why do you believe that? What is it about our system that you would grade if you were a teacher as a failure?
 
 [01:13:38] John Zerzan:  
 Well, where can you look that to not see the failure in my view? In other words, let's take the biosphere, the most obvious. How many hundreds of scientists are telling us that there are just decades left to the physical environment because of the global warming? I mean, as we know about the extinction of species, which is accelerating in the rate at which species are going extinct. We know about the dead zones in the oceans. Two weeks ago, part of the Antarctic ice shelf, the size of Rhode Island, disintegrated.

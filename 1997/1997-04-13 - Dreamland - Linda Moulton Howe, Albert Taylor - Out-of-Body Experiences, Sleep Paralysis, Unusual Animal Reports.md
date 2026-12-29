@@ -1763,6 +1763,9 @@ Yes, sir. Where are you?
 And your guest. I'm Chris in Seminole, Florida.
 
 [02:10:14] Art Bell:  
+Okay.
+
+[02:10:14] Albert Taylor:  
 Hi, Chris.
 
 [02:10:15] Caller 7 (Chris):  
@@ -2393,10 +2396,10 @@ I hope you know what you're getting yourself in for.
 Yeah, I know.
 
 [02:41:36] Art Bell:  
-All right. East of the Rockies, you're on the air with Albert Taylor.
+All right. East of the Rockies, you're on the air with Albert Taylor. Hi.
 
 [02:41:39] Caller 16:  
-Hi. Good evening, gentlemen.
+Good evening, gentlemen.
 
 [02:41:41] Art Bell:  
 Good evening. Where are you?

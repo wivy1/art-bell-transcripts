@@ -822,7 +822,7 @@ Area code 212-688-2810, and, and it should be available in the bookstores, both 
 All right, very good. On the toll-free line, you're on the air with Kevin Randle. Good morning.
 
 [01:01:44] Caller 6 (Gary):  
-This is Gary from Kennewick.
+Hello, this is Gary from Kennewick.
 
 [01:01:45] Art Bell:  
 From Kennewick, Washington. Yes.

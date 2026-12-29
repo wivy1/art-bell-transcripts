@@ -848,9 +848,9 @@ They just couldn't. Well, they couldn't take it.
 Even though the ratings were soaring, they were
 
 [00:57:04] John McKinnon:  
-Ratings were outrageous. They were outrageous. They were outdoing local networks in prime time, in my opinion, and from what I could observe, there was not a single person that had any kind of. If they had Channel 13, they watched Channel 13 the night that Billy D was on, or the night that this sort of above and beyond investigative reports was on. They would watch that.
+Ratings were outrageous. They were outrageous. They were outdoing local networks in prime time, in my opinion, and from what I could observe, there was not a single person that had any kind of. If they had Channel 13, they watched Channel 13 the night that Billy D was on, or the night that this sort of above and beyond investigative reports was on. They would watch that. That is what they saw.
 
-[00:57:32] Art Bell:  
+[00:57:34] Art Bell:  
 Okay, so there it was going like crazy, but the board of directors going crazy, and they canned you, but they didn't just.
 
 [00:57:43] John McKinnon:  
@@ -3154,13 +3154,13 @@ All right. Somebody apparently over the last day or two went by that building an
 And what was the result?
 
 [02:42:13] Art Bell:  
-Oh, it- Well, you can imagine the results. It ruined the image. Mm-hmm.
+Oh, it- Well, you can imagine the results. It ruined the image.
 
-[02:42:23] Caller 43 (Doug):  
-So you're saying somebody vandalized it?
+[02:42:21] Caller 43 (Doug):  
+Mm-hmm. So you're saying-
 
 [02:42:24] Art Bell:  
-That's what I'm saying.
+Somebody vandalized it. That's what I'm saying.
 
 [02:42:25] Caller 43 (Doug):  
 Oh boy. I'm sorry to hear that because in this day and age, the way this world is going,

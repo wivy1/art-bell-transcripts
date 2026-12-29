@@ -1633,10 +1633,10 @@ Good evening, Art, Professor. My wife was Taylor Caldwell. She's written several
 Again, we had another caller who had about the same question about the North America part, and nothing that Talmud of Jmmanuel or my own knowledge connects with that. Actually, Talmud of Jmmanuel doesn't say he was in Egypt either, except for that brief flight when he was just an infant with Mary and Joseph.
 
 [01:56:41] Art Bell:  
-All right, on the first-time caller line, you're on the air with Professor Deardorff.
+All right, on the first-time caller line, you're on the air with Professor Deardorff. Hi.
 
 [01:56:46] Caller 23:  
-Hi. Hi. Thank you.
+Hi. Thank you.
 
 [01:56:47] Art Bell:  
 You're welcome.

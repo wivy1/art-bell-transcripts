@@ -1504,7 +1504,37 @@ They were right in front of me. They were off in the sky in the distance. So I j
 Mm-hmm.
 
 [01:30:06] Unknown Speaker 30 (recording):  
-I was driving down the road. A couple, it was like two or three minutes after that, they were bluish green in color. I was driving my truck. When all of a sudden the engine of my truck turned off. Mm-hmm. The lights went out in my truck. I was going down a hill, a steep hill. Mm-hmm. And the truck stopped. Mm-hmm. It stopped kind of abruptly, but my body wasn't thrown forward into the windshield or anything. I, everything just stopped. Mm-hmm. I don't know how else to describe this except I felt something move through my truck.
+I was driving down the road. A couple, it was like two or three minutes after that, they were bluish green in color. I was driving my truck. When all of a sudden the engine of my truck turned off.
+
+[01:30:20] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:30:20] Unknown Speaker 30 (recording):  
+The lights went out in my truck. I was going down a hill,
+
+[01:30:25] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:30:25] Unknown Speaker 30 (recording):  
+A steep hill.
+
+[01:30:26] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:30:27] Unknown Speaker 30 (recording):  
+And the truck stopped.
+
+[01:30:28] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:30:29] Unknown Speaker 30 (recording):  
+It stopped kind of abruptly, but my body wasn't thrown forward into the windshield or anything. I, everything just stopped.
+
+[01:30:37] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:30:40] Unknown Speaker 30 (recording):  
+I don't know how else to describe this except I felt something move through my truck.
 
 [01:30:46] Peter Davenport (recording):  
 Really?

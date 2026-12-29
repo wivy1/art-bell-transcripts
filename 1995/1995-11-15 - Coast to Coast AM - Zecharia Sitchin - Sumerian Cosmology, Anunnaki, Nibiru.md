@@ -111,7 +111,7 @@ and I don't think it's Nibiru because Nibiru, according to all the sources, incl
 President,
 
 [00:11:21] Zecharia Sitchin:  
-Besides of Jupiter, certainly
+Besides of Jupiter and Saturn.
 
 [00:11:23] Art Bell:  
 Yes. [unclear: President],

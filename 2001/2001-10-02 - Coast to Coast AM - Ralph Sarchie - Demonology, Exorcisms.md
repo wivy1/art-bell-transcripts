@@ -548,7 +548,7 @@ Well, this basically leads us into the types of evil that we have. The primary e
 Sure. Well, there's a lot of people, Sergeant, that think the only kind of evil in the world is the kind that people have within themselves.
 
 [00:40:53] Ralph Sarchie:  
-Well, they're mistaken. They're definitely mistaken. There is an orchestrator of this evil, and he is known as the devil and Satan, and he is very, very real. This particular act that has the footprint of the devil on it, but it was carried out by so-called human beings. That we have this thing called free will. I know that you've touched on this many a time.
+Well, they're mistaken. They're definitely mistaken. There is an orchestrator of this evil, and he is known as the devil and Satan, and he is very, very real. This particular act that has the footprint of the devil on it, but it was carried out by so-called human beings. It's something that we have. We have this thing called free will. I know that you've touched on this many a time.
 
 [00:41:23] Art Bell:  
 I sure have.
@@ -1756,13 +1756,22 @@ Well, put it this way, he wouldn't be driving me. I tell you that.
 I understand. Wildcard line, you're on the air with Sergeant Ralph Sarchie. Hi.
 
 [02:11:30] Caller 19:  
-Hi, Art. Hello, Sergeant. It seems like you mentioned earlier in the show that you saw the CNN picture of the what looks like an evil entity.
+Hi, Art. Hello, Sergeant. It seems like you mentioned earlier in the show that you saw the CNN picture of the- of the what looks like an evil entity.
+
+[02:11:44] Art Bell:  
+Mm-hmm.
 
 [02:11:45] Ralph Sarchie:  
-Yeah.
+Yes.
 
 [02:11:46] Caller 19:  
-And did you see any other pictures? People who took that as well. There were many. There were many that took that and saw that that they got that picture.
+And did you see any other pictures of people who took that as well?
+
+[02:11:51] Art Bell:  
+There were many.
+
+[02:11:52] Caller 19:  
+There were many that took that and saw that, that they got that picture.
 
 [02:11:56] Art Bell:  
 Yes, there were many.

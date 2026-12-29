@@ -892,7 +892,7 @@ It was a there was a driveway, as my friend Rich explained, and as I saw with my
 I know. I know. I also noted everything you're saying about the peculiar way some of these hurricanes performed, and I know a lot of the audience followed this very closely, and will verify in their own minds that all of this, in fact, did occur. A couple of the hurricanes took really strange jogs too, avoiding certain islands, just unaccountable, strange jogs. So it was kind of interesting watching, and I had my mind on all of this as I watched, William, and thought about it, and thought, well, are we seeing evidence of tampering, and if so, maybe it did do some good, or maybe it caused one of them to turn the wrong way at the wrong time and intensify at the wrong time. I don't know.
 
 [01:45:44] William Thomas:  
-Well, we don't know, Art, but we do know that Frances slowed down. It did lose some steam in wind strength and forward speed, but that caused more damage because Frances slowed down to 5 miles an hour, as you know, and sat over Florida for 13 hours, and flooded the place after knocking it sideways with its winds. So, you know, my friend Rich kept calling me, and I said, "Come on, you know, I just don't know about this." And jokingly, Art, I said to him, "If you find me a news clip of gel washing ashore, I'll go with this story." And by goodness, he called me back and said, "I have not one, but two clips of gel washing ashore." And at that point,
+Well, we don't know, Art, but we do know that Frances slowed down. It did lose some steam in wind strength and forward speed, but that caused more damage because Frances slowed down to 5 miles an hour, as you know, and sat over Florida for 13 hours, and flooded the place after knocking it sideways with its winds. So, you know, my friend Rich kept calling me, and I said, "Come on, you know, I just don't know about this." And jokingly, Art, I said to him, "If you find me a news clip of gel washing ashore, I'll go with this story." And by goodness, he called me back and said, "I have not one, but two clips of gel washing ashore." And at that point, I sat up.
 
 [01:46:25] Art Bell:  
 So that's what put you onto this, huh?
@@ -1801,7 +1801,7 @@ Oh well, no, he's not admitting to that. He's not admitting that they were invol
 But there was a story, saying that he was going to do it. So now, are you telling me he's not admitting they did it?
 
 [02:46:09] William Thomas:  
-No, he's saying no. We're not ready to do that. We don't have enough money to lease the super tanker, the 747 supertanker that would be required to drop. Here's the number for you, Art: 1.7 million pounds. That's about five Air Force tanker loads, not inconceivable at all, driving into the outer edges of a hurricane, not into the middle of it, and weakening, yes, the southwestern edge of a hurricane, or opening a hole.
+No, he's saying no. We're not ready to do that. We don't have enough money to lease the super tanker, the 747 supertanker that would be required to drop. Here's the number for you, Art: 1.7 million pounds. That's about five Air Force tanker loads, not inconceivable at all, driving into the outer edges of a hurricane, not into the middle of it, and weakening, yes, the southwestern edge of a hurricane, or opening a hole in that eyewall.
 
 [02:46:42] Art Bell:  
 Well, as somebody pointed out earlier, and I'm not a meteorologist either, but if you weaken one portion of the storm, you do likely cause it. I think, or at least the possibility of a jog or a movement in direction of the hurricane.

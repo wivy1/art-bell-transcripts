@@ -1318,7 +1318,7 @@ More for the younger people, and you have to remember that I'm 32.
 And so you're past all that, huh?
 
 [01:04:22] Single Seven:  
-Well, not past it. I do like to indulge every now and then, but you have to keep upgrading those augmentations of the fashions that they have around the augmentations are.
+Well, not past it. I do like to indulge every now and then, but you have to keep upgrading those augmentations, and, and some of the fashions that they have around the augmentations are.
 
 [01:04:36] Art Bell:  
 All right, I realize. Look, I realize our time is short. There's one other very important question I should ask. There's been a great deal of speculation that the MIM or the Greys have a specific interest in our genetic structure, and that people who are abducted, animals that are mutilated, and there is a lot of that going on. Are all of this is going on for something that has something to do with their genetic weakness? Is there anything to that?

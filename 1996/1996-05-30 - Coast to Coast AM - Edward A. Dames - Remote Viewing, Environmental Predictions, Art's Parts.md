@@ -187,6 +187,10 @@ They call it the Christian identity group or movement or whatever. I mean, the w
 [00:28:32] Caller 3 (Ali):  
 Well, think of it this way. Now you know, in Islam, we believe that the idea of man being a god, being god, or a son of god, or part of god.
 
+[00:28:41] Art Bell:  
+Mm-hmm.
+
+[00:28:42] Caller 3 (Ali):  
 You know, we don't believe in that, and we don't ascribe to it at all. Now, I think that part of that goes with that. If you have a man, one human person, who is maybe part of God, like maybe in a Trinity or the Son of God. Now that that being Jesus, peace be on Jesus, the Prophet Jesus. Now, if you look in churches, I mean, hanging on church walls all over the place, you see Jesus as the, you know, blue eyes, blond hair, white man.
 
 [00:29:16] Art Bell:  

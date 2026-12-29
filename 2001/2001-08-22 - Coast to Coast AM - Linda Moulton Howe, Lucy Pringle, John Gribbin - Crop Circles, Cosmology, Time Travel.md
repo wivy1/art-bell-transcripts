@@ -1590,13 +1590,25 @@ Okay, and that's all I had.
 All right, I appreciate the call, and of course, I still have the—I have all the Bugs information. Somewhere, where nobody else can get to it. I don't know. I don't know what I'm going to do about that, but I-I'm-I'm-I've been in rather deep contemplation about that for some time now. First-time caller line, you're on the air. Hello.
 
 [02:35:15] Caller 13 (Tiffany):  
-Hello. Hello. Hi.
+Hello.
 
 [02:35:16] Art Bell:  
-Hi. Hey.
+Hello.
 
-[02:35:18] Caller 13 (Tiffany):  
-Hey. This is so cool.
+[02:35:16] Caller 13 (Tiffany):  
+Hi.
+
+[02:35:17] Art Bell:  
+Hi.
+
+[02:35:17] Caller 13 (Tiffany):  
+Hey.
+
+[02:35:18] Art Bell:  
+Hey.
+
+[02:35:19] Caller 13 (Tiffany):  
+This is so cool.
 
 [02:35:20] Art Bell:  
 Where are you, and what's your name?
@@ -2067,7 +2079,13 @@ I've grown a lot listening to my program.
 And I think a lot of Americans probably feel the same way, and we do appreciate it. I'm hoping you're feeling better so that you can stay on the air forever.
 
 [02:48:53] Art Bell:  
-Oh well, thank you. There is no, of course, forever, but this amazing new drug that I'm taking, and it is amazing, has just apparently gone in there and reduced the swelling. That that doesn't mean that it reverses the damage, but it has reduced the swelling, and the net effect is I feel great again. And so that's why I'm here. But it was pretty awful, you know. I thought, well, I might never walk again, and at least not normally. And I might not ever be able to sit for periods or stand for periods, or you know, you imagine if you can imagine receiving that kind of news from a doctor. Pretty weird. West of the Rockies, you're on the air. Hello. Hello. Yes. You're going to have to yell at us, sir. You're not too loud.
+Oh well, thank you. There is no, of course, forever, but this amazing new drug that I'm taking, and it is amazing, has just apparently gone in there and reduced the swelling. That that doesn't mean that it reverses the damage, but it has reduced the swelling, and the net effect is I feel great again. And so that's why I'm here. But it was pretty awful, you know. I thought, well, I might never walk again, and at least not normally. And I might not ever be able to sit for periods or stand for periods, or you know, you imagine if you can imagine receiving that kind of news from a doctor. Pretty weird. West of the Rockies, you're on the air. Hello.
+
+[02:49:38] Caller 20:  
+Hello, yes.
+
+[02:49:39] Art Bell:  
+You're going to have to yell at us, sir. You're not too loud.
 
 [02:49:41] Caller 20:  
 Oh, I'm sorry. I'm sorry. Oh, yeah. It kind of looks like my cat of the face, like, like you said before, put the ears back and.
@@ -2217,7 +2235,13 @@ Yeah.
 Thanks. Thanks for your call, sir. All the way from Mexico. Once again, let me emphasize: wherever you are in the world, it would be nice to hear from Asia and Europe. I think we heard from Australia earlier. It's really cool. You hear from all over the world. First, go to `artbell.com` if you have not done so, and look at these photographs. Be interesting to get some reaction from around the rest of the world, wouldn't it? There's a gentleman in Mexico. Remember that 800 number; it's toll-free for you wherever you are in the world. I know people are afraid of that. “I'm not calling it. It's too expensive.” It won't cost you a penny. Costs my network a lot. So dial 800-893-0903. Get your country code first on my website, or just get hold of the AT&T operator and speak very kindly to her, and maybe she'll make the call for you. First-time caller line. You're on the air. Hello.
 
 [02:58:28] Caller 22 (Stan):  
-Hello, Art. Hi. Hi, Art. This is Stan.
+Hello, Art.
+
+[02:58:29] Art Bell:  
+Hi.
+
+[02:58:29] Caller 22 (Stan):  
+Hi, Art. This is Stan.
 
 [02:58:31] Art Bell:  
 Hello, Stan.

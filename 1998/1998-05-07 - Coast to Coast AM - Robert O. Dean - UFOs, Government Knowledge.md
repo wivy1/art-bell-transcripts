@@ -1370,7 +1370,13 @@ Oh sure.
 If they know what the content is going to be, they can do that.
 
 [01:26:19] Robert O. Dean:  
-Oh, they have. That's right. We think we have a pretty bad situation here, but the Official Secrets Act is even worse.
+Oh, they have.
+
+[01:26:21] Art Bell:  
+That's right, they have. That is correct.
+
+[01:26:22] Robert O. Dean:  
+We think we have a pretty bad situation here, but the Official Secrets Act is even worse.
 
 [01:26:27] Art Bell:  
 In America, generally, you are allowed to say anything you want to say, but then of course you are subject to being arrested and carted off after you say it. In Britain, if they think you're going to say it, they can stop it before you say it.
@@ -1427,10 +1433,16 @@ I'm well aware of it.
 And that really shook things up.
 
 [01:30:54] Art Bell:  
-They actually shut all
+They actually shut
 
 [01:30:55] Robert O. Dean:  
-The time in the Pentagon for about six weeks.
+Lights burned all the time in the Pentagon
+
+[01:30:56] Art Bell:  
+Yeah.
+
+[01:30:57] Robert O. Dean:  
+For about six weeks.
 
 [01:30:57] Art Bell:  
 They actually shut down a number of missiles.
@@ -1943,7 +1955,13 @@ I shall. But I think that we're close to something here as we discuss all of thi
 Well, I suspect he's probably a major player, whether he knows it or not. Now he may know it, just like Phillip Krapf now knows it.
 
 [02:13:34] Art Bell:  
-Yes, he may know it. Exactly. All right. Let's take some calls. First-time caller line. You're on the air with Robert O. Dean and Art Bell. Hi.
+Yes, he may know it.
+
+[02:13:35] Robert O. Dean:  
+Exactly.
+
+[02:13:36] Art Bell:  
+All right. Let's take some calls. First-time caller line. You're on the air with Robert O. Dean and Art Bell. Hi.
 
 [02:13:42] Caller 9:  
 Hi. How you doing?
@@ -3134,13 +3152,13 @@ Yeah, I know. You're back to vote fraud.
 James Collier.
 
 [03:25:47] Art Bell:  
-I know. You this look. We don't need to repeat the call we had the other night.
+I know. You this look. We don't need to repeat the call we had the other night. We did all this the other night.
 
-[03:25:51] Caller 17:  
-We did all this the other night. Well, you know, all it takes is an open mind and I have an open mind.
+[03:25:55] Caller 17:  
+Well, you know, all it takes is an open mind and things could change.
 
-[03:26:00] Art Bell:  
-I have an absolute open mind. And I,
+[03:25:59] Art Bell:  
+I have an open mind. I have an absolute open mind. And I,
 
 [03:26:02] Caller 17:  
 Do you see any reason that there should be a change or should be the way it is right now, and more people being turned off by voting, you know, to turned off against voting?

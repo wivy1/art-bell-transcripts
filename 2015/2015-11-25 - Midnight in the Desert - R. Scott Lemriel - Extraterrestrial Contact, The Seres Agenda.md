@@ -1775,10 +1775,16 @@ I don't even like Kool-Aid.
 Not how. I want a point in place.
 
 [02:11:34] Art Bell:  
-Yeah.
+Yeah, in other words-
 
 [02:11:35] Caller 6 (Scott):  
-In other words, enough of me sitting here. In other words, meditating. I want physical proof, like Art was saying.
+Enough of me sitting here.
+
+[02:11:37] R. Scott Lemriel:  
+In other words-
+
+[02:11:38] Caller 6 (Scott):  
+Meditating. I want physical proof, like Art was saying.
 
 [02:11:43] Art Bell:  
 And with that-

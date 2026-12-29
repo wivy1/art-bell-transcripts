@@ -717,10 +717,10 @@ Well, what do you say to the preachers then, who preach hellfire and brimstone a
 Well, they're not on my Christmas card list, and I'm not on theirs because I don't believe that you need an agent. You know, I believe you can actually cut a TV movie deal, which I didn't get book published without having an agent. I also believe you can perfect your soul without an agent. The theologians themselves, the priests, rabbis, and ministers, God bless them for what most of them want to do. I have no problem with most of them, but I do have a problem with the theory. The theory is you need them codependency to get to heaven, and I have a problem with that.
 
 [00:46:22] Art Bell:  
-Well, actually, I do too, and I actually agree with you. You don't need an agent. It can be done within yourself, without question. But you
+Well, actually, I do too, and I actually agree with you. You don't need an agent. It can be done within yourself, without question. No matter-
 
 [00:46:29] Bruce Goldberg:  
-Understand, if you don't have the agents, then you don't have the bureaucracy. Cannot be supported by the proverbial tax-free donations. And there's a self-interest mentality here. And that that that I think that I don't think people are are are are that stupid where they just don't realize that. I think it's in my definition of spiritual evolution.
+But you understand, if you don't have the agents, then you don't have the- The bureaucracy cannot be supported by the proverbial tax-free donations. And there's a self-interest mentality here. And that that that I think that I don't think people are are are are that stupid where they just don't realize that. I think it's in my definition of spiritual evolution.
 
 [00:46:46] Art Bell:  
 Doctor, doctor, that might be kind of an elitist position. There are a lot of people who need agents who need the help. And I tend not to in any way criticize them or put them down or even suggest they're a lower level of evolutionary scale.
@@ -1008,19 +1008,19 @@ Okay. See, and this, and this is, I'm assuming this never happened before you ha
 No.
 
 [00:56:21] Bruce Goldberg:  
-Okay. This is because when you had your out-of-body experience, what you were doing was actually raising your own quality of your soul's growth, and therefore you became a little bit more psychic. Have you been more psychic over the years now as far as like? Oh, I always was.
+Okay. This is because when you had your out-of-body experience, what you were doing was actually raising your own quality of your soul's growth, and therefore you became a little bit more psychic. Have you been more psychic over the years now as far as like intuition?
 
-[00:56:34] Caller 2:  
-I could tell my kids just what they'd already done.
+[00:56:33] Caller 2:  
+Oh, I always was. I could tell my kids just what they'd already done.
 
 [00:56:36] Bruce Goldberg:  
-Now, but this this more magnify itself after the out of the first out of body experience when you were 29. Yeah.
+Now, but this this more magnify itself after the out of the first out of body experience when you were 29?
 
 [00:56:41] Caller 2:  
-See,
+Yeah.
 
 [00:56:42] Bruce Goldberg:  
-So this this is an example of this wasn't exactly conscious dying, but it's on the road to it, where you're developing your psychic development, your spiritual growth, and what does your husband think about all this?
+See? So this this is an example of this wasn't exactly conscious dying, but it's on the road to it, where you're developing your psychic development, your spiritual growth, and what does your husband think about all this?
 
 [00:56:52] Caller 2:  
 Oh, he's been dead for 12 years.

@@ -1475,7 +1475,19 @@ That story came about because of the Barney Barnett testimonies offered from his
 The evidence from the diary, for example, that his wife kept, puts him outside of the realm of being plausible that he was directly involved. We don't believe there was an event on the Plains of San Agustin, and we believe that was a mistake, an inadvertent mistake, not a conscious mistake, made by the original investigators.
 
 [01:46:50] Art Bell:  
-All right, on the toll-free line, you're on the air with Kevin Randle, top of the evening. Hello. Hello there, sir. Yes. Yes, you're on the air. Where are you calling from?
+All right, on the toll-free line, you're on the air with Kevin Randle, top of the evening.
+
+[01:46:55] Caller 20:  
+Hello?
+
+[01:46:55] Art Bell:  
+Hello there, sir.
+
+[01:46:56] Caller 20:  
+Yes.
+
+[01:46:57] Art Bell:  
+Yes, you're on the air. Where are you calling from?
 
 [01:46:59] Caller 20:  
 I'm calling from Ellensburg, Washington.

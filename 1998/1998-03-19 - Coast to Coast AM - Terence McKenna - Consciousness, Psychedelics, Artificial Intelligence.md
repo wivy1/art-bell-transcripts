@@ -1417,7 +1417,13 @@ I'm from Silver City, New Mexico.
 Okay.
 
 [03:46:56] Caller 9:  
-And Terence and Art, good morning. Good morning. We spent some time together down in Catemaco about five years ago at the entheogenic botanical conference. I was the clinical herbalist down there.
+And Terence and Art, good morning. And-
+
+[03:47:00] Terence McKenna:  
+Good morning.
+
+[03:47:02] Caller 9:  
+We spent some time together down in Catemaco about five years ago at the entheogenic botanical conference. I was the clinical herbalist down there.
 
 [03:47:12] Terence McKenna:  
 Yes, that was a wonderful time in the rainforest of Catemaco. I'm glad you're still trucking,

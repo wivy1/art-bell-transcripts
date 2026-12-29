@@ -274,7 +274,7 @@ Got a scenario about the swine flu. Let's say there's countries in the world tha
 Well, I wouldn't put it past a government to do such a thing, but I would think that there'd be very little point. I mean, I don't know what kind of wild life you lead, but why would the government want to track you?
 
 [00:38:40] Caller 6:  
-I don't live a wild life whatsoever. It's just being able to be free and just having. Wouldn't want to have that kind of power ever. So I appreciate it.
+I don't live a wild life whatsoever. It's just being able to be free and just having. Just wouldn't want someone to have that kind of power over me. So I appreciate it, sir. You have a great day.
 
 [00:38:52] Art Bell:  
 Listen, this hour is ending. Right, you have a great day too. Thank you very much. And would I put it past the government to do? No, I wouldn't. Not if they had a good, solid reason in their estimation. But I'd rip mine out. We'll be right back.

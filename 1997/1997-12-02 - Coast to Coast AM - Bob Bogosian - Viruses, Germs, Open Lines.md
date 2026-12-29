@@ -620,7 +620,7 @@ Yeah, but you're still thinking I burned you, and I didn't.
 Well, you're still accepting guilt when maybe it wasn't just you.
 
 [00:37:27] Caller 9 (Cathy):  
-Okay. Well, your other comment sound that way, and anyway, it's. I really like you, and it's important to me. But you don't think that about me.
+Okay. Well, your other comment made it sound that way, and anyway, it's. I really like you, and it's important to me. But you don't think that about me.
 
 [00:37:39] Art Bell:  
 I don't think that about you.

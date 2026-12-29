@@ -286,7 +286,13 @@ Yeah, well, you know, the physics of being an astronaut on Mars is well establis
 All right. Well, there is this thing going around. I'm sure you've heard about it with people volunteering to take a one-way trip to Mars. Now, this is not exactly a NASA mission we're talking about here. If you could address those people, what would you tell them before they left?
 
 [00:35:27] Michio Kaku:  
-Well, I tell people that I personally would not want to be an astronaut to go into outer space. I'm not that brave. That 1% of the time, your rocket will probably blow up. In fact, the two shuttles blew up on schedule, more or less. 1% of the time they blew up. We had approximately 200 missions. We had two fatal accidents involving 14 astronauts. So yeah, we have to worry about that. And then of course, the journey to Mars would take upwards of a year. Coming back would be another year.
+Well, I tell people that I personally would not want to be an astronaut to go into outer space. I'm not that brave. That 1% of the time, your rocket will probably blow up. In fact, the two shuttles blew up on schedule, more or less.
+
+[00:35:42] Art Bell:  
+Right.
+
+[00:35:43] Michio Kaku:  
+1% of the time they blew up. We had approximately 200 missions. We had two fatal accidents involving 14 astronauts. So yeah, we have to worry about that. And then of course, the journey to Mars would take upwards of a year. Coming back would be another year.
 
 [00:35:59] Art Bell:  
 There's no coming back. This is a one-way mission. They're going to go and they're going to colonize what they can of Mars with no hope of returning.
@@ -352,7 +358,19 @@ Another thing-
 I'm sorry. There is something else I just heard that scientists had just confirmed the ability of some people to do what's called lucid dreaming.
 
 [00:44:35] Michio Kaku:  
-That's right. Yeah, this is very interesting. Lucid dreaming was once considered to be Buddhist nonsense and psychobabble, and there are books about how to train yourself to control your dreams while you are dreaming. But we now prove that it's actually possible. This was done at Max Planck Institute in Germany, where they took a lucid dreamer who claims to be able to control the dream. They put him on an MRI scan, and they were able to communicate with him, and he was able to control the direction of his dream as he was dreaming, and they verified that with the MRI machine. So lucid dreaming is real. You can actually learn, reading these old Buddhist texts, how to control the direction of your dream. This is not fiction anymore.
+That's right. Yeah, this is very interesting. Lucid dreaming was once considered to be Buddhist nonsense and psychobabble.
+
+[00:44:42] Art Bell:  
+Mm-hmm.
+
+[00:44:43] Michio Kaku:  
+And there are books about how to train yourself to control your dreams while you are dreaming.
+
+[00:44:48] Art Bell:  
+Right.
+
+[00:44:49] Michio Kaku:  
+But we now prove that it's actually possible. This was done at Max Planck Institute in Germany, where they took a lucid dreamer who claims to be able to control the dream. They put him on an MRI scan, and they were able to communicate with him, and he was able to control the direction of his dream as he was dreaming, and they verified that with the MRI machine. So lucid dreaming is real. You can actually learn, reading these old Buddhist texts, how to control the direction of your dream. This is not fiction anymore.
 
 [00:45:22] Art Bell:  
 So in other words, sometimes things that scientists think are woo-woo things and just silly occasionally turn out to be real.

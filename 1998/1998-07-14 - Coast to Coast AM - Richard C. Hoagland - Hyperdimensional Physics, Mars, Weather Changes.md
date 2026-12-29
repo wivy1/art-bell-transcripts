@@ -437,7 +437,13 @@ Very slowly,
 Or very very slowly. A characteristic signature of the hyperdimensional model is very short-term changes, because this stuff is not normal thermodynamics. It is a it's changes in the way heat is actually exchanged between atoms and weather systems and volcanoes and the mantle of the earth and the surface and processes that that are explainable by long-term processes don't apply to these processes. So the prediction is you're going to see a lot of very rapid changes in all kinds of things that are unprecedented, because the long-term model, our model says we're entering into a period in the whole life cycle of the solar system where things are going to get a lot more interesting, a lot more chaotic, a lot more changeable, and the short-term effects will be weather hot, cold, changes in jet streams, changes in weather patterns, changes in everything.
 
 [00:36:26] Art Bell:  
-Do you have any sense of timelines? I mean, we are mortal beings, and I'm used to the thought that these changes are you know occur over millions of years, not a couple of years.
+Do you have any sense of timelines? I mean, we are mortal beings,
+
+[00:36:31] Richard C. Hoagland:  
+Yep.
+
+[00:36:31] Art Bell:  
+and I'm used to the thought that these changes are you know occur over millions of years, not a couple of years.
 
 [00:36:41] Richard C. Hoagland:  
 Okay, let me give you some specific data that's not in the paper because if I put everything we know in the paper, it would have been a book.
@@ -865,7 +871,13 @@ The reason that light bulbs shine is because of resistance in the wire.
 Gotcha.
 
 [01:01:54] Richard C. Hoagland:  
-The energy is going through the wire. It's being blocked. It's suffering collisions, resistance, and the energy of flow is being transformed into randomness, energy of heat,
+The energy is going through the wire. It's being blocked.
+
+[01:01:57] Art Bell:  
+Mm-hmm.
+
+[01:01:58] Richard C. Hoagland:  
+It's suffering collisions, resistance, and the energy of flow is being transformed into randomness, energy of heat,
 
 [01:02:08] Art Bell:  
 Right,
@@ -889,7 +901,13 @@ To create cyclones. Yep. Tom Bearden, by the way, on our next appearance, I woul
 Right?
 
 [01:03:48] Richard C. Hoagland:  
-Is if they have control of this hyperdimensional technology, which may be known to other people as Tesla technology, because the name Nikola Tesla must factor very heavily in the discussion of how do you convert from theory to a practical engineering do important things.
+Is if they have control of this hyperdimensional technology, which may be known to other people as Tesla technology,
+
+[01:03:57] Art Bell:  
+Uh-huh.
+
+[01:03:57] Richard C. Hoagland:  
+because the name Nikola Tesla must factor very heavily in the discussion of how do you convert from theory to a practical engineering do important things.
 
 [01:04:09] Art Bell:  
 All right. So this could slowly be built to literally a planetary scale.
@@ -1319,10 +1337,16 @@ Okay. Now you got a problem, because in order to have floods and rivers and all 
 Correct.
 
 [01:28:15] Richard C. Hoagland:  
-How do you get a warmer Mars if Mars has always been exactly as far from the sun as it is now? Which, for the sake of argument, we can definitely assume.
+How do you get a warmer Mars if Mars has always been exactly as far from the sun as it is now?
+
+[01:28:22] Art Bell:  
+Mm-hmm.
+
+[01:28:22] Richard C. Hoagland:  
+Which, for the sake of argument, we can definitely assume. Okay?
 
 [01:28:24] Art Bell:  
-Okay. Well, let me take a stab at it. That won't necessarily meet up with your hyperdimensional physics, but the warmth of a planet is to some degree determined by the density of its atmosphere.
+Well, let me take a stab at it. That won't necessarily meet up with your hyperdimensional physics, but the warmth of a planet is to some degree determined by the density of its atmosphere.
 
 [01:28:41] Richard C. Hoagland:  
 Very good,
@@ -2196,7 +2220,13 @@ Yep.
 We are down line from the Phoenix Lights a long way now. What do we know?
 
 [02:09:38] Richard C. Hoagland:  
-Well, we know that something physical appeared to tens of thousands of people. Linda's had a lot of interviews. I've talked at great length with Dilettoso and Mike Tanner and other folks. We know they were not flares, all right. We now have an astronomer who was the former scientist. He was kind of my equivalent at CNN, who went to Phoenix, conducted his own investigation, and has come to an independent conclusion of any of us that in fact there was something real, physical in the skies over Phoenix, and it was obviously operating on some kind of physics that is not currently known. Now, was it ours or was it theirs? There is evidence in both directions, and one of the things I'm going to present at the dinner on Monday night, the 20th, is evidence that that Washington was in the loop, and there was a lot of phone calls and a lot of reaction to whatever took place over Phoenix. We have had a number of people over the years are breaking cover, and kind of revealing things that they probably shouldn't.
+Well, we know that something physical appeared to tens of thousands of people. Linda's had a lot of interviews. I've talked at great length with Dilettoso and Mike Tanner and other folks. We know they were not flares, all right. We now have an astronomer who was the former scientist. He was kind of my equivalent at CNN, who went to Phoenix, conducted his own investigation, and has come to an independent conclusion of any of us that in fact there was something real, physical in the skies over Phoenix, and it was obviously operating on some kind of physics that is not currently known. Now, was it ours or was it theirs?
+
+[02:10:21] Art Bell:  
+Mm-hmm.
+
+[02:10:22] Richard C. Hoagland:  
+There is evidence in both directions, and one of the things I'm going to present at the dinner on Monday night, the 20th, is evidence that that Washington was in the loop, and there was a lot of phone calls and a lot of reaction to whatever took place over Phoenix. We have had a number of people over the years are breaking cover, and kind of revealing things that they probably shouldn't.
 
 [02:10:45] Art Bell:  
 Right.

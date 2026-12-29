@@ -3947,10 +3947,10 @@ Yes, Curtis.
 What's up? Oh man, there's so much to talk about tonight. In between the break, our local news just reported that they found a baby in a trash can in Chula Vista about an hour ago. That's something. Another one. I don't know what the mother would think when she does that and she just walk away and hear it crying.
 
 [03:18:58] Art Bell:  
-I don't know. It's unimaginable.
+I don't know. It's unimaginable. Um.
 
 [03:19:01] Caller 42 (Curtis):  
-[unclear] hear-
+Nice to hear-
 
 [03:19:02] Art Bell:  
 I, you know, it's unimaginable. I mean, way unimaginable, and yet it's going on today. So I don't know what to tell you about that. It's a head. You know, I shake my head.

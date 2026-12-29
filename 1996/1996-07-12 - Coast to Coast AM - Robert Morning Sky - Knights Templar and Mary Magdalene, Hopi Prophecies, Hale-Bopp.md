@@ -173,10 +173,10 @@ Exactly. I had already done some research on these individuals and had sent this
 All right, hold it, hold it right there, Robert. We're at the top of the hour. Relax. We'll be back to you. My guest is Robert Morning Sky. Back now to Robert Morning Sky. Robert, all right. We are we've been talking about the Templar Knights, which I understand has some connection, loose or otherwise, some say to the Freemasons. Is that correct?
 
 [00:19:54] Robert Morning Sky:  
-Yes, sir. That's
+Yes, sir. That's correct.
 
 [00:19:55] Art Bell:  
-Correct. All right. And you mentioned the fact that they came to believe that Jesus did not die on the cross. So it's easy to understand why the Christian world would be out head hunting, more or less.
+Mm-hmm. All right. And you mentioned the fact that they came to believe that Jesus did not die on the cross. So it's easy to understand why the Christian world would be out head hunting, more or less.
 
 [00:20:11] Robert Morning Sky:  
 Right.
@@ -910,7 +910,13 @@ Well, perhaps you know I can be labeled so insane that they'll leave me alone. M
 Well, you're going to have to sound vocally a little crazier to achieve that, Robert. First-time caller line. You're on the air with Robert Morning Sky.
 
 [01:18:10] Caller 10:  
-Oh, good morning, gentlemen. Good morning. A comment and a question.
+Oh, good morning, gentlemen.
+
+[01:18:11] Art Bell:  
+Good morning.
+
+[01:18:11] Caller 10:  
+I have a comment and a question.
 
 [01:18:14] Art Bell:  
 All right, where are you?
@@ -928,7 +934,7 @@ California. Yeah.
 Yes, sir.
 
 [01:18:17] Caller 10:  
-Okay. I just got done reading a book called The Prophesies of the Wise Men of Zion. Now, a lot of stuff in that book agrees with what your guest is saying. For example, that the Antichrist will show up. Actually, they're not. It's not called an Antichrist. He's called the Messiah. Okay. And he's supposedly from the lineage of David, King David. Has your guest read the book? Does he have a comment on the book?
+Okay. I just got done reading a book called The Protocols of the Wise Men of Zion. Now, a lot of stuff in that book agrees with what your guest is saying. For example, that the Antichrist will show up. Actually, they're not. It's not called an Antichrist. He's called the Messiah. Okay. And he's supposedly from the lineage of David, King David. Has your guest read the book? Does he have a comment on the book?
 
 [01:18:44] Art Bell:  
 All right. I want everybody to note before Robert responds that the hum that you hear is typical of a portable phone that is lousy.

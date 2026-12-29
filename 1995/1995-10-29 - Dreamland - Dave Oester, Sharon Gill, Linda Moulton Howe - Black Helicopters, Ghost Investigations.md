@@ -1442,6 +1442,9 @@ No, actually they didn't. And we do have pictures in the book of the people who 
 [01:37:00] Caller 6:  
 We did see those pictures in the book. Yes.
 
+[01:37:02] Sharon Gill:  
+Did you?
+
 [01:37:03] Dave Oester:  
 And that story in there about having a little child's voice respond back to my question if whether my daughter was down in the basement.
 

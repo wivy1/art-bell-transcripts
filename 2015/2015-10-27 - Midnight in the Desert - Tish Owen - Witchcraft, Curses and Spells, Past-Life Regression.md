@@ -242,7 +242,13 @@ It's real.
 Oh yeah, it's real. Now, answer. Try to answer this one for me, Tish. Do you think it matters or makes a difference if there is one mind projecting strong intent about something, or there are millions of minds projecting the same intent at the same time? Is one force greater than the other?
 
 [00:22:26] Tish Owen:  
-Yes, because there's strength in numbers. I believe. I feel like there is, and on a small scale, talking about the weather because we have a festival that we do in May. And in May, in Tennessee, you can have anything. You can have straight line winds. You can have tornadoes. You can have beautiful sunny 80 degrees. You can freeze to death. I mean, it runs the gamut. But what you would prefer not to have is the kind of rain that we sometimes get. And so, if you put a bunch of people with the same mindset, and they have to have the same exact same idea, or it works much better if they do, of moving this storm, just gently moving it, so that it would split around us, and it did. Not just once. We've been doing the Pagan Unity Festival for 18, coming up on 19 years, and we've done it many times.
+Yes, because there's strength in numbers. I believe. I feel like there is, and on a small scale, talking about the weather because we have a festival that we do in May. And in May, in Tennessee, you can have anything. You can have straight line winds. You can have tornadoes. You can have beautiful sunny 80 degrees.
+
+[00:22:45] Art Bell:  
+Sure.
+
+[00:22:45] Tish Owen:  
+You can freeze to death. I mean, it runs the gamut. But what you would prefer not to have is the kind of rain that we sometimes get. And so, if you put a bunch of people with the same mindset, and they have to have the same exact same idea, or it works much better if they do, of moving this storm, just gently moving it, so that it would split around us, and it did. Not just once. We've been doing the Pagan Unity Festival for 18, coming up on 19 years, and we've done it many times.
 
 [00:23:22] Art Bell:  
 You know, though here's my
@@ -717,7 +723,19 @@ All of that said, Tish, you do believe in the right of religious freedom.
 I do.
 
 [00:43:17] Art Bell:  
-So much so that you cast spells about it, right? So wouldn't that and couldn't that and shouldn't that include the right to worship the devil if you want to?
+So much so that you-
+
+[00:43:18] Tish Owen:  
+I better.
+
+[00:43:18] Art Bell:  
+You cast spells about it, right?
+
+[00:43:21] Tish Owen:  
+Mm-hmm.
+
+[00:43:21] Art Bell:  
+So wouldn't that and couldn't that and shouldn't that include the right to worship the devil if you want to?
 
 [00:43:27] Tish Owen:  
 Hey, I don't have a problem. You know what? If that's what you want to do. Do. But when I was 15 years old, my father, who was a good practicing Catholic, told me there wasn't the devil, and I believed him, and I still do. But if you want to worship the devil, if you want to worship a toaster, or a you know a Kelvinator refrigerator, for by all means, have at it.
@@ -1529,7 +1547,16 @@ It's all the same thing.
 They're Baptists who want action.
 
 [01:29:52] Tish Owen:  
-That's right, and they want it right now, and they haven't got time to wait. So you know, yes. So do other people who are not pagans do spells. Yeah, they absolutely do.
+That's right, and they want it right now, and they haven't got time to wait. So you know, yes. So do other people who are not pagans do spells?
+
+[01:30:02] Art Bell:  
+Yes.
+
+[01:30:02] Tish Owen:  
+Yeah, they absolutely do.
+
+[01:30:03] Art Bell:  
+They do.
 
 [01:30:04] Art Bell:  
 All right, so then you're not above if somebody comes to you and tells you, I don't know, what kind of story? You know, some sad, scary story that puts you on their side, and they want a spell to cause somebody else great grief. You're not beyond telling them how to do it.
@@ -1736,7 +1763,13 @@ Yes.
 It's a pleasure, mate. I just want to let you know that I'm just up in a village in Canada here, and I wanted to test whether or not she'd be good to be the resident bell witch. Got myself a bit of a problem here. My girlfriend's a bit of a witch herself. She's an ornithomancer. Fortunately, she's in the other hamlet doing a divination. So, Miss, I have a question for you. My cow's a wheezing. She won't rise from the barn floor. Pus is streaming from her snout. She's the last cow we have in the old hamlet. Winter's coming soon. If we don't have the milk, we're good as dead. Tell me what can I mix together to help the cow? She won't rise from the barn floor.
 
 [01:36:36] Tish Owen:  
-You need cow's milk, and you need honey, and you need to mix it up and give it to her warm.
+You need cow's milk, and you need honey,
+
+[01:36:43] Art Bell:  
+Really?
+
+[01:36:43] Tish Owen:  
+and you need to mix it up and give it to her warm.
 
 [01:36:45] Art Bell:  
 Really,

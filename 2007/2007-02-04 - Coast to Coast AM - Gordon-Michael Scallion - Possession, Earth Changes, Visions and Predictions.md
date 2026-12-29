@@ -878,7 +878,19 @@ You know, there, you know, there are countries that I have been to as well. Like
 Right.
 
 [01:30:32] Gordon-Michael Scallion:  
-And they're loving, and you know, by our standards, we say they're poor, but they don't understand poor at all. I mean,
+And they're loving, and you know, by our standards, we say they're poor,
+
+[01:30:38] Art Bell:  
+Oh, yes.
+
+[01:30:39] Gordon-Michael Scallion:  
+but they don't understand poor
+
+[01:30:40] Art Bell:  
+No.
+
+[01:30:40] Gordon-Michael Scallion:  
+at all. I mean,
 
 [01:30:42] Art Bell:  
 No, they don't.

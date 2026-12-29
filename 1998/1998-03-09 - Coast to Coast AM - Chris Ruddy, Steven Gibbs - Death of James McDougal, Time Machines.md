@@ -1241,7 +1241,13 @@ I can't even remember how I found out about your first time. Beyond
 Well, you know, those are. That's what miracles are made of, I guess.
 
 [01:13:15] Art Bell:  
-Maybe. Ah, but obviously you were producing these for at least a decade before I had you on the air. Yeah. Maybe more. So, how were you getting the word out then?
+Maybe. Ah, but obviously you were producing these for at least a decade before I had you on the air.
+
+[01:13:21] Steven Gibbs:  
+Yeah.
+
+[01:13:21] Art Bell:  
+Maybe, maybe more. So, how were you getting the word out then?
 
 [01:13:25] Steven Gibbs:  
 Oh, I was basically advertising through different sources. There was a company up in Idaho that was distributing. Well, he's still distributing my information. I don't want to say who it is for certain, as that could also get me into trouble. But, and he was saying to me one day, you know, it'd be a great idea if you'd start your own business in this area, and you know, by putting ads in different magazines. And so I started things up, and it finally took off.
@@ -2024,16 +2030,22 @@ Ah, very, very good question. And do you advise people to do that?
 Yeah, you could, but it might. There is a danger of meeting your counterparts in other parallel universes. The reason for that is you can easily fuse into them, which would account for the split personality traits that are present in some people.
 
 [01:56:23] Art Bell:  
-Terrible! That's nothing you would want to do. Fusing with yourself. First-time caller line. You're on the air with Steven Gibbs. Hello. Hi.
+Terrible! That's nothing you would want to do. Fusing with yourself. First-time caller line. You're on the air with Steven Gibbs. Hello.
 
 [01:56:29] Caller 6 (Matt):  
-Hi. Hi. My name is Matt, and I'm calling from Omaha.
+Hi.
+
+[01:56:30] Art Bell:  
+Hi.
+
+[01:56:30] Caller 6 (Matt):  
+Hi. My name is Matt, and I'm calling from Omaha.
 
 [01:56:33] Art Bell:  
-Hello, Matt. Hi.
+Hello, Matt.
 
-[01:56:35] Caller 6 (Matt):  
-I can't believe I actually made it through. I'm sitting here dumbfounded. I've tried to call once or twice in the past, just constant busy signal and got.
+[01:56:34] Caller 6 (Matt):  
+Hi. I can't believe I actually made it through. I'm sitting here dumbfounded. I've tried to call once or twice in the past, just constant busy signal and got.
 
 [01:56:40] Art Bell:  
 Well, you're on, so there's not a lot of time here.

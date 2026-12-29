@@ -1154,7 +1154,13 @@ Well, Jon, I'm afraid we're just having a rather pointless argument because you'
 No, I'm not.
 
 [01:05:55] Josh Grindlay:  
-Well, you haven't done any of these measurements. You haven't gone out and you know done the simple tabletop experiments I was talking about, which tell us that the physics is all something we understand. And what you're proposing, beginning with your model for the sun, which is the most fantastic thing that is has nothing whatsoever to do with physics. Magnetic anomalies producing the enormous luminosity of the sun that is keeping us all warm and you know alive.
+Well, you haven't done any of these measurements. You haven't gone out and you know done the simple tabletop experiments I was talking about, which tell us that the physics
+
+[01:06:03] Jon the Morgile:  
+Oh, I can- I can tell you about it. So, okay.
+
+[01:06:05] Josh Grindlay:  
+is all something we understand. And what you're proposing, beginning with your model for the sun, which is the most fantastic thing that is has nothing whatsoever to do with physics. Magnetic anomalies producing the enormous luminosity of the sun that is keeping us all warm and you know alive.
 
 [01:06:26] Jon the Morgile:  
 Well, the celestial bodies are
@@ -2342,7 +2348,13 @@ Right. Right.
 That still is grabbing me a little bit, but the amount of stuff that has to be fake and wrong, for it to be true. I mean, the sun 3,000 miles away, really?
 
 [02:21:52] Caller 12 (Steve):  
-No, no, exactly. Yeah, yeah, I know it's not possible, but there's just some things that are really that you scratch your head. Yeah, it would be nice if you do an another show about this flat Earth thing, and it's good to hear you back on the air. I don't want to waste anybody's time with a more important call than mine.
+No, no, exactly. Yeah, yeah, I know it's not possible, but there's just some things that are really that you scratch your head.
+
+[02:22:01] Art Bell:  
+Well, you do.
+
+[02:22:03] Caller 12 (Steve):  
+Yeah, it would be nice if you do another show about this flat Earth thing, and it's good to hear you back on the air. I don't want to waste anybody's time with a more important call than mine.
 
 [02:22:14] Art Bell:  
 All right. Well, just out of curiosity, though, if you don't mind, how did you hear about us? And why are you in Germany?

@@ -1678,7 +1678,13 @@ Well, a lot of them do. They get bored. They get sloppy. They back into the Unit
 Right.
 
 [01:53:22] Edmund Pankau:  
-Was living in Mexico, and he would talk to his spouse and everything else. And the government put what's called a pen register on the phone, which told them not what his phone calls said, but what calls were incoming and outgoing from his wife's calls. So just before Christmas, they saw some telephone activity saying, "Okay, Mom is going to go meet him somewhere." So the government followed her, and she left Seattle, drove down to a border town across from Tijuana, Mexico, and when he came across the border to see her, instead of her going across to see him, they introduced him to the ghost of Christmas Past, and you know all his best laid plans all went to hell because he broke the rules.
+Was living in Mexico, and he would talk to his spouse and everything else. And the government put what's called a pen register on the phone, which told them not what his phone calls said, but what calls were incoming and outgoing from his wife's calls. So just before Christmas, they saw some telephone activity saying, "Okay, Mom is going to go meet him somewhere." So the government followed her, and she left Seattle, drove down to a border town across from Tijuana, Mexico,
+
+[01:53:56] Art Bell:  
+Right.
+
+[01:53:56] Edmund Pankau:  
+and when he came across the border to see her, instead of her going across to see him, they introduced him to the ghost of Christmas Past, and you know all his best laid plans all went to hell because he broke the rules.
 
 [01:54:13] Art Bell:  
 But if you follow the rules, if you follow the plan, if you've read your book, and you followed it, then you're going to have a whole new life, many times better than the life you have right now.
@@ -2176,7 +2182,13 @@ Well, you know, the thing is, this negative connotation it all comes back from t
 Okay, I remember he was talking about people sending their passports home. In other words, that's it. I'm done with you United States.
 
 [02:27:09] Edmund Pankau:  
-I'm out of here. I don't want to play the game no more. Well, people have been doing this for years, particularly the entertainers and rock stars. Rather than pay Britain's 50% tax rate, they went next door to Ireland and paid no taxes. So the Rolling Stones, the Beatles, all of these groups, they gave up their British citizenship and said, you know, I'm now an Irish citizen. Forget my taxes. Do not deduct. Do not pass Go. Do not collect $200.
+I'm out of here. I don't want to play the game no more. Well, people have been doing this for years, particularly the entertainers and rock stars. Rather than pay Britain's 50% tax rate,
+
+[02:27:22] Art Bell:  
+Right.
+
+[02:27:22] Edmund Pankau:  
+they went next door to Ireland and paid no taxes. So the Rolling Stones, the Beatles, all of these groups, they gave up their British citizenship and said, you know, I'm now an Irish citizen. Forget my taxes. Do not deduct. Do not pass Go. Do not collect $200.
 
 [02:27:41] Art Bell:  
 What is that doing to, for example, Britain, where you mentioned they've got a 50% tax rate or worse, probably when you add it all up? What does that do when all the best, the brightest, who are also probably the most affluent, not as an absolute rule, but as a general rule, when they flee?
@@ -2944,7 +2956,13 @@ Canadians.
 Yeah, Canadians. I was about to say that.
 
 [03:13:58] Caller 21 (Darrell):  
-Yeah, the resort that we stayed at was owned by Germans and Canadians, and it was a beautiful place. Another thing I like about it there is the beaches are all public land.
+Yeah, the resort that we stayed at was owned by Germans and Canadians,
+
+[03:14:04] Edmund Pankau:  
+Mm-hmm.
+
+[03:14:05] Caller 21 (Darrell):  
+and it was a beautiful place. Another thing I like about it there is the beaches are all public land.
 
 [03:14:11] Edmund Pankau:  
 Right.

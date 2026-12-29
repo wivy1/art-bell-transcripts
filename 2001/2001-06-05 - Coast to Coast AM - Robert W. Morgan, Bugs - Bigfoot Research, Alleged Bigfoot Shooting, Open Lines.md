@@ -925,7 +925,13 @@ He's right on the nose.
 Thank you, Robert. I appreciate that fact.
 
 [01:12:11] Art Bell:  
-Have you ever seen, Bugs, any of the Bigfoot photos, like the Patterson film, any of those that exist? You haven't.
+Have you ever seen, Bugs, any of the Bigfoot photos, like the Patterson film, any of those that exist?
+
+[01:12:18] Bugs:  
+No. No, I have not, Art.
+
+[01:12:19] Art Bell:  
+You haven't.
 
 [01:12:20] Bugs:  
 No.

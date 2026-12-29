@@ -2237,7 +2237,13 @@ Apparently not, not even in vogue anymore.
 No, first of all, you have to have a fairly large arsenal to carry around with you because the first thing you have to do is kill the perpetrators so they can't sue you. Then you have to kill the witnesses so they can't finger you. Then you have to make sure there aren't any TV people around. It's not as easy as it used to be.
 
 [02:25:48] Art Bell:  
-Well, you're exactly right. Unfortunately, that little cynical presentation, but the truth of the matter is that there is a step from that, or in other words, not participating, not jumping into the middle of it, but gee whiz, folks, to cheering and chanting for someone to kill themselves now, please. Yeah,
+Well, you're exactly right.
+
+[02:25:50] Caller 31 (OJ):  
+Unfortunately, that's true.
+
+[02:25:51] Art Bell:  
+A little cynical presentation, but the truth of the matter is that there is a step from that, or in other words, not participating, not jumping into the middle of it, but gee whiz, folks, to cheering and chanting for someone to kill themselves now, please. Yeah,
 
 [02:26:10] Caller 31 (OJ):  
 I tell you, I'm going to do the right thing no matter what it costs. But I hope it doesn't present itself to me. I'm too young to go to jail. Art, thank you for being there.

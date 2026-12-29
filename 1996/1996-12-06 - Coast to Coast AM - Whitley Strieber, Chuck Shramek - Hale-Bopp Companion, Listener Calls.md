@@ -289,10 +289,10 @@ So it's getting to the point where we've got photographs from at least half a do
 Some kind of sane response from the astronomical community, rather than what we've gotten so far, which is is not been adequate.
 
 [00:13:30] Chuck Shramek:  
-I think combined. You know, in my mind, the other major factor. I smelled a cover-up before any of this started, and was wondering and wondering aloud, where are the good pictures?
+I think combined. You know, in my mind, the other major factor. I smelled a cover-up before any of this started, and was wondering and wondering aloud, where are the good pictures? And even a Hubble picture.
 
 [00:13:42] Whitley Strieber:  
-And even for example, the Hubble has imaged this a number of times. They're supposed to have imaged it in 1996, but practically nothing has been released.
+Yeah, well, for example, the Hubble has imaged this a number of times. They're supposed to have imaged it in 1996, but practically nothing has been released.
 
 [00:13:50] Art Bell:  
 Actually, I think nothing since what October, Chuck.
@@ -1168,7 +1168,13 @@ I'd just like to touch on a point. The astronomer you guys are talking about tha
 Hopefully.
 
 [01:15:35] Caller 16:  
-If something were to happen that his career be discredited, or you know what, you know, you understand what I'm saying? Yeah, sure. Don't you think? Come April, when this thing is passing, that it's going to be so huge, everyone's just going to look up the night sky and there it is?
+If something were to happen that his career be discredited, or you know what, you know, you understand what I'm saying?
+
+[01:15:42] Whitley Strieber:  
+Yeah, sure.
+
+[01:15:43] Caller 16:  
+Um, don't you think, Come April, when this thing is passing, that it's going to be so huge, everyone's just going to look up the night sky and there it is?
 
 [01:15:51] Whitley Strieber:  
 Well-

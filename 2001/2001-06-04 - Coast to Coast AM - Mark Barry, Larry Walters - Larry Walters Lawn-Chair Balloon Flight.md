@@ -530,8 +530,8 @@ I'm talking with a 5-watt portable CB handheld unit. Over.
 [00:30:09] Ron Richland (recording):  
 Breaking into conversation, this is KRR 91405, ground control of, [unclear: craft], of- Am I being copied, over?
 
-[00:30:25] Unknown Speaker 1 (recording):  
-What airport did you depart from?
+[00:30:21] Unknown Speaker 1 (recording):  
+What's the airport of your departure or the point that you launched from, sir?
 
 [00:30:27] Larry Walters (recording):  
 The closest airport would be... [unclear] Torrance would be the closest. Torrance Airport would be closest from my departure.

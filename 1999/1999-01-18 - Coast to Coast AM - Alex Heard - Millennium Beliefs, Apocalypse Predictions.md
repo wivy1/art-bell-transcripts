@@ -643,7 +643,13 @@ Right.
 But do so in a very undercover way, immortals, if you will.
 
 [00:30:40] Alex Heard:  
-Mm-hmm. That I didn't run into. No. I do- I met several people who are in this sort of strange period where they believe these things will happen someday, but they're obviously not available yet. So they're doing all these things that people think they can do now to increase their longevity enough so that they might hang on until these scientific miracles occur. That means things like injecting DHEA and human growth hormone.
+Mm-hmm. That I didn't run into.
+
+[00:30:44] Art Bell:  
+No? I do.
+
+[00:30:44] Alex Heard:  
+But I met several people who are in this sort of strange period where they believe these things will happen someday, but they're obviously not available yet. So they're doing all these things that people think they can do now to increase their longevity enough so that they might hang on until these scientific miracles occur. That means things like injecting DHEA and human growth hormone.
 
 [00:31:10] Art Bell:  
 Yep.
@@ -1016,7 +1022,13 @@ Really?
 People don't give Kansas enough respect.
 
 [00:51:25] Art Bell:  
-Well, it's a really neat place. Actually, it's a really neat place, particularly if you like violent weather, and I like violent weather.
+Well, it's a neat pla-
+
+[00:51:25] Alex Heard:  
+It's a- 'cause they've driven through it.
+
+[00:51:27] Art Bell:  
+Actually, it's a really neat place, particularly if you like violent weather, and I like violent weather.
 
 [00:51:33] Alex Heard:  
 Yeah, they do have that.
@@ -1628,7 +1640,13 @@ Ah, yes.
 But Savage is an interesting guy, in based in Colorado who wrote this much more grandiose tract about not just colonizing the oceans, but you know, low orbit and then the moon.
 
 [01:20:28] Art Bell:  
-Oh, you mean living in space? All right, hold on, we've got a break here at the top of the hour. We'll be right back and open phone lines.
+Oh, you mean living in space?
+
+[01:20:30] Alex Heard:  
+Right.
+
+[01:20:30] Art Bell:  
+All right, hold on, we've got a break here at the top of the hour. We'll be right back and open phone lines.
 
 [01:21:19] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -2585,10 +2603,10 @@ It's up there. The Masons are blamed for a lot more things than they've had time
 I always thought they went around generally and did pretty good deeds.
 
 [02:07:06] Alex Heard:  
-Yeah, and then they
+Yeah, and then they have-
 
 [02:07:07] Art Bell:  
-Have somehow they got this rep for being some terrible secret society orchestrating everything behind our backs.
+And somehow they got this rep for being some terrible secret society orchestrating everything behind our backs.
 
 [02:07:14] Alex Heard:  
 Yeah, that goes way back. It's the same. It's the same sort of stuff you hear about the Bavarian Illuminati.

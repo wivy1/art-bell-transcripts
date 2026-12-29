@@ -671,10 +671,10 @@ Really?
 There is the enhancement on the web from Enterprise of the raw data showing the most peculiar object. And I would love to have a geologist other than Ron look at this and tell me that's a rock.
 
 [01:32:09] Art Bell:  
-All right. I'm dialing now. I hope I can get to my own website before my listeners wipe it out.
+All right. I'm dialing now. I hope I can get to my own website before my listeners wipe it out. But you're saying that-
 
 [01:32:15] Richard C. Hoagland:  
-A very crude enhancement. This is nowhere near what we're going to finally get. But there is all kinds of lattice work and reflections off bright, polished metallic surfaces and highly geometric straight lines.
+Now, this is a very crude enhancement. This is nowhere near what we're going to finally get. But there is all kinds of lattice work and reflections off bright, polished metallic surfaces and highly geometric straight lines.
 
 [01:32:29] Art Bell:  
 What is it you think we're seeing?

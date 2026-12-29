@@ -68,7 +68,13 @@ And the two of us were doing this together. In fact, based on the way this was a
 The riot police, Michael. Though the Libertarian, though our party is a, you know, it's not as big as the Republican or the Democrat party. It is a party of significance. I doubt you could talk to any American who would not have heard of the Libertarian Party. So it's not insignificant. And from that point of view, to be arresting its candidate for the presidency at a so-called debate is a little ludicrous, isn't it?
 
 [00:11:18] Michael Badnarik:  
-Well, you know, it's a whole lot ludicrous. And as David Cobb and I were eventually handcuffed and put into the police van, the officers were asking us questions. And there were a couple of officers who didn't know. And one police officer said, "Which one of you is a presidential candidate?" I said, "We're both presidential candidates." And I said, "Isn't it a little bit odd that you have two presidential candidates that you're cuffing at a presidential debate?"
+Well, you know, it's a whole lot ludicrous. And as David Cobb and I were eventually handcuffed and put into the police van, the officers were asking us questions. And there were a couple of officers who didn't know. And one police officer said, "Which one of you is a presidential candidate?" I said, "We're both presidential candidates." And I said, "Isn't it a little bit odd that you have two presidential candidates that you're
+
+[00:11:47] Art Bell:  
+In cuffs, yeah.
+
+[00:11:47] Michael Badnarik:  
+arresting here at a presidential debate?"
 
 [00:11:50] Art Bell:  
 God, how did the police officer respond?

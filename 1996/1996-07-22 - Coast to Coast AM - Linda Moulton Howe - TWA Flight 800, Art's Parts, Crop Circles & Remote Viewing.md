@@ -2754,7 +2754,13 @@ Yes.
 Yes. Okay.
 
 [02:12:58] Caller 35 (Don the Raven):  
-Okay. Well, if I had knowledge back then that I have now. Yes. I do two things. One is I become very best friends with Bill Gates.
+Okay. Well, if I had knowledge back then that I have now.
+
+[02:13:04] Art Bell:  
+Yes.
+
+[02:13:04] Caller 35 (Don the Raven):  
+I do two things. One is I become very best friends with Bill Gates.
 
 [02:13:10] Art Bell:  
 Yeah, that's what somebody else said.

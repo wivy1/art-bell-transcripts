@@ -38,7 +38,13 @@ Okay, in competition right now with ABC because they've been showing this 9/11 s
 All right, all right. What exactly did you tell David?
 
 [00:23:22] Caller 1 (Suleiman):  
-I told David about the letters that I had sent to President Bush, stating that on the 11th, the next day, that I had seen in visions attacks against New York, Washington D.C., the Pentagon, and also Los Angeles. I told him in the letter that I had instructed President.
+I told David about the letters that I had sent to President Bush, stating that on the 11th, the next day, that I had seen in visions attacks against New York, Washington D.C., the Pentagon, and also Los Angeles.
+
+[00:23:45] Art Bell:  
+That's impressive.
+
+[00:23:45] Caller 1 (Suleiman):  
+I told him in the letter that I had instructed President Bush-
 
 [00:23:49] Art Bell:  
 Excuse me, one moment. Did you say Los Angeles?

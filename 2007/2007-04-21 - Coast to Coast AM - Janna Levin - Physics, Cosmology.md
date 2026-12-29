@@ -139,7 +139,13 @@ I, as a matter of fact, recently saw it. Yes.
 Something you're interested in? I think.
 
 [00:22:20] Art Bell:  
-Yeah, I thought it was a great- Hold on a second. I thought it was a great movie. Since you asked, I saw it only about two weeks ago, and when I really sunk my teeth into the subject matter, I thought, "Man," that's the only thing I didn't understand was why did the little red thing come up for when the mail showed up? It's the other way around. In other words, if you're sending out a letter, the postman comes and he puts down the little red flag and takes your mail away. But if you have mail, the flag is down, not up.
+Yeah, I thought it was a great- Hold on a second. I thought it was a great movie. Since you asked, I saw it only about two weeks ago, and when I really sunk my teeth into the subject matter, I thought, "Man," that's the only thing I didn't understand was why did the little red thing come up for when the mail showed up? It's the other way around.
+
+[00:22:45] Caller 5 (Phil):  
+Yeah.
+
+[00:22:45] Art Bell:  
+In other words, if you're sending out a letter, the postman comes and he puts down the little red flag and takes your mail away. But if you have mail, the flag is down, not up.
 
 [00:22:57] Caller 5 (Phil):  
 Okay, I guess I didn't realize that either. I didn't realize it, but it was like this split second thing where they kept missing each other on this different plane. I thought it really, really fit the bill, pretty neat. Just quick, I wanted we were talking about you were talking about oil in Russia. I remember hearing something about they had refitted their drilling tools or something to go deeper, and found that oil wells that they thought were dry actually had lots of oil as they went deeper. Do you remember anything about that, or know any substance with that?
@@ -633,16 +639,22 @@ Sure.
 It's my understanding that in the quantum world, particle A in New York and particle B in Hong Kong can be observed to do movements that appear to be coordinated exactly, and yet there is no measurable communication between particle A and particle B, and still they do this dance that's predictable. A and B, right? Is that correct?
 
 [01:12:51] Janna Levin:  
-Yes, you can entangle particles. Yes, is the way of saying it, and then separate them and measure what's going on with one particle, and you will somehow instantaneously know what's going on with the other particle. Quantum mechanics is strange, and a lot of people resist it.
+Yes, you can entangle particles. Yes, is the way of saying it, and then separate them and measure what's going on with one particle, and you will somehow instantaneously know what's going on with the other particle.
+
+[01:13:09] Art Bell:  
+Yes.
+
+[01:13:10] Janna Levin:  
+Quantum mechanics is strange, and a lot of people resist it.
 
 [01:13:17] Art Bell:  
 Including Einstein.
 
 [01:13:18] Janna Levin:  
-Yeah.
+Including Einstein. Yeah.
 
 [01:13:19] Art Bell:  
-What did he say? Strange, spooky action or something at a distance?
+Uh-huh. What did he say? Strange, spooky action or something at a distance?
 
 [01:13:23] Janna Levin:  
 Spooky action at a distance, and it was action at a distance that led Einstein to overthrow Newton. Newton's theory of gravity was phenomenally successful. There was very, very little reason to suspect there was something beyond Newton's theory of gravity. But what Einstein didn't like about it was that if an apple falls from a tree under the gravitational pull of the Earth, it seems that there's action at a distance-that the Earth is pulling the apple without touching it. That even though the Earth could be meters away from this apple, that somehow the apple's being pulled, and he thought this was spooky action at a distance. So Einstein's theory is so beautiful because it does away with that. What he said is we should think instead of gravity as curves in space, and that the Earth, what it's doing, really is causing a curve or a bend in the fabric of space-time, and all the apple is doing when it falls is it's following that natural curve. So there's no longer a spooky action at a distance. The curve was created when the earth formed into a ball. The curve sort of shaped around it, and then the apple falls a natural curve, like a ping pong falling around the curve on a canopy bed if there's a bowling ball in it. And so he had this huge leaps precisely by not believing in action at a distance. So it was kind of hard for him to have to accept it again in the form of quantum theory.

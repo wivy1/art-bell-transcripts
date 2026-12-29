@@ -1205,10 +1205,10 @@ It would take millions and millions of butterflies batting their wings all at th
 All right. Well, let's go. Let's talk about the granddad thing. You go back and you kill somebody in your lineage, your grandfather, whatever. That's just impossible, right? Because you would blink out. It would be when the moment the bullet hit and he died, you wouldn't exist, or what?
 
 [02:05:47] Nassim Haramein:  
-Right. Well, this is assuming that all these timelines are singular and linear. But actually, if the timelines are parallel to each other, you would not necessarily experience that in the reality that you're in. Meaning, if you go back in time, you might be back in time in a universe that may not be the one that you're experiencing right now. And in that one, you may kill your grandfather and not exist anymore.
+Right. Well, this is assuming that all these timelines are singular and linear. But actually, if the timelines are parallel to each other, you would not necessarily experience that in the reality that you're in. Meaning, if you go back in time, you might be back in time in a universe that may not be the one that you're experiencing right now. And in that one, you may kill your grandfather and not exist anymore, but continue to exist here.
 
 [02:06:26] Art Bell:  
-So, would you in essence exist here? Okay, would you be blowing yourself into a new dimension essentially?
+So, would you in essence... Okay, would you be blowing yourself into a new dimension essentially?
 
 [02:06:33] Nassim Haramein:  
 Right, you'd be experiencing a different universe.

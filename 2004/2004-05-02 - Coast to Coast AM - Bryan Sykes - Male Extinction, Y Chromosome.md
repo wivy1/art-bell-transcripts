@@ -1117,10 +1117,10 @@ But assuming an artificial womb, then men could do the same thing.
 Well, men could if you had an artificial womb. Yes, they could.
 
 [02:03:10] Art Bell:  
-Well, if we're going to look 100,000 years into the future, if they
+Well, if we're going to look 100,000 years into the future-
 
 [02:03:13] Bryan Sykes:  
-Have artificial wombs, and they essentially you're treating them as sperm as if it were an egg, they really are, for all intents and purposes, females anyway.
+But if they have artificial wombs, and they essentially you're treating then a sperm as if it were an egg, they really are, for all intents and purposes, females anyway.
 
 [02:03:27] Art Bell:  
 And so-
@@ -1498,10 +1498,16 @@ Yes.
 Okay. Well, I'd like to ask your guest, since he's already cited male homosexuality as a possible means by which the mitochondria strikes back at the Y chromosome. Whether any studies have ever been done about female autism. How many uncles do autists who are female have versus aunts? Because I was wondering if this could not be yet another kink in this war. Whether this could be the Y chromosome strike striking back again at the mitochondria and saying, "Well, okay, I'll see that women are born, but that if they're that when they're born, they aren't going to really a want to be want to reproduce all that much. Be able to take care of their kids. Be able to act in the ways that well, never mind. Detracting men will be able to keep them around. Will be able to keep a husband and father around." I ask this because I have it, and I am related to a woman who is absolutely crippled with the same condition. I have many more uncles, many more male relatives on my father's side than female, and I have somewhat more relatives on my mother's side than female. My mother's half-brother, who-
 
 [02:36:19] Art Bell:  
-Okay, you don't have to go on. By extension, it's a wonderful question, Professor. It is a wonderful question.
+Okay, you don't have to go on. By extension, it's a wonderful question, Professor.
 
-[02:36:25] Bryan Sykes:  
-Isn't it? And the only thing is, I don't have a wonderful answer. I'm afraid it's an absolutely brilliant question, and I'm ashamed to say I've never considered it. I know that there is a genetic input to autism, and certain genes have been implicated in it, but I've never considered it as the opposite way round, as if you like the Y chromosome battling against the mitochondrion. But since that is such a deeply embedded war, it's certainly something. As soon as I get back to Oxford, I will have a look at. But so, thank you very much. I'm really sorry that I haven't got an answer to the question.
+[02:36:24] Bryan Sykes:  
+It is a wonderful question, isn't it?
+
+[02:36:26] Art Bell:  
+Yes.
+
+[02:36:26] Bryan Sykes:  
+And the only thing is, I don't have a wonderful answer. I'm afraid it's an absolutely brilliant question, and I'm ashamed to say I've never considered it. I know that there is a genetic input to autism, and certain genes have been implicated in it, but I've never considered it as the opposite way round, as if you like the Y chromosome battling against the mitochondrion. But since that is such a deeply embedded war, it's certainly something. As soon as I get back to Oxford, I will have a look at. But so, thank you very much. I'm really sorry that I haven't got an answer to the question.
 
 [02:37:02] Art Bell:  
 That's quite all right. First-time caller line, you're on the air with Professor Sykes. Hello.
@@ -1657,10 +1663,10 @@ Yes.
 That in Adam's Curse. It's interesting how many things from your listeners have actually are reproducing Adam's Curse. I do talk about that. I feel that is another way, a conscious way, in which the Y chromosome is being propagated by the purposeful and deliberate murder of young girls. So that's one thing. As to you know, aliens coming in from the future or getting into the gene pool, as it were. In all the work I and others have done to reconstruct human evolution, we've never seen any DNA from anything that was so completely non-human. So it's not exactly a complete answer, but we haven't seen any DNA from that anything that doesn't fit quite well with what we know to be human DNA. So, although I know that wasn't the question, if there had been any massive interbreeding with aliens, we would have seen it.
 
 [02:44:24] Art Bell:  
-Perhaps no, but there is a lot of discussion about a race of aliens that might have failing DNA. And interestingly enough, what you have told us tonight really is that could
+Perhaps no, but there is a lot of discussion about a race of aliens that might have failing DNA. And interestingly enough, what you have told us tonight really is that-
 
 [02:44:40] Bryan Sykes:  
-Be us, then, couldn't it?
+Could be us, then, couldn't it?
 
 [02:44:40] Art Bell:  
 Well, it could be us, yes, couldn't it? That exactly.

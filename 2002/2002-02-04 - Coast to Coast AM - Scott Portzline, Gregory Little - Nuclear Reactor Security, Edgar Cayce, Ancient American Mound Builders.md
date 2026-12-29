@@ -1702,10 +1702,22 @@ Good advice. Hit the ground. Good advice. All right. East of the Rockies, you're
 Is this me?
 
 [01:41:06] Art Bell:  
-Well, only you know that's the show. Hello there.
+Well, only you know that for certain.
+
+[01:41:07] Caller 8 (Pat):  
+Hello there.
+
+[01:41:08] Art Bell:  
+Hi.
 
 [01:41:08] Caller 8 (Pat):  
-Hi. Hello, Doctor Little. Hi. Hi, Art. It's nice to speak to you. I'm Pat from Toledo, Ohio. WSPD 1370.
+Hi. Hello, Doctor Little.
+
+[01:41:10] Gregory Little:  
+Hi.
+
+[01:41:11] Caller 8 (Pat):  
+Hi, Art. It's nice to speak to you. I'm Pat from Toledo, Ohio. WSPD 1370.
 
 [01:41:17] Art Bell:  
 Yes, ma'am.

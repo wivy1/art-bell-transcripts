@@ -263,7 +263,13 @@ That's not the ocean.
 Yes, no, the ocean is a good. Well, the Puget Sound's a good 90 miles away.
 
 [00:10:30] Art Bell:  
-90 miles. So how could there be a whale bone growing out of a tree?
+90 miles.
+
+[00:10:31] Mel Waters:  
+Yeah.
+
+[00:10:31] Art Bell:  
+So how could there be a whale bone growing out of a tree?
 
 [00:10:35] Mel Waters:  
 There you go. There you go. But the whale bone's been there like for 100 years. You know, and people tell me they, you know, the ones I've talked to. Well, your hole's been there as long. I mean, Ellensburg doesn't go back much further than I'd say 150 years.

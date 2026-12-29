@@ -349,7 +349,13 @@ No, I haven't. And what I want to add to that is this is just the experience is 
 All right, I think I've got the picture, and I appreciate your call. Now there were remarkable similarities between call one and two, weren't there? I wonder if we'll get many variations of that, or if that's it, and if that's it, and that's all the recollection a person has, then I've got to imagine that there's a definite possibility of a darker side, that the reason the people don't remember what happened is because a time is going to come when they are going to be of particular use to whoever has been abducting them. East of the Rockies, you're on the air. Hello.
 
 [00:38:33] Caller 3 (Woody):  
-Hello, Art. Yes. Yeah. My name is Woody.
+Hello, Art.
+
+[00:38:34] Art Bell:  
+Yes.
+
+[00:38:35] Caller 3 (Woody):  
+Yeah. My name is Woody.
 
 [00:38:37] Art Bell:  
 Hello there. Where are you?
@@ -2020,10 +2026,10 @@ Okay.
 So I do not know how long we were floating around. Wherever we were floating around, there was no spacecraft or flying saucers or anything. Right. And the next thing I know, we are walking on Like sand, the sky was overcast. Now, mind you, when I went to bed, it was dark. The sky is overcast; you could not see. It was grayish looking. In other words, the next thing we are walking. You couldn't see it from the outside. You couldn't see if we were inside. We were in this. All I can think of now is maybe like a biosphere, where you go into, and then the sun's nice and bright and shining, and the trees, blah blah blah.
 
 [02:31:16] Art Bell:  
-A biosphere,
+A biosphere, yes.
 
-[02:31:16] Caller 20 (Francis):  
-Yes. Okay. Now, mind you, this is 1960.
+[02:31:17] Caller 20 (Francis):  
+Okay. Now, mind you, this is 1960.
 
 [02:31:21] Art Bell:  
 All right.

@@ -194,7 +194,13 @@ Bizarre properties, properties that defy common sense, are commonplace at the at
 All right. Then, if that is the case, what does the term quantum entanglement imply? Imply?
 
 [00:17:15] Michio Kaku:  
-Okay, quantum entanglement could be the key to what is called quantum teleportation. Now, in 1993, at IBM laboratories, scientists there made a thought experiment about what it would take to transport, like in Star Trek, by the way, an object from point A to point B using quantum physics. And they came up with the world's first realistic scenario for what a transporter may look like. Even though, of course, it may take centuries to actually build one of these damn things, but in principle, it seems to work. And a few years ago, it was actually proven to work. We can now transport individual photons or particles of light, using this method.
+Okay, quantum entanglement could be the key to what is called quantum teleportation. Now, in 1993, at IBM laboratories, scientists there made a thought experiment about what it would take to transport, like in Star Trek, by the way, an object from point A to point B using quantum physics.
+
+[00:17:40] Art Bell:  
+Okay.
+
+[00:17:40] Michio Kaku:  
+And they came up with the world's first realistic scenario for what a transporter may look like. Even though, of course, it may take centuries to actually build one of these damn things, but in principle, it seems to work. And a few years ago, it was actually proven to work. We can now transport individual photons or particles of light, using this method.
 
 [00:18:02] Art Bell:  
 That's what I've heard. Yes.

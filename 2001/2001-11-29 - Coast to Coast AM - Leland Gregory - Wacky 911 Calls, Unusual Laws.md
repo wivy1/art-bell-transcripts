@@ -971,10 +971,16 @@ Either that, or they're the ones that you never hear jokes about because they ne
 Exactly. You know, usually criminals are someone who have a problem. They're either drunk, they think it's cool. They walk by someone's house. They see a TV. They think I'm going to steal it. You know, there's not a lot of planning involved.
 
 [00:48:08] Art Bell:  
-Stupid TV. Yeah, I suppose that's true. I suppose alcohol plays a big part in an awful lot of stupid crimes. Right.
+Stupid TV. Yeah, I suppose that's true. I suppose alcohol plays a big part
+
+[00:48:13] Leland Gregory:  
+Big part.
+
+[00:48:13] Art Bell:  
+In an awful lot of stupid crimes.
 
 [00:48:15] Leland Gregory:  
-Alcohol and drugs. I mean, the you know one of the some of them that I don't even include anymore are the ones that happen so often. Like they see a restaurant that they want to break into, and they think, Well, the door's locked. Oh, but there's like an exhaust fan up there. So they climb up to the roof, lower themselves down through the exhaust fan, thinking it's going to lead out into this nice empty room. And of course, by the time it gets to the very end of the exhaust fan, it's only about 12 inches wide, and only their feet come out, and then they can't get back up.
+Right. Alcohol and drugs. I mean, the you know one of the some of them that I don't even include anymore are the ones that happen so often. Like they see a restaurant that they want to break into, and they think, Well, the door's locked. Oh, but there's like an exhaust fan up there. So they climb up to the roof, lower themselves down through the exhaust fan, thinking it's going to lead out into this nice empty room. And of course, by the time it gets to the very end of the exhaust fan, it's only about 12 inches wide, and only their feet come out, and then they can't get back up.
 
 [00:48:49] Art Bell:  
 And they get stuck.

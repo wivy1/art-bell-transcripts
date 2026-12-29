@@ -6355,11 +6355,17 @@ Take care. All right, first-time caller line, you're on the air. Hi. Hello. You 
 [05:46:05] Caller 49 (Chris):  
 Hello, [unclear: Horace]. Chris up in Fairbanks.
 
+[05:46:06] Art Bell:  
+Yes.
+
 [05:46:07] Art Bell:  
 How you doing?
 
 [05:46:08] Caller 49 (Chris):  
-Oh, it's 50 below.
+Oh, it's 50 below out.
+
+[05:46:09] Art Bell:  
+50 below.
 
 [05:46:10] Art Bell:  
 Really, 50 below.

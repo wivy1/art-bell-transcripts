@@ -779,7 +779,13 @@ Mm-hmm.
 All right. One of the things that you said that we would talk about tonight is particularly intriguing. I don't have the slightest idea what it's about. You remote viewed Satan. I told you not to, but you did anyway, and it was really something else. And then you sent me a message saying, for this show, we would discuss something called the Devil's Workshop. What in the world is the Devil's Workshop, Ed?
 
 [00:59:21] Edward A. Dames:  
-Well, you recall that I spent a lot of time looking into this concept that there is an entity that is connected with our idea. And we covered all of that. And I said there's two things that I'm looking at now, and I want to follow up on. One is the strategy that this supernatural entity is attempting to execute, and the other is a project that it has. Now, the strategy I talked about involved at the time a our last show. I said that there are puppets, human puppets that are being manipulated, and that this one particular stratagem involved an assassination team of three individuals that would assassinate a high-ranking Israeli cleric or official. Remember that?
+Well, you recall that I spent a lot of time looking into this concept that there is an entity that is connected with our idea. And we covered all of that.
+
+[00:59:31] Art Bell:  
+Sure.
+
+[00:59:31] Edward A. Dames:  
+And I said there's two things that I'm looking at now, and I want to follow up on. One is the strategy that this supernatural entity is attempting to execute, and the other is a project that it has. Now, the strategy I talked about involved at the time a our last show. I said that there are puppets, human puppets that are being manipulated, and that this one particular stratagem involved an assassination team of three individuals that would assassinate a high-ranking Israeli cleric or official. Remember that?
 
 [01:00:08] Art Bell:  
 Yes, I do.

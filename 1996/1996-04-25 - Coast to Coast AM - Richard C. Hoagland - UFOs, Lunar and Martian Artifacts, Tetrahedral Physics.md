@@ -2115,10 +2115,10 @@ Look, look, we the world now knows how to build H bombs, right?
 Oh
 
 [02:13:07] Richard C. Hoagland:  
-Yes. And there are a bunch of people running around the Soviet Union trying to sell weapons-grade plutonium to the highest bidder,
+Yes. And there are a bunch of people running around the Soviet Union trying to sell weapons-grade plutonium to the highest bidder, right?
 
 [02:13:14] Art Bell:  
-Right? Yes, indeed.
+Yes, indeed.
 
 [02:13:16] Richard C. Hoagland:  
 And the president just was over there having meetings with Yeltsin and colleagues, saying, "Guys, you got to keep this under better control because we don't want to face you know a kind of a truck nuke in the middle of Washington someday."

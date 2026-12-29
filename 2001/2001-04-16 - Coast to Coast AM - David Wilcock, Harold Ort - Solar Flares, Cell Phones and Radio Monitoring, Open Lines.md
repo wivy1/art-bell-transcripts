@@ -680,10 +680,10 @@ Yeah, we would love to do that.
 Well, now you would have to wear it under your lapel.
 
 [00:51:03] Harold Ort:  
-Well, wherever, you know, behind my ear, whatever it takes, under the toupee, whatever,
+Well, wherever, you know, behind my ear, whatever it takes, under the toupee, whatever, whatever works.
 
 [00:51:09] Art Bell:  
-Whatever works. Oh gee, we agree on this.
+Oh gee, we agree on this.
 
 [00:51:11] Harold Ort:  
 Yeah, let's not play ash. What's that? Truth or trash?
@@ -950,7 +950,7 @@ Yeah, exactly. And turned out I could not hear it. I could not hear it. I've got
 Yeah, yeah. What- I remember that controversy. How did that turn out? In fact, were they able to monitor? Were there some that were using not spread spectrum? Awesome.
 
 [01:00:12] Harold Ort:  
-You know, if you're not there, how the heck do you know? Right. All I know is what I saw, and I tested right here, in the office, and certainly I could not monitor it. I everything from Optoelectronics frequency counters, Radio Shack frequency counters, scanners in the search mode. Come on, nothing. You know, but damn good phones.
+You know, if you're not there, how the heck do you know? Right. All I know, all I know is what I saw, and I, I tested right here, in the office, and certainly I could not monitor it. I everything from Optoelectronics frequency counters, Radio Shack frequency counters, scanners in the search mode. Come on, nothing. You know, but damn good phones.
 
 [01:00:34] Art Bell:  
 Why do you think so many people were saying that that particular phone could be monitored?
@@ -1604,7 +1604,7 @@ Broadcasting.
 Fine you $10,000 a day or something like that.
 
 [01:35:05] Harold Ort:  
-Yes. Yeah.
+A day, yes. Yeah.
 
 [01:35:07] Art Bell:  
 Yeah. That'll discourage you. Yeah.
@@ -2225,13 +2225,19 @@ Well, check `space4peace.org`. You'll find it there. Donald Rumsfeld's vision fo
 Well, hey, oh, hogwash! If we- look, if we want to dominate space, so what? More power to us! If we can dominate space, then more power to us. Do I think that means we want to take over the world? No. Hell, we can barely run our little piece of it here, much less run the whole world. At least that's a variation from the usual "The UN is going to rule the world." I think that we are the biggest power in the world, and I think we'll probably dominate space for a while. But that'll only be for a while. The Japanese are working on it real hard. So are the Chinese. The Russians have been there for a long time. I don't think we are suddenly going to hold a trigger, laser or otherwise, over the rest of the world and say, "You will now kowtow to us." Or whatever. I don't think that's where we're headed. West of the Rockies, you're on the air. Hello.
 
 [02:21:28] Caller 3:  
-Hello. Hello. Hello, Art Bell.
+Hello?
+
+[02:21:29] Art Bell:  
+Hello!
+
+[02:21:29] Caller 3:  
+Hello, Art Bell?
 
 [02:21:30] Art Bell:  
 That's me.
 
 [02:21:31] Caller 3:  
-Yeah. I'm going about from Ghost to Ghost. You had a- you were talking on one night.
+Yeah. Um, I'm calling about, uh, from Ghost to Ghost. You had a- you were talking on one night.
 
 [02:21:37] Art Bell:  
 Yes.
@@ -3899,7 +3905,13 @@ Well, what you want to try to do is stop your truck as quick as you can and get 
 Yeah, I'll try that. Yeah, but it was weird. I heard you talking earlier tonight about how you know, you take some of these things with a grain of salt until you see them, and then-
 
 [03:30:25] Art Bell:  
-And then that's right. Yeah, and then you have an attitude adjustment.
+And then, that's right.
+
+[03:30:26] Caller 23:  
+Yeah, and then you-
+
+[03:30:26] Art Bell:  
+And then, then you have an attitude adjustment.
 
 [03:30:30] Caller 23:  
 Yes, sir.

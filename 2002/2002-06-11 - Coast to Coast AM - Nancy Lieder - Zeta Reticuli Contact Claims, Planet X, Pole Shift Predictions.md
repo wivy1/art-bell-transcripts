@@ -1709,7 +1709,7 @@ Yeah, well,
 That's why we call it the desert of the sea. It's a little cutism, but it's really true. The sea one time was here, right, caller?
 
 [02:14:53] Caller 6 (David):  
-I suppose I wasn't there, so I couldn't really say.
+I suppose I wasn't there, so I couldn't really say, to be honest.
 
 [02:14:58] Nancy Lieder:  
 But recently, within the last three to four thousand years, 3,500 years ago, approximately, the oceans of the world dropped 16 to 20 feet worldwide. Take a look at how heavy with ice Greenland is; it's covered with ice.

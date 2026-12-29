@@ -230,7 +230,13 @@ Okay.
 That's what I want.
 
 [00:10:06] Art Bell:  
-All right. All right. Let's. All right, Paulette. Let's keep going. He. Okay. He was allowed to proceed. You were hiding in the back of the car. Then what?
+All right. All right. Let's. All right, Paulette. Let's keep going. He-
+
+[00:10:09] Caller 1 (Paulette):  
+Okay.
+
+[00:10:09] Art Bell:  
+He was allowed to proceed. You were hiding in the back of the car. Then what?
 
 [00:10:12] Caller 1 (Paulette):  
 Yes. And I thought this was all like silly until that moment. You know what I mean?
@@ -617,7 +623,19 @@ And was it really?
 Yeah. It. I you know I don't know what that was from. I don't know where it was.
 
 [00:31:56] Art Bell:  
-Yeah, but yeah, but didn't you balance that against like when the ratings came out and television man, they have ratings all the time, right? They've got ratings every day, like every day or something. Yeah. And so, you know, as much as the criticism might have torn you up, didn't you balance it and say, well, you know, kind of like screw you, look at the ratings.
+Yeah, but yeah, but didn't you balance that against like when the ratings came out and television man, they have ratings all the time, right? They've got ratings-
+
+[00:32:03] Chuck Barris:  
+Every day.
+
+[00:32:04] Art Bell:  
+Like every day or something.
+
+[00:32:05] Chuck Barris:  
+Right.
+
+[00:32:05] Art Bell:  
+Yeah. And so, you know, as much as the criticism might have torn you up, didn't you balance it and say, well, you know, kind of like screw you, look at the ratings.
 
 [00:32:14] Chuck Barris:  
 No, no.
@@ -1295,7 +1313,13 @@ Yeah, but when that lady on that other show I was telling you about collapsed fr
 Would you have pushed to have aired it?
 
 [01:18:26] Chuck Barris:  
-Yes. Yeah, I think I really would. Now, I, you know, again, it didn't happen, and I don't have to worry about a judgment. But if it did happen, I was really happy to see her jump up. I mean, it that was a relief. But you know, I don't know what I would have done if she.
+Yes. Yeah, I think I really would. Now, I, I, you know, again,
+
+[01:18:30] Art Bell:  
+Huh.
+
+[01:18:31] Chuck Barris:  
+It didn't happen, and I don't have to worry about a judgment. But if it did happen, I was really happy to see her jump up. I mean, it that was a relief. But you know, I don't know what I would have done if she.
 
 [01:18:48] Art Bell:  
 Well, apparently you do. I mean, you would have argued to go out there.

@@ -716,7 +716,13 @@ No, no. Anyway, the point is that these experiments and something so incredibly 
 Well, that sounds like we it's weaseling.
 
 [00:50:21] Richard C. Hoagland:  
-It is now. Let me tell you why this is interesting for the hyperdimensional model. Why the hyperdimensional model says that gravity to a first order is dependent on latitude. That each latitude on a planet is going to give you a slightly different value.
+It is. Now, let me tell you why this is interesting for the hyperdimensional model.
+
+[00:50:25] Art Bell:  
+Why?
+
+[00:50:25] Richard C. Hoagland:  
+The hyperdimensional model says that gravity to a first order is dependent on latitude. That each latitude on a planet is going to give you a slightly different value.
 
 [00:50:37] Art Bell:  
 Makes sense.

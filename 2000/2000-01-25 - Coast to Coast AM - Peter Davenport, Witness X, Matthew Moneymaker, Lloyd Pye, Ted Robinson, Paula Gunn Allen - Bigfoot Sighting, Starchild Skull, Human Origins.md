@@ -200,7 +200,19 @@ Would you- would you-
 Ah, right. Is was it exactly like an ape that we would see in the zoo, or were there differences?
 
 [00:11:47] Witness X:  
-The hair was longer. Huh. Probably he was a little more filled out than an ape. I would say. Maybe he looked that way because of his hair, though, you know, his kind of bushy
+The hair was longer.
+
+[00:11:49] Art Bell:  
+Uh-huh.
+
+[00:11:51] Witness X:  
+Probably he was a little more filled out than an ape. I would say.
+
+[00:11:58] Art Bell:  
+Uh-huh.
+
+[00:11:58] Witness X:  
+Maybe he looked that way because of his hair, though, you know, his kind of bushy
 
 [00:12:04] Art Bell:  
 Face like an ape.
@@ -299,7 +311,13 @@ Well, any idea, guesses, anything else about this creature? Anything else that y
 Well, not that I can think of, Art.
 
 [00:15:40] Art Bell:  
-It was standing up, totally erect. I saw a special the other day on I don't know what it was you know one of the science channels, and there is an ape that stands on two feet, and walks on two feet, and they haven't been able to figure it out, but it does that, and other than that, apes don't do that, they don't do that. So, you saw something pretty weird. You think it's going to come back?
+It was standing up, totally erect.
+
+[00:15:43] Witness X:  
+Yes.
+
+[00:15:46] Art Bell:  
+I saw a special the other day on I don't know what it was you know one of the science channels, and there is an ape that stands on two feet, and walks on two feet, and they haven't been able to figure it out, but it does that, and other than that, apes don't do that, they don't do that. So, you saw something pretty weird. You think it's going to come back?
 
 [00:16:16] Witness X:  
 Well, I sure hope not. I last night I was pretty shook up last night because I was worried about him coming back. You know,
@@ -1685,7 +1703,19 @@ And close set.
 Yes.
 
 [02:02:18] Paula Gunn Allen:  
-To me, those I I think of those as Indian eyes. I know that we're supposed to have slanted eyes like Asians, but actually that's not true. Most Native people have round eyes, and only a few that live on the west coast up north have those more slanted Siberian type eyes. Anyway, these eyes look like that, and the only other thing I can say is, I look at that picture and I go, Oh good lord! Of course it's true. It's like every time I run into evidence that the old stories are not so-called legends made up by delusional primitives with nothing better to do. You know, Native people tend to be extremely pragmatic, and they're almost never trippy, and so I doubt that they make up anything. I've never met a fanciful Indian in my life, unless they were also poets. And so the chances are, if there's a story that's held on, it's factual. Anyway, I'm looking at these and going, there they are, and I'm not entirely certain some of those explanations Lloyd has given. He's given because of his background as a Western person. There's a lot of things in the skull I'm noticing that are much more reasonable, explained in terms of our stories.
+To me, those I I think of those as Indian eyes. I know that we're supposed to have slanted eyes like Asians, but actually that's not true. Most Native people have round eyes, and only a few that live on the west coast up north have those more slanted Siberian type eyes.
+
+[02:02:36] Art Bell:  
+Mm-hmm.
+
+[02:02:37] Paula Gunn Allen:  
+Anyway, these eyes look like that, and the only other thing I can say is, I look at that picture and I go, Oh good lord! Of course it's true. It's like every time I run into evidence that the old stories are not so-called legends made up by delusional primitives with nothing better to do. You know, Native people tend to be extremely pragmatic, and they're almost never trippy, and so I doubt that they make up anything. I've never met a fanciful Indian in my life, unless they were also poets.
+
+[02:03:08] Art Bell:  
+Mm-hmm.
+
+[02:03:09] Paula Gunn Allen:  
+And so the chances are, if there's a story that's held on, it's factual. Anyway, I'm looking at these and going, there they are, and I'm not entirely certain some of those explanations Lloyd has given. He's given because of his background as a Western person. There's a lot of things in the skull I'm noticing that are much more reasonable, explained in terms of our stories.
 
 [02:03:34] Art Bell:  
 And you're saying that these stories, these abduction impregnation birth stories,

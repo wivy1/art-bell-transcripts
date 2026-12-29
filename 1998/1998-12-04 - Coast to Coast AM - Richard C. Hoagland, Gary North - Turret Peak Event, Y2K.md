@@ -1349,7 +1349,19 @@ And he said then the rest of us would work like dogs and we'd try to get the thi
 Yeah, I heard a report on that the other day.
 
 [01:24:18] Gary North:  
-Oh yeah, on the Pentagon. The first round was last July. 430 systems were declared finished and certified, and it turned out that 109 of them had actually made it, and the rest of them had faked it. Now two weeks ago, the next one, next story came out, which was the defense weapon system which monitors the stockpiles of our weapons. They don't launch them, but they monitor the status of them and the safety of them. Same thing. They had claimed compliance. They got a third-party verification. Wasn't true. Nobody's head rolls. No general loses a star. There is no negative sanction on lying on this matter. So then, why not lie and defer the problem?
+Oh yeah, on the Pentagon. The first round was last July. 430 systems were declared finished and certified, and it turned out that 109 of them had actually made it, and the rest of them had faked it. Now two weeks ago, the next one, next story came out, which was the defense weapon system which monitors the stockpiles of our weapons. They don't launch them, but they monitor the status of them
+
+[01:24:47] Art Bell:  
+Right.
+
+[01:24:47] Gary North:  
+and the safety of them.
+
+[01:24:48] Art Bell:  
+Right.
+
+[01:24:49] Gary North:  
+Same thing. They had claimed compliance. They got a third-party verification. Wasn't true. Nobody's head rolls. No general loses a star. There is no negative sanction on lying on this matter. So then, why not lie and defer the problem?
 
 [01:25:08] Art Bell:  
 I was going to say, how can this be? And how can this be? We're talking about our nuclear stockpiles, the safety of our nuclear stockpiles.

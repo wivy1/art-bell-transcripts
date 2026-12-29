@@ -2498,7 +2498,13 @@ Yeah, they do it a lot.
 It is true, so it could be true.
 
 [02:10:07] Caller 31 (The Hawk):  
-Yeah, that's the thing that I think is it's like that poll that they did with Clinton's popularity here a few months back, where he was 54 or something. Right. And I would love to see the demographics on that because you know they had to bend off Capitol Hill.
+Yeah, that's the thing that I think is it's like that poll that they did with Clinton's popularity here a few months back, where he was 54 percent or something.
+
+[02:10:16] Art Bell:  
+Right.
+
+[02:10:17] Caller 31 (The Hawk):  
+And I would love to have seen the demographics on that because you know they had to have been off Capitol Hill.
 
 [02:10:22] Art Bell:  
 I agree. All right, sir. I appreciate the call. Thank you. Yeah, the polls. I don't know what to say about that. The polls. They seem cockeyed, but there really is a scientific basis to the way they do it. You don't want to believe that, or you want to believe they're cheating, or you want to believe something or another. But I think that I believe that the poll is roughly accurate. Sorry to say. Sad, isn't it? You imagine that 7 out of 10 people in this country think there will be a big difference in crime if they ban assault weapons. Let that sink in. On the first-time caller line, you're on the air.
@@ -2887,10 +2893,16 @@ And so, in celebration of that apparent obvious fact, if you're in Eugene, Orego
 
 and next hour I will do another one on one on the issue of the assault rifles. How does that sound, folks?
 
-On our toll-free line, you're on the air. Good morning. Morning. Hello there.
+On our toll-free line, you're on the air. Good morning. Hel-
+
+[02:28:10] Caller 37 (Jeff):  
+Morning.
+
+[02:28:10] Art Bell:  
+Hello there.
 
 [02:28:11] Caller 37 (Jeff):  
-Hi, this is Art?
+Hi, is this Art?
 
 [02:28:12] Art Bell:  
 It is.

@@ -201,10 +201,10 @@ With, were you referring to Willie Nelson or both?
 To have Willie Nelson and the UFOs.
 
 [00:31:51] Art Bell:  
-Oh, and UFOs? To invite UFOs here? Huh? No, I don't think so. Just like remote viewing and whatever all else. No, I don't think so. I had a very close encounter, as close as I ever care to have. If you've had a silent, anti-gravitic type vehicle pass 100 feet over your head, that's all you need. Trust me, that's all you need. First-time caller line, you're on the air.
+Oh, and UFOs? To invite UFOs here? Huh? No, I don't think so. Just like remote viewing and whatever all else. No, I don't think so. I had a very close encounter, as close as I ever care to have. If you've had a silent, anti-gravitic type vehicle pass 100 feet over your head, that's all you need. Trust me, that's all you need. First-time caller line, you're on the air. Hi.
 
 [00:32:23] Caller 4:  
-Hi. Hi there, and greetings to you and the listening audience. Thank you.
+Hi there, and greetings to you and the listening audience. Thank you.
 
 [00:32:26] Art Bell:  
 You're very welcome. Where are you?

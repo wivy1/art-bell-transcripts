@@ -2777,10 +2777,16 @@ Iowa tape machines have been specifically modified for reverse speech.
 Uh huh.
 
 [02:51:14] Art Bell:  
-And they are not cheap, but they're not cheap if you know what I mean. In other words, these are good machines, good quality machines, and you charge what $169-something. They
+And they are not cheap, but they're not cheap if you know what I mean. In other words, these are good machines, good quality machines, and you charge what $169-something or another?
 
 [02:51:27] David John Oates:  
-Start at $165, and the top one is $225. I need to say that I have tried many different brands over the years, and most of them break down within a couple of months. They aren't designed for the rigorous motion, and these literally are the top of the line Iowa machines. And I've had you know I can stock them cheaper, but they just don't last, and they just don't have the quality that you need to find reversals.
+They start at $165, and the
+
+[02:51:29] Art Bell:  
+All right.
+
+[02:51:29] David John Oates:  
+top one is $225. I need to say that I have tried many different brands over the years, and most of them break down within a couple of months. They aren't designed for the rigorous motion, and these literally are the top of the line Iowa machines. And I've had you know I can stock them cheaper, but they just don't last, and they just don't have the quality that you need to find reversals.
 
 [02:51:52] Art Bell:  
 No, don't sell junk.

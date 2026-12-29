@@ -911,7 +911,7 @@ I can't remember when it was. I think it was maybe in the '70s.
 In the '70s, really?
 
 [01:02:48] Sally Vander Veer:  
-Look at that. Yeah, maybe in the '30s. I can't remember, but it is true.
+I'd have to look at that. Yeah, maybe in the '30s. I can't remember, but it is true.
 
 [01:02:53] Art Bell:  
 A patent. In that patent, wouldn't they have to describe the properties and effects of it to get the patent?
@@ -1583,7 +1583,7 @@ And he's shooting guns off on his property.
 Yeah.
 
 [01:48:40] Caller 9:  
-Oh yeah, all the time, and he's got problems anyway in the past, but they gave him a license, and we can't figure out. Nobody wants to go over there, so all the neighbors and I are figuring out why in the world does he, you know, do this fortress thing. And I and the police have said we don't know what's going on because we know he's got a grow over there. It's legal, and so we don't bother him. Nobody bothers him, but he it's like a fortress. And we're like, what in the world does he try to protect over there? Nobody wants to go over there and do anything.
+Oh yeah, all the time, and he's got problems anyway in the past, but they gave him a license, and we don't- we can't figure out. Nobody wants to go over there, so all the neighbors and I are figuring out why in the world does he, you know, do this fortress thing. And I and the police have said we don't know what's going on because we know he's got a grow over there. It's legal, and so we don't bother him. Nobody bothers him, but he it's like a fortress. And we're like, what in the world does he try to protect over there? Nobody wants to go over there and do anything.
 
 [01:49:13] Art Bell:  
 Okay, Sally.

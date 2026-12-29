@@ -1743,6 +1743,7 @@ Well, I would say that. Thank you, Vern. That when they discover that to be a sc
 [01:20:39] Caller 21 (Kevin):  
 Hello.
 
+[01:20:40] Art Bell:  
 Hello.
 
 [01:20:41] Caller 21 (Kevin):  
@@ -2843,7 +2844,13 @@ Oh man, Art, don't ask me this. I mean, you know, he's such an illegitimate pres
 All right, thank you very much. The way I picture it happening is, as I said, on the first day when the press goes to Bill Clinton, he will say, "I have 100% confidence in my wife, 100%. She will be vindicated." Then there will be more leaks, and there will be then the indictment will get close, and he still will say, "I have 100% confidence, but we are looking into the matter." And that's how you'll know when there's some little qualifier like that, some little qualifier, you'll know. And then there'll be this big White House conference where there'll be a divorce announced, or that Bill has filed from divorce and is disappointed in his wife. But see, he couldn't really do that, could he? Because if there's anybody, anybody who knows where every one of the skeletons are buried, in fact, has documentation of those buried skeletons, it would be Hillary. So there would have to be a pardon. Ooh, that'd be a rough one, wouldn't it? First time caller line, you're on the air.
 
 [02:03:04] Caller 40:  
-Hey. Hi. Yeah, I was wanting to guess at the. At the-
+Hey.
+
+[02:03:05] Art Bell:  
+Hi.
+
+[02:03:05] Caller 40:  
+Yeah, I was wanting to guess at the, at the-
 
 [02:03:10] Art Bell:  
 Well, guesses are bad. I mean, is this something you saw?
@@ -3592,7 +3599,13 @@ Hi, Art. [unclear] from L.A. The other day, I saw in our news here that 14 touri
 It's a good question. I also heard that same news. 15 people saw the Loch Ness monster. Wildcard line, you're on the air.
 
 [02:27:32] Caller 93 (Kiwi):  
-This is Kiwi at Honolulu. How you doing? Just one point, everybody. The Bible is a very nice story, but don't take it so seriously. Also, watch A and E biography on A and E.
+This is Kiwi in Honolulu.
+
+[02:27:35] Art Bell:  
+How you doing?
+
+[02:27:36] Caller 93 (Kiwi):  
+Just one point, everybody. The Bible is a very nice story, but don't take it so seriously. Also, watch A and E biography on A and E.
 
 [02:27:45] Art Bell:  
 All right, thank you. East of the Rockies, you're on the air.
@@ -4777,7 +4790,13 @@ It's about two pages. Sure. Okay, great. I'll send it to you.
 All right, thanks. I've got a three-page limit. Anybody sending in excess of three pages, it does not print out. So don't send me any more than three pages. My fax number, one more time for the record: area code 702-727-8499, 702-727-8499. First-time caller line, you're on the air.
 
 [03:00:25] Caller 190:  
-Hey. Hey. Fourth Reich rules.
+Hey.
+
+[03:00:26] Art Bell:  
+Hey.
+
+[03:00:27] Caller 190:  
+Fourth Reich rules.
 
 [03:00:28] Art Bell:  
 The Fourth Reich rules. I wasn't aware that it had built up yet.

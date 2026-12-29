@@ -881,7 +881,13 @@ Sure.
 In fact, that's something that NASA and the management that NASA realizes that it can get the brightest and most dedicated people, who will work for inadequate salaries and put up with poor management and bad leadership because they're all devoted to this idea of space flight.
 
 [00:43:49] Art Bell:  
-It's just like radio, James. People love the job so much they'll come work for pennies.
+It's just like radio, James.
+
+[00:43:51] James Oberg:  
+Yeah. Yeah.
+
+[00:43:52] Art Bell:  
+People love the job so much they'll come work for pennies.
 
 [00:43:55] James Oberg:  
 Well, a lot of folks in the space business catch on though after a while and realize how much their friends are making outside in the real world, and so there's this hemorrhage of talent, especially the kind of talent of people who are realistic that you want to have around. That's why I think we're having these problems at Mars and elsewhere is that after a while enthusiasm can wear out, and the people you want to keep are the people they're losing.

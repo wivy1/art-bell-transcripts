@@ -523,7 +523,19 @@ Right.
 The only problem with that is that recent science suggests to us that, in fact, there is not a contraction, and in fact, the bodies are now speeding up away from each other, and that eventually, if we could live long enough, Matthew, we'd be virtually alone. Are you aware of that?
 
 [01:00:30] Matthew Alper:  
-Yeah, actually, I have heard that there is recent studies which suggest that it's possible that we're in a infinitely expanding universe. Correct. I'm not sure whether I believe that or not. Now these are tremendous cosmological questions, and of course, ultimately it comes down to like, why is there anything? You know, why is there a big bang? What was before? How can you have before nothing?
+Yeah, actually, I have heard that there is recent studies which suggest that it's possible that we're in a infinitely expanding universe.
+
+[01:00:41] Art Bell:  
+Correct.
+
+[01:00:42] Matthew Alper:  
+I'm not sure whether I believe that or not. Now these are tremendous cosmological questions, and of course,
+
+[01:00:50] Art Bell:  
+Well, they are, but-
+
+[01:00:50] Matthew Alper:  
+ultimately it comes down to like, why is there anything? You know, why is there a big bang? What was before? How can you have before nothing?
 
 [01:01:00] Art Bell:  
 Right. Well, that's where you run into a pretty good argument for creation because there's simply nothing in science, the study of the brain or anything else that that can explain to us how you create so much from nothing.

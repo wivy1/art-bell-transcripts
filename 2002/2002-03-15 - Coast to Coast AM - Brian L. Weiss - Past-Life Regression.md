@@ -1604,10 +1604,10 @@ Personally, personally.
 Yeah, no, I think Judaism is very, very mystical. I didn't know about Kabbalah and that aspect of Judaism. So I find pathways there, but I find it in Buddhism, and I studied that. I find it in Catholicism, which is filled with love, and I find it in Islam. When I read the Sufi mystic Rumi and people like that, it's in all religions. It's really all the same. So I'm not a religious person now. I would say I'm a more spiritual person. There's a quote that I love. It's from Teilhard de Chardin. He said that we are not human beings having a spiritual experience here, but instead we are spiritual beings having a human experience. It really captures the nuance.
 
 [02:21:41] Art Bell:  
-All right, listen. I have some audience that would love to talk to you. So how about it? Okay, then good. Here we go. First-time caller line. You're on the air with Doctor Brian L. Weiss.
+All right, listen. I have some audience that would love to talk to you. So how about it? Okay, then good. Here we go. First-time caller line. You're on the air with Doctor Brian L. Weiss. Hi.
 
 [02:21:50] Caller 7 (John):  
-Hi. Good morning.
+Good morning.
 
 [02:21:51] Art Bell:  
 Good morning, sir.

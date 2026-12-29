@@ -308,10 +308,10 @@ Well, I don't know if you're having dreams, and maybe maybe it did get you.
 Well, I mean, the same person that had the same experience with me has told me about experiences that she's had with it, other than.
 
 [00:24:42] Art Bell:  
-Well, then see, and she was there, so might have got her too. See, I mean, they
+Well, then see, and she was there, so might have got her too. See, you, you-
 
-[00:24:48] Caller 4 (Mike):  
-Could be following her.
+[00:24:46] Caller 4 (Mike):  
+Well, I mean, is it something that could be following her, or-
 
 [00:24:49] Art Bell:  
 You should be looking in the mirror and seeing if you see a little devilishness in the corners of your eye.

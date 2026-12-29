@@ -124,7 +124,7 @@ You've darn near got some combat anyway. It got pretty tense there for a while.
 Yeah, it did. We had riots and stuff outside our base, and they had an accident. It's kind of a long story what happened, but
 
 [00:14:25] Art Bell:  
-I'll let you get to it. Don't worry. You know, every year a whole bunch of South Koreans get together in like almost a mob, and they march on the gate. You know, going north. And you know, I always thought, what is that about? These guys are down in South Korea, where you know where they have freedoms and relative good life. The economy is in great shape, and Korea is just booming. And yet they march on the North Gate. I always thought, you know, what they should have done one year is just open the damn gate, let them march on north, and close it.
+All right, I'll let you get to it. Don't worry. You know, every year a whole bunch of South Koreans get together in like almost a mob, and they march on the gate. You know, going north. And you know, I always thought, what is that about? These guys are down in South Korea, where you know where they have freedoms and relative good life. The economy is in great shape, and Korea is just booming. And yet they march on the North Gate. I always thought, you know, what they should have done one year is just open the damn gate, let them march on north, and close it.
 
 [00:15:01] Caller 1 (Osage):  
 Yeah, well, there's a lot of stuff that goes on that the public doesn't hear about. The reason why they were rioting on our base was because we had an accident. Where two girls were actually ran over by one of our tracked vehicles. And I'm sure you can look about on the internet, but they were pretty bad. They were actually throwing the Molotov cocktail bombs over the fences, and we had some buildings catch on fire. But yeah,
@@ -253,13 +253,13 @@ Not real well in that room.
 That's just, well, I love the story because it's impossible.
 
 [00:24:50] Caller 2 (John):  
-Yeah, you know, and you sit there and you look at yourself. You know, I was looking at my wife and going, "Did this really just happen? I mean, did I have to pry this door open to get in here? You know?" And it's like, you know, it's impossible.
+Yeah, you know, and you sit there and you look at yourself. You know, I was looking at my wife and going, "Did this really just happen? I mean, did I have to pry this door open to get in here? You know?" And it's like, you know, it was-
 
-[00:25:04] Art Bell:  
-Yeah, it's impossible.
+[00:25:03] Art Bell:  
+It's impossible. Yeah, it's impossible.
 
 [00:25:04] Caller 2 (John):  
-It couldn't happen any other way?
+Couldn't happen any other way.
 
 [00:25:06] Art Bell:  
 No, it couldn't have. I really appreciate your story. That's two stories in a row.
@@ -727,7 +727,7 @@ We had keys to all the other doors in that building except that one particular d
 Right.
 
 [00:50:48] Caller 6 (Larry):  
-Nobody inside the perimeter had that key. Well, I had to get authorization from the captain to get the key in writing, and naturally he wanted to know why. Well, to keep the sergeant that I relieved, keep his, keep him out of trouble, I just told the captain that I wanted to do a security check. So, fine. So, got it. We went in, me and four my officers. We went in, done a done inspection, and the place was empty. And we secured the door. And I reported back to the captain. You know, no results. You know, everything's fine.
+Nobody inside the perimeter had that key. Well, I had to get authorization from the captain to get the key in writing, and naturally he wanted to know why. Well, I didn't- to keep the sergeant that I relieved, keep his, keep him out of trouble, I just told the captain that I wanted to do a security check. So, fine. So, got it. We went in, me and four my officers. We went in, done a done inspection, and the place was empty. And we secured the door. And I reported back to the captain. You know, no results. You know, everything's fine.
 
 [00:51:37] Art Bell:  
 Right.

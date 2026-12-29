@@ -665,7 +665,13 @@ And we were Jane and I forecast silver futures with the help of two other people
 No, I actually do understand that. I really do. But you're saying on the one hand it's possible, but on the other hand, the very nature of putting yourself into a sufficiently receptive state to do all of this takes you away from the material world.
 
 [01:21:25] Russell Targ:  
-Many people have used psychic abilities to make money. My colleague at SRI, Hal Puthoff, made several tens of thousands of dollars for his school. Stephan Schwartz at the Mobius Program has made tens of thousands of dollars using remote viewing to forecast the stock market, so it is untrue that God won't let you use your ESP to make money. That is untrue. What generally happens is that when people learn to quiet their mind and be peaceful, they get in touch with their own loving core, and it becomes uninteresting, blasphemous in a certain sense. Not that you're going to be punished, but you can quiet your mind and experience the divine, feel the loving awareness, or make a forecast in the silver market, and silver becomes relatively uninteresting.
+Many people have used psychic abilities to make money. My colleague at SRI, Hal Puthoff, made several tens of thousands of dollars for his school. Stephan Schwartz at the Mobius Program has made tens of thousands of dollars using remote viewing to forecast the stock market.
+
+[01:21:46] Art Bell:  
+Yes.
+
+[01:21:46] Russell Targ:  
+So it is untrue that God won't let you use your ESP to make money. That is untrue. What generally happens is that when people learn to quiet their mind and be peaceful, they get in touch with their own loving core, and it becomes uninteresting, blasphemous in a certain sense. Not that you're going to be punished, but you can quiet your mind and experience the divine, feel the loving awareness, or make a forecast in the silver market, and silver becomes relatively uninteresting.
 
 [01:22:28] Art Bell:  
 In the course of remote viewing, is there anywhere, Russell, or anything that occurs that makes one completely aware of the fact of a creator?
@@ -1058,7 +1064,13 @@ Now, why it was beforehand, we don't know, but there certainly was a significant
 Yes, and again, I'm aware of that. So, are you suggesting then that remote viewers like yourself simply weren't looking?
 
 [02:16:28] Russell Targ:  
-That's right. It's very hard to see something that you're not looking at. With regard to the random number generators, the strongest case is when the random number generators were all tuned up just before the O.J. Simpson case was examined and then revealed to the worldwide press. Waiting, tens of millions of people glued to their television, everybody is paying attention, and then they tore open the envelope and announced that he was judged innocent. That was the biggest statistical event on the random number generator that occurred right at the instant, and I believe that it's because everybody was cued up, and you had a tremendous release of effort and release of attention on that exact moment. It's not like an earthquake that occurs over the period of many minutes or hours, or 9/11, which was spread out over a half a day. For certain things, where there is a unique instant when it occurs, then you have a uniquely large signal from these worldwide random number generators.
+That's right. It's very hard to see something that you're not looking at.
+
+[02:16:32] Art Bell:  
+Mm-hmm.
+
+[02:16:33] Russell Targ:  
+With regard to the random number generators, the strongest case is when the random number generators were all tuned up just before the O.J. Simpson case was examined and then revealed to the worldwide press. Waiting, tens of millions of people glued to their television, everybody is paying attention, and then they tore open the envelope and announced that he was judged innocent. That was the biggest statistical event on the random number generator that occurred right at the instant, and I believe that it's because everybody was cued up, and you had a tremendous release of effort and release of attention on that exact moment. It's not like an earthquake that occurs over the period of many minutes or hours, or 9/11, which was spread out over a half a day. For certain things, where there is a unique instant when it occurs, then you have a uniquely large signal from these worldwide random number generators.
 
 [02:17:44] Art Bell:  
 Osama bin Laden.

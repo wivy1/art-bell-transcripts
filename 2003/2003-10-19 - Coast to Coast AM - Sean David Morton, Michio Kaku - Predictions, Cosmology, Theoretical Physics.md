@@ -212,7 +212,13 @@ Within 30 days, I think I was off by about 15 days or so. But now with Israel st
 July 4th, 2004.
 
 [00:25:26] Sean David Morton:  
-It's going to be a big one. July 4th, 2004, is going to be some kind of major attack on Washington D.C. An explosion of some kind. I can't see right now whether or not it's a truck or an aircraft, but it's some something's going to be near the Capitol building, and it's going to cause. I see a great deal of chaos and smoke, and there's a huge brouhaha of energy coming out of the Capitol at that time. I see like troops moving in and streets closing down, but a major attack on Washington D.C. coming up in the time frame of July 4th, 2004.
+It's going to be a big one. July 4th, 2004, is going to be some kind of major attack on Washington D.C. An explosion of some kind. I can't see right now whether or not it's a truck or an aircraft, but it's some something's going to be near the Capitol building, and it's going to cause. I see a great deal of chaos and smoke, and there's a huge brouhaha of energy coming out of the Capitol at that time. I see like troops moving in and streets closing down,
+
+[00:25:54] Art Bell:  
+Oh my.
+
+[00:25:55] Sean David Morton:  
+but a major attack on Washington D.C. coming up in the time frame of July 4th, 2004.
 
 [00:26:03] Art Bell:  
 And everybody's biggest fear. No, that's not true. My biggest fear is a biological attack, and you see one coming, don't you?
@@ -1655,7 +1661,7 @@ That would get their attention.
 That would get their attention. New Orleans already has dikes. Parts of New Orleans are below sea level, and the New Orleans would be one of the first cities to be swamped as a consequence. You know, half the American population lives near the coastline, and we're going to see monster storms on the coastline that could, for example, paralyze the New York subway system. You wouldn't have to inundate Manhattan where I'm sitting right now. You would just have to have monster storms.
 
 [02:17:30] Art Bell:  
-Is there a point in the process where it will suddenly, at least from our point of view, suddenly accelerate at an even greater rate? Is it a runaway kind of deal, or is it?
+Is there a point in the process where it will suddenly, at least from our point of view, suddenly accelerate at an even greater rate? Is it a runaway kind of deal, or is it a pro-
 
 [02:17:42] Michio Kaku:  
 It could be runaway in the sense that the more gas you release,

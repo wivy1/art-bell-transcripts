@@ -1657,7 +1657,13 @@ This might be a discussion we want to have on the air because that's one of this
 Well, we're on the air.
 
 [01:42:21] Bruce Friedrich:  
-Oh, are we? I didn't even realize that. The short answer to that is that nature is cruel and nature lives on the law of survival of the fittest.
+Oh, are we?
+
+[01:42:23] Art Bell:  
+Yeah.
+
+[01:42:23] Bruce Friedrich:  
+I didn't even realize that. The short answer to that is that nature is cruel and nature lives on the law of survival of the fittest.
 
 [01:42:30] Art Bell:  
 Nature is cruel.

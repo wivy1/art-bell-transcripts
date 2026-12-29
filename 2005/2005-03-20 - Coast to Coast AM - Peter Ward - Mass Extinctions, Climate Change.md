@@ -185,7 +185,7 @@ Very well, I understand, but I also my concern is the way that they have entered
 Well, I would say, tough doodly. The courts in Florida should have done a better job.
 
 [00:29:12] Caller 4:  
-Okay, their own opinion.
+Okay, each to their own opinion.
 
 [00:29:14] Art Bell:  
 No, you're right. All right, thank you, sir. Take care. That's right. Everybody to their own opinion. That's what I said. This program, we deal in rough and tumble stuff on this program, and I'm not going to shy away from delving into all sorts of opinions, whether they be the callers, my guests, my own, whatever. I'm not going to be afraid to say stuff, and if I ever get to the point, you know, because of intimidation or any other reason why I'm afraid to say something, I'm not going to be on here. I wouldn't be on here. Not a chance in hell. East of the Rockies, you're on the air. Hello.
@@ -2081,7 +2081,7 @@ Yeah, it is. Actually, my university built its lower parking lot on top of a hug
 My God!
 
 [02:20:05] Peter Ward:  
-Whoever put that garbage in there should pipe out the methane because it is a hazard. And I would -
+Whoever put that garbage in there should pipe out the methane because it is a hazard. And I would expect that -
 
 [02:20:11] Art Bell:  
 So they should pipe it into the atmosphere.

@@ -361,10 +361,16 @@ All right, my friend. Thank you. Well, the Spiricom tapes. I did something nobod
 Hello, Art?
 
 [00:32:49] Art Bell:  
-Yes, hello. Yes.
+Yes, hello.
+
+[00:32:49] Caller 7:  
+Art?
+
+[00:32:50] Art Bell:  
+Yes.
 
 [00:32:50] Caller 7:  
-Yeah. Yeah. I just want to tell you about a story that happened. Something that happened to me. I'm a truck driver, and I was coming from Northern California, from Redding, and I was going to a little town called Marysville.
+Yeah. Yeah, Art, I just want to tell you about a story that happened. Something that happened to me. I'm a truck driver, and I was coming from Northern California, from Redding, and I was going to a little town called Marysville.
 
 [00:33:05] Art Bell:  
 Oh yeah.
@@ -505,7 +511,13 @@ I said, "What was she?"
 Yeah, I don't know if she's someone trying to contact me, or who she was. But I am 100% sure of what I saw, and two other people were there with me. I'm 100% on that.
 
 [00:38:54] Art Bell:  
-Well, there you are. Then you should be 100% in that case with regard to life after death. The fact that you didn't have an NDE is one thing that I could see would be on the side of some doubt. However, having seen something that is in fact dead should bolster your belief in it without question. First-time caller line, you're on the air. Hi. Hello. Yes.
+Well, there you are. Then you should be 100% in that case with regard to life after death. The fact that you didn't have an NDE is one thing that I could see would be on the side of some doubt. However, having seen something that is in fact dead should bolster your belief in it without question. First-time caller line, you're on the air. Hi. Hello.
+
+[00:39:19] Caller 9 (Alan):  
+Hello?
+
+[00:39:19] Art Bell:  
+Yes.
 
 [00:39:20] Caller 9 (Alan):  
 This is Alan from Las Vegas.

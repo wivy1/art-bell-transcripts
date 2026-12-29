@@ -1816,7 +1816,7 @@ Yeah, white man.
 Well, I tell you, I'd pick another college quick if I was you.
 
 [01:23:34] Caller 24 (Greg):  
-Well, and he told me we wouldn't want you going here anyway.
+Well, and he told me we wouldn't want you going here anyway. But I called him-
 
 [01:23:39] Art Bell:  
 Well, then you certainly wouldn't want to go there, would you? Tell him to take his college and shove it.

@@ -707,13 +707,13 @@ What did you do in the Air Force, George?
 Oh, I was in the Airborne Communications. I'd spent a year going through aircraft communication school, and my job was to do the flight line at that point at Edwards Air Force Base.
 
 [00:47:29] Art Bell:  
-Were you enlisted or?
+Were you enlisted or an officer?
 
 [00:47:30] George Green:  
 No, I was enlisted in the Air Force.
 
 [00:47:33] Art Bell:  
-Why would you think that you would be allowed to see an alien craft? I mean, or get anywhere near it?
+Uh-huh. Why would you think that you would be allowed to see an alien craft? I mean, or get anywhere near it?
 
 [00:47:41] George Green:  
 Well, it just happened to be one of those things when I went inside and looking at it. Now they didn't tell me it was an alien craft. What they told me it was an ion-powered craft designed by Sikorsky for use in outer space. And I accepted that. Art, frankly, it made sense to me. So when I asked my commander if I could work on it, he says you can't. It's still a civilian project. You know, Edwards is where the civilian contractors make all these vehicles that we fly.
@@ -1040,13 +1040,25 @@ I didn't get that from them. I got that was from South America, from another ext
 Okay, George. Oh, good. Well, tell me about the spectral analysis of the material.
 
 [01:07:51] George Green:  
-The spectrographic analysis of it was a salve that was used to cure cancer down in and I flew that to Chematox Laboratories in Boulder, Colorado, and for about three days we did the analysis. I then took that down to Dr. Allen Hynek because he said he was taking care of the extraterrestrial material that was in question. Whatever. We made copies of that. Wendelle Stevens published a book with all of that in there, and I still have the copies, by the way. And this was a salve that was put on the palms of your hands and the bottom of your feet, which was absorbed into the system.
+The spectrographic analysis of it was a salve that was used to cure cancer down in and I flew that to Chematox Laboratories in Boulder, Colorado, and for about three days we did the analysis. I then took that down to Dr. Allen Hynek because he said he was taking care of the extraterrestrial material that was in question. Whatever. We made copies of that. Wendelle Stevens published a book with all of that in there, and I still have the copies, by the way.
+
+[01:08:19] Art Bell:  
+Mm-hmm.
+
+[01:08:20] George Green:  
+And this was a salve that was put on the palms of your hands and the bottom of your feet, which was absorbed into the system.
 
 [01:08:28] Art Bell:  
 Yes.
 
 [01:08:28] George Green:  
-It and what happened, and a couple days later, then a scab formed, and you pull the scab off, and there was no cancer left within the body. But the spectrographic analysis that we did came back with results with no match anywhere.
+It and what happened, and a couple days later, then a scab formed, and you pull the scab off, and there was no cancer left within the body.
+
+[01:08:36] Art Bell:  
+Mm-hmm.
+
+[01:08:37] George Green:  
+But the spectrographic analysis that we did came back with results with no match anywhere.
 
 [01:08:45] Art Bell:  
 No match.
@@ -1076,7 +1088,13 @@ Nothing at this point. I don't know what Doctor Helen, you know, what Doctor Hyn
 So all the information you've gleaned was from Billy Meier, or from the extraterrestrials, or your visit when you were there, and then of course the blast to your brain.
 
 [01:09:46] George Green:  
-Well, the information that I got when I was here in the United States, which began about four and a half years ago, and that material, what started out, and I left Las Vegas because they said they could not transmit the information clearly because of the frequency. You know, all the energies around Vegas were not correct, so I ended up moving to Idaho, and at that point, then the information came through very clear.
+Well, the information that I got when I was here in the United States, which began about four and a half years ago,
+
+[01:09:52] Art Bell:  
+Uh-huh.
+
+[01:09:53] George Green:  
+and that material, what started out, and I left Las Vegas because they said they could not transmit the information clearly because of the frequency. You know, all the energies around Vegas were not correct, so I ended up moving to Idaho, and at that point, then the information came through very clear.
 
 [01:10:13] Art Bell:  
 They did not like the fact that you were in Las Vegas too much. Did you know there's more two-way radio equipment in Las Vegas than any other city in the whole country?
@@ -1316,7 +1334,13 @@ And the other thing I said, "who is going to be the next president?" Because the
 Uh-huh.
 
 [01:20:01] George Green:  
-And they told me Jimmy Carter, and my answer was Jimmy who? And they told me he was the Democratic governor of Georgia, and I told them I was been voting Republican. And the ending of the conversation was it didn't make any difference which one we voted for? They controlled them both. And I said, well, I knew that because I'd been running around with them. There's just enormous amounts of money and power that's behind the scenes. So anyway, I said, well, I need to think about this because I just started this $100 million project. And they said, don't worry about it. We'll put that on ice or warehouse it. And I said, with who? And they told me Chemical Bank. And I said, okay, you can do that. And I said, well, what is this job, you know? And so they said, well, sit down and talk to Ted. So I sat with Ted Kennedy. And Ted says, George, you're going to love this job. We're going to send you around all of the state Democratic functions to raise money for the National Democratic Party.
+And they told me Jimmy Carter, and my answer was Jimmy who?
+
+[01:20:04] Art Bell:  
+Mm-hmm.
+
+[01:20:05] George Green:  
+And they told me he was the Democratic governor of Georgia, and I told them I was been voting Republican. And the ending of the conversation was it didn't make any difference which one we voted for? They controlled them both. And I said, well, I knew that because I'd been running around with them. There's just enormous amounts of money and power that's behind the scenes. So anyway, I said, well, I need to think about this because I just started this $100 million project. And they said, don't worry about it. We'll put that on ice or warehouse it. And I said, with who? And they told me Chemical Bank. And I said, okay, you can do that. And I said, well, what is this job, you know? And so they said, well, sit down and talk to Ted. So I sat with Ted Kennedy. And Ted says, George, you're going to love this job. We're going to send you around all of the state Democratic functions to raise money for the National Democratic Party.
 
 [01:20:59] Art Bell:  
 Now, all this, and you had told them you're a Republican. You would think that would set off some alarm bells with them.
@@ -1748,7 +1772,19 @@ Very interesting.
 Yeah, and I never read Corso's book, but he seems to be a very credible person. I know he's dead now.
 
 [01:41:31] Art Bell:  
-He was a very credible person. Yes, I had three rather extended opportunities to interview him. Yes, and he came across as completely genuine.
+He was a very credible person.
+
+[01:41:34] Caller 15 (Jeff):  
+He does.
+
+[01:41:34] Art Bell:  
+Yes, I had three rather extended opportunities to interview him.
+
+[01:41:39] Caller 15 (Jeff):  
+Yes, and -
+
+[01:41:40] Art Bell:  
+And he came across as completely genuine.
 
 [01:41:43] Caller 15 (Jeff):  
 Well, that's all I wanted to say, Art. And enjoy listening.
@@ -2144,7 +2180,7 @@ I was about to say, how many of your visions actually come true?
 Yeah, but about three years ago I had two brain aneurysms, and I haven't had a darn one since.
 
 [02:04:02] Art Bell:  
-That's interesting.
+That's interesting, isn't it?
 
 [02:04:03] Caller 22 (Dave):  
 Yeah, it really bugs me. And I've only had one dream since, and that was one of those ones you can't talk about.

@@ -564,7 +564,13 @@ Well, I hope we have learned from all this in the past, but in the future, we wi
 Do you believe there are many, many people who believe that there has been contact and there are people being contacted now? Do you think that is wishful thinking or that it could be true?
 
 [00:42:45] Erich von Däniken:  
-First, I have to confess, although I'm still 63 years old, I never saw a UFO. Maybe I'm afraid that when Erich von Däniken shows up, they run away. But on the other hand, I know that in the UFO communities there is a lot of rubbish and nonsense going around, and a lot of belief and scepticism too. But still, we have some honorable, integral personalities on this planet who had obviously contact with extraterrestrials. So I have no alternative as to believe to these honest people that there is something out there which has been observed by them.
+First, I have to confess, although I'm still 63 years old, I never saw a UFO. Maybe I'm afraid that when Erich von Däniken shows up, they run away. But on the other hand, I know that in the UFO communities there is a lot of rubbish and nonsense going around,
+
+[00:43:03] Art Bell:  
+Yes.
+
+[00:43:03] Erich von Däniken:  
+And a lot of belief and scepticism too. But still, we have some honorable, integral personalities on this planet who had obviously contact with extraterrestrials. So I have no alternative as to believe to these honest people that there is something out there which has been observed by them.
 
 [00:43:25] Art Bell:  
 You are Swiss.
@@ -966,7 +972,19 @@ I know the story. It was
 Yeah.
 
 [01:03:33] Erich von Däniken:  
-Even produced in a TV, which was made by BBC in England. But it's one of the scientific theories, just one of the 15, and I personally don't believe in it because Nazca is so real that the airstrips look really like airstrips. Then we have big geometrical figures on Nazca, and these geometrical figures they definitely have to do with the airstrips because they are linked together. And I don't believe the story of the shamans concerning Nazca. Although I know it's possible that people have out-of-body experiences.
+Even produced in a TV, which was made by BBC in England.
+
+[01:03:38] Caller 6:  
+Uh-huh.
+
+[01:03:38] Erich von Däniken:  
+But it's one of the scientific theories, just one of the 15, and I personally don't believe in it because Nazca is so real that the airstrips look really like airstrips. Then we have big geometrical figures on Nazca, and these geometrical figures they definitely have to do with the airstrips because they are linked together.
+
+[01:04:01] Caller 6:  
+Uh-huh.
+
+[01:04:02] Erich von Däniken:  
+And I don't believe the story of the shamans concerning Nazca. Although I know it's possible that people have out-of-body experiences.
 
 [01:04:10] Caller 6:  
 Right, because I've had them, and sometimes you know you end up feeling like you're almost getting lost, but somehow you find your way back. But-

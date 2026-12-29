@@ -875,7 +875,13 @@ And I then, you know, just out of curiosity, I called him up and I says, "Hi, ho
 Well, I described how the video hit me when you first saw his videos. How did they hit you?
 
 [00:46:36] Neil Slade:  
-Well, first of all, what you're seeing on the website is the RealVideo version, which is I don't know one-tenth of the frame rate.
+Well, first of all, what you're seeing on the website is the RealVideo version,
+
+[00:46:42] Art Bell:  
+Mm-hmm.
+
+[00:46:42] Neil Slade:  
+which is I don't know one-tenth of the frame rate.
 
 [00:46:46] Art Bell:  
 Oh, I know.
@@ -1736,13 +1742,19 @@ In a cave.
 In a cave, and I mean this in a literal sense. In his discipline, he went off, spent 11, and I have the date. I even have the dates here somewhere. Let's see. So people don't think I'm making this up. Dum dum dum dum dum. When he was 24 years, he became there's a certain position in South India. Oh, he let's see. He became Shankaracharya of Kav-. I can't say.
 
 [01:49:08] Art Bell:  
-So he did this in
+So he did this in India?
 
 [01:49:09] Neil Slade:  
-He did this in India.
+He did this-
+
+[01:49:11] Art Bell:  
+In India?
+
+[01:49:11] Neil Slade:  
+Yes.
 
 [01:49:12] Art Bell:  
-Yes. Uh-huh.
+Uh-huh.
 
 [01:49:13] Neil Slade:  
 Okay. This was in 1952. He returned to the Himalayas to intensify his meditative practices in the monasteries in the Swami G's, and they're talking about Swami Rama tradition. And I'm reading from his biography here. It is required that the students spend a certain amount of time in isolation in a cave. He lived for 11 months in a very small cave without seeing another person or coming out of the cave. Food was left outside the cave, and cleansing of the body was done through vigorous pranayama practices, which I know personally to be breathing exercises. Only a tiny point of light came through a hole in the ceiling of the cave. So he did exactly this. They didn't. They don't have the float chambers in India. They have caves, and through this period of very

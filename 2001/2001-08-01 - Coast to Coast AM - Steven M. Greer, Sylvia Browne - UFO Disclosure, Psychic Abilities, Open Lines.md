@@ -1366,7 +1366,25 @@ Right,
 I just counted up to you know stupid background noise and nerves and ignored it. So I wonder how you'd know how you'd discern.
 
 [02:01:57] Sylvia Browne:  
-I don't know. It's a different feeling. It's almost a I don't know what it is. It's called like a silent alarm. I know the difference between anxieties that I might be having to that sort of dead calm, hollow knowing. Yes, knowing. But I don't see you by the way ever crashing and burning anywhere.
+I don't know. It's a different feeling. It's almost a I don't know what it is. It's called like a silent alarm. I know the difference between anxieties that I might be having to that sort of dead calm,
+
+[02:02:14] Art Bell:  
+Yeah.
+
+[02:02:15] Sylvia Browne:  
+Hollow.
+
+[02:02:17] Art Bell:  
+Knowing.
+
+[02:02:18] Sylvia Browne:  
+Yes, knowing.
+
+[02:02:19] Art Bell:  
+Yeah.
+
+[02:02:19] Sylvia Browne:  
+Mm-hmm. But I don't see you by the way ever crashing and burning anywhere.
 
 [02:02:27] Art Bell:  
 Well, that's good to hear, and I'll remember that for sure on my next airplane flight.
@@ -1932,10 +1950,28 @@ Tragic. But I was surprised to hear you had a repeat of a doctor that was on, an
 Yes.
 
 [02:37:01] Caller 5 (Reggie):  
-And he said he didn't know about it, and the reports that I heard here.
+And he said he didn't know about it, and the reports that I heard here on the news.
 
 [02:37:06] Art Bell:  
-Yes, I recall. Well, let me tell you, I just had an MRI, as I think you're aware. And I intentionally closed my eyes and almost went into a, even despite the noise of the MRI machine, I almost went into a meditative state, because I wanted to really see if I could see an effect, and I did. I surely did. I closed my eyes and clouds began to form, light clouds, very light, bright clouds, and they would quickly move out of my apparent field of vision, and another one would form and move out of my field of vision, and so the electromagnets in that thing were obviously having an effect on my brain, and that's the only effect I felt. No ghosties, no goblins, nothing like that.
+Yes, I recall. I recall. Well, let me tell you, I just had an MRI,
+
+[02:37:12] Caller 5 (Reggie):  
+Mm-hmm.
+
+[02:37:12] Art Bell:  
+As I think you're aware.
+
+[02:37:13] Caller 5 (Reggie):  
+Mm-hmm.
+
+[02:37:14] Art Bell:  
+And I intentionally closed my eyes and almost went into a, even despite the noise of the MRI machine, I almost went into a meditative state, because I wanted to really see if I could see an effect, and I did. I surely did. I closed my eyes and clouds began to form, light clouds, very light, bright clouds, and they would quickly move out of my apparent field of vision, and another one would form and move out of my field of vision, and so the electromagnets in that thing were obviously having an effect on my brain,
+
+[02:37:51] Caller 5 (Reggie):  
+Mm-hmm.
+
+[02:37:51] Art Bell:  
+and that's the only effect I felt. No ghosties, no goblins, nothing like that.
 
 [02:37:55] Caller 5 (Reggie):  
 Right.

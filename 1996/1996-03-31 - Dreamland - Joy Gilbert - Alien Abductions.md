@@ -1521,7 +1521,7 @@ Well, Art, I just have to say one thing to you, and that I understand why people
 Joy, thank you.
 
 [01:27:44] Joy Gilbert:  
-[unclear] your show.
+[unclear] be on your show.
 
 [01:27:45] Art Bell:  
 Good night.

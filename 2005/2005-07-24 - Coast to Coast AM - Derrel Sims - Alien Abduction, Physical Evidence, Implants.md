@@ -560,7 +560,13 @@ The fact that not only I woke up, but I sat up and I stood up and started talkin
 Waking up.
 
 [00:47:19] Derrel Sims:  
-Well, I'm sitting up. I'm sitting up, and then I stand up and start walking around with all these wires hanging out of me, so to speak. And it was very similar to the same event. I recalled that that was it was much like the same event when I was three and a half, like being switched on. So that ability I later found useful with the encounters. Then I realized that there were other things that you can do. You don't have to be a victim laying there or anything. You can actually participate. You can actually hear what the entities are actually saying.
+Well, I'm sitting up. I'm sitting up, and then I stand up and start walking around with all these wires hanging out of me, so to speak.
+
+[00:47:24] Art Bell:  
+Uh-huh.
+
+[00:47:25] Derrel Sims:  
+And it was very similar to the same event. I recalled that that was it was much like the same event when I was three and a half, like being switched on. So that ability I later found useful with the encounters. Then I realized that there were other things that you can do. You don't have to be a victim laying there or anything. You can actually participate. You can actually hear what the entities are actually saying.
 
 [00:47:53] Art Bell:  
 Derrel, what do you think was done to you when you were switched off?
@@ -2273,7 +2279,13 @@ That's right.
 Do you think possibly that the coming Earth changes could be caused by the nearing of Nibiru or Planet X if it is Nibiru, just as they called the flood?
 
 [02:19:52] Art Bell:  
-Yes. Okay. Well, listen. All of that is perhaps reasonable to deduce from what we've heard from various guests and sources. I don't necessarily think that. No, it could be though, and everything she suggested could be, including in my mind. I must say, Derrel, I to some degree agree with her. Why not speculate that these are beings from the future, and then you've got a good motive for tampering with DNA because you're tampering with our DNA. But then your answer is, well, it would have already happened.
+Yes.
+
+[02:19:52] Caller 10:  
+Or caused the flood?
+
+[02:19:53] Art Bell:  
+Okay. Well, listen. All of that is perhaps reasonable to deduce from what we've heard from various guests and sources. I don't necessarily think that. No, it could be though, and everything she suggested could be, including in my mind. I must say, Derrel, I to some degree agree with her. Why not speculate that these are beings from the future, and then you've got a good motive for tampering with DNA because you're tampering with our DNA. But then your answer is, well, it would have already happened.
 
 [02:20:26] Derrel Sims:  
 They could fix the problem. I would be that my story would be, I don't remember anything, and there wasn't even an event. I wouldn't even know that it happened. They could fix that. I simply wouldn't know.

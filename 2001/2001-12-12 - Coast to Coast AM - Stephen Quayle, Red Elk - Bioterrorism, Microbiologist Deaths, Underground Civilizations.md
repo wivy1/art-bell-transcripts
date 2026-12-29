@@ -1352,7 +1352,13 @@ Indeed, they have.
 Long as we've been talking, we've somehow told each other about this.
 
 [01:41:03] Red Elk:  
-Excuse me, but the white ancestors on my white side-you know, your own ancestors-and by white, I'm encompassing all colors other than Indian, okay, and we've all had our fables, our myths, our tales, our fairies, and little people, and over the ages, it became that, but that did not stop that, and these things do exist, these beings do exist, and you know, in my training, I've learned how to have them come to me or me go to them or whatnot, and even sit down and I don't drink beer, but to the elves, you know, if I know they're coming, I'll go out and buy a couple of beers or three or four beers depending on and we'll sit down and chat and good little people. Then there's the other kind, you know, the bad side. But a lot of those bad side little people are much more recent. They're from the last two earth flips.
+Excuse me, but the white ancestors on my white side-you know, your own ancestors-
+
+[01:41:08] Art Bell:  
+Mm-hmm.
+
+[01:41:09] Red Elk:  
+And by white, I'm encompassing all colors other than Indian, okay, and we've all had our fables, our myths, our tales, our fairies, and little people, and over the ages, it became that, but that did not stop that, and these things do exist, these beings do exist, and you know, in my training, I've learned how to have them come to me or me go to them or whatnot, and even sit down and I don't drink beer, but to the elves, you know, if I know they're coming, I'll go out and buy a couple of beers or three or four beers depending on and we'll sit down and chat and good little people. Then there's the other kind, you know, the bad side. But a lot of those bad side little people are much more recent. They're from the last two earth flips.
 
 [01:42:18] Art Bell:  
 Earth flips.

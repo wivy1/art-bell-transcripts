@@ -1766,7 +1766,13 @@ It's a real wild guess, Art. I mean, don't...
 Oh, that's fine. I live in the world of wild guesses. All right. If that's the case, then the next big question is: What is the purpose of the Sphinx of the pyramids? And if you lean in that direction, then what would you guess for with regard to a purpose?
 
 [01:33:24] Caroline Davies:  
-Oh, that opens a huge can of worms, doesn't it? Because when you ask me that, I'm going. Well, I don't have quite all the intellectual, you know, stuff that needs to go with that to say that. I've had personal experiences with the pyramids on the Giza Plateau.
+Oh, that opens a huge can of worms, doesn't it?
+
+[01:33:29] Art Bell:  
+Hmm!
+
+[01:33:30] Caroline Davies:  
+Because when you ask me that, I'm going. Well, I don't have quite all the intellectual, you know, stuff that needs to go with that to say that. I've had personal experiences with the pyramids on the Giza Plateau.
 
 [01:33:44] Art Bell:  
 All right, let's talk about that because I, I am. I've had it. We do a yearly cruise, you know, and I changed the cruise coming up. We were going to do one cruise of the Eastern Med, and I said, "No. I want to go see the pyramids," and I have felt drawn to the pyramids and to the Sphinx for a very long time. So I'm going to do it. I'm just plain going to do it. I want to go, and I don't know why I feel drawn to it, but I do. And so you were there.
@@ -1934,7 +1940,13 @@ Uh-huh.
 he would fit into almost, I would think, that category. And yet he went in, and despite his best efforts to stay nasty, I'm sure he had some transformational experience in there.
 
 [01:49:31] Caroline Davies:  
-Well, he did. The difference between him and someone who may not feel that there is anything other than the physical, you know, this is rock. He had quite a background in expanded consciousness and so on and so forth. It's just that very often, even if someone has expanded, well, what I call expanded consciousness, you can figure out what that is. They may be able to say the correct words, but they're not quite able to act out.
+Well, he did. The difference between him and someone who may not feel that there is anything other than the physical, you know, this is rock.
+
+[01:49:39] Art Bell:  
+Mm-hmm.
+
+[01:49:39] Caroline Davies:  
+He had quite a background in expanded consciousness and so on and so forth. It's just that very often, even if someone has expanded, well, what I call expanded consciousness, you can figure out what that is. They may be able to say the correct words, but they're not quite able to act out.
 
 [01:50:01] Art Bell:  
 The door, the door is not really open.
@@ -1991,7 +2003,19 @@ Hi, Caroline. This is Cindy from Prompt.
 Hello.
 
 [01:52:52] Caller 25 (Cindy):  
-And in '93, I had an experience. I'd been really sick, and I'd woke up one morning, and I'd just been out of the hospital for a couple of days, and I went into this trance-like, and I was wandering in the land of Egypt in the sands and the grounds and everything were orchid and had shadows and I was just a young child and I was in the marketplace and I was looking for the house of Mosley and when I woke up I felt really, really bad and I kept feeling worse and worse and later on that night I arrested three times and I just you know it's just something that I will never ever forget. I mean it was just so vivid and so beautiful and so real.
+And in '93, I had an experience. I'd been really sick, and I'd woke up one morning, and I'd just been out of the hospital for a couple of days, and I went into this trance-like, and I was wandering in the land of Egypt in the sands and the grounds and everything were orchid and had shadows and I was just a young child and I was in the marketplace and I was looking for the house of Mosley and when I woke up I felt really, really bad and I kept feeling worse and worse and later on that night I arrested three times.
+
+[01:53:38] Caroline Davies:  
+Wow.
+
+[01:53:39] Caller 25 (Cindy):  
+And I just, you know, it's just something that I will never ever forget.
+
+[01:53:43] Caroline Davies:  
+Mm-hmm.
+
+[01:53:43] Caller 25 (Cindy):  
+I mean it was just so vivid and so beautiful and so real.
 
 [01:53:48] Art Bell:  
 All right, well, thank you. Caroline, I've had about two days or three days of really strange calls about people experiencing sleep paralysis. What they call sleep paralysis, suddenly in an apparent wakeful state, unable to move, simply absolutely paralyzed. Many of the people who sort of give in to the experience or decide to let it go, which is something I don't think I can do-I haven't been able to yet-begin to talk about out of body or a feeling that they're out of body, that it starts to become an out-of-body experience. And so I kind of startled a little when you mentioned lying in the King's Chamber and being in a state of paralysis. How long did that last?

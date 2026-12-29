@@ -34,7 +34,7 @@ To a high end of what we call strategic incapacitation, where you can bring down
 You can bring down a nation without dropping hard bombs, smart or dumb, and killing people-an entire nation.
 
 [00:06:28] John B. Alexander:  
-I think you can certainly have impact on complex targets such as that, but you know, difficult to do.
+All right. I think you can certainly have impact on complex targets such as that, but you know, difficult to do.
 
 [00:06:38] Art Bell:  
 Right

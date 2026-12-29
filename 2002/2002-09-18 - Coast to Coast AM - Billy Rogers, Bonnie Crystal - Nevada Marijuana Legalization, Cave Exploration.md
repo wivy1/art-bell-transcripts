@@ -476,7 +476,13 @@ Now, I called my local. I've got a power cooperative here in Pahrump, Nevada, an
 Right.
 
 [00:50:41] Art Bell:  
-So, he's so interested, Bonnie, in where this power is coming from. In the next week or so, he's going to come out and do some tests, bring equipment and do some tests on this wire to ground and find out what the hell we've got here. He doesn't know either. I mean, I think we're perhaps talking about. I mean Tesla was working on two things: one, free power from the air, and two, trying to transmit power through the air. And maybe that's not what this is, but Bonnie, I think that it might be. Could it be?
+So, he's so interested, Bonnie, in where this power is coming from. In the next week or so, he's going to come out and do some tests, bring equipment and do some tests on this wire to ground and find out what the hell we've got here. He doesn't know either. I mean, I think we're perhaps talking about. I mean Tesla was working on two things: one, free power from the air,
+
+[00:51:03] Bonnie Crystal:  
+Right.
+
+[00:51:03] Art Bell:  
+and two, trying to transmit power through the air. And maybe that's not what this is, but Bonnie, I think that it might be. Could it be?
 
 [00:51:17] Bonnie Crystal:  
 Well, you know, throughout the world, all in the atmosphere, there is an electric charge, and it gets more and more as you get higher above the surface of the earth. And there's even a differential between your feet and your head as you stand there outside. There's hundreds of volts of difference between your head and your feet, and now you've got this big wire that's stretched up high in the air, and it's picking up that voltage, and it's probably enough to charge a battery, charge up a flashlight, or something like that with it.
@@ -1384,7 +1390,13 @@ Right. What a classic picture! I love Journey to the Center of the Earth. And as
 Really? All right. Here's something on my website that I would like to explain. When I first saw it, of course, we had proposed to do a show with you a long time ago, and my back prevented that. But you have this diagram. Again, folks, go to my website `artbell.com`, program tonight's guest Bonnie Crystal, and you'll see related info. There's this Wildcard Cave diagram, and we've got it separately listed here. And when I first saw this, I exploded laughing. I have this is in the Andes in South America. This is the cave that you talked about.
 
 [01:47:50] Bonnie Crystal:  
-Yes, it's one of the caves. The day that I talked to you on the satellite phone on this program back in '99, in July- I discovered this cave and explored it. You know, threw a rope down, and I was with my friend Cynthia, who was also on the expedition with me. It was just the two of us out there, and we nearly stumbled into this cave. I'm literally, you know, some of the places around there. You walk along, and you have to really watch every step, or you might drop down a hole like this. But that very day that I talked to you, I found this cave, and I thought, and it was right on the ridge. You know, if you consider the Rocky Mountains as they go down through North America, and then they kind of go down and think of them as extending down through Central America and down into South America, and eventually become the Andes. It's really, in a way, geologically speaking, it's kind of like the a long mountain chain that goes down through the spine of the continents. And you always say on your program, east of the Rockies, call this one number. West of the Rockies, call this. And the Wildcard line. Well, here we were on the top of this continental divide down there. And I said, this is the Wildcard Cave. It's neither east of the Rockies nor west of the Rockies.
+Yes, it's one of the caves. The day that I talked to you on the satellite phone on this program back in '99, in July- I discovered this cave and explored it. You know, threw a rope down, and I was with my friend Cynthia, who was also on the expedition with me. It was just the two of us out there, and we nearly stumbled into this cave. I'm literally, you know, some of the places around there. You walk along, and you have to really watch every step, or you might drop down a hole like this. But that very day that I talked to you, I found this cave, and I thought, and it was right on the ridge. You know, if you consider the Rocky Mountains as they go down through North America, and then they kind of go down and think of them as extending down through Central America and down into South America,
+
+[01:48:46] Art Bell:  
+Right.
+
+[01:48:46] Bonnie Crystal:  
+and eventually become the Andes. It's really, in a way, geologically speaking, it's kind of like the a long mountain chain that goes down through the spine of the continents. And you always say on your program, east of the Rockies, call this one number. West of the Rockies, call this. And the Wildcard line. Well, here we were on the top of this continental divide down there. And I said, this is the Wildcard Cave. It's neither east of the Rockies nor west of the Rockies.
 
 [01:49:15] Art Bell:  
 So you call it the Wildcard Cave. How high up in the Andes were you when you found this?

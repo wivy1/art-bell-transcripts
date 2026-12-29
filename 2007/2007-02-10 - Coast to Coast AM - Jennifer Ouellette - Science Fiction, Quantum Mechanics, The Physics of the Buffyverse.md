@@ -826,7 +826,13 @@ Yeah.
 In other words, in your hand, instead of having to have a card, it would be a lot more secure to just sort of wave your hand over the sensor.
 
 [01:02:54] Jennifer Ouellette:  
-Yes, and they are experimenting with RFID tags, you know, implanted sort of things. I mean, it is not all that far out. And so, yes, I can see how that would make some people uncomfortable. Either you're comfortable with the technology or not. But eventually, I think people get used to it. We don't think anything about, you know, supermarket barcoding anymore.
+Yes, and they are experimenting with RFID tags, you know-
+
+[01:02:57] Art Bell:  
+Mm-hmm.
+
+[01:02:58] Jennifer Ouellette:  
+Implanted sort of things. I mean, it is not all that far out. And so, yes, I can see how that would make some people uncomfortable. Either you're comfortable with the technology or not. But eventually, I think people get used to it. We don't think anything about, you know, supermarket barcoding anymore.
 
 [01:03:15] Art Bell:  
 No, and I often wonder, you know, when they're sitting there ringing up 120 things that you just bought, and you're not paying. I don't pay attention. I really don't pay attention. I'm sure there are a lot of people who do, but you've got to wonder: Are they really getting the price right?

@@ -776,10 +776,10 @@ No, and I never did get a call back from them. They seemed when I first alerted 
 Now, for the sake of the audience, the trailer suggested a 25-year cover-up was about to end, and in the trailer we're talking about, they show the real face at Cydonia.
 
 [00:53:23] Richard C. Hoagland:  
-The real Cydonia images,
+The real Cydonia images, yes.
 
 [00:53:24] Art Bell:  
-Yes. Yeah, that's right. So, without with NASA not wanting to comment, this whole thing.
+Yeah, that's right. So, without with NASA not wanting to comment, this whole thing.
 
 [00:53:30] Richard C. Hoagland:  
 There is some new news on this front, Art.
@@ -1430,7 +1430,13 @@ Yeah, I would love that opportunity. I want to mention that when I first saw the
 So in other words, translated, Kynthia, for an expert like yourself, I mean the general public looked at only the new photos and went, "What a bunch of crap! That's the face is not really a face. It was a trick of light and shadows the whole time." But for an expert, add on the additional angles that you got, carefully adding to the original photos, you confirmed, in fact.
 
 [01:49:55] Kynthia:  
-Exactly, exactly, and not only that, I was able to create the model whereby I can do a sunrise, sunset, and I can simulate exactly the MGS image where it looks like that, and the mouth disappears, and all the features change, and then as the light goes over, it morphs, and you see the Vikings. And if you see the Mars movie on Richard's site, you'll see this morphing sequence.
+Exactly, exactly, and not only that, I was able to create the model whereby I can do a sunrise, sunset, and I can simulate exactly the MGS image where it looks like that, and the mouth disappears, and-
+
+[01:50:11] Art Bell:  
+Wow.
+
+[01:50:11] Kynthia:  
+All the features change, and then as the light goes over, it morphs, and you see the Vikings. And if you see the Mars movie on Richard's site, you'll see this morphing sequence.
 
 [01:50:25] Richard C. Hoagland:  
 Which, by the way, would have been incredibly spectacular for De Palma to have put in the film. Can you imagine the vista where the astronauts are gathered and they're watching sunrise over the face, the dawn, Martian dawn behind it? Which, of course, I described in great detail in Monuments and then Kynthia. Many years later, with her three-dimensional modeling, was actually able now to create that scene, and it's up on the computer, so everybody can now see it. It's a large file. There's a couple of very large files you have to download, but they're well worth it to take the time.

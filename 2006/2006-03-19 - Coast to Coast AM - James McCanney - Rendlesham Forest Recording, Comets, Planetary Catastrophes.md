@@ -48,10 +48,10 @@ Uh huh. Is there any other word that you could even think of that would apply ot
 Hostile takeover is the word that comes to mind.
 
 [00:08:05] Art Bell:  
-Hostile takeover. All right, thank you very much. I want to get as many comments as I can. East of the Rockies, you're on the air.
+Hostile takeover. All right, thank you very much. I want to get as many comments as I can. East of the Rockies, you're on the air. Hi.
 
 [00:08:10] Caller 2:  
-Hi. Hello.
+Hello.
 
 [00:08:11] Art Bell:  
 Hi. Turn your radio off, please.

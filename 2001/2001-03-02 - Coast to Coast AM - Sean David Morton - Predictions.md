@@ -89,7 +89,19 @@ Yes, indeed.
 You just had I know all the trials and tribulations you've been through, and I'm just all I can say is I'm so proud of you that you've seen it all through and come back to us.
 
 [00:09:11] Art Bell:  
-Very kind of you. Thank you. We have so much, so much to talk about. And you know what? Let me start here. There is a prediction right now of virtually the perfect storm hitting the Northeast where you are right now. They're talking about a foot of snow or more. I mean, they're really sounding worried. I've got the Reuters news story here, and apparently a cold front coming from Canada, just like with the perfect storm before, and all this incredible moisture sweeping out across us, moving east, and a front that they say is going to turn around, go in the wrong direction, are going to all collide and create this horrendous storm. Maybe you've been hearing about that?
+Very kind of you. Thank you. We have so much, so much to talk about. And you know what? Let me start here.
+
+[00:09:19] Sean David Morton:  
+Sure.
+
+[00:09:19] Art Bell:  
+There is a prediction right now of virtually the perfect storm
+
+[00:09:26] Sean David Morton:  
+Yes.
+
+[00:09:26] Art Bell:  
+hitting the Northeast where you are right now. They're talking about a foot of snow or more. I mean, they're really sounding worried. I've got the Reuters news story here, and apparently a cold front coming from Canada, just like with the perfect storm before, and all this incredible moisture sweeping out across us, moving east, and a front that they say is going to turn around, go in the wrong direction, are going to all collide and create this horrendous storm. Maybe you've been hearing about that?
 
 [00:09:52] Sean David Morton:  
 Yeah, out here, and it's the only thing that I can say about it is that when I was doing meditations on the weather patterns and the weather forecasts throughout the United States, and then I published those in October, I stated very emphatically that I was getting what appeared to be an artificial energy that was coming out of Alaska, and I said back then that it looked to me as though a series of things were happening across the United States, and this was kind of strange because the last time I was on the program, which was the December 29th show with Ian Punnett, I had described in the newsletter that what I saw coming for the United States was a series of weather patterns that didn't look like weather. They looked more like terrorist actions. Literally, where the weather patterns would be 40, 50, you know, rather balmy during the beginning part of a week, and then would slam down to very, very low temperatures. Literally in the Midwest to 30, 40, 50 below with wind chill factors that you would literally have summer on a Monday and then winter on a Wednesday, which has in fact happened in California where we had and it's that was exactly the headline was summer on Monday, winter on Wednesday because it was 50, 60, it was about 65 degrees or so in Hermosa Beach where I live, and then on Wednesday it actually snowed as far down as the San Fernando Valley.
@@ -575,7 +587,7 @@ Okay, `delphiassociates.org`, 888-452-7999, and we also you know it's all tax de
 Are you?
 
 [00:53:49] Sean David Morton:  
-We don't turn anybody away, so we actually have a very large- I said this on your show before that we give the newsletter for free to people that are indigent, handicapped, incarcerated. So you know we're not trying to clip anybody.
+We don't turn anybody away, so we actually have a very large- I said this on your show before that we give the newsletter for free to people that are indigent, handicapped, incarcerated. So you know we're not trying to clip anybody for the cash here.
 
 [00:54:05] Art Bell:  
 Oh, you're going to get. Do you know how many letters I get from people in the joint?
@@ -1163,7 +1175,7 @@ No, I didn't.
 It just flipped, and when the polarity flips, you know you're at the peak of the solar cycle. That was the peak, and of course that means we'll be in the peak for some time here.
 
 [01:59:24] Sean David Morton:  
-Oh, wow! Well, the biggest thing I-
+Oh, wow! Well, the biggest thing I thought was-
 
 [01:59:27] Art Bell:  
 What do you mean, "Oh, wow"? What does that mean?
@@ -1793,7 +1805,7 @@ Oh, hello. Am I on?
 Yes.
 
 [02:44:52] Caller 9:  
-Oh, great. Okay, real quickly, I wanted to ask about what you think the effect of G.W. Bush's policies on the environment recently, or I think just yesterday, refusing to participate in the Kyoto Conference on global warming and slashing, I believe it was 22% from the renewable fuels and energy program and drilling in Alaska. I'm just wondering, what do you think the effect it will be on the global warming, accelerating it or the weather changes, and what can we do to? Do you think we can influence him to reverse it? I mean, this is big oil.
+Oh, great. Okay, real quickly, I wanted to ask about what you think the effect of G.W. Bush's policies on the environment recently, or I think just yesterday, refusing to participate in the Kyoto Conference on global warming and slashing, I believe it was 22% from the renewable fuels and energy program and drilling in Alaska. I'm just wondering, what do you think the effect it will be on the global warming, accelerating it or the weather changes, and what can we do to? Do you think we can influence him to reverse it? I mean, this is big oil, I think.
 
 [02:45:26] Sean David Morton:  
 Yeah, all I can tell you is you know I mean you know what you see is what you get with GW and you know he's a big oil family. They're just going to drill the snot out of Alaska, and you know he's unfortunately his reversal of a lot of ecological policies, especially when people are going to be screaming at you know gas prices at $2 a gallon and-

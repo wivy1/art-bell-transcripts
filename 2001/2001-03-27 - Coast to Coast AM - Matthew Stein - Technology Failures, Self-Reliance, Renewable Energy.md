@@ -692,7 +692,13 @@ Okay. Okay. It's all a big scam, and we all know this. And they're going to try 
 Yes, right through the air. Yes.
 
 [00:42:15] Caller 6:  
-Okay. So what you do is you use an amplified AM signal, and you use a modified speaker that bounces a piston that's actually a coil that runs a generator in your electric vehicle. So basically, what you have is little solar-powered AM transfer stations that send out a pulse.
+Okay. So what you do is you use an amplified AM signal, and you use a modified speaker that bounces a piston that's actually-
+
+[00:42:24] Art Bell:  
+What?
+
+[00:42:25] Caller 6:  
+A coil that runs a generator in your electric vehicle. So basically, what you have is little solar-powered AM transfer stations that send out a pulse.
 
 [00:42:35] Art Bell:  
 You know what? You know what? I'm thinking on one of my open lines shows pretty soon. I'm going to do a mad scientist night. I love it. You would really qualify. So call me, all right?

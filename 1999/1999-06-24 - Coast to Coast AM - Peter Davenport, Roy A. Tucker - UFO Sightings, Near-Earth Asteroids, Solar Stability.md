@@ -2100,7 +2100,13 @@ At 50 power magnification, it appeared to subtend an angle about like you were l
 Yeah, uh-huh.
 
 [02:21:51] Roy A. Tucker:  
-Oh goodness. That would be a tough one. Let's see. Were you sufficiently familiar with the sky at that time to know if that-
+Oh goodness.
+
+[02:21:53] Art Bell:  
+Mm-mm-mm.
+
+[02:21:54] Roy A. Tucker:  
+That would be a tough one. Let's see. Were you sufficiently familiar with the sky at that time to know if that-
 
 [02:22:03] Caller 4:  
 I was a kid.

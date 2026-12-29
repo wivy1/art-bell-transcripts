@@ -1672,7 +1672,13 @@ All right. But you see, when you talk about motivation, Art and Mr. Donaldson, C
 Yeah, it could be any one of three or four different, what they call, rogue nations.
 
 [03:02:35] Caller 10:  
-Well, you see, a very simple political analysis that anybody could figure out is that at the time, in the summer of 1996, if anything would assure President Clinton of re-election, it would be an attack from a rogue nation. It would be a terrorist attack. There would be no political motivation to cover that up. That would be easy.
+Well, you see, a very simple political analysis that anybody could figure out is that at the time, in the summer of 1996, if anything would assure President Clinton of re-election, it would be an attack from a rogue nation. It would be a terrorist attack. There would be no political motivation to cover that up.
+
+[03:02:53] Art Bell:  
+Oh, I, I dis-
+
+[03:02:54] Caller 10:  
+That would be easy.
 
 [03:02:55] Art Bell:  
 I disagree 180%.
@@ -1771,7 +1777,7 @@ No. And it just, none of the physical evidence really supports what is being sai
 The military involvement in this was immediate, wasn't it?
 
 [03:11:14] William S. Donaldson:  
-It was immediate, and I think it was ordered right out of the White House, or somebody in the direct chain of command. It makes sense on one way, that the Navy does have some very, very good equipment, but it isn't normal procedure. Let's put it that way. And, I mean, if it was, the whole thing is, there were so many eyewitnesses that said that it was a missile, or looked like something went up and hit the airplane. The reaction, I think, was to contain the... to find out what happened, and then I think they ended up containing what they found.
+It was immediate, and I think it was ordered right out of the White House, or somebody in the direct chain of command. It makes sense on one way, that the Navy does have some very, very good equipment, but it isn't normal procedure. Let's put it that way. And, I mean, if it was, the whole thing is, there were so many eyewitnesses that said that it was a missile on media, or looked like something went up and hit the airplane. The reaction, I think, was to contain the... to find out what happened, and then I think they ended up containing what they found.
 
 [03:11:53] Art Bell:  
 Well, Bill, we're about the end of the show here. And again, I would ask that the audience contact the chairman of the Aviation Subcommittee, James Duncan, and request a congressional investigation be continued. These are sad days in America, Bill.
