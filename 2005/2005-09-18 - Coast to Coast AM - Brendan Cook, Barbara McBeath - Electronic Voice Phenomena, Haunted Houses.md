@@ -842,7 +842,10 @@ Aha! Oh, isn't that fascinating? All right, let's listen.
 We're going to start keeping documentation of the times of day, what the weather's like.
 
 [01:12:39] Art Bell:  
-Whispered. Whispered. So they had an infrared light radiating from the camera, and that was anybody challenged that? Was that not, that was a whisper. Yes,
+Whispered. Whispered. Okay, so they had an infrared light radiating from the camera, and that was - anybody challenge that? Was that not - that was a whisper, yes?
+
+[01:12:57] Brendan Cook:  
+Oh yeah.
 
 [01:12:57] Barbara McBeath:  
 Yes, it was very whispery. But she, she, even though it was a whisper, she was loud.
@@ -1073,7 +1076,7 @@ Oh yes.
 And how about pursuing that?
 
 [01:24:00] Brendan Cook:  
-It and seeing this is where it's a little different from what we do. I mean, it ties in, but not exactly. I don't think what they're contacting through things like Spiricom and all that is the same. I mean, they're obviously people that have lived and passed on, but I don't believe they're actual what you would call a ghost. I don't believe they're stuck here for some reason. I think they are actually on the other side.
+It - and see, and this is - this is where it's a little different from what we do. I mean, it ties in, but not exactly. I don't think what they're contacting through things like Spiricom and all that is the same. I mean, they're obviously people that have lived and passed on, but I don't believe they're actual what you would call a ghost. I don't believe they're stuck here for some reason. I think they are actually on the other side.
 
 [01:24:26] Art Bell:  
 Oh, you do?
@@ -1705,11 +1708,11 @@ I mean, with as much as we put into doing this, and you know, maintaining the we
 [01:59:07] Art Bell:  
 What can come of this, Brendan? Where can this go? I mean, okay, let's take the working assumption; it's real. Where can this go? Can we develop an ongoing talk, a relationship with the other side? Can we begin understanding, breaking down the barriers between here and the other side, or is it always going to be at a distance like this? You know, just getting little snatches and pieces.
 
-[01:59:33] Barbara McBeath:  
-You see, and that's the problem because I mean, you've got well, you know,
+[01:59:33] Brendan Cook:  
+You see, and that's - that's the problem because I - I mean, you've got - well -
 
 [01:59:41] Barbara McBeath:  
-It might be very different 10 years from now as the technology develops, where whole conversations can be taking place.
+You know, it might be very different 10 years from now as the technology develops, where whole conversations can be taking place.
 
 [01:59:51] Brendan Cook:  
 But and see, what I was about to say is, I just don't know if we, as human beings, where we're at right now, are able to completely understand what's going on.
@@ -2063,7 +2066,7 @@ And that's true. Yes, definitely.
 A big, big question that we've had. I mean, how many, how often do you get these? What we call in radio doubles.
 
 [02:16:39] Brendan Cook:  
-You know, I it's hard. I would say probably 50%, but -
+You know, I it's hard. I would say probably 50%, but - I don't think -
 
 [02:16:48] Art Bell:  
 See that really goes then to the theory that it's not a contemporary interaction, but it's just a sort of a glimpse at two worlds, and you're catching little bits of what's coming from another world, and half the time, by your own admission, it collides with something you're saying

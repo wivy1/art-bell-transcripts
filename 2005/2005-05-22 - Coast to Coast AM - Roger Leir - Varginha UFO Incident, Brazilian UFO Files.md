@@ -1534,10 +1534,10 @@ Others have claws with a little canal in on them that contain the gland that put
 So was this procedure that the doctor was doing? Was all of this in some way recorded?
 
 [02:13:05] Roger Leir:  
-Were there cameras in the room?
+Were there cameras in the room? Is that the question?
 
 [02:13:07] Art Bell:  
-That's right. Yes.
+That's right. Yes. Mm-hmm.
 
 [02:13:09] Roger Leir:  
 No. He said there were no military personnel in the room. They were all outside. But he, the intimidation was there, and he was not supposed to come out until the job was done.
@@ -1567,7 +1567,13 @@ I'm sure all that's true. Yes, but not in Brazil.
 Not in Brazil. No. Jumping to the end, the supposedly the bodies were taken to the University of Campinas, and it was that area that during the Civil War, some tunnels were dug and rooms were set up.
 
 [02:14:16] Art Bell:  
-Wait, wait, wait, wait! The bodies were taken. Right now, what? I want to know what happened to this alien.
+Wait, wait, wait, wait! The bodies were taken.
+
+[02:14:19] Roger Leir:  
+Right.
+
+[02:14:20] Art Bell:  
+Now, what? I want to know what happened to this alien.
 
 [02:14:22] Roger Leir:  
 Yeah. Okay. Let's. I just threw that in.

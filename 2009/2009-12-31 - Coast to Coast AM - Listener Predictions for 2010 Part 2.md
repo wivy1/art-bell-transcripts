@@ -1243,10 +1243,10 @@ So the word homosexual becomes the word homophile.
 Homophile.
 
 [01:25:42] Art Bell:  
-There certainly is a lot going on in the homosexual world, isn't there? In the homophile world, in other words, people same-sex marriages now in Mexico City about the last place you would ever expect. And
+There certainly is a lot going on in the homosexual world, isn't there? In the homophile world, in other words, people same-sex marriages now in Mexico City about the last place you would ever expect.
 
 [01:25:55] Caller 28 (Angela):  
-Brazil, as you said,
+And, and Brazil, as you said.
 
 [01:25:57] Art Bell:  
 Yeah. Yeah, it's absolutely wild. That has not happened here yet, though. As I mentioned yesterday, there is an abnormally large number of gay people in the Philippines, and it's just sort of part of the culture, and nobody blinks twice here. It's very unusual, and yet it's a you know 87% Catholic country. Just impossible to understand. I appreciate your call. Thank you very, very much. And it does feel there is some different feel about this year, isn't there? Some very different feel. First-time caller line. You are on the air. Hello.
@@ -1513,13 +1513,25 @@ Yeah, you know, you call it catastrophic events or dramatic events. I mean, when
 All right, well, well said. I- we'll have to see what happens, but it is beginning to feel as though we're sort of on the verge of something big, and I guess there could be a big rise in religion. I think, though, that it would have to be precipitated by some large event. Wouldn't it be wonderful to have some sort of miracle? Miracle is that too strong a word? I really mean miracle. Some modern day, undeniable, irrefutable miracle, and that would that has a strong chance. I think of changing the world. Okay, let's go to the international line. I believe it would have been on the air. Let's go instead to a wild card line. You are on the air.
 
 [01:43:01] Caller 33:  
-Hi, Art. I have a prediction for south of the border in Mexico.
+Hi, Art.
+
+[01:43:02] Art Bell:  
+Hello.
+
+[01:43:02] Caller 33:  
+I have a prediction for south of the border in Mexico.
 
 [01:43:08] Art Bell:  
 Okay.
 
 [01:43:08] Caller 33:  
-The drug cartels there are going to get so powerful that the Mexican government is going to lose the war on drugs, despite any the U.S. coming through. And two things will happen: there'll be a coup d'état there, where the government will be toppled. And the U.S. will be forced to consider whether to go down to Mexico to actually fight on one side to have the-
+The drug cartels there are going to get so powerful that the Mexican government is going to lose the war on drugs, despite
+
+[01:43:20] Art Bell:  
+Mm-hmm.
+
+[01:43:21] Caller 33:  
+any the U.S. coming through. And two things will happen: there'll be a coup d'état there, where the government will be toppled. And the U.S. will be forced to consider whether to go down to Mexico to actually fight on one side to have the-
 
 [01:43:44] Art Bell:  
 That's fascinating.
@@ -1690,16 +1702,28 @@ All right.
 This dream that I've been having is not so much personal, and so it leads to my prediction. In my dream, I get up and I look outside, and it's just utter chaos. Okay, there's fires in the distance, not so much near, but close enough for me to say, "Holy cow, I need to get out of here."
 
 [01:53:39] Art Bell:  
-At least that.
+Mm-hmm. At least that.
+
+[01:53:41] Caller 37 (Daniel):  
+And so-
 
 [01:53:41] Art Bell:  
-And so,
+So what-
+
+[01:53:42] Caller 37 (Daniel):  
+I-
 
 [01:53:42] Art Bell:  
-What is causing this? Can you tell me that?
+What, what, what is causing this? Can you tell me that?
 
 [01:53:47] Caller 37 (Daniel):  
-Yeah, I'm going to get to that in a second. So I look outside and it's utter chaos. And then I go to call my mother, who lives in Pennsylvania. She lives in a pretty secluded area in Pennsylvania, so I want to get out of Dodge and head over to her place. So I call her, but the long-distance lines are already down. So it's already started. Luckily, my TV still works, and I could put on the news. And I put on the news, and now this may sound like a joke, but it's not. So please bear with me. But on the news, under the breaking news caption, stuff is just scrolling by like crazy. Breaking news! Breaking news! Breaking news! And then, and they're interviewing Howard Stern on the news. And Howard Stern says that the chaos came from a blast away.
+Yeah, I'm going to get to that in a second. So-
+
+[01:53:49] Art Bell:  
+Okay.
+
+[01:53:49] Caller 37 (Daniel):  
+So I look outside and it's utter chaos. And then I go to call my mother, who lives in Pennsylvania. She lives in a pretty secluded area in Pennsylvania, so I want to get out of Dodge and head over to her place. So I call her, but the long-distance lines are already down. So it's already started. Luckily, my TV still works, and I could put on the news. And I put on the news, and now this may sound like a joke, but it's not. So please bear with me. But on the news, under the breaking news caption, stuff is just scrolling by like crazy. Breaking news! Breaking news! Breaking news! And then, and they're interviewing Howard Stern on the news. And Howard Stern says that the chaos came from a blast away.
 
 [01:54:41] Art Bell:  
 Came from what? Oh, a blast! But yeah, he's gone. Somebody at the network did me a favor, but I got it, and I'm not recording it. 92 coming up after the break from Manila. I'm Art Bell. We own the night.
@@ -2371,7 +2395,13 @@ And still want their payback.
 Yeah,
 
 [02:27:39] Art Bell:  
-Oh, we'll see. I'll put it down. All right, thank you very much. Time will tell. Is right. They don't come after the Philippines. All right. I think this would be West of the Rockies. You're on the air.
+Oh, we'll see. I'll put it down.
+
+[02:27:40] Caller 53:  
+Time will tell. Exactly.
+
+[02:27:41] Art Bell:  
+All right, thank you very much. Time will tell is right. They don't come after the Philippines. All right. I think this would be West of the Rockies. You're on the air.
 
 [02:27:52] Caller 54 (John):  
 Hello, Art.
@@ -2404,7 +2434,7 @@ Right.
 They said that that should have been an immediate trigger.
 
 [02:28:38] Caller 54 (John):  
-Oh, oh, we won't even. It would take us a week sitting here to have for everything that should have been done and shouldn't even had to. I mean, that's a whole another show, you know. What? I mean, it's so ridiculous the list that he should even never ever been anywhere close, you know. And for the FAA and the NTSB and all Homeland Security to say, and basically what they're saying, Art, is, well, we didn't know. I mean, what's it going to take? You know, I pick up, I turn on the news in the morning, and this guy's on an airplane, and he had Patton.
+Oh, oh, we won't even. It would take us a week sitting here to have for everything that should have been done and shouldn't even had to. I mean, that's a whole another show, you know. What? I mean, it's so ridiculous the list that he should even never ever been anywhere close, you know. And for the FAA and the NTSB and all Homeland Security to say, and basically what they're saying, Art, is, well, we didn't know. I mean, what's it going to take? You know, I pick up, I turn on the news in the morning, and this guy's on an airplane, and he had PETN.
 
 [02:29:22] Art Bell:  
 I know. I look when some guy's dad goes to a U.S. embassy and says, "Listen, my son is mixed up with some bad people. I think he's a threat." And then he gets on an airplane and manages to go halfway around the world to do his dirty deed, unmolested and untouched, with a bomb in his underwear.

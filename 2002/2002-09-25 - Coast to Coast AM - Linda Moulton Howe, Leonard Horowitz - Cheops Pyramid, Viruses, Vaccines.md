@@ -116,10 +116,10 @@ You got to have the stuff. You got to have the stuff. Yes, exactly.
 And they're developing that stuff.
 
 [00:16:40] Art Bell:  
-I mean, there is that case to make. You say they make it every time, and I agree. They probably use that as a very if it is a convenient cover, and it's true to some degree. But it also allows them to then begin working on offensive uses, obviously, of what they're researching.
+I mean, there is that case to make. You say they make it every time, and I agree. They probably use that as a very if it is a convenient cover, and it's true to some degree. But it also allows them to then begin working on offensive uses, obviously, of what they're researching, and, uh-
 
 [00:16:58] Leonard Horowitz:  
-And exactly.
+Exactly.
 
 [00:16:59] Art Bell:  
 Yeah. So West Nile virus is loose. I mean, cat's out of the bag, horse out of the barn, whatever. Too late. What's going to happen with West Nile now?
@@ -221,7 +221,13 @@ No, you can lay it out. It's not that hard. It's not that hard to lay out that a
 Well, let me first of all say that I alerted the FBI one week before the first anthrax mailing was announced. I personally walked into my local FBI in Northern Idaho and I said, "You have a major anthrax scam unfolding. You better, for the sake of the American people, get on top of this."
 
 [00:35:15] Art Bell:  
-And what did you walk in there? They're going to say, okay, what do you know? They're going to say, what is it? What they're going to say? What is this based on, Doctor?
+And, and what did you walk in there- They're going to say, okay, what, what do you know?
+
+[00:35:19] Leonard Horowitz:  
+I walked in there with the book Death in the Air.
+
+[00:35:20] Art Bell:  
+What, what's the- what- They're going to say, what is it- what- They're going to say, what is this based on, Doctor?
 
 [00:35:23] Leonard Horowitz:  
 Well, my pleading with them and urging, and finally, it took them six months before they came. Was based on all the documentation. When you lay out all of the roots of this particular type of white collar bioterrorism, and you see the global industrialists that have been consistently responsible for genocide. For example, there are three major pharmaceutical drug and vaccine companies that have already in court lost their defenses in regard to plaintiffs' cases brought against them for AIDS virus contaminated blood products.
@@ -593,7 +599,7 @@ In the Coeur d'Alene office from Northern Idaho.
 Coeur d'Alene, Idaho. All right, and you said to them.
 
 [01:09:59] Leonard Horowitz:  
-And I first the day before I walked it. You know how I? Let me tell you how I got it. How I got this unfolding scam.
+And I first- the day before I walked in- you, you know how I- let me tell, tell you how I got it. How I got this unfolding scam.
 
 [01:10:09] Art Bell:  
 Okay.
@@ -1076,7 +1082,13 @@ And I'm also very concerned that many of our civil rights under the Constitution
 All right, sir.
 
 [01:41:27] Caller 2 (Frank):  
-I'm not going to say anything else beyond that, but, Art, I'm glad you're back, and I hope you're feeling better and keep it up.
+I'm not going to say anything else beyond that, but, Art, I'm glad you're back, and I hope you're feeling better.
+
+[01:41:31] Art Bell:  
+Thank you.
+
+[01:41:31] Caller 2 (Frank):  
+And, uh, keep it up.
 
 [01:41:32] Art Bell:  
 All right, thank you. And Doctor, hold on-we're at the bottom of the hour. I suspect, Doctor, he was very sound. I agreed with the great majority of that. My guest is Doctor Leonard G. Horowitz, kind of a controversial character. I'm Art Bell. This is Coast.

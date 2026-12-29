@@ -1350,7 +1350,13 @@ Hi.
 Dean, you had mentioned that neuroscience doesn't know what consciousness is. I was wondering, do you feel that your line of thought alludes more to pseudoscientific magical thinking rather than the fact that we have not yet neuronally mapped what one would define as consciousness?
 
 [01:41:43] Dean Radin:  
-I'm simply reflecting what leading neuroscientists say when they're reviewing the evidence that we currently know about what gives rise to consciousness. But it's not only that. If what we see in the laboratory for phenomena like telepathy and so on are real, which I think the evidence is pointing in that direction, then a brain-centric understanding of consciousness does not seem to be sufficient. Now, the only proviso to that is if the brain is also operating on quantum principles, which, of course, is at least as controversial as the existence of psychic phenomena. Then the possibility arises that the brain could give rise to consciousness. And Art mentioned this earlier. And consciousness, then, or awareness, is actually not just in your head as a classical physical object, but is also spread out in space-time as a quantum object. And in that sense, you can create a completely physical explanation for why the psychic phenomena are real and why the brain would generate consciousness.
+I'm simply reflecting what leading neuroscientists say when they're reviewing the evidence that we currently know about what gives rise to consciousness. But it's not only that. If what we see in the laboratory for phenomena like telepathy and so on are real, which I think the evidence is pointing in that direction, then a brain-centric understanding of consciousness does not seem to be sufficient. Now, the only proviso to that is if the brain is also operating on quantum principles, which, of course, is at least as controversial as the existence of psychic phenomena.
+
+[01:42:24] Caller 5 (Amy):  
+Very con-
+
+[01:42:24] Dean Radin:  
+Then the possibility arises that the brain could give rise to consciousness. And Art mentioned this earlier. And consciousness, then, or awareness, is actually not just in your head as a classical physical object, but is also spread out in space-time as a quantum object. And in that sense, you can create a completely physical explanation for why the psychic phenomena are real and why the brain would generate consciousness.
 
 [01:42:51] Caller 5 (Amy):  
 Yeah, but I feel that we're dealing with areas with a lot of mystery, and there's a lot of subjective thought around it. And personally, I don't feel like there's any compelling evidence for what you're positing. However, I do find it interesting. And thanks for having me on the show.
@@ -1748,7 +1754,7 @@ It's over Labor Day, so it's coming up in a week, and about this time next week.
 Short notice for you, caller.
 
 [02:13:39] Caller 12:  
-Yes, I'm supposed to be in Austin City Limits and in Tennessee for a little bit then, but was real curious about something that I have kind of determined is that the universe is conscious, and each of our brains is a miniature copy of the universe, and that's what connects us. And I have developed a special formula that I take of two very simple elements into more complex chemicals. That is a way that's kept that with me and has enhanced it.
+Yes, I'm supposed to be in Austin City Limits and in Tennessee for a little bit then, but I was real curious about something that I have kind of determined is that the universe is conscious, and each of our brains is a miniature copy of the universe, and that's what connects us. And I have developed a special formula that I take of two very simple elements and two more complex chemicals. That is a way that's kept that with me and has enhanced it.
 
 [02:14:21] Art Bell:  
 Well, what do you take?

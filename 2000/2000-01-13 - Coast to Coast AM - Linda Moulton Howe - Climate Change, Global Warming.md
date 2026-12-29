@@ -1630,10 +1630,10 @@ And we get very precise readings, you may not need a lighthouse anymore. First-t
 Hello.
 
 [02:15:22] Art Bell:  
-Hello. Hello,
+Hello.
 
 [02:15:22] Caller 15:  
-Art.
+Hello, Art Bell?
 
 [02:15:23] Art Bell:  
 Turn off thy radio.
@@ -1735,10 +1735,10 @@ The beer?
 Yeah. Wait, you're going to put this baby up and put it on the cam if you've got a chance. But it's great. It's a fantastic picture.
 
 [02:18:40] Art Bell:  
-All right, my friend. Thank you. I will accept and look at any posters, but all of them must compete for wall space with my Raiders cheerleaders poster. Actually, calendar. It has one cheerleader per month, and it's signed, "Love so and so." To Art, "Love so and so." Now, I don't know. Grazer, all right, they're all right,
+All right, my friend. Thank you. I will accept and look at any posters, but all of them must compete for wall space with my Raiders cheerleaders poster. Actually, calendar. It has one cheerleader per month, and it's signed, "Love so and so." To Art, "Love so and so." Now, I don't know. Grays are all right, they're all right,
 
 [02:19:10] Art Bell:  
-But there are no Raiders cheerleader. I'll tell you that right now. I'm Art Bell. We'll be right back.
+But they're no Raiders cheerleader. I'll tell you that right now. I'm Art Bell. We'll be right back.
 
 [02:19:18] Art Bell:  
 This, of course, is Coast to Coast AM.
@@ -1888,7 +1888,7 @@ Glitches hell. There's five to seven hours every day now. They've lost so many s
 Yeah, exactly. Because when you were kind of mentioning that, I came across this article from the Guardian. Russia raises its nuclear threat. I think I faxed it to you.
 
 [02:30:48] Caller 18:  
-Anyway, Putin is coming out tomorrow with this new military doctrine. Today, it's going to be published today. When you read this thing, it's exactly a 180-degree turn. Now, remember those rumors that Russia was now going to use their nuclear missiles in a conventional war?
+Anyway, Putin is coming out tomorrow with this new military doc- or today, it's going to be published today. When you read this thing, it's exactly a 180-degree turn. Now, remember those rumors that Russia was now going to use their nuclear missiles in a conventional war?
 
 [02:31:03] Art Bell:  
 Yes.
@@ -2096,6 +2096,9 @@ Hello there, Marty.
 
 [02:38:39] Caller 21 (Marty):  
 How you doing?
+
+[02:38:40] Art Bell:  
+Okay.
 
 [02:38:40] Caller 21 (Marty):  
 I'm glad you're back, and I hope you didn't get the flu.

@@ -270,7 +270,7 @@ They kind of dragged that out. It was just a, you know, it's strange because Hol
 Wow!
 
 [00:22:50] Travis Walton:  
-Some guys said you know it threw me 10 feet. Some thought it was 20 feet, but John said that my body fell like a sack of meat, like there were no bones in it. They said that no attempt to break my fall or anything to the point where I mean the violence was so powerful that they immediately started the agreement that killed him. So
+Some guys said you know it threw me 10 feet. Some thought it was 20 feet, but John said that my body fell like a sack of meat, like there were no bones in it. They said that no attempt to break my fall or anything to the point where I mean the violence was so powerful that they immediately started screaming, "It killed him!" So
 
 [00:23:19] Art Bell:  
 Yeah, they were convinced you were dead, and frankly, even from watching the movie, I can understand that they thought this thing had killed you. And of course, at that point, if the movie is accurate, they said, "Heck with this, we're getting out of here," and went tearing down some of the rest of that road as fast as they could go. That-
@@ -1349,16 +1349,13 @@ Yeah, go ahead.
 Now, a lot of people do have a description of the smell, and that's actually a pretty common question that people wonder about that. But I don't recall the sense of smell, and normally when you have an intense emotional experience that the smell is very intimately linked with memory. But in my case, I other than the feeling very stale and humid, it may be that the atmosphere in there was so strange it wasn't appropriate for a human. Obviously, because the human-looking guy that came in was wearing a helmet, and unless that was for some other reason,
 
 [01:52:11] Art Bell:  
-You said stale and humid. So obviously, it's not like you felt air. Obviously, you were breathing air, but you didn't feel air moving at all. It was just sort of a very dank.
+You said stale and humid. So obviously, it's not like you felt air. Obviously, you were breathing air, but you didn't feel air moving at all. It was just sort of a very dank environment.
 
 [01:52:24] Travis Walton:  
-Yeah, very humid, and I was consistent. I was breathing hard time, and I just felt like I could not get enough air. So I think that either that blast of energy damaged my lungs, or maybe even the neurological part of my brain responsible for breathing, or that atmosphere in there was just not right for humans. Maybe some of both.
+Yeah, very humid, and I was consis- I was breathing hard time, and I just felt like I could not get enough air. So I think that either that blast of energy damaged my lungs, or maybe even the neurological part of my brain responsible for breathing, or that atmosphere in there was just not right for humans. Maybe some of both.
 
 [01:52:51] Art Bell:  
-Yeah, maybe they got as close as they could get.
-
-[01:52:54] Art Bell:  
-Chris, hello on Skype. You're on the air.
+Yeah, maybe they got as close as they could get. Chris, hello on Skype. You're on the air.
 
 [01:52:57] Caller 10 (Chris):  
 Hi, how are you doing?
@@ -1451,13 +1448,10 @@ Well, I had the opportunity to speak in Gallup at a film festival there on the N
 All right, Harmony. Very quickly, somewhere in the world, you're on the air with Travis. Hello,
 
 [02:01:25] Caller 13 (Harmony):  
-Hi, Travis. Hi, Art.
+Hi, Travis. Hi, Art. Can you hear me?
 
-[02:01:27] Caller 13 (Harmony):  
-Can you hear me?
-
-[02:01:28] Art Bell:  
-You're too loud. Just back away a little bit and tell us where you're calling. Where are you calling from?
+[02:01:27] Art Bell:  
+Okay. You're too loud. Just back away a little bit and tell us where you're calling. Where are you calling from?
 
 [02:01:35] Caller 13 (Harmony):  
 I'm ringing from New Zealand.
@@ -1780,10 +1774,7 @@ It's true.
 For those who have never seen it and don't want to believe, no amount of proof will ever be enough.
 
 [02:27:23] Art Bell:  
-That's right. That's exactly right.
-
-[02:27:26] Art Bell:  
-Okay, we've got somebody calling named A A on Skype. A A, hello.
+That's right. That's exactly right. Okay, we've got somebody calling named A A on Skype. A A, hello.
 
 [02:27:31] Caller 19:  
 Hi, Art.

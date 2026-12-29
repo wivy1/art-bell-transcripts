@@ -649,7 +649,13 @@ But yeah, exactly by Kubrick and Clarke, and you know that was theme there that 
 And I think the far side of the moon would be a great place for a giant radio telescope, wouldn't it?
 
 [01:49:03] David Grinspoon:  
-Absolutely, it's one of the really cool things we could do if we return to the moon and do large, you know, engineering projects there. Is build a giant radio telescope on the far side of the moon, which is then shielded from all of our noise, all of our radio, you know, like we're generating right now. And you know, so for that reason, it's very radio quiet the far side of the moon, and it'd be a great place to build a big telescope and listen for alien signals, and I think that is something we will do sooner or later.
+Absolutely, it's one of the really cool things we could do if we return to the moon and do large, you know, engineering projects there. Is build a giant radio telescope on the far side of the moon, which is then shielded from all of our noise, all of our radio, you know, like we're generating right now. And you know, so for that reason, it's very radio quiet the far side of the moon, and it'd be a great place to build a big telescope and listen for alien signals, and I think that-
+
+[01:49:31] Art Bell:  
+Mm-hmm.
+
+[01:49:31] David Grinspoon:  
+Is something we will do sooner or later.
 
 [01:49:34] Art Bell:  
 All right, let's move. I think this would be east of the Rockies. I think you're on the air with Doctor Grinspoon. Hello, going once. How about west of the Rockies?
@@ -1117,7 +1123,7 @@ Yes, hello.
 I'm a first-time caller here, and I just actually just recently started listening to your show.
 
 [02:21:17] Art Bell:  
-Out of curiosity, where are you?
+Mm-hmm. Out of curiosity, where are you?
 
 [02:21:20] Caller 13:  
 I am in Indiana.

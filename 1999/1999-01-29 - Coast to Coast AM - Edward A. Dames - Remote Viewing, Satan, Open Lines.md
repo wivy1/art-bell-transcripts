@@ -287,10 +287,10 @@ Yes.
 Four years ago, I conducted an in-house study of all everybody in the team worked this. When we used the word quickening, which was your term, and starving seabirds happen to be a hallmark, one of the key hallmarks of that that that result that the quickening resulted in a technical remote viewing topical search.
 
 [00:35:00] Art Bell:  
-Yeah, you.
+Yeah, you-
 
 [00:35:01] Edward A. Dames:  
-My business we call it a topical search.
+My business we call that a topical search.
 
 [00:35:02] Art Bell:  
 Yep. Well, you heard me. You just heard me, Ed. Read some number of stories about what's going on right now, and I don't know whether people are becoming used to hearing about this, oh, a hundred birds there, a thousand birds there, homing pigeons don't go home, birds dropping out of the sky by the thousands.
@@ -323,10 +323,10 @@ Well, you've been in Hawaii for a while. How do you like it?
 Where I am at, it's I'm in paradise, and that's a good thing considering the work that I've been engaged in here. I listened to your show the other night. I caught a piece of show where you were talking about shooting your equipment.
 
 [00:36:39] Art Bell:  
-Oh,
+Oh, well, uh-
 
 [00:36:40] Edward A. Dames:  
-Well, you have to be careful because I can backfire. I want to tell you a story about a demon toaster.
+You have to be careful because I can backfire. I want to tell you a story about a demon toaster.
 
 [00:36:47] Art Bell:  
 A demon toaster?
@@ -632,10 +632,10 @@ Just amp that up, amp it up a thousand times, and you know what it feels like.
 I don't know that I would have done what you did. Ed Dames is my guest. I'm Art Bell. This is Coast to Coast AM, and we will be right back.
 
 [01:17:38] Art Bell:  
-Have just taken the photograph of the millennium. It's on my webcam right now. Now, as you know, we are headed toward 2000, racing toward it every second, bringing us a little closer to 2000. And I decided some time ago that the press was going to come after me because of the kind of material we'll nightly deal with on the show. Never mind that I've been doing it for years; they're going to come after me, and they're going to blame me for whatever happens. So I'm giving them ammunition. I've decided to play right into their hands and give them ammunition, and it's up there right now, and it's so cool. I mean, this is definitely the best yet. I have put on my full-fledged Millennium Master costume, and that photograph is now available for you to go see and for the press to go get and observe and look at and to print your Y2K millennium madness stories, it'll go, it'll just, it'll be perfect. You guys at the Washington Post, Chicago Sun-Times, L A., New York Times, Wall Street Journal, all of you, this is the photograph you want for your next millennium story. Believe me, when you want to lay it all on me, this is what you want. This is what will help the public believe it's all madness. I want to thank my wife, those listeners who contributed the various items that went into my costume. We will endeavor to get some good 35-millimeter photographs up in time, but right now this is my contribution to the hatchet job the press is no doubt going to do on me anyway. It's up there. It's on my webcam. Take a look. It's a real butte.
+I have just taken the photograph of the millennium. It's on my webcam right now. Now, as you know, we are headed toward 2000, racing toward it every second, bringing us a little closer to 2000. And I decided some time ago that the press was going to come after me because of the kind of material we'll nightly deal with on the show. Never mind that I've been doing it for years; they're going to come after me, and they're going to blame me for whatever happens. So I'm giving them ammunition. I've decided to play right into their hands and give them ammunition, and it's up there right now, and it's so cool. I mean, this is definitely the best yet. I have put on my full-fledged Millennium Master costume, and that photograph is now available for you to go see and for the press to go get and observe and look at and to print your Y2K millennium madness stories, it'll go, it'll just, it'll be perfect. You guys at the Washington Post, Chicago Sun-Times, L A., New York Times, Wall Street Journal, all of you, this is the photograph you want for your next millennium story. Believe me, when you want to lay it all on me, this is what you want. This is what will help the public believe it's all madness. I want to thank my wife, those listeners who contributed the various items that went into my costume. We will endeavor to get some good 35-millimeter photographs up in time, but right now this is my contribution to the hatchet job the press is no doubt going to do on me anyway. It's up there. It's on my webcam. Take a look. It's a real butte.
 
 [01:23:03] Art Bell:  
-Way, this is not my original Millennium Master costume. That was just a quick throw together. This one is the official Millennium Master costume? I mean, this one's really done up. We took it during this last news break, and I'm going to leave it up there for a while, giving the authorities time to get it. I'm having so much fun with this. All right, back now to a very, very serious topic. In a lot of ways, Satan. Satan is, first of all, I guess I would say this: remote viewing. I believe takes place in the realm. I'm going to have to ask you about this, Ed. But when you remote view anything at all. You are. Where are you? Are you in?
+By the way, this is not my original Millennium Master costume. That was just a quick throw together. This one is the official Millennium Master costume? I mean, this one's really done up. We took it during this last news break, and I'm going to leave it up there for a while, giving the authorities time to get it. I'm having so much fun with this. All right, back now to a very, very serious topic. In a lot of ways, Satan. Satan is, first of all, I guess I would say this: remote viewing. I believe takes place in the realm. I'm going to have to ask you about this, Ed. But when you remote view anything at all. You are. Where are you? Are you in?
 
 [01:24:00] Edward A. Dames:  
 You're in the unconscious part of mind, and your own unconscious is part of a collective, a universal mind, and that universal mind has access to higher truths and expanded meanings. It may not mean that you can download it because we were limited in terms of our hardware, our bicameral brain, but that's where you're operating, and the technical remote viewing technique, the one that was used to do this study, and the one that was that originated in the military team, 15 years ago, that those techniques provide the rigor and the protocols to accurately download from unconscious data in terms of words and sketches that is concomitant with those higher truths. So that's why I've stuck with this with remote viewing for so long because I do not trust my own mind, my own decisions, and especially the emotions that are attendant with some of those decisions. Witness the toaster disaster. Well, so this is a way of bypassing that and getting straight to higher truths.
@@ -1592,16 +1592,16 @@ They are.
 They are wild ideas, but they could be very commonplace if we were, say, 100 years or 200 years in the future, or in another planet where people will say, "Well, of course." But we can't outrun our culture and our society. This time, however, when everything breaks down, we can outrun whatever we want.
 
 [03:05:30] Art Bell:  
-Well, everything
+Well-
 
 [03:05:31] Edward A. Dames:  
-Changes.
+Everything changes.
 
 [03:05:32] Art Bell:  
-I do
+I do believe-
 
 [03:05:32] Edward A. Dames:  
-Believe all the ideas change.
+All the ideas change.
 
 [03:05:33] Art Bell:  
 I saw the day after the other day, and during that movie, it's going to run on HBO next this next month. You definitely want to catch it if you never have. There was a man in that who quoted Einstein, who said, "I have no idea how World War Three will be fought, but I know all about World War Four. It'll be fought with sticks and stones.
@@ -1982,13 +1982,13 @@ That's correct.
 Yeah, good.
 
 [03:49:27] Edward A. Dames:  
-Yeah, all
+Yeah.
 
 [03:49:28] Art Bell:  
-Right.
+All right.
 
 [03:49:28] Edward A. Dames:  
-It's a big operation. We have 10,000 students. I teach advanced skills on the internet, and that's I teach that for free. And it we have a lot of students, a lot of tape trainees.
+It's a big oper- it's a big operation. We have 10,000 students. I teach advanced skills on the internet, and that's I teach that for free. And it we have a lot of students, a lot of tape trainees.
 
 [03:49:43] Art Bell:  
 10,000 people remote viewing. At one time, there was perhaps a core of remote viewers, of which you were one in our military, and maybe the Soviets, and who knows who else. But not many could probably

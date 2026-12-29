@@ -224,10 +224,10 @@ Oh my God!
 [00:27:08] Art Bell:  
 No, just Art.
 
-[00:27:13] Caller 1 (Rose):  
+[00:27:09] Caller 1 (Rose):  
 Oh my God! I can't believe it! Oh my God!
 
-[00:27:13] Art Bell:  
+[00:27:15] Art Bell:  
 Now, what have I always said, Rose? I've always said I don't have a call screener.
 
 [00:27:20] Caller 1 (Rose):  
@@ -285,12 +285,18 @@ And then my neighbors across the way they came out of their house, and we were a
 What about the shape?
 
 [00:29:56] Caller 1 (Rose):  
-All right. And it came off with a blink of an eye and no noise.
+And it came off with a blink of an eye.
+
+[00:29:57] Art Bell:  
+All right, but-
+
+[00:29:58] Caller 1 (Rose):  
+And no noise.
 
 [00:29:58] Art Bell:  
 Okay, but what about the shape?
 
-[00:30:00] Caller 1 (Rose):  
+[00:30:03] Caller 1 (Rose):  
 It was, I it wasn't round like a saucer or nothing. It was kind of like an arrowhead shape.
 
 [00:30:14] Art Bell:  
@@ -875,7 +881,7 @@ All right. I'm going to tell you what he did when I was there.
 Go.
 
 [01:46:34] Art Bell:  
-He took me. Of course, I got to look at sarcophagi and all that stuff. But then he took me to an area where he showed me graves. He showed me inscriptions. He told me these are the people, the workers who built the pyramids, and it was pretty extensive. What do you think I was looking at when he was describing all of that? We were standing there.
+He took me. Of course, I got to lay in the sarcophagus and all that stuff. But then he took me to an area where he showed me graves. He showed me inscriptions. He told me these are the people, the workers who built the pyramids, and it was pretty extensive. What do you think I was looking at when he was describing all of that? We were standing there.
 
 [01:47:04] Graham Hancock:  
 Well, look, there's no doubt that there was a massive amount of construction work at Giza, quite apart from the pyramids. Giza is a gigantic construction site that's thousands of years old, where huge projects have been initiated and put under way. So certainly there will be workers' villages there. Certainly there were workforces there. Certainly we can find traces of those workforces. But were those the very workforces that built the Great Pyramid? That's another question. By the way, I'm not one of those who seeks to divorce the Great Pyramids entirely from the ancient Egyptians. I think we're looking at a very nuanced site at Giza. And again, I go into this in Magicians of the Gods. We're looking at a site. It's not a simple site. You know, there are two simplistic views of Giza. One is that it's all thousands to 12,000, 15,000, 30,000, hundreds of thousands of years old, or that it was made by aliens or whatever. I think that's a very simplistic view. And the other is the mainstream Egyptological view that it was made entirely by the ancient Egyptians in the period from 3000 BC onwards. I think both views are wrong. I think we're looking at a very complicated site. I think that elements of the site are remotely ancient, and other aspects of the site were the work of the ancient Egyptians. The ancient Egyptians saw themselves as the inheritors of and as the continuers of a very ancient tradition that had come down to them from the gods.
@@ -943,7 +949,13 @@ Okay, well this is the absolute truth, my friend. I got to lay in that sarcophag
 Me too. I've also had the privilege to lie down in that sarcophagus, and if you tone in there, you know, if you make a musical note, it's just incredible what happens with the vibration around you. You can almost feel the veil between worlds thinning, and feel yourself encountering other levels of reality that you might never have imagined were there before. There are many ways to alter human consciousness, and I've explored quite a number of those myself. But the Great Pyramid is an astonishing instrument for developing, I would say, for enhancing the potential of human consciousness.
 
 [01:56:49] Art Bell:  
-All right, I want to very quickly because you know time is so short. I want to ask you about this the Arab so called Spring.
+All right, I want to very quickly, because-
+
+[01:56:51] Graham Hancock:  
+Yeah.
+
+[01:56:51] Art Bell:  
+You know, time is so short. I want to ask you about this the Arab so called Spring.
 
 [01:56:57] Graham Hancock:  
 Yeah.
@@ -1318,7 +1330,13 @@ And I just want to say first of all, Uber Roswell to you, Art, for being back.
 Thank you.
 
 [02:40:38] Caller 2 (Ward):  
-Yeah, and hello, BellGabbers. But Graham, I had a question for you. I really respect how passionate you are, and you know, you're looking for an explanation, maybe the you know anthropologist or whatever. But you seem to be an explorer of consciousness, and I think you really kind of define what that term is. And you know, you think you're either you know scaring the people out there, but you're not. You're really putting us on fire. I myself had an experience.
+Yeah, and hello, BellGabbers. But Graham, I had a question for you. I really respect how passionate you are, and you know, you're looking for an explanation, maybe the you know anthropologist or whatever. But you seem to be an explorer of consciousness, and I think-
+
+[02:40:52] Art Bell:  
+Mm-hmm.
+
+[02:40:53] Caller 2 (Ward):  
+You really kind of define what that term is. And you know, you think you're either you know scaring the people out there, but you're not. You're really putting us on fire. I myself had an experience.
 
 [02:41:04] Graham Hancock:  
 Yeah,

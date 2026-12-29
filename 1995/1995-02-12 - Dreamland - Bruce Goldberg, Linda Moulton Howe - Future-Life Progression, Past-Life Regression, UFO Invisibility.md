@@ -560,7 +560,25 @@ It is a daydream.
 So basically, the only difference is the person doesn't snore usually, and that the fact that they're interspersing the hypnotic level with the conscious mind proper or willpower or beta brainwave level, whereas at night the nocturnal dream or the what we call the regular dream is going to be interspersed with the theta and delta of the unconscious mind. That's the only difference.
 
 [00:53:54] Art Bell:  
-One last O.J. question, then I'm done. All right. I know you deal with obsessive-compulsive people, right? And my take on the O.J. thing has been that he was obsessive and compulsive about her, and that she may have broken the straw of the camel by a little bit of taunting. I mean, you taunt an obsessive-compulsive person, and you may well push them over the edge. Right? Is that a reasonable take?
+One last O.J. question, then I'm done.
+
+[00:53:57] Bruce Goldberg:  
+All right.
+
+[00:53:57] Art Bell:  
+I know you deal with obsessive-compulsive people.
+
+[00:54:00] Bruce Goldberg:  
+Right.
+
+[00:54:01] Art Bell:  
+And my take on the O.J. thing has been that he was obsessive and compulsive about her, and that she may have broken the straw of the camel by a little bit of taunting. I mean, you taunt an obsessive-compulsive person, and you may well push them over the edge.
+
+[00:54:17] Bruce Goldberg:  
+Right.
+
+[00:54:17] Art Bell:  
+Is that a reasonable take?
 
 [00:54:19] Bruce Goldberg:  
 It's a reasonable take, but see, but you see, what you're doing here is you're making the same assumption that a lot of people, both in and out of the media, do, and they assume that he's guilty, and that still isn't something that has been demonstrated yet. But yes.
@@ -773,7 +791,13 @@ So this is a form of an adult form of somnambulism, as they would call it.
 But basically, these deeper dreams. Is there something else you're trying to make out? Obviously, you're having very deep dreams. I don't doubt that. But is there anything else going on that? I mean, you would know if you slept walk because you would have like your feet would be dirty or you'd be cold.
 
 [01:05:30] Art Bell:  
-You'd have physical signs. Right. Yeah. 
+You'd have physical signs of it.
+
+[01:05:31] Bruce Goldberg:  
+Right.
+
+[01:05:31] Art Bell:  
+Yeah. 
 
 Okay. Let's let's move on. You're on the air, coast to coast, with Dr. Bruce Goldberg. Good evening. No, you're not. Let's see here.
 
@@ -1020,7 +1044,10 @@ And these possessions are simply entities trying to attach for various reasons, 
 I've got you. All right. East of the Rockies, you're on the air with Dr. Bruce Goldberg. Hi.
 
 [01:22:17] Caller 7:  
-Hello. I want to ask a question about Alpha Centauri and the light people, but first I want to find out, since listening to the program Gordon-Michael Scallion the other night, how can you not think about earthquakes? It's like saying, you know, don't think about a purple elephant. It's true.
+Hello. I want to ask a question about Alpha Centauri and the light people, but first I want to find out, since listening to the program Gordon-Michael Scallion the other night, how can you not think about earthquakes? It's like saying, you know, don't think about a purple elephant.
+
+[01:22:31] Art Bell:  
+It's true.
 
 [01:22:31] Bruce Goldberg:  
 Well, you can think about it all you want to. I'm just telling you that my patients tell me. I'm not a psychic. I'm a therapist. I get information. I'm like a reporter.
@@ -1064,10 +1091,19 @@ Hi.
 Hi. Where are you calling from?
 
 [01:25:34] Caller 8 (Linda):  
-Oh, I'm calling from Seattle. My name is Linda.
+Oh, I'm calling from Seattle.
+
+[01:25:35] Art Bell:  
+Okay.
+
+[01:25:35] Caller 8 (Linda):  
+My name is Linda.
 
 [01:25:36] Art Bell:  
-Hi, Linda. Hi, Linda.
+Hi, Linda.
+
+[01:25:37] Bruce Goldberg:  
+Hi, Linda.
 
 [01:25:38] Caller 8 (Linda):  
 Hi. I was wondering, in your research, do people in their past lives do they have different genders or even like in Hinduism, are they different species? Is there any learning reason for that?
@@ -1119,7 +1155,13 @@ I've got two things. One is how do I find a good person in the area for regressi
 Well, okay. Let me answer the first one first. I can't make referrals. There are a couple of pages in the back of my new book, The Search for Grace, as well as Past Lives, Future Lives, which gives some recommendations. I can give you some more material if you contact my 1-800-KARMA-4-U or 1-800-527-6248 number. My staff will be happy to send you information, which will make your choice a little bit easier by giving you some background.
 
 [01:28:02] Art Bell:  
-All right, listen here. You hold it. Hold it. Hold it. You're so good at talking a hundred miles an hour. You've got to slow down for phone numbers. Okay. So do it.
+All right, listen here. You hold it. Hold it. Hold it. You're so good at talking a hundred miles an hour. You've got to slow down for phone numbers.
+
+[01:28:08] Bruce Goldberg:  
+Okay.
+
+[01:28:09] Art Bell:  
+So do it.
 
 [01:28:11] Bruce Goldberg:  
 1-800-527-6248. All right.
@@ -1154,10 +1196,10 @@ Right, wish you're back, and sometimes wish I was. I wish I. I wish I wasn't bac
 Cute. East of the Rockies, you're on with Dr. Goldberg. Hi.
 
 [01:29:13] Caller 10 (Jim):  
-Good evening, gentlemen. Hi.
+Good evening, gentlemen.
 
 [01:29:14] Art Bell:  
-Where are you?
+Hi. Where are you?
 
 [01:29:15] Caller 10 (Jim):  
 This is Jim in St. Louis.
@@ -1262,10 +1304,10 @@ Yes, but doctor, there was a day not very long ago when somebody like you would 
 Oh sure, sure. That would have been about 30 or 40 years ago.
 
 [01:37:26] Art Bell:  
-That's true. Not that long ago, really.
+That's right. Not that long ago, really, was it?
 
 [01:37:28] Bruce Goldberg:  
-Wasn't? Not that long ago. Well, but basically, you're right. That's why. That's why cases like the Bridey Murphy case, when it came out in '56 with Morey Bernstein, because he was a businessman. But there were people who were around that, who were doing that. Medical people who were trying to like being right into the corner when that case came out because they didn't want to be associated with it.
+Not that long ago. Well, but basically, you're right. That's why. That's why cases like the Bridey Murphy case, when it came out in '56 with Morey Bernstein, because he was a businessman. But there were people who were around that, who were doing that. Medical people who were trying to like being right into the corner when that case came out because they didn't want to be associated with it.
 
 But now, of course, things have changed. There is a field. Just to show you that science has the credentials here. Not only does the American Psychological Association have code 270, which is parapsychology, but the most respected organization in the world for science has got to be the American Association for the Advancement of Science in Washington, D.C.
 
