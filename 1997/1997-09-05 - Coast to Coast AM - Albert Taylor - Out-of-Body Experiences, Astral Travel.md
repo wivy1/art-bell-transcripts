@@ -71,7 +71,13 @@ Now back to Albert Taylor. Albert, welcome back.
 Thank you, Art.
 
 [00:24:48] Art Bell:  
-Albert, before we proceed, what is the soul?
+Albert, before we proceed,
+
+[00:24:51] Albert Taylor:  
+Mm-hmm.
+
+[00:24:52] Art Bell:  
+What is the soul?
 
 [00:24:55] Albert Taylor:  
 What is the soul?

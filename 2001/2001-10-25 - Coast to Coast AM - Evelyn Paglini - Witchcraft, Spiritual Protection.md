@@ -2552,7 +2552,13 @@ No, it was the sons of the law of God and the sons of the law of righteousness. 
 Well, in apparently in those days, it was sort of like they had a HAARP type of a situation, just like we're facing today all over again. It's deja vu all over again. Yes, and we apparently misused the power, a crystal or a power in some way, and reversed the poles, and there's all kinds of funny stuff, and we are, you know, now facing this thing all over again, and I'm just also concerned that when we are in this business with against, certainly I don't care for trash bin and what he did, but on the other hand, we do need to pursue a even-handed policy towards the Palestinians versus the Israelis. We've been, you know, if we're supposed to be a neutral nation, that is, so we don't get the enmity of one side over another, and so I'm just a truth seeker out here trying to just balance things properly.
 
 [02:17:09] Evelyn Paglini:  
-And that's the way to balance it. When you're doing your visualization, you are only sending the negativity out to that individual or individuals who have their intent focused on us. Yes, we're not hitting innocent people.
+And that's the way to balance it. When you're doing your visualization, you are only sending the negativity out to that individual or individuals who have their intent focused on us.
+
+[02:17:22] Caller 23:  
+Yes.
+
+[02:17:23] Evelyn Paglini:  
+We're not hitting innocent people.
 
 [02:17:24] Caller 23:  
 Yeah, no, I mean

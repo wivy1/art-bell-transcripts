@@ -45,8 +45,11 @@ All right, but a man.
 [00:08:00] Michael Horn:  
 Yeah, not a little gray guy, a fully human-looking human being. It would pass for an elderly-looking European man.
 
-[00:08:10] Art Bell:  
-So all of the people that Meier has his major contacts with are human beings?
+[00:08:09] Art Bell:  
+Hmm.
+
+[00:08:10] Michael Horn:  
+So all of the people that Meier has his major contacts with are human beings.
 
 [00:08:16] Art Bell:  
 All right. I need to ask, for the sake of the audience and myself, how you know this? In other words, did you interview Billy Meier?

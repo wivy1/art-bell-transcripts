@@ -1583,7 +1583,13 @@ Yes, it is.
 Because the only station on my dial here, that come it's FM, but it's it doesn't come in stereo. Is the one you know? It's 103.9 WVOM here at Maine, and I guess it's mono. You know?
 
 [02:01:31] Art Bell:  
-Well, is it talk? Yeah, it's all talk. Okay, well there you are. That's the answer. You've answered your own question. I've frequently thought, why would you have? What would be the reason to have stereo on an on a talk station? And increasingly, talk, as popular as it is, is beginning to cross over. Remember that old term, crossing over. Talk is crossing to FM, and for example, WWTN in Nashville (Jack Landreth is a good friend who's the program director there) is proving that FM talk is incredibly viable, and of course they're clobbering the competition in Nashville, and so it is beginning to spread across America. And talk is crossing over to FM, where it is very successful. But why stereo? Why? I suppose the commercials could be in stereo. Then I thought, well, you know, we could transmit in stereo. That's wouldn't be a big deal. We could do it, and you could, you know, put the caller on the right and the talk host on the left, or if the political leanings were the other way, you could switch them. Ah, you could kind of play around with it, have some fun. We could broadcast in stereo. I should really talk to my network about that. I wonder if the FM stations out there that carry talk would be interested in receiving stereo talk. East of the Rockies, you're on the air. Hi.
+Well, is it talk?
+
+[02:01:34] Caller 7 (Charles):  
+Yeah, it's all talk.
+
+[02:01:35] Art Bell:  
+Okay, well there you are. That's the answer. You've answered your own question. I've frequently thought, why would you have? What would be the reason to have stereo on an on a talk station? And increasingly, talk, as popular as it is, is beginning to cross over. Remember that old term, crossing over. Talk is crossing to FM, and for example, WWTN in Nashville (Jack Landreth is a good friend who's the program director there) is proving that FM talk is incredibly viable, and of course they're clobbering the competition in Nashville, and so it is beginning to spread across America. And talk is crossing over to FM, where it is very successful. But why stereo? Why? I suppose the commercials could be in stereo. Then I thought, well, you know, we could transmit in stereo. That's wouldn't be a big deal. We could do it, and you could, you know, put the caller on the right and the talk host on the left, or if the political leanings were the other way, you could switch them. Ah, you could kind of play around with it, have some fun. We could broadcast in stereo. I should really talk to my network about that. I wonder if the FM stations out there that carry talk would be interested in receiving stereo talk. East of the Rockies, you're on the air. Hi.
 
 [02:03:10] Caller 8:  
 Yeah. Good morning. One real quick about that call it from Maine. Most of Bob Larson's phone calls are fakes, from what I understand. I've heard this program for a long time. He broadcasts out of Colorado, and he talks a lot about demons and things. And most of his calls, from what I understand, are fakes.
@@ -2855,7 +2861,7 @@ Yes.
 Why weren't the stars moving in the background?
 
 [03:00:40] Art Bell:  
-Why weren't the stars moving? Well, I'm going to hit you with the same question, General. As a matter of fact, you couldn't see the stars. I didn't see them. Did you?
+Why weren't the stars moving? Well, I'm going to hit you with the same question. Generally, as a matter of fact, you couldn't see the stars. I didn't see them. Did you?
 
 [03:00:53] Caller 26 (Nathan):  
 Well, in a in some, not really far away.

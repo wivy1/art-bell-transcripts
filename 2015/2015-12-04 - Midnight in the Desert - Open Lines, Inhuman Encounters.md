@@ -1306,10 +1306,10 @@ So, what did you think? Did you think I was really eating a light bulb?
 I don't know if you can see my speaker lighting up there, but I was begging you to stop. So, yeah, I fell for it. Who would ever do anything like that?
 
 [01:18:26] Art Bell:  
-Did that actually?
+Did that actually, did the-
 
 [01:18:27] Caller 14 (Joseph):  
-Did all your listeners? No one's doing that.
+With all your listeners, no one's doing that, right?
 
 [01:18:28] Art Bell:  
 Was the sound about right?
@@ -1333,10 +1333,10 @@ Which was just a couple months ago, man. And you're the best. You know,
 Thank you so much. You know, we're on WTWW shortwave. You know that?
 
 [01:19:06] Caller 14 (Joseph):  
-In Arkansas? No, that's no. I was wondering what station you would be on out here.
+In Arkan- No, that's, no. I was wondering what station you would be on out here.
 
 [01:19:11] Art Bell:  
-Huh?
+Uh-huh.
 
 [01:19:13] Caller 14 (Joseph):  
 But I don't have any stories as far as goes with my adult life. But when I was a kid, I saw all kinds of things. I was super afraid of the dark, and I kind of still am, to be honest with you. But I would stare at things. You know how you're a kid. I don't know if I'm the only one. I would stare at things, and those things would come to life, or I would imagine things, and they would be there. And I'll never forget those things. I don't remember my dreams today, but I remember those things. And so they would happen every night. And you remember when you were talking to that guy about? I forget the name of it. Was talking about right when you fall asleep, you start having these visions, these crazy visions between sleep and awake.
@@ -1465,7 +1465,7 @@ I am a little sick. Yeah. We, but
 Anyway, so the bottom line to this.
 
 [01:26:49] Caller 15:  
-Well, we ended up attending university together, and I don't want to give out any names or be specific.
+Well, we ended up attending university together, and I don't want to give out any names or be specific, but-
 
 [01:26:59] Art Bell:  
 I don't want you to. Yes.

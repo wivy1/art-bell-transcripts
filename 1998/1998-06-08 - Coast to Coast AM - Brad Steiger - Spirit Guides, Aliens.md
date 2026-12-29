@@ -983,7 +983,25 @@ I have seen forms like that, and I am also at the same time I experience I don't
 Okay, right. That was that's interesting because I have not mentioned that usually, but that was part of it.
 
 [01:29:27] Caller 2:  
-Okay, mine started after I was in a horrific boating accident 3 years ago that I should have I and three other people should have been killed instantly. Okay, some reason I was spared, and it got me thinking. Why am I here? I don't know the purpose, but I knew I was here for a purpose. Whether you are raise me or raise my children, I don't know what.
+Okay, mine started after I was in a horrific boating accident 3 years ago that I should have I and three other people should have been killed instantly.
+
+[01:29:35] Brad Steiger:  
+Okay.
+
+[01:29:35] Caller 2:  
+Some reason I was spared.
+
+[01:29:38] Brad Steiger:  
+Mm-hmm.
+
+[01:29:39] Caller 2:  
+And it got me thinking. Why am I here? I don't know the purpose, but I knew I was here for a purpose.
+
+[01:29:45] Brad Steiger:  
+Yes, you are.
+
+[01:29:45] Caller 2:  
+Whether it is raise me or raise my children, I don't know what.
 
 [01:29:48] Art Bell:  
 All right, well that's the same thing that Gordon-Michael Scallion said about the geometric patterns. Though he might not be able to relate it now, at the time that he saw them, he understood it all.

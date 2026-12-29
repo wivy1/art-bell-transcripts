@@ -632,7 +632,19 @@ Extraordinary speeches,
 Right?
 
 [01:10:42] Howard Bloom:  
-And another basic message, and one the message about putting gold on the head of these guys was one paragraph long. The message that the rest of the paragraphs really tried to drive home was: you, if you are a student anywhere in this world, and if you believe in Islam, and if you want to purify and save this world, drop your studies, no matter where you are, and come to Iraq and fight the jihad, fight the great global war between unbelief and belief. What does that mean? Unbelief and belief. It means that either you believe in Islam, or you're either slated for extermination, or you're slated for conversion. Ideally, for conversion. After all, our goal is to save you. If we're followers of Osama, yes. Our goal is not to exterminate you. Yes. Liberate you.
+And another basic message, and one the message about putting gold on the head of these guys was one paragraph long. The message that the rest of the paragraphs really tried to drive home was: you, if you are a student anywhere in this world, and if you believe in Islam, and if you want to purify and save this world, drop your studies, no matter where you are, and come to Iraq and fight the jihad, fight the great global war between unbelief and belief. What does that mean? Unbelief and belief. It means that either you believe in Islam, or you're either slated for extermination, or you're slated for conversion. Ideally, for conversion. After all, our goal is to save you. If we're followers of Osama. Our goal is-
+
+[01:11:31] Art Bell:  
+Yes, yes.
+
+[01:11:32] Howard Bloom:  
+Our goal is not to exterminate you.
+
+[01:11:34] Art Bell:  
+Yes.
+
+[01:11:34] Howard Bloom:  
+To liberate you.
 
 [01:11:35] Art Bell:  
 Yes. But I take it that he's given up on many in the United States. I mean, just flat given up on us, and that puts us into the extinction category.
@@ -1616,7 +1628,7 @@ My question is: I'm getting ready to leave for Iraq next month. Does your guest 
 Boy, is that ever a good question! All right, fine, Iraq.
 
 [02:28:08] Howard Bloom:  
-Okay, there's something that Osama understands that we don't understand. We think in terms of exit strategies. We think in terms of quarterly dividends. We think in very, very, very short-term terms. Osama thinks in long-term terms. Osama realizes that some projects are not completed in a year, in 10 years, even in 40 years, some projects are completed over generation after generation after generation, working diligently at something. And the Iraq War cannot be measured at this point for its success or failure. If we realize that we're in a war, the war between Islam and the West has been going on since 640 AD. That's 1,350 years approximately. Osama knows that he has one of the most profound senses of history of any world leader today. We have to know that our project of Western modern Western civilization has been going on since 1776. That's a very short period of time, and if we're going to keep it going, the best is yet to come, but we're going to have to really dig in our heels and persist, generation after generation after generation. No, the Iraq War has not been won. Should we measure it by how it stands today? Absolutely not. We have to realize that we're in a war that's going to last a very, very long time, and we do have to.
+Okay, there's something that Osama understands that we don't understand. We think in terms of exit strategies. We think in terms of quarterly dividends. We think in very, very, very short-term terms. Osama thinks in long-term terms. Osama realizes that some projects are not completed in a year, in 10 years, even in 40 years, some projects are completed over generation after generation after generation, working diligently at something. And the Iraq War cannot be measured at this point for its success or failure. If we realize that we're in a war, the war between Islam and the West has been going on since 640 AD. That's 1,350 years approximately. Osama knows that he has one of the most profound senses of history of any world leader today. We have to know that our project of Western modern Western civilization has been going on since 1776. That's a very short period of time, and if we're going to keep it going, the best is yet to come, but we're going to have to really dig in our heels and persist, generation after generation after generation. No, the Iraq War has not been won. Should we measure it by how it stands today? Absolutely not. We have to realize that we're in a war that's going to last a very, very long time, and we do have to prevail.
 
 [02:29:33] Art Bell:  
 Do you think the American people realize that, Howard?

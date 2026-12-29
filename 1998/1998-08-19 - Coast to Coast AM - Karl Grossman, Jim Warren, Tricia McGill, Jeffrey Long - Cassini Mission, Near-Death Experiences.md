@@ -1054,8 +1054,8 @@ So potentially, then, you really could be laying there in the basket, thinking, 
 [01:25:30] Jeffrey Long:  
 I suppose conceivably for a little while the brain is very the brain has about as high a dependency on blood flow as any other organ in the body. So once it loses its blood flow, as you would if it's been severed from the body, it's you're talking about a matter of a relatively short number of seconds before you're you would lose consciousness, at least the way we conceive of it medically.
 
-[01:25:55] Art Bell:  
-What do you consider to be? Are you familiar with Dr. White in Chicago?
+[01:25:52] Art Bell:  
+Mm-hmm. What do you consider to be- Are you familiar with a Dr. White in Chicago?
 
 [01:26:03] Jeffrey Long:  
 No.

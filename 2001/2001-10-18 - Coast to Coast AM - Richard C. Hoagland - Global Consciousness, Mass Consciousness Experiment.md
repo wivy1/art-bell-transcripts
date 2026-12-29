@@ -1017,16 +1017,22 @@ And it takes you ultimately down toward the bottom, and we get to Princeton to t
 Right.
 
 [01:47:37] Richard C. Hoagland:  
-You roam the Princeton site. You look at all their previous four or five years of experiments. You look at their protocols. You look at the hits they've made, the misses they made. What's most fascinating to me, Art, and this is going to be control tonight. What we've done, you know, first you doing it with Rush, and then doing ours. We did not plan this in advance. You did not sit down with your little copy of Redshift that I gave you many years ago.
+You roam the Princeton site. You look at all their previous four or five years of experiments. You look at their protocols. You look at the hits they've made, the misses they made. What's most fascinating to me, Art, and this is going to be control tonight. What we've done, you know, first you doing it with Rush, and then doing ours. We did not plan this in advance. You did not sit down with your little copy of Redshift
+
+[01:48:00] Art Bell:  
+No.
+
+[01:48:00] Richard C. Hoagland:  
+that I gave you many years ago.
 
 [01:48:01] Art Bell:  
 Absolutely not.
 
 [01:48:02] Richard C. Hoagland:  
-And plan to do this with certain key alignments. Right.
+And plan to do this with certain key alignments, right?
 
 [01:48:05] Art Bell:  
-That's right.
+No. That's right.
 
 [01:48:05] Richard C. Hoagland:  
 So it's a strictly random experiment. Let me tell you what my prediction is going to be. Unless we randomly hit a window, which I don't think we did, because they're not that often.

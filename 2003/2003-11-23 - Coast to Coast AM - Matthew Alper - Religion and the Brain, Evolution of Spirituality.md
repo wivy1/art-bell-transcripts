@@ -994,7 +994,19 @@ You know. Indeed, but since you and we're all coming from this relative perspect
 Yes, but Matthew, since you brought up the book, then deal with the book. I mean, as much as you might want to believe, and I do, frankly, that I'm sure that it was changed, modified, rehashed, retranslated, whatever, and it may not have come to us word for word. But
 
 [01:32:16] Matthew Alper:  
-Nevertheless, don't you believe like the Bible, like every culture's Bible? Because I don't even believe in such a thing as the Bible. I think the mere using of the word "the" suggestive of it like somehow stands above all others, which it does not. Do you believe that that Bible was written by humans, or do you think God came down with like a with a big pen and wrote in our language all of these different stories? And how come He doesn't refer? How come it says and then God smote the enemy? Why isn't it like and then I smote my enemy? Right? I mean, it was written by men. It was written by men, and the story.
+Nevertheless, don't you believe like the Bible, like every culture's Bible? Because I don't even believe in such a thing as the Bible. I think the mere using of the word "the" suggestive of it like somehow stands above all others, which it does not. Do you believe that that Bible was written by humans, or do you think God came down with like a with a big pen and wrote in our language all of these different stories? And how come He doesn't refer? How come it says and then God smote the enemy? Why isn't it like and then I smote my enemy?
+
+[01:32:51] Art Bell:  
+Yeah.
+
+[01:32:52] Matthew Alper:  
+Right?
+
+[01:32:53] Art Bell:  
+Well.
+
+[01:32:53] Matthew Alper:  
+I mean, it was written by men. It was written by men. End of story.
 
 [01:32:57] Art Bell:  
 Perhaps so, but what about the written evidence of the existence of Christ who walked on Earth? I mean, you know,

@@ -1303,7 +1303,7 @@ All right, so you had a couple drinks.
 So I'd had a couple drinks. Yes.
 
 [01:57:42] Art Bell:  
-All right. Well, then maybe you were like the guy thrown out of the saloon, you know, just through the ground.
+All right. Well, then maybe, maybe you were like the guy thrown out of the saloon, you know, just through the door.
 
 [01:57:48] Caller 6 (Clint):  
 I had skipped across the lake like a rock.
@@ -1574,7 +1574,13 @@ That's right. I certainly am. I gave you a call last time about shadow people.
 Yes.
 
 [02:19:22] Caller 10 (Mario):  
-Yeah. Look, I've got a question for the doctor. I've had an experience where it's almost like you're not in a dream state, but beyond it, and I was curious to know: is it a common sort of how can I express? Is it common for you to sort of go dropping down through certain levels, so one that feels less murky and one that feels really nice and clear? Because the murky ones, like the dream state, almost feel like you're drunk in a way, because it's just fuzzy.
+Yeah. Look, I've got a question for the doctor. I've had an experience where it's almost like you're not in a dream state, but beyond it, and I was curious to know: is it a common sort of how can I express? Is it common for you to sort of go dropping down through certain levels, so one that feels less murky and one that feels really nice and clear? Because the murky ones, like the dream state, almost feel like you're drunk in a way, because it's-
+
+[02:19:50] Albert Taylor:  
+Mm-hmm.
+
+[02:19:50] Caller 10 (Mario):  
+It's just fuzzy.
 
 [02:19:52] Art Bell:  
 Okay.

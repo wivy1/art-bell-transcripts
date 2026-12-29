@@ -1286,7 +1286,19 @@ Um, well-
 You mean just the whole evolution of people?
 
 [01:56:24] Art Bell:  
-No, I'm talking about non-locality, Donna. That remote viewers.
+No, I'm talking about non-locality,
+
+[01:56:26] Donna Good Higbee:  
+Mm-hmm.
+
+[01:56:26] Art Bell:  
+Donna.
+
+[01:56:27] Donna Good Higbee:  
+Mm-hmm.
+
+[01:56:27] Art Bell:  
+That remote viewers-
 
 [01:56:30] Donna Good Higbee:  
 Oh yes.

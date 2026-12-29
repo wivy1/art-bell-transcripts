@@ -1543,10 +1543,16 @@ But as you're talking about it, you're not afraid of him.
 I'm afraid of him if he gets mad at me and wants to rip my house down. But that's why I offer him food, and I don't shoot guns around him, and I don't put cameras out there that will flash in his face and make him mad. I have to live here because I'm not financially able to move at this point in time. But I'm afraid of him because I know he's a powerful creature.
 
 [01:49:17] Caller 12 (Abby):  
-So, have you ever considered putting up some type of cameras that not like you know you know take a picture, but just putting up some type of surveillance camera so that if he came around, it would
+So, have you ever considered putting up some type of cameras that not like you know you know take a picture, but just putting up some type of surveillance camera so that
+
+[01:49:28] Elaine:  
+Yeah.
+
+[01:49:29] Caller 12 (Abby):  
+If he came around, it would change?
 
 [01:49:30] Elaine:  
-Change. He still can. He can sense that.
+He can still, he still can. He can sense that.
 
 [01:49:34] Art Bell:  
 Apparently so.
@@ -2079,10 +2085,10 @@ Hello.
 Yes, hello.
 
 [02:20:33] Caller 21 (Al):  
-Hi. Okay, so I just had a theory. Since this creature is white, I was just thinking, well, the fur is at least perhaps it's an albino, and maybe if it is an albino, it's perhaps rejected from its flock. You know
+Hi. Okay, so I just had a theory. Since this creature is white, I was just thinking, well, the fur is at least perhaps it's an albino, and maybe if it is an albino, it's perhaps rejected from its flock, and-
 
 [02:20:48] Art Bell:  
-What color? Actually, that's a pretty interesting point you just made. Again, if you were going to make this story up, it would be brown fur. You know, as you get usually with descriptions of Bigfoot.
+You know what color? Actually, that's a pretty interesting point you just made. Again, if you were going to make this story up, it would be brown fur. You know, as you get usually with descriptions of Bigfoot.
 
 [02:21:00] Elaine:  
 Right?

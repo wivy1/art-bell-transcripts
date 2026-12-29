@@ -1794,7 +1794,19 @@ Any, anyway. No, people obviously disagree about this, and it's a very emotional
 Yeah.
 
 [02:17:17] Simeon Hein:  
-But I think to be healthy, we live in an era where we're open to different interpretations, and I think we should be allowed to have different interpretations of the same phenomena, without wanting to burn each other at the stake.
+But I think to be healthy, we live in an era where we're open to different interpretations.
+
+[02:17:21] Art Bell:  
+Michael?
+
+[02:17:21] Simeon Hein:  
+And I think we should be allowed to have different interpretations of the same phenomena,
+
+[02:17:25] Art Bell:  
+Okay.
+
+[02:17:25] Simeon Hein:  
+without wanting to burn each other at the stake.
 
 [02:17:28] Art Bell:  
 Well, okay, Michael, are you there? No, I hear telephones shifting around, but I don't yet hear Michael, and so I'm not sure what we're going to do here. We'll just hold tight, I guess, for a minute. I sure would like to get him on because he has been on in the past, and he has really strongly made the case that they just simply all could not be.

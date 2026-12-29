@@ -1162,7 +1162,7 @@ He did not demand that whoever treated him go first, wash up.
 Well, I don't, I think at that point in a mental institution, what can you demand? They do what they're going to do to you.
 
 [01:31:02] Art Bell:  
-I suppose that's true. While we're on the category of things being passed like this, you know, I've been watching the headlines, doctor, for some time now, about the possibility of a tiny little genetic change in this horrifying bird flu, and the possibility of it being even some stories beginning to suggest they're seeing human to human transfer of this bird flu, with a mortality rate through the roof. I mean, some incredible figure, like 55.
+I suppose that's true. While we're on the category of things being passed like this, you know, I've been watching the headlines, doctor, for some time now, about the possibility of a tiny little genetic change in this horrifying bird flu, and the possibility of it being even some stories beginning to suggest they're seeing human to human transfer of this bird flu, with a mortality rate through the roof. I mean, some incredible figure, like 55 percent.
 
 [01:31:35] Tess Gerritsen:  
 Yes, it is. It's somewhere between 30 and 70%
@@ -1609,10 +1609,10 @@ Exactly. It was a mother, a father, a daughter, a beautiful daughter now, and a 
 Yes.
 
 [01:56:17] Tess Gerritsen:  
-And they would talk to him, and they would place him with his back to a curtain, and the daughter was the one apparently who did the killing. She would come up behind him and smack him over the head with a hammer, and they would finish him off. And they would just open a trap door and roll him into the cellar where he was left to rot. So there were a number of bodies that were found in the cellar when this was all done. The interesting thing about the whole Bloody Bender family-they
+And they would talk to him, and they would place him with his back to a curtain, and the daughter was the one apparently who did the killing. She would come up behind him and smack him over the head with a hammer, and they would finish him off. And they would just open a trap door and roll him into the cellar where he was left to rot. So there were a number of bodies that were found in the cellar when this was all done. The interesting thing about the whole Bloody Bender family-
 
 [01:56:46] Art Bell:  
-Weren't eating them.
+They weren't eating them.
 
 [01:56:47] Tess Gerritsen:  
 No, they were not eating them. They were just-they were just stealing.

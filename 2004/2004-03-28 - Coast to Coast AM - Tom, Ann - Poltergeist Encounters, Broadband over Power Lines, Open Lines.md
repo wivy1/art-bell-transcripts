@@ -272,10 +272,16 @@ Well, I would say completely, you know, about five or six seconds before she jus
 My goodness, Tom, you need to oil that chair.
 
 [00:13:01] Tom:  
-Yes, yes, I'm sitting in front of my radio.
+Yes, yes.
+
+[00:13:02] Art Bell:  
+I'm-
+
+[00:13:02] Tom:  
+That's my- and I'm sitting in front of my radio right now.
 
 [00:13:04] Art Bell:  
-In front of your hammer. This is really something.
+In front of your ham ra- This is really something.
 
 [00:13:09] Tom:  
 Yeah, well, it's totally overwhelming, and I say to myself, "Why me?" You know, what's the deal? I mean, I'm an open-minded person.

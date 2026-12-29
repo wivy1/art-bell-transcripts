@@ -239,10 +239,10 @@ So,
 I think that if I can interject one thing that I think came to light after the announcement last August that there was possible life, microbial life, even a number of news media interviewed theologians and philosophers about this very topic, and most of them were very, very comfortable with the notion of not only of possible microbial life, but of the bigger picture that maybe there's intelligent life out there. And in fact, in that regard, I think scientists, astronomers, particular would agree. They think, although we have no proof of this at all, the certainly if you do the math, the probability is very high, almost 100% that there is life out there, and a very good chance that there's intelligent life somewhere out there.
 
 [00:25:04] Art Bell:  
-That's quite a statement to make. Is it? Just taking a side course, based on what you just said, almost 100% that there is life out there. Do you consider it unusual that we have no evidence of that yet? In other words, our society, for example, right now radiates all kinds of RF energy all across the spectrum known to us, and you would think that other societies would at least pass through a period of evolution in their evolution, where they would do the very same thing. So is that a very short time? Are you not surprised that we have not received signals that would indicate intelligent life yet? Yeah,
+That's quite a statement to make. Is it? Just taking a side course, based on what you just said, almost 100% that there is life out there. Do you consider it unusual that we have no evidence of that yet? In other words, our society, for example, right now radiates all kinds of RF energy all across the spectrum known to us, and you would think that other societies would at least pass through a period of evolution in their evolution, where they would do the very same thing. So is that a very short time? Are you not surprised that we have not received signals that would indicate intelligent life yet?
 
-[00:25:44] Don Savage:  
-That's a really interesting thing that's being researched now. A number of eminent scientists and people for many years have postulated that that at least at some point in some advanced civilization they go through a phase of using radio as we are now. We've been doing it for you know roughly eighty ninety years. We've been radiating stuff into space. So there's a bubble of this kind of radio going from Earth out to about 90 or so light years away. So stars that are within that, and if they have the capability, could possibly pick up some signals from back early in our radio days. Signals would be extremely weak, but it's possible. And in fact, we have been listening on and off through the last 30 years or so for these kinds of signals, both in NASA with the so-called SETI program, Search for Extraterrestrial Intelligence. And when that program was disestablished in 1993, it was picked up by a private institution out in California using most of the same equipment and getting new equipment and private funding, and they're continuing with that research. Yeah, and it is disappointing, I guess, but the search goes on. They haven't detected any, I guess, clear signals or indications that they found some kind of intelligent signals coming from outer space.
+[00:25:46] Don Savage:  
+Yeah, that's a really interesting thing that's being researched now. A number of eminent scientists and people for many years have postulated that that at least at some point in some advanced civilization they go through a phase of using radio as we are now. We've been doing it for you know roughly eighty ninety years. We've been radiating stuff into space. So there's a bubble of this kind of radio going from Earth out to about 90 or so light years away. So stars that are within that, and if they have the capability, could possibly pick up some signals from back early in our radio days. Signals would be extremely weak, but it's possible. And in fact, we have been listening on and off through the last 30 years or so for these kinds of signals, both in NASA with the so-called SETI program, Search for Extraterrestrial Intelligence. And when that program was disestablished in 1993, it was picked up by a private institution out in California using most of the same equipment and getting new equipment and private funding, and they're continuing with that research. Yeah, and it is disappointing, I guess, but the search goes on. They haven't detected any, I guess, clear signals or indications that they found some kind of intelligent signals coming from outer space.
 
 [00:27:20] Art Bell:  
 I have heard rumors. Maybe you can confirm or deny them that there are a number of signals that they have considered to be significant, not not ones that they declared, not the "oh my god, here it is" signal, but signals that were very very interesting in terms of possibly Indicating something of irregularity that would indicate life. Have you heard that?
@@ -610,11 +610,11 @@ No delayed coverage.
 [01:13:55] Don Savage:  
 It comes down, as far as that goes, it comes down live. Of course, it goes up to the TDRS if it has to, you know, to be transferred around the world. But it comes down. You know, the exceptions would be anything having to do with the help. You know, when they have their medical conferences or personal family conferences.
 
-[01:14:18] Art Bell:  
-Sure.
+[01:14:17] Art Bell:  
+Sure. Sure. Sure.
 
-[01:14:20] Don Savage:  
-Sure. Sure. But that's to my knowledge about the ice crystals. That's what they say they were, and the astronauts that were there say that's what they were. And I don't see any you know any hard evidence to suggest they were anything else.
+[01:14:19] Don Savage:  
+Um, but, uh, that, to my- to my knowledge about this, the, the ice crystals. That's what they say they were, and the astronauts that were there say that's what they were. And I don't see any you know any hard evidence to suggest they were anything else.
 
 [01:14:42] Art Bell:  
 How is does one account for the right angle turns and the apparent interceptions and that sort of thing that one observes in that footage? And now there's an is it STS-80, I think, or 82? I'm not sure, that has provided some even more intriguing footage, very much like STS-48.
@@ -812,10 +812,10 @@ Well, once again, here I am. My guests are Don Savage and Ray Villard from NASA,
 I think what we're doing now is starting on a the right path, which is to catalog and identify all of the Earth-crossing asteroids that that could potentially threaten the Earth. And we think there's probably about 2,000. I believe we have identified in the neighborhood of a few hundred of these that we know their orbits very well. And at this point, I want to reassure everybody: There's none none of these asteroids that we know of are on a collision course with the Earth any time soon. But there are plenty that we don't know.
 
 [01:45:50] Art Bell:  
-Yeah, plenty that we don't know of. Yeah.
+Yeah, plenty that we don't know of.
 
-[01:45:53] Don Savage:  
-So what we're doing is working using the partnerships with Air Force, with a number of observatories around the world. We're trying to get this started on a long-term basis to catalog these because once we do over a period of possibly a couple of decades, we we will able be able to determine the orbits of all of them that are out there that could threaten us. Then we'll be in pretty good shape as far as asteroids go. Comets are another matter because they're we we only know of you know Ray, maybe you know this. So there's a certain number, maybe 100 or thereabouts, that are periodic that we know come back on a scheduled basis, like Comet Halley.
+[01:45:52] Don Savage:  
+Yeah. So what we're doing is working using the partnerships with Air Force, with a number of observatories around the world. We're trying to get this started on a long-term basis to catalog these because once we do over a period of possibly a couple of decades, we we will able be able to determine the orbits of all of them that are out there that could threaten us. Then we'll be in pretty good shape as far as asteroids go. Comets are another matter because they're we we only know of you know Ray, maybe you know this. So there's a certain number, maybe 100 or thereabouts, that are periodic that we know come back on a scheduled basis, like Comet Halley.
 
 [01:46:40] Art Bell:  
 Sure.
@@ -1774,13 +1774,16 @@ Ah, so in other words, you're saying that you are scrambling your voice?
 Exactly.
 
 [02:46:13] Art Bell:  
-Uh huh. Well, that's a horrible thing to do to somebody. So you really are. You're going to fly a UFO?
+Uh huh. Well, that's a horrible thing to do to somebody. So you really are. You're going to fly a UFO, huh?
 
 [02:46:18] Caller 16 (Chris):  
-Huh? Yeah, remote control one.
+Yeah, remote control one.
 
 [02:46:19] Art Bell:  
-That would be pretty cool.
+A re-
+
+[02:46:19] Caller 16 (Chris):  
+That'd be pretty cool.
 
 [02:46:21] Caller 16 (Chris):  
 Oh, one other thing.

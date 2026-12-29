@@ -797,7 +797,13 @@ Richard and I find a common ground not just on the matter of suppression of know
 Yes,
 
 [01:47:42] Graham Hancock:  
-At the Giza site and at the and in the issue of the monuments of Mars, but also in another intriguing possibility that we may not be looking at the work of extraterrestrials here. We may be looking at a fingerprint of a distant, lost human civilization. Yes. That an earlier human civilization may have made the climb to the level that we have now reached, where it was capable of exploring neighboring planets in the solar system, and that that earlier lost human civilization, spoken of in all the myths and legends of mankind, may have left those monuments on Mars. And that when we get there, what we'll find is ourselves. This is the possibility that haunts me. Again, I don't know if that's the case, but I think we should do the work. I think we should find out.
+At the Giza site and at the and in the issue of the monuments of Mars, but also in another intriguing possibility that we may not be looking at the work of extraterrestrials here. We may be looking at a fingerprint of a distant, lost human civilization.
+
+[01:47:59] Art Bell:  
+Yes.
+
+[01:47:59] Graham Hancock:  
+That an earlier human civilization may have made the climb to the level that we have now reached, where it was capable of exploring neighboring planets in the solar system, and that that earlier lost human civilization, spoken of in all the myths and legends of mankind, may have left those monuments on Mars. And that when we get there, what we'll find is ourselves. This is the possibility that haunts me. Again, I don't know if that's the case, but I think we should do the work. I think we should find out.
 
 [01:48:28] Art Bell:  
 If you were to have to hazard a guess regarding Mars and the pyramids and the Sphinx and all the rest of it. What is your best guess? In other words, are the aliens us?

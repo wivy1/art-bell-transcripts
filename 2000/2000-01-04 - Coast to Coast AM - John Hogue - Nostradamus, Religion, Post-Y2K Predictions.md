@@ -826,10 +826,10 @@ Well, the genetic engineering, artificial wombs, the ability to gain your entire
 Again, not miracles.
 
 [01:17:10] John Hogue:  
-Well, no,
+Well, no, no, we don't have an artificial womb.
 
 [01:17:11] Art Bell:  
-No, we don't have an artificial. Not by today's standards.
+Not, not, not by today's standards.
 
 [01:17:14] John Hogue:  
 Okay, well then.

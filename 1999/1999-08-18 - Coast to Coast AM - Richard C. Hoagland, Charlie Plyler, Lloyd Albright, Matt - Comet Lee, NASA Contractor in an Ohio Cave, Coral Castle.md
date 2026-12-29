@@ -2611,7 +2611,13 @@ That's what she said. Yeah.
 Yeah. If you put it all together, what you've got in with these triangles and leaving.
 
 [02:24:16] Art Bell:  
-Right, but here's where I've got the problem with what you're saying, sir. I the first part of it is fine with respect to your view on what you heard tonight. But I don't see how you then make the jump to the triangular ships and to people leaving Earth because the comet's on the way to meet with some mothership out there. I mean, that's a pretty big leap.
+Right, but here's where I've got the problem with what you're saying, sir. I the first part of it is fine with respect to your view on what you heard tonight.
+
+[02:24:26] Caller 2 (Charlie):  
+Mm-hmm.
+
+[02:24:26] Art Bell:  
+But I don't see how you then make the jump to the triangular ships and to people leaving Earth because the comet's on the way to meet with some mothership out there. I mean, that's a pretty big leap.
 
 [02:24:39] Caller 2 (Charlie):  
 Let's just go with the Bible verse. This is where I was going to put the final tie in. If anywhere, if you read in Revelations, although we don't know the day, the time, or the hour, but overnight, what they call, I think, the rapture. One day there's people here. The next day your neighbors are gone. After which starts the ungodly. What the seven years of tribulation, which a comet impact on this earth would create. Everything you're going to read in Revelation.

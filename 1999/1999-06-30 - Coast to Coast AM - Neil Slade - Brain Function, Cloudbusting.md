@@ -217,7 +217,13 @@ You call it the brain stem.
 Uh huh.
 
 [00:18:08] Neil Slade:  
-Lots of people like the term medulla oblongata, which is part of this reptile brain. So yeah, it's really just that it sits on- it's the very top end of your spinal cord. You know, I mean, worms have a brain stem. It's a fish, reptile. It basically doesn't compute any emotion. It doesn't compute any higher thought.
+Lots of people like the term medulla oblongata,
+
+[00:18:12] Art Bell:  
+Mm-hmm.
+
+[00:18:12] Neil Slade:  
+Which is part of this reptile brain. So yeah, it's really just that it sits on- it's the very top end of your spinal cord. You know, I mean, worms have a brain stem. It's a fish, reptile. It basically doesn't compute any emotion. It doesn't compute any higher thought.
 
 [00:18:34] Art Bell:  
 Right.

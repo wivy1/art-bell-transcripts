@@ -2468,13 +2468,13 @@ That's what most people think that, like Latino, that the men are, you know, muy
 That's right.
 
 [03:05:57] Caller 15:  
-Attitude, but no, no,
+Attitude, but no, no, uh-uh.
 
 [03:05:59] Art Bell:  
-Huh? No, huh?
+No, huh?
 
 [03:06:00] Caller 15:  
-Not from what I've seen from my husband's friends.
+Not from what I've seen from my husband's friends, their wives.
 
 [03:06:03] Art Bell:  
 Well, how about your own situation? Do you rule your roost there?

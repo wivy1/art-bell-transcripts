@@ -184,7 +184,13 @@ My brother and I we go for long walks, and we will generally go at night. We're 
 Sure.
 
 [00:17:52] Caller 1:  
-So we're walking up the street, and we're headed towards a bus stop, and we see a guy sitting there. So we both thought, oh, cool. There's somebody there, so maybe they know what time the bus is coming, and it's usually a good sign when you see somebody because that means the bus didn't just leave. So then, and I'm also thinking, well, you know, there's a lot of, I mean, I don't mean to be insensitive, but there's a lot of people who are kind of problematic riding buses. So I'm thinking, I hope this guy's not nuts, and I don't want to sit next to him on this bench, so I'm going to go sit on that wall, and the next minute he's gone.
+So we're walking up the street, and we're headed towards a bus stop, and we see a guy sitting there. So we both thought, oh, cool. There's somebody there, so maybe they know what time the bus is coming, and it's usually a good sign when you see somebody because that means the bus didn't just leave.
+
+[00:18:09] Art Bell:  
+That's right.
+
+[00:18:10] Caller 1:  
+So then, and I'm also thinking, well, you know, there's a lot of, I mean, I don't mean to be insensitive, but there's a lot of people who are kind of problematic riding buses. So I'm thinking, I hope this guy's not nuts, and I don't want to sit next to him on this bench, so I'm going to go sit on that wall, and the next minute he's gone.
 
 [00:18:31] Art Bell:  
 All right, here's the first question for you: Were you able to see this person in your head-on vision or just in your peripheral?
@@ -845,7 +851,19 @@ Oh, I'm sorry. Well, because there's 10 digits, 0 through 9, and you'll notice t
 Right.
 
 [01:11:38] Scott Flansburg:  
-The big zero circle is the one that encompasses the actual matrix, and the other nine are the other nine digits. And just like we were mentioning earlier, that we're wired to think everything starts at one. Zero doesn't count, and actually, I believe that's the exact opposite. I think zero makes all the difference in the world.
+The big zero circle is the one that encompasses the actual matrix,
+
+[01:11:42] Art Bell:  
+Gotcha. Gotcha.
+
+[01:11:43] Scott Flansburg:  
+and the other nine
+
+[01:11:45] Art Bell:  
+Uh-huh.
+
+[01:11:45] Scott Flansburg:  
+are the other nine digits. And just like we were mentioning earlier, that we're wired to think everything starts at one. Zero doesn't count, and actually, I believe that's the exact opposite. I think zero makes all the difference in the world.
 
 [01:11:59] Art Bell:  
 Okay. All right. Okay. So I see. So these numbers represent what we see.

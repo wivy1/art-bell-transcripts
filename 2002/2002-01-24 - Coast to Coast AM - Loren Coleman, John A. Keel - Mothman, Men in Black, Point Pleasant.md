@@ -551,7 +551,13 @@ There was a lot more to the story. A woman in the neighborhood claimed that Thom
 The court case died on the vine as soon as.
 
 [01:01:00] John A. Keel:  
-So there was quite a story there, and while I was in Beckley, I was having lunch with the editor of the newspaper in Beckley, and the story came over the wire that four young people had seen this tall, winged creature in Point Pleasant, outside of Point Pleasant, in an area that was known as the TNT area.
+So there was quite a story there, and while I was in Beckley, I was having lunch with the editor of the newspaper in Beckley,
+
+[01:01:10] Art Bell:  
+Right.
+
+[01:01:10] John A. Keel:  
+and the story came over the wire that four young people had seen this tall, winged creature in Point Pleasant, outside of Point Pleasant, in an area that was known as the TNT area.
 
 [01:01:23] Art Bell:  
 Before we even get any farther, can I ask you how does one get a job doing what you did, chasing-I mean, being able to say, "Listen, editor, I'm on a plane for this winged cat." How do you get a job where you get to do those kind of stories?
@@ -992,7 +998,13 @@ Actually, it was just after. You can see the dust rising and stuff, and here's t
 Well, we all wonder. Is there anything close to it that you can compare the sizes with? Or
 
 [01:28:11] Art Bell:  
-Well, if let's put it this way, if this creature is where it looks to be with respect to the building, it would have to be like 100 feet long. Or it's hard to even estimate. I don't know. It and it's. You know what a true prehistoric bird looks like. Birds are still kind of prehistoric. The ones we have out here in the desert, when you look at them, they look prehistoric. John. Yeah. Birds are very old. You know, they're the relatives to the dinosaurs.
+Well, if let's put it this way, if this creature is where it looks to be with respect to the building, it would have to be like 100 feet long. Or it's hard to even estimate. I don't know. It and it's. You know what a true prehistoric bird looks like. Birds are still kind of prehistoric. The ones we have out here in the desert, when you look at them, they look prehistoric, John.
+
+[01:28:40] John A. Keel:  
+Yeah.
+
+[01:28:40] Art Bell:  
+Birds are very old. You know, they're the relatives to the dinosaurs.
 
 [01:28:44] John A. Keel:  
 Right. Well, that's very strange. You know, in 1975, a group of school teachers were driving in Texas, and they saw what they thought was pterodactyl. They really thought it was a pterodactyl.
@@ -2531,7 +2543,13 @@ Just the wall. Let's see where to start at. About two years ago, I moved into th
 Attacking?
 
 [03:04:30] Caller 11:  
-Scratching her. There was bite marks. You'd pin her down a couple of times, and I was kind of like, okay, you know, I'm not seeing anything, so I wasn't really, you know, I thought more that you know something else is going on. So it gets to this point where I start trying to figure out ways to get rid of this or whatever's going on, and I kind of start calling this thing out. Well, right around that time, it was like during a day, she was upstairs putting. We had this stairway, and that's where we seem to hear a lot of the stuff at. And you go up the stairs from this hallway, and then you do a 180, and you go up the stairs again, and then there's like a bedroom, and you turn, and there's like our room, and then there goes take another turn to the right. You keep like circling to the right, and there's a bathroom and another bedroom. Well, there's a deal where we kept all the towels and stuff, and she was putting towels away, and she turned around, and there was this black figure standing in the stairway, looking up at her with these red eyes. And I know you don't like red eyes.
+Yeah.
+
+[03:04:31] Art Bell:  
+Like scratching her, or-
+
+[03:04:32] Caller 11:  
+There was bite marks. It pinned her down a couple of times, and I was kind of like, okay, you know, I'm not seeing anything, so I wasn't really, you know, I thought more that you know something else is going on. So it gets to this point where I start trying to figure out ways to get rid of this or whatever's going on, and I kind of start calling this thing out. Well, right around that time, it was like during a day, she was upstairs putting. We had this stairway, and that's where we seem to hear a lot of the stuff at. And you go up the stairs from this hallway, and then you do a 180, and you go up the stairs again, and then there's like a bedroom, and you turn, and there's like our room, and then there goes take another turn to the right. You keep like circling to the right, and there's a bathroom and another bedroom. Well, there's a deal where we kept all the towels and stuff, and she was putting towels away, and she turned around, and there was this black figure standing in the stairway, looking up at her with these red eyes. And I know you don't like red eyes.
 
 [03:05:38] Art Bell:  
 It's the nightmare.

@@ -1053,10 +1053,10 @@ Well, gosh, Professor, that's happening all over the federal government, the FCC
 That's true, but this one's unique because it's the gatekeeper of those engines of creation, and so not just foreigners, or I don't think on foreigners, they help the global economy too, but just our own competitors. You get patents. A lot of patents are approved now for what are called business methods that are overly broad, and that's not what Thomas Jefferson had in mind when he added that famous clause in Article I, Section 8, Clause 8 of the Constitution, and likewise, some patents that really ought to get quicker treatment simply don't. And in the business world, two years can be a lifetime.
 
 [01:33:58] Art Bell:  
-Sure, engines of creation-that's a pretty interesting phrase to use for this area of advancement.
+Sure, engines of creation-that's a pretty interesting phrase to use for this area of advancement. Engines of creation.
 
 [01:34:07] Bart Kosko:  
-And if you recall, that was the title that Eric Drexler used in his book called "Engines of Creation: The Coming Era of Nanotechnology" when he coined the phrase.
+Right, if you recall, that was the title that Eric Drexler used in his book called "Engines of Creation: The Coming Era of Nanotechnology" when he coined the phrase.
 
 [01:34:16] Art Bell:  
 Yes. Does that still hold up as being that dramatically true today? Is that what we're looking at? Engines of creation. I mean, that's pretty dramatic.

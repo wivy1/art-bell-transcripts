@@ -908,10 +908,16 @@ So, in other words, put another way, 99.99%- I forget how many nines you had in 
 More than I gave you-
 
 [01:01:38] Art Bell:  
-It gets irrelevant. Are going to die physically?
+It gets irrelevant. Are going to die?
 
 [01:01:42] Scott Mandelker:  
-Physically die. And yeah, you see, the thing is, this is something that one of the sources of material David and I have used, and it's in the presentation a little bit, called the Ra Material. They said that were a person in their third-dimensional body completely exposed to the electrical charge of the fourth-dimensional field,
+Yes.
+
+[01:01:42] Art Bell:  
+Physically, physically die.
+
+[01:01:43] Scott Mandelker:  
+And there are- and yeah, you see, the thing is, this is something that one of the sources of material David and I have used, and it's in the presentation a little bit, called the Ra Material. They said that were a person in their third-dimensional body completely exposed to the electrical charge of the fourth-dimensional field,
 
 [01:02:02] Art Bell:  
 Yes.
@@ -947,13 +953,19 @@ Okay, Art, I'm ready to tackle that point that you just made about hamburger.
 Yes. Yes, hamburger.
 
 [01:05:41] David Wilcock:  
-Okay. I would like to basically try to establish a connection between a large and disparate amount of information that is presented on this program and other venues in this field.
+Okay. I would like to basically try to establish a connection between a large and disparate amount of information that is presented on this program and other venues
+
+[01:05:56] Art Bell:  
+Yes.
+
+[01:05:57] David Wilcock:  
+in this field.
 
 [01:05:58] Art Bell:  
 Yes.
 
-[01:05:58] David Wilcock:  
-Yes. And in order to do that, we need to make a bridge between the physics and the metaphysics.
+[01:05:59] David Wilcock:  
+And in order to do that, we need to make a bridge between the physics and the metaphysics.
 
 [01:06:05] Art Bell:  
 All right.
@@ -2153,16 +2165,22 @@ And so the evolved prevail.
 Yeah, the universe- you know, the thing is that negativity or the service-to-self path exists actually only within a limited range of dimensional points in this octave or in this sphere of evolution for souls. And there are beings far beyond those negative groups who oversee the whole process. And so people have asked me, "Well, you know, what about the possibility of humanity- negative forces annihilating the planet?"
 
 [02:53:08] Art Bell:  
-Yes. Oh yes.
+Yes.
+
+[02:53:08] Scott Mandelker:  
+You know?
+
+[02:53:09] Art Bell:  
+Oh yes.
 
 [02:53:09] Scott Mandelker:  
-The notion of Maldek-
+Like the notion of Maldek-
 
 [02:53:10] Art Bell:  
 Yes.
 
 [02:53:11] Scott Mandelker:  
-Being a planet that became the asteroid belt, and again, I think, you know, they'll let the kids destroy the playground, but they won't let them burn down the house or the neighborhood.
+as being a planet that became the asteroid belt, and again, I think, you know, they'll let the kids destroy the playground, but they won't let them burn down the house or the neighborhood.
 
 [02:53:21] Art Bell:  
 All right.

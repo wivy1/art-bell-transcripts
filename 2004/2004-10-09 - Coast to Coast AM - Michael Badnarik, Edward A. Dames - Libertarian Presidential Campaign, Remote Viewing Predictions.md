@@ -1540,13 +1540,19 @@ And it has gatekeepers, by the way. But the bottom line here, the bottom line po
 So then, this contact is Starman. It is the project.
 
 [02:06:33] Ed Dames:  
-It is, and what and it just to define it and to nail down what we're dealing with. That's the storyline from that particular event what projected the event to who and what they are and to how contact is achieved. That's what it is, and that's why that this Project Starman is so important to me, and that's what will be. Well, I will be using most of my resources for instead of looking at the next.
+It is, and what and it just to define it and to nail down what we're dealing with. That's the storyline from that particular event what projected the event to who and what they are and to how contact is achieved. That's what it is, and that's why that this Project Starman is so important to me, and that's what will be. Well, I will be using most of my resources for instead of looking at the next terrorist attack.
 
 [02:07:02] Art Bell:  
-Well, Ed, would contact in some way? Are you guessing that in some way contact would mitigate of what we face?
+Well, Ed, would contact in some way? Are you guessing that in some way contact would mitigate what we face?
 
 [02:07:13] Ed Dames:  
-No, no. No. I think that I mean, as an intelligence officer and as a remote viewer, years ago, even the military team and I saw that after the ozone layer fails, after all this stuff goes down, when we begin to rebuild with fewer people. When the survivors of all this begin to rebuild, there is another race here with us-an extraterrestrial race, humanoid race. We after the dust clears, I think that it makes sense to establish contact with this collective now and to begin to understand who these our survivors will be shipmates with in the out years. And that makes sense.
+No, no.
+
+[02:07:14] Art Bell:  
+No.
+
+[02:07:14] Ed Dames:  
+I think that I mean, as an intelligence officer and as a remote viewer, years ago, even the military team and I saw that after the ozone layer fails, after all this stuff goes down, when we begin to rebuild with fewer people. When the survivors of all this begin to rebuild, there is another race here with us-an extraterrestrial race, humanoid race. We after the dust clears, I think that it makes sense to establish contact with this collective now and to begin to understand who these our survivors will be shipmates with in the out years. And that makes sense.
 
 [02:07:56] Art Bell:  
 You believe these children were in contact with that same unknown intelligence?

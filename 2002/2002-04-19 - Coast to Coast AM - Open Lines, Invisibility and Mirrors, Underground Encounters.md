@@ -3970,7 +3970,13 @@ Boy, that takes real- a real gigantic, monstrous cojones.
 Well, I was a crazy skier back in those days, so it was fun. You know.
 
 [03:42:33] Art Bell:  
-Yeah, you know, if you were to do something like that these days, you would be interviewed for hours by the FBI, CIA. Yeah. Oh, listen. Do you think?
+Yeah, you know, if you were to do something like that these days, you would be interviewed for hours by the FBI, CIA.
+
+[03:42:42] Caller 36:  
+Yeah.
+
+[03:42:42] Art Bell:  
+Yeah. Oh, listen. So do you think?
 
 [03:42:46] Caller 36:  
 What's that? I'm sorry.

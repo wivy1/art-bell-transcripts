@@ -1470,8 +1470,8 @@ All right, the full reversal is available on his website.
 [01:41:29] David John Oates:  
 Yeah, I live in Bull. Let's do it again.
 
-[01:41:32] Art Bell:  
-Or you've got to imagine the reversal. Yeah.
+[01:41:34] Art Bell:  
+You've got to imagine the rest of it. Yeah.
 
 [01:41:36] David John Oates:  
 Yeah. Yeah. I can't play the rest.

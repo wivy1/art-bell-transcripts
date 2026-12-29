@@ -430,7 +430,13 @@ Yes, yes, I have. They're absolutely amazing. I don't think that Ben and Jerry a
 Ice cream guys. I think it was whoever, and anyway, no, they're not.
 
 [01:14:51] Robert Ghost Wolf:  
-They are. They're happening with such frequency in so many areas, all over. It's almost like it's become a game. It's like we turn around and we say, "Well, we know who did this, and this was done this way, and this oh well, there was this technology that was used this way, and they probably used some sort of computers here." And then it's like what happens is a few days later, whatever or whoever is causing these things to happen simply go well, okay, deal with this, and then all of a sudden we'll see twelve of them come on of the most incredible geometry that that you could conceive, and there's so many variations in this. I mean, some of those things that you had up there were like snowflakes. Oh yeah, you have sacred geometry all over the place. There's a lot know, I haven't even had time. I've been so inundated at looking at them, but there's a lot of similarities between some of those shapes and electronic symbols. There's a lot of similarities between some of those shapes that I'm seeing and sacred geometry and DNA. The symbols that are used for DNA.
+They are. They're happening with such frequency in so many areas, all over. It's almost like it's become a game. It's like we turn around and we say, "Well, we know who did this, and this was done this way, and this oh well, there was this technology that was used this way, and they probably used some sort of computers here." And then it's like what happens is a few days later, whatever or whoever is causing these things to happen simply go well, okay, deal with this, and then all of a sudden we'll see twelve of them come on of the most incredible geometry that that you could conceive, and there's so many variations in this. I mean, some of those things that you had up there were like snowflakes.
+
+[01:15:39] Art Bell:  
+Oh yeah.
+
+[01:15:40] Robert Ghost Wolf:  
+You have sacred geometry all over the place. There's a lot know, I haven't even had time. I've been so inundated at looking at them, but there's a lot of similarities between some of those shapes and electronic symbols. There's a lot of similarities between some of those shapes that I'm seeing and sacred geometry and DNA. The symbols that are used for DNA.
 
 [01:16:03] Art Bell:  
 That's correct. Yes.
@@ -1329,7 +1335,13 @@ It is the book of truth. It is the original teachings.
 Yeah, and we are the Bahá'í, the followers of the White Brother, of the Bahana, in that interpretation of the prophecy, and I can show that to you if we can get the opportunity.
 
 [03:19:38] Robert Ghost Wolf:  
-Well, we can do that, and I think that one of the major things that we have to overcome with that, which is what I've literally dedicated my life to, is to build the bridges between people, between races, between the old generation and the new generation. There's a generation that's just prior to your generation that doesn't have a clue as to what you're speaking about. I know. They're still locked in another paradigm, and the bridges have to be put together. We have to bridge the old and the young. We have to bridge the races. We have to bridge the different religions. This is what's occurring right now. As you're saying, we're in the throes of the change. We're in the throes of the quickening, and this is the quickening.
+Well, we can do that, and I think that one of the major things that we have to overcome with that, which is what I've literally dedicated my life to, is to build the bridges between people, between races, between the old generation and the new generation. There's a generation that's just prior to your generation that doesn't have a clue as to what you're speaking about.
+
+[03:20:00] Caller 8 (Kevin):  
+I know.
+
+[03:20:00] Robert Ghost Wolf:  
+They're still locked in another paradigm, and the bridges have to be put together. We have to bridge the old and the young. We have to bridge the races. We have to bridge the different religions. This is what's occurring right now. As you're saying, we're in the throes of the change. We're in the throes of the quickening, and this is the quickening.
 
 [03:20:16] Caller 8 (Kevin):  
 Exactly.
@@ -1383,7 +1395,13 @@ All right. This is Steve from Cleveland, Mississippi.
 Yes, sir.
 
 [03:21:17] Caller 9 (Steve):  
-I was listening earlier to the show, where Robert was talking about the power of drums and how they are, you know, the oldest instrument. Yep. And the power they have to move people, and that really touched me real deeply. Me being a drummer myself, I'm kind of nervous here trying to get my thoughts collected. But what I really wanted to know, well, what this has to do with, is I'm getting really, you know, disillusioned with all of modern music and the way that it's getting so angry, angst-filled, and violent. And I'm trying to take my own music in a direction that is more to the uplifting of what people hear. And I just wondered if there's anything that I could do to raise my own consciousness of how to reach people through the music that I'm writing.
+I was listening earlier to the show, where Robert was talking about the power of drums and how they are, you know, the oldest instrument.
+
+[03:21:26] Art Bell:  
+Yep.
+
+[03:21:28] Caller 9 (Steve):  
+And the power they have to move people, and that really touched me real deeply. Me being a drummer myself, I'm kind of nervous here trying to get my thoughts collected. But what I really wanted to know, well, what this has to do with, is I'm getting really, you know, disillusioned with all of modern music and the way that it's getting so angry, angst-filled, and violent. And I'm trying to take my own music in a direction that is more to the uplifting of what people hear. And I just wondered if there's anything that I could do to raise my own consciousness of how to reach people through the music that I'm writing.
 
 [03:22:12] Art Bell:  
 All right, that's a very good question. Hang on through the bottom of the hour, or rather, listen on the radio, and we'll try and address that with regard to music when we come back. It is the bottom of the hour. Robert Ghost Wolf is my guest. This is CBC.
@@ -1672,7 +1690,13 @@ We're hanging in okay.
 All right,
 
 [04:03:42] Robert Ghost Wolf:  
-I was thinking about something that might be interesting. Interesting-we're talking about different parallels between different prophecies. Historically, we're going through an incredible parallel right now. When the Europeans came over here, basically everything was free. The land was open. Everybody moved. Sure. It was an incredible place, full of abundance. All they saw was a great retail store. And where we are now is that if we go back to the 19th century, if we go just prior to, say, 1890, we realize that the entire world of the Native American disappeared in less than one generation. Less than one generation.
+I was thinking about something that might be interesting. Interesting-we're talking about different parallels between different prophecies. Historically, we're going through an incredible parallel right now. When the Europeans came over here, basically everything was free. The land was open. Everybody moved.
+
+[04:04:03] Art Bell:  
+Sure.
+
+[04:04:03] Robert Ghost Wolf:  
+It was an incredible place, full of abundance. All they saw was a great retail store. And where we are now is that if we go back to the 19th century, if we go just prior to, say, 1890, we realize that the entire world of the Native American disappeared in less than one generation. Less than one generation.
 
 [04:04:25] Art Bell:  
 There is another world disappearing. Here's a fact for you: Canadian television news this evening is reporting that scientists have indicated they believe the salmon run this year has been changed by the unusually warm Pacific waters. Instead of coming down the west coast of Vancouver Island through the Straits of Juan de Fuca and up the Fraser River, the salmon this year are avoiding the warm waters in the Pacific, and they're coming down the east coast of Vancouver Island and up the Fraser River. Wow! So more evidence.
@@ -1705,7 +1729,13 @@ Uh huh.
 Well, I guess it sounded that way,
 
 [04:07:45] Robert Ghost Wolf:  
-But no, that was good. I liked it. I think also that people, well, there's something else about the glaciers melting up around Alaska that haven't been brought out yet, and that is that they are finding out evidences of other civilizations prior to what we call, you know, contemporary history. Sure. They are now discovering things and artifacts that indicate that something was going on up there probably before the glacial period, and I'm sure that some of this is going to hit the news very soon. But I thought that was pretty amazing. And also, do we ever hear anything more about the big chunk that was breaking off in the South Pole?
+But no, that was good. I liked it. I think also that people, well, there's something else about the glaciers melting up around Alaska that haven't been brought out yet, and that is that they are finding out evidences of other civilizations prior to what we call, you know, contemporary history.
+
+[04:08:08] Art Bell:  
+Sure.
+
+[04:08:09] Robert Ghost Wolf:  
+They are now discovering things and artifacts that indicate that something was going on up there probably before the glacial period, and I'm sure that some of this is going to hit the news very soon. But I thought that was pretty amazing. And also, do we ever hear anything more about the big chunk that was breaking off in the South Pole?
 
 [04:08:32] Art Bell:  
 Ah, you mean the Antarctic,
@@ -1924,7 +1954,13 @@ The book I was just talking about?
 Yeah, your next one.
 
 [04:21:34] Robert Ghost Wolf:  
-Well, the next book is called "The Return of the Nowhere." It has to do with a lot of healing and principles on the higher level of working with energy, and that should be out in the fall or late winter. I never know when the publishers are going to put these things out. I hear you. But the book that I'm working on now that I'm talking about has to do with the Pale Prophet. It has to do with the being who is known by many names. The Lakota called him Wacomatete. The Salish people called him Takoma. Down in South America, they called him Quetzalcoatl. In Peru, he was known as Amaru. This being seemed to spread a very similar doctrine that we talked to about.
+Well, the next book is called "The Return of the Nowhere." It has to do with a lot of healing and principles on the higher level of working with energy, and that should be out in the fall or late winter. I never know when the publishers are going to put these things out.
+
+[04:21:49] Art Bell:  
+I hear you.
+
+[04:21:50] Robert Ghost Wolf:  
+But the book that I'm working on now that I'm talking about has to do with the Pale Prophet. It has to do with the being who is known by many names. The Lakota called him Wacomatete. The Salish people called him Takoma. Down in South America, they called him Quetzalcoatl. In Peru, he was known as Amaru. This being seemed to spread a very similar doctrine that we talked to about.
 
 [04:22:21] Art Bell:  
 Robert, hold tight. We're about there. We'll be right back. I'm Art Bell. This is CBC.

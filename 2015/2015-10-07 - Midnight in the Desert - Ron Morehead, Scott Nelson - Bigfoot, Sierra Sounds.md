@@ -1191,8 +1191,11 @@ All right. Now the next thing, you know, we could go on and on about this, but e
 [01:32:19] Ron Morehead:  
 No, this is between me and one of the creatures.
 
+[01:32:22] Art Bell:  
+Oh.
+
 [01:32:22] Ron Morehead:  
-It's not between two of the creatures.
+Not between two of the creatures.
 
 [01:32:24] Ron Morehead:  
 It's one of them trying to get my attention, and I was mocking it or mimicking it, I should say, or it was mimicking me. I'm not sure which way it was going. You'll hear it.
@@ -2051,10 +2054,31 @@ That's right. Yeah, that's exactly what it is. So, you know,
 Ron was Ron. Ron was getting a little sleepy. He needed that.
 
 [02:28:41] Caller 11 (Rob):  
-He was. Well, he woke me up. You'll find Ron Scott. You'll find our audience a very receptive audience. Like we're open to thoughts, and everybody has a right to you know to voice their opinions. But we are generally a very, very receptive audience. Now, you know, you've answered all the questions that I had when I was you know putting on hold. So I guess I just want to thank you then for coming onto the show, and you have to come back with more recordings and explore this hybrid and paranormal because I think they are popping in and out of our dimension, and that's why you don't see bodies.
+He was. Well, he was.
 
-[02:29:16] Ron Morehead:  
-Okay. Yeah, I believe that too. A lot of portal people reporting portals, disappearances in portals, and there's a lot going on that we don't see.
+[02:28:42] Ron Morehead:  
+That woke me up.
+
+[02:28:43] Caller 11 (Rob):  
+You'll find, Ron, Scott, you'll find our audience a very receptive audience. Like we're open to thoughts, and everybody has a right to you know to voice their opinions. But we are generally a very, very receptive audience. Now, you know, you've answered all the questions that I had when I was you know putting on hold. So I guess I just want to thank you then for coming onto the show, and you have to come back with more recordings and explore this hybrid and paranormal because I think they are popping in and out of our dimension, and that's why you don't see bodies.
+
+[02:29:16] Art Bell:  
+Okay.
+
+[02:29:17] Ron Morehead:  
+Could be. Yeah, I believe that too.
+
+[02:29:18] Caller 11 (Rob):  
+Thank you.
+
+[02:29:19] Ron Morehead:  
+A lot of portal people reporting portals, disappearances in
+
+[02:29:23] Art Bell:  
+Portals.
+
+[02:29:23] Ron Morehead:  
+And there's a lot going on that we don't see.
 
 [02:29:25] Art Bell:  
 I like the word portal, but it's been ruined. All right, next caller on the phone. You're on the air. Hi.

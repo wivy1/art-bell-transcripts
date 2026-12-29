@@ -29,7 +29,13 @@ Oh, absolutely. I think so.
 All right. Well, it's great to have you here. We've got a lot to talk about, and before we launch into a lot of the central theme of what we're going to talk about tonight, Whitley, a couple of things. One, what you told me earlier today.
 
 [00:02:56] Whitley Strieber:  
-Ha ha! My mind is still reeling. I've talked again to the scientist, one of the scientists involved, and I have, what I'm going to tell you now, you must understand that everyone must understand. I have literally known this for about six hours, but it fits with other things, and it is a total mind blower. But let's get right into it. Yeah. Some months ago, Roger Leir, the famous Roger Leir, who is a catalyst in so many of these things, Doctor Leir, who we're going to certainly have on when this is all put together, but I am dealing right now with a preliminary report of an investigation. He sent us a little piece of material that had come out of a UFO witness who had been violently abducted.
+Ha ha! My mind is still reeling. I've talked again to the scientist, one of the scientists involved, and I have, what I'm going to tell you now, you must understand that everyone must understand. I have literally known this for about six hours, but it fits with other things, and it is a total mind blower. But let's get right into it.
+
+[00:03:27] Art Bell:  
+Yeah.
+
+[00:03:28] Whitley Strieber:  
+Some months ago, Roger Leir, the famous Roger Leir, who is a catalyst in so many of these things, Doctor Leir, who we're going to certainly have on when this is all put together, but I am dealing right now with a preliminary report of an investigation. He sent us a little piece of material that had come out of a UFO witness who had been violently abducted.
 
 [00:04:04] Art Bell:  
 Now, when you say it had come out of a UFO witness, you literally mean this came out of the witness. It was out with his skin, out of his skin, out of his body.
@@ -101,7 +107,13 @@ Well, I don't know. Become a vegan. That'll work.
 I love hamburgers. I'm worried enough about mad cow on the way. That could be the end of my hamburgers. Then what? I'm a bee. I love beef. I love beef.
 
 [00:16:30] Whitley Strieber:  
-Well, I do too. And don't remind me not to tell you what we heard on the radio on Dreamland the other night when we had a guy on talking about mad cow disease. And since I've reminded myself not to tell it, I'll tell you now. Since the food chain, Jack in the Box disaster, remember that they have gone, really have gone the last mile to make certain they virtually all of them have that their meat is clean. Sure. The result is packing plants which still produce a lot of beef in what the McDonald's and Wendy's of the world now consider substandard conditions. Guess where it's ending up? Food store. Your food store.
+Well, I do too. And don't remind me not to tell you what we heard on the radio on Dreamland the other night when we had a guy on talking about mad cow disease. And since I've reminded myself not to tell it, I'll tell you now. Since the food chain, Jack in the Box disaster, remember that they have gone, really have gone the last mile to make certain they virtually all of them have that their meat is clean.
+
+[00:17:01] Art Bell:  
+Sure.
+
+[00:17:03] Whitley Strieber:  
+The result is packing plants which still produce a lot of beef in what the McDonald's and Wendy's of the world now consider substandard conditions. Guess where it's ending up? Food store. Your food store.
 
 [00:17:20] Art Bell:  
 I knew this might be something that I really didn't want to hear.

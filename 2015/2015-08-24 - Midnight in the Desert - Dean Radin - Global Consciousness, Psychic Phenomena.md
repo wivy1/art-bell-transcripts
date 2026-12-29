@@ -601,7 +601,13 @@ Yes, I've looked at those, and the key word that you mentioned is seeming. I wou
 Have you- are you privy to videos that are not public?
 
 [00:48:54] Dean Radin:  
-Some, yes, and also from China.
+Some, yes.
+
+[00:48:55] Art Bell:  
+Yeah.
+
+[00:48:55] Dean Radin:  
+And also from China.
 
 [00:48:57] Art Bell:  
 Really?

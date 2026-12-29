@@ -107,7 +107,19 @@ Well, all right, let me stop you right there. One of the first things that you s
 Right.
 
 [00:12:05] Art Bell:  
-Okay. As we are discussing your theory, which is fascinating of novelty, I'm taken to ask you about a quote, actually, of several pages written by Michael Crichton, and I know you know who he is. With reference to the Internet, it is Michael Crichton's contention that the Internet, which one might consider to be novelty, exemplified in carbon. Yeah, indeed, is going to result not in more novelty, but in fact in a slowing of the process of evolution or novelty, as you see it, because there will be a commonality, there will not be innovation, there will not be entrepreneurship, there will be ten main ideas in America and Hong Kong and Moscow and London and so forth. How would you address that?
+Okay. As we are discussing your theory, which is fascinating of novelty, I'm taken to ask you about a quote, actually, of several pages written by Michael Crichton, and I know you know who he is.
+
+[00:12:24] Terence McKenna:  
+Mm-hmm.
+
+[00:12:25] Art Bell:  
+With reference to the Internet, it is Michael Crichton's contention that the Internet, which one might consider to be novelty, exemplified.
+
+[00:12:37] Terence McKenna:  
+Incarnate.
+
+[00:12:38] Art Bell:  
+Yeah, indeed, is going to result not in more novelty, but in fact in a slowing of the process of evolution or novelty, as you see it, because there will be a commonality, there will not be innovation, there will not be entrepreneurship, there will be ten main ideas in America and Hong Kong and Moscow and London and so forth. How would you address that?
 
 [00:13:11] Terence McKenna:  
 Well, I'm astonished. I hardly know what he's talking about. I let me give you my take on it.

@@ -2641,8 +2641,8 @@ That's a neat site. And his, I'll tell you, when you see some of these things th
 [02:54:36] Art Bell:  
 Well, unfortunately for the UFO community, we now live in a day and age when you, particularly with regard to computer files, you really can't tell what's real and what's not.
 
-[02:54:54] Whitley Strieber:  
-No, you can't.
+[02:54:53] Whitley Strieber:  
+And what's not. No, you can't.
 
 [02:54:55] Art Bell:  
 There's simply no way, and people are getting too good. The programs are getting too good, and it's a tough blow for the UFO community. I don't know where we go for verification except to the past.

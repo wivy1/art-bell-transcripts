@@ -1182,12 +1182,18 @@ Right?
 A connection.
 
 [02:00:59] Art Bell:  
-So one thing we infer from this is that the communication that's taking place, and it is communication, has to be communication.
+So one thing we infer from this is that the communication that's taking place, and it is communication,
+
+[02:01:07] Bill Sweet:  
+Yes.
+
+[02:01:07] Art Bell:  
+Has to be communication.
 
 [02:01:08] Bill Sweet:  
-It's information,
+It's information.
 
-[02:01:11] Art Bell:  
+[02:01:09] Art Bell:  
 Right? Is being passed at a frequency or in a way that we can't begin to understand nor measure, but it's true nevertheless, right?
 
 [02:01:22] Bill Sweet:  

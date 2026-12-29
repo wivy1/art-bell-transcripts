@@ -152,9 +152,15 @@ Thank you.
 I think it is awesome. You are a very, very good host for the show. I listen to you pretty much every night. I try and get in at least a couple of hours of the show.
 
 [00:25:48] Art Bell:  
-Well, thank you. The reason the show is such a big success, and it is, I think, is because it deals with stuff that nobody else does. Period. That's it.
+Well, thank you. The reason the show is such a big success, and it is, I think, is because it deals with stuff that nobody else does. Period.
 
-[00:25:57] Caller 2:  
+[00:25:56] Caller 2:  
+Mm-hmm.
+
+[00:25:57] Art Bell:  
+That's it.
+
+[00:25:58] Caller 2:  
 And I want to also congratulate your internet staff because I do listen to you on the internet through your website. Unfortunately, I don't have the show carried in my area.
 
 [00:26:08] Art Bell:  

@@ -1350,7 +1350,7 @@ Well, I don't know. It's the only thing that I could say that I've actually seen
 All right. Well, that'll bring up a good question about UFOs in general, Jim. One of the things your show must have looked at a million times are various UFO reports.
 
 [01:35:14] Jim Forbes:  
-What?
+Mm-hmm.
 
 [01:35:15] Art Bell:  
 What is the general consensus around Strange Universe that UFOs are what?

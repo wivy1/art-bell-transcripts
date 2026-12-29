@@ -1261,8 +1261,8 @@ So I have found that it seems that when they first pass over, there seems to be 
 [01:11:23] Art Bell:  
 Well, are they fearful? Are they content? Are they angry? Do they have emotions?
 
-[01:11:32] James Van Praagh:  
-Well, it seems that number one, the first thing that happens with them when they pass over is, of course, they take on. They have the traits the earth mind still because that's the memory of what they have, and they still have very much the emotions, and they still have the likes, the dislikes, the prejudices, and they will. It seems as a life review when they pass over. First of all, let me tell you, every spirit visits their funeral. Every single one, they will go to their funeral and they'll see their loved ones and they'll see what's going on, and they feel the grief from their loved ones very, very much. It's almost amplified. Thoughts are amplified. It's very much a mental process. When is a life review? When they pass over, and when the first thing that does happen after their funeral, the before, is a life review. And because there is no such thing as time like we have it here, they can see their entire life, whether it's 50 to 80 to 90 years, flash right before them.
+[01:11:31] James Van Praagh:  
+Mm-hmm. Mm-hmm. Well, it seems that number one, the first thing that happens with them when they pass over is, of course, they take on. They have the traits the earth mind still because that's the memory of what they have, and they still have very much the emotions, and they still have the likes, the dislikes, the prejudices, and they will. It seems as a life review when they pass over. First of all, let me tell you, every spirit visits their funeral. Every single one, they will go to their funeral and they'll see their loved ones and they'll see what's going on, and they feel the grief from their loved ones very, very much. It's almost amplified. Thoughts are amplified. It's very much a mental process. When is a life review? When they pass over, and when the first thing that does happen after their funeral, the before, is a life review. And because there is no such thing as time like we have it here, they can see their entire life, whether it's 50 to 80 to 90 years, flash right before them.
 
 [01:12:26] Art Bell:  
 I am not looking forward to that.
@@ -2018,7 +2018,7 @@ What is a soulmate?
 What is a soulmate?
 
 [02:01:16] James Van Praagh:  
-Yeah. What is a soulmate?
+Yeah. What is a soulmate? That's the question.
 
 [02:01:17] Art Bell:  
 Go ahead. Try that one.

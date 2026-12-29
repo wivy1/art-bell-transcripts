@@ -116,7 +116,13 @@ Does it to you make sense, Barbara, that we went to the moon so long ago and hav
 I do, and I'm very, very saddened by it because I feel that we are naturally both an Earth species and a space species, and that that step into space there in the Apollo program was the physical evolution of our species. And I mean physically, we have the capability of leaving this biosphere, of developing habitats in space, of getting energy from space, and what that would mean is we have an Earth space or open system environment, which is ultimately not limited at all, and that and I think by you know if we don't blow ourselves up or have a total collapse of our environment, that by the third millennium we'll be a solar system species, and by the fourth millennium we'll be galactic species.
 
 [00:09:18] Art Bell:  
-Well, there are a lot of theoretical physicists who agree with you. One of them would be Michio Kaku, who I frequently interview from New York City University, and he says that you are exactly right. Only one little problem.
+Well, there are a lot of theoretical physicists who agree with you. One of them would be Michio Kaku, who I frequently interview from New York City University.
+
+[00:09:27] Barbara Marx Hubbard:  
+Mm-hmm.
+
+[00:09:28] Art Bell:  
+And he says that you are exactly right. Only one little problem.
 
 [00:09:32] Barbara Marx Hubbard:  
 Yes,
@@ -134,7 +140,19 @@ One that burns fossil fuels and is forced to use the finite resources of Earth.
 Yes,
 
 [00:09:43] Art Bell:  
-And he says there are gazillions of Type Zero civilizations, and the chances or the odds of any civilization making it intact from Type Zero to Type One, which you describe, are very slim indeed. And most Type Zero civilizations just sort of wink out.
+And he says there are gazillions of Type Zero civilizations, and the chances or the odds of any civilization making it intact from Type Zero to Type One,
+
+[00:09:55] Barbara Marx Hubbard:  
+Mm-hmm.
+
+[00:09:55] Art Bell:  
+Which you describe, are very slim indeed.
+
+[00:09:59] Barbara Marx Hubbard:  
+Mm-hmm.
+
+[00:09:59] Art Bell:  
+And most Type Zero civilizations just sort of wink out.
 
 [00:10:04] Barbara Marx Hubbard:  
 Well, he may be right. Have you ever read a book by Eric Chaisson? It's called The Life Era.
@@ -350,10 +368,22 @@ I have a theory, and I'm afraid that I might be right. Do you remember an old mo
 I don't think I saw that.
 
 [00:31:21] Art Bell:  
-Doesn't matter. It was about John Wayne. He was flying across the Pacific Ocean. He was an airline pilot, one of the old piston-engine airplanes, right? Now, they had something called the point of no return, and that simply meant that you had traversed enough of the Pacific Ocean, and a little red light would come on on the panel, and it would tell you that you now no longer have enough fuel to return from whence you came. You must, no matter what happens, you must go forward, right? Because you have less than half of your fuel left. The point of no return, it's called. Now, when I look at present social trends and economic trends and environmental trends, I think that humanity's little red light came on some time ago, and now that doesn't mean that I think the end of the world is coming, but I think there is going to be a very drastic change. And beyond that, I'm not a prophet, so I wouldn't endeavor to say what that change is going to be. But I think that our point of no return has been passed.
+Doesn't matter. It was about John Wayne. He was flying across the Pacific Ocean. He was an airline pilot, one of the old piston-engine airplanes, right? Now, they had something called the point of no return, and that simply meant that you had traversed enough of the Pacific Ocean, and a little red light would come on on the panel, and it would tell you that you now no longer have enough fuel to return from whence you came. You must, no matter what happens, you must go forward, right? Because you have less than half of your fuel left. The point of no return, it's called. Now, when I look at present social trends and economic trends and environmental trends, I think that humanity's little red light came on some time ago.
+
+[00:32:13] Barbara Marx Hubbard:  
+Mm-hmm.
+
+[00:32:14] Art Bell:  
+And now that doesn't mean that I think the end of the world is coming, but I think there is going to be a very drastic change. And beyond that, I'm not a prophet, so I wouldn't endeavor to say what that change is going to be. But I think that our point of no return has been passed.
 
 [00:32:33] Barbara Marx Hubbard:  
-Well, I agree with you, Art. There has to be one way or another a radical change. And either it will be violent, destructive, and it could lead to the extinction of the human species, or if we become what I call conscious of our evolutionary potential, it could be gentle, peaceful, and leading to an immeasurable future. And you see, it's so important what people think because if you think something's possible, you start to move in that direction. What I think is very dangerous is the idea that there is no hope, the idea that we're all inevitably going to go down, either economically or environmentally,
+Well, I agree with you, Art. There has to be one way or another a radical change.
+
+[00:32:39] Art Bell:  
+Hmm.
+
+[00:32:40] Barbara Marx Hubbard:  
+And either it will be violent, destructive, and it could lead to the extinction of the human species, or if we become what I call conscious of our evolutionary potential, it could be gentle, peaceful, and leading to an immeasurable future. And you see, it's so important what people think because if you think something's possible, you start to move in that direction. What I think is very dangerous is the idea that there is no hope, the idea that we're all inevitably going to go down, either economically or environmentally,
 
 [00:33:15] Art Bell:  
 Mm-hmm.
@@ -371,7 +401,13 @@ to do anything about it.
 Mm-hmm.
 
 [00:33:19] Barbara Marx Hubbard:  
-And I think that the way the mass media communicates the news, they're so much more sensitive to breakdown than breakthrough, that people are not equally aware of their options. That's all I'm saying. And I want to also make the point about the evolution of consciousness. There's a wonderful book, a kind of text that was written many years ago called Cosmic Consciousness by Dr. Bucke, B-U-C-K-E, and he points out that there was sentient consciousness with the cells. Then there was animal consciousness with multicellular life, and then there was self consciousness with humans.
+And I think that the way the mass media communicates the news, they're so much more sensitive to breakdown than breakthrough, that people are not equally aware of their options. That's all I'm saying. And I want to also make the point about the evolution of consciousness. There's a wonderful book, a kind of text that was written many years ago called Cosmic Consciousness by Dr. Bucke, B-U-C-K-E.
+
+[00:33:46] Art Bell:  
+Mm-hmm.
+
+[00:33:47] Barbara Marx Hubbard:  
+And he points out that there was sentient consciousness with the cells. Then there was animal consciousness with multicellular life, and then there was self consciousness with humans.
 
 [00:33:56] Art Bell:  
 Yes.
@@ -389,7 +425,19 @@ Well, I mean, I have. I'm a friend of Amory and Hunter Lovins up there at the Ro
 Oh yes, let's do that.
 
 [00:36:03] Barbara Marx Hubbard:  
-Along with the environmental movement, here is a really interesting fact: we are the last generation that can keep doubling the population. We have over 5 billion people. One more doubling is over 10 billion. They think it'll happen in 40 years, and if we double that again, we're out. So this means women alive in this generation are the first to know that they cannot continue to have maximum numbers of children. Now I have five children. I'm one of the last to have that many children without thinking.
+Along with the environmental movement, here is a really interesting fact: we are the last generation that can keep doubling the population. We have over 5 billion people. One more doubling is over 10 billion.
+
+[00:36:18] Art Bell:  
+Mm-hmm.
+
+[00:36:18] Barbara Marx Hubbard:  
+They think it'll happen in 40 years,
+
+[00:36:20] Art Bell:  
+Mm-hmm.
+
+[00:36:20] Barbara Marx Hubbard:  
+And if we double that again, we're out. So this means women alive in this generation are the first to know that they cannot continue to have maximum numbers of children. Now I have five children. I'm one of the last to have that many children without thinking.
 
 [00:36:35] Art Bell:  
 You had five children.

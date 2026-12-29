@@ -88,7 +88,7 @@ Exactly. So I have to be honest. I mean, they weren't involved in it, but howeve
 When we try to separate the myth from what you think really happened, what parts of the myth do you drop off? Time travel?
 
 [00:08:34] Marshall Barnes:  
-Well, I want to be first of all, I want to be careful in terms of where I want to drop off and what I will leave open to further investigation.
+Well, I want to be first of all, I want to be careful in terms of where I want to drop off and what I will leave open to further investigation, for example.
 
 [00:08:47] Art Bell:  
 All right.

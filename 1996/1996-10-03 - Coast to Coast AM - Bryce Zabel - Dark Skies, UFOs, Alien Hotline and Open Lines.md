@@ -461,10 +461,10 @@ That's right.
 Not particularly, no.
 
 [00:36:59] Art Bell:  
-Well, that's all right. You know,
+Well, that's all right. You're being good and honest with us.
 
 [00:37:00] Bryce Zabel:  
-My hard feeling was, and again, this goes to the heart of why I think there's been some misunderstanding, partly because of the promotional campaign. I think there are some people that are saying, well, you know, doggone it, that just that muddies the waters because that that's not what we believe the historical record about Roswell really suggests. And to those people, I say, I you know, I understand that. I've read I've read the same materials that you've read. Our intent is to Is to not only send up American history by giving alternative interpretations, but also to throw some changeups out there in the field of UFOs, and the concept here is again there may be core truth to a lot of what we're talking about, but what the series is about is an alternative history, which is a dramatic genre of its own kind, and that I think that we're being fairly faithful to the rules of alternative history.
+You know, our feeling was, and again, this goes to the heart of why I think there's been some misunderstanding, partly because of the promotional campaign. I think there are some people that are saying, well, you know, doggone it, that just that muddies the waters because that that's not what we believe the historical record about Roswell really suggests. And to those people, I say, I you know, I understand that. I've read I've read the same materials that you've read. Our intent is to Is to not only send up American history by giving alternative interpretations, but also to throw some changeups out there in the field of UFOs, and the concept here is again there may be core truth to a lot of what we're talking about, but what the series is about is an alternative history, which is a dramatic genre of its own kind, and that I think that we're being fairly faithful to the rules of alternative history.
 
 [00:37:57] Art Bell:  
 The most successful series, Star Trek, a good example.

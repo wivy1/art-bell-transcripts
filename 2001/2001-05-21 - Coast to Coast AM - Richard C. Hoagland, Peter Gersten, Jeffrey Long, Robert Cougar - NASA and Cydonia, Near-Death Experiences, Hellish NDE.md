@@ -1337,16 +1337,22 @@ And these were very successful people for the yeah for the most part.
 Yes, and I think successful a lot because of the dark power that was able to play through them and manipulate, probably certain events around them to have things happen. You know that we call coincidence.
 
 [01:38:57] Art Bell:  
-Well, let me tell you, Father Malachi Martin. I interviewed many times the late Father Malachi Martin. I respected him greatly, and he had told me a number of times that there were what he called perfectly possessed people, and that these people weren't twisting their heads around like Linda Blair, right? Tossing up green pea soup or whatever. They were simply quietly, or not so quietly, very successful people, rich many times, powerful many times, who had made their deal with the dark side, and it was a deal in progress. In other words, they were having their success. And he told me he could recognize these people when he'd pass them on the street. You could see it in their eyes. You could see it in their aura. You could everything about them said they were possessed of the dark. Are you getting goosebumps off this, Doctor Long?
+Well, let me tell you, Father Malachi Martin. I interviewed many times the late Father Malachi Martin. I respected him greatly, and he had told me a number of times that there were what he called perfectly possessed people, and that these people weren't twisting their heads around like Linda Blair, right? Tossing up green pea soup or whatever. They were simply quietly, or not so quietly, very successful people, rich many times, powerful many times, who had made their deal with the dark side, and it was a deal in progress. In other words, they were having their success. And he told me he could recognize these people when he'd pass them on the street. You could see it in their eyes. You could see it in their aura. You could everything about them said they were possessed of the dark.
+
+[01:40:05] Robert Cougar:  
+Are you getting goosebumps off this, Doctor Long?
 
 [01:40:07] Jeffrey Long:  
 God, Art, you don't know what you just said.
 
-[01:40:10] Art Bell:  
-Yeah, I'll bet.
+[01:40:10] Robert Cougar:  
+Yeah.
 
 [01:40:11] Jeffrey Long:  
-Are you, Cougar? We're going to have to talk. Oh my, that's I was not aware of that particular show, but I need to listen to it again. Cougar, carry on.
+I'll bet you- are you, Cougar? We're going to have to talk. Oh my, that's- I was not aware of that particular show, but I need to listen to it again. Cougar, carry on.
+
+[01:40:15] Robert Cougar:  
+That's pretty good information.
 
 [01:40:21] Art Bell:  
 Why?

@@ -1097,10 +1097,16 @@ Again, it's called what when it attacks your lungs? Some sort of a
 Cytokine storm. It's a whole cascade of chemicals that the lung tissue releases, trying to kill the virus, and it's like an immense allergic reaction. And consequently, it dissolves lung tissue.
 
 [01:32:11] Art Bell:  
-Dissolves the lung tissue, right? And so,
+Dissolves the lung tissue.
+
+[01:32:13] Gary C. Ridenour:  
+Right.
+
+[01:32:14] Art Bell:  
+So you drown.
 
 [01:32:14] Gary C. Ridenour:  
-What happens? Is that you have cough. In 1918, people came in coughing up blood. They would just basically strap them to the bed and try to get anything to make them comfortable because their oxygen levels would go so low. They would turn a very bluish black color. Hallucinations. In one account that I read, one man managed to drag his him and his bed to a window and go out the window and committed suicide. And the same thing would happen here. Is that the high fevers, the heat? I mean, the high fevers, the cough, shortness of breath, heart rate going up, bleeding. That would be you know the big signs. A lot of places now. A couple of years ago, they talked about it. That in where if you are coming on an international flight, there are sensors now that check your body temperature, and if you have a fever, they pull you over.
+And so what happens is that you have cough. In 1918, people came in coughing up blood. They would just basically strap them to the bed and try to get anything to make them comfortable because their oxygen levels would go so low. They would turn a very bluish black color. Hallucinations. In one account that I read, one man managed to drag his him and his bed to a window and go out the window and committed suicide. And the same thing would happen here. Is that the high fevers, the heat? I mean, the high fevers, the cough, shortness of breath, heart rate going up, bleeding. That would be you know the big signs. A lot of places now. A couple of years ago, they talked about it. That in where if you are coming on an international flight, there are sensors now that check your body temperature, and if you have a fever, they pull you over.
 
 [01:33:14] Art Bell:  
 That's fact. When I went to China last time, they in fact were doing that. There was a little. It was I think it was a laser, and they'd hit you with it, and you didn't even know you were being measured. Although I think there was a little sign there.

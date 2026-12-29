@@ -1290,7 +1290,13 @@ And there was a three-hour tour that we had, and you know they did not indicate 
 This universe is so incredibly fascinating that so many things are possible that I haven't even begun to imagine and know absolutely nothing about that I would not poo-poo hardly anything anymore.
 
 [01:55:53] Art Bell:  
-Yeah, I've learned not to do that too. It always bites me in the butt later. All right, we don't have a lot of time here. East of the Rockies, you're on the air with Richard Kieninger and Art Bell.
+Yeah, I've learned not to do that too. It always bites me in the butt later.
+
+[01:55:58] Richard Kieninger:  
+Yeah, right.
+
+[01:55:59] Art Bell:  
+All right, we don't have a lot of time here. East of the Rockies, you're on the air with Richard Kieninger and Art Bell. Hi.
 
 [01:56:04] Caller 3:  
 Hi, Art. Hello, Richard.
@@ -1960,10 +1966,10 @@ Yes, right. Well, I've been a listener for just over a couple of years now. It's
 Well, I'm sure glad you made it.
 
 [02:42:59] Caller 11 (Mitch):  
-Yeah, great. I'll listen to the show later. All right.
+Yeah, great. I'll listen to the show later.
 
 [02:43:02] Art Bell:  
-Thank you very much for the call. And take care. Just spitting the dust around a little more. I don't know. I really don't know. Wildcard line, you're on the air. Hello.
+All right. Thank you very much for the call. And take care. Just spitting the dust around a little more. I don't know. I really don't know. Wildcard line, you're on the air. Hello.
 
 [02:43:14] Caller 12 (Jason):  
 Hey, Art. How's it going?
@@ -2383,10 +2389,28 @@ Okay, well, darling, during after the show you think, but right now we have to t
 Well, what is it?
 
 [03:01:51] Caller 19 (Pamela):  
-Well, drugs and alcohol. You know all the people in prison. Oh no! Oh no! All the people in prison.
+Well, drugs and alcohol.
+
+[03:01:53] Art Bell:  
+Oh no!
+
+[03:01:53] Caller 19 (Pamela):  
+You know all the people in prison.
+
+[03:01:55] Art Bell:  
+Oh no!
+
+[03:01:55] Caller 19 (Pamela):  
+Oh no!
+
+[03:01:56] Art Bell:  
+Here we go again. Oh no!
+
+[03:01:58] Caller 19 (Pamela):  
+All the people in prison.
 
 [03:01:58] Art Bell:  
-So good at sneaking up on this.
+You're so good at sneaking up on this.
 
 [03:02:01] Caller 19 (Pamela):  
 I know. See, it's the central issue.

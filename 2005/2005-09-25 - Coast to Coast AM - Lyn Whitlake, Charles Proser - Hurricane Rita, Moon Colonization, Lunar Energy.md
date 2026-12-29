@@ -41,7 +41,19 @@ Oh yes. When I get back, it's going to be an entirely new skyline. And in fact, 
 You said there were like 100-foot-plus trees all around your home.
 
 [00:09:23] Lyn Whitlake:  
-Yes, yes, and one person managed to get through that forest, and in fact, he had to park his car a third of a mile away on the four-lane road that runs into the residential street that I live on, because the trees were just so strewn across the road in every direction, mixed with telephone poles, transformers, and power lines. Took him a good half hour to get to my house, and when he did, he found a humongous oak tree that crashed right into the roof of my garage.
+Yes, yes, and one person managed to get through that forest, and in fact, he had to park his car a third of a mile away on the four-lane road that runs into the residential street that I live on,
+
+[00:09:35] Art Bell:  
+Uh-huh.
+
+[00:09:36] Lyn Whitlake:  
+because the trees were just so strewn across the road in every direction, mixed with telephone poles, transformers, and power lines. Took him a good half hour to get to my house,
+
+[00:09:45] Art Bell:  
+Wow.
+
+[00:09:46] Lyn Whitlake:  
+and when he did, he found a humongous oak tree that crashed right into the roof of my garage.
 
 [00:09:52] Art Bell:  
 Oh my god!
@@ -194,7 +206,13 @@ Oh?
 Oh yes, it was in the Atlanta Constitution, I believe, on Friday. Friday the 2nd.
 
 [00:27:46] Art Bell:  
-Well, you're not referring to the same meteorologist, I am. I can guarantee you because he was on there as of last night. Okay.
+Well, you're not referring to the same meteorologist I am. I can guarantee you because he was on there as of last night.
+
+[00:27:53] Caller 3:  
+Okay.
+
+[00:27:53] Art Bell:  
+So.
 
 [00:27:54] Caller 3:  
 Well, look here. Last time we spoke was on the 29th, early morning, right before the storm hit or Katrina hit the first time.

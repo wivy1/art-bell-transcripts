@@ -1199,7 +1199,13 @@ So, was the experience for you? Would you describe it in as profound a manner as
 A which experience?
 
 [01:43:12] Art Bell:  
-Well, DMT. We'll stick DMT. Yes, sir.
+Well, DMT. We'll stick with DMT.
+
+[01:43:13] Dennis McKenna:  
+DMT.
+
+[01:43:14] Art Bell:  
+Yeah, sure.
 
 [01:43:16] Dennis McKenna:  
 Well, yeah, it was pretty profound. I mean, it is one of the most reliably profound experiences in the smoked form because it is so overwhelming. In the orally active forms, it's sometimes extremely profound and sometimes not so profound. And again, this, you know, it sort of depends on the circumstances. And you know, sometimes you get a leg up and sometimes you don't. You know, in these orally active forms. But generally, I prefer. I think that the orally active forms are probably the way. If nature meant for man to take DMT, it probably should have been an orally active form, potentiated by one of these MAO inhibitors.

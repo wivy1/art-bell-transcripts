@@ -149,7 +149,19 @@ This camera, this instrument called THEMIS, which is named after the Greek godde
 Well, all right, come on, do it now. What will it give us?
 
 [00:29:27] Richard C. Hoagland:  
-All right, what it will give us is a thermal image. You've seen these high-res satellite recon shots, you know, of the Soviet Union or of test targets in the United States. Oh yes. You know, and some of them show you, for instance, there's one neat shot that shows a an airstrip with like the tarmac where the jets used to be parked, and there are no jets there, but there are little outlines on the black asphalt showing where the jets were parked, and the shadows
+All right, what it will give us is a thermal image. You've seen these high-res satellite recon shots, you know, of the Soviet Union or of test targets in the United States.
+
+[00:29:37] Art Bell:  
+Oh yes.
+
+[00:29:38] Richard C. Hoagland:  
+You know.
+
+[00:29:38] Art Bell:  
+Sure.
+
+[00:29:38] Richard C. Hoagland:  
+And some of them show you, for instance, there's one neat shot that shows a an airstrip with like the tarmac where the jets used to be parked, and there are no jets there, but there are little outlines on the black asphalt showing where the jets were parked, and the shadows
 
 [00:29:56] Art Bell:  
 Right, sure.
@@ -269,7 +281,13 @@ That something like this was going to happen.
 Large life on Mars.
 
 [00:34:00] Richard C. Hoagland:  
-Large life on Mars and all that. Yeah. The day that Odyssey left Earth, which was April 7th of last year, Arthur sent a an email which I reproduced in my latest edition of Monuments to the project manager at Lockheed Martin that built the spacecraft. And he said, and I quote, you know, this is like burned in my brain by now. He says, "I won't believe in artifacts until I can see the license numbers. Go find them."
+Large life on Mars and all that.
+
+[00:34:01] Art Bell:  
+Yeah.
+
+[00:34:01] Richard C. Hoagland:  
+The day that Odyssey left Earth, which was April 7th of last year, Arthur sent a an email which I reproduced in my latest edition of Monuments to the project manager at Lockheed Martin that built the spacecraft. And he said, and I quote, you know, this is like burned in my brain by now. He says, "I won't believe in artifacts until I can see the license numbers. Go find them."
 
 [00:34:29] Art Bell:  
 Uh-huh.

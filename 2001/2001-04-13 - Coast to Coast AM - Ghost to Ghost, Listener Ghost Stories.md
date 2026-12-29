@@ -1810,10 +1810,22 @@ And you know, after- and now my baby's almost five, and we haven't seen this wom
 Did you see that?
 
 [01:50:34] Caller 24 (Marie):  
-I haven't seen it yet. I was going to look when I-
+I haven't seen it yet.
+
+[01:50:35] Art Bell:  
+All right.
+
+[01:50:36] Caller 24 (Marie):  
+I was going to look when I-
 
 [01:50:36] Art Bell:  
-You understand what- you understand, though, what I'm saying? That baby is obviously- you can see it in the baby's soul. It's seeing what we're seeing on film.
+You understand what- you understand, though, what I'm saying? That baby-
+
+[01:50:39] Caller 24 (Marie):  
+Yeah.
+
+[01:50:39] Art Bell:  
+That baby is obviously, obviously- you can see it in the baby's soul. It's seeing what we're seeing on film.
 
 [01:50:47] Caller 24 (Marie):  
 Yeah, it's really freaky. We had similar type things with our daughter. I don't have- I, you know, I never really looked through pictures of her.

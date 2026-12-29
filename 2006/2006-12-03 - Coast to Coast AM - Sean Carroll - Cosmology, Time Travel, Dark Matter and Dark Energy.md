@@ -682,6 +682,9 @@ So so we could without biological difficulty for man, we could travel close to t
 [01:29:17] Sean Carroll:  
 That's right. Yeah, no law against that at all.
 
+[01:29:20] Art Bell:  
+Hmm.
+
 [01:29:21] Sean Carroll:  
 In fact, if we don't kill ourselves, if we if if humanity lasts another 10,000 years, I'd be much more surprised if we hadn't sent spaceships to other star systems than if we had.
 

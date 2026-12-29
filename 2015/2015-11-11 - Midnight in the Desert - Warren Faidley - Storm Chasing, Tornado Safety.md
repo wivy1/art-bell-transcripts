@@ -1411,7 +1411,7 @@ Well. Anyway, we're fracking enthusiastically.
 True. Yeah.
 
 [02:16:04] Art Bell:  
-All right. Thank you very, very much for the call. It was an interesting sell. I mean, look. All right, I'm not even going to get into it, but I do think it is a cause of small earthquakes. Now everybody can handle that, right? A little bit of shaking, that's all right. But what you don't want is something big to happen, and I don't know that we've been doing it enthusiastically long enough to really understand whether we're going to get something big out of it or not. Hello, Bill. You're on Skype. You're on.
+All right. Thank you very, very much for the call. It was, it was an interesting sell. I mean, look. All right, I'm not even going to get into it, but I do think it is a cause of small earthquakes. Now everybody can handle that, right? A little bit of shaking, that's all right. But what you don't want is something big to happen, and I don't know that we've been doing it enthusiastically long enough to really understand whether we're going to get something big out of it or not. Hello, Bill. You're on Skype. You're on.
 
 [02:16:37] Caller 16 (Bill):  
 Hi, Art. It's nice to have a night where I don't feel rushed.

@@ -23,7 +23,13 @@ Well, this all started for me in 1983. I began having a reoccurring dream, and i
 Right.
 
 [00:05:27] Lori Toye:  
-And I wasn't really ready to become a prophet with a sandwich board, you know, walking the street saying the end is near. Yep. And so five years later, my life had drastically changed. And I've been taking a meditation class, and I had noticed that in meditation, that these same beings in white robes would come and talk to me. And I shared this with a friend, and they were very surprised because I always had thought that most people, when they were in meditation, that they have this type of thing, and found out that they indeed did not. And this friend was very, very interested also in this map that I had told him about from prior years. And he says, well, Lori, you know, you're so good with meditation. Why don't you try to go back into meditation and let's get the details of that map?
+And I wasn't really ready to become a prophet with a sandwich board, you know, walking the street saying the end is near.
+
+[00:05:34] Art Bell:  
+Yep.
+
+[00:05:35] Lori Toye:  
+And so five years later, my life had drastically changed. And I've been taking a meditation class, and I had noticed that in meditation, that these same beings in white robes would come and talk to me. And I shared this with a friend, and they were very surprised because I always had thought that most people, when they were in meditation, that they have this type of thing, and found out that they indeed did not. And this friend was very, very interested also in this map that I had told him about from prior years. And he says, well, Lori, you know, you're so good with meditation. Why don't you try to go back into meditation and let's get the details of that map?
 
 [00:06:23] Art Bell:  
 So at that point, you had only the bare outline of the map.
@@ -1064,7 +1070,13 @@ That's what she said. She said it's just gonna, it's gonna hit us, boom, boom, b
 Well, children are also a lot more sensitive. Now they are. An awful lot of what we sense and know as children is left behind as we grow to be adults. We gain something, but we also lose something.
 
 [01:31:15] Caller 4:  
-That's true, and I mean, my son's 17. My oldest one's 28, but they're a lot more savvy than I ever was at 17. Oh yes. I was dumb at 17.
+That's true, and I mean, my son's 17. My oldest one's 28, but they're a lot more savvy than I ever was at 17.
+
+[01:31:24] Art Bell:  
+Oh yes.
+
+[01:31:25] Caller 4:  
+I was dumb at 17.
 
 [01:31:26] Lori Toye:  
 They know the truth.
@@ -2306,7 +2318,13 @@ Sedona.
 Over Sedona, yes. To see if how it affects people's sinuses and stuff, and so they can monitor the hospitals and doctors and things like that, because it's kind of a closed area where they can confine it to this area. And I was just wondering if you've heard anything about that.
 
 [02:58:38] Art Bell:  
-No, I have not. No. Now, is it impossible? No. Black helicopters could be dispensing sinus irritating stuff, but I have not heard about it until now. Are your sinuses adversely affected?
+No, I have not.
+
+[02:58:41] Caller 20 (Mikhail):  
+Oh.
+
+[02:58:41] Art Bell:  
+Now, is it impossible? No. Black helicopters could be dispensing sinus irritating stuff, but I have not heard about it until now. Are your sinuses adversely affected?
 
 [02:58:53] Caller 20 (Mikhail):  
 Yeah. Well, actually, I just moved here a while ago. From I was living in California, and I've never had sinus problems before in my life.

@@ -994,7 +994,13 @@ Yes.
 I had nothing to do with it. I felt guilty afterwards. But then going over to the right side of the spectrum, where you are praying for something to happen, you are exerting tremendous energy. And you do make it happen, and you're predicting it. Everybody knows about this, sort of.
 
 [01:17:24] Art Bell:  
-Are you a listener to my program? I'm sorry. Have you listened to this program before?
+Are you a listener to my program?
+
+[01:17:28] Alan Vaughan:  
+I'm sorry?
+
+[01:17:28] Art Bell:  
+Have you- have you listened to this program before?
 
 [01:17:30] Alan Vaughan:  
 Yes, I have.
@@ -1285,7 +1291,13 @@ For Southern California.
 Yes, it would. 7.8, 8.0, devastating.
 
 [01:42:39] Alan Vaughan:  
-Oh yeah, I think was an 8.0 that did in San Francisco, back in nineteen But early part of the century.
+Oh yeah, I think was an 8.0 that did in San Francisco, back in nineteen oh-
+
+[01:42:44] Art Bell:  
+Mm-hmm.
+
+[01:42:45] Alan Vaughan:  
+Five, but early part of the century.
 
 [01:42:46] Art Bell:  
 I think that's correct. Yes.
@@ -1540,10 +1552,10 @@ Yeah.
 Well, certainly the literature I've read said that says that when the magnetic field goes to zero, that of course we will be bombarded by radiation from the sun, which will kill everything. But I, you know, I disagree with the theory that oh, this is going to last for 100 years or so. I don't think so.
 
 [02:01:11] Art Bell:  
-A lot of Israeli scientists now believe the dinosaurs were killed not by a big rock slamming into Earth, but rather by exactly what we just talked. Yeah.
+A lot of Israeli scientists now believe the dinosaurs were killed not by a big rock slamming into Earth, but rather by exactly what we just talked about.
 
 [02:01:21] Alan Vaughan:  
-Yeah. Well, one of the predictions I made oh two years ago was about 1999, and it was that scientists will begin to talk about the magnetic field decreasing faster than it had been predicted to decrease. So I think things are changing.
+Yeah. Yeah. Well, one of the predictions I made oh two years ago was about 1999, and it was that scientists will begin to talk about the magnetic field decreasing faster than it had been predicted to decrease. So I think things are changing.
 
 [02:01:46] Art Bell:  
 One more important area of prediction to ask you about, and that is war. War is a. Let me first ask you this: Are things big things that affect many humans on the planet easier to predict than the small stuff?

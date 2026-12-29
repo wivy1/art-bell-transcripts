@@ -203,10 +203,10 @@ I wonder if anybody could even estimate the economic impact should this occur qu
 Well, it's beyond that.
 
 [00:26:19] Art Bell:  
-Yeah,
+Yeah, it's beyond-
 
 [00:26:20] Whitley Strieber:  
-It's beyond. You're talking about the end of an econ- of the way an economy works. It's more than you can't really put a dollar figure on it. It's beyond measure, really.
+You're talking- you're talking about the end of an econ- of the way an economy works. It's more than you can't really put a dollar figure on it. It's beyond measure, really.
 
 [00:26:33] Art Bell:  
 Yeah, I keep trying to give people the measure of the magnitude of this story, so that the right people will pick it up in the world. And didn't you tell me that the president did not utter the word environment in his State of the Union message? Now,

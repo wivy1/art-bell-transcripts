@@ -1933,10 +1933,10 @@ Now I have old tapes of myself when I was a virtual youngster on the radio becau
 Yeah.
 
 [01:31:16] Art Bell:  
-That's kind of like time travel.
+That's kind of like time travel. Really.
 
-[01:31:17] Caller 14 (Connor):  
-Really? Wow.
+[01:31:20] Caller 14 (Connor):  
+Wow.
 
 [01:31:21] Art Bell:  
 Makes me sick to listen to myself back then.
@@ -4018,7 +4018,19 @@ I think lemonade would do it. Have a burger and some lemonade.
 Burger. I don't know about the burger, but my cousin, in fact, was in England and she loves to eat meat. While she was there for a month, she ate no meat whatsoever.
 
 [02:42:42] Art Bell:  
-Well, you know what? Yeah, but that's recent. You know what? Here's something to worry about. Let's think about it for a moment. It was really, really, really, really over the last few years, pretty cheap to go to Europe. I mean, you know, the exchange rates were good. European vacations were the in thing. Americans were over in Britain en masse. And what were they doing? What do Americans do? They do what Americans do. They eat burgers. They eat beef. And so for years now, they've been eating beef in England. Even if you don't think about a mad cow here in the U.S., think about all the people that went to England and ate burgers. Probably even millions of them.
+Well, you know what? Yeah, but that's recent. You know what? Here's something to worry about.
+
+[02:42:47] Caller 28 (Esther):  
+Mm-hmm.
+
+[02:42:48] Art Bell:  
+Let's think about it for a moment.
+
+[02:42:49] Caller 28 (Esther):  
+Mm.
+
+[02:42:49] Art Bell:  
+It was really, really, really, really over the last few years, pretty cheap to go to Europe. I mean, you know, the exchange rates were good. European vacations were the in thing. Americans were over in Britain en masse. And what were they doing? What do Americans do? They do what Americans do. They eat burgers. They eat beef. And so for years now, they've been eating beef in England. Even if you don't think about a mad cow here in the U.S., think about all the people that went to England and ate burgers. Probably even millions of them.
 
 [02:43:27] Caller 28 (Esther):  
 Yes.

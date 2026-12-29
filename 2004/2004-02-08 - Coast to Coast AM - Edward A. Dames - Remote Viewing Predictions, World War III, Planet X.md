@@ -2201,10 +2201,10 @@ I've broken a lot of hearts in my time, and I have mine broken as well.
 Yes, yes. Life seems to be full of a lot of that, huh?
 
 [02:28:34] Edward A. Dames:  
-Up and down.
+Ups and downs, yep.
 
-[02:28:37] Art Bell:  
-Yep. Did you or have you yet remote viewed your own death?
+[02:28:38] Art Bell:  
+Did you or have you yet remote viewed your own death?
 
 [02:28:44] Edward A. Dames:  
 No, I've gone all the way, but I've been too chicken to look at it. I did it for reasons that I've talked about on earlier shows. I wanted to take a look at that idea of the end of my life and look back and see if there were any regrets or if I wanted to change anything.

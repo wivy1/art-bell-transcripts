@@ -689,7 +689,13 @@ And still recovering from Ivan, Dennis, Katrina.
 And I must tell you, the count so far on tornadoes, which have begun in a very serious way this year, is 82. We've had 82 tornadoes already.
 
 [00:36:45] Caller 11 (Lisa):  
-It's terrible. I live in a mobile home, so I dread any kind of bad weather. Of course. And luckily, this thing has survived all the hurricanes, the little tornadoes that come through here. So I consider myself blessed. I was going to say, the caller that was talking about, you know, changing the weather or whatever.
+It's terrible. I live in a mobile home, so I dread any kind of bad weather.
+
+[00:36:50] Art Bell:  
+Of course.
+
+[00:36:50] Caller 11 (Lisa):  
+And luckily, this thing has survived all the hurricanes, the little tornadoes that come through here. So I consider myself blessed. I was going to say, the caller that was talking about, you know, changing the weather or whatever.
 
 [00:37:05] Art Bell:  
 Yes.
@@ -1571,7 +1577,13 @@ Yeah. Oh, there's no question about that.
 You can relieve pain. You can heal the body.
 
 [01:27:59] Art Bell:  
-Or, or conversely, I've heard people can make themselves sick. That's right. People can even virtually kill themselves.
+Or, or conversely, I've heard people can make themselves sick.
+
+[01:28:04] Evelyn Paglini:  
+That's right.
+
+[01:28:05] Art Bell:  
+People can even virtually kill themselves.
 
 [01:28:08] Evelyn Paglini:  
 That's right.

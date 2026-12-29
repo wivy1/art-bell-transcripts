@@ -479,7 +479,13 @@ Precisely.
 Okay.
 
 [00:53:21] Richard C. Hoagland:  
-Because, remember, government doesn't care what you think about them as long as they control your thinking. This is not a matter of respect or credibility; it's a matter of discredibility, and that's the weird reverse logic of this almost surreal situation. We've now they've now gone so far down the road of cover-up through so many witnesses and so much evidence on the table. It's like that, you know, canard from my late friend Carl Sagan, where he used to talk about extraordinary claims demand extraordinary evidence. Well, the problem with that is that the that you can always move the goalposts. The opposition can always say, "Oh, sir and sir, the evidence is not extraordinary enough." When I watched Hockenberry interviewing Corso, I mean, here is a man with an impeccable military career, who controlled a division of nuclear weapons in Germany, was on the general command staff, access to the White House above top secret clearance. This is not a fool. Yet John Hockenberry, who is a serious journalist, was treating this man like he was a total idiot and a flake. And he's telling him very serious things. Now, two questions that a serious journalist should have asked: One is, why is this man telling me this? And if it's not the truth, then why is he telling me a lie so outrageous that he wants me to believe it's the truth or part of the truth?
+Because, remember, government doesn't care what you think about them as long as they control your thinking. This is not a matter of respect or credibility; it's a matter of discredibility, and that's the weird reverse logic of this almost surreal situation. We've now they've now gone so far down the road of cover-up through so many witnesses and so much evidence on the table. It's like that, you know, canard from my late friend Carl Sagan, where he used to talk about extraordinary claims demand extraordinary evidence. Well, the problem with that is that the that you can always move the goalposts. The opposition can always say, "Oh, sir and sir, the evidence is not extraordinary enough." When I watched Hockenberry interviewing Corso, I mean, here is a man with an impeccable military career.
+
+[00:54:12] Art Bell:  
+Oh yes.
+
+[00:54:13] Richard C. Hoagland:  
+Who controlled a division of nuclear weapons in Germany, was on the general command staff, access to the White House above top secret clearance. This is not a fool. Yet John Hockenberry, who is a serious journalist, was treating this man like he was a total idiot and a flake. And he's telling him very serious things. Now, two questions that a serious journalist should have asked: One is, why is this man telling me this? And if it's not the truth, then why is he telling me a lie so outrageous that he wants me to believe it's the truth or part of the truth?
 
 [00:54:43] Art Bell:  
 Well, I need to interview Colonel Corso to hear what he really has to say.
@@ -1592,7 +1598,13 @@ Oh well.
 But Richard's Magellan is fine too. I don't.
 
 [01:57:30] Art Bell:  
-Well, there's a all right, the Magellan now all of a sudden I understand what you're talking about. There's a Magellan 2000, which is a device that will tell you there's about 37 satellites that are around the Earth right now, and Magellan is a little handheld device, and you turn it on, and when you do, it gives you a readout in degrees, minutes, and seconds of exactly where you are, whether you're in the middle of the jungle, or in New York City, or in Sedona, Arizona, or wherever, right? Within a few feet of actually where you are on the Earth, it's a speedometer, a pedometer, odometer. It will tell you how fast you're going. It'll help you retrace your route. It's a an amazing device. That's what the Magellan is.
+Well, there's a all right, the Magellan now all of a sudden I understand what you're talking about. There's a Magellan 2000, which is a device that will tell you there's about 37 satellites that are around the Earth right now.
+
+[01:57:45] Caller 20 (Tootie):  
+Mm-hmm.
+
+[01:57:46] Art Bell:  
+And Magellan is a little handheld device, and you turn it on, and when you do, it gives you a readout in degrees, minutes, and seconds of exactly where you are, whether you're in the middle of the jungle, or in New York City, or in Sedona, Arizona, or wherever, right? Within a few feet of actually where you are on the Earth, it's a speedometer, a pedometer, odometer. It will tell you how fast you're going. It'll help you retrace your route. It's a an amazing device. That's what the Magellan is.
 
 [01:58:15] Caller 20 (Tootie):  
 Okay, but now I truly want to hear about Richard's Magellan.
@@ -1807,7 +1819,13 @@ Good morning. I talked to you a little while ago, and you were mentioning that y
 Oh yes,
 
 [02:07:48] Caller 25 (Juanita):  
-Yes. Well, I called CFUN and talked to their program director, and he said he did call and talk to your people, and he asked me to please call you and announce on the air that it's not true as far as CFUN is concerned, to let you know that you're extremely popular up here. I'm sure they got a lot of phone calls, and they are now starting your show at 10 o'clock.
+Yes. Well, I called CFUN and talked to their program director.
+
+[02:07:52] Art Bell:  
+Uh-huh.
+
+[02:07:53] Caller 25 (Juanita):  
+And he said he did call and talk to your people, and he asked me to please call you and announce on the air that it's not true as far as CFUN is concerned, to let you know that you're extremely popular up here. I'm sure they got a lot of phone calls, and they are now starting your show at 10 o'clock.
 
 [02:08:11] Art Bell:  
 Oh, they are?
@@ -2419,7 +2437,13 @@ They refused to do anything.
 Why would that? When there's shots fired, the police always get involved.
 
 [02:32:13] Caller 31 (Camo):  
-Well, not here. Maybe somewhere else.
+Well, not here.
+
+[02:32:15] Art Bell:  
+No.
+
+[02:32:15] Caller 31 (Camo):  
+Maybe somewhere else, but not here.
 
 [02:32:16] Art Bell:  
 What part of Alaska are you in?
@@ -2637,10 +2661,22 @@ No.
 Began up around Shasta in Northern California.
 
 [02:41:21] Art Bell:  
-Not no.
+No, I'm not, no.
 
 [02:41:22] Caller 34 (Shane):  
-Oh, okay. It might be something you just might want to check it out. All right. Because the same thing occurred in with the man who started the activities. It was sort of it would be an offshoot like a cult or religion. And basically, he says that there are underground cities in different parts of the world, which have people in them who are much more highly advanced than we are, like on the evolutionary scale.
+Oh, okay. It might be something you just might want to check it out.
+
+[02:41:25] Art Bell:  
+All right.
+
+[02:41:26] Caller 34 (Shane):  
+Because the same thing occurred in with the man who started the activities. It was sort of it would be an offshoot like a cult or religion.
+
+[02:41:37] Art Bell:  
+Mm-hmm.
+
+[02:41:38] Caller 34 (Shane):  
+And basically, he says that there are underground cities in different parts of the world, which have people in them who are much more highly advanced than we are, like on the evolutionary scale.
 
 [02:41:51] Art Bell:  
 Then why are they down there?

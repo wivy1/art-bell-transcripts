@@ -1053,7 +1053,7 @@ But when I finally got where I could focus my eyes and made out the, you know, t
 Can you describe them? Can you remember generally how they looked?
 
 [00:53:07] Travis Walton:  
-Well, they were humanoid. You know, they had- they were just large eyes, a large cranium, no hair.
+Well, they were humanoid. You know, they had- they were just large eyes, kind of a large cranium, no hair.
 
 [00:53:19] Art Bell:  
 No hair?

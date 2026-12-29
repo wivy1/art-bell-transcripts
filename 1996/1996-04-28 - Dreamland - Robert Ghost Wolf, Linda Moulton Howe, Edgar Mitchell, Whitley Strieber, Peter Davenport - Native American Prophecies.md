@@ -1088,7 +1088,7 @@ Okay, I'd like to also mention that the Blue Star Kachinas also appear in pairs.
 Correct. You are correct.
 
 [01:35:44] Art Bell:  
-All right. So, you believe though that Hyakutake was the Blue Kachina?
+All right. All right. So, you believe though that Hyakutake was the Blue Kachina?
 
 [01:35:51] Robert Ghost Wolf:  
 Yes, I do.

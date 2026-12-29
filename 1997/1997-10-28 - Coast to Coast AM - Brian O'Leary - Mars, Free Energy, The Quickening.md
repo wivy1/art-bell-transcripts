@@ -1532,10 +1532,10 @@ First time in over 20 years.
 I had heard that there were great difficulties with the Canadian budget because of your health care system.
 
 [02:08:09] Caller 23 (Scott):  
-No, that's just propaganda that people that are against having one in your country don't talk about. We have a predict. We're actually arguing about what we're going to do with the money. So there's people that want a dividend, a healthcare dividend, want more money spent in education, healthcare, and others that want to pay down the debt. And some people that the opposition says you should do a little bit both, and probably that's probably the case. But anyway, I want to get back to you. In our economy, I'm sure it's the same in the states. With mutual funds are the single largest part of the economy, of the financial markets. That's right.
+No, that's just propaganda that people that are against having one in your country don't talk about. We have a predict. We're actually arguing about what we're going to do with the money. So there's people that want a dividend, a healthcare dividend, want more money spent in education, healthcare, and others that want to pay down the debt. And some people that the opposition says you should do a little bit both, and probably that's probably the case. But anyway, I want to get back to you. In our economy, I'm sure it's the same in the states. With mutual funds are the single largest part of the economy, of the financial markets.
 
-[02:08:41] Art Bell:  
-Yes.
+[02:08:40] Art Bell:  
+That's right. Yes.
 
 [02:08:42] Caller 23 (Scott):  
 And what's happening here is with our registered retirement savings plans, which are like your, I forget what you guys call yours, but they're the same thing essentially. They're you know most of this money is being automatically debited from people's bank accounts on a weekly, biweekly, or monthly basis. It doesn't matter if the markets crash, go up, go down. That money is automatically being debited and put into the market every single week, and there's nothing that any doom and gloom people can do about it. You know, it's not the same market we had 10, 20, 30 years ago. It's a very different market. That money, there's a constant influx of money coming into the markets, and this is happening worldwide automatically through the wonders of computer technology. And this is something that you're saying yesterday.

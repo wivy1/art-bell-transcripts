@@ -764,7 +764,7 @@ And now he is definitely murdered. We have
 Yeah, murdered. Oh yeah.
 
 [01:18:27] Richard C. Hoagland:  
-Accident.
+An apparent accident.
 
 [01:18:28] Art Bell:  
 Yeah, murdered.

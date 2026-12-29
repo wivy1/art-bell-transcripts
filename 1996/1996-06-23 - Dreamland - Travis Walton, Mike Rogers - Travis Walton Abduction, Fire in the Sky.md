@@ -1181,7 +1181,13 @@ And this tree was almost 40 feet tall, and when I cut it down, I could immediate
 Sure.
 
 [01:12:53] Mike Rogers:  
-And they're not all exactly the same size, but relatively speaking, of the first 57 years of this tree's life, these rings are all pretty much the same size. They're basically very, very small. After 1975, and the way I find 1975 is count back. You know, 17 years from the time this tree was cut down, and there's 1975, and all of a sudden these rings are three to five times bigger in width. And when you put the formula of actual volume into it, the formula for a cone, which is you know, a tree is actually a very tall cone. that you can obtain a volume cubic feet, what we came up with is that after 1975, in terms of volume, average per year growth, this tree was growing at a rate of 36 times what it was previously.
+And they're not all exactly the same size, but relatively speaking, of the first 57 years of this tree's life, these rings are all pretty much the same size. They're basically very, very small.
+
+[01:13:05] Art Bell:  
+Mm-hmm.
+
+[01:13:06] Mike Rogers:  
+After 1975, and the way I find 1975 is count back. You know, 17 years from the time this tree was cut down, and there's 1975, and all of a sudden these rings are three to five times bigger in width. And when you put the formula of actual volume into it, the formula for a cone, which is you know, a tree is actually a very tall cone. that you can obtain a volume cubic feet, what we came up with is that after 1975, in terms of volume, average per year growth, this tree was growing at a rate of 36 times what it was previously.
 
 [01:13:46] Art Bell:  
 Good Lord!

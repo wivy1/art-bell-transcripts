@@ -785,7 +785,13 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Yeah, speaking of long running television shows, one of them that happens to be still running came and got Chuck, 60 Minutes, old. Now it ran a long, long time, still running actually. And they came and they did their thing. The old put it in their face and let's see him sweat kind of interview and they grilled you about demeaning people on the on your programs that sort of thing. That's right. Well, tell me a story about that.
 
 [00:43:37] Chuck Barris:  
-Well, no, Mike Wallace came and he yeah he said to me, you know, do I get do I have a good time really running people through their paces and demeaning them and making fun of them on the air and so forth? And I really took exception to that because I never really thought I did that except for one show at the very end.
+Well, no, Mike Wallace came and he...
+
+[00:43:40] Art Bell:  
+Yeah.
+
+[00:43:41] Chuck Barris:  
+He said to me, you know, do I get do I have a good time really running people through their paces and demeaning them and making fun of them on the air and so forth? And I really took exception to that because I never really thought I did that except for one show at the very end.
 
 [00:43:56] Art Bell:  
 So how'd you answer him?
@@ -947,7 +953,31 @@ December 31st, the movie opens up in New York and LA, and then around the countr
 December 31st, really?
 
 [00:52:39] Chuck Barris:  
-Yeah, the next month, last day of the year. That's last. But it's you know, when I wrote that book, that's how I felt. And times have changed, you know. 20 years later, it's a whole new world. You know, that's the thing that's amazing about everything. Things change. They change so fast. I mean, you're down and then you're up and then you're down again and you're up again and it just keeps going on. Yeah. It's amazing. That's how life works. Two years ago, I had. Years ago, I had lung cancer. Came as a shock. I went in to for something else, and I got that. And there I was sitting in the hospital room, and I'd just been divorced. I had the little programs were on the air. I couldn't write any books; nobody was buying them. I mean, about as gloomy as an outlook you could have. Pretty bad. Here it's two years later, and it's, the book's out again, and it's doing well. The movie is coming out at the end of the month. What about married? What about married to a to the love of my life?
+Yeah, the next month, last day of the year. That's last. But it's you know, when I wrote that book, that's how I felt. And times have changed, you know. 20 years later, it's a whole new world. You know, that's the thing that's amazing about everything. Things change. They change so fast. I mean, you're down and then you're up and then you're down again and you're up again and it just keeps going on.
+
+[00:53:05] Art Bell:  
+Yeah.
+
+[00:53:05] Chuck Barris:  
+It's amazing.
+
+[00:53:06] Art Bell:  
+That's how life works.
+
+[00:53:07] Chuck Barris:  
+Two years ago, I had... Two years ago, I had lung cancer. Came as a shock. I went in to for something else, and I got that. And there I was sitting in the hospital room, and I'd just been divorced. I had the little programs were on the air. I couldn't write any books; nobody was buying them. I mean, about as gloomy as an outlook you could have. Pretty bad. Here it's two years later, and it's, the book's out again, and it's doing well. The movie is coming out at the end of the month.
+
+[00:53:45] Art Bell:  
+What about the...
+
+[00:53:46] Chuck Barris:  
+I'm married.
+
+[00:53:46] Art Bell:  
+What about...
+
+[00:53:47] Chuck Barris:  
+I'm married to a... to the love of my life.
 
 [00:53:49] Art Bell:  
 What about the lung cancer, Chuck? Usually,
@@ -1001,7 +1031,7 @@ Well, I just don't want to talk about it. I mean, you know,
 I'm sort of just stating the obvious.
 
 [00:56:12] Chuck Barris:  
-The obvious situation. Sure. I sent dates all over the world. We sent dates to Russia, to everywhere.
+The obvious situation. Sure. We sent dates all over the world. We sent dates to Russia, to everywhere.
 
 [00:56:22] Art Bell:  
 Oh, that's right. That's right. You did.
@@ -1157,7 +1187,25 @@ Entertaining people. I don't think this is. I think this is a small, you know, n
 Yeah,
 
 [01:07:11] Chuck Barris:  
-How that has to do with you know you take then you move over to the other area killing people. Yeah, it's done by our you know armed forces. Oh yeah, by our law and order people. It's never a great thing, but it's a necessity. Yes. Defend our country, defend our cities. But what does that tell you that you get ridiculed for entertaining and medals
+How that has to do with you know you take then you move over to the other area killing people.
+
+[01:07:19] Art Bell:  
+Yeah.
+
+[01:07:20] Chuck Barris:  
+It's done by our, you know, armed forces.
+
+[01:07:23] Art Bell:  
+Oh yeah.
+
+[01:07:23] Chuck Barris:  
+It's done by our law and order people. It's never a great thing, but it's a necessity.
+
+[01:07:34] Art Bell:  
+Yes.
+
+[01:07:34] Chuck Barris:  
+To defend our country, defend our cities. But what does that tell you that you get ridiculed for entertaining and medals
 
 [01:07:46] Art Bell:  
 For light entertainment
@@ -1751,7 +1799,13 @@ You know, nothing was ever rehearsed. Nothing, nothing on any of my shows was ev
 No, have you ever went to anybody and said, "Here'd be a great line"?
 
 [01:38:11] Chuck Barris:  
-No, Art, remember I came from the networks. I came. I was a veteran of the payola scandals and of the game show scandals. Yeah. And I knew as a as an entrepreneur, as CEO of my company or whatever, that I had to be perfectly clean because I saw what happened to people that weren't, and I didn't want to lose my shows or lose you know my start in the industry. So I was perfectly clean. And a Dating Game, they never not one thing was rehearsed. The Hollywood game, not one thing was rehearsed. And I remember once NBC had two FBI guys checking out game show producers.
+No, Art, remember I came from the networks. I came. I was a veteran of the payola scandals and of the game show scandals.
+
+[01:38:19] Art Bell:  
+Yeah.
+
+[01:38:20] Chuck Barris:  
+And I knew as a as an entrepreneur, as CEO of my company or whatever, that I had to be perfectly clean because I saw what happened to people that weren't, and I didn't want to lose my shows or lose you know my start in the industry. So I was perfectly clean. And a Dating Game, they never not one thing was rehearsed. The Hollywood game, not one thing was rehearsed. And I remember once NBC had two FBI guys checking out game show producers.
 
 [01:38:53] Art Bell:  
 Really? Hold it right there. Hold it right there. We're at the top of the hour. Listen, I know it's four o'clock almost. Yeah. Where you're in New York, and so I always give my guests an opportunity to either bail or stick out the final hour. Can you stay the final hour?
@@ -1829,7 +1883,13 @@ I don't think so. I mean, no, you know, you had that Who Wants to Be a Millionai
 Now, I'm watching. I'm a reality TV watcher, and so's my wife. We both watch it, and there's several of them we do like. But what I'm noticing is, here's the current trend, Chuck. Just in case you're really not watching anything, and that is they're going further and further and further and further. It's some of these game shows put people in actually fairly dangerous, but perhaps somewhat controlled conditions. But one of these days, there's going to be something awful that's going to happen. I have this terrible feeling in the pit of my stomach, and I wonder if you've seen that. I mean, they're pushing it really to the edge with these shows now.
 
 [01:45:08] Chuck Barris:  
-Well, I haven't seen the shows, so I know what you're talking about, like Survivor and things like that. But the thing that amazes me now, the thing that I'm a tad scared about, is the direction it's going as far as taste and you know, for instance, I mean, there's a show called that I've heard talked about called The Will, and it's where people are opposing members of the family are fighting each other over a will of some you know. My God! Dead member of the family
+Well, I haven't seen the shows, so I know what you're talking about, like Survivor and things like that. But the thing that amazes me now, the thing that I'm a tad scared about, is the direction it's going as far as taste and you know, for instance, I mean, there's a show called that I've heard talked about called The Will, and it's where people are opposing members of the family are fighting each other over a will of some, you know,
+
+[01:45:45] Art Bell:  
+Oh my God!
+
+[01:45:45] Chuck Barris:  
+dead member of the family.
 
 [01:45:47] Art Bell:  
 As a premise of a TV show,
@@ -2030,7 +2090,13 @@ I think in the country, it's not far off from the norm. I think the country goes
 And was it per? Did you keep stats? In other words, fairly real?
 
 [01:57:11] Chuck Barris:  
-Yeah, basically we could at least we could do a medium statistical number that wasn't. It didn't have to be a huge number. Wow. But you know something most married couples do not respect each other, and another aspect of it is that most married couples, the couples that do have respect for each other aside from love but respect never did the Newlywed Game, so we had couples that coming in, you know, were only the minority really, you know, had a great love or respect for each other. The others didn't care. They were young, they were newlywed, and they it was a really condemnation of marriage in a sense.
+Yeah, basically we could at least we could do a medium statistical number that wasn't. It didn't have to be a huge number.
+
+[01:57:21] Art Bell:  
+Wow.
+
+[01:57:21] Chuck Barris:  
+But you know something most married couples do not respect each other, and another aspect of it is that most married couples, the couples that do have respect for each other aside from love but respect never did the Newlywed Game, so we had couples that coming in, you know, were only the minority really, you know, had a great love or respect for each other. The others didn't care. They were young, they were newlywed, and they it was a really condemnation of marriage in a sense.
 
 [01:57:56] Art Bell:  
 Did you did that work on you? I mean, did it work?

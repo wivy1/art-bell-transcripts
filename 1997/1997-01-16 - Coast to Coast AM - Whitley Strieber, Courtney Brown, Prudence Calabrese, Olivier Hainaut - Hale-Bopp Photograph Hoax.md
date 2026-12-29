@@ -1627,7 +1627,13 @@ Of course it is. But it is for me impossible to understand why at this point he 
 They should go to the University of Hawaii. That the rolls of film and the photo prints don't go to the University of Hawaii for further evaluation. I think there's a well, there's a problem.
 
 [01:41:46] Art Bell:  
-Or why you would protect ultimately? And I'm not accusing this unnamed professor of perpetrating a hoax or anybody else for that matter. All I want to do, and I'm sure all you want to do, is follow the trail to who did this, and then when we do, we can probably find out why they did it.
+Or why you would protect ultimately? And I'm not accusing this unnamed professor of perpetrating a hoax or anybody else for that matter. All I want to do, and I'm sure all you want to do, is follow the trail to who did this.
+
+[01:42:03] Whitley Strieber:  
+Yes.
+
+[01:42:03] Art Bell:  
+And then when we do, we can probably find out why they did it.
 
 [01:42:09] Whitley Strieber:  
 Well, it's an enormous struggle to get to the truth with things like this always, and it seems to be made much harder in this case. And it's sad that that's the case that that's true. But I want to just to remind this particular listener that remote viewing, as I said earlier, is absolutely real, and we do not want the remote viewing process to be given a bad name because these other questions have arisen any more than we wanted to toss out the baby with the bathwater.

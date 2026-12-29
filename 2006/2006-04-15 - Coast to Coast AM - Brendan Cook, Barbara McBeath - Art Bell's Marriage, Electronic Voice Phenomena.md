@@ -684,11 +684,14 @@ And the thing is, I mean, the residual thing is easy to rationalize. I mean, you
 [00:49:23] Art Bell:  
 All right. Also, we've dealt with this now in the years that we've been doing this program with you, and that is the disproportionately large number of children's voices that we hear.
 
-[00:49:34] Barbara McBeath:  
-Yes, there are going to be a lot of children in these tonight. Yeah,
+[00:49:34] Brendan Cook:  
+Yes.
+
+[00:49:35] Barbara McBeath:  
+There are going to be a lot of children in these tonight.
 
 [00:49:37] Brendan Cook:  
-You're not going to like this tonight.
+Yeah, you're not going to like this tonight.
 
 [00:49:39] Art Bell:  
 Really?
@@ -1291,10 +1294,10 @@ Thank you.
 Good to have you. And now we're going to move. The next ones are going to come out of the mausoleum. So where are we headed from the mausoleum?
 
 [01:15:49] Brendan Cook:  
-All right, these next two are actually from a private residence that we did.
+All right, these next two are actually from a private residence that we did. And-
 
 [01:15:56] Art Bell:  
-And how often do you do that?
+How often do you do that?
 
 [01:15:58] Brendan Cook:  
 What? Private residences?

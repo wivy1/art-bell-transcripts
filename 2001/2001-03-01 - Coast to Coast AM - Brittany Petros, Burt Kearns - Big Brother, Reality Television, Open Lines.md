@@ -3381,13 +3381,13 @@ Oh yeah, oh no, I know that it is a powerful medium. We're very visual and stuff
 I wonder if that's TV. What do you think?
 
 [03:06:52] Caller 23:  
-Well, it kind of takes a central theme away from people looking to the family head as leading the family and looking to the TV for whatever, for babysitters or whatever they. When we all know the real star is Malcolm in the Middle. Yeah.
+Well, it kind of takes a central theme away from people looking to the family head as leading the family and looking to the TV for whatever, for babysitters or whatever they-
 
-[03:07:10] Art Bell:  
-Oh,
+[03:07:06] Art Bell:  
+When we all know the real star is Malcolm in the Middle.
 
-[03:07:10] Caller 23:  
-Yeah.
+[03:07:09] Caller 23:  
+Yeah. Oh, yeah.
 
 [03:07:11] Art Bell:  
 All right, sir. Thank you very much. West of the Rockies, you're on the air. Good morning.

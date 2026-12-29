@@ -2063,10 +2063,16 @@ I don't pretend to command them.
 Out of curiosity, Steve, what would satisfy you?
 
 [02:20:41] Caller 8 (Steve):  
-Honestly, you know, maybe some kind of a video. I mean, they got all these higher, advanced, you know, powers or anything. I mean, heck, they could figure out how to use Skype and call into your show. You know, even video chat. Or how about a worldwide to your door, knock on it, and say, you know, hey, let's do an interview. I mean, we got to do something. Make a show at the White House, interview Obama. I don't care. Don't
+Honestly, you know, maybe some kind of a video. I mean, they got all these higher, advanced, you know, powers or anything. I mean, heck, they could figure out how to use Skype and call into your show. You know, even video chat.
+
+[02:20:54] Art Bell:  
+Or how about a worldwide-
+
+[02:20:55] Caller 8 (Steve):  
+To your door, knock on it, and say, you know, hey, let's do an interview. I mean, we got to do something. Make a show at the White House, interview Obama. I don't care.
 
 [02:21:02] Art Bell:  
-Come to my door. Yeah, but how about a message worldwide on all communications media saying we are the Seres, and we have
+Don't come to my door. Yeah, but how about a message worldwide on all communications media saying we are the Seres, and we have
 
 [02:21:12] Caller 8 (Steve):  
 Yeah

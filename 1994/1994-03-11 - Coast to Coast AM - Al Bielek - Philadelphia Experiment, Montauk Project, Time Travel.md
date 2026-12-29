@@ -2140,7 +2140,13 @@ If those who are familiar with electrical theory and know about transmission of 
 That's right.
 
 [02:39:01] Al Bielek:  
-If you do not have the correct terminating impedance, you get reflections back to the source. Absolutely. Standing waves.
+If you do not have the correct terminating impedance, you get reflections back to the source.
+
+[02:39:05] Art Bell:  
+Absolutely.
+
+[02:39:06] Al Bielek:  
+Standing waves.
 
 [02:39:06] Art Bell:  
 That's correct. Yes.

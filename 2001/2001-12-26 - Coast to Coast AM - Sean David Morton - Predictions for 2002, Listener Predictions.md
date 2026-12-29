@@ -1616,7 +1616,13 @@ I think it's time for Art or someone to write a sequel, surviving the superstorm
 All right. Well, I'm not a survivalist, so I'm unlikely to write any sequel. But with regard to your prediction about such an event, Sean, there are a lot of recent statements from climatologists and the UN and oh gosh, all kinds of people saying that we're going to have rapid climate change. All of a sudden, they're saying, "Gee, guess what, folks? It can happen."
 
 [02:06:31] Sean David Morton:  
-Well, let me give you the hard science on which it's based. The hard science is based on a on the origin mission and scientific findings of the 46th and 72nd reconnaissance squadron, which flew a B-29 bomber called the Kee Bird, and this was under what was a polar surveyor expedition that the military called Project Nanook, and Project Nanook specifically found three north magnetic poles, not as previously believed there was one, and that they learned that the actual location of the magnetic Earth pole was approximately there are two local poles on the Bathurst Island and one on the Boothia Peninsula, and this is what they were worried about. They found something that they called polar wander, and by the way, Project Nanook also established all of the various routes to allow polar travel actually over the North Pole through aircraft, which is considered one of the greatest achievements of the U.S. military in the last 50 years.
+Well, let me give you the hard science on which it's based.
+
+[02:06:33] Art Bell:  
+Sure.
+
+[02:06:33] Sean David Morton:  
+The hard science is based on the origin mission and scientific findings of the 46th and 72nd reconnaissance squadron, which flew a B-29 bomber called the Kee Bird, and this was under what was a polar surveyor expedition that the military called Project Nanook, and Project Nanook specifically found three north magnetic poles, not as previously believed there was one, and that they learned that the actual location of the magnetic Earth pole was approximately there are two local poles on the Bathurst Island and one on the Boothia Peninsula, and this is what they were worried about. They found something that they called polar wander, and by the way, Project Nanook also established all of the various routes to allow polar travel actually over the North Pole through aircraft, which is considered one of the greatest achievements of the U.S. military in the last 50 years.
 
 [02:07:23] Art Bell:  
 We've actually seen the pole wandering.

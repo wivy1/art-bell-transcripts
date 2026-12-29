@@ -62,7 +62,13 @@ Hi, Jim.
 Hey, I just want to say, wow, what a great bunch of news with that miracle.
 
 [00:27:29] Art Bell:  
-Well, well, you know, there's a lot of ways you can look at it, but I think it qualifies. You know, I think it qualifies.
+Well—
+
+[00:27:29] Caller 2 (Jim):  
+All the prayers.
+
+[00:27:30] Art Bell:  
+Well, you know, there's a lot of ways you can look at it, but I think it qualifies. You know, I think it qualifies.
 
 [00:27:41] Caller 2 (Jim):  
 Yeah, and I also just wanted to say to the world that I'm experiencing a divine transformation myself, and life is beautiful.
@@ -449,7 +455,13 @@ And it seems, you can correct me, if I'm wrong on this, but in the new age movem
 Yeah.
 
 [00:40:10] Caller 7 (Bill):  
-Over the horizon. Sure. But you know, there's one thing, and maybe some of your guests could call and share their thoughts on this. One thing that bothers me about the new age movement.
+Over the horizon.
+
+[00:40:11] Art Bell:  
+Sure.
+
+[00:40:12] Caller 7 (Bill):  
+But you know, there's one thing, and maybe some of your guests could call and share their thoughts on this. One thing that bothers me about the new age movement.
 
 [00:40:20] Art Bell:  
 Okay.
@@ -2999,7 +3011,13 @@ Yes.
 And recently, even on this Mir spacewalking—
 
 [02:40:59] Art Bell:  
-They got cold when they lost power. That's right. They got cold.
+They got cold when they—
+
+[02:41:00] Caller 32:  
+They got cold.
+
+[02:41:00] Art Bell:  
+When they lost power. That's right. They got cold.
 
 [02:41:02] Caller 32:  
 And back during the Hubble telescope repair mission.
@@ -3944,7 +3962,19 @@ Going north toward Las Vegas.
 Right. Five that intersects with fifteen.
 
 [03:14:49] Caller 44 (Michael):  
-The fifteen. Okay, I'm sorry. Yeah. There are streets which basically do not go anywhere, and this is part of my personal research. I don't know if you're familiar with places like Askron Road, which leads to Twentynine Palms. Yeah. But there are streets north of that that go nowhere, such as Zzyzx Road.
+The fifteen. Okay, I'm sorry. Yeah. There are streets which basically do not go anywhere, and this is part of my personal research. I don't know if you're familiar with places like Askron Road, which leads to Twentynine Palms.
+
+[03:15:03] Art Bell:  
+Yeah.
+
+[03:15:03] Caller 44 (Michael):  
+But there are streets north of that—
+
+[03:15:05] Art Bell:  
+That go nowhere.
+
+[03:15:06] Caller 44 (Michael):  
+Such as Zzyzx Road.
 
 [03:15:08] Art Bell:  
 Zzyzx, right?
@@ -3974,7 +4004,13 @@ Okay.
 I really don't have an answer.
 
 [03:15:45] Caller 44 (Michael):  
-Okay, and about your book, really quick. Yes. Does okay. What are the main bookstores that carry your book?
+Okay, and about your book, really quick.
+
+[03:15:48] Art Bell:  
+Yes.
+
+[03:15:49] Caller 44 (Michael):  
+Does— Okay. What are the main bookstores that carry your book?
 
 [03:15:52] Art Bell:  
 Well, almost anyone now. It began all Barnes and Noble, Barnes and Noble superstores, Bookstar, Bookstop, B. Dalton, Borders Books, Waldenbooks, blah blah.

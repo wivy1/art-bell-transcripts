@@ -272,7 +272,25 @@ And that makes it a whole different situation, especially if it's in winter time
 Well, actually, it is. It's almost unimaginable. I can't imagine being without power for a month.
 
 [00:37:46] Edward Yourdon:  
-Oh no, no, a month is bad. A couple days, I said, you know, if somebody tells you there's a blizzard or a hurricane and the lights might be out for a day or two, you know, you get some candles and some bottled water. I mean, basically, what the folks in North Carolina are doing, and it's unpleasant, and in some rare cases, it might be life threatening. But most everybody gets through it. In fact, as you saw on the TV reports, some people thought it would be a good chance for a party. If it goes on for a month, it's not a party for anybody. That's pretty obvious. Yeah. And beyond a month, well, actually, even beyond a few days, but certainly when it gets to a month, you have some other terrible consequences. Particularly, the second major form of utility, which is water. If you live in a city, you know, you turn on the water faucet, and nice clean water comes out from where? You know, well, from a water purification plant, which is powered by electricity. One of the great advantages I have here in New Mexico is that I've got my own well in my backyard. So, you know, the folks in the cities have the additional risk of water contamination if the power stays out for more than you know a few days at a time.
+Oh no, no, a month is bad. A couple days, I said, you know, if somebody tells you there's a blizzard or a hurricane and the lights might be out for a day or two, you know, you get some candles and some bottled water. I mean, basically, what the folks in North Carolina are doing, and it's unpleasant, and in some rare cases, it might be life threatening. But most everybody gets through it. In fact, as you saw on the TV reports, some people thought it would be a good chance for a party. If it goes on for a month—
+
+[00:38:10] Art Bell:  
+Naturally.
+
+[00:38:10] Edward Yourdon:  
+It's not a party for anybody.
+
+[00:38:11] Art Bell:  
+That's right.
+
+[00:38:12] Edward Yourdon:  
+That's pretty obvious.
+
+[00:38:13] Art Bell:  
+Yeah.
+
+[00:38:14] Edward Yourdon:  
+And beyond a month, well, actually, even beyond a few days, but certainly when it gets to a month, you have some other terrible consequences. Particularly, the second major form of utility, which is water. If you live in a city, you know, you turn on the water faucet, and nice clean water comes out from where? You know, well, from a water purification plant, which is powered by electricity. One of the great advantages I have here in New Mexico is that I've got my own well in my backyard. So, you know, the folks in the cities have the additional risk of water contamination if the power stays out for more than you know a few days at a time.
 
 [00:38:56] Art Bell:  
 So, you know, with the power would go the water, and I guess, if the power stayed out, there would be very quickly cascading events in all kinds of arenas. Things that would begin to ground to a halt, and at some point, it in the worst case, the whole thing would feed on itself, wouldn't it? And it would get exponentially worse quickly.

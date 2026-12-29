@@ -314,7 +314,7 @@ And hopefully in December I'm going to be following in your footsteps.
 Really? Well, maybe we'll cross paths. Who knows?
 
 [00:29:14] Caller 5:  
-So, But I just wanted to wish you congratulations, and I hope everything works out good for you.
+I hope so. But I just wanted to wish you congratulations, and I hope everything works out good for you.
 
 [00:29:19] Art Bell:  
 Good luck to you, my friend. Take care, and thank you very much for the call. West of the Rockies, you're on the air. Good morning.
@@ -842,7 +842,19 @@ I didn't want to talk about those Easter.
 Well, that's all right. No choice, since you've made admitted to mistakes with regard to children, missing children. Is it also possible that some of these more dire predictions you've made could also be inaccurate?
 
 [01:03:32] Edward A. Dames:  
-The mistakes I made with regard to children were in locating the children, being able to locate that. And I would point out to you that one of the predictions that actually it's a forecast because we're looking over the horizon. These situations exist in the future. That's why they're viewable. That they're already there. Mind is outside of time, so it just vectors over to this new information position. One of the situations that was the most dire was starving children because there was no milk.
+The mistakes I made with regard to children were in locating the children.
+
+[01:03:36] Art Bell:  
+I understand.
+
+[01:03:36] Edward A. Dames:  
+Being able to locate that.
+
+[01:03:37] Art Bell:  
+Yes.
+
+[01:03:38] Edward A. Dames:  
+And I would point out to you that one of the predictions that actually it's a forecast because we're looking over the horizon. These situations exist in the future. That's why they're viewable. That they're already there. Mind is outside of time, so it just vectors over to this new information position. One of the situations that was the most dire was starving children because there was no milk.
 
 [01:03:59] Art Bell:  
 That's right.

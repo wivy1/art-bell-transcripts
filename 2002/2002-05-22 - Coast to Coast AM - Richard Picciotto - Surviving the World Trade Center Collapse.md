@@ -1619,7 +1619,13 @@ Well, when they got to us, they were at the bottom of this rubble, and we were o
 Right.
 
 [02:02:14] Richard Picciotto:  
-We did have a rope with us, a lifesaving rope that we carried, and basically, I tied the rope around myself, and I used the rope to climb down, you know, from point A to B to C, and tied the rope off at various spots, and then the other guys behind me could use that rope as a hand guide to help them climb down, and then the guys at the bottom used the same rope to climb up, and they were able to relieve us to take care of Josephine and the injured guys and dig for the other two guys. Then you know, a couple other things were going on. The area where we were was outside was Secret Service bunker, oh, and so they had small arms ammunition, and I don't know, grenades or whatever the hell were going off during this. And the guys that came in, Mark Ferrand directed another company, Forty-Three Truck to come into us. They came in through Five World Trade Center. That's eventually how they came in, and that building was on fire when they came through it. When we tried to extract ourselves, the way they came was cut off by fire, so we couldn't go out that way. Some of the previous ways that they tried to get to, we couldn't go that way, so we kind of just had to, you know, hunt and peck on the way out, like try this way, try that way, try a different way until we eventually just climbed over the rubble up and down these tremendous mountains of rubble, and that was almost an hour just to get out of the rubble field.
+We did have a rope with us, a lifesaving rope that we carried,
+
+[02:02:20] Art Bell:  
+Uh-huh.
+
+[02:02:21] Richard Picciotto:  
+and basically, I tied the rope around myself, and I used the rope to climb down, you know, from point A to B to C, and tied the rope off at various spots, and then the other guys behind me could use that rope as a hand guide to help them climb down, and then the guys at the bottom used the same rope to climb up, and they were able to relieve us to take care of Josephine and the injured guys and dig for the other two guys. Then you know, a couple other things were going on. The area where we were was outside was Secret Service bunker, oh, and so they had small arms ammunition, and I don't know, grenades or whatever the hell were going off during this. And the guys that came in, Mark Ferrand directed another company, Forty-Three Truck to come into us. They came in through Five World Trade Center. That's eventually how they came in, and that building was on fire when they came through it. When we tried to extract ourselves, the way they came was cut off by fire, so we couldn't go out that way. Some of the previous ways that they tried to get to, we couldn't go that way, so we kind of just had to, you know, hunt and peck on the way out, like try this way, try that way, try a different way until we eventually just climbed over the rubble up and down these tremendous mountains of rubble, and that was almost an hour just to get out of the rubble field.
 
 [02:03:55] Art Bell:  
 Ah, yeah, an hour going over a rubble field to get to just the edge of, I guess, the damage.
@@ -1775,7 +1781,13 @@ Right.
 I think that we should use every power at our disposal, and that if that means using tactical nuclear weapons and sending a message that'll be remembered to some of those areas, then. I see that as something as an option.
 
 [02:19:36] Richard Picciotto:  
-Yeah, you know we have to defend, you know we have to defend our people and we have to defend our country and we have to defend all innocent people. I mean that's what this country does. Some people say that you know we're aggressors, we're capitalists. You know we could take over any country we wanted to. I mean you know when Saddam Hussein invaded Kuwait, we took it over and keep it. We gave it back to the people. You know maybe we should have kept it. Maybe we should have kept that oil. You know Saddam Hussein was trying to keep it. If he got it, what would he have done? He would have tried to strangle us.
+Yeah, you know we have to defend, you know we have to defend our people and we have to defend our country and we have to defend all innocent people. I mean that's what this country does. Some people say that you know we're aggressors, we're capitalists. You know we could take over any country we wanted to. I mean you know when Saddam Hussein invaded Kuwait, we took it over. We didn't keep it. We gave it back to the people.
+
+[02:20:01] Art Bell:  
+That's right.
+
+[02:20:02] Richard Picciotto:  
+You know maybe we should have kept it. Maybe we should have kept that oil. You know Saddam Hussein was trying to keep it. If he got it, what would he have done? He would have tried to strangle us.
 
 [02:20:14] Art Bell:  
 Well, it seems to me, Chief, if we just let this go and we have generations now of terrorism, and we're going to start living like Israel lives every day, then we need to take extraordinary measures. I, because you know, we'll start to lose our rights. I mean, as they clamp down more and more, if it's a slow ratcheting up of terror, then our Bill of Rights is going to be at risk. It's going to naturally be at risk because we're going to have to clamp down on everything.
@@ -1952,7 +1964,13 @@ Well, you know, I'll definitely- I'll respond to anything. You know, I talk abou
 Yeah.
 
 [02:29:38] Richard Picciotto:  
-Now, you know, I think all people have to realize that this is not against a race, and that's what I said. And you have to come out on- you have to make a choice who you're going to support. You know, just because an Arab is an Arab, you don't support him if he's a terrorist. He's a terrorist. I came out against the terrorists, and I said I don't care what race or religion you are, we're going after them.
+Now, you know, I think all people have to realize that this is not against a race, and that's what I said. And you have to come out on- you have to make a choice who you're going to support. You know, just because an Arab is an Arab, you don't support him if he's a terrorist. He's a terrorist.
+
+[02:29:55] Art Bell:  
+That's r-
+
+[02:29:55] Richard Picciotto:  
+I came out against the terrorists, and I said I don't care what race or religion you are, we're going after them.
 
 [02:30:00] Art Bell:  
 Chief, hold on. Bottom of the hour. I'm Art Bell. This is Coast.

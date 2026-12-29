@@ -1130,7 +1130,13 @@ Right.
 So at the end of this life, do you expect to go to a different destination than some of the others?
 
 [01:46:17] Caller 17 (Josie):  
-Honestly, no. And if I do, I don't care.
+Honestly, no. And-
+
+[01:46:20] Art Bell:  
+No?
+
+[01:46:20] Caller 17 (Josie):  
+If I do, I don't care.
 
 [01:46:23] Art Bell:  
 Really?

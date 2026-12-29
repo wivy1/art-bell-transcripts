@@ -2849,7 +2849,19 @@ So, so basically, the Nephilim are the fallen angels, the followers of Lucifer.
 We don't quite know, Nick. I can't say that. I wish I could give you an answer. That we don't know.
 
 [03:06:21] Art Bell:  
-All right. Let me try and phrase it this way, Father. If Mount Graham were to suddenly detect something, some sort of ship, some sort of something headed toward Earth, that was unambiguously a craft, not of Earth.
+All right. Let me try and phrase it this way, Father. If Mount Graham were to suddenly detect something, some sort of ship, some sort of something headed toward Earth,
+
+[03:06:35] Malachi Martin:  
+Yeah.
+
+[03:06:35] Art Bell:  
+That was unambiguously a craft,
+
+[03:06:39] Malachi Martin:  
+Yeah.
+
+[03:06:39] Art Bell:  
+Not of Earth.
 
 [03:06:40] Malachi Martin:  
 Yes.

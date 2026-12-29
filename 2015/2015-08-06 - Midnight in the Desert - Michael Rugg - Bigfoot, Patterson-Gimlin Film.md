@@ -430,7 +430,13 @@ Okay. Let's go up now to the mandibles up above. Those are awfully big. I mean, 
 Well, that mandible, like I said, comes from an animal that's been labeled Meganthropus by scientists. Other scientists will say, well, that's an unnecessary name. That's actually a Homo erectus, but it happens to be an especially large one.
 
 [00:40:28] Art Bell:  
-Well, well, could they from the size of the mandible project the size of the creature?
+Well, well, could they from-
+
+[00:40:30] Michael Rugg:  
+So-
+
+[00:40:30] Art Bell:  
+Could they from the size of the mandible project the size of the creature?
 
 [00:40:37] Michael Rugg:  
 Well, yes, they have done that, and I didn't put the picture up, but there is a cranium that's been reconstructed that goes with it. The whole skull has been reconstructed by Grover Krantz, and they had a complete occipital bone, so that means they had a very good indication of the cranium size. The cranium is nearly as big as a human cranium. It has the beginnings of a sagittal crest, a little bit of a bump down the center of the forehead, and that bony ridge around the eyes that you see on the Patterson creature.

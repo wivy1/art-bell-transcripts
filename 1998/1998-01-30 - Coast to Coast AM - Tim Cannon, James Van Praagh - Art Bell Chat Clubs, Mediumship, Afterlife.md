@@ -695,7 +695,13 @@ And how do we know that that soul who has this disease is not supposed to go thr
 We don't know.
 
 [00:41:40] James Van Praagh:  
-How do we know that that individual might have for some reason maybe something was developed that would stop that death if they waited a little bit longer? You know we don't know these things.
+How do we know that that individual might have for some reason maybe something was developed that would stop that death if they waited a little bit longer?
+
+[00:41:51] Art Bell:  
+Hmm.
+
+[00:41:52] James Van Praagh:  
+I mean, you know, we don't know these things.
 
 [00:41:53] Art Bell:  
 All right. Two more questions, same vein, abortion.

@@ -1793,7 +1793,13 @@ Let's substitute. Let's have no more of this fertilizer, and everybody will know
 My old military background comes out, and I apologize.
 
 [01:52:32] Art Bell:  
-That's quite all right. Okay. So you think it was a warning?
+That's quite all right.
+
+[01:52:33] Robert O. Dean:  
+Okay.
+
+[01:52:35] Art Bell:  
+So you think it was a warning?
 
 [01:52:39] Robert O. Dean:  
 Yeah, I think it was a bit of a warning, a little notification, so to speak, that we're here. We've been around for quite a while. We're watching every damn thing you do. We have film and video of them circling around one of our missiles being launched out of Vandenberg. They blew up the Atlas missile right there on film, right in front of us. And these things in the Soviet Union, plus what's happened in the United States, and Minot, North Dakota, was only one incident out of about three or four. I think it's a pretty clear lesson that someone is saying, "Look, knock off this nuclear stuff. We're not going to let you do this because you can destroy the planet." Now I'm hopeful that's what's happening. The evidence leads me to suspect that's what's taking place.

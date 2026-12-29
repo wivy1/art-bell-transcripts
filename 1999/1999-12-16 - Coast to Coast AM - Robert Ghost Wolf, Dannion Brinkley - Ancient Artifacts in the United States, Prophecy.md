@@ -470,7 +470,13 @@ So we're not going to reveal the specific location until we get you down there w
 These hieroglyphics, Dan, when you took them to Zahi and he read them, what did he say? What?
 
 [00:23:17] Dannion Brinkley:  
-It came from the Ptolemaic period. It is as they make the etchings. Yes. Different from other time periods. Ptolemaic. Greek occupation.
+It came from the Ptolemaic period. It is as they make the etchings.
+
+[00:23:23] Art Bell:  
+Yes.
+
+[00:23:24] Dannion Brinkley:  
+Different from other time periods. Ptolemaic. Greek occupation.
 
 [00:23:30] Art Bell:  
 Would have been about what year?
@@ -809,7 +815,19 @@ What I think about it, Art, I don't know. Atlantis had to go in this last day, a
 Well, if we were asking our friend in Egypt, he would say, "Of course not."
 
 [00:38:51] Dannion Brinkley:  
-Yeah, I mean, we're going to have to go find somebody that's been dead for 1,000 years to lock him up for stealing that artifact. Yeah, and he's going to prove that himself. For me, Art, the sheer fact that this is 1,000 years, and it is built as a temple site, these rooms, and it has these historical things gathered from everywhere. Etruscan, from Ireland, Celtic. The Celtic one appears to be the most modern by looking at the text or the way they design the letters in the language. Yes. But the Hebrew is ancient. And the hieroglyphics are ancient. And then there is one piece that is it's Greek. There's almost Mesopotamian, and the inscription in it is Assyrian.
+Yeah, I mean, we're going to have to go find somebody that's been dead for 1,000 years to lock him up for stealing that artifact. Yeah, and he's going to prove that himself. For me, Art, the sheer fact that this is 1,000 years, and it is built as a temple site, these rooms, and it has these historical things gathered from everywhere. Etruscan, from Ireland, Celtic. The Celtic one appears to be the most modern by looking at the text or the way they design the letters in the language.
+
+[00:39:20] Art Bell:  
+Yes.
+
+[00:39:20] Dannion Brinkley:  
+But the Hebrew is ancient. And the hieroglyphics are ancient.
+
+[00:39:24] Art Bell:  
+Ancient.
+
+[00:39:25] Dannion Brinkley:  
+And then there is one piece that is it's Greek. There's almost Mesopotamian, and the inscription in it is Assyrian.
 
 [00:39:36] Art Bell:  
 Unless you're willing to speculate about the Atlantean culture or a hoax, then you're lost. I mean, there's no way to explain. There is no way to explain how these things could end up in Middle America. Is there more to be yet excavated, Robert?
@@ -1315,7 +1333,13 @@ Oh, absolutely, and it's absolutely from the era of Ptolemy, which would be the 
 Where do you go now with regard to investigation? In other words, you've got to do dating, carbon dating, and the other work.
 
 [01:14:45] Robert Ghost Wolf:  
-We're doing carbon dating. We're doing translations. We have some pieces, photographs of some pieces, off right now to the University of Jerusalem. Really, we've brought in some people who on the Kabbalah, which is where some of the explanations that are up on your site-I don't know if we got them up on our site yet-but it's where some of those explanations came from. Because in some of the, especially the Hebrew stones, there's a discrepancy as to whether they're speaking about Yeshua ben Joseph, which would be Jesus the Christ, or they're speaking about Moses, or perhaps his brother Aaron. And there's one stone in there in particular where it's obvious. It is. I mean, as we come down to, I believe number sixteen, got it. Where you this is? I don't know if this is a tomb, if it's supposed to be his tomb, or if it's supposed to be the Dome on the Rock in Israel. And we will notice that on both sides of that, you have a symbol of two serpents. One on the left is kind of hard to make out. It's been worn away.
+We're doing carbon dating. We're doing translations. We have some pieces, photographs of some pieces, off right now to the University of Jerusalem. Really, we've brought in some people who on the Kabbalah, which is where some of the explanations that are up on your site-I don't know if we got them up on our site yet-but it's where some of those explanations came from. Because in some of the, especially the Hebrew stones, there's a discrepancy as to whether they're speaking about Yeshua ben Joseph, which would be Jesus the Christ, or they're speaking about Moses, or perhaps his brother Aaron. And there's one stone in there in particular where it's obvious. It is. I mean, as we come down to, I believe number sixteen.
+
+[01:15:55] Art Bell:  
+Got it.
+
+[01:15:56] Robert Ghost Wolf:  
+Where you- this is- I don't know if this is a tomb, if it's supposed to be his tomb, or if it's supposed to be the Dome on the Rock in Israel. And we will notice that on both sides of that, you have a symbol of two serpents. One on the left is kind of hard to make out. It's been worn away.
 
 [01:16:22] Art Bell:  
 It is. We could have used a little more light in this photograph.
@@ -1891,7 +1915,13 @@ I'm calling from Madison, Wisconsin.
 Yes, sir.
 
 [01:50:29] Caller 9:  
-I have a tiny question. Sumer and Sumeralized it, and Ennunakiyet, the Anunnaki and the Samsuman mentioned in Genesis. Yes. Could they be the pale ones? Were there American Native Indians who were pale faced, rather light pigmented? There was a famous Indian wrestler who used to maintain that there were white Indians once upon a time in Montana and around Winnipeg.
+I have a tiny question. Sumer and Sumeralized it, and Ennunakiyet, the Anunnaki and the Samsuman mentioned in Genesis.
+
+[01:50:38] Art Bell:  
+Yes.
+
+[01:50:38] Caller 9:  
+Could they be the pale ones? Were there American Native Indians who were pale faced, rather light pigmented? There was a famous Indian wrestler who used to maintain that there were white Indians once upon a time in Montana and around Winnipeg.
 
 [01:50:53] Art Bell:  
 All right. You know anything about that, Robert?

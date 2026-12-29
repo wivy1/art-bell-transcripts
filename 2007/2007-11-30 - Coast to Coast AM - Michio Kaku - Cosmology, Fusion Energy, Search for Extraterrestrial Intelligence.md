@@ -524,10 +524,22 @@ That's right, fusion reactors. In other words, a piece of the sun on the earth.
 But nobody has really successfully sustained a fusion reaction yet have they?
 
 [00:55:32] Michio Kaku:  
-Well, only in a hydrogen bomb. An uncontrolled fusion process is what we find in a hydrogen bomb.
+Well, only in a hydrogen bomb. An uncontrolled fusion process is-
+
+[00:55:37] Art Bell:  
+Yeah.
+
+[00:55:37] Michio Kaku:  
+What we find in a hydrogen bomb.
 
 [00:55:39] Art Bell:  
-I know that. That would cure the problem as well.
+Uh-huh.
+
+[00:55:40] Michio Kaku:  
+I know that.
+
+[00:55:40] Art Bell:  
+Well, that would cure the problem as well.
 
 [00:55:41] Michio Kaku:  
 That would cure the problem. I know that because my mentor in high school was Edward Teller, and he even offered me a job designing hydrogen warheads for the United States Pentagon. But that's another story.
@@ -698,7 +710,13 @@ If you listen to the videotape very carefully, okay, they simply say they scoute
 Okay, so for these reasons, then and others, including waste storage, they want to put very close to me out here. I take it that you do not support continued or renewed building of fission plants.
 
 [01:07:49] Michio Kaku:  
-Well, to make a dent in global warming, you would have to increase the number of fission plants by factor of ten. Now we have about 100 right now. Can you imagine 1,000 nuclear power plants? That would make very inviting targets for terrorists, given the fact that security at nuclear power plants is not the best. There have been a number of scandals involving security at nuclear power plants. One nuclear power plant was found to have actually given the answers to the workers for a test that the workers are supposed to have passed. The NRC once put a gun encased in plastic and put in a suitcase so that no one could fire the gun and see how far they could go into a nuclear power plant. They went all the way into the control room with a gun sealed in plastic in a suitcase. Yeah. So I don't trust the security that we have in nuclear power plants, especially if a 747 jumbo jet is coming at you from 5 miles up. There's really not much a nuclear power plant can do. It's a sitting duck basically, and we would have 1,000 of them scattered around the 50 states.
+Well, to make a dent in global warming, you would have to increase the number of fission plants by factor of ten. Now we have about 100 right now. Can you imagine 1,000 nuclear power plants? That would make very inviting targets for terrorists, given the fact that security at nuclear power plants is not the best. There have been a number of scandals involving security at nuclear power plants. One nuclear power plant was found to have actually given the answers to the workers for a test that the workers are supposed to have passed. The NRC once put a gun encased in plastic and put in a suitcase so that no one could fire the gun and see how far they could go into a nuclear power plant. They went all the way into the control room with a gun sealed in plastic in a suitcase.
+
+[01:08:44] Art Bell:  
+Yeah.
+
+[01:08:45] Michio Kaku:  
+So I don't trust the security that we have in nuclear power plants, especially if a 747 jumbo jet is coming at you from 5 miles up. There's really not much a nuclear power plant can do. It's a sitting duck basically, and we would have 1,000 of them scattered around the 50 states.
 
 [01:09:03] Art Bell:  
 Well, based on what you've just said, we already have enough.
@@ -890,7 +908,13 @@ I would have said that the scientific community snickers and laughs at SETI beca
 Well, if I were Paul Allen, I would say, okay, that's fine and well, but make the case that you think they're there.
 
 [01:27:14] Michio Kaku:  
-Well, first, his name would be on it. His name would be in every single newspaper in the world because it was his telescope, radio telescope that found it. Sure. And second of all, most scientists, when they look at the numbers, believe they're out there. There are over 100 billion stars in the Milky Way galaxy, and we've only scanned about 1,000 of them. Get this: we've only scanned in detail about 1,000 stars in 100 billion stars in our own backyard, and there are 100 billion galaxies within the range of our telescopes. So altogether, we even know how many stars there are in the visible universe: 100 billion times 100 billion. That's how many stars there are total in the visible universe, and we've only scanned 1,000 of them. And of course, we're going to snicker at SETI. Of course, we're going to say this is kind of like a useless project because you know there's so many stars to scan, and we've only scanned 1,000 of them, and we might even be scanning in the wrong frequency using wrong methods.
+Well, first, his name would be on it. His name would be in every single newspaper in the world because it was his telescope, radio telescope that found it.
+
+[01:27:23] Art Bell:  
+Sure.
+
+[01:27:23] Michio Kaku:  
+And second of all, most scientists, when they look at the numbers, believe they're out there. There are over 100 billion stars in the Milky Way galaxy, and we've only scanned about 1,000 of them. Get this: we've only scanned in detail about 1,000 stars in 100 billion stars in our own backyard, and there are 100 billion galaxies within the range of our telescopes. So altogether, we even know how many stars there are in the visible universe: 100 billion times 100 billion. That's how many stars there are total in the visible universe, and we've only scanned 1,000 of them. And of course, we're going to snicker at SETI. Of course, we're going to say this is kind of like a useless project because you know there's so many stars to scan, and we've only scanned 1,000 of them, and we might even be scanning in the wrong frequency using wrong methods.
 
 [01:28:17] Art Bell:  
 We might.
@@ -1604,7 +1628,13 @@ They're closing very fast, right?
 All right, David in Mesa, Arizona. Good morning. You're on with Dr. Kaku.
 
 [02:30:16] Caller 12 (David Kagan):  
-Thank you, Mr. Bell. Sure. Wow, what a privilege to speak with you and Dr. Kaku. And my gosh, what a sensationally educational show! I've been so greatly impressed by gosh each and every one of your topics that you and Dr. Kaku have been discussing, including the global energy problem we're all faced with. Now, I wrote a book about power beaming solar energy based via high intensity microwaves to Earth called sunstroke.
+Thank you, Mr. Bell.
+
+[02:30:18] Art Bell:  
+Sure.
+
+[02:30:18] Caller 12 (David Kagan):  
+Wow, what a privilege to speak with you and Dr. Kaku. And my gosh, what a sensationally educational show! I've been so greatly impressed by gosh each and every one of your topics that you and Dr. Kaku have been discussing, including the global energy problem we're all faced with. Now, I wrote a book about power beaming solar energy based via high intensity microwaves to Earth called sunstroke.
 
 [02:30:47] Art Bell:  
 Right, David Kagan.
