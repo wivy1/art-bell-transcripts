@@ -710,16 +710,34 @@ Right.
 And they slide over barrels, very similar to the way a paper wrapper is over a soda straw.
 
 [00:58:09] Art Bell:  
-Okay. Oh. Okay.
+Okay.
 
-[00:58:10] Brian Walker:  
-Okay. There's these four eight-inch diameter barrels. They're 20 feet long, the rocket sits inside the four of these, right? And the carbon fiber sleeves that are attached to the fuel tank ride over these giant tubes,
+[00:58:09] Brian Walker:  
+So-
 
-[00:58:28] Art Bell:  
-So like a straw with one end off, you blow it,
+[00:58:09] Art Bell:  
+Oh. Okay.
+
+[00:58:11] Brian Walker:  
+Okay. There's these four eight-inch diameter barrels. They're 20 feet long, and the rocket sits inside the four of these.
+
+[00:58:20] Art Bell:  
+Right.
+
+[00:58:21] Brian Walker:  
+And the carbon fiber sleeves that are attached to the fuel tank ride over these giant tubes.
+
+[00:58:29] Art Bell:  
+So like a straw with one end off, you-
 
 [00:58:30] Brian Walker:  
-And exactly the same thing. Except I've got four of these around the fuel tank, so it's you know it's going to have the proper. Oh, what's where I'm thinking of? It's going to you know it's going to launch the thing evenly, and what happens at about 50 pounds per square inch of air pressure, which is relatively a small amount of air. It's not high pressure, but there's 200 square inches of surface area in those four tubes, so that right there gives a 10,000-pound kick in the pants, which makes it a lot easier for the rocket motor to over, you know, to add to the-
+Yes.
+
+[00:58:30] Art Bell:  
+Blow it, and-
+
+[00:58:32] Brian Walker:  
+Exactly the same thing. Except I've got four of these around the fuel tank, so it's you know it's going to have the proper. Oh, what's where I'm thinking of? It's going to you know it's going to launch the thing evenly, and what happens at about 50 pounds per square inch of air pressure, which is relatively a small amount of air. It's not high pressure, but there's 200 square inches of surface area in those four tubes, so that right there gives a 10,000-pound kick in the pants, which makes it a lot easier for the rocket motor to over, you know, to add to the-
 
 [00:59:07] Art Bell:  
 How big is your rocket? How tall is your rocket going to be?
@@ -863,10 +881,16 @@ Oh, if I could convert the Empire State Building into a catapult and accelerate 
 Do you remember the motorcycle guy who was going to jump the Grand Canyon?
 
 [01:09:52] Brian Walker:  
-Oh, sure, you know Evel Knievel.
+Oh, sure, Evel, you know, Evel Knievel.
 
-[01:09:54] Art Bell:  
-Evel Knievel, yeah. Somebody designed a rocket motor, I believe, for his cycle.
+[01:09:55] Art Bell:  
+Evel Knievel, yeah.
+
+[01:09:56] Brian Walker:  
+Yeah.
+
+[01:09:57] Art Bell:  
+Somebody designed a rocket motor, I believe, for his cycle.
 
 [01:10:00] Brian Walker:  
 Robert Truax.

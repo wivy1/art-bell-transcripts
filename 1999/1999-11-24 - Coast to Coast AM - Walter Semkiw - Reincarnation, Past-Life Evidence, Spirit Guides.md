@@ -924,7 +924,13 @@ In another life, is that what you mean?
 Yeah, yeah. Oh, yeah. You you definitely a person's level of spiritual awareness. Pretty much, you start off where you left off, and I remember I was a very philosophical metaphysical kind of person before, and basically I'm picking up where I left off before.
 
 [01:17:26] Art Bell:  
-Well, why would a very philosophical metaphysical person become a very hands-on kind of profession like you have, becoming a doctor a physician? Why wouldn't you gravitate toward I don't know being in a seminary or visiting the Dalai Lama or whatever?
+Well, why would a very philosophical metaphysical person become a very hands-on kind of profession like you have, becoming a doctor, a physician? Why?
+
+[01:17:40] Walter Semkiw:  
+Well-
+
+[01:17:40] Art Bell:  
+Why wouldn't you gravitate toward I don't know being in a seminary or visiting the Dalai Lama or whatever?
 
 [01:17:48] Walter Semkiw:  
 Well, I think there's several reasons for it. One, I think that and and another thing that I want to explain again based on this kind of research that I've done and seeing how these karmic connections that I've had have come into my life over time, it's very clear to me that we all have a predestined life path, and in the book I call it your itinerary. And before you're ever born, you plan out what you have to do based on shared karma that you have with people and emotional attachments, as well as goals.
@@ -1351,7 +1357,7 @@ Well, I mean, the it was kind of the illustration of of that I had with my ex-wi
 Right. But you didn't, and the question is, why don't we have that knowledge?
 
 [01:55:22] Walter Semkiw:  
-Well, I guess I what was unclear about that.
+Well, I guess I- What, what was unclear about that?
 
 [01:55:27] Art Bell:  
 Well, what's unclear about it is you didn't know then the karma that you were destined to live out with your ex-wife.

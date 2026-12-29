@@ -257,7 +257,7 @@ All right, hold it right there for a moment. We're going to take a break. So I k
 2016 is the prime year, though it could come as early as August 2015. In the book, I describe the astrological reasons why that would happen. I don't need to go into that here.
 
 [01:01:15] Art Bell:  
-The president of Iran, the president of Iran right now, is saying, "Look, we're open and we don't want or need nuclear weapons or anything like that." Is that so much? baloney.
+Okay, the president of Iran, the president of Iran right now, is saying, "Look, we're open and we don't want or need nuclear weapons or anything like that." Is that so much baloney?
 
 [01:01:33] John Hogue:  
 It's important to understand. There's two countries that have been countries in political identity, even though their names have changed, but they've essentially been around for a very, very long time, longer than America, longer than this new state of Israel.

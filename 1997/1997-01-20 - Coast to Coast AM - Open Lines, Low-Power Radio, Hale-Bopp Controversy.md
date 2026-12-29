@@ -1067,10 +1067,10 @@ Well, that also has not been fully determined.
 Well, I understand, but I felt relieved the other night for some reason.
 
 [01:09:33] Art Bell:  
-Well, that's fine. Whatever reaction. Yeah.
+Well, that's fine. Whatever reaction.
 
-[01:09:36] Caller 14:  
-Number two, I've sent off for my catalog for the time machine.
+[01:09:35] Caller 14:  
+Yeah. Number two, I've sent off for my catalog for the time machine.
 
 [01:09:39] Art Bell:  
 Oh yes.
@@ -1885,7 +1885,19 @@ Chico, California. Well, we're in the same time zone.
 Yeah.
 
 [01:45:47] Art Bell:  
-Nevertheless, later on this morning, why don't you give it a shot and see if you can see what I have for breakfast? There you go. All right. Thank you. Thank you. See you later. Anybody else who wants to do that is welcome to give it a try too. I give out no details regarding my breakfasts. Anybody who can nail it is probably a pretty good remote viewer. I have particularly unusual eating habits, you see, since my sleeping habits are very unusual. So this would be a tough assignment. I'm Art Bell, and this is the American CBC Radio Network.
+Nevertheless, later on this morning, why don't you give it a shot and see if you can see what I have for breakfast?
+
+[01:45:55] Caller 24 (John):  
+There you go.
+
+[01:45:57] Art Bell:  
+All right. Thank you.
+
+[01:45:58] Caller 24 (John):  
+Thank you.
+
+[01:45:59] Art Bell:  
+See you later. Anybody else who wants to do that is welcome to give it a try too. I give out no details regarding my breakfasts. Anybody who can nail it is probably a pretty good remote viewer. I have particularly unusual eating habits, you see, since my sleeping habits are very unusual. So this would be a tough assignment. I'm Art Bell, and this is the American CBC Radio Network.
 
 Okay, back to it we go. Wildcard line, you're on the air. Good morning.
 
@@ -3524,7 +3536,13 @@ Hello, Rose.
 I know you're probably getting tired of this topic, but I wanted to call in about Courtney Brown.
 
 [02:46:33] Art Bell:  
-Okay, well no, that's all right. What I'm doing, Rose, is I'm having open lines because I realize people want to hash this out. Yeah. So I'm going to let it burn itself out.
+Okay, well no, that's all right. What I'm doing, Rose, is I'm having open lines because I realize people want to hash this out. So
+
+[02:46:40] Caller 48 (Rose):  
+Yeah.
+
+[02:46:40] Art Bell:  
+So I'm, I'm going to let it burn itself out.
 
 [02:46:42] Caller 48 (Rose):  
 Right. Well, I've thought about this. I listened to the program when it was on. I listened to the rerun of it. And one of the- I- you know, when this originally happened, when he called in and told about this photo and he sent the copy to you, I was thrilled because I thought finally a scientist has got enough guts to come forward against the community and give out information that they have that everybody else is trying to ignore or explain away.

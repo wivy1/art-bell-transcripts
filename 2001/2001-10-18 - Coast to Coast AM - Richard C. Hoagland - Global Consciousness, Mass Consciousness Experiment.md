@@ -646,7 +646,13 @@ All right, this concludes a part one of experiment two. Part one of experiment t
 Perfect. Absolutely. I was doing, you know, kind of wondering if we had the right model, and I came very close to what you suggested. It's perfect. It's really perfect because the way this works is that normal randomness is what we call entropic. It is random. It is heat. It is thermal. It is noise. And what they have found in these experiments, going back now, I said to '97, is that these little gadgets, when everybody is linked, their model is that it is more coherent. There's less entropy. There is more structure. There is more coherence to the signal. That's what the computers are reading. So, seeing a screen go to one solid color, right, is a perfect model to drive these little guys crazy.
 
 [01:18:33] Art Bell:  
-Yeah. In other words, if you picture the randomness as represented by all the dots, like the TV noise, and then you picture driving that away and converting it to a solid color, you are fighting randomness. Yeah. So that should work, Richard. What do you think we're doing?
+Yeah. In other words, if you picture the randomness as represented by all the dots, like the TV noise, and then you picture driving that away and converting it to a solid color, you are fighting randomness. And-
+
+[01:18:43] Richard C. Hoagland:  
+Yeah.
+
+[01:18:44] Art Bell:  
+So that should work, Richard. What do you think we're doing?
 
 [01:18:51] Richard C. Hoagland:  
 Well, when you started with your experiments, yes, and when you described this little program that you used to play with,
@@ -1062,10 +1068,16 @@ Oh my God.
 Look at how it begins to rise hours before the event.
 
 [01:48:31] Art Bell:  
-Yeah. Let me see. According to this, Richard. Let's see. I'm trying to look at. I'm trying to. Oh, I see. These are times on the bottom, right? Hour Eastern Standard Time. All right.
+Yeah. Let me see. According to this, Richard. Let's see. I'm trying to look at. I'm trying to. Oh, I see. These are times on the bottom, right?
+
+[01:48:44] Richard C. Hoagland:  
+Times on the bottom.
+
+[01:48:44] Art Bell:  
+Hour Eastern Standard Time. All right.
 
 [01:48:45] Richard C. Hoagland:  
-The probability of it being random chance is on the left, on the what is x-axis, the
+And the probability of it being random chance is on the left, on the what is x-axis, the
 
 [01:48:51] Art Bell:  
 Y-axis. Right. Right. Holy crapola! This is astounding, folks. And this is a measurement of the non-randomness, essentially.
@@ -2094,7 +2106,13 @@ Yes.
 And I wanted to ask you how you think that correlates with what happened that day, and what we can do as a collective consciousness to possibly look further into this incident on our own. I understand that we need to also come together as a group and focus together, but I think it's also our responsibility to go out and get this information outside of what the media is telling us.
 
 [02:56:23] Richard C. Hoagland:  
-The thing we cannot allow to happen, because that's what they wanted, was to live in fear. Fear is the great enemy here. It's not bin Laden. It's not these little envelopes running around. It's fear. Sure it is. And I was so proud of Dan, you know, who stood there, you know, with his own assistant, you know, basically attacked, and he looked beyond the horizon. He said, "This is not about this problem. It's about fear in the American psyche." And if we let fear overtake us, as everyone has been saying, they win and they want to win by driving the fear in these windows, and manipulating us like we've been doing with this experiment set tonight.
+The thing we cannot allow to happen, because that's what they wanted, was to live in fear. Fear is the great enemy here. It's not bin Laden. It's not these little envelopes running around. It's fear.
+
+[02:56:37] Art Bell:  
+Fear. Sure it is.
+
+[02:56:38] Richard C. Hoagland:  
+And I was so proud of Dan, you know, who stood there, you know, with his own assistant, you know, basically attacked, and he looked beyond the horizon. He said, "This is not about this problem. It's about fear in the American psyche." And if we let fear overtake us, as everyone has been saying, they win and they want to win by driving the fear in these windows, and manipulating us like we've been doing with this experiment set tonight.
 
 [02:57:09] Caller 6:  
 Kind of like psychic vampires.

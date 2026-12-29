@@ -2570,7 +2570,13 @@ How do you reconcile the fact that many that did see Israel formed as a nation i
 Well, it doesn't say everyone would. It just simply says generation, the generation that.
 
 [02:35:54] Art Bell:  
-Oh, I see. So that's a general reference then to that generation.
+Oh, I see. So that's a general reference then
+
+[02:35:58] Hal Lindsey:  
+Right. It is.
+
+[02:35:58] Art Bell:  
+To that generation.
 
 [02:35:59] Hal Lindsey:  
 Not to every individual, but to the generation in general.
@@ -3452,10 +3458,22 @@ Right, and it all just kind of builds up to that.
 Yes.
 
 [03:15:43] Caller 22 (Dave):  
-So everybody kind of sees that, so it's kind of built into the illusion.
+So everybody kind of sees that, so it's- it kind of fits into the illusion.
 
 [03:15:47] Art Bell:  
-That's it. All right, sir. I'm afraid that was it. Thanks. Take care, Hal. Everybody should know where they can find your books on my website, on `amazon.com`, in bookstores nationwide, and your latest book is?
+That's it. All right, sir.
+
+[03:15:49] Caller 22 (Dave):  
+Thank you.
+
+[03:15:49] Art Bell:  
+I'm afraid that was it. Thanks.
+
+[03:15:51] Caller 22 (Dave):  
+Mm-hmm.
+
+[03:15:52] Art Bell:  
+Take care. Hal, everybody should know where they can find your books on my website, on `amazon.com`, in bookstores nationwide, and your latest book is?
 
 [03:16:03] Hal Lindsey:  
 Planet Earth: The Final Chapter and Facing Millennial Midnight.

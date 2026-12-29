@@ -451,10 +451,10 @@ Sure.
 In the meantime, folks, what Doug is saying is that what we have been getting, since when would you estimate? 1990,
 
 [00:54:08] Doug Ruby:  
-The crop circle started and emerged in probably 1989. In 1990, it really busted loose with over 1,000. Around 1,000 in 1990 and '91. There is a little catch to that in that the English didn't really know how to count these things because every time there was what sort of call an add-on. In other words, maybe another circle would appear the next day or in a week, and then maybe something else would appear, and they might add onto these things for four or five days. And so they would count each add-on as a new crop circle. So the count is really not a definite one. It might have only been let's say there were 400. Okay. Okay.
+The crop circle started and emerged in probably 1989. In 1990, it really busted loose with over 1,000. Around 1,000 in 1990 and '91. There is a little catch to that in that the English didn't really know how to count these things because every time there was what sort of call an add-on. In other words, maybe another circle would appear the next day or in a week, and then maybe something else would appear, and they might add onto these things for four or five days. And so they would count each add-on as a new crop circle. So the count is really not a definite one. It might have only been let's say there were 400. Okay.
 
-[00:54:51] Art Bell:  
-That's a lot.
+[00:54:50] Art Bell:  
+Okay. That's a lot.
 
 [00:54:51] Doug Ruby:  
 This is still an awesome number. Yeah.
@@ -1623,10 +1623,10 @@ I have a few quick questions for Doug. Right before one of the breaks a while ba
 Well, if they weren't polite, we'd be French fries.
 
 [02:43:53] Caller 9:  
-True. Okay.
+True.
 
-[02:43:53] Doug Ruby:  
-I have absolute. I have never had any contact with these beings face to face or anything like that. Okay. I am not being contacted telepathically by these beings. I do receive information. I don't know how it's done, but it's I believe a buzzing in the ear. Okay, especially at night when I'm sleeping. As far as being here, and that's you. And then you're saying, well, you're saying they have to be invited. What I'm saying here is they must have methods to observe some of these things, some of these happenings. I was I believe selected to do this. I would be it would be very favorable for me anything they would like to observe like of this manner. On the other, I don't believe they would sneak around another dimension and look at us like we would look at fish in a fishbowl. You have definitely a good observation.
+[02:43:55] Doug Ruby:  
+Okay. I have absolute- I have never had any contact with these beings face to face or anything like that. Okay. I am not being contacted telepathically by these beings. I do receive information. I don't know how it's done, but it's I believe a buzzing in the ear. Okay, especially at night when I'm sleeping. As far as being here, and that's you. And then you're saying, well, you're saying they have to be invited. What I'm saying here is they must have methods to observe some of these things, some of these happenings. I was I believe selected to do this. I would be it would be very favorable for me anything they would like to observe like of this manner. On the other, I don't believe they would sneak around another dimension and look at us like we would look at fish in a fishbowl. You have definitely a good observation.
 
 [02:44:48] Art Bell:  
 Good observation. Your company has not been involved. You've intentionally not carried this to work with you, except to talk to other pilots. But how about your wife? How's it? How's it gone? Is she? Is she reconciled now? To what you have discovered? Did she have her own aha moment, or is she is still going?

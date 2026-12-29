@@ -2274,7 +2274,19 @@ Well, I'll tell you what it made me think of was when he made that remark about 
 Yeah.
 
 [02:30:59] Caller 31 (Virginia):  
-He said they were religious nuts, and I'll tell you what, it's really something to be concerned about. That's right. I feel like tapping my pen, like Rush Limbaugh. I mean, it just makes you angry that they don't have- we're supposed to have tolerance for everything they want to do, but oh boy, don't have any tolerance for me if if I if I want to even mention what I believe.
+He said they were religious nuts, and I'll tell you what,
+
+[02:31:02] Art Bell:  
+That's right.
+
+[02:31:02] Caller 31 (Virginia):  
+It's really something to be concerned about. I feel like tapping my pen, like Rush Limbaugh. I mean, it just makes you angry
+
+[02:31:11] Art Bell:  
+Mm-hmm.
+
+[02:31:11] Caller 31 (Virginia):  
+That they don't have- we're supposed to have tolerance for everything they want to do, but oh boy, don't have any tolerance for me if if I if I want to even mention what I believe.
 
 [02:31:20] Art Bell:  
 Dear lady, there is no less tolerant group than the liberals. None. They are, they are the closest to fascism. They're closer to fascism on the left than the right ever was.
@@ -3327,7 +3339,13 @@ Yeah, I guess I suppose that's it.
 It's a repetitive message until finally you're saying yes and repeating it.
 
 [03:15:46] Caller 44 (Kevin):  
-It's not, not good, and that, you know, talk radio is really the only outlet that a conservative voice has besides the National Review.
+It's not, not good, and that, you know, talk radio is really the only outlet that a conservative voice has
+
+[03:15:54] Art Bell:  
+Which- which-
+
+[03:15:54] Caller 44 (Kevin):  
+Besides the National Review or something like that.
 
 [03:15:55] Art Bell:  
 That's right. That's right. That's right. That's right. Which is why the president took off on it like a banshee yesterday.

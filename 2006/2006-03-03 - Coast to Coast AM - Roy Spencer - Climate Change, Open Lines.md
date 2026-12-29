@@ -779,10 +779,10 @@ I have no idea what that percentage is, though.
 Well, right, but if he is right, then of course the world is in some degree of fairly serious trouble, and raising his voice to that degree, you said it earlier. You'd probably have done the same thing if you believed as he did or does.
 
 [01:07:12] Roy Spencer:  
-I think I would. I think I would. I would step out there and take the chance like he did. Yes.
+Yeah, I think I would. I think I would. I would step out there and take the chance like he did. Yes.
 
 [01:07:17] Art Bell:  
-Since you're not testifying now before Congress, you really could answer that question here if you wish to.
+Since you're not testifying now before Congress, you really could answer that question here if you wish to. If you -
 
 [01:07:26] Roy Spencer:  
 Well, no, actually I can because now that I've you know given testimony. Now, since I'm a university employee, you know, university people, as you can tell from the news lately, get to say whatever they want to, right?

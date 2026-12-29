@@ -585,10 +585,16 @@ Well, you are now the George Plimpton of banks.
 But I did. I wrote a book called Major in Success.
 
 [00:58:43] Art Bell:  
-Major in Success. Yes. All right. It's about
+Major in Success.
+
+[00:58:44] Patrick Combs:  
+Yes.
+
+[00:58:45] Art Bell:  
+All right. Well-
 
 [00:58:45] Patrick Combs:  
-Success in your career and in your life.
+It's about success in your career and in your life.
 
 [00:58:49] Art Bell:  
 Did any part of your book include a stunt like this?
@@ -2642,7 +2648,13 @@ Louisiana. All right. So, yeah, bypass.
 I think I heard the end of the story yesterday as I was coming in from bed. That I think that James lost his job. James Norman lost his job because of this.
 
 [02:40:33] Art Bell:  
-Because he published that article. Yeah. Well, was he under exclusive contract to Forbes?
+Because he published that article?
+
+[02:40:35] Caller 27:  
+Yeah.
+
+[02:40:35] Art Bell:  
+Well, was he under exclusive contract to Forbes?
 
 [02:40:38] Caller 27:  
 Here's what they told him. I'm not sure, but they told him you can publish it somewhere else, but we can't publish it. But then he said that Forbes went on to publish it. I tried to get hold of the magazine. I don't know when they come out. I don't know. But anyway, the White House. This is what the last I heard yesterday. The White House told him, told Forbes not to publish it, to quash this. They didn't want this out. You know that is a damn shame.

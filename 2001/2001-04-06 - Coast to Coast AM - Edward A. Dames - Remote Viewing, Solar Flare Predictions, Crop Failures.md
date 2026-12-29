@@ -995,13 +995,13 @@ I need that.
 Well, why don't I let you select it, Ed? You do have an email address, don't you?
 
 [01:08:22] Edward A. Dames:  
-You can email. You can find me at remoteviewing. La.
+You can email. You can find me at `remoteviewing.la`.
 
 [01:08:25] Art Bell:  
 Remote? Oh, that's a new one, isn't it?
 
 [01:08:28] Edward A. Dames:  
-It is. Remoteviewing. La. And that'll get you. That'll get you to me. It also will get you to our Mindazzle link.
+It is. `remoteviewing.la`. And that'll get you. That'll get you to me. It also will get you to our Mindazzle link.
 
 [01:08:37] Art Bell:  
 Now wait a minute. That's not an email. That's. Is that a web address or what?
@@ -2090,10 +2090,10 @@ Oh yes.
 And he reminds me, Michael Crichton reminds me in a way of Arthur C. Clarke. These are people who are very structured writers who also plug are plugged into their own unconscious. You know, I've trained a lot of screenplay writers and Hollywood types in entertainment business, and some of the best artists are the ones that plug in to their unconscious, where it just flows, they're in the zone, they don't think about what they're writing, painting, sculpting.
 
 [02:30:13] Art Bell:  
-That's right.
+That's right. That's right.
 
-[02:30:14] Edward A. Dames:  
-That's right. And I think that your some of your best, what we see, the people that we see as the best creators, the Crichtons and the Clarkes, are those type of people. They're naturally remote viewing, but then their imagination takes over. In our business, we teach our students how to recognize when imagination is overlaying the data.
+[02:30:15] Edward A. Dames:  
+And I think that your- some of your best, what we see, the people that we see as the best creators, the Crichtons and the Clarkes, are those type of people. They're naturally remote viewing, but then their imagination takes over. In our business, we teach our students how to recognize when imagination is overlaying the data.
 
 [02:30:34] Art Bell:  
 Right.

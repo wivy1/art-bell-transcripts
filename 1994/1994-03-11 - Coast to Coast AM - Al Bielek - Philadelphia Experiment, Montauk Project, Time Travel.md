@@ -805,7 +805,7 @@ Oh.
 In those days, the institute was the premier think tank of the world, and they did a lot of very, very original research. The project was transferred there in '34, and they continued working on it and built some hardware and with the first initial test in 1936.
 
 [00:56:51] Art Bell:  
-What avenue technically were they following then? Al, they were charged with making an object invisible.
+What avenue technically were they following then, Al? They were charged with making an object invisible, or trying to.
 
 [00:56:58] Al Bielek:  
 The avenue that they were following technically was we're looking at, the whole structure of the matrix of space-time, and can you manipulate an object in terms of its time location, or its time phase in our reality to the point where it fades from sight? That's the basic approach.

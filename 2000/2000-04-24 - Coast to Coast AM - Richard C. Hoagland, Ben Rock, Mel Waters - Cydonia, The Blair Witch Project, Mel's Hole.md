@@ -86,13 +86,19 @@ Yeah, it was actually my wife's property.
 Okay, was it empty property ostensibly?
 
 [00:03:51] Mel Waters:  
-No, we had a some outbuildings on there, a couple of trailers. It was really unimproved land, but while I could, I was living there, and it was really I left the property.
+No, we had a some outbuildings on there, a couple of trailers. It was really unimproved land, but while I could, I was living there,
+
+[00:04:05] Art Bell:  
+Mm-hmm.
+
+[00:04:05] Mel Waters:  
+And it was really- I left the property.
 
 [00:04:07] Art Bell:  
 Okay, so you lived in a trailer on the property?
 
 [00:04:10] Mel Waters:  
-Yeah.
+Yeah. Yeah.
 
 [00:04:10] Art Bell:  
 Okay, and then there were- there was another trailer or two on the property.
@@ -110,7 +116,19 @@ That was my thing. That and actually, I used to spend a lot of time going to Nev
 All right, now the location of this is near Ellensburg.
 
 [00:04:56] Mel Waters:  
-It's on the Manastash Ridge, which is a little bit south of Ellensburg, but it's the prominent mountains surrounding the Ellensburg area. There, Ellensburg is a little town, basically in the center of Washington State, right, right off of I-90,
+It's on the Manastash Ridge, which is a little bit south of Ellensburg, but it's the prominent mountains surrounding the Ellensburg area there.
+
+[00:05:12] Art Bell:  
+Okay.
+
+[00:05:12] Mel Waters:  
+Ellensburg is a little town, basically in the center of Washington State,
+
+[00:05:16] Art Bell:  
+Right.
+
+[00:05:17] Mel Waters:  
+Right off of I-90,
 
 [00:05:18] Art Bell:  
 Right.
@@ -1769,7 +1787,7 @@ It was really amazing. It's I couldn't, you know, I you know, it really created 
 Well, you know, have you tried? This is a key question. Have you tried to go back to the hole or the property where the hole is?
 
 [01:05:58] Mel Waters:  
-No,
+No. No.
 
 [01:05:59] Art Bell:  
 I can't say as I blame you really.

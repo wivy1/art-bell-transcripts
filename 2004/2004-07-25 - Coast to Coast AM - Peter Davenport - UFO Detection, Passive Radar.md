@@ -1442,7 +1442,13 @@ Yes, and ultimately, you're going to need volunteers receiving sites, and they'r
 Yes.
 
 [02:44:34] Art Bell:  
-With some sort of central computer, no doubt in Seattle somewhere. Yep. Okay.
+With some sort of central computer, no doubt in Seattle somewhere.
+
+[02:44:38] Peter Davenport:  
+Yep.
+
+[02:44:39] Art Bell:  
+Okay.
 
 [02:44:40] Peter Davenport:  
 It's not an easy project, but what I anticipate, Art, is that once we get one system done, and I made this point during my talk at MUFON last weekend, once we get one system that is up and running and pretty much bug free, producing other systems is going to be relatively easy. All the person needs is a receiver, an antenna, a computer, access to the Global Positioning System, time synchronization system, and the internet. What I anticipate is that someday we will have a website to which everybody who operates one of these passive systems will feed the results of his system.

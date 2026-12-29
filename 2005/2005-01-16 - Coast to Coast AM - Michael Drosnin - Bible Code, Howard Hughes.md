@@ -493,7 +493,7 @@ Awe and wonder.
 It's certainly the most exciting story I've been involved with as a reporter. I could not ask for more. But it has. You're asking me, really? Doesn't it raise questions about my pre-existing beliefs? Doesn't it challenge what I had previously thought?
 
 [00:54:33] Art Bell:  
-I guess that's-
+I guess that's what I'm asking.
 
 [00:54:34] Michael Drosnin:  
 The answer is, oh yeah, of course. The world turns out to be a far more interesting place than I had previously known. Okay.
@@ -1349,13 +1349,13 @@ Everything about him was like that. There was always a method in his madness. Th
 Exactly.
 
 [02:02:19] Michael Drosnin:  
-Even at the extreme. No matter how lunatic, what he was doing was he was doing it with incredible precision of a trained engineer.
+Even at the extreme, even at the, at the, at the- No matter how lunatic what he was doing was, he was doing it with incredible precision of a trained engineer.
 
 [02:02:35] Art Bell:  
 Well, yeah, it sounded absolutely lucid.
 
-[02:02:37] Michael Drosnin:  
-With this incredible craftiness, this absolute insight to the dark side of human nature. He knew exactly how to get his way. He always succeeded. Always.
+[02:02:35] Michael Drosnin:  
+With this iron will, with this, this incredible craftiness, this absolute insight to the dark side of human nature. He knew exactly how to get his way. He always succeeded. Always.
 
 [02:02:54] Art Bell:  
 By the way, do we know? Does anybody know how much money Howard Hughes had?
@@ -1673,7 +1673,7 @@ Incredible undoing of the government that he had triggered. Absolutely unaware o
 How could a man?
 
 [02:24:09] Michael Drosnin:  
-One day -
+Till one day -
 
 [02:24:09] Art Bell:  
 How could a man so manipulative and aware of government turn his back on what's happening?
@@ -1750,8 +1750,8 @@ Yes, I do.
 [02:27:01] Art Bell:  
 Now you mentioned early in the program that you were in Los Angeles.
 
-[02:27:06] Michael Drosnin:  
-I believe it will happen.
+[02:27:04] Michael Drosnin:  
+In fact, I believe it will happen.
 
 [02:27:08] Art Bell:  
 Oh, really?
@@ -1856,7 +1856,13 @@ He once killed a man, but accidentally. When he was young, and possibly drunk, h
 My God.
 
 [02:37:18] Michael Drosnin:  
-It's quite clear that he did not intentionally kill the man, and Hughes, as I said, he did not hate; he feared.
+It's quite clear that he did not intentionally kill the man.
+
+[02:37:23] Art Bell:  
+Uh-huh.
+
+[02:37:26] Michael Drosnin:  
+And Hughes, as I said, he did not hate; he feared.
 
 [02:37:33] Art Bell:  
 He feared.

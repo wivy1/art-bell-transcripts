@@ -281,7 +281,16 @@ All right, so let us not spend a lot of time talking about something that isn't 
 The only reason I'm talking about is because you have to understand the politics and the policy and the culture of all these different conflicting entities, which have very specific but very.
 
 [00:19:02] Art Bell:  
-All right, to be clear, Charles, are you saying then that this is the path they've decided to go down? Thank you so much. The shale is that accurate at the highest levels?
+All right, to be clear, Charles, are you saying then that this is the path they've decided to go down?
+
+[00:19:09] Charles Ostman:  
+Thank you so much.
+
+[00:19:09] Art Bell:  
+The shale, the shale. Is that, is that accurate at the highest levels?
+
+[00:19:12] Charles Ostman:  
+That’s their path.
 
 [00:19:14] Charles Ostman:  
 I talked to their top guy. He's their top PhD spokesperson, MIT graduate, physics, etc. Guy named Dan Paul. You know, a very smart guy, very polished, very smooth.
@@ -395,7 +404,13 @@ Do you think that our current infrastructure, meaning gazillions of gas stations
 I think that's where we want to be going as an interim measure, and I think that believe me, I've seen right down near State of Nevada. I've actually seen physically; I've seen it. Sort of like a hydrogen fuel system looks just like a gas pump, only it has a certain kind of hose and a nozzle, et cetera, that adapted for delivering hydrogen. I see no reason, and you know, and if you talk to other folks like British Petroleum, they have a very different view, by the way, than Chevron. As an example, they are actually doing this. That's what they want to do. That's their plan. They visualize a scenario where you'll drive up to your BP station, wherever they are, and you'll have just like they have now. They have three grades of gasoline and diesel. Well, you'll find your gasoline, diesel, and a hydrogen hose.
 
 [00:28:22] Art Bell:  
-All right, I'll tell you what. Let's leave oil for a moment. The focus tonight really was supposed to be AI. I know. I'm interested in AI. So, if you would please, you know, we just sort of touched on it. You said, well, you know, there were these programs that were sort of pseudo AI, but obviously they're not. And so, my question to you is, how close are we getting to that moment when we actually have artificial intelligence? I guess that means, does that mean awareness of self?
+All right, I'll tell you what. Let's leave oil for a moment. The focus tonight really was supposed to be AI.
+
+[00:28:29] Charles Ostman:  
+I know. I'm so sorry.
+
+[00:28:29] Art Bell:  
+And I'm awfully interested in AI. So, if you would please, you know, we just sort of touched on it. You said, well, you know, there were these programs that were sort of pseudo AI, but obviously they're not. And so, my question to you is, how close are we getting to that moment when we actually have artificial intelligence? I guess that means, does that mean awareness of self?
 
 [00:28:54] Charles Ostman:  
 That means artificial life, not artificial intelligence.
@@ -896,7 +911,13 @@ Well, in fact, we are at a point right now where there wouldn't be anything to p
 Please.
 
 [01:00:59] Charles Shults III:  
-Much smaller than the rat in Tokyo. They have a robot roach. They wire directly into the antenna of the roach. Yeah. Implant electrodes in it, and the roach can be driven around just like a robot. And it can carry a little video camera or a microphone.
+Much smaller than the rat in Tokyo. They have a robot roach. They wire directly into the antenna of the roach.
+
+[01:01:06] Art Bell:  
+Yes.
+
+[01:01:06] Charles Shults III:  
+They implant electrodes in it, and the roach can be driven around just like a robot. And it can carry a little video camera or a microphone.
 
 [01:01:15] Art Bell:  
 Nothing. Nothing there for the covert world, huh?

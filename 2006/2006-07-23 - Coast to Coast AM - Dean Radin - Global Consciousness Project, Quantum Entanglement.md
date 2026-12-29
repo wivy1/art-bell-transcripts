@@ -342,7 +342,7 @@ Oh, that's a very good analogy.
 And so, if a wave of attention comes along and pushes this entire ocean of consciousness, that's what we're detecting, in our - in the eggs. The EGG, by the way, stands for ElectroGaiaGram, and it's a little play on the term electroencephalogram. So just as you put electrodes on somebody's head to make an electroencephalogram, in this case we put electrodes on Gaia's head, meaning the Earth, and we create an ElectroGaiaGram. That's where the word EGG came from.
 
 [00:49:58] Art Bell:  
-All right. So and again, you mentioned that these are shielded very carefully against any external electromagnetic influence of any sort, and that's understandable. But that also means that whatever is affecting these eggs is either beyond infrequency or affect electromagnetism.
+All right. So and again, you mentioned that these are shielded very carefully against any external electromagnetic influence of any sort, and that's understandable. But that also means that whatever is affecting these eggs is either beyond, in frequency or effect, electromagnetism.
 
 [00:50:21] Dean Radin:  
 Well, it actually goes beyond simple electromagnetic shielding because there are other things that can affect random output. For example, component aging could affect it. Temperature could affect it. Possibly proximity of a person. All kinds of things. So we need to rule that out as well. And the way that we rule out what might be called mundane environmental effects is by putting on the output of the raw random stream. We put a logical XOR. This is an exclusive or logic gate, and that is so the raw output is matched against a series of alternating zeros and ones through this logic sequence, and what this does is it removes any mundane drift in the output. So the way to think of an egg, a better way to think of the egg is it's a black box which is designed in such a way that the output will be as theoretically perfect randomness. That's the way that we these things are devised, and the disadvantage of this kind of design is that it then becomes very difficult to know what's happening in terms of the physics. We don't really know what's happening in terms of the physics of the device, of what's being pushed around to make it not random, but the advantage of it is that we know that whatever is going on is not a normal physical influence. It's got to be something else.
@@ -487,7 +487,7 @@ They that is what I'm talking about. And honest to God, I don't know what I'm ta
 Yeah, yeah, it is. It actually - it'll make your brain hurt if you try to really understand this stuff in detail. And it's one of the curious things about quantum mechanics in general that most of the founders of quantum mechanics and Richard Feynman, the Nobel laureate, kept saying over and over again. Here's what the mathematics says. This is what we can test in the lab, and entanglement is a very real thing. But if you try to understand it in common sense terms, you will fail. It doesn't make sense, and it's not common sense. It's way beyond common sense. And yet, the state of the art is advancing so quickly that it's being used already for secure communication, and people are well downstream in creating quantum computers using entanglement. So -
 
 [01:08:26] Art Bell:  
-There's a good question. Would it actually be secure communication if you found a practical way to use entanglement for communication? Would it really be? Would it really be secure?
+Would it - there's a good question. Would it actually be secure communication if you found a practical way to use entanglement for communication? Would it really be? Would it really be secure?
 
 [01:08:39] Dean Radin:  
 It would. It would be as secure as anything we know how to make, because I mean, quantum cryptography is based on this general notion that essentially there is no key. The only person that could hold the other side of the key, which would break the code, is the other entangled photon, say.
@@ -741,7 +741,13 @@ Wow.
 We're dealing with such a significant increase in computing power from the equivalent of a desktop quantum computer that everyone sees that as the obvious goal in mind. And actually, it is because of the interest in creating such a computer that advancements in entanglement research have advanced so quickly as well. And -
 
 [01:30:26] Art Bell:  
-I'm sorry. I'm a real fan of Google, Dean. You can damn near get anything answered you want in the world on Google. Right. But a quantum computer. One of the things a quantum computer might be able to do - correct me if I'm wrong - is to look elsewhere for answers to questions. And by that I mean, look into time or even into another dimension for the answer to a question, or is that too far out in left field?
+All right. I'm sorry. I'm a real fan of Google, Dean. You can damn near get anything answered you want in the world on Google.
+
+[01:30:34] Dean Radin:  
+Right.
+
+[01:30:35] Art Bell:  
+But a quantum computer. One of the things a quantum computer might be able to do - correct me if I'm wrong - is to look elsewhere for answers to questions. And by that I mean, look into time or even into another dimension for the answer to a question, or is that too far out in left field?
 
 [01:30:56] Dean Radin:  
 I don't know about another dimension, but possibility of looking through space and time. I mean, from you know, from a conventional point of view, I don't think you're going to get anybody working on quantum computers to admit that. But I do work in that field, and since quantum mechanics is not limited by space and time in the usual ways, I think it is conceivable that a quantum computer might be possible to build that is able to look through time. 
@@ -866,7 +872,13 @@ That's right, isn't it? Almost the ultimate goal of science, one would think, to
 I'm not sure I'd put it in that way. I would say more that the goal of science is to increase our knowledge about who and what we are and the world that we live in.
 
 [01:45:41] Art Bell:  
-Yes, but that path inevitably leads, for example, a very good example is looking at the instant of creation. If we look and discern what that instant of creation really was, we probably either underscore everybody's faith or, you know, push some holes in it.
+Yes, but that path inevitably leads, for example, a very good example is looking at the instant of creation.
+
+[01:45:48] Dean Radin:  
+Mm-hmm.
+
+[01:45:49] Art Bell:  
+If we look and discern what that instant of creation really was, we probably either underscore everybody's faith or, you know, push some holes in it.
 
 [01:46:02] Dean Radin:  
 I think it would actually support people's faith because there certainly are there some very well trained scientists, including physicists, who are also extremely religious and they have a very strong faith. And their faith is bolstered by what they learn in physics because they would marvel at the amazing complexity and order that appears in the world. So I have plenty of science scientists who are colleagues and friends who are very religious, and they don't see any incompatibility between their faith and what science is learning.
@@ -931,7 +943,19 @@ So I simply targeted him on future technologies that did this. A future technolo
 All right, that would require not only a discerning receiver to activate a switch. It would also require perhaps some kind of amplification device, or what we would think of as a transmitter, to aid the brain in transmitting a stronger signal. Yes?
 
 [01:52:21] Dean Radin:  
-Not so much on the brain side; it's more on the receiving side. The detector itself takes advantage of quantum properties and ways of manipulating the results of quantum events in slightly new ways.
+Not so much on the brain side.
+
+[01:52:23] Art Bell:  
+Okay.
+
+[01:52:23] Dean Radin:  
+It's more on the receiving side.
+
+[01:52:26] Art Bell:  
+Uh-huh.
+
+[01:52:27] Dean Radin:  
+The detector itself takes advantage of quantum properties and ways of manipulating the results of quantum events in slightly new ways. So -
 
 [01:52:42] Art Bell:  
 All right. Question: Would the receiver, Doctor Radin, be tuned to the transmitter or the human brain simply by some prior association?

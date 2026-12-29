@@ -859,19 +859,31 @@ Beautiful.
 Yeah. Right. Nobody's coming at me with a needle. They're going to get a knuckle sandwich.
 
 [01:06:06] Caller 12 (Jay):  
-Exactly. Yeah. Yeah. Yeah. I think I listened to a little piece of that show. Wasn't that that lady that? she's that one with hubcaps and telephone poles and all kinds of different inanimate objects or something like that. Huh? She's the one with the universe.
+Exactly. Yeah. Yeah. Yeah. I think I listened to a little piece of that show. Wasn't that that lady that- she's at one with hubcaps and telephone poles and all kinds of different inanimate objects or something like that?
+
+[01:06:19] Art Bell:  
+Huh?
+
+[01:06:20] Caller 12 (Jay):  
+She's at one with the universe.
 
 [01:06:21] Art Bell:  
 Oh yes, yes.
 
 [01:06:22] Caller 12 (Jay):  
-She's the one with wood and.
+She's at one with wood and-
 
 [01:06:23] Art Bell:  
-Oh, that's right.
+Oh, that's right. Yes. Mm-hmm.
 
 [01:06:24] Caller 12 (Jay):  
-Yes. And metal and hubcaps and knows what other objects, but yeah, yeah, she was she's kind of weird. But anyway, it's kind of pretty much relating to that and the Quickening, which I really I really believe in, and I want you know our audience out there to keep their minds open. You know, I don't know if this is going to shock them. They pretty much might think this already, but I really believe in this quickening, and I think you know when it's going to reach a climax, things are going to get really pretty bad, right, worldwide, and I seriously think that at that time, there's going to be massive. Like right now, we're being bombarded with UFO, crop circles, you know, the shows, cartoons, animations, you know, newscasts, whatever. But I'm pretty sure it's going to get to a point when things worldwide get so bad, we're going to be pretty much like the. You had a caller, I guess a few callers back. He said we're kind of being prepped. I kind of believe that in a sense to where, when it gets to a point when we're in the brink of destruction, we're going to be introduced to some aliens from another world.
+And metal and hubcaps and knows what other objects, but-
+
+[01:06:28] Art Bell:  
+Yeah.
+
+[01:06:29] Caller 12 (Jay):  
+Yeah, she was she's kind of weird. But anyway, it's kind of pretty much relating to that and the Quickening, which I really I really believe in, and I want you know our audience out there to keep their minds open. You know, I don't know if this is going to shock them. They pretty much might think this already, but I really believe in this quickening, and I think you know when it's going to reach a climax, things are going to get really pretty bad, right, worldwide, and I seriously think that at that time, there's going to be massive. Like right now, we're being bombarded with UFO, crop circles, you know, the shows, cartoons, animations, you know, newscasts, whatever. But I'm pretty sure it's going to get to a point when things worldwide get so bad, we're going to be pretty much like the. You had a caller, I guess a few callers back. He said we're kind of being prepped. I kind of believe that in a sense to where, when it gets to a point when we're in the brink of destruction, we're going to be introduced to some aliens from another world.
 
 [01:07:39] Art Bell:  
 That would be the "Eve of Destruction," sir. Barry somebody or another, wasn't it? I thought that would be good bumper music, good apocalyptic genre bumper music. Now, "Dear Art, if you had a dream about dying in an air crash, and you remembered some details like the flight number, destination, so forth, then sometime later you were to take a flight, and those details were the same, would you take the flight?" Not only no, but hell no. Would it matter if you had the dream once or many times? No. No, it wouldn't. If I had a dream about an airplane crash, and in the dream I had dreamed the flight number, and I was going to the airport for whatever reason, and there was that flight number, would I get on the airplane? Are you out of your mind? Of course not. Would I cast off the dream as just a coincidence? No. Entirely too much coincidence for me. They interviewed one of the CEOs yesterday who was due to get on the airplane with Ron Brown, only he didn't. At the last minute, he canceled. And his comments were, I think, as most people would comment at that in that situation, he said, "You know, for some reason, God has decided to spare me, and I need to reflect on what that reason is and act accordingly." That was a message for me, and he said, "I need to decipher that message and figure out what it means." And I guess I would feel the same way. But again, with respect to your question, if I had a dream about a certain flight number, saw it going down, would I get on? Not only no, but hell no. There is always another flight, folks. East of the Rockies, you're on the air. Hi.
@@ -2484,7 +2496,13 @@ Well, yes, you are.
 Oh,
 
 [02:39:49] Art Bell:  
-I bet you are. No, no, no. I know you are.
+I bet you are.
+
+[02:39:50] Caller 30 (Brad):  
+No, no, no.
+
+[02:39:50] Art Bell:  
+I know you are.
 
 [02:39:52] Caller 30 (Brad):  
 No,

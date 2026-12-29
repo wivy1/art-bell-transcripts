@@ -1180,10 +1180,16 @@ Yes.
 Well, there is a lot of that. I don't know how much weight to give it, but it's an interesting thought. All right. So there you have one. What else did you want to get in?
 
 [01:56:05] Nicole Sebastian:  
-Oh yeah, connecting with deceased loved-
+Oh yeah, connecting with deceased loved ones.
 
 [01:56:07] Art Bell:  
-With loved ones. Yes. Now let's before we get to that, let's talk about eternal souls. Now, I would like to understand, and I understand that you believe in the eternal soul. Obviously, however, I'm not as sure. I do have some doubts, frankly, that there may be another side. I think there is. I hope there is. But I'm the kind of person who really demands proof. Now, so far tonight, with all the things we've talked about with regard to dreams, we're pretty much talking about a living human brain perceiving these things or going through these things. Now, we're going to talk about after death. So it's kind of a whole new category. How do you all know that there really is another side?
+With loved ones.
+
+[01:56:08] Nicole Sebastian:  
+In the-
+
+[01:56:08] Art Bell:  
+Yes. Now let's before we get to that, let's talk about eternal souls. Now, I would like to understand, and I understand that you believe in the eternal soul. Obviously, however, I'm not as sure. I do have some doubts, frankly, that there may be another side. I think there is. I hope there is. But I'm the kind of person who really demands proof. Now, so far tonight, with all the things we've talked about with regard to dreams, we're pretty much talking about a living human brain perceiving these things or going through these things. Now, we're going to talk about after death. So it's kind of a whole new category. How do you all know that there really is another side?
 
 [01:57:10] Nicole Sebastian:  
 Michael Lynn?
@@ -1879,7 +1885,13 @@ I just wanted to get your guest's perception on dream I had. You talked earlier 
 The next day in my dream, I head over to his house. I'm going down his driveway, going there to borrow a tool, and I see him and a friend of his, which was a very large man. They're standing at the trunk of his car, looking in. And as I go up, I notice it's my cousin's girlfriend. She's dead. They just killed her, and you know I'm just scared out of my wits in the dream. But I try to play it cool. I'm like, you know, telling him, oh, you know, she deserved what she got. And the whole time I'm telling myself, you know, just play it cool. Play it cool. Get out of here. And then you can call the cops. He asks me to go grab a knife out of the front seat of his car, and I do. And as soon as I turn around, I'm faced with him has a pistol pointed at me, and he says, "You shouldn't have came over here." He shoots me twice in the stomach, and I just like instantly go into shock. It felt so real. I could feel the adrenaline. Everything's in slow motion. And I tell myself, the only way you're getting out of this alive is attack him, get that gun from him. So I rush him. You know, he's about three paces away from me. I reach to grab for the pistol, and pop shoots it and hits me right in the head. And everything in slow mo, I see myself falling to the ground in slow motion, and everything just fades to black. And I'm telling myself, "Oh my gosh, oh my gosh, this is it. I'm dead. Oh my gosh, this is death. I can't believe this is happening." And everything goes dark and it's just complete darkness and silence for a couple of seconds. As soon as I ask myself, coming to terms with realization, I just died, and I ask myself, "Okay, what's next?" At that point, I wake up.
 
 [02:55:54] Art Bell:  
-Well, it's reassuring that you ask yourself what's next. Yeah. Other than that, that's a terrible, terrible dream. Absolutely awful. Let's see what they have to say about it, folks.
+Well, it's reassuring that you ask yourself what's next.
+
+[02:55:58] Caller 14 (Josh):  
+Yeah.
+
+[02:55:59] Art Bell:  
+Other than that, that's a terrible, terrible dream. Absolutely awful. Let's see what they have to say about it, folks.
 
 [02:56:06] Michael Sebastian:  
 Sometimes this would be my take on that if it were my dream. Sometimes in the dream state, we work through things so that we don't have to do them out here, in our daily reality. In other words, we do them on another plane, such as the astral plane, where there's a lot of violence and darkness, which is probably where that dream came from. And we actually go through it in there, so we don't have to go through it out here. So it's a blessing in disguise.

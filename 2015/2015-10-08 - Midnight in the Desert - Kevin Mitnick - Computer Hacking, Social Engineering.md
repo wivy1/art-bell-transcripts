@@ -1376,16 +1376,22 @@ Okay.
 But I can't resist. Could there ever be a fire sale?
 
 [01:26:12] Kevin Mitnick:  
-Could there ever be one? I doubt it. I know what movie you're talking about. You're talking about Die Hard,
+Could there ever be one? I doubt it. I know what movie you're talking about.
+
+[01:26:17] Art Bell:  
+Yes.
+
+[01:26:17] Kevin Mitnick:  
+You're talking about Die Hard, right?
 
 [01:26:18] Art Bell:  
-Right? Well,
+Yeah. Well-
 
 [01:26:19] Kevin Mitnick:  
-Yeah,
+Yeah, yeah. Die Hard or-
 
-[01:26:20] Art Bell:  
-Yeah. Die Hard. Actually, no, it was a later one. But the point is, a fire sale. Let's explain it. Fire sale. Everything must go, right? And so in this case, we're talking about a foreign power or a domestic agent of some kind disabling everything, and that means street lights, power, water, communications, you name it. Disabling, you know, just attacking everything. A fire sale.
+[01:26:21] Art Bell:  
+Actually, no, it was a later one. But the point is, a fire sale. Let's explain it. Fire sale. Everything must go, right? And so in this case, we're talking about a foreign power or a domestic agent of some kind disabling everything, and that means street lights, power, water, communications, you name it. Disabling, you know, just attacking everything. A fire sale.
 
 [01:26:53] Kevin Mitnick:  
 I know what you're saying. I think it's far fetched because you'd have to the attackers would have to compromise such a great deal of a number of systems and remain undetected. Now, mind you, remember when I in the back in the '80s and '90s when I compromised a lot of the telephone companies around the United States.

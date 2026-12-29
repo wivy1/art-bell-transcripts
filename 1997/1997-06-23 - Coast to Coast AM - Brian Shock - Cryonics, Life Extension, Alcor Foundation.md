@@ -86,7 +86,13 @@ Right. With cryonic temperatures, 320 degrees minus 320 degrees Fahrenheit, is t
 No, it's not really a consideration. The reason you get freezer burn is because there is some, oh, I guess you'd say, chemical activity going on in temperatures as high as you would find in your home freezer, there are things happening. There is oxidation. There is some decay and degeneration. Basically, what's happening in freezer burn is something similar to what would happen if you just left meat out at room temperature, except it just happens more slowly. Once you take the temperature down much further, though, it'll happen so slowly that you won't see it for centuries.
 
 [00:15:28] Art Bell:  
-Centuries. Well, the way things are going right now, genetically and in every other way, one could begin to imagine that some of those people you have frozen might not have to wait more than a few decades at best. Is that reasonable?
+Centuries. Well, the way things are going right now, genetically and in every other way,
+
+[00:15:36] Brian Shock:  
+Mm-hmm.
+
+[00:15:36] Art Bell:  
+One could begin to imagine that some of those people you have frozen might not have to wait more than a few decades at best. Is that reasonable?
 
 [00:15:49] Brian Shock:  
 Well, there are a number of opinions about that among our members and experts and so on. I'd like to think it's not unreasonable. Usually, we guess between 50 and 150 years, and I'm really starting to lean towards the lesser number right now.

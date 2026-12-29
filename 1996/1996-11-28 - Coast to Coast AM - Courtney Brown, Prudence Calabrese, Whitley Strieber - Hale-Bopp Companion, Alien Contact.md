@@ -77,13 +77,13 @@ That's right.
 Who has taken roughly, Doctor, how many images of Hale-Bopp and its companion?
 
 [00:11:34] Courtney Brown:  
-Well, he shared with us a number of rolls of film of these images, of which the we found five to be really spectacular and internet quality, that type of stuff.
+Well, he shared with us a number of rolls of film of these images, of which the- we found, we found five to be really spectacular and internet quality, that type of stuff.
 
 [00:11:49] Art Bell:  
-Okay, this is not a amateur.
+Okay, this is not a amateur. This is-
 
 [00:11:53] Courtney Brown:  
-This is a guy who is fully the best of the best, not only a professional, but someone with an international reputation, who has worked with the best teams on the most serious of projects. And Prudence will actually be talking more about a little bit about his background. We are not identifying the university, nor are we identifying the person, because, quite honestly, that person wanted the weekend, and perhaps some more days to consult with his family, and his colleagues, with about the implications of talking about this subject, because literally of what happens in our society, our society just goes bonkers, and it's a very serious professional decision to come forward with this information.
+No. This is a guy who is fully the best of the best, not only a professional, but someone with an international reputation, who has worked with the best teams on the most serious of projects. And Prudence will actually be talking more about a little bit about his background. We are not identifying the university, nor are we identifying the person, because, quite honestly, that person wanted the weekend, and perhaps some more days to consult with his family, and his colleagues, with about the implications of talking about this subject, because literally of what happens in our society, our society just goes bonkers, and it's a very serious professional decision to come forward with this information.
 
 [00:12:41] Art Bell:  
 It's a career decision.
@@ -779,7 +779,10 @@ I do not know, and I wish I did myself because that is just some fascinating inf
 Do you know whether the astronomer is privy to this information?
 
 [01:10:24] Prudence Calabrese:  
-Yes, he does know what this information
+Yes, he does know what this information is.
+
+[01:10:26] Art Bell:  
+He does.
 
 [01:10:33] Art Bell:  
 All right, Prudence. Is there anything that I'm missing in terms of what I should be asking you?
@@ -956,7 +959,13 @@ That is correct.
 And I'm curious what kind of personal machinations you went through, machinations you went through before you decided to go public.
 
 [01:25:36] Prudence Calabrese:  
-I, well, I talked with Dr. Brown and with Whitley at length about all this, and with my family because it is information that that is just not typical, and most people, I think, would be afraid to come out, which is why this astronomer is taking his time.
+I, well, I talked with Dr. Brown and with Whitley at length about all this, and with my family because it is information that that is just not typical, and most people,
+
+[01:25:53] Art Bell:  
+Not typical.
+
+[01:25:55] Prudence Calabrese:  
+I think, would be afraid to come out, which is why this astronomer is taking his time.
 
 [01:26:00] Art Bell:  
 How did your family advise you?

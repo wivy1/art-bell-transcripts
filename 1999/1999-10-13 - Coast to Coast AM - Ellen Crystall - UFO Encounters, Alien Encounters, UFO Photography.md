@@ -316,7 +316,13 @@ Yeah, something.
 Right.
 
 [00:33:38] Caller 2:  
-Yeah. All right. Okay, enjoy you much, Art. Still listening and passing the word around. Many do listen to you here in La Crosse.
+Yeah.
+
+[00:33:39] Art Bell:  
+All right.
+
+[00:33:40] Caller 2:  
+Okay, enjoy you much, Art. Still listening and passing the word around. Many do listen to you here in La Crosse.
 
 [00:33:45] Art Bell:  
 La Crosse, Wisconsin.
@@ -957,7 +963,7 @@ Describe at least one your best photograph to me. Describe it.
 Well, best, you know, is all in the eye of the beholder.
 
 [01:09:32] Art Bell:  
-I know. Well, right now we're depending on you as the beholder as well as the photography.
+I know. Well, right now we're depending on you as the beholder as well as the photographer.
 
 [01:09:36] Ellen Crystall:  
 Okay. All right. Well, I'll describe the two alien photographs.
@@ -3846,7 +3852,13 @@ Right.
 And I was also trying to get in the Monroe Institute during that same week. And while I was, anyway, I had stopped by the Monroe and got myself in into the class there, but I had a week to kill before the class started, so I drove on up to Pine Bush, and I met a bunch of people out there. And there were some I didn't see anything myself, but there was some really strange stuff that. Well, I know that had happened. I met a gentleman that was the head of the abduction support group there in Pine Bush, and one evening we went back to his house and he had taken some photographs and they were absolutely amazing. There was a one photograph of a I don't know how to explain it, but there was a kind of like a on the main road where a lot of the sightings were. There was a area that was probably three or four hundred yards in length that had been taken. The gravel had been taken out of it, and there was a tree line above that. The back about maybe 200 yards back was a tree line, right? And he had a photograph of I don't know how to explain this. It was if you could imagine a door that was probably two or three hundred yards thick. It was merely a rectangle, and it was the outline of it would be very similar to looking at a door just floating above the tree line back along that gravel pit.
 
 [04:06:46] Art Bell:  
-Oh wow! It was kind of like a portal.
+Oh wow!
+
+[04:06:48] Caller 17 (Joe):  
+I mean, it was-
+
+[04:06:48] Art Bell:  
+Kind of like a portal.
 
 [04:06:50] Caller 17 (Joe):  
 Yeah, yeah, it was kind of like a portal. It's just amazing. The other thing is you were talking about.
@@ -4319,7 +4331,19 @@ And what was your real question?
 About the over the bow shots, and you're talking about satellites being knocked out by shots over the sun. I can't recall exactly the wording you used. Just the extreme heat, you know, like licking the earth, kind of.
 
 [04:33:46] Art Bell:  
-Oh, Ed Dames' kill shot and the over the bow shot. Thank you. In what you call, yeah, okay. What about it?
+Oh, Ed Dames' kill shot.
+
+[04:33:49] Caller 22 (Jan):  
+Thank you.
+
+[04:33:49] Art Bell:  
+And the over the bow shot.
+
+[04:33:50] Caller 22 (Jan):  
+Thank you.
+
+[04:33:51] Art Bell:  
+Is what you call- yeah, okay. What about it?
 
 [04:33:52] Caller 22 (Jan):  
 What is the over the bow shot exactly? I never could get that answer.

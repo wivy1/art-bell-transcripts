@@ -1378,7 +1378,13 @@ Have you been off planet?
 Yes. Oh, yeah. I mean, I describe it in my book, and like I said, there's no limitations. You can go up into space if you want, like Shirley MacLaine did in her movie at the end of her movie, Out on a Limb.
 
 [01:47:57] Art Bell:  
-I remember. I recall it. Yes, I recall that. I recall the what do you call it? That long stringy thing, the silver cord. Yes.
+I remember. I recall it. Yes, I recall that. I recall the what do you call it? That long stringy thing.
+
+[01:48:06] Albert Taylor:  
+The silver cord?
+
+[01:48:07] Art Bell:  
+The silver cord, yes.
 
 [01:48:08] Albert Taylor:  
 Some people experience the silver cord, and some people don't. But I do have a theory about what the silver cord is.
@@ -1759,10 +1765,10 @@ Okay. Appreciate it.
 Mm-hmm.
 
 [02:19:42] Art Bell:  
-All right. What about? You said it is an altered state of consciousness. What about sensory deprivation? What can you tell me about that? Anything?
+All right. What about? You said it is an altered state of consciousness. What about sensory deprivation? What can you tell me about that? Anything? Is it-
 
-[02:19:52] Albert Taylor:  
-Is it? Meaning, like, chambers?
+[02:19:53] Albert Taylor:  
+Meaning, like, chambers?
 
 [02:19:54] Art Bell:  
 That's right.
@@ -2029,10 +2035,7 @@ California.
 California. All right.
 
 [02:43:15] Caller 6:  
-Yeah.
-
-[02:43:16] Caller 6:  
-Art, first regarding your wife, I read in a journal several years ago that that type of asthma can be cured or helped with hypnosis. If you find a licensed hypnotist, she maybe they could maybe help your wife's allergies.
+Yeah. Art, first regarding your wife, I read in a journal several years ago that that type of asthma can be cured or helped with hypnosis. If you find a licensed hypnotist, she maybe they could maybe help your wife's allergies.
 
 [02:43:33] Art Bell:  
 That's another altered state, isn't it?

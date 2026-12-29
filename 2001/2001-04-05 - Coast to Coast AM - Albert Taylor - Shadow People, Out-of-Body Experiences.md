@@ -342,7 +342,13 @@ Wait a minute, calling your name?
 Yes. That terrified me so much when I was five years old. I can't, I it's almost I can remember it to this day, 40 years later.
 
 [00:22:03] Art Bell:  
-Yeah, that would be terrifying because, and I hate to bring it up already, this shadow people thing. But even last hour, we were kind of talking about that a little bit, and one possibility of the shadow people is, you know, Mister Death coming to get you, right? And if something in a dark, shrouded, hooded, black, indecipherable figure comes and sort of raises a hand to you, beckoning. Albert, a bony pointed finger. That's right, bony, Albert, And then you remember what Grandma said.
+Yeah, that would be terrifying because, and I hate to bring it up already, this shadow people thing. But even last hour, we were kind of talking about that a little bit, and one possibility of the shadow people is, you know, Mister Death coming to get you, right? And if something in a dark, shrouded, hooded, black, indecipherable figure comes and sort of raises a hand to you, beckoning. Albert.
+
+[00:22:32] Albert Taylor:  
+A bony pointed, pointed finger.
+
+[00:22:33] Art Bell:  
+Al- a bony- that's right, bony. Albert. Albert. And then you remember what Grandma said.
 
 [00:22:40] Albert Taylor:  
 I'd fly away.
@@ -1002,10 +1008,16 @@ It was- it scared the hell out of me to do that.
 Does it still scare you?
 
 [01:00:18] Caller 3 (Brenna):  
-No, it hasn't happened since then. I finally- when I finally really did wake up, I went and turned on every light in the house and splashed water in my face.
+No, it hasn't happened since then. I finally- when I finally really did wake up, I went and turned on every light in the house and splashed water in my face and-
 
 [01:00:24] Albert Taylor:  
-And you sound like me. Oh yeah, I went running through my house, turning on all the lights too.
+You sound like me.
+
+[01:00:25] Caller 3 (Brenna):  
+And all- all that.
+
+[01:00:27] Albert Taylor:  
+I went running through my house, turning on all the lights too.
 
 [01:00:30] Caller 3 (Brenna):  
 What I think happened is I may have been laying in a strange position that was cutting off my air.
@@ -1494,10 +1506,16 @@ Well, I mean, protection is- what are we talking about?
 Like privacy?
 
 [01:29:14] Albert Taylor:  
-No one's injuring you.
+No one's injuring you. I mean,
 
 [01:29:16] Art Bell:  
-I mean, no, no, no, voyeurism. Yeah, yeah, yeah. Sure. Why not? Privacy is what I said.
+No, no, no.
+
+[01:29:16] Albert Taylor:  
+Voyeurism?
+
+[01:29:17] Art Bell:  
+Yeah, yeah, yeah. Sure. Why not? Privacy is what I said.
 
 [01:29:21] Albert Taylor:  
 There's nothing you can do regarding that. If someone means to come and visit you, they're going to come. There's nothing you can do about that.
@@ -2205,7 +2223,13 @@ I'm going to be washing it.
 Oh.
 
 [01:57:32] Caller 11:  
-Don't worry about it. Let's go brighter on that. I tell you what. You know, I actually I used to live near Vegas, and actually I used to live there. Oh my God. I was born there and lived there more- most of the part of my life, and was raised with the. They taught me when I was younger that bombs used to explode in Nevada and the things that were really going on in Area 51. And I was raised with that. And my, actually my stepfather used to help build Nellis Air Force Base, and I was there when the marshmallow factory and everything blew up. I experienced all of that.
+Don't worry about it. Let's go brighter on that. I tell you what. You know, I actually I used to live near Vegas, and actually I used to live there.
+
+[01:57:39] Art Bell:  
+Oh my God.
+
+[01:57:40] Caller 11:  
+I was born there and lived there more- most of the part of my life, and was raised with the. They taught me when I was younger that bombs used to explode in Nevada and the things that were really going on in Area 51. And I was raised with that. And my, actually my stepfather used to help build Nellis Air Force Base, and I was there when the marshmallow factory and everything blew up. I experienced all of that.
 
 [01:58:06] Art Bell:  
 Boy, the next thing you're going to tell me is your silver unguided missile is cruising the streets of Pahrump every day.

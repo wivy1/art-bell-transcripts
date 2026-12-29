@@ -464,7 +464,13 @@ So nothing. I mean, nothing really incredibly hot.
 Well, there is one thing actually. You know how they're bringing Mir down?
 
 [00:33:17] Art Bell:  
-Ah, oh yes. Hopefully, in the ocean.
+Ah, oh yeah, yes.
+
+[00:33:18] Caller 6:  
+Out of orbit?
+
+[00:33:19] Art Bell:  
+Hopefully, in the ocean.
 
 [00:33:21] Caller 6:  
 Yeah. Well, it's apparently not too far away from our mainland.

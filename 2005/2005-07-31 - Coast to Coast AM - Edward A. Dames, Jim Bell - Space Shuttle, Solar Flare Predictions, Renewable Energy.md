@@ -69,10 +69,16 @@ You did.
 A 9-plus. That turned out to be an 8.7. I said it would be in March. It was March 28th. I had the exact latitude, but the longitude was off, and it was off about 0.3 in a Richter scale. That's kind of like the degree of error that all experts have. Even the pros at NASA got the tile problem wrong, and they tried their best. So all experts or knowledgeable people have that little error rate, but it's small in the case of expertise.
 
 [00:13:51] Art Bell:  
-All right. Now they're talking about adding an extra day now to the shuttle, but even with that Ed, they're still I think, going to come down two days before the official start of the meteor shower. Yes.
+All right. Now they're talking about adding an extra day now to the shuttle, but even with that Ed, they're still I think, going to come down two days before the official start of the meteor shower. Yes?
 
 [00:14:05] Edward A. Dames:  
-The shower peaks on my birthday, August 11th, 12th, and it starts it begins though a couple of days before that every year. So we've got it's so close on it temporarily and approximately to what we've been seeing as the harbinger event
+The shower peaks on my birthday, August 11th, 12th, and it-
+
+[00:14:11] Art Bell:  
+Oh.
+
+[00:14:11] Edward A. Dames:  
+It starts, it begins though a couple of days before that every year. So we've got it's so close on it temporarily and approximately to what we've been seeing as the harbinger event
 
 [00:14:27] Art Bell:  
 Yes.
@@ -581,10 +587,16 @@ Sorry, all this didn't mean anything. We're doomed.
 No, I know, I know. But there's, I mean, they're actually in as our society because I talk with a lot of young people, and most of them are pretty pessimistic, you know. And there's -
 
 [00:45:24] Art Bell:  
-Well, they've got some cause, Jim. Yeah.
+Well, they've got some cause, Jim.
 
 [00:45:26] Jim Bell:  
-Yeah, and, but you know, well, as long as we're kicking and breathing, and we can communicate with each other, and you know, there's, I think there's still hope. And the human family has done amazing things when it understood what you know what was necessary and how we had to get together and pull together.
+Yeah, yeah.
+
+[00:45:26] Art Bell:  
+Yeah.
+
+[00:45:26] Jim Bell:  
+And, but you know, well, as long as we're kicking and breathing, and we can communicate with each other, and you know, there's, I think there's still hope. And the human family has done amazing things when it understood what you know what was necessary and how we had to get together and pull together.
 
 [00:45:42] Art Bell:  
 Well, all right, there is a really good question, all by itself, and that is, if it's not too late, are we in fact waking up en masse to the fact that it will? Gee, either could be or might be too late, or we better do. In other words, how awake are we right now?

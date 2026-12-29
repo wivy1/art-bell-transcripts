@@ -1543,7 +1543,13 @@ Now that's not a bad name. I'll put that one down. Quark.
 Simply because it's a shooting particle.
 
 [01:38:24] Art Bell:  
-Shooting particle. Yeah, I'm afraid of what's going to happen when this cat. Now, see, this cat's going to be laid low for a little while because it has been modified. Ah. So when it gets home, it's not going to be feeling at the top of its game. But after it begins to regain its health, its wildness is no doubt going to come out, and how it's going to interact with these two very domesticated, fighting fur balls that I've got now, we'll see.
+Shooting particle. Yeah, I'm afraid of what's going to happen when this cat. Now, see, this cat's going to be laid low for a little while because it has been modified.
+
+[01:38:37] Caller 24:  
+Uh-huh.
+
+[01:38:37] Art Bell:  
+Ah. So when it gets home, it's not going to be feeling at the top of its game. But after it begins to regain its health, its wildness is no doubt going to come out, and how it's going to interact with these two very domesticated, fighting fur balls that I've got now, we'll see.
 
 [01:38:53] Caller 24:  
 Well, mine were feral and quickly domesticated, but they're very smart.
@@ -2054,7 +2060,13 @@ Hello.
 Hello.
 
 [02:02:16] Caller 33 (Richard):  
-This is Richard from Portland. How you doing? And I got an idea for name for your cat.
+This is Richard from Portland.
+
+[02:02:17] Art Bell:  
+How you doing?
+
+[02:02:18] Caller 33 (Richard):  
+And I got an idea for a name for your cat.
 
 [02:02:20] Art Bell:  
 Okay.
@@ -3029,10 +3041,22 @@ Yes. And you should have a game called What If, and have people call in and say,
 Do a whole What If night?
 
 [02:44:32] Caller 44 (Dean):  
-Yeah, or a little section or whatever. You know.
+Yeah, or
+
+[02:44:33] Art Bell:  
+I like it.
+
+[02:44:33] Caller 44 (Dean):  
+A little section or whatever. You know.
 
 [02:44:34] Art Bell:  
-I know. Hey, I like it. Great. I like.
+I know. Hey, I like it.
+
+[02:44:36] Caller 44 (Dean):  
+Great.
+
+[02:44:36] Art Bell:  
+I like.
 
 [02:44:36] Caller 44 (Dean):  
 Oh, and a name.

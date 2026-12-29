@@ -89,13 +89,25 @@ See, I start out with the easy.
 What the yeah, with the easy, the profoundly easy. Well, the soul that I have found out is exactly what you think you are not. You think that you are your body, but really the consciousness that occupies your body is that soul. That consciousness that occupies the body is timeless. Now, part of the consciousness that you have now while in the body has to do with the body, and so you have animal instincts, a lot of fears, and things like that that come along comes along with being a human in physical form. But when you leave the body, all you have is pure consciousness and pure understanding. And what you become is kind of an observer to reality. So you don't, you no longer have the emotional ties or hurt or pain or disappointments that you have while you're in the physical body. The soul is something that evolves through many, many lifetimes and or expressions, as some people would say. And I think the soul is something that is evolving into becoming what I'd like to call a co-creator with God. So we all, and the soul is not something you have in your pocket like you know spare change or something like that. We are the soul. A lot of people believe that we have a soul, but in truth, we are it. Us thinking, us consciousness, us being able to visualize, imagine, all of that, even laugh. That is the soul, pure consciousness.
 
 [00:26:32] Art Bell:  
-Okay. At the bottom of the hour, we were. I was saying that. Actually, you sound just like Dannion. Yeah. When you're talking about this,
+Okay. At the bottom of the hour, we were. I was saying that. Actually, you sound just like Dannion.
+
+[00:26:38] Albert Taylor:  
+Yeah.
+
+[00:26:39] Art Bell:  
+When you're talking about this,
 
 [00:26:41] Albert Taylor:  
 I'll take that as a compliment.
 
 [00:26:43] Art Bell:  
-Absolutely. He's a good friend of mine. Wish him well. He's going through a rough time.
+Absolutely.
+
+[00:26:44] Albert Taylor:  
+He's a good friend of mine.
+
+[00:26:46] Art Bell:  
+Wish him well. He's going through a rough time.
 
 [00:26:49] Albert Taylor:  
 Definitely, I'll wait.
@@ -765,16 +777,52 @@ True. Yes, that is definitely an avenue.
 Have you traveled to other planets?
 
 [01:15:13] Albert Taylor:  
-I have been as far as the moon. The moon. Yes, I have been as far as the moon. I have not traveled beyond that, even though I could. But I do know people who have gone to the stars.
+I have been as far as the moon.
+
+[01:15:16] Art Bell:  
+The moon?
+
+[01:15:17] Albert Taylor:  
+Yes, I have been as far as the moon. I have not traveled beyond that, even though I could. But I do know people who have gone to the stars.
 
 [01:15:26] Art Bell:  
-I remember Shirley MacLaine's "Out on a Limb" book, then movie. Mm-hmm. And she traveled to, I believe, to the moon.
+I remember Shirley MacLaine's "Out on a Limb"
+
+[01:15:29] Albert Taylor:  
+Mm-hmm.
+
+[01:15:30] Art Bell:  
+book and then movie.
+
+[01:15:30] Albert Taylor:  
+Mm-hmm.
+
+[01:15:31] Art Bell:  
+And she traveled to, I believe, to the moon.
 
 [01:15:35] Albert Taylor:  
 Yes, I think a little beyond. Yeah.
 
 [01:15:37] Art Bell:  
-Yeah, and there was a touch between her and her body, ever so thin. This long plasma silver cord, yeah. Right. Is that was that also your experience?
+Yeah, and there was a touch between her and her body, ever so thin.
+
+[01:15:44] Albert Taylor:  
+Mm-hmm.
+
+[01:15:44] Art Bell:  
+This long plasma-
+
+[01:15:45] Albert Taylor:  
+Silver cord.
+
+[01:15:46] Art Bell:  
+Silver cord, yeah.
+
+[01:15:47] Albert Taylor:  
+Right.
+
+[01:15:49] Art Bell:  
+Is that- was that also your experience?
 
 [01:15:52] Albert Taylor:  
 Well, the silver cord is something that has baffled me for a while because in a lot of metaphysical or let's say esoteric teachings, they talk about the silver cord. But I have looked for mine. I mean, extensively looked around, flipped around, whatever, and I have not been able to locate one. Plus, the silver cord is alleged to be attached to from the physical body to the astral body.

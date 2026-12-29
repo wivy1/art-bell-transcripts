@@ -278,10 +278,10 @@ You bet. Thank you very much for the call. East of the Rockies, you're on the ai
 Hi, Art. This is Jim from Maryland.
 
 [00:33:22] Art Bell:  
-Hello, Jim. How you doing?
+Hello, Jim.
 
 [00:33:23] Caller 5 (Jim):  
-I talked to you a while ago, but remember the aircraft carrier, the UFO.
+How you doing? I talked to you a while ago, but remember the aircraft carrier, the UFO.
 
 [00:33:28] Art Bell:  
 Oh, I do. Yes.
@@ -1424,7 +1424,13 @@ I was about to say that I have heard of this blue flash before, and in every tim
 Okay.
 
 [01:18:32] Art Bell:  
-Okay. For real. I mean, people have gone into buildings in elevators. There have been blue flashes. The elevator opens, and they're in a different century. Yeah.
+Okay. For real. I mean, people have gone into buildings in elevators. There have been blue flashes. The elevator opens, and they're in a different century.
+
+[01:18:42] Caller 23 (Tim):  
+Yeah.
+
+[01:18:42] Art Bell:  
+Yeah.
 
 [01:18:43] Caller 23 (Tim):  
 Nothing like that. Nothing. It was just.

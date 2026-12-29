@@ -1718,7 +1718,7 @@ Yes, sir.
 Extinguish that sucker.
 
 [03:02:47] Caller 7:  
-I'm sorry. I've been trying to call you for about
+I'm sorry. I've been trying to call you for about two hours.
 
 [03:02:49] Art Bell:  
 No. I know. I understand.

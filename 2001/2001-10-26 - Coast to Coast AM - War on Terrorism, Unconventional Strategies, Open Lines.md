@@ -628,7 +628,13 @@ Well, it's it may be out of the box. I think one of the things we need to start 
 But how will that end the war? The idea is to come up with an out of the box idea that will help us win the war, sir.
 
 [00:35:55] Caller 9 (Tom):  
-Well, I heard the caller earlier say about nuke 'em. Okay, here, and I think what we need to do is look at more survival.
+Well, I heard the caller earlier say about nuke 'em all. Okay, and there-
+
+[00:35:59] Art Bell:  
+Yeah.
+
+[00:36:00] Caller 9 (Tom):  
+And I think what we need to do is look at more survival.
 
 [00:36:02] Art Bell:  
 Okay, but how does that help us? That's good for defense, but how does that help us win the war?
@@ -1060,10 +1066,10 @@ And check that there are no Taliban's in there or Osama's not there. You get the
 Yes.
 
 [00:56:07] Caller 16:  
-Then you take American troops just in North Afghanistan. Don't bother with the rest of it yet. Then you take troops, and you get all the men together. Somehow in-
+Then you take American troops just in North Afghanistan. Don't bother with the rest of it yet. Then you take troops, and you get all the men together. Somehow-
 
 [00:56:19] Art Bell:  
-Northern Afghanistan.
+In northern Afghanistan?
 
 [00:56:20] Caller 16:  
 In northern Afghanistan.
@@ -2032,7 +2038,13 @@ Actually, I'm ringing because that last lady had just mentioned that you hadn't 
 I do. Yes.
 
 [01:38:24] Caller 28:  
-Oh, you had him on probably a year and a half or more ago, and when he was on, I don't know if you realize, Art, but he actually did predict that the White House was going to be bombed, and he said it would miss. And you said, "Oh my God, that can't be true." And you know, he was telling me that all the psychics and everybody over there keep saying nobody's predicted any of this would have happened. And I just thought I'd ring him. My dad had.
+Oh, you had him on probably a year and a half or more ago.
+
+[01:38:28] Art Bell:  
+Uh-huh.
+
+[01:38:28] Caller 28:  
+And when he was on, I don't know if you realize, Art, but he actually did predict that the White House was going to be bombed, and he said it would miss. And you said, "Oh my God, that can't be true." And you know, he was telling me that all the psychics and everybody over there keep saying nobody's predicted any of this would have happened. And I just thought I'd ring him. My dad had.
 
 [01:38:47] Art Bell:  
 Yeah, the White House, though, of course, was not bombed. Now, did he?
@@ -2548,7 +2560,7 @@ How you doing? Listen, you remember that movie, The Dirty Dozen, with Lee Marvin
 I've seen it many times.
 
 [01:57:12] Caller 34 (Richard):  
-Okay, you know they were in prison, military prison, but they had a chance to redeem themselves.
+Yeah, okay, you know they were in prison, military prison, but they had a chance to redeem themselves.
 
 [01:57:17] Art Bell:  
 Yes.
@@ -3772,7 +3784,13 @@ Yes.
 Yes. It'd have to be a Tuesday. This Monday night football. Where are you calling from, sir?
 
 [02:48:02] Caller 52:  
-Richmond, Virginia. Okay. Yes. One of my ideas.
+Richmond, Virginia.
+
+[02:48:03] Art Bell:  
+Okay.
+
+[02:48:05] Caller 52:  
+Yes, I, uh, one of my ideas-
 
 [02:48:08] Art Bell:  
 Yes.

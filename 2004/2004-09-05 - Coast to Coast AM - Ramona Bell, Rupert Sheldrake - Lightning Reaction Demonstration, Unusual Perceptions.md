@@ -649,7 +649,19 @@ Positive results.
 Well, professor, how do they know?
 
 [01:11:28] Rupert Sheldrake:  
-Well, I think that how the dogs know is an example of telepathy, and the reason I say that is because we've tested all the ordinary things like routines. Is it just a routine time? No, because we've had people come home at non-routine times, at randomly chosen times. I page them on a pager at randomly chosen times to go home. Is it hearing or smelling the person? Well, no, because we have them at least 5 miles away.
+Well, I think that how the dogs know is an example of telepathy, and the reason I say that is because we've tested all the ordinary things like routines. Is it just a routine time? No, because we've had people come home at non-routine times, at randomly chosen times.
+
+[01:11:48] Art Bell:  
+Yes.
+
+[01:11:48] Rupert Sheldrake:  
+I page them on a pager
+
+[01:11:50] Art Bell:  
+Yes.
+
+[01:11:50] Rupert Sheldrake:  
+at randomly chosen times to go home. Is it hearing or smelling the person? Well, no, because we have them at least 5 miles away.
 
 [01:11:57] Art Bell:  
 Sure.
@@ -832,7 +844,7 @@ It sure would. All right, Professor. Hold on. Perhaps somebody in California wil
 Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell,
 
 [01:28:45] Art Bell:  
-Living on the edge of a dream. Indeed, that would be us in the nighttime. But you know, so many times what we talk about here on the air today's fantasy or almost science fiction absolutely becomes tomorrow's reality. And tonight with Rupert Sheldrake, this is one of those things. Would you? A character named Vassil, writing from Carbondale, Colorado, says, "Hey, Art. Military soldiers are taught that when you're taking out - that's in quotes - taking out a sentry, as you sneak up on him, you must direct your attention away from the sentry, like on your feet, or turn your head to the side, or the enemy will sense you." Soldiers know about this, Rupert.
+Living on the edge of a dream. Indeed, that would be us in the nighttime. But you know, so many times what we talk about here on the air today's fantasy or almost science fiction absolutely becomes tomorrow's reality. And tonight with Rupert Sheldrake, this is one of those things. A character named Vassil, writing from Carbondale, Colorado, says, "Hey, Art. Military soldiers are taught that when you're taking out - that's in quotes - taking out a sentry, as you sneak up on him, you must direct your attention away from the sentry, like on your feet, or turn your head to the side, or the enemy will sense you." Soldiers know about this, Rupert.
 
 [01:29:53] Rupert Sheldrake:  
 Oh, yes, they definitely do. I mean, this is... the British military, too, have similar guidelines, and you know, if you're creeping up in our special armed services, the SAS, they tell them just the same. And I've interviewed a whole lot of security guards, detectives, surveillance personnel, people whose job it is to watch others, and they all know about this. And of course, it's big in the Japanese and the Chinese martial arts. They have training procedures where you can train yourself to become more sensitive to being looked at from behind.

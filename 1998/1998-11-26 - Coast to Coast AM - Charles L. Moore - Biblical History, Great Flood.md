@@ -673,10 +673,22 @@ That they should not have made. I agree with you. I saw that.
 Yeah. Oh, you know, it shouldn't have been a tie, maybe in the first place.
 
 [00:36:11] Art Bell:  
-I know, but you can't say it's cool because that's karma, and you know that's why. No.
+I know, but you can't say it's cool because that's karma, and-
+
+[00:36:15] Caller 7:  
+Oh, no.
+
+[00:36:16] Art Bell:  
+You know that's why. No.
 
 [00:36:17] Caller 7:  
-No, there was some quite a few bad calls.
+No, there was some-
+
+[00:36:19] Art Bell:  
+They have-
+
+[00:36:19] Caller 7:  
+Quite a few bad calls there.
 
 [00:36:20] Art Bell:  
 They have got to bring back instant replay.

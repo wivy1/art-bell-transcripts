@@ -368,7 +368,13 @@ Yes. Hello. From Shenzhen, China.
 Yes.
 
 [00:39:35] Art Bell:  
-Oh my. Welcome. Welcome to the program.
+Oh my. Welcome.
+
+[00:39:37] Caller 6 (Yang):  
+Oh.
+
+[00:39:37] Art Bell:  
+Welcome to the program.
 
 [00:39:38] Caller 6 (Yang):  
 Yeah, I learned this from a friend of mine in Sacramento.

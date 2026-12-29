@@ -827,7 +827,13 @@ Well, you know, a few more than they used to be. There's about.
 How about if I call them EDs, extra dimensionals?
 
 [00:54:06] Caller 1 (Steve):  
-Yeah, but see, if you could grill one of them, let's say you had a best case scenario, you had them hypnotized, so it's pentothal, reverse speech, everything, and you got everything out of them. Yeah. You would never find out who was giving them the orders. It's not me, by the way, because they're getting programmed from a planet in this timeline in space.
+Yeah, but see, if you could grill one of them, let's say you had a best case scenario, you had them hypnotized, sodium pentothal, reverse speech, everything, and you got everything out of them.
+
+[00:54:18] Art Bell:  
+Yeah.
+
+[00:54:18] Caller 1 (Steve):  
+You would never find out who was giving them the orders. It's not me, by the way, because they're getting programmed from a planet in this timeline in space.
 
 [00:54:33] Art Bell:  
 Why are you revealing all of this now?

@@ -196,7 +196,13 @@ Here's a single sentence from the article that summarizes it: "It was given to f
 Well, if you are going to hand somebody a rock and say it's from the moon, you probably wouldn't substitute petrified wood.
 
 [00:46:01] Stephen Rorke:  
-You probably wouldn't. Yeah, I have every inkling that these astronauts believed they were handing this moon rock. But that's just another one of these little bits of information that strain the credulity of the story. That you know, oh, there is just nothing to it. These are wild eyed crazies who question the Apollo record.
+You probably wouldn't. Yeah, I have every inkling that these astronauts believed they were handing this moon rock. But that's just another one of these little bits of information that strain the credulity of the story that, you know-
+
+[00:46:19] Art Bell:  
+Yeah.
+
+[00:46:19] Stephen Rorke:  
+Oh, there's just nothing to it. These are wild eyed crazies who question the Apollo record.
 
 [00:46:28] Art Bell:  
 Well, that is interesting. Either it's a hoax, or there's petrified wood on the moon, or it was replaced. Now, all right. What else do we know? While we're on the subject of the rocks, what do we know about the rocks? How much difference do you know is there between Earth rocks and moon rocks?

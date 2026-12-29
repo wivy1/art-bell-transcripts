@@ -545,7 +545,7 @@ She was in an altered state of some kind.
 Yes, and this has been reported by— in fact, I have again one of my categories is the time problem, so I won't really address it right yet. But there are different kinds of problems that seem to impinge on this one main one of just not being seen. It's quite fascinating. Quite fascinating.
 
 [00:54:55] Art Bell:  
-Well, do you think that it's possible that her that that she actually put herself into a state where she virtually was in some way gone from this reality?
+Well, do you think that it's possible that her that that she actually put herself into a state where she virtually was in some way gone from this reality, or -
 
 [00:55:10] Donna Good Higbee:  
 Well, I think she was there. Now, I do think that she changed her vibrational frequency, her aura, her frequency, and I'll get into, I'll lay that out for the listeners. It's taken me a number of years to come to the point I'm at, and I'm sure I'm not there yet. I have a long ways to go, but the place where I'm at now, I've kind of laid out a progression of what I think is happening, and just kind of what has brought us there, and whether or not we really are still here or vibrating at a higher frequency and in another place or where we are, and I'd like to kind of get that when I can, maybe after a break where I have a span of time to really lay it out.
@@ -776,7 +776,7 @@ In an encounter, you mean?
 In an encounter, or an abduction, or anything like that-just a sighting.
 
 [01:17:52] Donna Good Higbee:  
-I can't say I can find a correlation, honestly. No, a lot of most of these folks-if you talked UFO to them-they'd probably go, "What?"
+I can't say I can find a correlation, honestly. No, a lot of most of these folks-if you talked UFO to them-they'd probably go, "What? Are you kidding?"
 
 [01:18:04] Art Bell:  
 Well, no, no, no, no, no. I'm not saying UFO. I'm just saying non-human entities. A lot of the
@@ -2069,16 +2069,10 @@ What's the working title?
 I think it'll just be S- I mean, HSII Experiences and Theory.
 
 [02:46:59] Art Bell:  
-Ah, well, you need to really catch it.
+Ah, well, you need a really catchy -
 
 [02:47:02] Donna Good Higbee:  
-That's all I am at the moment. I have a ways to go yet.
-
-[02:47:05] Art Bell:  
-By you know, by all regards, but-
-
-[02:47:08] Donna Good Higbee:  
-Yeah, I'll get some kind of a good title to it. That's just my little title right now that I'm storing my notes in.
+That's all I am at the moment. I have a ways to go yet by, you know, by all regards, but yeah, I'll get some kind of a good title to it. That's just my little title right now that I'm storing my notes in.
 
 [02:47:14] Art Bell:  
 Something like gone. I don't know. You know something. How have you actually begun work on the book?

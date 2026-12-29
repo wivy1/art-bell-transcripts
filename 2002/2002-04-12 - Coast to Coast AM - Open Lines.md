@@ -218,10 +218,10 @@ If they name it Jamal, we'll find out. You know, that'll be the antichrist.
 Yes. Well, we shall see.
 
 [00:30:59] Caller 3:  
-Yeah.
+Yeah, and so I-
 
 [00:31:00] Art Bell:  
-So wouldn't it be- what would the right word be? I guess it would be kind of karmic if the antichrist were the first clone. You know. In other words, he appears not from God's hand or from science's hand, but from you know our hand collectively.
+And wouldn't it be- what would the right word be? I guess it would be kind of karmic if the antichrist were the first clone. You know. In other words, he appears not from God's hand or from science's hand, but from you know our hand collectively.
 
 [00:31:18] Caller 3:  
 Exactly, and that's like yeah, that's the only way I think he's come about. You know, is from man and a science in a way. You know, and I don't know. We'll see what happens.
@@ -1841,13 +1841,19 @@ Hey, we're listening to you. Ah, 970 WFLA.
 Oh, in Florida.
 
 [01:26:03] Caller 15 (Jim):  
-Yes.
+Tampa.
 
 [01:26:03] Art Bell:  
-Uh huh. Beautiful place.
+Yes. Uh huh.
 
-[01:26:05] Caller 15 (Jim):  
-It certainly is. Indeed. This happened to me and one of my backups. I'm formerly law enforcement.
+[01:26:04] Caller 15 (Jim):  
+Beautiful place.
+
+[01:26:05] Art Bell:  
+It certainly is.
+
+[01:26:06] Caller 15 (Jim):  
+Indeed. This happened to me and one of my backups. I'm formerly law enforcement.
 
 [01:26:14] Art Bell:  
 Ah, formerly a cop.
@@ -2606,10 +2612,10 @@ You sound like you could build a bomb.
 There are people wondering why I have it. It's one of those.
 
 [01:55:16] Art Bell:  
-Could you? Well, straight out. Could you build an atomic bomb
+Could you? Well, straight out. Could you build an atomic bomb?
 
 [01:55:22] Caller 18 (Bill):  
-On my lunch hour? Actually,
+On my lunch hour, actually.
 
 [01:55:24] Art Bell:  
 Really?
@@ -2914,8 +2920,8 @@ Well, the voice said, spoke to me, and in clear English, just said, "A death ang
 [02:15:53] Art Bell:  
 Oh, yeah. Well, now the second time that'd be even. I mean, you could always put the first time off to a bit of undigested something or another, right?
 
-[02:15:59] Caller 25 (Jimmy):  
-Right.
+[02:15:58] Caller 25 (Jimmy):  
+Right. Right.
 
 [02:15:59] Art Bell:  
 But the second time around,

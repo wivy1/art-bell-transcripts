@@ -20,10 +20,16 @@ That would be us. It's exactly correct, and that gets to immediately in my mind 
 Don't don't the rats end up killing them each other?
 
 [00:06:23] Whitley Strieber:  
-Killing each other and themselves. That's correct.
+Killing each other and themselves. That's correct. That's where it - where it is.
 
 [00:06:25] Art Bell:  
-And where it oh, and themselves, huh? And themselves. That's pretty key. Right. So they don't just reduce the population to a manageable point. They end up killing and then and then committing suicide.
+And thems- oh, and themselves, huh? And themselves. That's pretty key.
+
+[00:06:29] Whitley Strieber:  
+Right. And we have -
+
+[00:06:31] Art Bell:  
+So they don't, they don't just reduce the population to a manageable point. They end up killing and then and then committing suicide.
 
 [00:06:39] Whitley Strieber:  
 Well, it's variable. It depends on the colony and the particular study, and the way it was done, and the degree to which the overpopulation was allowed to continue, is just how badly they die back. They also become impotent. They become sexually interested in their own sex. A lot of things happen to them as they get more and more trapped in this kind of a situation. And we need to think about this because one of the things that happened is happening to us now is a lot of people are getting what is essentially a death wish. I refer, of course, to the rapture, the idea that they would be raptured away, as I say in my journal, by a heartless mythical Jesus that self-deluded people have conjured out of their own ignorance and greed, and that's what it is. It is self-delusion. It stems from the rapture stems from the work of two people, John Nelson Darby and Cyrus Scofield, who was a disciple of his. Who
@@ -913,7 +919,13 @@ Well, their relationship is also something that one doesn't have to speculate ab
 Mm-hmm.
 
 [01:25:44] John Lash:  
-And life on Earth as we know it, life in the biosphere where we live, depends on observing boundaries. You know, if ants go out of their boundaries and we get ants in our clothes and ants in our food, we have problems. But if ants stay in their proper boundaries, they are our friends.
+And life on Earth as we know it, life in the biosphere where we live, depends on observing boundaries. You know, if ants go out of their boundaries and we get ants in our clothes and ants in our food, we have problems.
+
+[01:25:57] Art Bell:  
+That's right.
+
+[01:25:57] John Lash:  
+But if ants stay in their proper boundaries, they are our friends.
 
 [01:26:01] Art Bell:  
 Right.
@@ -1879,16 +1891,16 @@ Yeah. God did not create the Archons; who did? It was according to the Gnostic s
 Yes. Well, when I said the devil's in the details early on in this, I would think a lot of Christians would be going, "Yes, yes, yes, yes." But when you get down to the details, they're going to be going, "Huh? Well, now, wait a minute. Hold on. Well, no."
 
 [02:39:41] John Lash:  
-They're going to be going, "No, very, very strongly." Yes, and that's not due to my interpretation of Gnosticism. It's a fact that Gnosticism contains a great many points which are frontal challenges to Christian beliefs. This is a fact.
+They're going to be going, "No, very, very strongly." Yes, and that's not due to my interpretation of Gnosticism. It's a fact that Gnosticism contains a great many points which are frontal challenges to Christian beliefs.
+
+[02:39:55] Art Bell:  
+Clearly.
+
+[02:39:55] John Lash:  
+This is a fact.
 
 [02:39:56] Art Bell:  
-Clearly, yes. First-time caller line, you're on the air with John Lash in Belgium.
-
-[02:40:00] Caller 7:  
-Hi.
-
-[02:40:02] Art Bell:  
-Hello.
+Clearly, yes. First-time caller line, you're on the air with John Lash in Belgium. Hi. Hello.
 
 [02:40:03] Caller 7:  
 Hello.
@@ -2116,7 +2128,13 @@ And I'm sorry, when again, please?
 It's coming out in the fall, in October.
 
 [02:53:50] Art Bell:  
-In the fall, so watch for it in all the usual places, right, folks?
+In the fall.
+
+[02:53:51] John Lash:  
+Yeah.
+
+[02:53:51] Art Bell:  
+So watch for it in all the usual places, right, folks?
 
 [02:53:54] John Lash:  
 That's right.

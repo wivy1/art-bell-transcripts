@@ -764,7 +764,13 @@ And so if you have good, legit material you'd like to have the doctor review, po
 Well, it's not. I mean, I'm not alone in being able to review what comes in there, you know. But I do want to hear people's reactions to this conversation.
 
 [01:26:37] Art Bell:  
-Oh, you'll get that. Doctor, thank you. Thank you. And hopefully in long form, we'll be doing it again soon, sometime perhaps before the trial.
+Oh, you'll get that. Doctor, thank you.
+
+[01:26:40] John Mack:  
+Thank you, Art.
+
+[01:26:40] Art Bell:  
+For being here, and hopefully in long form, we'll be doing it again soon, sometime perhaps before the trial.
 
 [01:26:47] John Mack:  
 All right.

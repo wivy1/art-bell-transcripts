@@ -1243,7 +1243,13 @@ Caller, you're back on the air with Doctor Jacobs.
 Okay, I'm going to backtrack a little bit and let you know that this is for real. At my friend's location, the father of this individual who was protecting an extremely high federal official, he had pictures on the wall of his son on inside the private jet of this official, as well as on the tarmac at the airport. Multiple photos, right? So I know this is no BS. So when I asked him, what do you think? How do you think the U.S. would fare in a major engagement with Russia or China or both? And he said, "Believe me," he said, "if it comes to a point where they start pushing buttons," he said, "you would not want to survive." He said, "the living would envy the dead."
 
 [02:08:40] Art Bell:  
-Yes, yes, yes. We know that nuclear war, radiation. Yes.
+Yes, yes, yes. We know that nuclear war, radiation.
+
+[02:08:43] Caller 9:  
+Right.
+
+[02:08:44] Art Bell:  
+Yes.
 
 [02:08:45] Caller 9:  
 So in the middle of the conversation, this guy never cracked a smile. He was dead serious the whole time. All of a sudden, he changes the subject. He's got a bizarre look on his face and in his eyes, like he got spooked, like he had come in contact with something that literally shook him, rattled him like shell shock. I'm a combat veteran,
@@ -1357,7 +1363,13 @@ Ridiculous.
 Yeah.
 
 [02:18:58] David Jacobs:  
-Right. Well, the first thing you have to learn about this couple was is the guy from some foreign country that's way out of the way, and he's never been in a supermarket before. He's never seen food like that? You know, I mean, you have to eliminate all those things.
+Right. Well, the first thing you have to-
+
+[02:18:59] Caller 11:  
+Yeah.
+
+[02:19:00] David Jacobs:  
+You have to learn about this couple was is the guy from some foreign country that's way out of the way, and he's never been in a supermarket before. He's never seen food like that? You know, I mean, you have to eliminate all those things.
 
 [02:19:13] Caller 11:  
 Yeah. Yeah.

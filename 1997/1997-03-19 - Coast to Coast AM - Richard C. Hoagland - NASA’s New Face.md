@@ -2819,13 +2819,31 @@ Which would be the whole axis in inertial space in our physics, like an atom fli
 Gotcha.
 
 [03:05:13] Richard C. Hoagland:  
-Suddenly, in the period of hours, one rotation,
+Suddenly, in the period of 24 hours,
+
+[03:05:16] Art Bell:  
+Right.
+
+[03:05:16] Richard C. Hoagland:  
+One rotation,
 
 [03:05:16] Art Bell:  
 Right.
 
 [03:05:17] Richard C. Hoagland:  
-To a new angle relative to the sun and its own orbit. Yes, the resultant catastrophe in the geology, winds, waves, all that, are well modeled by John White's book. All right, and many others. It is most likely that the only survivors of such a catastrophe would be seafarers, either in ships or in submarines.
+To a new angle relative to the sun
+
+[03:05:19] Art Bell:  
+Right.
+
+[03:05:19] Richard C. Hoagland:  
+And its own orbit.
+
+[03:05:20] Art Bell:  
+Yes.
+
+[03:05:21] Richard C. Hoagland:  
+The resultant catastrophe in the geology, winds, waves, all that, are well modeled by John White's book. All right, and many others. It is most likely that the only survivors of such a catastrophe would be seafarers, either in ships or in submarines.
 
 [03:05:47] Art Bell:  
 Waterworld.

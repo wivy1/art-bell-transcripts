@@ -834,10 +834,10 @@ But Howard, as things get faster, as you get more storage now, you know, you can
 Absolutely, and you know, and before the internet, you could go to Hong Kong or Singapore, any number of places, and buy movies before they hit the movie houses.
 
 [01:15:52] Art Bell:  
-I know, but America was number one export, maybe or at least right up there near the top. Would be movies,
+I know, Howard, but America's number one export, maybe or at least right up there near the top, would be movies. And, you know-
 
-[01:15:59] Howard Rheingold:  
-And you know what? The movie industry tried to shut the VCR down.
+[01:16:01] Howard Rheingold:  
+Oh, you know what? The movie industry tried to shut the VCR down.
 
 [01:16:05] Art Bell:  
 Yeah,
@@ -1149,7 +1149,7 @@ There was in California where I live. There was one website not too long ago. It
 And up until the recent act, perhaps you know, with regard to terrorism and our privacy and all the rest of it, nobody could stop it. Well, now they're making some moves here, right? I think this is worthy of a fair amount of discussion. This invasion of privacy. This, I mean, where is the Fourth Amendment, Howard? In all of this,
 
 [01:37:49] Howard Rheingold:  
-The Fourth Amendment went away a while ago. 9/11 was just kind of the last nail in the coffin. I mean, there was some problem with the FBI before 9/11. They were doing you know all kinds of things, and some of the things that they're meant to do, they weren't doing as well as they should. Now we're seeing all kinds of super secret agencies being set up that are able to use these technologies to track what people do. So you know it used to be said that when you use your credit card you leave a trail of electronic breadcrumbs that people can track. Well, now when you are walking around with your telephone, and as I said, these devices are evolving. You're really broadcasting a sphere of electronic information. It's intimate information. It's about who you're talking to, where you are, what you're buying. You know, even today, inexpensive global positioning satellite chips they can locate a device to within a few feet now. But you don't even need one of those. Just turn your cell phone on. It tells the nearest cell tower where you are.
+You know, the Fourth Amendment went away a while ago. 9/11 was just kind of the last nail in the coffin. I mean, there was some problem with the FBI before 9/11. They were doing you know all kinds of things, and some of the things that they're meant to do, they weren't doing as well as they should. Now we're seeing all kinds of super secret agencies being set up that are able to use these technologies to track what people do. So you know it used to be said that when you use your credit card you leave a trail of electronic breadcrumbs that people can track. Well, now when you are walking around with your telephone, and as I said, these devices are evolving. You're really broadcasting a sphere of electronic information. It's intimate information. It's about who you're talking to, where you are, what you're buying. You know, even today, inexpensive global positioning satellite chips they can locate a device to within a few feet now. But you don't even need one of those. Just turn your cell phone on. It tells the nearest cell tower where you are.
 
 [01:39:04] Art Bell:  
 I know.

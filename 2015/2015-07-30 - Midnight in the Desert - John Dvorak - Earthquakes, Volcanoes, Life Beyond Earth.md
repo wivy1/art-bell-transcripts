@@ -2372,13 +2372,7 @@ Got it.
 That atom, in those 13.7 billion years, has moved away. And it is now 46 billion light years away from me.
 
 [02:32:57] Art Bell:  
-See, what I thought is that atom had moved away,
-
-[02:33:00] John Dvorak:  
-Yes,
-
-[02:33:01] Art Bell:  
-And was now 13.7 billion.
+See, what I thought is that atom had moved away, yes, and was now 13.7-
 
 [02:33:03] John Dvorak:  
 No, that atom is 13.7 billion years ago for the light that I'm receiving tonight. But where is that atom now? Because see, it took time for that light to get to me.

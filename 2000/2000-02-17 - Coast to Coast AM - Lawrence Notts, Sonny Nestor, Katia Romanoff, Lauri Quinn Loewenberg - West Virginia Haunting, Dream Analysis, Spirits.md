@@ -227,10 +227,10 @@ He hit you on the hand.
 Three times.
 
 [00:08:20] Art Bell:  
-I say he. Who the heck knows if it's he, or maybe you did.
+I say he. Who the heck knows if it's a he? Or maybe you do know. I don't-
 
 [00:08:24] Lawrence Notts:  
-Well, it, you know, it covered everything. But it, I nicknamed it Taz. After a while, it.
+Well, it, you know, it covers everything. But it, I nicknamed it Taz. After a while, it.
 
 [00:08:39] Art Bell:  
 Taz, you called the ghost Taz.
@@ -452,10 +452,16 @@ Okay.
 All right. I didn't know you had videotaped, Lawrence. Is there a way we can get copies of those?
 
 [00:22:21] Lawrence Notts:  
-Well, probably. I don't have nothing to copy them up with myself. But
+Well, probably. I don't have nothing to copy them off with myself. But
 
 [00:22:28] Art Bell:  
-Okay, maybe you can work it out with Sonny or somebody else because you know obviously we'd love to have copies. This is real important stuff. Now for you, I guess a horror. You lost your mom. She left. Your fiance, you said left. That's a horror in itself. Tell me something, Lawrence. Why haven't you left?
+Okay, maybe you can work it out with Sonny or somebody else because-
+
+[00:22:31] Lawrence Notts:  
+Yeah.
+
+[00:22:32] Art Bell:  
+You know obviously we'd love to have copies. This is real important stuff. Now for you, I guess a horror. You lost your mom. She left. Your fiance, you said left. That's a horror in itself. Tell me something, Lawrence. Why haven't you left?
 
 [00:22:53] Lawrence Notts:  
 Well, I lived here for 28 years and I built the place up myself. And
@@ -572,7 +578,13 @@ Oh, all the doors started opening, slamming in the house, and doors started movi
 Holy smokes, Lawrence. And you were using the you tried to use the light.
 
 [00:27:53] Lawrence Notts:  
-I used the flashlight. I just back off. I hooked up a 750,000 candlepower spotlight for open air, open country spotting, and I cause he hooked that up to bed, and I used it. It had a lot of power, and I tipped it over back and forth in the room, and they would back off, but they, but soon as I dropped the light off, it and it started again. So
+I used the flashlight. I just back off. I hooked up a 750,000 candlepower spotlight for open air, open country spotting, and I cause he hooked that up to bed, and I used it. It had a lot of power, and I tipped it over back and forth in the room, and-
+
+[00:28:13] Art Bell:  
+Uh-huh.
+
+[00:28:14] Lawrence Notts:  
+And they would back off, but they, but soon as I dropped the light off, it and it started again. So
 
 [00:28:21] Art Bell:  
 Then, how how Lawrence, do you sleep at night?
@@ -923,10 +935,10 @@ Moatsville.
 Not. How do you spell that?
 
 [00:50:28] Lawrence Notts:  
-M O A T S V I R L E.
+M O A T S V I L L E.
 
 [00:50:32] Art Bell:  
-Do it again, slow, slowly, please. M is in Mary.
+Do it again, slow, slowly, please. M as in Mary.
 
 [00:50:34] Lawrence Notts:  
 Yeah.
@@ -935,7 +947,7 @@ Yeah.
 O.
 
 [00:50:36] Lawrence Notts:  
-O A T S V I R L L E.
+O A T S V I L L E.
 
 [00:50:45] Art Bell:  
 Moatsville, West Virginia. All right, small town.

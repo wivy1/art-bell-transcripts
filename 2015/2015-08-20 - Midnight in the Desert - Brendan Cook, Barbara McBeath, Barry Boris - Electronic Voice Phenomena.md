@@ -2181,7 +2181,10 @@ Do you? It's good to hear that. Frequently, the GIS members do not admit real fr
 Well, I won't admit real fright. I'll say startled. How's that?
 
 [01:40:36] Art Bell:  
-Startled. Yeah.
+Startled?
+
+[01:40:37] Barry Boris:  
+Yeah.
 
 [01:40:38] Barbara McBeath:  
 I've only seen Barry rattled a couple of times.

@@ -1375,7 +1375,13 @@ All right. Well, let's lay this right out. Let's say a young lady enters the wor
 I'm assuming she's also taking more courses on the side, so that she's educating herself towards any-
 
 [01:53:18] Art Bell:  
-All right, fine. We'll throw that in. Okay, let's throw that in. So anyway, the point I'm getting to here is, the boss comes around the desk, and he starts making the moves. I guess the question is, can she succeed without follow-through?
+All right, fine. We'll throw that in.
+
+[01:53:19] Rosalie Osias:  
+Okay, let's throw that in. It's an important-
+
+[01:53:19] Art Bell:  
+All right, all right. So anyway, the point I'm getting to here is, the boss comes around the desk, and he starts making the moves. I guess the question is, can she succeed without follow-through?
 
 [01:53:38] Rosalie Osias:  
 You know, where men and women have played the cat and dog game for thousands of years. I mean, this is not a new game. This is a game that exists all over. You know, in social clubs, everywhere. You know, cat and dog, cat and mouse. I mean, women have played that game and have kept it going and going and going and going. That's a very good game, and women know how to do that. I don't know why women are so taken aback all of a sudden that they have no clue what they're supposed to do. They know what to do. They've been doing it their whole life. You can handle the same game in the office.

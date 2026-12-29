@@ -2072,13 +2072,19 @@ That one put chills through my spine.
 What is that one? What in heaven's name is that?
 
 [02:07:02] Thunder Strikes:  
-You're back up to like the top. That's another one of the, Mahantay monitudes. It's- if I said to you, have you heard of Ali Baba and the Forty Thieves? There are 40 denizens of the dark. It's a pretty well-known thing all over the world, that are like the minions of Satan, the devil. What you know? I don't like those names. All right, yeah.
+You're back up to like the top. That's another one of the, Mahantay monitudes. It's- if I said to you, have you heard of Ali Baba and the Forty Thieves? There are 40 denizens of the dark. It's a pretty well-known thing all over the world, that are like the minions of Satan, the devil. What- you know, I don't like those names, Art.
 
-[02:07:27] Art Bell:  
-Nevertheless, this one does not look good at all.
+[02:07:26] Art Bell:  
+Yeah. Nevertheless, this one does
+
+[02:07:28] Thunder Strikes:  
+Yeah.
+
+[02:07:28] Art Bell:  
+not look good at all.
 
 [02:07:30] Thunder Strikes:  
-It doesn't, and it's got an extremely malevolent presence. But it's a stalker.
+No, it doesn't, and it's got an extremely malevolent presence. But it's a stalker.
 
 [02:07:36] Art Bell:  
 A stalker? Yeah, it looks like a stalker.

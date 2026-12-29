@@ -140,7 +140,13 @@ Well, that's what the faxer said. He said as of March 5th.
 Uh huh. Well, I ordered Steve Gibbs' time machine, which came today.
 
 [00:23:41] Art Bell:  
-You got the time machine? Oh, you know what? I'm going to have Steve Gibbs back on.
+You got the time machine? Oh,
+
+[00:23:43] Caller 2 (Terry):  
+Yeah.
+
+[00:23:43] Art Bell:  
+You know what? I'm going to have Steve Gibbs back on soon.
 
 [00:23:45] Caller 2 (Terry):  
 Really?

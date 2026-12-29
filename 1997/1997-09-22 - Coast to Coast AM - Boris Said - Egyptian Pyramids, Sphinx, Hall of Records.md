@@ -41,7 +41,19 @@ Perhaps so. I too have been talking with Zahi. He is going to be giving me a per
 Well, well, I don't know how much there is to tell. I sort of backed into this whole area. I used to be pretty much involved in sports. I did a lot of automobile racing, and I was on a couple of American Olympic bobsled teams and was in the real estate business. And then through a chance meeting, really with Dr. Jim Hurtak, oh golly, 12 or 13 years ago, I wound up in South Africa running a film project to interview a Zulu high priest, a high sanusi or witch doctor, if you like, and that's what got me into this business. I got from that. I guess I went to filming some dolphins in Florida with some sports photographers, and was involved there with some studies of autistic children, and we wound up slowing the dolphins down with super slow motion so the kids could see them better and that sort of thing. And then I ran into John Anthony West, who, quite by accident, who I hadn't seen for 40 years. We'd sort of been friends when we were teenagers, and I wound up with him in the original Sphinx project, The Mystery of the Sphinx, which was in Egypt in 1990 through 1993.
 
 [00:19:32] Art Bell:  
-I would think a lot of the audience got an opportunity to see that. I did. I remember that The Mystery of the Sphinx. What an incredible program. All right, see, I chewed up the first half hour, so we'll be clear next half hour. Take a rest, and we'll come back and really bite into all of this. Boris Said is my guest. We're going to be talking specifically about the pyramids, what he thinks is inside of, what part he played in the Schor Expedition and why he is now no longer a part of the Schor Expedition. Believe me when I tell you, this will be an interesting evening. Egypt. I'm Art Bell, and this is Coast to Coast AM.
+I would think a lot of the audience got an opportunity to see that. I did. I remember that The Mystery of the Sphinx. What an incredible program. All right, see, I chewed up the first half hour, so
+
+[00:19:43] Boris Said:  
+Okay.
+
+[00:19:43] Art Bell:  
+We'll be clear next half hour. Take a rest,
+
+[00:19:45] Boris Said:  
+All right.
+
+[00:19:45] Art Bell:  
+And we'll come back and really bite into all of this. Boris Said is my guest. We're going to be talking specifically about the pyramids, what he thinks is inside of, what part he played in the Schor Expedition and why he is now no longer a part of the Schor Expedition. Believe me when I tell you, this will be an interesting evening. Egypt. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:21:18] Art Bell:  
 Once again, you've got to get to my website right away. Now it's beginning to choke a little bit on the traffic, even as much bandwidth as we have. Just be patient. If you get a server not responding message, it will eventually respond. You know what you're hearing right now, don't you? You're hearing Cusco. By the way, I'm going to be interviewing Michael Holm when I get back from Egypt. Now back to Boris Said. Boris, welcome back.

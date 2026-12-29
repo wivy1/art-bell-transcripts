@@ -1859,7 +1859,13 @@ No.
 Oh, really?
 
 [01:00:54] Leland Gregory:  
-Yeah, I went ahead and made little asterisks and stuff like that when he used those hyphenated words. But everyone, I mean, I put the M. Yes, I see. So people don't think he's saying, oh, you know, like a white-tailed deer or any kind of other kind of hyphenated deer. Also that one is so popular that as you did, we put it on our website at `wacky911.com`, the censored version, of course.
+Yeah, I went ahead and made little asterisks and stuff like that when he used those hyphenated words. But everyone, I mean, I put the M.
+
+[01:01:03] Art Bell:  
+Yes, I see.
+
+[01:01:07] Leland Gregory:  
+So people don't think he's saying, oh, you know, like a white-tailed deer or any kind of other kind of hyphenated deer. Also that one is so popular that as you did, we put it on our website at `wacky911.com`, the censored version, of course.
 
 [01:01:23] Art Bell:  
 Now we have a link on our website to your website, so people can hear that if they want to rehear Joe, there is a place to do it, and also, well, we'll get all the information about the CD and the book on here in a minute. Stay right where you are. I'm Art Bell. This is Coast to Coast AM, laughing our way through this night.
@@ -2756,7 +2762,19 @@ That's true.
 And if you don't activate the keyguard on your phone, and you are one instance that just recently happened at a Razorback game in Alabama, was a guy had his cell phone in his back pocket, and he kept jumping up and down celebrating the victory of his team. And every time he sat down, his butt dialed 911. And the only thing the operators could hear was the game. Now, you know that sounds kind of fun, but the problem is, not only do the operators have to take the call, but they're required that if there's no response, as you know, they have to call the number back. So not only do they waste their time receiving a call from a cell phone that someone hasn't deactivated, they also have to spend the time calling that number back to make sure that there's not an actual emergency situation.
 
 [01:27:05] Art Bell:  
-Well, being a talk show host, I hate cell phones. Yeah. Because as far as I'm concerned, digital cell phones are a step backward for mankind, not forward. They sound horrible. But I'll tell you a little story. I had a friend in a very large corporation who went into a very critical board meeting. I'm not going to name this friend. He may know who he is. And for some idiotic reason, during the critical juncture of this board meeting, my phone rang, and I sat there and I listened to the balance of this meeting that I wasn't supposed to hear.
+Well, being a talk show host, I hate cell phones.
+
+[01:27:08] Leland Gregory:  
+Yeah.
+
+[01:27:09] Art Bell:  
+Because as far as I'm concerned, digital cell phones are a step backward for mankind,
+
+[01:27:13] Leland Gregory:  
+Mm-hmm.
+
+[01:27:13] Art Bell:  
+not forward. They sound horrible. But I'll tell you a little story. I had a friend in a very large corporation who went into a very critical board meeting. I'm not going to name this friend. He may know who he is. And for some idiotic reason, during the critical juncture of this board meeting, my phone rang, and I sat there and I listened to the balance of this meeting that I wasn't supposed to hear.
 
 [01:27:37] Leland Gregory:  
 Oh, great!

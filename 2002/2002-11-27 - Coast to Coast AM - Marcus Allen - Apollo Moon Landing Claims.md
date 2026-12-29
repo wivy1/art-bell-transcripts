@@ -719,7 +719,13 @@ Basically, yes, the movements of anybody in a spacesuit are severely restricted,
 Okay, okay, I'm sorry, we were on a delay here, and I don't mean to interrupt you. So, but how does this bear on anything to do with the moon, for example, or doesn't it?
 
 [00:56:31] Marcus Allen:  
-Well, it has a great deal to do with it. When we come on to the detail, I was just explaining about the film Apollo 13 and these two little incidents which I had noticed. And maybe I'm reading more into it than there should be, but I felt it was an indication, even if it wasn't a deliberate intention by the film producers to insert, shall we say, a little red flag. The other incident was, if you recall, as they go round the moon, There's a dream sequence where Jim Lovell now knows he's never going to land on the moon. That's the character played by Tom Hanks. Right. And this sequence shows the lunar lander on the moon surface. And I saw this in the Hollywood film Apollo 13. And the shot of the lunar lander on the lunar surface was absolutely brilliant. You would you imagined you were looking at the lunar lander on the lunar surface. This was in the film Apollo 13. The point I'm making is that nobody other than the 12 astronauts who supposedly walked on the lunar surface know what it actually looks like, because nobody else has been there that we know of,
+Well, it has a great deal to do with it. When we come on to the detail, I was just explaining about the film Apollo 13 and these two little incidents which I had noticed. And maybe I'm reading more into it than there should be, but I felt it was an indication, even if it wasn't a deliberate intention by the film producers to insert, shall we say, a little red flag. The other incident was, if you recall, as they go round the moon, There's a dream sequence where Jim Lovell now knows he's never going to land on the moon. That's the character played by Tom Hanks.
+
+[00:57:28] Art Bell:  
+Right.
+
+[00:57:29] Marcus Allen:  
+And this sequence shows the lunar lander on the moon surface. And I saw this in the Hollywood film Apollo 13. And the shot of the lunar lander on the lunar surface was absolutely brilliant. You would you imagined you were looking at the lunar lander on the lunar surface. This was in the film Apollo 13. The point I'm making is that nobody other than the 12 astronauts who supposedly walked on the lunar surface know what it actually looks like, because nobody else has been there that we know of,
 
 [00:57:49] Art Bell:  
 Right?
@@ -2329,7 +2335,13 @@ That's right. That's right.
 And we swear on the Bible because it is believed that we will tell the truth if we do so. Maybe the astronaut in question, Buzz Aldrin, objected to this. Maybe. Decided that.
 
 [02:19:03] Art Bell:  
-Maybe. Maybe a lot of other things too. You know, a lot of the astronauts who've come back have had real serious problems-problems with their marriages, problems with drinking, problems with-I mean, real problems in life. Yeah. You know, everybody else problems, but they've had a disproportionate number of these problems, and a lot of people think that it's because they've had to live the lie.
+Maybe. Maybe a lot of other things too. You know, a lot of the astronauts who've come back have had real serious problems-problems with their marriages, problems with drinking, problems with-I mean, real problems in life.
+
+[02:19:18] Marcus Allen:  
+Yeah.
+
+[02:19:18] Art Bell:  
+You know, everybody has problems, but they've had a disproportionate number of these problems, and a lot of people think that it's because they've had to live the lie.
 
 [02:19:29] Marcus Allen:  
 Well, that is one answer, isn't it?
@@ -2533,7 +2545,7 @@ So you might see the lander.
 Well, what you'll probably see first of all is the shadow of the lander.
 
 [02:27:14] Art Bell:  
-For one thing, they know well. Good point. They know exactly where to look, right?
+For one thing, they know ex- well. Good point. They know exactly where to look, right?
 
 [02:27:19] Marcus Allen:  
 Well, that's what we're told. I mean, I've got all the coordinates of the six landing locations.

@@ -58,10 +58,10 @@ Wow, Art, this is wonderful. I can't believe I got through.
 Well, yes, you have. Where are you?
 
 [00:12:27] Caller 2 (Denise):  
-My name is Denise. I'm calling from Tampa, Florida. Listening on 970
+My name is Denise. I'm calling from Tampa, Florida. Listening on 970 WFLA.
 
 [00:12:31] Art Bell:  
-WFLA. Of course.
+Of course.
 
 [00:12:32] Caller 2 (Denise):  
 I cannot believe I got through. You're not going to believe what I have to call and tell you about.

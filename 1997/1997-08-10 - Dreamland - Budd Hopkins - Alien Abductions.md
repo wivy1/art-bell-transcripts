@@ -638,10 +638,10 @@ Sure.
 She said, "This just can't be," and she said, "It was so real as she said it must be fake. It's just impossible." And therefore, it would seem because they could do this and do it again and again without direct witnesses that this was one case where they wanted to be seen. I think because of the important political figures who were in these cars down below.
 
 [01:09:32] Art Bell:  
-You're aware, aren't you, of the Phoenix lights?
+You're aware, aren't you, of the Phoenix lights, of course?
 
 [01:09:35] Budd Hopkins:  
-Of course. Yes.
+Yes.
 
 [01:09:37] Art Bell:  
 There is a Phoenix City Councilwoman, Frances Barwood.

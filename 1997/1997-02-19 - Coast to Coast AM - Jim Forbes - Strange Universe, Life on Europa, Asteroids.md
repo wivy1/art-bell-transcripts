@@ -2006,7 +2006,13 @@ Well, I don't know about that. I mean, if people would be definitely motivated t
 Yes, yes.
 
 [02:09:22] Art Bell:  
-If an asteroid was going to- Another thing that bothered me, our scientists have tried to predict. You know, when satellites come back and re-enter the atmosphere, they've tried to predict. They try to predict where they're going to fall. They usually miss it by about half a world. So how could they predict that an asteroid tumbling in would hit Kansas City? I don't. I was just in a rotten mood, so I picked it apart. You know, I got angry at it. Yeah. Apart.
+If an asteroid was going to- Another thing that bothered me, our scientists have tried to predict. You know, when satellites come back and re-enter the atmosphere, they've tried to predict. They try to predict where they're going to fall. They usually miss it by about half a world. So how could they predict that an asteroid tumbling in would hit Kansas City? I don't know. I was just in a rotten mood, so I picked it apart. You know, I got angry at it.
+
+[02:09:48] Caller 19:  
+Yeah, yeah.
+
+[02:09:48] Art Bell:  
+Picked it apart.
 
 [02:09:49] Caller 19:  
 Okay. Well, thanks for the time.
@@ -3413,7 +3419,13 @@ Yeah, and the I don't. That astronomer lady on that movie said that it was the o
 Yeah. What did you think of that movie?
 
 [03:06:57] Caller 41 (Robin):  
-I totally agree with you. The first night was good. Yeah. You know, couldn't wait till the next night. And then here is this little kid carrying around a helicopter.
+I totally agree with you. The first night was good.
+
+[03:07:01] Art Bell:  
+Yeah.
+
+[03:07:01] Caller 41 (Robin):  
+You know, couldn't wait till the next night. And then here is this little kid carrying around a helicopter.
 
 [03:07:08] Art Bell:  
 Yeah.

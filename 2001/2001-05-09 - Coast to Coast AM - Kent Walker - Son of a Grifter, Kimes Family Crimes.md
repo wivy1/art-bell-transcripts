@@ -641,7 +641,13 @@ Sometimes a week, sometimes a month, sometimes longer.
 Wow. When did you, as a child, begin to develop a sense of? I mean, did you go to school?
 
 [00:59:14] Kent Walker:  
-I went to 22 different schools before I was in sixth grade. Went to a lot of different schools. I was fortunate when I was very young, a very nice lady kind of took me under her wings. She was kind of a godmother for me, in fact.
+I went to 22 different schools before I was in sixth grade.
+
+[00:59:19] Art Bell:  
+Twenty-
+
+[00:59:19] Kent Walker:  
+Went to a lot of different schools. I was fortunate when I was very young, a very nice lady kind of took me under her wings. She was kind of a godmother for me, in fact.
 
 [00:59:28] Art Bell:  
 Uh-huh.
@@ -944,7 +950,7 @@ And don't fire departments normally come and investigate fires, looking for arso
 Yes, yes, they do. And those are the only two instances I know of where they didn't collect. And the second fire in Hawaii is also another missing person, which is a story in itself.
 
 [01:16:36] Art Bell:  
-Well, how do you do? You offhand know how she managed to start the fires, that ultimately were not detected. You have any idea?
+Well, how do you- do you offhand know how she managed to start the fires that ultimately were not detected? You have any idea?
 
 [01:16:45] Kent Walker:  
 Well, I remember as a young boy, I was in one. I was walking out the. She we were in the car. She asked me to go upstairs and get a manila folder for.
@@ -1649,7 +1655,13 @@ With the media, like I'm not sure. According to Kenny, he did not tell the autho
 You must have been interviewed by the FBI, I would imagine.
 
 [01:58:11] Kent Walker:  
-I was an interesting story, also. Oh, on the first two days when this first made the national media, I had over 50 news agencies from around the world just jump on us. They attacked my home, my business. I don't mean attack, but it felt like an attack.
+That's an interesting story, also.
+
+[01:58:14] Art Bell:  
+Oh.
+
+[01:58:14] Kent Walker:  
+On the first two days when this first made the national media, I had over 50 news agencies from around the world just jump on us. They attacked my home, my business. I don't mean attack, but it felt like an attack.
 
 [01:58:31] Art Bell:  
 I understand.
@@ -1904,10 +1916,10 @@ Indeed,
 And known as the mob attorney. I mean, that's what everyone calls him. And Dominic was in a conversation with Oscar.
 
 [02:15:18] Art Bell:  
-That was Oscar's earlier incarnation, right?
+That was Oscar's earlier incarnation.
 
-[02:15:23] Kent Walker:  
-And said Dominic says to Oscar that Sante Kimes is the most evil woman I've ever met, and Oscar says that's what I admired the most about her. I mean, so there's three very powerful attorneys who've seen more than anyone's ever going to see, and they made the press reports like fluffed pieces. And I don't believe that she's possessed. I just think that she was just out of control and that she was selfish in a way.
+[02:15:21] Kent Walker:  
+Right. And said- Dominic says to Oscar that Sante Kimes is the most evil woman I've ever met, and Oscar says that's what I admired the most about her. I mean, so there's three very powerful attorneys who've seen more than anyone's ever going to see, and they made the press reports like fluffed pieces. And I don't believe that she's possessed. I just think that she was just out of control and that she was selfish in a way.
 
 [02:15:52] Art Bell:  
 So you don't believe in like an external evil influencing a specific person, virtually possessing them-that sort of thing. You think?

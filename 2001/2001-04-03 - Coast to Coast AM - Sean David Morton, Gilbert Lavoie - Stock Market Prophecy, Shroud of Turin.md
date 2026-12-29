@@ -320,7 +320,13 @@ I'll tell you if I don't know. That's for sure.
 All right. All right. Fine. If you can get blood and you can actually go as far as to type the blood to AB, Then, would there be recoverable DNA?
 
 [01:07:37] Gilbert Lavoie:  
-Well, there was a group out of Texas that got some blood from the shroud. Unfortunately, they got it in a way that was not formal through other means, and so they're not. It isn't recognized by the church, the Catholic Church, that actually owns the shroud at this point in time. Right. And they state that this was a they did DNA study on there, stating that this was a male. Of course, you can just tell that by just looking at the shroud itself. That doesn't give us really new information. People complain about that particular study because of how they got the blood, and some other people feel that well, it could be a lot of contaminants on that cloth, which is true. So DNA may not be the you know the best way of approaching this problem. Plus the fact to know exactly who that person is, one would have to have a sample of Jesus's blood.
+Well, there was a group out of Texas that got some blood from the shroud. Unfortunately, they got it in a way that was not formal through other means, and so they're not. It isn't recognized by the church, the Catholic Church, that actually owns the shroud at this point in time.
+
+[01:08:00] Art Bell:  
+Right.
+
+[01:08:01] Gilbert Lavoie:  
+And they state that this was a- they did DNA study on there, stating that this was a male. Of course, you can just tell that by just looking at the shroud itself. That doesn't give us really new information. People complain about that particular study because of how they got the blood, and some other people feel that well, it could be a lot of contaminants on that cloth, which is true. So DNA may not be the you know the best way of approaching this problem. Plus the fact to know exactly who that person is, one would have to have a sample of Jesus's blood.
 
 [01:08:35] Art Bell:  
 Well, the only reason I even bring this up is I read a lot of science fiction, and I read a book that you may have read that indicated that why if you could get the DNA of Jesus, aside from the wild cloning stuff going on right now, you might be able to determine whether the DNA of Jesus was human DNA all the way, or whether a man who worked miracles might have had some subtle, tiny difference in his DNA that allowed what he did to occur. It's just a fascinating question, and I guess they don't have that kind of quality DNA to do that. I would.
@@ -386,7 +392,13 @@ It is, and that's what a lot of work. I don't get into this in my book, Resurrec
 Well, that would make sense. I mean, usually these things start somewhere, and this would be an obvious place, especially with the way it looks. So this is a positive rendition of the negative.
 
 [01:14:21] Gilbert Lavoie:  
-Yes, and Pia at the time when he took that and saw this incredible positive image on a negative plate, he asked himself, "How could there be a positive image on a negative plate?" He didn't know why, and then he realized that what indeed was on the original shroud was a negative, at least had negative qualities. Right. And so the question was, how could a negative image get onto an ancient cloth when photography was only invented in the 19th century? And because of this discovery, people began to study the shroud, and actually there was a wave of interest in the around the turn of the century, 1902 or so, when this was all discovered, and scientists began to look into this. And a man like Barbet in the '30s and '40s, who also started as a skeptic as I have, came to study the shroud and start looking at it from a medical point of view, which is the way that I look at it.
+Yes, and Pia at the time when he took that and saw this incredible positive image on a negative plate, he asked himself, "How could there be a positive image on a negative plate?" He didn't know why, and then he realized that what indeed was on the original shroud was a negative, at least had negative qualities.
+
+[01:14:46] Art Bell:  
+Right.
+
+[01:14:46] Gilbert Lavoie:  
+And so the question was, how could a negative image get onto an ancient cloth when photography was only invented in the 19th century? And because of this discovery, people began to study the shroud, and actually there was a wave of interest in the around the turn of the century, 1902 or so, when this was all discovered, and scientists began to look into this. And a man like Barbet in the '30s and '40s, who also started as a skeptic as I have, came to study the shroud and start looking at it from a medical point of view, which is the way that I look at it.
 
 [01:15:27] Art Bell:  
 Okay, doctor, a real quick question, layman question. Sorry about these, but just so I understand, whether it's carbon dating which argues with what you believe or what you believe, it doesn't make any difference at all, does it? In other words, if this was all, no matter what date you settle in on as the one you like. It predates photography, right?
@@ -518,7 +530,13 @@ But that's just a fold.
 Okay, not a shadow of the fold. Got you. All right. So I see the blood, no question about it,
 
 [01:28:30] Gilbert Lavoie:  
-And so Barbet. When I first, I remember reading his book, and naturally other people looking at that is that these blood flows would probably indicate a numerous puncture wounds, and come up with the possibility that this person had a cap of thorns on his head, as opposed to a crown of thorns. A cap of thorns on his head-you can't, you know, just by looking at these, you can't tell it was a cap of thorns, but you know there are numerous puncture wounds at the top of the head. Right. But the interesting thing here is you come down the face. In medicine, we like to say a thing is symmetrical or asymmetrical, either the same on both sides or not on the positive face that you have in front of you. If you look underneath the left eye, you see it's very smooth. But underneath the right eye, you see there's a swelling there, what we call in medicine a contusion. Can you see it?
+And so Barbet. When I first, I remember reading his book, and naturally other people looking at that is that these blood flows would probably indicate a numerous puncture wounds, and come up with the possibility that this person had a cap of thorns on his head, as opposed to a crown of thorns. A cap of thorns on his head-you can't, you know, just by looking at these, you can't tell it was a cap of thorns, but you know there are numerous puncture wounds at the top of the head.
+
+[01:29:01] Art Bell:  
+Right.
+
+[01:29:02] Gilbert Lavoie:  
+But the interesting thing here is you come down the face. In medicine, we like to say a thing is symmetrical or asymmetrical, either the same on both sides or not on the positive face that you have in front of you. If you look underneath the left eye, you see it's very smooth. But underneath the right eye, you see there's a swelling there, what we call in medicine a contusion. Can you see it?
 
 [01:29:24] Art Bell:  
 I can see it clearly. Yes.
@@ -1049,10 +1067,10 @@ Right. And but the fascinating thing about this was that this was the same volun
 Ah, as though somebody was, as in a crucifixion.
 
 [02:18:07] Gilbert Lavoie:  
-Well, no, as in an upright man. We have to think in terms. This man is no longer in the crucified position, but as an upright man.
+Well, no, as in an upright man. We have to think in terms. This man is no longer in the crucified position, but as an upright man. In other words-
 
 [02:18:19] Art Bell:  
-In other words, that's right, the shroud was after that. So, oh, da da, light goes on.
+That's right, the shroud was after the fact. So, oh, so, oh, ta-da! Light goes on.
 
 [02:18:25] Gilbert Lavoie:  
 So you have what you have is you have and I. What are light areas around the eyes and the nose and the lips are actually what appear to be shadows.
@@ -1061,7 +1079,13 @@ So you have what you have is you have and I. What are light areas around the eye
 Oh no, I'm with you. As in a resurrected man, as in a resurrected man.
 
 [02:18:42] Gilbert Lavoie:  
-As in a man who's lifted up. Right, a man who's lifted up. Now, the fascinating thing is that these shadows were not only what looked like shadows, I should say, because I'm not saying this was made by this is an actual photograph because the shadow is the image is much more complex than that, and I'm not saying regular light made this or anything. We don't know how this image was made, but basically, what looked like shadows are not only on the face, but I did studies, and you can see them in my book. That you see this not only at the face, but you see them at the pectoral muscles, the shadows at and at the hands and so forth. So it's consistent throughout the body. That it looks like a man who is upright, and if you want to, I've asked painters, expert painters, looking at this. And if a painter wanted to paint this is exactly what they do. They put these shadows in to make this person look upright. Right. So it's consistent with an upright man from the point of view of shadows. Then I did another study. I said, "Is there anything else in this cloth that tells us that this man is upright?" And I studied his hair. And you look at the hair, and if you probably go to the positive image, 85, of the face, and there you see the hair falls down to the shoulders, just like a person is upright. If you, I hope you can see that.
+As in a man who's lifted up. Right, a man who's lifted up. Now, the fascinating thing is that these shadows were not only what looked like shadows, I should say, because I'm not saying this was made by this is an actual photograph because the shadow is the image is much more complex than that, and I'm not saying regular light made this or anything. We don't know how this image was made, but basically, what looked like shadows are not only on the face, but I did studies, and you can see them in my book. That you see this not only at the face, but you see them at the pectoral muscles, the shadows at and at the hands and so forth. So it's consistent throughout the body. That it looks like a man who is upright, and if you want to, I've asked painters, expert painters, looking at this. And if a painter wanted to paint this is exactly what they do. They put these shadows in to make this person look upright.
+
+[02:19:39] Art Bell:  
+Right.
+
+[02:19:39] Gilbert Lavoie:  
+So it's consistent with an upright man from the point of view of shadows. Then I did another study. I said, "Is there anything else in this cloth that tells us that this man is upright?" And I studied his hair. And you look at the hair, and if you probably go to the positive image, 85, of the face, and there you see the hair falls down to the shoulders, just like a person is upright. If you, I hope you can see that.
 
 [02:20:05] Art Bell:  
 I can clearly see it, sure.

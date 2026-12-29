@@ -1600,10 +1600,22 @@ Ah, you see, you got the good questions, Art, and I got the bad answers.
 I mean, that really is a good question. If it was a if things evolved,
 
 [01:48:15] George Carlin:  
-But they evolved to the left and to the right, not always in a straight line. I mean, there are branches. Obviously, there are what 400 different. I don't know how many species of mammals, and they all came after the reptiles were destroyed by this presumed comet or asteroid 65 million years ago. the ferret. There was something like a ferret-like animal, I believe, it was about the largest mammal. And then we've arisen since from that point out into separate directions, left and right and forward. But some of these species hit a dead end, and some don't. Some some of them are viable. The chimpanzee, the ape, the great apes are viable, but there aren't many primates. That's true.
+But they evolved to the left and to the right, not always in a straight line. I mean, there are branches. Obviously, there are what 400 different. I don't know how many species of mammals, and they all came after the reptiles were destroyed by this presumed comet or asteroid 65 million years ago. the ferret. There was something like a ferret-like animal, I believe, it was about the largest mammal. And then we've arisen since from that point out into separate directions, left and right and forward. But some of these species hit a dead end, and some don't. Some some of them are viable. The chimpanzee, the ape, the great apes are viable, but there aren't many primates, are there?
 
 [01:48:52] Art Bell:  
-I'll tell you something you can think about disaster-wise. This is a good one. A lot of scientists now, Israeli scientists, really bright guys, think that it was not a big bolide that killed off all the dinosaurs. They think that the sun went through a cyclical time and through this immense radiation suddenly, and we now know stars do that every now and then. What is a stable star will throw this immense radiation and virtually sterilize every living thing on the planet.
+That's true.
+
+[01:48:52] George Carlin:  
+There aren't very-
+
+[01:48:53] Art Bell:  
+I'll tell you something you can think about disaster-wise.
+
+[01:48:55] George Carlin:  
+Mm-hmm.
+
+[01:48:56] Art Bell:  
+This is a good one. A lot of scientists now, Israeli scientists, really bright guys, think that it was not a big bolide that killed off all the dinosaurs. They think that the sun went through a cyclical time and through this immense radiation suddenly, and we now know stars do that every now and then. What is a stable star will throw this immense radiation and virtually sterilize every living thing on the planet.
 
 [01:49:24] George Carlin:  
 Well, does that explain the iridium level? Because that's the
@@ -2404,10 +2416,10 @@ Doesn't matter.
 Yeah, *Psycho-Cybernetics*, and it said that the brain is a goal-seeking, problem-solving mechanism, and if you put in a problem and a goal, the brain will do everything it can to get there. So I put 94 years in there once because my uncle or great uncle, Uncle Martin, used. He was 94 and he was doing push-ups in my kitchen when I was a kid. And I said, "94 sounds good." And I know the kind of work that people like Linus Pauling and Philip Johnson and a number of other people have done in their nineties. And as long as I have my faculties, I expect to have this kind of energy and drive and stamina until then. And boy, it'd be nice if they came and give me that immortality.
 
 [02:36:15] Art Bell:  
-Yeah, but they really aren't. They're not just talking about immortality. They're talking about taking you back to your prime and stopping the aging process. Wow.
+Yeah, but they really aren't. They're not just talking about immortality. They're talking about taking you back to your prime and stopping the aging process.
 
 [02:36:23] George Carlin:  
-Well, look.
+Wow. Well, look.
 
 [02:36:24] Art Bell:  
 I don't know if that'd be good, actually.

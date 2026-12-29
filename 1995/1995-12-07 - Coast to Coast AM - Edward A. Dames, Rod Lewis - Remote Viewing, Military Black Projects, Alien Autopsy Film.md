@@ -567,7 +567,13 @@ Well, I'm speculating. I, I, when I say this, and it's my personal opinion, I th
 Well, the military intelligence people seem to be prepared to say, in essence, we're turning it over to the private sector. I assume they meant people like you. But if this was so effective for the military, I can't imagine the intelligence folks casting it off to the private sector.
 
 [01:00:04] Edward A. Dames:  
-Well, I've been involved in a lot of very, very deep dark black projects in my career, and I have to say that I have never dealt or been assigned to a unit that has suffered more ostracism, more been looked upon with more fear, more jealousy than that unit that I was assigned to.
+Well, I've been involved in a lot of very, very deep dark black projects in my career, and I have to say that I have never dealt or been assigned to a unit that has suffered more ostracism,
+
+[01:00:19] Art Bell:  
+Mm-hmm.
+
+[01:00:19] Edward A. Dames:  
+More been looked upon with more fear, more jealousy than that unit that I was assigned to.
 
 [01:00:28] Art Bell:  
 I can imagine that.
@@ -696,7 +702,7 @@ A lot of science, research, and development types of companies who are intereste
 AIDS research.
 
 [01:12:50] Edward A. Dames:  
-Yeah, some AIDS research. We actually had almost land on the project to look at the origin of AIDS. Now, now we have to be careful when we do something like this too. AIDS is both a disease and a virus. So when you're searching the collective unconscious, the way that we do it in a very rigorous systematic manner, if we are looking for the origin of the AIDS virus, we can go back 10,000, 40,000 years, where appeared to be a canine virus that jumped ship and became simian or monkey born. But if we look for if we just target the topical idea of AIDS, then we see a number of a couple decades ago its its beginnings as a pandemic. So we have to be very careful about what we call cueing those search terms.
+Yeah, some AIDS research. We actually had a- almost landed the project to look at the origin of AIDS. Now, now we have to be careful when we do something like this too. AIDS is both a disease and a virus. So when you're searching the collective unconscious, the way that we do it in a very rigorous systematic manner, if we are looking for the origin of the AIDS virus, we can go back 10,000, 40,000 years, where appeared to be a canine virus that jumped ship and became simian or monkey born. But if we look for if we just target the topical idea of AIDS, then we see a number of a couple decades ago its its beginnings as a pandemic. So we have to be very careful about what we call cueing those search terms.
 
 [01:13:37] Art Bell:  
 All right, you keep using the term collective unconscious. Now delineate that kind of work with a specific target. How do you collect information from the collective? And by that, I assume you mean the world's unconscious,
@@ -751,7 +757,7 @@ Yes,
 That also will transmit this bovine AIDS that will not affect adults as much as infants who lack the immune system to handle it. And actually, the situation gets grimmer after that.
 
 [01:16:52] Art Bell:  
-Grimmer. All right, I am not as sensitive any more than anybody else, but I watch the news. I've done this show, you know, news-oriented program for 11 years now. This particular program. So every day, I do homework and I watch the news, and I have come to coin or use a word called the quickening. I call it that. Whether it's economic, political, social, in every single area of human endeavor, events appear to be accelerating toward I don't know what, but I can just feel it, and so I've called it the quickening, and it kind of gone on. Do you feel what I feel? To me, it's just the hair stands up on the back of my neck, the other shoe about to fall kind of feeling, the acceleration of events. Is there anything to that?
+Grimmer. All right, I am not a sensitive any more than anybody else, but I watch the news. I've done this show, you know, news-oriented program for 11 years now. This particular program. So every day, I do homework and I watch the news, and I have come to coin or use a word called the quickening. I call it that. Whether it's economic, political, social, in every single area of human endeavor, events appear to be accelerating toward I don't know what, but I can just feel it, and so I've called it the quickening, and it kind of gone on. Do you feel what I feel? To me, it's just the hair stands up on the back of my neck, the other shoe about to fall kind of feeling, the acceleration of events. Is there anything to that?
 
 [01:17:45] Edward A. Dames:  
 I think we're in for a lot of character building opportunities as as corporately, world body. One of my best remote viewers. I took the best and the brightest from the military team and employed them in my company. One of them is still on active duty with the Defense Intelligence Agency. He has an explanation. Well, actually, he has a good description of what he and those of us on the team feel is happening. The Wankel engine, as you know, needs a governor on it. It's a rotary engine.
