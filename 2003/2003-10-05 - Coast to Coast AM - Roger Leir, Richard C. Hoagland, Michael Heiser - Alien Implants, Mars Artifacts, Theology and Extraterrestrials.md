@@ -1451,7 +1451,13 @@ But there are some of these little problems involved. It's what an 18-month trip
 No, no, no, no, no, no, no. No, a Type One trajectory would get there in six to seven months.
 
 [01:16:12] Art Bell:  
-Six to seven. Yeah, that's pretty good.
+Six to seven.
+
+[01:16:13] Richard C. Hoagland:  
+Yeah.
+
+[01:16:13] Art Bell:  
+That's pretty good.
 
 [01:16:14] Richard C. Hoagland:  
 And you wouldn't leave until you had your basing already there. The beauty of Zubrin's idea, which is a refinement of von Braun's idea and a bunch of other ideas, is that you send your supplies and your habitats and your fuel mechanism to come home ahead of you.

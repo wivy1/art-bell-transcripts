@@ -302,10 +302,16 @@ Yeah. And my son saw me. He said, "Did you unplug the camera?" I said, "No." And
 Right.
 
 [00:25:01] Elaine:  
-and there he was. He was hiding behind a big round bale of hay, and you could see him from his middle of his face up, and his eyes were yellow; they were glowing in the light. Right. And he just slowly, slowly sank down behind the hay bale.
+and there he was. He was hiding behind a big round bale of hay, and you could see him from his middle of his face up, and his eyes were yellow; they were glowing in the light.
+
+[00:25:16] Art Bell:  
+Right.
+
+[00:25:17] Elaine:  
+And he just slowly, slowly sank down behind the hay bale.
 
 [00:25:23] Art Bell:  
-Do you think of this creature as gentle in any way?
+Huh. Do you think of this creature as gentle in any way?
 
 [00:25:31] Elaine:  
 I think this creature has many emotions. As much as I have tried to befriend him and gain his confidence and all, he got mad at me last week when I went outside with the camera and I wasn't even trying to film him. I was looking at something in the sky, and he screamed at me, and it scared me to death. And I came running in the house as fast as I could and raised the kitchen window. And he screamed about three or four times at me, and he was mad.

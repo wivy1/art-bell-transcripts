@@ -3189,7 +3189,7 @@ Yep.
 My God.
 
 [01:50:16] Caller 44 (Rob):  
-Straight up.
+Straight up. I've never seen anything-
 
 [01:50:16] Art Bell:  
 So straight up to a speaker system.

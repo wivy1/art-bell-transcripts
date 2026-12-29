@@ -905,10 +905,16 @@ Oh, Art, this is Craig from Lawton.
 Lawton, Oklahoma. Yes, Craig.
 
 [01:03:50] Caller 2 (Craig):  
-Mike, are you aware of any of the accusations coming out of KPOC out of Ponca City, that the ATF may have had McVeigh under surveillance before the bombing? Have you heard anything about that?
+Mike, are you aware of any of the accusations coming out of KPOC out of Ponca City, that the ATF may have had McVeigh under surveillance before the bombing? Have you heard anything about that? Run across any-
 
 [01:04:04] Mike:  
-Craig, I'd rather not even comment on that. It's okay. It's a completely different area here, and you know, I'd rather not say whether if I even know anything about that.
+Craig, I'd rather not even comment on that. It's-
+
+[01:04:09] Caller 2 (Craig):  
+Okay, that's-
+
+[01:04:09] Mike:  
+It's a completely different area here, and you know, I'd rather not say whether if I even know anything about that.
 
 [01:04:16] Caller 2 (Craig):  
 Okay, well, good work up there. Keep it up.

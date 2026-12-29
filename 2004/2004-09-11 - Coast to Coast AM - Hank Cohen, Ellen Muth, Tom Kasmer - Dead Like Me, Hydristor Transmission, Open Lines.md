@@ -2922,7 +2922,13 @@ Well, I guess so.
 Well, good. You should be. I mean, after all, if Satan isn't everything you thought, and hell isn't everything that you thought it was, you're in for a rough ride.
 
 [02:35:56] Caller 9:  
-Well, I think I am pretty much I know who Satan or Set or Seth Typhona is, and his kingdom awaits me, and I will happily go there. You know, you kind of made a reference before the break that I was probably kind of BSing, but I assure you.
+Well, I think I am pretty much I know who Satan or Set or Seth Typhona is,
+
+[02:36:04] Art Bell:  
+Mm.
+
+[02:36:05] Caller 9:  
+And his kingdom awaits me, and I will happily go there. You know, you kind of made a reference before the break that I was probably kind of BSing, but I assure you.
 
 [02:36:18] Art Bell:  
 Well, I alluded to that possibility.

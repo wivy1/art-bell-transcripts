@@ -1457,10 +1457,10 @@ My premise is that look at all of this. Look at all of this. We need to be looki
 Why hasn't it been on? I mean, these are serious medical studies, and if there are now backups to the first serious one, at least one other confirming it, confirming the first one. That ought to be on with Dan Rather and Tom Brokaw.
 
 [01:38:26] Carla Wills-Brandon:  
-People, they do not want to look at this. We live in a very death-
+People, they do not want to look at this. We live in a very death-phobic society.
 
-[01:38:32] Art Bell:  
-Why the hell not? How short a time are we on Earth? Where what more important question is there than the meaning of why we're here, and whether there's anything that follows this very short time on Earth? What greater question is there than that?
+[01:38:31] Art Bell:  
+Why the hell not? Why the hell not? How short a time are we on Earth? Where what more important question is there than the meaning of why we're here, and whether there's anything that follows this very short time on Earth? What greater question is there than that?
 
 [01:38:51] Carla Wills-Brandon:  
 Exactly. But do you know how hard it is to get research funding?

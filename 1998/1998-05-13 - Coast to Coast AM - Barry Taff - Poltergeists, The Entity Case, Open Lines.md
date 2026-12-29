@@ -1808,7 +1808,13 @@ Yes.
 Where possibly could you go with further dimensions than what we know of? You know, space and time. I mean, what other dimensions could there possibly be out there?
 
 [02:43:13] Barry Taff:  
-Well, I mean, the most simplistic response is that the fourth dimension is that it would be a temporal dimension in which space doesn't have any meaning, nor does time. Where you're sort of you're in a realm. The idea is, like Einstein said, at the speed of light you could circumnavigate the universe in 40 years. Theoretically, if you reach the speed of light or surpass it, you can travel vast distances in virtually no time for yourself. That would be another dimension, in essence. If you exceed light speed and go superluminal, the universe is yours. What that would do to life, you know, when you got back to Earth, how much time would go by? God only knows. But that implies that you're changing your dimensional status because you know the whole idea of mass increasing, you know, as you increase speed and energy. There's obviously another realm there.
+Well, I mean, the most simplistic response is that the fourth dimension is that it would be a temporal dimension in which space doesn't have any meaning, nor does time. Where you're sort of you're in a realm. The idea is, like Einstein said, at the speed of light you could circumnavigate the universe in 40 years. Theoretically, if you reach the speed of light or surpass it, you can travel vast distances in virtually no time for yourself. That would be another dimension, in essence. If you exceed light speed and go superluminal, the universe is yours. What that would do to life, you know, when you got back to Earth, how much time would go by? God only knows. But that implies that you're changing your dimensional status because you know the whole idea of mass increasing, you know, as you increase
+
+[02:44:00] Art Bell:  
+Sure.
+
+[02:44:00] Barry Taff:  
+speed and energy. There's obviously another realm there.
 
 [02:44:03] Art Bell:  
 Well, here's one for you, and I presume that you may have heard of this or maybe you haven't, but it's big news. They scientists have now detected, as of a few days ago, a gamma ray burst from 12 billion light years out that they are now declaring to be probably equal in size to the Big Bang that created all that we know. I mean, let's see how can they put it? So massive they said was the blast that for seconds it was as luminous as all the stars and all the galaxies in the universe. 12 billion light years out, and another Big Bang just occurred, or well, of course, occurred a long time ago. But that's pretty weird stuff. In other words, out there at the edge of what we know to be our expanding universe, something happened, like happened here, or else there were multiple bangs, and we're just now becoming aware of it. And we're all living in these little individual bubbles that only occasionally attach to each other and allow movement through.

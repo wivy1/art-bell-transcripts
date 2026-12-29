@@ -824,7 +824,13 @@ And then I watched what I saw and the coordinate that they gave me, I then saw t
 What? Wait a minute. What is a red mercury bomb?
 
 [01:18:26] Sean David Morton:  
-Right. This is what I found out. Now, this was '94 when he was talking about this in this transference in '96. And as I understand it, they didn't even invent this until about '95, '96. I could be wrong on this, but what it is, it's a radioactive isotope that comes out of South Africa. And what this stuff does is it sort of this isotope can be used to actually amp up the radioactivity and kill power, if you will, of a rather crude briefcase-style nuclear device.
+Right. This is what I found out. Now, this was '94 when he was talking about this in this transference in '96. And as I understand it, they didn't even invent this until about '95, '96. I could be wrong on this.
+
+[01:18:39] Art Bell:  
+I still don't know what it is.
+
+[01:18:39] Sean David Morton:  
+But what it is, it's a radioactive isotope that comes out of South Africa. And what this stuff does is it sort of this isotope can be used to actually amp up the radioactivity and kill power, if you will, of a rather crude briefcase-style nuclear device.
 
 [01:18:58] Art Bell:  
 An actual nuclear device, or just a dirty bomb?

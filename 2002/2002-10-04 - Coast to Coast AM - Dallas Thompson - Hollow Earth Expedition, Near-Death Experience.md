@@ -104,7 +104,13 @@ Mariah.
 And I started thinking about this name.
 
 [00:23:21] Art Bell:  
-Really? And let me give you a clue. I know a Mariah. Mariah Carey, right?
+Really?
+
+[00:23:22] Caller 1 (Chris):  
+And-
+
+[00:23:23] Art Bell:  
+Let me give you a qu- I know a Mariah. Mariah Carey, right?
 
 [00:23:25] Caller 1 (Chris):  
 No.
@@ -1250,10 +1256,10 @@ Okay, let's cover that for a second. The SoloTrek. No, in fact, we'll get to tha
 Yes, exactly. I've actually worked with this film crew before, and I'd like to touch on this story. It's really interesting.
 
 [01:05:39] Art Bell:  
-Well, all right. Please do. Okay,
+Uh-huh. Well, all right. Please do.
 
 [01:05:43] Dallas Thompson:  
-It has to do with my Kahuna. I lived in Hawaii. Actually, my family's been off and on Hawaii 20 years now. Pop was in the Air Force, crypto and stenography, and my brother is actually a lifeguard and attends university. Anyways, I moved up there, I met the Kahuna, and it was really, really odd. I was out on the North Shore, barefoot in the jungle, up above the North Shore, looking down, enjoying my day, and I felt the presence or being looking upon me. And as I made a peripheral eye contact, he was basically blended in, and just like he was gone in a blink of the eye, he was in front of me, and I was stunned and shocked. And it was a man with gray hair and a gray beard, and his name was Kahuna, and he owned half of Maui, by the way.
+Okay, it has to do with my Kahuna. I lived in Hawaii. Actually, my family's been off and on Hawaii 20 years now. Pop was in the Air Force, crypto and stenography, and my brother is actually a lifeguard and attends university. Anyways, I moved up there, I met the Kahuna, and it was really, really odd. I was out on the North Shore, barefoot in the jungle, up above the North Shore, looking down, enjoying my day, and I felt the presence or being looking upon me. And as I made a peripheral eye contact, he was basically blended in, and just like he was gone in a blink of the eye, he was in front of me, and I was stunned and shocked. And it was a man with gray hair and a gray beard, and his name was Kahuna, and he owned half of Maui, by the way.
 
 [01:06:39] Art Bell:  
 Oh, so pretty well off.
@@ -2717,10 +2723,10 @@ Yes.
 Now that raises another concern for me. I mean, anybody who plans to take a flying vehicle into the hole at the North Pole and then on down into the center of the Earth and is legally blind, right there, I see a problem, Dallas.
 
 [01:51:16] Dallas Thompson:  
-Actually,
+Actually, no, because-
 
 [01:51:16] Art Bell:  
-No, a potential problem anyway.
+A potential problem anyway.
 
 [01:51:18] Dallas Thompson:  
 No, actually, my sight's actually better than ever was, and it happened from the bright light I saw during my NDE experience. That's when I went to the medical doctors, and they said my retinas were burned.
@@ -3086,10 +3092,10 @@ Well, that's going to be the drama. You know, that's going to be the big drama.
 Right. My question is, as an amateur filmmaker myself, it's almost impossible to get funding, and I wondered, can you tell me, Dallas, who is backing you on this? I mean, I know that I noticed that sometimes, like on National Geographic Explorer, you know, they have really exquisite photography and programming and so forth. How? Who is backing you?
 
 [01:59:26] Art Bell:  
-All right. Well, now I want to be careful here. Yeah.
+All right. Well, now I want to be careful here.
 
 [01:59:29] Dallas Thompson:  
-Well, my contacts are remaining anonymous, but we.
+Yeah. Well, my contacts are remaining anonymous, but we did-
 
 [01:59:34] Art Bell:  
 But there is no question. I mean, you have solid financial.
@@ -3722,10 +3728,10 @@ Oh WLS, yes, sir.
 Yes, May 24, 2003. I can't help but think your guest must be thinking that he wants to do this before Planet X takes place.
 
 [02:15:47] Art Bell:  
-Yeah, that's probably a safe call. Yeah,
+Yeah, that's probably a safe call.
 
 [02:15:49] Dallas Thompson:  
-Planet X, the shift in general. I just it's not that I'm I'll sit in a lawn chair in the middle of it. I just want to guide some people that have a lot to offer to some safe spots to make sure that we have some you know star children that make it through the shift. People have said I'm Indigo, and that's a possibility too.
+Yeah, Planet X, the shift in general. I just it's not that I'm I'll sit in a lawn chair in the middle of it. I just want to guide some people that have a lot to offer to some safe spots to make sure that we have some you know star children that make it through the shift. People have said I'm Indigo, and that's a possibility too.
 
 [02:16:06] Caller 12 (Mark):  
 Have you talked with Mark Hazlewood?
@@ -4220,10 +4226,7 @@ We're just getting toward the turbulence.
 The fan.
 
 [02:30:34] Dallas Thompson:  
-Yes.
-
-[02:30:36] Dallas Thompson:  
-Exactly.
+Yes. Exactly.
 
 [02:30:36] Art Bell:  
 All right. Anything else, dear?
@@ -4766,7 +4769,13 @@ Well, it's one of these things that if it doesn't come to be, just like you know
 Oh yeah.
 
 [02:41:46] Caller 20 (Todd):  
-Is going to fall into the ocean. That's if this for some reason doesn't come to pass. Who's going to be held responsible?
+Is going to fall into the ocean.
+
+[02:41:48] Art Bell:  
+That's a good p-
+
+[02:41:48] Caller 20 (Todd):  
+If this for some reason doesn't come to pass, who's going to be held responsible?
 
 [02:41:53] Art Bell:  
 Yeah, Dallas.

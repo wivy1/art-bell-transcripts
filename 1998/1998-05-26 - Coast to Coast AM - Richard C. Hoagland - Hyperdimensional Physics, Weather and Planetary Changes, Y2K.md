@@ -1178,7 +1178,7 @@ Dewey and his guys said, and I've talked to the people at the institute in you k
 All right. Suppose I-
 
 [01:16:56] Richard C. Hoagland:  
-Put more energy into this dimension.
+Which put more energy into this dimension.
 
 [01:16:57] Art Bell:  
 Right. Suppose I say, okay, fine to all of that. I want to know what it means. We all know the weather has taken a change for the worse. El Nino, whatever you want to call it.

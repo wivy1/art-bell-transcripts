@@ -95,7 +95,13 @@ Yes, he he himself indeed would like to have been pope, and in the last big publ
 How does that compare to the national number?
 
 [00:11:31] Malachi Martin:  
-That compares rather badly with the national number. It's not as bad as that. And then several churches were closed in his time. Catholicism, as a mode of devotion to God and to Christ and to the angels and saints, and which is the essence of Catholicism, did not flourish under Cardinal Bernardin. We can't fool ourselves that it did. But he was a great public public leader in the sense that he took a lead and he managed very carefully and skillfully, with almost an extraordinary touch, he managed that very powerful body of men, two two eight zero two hundred and eighty of them, called the American Bishops or the National Conference of Catholic Bishops, the NCCB, with his political arm, the NCCC. That's the the the the it's the political arm of the bishops in America. He managed that, and he also during his time he forced the hand of John Paul II in several points, and he forced them by using skillfully the Vatican's dependence on American money, American contributions from the bishops, to Vatican out of the red.
+That compares rather badly with the national number. It's not as bad as that. And then several churches were closed in his time. Catholicism, as a mode of devotion to God and to Christ and to the angels and saints, and which is the essence of Catholicism, did not flourish under Cardinal Bernardin. We can't fool ourselves that it did. But he was a great public public leader in the sense that he took a lead and he managed very carefully and skillfully, with almost an extraordinary touch, he managed that very powerful body of men, two two eight zero two hundred and eighty of them, called the American Bishops or the National Conference of Catholic Bishops, the NCCB, with his political arm, the NCCC. That's the the the the it's the political arm of the bishops in America. He managed that, and he also during his time he forced the hand of John Paul II in several points, and he forced them by using skillfully the Vatican's dependence on American money, American contributions from the bishops-
+
+[00:12:44] Art Bell:  
+Mm-hmm.
+
+[00:12:45] Malachi Martin:  
+To keep the Vatican out of the red.
 
 [00:12:46] Art Bell:  
 So even for the Vatican, money talks.

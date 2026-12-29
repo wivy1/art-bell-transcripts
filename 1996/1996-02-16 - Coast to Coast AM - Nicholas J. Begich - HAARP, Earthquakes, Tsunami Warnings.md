@@ -1534,7 +1534,13 @@ What he envisioned was first of all a white noise generator, which is which soun
 Right.
 
 [03:02:47] Nicholas J. Begich:  
-On the output side of the power amplifier, connect a conductor and loop that conductor around the area that you want to protect. And you have to make sure everything matches so you get the circuit to work correctly. But what it'll do is it'll create a field of yes, and what will happen there is it keeps the ELF from locking on to a biological system like a human being.
+On the output side of the power amplifier, connect a conductor and loop that conductor around the area that you want to protect. And you have to make sure everything matches so you get the circuit to work correctly. But what it'll do is it'll create a field of a bas-
+
+[03:03:02] Art Bell:  
+White noise?
+
+[03:03:03] Nicholas J. Begich:  
+Yes, and what will happen there is it keeps the ELF from locking on to a biological system like a human being.
 
 [03:03:11] Art Bell:  
 Sure.

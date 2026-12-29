@@ -2237,16 +2237,16 @@ Okay. Making a major point.
 All right. Well, we'll get to that. 4,000 mammals. Let's just restrict it to the real nostrils here. All right. Right. Birds have nostrils, aren't you? So I'm okay, but sir, just for the sake of this argument, you're winning, I think. 4,000 nostrils in mammals. Now that's a big collection for Noah, and just how big could the ark have been? What are we missing, Doctor?
 
 [02:08:17] Kent Hovind:  
-Well, he's counting species. Well, the Bible says nothing about species. The Bible says bring the basic kinds. A dog, a wolf, and a coyote are different species, but they're obviously the same kind of animal. And they're still interbreedable.
+Well, he's counting species. Well, the Bible says nothing about species. The Bible says bring the basic kinds. A dog, a wolf, and a coyote are different species, but they're obviously the same kind of animal. And they're still interfertile.
 
 [02:08:30] Caller 12:  
-A species cannot breed with another species. Species by definition are
+A species cannot breed with another species. Species by definition are-
 
 [02:08:36] Kent Hovind:  
-Mistaken. Okay, no, that's-
+You're mistaken. Okay?
 
 [02:08:38] Caller 12:  
-That's a fact.
+No, that's- that's a fact.
 
 [02:08:39] Kent Hovind:  
 A dog and a wolf can breed, and they are a different species. Look it up. I'm telling you, the fact that modern science has listed x number zillion species.

@@ -720,7 +720,7 @@ The telephone number is 310-217-7579. That's 310-217-7579. And I have the Delphi
 By the way, you have reviewed Sean's prophecies, Vance's prophecies, and how? What is his percentage of success?
 
 [01:06:55] Sean David Morton:  
-Well, when we when Vance and I originally came together, I had heard about Vance's case in 1990 because I was in Gulf Breeze working with his documentary crew when they got arrested. I put together some information on him. I'd never actually seen the prophecies or predictions. I had pitched the story to Unsolved Mysteries. They didn't buy it. Sightings actually bought it from somebody else, and then Vance and I sort of came together after his sightings appearance. And I thought, well, let's get together and let's tell the story. And the reason I got together with him was because he and I were seeing so much of the same thing that we thought it'd be great to actually resources and kind of fit the pieces together.
+Well, when we when Vance and I originally came together, I had heard about Vance's case in 1990 because I was in Gulf Breeze working with his documentary crew when they got arrested. I put together some information on him. I'd never actually seen the prophecies or predictions. I had pitched the story to Unsolved Mysteries. They didn't buy it. Sightings actually bought it from somebody else, and then Vance and I sort of came together after his sightings appearance. And I thought, well, let's get together and let's tell the story. And the reason I got together with him was because he and I were seeing so much of the same thing that we thought it'd be great to actually pool our resources and kind of fit the pieces together.
 
 [01:07:34] Art Bell:  
 By the way, I am for some reason in touch with the Ancient Prophecies television show. People, are you tied in with them at all?
@@ -2622,7 +2622,7 @@ Well, but I don't think the United States is going to be involved in it. I think
 I don't know. If they nuke New York City, I think we're probably going to be involved.
 
 [03:04:10] Sean David Morton:  
-Well, we'll be involved to an extent of where by that time it'll be a question of whether or not the entire United States actually wants to get involved in the affair, because it is my belief that the United States will not be the United States anymore. They will not be able, if anything, the rest of the country will be warring with the economic interest York and the political interest in Washington. It'll be very much a civil war situation.
+Well, we'll be involved to an extent of where by that time it'll be a question of whether or not the entire United States actually wants to get involved in the affair, because it is my belief that the United States will not be the United States anymore. They will not be able, if anything, the rest of the country will be warring with the economic interest in New York and the political interest in Washington. It'll be very much a civil war situation.
 
 [03:04:36] Art Bell:  
 Boy, it's all coming very quickly, isn't it?

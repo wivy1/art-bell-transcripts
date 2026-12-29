@@ -1616,6 +1616,9 @@ Hey, Richard.
 [02:36:34] Caller 4 (Richard):  
 Hi. My questions have to do with our basic nature. I believe that after looking at missiles and rockets, and tracing it all the way back, it's come to me that it seems to me it's a question of real estate and food, and that the that Darwin and the theory of survival of the fittest, along with our hunter gatherer nature, has forced us into the position that you're talking about, and I think that you're right about that. What I do wonder, and I'd like your thought on, is that and if Bush wins the election, and he and Cheney are both in trouble with the Supreme Court, and end up we end up with a Speaker of the House as President, what will then happen to the people of the country?
 
+[02:37:33] Art Bell:  
+Okay, Sean?
+
 [02:37:33] Sean David Morton:  
 The whole last part of that question didn't make any sense about trouble with the Supreme Court, and I there's no trouble. I mean, half the Supreme Court are all Bush or Reagan nominees, and I mean, if anything, he controls. I'm not exactly. You know, I'm really not sure what the question was.
 

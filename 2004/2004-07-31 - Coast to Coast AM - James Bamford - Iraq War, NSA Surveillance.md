@@ -1250,7 +1250,13 @@ Yes,
 And that's what a lot of people looked at September 11th as. It was a crisis that turned into an opportunity to launch the war that they've always wanted to launch. Again, this is exactly what they talked about on their very first National Security Council meeting in January 30, 2001. They didn't talk about Korea. They didn't talk about Iran. They didn't talk about the Soviet Union.
 
 [01:57:28] Art Bell:  
-But you still, yes, but James, you're suggesting an influence or a motivation that does have to do with Israel, making it. You said making it a safer neighborhood for Israel. Well, if that's not, that just doesn't seem to me to be sufficient reason for young American men and women to die. Maybe Israeli men and women, but not American.
+But you still, you're-
+
+[01:57:29] James Bamford:  
+I mean the former Soviet Union.
+
+[01:57:30] Art Bell:  
+Yes, but James, you're suggesting an influence or a motivation that does have to do with Israel, making it. You said making it a safer neighborhood for Israel. Well, if that's not, that just doesn't seem to me to be sufficient reason for young American men and women to die. Maybe Israeli men and women, but not American.
 
 [01:57:53] James Bamford:  
 I agree 100%. And I, as I said, Israel rejected the plan. But the people who are pushing it were neoconservatives, who one of their top priorities of the whole neoconservative movement is rearranging the dominoes in the Middle East to make the region safe for Israel and safe for the United States. That's has been one of the highest, if not the highest, item on their agenda from the very beginning. And again, if you read or listen to what was said after it was sort of discovered that there were no weapons of mass destruction, that became one of the key points that they then and even now are talking about the fact that well we've made the Middle East a safer place by getting rid of Saddam Hussein and I think that's total nonsense. We made the Middle East a far more dangerous place. We didn't have these people getting killed before the war with Iraq. We're getting them killed today.

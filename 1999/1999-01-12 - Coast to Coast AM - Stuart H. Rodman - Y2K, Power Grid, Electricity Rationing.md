@@ -2456,7 +2456,7 @@ You do too,
 But not for Y2000. Here in the lag world, we just went through a
 
 [02:07:35] Art Bell:  
-Yeah. But my question went to specifically the fact that power company execs are going out buying generators. That's a little
+Yeah. But my question went to specifically the fact that power company execs are going out buying generators. That's a little unsettling.
 
 [02:07:43] Caller 12:  
 Well. If you notice everything you've been talking to people about in Florida. You've been talking to people about up in the northern part of the country,

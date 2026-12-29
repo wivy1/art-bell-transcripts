@@ -2209,10 +2209,10 @@ Yes, they do.
 Yeah.
 
 [02:18:45] Art Bell:  
-And I'll tell you something else. They look like. Thank you for the call. Somebody sent me the doggoneest thing, and I'd love to have you call me. Whoever sent that, it's in glass. It's in a glass tube, and I would say it's about 15 inches long, and that's just a guess. Might be 12, 13. Inside the glass tube, there is a white strip with the symbols on it that were allegedly taken taken from the debris at the Roswell crash. You know what they look like? They look like petroglyphs. Petroglyphs. I can now. I'm not even saying it properly. They look like writings on rock of old, I can never say that word properly. Petracliffs-is that correct? And there's just something hauntingly familiar about it. Maybe you'll get to see it. My understanding is they may show that on the 28th when they show the Roswell film. Don't miss that. Don't forget the 28th. We understand 8 o'clock. Check your local listings Monday night, the 28th. Welcome to the Rock, Easier on the air. Hi
+And I'll tell you something else. They look like. Thank you for the call. Somebody sent me the doggoneest thing, and I'd love to have you call me. Whoever sent that, it's in glass. It's in a glass tube, and I would say it's about 15 inches long, and that's just a guess. Might be 12, 13. Inside the glass tube, there is a white strip with the symbols on it that were allegedly taken taken from the debris at the Roswell crash. You know what they look like? They look like petroglyphs. Petroglyphs. I can now. I'm not even saying it properly. They look like writings on rock of old, I can never say that word properly. Petracliffs-is that correct? And there's just something hauntingly familiar about it. Maybe you'll get to see it. My understanding is they may show that on the 28th when they show the Roswell film. Don't miss that. Don't forget the 28th. We understand 8 o'clock. Check your local listings Monday night, the 28th. West of the Rockies, you're on the air.
 
 [02:20:15] Caller 29:  
-There. I sure would like to get my hands on one of those I-beams from the Roswell thing-is that what you got, or did you just get a strip of paper in the glass?
+Hi there. I sure would like to get my hands on one of those tiny purplish I-beams from the Roswell thing. Is that what you got, or did you just get a strip of paper in the glass?
 
 [02:20:27] Art Bell:  
 Well, no, it's not paper, and it's in liquid. It's kind of strange. It's in liquid. Yes, sir.

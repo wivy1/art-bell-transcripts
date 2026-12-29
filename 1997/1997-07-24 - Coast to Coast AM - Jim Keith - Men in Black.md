@@ -938,7 +938,13 @@ You know, it's interesting you should say that because I've got a fax here that 
 Or a lot of them look Asian. There, I don't necessarily think that they're Orientals because there are other factors involved here too. Many of them have very long fingers, elongated faces. Their temperatures are cold, but indeed that Oriental or even Tahitian is a very common element in men in black stories.
 
 [01:11:19] Art Bell:  
-Well, I suppose that anything that would describe a being or a person with slanted eyes might be described by most people in a generalized way as Oriental. It could be. First-time caller line. You're on the air with Jim Keith. Hi.
+Well, I suppose that anything that would describe a being or a person with slitted or slanted eyes might be described by most people in a generalized way as Oriental.
+
+[01:11:32] Jim Keith:  
+It could be. Could be.
+
+[01:11:33] Art Bell:  
+Okay. First-time caller line. You're on the air with Jim Keith. Hi.
 
 [01:11:37] Caller 8 (Gina):  
 Hi, Art. This is Gina from Sacramento.

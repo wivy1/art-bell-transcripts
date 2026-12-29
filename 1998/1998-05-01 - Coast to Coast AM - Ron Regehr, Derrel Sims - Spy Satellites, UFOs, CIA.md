@@ -1449,7 +1449,7 @@ The same thing is true of satellites. We're looking straight down. Excellent, ex
 How many spy satellites do you think we have in orbit of one sort or another?
 
 [01:09:57] Ron Regehr:  
-The number's classified. Let's just say if we have a constellation of three satellites in We could have a stereo picture of anywhere on the Earth's surface at any time. We probably want a backup or two in case one of those were to fail.
+The number's classified. Let's just say if we have a constellation of three satellites in geosynchronous orbit, we could have a stereo picture of anywhere on the Earth's surface at any time. We probably want a backup or two in case one of those were to fail.
 
 [01:10:21] Art Bell:  
 Yes. Oh, yes.

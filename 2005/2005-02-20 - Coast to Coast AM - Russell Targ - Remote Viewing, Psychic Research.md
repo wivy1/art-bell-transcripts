@@ -643,10 +643,16 @@ A boring task.
 It would be difficult for a remote viewer to sit in a toll booth next to the toll taker.
 
 [01:00:28] Art Bell:  
-Oh well, I wasn't suggesting that so much as sitting. I suppose remote viewing doesn't have to be located right at the place where the bomb passes, right? Remote viewing.
+Oh well, I wasn't suggesting that so much as sitting. I suppose remote viewing doesn't have to be located right at the place where the bomb passes, right? Remote viewing is-
 
 [01:00:38] Russell Targ:  
-Remote viewer could have a kind of global task focusing on what's the next hazard?
+Yeah, the remote viewer could have a kind of global task-
+
+[01:00:41] Art Bell:  
+Yeah.
+
+[01:00:41] Russell Targ:  
+Focusing on what's the next hazard?
 
 [01:00:46] Art Bell:  
 Exactly. I mean, how can we not be doing this, Russell? How can we not be doing it if you really believe in what you were doing and you really believe that these results were real and you're quoting us results? How can we not be doing it?

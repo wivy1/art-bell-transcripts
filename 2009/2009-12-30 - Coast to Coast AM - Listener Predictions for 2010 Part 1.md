@@ -653,16 +653,10 @@ Josie.
 Josie has a prediction for us.
 
 [00:51:06] Caller 13 (Josie):  
-My prediction is basically a mass awakening, like, or you know, so everyone's just kind of more accepting of the paranormal and the extraterrestrial and things like that.
+My prediction is basically a mass awakening, like, or you know, so everyone's just kind of more accepting of the paranormal and the extraterrestrial and things like that. You know, they're not so skeptical.
 
 [00:51:21] Art Bell:  
-Mass awakening.
-
-[00:51:23] Caller 13 (Josie):  
-So,
-
-[00:51:23] Art Bell:  
-Yeah, but there would have to be an event that would precede that, some kind of, some sort of event that would occur. I think that would cause people to sort of awaken.
+Mass awakening. Yeah, but there would have to be an event that would precede that, some kind of, some sort of event that would occur. I think that would cause people to sort of awaken.
 
 [00:51:34] Caller 13 (Josie):  
 Well, I mean, I feel like since we're kind of approaching the ion belt, we're slowly becoming more psychically aware of things. I mean, like you look at TV shows; like there's more ghost shows on, conspiracy shows. You know, like Jesse Ventura and stuff. And so, I think people are becoming more and more accepting of it, and they're less like, "Oh, that's not; that's just BS."

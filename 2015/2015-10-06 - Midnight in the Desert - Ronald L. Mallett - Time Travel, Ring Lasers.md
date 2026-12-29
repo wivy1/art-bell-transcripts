@@ -854,7 +854,7 @@ Would it still be valuable to us, or could it? You know, because some of the inf
 But no, but it not on the physics level, but on a technological level. In other words, we could be. This is be some. Let's suppose that someone sends information back, and we were thinking that it was a cure. Here, okay, it could actually be a disease.
 
 [01:49:21] Art Bell:  
-Yes, yes, yes. So it could be either immensely harmful or helpful. Who would know?
+Yes, yes, yes, yes. So it could be either immensely harmful or helpful. Who would know?
 
 [01:49:27] Ronald L. Mallett:  
 That would be a real problem, but as far as the basic laws of physics, they have to be the same, or we won't be able to get the information from them at all. In other words, the basic laws of physics have to be the same in both of them.

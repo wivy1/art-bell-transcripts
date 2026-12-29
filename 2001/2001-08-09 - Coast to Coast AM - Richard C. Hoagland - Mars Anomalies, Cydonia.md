@@ -1868,10 +1868,10 @@ Exactly.
 Yeah.
 
 [01:28:35] Richard C. Hoagland:  
-In other words, above 32 degrees
+In other words, above 32 degrees Fahrenheit.
 
 [01:28:36] Art Bell:  
-Fahrenheit. Sure. Sure.
+Sure. Sure. Sure.
 
 [01:28:37] Richard C. Hoagland:  
 Now the theory says, well, wait a minute. Even if you had water, as soon as it hits the air, it's going to evaporate. So if you have a liquid pool, it'll go poof. It'll disappear within minutes. But if you wet the ground from underneath, and the ground has certain properties, and we'll get into that in a minute, you might be able to have liquid water that would stay liquid, wetting the ground like a sponge. You know how you can wet a sponge from underneath and it seeps up through.

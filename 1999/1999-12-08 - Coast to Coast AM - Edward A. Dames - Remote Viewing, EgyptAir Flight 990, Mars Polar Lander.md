@@ -1034,10 +1034,10 @@ If it's not, it's not meant to be.
 Well, that's a good point. Hold it right there. We'll be right back. I'm Art Bell. This is Coast to Coast AM. Ed Dames will be right back with your phone calls.
 
 [01:14:48] Art Bell:  
-There's just been another, another school shooting, again and again and again and again. Whether it's an adult another student, our children are killing each other. Our adults are killing our children. What in the hell is going on? Is that something you've looked at? If you
+There's just been another, another school shooting, again and again and again and again. Whether it's an adult another student, our children are killing each other. Our adults are killing our children. What in the hell is going on? Is that something you've looked at?
 
 [01:15:11] Edward A. Dames:  
-Recall, yes. That is that was the incentive. Children killing children, an unprecedented thing. That was the incentive. Yes, sir. For why I looked in behind the scenes about a year year ago at the idea that there may be some outside force that's influencing people, and that inspired me to take a look and see if that was indeed the case. That's when I turned my attention to the idea of Satan.
+If you recall, yes. That is- that was the incentive. Children killing children, an unprecedented thing. That was the incentive. Yes, sir. For why I looked in behind the scenes about a year year ago at the idea that there may be some outside force that's influencing people, and that inspired me to take a look and see if that was indeed the case. That's when I turned my attention to the idea of Satan.
 
 [01:15:45] Art Bell:  
 Recall, and I, you know, I just had to ask again because you said there's going to be a lot more of it, and unfortunately, you've been dead on on that one too. There's been a lot more of it, just unbelievable stuff. I, you almost cannot attribute it to anything but satanic influence. I mean, it just wouldn't happen. Children just don't go into a school and randomly start shooting their fellow students and teachers. It just doesn't happen. Except it's happening more and more. I don't know. All right. Anyway, I promise. So, first-time caller line, you're on the air with Major Ed Dames. Hi.

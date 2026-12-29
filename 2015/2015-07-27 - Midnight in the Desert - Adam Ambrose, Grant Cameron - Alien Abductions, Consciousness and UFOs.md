@@ -369,7 +369,13 @@ Do you think that's true? 80% hoaxed.
 Well, I mean, I'm just giving Colin Andrews' figure. I'm not an expert on crop-
 
 [00:37:02] Art Bell:  
-Oh no, I know. I was just asking if you agree with that. I mean, I've seen so many of them, and yeah, there's a few I don't know, kind of funky ones, but there are most of them are gorgeous beyond
+Oh no, I know. I was just asking if you agree with that. I mean, I've seen so many of them, and yeah, there's a few I don't know, kind of funky ones, but-
+
+[00:37:10] Grant Cameron:  
+Yeah.
+
+[00:37:10] Art Bell:  
+There are- most of them are gorgeous beyond
 
 [00:37:13] Grant Cameron:  
 Beautiful. Yeah.
@@ -779,10 +785,22 @@ God, I would love to hear that. I would love to hear it.
 In fact, you interviewed me when we were talking about it.
 
 [01:11:27] Art Bell:  
-We could have. We could have. Too bad. I guess you didn't get an opportunity to do a follow-up, did you?
+We could have. We could have.
+
+[01:11:30] Grant Cameron:  
+I'll send it to you.
+
+[01:11:30] Art Bell:  
+Well, too bad. I guess you didn't get an opportunity to do a follow-up, did you?
 
 [01:11:35] Grant Cameron:  
-Well, no, because they cut me off. I didn't even hear the answer to the question. They cut me off immediately, and then what happened was Diane Rehm, who's running the show, said, "Mr. Cheney, have you had any meetings on UFOs since you got in the White House?" And at that point, he sort of caught his ground and he said, "No, we've had no UFO meetings since I got to the White House." And I don't think he ever went on a really radio talk show after that. I mean, because the next five questions after my question about the UFOs were all on Halliburton, how he was ripping people off with Halliburton, and he was furious by the end of that show.
+Well, no, because they cut me off.
+
+[01:11:37] Art Bell:  
+Yeah, there you go.
+
+[01:11:37] Grant Cameron:  
+I didn't even hear the answer to the question. They cut me off immediately, and then what happened was Diane Rehm, who's running the show, said, "Mr. Cheney, have you had any meetings on UFOs since you got in the White House?" And at that point, he sort of caught his ground and he said, "No, we've had no UFO meetings since I got to the White House." And I don't think he ever went on a really radio talk show after that. I mean, because the next five questions after my question about the UFOs were all on Halliburton, how he was ripping people off with Halliburton, and he was furious by the end of that show.
 
 [01:12:08] Art Bell:  
 I bet he was.

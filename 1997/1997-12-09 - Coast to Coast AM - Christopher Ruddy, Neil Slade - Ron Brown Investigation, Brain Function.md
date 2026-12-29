@@ -2054,7 +2054,25 @@ Because you've already computed that scenario in your brain, and so it all feels
 Excellent, Neil. Excellent. All right. Does that answer your question, caller?
 
 [02:10:17] Caller 3 (Steve):  
-Well, no, my, I'm sorry. Okay. I thought it was excellent myself, but my take on that is something along the lines of your left hemisphere and your right hemisphere each other through those electrical neurons that you were talking about, and occasionally, like a car, you might misfire, a spark. So the left hand, say you're coming up on a town you've no you know you've never been in, and as you go through the town, the right-hand part of your brain sees something and shoots it over to the left-hand side of the brain, but it misfires right then. And so on the next time that it shoots across the neurons, the left side gets the information and it says it was and it got the information a nanosecond late that time. So it's like,
+Well, no, my- No, I'm sorry. Okay.
+
+[02:10:21] Art Bell:  
+I thought it was excellent myself, but-
+
+[02:10:23] Caller 3 (Steve):  
+My take on that is something along the lines of your left hemisphere and your right hemisphere talk to each other.
+
+[02:10:31] Neil Slade:  
+Mm-hmm.
+
+[02:10:31] Caller 3 (Steve):  
+Through those electrical neurons that you were talking about.
+
+[02:10:35] Neil Slade:  
+Uh-huh.
+
+[02:10:36] Caller 3 (Steve):  
+And occasionally, like a car, you might misfire, a spark. So the left hand, say you're coming up on a town you've no you know you've never been in, and as you go through the town, the right-hand part of your brain sees something and shoots it over to the left-hand side of the brain, but it misfires right then. And so on the next time that it shoots across the neurons, the left side gets the information and it says it was and it got the information a nanosecond late that time. So it's like,
 
 [02:11:14] Art Bell:  
 All right, I-

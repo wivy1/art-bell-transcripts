@@ -532,7 +532,13 @@ So then, finally, he gets the bag and he goes out the door, and goes and meets h
 Oh, of course, yes.
 
 [01:08:55] Caller 9 (Beatrice):  
-That was on the door was locked. The windows were all locked, and there was a banana peel in my trash. And I had been getting you know the guy's mail for the last three months, and after that day, I didn't get any more of his mail.
+That was on the door was locked. The windows were all locked, and there was a banana peel in my trash.
+
+[01:09:05] Art Bell:  
+Oh, God.
+
+[01:09:08] Caller 9 (Beatrice):  
+And I had been getting you know the guy's mail for the last three months, and after that day, I didn't get any more of his mail.
 
 [01:09:16] Art Bell:  
 Well, obviously, he concluded his business.

@@ -2748,10 +2748,28 @@ Yep.
 But I do. Can you please wait a minute? Hold on, hold on. I do understand what she's saying. Most people don't know this from Shinola, hon. So, you know, we're giving people a way to have a defense who otherwise wouldn't even know what's happening to them.
 
 [02:49:03] Caller 19:  
-Okay, that's a good point, and people should be aware that they don't have to go to Evelyn either to block this. They can do this on their own. You know, I'd hate to see people feeling further victimized and need Evelyn to help them.
+Okay, that's a good point, and people should be aware that they don't have to go to Evelyn either to block this.
+
+[02:49:08] Art Bell:  
+Well, you're right.
+
+[02:49:09] Caller 19:  
+They can do this on their own. You know, I'd hate to see people feeling further victimized and need Evelyn to help themselves.
 
 [02:49:15] Evelyn Paglini:  
-Oh, that's why I've said, honey. Right. That's why I give out the knowledge. That's why I teach the knowledge so that they don't have to come to me.
+Oh, that's why I've said, honey.
+
+[02:49:17] Caller 19:  
+Right.
+
+[02:49:17] Evelyn Paglini:  
+That's why I give out the knowledge. That's why I teach the knowledge.
+
+[02:49:21] Caller 19:  
+Mm-hmm.
+
+[02:49:21] Evelyn Paglini:  
+So that they don't have to come to me.
 
 [02:49:25] Caller 19:  
 Okay.

@@ -1581,7 +1581,7 @@ Precisely.
 And that's exactly how I was taught. For instance, I'm blind. I was born blind, and I've always been able to really to visualize things fairly well, architecturally, for instance, put together houses and rooms and houses and how they fit together. And so I thought that if a blind person could be taught the right techniques, they could remote view.
 
 [01:59:02] Edward A. Dames:  
-Yeah, we've run into exactly this problem before numerous times, and it's only stage one, the initial stage, which it's our basic module is one training video module, but the only part that has to really be taught to blind people is that first stage of a number of stages.
+Yeah, we've run into exactly this problem before numerous times, and it's only stage one, the initial stage, which it's our basic module is one training module. It's a video module, but the only part that has to really be taught to blind people is that first stage of a number of stages.
 
 [01:59:26] Caller 4 (Sarah):  
 So they can accurately report like visual descriptions of that situation-
