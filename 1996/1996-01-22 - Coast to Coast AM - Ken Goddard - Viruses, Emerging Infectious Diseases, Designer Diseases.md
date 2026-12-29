@@ -687,7 +687,43 @@ Yeah, but you remember the movie? They threw pictures of the women and children 
 That's right. And you guys decide: Do you set up something equivalent to martial law to try to stop the spread, or do you not? Let's hope we're not put in those situations. Those those are terrifying.
 
 [00:24:28] Art Bell:  
-Well, how would you, as a scientist, what would I do? Well, how would you even in a you you take Phoenix for example, spread out, sprawling city? Well, you're going to find problems right there, and to try to create a military force that would be around it to contain it, forget it. You can't. No. Somebody and the natural human thing is to flee, to run from something that's threatening him. You're damn right. And the more security they put up, the more people try to run. Absolutely. So it's self defeating. So we're talking elimination of the city if that behavior is contained by a continent.
+Well, how would you-
+
+[00:24:29] Ken Goddard:  
+As a scientist, what would I do?
+
+[00:24:31] Art Bell:  
+Well, how would you even in a- you take Phoenix for example, spread out, sprawling city.
+
+[00:24:36] Ken Goddard:  
+Well, you're going to find problems right there.
+
+[00:24:37] Art Bell:  
+I'm picking on Phoenix this morning. And to try to create a military force that would be around it to contain it, forget it.
+
+[00:24:44] Ken Goddard:  
+You can't.
+
+[00:24:45] Art Bell:  
+You can't.
+
+[00:24:45] Ken Goddard:  
+No. Somebody- and the natural human thing is to flee, to run from something that's threatening him.
+
+[00:24:51] Art Bell:  
+You're damn right. And the more security they put up, the more people try to run.
+
+[00:24:54] Ken Goddard:  
+Absolutely.
+
+[00:24:55] Art Bell:  
+So-
+
+[00:24:56] Ken Goddard:  
+It's self-defeating.
+
+[00:24:57] Art Bell:  
+So we're talking, we're talking elimination of the city if that behavior is contained by a continent.
 
 [00:25:07] Ken Goddard:  
 Except people get on airplanes.
@@ -702,13 +738,19 @@ Is there a reason to think it would?
 Well, it wasn't contained on that little island.
 
 [00:25:22] Ken Goddard:  
-That. Well, yeah. If if Ed was right by a few scientists, his understanding was the mosquitoes, and there's a limit to how far a mosquito can go, even airborne. But I don't think the mosquito is going to make it across the Pacific.
+That. Well, yeah. If if Ed was right by a few scientists, his understanding was the mosquitoes, and there's a limit to how far a mosquito can go, even airborne. But I don't think the mosquito is going to make it, you know, across the Pacific.
 
-[00:25:35] Art Bell:  
-Well, oh yeah, well maybe not. Certainly,
+[00:25:34] Art Bell:  
+Oh yeah, but what- Well, oh yeah, well maybe not.
+
+[00:25:37] Ken Goddard:  
+Right.
+
+[00:25:37] Art Bell:  
+Certainly maybe not, but-
 
 [00:25:38] Ken Goddard:  
-Maybe not. But there's lots of other things. I mean, just somebody who doesn't like rabbits here in the United States could get a hold of one and bring it with them.
+But there's lots of other things. I mean, just somebody who doesn't like rabbits here in the United States could get a hold of one and bring it with them.
 
 [00:25:44] Art Bell:  
 Well, or then there's always this: these airplanes. I mean, how long does it take to fly from, say, Auckland to San Francisco?

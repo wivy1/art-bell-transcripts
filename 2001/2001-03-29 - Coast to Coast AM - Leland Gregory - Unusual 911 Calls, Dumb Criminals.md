@@ -2024,7 +2024,22 @@ You don't want that.
 No.
 
 [01:08:44] 911 Call (recording):  
-911 was the emergency. Well then, why did you call 911? Just. You didn't call 911. You didn't call 911? Did I? Okay, so if I hang up, you're going to be okay. Oh man, I'm fine. You're gonna be fine if I hang up. I will be. You have to dial the number. Fine. Okay, now if you have an emergency, you know you can call us. I will do that. Okay. Okay. Okay. Bye bye.
+911 was the emergency. Well then, why did you call 911? Just. You didn't call 911. You didn't call 911? Did I? Okay, so if I hang up, you're going to be okay. Oh man, I'm fine. You're gonna be fine if I hang up. I will be. You have to dial the number. Fine.
+
+[01:09:09] Unknown Speaker 34 (recording):  
+Okay, now if you have an emergency, you know you can call us.
+
+[01:09:13] Unknown Speaker 35 (recording):  
+I will do that.
+
+[01:09:14] Unknown Speaker 34 (recording):  
+Okay.
+
+[01:09:17] Unknown Speaker 35 (recording):  
+Okay.
+
+[01:09:18] Unknown Speaker 34 (recording):  
+Okay. Bye bye.
 
 [01:09:21] Leland Gregory:  
 Well, I say alcohol plays a big part in a lot of 911 calls.
@@ -2930,10 +2945,10 @@ That's right. Now, in this computer day and age, you can send a WAV file that is
 Oh yeah, if you put it in a WAV file at 16-bit or 32-bit or an MP3 file.
 
 [01:33:35] Art Bell:  
-All right.
+All right. All right.
 
 [01:33:36] Leland Gregory:  
-All right. Yeah, but you know, still, you know, if you got it on a cassette tape, I'll take it too.
+Yeah, but you know, still, you know, if you got it on a cassette tape, I'll take it too.
 
 [01:33:41] Art Bell:  
 I'm up to my aching gut. Shall I?
@@ -3778,8 +3793,17 @@ You're so welcome. Goodbye.
 [01:52:46] Unknown Speaker 55 (recording):  
 Bye bye.
 
-[01:52:48] Art Bell:  
-What day is it? Well, you know, somehow they go ahead and they give it. I mean, yeah. The 911. I don't think I would have been that patient at all. Not at all.
+[01:52:51] Leland Gregory:  
+What day is it?
+
+[01:52:52] Art Bell:  
+Well, you know, somehow they go ahead and they give it. I mean-
+
+[01:52:57] Leland Gregory:  
+Yeah.
+
+[01:52:57] Art Bell:  
+The 911. I don't think I would have been that patient at all. Not at all.
 
 [01:53:02] Leland Gregory:  
 I have a feeling that they've run across so many people that if you just don't give them the information and get rid of them, if you say, well, I can't do that, well, why not? Because I'm not allowed to give out, you know, this is non-emergency. But I'm a taxpayer, you know, and they would probably keep you on the phone a lot longer, arguing with you.

@@ -942,7 +942,13 @@ They had several, and still have several areas where interesting research takes 
 Why do you think there was a period of time, of openness, and then it closed down again? I understand the openness. I don't understand why it closed down again. Do you?
 
 [01:14:25] Paul Stonehill:  
-I am well. First of all, it closed down again, and because the, I think they realized the value of what they have. That's number one. Meaning Russians and their secret research of UFOs, meaning by military forces, and by secret service. The openness. Thank God, we had that that you know period when we could get things out. Yes. We were not the only ones. The Chinese were quite interested, and CIA was interested in joint Russian Chinese research, and of course our own intelligence agencies were quite interested in obtaining information.
+I am well. First of all, it closed down again, and because the, I think they realized the value of what they have. That's number one. Meaning Russians and their secret research of UFOs, meaning by military forces, and by secret service. The openness. Thank God, we had that that you know period when we could get things out.
+
+[01:14:53] Art Bell:  
+Yes.
+
+[01:14:53] Paul Stonehill:  
+We were not the only ones. The Chinese were quite interested, and CIA was interested in joint Russian Chinese research, and of course our own intelligence agencies were quite interested in obtaining information.
 
 [01:15:09] Art Bell:  
 How much do you think we really got out? In other words, our government, I presume, probably got some information that we don't know about that came out of Russia. Would that be reasonable to suspect?
@@ -951,7 +957,13 @@ How much do you think we really got out? In other words, our government, I presu
 I think they've got our government has got its hands on these on Stalin's Roswell files. I am positive about it because we, myself, and Dr. Haines of NASA tried to get information from Russia about Roswell files. Yes, what happened that in back in 1940s, early 1950s.
 
 [01:15:48] Art Bell:  
-Ah, wait, wait, Paul. This is a perfect place to hang everybody up. We're up here at the top of the hour, so. Okay. That's amazing. We'll talk about that when we get back. Can you imagine, folks? We were trying to get our hands on the Soviet Roswell files to find out what happened in Roswell. It really, really is a strange world out there, and getting stranger all the time. I'm Art Bell, and this is Coast to Coast AM.
+Ah, wait, wait, Paul. This is a perfect place to hang everybody up. We're up here at the top of the hour, so-
+
+[01:15:53] Paul Stonehill:  
+Okay.
+
+[01:15:54] Art Bell:  
+That's amazing. We'll talk about that when we get back. Can you imagine, folks? We were trying to get our hands on the Soviet Roswell files to find out what happened in Roswell. It really, really is a strange world out there, and getting stranger all the time. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:17:13] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1428,7 +1440,13 @@ Dobro dlya Paul.
 Dobro dlya.
 
 [02:06:58] Caller 3 (Misha):  
-Well, Paul. Yes, I'm Russian descent, all Russian dissident. I see. Paul, I would like to ask you a question about appearance of UFO during the Chernobyl incident. If you know anything about, can you elaborate?
+Well, Paul. Yes, I'm Russian descent, all Russian dissident.
+
+[02:07:03] Art Bell:  
+I see.
+
+[02:07:04] Caller 3 (Misha):  
+Paul, I would like to ask you a question about appearance of UFO during the Chernobyl incident. If you know anything about, can you elaborate?
 
 [02:07:14] Paul Stonehill:  
 A whole chapter in my book. Absolutely. Based on Mr. Kratokhvil information and some other ones. Ah. The rumor has not the rumor, but the report has it that actually UFO helped subside the explosion and
@@ -1515,7 +1533,19 @@ You can't get it. Others did too. I know some Hollywood producers are always out
 We have also some unusual footage from our shuttle flights, as you must know, STS-48, STS-80, and now some even newer stuff that is just absolutely amazing. Have you seen any of the shuttle footage?
 
 [02:13:38] Paul Stonehill:  
-Yes, yes. You have. Yeah, I think yeah. Whatever was available, I believe I had seen once. And I have no doubts. I have a photograph that was given to me by Professor Burdakov, who himself is one of the top Soviet space scientists, who has no doubts about existence of UFOs. Yes. As a scientist, he gave me a picture of the Soviet Buran shuttle, and when it was being loaded, I guess aboard one of the aircraft, it you know they took pictures of the whole scene, and when they developed it, they found out black balls flying, like a spheres flying around.
+Yes, yes.
+
+[02:13:39] Art Bell:  
+You have?
+
+[02:13:40] Paul Stonehill:  
+Yeah, I think yeah. Whatever was available, I believe I had seen once. And I have no doubts. I have a photograph that was given to me by Professor Burdakov, who himself is one of the top Soviet space scientists, who has no doubts about existence of UFOs.
+
+[02:14:01] Art Bell:  
+Yes.
+
+[02:14:02] Paul Stonehill:  
+As a scientist, he gave me a picture of the Soviet Buran shuttle, and when it was being loaded, I guess aboard one of the aircraft, it you know they took pictures of the whole scene, and when they developed it, they found out black balls flying, like a spheres flying around.
 
 [02:14:21] Art Bell:  
 Oh, a black sphere is flying around, did you say?

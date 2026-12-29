@@ -299,7 +299,13 @@ In our, where are you?
 I'm in Wisconsin.
 
 [00:25:41] Art Bell:  
-Wisconsin. I'm in. All right. I see. All right. Oh, that's where the bill is too. Yeah.
+Wisconsin.
+
+[00:25:41] Caller 6:  
+I'm in Wis-
+
+[00:25:42] Art Bell:  
+All right. I see. All right. Oh, that's where the bill is too. Yeah.
 
 [00:25:44] Caller 6:  
 Right.

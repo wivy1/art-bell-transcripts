@@ -733,7 +733,7 @@ Very impressive.
 People can find that on the web, and I'll have a link on my website. By the way, can I really quickly blurt out my phone number? People are falling asleep early that have to get up, and if they want to make a phone call, and
 
 [00:46:59] Art Bell:  
-Well, I doubt they're falling asleep yet. I mean, we haven't told them about the one-hour orgasm that's coming up. But go right ahead. Yes.
+Well, I doubt they're falling asleep yet. I mean, we haven't told them about the one-hour orgasm that's coming up. But go, go right ahead. Yes.
 
 [00:47:05] Neil Slade:  
 Okay. If you want some more information or books, just call 1-888-331-7589, and you'll get all your ordering information on that. You can order by mail or credit card or whatever you want to do. And of course, they can go to the website, which they can get through yours. I'll give that number again: 888-331-7589.
@@ -1510,10 +1510,10 @@ All right. Well, I live in the land of casinos and gambling. It's all around us.
 And it's not something you're controlling, really. It's just like today it's a sunny day, or today it's raining, right?
 
 [01:20:48] Art Bell:  
-Something like that. Yes, yes.
+Something like that. Yes, yes, yes.
 
 [01:20:49] Neil Slade:  
-It's like a higher intelligence.
+It's like- it's like a higher intelligence.
 
 [01:20:51] Art Bell:  
 Yes,

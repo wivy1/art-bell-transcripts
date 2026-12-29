@@ -1251,11 +1251,14 @@ All right, you're very welcome. Wildcard line, you're on the air with Colm Kelle
 [02:36:57] Caller 6:  
 Good morning.
 
-[02:36:58] Art Bell:  
+[02:36:58] Colm Kelleher:  
 Good morning.
 
-[02:36:59] Caller 6:  
-Good morning. Yeah, you guys mentioned the lack of physical evidence. You know, I know individuals such as Dr. Roger Leir and Derrel Sims have done some very intriguing research into the alien implant phenomenon.
+[02:36:59] Art Bell:  
+Morning.
+
+[02:37:00] Caller 6:  
+Yeah, you guys mentioned the lack of physical evidence. You know, I know individuals such as Dr. Roger Leir and Derrel Sims have done some very intriguing research into the alien implant phenomenon.
 
 [02:37:14] Art Bell:  
 Absolutely correct. Yes.
@@ -1477,7 +1480,13 @@ With the perspective of the Hollow Earth, the Hollow Moon.
 All right. Well, why not? We'll do a little bit of this, Colm. There have been many reports of UFOs coming up out of the ocean. Some of them literally coming out of the Earth, that sort of thing. I don't know about Hollow Earth, but there have been reports of activity that would appear to be within the Earth.
 
 [02:47:58] Colm Kelleher:  
-Yes, we've had several reports of allegedly these objects flying right down into say a mountain or something. Yes. And not crashing. Or we've also had reports of objects of coming out of the seawater or going into. We've had several objects actually that were detected underwater by submarine sonar.
+Yes, we've had several reports of allegedly these objects flying right down into say a mountain or something.
+
+[02:48:08] Art Bell:  
+Yes.
+
+[02:48:09] Colm Kelleher:  
+And not crashing. Or we've also had reports of objects of coming out of the seawater or going into. We've had several objects actually that were detected underwater by submarine sonar.
 
 [02:48:29] Art Bell:  
 That's right.

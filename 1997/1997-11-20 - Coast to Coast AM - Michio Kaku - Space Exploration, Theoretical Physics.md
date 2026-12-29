@@ -1714,8 +1714,8 @@ Right. Then we'd be we would be in a very bad situation because reproducibility 
 [03:07:51] Art Bell:  
 It's suspect, but if it continues, if we continue to get
 
-[03:07:55] Michio Kaku:  
-Yeah, then we have to take it seriously, okay? Because then it could be a very difficult effect to measure, and perhaps only master experimenters are able to elicit that response because they're so good.
+[03:07:54] Michio Kaku:  
+If it continues, yeah. Then, then we have to take it seriously, okay? Because then it could be a very difficult effect to measure, and perhaps only master experimenters are able to elicit that response because they're so good.
 
 [03:08:06] Art Bell:  
 Yes, but eventually, doctor, scientists will be leaping off tall buildings.

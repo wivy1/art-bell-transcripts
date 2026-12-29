@@ -386,7 +386,7 @@ Died or came close to death.
 Yes. Yes.
 
 [00:38:15] Caller 5:  
-Yeah, like they say, Christ may have been a walkin'. I'm not sure. I don't know.
+Yeah, like they say, Christ may have been a walk-in. I'm not sure. I don't know.
 
 [00:38:18] Art Bell:  
 Well, it to me, you must. I mean, this child truly was dead. It was, you know, purple. You turn color. You get cold. The heart stops. The brainwave stops. D E A D, dead. Three and a quarter hours in its mother's arms, and after three and a quarter hours, it takes a breath, begins gasping. That's not just an oddity. That's not just, you know, a quirk. That's that's like
@@ -1174,16 +1174,16 @@ A precedent. Well, but see, but I'm right and you're wrong, sir. I appreciate yo
 Top of the morning, everybody. Good to be here. Now, 241 affiliates strong, all across this great country and actually way beyond. Amazing, huh? Rejoined by an affiliate that once left us, KUGR in Green River, Wyoming. Another new affiliate coming in Colorado Springs, big one too. I'll be telling you more about that. Totaling 241 now is really getting big out there, isn't it? All right, now let me begin this hour. I guess with an ad in a way. You know, we're going to Bosnia. As a matter of fact, late news is that more troops than we have admitted are already in Bosnia. The BBC is talking about that. I told you. I told you. The BBC and other European shortwave stations will give you news that you will not get by omission here in the country. If you really want to know what the hell's going on, you've got to get short wave. Bosnia, of course. Schwartzkopf on Bosnia says we, you know, since Desert Storm, we have reduced our total military forces by about 30%. It's almost one third, you know. And he said, trouble is, if we get involved more and more in Bosnia, and then the jerk in North Korea comes across the DMZ, we could be in trouble. Or if Saddam decides he's going to kick up his heels, we could be in trouble. In other words, we might not have enough service people to cover everything at once. That is sage advice from a general who knows what he's doing. I read at the beginning of the program, and if you didn't hear it, I'm sorry. The president's full letter, the one he wrote when he evaded service in Vietnam. If you are able to get a repeat of the first hour of this program, I suggest you listen very carefully to it because it is very revealing of the convenient, elastic morality of the man who now sends people to do that which he would not do. That is not a trivial matter. So we're talking obviously about Bosnia. I mean, it's unavoidable. That's one thing, and the other is the baby in Kalamazoo, Michigan. It is the most remarkable, incredible, good, cool Christmas story. It's more than that. I really don't know what you would call this, and you tell me what you would call it. Kalamazoo, Michigan, yesterday, aired on CNN at nine o'clock. A mother, pregnant, her baby, 16 weeks premature, stillbirth. The child comes out purple, no life signs, dead, totally purple. I mean, totally almost a purple to black color of the skin. No brain waves, no heartbeat, no breathing. In Kalamazoo, they have a program that after the doctors have done their heroic best and a child has been declared dead, they allow the mother to hold the dead child for good reason. I mean, you know, psychological reasons. It allows a bonding. It allows the mother to know that which now she will never know again, and come to terms with her child's death. It is a very sensitive, reasonable program. This child had been dead for three and one quarter hours, and the mother was in this grieving bonding process with it. I said three and a quarter hours. When suddenly it began gasping for breath, the doctors and the nurses were right there. They about fell over. They grabbed the child, put it on life support, and as far as I know at this hour, they of course have no way of knowing about brain damage right now, but nearly as they know at this hour, the child continues to live. I said three and a quarter hours. That is not amazing. It's beyond amazing. It is a miracle. That is is the word I care. That is the word I attach to that. I don't know what you would call it, but you're welcome to call it whatever you want. You try and explain it, Mister Bell. Regarding the baby on the CNN report who had been pronounced dead three and a half hours later resumed breathing. I'm sure there will be many explanations and theories posed trying to explain the reason. As you said, this is a miracle. And because most people feel uncomfortable with miracles, this will probably be filed away simply to be forgotten. Not by me. There will be, as you say, sir, many people who will simply file this away and try to forget it because they cannot explain it. Can you? Any of you have a good scientific explanation for reanimation after three and a half hours? Anybody out there want to take a shot at that one? and this, all right. Even though the White House numbers are running four to one against troops going to Bosnia, this is still a near-guaranteed win for Bill Clinton. When the troops get there, one of two things is going to happen. One, the peace will be held, no troops killed. Bill Clinton looks like a genius, yes, or two, troops begin to drop like flies. There is a public outcry, and Bill will come up with the following quote: "You have spoken, and I have listened. I today am ordering our peacekeeping troops home since there is no peace to keep." And then, boom, his popularity numbers will skyrocket just in time for the election. I think this may turn out to be a win-win situation either way for Bill. And I like this. I had a caller call up earlier, a man who said we're firing rockets off constantly to the east. I believe he said, and that is slowly slowing the Earth. Dear Art, regarding the retro rocket caller, I think the old laugh-in line is appropriate. Very interesting, but stupid. About the baby, do you remember your own question about the proof of God? As always, a great show, Crazy Jim. He signs it in Milwaukee, and this, dear Art. Scientists are vastly concerned about the hazards of slowing the Earth's rotation to walking speed by the incessant eastward outbound rockets. Therefore, they launch an equal number of rockets to the west as well. But what I'm afraid of are their north to south outbound rocket launches. Think about that. It's from New Orleans, I think. No, no, Columbus, Georgia. The professor he calls himself in Columbus, Georgia. So that gives you a little bit of a hint of what we're talking about this morning. The book signing offer is now over. You can still get my book for Christmas if you would like. And they have a service now that will get it to you, like in two days or something. You know, if you want to get it next day or whatever, you can order my book that way. On my first-time caller line, you're on the air.
 
 [01:33:20] Caller 18:  
-Oh,
+Oh, hello.
 
 [01:33:22] Art Bell:  
-Hello. Hello.
+Hello.
 
 [01:33:23] Caller 18:  
 Yes, I'm calling from Santa Barbara.
 
 [01:33:25] Art Bell:  
-Santa Barbara, KTMS.
+Santa Barbara, K-A-Q-M-S.
 
 [01:33:28] Caller 18:  
 Yes, 990.
@@ -1240,7 +1240,13 @@ And I was wondering, how can he even sleep knowing he's going to be sending thou
 Well, I think that when you, in essence, sign your soul over, you begin to sleep well at night. Just as I believe Charlie, who calls the show occasionally, sleeps well at night. If you have no conscience, you have nothing to stir you and keep you awake. So you sleep very well. Thank you very much for the call. You sleep very well indeed. It's hard for people with a conscience and with a high sense of ethics and morality to understand even the existence of those without it. It seems impossible, but it is true. And if you listen to that letter from Bill Clinton, you understand that at a very early age, he committed himself to a political life. And in a way, that means you sign your soul over because to be the consummate politician, you have got to be a good liar. Being a good politician means being a good liar. In modern America, it does. Now, it may not have always been that way, but in modern America, you better be a good liar. You've got to be able to-I mean, look people in the face and say things like " Read my lips: No new, no new taxes, and you know, just know that you don't mean it. Sorry, George. West of the Rockies, you're on the air.
 
 [01:36:54] Caller 19:  
-Hi, Art. Hello. Everett.
+Hi, Art.
+
+[01:36:55] Art Bell:  
+Hello.
+
+[01:36:55] Caller 19:  
+Everett.
 
 [01:36:56] Art Bell:  
 Ah, yes, sir.
@@ -1375,7 +1381,13 @@ Max the crystal skull. It's Max dot gif. I think.
 Okay.
 
 [01:40:11] Art Bell:  
-I think. Okay.
+I think.
+
+[01:40:11] Caller 20 (Jake):  
+All right.
+
+[01:40:12] Art Bell:  
+Okay?
 
 [01:40:12] Caller 20 (Jake):  
 Have a good night, Art.
@@ -1513,7 +1525,25 @@ I'm sorry.
 Why did you say that Woodrow Wilson would hit that comet?
 
 [01:44:02] Art Bell:  
-Why? Well, because he may just fly off, and the comet actually would hit him. You see, it wouldn't be the other way around. He's not flying out. But you said it. You did say that. Yeah, I said that. Would yeah. Okay. Okay. Does that make you happy?
+Why? Well, because he may just fly off, and the comet actually would hit him. You see, it wouldn't be the other way around. He's not flying out there, the comet's flying-
+
+[01:44:12] Caller 22:  
+But you admit it. You did say that.
+
+[01:44:14] Art Bell:  
+Yeah, I said that. Would- yeah, mm-hmm.
+
+[01:44:17] Caller 22:  
+Okay.
+
+[01:44:18] Art Bell:  
+Okay?
+
+[01:44:19] Caller 22:  
+Okay.
+
+[01:44:19] Art Bell:  
+Does that make you happy?
 
 [01:44:20] Caller 22:  
 Yeah.

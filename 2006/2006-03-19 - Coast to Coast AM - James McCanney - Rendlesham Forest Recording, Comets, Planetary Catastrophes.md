@@ -1099,10 +1099,25 @@ Well, what if we found one that was headed more or less toward us? And of course
 Right, and in fact, it actually happened in the '90s. You remember Hale-Bopp?
 
 [01:12:31] Art Bell:  
-Oh, yes, of course. Yeah, but I'm talking about Hale-Bopp is big, but I'm talking about something humongous.
+Oh, yes, of course. Yeah, but I'm talking about Hale-Bopp is big, but I'm talking about something -
+
+[01:12:37] James McCanney:  
+Something humongous.
 
 [01:12:38] Art Bell:  
-Planetary size. Let's stick with Planet X for a second. Right. If there were one headed that was going to make a close pass enough to do earth-changing, devastating type events to us. I'm just asking how quickly we would find it.
+Planetary size.
+
+[01:12:39] James McCanney:  
+Planetary size.
+
+[01:12:39] Art Bell:  
+Let's stick with Planet X for a second.
+
+[01:12:41] James McCanney:  
+Right.
+
+[01:12:41] Art Bell:  
+If there were one headed that was going to make a close pass enough to do earth-changing, devastating type events to us. I'm just asking how quickly we would find it.
 
 [01:12:54] James McCanney:  
 Well, it would certainly rear its ugly head once it got into, say, around the region of Pluto. It would become a large comet, and at that point, mostly everybody would probably see it.

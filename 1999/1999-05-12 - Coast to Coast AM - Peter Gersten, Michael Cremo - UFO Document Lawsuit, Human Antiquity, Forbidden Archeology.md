@@ -1351,7 +1351,7 @@ Yeah, it was gutsy.
 Yeah, it was. You know, you've heard of CSICOP, of course.
 
 [01:39:43] Art Bell:  
-I've heard of CSICOP.
+Have I heard of CSICOP?
 
 [01:39:45] Michael Cremo:  
 Right. Okay.

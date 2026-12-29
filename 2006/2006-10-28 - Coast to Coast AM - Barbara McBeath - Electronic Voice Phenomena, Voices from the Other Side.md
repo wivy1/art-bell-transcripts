@@ -1128,7 +1128,7 @@ I believe that with you, full heartedly, I do. I do not understand why we record
 Yeah, well, you get what you get, I guess. But it's very disturbing.
 
 [01:39:58] Barbara McBeath:  
-It is, and we never allow children with us. If people have contacted us to do an investigation in their residence and they have children, if they are not able to get the children out of the house to grandmas or some friends or something, we won't.
+It is, and we never allow children with us. If people have contacted us to do an investigation in their residence and they have children, if they are not able to get the children out of the house to grandmas or some friends or something, we won't conduct it.
 
 [01:40:15] Art Bell:  
 Then you don't do it. Yeah. Listen, you obviously, since you have to pony up the money to go to these locations yourself, you can't go traipsing around the country. Do you get a lot of requests from across the country, if not across the world, to be investigating, and then what do you do?

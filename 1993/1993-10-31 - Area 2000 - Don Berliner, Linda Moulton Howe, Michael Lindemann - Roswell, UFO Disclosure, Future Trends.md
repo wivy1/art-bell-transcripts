@@ -1492,7 +1492,13 @@ We're very short on time. Good evening. You're on the air with Don Berliner in L
 Oh.
 
 [01:45:24] Art Bell:  
-Hello. Oh. Yes, you're on the air, sir.
+Hello.
+
+[01:45:24] Caller 18:  
+Oh.
+
+[01:45:25] Art Bell:  
+Yes, you're on the air, sir.
 
 [01:45:27] Caller 18:  
 I'm trying to investigate something concerning the caverns in the Grand Canyon that were written about by Smithsonian and the Phoenix Gazette. Have you ever heard of anything connected to the Egyptians with that?

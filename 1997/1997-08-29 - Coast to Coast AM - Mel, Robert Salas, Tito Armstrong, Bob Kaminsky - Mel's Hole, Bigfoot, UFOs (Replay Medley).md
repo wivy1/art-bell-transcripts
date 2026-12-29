@@ -1787,7 +1787,7 @@ Exactly. Listen. This is the first one. I think it's a little less credible. Pre
 I think I've heard that sound before too. You do from a movie called Legend of Boggy Creek.
 
 [01:18:15] Art Bell:  
-Could be. It sounds like it. You just never know. It could be, but it always sounded to me like a human being going through some horrible torture, and humans can almost sound animalistic. Now comes the second one. Now this sound by every Bigfoot expert I've talked to, is said to be the genuine sound of a real Bigfoot. Not something you'd want to meet in the middle of the woods or anywhere else, anytime, ever. A horrible sound, indeed. Have you ever heard anything like that?
+Could be. It sounds like it. You just never know. It could be, but it always sounded to me like a human being going through some horrible torture, and humans can almost sound animalistic. Now comes the second one. Now this sound by every Bigfoot expert I've talked to, is said to be the genuine sound of a real Bigfoot. Definitely not something you'd want to meet in the middle of the woods or anywhere else, anytime, ever. A horrible sound, indeed. Have you ever heard anything like that?
 
 [01:19:09] Caller 13 (Dan Doty):  
 Actually, just hello.
@@ -2057,10 +2057,16 @@ Right. Good for you.
 And eventually said, "Well, we get a chance."
 
 [01:26:08] Art Bell:  
-I'm sure. For one thing, everybody was laughing, right? So you guys wanted proof
+I'm sure. For one thing, everybody was laughing, right? So you guys wanted proof they -
 
 [01:26:13] Caller 13 (Dan Doty):  
-That we wanted proof because they said Ace wasn't talking so much as I was. I was talking to just about anybody would listen for 10 seconds.
+We wanted proof because they said -
+
+[01:26:14] Art Bell:  
+they couldn't laugh at, yeah.
+
+[01:26:16] Caller 13 (Dan Doty):  
+Ace wasn't talking so much as I was. I was talking to just about anybody would listen for 10 seconds.
 
 [01:26:22] Art Bell:  
 Right.

@@ -1706,19 +1706,19 @@ And most of the time, number one, because it is your original name, and so chang
 And those are?
 
 [01:35:03] Evelyn Paglini:  
-Imitative magic is as I had said before, making an effigy or a representation of the individual. Oh,
+Imitative magic is as I had said before, making an effigy or a representation of the individual.
 
-[01:35:10] Art Bell:  
-That's right. Okay.
+[01:35:09] Art Bell:  
+Oh, that's right. Okay.
 
 [01:35:11] Evelyn Paglini:  
-Sympathetic magic is having sympathy in sympathy with the body, like fingernail parings,
+Sympathetic magic is having sympathy in sympathy with the body, like fingernail parings, hair,
 
-[01:35:18] Art Bell:  
-Hair or hair, yeah, or
+[01:35:19] Art Bell:  
+Fingernail, or hair, yeah, I've heard of that.
 
 [01:35:21] Evelyn Paglini:  
-Article of clothing worn close to the body. When you have established those links, I don't care what your name is, you're going to be hit.
+Or article of clothing worn close to the body. When you have established those links, I don't care what your name is, you're going to be hit.
 
 [01:35:31] Art Bell:  
 This business of having something of that person's, like their hair or their fingernail clippings, the only things that I can think of that are in both of those things would be the entire specific snowflake-like genetic makeup of that person.

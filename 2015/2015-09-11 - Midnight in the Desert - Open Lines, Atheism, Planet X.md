@@ -3001,13 +3001,19 @@ Hello there, Mister Art.
 Yes,
 
 [02:12:32] Caller 32:  
-All right. Thank you for accepting my call. I understand. Oh, and by the way, Many Roswells. I understand that Matt the atheist is gone now, but I have a few things I'd like to well,
+All right. Thank you for accepting my call. I understand-
+
+[02:12:34] Art Bell:  
+Sure.
+
+[02:12:35] Caller 32:  
+Oh, and by the way, Many Roswells. I understand that Matt the atheist is gone now, but I have a few things I'd like to-
 
 [02:12:42] Art Bell:  
-He actually
+Well, he actually-
 
 [02:12:42] Caller 32:  
-The atheist out there.
+Ask all the atheists out there.
 
 [02:12:43] Art Bell:  
 Yeah, he actually left in sort of abandoned dejection.

@@ -959,7 +959,7 @@ Yes.
 Anybody want to take a shot at what we're seeing there? I mean, it's obviously what we think of. I guess I ought to say as Egyptian. What are we seeing?
 
 [00:53:52] Dannion Brinkley:  
-Well, it is in the Greek. I mean, in the Greek occupation when the Greeks came in the Ptolemaic Alexander the Great conquered Egypt.
+Well, it is in the Greek. I mean, in the Greek occupation when the Greeks came in the Ptolemite era after Alexander the Great conquered Egypt.
 
 [00:54:02] Art Bell:  
 Yes,
@@ -1343,7 +1343,13 @@ So that's why it's indicating that this is a very large ship.
 Yeah.
 
 [01:19:43] Robert Ghost Wolf:  
-And it's carrying a lot of things in it. Again, very different than the picture of the ship on number seventeen. Now, number seventeen is very interesting. Again, on the sails are the symbols that are what I'm calling the cartouche, because it repeats over and over on these pictures. And it is the ship is not a Viking ship.
+And it's carrying a lot of things in it.
+
+[01:19:47] Art Bell:  
+Again, impossible.
+
+[01:19:48] Robert Ghost Wolf:  
+Very different than the picture of the ship on number seventeen. Now, number seventeen is very interesting. Again, on the sails are the symbols that are what I'm calling the cartouche, because it repeats over and over on these pictures. And it is the ship is not a Viking ship.
 
 [01:20:12] Art Bell:  
 No. This is from the Egyptian period, and there's a cross. There's a cross.

@@ -361,10 +361,22 @@ You never called that global warming. You were talking about the pits of sewage 
 Sir. We know that these methane bubblers are coming from the center of hell, directly from hell, where all the dirty pornographers are. I want to talk about Mel Gibson who has the courage to make Christian movies about Jesus. He won't make the filth that Hollywood wants. They want these movies with gay cowboys that give them Academy Awards. And now I that movie has forever. It was a direct attack on the American icon, a direct attack on America itself, because the image of the cowboy is America.
 
 [00:33:40] Art Bell:  
-And if there's any attack that's been made on Mel Gibson, he brought it on himself, Bud. He brought it on himself.
+And if there's any attack that's been made on Mel Gibson, he brought it on himself, Bud.
 
-[00:33:47] Caller 8 (J.C. Webster III):  
-Mel, yes, he's a hero. He didn't tell a lie, did he?
+[00:33:44] Caller 8 (J.C. Webster III):  
+Excuse me?
+
+[00:33:45] Art Bell:  
+He brought it on himself.
+
+[00:33:46] Caller 8 (J.C. Webster III):  
+Who? Mel Gibson?
+
+[00:33:47] Art Bell:  
+Mel. Yes.
+
+[00:33:49] Caller 8 (J.C. Webster III):  
+He's a hero. He, he didn't tell a lie, did he?
 
 [00:33:53] Art Bell:  
 Well, the heroic thing that he may have done, J.C., is to have made an actual apology instead of saying, "No, I apologize to those that I may have offended." He made an actual apology,
@@ -523,10 +535,10 @@ What do you think Edna is doing?
 Well, I think she's doing pornographization for one thing. I don't know. I'm trying to.
 
 [00:37:44] Art Bell:  
-Well, how carefully, how carefully, J.C., did you screen Edna before you, well, got together with her?
+Well, how carefully, how carefully, J.C., did you screen Edna before you, well, got together with her? I assume-
 
 [00:37:51] Caller 8 (J.C. Webster III):  
-I was together with her.
+I wasn't together with her. How dare you!
 
 [00:37:53] Art Bell:  
 Let's find out. Were you and Edna actually married?
@@ -638,7 +650,7 @@ You know, Art, that's a very good question, and I think that Israel would have t
 Explain how you're Jewish and an atheist. In other words, as a Jew, perhaps not Christ, but you know, God still fits in there somewhere, or did, or should.
 
 [00:49:18] Howard Bloom:  
-Well, you know, this is a tricky one that we've danced around a number of times. I'm Jewish, and I have Jewish parents, and they had Jewish parents, and their parents were Jewish. Grandparents were Jewish, all the way going back to God knows. I mean, when you're Jewish, you're born as either a Levy or a Cohen. You're traditionally a part of a tribe that goes back 2,800 years. The Levies or the Cohens. My family is of the Levies. So if my family traces its roots back accurately, then originally my family was living someplace in the Middle East. There are people who say that's not true. There are people who say that there was a large tribe of Jews living in basically Turkish territory who converted to Judaism and that many of us Jews come from that tribe. But one way or the other, as a human being, you know the size of my nose, the shape of my face and various other things. I'm Jewish.
+Well, you know, this is a tricky one that we've danced around a number of times. I'm Jewish, and I have Jewish parents, and they had Jewish parents, and their parents were Jewish. Grandparents were Jewish, all the way going back to God knows. I mean, when you're Jewish, you're born as either a Levy or a Cohen. You're traditionally a part of a tribe that goes back 2,800 years. The Levies or the Cohens. My family is of the Levies. So if my family traces its roots back accurately, then originally my family was living someplace in the Middle East. There are people who say that's not true. There are people who say that there was a large tribe of Jews living in basically Turkish territory who converted to Judaism and that many of us Jews come from that tribe. But one way or the other, as a human being, you know the size of my nose, the shape of my face and various other things. I'm Jewish. I like bagels a lot.
 
 [00:50:19] Art Bell:  
 Okay, well, be that as it may. What about the belief in God part?

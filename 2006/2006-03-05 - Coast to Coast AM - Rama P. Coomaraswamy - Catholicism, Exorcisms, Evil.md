@@ -767,10 +767,19 @@ That he did.
 Have you done other exorcisms? Have you ever been involved in an exorcism like some of the ones that Father Martin described?
 
 [00:47:13] Rama P. Coomaraswamy:  
-Well, yes, maybe not quite as intense, you know. There are exorcisms and exorcisms, but I have assisted with exorcisms which were done by Bishop McKenna, and probably
+Well, yes, maybe not quite as intense, you know. There are exorcisms and exorcisms, but I have assisted with exorcisms which were done by Bishop McKenna.
 
-[00:47:33] Rama P. Coomaraswamy:  
-As many as thirty of them. Wow! In addition to which, Malachi's what do you call her - I hate to call her a housekeeper, but whatever -
+[00:47:31] Art Bell:  
+Mm-hmm.
+
+[00:47:32] Rama P. Coomaraswamy:  
+And probably as many as thirty of them.
+
+[00:47:36] Art Bell:  
+Wow!
+
+[00:47:37] Rama P. Coomaraswamy:  
+In addition to which, Malachi's what do you call her - I hate to call her a housekeeper, but whatever -
 
 [00:47:50] Art Bell:  
 A very protective individual. I've spoken to that person.

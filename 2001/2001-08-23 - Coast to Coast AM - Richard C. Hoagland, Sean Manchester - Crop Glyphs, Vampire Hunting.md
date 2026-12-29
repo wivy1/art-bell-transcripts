@@ -38,7 +38,19 @@ It is. It does look like the face on Mars a bit.
 Yeah.
 
 [00:04:48] Richard C. Hoagland:  
-Not totally. I mean, there are people out there who threatened when I was going to be on tonight that they would puke if I brought up the face on Mars. Well, I'm sorry, guys. Go get a you know get your bucket, baby. Get a bucket. Yes. The reason it looks like the face on Mars is because it's very low resolution. This was done in a very exquisitely interesting fashion. You're looking at a canvas of crops. I think this is.
+Not totally. I mean, there are people out there who threatened when I was going to be on tonight that they would puke if I brought up the face on Mars. Well, I'm sorry, guys. Go get a, you know-
+
+[00:04:57] Art Bell:  
+Get your bucket, baby.
+
+[00:04:58] Richard C. Hoagland:  
+Go get a bucket, yes.
+
+[00:04:59] Art Bell:  
+Yeah. Uh-huh.
+
+[00:05:00] Richard C. Hoagland:  
+The reason it looks like the face on Mars is because it's very low resolution. This was done in a very exquisitely interesting fashion. You're looking at a canvas of crops. I think this is.
 
 [00:05:11] Art Bell:  
 Oh, Richard. First of all, everybody has been the ones who just can't believe their eyes on this? Think that it's actual macrame. They think some lady macramed this thing.
@@ -491,7 +503,25 @@ The telescope is kind of like the punctuation. You got the whole message from th
 Yes.
 
 [00:22:07] Richard C. Hoagland:  
-What does a telescope factor into the message? It's the means of exactly sending the message. Sure. It's the technology that we used.
+What does a telescope factor into the message? It's the means of-
+
+[00:22:10] Art Bell:  
+Transmission?
+
+[00:22:11] Richard C. Hoagland:  
+Exactly.
+
+[00:22:11] Art Bell:  
+Yeah.
+
+[00:22:12] Richard C. Hoagland:  
+Sending the message.
+
+[00:22:13] Art Bell:  
+Sure.
+
+[00:22:13] Richard C. Hoagland:  
+It's the technology that we used.
 
 [00:22:15] Art Bell:  
 Right.
@@ -512,7 +542,13 @@ And if I were to guess what it was showing, Richard, there's a box in the middle
 Well, look at image 5. All right, remember this is a schematic. They had to scrunch it into this little place that they used to place it. But the real one is right down below it in image 5.
 
 [00:22:44] Art Bell:  
-I would say it shows a two-way transmission. That's right. It could even be a repeater.
+I would say it shows a two-way transmission.
+
+[00:22:46] Richard C. Hoagland:  
+That's right. It shows-
+
+[00:22:46] Art Bell:  
+It could even be a repeater.
 
 [00:22:48] Richard C. Hoagland:  
 It shows some kind of technology.

@@ -191,7 +191,13 @@ Why? Thank you, Art Bell. How you doing today?
 I'm well, sir.
 
 [00:28:34] Caller 7:  
-I'll tell you what. There's a couple different things. When you're in the Philippines, when you get back there, you need that moniker. That you know, like when you're in Nevada, you know, the Kingdom of Nye. Well, there. How about this one from the 19th floor of the tropical rainforest?
+I'll tell you what. There's a couple different things. When you're in the Philippines, when you get back there, you need that moniker. That you know, like when you're in Nevada, you know, the Kingdom of Nye.
+
+[00:28:51] Art Bell:  
+Mm-hmm.
+
+[00:28:51] Caller 7:  
+Well, there. How about this one from the 19th floor of the tropical rainforest?
 
 [00:28:58] Art Bell:  
 I'm not in a tropical rainforest. I'm right in the middle of Manila. Manila is sort of a rainforest of high rise buildings. It is a very, very large city. Now somebody can look it up for me and I'm sure tell me how large compared to some other cities in the world but I can assure you Manila is a gigantic city. It was a serious experience. I still own the condominium there and after we have our baby girl Asia, we of course will make a trip back and utilize the condo for a while and show off the baby to the family, you know that kind of thing. So it will probably come and go a little bit when it comes to the Philippines. East of the Rockies, you're on the air. Hi.
@@ -604,13 +610,13 @@ Sure.
 It was. It's sort of like with you. I mean, I stumbled onto a story about Area 51. I approached it the same way I'd approach any other story, and it pretty much changed my life. And I'm still a mainstream reporter. I don't do a lot of UFO stuff. There's no prohibition by my employers, but they prefer me to do other things. And I'm. I do a reasonable job at it here in my hometown. But I guess I'll always be known as a UFO reporter because of those stories we did back in 1989. May will mark 18 years since those first reports about Area 51. Sort of helped put it on the map. The whole Lazar stuff.
 
 [01:20:52] Art Bell:  
-Well, of course, the whole nation owes you -
+Well, of course, the whole nation -
 
-[01:20:54] George Knapp:  
-Art. Yeah.
+[01:20:53] George Knapp:  
+There's a lot of parallels to you, Art.
 
 [01:20:54] Art Bell:  
-There are. The whole nation didn't hear about Area 51. They didn't hear those early reports, George. You know that first one-the first one you did-must been rough. I mean, really rough.
+Yeah. There are. The whole nation didn't hear about Area 51. They didn't hear those early reports, George. You know that first one-the first one you did-must been rough. I mean, really rough.
 
 [01:21:07] George Knapp:  
 Well, yeah, and it was amazing how it touched the pulse of the public. The reaction from the public, how much interest there was from just people on the street, just everywhere. I mean, the phones rang off the hook, and then other media beat a path to Area 51's door, and I took a lot of grief over it. Sure, I still get grief when someone has a problem with me, some politician that I'm going after. They'll always whip out the flying saucer, little green men stuff. Ha ha ha.
@@ -1244,7 +1250,7 @@ Yes.
 Okay. Would you be willing to get it to us?
 
 [02:34:58] Caller 22 (Marie):  
-Well, I have it, and I'd be willing to give it to somebody. But you know, just to send it off in the blue, it's
+Well, I have it, and I'd be willing to give it to somebody. But you know, just to send it off in the blue, it's kind of scary.
 
 [02:35:06] Art Bell:  
 No, no, no. I don't want you to do that. No, I don't want you to do that.

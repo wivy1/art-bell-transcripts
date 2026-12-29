@@ -267,10 +267,28 @@ My name is Chris, and I'm calling from Orange, California. And I have listened t
 I've never heard it put that way.
 
 [00:35:40] Caller 6 (Chris):  
-Okay. And back when I was lean, many times, more than once, I've had to turn off the radio because you had somebody on talking about witchcraft or demonology, or and I mean, I was frightened to the point where I just didn't even want to coming on the radio, so I turned it off. I was wondering, was there anybody that ever scared you to the point where you said, "I got to end this interview," or you said a prayer, or you just said, "You know, wow, you were really truly frightened?" I can listen forever about UFOs and about shadow government, but -
+Okay. And back when I was lean, many times, more than once, I've had to turn off the radio because you had somebody on talking about witchcraft or demonology, or and I mean, I was frightened to the point where I just didn't even want to coming on the radio, so I turned it off. I was wondering, was there anybody that ever scared you to the point where you said, "I got to end this interview," or you said a prayer, or you just said, "You know, wow, you were really truly frightened?" I can listen forever
+
+[00:36:10] Art Bell:  
+Yes.
+
+[00:36:11] Caller 6 (Chris):  
+about UFOs and about shadow government, but -
 
 [00:36:13] Art Bell:  
-Yes, there is. The answer is yes, and the answer is that there was a young lady who called in. I don't know whether you happen to hear that program or not, but she was a Luciferian. She believed in the devil, and she believed that she was going to take her son to hell with her. And she described exactly what she intended to do, and that one scared me past the point of wanting to continue with it. But I nevertheless did continue with it. So, you know, I don't know if we have a copy of that. We should replay that someday. Since you asked the question, that would be my answer. There were a lot of shows that have scared me because of the material that we've done, but that one - that one went way over the edge for even me. Back to the first-time caller line and Pam in Alaska. Hey, Pam.
+Yes.
+
+[00:36:14] Caller 6 (Chris):  
+There is somebody?
+
+[00:36:14] Art Bell:  
+The answer is yes.
+
+[00:36:15] Caller 6 (Chris):  
+Okay.
+
+[00:36:15] Art Bell:  
+And the answer is that there was a young lady who called in. I don't know whether you happen to hear that program or not, but she was a Luciferian. She believed in the devil, and she believed that she was going to take her son to hell with her. And she described exactly what she intended to do, and that one scared me past the point of wanting to continue with it. But I nevertheless did continue with it. So, you know, I don't know if we have a copy of that. We should replay that someday. Since you asked the question, that would be my answer. There were a lot of shows that have scared me because of the material that we've done, but that one - that one went way over the edge for even me. Back to the first-time caller line and Pam in Alaska. Hey, Pam.
 
 [00:37:02] Caller 7 (Pam):  
 Hi there.

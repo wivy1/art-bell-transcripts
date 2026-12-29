@@ -1783,7 +1783,7 @@ I don't want to disclose my location.
 That's perfectly all right. I can tell already. You're from somewhere in the mid south.
 
 [01:43:59] Caller 14:  
-I will put it this way: I'm the third circuit parallel the Middle East, but I am in the U.S. That is my destination,
+I will put it this way: I'm the thirty-second parallel the Middle East, but I am in the U.S. That is my destination,
 
 [01:44:08] Art Bell:  
 And your mission, no doubt.
@@ -3271,7 +3271,13 @@ Well, we sure don't have a hell of a lot of that around right now.
 Well, that's right, and that's why you're waiting for something to happen. That's why you're waiting for the truth to be revealed.
 
 [02:28:51] Art Bell:  
-We're waiting. We're waiting for you.
+We're waiting.
+
+[02:28:52] Caller 26:  
+Out of all this chaos.
+
+[02:28:53] Art Bell:  
+We're waiting for you.
 
 [02:28:54] Caller 26:  
 Well, that's right, and because and you could do the same thing, but what you have to do is you have to strip away the delusion. You have to get over the corruption that's happened to you and the conditioning that's been done to you in your life, and so does everybody else. People have to get away from belief.

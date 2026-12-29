@@ -1056,7 +1056,10 @@ Raw materials.
 It's actually a replicator. Yes.
 
 [01:16:05] Edward A. Dames:  
-That's what they call it. Yeah.
+That's what they call it?
+
+[01:16:06] Art Bell:  
+Yes.
 
 [01:16:07] Edward A. Dames:  
 Okay. Well, that's got to have some feedstock. Those of you who are chemical engineers know what I mean. You have feedstock in the pharmaceutical industry.
@@ -1612,7 +1615,13 @@ Well, you know how radio listeners are, Ed. When they hear a prediction made on 
 It's a fait accompli. It's going to happen. Yeah.
 
 [01:55:19] Art Bell:  
-Well, I'd have to say, Ed, I'd have to say it's much more likely to happen today than it was 6 years ago when you first began to talk about it. God, heaven knows they've got the weapons
+Well, I, I, I would have to say-
+
+[01:55:20] Edward A. Dames:  
+So we can see it over the horizon.
+
+[01:55:22] Art Bell:  
+Ed, I'd have to say it's much more likely to happen today than it was 6 years ago when you first began to talk about it. God, heaven knows they've got the weapons
 
 [01:55:32] Edward A. Dames:  
 And so the event those events those classes of events are so big they're very they're quite easy to remote view they're quite easy to describe, and I think that there's one or two scenarios in which this may happen. There, the North Koreans will up the level of nuclear blackmail by testing a nuclear weapon, and I've said that 2 years ago on your program. It looks like they're going to test one, and it might be open air. Believe it or not, and that may evoke a response that causes them to use a weapon in anger against U.S. forces on the peninsula.

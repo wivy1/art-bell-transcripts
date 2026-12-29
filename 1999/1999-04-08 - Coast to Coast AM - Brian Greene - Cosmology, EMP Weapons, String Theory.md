@@ -902,7 +902,13 @@ Sure.
 If you had been Dr. Oppenheimer, what would you have done?
 
 [01:21:47] Brian Greene:  
-I mean, what would I have potentially done differently than he did? Well, I think there was a great deal of momentum that was built up to solve this very fascinating problem, the fascinating puzzle of sustained nuclear reactions. And I think that there was not enough attention paid at that time when the research was going on, to how the results of that research would be used, and I think you know this is all 20/20 hindsight, but I think in retrospect, what many of us physicists have taken away from historical understanding of the progression of events during World War II is that we need, as we're doing our research, to constantly be aware of some of the uses of our research, and we have to constantly be aware of that insofar as we attempt to both educate the people around us as well as politicians.
+I mean, what would I have potentially done differently than he did?
+
+[01:21:51] Art Bell:  
+Mm-hmm.
+
+[01:21:52] Brian Greene:  
+Well, I think there was a great deal of momentum that was built up to solve this very fascinating problem, the fascinating puzzle of sustained nuclear reactions. And I think that there was not enough attention paid at that time when the research was going on, to how the results of that research would be used, and I think you know this is all 20/20 hindsight, but I think in retrospect, what many of us physicists have taken away from historical understanding of the progression of events during World War II is that we need, as we're doing our research, to constantly be aware of some of the uses of our research, and we have to constantly be aware of that insofar as we attempt to both educate the people around us as well as politicians.
 
 [01:22:50] Art Bell:  
 Do you think Oppenheimer was naive?

@@ -2209,10 +2209,16 @@ Yes, it's a simple yes and no. Who did you vote for? But there's also a third el
 All right.
 
 [02:47:05] Caller 25:  
-In this transfer, and the third point I wanted to quickly make that nobody really has talked about is when they bombed it in '93. '93. Why putting these guys on trial? When it happened with these lawyers, they paraded out the architects of the Trade Center and whatnot, and literally rolled out the blueprints. And at that time, it was revealed certain specifications that it was built to withstand a 707 impact. They knew the type of steel, the quality of the steel, the strength of the steel, the temperature.
+In this transfer, and the third point I wanted to quickly make that nobody really has talked about is when they bombed it in '93. '93. Why putting these guys on trial? When it happened with these lawyers, they paraded out the architects of the Trade Center and whatnot, and literally rolled out the blueprints. And at that time, it was revealed certain specifications that it was built to withstand a 707 impact. They knew the type of steel, the quality of the steel, the strength of the steel,
+
+[02:47:48] Art Bell:  
+Right.
+
+[02:47:48] Caller 25:  
+The temperature.
 
 [02:47:49] Art Bell:  
-Right. Right.
+Right.
 
 [02:47:49] Caller 25:  
 All these things came out, and they had time to plan this, which is partly why they used 757s and not 707s.

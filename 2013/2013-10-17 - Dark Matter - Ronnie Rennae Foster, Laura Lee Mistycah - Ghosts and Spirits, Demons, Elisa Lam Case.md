@@ -109,13 +109,19 @@ You know, he said that he'd been doing some research on the net, and he had foun
 Well, actually, it's Dark Matter, but you know,
 
 [00:15:19] Ronnie Rennae Foster:  
-Yeah, it's Dark Matter. I think that he still used your name since it's a famous name. He said he saw that we were going to be guests on your show, and I was saying, "Yeah, we're real happy about it." And he said, "Well, you know, we can't have you doing our show if you're going to be doing his show because it's the same material, and it's just not, and it's close. You know, it's in close proximity to it." And I said, "well, Tommy, you know, we're not doing your show till the end of the month, and we're talking about something different."
+Yeah, it's Dark Matter. I think that he still used your name since it's a famous name. He said he saw that we were going to be guests on your show, and I was saying, "Yeah, we're real happy about it." And he said, "Well, you know, we can't have you doing our show if you're going to be doing his show because it's the same material, and it's just not, and it's close. You know, it's in close proximity to it." And I said, "well, Tommy, you know, we're not doing your show till the end of the month, and
 
-[00:15:59] Art Bell:  
+[00:15:56] Art Bell:  
 Right. Right.
 
+[00:15:57] Ronnie Rennae Foster:  
+we're talking about something different."
+
+[00:15:59] Art Bell:  
+Right.
+
 [00:16:00] Ronnie Rennae Foster:  
-And it's something we're not going to be even talking about. Although now we can, we're going to talk about pet ghosts. I said I don't see what the problem is, and he said, "Well, you know, it's a competitive type thing." And he tried to give me some examples that made no sense to me. And he said, "You." He goes, "Well, you can't do both shows."
+And, right? And it's something we're not going to be even talking about. Although now we can, we're going to talk about pet ghosts. I said I don't see what the problem is, and he said, "Well, you know, it's a competitive type thing." And he tried to give me some examples that made no sense to me. And he said, "You." He goes, "Well, you can't do both shows."
 
 [00:16:24] Art Bell:  
 In other words, he was saying, in essence, to you, cancel Art Bell.

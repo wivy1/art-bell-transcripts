@@ -39,7 +39,7 @@ Yeah, well, basically, it's like never tell anybody what you're doing. You sign 
 All right, so you didn't get a call like, you know, how's the family, doctor? Cute little girl you have there, or something awful like that?
 
 [00:11:27] Barry E. Taff:  
-No, but I did get a visit from members of two different groups on a weekend morning at about 11 a.m. in the late '70s, and they were complaining about someone I can't use the name of a powerful family who was trying to investigate me through these agencies, and I learned who it was. I went, "What? This is the aunt of a girl I'm dating." "How old is the girl?" "She's my age. It was like 29 or 30 at the time."
+No, but I did get a visit from members of two different groups on a weekend morning at about 11 a.m. in the late '70s, and they were complaining about someone I can't use the name of a powerful family who was trying to investigate me through these agencies, and I learned who it was. I went, "What? This is the aunt of a girl I'm dating." And they go, "How old's the girl?" "She's my age. It was like 29 or 30 at the time."
 
 [00:11:57] Art Bell:  
 Right.

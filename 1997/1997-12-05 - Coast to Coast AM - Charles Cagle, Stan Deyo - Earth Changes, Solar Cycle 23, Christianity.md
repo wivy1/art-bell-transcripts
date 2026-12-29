@@ -584,7 +584,19 @@ Well, listen, I can't say that I completely embrace what you both are saying. Wh
 Well, I appreciate that. That's very kind of you.
 
 [01:12:52] Charles Cagle:  
-I do too, and I think that people throughout the United States and the world who hear this opportunity, or they hear this call, you know, it's a call to repent, and it's a call, you know, this is the time to do it, because there's not, you know, shortly the day will appear when, you know, they won't have opportunity to. So, you know, I think that's a, you know, I think this is a great opportunity to come and to say this to millions of people who listen to this, and you know, I know that we're going to run across a tremendous number of people at the same time are going to hate this. And they're going to hate us for saying it. Anger, you bet, because they don't want to hear it. But you'll also find that there's a reaction that there are people who do hear it, and as soon as they hear it, they know it's true.
+I do too, and I think that people throughout the United States and the world who hear this opportunity, or they hear this call, you know, it's a call to repent, and it's a call, you know, this is the time to do it, because there's not, you know, shortly the day will appear when, you know, they won't have opportunity to. So, you know, I think that's a, you know, I think this is a great opportunity to come and to say this to millions of people who listen to this, and you know, I know that we're going to run across a tremendous number of people at the same time are going to hate this.
+
+[01:13:29] Art Bell:  
+Oh, I know.
+
+[01:13:30] Charles Cagle:  
+And they're going to hate us for saying it.
+
+[01:13:31] Art Bell:  
+Anger.
+
+[01:13:32] Charles Cagle:  
+You bet, because they don't want to hear it. But you'll also find that there's a reaction that there are people who do hear it, and as soon as they hear it, they know it's true.
 
 [01:13:43] Art Bell:  
 Well, what about those people, just briefly, who, for probably hundreds of years now, have marched up and down sidewalks and roads of America with signs that say "Repent, the end is near." That's been going on for hundreds of years. How would you differentiate yourselves, both of you, from being a modern version of that?

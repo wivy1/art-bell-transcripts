@@ -921,7 +921,19 @@ So you claim that the alleged memorandum from President Truman to Secretary of D
 And I also pointed out that the date on there, one of those obscure little details, September 24, 1947. Period is period after the date, and the word September is slightly lower than the numbers. The numbers are higher, if you will, and was clearly they were clearly done in a different typewriter from the date, and that typeface matches that on a memo from one of the people who were mentioned in the memo, Dr. Vannevar Bush, who was the top scientific person in the country during World War II and for some time afterward. He was over the atomic bomb project, for example.
 
 [01:30:39] Caller 5:  
-Well, what about the alleged signature of Harry Truman on the '47 documented? as shows- as shown to be a exact duplicate of one that's found on another one of Truman's papers, which is an impossibility because no two signatures of an individual are ever exactly.
+Well, what about the alleged signature of Harry Truman on the '47-
+
+[01:30:44] Stanton Friedman:  
+What about it?
+
+[01:30:44] Caller 5:  
+Document that, as shows- as shown to be a exact duplicate of one-
+
+[01:30:51] Stanton Friedman:  
+Well, very similar.
+
+[01:30:52] Caller 5:  
+That's found on another one of Truman's papers, which is an impossibility because no two signatures of an individual are ever exactly the same.
 
 [01:30:58] Stanton Friedman:  
 Well, as a matter of fact, even that quote, which is given in the article from a book by a man named Osborn on Questioned Documents, which is listed as 1978, it was actually written before 1910, and was dealing with traced forgeries, which were a major problem before we had Xerox machines.

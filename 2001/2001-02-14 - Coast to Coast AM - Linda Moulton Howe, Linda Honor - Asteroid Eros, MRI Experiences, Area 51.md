@@ -2579,7 +2579,19 @@ Okay, so. It starts up, and I'm thinking to myself, Oh good, this is going to be
 Yeah.
 
 [03:30:54] Caller 16:  
-And they're rolling me out. I'm thinking, Well, hey, what happened to my hour? Where was my pleasure? Ripped off. And I'm thinking, you know, if you have surgery, how you know you just you don't know where that time went.
+And they're rolling me out. I'm thinking, Well, hey, what happened to my hour?
+
+[03:30:59] Art Bell:  
+Where was my pleasure?
+
+[03:31:00] Caller 16:  
+Wait a minute.
+
+[03:31:01] Art Bell:  
+Ripped off.
+
+[03:31:02] Caller 16:  
+And I'm thinking, you know, if you have surgery, how you know you just you don't know where that time went.
 
 [03:31:10] Art Bell:  
 Uh huh.

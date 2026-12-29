@@ -69,13 +69,13 @@ One of the problems that we all have is coming up with the hardest data that can
 Now, would you explain to the audience how it is possible to do isotope testing that will conclusively tell a person that what they're holding or what they have is not from Earth?
 
 [00:16:29] Linda Moulton Howe:  
-Yeah. Let's go to what happened at Carnegie. I took this material down there first of all to look at the magnesium layer, because in the '50s there was a quite a large eyewitness sighting of something coming through the sky over what was called Ubatuba outside of Sao Paulo, Brazil, of something, some sort of an object that many, many witnesses claimed exploded and that pieces came down on the beach, and there were a series of stories done through a newspaper contacting some scientists, and a series of tests were done, and the bottom line was that whatever this material was that was collected from a beach in Brazil, appeared in approximately 1957 to be 100% magnesium 26, and when I say that, I'm talking about an isotope that relates to the number of neutrons and protons at the center of the molecule of the magnesium, with a certain number of electrons on the outside. Okay,
+Yeah. Let's go to what happened at Carnegie. I took this material down there first of all to look at the magnesium layer, because in the '50s there was a quite a large eyewitness sighting of something coming through the sky over what was called Ubatuba outside of Sao Paulo, Brazil, of something, some sort of an object that many, many witnesses claimed exploded and that pieces came down on the beach, and there were a series of stories done through a newspaper contacting some scientists, and a series of tests were done, and the bottom line was that whatever this material was that was collected from a beach in Brazil, appeared in approximately 1957 to be 100% magnesium 26, and when I say that, I'm talking about an isotope that relates to the number of neutrons and protons at the center of the molecule of the magnesium, with a certain number of electrons on the outside of-
 
-[00:17:34] Art Bell:  
-This begins to get awfully complicated. That's right, but that's
+[00:17:33] Art Bell:  
+Okay, this begins to get awfully complicated. If, if you-
 
-[00:17:37] Linda Moulton Howe:  
-What isotope ratios are about.
+[00:17:36] Linda Moulton Howe:  
+That's right, but that's what isotope ratios are about.
 
 [00:17:39] Art Bell:  
 Okay, but Linda, if let's take magnesium pure as an example, what should the isotope ratio be?
@@ -1603,7 +1603,13 @@ And also the evening before the 24th, the Chat Club in L.A. is going to sponsor 
 Okay.
 
 [02:22:44] Caller 16 (Tim):  
-And if you would like to get information about a club in your own area, we have an 800 number you can call. It does get busy, so bear with us. It's a 24-hour number you can call any time. And also, we've had so many responses from listeners, Art. I would like to thank them for their patience in getting the information packs out to them if they're interested in opening a chapter in their own area. We are a small operation here in Denver, and we rely a lot on volunteer help. So we're getting them out as quickly as possible, but this is a new venture for all of us, and we're real excited. And like I said, we're attracting some great speakers. I also spoke with Doctor Bruce Goldberg, who sleep Mr. Sleep Paralysis. Oh yes, indeed, and he's quite interested in speaking at our clubs in the West Coast areas. So again, the 800 number for all the clubs we have ten of them total right now is 1-800-881-4515.
+And if you would like to get information about a club in your own area, we have an 800 number you can call. It does get busy, so bear with us. It's a 24-hour number you can call any time. And also, we've had so many responses from listeners, Art. I would like to thank them for their patience in getting the information packs out to them if they're interested in opening a chapter in their own area. We are a small operation here in Denver, and we rely a lot on volunteer help. So we're getting them out as quickly as possible, but this is a new venture for all of us, and we're real excited. And like I said, we're attracting some great speakers. I also spoke with Doctor Bruce Goldberg, who- sleep paral- Mr. Sleep Paralysis.
+
+[02:23:30] Art Bell:  
+Oh yes, indeed.
+
+[02:23:31] Caller 16 (Tim):  
+And he's quite interested in speaking at our clubs in the West Coast areas. So again, the 800 number for all the clubs we have ten of them total right now is 1-800-881-4515.
 
 [02:23:48] Art Bell:  
 That's super.

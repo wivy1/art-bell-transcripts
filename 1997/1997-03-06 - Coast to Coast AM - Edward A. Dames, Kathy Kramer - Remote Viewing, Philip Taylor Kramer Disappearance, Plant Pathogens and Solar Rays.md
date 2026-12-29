@@ -1390,13 +1390,25 @@ Yep,
 It's been a while. Hey, Art, you got me through some long, long college nights, and I'm just about to graduate, and I want to thank you for that. Am I on with Mr. Ed Dames?
 
 [02:12:36] Art Bell:  
-No, that's not. That's look. I said earlier, caller, you've got a choice. You going to be rude, I'm going to blow you out of here like a bad dream. You can ask. Oh, I'm sorry, I have to
+No, that's not. That's look. I said earlier, caller, you've got a choice. If you're going to be rude, I'm going to blow you out of here like a bad dream. You can ask a-
 
-[02:12:49] Caller 4:  
-Check my notes.
+[02:12:47] Caller 4:  
+Oh, I'm sorry.
+
+[02:12:48] Art Bell:  
+You can ask a-
+
+[02:12:48] Caller 4:  
+Okay, I have to, I have to check my notes. I'm sorry about that.
 
 [02:12:50] Art Bell:  
-You got to check your brain now. Now, if you do it again, I'll blow you out of here. If you have a serious question, proceed.
+You got to check your brain. Now don't-
+
+[02:12:51] Caller 4:  
+I will.
+
+[02:12:52] Art Bell:  
+Now, now, if you do it again, I'll blow you out of here. If you have a serious question, proceed.
 
 [02:12:57] Caller 4:  
 He was talking about earthquakes, and he said cavalierly about something about a few people were going to die. Now, now I just tapped in with Dr. And was he talking about the West Coast?

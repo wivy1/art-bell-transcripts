@@ -599,7 +599,13 @@ Yeah, it's mostly cars.
 Yeah, absolutely. And the fact is, when you're there, all that is being trapped underneath warm air flowing above. So where the animals live, the plants live, and the humans live, you're breathing in that toxic stew.
 
 [00:46:17] Art Bell:  
-How much do we know about breathing in air in Los Angeles or Las Vegas or many of the other many cities where it gets that bad when we have inversions when it really gets bad and they start advising on the weather? This is unhealthful. Stay inside. You know that's what I heard him saying. It's unhealthful. Yeah, stay inside.
+How much do we know about breathing in air in Los Angeles or Las Vegas or many of the other many cities where it gets that bad when we have inversions when it really gets bad and they start advising on the weather? This is unhealthful. Stay inside. You know that's what I heard him saying. It's unhealthful.
+
+[00:46:33] Mark McLaughlin:  
+Yeah.
+
+[00:46:34] Art Bell:  
+Stay inside.
 
 [00:46:34] Mark McLaughlin:  
 That's a scary thing to hear. I know. Oh, and it's totally legitimate. There's issues with young children, elderly people with asthma, bronchial problems. These are all very serious effects. Plus, the particulates that are also in the air, depending on their size, can become lodged deep in your lungs. There's a lot of health costs that, and you know, it's like we don't really think of it. I mean, you think about it. People tell me all the time when I'm trying to explain to them the ramifications of the gasoline that they use, and I'm not telling people they can't drive or whatever, but I'm just telling them the cost of the use, and they say, "Well, geez, it's only a buck a gallon. How bad can the things be?" But you know, when we sell gasoline at the pump, yes, it's taxed. The taxes are used for a variety of things, depending on the area. But we don't penalize the cost of that gasoline for the health cost that it's going to make on society. Well, that's kind of what the Europeans do. And I know, even there, where they've been tolerating high prices, four or five.
@@ -1643,7 +1649,13 @@ Well, but that is one really important point. Battery batteries will take, gener
 Right,
 
 [01:38:46] Art Bell:  
-And then they're history. They're history. Yes. So, do me a favor between now and whenever we might talk again, and find out how long the batteries last and what they cost, because that's got to be factored into it.
+And then they're
+
+[01:38:48] Mark McLaughlin:  
+They're history.
+
+[01:38:48] Art Bell:  
+They're history. Yes. So, do me a favor between now and whenever we might talk again, and find out how long the batteries last and what they cost, because that's got to be factored into it.
 
 [01:39:02] Mark McLaughlin:  
 Makes sense. That makes sense.
@@ -2621,7 +2633,13 @@ You bet.
 I don't know if that technology is readily available. I mean, I certainly don't see them flying on a fuel cell that generates electricity.
 
 [02:29:21] Art Bell:  
-Well, if it was available, you could darn well bet they'd be using it because that's a big part of their operating costs. And
+Well, if it was available, you could darn well bet they'd be using it because that's a big part of their operating costs.
+
+[02:29:27] Mark McLaughlin:  
+Sure.
+
+[02:29:27] Art Bell:  
+And
 
 [02:29:28] Mark McLaughlin:  
 Because I agree with the caller, I mean, I understand, and I'm not trying to pick on any particular sector. It's a very large and it's a very intricate and complex situation.

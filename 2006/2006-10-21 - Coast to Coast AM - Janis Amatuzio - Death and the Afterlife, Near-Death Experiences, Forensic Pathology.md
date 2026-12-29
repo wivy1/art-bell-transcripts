@@ -1072,7 +1072,13 @@ That would not surprise me at all, and I can tell you, my father, while he was s
 But you've got some tough calls to make, Doctor. In other words, if you, my God, if you do an autopsy and you find a level of morphine that technically is lethal. And you find I don't know.
 
 [02:05:26] Janis Amatuzio:  
-Oh, let me give you an example. The level is too high, and the person was put on it yesterday.
+Oh, let me give you an example.
+
+[02:05:27] Art Bell:  
+Please do.
+
+[02:05:27] Janis Amatuzio:  
+The level is too high, and the person was put on it yesterday.
 
 [02:05:32] Art Bell:  
 Well, that's an easier call.
@@ -1336,7 +1342,7 @@ Well, that's a -
 I had done nothing, and so I -
 
 [02:24:00] Art Bell:  
-Yeah, that's a spontaneous out-of-body.
+Yeah, that's a spontaneous out-of-body experience.
 
 [02:24:02] Caller 17 (Kathy):  
 I know I've had them before, but never anything like half in and half out. I walked back two blocks to my house, walked up the stairs, and then I was fine. So the next day I went to see an internist, and he said you have a heart murmur, and he said I'm amazed you didn't die.

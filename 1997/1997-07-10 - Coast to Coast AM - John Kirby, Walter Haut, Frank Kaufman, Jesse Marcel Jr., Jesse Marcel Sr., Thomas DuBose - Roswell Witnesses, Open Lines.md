@@ -932,7 +932,13 @@ I've got it ready to go. In fact, you heard him say at the end of that statement
 Right.
 
 [01:20:01] John Kirby:  
-It's curious. I don't know why, but when after Jesse Senior got back from Roswell, he called his son, and normally a parent would not record a telephone conversation to his son. Absolutely. In this case, he did, and he stuck the tape in some personal materials, and he put it up in the attic of Jesse Jr.'s home, and so after he died, Jesse went back and looked through some of the materials and found this tape and said, "That's really odd. Why did my father leave this?" And so he played the tape. It's a long tape. I've cut it down to only a couple of minutes, and it talks about his return to Roswell and what he thought of it. It's difficult to hear all the information, but I'll we'll give it a try for about a minute or so. But he's talking about coming back and feeling tired because he was with a film crew all day and there were high winds and so it caused some problems with the filming. They visited their old house in Roswell, both inside and outside, and people took them back in the house again. They looked at the floor where the debris was spread out, and no no debris was there anymore because it was vacuumed clean. So we'll let's listen to about a minute or so of this.
+It's curious. I don't know why, but when after Jesse Senior got back from Roswell, he called his son, and normally a parent would not record a telephone conversation to his son.
+
+[01:20:12] Art Bell:  
+Absolutely.
+
+[01:20:12] John Kirby:  
+In this case, he did, and he stuck the tape in some personal materials, and he put it up in the attic of Jesse Jr.'s home, and so after he died, Jesse went back and looked through some of the materials and found this tape and said, "That's really odd. Why did my father leave this?" And so he played the tape. It's a long tape. I've cut it down to only a couple of minutes, and it talks about his return to Roswell and what he thought of it. It's difficult to hear all the information, but I'll we'll give it a try for about a minute or so. But he's talking about coming back and feeling tired because he was with a film crew all day and there were high winds and so it caused some problems with the filming. They visited their old house in Roswell, both inside and outside, and people took them back in the house again. They looked at the floor where the debris was spread out, and no no debris was there anymore because it was vacuumed clean. So we'll let's listen to about a minute or so of this.
 
 [01:21:04] Art Bell:  
 All right, let's give it a try.
@@ -1388,7 +1394,13 @@ Phil Corso will have a motion picture, and let me tell you, those guys in the Pe
 The only thing that concerns me, Fritz, is that when they do a movie, they take dramatic license too frequently.
 
 [01:48:24] Caller 5 (Fritz):  
-Oh yes, we're going to see the crash and all this, but we realize it's going to be world release. It's going to turn on millions of people. Oh yes, it's going to be. Yes, Hollywood will make a movie, but it's exposure. That's what the name of the game is: get the people to in the knowing, and by Bill Birnes saying, William Birnes saying that this will come out in a motion picture. I mean, it's going to be fantastic. I mean, it's going to be a good movie. And like I said, had I been next to Colonel Corso, I would have hugged the guy. I mean, he's 82 years old and he's coming clean. And I hope there's going to be more guys like him coming out.
+Oh yes, we're going to see the crash and all this, but we realize it's going to be world release. It's going to turn on millions of people.
+
+[01:48:30] Art Bell:  
+Oh yes.
+
+[01:48:31] Caller 5 (Fritz):  
+And it's going to be. Yes, Hollywood will make a movie, but it's exposure. That's what the name of the game is: get the people to in the knowing, and by Bill Birnes saying, William Birnes saying that this will come out in a motion picture. I mean, it's going to be fantastic. I mean, it's going to be a good movie. And like I said, had I been next to Colonel Corso, I would have hugged the guy. I mean, he's 82 years old and he's coming clean. And I hope there's going to be more guys like him coming out.
 
 [01:49:01] Art Bell:  
 I am going to try to get that program repeated in a different time slot.
@@ -1961,7 +1973,13 @@ And, uh, they, I was stationed on Mars on an outpost in the northern hemisphere.
 Maybe you can tell us. I mean, we have now this very primitive, I'm sure by your standards, little machine running around on Mars, bumping into rocks and examining what it can. You obviously can tell us much more about Mars. What was life like on Mars?
 
 [02:26:02] Caller 12 (Sam):  
-Well, we found microorganisms that were living in the north and south poles in the polar caps. Yes. And there is actually there is heat that was under these poles that was being generated. These microorganisms were living off the heat, and there We it was is very there's if there life was very sparse it was there's just different forms of just basically the same types of forms of life that were in the in our evolutionary timeline on Earth.
+Well, we found microorganisms that were living in the north and south poles in the polar caps.
+
+[02:26:10] Art Bell:  
+Yes.
+
+[02:26:10] Caller 12 (Sam):  
+And there is actually there is heat that was under these poles that was being generated. These microorganisms were living off the heat, and there We it was is very there's if there life was very sparse it was there's just different forms of just basically the same types of forms of life that were in the in our evolutionary timeline on Earth.
 
 [02:26:42] Art Bell:  
 Well, we're going to have to leave here, but I take it you're pleased to be in this timeline.
@@ -3076,16 +3094,22 @@ From way ahead.
 Well, how far?
 
 [03:12:22] Caller 30:  
-36 AF.
+36 AS.
 
-[03:12:22] Art Bell:  
+[03:12:25] Art Bell:  
 AF?
 
 [03:12:26] Caller 30:  
-AF.
+AS.
 
 [03:12:27] Art Bell:  
-AS? Yes. After?
+AS?
+
+[03:12:28] Caller 30:  
+Yes.
+
+[03:12:29] Art Bell:  
+After?
 
 [03:12:30] Caller 30:  
 After start.

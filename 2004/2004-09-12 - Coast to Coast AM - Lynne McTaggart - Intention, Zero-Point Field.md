@@ -1339,7 +1339,13 @@ Turn your radio off, please.
 Yeah, I'm turning it. I'm turning it off. I'm sorry, I didn't know about these.
 
 [02:22:24] Art Bell:  
-Okay, well, we'll wait until your radio's off. Okay.
+Okay, well, we'll wait until your radio's off.
+
+[02:22:25] Caller 17:  
+Okay.
+
+[02:22:26] Art Bell:  
+Okay.
 
 [02:22:26] Caller 17:  
 There was an experiment done at a Midwestern University back in the '70s, and it was grant money in reference to the possibility of a mind experiment, if you will, in reference to taking and just concentrating on the construction of a barn. And university students stood around in a circle, concentrated on all of the construction elements, be it the bolts and the

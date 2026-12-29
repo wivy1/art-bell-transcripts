@@ -1253,13 +1253,16 @@ Michael, let me turn down my radio here.
 Right. All right. Thank you. Please do that. Turn it off, and also tell us where.
 
 [01:45:19] Caller 10:  
-Going from Seattle.
+I'm calling from Seattle.
 
 [01:45:20] Art Bell:  
 Seattle. All right.
 
 [01:45:21] Caller 10:  
 Okay. I got a couple of questions here. Can I shoot with him?
+
+[01:45:25] Michael Lindemann:  
+Go.
 
 [01:45:26] Art Bell:  
 Shoot with him. Yes.

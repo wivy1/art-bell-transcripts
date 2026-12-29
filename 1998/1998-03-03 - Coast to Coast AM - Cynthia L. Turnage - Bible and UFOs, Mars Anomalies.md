@@ -569,10 +569,10 @@ Well, then how does the Hubble see stars?
 They use a lens on their that refracts light.
 
 [00:28:25] Art Bell:  
-That's true, but now wait a minute. But wait a minute, the astronauts, ones who have gone to low Earth orbit, ones who have gone to the moon, ones who stood on the moon, they all said the stars were incredible. However, a lot.
+That's true, but now wait a minute. But wait a minute, the astronauts, ones who have gone to low Earth orbit, ones who have gone to the moon, ones who stood on the moon, they all said the stars were incredible. However, a lot of-
 
 [00:28:39] Cynthia L. Turnage:  
-They were made to say that.
+Maybe they were made to say that.
 
 [00:28:41] Art Bell:  
 Come again?
@@ -2498,13 +2498,19 @@ Yeah, I know. I thought you were too. Well, that shows to go. Yeah, west of the 
 Good morning, Art. Good morning, Cynthia.
 
 [02:02:36] Art Bell:  
-Would you like to crucify Cynthia about her God is an ET?
+Good morning. Would you like to crucify Cynthia about her God is an ET?
 
 [02:02:40] Caller 24:  
 No, it's more about her space physics.
 
 [02:02:44] Art Bell:  
-No, here we go. My what?
+No, here we go.
+
+[02:02:44] Caller 24:  
+Okay.
+
+[02:02:45] Cynthia L. Turnage:  
+My what?
 
 [02:02:46] Caller 24:  
 Her lunar stuff. Okay, first of all, just because it's ring doesn't mean it's hollow because there's so little atmosphere on the moon.

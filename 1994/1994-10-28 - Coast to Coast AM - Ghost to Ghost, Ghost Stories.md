@@ -2671,7 +2671,13 @@ The place was a little haunted. It was a little weird. Sometimes we just didn't 
 Okay, we've got to hurry along here.
 
 [02:53:40] Caller 40 (Ben):  
-All right, with a candle, and they heard someone running in the hallway, trip and fall down, and this guy jumped up and he says, "Hey, you okay?" And there was no one there. No one there at all. We don't know anything about that. You-
+All right, with a candle, and they heard someone running in the hallway, trip and fall down, and this guy jumped up and he says, "Hey, you okay?" And there was no one there.
+
+[02:53:55] Art Bell:  
+Weird.
+
+[02:53:55] Caller 40 (Ben):  
+No one there at all. We don't know anything about that, you know?
 
 [02:54:00] Art Bell:  
 Weird, sir.
@@ -2680,7 +2686,13 @@ Weird, sir.
 Yeah.
 
 [02:54:01] Art Bell:  
-Yeah. Well, okay, we'll have to hold it there. We're out of time. I'm sorry, and I've got to move on. We're so short on time. On the wildcard line, you're on the air.
+Yep.
+
+[02:54:01] Caller 40 (Ben):  
+And all this time-
+
+[02:54:02] Art Bell:  
+Well, okay, we'll have to hold it there. We're out of time. I'm sorry, and I've got to move on. We're so short on time. On the wildcard line, you're on the air.
 
 [02:54:12] Caller 41 (John):  
 Hi, Art. This is John from San Diego.
@@ -2896,7 +2908,13 @@ What do you think it was?
 My husband said- See, it's general in the whole of my family that I'm chicken. I'm afraid of everything. I don’t do ghosts. And he said that if it was, it may have been someone close to us who passed on, that wanted to make contact but not make me afraid. You know, it was something that I was very familiar hearing, because it sounded just like my husband up there walking. I've heard it for years.
 
 [03:07:16] Art Bell:  
-Thank you for the call. Take care. I can imagine it would be so. If there is an afterlife, and I am convinced there is, then there would be nothing that anybody would want to do more than to contact, to comfort, or to somehow link with the loved one they left behind. So I don't find it strange that we get these sorts of stories. I would be surprised if they were any other sort of story. It's always a link to- it seems a link to somebody that has known the person who was alive, or many times it appears to be a guardian angel kind of story, and occasionally the story of a spirit that has died under very troubling conditions, a very violent, unexpected death, that sort of thing.
+Thank you for the call.
+
+[03:07:17] Caller 44 (Kim):  
+Uh-huh, bye-bye.
+
+[03:07:18] Art Bell:  
+Take care. I can imagine it would be so. If there is an afterlife, and I am convinced there is, then there would be nothing that anybody would want to do more than to contact, to comfort, or to somehow link with the loved one they left behind. So I don't find it strange that we get these sorts of stories. I would be surprised if they were any other sort of story. It's always a link to- it seems a link to somebody that has known the person who was alive, or many times it appears to be a guardian angel kind of story, and occasionally the story of a spirit that has died under very troubling conditions, a very violent, unexpected death, that sort of thing.
 
 Toll-free line, you're on the air. Hi.
 

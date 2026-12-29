@@ -1895,10 +1895,10 @@ Yes,
 I remember running though. They ran. Yeah, gave reason for your country not to have to declare martial law or anything drastic like that.
 
 [02:44:15] Art Bell:  
-That's right.
+That's right. Not even close.
 
 [02:44:16] Caller 15:  
-Not even kudos to your people over there. I hope you guys get this one sorted.
+Kudos to your people over there. I hope you guys get this one sorted.
 
 [02:44:21] Art Bell:  
 All right, my friend. Thank you very much.

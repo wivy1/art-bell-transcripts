@@ -134,7 +134,13 @@ Well, yeah, and well, little details like that that I pick up on from my limited
 You're right about that.
 
 [00:24:58] Caller 2 (Kate):  
-And the thing about it is, I have watched the weather change not only in Colorado but across the country. There's been events that have been anomalous, and the thing that blows my mind with these wildfires, especially right now when they're so close to home, is not so much that the weather is changing, but how vacuous it is in the media that it's almost a taboo word to say global warming. I know. I called in. I called into a radio show, and I talked about some of this, and the host almost acted offended that I brought this up.
+And the thing about it is, I have watched the weather change not only in Colorado but across the country. There's been events that have been anomalous, and the thing that blows my mind with these wildfires, especially right now when they're so close to home, is not so much that the weather is changing, but how vacuous it is in the media that it's almost a taboo word to say global warming.
+
+[00:25:27] Art Bell:  
+I know.
+
+[00:25:27] Caller 2 (Kate):  
+I called in. I called into a radio show, and I talked about some of this, and the host almost acted offended that I brought this up.
 
 [00:25:37] Art Bell:  
 Yes, I know.
@@ -419,7 +425,13 @@ There's been a lot of weather stuff going on everywhere.
 Yeah, that's right. I don't even know where to begin. It sounds like you've got the answers to all the world's big questions with you. Is that fair?
 
 [00:41:58] Nancy Lieder:  
-That's frequently how ZetaTalk is described. Yes, it brings a lot of pieces of the puzzle together. I hear that every day on email. People have said they look at the weather changes, and maybe they've had some subconscious knowledge, some dreams. Yes. They've been listening to the buzz out on the news. You know what kind of explanations they're getting. They feel uneasy. It's not coming together. They get to ZetaTalk, and the pieces come together. Basically, our Earth has a history of periodic cataclysms, wandering poles, frozen mastodons found up in the Arctic Circle, and they've got green grass in their tummies. None of this seems to make sense. You know, the scientists don't have an explanation, and we've had such rapid changes since 1995 in the weather. Oh, and the poles are melting. Antarctica is falling off in chunks and floating away as ice cubes. And the government just seems to kind of
+That's frequently how ZetaTalk is described. Yes, it brings a lot of pieces of the puzzle together. I hear that every day on email. People have said they look at the weather changes, and maybe they've had some subconscious knowledge, some dreams.
+
+[00:42:19] Art Bell:  
+Yes.
+
+[00:42:20] Nancy Lieder:  
+They've been listening to the buzz out on the news. You know what kind of explanations they're getting. They feel uneasy. It's not coming together. They get to ZetaTalk, and the pieces come together. Basically, our Earth has a history of periodic cataclysms, wandering poles, frozen mastodons found up in the Arctic Circle, and they've got green grass in their tummies. None of this seems to make sense. You know, the scientists don't have an explanation, and we've had such rapid changes since 1995 in the weather. Oh, and the poles are melting. Antarctica is falling off in chunks and floating away as ice cubes. And the government just seems to kind of
 
 [00:43:06] Art Bell:  
 North Pole is melting too.
@@ -521,7 +533,13 @@ Oh, very well. As a matter of fact, the way they smell, the way they feel.
 Let's hear it.
 
 [00:48:07] Nancy Lieder:  
-Well, they're very, very, they're very thin, and they're much thinner than people can imagine. Their bodies are like fence posts, and their arms are more like broomsticks, really. They have very long fingers with hard nails. Their thumb is more like a bump, you know, in the palm than a digit. Really. And they have very heavy, clumpy-looking feet. They're actually you'd think that they didn't have lungs because their trunk is so rigid, but they have bellows lungs. One opens and the other closes, and they work in synchrony.
+Well, they're very, very, they're very thin, and they're much thinner than people can imagine. Their bodies are like fence posts, and their arms are more like broomsticks, really. They have very long fingers with hard nails. Their thumb is more like a bump, you know, in the palm than a digit.
+
+[00:48:26] Art Bell:  
+Really.
+
+[00:48:26] Nancy Lieder:  
+And they have very heavy, clumpy-looking feet. They're actually you'd think that they didn't have lungs because their trunk is so rigid, but they have bellows lungs. One opens and the other closes, and they work in synchrony.
 
 [00:48:41] Art Bell:  
 Wow.
@@ -1145,10 +1163,22 @@ You see, you know, I in a lot of ways, I you know, I enjoy people like you, Nanc
 Yeah. Although, however, we have grim life on our planet now. We have starvation in Africa.
 
 [01:33:22] Art Bell:  
-Yes, we
+Yes, we do.
 
 [01:33:22] Nancy Lieder:  
-People go out because of cancer. Oh yeah, and we have human slavery practices. So it's not like we live in a tea party in a rose garden. And there are things that a person can do if they wish to survive, like and actually, Troubled Times is just rife with discussions on what life will be and what steps to take. For instance, you should distill your water to get rid of the volcanic dust. Then you don't get lead poisoning. You can eat bugs, and as weird as that sounds, and earthworms-they're 82% protein. Oh yeah. They grow in garbage, and actually, bears get big and fat from bugs. You can eat weeds. The fish fishing will be good. We probably won't do real well with cattle because the vegetation suffers from the gloom, but the oceans will be lush because they'll pull up the carbon dioxide from all the volcanic explosions and utilize that in kelp. So ocean fishing will be very good. Yes, the poles will melt and the sea level will rise 675 feet, but eventually they'll freeze.
+People go out because of cancer.
+
+[01:33:25] Art Bell:  
+Oh yeah.
+
+[01:33:25] Nancy Lieder:  
+And we have human slavery practices. So it's not like we live in a tea party in a rose garden. And there are things that a person can do if they wish to survive, like and actually, Troubled Times is just rife with discussions on what life will be and what steps to take. For instance, you should distill your water to get rid of the volcanic dust. Then you don't get lead poisoning. You can eat bugs, and as weird as that sounds, and earthworms-they're 82% protein.
+
+[01:33:57] Art Bell:  
+Oh, yum.
+
+[01:33:57] Nancy Lieder:  
+They grow in garbage, and actually, bears get big and fat from bugs. You can eat weeds. The fish fishing will be good. We probably won't do real well with cattle because the vegetation suffers from the gloom, but the oceans will be lush because they'll pull up the carbon dioxide from all the volcanic explosions and utilize that in kelp. So ocean fishing will be very good. Yes, the poles will melt and the sea level will rise 675 feet, but eventually they'll freeze.
 
 [01:34:29] Art Bell:  
 Wait, wait. The ocean level will rise 675 feet?
@@ -1553,7 +1583,19 @@ You know they're idiots too because they're so obviously viruses, and there's yo
 Yeah, yeah, yeah. The viruses, certain stamps. I know I delete tons of them. I have the Sircam and the Klez, and every day tons of them. Fortunately, I don't get it.
 
 [02:06:37] Art Bell:  
-Yeah. Oh, you know what? If you just don't open the attachments, you don't. Yeah. You don't. It doesn't happen. And that's right. I, you know, if I get a JPEG, I'll open that. But other than that, forget it. I mean, when it says "my beautiful wife," and then you look inside, it says "wife.exe." You know, only a totally regressed human being would open such a thing. But you know, there's we got a lot of them. All right, let's do it.
+Yeah. Oh, you know what? If you just don't open the attachments, you don't.
+
+[02:06:41] Nancy Lieder:  
+Yeah.
+
+[02:06:41] Art Bell:  
+You don't. It doesn't happen. And
+
+[02:06:44] Nancy Lieder:  
+That's right.
+
+[02:06:44] Art Bell:  
+I, you know, if I get a JPEG, I'll open that. But other than that, forget it. I mean, when it says "my beautiful wife," and then you look inside, it says "wife.exe." You know, only a totally regressed human being would open such a thing. But you know, there's we got a lot of them. All right, let's do it.
 
 [02:07:07] Art Bell:  
 First-time caller line, you're on the air with Nancy Lieder. Hello. Hello.
@@ -2042,7 +2084,13 @@ So that was straight from them.
 Yeah, I put words to their concept.
 
 [02:33:24] Art Bell:  
-All right. Yes. All right. This might seem a silly question, but to a lot it isn't. In America right now, we're coming up on about 2 million odd prisoners locked up in our system. R.J. from Fontana, California, would like to know: Will they die in their cells or be turned loose on society?
+All right.
+
+[02:33:24] Nancy Lieder:  
+Yes.
+
+[02:33:25] Art Bell:  
+All right. This might seem a silly question, but to a lot it isn't. In America right now, we're coming up on about 2 million odd prisoners locked up in our system. R.J. from Fontana, California, would like to know: Will they die in their cells or be turned loose on society?
 
 [02:33:46] Nancy Lieder:  
 Most likely die in their cells. This is an individual thing in the hands of man. As our nuclear facilities, like nuclear power plants, there may be people that go and deactivate the power plant, so there isn't any spewing and pollution. Our nuke warheads, in fact, between America and Russia, we have far fewer than is being reported because there is a technique to deactivate. And I watched the Zetas present this to MJ12, and they had a radioactive tub, and the wand, and you know, was passed over it, very radioactive, and then they poured a chemical in there, and then within seconds, there was no radioactivity, because bottom line, it's a chemical reaction. And they've given this to the U.S. and Russia.

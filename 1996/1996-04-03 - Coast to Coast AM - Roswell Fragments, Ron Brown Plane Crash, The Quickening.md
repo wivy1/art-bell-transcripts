@@ -152,7 +152,13 @@ And I got all kinds of equipment and stuff, and I'm always wanting something. We
 He thought it was. She thought it was a giant tube.
 
 [00:13:13] Caller 3:  
-Yeah, some for my radios. I understand. And when she opened it and saw the flowers, she was just flabbergasted, and so was I. When I got home, it was just the most wonderful display, and she was so grateful, and the anniversary was quite a deal.
+Yeah, some for my radios.
+
+[00:13:16] Art Bell:  
+I understand.
+
+[00:13:17] Caller 3:  
+And when she opened it and saw the flowers, she was just flabbergasted, and so was I. When I got home, it was just the most wonderful display, and she was so grateful, and the anniversary was quite a deal.
 
 [00:13:30] Art Bell:  
 Well, I'm glad it is a good deal. It's everything we say it is.
@@ -889,7 +895,13 @@ And I live over. I live in Tennessee now. Now, people have said that the officer
 Yes.
 
 [01:10:13] Caller 13:  
-And which is all you know, all true and well as far as the training goes. But some of the two of the biggest fears a police officer has to face anytime that he's working is a traffic stop or domestic dispute. That's right, and those are two two times that you don't know what to expect. And adrenaline does get going, and sometimes you know you get a little carried away, imagination carried away. You know, as far as what to expect. Now, I don't agree totally with what the officers did. However, that can be expected from quite a few police officers. With the job that they got is very stressful and very thankless. On top of that, I know. And comment I'd like to make about this border deal, you know, it can be stopped by putting up a wall. There's no doubt about that.
+And which is all you know, all true and well as far as the training goes. But some of the two of the biggest fears a police officer has to face anytime that he's working is a traffic stop or domestic dispute.
+
+[01:10:31] Art Bell:  
+That's right.
+
+[01:10:32] Caller 13:  
+And those are two two times that you don't know what to expect. And adrenaline does get going, and sometimes you know you get a little carried away, imagination carried away. You know, as far as what to expect. Now, I don't agree totally with what the officers did. However, that can be expected from quite a few police officers. With the job that they got is very stressful and very thankless. On top of that, I know. And comment I'd like to make about this border deal, you know, it can be stopped by putting up a wall. There's no doubt about that.
 
 [01:11:15] Art Bell:  
 I know there is. And somebody, I got a fax. While we're on the subject, before you leave that, somebody, faxed me here. Let me get to it. Yeah, here it is, quoting you: "Secure our borders. Federal effort should be used, and why not? Then, when confronted with a remedy of drying up jobs for illegals by jail or fines on employers, you stupidly and hypocritically explain how illegal immigration labor is needed in our economy." No, it is not hypocritical, and yes, we can have both a wall and people who come and do those kinds of jobs. There is there is not a hypocrisy here. We can let those people in. It's just that we have every right to know who they are, where they're going, where they're going to be working, and what they're going to be doing. I'm not saying don't let them in. I'm just saying know who's coming and going.
@@ -1093,7 +1105,19 @@ Oh, you live out on the prairie,
 Like in Nebraska. I see. About as close to prairie you can get.
 
 [01:22:50] Art Bell:  
-But but do you actually live on the prairie, or do you have a little? We're right here. I see. All right. Well, no wonder it's $3 a day. Then that must just be the little spot of prairie that somebody somebody rents you.
+But but do you actually live on the prairie, or do you have a little-
+
+[01:22:53] Caller 17:  
+You bet.
+
+[01:22:54] Art Bell:  
+You, you-
+
+[01:22:54] Caller 17:  
+You bet. We're right out here on it.
+
+[01:22:54] Art Bell:  
+Well, no wonder it's just- I see. All right. Well, no wonder it's $3 a day. Then that must just be the little spot of prairie that somebody somebody rents you.
 
 [01:28:48] Art Bell:  
 And I'll give out the international line one more time here. I told you, WOAI goes screaming south. 1200. I was down Mazatlán. Is about the strongest American signal you could hear. And so Belize, huh? Where the only thing people shoot at is beer cans, and people call talk shows listening to Sony Walkmans laying in a hammock. Hard to take, huh? From Motel Eight, dear Art. Since the Philippines is still controlled by the government, people are still afraid to say anything bad about it. Yeah, I know that it is true, and I probably shouldn't press that man. I'm married to a Filipino, also, but she was born and raised in the Philippines. Had to work hard to pass the citizenship tests. I think all people that graduate from high school and college have to pass the same kind of test in order to get their diploma. Even now that she is a citizen of the U.S. of A., she'll say nothing bad about the Philippine government because of her fear of harm coming to family members still in the Philippines. And that is from Honolulu, Paul in Honolulu. Thank you, Paul. I'm sure that's absolutely true, and I was sort of pushing him a little bit to get an attitude on about the base closures, Aaron. So I'm not surprised that he didn't want to comment. Not surprised at all. At any rate, we do have the international line open, and wherever it is that you are in this wide world, throughout South America, Asia, Europe, whatever, there is a way to reach us now, toll free. It will not cost you anything from your hammock, wherever. You simply get the AT&T USA direct access number for your country or the operator, one of the two, and get the AT&T operator, and have her dial 800-893-0903. That's 800-893-0903. And you know that's worth a little bit of thought. That we contend with so much here, so much violence, so much dissension, and yet you hear from a little country like Belize where the only thing shot is an occasional beer can. Why do you think that would be? Why do you think that Americans and America, civilized, industrial, with technology that, frankly, is ahead of just about all of the rest of the world, and we have so much violence? I'm sure the Unabomber would have something to say about that. West of the Rockies, you're on the air. Hi.
@@ -1848,7 +1872,13 @@ I got the Reel-Talk turned off.
 Okay.
 
 [02:15:17] Caller 24:  
-I just wanted to say, yeah, on that ad, you could have. Oh, all right. This is going to take a can of work. Yes. And I can get five hours.
+I just wanted to say, yeah, on that ad, you could have. Oh, all right. This is going to take a can of work.
+
+[02:15:24] Art Bell:  
+Yes.
+
+[02:15:25] Caller 24:  
+And I can get five hours.
 
 [02:15:28] Art Bell:  
 Well, you can get more. I know. It depends on what kind of cassette you use.
@@ -1920,7 +1950,19 @@ Well, good morning, Art.
 Good morning, sir.
 
 [02:17:34] Caller 25:  
-I just had a comment on that beating. Yes. Those officers. Yes. I think if that would have been a child molester out there, it would have been a welcome beating.
+I just had a comment on that beating.
+
+[02:17:39] Art Bell:  
+Yes.
+
+[02:17:39] Caller 25:  
+Those officers-
+
+[02:17:40] Art Bell:  
+Yes.
+
+[02:17:40] Caller 25:  
+I think they- if that would have been a child molester out there, it would have been a welcome beating.
 
 [02:17:50] Art Bell:  
 It would depend, sir, on the circumstances. I, you know, even it would depend on the circumstances. In other words, if somebody gave up, and the officer did not take them into custody, but just dispensed justice on the spot. There might have been a lot of people who'd have said "hurray," but it still would have been wrong.
@@ -2193,7 +2235,13 @@ Okay, I've got another thing to say. This is Mark in Honolulu.
 Yes, Mark.
 
 [02:33:55] Caller 28 (Mark):  
-I was thinking about this thing about the border, not the beating. Just you know what you're talking about. Totally agree on putting you know some kind of surveillance and stuff up there. But I've got another idea. Yes. If citizens are really concerned about it, I'm sure there's a way to go through our legal system, or through our system, or through our representatives, to create it so that the Mexican government has to cough up about $1 million for every illegal alien that gets caught and put back across on their side, so that they start taking a little more activity and keeping these folks where they belong in the proper order, and I'm sure that we'd be able to make it so that these folks on the other side, the government, see the importance of being able to, you know, work a little stronger on keeping their people coming through legally instead of illegally. And the thing that really gets me is we don't have this problem on our northern border.
+I was thinking about this thing about the border, not the beating. Just you know what you're talking about. Totally agree on putting you know some kind of surveillance and stuff up there. But I've got another idea.
+
+[02:34:08] Art Bell:  
+Yes.
+
+[02:34:09] Caller 28 (Mark):  
+If citizens are really concerned about it, I'm sure there's a way to go through our legal system, or through our system, or through our representatives, to create it so that the Mexican government has to cough up about $1 million for every illegal alien that gets caught and put back across on their side, so that they start taking a little more activity and keeping these folks where they belong in the proper order, and I'm sure that we'd be able to make it so that these folks on the other side, the government, see the importance of being able to, you know, work a little stronger on keeping their people coming through legally instead of illegally. And the thing that really gets me is we don't have this problem on our northern border.
 
 [02:34:56] Art Bell:  
 That's because we don't have the kind of economic difference that exists between our southern.

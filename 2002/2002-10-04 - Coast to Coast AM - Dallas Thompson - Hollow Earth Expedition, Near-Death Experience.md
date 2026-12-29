@@ -224,6 +224,12 @@ And the moral to this story is?
 Well, mind over matter.
 
 [00:25:31] Art Bell:  
+Ah.
+
+[00:25:31] Caller 1 (Chris):  
+But I'd love-
+
+[00:25:32] Art Bell:  
 Now, are you calling Mariah matter? I, you know, there are women who really object to that sort of thing. Really object to it. East of the Rockies, you're on the air.
 
 [00:25:46] Caller 2:  
@@ -1874,7 +1880,7 @@ Now he wrote all of this down?
 This is all within me. I just remember.
 
 [01:31:03] Art Bell:  
-Within you? What about actual evidence, though?
+Within you? What about actual evidence, though, Dallas?
 
 [01:31:06] Dallas Thompson:  
 This is actual evidence. This is documented. I have documents. I can show you.
@@ -2774,13 +2780,31 @@ So the wasps became essentially invisible.
 Basically, yes. And animals can do that. Cats can do it. That's why there's cats around all the time, and you don't see them only until that one specific time when you catch them out of the corner of your eye.
 
 [01:56:15] Art Bell:  
-Well, you know, one of two things certainly is true about cats, and I have four of them. And on occasion, they can find, or they can seem to find, hiding places that truly. I mean, I've looked in every crack, and like this cat is not in the house. But then, when you call it, or you rattle food, right? Rattling food is good. From where-
+Well, you know, one of two things certainly is true about cats, and I have four of them. And on occasion, they can find, or they can seem to find, hiding places that truly. I mean, I've looked in every crack, and like this cat is not in the house. But then, when you call it, or you rattle food.
+
+[01:56:34] Dallas Thompson:  
+Right.
+
+[01:56:35] Art Bell:  
+Rattling food is good. From where-
 
 [01:56:36] Dallas Thompson:  
 Back to your vibrational frequencies.
 
 [01:56:38] Art Bell:  
-That pulls them back to our vibrational frequencies big time. They hear that food vibrating, and man, they are there.
+That pulls them back to our-
+
+[01:56:39] Dallas Thompson:  
+Right.
+
+[01:56:39] Art Bell:  
+vibrational frequencies big time.
+
+[01:56:41] Dallas Thompson:  
+Right.
+
+[01:56:41] Art Bell:  
+They hear that food vibrating, and man, they are there.
 
 [01:56:44] Dallas Thompson:  
 Exactly.
@@ -3011,7 +3035,7 @@ Exactly.
 The last one worked, and now I want to go into the hole in the North Pole.
 
 [02:01:11] Dallas Thompson:  
-And they were ecstatic. They were more than willing. They wanted to do it a long time ago to create a new project. I after Kahuna, Kahuna didn't die.
+And they were ecstatic. They were more than willing. They wanted to do it a long time ago to create a new project. I- I, after Kahuna- Kahuna didn't die, by the way.
 
 [02:01:19] Art Bell:  
 These people that are investing in you, they don't make snuff films, do they?

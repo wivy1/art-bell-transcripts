@@ -661,7 +661,13 @@ Like, oh my God, it's over me. You know, because this stuff had you know been ha
 All right.
 
 [01:04:58] Barry Taff:  
-So I guess what's important is you know the phenomenon stopped. She moved after October 31st of '74 from Culver City to Carson, and we lost track of her for a while. We found her again, and we thought, well, it's all gone now. She's moved. No, the phenomenon moved with her. What's very significant about this case and is very telling is that shortly after she moved in her house, people on both sides of her, flanking her, both of their homes began experiencing poltergeist outbreaks: objects flying around, garbage, you know, things coming out of cupboards, garbage being dumped on the floor, pounding noises, lights. And at this time, we had not published anything yet on the case, and we certainly had not exposed her to the media or anything. So, what's going on?
+So I guess what's important is you know the phenomenon stopped. She moved after October 31st of '74 from Culver City to Carson, and we lost track of her for a while. We found her again, and we thought, well, it's all gone now. She's moved. No, the phenomena moved with her.
+
+[01:05:14] Art Bell:  
+Moved with-
+
+[01:05:14] Barry Taff:  
+And most- mo- what's very significant about this case and is very telling is that shortly after she moved in her house, people on both sides of her, flanking her, both of their homes began experiencing poltergeist outbreaks: objects flying around, garbage, you know, things coming out of cupboards, garbage being dumped on the floor, pounding noises, lights. And at this time, we had not published anything yet on the case, and we certainly had not exposed her to the media or anything. So, what's going on?
 
 [01:05:45] Art Bell:  
 Yeah, and so now you've got more witnesses. You've got people in homes on both sides.

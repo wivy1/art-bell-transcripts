@@ -956,7 +956,19 @@ Once again, here I am. Good morning, everybody. My guest is Dr. Wendy Lockwood, 
 Yes, I'm here.
 
 [01:02:29] Art Bell:  
-Let me read you the rough ones, all right? Because that'll cause you to respond. Very good. This is from James in Nashville, who said I paraphrased what he said. He says, "Art, this is all convoluted BS. She has done nothing more than take similar elements of both Western and Eastern mysticism and incorporated them into a set of beliefs to fit her fancy. What we need here is proof in any form or fashion." How do you respond to that?
+Let me read you the rough ones, all right?
+
+[01:02:31] Wendy Lockwood:  
+Okay.
+
+[01:02:32] Art Bell:  
+Because that'll cause you to respond.
+
+[01:02:33] Wendy Lockwood:  
+I'm tough.
+
+[01:02:34] Art Bell:  
+All right, good. This is from James in Nashville, who said I paraphrased what he said. He says, "Art, this is all convoluted BS. She has done nothing more than take similar elements of both Western and Eastern mysticism and incorporated them into a set of beliefs to fit her fancy. What we need here is proof in any form or fashion." How do you respond to that?
 
 [01:02:56] Wendy Lockwood:  
 Okay, I did give methods of proof. I told you to get out there and research, and you're going to find the correlating.
@@ -2304,13 +2316,19 @@ I do. I absolutely do. Believe me, I do.
 It's like the foresight of that is like well I'll be prepared. So what's this caller's question?
 
 [02:07:51] Art Bell:  
-Oh, he well he had two questions. He asked about
+Oh, he well he had two questions. He asked
 
 [02:07:54] Mr. Fidget:  
-The website.
+About the website.
 
 [02:07:55] Art Bell:  
-Yep, and he asked where he could get a fidget. Of course, you know that my fax machine is burning up with people wanting to know where to get fidgets.
+Yep, and he asked
+
+[02:07:56] Mr. Fidget:  
+We're working on it.
+
+[02:07:57] Art Bell:  
+And he asked where he could get a fidget. Of course, you know that my fax machine is burning up with people wanting to know where to get fidgets.
 
 [02:08:03] Mr. Fidget:  
 God only knows. Well, here's the thing, Art. I've been trying to make this happen for six years, and I've made every one until my hands are sore, as many as I can every day, and I have had a demand in excess of supply since the very moment I made the first one, and it went away from me within a few moments.

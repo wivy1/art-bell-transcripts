@@ -129,10 +129,16 @@ One goes straight to the beach and immediately assumes the lounge position.
 Yeah, all right. I appreciate your call, sir.
 
 [00:32:00] Caller 2 (Mike):  
-All right. Aloha and have a great New Year's.
+All right.
+
+[00:32:00] Art Bell:  
+We'll see you.
+
+[00:32:01] Caller 2 (Mike):  
+Aloha and have a great New Year's.
 
 [00:32:02] Art Bell:  
-Very same to you. That's right. Maui. I lived for a period of time on Maui, and it is truly paradise. I mean, it's the most beautiful place with exotic flowers everywhere and perfect temperatures and white beaches. That's what I was there, and but you know what? I found that after about six months-that's how long I was there-exotic flowers and beautiful beaches. Now, this was before Maui had built up a lot. It's built up a lot since, and after a while, you couldn't take it anymore. One more beautiful beach day, and I'll throw up. It's for some people, but every day, just paradise. It's actually something that a lot of human beings can't take. They gotta have a little misery, a little snow. Man, let's have a northerner come in, kick the heck out of us. Now that's weather. East of the Rockies, you're on the air. Hi.
+Very same to you. Yeah, that's right. Maui. I lived for a period of time on Maui, and it is truly paradise. I mean, it's the most beautiful place with exotic flowers everywhere and perfect temperatures and white beaches. That's what I was there, and but you know what? I found that after about six months-that's how long I was there-exotic flowers and beautiful beaches. Now, this was before Maui had built up a lot. It's built up a lot since, and after a while, you couldn't take it anymore. One more beautiful beach day, and I'll throw up. It's for some people, but every day, just paradise. It's actually something that a lot of human beings can't take. They gotta have a little misery, a little snow. Man, let's have a northerner come in, kick the heck out of us. Now that's weather. East of the Rockies, you're on the air. Hi.
 
 [00:33:10] Caller 3 (Kurt):  
 Hello, Art. This is Kurt in Maryland.
@@ -315,10 +321,22 @@ Well, you're about to meet a legend. Jack Anderson, columnist Jack Anderson, is 
 I listen to the buildup with grateful embarrassment, but I've heard just as terrible things about you.
 
 [00:43:45] Art Bell:  
-Thank you. Thank you. Yes, it's a strange thing being in the public light with things that are said about you and people that come after you and stuff like that. It yeah.
+Thank you. Thank you. Yes, it's a strange thing being in the public light with things that are said about you and people that come after you and stuff like that. It-
+
+[00:43:59] Jack Anderson:  
+Yeah.
+
+[00:44:00] Art Bell:  
+Really is.
 
 [00:44:00] Jack Anderson:  
-Really, you step on the toes of a man like J. Edgar Hoover. Yes. And at the time that I trampled on his toes, he was God. He was deity.
+You step on the toes of a man like J. Edgar Hoover.
+
+[00:44:05] Art Bell:  
+Yes.
+
+[00:44:06] Jack Anderson:  
+And at the time that I trampled on his toes, he was God. He was deity.
 
 [00:44:12] Art Bell:  
 He was. So I heard.

@@ -407,7 +407,13 @@ Well, he was of course, immediate thing was to counterattack and say, well, you 
 Yeah, that's fine. My next question would be a really broad one, Budd. What is it in your view, which is and has been for years now been seen in our skies? What are all these things? How many of them would you say are legitimate possible extraterrestrial visitors of some sort?
 
 [00:33:28] Budd Hopkins:  
-Right. Well, the first point is as to what they are. I mean, obviously, none of us know what they are in any kind of absolute way. We know what they aren't. Yeah, the word alien defines something in terms of what it isn't. You know, when I'm in Mexico City, I'm an alien. It doesn't say about me. The basic point is they're not from Nebraska or wherever. I mean, they are an alien phenomenon. Therefore, what we can say about their origin and their nature is always speculative.
+Right. Well, the first point is as to what they are. I mean, obviously, none of us know what they are in any kind of absolute way. We know what they aren't. Yeah, the word alien defines something in terms of what it isn't. You know, when I'm in Mexico City, I'm an alien.
+
+[00:33:47] Art Bell:  
+Sure.
+
+[00:33:47] Budd Hopkins:  
+It doesn't say anything about me. The basic point is they're not from Nebraska or wherever. I mean, they are an alien phenomenon. Therefore, what we can say about their origin and their nature is always speculative.
 
 And I always quote to show the impossibility of getting at it correctly. Scott Rogo once made the remark that he didn't. I think he must have regretted it. He was a good man and died far too young. But he did make this little slip, and he said he didn't believe that UFO occupants were extraterrestrial because they were not doing what extraterrestrials would do. Oh, and and how does he know? Well, that's just the problem. Yeah.
 

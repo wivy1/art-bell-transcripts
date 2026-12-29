@@ -2058,13 +2058,13 @@ Okay, because he talks about the truck. That's what he's saying. The truck. The 
 He. Yeah, that's wild. The question I have is, he was on his way to be at the birth of my son, and four days later, my son was born. So there's always.
 
 [01:51:18] James Van Praagh:  
-He's aware of him. He's aware of him. Yes. Hold on.
+He's aware of him. He's aware of him.
 
-[01:51:20] Caller 5 (Darcy):  
-You were also what?
+[01:51:19] Caller 5 (Darcy):  
+That's sort of-
 
-[01:51:22] James Van Praagh:  
-Hold on. I'm talking to you. He talks very fast, your father. Very quick man. He also. I don't know if someone does crossword puzzles.
+[01:51:20] James Van Praagh:  
+Yes. Hold on. You were also- What? Hold on. I'm talking to you. He talks very fast, your father. Very quick man. He also. I don't know if someone does crossword puzzles.
 
 [01:51:31] Caller 5 (Darcy):  
 Yeah.
@@ -2724,16 +2724,16 @@ He didn't.
 No.
 
 [02:08:27] James Van Praagh:  
-Well, what are these gold statues? I keep on seeing gold statuettes or awards or something all over the place around you.
+Well, what are these gold statues? I keep on seeing gold statuettes or awards or something all over the place around you. I see 'em.
 
 [02:08:34] Art Bell:  
 All around me. That's right.
 
 [02:08:36] James Van Praagh:  
-That's right. Yeah, I see them all around you.
+That's right. Yeah, I see them all around you. Isn't that wild?
 
 [02:08:39] Art Bell:  
-That's wild. They're all around you.
+They're all around-
 
 [02:08:40] James Van Praagh:  
 And your wife is teaching you how to love.

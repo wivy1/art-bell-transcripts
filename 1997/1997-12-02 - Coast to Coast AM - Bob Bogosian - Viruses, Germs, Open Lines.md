@@ -746,7 +746,7 @@ This is Robert in San Joaquin Valley, California.
 Yes, Robert.
 
 [00:39:39] Caller 12 (Robert):  
-You know, Mr. Bell, I really am excited because you've got so many millions of additional but you know, for people like myself, regulars, it's becoming more and more difficult to get through.
+You know, Mr. Bell, I really am excited because you've got so many millions and millions of additional listeners, but you know, for people like myself, regulars, it's becoming more and more difficult to get through.
 
 [00:39:51] Art Bell:  
 But yet, here you are.

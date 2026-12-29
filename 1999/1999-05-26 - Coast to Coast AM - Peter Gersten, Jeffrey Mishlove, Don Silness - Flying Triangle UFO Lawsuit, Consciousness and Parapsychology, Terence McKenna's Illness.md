@@ -591,10 +591,16 @@ Noiselessly.
 Yep.
 
 [00:32:04] Peter Gersten:  
-They also have the now characteristics, performance characteristics that things, orbs, can leave the sides of this huge triangle, fly around, do whatever they're going to do, and come back and re-dock with it.
+They also have the now characteristics, performance characteristics that things, orbs, can leave the sides of this huge triangle, fly around, do whatever they're going to do-
+
+[00:32:13] Art Bell:  
+Yeah.
+
+[00:32:13] Peter Gersten:  
+And come back and re-dock with it.
 
 [00:32:15] Art Bell:  
-Yep, I've heard that.
+Yep, I've heard that as well.
 
 [00:32:16] Peter Gersten:  
 Almost like little babies flying off and doing what they're doing. They also have spotlights that shine down as if searching for things. And sometimes they look like life forms flapping and moving gracefully. You know, before you know, this is the futuristic technology. This isn't our technology. This seems to be a combination of machine and organic and inorganic.

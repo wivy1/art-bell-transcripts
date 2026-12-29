@@ -1568,10 +1568,16 @@ And then he goes, "Hmm." And then he says, I'm hearing Sabrina, Sabrina, the Tee
 Right.
 
 [01:37:36] Gary E. Schwartz:  
-He said, "Gary, he said I've got a problem." Remember, he can talk to me. I said, "What's your problem, John?" He said, "I can't get anything for this sitter." I said, "What do you mean you can't get anything for the sitter? If you can't get anything for the sitter, that's a zero. That means you're going to get nothing for the sitter, which lowers your average."
+He said, "Gary, he said I've got a problem." Remember, he can talk to me. I said, "What's your problem, John?" He said, "I can't get anything for this sitter." I said, "What do you mean you can't get anything for the sitter? If you can't get anything for the sitter, that's a zero. That means you're going to get nothing for the sitter,
+
+[01:37:53] Art Bell:  
+Right.
+
+[01:37:53] Gary E. Schwartz:  
+which lowers your average."
 
 [01:37:54] Art Bell:  
-Right. Right.
+Right.
 
 [01:37:55] Gary E. Schwartz:  
 He said, "I'm sorry, Gary." I said, "What's the problem?" He says to me, "The previous sitter's grandmother is still here."
@@ -2004,10 +2010,16 @@ It is indeed. My guest is the remarkable Dr. Gary Schwartz, and what he has said
 All right, back now to Doctor Gary Schwartz. Doctor, a couple of other things that I would like to run by you. One is an obvious question, and I wonder if anybody has been asked, and that is, of course, everybody wants to know if you have detected in any of the sessions experiments, or asked, or become aware that there is a creator, a God. Whether any specific religion seems to be ever mentioned, or whether the whole notion of a creator is not something that has even been broached in the experiments.
 
 [02:08:31] Gary E. Schwartz:  
-That's a great question. What's interesting is that, at least in terms of what people spontaneously tell us from the other side, if you would, in other words, the kinds of things that comes through in these one or two hour readings.
+That's a great question. What's interesting is that, at least in terms of what people spontaneously tell us from the other side, if you would, in other words, the kinds of things that comes through in these
+
+[02:08:45] Art Bell:  
+Yes.
+
+[02:08:45] Gary E. Schwartz:  
+one or two hour readings.
 
 [02:08:47] Art Bell:  
-Yes. Yes.
+Yes.
 
 [02:08:48] Gary E. Schwartz:  
 I can't think of a single reading where any spontaneous conversation about either religion or God was communicated. Now that doesn't mean that if we asked deceased people about what is your experience of a God process, or have you seen any angels, or how have your perceptions of religion changed as a result of your experience, that we wouldn't get answers to those questions. It's just that, believe it or not, it has never, to my knowledge, come up spontaneously come up in these readings. Isn't that interesting?
@@ -2352,7 +2364,13 @@ And the Hawkings, that they may actually be receiving information from deceased 
 In any of your experiments or in any of your discussions with mediums, have you received any information that any of them have contacted what they believe to be a non-human entity, or one that was never human?
 
 [02:34:36] Gary E. Schwartz:  
-Yes. Yeah, that was yes. The answer is yes. I mean, what's very interesting is is when you talk to mediums about their conscious experience, many of them, for example, believe that they are receiving communication either from, for example, from angels who have never lived on the earth, or from quote ETs or you know beings from other planets, and of course that work is even more controversial in some respects than survival of consciousness per se. And one of the things that science can address in the future are things like what we call the angel hypothesis, or for example the guide hypothesis, or for example the extraterrestrial hypothesis? All of these questions can be addressed in future research.
+Yes.
+
+[02:34:37] Art Bell:  
+Yeah, that was yes?
+
+[02:34:38] Gary E. Schwartz:  
+The answer is yes. I mean, what's very interesting is is when you talk to mediums about their conscious experience, many of them, for example, believe that they are receiving communication either from, for example, from angels who have never lived on the earth, or from quote ETs or you know beings from other planets, and of course that work is even more controversial in some respects than survival of consciousness per se. And one of the things that science can address in the future are things like what we call the angel hypothesis, or for example the guide hypothesis, or for example the extraterrestrial hypothesis? All of these questions can be addressed in future research.
 
 [02:35:29] Art Bell:  
 All right, east of the Rockies, you're on air with Dr. Gary Schwartz. Hello.

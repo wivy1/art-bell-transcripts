@@ -2954,13 +2954,13 @@ Yes.
 Appear across the sky.
 
 [02:40:39] Art Bell:  
-Yes, and they do that, as in really disappearing to our point of view, anyway.
+Yes, and they do that, as in really disappearing to our point of view, anyway. Yeah.
 
 [02:40:45] Caller 27 (Mark):  
-Yeah, you're right.
+Yeah.
 
 [02:40:45] Art Bell:  
-Very good thought, sir.
+You're right. Very good thought, sir.
 
 [02:40:46] Caller 27 (Mark):  
 Yeah. And just on a side note, there's a movie called Happy Accidents. It's about time traveling with Marisa Tomei. You might want to check that out.

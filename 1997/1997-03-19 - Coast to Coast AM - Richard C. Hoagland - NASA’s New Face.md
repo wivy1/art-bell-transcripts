@@ -1358,10 +1358,28 @@ Also, a copy will be sent to Dr. Jack Kasher, who evaluated the STS-48 footage. 
 You know what's been going on in Arizona lately, I presume?
 
 [01:42:29] Richard C. Hoagland:  
-I've heard rumors.
+I've heard rumors. I
 
 [01:42:31] Art Bell:  
-I. Well, I can give you more than rumors. Okay. You know, there have been things in the Arizona skies. Unbelievable things seen by thousands, thousands of people. Well, you mentioned Bill Hamilton. He was one of the eyewitnesses to these things. Okay. Okay. Just for the record.
+Well, I can give you more than rumors.
+
+[01:42:33] Richard C. Hoagland:  
+Okay.
+
+[01:42:33] Art Bell:  
+You know, there have been things in the Arizona skies. Unbelievable things seen by thousands, thousands of people.
+
+[01:42:38] Richard C. Hoagland:  
+This is an Art Bell digression, folks, by the way.
+
+[01:42:41] Art Bell:  
+Well, you mentioned Bill Hamilton. He was one of the eyewitnesses to these things.
+
+[01:42:46] Richard C. Hoagland:  
+Okay.
+
+[01:42:47] Art Bell:  
+Okay. Just for the record.
 
 [01:42:48] Richard C. Hoagland:  
 Okay. Well, the reason that this is relevant is because whoever's controlling these vehicles, my premise is it's us. It's a small group.

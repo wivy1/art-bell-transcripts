@@ -1675,10 +1675,10 @@ Probably it will, simply because that's the way that we're constructed, isn't it
 It just does not help answer some very important questions.
 
 [02:25:53] John Lash:  
-Well, I think the important distinction to make in this case, Art, is that it's the power of the belief held by the person that's repelling the alien. It's it would be incorrect. In my view, not
+Well, I think the important distinction to make in this case, Art, is that it's the power of the belief held by the person that's repelling the alien. It's it would be incorrect, in my view,
 
-[02:26:04] Art Bell:  
-The name
+[02:26:03] Art Bell:  
+And not, not the name.
 
 [02:26:05] John Lash:  
 To attribute that power to Jesus. Yes, that's right. Yeah, but in the case of invoking the Earth, it's not just the name of the Earth that we're invoking-it's our connection with the Earth that repels the aliens. So that's again a different case.
@@ -1819,7 +1819,13 @@ Yes.
 That can be applied and can help us to understand them. But that is not something that needs to be taken on belief at all. It needs to be examined and tested in each person's personal reality.
 
 [02:36:49] Art Bell:  
-That's why we have this program. You're on the air with John Lash. Good morning. Oh, I didn't push the button again. Now you're on the air. Hello.
+That's why we have this program.
+
+[02:36:51] John Lash:  
+Indeed.
+
+[02:36:51] Art Bell:  
+You're on the air with John Lash. Good morning. Oh, I didn't push the button again. Now you're on the air. Hello.
 
 [02:36:59] Caller 6 (Wes):  
 You there?

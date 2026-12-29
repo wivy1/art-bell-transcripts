@@ -1356,13 +1356,25 @@ It'd be really cool to have a human mission to Mars in our lifetime, where astro
 I don't know. You are getting some support from some of the people that are, you know.
 
 [01:18:41] Richard C. Hoagland:  
-Can I interrupt?
+But Art, can I interrupt?
 
 [01:18:42] Art Bell:  
 Sending messages.
 
 [01:18:43] Richard C. Hoagland:  
-Can I interrupt? Science is not a popularity contest. That's why I'm so upset when people say, "Oh, so and so was with you, or so and so's against you."
+Can I interrupt?
+
+[01:18:43] Art Bell:  
+Yes.
+
+[01:18:44] Richard C. Hoagland:  
+It's irrelevant.
+
+[01:18:44] Art Bell:  
+Yeah, yeah.
+
+[01:18:45] Richard C. Hoagland:  
+Science is not a popularity contest. That's why I'm so upset when people say, "Oh, so and so was with you, or so and so's against you."
 
 [01:18:52] Art Bell:  
 Yeah, I know. I'm not. I'm not turning it into that. I'm just saying, Richard, there are people that have looked at these images, you know, back from the Face on Mars to the present, and they are seeing what you see. And Cydonia is a absolutely fascinating place. And I can imagine that you know NASA thought, yeah, well, maybe, and so they went back and took more photographs.
@@ -3107,7 +3119,7 @@ Hello.
 Yes, I wanted to ask Richard. You know, with it, I'm kind of a skeptic. With it being space junk, and then I don't know why they would use just glass on the moon? That's kind of crazy to me. What really got me was the lack of feelings from the astronauts that they just forgot. You know, their life's work. Where could I find more information about that?
 
 [03:02:36] Art Bell:  
-Well, listen, I did a show with Edgar Mitchell. You know, a long form, just like this talk show, and I actually got to the point where I asked him, "Please, for the sake of my audience, close your eyes and tell me what it felt like, and you know all your all the senses that you can recall, what it felt like to be on the moon," and there was a big long pause, and he said, "You know what? I really can't remember." And you know, I that just floored me. It literally almost put me on the floor. I couldn't believe it because if you had been one of the first men to ever walk on the moon, I don't think you'd forget what you'd done, would you?
+Well, listen, I did a show with Edgar Mitchell. You know, a long form, just like this talk show, and I actually got to the point where I asked him, "Please, for the sake of my audience, close your eyes and tell me what it felt like, and you know all your all the senses that you can recall, what it felt like to be on the moon," and there was a big long pause, and he said, "You know what? I really can't remember." And you know, I that just floored me. It literally almost put me on the floor. I couldn't believe it because if you had been one of the first men to ever walk on the moon, I don't think you'd forget what you'd done, would you? What you had done.
 
 [03:03:28] Caller 14:  
 That's like winning the World Series, Super Bowl. I mean, I don't know how you want to put it, but I mean that's above and beyond all that. I mean that's just amazing. So yeah, how could you forget that?

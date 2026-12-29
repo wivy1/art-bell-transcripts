@@ -74,7 +74,13 @@ Correct, and it's extremely predictable in point of fact. In a strong argument s
 Hey, David.
 
 [00:09:18] David John Oates:  
-Yes. Yes.
+Yes.
+
+[00:09:18] Art Bell:  
+Hey, David.
+
+[00:09:18] David John Oates:  
+Yes.
 
 [00:09:19] Art Bell:  
 You know when people fight, I mean really fight, like husbands and wives or bosses and employees or whatever, and they really get into a heated argument. One thing people always say to each other is, "Well, we were in a fight, and you know, you always say things you don't mean when you get in a fight." Yeah. What they really mean is, I think you always say things you do mean when you get a big fight.
@@ -1220,10 +1226,10 @@ Well, that's one. That's one good test. I mean, if you're doing this with studen
 That is true. And in point of fact, the reason why I did the face on Mars in front of the class, this particular section, because I found three or four reversals when I did it myself that were shocking to me, and I did it in front of class to get another opinion to find more. And in point of fact, we found about 20 more. And you know, it's impossible for one person to hear them all, quite frankly. Sure. I've been doing it for 14 years, and I missed 70% of the most significant reversals on the NASA tape.
 
 [01:35:49] Art Bell:  
-All right. Well, please continue. Okay.
+All right. Well, please continue.
 
-[01:35:52] David John Oates:  
-So now we're moving right along, and they're talking about mapping.
+[01:35:51] David John Oates:  
+Okay. So now we're moving right along, and they're talking about mapping.
 
 [01:35:57] Don Savage (recording):  
 Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there. And it's kind of a neat thing.
@@ -2930,10 +2936,10 @@ Yes.
 You mentioned on getting a copy of this broadcast.
 
 [03:04:18] Art Bell:  
-That's right. Okay.
+That's right.
 
 [03:04:19] Caller 7 (Rex):  
-How do you identify it when you call up?
+Okay. How do you identify it when you call up?
 
 [03:04:22] Art Bell:  
 Ah, as the David Oates program that aired tonight.

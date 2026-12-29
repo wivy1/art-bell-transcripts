@@ -580,7 +580,7 @@ Okay, James. Reset, refresh. The question was, you've seen those pictures?
 Oh, so sorry. Yes. Oh, sorry.
 
 [01:30:57] Art Bell:  
-What do the creatures look like, James?
+What did the creatures- What did the creatures look like, James?
 
 [01:31:00] James Fox:  
 Okay, so they had tight fitting what they described are wetsuits for divers. So that's the way the children. The only thing the children had known. So they had these tight fitting suits, spindly arms, spindly legs. They hovered. Apparently, they didn't walk, but they hovered and didn't see the. Didn't really get a good description of the hands, but the big eyes. They all every single one of them kept saying the eyes were this black, like you haven't seen any kind of black that tapered off. Very large almond-shaped eyes, and the darkness of those eyes, and that slits for mouths, very small noses, if noses at all, and a little slit, and all the communication was done through the eyes, and they were about three and a half to four feet tall, according to the witnesses, and they had these black, tight-fitting, what they described as like a wetsuit that you'd go diving in, like tight-fitting suit, that with these very large eyes, like I said, a slit for a mouth, and I think the same for a nose, and then these huge eyes with a rather.
@@ -1526,7 +1526,13 @@ All right, thank you. We got bones in the ground from dinosaurs, right?
 Right.
 
 [03:05:07] Caller 12 (Kevin):  
-Proof, right? Well, God created that, so you know that's what I look at. I mean, even if it would come down and they say this, because I look at it this way, you know, humans are kind of you know he gave us free will. We do what we want, and we're being told that we're killing the planet. Well, what makes them think that you know these are you know with their free will that they can just come here and do what they want? You know what I mean?
+It's proven proof, right? Well,
+
+[03:05:08] Art Bell:  
+Right.
+
+[03:05:08] Caller 12 (Kevin):  
+God created that, so you know that's what I look at. I mean, even if it would come down and they say this, because I look at it this way, you know, humans are kind of you know he gave us free will. We do what we want, and we're being told that we're killing the planet. Well, what makes them think that you know these are you know with their free will that they can just come here and do what they want? You know what I mean?
 
 [03:05:29] Art Bell:  
 How do you know that dinosaurs were created by God, sir?

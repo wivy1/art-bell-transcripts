@@ -1558,7 +1558,13 @@ I'm Dave, and I'm here in Honolulu. I'm one of the foremost computer consultants
 All right.
 
 [01:32:19] Caller 1 (Dave):  
-And I commend you for a couple of reasons. Number one, colloidal silver. I agree with your feelings on that. And secondly, I certainly agree that the internet is taking over with you know iPhones, CU-SeeMe, and other products like that. Yeah, I got rid of my Yaesu FT-101B, I guess it was called, you know, and dipole antenna I had up on the cliff line at my house.
+And I commend you for a couple of reasons. Number one, colloidal silver. I agree with your feelings on that. And secondly, I certainly agree that the internet is taking over with you know iPhones, CU-SeeMe, and other products like that.
+
+[01:32:34] Art Bell:  
+Yeah.
+
+[01:32:34] Caller 1 (Dave):  
+I got rid of my Yaesu FT-101B, I guess it was called, you know, and dipole antenna I had up on the cliff line at my house.
 
 [01:32:42] Art Bell:  
 No, not me, man. I'm going to die with it.

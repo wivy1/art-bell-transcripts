@@ -479,7 +479,13 @@ Yeah.
 I actually read it on the air, and then I somehow lost it. If anybody out there has it, please resend it to me. Now, it's my understanding that you have taken a vow of silence or secrecy. You have read the third secret; it was shared with you. Is that correct?
 
 [01:00:13] Malachi Martin:  
-It was given to me to read. Yes. One morning early in February 1960, and of course, before I got it, I had to take this simple oath you always take of maintaining the secret. So the details of it, I cannot communicate. I mean, the actual verbiage and expressions.
+It was given to me to read. Yes.
+
+[01:00:15] Art Bell:  
+Yes. Mm-hmm.
+
+[01:00:15] Malachi Martin:  
+One morning early in February 1960, and of course, before I got it, I had to take this simple oath you always take of maintaining the secret. So the details of it, I cannot communicate. I mean, the actual verbiage and expressions.
 
 [01:00:34] Art Bell:  
 Yes. If this third secret of Fatima were made public,
@@ -864,7 +870,13 @@ I guess I related to you that ever since I was young, I had a sort of a I wouldn
 Yes.
 
 [01:38:02] Caller 2:  
-I don't have the same love of life that my friends have. Yeah. I seem to have in the back of my mind the sense that well, it's all pretty much for nothing. Now, it isn't depression per se, but it is a sort of a, sort of an intuitive thing that, well, maybe everybody's putting a little more into this thing, and they'll ever be able to take out.
+I don't have the same love of life that my friends have.
+
+[01:38:06] Malachi Martin:  
+Yeah.
+
+[01:38:06] Caller 2:  
+I seem to have in the back of my mind the sense that well, it's all pretty much for nothing. Now, it isn't depression per se, but it is a sort of a, sort of an intuitive thing that, well, maybe everybody's putting a little more into this thing, and they'll ever be able to take out.
 
 [01:38:24] Malachi Martin:  
 That is worse.
@@ -1263,7 +1275,13 @@ Yes. It sounds as if they were reading or being told the text of the third secre
 Oh my!
 
 [02:05:02] Malachi Martin:  
-Sounds like it, but it's sufficiently vague to make one hesitate. Yes. Sounds like it.
+Sounds like it, but it's sufficiently vague to make one hesitate.
+
+[02:05:07] Art Bell:  
+Yes.
+
+[02:05:08] Malachi Martin:  
+Sounds like it.
 
 [02:05:09] Art Bell:  
 All right, and then just this one as well. This is from Dan in Davenport, Iowa. It says, "I was told by an old Catholic priest while I was stationed in Asia in the late '70s that in the last days, nature will attack everything we have and know, and that all food will be gone. Starving will be so widespread that families will eat other members of their families. My God, just to stay alive! This madness will be so widespread there will be no place that will be safe and no place to hide until all the peoples who do not believe in God are dead. Then life can start anew."
@@ -1503,7 +1521,16 @@ Yes, sir.
 Yes, ma'am.
 
 [02:14:29] Caller 8 (Barbara):  
-I had a question for Father Malachi, a quick one about Fatima, and then I'd like to relate something that happened here in the house that was kind of frightening, and I wanted his opinion. Sure. On Fatima, Father Malachi, can you tell us if our country, the United States, is mentioned specifically in the secret?
+I had a question for Father Malachi, a quick one about Fatima, and then I'd like to relate something that happened here in the house that was kind of frightening, and I wanted his opinion.
+
+[02:14:39] Art Bell:  
+Sure.
+
+[02:14:39] Malachi Martin:  
+Yes.
+
+[02:14:40] Caller 8 (Barbara):  
+On Fatima, Father Malachi, can you tell us if our country, the United States, is mentioned specifically in the secret?
 
 [02:14:47] Malachi Martin:  
 No, it's not mentioned specifically, but something very relevant to the states is mentioned.
@@ -1695,7 +1722,13 @@ Good morning.
 And God bless you for giving all your time on our show, and I admire your stamina and your patience. Okay, my query is about a year and a half ago. I read an interesting article in a publication that's dedicated to psychic phenomena, UFOs, hauntings, exorcism, etc. And this in this magazine, there was a story about the death of the previous pope. That he was discussing certain problems of the Vatican with the Secretary of State, who is also a cardinal, I believe, and that night he had these papers, this edict that he was going to read before the, oh, the heads of the church, you know, the popes and the bishops and the cardinals, and he had discovered the pope a scandal in the Vatican bank money laundering involving cardinals and mafia bankers. Also, the pope wanted to lower the ban on contraception, and because of this, he was poisoned by the cardinals. Now, have you read the story or heard about it?
 
 [02:24:32] Malachi Martin:  
-Yes, I have. I have the one I'm recollecting with all those details is a book by a man called David Yallop. I see. And is that the one you're talking about?
+Yes, I have. I have the one I'm recollecting with all those details is a book by a man called David Yallop.
+
+[02:24:40] Caller 10:  
+Mm-hmm. I see. And-
+
+[02:24:43] Malachi Martin:  
+What? Is that the one you're talking about?
 
 [02:24:46] Caller 10:  
 Yes, yes, I believe that is. And actually, this was all predicted by Nostradamus.
@@ -2118,7 +2151,13 @@ Yeah. Another thing that bothers me, and it's bothered me all along, about this 
 Yes, she is. She's 89. She lives in Coimbra.
 
 [02:39:26] Caller 17 (Bonnie):  
-My God. Wow. My God. Has she ever said how she feels about the church not publishing the third secret?
+My God.
+
+[02:39:27] Art Bell:  
+Wow.
+
+[02:39:28] Caller 17 (Bonnie):  
+My God. Has she ever said how she feels about the church not publishing the third secret?
 
 [02:39:33] Malachi Martin:  
 Oh, she keeps very quiet for the simple reason that she's been muzzled by the Vatican.

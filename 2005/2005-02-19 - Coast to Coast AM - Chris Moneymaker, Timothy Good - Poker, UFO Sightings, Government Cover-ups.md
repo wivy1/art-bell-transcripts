@@ -55,7 +55,7 @@ Right. Yeah. You got to get a flight out there. You got to have a hotel room, an
 When you first got there, you were probably regarded by you know the guys who were likely to end up on the you know final table as dead money, weren't you?
 
 [00:08:11] Chris Moneymaker:  
-Oh, of course. Yeah. I mean, I was just like everybody else sitting out there, and all of all the poker players.
+Oh, of course. Yeah. I mean, I was just like everybody else sitting out there in awe of all the poker players.
 
 [00:08:17] Art Bell:  
 Did you get to sit with any? I mean, short of the final table. As you approach the final table, and the way it works, folks, is you just keep playing table after table, and if you keep beating, I guess if you keep winning these tables, you will finally arrive at the final table. But that's a long journey, right?
@@ -1320,10 +1320,16 @@ Well, I don't blame them. John Lear is a good friend of mine. He's lost at least
 Yes, I know John too.
 
 [01:55:32] Art Bell:  
-You know they have families. They have wives, children-
+You know they have families. They have-
 
 [01:55:34] Timothy Good:  
-Right. Let me tell you that. Yeah, exactly. The aircraft's wings were dented, badly dented, and the air brakes malfunctioned. So this was an emergency situation, which was declared. The plane had to be taken out, and it had to be repaired by Boeing, and it's now been sold to Thailand to Thai Airways.
+Right.
+
+[01:55:35] Art Bell:  
+Wives, children-
+
+[01:55:35] Timothy Good:  
+Let me tell you that. Yeah, exactly. The aircraft's wings were dented, badly dented, and the air brakes malfunctioned. So this was an emergency situation, which was declared. The plane had to be taken out, and it had to be repaired by Boeing, and it's now been sold to Thailand to Thai Airways.
 
 [01:56:00] Art Bell:  
 No kidding.
@@ -1598,7 +1604,7 @@ Let's try. Okay, let's try this approach. Of the claims that you have investigat
 Many times. Many, many times.
 
 [02:28:26] Art Bell:  
-But not enough that you dismiss the entire phenomenon.
+But not enough that you dismiss the entire phenomenon, obviously.
 
 [02:28:31] Timothy Good:  
 Obviously not.

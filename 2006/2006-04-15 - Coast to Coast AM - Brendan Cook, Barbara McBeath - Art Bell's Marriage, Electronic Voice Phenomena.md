@@ -319,10 +319,16 @@ At first, I had mixed feelings, but after hearing you, I can tell that you're si
 Oh, yes.
 
 [00:33:08] Caller 8:  
-And that you are happy. Oh yes, and I feel so much better. And I was just worried about your cats, but I know that that's going to be taken care of because I have a feeling that Ramona's pulling for them too, as well. Yeah,
+And that you are happy.
 
-[00:33:20] Art Bell:  
-I believe that's right.
+[00:33:10] Art Bell:  
+Oh, yes.
+
+[00:33:11] Caller 8:  
+And I feel so much better. And I was just worried about your cats, but I know that that's going to be taken care of because I have a feeling that Ramona's pulling for them too, as well, too.
+
+[00:33:21] Art Bell:  
+Yeah, I believe that's right.
 
 [00:33:22] Caller 8:  
 Congratulations, sweetheart.
@@ -1192,7 +1198,13 @@ Here we go.
 We invite you to speak with us. We invite you to tell your name and talk with us as you introduce yourself. I'm Barbara.
 
 [01:11:38] Art Bell:  
-That sure does sound like a woman laughing to me. And okay, so that's Barbara leaving the mausoleum, closing the door, and then comes the laugh. Is anybody here? No, no, no, no. Let's go back here. Here we go.
+That sure does sound like a woman laughing to me. And okay, so that's Barbara leaving the mausoleum, closing the door, and then comes the laugh.
+
+[01:11:57] Brendan Cook (recording):  
+Is anybody here?
+
+[01:11:58] Art Bell:  
+No, no, no, no. Let's go back here. Here we go.
 
 [01:12:00] Barbara McBeath (recording):  
 We invite you to speak with us. And we'd like to tell your name and talk with us as you introduce yourself. I'm Barbara.
@@ -2419,10 +2431,10 @@ No, no. I mean, this - you know - the you're gonna die was recorded quite some t
 Suppose you were to hear a bus will hit you tomorrow.
 
 [02:08:28] Brendan Cook:  
-I may not go out of the house. You know, I may. I mean, they've-they've said a lot of. You know, I go back to a voice that we played on your show. I think the last time that it was a man saying, "I will kill you, bastards."
+I may not go out of the house. You know, I may. I mean, they've-they've said a lot of. You know, I go back to a voice that we played on your show. I think the last time that it was a man saying, "I will kill you, bastards." And
 
 [02:08:43] Art Bell:  
-And yes, I recall.
+Yes, I recall.
 
 [02:08:44] Brendan Cook:  
 You know, that's a direct threat. But did anything happen? No.

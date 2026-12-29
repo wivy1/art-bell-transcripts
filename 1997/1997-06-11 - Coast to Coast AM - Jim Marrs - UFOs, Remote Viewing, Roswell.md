@@ -746,7 +746,13 @@ Well, I'll be the first to tell you that this is not an Independence Day craft. 
 Oh yes,
 
 [01:21:16] Jim Marrs:  
-That's why I like. For instance, I live out here in the about 80 miles northwest of the Dallas Fort Worth area, and I'm out in Springtown, my rural area, and I've got some incredible skies out here. I also happen to be right near the northwest corner of what they call the box, which is where the airlines gather and to be vectored into the DFW airport. And so I'm used to seeing all these little lights and things twinkling and things moving in the night sky. Sure. And but I'm the last one that's going to point to one of those and say that must be a UFO because lights moving in the sky has never impressed me that much.
+That's why I like. For instance, I live out here in the about 80 miles northwest of the Dallas Fort Worth area, and I'm out in Springtown, my rural area, and I've got some incredible skies out here. I also happen to be right near the northwest corner of what they call the box, which is where the airlines gather and to be vectored into the DFW airport. And so I'm used to seeing all these little lights and things twinkling and things moving in the night sky.
+
+[01:21:44] Art Bell:  
+Sure.
+
+[01:21:45] Jim Marrs:  
+And but I'm the last one that's going to point to one of those and say that must be a UFO because lights moving in the sky has never impressed me that much.
 
 [01:21:54] Art Bell:  
 Same here. Same here.
@@ -1196,7 +1202,13 @@ Okay. That's a Jim. That's a hell of a good name for a book. Alien Agenda.
 Yeah. That is a good name.
 
 [01:51:04] Caller 5:  
-If you know, if this big gray area turns out to be true, if all this is going to be some type of reality, I'm sure that they do have an agenda of some sort. Absolutely. You know.
+If you know, if this big gray area turns out to be true, if all this is going to be some type of reality, I'm sure that they do have an agenda of some sort.
+
+[01:51:14] Jim Marrs:  
+Absolutely.
+
+[01:51:15] Caller 5:  
+You know.
 
 [01:51:15] Art Bell:  
 Yeah. That's interesting. You titled the book, Jim, Alien Agenda, but do you really form conclusions in the book? In fact, that's a question for after the break about what their agenda is. Very important question, and it's one we'll pick up on right after the break.
@@ -1583,7 +1595,13 @@ I know of that sighting caller. Thank you, and he is correct. I've heard many re
 Now, let me ask you something along those lines. Here's something that puzzles me because I had somebody, we were talking about the Phoenix thing just a few days ago, and somebody brought up the idea. Well, again, maybe that's just secret government testing. But my question to you is, why would they test something over a population center like that? Why wouldn't they go off somewhere out in the mountains or over some place where there's hardly anybody to do their secret testing?
 
 [02:26:26] Art Bell:  
-I know. I've been asking that exact question. Doesn't make any sense, does it? No. If you're trying to keep something secret, you don't put it over an area of about 2 million plus people.
+I know. I've been asking that exact question. Doesn't make any sense, does it?
+
+[02:26:31] Jim Marrs:  
+Nope.
+
+[02:26:31] Art Bell:  
+If you're trying to keep something secret, you don't put it over an area of about 2 million plus people.
 
 [02:26:36] Jim Marrs:  
 Right. And then try to tell them it's flares.
@@ -1628,7 +1646,13 @@ With nothing worth watching on, you know. But there they are.
 Yeah.
 
 [02:30:13] Jim Marrs:  
-And you hear about this, and there's no problem. But for the longest time, you'd see these little bitty stories that would say there's going to be a launch, but it has to do with military, and there's a you know, oh yeah, it's secret. And then you see a two or three graph little story back in the back of the page says the Pentagon announced that they lost touch with their satellite. You know,
+And you hear about this, and there's no problem. But for the longest time, you'd see these little bitty stories that would say there's going to be a launch, but it has to do with military, and there's a you know,
+
+[02:30:26] Art Bell:  
+Oh yes.
+
+[02:30:26] Jim Marrs:  
+It's secret. And then you'd see a two or three graph little story back in the back of the page says the Pentagon announced that they lost touch with their satellite. You know,
 
 [02:30:35] Art Bell:  
 Yes,
@@ -2153,7 +2177,13 @@ Yeah, with it with a
 Only if you get out enough earwax.
 
 [02:55:49] Jim Marrs:  
-Yeah, I don't know. I would think it's pretty difficult because it's my understanding from my study that most of these they're number one they're little bitty tiny things to begin with, and number most of them are embedded like just under the skin. Correct. So I don't think that just with the naked eye and a cursory look, I don't think you would see them.
+Yeah, I don't know. I would think it's pretty difficult because it's my understanding from my study that most of these they're number one they're little bitty tiny things to begin with, and number two, most of them are embedded like just under the skin.
+
+[02:56:03] Art Bell:  
+Correct.
+
+[02:56:04] Jim Marrs:  
+So I don't think that just with the naked eye and a cursory look, I don't think you would see them.
 
 [02:56:09] Art Bell:  
 All right, Jim, you've been a real trooper. So give out the eight hundred number again to get hold of your book, Alien Agenda. Right.

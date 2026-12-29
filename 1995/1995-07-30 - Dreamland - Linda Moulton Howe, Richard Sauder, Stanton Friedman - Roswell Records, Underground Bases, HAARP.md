@@ -396,8 +396,12 @@ If there's any truth at all to that, then it may be that the Air Force and the A
 See, I don't make the assumption at all when I read this that the Project HAARP's tunnel and underground installation locating capability is designed exclusively to detect such facilities or installations in places like Russia or Russia or Korea, North Korea or China, for example. Though I'm sure those places are locations where the Navy and Air Force will look very carefully.
 
 [00:50:38] Art Bell:  
-Well, I can imagine they would want to know about such things, and that would make such a project understandable. Of course.
+Well, I can imagine they would want to know about such things, and that would make such a project understandable.
 
+[00:50:44] Richard Sauder:  
+Of course.
+
+[00:50:44] Art Bell:  
 One other aspect of this that I really want to ask about.
 
 [00:50:47] Richard Sauder:  
@@ -976,8 +980,18 @@ There is whether you want to talk about the weather, geologic activity, sociolog
 [01:26:49] Richard Sauder:  
 Well, let me say that there may be a biological basis for this, and we may be sensing what is actually happening on a molecular and cellular level in our bodies.
 
-I'll give an example of what I mean. There was a little news item that appeared in the Albuquerque, New Mexico paper a couple of weeks ago, indicating that biological research teams that have gone into the vicinity of Chernobyl in Russia, where the nuclear disaster occurred back in the 1980s, have discovered that the mice there have mutated so quickly under the pressure or the impact of the extreme radioactive contamination of their environment that the native rice mice in the Chernobyl region have had such a great change in their DNA that their DNA is now different from other related species of mice, so much different that it varies from the DNA of related species of mice more than the DNA of mice differs from the DNA of rats. Wow! That's in 10 years.
+I'll give an example of what I mean. There was a little news item that appeared in the Albuquerque, New Mexico paper a couple of weeks ago, indicating that biological research teams that have gone into the vicinity of Chernobyl in Russia, where the nuclear disaster occurred back in the 1980s, have discovered that the mice there have mutated so quickly under the pressure or the impact of the extreme radioactive contamination of their environment that the native rice mice in the Chernobyl region have had such a great change in their DNA that their DNA is now different from other related species of mice, so much different that it varies from the DNA of related species of mice more than the DNA of mice differs from the DNA of rats.
 
+[01:28:03] Art Bell:  
+Wow!
+
+[01:28:03] Richard Sauder:  
+That's in 10 years.
+
+[01:28:05] Art Bell:  
+Um, so-
+
+[01:28:05] Richard Sauder:  
 So I would assume that if radioactivity can have that kind of influence on the genetic code of mice, that the pervasive radioactivity is having an effect on human DNA as well.
 
 [01:28:19] Art Bell:  

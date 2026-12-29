@@ -581,7 +581,19 @@ That is a very good point, and the media, as a member of our team, who was once 
 Doctor, how much physical evidence do you now have?
 
 [01:14:51] Steven M. Greer:  
-The people I'm working with possess a substantial number of cases where there is physical evidence and they are unambiguous. This is a hot potato. I can't go into a lot of detail, but let me just say, if there's a congressional hearing or a scientific inquiry at the National Academy of Sciences, we've got a freight train full of evidence. I think that can be driven through any door that cracks open, and it will be definitive. But the problem is, is that again, where do you present that? You present that at the next UFO conference? I don't think so. I don't cover it. You end up first of all, and that's the other problem with the subject. You've got to think strategically. Where do you position something this big so it gets taken seriously?
+The people I'm working with possess a substantial number of cases where there is physical evidence and they are unambiguous. This is a hot potato. I can't go into a lot of detail, but let me just say, if there's a congressional hearing or a scientific inquiry at the National Academy of Sciences, we've got a freight train full of evidence. I think that can be driven through any door that cracks open, and it will be definitive. But the problem is, is that again, where do you present that? You present that at the next UFO conference? I don't think so.
+
+[01:15:26] Art Bell:  
+I don't either.
+
+[01:15:26] Steven M. Greer:  
+Cover it.
+
+[01:15:27] Art Bell:  
+And-
+
+[01:15:27] Steven M. Greer:  
+You end up first of all, and that's the other problem with the subject. You've got to think strategically. Where do you position something this big so it gets taken seriously?
 
 [01:15:37] Art Bell:  
 All right, look, even with all deference, Doctor, given to Larry King, Larry King has done programs in which he sat out in the middle of the desert near-

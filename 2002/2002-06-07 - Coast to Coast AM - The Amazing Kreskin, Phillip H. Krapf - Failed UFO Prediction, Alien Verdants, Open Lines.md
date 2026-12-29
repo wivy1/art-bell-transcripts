@@ -1957,10 +1957,10 @@ That's all right.
 I had actually heard earlier something about Flight 93, I believe it is, in Pennsylvania.
 
 [01:53:36] Art Bell:  
-Yes.
+Yes. Yes.
 
 [01:53:37] Caller 15 (Cameron):  
-Yes. And I guess my comment is, is that during that point, just shortly after 9/11, I remember hearing something about wreckage that had supposedly blown away from the site of the crash itself. It was something like 10 miles or something outrageous like that, and it just makes me kind of wonder Possibly, they weren't shot down, and I know that's not a new thought.
+And I guess my comment is, is that during that point, just shortly after 9/11, I remember hearing something about wreckage that had supposedly blown away from the site of the crash itself. It was something like 10 miles or something outrageous like that, and it just makes me kind of wonder Possibly, they weren't shot down, and I know that's not a new thought.
 
 [01:54:09] Art Bell:  
 No, it's not. There are a number of people who, actually, there had been an order given. It's my understanding there had been presidential authority and an order given that would have perhaps shot down Flight 93, or they were going to try, but they wouldn't have made it. And they, of course, they didn't make it to the other ones, and they probably would not have made it shoot down Flight 93. But there are some people who believe they did, in fact, shoot it down. I'm not one of them. The record is pretty damn clear in terms of the cell phone conversations between the passengers and their family, and you know the cell phone conversations Indicating that the passengers were going to try and overwhelm the hijackers and and stop it if the and crash it if they had to. That's pretty clear.
@@ -2756,7 +2756,19 @@ For and I was the last caller in, and I was talking about using fuel air bombs t
 They were using them. Yeah, they sure did. All right. Well, I appreciate your call very much, but when you figure out how an ambassador would sell that, you be sure and let me know. We could have a, how about a nuclear weapon buyback plan? You know, they get these in the cities, right? They have gun buyback plans. So why don't we have a gigantic nuclear bomb buyback plan? He, you couldn't give fifty bucks, you know. But what do you figure a good one kiloton weapon is worth? And that's kind of the range they've got over there. We could do it in raw money, right? We could, we could buy their bombs. First, darn-they know how to make more, don't they? West of the Rockies, you're on the air. Hello. Hello there. Going, going, gone. First-time caller line. You're on the air. Hello.
 
 [02:32:53] Caller 25 (J.K.):  
-Hi. Hi. This is J.K. in Portland, Oregon. Yes. And something I heard on your show, I think about three months ago.
+Hi.
+
+[02:32:53] Art Bell:  
+Hi.
+
+[02:32:53] Caller 25 (J.K.):  
+This is J.K. in Portland, Oregon.
+
+[02:32:56] Art Bell:  
+Yes.
+
+[02:32:57] Caller 25 (J.K.):  
+And something I heard on your show, I think about three months ago.
 
 [02:33:03] Art Bell:  
 Yes.
@@ -2956,11 +2968,11 @@ Oh my God.
 [02:39:30] Caller 27:  
 Yeah, we stood there looking at each other for about five more seconds, and then it made a move toward me, and I'm trained in martial arts, and naturally I reacted. I blocked its hand reaching out, punched it in the stomach, and it broke apart into this flickering energy field made up of these bands of greenish yellow energy, and these bands just kind of floated toward the floor and looked like feathers floating. I watched this stuff settle into the carpet, and when it settled into the carpet, it kind of flickered around like flames. After the flames went out, I put the head down. It was cold.
 
-[02:40:04] Art Bell:  
-Were you able to vacuum it up?
+[02:40:02] Art Bell:  
+Sir, we're running way out of time. Were you able to vacuum it up?
 
 [02:40:06] Caller 27:  
-No. No.
+No.
 
 [02:40:07] Art Bell:  
-All right. Well, I surely appreciated the story. That's pretty good. Karate kick and just disintegration. I wish we'd had time for more. We don't. I'm Art Bell from the High Desert. You all have a great weekend out there. Good night.
+No. All right. Well, I surely appreciated the story. That's pretty good. Karate kick and just disintegration. I wish we'd had time for more. We don't. I'm Art Bell from the High Desert. You all have a great weekend out there. Good night.

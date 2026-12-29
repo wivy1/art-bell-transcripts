@@ -1279,10 +1279,16 @@ So the time it would have taken us to pass through that.
 And you're saying it was thick enough it would have actually stopped our sunlight.
 
 [01:43:08] James McCanney:  
-Yes. And so, and if you look at the temperature loss of Earth, say just as we go around to the nighttime, we drop 12 degrees in a night.
+Yes. And so, and if you look at the temperature loss of Earth, say just
+
+[01:43:13] Art Bell:  
+Oh.
+
+[01:43:13] James McCanney:  
+as we go around to the nighttime, we drop 12 degrees in a night.
 
 [01:43:16] Art Bell:  
-Oh yes. Oh, it would bring on many changes.
+Oh yeah. Oh yes. Oh, it would bring on many changes.
 
 [01:43:20] James McCanney:  
 Yes.

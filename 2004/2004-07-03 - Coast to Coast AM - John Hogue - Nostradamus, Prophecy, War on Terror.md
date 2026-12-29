@@ -254,7 +254,13 @@ I'm calling. I'm listening on 650 KSTE, Sacramento.
 All right.
 
 [00:31:44] Caller 4:  
-Okay. My prediction is. Oh. September the 15th. There's going to be two nuclear detonations.
+Okay. My prediction is-
+
+[00:31:46] Art Bell:  
+Oh.
+
+[00:31:46] Caller 4:  
+September the 15th. There's going to be two nuclear detonations.
 
 [00:31:50] Art Bell:  
 Oh, that's a big one. All right.
@@ -368,7 +374,7 @@ Yeah, I'm not sure about that. I think more in his mind, it was with all the gov
 Yes.
 
 [00:36:09] Caller 5 (Zach):  
-He intends to see if it is accessible, and if it is accessible, to, you know, identify the hole or at least the location.
+He intends to see if it is accessible, and if it is accessible, to, you know, identify the hole or at least the location and report back.
 
 [00:36:21] Art Bell:  
 All right. Yes. All right. Yes. Have your friend email me with a phone number or some way to get hold of him. All right.
