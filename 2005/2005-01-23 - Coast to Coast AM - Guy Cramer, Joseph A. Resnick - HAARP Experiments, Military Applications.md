@@ -217,6 +217,9 @@ Oh. Oh. Well, people do. All right, I've got it. People do have these talents. S
 [00:32:09] Caller 6 (Patrick):  
 Hi.
 
+[00:32:10] Art Bell:  
+Hi.
+
 [00:32:10] Caller 6 (Patrick):  
 This is Patrick.
 

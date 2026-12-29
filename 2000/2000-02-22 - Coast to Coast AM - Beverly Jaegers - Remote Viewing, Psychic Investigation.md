@@ -1960,7 +1960,7 @@ I don't think they're related at all. To be honest, I work with some people onli
 They're just different.
 
 [01:45:57] Beverly Jaegers:  
-It's just different. It's like some people like Kool Aid and some people like Hawaiian Punch, or lemonade, or whatever. So it's in the same family in a way. But our original point was about going to Russia.
+It's just different. It's like some people like Kool Aid and some people like Hawaiian Punch, or lemonade, or whatever. So it's in the same family in a way. But her original point was about going to Russia.
 
 [01:46:13] Art Bell:  
 She asked about whether, yeah. In other words, would there be somebody she could see there? Would that be a good place to go for the kind of training? That's where you got yours.

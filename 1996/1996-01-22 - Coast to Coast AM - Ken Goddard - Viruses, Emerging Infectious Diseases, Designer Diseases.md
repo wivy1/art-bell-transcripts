@@ -334,10 +334,7 @@ And I've got a lot of family and friends that are in both county and state polic
 I should explain, we help the local folks around here.
 
 [00:13:33] Art Bell:  
-Wait a minute, sir. Wait a minute. He's explaining.
-
-[00:13:36] Art Bell:  
-What? What was it, Ken?
+Wait a minute, sir. Wait a minute. He's explaining. What? What was it, Ken?
 
 [00:13:37] Ken Goddard:  
 Oh, we help the local folks around here, the local law enforcement folks. It sounds like I'm talking to one.
@@ -756,10 +753,10 @@ Hi,
 Lynn Ruth.
 
 [00:26:51] Caller 8 (Lynn):  
-Hi, I'm a little nervous. I've never called into a show. Oh, don't.
+Hi, I'm a little nervous. I've never called into a show.
 
 [00:26:53] Ken Goddard:  
-I'm very easy to talk. You can ask anything you wish.
+Oh, don't. I'm very easy to talk to. You can ask anything you wish.
 
 [00:26:56] Caller 8 (Lynn):  
 Okay. I got to give you a little background first. The early '80s, I was a street person in Phoenix, and since then I've kind of changed my life around. I'm doing very well, living here in Omaha. And during the time that I was in Phoenix, I did plasma donation. And at one point during this time, the people around the place asked us if anyone was willing to take an injection for $40, and they said it was sponsored by the United States government.

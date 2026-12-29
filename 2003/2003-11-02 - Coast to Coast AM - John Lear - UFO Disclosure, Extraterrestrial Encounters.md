@@ -98,7 +98,13 @@ In a world court?
 Yeah. Well, I don't know. I don't know. Maybe not. Yeah. Maybe you're right. Maybe there is no more evidence. I don't know. But you-you shocked me with some of your views on the 9/11 business. No question about that. You just, I mean, hundreds of hours of sim. Where would they get, John? Where would they get simulator training like that? That many hours?
 
 [00:18:14] John Lear:  
-Therein lies the problem, because they certainly couldn't waltz into any airline in the United States and get that kind of time. I mean, most of the airliners, airlines who have 757s, using 24 hours a day, and they certainly aren't in the habit of renting to unauthorized people like somebody going in there and saying, "Hey, we need 5,000 hours of time." It's just not going to happen. They had to find another 757 elsewhere in the world, and you look around the Middle East, and there's certainly none there because, at least in any Arab country, because they have Airbuses, strictly Airbuses from France. So you have to find someplace else that had a 757.
+Therein lies the problem, because they certainly couldn't waltz into any airline in the United States and get that kind of time. I mean, most of the airliners, airlines who have 757s, using 24 hours a day, and they certainly aren't in the habit of renting to unauthorized people like somebody going in there and saying, "Hey, we need 1,500 hours of time."
+
+[00:18:39] Art Bell:  
+Yeah.
+
+[00:18:39] John Lear:  
+It's just not going to happen. They had to find another 757 elsewhere in the world, and you look around the Middle East, and there's certainly none there because, at least in any Arab country, because they have Airbuses, strictly Airbuses from France. So you have to find someplace else that had a 757.
 
 [00:18:59] Art Bell:  
 How many of these simulators are there?

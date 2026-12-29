@@ -2596,7 +2596,13 @@ Yeah. Oh, yes.
 How about having on the air the guy that has written the Bible decoded?
 
 [03:10:03] Art Bell:  
-Oh, you know what? Have you heard the news on that lately? No. They're suddenly debunking it, and they're saying that scientific studies are now showing that the Bible code thing is all a bunch of bunk.
+Oh, you know what? Have you heard the news on that lately? There's a-
+
+[03:10:07] Caller 23 (Gail):  
+No.
+
+[03:10:07] Art Bell:  
+They're suddenly debunking it, and they're saying that scientific studies are now showing that the Bible code thing is all a bunch of bunk.
 
 [03:10:16] Caller 23 (Gail):  
 I think it's bunk.

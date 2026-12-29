@@ -490,7 +490,13 @@ Well, Will, the first time or the second time? And I think they were close toget
 I think so, and I think that your extremely dry air there makes a compelling case for chemtrails, chemical trails, rather than water vapor, frozen water vapor at altitude. Your critic that you read out over the air also mentioned. I hear this often. Increased airline flights-that's true-would give us increased contrails that people are mistakenly reported as chemtrails. Two quick points here: one, how what airline in the world flies 8, 10, 20 jets crisscrossing back and forth, violating all kinds of flight rules? By the way, over areas that don't see this kind of traffic, away from navigation beacons, and then vanish for weeks, and then they come back and repeat this. That's not any kind of schedule I would adhere to in an airline.
 
 [01:01:06] Art Bell:  
-William, there are more flights. Did you? We? I posted on the website just I don't know two, three weeks ago a very now I think quite famous picture of the American Southeast taken by satellite, showing gazillions, gazillions of contrails or whatever they were, but more than I've ever seen over any geographic area in my whole life, crisscrossing the American Southeast. Did you see that satellite photo?
+William, there are more flights. Did you? We? I posted on the website just I don't know two, three weeks ago a very now I think quite famous picture of the American Southeast taken by satellite,
+
+[01:01:19] William Thomas:  
+Yes.
+
+[01:01:19] Art Bell:  
+Showing gazillions, zillions of contrails or whatever they were, but more than I've ever seen over any geographic area in my whole life, crisscrossing the American Southeast. Did you see that satellite photo?
 
 [01:01:33] William Thomas:  
 No, I've seen similar photos, Art, over France and Germany in Europe, and I'm very hesitant to label them one way or the other. I'm not an expert, but I've seen similar satellite photographs. Yes.

@@ -2316,7 +2316,7 @@ It was going just like that loud and loud. I thought I grabbed my. I just rememb
 You actually remember something saying that to you, or why?
 
 [03:24:01] Caller 24 (John):  
-Just heard it, like I just heard it. It's not your time. You have to go back, and I felt this disappointment is the best way I could describe it. Sort of like a drop in my energy, or a disappointment, and then all of a sudden I saw this golden light. I guess I said, "Well, we'll give him something." I don't know. I saw this golden light, and a voice said, "This beautiful voice." It seemed like my own voice.
+Just heard it, like I just heard it. It's not your time. You have to go back, and I felt this disappointment is the best way I could describe it. Sort of like a drop in my energy, or a disappointment, and then all of a sudden I saw this golden light. I guess they said, "Well, we'll give him something." I don't know. I saw this golden light, and a voice said, "This beautiful voice." It seemed like my own voice.
 
 [03:24:29] Art Bell:  
 Right.

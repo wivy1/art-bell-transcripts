@@ -709,7 +709,7 @@ No, that's what they want to do.
 Right? But what?
 
 [00:44:20] Art Bell:  
-Well, well, so then we shouldn't feed their egos by giving them exactly what they want. I don't want America splitting up. You know, if we give it to them, then another group will want it, and another group will want it, and pretty soon America won't be America anymore. It'll be a bunch of little kingdoms and protectorates and thieftons, and you name it.
+Well, well, so then we shouldn't feed their egos by giving them exactly what they want. I don't want America splitting up. You know, if we give it to them, then another group will want it, and another group will want it, and pretty soon America won't be America anymore. It'll be a bunch of little kingdoms and protectorates and fiefdoms, and you name it.
 
 [00:44:42] Caller 10:  
 Right, but if the United States doesn't control this, I mean, why can't anybody else do it? I mean, that's what it shows is that anyone can do this and basically almost get away with it.

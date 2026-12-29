@@ -446,10 +446,10 @@ Maybe.
 I actually had my cousin email you today for fear I wouldn't get through. I've been trying for three or four nights.
 
 [00:26:55] Art Bell:  
-All right. Well, it is now duly registered, I assure you. And if you are correct, why? Of course, we'll have you back. And oh
+All right. Well, it is now duly registered, I assure you. And if you are correct, why, of course we'll have you back. And-
 
 [00:27:02] Caller 7 (Ellen):  
-No, I just you know, if there's somebody in Philadelphia who knows where this place is, just so they can you know warn people.
+Oh, no, I just, you know, if there's somebody in Philadelphia who knows where this place is, just so they can you know warn people.
 
 [00:27:10] Art Bell:  
 All right, I appreciate the call. I doubt that any warning served up from a vision would be followed, but I can I mean that's just the way the world is. But I can absolutely assure you that if it occurs after this phone call, there will be many people paying attention. I doubt anything would be done because of a vision, but certainly if you hit it, we'll pay attention. West of the Rockies, you're on the air. Hello.
@@ -488,7 +488,13 @@ How good is your photography?
 Well, it's good enough that you can actually see the solid orbs.
 
 [00:28:22] Art Bell:  
-Oh my! All right. And do you have the ability to get these photographs to me? Can you scan them? Can you, in some way, get them to me?
+Oh my! All right.
+
+[00:28:25] Caller 8:  
+And we took-
+
+[00:28:25] Art Bell:  
+Do you have the ability to get these photographs to me? Can you scan them? Can you, in some way, get them to me?
 
 [00:28:34] Caller 8:  
 Yes, I can. I can email them to your email address, either at the AOL or the MindSpring.
@@ -986,7 +992,13 @@ See, a lot of people want to know about that. They're all wondering. Well, new F
 They have not topped out. They should go up at least two to three times more, causing people to lose their homes.
 
 [01:02:47] Art Bell:  
-Now, do you mean two or three more increases, or two? Okay,
+Now, do you mean two or three more increases, or two-
+
+[01:02:49] Evelyn Paglini:  
+Yes.
+
+[01:02:49] Art Bell:  
+Okay.
 
 [01:02:50] Evelyn Paglini:  
 Two or three more increases, and that's going to cause people to lose their homes and file bankruptcy, which I had said about a year ago, and it is now starting to happen.
@@ -1595,7 +1607,7 @@ And I, I just again, I don't believe that we're not. We are,
 Thank God.
 
 [01:31:37] Art Bell:  
-So, is there some gigantic psychic war going on out there between operatives of various governments?
+So, is there some gigantic psychic war going on out there between operatives of various governments, do you think?
 
 [01:31:46] Evelyn Paglini:  
 Yes, there is.
@@ -2306,10 +2318,10 @@ Right.
 So it is the deciphering of it that will give you the knowledge of what you should be preparing yourself for.
 
 [02:06:36] Caller 19:  
-Right. If
+Right.
 
 [02:06:37] Evelyn Paglini:  
-You want to stop it though, do a cleansing of your environment. Let me suggest rose geranium oil, rosemary oil, or protection oil. If you will put that on the headboard of your bed by drawing a circle using the oil on your index finger, draw about a six or an eight inch circle. Place a cross in the center of that circle using the essential oils I had mentioned. Any one of them, and then out loud and firmly state: "There is no evil or negativity that can cross this barrier." So be it. It is done, and then nothing that is evil or negative will be able to attack you while you are in repose.
+If you want to stop it though, do a cleansing of your environment. Let me suggest rose geranium oil, rosemary oil, or protection oil. If you will put that on the headboard of your bed by drawing a circle using the oil on your index finger, draw about a six or an eight inch circle. Place a cross in the center of that circle using the essential oils I had mentioned. Any one of them, and then out loud and firmly state: "There is no evil or negativity that can cross this barrier." So be it. It is done, and then nothing that is evil or negative will be able to attack you while you are in repose.
 
 [02:07:35] Caller 19:  
 Right.

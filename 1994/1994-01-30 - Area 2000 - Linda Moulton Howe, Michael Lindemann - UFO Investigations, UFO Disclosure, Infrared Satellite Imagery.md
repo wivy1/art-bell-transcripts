@@ -259,7 +259,7 @@ All right, that's a deal.
 All right.
 
 [00:21:19] Linda Moulton Howe:  
-And the address again to give me feedback is Post Office Box 538 in Huntingdon Valley, Pennsylvania, and the zip code is 19006.
+And the address again to give you feedback is Post Office Box 538 in Huntingdon Valley, Pennsylvania, and the zip code is 19006.
 
 [00:21:31] Art Bell:  
 Well, that's great, and maybe we could have the Bigelow Foundation in the morning give that information to the winners as they win.

@@ -1196,7 +1196,13 @@ And my name's Scott.
 Okay, Scott, go ahead.
 
 [01:34:43] Caller 4 (Scott):  
-Dan, I have a couple of questions for you here. First of all, what was your motive for participating in this? In these classes, after you found out that you had been genetically altered, yeah.
+Dan, I have a couple of questions for you here. First of all, what was your motive for participating in this? In these classes, after you found out that you had been genetically-
+
+[01:34:59] Art Bell:  
+Manipulated.
+
+[01:35:00] Caller 4 (Scott):  
+Altered, yeah.
 
 [01:35:01] Dan Sherman:  
 Okay, do you want me to answer that one first?

@@ -719,7 +719,7 @@ You know it.
 Yes.
 
 [00:56:01] Art Bell:  
-The warnings I gave were so severe, Red Elk. And is this a general belief, pretty much across Native American nations of all sorts, or specific to the Hopi, or what?
+The warnings they gave were so severe, Red Elk. And is this a general belief, pretty much across Native American nations of all sorts, or specific to the Hopi, or what?
 
 [00:56:15] Red Elk:  
 In that, first off, I have very little to do with the Hopi.
@@ -2432,10 +2432,10 @@ Part of it.
 How does one become part of it and then get away from it? I always thought of it, you know.
 
 [02:37:05] Red Elk:  
-No, I'm told not to tell you this, so I won't tell you this.
+No, I'm told not to tell you this, so I won't tell you this. But, uh-
 
 [02:37:09] Art Bell:  
-But doesn't tell me. It doesn't matter.
+Doesn't- Tell me. It doesn't matter. Whisper it.
 
 [02:37:11] Red Elk:  
 It does do. It does to me. The Creator just said, "Don't," so I won't.

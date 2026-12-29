@@ -283,10 +283,16 @@ Quickening news for you.
 Sure.
 
 [00:31:20] Caller 3 (James):  
-I don't know if this was literal, but a woman was murdered in her wedding dress. On the way to her wedding or something.
+I don't know if this was local, but a woman was murdered in her wedding dress.
 
 [00:31:27] Art Bell:  
-On the way to her wedding.
+In her-
+
+[00:31:27] Caller 3 (James):  
+On the way to her wedding or something.
+
+[00:31:28] Art Bell:  
+On, on the way to her wedding.
 
 [00:31:29] Caller 3 (James):  
 Yes.
@@ -1177,7 +1183,7 @@ It's like reported it in the Millennium Book of Prophecy. It's true.
 That's right. So if we had such a button, now,
 
 [01:45:38] John Hogue:  
-Now you see the thing is it may not be a button. There's a certain prophetic flow of evolution that may see us eventually unlock the secret of how thought works and how thought is the basis for creating physical realities. Now, if that by in 500 years' time is understood, just like we understand electricity, it's you could see where people over time, if thoughts are the source of things, then certain sensations and realities could be achieved by bypassing the usual physical, more traditional ways that we achieve them, as in sex, as in food. There's processes that are showing that people will stop eating in the future because they'll get their energy directly from light. And of course, if people do that,
+Now you see the thing is it may not be a button. There's a certain prophetic flow of evolution that may see us eventually unlock the secret of how thought works and how thought is the basis for creating physical realities. Now, if that by in 500 years' time is understood, just like we understand electricity, it's you could see where people over time, if thoughts are the source of things, then certain sensations and realities could be achieved by bypassing the usual physical, more traditional ways that we achieve them, as in sex, as in food. There's prophecies that are showing that people will stop eating in the future because they'll get their energy directly from light. And of course, if people do that,
 
 [01:46:33] Art Bell:  
 Now sex goes, and now food.
@@ -1780,10 +1786,16 @@ Oh, absolutely.
 Or doomsday du noir, actually. And I understand your fascination, but I was just thinking about that because, like, for instance, today in the New York Times they said that actually this year we're way below average on earthquakes. They had a chart and the science.
 
 [02:43:00] Art Bell:  
-Boy, you sure couldn't. Well,
+Boy, you sure couldn't. Well, maybe.
 
 [02:43:01] Caller 11 (Y2Carl):  
-Maybe they had a chart and the science. Maybe and the highest one was in 1943 of recent times, but there was a high one in seven. Actually, in seventy, the most destructive year was because there was about 200,000 people died. And then my third one just has to do with bumper music. How come you don't ever play any Al Green or Dinah Washington? It's just like, I mean, I grew up in Kansas listening to soul music.
+Well, they have a chart in the Science Times.
+
+[02:43:03] Art Bell:  
+Maybe, maybe.
+
+[02:43:04] Caller 11 (Y2Carl):  
+And the highest one was in 1943 of recent times, but there was a high one in sev- Actually, in seventy, the most destructive year was because there was about 200,000 people died. And then my third one just has to do with bumper music. How come you don't ever play any Al Green or Dinah Washington? It's just like, I mean, I grew up in Kansas listening to soul music.
 
 [02:43:22] Art Bell:  
 What a completely trivial complaint. I like your other one better. Now, look, this year there may not have been as many earthquakes of certain sorts. I don't know, but we have had an awful lot of destructive earthquakes this year. There's no getting around it.

@@ -1557,8 +1557,14 @@ Now the
 [02:02:42] Art Bell:  
 War. Let's stay with war for a second.
 
+[02:02:44] Alan Vaughan:  
+Yeah.
+
+[02:02:44] Art Bell:  
+Can you-
+
 [02:02:45] Alan Vaughan:  
-Yeah, and I feel that war is going to be brought under control. That you'll have you know the grass fires as it were the Saddam Husseins, you know, trying to cause trouble, but I think they're going to be stepped on.
+And I feel that war is going to be brought under control. That you'll have you know the grass fires as it were the Saddam Husseins, you know, trying to cause trouble, but I think they're going to be stepped on.
 
 [02:02:59] Art Bell:  
 Well, the trouble is we've got to keep stepping and stepping and stepping.
@@ -2047,7 +2053,22 @@ It lets you know if something's going right, and also lets you know if something
 Yeah, but I mean, you know, when you okay, well, I guess I should word it a little bit differently. Like when you notice the coincidences that are happening in your life, it seems like sometimes, or maybe it's just me, and I don't think it is just me, but you'll notice them more frequently than
 
 [02:40:59] Alan Vaughan:  
-Absolutely. Yeah, my book, Incredible Coincidence. I have a chapter on the synchronicity of synchronicity, meaning that once you get attuned to this, you seem to create more synchronicity in your life. But my theory about it is that you're fulfilling your life's plan, and that when you're going along in the proper way, then everything seems to fall into place.
+Absolutely.
+
+[02:41:00] Caller 10 (Catherine):  
+At other times.
+
+[02:41:00] Alan Vaughan:  
+Yeah, my book, Incredible Coincidence. I have a chapter on the synchronicity of synchronicity.
+
+[02:41:04] Art Bell:  
+Huh.
+
+[02:41:04] Caller 10 (Catherine):  
+Uh-huh.
+
+[02:41:05] Alan Vaughan:  
+Meaning that once you get attuned to this, you seem to create more synchronicity in your life. But my theory about it is that you're fulfilling your life's plan, and that when you're going along in the proper way, then everything seems to fall into place.
 
 [02:41:24] Caller 10 (Catherine):  
 So basically,

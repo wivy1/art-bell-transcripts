@@ -2496,10 +2496,10 @@ And what's their agenda?
 If to a keep the status quo and b keep whatever the second coming would be at bay for as long as they can, because when you think about it, that would be it seems the only thing that would threaten them if they're truly you know in power everywhere.
 
 [02:34:11] Art Bell:  
-Well, no matter who they are, I don't think they can do a whole heck of a lot about the second coming. And if there is actually any group or even individual in control of the world, they're doing a horrible job. That's what I think. International line, you're on the air.
+Well, no matter who they are, I don't think they can do a whole heck of a lot about the second coming. And if there is actually any group or even individual in control of the world, they're doing a horrible job. That's what I think. International line, you're on the air. Hello.
 
-[02:34:30] Caller 42:  
-Hello. Hello.
+[02:34:31] Caller 42:  
+Hello.
 
 [02:34:32] Art Bell:  
 Yes, turn your radio off, please.

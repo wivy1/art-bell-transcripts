@@ -257,7 +257,13 @@ Yep, I know. I've heard about this. Who wrote the book?
 It's a man called Donald R. Todd.
 
 [00:29:27] Art Bell:  
-Donald R. Todd. Mm-hmm. T-O-D-D.
+Donald R. Todd.
+
+[00:29:29] Caller 4 (Red):  
+Mm-hmm.
+
+[00:29:30] Art Bell:  
+T-O-D-D?
 
 [00:29:31] Caller 4 (Red):  
 Yes, sir.
@@ -407,16 +413,22 @@ That's right. That's right. Anything could be real. We know only one thing for s
 Okay, right. I'm not. I'm not saying that that it's not this the secret. I think that as a prediction, it's really meaningless. The people that are going to believe it are already praying, and the people that don't aren't praying.
 
 [00:34:09] Art Bell:  
-Well, that's. I guess that's fair. On an yet another tombstone, I've got a tombstone thing here. Mm-hmm. And where is it here? Is this the atheist one, all dressed up and no material? Yeah, no, that's it. Yeah,
+Well, that's. I guess that's fair. On an yet another tombstone, I've got a tombstone thing here.
 
-[00:34:23] Caller 6 (Kevin):  
-That's it.
+[00:34:17] Caller 6 (Kevin):  
+Mm-hmm.
 
-[00:34:24] Art Bell:  
-Yeah,
+[00:34:18] Art Bell:  
+And where is it here? Let's see.
 
-[00:34:24] Caller 6 (Kevin):  
-I've heard that joke before. That's it's really funny, but I mean, it's really yeah,
+[00:34:20] Caller 6 (Kevin):  
+Is that the atheist one, the all dressed up and no place to go?
+
+[00:34:22] Art Bell:  
+Yeah, no, that's it. Yeah, that's it.
+
+[00:34:25] Caller 6 (Kevin):  
+Yeah, I've heard that joke before. That's it's really funny, but I mean, it's really yeah,
 
 [00:34:31] Art Bell:  
 True.
@@ -443,7 +455,19 @@ Oh, excellent. With the atheist, so you really truly believe in absolutely no go
 That's right.
 
 [00:34:58] Art Bell:  
-You think that when we die, it's lights out, as much as it was before you were alive.
+You think that when we die, it's lights out,
+
+[00:35:03] Caller 6 (Kevin):  
+Well-
+
+[00:35:03] Art Bell:  
+As much as it was before you were alive.
+
+[00:35:06] Caller 6 (Kevin):  
+I don't necessarily think that it's-
+
+[00:35:06] Art Bell:  
+You simply cease to exist.
 
 [00:35:07] Caller 6 (Kevin):  
 I don't necessarily think that it's lights out as much as that. I don't think that there's proof for anything actually happening. I mean, it could be the whole Christian idea, but I don't know.

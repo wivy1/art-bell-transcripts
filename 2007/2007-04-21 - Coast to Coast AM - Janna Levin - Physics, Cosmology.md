@@ -1062,7 +1062,13 @@ That's right.
 Okay, off to just over the hill from me, Las Vegas, Kish, I believe it is. You're on the air with Doctor Levin.
 
 [02:22:04] Caller 17 (Kish):  
-Hi, Art. Good evening, Doctor Levin. Good to hear you, Art. Before I say something, I just want to tell you I'm 42 years old, and I remember listening to you as a teenager on 720 AM. My mom would have to come in and tell me to turn the radio off because I've been an insomniac ever since I was a child.
+Hi, Art. Good evening, Doctor Levin. Good to hear you, Art. Before I say something, I just want to tell you I'm 42 years old, and I remember listening to you as a teenager on 720 AM.
+
+[02:22:13] Art Bell:  
+Yes.
+
+[02:22:13] Caller 17 (Kish):  
+My mom would have to come in and tell me to turn the radio off because I've been an insomniac ever since I was a child. So thank you.
 
 [02:22:19] Art Bell:  
 It's been a while.

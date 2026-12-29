@@ -1589,10 +1589,10 @@ And they said, now, what effect does human DNA have on the physical molecule of 
 Right.
 
 [01:57:27] Gregg Braden:  
-They measured them again, and to their amazement, the photons were no longer random. They lined up and were aligned by
+They measured them again, and to their amazement, the photons were no longer random. They lined up and were aligned-
 
-[01:57:36] Art Bell:  
-The DNA,
+[01:57:35] Art Bell:  
+By, by the DNA?
 
 [01:57:37] Gregg Braden:  
 Following the pattern of DNA. The physical DNA had an effect.
@@ -1849,11 +1849,8 @@ Gregg, hold on. We're at the bottom of the hour. We'll be right back. We may try
 [02:31:44] Art Bell:  
 Somehow fits to this topic quite well, doesn't it? Attaches itself. Good morning, I'm Art Bell. Gregg Braden is my guest. He's author of The Isaiah Effect, and if you've been listening by now, I think you understand what the Isaiah Effect is. It kind of makes sense, doesn't it?
 
-[02:32:04] Gregg Braden:  
-It is.
-
-[02:32:07] Art Bell:  
-We'll be right back.
+[02:32:06] Art Bell:  
+It is. We'll be right back.
 
 [02:32:35] Art Bell:  
 Once again, back to Gregg Braden, author of The Isaiah Effect, a book you can pick up and should obviously to read about what you've been hearing about this morning. Gregg, we've got a lot of callers on the line. I'd like to get to a few of them if we could.

@@ -1460,7 +1460,13 @@ Well, because he was a disgruntled worker that was actually creating anthrax for
 That's what the story says. He was one of our guys, right?
 
 [02:08:58] Sean David Morton:  
-It was an Egyptian scientist, but they, like I said, this guy will never see the light of day. There was one article that was done on it in American Free Press that talked about it. But she also intimated that we didn't have to worry about the you know the anthrax bombs anymore, or not the anthrax bombs, but the stuff that was being censored in the mail because they caught this guy. The guy's never going to see the light of day again. They're cutting some sort of deal with him, basically behind the scenes. He's going to spend the rest of his life in jail, but they're not going to make a public deal out of it.
+It was an Egyptian scientist, but they, like I said, this guy will never see the light of day. There was one article that was done on it in American Free Press that talked about it. But she also intimated that we didn't have to worry about the you know the anthrax bombs anymore, or not the anthrax bombs, but the stuff that was being sent through the mail
+
+[02:09:17] Art Bell:  
+Yeah.
+
+[02:09:17] Sean David Morton:  
+because they caught this guy. The guy's never going to see the light of day again. They're cutting some sort of deal with him, basically behind the scenes. He's going to spend the rest of his life in jail, but they're not going to make a public deal out of it.
 
 [02:09:26] Art Bell:  
 And your confidence level on this story?

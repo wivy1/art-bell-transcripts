@@ -1957,10 +1957,10 @@ Yes, Mike.
 I believe one of your past or one of the previous callers was mentioning the San Luis Valley in southern Colorado, and I'd just like to vouch for the strange things that do happen in Colorado. There's a book out by a gentleman Christopher O'Brien called the Mysterious Valley, and he documents the cattle mutilations. Supposedly, a crystal skull was found there. There's glowing balls of light. Very, very frequently, the Taos hum can be heard there. And so, I would just like to say Taos hum all the way in Colorado. Yes, sir. The San Luis Valley extends from northern New Mexico in Tetrahedron Land all the way up into Colorado.
 
 [02:57:31] Art Bell:  
-All right. Appreciate the call. Okay. Thank you, and take care. East of the Rockies, you're on the air with Robert Ghost Wolf.
+All right. Appreciate the call. Okay. Thank you, and take care. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
 [02:57:38] Caller 22:  
-Hello. Hello. Is this me?
+Hello. Is this me?
 
 [02:57:39] Art Bell:  
 Yep. Only you know that for sure, but it sounds like you.

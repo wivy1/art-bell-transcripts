@@ -617,7 +617,7 @@ You know, you're right about. How old are you, Sylvia?
 Well, that's what I said.
 
 [00:56:02] Art Bell:  
-So you're right. I mean, lupus, fibromyalgia, all of that. Not even a word about those things uttered when I was.
+So you're right. I mean, lupus, fibromyalgia, all of that. Not even a word about those things uttered when I was younger.
 
 [00:56:09] Sylvia Browne:  
 Yeah, we have non-Hodgkin's lymphoma, and we have just the an ALS is on the rise, MS is on the rise. I mean, I talk to 20 people a day. I mean, I have a large, large group of sort of having my finger on the pulse of people, and they have got illnesses that doctors are just throwing up their hands and saying, "We don't know what the hell's wrong with you."
@@ -2222,7 +2222,13 @@ Oh, it's just, I'm truly, truly blessed. And I want to-
 Incredible. Well, you can keep up the good work, honey.
 
 [02:33:45] Caller 9:  
-A lot of the credit goes to both of you because, Art, you have so raised my awareness with your show. I think you have everybody's. Oh, absolutely, absolutely. But, Sylvia, my one question is: I have this one patient now that I'm trying to help cross, and she's having such a hard time. And I
+A lot of the credit goes to both of you because, Art, you have so raised my awareness with your show.
+
+[02:33:51] Sylvia Browne:  
+I think he has everybody's.
+
+[02:33:53] Caller 9:  
+Oh, absolutely, absolutely. And- but, Sylvia, my one question is: I have this one patient now that I'm trying to help cross, and she's having such a hard time. And I
 
 [02:34:03] Sylvia Browne:  
 One week, honey. One week.

@@ -1910,10 +1910,10 @@ Yeah, I know. I mean, it literally covered at least a third of the wall of the e
 Well,
 
 [02:32:37] Caller 5:  
-And I couldn't see any details, but like I said, it was the definite silhouette of a man with wings, and I couldn't believe it. And I think it was something. I don't know how paranormal it is, but I think it's something biological. If, like you had mentioned, windows, something from another world-that's possible.
+And I couldn't see any details, but like I said, it was the definite silhouette of a man with wings, and I couldn't believe it. And I think it was something. I don't know how paranormal it is, but I think it's something biological. If, like you had mentioned, windows, something from another world-that's possible, but-
 
 [02:32:57] John A. Keel:  
-But let me ask you one thing: Isn't there a nuclear plant near you, near Monroe?
+Let me ask you one thing: Isn't there a nuclear plant near you, near Monroe?
 
 [02:33:04] Caller 5:  
 No, that's

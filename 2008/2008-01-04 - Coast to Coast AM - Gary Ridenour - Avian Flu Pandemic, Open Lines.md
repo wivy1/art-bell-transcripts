@@ -446,7 +446,13 @@ I agree with you 100%. And congratulations on Asia Bell, and we miss you.
 Thank you, my friend, and have a good night. First-time caller line, you're on the air. Hello.
 
 [00:34:21] Caller 13:  
-Hi. Hi. How are you?
+Hi.
+
+[00:34:22] Art Bell:  
+Hi.
+
+[00:34:22] Caller 13:  
+How are you?
 
 [00:34:23] Art Bell:  
 Just fine, sir.
@@ -1835,7 +1841,13 @@ Yeah, that's interesting. I like elderberry wine. Yeah, the I haven't heard from
 East of the Rockies, you're on the air with Doctor Ridenour. Hello. It would be Keith in Maine.
 
 [02:29:06] Caller 29 (Keith):  
-Yeah, hi. Hi, this is Keith. I was wondering if aquarium antibiotics would be safe to use in an emergency. Is that an antibiotic?
+Yeah, hi.
+
+[02:29:07] Art Bell:  
+Hi.
+
+[02:29:07] Caller 29 (Keith):  
+This is Keith. I was wondering if aquarium antibiotics would be safe to use in an emergency. Is that an antibiotic?
 
 [02:29:20] Art Bell:  
 In other words, for fish or what? No, let me carry on. Caller, hold on a second. Okay. You can go to a pet store, for example.

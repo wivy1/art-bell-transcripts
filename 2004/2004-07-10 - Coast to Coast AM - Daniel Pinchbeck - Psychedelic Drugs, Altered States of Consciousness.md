@@ -1013,7 +1013,7 @@ An evolutionary step, and you still, but you don't know for sure whether it's go
 Well, it will be a very quick event because I think by 2012 we'll be in the new state of being. 2012, 2013. So I mean, it's going to have to be pretty quick. That's only 8 years away, right?
 
 [01:43:10] Art Bell:  
-And are you suggesting that the occurrence of this evolutionary event, the change of, I don't know, all these mindsets, possible as it seems, is sort of an event that's in a race with otherwise what's going to be the end of everything?
+And are you suggesting that the occurrence of this evolutionary event, the change of, I don't know, all these mindsets, impossible as it seems, is sort of an event that's in a race with otherwise what's going to be the end of everything?
 
 [01:43:28] Daniel Pinchbeck:  
 Yes, definitely, and I think, but it's only in this situation that the evolutionary step could happen, because you know humans, when they get into their comfort zones, they get very, very relaxed.

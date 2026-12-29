@@ -290,7 +290,13 @@ Well, see, this would explain. Remember, last night we're saying, look, if you c
 What do you think? Yeah.
 
 [00:19:16] Richard C. Hoagland:  
-Where you can spread it all over the world with jet travel.
+Where you can spread it all over the world
+
+[00:19:17] Art Bell:  
+Right.
+
+[00:19:18] Richard C. Hoagland:  
+With jet travel.
 
 [00:19:19] Art Bell:  
 But if it was radiation,
@@ -1512,7 +1518,7 @@ Oh my! Really? All right. Let's see. Let's see what we've got here.
 Completely dead. Completely dead. Completely dead.
 
 [02:10:58] Art Bell:  
-All right, that only came out on one track for some reason, but I hope everybody got it. It was. Were you all hearing it? All right.
+All right, that only came out on one track for some reason, but I hope everybody got it. It was. Were you all hearing it all right?
 
 [02:11:09] Barbara McBeath:  
 I couldn't hear it. It was number sixteen.

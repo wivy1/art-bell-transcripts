@@ -686,7 +686,13 @@ Get me proof. Yeah, get me proof.
 Who is the major political lobbyist on Capitol Hill? What industry? It's not insurance. It's not even banking. It's not even petroleum. It is the pharmaceutical industrialists.
 
 [01:18:31] Art Bell:  
-Okay, fine. They are, and they're big. I don't deny. I would never. I would never deny. They're an extremely strong, effective lobby. No question. No, I concede that to you, but that still doesn't mean that they create the diseases and spread the diseases that they then go out and make money on. I mean, I'm not denying it could be possible, but it doesn't prove it.
+Okay, fine. They are, and they're big. I don't deny. I-
+
+[01:18:33] Leonard Horowitz:  
+So they have paid off virtually every high-level public official-
+
+[01:18:37] Art Bell:  
+I would never. I would never deny. They're an extremely strong, effective lobby. No question. No, I concede that to you, but that still doesn't mean that they create the diseases and spread the diseases that they then go out and make money on. I mean, I'm not denying it could be possible, but it doesn't prove it.
 
 [01:18:55] Leonard Horowitz:  
 Okay, as you, again, there's a tremendous amount of documentation, U.S. government documents laid out. The reason why the United States General Accounting Office, as well as Amnesty International, is about to launch an investigation into the book "Emerging Viruses: AIDS and Ebola" and the documentation therein, I have reprinted, as you well know, in black and white, the United States government contracts under which numerous AIDS-like and Ebola-like viruses were produced by the United States Army's sixth top biological weapons contracting lab called Litton Bionetics. Do we really want to cop to the fact that it is our nation that has likely caused the AIDS genocide?

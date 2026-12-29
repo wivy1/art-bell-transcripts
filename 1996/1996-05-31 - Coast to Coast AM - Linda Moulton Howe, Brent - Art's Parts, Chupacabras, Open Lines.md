@@ -1670,7 +1670,16 @@ No.
 And if somebody sent you some information here, and I'm sure your scientists have seen the form of language that someone could send you, would it get your attention?
 
 [02:21:13] Art Bell:  
-Yes. And it would be worth maybe a private conversation some other time down the road, if it can be confirmed.
+Yes. But such as-
+
+[02:21:15] Caller 21:  
+And it would be worth maybe a private conversation some other time down the road?
+
+[02:21:21] Art Bell:  
+Of course.
+
+[02:21:21] Caller 21:  
+If it can be confirmed?
 
 [02:21:23] Art Bell:  
 Yes.

@@ -1645,7 +1645,7 @@ So personally, I think that people should vote their conscience. But really, we 
 So it sounds then like you might like to build an oil fire under George's butt.
 
 [02:43:04] Michio Kaku:  
-That's right, because we have to make the transition away from fossil fuels. We have to go to hybrid electric cars. We have to go more toward renewable sources of energy.
+That's right, because we have to make the transition away from fossil fuels. We have to go to hybrid electric cars. We have to go more toward renewable sources of energy, because the oil's gonna run out anyway.
 
 And in 20 years' time, we'll be sitting here, not feeling thankful, and oil prices begin to skyrocket. Now the other question is the microwave background. We talked about quasars. You know, quasars are the farthest objects you can see with a telescope.
 
@@ -1701,10 +1701,10 @@ Hi. Ah, Arthur.
 Yes,
 
 [02:47:40] Caller 2:  
-I'm sorry. I got caught off guard. Anyway, Dr. Kaku, two real quick, one long question, and one three inch paper. As far as a nuclear detonation, the internet and other such things going down. What would it take to bring them back up quickly? To you know begin putting the world back together. And for your inch of paper, matter times infinity squared. Oh shit.
+I'm sorry. I got caught off guard. Anyway, Dr. Kaku, two real quick, one long question, and one three inch paper. As far as a nuclear detonation, the internet and other such things going down. What would it take to bring them back up quickly? To you know begin putting the world back together. And for your inch of paper, matter times infinity squared? Thank you, Art.
 
 [02:48:14] Art Bell:  
-You know is that? Do you think that is really a practical idea? You did talk about why the internet was formed in the first place. In a full nuclear exchange, would it really get back up, doctor?
+Okay. You know, is that- Do you think that is really a practical idea? You did talk about why the internet was formed in the first place. In a full nuclear exchange, would it really get back up, doctor?
 
 [02:48:30] Michio Kaku:  
 Well, it depends on how much damage had taken place. If the exchange was only on the level of several megatons, in other words, only a few major cities got wiped out, then you would have a nuclear autumn or nuclear fall, and temperatures would drop, but civilization would recover perhaps in a few decades. If you're talking more than 100 megatons, and of course Russia and America have thousands of megatons worth of nuclear bomb,

@@ -1125,11 +1125,8 @@ Huh?
 [01:59:03] Caller 6:  
 Thank you for saying that.
 
-[01:59:04] Matthew Alper:  
-Well,
-
 [01:59:04] Art Bell:  
-He said that before you got on the line, man.
+Well, he said that before you got on the line, ma'am.
 
 [01:59:06] Caller 6:  
 Yeah.

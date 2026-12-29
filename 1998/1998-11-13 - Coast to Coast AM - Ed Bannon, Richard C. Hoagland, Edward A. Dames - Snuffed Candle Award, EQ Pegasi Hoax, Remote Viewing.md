@@ -47,7 +47,7 @@ Yes, this- there were three very distinguished gentlemen that were in that artic
 What did he ask?
 
 [00:04:23] Ed Bannon:  
-Well, he asked a question about their whole thing was trying to get equal time for science, and so was also responsible for the science of nuclear energy.
+Well, he asked a question about their whole thing was trying to get equal time for science, and so he put to him that science was also responsible for the science of nuclear energy.
 
 [00:04:38] Art Bell:  
 True.
@@ -512,7 +512,19 @@ The plasma then becomes an electrical conductor through which high voltage curre
 Oh, I've learned that the hard way.
 
 [00:28:51] Richard C. Hoagland:  
-What NASA is- exactly. You've been hit, what, twice? What NASA is going to do is the equivalent of leaving everything on during the most incredible thunderstorm you can imagine. In the space. And they have a $2 billion unique national facility, and for some reason, the head of the institute, the director, has turned over 10 hours of his discretionary time to a group of astronomers who proposed during this crucial period that they absolutely had to have spectroscopic data and images of this quasar, which will be there two days later. Now these are the same folks. Remember, who would not take pictures of the center of Hale-Bopp from the shadow of the Earth even after it had been proven to be safe because they didn't want to risk the telescope.
+What NASA is- exactly. You've been hit, what, twice?
+
+[00:28:54] Art Bell:  
+Four times.
+
+[00:28:54] Richard C. Hoagland:  
+What NASA is going to do is the equivalent of leaving everything on during the most incredible thunderstorm you can imagine.
+
+[00:29:00] Art Bell:  
+In space.
+
+[00:29:00] Richard C. Hoagland:  
+And they have a $2 billion unique national facility, and for some reason, the head of the institute, the director, has turned over 10 hours of his discretionary time to a group of astronomers who proposed during this crucial period that they absolutely had to have spectroscopic data and images of this quasar, which will be there two days later. Now these are the same folks. Remember, who would not take pictures of the center of Hale-Bopp from the shadow of the Earth even after it had been proven to be safe because they didn't want to risk the telescope.
 
 [00:29:33] Art Bell:  
 I remember that so well, Richard. So well, they admitted what you said. They said, "Well, yes, we could do it, but we don't want to risk getting that close to the sun."
@@ -1394,7 +1406,7 @@ Ed, I have two questions. One, do you have any information as to why the pigeons
 Ah, ah! It's true. Thousands now of homing pigeons not coming home.
 
 [01:45:19] Edward A. Dames:  
-The event, yes. As a matter of fact, it was. I'm not a solar physicist, but region 8370 about three weeks ago, during the time when those two pigeon races, those big races on the East Coast, occurred, and all the pigeons became disoriented that day, it had something to do with region 8370 that was magnetically very active. Now, as a remote viewer, we can actually perceive the- in a certain way. We can perceive the effects within the pigeon itself, within the animal, and we can in anthropomorphic terms. What I would describe is this way: that the pigeons that were disoriented could not- they were- they could not see. It was as if they were- the light was extremely bright, and at the same time they had what in human terms would be called a migraine headache. So it just caused them to fall out of the sky and wait it out. What they were waiting out was this had its genesis as in region 8370, I believe, three weeks ago, which was an active region, a very strong magnetic storm at that point, which must have affected linkage-wise the magnetosphere here on Earth, and that's the reason the pigeons became disoriented.
+The event, yes. As a matter of fact, it was. I'm not a solar physicist, but region 8370 about three weeks ago, during the time when those two pigeon races, those big races on the East Coast, occurred, and all the pigeons became disoriented that day, it had something to do with region 8370 that was magnetically very active on the sun. Now, as a remote viewer, we can actually perceive the- in a certain way. We can perceive the effects within the pigeon itself, within the animal, and we can in anthropomorphic terms. What I would describe is this way: that the pigeons that were disoriented could not- they were- they could not see. It was as if they were- the light was extremely bright, and at the same time they had what in human terms would be called a migraine headache. So it just caused them to fall out of the sky and wait it out. What they were waiting out was this had its genesis as in region 8370, I believe, three weeks ago, which was an active region, a very strong magnetic storm at that point, which must have affected linkage-wise the magnetosphere here on Earth, and that's the reason the pigeons became disoriented.
 
 [01:46:44] Caller 2 (Dan):  
 Oh, great! The second part, my question is: in doing your review of the Revelations, do you see any landing of an alien race within this time period that you were reviewing the sixth and the seventh seal? I think it's referred to in some part of the Revelations.

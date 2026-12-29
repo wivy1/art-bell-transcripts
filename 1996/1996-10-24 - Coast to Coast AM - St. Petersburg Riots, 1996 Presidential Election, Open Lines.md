@@ -1186,16 +1186,22 @@ Good morning, everybody. It's great to be here. I'm Art Bell, and we'll talk abo
 Hello.
 
 [01:09:23] Art Bell:  
-Yes, yes, you're on the air.
+Yes, yes, you're on the air. This is it.
 
 [01:09:24] Caller 18:  
-This is it. I better turn off the radio.
+I better turn off the radio.
 
 [01:09:27] Art Bell:  
 Oh, you better do that. Yes.
 
 [01:09:28] Caller 18:  
-Boy, there's quite a delay there. Art, I wanted to talk about this business with the Pope. Sure. And if I get a moment afterwards, I'll tell you about Malachi Martin and Roswell.
+Boy, there's quite a delay there. Art, I wanted to talk about this business with the Pope.
+
+[01:09:36] Art Bell:  
+Sure.
+
+[01:09:37] Caller 18:  
+And if I get a moment afterwards, I'll tell you about Malachi Martin and Roswell.
 
 [01:09:42] Art Bell:  
 Malachi. All right. Let's go to the Pope. He's saying that he, in essence, has no problem with the. He says evolution is not just a theory.
@@ -2793,10 +2799,16 @@ I hope your wife is doing well. I'm asthmatic myself. I've lived with it all my 
 Ah, she'll make it, sir. Thank you. She's going through real hell right now. And it it it's kind of it kind of comes and goes. It's really bad for a while, and then we think it's getting better, and then the attack comes back, and it's just horrible, horrible. East of the Rockies, you're on the air, hi. Hello there.
 
 [02:18:07] Caller 40:  
-Hello. Hello. Yes, Art?
+Hello.
+
+[02:18:08] Art Bell:  
+Hello.
+
+[02:18:09] Caller 40:  
+Yes, Art?
 
 [02:18:10] Art Bell:  
-Yes, that's me. All right.
+Yes, that's me all right.
 
 [02:18:13] Caller 40:  
 All right. I'm a truck driver. I listen to your show every night. I hope the reception's decent here. Great show. Every time I listen to Ed Dames, I get worried about things, and then he starts talking talking about remote viewing, people on Mars and things on Mars, and I discount everything. But then this thing with the biological stuff and the deformed babies and what have you, it's really scary. had, I think, the right idea with the frogs too. That that that could possibly be that airborne. That this stuff got airborne, and it's doing that to them.
@@ -3030,10 +3042,10 @@ Yay, Mary!
 I'm the one who told you that my sister met Shannen Doherty and she uses Ralph Lauren sheets about a year ago. So, just wanted to say hello and I love your show and I found you by accident and you've kept me just in high spirits. Thank you so much.
 
 [02:27:13] Art Bell:  
-Ah, you bet. Take care. My sister met Shannen Doherty. Wild card line, you're on the air.
+Ah, you bet. Take care. My sister met Shannen Doherty. Wild card line, you're on the air. Hello.
 
 [02:27:24] Caller 44 (Nate):  
-Hello. Hello.
+Hello.
 
 [02:27:25] Art Bell:  
 Hi.

@@ -1040,7 +1040,7 @@ Internet and GPS, you know, satellites and stuff like that.
 Really good question.
 
 [01:58:19] Caller 6 (John):  
-Most of our defense and everything is reliant on that, and I don't understand what would happen with a pole shift. Is it like positive to negative as far as electronics are concerned, you know what I'm saying,
+'Cause, you know, most of our defense and everything is relying on that, and I don't understand what would happen with a pole shift. Is it like positive to negative as far as electronics are concerned, you know what I'm saying,
 
 [01:58:32] Nassim Haramein:  
 Right? It would have a very devastating effect on many of our devices. Already, the fact that the poles are drifting is, you know, running havoc with some of the navigation systems for airplanes. They have to readjust the coordinates for landing strips and so on because of the change.

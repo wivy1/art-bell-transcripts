@@ -1005,10 +1005,16 @@ Yes, I do. I don't have a problem with it.
 Oh God, that's abortion.
 
 [01:07:51] Caller 1:  
-Well, they didn't have any faces and they didn't walk around, so that kind of meets my criteria. But I just and I do agree with most everything. I don't hunt. My father was a hunter. I do. I do. I am an NRA member. I just wanted to say there's stereotypes about vegetarians that aren't necessarily true. We're not. We're not all nut cases that think you know animals are equal to humans?
+Well, they didn't have any faces and they didn't walk around, so that kind of meets my criteria. But I just and I do agree with most everything. I don't hunt. My father was a hunter. I do. I do. I am an NRA member. I just wanted to say there's stereotypes about vegetarians that aren't necessarily true. We're not. We're not all nut cases that think you know animals are equal to humans. Okay?
 
 [01:08:17] Don Zaidle:  
-Okay. Let me ask you a question real quick. Are you a vegetarian because you feel like it's a healthier diet, or are you a vegetarian because you just don't want to eat animals?
+Let me ask you a question real quick.
+
+[01:08:18] Caller 1:  
+Sure.
+
+[01:08:18] Don Zaidle:  
+Are you a vegetarian because you feel like it's a healthier diet, or are you a vegetarian because you just don't want to eat animals?
 
 [01:08:26] Caller 1:  
 It's actually it started out as an idealistic college student who didn't want to eat animals, and it's grown into a health consideration with still some of that same feeling existing. It just I don't sell it. I'm not a member of any group. I raise two teenage boys about to graduate high school. They've never had meat or fish their entire life. They're both workout in gyms and they're not like scrawny, pale faced people like you described earlier.
@@ -1733,16 +1739,22 @@ No,
 Because of the way I have lived all of my life, I've had more exposure to more types of dogs in more varied circumstances than most people ever encounter. Therefore, the circumstances under which a person might be bitten, I have found myself in them far more often than the average person does.
 
 [02:05:40] Art Bell:  
-Oh, that's a good answer. West of the Rockies, you're on the air with Don Zaidle.
+Oh, that's a good answer. West of the Rockies, you're on the air with Don Zaidle. Hi.
 
-[02:05:44] Caller 10 (Judy):  
-Hi. Hi. This is Judy in Mercedes.
+[02:05:45] Caller 10 (Judy):  
+Hi. This is Judy in Merced, California.
 
 [02:05:50] Art Bell:  
 Okay, Judy, you're going to have to kind of yell at us a little bit. Go ahead.
 
 [02:05:52] Caller 10 (Judy):  
-Oh, I'm going to have to yell a little bit. Outside, then. What I was wanting to ask him is, I'll give you real kind of brief synopsis of what happened, and then maybe you can kind of tell me whether I was like hallucinating. We lived in Missouri, and I had a horse, and it was a nice, you know, spring day. The birds were out, the flowers were to the, you know, everything was going and good, and me and my horse felt like running. So we just took off down this dirt road and having a good old time. Nobody around, didn't hear nothing. Comes flying around this corner, she slams on the brakes, and the next thing I know, there's a heifer down, and I'm not talking like a little 200-pound heifer. I'm talking like a 600-pound heifer here, and she's still steaming. The blood is, you know, just gushing out of her neck, and there's like eight dogs around her, and the leader dog, you know, the head of the pack or whatever you want to call him, there was standing right there at her head, and me and my horse is about maybe 8, 10 feet from him. And from what I had been told as a child, I knew better than to turn around and run, even though they had just brought down a kill because they were all on guard. So we kind of sidestepped by him, but I swear to God, and you can think I'm crazy if you want. This dog, he had gold eyes and he had the most intelligent look. It's like he was weighing the situation out, and he was-I swear-he was taking a, you know, sizing me up, figuring out whether it was worth the effort or not. They already had a kill. I didn't appear to be a threat, and he basically turned around and let me go. Is that normal?
+Oh, I'm going to have to yell?
+
+[02:05:53] Art Bell:  
+A little bit, yeah.
+
+[02:05:54] Caller 10 (Judy):  
+Step outside, then. What I was wanting to ask him is, I'll give you real kind of brief synopsis of what happened, and then maybe you can kind of tell me whether I was like hallucinating. We lived in Missouri, and I had a horse, and it was a nice, you know, spring day. The birds were out, the flowers were to the, you know, everything was going and good, and me and my horse felt like running. So we just took off down this dirt road and having a good old time. Nobody around, didn't hear nothing. Comes flying around this corner, she slams on the brakes, and the next thing I know, there's a heifer down, and I'm not talking like a little 200-pound heifer. I'm talking like a 600-pound heifer here, and she's still steaming. The blood is, you know, just gushing out of her neck, and there's like eight dogs around her, and the leader dog, you know, the head of the pack or whatever you want to call him, there was standing right there at her head, and me and my horse is about maybe 8, 10 feet from him. And from what I had been told as a child, I knew better than to turn around and run, even though they had just brought down a kill because they were all on guard. So we kind of sidestepped by him, but I swear to God, and you can think I'm crazy if you want. This dog, he had gold eyes and he had the most intelligent look. It's like he was weighing the situation out, and he was-I swear-he was taking a, you know, sizing me up, figuring out whether it was worth the effort or not. They already had a kill. I didn't appear to be a threat, and he basically turned around and let me go. Is that normal?
 
 [02:07:33] Don Zaidle:  
 Yeah, that's pretty much standard pack predator behavior. If you know, if you're not getting too close to their kill, or if there's no kill around, if you're not presenting a plausible predation opportunity, then yeah, that's that sounds like pretty well normal behavior.
@@ -1946,10 +1958,10 @@ Well, you know they'll tell little horror stories about people when they're cut 
 Oh God!
 
 [02:19:04] Art Bell:  
-But you know, but look, he's just-I'm no fruitivore. Fruit's fine. Let's have a little piece of it after we've had our steak. East of the Rockies, you're on the air with Don Zaidle.
+But you know, but look, he's just-I'm no fruitivore. Fruit's fine. Let's have a little piece of it after we've had our steak. East of the Rockies, you're on the air with Don Zaidle. Hi.
 
 [02:19:14] Caller 13 (Anna):  
-Hi. Hi. Thanks for having me on.
+Hi. Thanks for having me on.
 
 [02:19:16] Art Bell:  
 Sure.
@@ -2180,13 +2192,19 @@ He thought he was. And he was sizing you up, and he decided he made the decision
 I had the sense that he thought I was his female; that he was in charge around here.
 
 [02:30:16] Don Zaidle:  
-Can I ask you a very personal question without offending you?
+Can I ask you a very personal question-
+
+[02:30:19] Caller 14 (Catherine):  
+Oh, sure.
+
+[02:30:19] Don Zaidle:  
+Without being-without offending you?
 
 [02:30:21] Caller 14 (Catherine):  
 No, I wouldn't be offended. Go ahead.
 
 [02:30:23] Don Zaidle:  
-Were you? Was it that time of the month, being a chance?
+Were you? Was it that time of the month, by any chance?
 
 [02:30:26] Caller 14 (Catherine):  
 Yes, actually, I had thought of that.

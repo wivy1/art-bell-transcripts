@@ -431,7 +431,13 @@ Yeah, yeah, and like the glass box situations are usually during the presentatio
 And it was a black child?
 
 [00:39:17] Katharina Wilson:  
-It was a black child. Well, actually, he told me it was mine and Eric's baby, which that was what really got me because I, you know, we're both white, and I don't- I didn't- logically didn't know how we could have a black child. So I left the room and went walking through the ship to another room, and which is something I think Forrest Crawford found very interesting that you seem to get to walk around the ship, Katharina, and not everybody gets to do that. Did you know that? And I thought, well, no, I'm always walking around the ship because I always, you know, I'm always doing something I'm not supposed to be doing with them, and I usually leave the room or get irritated with them or something. And in this case, I got irritated and thought, well, they lost my baby.
+It was a black child. Well, actually, he told me it was mine and Eric's baby, which that was what really got me because I, you know, we're both white, and I don't- I didn't- logically didn't know how we could have a black child. So I left the room and went walking through the ship.
+
+[00:39:33] Art Bell:  
+Wow.
+
+[00:39:34] Katharina Wilson:  
+To another room, and which is something I think Forrest Crawford found very interesting that you seem to get to walk around the ship, Katharina, and not everybody gets to do that. Did you know that? And I thought, well, no, I'm always walking around the ship because I always, you know, I'm always doing something I'm not supposed to be doing with them, and I usually leave the room or get irritated with them or something. And in this case, I got irritated and thought, well, they lost my baby.
 
 [00:39:58] Art Bell:  
 Right.

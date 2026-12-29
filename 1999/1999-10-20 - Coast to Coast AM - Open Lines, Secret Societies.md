@@ -226,7 +226,13 @@ Well, yeah, you could be.
 Why? But you couldn't pay your dues.
 
 [00:30:34] Caller 2:  
-Well, that's not always true because for people we find a lot of masons who are older don't have the money to do that, and the lodge will go through and pay the dues for them, and that happens.
+Well, that's not always true because for people we find a lot of masons who are older don't have the money to do that, and the lodge will go through and pay the dues
+
+[00:30:46] Art Bell:  
+Oh.
+
+[00:30:47] Caller 2:  
+for them, and that happens quite often.
 
 [00:30:49] Art Bell:  
 Well, there are some out there who would think that's being done so, you know, they won't talk.
@@ -1832,10 +1838,10 @@ It's not the subject. It's open lines. Only on that one line is it.
 Okay. I got a question for you. When are you going to be coming to Phoenix, Arizona, for your new book signing?
 
 [01:28:22] Art Bell:  
-I am going to do only one book signing, only one for the new book, and it has got to go to the long promised New York City. Uh huh.
+I am going to do only one book signing, only one for the new book, and it has got to go to the long promised New York City.
 
-[01:28:34] Caller 12:  
-Really?
+[01:28:32] Caller 12:  
+Uh huh. Really?
 
 [01:28:34] Art Bell:  
 Yeah, really. I mean, I've been promising New York City now for, I mean, years. So, it's got to go to New York City.
@@ -1925,10 +1931,10 @@ A long time.
 Yeah.
 
 [01:29:55] Caller 13:  
-Back before you took your hiatus. Uh huh.
+Back before you took your hiatus.
 
-[01:29:58] Art Bell:  
-Okay. Well, I am now talking tonight about secret orders, secret societies, dragons, snakes, masons, Illuminati.
+[01:29:57] Art Bell:  
+Uh huh. Okay. Well, I am now talking tonight about secret orders, secret societies, dragons, snakes, masons, Illuminati.
 
 [01:30:08] Caller 13:  
 Let's go back to that guy that you talked to earlier. He's talking about Jesus Christ was, oh, how did he put it, part of the Illuminati.

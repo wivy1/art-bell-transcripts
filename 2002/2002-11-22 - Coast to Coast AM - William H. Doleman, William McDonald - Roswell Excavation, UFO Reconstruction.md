@@ -755,13 +755,19 @@ That's correct. They did come out and film me talking about it, and I found it w
 Right.
 
 [01:08:29] William H. Doleman:  
-When we first went out there, I'd say the at least by the second day, driving in every morning, we could see it from the road. Uh huh. It was about I don't know 150 yards from the road, and it was a little bit of a slash along the hillside. If you recall from the show, they showed some long shots of it, and you could see this linear feature going across the hillside.
+When we first went out there, I'd say the at least by the second day, driving in every morning, we could see it from the road.
+
+[01:08:38] Art Bell:  
+Uh-huh.
+
+[01:08:38] William H. Doleman:  
+It was about I don't know 150 yards from the road, and it was a little bit of a slash along the hillside. If you recall from the show, they showed some long shots of it, and you could see this linear feature going across the hillside.
 
 [01:08:52] Art Bell:  
-Yeah, it was a slash.
+Yeah, it was a slash. You're right.
 
 [01:08:54] William H. Doleman:  
-You're right. And it's the kind of thing that as archaeologists who go out and walk around the landscape looking for things. Our eyes are, we're just used to picking out subtle things that a lot of people would not notice, and nobody else had noticed it, and we kind of chuckled and chuckled about it. Finally, on the last day, as I was waiting for the backhoe to come in, he was moving real slow because he had it mounted on a big trailer and the old rutted ranch roads that he was going across made him go real slow.
+And it's the kind of thing that as archaeologists who go out and walk around the landscape looking for things. Our eyes are, we're just used to picking out subtle things that a lot of people would not notice, and nobody else had noticed it, and we kind of chuckled and chuckled about it. Finally, on the last day, as I was waiting for the backhoe to come in, he was moving real slow because he had it mounted on a big trailer and the old rutted ranch roads that he was going across made him go real slow.
 
 [01:09:24] Art Bell:  
 Sure.

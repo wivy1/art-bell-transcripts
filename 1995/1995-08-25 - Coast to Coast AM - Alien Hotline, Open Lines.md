@@ -1883,10 +1883,16 @@ You know what I think? I think that if a computer or the web, even or the intern
 Right,
 
 [01:30:52] Art Bell:  
-And took over, you've got to wonder: would it really do as a ruler a worse job or a better job than we're doing with ourselves? Right.
+And took over, you've got to wonder: would it really do as a ruler,
 
-[01:31:04] Caller 23 (Susan):  
-Yeah.
+[01:30:57] Caller 23 (Susan):  
+Mm-hmm.
+
+[01:30:58] Art Bell:  
+A worse job or a better job than we're doing with ourselves right now?
+
+[01:31:03] Caller 23 (Susan):  
+Right. Yeah.
 
 [01:31:05] Art Bell:  
 It might be a lot better.
@@ -2275,8 +2281,11 @@ It. It didn't land there, huh?
 [01:42:03] Art Bell:  
 Well, again, we've got to be careful about the use of the word "land."
 
+[01:42:06] Caller 25 (Kim):  
+Uh-huh. Uh-huh.
+
 [01:42:08] Art Bell:  
-Huh. Uh-huh. But that something may have hit in Canada.
+But that something may have hit in Canada.
 
 [01:42:11] Caller 25 (Kim):  
 Oh, okay.

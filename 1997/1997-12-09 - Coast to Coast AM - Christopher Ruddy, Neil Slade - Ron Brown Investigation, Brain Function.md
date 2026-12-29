@@ -1514,13 +1514,31 @@ Yes. Many times, what people do when they image is they click their now the amyg
 Uh huh.
 
 [01:44:54] Neil Slade:  
-There is a infinite number of positions. So you got to tickle the
+There is a infinite number of positions.
 
-[01:44:59] Art Bell:  
-Hell out of it.
+[01:44:58] Art Bell:  
+So you got to tickle the hell out of it.
 
 [01:45:00] Neil Slade:  
-Well, no, no, no, no, no. What I'm saying is, and it's like your thermostat on your wall. You can set it at 60 degrees, right? 61, 62, right? 70. All right. Now, let's say if we've got it down at 55, we're not sending any heat into our living room.
+Well, no, no, no, no, no.
+
+[01:45:01] Art Bell:  
+No?
+
+[01:45:01] Neil Slade:  
+What I'm saying is, and it's like your thermostat on your wall. You can set it at 60 degrees.
+
+[01:45:07] Art Bell:  
+Right.
+
+[01:45:07] Neil Slade:  
+61, 62.
+
+[01:45:09] Art Bell:  
+Right.
+
+[01:45:09] Neil Slade:  
+70. All right. Now, let's say if we've got it down at 55, we're not sending any heat into our living room.
 
 [01:45:18] Art Bell:  
 Gotcha.
@@ -1976,7 +1994,13 @@ Subjectively, people say when certain areas of their brain are stimulated, they 
 All right, back to the phone line. All right, I've got you. East of the Rockies, you're on the air with Neil Slade. Hello.
 
 [02:20:08] Caller 5:  
-Hey, all right, how you doing? All right. You know, on the déjà vu, that one caller from Massachusetts said that his explanation is one generally accepted by most neurologists. Art,
+Hey, Art, how you doing?
+
+[02:20:09] Art Bell:  
+All right.
+
+[02:20:11] Caller 5:  
+You know, on the déjà vu, that one caller from Massachusetts said that his explanation is one generally accepted by most neurologists. Art,
 
 [02:20:22] Art Bell:  
 That may well be. But if you buy the fact that we have some precognitive abilities, then the explanation that Neil Slade gave is absolutely elegant. In other words, we have in effect seen this in either a conscious or a slightly subconscious way. And so when in fact we do see it, we recognize it vaguely as something we are familiar with-the feeling of déjà vu.

@@ -1016,10 +1016,10 @@ Or you're attracted,
 Or you follow it.
 
 [01:09:25] Art Bell:  
-I understand. All right. Well, let's move on the first-time caller line. You're on the air with Lori Toye.
+I understand. All right. Well, let's move on the first-time caller line. You're on the air with Lori Toye. Hi.
 
 [01:09:32] Caller 6:  
-Hi. Hi. How you doing?
+Hi. How you doing?
 
 [01:09:33] Art Bell:  
 Okay, sir. Where are you?

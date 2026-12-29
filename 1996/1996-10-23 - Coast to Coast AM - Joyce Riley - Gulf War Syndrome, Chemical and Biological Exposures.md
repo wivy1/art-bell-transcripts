@@ -368,7 +368,7 @@ It absolutely is. Good morning, my guest is Joyce Riley. She is a registered nur
 I, at this point, of everything that I have said to you thus far tonight, I am 100% sure of what I have said. The sad part is, literally, Art, every morning I wake up, I pray to God that what I know is not true. But I have studied it, I have learned it, and I have probably talked to over 500 very sick and dying Gulf War veterans. There's no doubt in my mind this is true. Whether America wants to admit to it or not, or whether the Pentagon wants to admit to it or not, is not going to make it any less significant. The truth is the truth. You know, there can be a million lies. There is only one truth, and the fact that the Pentagon has been coming out on a daily basis, altering and changing their facts and figures, is only more evidence of what we know has been happening.
 
 [00:41:46] Art Bell:  
-Well, the world saw what Saddam Hussein did to the Kurds. He gasped. We saw the bodies. It was a big, big story, and then it just sort of went away. But to me, that clearly demonstrates capability and intent and intent and willingness to use those kinds of weapons. I mean, obviously he did it. He would do it again. He was facing the big war, so I always thought he would have used those weapons, and I was surprised at the time that a lot of what came down in Israel, a lot of what came down over the heads of RGI's, didn't. We didn't get any news of biologicals or chemicals, not at all. Not when the war was going on.
+Well, the world saw what Saddam Hussein did to the Kurds. He gassed them. We saw the bodies. It was a big, big story, and then it just sort of went away. But to me, that clearly demonstrates capability and intent and intent and willingness to use those kinds of weapons. I mean, obviously he did it. He would do it again. He was facing the big war, so I always thought he would have used those weapons, and I was surprised at the time that a lot of what came down in Israel, a lot of what came down over the heads of our GIs, didn't. We didn't get any news of biologicals or chemicals, none at all. Not when the war was going on.
 
 [00:42:26] Joyce Riley:  
 No, we didn't. And you know, the sad part is that there has been evidence since 1991 that chemicals were used back into February. I have you in, or I have. I'm sorry, documents that are the NBC logs. Now, I want to go back to focus on these NBC logs because they are so critical.
@@ -443,7 +443,7 @@ They literally-
 Really?
 
 [00:48:45] Joyce Riley:  
-put that in a letter. This is the tragedy: is these men have been brought back here and told the following. You have PTSD, post-traumatic stress disorder. You must have had a cocaine problem, which many of these troops absolutely were staunch about the fact they don't even drink and don't even smoke. That because they were bleeding, and here again we have hemorrhagic disorders. The
+put that in a letter. This is the tragedy: is these men have been brought back here and told the following. You have PTSD, post-traumatic stress disorder. You must have had a cocaine problem, which many of these troops absolutely were staunch about the fact they don't even drink and don't even smoke. That because they were bleeding, and here again we have hemorrhagic disorders. The bleeding that-
 
 [00:49:09] Art Bell:  
 Military, the military is tested for drugs.
@@ -1012,8 +1012,11 @@ Yes.
 [01:25:20] Caller 5 (Fred):  
 I worked for MACSOG, Military Assistance Command, Special Operations Group, as a gunship pilot,
 
-[01:25:29] Caller 5 (Fred):  
-And. not generally recognized that we were going into Laos and Cambodia, which we were doing,
+[01:25:29] Art Bell:  
+Mm-hmm.
+
+[01:25:30] Caller 5 (Fred):  
+and when it was not generally recognized that we were going into Laos and Cambodia, which we were doing,
 
 [01:25:38] Art Bell:  
 Yes,
@@ -1202,13 +1205,16 @@ Yeah, we had those. What they did was they told us that the fact that the Iraqis
 Oh my.
 
 [01:38:04] Caller 8 (Peter):  
-Yeah, good cover, huh? Well, anyways, they told us we were supposed to be getting a series of three shots. We only got two for some odd reason, and we were also told that you know we would be going into an area that could possibly be infected with anthrax, but the shots were voluntary. You know, they were armed people, but you know, nobody in my unit refused. Another thing I wanted to ask Joyce is here is an odd thing. I've got some good buddies who came down with some really severe symptoms of this. I was in the same place at the same time. Like I said, I spent a month in Kuwait. Was all over the country, and I was in Riyadh and Dharan for Scud missile attacks. And I'm other than some mild flu symptoms that last couple months. I'm pretty much asymptomatic, and wonder if she's run across that. Now another thing I'm wondering too
+Yeah, good cover, huh? Well, anyways, they told us we were supposed to be getting a series of three shots. We only got two for some odd reason, and we were also told that you know we would be going into an area that could possibly be infected with anthrax, but the shots were voluntary. You know, they were armed people, but you know, nobody in my unit refused. Another thing I wanted to ask Joyce is here is an odd thing. I've got some good buddies who came down with some really severe symptoms of this. I was in the same place at the same time. Like I said, I spent a month in Kuwait. Was all over the country, and I was in Riyadh and Dharan for Scud missile attacks. And I'm other than some mild flu symptoms that last couple months. I'm pretty much asymptomatic, and wonder if she's run across that. Now another thing I'm wondering too, are there any-
 
 [01:39:00] Art Bell:  
-Will hold it. One thing at a time. Okay,
+Well, one- hold it. One thing at a time.
 
-[01:39:02] Caller 8 (Peter):  
-Joyce.
+[01:39:01] Caller 8 (Peter):  
+Okay.
+
+[01:39:02] Art Bell:  
+Joyce?
 
 [01:39:03] Joyce Riley:  
 Yes, I have, and probably, and you know, we have to realize that people have different immune systems, and we're different, and we're exposed to probably different types of things at different times. Also, if you ever received any course of antibiotics for the flu or whatever from '91 on, that may have helped you. So, I really can't answer, and I don't know. Just thank God, not everybody is ill with this disease, but unfortunately. And by the way, which unit were you attached to?

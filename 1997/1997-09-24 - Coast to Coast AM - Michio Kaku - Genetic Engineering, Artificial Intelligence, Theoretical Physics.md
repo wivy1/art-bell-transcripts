@@ -1076,7 +1076,13 @@ Okay, let me say this: the pyramids have fascinated physicists. Walter Alvarez, 
 Yes,
 
 [01:48:46] Michio Kaku:  
-And detected cosmic rays because if there are hidden chambers in a certain direction. They're going to be more cosmic rays because, of course, it's air, not solid limestone, right? And so, by looking at the fact that cosmic rays came in at different angles at different intensities, he could figure out where all the hidden chambers were. Okay, and by putting several of these spark chambers, he was able to triangulate all the hidden chambers of the pyramids. Unfortunately, he did not find any new ones. He wanted to find a new chamber that would maybe be called the Alvarez chamber, right?
+And detected cosmic rays because if there are hidden chambers in a certain direction. They're going to be more cosmic rays because, of course, it's air, not solid limestone, right?
+
+[01:48:57] Art Bell:  
+Mm-hmm.
+
+[01:48:58] Michio Kaku:  
+And so, by looking at the fact that cosmic rays came in at different angles at different intensities, he could figure out where all the hidden chambers were. Okay, and by putting several of these spark chambers, he was able to triangulate all the hidden chambers of the pyramids. Unfortunately, he did not find any new ones. He wanted to find a new chamber that would maybe be called the Alvarez chamber, right?
 
 [01:49:19] Art Bell:  
 Yes,
@@ -1403,7 +1409,7 @@ Oh, you can get a tester kit of the aurora. So, but the question is, how much fu
 Well, there's always speculation, right? Stealth technology dominated the black box stuff. I mean, the black work stuff for 20 years. However, the new stuff is stuff with electronic warfare. You know, laser beams that can blind an enemy.
 
 [02:07:59] Art Bell:  
-Oh, in fact, better than that, I believe the Defense Department just requested permission to blast a satellite out of orbit.
+Oh, as a matter of fact, better than that, I believe the Defense Department just requested permission to blast a satellite out of orbit.
 
 [02:08:07] Michio Kaku:  
 That's right. The MIRACL laser. It's an $800 million laser that'll blast a $30 million communication satellite right out of the sky. That of course was hush-hush for a long time. The fact that we have super lasers that can conceivably knock out satellites out of the sky. Now of course there's a drawback to that because who? What country is most dependent on satellites?
@@ -2036,7 +2042,13 @@ Kind of, sort of, but I wouldn't want to give it away for you because it was a v
 Okay.
 
 [02:44:02] Caller 8 (Mark):  
-But in line with that, there was also this Japanese manga artist Yukinobu Hoshino, book called 2001 Nights, and his theory about it was creating a controlled antimatter-matter reaction, right? Create a micro black hole and then they encase it in a permanently generating permanently generated magnetic field,
+But in line with that, there was also this Japanese manga artist Yukinobu Hoshino, book called 2001 Nights.
+
+[02:44:13] Michio Kaku:  
+Mm-hmm.
+
+[02:44:13] Caller 8 (Mark):  
+And his theory about it was creating a controlled antimatter-matter reaction, right? Create a micro black hole and then they encase it in a permanently generating permanently generated magnetic field,
 
 [02:44:28] Michio Kaku:  
 Right.

@@ -4837,10 +4837,7 @@ Thank you.
 Thank you.
 
 [03:01:36] Art Bell:  
-Good night. That's something. But a goat that moos-that would be really disconcerting to be around a goat and have it moo at you. But I guess it could happen if the goat was raised by cows; it might learn that sound. It might think that that was the normal sound for it to make. I guess that could happen. Wow. Oh, west of the Rockies, you're on the air.
-
-[03:02:06] Art Bell:  
-Hi.
+Good night. That's something. But a goat that moos-that would be really disconcerting to be around a goat and have it moo at you. But I guess it could happen if the goat was raised by cows; it might learn that sound. It might think that that was the normal sound for it to make. I guess that could happen. Wow. Oh, west of the Rockies, you're on the air. Hi.
 
 [03:02:07] Caller 91 (Robert):  
 Hi, Art.

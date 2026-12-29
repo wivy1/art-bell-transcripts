@@ -1750,7 +1750,13 @@ All right, my dear. Thank you very much for the call and hang loose in Redding. 
 There are some things just too good not to take advantage of. Wildcard line, you're on the air. Hello.
 
 [01:28:15] Caller 26 (Tony):  
-Hey, Art. How you doing? I'm doing. That genetically submutated human star being abandoned for being nonusable to the ETS, at least as far as I've been told. Tony from Las Vegas.
+Hey, Art. How you doing?
+
+[01:28:16] Art Bell:  
+I'm doing.
+
+[01:28:16] Caller 26 (Tony):  
+This is that genetically submutated human star being abandoned for being nonusable to the ETS, at least as far as I've been told. Tony from Las Vegas.
 
 [01:28:25] Art Bell:  
 Well, I'd have said that to you, Tony, if you'd just asked.
@@ -1861,7 +1867,7 @@ Hello.
 Hello.
 
 [01:31:28] Caller 27 (Dennis):  
-This is Echo.
+This is Art Bell?
 
 [01:31:29] Art Bell:  
 Yes, it is. Turn your radio off, please.

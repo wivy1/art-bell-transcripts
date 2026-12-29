@@ -1530,7 +1530,13 @@ Yes. Well, I was just kind of like talking about the gentleman before. I really 
 And we don't have an
 
 [02:00:30] Caller 14 (Mark):  
-Economy and then who's going to give us a seed?
+Economy and then
+
+[02:00:30] Art Bell:  
+Yeah.
+
+[02:00:31] Caller 14 (Mark):  
+Who's going to give us the seeds?
 
 [02:00:32] Art Bell:  
 I know.
@@ -1881,10 +1887,22 @@ CBS.
 Yeah.
 
 [02:25:02] Art Bell:  
-Why? Oh, the Eye. Oh my God, the
+Why?
 
-[02:25:05] Caller 20 (Eric):  
-Eye. Yeah, that creepy eye, as David Letterman used to call it.
+[02:25:03] Caller 20 (Eric):  
+Yeah.
+
+[02:25:03] Art Bell:  
+Oh, the Eye.
+
+[02:25:04] Caller 20 (Eric):  
+Yeah.
+
+[02:25:05] Art Bell:  
+Oh my God, the Eye.
+
+[02:25:06] Caller 20 (Eric):  
+Yeah, that creepy eye, as David Letterman used to call it.
 
 [02:25:09] Art Bell:  
 The creepy eye. You're absolutely right. Why? Why are they bothering me when they could be bothering CBS?

@@ -1220,10 +1220,10 @@ All right. I want to ask my audience something, John. I'd like to give some of t
 That sounds great. You know, Bob has taken so much flack from the public that you know he's just he's real gun shy. So I'm not sure whether he'll call in, but it would sure be nice.
 
 [01:51:12] Art Bell:  
-Well, perhaps not, but it's legitimate discussion we're having, and I would hope he would decide to do so. All right, let's see what we've got on the first-time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear.
+Well, perhaps not, but it's legitimate discussion we're having, and I would hope he would decide to do so. All right, let's see what we've got on the first-time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear. Hi.
 
 [01:51:25] Caller 12:  
-Hi. Hi.
+Hi.
 
 [01:51:26] Art Bell:  
 Hi there. Would you turn your radio off, please?
@@ -2738,11 +2738,9 @@ Can anybody really explain it? That actually is a very good question. What the h
 Well, I, not being a physicist, I don't know, but according to Bob, there's two forms of gravity: gravity A and gravity B. Gravity A is the small atomic force, and gravity B is the large force, like the Earth and the planets in orbit around the of the sun.
 
 [03:33:13] Art Bell:  
-All right, very good. Let's see, first-time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear.
+All right, very good. Let's see, first-time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear. Hello.
 
 [03:33:20] Caller 30:  
-Hello.
-
 Hello.
 
 [03:33:22] Art Bell:  

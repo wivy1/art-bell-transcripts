@@ -1603,13 +1603,19 @@ Right.
 What do you think?
 
 [01:46:19] Howard Bloom:  
-Well, I have been tremendously concerned about this ever since Paul educated me on the energy from space alternative. Very concerned about it. I've said, what if a bird flies through it? What if a plane flies through it? What if a pebble hits this giant solar array? It just tilts it off axis.
+Well, I have been tremendously concerned about this ever since Paul educated me on the energy from space alternative. Very concerned about it. I've said, what if a bird flies through it? What if a plane flies through it? What if a pebble hits this giant solar array?
+
+[01:46:38] Art Bell:  
+What if the satellite-
+
+[01:46:38] Howard Bloom:  
+It just tilts it off axis.
 
 [01:46:39] Art Bell:  
 What if the satellite drifts?
 
 [01:46:41] Howard Bloom:  
-Yeah, any of -
+Yeah, any of these things.
 
 [01:46:42] Art Bell:  
 That was Sunstroke. It drifted and began frying everything in its path.

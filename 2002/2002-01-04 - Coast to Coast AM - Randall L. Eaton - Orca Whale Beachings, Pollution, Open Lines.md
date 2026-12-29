@@ -70,10 +70,22 @@ Of course, a couple of questions. One, when a whale hits the beach, surfaces on 
 Well, it depends on the species. The really larger species are going to live less time because the weight of their body is going to smash their internal organs. The longer they're out of water, so it's a matter of the animal. The orcas are fairly well built to withstand being out of water for a fairly long period of time.
 
 [00:08:09] Art Bell:  
-So, how long then does it take an orca to die?
+So, how long then does it take an orca to die, probably?
 
-[00:08:11] Randall L. Eaton:  
-Probably. Possibly as much as a day, yeah, just from the weight of its own body, eventually killing it. Maybe less, but that's a pretty long period compared to say a great baleen whale, which probably can't stand being out of water for more than a few hours.
+[00:08:12] Randall L. Eaton:  
+Possibly as much as a day.
+
+[00:08:18] Art Bell:  
+A day.
+
+[00:08:19] Randall L. Eaton:  
+Yeah.
+
+[00:08:19] Art Bell:  
+Wow.
+
+[00:08:20] Randall L. Eaton:  
+Just from the weight of its own body, eventually killing it. Maybe less, but that's a pretty long period compared to say a great baleen whale, which probably can't stand being out of water for more than a few hours.
 
 [00:08:33] Art Bell:  
 Oh, that's amazing! A day to die. Yeah, wow, wow. Okay, so when they arrived there, doctor, was the female already dead or still?
@@ -280,7 +292,13 @@ Right.
 I was left all alone there finally after all the news people and the sheriff's deputies and the National Marine Fisheries people were coming and going constantly. These two orcas swam straight around right by me, right next to the rock I was on. They rolled onto their sides very slowly, one after the other. They looked at me with their eyes above water, right into my eye, and at a distance of about 7 feet, I got this telepathic message, and it was this: "We know what you're doing, and it's okay." That was all there was to it, and but I was shocked. I fell over backwards, and it changed my life.
 
 [00:34:18] Art Bell:  
-How sure are you that what you received really came from these whales? Really, just wasn't some sort of I don't know, yeah, manufactured something or another in your own brain.
+How sure are you that what you received really came from these whales? Really, just wasn't some sort of, I don't know,
+
+[00:34:29] Randall L. Eaton:  
+Yeah, well-
+
+[00:34:29] Art Bell:  
+Manufactured something or another in your own brain.
 
 [00:34:32] Randall L. Eaton:  
 Well, all I can tell you is that I have total conviction about the experience. That I'd never taken acid up to that point in my life. I'd never even read a John Lilly book, and so on and so forth. I mean, I was pretty straight nosed about my science, and I was there simply collecting data. But that event turned my life around, and it wasn't long after that actually that I went to the Victoria Aquarium where Haida was, because I was just so excited about orca whales at that point. I wanted to learn everything I could about them.
@@ -1153,9 +1171,21 @@ Well, yeah, I know. You're comfortable, and that's fine. You know what the truth
 Yes. Yes. Would like to have a comment? Is this Art?
 
 [01:36:30] Art Bell:  
-It is. Yes. Turn your radio off. Yes. Yes. Extinguish it in totality. All right.
+It is. Yes. Turn your radio off.
 
-[01:36:35] Caller 13:  
+[01:36:32] Caller 13:  
+Yes, yes.
+
+[01:36:33] Art Bell:  
+Yes. Extinguish it in totality.
+
+[01:36:37] Caller 13:  
+Yes.
+
+[01:36:39] Art Bell:  
+All right.
+
+[01:36:39] Caller 13:  
 Okay. If I may, I'd like to read a statement I have prepared.
 
 [01:36:43] Art Bell:  
@@ -1165,7 +1195,13 @@ No, I don't let people read prepared statements.
 Oh, okay. Well, let me disagree with the use of stem cells anyway.
 
 [01:36:52] Art Bell:  
-Oh, you can do that. Hold on, hold on, hold on. All right. Mm hmm. Good. We have a break. Hey, I've got my fast blast back. Cool, Jordan in Evansville, Indiana blasts me. Art, if I were the devil, I'd kill all the whales. Ha ha ha. That was the totality of his fast blast. He'd kill all the whales. Mm, Jordan. I love that web address, Guns and Stuff. Guns and Stuff. And I also like some of these fast blasts. Now Tambre, T-A-M-B-R-E in San Francisco. I like the way they end these one sentence blasts they send me. It says, if I were Satan, I'd just kick back on a beach sipping pina coladas because people do a good enough job of being evil all on their own. He he. He he. West of the Rockies, you're on the air. Hello. Hello. Hello. We have a designed pregnant pause tonight. Every time I try and answer the phone, I don't know what it is.
+Oh, you can do that. Hold on, hold on, hold on. All right?
+
+[01:36:56] Caller 13:  
+Mm-hmm.
+
+[01:36:57] Art Bell:  
+Good. We have a break. Hey, I've got my fast blast back. Cool, Jordan in Evansville, Indiana blasts me. Art, if I were the devil, I'd kill all the whales. Ha ha ha. That was the totality of his fast blast. He'd kill all the whales. Mm, Jordan. I love that web address, Guns and Stuff. Guns and Stuff. And I also like some of these fast blasts. Now Tambre, T-A-M-B-R-E in San Francisco. I like the way they end these one sentence blasts they send me. It says, if I were Satan, I'd just kick back on a beach sipping pina coladas because people do a good enough job of being evil all on their own. He he. He he. West of the Rockies, you're on the air. Hello. Hello. Hello. We have a designed pregnant pause tonight. Every time I try and answer the phone, I don't know what it is.
 
 [01:38:14] Caller 14 (Yvonne):  
 Okay, this Yvonne from Tucson.

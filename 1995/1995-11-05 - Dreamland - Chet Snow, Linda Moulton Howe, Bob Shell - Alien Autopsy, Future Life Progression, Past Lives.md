@@ -839,7 +839,7 @@ Yes, and Doctor Snow, if I may ask you, you spoke about the benefit of meditatio
 All right, in about a minute, because that's all we've got.
 
 [01:10:55] Chet Snow:  
-Okay, persistence and consistency is - are the keys to making something successful in meditation. Obviously, having a high spiritual purpose. The mantra technique of the Maharishi is a very good one. I personally work with deep breathing and color visualization using the chakras or the center points. I call it transformational journeys, and I have an audio tape that does all of that that you can get through my PO box. There are many different ways to go in this, but persistency and consistency. In other words, find the method that works for you and be persistent in making it happen. That's the key to meditation.
+Okay, persistency and consistency is - are the keys to making something successful in meditation. Obviously, having a high spiritual purpose. The mantra technique of the Maharishi is a very good one. I personally work with deep breathing and color visualization using the chakras or the center points. I call it transformational journeys, and I have an audio tape that does all of that that you can get through my PO box. There are many different ways to go in this, but persistency and consistency. In other words, find the method that works for you and be persistent in making it happen. That's the key to meditation.
 
 [01:11:36] Art Bell:  
 And the benefits from it.

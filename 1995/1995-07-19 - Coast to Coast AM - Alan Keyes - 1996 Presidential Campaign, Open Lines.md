@@ -158,7 +158,10 @@ All right. One. One final category: the toughest of all, perhaps, the life of th
 Well, see, the life of the mother exception isn't tough at all for me because, in principle, that's the one exception that has to be made because, according to our doctrine of liberty, we have an unalienable right to life. That word "unalienable" means that it cannot be surrendered under any circumstances whatsoever, and so we cannot coerce the mother into doing something that, according to our doctrine of freedom, she has no right to do.
 
 [00:13:38] Art Bell:  
-How do you delineate her right to life?
+How do you delineate-
+
+[00:13:38] Alan Keyes:  
+Which is to give up her right to life.
 
 [00:13:40] Art Bell:  
 Yes, but how do you delineate? There are two lives, as you have defined them.

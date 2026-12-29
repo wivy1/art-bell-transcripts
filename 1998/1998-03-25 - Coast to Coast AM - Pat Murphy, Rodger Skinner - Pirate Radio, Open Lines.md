@@ -938,10 +938,16 @@ Hello, Art. This is Sluggo from Richmond, California.
 Sluggo.
 
 [00:46:37] Caller 7 (Sluggo):  
-Yes, Sluggo.
+Yes.
+
+[00:46:37] Art Bell:  
+Sluggo?
+
+[00:46:38] Caller 7 (Sluggo):  
+Sluggo.
 
 [00:46:39] Art Bell:  
-Sluggo. That's an interesting name.
+That's an interesting name.
 
 [00:46:42] Caller 7 (Sluggo):  
 Yes, and I just wanted to-I don't know if you'd heard this. I just wanted to pass on the information that I heard on KGO radio Wednesday afternoon.
@@ -1327,10 +1333,10 @@ And I'm going to try and find it for you. All right,
 [01:01:33] Art Bell:  
 All right. Take care. I know certainly Ed Dames made that prediction, and it came true. Say what you will, and much is said, of course, about Ed Dames, but many of his predictions have come true. Some haven't. Some have yet to manifest if they're going to. And let's see, is there really? Are there really any that? I'm not sure I could say there are any that absolutely have not occurred. But I know there are quite a few that have. And the jet stream was definitely one of them. Mutations of frogs and fish - that was definitely one of them. Another one of them. Very seriously difficult predictions to make that came true.
 
-East of the Rockies, you're on the air.
+East of the Rockies, you're on the air. Hi.
 
 [01:02:24] Caller 12 (Ken):  
-Hi. Hi, Art. I this Ken from Florida.
+Hi, Art. I- this Ken from Florida.
 
 [01:02:28] Art Bell:  
 Yes, sir.
@@ -1360,7 +1366,7 @@ The point is that the very act that the FCC is operating under only allows them 
 I know.
 
 [01:03:07] Caller 12 (Ken):  
-And it's time that we got our fingers out of our butts and stop the national government from doing all the illegal things. Just a real simple example, and I'm not arguing that we shouldn't debate by the concepts therein.
+And it's time that we got our fingers out of our butts and stop the national government from doing all the illegal things. Just a real simple example, and I'm not arguing that we shouldn't abide by the concepts therein.
 
 [01:03:23] Art Bell:  
 Well, okay, let me stop you. Are you arguing that the Communications Act of 1934 is unconstitutional?

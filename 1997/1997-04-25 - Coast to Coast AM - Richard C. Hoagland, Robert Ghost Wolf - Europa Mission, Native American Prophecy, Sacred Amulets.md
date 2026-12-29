@@ -1816,7 +1816,7 @@ As there, I don't know of anything that has happened to that extent.
 Do you think that might be a good idea?
 
 [03:41:03] Robert Ghost Wolf:  
-I think if it was done in the right manner, it would be the right idea. You know, it's like talking about depression in people. You know, frequencies are one thing. That's a left brain perception. Right brain perception is as we lose our ability to dream and have hope, we then develop a frequency of self-deceitism. We start losing our belief systems. And when we talked earlier also about the energies and frequencies about medicine people here, as well as medicine people in China going and looking at buildings, to go into an ancient site like that, you would have to find out if it was for the best interest and the highest interest, not to just decide I'm going to take my backhoe and dig into this and find out what's going to happen. From the Native American aspect, I'd like to give a warning that you have to be careful when you open up old things because there are things there that were put to sleep for a reason. Yes.
+I think if it was done in the right manner, it would be the right idea. You know, it's like talking about depression in people. You know, frequencies are one thing. That's a left brain perception. Right brain perception is as we lose our ability to dream and have hope, we then develop a frequency of self-defeatism. We start losing our belief systems. And when we talked earlier also about the energies and frequencies about medicine people here, as well as medicine people in China going and looking at buildings, to go into an ancient site like that, you would have to find out if it was for the best interest and the highest interest, not to just decide I'm going to take my backhoe and dig into this and find out what's going to happen. From the Native American aspect, I'd like to give a warning that you have to be careful when you open up old things because there are things there that were put to sleep for a reason. Yes.
 
 [03:42:02] Art Bell:  
 And by the way, thank you, caller. Things that were put to sleep for a reason. That's yeah, I like that answer. We now have a full link to Robert Ghost Wolf's Sacred Amulets site. So you will see there the sacred amulets and much more. Correct.
@@ -1884,7 +1884,13 @@ And and what that would indicate is that they came from a time previous to when 
 Or they came from somewhere else.
 
 [03:44:47] Robert Ghost Wolf:  
-They could have come from someplace else. They could have been imported from another dimension. That's not hocas pocas. I've seen that happen. Relating to your caves. What would cause that kind of patina is that there is that kind of patina on the petroglyphs, which also reflect to the amulets. It's almost a half inch thick, and it radiates out from a central point. And it is like glass. It is literally like like the patina on fine pottery. And what would cause something like that in a cave? There's only literally one thing that could cause that. That would be tremendous heat in excess of 2,000 degrees. So what you're talking about is possible.
+They could have come from someplace else. They could have been apported from another dimension.
+
+[03:44:52] Caller 11 (Tootie):  
+Mm-hmm.
+
+[03:44:53] Robert Ghost Wolf:  
+That's not hocus pocus. I've seen that happen. Relating to your caves. What would cause that kind of patina is that there is that kind of patina on the petroglyphs, which also reflect to the amulets. It's almost a half inch thick, and it radiates out from a central point. And it is like glass. It is literally like like the patina on fine pottery. And what would cause something like that in a cave? There's only literally one thing that could cause that. That would be tremendous heat in excess of 2,000 degrees. So what you're talking about is possible.
 
 [03:45:34] Art Bell:  
 Oh, I think we just lost the connection. Obviously, actually that time you heard it happen. There you go. Hear that? That's what it turned out to. So we lost the connection to Robert Ghost Wolf, and you heard it deteriorate before your very ears. These things occur sometimes more frequently than not. That you could actually hear that connection literally rip open. So we will re-establish communication.

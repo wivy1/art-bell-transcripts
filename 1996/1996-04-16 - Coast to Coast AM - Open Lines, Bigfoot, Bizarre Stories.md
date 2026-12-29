@@ -3006,10 +3006,7 @@ Appreciate the call.
 Have a good night.
 
 [02:53:44] Art Bell:  
-You too. West of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. East of the Rockies, you're on the air.
-
-[02:53:53] Art Bell:  
-Hi.
+You too. West of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. East of the Rockies, you're on the air. Hi.
 
 [02:53:54] Caller 45 (Lucky):  
 Hi. This is Lucky.

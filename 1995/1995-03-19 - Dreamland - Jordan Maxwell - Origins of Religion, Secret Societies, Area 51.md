@@ -404,7 +404,13 @@ And that secrets then were imparted that the Masons or Masonry today retains?
 Yes, yes, and I think that that is quite true. And even the architecture today, which is used, architects will tell you that there is, you know, going back to the Middle Ages, there were the trades, the architectural trades, and they were called Masonic orders, and from that we get our modern-day unions and the idea of protecting the crafts. They call it craft masonry. We have something called statecraft.
 
 [00:39:39] Art Bell:  
-There is a new hotel in Las Vegas that is definitely a pyramid. I wonder if the Masons had anything to do with that.
+There is a new hotel in Las Vegas that is definitely a pyramid.
+
+[00:39:44] Jordan Maxwell:  
+Yes.
+
+[00:39:44] Art Bell:  
+I wonder if the Masons had anything to do with that.
 
 [00:39:46] Jordan Maxwell:  
 Well, I shouldn't be a bit surprised.
@@ -670,13 +676,13 @@ All right. Very quickly, east of the Rockies, you're on the air with Jordan Maxw
 Hi. My name is Randy. I'm calling from Chandler.
 
 [00:57:39] Art Bell:  
-Chandler?
+Chandler, Arizona?
 
 [00:57:39] Caller 5 (Randy):  
-Arizona. Uh huh.
+Arizona.
 
-[00:57:42] Art Bell:  
-Oh, wait a minute. You're- you're not east of the Rockies, are you?
+[00:57:40] Art Bell:  
+Uh-huh. Oh, wait a minute. You're- you're not east of the Rockies, are you?
 
 [00:57:44] Caller 5 (Randy):  
 No. I bet you I called the wrong one, didn't I?

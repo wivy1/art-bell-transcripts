@@ -1438,10 +1438,10 @@ Yes, and I would always say agree with your- listen to your doctor. I would neve
 All right, but but Lindsey, yeah, let me lay it out on the table here. You say always listen to your dentist, always listen to your doctor, and it sounds to me like that's one of those things that you feel like you've got to say, and that if I really caught you in private and you and I were sitting around having a beer or something, you'd tell me doctors are full of absolute crap and you shouldn't listen to anything they say at all. Now, am I right or wrong?
 
 [01:56:11] Lindsey Williams:  
-You're right. Right, really, I- that of statement would could be construed a lot of ways negatively. I would say this: listen to your doctor; he knows your system. But at the same time, go find an alternative method of doing it. And
+You're right. Right, really, I- that of statement would could be construed a lot of ways negatively. I would say this: listen to your doctor; he knows your system. But at the same time, go find an alternative method of doing it. And they are out there.
 
 [01:56:29] Art Bell:  
-They are out there. All right. I just wanted to drag that from you on the toll-free line. You're on the air with Lindsey Williams. Hello. Well, no, you're not. Wild card line. You're on the air with Lindsey Williams. Good morning.
+All right. All right. I just wanted to drag that from you on the toll-free line. You're on the air with Lindsey Williams. Hello. Well, no, you're not. Wild card line. You're on the air with Lindsey Williams. Good morning.
 
 [01:56:41] Caller 13:  
 Hi, Mr. Williams. I was wondering, do you remember what happened to the Indians in the 18th and 19th centuries?
