@@ -104,13 +104,19 @@ Yes, I'm here. If you're talking to me, I called you.
 Yes, I'm talking to you.
 
 [00:21:39] Caller 2 (Marina):  
-Yes, Art. This is Marina here in town. In
+Yes, Art. This is Marina here in town.
 
 [00:21:42] Art Bell:  
-You mean in Pahrump?
+In- you mean in Pahrump?
 
 [00:21:44] Caller 2 (Marina):  
-Yes, in Pahrump? Listening.
+Yes. Yes, sir.
+
+[00:21:45] Art Bell:  
+In Pahrump! Listening-
+
+[00:21:46] Caller 2 (Marina):  
+And I-
 
 [00:21:47] Art Bell:  
 Listening to what?
@@ -377,10 +383,10 @@ No, it's not going to be that. But I'm going to do something rather radical. I'l
 Anyway, I have a question. What do you think it would take for society to collapse? Like like if terrorists started like picking off people in small little towns, you think that would do it, or
 
 [00:30:42] Art Bell:  
-No? It's
+No.
 
 [00:30:42] Caller 6 (Joey):  
-Gonna have to be something major.
+It's gonna have to be something major?
 
 [00:30:43] Art Bell:  
 No, that would not do it. What would do it though, and could do it, would be really the smallest thing in a way. For example, a dirty bomb. People say that's not small. In a lot of ways, it is small, sir. A dirty bomb is just radioactivity packed with, you know, explosive to scatter it around, and it really wouldn't kill very many people at all. But the resulting panic from that happening would kill a whole bunch of people. So it would depend. Terrorists could do things. You know, our economy is rather precarious, as was proven by nine eleven. Of course, it did recover, so you could argue it's robust in another way. But anything that would crash the economy, I think, would do the trick.
@@ -935,10 +941,10 @@ Sue, do you corroborate that? Would your impression be that it was a craft that 
 It was absolutely a craft and something solid because we were- it was right over us and we were looking up. And our two boys, my two younger children that were out there, were actually laying on their backs in the yard and just watching it. And we were just watching it, and it was so close. I mean, they were waving, boys. Now it was dark outside, but they were waving. It was so close, like maybe somebody up there can see us.
 
 [00:55:59] Art Bell:  
-Holy mackerel! Yeah,
+Holy mackerel! That's close.
 
 [00:56:00] Sue Watson:  
-It was that. It was phenomenal. And then we're just. It was huge. I can't even imagine how many football fields it must have consumed. You know, it's so hard now to. I remember when I called and I was asked how many fists would it take to cover it. And I was just trying to. I went right outside when Peter asked me that, and since I had a long cord on my phone, and I ran outside and I was like, "Oh my gosh! Over five or six or seven fists."
+Yeah, it was that. It was phenomenal. And then we're just. It was huge. I can't even imagine how many football fields it must have consumed. You know, it's so hard now to. I remember when I called and I was asked how many fists would it take to cover it. And I was just trying to. I went right outside when Peter asked me that, and since I had a long cord on my phone, and I ran outside and I was like, "Oh my gosh! Over five or six or seven fists."
 
 [00:56:30] Art Bell:  
 So then you were actually on the phone with Peter as you were seeing it.
@@ -1193,7 +1199,7 @@ We were underneath it for one to two minutes.
 And you were driving.
 
 [01:07:49] Stacey Rhodes:  
-The time the nose went over us till the time the edge exited over the back end of my car. It was at least a minute and a half.
+From the time the nose went over us till the time the edge exited over the back end of my car. It was at least a minute and a half.
 
 [01:07:57] Peter Davenport:  
 And how fast were you going? Do you estimate, Stacey?
@@ -2257,7 +2263,7 @@ How cool would that be?
 But
 
 [02:29:35] Art Bell:  
-You actually have a missile room. I like a control room. Do you?
+You actually have a missile room, like a control room? Do you?
 
 [02:29:40] Peter Davenport:  
 Do I have a what?

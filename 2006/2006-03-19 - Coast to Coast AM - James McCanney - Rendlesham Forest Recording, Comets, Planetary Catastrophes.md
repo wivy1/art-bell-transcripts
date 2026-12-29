@@ -1091,7 +1091,19 @@ Hey, you know who really loved that movie?
 Who?
 
 [01:08:57] Art Bell:  
-Rush. Boy, I tell you, he just loved that movie. He talked, man. He talked about it every day for a while. And anyway, go ahead, James. I'm sorry.
+Rush. Boy, I tell you, he just loved that movie.
+
+[01:09:02] James McCanney:  
+Is that right?
+
+[01:09:02] Art Bell:  
+He talked- Man, he talked about it every day for a while.
+
+[01:09:05] James McCanney:  
+Uh-huh.
+
+[01:09:05] Art Bell:  
+And anyway, go ahead, James. I'm sorry.
 
 [01:09:07] James McCanney:  
 Yeah, but the point is, we can maybe have some differences on theoretical about this or that or what may cause it. But we're in a very dynamic, changing solar system. The electrical nature. That's what I keep harping on. Is the meteorologists don't have a handle on the electrical component of this weather system. But be that as it may.

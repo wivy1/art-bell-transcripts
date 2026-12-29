@@ -246,7 +246,7 @@ Okay.
 How do you know that these beings, rather than being extraterrestrial or hyperdimensional, might not be angelic?
 
 [00:13:26] Joy Gilbert:  
-My perception for me is definitely angelic.
+My perception for me is that they are very definitely angelic.
 
 [00:13:31] Art Bell:  
 I beg your pardon. Now, all what? I'm glad I asked.
@@ -365,10 +365,10 @@ Well, I, I, thinking about it objectively now, I don't think I've had an experie
 Okay. Well, I think the thing is, is that in creation, you know, I mean, when I was before this happened to me, or before I remembered all the things that I remembered about being with them and all that kind of stuff, you know, I was watching TV at one point, and I was flipping the channels, and I paused on a station where there's gentlemen. Maybe it was the Betty. I think it was like the Betty and, you know, the couple.
 
 [00:22:25] Art Bell:  
-Betty and Jason.
+Betty Andreasson and-
 
 [00:22:27] Joy Gilbert:  
-Yeah. Yeah, I think they won, and I briefly paused on the channel, and I remember, you know, listening to the hypnotic tape or something like that. Betty was talking or something, and the fear that came through me was just as powerful and just as real as I'm sure what everyone feels who thinks that that could be something that is happening to them.
+Yeah. Yeah, I think they were on, and I briefly paused on the channel, and I remember, you know, listening to the hypnotic tape or something like that. Betty was talking or something, and the fear that came through me was just as powerful and just as real as I'm sure what everyone feels who thinks that that could be something that is happening to them.
 
 [00:22:50] Art Bell:  
 Okay, let me try this angle. I guess maybe the reason I say I don't want an experience like that is I'm kind of a control freak. I would go nuts if I thought somebody had something in me or was in some way controlling me. That would drive me crazy. I want to be in control myself. Totally.
@@ -429,10 +429,10 @@ What do you think constitutes what we call reality?
 I, I, ah, what we, you know, what we in this culture, we in all the cultures, when we look at a table and see it is table, or you know, that's a big question. What constitutes reality? I think that what we, our level of awareness constitutes reality. What is our perception that that constitutes our reality? And each person's reality is different.
 
 [00:26:59] Art Bell:  
-Yes. I've wondered about that a lot. Very much individual reality, so maybe there is no single reality. It's a flowing. No,
+Yes. I've wondered about that a lot. Very much individual reality, so maybe there is no single reality. It's a flowing thing.
 
-[00:27:11] Joy Gilbert:  
-Yeah, exactly, exactly, and that's the beauty of it all. You know, that is the that's the joy of it.
+[00:27:10] Joy Gilbert:  
+No. Yeah, exactly, exactly, and that's the beauty of it all. You know, that is the that's the joy of it.
 
 [00:27:19] Art Bell:  
 All right, an obvious question, Joy.
@@ -652,7 +652,13 @@ I know, Joy, but when it's Joy telling us about an abduction, abduction experien
 Oh, I see what you're saying. I don't see the difference.
 
 [00:37:58] Art Bell:  
-I do. Okay. In other words, you said whether it's real or not, it's an experience. It's trauma. Well,
+I do.
+
+[00:37:59] Joy Gilbert:  
+Okay.
+
+[00:38:00] Art Bell:  
+In other words, you said whether it's real or not, it's an experience. It's trauma. Well,
 
 [00:38:05] Joy Gilbert:  
 I think, I think, no. I think that people choose the experiences that they have in life, and I don't think that there's much give on that. I think that we all, and it's a very profound... That's very difficult for a lot of people to perceive when they think of themselves and their life as the only important thing that exists, and who they are and what they think is the only important thing.
@@ -686,7 +692,13 @@ Well, no, I'm saying wouldn't you suddenly be very interested in proving the dis
 No.
 
 [00:40:48] Art Bell:  
-God, that's incredible. All right. Sorry. No, that's not the right, Joy. I'm here to find out what you believe, not impress you with what I believe. All right. Here's the question. God, sure. "Please ask Joy what she thinks of this. I have had a childhood memory since the age of three of seeing a man in the hallway of our home in the middle of the night. I remember calling him in quotes, 'the balloon head man.'
+God, that's incredible. All right.
+
+[00:40:51] Joy Gilbert:  
+Sorry.
+
+[00:40:52] Art Bell:  
+No, that's- that's all right, Joy. I'm- I'm here to find out what you believe, not impress you with what I believe. All right. Here's the question. God, sure. "Please ask Joy what she thinks of this. I have had a childhood memory since the age of three of seeing a man in the hallway of our home in the middle of the night. I remember calling him in quotes, 'the balloon head man.'
 
 [00:41:14] Joy Gilbert:  
 I love it.
@@ -1039,10 +1051,16 @@ I think it is the inevitable process that we are all moving into. You know, we I
 All right, let's hear you deal with this one. You sound, says the faxer, like a very nice lady. Okay. But I can't help being suspicious. No offense to Joy, but listening to you tonight, something just occurred to me. The ease with which she deals with this kind of thing. What if she's trying to con us? Because she's one of them.
 
 [00:56:07] Joy Gilbert:  
-Oh, yay! Sure, why Oh, sure.
+Oh, yay! Sure, why not?
 
 [00:56:15] Art Bell:  
-You know, I'm sorry. I'll be you. That that is, are you affirming that you are?
+Really? Now, now-
+
+[00:56:16] Joy Gilbert:  
+Oh, sure. You know, I'm sorry. I'll be you.
+
+[00:56:17] Art Bell:  
+Is that, is that, that is not- that, that is, are you affirming that you are?
 
 [00:56:21] Joy Gilbert:  
 I'm not denying. I'm not. I'm. I'm. I'm not denying it.
@@ -1327,10 +1345,7 @@ Do you know what they mean?
 I know what they mean in terms of what they're doing, what their effect is in terms of yeah. I know what they mean in terms of their effect.
 
 [01:08:57] Art Bell:  
-All right, all right.
-
-[01:08:58] Art Bell:  
-Tell us, tell us what is their effect?
+All right, all right. Tell us, tell us what is their effect?
 
 [01:08:59] Joy Gilbert:  
 Their effect is to change the vibratory quality of this planet, you know. And each each sound, each if you go to the center of a crop circle, many people, you know, say that they've heard sounds in the center of the crop circles, you know, and and those sounds are vibratory. Well,
@@ -1533,7 +1548,7 @@ Well, that part I'm sure of.
 Joy, we may have time for one quick question. That's about it. East of the Rockies, you're on the air with Joy Gilbert. Where are you, please?
 
 [01:26:32] Caller 10 (David):  
-Hi, this is David from Bucie, Iowa.
+Hi, this is David from Dubuque, Iowa.
 
 [01:26:34] Art Bell:  
 Hi, David.
@@ -1545,7 +1560,7 @@ I want to say, Art, I love your show.
 Thank you.
 
 [01:26:38] Caller 10 (David):  
-And I want to ask Joy a question. I heard on Nancy earlier from Seattle say she had an experience of a figure walking in front of her room when she was a young child. I myself, at the age of four, saw almost probably the same figure walking in front of my bedroom up until age 10.
+And I want to ask Joy a question. I heard Nancy earlier from Seattle say she had an experience of a figure walking in front of her room when she was a young child. I myself, at the age of four, saw almost probably the same figure walking in front of my bedroom up until age 10.
 
 [01:26:56] Art Bell:  
 Right.

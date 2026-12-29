@@ -199,7 +199,13 @@ Mm-hmm.
 For example.
 
 [00:16:55] Art Bell:  
-Is that good or bad? Well, I mean, it's good immediately, as of the now.
+Is that good or bad?
+
+[00:16:57] John Dvorak:  
+Well-
+
+[00:16:57] Art Bell:  
+Oh, well, I mean, it's good immediately, as of the now.
 
 [00:17:00] John Dvorak:  
 It's all in one's perspective about good or bad. It's nature. And my philosophy is, I accept nature on its terms, because I really don't have a choice. First of all.
@@ -1005,7 +1011,19 @@ And what's going on between the core and the mantle?
 Well, it's the chemistry. The core right there is very hot liquid iron nickel.
 
 [01:06:17] Art Bell:  
-Do we really know all this for sure? I mean, iron and then okay.
+Do we really-
+
+[01:06:17] John Dvorak:  
+And the mantle-
+
+[01:06:18] Art Bell:  
+We really know all this for sure? I mean,
+
+[01:06:20] John Dvorak:  
+Oh, oh yes.
+
+[01:06:20] Art Bell:  
+Iron and then okay.
 
 [01:06:22] John Dvorak:  
 There, there's it's clear that for a variety of reasons, we not only know it's iron and nickel, we also know it has a very small amount of sulfur in it. And it escapes me what else, but we're very sure it's iron nickel.
@@ -1101,10 +1119,13 @@ That's right. I was watching
 Really intriguing.
 
 [01:13:09] Art Bell:  
-Yes, I was watching the NASA news conference, and some reporter in the back of the room said, "You know, I don't see what the big deal is. We have got these pictures. It's not very exciting." And the scientists looked at him on the panel like he was from another planet, literally. He said, "Oh my God! Of course it's exciting."
+Yes, I was watching the NASA news conference, and some reporter in the back of the room said, "You know, I don't see what the big deal is. We have got these pictures. It's not very exciting." And the scientists looked at him on the panel like he was from another planet, literally.
 
-[01:13:29] John Dvorak:  
-Look at this geology.
+[01:13:27] John Dvorak:  
+Yes.
+
+[01:13:27] Art Bell:  
+He said, "Oh my God! Of course it's exciting. Look at this geology."
 
 [01:13:31] John Dvorak:  
 It was completely unexpected. I don't know of anyone, and I was in that, who would have thought that this was Pluto. I really thought it was just going to be a big part of ice with some craters on it.
@@ -1841,6 +1862,9 @@ My favorite movie of all time, frankly, is Contact. I love, love, love Contact.
 [02:06:54] John Dvorak:  
 Yeah, he touched- and that movie was not about science. Carl Sagan even said, "This is about faith."
 
+[02:07:01] Art Bell:  
+Well-
+
 [02:07:03] Art Bell:  
 Yes.
 
@@ -1983,7 +2007,13 @@ All right.
 Well, if you're at that distance, say the border of Idaho and Washington, what you'll feel is the shaking of the ground. It won't be very strong. In fact, it will be a rather slow shaking. Most of the energy of the very fast waves, have already dissipated, and so it's mostly just the shaking. People will probably feel that earthquake as far as Montana, maybe the Dakotas, and probably down to Arizona.
 
 [02:12:36] Art Bell:  
-That's a fair way, Doctor. Hold tight. We're at a break point. We'll be right back. This is Midnight. I'm Art Bell.
+That's a fair way, Doctor.
+
+[02:12:38] John Dvorak:  
+Yeah.
+
+[02:12:38] Art Bell:  
+Hold tight. We're at a break point. We'll be right back. This is Midnight. I'm Art Bell.
 
 [02:13:19] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft.

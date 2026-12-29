@@ -121,7 +121,10 @@ Have you seen the photographs yet?
 Well, I lost sight several years ago, and so I don't have that ability. But which is why your program is. I listen to it now because that's everything's radio for me now.
 
 [00:27:47] Art Bell:  
-Well, it's always been radio for me. The internet though is a pretty good adjunct to radio, and so if you get a chance,
+Well, it's always been radio for me. The internet though is a pretty good adjunct to radio, and so if you get a chance-
+
+[00:27:53] Caller 3 (Mark):  
+Your descriptions are great.
 
 [00:27:54] Art Bell:  
 Yeah, if you can get, you know, she's a really beautiful woman. So if you get a chance to get to `coasttocoastam.com`, go take a look.
@@ -142,13 +145,25 @@ Turn your radio off, please.
 All righty.
 
 [00:28:12] Art Bell:  
-Yeah, have to turn it off. We have a delay. It'll confuse you more than me, actually. Okay. Okay. All right. Where are you?
+Yeah, have to turn it off. We have a delay. It'll confuse you more than me, actually.
+
+[00:28:17] Caller 4:  
+Okay.
+
+[00:28:17] Art Bell:  
+Okay. All right. Where are you?
 
 [00:28:19] Caller 4:  
 I am in Iowa.
 
 [00:28:20] Art Bell:  
-Iowa. Yep. Okay. Welcome.
+Iowa.
+
+[00:28:21] Caller 4:  
+Yep.
+
+[00:28:22] Art Bell:  
+Okay. Welcome.
 
 [00:28:23] Caller 4:  
 Thank you. Just wanted to say congratulations.
@@ -1951,7 +1966,10 @@ Very provocative sounding.
 Yeah, provocative sounding. Thank you very much. That was extremely interesting. Extremely interesting. And just wait till you try a filter on this. All right, number eleven.
 
 [01:46:23] Barbara McBeath:  
-Okay, this one. There's no talking before it. It's just the voice. It sounds like it says, "I don't want to come. I don't want to come back." Really? Okay.
+Okay, this one. There's no talking before it. It's just the voice. It sounds like it says, "I don't want to come. I don't want to come back."
+
+[01:46:35] Art Bell:  
+Really? Okay.
 
 [01:46:52] Art Bell:  
 A lot of hum. All right. Well, that's pretty buried in hum, Brendan.
@@ -2011,16 +2029,19 @@ Oh yes.
 You're still hanging on to that.
 
 [01:48:28] Barbara McBeath:  
-Oh yeah.
+Oh yeah. You know.
 
-[01:48:29] Barbara McBeath:  
-You know. Well, my age is showing.
+[01:48:30] Art Bell:  
+Well-
+
+[01:48:30] Barbara McBeath:  
+My age is showing.
 
 [01:48:32] Art Bell:  
-Well, so's mine. But you know, but
+Well, so's mine. But you know-
 
 [01:48:35] Barbara McBeath:  
-You're more technically advanced than I am.
+Yeah, but you're more technically advanced than I am.
 
 [01:48:38] Art Bell:  
 Well, and I'm a fan of digital. I mean, come on, let's face it. It's not going to get better and quieter, signal-to-noise-wise, than digital. It's just the addition of the new mic. On the one hand, good. We've proven something. On the other hand, it picks up a lot of external stuff that mixes with it. So I don't know if you're doing judgment on. We'll get a lot of feedback from the audience and see if they feel the same way. Whether you should go back to digital or simply go to filtering and clean it up that way. So I'm with you guys on the experimentation, but I do think you've proven something very important that it's actually audible. That's. Do you suppose it's audible only very close to the microphone in question? I mean, so close to the microphone that it's barely there.
@@ -2668,7 +2689,10 @@ Yeah. Yeah.
 Really?
 
 [02:16:29] Brendan Cook:  
-There was actually a really lot of cussing. Lot of cussing going on over there.
+There was actually a really-
+
+[02:16:30] Art Bell:  
+Lot of cussing. Lot of cussing going on over there.
 
 [02:16:32] Brendan Cook:  
 Well, it's just like in real life. I mean, you know walk into a mall and you're going to hear a lot of people just cussing for no reason.
@@ -2683,10 +2707,19 @@ Hi, West of the Rockies.
 Yes.
 
 [02:16:51] Caller 15:  
-Oh, hi. I've listened to your recordings with Art for several years, and I really believe in the validity of what you're doing. Thank you. I think the research is important.
+Oh, hi. I've listened to your recordings with Art for several years, and I really believe in the validity of what you're doing.
 
-[02:17:00] Caller 15:  
-I believe it too. I'm very interested in the idea of the immediate response, what you get back in communication. And I have a question. If when you play these tapes, and we hear, I'm sitting over here and I hear something different than what you say. Can I respond to that on your website? In particular, the clip number two.
+[02:16:58] Brendan Cook:  
+Well, thank you.
+
+[02:16:58] Caller 15:  
+I think the research is important.
+
+[02:17:00] Barbara McBeath:  
+I believe it is too.
+
+[02:17:03] Caller 15:  
+I'm very interested in the idea of the immediate response, what you get back in communication. And I have a question. If when you play these tapes, and we hear, I'm sitting over here and I hear something different than what you say. Can I respond to that on your website? In particular, the clip number two.
 
 [02:17:26] Brendan Cook:  
 Oh yeah, yeah. You can go to our website, listen to the clips. There is an email address specifically set up for voice interpretations. It's `whatihear@ghostpix.com`.

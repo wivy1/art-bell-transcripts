@@ -926,7 +926,13 @@ Curtis in San Diego.
 Yes, sir.
 
 [01:12:23] Caller 2 (Curtis):  
-Hi, Barbara. Hi. Just real quickly, I want to tell you. My brother died like a year ago, and he had this. I was going through his closet finally after my mother allowed us to. He had this shirt that, black and white shirt, black with white lettering, and all it said on it was, "Correct the past to protect the future." And that's sort of all that I wanted from him. And
+Hi, Barbara.
+
+[01:12:24] Barbara Marx Hubbard:  
+Hi.
+
+[01:12:25] Caller 2 (Curtis):  
+Um, just real quickly, I want to tell you. My brother died like a year ago, and he had this. I was going through his closet finally after my mother allowed us to. He had this shirt that, black and white shirt, black with white lettering, and all it said on it was, "Correct the past to protect the future." And that's sort of all that I wanted from him. And
 
 [01:12:48] Art Bell:  
 Correct the past to protect the future.
@@ -1091,7 +1097,19 @@ Ah, you can have some more calls. You very much. Okay,
 I'll take another half hour. Then I need to go to sleep.
 
 [01:20:31] Art Bell:  
-You got it. 30 minutes of more call, more calls coming up. Thank you. Stay right there. Barbara Marx Hubbard is my guest. Fascinating woman. Fascinating discussion. You put us both in the same category. All right, this is Coast to Coast AM. I'm Art Bell.
+You got it.
+
+[01:20:32] Barbara Marx Hubbard:  
+Okay.
+
+[01:20:32] Art Bell:  
+30 minutes of more call, more calls coming up. Thank you.
+
+[01:20:34] Barbara Marx Hubbard:  
+Okay.
+
+[01:20:35] Art Bell:  
+Stay right there. Barbara Marx Hubbard is my guest. Fascinating woman. Fascinating discussion. You put us both in the same category. All right, this is Coast to Coast AM. I'm Art Bell.
 
 [01:21:05] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. Coast to Coast AM with Art Bell. Now, here again is Art.
@@ -1127,19 +1145,25 @@ Barbara, first I wanted to say my heart really felt very warm happiness for the 
 All right, we appreciate your call. Thank you very much. Wildcard line, you're on the air with Barbara Marx Hubbard. Where are you? Hello there.
 
 [01:25:00] Caller 5:  
-Is this hello?
+Is this- Hello?
 
 [01:25:02] Art Bell:  
-Yes, it is. Yes,
+Yes, it is.
+
+[01:25:03] Caller 5:  
+Art?
+
+[01:25:03] Art Bell:  
+Yes.
 
 [01:25:04] Caller 5:  
-I'm listening to a KNZZ at a Grand Junction, Colorado.
+Yes. I'm listening to KNZZ out of Grand Junction.
 
 [01:25:08] Art Bell:  
-All right.
+Colorado. All right.
 
-[01:25:11] Caller 5:  
-Yes, Barbara. Thank you. You're one of the spirits that's touching my heart. Consider this: I am a principal of the Sundance religion, which is a Native American religion. We are Earth Gardeners. We have been waiting for millennium to be able to pass the information that it is indeed now time for mankind to understand what it means to take care of the Earth and to garden the Earth, and we have been turned from our principles of understanding the spirit into a selfishness, a sheep-like condition, as illustrated by one of the gentlemen who called you earlier, and talking about being saved. If we destroy the Earth, who's going to save us?
+[01:25:09] Caller 5:  
+Yes. Barbara. Thank you. You're one of the spirits that's touching my heart. Consider this: I am a principal of the Sundance religion, which is a Native American religion. We are Earth Gardeners. We have been waiting for millennium to be able to pass the information that it is indeed now time for mankind to understand what it means to take care of the Earth and to garden the Earth, and we have been turned from our principles of understanding the spirit into a selfishness, a sheep-like condition, as illustrated by one of the gentlemen who called you earlier, and talking about being saved. If we destroy the Earth, who's going to save us?
 
 [01:25:59] Art Bell:  
 Well, an awful lot of Native Americans are building casinos as fast as they can.
@@ -1595,7 +1619,13 @@ You bet.
 Take care. So, I don't know if Keith heard all of this, but if you did, Keith, go back to the first fax and unblock the portion that we just discussed, and I will forward to you, Keith, the story that I just read to you from CAUS. A little too much coincidence for my taste. Thank you. East of the Rockies, you're on the air. Good morning.
 
 [01:54:22] Caller 12 (Charles):  
-Hi, Art. Hi. Charles in Tampa.
+Hi, Art.
+
+[01:54:22] Art Bell:  
+Hi.
+
+[01:54:23] Caller 12 (Charles):  
+Charles in Tampa.
 
 [01:54:24] Art Bell:  
 Hi, Charles.
@@ -1607,7 +1637,13 @@ Weird.
 Too weird. Frankly, that one really blows my mind.
 
 [01:54:32] Caller 12 (Charles):  
-And when I read those faxes on the website, it, I mean a lot of times what they say isn't weird, but I don't know, they just make me feel like I'm through the looking glass somehow. Through the looking glass.
+And when I read those faxes on the website, it, I mean a lot of times what they say isn't weird, but I don't know, they just make me feel like I'm through the looking glass somehow.
+
+[01:54:48] Art Bell:  
+Through the looking glass.
+
+[01:54:51] Caller 12 (Charles):  
+So-
 
 [01:54:51] Art Bell:  
 Yeah, I mean, we're going to pull the black portion off of this and go ahead and include it, but there is no way in my way of thinking that this fellow could have called what I just read. No way.
@@ -1631,7 +1667,7 @@ How you doing?
 Well,
 
 [01:57:03] Caller 13:  
-Like he was trying to commit sewage. So I'm curious with the technology we have as far as the pictures on Cydonia,
+Like he was trying to commit sewage-cide. So I'm curious with the technology we have as far as the pictures on Cydonia,
 
 [01:57:16] Art Bell:  
 Yes, yes, yes.

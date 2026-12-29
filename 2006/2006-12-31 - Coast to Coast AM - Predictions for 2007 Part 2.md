@@ -67,7 +67,7 @@ It's good to be here.
 Let's see. It dawns on me that Hillary Clinton will make Bill Clinton her vice presidential candidate.
 
 [00:12:09] Art Bell:  
-Could she really do that? I guess
+Could she really do that? I guess she could.
 
 [00:12:11] Caller 2 (Ryan):  
 I believe she can. He would not be running for president.
@@ -349,7 +349,7 @@ Yes.
 [00:30:33] Art Bell:  
 You don't, for one second, though, think that President Bush would sign on, do you?
 
-[00:30:43] Art Bell:  
+[00:30:43] Caller 8 (Charlie):  
 You know.
 
 [00:30:45] Art Bell:  
@@ -701,16 +701,22 @@ Sure.
 Leviathan is the sea monster, and you can look at it as a military monster. Read submarine, and that's going to start it. And there's we have 80. Russia has 52. China has 69. Israel has three, and Iran has three. Oh, and by the way, North Korea has 88, up from 26 last year.
 
 [00:45:30] Art Bell:  
-What are we talking about here? I missed what we're talking about. 28. What
+What are we talking about here? I missed what we're talking about.
+
+[00:45:33] Caller 14:  
+Submarine.
+
+[00:45:33] Art Bell:  
+28 what?
 
 [00:45:34] Caller 14:  
-Submarine?
+Submarine.
 
 [00:45:34] Art Bell:  
-Oh, submarines. Okay. Yeah,
+Oh, submarines. Okay.
 
 [00:45:36] Caller 14:  
-And the source is the 2007 almanac, military balance.
+Yeah, and the source is the 2007 almanac, military balance.
 
 [00:45:41] Art Bell:  
 So this is going to be military action.
@@ -782,10 +788,7 @@ Well, you can see how I can get so excited. I mean, it's a great program.
 Well, it's it is a very different kind of program.
 
 [00:50:06] Caller 16 (John):  
-Oh.
-
-[00:50:07] Caller 16 (John):  
-Now, the reason I'm calling here is I have a prediction here. I've had a reoccurring dream for the past three weeks, every night.
+Oh. Now, the reason I'm calling here is I have a prediction here. I've had a reoccurring dream for the past three weeks, every night.
 
 [00:50:14] Art Bell:  
 Oh.
@@ -1180,10 +1183,7 @@ Yeah. Happy New Year to you, sweetie,
 And the very same to you. Take care. That was prediction number eighty. All right, we're going to try and squeeze as many as we can in. Anthony in Alpine, California, first-time caller line. You're on the air.
 
 [01:25:01] Caller 29 (Anthony):  
-Hi, Art.
-
-[01:25:02] Caller 29 (Anthony):  
-Welcome back to the U.S.
+Hi, Art. Welcome back to the U.S.
 
 [01:25:04] Art Bell:  
 Thank you, sir.
@@ -1488,14 +1488,26 @@ I don't think it's going to. It's going to get worse for them people. I myself, 
 [01:40:23] Art Bell:  
 That's a depressing prediction.
 
-[01:40:25] Caller 35 (Bud):  
-Yeah.
+[01:40:24] Caller 35 (Bud):  
+That's my prediction again.
 
 [01:40:25] Art Bell:  
-All right. Well, this year it's number eighty-seven.
+Yeah. All right. Well, it's-
+
+[01:40:26] Caller 35 (Bud):  
+What number is that?
+
+[01:40:27] Art Bell:  
+This year it's number eighty-seven.
 
 [01:40:29] Caller 35 (Bud):  
-Number eighty-seven. And could I say something else? I was listening to one of your callers while I was hanging on the phone here, and he's talking about your smoking.
+Number eighty-seven. And-
+
+[01:40:31] Art Bell:  
+Yes.
+
+[01:40:31] Caller 35 (Bud):  
+Could I say something else? I was listening to one of your callers while I was hanging on the phone here, and he's talking about your smoking.
 
 [01:40:37] Art Bell:  
 Yes.
@@ -1655,7 +1667,10 @@ Okay.
 [01:48:28] Caller 38 (Peter):  
 And basically,
 
-[01:48:29] Caller 38 (Peter):  
+[01:48:28] Art Bell:  
+All right.
+
+[01:48:30] Caller 38 (Peter):  
 Gad was the basically his son was Sunni, so the son.
 
 [01:48:34] Art Bell:  
@@ -1675,6 +1690,9 @@ Ooh. Any idea how they'll accomplish that?
 
 [01:49:24] Caller 39 (Ryan):  
 That I don't know, but I think that with the callers and the guests that you're hitting too close.
+
+[01:49:37] Art Bell:  
+Hmm.
 
 [01:49:38] Caller 39 (Ryan):  
 Too much.

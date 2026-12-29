@@ -156,7 +156,13 @@ And he said it to me again. And I didn't say anything. I thought, well, maybe he
 And where was it? Yes, where?
 
 [00:37:17] Caller 2:  
-Yeah, he was at the time that that happened to me. He said he was trying to point, and he was at the time, you know, we were in bed together.
+Yeah, he was-
+
+[00:37:18] Art Bell:  
+Where?
+
+[00:37:18] Caller 2:  
+At the time that that happened to me. He said he was trying to point, and he was at the time, you know, we were in bed together.
 
 [00:37:23] Art Bell:  
 Yes.
@@ -589,16 +595,22 @@ Okay. Sorry, I just ran out of my room. The radio's on in there. You're getting 
 Mm-hmm.
 
 [01:05:08] Caller 11 (Donna):  
-Just a lot of bleed over of another station, totally cutting you out. Anyway, I've been trying to get hold of you forever to see if you would have Thunder Strikes on again.
+Just a lot of bleed over of another station, totally cutting you out. Anyway, I've been trying to get hold of you forever to see if you would have Thunder Striking on again.
 
 [01:05:18] Art Bell:  
-Thunder Strikes. Yeah. Yes. You mean the man who?
+Thunder Striking. Yeah.
+
+[01:05:19] Caller 11 (Donna):  
+Yeah.
+
+[01:05:20] Art Bell:  
+Yes. You mean the man who-
 
 [01:05:21] Caller 11 (Donna):  
 Did the shadow people?
 
 [01:05:22] Art Bell:  
-Did the shadow people?
+Did the shadow peo- yes.
 
 [01:05:23] Caller 11 (Donna):  
 I don't. I've never had any. You know, seen any shadow people or any that kind of thing. But I had a when I was younger. I woke up with the cape guy standing by me and couldn't move and couldn't scream. And
@@ -1062,7 +1074,7 @@ Yes,
 You just can't do it. And as soon as you start to do it, it's referred back to the government, and they say, "Well, why do you want to dive?" And they quite strictly control their waters. So it took a very long time to just get permission to dive there, and then because there are no logistics and no facilities, it was necessary for India's National Institute of Oceanography to go there also to bring in a portable compressor so that we could have air in our tanks.
 
 [01:44:36] Art Bell:  
-I wonder what they're afraid of, though. I mean, do they?
+I wonder what they're afraid of, though. I mean, do they think-
 
 [01:44:39] Graham Hancock:  
 I don't think they're. I don't think they're afraid of anything. I just think that the in other places, for example, the Caribbean, where everybody dives all the time-
@@ -1634,7 +1646,7 @@ Well, that's great. I mean, that's what we want to see. We want to see. We want 
 That is precisely what is occurring right now, Graham. They're keeping it very tightly held. I've had- Linda Moulton Howe's done several interviews with Paulina Zelitsky.
 
 [02:37:59] Graham Hancock:  
-Yep, we talked to her too.
+Yep, we talked to her too, yeah.
 
 [02:38:01] Art Bell:  
 Yeah. So there you are, and she's given us the lowdown. But yeah, they're keeping quiet generally in the media about all of this for exactly-
@@ -1835,10 +1847,10 @@ Yeah.
 To what station are you listening?
 
 [02:45:39] Caller 21 (Mike):  
-Well, right now, 95.1. 95.1.
+Well, right now, 95.1.
 
 [02:45:44] Art Bell:  
-KNYE, sir.
+95.1. KNYE, sir.
 
 [02:45:48] Caller 21 (Mike):  
 Oh, sorry.
@@ -2167,8 +2179,8 @@ That's kind of like a lie detector.
 [03:05:43] Graham Hancock:  
 Yeah. Yeah.
 
-[03:05:45] Caller 28 (Brandi):  
-Because they don't have anything better. That's why they rely on it so much.
+[03:05:44] Caller 28 (Brandi):  
+I see. Because they don't have anything better. That's why they rely on it so much.
 
 [03:05:48] Graham Hancock:  
 Well, they rely. I mean, they rely on it because it is a good method within its limits. The limits involve contamination first and foremost, and secondly, the fact that the test can only be run on organic materials, and you have to make the assumption that the organic material is as old as the structure you're looking at, and that assumption sometimes is incorrect.

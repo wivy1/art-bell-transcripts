@@ -952,7 +952,13 @@ Trash. All right. That's one for trash. Thought it was well told, though. East o
 I think that's trash.
 
 [00:49:43] Art Bell:  
-Trash. That's two for trash. One more, and that's it. East of the Rockies, you're on the air. Truth or trash? Hello. Hello. Yes, speak. Truth or trash?
+Trash. That's two for trash. One more, and that's it. East of the Rockies, you're on the air. Truth or trash? Hello.
+
+[00:49:53] Caller 16:  
+Hello.
+
+[00:49:53] Art Bell:  
+Yes, speak. Truth or trash?
 
 [00:49:54] Caller 16:  
 I would absolutely say it has to be trash.
@@ -5212,7 +5218,13 @@ I worked at a golf course in Reno.
 Yes.
 
 [03:08:14] Caller 97:  
-I was mowing the back nine one morning, right? Oh, 3, 4 in the morning. As I get to the 15th green, the sun is just coming up.
+I was mowing the back nine one morning.
+
+[03:08:17] Art Bell:  
+Right.
+
+[03:08:17] Caller 97:  
+Oh, 3, 4 in the morning. As I get to the 15th green, the sun is just coming up.
 
 [03:08:25] Art Bell:  
 Yeah.

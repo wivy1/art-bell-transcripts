@@ -1076,10 +1076,10 @@ Would you continue to maintain small amount even if there was a gigantic effort 
 It would still only be a dent, and whether you know, it depends on what one's idea of an attractive landscape is. But take wind for example. It's unreliable. It's unsightly. It produces only small amounts of power per unit, requiring lots and lots and lots of land. It just it's a hard way to go. I would certainly support any development along those lines.
 
 [01:34:27] Art Bell:  
-Well,
+Well, I-
 
 [01:34:27] Charles Till:  
-I but one isn't going to make a dent in the requirement.
+But one isn't going to make a dent in the requirement.
 
 [01:34:31] Art Bell:  
 Okay, well that's the overall important point. However, here in the American Southwest, we have a great deal of unused BLM government land, which is not going to turn anybody's head because of the ugly wind generators or the solar panels that might be pointed toward the sky. I mean, there is a lot of farming that could be done out here, and I'm sure you support at least that being done, don't you?
@@ -2114,7 +2114,7 @@ All right. First-time caller line, you're on the air with Doctor Till. Hello.
 Hello, hello, Art Bell. It's a pleasure to talk to you. I've been listening for many years driving truck.
 
 [02:45:52] Art Bell:  
-Thank you, my-
+Thank you, my friend.
 
 [02:45:53] Caller 10:  
 Doctor Till, I was working for the state of Washington, and there were some professional people that would come in out of Hanford during the time when there was a fire over there, and I was privy to some conversations that talked about radioactivity all over the place on the Geiger counters. But when it came out on the news, of course, everything was all fine, and had the opportunity to talk to some people. The storage of radioactive material over there is just well, it's got a lot of the tribal community, and it's still in an uproar over there in the Hanford area. So my concern, and maybe you could talk a little bit about it, is that some of these products last for what 20,000 years or quite a while. What about that? What about that story?

@@ -438,10 +438,10 @@ I'm calling you in regards to Pakistan and India.
 Yes.
 
 [00:33:40] Caller 5 (Bill):  
-I really think what we've got is two biggest bullies on the block in that area, and eventually they're going to fight. I just think we ought to go in and wipe out both the governments and say, okay, now both of these belong to the United States. You're going to do what you told her,
+I really think what we've got is two biggest bullies on the block in that area, and eventually they're going to fight. I just think we ought to go in and and wipe out both the governments and say, okay, now both of these belong to the United States. You're going to do what you're told or be eliminated.
 
-[00:33:54] Art Bell:  
-Be eliminated. You mean take their countries?
+[00:33:55] Art Bell:  
+You mean take their countries?
 
 [00:33:57] Caller 5 (Bill):  
 Yes. If just like kids with toys, if you don't know how to play with them, like you could take them away.
@@ -543,10 +543,10 @@ But then the chief of police there started talking about, well, how did the body
 But later they suggested that it was moved. It was not moved.
 
 [00:37:10] Art Bell:  
-Well, I guess in later
+Well, I guess they're-
 
-[00:37:12] Caller 7:  
-Reports they said it was in the area.
+[00:37:11] Caller 7:  
+In later reports they said it was in the, in the area.
 
 [00:37:14] Art Bell:  
 They're suggesting, yeah, but sir, that park was combed and combed and combed and combed with dogs that recognize human bodies, and they didn't find it.
@@ -995,13 +995,13 @@ If I wasn't comfortable, I wouldn't say this, and I wouldn't be. I wouldn't be p
 Uh huh. I wonder they demonstrated a missile launch the other day, and it was saber rattling of a sort, but it seemed a very effective test. I wonder how many of those type delivery missiles they've got ready.
 
 [01:13:52] Edward A. Dames:  
-Well, that would be classified, but they would be quite easy to destroy in place. It'd just take a few minutes, aren't you know that America could do that without any problem whatsoever, and it would,
+Well, that would be classified, but they would be quite easy to destroy in place. It'd just take a few minutes, Art. You know that. America could do that without any problem whatsoever. And it would.
 
 [01:14:04] Art Bell:  
-And it would. If they were nuclear
+And it would.
 
-[01:14:06] Edward A. Dames:  
-Tipped, it would.
+[01:14:05] Edward A. Dames:  
+If they were nuclear tipped, it would.
 
 [01:14:07] Art Bell:  
 Would it? What would America do politically? Do you think with India at that moment? In other words, at the moment we were destroying Pakistan's nuclear capability, what would we diplomatically be saying to India?
@@ -1277,19 +1277,19 @@ I think I mentioned to you that I'm executive director for the Matrix Intelligen
 Right?
 
 [01:30:46] Edward A. Dames:  
-All right. So on an earlier show, right after 9/11, we set ourselves looking for foreign terrorists in the United States and what they were after, and we saw that there was one cell that didn't an al Qaeda cell that got away, and they were targeting. They had they missed their target. Their target was Senator
+All right. So on an earlier show, right after 9/11, we set ourselves looking for foreign terrorists in the United States and what they were after, and we saw that there was one cell that didn't an al Qaeda cell that got away, and they were targeting. They had, they had missed their target. Their target was, uh, um-
 
 [01:31:08] Art Bell:  
-No.
+San Onofre.
 
-[01:31:10] Edward A. Dames:  
-No, it was Diablo Canyon
+[01:31:09] Edward A. Dames:  
+No, it was Diablo Canyon Nuclear Power Plant.
 
 [01:31:11] Art Bell:  
-Nuclear Power Plant. That's right, Diablo
+I'm sorry, Diablo. That's right, Diablo.
 
 [01:31:13] Edward A. Dames:  
-Canyon Nuclear Power Plant. They missed their target and they didn't get it. For the last three and a half months, they have designated a new target, and it's still designated. That target is up on the MIA website, and you'll see Warning Notice. By the way, you can get to that website via your, your, Keith Rowland has a link up.
+Diablo Canyon Nuclear Power Plant. They missed their target and they didn't get it. For the last three and a half months, they have designated a new target, and it's still designated. That target is up on the MIA website, and you'll see Warning Notice. By the way, you can get to that website via your, your, Keith Rowland has a link up.
 
 [01:31:32] Art Bell:  
 A link up?
@@ -1427,10 +1427,10 @@ Art, if the event is very large, it appears that it can't be changed.
 Well, that's pretty big.
 
 [01:35:14] Edward A. Dames:  
-Yeah, it is, and so I honestly I don't have the answer in this case. I would very much like to roll the cell up, but the work required to do that is tremendous, and I don't have the resources to do it right now. So I actually use things like the Chandra Levy case and the missing children cases to hone our skills to make sure we get better and better and better to put together quick reaction teams to support nest nuclear emergency search teams and counterterrorism task forces. All
+Yeah, it is, and so I honestly I don't have the answer in this case. I would very much like to roll the cell up, but the work required to do that is tremendous, and I don't have the resources to do it right now. So I actually use things like the Chandra Levy case and the missing children cases to hone our skills to make sure we get better and better and better to put together quick reaction teams to support NEST, Nuclear Emergency Search Teams, and counterterrorism task forces. That's what I'm doing.
 
 [01:35:49] Art Bell:  
-Right, hold it right there, and we'll readdress this when we get back. I mean that is a very important point. Can you change the outcome of events that are remote viewed as being Probably inevitable. It's a really interesting question. All right, I think this may be the place where Ed Dames gets to put on his well-worn prophet of doom hat, Doctor Doomsday, Doctor Doom. This program has dealt with something really, really interesting, very controversial. Some call it Nibiru, some call it Planet X, Nemesis, whatever. And you know, I always thought it was mythology, frankly, and I don't know. I've you know Zachary, I've had on many times, and he's a fascinating man, and he could well be correct, or he could be all wet. Who knows? But I've always thought of it, frankly, to be honest with you, more as myth than anything else. But then I had some guests on Mark Hazlewood and many others who have talked about Planet X. Now, Planet X, as I keep saying, was just myth to me until I saw this abcnews. dot com article, which said that there is indeed an object out there on the edge of our solar system that that is. They're not quite sure what it is. It could be. They suggest a burned out sun or a large planet. They really don't know. It's kind of speculative, but there is solid science suggesting there is something out there. So, you know, obviously that makes the subject of Planet X a very interesting one to tackle. And apparently, Ed has tackled the question of Planet X. Is that right, Ed?
+All right, hold it right there, and we'll readdress this when we get back. I mean that is a very important point. Can you change the outcome of events that are remote viewed as being Probably inevitable. It's a really interesting question. All right, I think this may be the place where Ed Dames gets to put on his well-worn prophet of doom hat, Doctor Doomsday, Doctor Doom. This program has dealt with something really, really interesting, very controversial. Some call it Nibiru, some call it Planet X, Nemesis, whatever. And you know, I always thought it was mythology, frankly, and I don't know. I've you know Zachary, I've had on many times, and he's a fascinating man, and he could well be correct, or he could be all wet. Who knows? But I've always thought of it, frankly, to be honest with you, more as myth than anything else. But then I had some guests on Mark Hazlewood and many others who have talked about Planet X. Now, Planet X, as I keep saying, was just myth to me until I saw this abcnews. dot com article, which said that there is indeed an object out there on the edge of our solar system that that is. They're not quite sure what it is. It could be. They suggest a burned out sun or a large planet. They really don't know. It's kind of speculative, but there is solid science suggesting there is something out there. So, you know, obviously that makes the subject of Planet X a very interesting one to tackle. And apparently, Ed has tackled the question of Planet X. Is that right, Ed?
 
 [01:37:54] Edward A. Dames:  
 Actually, we haven't tackled it, Art. It sort of tackled us over the years.
@@ -2000,10 +2000,10 @@ Yes, it's like they're in a maintenance role, and they're really there. They're 
 Yes.
 
 [02:14:21] Edward A. Dames:  
-In about 1989, I started to, along with Dr. Hal Puthoff, who had assigned some Martian targets to the military team, as practice. And you know, I was the training and operations officer, so I got to call the shots. And what we were up to. Well, one of the things, and if you look at the Cydonia crater region, Richard has there. There is off to the right of his sketch. There's a broken crater all the way to the end to the right, and in that crater is a what appears to be a tiny pyramid perched on the edge of the crater. And I am telling you that that is an artificial structure. I don't know about the rest of the structures in Cydonian crater, but that particular pyramid, that skinny sharp pyramid, is not a natural feature. It is definitely artificial. I use the term man made loosely, and it has underground components as
+In about 1989, I started to, along with Dr. Hal Puthoff, who had assigned some Martian targets to the military team, as practice. And you know, I was the training and operations officer, so I got to call the shots. And what we were up to. Well, one of the things, and if you look at the Cydonia crater region, Richard has there. There is off to the right of his sketch. There's a broken crater all the way to the end to the right, and in that crater is a what appears to be a tiny pyramid perched on the edge of the crater. And I am telling you that that is an artificial structure. I don't know about the rest of the structures in Cydonian crater, but that particular pyramid, that skinny sharp pyramid, is not a natural feature. It is definitely artificial. I use the term man made loosely, and it has underground components as well.
 
-[02:15:15] Art Bell:  
-Well. If somehow we survive long enough without X coming by and mixing us up,
+[02:15:16] Art Bell:  
+If somehow we survive long enough without X coming by and mixing us up,
 
 [02:15:24] Edward A. Dames:  
 Well, the Bible says one third of the people, one third of the fishes in the sea, and one third of the plants on land. That leaves two thirds of us. Art.
@@ -2090,16 +2090,16 @@ Mr. Dames. Earlier, you spoke of these crafts that you say could go Mach 20 plus
 Hypothetical scenario, huh?
 
 [02:18:42] Caller 12:  
-Okay.
+Okay. If we-
 
 [02:18:43] Edward A. Dames:  
-How about diamond coated surfaces, carbon
+How about diamond coated surfaces, carborundum surfaces?
 
 [02:18:47] Caller 12:  
-Coating. Okay, that's fine. Okay, we these bases are on the moon and on Mars. If we have that technology, and you know that we have technology at least 50 years ahead of what we know of, why is it not feasible to think that these are not ours? I have video footage from a UFO investigator in Reno that well, it looks pretty good. Some old German. Well, we all do,
+Okay. Okay, that's fine. Okay, we these bases are on the moon and on Mars. If we have that technology, and you know that we have technology at least 50 years ahead of what we know of, why is it not feasible to think that these are not ours? I have video footage from a UFO investigator in Reno that well, it looks pretty good. Some old German footage, some Russian-
 
-[02:19:13] Art Bell:  
-Sir. Sir, my website is absolutely full of the same kind of footage. The question, bottom line question, is Ed, these UFOs. Why is it not, he said, feasible to imagine or to know they are not ours, or they are ours.
+[02:19:12] Art Bell:  
+Well, we all do, sir. My, sir, my, sir, my website is absolutely full of the same kind of footage. The question, bottom line question, is Ed, these UFOs. Why is it not, he said, feasible to imagine or to know they are not ours, or they are ours.
 
 [02:19:32] Edward A. Dames:  
 Many UFOs are ours. I mean, the Aurora program itself. You got something moving that fast, let's say, you know, Mach 15, Mach 20, diamond coated surfaces cover on them so it doesn't burn up. You can't communicate with it normally because it has a plasma around it. So that's out. So the point is, you can't put a man in there either because they can't take the G's. So it's a robot, pre-programmed and all of that. You have to get around. You have to go up further out into the future to have a technology where you can put people in a vehicle and not have them die from G forces.

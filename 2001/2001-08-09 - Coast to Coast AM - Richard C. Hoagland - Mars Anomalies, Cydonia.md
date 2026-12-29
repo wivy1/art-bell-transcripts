@@ -77,16 +77,34 @@ How did they do that?
 Well, I don't know. They tracked them, and they finally found him bouncing along in a garden.
 
 [00:08:59] Art Bell:  
-What? Huh? Bouncing along in a garden.
+What?
+
+[00:09:00] Caller 1:  
+And, uh, huh?
+
+[00:09:01] Art Bell:  
+Bouncing along in a garden?
 
 [00:09:03] Caller 1:  
-Yeah, trying to get down. The ground winds were pretty gusty, and he kept blowing them back up. So one of the state police grabbed them, pulled them down, and they dragged the two of them through a tomato patch.
+Yeah, trying to get down. The ground winds were pretty gusty, and he kept blowing them back up. So one of the state police grabbed him,
+
+[00:09:09] Art Bell:  
+Yeah.
+
+[00:09:09] Caller 1:  
+Pulled him down,
+
+[00:09:11] Art Bell:  
+Yeah.
+
+[00:09:11] Caller 1:  
+And they dragged the two of them through a tomato patch.
 
 [00:09:13] Art Bell:  
 Yes,
 
 [00:09:14] Caller 1:  
-Didn't make the state police them too happy because he put on a brand new uniform that day.
+Didn't make the state policeman too happy because he'd put on a brand new uniform that day.
 
 [00:09:18] Art Bell:  
 Sure.
@@ -122,7 +140,13 @@ And they had big full page spreads with him. They had an article in them, you kn
 You know, it's something I'd be tempted. I actually would love to try it myself. You figure it would take about 20 weather balloons, huh?
 
 [00:10:47] Caller 1:  
-Well, he's I don't remember not twenty years. So, and the thing of it is now I'd love to know whatever happened to the guy. He'd be a guy in his seventies probably now. And the Albany papers would have a story on it, or the Schenectady papers, New York, and probably
+Well, he's- I don't remember now, twenty or so. And the thing of it is now I'd love to know whatever happened to the guy. He'd be a guy in his seventies probably now.
+
+[00:10:57] Art Bell:  
+Mm-hmm.
+
+[00:10:57] Caller 1:  
+And the Albany papers would have a story on it, or the Schenectady papers, New York, and probably
 
 [00:11:05] Art Bell:  
 In microfiche archives.
@@ -2030,10 +2054,10 @@ Tommy Gold, you know, you know Tommy Gold?
 And the way it's going in about 35 years, it'll be worth financially worth bringing oil back from Mars.
 
 [01:34:50] Richard C. Hoagland:  
-George, you hear that? You want to drill in ANWR?
+George, you hear that? You want to drill in ANWR? I've got a place for you.
 
-[01:34:54] Art Bell:  
-I've got a place for you. Yes, indeed.
+[01:34:56] Art Bell:  
+Yes, indeed.
 
 [01:34:57] Richard C. Hoagland:  
 Long pipeline, very long pipeline. Anyway, Tommy Gold, who is a brilliant astrophysicist, he actually was the one who coined the term pulsar and neutron star.

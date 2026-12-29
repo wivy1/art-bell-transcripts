@@ -1754,13 +1754,25 @@ And then there's what appears to be a sunspot or something, some reflection or s
 Yeah, there may be those who say, "Well, is that supposed to be the 747?" I wouldn't have the slightest idea.
 
 [02:02:21] Caller 28 (Paul):  
-Well, the reason I was calling is I've been playing with this thing and adjusting the various the greens and the reds and the hues and the contrast and everything. Right. And I've got a very clear image of four wings on this cylinder,
+Well, the reason I was calling is I've been playing with this thing and adjusting the various the greens and the reds and the hues and the contrast and everything.
+
+[02:02:30] Art Bell:  
+Right.
+
+[02:02:31] Caller 28 (Paul):  
+And I've got a very clear image of four wings on this cylinder,
 
 [02:02:36] Art Bell:  
 Four wings.
 
 [02:02:37] Caller 28 (Paul):  
-Four wings, and it looks like they're possibly. I've been trying to discern what would be fins on the end of it, but it looks like, and it also appears to be traveling horizontally across the. I quite agree. Across the water,
+Four wings, and it looks like they're possibly. I've been trying to discern what would be fins on the end of it, but it looks like, and it also appears to be traveling horizontally across the-
+
+[02:02:52] Art Bell:  
+I quite agree.
+
+[02:02:53] Caller 28 (Paul):  
+Across the water, but-
 
 [02:02:54] Art Bell:  
 I quite agree, but it's a little hard to know the angle of the photograph. In other words, whether it was taken at a proper angle, and the reference is so far off that it's you know you really can't depend on what you're seeing there. It almost looks like the missile is going down instead of up.

@@ -368,7 +368,13 @@ Right.
 And it was right over Red Rock.
 
 [00:40:15] Art Bell:  
-Okay, over Red Rock. Yeah. View over Red Rock. Okay.
+Okay, over Red Rock.
+
+[00:40:16] Caller 6 (Alexandra):  
+Yeah.
+
+[00:40:16] Art Bell:  
+View over Red Rock. Okay.
 
 [00:40:20] Caller 6 (Alexandra):  
 We saw it at 6:15.

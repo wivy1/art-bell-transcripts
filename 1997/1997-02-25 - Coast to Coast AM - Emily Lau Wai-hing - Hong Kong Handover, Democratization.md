@@ -145,6 +145,9 @@ So report the news, but no more editorial policy.
 [00:20:03] Emily Lau Wai-hing:  
 Something like that, I guess.
 
+[00:20:04] Art Bell:  
+Mm-hmm.
+
 [00:20:05] Emily Lau Wai-hing:  
 I mean, how do you draw the line between reporting and advocacy? I mean, the mind boggles.
 
@@ -1283,7 +1286,10 @@ That's a good idea.
 And rather than there's really not a whole lot to see out in Gakona at the HAARP site except a whole bunch of antennas and barbed wire fences and whatnot.
 
 [02:07:40] Art Bell:  
-Well, we're going to get to if you were in Anchorage or Denali.
+Well, we're going to get to...
+
+[02:07:41] Caller 13 (Nelson):  
+If you were in Anchorage or Denali...
 
 [02:07:43] Art Bell:  
 Yeah, I've got you. We're going to get to hear HAARP online pretty soon. There's a big HAARP test coming up. We've got the frequencies on the website and transmit times. So if you're a ham or a SWL out there, check it out. Hey, we are coming to Alaska. Boy, are we ever coming to Alaska? Now, what I would like you to do is to get out a pen, would you please? Because when we come back from the break, I'm going to give you the numbers for the Alaskan cruise. Now, there are a lot of Alaskan cruises out there, folks. You'll hear other people talking about cruises going hither and yon, but the cruise that we're going to take to Alaska is the real thing. Now, what do I mean by the real thing? I mean that when we get to Alaska, we're not just going to cruise by the ice, the Inside Passage. Oh yeah, we'll do all of that, but we're going to go see the real Alaska, and to see the real Alaska, as any Alaskan will tell you, you can't just sort of move on by in a cruise ship. We're going to do that, all the beautiful sights, but then we're going to do so much more because we're going to Interior Alaska, Anchorage, Fairbanks, Denali. You'll be seeing the real thing. So, run and get a pencil or a pen. And after the break, I'll tell you a little bit about the Alaskan cruise. It's coming up and why you're going to want to choose this one.
@@ -1699,8 +1705,11 @@ It was just like off a movie. He's going, "Shut up, get out! I really got hurt."
 [02:29:21] Art Bell:  
 I know, here I am.
 
-[02:29:22] Caller 20:  
-Look at his bones sticking out here. I know.
+[02:29:23] Art Bell:  
+Look at his bones sticking out here.
+
+[02:29:24] Caller 20:  
+I know.
 
 [02:29:26] Caller 20:  
 You know, I said, "Do you want me to call 911 or what?" And I was just laughing at him. It was horrible. I felt so guilty.
@@ -1735,11 +1744,17 @@ Flat gone. It got thrown away in the ashtray.
 [02:30:23] Caller 20:  
 Listen, like an old World War II story. "I lost this piece of my lip."
 
-[02:30:32] Art Bell:  
-Bring a new life to the old expression, giving someone lip.
+[02:30:31] Art Bell:  
+Brings new life to the old expression, giving someone lip.
 
-[02:30:33] Art Bell:  
-I could have mailed. I got to go now. I got to go.
+[02:30:35] Art Bell:  
+I could have mailed... I got to go now.
+
+[02:30:36] Caller 20:  
+So gross.
+
+[02:30:37] Art Bell:  
+I got to go.
 
 [02:30:38] Caller 20:  
 You're sick.
@@ -1803,6 +1818,9 @@ I think it would be to take some of your past excerpts from tapes and stuff, and
 
 [02:39:39] Art Bell:  
 Maybe if we had a little beeping sound that would come on when they started lying their teeth off.
+
+[02:39:43] Caller 21 (Arnie):  
+Right.
 
 [02:39:45] Art Bell:  
 Yeah, that's a thought.

@@ -55,7 +55,13 @@ No, and as a matter of fact, it wasn't. It was from my house, but it was most fr
 All right. What was the manner of the abduction? I mean, here you are alone. No doubt, you've got to fear that. I'm sure.
 
 [00:08:37] Caller 1:  
-Well, what happened was there was a spot in the house where it seemed to happen from more frequently. It wasn't my bedroom was one spot, but there's a spot in the main floor of the house where if I went into that spot and nobody was in the house, right, I would suddenly be frozen to the spot. I just couldn't move. It would be like I became paralyzed.
+Well, what happened was there was a spot in the house where it seemed to happen from more frequently. It wasn't my bedroom was one spot, but there's a spot in the main floor of the house where if I went into that spot and nobody was in the house,
+
+[00:08:51] Art Bell:  
+Right.
+
+[00:08:52] Caller 1:  
+I would suddenly be frozen to the spot. I just couldn't move. It would be like I became paralyzed.
 
 [00:08:59] Art Bell:  
 Right.
@@ -298,10 +304,22 @@ And well, what originally did these psychiatrists say to you or diagnose you wit
 Well, you know, what's really interesting is they really don't know how to label it. They don't know what to say.
 
 [00:32:55] Art Bell:  
-So what do they say? I mean, you sit down in front of probably sit. You don't lie on a couch. You sit there and you talk with us all on a big leather chair, and you say, "Look, I've been abducted, right?" And he goes, "And writes down a little something and tell us about the abduction. And so you tell them about the abduction,
+So what do they say? I mean, you sit down in front of probably sit. You don't lie on a couch. You sit there and you talk with this fellow on a big leather chair, and you say, "Look, I've been abducted."
 
-[00:33:16] Caller 2 (Max):  
-And I mean, I tell them, and what they tell me back is that I'm a sane, credible, you know, fairly somewhat intelligent individual, and they believe that I believe the experience, and that's about as far as they can go. I had to I have a medical condition, and I have to take well, I take some pretty powerful painkillers for it, and so every now and then I have to go take the Minnesota Multiphasic Personality Test, right? And the doctor came back to me because I had to go meet with the psychologist, and he asked me questions, and you know I filled this battery of 800 questions. He said, "Well, you know, you're really sane, you're really cognizant, but there's one thing that's bothering me. You answered yes to I've had some unusual experiences in my life," and I said, 'Well,' he says, 'What's this about?' I said, 'Well, I really have.' And so, there really people in the medical field are really fascinated by this, by and large, but they don't know how to label it. Well, you said if they can't see it, then yeah. But no, I know. I guess the main point is, is that what we're doing. Some of us are really kind of starting, in a sense, to be awakened because there, there's going to be some very big things that are going to happen very soon.
+[00:33:07] Caller 2 (Max):  
+Right.
+
+[00:33:08] Art Bell:  
+And he goes, "Mm-hmm," and writes down a little something and, "Tell us about the abduction." And so you tell them about the abduction, and I mean-
+
+[00:33:17] Caller 2 (Max):  
+I tell them, and what they tell me back is that-
+
+[00:33:20] Art Bell:  
+Is.
+
+[00:33:20] Caller 2 (Max):  
+I'm, I'm a sane, credible, you know, fairly somewhat intelligent individual, and they believe that I believe the experience, and that's about as far as they can go. I had to I have a medical condition, and I have to take well, I take some pretty powerful painkillers for it, and so every now and then I have to go take the Minnesota Multiphasic Personality Test, right? And the doctor came back to me because I had to go meet with the psychologist, and he asked me questions, and you know I filled this battery of 800 questions. He said, "Well, you know, you're really sane, you're really cognizant, but there's one thing that's bothering me. You answered yes to I've had some unusual experiences in my life," and I said, 'Well,' he says, 'What's this about?' I said, 'Well, I really have.' And so, there really people in the medical field are really fascinated by this, by and large, but they don't know how to label it. Well, you said if they can't see it, then yeah. But no, I know. I guess the main point is, is that what we're doing. Some of us are really kind of starting, in a sense, to be awakened because there, there's going to be some very big things that are going to happen very soon.
 
 [00:34:47] Art Bell:  
 Very well. Were you actually, was that information imparted to you, or is that your opinion?
@@ -397,7 +415,7 @@ Is I don't know. I just know that I am surrounded by a blue light and a force wh
 Grays again.
 
 [00:39:25] Caller 3 (Woody):  
-A it's unbelievable.
+They... it's unbelievable.
 
 [00:39:30] Art Bell:  
 Are you sure?
@@ -1195,10 +1213,10 @@ And don't you find
 Well, no, I actually that's not quite fair. In other words, he was here using David as a mouthpiece, but that is not necessarily the reason that he came here.
 
 [01:34:55] Caller 10:  
-Well, he was just happen to be tuned to the radio dial and found the Art Bell show. Yeah, sure. I mean, who else deals with all of this kind of stuff?
+Well, he was just happen to be tuned to the radio dial and found the Art Bell show, huh?
 
-[01:35:03] Art Bell:  
-Me.
+[01:35:00] Art Bell:  
+Yeah, sure. I mean, who else deals with all of this kind of stuff? Me.
 
 [01:35:04] Caller 10:  
 Nobody I found out there for you, sir.
@@ -2467,16 +2485,16 @@ Anything since?
 Ah, no, not that I can recall.
 
 [02:56:56] Art Bell:  
-All right. Well, that's a real dozer. Thank you very much. You believe this? I mean, I've got really open lines here, and it has been one abductor or abductee after another, and it's just frantic. So the surveys that say that millions of Americans feel they have been abducted obviously is true, isn't it? East of the Rockies, you're on the air.
+All right. Well, that's a real doozer. Thank you very much. Can you believe this? I mean, I've got really open lines here, and it has been one abductor or abductee after another, and it's just frantic. So the surveys that say that millions of Americans feel they have been abducted obviously is true, isn't it? East of the Rockies, you're on the air. Hi.
 
 [02:57:31] Caller 22:  
-Hi. All right.
+Art?
 
 [02:57:32] Art Bell:  
-Yes. Listen.
+Yes.
 
 [02:57:33] Caller 22:  
-May I be able to remain anonymous?
+Listen, may I be able to remain anonymous?
 
 [02:57:38] Art Bell:  
 Yes.

@@ -311,7 +311,7 @@ Yeah, it's another good measure.
 [00:31:45] Bruce Goldberg:  
 Yeah, and I guess you also, by the way, another thing too is here's another interesting measure. People always talk about the finances. You know, we always like to get down to the old greenbacks.
 
-[00:31:52] Unknown Speaker 3:  
+[00:31:52] Art Bell:  
 Yeah.
 
 [00:31:52] Bruce Goldberg:  
@@ -351,7 +351,7 @@ Actually, it really wasn't. I'll tell you why. I'll tell you why that wasn't suc
 
 While I was being trained, one of the psychiatrists who was training me, he said to me, he says, you know, doctor, he says, you're a young doctor, and I was just right out of dental school, and he said, you know, most people take this course to the CE units and they go home and they put a plaque on the wall and they talk to their grandchildren about it later on, but no one ever uses it. Very few, very few of us ever ever use it. He says, you are very talented. You've got a great voice and technique, and you're very assertive. And you've got a lot of characteristics here that are ideal. So I want you to just know that, from my perspective, I want you to use this in your practice. And I said, you know, I said I drove hundreds of miles to take this class, and I didn't do it just to impress my wall with my other degrees. I said I intend to use this very fully. So that was a very nice compliment.
 
-[00:36:19] Unknown Speaker 4:  
+[00:36:19] Art Bell:  
 Yes.
 
 [00:36:20] Bruce Goldberg:  
@@ -902,7 +902,19 @@ It's okay. Any information you're going to have any kind of negative entity? The
 All right. I think I've done it on the wild card line. You're on the air with Doctor Goldberg. Hi.
 
 [01:26:52] Caller 3:  
-Good evening, Art. Hi. Hello, Doctor Goldberg. Hi. California, talking.
+Good evening, Art.
+
+[01:26:53] Art Bell:  
+Hi.
+
+[01:26:53] Caller 3:  
+Hello, Doctor Goldberg.
+
+[01:26:54] Bruce Goldberg:  
+Hi.
+
+[01:26:54] Caller 3:  
+California talking.
 
 [01:26:56] Bruce Goldberg:  
 What part, California?
@@ -919,7 +931,7 @@ I'd like to know if you could explain this experience to me. I had in the early 
 And it was like, all of a sudden, I popped my head through a, almost like a rubber boot, and like popped my head through a hole in space or something. And all of a sudden, I was looking down a 45-degree angle, at like shooting stars and cartwheels and just all kinds of fireworks and everything. You know, everything just changed.
 
 [01:27:43] Bruce Goldberg:  
-All right, now did you ever see the movie 2001? and one.
+All right, now did you ever see the movie 2001?
 
 [01:27:46] Caller 3:  
 Yeah, I've seen that. This was way before that.
@@ -952,7 +964,31 @@ Very much like what you speak of, I my experience was of a feeling of a cylinder
 You see, now what you were doing then? Let me just interrupt you. This is beautiful because you see, everybody's experience is personalized to whatever you expect. If you expect a cylinder, you get a cylinder. But what these cylinders represent are the parallel frequencies of your future options. You see?
 
 [01:29:29] Caller 4:  
-Yeah, well, that's the time thing. See, I was aware of all things being forward and backwards was all the same. Time was time. Right. I mean, kind of like in the song "Amazing Grace." When you live ten thousand years, you have as many days as when you first began. Right. Right. That was a very overwhelming feeling.
+Yeah, well, that's the time thing. See, I was aware of all things being forward and backwards was all the same. Time was time.
+
+[01:29:38] Bruce Goldberg:  
+Right.
+
+[01:29:38] Caller 4:  
+I mean, kind of like in the song "Amazing Grace." When you live-
+
+[01:29:40] Bruce Goldberg:  
+Right.
+
+[01:29:41] Caller 4:  
+-ten thousand years,
+
+[01:29:42] Bruce Goldberg:  
+Sure.
+
+[01:29:42] Caller 4:  
+you have as many days as when you first began.
+
+[01:29:44] Bruce Goldberg:  
+Right. Right.
+
+[01:29:44] Caller 4:  
+That was a very overwhelming feeling.
 
 And Art, you know, when he was explaining to you about the helicopter and trying to give you perspective on that before and after, my perception of that and how I've tried to explain it to people since is if you were sitting in the middle of your bed or a vastness somewhere, and you stacked all the books that you've ever read and all the books that you will ever read around you, and you could experience each one of those books completely as though the day you were reading them, and you could appreciate them all at one time, but that whole experience was just the ability to read.
 
@@ -1258,7 +1294,7 @@ You know what you're describing here sounds like more like an energy mist of exp
 [01:43:46] Art Bell:  
 All right, we'll have to hold it there. Thank you very much, caller, doctor. Hold on, we're at bottom of the hour. We are ruled by the clock. We will break here and be back with Doctor Bruce Goldberg. He's my guest. His latest book, The Search for Grace, was a CBS movie. Hope you caught it. If not, maybe in repeats. You're listening to the CBC Radio Network.
 
-[01:44:15] Unknown Speaker 5:  
+[01:44:15] Unknown Speaker 3:  
 Four.
 
 [01:44:26] Ross Mitchell (recording):  
@@ -1416,7 +1452,19 @@ Do- I wanted to ask you? Do you do like small group lectures or seminars?
 [01:54:22] Bruce Goldberg:  
 Well, basically, I do the Learning Annex class, and I do, I do occasional. I go, I do those, but most of the time I don't because most of my time is spent with my full-time practice here in Los Angeles.
 
-Really, do that much public speaking? Is I'm asked to do a lot, but I usually don't do that much. But occasionally, I will if the spirit moves me, and with people like you and your attitude, that usually gets me to be move a lot more than other than most.
+Really, do that much public speaking? Is I'm asked to do a lot, but I usually don't do that much.
+
+[01:54:36] Caller 13 (Joyce):  
+Oh, okay.
+
+[01:54:37] Bruce Goldberg:  
+But-
+
+[01:54:37] Art Bell:  
+All right.
+
+[01:54:37] Bruce Goldberg:  
+occasionally, I will if the spirit moves me, and with people like you and your attitude, that usually gets me to be move a lot more than other than most.
 
 [01:54:44] Caller 13 (Joyce):  
 Okay.
@@ -1595,7 +1643,7 @@ Yeah, do you have a question?
 [02:02:06] Caller 17 (Jim):  
 Yes, sir. I do.
 
-[02:02:07] Unknown Speaker 6:  
+[02:02:07] Art Bell:  
 Go ahead.
 
 [02:02:07] Caller 17 (Jim):  

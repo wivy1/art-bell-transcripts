@@ -239,13 +239,16 @@ Nor, nor do all of those people who are constantly hurling attacks at America as
 I'll bet there's some blacks out there who would say to you, "Now here he is. I'm listening to this guy. a black guy who ran away to be a white man. You know, wanted to be, wanted to live on the Ponderosa.”
 
 [00:29:22] Emmanuel McLittle:  
-Yes, not wanted to do live on a small Ponderosa.
-
-[00:29:29] Emmanuel McLittle:  
-I have experience.
+Yes. Not wanted to. Do live on a small Ponderosa. I have experience.
 
 [00:29:29] Art Bell:  
-Yeah, but you don't understand. They'd be coming at you. I do understand from that place of anger. They'd be saying, "Well, he's a black man, maybe only in skin color. Only he's a white man now in his head."
+Yeah, but you don't understand. They'd be coming at you from that-
+
+[00:29:31] Emmanuel McLittle:  
+I do understand.
+
+[00:29:32] Art Bell:  
+From that place of anger. They'd be saying, "Well, he's a black man, maybe only in skin color. Only he's a white man now in his head."
 
 [00:29:40] Emmanuel McLittle:  
 But if I would allow that kind of criticism to put a boulder in the road of my dreams, I would be back there with them, slapping backs and playing gin rummy. But I'm not, you see, and I say it out of no anger and malice whatsoever.
@@ -898,10 +901,7 @@ And I've lived about half my life in Los Angeles, half in Detroit.
 All right.
 
 [01:11:22] Caller 2:  
-I'm from Detroit.
-
-[01:11:24] Caller 2:  
-And I'm 54 years old. And by the way, how old is Emmanuel?
+I'm from Detroit. And I'm 54 years old. And by the way, how old is Emmanuel?
 
 [01:11:29] Emmanuel McLittle:  
 47.
@@ -1248,8 +1248,11 @@ Yes,
 [01:21:10] Caller 4:  
 It is. I have a question, sir. I respect everything you've done, and I commend you for making something of yourself. My question is, I am involved in an interracial marriage. My husband is 45. I'm 37 and Caucasian.
 
-[01:21:27] Caller 4:  
-Yeah. We it is our second marriage. I was 25 when we were married. I was pregnant at the time. We had been seeing each other a couple of years, and I find what you're saying about the naturalness of non interracial marriages, I don't get the naturalness of it.
+[01:21:27] Emmanuel McLittle:  
+Yeah.
+
+[01:21:28] Caller 4:  
+We- it is our second marriage. I was 25 when we were married. I was pregnant at the time. We had been seeing each other a couple of years, and I find what you're saying about the naturalness of non interracial marriages, I don't get the naturalness of it.
 
 [01:21:51] Emmanuel McLittle:  
 Well, you see, I don't want to get too psychological and talk to you about your personal relationship. Well, I'm just saying it's a decision that you made that I wouldn't make. That's all I have to say about that. I wouldn't do that. But there is sometimes there are conflicts with people of the same race that should not be ran from, should be dealt with. There even ought to be a struggle not to leave. That there is something to learn about each individual during this struggle, and the tendency to run away from it is a dead giveaway that there is something about yourself, not your mate, that you don't want to see. And if life isn't about seeing and developing as a result of progressively more seeing, then it isn't anything. So the reason that I wouldn't do it is because I think that marriage is the second opportunity for us to deal with parents, peers, all over again from a mature point of view.
@@ -1555,16 +1558,19 @@ Ah, good morning, Art. Good morning, Emmanuel.
 Good morning, sir.
 
 [01:38:18] Caller 5:  
-Grew up on Mack Avenue. Ah,
+Grew up on Mack Avenue.
 
-[01:38:20] Emmanuel McLittle:  
-East Side.
+[01:38:19] Emmanuel McLittle:  
+Ah, East Side.
 
 [01:38:21] Caller 5:  
-But I live in Bloomfield Hills now. Ah,
+But I live in Bloomfield Hills now.
 
-[01:38:24] Emmanuel McLittle:  
-You too have made a transition. Sort of.
+[01:38:22] Emmanuel McLittle:  
+Ah, you too have made a transition.
+
+[01:38:27] Caller 5:  
+Sort of.
 
 [01:38:28] Emmanuel McLittle:  
 Yes.
@@ -1843,13 +1849,10 @@ You, you, you know what I'm saying.
 I know what you're trying to find.
 
 [01:54:59] Emmanuel McLittle:  
-Two-thirds of everybody that's ever lived marry their own kind. Do you think that that's crazier than the opposite? I mean, how do you explain that?
+Two-thirds of everybody that's ever lived marry their own kind. Do you think that that's crazier than the opposite? I mean, how do you explain that? I'm trying to find- How do you explain that?
 
-[01:55:07] Caller 7:  
-I'm trying to find.
-
-[01:55:08] Caller 7:  
-How do you explain that? By saying we have, oftentimes, we have limited choices. Fortunately, I grew up in an area where I had a variety of choices and a variety of people I could get to know and interact with, and it broadened my horizon. But
+[01:55:09] Caller 7:  
+I'm explaining it by saying we have, oftentimes, we have limited choices. Fortunately, I grew up in an area where I had a variety of choices and a variety of people I could get to know and interact with, and it broadened my horizon. But
 
 [01:55:21] Emmanuel McLittle:  
 It still happens in America, where we're one big pot in America, and yet most people marry their own kind. And you think that because they have limited choices?
@@ -1857,11 +1860,8 @@ It still happens in America, where we're one big pot in America, and yet most pe
 [01:55:33] Caller 7:  
 If most people engage in a certain activity, it doesn't condemn it nor does it make it right. In America,
 
-[01:55:41] Emmanuel McLittle:  
-So.
-
-[01:55:42] Emmanuel McLittle:  
-Something's wrong with blacks who marry blacks.
+[01:55:39] Emmanuel McLittle:  
+So something's wrong with blacks who marry blacks.
 
 [01:55:45] Caller 7:  
 Something's wrong with people who think we should be limited in our choices of our friendships and marriages based on skin color.
@@ -2025,14 +2025,20 @@ No, sir, your numbers are incorrect because when we talk about the percentages, 
 [02:01:45] Emmanuel McLittle:  
 Yes, that's correct.
 
-[02:01:46] Emmanuel McLittle:  
+[02:01:46] Art Bell:  
+Uh-huh.
+
+[02:01:47] Emmanuel McLittle:  
 And this is quite blunt, but many of those who are in jail who happen to be black-they're there because they committed crimes, and sadly, some of those crimes were committed because for 30 years we've actually been encouraged to, and in subliminal ways we've been given messages that it's okay to hate whites, that it's okay to rape, rob, and steal from them, and we can even make songs and rap music and movies that actually depict our hate for whites, and we've been encouraged to do this.
 
 [02:02:24] Art Bell:  
 Is that a culture, Emmanuel?
 
-[02:02:28] Emmanuel McLittle:  
-It's political. It's political.
+[02:02:27] Emmanuel McLittle:  
+It's political.
+
+[02:02:28] Art Bell:  
+It's political.
 
 [02:02:29] Emmanuel McLittle:  
 Yes.
