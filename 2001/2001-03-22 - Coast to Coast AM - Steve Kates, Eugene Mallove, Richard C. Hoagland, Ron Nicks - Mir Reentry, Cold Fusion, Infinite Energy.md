@@ -1397,13 +1397,13 @@ Well, but you can't quite go down to Kmart. Ah, you spent a lot of money on your
 So did you.
 
 [02:05:43] Richard C. Hoagland:  
-Before we left Las Vegas, we spent a lot of money on ours.
+Before we left Placitas, we spent a lot of money on our system.
 
 [02:05:47] Art Bell:  
-That's right.
+That's right. I agree.
 
 [02:05:48] Richard C. Hoagland:  
-I agree. People are not in that position. Alternative power is still priced out of the range of most consumers. What most consumers want to be able to do, because they can only afford to do that is basically go to the wall, flip a switch, and have the lights come on.
+Most people are not in that position. Alternative power is still priced out of the range of most consumers. What most consumers want to be able to do, because they can only afford to do that is basically go to the wall, flip a switch, and have the lights come on.
 
 [02:06:04] Art Bell:  
 That's right.

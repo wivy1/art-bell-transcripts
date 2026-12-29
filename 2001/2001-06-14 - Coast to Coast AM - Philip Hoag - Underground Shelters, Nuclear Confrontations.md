@@ -1253,9 +1253,9 @@ That's correct, and not only that, because we're trying to be such good guys and
 Why?
 
 [01:19:17] Philip Hoag:  
-Just to be because of the heavy disarmament camp in Washington and the fact that we had to be so compliant with these treaties that the Russians and Chinese were violating.
+Just to be because of the heavy disarmament camp in Washington and the fact that we had to be so compliant with these treaties that the Russians and Chinese were violating. Well-
 
-[01:19:30] Art Bell:  
+[01:19:31] Art Bell:  
 Well, you know, I'm a realist, and I realize we still live in a rough and tumble world. But somewhere between building a full space-based God knows what and doing nothing, there's got to be some sort of happy medium.
 
 [01:19:49] Philip Hoag:  
@@ -1382,7 +1382,13 @@ Understand, and it would just devastate electronics.
 You bet, it absolutely would. Now, Jerry interjects this. I bet you have seen the latest made-for-Showtime movie remake of On the Beach. Jerry says, "Look, if they launch all the nukes at once, and we do, it simply won't matter. None of this will matter, and it's a point. I mean, if we have a full nuclear exchange, it's over anyway."
 
 [01:29:05] Philip Hoag:  
-Well, no, and let me qualify and explain that.
+Well, no.
+
+[01:29:07] Art Bell:  
+Well-
+
+[01:29:07] Philip Hoag:  
+And let me qualify and explain that.
 
 [01:29:10] Art Bell:  
 Yes, please do.

@@ -645,7 +645,13 @@ Yes, I actually am.
 Okay. All right. Let's go through this. I mean, when did you realize that your wife was, well, one of them?
 
 [00:40:21] Caller 10:  
-Okay. Well, you see, here's the thing. You don't really. Okay. It's not like I married a gray alien from the sky that she crash landed, and it was like.
+Okay. Well, you see, here's the thing. You don't really. Okay. It's not like I married a gray alien from the sky that she crash landed-
+
+[00:40:36] Art Bell:  
+Oh!
+
+[00:40:37] Caller 10:  
+And it was like E.T., Art, you know what I mean?
 
 [00:40:37] Art Bell:  
 I know. I know. Oh, I know. Listen.

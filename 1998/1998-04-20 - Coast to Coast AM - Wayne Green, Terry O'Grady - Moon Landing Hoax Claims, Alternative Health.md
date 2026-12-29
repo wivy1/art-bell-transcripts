@@ -1286,10 +1286,10 @@ Right.
 When people go through military tech schools, I can tell you right now, they're module replacers, is what they are.
 
 [00:57:03] Wayne Green:  
-Exactly. No, the electronic technician that we knew 50 years ago is gone.
+Exactly. No, the electronic technician that we knew 50 years ago is gone. When I went through a radio tech-
 
 [00:57:12] Art Bell:  
-Yeah, gone forever.
+Yeah. Yeah, gone forever.
 
 [00:57:14] Wayne Green:  
 When I went through radio school in the Navy or radio technician school, we learned how to fix anything.
@@ -1740,10 +1740,10 @@ Yeah, how many times have you been a millionaire? By the way.
 Oh Lordy, I don't know how many times.
 
 [01:20:28] Art Bell:  
-You know, in America, when a person gets to be a millionaire, they're supposed to stay that way. You know, the rich get richer and the poor get poorer. But you get rich and poor and rich and poor and rich and poor.
+You know, in America, when a person gets to be a millionaire, they're supposed to stay that way. You know, the rich get richer and the poor get poorer. But you get rich and poor and rich and poor and rich and poor. Why?
 
 [01:20:37] Wayne Green:  
-Why? Well, on account of I don't really have any interest in money, and I just let other people take care of it, and they do. And I'm interested in doing things and making things happen, and I do that very successfully. And the money, I just don't really care a lot, one way or the other. You know, if you're going to manage money, that's a business in itself.
+Well, on account of I don't really have any interest in money, and I just let other people take care of it, and they do. And I'm interested in doing things and making things happen, and I do that very successfully. And the money, I just don't really care a lot, one way or the other. You know, if you're going to manage money, that's a business in itself.
 
 [01:21:01] Art Bell:  
 Well, I mean, you do write about how to make money.

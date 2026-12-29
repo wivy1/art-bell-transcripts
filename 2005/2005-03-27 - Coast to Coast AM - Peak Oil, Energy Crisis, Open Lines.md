@@ -282,10 +282,10 @@ Well, I'm in Canada, so right now we pay approximately. Well, tonight it was 83.
 Yikes! We don't have viewers in either country. We have listeners, though.
 
 [00:37:13] Caller 5:  
-Oh, yes.
+Oh, yes, I'm-
 
 [00:37:13] Art Bell:  
-I'm - so $3.34 or so per gallon.
+And so, so $3.34 or so per gallon.
 
 [00:37:17] Caller 5:  
 Yes, per gallon.
@@ -2049,10 +2049,10 @@ Yes, yes, and you know, I live in a narrow little world, right? I'm a ham radio 
 Yeah, that's really wild that you had this guy on about this fuel situation, chemical, because that's exactly what I was going to talk about.
 
 [02:05:54] Art Bell:  
-What? Well,
+What? What?
 
 [02:05:56] Caller 23:  
-Suppose there was a guy in the fifties that lived, and he was a chemist, and this guy worked for Halliburton, of all things. And the kids around the neighborhood, this guy was always tinkering around in his garage, and we had motor scooters. And the guy says, "Come over here. I'm going to show you something." And he takes some water and some chem some chemicals and puts it together, and it fuses around. And then all of a sudden, it smells like gasoline. And he pours it in the motorcycle and says, "Now ride your motorcycle."
+Well, suppose there was a guy in the fifties that lived, and he was a chemist, and this guy worked for Halliburton, of all things. And the kids around the neighborhood, this guy was always tinkering around in his garage, and we had motor scooters. And the guy says, "Come over here. I'm going to show you something." And he takes some water and some chem some chemicals and puts it together, and it fuses around. And then all of a sudden, it smells like gasoline. And he pours it in the motorcycle and says, "Now ride your motorcycle."
 
 [02:06:32] Art Bell:  
 Yeah.

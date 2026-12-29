@@ -2406,7 +2406,7 @@ That's a very special place that's been created for people like you and your lis
 That may be their future indeed. But-
 
 [02:30:27] J.C.:  
-Mister Bell, if you let me just get one word in when I call, I can never you never let me speak.
+Mister Bell, if you let me just get one word in when I call, I can never- You never let me speak!
 
 [02:30:36] Art Bell:  
 Speak.

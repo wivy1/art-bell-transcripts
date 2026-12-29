@@ -248,7 +248,13 @@ So does that mean that when they get signals like that, then down deep somewhere
 Yes, most rocks on the continents have quartz in them, and most of our beach sands are made up of quartz. But if you go over to Hawaii, you don't have any quartz.
 
 [00:15:47] Art Bell:  
-So we get these electromagnetic bursts. Yeah. But there's a big difference between listening down in the hertz range, very low, and television, which is, you know, that's UHF.
+So we get these electromagnetic bursts.
+
+[00:15:51] Jim Berkland:  
+Yeah.
+
+[00:15:52] Art Bell:  
+But there's a big difference between listening down in the hertz range, very low, and television, which is, you know, that's UHF.
 
 [00:16:00] Jim Berkland:  
 Mm-hmm. Well, there's a whole range of frequencies and harmonics and everything else that, and it that adds to the complexity.

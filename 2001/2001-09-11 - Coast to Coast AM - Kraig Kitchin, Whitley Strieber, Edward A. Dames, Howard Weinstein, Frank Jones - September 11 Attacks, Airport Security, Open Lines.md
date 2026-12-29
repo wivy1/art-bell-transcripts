@@ -1258,7 +1258,7 @@ Well, the nature of the strike itself, the word "conventional" has been bandied 
 Frank, what good is any terrorist act unless you claim credible credit for having done it and tell the world why? Otherwise, what cause have you forwarded?
 
 [01:36:45] Frank Jones:  
-Well, they are still in the they're still in the mode of sitting back and doing their damage assessment. They have achieved their objectives, and if I can pass any salt on to the individuals that say, well, this is just the first strike and it's going to continue, this type of action against United States fits very typical jihad type of MOs. They have achieved their objectives. You know, of course, it's clear from the number of airliners hijacked and the targets that were engaged that if you just want to boil it down to simple percentages, they were 75% successful. Their-
+Well, they are still in the they're still in the mode of sitting back and doing their damage assessment. They have achieved their objectives, and if I can pass any salt on to the individuals that say, well, this is just the first strike and it's going to continue, this type of action against United States fits very typical jihad type of MOs. They have achieved their objectives. You know, of course, it's clear from the number of airliners hijacked and the targets that were engaged that if you just want to boil it down to simple percentages, they were 75% successful. Their fundamental-
 
 [01:37:28] Art Bell:  
 Then there is no agenda or objective beyond the terror itself?

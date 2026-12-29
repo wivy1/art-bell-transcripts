@@ -2305,10 +2305,16 @@ You just kept going.
 And I just kept going. I never went in those bomb tunnels again.
 
 [02:35:49] Art Bell:  
-Maybe you know a little something about earthquakes. I mean, when an earthquake occurs, I watch the USGS site. They always set the preliminary depth at 33 kilometers. Then later, they give you the real depth. And earthquakes seem to occur usually closer to the surface, not that far down. But you know, there were some earthquakes, I think about a year ago, that occurred down in the area where you're going, incidentally, that were hundreds of miles beneath the earth. You aware of that? You know about- there were-
+Maybe you know a little something about earthquakes. I mean, when an earthquake occurs, I watch the USGS site. They always set the preliminary depth at 33 kilometers. Then later, they give you the real depth. And earthquakes seem to occur usually closer to the surface, not that far down. But you know, there were some earthquakes, I think about a year ago, that occurred down in the area where you're going, incidentally, that were hundreds of miles beneath the earth. You aware of that? You know about-
 
 [02:36:25] Bonnie Crystal:  
-Yes, and that is- areas where caves are a lot of times are areas where there's been a lot of tectonic activity, and places where there's been tremendous activity of the plates of the earth, the tectonic plates, which is what forms the earth. They sort of float on the surface of the earth geologically, and where these crumple together and form these mountains are prone to earthquakes, and they also is a good place to find caves. But the thing about caves are most of the ones that I've been in have existed for hundreds of thousands, if not millions of years.
+There were, yes.
+
+[02:36:26] Art Bell:  
+Yeah.
+
+[02:36:26] Bonnie Crystal:  
+And that is- areas where caves are a lot of times are areas where there's been a lot of tectonic activity, and places where there's been tremendous activity of the plates of the earth, the tectonic plates, which is what forms the earth. They sort of float on the surface of the earth geologically, and where these crumple together and form these mountains are prone to earthquakes, and they also is a good place to find caves. But the thing about caves are most of the ones that I've been in have existed for hundreds of thousands, if not millions of years.
 
 [02:37:08] Art Bell:  
 Somewhat comforting.
@@ -2416,10 +2422,10 @@ Okay, and they- did I hear correctly they caught a 20-pound lizard and this was 
 Right. They also caught a 25-pound rat.
 
 [02:40:30] Art Bell:  
-What?
+What? What?
 
-[02:40:31] Caller 10 (Ralph):  
-What? Are there any pictures of this lizard? I raise monitor lizards, and I'm thinking that the only lizards that really get upwards of 20, 25 pounds would be your varanid species. Is- are there any pictures of this animal available?
+[02:40:33] Caller 10 (Ralph):  
+Are there any pictures of this lizard? I raise monitor lizards, and I'm thinking that the only lizards that really get upwards of 20, 25 pounds would be your varanid species. Is- are there any pictures of this animal available?
 
 [02:40:51] Bonnie Crystal:  
 Well, you know, originally there were small dinosaurs that were about the size of a chicken, and there's been you know a lot of connection made between birds and prehistoric lizards and that sort of thing. And there still are very large lizards. The particular one that I was talking about, we found the tracks of it, and it was identified as being that from people who study the tracks of animals, scientists who study the tracks of animals. We went looking as much as we could, but it didn't want to be found by us.
@@ -2848,10 +2854,10 @@ Yes, I know.
 So they're doing all the study in order to do that.
 
 [03:04:18] Art Bell:  
-Do you have any comments on that? I mean, I live not that far from the proposed nuclear site.
+Do you have any comments on that? I mean, I live not that far from Yucca.
 
-[03:04:24] Bonnie Crystal:  
-Right.
+[03:04:23] Bonnie Crystal:  
+The proposed nuclear site, right?
 
 [03:04:24] Art Bell:  
 The Yucca area. Yeah.

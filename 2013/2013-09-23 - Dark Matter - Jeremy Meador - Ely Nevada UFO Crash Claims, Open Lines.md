@@ -107,7 +107,13 @@ All right.
 Like right next to the computer. If I-
 
 [00:23:08] Art Bell:  
-All right, it's close. Well, we'll hope for the best. I it's hard to know where to begin because I hate to say this, and you know I appear ignorant, but I never heard of the Ely crash.
+All right.
+
+[00:23:09] Jeremy Meador:  
+It's close.
+
+[00:23:10] Art Bell:  
+Well, we'll hope for the best. It's hard to know where to begin because I hate to say this, and you know I appear ignorant, but I never heard of the Ely crash.
 
 [00:23:26] Jeremy Meador:  
 Not very many people have actually.
@@ -266,7 +272,7 @@ Yeah, isn't that interesting? Same day of the year, huh? July 7th.
 Oh yeah, five years later.
 
 [00:36:34] Art Bell:  
-Wow. All right, so no police report. Nevertheless, the police were there. One child ended up in the hospital. This is a really quite a story. It's quite a story, and how substantiated do you feel, Jeremy? All this is.
+Wow. All right, so no police report. Nevertheless, the police were there. One child ended up in the hospital. This is really quite a story. It's quite a story, and how substantiated do you feel, Jeremy, all this is?
 
 [00:36:55] Jeremy Meador:  
 I think it's way underlooked, and I think the whole case in general should be talked about more, and more people should know about it than already than that do already personally.
@@ -782,7 +788,13 @@ Do you have any idea why they would have it set in their minds that if UFO had c
 Well, I guess in the past they thought that if one UFO had been there, there had been another, or there would be another. They were thinking this because I guess in the past I don't know if it was Roswell or something. They were getting heavy UFO activity in the area where another you have UFO had crashed in the past. I think they were saying it came from. I think Kecksburg was what the guy was saying, but these radar towers they built them on three mountains overlooking Ely. Squaw Peak, ironically, is where the main station was put, where they were seeing those aliens on the mountain, and it's overlooking the crash site of the southern crash site, so I don't know if that's just a coincidence. I kind of think not, but
 
 [01:15:53] Art Bell:  
-Okay. Anyway, you've said that you have had run-ins with Men in Black while you were doing research on this crash.
+Okay.
+
+[01:15:53] Jeremy Meador:  
+Anyway, so-
+
+[01:15:54] Art Bell:  
+You've said that you have had run-ins with Men in Black while you were doing research on this crash.
 
 [01:16:04] Jeremy Meador:  
 Oh yeah.
@@ -1163,7 +1175,13 @@ Okay. All right, so they didn't quite get it right.
 Yeah. Well, something else I'd like to mention is civilians and Project Blue Book both say that there was B-36 bombers flying low over the crash sites, like Simblack, right after they happened. I guess the ones in the north sooner than the ones in the south. But I guess there were these B-36s flying around, circling the area. That's something else I found was pretty interesting.
 
 [01:49:42] Art Bell:  
-All right, is there anything further to be seen up there? If somebody goes into the Ely area now and finds the site that you talked about, are there still things to be picked up and to be seen?
+All right, is there anything further to be seen up there? If somebody goes into the Ely area now and finds the site that you talked about,
+
+[01:49:53] Jeremy Meador:  
+Yeah.
+
+[01:49:54] Art Bell:  
+Are there still things to be picked up and to be seen?
 
 [01:50:00] Jeremy Meador:  
 If you go to the site that's near McGill and Cherry Creek, there are rocks similar to the one that I was given out there. I didn't want to take all of them, but there are similar rocks out there. I don't know.

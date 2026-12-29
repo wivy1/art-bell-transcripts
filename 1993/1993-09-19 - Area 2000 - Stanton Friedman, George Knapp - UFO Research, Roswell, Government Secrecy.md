@@ -141,7 +141,7 @@ Great time zones.
 [00:14:38] Art Bell:  
 Yeah. Yeah. As a matter of fact, it's a better connection than I've had with some people a time zone or two away. So I'm thankful.
 
-And Mr. Friedman, I'm an extremely great collaborator with you. And of course, as you know, the station which we're broadcasting is very much adjacent to the site of Area 51, and there was a big deal with rumors, or I'm sure you well know the story, and George indicated the two of you had some disagreement on the credibility of the Roswell story. What are your comments?
+And Mr. Friedman, I'm going to start out right where we left off with George. Of course, as you know, the station which we're broadcasting is very much adjacent to the site of Area 51, and there was a big deal with Bob Lazar. I'm sure you well know the story. And George indicated the two of you had some disagreement on the credibility of the Lazar story. What are your comments?
 
 [00:15:11] Stanton Friedman:  
 I think you have to separate the story into two parts. One is is Bob Lazar telling the truth about himself, and the other is are there underground bases with alien vehicles there or bases at least where vehicles are being researched?

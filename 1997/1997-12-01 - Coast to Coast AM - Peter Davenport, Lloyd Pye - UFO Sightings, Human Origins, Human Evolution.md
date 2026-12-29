@@ -149,10 +149,10 @@ First of all, I'm a pilot, former flight instructor. The one thing you teach a s
 Oh boy!
 
 [00:20:13] Peter Davenport:  
-Under normal circumstance, and we've heard no other reports of this. I want to emphasize that. Under ordinary circumstances, I just make a mental note of it and not do anything with it. But we had a similar report on the 14th of November of truckers who were driving in southwestern Washington. This was that Friday night when all those lights went over the Northwest that I reported on your program that night. Oh yes.
+Under normal circumstance, and we've heard no other reports of this. I want to emphasize that. Under ordinary circumstances, I just make a mental note of it and not do anything with it. But we had a similar report on the 14th of November of truckers who were driving in southwestern Washington. This was that Friday night when all those lights went over the Northwest that I reported on your program that night.
 
-[00:20:36] Art Bell:  
-Oh, of course.
+[00:20:35] Art Bell:  
+Oh yes. Oh, of course.
 
 [00:20:37] Peter Davenport:  
 And days afterwards, we got a very interesting report from a gentleman who also has a ship's compass mounted on a fixed mount in his yard, and he reports that it has gone on at least one occasion cattywampus. I do not know the details of that, but the other thing he added is that when those lights were going over the northwest that Friday night again, the 14th of November. A bunch of truckers on the interstate got on their CBs to report to one another that their magnetic compasses were going haywire.
@@ -1658,10 +1658,10 @@ No.
 Okay, I'll give you a quick rundown of that.
 
 [02:45:24] Art Bell:  
-Well, I listen. It really does.
+Well, I- listen, it really does-
 
-[02:45:26] Caller 14 (Stephen):  
-Really quick.
+[02:45:25] Caller 14 (Stephen):  
+I'll make it really quick.
 
 [02:45:26] Art Bell:  
 It's got to relate to what we're talking about now.
@@ -1955,19 +1955,19 @@ Good morning.
 This is Paul in Philadelphia. Hello, Mister Pye.
 
 [03:04:19] Lloyd Pye:  
-Hello. How are you, Paul?
+Hello. How are you? Paul, did you say?
 
-[03:04:21] Caller 19 (Paul):  
-Good.
+[03:04:20] Caller 19 (Paul):  
+Pretty good. What's that?
 
 [03:04:22] Lloyd Pye:  
-What's that? You said Paul.
+You said Paul?
 
 [03:04:23] Caller 19 (Paul):  
-Yes.
+Yes. Uh-huh.
 
 [03:04:23] Lloyd Pye:  
-Uh-huh. Okay.
+Okay.
 
 [03:04:24] Caller 19 (Paul):  
 Yes, I appreciate the idea that the evolutionary theory and the and creation have their problems. I do see that the problem I have with the Sumerian picture is that I have no reason to assume that that if there were Anunnaki, which I don't know for myself, but if I assume that there were, I have no reason to know that they were telling the truth to the Sumerians.

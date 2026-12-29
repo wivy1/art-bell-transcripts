@@ -1739,10 +1739,16 @@ I was out of work and I was really unemployed. I was out of work for about six m
 What was your job? I mean,
 
 [01:35:32] Chuck Barris:  
-My job was to watch Dick. Is it the silliest thing you ever heard at the time?
+My job was to watch Dick. Is it the silliest thing you ever heard at the time? But at the time it made sense.
+
+[01:35:37] Art Bell:  
+You were supposed to watch him?
+
+[01:35:39] Chuck Barris:  
+Well-
 
 [01:35:39] Art Bell:  
-But you were supposed to watch him? Well, oh, I mean, what were you waiting for? Some envelope to get you know?
+Oh, I mean, what were you waiting for? Some envelope to get you know?
 
 [01:35:42] Chuck Barris:  
 Yeah.

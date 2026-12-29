@@ -176,16 +176,22 @@ Right.
 But they estimated that from the quality of the appearance of the object, they were looking at something that was maybe 1,000 or 2,000 feet in the air directly above their head. There was a group of five adults in Dewey, Arizona, that saw this thing directly above them. They stopped. They saw it coming at them from the north northwest. They pulled off the road. They were on their way into Prescott Valley to go bowling, pulled off the road and they stopped in a shopping center parking lot and watched this thing for two, three, maybe even four minutes directly above them. Nobody heard any sound whatsoever. The object at one point was seen to shoot a bolt of red light down at the ground.
 
 [00:25:23] Art Bell:  
-Really,
+Really?
 
 [00:25:23] Peter Davenport:  
-The lights on the leading edge of the object changed colors. Just all sorts of reports was seen by doctors, by pilots, by professional people, by engineers.
+The lights
+
+[00:25:24] Art Bell:  
+Really?
+
+[00:25:24] Peter Davenport:  
+on the leading edge of the object changed colors. Just all sorts of reports was seen by doctors, by pilots, by professional people, by engineers.
 
 [00:25:34] Art Bell:  
-Peter, did anybody observe any substance to the space in between the lights? Yeah,
+Okay. Peter, did anybody observe any substance to the space in between the lights?
 
-[00:25:45] Peter Davenport:  
-You know that's curious. Art. Some people said that you could see stars between the individual lights. Other people said that you could not. You could make out the outline of the object and that it was solid. People, we got many very very good drawings. We invariably ask for three things: a written brief written account of what people experienced, a drawing, and a map that will allow them to show where they were at the time of their sighting. The interesting thing is that almost everybody describes it as being the same shape. Until it gets down to Tucson, we have a few reports from Tucson from people who claim that the lights broke up and they arranged themselves in a nose to tail fashion. Seven, somewhere between seven and nine lights, and then they went streaking off nose to tail, I believe they said to the south, probably towards Mexico. So it is one of the most mysterious objects that we have ever had to handle on the hotline. To this day, I don't know what it was. One report, interestingly, came from five people who were driving on the interstate from Tucson northwest up to Phoenix. They believe they were driving directly under it at 80 miles an hour for approximately five minutes before they got out from under it. That's how large it was.
+[00:25:44] Peter Davenport:  
+Yeah. You know, that's curious, Art. Some people said that you could see stars between the individual lights. Other people said that you could not. You could make out the outline of the object and that it was solid. People, we got many very very good drawings. We invariably ask for three things: a written brief written account of what people experienced, a drawing, and a map that will allow them to show where they were at the time of their sighting. The interesting thing is that almost everybody describes it as being the same shape. Until it gets down to Tucson, we have a few reports from Tucson from people who claim that the lights broke up and they arranged themselves in a nose to tail fashion. Seven, somewhere between seven and nine lights, and then they went streaking off nose to tail, I believe they said to the south, probably towards Mexico. So it is one of the most mysterious objects that we have ever had to handle on the hotline. To this day, I don't know what it was. One report, interestingly, came from five people who were driving on the interstate from Tucson northwest up to Phoenix. They believe they were driving directly under it at 80 miles an hour for approximately five minutes before they got out from under it. That's how large it was.
 
 [00:27:05] Art Bell:  
 Wow.
@@ -1574,10 +1580,10 @@ Right.
 Dan Rather, in fact, ran that footage because I delivered a copy to CBS, and I think one of the local news stations, yes, Channel 15, ran that footage.
 
 [01:50:47] Art Bell:  
-And
+Mm-hmm.
 
 [01:50:48] Bill Hamilton:  
-I think some of it was also seen on Extra.
+And I think some of it was also seen on Extra.
 
 [01:50:52] Art Bell:  
 On Extra? Oh, that-that's where I saw it. That's where I saw it on Extra. All right. I don't know even what to make of all that. But add to that now the high strangeness we have of this alert going on 13 hours that I know of.

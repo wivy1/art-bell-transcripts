@@ -55,7 +55,7 @@ Yes, correct. Throughout the evening, it was a major, major story.
 And if I understand from your letter, at around 8:30 that night, lights went out in your neighborhood too.
 
 [00:09:15] Unknown Speaker 1 (recording):  
-Yes, that is- That's exactly the case. The lights went out, and of course, this was a great concern to me. I was keeping in mind what I had seen earlier today, earlier in that day, what the news story was on the East Coast, and then the fact that we had the lights go out in our neighborhood. I just couldn't help it but feel into that there was something more than just a coincidence.
+Yes, that is- That's exactly the case. The lights went out, and of course, this was a great concern to me. I was keeping in mind what I had seen earlier today, earlier in that day, what the news story was on the East Coast, and then the fact that we had the lights go out in our neighborhood. I just couldn't help it but feel into that there was something more than just a coincidence here.
 
 [00:09:45] Linda Moulton Howe (recording):  
 Right. And when you went to the window and to look at the power lines, what did you see?
@@ -147,7 +147,7 @@ Intelligent talk right here on Talk Radio 102 FM.
 From the Kingdom of Nye, you're in Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [00:27:13] Art Bell:  
-Well, all of that is, of course, true except the Coast to Coast AM part. That's my weekday show. The numbers, however, are absolutely the same. Now to Sean David Morton- And Morton, hi, Sean.
+Well, all of that is, of course, true except the Coast to Coast AM part. That's my weekday show. The numbers, however, are absolutely the same. Now to Sean David Martin- And, uh, Sh- uh, Morton. Hi, Sean.
 
 [00:27:28] Sean David Morton:  
 Good evening, Art. How are you tonight?
@@ -187,7 +187,13 @@ Then you can take it up to the fact that now we're entering the planet itself, w
 Well, the only good news as far as Edgar Cayce goes is that Mr. Cayce hasn't had a real good success rate. He was right virtually about everything up until about 1972, and then things began to change so rapidly that his two major predictions were the eruption of a volcano in the Pacific Northwest in the late 1970s, and of course, Mount St. Helens erupted in 1980, and the collapse of the Russian Empire, and he said that that would also happen in the end of the 1980s, which of course that did. But there's been a lot of various things changing, which then leads up to my prophecies and my predictions.
 
 [00:37:05] Art Bell:  
-It does, and that's a good point to jump from, Sean. When we come back in just a moment, I would like to review some of the prophecy and prediction you made this program.
+It does, and that's a good point to jump from, Sean.
+
+[00:37:09] Sean David Morton:  
+Okay.
+
+[00:37:09] Art Bell:  
+When we come back in just a moment, I would like to review some of the prophecy and prediction you made this program.
 
 [00:37:14] Sean David Morton:  
 Good.
@@ -196,13 +202,19 @@ Good.
 All right, and we'll do that in just a moment.  Sean David Morton? Sean, among other things, you predicted - this may be one you missed on - an assassination. Is that correct?
 
 [00:37:26] Sean David Morton:  
-Yes, it did. A couple of them actually.
+Yes, I did.
+
+[00:37:27] Art Bell:  
+And-
+
+[00:37:27] Sean David Morton:  
+Uh, a couple of them actually.
 
 [00:37:29] Art Bell:  
 Yes.
 
 [00:37:29] Sean David Morton:  
-The first one, which I talked about, and did we talk about Clinton?
+The first one, which I talked about, and did we talk about- did we talk about Clinton?
 
 [00:37:35] Art Bell:  
 Yes.
@@ -238,7 +250,13 @@ Okay, to give you the specific vision that I had on this, it had something to do
 So in other words, you do have specific visions, then?
 
 [00:41:43] Sean David Morton:  
-Well, yes, and the- Well, let me finish what I was saying is that then it's weird because after you get the vision, there's a whole cascade of feelings that one gets. When I do my meditations about things that are connected to it, and there's some kind of foreign involvement that was going on. It had something to do with Bosnia-Herzegovina, the Serbians, whether or not there was some connection with this. And I had been talking about somehow this event occurring being linked to Bosnia-Herzegovina. That if he took action there, that the chain of events would lead up to this political assassination occurring.
+Well, yes, and the- Well, let me finish what I- what I was saying is-
+
+[00:41:49] Art Bell:  
+Yeah, please.
+
+[00:41:50] Sean David Morton:  
+Is that then it- it's weird because after you get the vision, there's a whole cascade of feelings that one gets. When I do my meditations about things that are connected to it, and there's some kind of foreign involvement that was going on. It had something to do with Bosnia-Herzegovina, the Serbians, whether or not there was some connection with this. And I had been talking about somehow this event occurring being linked to Bosnia-Herzegovina. That if he took action there, that the chain of events would lead up to this political assassination occurring.
 
 [00:42:25] Art Bell:  
 Well, that is interesting because, as you know, it's very much in the news right now. The Serbs attacked a UN position holding some of the artillery they had been given. They took it back. We bombed them. A multilateral mission. They now are giving these items back, but clearly tensions have increased.

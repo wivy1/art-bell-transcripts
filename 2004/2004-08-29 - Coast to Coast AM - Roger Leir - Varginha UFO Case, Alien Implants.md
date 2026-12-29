@@ -947,10 +947,10 @@ Yep, yep, yep. So that's pretty strange. All right.
 The last one I think was two and a half to three milligauss. You on a Gauss meter scale, in which the scale pegs at six milligauss.
 
 [01:13:50] Art Bell:  
-Wow.
+Wow. So-
 
 [01:13:51] Roger Leir:  
-So when we take these things out, we don't get anything. And the this last object was so highly magnetic, the instruments that we use during surgery. That's you know they're made by the surgical manufacturing company to not be dangerous, and so they don't easily get magnetized.
+Then we take these things out, we don't get anything. And this last object was so highly magnetic, the instruments that we use during surgery. That's you know they're made by the surgical manufacturing company to not be dangerous, and so they don't easily get magnetized.
 
 [01:13:59] Art Bell:  
 Right.
@@ -1151,10 +1151,22 @@ No.
 No.
 
 [01:28:24] Roger Leir:  
-We'd love to, but I'm, you know, I'm nonprofit. We operate by donations and grants, and from the sale of some of the educational materials.
+We'd love to, but I'm, you know, I'm a 501(c)(3) nonprofit. We operate by donations and grants, and
+
+[01:28:35] Art Bell:  
+Mm-hmm.
+
+[01:28:35] Roger Leir:  
+from the sale of some of the educational materials.
+
+[01:28:38] Art Bell:  
+Mm-hmm.
+
+[01:28:38] Roger Leir:  
+And-
 
 [01:28:39] Art Bell:  
-And how expensive is DNA testing?
+How expensive is DNA testing?
 
 [01:28:42] Roger Leir:  
 It's pretty expensive. So you know, and it's very difficult to get volunteers to come along and volunteer a DNA lab.

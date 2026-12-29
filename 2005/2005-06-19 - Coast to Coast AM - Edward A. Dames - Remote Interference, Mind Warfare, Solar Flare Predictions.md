@@ -1288,7 +1288,7 @@ Mm-hmm.
 All right. So devices with weak magnetic fields are particularly susceptible. So pacemakers, for instance, would be a good target.
 
 [01:20:22] Art Bell:  
-Huh.
+Uh-huh.
 
 [01:20:22] Edward A. Dames:  
 Or a clock.
@@ -2311,7 +2311,7 @@ No, really, you know, I'd rather-
 Let it be a surprise.
 
 [02:09:44] Edward A. Dames:  
-Yes. Yeah, who wants to know that kind of stuff?
+Yeah. Who wants to know that kind of stuff?
 
 [02:09:48] Art Bell:  
 Well, you're right. I mean, the moment you knew, it would sour it from then on. So really, that information is very harmful to your immediate well-being.
@@ -2566,7 +2566,7 @@ All right, the earthquake questions are good, and you think not, huh?
 No, the last show I said that the next real catastrophe, the next danger in terms of natural catastrophes, is the eruption of Mount Tarawera on the North Island of New Zealand.
 
 [02:24:39] Art Bell:  
-That's right. Yes, you did. And North Korea, you've spoken about, of course, for years now.
+That's right. That's right. Yes, you did. And North Korea, North Korea you've spoken about, of course, for years now.
 
 [02:24:47] Edward A. Dames:  
 They're going to test the nuke, and then they're going to use one.

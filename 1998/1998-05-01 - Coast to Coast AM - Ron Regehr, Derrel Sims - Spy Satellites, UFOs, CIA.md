@@ -1449,13 +1449,13 @@ The number's classified. Let's just say if we have a constellation of three sate
 Yes. Oh, yes.
 
 [01:10:23] Ron Regehr:  
-And then we go into the lower orbiters, or the elliptical orbit satellites.
+And then we go into the low Earth orbiters, or the elliptical orbit satellites.
 
 [01:10:27] Art Bell:  
 There must be a lot of those.
 
 [01:10:28] Ron Regehr:  
-Yeah, there's quite a few of those, and they're short lives. See the geosynchronous orbit satellites. They're high enough where they'll last for, oh, maybe many years before they run out of fuel.
+Yeah, there's quite a few of those, and they're short-lived. See the geosynchronous orbit satellites. They're high enough where they'll last for, oh, maybe many years before they run out of fuel.
 
 [01:10:39] Art Bell:  
 Oh, sure, maybe a decade. And you're right. Lower ones have shorter lives, but they're still pretty good. And I'm going now by the NOAA satellites. I take those images down directly from satellite every day, and they last quite a number of years, but they've got to be replaced every now and then.

@@ -508,7 +508,13 @@ It comes to the next point. There's a certain thing whereby you get a certain ps
 Oh, I agree.
 
 [00:50:38] Neil Sanders:  
-Ultimately, what they're doing is not as bad as the enemy, and I think that's how you convince people.
+Ultimately, what they're doing is not as bad as the enemy.
+
+[00:50:41] Art Bell:  
+I agree.
+
+[00:50:41] Neil Sanders:  
+And I think that's how you convince people to do terrible things.
 
 [00:50:43] Art Bell:  
 I agree. I agree. I agree. I agree. But it's a lot of this very, very violent, ISIS propaganda that seems to turn people's minds, and that brings me back to the young masterminds comment, or maybe just I don't know a sign of the times that they're able to do this, but in the past, horrible depictions of violence wouldn't exactly be something that would draw people to it; just quite the opposite, away from it. So Something-

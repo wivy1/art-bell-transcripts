@@ -764,10 +764,10 @@ I think it very well might. Yes.
 Really?
 
 [01:32:28] Dean Radin:  
-Yeah. The thing is that if we can design a brain, essentially, which is what I think what a quantum computer will eventually be, once it becomes smart enough to be able to start designing itself, it will essentially evolve, probably hundreds of thousands of times faster than we're evolving. In which case, the you can almost imagine that the instant that the first quantum computer comes online, it will explode in terms of its intelligence and immediately become a whole lot more intelligent than anybody who has ever lived on Earth. And
+Yeah. The thing is that if we can design a brain, essentially, which is what I think what a quantum computer will eventually be, once it becomes smart enough to be able to start designing itself, it will essentially evolve, probably hundreds of thousands of times faster than we're evolving. In which case, the you can almost imagine that the instant that the first quantum computer comes online, it will explode in terms of its intelligence and immediately become a whole lot more intelligent than anybody who has ever lived on Earth. And beyond that-
 
 [01:33:06] Art Bell:  
-Beyond that, potentially terribly dangerous.
+Isn't that potentially terribly dangerous?
 
 [01:33:09] Dean Radin:  
 Yeah, yeah, it could be dangerous. I mean, it could decide with there are a lot of science fiction stories based on this general notion that the computers decide that we are an annoyance and we have to go away now.

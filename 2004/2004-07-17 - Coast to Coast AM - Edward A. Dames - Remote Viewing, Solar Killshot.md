@@ -2123,10 +2123,10 @@ All right, he. Mama didn't raise no fool. Did Mama raise somebody who's toyed ar
 Satan, actually.
 
 [02:42:15] Art Bell:  
-Satan, sorry, but all right. So he asked about Luciferian connections between remote, you know, with remote viewing, and it is interesting that you would have remote viewed Satan, is it not? I mean, is there no connections?
+Satan, sorry, but all right. So he asked about Luciferian connections between remote, you know, with remote viewing, and it is interesting that you would have remote viewed Satan, is it not? I mean, is there-
 
-[02:42:34] Edward A. Dames:  
-It's a powerful mind tool. Remote viewing is a powerful trained mind tool, and you can turn it on. You can turn that spotlight in any direction that you want, good or bad, dark or light, and I, you remember the day that I decided to take a look around because of the Satan issue. Because of Columbine, I wanted to know why.
+[02:42:33] Edward A. Dames:  
+There's no connections. It's a powerful mind tool. Remote viewing is a powerful trained mind tool, and you can turn it on. You can turn that spotlight in any direction that you want, good or bad, dark or light, and I, you remember the day that I decided to take a look around because of the Satan issue. Because of Columbine, I wanted to know why.
 
 [02:42:57] Art Bell:  
 I remember

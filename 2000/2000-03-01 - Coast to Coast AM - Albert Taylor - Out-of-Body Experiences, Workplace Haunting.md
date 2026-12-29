@@ -3440,10 +3440,22 @@ I understand. You know, and this is the difference between what you're sharing w
 Of course not.
 
 [03:07:55] Albert Taylor:  
-Maybe someone else could twist it that way. No. It would seem very difficult for me to see it that way.
+Maybe someone else could twist it that way.
+
+[03:07:57] Art Bell:  
+No.
+
+[03:07:57] Albert Taylor:  
+It would seem very difficult for me to see it that way.
 
 [03:07:58] Art Bell:  
-No, hardly anybody could twist that the wrong way.
+No, hardly anybody could twist that
+
+[03:08:00] Albert Taylor:  
+Right.
+
+[03:08:00] Art Bell:  
+the wrong way.
 
 [03:08:01] Albert Taylor:  
 So, so the fruits of your labor, I think. Look at that, and that to me says everything. You can believe and fear whatever you want, but I think what you do is really what matters.

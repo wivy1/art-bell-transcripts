@@ -539,10 +539,10 @@ A very wise person recently asked, "If time travel is going to be possible, then
 Well, that's a good point. As I said, in order to really get into this, it's going to bring up a number of paradoxes, like you know where and when, and other possible realities or universes or worlds, and how do we link them together?
 
 [01:09:09] Art Bell:  
-And one answer that was given was, well, they'll be here when it's invented. Right.
+And one answer that was given was, well, they'll be here when it's invented.
 
-[01:09:16] Fred Alan Wolf:  
-Well, see, people think that somehow you need some great big massive machine to do it. What I'm saying is, I don't think so. I think that I think the first visits are going to be more or less on a mental plane, but we'll bring back data which will be indicative of the fact that we've made the journey. There was a wonderful movie that had this idea in it that played oh many years ago. Maybe some of you might remember. It was called La Jetée. It was made by an American living in Paris called Chris Marker.
+[01:09:15] Fred Alan Wolf:  
+Right. Well, see, people think that somehow you need some great big massive machine to do it. What I'm saying is, I don't think so. I think that I think the first visits are going to be more or less on a mental plane, but we'll bring back data which will be indicative of the fact that we've made the journey. There was a wonderful movie that had this idea in it that played oh many years ago. Maybe some of you might remember. It was called La Jetée. It was made by an American living in Paris called Chris Marker.
 
 [01:09:44] Art Bell:  
 No, I haven't seen it.

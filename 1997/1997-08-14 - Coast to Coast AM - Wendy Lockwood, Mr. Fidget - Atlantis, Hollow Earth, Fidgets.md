@@ -527,7 +527,13 @@ Oh yes. The, of course, the reptoids, the draconians, are Lemurian, and then the
 You said a planet that exploded, didn't you?
 
 [00:36:01] Wendy Lockwood:  
-Yes, the planet. Well, it actually was exploded through atomic power because they had taken over the planet so much. The serpent race eats people, eats human flesh. Great. They were eating up the people, and the Chinese people, the Chinese race, lived there. And they decided the only way they could get rid of these almost immortal reptoids was to explode the planet and then leave on their. They had a cigar ship too, and they they went to the area of China, and there that's where the legends of the dragon came from the cigar ship. And but the thing is, still they didn't kill all the serpents. Some of them are on those asteroids that are approaching us right now. They hibernate.
+Yes, the planet. Well, it actually was exploded through atomic power because they had taken over the planet so much. The serpent race eats people, eats human flesh.
+
+[00:36:12] Art Bell:  
+Great.
+
+[00:36:13] Wendy Lockwood:  
+They were eating up the people, and the Chinese people, the Chinese race, lived there. And they decided the only way they could get rid of these almost immortal reptoids was to explode the planet and then leave on their. They had a cigar ship too, and they they went to the area of China, and there that's where the legends of the dragon came from the cigar ship. And but the thing is, still they didn't kill all the serpents. Some of them are on those asteroids that are approaching us right now. They hibernate.
 
 [00:36:48] Art Bell:  
 What do you know about those asteroids?
@@ -2169,10 +2175,22 @@ Hi, my name is Todd, Art.
 Hello, Todd.
 
 [01:58:50] Caller 13 (Todd):  
-And I can't believe this. I do listen to you late at night. This is true. Oh, I just got my picture taken. Someone else just came.
+And I can't believe this. I do listen to you late at night. This is true. Oh, I just got my picture taken.
+
+[01:58:57] Art Bell:  
+You're-
+
+[01:58:57] Caller 13 (Todd):  
+Someone else just came up.
+
+[01:58:58] Art Bell:  
+What?
+
+[01:58:59] Caller 13 (Todd):  
+Pardon?
 
 [01:59:00] Art Bell:  
-What? You're now. How would he know you're a scoutmaster?
+You're a sc- Now, How would he know you're a scoutmaster?
 
 [01:59:04] Caller 13 (Todd):  
 Oh, because I'm still wearing my uniform. I was at a Boy Scout meeting tonight. I was on my way home. I drove in my driveway, and I was listening to him. And the Fidget Man came back on. I listened to him on Tuesday night.
@@ -2253,10 +2271,22 @@ I didn't hear it on Friday. I did hear about it Tuesday night. He described how 
 Why would you have a scout uniform on at one o'clock in the morning?
 
 [02:01:40] Caller 13 (Todd):  
-Well, I was going to this meeting, and we got done with the meeting. We always talk late after the meeting. You know how scouters will have an adult scout meeting to plan for youth.
+Well, I was going to this meeting, and we got done with the meeting. We always talk late after the meeting. You know how scouters will-
+
+[02:01:48] Art Bell:  
+Yeah.
+
+[02:01:48] Caller 13 (Todd):  
+This was an adult scout meeting to plan for youth activities.
 
 [02:01:50] Art Bell:  
-Oh, I see. I see. I see. All right. Well, listen, we're at the top of the hour, so hand the phone back to the Fidget guy.
+Oh, I see. I see. I see. All right.
+
+[02:01:52] Caller 13 (Todd):  
+So-
+
+[02:01:52] Art Bell:  
+Well, listen, we're at the top of the hour, so hand the phone back to the Fidget guy.
 
 [02:01:55] Caller 13 (Todd):  
 I certainly will.
@@ -3708,7 +3738,13 @@ We actually met. We were broadcasting from a hilltop out of this bike cart contr
 So you can scoot if you need to.
 
 [02:56:30] Caller 22 (Phil):  
-Yeah. Well, we actually they tore our house down about a week before that. What? The city did. The FCC didn't. They found. They condemned our house and we made the national news. It was a big scene.
+Yeah. Well, we actually they tore our house down about a week before that.
+
+[02:56:33] Art Bell:  
+What? What?
+
+[02:56:35] Caller 22 (Phil):  
+And so, um, the city did. The FCC didn't. They found. They condemned our house and we made the national news. It was a big scene.
 
 [02:56:41] Art Bell:  
 I missed that.
@@ -4233,10 +4269,10 @@ I'm gonna say that I'll start. Oh golly, Art! I wish I knew for sure. I've got s
 Two to four weeks.
 
 [03:11:21] Mr. Fidget:  
-And some of the first ones will be sooner. But if it piles up on me, if I get like you know, God help me, 10,000 orders or something like that, because you've got 10 million listeners, you know, I've got to create some protocols that I don't currently have in order to deal with that. You know, as far as shipping and stuff, UPS is on
+And some of the first ones will be sooner. But if it piles up on me, if I get like you know, God help me, 10,000 orders or something like that, because you've got 10 million listeners, you know, I've got to create some protocols that I don't currently have in order to deal with that. You know, as far as shipping and stuff, UPS is on strike.
 
 [03:11:40] Art Bell:  
-On strike, but you're all right. Oh, that's right. How do you normally ship?
+So- But you're- All right. Oh, that's right. How do you normally ship?
 
 [03:11:44] Mr. Fidget:  
 I've been mailing them just regular mail. It works great. Just padded up, just like what I sent to you, except a padded envelope, and not that overnight $15 charge.

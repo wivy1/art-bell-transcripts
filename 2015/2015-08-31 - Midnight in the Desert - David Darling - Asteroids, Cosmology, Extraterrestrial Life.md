@@ -357,7 +357,13 @@ Right, right. If you had to hazard a guess, Doctor, how common do you think inte
 Yeah, the universe itself is about you know just over 14 billion years old. So obviously you wouldn't get life evolving right at the start, but it could be there could be life out there that is billions of years older than ourselves. Yes.
 
 [00:54:48] Art Bell:  
-Would it not probably regard? Well, all right. Let me just go straight to this. Do you think it's possible that aliens are observing us? That aliens perhaps noticed when we lit off the first atomic bomb. I don't know. Whatever we did, that would have them keeping an eye on us.
+Would it not-
+
+[00:54:49] David Darling:  
+So-
+
+[00:54:49] Art Bell:  
+Uh, probably regard- Well, all right. Let me just go straight to this. Do you think it's possible that aliens are observing us? That aliens perhaps noticed when we lit off the first atomic bomb. I don't know. Whatever we did, that would have them keeping an eye on us.
 
 [00:55:13] David Darling:  
 I think. I think it's a definite possibility. If there is intelligent life out there, certainly within a reasonable distance, because obviously the further away these beings are, that when they look at the Earth, they're seeing the Earth as it was in the past. That's one of the features of space. The further you look out there, the further you look back in time.
@@ -1007,7 +1013,13 @@ That it is. I recognize the tone, if nothing else. Let's go to La Jolla, Califor
 Yes. Hi, Art.
 
 [01:49:58] Art Bell:  
+Hi.
+
+[01:49:58] Caller 10 (Tom):  
 Tom again.
+
+[01:49:59] Art Bell:  
+Hi.
 
 [01:50:00] Caller 10 (Tom):  
 You made a reference to Jodie Foster in Contact earlier.

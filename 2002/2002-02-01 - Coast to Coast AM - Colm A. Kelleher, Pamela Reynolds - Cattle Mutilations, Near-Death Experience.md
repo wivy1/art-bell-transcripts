@@ -209,7 +209,7 @@ Well, there's another compound that we're still investigating. Compound called x
 Xylene.
 
 [00:16:00] Colm Kelleher:  
-And we're not sure if we did not find it in the control animal, and we're trying to figure out what, whether or not it really should be in the mutilated animal.
+And we're not sure if- We did not find it in the control animal, and we're trying to figure out what, whether or not it really should be in the mutilated animal.
 
 [00:16:11] Art Bell:  
 Okay. Again, what is xylene?
@@ -2785,8 +2785,11 @@ Oh, really?
 [02:25:29] Pamela Reynolds (recording):  
 Come back into the body.
 
-[02:25:31] Art Bell (recording):  
-Mm Huh.
+[02:25:31] Pamela Reynolds (recording):  
+Mm-hmm.
+
+[02:25:33] Art Bell (recording):  
+Huh.
 
 [02:25:33] Pamela Reynolds (recording):  
 I think that it's just so incredible. I couldn't get my mind around it.
@@ -2996,7 +2999,13 @@ Okay.
 I have a number here too for.
 
 [02:36:24] Art Bell (recording):  
-So do I. Somebody passed it on to me. Well, great. Would that number happen to be 1-800-475-7161?
+So do I. Somebody passed it on to me. It-
+
+[02:36:27] Pamela Reynolds (recording):  
+Well, great.
+
+[02:36:27] Art Bell (recording):  
+Would that number happen to be 1-800-475-7161?
 
 [02:36:33] Pamela Reynolds (recording):  
 Perfect. That's it.

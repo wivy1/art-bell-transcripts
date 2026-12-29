@@ -1615,10 +1615,10 @@ Sure.
 Okay, let me just cue this up. And yes, that's quite correct. You're getting used to it now, you know. And it takes a few hours of hearing these things to get used to. Plus the fact you've been a ham ham radio operator for years.
 
 [01:20:11] Art Bell:  
-That's right.
+That's right. That's right.
 
 [01:20:12] David John Oates:  
-That's right. So you're used to listening to audio and particularly this curious sound, which sounds very similar to single sideband transmission.
+So you're used to listening to audio and particularly this curious sound, which sounds very similar to single sideband transmission.
 
 [01:20:19] Art Bell:  
 Yeah, but I'll tell you something, David. I'm getting a lot of faxes here, and I'm not the only one hearing it clearly. Every fax I'm getting is just saying terrific. I can hear it clearly. Blah blah blah. On and on. So I'm not the only one.
@@ -2349,7 +2349,13 @@ Yeah.
 But that's the way things get done, David.
 
 [01:50:45] David John Oates:  
-That is true, and we've forgotten that we really have. You know, we need to take responsibility for our own lives and our own direction. And anyone can do anything if they put all their attention and mind to it and don't get swayed by people pulling them either side, you know. Yes, the ethic of obsession. Correct.
+That is true, and we've forgotten that we really have. You know, we need to take responsibility for our own lives and our own direction. And anyone can do anything if they put all their attention and mind to it and don't get swayed by people pulling them either side, you know.
+
+[01:51:02] Art Bell:  
+Yes, the ethic of obsession.
+
+[01:51:04] David John Oates:  
+Correct.
 
 [01:51:05] Art Bell:  
 All right, David. The show is over, so I'm going to give you the honors, and I don't know if you know what they are or not, but simply, well, do you know what they are?

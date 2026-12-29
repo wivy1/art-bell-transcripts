@@ -1363,14 +1363,29 @@ Right. Well, and then you'll see laws relaxing related to marijuana, right? And 
 [01:29:32] Art Bell:  
 Remarkable.
 
-[01:29:33] Caller 3 (Mike):  
-The EPA, right?
+[01:29:33] Sally Vander Veer:  
+By the EPA, right?
 
 [01:29:35] Art Bell:  
 Gotcha, Mike. Anything else?
 
 [01:29:38] Caller 3 (Mike):  
-Oh well, just I just want to add. Hey, we are the small business now. Then and we need to be looked at. At least this whole industry needs to be you know watched with a microscope. It well, that's happening. Of course, right now they're going to allow you know not allow you to do anything to it. They can't. This is during the testing period, but then you know they get their hands on it. I it's just so scary what they will do and what they will be able to do with their hands.
+Oh well, just I just want to add. Hey, we are the small business now. Then and we need to be looked at. At least this whole industry needs to be you know watched with a microscope.
+
+[01:29:51] Art Bell:  
+It- well, that's happening.
+
+[01:29:51] Caller 3 (Mike):  
+So, of course, right now they're going to allow you know not allow you to do anything to it. They can't. This is during the testing period, but then you know they get their hands on it. I it's just so scary what they will do and what they will be able to do-
+
+[01:30:06] Sally Vander Veer:  
+Mm-hmm.
+
+[01:30:06] Art Bell:  
+Well-
+
+[01:30:06] Caller 3 (Mike):  
+With their hands. So-
 
 [01:30:08] Art Bell:  
 I don't know. I honestly thank you, Mike, but I honestly think that if they made it more addictive, they'd be in gigantic trouble-just lots of trouble. And again, marijuana natively is not all that addictive. I guess there are people who can become addicted to anything under that category. I'm sure ham radio, my hobby, would be 75% to 80% addictive.

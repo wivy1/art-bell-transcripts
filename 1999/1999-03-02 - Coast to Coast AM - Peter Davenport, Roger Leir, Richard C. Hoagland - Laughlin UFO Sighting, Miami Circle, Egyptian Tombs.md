@@ -312,7 +312,13 @@ And the 10-to-1 vote of the commission a couple weeks ago,
 Right. Eminent domain.
 
 [00:36:46] Richard C. Hoagland:  
-We are now in a kind of a legal limbo where, by judge's order, nobody gets to go even on the site. If you look at the night camera of the live Miami webcam we set up, overlooking you know for security purposes and for curiosity purposes, you'll see in the kind of eerie fluorescent greenish image this round piece of plastic which was put down by Bob Carr and the other archaeologists in the final hours before the judge's order to kind of keep what's there that 38-foot circle of holes, you know, cut basins in the ground in as good an order without you know human oversight as can be done. Well, I mean, everyone now here in Miami is suing everyone. It has become a legal food fight. The county, of course, is suing the developer for eminent domain to have the right to take the property and pay him a fair apportioned remuneration.
+We are now in a kind of a legal limbo where, by judge's order, nobody gets to go even on the site. If you look at the night camera of the live Miami webcam we set up, overlooking you know for security purposes and for curiosity purposes, you'll see in the kind of eerie fluorescent greenish image this round piece of plastic which was put down by Bob Carr and the other archaeologists in the final hours before the judge's order to kind of keep what's there that 38-foot circle of holes, you know, cut basins in the ground in as good an order without you know human oversight as can be done. Well, I mean, everyone now here in Miami is suing everyone. It has become a legal food fight. The county, of course, is suing the developer
+
+[00:37:39] Art Bell:  
+Mm.
+
+[00:37:40] Richard C. Hoagland:  
+For eminent domain to have the right to take the property and pay him a fair apportioned remuneration.
 
 [00:37:47] Art Bell:  
 Right.
@@ -444,7 +450,13 @@ Who about an hour ago got this up on the web. You will see stunning, clear close
 Well, we may yet get there. He has-
 
 [00:47:10] Richard C. Hoagland:  
-This cannot be swept under the rug. You've got to ask the question: How the hell did they know what they should not have known?
+But see, this- this cannot be swept under the rug.
+
+[00:47:11] Art Bell:  
+What-
+
+[00:47:11] Richard C. Hoagland:  
+You've got to ask the question: How the hell did they know what they should not have known?
 
 [00:47:17] Art Bell:  
 Right, Richard. When you consider what we have at Giza, and you consider what you are down there with in Miami and other like sites around the world, then what is your best guess, Richard? What do we have on our hands here? We have a worldwide collection of things that could not possibly have been put here. In other words, there was not travel across the oceans. There was not contact and communication between peoples on different continents. So, what do we have here? What are all of these?
@@ -612,7 +624,19 @@ When you say this, which this?
 Well, when you look at what's at Giza and you look at the Miami Circle and you look at all of these artifacts, and you imagine that something went tragically wrong a long time ago, a lot of people refer to what's at Giza, the Great Pyramid and the rest of it as a machine.
 
 [00:57:23] Richard C. Hoagland:  
-We need to do a show with Stan Tenen on the Giza complex and the pyramids specifically as machines, as technological devices, and we should bring back Chris Dunn, who wrote the Giza Power Plant book, who was interviewed during your hiatus this past spring.
+We need to do a show with Stan Tenen on the Giza complex and the pyramids specifically as machines, as technological devices,
+
+[00:57:33] Art Bell:  
+There you go.
+
+[00:57:33] Richard C. Hoagland:  
+And we should bring back Chris Dunn,
+
+[00:57:35] Art Bell:  
+All right.
+
+[00:57:35] Richard C. Hoagland:  
+Who wrote the Giza Power Plant book, who was interviewed during your hiatus this past spring.
 
 [00:57:41] Art Bell:  
 Why don't you set it up and we'll do it next week?

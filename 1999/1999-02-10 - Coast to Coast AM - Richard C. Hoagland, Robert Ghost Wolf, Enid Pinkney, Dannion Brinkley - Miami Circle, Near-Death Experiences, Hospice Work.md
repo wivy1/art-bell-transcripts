@@ -625,7 +625,7 @@ Have there been surveys taken of the public's feeling on this?
 I don't think there has.
 
 [00:37:05] Art Bell:  
-Geez, somebody ought to do that. Some enterprising radio.
+Gee, somebody ought to do that. Some enterprising radio station.
 
 [00:37:08] Robert Ghost Wolf:  
 But then there's been a lot of things where suddenly doors are shut down. With steel.

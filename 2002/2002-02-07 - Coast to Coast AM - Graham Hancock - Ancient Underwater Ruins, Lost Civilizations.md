@@ -858,10 +858,16 @@ Just like in Cuba. Side scan sonar. However, it's gone a lot further than that. 
 My God.
 
 [01:22:57] Graham Hancock:  
-Now, this is very extraordinary, and it was a very extraordinary discovery at the time because the depth of submergence suggests that these are very old. But when the National Institute of Ocean Technology went public with its findings in May last year, nobody took them seriously because the suggestion that there could have been fantastic cities of this scale, thousands and thousands of years ago, which had been covered up by water, was just too difficult for archaeologists to swallow. And they suffered a lot of ridicule at that time. But they didn't give up, and they went back with their research vessel, and they pulled up using, in fact, a mechanical grab. They pulled up. They put themselves over the top of the cities, and they pulled up from the seabed more than 2,000 man-made artefacts, including pottery, jewellery, even human remains-teeth, bones, a vertebrae, a jawbone-wonderful things.
+Now, this is very extraordinary, and it was a very extraordinary discovery at the time because the depth of submergence suggests that these are very old. But when the National Institute of Ocean Technology went public with its findings in May last year, nobody took them seriously because the suggestion that there could have been fantastic cities of this scale, thousands and thousands of years ago, which had been covered up by water, was just too difficult for archaeologists to swallow. And they suffered a lot of ridicule at that time. But they didn't give up, and they went back with their research vessel, and they pulled up using, in fact, a mechanical grab. They pulled up. They put themselves over the top of the cities, and they pulled up from the seabed more than 2,000 man-made artefacts, including pottery, jewellery, even human remains-teeth, bones, a vertebrae, a jawbone-wonderful things, actually.
 
 [01:23:52] Art Bell:  
-Wow! How would human remains last that long? I can understand some other artefacts, but human remains-that's amazing.
+Wow!
+
+[01:23:52] Graham Hancock:  
+Stone tools, stone tools.
+
+[01:23:54] Art Bell:  
+Graham, how would human remains last that long? I can understand some other artefacts, but human remains-that's amazing.
 
 [01:24:02] Graham Hancock:  
 In fossilized form, yeah, they do, and these were fossilized, and they had lasted because they ran carbon dating tests on pieces of cut wood that were found amongst the artefacts. The wood was perfectly preserved.
@@ -1110,10 +1116,22 @@ Although I'm sure it's natural to do all of this.
 It's a harnessing of natural forces. Well, of course we're entering a highly speculative area here.
 
 [01:48:32] Art Bell:  
-Yes, I know. Speculation is fun.
+Yes, I know.
+
+[01:48:32] Graham Hancock:  
+Speculation is fun.
+
+[01:48:35] Art Bell:  
+Yes.
 
 [01:48:35] Graham Hancock:  
-Yes. So let's speculate. Once we cross the barrier and accept that it appears that there was a whole earlier layer of civilization which we are only just beginning to find out about, and that that had reached the level of an urban civilization.
+So let's speculate. Once we cross the barrier and accept that it appears that there was a whole earlier layer of civilization which we are only just beginning to find out about-
+
+[01:48:52] Art Bell:  
+Right.
+
+[01:48:53] Graham Hancock:  
+And that that had reached the level of an urban civilization.
 
 [01:48:57] Art Bell:  
 Right.
@@ -1383,7 +1401,19 @@ I mean, look at the coast of Japan, for example.
 Yeah, that's another area where I've put an enormous focus in over the last five years, and there's been a great deal of controversy about whether the underwater structures there are man-made or whether they're some kind of freak natural formations. And one of the things I've concentrated on doing in my new book and in the TV series that goes with it is to really explore that argument. And I took an extremely skeptical geologist with me to Japan to dive on the structures there, and he even he had to admit that the most spectacular of all of these structures is one that he simply cannot explain by any known natural forces. So it's very important. You see what happens whenever it's something we touched on a bit earlier, but whenever you come up with a discovery which fundamentally challenges the accepted version of history, the first thing you must expect is several years of intense fire being trained upon you to test that discovery. And in a way, this is a good thing. It's a good thing that the scientific method requires high standards of proof, and that's what I set out to try to find. But it's also a bad thing because it discourages inquiry into unusual and extraordinary possibilities which deserve to be inquired into.
 
 [02:11:45] Art Bell:  
-Well, whatever part of the world it seems to be, Graham, we seem to have local myths that support the whole great flood idea and that's universal. I mean, in every one of these areas, there are myths. Now we call them myths, but you know they probably have some origin of truth in them.
+Well, whatever part of the world it seems to be, Graham, we seem to have local myths that support the whole great flood-
+
+[02:11:57] Graham Hancock:  
+Yeah.
+
+[02:11:57] Art Bell:  
+Idea and that's universal. I mean, in every-
+
+[02:11:59] Graham Hancock:  
+It is.
+
+[02:12:00] Art Bell:  
+One of these areas, there are myths. Now we call them myths, but you know they probably have some origin of truth in them.
 
 [02:12:09] Graham Hancock:  
 I'm certain that they have a great amount of truth in them, which has been overlooked. You see, when the flood myths first started to be investigated, first became realized that there were flood myths. This was back in the 19th century, and at the time, what was applied to those flood myths was the model of the biblical flood. Scholars were at that time not disbelieving of the Bible, and they believed in a biblical flood. So the first flood evidence from other parts of the world and flood myths from other parts of the world were taken as evidence of the global nature of the biblical flood. Then, this, as time passed and scientific archaeology developed, this view began to be questioned, and it became unpopular among scientists to believe in such a thing as the global flood of Noah described in the Bible. And the new view began to take over. The so-called rational, scientific Western view began to take over. That these were just myths, which had been made up by primitive people. Perhaps they experienced a small river flood, and in their benighted ignorance, they imagined that it had affected the whole world. This, believe it or not, is the scholarly position on flood myths.
@@ -1418,10 +1448,10 @@ Yeah, I've got no reason to have abandoned that view, which I came to and expres
 Sure.
 
 [02:17:18] Graham Hancock:  
-And not focus in on that hothouse all the time. But-
+And not focus in on that hothouse all the time. But there are-
 
 [02:17:23] Art Bell:  
-I know, but there are supporting elements of what you're doing now.
+But I know, but there are supporting elements of what you're doing now.
 
 [02:17:27] Graham Hancock:  
 Yeah.

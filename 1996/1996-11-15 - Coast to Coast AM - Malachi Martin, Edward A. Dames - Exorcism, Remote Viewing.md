@@ -227,7 +227,31 @@ Of course. On to another question. On the last program, you said during the next
 Yes.
 
 [00:20:58] Art Bell:  
-That something and and doctor, I must tell you, with the program I did last night, with so many other programs, with the remote viewers, all these different people, American natives, they're all saying roughly the same thing: something's coming, something big,
+That something and and doctor, I must tell you, with the program I did last night,
+
+[00:21:03] Malachi Martin:  
+Yes.
+
+[00:21:03] Art Bell:  
+with so many other programs,
+
+[00:21:05] Malachi Martin:  
+Yes.
+
+[00:21:05] Art Bell:  
+with the remote viewers, all these different people,
+
+[00:21:07] Malachi Martin:  
+Yes. Yes. Yes.
+
+[00:21:08] Art Bell:  
+American natives,
+
+[00:21:10] Malachi Martin:  
+Yes.
+
+[00:21:11] Art Bell:  
+they're all saying roughly the same thing: something's coming, something big,
 
 [00:21:16] Malachi Martin:  
 Something coming. But that sums it up. Ah, I mean, sums up our mentality. And you know, if I could break into you, of course, that betrays my Irish blood. We Irish are always interrupting each other.

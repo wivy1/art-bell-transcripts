@@ -1566,8 +1566,8 @@ And that's-
 [01:48:05] Dale Brown:  
 That's what- that's Dreamland is for.
 
-[01:48:06] Art Bell:  
-And that's where they test-fly.
+[01:48:05] Art Bell:  
+They test-fly it. And that's where they test-fly.
 
 [01:48:07] Dale Brown:  
 Yes, yeah. It's well, it's not exactly test flight. It's some regime between the drawing or you know between the actual research and just before it goes into production. It's sort of a proof of concept type of activity.

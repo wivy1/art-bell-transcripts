@@ -1610,7 +1610,7 @@ Out of his mind.
 Yeah.
 
 [02:02:20] Art Bell:  
-You don't think there could? Well, I mean, but there could have been as they spiraled down economically. There was that use it or lose it minute for them, or so had to be right.
+You don't think there could? Well, I mean, but there could have been as they spiraled down economically. There was that use it or lose it minute for them, or so? Had to be, right?
 
 [02:02:32] Michio Kaku:  
 Well, yeah, there is a use it or lose it psychology among weaponeers.
@@ -1886,10 +1886,10 @@ Actually, they were
 Several orders of magnitude.
 
 [02:19:49] Art Bell:  
-They were talking about tens of thousands of pounds, I believe, are equivalent to in TNT. Really, a crazy giant figure, the MOAB, Mother of All Bombs or something.
+They were talking about tens of thousands of pounds, I believe, are equivalent to in TNT. Really, a crazy giant figure, the MOAB, Mother of All Bombs or something. It was pretty impressive.
 
 [02:20:04] Michio Kaku:  
-It was yeah, the Mother of All Bombs is again in the ton range.
+Yeah, the Mother of All Bombs is again in the ton range.
 
 [02:20:08] Art Bell:  
 Right.

@@ -1390,7 +1390,13 @@ Yeah, try this scenario out, David. Suppose we became involved. Let's say the Ko
 Right.
 
 [01:34:51] Art Bell:  
-And we became involved heavily in Korea. Yeah. I'll tell you, if I were Saddam Hussein, at about that moment, I'd go venturing right back into Kuwait again.
+And we became involved heavily in Korea.
+
+[01:34:54] David Aikman:  
+Yeah.
+
+[01:34:55] Art Bell:  
+I'll tell you, if I were Saddam Hussein, at about that moment, I'd go venturing right back into Kuwait again.
 
 [01:35:02] David Aikman:  
 I think you're absolutely right. I think it's a very, very perilous situation, and of course, that's the kind of situation which results from a calculation by foreigners of the resolve of the American leadership, that's why it's a very, very serious issue.
@@ -1585,7 +1591,13 @@ Well, you know, the reason I say that is because I'm still toward the beginning 
 Well, I actually went to the Pentagon quite openly through the front door, so to speak, and they very kindly set me up with a submarine officer who, without revealing any classified information, you know, told me how a submarine worked, and I got all of the command sequences and took them down, and that I think makes for a more authentic sense of what's going on for the reader.
 
 [01:45:23] Art Bell:  
-Well, it certainly did a job on me, and that's why I mentioned Clancy. It's fascinating stuff, and these folks ought to get hold of your book as soon as they can. Thank you. On the toll-free line, without a lot of time, you're on the air with David Aikman. Hello.
+Well, it certainly did a job on me, and that's why I mentioned Clancy. It's fascinating stuff, and these folks ought to get hold of your book as soon as they can.
+
+[01:45:32] David Aikman:  
+Thank you.
+
+[01:45:33] Art Bell:  
+On the toll-free line, without a lot of time, you're on the air with David Aikman. Hello.
 
 [01:45:37] Caller 23:  
 Yes, Mr. Aikman, do you read the Jerusalem Post?

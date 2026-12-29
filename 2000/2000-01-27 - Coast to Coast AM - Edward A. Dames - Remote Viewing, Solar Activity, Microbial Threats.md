@@ -157,17 +157,26 @@ Because I've had dreams like that myself.
 [00:24:54] Art Bell:  
 Have you really?
 
+[00:24:55] Caller 2:  
+I've had a-
+
 [00:24:55] Art Bell:  
 I mean, with absolutely no reference to your current life whatsoever.
 
 [00:25:00] Caller 2:  
-Well, I've had dreams that I was places that I'd never been before. Right. And I was more or less myself, or at least.
+Well, I've had dreams that I was places that I'd never been before.
+
+[00:25:07] Art Bell:  
+Right.
+
+[00:25:07] Caller 2:  
+And I was more or less myself, or at least-
 
 [00:25:10] Art Bell:  
-I guess.
+Ah, yeah, see, but-
 
 [00:25:10] Caller 2:  
-Whether I'm supposed to be in the dream.
+Whoever I'm supposed to be in the dream.
 
 [00:25:12] Art Bell:  
 Yeah, but not me. I'm really someone else. Someone.

@@ -263,13 +263,13 @@ Oh.
 Yeah. Now, if you go to India, you'll find that there are astronomical texts, which are basically traditionally used by astrologers for calculating horoscopes. They give you a way of saying, for a given date, where do the planets line up around the ecliptic, in what are called the signs of the zodiac. So, these texts all assume that on February 18, 3102 BC, that the planets all lined up, just like the horses at the start of a race.
 
 [00:29:08] Art Bell:  
-Now, is that confirmed by astronomers? In other words, we can, you can mathematically back up. I would presume almost forever. Can you not and move the planets in reverse with a computer until you get to 3102 BC, February 18th?
+Now, is that confirmed by astronomers? In other words, we can, you can mathematically back up. I would presume almost forever. Can you not and move the planets in reverse with a computer until you get to 3102 BC, February 18th, right?
 
 [00:29:28] Richard L. Thompson:  
 Right.
 
 [00:29:29] Art Bell:  
-Right. And in fact, if you do that, you find that all the planets were in fact aligned on that date?
+And in fact, if you do that, you find that all the planets were in fact aligned on that date?
 
 [00:29:34] Richard L. Thompson:  
 Well, you don't, but you find a thing that's equally interesting. What you find is they were as closely lined up on that date as they ever get.
@@ -561,7 +561,23 @@ Okay, that's one thing. You go to India, you look at this old text, and you say,
 [01:00:15] Art Bell:  
 That's just- it's not possible though.
 
-It's not possible. I mean, they weren't communicating. They weren't traveling. It just is not possible.
+[01:00:17] Richard L. Thompson:  
+Hmm.
+
+[01:00:18] Art Bell:  
+It's not possible.
+
+[01:00:18] Richard L. Thompson:  
+Right.
+
+[01:00:19] Art Bell:  
+I mean, they weren't communicating. They weren't traveling. It just-
+
+[01:00:23] Richard L. Thompson:  
+Well-
+
+[01:00:23] Art Bell:  
+is not possible.
 
 [01:00:25] Richard L. Thompson:  
 Well, they must have been traveling. Now, speaking of traveling,
@@ -1258,7 +1274,10 @@ Okay. I had the pleasure of recently attending one such, and they were pointing 
 Well, of course, the one school of Christian creationism wants to make everything very young.
 
 [01:49:09] Caller 3 (Mike):  
-Yeah, that's the young earth approach, yeah. Right.
+Yeah, that's the young earth approach, yeah.
+
+[01:49:11] Art Bell:  
+Right.
 
 [01:49:11] Richard L. Thompson:  
 The young earth approach. Basically, in the work I've done, I have more or less assumed the broad validity of the geological time scale.
@@ -2171,7 +2190,13 @@ Ah, that's too much coincidence for me.
 It is. It's synchronicity.
 
 [02:37:08] Art Bell:  
-Yeah. Yeah. Ah, maybe that's what made me say Terence. I don't know.
+Yeah. Yeah.
+
+[02:37:10] Caller 16:  
+Uh-
+
+[02:37:11] Art Bell:  
+Maybe that's what made me say Terence. I don't know.
 
 [02:37:16] Caller 16:  
 Man, what a night, huh?

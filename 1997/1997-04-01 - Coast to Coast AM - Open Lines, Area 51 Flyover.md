@@ -49,7 +49,7 @@ Well, it's a Long-EZ. It's got 120 horsepower, Lycoming in it. But we had it bor
 Indian Springs, yes.
 
 [00:01:09] Caller 1 (Jimmy Joe):  
-Yeah. Well, I've been flying now for about 45, 49 minutes here between Beatty. Is that what you call it? In Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada test site, or Nellis Air Force Base.
+Yeah. Well, I've been flying now for about 45, 49 minutes here between Beatty-is that what you call it?-and Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada test site, or Nellis Air Force Base.
 
 [00:01:29] Art Bell:  
 Listen.
@@ -67,7 +67,7 @@ Well, you know, I've been in a lot of Air Force bases, and I'm in the Air Force 
 How long, how long do you estimate it's going to be before you?
 
 [00:02:12] Caller 1 (Jimmy Joe):  
-I think about 14, 12, 14 minutes. Let's crank this baby up a little bit here. Let's do that. Let's crank this thing on up. We've got some pretty good mountains here off to my west, don't you know? I'm turning up north right now, and I can see, I can see the Air Force Base out there in the distance. It's got three runways. It looks like they're all lit up, and A-shaped. Looks like Northwell. Got a lot of desert up here, don't you boys?
+I think about 14, 12, 14 minutes. Let's crank this baby up a little bit here. Let's do that. Let's crank this thing on up. We've got some pretty good mountains here off to my west, don't you know? I'm turning up north right now, and I can see, I can see the Air Force Base out there in the distance. It's got three runways. It looks like they're all lit up, and A-shaped. Looks like north-south. Got a lot of desert up here, don't you boys?
 
 [00:02:42] Art Bell:  
 A lot of desert, yes.
@@ -106,10 +106,10 @@ But even if you manage, even if you manage to overfly the area, what do you?
 I'm in the restricted zone. I just entered the restricted zone. I see a bunch of lights out there. Looks like some kind of a searchlight coming on.
 
 [00:03:51] Art Bell:  
-You're in the restricted zone now.
+You're in the restricted zone now?
 
 [00:03:53] Caller 1 (Jimmy Joe):  
-I just crossed that restricted zone. I'm going to drop the base down.
+I just crossed that restricted zone. I'm going to drop this thing down. Hold on.
 
 [00:03:56] Art Bell:  
 I'm telling you, you're going to get shot down.
@@ -193,7 +193,7 @@ Airspeed. I gotta get some airsp-
 You're making a bad calculation because if they're not listening, you're going to be shot down.
 
 [00:07:53] Caller 1 (Jimmy Joe):  
-I don't know what he's going to do here. He's rocking his wings at me right now. Just he's rocking his wings and he's cutting in front of me. And you know, just oh, don't cut from me now, because if he cuts that close, stay off. Stay off. He get his vortex from his engine. I'm cutting with the engine. Well, just like twin tornadoes, If he gets too close, stay off, boy. Hold on here. I'm getting down on the deck. I'm going in. I'm getting down here. He ain't gonna get me. I'm a Vietnam veteran. Ain't gonna get me. They- They didn't get me over there. They're not going to get me over here now. Looks like some kind of rail gun coming up out of that elevator, that flat area over there, that the doors opened up. It's got some kind of a weird-looking barrel on it with a light. And oh hell, they're doing something. They're shooting at me now. Oh God. No, baby, I'm going in. I think I'm going in.
+I don't know what he's going to do here. He's rocking his wings at me right now. Just he's rocking his wings and he's cutting in front of me. And you know, just oh, don't cut from me now, because if he cuts that close, stay off. Stay off. He get his vortex from his engine. Pratt and Whitney engine. Well, just like twin tornadoes, If he gets too close, stay off, boy. Hold on here. I'm getting down on the deck. I'm going in. I'm getting down here. He ain't gonna get me. I'm a Vietnam veteran. Ain't gonna get me. They- They didn't get me over there. They're not going to get me over here now. Looks like some kind of rail gun coming up out of that elevator, that flat area over there, that the doors opened up. It's got some kind of a weird-looking barrel on it with a light. And oh hell, they're doing something. They're shooting at me now. Oh God. No, baby, I'm going in. I think I'm going in.
 
 [00:08:58] Art Bell:  
 Huh.

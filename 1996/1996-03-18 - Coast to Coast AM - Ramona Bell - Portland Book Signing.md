@@ -17,10 +17,28 @@ All the way through it.
 Absolutely, from 4 o'clock in the morning when I got up to get us packed and ready to go, we were on the move. And believe it or not, ladies and gentlemen, this poor man did not sleep for more than 24 hours. It had-I think it was 28 altogether-by the time he did finally go to bed. And it-it was-it was an experience. More than anything else, we had no idea that it would be like this. At first, when we got to the airport, the report was there were 50 people in front of the convention center, and we figured, oh well, this will be very very easy, and we can work our way through it.
 
 [00:01:17] Art Bell:  
-Even that estimate was low. A lady called us at 91 at 10 o'clock, so they had that one alone.
+Even that estimate was low. A lady called and said there were actually
+
+[00:01:18] Ramona Bell:  
+Yeah, it was very low.
+
+[00:01:19] Art Bell:  
+91 at 10 o'clock, so
+
+[00:01:21] Ramona Bell:  
+Mm-hmm. And-
+
+[00:01:22] Art Bell:  
+they had that one low.
 
 [00:01:23] Ramona Bell:  
-The closer we got to the convention center, we got to Portland at 11 o'clock, and why we can't find a direct flight from Nevada to Portland is beyond me, but to to Italy's to continue. Leaving the airport on our way to the convention center, we hear the call on the radio that it's now a little over 100 people, and we get there. We're getting changed, started to walk on out towards the area, the meeting area where we're going to do the book signing, and all of a sudden we get a report: there's over 500 people out there. Yeah, and I said, okay, well, you know, maybe there were just some anxious folks who wanted to show up early.
+The closer we got to the convention center, we got, we got into Portland at 11 o'clock, and why we can't find a direct flight from Nevada to Portland is beyond me, but to, to say the least. To continue, Leaving the airport on our way to the convention center, we hear the call on the radio that it's now a little over 100 people, and we get there. We're getting changed, started to walk on out towards the area, the meeting area where we're going to do the book signing, and all of a sudden we get a report: there's over 500 people out there.
+
+[00:02:01] Art Bell:  
+Yeah.
+
+[00:02:02] Ramona Bell:  
+And I said, okay, well, you know, maybe there were just some anxious folks who wanted to show up early.
 
 [00:02:06] Art Bell:  
 Maybe we can handle that.
@@ -76,7 +94,7 @@ And it's getting out of hand.
 It's getting out of hand. We're going to have to close the doors. Well, what the people outside didn't understand is that the people inside were still hundreds and hundreds and hundreds of people, and I continued to sign books until 8:30. Two and a half hours past when I had planned to, and by then I was ready to drop on my face.
 
 [00:06:02] Ramona Bell:  
-And we tried to get, we tried to give everyone as much time as we could. We took a total of 25 minutes' worth of breaks. That was exactly two of them. And to have, I'll be very candid with you, with you all right now. When it comes to giving attention to his fans and his public, Art will give you a whole lot more consideration than Rush, than Howard. And I'm acknowledging all of you talk show hosts who get out there and do these book signings. I know, I know what you do. You have your press person on one side who will open the book for you. You give it to John, and then the next person closes the book and hands it back to the fan. And you don't even get to say boo to that individual.
+And we tried to get, we tried to give everyone as much time as we could. We took a total of 25 minutes' worth of breaks. That was exactly two of them. And to have, I'll be very candid with you, with you all right now. When it comes to giving attention to his fans and his public, Art will give you a whole lot more consideration than Rush, than Howard. And I'm acknowledging all of you talk show hosts who get out there and do these book signings. I know, I know what you do. You have your press person on one side who will open the book for you. You give it your John, and then the next person closes the book and hands it back to the fan. And you don't even get to say boo to that individual.
 
 And Art's hand is raw from shaking many, many hands.
 

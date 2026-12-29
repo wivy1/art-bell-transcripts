@@ -1390,7 +1390,7 @@ And there's only so much that a man can take, knowing that he was involved for s
 Yes, he would not quit.
 
 [01:44:11] Ralph Sarchie:  
-No, no, he would never quit. I believe that Father Martin was called to his final reward, and he deserved it, and he deserved to finally meet face to face.
+No, no, he would never quit. I believe that Father Martin was called to his final reward, and he deserved it, and he deserved to finally meet face to face God.
 
 [01:44:27] Art Bell:  
 Was there any official investigation, Sergeant, of his death?
@@ -1528,10 +1528,16 @@ Well, you know, you would have to look and see basically how your life has been 
 Sergeant, what- is Catholicism the only Western religion that recognizes possession of this sort and does exorcism?
 
 [01:54:35] Ralph Sarchie:  
-No, every major religion has some form of exorcism, right?
+No, every major religion has-
+
+[01:54:38] Art Bell:  
+Oh.
+
+[01:54:38] Ralph Sarchie:  
+Some form of exorcism, right?
 
 [01:54:41] Art Bell:  
-Oh, really?
+Oh, oh, really?
 
 [01:54:43] Ralph Sarchie:  
 The Muslims have what's called a domo, and that is an exorcist in the Muslim religion. The Jewish faith, they will have a group of rabbis that would sit and pray over a spirit. They call an evil spirit a dybbuk, and they would have a group of rabbis praying. And then you have the different Protestant and Baptist religions that have their deliverance services. It's an exorcism, but it's not quite like the Roman Catholic exorcism where we use the Roman ritual.

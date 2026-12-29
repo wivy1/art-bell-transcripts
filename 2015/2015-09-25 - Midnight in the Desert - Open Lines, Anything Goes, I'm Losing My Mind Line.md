@@ -1506,7 +1506,13 @@ Exactly. Well, yeah. Okay, good. And
 That's what I could do there.
 
 [01:18:34] Caller 17 (Steve):  
-I called in a few weeks ago, and you promised Steven Greer on this show pretty soon. Is it going to happen this year?
+I called in a few weeks ago, and you promised Steven Greer on this show pretty soon.
+
+[01:18:38] Art Bell:  
+Steven-
+
+[01:18:39] Caller 17 (Steve):  
+Is it going to happen this year, or-
 
 [01:18:40] Art Bell:  
 Steven Greer, yes, he's going to happen this year. He's already scheduled. We don't give things away ahead of time, but yeah, he's coming.
@@ -2220,16 +2226,28 @@ So let's say that before you're born, if you believe in spirit guides or God or 
 That's pretty good. Yeah, that's right. In other words, you did your best, but the monster got you, and so go back to where you were.
 
 [01:46:18] Caller 26 (Chelsea):  
-Yeah, exactly. Yep. Okay. Yep.
+Yeah, exactly. Yep.
+
+[01:46:22] Art Bell:  
+Okay.
+
+[01:46:22] Caller 26 (Chelsea):  
+Anyway, that- yep.
 
 [01:46:23] Art Bell:  
-Do you? You're not running around giving yourself to men?
+Do you- You're not running around giving yourself to men, right?
 
-[01:46:30] Caller 26 (Chelsea):  
-I wish no.
+[01:46:32] Caller 26 (Chelsea):  
+I wish! No.
 
 [01:46:34] Art Bell:  
-You wish? You see, there is an edge of that going on here. There really is. I mean,
+You wish? You see,
+
+[01:46:36] Caller 26 (Chelsea):  
+No, well-
+
+[01:46:36] Art Bell:  
+there is an edge of that going on here. There really is. I mean,
 
 [01:46:41] Caller 26 (Chelsea):  
 I think what's happening is.

@@ -17,7 +17,13 @@ My listenership probably has doubled or tripled since the last time we spoke. Yo
 Began in '79. At that time, my vocation was a video consultant. Was involved in designing engineering studios and things of that nature. Very technical.
 
 [00:00:38] Art Bell:  
-Very technical. You're a ham as I am, so always been technical, I guess.
+Very technical. You're a ham as I am, so-
+
+[00:00:41] Gordon-Michael Scallion:  
+Right.
+
+[00:00:42] Art Bell:  
+Always been technical, I guess.
 
 [00:00:43] Gordon-Michael Scallion:  
 Yeah, at started the age of you know seven or eight, built my first crystal radio and ham radio license at ten and so forth. So everything was too much of a linear world for me. Then in '79, I was living on a sailboat at that time. Did a couple years and decided to live aboard a 30-foot boat.

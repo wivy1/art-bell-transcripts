@@ -47,7 +47,13 @@ Is there a possibility, do you suppose, that at times we focus science in esoter
 Yeah, yeah. I think that's true. Yeah, yeah. We all have our foibles. We all have our weaknesses, and yet at the same time, there also exist these concepts like free energy or conscious new physics, water purification, sustainable resource management, natural healing, spirituality. There's a checklist of possibilities that exist. I think, and these are the kinds of things that I think are going to change the world.
 
 [00:08:41] Art Bell:  
-All right, let's take free energy as an example because you and I have talked about free energy many times, and there are many people with ideas and claims and even machines that they demonstrate at various functions that occur, you know, to demonstrate free energy and that sort of thing, and yet, still, as of tonight's broadcast, we have yet to have one free energy toy that one can call up and order and play with, much less something practical like a little box that will supply the energy for your home or something that will drive your car without fossil fuels, or you know, I'm being in 40 or 45 years, all the fossil fuels at present rates of usage are going to be gone.
+All right, let's take free energy as an example because you and I have talked about free energy many times,
+
+[00:08:47] Brian O'Leary:  
+Mm-hmm.
+
+[00:08:47] Art Bell:  
+and there are many people with ideas and claims and even machines that they demonstrate at various functions that occur, you know, to demonstrate free energy and that sort of thing, and yet, still, as of tonight's broadcast, we have yet to have one free energy toy that one can call up and order and play with, much less something practical like a little box that will supply the energy for your home or something that will drive your car without fossil fuels, or you know, I'm being in 40 or 45 years, all the fossil fuels at present rates of usage are going to be gone.
 
 [00:09:30] Brian O'Leary:  
 Exactly. Well, Art, I think in this case, what's happening now is that we're at a point of quickening, to borrow a phrase from your book. We're at a point where the Wright brothers have already flown on this one, when it comes to free energy, is it's just that the credibility hasn't gotten there yet, and so we're at this very interesting point where the concept has been demonstrated time and time again, Good Morning America, so forth. However, it's going to be another few years before the concept becomes credible to the American public.

@@ -158,8 +158,8 @@ Would you care to speculate on which of those you rather imagine to be?
 [00:33:41] Steven M. Greer:  
 It's the latter.
 
-[00:33:44] Art Bell:  
-Well,
+[00:33:42] Art Bell:  
+Hmm. Well,
 
 [00:33:46] Steven M. Greer:  
 He's certainly an intelligent person.
@@ -699,11 +699,17 @@ Because it's the people doing it, not some big government. It's fine to have the
 [01:43:08] Art Bell:  
 There is that.
 
-[01:43:09] Steven M. Greer:  
+[01:43:08] Steven M. Greer:  
+Okay, so I-
+
+[01:43:09] Art Bell:  
+Yeah.
+
+[01:43:10] Steven M. Greer:  
 All right. So I think that the purpose of it is to create interplanetary contact that's peaceful. That is the ultimate goal, instead of interplanetary conflict that's been mismanaged for 60 years by the military-industrial deep national security.
 
 [01:43:27] Art Bell:  
-All right. When these craft do show up to one of these and respond to one of these groups or individuals doing this. What do you think is the motive or the thinking on their part, or is that asking too much?
+Mm-hmm. All right. When these craft do show up to one of these and respond to one of these groups or individuals doing this. What do you think is the motive or the thinking on their part, or is that asking too much?
 
 [01:43:44] Steven M. Greer:  
 No, it's not asking too much. We've done this for 25 years, and it seems to be that if the group is doing this with the right purpose and not centered in some kind of paranoia fear, they're very interested in humans getting together in sort of a group consciousness to make contact. You know, people like if you look at the work at the PEAR Lab at Princeton.

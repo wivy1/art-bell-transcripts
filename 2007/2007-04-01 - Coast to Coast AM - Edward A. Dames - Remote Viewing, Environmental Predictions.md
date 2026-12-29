@@ -416,7 +416,13 @@ Thank you, Art.
 Ed. There you are. Where do I find you this night, Ed?
 
 [00:41:57] Edward A. Dames:  
-Four hours closer to Ukraine by air. I'm in near the Great Lakes.
+Four hours closer to Ukraine by air. I'm-
+
+[00:42:00] Art Bell:  
+Aha.
+
+[00:42:01] Edward A. Dames:  
+I'm in near the Great Lakes.
 
 [00:42:03] Art Bell:  
 That's right. You are engaged to a Ukrainian gal, right?
@@ -452,7 +458,13 @@ Why rush into anything?
 Actually, being up there does get you that much closer. Are you talking about over the pole flights to get to Ukraine?
 
 [00:42:25] Edward A. Dames:  
-Negative. Through usually a Warsaw or Kiev. From Detroit.
+Negative. Through usually Warsaw or Kyiv, Kiev.
+
+[00:42:30] Art Bell:  
+Uh-huh.
+
+[00:42:31] Edward A. Dames:  
+From Detroit.
 
 [00:42:33] Art Bell:  
 All right. Well, anyway, it's always great having you back. And I wasn't kidding about the loved and hated part. Boy, there really are people who do not like the bearer of bad news, which of course you are.
@@ -640,13 +652,25 @@ Or to be what we need is habitat. On your first show, ten and a half years ago, 
 If the plankton dies, what's the chain? What happens?
 
 [01:03:00] Edward A. Dames:  
-Plankton produces most of the oxygen that we breathe.
+Plankton produces
+
+[01:03:00] Art Bell:  
+Fish?
+
+[01:03:01] Edward A. Dames:  
+most of the oxygen that we breathe.
 
 [01:03:05] Art Bell:  
-That really is true, isn't it? People have said trees convert to oxygen, right?
+That really is true, isn't it?
 
-[01:03:13] Edward A. Dames:  
-To some degree, that's correct. But plankton, predominantly plankton, and the plankton-if they're dying because plankton can only take so much-again, everything. Life did not form on Earth until the ozone layer formed 2.5 billion years ago. Life was not possible because of the higher energy. Because the high-energy photons break amino acid and any potential peptide bonds, they're broken. So until we had that protective layer, which is very thin, it's not thick; it's very thin. Until we had that established, life could, as we know it on Earth, could really not develop on the surface of the Earth. I mean,
+[01:03:07] Edward A. Dames:  
+Mm-hmm.
+
+[01:03:08] Art Bell:  
+People have said trees convert to oxygen, right? To some degree?
+
+[01:03:15] Edward A. Dames:  
+That's correct. But plankton, predominantly plankton, and the plankton-if they're dying because plankton can only take so much-again, everything. Life did not form on Earth until the ozone layer formed 2.5 billion years ago. Life was not possible because of the higher energy. Because the high-energy photons break amino acid and any potential peptide bonds, they're broken. So until we had that protective layer, which is very thin, it's not thick; it's very thin. Until we had that established, life could, as we know it on Earth, could really not develop on the surface of the Earth. I mean,
 
 [01:03:54] Art Bell:  
 I'm not sure I would want to live underground, Ed.
@@ -865,7 +889,7 @@ Okay. Well, with respect to the kill shot, what precedes it? If you're using the
 When we worked that, the nearest preceding event, in other words, the harbinger of the kill shot, was a space shuttle being forced to the ground.
 
 [01:32:47] Art Bell:  
-Oh yes. And was that okay? You missed that one, right? In other words, you thought at one point that a shuttle mission, which we discussed here on the show, was going to be forced to the ground. That one was not, right?
+Oh yes. And was that- Okay, you missed that one, right? In other words, you thought at one point that a shuttle mission, which we discussed here on the show, was going to be forced to the ground. That one was not, right?
 
 [01:33:06] Edward A. Dames:  
 We, a shuttle mission being forced to the ground by a meteor shower.
@@ -1615,10 +1639,22 @@ Oh yeah.
 He was his institute was used to vet and assess our candidates for our program, and so we all had to go through his program there and attempt out of bodies in the Gateway course. So we had to have a personal experience with that. And in the earlier days, we used altered states, laying down on the bed in altered state, electrically nulled out those kind of things, to collect intelligence before the advent of Ingo Swann's method of remote viewing.
 
 [02:28:21] Art Bell:  
-Hey Ed, when you remote viewed Lucifer, can you remember? Excuse me, Satan. Can you remember, Ed, the impressions, and put words to them that you felt in the presence of Satan?
+Hey Ed, when you remote viewed Lucifer, can you remember-
+
+[02:28:25] Edward A. Dames:  
+Satan. Excuse me, Satan.
+
+[02:28:26] Art Bell:  
+Satan. Can you remember, Ed, the impressions, and put words to them that you felt in the presence of Satan?
 
 [02:28:36] Edward A. Dames:  
-Yes, as I mentioned before, it was the I was I felt at the end that it was a real entity and not just an idea. It was a cold, crystal, extremely beautiful, crystalline. I be extremely beautiful, but it could suck the vital essence right out of you, and it's nowhere that you wanted to be looking at because it knew that you were looking at it, and it just didn't feel good. It was like you know this was not something I should have done.
+Yes, as I mentioned before, it was the I was I felt that, that the enti- that it was a real entity and not just an idea.
+
+[02:28:45] Art Bell:  
+Right. Right.
+
+[02:28:46] Edward A. Dames:  
+It was a cold, crystal, extremely beautiful, crystalline. I be extremely beautiful, but it could suck the vital essence right out of you, and it's nowhere that you wanted to be looking at because it knew that you were looking at it, and it just didn't feel good. It was like you know this was not something I should have done.
 
 [02:29:07] Art Bell:  
 Yeah, I certainly thought so. If you recall at the time that you should not have done it.

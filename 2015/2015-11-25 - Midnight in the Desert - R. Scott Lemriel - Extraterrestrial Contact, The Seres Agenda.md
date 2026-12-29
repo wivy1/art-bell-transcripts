@@ -286,8 +286,8 @@ So that was the thing, and I never did. I mean, my parents never knew any of thi
 [00:34:06] Art Bell:  
 All right. Do you remember earlier you said that they showed you what you were before you were on this earth?
 
-[00:34:12] R. Scott Lemriel:  
-Uh huh.
+[00:34:11] R. Scott Lemriel:  
+Yes. Uh huh.
 
 [00:34:12] Art Bell:  
 What were you?

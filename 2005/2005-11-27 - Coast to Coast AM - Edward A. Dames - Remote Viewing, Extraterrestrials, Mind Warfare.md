@@ -2303,11 +2303,20 @@ But you're not listening. We can only do the pick threes.
 [02:09:30] Caller 9:  
 Oh really?
 
+[02:09:31] Art Bell:  
+After, after hitting three lotteries, you'd be dead.
+
 [02:09:31] Edward A. Dames:  
-Yes. After hitting three lotteries, you can see the winning tickets on my website. The actual winning tickets. We can we teach how to do the pick three.
+Yes. And you can see, you can see the winning tickets on my website. The actual winning tickets. We can we teach how to do the pick three.
 
 [02:09:38] Art Bell:  
-There you got a caller. Yes. Proof. You've got the lottery winning tickets on display on the website. How's that?
+There you got, uh, caller?
+
+[02:09:40] Caller 9:  
+Yes.
+
+[02:09:40] Art Bell:  
+Proof. You've got the lottery winning tickets on display on the website. How's that?
 
 [02:09:47] Caller 9:  
 Well, that's fair. And just one last question.

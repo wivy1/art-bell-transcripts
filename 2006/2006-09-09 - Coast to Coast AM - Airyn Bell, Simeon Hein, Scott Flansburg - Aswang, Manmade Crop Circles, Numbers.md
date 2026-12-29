@@ -1222,6 +1222,12 @@ And, Art, can I mention something? You at the beginning of the hour here, you sa
 I did. I did indeed.
 
 [02:03:35] Scott Flansburg:  
+Can-
+
+[02:03:35] Art Bell:  
+Yes?
+
+[02:03:35] Scott Flansburg:  
 Can I just throw something at you about that?
 
 [02:03:37] Art Bell:  

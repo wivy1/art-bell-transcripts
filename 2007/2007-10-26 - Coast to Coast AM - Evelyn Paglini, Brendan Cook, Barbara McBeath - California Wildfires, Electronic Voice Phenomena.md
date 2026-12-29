@@ -2029,7 +2029,13 @@ Oh God, when I, you know, and here's the thing: the way I found this was, as I s
 Sure.
 
 [01:52:38] Brendan Cook:  
-And I got to this spot where I knew we were gone. I knew nobody was in there, but yet I'm seeing a graph that shows people talking. So I went right through it or right to it, and the first thing I heard was the water. And at that point, I was like, "This is something is just weird here." So I backed up about 40 seconds and heard this.
+And I got to this spot where I knew we were gone. I knew nobody was in there, but yet I'm seeing a graph that shows people talking. So I went right through it or right to it, and the first thing I heard was the water. And at that point, I was like, "This is something is just weird here." So I backed up about 40 seconds and
+
+[01:52:57] Art Bell:  
+Right.
+
+[01:52:58] Brendan Cook:  
+heard this.
 
 [01:52:59] Art Bell:  
 Well, I'm telling you again, especially using Adobe Audition. If you take the low end rumble out of that, you're going to end up with something quite clear. I think.
@@ -2041,7 +2047,13 @@ Oh, I think so too. We'll try that. Definitely do that.
 On the other hand, of course, when you do any processing, people tend to look at you cross-eyed. I guess, huh?
 
 [01:53:19] Brendan Cook:  
-They, you know, they do. But it goes back to, you know, why, why, why would we do anything? You know, I mean, we spend money doing this. We don't make money, certainly. Yeah. Why would we fake anything?
+They, you know, they do. But it goes back to, you know, why, why, why would we do anything? You know, I mean, we spend money doing this. We don't make money, certainly.
+
+[01:53:32] Art Bell:  
+Yeah.
+
+[01:53:32] Brendan Cook:  
+Why, why would we fake anything? What's, what's-
 
 [01:53:34] Barbara McBeath:  
 What's the purpose and what's the point? We wouldn't waste this much time.
@@ -2095,13 +2107,13 @@ But I notice that you go to prisons, and I don't know. We're going to go to a wi
 Well, again, these are places that you know we've either been told about or they've contacted us. You know, we don't just pick these locations. Well, aside from the cemeteries, we do just because we've heard certain things from townspeople. But you know, these people let us know that there's something going on here, and obviously, if we get enough reports, it's worth going to check it out. And it just so happens that these are the locations that people report things.
 
 [01:56:03] Art Bell:  
-Well, how in the world did you get to a witch's house? Again,
+Well, how in the world did you get to a witch's house?
 
 [01:56:07] Brendan Cook:  
-They
+Again-
 
 [01:56:08] Barbara McBeath:  
-Contacted us.
+They contacted us.
 
 [01:56:09] Brendan Cook:  
 Yeah, they actually sent us an email to our website and sounded almost terrified.
@@ -2110,7 +2122,13 @@ Yeah, they actually sent us an email to our website and sounded almost terrified
 They, plural, as in a coven.
 
 [01:56:18] Brendan Cook:  
-I, you know, I don't know if it was a coven or not, but it was two witches, so maybe that's what it was. But this house was different to me because I don't believe what was here was an actual ghost. I think this is more along the lines of a demonic being. Yeah. You know, the tracks that you hear, you'll hear a kid's voice, an old man's voice. I actually believe those are all the same entity. I believe this is this demonic entity that's pretending to be a kid to gain sympathy.
+I, you know, I don't know if it was a coven or not, but it was two witches, so maybe that's what it was. But this house was different to me because I don't believe what was here was an actual ghost. I think this is more along the lines of a demonic, a demonic being.
+
+[01:56:37] Art Bell:  
+Really?
+
+[01:56:38] Brendan Cook:  
+You know, the tracks that you hear, you'll hear a kid's voice, an old man's voice. I actually believe those are all the same entity. I believe this is this demonic entity that's pretending to be a kid to gain sympathy.
 
 [01:56:56] Art Bell:  
 Okay. I think we've got time to do one, so let's do one. This is going to come from a witch's house. It's number 15. Set it up for me.
@@ -2466,7 +2484,13 @@ I mean, it's definitely something we'll look into trying.
 You know, I mean, we this is equipment that we buy ourselves, and so you know, we fund ourselves. So
 
 [02:14:51] Caller 9 (Matt):  
-Prices. If you ever need any help constructing anything, let me know. Oh yeah, I know a lot about different sciences. You know, like if when you saw the child, you know that's photon and mmnason, you know,
+Prices. If you ever need any help constructing anything, let me know.
+
+[02:14:57] Brendan Cook:  
+Oh yeah, def-
+
+[02:14:57] Caller 9 (Matt):  
+I know a lot about different sciences. You know, like if when you saw the child, you know that's photon and mmnason, you know,
 
 [02:15:08] Brendan Cook:  
 Right. No, definitely.
