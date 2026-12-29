@@ -164,7 +164,13 @@ Yeah, I know it's extremely toxic, but the fact of the matter is, they have stor
 Well, here in Colorado, we have Rocky Flats.
 
 [00:27:18] Art Bell:  
-They say. I wanted to add in there. They say. Uh huh. Now, yeah, I know about Rocky Flats, and of course, up in Washington State too, we've got a pretty big facility.
+They say. I wanted to add in there. They say.
+
+[00:27:22] Caller 2 (Tawasi):  
+Uh huh.
+
+[00:27:23] Art Bell:  
+Now, yeah, I know about Rocky Flats, and of course, up in Washington State too, we've got a pretty big facility.
 
 [00:27:27] Caller 2 (Tawasi):  
 Well, last year they found one of the cores from a nuclear bomb that they hadn't accounted for and didn't really know where it was. They found it out there in Rocky Flats. Now, these guys at the Department of Energy are really smart.
@@ -1478,7 +1484,13 @@ All right, wildcard line. You would have been on the air with my guest. Hold on,
 I'm back.
 
 [02:20:01] Art Bell:  
-Well, Robert, we're having a time of it here. I see. Yes. Let me try this one more time. Wildcard line. You are probably on the air with Robert Bruce in Australia. Hello.
+Well, Robert, we're having a time of it here, I see.
+
+[02:20:04] Robert Bruce:  
+Yes.
+
+[02:20:05] Art Bell:  
+Let me try this one more time. Wildcard line. You are probably on the air with Robert Bruce in Australia. Hello.
 
 [02:20:11] Caller 12 (Brandy):  
 Hello.
@@ -1613,7 +1625,13 @@ But yes, I agree with him.
 So then you're seeing more and more then of these, of possessions of evil, of the presence of evil or of negative forces.
 
 [02:34:51] Robert Bruce:  
-Yes, negative forces at work. The psychic attacks, the influences that people don't recognise the source of the you could say evil behaviour that that causes, and the psychic and demonic attacks. I mean, I started getting involved with this accidentally. I was in a small town of like 12,000 people, and I had seven families approached me, and I'm not that sociable a person. I didn't advertise; just through word of mouth. Seven family with serious entity problems, including demonic possessions and poltergeist, and that. That's just in a small town. Wow! I mean, this is really is quite widespread, and it is growing.
+Yes, negative forces at work. The psychic attacks, the influences that people don't recognise the source of the you could say evil behaviour that that causes, and the psychic and demonic attacks. I mean, I started getting involved with this accidentally. I was in a small town of like 12,000 people, and I had seven families approached me, and I'm not that sociable a person. I didn't advertise; just through word of mouth. Seven family with serious entity problems, including demonic possessions and poltergeist, and that. That's just in a small town.
+
+[02:35:28] Art Bell:  
+Wow!
+
+[02:35:28] Robert Bruce:  
+I mean, this is really is quite widespread, and it is growing.
 
 [02:35:33] Art Bell:  
 All right.

@@ -761,13 +761,19 @@ Well, interestingly enough, what are called the Nagual Lineage Group, which is b
 Was there any op? Was there any opposition?
 
 [00:57:22] Thunder Strikes:  
-Yes, there was, and their concern is based around what's called the Rainbow Bridge prophecies, which were written just approximately 22,000 years ago, and in our current calendar dating, it runs somewhere from 1980 to the year 2000 was considered to be what they called the awakening, and then a quickening begins January of this year and runs to 2012, where the Mayan calendar ends, of course.
+Yes, there was, and their concern is based around what's called the Rainbow Bridge prophecies, which were written just approximately 22,000 years ago, and in our current calendar dating, it runs somewhere from 1980 to the year 2000 was considered to be what they called the awakening, and then a quickening begins January of this year and runs to 2012, where the Mayan calendar ends, of course. And, um, so we're now in the quickening.
 
 [00:57:48] Art Bell:  
-And you did say quickening.
+Did you say- you, you, you did say quickening.
 
 [00:57:51] Thunder Strikes:  
-Yes. And the quickening is the time period in which, if I want to use, you know, I'm trying to use language where I don't have to go back into my root language. If I use the terms karma and dharma, the quickening, the awakening, was the period from 1980 to 2000, in which the majority of the people were going to discover the reality that they choose their lessons before they come here. They use 80% of their free will in choosing their life, writing their book of life, and they come here to learn what they've come to learn. When we finish that series of incarnations, then we switch over and we go to another stream. We go to the dharma stream, and in the dharma stream, that's where we have opportunity. There's not any real lessons to learn. There's just opportunity, and it's a whole new cycle of life. So the quickening is now occurring. People are stepping into Dharma, and the prophecies say that there are eight horses in this race. The gold horse is one that carries the vision of individual autonomous freedom, by the ability to assume authority emotionally and mentally,
+Yes.
+
+[00:57:52] Art Bell:  
+Hmm.
+
+[00:57:53] Thunder Strikes:  
+And the quickening is the time period in which, if I want to use, you know, I'm trying to use language where I don't have to go back into my root language. If I use the terms karma and dharma, the quickening, the awakening, was the period from 1980 to 2000, in which the majority of the people were going to discover the reality that they choose their lessons before they come here. They use 80% of their free will in choosing their life, writing their book of life, and they come here to learn what they've come to learn. When we finish that series of incarnations, then we switch over and we go to another stream. We go to the dharma stream, and in the dharma stream, that's where we have opportunity. There's not any real lessons to learn. There's just opportunity, and it's a whole new cycle of life. So the quickening is now occurring. People are stepping into Dharma, and the prophecies say that there are eight horses in this race. The gold horse is one that carries the vision of individual autonomous freedom, by the ability to assume authority emotionally and mentally,
 
 [00:58:56] Art Bell:  
 Right?
@@ -2771,7 +2777,13 @@ And this is what another shaman had told me as well that it was a female extra-d
 Yep. And see, it's interesting enough- those entities called Sasquatch come in twins. They're always born in twins.
 
 [02:27:38] Caller 11:  
-Wow. Really?
+Wow.
+
+[02:27:38] Thunder Strikes:  
+And, um-
+
+[02:27:38] Caller 11:  
+Really?
 
 [02:27:39] Thunder Strikes:  
 Yes. And the twins, females are the really benevolent ones. When they're males, one will be the harbinger of evil and one will be the protector of the innocent. It's a very peculiar phenomenon.

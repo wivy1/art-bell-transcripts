@@ -1539,7 +1539,7 @@ No, no, I won't tell any any part of it. But it was such a letdown when, like ce
 Star Wars was not meant to be believable.
 
 [01:48:16] Caller 17 (Pat):  
-Well, I mean, let's say the giving the genre the the
+Well, I mean, let's say the giving the genre, the fanta-
 
 [01:48:24] Art Bell:  
 For that matter, ID four is not meant to be believable. It's just meant to be entertainment.
@@ -2462,10 +2462,10 @@ WBDN.
 Yes, sir.
 
 [02:28:22] Caller 31:  
-I'm sort of fifty fifty on ID4. I thought it was an exciting film, but it was it was a Hollywood. It was definitely Hollywood all the way as far as.
+I'm sort of fifty fifty on ID4. I thought it was an exciting film, but it was it was a Hollywood. It was definitely Hollywood all the way as far as clichés.
 
 [02:28:32] Art Bell:  
-Of course, it didn't pretend to be anything but Hollywood.
+Well, of course, it didn't pretend to be anything but Hollywood.
 
 [02:28:35] Caller 31:  
 Yeah, but it was definitely an entertaining film, and there was quite a bit of awesome special effects. The special effects were superb. But I was going to just mention about the guy that called, Dan.

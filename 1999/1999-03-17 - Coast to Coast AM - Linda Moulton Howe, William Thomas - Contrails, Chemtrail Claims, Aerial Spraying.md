@@ -1909,10 +1909,10 @@ Yeah.
 Often we would pass messages to say it's the line before, and it's Although I'm not a big Beatles fan, it seems to me that the line before is "I'll soon be gone."
 
 [03:27:27] Art Bell:  
-I know. Okay.
+I know.
 
-[03:27:29] Caller 15:  
-All right. So, so that's about it. But I was caught by what William had said specifically about this, and it's a scary issue. I mean, since Ed Dames, I don't think I've been this startled.
+[03:27:28] Caller 15:  
+Okay. All right. So, so that's about it. But I was caught by what William had said specifically about this, and it's a scary issue. I mean, since Ed Dames, I don't think I've been this startled.
 
 [03:27:37] Art Bell:  
 I understand how you feel. Believe me, I understand how you feel. Thanks, dear.

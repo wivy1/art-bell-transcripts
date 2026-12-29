@@ -1247,13 +1247,25 @@ Or how much junk DNA is?
 Yeah.
 
 [02:24:44] Art Bell:  
-You mean in the mouse? You mean
+Yeah. Okay.
+
+[02:24:44] Jon Beckwith:  
+You mean in the mouse? You mean-
 
 [02:24:46] Caller 8:  
-In the human genome?
+In the human genome.
+
+[02:24:47] Art Bell:  
+Yeah.
 
 [02:24:47] Jon Beckwith:  
-Yeah, over the human genome. Yeah. Well, it's the majority of the DNA, but I don't.
+Over the human genome.
+
+[02:24:48] Art Bell:  
+Yeah.
+
+[02:24:48] Jon Beckwith:  
+Well, it's the majority of the DNA, but I don't.
 
 [02:24:51] Art Bell:  
 Oh my!

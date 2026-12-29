@@ -191,10 +191,10 @@ I don't know personally. I've seen some artifacts of the National Enquirer UFO p
 Precisely.
 
 [00:24:55] R. Leo Sprinkle:  
-But of course, any skeptic or any debunker could say, "Well, that's just one piece of evidence," and what everybody wants-that is
+But of course, any skeptic or any debunker could say, "Well, that's just one piece of evidence," and what everybody wants-
 
 [00:25:04] Art Bell:  
-What they say.
+Well, that is what they say.
 
 [00:25:05] R. Leo Sprinkle:  
 Yeah, well, that's what everybody wants is the flying saucer to come down and then to step out and talk to whoever thinks he or she is the more important person in the world. And you know, why isn't it coming to me or the White House or whatever? And of course, the people ignore the fact that flying saucers were seen over White House in '52 and.
@@ -810,13 +810,13 @@ And-
 Good for you that you can talk about it.
 
 [01:23:53] Caller 1:  
-Yes, but I had something that Art Bell has spoken about many times, and that is about space travel, and you can't do it because if we have space travel, how are we going to get there, and so forth and so on. And at one time, I had a poltergeist. That's not important, but the experiences that I had were things disappearing and then coming back. And I went to UCLA and sought help from a doctor Anna, who was with Doctor Stella Morse at that time. That was in
+Yes, but I had something that Art Bell has spoken about many times, and that is about space travel, and you can't do it because if we have space travel, how are we going to get there, and so forth and so on. And at one time, I had a poltergeist. That's not important, but the experiences that I had were things disappearing and then coming back. And I went to UCLA and sought help from a doctor Anna, who was with Doctor Stella Morse at that time. That was in 1972.
 
 [01:24:27] Art Bell:  
-1972\. And they examined you.
+And they examined you?
 
 [01:24:28] Caller 1:  
-Yes, and he said I was sensitive, and I said, Well, how do I get rid of this? And he said, He said it's a gift, and I said I call it a curse. And he said, No, you should learn how to get more of it, but also learn to direct your energy someplace else.
+Yes, and he said I was a sensitive, and I said, Well, how do I get rid of this? And he said, He said it's a gift, and I said I call it a curse. And he said, No, you should learn how to get more of it, but also learn to direct your energy someplace else.
 
 [01:24:52] Art Bell:  
 Is it?
@@ -1407,16 +1407,16 @@ Yeah, he's a wonderful man. He's done a lot.
 Yes.
 
 [02:04:39] Caller 7 (Rob):  
-Yeah, it's too bad. Yeah, God, where was I? The UFO thing-it's-it's-it's-it's amazing. The thing is, if you're familiar, Japan-the Japanese seem to really like the UFO phenomenon. They do. And here in America, they're scared of it. It's funny. In Japan, they embrace it. Here, we're terrified by
+Yeah, it's too bad. Yeah, God, where was I? The UFO thing-it's-it's-it's-it's amazing. The thing is, if you're familiar, Japan-the Japanese seem to really like the UFO phenomenon. They do. And here in America, they're scared of it. It's funny. In Japan, they embrace it. Here, we're terrified by it.
 
 [02:05:01] Art Bell:  
-It. Oh, look-the Japanese embrace it so much that they have sent film crews over here, bugging the hell out of me. I don't know how many times they go after the stories, whereas our press-you know-if UFO gets in a gets in the shot, they try and turn the camera.
+Oh, look-the Japanese embrace it so much that they have sent film crews over here, bugging the hell out of me. I don't know how many times they go after the stories, whereas our press-you know-if UFO gets in a gets in the shot, they try and turn the camera.
 
 [02:05:17] Caller 7 (Rob):  
-That's correct. I really don't get it. And are you aware of a month ago that they sent a probe up to take pictures of Cydonia? You aware of that? The Japanese
+That's correct. I really don't get it. And are you aware of a month ago that they sent a probe up to take pictures of Cydonia? You aware of that? The Japanese did.
 
 [02:05:28] Art Bell:  
-Did. Yes, very aware.
+Yes, very aware.
 
 [02:05:29] Caller 7 (Rob):  
 And were you aware of what happened to our national security? They told the military defense in Japan to come down right away. Do you know what happened to them?
@@ -1575,7 +1575,7 @@ It sounds like, you know, we could make a good song, Venus at Treetop Level.
 Yeah, exactly. Where they also had one of the officers on.
 
 [02:10:51] Caller 11:  
-Yeah. And then on the second thing, they had him on there too to imply that that's what he saw. Like I said, I called the station and I let them have it. But anyhow, this was on January 19th in the newspaper. I'm pretty sure they have a website that you can go to and get the
+Yeah. And then on the second thing, they had him on there too to imply that that's what he saw. Like I said, I called the station and I let them have it. But anyhow, this was on January 19th in the newspaper. I'm pretty sure they have a website that you can go to and get the article.
 
 [02:11:11] Art Bell:  
 Chicago, Chicago Sun-Times, huh?

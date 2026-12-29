@@ -1503,7 +1503,7 @@ Well, that's certainly the claim. I find that to be absurd.
 Absurd. Absolutely. Okie doke. The Middle East. Now, the Middle East, of course, is
 
 [01:34:16] Benjamin Baruch:  
-Sort of center court.
+Sort of center court these days.
 
 [01:34:17] Art Bell:  
 Oh, you betcha! Biblically and every other way, it's supposed to begin there. The whole thing is supposed to begin there. Is that where we're headed right now? There are sort of peace talks on and off and blown up frequently, and then on again, and so where do you think that's going?

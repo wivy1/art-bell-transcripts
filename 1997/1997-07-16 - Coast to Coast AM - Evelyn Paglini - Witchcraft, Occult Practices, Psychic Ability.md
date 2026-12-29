@@ -2146,13 +2146,19 @@ He went home. He called me where I was. Asked me when I'd be home. I told him, "
 Oh my God.
 
 [03:06:26] Caller 21:  
-I know I don't know what you're going to think about. I don't know really if you have anybody that tells you about these things, but ever since then, it's like it's an overpowering and overwhelming feeling. The man is here. He's always here. He's always around, and it just it won't leave. I can't be alone in one place. I can't sleep alone in a place. I can't do anything alone in one place because I have. He has. He exercises.
+I know I don't know what you're going to think about. I don't know really if you have anybody that tells you about these things, but ever since then, it's like it's an overpowering and overwhelming feeling. The man is here. He's always here. He's always around, and it just it won't leave. I can't be alone in one place. I can't sleep alone in a place. I can't do anything alone in one place because I have a-
+
+[03:06:53] Evelyn Paglini:  
+He has to be exorcised.
+
+[03:06:54] Caller 21:  
+And I know that he's there. And it's-
 
 [03:06:55] Art Bell:  
-All right, ma'am. Listen, please. Yeah,
+All right, ma'am. Listen, please. Evelyn?
 
 [03:06:57] Evelyn Paglini:  
-This spirit must be exorcised only because what it's doing is it's trying to get her to join them, and I'm sure she's already felt that. Has she not?
+Yeah, this spirit must be exorcised only because what it's doing is it's trying to get her to join them, and I'm sure she's already felt that. Has she not?
 
 [03:07:10] Art Bell:  
 I don't know, ma'am. Have you?
@@ -2233,7 +2239,13 @@ You're going to find that there has been religion. No, we're not talking evil. S
 I don't think you're evil. I'm an atheist, and I don't think you're evil.
 
 [03:10:58] Evelyn Paglini:  
-No, I'm saying most people out there will equate witchcraft with evil, and that's a shame.
+No, I'm saying most people out there will equate witchcraft-
+
+[03:11:01] Art Bell:  
+With evil.
+
+[03:11:02] Evelyn Paglini:  
+Evil, and that's a shame because I've met many people who are not.
 
 [03:11:03] Caller 22:  
 And that's because of the Christian religion.

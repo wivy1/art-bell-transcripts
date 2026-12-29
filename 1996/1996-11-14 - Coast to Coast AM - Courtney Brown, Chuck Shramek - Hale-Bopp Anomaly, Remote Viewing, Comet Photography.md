@@ -1079,13 +1079,25 @@ I understand. Well, Chuck is absolutely correct. I've heard this from many sourc
 Well, I'm just going on what he says. I don't have any independent information.
 
 [01:34:30] Art Bell:  
-Well, I've heard that from others. Yeah, for you know whatever it's worth. It
+Well, I've heard that from others.
+
+[01:34:32] Courtney Brown:  
+Yeah.
+
+[01:34:32] Art Bell:  
+For, you know,
 
 [01:34:33] Courtney Brown:  
-Matches everything that I've seen with other realms as well. Yeah.
+Yeah.
 
-[01:34:36] Art Bell:  
-All right. I would like you to continue, if you would. But well, maybe before you do, for the sake of those who have joined, you should summarize, if it's possible, the first portions of the report that you read to us.
+[01:34:33] Art Bell:  
+whatever it's worth.
+
+[01:34:33] Courtney Brown:  
+It matches everything that I've seen with other realms as well.
+
+[01:34:35] Art Bell:  
+Yeah. All right. I would like you to continue, if you would. But well, maybe before you do, for the sake of those who have joined, you should summarize, if it's possible, the first portions of the report that you read to us.
 
 [01:34:49] Courtney Brown:  
 Well, the basic idea is that this object, this object four times the size of the planet Earth, is both. It is composed of both natural and technological composite materials. Most importantly, it is. It is. It is a device, but that it is also not just an inanimate object like a doorknob, it actually has a sentience about it, and the object is being thought of as a weapon by people here in the United States, by our own political leadership. That's what the session is coming back with, that information.

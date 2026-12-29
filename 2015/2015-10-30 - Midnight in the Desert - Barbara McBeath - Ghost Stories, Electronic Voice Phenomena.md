@@ -1704,7 +1704,7 @@ Hey, Art.
 Hey.
 
 [01:42:38] Caller 8 (Daniel):  
-Hey, I'm so glad to be on because you have combined two of my favorite shows, the EVPs and the ghost stories.
+Hey, I'm so glad to be on because you have combined two of my favorite shows, the EVPs and the ghost stories. It's awesome.
 
 [01:42:45] Art Bell:  
 Gotcha. Yeah, I know it's pretty cool.

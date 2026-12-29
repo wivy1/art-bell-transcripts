@@ -1284,10 +1284,16 @@ Really?
 Yeah.
 
 [02:58:42] Art Bell:  
-Really, Doctor. Yeah.
+Really, Doctor.
 
 [02:58:43] Roger Leir:  
-If he sends them to you, and
+Yeah. If he sends them to you,
+
+[02:58:47] Art Bell:  
+Uh-huh.
+
+[02:58:47] Roger Leir:  
+And
 
 [02:58:48] Art Bell:  
 You know, hold it, hold it, hold it, Doctor. I sensed earlier when we touched on that question that you didn't particularly want to talk about it then, and now I'm sure, and so instead of asking about the specific frequencies, why do you not want it on the air?

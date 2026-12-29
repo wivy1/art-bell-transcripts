@@ -1240,7 +1240,13 @@ For sure. Because of the nature of it.
 All right, all right. Is there, in behalf of these women, mostly women, is there anything they can do to protect themselves from this kind of an attack?
 
 [01:20:01] Albert Taylor:  
-I can. I'd say there's something you can do to prevent it from happening again. Yeah. But it's only 80% reliable. So there's 20% that we haven't been able to help in our investigation.
+I can. I'd say there's something you can do to prevent it from happening again.
+
+[01:20:05] Art Bell:  
+Yeah.
+
+[01:20:05] Albert Taylor:  
+But it's only 80% reliable. So there's 20% that we haven't been able to help in our investigation.
 
 [01:20:11] Art Bell:  
 Which is?

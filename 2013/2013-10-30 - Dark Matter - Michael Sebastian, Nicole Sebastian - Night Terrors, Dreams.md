@@ -1298,13 +1298,13 @@ Just spiffy.
 Good. I got a couple quick things. You're talking about the dream intrusions. Like you mentioned that you dream about something that you would not do, like sleeping with your boss. Just say, the person you're dreaming about, or that that you're not normally doing, are they aware of that somehow, and kind of being like, I oh, I'm going to go mess with this guy today because he didn't do his work too well. Do they know they're doing that or?
 
 [02:15:40] Michael Sebastian:  
-Yes, yes, and no. Sometimes they are aware of it, and generally that they are not aware of it. But sometimes people will be in the same dream, and they will have the exact same dream, and they are aware of the fact that they have been in your dream, really in your state of consciousness, without your approval, and they're messing with you. Sometimes
+Yes, yes, and no. Sometimes they are aware of it, and generally that they are not aware of it. But sometimes people will be in the same dream, and they will have the exact same dream, and they are aware of the fact that they have been in your dream, really in your state of consciousness, without your approval, and they're messing with you. Sometimes they know it.
 
 [02:16:03] Art Bell:  
 That's really weird.
 
 [02:16:04] Michael Sebastian:  
-Sometimes they do.
+Sometimes they don't.
 
 [02:16:04] Art Bell:  
 Oh, that's weird. Yeah, weird. Very weird. Having the same dream, and then, you know, talking to that person about it afterwards. That's really weird. All right, I get messages by way of something called the wormhole, and I have one here, which asks, "Do dream catchers work?" I'd like to know too.

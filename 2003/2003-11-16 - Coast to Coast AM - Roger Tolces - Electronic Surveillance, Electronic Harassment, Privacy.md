@@ -2523,13 +2523,7 @@ Yes.
 Can you really do that in this day and age?
 
 [02:47:42] Art Bell:  
-Haha. Yes, you can. It would be very interesting.
-
-[02:47:48] Caller 20:  
-Thank you
-
-[02:47:48] Art Bell:  
-To get somebody like Roger Tolces, and there was a man who wrote a book called "How to Hide Your Assets and Disappear," and of course, like you, Roger, he's a high tech type of person that can virtually erase who you are, create a new you, and it's not that tough, is it?
+Haha. Yes, you can. It would be very interesting-thank you-to get somebody like Roger Tolces, and there was a man who wrote a book called "How to Hide Your Assets and Disappear," and of course, like you, Roger, he's a high tech type of person that can virtually erase who you are, create a new you, and it's not that tough, is it?
 
 [02:48:09] Roger Tolces:  
 You know, I'm not. I don't have expertise in that area, but I can tell you technically that if you're going to bury gold, you better put it 12 feet down.

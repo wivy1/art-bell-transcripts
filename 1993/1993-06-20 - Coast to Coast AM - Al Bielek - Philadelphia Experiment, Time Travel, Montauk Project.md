@@ -1434,10 +1434,10 @@ Hi. I'd like to know if the electromagnetic disturbances in the Bermuda Triangle
 Oh, that is a good question. Where are you calling from, sir?
 
 [02:14:11] Caller 16:  
-In the San Francisco Bay Area, California. Okay.
+In the San Francisco Bay Area, California.
 
-[02:14:14] Art Bell:  
-What about it, Al?
+[02:14:13] Art Bell:  
+Yeah, okay. What about it, Al?
 
 [02:14:15] Al Bielek:  
 Answer is no. The disturbances in the Bermuda Triangle are still a matter of conjecture. When Ivan Sanderson was alive and I worked with him on that, he was of the opinion that it was a natural phenomenon because there are 12 such areas on the planet that are forming an essentially perfect geodesic grid. And as part of the complete grid ley line system of the Earth, but these are the 12 primaries. The second most active one on the Earth is over in the Japan Sea, east of the islands of Japan, and they've lost some pretty big ships in there too.

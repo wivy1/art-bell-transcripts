@@ -189,11 +189,11 @@ Yeah, I told George this story, but I don't know if George told you or not. I've
 [00:24:40] Art Bell:  
 Well, it's perhaps
 
-[00:24:43] Caller 4 (Treetop):  
-A dog lover, you know.
+[00:24:42] Caller 4 (Treetop):  
+She knows George is a dog lover, you know, I guess.
 
-[00:24:44] Art Bell:  
-I guess. Well, that might be it. Maybe Treetop can sense the fact that I am a cat lover. I really am. And there's just no doubt about it. I'm really hooked on cats. They're such special, sensitive animals, and I'm not in any way casting any aspersions on dogs at all. Dogs are wonderful, but cats have this-I don't know-this aloof sensitivity. For example, if my cats stay far away from a given person, I have discovered that it is wise to stay far away from that person. Period. In other words, they make very good judgments in that area. So, good morning, Treetop. Wildcard Line. You're on the air.
+[00:24:46] Art Bell:  
+Well, that might be it. Maybe Treetop can sense the fact that I am a cat lover. I really am. And there's just no doubt about it. I'm really hooked on cats. They're such special, sensitive animals, and I'm not in any way casting any aspersions on dogs at all. Dogs are wonderful, but cats have this-I don't know-this aloof sensitivity. For example, if my cats stay far away from a given person, I have discovered that it is wise to stay far away from that person. Period. In other words, they make very good judgments in that area. So, good morning, Treetop. Wildcard Line. You're on the air.
 
 [00:25:34] Caller 5 (Wade):  
 Art.

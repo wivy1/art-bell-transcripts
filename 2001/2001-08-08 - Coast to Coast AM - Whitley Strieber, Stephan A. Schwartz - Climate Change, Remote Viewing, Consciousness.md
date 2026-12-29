@@ -1696,7 +1696,13 @@ I know Randi.
 Yes, so do I. First-time caller line. You're on the air with Stephan Schwartz. Hi.
 
 [02:51:13] Caller 4:  
-Hello. Hello. My question is, well, first off, your show is addicting.
+Hello.
+
+[02:51:14] Art Bell:  
+Hello.
+
+[02:51:15] Caller 4:  
+My question is, well, first off, your show is addicting.
 
 [02:51:18] Art Bell:  
 Thank you.

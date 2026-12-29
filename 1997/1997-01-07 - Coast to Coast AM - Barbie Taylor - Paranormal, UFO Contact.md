@@ -770,7 +770,7 @@ And we arrived on the island that had the castle on it, and took the tour. Someh
 Yeah.
 
 [01:01:53] Caller 4 (Floyd Holmes):  
-So I ran behind a wall. It ran to the brick wall and stopped, sort of hitting me. Wow. And the driver of the vehicle that was I mean even got freaked. Just even more freaked. He was surrounded by like a rainbow of lights.
+So I ran behind a wall. It ran to the brick wall and stopped short of hitting me. Wow. And the driver of the vehicle that was I mean even got freaked. Just even more freaked. He was surrounded by like a rainbow of lights.
 
 [01:02:09] Art Bell:  
 All right.
@@ -1496,7 +1496,13 @@ It's an interesting story I'd like to tell you about. I got a jury summons last 
 Really?
 
 [02:04:52] Caller 15 (PJ):  
-Yeah. And I had done jury service before, and so, but I didn't feel like doing it this time. Yeah. So I threw it away.
+Yeah. And I had done jury service before, and so, but I didn't feel like doing it this time.
+
+[02:05:00] Art Bell:  
+Yeah.
+
+[02:05:00] Caller 15 (PJ):  
+So I threw it away.
 
 [02:05:02] Art Bell:  
 Oh no, that's a bad move. Bad move. You're supposed to call up and say, "Look, I have this critical thing that I'm doing. It's necessary to the national security of our entire country. I just can't make it." But instead, you threw it away.
@@ -2054,7 +2060,13 @@ I'd love to. You know me; I'll have anybody. So maybe somebody else will help us
 Well, I'll stay tuned.
 
 [02:25:19] Art Bell:  
-All right. Thank you. Sure. I wonder about the efficacy of remote viewing. If it really is possible to get into somebody else's mind and, in effect, read their thoughts, or even more seriously, affect their thoughts, and I'm told it is possible, then it's the end of privacy. It may be the end of individual thought, because how can you know whether a thought you're having is your own or something that has been projected to you? And if people actually are able to enter others' minds and inculcate ideas or thoughts that they will regard as original, imagine the possibilities, or as the people with the credit cards say, master the possibilities. My goodness, dictators, presidents, leaders, world leaders-what could be done? It's endless. East of the Rockies, you're on the air.
+All right. Thank you.
+
+[02:25:21] Caller 23 (Rick):  
+Sure.
+
+[02:25:24] Art Bell:  
+I wonder about the efficacy of remote viewing. If it really is possible to get into somebody else's mind and, in effect, read their thoughts, or even more seriously, affect their thoughts, and I'm told it is possible, then it's the end of privacy. It may be the end of individual thought, because how can you know whether a thought you're having is your own or something that has been projected to you? And if people actually are able to enter others' minds and inculcate ideas or thoughts that they will regard as original, imagine the possibilities, or as the people with the credit cards say, master the possibilities. My goodness, dictators, presidents, leaders, world leaders-what could be done? It's endless. East of the Rockies, you're on the air.
 
 [02:26:33] Caller 24:  
 Art, this is E from Germantown, Tennessee.

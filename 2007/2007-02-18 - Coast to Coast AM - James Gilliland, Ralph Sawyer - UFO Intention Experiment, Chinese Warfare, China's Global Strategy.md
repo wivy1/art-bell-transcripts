@@ -1260,10 +1260,10 @@ Yes.
 Is that right?
 
 [02:11:52] Art Bell:  
-Yes. Oh, you're talking. Wait a minute. Wait a minute. You're talking about the-
+Yes. Oh, you're talking. Wait a minute. Wait a minute. You're talking about the Bigelow Ranch?
 
-[02:11:55] Caller 23:  
-Bigelow Ranch. Yeah.
+[02:11:57] Caller 23:  
+Yeah.
 
 [02:11:58] Art Bell:  
 No, they do not invite the general public. In fact, they discourage the general public from coming anywhere near. Oh, I'm sorry. I thought you were talking about James Gilliland's ranch.
@@ -1347,7 +1347,7 @@ Hi.
 Hi.
 
 [02:15:36] Caller 25:  
-Art, I was listening to your program. Well, I guess it was last month, and you mentioned about you're watching Grey Anatomy, and-
+Art, I was listening to your program. Well, I guess it was last month, and you mentioned about you're watching Grey Anatomy, and you saw-
 
 [02:15:46] Art Bell:  
 Grey's Anatomy, yes.

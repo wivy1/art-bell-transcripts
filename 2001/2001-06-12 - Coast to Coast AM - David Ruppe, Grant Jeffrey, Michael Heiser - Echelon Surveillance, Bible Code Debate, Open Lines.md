@@ -2131,7 +2131,13 @@ Yes, I did.
 You did. Oh, all right. Anyway, go ahead.
 
 [03:36:57] Caller 5 (Robert):  
-Sure. There was the main question that you have about you know your guests and about the divine inspiration. Yes. For the Bible, I think it's it really is the basic question about any of the sacred texts that we find, and to answer the question, from my opinion, I think it's fair to take a sort of pragmatic view of it and simply state the truth as we can and at least evidently prove, which is that that men wrote the Bible. That. Can't prove that it came from anywhere but man's mind.
+Sure. There was the main question that you have about you know your guests and about the divine inspiration
+
+[03:37:04] Art Bell:  
+Yes.
+
+[03:37:04] Caller 5 (Robert):  
+for the Bible, I think it's it really is the basic question about any of the sacred texts that we find, and to answer the question, from my opinion, I think it's fair to take a sort of pragmatic view of it and simply state the truth as we can and at least evidently prove, which is that that men wrote the Bible. That. Can't prove that it came from anywhere but man's mind.
 
 [03:37:33] Art Bell:  
 Right.
@@ -2221,7 +2227,13 @@ I heard that Shakespeare wrote the 46th Psalm, and to prove it, on his 46th birt
 I'll be darned. Oh, check it out. All right, well, thank you, but what does it mean? It's a hundred monkeys. Could be a hundred thousand monkeys, right? And a hundred thousand monkeys would really get the job done. Wildcard line, you're on the air. Hello.
 
 [03:41:29] Caller 8:  
-Hi. Hi. I was sorry. Coming off guard, listening to the radio, and it sounded completely different.
+Hi.
+
+[03:41:30] Art Bell:  
+Hi.
+
+[03:41:33] Caller 8:  
+I was... Sorry, caught me off guard. I was listening to the radio, and it sounded completely different.
 
 [03:41:39] Art Bell:  
 That's because you're not supposed to listen to the radio. You're supposed to turn it off the minute I say hello. You're on the air.
@@ -2308,10 +2320,22 @@ So God would know that we'd become cynical and non-believers as time went on. Th
 Would certainly make it divine, because I know if three of us are in a meeting and we walk out and compare our notes, it's like we weren't even in the same room.
 
 [03:44:44] Art Bell:  
-Exactly. Exactly. I appreciate the call, sir. Okay, thank you. East of the Rockies, you're on the air. Hi.
+Exactly. Exactly. I appreciate the call, sir.
+
+[03:44:47] Caller 8:  
+Okay, thanks.
+
+[03:44:47] Art Bell:  
+Thank you. East of the Rockies, you're on the air. Hi.
 
 [03:44:50] Caller 9 (William):  
-Hello, Art. Hello, William from Houston. I was the detective that talked to you about Bugs' problem.
+Hello, Art.
+
+[03:44:51] Art Bell:  
+Hello.
+
+[03:44:51] Caller 9 (William):  
+This is William from Houston. I was the detective that talked to you about Bugs' problem.
 
 [03:44:58] Art Bell:  
 Oh yes, of course.
@@ -3292,7 +3316,13 @@ How are you this morning, Art?
 Fine, just fine.
 
 [04:43:41] Caller 24 (Ray):  
-I just started listening to you not long ago. I'm from Indianapolis. Yes, sir. WIBC 1070.
+I just started listening to you not long ago. I'm from Indianapolis.
+
+[04:43:44] Art Bell:  
+Yes, sir.
+
+[04:43:44] Caller 24 (Ray):  
+WIBC 1070 AM.
 
 [04:43:46] Art Bell:  
 Right. There you go.
@@ -3406,10 +3436,40 @@ Well, you would need that title to go and find it on Amazon or wherever. Yeah,
 All right, my friend. Thank you very much. Well, they. I don't know about Jesus writing it. If I heard everything correctly, it was about 40 divinely inspired people. Wildcard line, you're on the air. Hello.
 
 [04:47:50] Caller 25:  
-Hi there. Hi. You were looking a while back while I was listening last night for an explanation of definition of time. Oh yes. Well, how about very simply a progression of events. Oh, calendar or
+Hi there.
+
+[04:47:51] Art Bell:  
+Hi.
+
+[04:47:51] Caller 25:  
+You were looking a while back while I was listening last night for an explanation of definition of time.
+
+[04:48:00] Art Bell:  
+Oh yes.
+
+[04:48:01] Caller 25:  
+Well, how about very simply a progression of events?
+
+[04:48:07] Art Bell:  
+O-
+
+[04:48:07] Caller 25:  
+Calendar or...
 
 [04:48:08] Art Bell:  
-Okay, a progression of events. Yeah. That's fair, I guess, but it still doesn't tell us about the nature of time. No. What I really want to know is, can we travel to previous? What would be the right word? It's previous linear, linear, linear presentation of events and future presentation of events. Does the nature of time include the ability to move within it?
+-kay, a progression of events.
+
+[04:48:10] Caller 25:  
+Yeah.
+
+[04:48:10] Art Bell:  
+That's fair, I guess, but it still doesn't tell us about the nature of time.
+
+[04:48:17] Caller 25:  
+No, it...
+
+[04:48:17] Art Bell:  
+And what I really want to know is, can we travel to previous? What would be the right word? It's previous linear, linear, linear presentation of events and future presentation of events. Does the nature of time include the ability to move within it?
 
 [04:48:39] Caller 25:  
 It would seem to me that eventually we will be able to figure that out. However, I think it may take us a while.

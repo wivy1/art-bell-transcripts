@@ -439,7 +439,13 @@ Well, but dust would not remain suspended, and there was no sources of dust. I m
 That's true.
 
 [00:38:58] Richard C. Hoagland:  
-No air to suspend. Anyway, so we put these photos under the optical scanner and use the computer algorithms that we've been working with now for several years, and the most amazing geometric patterns come out of this haze, because what the computer is able to do, because it's sensing gray levels and light levels below the human ability to detect. Sure. You know light steps.
+No air to suspend. Anyway, so we put these photos under the optical scanner and use the computer algorithms that we've been working with now for several years, and the most amazing geometric patterns come out of this haze, because what the computer is able to do, because it's sensing gray levels and light levels below the human ability to detect.
+
+[00:39:23] Art Bell:  
+Sure.
+
+[00:39:23] Richard C. Hoagland:  
+You know light steps.
 
 [00:39:24] Art Bell:  
 Sure. Oh, sure.
@@ -1404,13 +1410,19 @@ Oh, you know the comet.
 I know the comet. Yes.
 
 [02:06:19] Caller 5 (Frank):  
-Okay. Well, I was just I was just.
+Okay. Well, I was just I was just outside.
 
 [02:06:21] Art Bell:  
 Have you been outside yet, sir?
 
-[02:06:22] Caller 5 (Frank):  
-Yeah. And I was coming in from New Mexico. I was about 30 miles west of Roswell, and I pulled over. And I looked up and I seen what looked like a star with a cloud over it. So I got my binoculars out and looked at it, and you can see the trail from it real good.
+[02:06:23] Caller 5 (Frank):  
+Yeah, uh-huh.
+
+[02:06:24] Art Bell:  
+And?
+
+[02:06:24] Caller 5 (Frank):  
+I was coming in from New Mexico. I was about 30 miles west of Roswell, and I pulled over. And I looked up and I seen what looked like a star with a cloud over it. So I got my binoculars out and looked at it, and you can see the trail from it real good.
 
 [02:06:41] Art Bell:  
 All right. Well, I'm headed out then.

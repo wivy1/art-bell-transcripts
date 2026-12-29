@@ -997,10 +997,10 @@ Hi. Is that me?
 That would be you, sir. Yes. Where are you?
 
 [02:17:30] Caller 5:  
-Great. Thank you. I'm in New York, actually. Okay.
+Great. Thank you. I'm in New York, actually.
 
 [02:17:32] Art Bell:  
-All right. New York.
+Okay. All right. New York.
 
 [02:17:34] Caller 5:  
 Yes. My question is in regards to radio chatter that you've heard news reports regarding the possibility that Osama bin Laden is looking to buy nuclear weapons.

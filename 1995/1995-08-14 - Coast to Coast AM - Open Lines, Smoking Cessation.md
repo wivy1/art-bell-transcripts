@@ -454,13 +454,13 @@ Yeah. Well, they cut me right off at five o'clock in the morning here.
 Oh, I see.
 
 [00:39:24] Caller 6:  
-It went into this other guy's called the light of day or day
+It went into this other guy's called the light of day or daylight or-
 
 [00:39:29] Art Bell:  
-Light. Light of day, daylight, you know, whatever it is. Yeah.
+Light of day, day- daylight, you know, whatever it is.
 
-[00:39:32] Caller 6:  
-Unfortunately.
+[00:39:31] Caller 6:  
+Yeah. Unfortunately.
 
 [00:39:34] Art Bell:  
 Well, I'm Jim. I'm sorry you missed it. What is your view?
@@ -3298,10 +3298,10 @@ Sure.
 And one more thing for all those people with trouble with the radio, but they still want to hear themselves on the radio. Just have your little tape recorder set up. As soon as you answer, push- you know, you have it set up so it's on pause.
 
 [02:42:35] Art Bell:  
-I don't recommend it because you'll listen back to your own voice.
+I don't recommend it because you'll listen back to your own voice. You-
 
 [02:42:39] Caller 44 (Alan):  
-You- right, right. I understand. That's what- that's what I'm getting at.
+Right, right. I understand. That's what- that's what I'm getting at.
 
 [02:42:42] Art Bell:  
 You're not going to like it.

@@ -1031,10 +1031,10 @@ And they're actually having to employ techniques from the oil drilling industry 
 There are people, Charles, who feel that everything you just said is completely accurate, and that in order to avoid that outcome, something biological should be released, and the world's population should be reduced. Are you familiar with that line of thought?
 
 [02:51:47] Charles Faddis:  
-Yeah, I'm familiar with it.
+Yeah, I'm familiar with it, yes. I-
 
 [02:51:51] Art Bell:  
-Yes. Is that something to be concerned about?
+Is that something to be concerned about?
 
 [02:51:56] Charles Faddis:  
 Well, I think what you know, we have come. Let me take this slant on it. I said before I started working terrorism a number of years ago. These days, when we think of terrorism, we think Al Qaeda and then maybe some of the affiliated groups.

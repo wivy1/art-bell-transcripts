@@ -1274,7 +1274,7 @@ We usually detect those too. We get what three hundred a year?
 About 4.5 on the Richter. Not too many miles from you. Anyway, go ahead, sir.
 
 [01:36:06] Caller 9:  
-Well, Gilead, I'm in complete agreement. I don't know what to say, but except that this does seem. I think it has something to do with the electromagnetic sphere, also in what being that we are somewhat biochemical transducers of energy, and this fits right on in with our conscious level. And I've felt nothing but an enlightenment for the last quickening time here. My parents spoke of this in 1954. Told me about it since I was six years old, and I've been searching basically for the unified field theory in alliance with the you know science and believe this is where we need to go, and we will verify. Well, we don't like we have to verify God. You know, look around you. What do you have? You know, you need any greater verification than that? But we're given the ability to create, and if we sit back and just wait for God to do it all, it's a little bit blasphemous and terribly unappreciative to expect more after this life after being like that.
+Well, Gilead, I'm in complete agreement. I don't know what to say, but except that this does seem. I think it has something to do with the electromagnetic sphere, also in what being that we are somewhat biochemical transducers of energy, and this fits right on in with our conscious level. And I've felt nothing but an enlightenment for the last quickening time here. My parents spoke of this in 1954. Told me about it since I was six years old, and I've been searching basically for the unified field theory in alliance with the, you know, science and spirituality combined. And I believe that's where we need to go, and we will verify. Well, we don't like we have to verify God. You know, look around you. What do you have? You know, you need any greater verification than that? But we're given the ability to create, and if we sit back and just wait for God to do it all, it's a little bit blasphemous and terribly unappreciative to expect more after this life after being like that.
 
 [01:37:08] Barbara Marx Hubbard:  
 Right. You know, one of the ways I put it, it's the eighth day of creation.
@@ -1700,10 +1700,16 @@ I wonder what they. I mean, what would they do with it? Let's say they took Spok
 Well, they weren't even heading that way. They were heading towards Seattle.
 
 [02:01:01] Art Bell:  
-Seattle? Oh well, they're heading west. Well, then Seattle-that's even a juicier target. Well,
+Seattle? Oh, well then-
 
-[02:01:06] Caller 14 (Sam):  
-I don't see why they would need to do that, since the Seattle area here has quite a few different military installations, and Everett has a major naval port. So why would they need to take over Seattle?
+[02:01:02] Caller 14 (Sam):  
+Yeah, they're heading west.
+
+[02:01:03] Art Bell:  
+Well, then Seattle-that's even a juicier target.
+
+[02:01:07] Caller 14 (Sam):  
+Well, I don't see why they would need to do that, since the Seattle area here has quite a few different military installations, and Everett has a major naval port. So why would they need to take over Seattle?
 
 [02:01:20] Art Bell:  
 Well, maybe somebody in Seattle can clue us in.

@@ -242,7 +242,19 @@ If they don't have a doctor that's willing to make phone calls and you know go a
 Well, I certainly agree with that. I certainly agree with that. I wonder though, how you find how most doctors react. They're probably very egotistical.
 
 [00:12:55] Kathy Keeton:  
-They act very well and are very open-minded and they cool, and they're having a lot of success with their patients. And some of them are real. Yeah, and I understand patients, but and those are the doctors that don't deserve to be called doctor anymore.
+Well, some of them react very well and are very open-minded and they cool, and they're having a lot of success with their patients. And some of them are real S.O.B.s.
+
+[00:13:05] Art Bell:  
+Yeah, I understand. Pains in the butt.
+
+[00:13:07] Kathy Keeton:  
+And they won't.
+
+[00:13:08] Art Bell:  
+Mm-hmm.
+
+[00:13:08] Kathy Keeton:  
+And those are the doctors that don't deserve to be called doctor anymore.
 
 [00:13:11] Art Bell:  
 If necessary,
@@ -472,8 +484,14 @@ Everything they could possibly want to know is in the current issue, Penthouse, 
 [00:21:50] Art Bell:  
 The September issue, Penthouse.
 
+[00:21:51] Kathy Keeton:  
+It's on sale now.
+
+[00:21:52] Art Bell:  
+It's on.
+
 [00:21:52] Kathy Keeton:  
-It's on. My whole story and everything I took and the whole thing behind it.
+My whole story and everything I took and the whole thing behind it.
 
 [00:21:58] Art Bell:  
 Wow. So that's another way. Go buy Penthouse.

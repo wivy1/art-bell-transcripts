@@ -566,7 +566,13 @@ That's right. A handheld, instead of being able to talk maybe a half a mile or s
 Right?
 
 [00:35:16] Wayne Green:  
-And I thought that that would be the savior of amateur radio. So I started publishing articles on how to do this, and I published them by the hundreds. And the readers responded immediately with enthusiasm. They said, "If you publish one more damn article on repeaters, I'm going to cancel my subscription." So, but pretty soon the tide turned, and I began to get more and more letters. Hey, you know, you're right. This is fun. Wow! And by 1972, it was the largest activity in amateur radio in the world. So that's why when the first microcomputer came out in January 1975, I had already published a bunch of articles on computers, and that's why I said, "Hey, I had this success with repeaters." And by the way, it is repeaters and the ham work that made it possible for cellular radio that we have today.
+And I thought that that would be the savior of amateur radio. So I started publishing articles on how to do this, and I published them by the hundreds. And the readers responded immediately with enthusiasm. They said, "If you publish one more damn article on repeaters, I'm going to cancel my subscription." So, but pretty soon the tide turned, and I began to get more and more letters. Hey, you know, you're right. This is fun. Wow! And by 1972, it was the largest activity in amateur radio in the world.
+
+[00:35:51] Art Bell:  
+Mm-hmm.
+
+[00:35:52] Wayne Green:  
+So that's why when the first microcomputer came out in January 1975, I had already published a bunch of articles on computers, and that's why I said, "Hey, I had this success with repeaters." And by the way, it is repeaters and the ham work that made it possible for cellular radio that we have today.
 
 [00:36:16] Art Bell:  
 That's a true fact,
@@ -599,7 +605,13 @@ Well, it's the truth. It is. It is an opening to I said a good old boy system an
 Have you tried slow scan?
 
 [00:38:37] Art Bell:  
-Oh, years ago the old Robot 400. Sure. Oh sure. Years ago.
+Oh, years ago the old Robot 400. Sure.
+
+[00:38:41] Wayne Green:  
+Oh sure.
+
+[00:38:42] Art Bell:  
+Years ago.
 
 [00:38:43] Wayne Green:  
 No, I had a lot of fun with that. A little story. When I got word that King Hussein had gotten a ham radio set for Christmas back in 1970, I sent him a telegram saying, "Hey, you need somebody to show you how to use that, don't you?"

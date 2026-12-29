@@ -1663,10 +1663,22 @@ Right,
 Right. That's very important.
 
 [01:53:22] Michael Shermer:  
-There's a good article in today's New York Times Magazine about the faith of George W. Bush, and he shows the article shows that when you have a deep faith commitment that you're absolutely right no matter what, then you cannot be steered in a different direction no matter what the evidence is, and that's scary. That's not what you want in a political leader in a complex world that's always changing. You need somebody who's flexible. There's plenty I like about George Bush, but this is really a serious problem. You know that's
+There's a good article in today's New York Times Magazine about the faith of George W. Bush, and he shows the article shows that when you have a deep faith commitment that you're absolutely right no matter what, then you cannot be steered in a different direction no matter what the evidence is, and that's scary. That's not what you want in a political leader in a complex world that's always changing. You need somebody who's flexible. There's plenty I like about George Bush, but this is really a serious problem.
 
-[01:53:55] Art Bell:  
-Really cool. In a political leader, you know, before I even asked, I got so much more in terms of an answer to that question than I expected. Only 40% of the audience hated you before I asked that question. Now 60% of the audience hates you. Oh, okay. You've made a definitive and strong political statement that I didn't expect.
+[01:53:54] Art Bell:  
+You know that's really cool.
+
+[01:53:54] Michael Shermer:  
+In a- in a political leader.
+
+[01:53:56] Art Bell:  
+You know, before I even asked, I got so much more in terms of an answer to that question than I expected. Only 40% of the audience hated you before I asked that question. Now 60% of the audience hates you.
+
+[01:54:11] Michael Shermer:  
+Oh, okay.
+
+[01:54:12] Art Bell:  
+You've made a definitive and strong political statement that I didn't expect.
 
 [01:54:16] Michael Shermer:  
 Well, it's on a specific question, though.

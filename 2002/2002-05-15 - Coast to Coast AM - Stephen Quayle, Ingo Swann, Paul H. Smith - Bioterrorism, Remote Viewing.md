@@ -398,10 +398,10 @@ Ingo has no ego whatsoever. No, we never encountered that the whole time.
 I have a temper and can insist on my way and a few things, but other than that, I'm a very nice person.
 
 [00:55:01] Art Bell:  
-So honestly, asking again, ego was not a problem. You didn't really have to learn to suppress. It wasn't
+So honestly, asking again, ego was not a problem. You didn't really have to learn to suppress-
 
 [00:55:09] Ingo Swann:  
-A problem to me. It might have been to others.
+It wasn't a problem to me. It might have been to others.
 
 [00:55:14] Art Bell:  
 Huh. So you made a very easy transition then, with your talents, into a more disciplined use of your talents.
@@ -1007,7 +1007,13 @@ Yeah.
 Would be a way to put it, wouldn't it?
 
 [01:58:58] Ingo Swann:  
-Yeah. And furthermore, I more or less accepted it as my real natural state in that condition. I know it sounds too awful to relate. No, no, no, it actually happened. You know.
+Yeah. And furthermore, I more or less accepted it as my real natural state in that condition. I know it sounds too awful to relate.
+
+[01:59:10] Art Bell:  
+No, no, no, it doesn't.
+
+[01:59:11] Ingo Swann:  
+It actually happened, you know.
 
 [01:59:13] Art Bell:  
 That was your reality, in other words, to you that was?
@@ -1388,7 +1394,19 @@ I love it. I love it. I love it.
 You love it. You love it. You love it, huh?
 
 [02:36:11] Ingo Swann:  
-Oh yeah, yeah. Consciousness is interconnected. I guess I mean I'm sorry. Cleve Backster showed that in plants anyway. And I was I grew up in the Rockies and then later on in Utah where we had lots of hornets and yellow jackets. And you just had to think that you weren't going to bother them and they didn't get excited. But if you came with a broomstick to knock their nest down, you had trouble coming your way. So yeah, this is really real to me. And yeah, sure.
+Oh yeah, yeah. Consciousness is interconnected.
+
+[02:36:16] Art Bell:  
+I, I-
+
+[02:36:16] Ingo Swann:  
+Clive Cussler.
+
+[02:36:17] Art Bell:  
+I guess that's-
+
+[02:36:17] Ingo Swann:  
+I mean, I'm sorry. Cleve Backster showed that in plants anyway. And I was I grew up in the Rockies and then later on in Utah where we had lots of hornets and yellow jackets. And you just had to think that you weren't going to bother them and they didn't get excited. But if you came with a broomstick to knock their nest down, you had trouble coming your way. So yeah, this is really real to me. And yeah, sure.
 
 [02:36:46] Art Bell:  
 Now I had a lady. I had a lady who claimed that she made deals with insects. That you know they would drive her nuts, and that she would make deals with them. She would project thoughts to them that if they would basically leave her alone, mosquitoes and such, that she would not kill them. She came to some sort of agreement and claimed that it actually worked. That somehow there was some sort of understanding imparted, and by God they left her alone. You believe that?

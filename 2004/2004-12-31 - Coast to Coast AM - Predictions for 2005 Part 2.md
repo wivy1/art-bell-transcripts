@@ -127,7 +127,13 @@ Because you were in jail.
 Yeah.
 
 [00:14:46] Art Bell:  
-Oh man. Yeah. Well, didn't you rattle the cage and tell?
+Oh man.
+
+[00:14:46] Caller 2 (Wade):  
+Yeah. Yeah.
+
+[00:14:47] Art Bell:  
+Well, didn't you rattle the cage and tell?
 
 [00:14:50] Caller 2 (Wade):  
 Oh yeah. Oh yeah.
@@ -912,7 +918,13 @@ Yeah, we're going to try and I guess get some cometary dust or impact on it. I c
 Well, what they're going to do is they're going to shoot a 820-pound copper impactor into the comet at 23,000 miles per hour.
 
 [00:52:52] Art Bell:  
-Right, you are. Yeah. But and you're thinking then that, what, changes the orbit of the comet and it smacks into Earth, or-
+Right, you are.
+
+[00:52:53] Caller 12 (Blair):  
+Yeah.
+
+[00:52:53] Art Bell:  
+But and you're thinking then that, what, changes the orbit of the comet and it smacks into Earth, or what?
 
 [00:53:01] Caller 12 (Blair):  
 Not necessarily. Just the fragments will come raining down on back on the planet. And amateur astronomers are supposed to be able to see this around the 4th of July, I believe. It's supposed to be launched either January 12th. I think the window is January 12th to the 28th of 2005. Take six months, 83 million.

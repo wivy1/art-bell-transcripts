@@ -430,7 +430,13 @@ We are recycled stellar stuff. Well, the star that remains, the little nucleus t
 A small American town. Does a black hole slowly and continually grow and grow and grow as mass is sucked into it? Does it actually get bigger?
 
 [00:51:30] Richard Berendzen:  
-Well, that's a very interesting question. The famous British scientist Stephen Hawking has done extensive work on that, and your listeners might like to read some of Hawking's material, although it's not easy reading. And there's a fellow at Caltech by the name of Kip Thorne, T H O R N E, who's probably the top authority in this country on black holes, and he's written extensively on this as well. What they suggest is that the black hole, once formed, can continue to suck in mass. Will it become larger? Yes, it can become larger, but most importantly, it become more massive. For example, at the center of our own galaxy, our Milky Way galaxy, which consists of some 300 billion stars, and this is the band of light that we were talking about earlier. Yes, we are really quite convinced there is a very massive black hole that could have a mass, perhaps 1 million times that of the sun. Remote quasars, these incredibly bright, distant, rapidly moving objects that we've seen out in the universe, may be devouring the mass of the Earth, something like every five seconds.
+Well, that's a very interesting question. The famous British scientist Stephen Hawking has done extensive work on that, and your listeners might like to read some of Hawking's material, although it's not easy reading. And there's a fellow at Caltech by the name of Kip Thorne, T H O R N E, who's probably the top authority in this country on black holes, and he's written extensively on this as well. What they suggest is that the black hole, once formed, can continue to suck in mass. Will it become larger? Yes, it can become larger, but most importantly, it become more massive. For example, at the center of our own galaxy, our Milky Way galaxy, which consists of some 300 billion stars, and this is the band of light that we were talking about earlier.
+
+[00:52:20] Art Bell:  
+Yes.
+
+[00:52:20] Richard Berendzen:  
+We are really quite convinced there is a very massive black hole that could have a mass, perhaps 1 million times that of the sun. Remote quasars, these incredibly bright, distant, rapidly moving objects that we've seen out in the universe, may be devouring the mass of the Earth, something like every five seconds.
 
 [00:52:39] Art Bell:  
 Is it possible that a black hole, after acquiring a certain amount of mass, itself is once again star material? In other words, is it a? Does it become a recycled sun?
@@ -1702,7 +1708,19 @@ I speaking in English and being translated, and then speaking in English. Boy, t
 Yes.
 
 [02:39:38] Stanton Friedman:  
-The holding on to your attention while they translate, never sure whether the audience is hearing what you said or thought, or whether the interpreter has done a little interpretation there. But anyway, before I went down, The man in charge of the conference had notified me that there was quite a fuss about this Varginha case, about the capture of a couple of alien bodies with nets, alien beings, and them being sent off to the states. And frankly, I had a very highly raised eyebrow. Sure. Because it just it sounded weird. But he told me he promised me that at the conference there would be people that I could talk to who spoke English.
+The holding on to your attention while they translate, never sure whether the audience is hearing what you said or thought, or whether the interpreter has done a little interpretation there. But anyway, before I went down, The man in charge of the conference had notified me that there was quite a fuss about this Varginha case, about the capture of a couple of alien bodies with nets, alien beings, and them being sent off to the states. And frankly, I had a very highly raised eyebrow. Oh, you know.
+
+[02:40:13] Art Bell:  
+Sure.
+
+[02:40:14] Stanton Friedman:  
+Because it just it sounded weird.
+
+[02:40:17] Art Bell:  
+With the-
+
+[02:40:17] Stanton Friedman:  
+But he told me he promised me that at the conference there would be people that I could talk to who spoke English.
 
 [02:40:24] Art Bell:  
 Okay.

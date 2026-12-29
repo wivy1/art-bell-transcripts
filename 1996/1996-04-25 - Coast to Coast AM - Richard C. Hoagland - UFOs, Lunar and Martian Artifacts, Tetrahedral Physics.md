@@ -691,10 +691,10 @@ All right, they'll people. It's not
 McDonald's, folks.
 
 [00:54:32] Art Bell:  
-Right. We've got we we get about a half a million many weekends hits on my website. So there there'll be people who know how to get to my website can still go there and there
+Right. We've got we we get about a half a million many weekends hits on my website. So there there'll be people who know how to get to my website can still go there and there will be-
 
 [00:54:41] Richard C. Hoagland:  
-Will there will be a link and a transfer. And I understand a page which points the way to the Enterprise Mission.
+There will, there will be a link and a transfer. And I understand a page which points the way to the Enterprise Mission.
 
 [00:54:48] Art Bell:  
 Good.
@@ -1520,19 +1520,16 @@ Okay.
 So my memory is a little shot on it. All right, but I can confirm it though because Mr. Hoagland received the fax from me, and my screen name is AJ Ufologist.
 
 [01:37:47] Art Bell:  
-Okay, and
-
-[01:37:48] Caller 3 (Aaron):  
-And
-
-[01:37:48] Art Bell:  
-Mr.
+Okay, and, and Mr. Sagan-
 
 [01:37:49] Richard C. Hoagland:  
 It was a week ago this morning. All right, it was last Thursday morning.
 
 [01:37:53] Caller 3 (Aaron):  
 Correct.
+
+[01:37:53] Art Bell:  
+All right.
 
 [01:37:54] Caller 3 (Aaron):  
 Now, a reason why I had done this was I just happened to be looking at your book, Mr. Hoagland, and I remembered from reading Cosmos, his first Mr. Sagan's first book, that he was openly, as you said, objective about life on Mars. Now all of a sudden, in your book, he's not. This, you know, then now when I ask him on the radio that he is, in fact, once again, in fact, objectively being open about it. Why?
@@ -3392,10 +3389,10 @@ Again.
 Yeah.
 
 [03:12:44] Richard C. Hoagland:  
-Gosh, how time flies when you're getting
+Gosh, how time flies when you're getting older.
 
 [03:12:46] Art Bell:  
-Older, especially into your early nineties. Give your website address again.
+Especially into your early nineties, huh? Give your website address again.
 
 [03:12:53] Richard C. Hoagland:  
 Okay, tonight we have launched. We have launched Commit for the Enterprise Mission at www dot enterprise mission one word lowercase dot com.

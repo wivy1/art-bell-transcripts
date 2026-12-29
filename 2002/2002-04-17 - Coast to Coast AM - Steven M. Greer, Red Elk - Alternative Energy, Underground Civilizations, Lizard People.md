@@ -683,7 +683,13 @@ Right. What we have here is a Native American medicine man. Now, this is pretty 
 Well, it's the Creator has got everything right on time. Everything is planned. Everything is working into His hands. Everything. People are worried about your weather shifts, your changes, and so on and so forth.
 
 [01:33:47] Art Bell:  
-There's quite a bit. There's quite a bit to worry about in that area, Red Elk. We just had 84 mile an hour winds scream across the desert Monday, and there's destruction all over the place. The weather is really turning on us. But you say that's but only the beginning, eh?
+There's quite a bit. There's quite a bit to worry about in that area, Red Elk.
+
+[01:33:52] Red Elk:  
+No, indeed there is.
+
+[01:33:53] Art Bell:  
+We just had 84 mile an hour winds scream across the desert Monday, and there's destruction all over the place. The weather is really turning on us. But you say that's but only the beginning, eh?
 
 [01:34:08] Red Elk:  
 Oh yes, to me, I believe everything started in 1996. It could have been earlier. It could have been later. But that's where I put it. And it's just going to get worse. But understand, it can be changed. It's only the greatest probability.
@@ -2480,7 +2486,7 @@ Isn't this isn't about the secrets. This is about the solar event, and God is ve
 Sir, I'm woefully short on time here.
 
 [03:50:30] Caller 7 (Walter):  
-Yeah, we got only about
+Yeah, we got only about a half a minute.
 
 [03:50:31] Art Bell:  
 Okay. You want to email me, and I will proceed to follow up on it. There are solar events going on right now. We have this big full halo ejection. It's on actually hitting Earth right now, and we've got a gigantic solar storm going on. Auroras may be seen. Red Elk, boy, what a pleasure to have you on the air again. You're a strange sort, Red Elk, but you know there's.

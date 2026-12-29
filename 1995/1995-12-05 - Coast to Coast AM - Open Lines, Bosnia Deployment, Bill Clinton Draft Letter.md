@@ -1213,7 +1213,13 @@ Okay, I'm going to have to ask you to speak up, good and loud. You're very weak 
 Okay, okay.
 
 [01:33:58] Art Bell:  
-All right, that's better. Do I think he lost his soul? Yes, in a way, I think that when and and you could tell by the letter that early on he had purity political aspirations, and I think that in a way, when you make a decision that you're going to go into politics, you do in a way sign your soul over. Bill Clinton is the consummate politician. I call him the monster from the id, we created him. He is our creation, you know. I mean, we wanted a man who would tell us what we want to hear, and we found him.
+All right, that's better. Do I think he lost his soul?
+
+[01:34:01] Caller 18:  
+Mm-hmm.
+
+[01:34:04] Art Bell:  
+Yes, in a way, I think that when and and you could tell by the letter that early on he had purity political aspirations, and I think that in a way, when you make a decision that you're going to go into politics, you do in a way sign your soul over. Bill Clinton is the consummate politician. I call him the monster from the id, we created him. He is our creation, you know. I mean, we wanted a man who would tell us what we want to hear, and we found him.
 
 [01:34:39] Caller 18:  
 That's
@@ -2785,7 +2791,13 @@ Well, I was very fortunate being a musician for most of my life. I got to meet h
 Really?
 
 [02:30:12] Caller 34 (Mike):  
-And it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe 10 minutes or so because I happened to be at a party that some managers were throwing.
+And it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her.
+
+[02:30:22] Art Bell:  
+Oh.
+
+[02:30:22] Caller 34 (Mike):  
+And it was only for about maybe 10 minutes or so because I happened to be at a party that some managers were throwing.
 
 [02:30:31] Art Bell:  
 There are certain things you remember all your life. I once got to kiss Olivia Newton-John.
@@ -2881,7 +2893,19 @@ Well, well, I have seen so many miracles. In fact, I held a little miracle on my
 Yes.
 
 [02:34:50] Caller 35:  
-That's been about 40 years ago. I wish I could run into her again, but her mother seen I was friendly. Yes. She started talking to me, and I was telling her how cute the little girl was. She was awfully tiny, but she was really cute. And her mother said, "Well, she's in the World Book of Records and the Guinness World Book of Records for having been the shortest term baby in you know in." ever. Well,
+That's been about 40 years ago. I wish I could run into her again, but her mother seen I was friendly.
+
+[02:34:56] Art Bell:  
+Yes.
+
+[02:34:56] Caller 35:  
+And she started talking to me, and I was telling her how cute the little girl was. She was awfully tiny,
+
+[02:35:01] Art Bell:  
+Yes.
+
+[02:35:01] Caller 35:  
+but she was really cute. And her mother said, "Well, she's in the World Book of Records and the Guinness World Book of Records for having been the shortest term baby in you know in." ever. Well,
 
 [02:35:16] Art Bell:  
 That would have been at that time. They have done incredible things since, you know.

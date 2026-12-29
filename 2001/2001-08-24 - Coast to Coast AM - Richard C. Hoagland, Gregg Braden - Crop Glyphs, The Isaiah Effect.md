@@ -209,7 +209,13 @@ Well, they achieved it by knowing what they're doing. This is a sophisticated te
 Oh yeah. By the way, we there wasn't very good news. Yeah, we'll get to that. We'll get to that. All right.
 
 [00:09:52] Richard C. Hoagland:  
-Anyway, so once you satisfy yourself that this is pretty damn interesting, then you go down to image number 3. This is now the beginning of ground truth. These are images that came from the Crop Circle Connector. Wow. This was taken by Charles Mallett, who's one of the really nifty guys over there. Now this is looking right down the face from the forehead down toward the chin, and what do you see in the distance on the horizon at the edge of the field?
+Anyway, so once you satisfy yourself that this is pretty damn interesting, then you go down to image number 3. This is now the beginning of ground truth. These are images that came from the Crop Circle Connector.
+
+[00:10:04] Art Bell:  
+Wow, look at this.
+
+[00:10:04] Richard C. Hoagland:  
+This was taken by Charles Mallett, who's one of the really nifty guys over there. Now this is looking right down the face from the forehead down toward the chin, and what do you see in the distance on the horizon at the edge of the field?
 
 [00:10:16] Art Bell:  
 You see the big radio telescope.
@@ -389,7 +395,13 @@ According to Michael, they appeared simultaneously.
 Oh, really?
 
 [00:14:52] Richard C. Hoagland:  
-They were not there the night before. Really. The day after.
+They were not there the night before,
+
+[00:14:54] Art Bell:  
+Really?
+
+[00:14:54] Richard C. Hoagland:  
+and they were there the day after.
 
 [00:14:55] Art Bell:  
 Really.

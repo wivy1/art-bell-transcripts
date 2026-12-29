@@ -1072,7 +1072,13 @@ And I think that they created their Great Pyramid. The Great Pyramid shows exact
 I had heard that they thought that the Great Pyramid would be a launching platform, kind of for the soul.
 
 [01:31:41] Peter Novak:  
-There's a lot of different theories about what they believe, but what I have discovered is that the interior passageways of the Great Pyramid are a perfect reflection of the binary soul doctrine.
+There's a lot of different theories about what they believe, but what I have discovered is that the interior passageways of the Great Pyramid
+
+[01:31:53] Art Bell:  
+Mm-hmm.
+
+[01:31:53] Peter Novak:  
+Are a perfect reflection of the binary soul doctrine.
 
 [01:31:56] Art Bell:  
 This-

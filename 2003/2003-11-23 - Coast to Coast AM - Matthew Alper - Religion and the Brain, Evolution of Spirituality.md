@@ -1036,7 +1036,19 @@ Okay, and this is and this was one of like the moral dilemmas that I personally 
 So you had to say to yourself, "Good heavens!" Or, "I guess not good God." What if I convince them?
 
 [01:36:06] Matthew Alper:  
-Right. Even if this is true, is it best for humans to know? Right. So it became, you know, became an ethical and philosophical question: What are the ramifications of such a theory? Even if the science can prove that this is the case, is it in our best interest to know?
+Right. Even if this is true, is it best for humans to know?
+
+[01:36:10] Art Bell:  
+Right.
+
+[01:36:10] Matthew Alper:  
+So it became, you know,
+
+[01:36:11] Art Bell:  
+Right.
+
+[01:36:11] Matthew Alper:  
+Became an ethical and philosophical question: What are the ramifications of such a theory? Even if the science can prove that this is the case, is it in our best interest to know?
 
 [01:36:21] Art Bell:  
 And so, what in your moral compass allowed you to put pen to paper?
@@ -1537,7 +1549,7 @@ Right. All right. This is something that might reassure you because I want to ex
 Well, take your best shot.
 
 [02:18:32] Caller 9 (Ben):  
-Well, right now, as I say, I don't have a question, but I want to extend your thinking. For instance, you mentioned remote viewing. You've had guests on about remote viewing.
+Well, right now, as I say, I don't have a question, but I want to extend your thinking. For instance, you mentioned remote viewing. You've had guests on about remote viewing, et cetera.
 
 [02:18:40] Art Bell:  
 Indeed. Yes. Oh, sure.

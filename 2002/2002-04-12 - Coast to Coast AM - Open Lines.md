@@ -1388,7 +1388,13 @@ Yes.
 Second duty station was, of course, Nevada. The reason that I was stationed there was because my father requested that I be stationed there because of my background and experiences when I was a young child.
 
 [01:09:32] Art Bell:  
-And of course, you with UFOs, and his as well, of course,
+And of course, he-
+
+[01:09:32] Caller 12:  
+Has to do with UFOs.
+
+[01:09:33] Art Bell:  
+And his as well, of course.
 
 [01:09:35] Caller 12:  
 And his too. Yeah.
@@ -3499,10 +3505,16 @@ But you've actually. Oh, you did scream and run.
 Well, not scream.
 
 [02:44:14] Art Bell:  
-Well, but anyway, yeah.
+Well-
+
+[02:44:15] Caller 31 (Debbie):  
+But-
+
+[02:44:16] Art Bell:  
+Anyway.
 
 [02:44:17] Caller 31 (Debbie):  
-The minute it scares you, though, you lose it.
+Yeah. The minute it scares you, though, you lose it.
 
 [02:44:19] Art Bell:  
 You were looking at your own face, which then morphed into a completely different face.

@@ -164,7 +164,19 @@ Is that right?
 That's what I'm hearing. Yes. What have you heard?
 
 [00:25:31] Caller 2 (Harvey):  
-Well, the only thing I heard this about 10 days ago, and I've been trying to get back in with you because there hasn't been anything on our news or in our paper about it. Right. About it. But I heard it on Paul Harvey that they even asked the government to get involved in trying to help them locate the noise. Well, look at the government wouldn't get involved.
+Well, the only thing I heard this about 10 days ago, and I've been trying to get back in with you because there hasn't been anything on our news or in our paper
+
+[00:25:38] Art Bell:  
+Right.
+
+[00:25:39] Caller 2 (Harvey):  
+About it. But
+
+[00:25:40] Art Bell:  
+Right.
+
+[00:25:40] Caller 2 (Harvey):  
+I heard it on Paul Harvey that they even asked the government to get involved in trying to help them locate the noise. Well, look at the government wouldn't get involved.
 
 [00:25:48] Art Bell:  
 Yeah. Well, the government may be making the noise.
@@ -221,7 +233,13 @@ Are you referring to the radar return stuff? There, right. They're just, in othe
 Yeah, and like you were saying before the bottom of the hour about you know the new terror alert and the Olympics, you know maybe you know I have no way to back this up, but maybe it's like a mass inoculation for a chemical weapon.
 
 [00:28:46] Art Bell:  
-I tell you, I tell you, anything is possible. Oh yeah. You know, after 9/11, I'm prepared to believe almost anything can happen. Thank you. And you know our government would not be doing its job if it did not take extraordinary safety measures and precautions for us. That that is, after all, what they are there for. To protect the constituents, that would be all of us. And so you can bet they're doing it. They appear to be doing a pretty good job of it too. So far, so good. I mean, the FBI really seems to be full time on this, and really, so far since 9/11, you've got to give them a pretty good rating overall. They get a pretty good rating. What we've done militarily, pretty good rating. What they've done domestically, pretty good rating. The tendency, of course, is to go a little bit overboard, and I'm sure there's going to be. I've already given you an instance or two of that, but generally, you've got to say that our government has been doing a fair to middling job here in protecting us since 9/11. Wildcard line, you're on the air. Good morning.
+I tell you, I tell you, anything is possible.
+
+[00:28:49] Caller 3 (Morgan):  
+Oh yeah.
+
+[00:28:49] Art Bell:  
+You know, after 9/11, I'm prepared to believe almost anything can happen. Thank you. And you know our government would not be doing its job if it did not take extraordinary safety measures and precautions for us. That that is, after all, what they are there for. To protect the constituents, that would be all of us. And so you can bet they're doing it. They appear to be doing a pretty good job of it too. So far, so good. I mean, the FBI really seems to be full time on this, and really, so far since 9/11, you've got to give them a pretty good rating overall. They get a pretty good rating. What we've done militarily, pretty good rating. What they've done domestically, pretty good rating. The tendency, of course, is to go a little bit overboard, and I'm sure there's going to be. I've already given you an instance or two of that, but generally, you've got to say that our government has been doing a fair to middling job here in protecting us since 9/11. Wildcard line, you're on the air. Good morning.
 
 [00:29:52] Caller 4 (Bill):  
 Oh, hi, Art. Hi, Psychic Bill from Ohio.

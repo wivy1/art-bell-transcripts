@@ -1697,10 +1697,22 @@ Interesting,
 But you know, Art, that still, even as we're talking now, the fear that I felt when I woke up and I was in that situation-I remember being sort of half awake, not completely awake-and having the feeling that I was that there were people around me and I was going out the window, and it was-and then the next thing I knew, I woke up and I kept trying to make my bed appear around me because I had been asleep in bed, and it would not happen, and there were these beings there.
 
 [02:00:33] Art Bell:  
-Yes, your brain was trying to yank itself back
+Yes, your brain was trying to yank itself back.
 
 [02:00:36] Whitley Strieber:  
-Into my world, and I experienced a feeling of loneliness that must have must be like being the feeling that you that someone gets if they go to hell. Is what I felt at that moment, and I began to scream. I know I screamed because I heard a voice start saying, "What can we do to help you stop screaming?"
+Back.
+
+[02:00:37] Art Bell:  
+Yes.
+
+[02:00:37] Whitley Strieber:  
+Into my-
+
+[02:00:38] Art Bell:  
+Yeah.
+
+[02:00:38] Whitley Strieber:  
+World, and I experienced a feeling of loneliness that must have must be like being the feeling that you that someone gets if they go to hell. Is what I felt at that moment, and I began to scream. I know I screamed because I heard a voice start saying, "What can we do to help you stop screaming?"
 
 [02:01:09] Art Bell:  
 That would be the screaming that the officer.

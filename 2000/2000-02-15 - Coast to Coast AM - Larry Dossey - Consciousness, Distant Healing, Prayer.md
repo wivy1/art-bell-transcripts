@@ -632,7 +632,13 @@ Actually, there have been an unnerving number of those kind of deaths lately. Re
 That's right.
 
 [01:08:07] Art Bell:  
-The Pope we have right now-it's unbelievable. I-I just don't know how he's alive, but he is. Yes. And and so I guess people can make it go either way. They could either keep themselves alive because of some driven purpose, or let themselves go, and that implies we have an awful lot of control that most people don't believe we have.
+The Pope we have right now-it's unbelievable. I-I just don't know how he's alive, but he is.
+
+[01:08:13] Larry Dossey:  
+Yes.
+
+[01:08:13] Art Bell:  
+And and so I guess people can make it go either way. They could either keep themselves alive because of some driven purpose, or let themselves go, and that implies we have an awful lot of control that most people don't believe we have.
 
 [01:08:29] Larry Dossey:  
 One of my favorite examples from history of willing yourself to stay alive is our third president, Thomas Jefferson. Do you know about Jefferson's death?
@@ -747,15 +753,16 @@ That's right.
 Ooh, that's interesting. And here's why. Are you familiar with the process known as cold fusion?
 
 [01:15:23] Larry Dossey:  
-Yes,
-
-[01:15:24] Larry Dossey:  
-I am.
+Yes, I am.
 
 [01:15:25] Art Bell:  
 Well, the two gentlemen who invented it have had to leave the country.
 
-Washington, D.C. That's right. And the reason is because about half the universities that tested the process found that yes, the process in fact works. The other half couldn't get it to work at all. I mean, it just flat didn't work, and so the scientists sort of cast it away because it could not be repeated reliably each time. They're over there doing a lot of really good work right now, by the way. But I just wonder if the process you just described might not, in some way, bear on that process.
+[01:15:30] Larry Dossey:  
+Fleischmann and Pons.
+
+[01:15:31] Art Bell:  
+And that's right. And the reason is because about half the universities that tested the process found that yes, the process in fact works. The other half couldn't get it to work at all. I mean, it just flat didn't work, and so the scientists sort of cast it away because it could not be repeated reliably each time. They're over there doing a lot of really good work right now, by the way. But I just wonder if the process you just described might not, in some way, bear on that process.
 
 [01:16:04] Larry Dossey:  
 Well, I think in the next few years we're going to see the relevance of this phenomenon that I just mentioned here, tampering with the outcome of the experiments in this particular way, and we're going to have to go back and assess many of those studies. How were they done? At what point did the individual observe the recording of the outcome of the study and that sort of thing. So, this is terribly exciting. And all of those experiments that Dr. Braud reported, those 19, there were less than 3 chances in 1 billion that those outcomes could be explained by chance.
@@ -1381,7 +1388,13 @@ Feel good. Listen. A while back, I read an article in Newsweek.
 Yes.
 
 [02:04:49] Caller 10 (Mad Max):  
-Where there were some scientists at some midwestern university, midwestern United States, where they had hooked up some electrodes to some experimentees, and they were running the brain waves that they had recorded from some swamis, from some adepts from India. Yes. And they had to stop the experiments because the these students who were like electronic engineer majors and psychology majors who were becoming lab rats for money were changing careers, becoming oh, joining the Peace Corps and
+Where there were some scientists at some midwestern university, midwestern United States, where they had hooked up some electrodes to some experimentees, and they were running the brain waves that they had recorded from some swamis, from some adepts from India.
+
+[02:05:13] Art Bell:  
+Yes.
+
+[02:05:14] Caller 10 (Mad Max):  
+And they had to stop the experiments because the these students who were like electronic engineer majors and psychology majors who were becoming lab rats for money were changing careers, becoming oh, joining the Peace Corps and
 
 [02:05:34] Art Bell:  
 Okay. The only thing I'm not clear about here is you're suggesting now we can read brainwaves, right?
@@ -1710,7 +1723,19 @@ Well, no, no. I mean, you could be in the wrong. You could be using the wrong na
 Well, there are other religions, sir. I appreciate your call that have had prophecy fulfilled very accurately as well. I don't know. We're off into territory that really tomorrow night it would be better served tomorrow night. A wild card line. You're on the air. Hi.
 
 [02:18:15] Caller 16 (Brian):  
-Hi there. This is Brian from Star, KIDO Radio in Idaho. You bet. Previous guests talked about the power of prayer, which prayer I suppose has a hundred definitions as far as whether or not you're asking for something or which direction it's going in. Well, what if instead of petri dishes we were talking humans, and instead of bacteria we were talking virus, and what if instead of we were hoping for something good we were hoping for something bad, and what if the people that have AIDS and had AIDS and died so rapidly did so because of our negative thoughts?
+Hi there. This is Brian from Star, KIDO
+
+[02:18:18] Art Bell:  
+Yes, sir.
+
+[02:18:18] Caller 16 (Brian):  
+Radio in Idaho.
+
+[02:18:19] Art Bell:  
+You bet.
+
+[02:18:21] Caller 16 (Brian):  
+Previous guests talked about the power of prayer, which prayer I suppose has a hundred definitions as far as whether or not you're asking for something or which direction it's going in. Well, what if instead of petri dishes we were talking humans, and instead of bacteria we were talking virus, and what if instead of we were hoping for something good we were hoping for something bad, and what if the people that have AIDS and had AIDS and died so rapidly did so because of our negative thoughts?
 
 [02:18:53] Art Bell:  
 All of that could be true.
@@ -2094,7 +2119,19 @@ No, no, no, no. I said like Drano cleans your. Oh, like clean your sink.
 You're giving me a parallel.
 
 [02:31:26] Caller 21:  
-Yeah, vegetables clean your system and all that. I know. What I'm trying to get at is okay. The people who's been talking about things about a year ago, I had a dream, and my I was in a big house with my family as children again. It was beautiful, and I went to the left, and there's a white door, and I opened it and walked up the stairs, and there's people up there in this room. They were young again, and I asked them. I said, "Where were you at?"
+Yeah, vegetables clean your system and all that.
+
+[02:31:28] Art Bell:  
+Good. Thank you. Yes.
+
+[02:31:29] Caller 21:  
+I don't know.
+
+[02:31:30] Art Bell:  
+Good.
+
+[02:31:30] Caller 21:  
+What I'm trying to get at is okay. The people who's been talking about things about a year ago, I had a dream, and my I was in a big house with my family as children again. It was beautiful, and I went to the left, and there's a white door, and I opened it and walked up the stairs, and there's people up there in this room. They were young again, and I asked them. I said, "Where were you at?"
 
 [02:31:56] Art Bell:  
 Yeah, I've always wondered about that.

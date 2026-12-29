@@ -374,10 +374,10 @@ A large chunk of the Antarctic. I don't know if you followed that story about th
 Yes, I did. It's a piece, I guess, the size of the state of Connecticut.
 
 [00:34:33] Art Bell:  
-Yes, it is, and it's gone. And the scientists now say the entire ice shelf is unstable. Now the Larsen ice shelf would not really add a great deal of sea level because it's already there. However, if the land-based ice shelf follows suit, the Ross shelf, then we've got really, really serious problems on the coastlines. There would be very serious changes in the coastlines. No question about
+Yes, it is, and it's gone. And the scientists now say the entire ice shelf is unstable. Now the Larsen ice shelf would not really add a great deal of sea level because it's already there. However, if the land-based ice shelf follows suit, the Ross shelf, then we've got really, really serious problems on the coastlines. There would be very serious changes in the coastlines. No question about it.
 
 [00:35:07] Lori Toye:  
-It. That was one of the prophecies too, is that there were there would be an overall global warming, that there'd be a warming somewhat of the whole planet, in the times it changes.
+That was one of the prophecies too, is that there were there would be an overall global warming, that there'd be a warming somewhat of the whole planet, in the times it changes.
 
 [00:35:19] Art Bell:  
 Well, again, we have no way of knowing if it is cyclical or what it is, but we certainly know that we have had a very, very warm year with very disastrous results, including extremely high winds, tornadoes in places that never have tornadoes, weather that is inexplicable beyond even what's reasonable to expect from El Nino.

@@ -167,7 +167,7 @@ That's a great song.
 I was really proud of that one. I didn't realize it at the time, but I sure do now.
 
 [00:14:14] Art Bell:  
-Does that happen to you? In other words, later on, even years later, you suddenly recognize.
+Does that happen to you? In other words, later on, even years later, you suddenly recognize what you did?
 
 [00:14:24] Gordon Lightfoot:  
 Yeah, I was real happy that he did that. I, it really, it made me feel secure on the totem pole.

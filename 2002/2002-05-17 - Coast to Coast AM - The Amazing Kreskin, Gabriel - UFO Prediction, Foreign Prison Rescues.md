@@ -212,13 +212,19 @@ Yes, I know.
 Flights are filled because there's not as many flights. And folks listening in, I don't care what anybody says. This is the safest time to fly. You can't go on a plane with a pair of tweezers. I'm sick and tired of news broadcasts sensationalizing the exceptions. There's always exceptions in life. This is a wonderful. I will tell you, and I said this on CNN New Year's Day, why four airlines will go out of business, and already two have. And this well, American was brought in by TWA, and a Canadian company's already gone. Sadly enough, it's not going to be the vacationers. It's going to be the businessman who flies from Newark to Pittsburgh every day and flies home. He cannot every day go through the two hour security before the flight and the two hour coming home every day. So, like the replacement of the saddle with the car, the replacement of airlines will be video conferencing in offices. It's very sad because this is one of the great industries of our history, airline industry. But this is going to be the price.
 
 [00:17:45] Art Bell:  
-Yeah, I feel sorry for the airlines, Kreskin, and I feel sorry for the post office too. Yes.
+Yeah, I feel sorry for the airlines, Kreskin, and I feel sorry for the post office too.
 
 [00:17:50] The Amazing Kreskin:  
-Oh yes.
+Yes. Oh yes.
 
 [00:17:51] Art Bell:  
-The poor, poor postal employees are suffering because of the damned attack, and these are things. I mean, this September 11th thing, the repercussions of it for our whole economy, for our whole country, cannot be underestimated.
+The poor,
+
+[00:17:52] The Amazing Kreskin:  
+Oh yes.
+
+[00:17:52] Art Bell:  
+poor postal employees are suffering because of the damned attack, and these are things. I mean, this September 11th thing, the repercussions of it for our whole economy, for our whole country, cannot be underestimated.
 
 [00:18:09] The Amazing Kreskin:  
 You know, I never was into the. Everybody knows me as a thought reader, as a mentalist. If they see me like tonight here at the Silverton, one lady stepped in the audience. I told her the names of her three cats and an address she'd had 10 years ago, which she was thinking about. Because if she asked me where am I going to go next year, and didn't know, I couldn't answer. But nine years ago, CNN News Network came to me and said, "Come on, New Year's Day, and talk about the future." I said, "I'm not into this business. I'm not. I'm really not into this." They said, "Kreskin, we've got astrologers and we've got all this business." Yeah, but I said they make dozens of predictions. You remember what comes true, what doesn't? They said you travel a lot. Come on, well, let me tell you, I came on, and I we had a little bit of fun. We started getting calls everywhere. I said, Oh my God, people are serious about this. Let me next year reflect upon this, and I got more and more serious. And one year I took a shot at the Academy Awards, and it was the day before. And I handed the producer on the air. I said, This is the list of the top twelve. We won't announce it. Put it in a box after you read it, and tomorrow we'll open it. And I was correct. They called me the next year. I said, Never again. I spent 30 hours preparing that list. 30 hours. I studied the reviews of every single writer in the world I could find, and found certain of them were good when they anticipated the best script, but they weren't good at the movie, and on and on. And I, so most predictions are like a weatherman. You take what exists because nothing in the future is totally excluded from today. It's part of a continuation.
@@ -662,7 +668,13 @@ Well, that happened while I was inside. After I was inside.
 When you were inside with other prisoners, what you're saying is it's some kind of federal prison.
 
 [00:53:56] Gabriel:  
-Yes. And you're now I know for a fact that they moved me from county. They moved me to another location, and then they moved me back again. So I know I was within a 5 to 10 square mile radius of where I was detained. That much I can.
+Yes.
+
+[00:53:57] Art Bell:  
+And you're-
+
+[00:53:57] Gabriel:  
+Now I know for a fact that they moved me from county. They moved me to another location, and then they moved me back again. So I know I was within a 5 to 10 square mile radius of where I was detained. That much I can.
 
 [00:54:11] Art Bell:  
 However, look, you have to have given this a lot of thought, Gabe, obviously, about why they did this. So I was off on one scenario there- that you pissed somebody off, did something in the past, or-
@@ -1349,7 +1361,19 @@ I was about to mention that. Yes.
 Yes, and it's there are person or persons or person that are in there that probably have need of my assistance that I don't even know about yet.
 
 [01:20:58] Art Bell:  
-So you've probably always thought, and it may be true that the agencies would kind of look at what you're doing with a wink and a nod, a sort of okay, well. Oh, I would let these guys take their shot. You know, and if they get it done fine, we're not involved.
+So you've probably always thought, and it may be true that the agencies
+
+[01:21:05] Gabriel:  
+Mm-hmm.
+
+[01:21:05] Art Bell:  
+would kind of look at what you're doing with a wink and a nod, a sort of okay, well-
+
+[01:21:13] Gabriel:  
+Oh, I would hope they would-
+
+[01:21:13] Art Bell:  
+let these guys take their shot. You know, and if they get it done fine, we're not involved.
 
 [01:21:17] Gabriel:  
 Yeah, it's almost a freebie for them. I mean, who would who wouldn't take a mulligan if they couldn't? Especially the U.S. government, who has a history of failed black ops.
@@ -3311,10 +3335,10 @@ Right. All right. I'll stop him. Thank you. He didn't want to stop, so I'll stop
 No, he didn't have to. All right. In a nutshell, I am not the greatest sniper in the world. I don't claim to be. Once you zero out a scope, okay, you can shoot it. If you get around three rounds off, you can generally center yourself. Okay. My specialty is getting up real close behind somebody and cutting their throat, taking a knife in there.
 
 [02:48:21] Art Bell:  
-Yeah, you made that very clear earlier. Yes.
+Yeah, you made that very clear earlier.
 
-[02:48:23] Gabriel:  
-He didn't want to recognize that, but I will be more than happy on a dark alley some night to show our friend on the other line what I do best.
+[02:48:22] Gabriel:  
+Yes. He didn't want to recognize that, but I will be more than happy on a dark alley some night to show our friend on the other line what I do best.
 
 [02:48:35] Art Bell:  
 Wildcard line, you're on the air with Gabriel. Hello.

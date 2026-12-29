@@ -1513,11 +1513,14 @@ Oh, that's a very interesting point. Yes.
 [01:51:40] Jeffrey Long:  
 Yeah, virtually everybody. That in fact, one of the things that's almost absolute near death experiences is that if you encounter people during the experience, these are people that died previously.
 
+[01:51:52] Art Bell:  
+Uh-huh.
+
 [01:51:52] Vicki Noratuk:  
-Huh. Yes.
+Yes.
 
 [01:51:53] Art Bell:  
-And if you encounter animals, apparently, I mean, this is an awfully big point, Vicki. You said you encountered animals, or you sensed and saw animals.
+And, and if you encounter animals, apparently, I mean, this is an awfully big point, Vicki. You said you encountered animals, or you sensed and saw animals.
 
 [01:52:05] Vicki Noratuk:  
 Yes.
@@ -1817,7 +1820,13 @@ All right. I think I may have a young lady who claims she's a. I want to take ou
 Oh, I. I didn't know I was already on the air.
 
 [02:14:23] Art Bell:  
-You are. Oh, yeah. When I say you're on the air, that has meaning. So your name is Diane. Let's just go with that. All right.
+You are. Oh, yeah. When I say you're on the air, that has meaning. So your name is Diane.
+
+[02:14:28] Caller 13 (Diane):  
+That's right.
+
+[02:14:28] Art Bell:  
+Let's just go with that. All right.
 
 [02:14:29] Caller 13 (Diane):  
 Start with Diane.

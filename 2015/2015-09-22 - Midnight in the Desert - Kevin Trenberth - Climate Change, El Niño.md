@@ -275,7 +275,7 @@ All right, so make it more expensive to burn carbon is what it boils down to, an
 That's exactly right. Yes, that's exactly the sort of thing that gets triggered, and many of the people in industry, I've testified before Congress alongside people from power companies and many of the power companies they are not worried about having a price on carbon. What they want to know is some kind of certainty as to whether there will be a price on carbon, because they're planning whether they're going to build a new coal-fired power station 35 or 40 years from now. The average life of a power station is something like that, and so there's these long time horizons associated with things, and it's the uncertainty about what politicians might do about this which is actually a bigger problem than actually doing something and doing it in the right way.
 
 [00:59:16] Art Bell:  
-Well, of course, nuclear power is one option, but it is, you know, at this point with what's happened in Japan, I'm afraid it's politically not particularly viable. It maybe I'm wrong, but you know, there are many, many problems associated with it, like where to store all this nasty stuff we get. There are variations in nuclear power that are used in Europe that allow some sort of recycling and so forth and so on. I guess we have to begin to look into all this, and the question is, if we don't, if we continue in gridlock, and boy, are we good at gridlock? We're going to continue along exactly the same road we're on until what? Until we begin losing coastal cities. Until people can't live in certain places anymore at all. I mean,
+Well, of course, nuclear power is one option, but it is, you know, at this point with what's happened in Japan, I'm afraid it's politically not particularly viable. It may be. Maybe I'm wrong, but you know, there are many, many problems associated with it, like where to store all this nasty stuff we get. There are variations in nuclear power that are used in Europe that allow some sort of recycling and so forth and so on. I guess we have to begin to look into all this, and the question is, if we don't, if we continue in gridlock, and boy, are we good at gridlock? We're going to continue along exactly the same road we're on until what? Until we begin losing coastal cities. Until people can't live in certain places anymore at all. I mean,
 
 [01:00:11] Kevin Trenberth:  
 Yes. So it's coming back to nuclear power just briefly. You mentioned the disaster in Japan, and that has been a major setback for nuclear power. But you know, France has many nuclear power stations, and a lot of their grid, their electrical grid, is actually run with nuclear power, and they've been able to do that reasonably successfully for some time. People worry about nuclear power because of the association with nuclear bombs as well, and so that relates to security kind of issues. I mean, I think nuclear power could indeed be a part of the solution, but it's not the whole solution, and it does have these other worries that you generate nuclear waste, and that nuclear waste has long time frames associated with it-tens of thousands of years-and so that is indeed an unsolved problem.
@@ -369,7 +369,13 @@ Hi, Art.
 Yes, hello, Stephen. Get close to your mic.
 
 [01:19:16] Caller 1 (Stephen):  
-Hey, Art. Hey, I. You. He mentioned an engineered solution earlier, and I wanted to ask him about if he's been watching this project, that international project that they're building in the south of France called ITER, it's a fusion project. They're fusion; it's fusion of hydrogen suspended in plasma, and it's clean. There's no negative impact, and I think they're doing it in response to global warming. And I was just wondering if he'd heard of it and if he sees that as a viable solution.
+Hey, Art. Hey, I. You. He mentioned an engineered solution earlier, and I wanted to ask him about if he's been watching this project, that international project that they're building in the south of France called ITER, it's a fusion project. They're fusion; it's fusion of hydrogen
+
+[01:19:36] Art Bell:  
+Mm-hmm.
+
+[01:19:37] Caller 1 (Stephen):  
+suspended in plasma, and it's clean. There's no negative impact, and I think they're doing it in response to global warming. And I was just wondering if he'd heard of it and if he sees that as a viable solution.
 
 [01:19:55] Art Bell:  
 Well, I'm not sure it's up to the viable point. Have you heard of it, Doctor?

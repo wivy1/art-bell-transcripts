@@ -967,13 +967,16 @@ And they were all similar in appearance.
 Yes, but one thing about them was that I was thinking, I was thinking, even though I was overtaken by the excitement of it and everything, and I was thinking these things don't look aerodynamic because it just was not. They were certain, but that thing hanging out the bottom, maybe it was the drive that the light was coming out of.
 
 [02:10:23] Art Bell:  
-Any sound?
+Any sound associated with them?
 
 [02:10:24] Jim Sparks:  
-Oblong.
+Oblong. No, totally silent.
 
-[02:10:25] Jim Sparks:  
-No, totally silent. I've seen other crafts, always silent, dead silent. It's almost like they kind of remind you of a lighter than air, you know, like a balloon, you know, that people travel, and it's just like they're surreal. There's no sound. There was no sound, and so it started. The one on top of me started descending even more, and I just had the frame of mind. It just came to me to do the symbol for hi, which is which is a which later became shorter and shorter and shorter. But the symbol for hi or the symbol for hello, I did it with my right hand, which is to take my right hand and go from right to left, which was the I, and then to go straight up, which was the H for hi. So I just went straight to the left with my right hand, straight up to the right for hi or hello,
+[02:10:27] Art Bell:  
+Totally silent.
+
+[02:10:27] Jim Sparks:  
+I've seen other crafts, always silent, dead silent. It's almost like they kind of remind you of a lighter than air, you know, like a balloon, you know, that people travel, and it's just like they're surreal. There's no sound. There was no sound, and so it started. The one on top of me started descending even more, and I just had the frame of mind. It just came to me to do the symbol for hi, which is which is a which later became shorter and shorter and shorter. But the symbol for hi or the symbol for hello, I did it with my right hand, which is to take my right hand and go from right to left, which was the I, and then to go straight up, which was the H for hi. So I just went straight to the left with my right hand, straight up to the right for hi or hello,
 
 [02:11:18] Jim Sparks:  
 And

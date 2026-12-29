@@ -1551,11 +1551,14 @@ No, no, well, I think we should all pray to the pharmaceutical companies, right?
 [02:23:10] Matthew Alper:  
 I don't remember advocating that.
 
-[02:23:13] Art Bell:  
-No, I think you would-
+[02:23:14] Caller 2:  
+No, I think you would.
+
+[02:23:14] Art Bell:  
+All right.
 
 [02:23:15] Matthew Alper:  
-Personally, I go for-
+Personally, I go for- I go for the cannabis farm myself, but-
 
 [02:23:16] Caller 2:  
 Thank you, Art. Thank you, Matthew.
@@ -1853,7 +1856,16 @@ Oh, I don't know about that.
 Unless - listen to me a minute. Unless you open up the Holy Bible of God Himself, Jehovah God.
 
 [02:41:15] Art Bell:  
-Okay, thank you. Well, you know, thank you.
+Okay, thank you.
+
+[02:41:16] Caller 6:  
+And-
+
+[02:41:16] Matthew Alper:  
+Well, you know, listen-
+
+[02:41:16] Art Bell:  
+Thank you. Thank- thank you.
 
 [02:41:18] Matthew Alper:  
 You've inspired me, and I'm now reading the works of Homer, and I've turned to a new religion. Unfortunately, it's not the New Testament.
@@ -2225,10 +2237,10 @@ Okay.
 I have interviewed legitimate scientists who have hypnotized people and taken them, Matthew, back and back and back and back and back until they ran into another life.
 
 [03:05:04] Matthew Alper:  
-Sure. Well, there's all sorts of there. There are people who make claims for past life.
+Sure. Well, there's all sorts of there. There are people who make claims for past lives.
 
-[03:05:08] Art Bell:  
-No, these are not just idle claims. Now, when they got to this-
+[03:05:07] Art Bell:  
+Well, no, these are not just idle claims. Now, when they got to this-
 
 [03:05:14] Matthew Alper:  
 What's the difference between a claim and an idle claim?

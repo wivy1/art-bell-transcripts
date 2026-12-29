@@ -548,7 +548,13 @@ At this point, you know, I'm getting, yeah, as you say. Okay. Well, one night th
 Huh.
 
 [01:16:00] Caller 6:  
-And I'm asleep, and I wake up in the middle of the night, and I feel somebody staring at me. And I said, Nah, you know, it's just me. No. And I go back to sleep. And in the morning I wake up, and the windows are all open, including the one in the kitchen, the one in the living room, the one in the bedroom. Mm. They're all open, and mind you, they had all the bolts and everything on them. The door is standing wide open.
+And I'm asleep, and I wake up in the middle of the night, and I feel somebody staring at me. And I said, Nah, you know, it's just me. No. And I go back to sleep. And in the morning I wake up, and the windows are all open, including the one in the kitchen, the one in the living room, the one in the bedroom.
+
+[01:16:22] Art Bell:  
+Mm.
+
+[01:16:23] Caller 6:  
+They're all open, and mind you, they had all the bolts and everything on them. The door is standing wide open.
 
 [01:16:30] Art Bell:  
 Okay, at this point, I've got to ask, how could you stay there?
@@ -674,7 +680,13 @@ I know he thought about. He said he was afraid to come downstairs, but he came d
 Oh.
 
 [01:22:16] Caller 7 (Terry):  
-Yeah, you'll smell that in here, and it'll be in the middle of winter. And if you're working outside, sometimes you'll smell the scent of tobacco, like pipe tobacco. Yes. But I know what you're saying. It makes your heart pound. But I guess since I've been reassured, you know that it's spirit and it's not anything harmful. You know that it's okay.
+Yeah, you'll smell that in here, and it'll be in the middle of winter. And if you're working outside, sometimes you'll smell the scent of tobacco, like pipe tobacco.
+
+[01:22:27] Art Bell:  
+Yes.
+
+[01:22:28] Caller 7 (Terry):  
+But I know what you're saying. It makes your heart pound. But I guess since I've been reassured, you know that it's spirit and it's not anything harmful. You know that it's okay.
 
 [01:22:41] Art Bell:  
 Well, I would hope that I could react that way, but I don't know how much of it I could put up with. I had, if you listened last night, I had something very weird happen to me last night.
@@ -1445,7 +1457,13 @@ And this light pops over the top of the hill about 200 feet away. The light was 
 Hey, got a hurry here, Tony.
 
 [02:42:25] Caller 15 (Tony):  
-Okay. And so we were getting paranoid. There was no reflective surface from the light beam itself, and it was completely round, which was actually like it was pointing at us. When the light got to the bottom of the hill, and meanwhile these dogs are still barking like with their heads, you know, like they just got hit on the back or something. And we, you know, we're getting a little paranoid. We got to the top of the hill. The light turned off, and then it turned back on. We got up and we thought, "What's this guy doing?" You know. And then he started. The light started going back up the hill. We noticed this light kind of floated. It didn't look like a normal flashlight. Somebody holding a flashlight. Yeah. So we were getting ready to get up and take off running when the light got back up to the top of the hill. It didn't stop there. There was just enough moonlight you could see the black tree lining and then the starlit sky above. This light rose above the tree line and stopped about 20 feet above the tree line and stopped. As soon as it did that, of course, we all got up. We, you know, and we're getting ready to run, but we're still frozen, you know, with just shock.
+Okay. And so we were getting paranoid. There was no reflective surface from the light beam itself, and it was completely round, which was actually like it was pointing at us. When the light got to the bottom of the hill, and meanwhile these dogs are still barking like with their heads, you know, like they just got hit on the back or something. And we, you know, we're getting a little paranoid. We got to the top of the hill. The light turned off, and then it turned back on. We got up and we thought, "What's this guy doing?" You know. And then he started. The light started going back up the hill. We noticed this light kind of floated. It didn't look like a normal flashlight.
+
+[02:43:00] Art Bell:  
+Yes.
+
+[02:43:00] Caller 15 (Tony):  
+Somebody holding a flashlight. So we were getting ready to get up and take off running when the light got back up to the top of the hill. It didn't stop there. There was just enough moonlight you could see the black tree lining and then the starlit sky above. This light rose above the tree line and stopped about 20 feet above the tree line and stopped. As soon as it did that, of course, we all got up. We, you know, and we're getting ready to run, but we're still frozen, you know, with just shock.
 
 [02:43:26] Art Bell:  
 30 seconds, Tony.

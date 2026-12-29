@@ -269,13 +269,13 @@ All right. So, what would it take for the federal government to become rational 
 To deschedule it or to change the schedule? I really think it should be descheduled. It would require an act of Congress. There would have to be a lot of coordination in Washington, and the president would need to be involved. So, it's not an easy feat.
 
 [00:19:26] Art Bell:  
-Yeah. Let me think. A lot of coordination in Washington. That'd be-
+Yeah. Let me think. A lot of coordination in Washington. That'd be easy.
 
-[00:19:30] Sally Vander Veer:  
-Happens all the time.
+[00:19:31] Sally Vander Veer:  
+It happens all the time.
 
 [00:19:32] Art Bell:  
-All the time, every day.
+Yeah, all the time, every day.
 
 [00:19:34] Sally Vander Veer:  
 Right.

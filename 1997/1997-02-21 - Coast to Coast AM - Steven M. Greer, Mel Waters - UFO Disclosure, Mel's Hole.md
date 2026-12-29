@@ -2040,7 +2040,7 @@ I understand. I understand, but it was quite humorous to me.
 Well.
 
 [02:29:01] Caller 20 (Dave):  
-Yeah, I was chuckling in bed, and my wife wakes up. She thinks I'm having a coronary.
+And here I was chuckling in bed, and my wife wakes up. She thinks I'm having a coronary.
 
 [02:29:07] Art Bell:  
 Huh.
@@ -3129,13 +3129,19 @@ Art, why don't you have somebody? I know you're connected with somebody that's g
 Well, would radar go down a hole?
 
 [03:08:10] Caller 32:  
-Absolutely. Without hitting the side, need a fancy radar to do it.
+Absolutely.
+
+[03:08:11] Art Bell:  
+Without hitting the sides?
+
+[03:08:12] Caller 32:  
+And you don't need a fancy radar to do it.
 
 [03:08:15] Art Bell:  
-You mean like a what? What about sonar?
+You mean like a- What about sonar? No, I guess that's-
 
 [03:08:18] Caller 32:  
-No, I guess no, sonar you couldn't use because you don't have anything for the medium to go through, like underwater for sonar.
+No, sonar you couldn't use because you don't have anything for the medium to go through, like underwater for sonar.
 
 [03:08:23] Art Bell:  
 Yeah.

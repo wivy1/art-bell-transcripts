@@ -535,7 +535,13 @@ Hi. I'd like to make a comment about the men that are holding out.
 Yes.
 
 [00:49:24] Caller 10 (Kate):  
-I have a theory about that. I think the federal government is just playing to the American audience. They want the American audience to understand that they've tried everything under the sun. I know. Once the public gets impatient with these people because they don't make peace, I think they'll move in and they'll really lower the boom on them.
+I have a theory about that. I think the federal government is just playing to the American audience. They want the American audience to understand that they've tried everything under the sun.
+
+[00:49:35] Art Bell:  
+I know.
+
+[00:49:35] Caller 10 (Kate):  
+Once the public gets impatient with these people because they don't make peace, I think they'll move in and they'll really lower the boom on them.
 
 [00:49:43] Art Bell:  
 There are initial signs that that may be close to occurring, because public sentiment seems to have shifted and a lot of the public is beginning to get impatient. I mean, there is the law, you know, and and you know damn well if you broke it, they wouldn't think twice about moving in on you.
@@ -1150,7 +1156,13 @@ Well, the reason I was curious or a little bit upset about it is I used to work 
 Yes.
 
 [01:19:20] Caller 20 (Mike):  
-And I know that the capability is with the technology today that any call originating from the state of Montana, especially when you say the FBI listens to your show. Sure. They know right now where my call is originating from.
+And I know that the capability is with the technology today that any call originating from the state of Montana, especially when you say the FBI listens to your show.
+
+[01:19:31] Art Bell:  
+Sure.
+
+[01:19:32] Caller 20 (Mike):  
+They know right now where my call is originating from.
 
 [01:19:36] Art Bell:  
 I suppose if they wanted to investigate, they could find that out. Anytime you make any long-distance call somewhere, there's a record.
@@ -1513,7 +1525,19 @@ Well, I didn't tape it. I saw it.
 Yeah, I thought it was pretty interesting when I seen it. And have you got any more news on the chupacabra sighting?
 
 [01:35:10] Art Bell:  
-Well, I just got a report from somebody who sent a fax and said CNN is reporting that two chupacabras were fighting. A mix of claws and red eyes. That sounds pretty interesting. It does. Yes, thank you very much. Sure. Be better than a Habu mongoose fight, huh, guys? Imagine two Chupacabras. Talk about an ultimate fighting championship. East of the Rockies, you're on the air. Hello.
+Well, I just got a report from somebody who sent a fax and said CNN is reporting that two chupacabras were fighting.
+
+[01:35:18] Caller 24 (Matt):  
+Hmm.
+
+[01:35:19] Art Bell:  
+A mix of claws and red eyes.
+
+[01:35:23] Caller 24 (Matt):  
+That sounds pretty interesting.
+
+[01:35:24] Art Bell:  
+It does. Yes, thank you very much. Sure. Be better than a Habu mongoose fight, huh, guys? Imagine two Chupacabras. Talk about an ultimate fighting championship. East of the Rockies, you're on the air. Hello.
 
 [01:35:38] Caller 25:  
 Yeah. Last night on CNN, Headline News at one thirty, they had a story about the Chupacabra down in Mexico.
@@ -3673,7 +3697,13 @@ What
 What about writing hot checks now?
 
 [03:14:11] Caller 56:  
-They set up their own bank. Oh. And then they.
+They set up their own bank.
+
+[03:14:16] Art Bell:  
+Oh.
+
+[03:14:17] Caller 56:  
+And then they wrote money orders.
 
 [03:14:18] Art Bell:  
 Well, in other words, in other words, look. If I set up my own bank, all right, and I wrote a lien against some state senator, a senator I didn't like, or something like that. And you and wait a minute, let me finish. And and you came over to my house, and you did a bunch of work for me, and I paid you with this check, and you took it to your bank, and they laughed at you and said, "There's no money to pay you out of this." Now, would you feel that I did something wrong to you?

@@ -1880,7 +1880,7 @@ All right, thank you very much.
 You're welcome.
 
 [01:56:40] Art Bell:  
-You take care, my friend, all the way from Germany. So as long as we-that's an interesting perspective, isn't it? As long as we continue to project negativism in the form of emotions and violence, and oh, there's a lot of that going on around the world right now, isn't it? Look at what's going on in the Middle East. Look at what's going on right here on Main Street. As long as we continue to project that, we will push ahead the events that are apparently inevitable. First-time caller line, you're on the air. Good morning.
+You take care, my friend, all the way from Germany. So as long as we-that's an interesting perspective, isn't it? As long as we continue to project negativism in the form of emotions and violence, and oh, there's a lot of that going on around the world right now, isn't there? Look at what's going on in the Middle East. Look at what's going on right here on Main Street. As long as we continue to project that, we will push ahead the events that are apparently inevitable. First-time caller line, you're on the air. Good morning.
 
 [01:57:18] Caller 8:  
 Hi, Art.
@@ -3116,7 +3116,13 @@ And I might add that the official news release for this was that an F-4 aircraft
 Describe. Describe the craft first.
 
 [02:39:13] Caller 33 (Deek Richards):  
-Okay, the craft was- it looked like stainless steel. It was very, very shiny. It was very shiny. The tip of it was down into the dirt. About half of it. After we had gotten out, we had realized that half the craft was literally down in the dirt, and the backside, of course, was out. The left side was ripped open. You know, like if you took a can opener and just ripped a can wide open.
+Okay, the craft was- it looked like stainless steel. It was very, very shiny. It was very shiny. The tip of it was down into the dirt. About half of it. After we had gotten out, we had realized that half the craft was literally down in the dirt, and the backside, of course, was out.
+
+[02:39:35] Art Bell:  
+Oh my God.
+
+[02:39:35] Caller 33 (Deek Richards):  
+The left side was ripped open. You know, like if you took a can opener and just ripped a can wide open.
 
 [02:39:42] Art Bell:  
 Yes.

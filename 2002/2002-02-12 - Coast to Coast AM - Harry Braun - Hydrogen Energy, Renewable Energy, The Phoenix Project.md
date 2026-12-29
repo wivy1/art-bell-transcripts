@@ -639,7 +639,13 @@ Generally, most people in the scientific community buy into the evolutionary per
 Sure.
 
 [00:47:19] Harry Braun:  
-And every time a baby is born, it has half of the genetic complements from its mother and half from its father. You bet. It's therefore different.
+And every time a baby is born, it has half of the genetic complements from its mother and half from its father.
+
+[00:47:24] Art Bell:  
+You bet.
+
+[00:47:24] Harry Braun:  
+It's therefore different.
 
 [00:47:26] Art Bell:  
 You bet.
@@ -1129,7 +1135,13 @@ That's what gasoline does. Right. The carbon in gasoline is what causes the fuel
 All right. What would happen if a industrial size hydrogen plant blew up? Just as a general question.
 
 [01:12:26] Harry Braun:  
-Yeah, it's very hard to get hydrogen to blow up per se as an explosion. It's one thing to try to get it to catch fire, and that's more that's even difficult to do because it's so light. The minute you have a leak in a pipeline, or if a tanker truck overturns, and many have, the hydrogen dissipates from the scene in a matter of seconds and is gone. So in every instance where there have been major failures with hydrogen systems, and it's important to realize that NASA has been using tons of hydrogen for all of the moon rockets, all of the space shuttle programs. Absolutely. Every one of those things.
+Yeah, it's very hard to get hydrogen to blow up per se as an explosion. It's one thing to try to get it to catch fire, and that's more that's even difficult to do because it's so light. The minute you have a leak in a pipeline, or if a tanker truck overturns, and many have, the hydrogen dissipates from the scene in a matter of seconds and is gone. So in every instance where there have been major failures with hydrogen systems, and it's important to realize that NASA has been using tons of hydrogen for all of the moon rockets, all of the space shuttle programs.
+
+[01:13:00] Art Bell:  
+Absolutely.
+
+[01:13:00] Harry Braun:  
+Every one of those things.
 
 [01:13:02] Art Bell:  
 Absolutely.
@@ -1792,7 +1804,13 @@ Would you imagine that the? How would you imagine, for example, right now, I rec
 Well, GM builds a little fuel cell that they're already developing. You put it in your house, and then the basic hydrogen you can make at night. In the middle of the night, you buy a little electrolyzer, which is the fuel cell that works backwards. Goes in your garage, for example, and in the middle of the night it makes hydrogen, and then fills up the tank. And when you get up in the morning, you drive off with your car filled up.
 
 [01:45:21] Art Bell:  
-Now you make hydrogen from water. Yes, I understand, but using electric company power.
+Now you make hydrogen from-
+
+[01:45:24] Harry Braun:  
+Water.
+
+[01:45:24] Art Bell:  
+Yes, I understand, but using electric company power?
 
 [01:45:28] Harry Braun:  
 Mm-hmm. Yes. Uh-huh. Good old electricity. And every gas station has electricity and water.
@@ -2250,7 +2268,13 @@ I'll give you one quick difference there is 10 or 20 years of family get-togethe
 I welcome death.
 
 [02:07:42] Caller 12 (Steve):  
-Yeah, really. Anyway, you went to ASU down here, sir. Yes. You're familiar with the Greater Phoenix area.
+Yeah, really. Anyway, you went to ASU down here, sir?
+
+[02:07:46] Harry Braun:  
+Yes, uh-huh.
+
+[02:07:46] Caller 12 (Steve):  
+You're familiar with the Greater Phoenix area.
 
 [02:07:48] Harry Braun:  
 Oh yeah.

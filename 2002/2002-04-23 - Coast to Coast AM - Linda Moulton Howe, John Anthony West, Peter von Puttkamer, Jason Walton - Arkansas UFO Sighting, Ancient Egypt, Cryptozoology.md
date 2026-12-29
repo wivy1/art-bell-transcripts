@@ -2482,10 +2482,10 @@ Okay.
 They're astounding. So, you know, I West of the Rockies, you're on the air with Peter. Good morning.
 
 [03:20:44] Caller 16:  
-Hello, Art. Hello.
+Hello, Art. Peter.
 
-[03:20:46] Art Bell:  
-Where are you, sir?
+[03:20:45] Art Bell:  
+Hello. Where are you, sir?
 
 [03:20:46] Caller 16:  
 I'm in Tucson.

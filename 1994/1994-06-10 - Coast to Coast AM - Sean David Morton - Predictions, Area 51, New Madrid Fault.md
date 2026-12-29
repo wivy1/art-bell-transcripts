@@ -151,7 +151,13 @@ But you'll see pieces of it on Encounters because we're going to do that and say
 I see. All right. Well, that's the negative side of it, and I'm glad you're doing that kind of work. But nevertheless, with all these things you've investigated, you still conclude with 90% reliability there is something going on.
 
 [00:15:48] Sean David Morton:  
-Oh, there's something out there, definitely something out there. Yeah. And I, one of my probably biggest claims to fames was the investigations that I've done into Area 51, and finding that hilltop. And I found this in May of 1991. I climbed up this hill near the base that you can actually look down on the facility, and I videotaped the facility and, you know, snuck up there several times and actually got objects coming and going and things landing and what have you. Oh yes. And of course now that hilltop has become a big deal. I mean it was, you know, the military has just confiscated 4,000 acres. They're planning on closing down Groom Road. I mean this was just because myself and my goofy friends were, you know, climbing up the top of this hill and watching things going on.
+Oh, there's something out there, definitely something out there. Yeah. And I, one of my probably biggest claims to fames was the investigations that I've done into Area 51, and finding that hilltop. And I found this in May of 1991. I climbed up this hill near the base that you can actually look down on the facility, and I videotaped the facility and, you know, snuck up there several times and actually got objects coming and going and things landing and what have you, and-
+
+[00:16:17] Art Bell:  
+Oh yes.
+
+[00:16:18] Sean David Morton:  
+And of course now that hilltop has become a big deal. I mean it was, you know, the military has just confiscated 4,000 acres. They're planning on closing down Groom Road. I mean this was just because myself and my goofy friends were, you know, climbing up the top of this hill and watching things going on.
 
 [00:16:33] Art Bell:  
 How many times did you meet up with Wackenhut?
@@ -390,7 +396,13 @@ Well, we have facilities up there. I have a photograph that was taken from the N
 And that was another reason why you had Wackenhut private security guarding Area 51, and not what was called DISCO, the Defense Institute Strategic Command organization.
 
 [00:40:11] Art Bell:  
-Yes, correct. All right. Well, is Wackenhut still guarding?
+Yes, correct. All right.
+
+[00:40:12] Sean David Morton:  
+So-
+
+[00:40:12] Art Bell:  
+Well, is Wackenhut still guarding?
 
 [00:40:14] Sean David Morton:  
 I don't know. That's the one piece of information I need to find out. If their security has gone back to legitimate military and gone out of the hands of Wackenhut, then you know that something has changed.
@@ -1291,13 +1303,13 @@ We there's a sign over the monastery that says ten thousand monks, ten thousand 
 While we're on the subject, there was a twenty twenty story on reincarnation, which doggone it I missed. I don't know if you happened to catch it or not. Are you a believer in reincarnation?
 
 [01:53:59] Sean David Morton:  
-Yeah.
+Yes.
 
 [01:54:01] Art Bell:  
-Yes. Yes.
-
-[01:54:03] Sean David Morton:  
 Yes.
+
+[01:54:01] Sean David Morton:  
+Yes. Yes.
 
 [01:54:04] Art Bell:  
 Why? Why? Why do you believe that? I mean, on what brought you to that faith? Why?
@@ -2970,7 +2982,13 @@ Sure, did see that.
 And that's exactly what the coroner found was Koresh and his main band were all shot in the head, execution style, and then all the children were rounded up with the women and whoever was left.
 
 [03:25:45] Art Bell:  
-All right, Sean, we're out of time. Okay. One more time, give them your phone number.
+All right, Sean, we're out of time.
+
+[03:25:47] Sean David Morton:  
+Okay.
+
+[03:25:47] Art Bell:  
+One more time, give them your phone number.
 
 [03:25:50] Sean David Morton:  
 Okay, just to wrap up, my telephone number is 310-217-7579. It's PRI, the Prophecy Research Institute for the Delphi Associates newsletter, The Millennium Factor, or The Gulf Breeze Prophecies. You can write to PRI at 2207 Hermosa Avenue, H E R M O S A, Hermosa Beach, California 90254. Art, you're a prince. Thank you so much for having me. I know I was only supposed to be on for like 20 minutes, and I really appreciate you having me on the show.

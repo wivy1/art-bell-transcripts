@@ -1181,16 +1181,16 @@ That DC-X ship which you mentioned is that the one I think must have been on the
 That's correct. That's the ship. It was more or less designed in my living room.
 
 [01:15:23] Caller 7 (Jack):  
-Yes, that was when I first saw that. I thought, wow, that is a real science fiction spaceship. I couldn't believe it.
+Yes, that was when I first saw that. I thought, wow, that is a real science fiction spaceship.
+
+[01:15:29] Jerry Pournelle:  
+Yep.
+
+[01:15:29] Caller 7 (Jack):  
+I couldn't believe it.
 
 [01:15:30] Jerry Pournelle:  
-Yep,
-
-[01:15:30] Caller 7 (Jack):  
-That's right
-
-[01:15:30] Jerry Pournelle:  
-Out of, and that's of course the way Buck Rogers used to go to space. You fill up the ship with fuel, you fly to space, you come back, you land, you fill it up, you fly out again.
+Yep. That's right out of- and that's of course the way Buck Rogers used to go to space. You fill up the ship with fuel, you fly to space, you come back, you land, you fill it up, you fly out again.
 
 [01:15:39] Caller 7 (Jack):  
 I love seeing that. I wish that there be...
@@ -1417,11 +1417,8 @@ Yes, right. They get the country again, man. I think that's.
 [01:30:35] Art Bell:  
 See, it doesn't work. You can't do that. You can't do it.
 
-[01:30:38] Art Bell:  
-So we're going to get you
-
 [01:30:38] Caller 10:  
-Back in Birmingham. What are we going to pick up? I mean, it's coming through pretty. I'm sorry, I'm so excited. You can hear the heart pounding, right? Only a UFO could come around and then give me chills and slow me down. But it is so good to get to talk to you and your audience.
+So we're going to get you back in Birmingham. When are we going to pick you up? I mean, it's coming through pretty. I'm sorry, I'm so excited. You can hear the heart pounding, right? Only a UFO could come around and then give me chills and slow me down. But it is so good to get to talk to you and your audience.
 
 [01:30:54] Art Bell:  
 Well, I'm glad you're here.

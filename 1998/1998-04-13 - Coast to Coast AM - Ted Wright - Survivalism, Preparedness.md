@@ -1022,10 +1022,16 @@ Well, here's something that I don't understand. Maybe you can explain it to me, 
 Right.
 
 [01:08:05] Art Bell:  
-The Russians, with the ending of the Cold War, are still building them. How come? Right.
+The Russians, with the ending of the Cold War, are still building them. How come?
+
+[01:08:12] Ted Wright:  
+Right.
+
+[01:08:13] Art Bell:  
+Why?
 
 [01:08:14] Ted Wright:  
-Why? Because they are aware. Okay, let me backtrack here for a moment. When the Cold War was on, a fellow called Cresson H. Kearny was appointed by the nuclear agency to write a manual of, and he did called How to Survive a Nuclear War. And the first thing that Kes Crescent did was to go to Europe and see how they did it, how they survived. He came back, and the very first paragraph he wrote in his book-it's a very thick manual-says the only hope for the American public at time of nuclear or any other catastrophe is self-help civil defense, becoming aware of the problems involved and organizing to do something about it. Now we are missing that leadership that tells the American people from the top, instead of the president and the vice president going around with this mealy-mouthed attitude. Oh, we're very sorry that you lost everything, and we'll send you a few million dollars to help you out, which never reaches the people anyway. Instead of taking that attitude, they now, while we have time, could be saying everyone needs three months' food. Everyone needs one gallon of water per day for each family member, and a family of four needs 336 gallons for three months. That sounds tremendous, but, Art, it's only a 12, 25-gallon containers and if you start saving water in containers, you can have that supply put aside in no time. We have to have the American people have to be made to realize they are completely on their own, and until they do realize that, what Ed Dames is saying, and I agree with him, we are going to have starving refugees in this country, and I've seen it in my lifetime, and it should not happen here, and it doesn't have to happen here.
+Because they are aware. Okay, let me backtrack here for a moment. When the Cold War was on, a fellow called Cresson H. Kearny was appointed by the nuclear agency to write a manual of, and he did called How to Survive a Nuclear War. And the first thing that Kes Crescent did was to go to Europe and see how they did it, how they survived. He came back, and the very first paragraph he wrote in his book-it's a very thick manual-says the only hope for the American public at time of nuclear or any other catastrophe is self-help civil defense, becoming aware of the problems involved and organizing to do something about it. Now we are missing that leadership that tells the American people from the top, instead of the president and the vice president going around with this mealy-mouthed attitude. Oh, we're very sorry that you lost everything, and we'll send you a few million dollars to help you out, which never reaches the people anyway. Instead of taking that attitude, they now, while we have time, could be saying everyone needs three months' food. Everyone needs one gallon of water per day for each family member, and a family of four needs 336 gallons for three months. That sounds tremendous, but, Art, it's only a 12, 25-gallon containers and if you start saving water in containers, you can have that supply put aside in no time. We have to have the American people have to be made to realize they are completely on their own, and until they do realize that, what Ed Dames is saying, and I agree with him, we are going to have starving refugees in this country, and I've seen it in my lifetime, and it should not happen here, and it doesn't have to happen here.
 
 [01:10:20] Art Bell:  
 Matter of fact, I'm going to have Ed Dames on at the end of next week. You may or may not be hearing a little tiny beep in the background. I'll try and get it a little closer. There it is. Oh, that little beep that you're hearing is the beep of a Geiger counter. I've got a Geiger counter. Most people don't. I've got one, thanks to Bob Crane.
@@ -1889,10 +1895,10 @@ Well, that storage facility. You did say you're in Las Vegas, right?
 Yes.
 
 [02:00:50] Art Bell:  
-Not just near me. It's near you too. Yes.
+Not just near me. It's near you too.
 
 [02:00:52] Caller 15 (Bob):  
-Yes, I know.
+Yes. Yes, I know.
 
 [02:00:53] Art Bell:  
 See, it's
@@ -3041,7 +3047,13 @@ Yes, I will pick a night, an open line night, and I will do it
 because that was completely amazing.
 
 [02:44:52] Art Bell:  
-I know, I know. I yes, I promise I will pick an open line night pretty soon and do it. Okay. All right. All right. Thank you very much. Sure, I'll do it. That is an amazing, amazing tape. Sure. In fact, I had promised to do it and I had not yet followed up. Sorry about that. East of the Rockies, you're on the air. Hi.
+I know, I know. I yes, I promise I will pick an open line night pretty soon and do it. Okay?
+
+[02:44:58] Caller 28:  
+All right.
+
+[02:44:58] Art Bell:  
+All right. Thank you very much. Sure, I'll do it. That is an amazing, amazing tape. Sure. In fact, I had promised to do it and I had not yet followed up. Sorry about that. East of the Rockies, you're on the air. Hi.
 
 [02:45:10] Caller 29 (Chris):  
 Hi, Art. How you doing?
@@ -4004,7 +4016,7 @@ Curtis from San Diego.
 Yes, Curtis.
 
 [03:18:36] Caller 42 (Curtis):  
-What's up? Oh man, there's so much to talk about tonight. In between the break, our local news just reported that they found a baby in a trash can in Chula Vista about an hour ago. That's something. Another one. I don't know what the mother would think when she does that and she just walk away and hear it crying.
+What's up? Oh man, there's so much to talk about tonight. In between the break, our local news just reported that they found a baby in a trash can in Chula Vista about an hour ago. Isn't that something? Another one. I don't know what the mother would think when she does that and she just walk away and hear it crying.
 
 [03:18:58] Art Bell:  
 I don't know. It's unimaginable. Um.
@@ -4279,8 +4291,8 @@ It's an idol. It's an image. It's an idol of worship of sorts. It's also an adve
 [03:26:07] Art Bell:  
 You have not prayed to this, have you?
 
-[03:26:12] Caller 45:  
-No. No.
+[03:26:10] Caller 45:  
+No. No. No.
 
 [03:26:14] Art Bell:  
 What happened when Moses came down and saw them all praying to the false gods, the idols.

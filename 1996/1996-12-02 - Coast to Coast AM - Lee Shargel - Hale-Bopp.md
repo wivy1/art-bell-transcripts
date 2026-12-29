@@ -485,10 +485,16 @@ In physics itself?
 Yes.
 
 [00:27:03] Lee Shargel:  
-Well, some, but not much. Okay,
+Well, some, but not much.
 
 [00:27:05] Caller 2:  
-I was curious if you thought that there will be a quickening, as Ludd puts it, very soon, within a half a year or so, where the weather patterns will change very abruptly and possibly due to something other than the Hale-Bopp companion. Do you believe that? What's your view?
+Okay, I was curious if you thought that there will be a quickening, as Ludd puts it, very soon, within a half a year or so, where the weather patterns will change very abruptly and possibly due to something other than the Hale-Bopp companion. Do you believe that?
+
+[00:27:25] Lee Shargel:  
+Well-
+
+[00:27:25] Caller 2:  
+What's your view?
 
 [00:27:27] Lee Shargel:  
 I believe in something that I call the awakening, and I believe that it's going to affect a lot of people on this planet, but it won't affect the planet itself.

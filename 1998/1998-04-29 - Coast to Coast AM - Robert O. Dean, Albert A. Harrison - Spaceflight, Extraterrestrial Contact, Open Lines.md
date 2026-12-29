@@ -167,10 +167,16 @@ And that thing hit the pedal at 24,000 miles an hour.
 They would have thought they were on bicycles.
 
 [00:15:37] Art Bell:  
-You got it. Be very. It'd be very depressing for an F-16 jockey. No question about it. Oh really? Thanks for the call, sir. And take care. West of the Rockies, you're on the air. Hi.
+You got it. Be very. It'd be very depressing for an F-16 jockey. No question about it.
+
+[00:15:43] Caller 1 (Ken):  
+Oh really?
+
+[00:15:44] Art Bell:  
+Thanks for the call, sir. And take care. West of the Rockies, you're on the air. Hi.
 
 [00:15:47] Caller 2 (Suliman):  
-Yeah, hurried on, Art Bell. This is Suliman calling from the KSFO area in Richmond.
+Yeah, how are you doing, Art Bell? This is Suliman calling from the KSFO area in Richmond.
 
 [00:15:54] Art Bell:  
 Yeah, okay.
@@ -1012,14 +1018,14 @@ Indeed, wildcard line, you are on the air with Professor Harrison and Art Bell. 
 [01:50:46] Caller 8 (Ben):  
 Hello.
 
-[01:50:46] Albert A. Harrison:  
+[01:50:46] Art Bell:  
 Hello.
 
 [01:50:47] Caller 8 (Ben):  
-Hi. Yes.
+Hi. Yes, I was won-
 
 [01:50:49] Art Bell:  
-Where are you, sir?
+Where, where are you, sir?
 
 [01:50:50] Caller 8 (Ben):  
 My name is Ben. I'm from Portland, Oregon.

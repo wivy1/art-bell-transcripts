@@ -137,7 +137,7 @@ Thank you.
 Quite a bit, actually. I listen to it every Saturday night, and I want to say Happy Thanksgiving. And I also wanted to say that you're expecting a little girl, and she's very healthy.
 
 [00:24:54] Art Bell:  
-Well, is that a psychic revelation?
+Well, is that a psychic revelation, or-
 
 [00:24:58] Caller 3 (Allie):  
 Yes, it is.

@@ -1258,7 +1258,13 @@ All right. Thank you. Sure. Good question. How do we know? How are we able to ve
 Well, we're not, and that's part of the problem. Is that as Mr. Dames pointed out, these people aren't always correct. And also, if you talk with people who claim to be victims of the alien abduction phenomenon-they are fed usually constant streams of information, particularly about eschatology or the end of the world-and many of these events never come true. So you're right that there doesn't seem to be any consistency in the veracity of what people are being told as far as their communications or whatever they're engaged in.
 
 [01:54:48] Art Bell:  
-Okay, the retired major didn't seem inclined to go much into the UFO aspect, and I understand that you are. Yeah, and your qualifications are very impressive. Your academic background very impressive. Dr. John Mack at Harvard has sort of been dragged across the bottom of the ship academically for his look see into these sorts of areas. Aren't you afraid of being barnacles?
+Okay, the retired major didn't seem inclined to go much into the UFO aspect, and I understand that you are.
+
+[01:54:55] Dr. Rod Lewis:  
+Yes, I am.
+
+[01:54:55] Art Bell:  
+And your qualifications are very impressive. Your academic background very impressive. Dr. John Mack at Harvard has sort of been dragged across the bottom of the ship academically for his look see into these sorts of areas. Aren't you afraid of being barnacles?
 
 [01:55:15] Dr. Rod Lewis:  
 Well, no, not really, because I'm not really affiliated any longer with any academic institution, and I'm not in clinical practice, so I'm not sure you know what they could do to me other than maybe criticize my sanity. But
@@ -1669,10 +1675,10 @@ I'm in Fort Vermilion, Alberta.
 Alberta, Canada. All right. Go ahead.
 
 [02:21:09] Caller 13:  
-I'd like to talk a little bit on a. You were talking about entities of the unseen with IQs or something. Something like that. Well, I was talking about
+I'd like to talk a little bit on a. You were talking about entities of the unseen with IQs or something. Something like that? These intelligences-
 
-[02:21:18] Dr. Rod Lewis:  
-Things they work at the Los Alamos Laboratories in their attempt to contact what they term non-human intelligences for military and intelligence purposes,
+[02:21:17] Dr. Rod Lewis:  
+Well, I was talking about the work at Los Alamos Laboratories in their attempt to contact what they term non-human intelligences for military and intelligence purposes,
 
 [02:21:31] Caller 13:  
 I have a friend who's a Native American medicine man, and he told me about a lot of what you're talking about.
@@ -2776,7 +2782,19 @@ Right.
 And I did the search for Alien Autopsy and like I think the other word was the Alien Autopsy and what's the other one that was? I'm forgetting the other word, but anyway, like alien and autopsy, and oh, Roswell. I'm sorry, Roswell. How can I forget that? So Roswell, alien, and autopsy. And what I came across was this short article out of England that actually aired in England first, and they really didn't give any information about that first showing. Almost like they were trying to hide it.
 
 [03:10:22] Art Bell:  
-Well, the news broke first in England because of Santilli. Right, and they actually aired it there first too. Yes, that's correct. Right, and that's how we got those first early still photographs.
+Well, the news broke first in England because of Santilli.
+
+[03:10:27] Caller 29 (Mike):  
+Right, and they actually aired it there first too.
+
+[03:10:29] Art Bell:  
+Yes, that's correct.
+
+[03:10:30] Caller 29 (Mike):  
+Right, and then-
+
+[03:10:30] Art Bell:  
+And that's how we got those first early still photographs.
 
 [03:10:34] Caller 29 (Mike):  
 Right, and it was actually months before that too.

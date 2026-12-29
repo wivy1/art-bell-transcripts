@@ -206,7 +206,13 @@ Well, there's a lot of things. There's a- there's a lot of strange things going 
 All right, well, plug your newspaper- newsletter. How do I get your newsletter?
 
 [00:49:28] Sean David Morton:  
-It's called the Delphi Associates newsletter. There's a lot of ways you can order it. We have an 800 number. The 800 number is 888. That's 888-452-7999, 888-452-7999. You can order it off our website if you go to `www.delphiassociates.org`, and actually you can just go to `artbell.com` also, and there's a link directly to our website. That's right. Art Bell.
+It's called the Delphi Associates newsletter. There's a lot of ways you can order it. We have an 800 number. The 800 number is 888. That's 888-452-7999, 888-452-7999. You can order it off our website if you go to `www.delphiassociates.org`, and actually you can just go to `artbell.com` also, and there's a link directly to our website.
+
+[00:49:54] Art Bell:  
+That's right.
+
+[00:49:55] Sean David Morton:  
+Art Bell.
 
 [00:49:55] Art Bell:  
 That's right.
@@ -899,7 +905,13 @@ Go. We have to. That's and we got. We got one more step to go.
 All right.
 
 [02:04:32] Gilbert Lavoie:  
-So this, at least, we're starting with the basics here. Sure. And where the people can see for themselves, rather than it's nice to say those things. But what I've tried to do is to visualize this, so people can look at it and say, gee, they can decide for themselves.
+So this, at least, we're starting with the basics here.
+
+[02:04:35] Art Bell:  
+Sure.
+
+[02:04:36] Gilbert Lavoie:  
+And where the people can see for themselves, rather than it's nice to say those things. But what I've tried to do is to visualize this, so people can look at it and say, gee, they can decide for themselves.
 
 [02:04:50] Art Bell:  
 Right.
@@ -947,7 +959,19 @@ If we go now to the negative of my volunteer, 73,
 This is a negative of your volunteer. Oh, let's go to 73. Got it.
 
 [02:07:08] Gilbert Lavoie:  
-Negative lying down, and you see that that whole face is gray and bland. Yes. So when I saw that, I said, "What's going on here?" Again, you have to remember, I was the major skeptic. You know, well, what's wrong? This whole thing is a fake or whatever. What's going on? It's supposed to be a negative. It doesn't look like a negative at all. When I take a real person, you know. Yes. So then I started to look through the rest of my negatives, and to my amazement I came across another negative of my same volunteer, and that's let's go to figure 74.
+Negative lying down, and you see that that whole face is gray and bland.
+
+[02:07:13] Art Bell:  
+Yes.
+
+[02:07:14] Gilbert Lavoie:  
+So when I saw that, I said, "What's going on here?" Again, you have to remember, I was the major skeptic. You know, well, what's wrong? This whole thing is a fake or whatever. What's going on? It's supposed to be a negative. It doesn't look like a negative at all. When I take a real person, you know.
+
+[02:07:28] Art Bell:  
+Yes.
+
+[02:07:29] Gilbert Lavoie:  
+So then I started to look through the rest of my negatives, and to my amazement I came across another negative of my same volunteer, and that's let's go to figure 74.
 
 [02:07:41] Art Bell:  
 74.
@@ -1031,7 +1055,13 @@ And if you had the picture of the back of the head, you would have the very same
 So that would be vertical.
 
 [02:20:20] Gilbert Lavoie:  
-Following gravity. A vertical person who's vertical, exactly. And it turns out that the- I also have a picture of a young lady lying down, and you can see that the hair falls backward. It doesn't fall down. You know, it follows gravity. Yes. So this is definitely obvious from the point of view of just looking at it. We- everyone knows what hair falls down, following gravity. Now the feet. If you don't have a picture of that, but the feet actually, you see the soles of the feet. They're actually bloody imprints of the feet. So this man is not standing. So what you get is the impression of a man who is upright and suspended in midair. That's the impression you get.
+Following gravity. A vertical person who's vertical, exactly. And it turns out that the- I also have a picture of a young lady lying down, and you can see that the hair falls backward. It doesn't fall down. You know, it follows gravity.
+
+[02:20:37] Art Bell:  
+Yes.
+
+[02:20:38] Gilbert Lavoie:  
+So this is definitely obvious from the point of view of just looking at it. We- everyone knows what hair falls down, following gravity. Now the feet. If you don't have a picture of that, but the feet actually, you see the soles of the feet. They're actually bloody imprints of the feet. So this man is not standing. So what you get is the impression of a man who is upright and suspended in midair. That's the impression you get.
 
 [02:21:06] Art Bell:  
 Upright and suspended in midair.
@@ -1397,10 +1427,22 @@ And he made a lot of symbolism around that. With this, Mabus is an anagram. Do y
 Yes.
 
 [02:58:49] Caller 4 (Matt):  
-Okay. Now, if you take these letters, take the M, turn it upside down, and turn it into a W. Yes. The B, the U, and the S, and the A are all still there. Now, if you take the W, the B, the U, the S, and switch the H to an or an A to an H, you have W Bush.
+Okay. Now, if you take these letters, take the M, turn it upside down, and turn it into a W.
+
+[02:58:56] Art Bell:  
+Yes.
+
+[02:58:57] Caller 4 (Matt):  
+The B, the U, and the S, and the A are all still there. Now, if you take the W, the B, the U, the S, and switch the H to an or an A to an H, you have W Bush.
 
 [02:59:11] Art Bell:  
-Uh huh. W Bush. Oh yeah, but you've got to do switching of letters to get there.
+Uh huh. W Bush.
+
+[02:59:15] Caller 4 (Matt):  
+W Bush.
+
+[02:59:16] Art Bell:  
+Oh yeah, but you've got to do switching of letters to get there.
 
 [02:59:18] Caller 4 (Matt):  
 Yes, well, as you did with Hitler, he called him Hister. Yeah.

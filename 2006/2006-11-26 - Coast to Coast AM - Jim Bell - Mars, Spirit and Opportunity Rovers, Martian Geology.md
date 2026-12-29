@@ -560,10 +560,22 @@ So the next best thing that we can do is count how many craters there are nearby
 So, very similar to Earth age-wise.
 
 [00:59:43] Jim Bell:  
-Some of the you know the old parts of Australia, old parts of Canada, Earth is really young overall. I mean, you know, parts of Earth created yesterday in Hawaii to the ocean floor, very very young. Mars.
+Some of the you know the old parts of Australia, old parts of Canada.
+
+[00:59:46] Art Bell:  
+Yes.
+
+[00:59:46] Jim Bell:  
+Earth is really young overall. I mean, you know, parts of Earth created yesterday in Hawaii to the ocean floor, very very young. Mars is-
 
 [00:59:56] Art Bell:  
-So then so is Mars. So Mars.
+So then, then so is Mars?
+
+[00:59:59] Jim Bell:  
+Well, Mars-
+
+[00:59:59] Art Bell:  
+So is Mars?
 
 [01:00:01] Jim Bell:  
 Yeah, Mars and the Earth were formed at the same time, but Mars hasn't been reshaped and resurfaced so much as the Earth has.
@@ -1102,10 +1114,22 @@ Sure, it's good. Good question, Shane. Neither rover has a microphone on board, 
 
 But another reason I think is that there's a number of people, and we should test this, we should try this someday, some future mission. A number of people don't think that there would be any sounds to hear on Mars because that air is so thin. Remember, sound is a wave that's traveling through the air. It's not like light; it doesn't travel through a vacuum. It needs air molecules, or any kind of gas molecules to propagate. And it's such a thin atmosphere, it's likely that with a microphone, all we would hear would be the rover motors and arm, and you know the mast turning and the wheels turning and things like that. So there hasn't been a good sort of scientifically compelling reason to include a microphone.
 
-That said, I think there are plans by groups like the Planetary Society that I'm part of to try to get a microphone on a future mission. Try to squeeze one in some spare electronics port or something. Actually, yes,
+That said, I think there are plans by groups like the Planetary Society that I'm part of to try to get a microphone on a future mission. Try to squeeze one in some spare electronics port or something.
+
+[02:17:34] Art Bell:  
+Well, actually, couldn't-
+
+[02:17:35] Jim Bell:  
+Just to test this hypothesis.
 
 [02:17:36] Art Bell:  
-Yes, Professor, couldn't you simulate that atmosphere here on Earth and see if any sound propagated?
+Yes, Professor, couldn't you simulate that atmosphere here on Earth
+
+[02:17:40] Jim Bell:  
+Yes.
+
+[02:17:40] Art Bell:  
+and see if any sound propagated?
 
 [02:17:44] Jim Bell:  
 And that's where the skepticism comes from, from doing exactly that experiment. You can create a Mars-like environment in a chamber on the Earth, and it takes an enormous amount of energy to create any kinds of sounds that are detectable in that environment. That doesn't mean that that's what would happen on Mars, but you know you try to base your best estimate on the best you can do on the Earth, and so there's a lot of skepticism that we will we might not be able to hear sounds on Mars because the atmosphere is too thin.

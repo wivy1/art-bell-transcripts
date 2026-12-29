@@ -209,10 +209,10 @@ Hello.
 Art.
 
 [00:34:00] Art Bell:  
-Yes. Yes.
+Yes. Yes. Me? Me?
 
 [00:34:01] Caller 5:  
-Me? Me? I've been on for a while. Should I hang up?
+I've been on for a while. Should I hang up?
 
 [00:34:04] Art Bell:  
 I beg your pardon.
@@ -221,7 +221,13 @@ I beg your pardon.
 I've been on from Indiana for a while. Should I hang up?
 
 [00:34:07] Art Bell:  
-Oh, Indiana. Yes, you're on my international line. Yeah. So, technically, yes, you should. However, go ahead.
+Oh, Indiana. Yes, you're on my international line.
+
+[00:34:11] Caller 5:  
+Yeah.
+
+[00:34:12] Art Bell:  
+So, technically, yes, you should. However, go ahead.
 
 [00:34:19] Caller 5:  
 Okay, I'm going to change subjects. I'm not a believer of the Big Bang philosophy.
@@ -266,13 +272,19 @@ Yeah.
 Yeah. Either we kill them there, or they're going to come here and kill us. Look, that's what's going on. 9/11 was the wake-up call. Their intentions are absolutely clear, and we have to kill them before they kill us. It's war. And I don't see how we could not be at it. Do any of you really? I didn't think that the approach of invading Iraq was necessarily the right way to conduct the war, but at war with terrorism, absolutely, absolutely. And we have got to go take care of them before they take care of us. It's really that simple: kill or be killed. First-time caller line, you're on the air. Hello, hello.
 
 [00:36:26] Caller 6 (Paul):  
-Yes, sir.
+Yes, sir. Is this Art?
 
 [00:36:27] Art Bell:  
 Yes, it is. You're on a cell phone somewhere, right?
 
 [00:36:31] Caller 6 (Paul):  
-Yes, sir. West Virginia.
+Yes, sir.
+
+[00:36:32] Art Bell:  
+Uh-huh.
+
+[00:36:32] Caller 6 (Paul):  
+West Virginia.
 
 [00:36:33] Art Bell:  
 West Virginia. Okay. What's up? Okay, okay, Paul. Hold on, slow down, Paul. You're on the air, so whatever you wanted to say, go ahead.

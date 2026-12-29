@@ -817,7 +817,13 @@ Maybe it might have a some kind of a symbol or something of that nature that may
 Well, what was your dream?
 
 [00:50:43] Caller 9:  
-Well, as childish as it may seem, this dream was actually where I'm being chased, and sometimes it involves members of my family. Where I'm actually being chased by dinosaurs. Okay. Dinosaurs. Yes, as childish as it may seem, when you're there, you're seeing these dinosaurs dismember people that are around you.
+Well, as childish as it may seem, this dream was actually where I'm being chased, and sometimes it involves members of my family. Where I'm actually being chased by dinosaurs. Okay. Now, as childish-
+
+[00:50:55] Art Bell:  
+Dinosaurs?
+
+[00:50:56] Caller 9:  
+Yes, as childish as it may seem, when you're there, you're seeing these dinosaurs dismember people that are around you.
 
 [00:51:03] Art Bell:  
 Oh well, listen. When the dinosaurs were here, what, 65 million years ago or whatever, they probably did. There's a lot of instances of dinosaur imprints in rock, along with human imprints in rock. And you know, we're finding now that it's quite probable that humans were here long before we suspected they were. You know, like back when the dinosaurs were here. Well, if that's true, we would be we'd be dinosaur fodder. We'd be a tasty little snack for a dinosaur. And I can imagine humans would run real fast away from them.

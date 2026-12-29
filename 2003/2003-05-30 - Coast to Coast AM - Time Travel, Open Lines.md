@@ -67,10 +67,10 @@ Well, I'm going to let you finish, but that's more like remote viewing, isn't it
 Oh, no.
 
 [00:25:55] Art Bell:  
-Yes, it is. Okay.
+Well, yes, it is.
 
-[00:25:56] Caller 1 (Steve):  
-And as this progressed through my lifetime, I am now pushing 60 years old.
+[00:25:55] Caller 1 (Steve):  
+Okay. And as this progressed through my lifetime, I am now pushing 60 years old.
 
 [00:26:03] Art Bell:  
 You don't sound it. You don't sound it.
@@ -190,7 +190,31 @@ Yes, sir. And I am retired.
 All right. So, in other words, you used the information then that you gained to make good trades and become rich.
 
 [00:28:49] Caller 1 (Steve):  
-Yes, sir. Not rich, sir. I am well off. Well, comfortable. Comfortable. I didn't want to be famous or nothing. I just want to be very comfortable and do the things I want to do and enjoy the world that the people call him God. I call him an envelope entity.
+Yes, sir. Not rich, sir. I'm-
+
+[00:28:52] Art Bell:  
+Well off?
+
+[00:28:52] Caller 1 (Steve):  
+I, I-
+
+[00:28:53] Art Bell:  
+Well-to-do?
+
+[00:28:53] Caller 1 (Steve):  
+I never wanted to be rich.
+
+[00:28:55] Art Bell:  
+Comfortable?
+
+[00:28:55] Caller 1 (Steve):  
+I didn't want to be famous or nothing. I just want to be very comfortable
+
+[00:28:59] Art Bell:  
+I got it.
+
+[00:28:59] Caller 1 (Steve):  
+and do the things I want to do and enjoy the world that the people call him God. I call him an envelope entity.
 
 [00:29:11] Art Bell:  
 Okay. Well, listen. I've got to go, but good luck with the SEC. There was a story, which purported to be a real story recently, about a man who was being investigated by the SEC. I don't have the story in front of me, but the Securities and Exchange Commission. And when they popped him for insider trading, he told them that he was a time traveler. I mean, that's you know, can you imagine laying that on the Securities and Exchange Commission? "Well, yeah, hey, I'm a time traveler, and that's how I did this." Now, he, according to the story, made some incredible trades, incredibly impossible trades. He put money on things that just went through the roof. You know, kind of like this guy was just saying. And it was an intriguing story to be sure, because if true, it would indeed, wouldn't it, verify the possibility of time travel? Gonna go and make a million bucks, right? And why not?
@@ -734,8 +758,8 @@ They weren't dead.
 [00:49:52] Caller 6 (Nunnehi):  
 It is me.
 
-[00:49:54] Art Bell:  
-It was you that. Oh.
+[00:49:53] Art Bell:  
+So, it was you that. Oh.
 
 [00:49:56] Caller 6 (Nunnehi):  
 I found out who the ghost was. I found out the person who had the death in them was me.
@@ -843,7 +867,13 @@ Right. Right.
 That's kind of how it hit me.
 
 [00:55:27] Caller 8 (Michael):  
-Well, I thought you did a good job of turning him around on that, but the thing that I found disappointing, he didn't give any evidence that he took a scientific approach to examining the question of God's intervention in history. And what he should have done is he should have, as a scientist, described what criteria he would have had in searching out that question.
+Well, I thought you did a good job of turning him around on that, but the thing that I found disappointing, he didn't give any evidence that he took a scientific approach to examining the question of God's intervention in history.
+
+[00:55:46] Art Bell:  
+Hmm.
+
+[00:55:46] Caller 8 (Michael):  
+And what he should have done is he should have, as a scientist, described what criteria he would have had in searching out that question.
 
 [00:56:00] Art Bell:  
 What about you? Well, what criterion would you lay down to say, aha, the hand of God intervened here?
@@ -906,10 +936,16 @@ I'm well aware of it. Yes.
 Well, look on page 36, then.
 
 [01:00:06] Art Bell:  
-I didn't say it was sitting right here. I said I'm well aware of the publication. Yeah, sure.
+I didn't say it was sitting right here. I said I'm well aware of the publication.
+
+[01:00:09] Caller 9 (Dave):  
+Yeah, sure.
+
+[01:00:10] Art Bell:  
+So.
 
 [01:00:10] Caller 9 (Dave):  
-So anyway, basically, there's a DC charge in the atmosphere of about 300 volts per meter, and there's a story in this magazine about the Alexanderson alternators at Haiku, Hawaii, in World War II, and these were very low frequency transmitters used for submarine communications, and they had some antennas that were very similar in some ways to your ham antenna. They had cables that were two miles long and 2,200 feet high over the valley at the ends.
+Anyway, basically, there's a DC charge in the atmosphere of about 300 volts per meter, and there's a story in this magazine about the Alexanderson alternators at Haiku, Hawaii, in World War II, and these were very low frequency transmitters used for submarine communications, and they had some antennas that were very similar in some ways to your ham antenna. They had cables that were two miles long and 2,200 feet high over the valley at the ends.
 
 [01:00:38] Art Bell:  
 They also did it buried in the Midwest for sub communications.

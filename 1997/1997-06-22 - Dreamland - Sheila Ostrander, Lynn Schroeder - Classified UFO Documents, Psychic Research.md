@@ -677,13 +677,22 @@ Fantastic idea. I think you might get some because people in Russia are in hard 
 Well, if you could get me some names, I, you know, I'm in touch with a lot of people who have money, and they put on these UFO conferences, and I can tell you right now, that getting a cosmonaut who's willing to talk over here would not be hard. I could arrange it if you could get me some names.
 
 [00:55:14] Lynn Schroeder:  
-Let's work on it. We'll work on it. Okay.
+Let's work on it. We'll work on it.
+
+[00:55:15] Sheila Ostrander:  
+Okay.
 
 [00:55:16] Art Bell:  
-All right. Let's do it. I like it. West of the Rockies, you're on the air with Sheila Ostrander and Lynn Schroeder. Hi.
+All right. Let's do it.
+
+[00:55:17] Lynn Schroeder:  
+I like it.
+
+[00:55:18] Art Bell:  
+West of the Rockies, you're on the air with Sheila Ostrander and Lynn Schroeder.
 
 [00:55:22] Caller 7 (Mike):  
-Thank you for letting me be on the air with you. I enjoy your program.
+Hi, thank you for letting me be on the air with you. I enjoy your program.
 
 [00:55:25] Art Bell:  
 Thank you. Where are you?

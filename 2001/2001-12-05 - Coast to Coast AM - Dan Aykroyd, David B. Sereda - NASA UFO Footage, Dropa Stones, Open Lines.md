@@ -398,7 +398,19 @@ And he it's always in broad daylight,
 Right?
 
 [00:34:15] Caller 6 (Barb):  
-And all he has with him is a cameraman. And so and he's standing. He stood 2 feet away from me. Yes. And I was with two women in Pittsburgh, Pennsylvania. And he walks down the street and I knew who he was because I've watched programs about him before and I recognize him.
+And all he has with him is a cameraman. And so and he's standing. He stood 2 feet away from me.
+
+[00:34:23] Art Bell:  
+Yes.
+
+[00:34:24] Caller 6 (Barb):  
+And I was with two women in Pittsburgh, Pennsylvania.
+
+[00:34:29] Art Bell:  
+And?
+
+[00:34:29] Caller 6 (Barb):  
+And he walks down the street and I knew who he was because I've watched programs about him before and I recognize him.
 
 [00:34:37] Art Bell:  
 All right, so what did he do?

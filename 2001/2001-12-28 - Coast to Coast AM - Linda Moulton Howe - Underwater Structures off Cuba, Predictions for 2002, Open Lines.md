@@ -3574,16 +3574,16 @@ Well, there's one.
 It is just a politics, you know, which is making these people fight amongst themselves.
 
 [02:46:14] Art Bell:  
-Yes, but they've had three wars now, and they have
+Yes, but they've had three wars now, and-
 
-[02:46:18] Caller 40:  
-Two wars before, not three.
+[02:46:17] Caller 40:  
+They had two wars before, not three.
 
 [02:46:19] Art Bell:  
-Okay,
+Okay, but the- and a third is threatened.
 
 [02:46:19] Caller 40:  
-But 1955 and 1971.
+1955 and 1971.
 
 [02:46:22] Art Bell:  
 Okay, and a third is threatened, and they do have nuclear weapons after all. And if you do get in a war, if you really get in another war, then you tend to use whatever you have to win.

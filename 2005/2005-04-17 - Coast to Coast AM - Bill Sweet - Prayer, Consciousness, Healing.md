@@ -126,8 +126,11 @@ So, in other words, you were using it as a CB radio, and you converted it.
 [00:28:16] Caller 3 (Rick):  
 Right. Yeah, I had it converted. It's a Ranger.
 
+[00:28:18] Art Bell:  
+Uh-huh.
+
 [00:28:18] Caller 3 (Rick):  
-And I just wanted to find out what you thought would be a good. I don't know if you do mobile. The mobile amateur would ground on the road in the RV or not.
+And I just wanted to find out what you thought would be a good. I don't know if you do mobile. The mobile amateur when you're out on the road in the RV or not.
 
 [00:28:27] Art Bell:  
 You bet I do.
@@ -492,7 +495,13 @@ It's a I'm sure you know about this. It a lot of the skeptics are claim they're 
 You mean scientific fundamentalism?
 
 [01:03:05] Bill Sweet:  
-Yes. Oh, sure. I think some scientists are-I call them scientific supremacists. The thing is, is that I think it worries people that it worries religious people that this gets out into evil areas. It worries the skeptics that it gets out into this wild thing that the world's going crazy. If people start believing this stuff, even if it's true, we're going to have people on the streets doing psychic stuff and mass consciousness and everything. We can't have that.
+Yes. Oh, sure. I think some scientists are-
+
+[01:03:08] Art Bell:  
+Yes.
+
+[01:03:08] Bill Sweet:  
+I call them scientific supremacists. The thing is, is that I think it worries people that it worries religious people that this gets out into evil areas. It worries the skeptics that it gets out into this wild thing that the world's going crazy. If people start believing this stuff, even if it's true, we're going to have people on the streets doing psychic stuff and mass consciousness and everything. We can't have that.
 
 [01:03:36] Art Bell:  
 Well, that person might have a point. I'd have to.

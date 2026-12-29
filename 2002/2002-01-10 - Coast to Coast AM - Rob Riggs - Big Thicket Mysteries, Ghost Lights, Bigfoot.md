@@ -62,10 +62,28 @@ Darn right. All right. The thicket. What do you mean by thicket? What is thicket
 No, there is a region. What a lot of people around the country don't realize is that the eastern, about the eastern quarter of Texas is heavily forested. It is the western extent of the southern mixed forest.
 
 [00:04:25] Art Bell:  
-Oh, there's no question about it. Yes. Eastern Texas, in general, is green and pretty lush. It's you know everybody's you know they think of Texas as sort of semi-arid, the desert, and a lot of Texas is like that, but not the eastern part. It's a whole different area. That's right.
+Oh, there's no question about it, folks.
+
+[00:04:28] Rob Riggs:  
+Yes.
+
+[00:04:29] Art Bell:  
+Eastern Texas, in general, is green and pretty lush. It's you know everybody's you know they think of Texas as sort of semi-arid, the desert,
+
+[00:04:40] Rob Riggs:  
+Right.
+
+[00:04:40] Art Bell:  
+and a lot of Texas is like that,
+
+[00:04:42] Rob Riggs:  
+Yes.
+
+[00:04:42] Art Bell:  
+but not the eastern part. It's a whole different area. That's right.
 
 [00:04:45] Rob Riggs:  
-It's basically like Louisiana, Mississippi, and the Deep South.
+Yes, it's basically like Louisiana, Mississippi, and the Deep South.
 
 [00:04:49] Art Bell:  
 Sure.
@@ -389,7 +407,13 @@ But the point is, Dr. Swan interviewed a couple of American Indian, Native Ameri
 Well, maybe they live in two dimensions.
 
 [00:28:22] Rob Riggs:  
-Right. Well, I would say that would be living in two worlds. Oh yeah. Would be what American Indian might call what we would say living in two dimensions.
+Right. Well, I would say that would be living in two worlds.
+
+[00:28:29] Art Bell:  
+Oh yes.
+
+[00:28:29] Rob Riggs:  
+Would be what American Indian might call what we would say living in two dimensions.
 
 [00:28:33] Art Bell:  
 Yes.
@@ -1301,7 +1325,19 @@ Well, I've got a feeling it's going to succeed because I think that long before 
 Yeah, we picked it up with a regular 35-millimeter camera.
 
 [01:18:45] Art Bell:  
-Right, but that was at a pretty high point of the manifestation. Correct. So, in other words, you might catch it earlier.
+Right, but that
+
+[01:18:47] Rob Riggs:  
+Uh-huh.
+
+[01:18:47] Art Bell:  
+was at a pretty high point of the manifestation.
+
+[01:18:49] Rob Riggs:  
+Correct.
+
+[01:18:50] Art Bell:  
+So, in other words, you might catch it earlier.
 
 [01:18:52] Rob Riggs:  
 Right.

@@ -2480,7 +2480,7 @@ I suspect we'll probably be seeing a little bit about it, and maybe they'll star
 Year or so. First-time caller line, you're on the air with Robert Dean. Good morning.
 
 [02:21:28] Caller 8:  
-Yes. Yes, good morning. First of all, I want to say it's an honor to speak with both of you.
+Yes, good morning. First of all, I want to say it's an honor to speak with both of you.
 
 [02:21:33] Art Bell:  
 Thank you.

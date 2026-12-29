@@ -1008,10 +1008,10 @@ All right, but let me follow up. Make it simple for the audience, as you just su
 Well, he's talking about like a false memory syndrome.
 
 [01:12:39] Art Bell:  
-That's well, that's exactly right, and it relates to what we're talking about. But that's
+That's well, that's exactly right, and it relates to what we're talking about.
 
-[01:12:44] Bruce Goldberg:  
-Very different because false memory, and that's like leading the witness in court. What I'm saying is that, for example, if you and I, since you're an electronic expert or aficionado, and I'm sure your listeners will relate to this, let's say you were doing a friction physics experiment,
+[01:12:43] Bruce Goldberg:  
+But that's- now that's very different because false memory, and that's like leading the witness in court. What I'm saying is that, for example, if you and I, since you're an electronic expert or aficionado, and I'm sure your listeners will relate to this, let's say you were doing a friction physics experiment,
 
 [01:12:57] Art Bell:  
 Okay?
@@ -1308,10 +1308,10 @@ For them, but not necessarily for me or anybody else who doesn't buy that routin
 David Koresh down at Mount Carmel. Did he create his own Armageddon?
 
 [01:39:35] Bruce Goldberg:  
-Yeah, well, basically he did. I mean, you know, he sort of like went out with flame, you know, I mean, but yeah, you create your own. I mean, so did Hitler, and so did, so did you know Florence Nightingale? I mean, create her positivity. You can do whatever you want. My point here is that what people assume is that you see the reason why television is used so much to brainwash people. It's a great, great brainwashing medium because people will buy whatever you put on television. If you put it on long enough, if you market it right, it'll sell. It doesn't matter what it is. The greatest inventions of society, the greatest technological improvements, every one of them was laughed at. People would say, "Get a horse," when the car was invented about a hundred thousand years ago. Right? The light bulb was everything was laughed at until all of a sudden, 20 years later, people say, "You know, I don't know how we lived without this device." And the point here is that to be the pioneer in the field, for example, you talk about all the metaphysical things. About 18 years ago, when I did progressions, when I would do TV interviews, right, 1980, producers would say, "Listen, doctor, you know your work is a little weird. We like you, but your work is a little weird. So you can talk about the regressions, but please don't don't deal with progressions. You know, it's a little bit too regressions are more difficult enough. I would say, fine. I would just ignore and talk about progressions, and people seem to like it at the same time. Now everybody wants to do progressions. Now that's why NBC called me last year for that. Everybody, why? Because it hasn't been done before. I mean, at least nobody, you know, my preface, future I was the first book ever written on progression therapy, and basically it so people it's something new, but it's also empowering. And interesting enough, although I don't think has the media's orientation to it, what the reason I like this field so much is not just because it's new and improved, but because it is empowering. It does give the average person out there. You don't have to be a
+Yeah, well, basically he did. I mean, you know, he sort of like went out with flame, you know, I mean, but yeah, you create your own. I mean, so did Hitler, and so did, so did you know Florence Nightingale? I mean, create her positivity. You can do whatever you want. My point here is that what people assume is that you see the reason why television is used so much to brainwash people. It's a great, great brainwashing medium because people will buy whatever you put on television. If you put it on long enough, if you market it right, it'll sell. It doesn't matter what it is. The greatest inventions of society, the greatest technological improvements, every one of them was laughed at. People would say, "Get a horse," when the car was invented about a hundred thousand years ago. Right? The light bulb was everything was laughed at until all of a sudden, 20 years later, people say, "You know, I don't know how we lived without this device." And the point here is that to be the pioneer in the field, for example, you talk about all the metaphysical things. About 18 years ago, when I did progressions, when I would do TV interviews, right, 1980, producers would say, "Listen, doctor, you know your work is a little weird. We like you, but your work is a little weird. So you can talk about the regressions, but please don't don't deal with progressions. You know, it's a little bit too regressions are more difficult enough. I would say, fine. I would just ignore and talk about progressions, and people seem to like it at the same time. Now everybody wants to do progressions. Now that's why NBC called me last year for that. Everybody, why? Because it hasn't been done before. I mean, at least nobody, you know, my preface, future I was the first book ever written on progression therapy, and basically it so people it's something new, but it's also empowering. And interesting enough, although I don't think has the media's orientation to it, what the reason I like this field so much is not just because it's new and improved, but because it is empowering. It does give the average person out there. You don't have to be a celebrity. You know, you can be an average person out there.
 
-[01:41:15] Art Bell:  
-Hold it. If there are any number of possible parallel universes, then when you progress somebody, an individual, you are reading but that individual universe, are you not, or are you reading something that will be collectively true?
+[01:41:14] Art Bell:  
+All right, all right, Doctor, hold it. If there are any number of possible parallel universes, then when you progress somebody, an individual, you are reading but that individual universe, are you not, or are you reading something that will be collectively true?
 
 [01:41:27] Bruce Goldberg:  
 No, it's individual because, for example, I give a good example. Let me give you a great case. It's the case of a woman I did years ago when I was in Baltimore. She was a working for a public relations firm as a secretary. She was sexually harassed by a boss and gave in to him because she needed the job. She looked like Adrian from Rocky One, you know, mousey looking and although, you know, so she had weight problems. She was smoking. She had everything in the world. Now, as it turns out, she goes into the future of this life by about four or five years. She sees herself buying into a radio station in Florida, looking differently, having a completely empowered life, and she goes, Doctor, this is about the greatest vanity trip I've ever had. Or what's going to happen? I said, look, it's a reality. Let's check it out. So as it turns out, I don't hear from her. Six months later, she leaves. She doesn't call me back. Her number is disconnected. I hear from her a year and a half later. She says, I want to come. I'm moved to Florida. I want to come home for Thanksgiving, and I'd like to see you and just talk to you and update you on my life. And I said, fine. She comes into my office. She looks totally different. She looks like a model now. She's a beautiful woman. She lost weight. She stopped smoking. She quit her job. She did buy into a radio station. She ran her own public relations firm. Everything she told me, or just about everything I can think of that was verifiable in her progressions, all came true.
@@ -1323,10 +1323,10 @@ All right. Well, then maybe in Gordon-Michael Scallion's world, California does 
 And people who follow him. This is the problem I have. And people are
 
 [01:42:45] Art Bell:  
-Those people follow them; they fall into. They can
+All those people follow him, they fall in too.
 
 [01:42:47] Bruce Goldberg:  
-Just like the Poseidon Adventure. When they follow the doctor, they wound up drowned, you know.
+They can- Just like the Poseidon Adventure. When they follow the doctor, they wound up drowned, you know.
 
 [01:42:50] Art Bell:  
 All right. East of the Rockies. You're on the air with Doctor Bruce Goldberg. Hi.
@@ -1535,10 +1535,10 @@ Actually, it's a very good question because everybody chooses their own positivi
 That's absolutely incredible.
 
 [01:50:52] Bruce Goldberg:  
-Because if you're empowered, you won't choose to be a child who's sexually abused. You'll choose to be a child who grows up in somewhat of a Donna Reed lifestyle, you know, and not what goes on today, where something like the predictions are 25% of women under 18 have been sexually molested. Which you know, I have a problem with those figures, but it's a lot, and it's way too
+Because if you're empowered, you won't choose to be a child who's sexually abused. You'll choose to be a child who grows up in somewhat of a Donna Reed lifestyle, you know, and not what goes on today, where something like the predictions are 25% of women under 18 have been sexually molested. Which you know, I have a problem with those figures, but it's a lot, and it's way too much.
 
 [01:51:09] Art Bell:  
-Much. So, the ones that have brought it on themselves,
+So, the ones that have brought it on themselves,
 
 [01:51:14] Bruce Goldberg:  
 Right? Just as people who are dying a car crash or a plane crash or a military operation or dying by some just maniac on the road.

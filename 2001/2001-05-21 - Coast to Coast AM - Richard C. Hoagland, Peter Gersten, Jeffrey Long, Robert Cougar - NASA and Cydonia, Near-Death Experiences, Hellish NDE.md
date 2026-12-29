@@ -1127,7 +1127,13 @@ All right, Doctor. Most NDEs involve a cessation of vital signs to some degree o
 Cougar knows what it's like to die. He's had this was his third near-death experience, and this had the flavor of all his prior two experiences, actually in the initial feb- and I went through all these questions of course with him too. In his initial febrile episode, he had as a child, you know, he was 105 degrees. Fever is life threatening, and yet he really didn't. He hallucinated, but didn't really go on to basically have cessation of vital signs. At this point, he was sick enough that he was clearly not only unconscious but in a completely different realm. So this was of the flavor and of consistency with his prior two near-death experiences.
 
 [01:23:52] Art Bell:  
-So once again, Cougar, you had a temperature probably right up there around 105 or worse equivalent, life threatening. You were on a you said you're a very narrow bridge.
+So once again, Cougar, you had a temperature probably right up there around 105 or worse.
+
+[01:23:58] Robert Cougar:  
+Yeah.
+
+[01:23:58] Art Bell:  
+Equivalent, life threatening. You were on a - you said you're a very narrow bridge.
 
 [01:24:05] Robert Cougar:  
 Yes.
@@ -1241,7 +1247,13 @@ Floating through space and reaching the Earth. We were glad to be here. We had u
 In other words, if I just heard you correctly, we were not created as God has said the earth and human beings were created, but rather we came from other galaxies as sort of drifting spores that found their new home here on Earth.
 
 [01:34:11] Robert Cougar:  
-Right. Yeah. To exploit this place.
+Right.
+
+[01:34:12] Art Bell:  
+Yikes.
+
+[01:34:12] Robert Cougar:  
+To exploit this place.
 
 [01:34:14] Art Bell:  
 To exploit it.
@@ -2503,13 +2515,19 @@ In other words, this man would be predisposed to see grandmother and grandfather
 It's possible, but remember that they knew what he would be predisposed to see.
 
 [03:04:08] Art Bell:  
-Absolutely. Yeah.
+Absolutely.
 
 [03:04:09] Caller 14 (Kathy):  
-Okay. As long as I know that you know that, that's okay.
+Yeah, okay. As long as I know that you know that, that's okay.
 
 [03:04:11] Art Bell:  
-Oh, sure. Okay. Sure.
+Oh, sure.
+
+[03:04:12] Caller 14 (Kathy):  
+Okay.
+
+[03:04:13] Art Bell:  
+Sure.
 
 [03:04:13] Caller 14 (Kathy):  
 And anyway, none of the other stuff seemed to be predisposed to anything? I thought it was interesting the way they were trying to deceive him. That part was interesting to me. Okay, second, I have a ghost on video.
@@ -2589,8 +2607,14 @@ And yeah, it was really interesting. The driver of the tombstones who drew the a
 [03:08:37] Art Bell:  
 Yeah, he's he was pretty much right on. I mean, that's as good a theory as anybody's. Everything is a microcosm of everything else, but it's all related.
 
-[03:08:47] Caller 15 (Bobby):  
-Right. Oh yeah, of course.
+[03:08:46] Caller 15 (Bobby):  
+Mm.
+
+[03:08:47] Art Bell:  
+Right?
+
+[03:08:48] Caller 15 (Bobby):  
+Oh yes, of course.
 
 [03:08:50] Art Bell:  
 Okay, thank you. Yeah, in other words, when you look at the atom, and you look at the way electrons move, and you consider the way the sun and the planets move, and everything around that moves bigger and bigger or smaller and smaller, depending on the direction you want to go, then it might all make sense. There might be a commonality there. Sure. First-time caller line, you're on the air. Hello.
@@ -2680,7 +2704,13 @@ West of the Rockies, you're on the air. Hello.
 Well, hello, Art. I finally got through. This is wonderful. This is Dr. Patricia McGill.
 
 [03:16:20] Art Bell:  
-Hi. Hi. How are you doing?
+Hi.
+
+[03:16:21] Caller 17 (Patricia McGill):  
+Hi.
+
+[03:16:21] Art Bell:  
+How are you doing?
 
 [03:16:22] Caller 17 (Patricia McGill):  
 I'm doing great. You know, I've been on your show six times with our Jeff Long.

@@ -425,10 +425,10 @@ Well, you were having a much harder time of it than I was because I, of course, 
 Because you had history with Bo and Peep.
 
 [00:54:06] Brad Steiger:  
-I was. I was an expert. I was an authority. Yes.
+I was. I was an expert. I was an authority.
 
-[00:54:10] Art Bell:  
-Yes. Yes.
+[00:54:08] Art Bell:  
+Yes. Yes. Yes.
 
 [00:54:11] Brad Steiger:  
 Now, what happened?
@@ -936,7 +936,13 @@ It's not the one I thought that was given to me by someone else, and it was thei
 So this was the first time you've seen this.
 
 [01:31:44] Brad Steiger:  
-Yes. Yes.
+Yes.
+
+[01:31:44] Art Bell:  
+Mm-hmm.
+
+[01:31:45] Brad Steiger:  
+Yes.
 
 [01:31:45] Art Bell:  
 First time for me too.

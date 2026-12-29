@@ -843,7 +843,13 @@ Doctor Taylor, do you think that you have a genetic predisposition to this that 
 No, no. I think maybe I'm the kind of I'm the person that when Bigfoot or the monster is running at you, I'm the person that doesn't put the camera down. So that may be a defect, all right, rather than a bonus.
 
 [01:12:04] Art Bell:  
-Well, that is it. No, it is a defect. It's definitely a defect. Anybody who would stand there and not put the camera down as Bigfoot charge deserves every NDE and even permanent thing they get.
+Well, that is it. No, it is a defect. It's definitely a defect.
+
+[01:12:08] Albert Taylor:  
+Yeah, yeah.
+
+[01:12:09] Art Bell:  
+Anybody who would stand there and not put the camera down as Bigfoot charge deserves every NDE and even permanent thing they get.
 
 [01:12:18] Albert Taylor:  
 I'm so curious. I want to know for myself. I don't. It's not about me teaching anybody or preaching or any of those things. I you know this is it was happening to me and I was either going crazy or I had to find some kind of rational answer to what was happening and I had no idea it was going to touch on something that had to do with you know the eternity the existence of a soul and in and an environment where souls you know live or go back to. I had no idea that I was thinking. I was taught about heaven and hell and purgatory and those type of things.

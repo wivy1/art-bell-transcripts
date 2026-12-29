@@ -599,7 +599,13 @@ You just said something that I'm forced to ask about. Can't let it go by. You sa
 Yes.
 
 [00:56:54] Art Bell:  
-It was undefeatable. Correct. So that no matter what we did, if we were faced with incoming SS-18s, there would be no way to stop them.
+It was undefeatable.
+
+[00:56:56] Edward A. Dames:  
+Correct.
+
+[00:56:56] Art Bell:  
+So that no matter what we did, if we were faced with incoming SS-18s, there would be no way to stop them.
 
 [00:57:04] Edward A. Dames:  
 Correct.
@@ -1595,7 +1601,13 @@ Selling DVDs and videotapes and stuff like this, and the remote viewing courses 
 That's correct. That's my business.
 
 [02:13:34] Art Bell:  
-So you are out to make a buck. That's right. Well, okay, there's nothing wrong with that.
+So you are out to make a buck.
+
+[02:13:35] Edward A. Dames:  
+That's right.
+
+[02:13:36] Art Bell:  
+Well, okay, there's nothing wrong with that.
 
 [02:13:38] Edward A. Dames:  
 That's right, and I enjoy my, I love my work. I totally love it. As long as I'm alive, I probably will love it.
@@ -1796,7 +1808,19 @@ This is Randy in Olympia. Hello. Talked to you a few times on 75 meters.
 Yes.
 
 [02:23:14] Caller 12 (Randy):  
-The weakest one of the bunch. You're always telling me to put more fire to the wire. Yes. Anyway, yeah, Ed, how are you doing this evening? Probably better than you. I'm back in Polynesia. There you go. Well, I have a question that I'm that I'd like to ask you, and you've indicated that after quote unquote the dust settles, that an alien well race will be around.
+The weakest one of the bunch. You're always telling me to put more fire to the wire.
+
+[02:23:20] Art Bell:  
+Yes.
+
+[02:23:20] Caller 12 (Randy):  
+Anyway, yeah, Ed, how are you doing this evening?
+
+[02:23:25] Edward A. Dames:  
+Probably better than you. I'm back in Polynesia.
+
+[02:23:28] Caller 12 (Randy):  
+There you go. Well, I have a question that I'm that I'd like to ask you, and you've indicated that after quote unquote the dust settles, that an alien well race will be around.
 
 [02:23:42] Edward A. Dames:  
 Another race.

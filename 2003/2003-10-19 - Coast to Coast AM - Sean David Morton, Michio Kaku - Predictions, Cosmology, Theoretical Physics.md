@@ -56,10 +56,16 @@ Well, I've- it's actually not so much about him as it is about I think what's ab
 No, hold on here, hold on, wait, slow up. It says right here, a personal U.S. intelligence source has confirmed to me, you're writing, that Osama bin Laden is dead.
 
 [00:07:34] Sean David Morton:  
-Right. All right. Then let me tell you about that. I made the prediction on your program in December of 2001, where I said that I felt that bin Laden would be killed between January 25th and February 5th of 2002.
+Right. All right. Then let me tell you about that. I made the prediction on your program in December of 2001, where I said that I felt that bin Laden would be killed between January 25th and February 5th
 
-[00:07:50] Art Bell:  
-Yes. Yes.
+[00:07:47] Art Bell:  
+Yes.
+
+[00:07:47] Sean David Morton:  
+Of 2002.
+
+[00:07:49] Art Bell:  
+Yes.
 
 [00:07:51] Sean David Morton:  
 A very highly placed intelligence source, a man who works for the National Security Agency, who is best friends with George Tenet, who is an advisor to the president. I had a conversation with on August 20th and asked him specifically about Osama bin Laden, and he said, "Well, your prediction was about between the 25th and the 5th of February," and I said, "Yes," and he said, "Well, that would be exactly right." Because his exact statement was, is that we tracked bin Laden moving from one location to another. He was either spotted by satellite or by a remote-controlled spy aircraft. The caravan of people that was moving along actually was then hit by a missile. They, in the process of cleaning up after this particular missile strike, they had body parts, they had blood samples, they did various DNA samples, and actually found Osama's blood there. And his exact words to me were that bin Laden had been hit with shrapnel, that he then went into the city of Khost to try to get treatment because the wounds that he was suffering became infected. He said that that was when they almost caught him. Was actually in the city of Khost. That the this is when he escaped in a rather odd way. There was a safe house that he was in and had a series of tunnels that actually ran underneath it. And you know we missed him by not a lot. And his statement was that Osama bin Laden has been dead. That he lived approximately eight weeks to the best of their knowledge after the missile attack on February 5th, which means it puts his death at somewhere in late April to May.

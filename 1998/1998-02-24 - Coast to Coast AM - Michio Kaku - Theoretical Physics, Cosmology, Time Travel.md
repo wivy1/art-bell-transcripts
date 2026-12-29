@@ -1070,7 +1070,13 @@ Well, it's possible. However, I don't think the probability is very large becaus
 That's right.
 
 [01:21:17] Michio Kaku:  
-Have them the size of subatomic particles. That's right. Hawking fame's contribution. In fact, that's what he famous for within the cosmological community is the fact that black holes radiate. They slowly decay away and they get smaller and smaller and smaller. And they could be much smaller than a planet. They could be smaller than a marble.
+Have them the size of subatomic particles.
+
+[01:21:19] Art Bell:  
+That's right.
+
+[01:21:19] Michio Kaku:  
+That's Hawking's famous contribution. In fact, that's what he's famous for within the cosmological community is the fact that black holes radiate. They slowly decay away and they get smaller and smaller and smaller. And they could be much smaller than a planet. They could be smaller than a marble.
 
 [01:21:34] Art Bell:  
 Well, at the bottom of many myths lies some kernel of truth. And there are said to be areas on the Earth, oh the Bermuda Triangle and many others, where unusual conditions exist that exhibit magnetic anomaly and other anomalies where things are said to have occurred, things disappeared that have never come back, things that have appeared that shouldn't have appeared, that sort of thing. Areas of the earth where these little doors might come and go.

@@ -206,7 +206,13 @@ Yeah, exactly.
 Anyway, you think that he will have health problems and not finish out his term?
 
 [00:13:38] Sean David Morton:  
-Yes. Well, actually, when you talk about health, you're also talking about political health, along with physical health, which I think is you're about to see right now. Now, first off, is his trip to China is going to be a complete disaster? The only reason that he's going to China in the first place is there are some pretty major money transactions that are going to happen while he's over there. He's also going to try to beg the Chinese to not devalue their own currency because the Chinese are quite literally perched on the brink of being able to take over virtually the entire Asian economy, or send it into a further tailspin because we're trying to dump so much money into Japan's economy, which will not work. By the way, no matter how much money we pour into Japan, it's not getting to where it needs to go. Japan is going to default. It is going to collapse. It was one of my major predictions all the way back in 1994 when I actually toured Japan and told them that Japan was going to fall into a sea of economic problems and economic chaos.
+Yes. Well, actually, when you talk about health, you're also talking about political health, along with physical health, which I think is you're about to see right now. Now, first off, is his trip to China is going to be a complete disaster? The only reason that he's going to China in the first place is there are some pretty major money transactions that are going to happen while he's over there. He's also going to try to beg the Chinese to not devalue their own currency because the Chinese are quite literally perched on the brink of being able to take over virtually the entire Asian economy.
+
+[00:14:12] Art Bell:  
+That's correct.
+
+[00:14:12] Sean David Morton:  
+Or, or send it into a further tailspin because we're trying to dump so much money into Japan's economy, which will not work. By the way, no matter how much money we pour into Japan, it's not getting to where it needs to go. Japan is going to default. It is going to collapse. It was one of my major predictions all the way back in 1994 when I actually toured Japan and told them that Japan was going to fall into a sea of economic problems and economic chaos.
 
 [00:14:39] Art Bell:  
 When you told the Japanese that, how did they react?

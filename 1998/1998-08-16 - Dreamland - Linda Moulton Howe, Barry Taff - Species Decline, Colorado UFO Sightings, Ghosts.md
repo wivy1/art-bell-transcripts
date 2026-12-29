@@ -1007,7 +1007,13 @@ And my name is Bill. I live outside of Cleveland, Ohio, in Willowick on the lake
 Yes, sir.
 
 [01:45:31] Caller 2 (Bill):  
-I was going to have a question for Dr. Taff, but just may I support some comment you were just talking about life after death, if I may? I had, you know, I guess, the experience of witnessing my mother passing on, who she'd been on life support for an undue amount of time, while the courts were still trying to settle out when a person was legally dead. Yes. But when they turned the machine off, I just had to share this with you. I was thinking about as you're talking. Her body stopped breathing. Oh, I'd say it's hard to imagine a moment like that. You can't gauge time, but I would guess at least a minute. And I kept watching the scope that had been measuring all the electrical impulses through her body, and I watched the wave get narrower and narrower and narrower. And then it just dawned on me. I thought she probably taught me the greatest lesson she'd ever taught me throughout my whole experience with her was, yes, there was an energy that went somewhere. You know, as Doctor Taff said, it can't change state, but it went somewhere.
+I was going to have a question for Dr. Taff, but just may I support some comment you were just talking about life after death, if I may? I had, you know, I guess, the experience of witnessing my mother passing on, who she'd been on life support for an undue amount of time, while the courts were still trying to settle out when a person was legally dead.
+
+[01:45:51] Art Bell:  
+Yes.
+
+[01:45:52] Caller 2 (Bill):  
+But when they turned the machine off, I just had to share this with you. I was thinking about as you're talking. Her body stopped breathing. Oh, I'd say it's hard to imagine a moment like that. You can't gauge time, but I would guess at least a minute. And I kept watching the scope that had been measuring all the electrical impulses through her body, and I watched the wave get narrower and narrower and narrower. And then it just dawned on me. I thought she probably taught me the greatest lesson she'd ever taught me throughout my whole experience with her was, yes, there was an energy that went somewhere. You know, as Doctor Taff said, it can't change state, but it went somewhere.
 
 [01:46:31] Art Bell:  
 It went somewhere, yes.
@@ -1430,7 +1436,13 @@ Right, it's currently available for immediate download off the internet, and the
 Right, we've got that linked up now.
 
 [02:37:20] Barry Taff:  
-Right, and you can go to your site and go directly to Netbooks, and you can download the book instead of for $24, for $9.95, and it's got the photographs and the captioning, and it's got you know 15 chapters and introduction and it covers many of the cases we've talked of today in much greater depth and then the other case in fact there's a lengthy discussion of the entity case far beyond what was originally published. Really? The original article and updated it with a preface and an afterword and about what happened to the woman afterward, what all the rumors and speculation about who she was and everything and why the movie didn't accurately reflect the book and how the book didn't accurately reflect the reality and so this it's a much broader view of the case and gives a different perspective than has been really looked at before.
+Right, and you can go to your site and go directly to Netbooks, and you can download the book instead of for $24, for $9.95, and it's got the photographs and the captioning, and it's got you know 15 chapters and introduction and it covers many of the cases we've talked of today in much greater depth and then the other case in fact there's a lengthy discussion of the entity case far beyond what was originally published. I-
+
+[02:37:25] Art Bell:  
+Really?
+
+[02:37:25] Barry Taff:  
+The original article and updated it with a preface and an afterword and about what happened to the woman afterward, what all the rumors and speculation about who she was and everything and why the movie didn't accurately reflect the book and how the book didn't accurately reflect the reality and so this it's a much broader view of the case and gives a different perspective than has been really looked at before.
 
 [02:38:10] Art Bell:  
 All right, your background has been mainly in paranormal phenomena. What made you begin to examine the whole alien question all of a sudden?
@@ -1580,13 +1592,25 @@ Well, you start with the greatest simplicity first. You might try simple Polaroi
 Well, it's a new Sony camcorder that now they're claiming can see through clothing,
 
 [02:44:17] Barry Taff:  
-Which actually it can, by the way. It can. Yeah, it's well. Basically, you're in the I think the 7 to 10 micron region, and that can see thermal emission through clothes. Yeah. So it's not like being Superman, but it's getting there.
+Which actually it can, by the way.
+
+[02:44:19] Art Bell:  
+It can?
+
+[02:44:20] Barry Taff:  
+Yeah, it's well. Basically, you're in the I think the 7 to 10 micron region, and that can see thermal emission through clothes. Yeah. So it's not like being Superman, but it's getting there.
 
 [02:44:31] Art Bell:  
 Well, CNN did a story on it. We're diverting here. CNN did a story on it last week, which said they tried under the brightest lights they could find, and they couldn't see through clothes. Nevertheless, Sony has announced they will ship no more of these cameras to the U.S., which is causing a run on the existing stock.
 
 [02:44:51] Barry Taff:  
-Well, also the whole thing is you shouldn't shoot in light at all. You shoot in dim light or no light. That's when you get the best resolution. So they went in the wrong direction, but if they answer the caller's question, there are methods you could get an image intensifier, which they call a night, you know, night vision, which certainly would probably help enhance the optical image. Oh yes. That's presupposing, of course, that this phenomena emits, you know, very low energy photons, either in the infrared or the visible spectrum. Maybe also get if you get ultraviolet lenses, you might try to shoot in that region with still film. You may have some success.
+Well, also the whole thing is you shouldn't shoot in light at all. You shoot in dim light or no light. That's when you get the best resolution. So they went in the wrong direction, but if they answer the caller's question, there are methods you could get an image intensifier, which they call a night, you know, night vision, which certainly would probably help enhance the optical image.
+
+[02:45:12] Art Bell:  
+Oh yes.
+
+[02:45:12] Barry Taff:  
+That's presupposing, of course, that this phenomena emits, you know, very low energy photons, either in the infrared or the visible spectrum. Maybe also get if you get ultraviolet lenses, you might try to shoot in that region with still film. You may have some success.
 
 [02:45:28] Art Bell:  
 Hey, caller.

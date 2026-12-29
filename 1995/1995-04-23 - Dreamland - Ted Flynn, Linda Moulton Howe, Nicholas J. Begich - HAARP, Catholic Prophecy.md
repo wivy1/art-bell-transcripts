@@ -436,18 +436,18 @@ Absolutely. You know, the thing, you know, I'm actually in finance and marketing
 It was my wife's magazine. It's called Signs of the Times, and the thing that struck us most was to see the similarities of these messages, to see that this material, Waco, Texas, the thing that I guess that cult leader was just stabbed to death, as we just heard,
 
 [00:43:27] Art Bell:  
-The sarin gas attacks. I mean, we could
+The sarin gas attacks. I mean, we could go on and on.
 
 [00:43:29] Ted Flynn:  
-Go on and on and on and on. This material that these people have been speaking about, which we call the Catholic prophets, and by the way, they're in the major religions. They're people who all throughout the world saying much of the same thing. That this material is tomorrow night's news. It's next month's news. It's next year's news, and it's going to be news in five years, in three, four, five years. We're going to have famine. We're going to have more race wars. We are going to have a crash that is on an economic crash that is going to be huge.
+It goes on and on and on. This material that these people have been speaking about, which we call the Catholic prophets, and by the way, they're in the major religions. They're people who all throughout the world saying much of the same thing. That this material is tomorrow night's news. It's next month's news. It's next year's news, and it's going to be news in five years, in three, four, five years. We're going to have famine. We're going to have more race wars. We are going to have a crash that is on an economic crash that is going to be huge.
 
 The entire world is tied into you know each other right now, during the what was it, 1987, October '87, where the traders in New York were watching their screens of what was happening on the Nikkei and Hang Seng, and they were looking at the London Exchange. They were all around the world because our economies are all tied into each other. The major automotive companies.
 
 [00:44:36] Art Bell:  
-Ted, let me interrupt with an example that'll really underscore this. John Major, in England, in Britain, about less than a month ago, said that the world is so intertwined with computers and satellites now economically that no nation state will be able to stand by itself. And he said, $1 trillion can change hands overnight, and that events are occurring at such a rapid pace economically that the entire world's fate is tied together. So that has already occurred. The setup for what you're talking about is already in place. The
+Ted, let me interrupt with an example that'll really underscore this. John Major, in England, in Britain, about less than a month ago, said that the world is so intertwined with computers and satellites now economically that no nation state will be able to stand by itself. And he said, $1 trillion can change hands overnight, and that events are occurring at such a rapid pace economically that the entire world's fate is tied together. So that has already occurred. The setup for what you're talking about is already in place.
 
 [00:45:20] Ted Flynn:  
-Stage is totally set.
+The stage is totally set.
 
 [00:45:23] Art Bell:  
 Yeah,

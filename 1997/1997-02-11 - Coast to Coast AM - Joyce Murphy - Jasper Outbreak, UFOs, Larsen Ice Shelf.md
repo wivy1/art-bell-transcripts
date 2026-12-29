@@ -2489,7 +2489,13 @@ Yeah, I agree. Thank you for your show.
 Thank you for your call, and thank you for the explanation of that otherwise unpronounceable word. It is an inflammation that has something to do with the brain. So I'm sure she is exactly correct. A lot of strange things occurring out there right now. East of the Rockies, you're on the air. Hi.
 
 [02:08:04] Caller 26:  
-Oh, Art. Hi. Oh, I thought I'd get another screener first.
+Oh, Art.
+
+[02:08:05] Art Bell:  
+Hi.
+
+[02:08:05] Caller 26:  
+Oh, I thought I'd get another screener first.
 
 [02:08:12] Art Bell:  
 I don't have a screener, sir. We don't screen calls.

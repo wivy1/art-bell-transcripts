@@ -203,7 +203,19 @@ You wouldn't. You wouldn't contact it.
 The average human, 99% of humans, are not ready.
 
 [00:25:58] Art Bell:  
-Uh-huh. I appreciate the call, sir. Thank you. Probably a Brookings boy. East of the Rockies, you're on the air. Hello. Hello. Hello. Turn your radio off, please. All right. That's good. Now you're on the air.
+Uh-huh. I appreciate the call, sir. Thank you. Probably a Brookings boy. East of the Rockies, you're on the air. Hello.
+
+[00:26:08] Caller 5 (Aaron):  
+Hello.
+
+[00:26:09] Art Bell:  
+Hello. Turn your radio off, please.
+
+[00:26:14] Caller 5 (Aaron):  
+All right.
+
+[00:26:15] Art Bell:  
+Ah, that's good. Now you're on the air.
 
 [00:26:18] Caller 5 (Aaron):  
 Hello, Art.
@@ -395,13 +407,19 @@ Make it out all is God's fault.
 You know, tricking, making all the problems happen to Job.
 
 [00:34:12] Art Bell:  
-So, in other words, people out there, as it is, when something really goes wrong, they, you know how they are. They say they get angry for a while with God, like if somebody close passes away or that sort of thing. Yeah. How can there be a God? How would God do this and all the rest of it. You like that, right?
+So, in other words, people out there, as it is, when something really goes wrong, they, you know how they are. They say they get angry for a while with God, like if somebody close passes away or that sort of thing.
 
-[00:34:32] Caller 8:  
-All right,
+[00:34:27] Caller 8:  
+Yeah.
 
-[00:34:33] Art Bell:  
-Mister Devil would be. Thank you. There is a definite study that should be done about the fervored, and I use that word advisedly, fervored response to this question. First-time caller, you're on the air. Hello.
+[00:34:27] Art Bell:  
+How can there be a God? How would God do this and all the rest of it. You mean like that?
+
+[00:34:31] Caller 8:  
+Right.
+
+[00:34:32] Art Bell:  
+Uh-huh. All right, Mister Devil would be. Thank you. There is a definite study that should be done about the fervored, and I use that word advisedly, fervored response to this question. First-time caller, you're on the air. Hello.
 
 [00:34:55] Caller 9 (Ben):  
 Hi, Art. This is Ben from Ohio.
@@ -881,7 +899,13 @@ You're not recommending, actually, that we.
 No, no, no, no, no. You know, this is when you're you know how this is, or when you allow your mind to think about how things can be. We don't know everything.
 
 [01:03:18] Art Bell:  
-We're going to get it one way or the other. If we have to have it, we're going to get it. If it means going to a war to get it, we would go to a war to get it. That's what the country runs on. Without it, stop. So, it's really interesting what we're doing now. Let me take a giant leap and see what you have to say. Okay. I am barraged. I am beseeched by people with machines and plans and ideas to, you know, to have this or that scheme or machine to produce energy, virtual, they say, free energy or very near free energy or over unity. There are ten million claims. I've been waiting years and years and years to even see a toy that would demonstrate it. I have not yet seen one. Have you?
+We're going to get it one way or the other. If we have to have it, we're going to get it. If it means going to a war to get it, we would go to a war to get it. That's what the country runs on. Without it, stop. So, it's really interesting what we're doing now. Let me take a giant leap and see what you have to say.
+
+[01:03:34] Mark McLaughlin:  
+Okay.
+
+[01:03:35] Art Bell:  
+I am barraged. I am beseeched by people with machines and plans and ideas to, you know, to have this or that scheme or machine to produce energy, virtual, they say, free energy or very near free energy or over unity. There are ten million claims. I've been waiting years and years and years to even see a toy that would demonstrate it. I have not yet seen one. Have you?
 
 [01:04:09] Mark McLaughlin:  
 No.
@@ -926,13 +950,25 @@ Well, what it is, he takes hydrogen, which is probably the most simple atom kind
 Of course, yes, yes.
 
 [01:06:25] Mark McLaughlin:  
-And so I don't know. It's kind of like kind of slipped off the radar in the last, I would say, half a year. So I couldn't tell you exactly what's going on, but it did raise a lot of excitement. But I think
+And so I don't know. It's kind of like kind of slipped off the radar in the last, I would say, half a year. So I couldn't tell you exactly what's going on, but it did raise a lot of excitement. But I think that-
 
 [01:06:38] Art Bell:  
-That well, yeah, but see, that qualifies with a whole lot of other stories, similar stories that I've heard. Very exciting. Kind of slipped off the map. Haven't heard about it lately.
+Okay, well, yeah, but see, that qualifies with a whole lot of
 
-[01:06:48] Mark McLaughlin:  
-Now that's right.
+[01:06:42] Mark McLaughlin:  
+That's right.
+
+[01:06:42] Art Bell:  
+other stories,
+
+[01:06:43] Mark McLaughlin:  
+That's right.
+
+[01:06:43] Art Bell:  
+similar stories that I've heard. Very exciting. Kind of slipped off the map. Haven't heard about it lately. Now-
+
+[01:06:49] Mark McLaughlin:  
+That's right.
 
 [01:06:50] Art Bell:  
 Okay, so now there's a million people out there who say, "Of course, it slipped off the map." Their attitude is the big oil companies, in some way, squished, broke, bought, otherwise acquired, stopped.
@@ -1634,13 +1670,19 @@ You know that's a good thing too. I know it's not money, but it's still a good t
 Do you know any of the technical aspects? Are they using lead-acid batteries?
 
 [01:38:10] Mark McLaughlin:  
-No, no, no, I don't.
+No.
+
+[01:38:11] Art Bell:  
+No? Okay.
+
+[01:38:11] Mark McLaughlin:  
+No, I don't.
 
 [01:38:12] Art Bell:  
-You don't
+You don't.
 
 [01:38:12] Mark McLaughlin:  
-See the one thing about my job is I'm going to have a broad. I can paint a broad stroke, but when we get into specifics, and I mean, I wrote the book, the Turning the Corner Energy book, and it's. I mean, I know pretty much what's in here, but I didn't go into the specifics about each and individual thing because I. You can't get too bogged down.
+See, the one thing about my job is I'm going to have a broad- I can paint a broad stroke, but when we get into specifics, and I mean, I wrote the book, the Turning the Corner Energy book, and it's. I mean, I know pretty much what's in here, but I didn't go into the specifics about each and individual thing because I. You can't get too bogged down.
 
 [01:38:35] Art Bell:  
 Well, but that is one really important point. Battery batteries will take, generally, x number of charge cycles.
@@ -2423,13 +2465,43 @@ I know but I mean, where did the energy come from to compress the air?
 Well, obviously from whatever power source powered the gas station, I guess.
 
 [02:20:24] Art Bell:  
-In other words, electricity or
+In other words, foss- fossil fuel.
+
+[02:20:24] Caller 17 (Vince):  
+Electricity or
+
+[02:20:25] Art Bell:  
+Yeah.
 
 [02:20:26] Caller 17 (Vince):  
-Natural gas or something. Okay.
+natural gas or something.
+
+[02:20:27] Art Bell:  
+Okay.
+
+[02:20:28] Caller 17 (Vince):  
+Mm-hmm.
 
 [02:20:29] Art Bell:  
-Well, okay. It's funny how all roads lead to Rome, don't they? All roads lead to well, no, actually, they lead to Saudi Arabia. Well, yeah, there you go. There you go. So I'm not, you know, I'm sure that that did run, but it required, you know, a power source to compress the air. But again, maybe it's a good idea. I haven't heard any more about it. When was that? East of the Rockies? I don't know. It was fairly recently. East of the Rockies. You're on the air with Mark McLaughlin. Hello, hello.
+Well, okay.
+
+[02:20:30] Mark McLaughlin:  
+It's funny how all roads lead to Rome, don't they?
+
+[02:20:32] Art Bell:  
+All roads lead to- well, no, actually-
+
+[02:20:35] Mark McLaughlin:  
+Fossil fuels.
+
+[02:20:36] Art Bell:  
+They lead to Saudi Arabia.
+
+[02:20:38] Mark McLaughlin:  
+Right, yeah, there you go. There you go.
+
+[02:20:41] Art Bell:  
+So I'm not, you know, I'm sure that that did run, but it required, you know, a power source to compress the air. But again, maybe it's a good idea. I haven't heard any more about it. When was that? East of the Rockies? I don't know. It was fairly recently. East of the Rockies. You're on the air with Mark McLaughlin. Hello, hello.
 
 [02:20:57] Caller 18:  
 Am I on?

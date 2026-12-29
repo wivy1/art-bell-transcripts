@@ -136,13 +136,13 @@ You really don't know what you're going to have when you get there.
 Yeah, that certainly would be true. Almost anybody would attempt to rescue a child. I really should have asked them why they didn't venture into the woods, but anyway.
 
 [00:09:08] Caller 2 (Dan):  
-Yeah.
+Yeah, that's not why you called, right?
 
-[00:09:08] Art Bell:  
-That's not why you called, right?
+[00:09:10] Art Bell:  
+Yes.
 
-[00:09:10] Caller 2 (Dan):  
-Yes. Okay, my story. I was an army brat. My father was in the Canadian Forces, and when I was around 10 years old, it was the mid 1950s. We were stationed in Western Command near out in Alberta, Canada, and it was a desolate posting. The old story of the prairies, where you can watch your dog run away for five days.
+[00:09:11] Caller 2 (Dan):  
+Okay, my story. I was an army brat. My father was in the Canadian Forces, and when I was around 10 years old, it was the mid 1950s. We were stationed in Western Command near out in Alberta, Canada, and it was a desolate posting. The old story of the prairies, where you can watch your dog run away for five days.
 
 [00:09:35] Art Bell:  
 Yes.
@@ -1186,10 +1186,16 @@ Oh my God!
 And then we're gone.
 
 [01:06:15] Art Bell:  
-Yeah, and she would have, of course, been the only one to have seen that, looking back, telling you to get the hell out of there. Yeah, I've got it. Right.
+Yeah, and she would have, of course, been the only one to have seen that, looking back,
 
-[01:06:21] Caller 12 (Jim):  
-And you would think by that close, something more detailed would have come into view, but she didn't mention that any did, and or that they diverted off the path.
+[01:06:19] Caller 12 (Jim):  
+Right.
+
+[01:06:19] Art Bell:  
+telling you to get the hell out of there. Yeah, I've got it.
+
+[01:06:20] Caller 12 (Jim):  
+Right. And you would think by that close, something more detailed would have come into view, but she didn't mention that any did, and or that they diverted off the path.
 
 [01:06:32] Art Bell:  
 Well, this is probably a silly question for you because you have no way of knowing. But had you not made it the hell out of there. What do you think might have happened?
@@ -1279,7 +1285,13 @@ That was it. Well, anyway, everybody that would come over, you know, cousins and
 Right. All right.
 
 [01:09:47] Caller 13 (Kela):  
-So I would, I just jokingly to myself, you know, would say thanks, Joe, especially if somebody come over that I didn't want to come up to my room, you know, and didn't think anything about it. Well, I went to visit my cousin in her new house after she'd had her baby, and because me and my cousin were real close, well, we still are. But anyway, I was rocking her baby in the living room, and my cousin, you have to understand, from upstairs she was skittish anyway. I called her Shaky Jake because anything scared her.
+So I would, I just jokingly to myself, you know, would say thanks, Joe, especially if somebody come over that I didn't want to come up to my room, you know,
+
+[01:09:55] Art Bell:  
+Mm-hmm.
+
+[01:09:55] Caller 13 (Kela):  
+and didn't think anything about it. Well, I went to visit my cousin in her new house after she'd had her baby, and because me and my cousin were real close, well, we still are. But anyway, I was rocking her baby in the living room, and my cousin, you have to understand, from upstairs she was skittish anyway. I called her Shaky Jake because anything scared her.
 
 [01:10:21] Art Bell:  
 Huh.

@@ -781,16 +781,16 @@ Yes.
 So we had no idea where he was. Well, she got to work one morning and she left, and I got up, took a shower, and in the back of the house was this bedroom. And every time I walked past this bedroom, I had a feeling there was a presence. So I opened the door.
 
 [00:40:03] Art Bell:  
-Now wait a minute. This is not a ghost story, is it?
+Now wait a minute, wait a minute. This is not a ghost story, is it?
 
 [00:40:05] Caller 19 (Greg):  
 No.
 
 [00:40:06] Art Bell:  
-Okay. No.
+Okay.
 
-[00:40:07] Caller 19 (Greg):  
-There was. I had a feeling of a presence in there, and I looked in there, and there was nothing in there. Well, every time I went past it, three or four times, I went past this bedroom, and this happened two other times. And finally, I went to the bedroom. There was this closet. I went up the stairs. This closet goes into the attic, and there he was, passed out on the floor upstairs in the attic. So we woke him up, you know, and got him all taken care of. Well, two or three days later, he went went out again, had another drinking binge, and we couldn't find him again. Well, then I had this feeling again, but was outside the house. We had this broken-down car in the driveway. The timing chain had broke on it.
+[00:40:06] Caller 19 (Greg):  
+No. There was. I had a feeling of a presence in there, and I looked in there, and there was nothing in there. Well, every time I went past it, three or four times, I went past this bedroom, and this happened two other times. And finally, I went to the bedroom. There was this closet. I went up the stairs. This closet goes into the attic, and there he was, passed out on the floor upstairs in the attic. So we woke him up, you know, and got him all taken care of. Well, two or three days later, he went went out again, had another drinking binge, and we couldn't find him again. Well, then I had this feeling again, but was outside the house. We had this broken-down car in the driveway. The timing chain had broke on it.
 
 [00:40:51] Art Bell:  
 Yeah.
@@ -4003,7 +4003,13 @@ True. You believe that to be true? All right. Thank you. That's one true, one tr
 Man, that is all trash.
 
 [02:40:18] Art Bell:  
-Absolute trash. All right, one more for trash, and the Burns story gets trashed. West of the Rockies, you're on the air. Hey. Yes.
+Absolute trash. All right, one more for trash, and the Burns story gets trashed. West of the Rockies, you're on the air.
+
+[02:40:25] Caller 107:  
+Hey.
+
+[02:40:26] Art Bell:  
+Yes.
 
 [02:40:27] Caller 107:  
 That's truth.
@@ -4417,7 +4423,7 @@ Susie Sacramento. No one can make you feel inferior without your consent.
 Oh, yeah, that's right. East of the Rockies, you're on the air.
 
 [02:54:01] Caller 147:  
-Yes. Would you play Midnight Racer?
+Yes. Would you play Midnight Oasis?
 
 [02:54:03] Art Bell:  
 I will do that. Yes. First-time caller line, you're on the air.

@@ -323,16 +323,40 @@ That's right.
 But I think that we get kind of locked into a retro view on society, and also a very patronizing and patriarchal view. And that is to say, oh well, the people can't handle it. The people can handle a lot. We handled the advent and the detonation of the first nuclear weapon. We didn't all slit our throats when we found out that we had a policy of mutually assured destruction with tens of thousands of nuclear warheads aimed at between us and the Soviet Union, where a misidentification of something could have resulted in the annihilation of the world. I think the world can handle this now, and I point out to people that the Brookings report may have had some validities in the '50s and '60s. I doubt it has validity now in the '90s. Would there be certain kinds of changes that would result from this? Yes. Would they be all negative? No. Most of them would be positive, and even the ones that would be somewhat unsettling at the outset, I think in the long run would end up being very positive and healthy for society. I think ultimately, though, there's a bigger question here, and that is, democracy in a constitutional democracy such as the United States and Europe and other places can only be valid to the extent that the people are informed, and to the extent that secrecy is contained to truly essential projects. Now, there may be aspects of this technology which is not appropriate to be divulged at this point because we have rogue states like North Korea and Iraq and other places. However, I point out to people, we also don't have those states possessing thermonuclear weapons. And in fact, you and I can't go down and buy the trigger for a thermonuclear weapon, even though we live in the United States. You can control some of these aspects, but what you don't do is continue to deny and deceive and keep the subject in its totality from the body politic of the world.
 
 [00:45:00] Art Bell:  
-All right, I understand. I understand, but I want to stop you again for a second. Yeah. And I'm not being contentious, just for the hell of it. I'm doing it for the betterment of this conversation because you're making a very convincing argument, Doctor. I just got back from Russia.
+All right, I understand. I understand, but I want to stop you again for a second.
+
+[00:45:04] Steven M. Greer:  
+Yes.
+
+[00:45:04] Art Bell:  
+Because-and I'm not being contentious, just for the hell of it. I'm doing it for the betterment of this conversation because you're making a very convincing argument, Doctor. I just got back from Russia.
 
 [00:45:14] Steven M. Greer:  
 Yeah.
 
 [00:45:15] Art Bell:  
-You know, the free world is thinks that Russia is now a free place, and they're wrong. Right. Russia is still pretty much a police state, Doctor. I was watched very carefully. They've still got nuclear devices. Correct. They claim they're not aimed at us anymore, but you and I both know a retargeting can be done in a very short time. Sure. The situation there, Yeltsin is either close to death or extremely sick. It's very fluid. It could change. There could be a revolution there. Any number of things could have happened. Russia is a downright mess, a big
+You know, the free world is thinks that Russia is now a free place, and they're wrong.
+
+[00:45:20] Steven M. Greer:  
+Right.
+
+[00:45:21] Art Bell:  
+Russia is still pretty much a police state, Doctor. I was watched very carefully. They've still got nuclear devices.
+
+[00:45:28] Steven M. Greer:  
+Sure.
+
+[00:45:28] Art Bell:  
+They claim they're not aimed at us anymore, but you and I both know a retargeting can be done in a very short time.
+
+[00:45:33] Steven M. Greer:  
+Sure.
+
+[00:45:33] Art Bell:  
+The situation there, Yeltsin is either close to death or extremely sick. It's very fluid. It could change. There could be a revolution there. Any number of things could happen. Russia is a downright mess, a big mess.
 
 [00:45:45] Steven M. Greer:  
-Mess, very unstable. That's true.
+Big-very unstable. That's true.
 
 [00:45:47] Art Bell:  
 That's right. So, in other words, the threat is not by any means totally gone, and on that you can base a case that we still need deep, dark technological secrets. How would you counter that?

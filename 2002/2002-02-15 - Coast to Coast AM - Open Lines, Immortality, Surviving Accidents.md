@@ -1660,7 +1660,13 @@ Beanburgers, you know darn well. In the dark labs, they've done all kinds of thi
 Oh yeah.
 
 [01:39:02] Art Bell:  
-All right, sir. I appreciate the call. Thank you very much. Sure. I've sort of known it's a knowing. I know we've cloned a human. We've done it. It's already been done in the world. It's nothing anybody's going to talk about, and you have to wonder what has become of this clone or these clones, or what is becoming of them. But we are about to enter a really new era with science. We are on the verge now of some truly incredible things. Possibly immortality is within reach. The question is, what would we do with it? Well, as we were discussing the other night, one of the problems, of course, would be population control. You could not have immortality without immediate and very, very stringent population control, because we just don't have the resources to do otherwise. And of course, you'd have to ask what would happen if you stopped bringing in new souls. If the ones were here, that were here, essentially, continued to remain here almost indefinitely, for the most part. Some would decide to go, but if we stopped bringing in new souls, I don't know. I don't know. West of the Rockies, you're on the air. Hello.
+All right, sir. I appreciate the call.
+
+[01:39:03] Caller 20 (Chris):  
+All right, man.
+
+[01:39:04] Art Bell:  
+Thank you very much. Sure. I've sort of known it's a knowing. I know we've cloned a human. We've done it. It's already been done in the world. It's nothing anybody's going to talk about, and you have to wonder what has become of this clone or these clones, or what is becoming of them. But we are about to enter a really new era with science. We are on the verge now of some truly incredible things. Possibly immortality is within reach. The question is, what would we do with it? Well, as we were discussing the other night, one of the problems, of course, would be population control. You could not have immortality without immediate and very, very stringent population control, because we just don't have the resources to do otherwise. And of course, you'd have to ask what would happen if you stopped bringing in new souls. If the ones were here, that were here, essentially, continued to remain here almost indefinitely, for the most part. Some would decide to go, but if we stopped bringing in new souls, I don't know. I don't know. West of the Rockies, you're on the air. Hello.
 
 [01:40:21] Caller 21 (Doug):  
 Good morning, Art.

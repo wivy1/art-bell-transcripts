@@ -689,7 +689,7 @@ Oh, yes, yes, yes, yes. But I mean, when we get right down to it, we're saying o
 That's true. But let me throw one other thing in here. The person in Rainbow Valley that we were talking to says that she thought either this had to do maybe with drug enforcement exercises or border, you know, containing our borders. And this was a training exercise. But the BLM land was open for everybody, and then it is a denied access. And she says that's exactly where this is happening. And I'll be in contact with her tomorrow again because I'd like to have her come forward. I think she will.
 
 [00:56:53] Art Bell:  
-All right. If the DEA did it though, by now the DEA should have come forward to settle this. I mean, this has been saturation nationwide, and I think it is reasonable, a reasonable expectation that some official, if there really was an official explanation, would have come forward by now.
+All right. Even if the DEA did it though, by now the DEA should have come forward to settle this. I mean, this has been saturation nationwide, and I think it is reasonable, a reasonable expectation that some official, if there really was an official explanation, would have come forward by now.
 
 [00:57:15] Caller 1 (Richard Motzer):  
 Jim, get that written statement from that captain saying that they're tired of it. I'd like to have that in your hands. Ask him to get that for you.
@@ -704,7 +704,13 @@ Yes, I'm here.
 Okay. Jim, at 8:22 p.m. This basically comes from Richard Tetrahedral Hoagland. Mars was at 19.5, and Richard would like to know where this object was that appears to be a UFO. In your opinion, and in the opinion of Richard, where was the object roughly at 8:22? Could you tell me?
 
 [00:58:21] Jim Dilettoso:  
-Well, it was over Central Phoenix at that point, and was in the position where the witnesses were saying that it was moving all right. So close enough that they could throw a ball and hit it.
+Well, it was over Central Phoenix at that point, and was in the position where the witnesses were saying that it was moving overhead.
+
+[00:58:31] Art Bell:  
+All right, so in other words-
+
+[00:58:31] Jim Dilettoso:  
+Close enough that they could throw a ball and hit it.
 
 [00:58:34] Art Bell:  
 Okay, and I guess that answers Richard's question. Now let me bring Richard Hoagland's question. Let me bring back Richard Motzer now, a State Field Investigator from MUFON. Richard and Jim, I have a question for the both of you.
@@ -914,7 +920,7 @@ Right now, you're basing that allegation, Richard, on a newspaper report.
 No, no, no, no, no. We have video over a period of three months, in of the same event happening on and off, at actually the same time for each light. And this is over a three-month period, not from just one person. I have it from three people. So now we will forward and go forward and do what you want, Art. And we'll either end up with Jim supplying a paper from the National Guard that is notarized to you that no, they did not do anything, or I'll end up getting a paper to you that says yes, we did. Then we said no comment. Then we said yes, we did again.
 
 [01:09:42] Art Bell:  
-Well, the major media, ABC. CNN, all of them have been going to the various military organizations, probably to the point where they're getting annoyed.
+Well, the major media, ABC, NBC, CNN, all of them have been going to the various military organizations, probably to the point where they're getting annoyed.
 
 [01:09:55] Caller 1 (Richard Motzer):  
 Yes, they are,

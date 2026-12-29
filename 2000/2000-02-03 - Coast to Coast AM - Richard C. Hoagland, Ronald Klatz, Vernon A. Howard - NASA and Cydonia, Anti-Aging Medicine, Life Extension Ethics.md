@@ -1093,7 +1093,13 @@ Quite.
 So the guy in Africa, he dies because he doesn't have the money, he doesn't have the technology, he doesn't have anything. So he's going to die.
 
 [01:33:10] Vernon A. Howard:  
-I think what this exchange illustrates, and I'm sure Dr. Klatz would agree with us, is the urgency of these issues. Yes. Not only the clinical ones, and they are remarkable. Just to listen to him talk about them leaves me. Every time I hear this, my jaw drops. But at the same time, I'm alerted to so many of the ethical, psychological, social problems of the kind that we've just touched upon here.
+I think what this exchange illustrates, and I'm sure Dr. Klatz would agree with us, is the urgency of these issues.
+
+[01:33:18] Art Bell:  
+Yes.
+
+[01:33:19] Vernon A. Howard:  
+Not only the clinical ones, and they are remarkable. Just to listen to him talk about them leaves me. Every time I hear this, my jaw drops. But at the same time, I'm alerted to so many of the ethical, psychological, social problems of the kind that we've just touched upon here.
 
 [01:33:39] Art Bell:  
 Well, he's not going to stop. Dr. Klatz isn't going to stop, and I wouldn't want him to.
@@ -1828,7 +1834,13 @@ As as middle age, and there are definite rewards so long as we stay youthful, fo
 No, no, no, no, no. That's a very, very good point. Dr. Klatz, isn't it likely that in the initial phases of life extension, there will be an elongation of those latter years, where perhaps life is not as idyllic as you might imagine?
 
 [02:31:46] Ronald Klatz:  
-I'm not, I'm not disputing that, Art. You know, Dr. Dr. Howard's correct, but it won't be old age as we know it today. That's correct. The goal of anti-aging medicine is really to put an end to old age as we know it today. Old, we, what we, what most people view as old age, we view as degenerative disease process.
+I'm not, I'm not disputing that, Art. You know, Dr. Dr. Howard's correct, but it won't be old age as we know it today.
+
+[02:31:55] Vernon A. Howard:  
+That's correct.
+
+[02:31:56] Ronald Klatz:  
+The goal of anti-aging medicine is really to put an end to old age as we know it today. Old, we, what we, what most people view as old age, we view as degenerative disease process.
 
 [02:32:09] Vernon A. Howard:  
 Yes.

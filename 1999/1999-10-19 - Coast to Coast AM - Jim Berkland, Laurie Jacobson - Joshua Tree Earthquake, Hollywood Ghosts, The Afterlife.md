@@ -206,8 +206,8 @@ People can picture that in their minds.
 [00:16:54] Jim Berkland:  
 Yep, it's there's nothing quite like it. You'd hear about the old Mother Earth, you know, stable as a rock, solid as a rock.
 
-[00:17:00] Art Bell:  
-Right. Right.
+[00:16:59] Art Bell:  
+Yeah. Right. Right.
 
 [00:17:01] Jim Berkland:  
 And when that begins to shake, your whole perspective changes.
@@ -228,10 +228,16 @@ So '39, and then '42. It stepped a little bit east, a little bit west. I mean, a
 Yeah, isn't about time they, the USGS, began paying attention to those things, or is it still just sort of, I don't know? They roll their eyes at you to this very day.
 
 [00:20:00] Jim Berkland:  
-They have totally given up on the whole concept of earthquake prediction since they haven't achieved it. They figured if we can't, no one can. And remember that because they missed so miserably with their Parkfield experiment, they lost a third of their geologists a couple of years ago. Yeah.
+They have totally given up on the whole concept of earthquake prediction since they haven't achieved it. They figured if we can't, no one can. And remember that because they missed so miserably with their Parkfield experiment, they lost a third of their geologists a couple of years ago.
 
-[00:20:16] Art Bell:  
-Oh, I remember. It was very embarrassing for them. Yeah. I remember.
+[00:20:15] Art Bell:  
+Yeah, I- Oh, I, I remember. It was very embarrassing for them.
+
+[00:20:17] Jim Berkland:  
+Yep. Yes.
+
+[00:20:18] Art Bell:  
+And I, I remember Parkfield.
 
 [00:20:19] Jim Berkland:  
 And so right now

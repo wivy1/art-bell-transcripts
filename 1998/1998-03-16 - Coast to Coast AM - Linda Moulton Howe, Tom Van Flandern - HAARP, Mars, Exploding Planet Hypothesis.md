@@ -401,7 +401,13 @@ Thank you. The KT.
 KT boundary. Exactly. So, you know, all the talk right now in the field is about the Chicxulub crater in Yucatan, but there are six major impact craters scattered around the Earth that are dated from the same epoch, plus the one of the largest episodes of volcanism in the history of the Earth, the Deccan Traps in India, all occurred at the same time. Changes in the atmospheres and oceans globally. I was amused because I think, of course, that the Earth was suffering from this planetary explosion and not just from a chance single large impact at Chicxulub. But there was a recent NASA survey down there where they were trying to find more samples of meteorites from the big impact in Mexico, and in the course of looking for debris from the large impact, they discovered two additional craters from the same epoch down in Mexico.
 
 [00:58:52] Art Bell:  
-So right around the same time, Mars got hit. We got hit, and no doubt other planets got hit as well. Even our own moon, presumably.
+So right around the same time, Mars got hit. We got hit, and no doubt other planets got hit as well. Even our own-
+
+[00:58:59] Tom Van Flandern:  
+That's right.
+
+[00:59:00] Art Bell:  
+Even our own moon, presumably.
 
 [00:59:02] Tom Van Flandern:  
 That's right. Yeah, and that was from the event 65 million years ago, which was the explosion of the parent of Mars, and that would have been the one that pelted Mars on one side, blew away most of its atmosphere,
@@ -833,7 +839,13 @@ Yes, that is one of the underpinnings of the Big Bang theory that, as we look at
 Right.
 
 [01:50:17] Tom Van Flandern:  
-And the normal thing that would cause light to be redshifted would be movement away from us. Yes. However, that's not the only thing that can cause light to redshift. Anything that causes that light to lose energy as it travels would also cause it to redshift.
+And the normal thing that would cause light to be redshifted would be movement away from us.
+
+[01:50:25] Art Bell:  
+Yes.
+
+[01:50:26] Tom Van Flandern:  
+However, that's not the only thing that can cause light to redshift. Anything that causes that light to lose energy as it travels would also cause it to redshift.
 
 [01:50:37] Art Bell:  
 Uh-huh.
@@ -1103,7 +1115,13 @@ Right?
 Yes.
 
 [02:12:34] Art Bell:  
-So you're saying 15 billion, 800 million years is our present look back time. How can that be? In other words, I can understand that at 15 billion years, something, a quasar maybe or something that you could mark and say, okay, redshift, aha, 15 billion years, but after that there should be nothing, nothing that you could see. How could there be if all matter? Yeah, I'm confused.
+So you're saying 15 billion, 800 million years is our present look back time. How can that be? In other words, I can understand that at 15 billion years, something, a quasar maybe or something that you could mark and say, okay, redshift, aha, 15 billion years, but after that there should be nothing, nothing that you could see.
+
+[02:13:03] Tom Van Flandern:  
+Well...
+
+[02:13:03] Art Bell:  
+How could there be if all matter... Yeah, I'm confused.
 
 [02:13:07] Tom Van Flandern:  
 Yeah, the answer again goes back to the nature of the theory. The big bang. This is not my idea. Now I'm explaining the conventional big bang theory as it is in astronomy.
@@ -1124,7 +1142,13 @@ Yes, in a real sense, I like that analogy. But they're talking about an explosio
 Okay, what do you think? Once you get out to 15 billion years, what do you think would be beyond that?
 
 [02:14:20] Tom Van Flandern:  
-Well, in the Big Bang theory, the higher the redshift, the closer you're getting to the Big Bang. But in other theories, the higher the redshift, the more distant you are looking in the universe. Yes. In a possibly infinite universe, so how far away you're looking depends upon which theory you're using. We can't tell absolute distance. We can only use a theory.
+Well, in the Big Bang theory, the higher the redshift, the closer you're getting to the Big Bang. But in other theories, the higher the redshift, the more distant you are looking in the universe.
+
+[02:14:36] Art Bell:  
+Yes.
+
+[02:14:37] Tom Van Flandern:  
+In a possibly infinite universe, so how far away you're looking depends upon which theory you're using. We can't tell absolute distance. We can only use a theory.
 
 [02:14:46] Art Bell:  
 Okay. There are those who would think there would be then infinity as one possibility, and another would be that if you could look back far enough, be again looking at yourself. In other words, that it's one large circle.
@@ -1160,7 +1184,7 @@ Hello. Calling from Madison, New Hampshire.
 Yes, sir.
 
 [02:16:06] Caller 3:  
-I'm a professor from Xavier University in Cincinnati.
+Yeah, this is Professor Frederick Werner, retired research professor of physics from Xavier University in Cincinnati.
 
 [02:16:10] Art Bell:  
 Yes, sir.
@@ -1265,7 +1289,7 @@ Now again, here's Art.
 Now again here's Professor Van Flandern coming up at a moment. Oh boy! Interrupting my own announcer, great, huh? I just got a letter from a Mr. Anderson in Hackensack, New Jersey, and I guess I've got to ask the rest of you for a confirmation of this. Your show on WABC in New York, 770 AM. And thought following might interest you. This past weekend, I saw a trailer for a soon-to-be-released movie called Mercury Rising, starring Bruce Willis. I advise his character as quote Special Agent Art Bell unquote. I'm in memory for a while, then I finally put two and two together. Rather interesting, wouldn't you say?
 
 [02:24:46] Art Bell:  
-Could it be true? Oh no! Does anybody else out there have any confirmation of that? It's not really true. First Mars Attacks!, and now this.  All right. Once again, Doctor Van Flandern, if Mars was the moon of a planet, then how big would you guess that planet would be?
+Could it be true? Oh no! Does anybody else out there have any confirmation of that? Is that really true? First Mars Attacks!, and now this.  All right. Once again, Doctor Van Flandern, if Mars was the moon of a planet, then how big would you guess that planet would be?
 
 [02:25:12] Tom Van Flandern:  
 Yes, it's very difficult to estimate, but best guess would be a place as big as the Earth.

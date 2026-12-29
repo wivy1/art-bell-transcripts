@@ -602,7 +602,13 @@ Well, yes, that's it. They're kind of like a heat engine that it allows the heat
 Okay. When the people at the National Weather Service or NOAA are asked whether you know any part of this can be attributed to global warming, forget the argument now about whether man's hand or a you know a natural cycle of nature is upon us. Whatever it is, it does seem as though everything's getting warmer. The water, the air, we're getting all these new records all the time. And the Gulf is how warm, Lyn?
 
 [00:56:10] Lyn Whitlake:  
-Well, water temperature here off the South Louisiana coast, off of Cameron here, has been running 90, 91 degrees recently. My God! And I don't remember that ever happening since I've lived here in about 30 years now. Generally speaking, we peak out in the mid 80s during the summertime, and 87, 88 would be considered very unusual. And I do not ever remember. It may have happened, and I just didn't see it. But I don't ever remember seeing 90-degree water temperatures before.
+Well, water temperature here off the South Louisiana coast, off of Cameron here, has been running 90, 91 degrees recently.
+
+[00:56:20] Art Bell:  
+Huh. My God!
+
+[00:56:21] Lyn Whitlake:  
+And I don't remember that ever happening since I've lived here in about 30 years now. Generally speaking, we peak out in the mid 80s during the summertime, and 87, 88 would be considered very unusual. And I do not ever remember. It may have happened, and I just didn't see it. But I don't ever remember seeing 90-degree water temperatures before.
 
 [00:56:39] Art Bell:  
 So, so then, is it really fair that somebody from NOAA, for example, would laugh and shake their head, "No way," when asked whether global warming might be a factor in what's going on here?
@@ -710,7 +716,13 @@ No, this is relative to this eye replacement cycle that you were talking to Mark
 And then strengthen.
 
 [01:03:01] Lyn Whitlake:  
-Yes, immediately. Yes. Immediately. Once the cycle was complete, and that eye cleared up, when you begin to see that well-defined hole from the satellite picture, that's when it, you know, suddenly increased.
+Yes, immediately. Yes.
+
+[01:03:02] Art Bell:  
+Immediately.
+
+[01:03:03] Lyn Whitlake:  
+Once the cycle was complete, and that eye cleared up, when you begin to see that well-defined hole from the satellite picture, that's when it, you know, suddenly increased.
 
 [01:03:15] Art Bell:  
 Okay, you heard me ask Mark about the whole eye replacement thing. It's do you have anything to offer in that category? Don't really don't you either, huh? So it's one of the what sciences' great mysteries we don't understand the process of.
@@ -1538,7 +1550,13 @@ The fear is also there are 35,000 people in the Superdome, and there are a numbe
 Let me stop you just very quickly, so I can be sure of that. You're saying there are currently 35,000 people in Superdome?
 
 [02:16:58] Caller 4:  
-Yes, plus or minus two or three people, two or three thousand. I'm sorry. Wow, it's a significant number.
+Yes, plus or minus two or three people, two or three thousand. I'm sorry.
+
+[02:17:04] Art Bell:  
+Wow.
+
+[02:17:04] Caller 4:  
+It's a significant number.
 
 [02:17:07] Art Bell:  
 That's a big number, yeah.

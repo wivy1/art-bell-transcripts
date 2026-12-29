@@ -410,10 +410,10 @@ I polished them up real good and they're about a quarter inch thick. They're 24 
 Right.
 
 [00:37:02] John Shepherd:  
-Okay. Well, everything was working fine. I was testing it. Now, imagine that there's 2 inches of space between the edge of the screen and the edge of the glass on each side. Okay, so you're talking a lot of airspace there.
+Okay. Well, everything was working fine. I was testing it. Now, imagine that there's 2 inches of space between the edge of the screen and the edge of the glass on each side. Okay, so you're talking-
 
-[00:37:15] Art Bell:  
-Yeah.
+[00:37:14] Art Bell:  
+A lot of airspace there, yeah.
 
 [00:37:16] John Shepherd:  
 Yes. And what happened was we were running it. I pushed the voltage up to about 85,000 volts potential between those two plates, and all of a sudden, on one of these tests, a blue plasma arc started, very bright, very intense, very loud, and it was matter of maybe three seconds, and that glass exploded. It went all over the lab. There were fragments everywhere. Very loud, very percussive kind of explosion. Heaven knows if my neighbors would have heard that, they probably would have thrown me out of the neighborhood.
@@ -1382,7 +1382,19 @@ No.
 Okay. Okay.
 
 [01:53:34] Caller 12 (Bill):  
-The point is, since many of these beings, specifically the grays or the reptoid creatures or whatever, they're all humanoid, not human exactly, but humanoid in appearance. Humanoid. The same shape, two arms, two legs, with fingers, maybe a different number of fingers, eyes, etc.
+The point is, since many of these beings, specifically the grays or the reptoid creatures or whatever, they're all humanoid, not human exactly, but humanoid in appearance. Humanoid. The same shape, two arms, two legs,
+
+[01:53:48] Art Bell:  
+Yeah.
+
+[01:53:48] Caller 12 (Bill):  
+with fingers,
+
+[01:53:49] Art Bell:  
+Yeah.
+
+[01:53:49] Caller 12 (Bill):  
+maybe a different number of fingers, eyes, etc.
 
 [01:53:51] Art Bell:  
 Yes. Yes.
@@ -1849,7 +1861,7 @@ Yeah, they're...
 Like, they're like our sun, right?
 
 [02:32:55] Caller 23:  
-Yes.
+Yes. Yeah.
 
 [02:32:56] Art Bell:  
 Yeah. Yeah, yeah. And around them there are planets.

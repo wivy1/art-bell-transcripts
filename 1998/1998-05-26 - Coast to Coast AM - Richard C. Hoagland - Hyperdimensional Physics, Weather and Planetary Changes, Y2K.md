@@ -386,7 +386,13 @@ I think it was midsummer.
 Okay, right. So this is three years old. Fine.
 
 [00:25:49] Richard C. Hoagland:  
-Three year old old new news. Now says this writer, experiments by three independent groups have produced values for the strength of the gravitational force G that disagree significantly with the currently accepted numbers and with each other. The teams involved in these experiments reported their results at last week's American Physical Society meeting held in Washington D.C. This was in the summer of '95. Quote: "Each of these groups has done a careful job, but G is an extremely hard number to nail down," said George T. Gillies of the University of Virginia in Charlottesville. And then it goes on and describes the work of Mark Fitzgerald and his co-workers at the Measurement Standards Laboratory in Lower Hutt, New Zealand. Then it goes on to discuss another group of physicists led by Winfried Michaelis at the Physikalisch-Technische Bundesanstalt in Brunswick, Germany. Good Lord! And then a third group, Heinrich Meyer and his colleagues at the University of Wuppertal in Germany.
+Three year old old new news. Now says this writer, experiments by three independent groups have produced values for the strength of the gravitational force G that disagree significantly with the currently accepted numbers and with each other. The teams involved in these experiments reported their results at last week's American Physical Society meeting held in Washington D.C. This was in the summer of '95. Quote: "Each of these groups has done a careful job, but G is an extremely hard number to nail down," said George T. Gillies of the University of Virginia in Charlottesville. And then it goes on and describes the work of Mark Fitzgerald and his co-workers at the Measurement Standards Laboratory in Lower Hutt, New Zealand. Then it goes on to discuss another group of physicists led by Winfried Michaelis at the Physikalisch-Technische Bundesanstalt in Brunswick, Germany.
+
+[00:26:45] Art Bell:  
+Good Lord!
+
+[00:26:46] Richard C. Hoagland:  
+And then a third group, Heinrich Meyer and his colleagues at the University of Wuppertal in Germany.
 
 [00:26:53] Art Bell:  
 All right, let us cut to the chase if we can. How do we know it changed six degrees? Who measured it?
@@ -404,7 +410,19 @@ Which is almost 1%. That's one part in 100.
 All right. Who?
 
 [00:27:04] Richard C. Hoagland:  
-Each of these groups. The last group, Michaelis, measured a change of almost 1%, 0.6%. Now, what's significant, Art, is that each of these laboratories is located at a different spot on the Earth's surface. Gotcha. Right. Yes. Now, constant things like the rotation of the Earth gives you a centrifugal force, so that if I'm standing at the equator, gravity will be less than if I'm standing at the pole.
+Each of these groups. The last group, Michaelis, measured a change of almost 1%, 0.6%. Now, what's significant, Art, is that each of these laboratories is located at a different spot on the Earth's surface.
+
+[00:27:19] Art Bell:  
+Gotcha.
+
+[00:27:20] Richard C. Hoagland:  
+Right?
+
+[00:27:20] Art Bell:  
+Yes.
+
+[00:27:21] Richard C. Hoagland:  
+Now, constant things like the rotation of the Earth gives you a centrifugal force, so that if I'm standing at the equator, gravity will be less than if I'm standing at the pole.
 
 [00:27:32] Art Bell:  
 Yeah, I've got that. I have a question, Richard. The constant of gravity. Then are we saying it is not a constant at all, and never has been, or was a constant, and recently has become not at all constant? Which?
@@ -641,7 +659,25 @@ Okay. I've got a challenge for you. Now I know you're not one to run away from a
 I'm not.
 
 [00:41:44] Caller 1:  
-I know you're not. Well, there's a man who teaches in Crete, Nebraska. Crete. A college professor. Yes. His name is Richard Terrell. Yeah. And he wrote a book called Resurrecting the Third Reich. And it's about a subject that you have avoided on your program for a long time.
+I know you're not. Well, there's a man who teaches in Crete, Nebraska.
+
+[00:41:51] Art Bell:  
+Crete?
+
+[00:41:51] Caller 1:  
+A college professor.
+
+[00:41:53] Art Bell:  
+Yes.
+
+[00:41:53] Caller 1:  
+His name is Richard Terrell.
+
+[00:41:55] Art Bell:  
+Yeah.
+
+[00:41:56] Caller 1:  
+And he wrote a book called Resurrecting the Third Reich. And it's about a subject that you have avoided on your program for a long time.
 
 [00:42:06] Art Bell:  
 What's that subject?
@@ -1304,7 +1340,19 @@ Because you can't put the documentation, you can't follow an argument. You know,
 Yeah. Plus, it's too hard for an audience to understand. But assuming that your set of theorems is correct, What does that mean is coming for us weatherwise, volcanology wise, in every you know, even human behavior? I mean, you mentioned it yourself. It could easily expect. It could affect humans or mammals.
 
 [01:25:58] Richard C. Hoagland:  
-Well, remember what I said about an hour ago. I said if you look down on the solar system from above or up from below, you see the planets twirling around. Yep. And they're playing. Yep. They're changing angles relative to each other and relative to the sun.
+Well, remember what I said about an hour ago. I said if you look down on the solar system from above or up from below, you see the planets twirling around
+
+[01:26:07] Art Bell:  
+Yep.
+
+[01:26:07] Richard C. Hoagland:  
+In their plane.
+
+[01:26:09] Art Bell:  
+Yep.
+
+[01:26:09] Richard C. Hoagland:  
+They're changing angles relative to each other and relative to the sun.
 
 [01:26:14] Art Bell:  
 Right.
@@ -1382,7 +1430,19 @@ Unable to find anything that would stand still.
 I understand.
 
 [01:32:08] Richard C. Hoagland:  
-And that simply doesn't make sense, and I'll tell you why. Go back to any standard physics text. Well, let's just go to definition. The Schumann resonance is basically an echo around the Earth of radio waves. The Earth has a certain size. The speed of light has a certain value. When you send a radio wave into the sky and bounce off the atmosphere, it goes boing boing boing boing boing around the Earth. That's right. It goes around about seven times in one second, so the frequency is about seven hertz, seven or eight cycles per second. Right. There have been people, not only on your show but many other venues, claiming that it's going up as high as thirteen.
+And that simply doesn't make sense, and I'll tell you why. Go back to any standard physics text. Well, let's just go to definition. The Schumann resonance is basically an echo around the Earth of radio waves. The Earth has a certain size. The speed of light has a certain value. When you send a radio wave into the sky and bounce off the atmosphere, it goes boing boing boing boing boing around the Earth.
+
+[01:32:31] Art Bell:  
+That's right.
+
+[01:32:32] Richard C. Hoagland:  
+It goes around about seven times in one second, so the frequency is about seven hertz, seven or eight cycles per second.
+
+[01:32:42] Art Bell:  
+Right.
+
+[01:32:43] Richard C. Hoagland:  
+There have been people, not only on your show but many other venues, claiming that it's going up as high as thirteen.
 
 [01:32:50] Art Bell:  
 That's correct
@@ -1637,7 +1697,13 @@ Yeah, I know. But my question was a rather pure one. It said, if that's what you
 Well, I wouldn't be telling it at this premature stage. All right. In other words, what I really need, what I should be doing is waiting, even my big mile shot, until I write the book and it's all documented. People can see all the papers and look at the literature and look at the enormous historical database and can see the observations. I mean, we actually have lab experiments going on, some of which we have inspired that are validating particular facets of this model in very exciting ways.
 
 [01:45:12] Art Bell:  
-Yeah, but you and I have been down some interesting roads before, and you're arguing over the other side of the coin now. You know, you and I have talked about suppose everything we knew regarding our origins, even regarding God, regarding how we got here on Earth, all of it. If we suddenly found out that it was all wrong, I've argued. Look, the people couldn't take it. You couldn't give them that kind of information. You've argued. Oh, yes, you could. Is that true? That's true. So, then how can you, in effect, say that if you had hard information that said there was doom coming, you wouldn't come forth?
+Yeah, but you and I have been down some interesting roads before, and you're arguing over the other side of the coin now. You know, you and I have talked about suppose everything we knew regarding our origins, even regarding God, regarding how we got here on Earth, all of it. If we suddenly found out that it was all wrong, I've argued. Look, the people couldn't take it. You couldn't give them that kind of information. You've argued. Oh, yes, you could. Is that true?
+
+[01:45:40] Richard C. Hoagland:  
+That's true.
+
+[01:45:42] Art Bell:  
+So, then how can you, in effect, say that if you had hard information that said there was doom coming, you wouldn't come forth?
 
 [01:45:53] Richard C. Hoagland:  
 Because we haven't done the necessary homework to make that flat a statement. What we have done is enough work to say that there is change coming. We can see some of it now. There is more change up ahead. That's the bad news. The good news is we know how to ameliorate, how to impact that change, and that's why we need a lot more public attention on these matters to force policy leaders and the black projects where some of this knowledge currently resides to disclose how to use this physics to prevent some of the catastrophes that others think are inevitable. And that's a very important difference of what I'm saying with what others have said because I believe we can interact with this. We can become, in essence, a type one. All right, and we can move constructively toward dealing with some of these planetary changes in ways that will save an awful lot of people, and a lot of heartache, and perhaps even civilization. But we got to start right now, and let me tell you why I think we have a shot. Because I brought to you about a year ago a very important video, right? STS-80.
@@ -2048,7 +2114,13 @@ Yes, of course.
 Okay.
 
 [02:10:26] Richard C. Hoagland:  
-And they were among the last pictures sent back from Mariner 9. They showed tetrahedral pyramids, Art, in pretty good condition located in a geometric pattern and a place on the other side of Mars from Cydonia called Elysium, photographed by Mariner 9, and then rephotographed by the Viking. And those photographs were missing for many, many, many years, and they were discovered as part of DiPietro and Brandenburg and Carlotto's sweep through the archives a couple years ago. You know that we have now seen stunning tetrahedral ruins of pyramids of Cydonia. Yes. And the night that we posted them, you know, you kind of did me a great favor and went ballistic and endorsed.
+And they were among the last pictures sent back from Mariner 9. They showed tetrahedral pyramids, Art, in pretty good condition located in a geometric pattern and a place on the other side of Mars from Cydonia called Elysium, photographed by Mariner 9, and then rephotographed by the Viking. And those photographs were missing for many, many, many years, and they were discovered as part of DiPietro and Brandenburg and Carlotto's sweep through the archives a couple years ago. You know that we have now seen stunning tetrahedral ruins of pyramids of Cydonia.
+
+[02:11:08] Art Bell:  
+Yes.
+
+[02:11:08] Richard C. Hoagland:  
+And the night that we posted them, you know, you kind of did me a great favor and went ballistic and endorsed.
 
 [02:11:13] Art Bell:  
 Yes, and I can see all kinds of neat things. That's right, I saw it.
@@ -2210,10 +2282,16 @@ Yeah, yeah. Given the straight line third world competitive model, I certainly d
 I mean, they're actually fighting. They're exchanging artillery fire and mortar fire.
 
 [02:26:12] Richard C. Hoagland:  
-I, you know, a lot of people think that this is going to destabilize the region. I have a feeling that it's going to make people grow up very quickly. Remember when World War II ended? We were the only guys with the bomb, and the Soviet you know, be it via the Rosenbergs or the new data now says that they basically got it other ways, got their own bomb in a couple of years. However, they got it.
+I, you know, a lot of people think that this is going to destabilize the region. I have a feeling that it's going to make people grow up very quickly. Remember when World War II ended? We were the only guys with the bomb, and the Soviet Union,
 
-[02:26:36] Art Bell:  
-They got it.
+[02:26:26] Art Bell:  
+That's right.
+
+[02:26:26] Richard C. Hoagland:  
+You know, be it via the Rosenbergs or the new data now says that they basically got it other ways, got their own bomb in a couple, three years, right?
+
+[02:26:34] Art Bell:  
+However they got it, they got it.
 
 [02:26:36] Richard C. Hoagland:  
 They got it. There was a time when people were arguing strongly for Pax Americana, that we of the United States should use our nuclear monopoly to enforce a rigid peace worldwide. We didn't do it. In hindsight, it probably was a good thing we didn't do it. What happened is that we got a stalemate, and people who normally went to war at the drop of an eyelash and killed 20 million people, like Stalin,
@@ -2408,7 +2486,13 @@ Okay,
 That's better.
 
 [02:35:51] Caller 4 (Lisa):  
-All right, hi. I have a couple questions for you, Richard. Yes. First of all, the Hawaiian Islands. I know that they were formed, geologically speaking, by the hot spots. That nobody knows actually what the hot spots are.
+All right, hi. I have a couple questions for you, Richard.
+
+[02:35:54] Richard C. Hoagland:  
+Yes.
+
+[02:35:55] Caller 4 (Lisa):  
+First of all, the Hawaiian Islands. I know that they were formed, geologically speaking, by the hot spots. That nobody knows actually what the hot spots are.
 
 [02:36:06] Richard C. Hoagland:  
 They come up from the outer mantle, and the current geological models don't really explain them. Yes.
@@ -2426,7 +2510,13 @@ Right. Can you trace that back in the way that you know with the planets and whe
 Yeah, she's asking basically if there's any proof in that when you look back geologically.
 
 [02:36:34] Richard C. Hoagland:  
-Well, we have a number of hot spots, and if you start to look at the plate tectonics model for how continents move around on the surface of the globe, it's kind of like putting a cigarette under a piece of paper, and you move the paper over the lit cigarette. What will you get if you look down on the piece of paper? You'll get a series of burn marks. Sure. That show you where the hot spot, where the cigarette is. Well, the continental drift model shows very nicely that these hot spots have had preferential longing for 19.5, 30, and 45, and 60 degrees, which are part of the hyperdimensional model.
+Well, we have a number of hot spots, and if you start to look at the plate tectonics model for how continents move around on the surface of the globe, it's kind of like putting a cigarette under a piece of paper, and you move the paper over the lit cigarette. What will you get if you look down on the piece of paper? You'll get a series of burn marks.
+
+[02:36:53] Art Bell:  
+Sure.
+
+[02:36:53] Richard C. Hoagland:  
+That show you where the hot spot, where the cigarette is. Well, the continental drift model shows very nicely that these hot spots have had preferential longing for 19.5, 30, and 45, and 60 degrees, which are part of the hyperdimensional model.
 
 [02:37:11] Art Bell:  
 All right, west of the Rockies, you're on the air with Richard C. Hoagland. Hi.

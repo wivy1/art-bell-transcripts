@@ -4465,10 +4465,10 @@ Yeah, I did it first. It has managed to get past me quite a few times, but I'm g
 That's what you've got to do. All right.
 
 [03:29:57] Caller 86:  
-Yeah. All right.
+Yeah. Yeah.
 
 [03:29:57] Art Bell:  
-Well, listen, I've got to go. When you get back, tell everybody about us.
+All right. Well, listen, I've got to go. When you get back, tell everybody about us.
 
 [03:30:01] Caller 86:  
 I will, for sure.

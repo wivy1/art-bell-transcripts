@@ -161,7 +161,13 @@ Well, it's a fascinating field. It's also interesting that Monroe really his wor
 Now, I've also interviewed most of the remote viewers from the U.S. government program, and they are a remarkable group. I take it that you all feel that remote viewing is absolutely a real discipline, as real as out-of-body experiences and stuff.
 
 [00:12:50] Trish MacGregor:  
-Yeah, we participated for a while in Leonard Buchanan's web. He has that wonderful web page. Oh yes, where he does these target sites, and I recommend every I recommend anybody who's interested in this stuff to go to his website and to try his targets. It's very interesting what you come up with. Rob and I were surprised that we got a number of hits. You know, just without even once your mind has something to direct itself to, it's remarkably easy to pick up something.
+Yeah, we participated for a while in Leonard Buchanan's web. He has that wonderful web page.
+
+[00:12:55] Art Bell:  
+Oh yes.
+
+[00:12:56] Trish MacGregor:  
+Where he does these target sites, and I recommend every I recommend anybody who's interested in this stuff to go to his website and to try his targets. It's very interesting what you come up with. Rob and I were surprised that we got a number of hits. You know, just without even once your mind has something to direct itself to, it's remarkably easy to pick up something.
 
 [00:13:17] Rob MacGregor:  
 Yeah, it's amazing that he can give you these numbers, and they you can go to relate, start getting images just on this number, and that other people are doing the same numbers and getting images that they may not be exactly the same thing, but having but
@@ -362,7 +368,13 @@ Yeah, and I'm able to recall my dreams just by clearing my mind and letting that
 How old are you now?
 
 [00:25:39] Caller 5 (Joey):  
-I am 30 years old. Wow. Yeah. And well, I had another dream. Well, I had-I kind of wanted to have a little dream reading. Is I had a dream about 10 years back, and I was in a little state of rebellion with friends. And well, they turned up at a small cafe with just me there, and they were standing on the edges of these cafe benches, and they had wings on, and they were looking at me and telling me, "Come on, Joey, come on!" And it was very strange because, well, I ended up going to this place where there were many people, but the ladies were not allowed to talk, and the men talked in forms of telepathy. And it was I was just it was one of the most vivid, high energy dreams that I've ever had. Well, I go upstairs, and there's this three-year-old riding a tricycle, a very young child riding a tricycle upstairs, saying the lady's going to fall. Well, a grandmother came around the corner and fell down the stairs, and well, when they said, "Come on, Joey," and I was saying in my mind, "No, I belong to the Creator. I belong to the Creator," and I came back into the corner of my room, and I had a friend sleeping on the other couch, and I was sleeping, and I could see myself and him, and this was very high energy. I could see both of us sleeping there, and I was up in the corner of the room, and I mean, it had so much feeling and emotion to it.
+I am 30 years old.
+
+[00:25:41] Trish MacGregor:  
+Wow.
+
+[00:25:42] Caller 5 (Joey):  
+Yeah. And well, I had another dream. Well, I had-I kind of wanted to have a little dream reading. Is I had a dream about 10 years back, and I was in a little state of rebellion with friends. And well, they turned up at a small cafe with just me there, and they were standing on the edges of these cafe benches, and they had wings on, and they were looking at me and telling me, "Come on, Joey, come on!" And it was very strange because, well, I ended up going to this place where there were many people, but the ladies were not allowed to talk, and the men talked in forms of telepathy. And it was I was just it was one of the most vivid, high energy dreams that I've ever had. Well, I go upstairs, and there's this three-year-old riding a tricycle, a very young child riding a tricycle upstairs, saying the lady's going to fall. Well, a grandmother came around the corner and fell down the stairs, and well, when they said, "Come on, Joey," and I was saying in my mind, "No, I belong to the Creator. I belong to the Creator," and I came back into the corner of my room, and I had a friend sleeping on the other couch, and I was sleeping, and I could see myself and him, and this was very high energy. I could see both of us sleeping there, and I was up in the corner of the room, and I mean, it had so much feeling and emotion to it.
 
 [00:27:15] Art Bell:  
 Well, that sounds like you were out of body.

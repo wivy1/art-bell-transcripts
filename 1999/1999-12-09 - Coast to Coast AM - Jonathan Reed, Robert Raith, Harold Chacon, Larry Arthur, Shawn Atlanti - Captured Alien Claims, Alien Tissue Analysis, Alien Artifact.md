@@ -1237,7 +1237,19 @@ And I think it was November 11th. This is when they went on.
 Sounds about right. Okay.
 
 [01:44:26] Shawn Atlanti:  
-So then they were on. I think it was a week later. About a week later. Okay. So in the process, Chris becomes more involved. They, she, after those two shows, she wanted to go and contact people in the movie industry. And I actually was in the house once, Rob's house, when Dick Clark Productions called. Okay. Right. Was interested in contacting somebody. Okay. Right. Because San Diego UFO Society became the contact point. You know that it was on at the end of the show.
+So then they were on. I think it was a week later. About a week later. Okay. So in the process, Chris becomes more involved. They, she, after those two shows, she wanted to go and contact people in the movie industry. And I actually was in the house once, Rob's house, when Dick Clark Productions called. Okay.
+
+[01:44:49] Art Bell:  
+Right.
+
+[01:44:49] Shawn Atlanti:  
+Was interested in, in contacting somebody. Okay.
+
+[01:44:53] Art Bell:  
+Right.
+
+[01:44:53] Shawn Atlanti:  
+Because San Diego UFO Society became the contact point. You know that it was on at the end of the show.
 
 [01:44:58] Art Bell:  
 Yes. Yes.
@@ -3292,10 +3304,10 @@ I'm going to raise your right hand and swear that you will tell the truth. Have 
 No. Well, I have been. Yes, I have been threatened, not by official sources, but unofficially. I've been threatened for presenting the story on the air. Yeah, you bet.
 
 [03:31:34] Caller 9:  
-Well, it just seems to me that that's proof in itself.
+Well, it just seems to me that that's proof in itself also.
 
 [03:31:36] Art Bell:  
-Also, so I don't have to hold up my right hand about that. Oh, there's been a landslide of.
+So I don't have to hold up my right hand about that. Oh, there's been a landslide of.
 
 [03:31:41] Jonathan Reed:  
 One other thing, Art, have you been bribed to let us do this?

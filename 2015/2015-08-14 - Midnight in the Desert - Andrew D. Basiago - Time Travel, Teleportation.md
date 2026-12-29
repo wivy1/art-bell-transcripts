@@ -879,10 +879,16 @@ I was looking at the second image, and I've been technical illustrator for years
 It is. I was undergoing a time space effect where the more the softer, more pliable parts of my body were evanescing, the effect was wearing off, and I was going back to 1972. The denser bodily structures, such as my teeth and skull, are holding back. Art mentioned earlier that there seems to be water present. That was probably the water in my head. So I was actually being obliterated at that location, dematerialized, if you will, as I was disappearing from view as the plasma confinement effect was wearing off. So it is. I noted the discrepancy that you've identified. Essentially, my head looks bigger than it should. But I would add that my head was dematerializing.
 
 [01:52:38] Caller 3 (Lawrence):  
-Right, I see. Great to have you back. By the way,
+Right, I see. Great to have you back, Art, by the way.
 
 [01:52:42] Art Bell:  
-Thank you, thank you. All right, that's all he's got.
+Thank you.
+
+[01:52:42] Caller 3 (Lawrence):  
+Thank you.
+
+[01:52:43] Art Bell:  
+Thank you. All right, that's all he's got.
 
 [01:52:45] Andrew D. Basiago:  
 Well, I was going to add, Art, that it can't be the classic Civil War era photographic defect where somebody moved when the negative was being exposed because that created a moving blur. What we see there is a standing fade, and there was no technology to produce that in 1863.
