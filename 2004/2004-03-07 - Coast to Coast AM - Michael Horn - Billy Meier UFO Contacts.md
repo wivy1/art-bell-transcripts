@@ -103,10 +103,10 @@ I believe Billy was in 1995 at the point that they were about to officially depa
 Okay, let's hear the real name again, please.
 
 [00:13:32] Michael Horn:  
-Plejaren. Play
+Plejaren. So-
 
 [00:13:34] Art Bell:  
-Plejaren.
+Play- Plejaren.
 
 [00:13:36] Michael Horn:  
 Yeah, so the J is a Y or an I kind of a sound. Plejaren. The Pleiades would be also spelled with a J. And what they said was, yes, we come from a system in the direction of the Pleiades in an altered time-space configuration because the stars that you see in the skies, the Pleiades, cannot support life. These are young blue suns, etc. And anybody that claims on any level that they're in touch with so-called Pleiadians is hoaxing. So what they claimed that they did here was this: they claimed that they put this in motion using this term Pleiadians, so that for those who would come after Billy supposedly and claim to be having contacts with Pleiadians and channeling Pleiadians and all of the rest of this stuff that they would be self-identifying as hoaxers because there are no Pleiadians. So this is, you know, another one of those little bumps in the road for those that want to take issue with it or think it's all, you know, a bit of a confusing hodgepodge. But certainly, we weren't hearing too much about Pleiadians before 1975 when Billy first started to.
@@ -318,6 +318,9 @@ All right. Well, then, what happened?
 [00:29:47] Michael Horn:  
 Well, I mean, you know what? Here's the beauty of the Meier case. It conforms to one of my dearly held axioms or principles about life. Wherever human beings are involved, things can and will get screwed up.
 
+[00:29:59] Art Bell:  
+Yeah.
+
 [00:30:00] Michael Horn:  
 So Meier is a human being, and his wife's human being. After 30 years of marriage, or whatever it was, they are fighting with each other, and they got divorced. She part of and a lot of this is in the contact reports. I mean, you would hear about all this stuff. You could read about it. She's had no sense of privacy left. The world is traipsing through her living room, literally. Her family is, you know, she's trying to raise a family.
 
@@ -384,7 +387,13 @@ That is remarkable. Listen, a number of skeptics have tried to duplicate the Mei
 Yeah.
 
 [00:36:05] Art Bell:  
-And what do you know about that? I know about that. What efforts have been made, and how much success?
+And what do you know about that?
+
+[00:36:07] Michael Horn:  
+I know plenty about it.
+
+[00:36:07] Art Bell:  
+What efforts have been made, and how much success?
 
 [00:36:10] Michael Horn:  
 Oh yes, well this is like been my pet project for a little while here. Three years ago, I took a reel of the Meier films that were on video and that lovely picture book that many of us have, and I went over to visit some fine fellows at a place called CFI West Center for Inquiry West. And Center for Inquiry is an international professional skeptics organization. I met with a case investigator named Mr. Vaughn Rees, a very nice gentleman, and he and I went over the films and photographs, and he told me that they were all easily duplicated hoaxes. He took the time to explain.
@@ -1070,10 +1079,16 @@ Maybe, but in this case, what I'm trying to delineate is on Earth we've got weat
 Yes. Well, our weathermen are a lot like prophets, and sometimes events coincide to make it not come true.
 
 [01:32:27] Michael Horn:  
-Yes. Anyway,
+Yes, and-
 
 [01:32:28] Art Bell:  
-Listen. Yeah. There's a message I want to get to that.
+Anyway, listen.
+
+[01:32:29] Michael Horn:  
+Yeah.
+
+[01:32:29] Art Bell:  
+There's a message. I want to get to that now.
 
 [01:32:30] Michael Horn:  
 There is, and we get to the unique thing here as we get to this message because it's a little heavy, and I want to set this up properly. I don't want to just scare people. I mean, heck, we get to do something about it this time, and there's a plan that we. If people want to make Billy Meier wrong, let's make the Plejaren wrong. I'm all for it. Let's prove that this does not have to occur.
@@ -1143,7 +1158,13 @@ No, that's right. I don't want you to.
 I ain't backing off of it because this is what's in there.
 
 [01:39:55] Art Bell:  
-No, I don't want you to back off. Okay. I just want I'm just making note of how it does sound.
+No, I don't want you to back off.
+
+[01:39:56] Michael Horn:  
+Okay.
+
+[01:39:56] Art Bell:  
+I just want- I'm just making note of how it does sound.
 
 [01:40:00] Michael Horn:  
 You know, absolutely so. And Meier has survived 19 documented assassination attempts. It's not because he's talking to the benevolent space brothers. These people have said we tell things as we see them and as we know them. We are not interested in political speech, in diplomatic speech, and in flowery words because it only delays the truth and that makes things worse. Worse. We're giving you these warnings. You've asked for help from above in all of your unique ways. Here it is. But you have to help yourselves. We will tell you what we see. You can disregard it if you wish. You can work with it. You can change it, but we can't. So, they go on to say, in parts others will join in because they will be forced somehow to do so, or will be misled by irresponsible promoters of American propaganda.
@@ -2087,7 +2108,7 @@ This is David from Toronto, Mr. Crawford in the EFnet room. My question for you,
 There is.
 
 [02:37:25] Caller 7 (David):  
-Listen, also on the air. Thanks.
+I'll listen, I'll listen on the air. Thanks.
 
 [02:37:26] Art Bell:  
 All right.
@@ -2243,6 +2264,9 @@ And I think this is one of the most important programs you've ever had.
 Well, I appreciate that. Thank you.
 
 [02:44:19] Caller 9 (Junia):  
+And-
+
+[02:44:19] Art Bell:  
 It's a good one.
 
 [02:44:21] Caller 9 (Junia):  

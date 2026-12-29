@@ -265,7 +265,13 @@ And also the question was raised on the talk show this morning. You remember whe
 I do.
 
 [00:29:02] Lindsey Williams:  
-The news media were already there with cameras in hand and lights turned on to blind them when they walked up on the beach. Now there is some newsman or newsmen or ladies who will want startling story and get pictures of this new break of Ebola in Zaire that they will get in there. They will sneak in. They'll walk through the jungles. They'll do anything in their power. Then this so-called airborne virus will get on their camera equipment. They get back on the airplane and travel somewhere. Now, let's admit it: we live in a world where newsmen get paid for stories, and they are going to get in there and come out with this thing on their person.
+The news media were already there with cameras in hand and lights turned on to blind them when they walked up on the beach. Now there is some newsman or newsmen or ladies who will want startling story and get pictures of this new break of Ebola in Zaire that they will get in there. They will sneak in. They'll walk through the jungles. They'll do anything in their power. Then this so-called airborne virus will get on their camera equipment. They get back on the airplane and travel somewhere. Now, let's admit it: we live in a world where newsmen get paid for stories, and they are going to get in there
+
+[00:29:42] Art Bell:  
+Yeah.
+
+[00:29:42] Lindsey Williams:  
+and come out with this thing on their person.
 
 [00:29:44] Art Bell:  
 I tend - well, I, I agree. They're going to get in there.
@@ -1614,7 +1620,19 @@ Partly that, but also that that these things just happen as part of a cycle of l
 Are you indicating that this possibly might be the nature or the divine method of controlling mass population?
 
 [02:36:17] Caller 10 (Jane):  
-I'm not necessarily saying that, and I'm not necessarily attributing this to any sort of divinity. But I am saying that, that, that we're, we're simply organisms on this planet, and life is just life. You know,
+I'm not necessarily saying that, and I'm not necessarily attributing this to any sort of divinity. But I am saying that, that, that we're, we're simply organisms on this planet,
+
+[02:36:31] Art Bell:  
+Mm-hmm.
+
+[02:36:31] Caller 10 (Jane):  
+and, um,
+
+[02:36:33] Art Bell:  
+I, I think I-
+
+[02:36:33] Caller 10 (Jane):  
+and life is just life. You know,
 
 [02:36:35] Art Bell:  
 I think I know clearly what you're saying, ma'am. Thank you. And it's kind of what I was saying earlier that maybe it's God, Lindsey. Maybe it's nature. Maybe nature is God. Maybe the Earth is God. Maybe God is all around us, and maybe it's a natural course of events. Maybe it's natural, or maybe, maybe not. Maybe we're the ones who have made the unnatural choices, and so we're getting an abnormal result.

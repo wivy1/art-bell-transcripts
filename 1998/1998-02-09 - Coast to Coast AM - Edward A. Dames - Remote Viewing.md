@@ -485,7 +485,7 @@ Oh well, we've got a new one up there now, which has entered Mars orbit is aerob
 Let me tell you what PSI TECH stands by. There is a in the Cydonia region. There is one specific feature that we have remote viewed time and time again, we were so astounded by it. And again, don't forget that these are very interesting to us. We get tired of the military operations and who killed whom and where's the dead body type of things. So why not? This is a real adventure, and we love this work. I've been doing it since 1985. A specific feature that that in the open literature is termed the tetrahedron is a pyramidal feature that's perched on the lip of a large crater. We absolutely stand by PSI TECH's data that that is an artificial, read man-made feature that is not a natural feature. The rest of the things in Cydonia crater.
 
 [00:57:44] Art Bell:  
-Do you really intend say man-made?
+Do you really intend to say man-made?
 
 [00:57:48] Ed Dames:  
 Yes, yes. It was there was a race on Mars that we've done a lot of work looking back in time through time and putting together using the same technologies that we use to support military operations. We can move back in time and look at that. There was a race there that built that structure.
@@ -584,10 +584,10 @@ It's been shipping for a week, and there, I think we've. I think that we have al
 All right, Dick from Hawaii asks the following: Why did other viewers talk of going to target and actually being there while PSI TECH TRV teaches getting impressions on a piece of paper?
 
 [01:07:05] Ed Dames:  
-Actually, being there is that is this like astral travel or something like that? Is that what? Well,
+Actually, being there is that is this like astral travel or something like that? Is that what-
 
 [01:07:10] Art Bell:  
-I think he's saying that others talk of actually going to the target, as in being there, versus TRV, which teaches you to collect impressions. Is there a delineation there?
+Well, I, I, I think he's saying that others talk of actually going to the target, as in being there, versus TRV, which teaches you to collect impressions. Is there a delineation there?
 
 [01:07:22] Ed Dames:  
 I think that what the individual is referring to is something like astral travel, where one's where part of oneself is really somewhere else. Our techniques are-we're downloading patterns of information. Think of all things in the universe existing as a pattern, and in terms of a field. Right now, there are radio waves going through us all the time, as you know, many different frequencies. If one has a radio receiver, that's not good enough. You have to tune in to a specific frequency, and you have to be able to download that, demodulate it, and tune into a specific frequency and a signal. That's what we do. We use our minds to tune into specific patterns, and then we use a pen, plain white paper, and a certain. In about an hour, we gain very close contact with the target, and objectify data in terms of words, sketches, and that's all that we do. We're not going anywhere at all. We're plugging into this field.
@@ -848,7 +848,13 @@ Okay, I'll hunt that down. I've seen it. I'll hunt it down. We'll find out for y
 Oh boy, do we? Oh boy, do we want to know about both of those? Somebody writes. You apparently have also a website at Transition Three Thousand.
 
 [01:26:10] Ed Dames:  
-No, that's not. That's not correct. That website German. A German site was some German students that we trained that put together their own company a couple of years ago.
+No, that's not. That's not correct. That website is-
+
+[01:26:15] Art Bell:  
+German?
+
+[01:26:15] Ed Dames:  
+A German site with some German students that we trained that put together their own company a couple of years ago.
 
 [01:26:21] Art Bell:  
 All right. Somebody writes and asks they can't read German, but they sure would like to because apparently there's something on there about the chupacabra, that that horrid little creature that sucks blood from animals, and they're wondering what it says in German. This again.
@@ -1166,16 +1172,28 @@ Actually, something's been waking up for the last two years.
 All right, we'll let that one hang. Art, please ask the major if a person's belief system or artistic talents affect their ability to remote view. I have strong beliefs and cannot draw worth a darn.
 
 [01:44:02] Ed Dames:  
-The belief system does not. The training techniques effectively disallows any your belief system from interfering with the target, with the data that's connected with your target, you're taught how to manage information, how to recognize your imagination from the target data. All that's effectively taught. That was one of the big aspects of the breakthrough. Artistically, people, it does not affect. I can't draw worth a darn, but I'm a good remote viewer. However, if you do have artistic talent, you can do something that other remote viewers can't. For instance, my vice president can actually sketch the face of a killer or killers or a missing person. I can't do that. I have it in my mind by virtue of going through these protocols, but I don't have the skill of sketching to add to the skill of remote viewing.
+The belief system does not. The training techniques effectively disallows any your belief system from interfering with the target, with the data that's connected with your target, you're taught how to manage information, how to recognize your imagination from the target data. All that's effectively taught. That was one of the big aspects of the breakthrough. Artistically, people, it does not affect. I can't draw worth a darn, but I'm a good remote viewer. However, if you do have artistic talent, you can do something that other remote viewers can't. For instance, my vice president can actually sketch the face of a killer or killers or a missing person. I can't do that. I have it in my mind by virtue of going through these protocols-
+
+[01:45:00] Art Bell:  
+But you can't translate it.
+
+[01:45:00] Ed Dames:  
+But I don't have the skill of sketching-
+
+[01:45:03] Art Bell:  
+I- yeah.
+
+[01:45:03] Ed Dames:  
+To add to the skill of remote viewing.
 
 [01:45:04] Art Bell:  
 I don't either. I draw stick people.
 
 [01:45:05] Ed Dames:  
-Yeah, me too. Okay,
+Yeah, me too.
 
-[01:45:07] Art Bell:  
-Major Dames, you've managed to scare everyone. This is from Jackie. Now, how about telling us how to survive it all?
+[01:45:06] Art Bell:  
+Um, okay, Major Dames, you've managed to scare everyone. This is from Jackie. Now, how about telling us how to survive it all?
 
 [01:45:17] Ed Dames:  
 There are sanctuaries, evidently, that places where that will be less affected by the Mad Max scenario. I've talked about these before too. I've spent an extensive amount of time myself looking at this idea of sanctuaries. We know that areas in, based upon our data, our remote viewing data, and individuals can do this for themselves by using that search term, putting their name down and qualifying it with the idea of a sanctuary. You, when viewers do this, they sketch places that are consistently in the same areas. Our European students sketch areas around the Liechtenstein, Switzerland region. North Americans, we get places in northern Montana and in eastern British Columbia. There are places in Polynesia near the Hawaiian Islands. Some of the Hawaiian Islands. Where else have I seen? I think that's those are the only ones I know of so far.
@@ -1298,7 +1316,19 @@ Hi, this is Gale in California.
 Hi, Gale.
 
 [01:53:25] Caller 9 (Gale):  
-Hi, I have a question for Ed Dames. Hi, Ed Dames. My name is Gale, and I've attempted astral projection and I've been unsuccessful. And I wanted to know does remote viewing have anything to do with that, or is there anything you know about it? I should be cautioned not to do it.
+Hi, I have a question for Ed Dames.
+
+[01:53:27] Ed Dames:  
+Shoot.
+
+[01:53:28] Caller 9 (Gale):  
+Hi, Ed Dames.
+
+[01:53:29] Ed Dames:  
+Hi.
+
+[01:53:29] Caller 9 (Gale):  
+My name is Gale, and I've, I've attempted astral projection and I've been unsuccessful. And I wanted to know does remote viewing have anything to do with that, or is there anything you know about it? I should be cautioned not to do it.
 
 [01:53:43] Art Bell:  
 All right, that's a really good question. Remote viewing and astral projection have something or another in common, don't they?
@@ -1742,7 +1772,19 @@ Sure.
 First of all, has he ever remote viewed what would you would call the wherever we were before we were in our bodies here, you know, the soul, so to speak, the pre-existence? And if so, if you witnessed anything like a staging area where we were, oh, maybe tested and possibly had a hand in, you know, the way we were actually going to look. And
 
 [02:43:26] Art Bell:  
-Are you asking, for example, whether he has remote viewed what, for example, I was before I entered my body, right? What we were before we were here, Ed.
+Are you asking, for example, whether he has remote viewed what, for example, I was before I entered my body?
+
+[02:43:35] Caller 15:  
+Right. What we were before-
+
+[02:43:38] Art Bell:  
+Yeah, okay.
+
+[02:43:38] Caller 15:  
+We were here.
+
+[02:43:39] Art Bell:  
+Ed?
 
 [02:43:40] Ed Dames:  
 This field is in the current vernacular is called continuity of consciousness. What, assuming that we're still conscious as entities, do we if we maintain our identity? What were we before coming into physical body?

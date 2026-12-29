@@ -91,7 +91,7 @@ Absolutely, yeah. Now, what were to happen if this New World Order went forward 
 None at all.
 
 [00:20:58] Caller 2:  
-Well, so what?
+Well, so what if-
 
 [00:20:59] Art Bell:  
 I mean, what is this New World Order leadership going to do? Are they going to crawl into these newly dug tunnels under the ground, while the population up here flops about like so many fish out of water, dying? And they're living in luxury in their holes in the ground. I don't know. Doesn't sound like exactly an inviting lifestyle to me. But you never know what could be going on in the world and what those guys might be planning. From the high desert in the darkness, I'm Art Bell and this is Coast to Coast AM.
@@ -1831,7 +1831,13 @@ I am aware they were very interested in that, and at one time all of that was th
 Well,
 
 [02:38:50] Art Bell:  
-Ball lightning, ah, a myth. Well, no, it's not.
+Ball lightning, ah, a myth.
+
+[02:38:51] William Louis McDonald:  
+Linda has determined-
+
+[02:38:52] Art Bell:  
+Well, no, it's not.
 
 [02:38:53] William Louis McDonald:  
 Yeah, exactly. Linda has determined that there perhaps are plasma probes that operate similar to the machine systems, but they're plasma.

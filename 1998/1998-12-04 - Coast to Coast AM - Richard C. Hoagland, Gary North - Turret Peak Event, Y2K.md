@@ -764,7 +764,7 @@ And he's obviously an Art Bell listener.
 Really?
 
 [00:34:04] Caller 6 (Eric):  
-So anyway, Bell, I'll get in touch with them because quite frankly, they need you more than you need them.
+So anyway, Bell, I'll get in touch with them because quite frankly, they need you more than you need them. So-
 
 [00:34:09] Art Bell:  
 Well, please. I'm now again-
@@ -773,7 +773,7 @@ Well, please. I'm now again-
 A man can dream, can't he?
 
 [00:34:15] Art Bell:  
-I am on another TV hiatus. I'm telling you, I work myself to the bone. I work myself to the bone. Those guys are so professional, and I'm such a rank amateur at television. I could spend a lot of time grieving about this on the air, but it will be on November 22nd.
+I am on another TV hiatus. I'm telling you, I worked myself to the bone. I worked myself to the bone. Those guys are so professional, and I'm such a rank amateur at television. I could spend a lot of time grieving about this on the air, but it will be on November 22nd.
 
 [00:34:38] Caller 6 (Eric):  
 You mean January?
@@ -990,7 +990,7 @@ They say.
 [00:53:29] Art Bell:  
 They say. Now, we're going to break here because it's the bottom of the hour already. "They say" is the key line. Now, if every American who had money in the bank went to withdraw just a modest amount to get ready for what might be coming, doing the old George Bush prudent thing, what do you suppose would happen? See, now there's about say 200 million who could do that, or more. Anyone but $1,000, and we'll do the math. We'll be right back.
 
-This is Coast to Coast AM again with Gary North. And Gary and I had a private conversation once. He said, "All right, you know, I'm pretty concerned about talking about preparation with regard to having cash on hand, because I don't want to be seen as contributing to a bank run." Well, since 60 Minutes aired the fact that Fed is printing $50 billion because they're anticipating something or another, I guess we can talk about it. They've opened the door. We talked a little bit about it, but kind of shied away from it because we really don't want to contribute to a disaster, and we don't want to contribute to it, but Gary, $50 billion. Let us begin there. They're going to, they are printing $50 billion. If there is a problem, if there is a bank run, how much good is $50 billion going to do?
+This is Coast to Coast AM again with Gary North. And Gary and I had a private conversation once. He said, "Art, you know, I'm pretty concerned about talking about preparation with regard to having cash on hand, because I don't want to be seen as contributing to a bank run." Well, since 60 Minutes aired the fact that Fed is printing $50 billion because they're anticipating something or another, I guess we can talk about it. They've opened the door. We talked a little bit about it, but kind of shied away from it because we really don't want to contribute to a disaster, and we don't want to contribute to it, but Gary, $50 billion. Let us begin there. They're going to, they are printing $50 billion. If there is a problem, if there is a bank run, how much good is $50 billion going to do?
 
 [00:55:04] Gary North:  
 Art, I've covered this on my website. I've been tracking this thing for about two years now, and I really appreciate the fact that you put a link tonight to it. And of course, the result is it's practically jammed up because you must have about a zillion listeners.

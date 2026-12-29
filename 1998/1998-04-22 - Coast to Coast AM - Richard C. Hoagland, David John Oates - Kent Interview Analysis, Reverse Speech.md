@@ -191,7 +191,13 @@ In San Diego, so we had a tight time window here because had to be here, so he w
 So to continue the protection.
 
 [00:14:24] Richard C. Hoagland:  
-To continue the protection and you know just being visible. My whole thesis is that this stuff can only go on when the light is not shone upon it. Right. As soon as you shine a flashlight, the cockroaches scurry and run under the beds.
+To continue the protection and you know just being visible. My whole thesis is that this stuff can only go on when the light is not shone upon it.
+
+[00:14:33] Art Bell:  
+Right.
+
+[00:14:33] Richard C. Hoagland:  
+As soon as you shine a flashlight, the cockroaches scurry and run under the beds.
 
 [00:14:38] Art Bell:  
 Right.
@@ -665,7 +671,19 @@ Yeah, okay.
 It shall I? Clever, clever, right?
 
 [00:46:02] David John Oates:  
-Yeah, exactly correct. And it immediately raised a question in my mind because it was clearly another agenda. It wasn't related to what he was saying. Right. And that always raises warning bells in my mind when I see that type of thing.
+Yeah, exactly correct. And it immediately raised a question in my mind because it was clearly another agenda. It wasn't related to what he was saying.
+
+[00:46:16] Art Bell:  
+Right.
+
+[00:46:17] David John Oates:  
+Forwards.
+
+[00:46:18] Art Bell:  
+Right.
+
+[00:46:18] David John Oates:  
+And that always raises warning bells in my mind when I see that type of thing.
 
 [00:46:22] Art Bell:  
 Gotcha.
@@ -1040,7 +1058,13 @@ Now keep in mind that Houston was the day after the event that he was allegedly 
 Yes.
 
 [01:02:37] Richard C. Hoagland:  
-As they were being downlinked to Earth at around noon, Clinton and Goldin and a congressman from the Houston district, congressional district, were giving a series of short speeches to the crowd at the Johnson Space Center in Houston. Yup. And they kept talking about a manned mission to Mars.
+As they were being downlinked to Earth at around noon, Clinton and Goldin and a congressman from the Houston district, congressional district, were giving a series of short speeches to the crowd at the Johnson Space Center in Houston.
+
+[01:02:53] Art Bell:  
+Yup.
+
+[01:02:54] Richard C. Hoagland:  
+And they kept talking about a manned mission to Mars.
 
 [01:02:57] Art Bell:  
 I recall.

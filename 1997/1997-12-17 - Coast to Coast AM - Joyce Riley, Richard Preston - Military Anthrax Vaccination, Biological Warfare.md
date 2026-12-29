@@ -1945,10 +1945,10 @@ To these catastrophes.
 No, you're right. I mean, traditionally, when it really gets out of control, the National Guard is the group you call. Where are you calling from, sir?
 
 [02:51:52] Caller 18:  
-I'm calling from the state of Missouri, and I rather not give you my name.
+I'm calling from the state of Missouri, and I'd rather not give you my name.
 
 [02:51:55] Art Bell:  
-That's right.
+That's all right.
 
 [02:51:56] Caller 18:  
 For okay,
@@ -1960,7 +1960,13 @@ we'll just call you Missouri.
 Excuse me, Kansas City, Missouri.
 
 [02:52:01] Art Bell:  
-Yeah, we'll call you Kansas City, and we'll make Missouri your last name.
+Yeah, we'll call you Kansas City, and we'll make
+
+[02:52:03] Caller 18:  
+Okay.
+
+[02:52:03] Art Bell:  
+Missouri your last name.
 
 [02:52:04] Caller 18:  
 Okay, Art. And the thing is, if I could get the help of you and your listeners to have them call their state senators and congressmen to put a stop to this, it would be greatly appreciated. Because, like I said, once they get rid of the infantry units, since we're on the ground, we're well trained to prepare and deal with these types of situations in nuclear, chemical, and biological attacks.
@@ -2157,11 +2163,8 @@ Away with you! Yes, I look. I don't deny that fasting is probably a very good th
 [03:06:15] Caller 23 (Rittmeister Gerhard):  
 Well, that's easy to follow.
 
-[03:06:18] Art Bell:  
-Good evening.
-
-[03:06:20] Caller 23 (Rittmeister Gerhard):  
-This is Rittmeister Gerhard in the Bolshevism, Bolshevism by the Bay, otherwise known as the San Francisco Bay Area.
+[03:06:18] Caller 23 (Rittmeister Gerhard):  
+Good evening. This is Rittmeister Gerhard in the Bolshevism, Bolshevism by the Bay, otherwise known as the San Francisco Bay Area.
 
 [03:06:28] Art Bell:  
 Well, what kind of trouble are you going to get into tonight?
@@ -2242,7 +2245,13 @@ You're on a cell phone. Oh boy, it's one of those new digital things.
 Yeah, PCS.
 
 [03:10:54] Art Bell:  
-Yeah, let me tell you, one step in reverse for mankind. I've been listening to these now for about a week or two. I've you're about second or third caller, and all of them sound. It's kind of like you're underwater.
+Yeah, let me tell you, one step in reverse for mankind. I've been listening
+
+[03:10:59] Caller 24:  
+Yeah.
+
+[03:10:59] Art Bell:  
+to these now for about a week or two. You're about second or third caller, and all of them sound. It's kind of like you're underwater.
 
 [03:11:06] Caller 24:  
 Yeah, I get that all the time.
@@ -2386,7 +2395,13 @@ You are in office, right?
 Well, I've thought about it, to tell you the honest truth, but unfortunately, I'm a fellow that works with my hands and produces real tangible results in the world.
 
 [03:19:58] Art Bell:  
-Well, pursue it, my friend, because you're just the kind of guy we have in Washington-well-spoken or under the gun. Right? I mean, isn't that good? You ask a very direct question with regard to the scenario that he set up, and he gives you a totally different answer. That is political material, if I've ever heard it. West of the Rockies, you're on the air. Hello.
+Well, pursue it, my friend, because you're just the kind of guy we have in Washington.
+
+[03:20:04] Caller 26 (Wolf):  
+Well-spoken or under the gun?
+
+[03:20:10] Art Bell:  
+Right? I mean, isn't that good? You ask a very direct question with regard to the scenario that he set up, and he gives you a totally different answer. That is political material, if I've ever heard it. West of the Rockies, you're on the air. Hello.
 
 [03:20:26] Caller 27:  
 Hello, Art.

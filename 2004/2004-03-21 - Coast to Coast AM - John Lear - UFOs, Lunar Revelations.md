@@ -758,7 +758,7 @@ You know, when considering the manner of our creation and maintenance, this isn'
 And before I answer that, Art, I just want to tell you that Bad Boy at the Fantastic Forum says hello.
 
 [01:08:46] Art Bell:  
-You, Ben.
+You bet.
 
 [01:08:47] John Lear:  
 Now, as to what NASA knows, they know everything. I mean, they know Venus is a normal planet like Earth. It doesn't have all that you know glowing hot molten lava and 90 bars of pressure, and you know it's ridiculous. They know everything on the that's on the moon. They know Mars. You know, for all I know, and I certainly at one time did think that we already had some kind of a base on Mars and the reason I thought that is I was going to get to talk to somebody who went there. Now when you go either to the moon or these supposed bases we have on the moon or Mars, it's a one-way trip. You cannot come back because they don't want any chance of anybody finding out about it. And for some reason this guy had come back and I was going to get a chance to talk to him. He lived in I think south of San Francisco somewhere, and we got right down to where I was going to get to meet this guy, and then all of a sudden, you know, called the number and it was a although it was the same number, you know, we had been using now it changed. There was a family using that number, and they said they had had it for 15 years, and so on and so on. But they know all that stuff. They know, for instance, the spaceships in the rings of Saturn.
@@ -1390,8 +1390,11 @@ And I was taking to heart what you said about what's going on on the side of the
 [01:56:55] John Lear:  
 I don't understand the question.
 
+[01:56:57] Art Bell:  
+Well-
+
 [01:56:57] Caller 2:  
-Well, I mean, do you agree with what I said? I mean,
+I mean, I mean, do you agree with what I said? I mean,
 
 [01:57:00] Art Bell:  
 It was more. I guess it was more of a statement. He's saying that yes, they have they control our souls, in fact, and that our government or some portion of it understands this, and they don't. They don't want us to know that because that would yield or it would eclipse their control over us.
@@ -1904,7 +1907,13 @@ I think I'm still here.
 You are there. Okay.
 
 [02:24:24] Caller 9:  
-Continue. I'm trying to find out if you think that maybe gravity would be some kind of a living force, and if time was also part of the grand experiment.
+All right.
+
+[02:24:24] Art Bell:  
+Continue.
+
+[02:24:25] Caller 9:  
+Yeah, I'm trying to find out if you think that maybe gravity would be some kind of a living force, and if time was also part of the grand experiment.
 
 [02:24:34] Art Bell:  
 Huh.

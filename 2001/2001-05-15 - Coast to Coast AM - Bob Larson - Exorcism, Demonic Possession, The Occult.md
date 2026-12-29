@@ -490,23 +490,29 @@ Shane was in Chesapeake, West Virginia, and it was in a public meeting in a scho
 [00:45:04] Art Bell:  
 All right, let's do it. Here it is.
 
-[00:45:08] Bob Larson (recording):  
-So I do.
+[00:45:09] Bob Larson (recording):  
+Say, "I, Death."
 
-[00:45:12] Shane (recording):  
-I do.
+[00:45:11] Shane (recording):  
+I, Death.
 
 [00:45:13] Bob Larson (recording):  
-Renounce. Say I renounce.
+Renounce. Say, "I renounce." Say, "I renounce."
 
-[00:45:17] Shane (recording):  
-So I renounce.
+[00:45:19] Shane (recording):  
+I renounce.
 
 [00:45:24] Bob Larson (recording):  
-I renounce all claims. All claims. All claims. To shame.
+All claims. All claims.
+
+[00:45:28] Shane (recording):  
+All claims.
+
+[00:45:32] Bob Larson (recording):  
+To Shane.
 
 [00:45:36] Shane (recording):  
-To shame.
+To Shane.
 
 [00:45:41] Art Bell:  
 That's really that's difficult to listen to. That was coming out of a young man,
@@ -613,11 +619,50 @@ What is your name? Who are you?
 [00:53:11] Jeff (recording):  
 I am anger, and I am lies. I am cheat. I am steal, and I am murder.
 
-[00:53:18] Bob Larson (recording):  
-I bind all those functions of cheating, lying, stealing, murdering, and all those parts. I bind them together right now. I bind them together. See, I anger. I anger. Murder and the rest. Murder and the rest. Remove the curse. Remove the curse from this man. From this man and his children. And his children and all future generations.
+[00:53:19] Bob Larson (recording):  
+I bind all those functions of cheating, lying, stealing, murdering, and all those parts. I bind them together right now. I bind them together. Say, "I, Anger."
 
-[00:53:47] Art Bell:  
-Good Lord. You used the word. You bind. Yes, bind. I am familiar with witchcraft, Reverend? Witches use the word "bind."
+[00:53:30] Jeff (recording):  
+I, Anger.
+
+[00:53:32] Bob Larson (recording):  
+Murder and the rest.
+
+[00:53:33] Jeff (recording):  
+Murder and the rest.
+
+[00:53:34] Bob Larson (recording):  
+Remove the curse.
+
+[00:53:36] Jeff (recording):  
+Remove the curse.
+
+[00:53:38] Bob Larson (recording):  
+From this man.
+
+[00:53:39] Jeff (recording):  
+From this man.
+
+[00:53:40] Bob Larson (recording):  
+And his children.
+
+[00:53:42] Jeff (recording):  
+And his children.
+
+[00:53:44] Bob Larson (recording):  
+And all future generations.
+
+[00:53:47] Jeff (recording):  
+Generations!
+
+[00:53:51] Art Bell:  
+Good Lord. You used the word, "You bind."
+
+[00:53:56] Bob Larson:  
+Yes.
+
+[00:53:57] Art Bell:  
+Bind. I am familiar with witchcraft, Reverend. Witches use the word "bind."
 
 [00:54:04] Bob Larson:  
 Yes. Well, Christ established the principle. He said, "Whatsoever you bind on earth shall be bound; whatsoever you loose on earth shall be loosed." And that was spoken to Peter and to his disciples as part of the authority that He would give Christians. And so, as we come against evil, we bind it. It's a term of restraint. And so, what I'm doing is saying I restrain you from your evil and expressing it. And in this case, from attacking me physically.
@@ -848,13 +893,25 @@ Oh, very very frequently I run into these cases where, unbeknownst to the indivi
 I. Well, let's play this, and then I'll ask.
 
 [01:14:40] Chris (recording):  
-What would you have of me? What judgment? Of course.
+What would you have of me? What?
 
-[01:14:48] Bob Larson (recording):  
+[01:14:45] Bob Larson (recording):  
+Judgment.
+
+[01:14:47] Chris (recording):  
+Of course.
+
+[01:14:49] Bob Larson (recording):  
 Who are you? Who else is there?
 
-[01:14:59] Chris (recording):  
-Generations. Generations. Lust is here.
+[01:14:57] Chris (recording):  
+Pornography.
+
+[01:15:00] Bob Larson (recording):  
+Did you say pornography?
+
+[01:15:01] Chris (recording):  
+Pornography! Lust! Guilt! Guilt! Guilt! Guilt! Guilt! Guilt! Generations. Generations. Lust is here.
 
 [01:15:13] Bob Larson (recording):  
 What do you mean generations?
@@ -895,14 +952,26 @@ This was professional cameras. I mean, this was a major three camera shoot that 
 [01:16:43] Art Bell:  
 All right, one more time. Listen very, very carefully to the quality of the voice. About in the middle of all this, listen very carefully.
 
-[01:16:52] Chris (recording):  
-What would you have of me? What judgment? Of course.
+[01:16:53] Chris (recording):  
+What would you have of me? What?
+
+[01:16:58] Bob Larson (recording):  
+Judgment.
+
+[01:16:59] Chris (recording):  
+Of course.
 
 [01:17:01] Bob Larson (recording):  
-Who are you? Who else is there? Did you say pornography?
+Who are you? Who else is there?
 
-[01:17:23] Chris (recording):  
-Generations. Lust is here.
+[01:17:10] Chris (recording):  
+Pornography.
+
+[01:17:12] Bob Larson (recording):  
+Did you say pornography?
+
+[01:17:13] Chris (recording):  
+Pornography! Lust! Guilt! Guilt! Guilt! Guilt! Guilt! Guilt! Generations. Generations. Lust is here.
 
 [01:17:26] Bob Larson (recording):  
 What do you mean generations?
