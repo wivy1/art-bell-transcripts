@@ -1205,10 +1205,10 @@ No.
 So you just walked out?
 
 [00:59:00] Travis Walton:  
-Yeah.
+Yeah. Yeah.
 
 [00:59:02] Art Bell:  
-Yeah. They went to the right, so you went to the left. Yeah, that'd be my choice, too.
+And they went to the right, so you went to the left. Yeah, that'd be my choice, too.
 
 [00:59:05] Travis Walton:  
 Yeah. Well, I tried to find a way out. And push some buttons and controls and things, you know, trying to open a door, crazy, desperate sort of things.
@@ -1514,10 +1514,10 @@ Let me go back just for a second to that moment when Travis phoned home, so to s
 It didn't happen like that with me. I wasn't the brother-in-law he called. Again, like I said earlier, they kind of used my character throughout the movie for a lot of things, even though I was present throughout this entire time and a kind of a lead character in the thing. They gave me the role of doing certain things like calling the police initially and then again, being the one that Travis called from telephone booth. You know.
 
 [01:15:08] Art Bell:  
-Right. No, I understand that, that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, "Guess what?" Right.
+Right. No, I understand that, that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, "Guess what?"
 
-[01:15:14] Mike Rogers:  
-Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and picked him up, he- he was- actually had already been transported down to Phoenix, and was beginning this process of being analyzed by doctors and hypnotists and psychotherapists and every expert that they could throw at him.
+[01:15:13] Mike Rogers:  
+Right. Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and picked him up, he- he was- actually had already been transported down to Phoenix, and was beginning this process of being analyzed by doctors and hypnotists and psychotherapists and every expert that they could throw at him.
 
 I didn't even know that he was returned for almost a whole day after he had actually been returned. I- nobody had even told me for a long time. Of course, when I did learn of it, you know, I was elated. I was, I was thrilled. I was, I was relieved. You know, and-
 

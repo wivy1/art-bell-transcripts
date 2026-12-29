@@ -1267,13 +1267,25 @@ Well, and I think people get confused and they think of some sort of mad scienti
 I know.
 
 [01:51:03] Jim Larranaga:  
-But it's not that. It's full many experiments going on.
+But it's not that. It's many experiments going on.
 
 [01:51:07] Art Bell:  
-Pulling this giant knife switch, right? With giant bolts of lightning issuing forth, that kind of thing. It's not.
+Pulling this giant knife switch, right? With
+
+[01:51:09] Jim Larranaga:  
+Yeah.
+
+[01:51:10] Art Bell:  
+giant bolts of lightning issuing forth,
+
+[01:51:11] Jim Larranaga:  
+Yeah.
+
+[01:51:11] Art Bell:  
+that kind of thing.
 
 [01:51:12] Jim Larranaga:  
-It's not that simplistic.
+It's not, it's not that simplistic, but
 
 [01:51:13] Art Bell:  
 I know.
@@ -1297,7 +1309,13 @@ Listen to the KFI.
 Yes, sir.
 
 [01:51:38] Caller 9 (Brad):  
-And you guys said earlier about the they thought the world was flat and stuff. No, that's just what we got taught in school. There was of people back then that knew the world was round. They had the Piri Reis map and all that stuff.
+And you guys said earlier about the they thought the world was flat and stuff. No, that's just what we got taught in school. There was plenty of people back then that knew the world was round. They had
+
+[01:51:48] Jim Larranaga:  
+Yeah, that's true, yeah.
+
+[01:51:49] Caller 9 (Brad):  
+the Piri Reis map and all that stuff.
 
 [01:51:50] Art Bell:  
 Right.

@@ -968,7 +968,7 @@ And by the way, when you finally saw *October Sky*, were you as moved by that mo
 Very much so. I've seen at least 10 times. Very much so.
 
 [01:03:57] Art Bell:  
-10 times. Yeah, I've seen it going on probably 10 times. All right, Ky Michaelson, hold it right there. He built most of the rockets in October Sky. What a movie that was! And he's planning to launch a rocket into space. And I've got to go look at the big Kahuna. For years, I have wanted to put a really big rocket right out on my front lawn. And I didn't know if I'd need a license for that. But I guess if, like a gun, it's not loaded, there's nobody around here to know that. So cool out there. So that's what I'm going to be doing, I guess, building a rocket. I'm Art Bell, and this is Coast to Coast AM, through the night like a freight train.
+10 times. You know, I've seen it going on probably 10 times. All right, Ky Michaelson, hold it right there. He built most of the rockets in October Sky. What a movie that was! And he's planning to launch a rocket into space. And I've got to go look at the big Kahuna. For years, I have wanted to put a really big rocket right out on my front lawn. And I didn't know if I'd need a license for that. But I guess if, like a gun, it's not loaded, there's nobody around here to know that. So cool out there. So that's what I'm going to be doing, I guess, building a rocket. I'm Art Bell, and this is Coast to Coast AM, through the night like a freight train.
 
 [01:06:45] Art Bell:  
 Oh, I've got to ask real quick. Hey, Ky, the front of your website there,
@@ -1121,7 +1121,10 @@ And you know, like I say, we've made a lot of different rocket motors through th
 Did you ever see that urban legend thing about the guy who put the JATO rockets?
 
 [01:11:36] Ky Michaelson:  
-Yeah, it's not true. It's not true.
+Yeah, it's not true.
+
+[01:11:37] Art Bell:  
+It's not true?
 
 [01:11:38] Ky Michaelson:  
 No, as a matter of fact, there's a show called The Urban Legend, and they just recreated that stunt. I put a bid on it, but I was a little high on, so I didn't get it. So somebody else got it. But
@@ -2360,7 +2363,13 @@ Hi, how are you?
 I'm fine.
 
 [02:19:40] Caller 7:  
-Interesting show. Thank you. I have a theory, a question about a theory that I have about his red tape situation. Then I have a suggestion for payload. My first question is: Do you think that with all the red tape and nonsense you've had to go through to try to launch this personal rocket into space? Do you think that maybe the government is afraid that if you're successful in doing this, that you may be approached, or maybe even yourself or your crews kidnapped by foreign entities, and forced you to hand over the technology? I'm not ready for that
+Interesting show.
+
+[02:19:41] Art Bell:  
+Thank you.
+
+[02:19:42] Caller 7:  
+I have a theory, a question about a theory that I have about his red tape situation. Then I have a suggestion for payload. My first question is: Do you think that with all the red tape and nonsense you've had to go through to try to launch this personal rocket into space? Do you think that maybe the government is afraid that if you're successful in doing this, that you may be approached, or maybe even yourself or your crews kidnapped by foreign entities, and forced you to hand over the technology? I'm not ready for that
 
 [02:20:13] Ky Michaelson:  
 One, but you know, I mean, I'm here to protect our hobby and our sport. And if somebody from another country was to say something to me, I definitely would. I mean, I would turn that over to the proper authorities because I mean, we want to protect what we've done. But who knows what's out there? I mean, you know, this day and age, anything is possible.

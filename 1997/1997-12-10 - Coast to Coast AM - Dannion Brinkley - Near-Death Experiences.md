@@ -508,7 +508,7 @@ Oh, it used to be so aggravating.
 Yeah.
 
 [00:41:55] Dannion Brinkley:  
-I would pull it down the street, and I because you know I have to do my stuff, when you have a near-death experience, aren't the first one? The first one is to this day the most amazing one to me because I brought back from it stuff that I that has now become the future. Not only the perceptive nature, which is where you think you see the future, I see mostly the present of where that person is or what caused that person or that particular event to occur are the two things I normally see because I focus on hospice work and I use and I try to train these techniques and the CIA in the foundation that I have called Compassion in Action, which you know everything about the hospice work. We will train people to be able to be perceptive.
+I would pull it down the street, and I because you know I have to do my stuff, when you have a near-death experience, Art, the first one- the first one is to this day the most amazing one to me because I brought back from it stuff that I that has now become the future. Not only the perceptive nature, which is where you think you see the future, I see mostly the present of where that person is or what caused that person or that particular event to occur are the two things I normally see because I focus on hospice work and I use and I try to train these techniques and the CIA in the foundation that I have called Compassion in Action, which you know everything about the hospice work. We will train people to be able to be perceptive.
 
 [00:42:45] Art Bell:  
 Basically, once you've died, you can explain to somebody what they are about to go through.
@@ -566,7 +566,7 @@ In one of the most puzzling visions of all, I saw an army of women in black robe
 In other parts of the world, torrential rainstorms had gouged out the earth, eating away topsoil and creating rivers of thick dark mud. People were starving in this vision. They were begging for food on the streets, holding out bowls and cups and even their hands in hopes that somebody or something would offer them a scrap to eat. In some of the pictures, people had given up or were too weak to beg and were curled on the ground, waiting for the gift of death. I saw civil wars breaking out in Central and South America, and the rise of socialist governments in all of these countries before the year 2000. As these wars intensified, millions of refugees streamed across the U.S. border, looking for a new life in North America. Nothing we did could stop the immigrants. They were driven by fear of death and loss of confidence in God. I saw millions of people streaming north out of El Salvador and Nicaragua, and more millions crossing the Rio Grande into Texas. There were so many of them that we had to line the border with troops and force them back across the river. The Mexican economy was broken by these refugees and collapsed under the strain. Is that accurate, Dannion?
 
 [00:48:11] Dannion Brinkley:  
-And 21 years old. You're reading something, Art. And someone who's just done this. I mean, they've written it better than I wrote it in the book. Who's whoever sent this to you? But you are reading a statement that is literally 22 years old.
+And 21 years old. You're reading something, Art. And someone who's- who's just done this. I mean, they've written it better than I wrote it in the book. Who's whoever sent this to you? But you are reading a statement that is literally 22 years old.
 
 [00:48:30] Art Bell:  
 Mm.
@@ -646,7 +646,13 @@ You know, there's thousand people and more scraps of paper and the dates and wha
 Dannion, that was so severe. What I read. Is there anything that has occurred between then and now that has caused you to change your mind about the ultimate prophecies?
 
 [00:53:24] Dannion Brinkley:  
-Yes. Okay. And I knew it would come. I mean, I when I went through this last experience, and I don't want to get there quite yet, but when I went through this last experience, I discovered something. I discovered something about myself, and I discovered something about the whole framework of what I'm trying to do and what we're all trying to do, but also a way to achieve it faster. I mean, there's some really good stuff, and I'm still growing in it. Art, you know, I study it and think about it every day. You, because we talk so much and we're close friends. Well, I'm close friends with everybody who's listening. I'm just 47 years old and out here and growing in it. But when you know you don't die, you got to find something to do with your time. Sure. And I think people who listen to Art Bell are doing that. And that's what I think. And so when you hit this place where you're growing, and it's because you're in immense pain and they're drilling holes in your head and you know having seizures, but the seizure had its place too. I mean, it taught me, and what I learned from it is how to look at myself is the most important aspects of what it is about. But how I kept myself sane when I wanted it to go away through these 22 years. What the visions were, what I was told to do, the centers, hospice work, all these things I said for those years, I have done them, and it's witnessed. You know, you talk to the people, but this last time, I'm growing. Give me back a freedom that I didn't think I had, and they drill that hole on the exact same time and date. And what does that tell me? I mean, what would it tell me if it wasn't happening to me?
+Mm, yes.
+
+[00:53:27] Art Bell:  
+Okay.
+
+[00:53:28] Dannion Brinkley:  
+And I knew it would come. I mean, I when I went through this last experience, and I don't want to get there quite yet, but when I went through this last experience, I discovered something. I discovered something about myself, and I discovered something about the whole framework of what I'm trying to do and what we're all trying to do, but also a way to achieve it faster. I mean, there's some really good stuff, and I'm still growing in it. Art, you know, I study it and think about it every day. You, because we talk so much and we're close friends. Well, I'm close friends with everybody who's listening. I'm just 47 years old and out here and growing in it. But when you know you don't die, you got to find something to do with your time. Sure. And I think people who listen to Art Bell are doing that. And that's what I think. And so when you hit this place where you're growing, and it's because you're in immense pain and they're drilling holes in your head and you know having seizures, but the seizure had its place too. I mean, it taught me, and what I learned from it is how to look at myself is the most important aspects of what it is about. But how I kept myself sane when I wanted it to go away through these 22 years. What the visions were, what I was told to do, the centers, hospice work, all these things I said for those years, I have done them, and it's witnessed. You know, you talk to the people, but this last time, I'm growing. Give me back a freedom that I didn't think I had, and they drill that hole on the exact same time and date. And what does that tell me? I mean, what would it tell me if it wasn't happening to me?
 
 [00:55:13] Art Bell:  
 All right. Well, in a sense, you're jumping ahead now. So let us tell them the beginning of what happened to you. In other words, this most recent event. Don't go right to the 17th and the day of surgery, because I was there then. When did it begin? What happened?
@@ -772,7 +778,13 @@ Well, I think I did. You know, I just held on, and I didn't know what it was, an
 No, no, wait a minute. PTs. Everybody doesn't know what you're talking about. Your PTs are that's the count you do, right?
 
 [01:02:08] Dannion Brinkley:  
-Yeah, the PT is a blood test, right? And it determines how fast per second your blood will clot, and then it has a call the INR, which I don't really know what it stands for, but it's the line measure that you use based on the content of the blood.
+Yeah, the PT is a blood test.
+
+[01:02:10] Art Bell:  
+Right.
+
+[01:02:11] Dannion Brinkley:  
+And it determines how fast per second your blo- your blood will clot, and then it has a call the INR, which I don't really know what it stands for, but it's the line measure that you use based on the content of the blood.
 
 [01:02:27] Art Bell:  
 All right, so you got that test. You went and got the test.
@@ -2142,10 +2154,7 @@ You know, I drive people crazy with it, but I look at. We must pay attention to 
 Over my dead body.
 
 [02:33:06] Dannion Brinkley:  
-Well, over mine too.
-
-[02:33:07] Dannion Brinkley:  
-But that's what people must watch for, and they must listen to you, and they must research this out because for the freedoms that we have, they must be taken away. And I think the health care, because it exists from cradle to the grave, must be watched carefully and paid a lot of attention to. And I do a lot of that, and I put us in places like the CIA so people can be observant and also be of service.
+Well, over mine too, but that's what people must watch for, and they must listen to you, and they must research this out because for the freedoms that we have, they must be taken away. And I think the health care, because it exists from cradle to the grave, must be watched carefully and paid a lot of attention to. And I do a lot of that, and I put us in places like the CIA so people can be observant and also be of service.
 
 [02:33:30] Art Bell:  
 All right, my friend, you've done it. Obviously, you are better. You made it through four hours, just like that. It's gone. Show's over, and all that stuff. So you need to go back and rest. But you sure gave us your best, Dannie.

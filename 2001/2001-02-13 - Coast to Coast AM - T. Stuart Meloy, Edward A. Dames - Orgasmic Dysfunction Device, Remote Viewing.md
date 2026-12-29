@@ -2678,16 +2678,19 @@ Is that a Canadian accent?
 It is. I'm calling from Saskatoon, Saskatchewan, way in the middle of the country. Anyway, I'm not going to ask you about the devil thing because you have seen it, did it, done it. I know how you feel. Don't like to talk about it. But the question I got for you is actually I need some advice. Is I've been honing my skill lately. Like I've been able to look into people, so on and so forth. And like yourself, I ended up deciding to track. My area I wanted to track was child molesters. And I found a few intervened a couple times through anonymous letters and so on. And eventually the person was caught, and so on and so forth. But what's been happening lately, within the past months, is normally when I go to do some remote viewing, I'll sit there in meditation, and then I'll go out and remote view. But these images lately have been coming in. I won't even be like I'll be just standing at work, driving the car, shopping, all of a sudden, bang, in they come. No control.
 
 [03:23:40] Ed Dames:  
-That's not what technical remote viewing is about. We are in extreme control, rigorous control.
+That's not what technical remote viewing is about. We are in extreme control, rigorous control of perception.
 
 [03:23:45] Caller 6:  
 How do I get control? Is the question.
 
-[03:23:47] Ed Dames:  
+[03:23:47] Art Bell:  
 How do you what?
 
 [03:23:48] Caller 6:  
 How do I get control of it again?
+
+[03:23:49] Art Bell:  
+All right.
 
 [03:23:49] Ed Dames:  
 You have to be taught. You have to be taught how to do it. It's a skill like skiing or learning how to bake a cake or flying a plane. It's a rigorous skill, or learning how to structure a story or paragraph in English, or learning how perspective in art-it's structured and it is skill. It's not spontaneity, creative thinking, freehand. Free thinking is not allowed. We have rigid controls.
@@ -2750,7 +2753,13 @@ Okay. One more comment about something that we was. I was the Illuminati. Ed Dam
 Did you eat breakfast this morning or take the bus?
 
 [03:26:53] Art Bell:  
-All right. West of the Rockies. You're on the air with Major Ed Dames. Hello. Person with your radio on, hello. Going once, going twice, gone. First-time caller line, you're on the air. Hello, hello, hi.
+All right. West of the Rockies. You're on the air with Major Ed Dames. Hello. Person with your radio on, hello. Going once, going twice, gone. First-time caller line, you're on the air. Hello.
+
+[03:27:09] Caller 8 (Lori):  
+Hello.
+
+[03:27:09] Art Bell:  
+Hi.
 
 [03:27:10] Caller 8 (Lori):  
 This Art?
@@ -2768,7 +2777,13 @@ Well, he's right here. Just turn off your radio.
 Okay. Hi, my name's Lori. Calling from Clackamas, Oregon. I'm KEX 1190.
 
 [03:27:23] Art Bell:  
-Yes, Portland. Yes, of course.
+Yes, ma'am.
+
+[03:27:23] Caller 8 (Lori):  
+Portland.
+
+[03:27:24] Art Bell:  
+Yes, of course.
 
 [03:27:25] Caller 8 (Lori):  
 Yeah, my question for Ed, hi, Ed, nice to have you back on the air.
@@ -2777,13 +2792,7 @@ Yeah, my question for Ed, hi, Ed, nice to have you back on the air.
 Thank you.
 
 [03:27:29] Caller 8 (Lori):  
-With Art, of course, and, Art, welcome back.
-
-[03:27:32] Art Bell:  
-Thank you.
-
-[03:27:33] Caller 8 (Lori):  
-You make it an extraordinary story time in the evening, as we call it instead of daytime. My question for you, Ed, was, have you done any remote viewing? What do you think our theory is of the afterlife?
+With Art, of course, and, Art, welcome back. Thank you. You make it an extraordinary story time in the evening, as we call it instead of daytime. My question for you, Ed, was, have you done any remote viewing? What do you think our theory is of the afterlife?
 
 [03:27:49] Art Bell:  
 Well, we kind of did that one a little earlier.

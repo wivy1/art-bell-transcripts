@@ -232,13 +232,19 @@ She was in Guatemala and she was raped and tortured, or claims to have been rape
 Yes.
 
 [00:18:29] Caller 4:  
-But further claims that there was a U.S. citizen present during her torture who was giving orders to her captives. Certainly isn't the first time I've heard involvement of U.S. military in Guatemalan death.
+But further claims that there was a U.S. citizen present during her torture who was giving orders to her captives. Certainly isn't the first time I've heard involvement of U.S. military in-
 
 [00:18:41] Art Bell:  
-Yeah, there is another lady making a similar protest regarding the death of her husband,
+There is-
+
+[00:18:41] Caller 4:  
+In Guatemalan death-
+
+[00:18:42] Art Bell:  
+Yeah, there is another lady making a similar protest regarding the death of her husband.
 
 [00:18:47] Caller 4:  
-Right? Right. I've seen, I've seen and read about that as well. You know, regarding the Monroe Doctrine or the Prime Directive. I mean, certainly, we tend to get into these messy situations that we just don't have any business in. Certainly not not as far as death squads are concerned or Bosnia. I don't see what our goal is there. What our what our you know what direction we're heading.
+Right. Right. I've seen, I've seen and read about that as well. You know, regarding the Monroe Doctrine or the Prime Directive. I mean, certainly, we tend to get into these messy situations that we just don't have any business in. Certainly not not as far as death squads are concerned or Bosnia. I don't see what our goal is there. What our what our you know what direction we're heading.
 
 [00:19:20] Art Bell:  
 Well, I don't either. Sorry about the death of Ron Brown. They were going to try to do some rebuilding and get some money injected into the area, so that's tragic. But we are due to leave, and they say we will be out on time. And it is my firm opinion when we leave Bosnia, the fighting is going to resume.
@@ -739,7 +745,7 @@ Yes.
 Well, I would like to come again and visit. I was I used to I spent a lot of time at Clark Air Base there in the Philippines, and my wife, my wife is half Filipino.
 
 [00:50:05] Caller 11:  
-I'm half is a half Filipino.
+Your wife is a half Filipino?
 
 [00:50:08] Art Bell:  
 Yes.

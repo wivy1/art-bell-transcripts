@@ -1524,7 +1524,13 @@ Oh, it's just it's perfect.
 Oh really?
 
 [02:53:12] Art Bell:  
-Yes, and I'm going to. Well, I'm I'll do better than that. I'll show it to you, and you see, I'm doing this because I do understand the press, I do understand the media in America, and I understand this year what they're going to do to me. And so I am intent on preempting them. And if they really want to paint me into the corner, they're going to try to paint me into, which is sort of a occult millennium madness kind of corner. Then I'm going to make them. I'm going to make people laugh all the way because I'm going to put on my cape and my crown and my scepter and sword.
+Yes.
+
+[02:53:12] Caller 5:  
+Tell me about it.
+
+[02:53:12] Art Bell:  
+And I'm going to- Well, I'll do better than that. I'll show it to you, and you see, I'm doing this because I do understand the press, I do understand the media in America, and I understand this year what they're going to do to me. And so I am intent on preempting them. And if they really want to paint me into the corner, they're going to try to paint me into, which is sort of a occult millennium madness kind of corner. Then I'm going to make them. I'm going to make people laugh all the way because I'm going to put on my cape and my crown and my scepter and sword.
 
 [02:53:52] Caller 5:  
 And yes, and you shall have your flock, the neo geo people.

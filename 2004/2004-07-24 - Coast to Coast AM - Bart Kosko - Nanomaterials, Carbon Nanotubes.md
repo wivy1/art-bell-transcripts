@@ -275,16 +275,16 @@ Yeah.
 So, I mean, you know, a big rocket that took it off the atmosphere from the Earth.
 
 [00:38:12] Art Bell:  
-This is Saturn.
+This is Saturn, yeah.
 
 [00:38:13] Caller 7 (Jermaine):  
-Yeah. But it didn't really matter much from the moon, so it doesn't really take that much.
+But it didn't really matter much from the moon, so it doesn't really take that much to-
 
 [00:38:17] Art Bell:  
-Because the moon doesn't have that much gravity. No, that's right.
+That's because the moon doesn't have that much gravity.
 
-[00:38:20] Caller 7 (Jermaine):  
-But once you're not in space, what I'm trying to say is, it shouldn't be that difficult to reach the speed of light.
+[00:38:19] Caller 7 (Jermaine):  
+No, that's right. But once you're in outer space, what I'm trying to say is, it shouldn't be that difficult to reach the speed of light.
 
 [00:38:26] Art Bell:  
 Well, it may or may not be. Certainly, a gradual propulsion would eventually get you there. You know, they talk about light sails and things like that that would get you up near the speed of light. But theoretically, so far, we don't know of a way to exceed that. And since you cannot exceed it, it would take more lifetimes than I can calculate to get to the first black hole. It would take many, many lifetimes. So, and then there's that problem of exceeding the speed of light. First-time caller line, you're on the air.
@@ -860,10 +860,22 @@ I think they've really wanted to identify where you are right now. They can do t
 Yes.
 
 [01:30:24] Bart Kosko:  
-And playing with an octopus. Huh. And I don't know if you've ever done that.
+And playing with an octopus.
+
+[01:30:26] Art Bell:  
+Uh-huh.
+
+[01:30:26] Bart Kosko:  
+Shallows. And I don't know if you've ever done that.
 
 [01:30:28] Art Bell:  
-No, we all get our kicks in different ways. Okay. You know, playing with the octopus. All right.
+No, we all get our kicks in different ways.
+
+[01:30:30] Bart Kosko:  
+Okay.
+
+[01:30:31] Art Bell:  
+You know, playing with the octopus. All right.
 
 [01:30:33] Bart Kosko:  
 And the octopus would dart around from different colored corals and instantly change its color to match the coral.
@@ -1268,10 +1280,16 @@ Yeah.
 Right.
 
 [02:07:28] Bart Kosko:  
-As it is now,
+As it is now, we can't-
 
 [02:07:29] Art Bell:  
-We and that seems a lot like an act of creation, and it is not all that unreasonable to imagine it's an act was an act of creation, maybe even ongoing.
+And that seems a lot like an act of creation.
+
+[02:07:34] Bart Kosko:  
+But-
+
+[02:07:34] Art Bell:  
+And it is not all that unreasonable to imagine it's an act was an act of creation, maybe even ongoing.
 
 [02:07:41] Bart Kosko:  
 But you can imagine; people have speculated that there was a prior system of what are called superspaces, and this was just one little bubble that came into existence. You then still ask about the bubble factory, but I think you could you can posit stuff, Art, before the Big Bang. You can't test it though, and may never be able to test it. So it will always be like, for example, a lot of the components of string theory may always be beyond our ability to actually conduct a test that we could grasp.
@@ -1535,10 +1553,10 @@ All right, we've got to do this, so let us do it. Wildcard line, you're on the a
 Wow, talking to two of the greats.
 
 [02:36:06] Art Bell:  
-Well, thanks. But
+Well, thanks.
 
 [02:36:08] Caller 9:  
-Professor, your knowledge is fascinating and stimulating. Let me see if I can point this out through my nerves here from being on the radio, and I think it's perfect for the Art Bell show.
+But Professor, your knowledge is fascinating and stimulating. Let me see if I can point this out through my nerves here from being on the radio, and I think it's perfect for the Art Bell show.
 
 [02:36:18] Art Bell:  
 Go ahead.
@@ -1739,7 +1757,7 @@ About the nanotechnology and its possible effects on soft body armor. We're issu
 That's a good question, and the usual answer is it will add some weight, but hopefully not a prohibitive amount of weight.
 
 [02:47:18] Caller 14 (John):  
-Okay,
+Okay. Thank you.
 
 [02:47:19] Bart Kosko:  
 Unlike a smart ceramic, which tends to be much heavier.
@@ -1748,10 +1766,10 @@ Unlike a smart ceramic, which tends to be much heavier.
 So it will add weight.
 
 [02:47:23] Bart Kosko:  
-Some weight, of course, but, well, not-
+Some weight, of course, but-
 
-[02:47:25] Caller 14 (John):  
-As much maybe as a ceramic trauma plate.
+[02:47:24] Caller 14 (John):  
+Well, not as much maybe as a ceramic trauma plate.
 
 [02:47:27] Bart Kosko:  
 Right, not like that at all.

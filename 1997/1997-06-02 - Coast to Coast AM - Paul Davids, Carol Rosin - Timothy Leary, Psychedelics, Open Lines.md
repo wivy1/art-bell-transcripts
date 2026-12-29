@@ -3066,7 +3066,25 @@ It's clear, isn't it?
 Yeah, it is. It's great.
 
 [03:16:39] Art Bell:  
-It is the best. You know, I've seen a lot of these cams. You know, they've got them on streets and in different places, but I've never seen a system that delivers the kind of clarity that we're getting. It is. It's unreal. It really is. New technology. That is for sure. All right, my friend. Thank you. All righty. Take care. It is an amazing thing, and we're going to be testing this out. I don't know, over the next week or so, and trying to perfect it. So bear with us, if you would, as we make adjustments and try and get it all figured out. But it is something else. You're on the air, Coast to Coast AM with Art Bell. Good morning.
+It is the best. You know, I've seen a lot of these cams. You know, they've got them on streets and in different places, but I've never seen a system that delivers the kind of clarity that we're getting.
+
+[03:16:50] Caller 30 (Terry):  
+It is. It's unreal. It really is.
+
+[03:16:53] Art Bell:  
+New technology.
+
+[03:16:55] Caller 30 (Terry):  
+That is for sure.
+
+[03:16:56] Art Bell:  
+All right, my friend. Thank you.
+
+[03:16:57] Caller 30 (Terry):  
+All righty.
+
+[03:16:58] Art Bell:  
+Take care. It is an amazing thing, and we're going to be testing this out. I don't know, over the next week or so, and trying to perfect it. So bear with us, if you would, as we make adjustments and try and get it all figured out. But it is something else. You're on the air, Coast to Coast AM with Art Bell. Good morning.
 
 [03:17:15] Caller 31 (Chuck):  
 Good morning. I can't wait till Christmas when you put on your Santa Claus suit.

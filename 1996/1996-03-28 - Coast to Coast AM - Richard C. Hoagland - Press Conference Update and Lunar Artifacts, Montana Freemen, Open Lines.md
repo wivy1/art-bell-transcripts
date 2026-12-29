@@ -2298,7 +2298,13 @@ Newsweek, a Newsweek article called. Excuse me, I'm a little nervous here. Calle
 Not yet. Sounds interesting.
 
 [02:35:22] Caller 20 (Rio):  
-It was a cover story. Anyway, scientists from Berkeley University, and they had put an italics white scientists from Berkeley University were doing studies on genes. Right. And they took genes from all the known living races of man.
+It was a cover story. Anyway, scientists from Berkeley University, and they had put an italics white scientists from Berkeley University were doing studies on genes.
+
+[02:35:36] Art Bell:  
+Right.
+
+[02:35:36] Caller 20 (Rio):  
+And they took genes from all the known living races of man.
 
 [02:35:41] Art Bell:  
 Yes.
@@ -2520,7 +2526,7 @@ Thirty eight eighty five. How often do you get on?
 Well, how does about 10 minutes from now sound?
 
 [02:41:58] Caller 22:  
-That would sound good, but I'm wondering if I can hear you from Leavenworth to.
+That would sound good, but I'm wondering if I can hear you from Leavenworth to Pahrump.
 
 [02:42:02] Art Bell:  
 Oh, that's right, that's right, Leavenworth, huh?

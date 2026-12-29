@@ -254,10 +254,10 @@ It was. There was one in his ear.
 Stop. Stop.
 
 [00:42:19] Caller 3 (Max):  
-Anyway, it's dead now. He-
+Anyway, it's dead now. He killed it.
 
 [00:42:21] Art Bell:  
-Killed it. Well, good.
+Well, good.
 
 [00:42:22] Caller 3 (Max):  
 Listen, I want to go so you can get somebody else on. I appreciate it.
@@ -493,10 +493,16 @@ All right. Okay.
 If in their model, if consciousness was linked, if there was something that would empathically unite a lot of people for big global events
 
 [01:03:49] Art Bell:  
-In one single kind of thought pattern. Exactly.
+In one single kind of thought pattern. About some-
 
 [01:03:52] Richard C. Hoagland:  
-In other words, you're watching CNN about some specific event. See something happen all over the world simultaneously. Their idea, quantified and made scientific with proper protocols and predictions and all that, was that there may be maybe a measurable effect on these random number devices that would make them change from purely random to less random.
+Exactly. In other words, you're watching CNN-
+
+[01:03:54] Art Bell:  
+About some specific event.
+
+[01:03:55] Richard C. Hoagland:  
+And you see something happen all over the world simultaneously. Their idea, quantified and made scientific with proper protocols and predictions and all that, was that there may be maybe a measurable effect on these random number devices that would make them change from purely random to less random.
 
 [01:04:18] Art Bell:  
 How long have they been running this experiment?
@@ -1149,10 +1155,10 @@ Part of what I was trying to do in writing this piece was work therapy, because 
 You know what? You know what the good- You know what the really good thing about this is, Richard? The government really can't use it. Only we can use it.
 
 [01:53:22] Richard C. Hoagland:  
-Oh, people are. You know, only people-
+Oh, people are. You know, you gotta have a lot of people thinking.
 
-[01:53:25] Art Bell:  
-Talk about people power. I mean, only.
+[01:53:24] Art Bell:  
+Only, only people. Talk about people power. I mean, only.
 
 [01:53:27] Richard C. Hoagland:  
 It's the ultimate expression of democracy.
@@ -1545,7 +1551,7 @@ Suddenly,
 And suddenly, and it would be dramatically as well, and it would be gigantic news. Any other time, it's just that we're so overwhelmed with everything else that it's fallen between the cracks. And an obvious person to comment on this is you. And I know you. At least I hope you have comments on it, don't you?
 
 [02:21:21] Richard C. Hoagland:  
-Hi, of course I do. Well, several things.
+Of course I do. Well, several things.
 
 [02:21:24] Art Bell:  
 No, no, no, no, no.
@@ -1794,10 +1800,10 @@ But you know NASA can do a lot of things by remote control. There's a lot of way
 Which will do,
 
 [02:39:18] Richard C. Hoagland:  
-Which is a gadget which basically measures gamma rays.
+Which is a gadget which basically measures gamma rays. Okay?
 
 [02:39:22] Art Bell:  
-Okay. Okay.
+Okay.
 
 [02:39:23] Richard C. Hoagland:  
 And the gamma rays come from the surface of Mars, produced by the interaction of cosmic rays with the soil and what's under the soil, and in particular will interact with the hydrogen in the water molecule.

@@ -376,6 +376,9 @@ Yeah, no, that's okay. Either
 [00:37:00] Timothy O'Reilly:  
 I don't know, but I had this. I have a, not a question, a thought. It just came to me a couple of months ago. You know, these people when they do have this experience. Well, in my video, there was only one that really had a choice to stay or to come back. What about these people who do pass on, who do die, and let's say they did have a near-death experience, but they decided to stay, and they didn't come back?
 
+[00:37:30] Art Bell:  
+Um.
+
 [00:37:32] Timothy O'Reilly:  
 We don't know about them.
 
@@ -2064,8 +2067,11 @@ And so.
 [02:34:54] Art Bell:  
 Well, it was Dr. Horowitz. He was referring to Dr. Horowitz, who was a guest.
 
+[02:34:58] Caller 23 (Judy):  
+Uh-huh.
+
 [02:34:59] Art Bell:  
-Huh. But I think the news on the CDC was later than that book, so he was referring to something he had heard.
+But I think the news on the CDC was later than that book, so he was referring to something he had heard.
 
 [02:35:05] Caller 23 (Judy):  
 Uh-huh.
@@ -2259,8 +2265,11 @@ Oh, really?
 [02:42:12] Art Bell:  
 In American Medicine, Complete Series, volume number 8.
 
-[02:42:17] Art Bell:  
-Huh. And it's entitled "Hypothesis Concerning Soul Substance Together with Experimental Evidence of the Existence of Such Substance" by Duncan MacDougall, M.D., Haverhill, Massachusetts. And he did actual medical experiments with six human beings who died.
+[02:42:17] Caller 27 (Jack):  
+Uh-huh.
+
+[02:42:18] Art Bell:  
+And it's entitled "Hypothesis Concerning Soul Substance Together with Experimental Evidence of the Existence of Such Substance" by Duncan MacDougall, M.D., Haverhill, Massachusetts. And he did actual medical experiments with six human beings who died.
 
 [02:42:39] Caller 27 (Jack):  
 Okay.
@@ -2323,7 +2332,7 @@ Yes. That would be much appreciated if you could do that, because that sounds ve
 Ah, it is official. I mean, it's gone. Now they don't know what killed it, but what can kill a satellite and not even leave a trace of it in orbit?
 
 [02:44:10] Caller 28:  
-You say it was the Defense Department or something? They saw something coming toward it.
+You say it was the Defense Department or something? They had saw something coming toward it?
 
 [02:44:15] Art Bell:  
 NORAD, according to the- according to what I just read you here, NORAD. Yes.

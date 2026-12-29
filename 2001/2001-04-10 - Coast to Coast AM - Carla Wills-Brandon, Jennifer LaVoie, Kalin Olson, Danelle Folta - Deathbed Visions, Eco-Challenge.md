@@ -246,7 +246,13 @@ Passport control, yeah.
 All right, now these are the various checkpoints that you have to achieve along the way.
 
 [00:14:44] Jennifer LaVoie:  
-Yeah. Yes, you cannot skip one. There's 31 of them, and if you skip one, you get bounced. Yeah, they actually penalize you, or they actually you know disqualify you.
+Yeah. Yes, you cannot skip one. There's 31 of them, and if you skip one, you get-
+
+[00:14:48] Art Bell:  
+Bounced?
+
+[00:14:49] Jennifer LaVoie:  
+Yeah, they actually penalize you, or they actually you know disqualify you.
 
 [00:14:56] Art Bell:  
 I saw people go through more torture than I've ever seen before for voluntary torture. That is voluntary torture.
@@ -1316,7 +1322,7 @@ Ah.
 That's not uncommon.
 
 [01:31:34] Art Bell:  
-I can meet you here, story for story.
+I can meet you here, story for story. I had a-
 
 [01:31:38] Carla Wills-Brandon:  
 You can meet me? Oh, good.

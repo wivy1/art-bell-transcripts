@@ -31,7 +31,13 @@ East of the Rockies, you're on the air. Good morning.
 Hello, Art.
 
 [00:24:19] Art Bell:  
-Hi. Turn your turn down the radio. Turn it off.
+Hi. Turn your- turn your radio-
+
+[00:24:19] Caller 1 (Buddy):  
+Hold on, turn down my radio.
+
+[00:24:21] Art Bell:  
+Yes. Turn it off.
 
 [00:24:22] Caller 1 (Buddy):  
 Yes, turning it off.
@@ -115,7 +121,7 @@ Listen to me, if you're interested, don't you have you seen the ghost on my site
 I don't have a computer, Art, so I'd have to go to the library, and I get there so often, my job keeps me away.
 
 [00:26:50] Art Bell:  
-Well, we'll get it in the newsletter if you happen to get that. But this is incredible. I mean, if you can imagine something halfway materialized or dematerialized. And you can zoom in on this. I mean, you can download it, zoom in on it, and it holds together, and you can see this half being caught at zero. Anyway,
+Well, we'll get it in the newsletter if you happen to get that. But this is incredible. I mean, if you can imagine something halfway materialized or dematerialized. And you can zoom in on this. I mean, you can download it, zoom in on it, and it holds together, and you can see this half being caught. It's eerie. Anyway,
 
 [00:27:10] Caller 1 (Buddy):  
 I'd love to. One of these days, the computer will be in my future.
@@ -499,10 +505,10 @@ I'm sure sorry to hear that. Back today, they had tornadoes all across the South
 But I thought of that, and it really confirmed to me that this Ed Dames is incredible. Well, thanks a lot, Art. Just wanted to make that comment to you. Enjoy your time.
 
 [00:38:34] Art Bell:  
-All right, thank you. You may have a tough time getting departments. I wouldn't think Texas would necessarily be the first to embrace remote viewing. Some parts of Texas are pretty hard headed about stuff like that. Well,
+All right, thank you. You may have a tough time getting departments. I wouldn't think Texas would necessarily be the first to embrace remote viewing. Some parts of Texas are pretty hard headed about stuff like that.
 
 [00:38:49] Caller 6 (Jeff):  
-I'm going to try to go through our equivalent to California POST officers' standards and trainings and try to do this. I think it's a really good tool for cold cases.
+Well, I'm going to try to go through our equivalent to California POST officers' standards and trainings and try to do this. I think it's a really good tool for cold cases.
 
 [00:39:01] Art Bell:  
 I think Ed believes that as well. Thank you very much for the call and good luck. I saw a funny joke about Texas and Survivor. Anybody hear that one? I can't remember it properly to tell it to you, but it had something to do with a bumper sticker that you would have to put on your car. Be a new Survivor series, you know, after the Outback, and you'd have to put this bumper sticker on your car. Something about "Hi, I'm here to take your guns," and there was more to it. I don't think I can repeat it on the air, but you get the idea. And the challenge was to make it all the way from West Texas to East Texas and survive with that bumper sticker on your car. So I don't know. Texans are not exactly the first to rush in on something that's sort of on the edge here, but I don't know, maybe parts of Texas. All right, well one more time. Plus good music for a ghost, huh? This ghost photograph is the best in my opinion ever taken, and it's on my website right now. Just go to the What's New section. You'll see Montreal ghost. Oh my, half here and half there. Absolutely incredible. `www.artbell.com`. That's A-R-T-B-E-L-L dot com.
@@ -1460,7 +1466,10 @@ Well, it broke.
 Yeah.
 
 [01:56:31] David B. Sereda:  
-So have they lost the because of electrical electricity pulse in the tether?
+So have they lost the-
+
+[01:56:31] James Oberg:  
+Because of the electrical- electricity pulse in the tether.
 
 [01:56:35] Art Bell:  
 Yes.
@@ -1526,13 +1535,13 @@ What then?
 We saw it on television. We saw the images.
 
 [01:59:14] David B. Sereda:  
-Yeah, we saw image and then we saw the swarm. What is that? What is now called the swarm that maybe, you know, you're debunking, and you have that right. The one God's-
+Yeah, we saw image and then we saw the swarm. What is that? What is now called the swarm that maybe, you know, you're debunking, and you have that right. Considering-
 
 [01:59:24] James Oberg:  
-Mysterious.
+The water gods from Sirius, yeah.
 
 [01:59:25] David B. Sereda:  
-Yeah. Considering that you work or you're associated with NASA in the Brookings Report, I don't believe personally.
+Considering that you work or you're associated with NASA in the Brookings Report, I don't believe personally.
 
 [01:59:31] James Oberg:  
 What does it have to do with the Brookings Report?

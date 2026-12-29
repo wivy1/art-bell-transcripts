@@ -962,7 +962,13 @@ Huh.
 And you won't hear him say that, but you will hear the voice say, "Our death gate."
 
 [01:12:38] Art Bell:  
-Our death gate. There a death gate.
+Our death gate?
+
+[01:12:41] Brendan Cook:  
+Yeah.
+
+[01:12:41] Art Bell:  
+Our death gate.
 
 [01:12:42] Brendan Cook:  
 Yep.
@@ -1450,13 +1456,19 @@ Well, I mean, it really sounds like a an old B horror movie.
 [01:40:19] Art Bell:  
 Ah, it sounds exactly like an old B horror movie, and it sounds like something almost like a reduced tape speed. It sounds. If it's human, then it's a reduced tape speed, or it's some kind of creature, or God, I don't know what that would be, but it's awful. Whatever it is, absolutely awful. And you're certain that this was recorded at the proper speed.
 
+[01:40:46] Barbara McBeath:  
+Yes.
+
 [01:40:46] Brendan Cook:  
-Yes. Oh, yes, definitely.
+Oh, I- yes, definitely.
 
 [01:40:48] Art Bell:  
 There's no question about that.
 
 [01:40:49] Brendan Cook:  
+No.
+
+[01:40:49] Barbara McBeath:  
 No question.
 
 [01:40:55] Art Bell:  
@@ -1499,7 +1511,7 @@ Was that before or immediately after or during this thing? Do you think?
 No, it was at a different time. We went back there many times.
 
 [01:41:50] Art Bell:  
-I see. When you get something like this, I can see why you- That is so not good. Not good. That sound is not right. That sound is not.
+I see. When you get something like this, I can see why you would. That is so not good. Not good. That sound is not right. That sound is not.
 
 [01:42:26] Barbara McBeath:  
 I had interviewed a woman that used to work there when it was a working theater. When she was in high school, she worked there, and that was one reason why we went there. The she talked about activity that took place in that building when it was a theater.
@@ -2479,14 +2491,20 @@ I see. Okay. Okay. I see. Okay. Okay.
 [02:34:23] Art Bell:  
 You want to know the truth? That one bothers me more than any one you've got.
 
-[02:34:26] Barbara McBeath:  
+[02:34:26] Brendan Cook:  
 Really?
 
 [02:34:26] Art Bell:  
-Yeah. Yeah, it's because.
+Yeah.
+
+[02:34:27] Brendan Cook:  
+That's-
+
+[02:34:28] Art Bell:  
+Yeah, it's because-
 
 [02:34:30] Barbara McBeath:  
-You've seen, you've heard children. I mean, I have. I've heard children that sound just like that.
+Well, you've seen chi- you've heard children. I mean, I have. I've heard children that sound just like that.
 
 [02:34:36] Art Bell:  
 Yeah, I have too.
@@ -2833,11 +2851,17 @@ It happened to be there, and we didn't record anything. We didn't get anything i
 [02:43:39] Art Bell:  
 Oh, oh, that's too bad. Well, listen, I don't know how to thank you two for doing it again and doing it better than ever. This was really good, and I guess in the future, because you're doing it digitally, we have lots of good things to look forward to. And anybody wanting to get hold of these two, it's easy to do as close as your computer. GIS at Ghostpix. That's G-H-O-S-T-P-I-X dot com. `gis@ghostpix.com`, and you've got the snail mail address and so forth and so on. So, as always, I want to thank you two for being here and providing a really freaky, totally freaky night of entertainment.
 
+[02:44:25] Brendan Cook:  
+Thank you, Art.
+
 [02:44:25] Barbara McBeath:  
-Thank you for having us on, Art.
+Well, thank you for having us on, Art.
 
 [02:44:27] Art Bell:  
 You want to call that entertainment? I guess in a sense it is. Good night, you two.
+
+[02:44:32] Brendan Cook:  
+Good night.
 
 [02:44:32] Barbara McBeath:  
 Good night. Thank you.

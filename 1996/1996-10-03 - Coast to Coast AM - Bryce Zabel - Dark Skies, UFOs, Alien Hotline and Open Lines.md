@@ -590,10 +590,16 @@ And you know, I hope we. I guess that means the power has to go to the people. W
 In your series, you have something called the alien removal technique.
 
 [00:44:59] Bryce Zabel:  
-The alien rejection A R T
+The alien rejection technique.
 
-[00:45:01] Art Bell:  
-A R T yes
+[00:45:00] Art Bell:  
+Rejection technique.
+
+[00:45:01] Bryce Zabel:  
+A R T.
+
+[00:45:02] Art Bell:  
+A R T, yes.
 
 [00:45:02] Bryce Zabel:  
 And then of course people that practice it in the future will become known as artists.

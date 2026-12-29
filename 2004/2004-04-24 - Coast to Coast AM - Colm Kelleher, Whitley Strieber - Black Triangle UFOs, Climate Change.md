@@ -299,8 +299,11 @@ Yeah, in a town there where even things that are cut off and isolated are bursti
 [00:36:57] Art Bell:  
 Trying to figure out why.
 
+[00:36:59] Whitley Strieber:  
+Yeah, exactly.
+
 [00:36:59] Art Bell:  
-Yeah, exactly. Do you think that it could be electromagnetic radiation of some sort?
+Do you think that it could be electromagnetic radiation of some sort?
 
 [00:37:04] Whitley Strieber:  
 Well, again, I think it's probably not UFO related. I think it's probably a natural phenomenon. And again, if you want to find out more, go to the website, go to the search engine, which is the on the left-hand column about midway down the page, and just put in the word Sicily, S-I-C-I-L-Y, and you'll get all these stories right away. But in any case, it's disturbing to me because it again is a suggestion of the presence of a very bizarre unknown phenomenon that is in the case of Italy at least they're studying it, but I doubt very much that if it for example happened here in the United States there would be any study. Everyone would immediately be saying, oh well it must be this or it must be that.
@@ -805,10 +808,13 @@ Well, we I can go through the case pretty well because this was an entire family
 Of course.
 
 [01:43:53] Colm Kelleher:  
-And sure enough,
+And sure enough-
+
+[01:43:55] Art Bell:  
+They did.
 
 [01:43:56] Colm Kelleher:  
-they did get footprints. After a particularly intense series of encounters, they found this object embedded in the towel that was. It looked like a claw, a small claw, and this was physical evidence that was directly in association with a bunch of anomalous encounters, and we're talking dozens and dozens of encounters in different houses because this family moved a couple of times because of the high stress levels.
+They did get footprints. After a particularly intense series of encounters, they found this object embedded in the towel that was. It looked like a claw, a small claw, and this was physical evidence that was directly in association with a bunch of anomalous encounters, and we're talking dozens and dozens of encounters in different houses because this family moved a couple of times because of the high stress levels.
 
 [01:44:31] Art Bell:  
 I can imagine. All right, what did the claw turn out to be?
@@ -816,11 +822,11 @@ I can imagine. All right, what did the claw turn out to be?
 [01:44:34] Colm Kelleher:  
 Well, that was the interesting thing. We went to the wall on this case because we thought it was, you know, sufficiently interesting. We put it through multiple rounds of DNA analysis, and I'm talking seven or eight separate rounds of DNA analysis. First, several analyses came up with something that looked or did not match anything in the databases that we knew about.
 
-[01:45:01] Art Bell:  
-Eventually,
+[01:45:00] Art Bell:  
+Mm-hmm.
 
-[01:45:02] Colm Kelleher:  
-And there was some very, very talented people who worked on this project. Eventually, what they did was they went back to square one and used a completely different form of analysis. And eventually, they nailed what this object was. It was a terrestrial mundane mollusk, or it was a dried up snail that was embedded in the towel. And the reason that was, it took about nine months to do this project. The reason it was so difficult was that snails tend to secrete a thick mucus that is loaded with chemicals that stop the normal DNA analysis procedure.
+[01:45:01] Colm Kelleher:  
+Eventually- and there was some very, very talented people who worked on this project. Eventually, what they did was they went back to square one and used a completely different form of analysis. And eventually, they nailed what this object was. It was a terrestrial mundane mollusk, or it was a dried up snail that was embedded in the towel. And the reason that was, it took about nine months to do this project. The reason it was so difficult was that snails tend to secrete a thick mucus that is loaded with chemicals that stop the normal DNA analysis procedure.
 
 [01:45:51] Art Bell:  
 I see.
@@ -1084,7 +1090,7 @@ And this kind of physics is published in mainstream journals as a matter of cour
 But it's just one of those things that it is so frustrating. I mean, they fly in our skies, they crawl through holes that people see, they do all these things that people see without leaving physical trace and smoking guns. So I don't know. It kind of forces you into these areas. Let's kind of explore the phones and see what we get. First-time caller line, you're on the air with Colm Kelleher. Hello.
 
 [02:17:26] Caller 1:  
-Good morning. How are you today?
+Hi, good morning. How are you today?
 
 [02:17:28] Art Bell:  
 I'm fine. Where are you?
@@ -1366,10 +1372,10 @@ Do you know what your final conclusion was on that?
 Final conclusion on that was there was a compound called oxindole that was found that at higher levels in the eye fluid of that animal than a sham mutilated animal, and by sham mutilated animal I mean an animal that was retrieved from the slaughterhouse, left on the ground in a protected way away from scavengers and predators for two or three days, just like the Taliaferro animal was left, and then that eye fluid was put through exactly the same chemical analysis. When we did that experiment, we found in the mutilated animal up in Montana that oxindole seemed to be present in the eye fluid of that animal. Now, oxindole.
 
 [02:42:17] Art Bell:  
-Yes, thank you.
+Yes, thank you. What is it?
 
 [02:42:18] Colm Kelleher:  
-What is it? Oxindole is a at high levels is a sedative. It will cause animals or humans to lose consciousness. So, one possibility of that of finding oxindole in that animal was that the oxindole was used as a sedative. Now, I should also mention that at very low levels, oxindole is present in these animals, but not at the levels that we found it at.
+Oxindole is a at high levels is a sedative. It will cause animals or humans to lose consciousness. So, one possibility of that of finding oxindole in that animal was that the oxindole was used as a sedative. Now, I should also mention that at very low levels, oxindole is present in these animals, but not at the levels that we found it at.
 
 [02:42:49] Caller 8:  
 Have you ever communicated with Paul Levengood, Doctor Paul Levengood?

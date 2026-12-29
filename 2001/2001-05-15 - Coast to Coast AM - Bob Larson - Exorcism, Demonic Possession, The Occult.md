@@ -38,10 +38,16 @@ I guess you are. But you do. I mean, you said when we first talked, I don't know
 You know, I really wish I would have. No, I didn't.
 
 [00:04:26] Art Bell:  
-His name was Matthew. Is Matthew Alper, he's written a book. He wrote it several years ago, called "The God Part of the Brain." Actually, it would have been a rather interesting debate. His contention is simple: that mankind has one great overriding fear, and that is the fear of death. I would assume you probably would agree with that.
+His name was Matthew. Is Matthew Alper, he's written a book. He wrote it several years ago, called "The God Part of the Brain." Actually, it would have been a rather interesting debate. His contention is simple: that mankind has one great overriding fear, and that is the fear of death.
+
+[00:04:47] Bob Larson:  
+Mm-hmm.
+
+[00:04:48] Art Bell:  
+I would assume you probably would agree with that.
 
 [00:04:50] Bob Larson:  
-Yeah. Yes.
+Yeah. Yes. Mm-hmm.
 
 [00:04:51] Art Bell:  
 His contention is that the process of evolution, which you may not agree with,

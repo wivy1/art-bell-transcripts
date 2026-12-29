@@ -1031,7 +1031,7 @@ All right. I projected to them that I was the hitman; that they were going to ma
 And it worked.
 
 [01:36:05] Caller 5 (Ron):  
-It worked. It was they couldn't understand when it was going through court, and yet how come they gave a police officer? Of course, I was in plain clothes and that kind of stuff.
+It worked. It was they couldn't understand when it was going through court, and yet how come they gave a police officer? Of course, I was in plain clothes and that kind of stuff. I was out of uniform.
 
 [01:36:16] Art Bell:  
 You've had this ability all your life.
@@ -1052,7 +1052,10 @@ It's almost like a telepathic hypnosis in a way.
 Yeah.
 
 [01:36:43] Donna Good Higbee:  
-Yes. It's slightly. I mean, that's wonderful if you can do that. It's a little bit different. What's happening to the folks that I'm investigating? But that you're talking about where people, other people, don't even see you.
+Yes. It's slightly. I mean, that's wonderful if you can do that. It's a little bit different, what's happening to the folks that I'm investigating. But that-
+
+[01:36:50] Caller 5 (Ron):  
+You're talking about where people, other people, don't even see you.
 
 [01:36:52] Art Bell:  
 All right. Listen. That's right.
@@ -1067,7 +1070,13 @@ You're saying you've done that.
 I've done that.
 
 [01:36:58] Art Bell:  
-Yeah. Okay. No problem. Listen, I can't tell you how much I appreciate your calling in, and we'll add this to the record. I'm sure Donna will give out an email address, won't she?
+Yeah. Okay.
+
+[01:36:58] Caller 5 (Ron):  
+Sure. No problem.
+
+[01:36:59] Art Bell:  
+Listen, I can't tell you how much I appreciate your calling in, and we'll add this to the record. I'm sure Donna will give out an email address, won't she?
 
 [01:37:08] Donna Good Higbee:  
 Mm-hmm. Sure.
@@ -1445,10 +1454,22 @@ Yeah, I don't doubt that at all. I don't doubt that at all. If we believe the Mo
 Yes, I know about it.
 
 [02:03:06] Donna Good Higbee:  
-Yeah, and they worked on mind control techniques, and they really discovered how to use their mind to do many things. And I believe a gentleman named Cameron, Duncan Cameron, was one of their prime people who was adept at using his mind to do different things, and again, if all of that is true, all of what's reported is true, he was able to actually materialize out of nothingness different things that people wanted, on the base where this was happening, the base at Montauk. Brad Steiger, no, not Brad, or maybe it was Brad, or either that or Moon and Nichols wrote about the techniques and the.
+Yeah, and they worked on mind control techniques, and they really discovered how to use their mind to do many things. And I believe a gentleman named Cameron, Duncan Cameron, was one of their prime people who was adept at using his mind to do different things, and again, if all of that is true, all of what's reported is true, he was able to actually materialize out of nothingness different things that people wanted, on the base where this was happening, the base at Montauk. Brad Steiger, no, not Brad, or maybe it was Brad, or either that or Moon and Nichols wrote about the techniques and the-
 
 [02:03:49] Art Bell:  
-I have some reservations. Yeah, I have some reservations about Montauk.
+I have some reser-
+
+[02:03:50] Donna Good Higbee:  
+Experiments-
+
+[02:03:50] Art Bell:  
+Yeah, I have some reserva-
+
+[02:03:51] Donna Good Higbee:  
+Done at Montauk.
+
+[02:03:51] Art Bell:  
+I have some reservations about Montauk.
 
 [02:03:54] Donna Good Higbee:  
 Yeah, and I don't know. That's why I'm saying if it's all true and if you know, but.
@@ -1931,7 +1952,31 @@ Huh.
 So he just, you know, wasn't there. And then there's a gal named Julie who said that she has an awful lot of problems with electronic doors when she tries to go into a grocery store or a business that has an electronic door. And this isn't all the time because you have to realize this phenomenon doesn't happen all the time. It kind of selectively just chooses a time when you don't know when it's going to happen.
 
 [02:37:53] Art Bell:  
-Hops in and out, but you know, again, I would say Donna that if it's innate human ability that we just don't train ourselves to and don't know about and therefore don't use, we don't pay attention. It would occur this way randomly. Right. It would just, it's you know, every now and then it would just sort of you'd stumble into it.
+Hops in and out, but you know, again, I would say Donna that if it's innate human ability that we just don't train ourselves to and don't know about and therefore don't use-
+
+[02:38:04] Donna Good Higbee:  
+We don't pay attention.
+
+[02:38:04] Art Bell:  
+It would-
+
+[02:38:05] Donna Good Higbee:  
+Yeah.
+
+[02:38:05] Art Bell:  
+It would occur this way-
+
+[02:38:07] Donna Good Higbee:  
+Yeah.
+
+[02:38:07] Art Bell:  
+Randomly.
+
+[02:38:08] Donna Good Higbee:  
+Right.
+
+[02:38:08] Art Bell:  
+It would just, it's you know, every now and then it would just sort of you'd stumble into it.
 
 [02:38:13] Donna Good Higbee:  
 That's true. It could be a very deep seated ability in us, and we just haven't used it for heaven knows how long, and don't even remember that we have the ability to use this, you know. And then I think probably a lot of the listeners will know about the researcher Katharina Wilson. She's written Alien Jigsaw and a few other books. She wrote me a letter, and I even believe this is posted on the net someplace. But she was giving an experience in an airport where she went into the ladies' room between flights, put soap on her hands, put her hands under those electronic automatic sensors, the faucets, and couldn't get any water. Thought, oh well, this one's broken.
@@ -2027,7 +2072,25 @@ Okay, sir. Not a lot of time. What's up?
 I wanted to see if she had ever recorded a case possibly where someone in the state of invisibility manipulated a physical object in front of witnesses, and then perhaps the witnesses later on recorded like poltergeistic, you know, effects.
 
 [02:44:58] Art Bell:  
-Poltergeist-like activity. Oh, there's a really good one. Yes, Donna.
+Poltergeist-like activity.
+
+[02:44:59] Caller 11:  
+Yes.
+
+[02:44:59] Art Bell:  
+Oh, there's a really-
+
+[02:45:00] Donna Good Higbee:  
+That's a good one.
+
+[02:45:01] Art Bell:  
+Good one.
+
+[02:45:01] Donna Good Higbee:  
+That's a good one.
+
+[02:45:02] Art Bell:  
+Yes, Donna.
 
 [02:45:04] Donna Good Higbee:  
 Yes, I'm happy to address that. I'm not. I don't have the answers. I'm still pursuing this, as we all are. But it seems that anything in direct contact with the person, if they're holding it, you know, they have a coat draped over their arm, whatever. That seems to be included in their frequency shift, and the person doesn't see that either. So you wouldn't just see a coat going through the air without a person holding it or a teacup.

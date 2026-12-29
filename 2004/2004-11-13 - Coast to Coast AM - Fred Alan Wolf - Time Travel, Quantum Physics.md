@@ -196,16 +196,16 @@ Mm-hmm.
 and contaminated all the borders. What would this man think we were going to do about it? We'd probably annihilate, not just cripple Fallujah. We'd probably level the damn place, radiate all of Syria. Does he really want that to happen to his people? Does anybody really want that? I mean, look, we don't even know. Look what we're doing to this place in Baghdad and Fallujah and all the places. Look what we're doing to it, based on a hunch and a bunch of bad CIA reports and no friggin' proof at all as of yet. No weapons of mass destruction. But we're tearing ass over there. There's no electricity. Christ, Art, it's like one of those things that you used to tell me about in 1998. God forbid it happens over here. Well, God forbid it's happening over there. I mean, for God's sake, when do we ever stop placating a war based on what if? Because when the if happens, what the hell are we going to do, Art? Blow the whole damn world up afterwards?
 
 [00:29:29] Art Bell:  
-I know.
+I know. I know.
 
 [00:29:30] Caller 4 (Kathy):  
-I know. Art, it's gotten too. You know, your shows don't scare me anymore, Art, because I'm already scared.
+Art, it's gotten too. You know, your shows don't scare me anymore, Art, because I'm already scared.
 
 [00:29:35] Art Bell:  
 Good for you. You've got good reason to be.
 
-[00:29:38] Caller 4 (Kathy):  
-It's unbelievable.
+[00:29:36] Caller 4 (Kathy):  
+I'm already scared, Art. It's unbelievable.
 
 [00:29:38] Art Bell:  
 Yeah, you have good reason to be. And as I said at the beginning of the show, you know, I don't know about time travel, but the way the world's going right now, we might need it. You know, if it's possible to erase something that occurred in the past, we may soon need that ability.

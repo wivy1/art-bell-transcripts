@@ -1813,7 +1813,13 @@ I'm calling from. Hello.
 Yes, sir.
 
 [02:10:33] Caller 2:  
-Yeah, I'm calling from Winnipeg, Canada. Okay. Okay. Just a question in regards to cloaking. I'm thinking of the bad side of it, maybe. And without asking this question, I have to apologize because I understand you're going through a lot of problems down there about this guy shooting everybody. So I'm thinking that if it's on a human aspect and having it so, like covering windmills, you know, like what type of security would you be looking at? Because in the wrong hands, we can't or you can't find this guy already. So I mean, cloaking him would be. Understand my question?
+Yeah, I'm calling from Winnipeg, Canada.
+
+[02:10:35] Art Bell:  
+Okay.
+
+[02:10:36] Caller 2:  
+Okay. Just a question in regards to cloaking. I'm thinking of the bad side of it, maybe. And without asking this question, I have to apologize because I understand you're going through a lot of problems down there about this guy shooting everybody. So I'm thinking that if it's on a human aspect and having it so, like covering windmills, you know, like what type of security would you be looking at? Because in the wrong hands, we can't or you can't find this guy already. So I mean, cloaking him would be. Understand my question?
 
 [02:11:13] Ray Alden:  
 I do understand, and it's something that when this has occurred, I did think of that aspect of it. I think a good analogy, and I doubt very much that. I mean, he could be wearing a ghillie suit or some other cloaking technique that is not something that we have, or some kind of other cloaking could also be employed. I'm not. I don't know whether it is or not. Obviously, but for our technology, it would be similar to a bulletproof vest. In that, when bulletproof vests were first made available, citizens could own them at one point, and then there became laws passed that prohibit them from owning it. This would be the same thing. I mean, they can fall still into the hands of civilians, but generally, there's laws against that, so this would be the same kind of thing. There would be laws against anybody possessing it.
@@ -1858,7 +1864,13 @@ Yes, Frank.
 I have one question. I found the show most interesting this evening, and it deals with the 3D contours of a physical object, such as a building in the city. In the city, if let's say this has a defensive application, let's say an incoming missile or something is looking for a specific target, and this cloaking system is working, I understand from the thermal contours how it probably would cloak. But let's say you had one or multiple low-power pulse lasers with a rotating mirror or specific lenses that could actually do almost like 360-degree hit on the contour that would actually show the coordinates of this. Wouldn't this sort of defeat it from a military perspective?
 
 [02:14:28] Ray Alden:  
-Well, you don't need to go that complicated to defeat it. Let's say from our missiles are not going on sight. I mean, some of them are taking paths that are related to sight, but that was maybe technology that was used 11 years ago. But right now, it's all global. It's GPS. It's satellite driven.
+Well, you don't need to go that complicated to defeat it. Let's say from our missiles are not going on sight. I mean, some of them are taking paths that are related to sight, but that was maybe technology that was used 11 years ago. But right now, it's all global. It's GPS.
+
+[02:14:44] Caller 3 (Frank):  
+Yeah.
+
+[02:14:44] Ray Alden:  
+It's satellite driven.
 
 [02:14:45] Caller 3 (Frank):  
 Okay, but theoretically, you could have this laser platform in a satellite, and you could actually send these pulses down with great precision with the state-of-the-art optics and things that exist in the defense area. So I'm wondering for missile application or for a defensive application, wouldn't it be negated by that technology?
@@ -1870,7 +1882,13 @@ I'm not sure that.
 I think what he said was you could negate it with far less technological prowess than you just named. Isn't that what you said, Ray?
 
 [02:15:17] Ray Alden:  
-I'm not sure, but again, I mean, I would say that for some high-end adversary that is willing to spend as much money as it takes to defeat us, and they have the resources to do that, you can defeat this system. Okay. Putting a satellite up, we can count on maybe two hands right now the number of countries that can put a satellite up.
+I'm not sure, but again, I mean, I would say that for some high-end adversary that is willing to spend as much money as it takes to defeat us, and they have the resources to do that, you can defeat this system.
+
+[02:15:33] Caller 3 (Frank):  
+Okay.
+
+[02:15:34] Ray Alden:  
+Putting a satellite up there, we can count on maybe two hands right now the number of countries that can put a satellite up.
 
 [02:15:40] Caller 3 (Frank):  
 Mm-hmm.
@@ -2044,7 +2062,13 @@ Ah, with the information that you have in your patent pending, could somebody bu
 If they wanted to commit enough resources to do it, they could.
 
 [02:25:08] Art Bell:  
-They could. So there is enough information in that patent if you were to read it and apply it to build it. Right. All right, Ray. Hold on. We're at bottom of the hour. Ray Alden is my guest. We're talking about cloaking.
+They could. So there is enough information in that patent if you were to read it and apply it to build it. Oh boy.
+
+[02:25:14] Ray Alden:  
+Right, and-
+
+[02:25:14] Art Bell:  
+All right, Ray. Hold on. We're at bottom of the hour. Ray Alden is my guest. We're talking about cloaking.
 
 [02:26:58] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -2398,7 +2422,19 @@ Well, we're not necessarily really doing projection here. I mean, this isn't lik
 No, no, not truly projection, but you could still make something appear to be in the sky that was not really there.
 
 [02:45:36] Ray Alden:  
-Well, I mean, you could, let's say, have a two-dimensional display up there. You still need a display, though. Okay. You still have a big thing up in the sky, but you make it look ugly. I mean, there's still a big thing there, though.
+Well, I mean, you could, let's say, have a two-dimensional display up there.
+
+[02:45:40] Art Bell:  
+Yes.
+
+[02:45:40] Ray Alden:  
+You still need a display, though.
+
+[02:45:42] Art Bell:  
+Okay.
+
+[02:45:43] Ray Alden:  
+So you still have a big thing up in the sky, but you make it look ugly. I mean, there's still a big thing there, though.
 
 [02:45:47] Art Bell:  
 I understand. East of the Rockies, not a lot of time. You're on the air with Ray Alden. Hello.

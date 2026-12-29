@@ -396,10 +396,10 @@ So it is very likely that what will happen is, as we move forward into the imple
 Got it. All right, listen, Joe. Question: You were a fraud investigator for the Missouri Attorney General's office, so you look at the. You I'm sure your mind still tends to look for the holes, for the catches, for the, you know, fraud's a strong word, but I mean, you know, if there's something wrong with an idea like biodiesel, seems to me you would have sniffed it out and found it by now.
 
 [00:38:38] Joe Jobe:  
-Yes, one would hope that I would have, and you know, really, the magic about biodiesel is it works. It works, and it really is as simple as we can-
+Yes, one would hope that I would have, and you know, really, the magic about biodiesel is it works. It works, and it really is as simple as we say. We-
 
 [00:38:53] Art Bell:  
-No catch. No catches, Joe. That you found really.
+No ca- no catches, Joe, that you found, really?
 
 [00:38:57] Joe Jobe:  
 You know there are strengths and weaknesses to everything, you know. Right? It comes down to economics. As it becomes more and more economical, and you know, customers have to use it. People have to use it. But you know, this isn't a this. People get excited about it when they first learn about it because they think this is so great. Why have I heard about it before?
@@ -624,10 +624,10 @@ And if it hadn't been discovered,
 Well, if it, we still don't know what the the you know the long-term sequela of this thing is. I mean, because certainly, it's and it's not just two labs that have not returned the samples or have lost their samples. There's only there's still a third of those 4,000 labs that have not you know checked in yet. So who knows how many samples it could be, but if it was not discovered and people did not take adequate precautions with this material, it's very possible that it could have escaped the laboratory, created a new outbreak of influenza that would not have been you know recognized initially and could have been quite you know could have spread quite wide and quite far. This is the Asian flu that back in nineteen something, right? '57, 1957. The Asian flu was responsible for 1 to 4 million deaths worldwide.
 
 [01:03:54] Art Bell:  
-Wow!
+Wow! Wow!
 
 [01:03:56] Ronald Klatz:  
-Wow! So what this means is that people do not have anyone who was not around in 1957 has no immunity to this stuff.
+So what this means is that people do not have anyone who was not around in 1957 has no immunity to this stuff.
 
 [01:04:07] Art Bell:  
 Well, I remember hearing that on another program, and I wanted to ask those who were born previously to '57. How many of us would likely have immunity?

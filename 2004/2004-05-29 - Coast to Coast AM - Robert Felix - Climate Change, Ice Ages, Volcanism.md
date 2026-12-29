@@ -32,10 +32,10 @@ Oh, that's good.
 And I'm getting a million emails, and people love it. Now, the reviewers, of course, tend to go to scientists who tend to say, "Oh, this could never," you know, that kind of thing. But I do think it's causing millions and millions of people to think, "Well, hey, maybe it could be."
 
 [00:28:44] Caller 1 (Ann):  
-Right.
+Right. Right.
 
 [00:28:45] Art Bell:  
-Right. It's a science fiction movie, although it's based on enough of a nugget of reality that if you don't come out of that theater thinking about what's going on in our world right now, you weren't paying attention.
+It's a science fiction movie, although it's based on enough of a nugget of reality that if you don't come out of that theater thinking about what's going on in our world right now, you weren't paying attention.
 
 [00:28:57] Caller 1 (Ann):  
 Right, and there are some science fiction movies in our heritage that were made years ago that people are still thinking and talking about.
@@ -419,16 +419,16 @@ Last time, '97 with me, eh?
 It was, and I think that was just slightly, probably, before your book came out,
 
 [00:47:15] Art Bell:  
-That would be correct. Yeah.
+That would be correct, yes.
 
 [00:47:17] Robert Felix:  
-Congratulations, by the way. That is so great that you are getting the word out.
+Congratulations, by the way. That is so great that you are getting the word out about
 
 [00:47:22] Art Bell:  
 Well,
 
 [00:47:22] Robert Felix:  
-Ice age.
+ice ages.
 
 [00:47:23] Art Bell:  
 We do have this little movie making the rounds this weekend, and it is more or less shaking up the world. So a lot of people are going to be thinking about some of the material you're in the process of presenting. There's no question about that. It's going to wake them up.
@@ -776,7 +776,7 @@ But then what would happen is that all of this ash would rise into the sky, and 
 But you're saying everybody within 600 miles of Yellowstone would virtually be killed instantly.
 
 [01:22:19] Robert Felix:  
-That is what scientists believe. Yes.
+That is what scientists believe. Yes. There was-
 
 [01:22:23] Art Bell:  
 I suppose you would have if you get lava going thirty. Did you say 30 miles?
@@ -1511,10 +1511,10 @@ All right, we're going to have a chance for them to do that and for others to do
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:55] Art Bell:  
-My guest is Robert Felix. His book is Not by Fire but by Ice. You might want to read that book, and that really is suggestive of a very good question for tomorrow night. You know, we're going to be doing open lines tomorrow night, and I thought perhaps one question I would ask you all is, how do you think the world will end? You've had so many choices presented to you here on Coast to Coast AM about the way it might end. This being one of them, more or less. So that'd make a hell of an open lines question, wouldn't it? How do you think the world will end? Why not? It's that kind of weekend. From the High Desert, I'm Art Bell. Once again, my guest Robert Felix, who basically I think would say the Earth would end, the world would end by volcanoes.
+My guest is Robert Felix. His book is Not by Fire but by Ice. You might want to read that book, and that really is suggestive of a very good question for tomorrow night. You know, we're going to be doing open lines tomorrow night, and I thought perhaps one question I would ask you all is, how do you think the world will end? You've had so many choices presented to you here on Coast to Coast AM about the way it might end. This being one of them, more or less. So that'd make a hell of an open lines question, wouldn't it? How do you think the world will end? Why not? It's that kind of weekend. From the High Desert, I'm Art Bell. Once again, my guest Robert Felix, who basically I think would say the Earth would end, the world would end by volcanoes. Right?
 
 [02:12:03] Robert Felix:  
-Right? Well, let me read something to you. That's the very first part of my book, and the way I came up with the name for the book.
+Well, let me read something to you. That's the very first part of my book, and the way I came up with the name for the book.
 
 [02:12:10] Art Bell:  
 Yeah.

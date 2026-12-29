@@ -768,7 +768,19 @@ Yeah, I'm right here. Sorry. Okay.
 Yeah, I said I'm going for the "it was us a long time ago" at best idea.
 
 [00:44:42] Richard C. Hoagland:  
-It's not current us or the Russians for a simple reason. It's all in shattered ruins. It's incredibly old. Given that nothing happens on the moon except under very long time scales, basically micrometeorite erosion-that's it. Right. There's no earthquakes. There's no atmosphere. There's no hurricanes. No storms. No, no nothing except micro meteorite abrasion and big and small rocks occasionally falling from the sky. All the shattered holes and disorganized stuff you see is because it's really been battered to hell. We can say hell on Sirius now, right?
+It's not current us or the Russians for a simple reason. It's all in shattered ruins. It's incredibly old. Given that nothing happens on the moon except under very long time scales,
+
+[00:44:55] Art Bell:  
+Right.
+
+[00:44:55] Richard C. Hoagland:  
+basically micrometeorite erosion-that's it.
+
+[00:44:59] Art Bell:  
+Right.
+
+[00:44:59] Richard C. Hoagland:  
+There's no earthquakes. There's no atmosphere. There's no hurricanes. No storms. No, no nothing except micro meteorite abrasion and big and small rocks occasionally falling from the sky. All the shattered holes and disorganized stuff you see is because it's really been battered to hell. We can say hell on Sirius now, right?
 
 [00:45:23] Art Bell:  
 Oh yes.
@@ -951,7 +963,13 @@ I'd go for wood fence.
 All right, all right. But now, if you want to flip back to number two.
 
 [00:51:39] Art Bell:  
-No, I don't. Well, oh, I will. I will. I will.
+No, I don't.
+
+[00:51:41] Richard C. Hoagland:  
+Well-
+
+[00:51:41] Art Bell:  
+Oh, I will. I will. I will.
 
 [00:51:43] Richard C. Hoagland:  
 Yeah, if I had a little more time, I would have prepped these side-by-side comparisons, but Keith is already.

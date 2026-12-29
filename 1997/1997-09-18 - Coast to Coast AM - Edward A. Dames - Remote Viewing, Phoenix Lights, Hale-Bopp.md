@@ -410,7 +410,13 @@ I wouldn't tell you.
 Thank you.
 
 [00:47:50] Edward A. Dames:  
-But if we were to engage in that type of a project, then we would very easily be able to describe the place and the circumstances, right? Unless there was any possibility, any possibility existed that I would tell you what our results were, and in that case, we would not be able to get any usable data at all.
+But if we were to engage in that type of a project, then we would very easily be able to describe the place and the circumstances.
+
+[00:48:01] Art Bell:  
+Right.
+
+[00:48:02] Edward A. Dames:  
+Unless there was any possibility, any possibility existed that I would tell you what our results were, and in that case, we would not be able to get any usable data at all.
 
 [00:48:18] Art Bell:  
 In other words, if you had determined before you did the remote viewing that you were going to garner this information, tell me.
@@ -727,11 +733,8 @@ I do. So you're saying that this may be a conspiracy between, and it would, it's
 [01:09:46] Edward A. Dames:  
 You got it.
 
-[01:09:47] Art Bell:  
-And
-
 [01:09:49] Edward A. Dames:  
-It turned, you know, it's not really difficult to do. We've put all the we wire diagram this at work with some really, really good experts, and less than way less than two watts power per laser will do it for you. Some of your engineers out there know, but it's just not it's not a very functionally useful thing. Although it really worked for these guys, it snookered a whole lot of people.
+And it turned, you know, it's not really difficult to do. We've put all the we wire diagram this at work with some really, really good experts, and less than way less than two watts power per laser will do it for you. Some of your engineers out there know, but it's just not it's not a very functionally useful thing. Although it really worked for these guys, it snookered a whole lot of people.
 
 [01:10:18] Art Bell:  
 Well, there's an additional strange thing about the whole Phoenix light situation. I mean, the basic occurrence on March 13th was reported on, but barely covered, but barely not covered really by the networks to speak of. And then two months later, two months later, maybe at an important rating time, I don't know. All of a sudden, everybody covered it. I mean, all the networks, CNN, all the biggies jumped on that story like it had happened the night before. That was something we couldn't figure out.
@@ -920,10 +923,10 @@ Will kill green things, not algae, and that's lucky. Now I've got some good news
 There's no question that the climatologists and the news media out there has finally, interestingly, caught on to what's going on with the weather, and we're beginning to get some amazing reports. Now El Nino is a recurring thing, comes every four years, but this is the largest effect El Nino effect that they have ever measured. As a matter of fact, so large there is no precedent for it.
 
 [01:30:47] Edward A. Dames:  
-Well, as I have mentioned before, that in conjunction with other things like the jet stream moving around and causing cyclonic disturbances, all of this weather will eventuate in the loss of a tremendous amount of our food crops, both in the United States and in Europe. And you are going to see cannibalism in Eastern Europe. There are reports of it now, as some of your listeners may know. But wait until the winter hits; it's going to be really deadly. So, food people are going to need to start thinking. In the next couple of years, they're going to have to start stockpiling food. And when those stockpiles run out, there's not going to be that much growing to eat, and that's where I have some, I think, good news for people because PSI TECH has worked long and hard to identify sources of food that in the out years will be available when nothing else is growing, and when individuals deplete their stockpiles of food.
+Well, as I have mentioned before, that in conjunction with other things like the jet stream moving around and causing cyclonic disturbances, all of this weather will eventuate in the loss of a tremendous amount of our food crops, both in the United States and in Europe. And you are going to see cannibalism in Eastern Europe. There are reports of it now, as some of your listeners may know. But wait until the winter hits; it's going to be really deadly. So, food people are going to need to start thinking. In the next couple of years, they're going to have to start stockpiling food. And when those stockpiles run out, there's not going to be that much growing to eat, and that's where I have some, I think, good news for people because PSI TECH has worked long and hard to identify sources of food that in the out years will be available when nothing else is growing, and when individuals deplete their stockpiles of food. Okay?
 
-[01:31:54] Art Bell:  
-Okay. How long a period of time, Ed? Realistically, would a person have to cover to get to bridge this difficult time coming?
+[01:31:55] Art Bell:  
+How long a period of time, Ed? Realistically, would a person have to cover to get to bridge this difficult time coming?
 
 [01:32:05] Edward A. Dames:  
 I think two to four years. We think that this spore that face it, it's engineered. It's intelligently engineered. This spore that is contained in this cylinder is has a clock, a lifespan of about four years. We're not exactly sure about that, but it will turn itself off and either go into a reservoir somewhere or become latent after four years, so that the planet can regenerate itself.
@@ -1880,7 +1883,13 @@ In terms of future stuff.
 Sure,
 
 [02:40:39] Edward A. Dames:  
-Not mostly generic global stuff, generic global ecological things. That's one of the reasons I'm sending you that envelope that I want you to notarize. It details the death of a U.S. leader next year.
+Not mostly generic global stuff, generic global ecological things. That's one of the reasons I'm sending you that envelope that I want you to notarize. It details the death of a U.S. leader
+
+[02:40:56] Art Bell:  
+I will do that.
+
+[02:40:57] Edward A. Dames:  
+next year.
 
 [02:40:58] Art Bell:  
 Depend on it. I will do it.

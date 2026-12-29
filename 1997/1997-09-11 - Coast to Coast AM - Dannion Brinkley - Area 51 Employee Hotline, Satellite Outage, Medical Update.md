@@ -1322,7 +1322,13 @@ Oh, you're talking. I'm sorry, you're talking about Pathfinder, the little bug t
 Yes.
 
 [01:14:40] Art Bell:  
-Yeah. Okay. What is it you have to say about it?
+Yeah.
+
+[01:14:41] Caller 4 (Boris):  
+Yeah.
+
+[01:14:41] Art Bell:  
+Okay. What is it you have to say about it?
 
 [01:14:43] Caller 4 (Boris):  
 Well, yeah, I've been doing some my own investigation by basically downloading the whole Mars Pathfinder site.
@@ -1799,7 +1805,13 @@ Exactly.
 What do you mean exactly?
 
 [01:28:50] Caller 8:  
-Why would they? They wouldn't. But you're saying they did. But I'm saying it was there. All right. Well, I mean, I know what I seen. Okay, you know, I mean, I'm watching the guy get down out of the landing craft. One small step for man. It pans over. There's a rock with a Roman numeral on it.
+Why would they? They wouldn't.
+
+[01:28:53] Art Bell:  
+But you're saying they did.
+
+[01:28:55] Caller 8:  
+But I'm saying it was there. All right. Well, I mean, I know what I seen. Okay, you know, I mean, I'm watching the guy get down out of the landing craft. One small step for man. It pans over. There's a rock with a Roman numeral on it.
 
 [01:29:05] Art Bell:  
 And one giant conspiracy for mankind, right?
@@ -4412,10 +4424,22 @@ Well, it could. I actually thought it sounded something like that, or the phone 
 Okay, yeah, that's fine. I was just as I was saying to Art that he had a caller who several weeks ago mentioned a bunch of employees or now former employees of Cheyenne Mountain in Wyoming, which is connected with, I think, NORAD or SAC or something, and into which is fed all of the electronic and other intelligence information from around the world. You know, vis-a-vis the federal government, and it's. Oh, the impression I got, and I know some other people who listened that they got as well, was that these people saw something that scared the heck out of them, and it was something that they thought they could survive by leaving the country. And here, this caller earlier, this disturbed man is saying there are impending disaster, disasters which can be avoided. There are safe areas that you can go to, but the government or the people in power are not going to inform the average, you know, citizen, the average American, of these things because it's going to serve some purpose that they have. Yet the people in Cheyenne Mountain, Wyoming, who presumably, possibly have access to this same information, saw this stuff. At least this is the conclusion. Maybe I'm coming to. Not categorically or absolutely, but there's there is some kind of an overlap here. Saw this, possibly saw the same information, and decided to get to one of these so-called safe areas.
 
 [03:07:52] Mark Ehrman:  
-Yeah. Well, you know, I recall the show, but I wouldn't know anything more about.
+Yeah. Well, you know, I recall the show, but-
+
+[03:07:55] Caller 36 (Mike):  
+Mm-hmm.
+
+[03:07:56] Mark Ehrman:  
+I wouldn't know anything-
 
 [03:07:57] Caller 36 (Mike):  
-I just figured I'd bring it up, right? As maybe an issue. Maybe someone else can call in or someone who knows more about this Cheyenne Mountain.
+More about that. I just figured I'd bring it up.
+
+[03:07:59] Mark Ehrman:  
+Right.
+
+[03:08:00] Caller 36 (Mike):  
+As maybe an issue. Maybe someone else can call in or someone who knows more about this Cheyenne Mountain.
 
 [03:08:05] Mark Ehrman:  
 Okay, hold on. I'm going to put Art back on.

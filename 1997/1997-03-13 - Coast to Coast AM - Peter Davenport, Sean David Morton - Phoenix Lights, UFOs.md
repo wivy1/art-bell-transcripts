@@ -109,7 +109,13 @@ No, I called Luke just less than 30 minutes ago. I was on the line to Luke. I wa
 Really?
 
 [00:18:43] Peter Davenport:  
-I spent four years in the military. I What's going on here? That gentleman, that staff sergeant, may have been telling me the exact truth, but times must have changed since I was in the military.
+I spent four years in the military. I know you did.
+
+[00:18:45] Art Bell:  
+What's going on here?
+
+[00:18:47] Peter Davenport:  
+That gentleman, that staff sergeant, may have been telling me the exact truth, but times must have changed since I was in the military.
 
 [00:18:56] Art Bell:  
 Well, if he's the commander of the base, then then I'll tell you the cutbacks have been underrated, underreported. Yes,
@@ -769,7 +775,13 @@ Basically film. I mean, there's. Let me tell you the things that they have found
 Wait a minute. Hey, wait a minute. A fourth pyramid with only the base and the rest of it missing?
 
 [01:04:58] Sean David Morton:  
-Yes, just the base. just the base. They found.
+Yes, just the base.
+
+[01:05:00] Art Bell:  
+Um...
+
+[01:05:03] Sean David Morton:  
+Just the base. They found-
 
 [01:05:04] Art Bell:  
 Do you think that means that that's all they constructed, or that there was a pyramid there at one time and the rest of it is gone?
@@ -1144,16 +1156,16 @@ Not from anything I can see. Let me put it to you this way: my theory is is that
 That is the most probable, since we are the most powerful by any measure. I think that that is the most probable that we will guide whatever is coming, and we will be the molders of it. I pray that to be so. You agree?
 
 [01:58:37] Sean David Morton:  
-Yes,
+Yes, absolutely.
 
 [01:58:38] Art Bell:  
-Absolutely. You you agree? It's most likely going to be us.
+You, you agree it's most likely going to be us?
 
 [01:58:43] Sean David Morton:  
-I certainly hope. I mean, you know,
+I certainly hope. I mean, you know, in any-
 
-[01:58:45] Art Bell:  
-In any that's a hedge.
+[01:58:46] Art Bell:  
+That's a hedge.
 
 [01:58:47] Sean David Morton:  
 Well, it's you know the big problem is this is where we get into this gigantic area of choice. I do think that the breaking up the United States into these independent countries, specifically with Texas leading the way, becoming one of the first states that actually secedes from the union and becomes an independent country, being known as the Lone Star Republic, I do believe that that's what's going to occur. That people are going to start taking back their power. You know, I for example, California and Nevada and certain parts of Oregon all sort of coming together as one large state. I see the central part of the United States, the middle area which encompasses the states around Nebraska being called New Jerusalem. I see an area around Utah that's got a very odd name. It's either called Caleb or Colob, and it has something to do with the Mormon religion. The central part of Arizona and New Mexico is once again called Hopi Land. A lot of these areas actually go back and they revert to the original American Indian names that they had. Now, as far as the rest of this year goes, as I said, the biggest thing. Oh, here's one thing we should talk about that we didn't have a chance to. There's a project that about two years ago I was saying that that this year was going to be a year in which you'd actually see some kind of extraterrestrial being actually on the TV, on television where people could see it.
@@ -1276,10 +1288,10 @@ Whew.
 But the two specific places are- 100 years from now, The Emmanuella is about 60 years old, I think, and she's born 2034. And she's born somewhere in Ireland and Stonehenge, and has something to do with being a direct descendant of Jesus of Nazareth. She's somehow related to the House of David or Benjamin somehow, and she rules back and forth between the lower portion of England, specifically Stonehenge, and the center part of the United States, which is actually at that time the center of a block in the center of the country that's called New Jerusalem.
 
 [02:13:22] Art Bell:  
-All right. This year, coming this spring, beginning the new crop season across America, across England, crop circles. It was a hell of a year last year. What do you see for this year? And what are crop circles? Well,
+All right. This year, coming this spring, beginning the new crop season across America, across England, crop circles. It was a hell of a year last year. What do you see for this year? And what are crop circles?
 
-[02:13:39] Sean David Morton:  
-You know, I don't know what the crop circles are. I mean, I can tell you, for example, what Carlos Diaz has said, what Adrain has said, specifically that they are extraterrestrial glyphs that they're being made specifically in the Stonehenge area because the Stonehenge area is the solar plexus chakra of the planet. There are six main chakras on the planet: Lhasa, Tibet, which is the root chakra; Cairo, Egypt, which is the prostate ovarian chakra, the second chakra; Stonehenge, which is the third chakra, the solar plexus chakra through which, like a cord of light, connects all human beings together. Fourth chakra is like two ventricles of the heart because it's a double chakra. It's Easter Island and Machu Picchu. Fifth chakra of the planet is the throat chakra of the world, which is actually that which is said here is actually heard and seen all across the world, and that's, believe it or not, downtown Los Angeles. And the sixth chakra is Osaka, Japan, which is why there has been such a relation between the Northridge quake and Los Angeles, and then almost one year and almost to the minute, a year later you then have the Osaka earthquake as well as all of these different areas of the planet begin to adjust. The crop circle, specifically, and I'll give you Adrain's interpretation as an example. He says that there are warning by the Pleiadians to the dark forces on this planet that, unless they allow mankind to evolve with the ever-expanding and opening RNA-DNA helix, literally acting as an antenna to receive a whole new set of signals or cosmic information, that these evil beings will be forcibly removed by these extraterrestrials, supposedly by 2004. Now, one of the things that I predicted in the newsletter before that was that the new series of crop circles that were going to happen last May, and this was months in advance, were going to be much bigger and much more spectacular than they ever were.
+[02:13:38] Sean David Morton:  
+Well, you know, I don't know what the crop circles are. I mean, I can tell you, for example, what Carlos Diaz has said, what Adrain has said, specifically that they are extraterrestrial glyphs that they're being made specifically in the Stonehenge area because the Stonehenge area is the solar plexus chakra of the planet. There are six main chakras on the planet: Lhasa, Tibet, which is the root chakra; Cairo, Egypt, which is the prostate ovarian chakra, the second chakra; Stonehenge, which is the third chakra, the solar plexus chakra through which, like a cord of light, connects all human beings together. Fourth chakra is like two ventricles of the heart because it's a double chakra. It's Easter Island and Machu Picchu. Fifth chakra of the planet is the throat chakra of the world, which is actually that which is said here is actually heard and seen all across the world, and that's, believe it or not, downtown Los Angeles. And the sixth chakra is Osaka, Japan, which is why there has been such a relation between the Northridge quake and Los Angeles, and then almost one year and almost to the minute, a year later you then have the Osaka earthquake as well as all of these different areas of the planet begin to adjust. The crop circle, specifically, and I'll give you Adrain's interpretation as an example. He says that there are warning by the Pleiadians to the dark forces on this planet that, unless they allow mankind to evolve with the ever-expanding and opening RNA-DNA helix, literally acting as an antenna to receive a whole new set of signals or cosmic information, that these evil beings will be forcibly removed by these extraterrestrials, supposedly by 2004. Now, one of the things that I predicted in the newsletter before that was that the new series of crop circles that were going to happen last May, and this was months in advance, were going to be much bigger and much more spectacular than they ever were.
 
 [02:15:32] Art Bell:  
 Well, they were much bigger.
@@ -1678,10 +1690,10 @@ For a minute, there it sounded like you were saying the whole country is going t
 Well.
 
 [02:55:14] Art Bell:  
-What you know, who you know. But
+What you know, who you know.
 
 [02:55:17] Sean David Morton:  
-It is. It's all you know. The Hollywood's all about relationships and perceptions. And so here it's going to be all about you know this new paradigm that's coming into view is going to be about literally very much the U.S. going back to almost like a tribal system where it's a you know large groups of people then are interacting very much like the American Indians did.
+But it is. It's all you know. The Hollywood's all about relationships and perceptions. And so here it's going to be all about you know this new paradigm that's coming into view is going to be about literally very much the U.S. going back to almost like a tribal system where it's a you know large groups of people then are interacting very much like the American Indians did.
 
 [02:55:35] Art Bell:  
 All right, east of the Rockies, you're on the air with Sean David Morton. Hi.
