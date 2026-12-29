@@ -398,7 +398,19 @@ Yeah.
 I'd go strangle the guy.
 
 [00:31:05] Peter Gersten:  
-Yeah, well, that. But why would they now? Why would they cancel 2 hours of tape? Boy, they must have a lot of good stuff. And not only that, none of the newspapers even mentioned the story. He has an attorney, licensed to practice law in Arizona, who brings a lawsuit in federal court, who states that he has evidence, evidence, and can prove in court that we are in contact with another form of intelligence, and one aspect is threatening-
+Yeah, well, that-
+
+[00:31:07] Art Bell:  
+But why would they- Now why would they cancel-
+
+[00:31:09] Peter Gersten:  
+Well-
+
+[00:31:10] Art Bell:  
+Two hours of tape? Boy, they must have had a lot of good stuff.
+
+[00:31:13] Peter Gersten:  
+And, and not only that, none of the newspapers even mentioned the story. He has an attorney, licensed to practice law in Arizona, who brings a lawsuit in federal court, who states that he has evidence, evidence, and can prove in court that we are in contact with another form of intelligence, and one aspect is threatening-
 
 [00:31:31] Art Bell:  
 Mm-hmm.
@@ -1037,7 +1049,7 @@ But I was giving you an example that I would think would please you. In other wo
 Oh, I suppose it's always possible, but once again, it's a purely hypothetical thing at this point, and there's so much evidence that is concrete and that is solid, you know that verifies what the Bible says. That I just don't see that's really a-
 
 [01:09:52] Art Bell:  
-Did you all right? Did you see the movie Contact?
+Did, did, did you- All right. Did you see the movie Contact?
 
 [01:09:56] Steve Grohman:  
 No, I did not.
@@ -2597,7 +2609,13 @@ Okay, so we need to.
 Quiet. Clean air.
 
 [02:17:51] Caller 12:  
-It's not here. Clean water. Okay, well we move to. He's got a great job with a new airline out of the airport. You might know that. I'm not going to say, but.
+It's not here.
+
+[02:17:51] Art Bell:  
+Clean water.
+
+[02:17:53] Caller 12:  
+Okay, well we move to. He's got a great job with a new airline out of the airport. You might know that. I'm not going to say, but.
 
 [02:18:01] Art Bell:  
 Well, you mean McCarran 2000?
@@ -3065,10 +3083,16 @@ You know, I believe that's changing. In America, we are now beginning to clean u
 Yeah, but you know, I think we'd be better off focusing our efforts on preventing the crap from getting out into the environment in the first place.
 
 [02:32:51] Art Bell:  
-And they are starting to work. That's what I'm saying. And it takes a lot of money to do that. And capitalism generates a lot of money. It does well.
+And they are starting to work. That's what I'm saying. And it takes a lot of money to do that. And capitalism generates a lot of money.
+
+[02:32:59] Caller 15 (Bruce):  
+Mm-hmm.
+
+[02:33:00] Art Bell:  
+It does.
 
 [02:33:01] Caller 15 (Bruce):  
-Yeah, obviously it does, but I, you know, I think that there's something wrong with the mindset in the first place.
+Well, yeah, obviously it does, but I, you know, I think that there's something wrong with the mindset in the first place.
 
 [02:33:09] Art Bell:  
 Oh, we know what happened now. Do you have a stock market up there in Canada?
@@ -3110,7 +3134,13 @@ Yeah, I mean from what I understand, you know the per capita cost of healthcare 
 And understand this: those people can walk into county hospitals nationwide and be treated.
 
 [02:34:32] Caller 15 (Bruce):  
-Well, well, yes, it's true. But I've heard stories about people being turned away as well.
+Well-
+
+[02:34:33] Art Bell:  
+Well, yes, it's true.
+
+[02:34:35] Caller 15 (Bruce):  
+But I've heard stories about people being turned away as well.
 
 [02:34:37] Art Bell:  
 Well, I know, but there's a lot of propaganda, sir, that makes its way up north.

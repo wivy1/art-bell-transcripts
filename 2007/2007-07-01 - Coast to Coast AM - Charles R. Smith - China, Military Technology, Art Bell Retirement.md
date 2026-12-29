@@ -62,7 +62,13 @@ We love you, Art.
 Thank you. Bye. And take care. West of the Rockies, you're on the air. Hello.
 
 [00:24:33] Caller 2:  
-Hi, Art. Hi. Ah, I just called to want to thank you for 23 years. It's been wonderful.
+Hi, Art.
+
+[00:24:34] Art Bell:  
+Hi.
+
+[00:24:35] Caller 2:  
+Ah, I just called to want to thank you for 23 years. It's been wonderful.
 
 [00:24:39] Art Bell:  
 Thank you.
@@ -250,8 +256,8 @@ Turn your radio off, please.
 [00:34:45] Caller 7 (John):  
 Yeah, just a second. I'm sorry for that.
 
-[00:34:48] Art Bell:  
-You're.
+[00:34:47] Art Bell:  
+Okay. Uh, you're-
 
 [00:34:49] Caller 7 (John):  
 Yes.
@@ -793,14 +799,14 @@ I didn't say that. I didn't say kill 500 million Chinese. Hold on, Charles. We'r
 [01:20:17] Charles R. Smith:  
 The I can fundamentally agree that they and their military policy is certainly not designed to fight us in a one-on-one thermonuclear toe-to-toe type of experience. Quoting your classic Dr. Strangelove, no, they are not going to do that.
 
-[01:20:36] Art Bell:  
-Yeah.
+[01:20:34] Art Bell:  
+I should think not. Yeah.
 
 [01:20:37] Charles R. Smith:  
 On the other hand, what is disturbing is statements made by their hierarchy at the highest level that indicates that if given the opportunity, or in a situation that they feel it would be necessary, they certainly would not hesitate, and we have seen that come out of the general staff.
 
 [01:21:06] Art Bell:  
-They would not hesitate.
+They would, they would not hesitate.
 
 [01:21:07] Charles R. Smith:  
 Year
@@ -848,16 +854,13 @@ Well, then you'd be looking at a full nuclear exchange, and there would be no mo
 In their case, one of their tactical doctrine. This is right out of the PLA headquarters, directly from a conflict combat simulation. One of the alternatives for them to prevent a carrier battle group from reinforcing Taiwan is detonating nuclear weapon in space above the battle group, you would not be destroying anything, but the EMP pulse certainly would knock out a lot of things.
 
 [01:24:09] Art Bell:  
-Mm-hmm. Yeah, I'm sure that's true. I guess we're going to have to live to disagree on this subject. What I am concerned about is the Chinese getting weapons to people who would use them in the continental United States if they could. And that
+Mm-hmm. Yeah, I'm sure that's true. I guess we're going to have to live to disagree on this subject. What I am concerned about is the Chinese getting weapons to people who would use them in the continental United States if they could. And, and
 
 [01:24:27] Charles R. Smith:  
-Fits.
+That fits your asymmetrical warfare.
 
 [01:24:27] Art Bell:  
 That's something we're looking at.
-
-[01:24:28] Charles R. Smith:  
-Fair.
 
 [01:24:29] Art Bell:  
 I beg pardon.

@@ -1747,7 +1747,13 @@ Right. Yes, because it's been cumulative, but that's mostly in like South Buffal
 What in the world are people doing?
 
 [01:47:13] Caller 17 (Carol):  
-Having a good time. No, mostly it was they went home from work early on Thursday. Most people did, and then what happened was everything was closed. So as a result of vacation time, school being out, and less traffic, that type of thing, we ended up with less congestion as opposed to last year when it was just oh, it was mayhem last year. But it just worked out better this year because of less traffic and people being able to pitch in and help. That's one thing it did bring out in people with the 9/11 effect.
+Having a good time. No.
+
+[01:47:15] Art Bell:  
+Well-
+
+[01:47:16] Caller 17 (Carol):  
+Mostly, it was- they went home from work early on Thursday. Most people did, and then what happened was everything was closed. So as a result of vacation time, school being out, and less traffic, that type of thing, we ended up with less congestion as opposed to last year when it was just oh, it was mayhem last year. But it just worked out better this year because of less traffic and people being able to pitch in and help. That's one thing it did bring out in people with the 9/11 effect.
 
 [01:47:44] Art Bell:  
 Yeah, but this is like enough snow so that it's coming up to your windows or, you know, covering half your window, or your- maybe your whole window, or something. That's incredible.
@@ -1768,7 +1774,13 @@ You don't, you know, they don't have snow like this up where the Eskimos come fr
 I know. Well, it helps to bring people together. You should see how people help each other.
 
 [01:48:35] Art Bell:  
-Oh, I'm sure. Unbelievable. I'm sure that was one of the cardinal rules in Alaska, that you never pass anybody that needs help. When you're in that kind of weather, you just- you can't do that.
+Oh, I'm sure.
+
+[01:48:35] Caller 17 (Carol):  
+It's unbelievable.
+
+[01:48:36] Art Bell:  
+I'm sure that was one of the cardinal rules in Alaska, that you never pass anybody that needs help. When you're in that kind of weather, you just- you can't do that.
 
 [01:48:44] Caller 17 (Carol):  
 Oh gosh, it's an experience. A friend of ours came from Florida, next door neighbor, and he took and just to go skiing, and ironically, the ski area did get no snow at all. Only maybe a couple of inches. Unbelievable. But now it's supposed to take and go down there for them for a couple of feet. But it's all this way from Florida to go skiing, no snow in the like in the southern real southern part of the state.
@@ -3148,7 +3160,13 @@ And I went up to the bridge. It was about maybe two or three o'clock in the morn
 Huh.
 
 [02:34:39] Caller 35:  
-Well, his plane was flying over Area 51 and giving a step-by-step, you know, visualization of what was going on.
+Well, his plane was flying over Area 51 and giving a step-by-step, you know-
+
+[02:34:46] Art Bell:  
+Description.
+
+[02:34:46] Caller 35:  
+Visualization of what was going on.
 
 [02:34:48] Art Bell:  
 That's right. Yes.

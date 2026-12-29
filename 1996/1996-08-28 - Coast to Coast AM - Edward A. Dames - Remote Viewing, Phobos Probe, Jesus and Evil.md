@@ -1688,10 +1688,10 @@ That is correct.
 So you may have something else, and what I'm suggesting to you that that something else may be is an earthbound material. but from over the horizon in time, perhaps several years, a decade away, it slipped back in time during the test and crashed in the desert. Was retrieved and you have pieces of it right now. The technology is just about what we can do now, but not quite.
 
 [02:11:34] Art Bell:  
-Not
+Not, not quite is right.
 
 [02:11:34] Edward A. Dames:  
-Not quite as right. Another generation of metallurgical technology ahead.
+It's another generation of metallurgical technology ahead.
 
 [02:11:38] Art Bell:  
 Let me tell you, a very prestigious research lab undertook trying to duplicate what I have, and they made something, but compared to what we've got, it was crude and not even close. So, so there you are.
@@ -1972,8 +1972,11 @@ Pleasure's mine. I love my job, and my job is people too.
 [02:27:44] Art Bell:  
 Major Ed Dames, thank you, sir. Have a good night. Get some sleep.
 
-[02:27:48] Art Bell:  
-Okay, thanks. There he is, Major Ed Dames. Incredible program. If you want a copy of it, it's 1-800-917-4278. That's 1-800-917-4278.
+[02:27:48] Edward A. Dames:  
+Okay, thanks.
+
+[02:27:49] Art Bell:  
+There he is, Major Ed Dames. Incredible program. If you want a copy of it, it's 1-800-917-4278. That's 1-800-917-4278.
 
 [02:28:01] Ross Mitchell (recording):  
 This is the CBC Radio Network.

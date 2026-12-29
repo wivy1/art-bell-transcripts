@@ -176,10 +176,10 @@ Over the years, how many times? I bet it's been a million. Have you sat down and
 Yeah, I've tried many, many times, and you know, you can just get so much water out of a
 
 [00:11:05] Art Bell:  
-That's
+That's right.
 
-[00:11:05] Jesse Marcel Jr.:  
-Right. Out of a turnip, and you know, because I guess one problem is I saw this for a total of maybe 15 or 20 minutes. know, tops about 50 years ago, and the only reason I remember any of it at all is because it was such an unusual event. You know, the material itself had a very unusual characteristic, and that's the only reason I remember this happening at all.
+[00:11:06] Jesse Marcel Jr.:  
+Blood out of a turnip, and you know, because I guess one problem is I saw this for a total of maybe 15 or 20 minutes. know, tops about 50 years ago, and the only reason I remember any of it at all is because it was such an unusual event. You know, the material itself had a very unusual characteristic, and that's the only reason I remember this happening at all.
 
 [00:11:27] Art Bell:  
 All right, in the movie, and that's my only reference other than books. They talked about the foil foil material, and it almost looked magical, as though it you would crumple it and it would just suddenly return to shape.
@@ -233,7 +233,7 @@ Well, you know, balloon is a balloon is a balloon. You know, there's not that mu
 Okay. In the years that passed until your father died, did you have conversations with him about this?
 
 [00:13:31] Jesse Marcel Jr.:  
-We had often known talks about this. I knew that he'd gone to Roswell a few times to be interviewed, and people begrudgingly he didn't really seek any attention to this thing. But people came to him, and I remember one of the last times I talked to him on the telephone about this. That he'd just come back from Roswell and was out at the crash site, or supposedly out at the crash site. And I asked him, well, jokingly, was there any of that debris out there? And he said, oh no, no, they vacuumed all that up. So obviously there was no scrap of it left.
+We had off and on talks about this. I knew that he'd gone to Roswell a few times to be interviewed, and people begrudgingly he didn't really seek any attention to this thing. But people came to him, and I remember one of the last times I talked to him on the telephone about this. That he'd just come back from Roswell and was out at the crash site, or supposedly out at the crash site. And I asked him, well, jokingly, was there any of that debris out there? And he said, oh no, no, they vacuumed all that up. So obviously there was no scrap of it left.
 
 [00:14:08] Jesse Marcel Jr.:  
 And I did try to confirm that we saw the same things. We remember the same thing, and I, I said, what was the color of the writing on that on that beam? And he said, oh, it was a violet purple, and that's exactly what I recall too. So we recall the same type of physical characteristic.
@@ -311,10 +311,10 @@ What about your mom? How did she take all this? And did you notice, after your d
 Well, you know, we just didn't discuss it. To my memory, you know, this is going back a long time ago now, and I don't really recall that it really had any big impact on our lives at that point because we just forgot about it. You know, said, "Well, this is what happens; just forget it."
 
 [00:18:27] Art Bell:  
-Over the next few days, well, let's see. This occurred in July, so you weren't in school then, were you? That's
+Over the next few days, well, let's see. This occurred in July, so you weren't in school then, were you?
 
 [00:18:32] Jesse Marcel Jr.:  
-Correct.
+That's correct.
 
 [00:18:34] Art Bell:  
 Had the story ballooned and was it big by the time you did get back to school that year?
@@ -378,6 +378,9 @@ Yeah, that's right. And I, you know, I don't think I'd have it now.
 
 [00:20:13] Art Bell:  
 Huh. There have been stories that there were large crews that went out to, in quotes, vacuum up the area.
+
+[00:20:22] Jesse Marcel Jr.:  
+Mm-hmm.
 
 [00:20:24] Art Bell:  
 Do you know anything about that? Did your dad say that? He did say they vacuumed the area.
@@ -2163,11 +2166,8 @@ Oh, I see.
 [01:51:57] Caller 17:  
 I was wondering if you do any of those.
 
-[01:51:58] Caller 17:  
-Huh.
-
 [01:51:58] Art Bell:  
-I have not yet.
+Uh-huh. I have not yet.
 
 [01:52:00] Caller 17:  
 No.

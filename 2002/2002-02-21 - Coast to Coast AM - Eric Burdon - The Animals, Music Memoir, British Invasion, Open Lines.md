@@ -1145,7 +1145,7 @@ I wouldn't say out of control because his own control. I mean, he was in control
 Or just doing what he wanted to do.
 
 [01:13:05] Eric Burdon:  
-Yeah, in control of his guitar. I mean, how could you say Hendrix was out of control? He there. He was a guy who could play two guitars at once, and thump the bass with his feet, and sing as well.
+Yeah, in control of his guitar. I mean, how could you say Hendrix was out of control? He- there- here was a guy who could play two guitars at once, and, and thump the bass with his, with his feet, and sing as well.
 
 [01:13:20] Art Bell:  
 No, I didn't mean that way at all.
@@ -1244,10 +1244,10 @@ Yeah, and some drugs probably will help you through life, and some drugs will hu
 Absolutely, it's you know, I really believe that if they'd legalized marijuana in the United States in the '70s, in the early '70s, I think that it would have affected other countries to follow suit, and we would have had a soft core alternative for the younger generation to turn to other than alcohol, because each generation always wants an alternative away from what the previous generation had.
 
 [01:21:00] Art Bell:  
-Yeah, alcohol
+Yeah, alcohol, pot, whatever.
 
-[01:21:02] Eric Burdon:  
-All the time. Whatever. It's a soft alternative to alcohol, and it's a livable. It has I don't know any case of anybody dying by inhaling marijuana.
+[01:21:01] Eric Burdon:  
+And, and it's, and it's a soft- it's a soft alternative to alcohol, and it's a livable. It has I don't know any case of anybody dying by inhaling marijuana.
 
 [01:21:11] Art Bell:  
 No, no, indeed not. And when you lump it in with everything right up to and including heroin. Then the little kid, who's going to try it for the first time after hearing every commercial in the world, tell him, you know, he'll go mad or whatever. He's been lied to once. Now he figures.
@@ -1805,7 +1805,7 @@ Yeah, it is. Yeah, I'm very happy about the current situation in my world. I did
 Does she understand the life you've led?
 
 [02:04:08] Eric Burdon:  
-She's trying to deal with it. Yeah, she. Yeah, yeah, I'm training. What can I tell you? But it's tough.
+She's trying to deal with it. Yeah, she. Yeah, yeah, I'm training her. What can I tell you? But it's tough.
 
 [02:04:21] Art Bell:  
 It's tough. Yeah, I know. I, you know, I would love. Listen, I come to the part of the show where, I always ask my guests, or I try to. And I know you got a cold, and I know you're not used to staying up real late necessarily. But I'd love to let the audience ask you some questions, and I'm sure they would love to ask you some questions. It's just a matter whether you're up for it and whether you're feeling all right.
@@ -2045,10 +2045,16 @@ Yeah, I've written quite a lot about Gene in my book, and
 Well, I've got the book, but I got to wait till the wife finishes reading.
 
 [02:18:53] Eric Burdon:  
-Yeah. Okay. Well, you know, you'll find some tidbiting stuff about Gene in there.
+Yeah. Okay. Well, you know, you'll find some titillating stuff about Gene in there.
 
 [02:18:58] Caller 13 (Randy):  
-Oh, okay. Anything you want to tell us now, though? Huh?
+Oh, okay.
+
+[02:18:59] Eric Burdon:  
+He's a-
+
+[02:18:59] Caller 13 (Randy):  
+Anything you want to tell us now, though? Huh?
 
 [02:19:01] Eric Burdon:  
 Great character. Well, you know, he was-he was. Gene was ultimate white trash, you know.
@@ -2105,7 +2111,7 @@ The comments are: I've been researching Jimi's life and music and everything for
 I believe that's true, yes, sir. But you know, there was so much light around the guy, but he attracted so much darkness in those last days in London. And I, the first night he turned up to jam with me at Ronnie Scott's Club, right? He definitely, I definitely could smell it. He was okay, out of control. But the next night, as I say, he came back and he was totally straight. He was totally straight. So that, to me, that proves he was dabbling and chipping. But I don't think he was, um … and, um-
 
 [02:21:49] Caller 14 (Brian):  
-Mike and Major—my, my last thing here really quickly is that I've definitely experienced Jimi's spirit before, and I don't do drugs at all. Over the last years, I've had some really more vivid and real than this world with Jimi. And my question to you is: Do you ever have you experienced Jimi's spirit being with you or coming to you and being connected with you?
+Mike and Major—my, my last thing here really quickly is that I've definitely experienced Jimi's spirit before, and I don't do drugs at all. Over the last thirty years, I've had some really more vivid and real than this world with Jimi. And my question to you is: Do you ever have you experienced Jimi's spirit being with you or coming to you and being connected with you?
 
 [02:22:19] Eric Burdon:  
 I've lived with it on a day-to-day basis since the day he died. Well, not since the day he died, but since the first day I ever saw him play.

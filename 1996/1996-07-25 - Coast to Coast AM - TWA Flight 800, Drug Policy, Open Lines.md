@@ -483,10 +483,16 @@ Smoked marijuana. You got this large Rush Limbaugh who says he smoked marijuana.
 So what?
 
 [00:35:43] Caller 5 (Charlie Liberal):  
-That's the whole deal. So what? So what?
+That's the whole deal. So what?
 
 [00:35:46] Art Bell:  
-So what? I have Bill Clinton. Well, look, they're attacking. There have been, as you point out, people on both sides that have smoked pot. We are now bringing a generation into power that smoked pot. So what?
+So what? So what?
+
+[00:35:46] Caller 5 (Charlie Liberal):  
+Why are they attacking Bill Clinton?
+
+[00:35:48] Art Bell:  
+Oh, well, look, they're attacking. There have been, as you point out, people on both sides that have smoked pot. We are now bringing a generation into power that smoked pot. So what?
 
 [00:36:00] Caller 5 (Charlie Liberal):  
 Exactly. And for them to attack Bill Clinton's people on this is absolutely ridiculous. They're trying to make Bill Clinton out to be some type of hippie, long hair type of deal. Well, now in

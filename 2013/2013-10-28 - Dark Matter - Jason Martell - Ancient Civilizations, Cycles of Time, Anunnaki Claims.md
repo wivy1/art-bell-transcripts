@@ -192,7 +192,7 @@ Yeah, and that makes sense. And you know, we get left with just a random piece o
 I have.
 
 [00:38:08] Jason Martell:  
-Yeah, and so for your audience, you know, in like World War One, World War Two, when we first started flying U.S. troops over Australia and Africa, and we landed in certain rural areas where, you know, a tribesman had never seen a white man or they'd never seen a biplane and technology. You know, soldier gets out, lights up a cigarette, and holds out a voice recorder and records the Aboriginal's voice and plays it back to him. The Aborigines are freaking out. They're like, "Wow, like a god, you know?" And the ship that he came in, what is this? So even as recently as World War One and World War Two, we see it playing out that when the soldiers left, and I should also mention, every now and then the soldier camps would get drop shipments, like a plane, a cargo plane flies over and just drops a bag of goods. Sometimes that bag of goods would land in the middle of a tribe instead of the camp, and they crack it open and find all these things falling from the sky, and they'd be like, "Oh, you know." So when the soldiers left,
+Yeah, and so for your audience, you know, in like World War One, World War Two, when we first started flying U.S. troops over Australia and Africa, and we landed in certain rural areas where, you know, a tribesman had never seen a white man or they'd never seen a biplane and technology. You know, soldier gets out, lights up a cigarette, and holds out a voice recorder and records the Aboriginal's voice and plays it back to him. The Aborigines are freaking out. They're like, "Wow, like a god, you know?" And the ship that he came in, what is this? So even as recently as World War One and World War Two, we see it playing out that when the soldiers left, and I should also mention, every now and then the soldier camps would get drop shipments, like a plane, a cargo plane flies over and just drops a bag of goods. Sometimes that bag of goods would land in the middle of a tribe instead of the camp, and they crack it open and find all these things falling from the sky, and they'd be like, "Oh, you know." So when the soldiers left, a lot of these-
 
 [00:39:08] Art Bell:  
 Like a Coke bottle for example.
@@ -201,7 +201,19 @@ Like a Coke bottle for example.
 Right. Exactly, yeah, like that funny movie.
 
 [00:39:12] Art Bell:  
-Let me tell you just a very brief story. I went up into communist China with Bob Crane and his wife, and this was years and years ago, just after it kind of opened, and we went into some small villages. And Bob Crane's wife is a blonde, and I'm telling you, Jason, people came out of their homes in these little towns and just stood and stared in almost disbelief. You know, they hadn't seen Westerners, and a Westerner with blonde hair-that's big time. So it's kind of like that, you know, in a way. I mean, they were so isolated that they were just amazed to see it. See Westerners, see blonde hair, yeah.
+Let me tell you just a very brief story. I went up into-
+
+[00:39:15] Jason Martell:  
+Yeah.
+
+[00:39:15] Art Bell:  
+Communist China with Bob Crane-
+
+[00:39:17] Jason Martell:  
+Wow.
+
+[00:39:18] Art Bell:  
+And his wife, and this was years and years ago, just after it kind of opened, and we went into some small villages. And Bob Crane's wife is a blonde, and I'm telling you, Jason, people came out of their homes in these little towns and just stood and stared in almost disbelief. You know, they hadn't seen Westerners, and a Westerner with blonde hair-that's big time. So it's kind of like that, you know, in a way. I mean, they were so isolated that they were just amazed to see it. See Westerners, see blonde hair, yeah.
 
 [00:39:59] Jason Martell:  
 And
@@ -642,7 +654,13 @@ Oh
 Yeah, in my opinion, as fast as technology is moving, I think that in oh 10 years, let's say, a Blu-ray disc will be off somewhere with beta machines.
 
 [01:26:06] Jason Martell:  
-Right. Yeah, it'll just be a basic frisbee, and that's all it'll be good for.
+Right. Yeah, it'll just be a basic frisbee, and that's all you'll-
+
+[01:26:10] Art Bell:  
+Mm.
+
+[01:26:10] Jason Martell:  
+It'll be good for.
 
 [01:26:11] Art Bell:  
 That's right.
@@ -1542,10 +1560,10 @@ Right. Well, you know, the Book of Revelations, Wormwood, Armageddon. There are 
 Okay, Illinois, Lauren, hello.
 
 [02:55:20] Caller 16 (Lauren):  
-Hey, how's it going?
+Hey, how's it going, Art?
 
 [02:55:21] Art Bell:  
-Lauren? Fine.
+Fine.
 
 [02:55:22] Caller 16 (Lauren):  
 I was wondering if Jason thought ISON and Planet X had some sort of connection.

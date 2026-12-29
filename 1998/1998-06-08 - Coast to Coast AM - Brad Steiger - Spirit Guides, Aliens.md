@@ -1540,7 +1540,13 @@ Well, I don't blame you one bit. You notice she said she took a week off from wo
 What would your wife say about that?
 
 [02:08:40] Brad Steiger:  
-She would agree because she's had such an experience. She was out of body for almost five hours and went to what she describes as, again, because of her orientation as a Christian to the New Jerusalem. Right, it's an extraordinary experience.
+She would agree because she's had such an experience. She was out of body for almost five hours and went to what she describes as, again, because of her orientation as a Christian to the New Jerusalem.
+
+[02:09:00] Art Bell:  
+Right.
+
+[02:09:00] Brad Steiger:  
+And it's an extraordinary experience.
 
 [02:09:02] Art Bell:  
 But if there's only one religious truth, then that's what it ought to be. I mean, it ought to be New Jerusalem for Sherry, for this caller who found it through Rajneesh. There should not be all these paths to the same virtual place.

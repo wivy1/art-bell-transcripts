@@ -1290,13 +1290,7 @@ Yeah.
 All right. Well, let's try and take one more west of the Rockies. You're on the air with John Ronner. Hello.
 
 [01:55:41] Caller 13:  
-Oh, I am?
-
-[01:55:42] Art Bell:  
-Yes.
-
-[01:55:42] Caller 13:  
-Here in San Francisco, there's a church. In-
+Oh, I am? Yes. Here in San Francisco, there's a church. In-
 
 [01:55:49] Art Bell:  
 All right. Turn your radio off, sir.

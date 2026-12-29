@@ -410,7 +410,7 @@ I know.
 So, and it was a wire story. It was off the AP wire, but still, CNN didn't even cover it.
 
 [00:30:33] Art Bell:  
-The question is, why is the mainstream media not covering something that is so important to everybody?
+I know. I know. The question is, why is the mainstream media not covering something that is so important to everybody?
 
 [00:30:43] David Wilcock:  
 Well, okay. What happens if we have an already frail economy? We have saber-rattling going on between the United States and China. We have Israel bombing Syria, which is not even directly involved in this until now, and the Palestinians. That just was happening today. All these geopolitical things are happening. You know, we have a new regime in there, and they're much more akin to the Cold War way of thinking. They want to bring back the adversarial relationships. So, now is not the time for the public to want to hear that things are changing and that the lifestyle that you've been leading might have to become different. People don't want to change. They want everything to stay the same. They want to get up and go to work and find groceries that they need at the grocery store and buy gas and live a normal life. But this time has been prophesied for thousands and thousands of years, and we're in it now. Now think about this Bible quote. It says, "As the light shineth from the east to the west, so too shall the coming of the Son of Man be." What do you think that one meant? What could shine from the east to the west? What kind of a light might happen?
@@ -860,7 +860,7 @@ In church, make and take a call. You know, weddings. You know, give me a break. 
 Seriously, there, yeah.
 
 [00:55:07] Harold Ort:  
-Really, what's nuclear war? I mean, what is it? You know.
+Really, what's nuclear war? I mean, what is it? You know. Anyway.
 
 [00:55:10] Art Bell:  
 Well, what would be? I mean, we are in a mobile world these days, where people have to be in communication. We're a technology based economy right now. If we didn't have cell phones, what do you think could reasonably replace them?

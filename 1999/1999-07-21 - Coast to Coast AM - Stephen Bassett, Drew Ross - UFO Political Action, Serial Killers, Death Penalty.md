@@ -875,7 +875,7 @@ Well, that you know, there very well may be people in my profession that do that
 The murderers that you have had an opportunity to work with, how many would that be over the years, do you suppose?
 
 [01:39:01] Drew Ross:  
-I the number of people that murdered over the years. That's a good question.
+I- the number of people that murdered over the years. That's a good question. I'm going to guess-
 
 [01:39:09] Art Bell:  
 Just a rough guess.

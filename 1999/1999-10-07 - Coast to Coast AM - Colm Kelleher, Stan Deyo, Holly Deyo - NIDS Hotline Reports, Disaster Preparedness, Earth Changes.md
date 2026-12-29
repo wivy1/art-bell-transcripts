@@ -1896,13 +1896,19 @@ Sure, that does always happen.
 I mean, we have plans now. Look, if my government does not have plans to implement civilian control in the case of a major disaster, then it is negligent. It must have such plans. FEMA has them. Your equivalent of FEMA there in Australia has them, and they would be negligent not to have them. Now, is somebody cooking up a scheme in a back room to use them for some nefarious purpose? I don't know.
 
 [02:31:54] Stan Deyo:  
-All right. Look, you know, a lot of people, myself included, when I was a lot younger, complained about a new world order or world government.
+All right. Look, you know, a lot of people, myself included, when I was a lot younger, complained about a new world order or-
 
 [02:32:02] Art Bell:  
 Right.
 
+[02:32:02] Stan Deyo:  
+World government.
+
+[02:32:03] Art Bell:  
+Right.
+
 [02:32:03] Stan Deyo:  
-Right. There's nothing wrong with getting everybody under one fair law, under one economy. You know, cultural bias, etc., etc. There's nothing wrong with that. But the problem is, from where we are today, in the fragmented world states and different religious biases and different political structures, we can't easily legislate or vote to go from where we are to being whatever this new world order would be.
+There's nothing wrong with getting everybody under one fair law, under one economy. You know, cultural bias, etc., etc. There's nothing wrong with that. But the problem is, from where we are today, in the fragmented world states and different religious biases and different political structures, we can't easily legislate or vote to go from where we are to being whatever this new world order would be.
 
 [02:32:29] Art Bell:  
 Right?

@@ -606,8 +606,11 @@ So heavy. It's it's. He didn't like to alarm people, and some of that those thin
 [00:42:42] Art Bell:  
 I was I guess I can say this much. I was approached with some information that I took to Father Martin,
 
+[00:42:48] Kathleen A. Keating:  
+Mm-hmm.
+
 [00:42:49] Art Bell:  
-And his answer to me was, "You fool that art, and you're going to get killed, and you're going to get me killed too."
+And his answer to me was, "You fool with that, Art, and you're going to get killed, and you're going to get me killed too."
 
 [00:42:57] Kathleen A. Keating:  
 Right.
@@ -1782,9 +1785,12 @@ Yes. Did you hear that interview?
 Yes.
 
 [01:46:24] Art Bell:  
-Did you hear? She of course she was coming home from church on a bicycle, got slammed by a truck and thrown 60 feet. She was dead,
+Did you hear? She of course she was coming home from church on a bicycle, got slammed by a truck and thrown 60 feet. She was dead.
 
-[01:46:36] Art Bell:  
+[01:46:36] Kathleen A. Keating:  
+Mm-hmm.
+
+[01:46:37] Art Bell:  
 And she went to. You know, do I want to say hell? She saw. She said. Parts of the place that she went to had to be hell. And she was also with the light. It was a remarkable, remarkable thing to hear that interview, and. She talked about. Agonizing thousands and millions of bodies and agony and that sort of thing. Is. Is that the hell you think you know?
 
 [01:47:12] Kathleen A. Keating:  
@@ -1996,6 +2002,9 @@ Tell you something, Kathleen. I don't know how many other people will resonate w
 [02:00:54] Kathleen A. Keating:  
 I think most of us would, Art.
 
+[02:00:58] Art Bell:  
+Hmm.
+
 [02:01:00] Kathleen A. Keating:  
 That's a disconcerting thought, isn't it?
 
@@ -2149,6 +2158,9 @@ And I have a question about the Antichrist. Do you? Could you tell me? Like Jean
 [02:05:48] Kathleen A. Keating:  
 Yes, very definitely. There are some visionaries that think he's older, but the consensus is of the 500 visionaries that that I've been involved with believe he's in his 30s,
 
+[02:06:01] Caller 3:  
+Well, thanks for-
+
 [02:06:01] Kathleen A. Keating:  
 Or 40s.
 
@@ -2159,7 +2171,13 @@ Thanks for answering my question.
 Sure.
 
 [02:06:04] Art Bell:  
-Thank you. In other words, you would begin you began at that age, and so you saw a fully grown adult,
+Mm-hmm. Thank you.
+
+[02:06:05] Caller 3:  
+Bye.
+
+[02:06:05] Art Bell:  
+In other words, you would begin you began at that age, and so you saw a fully grown adult,
 
 [02:06:10] Kathleen A. Keating:  
 Right?
@@ -2424,10 +2442,13 @@ Love you and love Rollye too.
 Thank you.
 
 [02:20:16] Caller 7:  
-Listen, about a year ago, I started having mental problems, hallucinations, and things. And this, basically, I've been under psychic attack for about a year, and I'm under psychic attack right now. They, whenever I talk about this, they have the ability to run my heartbeat up, and it gets scary. That being said, my experience is that the devil and evil spirits are trying to take over my mind. Initially, they did it with flashing images when I'd first be waking up or go into sleep. Subsequent to that, I would wake up at night, and they would be trying to hypnotize me. And most recently, and this is the most diabolical thing, they've started scripting my dreams. They are actually, and this, when you said something about dreams last week, and I
+Listen, about a year ago, I started having mental problems, hallucinations, and things. And this, basically, I've been under psychic attack for about a year, and I'm under psychic attack right now. They, whenever I talk about this, they have the ability to run my heartbeat up, and it gets scary. That being said, my experience is that the devil and evil spirits are trying to take over my mind. Initially, they did it with flashing images when I'd first be waking up or go into sleep. Subsequent to that, I would wake up at night, and they would be trying to hypnotize me. And most recently, and this is the most diabolical thing, they've started scripting my dreams. They are actually, and this, when you said something about dreams last week, and
+
+[02:21:05] Art Bell:  
+Yes.
 
 [02:21:05] Caller 7:  
-Sent you an email. I don't know if you got it. They are actually controlling my dreams, scripting my dreams, reprogramming my mind and my subconscious through my dreams.
+I sent you an email. I don't know if you got it. They are actually controlling my dreams, scripting my dreams, reprogramming my mind and my subconscious through my dreams.
 
 [02:21:16] Art Bell:  
 All right, all right. Let me ask Kathleen about your situation now. Kathleen, how do we separate those who are having a true mental dysfunction, a mental illness, from those who are having revelation, real revelation?
@@ -2731,16 +2752,13 @@ Well, you were under the covers.
 I was under. Oh, you mean when the pink light?
 
 [02:38:07] Art Bell:  
-Yes. Yes. Yes.
-
-[02:38:09] Art Bell:  
-Yes.
+Yes. Yes. Yes. Yes.
 
 [02:38:09] Caller 9 (Julia):  
-Oh, it frightened me to death at first.
+Oh, it frightened me to death at first. I did not know what-
 
 [02:38:11] Art Bell:  
-But you don't regard that as a demonic encounter?
+But, but you don't, you don't regard that as a demonic encounter?
 
 [02:38:14] Caller 9 (Julia):  
 Well, no. It frightened me because it was unusual, and I think we question anything that is unusual.
@@ -2937,10 +2955,19 @@ Hi. This is Gabriel in Colorado. How are you both this evening?
 Hi, Gabriel.
 
 [02:44:50] Caller 12 (Gabriel):  
-Well, Art, it sounds like you're a little disturbed by this, possibly, and I think that anybody would with any common sense. But
+Well, Art, it sounds like you're a little disturbed by this, possibly, and I think that anybody would with any common sense.
+
+[02:44:58] Art Bell:  
+Mm-hmm.
 
 [02:44:59] Caller 12 (Gabriel):  
-Kathleen, I have to ask you something. You being a Roman Catholic, and I'm Catholic myself.
+But, Kathleen,
+
+[02:45:00] Kathleen A. Keating:  
+Mm-hmm.
+
+[02:45:01] Caller 12 (Gabriel):  
+I have to ask you something. You being a Roman Catholic, and I'm Catholic myself.
 
 [02:45:05] Kathleen A. Keating:  
 Okay.

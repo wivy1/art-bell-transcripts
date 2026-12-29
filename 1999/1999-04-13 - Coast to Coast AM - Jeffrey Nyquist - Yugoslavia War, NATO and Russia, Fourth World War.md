@@ -1657,13 +1657,19 @@ My understanding that it is a secret directive, sir. So I don't know how you cou
 Well, it was classified.
 
 [01:54:33] Art Bell:  
-Yeah. Exactly.
+Yeah.
+
+[01:54:33] Caller 17:  
+But, uh-
+
+[01:54:34] Art Bell:  
+Exactly.
 
 [01:54:35] Caller 17:  
-Well, anyway, so what is your opinion?
+Well, anyway, it was-
 
-[01:54:38] Art Bell:  
-What is it?
+[01:54:36] Art Bell:  
+So what is your- what is your opinion? What is it?
 
 [01:54:40] Caller 17:  
 Presidential Directive Decision 25. Do you remember the specialist who was being court-martialed because he wouldn't follow a directive of the United Nations?

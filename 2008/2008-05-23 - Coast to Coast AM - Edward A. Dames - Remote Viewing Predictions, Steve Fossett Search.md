@@ -1238,10 +1238,10 @@ The best way, best thing for them to do is I teach on the web for free. That's w
 Okay, Long Island, New York, and John, you're on with Major Ed Dames.
 
 [02:08:05] Caller 8 (John):  
-Hello, hello, Ed. How are you?
+Hello, Art. Hello, Ed. How are you?
 
-[02:08:07] Edward A. Dames:  
-Fine.
+[02:08:07] Art Bell:  
+Ah, fine.
 
 [02:08:08] Caller 8 (John):  
 Okay, I still understand remote viewing exactly, but my question was a lot of people predicted the end of the world, like Harold Camping, numerous occasions, 2011, the end of the world, and the Mayan calendar. Is it any possible way that remote viewing can actually pinpoint the exact day of the Earth's demise?
@@ -1413,7 +1413,19 @@ All best wishes.
 Beautiful gal.
 
 [02:20:15] Caller 12 (Robin):  
-I would hope so. Okay, here are my questions. My questions are: with the satellites going down, I mean, what do you recommend, Ed? What is the best way for us to hold our money or have our money in the mattress as gold? Not in the bank, gold, cold cash.
+I would hope so. Okay, here are my questions. My questions are: with the satellites going down, I mean, what do you recommend, Ed? What is the best way for us to hold our money or have our money?
+
+[02:20:32] Edward A. Dames:  
+In the mattress. As gold.
+
+[02:20:35] Caller 12 (Robin):  
+As cold-
+
+[02:20:35] Art Bell:  
+Not in the banks.
+
+[02:20:36] Caller 12 (Robin):  
+Gold? Cold cash?
 
 [02:20:38] Edward A. Dames:  
 No, no, and not cash really is problematic. I would have to say, if gold or silver, okay, numismatics.
@@ -1425,10 +1437,28 @@ Okay, all right. So basically, you know, when you save up enough, get gold or-
 He says gold coins.
 
 [02:20:57] Caller 12 (Robin):  
-Gold, gold, right?
+Gold, gold coins.
 
 [02:20:58] Edward A. Dames:  
-The gold or silver coins. Okay. Okay. Because there'll always be an infrastructure that will take that from you and give you whatever denomination happens to be of any value, if there is any, at that time, unless we go back on the gold standard.
+Gold or silver-
+
+[02:20:58] Art Bell:  
+Right.
+
+[02:20:58] Edward A. Dames:  
+The gold or silver coins.
+
+[02:21:00] Caller 12 (Robin):  
+Okay.
+
+[02:21:00] Edward A. Dames:  
+Yeah.
+
+[02:21:01] Caller 12 (Robin):  
+Okay, very-
+
+[02:21:01] Edward A. Dames:  
+Because there'll always be an infrastructure that will take that from you and give you whatever denomination happens to be of any value, if there is any, at that time, unless we go back on the gold standard.
 
 [02:21:13] Caller 12 (Robin):  
 Thank you. That was that's very helpful to me. The other thing I wanted to ask you very quickly, in your Learn RV DVD, there was an RV expert on earlier in the week, and he stated that when you are practicing this, and I would love to learn it, but you are able to access a place of perfect peace.
@@ -1467,10 +1497,16 @@ Yes.
 And when you're doing the RV, like in a positive way, you're focusing on the positive thing. You're calling it.
 
 [02:23:09] Edward A. Dames:  
-No, no, that is not what remote viewing is. Remote viewing is an information collection skill. It's neutral. It has no emotions or thoughts attached to it. It's just information.
+No, no, that is not what remote viewing is. Remote viewing is an information collection skill. It's neutral. It has no emotions or thoughts attached to it.
+
+[02:23:17] Caller 13 (Charles):  
+Correct.
+
+[02:23:17] Edward A. Dames:  
+It's just information, okay?
 
 [02:23:19] Caller 13 (Charles):  
-Okay, right.
+Right.
 
 [02:23:20] Edward A. Dames:  
 All that faith is something else.
@@ -1491,7 +1527,13 @@ How you doing, Art?
 Just fine, sir.
 
 [02:23:45] Caller 14 (C.J.):  
-I got a question for the major about the actual technical side of remote viewing. Okay. Is it necessary to have a? I guess the remote viewing tour guide is necessary to have someone there focusing you.
+I got a question for the major about the actual technical side of remote viewing.
+
+[02:23:50] Art Bell:  
+Okay.
+
+[02:23:50] Caller 14 (C.J.):  
+Is it- Is it necessary to have a- I guess the remote viewing tour guide is necessary to have someone there focusing you.
 
 [02:24:00] Edward A. Dames:  
 No.

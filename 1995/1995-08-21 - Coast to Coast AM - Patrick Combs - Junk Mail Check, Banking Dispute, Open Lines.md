@@ -831,10 +831,7 @@ Yeah.
 Then it would have shown that I was trying to get their money, but I wasn't trying to get their money. They'd also have a better case too if I had spent the money, because that would show that I was trying to get their money.
 
 [01:11:51] Art Bell:  
-So again, getting back to what you want at this point, you just want a bank vice president at least to come to you in a nice, polite way, maybe take you out to lunch. Say, look, we're we want to get this settled. We don't want any hard feelings. We're going to reopen your account for you.
-
-[01:12:13] Art Bell:  
-Give us our money back.
+So again, getting back to what you want at this point, you just want a bank vice president at least to come to you in a nice, polite way, maybe take you out to lunch. Say, look, we're we want to get this settled. We don't want any hard feelings. We're going to reopen your account for you. Give us our money back.
 
 [01:12:14] Patrick Combs:  
 No, see, yeah. The more I think about it, the more I think you know. I've got to stop saying you know what I want the bank to do because this is all about what I the way I want to live my life and I don't want to live my life allowing anybody to rule me by fear or intimidation. So I'm just going to do what I have to do to not be ruled by fear and intimidation. And if the bank comes on in any way like that, then I'm going to stand my ground. And I am fully, you know, I'm going to stand my ground. And if the bank doesn't, if if that fear and intimidation factor goes by, then you're going to see me give a check back.
@@ -981,7 +978,10 @@ Yeah, that's starting to seem like a very ridiculous card to me.
 Well, yeah, I mean it could have said 95,000 or so.
 
 [01:19:21] Patrick Combs:  
-Yeah,
+Yeah.
+
+[01:19:22] Art Bell:  
+Um-
 
 [01:19:22] Patrick Combs:  
 I mean those laws, things like the midnight deadline, are laid down for a reason. And I really, as much as I want to give the money back, I also think, well, what are the laws for then? Because we don't do our money system based on ethics. We do it based on laws.
@@ -1249,9 +1249,18 @@ And so what he did is he took the check without signing it, and put it in a depo
 Now NBC said, "What does he want?" Patrick says he just wants lunch with a bank VP, and that would do it. He'd give the money back. But see, we've got Patrick on the telephone right now. We found him in Kansas City. He's exiled in Kansas City, and so we're talking to him about whether he ought to give the money back or what he. And actually, he makes a case. The money is his, and if you would again, legally, in other words, the money is yours. If not morally, Patrick, legally, in the best legalese you can muster, give us the best case once again for the new audience that this money legally may be yours.
 
 [01:30:56] Patrick Combs:  
-In short, I've got it three different ways. Number one, non-negot the words non-negotiable don't mean anything on a check. Number two, if a bank does not tell you that the check was dishonored within 24 hours after they found out it was bad, then the money legally becomes yours.
+In short, I've got it three different ways. Number one, non-negot the words non-negotiable don't mean anything on a check. Number two, if a bank does not tell you that the check was dishonored within 24 hours after they found out it was bad,
 
-[01:31:13] Patrick Combs:  
+[01:31:10] Art Bell:  
+Mm-hmm.
+
+[01:31:11] Patrick Combs:  
+Then the money legally becomes yours.
+
+[01:31:13] Art Bell:  
+Mmm.
+
+[01:31:15] Patrick Combs:  
 And then the third reason is called finality of payment. When a bank issues a cashier's check for the exact same amount as a deposit that they took in, the courts consider that end of story.
 
 [01:31:28] Art Bell:  
@@ -1540,7 +1549,10 @@ We are going to go to lunch. We're going to go without lawyers because it's a fr
 Mm-hmm.
 
 [01:47:10] Patrick Combs:  
-With two respectable people who are trying. See, the last thing I think our country needs is more lawsuits. The last thing I want to do is give people an example of another reason to sue. I would like to publicly give people an example of a reason not to sue and a way to de-escalate problems. And all it would take is sitting down at lunch. And I want to speak first, and I want to say, you know, I know that ethically and morally, I didn't do anything. I mean, that I didn't do anything to earn the money, and I like to have money that I earned. And I would like to hear the vice president of the bank say, you know, we don't, you know, we we legally lost the money, or we legally at least jeopardized our jeopardized our having money. We missed the midnight deadline. You're right. You know, there is such thing as a midnight deadline that we're supposed to follow, and
+With two respectable people who are trying. See, the last thing I think our country needs is more lawsuits. The last thing I want to do is give people an example of another reason to sue. I would like to publicly give people an example of a reason not to sue and a way to de-escalate problems. And all it would take is sitting down at lunch. And I want to speak first, and I want to say, you know, I know that ethically and morally, I didn't do anything. I mean, that I didn't do anything to earn the money, and I like to have money that I earned. And I would like to hear the vice president of the bank say, you know, we don't, you know, we we legally lost the money, or we legally at least jeopardized our jeopardized our having money. We missed the midnight deadline. You're right. You know, there is such thing as a midnight deadline that we're supposed to follow.
+
+[01:48:01] Art Bell:  
+Mm-hmm.
 
 [01:48:01] Patrick Combs:  
 And I would give the money back.
@@ -2233,10 +2245,7 @@ Now I've got the information this caller gave me back now to the caller on the l
 Yes, and you can call me Herr Wilhelm.
 
 [02:25:36] Art Bell:  
-All right.
-
-[02:25:37] Art Bell:  
-Herr Wilhelm.
+All right. Herr Wilhelm.
 
 [02:25:39] Caller 23 (Herr Wilhelm):  
 All right. You're missing. You're missing the most important excavation Vendyl is on. He is about to unearth the Ark of the Covenant, the Tabernacle tent, and all of the temple artifacts of the ancient Hebrew temple.
@@ -2317,10 +2326,13 @@ Well, I don't think he'll end up getting to keep it, but if he does, I guess.
 Would would you?
 
 [02:29:09] Caller 24:  
-Would I?
+Would I? I would be too scared
 
-[02:29:10] Caller 24:  
-I would be too scared to spend any of it, and I think he is too. That's why.
+[02:29:12] Art Bell:  
+Really?
+
+[02:29:12] Caller 24:  
+To spend any of it, and I think he is too. That's why.
 
 [02:29:14] Art Bell:  
 Oh, he hasn't. No, now he went out and he got a bank. What do you call it? A not a money order, but a cashier's check in that amount, and put it in a safety deposit box. In fact, one of First Interstate's own.
@@ -2714,10 +2726,10 @@ And the teller said, "Well, I can't look at it. If you want to have this fixed, 
 Really?
 
 [02:42:25] Caller 28 (Marian):  
-Wouldn't even listen to me. Wouldn't even talk about it. And I ended up $200 that I couldn't afford. So I'm just glad that you know that he's drawing attention. So to you,
+Wouldn't even listen to me. Wouldn't even talk about it. And I ended up $200 that I couldn't afford. So I'm just glad that you know that he's drawing attention.
 
-[02:42:36] Art Bell:  
-It is it is poetic justice, eh?
+[02:42:35] Art Bell:  
+So to you it is poetic justice, eh?
 
 [02:42:39] Caller 28 (Marian):  
 Yeah, it is. I you know I don't think he's going to keep the money by the way he talked and.
@@ -2840,10 +2852,10 @@ Yes.
 Okay, I would like to encourage him to contribute as much as he can to the country of Iraq as a friend of Saddam Hussein. I would like to encourage him to contribute as much money as he can.
 
 [02:49:00] Art Bell:  
-Let me stop you right there. Are you a friend of Saddam Hussein? Saddam,
+Let me stop you right there. Are you a friend of Saddam Hussein's?
 
 [02:49:04] Caller 30:  
-Israel.
+To bomb Israel.
 
 [02:49:05] Art Bell:  
 Are you a friend of Saddam's?

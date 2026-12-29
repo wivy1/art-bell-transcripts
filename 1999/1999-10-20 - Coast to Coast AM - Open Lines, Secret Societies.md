@@ -3503,7 +3503,13 @@ This would be the Cray 9000.
 Or the Pope Plus.
 
 [02:24:16] Caller 22:  
-Exactly. Okay. But what their goal is is totalitarian socialism, and it's very simple. It just means that the people that are in charge of this Earth right now, the Ten Heads, the G7 nations, they don't trust anybody. They don't trust anybody to lead them to destroy us. In other words, the little wars that we fight with Muammar Gaddafi and yes, and the little heads, and the guy that the that our government put into power originally a long time ago, over there in Iraq. I don't even want to say his name because it just makes me sick. They will not even destroy Iraq. They won't go in to kill.
+Exactly.
+
+[02:24:17] Art Bell:  
+Oh, okay.
+
+[02:24:19] Caller 22:  
+But what their goal is is totalitarian socialism, and it's very simple. It just means that the people that are in charge of this Earth right now, the Ten Heads, the G7 nations, they don't trust anybody. They don't trust anybody to lead them to destroy us. In other words, the little wars that we fight with Muammar Gaddafi and yes, and the little heads, and the guy that the that our government put into power originally a long time ago, over there in Iraq. I don't even want to say his name because it just makes me sick. They will not even destroy Iraq. They won't go in to kill.
 
 [02:24:59] Art Bell:  
 No, it's true.
@@ -4811,13 +4817,19 @@ See, people should have them convenient and ready at their very side, so that wh
 All right, sorry.
 
 [03:06:50] Art Bell:  
-All right, that's right. So still there?
+All right, that's right. So-
 
 [03:06:52] Caller 31:  
+Still there?
+
+[03:06:52] Art Bell:  
 Yes, I'm here.
 
-[03:06:53] Art Bell:  
-All right. What was that?
+[03:06:53] Caller 31:  
+All right.
+
+[03:06:55] Art Bell:  
+What was that?
 
 [03:06:57] Caller 31:  
 What was what? Oh, was my chair?
