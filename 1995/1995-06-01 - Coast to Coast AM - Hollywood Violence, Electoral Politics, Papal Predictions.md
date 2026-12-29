@@ -2949,13 +2949,25 @@ Yeah. Okay. I like love to hate you. You know, like I really love your show, rea
 I see. Well. But at least you listen.
 
 [03:02:34] Caller 49:  
-Oh yeah, I went out and like registered to vote for the first time in 20 years, the other day, Democrats.
+Oh yeah, I went out and like registered to vote for the first time in 20 years, the other day, Democrat.
 
 [03:02:40] Art Bell:  
 Really?
 
 [03:02:40] Caller 49:  
-Yeah. I did that. Yes, you did. You were totally responsible. For Having. I started listening to your show because my boyfriend's Republican, and he, we work nights in a factory.
+Yeah.
+
+[03:02:41] Art Bell:  
+I did that?
+
+[03:02:42] Caller 49:  
+Yes, you did. You were totally responsible.
+
+[03:02:45] Art Bell:  
+For having-
+
+[03:02:45] Caller 49:  
+I started listening to your show because my boyfriend's Republican, and he, we work nights in a factory.
 
 [03:02:51] Art Bell:  
 The both of you.

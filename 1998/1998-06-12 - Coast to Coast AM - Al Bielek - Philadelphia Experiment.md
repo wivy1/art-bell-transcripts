@@ -533,7 +533,7 @@ No, that's a valid approach.
 Oh, I understand. I my question, I think, is if Tesla quit and literally went to the trouble to sabotage and the danger to sabotage an experiment because of the biological implications. Yeah. How did von Neumann imagine there wouldn't be very severe biological implications of you know using these?
 
 [00:30:07] Al Bielek:  
-No, I can tell you that because we had a number of conversations with him. He did not want to hear about Tesla's fears of the biological side effects. He quite literally ignored it. And Tesla, on hearing this, became quite upset. And he was out of the project. He was still doing other things on his own with his own laboratories. And the story I heard, any many years later, in fact within the last, I'll put it in this frame, in the last five years, someone with access to the files told me says Tesla did not die a natural death in his room. Said he was the victim of an accident, which was set up for him. The story goes that this one morning, literally is I believe the 7th of January, 1943, he left the New Yorker where he was living, drove somewhere across the street walking. He waited for a green light, of course, at the street corner. He got a green light. He started to cross the street. Found some parked, stopped traffic, including a taxi cab. Secret Service or other related personnel held back the other pedestrians while Tesla walked out in the street. And then, there's some kind of a clue or type of conditioning, whatever it was. The taxi driver slammed foot down on the power and plowed right into Tesla, knocked him over the back of the taxi cab, and he came crashing down on the pavement in the back of the cab. My God! Speeding away.
+No, I can tell you that because we had a number of conversations with him. He did not want to hear about Tesla's fears of the biological side effects. He quite literally ignored it. And Tesla, on hearing this, became quite upset. And he was out of the project. He was still doing other things on his own with his own laboratories. And the story I heard, any many years later, in fact within the last, I'll put it in this frame, in the last five years, someone with access to the files told me says Tesla did not die a natural death in his room. Said he was the victim of an accident, which was set up for him. The story goes that this one morning, literally is I believe the 7th of January, 1943, he left the New Yorker where he was living, drove somewhere across the street walking. He waited for a green light, of course, at the street corner. He got a green light. He started to cross the street in front of some parked, stopped traffic, including a taxi cab. Secret Service or other related personnel held back the other pedestrians while Tesla walked out in the street. And then, there's some kind of a clue or type of conditioning, whatever it was. The taxi driver slammed foot down on the power and plowed right into Tesla, knocked him over the back of the taxi cab, and he came crashing down on the pavement in the back of the cab. My God! Speeding away.
 
 [00:31:36] Art Bell:  
 My God! So you're saying here that Tesla was murdered, and he was murdered probably because he was continuing to complain or interfere or in some way try to stop the ongoing -
@@ -980,10 +980,10 @@ I hear you. But it was obviously the conditions had deteriorated severely.
 Yes, they definitely had.
 
 [01:00:51] Art Bell:  
-Did you see a few sailors there who were in total dismay and turmoil?
+Did you see ma-
 
-[01:00:56] Al Bielek:  
-We did not see anyone buried in the deck at that point.
+[01:00:52] Al Bielek:  
+We saw a few sailors there who were in total dismay and turmoil. We did not see anyone buried in the deck at that point.
 
 [01:00:59] Art Bell:  
 Okay. So you guys, obviously not wanting a lot of exposure, headed straight for the control room.
@@ -2066,10 +2066,28 @@ He had a couple of contradictions that I noticed. He was here studying history, 
 I seem to recall him saying 1920 something six.
 
 [01:59:33] Caller 20 (Aileen):  
-Exactly, and then he went and said that their automobile in their timeline was invented in the 1840s. Yes, which would have been if our timelines split in 1920 something, then they would have been the same. Now, when was our autom? Then the automobile would have been discovered at the same time.
+Exactly, and then he went and said that their automobile in their timeline was invented in the 1840s.
 
-[01:59:54] Art Bell:  
-I see your point. I see your point. Well, maybe it may be that many things followed in the two alternate universes, not precisely. So I mean, he did say there were a lot of differences. That we mainly followed a similar plane. I don't see that as necessarily a contradiction. It may be that their technical civilization developed before ours.
+[01:59:41] Art Bell:  
+Yes.
+
+[01:59:41] Caller 20 (Aileen):  
+Which would have been if our timelines split in nineteen-
+
+[01:59:46] Art Bell:  
+Twenty-six.
+
+[01:59:47] Caller 20 (Aileen):  
+Something, then they would have been the same. Now, when was our automo- Then the automobile would have been discovered at the same time.
+
+[01:59:52] Art Bell:  
+Oh, I see your point.
+
+[01:59:55] Caller 20 (Aileen):  
+See what I'm saying?
+
+[01:59:55] Art Bell:  
+I see your point. Well, maybe it may be that many things followed in the two alternate universes, not precisely. So I mean, he did say there were a lot of differences. That we mainly followed a similar plane. I don't see that as necessarily a contradiction. It may be that their technical civilization developed before ours.
 
 [02:00:20] Caller 20 (Aileen):  
 But the timelines were the same, he said, up until 1940 or 1920s.

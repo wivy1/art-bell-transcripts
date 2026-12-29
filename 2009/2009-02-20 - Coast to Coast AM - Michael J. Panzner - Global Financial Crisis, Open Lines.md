@@ -97,7 +97,13 @@ I am Terry from Connecticut.
 Terry. Okay.
 
 [00:22:56] Caller 2 (Terry):  
-East of the Rockies. Right. When your guest comes on, I've heard there's not too many people who have talked about this. I know. I want to say Forbes, Steve Forbes, has talked about it. Mark-to-market.
+East of the Rockies.
+
+[00:22:57] Art Bell:  
+Right.
+
+[00:22:58] Caller 2 (Terry):  
+When your guest comes on, I've heard there's not too many people who have talked about this. I know. I want to say Forbes, Steve Forbes, has talked about it. Mark-to-market.
 
 [00:23:10] Art Bell:  
 Yeah.

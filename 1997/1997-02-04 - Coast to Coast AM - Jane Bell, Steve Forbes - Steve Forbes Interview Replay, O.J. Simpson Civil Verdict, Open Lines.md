@@ -1097,7 +1097,7 @@ However, I have nothing against the Air Force.
 Thank you.
 
 [01:10:22] Jane Bell:  
-It's great.
+I think it's great.
 
 [01:10:22] Art Bell:  
 Thank you. All right, what I want to do is give the audience an opportunity to ask of you whatever questions they will, and I've begged of them to be reasonably polite.

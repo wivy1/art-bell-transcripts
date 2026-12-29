@@ -960,7 +960,19 @@ Well, here's one for you. I have a truly wild cat. I mean, feral, flat-out feral
 Exactly.
 
 [01:14:01] Art Bell:  
-This cat lived, had to live six months in our bathroom because it wasn't safe. Just wasn't safe. Anyway, he's okay now, except around anybody else except me and my wife, but particularly me now. I get this. He's afraid of people on TV. He's not just afraid of people. He's afraid of people on TV.
+This cat lived, had to live six months in our bathroom because it wasn't safe.
+
+[01:14:06] Penelope Smith:  
+Yeah.
+
+[01:14:06] Art Bell:  
+Just wasn't safe. Anyway, he's okay now, except around anybody else except me and my wife.
+
+[01:14:13] Penelope Smith:  
+Mm-hmm.
+
+[01:14:13] Art Bell:  
+But particularly me now. I get this. He's afraid of people on TV. He's not just afraid of people. He's afraid of people on TV.
 
 [01:14:24] Penelope Smith:  
 I can understand.

@@ -467,7 +467,13 @@ Yeah, that's good. You know, I was wondering if you've ever had Stan Friedman.
 Oh, many times. Stan's a good friend. I've had him on.
 
 [00:46:11] Caller 9:  
-Oh, great. Yeah, I was wondering if he had if you could have him on pretty soon again. That's possible at all. Sure. During his busy schedule.
+Oh, great. Yeah, I was wondering if he had if you could have him on pretty soon again. That's possible at all.
+
+[00:46:17] Art Bell:  
+Sure.
+
+[00:46:18] Caller 9:  
+During his busy schedule.
 
 [00:46:19] Art Bell:  
 Sure. As a matter of fact, I talked to Stan three days ago. He was in St. Louis.
@@ -1382,7 +1388,25 @@ Right.
 Possible alien implants. What if you had it had inadvertently activated some of these implants with these tones?
 
 [01:15:16] Art Bell:  
-Well, then heaven knows what people are out there doing this morning. Right. Exactly. Wandering around like zombies, looking for targets assigned long ago by post-hypnotic suggestion. Exactly. Sure. That's just a thought. Okay, sir. Thank you very much. East of the Rockies, you're on the air. Hi.
+Well, then heaven knows what people are out there doing this morning. Right?
+
+[01:15:22] Caller 21 (Patrick):  
+Exactly.
+
+[01:15:23] Art Bell:  
+Wandering around like zombies, looking for targets assigned long ago by post-hypnotic suggestion.
+
+[01:15:29] Caller 21 (Patrick):  
+Exactly.
+
+[01:15:30] Art Bell:  
+Sure.
+
+[01:15:31] Caller 21 (Patrick):  
+That's just a thought.
+
+[01:15:31] Art Bell:  
+Okay, sir. Thank you very much. East of the Rockies, you're on the air. Hi.
 
 [01:15:37] Caller 22 (Baja):  
 Hello. This is Baja, your friendly neighborhood werewolf.

@@ -1562,13 +1562,19 @@ Well, at the right time, let them come out, because this information should be t
 Your information is so very serious that I would imagine a congressional committee or a Senate hearing would like to sit you down and make this public. If you were summoned to Washington to tell this story, to get it out in a public forum, would you go?
 
 [01:51:40] Philip J. Corso:  
-I've appeared in front of six congressional committees. Public? I have nothing to hide. If they're serious in what they want to do.
+I've appeared in front of six congressional committees.
+
+[01:51:45] Art Bell:  
+Public?
+
+[01:51:45] Philip J. Corso:  
+And I have nothing to hide. If they're serious in what they want to do.
 
 [01:51:48] Art Bell:  
-Public, Colonel.
+Public, Colonel. Public?
 
-[01:51:49] Philip J. Corso:  
-Public. Yeah, they were public. No, one wasn't. The one that I, that 1962 was still classified top secret. That's the one I discussed with Attorney General Robert Kennedy. And no, that's still secret. But the others are unclassified. You see, congressional committees a lot of times are not serious in what they're doing; it's done for publicity. And I know I was on Capitol Hill. If it's publicity, I won't do it. If it's to inform the people, yes, I'll be glad to go in front of a congressional committee.
+[01:51:50] Philip J. Corso:  
+What's that? Yeah, they were public. No, one wasn't. The one that I, that 1962 was still classified top secret. That's the one I discussed with Attorney General Robert Kennedy. And no, that's still secret. But the others are unclassified. You see, congressional committees a lot of times are not serious in what they're doing; it's done for publicity. And I know I was on Capitol Hill. If it's publicity, I won't do it. If it's to inform the people, yes, I'll be glad to go in front of a congressional committee.
 
 [01:52:20] Art Bell:  
 Doctor Alexander, do you think there's any likelihood that, in light of this information becoming so public, such a hearing might be held?
@@ -2041,7 +2047,13 @@ Oh, I would probably say so, but I would think it would be very, very interestin
 I mean, I've thought of this a million different ways. What possible reason? Would an 82-year-old man, who hobnobbed with presidents, was in the exact position he said he was in, doing exactly what he said he was doing? Why would such a man concoct a great fish story like this? I don't buy it.
 
 [02:25:52] Caller 6 (Donna):  
-I don't. I don't think it's even feasible that he would even think about concocting the story. It just. That's right. It's a pretty amazing thing to have heard and to think about.
+I don't. I don't think it's even feasible that he would even think about concocting the story. It just-
+
+[02:25:58] Art Bell:  
+That's right.
+
+[02:25:58] Caller 6 (Donna):  
+It's a pretty amazing, amazing thing to have heard and to think about.
 
 [02:26:01] Art Bell:  
 Yes, and so if you believe it, then our history is a lie.
@@ -2242,7 +2254,13 @@ And well, since when, sir? Since when?
 Well,
 
 [02:35:56] Art Bell:  
-Since the Second World War, since we dropped the atomic bomb, maybe. Absolutely. But Vietnam, did we in that war to win it? We could have won it. Did we though? No.
+Since the Second World War, since we dropped the atomic bomb, maybe.
+
+[02:36:00] Caller 9 (Pat):  
+Absolutely.
+
+[02:36:00] Art Bell:  
+But Vietnam, did we go in that war to win it? We could have won it. Did we though? No.
 
 [02:36:06] Caller 9 (Pat):  
 Unfortunately, not. You know why?

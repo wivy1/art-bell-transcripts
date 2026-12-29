@@ -1237,10 +1237,22 @@ Well, it may, of course, depend on which part of the world you're talking about.
 Well, yeah, okay. So, but those are theocracies in these awful third world nations. They're either dictatorships or theocracies. So it's not that religion is bad. It's that any form of extremism, where there's a monopoly of power, whether it's a theocracy, a dictatorship, or whatever, that's the danger. Religion's fine most of the time. It's extreme religion, just like extreme Marxist Cultures are very dangerous. Any kind of extreme monopolistic power, like dictatorships and theocracies, that's the problem.
 
 [01:24:55] Art Bell:  
-Uh huh. Like those we face now in this war on terrorism. Right. Uh huh. Yep.
+Uh huh. Like those we face now-
 
-[01:25:03] Michael Shermer:  
-See, one of the reasons that Americans are so much more religious than Europeans is that Europeans don't have a free market of religion. We have a free market of religion here. Religions have to compete for limited customers, and they've gotten much better at doing religion. They're more flexible. They're more tolerant. They're more willing to change in order to keep give people what they need and want. And that's what free markets do. In Europe, the churches all get the same amount of tax dollars, no matter how many people are out there in the pews. So they're not motivated to try to update their religion, to try to make their religion relevant for the people sitting in the pews. Whereas American religions are very vibrant and flexible because they have to be.
+[01:24:58] Michael Shermer:  
+Yeah.
+
+[01:24:59] Art Bell:  
+In this war on terrorism.
+
+[01:25:00] Michael Shermer:  
+That's right.
+
+[01:25:01] Art Bell:  
+Uh huh.
+
+[01:25:01] Michael Shermer:  
+Yep. See, one of the reasons that Americans are so much more religious than Europeans is that Europeans don't have a free market of religion. We have a free market of religion here. Religions have to compete for limited customers, and they've gotten much better at doing religion. They're more flexible. They're more tolerant. They're more willing to change in order to keep give people what they need and want. And that's what free markets do. In Europe, the churches all get the same amount of tax dollars, no matter how many people are out there in the pews. So they're not motivated to try to update their religion, to try to make their religion relevant for the people sitting in the pews. Whereas American religions are very vibrant and flexible because they have to be.
 
 [01:25:47] Art Bell:  
 Yeah,
@@ -1669,7 +1681,13 @@ You know, George Bush's economic policy. I agree with that. I'm a I'm an economi
 A secular Republican.
 
 [01:54:35] Michael Shermer:  
-Just leave God out of it. Yeah. Just run the country like a corporation. Just you know, run it as a business. It's a political organization. It's not a religion. I don't. I don't want to vote for a religious leader. We're voting for the commander in chief, not the chief chaplain of America. Okay, we have plenty of chaplains. We need a political leader with who's savvy.
+Just leave God out of it. Yeah.
+
+[01:54:37] Art Bell:  
+Uh huh.
+
+[01:54:37] Michael Shermer:  
+Just run the country like a corporation. Just you know, run it as a business. It's a political organization. It's not a religion. I don't. I don't want to vote for a religious leader. We're voting for the commander in chief, not the chief chaplain of America. Okay, we have plenty of chaplains. We need a political leader with who's savvy.
 
 [01:54:58] Art Bell:  
 Well, you know, all the politicians have to understand the amount of faith out there and be careful with it.

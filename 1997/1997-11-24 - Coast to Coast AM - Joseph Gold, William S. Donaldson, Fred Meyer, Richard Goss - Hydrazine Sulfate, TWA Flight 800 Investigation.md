@@ -73,7 +73,7 @@ Oh, my goodness.
 So, yes, there's a lot of work that went into this. And at every point along the way, we published our results in peer-reviewed medical journals.
 
 [00:09:42] Art Bell:  
-All right. Now, people need to understand, and I want to be very careful this morning, because there are, I don't know, at any given time, how many people do you suppose are dealing with a late-stage cancer in America?
+All right. In what percentage of- Now, people need to understand, and I want to be very careful this morning, because there are, I don't know, at any given time, how many people do you suppose are dealing with a late-stage cancer in America?
 
 [00:10:01] Joseph Gold:  
 Well, first of all, any drug is first tested in late stage, but hydrazine now has been tested quite a while, and it's being used in earlier stages as well.
@@ -100,7 +100,13 @@ Oh, totally invalid. It has been known for 25 years that tranquilizers are incom
 Backing up just a little bit, if I'm a cancer patient, Doctor, and I'm using hydrazine sulfate and I'm complying with the necessary regimen that you must do to have this drug work, how much money is it going to cost me per month to treat myself? Well, week, month, whatever.
 
 [00:14:05] Joseph Gold:  
-The institute, the Syracuse Cancer Research Institute, does not sell or distribute hydrazine sulfate, but it could be gotten around the country from other places. Depends how much... But you're going to pay very little. Let's put it this way. If your physician or qualified scientists were to go out and buy a pound jar of high-purity hydrazine sulfate from a fine biochemical house, and there are a lot around, you might pay $15 or $25 for it. And in that amount, there are 100,000 clinical doses. So the material is virtually dirt cheap, and it's made by the carload for myriad industrial purposes. The only reason that it's used in cancer is that it has this quality of inhibiting a certain enzyme in the liver. The name of the enzyme is PEP carboxykinase, but it is used for a myriad of other industrial purposes.
+The institute, the Syracuse Cancer Research Institute, does not sell or distribute hydrazine sulfate, but it could be gotten around the country from other places. Depends how much... But you're going to pay very little. Let's put it this way. If your physician or qualified scientists were to go out and buy a pound jar of high-purity hydrazine sulfate from a fine biochemical house, and there are a lot around, you might pay $15 or $25 for it. And in that amount, there are 100,000 clinical doses.
+
+[00:14:51] Art Bell:  
+Oh, my gosh.
+
+[00:14:52] Joseph Gold:  
+So the material is virtually dirt cheap, and it's made by the carload for myriad industrial purposes. The only reason that it's used in cancer is that it has this quality of inhibiting a certain enzyme in the liver. The name of the enzyme is PEP carboxykinase, but it is used for a myriad of other industrial purposes.
 
 [00:15:21] Art Bell:  
 All right, so that the audience might understand, Doctor, traditional treatments for cancer, surgery, chemotherapy, radiation, how would you imagine, or do you know, hydrazine sulfate in any stage of cancer would compare, when we're talking about remissions or whatever stage of helping a cancer patient? How would you compare hydrazine sulfate's use to radiation, chemotherapy, whatever?

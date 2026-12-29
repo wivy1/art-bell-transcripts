@@ -1588,13 +1588,25 @@ You had been raped. Now, this is such an incredible story because, what you know
 Yeah.
 
 [01:40:15] Art Bell:  
-And this that was to be, and then the spinning around. Oh, it's so incredible! I mean, obviously,
+And this that was to be, and then the spinning around.
 
-[01:40:22] Caller 14:  
-Snake consuming its tail, and
+[01:40:20] Caller 14:  
+Oh, and consuming each other.
+
+[01:40:20] Art Bell:  
+That's just ab- it's so incredible! I mean, obviously,
+
+[01:40:23] Caller 14:  
+Like a snake consuming its tail, and-
 
 [01:40:24] Art Bell:  
-Yeah, obviously it was a joining of or a rejoining or a newly joined soul-that's an incredible story. Now, the only question I have for you is:
+Yeah.
+
+[01:40:25] Caller 14:  
+Yeah.
+
+[01:40:25] Art Bell:  
+Obviously it was a joining of or a rejoining or a newly joined soul-that's an incredible story. Now, the only question I have for you is:
 
 [01:40:38] Caller 14:  
 My brother had conceived a son at that point in time, but I did not.

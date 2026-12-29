@@ -248,10 +248,10 @@ I was?
 Yes, and it specifically was one where you were. It just said you were killed in a gun battle in which your son was injured, and there is a news story that has been circulating about the Al Qaeda guy who was a Canadian, and his sons were, and they were in Afghanistan, and he was shot and he was killed, and his son was paralyzed, and he just came back to Canada because they have a one-time-only thing where they can use where they can come back to Canada, as we have a right to return no matter who you are or who you're connected with, but that gave me quite a fright today, and I was just nervous. I listened to the radio all day, and when you finally came on at twelve, I just had a huge sigh of relief. And I don't know whether that was just
 
 [00:33:59] Art Bell:  
-Well, imagine how relieved I am. All right, sir. Thank you very much. Take care. No, no, no gun battles. One never knows. First-time caller line. You're on the air.
+Well, imagine how relieved I am. All right, sir. Thank you very much. Take care. No, no, no gun battles. One never knows. First-time caller line. You're on the air. Hello.
 
-[00:34:11] Caller 5 (Rich):  
-Hello. Hello. Is this Art?
+[00:34:12] Caller 5 (Rich):  
+Hello. Is this Art?
 
 [00:34:13] Art Bell:  
 That would be me.

@@ -101,7 +101,13 @@ Thank you.
 I would like to say quickly first before my two questions that long after these mudslingers are long gone and forgotten, the tens of millions of people that respect you, sir, that admire you, you will go on. And as Mister Bell would agree, even on the show, many people are referring to you as the Galileo of the century.
 
 [00:21:16] Richard C. Hoagland:  
-Well, thanks. You know what really struck me about last night, and I must admit that I did stay up and listen because I'm working on the follow-up Hale-Bopp paper that I'm going to try to post on the web in the next week or so. What struck me is the democratic spirit is alive and well in America. I am I'm really very heartened by this whole experience because I don't take Harry Rosenthal all that serious. Harry Rosenthal doesn't speak for me, and he doesn't obviously speak for a lot of Americans who are wanting to find out. They really want to know. And the thing that struck me, because you don't screen calls, Art. That's right. And last night it was even more difficult. Even if you'd wanted to, you had those television cameras looking over your shoulder. That's right. What we got to hear last night was a cross section of real people expressing their real opinions and their real curiosity. And they're not going to let Harry Rosenthal and people like him simply cut off their access to the search.
+Well, thanks. You know what really struck me about last night, and I must admit that I did stay up and listen because I'm working on the follow-up Hale-Bopp paper that I'm going to try to post on the web in the next week or so. What struck me is the democratic spirit is alive and well in America. I am I'm really very heartened by this whole experience because I don't take Harry Rosenthal all that serious. Harry Rosenthal doesn't speak for me, and he doesn't obviously speak for a lot of Americans who are wanting to find out. They really want to know. And the thing that struck me, because you don't screen calls, Art.
+
+[00:21:53] Art Bell:  
+That's right.
+
+[00:21:53] Richard C. Hoagland:  
+And last night it was even more difficult. Even if you'd wanted to, you had those television cameras looking over your shoulder. That's right. What we got to hear last night was a cross section of real people expressing their real opinions and their real curiosity. And they're not going to let Harry Rosenthal and people like him simply cut off their access to the search.
 
 [00:22:14] Art Bell:  
 Well, we are going to tend to that tonight, caller and Richard. Hold tight. We're at the bottom of the hour. We really are going to get into this in great depth this morning because the implications go far beyond a hit piece, Richard, written about Richard. Richard C. Hoagland far beyond that, it goes to the very essence of what the American press is all about, yesterday and today. What does that mean for America? I'll leave that one
@@ -638,13 +644,19 @@ Dr. Van Flandern is a well-respected man with a well-respected model and a well-
 Well, he was saying, okay, again, I'll impose upon that point. He his words were something to the effect that when when I was at the press, remember, Richard? Are you there?
 
 [01:02:14] Richard C. Hoagland:  
-Yes,
+Yes, we had-
 
 [01:02:14] Lindsey Tackett:  
-We have. remember when you were at March 7th? It was '95 or '96. No, it was
+Oh, hi. Remember when you were at March 7th, it was '95 or '96?
 
 [01:02:19] Richard C. Hoagland:  
-March 21, 1996. We held at the National Press Club. We brought eight of our other scientists, architects, geologists, imaging experts, inside NASA people like Ken Johnston, and we sat them down at the National Press Club, and we invited a whole bunch of the major national press, including Mister Rosenthal, who came from the AP, to spend two hours looking at the moon data for the first time in downtown Washington. His opinion of our press conference, I take it, was less than favorable. It was it
+No, it was March 21, 1996. We held-
+
+[01:02:22] Lindsey Tackett:  
+Right.
+
+[01:02:22] Richard C. Hoagland:  
+at the National Press Club. We brought eight of our other scientists, architects, geologists, imaging experts, inside NASA people like Ken Johnston, and we sat them down at the National Press Club, and we invited a whole bunch of the major national press, including Mister Rosenthal, who came from the AP, to spend two hours looking at the moon data for the first time in downtown Washington. His opinion of our press conference, I take it, was less than favorable. It was it
 
 [01:02:51] Lindsey Tackett:  
 Was atrocious,
@@ -1064,7 +1076,13 @@ If we don't have responsible reporting, meaning a reporter putting his feelings 
 That's right.
 
 [01:30:36] Richard C. Hoagland:  
-You have propaganda institutions designed to get people to believe and to think what the government wants you to believe. This is so scary and frightening. I know. What Lindsey discovered in his 20-year-old way was that that attitude: we will control what you see, we will control what you hear, we will control what you think. What's important? That attitude apparently tonight is alive and well in the largest press organization in the world.
+You have propaganda institutions designed to get people to believe and to think what the government wants you to believe. This is so scary and frightening.
+
+[01:30:48] Art Bell:  
+I know.
+
+[01:30:48] Richard C. Hoagland:  
+What Lindsey discovered in his 20-year-old way was that that attitude: we will control what you see, we will control what you hear, we will control what you think. What's important? That attitude apparently tonight is alive and well in the largest press organization in the world.
 
 [01:31:08] Art Bell:  
 It's so serious, Richard, because when the Associated Press dispatches a story over the wire, as we just learned, it is then virtually reprinted by probably 90% of all the newspapers across America. That means that you've got one central source of information, and I use the word the word information, not news, because in this case it's quite obvious that what passed for a news story was actually actually belonged on the op-ed page or as an editorial, where it would have been just fine. This is a very non-trivial delineation between news and editorial comment. And as you point out, if we have now crossed that line, then we're in a very, very different America. So I think that the appeal to Mister Rosenthal should be made on journalistic integrity grounds rather than getting into an argument about you or for that matter me.
@@ -1082,7 +1100,13 @@ No, what's bothersome to me is the process. And what was very serendipitous is t
 Right.
 
 [01:32:45] Richard C. Hoagland:  
-And he is a student. He's there in Cleveland, and he apparently has access to some physicists at Cleveland State or one of the universities there that want to take a look at this footage. So I'm going to make a copy of the STS-80 footage and send it to him to carry to the university for analysis. As part of our discussion, he got very irate and upset at this Rosenthal piece in on the AP. Sure. And he took it upon himself. You know, I didn't tell him to. I didn't know he was going to until he called this afternoon and said he had succeeded in getting through and had this rather remarkably interesting conversation for half an hour with Mr. Rosenthal.
+And he is a student. He's there in Cleveland, and he apparently has access to some physicists at Cleveland State or one of the universities there that want to take a look at this footage. So I'm going to make a copy of the STS-80 footage and send it to him to carry to the university for analysis. As part of our discussion, he got very irate and upset at this Rosenthal piece in on the AP.
+
+[01:33:12] Art Bell:  
+Sure.
+
+[01:33:12] Richard C. Hoagland:  
+And he took it upon himself. You know, I didn't tell him to. I didn't know he was going to until he called this afternoon and said he had succeeded in getting through and had this rather remarkably interesting conversation for half an hour with Mr. Rosenthal.
 
 [01:33:26] Art Bell:  
 Very revealing. Yes.

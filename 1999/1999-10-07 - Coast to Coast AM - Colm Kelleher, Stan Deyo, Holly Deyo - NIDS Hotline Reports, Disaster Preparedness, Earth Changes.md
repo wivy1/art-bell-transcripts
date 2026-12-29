@@ -1130,7 +1130,13 @@ Well, certainly, we think the sun will be instrumental in causing the most probl
 Yes.
 
 [01:41:31] Holly Deyo:  
-Beebe, Arkansas. Yeah, Beebe, Arkansas.
+What'd I say?
+
+[01:41:31] Stan Deyo:  
+Beebe, Arkansas.
+
+[01:41:32] Holly Deyo:  
+Yeah, Beebe, Arkansas.
 
 [01:41:33] Art Bell:  
 Right.

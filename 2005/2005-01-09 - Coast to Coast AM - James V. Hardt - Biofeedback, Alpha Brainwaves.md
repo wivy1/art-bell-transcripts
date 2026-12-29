@@ -623,7 +623,7 @@ I do believe that there is more money to be made by chasing a cure instead of fi
 You've confused me. Let's start again. You think there is more money to be made by chasing a cure? You said?
 
 [00:36:32] Caller 11:  
-Acting as if we're trying to find a cure, because the longer we do not find the cure, the more money doctors can make, acting like as if they're getting a cure.
+Acting as if we're trying to find a cure, because the longer we do not find the cure, the more money doctors can make, acting like as if they're getting a cure. For instance-
 
 [00:36:42] Art Bell:  
 I see. I see. So you think that perhaps the medical profession, or I don't know, some pharmaceutical company, or something actually has a cure and they're suppressing it so they can keep making money? Is that it?
@@ -3125,7 +3125,7 @@ Hi. I'm in San Antonio.
 Okay. You're going to have to speak up good and loud for us because you're not-
 
 [02:44:06] Caller 25:  
-Oh, I'm in San Antonio.
+Oh, okay, I'm in San Antonio.
 
 [02:44:06] Art Bell:  
 Yes.
@@ -3237,6 +3237,12 @@ Totally irrelevant. Both Buddha and Sigmund Freud experimented with hypnosis whe
 
 [02:51:03] Art Bell:  
 But hypnosis surely qualifies as a altered state.
+
+[02:51:06] James V. Hardt:  
+It does.
+
+[02:51:07] Art Bell:  
+A much-
 
 [02:51:07] James V. Hardt:  
 Absolutely, absolutely. But an altered state in which the unconscious is in control, and that's why both Gautama Buddha and Sigmund Freud excluded it from their systems because they wanted the conscious mind to be in control, which is what you get in neurofeedback.

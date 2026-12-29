@@ -101,10 +101,10 @@ Oh.
 And they forgot that she had pictures on her camera, a Navy photographer. Now Cogswell quickly got a hold of them when he gets back to the United States. They took additional X-rays of the head with the new regauged machine, Cogswell is now alleging that they have since destroyed all the head X-rays. None of them are in the case file, but of course he has photographs of them.
 
 [00:12:55] Art Bell:  
-Why destroyed?
+Why? Destroyed. Why?
 
 [00:12:57] Christopher Ruddy:  
-Why? Well, that's a good question. I mean, why should there be missing X-rays? And you know, remember the case that I'm so well noted for, the Vince Foster case.
+Well, that's a good question. I mean, why should there be missing X-rays? And you know, remember the case that I'm so well noted for, the Vince Foster case.
 
 [00:13:05] Art Bell:  
 Yes.
@@ -1837,10 +1837,22 @@ Regarding Vince Foster and Ron Brown.
 Well, that was with Chris Ruddy.
 
 [03:20:34] Caller 2 (Bob):  
-Oh, and Chris as well. Yes. Okay. Lately, there has been a lot of talk about Janet Reno's appointing an independent counsel for campaign contributions and so forth.
+Oh, and Chris as well.
+
+[03:20:36] Art Bell:  
+Yes.
+
+[03:20:37] Caller 2 (Bob):  
+Okay. Lately, there has been a lot of talk about Janet Reno's appointing an independent counsel for campaign contributions and so forth.
 
 [03:20:47] Art Bell:  
-She didn't. She didn't do it. Declined. Exactly.
+Yes, and she didn't, she didn't do it. Declined to do it.
+
+[03:20:48] Caller 2 (Bob):  
+Exactly.
+
+[03:20:49] Art Bell:  
+Yes. Mm-hmm.
 
 [03:20:49] Caller 2 (Bob):  
 How about an independent counsel for the investigation of the death of Vince Foster and Ron Brown?

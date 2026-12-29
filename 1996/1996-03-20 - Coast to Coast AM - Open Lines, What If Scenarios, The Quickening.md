@@ -2152,10 +2152,16 @@ On this comet, I'm having a hard time locating. I can find the Big Dipper, and I
 Well, I just read a fax on that very subject. You didn't hear it?
 
 [02:28:26] Caller 32 (Keith):  
-No, sir. I lose your signal right around Columbia.
+No, sir. I lost your, I lose your signal right around Columbia area.
 
 [02:28:33] Art Bell:  
-All right, I'm going to read this to you. Okay. Art, I finally found the comet. Here is my explanation. In nearly a straight line with the two bottom stars of the Big Dipper's Dipper, about one quarter of the sky toward the horizon to the east is a very bright star. Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet. Okay, so the two bottom stars. Yep. And then one quarter of the sky toward the horizon to the east is a very bright star. Okay. Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet.
+All right, I'm, I'm going to read this to you.
+
+[02:28:35] Caller 32 (Keith):  
+Okay.
+
+[02:28:36] Art Bell:  
+Art, I finally found the comet. Here is my explanation. In nearly a straight line with the two bottom stars of the Big Dipper's Dipper, about one quarter of the sky toward the horizon to the east is a very bright star. Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet. Okay, so the two bottom stars. Yep. And then one quarter of the sky toward the horizon to the east is a very bright star. Okay. Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet.
 
 [02:29:14] Caller 32 (Keith):  
 Okay.
@@ -3462,7 +3468,13 @@ Well, they say there has been nothing brighter since the 1600s, I believe.
 Yeah.
 
 [03:12:47] Art Bell:  
-So it's not going to happen again soon. I've got to cut out on you, sir. Got one thing I've got to do very, very quickly. From liberal Sue in Illinois. "Dear Art, as usual, Charlie Liberal is right on. Liberals have got to start speaking out with power, passion, and fire. I do just that in my monthly bulletin. No more Miss Nice Gal for me. Time for Rush to step aside. It's my turn now." Liberal Sue, Illinois. Yes. It's been a while since Liberal Sue managed to get through, hasn't it? West of the Rockies, you're on the air. Hello. No, you're not. First-time caller line. You're on the air. Good morning. Hello. Hello. Hi.
+So it's not going to happen again soon. I've got to cut out on you, sir. Got one thing I've got to do very, very quickly. From liberal Sue in Illinois. "Dear Art, as usual, Charlie Liberal is right on. Liberals have got to start speaking out with power, passion, and fire. I do just that in my monthly bulletin. No more Miss Nice Gal for me. Time for Rush to step aside. It's my turn now." Liberal Sue, Illinois. Yes. It's been a while since Liberal Sue managed to get through, hasn't it? West of the Rockies, you're on the air. Hello. No, you're not. First-time caller line. You're on the air. Good morning. Hello.
+
+[03:13:41] Caller 47:  
+Hello.
+
+[03:13:42] Art Bell:  
+Hi.
 
 [03:13:43] Caller 47:  
 Howdy. Is this Art Bell?

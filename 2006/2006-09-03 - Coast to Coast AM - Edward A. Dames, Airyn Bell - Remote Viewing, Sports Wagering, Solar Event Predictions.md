@@ -181,7 +181,13 @@ I'll take your suggestion to heart. Why not?
 All right, I ask George, maybe get somebody on.
 
 [00:32:35] Art Bell:  
-All right, take care. Sure. I think though that you've got it wrong. You seem to be sort of saying that dinosaurs became birds, and I don't think that's the way it happened. I think birds are just said to be the last remaining dinosaurs. Not that a T Rex suddenly sprouted wings and began to fly. That certainly is more than just a little unlikely. Let us go to well. Let's see. So many choices. Let's go here and say I think from Los Angeles somewhere. You're on the air. Hello.
+All right, take care.
+
+[00:32:36] Caller 4:  
+Thanks.
+
+[00:32:37] Art Bell:  
+Sure. I think though that you've got it wrong. You seem to be sort of saying that dinosaurs became birds, and I don't think that's the way it happened. I think birds are just said to be the last remaining dinosaurs. Not that a T Rex suddenly sprouted wings and began to fly. That certainly is more than just a little unlikely. Let us go to well. Let's see. So many choices. Let's go here and say I think from Los Angeles somewhere. You're on the air. Hello.
 
 [00:33:08] Caller 5 (Jim):  
 Yes, that's correct. Jim in Los Angeles.

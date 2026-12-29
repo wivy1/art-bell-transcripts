@@ -720,7 +720,7 @@ Trash, and juror four, Patrick.
 Truth.
 
 [00:30:55] Art Bell:  
-Truth. Okay, so we've got two trashes, no, one trash, and three truths. It looks like they believed you. So now the big question is, is it truth or in fact trash?
+Truth. Man. Okay, so we've got two trashes, no, one trash, and three truths. It looks like they believed you. So now the big question is, is it truth or in fact trash?
 
 [00:31:11] Caller 15 (Pete):  
 It is actually truth. The only thing that is trash is the punchline. Who I told people the story is, yeah, the neighbor saying the neighbor boy's out there drunk again, yelling up the tree.
@@ -1617,7 +1617,7 @@ Anyway, the way it started was, you know, adolescent boys would like to stay up 
 That's right.
 
 [00:58:55] Caller 27 (Tyler):  
-But we're walking. It's you know moonlit night, and we're just kind of you know BSing while we're doing it. All of a sudden, we see in between the trees and the path, we see a large figure jump from tree to tree.
+But we're walking. It's you know moonlit night, and we're just kind of you know BSing while we're doing it. From- all of a sudden, we see in between the trees and the path, we see a large figure jump from tree to tree.
 
 [00:59:12] Art Bell:  
 From tree to tree?

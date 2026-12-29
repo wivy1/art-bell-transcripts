@@ -280,10 +280,10 @@ I know I don't like that either.
 Why is that going on?
 
 [00:23:58] Art Bell:  
-I know, but then I'm not sure your prior statement was fully justified. In other words, he has made, he has delayed the project. He has offered at his expense.
+I know, but then I'm not sure your prior statement was fully justified. In other words, he has made, he has delayed the project. He has offered at his expense to move it.
 
 [00:24:08] Richard C. Hoagland:  
-Actually, no, he has not. While he was waiting for the licenses, there was nothing else that could be done except to let Bob Carr dig in the dirt in that 50.
+Actually, no, Art, he has not. While he was waiting for the licenses, there was nothing else that could be done except to let Bob Carr dig in the dirt in that 50.
 
 [00:24:18] Art Bell:  
 Sure, sure, but he's got 'em now, right? He's got the license. He could.
@@ -1663,10 +1663,16 @@ Their missile system.
 That's correct.
 
 [01:55:15] Dannion Brinkley:  
-Okay, so nobody's being fooled. If anybody who sticks their head in the sand on this and doesn't prepare for this is a fool. I have no problem about it. I find very good things about it myself, because it gives us a chance to. When they cut the power grids, and you know, like people don't realize they get their electricity. People in South Carolina, we buy some of our electricity from Canada somewhere or New York, and the power grids, and air traffic controllers, and our defense systems, and all those kinds of things. There's going to be disruption, and in that disruption, a certain at the same time we put this capstone on, then there will be a sense of consciousness and a whole renewal of ourselves, our kinship with our neighbors, our perspective about our government, our perspective about each of the aspects of our life, because it's about to stop, not be that way again.
+Okay, so nobody's being fooled. If anybody who sticks their head in the sand on this and doesn't prepare for this is a fool. I have no problem about it. I find very good things about it myself, because it gives us a chance to. When they cut the power grids, and you know, like people don't realize they get their electricity. People in South Carolina, we buy some of our electricity from Canada somewhere or New York, and the power grids, and air traffic controllers, and our defense systems, and all those kinds of things. There's going to be disruption, and in that disruption, a certain at the same time we put this capstone on, then there will be a sense of consciousness and a whole renewal of ourselves, our kinship with our neighbors, our perspective about our government, our perspective about each of the aspects of our life, because it's about to stop.
+
+[01:56:10] Art Bell:  
+Okay.
+
+[01:56:10] Dannion Brinkley:  
+And not be that way, but-
 
 [01:56:11] Art Bell:  
-Dan, we come to the same exact juncture we just left a moment ago, we have that on the one hand; it may work out that way, a great consciousness change from the capstone to Y2K and what it brings. But on the other hand, there is a terrible fear that these people that you talk about that will come together in a loving way will instead end up shooting each other over food, and rioting, and looting, and pillaging, and raping, and all of the rest of that that goes with anarchy.
+Again, Dan, we come to the same exact juncture we just left a moment ago, we have that on the one hand; it may work out that way, a great consciousness change from the capstone to Y2K and what it brings. But on the other hand, there is a terrible fear that these people that you talk about that will come together in a loving way will instead end up shooting each other over food, and rioting, and looting, and pillaging, and raping, and all of the rest of that that goes with anarchy.
 
 [01:56:46] Dannion Brinkley:  
 I wrote about it in Saved by the Light and At Peace in the Light.

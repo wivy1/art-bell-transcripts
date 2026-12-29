@@ -55,10 +55,10 @@ Okay. Well, you can just do it on the air or whatever.
 They'll send it in a wormhole.
 
 [00:10:50] Caller 1:  
-Okay, I appreciate it. All right, thanks.
+Okay, I appreciate it. All right, thanks, sir.
 
 [00:10:55] Art Bell:  
-That's all you need.
+That's all you need?
 
 [00:10:56] Caller 1:  
 Yes.
@@ -826,12 +826,18 @@ With a whole room full of jars that are filled up with things like what came out
 Yeah. So and then miraculously that thing comes out of my shoulder and it's the side that I was having pain on and they pulled that out. MRI found nothing wrong and within a week the pain that I was having my shoulder was gone.
 
 [00:56:11] Art Bell:  
-Wow, that's quite the story. I can't imagine. I guess in working in metal, something like that could happen. But
+Wow, that's quite the story. I can't imagine. I guess in working in metals, something like that could happen. But
 
 [00:56:19] Caller 16:  
-Yeah,
+Yeah, and I-
 
 [00:56:20] Art Bell:  
+Not looking-
+
+[00:56:20] Caller 16:  
+I figured they, I've pulled metal out of my-
+
+[00:56:21] Art Bell:  
 Not looking like what you described.
 
 [00:56:24] Caller 16:  

@@ -82,7 +82,13 @@ Well, there had been reports for a couple years about PCBs. You know, that's a t
 I know PCB is used in transformers, electrical transformers, or used to be.
 
 [00:08:37] Michael H. Brown:  
-It's a coolant. That's right, and also used in the manufacture of - was used in the manufacture of certain plastics and so forth. Very similar to DDT, and as far as a family of chemicals.
+It's a coolant.
+
+[00:08:38] Art Bell:  
+Yep.
+
+[00:08:38] Michael H. Brown:  
+That's right, and also used in the manufacture of - was used in the manufacture of certain plastics and so forth. Very similar to DDT, and as far as a family of chemicals.
 
 And then in 1978, they - there was a memo that I got my hands on, it showed that benzene, which is a human cancer-causing agent, was in the air of some of the homes near Love Canal.
 
@@ -226,7 +232,13 @@ Hi.
 All right. Why? How do you know- how- if I were to ask you how you- what you saw, how do you know it was real? How do you know it wasn't just a- as, as they say, a bit of undigested baloney or something?
 
 [00:21:38] Michael H. Brown:  
-Well, I mean it could be. I just never had a three-part dream before. Haven't had one since. So I guess you had to be there. It was it was it was a feeling that was you know right to the quick. I mean it was right to the heart. You you had no doubt you were encountering something that was extremely unusual and certainly wasn't your standard dream. And that was, as I said, Art- I don't know. I mean, you could say it was subconscious, but that was one in a series of, quite frankly, many other events that began to occur, indicating to me that all of this talk about poltergeist phenomena- Yes. And I had done research earlier as a journalist of writing for the Atlantic Monthly and other publications, and as a newspaper reporter, I had done some investigating into people who claimed haunted houses and experiments with parapsychology and all of that other junk and so forth.
+Well, I mean it could be. I just never had a three-part dream before. Haven't had one since. So I guess you had to be there. It was it was it was a feeling that was you know right to the quick. I mean it was right to the heart. You you had no doubt you were encountering something that was extremely unusual and certainly wasn't your standard dream. And that was, as I said, Art- I don't know. I mean, you could say it was subconscious, but that was one in a series of, quite frankly, many other events that began to occur, indicating to me that all of this talk about poltergeist phenomena-
+
+[00:22:17] Art Bell:  
+Yes.
+
+[00:22:17] Michael H. Brown:  
+And I had done research earlier as a journalist of writing for the Atlantic Monthly and other publications, and as a newspaper reporter, I had done some investigating into people who claimed haunted houses and experiments with parapsychology and all of that other junk and so forth.
 
 You know, I think that all of this tied in that when you that that when you really look at things, there is a dimension outside of the body, and you better be careful what you fool around with because it can bring something to your door.
 
@@ -2023,7 +2035,19 @@ He was awfully good.
 [02:45:40] Caller 24 (Ray):  
 Yeah, I think he missed a couple points there. You know, like he said, he's not not an expert, neither am I. But in, see, Mark 24, it tells what Christ said about the same things that he was talking about, and it talks about a, excuse me, a great delusion that's going to be sent by God.
 
-He also says that another shall come in my name and be believed. You know, referring to when they didn't believe him when he was here. Yes. And about it. Yep, that's about it.
+He also says that another shall come in my name and be believed. You know, referring to when they didn't believe him when he was here.
+
+[02:46:20] Art Bell:  
+Yes.
+
+[02:46:21] Caller 24 (Ray):  
+And, uh-
+
+[02:46:22] Art Bell:  
+That it?
+
+[02:46:23] Caller 24 (Ray):  
+Yep, that's about it.
 
 [02:46:25] Art Bell:  
 All right, thank you. That wasn't quite Bible quoting or scripture quoting, but it was that close. Wildcard line, you're on the air.
@@ -2137,7 +2161,19 @@ But I'm just kind of curious about their outlook in the not-so-immediate future,
 You want me to ask some Chinese what they think?
 
 [02:50:39] Caller 26:  
-Well, I mean, you know, we're- I mean, obviously, your guest is speaking from a Western perspective, you know, religiously. Yes. And I was curious about, you know, some other type of perspectives.
+Well, I mean, you know, we're- I mean, obviously, your guest is speaking from a Western perspective, you know,
+
+[02:50:48] Art Bell:  
+Christian.
+
+[02:50:48] Caller 26:  
+Religiously.
+
+[02:50:49] Art Bell:  
+Yes.
+
+[02:50:50] Caller 26:  
+And I was curious about, you know, some other type of perspectives.
 
 [02:50:54] Art Bell:  
 All right, all right. Look, that really is a good question, and I really will find out for you. I will endeavor to talk to some Chinese about such things. I will endeavor to find somebody who speaks enough English to converse with me about such things. Yes, I'll try to find out for you. I would like to know the answer to that myself.

@@ -1081,7 +1081,13 @@ There's shock.
 I remember how well you called that.
 
 [01:11:34] Sean David Morton:  
-No way it's going to. No argument. I remember. What I'm looking at is a lot of the legal ramifications, which I cannot see. A lot of, for example, the Patriot Act that they've just passed, and a lot of the institutions that they've that have now allowed Bush to try immigrants and even citizens under military tribunals within the United States, and when you're actually looking at it from a legal and technical standpoint, just reading the brief of the ACLU before they passed the Patriot Act, of their series of objections to the Patriot Act. I mean, we're talking about now the videotaping and taping of attorney-client, the violation of attorney-client privilege. We're talking about police organizations cannot be denied warrants for whatever reason by judges under this new law. We're talking about citizens, whether they be immigrants or whether or not they be U.S. citizens, being tried in secret by military tribunals.
+No way it's going to come down.
+
+[01:11:35] Art Bell:  
+No argument. I remember.
+
+[01:11:36] Sean David Morton:  
+What I'm looking at is a lot of the legal ramifications, which I cannot see. A lot of, for example, the Patriot Act that they've just passed, and a lot of the institutions that they've that have now allowed Bush to try immigrants and even citizens under military tribunals within the United States, and when you're actually looking at it from a legal and technical standpoint, just reading the brief of the ACLU before they passed the Patriot Act, of their series of objections to the Patriot Act. I mean, we're talking about now the videotaping and taping of attorney-client, the violation of attorney-client privilege. We're talking about police organizations cannot be denied warrants for whatever reason by judges under this new law. We're talking about citizens, whether they be immigrants or whether or not they be U.S. citizens, being tried in secret by military tribunals.
 
 [01:12:28] Art Bell:  
 Okay, so are you now making the case that martial law is effectively here now?
@@ -1382,7 +1388,13 @@ How is the euro going to do?
 Well, not well. I mean, the three countries that rejected it were Denmark, Sweden, and the UK. I mean, this is the establishment. This is phase one of a massive kind of global new world order deal where they want three currencies. The overall plan economically is to establish the euro dollar or the ECU, the European Currency Unit, for all of Europe and Eastern Europe, and then have the Federal Reserve note here in both the United States, Canada, and then all of South America. So you have the Fed note from pole to pole in what I've been calling for years the North American Union, or what eventually I think.
 
 [01:41:55] Art Bell:  
-Yeah, I can see all that, but I can't see Asia getting together. They're nowhere close.
+Yeah, I can see all that, but I can't see Asia getting together. They're no-
+
+[01:41:58] Sean David Morton:  
+No, because-
+
+[01:41:58] Art Bell:  
+They're nowhere close.
 
 [01:41:59] Sean David Morton:  
 Because what will happen is that the Chinese yuan is going to be the currency that they want to be able to adapt there. And you know, once again, we're talking about with 2002, the Rockefellers and the Kissingers and these guys were bragging that they would have complete economic control of the world by 2002. Whether or not that's really happened yet, I can't really say. But that's the overall plan is to have the Chinese yuan dominate the foreign currencies in Asia, have the Federal Reserve note for all of North and South America, and then have the ECU, and then of course then merge that into kind of a one world

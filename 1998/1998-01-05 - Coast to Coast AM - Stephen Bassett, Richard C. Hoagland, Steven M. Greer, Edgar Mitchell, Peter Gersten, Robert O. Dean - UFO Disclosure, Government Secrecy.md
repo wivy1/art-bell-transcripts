@@ -1363,10 +1363,16 @@ You got it. So to answer your question, anything is good that brings attention t
 What city is this taking place in?
 
 [03:05:41] Peter Gersten:  
-Orange County in California. I'm not sure the exact city, so I'm going to have to drive Wednesday morning from Arizona after spending all day on that press campaign, the press release, and so forth, and drive to Orange County Wednesday morning and take part in two days of conferences and more press conferences and meetings. So, there are certain things happening, but I'm not gonna be held any secrecy.
+Orange County in California. I'm not sure the exact city, so I'm going to have to drive Wednesday morning from Arizona after spending all day on that press campaign, the press release, and so forth, and drive to Orange County Wednesday morning and take part in two days of conferences and more press conferences and meetings. So, there are certain things happening, but I'm not gonna be held to any secrecy.
 
 [03:06:09] Art Bell:  
-All right, Peter. Peter. Peter. Peter. I've got a fax here that says, "Art, please remind Peter that judges at the federal level are political appointees."
+All right.
+
+[03:06:09] Peter Gersten:  
+There's no off-the-record conversation.
+
+[03:06:10] Art Bell:  
+Peter. Peter. Peter. Peter. I've got a fax here that says, "Art, please remind Peter that judges at the federal level are political appointees."
 
 [03:06:20] Peter Gersten:  
 Yeah, but for life.

@@ -130,7 +130,13 @@ Like what?
 Big hives of bees stinging people, and just that was one of the things that I read.
 
 [00:16:26] Art Bell:  
-Yes, I believe you, sir, and I believe in a kind of a magic, which witchcraft really is, at least the form you're talking about. Sure. And I believe, thank you. I believe there are curses. I believe it is possible to affect people. One person's mind can indeed affect another in a negative way. We talked about that the other night with Brad Steiger, and he said absolutely, absolutely. So there are people who practice and play with that power. It is dark stuff, indeed. East of the Rockies, you're on the air.
+Yes, I believe you, sir, and I believe in a kind of a magic, which witchcraft really is, at least the form you're talking about.
+
+[00:16:37] Caller 2 (Fred):  
+Sure.
+
+[00:16:37] Art Bell:  
+And I believe, thank you. I believe there are curses. I believe it is possible to affect people. One person's mind can indeed affect another in a negative way. We talked about that the other night with Brad Steiger, and he said absolutely, absolutely. So there are people who practice and play with that power. It is dark stuff, indeed. East of the Rockies, you're on the air.
 
 [00:17:09] Caller 3:  
 Hi.
@@ -650,7 +656,13 @@ Oh, my friend told me this story. It happened about seven years ago. She was sle
 No, dear, they're spiritual.
 
 [00:41:28] Caller 8 (Laura):  
-Yeah, they're- yeah. And she woke up, and there was like a bull's head or a demon-looking thing hanging over her bed, and she heard a voice coming out of it that was not English. She couldn't understand what it was saying, but she was petrified. She said she couldn't move at all. And after a little bit, she was able to move, and she looked at her husband, and his mouth was mouthing the words, and the voice was coming from his mouth. So finally, she was able to wake him, and when she woke him, he jumped out of bed.
+Yeah, they're-
+
+[00:41:29] Art Bell:  
+Okay.
+
+[00:41:29] Caller 8 (Laura):  
+Yeah. And she woke up, and there was like a bull's head or a demon-looking thing hanging over her bed, and she heard a voice coming out of it that was not English. She couldn't understand what it was saying, but she was petrified. She said she couldn't move at all. And after a little bit, she was able to move, and she looked at her husband, and his mouth was mouthing the words, and the voice was coming from his mouth. So finally, she was able to wake him, and when she woke him, he jumped out of bed.
 
 [00:42:02] Art Bell:  
 Yes.
@@ -841,7 +853,13 @@ Yeah, he came to see you, sir. I appreciate the call, thank you. He came to see 
 Hi, I'm calling from Wenatchee.
 
 [00:49:45] Art Bell:  
-Well, welcome. Washington. Yes.
+Well, welcome.
+
+[00:49:45] Caller 11:  
+Washington.
+
+[00:49:46] Art Bell:  
+Yes.
 
 [00:49:46] Caller 11:  
 And I'm not sure if this is a ghost story, but it scared the heck out of me.

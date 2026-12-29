@@ -359,7 +359,19 @@ And you're absolutely certain that one toe was not touching the ground, are you 
 Both of his feet, his entire feet, was off the ground.
 
 [00:33:44] Art Bell:  
-You're sure you had a view that allowed you to see the front of his feet?
+You're sure-
+
+[00:33:45] Caller 6 (Barb):  
+Off the concrete.
+
+[00:33:45] Art Bell:  
+You had a view that allowed-
+
+[00:33:47] Caller 6 (Barb):  
+Yeah.
+
+[00:33:47] Art Bell:  
+you to see the front of his feet?
 
 [00:33:50] Caller 6 (Barb):  
 We all did, yeah. All of us in the group did.

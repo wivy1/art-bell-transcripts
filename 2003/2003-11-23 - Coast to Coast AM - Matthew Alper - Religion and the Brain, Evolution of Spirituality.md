@@ -50,10 +50,16 @@ Well, I was at the movies last week and I saw the preview for a movie, The Day A
 Yes.
 
 [00:23:54] Caller 1 (Patrick):  
-Is that based on the coming superstorm or the?
+Is that based on the coming superstorm or is that the-
 
 [00:23:57] Art Bell:  
-Why, yes, indeed, it is a movie suggested by the book, The Coming Global Superstorm, The Day After Tomorrow. What did you think of the trailer? Pretty awesome, huh?
+Why, yes, indeed, it is a movie
+
+[00:23:59] Caller 1 (Patrick):  
+Oh.
+
+[00:24:00] Art Bell:  
+suggested by the book, The Coming Global Superstorm, The Day After Tomorrow. What did you think of the trailer? Pretty awesome, huh?
 
 [00:24:06] Caller 1 (Patrick):  
 Oh yeah, I mean the scene right at the end when they showed the frozen ocean was
@@ -1171,10 +1177,10 @@ But Matthew,
 Worked for 100 years, but now we realize that the fundamentals of the science of electricity and electron flow were completely mistaken, and there will never be an electric light ever again. You and I know that that will never happen.
 
 [01:44:39] Art Bell:  
-Matthew, apply it to the world. For example, let's say the problem was overpopulation, and the solution had to come from science. And science was like religion; it was the law, as in the world that you're imagining for us. In a way, the solution might be well, all the people above a certain age have to proceed to the euthanasia chamber. Everybody else will take birth controls on the following schedule.
+Matthew, apply it to the world. For example, let's say the problem was overpopulation, and the solution had to come from science. And science was like religion; it was the law, as in the world that you're imagining for us. In a way, the solution might be well, all the people above a certain age have to proceed to the euthanasia chamber. Everybody else will take birth controls on the following- on the following schedule.
 
-[01:45:09] Matthew Alper:  
-Speculation for me to you know you're asking me to presume that this would be the take the new order scientific community take on.
+[01:45:07] Matthew Alper:  
+Yeah, but see, this is, this is, this is too much speculation for me to- I, you know, you're asking me to presume that this would be the take the soci- the new order scientific community would take on.
 
 [01:45:17] Art Bell:  
 I'm giving you an example.
@@ -1209,8 +1215,14 @@ Absolutely, fear. Fear is probably the most necessary ingredient for the preserv
 [01:50:45] Art Bell:  
 Ah, nevertheless, back to the rules. The rules have provided a unique chance for us, Matthew. For example, in the Christian world in America, the rules, the original rules, you know, spit out on the tablets were basically used to construct what we know as our Constitution now, and our Bill of Rights and all the rest of that.
 
-[01:51:09] Matthew Alper:  
-Well, I mean, it's said the U.S. Constitution struck those tablets from the bench in Alabama.
+[01:51:07] Matthew Alper:  
+No, that's not, that's, that's not really true.
+
+[01:51:09] Art Bell:  
+Well, I mean, it's said to be true. Probably is true.
+
+[01:51:10] Matthew Alper:  
+The U.S. Constitution struck those tablets from, from, from the bench in Alabama.
 
 [01:51:15] Art Bell:  
 Well, I know, but still, the basics of it would seem to reflect.

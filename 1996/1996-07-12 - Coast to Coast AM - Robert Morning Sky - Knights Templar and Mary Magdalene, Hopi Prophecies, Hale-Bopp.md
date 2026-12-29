@@ -520,7 +520,7 @@ We have literally thousands of pages of research. Which, assuming we can find th
 Yeah, she was- Staying way out, I think that'd be a good idea. She was talking about on tape.
 
 [00:52:27] Robert Morning Sky:  
-I think that's probably very plausible to sit and to narrate or read from the papers. What we have is very plausible. I think it's very likely. I mean, again, that once we get past the medical bills and these other things, that we can do that. Yeah.
+I think that's probably very plausible to sit and to narrate or read from the papers. What we have is very plausible. I think it's very likely, assuming again that once we get past the medical bills and these other things, that we can do that. Yeah.
 
 [00:52:46] Art Bell:  
 Yep. All right. First-time caller line. You're on the air with Robert Morning Sky. Hello.

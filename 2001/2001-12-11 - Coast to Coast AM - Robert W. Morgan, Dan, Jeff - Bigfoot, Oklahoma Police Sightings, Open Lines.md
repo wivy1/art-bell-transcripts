@@ -1553,7 +1553,13 @@ I, now you know, we talked about this after we got back, and we did a little bit
 Well, I have to compliment you, the fact that you had weapons, but you didn't even consider shooting it.
 
 [02:21:51] Caller 9:  
-Oh, we're talking muzzleloader type weapons, and I mean, we're like we're more of the type that you know only shoot what you're going to eat, and that's it.
+No, we're talking, we're talking muzzleloader type weapons, and I mean-
+
+[02:21:55] Robert W. Morgan:  
+Yeah.
+
+[02:21:56] Caller 9:  
+We was like, we're more of the type that you know only shoot what you're going to eat, and that's it.
 
 [02:22:01] Robert W. Morgan:  
 Boy, good for you.

@@ -550,7 +550,7 @@ So cutting them down is very dangerous. We are diminishing the oxygen supply in 
 No kidding.
 
 [00:50:04] Lindsey Williams:  
-No known germ, no known bacteria, all virus can live in an oxygen environment. They've proven this from the hypobaric oxygen chamber.
+No known germ, no known bacteria, or virus can live in an oxygen environment. They've proven this from the hyperbaric oxygen chamber.
 
 [00:50:13] Art Bell:  
 So in other words, as the percentage of oxygen in the world drops, the possibility of these bugs thriving increases.

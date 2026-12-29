@@ -761,10 +761,10 @@ Dated November 30th, '97, in response to the Philadelphia Inquirer quotation. He
 I would agree.
 
 [00:50:43] Richard C. Hoagland:  
-It would appear that the actual believers are not those in the opposite camp who will not accept the new data unless it suits their preconceived ideas of reality. In other words, the reason, I mean, ask yourself this: Why do we have a camera on the spacecraft?
+It would appear that the actual believers are not those in the opposite camp who will not accept the new data unless it suits their preconceived ideas of reality. In other words, the reason, I mean, Art, ask yourself this: Why do we have a camera on this spacecraft?
 
 [00:51:00] Art Bell:  
-Photographs of Mars.
+To take photographs of Mars.
 
 [00:51:01] Richard C. Hoagland:  
 All right. Now, when we get the photographs, what do we do with the photographs? Or what does NASA do? What does Malin do?

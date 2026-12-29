@@ -824,7 +824,13 @@ Well, I don't think you're wrong. And on October 12th, Dr. Ken Alibek, again, th
 Smallpox.
 
 [01:27:10] Stephen Quayle:  
-Yep. And you know it's interesting because Representative Christopher Shays, Republican from Connecticut, basically set the whole hearing up, and basically they wanted to talk about smallpox. And you know, even to the degree that anthrax obviously was starting to show up on their radar screens, they wanted to talk about smallpox. Let me tell you something else that ties in with Dark Winter. In 1995, Sam Nunn suggested- Former Senator Sam Nunn suggested that a biological terror attack could bring down the United States federal government for a minimal amount of money. Now he proposed a hypothetical scenario where basically Middle Eastern terrorists are flying remote control planes into the White House loaded with either chemical or biological agents. He then goes on to say, and I've got his quote in my book. He then goes on to say that, and if they wanted to forego the remote airplanes, they could do it as long as they're willing to crash the airplanes themselves. Now I think that's kind of interesting. That was said obviously pretty much six years, about six and a half years before the event. But Dark Winter, what you just brought up, and Sam Nunn, these are people in the know. Obviously, Sam Nunn was on the Senate Intelligence Committee. So you know what's amazing to me is we spend trillions, not even billions, but trillions on defense, trillions on intelligence gathering capabilities. We've got every spy satellite in the world. You know they can read whatever they can read. And the bottom line is, they tell me they didn't know this was coming. I don't buy it, Art.
+Yep. And you know it's interesting because Representative Christopher Shays, Republican from Connecticut, basically set the whole hearing up, and basically they wanted to talk about smallpox. And you know, even to the degree that anthrax obviously was starting to show up on their radar screens, they wanted to talk about smallpox. Let me tell you something else that ties in with Dark Winter. In 1995, Sam Nunn suggested- Former Senator Sam Nunn suggested that a biological terror attack could bring down the United States federal government for a minimal amount of money. Now he, he proposed, Art, a hypothetical scenario where basically Middle Eastern terrorists are flying remote control planes, remote control planes into the White House loaded with either chemical or biological agents.
+
+[01:28:00] Art Bell:  
+Mm-hmm.
+
+[01:28:00] Stephen Quayle:  
+He then goes on to say, and I've got his quote in my book. He then goes on to say that, and if they wanted to forego the remote airplanes, they could do it as long as they're willing to crash the airplanes themselves. Now I think that's kind of interesting. That was said obviously pretty much six years, about six and a half years before the event. But Dark Winter, what you just brought up, and Sam Nunn, these are people in the know. Obviously, Sam Nunn was on the Senate Intelligence Committee. So you know what's amazing to me is we spend trillions, not even billions, but trillions on defense, trillions on intelligence gathering capabilities. We've got every spy satellite in the world. You know they can read whatever they can read. And the bottom line is, they tell me they didn't know this was coming. I don't buy it, Art.
 
 [01:28:43] Art Bell:  
 Yeah, I know. I don't buy it either. Again, you look at two things. You look at intent and capability. We already know about intent. That was settled on September 11th. And as far as capability is concerned, I am afraid that I do believe that they possess these things or can get them easily, and probably already have them. And even worse yet, probably already have them in this country. So I would say we're looking at the probability of a wider and bigger attack, not the possibility, not the scary science fiction scenario of what might happen, but even the probability of it. Is that going too far?
@@ -848,7 +854,13 @@ Was exposed to what's called Crimean hemorrhagic fever. All Ebola, whether it's 
 No, I didn't hear about it. Now, right? You're telling me a hemorrhagic fever, an Ebola type fever.
 
 [01:30:58] Stephen Quayle:  
-Yeah, it's called Crimean hemorrhagic fever. Was basically released on a village in northern Afghanistan. Was it released by the Taliban? I believe it was. Was it designed to show number one, the northern tribes that hey, we've got some pretty serious stuff. It wasn't even given a second look or even a cursory mention in the mainstream. That's a serious event because it's an Ebola Zaire.
+Yeah, Ebola. It's called Crimean hemorrhagic fever.
+
+[01:31:01] Art Bell:  
+Oh my God.
+
+[01:31:01] Stephen Quayle:  
+Was basically released on a village in northern Afghanistan. Was it released by the Taliban? I believe it was. Was it designed to show number one, the northern tribes that hey, we've got some pretty serious stuff. It wasn't even given a second look or even a cursory mention in the mainstream. That's a serious event because it's an Ebola Zaire.
 
 [01:31:24] Art Bell:  
 Are you sure about this?

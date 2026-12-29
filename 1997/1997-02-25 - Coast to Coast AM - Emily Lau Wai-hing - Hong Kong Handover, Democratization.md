@@ -71,7 +71,13 @@ Yes, you're right. I will be out of office on July 1st, and so will all members 
 The United States is a great force in the world, or at least we always have been, and I'm sure that many there look to the United States for some guidance, some help. What are you- what signals are the pro-democracy groups getting officially from the United States?
 
 [00:09:21] Emily Lau Wai-hing:  
-Well, officially, members of the Clinton administration and even members of Congress have told us that they are very concerned about Hong Kong and this handover is a very big event this year. But somehow we get the feeling that okay, they may be concerned, but there is not very much they will do if things go wrong, and so just what we, I think, what we are getting seems to be just lip service. And it's not just about Hong Kong; it's over human rights in general. Yes. Because it seems President Clinton is now more interested in trade than in human rights. But because there are many Americans who still care about human rights, and that's why he and his officials have to pay lip service to it. But deep down inside, they just- they're just after money.
+Well, officially, members of the Clinton administration and even members of Congress have told us that they are very concerned about Hong Kong and this handover is a very big event this year. But somehow we get the feeling that okay, they may be concerned, but there is not very much they will do if things go wrong, and so just what we, I think, what we are getting seems to be just lip service. And it's not just about Hong Kong; it's over human rights in general.
+
+[00:09:55] Art Bell:  
+Yes.
+
+[00:09:55] Emily Lau Wai-hing:  
+Because it seems President Clinton is now more interested in trade than in human rights. But because there are many Americans who still care about human rights, and that's why he and his officials have to pay lip service to it. But deep down inside, they just- they're just after money.
 
 [00:10:13] Art Bell:  
 Well, okay, we will come back to that. How wrong do you think it is likely to go? I mean, what is your real sense now of what China is going to do? There is a change there now in leadership. Is there any change in the political direction of China?
@@ -662,7 +668,19 @@ Will not do what?
 Open the borders.
 
 [01:15:54] Emily Lau Wai-hing:  
-I think they will not, because then if they do it, I mean they are not that crazy. I mean, if they really want to kill Hong Kong, of course they open the borders. But what I'm afraid of is they will open the borders to their friends and relatives. You know, that's the trouble with China. Yes. Always people who know the right people will get things done.
+I think they will not, because then if they do it, I mean they are not that crazy. I mean, if they really want to kill Hong Kong, of course they open the borders. But what I'm afraid of is they will open the borders to their friends and relatives. You know,
+
+[01:16:08] Art Bell:  
+Yes.
+
+[01:16:08] Emily Lau Wai-hing:  
+that's the trouble with China.
+
+[01:16:10] Art Bell:  
+Yes.
+
+[01:16:10] Emily Lau Wai-hing:  
+Always people who know the right people will get things done.
 
 [01:16:14] Art Bell:  
 Yes, exactly right. And Hong Kong will be overrun and diluted. It may be a strategy. It could be a very sad strategy. East of the Rockies, you're on the air with Emily Lau in Hong Kong. Where are you, please?

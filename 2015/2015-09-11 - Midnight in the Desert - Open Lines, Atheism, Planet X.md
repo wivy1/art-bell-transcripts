@@ -645,10 +645,16 @@ It's a prophecy of YouTube.
 Well, yeah.
 
 [00:34:32] Caller 5 (Ronald):  
-What would be the point of allowing this to happen? Is that what you're asking for?
+What would be the point of allowing this to happen? Is that what you're asking?
 
 [00:34:35] Caller 7 (Michelle):  
-For God, yes. If you're saying if the theory that that of the guy who created this is that God is sending this asteroid, why?
+For- for God, yes.
+
+[00:34:36] Caller 5 (Ronald):  
+Or what's the point of what?
+
+[00:34:37] Caller 7 (Michelle):  
+If you're saying if the theory that that of the guy who created this is that God is sending this asteroid, why?
 
 [00:34:44] Caller 5 (Ronald):  
 Well, God, that would be if God is sending this asteroid. Have you ever heard of the term Ordo Abstal?

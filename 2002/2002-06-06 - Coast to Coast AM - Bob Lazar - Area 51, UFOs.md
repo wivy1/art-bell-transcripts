@@ -1133,7 +1133,13 @@ So, the way to make hydrogen.
 Okay, so other than the creation of the voltage to do that, which
 
 [00:56:49] Bob Lazar:  
-Well, the way I had done it before was I had a fairly large solar array, and what that did was during the day it took and crack the height using an electrolysis setup, which is what I just described, crack the hydrogen out of water, and during the night it was pressurized using the available water pressure into the hydrogen tanks, which contained an iron titanium hydride. It's kind of a granular substance that absorbs hydrogen like a sponge soaks up water, as opposed to just compressing a tank with hydrogen, which is a dangerous.
+Well, the way I had done it before was I had a fairly large solar array, and what that did was during the day it took and cracked the hy- using an electrolysis setup.
+
+[00:57:05] Art Bell:  
+Right.
+
+[00:57:05] Bob Lazar:  
+Which is what I just described, cracked the hydrogen out of water, and during the night it was pressurized using the available water pressure into the hydrogen tanks, which contained an iron titanium hydride. It's kind of a granular substance that absorbs hydrogen like a sponge soaks up water, as opposed to just compressing a tank with hydrogen, which is a dangerous.
 
 [00:57:32] Art Bell:  
 I was about to ask you: in this process, is there a danger?

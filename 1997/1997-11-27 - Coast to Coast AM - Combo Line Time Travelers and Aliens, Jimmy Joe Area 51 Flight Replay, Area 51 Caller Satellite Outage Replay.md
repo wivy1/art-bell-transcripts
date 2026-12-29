@@ -40,10 +40,10 @@ No, that that again. That's again, you disqualified because you are using your m
 I'm in the process of doing hardware right now.
 
 [00:12:01] Art Bell:  
-Well, whether you
+Well, when you get it-
 
-[00:12:02] Caller 1:  
-Get it, okay. All right, never mind. I obviously don't qualify.
+[00:12:03] Caller 1:  
+Okay. All right, never mind. I obviously don't qualify.
 
 [00:12:05] Art Bell:  
 Right, that's right. Thank you. When you do make your trip, then call me back. In the meantime, you obviously, as you point out, don't qualify. I'm glad we got that call out of the way here at the beginning, because now you can see those who do not qualify versus those who do. Now, if you have a finished time machine and you're prepared to make a trip, even as we speak, I can go for that. But I mean, if you're just at the conceptual stage of your machine, it's not going to go east to the Rockies. You're on the air. Good morning. Hello, testing one two. Are you there? No, huh? Okay, international line. You're on the air. Good morning.

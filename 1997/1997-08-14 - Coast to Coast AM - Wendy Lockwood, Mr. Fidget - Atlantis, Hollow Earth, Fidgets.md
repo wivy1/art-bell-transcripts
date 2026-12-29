@@ -1556,10 +1556,10 @@ I'm not saying we can't actually. I'm.
 That would be fun.
 
 [01:35:10] Art Bell:  
-So is this guy walking over? Is he from your crazy saloon?
+So is this guy walking over? Does he think you're crazy as a loon?
 
-[01:35:13] Mr. Fidget:  
-There's a guy with a clipboard and another guy. Fidget man. Yeah, that's me.
+[01:35:12] Mr. Fidget:  
+Yeah, they're coming. There's a guy with a clipboard and another guy. Fidget man. Yeah, that's me.
 
 [01:35:19] Art Bell:  
 Now, how could he know you?

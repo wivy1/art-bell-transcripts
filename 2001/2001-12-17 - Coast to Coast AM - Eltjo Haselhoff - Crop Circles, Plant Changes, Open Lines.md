@@ -1538,10 +1538,10 @@ That'd be worth a big red X, eh?
 I don't know. It's probably yeah. It could be. It has been suggested many times. It's sort of an indicator. This is happening here. Sort of a language. But then again, there are so many different shapes and patterns. And we know that some of them are made by man, but we never know which ones because they are really never able to actually prove it. That it's just a very noisy signal you're trying to interpret, and that makes it all much more difficult.
 
 [02:50:08] Art Bell:  
-Indeed. All right. First-time caller line. You're on the air with Professor Haselhoff. Hello. Hello.
+Indeed. All right. First-time caller line. You're on the air with Professor Haselhoff. Hello.
 
 [02:50:14] Caller 15 (Dave):  
-This is Dave from 630 CHED in Edmonton.
+Hello. This is Dave from 630 CHED in Edmonton.
 
 [02:50:17] Art Bell:  
 Edmonton, Alberta. Yes, sir.

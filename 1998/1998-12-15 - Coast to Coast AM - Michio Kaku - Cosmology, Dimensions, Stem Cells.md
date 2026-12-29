@@ -222,7 +222,7 @@ String field theory.
 Superstring, is it?
 
 [00:20:52] Michio Kaku:  
-Main branches of string theory.
+One of the main branches of string theory.
 
 [00:20:53] Art Bell:  
 All right. Can you explain that? Make me understand it.

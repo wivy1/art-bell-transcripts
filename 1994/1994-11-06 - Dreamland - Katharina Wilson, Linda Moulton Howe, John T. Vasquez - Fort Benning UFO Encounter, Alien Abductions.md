@@ -490,7 +490,13 @@ Well, I- goodness, even, even if their intentions are not positive, I don't thin
 
 I have seen them do some good things. I've seen them do bad things. There are times I feel like I'm just an experimental animal to them. There are other times that I feel that they love me and they care tremendously for me, like we would care for our own children.
 
-And I would- you know, I've kind of- I guess I'm- maybe I'm speculating or I'm just basing on my own experiences here that since I've seen so many different types of beings, they're obviously, you know, they have different agendas. And I think there are some here that care about us more than others. And I'm not trying to back out of that question, but I- that's what I've seen. I understand. You know, there are some, some, some very loving, wise, spiritually advanced beings, and then we have things like animal mutilations going on.
+And I would- you know, I've kind of- I guess I'm- maybe I'm speculating or I'm just basing on my own experiences here that since I've seen so many different types of beings, they're obviously, you know, they have different agendas. And I think there are some here that care about us more than others. And I'm not trying to back out of that question, but I- that's what I've seen.
+
+[00:45:29] Art Bell:  
+I understand.
+
+[00:45:29] Katharina Wilson:  
+You know, there are some, some, some very loving, wise, spiritually advanced beings, and then we have things like animal mutilations going on.
 
 [00:45:39] Art Bell:  
 I know.
@@ -657,7 +663,13 @@ So far, though, so good. No, no abnormalities.
 [00:59:52] Katharina Wilson:  
 No, and I'm the kind of person that I want to know the truth. I don't care what it is. You know, I don't care if the truth, one day, 20 years down the road, we find out that this was all chemically induced by the brain, and you had the scars because of stigmata. You know, I mean, I want the truth.
 
-And right now, I believe that the alien beings are real, and they are interacting with us. But I, you know, have to remain open to the possibility that 20 years down the road, we may know so much more about medicine that that this is a chemical imbalance, and our thoughts are creating the scars. I mean, I don't know. I don't know, but I have to remain open, at least partially open, to that because for me not to, for me to just close my mind off to any other explanation, and not to listen to anything else or anyone else's opinion would be just like the what Stan Friedman likes to term the noisy negativists. You know, they've already made up their mind. Don't show me the data. That's right. So I, you know, it would it wouldn't be fair for me to say anything else. I mean, to believe anything else.
+And right now, I believe that the alien beings are real, and they are interacting with us. But I, you know, have to remain open to the possibility that 20 years down the road, we may know so much more about medicine that that this is a chemical imbalance, and our thoughts are creating the scars. I mean, I don't know. I don't know, but I have to remain open, at least partially open, to that because for me not to, for me to just close my mind off to any other explanation, and not to listen to anything else or anyone else's opinion would be just like the what Stan Friedman likes to term the noisy negativists. You know, they've already made up their mind. Don't show me the data.
+
+[01:00:54] Art Bell:  
+That's right. Mm-hmm.
+
+[01:00:55] Katharina Wilson:  
+So I, you know, it would it wouldn't be fair for me to say anything else. I mean, to believe anything else.
 
 But right now, where I am now in my life and what I know and what I've learned from my experiences, I believe that they're real physical experiences.
 
@@ -1584,7 +1596,13 @@ I asked somebody here in Portland, a friend of mine, who, you know, I- the last 
 That would bring a person to tears.
 
 [01:55:13] Katharina Wilson:  
-He was- he broke down. Sure. And I had no idea this person had anything like this. I mean, I don't even recall why I asked him the question, but that's an example.
+He was- he broke down.
+
+[01:55:15] Art Bell:  
+Sure.
+
+[01:55:15] Katharina Wilson:  
+And I had no idea this person had anything like this. I mean, I don't even recall why I asked him the question, but that's an example.
 
 I mean, and to know that you're missing hours out of your day can can you know be upsetting. You know, for a lot of people, it's, "Oh gee, that's odd," and they go about doing what they were doing, and maybe 20 years later, it gets upsetting. Then they they for some reason you know they put two and two together. They remember something they didn't remember before, and they go, "Oh my God, that didn't make sense. Where did those five hours go or two hours?"
 

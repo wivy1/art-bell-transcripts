@@ -2613,10 +2613,19 @@ Robert, I really get a kick out of these typical UFO media hounds when it comes 
 Oh, sure.
 
 [02:22:01] Caller 15 (Randy):  
-And geode rock was found and split open by some students from UCLA, and it was found to have a small anomalous machine-like object petrified in the middle of it. I've never heard about that again. I've never heard it mentioned on any shows, and it basically that they took that series off the air. And maybe in the future you'll ask Spock if you get them back on. Also, Mister O'Dean, or I'm sorry, Mister Dean, on the UFOs that are either triangular, boomerang-shaped, such as the Belgium triangles in the early '90s, the Hudson Valley chevron. Do you remember that? And the six boomerang and arts triangle. Do you think these UFOs are the Anasakis?
+And geode rock was found and split open by some students from UCLA, and it was found to have a small anomalous machine-like object petrified in the middle of it. I've never heard about that again. I've never heard it mentioned on any shows, and it basically that they took that series off the air. And maybe in the future you'll ask Spock if you get them back on. Also, Mister O'Dean, or I'm sorry, Mister Dean, on the UFOs that are either triangular, boomerang-shaped, such as the Belgium triangles in the early '90s, the Hudson Valley chevron. Do you remember that? And the six boomerang and Art's triangle. Do you think these UFOs are the Anasakis?
 
-[02:22:48] Robert O. Dean:  
-The what? The oh, okay, Bob. Well, my opinion is that they're extraterrestrial. I'm convinced we probably got some pretty incredible technology of our own. There's a lot of indications that we're flying stuff out there that is really anti-grav.
+[02:22:48] Art Bell:  
+The what?
+
+[02:22:49] Caller 15 (Randy):  
+The, uh-
+
+[02:22:49] Art Bell:  
+Oh, okay. Um, Bob?
+
+[02:22:51] Robert O. Dean:  
+Well, my opinion is that they're extraterrestrial. I'm convinced we probably got some pretty incredible technology of our own. There's a lot of indications that we're flying stuff out there that is really anti-grav.
 
 [02:23:04] Art Bell:  
 Well, I've seen it,

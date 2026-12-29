@@ -74,7 +74,13 @@ If you want to stimulate the intellect, if you want clear sightedness and good i
 Really.
 
 [00:13:47] Evelyn Paglini:  
-Yes. And if you want to bring a lot of peace and love and harmony within you, within your family, within your home and your environment, then by all means use the color of pink. Pink. Yes. And white, of course, is purity and balance, and can also help put a shield of protection and bring in the white light. And of course, there is black.
+Yes. And if you want to bring a lot of peace and love and harmony within you, within your family, within your home and your environment, then by all means use the color of pink.
+
+[00:13:59] Art Bell:  
+Pink.
+
+[00:13:59] Evelyn Paglini:  
+Yes. And white, of course, is purity and balance, and can also help put a shield of protection and bring in the white light. And of course, there is black.
 
 [00:14:10] Art Bell:  
 Well, before we get to black, I want all the things that you described, for example, that are brought on by the color pink.

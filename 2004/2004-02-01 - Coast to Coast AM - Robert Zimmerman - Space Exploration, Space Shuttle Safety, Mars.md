@@ -104,10 +104,10 @@ And it was so funny. She came and sat on the porch with him and just looked at m
 Those would be okay. There you go. Those are the eyes of expectation. A cat that saves other animals and brings them home to this lady. West of the Rockies, you're on the air. Hello.
 
 [00:15:13] Caller 3:  
-Hey, Art.
+Hey, Art. Hi.
 
 [00:15:13] Art Bell:  
-Hi. Hey.
+Hey.
 
 [00:15:14] Caller 3:  
 After listening to your show last night, I was floored when I got up and tuned into the Weather Channel, and I saw a new promo for their feature called Storm Stories.

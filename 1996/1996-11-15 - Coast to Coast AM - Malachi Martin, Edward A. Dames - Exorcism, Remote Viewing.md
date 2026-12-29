@@ -1368,7 +1368,7 @@ Abstention. Abstention. Yeah.
 All right. There are many fathers said that the reason that Catholicism has this view is because the Church wants more Catholics.
 
 [01:39:06] Malachi Martin:  
-Yes, that was an old shibboleth against the Church, but actually, I've never found a trace of that. I've passed through all the ashrams of training, philosophy, theology, and papal service, and that never enters into it. It's never that. It's the horror of interfering with an act which is of itself a natural entity. And I've never seen any place, by the way, in any of the theoreticians or the theologians, or in the books or in the lectures. And I passed through it all. I spent 18 years training before they allowed me preach a sermon. I've never found a trace of that mentality officially. Now it may be that somebody said, "Well, let's have as many babies as we can, pal."
+Yes, that was an old shibboleth against the Church, but actually, I've never found a trace of that. I've passed through all the echelons of training, philosophy, theology, and papal service, and that never enters into it. It's never that. It's the horror of interfering with an act which is of itself a natural entity. And I've never seen any place, by the way, in any of the theoreticians or the theologians, or in the books or in the lectures. And I passed through it all. I spent 18 years training before they allowed me preach a sermon. I've never found a trace of that mentality officially. Now it may be that somebody said, "Well, let's have as many babies as we can, pal."
 
 [01:39:52] Art Bell:  
 Well, we did talk about politics earlier.

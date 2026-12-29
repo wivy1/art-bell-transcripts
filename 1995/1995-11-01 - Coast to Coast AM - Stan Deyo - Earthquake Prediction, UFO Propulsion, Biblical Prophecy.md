@@ -2784,7 +2784,13 @@ Now there's a lot going on, you know, like with comet and asteroid defense. My l
 This is bull dust. They're sitting down here laying out plans for orbit determination, deep space tracking. They've even discussed how they're going to explode a two-stage nuclear device near an asteroid to powder dust, and then to use that dust as a cushion so they don't fragment it and blow it out of orbit to get it away from us. They're talking things here that are extraordinary, and this is on the internet in an unclassified section, just not widely broadcast. So I printed the whole thing in the newsletter. Everything they had, I just printed.
 
 [02:29:00] Art Bell:  
-Stan, can you? The latest I've got on Hale-Bopp, which is a gigantic, I guess comet. I mean, who knows? It's 100 miles in diameter at minimum, and it is out beyond the orbit of Jupiter. And the late information I've got is they've taken photographs showing a strange spiral, and a piece that apparently has broken off from it, and is about 30% the brightness of the nucleus of the comet itself. Not a third the size, mind you, but a third the brightness. Now, do you have anything beyond that, or is that about what you've got?
+Stan, can you? The latest I've got on Hale-Bopp, which is a gigantic, I guess comet. I mean, who knows? It's 100 miles in diameter at minimum, and it is out beyond the orbit of Jupiter. And the late information I've got is they've taken photographs showing a strange spiral, and a piece that apparently has broken off from it.
+
+[02:29:23] Stan Deyo:  
+That's correct.
+
+[02:29:23] Art Bell:  
+And, and is about 30% the brightness of the, brightness of the nucleus of the comet itself. Not a third the size, mind you, but a third the brightness. Now, do you have anything beyond that, or is that about what you've got?
 
 [02:29:38] Stan Deyo:  
 At the moment, that's where it seems to be stuck. Again, at the NASA links at JPL and at Enki, wherever we're diving in to grab the comet pictures, things have slowed down there. In the last week, we can get in to most of them. We're not denied access, but things have slowed down. There's been a lot of talk about why it appeared to change course, and it was bad data in the beginning, so that's why they think it was, and all this kind of stuff. But there is something very unusual about this comet, and it is doing as you're saying; it is spiraling, it's thrown off a piece. But at the moment, everything's going quiet on it. And if you could see the history of the data pages, you'd realize it- it's- it's going slow for some reason.

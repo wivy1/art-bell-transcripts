@@ -709,8 +709,8 @@ Right.
 [00:58:23] Richard C. Hoagland:  
 He was a senior correspondent for ABC News. He broke hard hitting, very complicated stories involving European politics.
 
-[00:58:34] Art Bell:  
-In other words, mainstream dude would not go quickly around the bend.
+[00:58:35] Art Bell:  
+Yeah, I've got you. In other words, mainstream dude would not go quickly around the bend.
 
 [00:58:39] Richard C. Hoagland:  
 No, no. I mean, the idea that Pierre Salinger is suddenly fallen off a turnip truck and doesn't know how to tell a real source from hoax to fake material is not believable. What is much more believable is that Pierre Salinger is one of the few journalists of integrity who is attempting to follow the story wherever it leads, and the incredible backlash and reaction against his theory and the evidence he is putting forward and the sources he is drawing upon, which include French intelligence sources and Richard Russell and this video of the FAA air traffic control system that night. That that overreaction by the American press and the American government is some measure that Salinger is on to something. Now I am not. I don't have the evidence myself to say that that Pierre's theory is correct, but I am saying that the extraordinary reaction to the press conference that he held on the 13th of March just last week apparently triggered a series of events in short order, which I intend to discuss as the evening progresses, and that involves also something that this audience can physically do, that may shed light on these mysteries as they stand separate and they relate to each other.

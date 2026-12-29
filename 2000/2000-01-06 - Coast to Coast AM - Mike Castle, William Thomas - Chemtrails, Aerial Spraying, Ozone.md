@@ -440,10 +440,10 @@ And at the same time, as a different effect on a metallic ion that you may have 
 Huh.
 
 [00:44:28] Mike Castle:  
-It kills everything.
+It kills everything. You know, putting hydrogen peroxide on a cut. Well, that's something we used to do a long time ago, and it would bubble up and kill all the bacteria.
 
-[00:44:30] Art Bell:  
-You know, putting hydrogen peroxide on a cut. Well, that's something we used to do a long time ago, and it would bubble up and kill all the bacteria. That's right. But there's some interaction when it passes through the ultraviolet light. There's a very bright ultraviolet light in there, and then it has some action on the water molecule itself. It's all Greek to me, Mike. I'm not a chemist, but it's a cleansing process, and I guess that's kind of what we're talking about. What might be occurring above our heads, or what they might be trying to do, but you sound suspicious of the viability of doing it the way they're doing it with apparently what they're doing it with. And so again, I want to appeal to the audience. What we really need, I think, is a jet. We need somebody to volunteer a Learjet to go up and get actual samples of this stuff, whatever it is, clean samples. Bring it down and analyze it. I'm not sure what we do after that, but at least it's a step in the right direction. It would make a big difference, wouldn't it, Mike?
+[00:44:38] Art Bell:  
+That's right. But there's some interaction when it passes through the ultraviolet light. There's a very bright ultraviolet light in there, and then it has some action on the water molecule itself. It's all Greek to me, Mike. I'm not a chemist, but it's a cleansing process, and I guess that's kind of what we're talking about. What might be occurring above our heads, or what they might be trying to do, but you sound suspicious of the viability of doing it the way they're doing it with apparently what they're doing it with. And so again, I want to appeal to the audience. What we really need, I think, is a jet. We need somebody to volunteer a Learjet to go up and get actual samples of this stuff, whatever it is, clean samples. Bring it down and analyze it. I'm not sure what we do after that, but at least it's a step in the right direction. It would make a big difference, wouldn't it, Mike?
 
 [00:45:44] Mike Castle:  
 Absolutely, and we can make a an intelligent determination once we found out exactly all the components of what's there. Maybe the things that we had been thrown up on the wall and postulated this evening about this. Maybe that's just a piece of it. But I think that if we could do that, and, Art, if I can say, I'll comment. I've listened to you for a couple of years now, and I think, and my hat's off to you, your guest last night, Wayne Green. I really loved that. That was really cool.
@@ -760,7 +760,19 @@ Fine.
 Where are you?
 
 [01:04:25] Caller 4:  
-I'm currently in near his hometown in Ohio. I'm driving north on I-75. All right. Heading to Michigan. Yes. I'm a lieutenant in the Navy. I was stationed on an aircraft carrier as an officer of the deck. I had an extensive experience watching our aircraft and never noticed and don't have any memory of unique contrails coming from those the F-18s, F-14s, or anything else on the aircraft carrier. Putting that aside, the reason I called, I was also stationed on a different ship where we had two very similar experiences with contrails. We were traveling in the Caribbean and we it was late at night. It was no moon out. We were looking at the stars because they were very clear and the binoculars and the large binoculars we have on the ship and noticed they are almost fluorescent contrail forming above the ship. It made a very big circle in the sky and it settled, they got bigger and bigger, and it continued to have just a slight glow to it. We can't. We all agree that it wasn't coming like a reflection from the stars. Have you heard any other stories or experiences with that type of contrail that was sort of glowing and kind of a misty, smoky looking as it came down? Covered nearly a four square nautical miles.
+I'm currently in near his hometown in Ohio. I'm driving north on I-75.
+
+[01:04:27] Art Bell:  
+All right.
+
+[01:04:28] Caller 4:  
+Heading to Michigan.
+
+[01:04:29] Art Bell:  
+Yes.
+
+[01:04:29] Caller 4:  
+I'm a lieutenant in the Navy. I was stationed on an aircraft carrier as an officer of the deck. I had an extensive experience watching our aircraft and never noticed and don't have any memory of unique contrails coming from those the F-18s, F-14s, or anything else on the aircraft carrier. Putting that aside, the reason I called, I was also stationed on a different ship where we had two very similar experiences with contrails. We were traveling in the Caribbean and we it was late at night. It was no moon out. We were looking at the stars because they were very clear and the binoculars and the large binoculars we have on the ship and noticed they are almost fluorescent contrail forming above the ship. It made a very big circle in the sky and it settled, they got bigger and bigger, and it continued to have just a slight glow to it. We can't. We all agree that it wasn't coming like a reflection from the stars. Have you heard any other stories or experiences with that type of contrail that was sort of glowing and kind of a misty, smoky looking as it came down? Covered nearly a four square nautical miles.
 
 [01:05:36] Art Bell:  
 All right, that's a new one on me.
@@ -937,7 +949,13 @@ Okay, well that's where it gets very, very scary because of the genetically muta
 Well, Pseudomonas fluorescens, of course, has been used by the military to eat oil spills and munitions. And you mentioned a rash and a bacteria found on your own skin, and I wondered if it was a Pseudomonas aeruginosa or fluorescens, both of which can eat petroleum.
 
 [01:25:13] Mike Castle:  
-Very closely associated with yes, yes. But again, it was all natural occurring material. That's right. Isolated strains, and we've done this with many sites. Everything from the mom and pop gas station that used to be there, and they got a pool of or a plume of old leaded gasoline, and we cleaned these up in very shorter. To, relative to the large site that had 8 inches of gasoline when we walked up to it, at 18 months there was we in fact analyzed to less than five parts per billion of benzene in the water table. So I mean, it's a very efficient technology using the bacterial form. But I do know that Don is listening right now, and he's the one that can really keep track with your discussion on the bacterial forms, and including because that's his entire career is in fact in that in the industrial sense, being an industrial microbiologist.
+Very closely associated with yes, yes. But again, it was all naturally occurring material.
+
+[01:25:19] William Thomas:  
+That's right. That's right.
+
+[01:25:19] Mike Castle:  
+Isolated strains, and we've done this with many sites. Everything from the mom and pop gas station that used to be there, and they got a pool of or a plume of old leaded gasoline, and we cleaned these up in very shorter. To, relative to the large site that had 8 inches of gasoline when we walked up to it, at 18 months there was we in fact analyzed to less than five parts per billion of benzene in the water table. So I mean, it's a very efficient technology using the bacterial form. But I do know that Don is listening right now, and he's the one that can really keep track with your discussion on the bacterial forms, and including because that's his entire career is in fact in that in the industrial sense, being an industrial microbiologist.
 
 [01:26:15] William Thomas:  
 Well, let's be a bit more specific. I'm going through my own report here, and I'm listing some of the things that have been found in samples taken in Oakville, Washington. Again, the famous case: low-level sprayed gel-like material. Again, we have found Pseudomonas aeruginosa, Pseudomonas fluorescens, naturally occurring. Certainly, usually not in the concentrations we're finding them. No, we're finding Streptomyces predominant in our samples. Enterobacter, Serratia marcescens in one case. This has been used in biowarfare experimentation on the American public, and was voluntarily retired by the U.S. military some years ago because of its toxicity. It has been found in our sample in Idaho within the last year and a half, human white blood cells were found by a state lab in Washington State, and again a variety of other toxic molds, all capable of producing heart disease, meningitis, upper respiratory, and gastrointestinal distress. And of course, we're well aware that we are now at epidemic levels in at least 15 states, according to the CDC.
@@ -1239,10 +1257,16 @@ And like a blue or whitish line through the middle of it, and it came up and bac
 So what do you think you saw?
 
 [01:50:28] Caller 6 (R.L.):  
-I do not know. But the weirdest thing was is that I was watching that series on Sightings, and they showed the same thing on Sightings.
+I do not know. But the weirdest thing was is that I was watching that series on Sightings, and they showed the same thing on Sightings. And the-
 
-[01:50:39] Art Bell:  
-And the- and you went, oh my. Yeah, exactly. Well, believe me when I tell you I know the feeling. In the first hour tonight we interviewed two police officers, and if you go back and you compare the description I gave you of what my wife and I saw years ago now, and what those police officers said they saw. It's identical in every way. So whatever it is, it's real. It's up there, don't you wonder? Ours, theirs. What difference? You know, either way, it's a gigantic story. I mean, if we have technology that allows us to defy gravity and go floating about the planet without the use of fossil fuel propulsion or whatever, then that's a gigantic story, isn't it? So if it's ours, it's a big story. If it's theirs, it's an even bigger story. Either way, I want to know, don't you? On the international line, you are on the air. Hi.
+[01:50:41] Art Bell:  
+And you went, oh my.
+
+[01:50:43] Caller 6 (R.L.):  
+Yeah, exactly.
+
+[01:50:43] Art Bell:  
+That's what I saw. Well, believe me when I tell you I know the feeling. In the first hour tonight we interviewed two police officers, and if you go back and you compare the description I gave you of what my wife and I saw years ago now, and what those police officers said they saw. It's identical in every way. So whatever it is, it's real. It's up there, don't you wonder? Ours, theirs. What difference? You know, either way, it's a gigantic story. I mean, if we have technology that allows us to defy gravity and go floating about the planet without the use of fossil fuel propulsion or whatever, then that's a gigantic story, isn't it? So if it's ours, it's a big story. If it's theirs, it's an even bigger story. Either way, I want to know, don't you? On the international line, you are on the air. Hi.
 
 [01:51:48] Caller 7:  
 Hello.
@@ -1314,7 +1338,7 @@ The other media right now is doing it. So,
 Except your friend Rob McConnell.
 
 [01:52:33] Art Bell:  
-Some. Oh, really? Is Rob doing that?
+Some- Oh, really? Is Rob- Is Rob doing that?
 
 [01:52:36] Caller 7:  
 Are you going to be on his show?

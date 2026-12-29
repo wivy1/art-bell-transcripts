@@ -165,7 +165,7 @@ You, it's you just keep going. I mean, this is like a natural thing. It's like i
 Well, all right, just one second. Sorry to interrupt. I'm really sorry to interrupt, but you say you mentioned it to your wife, Jim, and I would like to, if I could, understand how that conversation went. Honey, listen. Last night while you were sleeping, I was removed by aliens, walking through the window, solid objects, and so forth and so on. In other words, as you explained to all of this to your wife, I really do want to know how she reacted.
 
 [00:37:42] Jim Sparks:  
-She couldn't relate to anything I was saying. She denied it all. She couldn't grasp it, and I was kind of in an awkward state because I was shocked by it, and so that she wasn't relating at all to that situation. So that made it even harder, and so it could be like you imagined. But I was persistent because I was I'm known to be logical and straightforward, and a factual type person. And so when I talk about things, people, whether it be relatives, friends, whatever, in business, whatever, you know, they trust me. Whatever I'm saying is what's happened, and so here I am talking about this weird stuff that I didn't even know what was going on at the time in the early stages. So it was bad, and you know, then there was another way that's called the easy way, where they escort you to a craft to do what they're going to do, and then there's another way called the hard way, which is even more traumatizing, and which is if a craft is on the ground, they escort you to it the way I just described. If a craft is in the air, then they have to pull you from space. I mean, from the air, from your house, and how you get up there is just gut wrenching. It's a loud, whirling, whipping sound in your head. Your body's paralyzed. You're screaming inside because you can't move. You can't open your eyes, and you're yelling to yourself inside. I don't want to die. I don't want to die. You feel this acceleration like you're going down a roller coaster, only 100 times faster. You black out, and next thing you know, you're there, and that's where I found it.
+She couldn't relate to anything I was saying. She denied it all. She couldn't grasp it, and I was kind of in an awkward state because I was shocked by it, and so that she wasn't relating at all to that situation. So that made it even harder, and so it could be like you imagined. But I was persistent because I was I'm known to be logical and straightforward, and a factual type person. And so when I talk about things, people, whether it be relatives, friends, whatever, in business, whatever, you know, they trust me. Whatever I'm saying is what's happened, and so here I am talking about this weird stuff that I didn't even know what was going on at the time in the early stages. So it was bad, and you know, then there was another way that's called the easy way, where they escort you to a craft to do what they're going to do, and then there's another way called the hard way, which is even more traumatizing, and which is if a craft is on the ground, they escort you to it the way I just described. If a craft is in the air, then they have to pull you from space. I mean, from the air, from your house, and how you get up there is just gut wrenching. It's a loud, whirling, whipping sound in your head. Your body's paralyzed. You're screaming inside because you can't move. You can't open your eyes, and you're yelling to yourself inside. I don't want to die. I don't want to die. You feel this acceleration like you're going down a roller coaster, only 100 times faster. You black out, and next thing you know, you're there, and that's where I found myself.
 
 [00:39:10] Art Bell:  
 Okay, all right, Jim.
@@ -523,7 +523,7 @@ He was driving, according to him, I was driving my car, and here he is. There, a
 Probably should have asked him if he had good insurance.
 
 [01:43:42] Jim Sparks:  
-Yeah, I can imagine, or maybe they had him pulled over, but that's his last memory. Okay. And then, and here he is there. Then the people who were on the ground started moaning. The ships, the ships. And I looked over to my left, and I see three balls of light in the horizon. And they, I guess, the best way I can describe them was the fact that it was an overcast night at the time was when car dealers or any kind of things advertised, and they use those million can, million candle light searchlights, you know, to
+Yeah, I can imagine, or maybe they had him pulled over, but that's his last memory. Okay. And then, and here he is there. Then the people who were on the ground started moaning. The ships, the ships. And I looked over to my left, and I could see three balls of light in the horizon. And they, I guess, the best way I can describe them was the fact that it was an overcast night at the time was when car dealers or any kind of things advertised, and they use those million can, million candle light searchlights, you know, to
 
 [01:44:24] Art Bell:  
 Right, sure.
@@ -681,7 +681,25 @@ Really?
 You said no? No, I can't. I cannot imagine why. Why would you say no?
 
 [02:16:31] Jim Sparks:  
-I wanted to. It. I didn't want to lead it to anything that can me saying that I let him remove him in a way to say that was me. I wanted to see what he was going to say. You see what I mean? Because if I say yeah, I know you. I saw you on board. You were. You were. Yeah, I comforted you when you were in the big abduction and all this stuff. Right off that, I wanted him to tell me something. And so that's when it got interesting because he looks at me and says, "I know, I know you, but I just can't place where it is." And I, you know, I'm biting my tongue because I know this guy. So again, he doesn't want to come forward. So he does. I can tell you some things about him, but if you pick on me to get the information, I won't do it because I have to respect what people want. And this is a person I had to do that, but you know he is a media person, but he isn't a famous media person. But he works around the media, and that's why he was there. And you can put it all together in your mind. But what more could be more perfect than somebody like that? I guess to get an environmental message, right? And so, as we were standing there, he just make a long story short, we decided to exchange phone numbers, and then I worked.
+I wanted to. It. I didn't want to lead it to anything that can me saying that I let him remove him in a way to say that was me. I wanted to see what he was going to say. You see what I mean? Because if I say yeah, I know you. I saw you on board. You were. You were. Yeah, I comforted you when you were in the-
+
+[02:16:48] Art Bell:  
+Right.
+
+[02:16:49] Jim Sparks:  
+big abduction and all this stuff-
+
+[02:16:50] Art Bell:  
+Right.
+
+[02:16:50] Jim Sparks:  
+right off the bat, I wanted him to tell me something.
+
+[02:16:53] Art Bell:  
+And?
+
+[02:16:53] Jim Sparks:  
+And so that's when it got interesting because he looks at me and says, "I know, I know you, but I just can't place where it is." And I, you know, I'm biting my tongue because I know this guy. So again, he doesn't want to come forward. So he does. I can tell you some things about him, but if you pick on me to get the information, I won't do it because I have to respect what people want. And this is a person I had to do that, but you know he is a media person, but he isn't a famous media person. But he works around the media, and that's why he was there. And you can put it all together in your mind. But what more could be more perfect than somebody like that? I guess to get an environmental message, right? And so, as we were standing there, he just make a long story short, we decided to exchange phone numbers, and then I worked.
 
 [02:17:42] Art Bell:  
 Can I ask one quick question?

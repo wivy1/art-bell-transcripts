@@ -1255,7 +1255,7 @@ How things going?
 Ah, very well. Every time somebody calls from Washington, it reminds me. In 11 minutes, we move from KVI to KOMO in Seattle.
 
 [01:46:13] Caller 18:  
-That's right. You know, I was sort of thinking about this Japanese train boggle, and it sort of reminds me of 1945 when, before they start bombing Pearl Harbor, they had somebody in the White House debating peace with those guys. Remember that?
+That's right. You know, I was sort of thinking about this Japanese trade embargo, and it sort of reminds me of 1945 when, before they start bombing Pearl Harbor, they had somebody in the White House debating peace with those guys. Remember that?
 
 [01:46:29] Art Bell:  
 Yes.

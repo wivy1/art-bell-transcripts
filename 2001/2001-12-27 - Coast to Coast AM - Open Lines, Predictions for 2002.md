@@ -2200,7 +2200,13 @@ A friend of mine who's a flight attendant, very attractive woman.
 Yes.
 
 [02:14:28] Caller 30:  
-Going through security, her underwire set off the alarm, and the gentleman running security wasn't well. He wasn't being a gentleman. We'll put it that way. Yeah. But yeah, I mean, it's setting off everything, and they're allowed to check. They're allowed to pat search and everything else. I mean, you see the shoes going through the conveyor belt. They're allowed to pull you aside and pat search.
+Going through security, her underwire set off the alarm, and the gentleman running security wasn't- Well, he wasn't being a gentleman. We'll put it that way.
+
+[02:14:38] Art Bell:  
+Yeah.
+
+[02:14:38] Caller 30:  
+But yeah, I mean, it's setting off everything, and they're allowed to check. They're allowed to pat search and everything else. I mean, you see the shoes going through the conveyor belt. They're allowed to pull you aside and pat search.
 
 [02:14:50] Art Bell:  
 Wow.
@@ -2323,10 +2329,10 @@ Well, I don't believe it. I mean, I don't. I don't. I don't believe
 That we would necessarily do it.
 
 [02:20:57] Art Bell:  
-That's what I'm saying. I don't believe we would do that. That may be correct. Yeah, that we would. I understand. Yeah,
+That's what I'm saying. I don't believe we would do that. That may be correct. Yeah, that we would. I understand.
 
 [02:21:03] Caller 32:  
-And I would like to find out was that ever rescinded by our new president?
+Yeah, and I would like to find out was that ever rescinded by our new president?
 
 [02:21:08] Art Bell:  
 I think it would be rescinded, my dear, at the push of a button. You follow me?
@@ -2476,7 +2482,13 @@ Yeah. Sometime, probably next summer, I think. My prediction is not quite like t
 Well, of course, our nuclear plants are vulnerable. Nobody has been able to answer for me. What would happen if a 747 or another large aircraft were to plow into a nuclear plant?
 
 [02:25:45] Caller 34 (Gary):  
-Oh, I can give you some on that. They had a big article up here since I'm close to Hanford, and they did studies years ago, but it's only for a very small jet, sort of like when they did for the World Trade Center. Yeah. And the NRDC, the Regulatory Commission, has admitted that their studies have never progressed to a large jet, but they simply won't say anything. But they basically admit that a large jet could probably breach most of the containment vessels.
+Oh, I can give you some on that. They had a big article up here since I'm close to Hanford, and they did studies years ago, but it's only for a very small jet, sort of like when they did for the World Trade Center.
+
+[02:25:56] Art Bell:  
+Yeah.
+
+[02:25:57] Caller 34 (Gary):  
+And the NRDC, the Regulatory Commission, has admitted that their studies have never progressed to a large jet, but they simply won't say anything. But they basically admit that a large jet could probably breach most of the containment vessels.
 
 [02:26:09] Art Bell:  
 Really? Yeah. That would be horrible.

@@ -2650,10 +2650,13 @@ Well, I'm just fine, actually. You're a government agent.
 I used to be.
 
 [02:54:19] Art Bell:  
-Used to be. Yes.
+Used to be.
+
+[02:54:20] Caller 14:  
+Yes. And-
 
 [02:54:21] Art Bell:  
-And when I pick this up, and I do screen this line to be sure, you know, I have to do that. You said it's a secure line.
+When I picked this up, and I do screen this line to be sure, you know, I have to do that. You said it's a secure line.
 
 [02:54:29] Caller 14:  
 Yeah.
@@ -3136,10 +3139,10 @@ Good morning to you.
 I'm calling from New Orleans.
 
 [03:23:51] Art Bell:  
-New Orleans,
+New Orleans, yes, sir.
 
-[03:23:51] Caller 17:  
-Yes, sir. Yeah, from WSMB Sports Radio 1350 AM.
+[03:23:52] Caller 17:  
+Yeah, from WSMB Sports Radio 1350 AM.
 
 [03:23:56] Art Bell:  
 That's the one, except for me.

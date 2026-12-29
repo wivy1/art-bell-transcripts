@@ -1195,13 +1195,25 @@ Previously a DXer from Cleveland. WATM 1100.
 No, it's not WATM. Although those would be cool call letters. It's WTAM actually.
 
 [00:56:32] Caller 15 (Kevin):  
-That's right. I'm sorry.
+WTAM, that's right. I'm sorry.
 
 [00:56:33] Art Bell:  
-ATM would be like automatic teller machine. That's right. Okay. If you make a prediction, it shall be number 15.
+ATM would be like automatic teller machine.
+
+[00:56:36] Caller 15 (Kevin):  
+That's right.
+
+[00:56:39] Art Bell:  
+Okay. If you make a prediction, it shall be number 15.
 
 [00:56:42] Caller 15 (Kevin):  
-Well, your wildcard caller got to it before me because I was predicting that he would die in captivity. Oh, oh, that whether it be from duress or some kind of foul play.
+Well, your wildcard caller got to it before me because I was predicting that he would die in captivity.
+
+[00:56:49] Art Bell:  
+Oh, oh, that-
+
+[00:56:50] Caller 15 (Kevin):  
+Whether it be from duress or some kind of foul play.
 
 [00:56:53] Art Bell:  
 Well, you know what? I will just- Do you want me to actually put that down for you, or do you want me to just underline the earlier caller?
@@ -1873,7 +1885,13 @@ Oh, I'm good, thank you.
 All right.
 
 [01:29:17] Caller 25 (Jessica):  
-Yeah, you know, I also kind of agree with the guy who called and said about the January 14 thing. Really? But I also feel that it's going to be a little more, like having to do with the nature aspect, like how we've been having the earthquakes in like California and Iran. I don't believe that it's going to stay like localized there. I believe that the earthquake and like bad weather and stuff might just come to us a little more heavy than we think.
+Yeah, you know, I also kind of agree with the guy who called and said about the January 14 thing.
+
+[01:29:23] Art Bell:  
+Really?
+
+[01:29:23] Caller 25 (Jessica):  
+But I also feel that it's going to be a little more, like having to do with the nature aspect, like how we've been having the earthquakes in like California and Iran. I don't believe that it's going to stay like localized there. I believe that the earthquake and like bad weather and stuff might just come to us a little more heavy than we think.
 
 [01:29:43] Art Bell:  
 Well, that's almost a sure bet. I mean, the weather is in the middle of changing right now. It's going to get very violent.
@@ -2578,7 +2596,13 @@ I
 What are- all right then. Fine, let's dig a little bit. What is it you think Bin Laden could say that would be worse than something Saddam probably will say if he lives?
 
 [01:58:36] Caller 33:  
-Well, I would say first of all that he could tie the two-that Bush and them had something to do with the twin towers going down. Oh my! As to tighten the grip on the American people, what better way to tighten the grip and cause fear with the American people than to kill like to kill 5,000 of their own people?
+Well, I would say first of all that he could tie the two-that Bush and them had something to do with the twin towers going down.
+
+[01:58:45] Art Bell:  
+Oh my!
+
+[01:58:46] Caller 33:  
+As to tighten the grip on the American people, what better way to tighten the grip and cause fear with the American people than to kill like to kill 5,000 of their own people?
 
 [01:58:58] Art Bell:  
 Yeah, you're way out on a limb for me, buddy.
@@ -3193,10 +3217,10 @@ And there's one you didn't name. There was, I'll tell you, just a few years ago,
 Wasn't it? I think it was in Joshua Tree, wasn't it?
 
 [02:28:01] Art Bell:  
-Yeah, that's right. That area. That's
+Yeah, that's right. That area. That's, that's correct.
 
 [02:28:03] Caller 42:  
-That's correct.
+Yeah, now that I think about it.
 
 [02:28:03] Art Bell:  
 And believe me, did we ever rock here? Oh my! It was a very bad quake.

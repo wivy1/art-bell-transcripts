@@ -459,7 +459,13 @@ W- I'll help you out here. WOAI 1200.
 That's it. That's it.
 
 [00:39:58] Art Bell:  
-San Antonio. Yes.
+San Antonio.
+
+[00:39:58] Caller 8:  
+Yeah.
+
+[00:39:59] Art Bell:  
+Yes.
 
 [00:39:59] Caller 8:  
 Right. And I met this woman Susan.

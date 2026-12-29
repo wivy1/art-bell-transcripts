@@ -1328,7 +1328,7 @@ Thank you.
 All right, listen. What else would you like to cover before we do that? Before we open lines, I'd love to give the audience a shot at you.
 
 [01:34:32] Edward A. Dames:  
-Oh, great! Well, they can give me their best shot, but before they do, I'd like to briefly discuss what we're doing with our international flagship project, the recovery of L'Oiseau blanc, the White Bird aircraft. This is our flagship project because it is of interest, a great deal of interest to the Europeans, particularly the French, who lost two heroic, heroic airmen when they tried to beat Charles Lindbergh's transatlantic flight and win the Orteig Prize. Mr. Raymond Orteig, in 1927, actually 1926, I believe, offered $25,000 to the first person or crew that could make a Paris New York flight or vice versa,
+Oh, great! Well, they can give me their best shot, but before they do, I'd like to briefly discuss what we're doing with our international flagship project, the recovery of the L'Oiseau blanc, the White Bird aircraft. This is our flagship project because it is of interest, a great deal of interest to the Europeans, particularly the French, who lost two heroic, heroic airmen when they tried to beat Charles Lindbergh's transatlantic flight and win the Orteig Prize. Mr. Raymond Orteig, in 1927, actually 1926, I believe, offered $25,000 to the first person or crew that could make a Paris New York flight or vice versa,
 
 [01:35:18] Art Bell:  
 Right?
@@ -1853,7 +1853,13 @@ Hello, Art. Hello, Ed. Hey, Art. You had said something earlier about did Ed hav
 Yeah,
 
 [01:59:36] Caller 18:  
-With using remote viewing for money for gain, right? But I have two questions on those lines. Sure. One is, don't you see using your remote viewing skills to find children as a way of getting personal gain? And second, on your website, I got to your Learn RV website through and don't you see that as a way of some sort of moral obligation to Aaron, since a lot of your information is similar to his from the shows he's done in the past from 2003 forward.
+With using remote viewing for money for gain, right? But I have two questions on those lines. Sure. One is, don't you see using your remote viewing skills to find children as a way of getting personal gain? And second,
+
+[01:59:53] Art Bell:  
+Mm-hmm.
+
+[01:59:53] Caller 18:  
+On your website, I got to your Learn RV website through Aaron C. Donahue dot com, and don't you see that as a way of some sort of moral obligation to Aaron, since a lot of your information is similar to his from the shows he's done in the past from 2003 forward.
 
 [02:00:16] Art Bell:  
 Okay, Ed. Well, I don't know where to start here. You want to start with Aaron or what?
@@ -2165,7 +2171,19 @@ Caller, does that answer your question?
 Yeah, I actually had a second part question, very quick part of it that kind of relates very well. It's just, I suppose it's something that stood out of my mind a lot. That Ed was speaking about a couple years back. It was about, in regards to the kill shot, where I don't know if it was a remote viewing description, but it just really stands out in my mind. But it's just, it was a description of looking up in the sky, and something happens. I guess there's a lot of fighting.
 
 [02:11:09] Edward A. Dames:  
-Three, three warring parties. Remote viewers have described three warring parties on the ground fighting, and then all this. Everybody looks up in the sky and sees a physical thing. This is not an allegorical picture. They see something physical in the sky, and it's so impactful that they forget about the fighting and go home to their families. Their priorities change by something in the sky, physically in the sky, in the atmosphere.
+Three, three warring parties.
+
+[02:11:11] Caller 22 (Michelle):  
+Yeah.
+
+[02:11:11] Edward A. Dames:  
+Remote viewers have described three warring parties on the ground fighting, and then all of a s- everybody looks up in the sky and sees a physical thing.
+
+[02:11:19] Art Bell:  
+Yes.
+
+[02:11:19] Edward A. Dames:  
+This is not an allegorical picture. They see something physical in the sky, and it's so impactful that they forget about the fighting and go home to their families. Their priorities change by something in the sky, physically in the sky, in the atmosphere.
 
 [02:11:34] Art Bell:  
 And you still stand by that occurrence?

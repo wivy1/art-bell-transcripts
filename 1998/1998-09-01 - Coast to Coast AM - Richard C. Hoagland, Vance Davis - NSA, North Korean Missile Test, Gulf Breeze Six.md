@@ -236,7 +236,13 @@ Yes. Oh yes, he was. He was quite open and upfront.
 Okay,
 
 [00:11:16] Richard C. Hoagland:  
-In fact, he identified himself as part of this group, which you will, you know, I'll obviously ask him about. My next contact was quite surprising. Last year, as you know, we transitioned from New York out here to Clovis, to this gorgeous mountaintop, 7,000 feet, you know, where the wind is blowing about 50 miles an hour tonight. We're caught between two cyclonic events: a would-be hurricane called Earl in the Gulf of Mexico, and ironically enough, a friend of mine called me a few minutes ago and said there is a tropical. I'm sorry, a cyclone. The ones in the Pacific are called cyclones.
+In fact, he identified himself as part of this group, which you will, you know, I'll obviously ask him about. My next contact was quite surprising. Last year, as you know, we transitioned from New York out here to Placitas.
+
+[00:11:31] Art Bell:  
+You bet.
+
+[00:11:31] Richard C. Hoagland:  
+To this gorgeous mountaintop, 7,000 feet, you know, where the wind is blowing about 50 miles an hour tonight. We're caught between two cyclonic events: a would-be hurricane called Earl in the Gulf of Mexico, and ironically enough, a friend of mine called me a few minutes ago and said there is a tropical. I'm sorry, a cyclone. The ones in the Pacific are called cyclones.
 
 [00:11:56] Art Bell:  
 Typhoons, actually
@@ -425,13 +431,13 @@ Oh, come now.
 That's my- that was my thought.
 
 [00:20:56] Art Bell:  
-There are the NSA; they do that.
+They're the NSA; they can do that.
 
 [00:20:58] Vance Davis:  
-Yeah, well, that's the implication. I didn't know. I was 18 years old. That was stupid.
+Yeah, well, that's the implication. I didn't know. I was 18 years old. I was stupid.
 
-[00:21:02] Richard C. Hoagland:  
-Vance, can I interrupt for a second?
+[00:21:01] Richard C. Hoagland:  
+Art- Vance, can I interrupt for a second?
 
 [00:21:04] Vance Davis:  
 Sure.

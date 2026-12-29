@@ -662,7 +662,7 @@ I've never done it before. It's going to be the first time.
 What are you going to do with them down there?
 
 [01:16:32] Peter Gorman:  
-Well, you know, I think the jungle is a fascinating spot, and I'm going to take them from Iquitos, smack in the middle of Peru's Amazon, out up the headwaters of the Amazon to a couple of lovely lakes for a few days. Bring them back, let them clean up, take them out in a different direction for three or four nights of stompers through the jungle and setting up in the middle of nowhere where we can, you know, watch monkeys come overhead at night and go night fishing in canoes, and then after we clean up the third go around, I'll take them out and teach them how to collect plants and how to, you know, some of the medical plants and you know potential medical plants. Teach people how to do some collecting out there.
+Well, you know, I think the jungle is a fascinating spot, and I'm going to take them from Iquitos, smack in the middle of Peru's Amazon, out up the headwaters of the Amazon to a couple of lovely lakes for a few days. Bring them back, let them clean up, take them out in a different direction for three or four nights of stomping through the jungle and setting up in the middle of nowhere where we can, you know, watch monkeys come over his head at night and go night fishing in canoes, and then after we clean up the third go around, I'll take them out and teach them how to collect plants and how to, you know, some of the medical plants and you know potential medical plants. Teach people how to do some collecting out there.
 
 [01:17:17] Art Bell:  
 I recently saw Anaconda. There's none of that going on, right? I mean, now your group is liable to be eaten by a giant snake or anything.

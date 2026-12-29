@@ -274,10 +274,22 @@ I have been haunted by the ghost of a dead cheerleader.
 Whoa, not as bad as a lot I hear about, sir.
 
 [00:24:59] Caller 5 (Robert):  
-Oh yes, she died quite recently. She was murdered by a photographer, and the photographer was sentenced and convicted for murdering her. Yes. Remember this story?
+Oh yes, she died quite recently. She was murdered by a photographer, and the photographer was sentenced and convicted for murdering her.
+
+[00:25:09] Art Bell:  
+Yes.
+
+[00:25:09] Caller 5 (Robert):  
+Remember this story?
 
 [00:25:10] Art Bell:  
-No, but well, let's see. Do I? I do remember. Anyway, it's not important. Go right ahead. All right.
+No, but well, let's see. Do I? I do remember. Anyway, it's not important. Go right ahead.
+
+[00:25:15] Caller 5 (Robert):  
+All right.
+
+[00:25:16] Art Bell:  
+Dead cheerleader, huh?
 
 [00:25:16] Caller 5 (Robert):  
 Well, you see, I had met her 5 years previously, but I was haunted by her in 1973 when I was in the Air Force. I would be in formation. There'd be several thousand of us in formation going to tech school, and all of a sudden, the entire formation was called to a halt while all the big NCOs and officers came up to look at me, and I'm standing there wearing a cute little cheerleader outfit with pom-poms in my hand, and the airman behind me is rubbing my behind. And I, after that, my life was a living heck, and I couldn't understand it. Anyway,
@@ -760,7 +772,13 @@ And that was it. We turned around and went right back to school.
 First smart move you made. That's some story. All right. Thank you very much. Okay. Yes. Take care. Oh, you know, when you look up at a statue, and the eye opens and then closes, it's really time to go. I bought the whole thing, and the only thing that could have caused me to reject that entire story would be if they'd have you know climbed up to investigate the statue or gone in the house. That would have been too much for me. But I'll buy what he gave. That wasn't bad. First-time caller line, you're on the air. Hello.
 
 [00:50:21] Caller 10 (Russ):  
-Hello. Hello. Hello. Are you talking to me?
+Hello.
+
+[00:50:21] Art Bell:  
+Hello.
+
+[00:50:22] Caller 10 (Russ):  
+Hello. Are you talking to me?
 
 [00:50:24] Art Bell:  
 Yes, I'm talking to you.
@@ -886,7 +904,13 @@ Now, you've got to go right to the ghost story.
 Well, this has to do with the ghost because did you know Somewhere in Time was really not that Mackinac hotel?
 
 [01:00:37] Art Bell:  
-Yes, it was actually down near you. Yeah, I know all about that.
+Yes, it was actually down near you.
+
+[01:00:38] Caller 12 (JD):  
+Yeah, Hotel Del.
+
+[01:00:39] Art Bell:  
+Yes, I know all about that.
 
 [01:00:40] Caller 12 (JD):  
 And that's a haunted hotel. They have a room shut down, but that's not my story. I am from Hollywood originally, and when I was about 20, I'm 34 now. This girlfriend of mine was had a very successful father who bought a mansion up in the Hollywood Hills, and it had been empty for about I don't know 8 to 10 years or so, whatever. And the first night he bought it, he was very excited. He told his daughter, and we went to go check it out, and it had a pool. And I'm a swimmer guy, you know, from Hollywood.

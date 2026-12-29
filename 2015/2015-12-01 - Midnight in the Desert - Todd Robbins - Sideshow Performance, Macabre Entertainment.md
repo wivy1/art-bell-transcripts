@@ -971,10 +971,16 @@ Did you, when you found that out after having had that thought, it must have tro
 It gave me pause, to say the least. It made me wonder, and I don't wish harm to anyone. And you know, that's just a strange, strange coincidence. You know, you talk about dark matter. That's a that's about as dark as it gets.
 
 [01:22:52] Art Bell:  
-That's pretty dark matter, All right. Yeah. Yes.
+That's pretty dark matter, all right.
+
+[01:22:53] Todd Robbins:  
+Yeah.
+
+[01:22:54] Art Bell:  
+Yes.
 
 [01:22:54] Todd Robbins:  
-Don't mess with me, Art, because I'm a very powerful man.
+So don't mess with me, Art, because I'm a very powerful man.
 
 [01:22:59] Art Bell:  
 So, True Nightmares.

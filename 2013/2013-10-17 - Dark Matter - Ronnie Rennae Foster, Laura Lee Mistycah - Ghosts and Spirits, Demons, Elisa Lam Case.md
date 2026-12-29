@@ -947,10 +947,10 @@ It didn't hurt though. You could just feel the pressure of it.
 Dentist.
 
 [01:23:30] Ronnie Rennae Foster:  
-But you know what the key thing was. 10 years later, I'm in my bathroom brushing my hair, getting ready to go out, and a friend of mine comes to me, and I had heard that he had died three days before, and I was very close with this man, and I'm like, whoa, what are you doing here? He's going, I don't know, and I kind of said, well, you're dead, and he said, I am not, because they don't know. They really don't know they're dead, and so I didn't know what to do. I was like, "Well, yeah, y'all are. I am not." And so, in a kind of panic mode, really, I mean, I just didn't know what to do. I called for the angels because that was my first experience of working with angels. I had told I was told I had a connection. I really wasn't sure what that meant, but I just reached out with my mind and said, "Help!" And all of a sudden, three angels appeared, and a tunnel appeared, and that was when Paul, my friend, realized that he was actually dead. I was like, whoa! And you could see that resignation. You know, his shoulders kind of went down. It's like, oh, and he went with them.
+But you know what the key thing was. 10 years later, I'm in my bathroom brushing my hair, getting ready to go out, and a friend of mine comes to me, and I had heard that he had died three days before, and I was very close with this man, and I'm like, whoa, what are you doing here? He's going, I don't know, and I kind of said, well, you're dead, and he said, I am not, because they don't know. They really don't know they're dead, and so I didn't know what to do. I was like, "Well, yeah, y'all are. I am not." And so, in a kind of panic mode, really, I mean, I just didn't know what to do. I called for the angels because that was my first experience of working with angels. I had told I was told I had a connection. I really wasn't sure what that meant, but I just reached out with my mind and said, "Help!" And all of a sudden, three angels appeared, and a tunnel appeared, and that was when Paul, my friend, realized that he was actually dead. I was like, whoa! And you could see that resignation. You know, his shoulders kind of went down. It's like, oh, and he went with them. So-
 
 [01:24:44] Art Bell:  
-Up your day, no doubt about it.
+Yeah, it'd tear up your day, no doubt about it.
 
 [01:24:47] Ronnie Rennae Foster:  
 Yeah, you're, yeah, you're dead. So what? Then I still thought I was crazy. I thought I was imagining it. Okay, I get that people think that this is weird and it might, you know, we're making it up. But I got to spend some time with James Van Praagh. Now he did the Ghost Whisperer, and I believe he's one of the foremost mediums on the planet, James Van Praagh.
@@ -1220,10 +1220,22 @@ Yes, and that's how I kind of got started, and then my psychic abilities started
 And how in the world did the two of you? I mean, it does. It seems rather unlikely, given your backgrounds, that you would join together. So how did that happen?
 
 [01:45:23] Laura Lee Mistycah:  
-Well, it's actually really cool because we do. Ronnie does things that I don't do with working with the angelic kingdom. I tend to hang out with the dragons and beings like that, and so it's really awesome because Ronnie can relate to a whole lot of people that cannot relate to me and all of the weird stuff I do, and then there are things that Ronnie doesn't really want to.
+Well, it's actually really cool because we do. Ronnie does things that I don't do with working with the angelic kingdom. I tend to hang out with the dragons and beings like that, and so it's really awesome because Ronnie can relate to a whole lot of people that cannot relate to me and all of the weird stuff I do.
 
-[01:45:53] Ronnie Rennae Foster:  
-I don't want to deal with that weird stuff. Like when we come across weird alien stuff.
+[01:45:48] Art Bell:  
+I understand.
+
+[01:45:49] Laura Lee Mistycah:  
+And then there are things that Ronnie doesn't really want to-
+
+[01:45:54] Ronnie Rennae Foster:  
+I don't want to deal with that weird-
+
+[01:45:54] Art Bell:  
+Dabble in?
+
+[01:45:55] Ronnie Rennae Foster:  
+That weird stuff. Like when we come across weird alien stuff.
 
 [01:46:01] Art Bell:  
 Ooh ooh ooh ooh! Stop right there! Stop right there! Ghosts are one thing. Weird alien stuff, new category.
@@ -1535,7 +1547,19 @@ That's another really good question, Art. What we usually do is we'll find out w
 My people.
 
 [02:05:36] Ronnie Rennae Foster:  
-Yeah, and I contact my people, and we raise our vibration, which is the most important thing because everything is vibration, and we contact whatever it is that's going to help us find out what's happening in the haunted place. The beauty of that is when we come back together, we usually find the same things. I can't tell you how many times we have found the same things in separate meditations, and then sometimes she'll have one part of the puzzle and I'll have another, and together we get to put it together.
+Yeah, and I contact my people, and we raise our vibration, which is the most important thing because everything is vibration, and we contact whatever it is that's going to help us find out what's happening in the haunted place. The beauty of that is when we come back together, we usually find the same things. I can't tell you how many times we have found the same things in separate meditations.
+
+[02:06:09] Art Bell:  
+That's very interesting.
+
+[02:06:09] Ronnie Rennae Foster:  
+And then sometimes she'll have one part of the puzzle and I'll have another, and together
+
+[02:06:13] Art Bell:  
+Mm-hmm.
+
+[02:06:13] Ronnie Rennae Foster:  
+We get to put it together.
 
 [02:06:16] Art Bell:  
 I understand. All right, fascinating.
@@ -2087,10 +2111,10 @@ Now, if what's happening is a lot of people are becoming a lot more psychic, and
 Yeah, the difference between the worlds, they're thinning, and that's why so many more people are having these kind of phenomena. They're more sensitive to it because the frequency on the planet has raised, which automatically raises us up, which means we're more sensitive to it.
 
 [02:38:55] Caller 10 (Rock):  
-Right. Right. When I'm driving down the road, you know, I see them walking down the highway, or I see four-legged beings going down. I mean that kind of thing. I'm not. I don't get freaked out or anything, but it's just like, you know, I can see them, you know, and it's like, yeah, my wife thinks I'm a little crazy, but I
+Right. Right. When I'm driving down the road, you know, I see them walking down the highway, or I see four-legged beings going down. I mean that kind of thing. I'm not. I don't get freaked out or anything, but it's just like, you know, I can see them, you know, and it's like, yeah, my wife thinks I'm a little crazy, but I mean-
 
 [02:39:14] Art Bell:  
-No, you're not a little. Listen, sir, you're all right. Ladies, I want to ask you about this. Let's just stop here for a moment. Years ago, I started this whole shadow people thing because I had a bunch of calls on the air about it, and people would tell me, you know, Art, in my peripheral vision, I see these things moving, and then pretty soon I had people saying, well, they've moved from my peripheral vision to my straight-on vision, and it started to get a little scary. I too have seen things in my peripheral vision, gals, and I call them shadow people for lack of any better name. I don't know what they are. I don't know why I'm seeing them, and I don't see them often. It's just happened, and it's startling. You see something out of the corner of your eye is a better way to put it, I guess. And it's real. I don't know what it is. You tell me.
+No, no, you're, you're not a little. Listen, sir, you're all right. Ladies, I want to ask you about this. Let's just stop here for a moment. Years ago, I started this whole shadow people thing because I had a bunch of calls on the air about it, and people would tell me, you know, Art, in my peripheral vision, I see these things moving, and then pretty soon I had people saying, well, they've moved from my peripheral vision to my straight-on vision, and it started to get a little scary. I too have seen things in my peripheral vision, gals, and I call them shadow people for lack of any better name. I don't know what they are. I don't know why I'm seeing them, and I don't see them often. It's just happened, and it's startling. You see something out of the corner of your eye is a better way to put it, I guess. And it's real. I don't know what it is. You tell me.
 
 [02:40:13] Ronnie Rennae Foster:  
 It is real, and I know I've seen them too. I call them my guides and my angels. The angels. Sometimes we have angels around us all the time. We are never ever alone. They're supporting us. They're helping us. We also have guides. Guides are people that have been physical. That's the difference between a guide and an angel. A guide has had a physical life on this planet, and now has chosen to not become physical, but to support the people here. And we, I see them all the time. You know, sometimes it's a little sparkle, sometimes it's that movement. But we're supported at all times. The other thing it can also be.

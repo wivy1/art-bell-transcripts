@@ -171,7 +171,7 @@ Yes. This is a really great opportunity to speak with you. I -
 Glad to have you. What's up?
 
 [00:31:11] Caller 4 (Mike):  
-Yeah, Art. You know what? I understand you're at the level of, I should say, caliber of understanding and awareness that you're at. And sometimes you almost seem like you get bored with the same old, same old. And connecting everything is a real tricky thing to do. But as far as what you mentioned earlier about holes,
+Yeah, Art. You know what? I understand you're at the level of, I should say, caliber of understanding and awareness that you're at. And sometimes you almost seem like you get bored with the same old, same old. And connecting everything is a real tricky thing to do. But as far as what you mentioned earlier about holes, pretty well-
 
 [00:31:29] Art Bell:  
 Many things, sir. Many things, but not bored. I can assure you, not bored.

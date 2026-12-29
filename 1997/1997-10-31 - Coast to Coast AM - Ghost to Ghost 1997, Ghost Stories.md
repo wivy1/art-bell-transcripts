@@ -88,10 +88,10 @@ So I closed my eyes again, and we had another clock radio in the digital. You kn
 Yes.
 
 [00:20:46] Caller 2 (Samuel):  
-And I open my eyes again, and I'm laying on the floor in my living room, underneath our coffee table. With I can see the clock radio, the digital, lit up, and like one minute had passed from when I could see the clock when I was in the bedroom and I first experienced this, and so I was completely wide awake, and I needless to say I didn't move. I slept underneath our coffee table until the sun came up.
+And I open my eyes again, and I'm laying on the floor in my living room, underneath our coffee table. With I can see the clock radio, the digital, lit up, and like one minute had passed from when I could see the clock when I was in the bedroom and I first experienced this, and so I was completely wide awake, and I needless to say I didn't move. I slept underneath our coffee table until the sun come up. But, uh, yeah.
 
-[00:21:16] Art Bell:  
-But so then you don't really know, do you? What occurred? You don't really know.
+[00:21:18] Art Bell:  
+So then you don't really know, do you? What occurred? You don't really know.
 
 [00:21:22] Caller 2 (Samuel):  
 Well, of course, I'm six years old. How would I know what? I still don't know to this day what the heck happened.

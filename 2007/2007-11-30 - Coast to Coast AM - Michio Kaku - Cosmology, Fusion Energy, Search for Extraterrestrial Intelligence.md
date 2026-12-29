@@ -1430,7 +1430,7 @@ Okay.
 Here we go, Charles in Kauai, Hawaii. You're on with Dr. Kaku. Hi,
 
 [02:17:47] Caller 8 (Charles):  
-Doctor Kaku. I'd like you to see if you could visualize a fusion confinement vessel and tell me if you think it'll work or not. So imagine a row of hoops in a wasp-waist configuration with a divergent and convergent section, so they narrow towards the middle of it. And these hoops are independently powered. And the centralmost one has the heaviest current, so it's the highest magnetic field. And as you go along it, actually you impose electric field along it. So what you have a combination of electric and magnetic fields. So the plasma is repelled from the outriggers electrically, but it can't get anywhere in the center because of the magnetic field squeezing it tightly. Do you think that would work?
+Doctor Kaku. I'd like you to see if you could visualize a fusion confinement vessel and tell me if you think it'll work or not. So imagine a row of hoops in a wasp-waist configuration with a divergent and convergent section, so they narrow towards the middle of it. And these hoops are independently powered. And the centralmost one has the heaviest current, so it's the highest magnetic field. And as you go along it, actually you impose electric field along it. So what you have a combination of electric and magnetic fields. So the plasma is repelled from the outer edges electrically, but it can't get anywhere in the center because of the magnetic field squeezing it tightly. Do you think that would work?
 
 [02:18:34] Michio Kaku:  
 Okay, let's see. You have a bunch of hoops. Each hoop, of course, would be an electromagnet creating a magnetic field.

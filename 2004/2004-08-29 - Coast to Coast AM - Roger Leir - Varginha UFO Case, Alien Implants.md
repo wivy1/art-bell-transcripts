@@ -980,7 +980,13 @@ Yeah, we know they gave that up. We do know how to make it, and they even explai
 Yeah. Just out of curiosity, Doctor, what percentage of the objects that you have removed have come from people who have claimed abduction?
 
 [01:16:21] Roger Leir:  
-Well, that's part of the study. They go through a long sort of sifting period before we determine they're going to become a surgical candidate, and that's primary. They have to have some conscious memory indicating they may have had an abduction. We don't allow anybody to undergo regressive hypnosis just because we don't want the criticism to say we put ideas in their heads. Uh huh. So they got to have some pure conscious memory after the surgery's done. If they want to, if they want to, some people don't want to. If they want to undergo hypnosis, we can provide them with individuals who are qualified to do this.
+Well, that's part of the study. They go through a long sort of sifting period before we determine they're going to become a surgical candidate, and that's primary. They have to have some conscious memory indicating they may have had an abduction. We don't allow anybody to undergo regressive hypnosis just because we don't want the criticism to say we put ideas in their heads.
+
+[01:16:49] Art Bell:  
+Uh huh.
+
+[01:16:50] Roger Leir:  
+So they got to have some pure conscious memory after the surgery's done. If they want to, if they want to, some people don't want to. If they want to undergo hypnosis, we can provide them with individuals who are qualified to do this.
 
 [01:17:05] Art Bell:  
 Oh, that's very interesting. So you will not do hypnotherapy prior to removing the object or interviewing that person prior to removing the object, no hypnotherapy allowed. Just afterwards.
@@ -1259,7 +1265,31 @@ Yes, he was eyewitness to all this happening.
 Uh huh.
 
 [01:37:29] Roger Leir:  
-So they got the thing cleaned up and got out of there. Well, within a very short few hours after this happened, three girls who were coming home from work and taking a shortcut through a field saw something up ahead, and they didn't know what it was. They thought perhaps it was an animal. Now you got to remember, in Brazil, there are things that walk and crawl around. Sure. And it's not like here, so it's not unusual to see some kind of an animal, you know, close to town and so on. Right. The fire department in Brazil, who was intimately involved with this case, is a branch of the military. The fire department is not like the U.S. It's like we have the Marines, Navy, and so on. The fire department is a military unit, and the fire department was also on the scene almost immediately. So, and there was some minor discrepancies between the fire department and the military unit because they, you know, it's like what goes on at LAX where the LAPD is battling with the airport police. So, it's not always in agreement of what they did.
+So they got the thing cleaned up and got out of there. Well, within a very short few hours after this happened, three girls who were coming home from work and taking a shortcut through a field saw something up ahead, and they didn't know what it was. They thought perhaps it was an animal. Now you got to remember, in Brazil, there are things that walk and crawl around.
+
+[01:37:58] Art Bell:  
+Sure.
+
+[01:37:59] Roger Leir:  
+And it's not like here, so it's not unusual to see some kind of an animal, you know, close to town and so on.
+
+[01:38:07] Art Bell:  
+Right.
+
+[01:38:07] Roger Leir:  
+In fact, the fire department in Brazil, who was intimately involved with this case, is a branch of the military. The fire department is not like the U.S.
+
+[01:38:17] Art Bell:  
+Hmm.
+
+[01:38:18] Roger Leir:  
+It's like we have the Marines, Navy, and so on. The fire department is a military unit.
+
+[01:38:25] Art Bell:  
+Okay.
+
+[01:38:25] Roger Leir:  
+And the fire department was also on the scene almost immediately. So, and there was some minor discrepancies between the fire department and the military unit because they, you know, it's like what goes on at LAX where the LAPD is battling with the airport police. So, it's not always in agreement of what they did.
 
 [01:38:52] Art Bell:  
 Sure.
@@ -1904,7 +1934,13 @@ At least some of them, you know, the doctor certainly was one that took their th
 Right.
 
 [02:24:34] Roger Leir:  
-How long was he home before he went into the hospital? Right. Did you get a death certificate? Did you go to the funeral where he was buried, et cetera? All those answers were: I don't know, no, I didn't get anything. I didn't ever get a death certificate. I don't get any compensation from the Brazilian government. I don't get anything from the military. Well, you have children. How do you live? I don't know. So there was another.
+How long was he home before he went into the hospital?
+
+[02:24:37] Art Bell:  
+Right.
+
+[02:24:38] Roger Leir:  
+Did you get a death certificate? Did you go to the funeral where he was buried, et cetera? All those answers were: I don't know, no, I didn't get anything. I didn't ever get a death certificate. I don't get any compensation from the Brazilian government. I don't get anything from the military. Well, you have children. How do you live? I don't know. So there was another.
 
 [02:25:02] Art Bell:  
 You know, I mean, these are such basic questions about the death of your husband that I don't see how there could be non-answers.
@@ -2036,7 +2072,19 @@ All right. First of all, I used to be one of those non-believers, the people who
 Maybe it's that that our that we've done such a good job on ourselves. I mean, what, gee, what greater disinformation organ could there be than the way the press reports all of this? Since what's his name held the balloon up, said this is what it was. We seem to destroy ourselves in a way. Ufology is a self-destructive sort of thing, isn't it, Doctor?
 
 [02:38:34] Roger Leir:  
-It seems to be. And my other comment on that is, how much news do we really get in the U.S. about anything that goes on in Brazil, even the most trivial stuff? Not much. I like cars. I've collected cars for years, and I didn't have any idea that Volkswagens, the old ones, the Beetles, were produced as brand new cars in Brazil up until just a couple of years ago. You know, so how much do we really know about what goes on?
+It seems to be. And my other comment on that is, how much news do we really get in the U.S. about anything that goes on in Brazil, even the most trivial stuff?
+
+[02:38:48] Art Bell:  
+Not much.
+
+[02:38:49] Roger Leir:  
+I like cars. I've collected cars for years, and I didn't have any idea that Volkswagens, the old ones, the Beetles, were produced as brand new cars in Brazil up until just a couple of years ago.
+
+[02:39:05] Art Bell:  
+Mm-hmm.
+
+[02:39:06] Roger Leir:  
+You know, so how much do we really know about what goes on?
 
 [02:39:11] Art Bell:  
 Very, very little. I'm always telling my audience they should be listening to international shortwave. That's one source of news you don't get here, and then of course the internet gives us the luxury now of reading newspapers that come from Moscow and around the world. East of the Rockies, you're on the air with Dr. Roger Leir. Hello.

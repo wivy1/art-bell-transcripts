@@ -1107,10 +1107,13 @@ I don't want to cast any disparagement on anybody, but I have a little bit of a 
 No, it was either a 30-30 or a 30-06, and that whole his whole head was nothing but it just crunched. That all the bones were broken up in the head, and that thing went quite a ways.
 
 [01:12:09] Don Zaidle:  
-There's a lot of real odd things about this that don't make any sense. I'm not saying you're lying. That's not what I'm saying. I'm just saying there's well, there's some really odd twists here.
+There's a lot of real odd things about this that don't make any sense. I'm not saying you're lying. That's not what I'm saying. I'm just saying there's- boy, there's some really odd twists here.
+
+[01:12:20] Caller 2:  
+Uh-huh. I've also-
 
 [01:12:20] Art Bell:  
-Because that implies a reasoning intelligence to backtrack precisely.
+That, that, that- because that implies a reasoning intelligence to backtrack precisely.
 
 [01:12:27] Don Zaidle:  
 Animals.

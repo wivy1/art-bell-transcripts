@@ -1226,7 +1226,13 @@ Yeah, he didn't want to cut the ball valve off. I'm sure, sure. But the problem 
 Mainstream,
 
 [02:20:29] Hal Lindsey:  
-Yeah, I mean that's mainstream. Look at if anyone should understand the Quran, it should have been Muhammad. What did he do? Well, he took he drew the sword, gathered an army, and went out and started spreading Islam with a sword. And that's the heart and center of it. I mean, their goal is to bring the whole world under Islam, which means in submission to Allah. And they feel that is their mission. And so, when you look at the fact there are 1.3 billion Muslims in the world today, and that there are more mosques in England than there are churches. You begin to get the dimension of what we're up against.
+Yeah, I mean that's mainstream. Look at if anyone should understand the Quran, it should have been Muhammad. What did he do? Well, he took he drew the sword, gathered an army, and went out and started spreading Islam with a sword. And that's the heart and center of it. I mean, their goal is to bring the whole world under Islam, which means in submission to Allah.
+
+[02:20:55] Art Bell:  
+That's right.
+
+[02:20:55] Hal Lindsey:  
+And they feel that is their mission. And so, when you look at the fact there are 1.3 billion Muslims in the world today, and that there are more mosques in England than there are churches. You begin to get the dimension of what we're up against.
 
 [02:21:10] Art Bell:  
 So short of our conversion, rather unlikely. They want us dead.

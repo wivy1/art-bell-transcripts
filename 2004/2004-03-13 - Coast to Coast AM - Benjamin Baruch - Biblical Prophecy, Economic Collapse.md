@@ -2303,7 +2303,13 @@ Yes.
 Yeah, you talked earlier about, like you said, you were talking to a person, and then God took over the conversation, like you wanted him to, you know. And it's happened to me twice, and it's so neat because it's just like words coming out. I don't know how it happened to you. That's what I wanted to ask. It's like words coming out of your mouth. Your mouth is opening, and the words are coming out, but they're not your words. Is that how it came to you? That you're telling the person something?
 
 [02:18:33] Benjamin Baruch:  
-I wouldn't describe it like that. Yeah. No, but clearly, it was not my. It was not from me to tell this group the four judgments were coming, and then to grab one of the young men by the shoulder and say, "And it's just like your arm." I mean, that wasn't originating in my mind. Moments later, when confronted with this, I didn't even remember saying it, but in fact, I did. So clearly, it was being directed by, in my opinion, the spirit of God.
+I wouldn't describe it like that.
+
+[02:18:35] Caller 13 (Dan):  
+Yeah.
+
+[02:18:35] Benjamin Baruch:  
+You know, but clearly, it was not my. It was not from me to tell this group the four judgments were coming, and then to grab one of the young men by the shoulder and say, "And it's just like your arm." I mean, that wasn't originating in my mind. Moments later, when confronted with this, I didn't even remember saying it, but in fact, I did. So clearly, it was being directed by, in my opinion, the spirit of God.
 
 [02:19:05] Art Bell:  
 Yeah.

@@ -661,7 +661,13 @@ All right. Let me repeat that. It's J Martin, no space, right?
 No, all small.
 
 [00:47:15] Art Bell:  
-Okay, all small, lowercase J Martin at G T N as in Nora dot net is that correct? All right, I would like to begin to take some calls. My fax machine is going absolutely berserk, but let's take some calls first. Wildcard line, you're on the air with Ann Martin.
+Okay, all small, lowercase J Martin at G T N as in Nora dot net.
+
+[00:47:22] Ann N. Martin:  
+Right.
+
+[00:47:22] Art Bell:  
+Is that correct? All right, I would like to begin to take some calls. My fax machine is going absolutely berserk, but let's take some calls first. Wildcard line, you're on the air with Ann Martin.
 
 [00:47:34] Caller 1 (Ruel):  
 Hi, this is Ruel from Sacramento, California.
@@ -1642,7 +1648,7 @@ No, it isn't. However, I have no problem with the idea of using cat food that co
 Big damn problem with it. I have a gigantic problem with it. If the rendering plants are as described, in other words, if they are taking animals that are diseased, or even even not diseased but but diseased because they don't do Damn it! I don't really want to go over all this again. I really don't know if I can handle it. But I have a big problem with it-a really big problem. And if you look at what's going on right now in Britain, you should have a problem with it too. Essentially, feeding cow products to cows has rendered rendered us a disease that is now attacking human brains. Bit of a species jump there, huh? So instinctually, you should have a problem with it. West of the Rockies, you're on the air. Hello.
 
 [01:50:16] Caller 14 (Don):  
-Yeah, Art.
+Yeah, Art. Art?
 
 [01:50:18] Art Bell:  
 That's me, all right. Yes.
@@ -2606,7 +2612,13 @@ What happened to just taking your pet to the back forty, bury it, put a tombston
 Well, what happened, sir, is a lot of people live in the middle of big cities now, and all there is is concrete. There is no back forty anymore.
 
 [02:38:40] Caller 28:  
-Yeah, that's true. Yeah, but they do have cemeteries for them, don't they?
+Yeah, that's true.
+
+[02:38:41] Art Bell:  
+Yeah.
+
+[02:38:41] Caller 28:  
+But they do have cemeteries for them, don't they?
 
 [02:38:42] Art Bell:  
 They do, but a lot of people can't afford it. A lot of people are just confident that when they go to their vet and their animal is put down for some reason of mercy, that that animal is then cremated or taken care of in some way like that, and they go away usually with tears in their eyes, not thinking about it. I've done it.
@@ -3053,10 +3065,16 @@ But when they did an autopsy and gave part of the ground-up brains of these huma
 I certainly wouldn't be surprised.
 
 [03:06:34] Caller 35 (Scott):  
-Yeah, but also with regard to heart transplants, I have a good friend who's a doctor in California, and without identifying him, he said that he was the one who introduced you to Linda Moulton Howe.
+Yeah, but also with regard to heart transplants, I have a good friend who's a doctor in California, and without identifying him, he said that he was the one who introduced you to Linda Moulton Howe. I don't know.
 
 [03:06:48] Art Bell:  
-I don't know. Well, I don't know about that.
+Well, I—
+
+[03:06:51] Caller 35 (Scott):  
+I'm not—
+
+[03:06:51] Art Bell:  
+Don't know about that.
 
 [03:06:53] Caller 35 (Scott):  
 Well, that doesn't matter. He, we have a mutual friend who came of the need for a heart transplant.

@@ -1128,10 +1128,10 @@ Sometimes when we're doing experiments, we put a sample on top of another sample
 Yes,
 
 [00:54:46] John Hutchison:  
-And in this particular case, this sample just floated into the material, and froze there. So what we did? Yep,
+And in this particular case, this sample just floated into the material, and froze there. So what we did-
 
 [00:54:54] Art Bell:  
-It became part of it.
+Yeah, but it became part of it.
 
 [00:54:55] John Hutchison:  
 Became part of it, yes. And then what we do is machine it down to try and see what is in there.

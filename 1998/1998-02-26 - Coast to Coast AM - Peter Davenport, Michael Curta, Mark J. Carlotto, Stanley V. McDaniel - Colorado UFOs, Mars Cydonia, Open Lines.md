@@ -14,7 +14,13 @@ Thank you, Art, and as always, it's a privilege to be here. I'm delighted to be 
 Let's be sure he's there. Michael, are you there?
 
 [00:05:02] Michael Curta:  
-I sure am, Art. Good evening, and thanks for having me, also.
+I sure am, Art.
+
+[00:05:03] Art Bell:  
+All right.
+
+[00:05:04] Michael Curta:  
+Good evening, and thanks for having me, also.
 
 [00:05:05] Art Bell:  
 Yes, sir. Just wanted to be sure you were there. Go ahead, Peter.
@@ -638,7 +644,7 @@ Tricks of shadow and lighting,
 All of that, and then ignoring the work of people like Dr. Carlotto, who showed conclusively that it was not a trick of light and shadow. All of that,
 
 [01:02:16] Art Bell:  
-And then repeatedly, Professor, NASA would make statements suggesting they were disinterested and would not image Cydonia. You remember those days,
+And then repeatedly, Professor, NASA would make statements suggesting they were disinterested and would not image Cydonia. You remember those days, I'm sure.
 
 [01:02:28] Stanley V. McDaniel:  
 Sure. The whole mess of strange behavior. Now, a couple of things have happened since then that have led me to another possible answer to that. And I thought, if you don't mind, I would lay that out.
@@ -1643,7 +1649,7 @@ Doctor Zahi Hawass would say you're crazy as a loon.
 Yeah, he would. But it's there for a fact, and it's rather unique how they it's how that's you know these extra large ships that they're seeing these there's things that's on there that they use anti gravity devices but it's something that they use energy from the earth if you can understand you know what I'm talking about there
 
 [02:15:33] Art Bell:  
-Well, I do. There are many people, thank you, who feel that the pyramids are a source of energy or a focusing of energy. Now, here's an interesting fact. "Hi, Art. These ships that are being spotted around the western U.S." Now, he says ships. Right, they're fireballs. Well, whatever they are. "Around the western U.S. are the reconnaissance ships attached to the invasion force now being positioned about the planet. Their functions are to disable communications and cause confusion about what is taking place. Personally, I think they seem to be accomplishing their goals. Would you not agree?" Well, not necessarily. One thing that I think we would notice would be an invasion force circling the planet. But who am I? West of the Rockies, you're on the air. Hello.
+Well, I do. There are many people, thank you, who feel that the pyramids are a source of energy or a focusing of energy. Now, here is an interesting fax. "Hi, Art. These ships that are being spotted around the western U.S." Now, he says ships. Right, they're fireballs. Well, whatever they are. "Around the western U.S. are the reconnaissance ships attached to the invasion force now being positioned about the planet. Their functions are to disable communications and cause confusion about what is taking place. Personally, I think they seem to be accomplishing their goals. Would you not agree?" Well, not necessarily. One thing that I think we would notice would be an invasion force circling the planet. But who am I? West of the Rockies, you're on the air. Hello.
 
 [02:16:30] Caller 11 (Pete):  
 Well, good evening, Mister Bell. This is Pete in Portland.

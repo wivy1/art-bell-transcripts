@@ -578,7 +578,13 @@ Yeah, this person sitting behind me is Jill Tarter. And for anyone who saw the m
 Maybe ten times, fifteen times.
 
 [00:44:35] Seth Shostak:  
-Well, ten times. They should give you a bulk discount for that, Art. Yeah. But Jill is very much the person that the second character Ellie Arroway is based upon. In fact, she's showing her shirt. She's wearing a Contact shirt tonight. So when you see Jodie playing the young radio astronomer who wants to make contact with our cosmic brethren,
+Well, ten times. They should give you a bulk discount for that, Art.
+
+[00:44:39] Art Bell:  
+Yeah.
+
+[00:44:40] Seth Shostak:  
+But Jill is very much the person that the Sagan character Ellie Arroway is based upon. In fact, she's showing her shirt. She's wearing a Contact shirt tonight. So when you see Jodie playing the young radio astronomer who wants to make contact with our cosmic brethren,
 
 [00:44:57] Art Bell:  
 There she is, huh?
@@ -1379,7 +1385,13 @@ Yeah, when you really want a big Hollywood searchlight. So you know it depends a
 But there is that political consideration, and really, when you think about it, it is a diplomatic act, isn't it?
 
 [01:34:26] Seth Shostak:  
-Well, I guess you could make that argument. I should mention the other reason that this isn't done very often, and it's much more pragmatic. In fact, there are two other reasons. One is, you know, in addition to this possible, you know, diplomatic problem. Yes. The second thing is that I don't know how many civilizations there are in the galaxy. Obviously, nobody knows. But if there are say, 10,000 of them,
+Well, I guess you could make that argument. I should mention the other reason that this isn't done very often, and it's much more pragmatic. In fact, there are two other reasons. One is, you know, in addition to this possible, you know, diplomatic problem.
+
+[01:34:42] Art Bell:  
+Yes.
+
+[01:34:43] Seth Shostak:  
+The second thing is that I don't know how many civilizations there are in the galaxy. Obviously, nobody knows. But if there are say, 10,000 of them,
 
 [01:34:50] Art Bell:  
 Right.
@@ -2164,7 +2176,13 @@ Did I get the question right?
 Absolutely. Yes.
 
 [02:23:51] Seth Shostak:  
-Okay. Well, as you know, I don't think they are here. It would be great if they were, from my point of view, because after all, it would make the whole job a lot simpler. I mean, this is a pretty tough experiment here, and it's you know it's a difficult thing to do. And if we thought that maybe the extraterrestrials were nearby, buzzing the countryside, that would in many ways be a much easier experiment. And you just build a lot of radars. Sure. In fact, those radars kind of already exist, and you look for them that way, or just look at satellite data and you know sort of look down on them. So, you know, as you know, my take on this is that I don't find that evidence compelling enough. I mean, nobody really does walk into our offices with the bumper from a UFO. That would certainly get my attention, but it hasn't happened so far.
+Okay. Well, as you know, I don't think they are here. It would be great if they were, from my point of view, because after all, it would make the whole job a lot simpler. I mean, this is a pretty tough experiment here, and it's you know it's a difficult thing to do. And if we thought that maybe the extraterrestrials were nearby, buzzing the countryside, that would in many ways be a much easier experiment. And you just build a lot of radars.
+
+[02:24:18] Art Bell:  
+Sure.
+
+[02:24:18] Seth Shostak:  
+In fact, those radars kind of already exist, and you look for them that way, or just look at satellite data and you know sort of look down on them. So, you know, as you know, my take on this is that I don't find that evidence compelling enough. I mean, nobody really does walk into our offices with the bumper from a UFO. That would certainly get my attention, but it hasn't happened so far.
 
 [02:24:45] Art Bell:  
 You're right in that it has not happened so far. But couldn't you do the math on it and probably come up with some sort of number that would say it's as possible as our getting a signal from 100 light years away, or other numbers on your side?
@@ -2914,7 +2932,7 @@ Yes.
 Hang your head low.
 
 [03:17:27] Caller 10:  
-I do.
+I do sometimes.
 
 [03:17:28] Art Bell:  
 I can't believe it. I know. All right. All right. Yeah. Yeah. I think that's a very good point, Seth. He makes that, like much of what NASA has done, the results may not be exactly those sought after or intended as the mission statement, but you get a lot of interesting sort of sidebar benefits that sometimes do really interesting things in society and help out. You learn things.

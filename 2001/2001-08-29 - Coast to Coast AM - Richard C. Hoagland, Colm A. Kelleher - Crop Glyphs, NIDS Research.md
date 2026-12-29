@@ -318,7 +318,13 @@ Yeah, that's right. It was... Maybe it's just the East Coast media kind of thing
 And if that had happened over Las Vegas or Tucson or Phoenix, would it have had that kind of play?
 
 [00:35:40] Colm Kelleher:  
-Well, the Phoenix 1997 lights were... There were quite a few parallels with the New Jersey sighting that we've been investigating, the New Jersey sighting that happened on July 15th, and we see quite a few parallels between the Phoenix lights and this particular set.
+Well, the Phoenix 1997 lights were... There was quite a few parallels with the New Jersey sighting that we-
+
+[00:35:50] Art Bell:  
+That's true, there were.
+
+[00:35:51] Colm Kelleher:  
+We've been investigating, the New Jersey sighting that happened on July 15th, and we see quite a few parallels between the Phoenix lights and this particular set.
 
 [00:36:03] Art Bell:  
 Now, do you mean actual physical parallels or media coverage parallels, or both?
@@ -924,7 +930,7 @@ Hello, Mr. Bell. How are you?
 I'm fine, sir.
 
 [01:33:33] Caller 6 (Steve):  
-Hi, Mr. Kelleher. Yourself. This is Steve out of Tennessee near the hospital plant down here, the one that you talked about a while back, Mr. Bell.
+Hi, Mr. Kelleher. Yourself. This is Steve out of Tennessee near the Hartsville plant down here, the one that you talked about a while back, Mr. Bell.
 
 [01:33:44] Art Bell:  
 Yes, sir.

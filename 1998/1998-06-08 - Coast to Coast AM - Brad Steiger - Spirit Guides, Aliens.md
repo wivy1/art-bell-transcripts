@@ -527,7 +527,19 @@ Right.
 I wanted to establish proof. I wanted to prove what they were talking about from the pulpit, and I felt at that time I could not be satisfied with simply preaching these truths. I had to prove and demonstrate.
 
 [00:51:47] Art Bell:  
-Yeah, it's still it still hasn't changed, has it? In other words, you still today could not accept that and move in that path because you still haven't proven it.
+Yeah, it's still-
+
+[00:51:48] Brad Steiger:  
+Well-
+
+[00:51:48] Art Bell:  
+It still hasn't changed, has it? In other words-
+
+[00:51:51] Brad Steiger:  
+No!
+
+[00:51:51] Art Bell:  
+You still today could not accept that and move in that path because you still haven't proven it. Or have you?
 
 [00:51:58] Brad Steiger:  
 No, no. And I've realized I've given that up. I have resigned as caretaker of the universe. I realize now that all I can do, to the best of my ability, Art, is to present what excites me, present what interests me in the form of books and the forms of radio shows like this, where we're reaching people. That's all I can do. I cannot prove it to anyone. They have to have that subjective, personal experience, and I can't make that happen for people. I can only present it so that vicariously, maybe people will absorb it, or vicariously they will have it become part of their lives, or they will be inspired, or stimulated, or provoked into seeking the spiritual truth for themselves.
@@ -653,7 +665,13 @@ But the average.
 Who will bring the average up?
 
 [01:08:27] Art Bell:  
-Yeah. You wrote another called Voices from Beyond. Do they prove survival? Mm-hmm. Do they?
+Yeah. You wrote another called Voices from Beyond. Do they prove survival?
+
+[01:08:31] Brad Steiger:  
+Mm-hmm.
+
+[01:08:32] Art Bell:  
+Do they?
 
 [01:08:33] Brad Steiger:  
 Well, I think so. I think so.

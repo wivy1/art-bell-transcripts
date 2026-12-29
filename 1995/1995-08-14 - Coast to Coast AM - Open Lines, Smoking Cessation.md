@@ -1972,7 +1972,13 @@ Hey, good morning, Art.
 And to you.
 
 [01:48:27] Caller 28:  
-I'd just like to start by saying I'm a great supporter of your show. I love what you're doing with the radio, and I think you have the greatest job on the planet Earth.
+I'd just like to start by saying I'm a great supporter of your show.
+
+[01:48:31] Art Bell:  
+Thank you.
+
+[01:48:31] Caller 28:  
+I love what you're doing with the radio, and I think you have the greatest job on the planet Earth.
 
 [01:48:34] Art Bell:  
 I do too.

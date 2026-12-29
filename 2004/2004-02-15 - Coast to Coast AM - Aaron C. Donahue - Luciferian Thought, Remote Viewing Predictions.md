@@ -1066,6 +1066,9 @@ Yes.
 [01:22:53] Aaron C. Donahue:  
 And so this is just an alternative way of permanence. Instead of we don't have time to convert to a silicon-based unit. What we do is we use computers to transfer consciousness into an alternate reality. You know what's most you know what is most bizarre about this?
 
+[01:23:10] Art Bell:  
+Hmm?
+
 [01:23:10] Aaron C. Donahue:  
 To conserve energy, and all of nature does it. We develop a third sex. No kidding. All of the beings. Why? Don't
 

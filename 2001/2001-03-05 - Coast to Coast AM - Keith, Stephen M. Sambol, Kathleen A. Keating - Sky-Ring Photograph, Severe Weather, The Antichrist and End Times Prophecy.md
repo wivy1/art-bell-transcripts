@@ -1127,10 +1127,16 @@ Right.
 Now, I ask myself whether there really is an evil, an honest to goodness external evil force, as we think of the devil or Lucifer or I don't know whatever name you want to attach to it, a real external evil force. You believe there is, don't you?
 
 [01:02:18] Kathleen A. Keating:  
-Absolutely, I have experienced it, and I know it's there. I know it's real. I know people who've had it up close and personal. Father Martin certainly had it.
+Absolutely, I have experienced it, and I know it's there. I know it's real. I know people who, well, they've had it up close and personal. Father Martin certainly had it.
 
 [01:02:29] Art Bell:  
-Yes, Father Martin saw it. Oh yeah. Father Martin did exorcisms and dealt directly with it. And there was one instance in your life when you too dealt directly with it, wasn't there?
+Yes, Father Martin saw it.
+
+[01:02:31] Kathleen A. Keating:  
+Oh yeah.
+
+[01:02:31] Art Bell:  
+Father Martin did exorcisms and dealt directly with it. And there was one instance in your life when you too dealt directly with it, wasn't there?
 
 [01:02:39] Kathleen A. Keating:  
 There was when the Antichrist came to visit.
@@ -3041,10 +3047,16 @@ Yeah, and there was intervention with us.
 But that intervention may have been from other creations. Why is that? Why is that not outside the realm?
 
 [02:39:39] Kathleen A. Keating:  
-Well, I think that we're going to see that's an improbability. I think we're going to have it browbeaten that maybe the ETs, you know, did intervene, and we're going to hear a lot about it. But the people that have really studied the ETs, that have had up close and personal contact with them, have a whole different opinion of them, Art. Not all of them get enlightenment or they channel through and hear about these great and glorious plans that they have for man and how they-
+Well, I think that we're going to see that's an improbability. I think we're going to have it browbeaten that maybe the ETs, you know, did intervene, and we're going to hear a lot about it. But the people that have really studied the ETs, that have had up close and personal contact with them, have a whole different opinion of them, Art. Not all of them get enlightenment or they channel through and hear about these great and glorious plans that they have for man and how they help us out.
 
 [02:40:04] Art Bell:  
-Oh, I know, I know, I know.
+Oh, I know.
+
+[02:40:05] Kathleen A. Keating:  
+You know?
+
+[02:40:05] Art Bell:  
+I know, I know.
 
 [02:40:06] Kathleen A. Keating:  
 We're talking some serious-

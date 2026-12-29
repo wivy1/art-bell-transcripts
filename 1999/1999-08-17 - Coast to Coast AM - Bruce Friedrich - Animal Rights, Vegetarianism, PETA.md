@@ -104,11 +104,17 @@ Boy, you're really good.
 [00:25:32] Caller 1:  
 Michael Corby on keyboards and the drummer went on to play with Rod Stewart.
 
-[00:25:37] Art Bell:  
-You're really good.
+[00:25:38] Art Bell:  
+You're really-
 
 [00:25:39] Caller 1:  
-Tony Brock. Thank you!
+Tony Brock.
+
+[00:25:39] Art Bell:  
+You're really good.
+
+[00:25:40] Caller 1:  
+Thank you!
 
 [00:25:40] Art Bell:  
 You should be on a quiz program.
@@ -1831,10 +1837,10 @@ Well, I grew up in Minnesota
 It's delicious!
 
 [01:48:47] Bruce Friedrich:  
-Eating fish, and I also grew up fishing for 12 years, land of ten thousand lakes. And I can tell you, they don't require any training to go out there and toss a hook into the water. And when you oftentimes, you know, especially kids, you end up ripping. Sometimes the fish will swallow the hook, bleed to death internally. If you throw the fish back, oftentimes you rip the fish's entire face right off.
+Eating fish, and I also grew up fishing for 12 years, land of ten thousand lakes. And I can tell you, they don't require any training to go out there and toss a hook into the water. And when you oftentimes, you know, especially kids, you end up ripping. Sometimes the fish will swallow the hook, bleed to death internally. If you throw the fish back, oftentimes you rip the fish's entire face right off his or her-
 
 [01:49:09] Art Bell:  
-Oh, yeah, that's not good. Nobody's in favor of that.
+Well, yeah, that's not good. Nobody's in favor of that, ripping their face off.
 
 [01:49:12] Bruce Friedrich:  
 Well, certainly nobody's in favor of it, but it's going to happen if you're fishing.
@@ -1957,7 +1963,7 @@ Which I think is reprehensible, and people shouldn't buy it.
 But maybe, Bruce, they're saying that in the world of slaughterhouses, which is not a good world, you know, I'm sure it's not a good world, that they're doing better than the average. Maybe that's what they're saying. Maybe they're saying we're not perfect and nobody's perfect, but we're doing better than the others.
 
 [01:58:59] Bruce Friedrich:  
-Well, they certainly haven't shown that they're doing better than the others, and in our negotiations, which have been going on for a couple of years, we have said. Now, their animal welfare consultant is a wonderful woman, Dr. Temple Grandin at Colorado State University. And we asked, we said, okay, so people violate Dr. Grandin's audits and they're announced audits. What do you do? McDonald's does nothing. We said to Dr. Grandin, what would be a really great way to approach 100% stunning effectiveness? And she said, well, if they hired a second person to be a stunner on the line. And remember, this has this job occupation, slaughterhouse worker, has nine times the rate of injury of coal miners in Appalachia. So if you care about human beings, it's another good reason not to be eating animal products. But we said, so what could they do? And she said they could hire second stunner, and we said, well, if McDonald's were to whisper to their suppliers that they should hire a second stunner, what would happen? And Dr. Grandin said they'd all, you know, they'd all hire a second stunner. And we said to McDonald's, "You going to do it?" And they said, "No." McDonald's cares not one whit about animal welfare. They care about public relations. They care about lying to consumers.
+Well, they certainly haven't shown that they're doing better than the others, and in our negotiations, which have been going on for a couple of years, we have said. Now, their animal welfare consultant is a wonderful woman, Dr. Temple Grandin at Colorado State University. And we asked, we said, okay, so people violate Dr. Grandin's audits and they're announced audits. What do you do? McDonald's does nothing. We said to Dr. Grandin, what would be a really great way to approach 100% stunning effectiveness? And she said, well, if they hired a second person to be a stunner on the line. And remember, this has this job occupation, slaughterhouse worker, has nine times the rate of injury of coal miners in Appalachia. So if you care about human beings, it's another good reason not to be eating animal products. But we said, so what could they do? And she said they could hire second stunner, and we said, well, if McDonald's were to whisper to their suppliers that they should hire a second stunner, what would happen? And Dr. Grandin said they'd all, you know, they'd all hire a second stunner. And we said to McDonald's, "You going to do it?" And they said, "No." McDonald's cares not one whit about animal welfare. They care about public relations. They care about lying to consumers, and people should boycott.
 
 [02:00:09] Art Bell:  
 Well, this is not exactly fair to McDonald's, and McDonald's ought to have a spokesperson here to defend themselves for this. I mean, you're definitely attacking them, so-
@@ -2758,7 +2764,7 @@ And that also required a low-fat vegetarian diet. And the caller's right. You ca
 Well, why then are so many vegetarians look emaciated? Why do so many vegetarians look sick?
 
 [02:41:13] Bruce Friedrich:  
-Anytime you feel like dropping by our offices, Art, I truly encourage you to do it. I think you know.
+Anytime you feel like dropping by our offices, Art, I truly encourage you to do it. I think, you know, considering-
 
 [02:41:18] Art Bell:  
 But how can I believe it? Because here I've got a story saying half of the vegetarians lie and they eat meat.
@@ -3058,7 +3064,7 @@ In that regard, I agree with you know Bruce completely, but I think that there's
 Yeah, I couldn't agree more. I mean, that's just it's a no-brainer to me. I agree with Bruce that that aspect should definitely be emphasized. That we should try and change the laws and make things better for the animals. We shouldn't be cruel. We should take every step we can to be humane, but take away my hamburger, and you'll have to pry it out of my cold, dead hands.
 
 [02:55:06] Bruce Friedrich:  
-Well, David raises, I think, a couple of very interesting points, and I'm going to start with the second one and encourage people: if you're going to absolutely eat meat, please, you know, have a bit of integrity about it. Visit the farm where the animals are raised, and visit the slaughterhouse. And if you can't do that, if you can't visit the farm, if you can't visit the slaughterhouse, I think you should be very circumspect about where these animals are coming from. Because I've been to about a dozen of these so-called free-range places, and the animals aren't treated any better because there aren't any government regulations about what free-range means. So that's one thing. And free-range animals end up generally in the exact same slaughterhouses as their non-free-range counterparts. 10 to 20% of them are skinned alive and dismembered while they're still fully conscious. It's an awful reality. And people who want more information on that, there's a book called Slaughterhouse that I can't recommend more highly.
+Well, David raises, I think, a couple of very interesting points, and I'm going to start with the second one and encourage people: if you're going to absolutely eat meat, please, you know, have a bit of integrity about it. Visit the farm where the animals are raised, and visit the slaughterhouse. And if you can't do that, if you can't visit the farm, if you can't visit the slaughterhouse, I think you should be very circumspect about where these animals are coming from. Because I've been to about a dozen of these so-called free-range places, and the animals aren't treated any better because there aren't any government regulations about what free-range means. So that's one thing. And free-range animals end up generally in the exact same slaughterhouses as their non-free-range counterparts. 10 to 20% of them are skinned alive and dismembered while they're still fully conscious. It's an awful reality. And people who want more information on that, there's a book called Slaughterhouse that I can't recommend more highly. We do link to it.
 
 [02:55:57] Art Bell:  
 Which probably will just absolutely terrorize you, I'm sure.

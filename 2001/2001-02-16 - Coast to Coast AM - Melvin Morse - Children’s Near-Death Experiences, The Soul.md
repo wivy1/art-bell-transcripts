@@ -614,10 +614,10 @@ Telepathy,
 Right? Viewing. I'm with you. I'm with you all the way. So we all, I think, agree that exists. At least the three of us and a lot of the audience. So is it unreasonable, Doctor, that people exposed to extremely strong electromagnetic fields would have an effect on that? That would have an effect on that part of the brain, or could?
 
 [00:46:34] Melvin Morse:  
-Well, I don't know that the MRI scanner is an extremely strong electromagnetic field.
+Well, I don't know that the MRI scanner is an extremely strong electromagnetic field, Art.
 
 [00:46:39] Art Bell:  
-Yes, it is.
+Oh, yes, it is.
 
 [00:46:40] Melvin Morse:  
 Yeah, you know, I know it's a giant magnet.
@@ -1760,10 +1760,10 @@ Yeah.
 No way.
 
 [01:59:35] Melvin Morse:  
-I don't know. That's something I would have to review. You know, I'm not saying I'm skeptical. Well, I am pretty skeptical of it. You know, what kind of scales they have, how accurate they were.
+I don't know. That's something I would have to review. You know, I'm not saying I'm skeptical. Well, I am pretty skeptical of it. But you know, you wonder what kind of scales they have, how accurate they were.
 
-[01:59:45] Art Bell:  
-They were good scales. It's all described in the study, of course. Otherwise, it wouldn't be legit. Now, one other thing, they tested all kinds of dogs and cats, and here's something I really disagree with: noted no loss of weight whatsoever when they passed, none. Only in humans.
+[01:59:43] Art Bell:  
+Well, fine, be skeptical, but it's real. They were good scales. It's all described in the study, of course. Otherwise, it wouldn't be legit. Now, one other thing, they tested all kinds of dogs and cats, and here's something I really disagree with: noted no loss of weight whatsoever when they passed, none. Only in humans.
 
 [02:00:08] Melvin Morse:  
 Yeah, huh? Well, as a dog lover, it's hard to believe that dogs.

@@ -47,7 +47,13 @@ Well, bud, we're sure they're here. Somebody's here.
 Yeah, it was.
 
 [00:26:25] Art Bell:  
-They're watching us. They're doing something. I wish I understood their motives. I wish I understood what they want from us. Why they're watching us. What? Yeah. Will come of it.
+They're watching us. They're doing something. I wish I understood their motives. I wish I understood what they want from us. Why they're watching us. What-
+
+[00:26:33] Caller 1:  
+Yeah.
+
+[00:26:34] Art Bell:  
+will come of it.
 
 [00:26:35] Caller 1:  
 All right. It was just.
@@ -296,7 +302,13 @@ And there's a gentleman that used to be on. His name was Ron Knight, and it was 
 Yes.
 
 [00:36:56] Caller 6:  
-And they were talking about UFOs one night. I believe it goes back to 1975. So possibly one of your producers can get the audio tape. Gentleman called in saying that he was looking at three UFOs over the lake in the back of his house. Yes. As he's describing these UFOs, they started to change. They were changing formation. Anyway, all the power went out in the radio station, and all the phone lines went down. Only in the radio station, the radio station. The radio station was a small building above a pharmacy. The pharmacy still had power. The alarm never went off in the pharmacy because it was hooked into the phone line. It's quite a fascinating story. I can't remember all the details, but I did want to bring this to your attention.
+And they were talking about UFOs one night. I believe it goes back to 1975. So possibly one of your producers can get the audio tape. Gentleman called in saying that he was looking at three UFOs over the lake in the back of his house.
+
+[00:37:11] Art Bell:  
+Yes.
+
+[00:37:11] Caller 6:  
+As he's describing these UFOs, they started to change. They were changing formation. Anyway, all the power went out in the radio station, and all the phone lines went down. Only in the radio station, the radio station. The radio station was a small building above a pharmacy. The pharmacy still had power. The alarm never went off in the pharmacy because it was hooked into the phone line. It's quite a fascinating story. I can't remember all the details, but I did want to bring this to your attention.
 
 [00:37:45] Art Bell:  
 Well, that's quite all right. I appreciate the story. As you know, we have a collection of many extremely credible stories.
@@ -1165,7 +1177,13 @@ We are overdue for a pandemic of the flu, and I don't think there's anybody who 
 Why do the scientists seem so damn convinced that this is the one? I mean, there are so many stories about it saying we're just you know a hair's breadth away from it, and why are they so convinced in this particular case? Do you have any idea?
 
 [01:32:24] Tess Gerritsen:  
-Well, it's because it's already killed people. You know, I mean, and we already part of the problem, of course, is that you know the where its cradle is in Asia. Yes. Because there's so much contact between people and birds.
+Well, it's because it's already killed people. You know, I mean, and we already part of the problem, of course, is that you know the where its cradle is in Asia.
+
+[01:32:33] Art Bell:  
+Yes.
+
+[01:32:33] Tess Gerritsen:  
+It's because there's so much contact between people and birds.
 
 [01:32:36] Art Bell:  
 Yes.
@@ -1861,7 +1879,13 @@ That's a hell of a question.
 You have to remember that you are in control of your own life. That this is not something that's beyond your control, and that you don't have to do anything bad if you don't want to. So clearly, you're concerned about this. I mean, you've come from a family that has had problems, and I'm not sure what you're talking. I mean, which I do torture animals. You set fires. I mean, this is the kind of thing that people have always considered to be dangerous signals.
 
 [02:14:32] Caller 9 (Steve):  
-Well, I did like setting fires. I never had any animals. Fires were always fun, blowing up things. That was always a good time. Wow! But I outgrew that. I don't. I don't know.
+Well, I did like setting fires. I never had any animals. Fires were always fun, blowing up things. That was always a good time.
+
+[02:14:39] Art Bell:  
+Wow!
+
+[02:14:39] Caller 9 (Steve):  
+But I outgrew that. I don't. I don't know.
 
 [02:14:42] Tess Gerritsen:  
 You know that's that. And again, I have. You should also know that boys in general are fascinated by stuff like that, by blowing up things and firecrackers. And fire has always been fascinating to a lot of people. So it doesn't necessarily mean that you carry the genetic propensity to kill somebody.

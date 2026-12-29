@@ -1435,7 +1435,7 @@ Right, just shoving it in his jacket pocket.
 He walks right out the door, and the guard stops him like he's going to arrest him, and says, "Sir, you forgot your receipt." Well, the guy had a chip implanted, and it read it, charted, debited the card, and he just he didn't have to go to any checkout because there wasn't any checkout.
 
 [01:57:22] Ronald Klatz:  
-That's right. As a matter of fact, that chip actually exists. It's called the Digital Angel, and that was just
+That's right. As a matter of fact, that chip actually exists. It's called the Digital Angel, and that was just sold to a-
 
 [01:57:29] Art Bell:  
 Oh my god! Did they really call it that?
@@ -1444,13 +1444,25 @@ Oh my god! Did they really call it that?
 That's exactly what they call it, and I'm trying to find the reference for it in front of me somewhere.
 
 [01:57:37] Art Bell:  
-That was more like a digital devil.
+Digital Angel.
 
-[01:57:39] Ronald Klatz:  
-There you are.
+[01:57:38] Vernon A. Howard:  
+Sounds more like a digital devil.
 
 [01:57:40] Art Bell:  
-It very well may be. That's kind of scary, frankly. Why would somebody with that sort of technology name it something they know would inflame the group that we all know we're talking about here, the digital angel?
+There you are, Doctor.
+
+[01:57:40] Ronald Klatz:  
+It very well may be.
+
+[01:57:42] Art Bell:  
+Oh, God.
+
+[01:57:43] Ronald Klatz:  
+That's kind of scary, frankly, and-
+
+[01:57:45] Art Bell:  
+Why would somebody with that sort of technology name it something they know would inflame the group that we all know we're talking about here, the digital angel?
 
 [01:57:57] Ronald Klatz:  
 Well, maybe it's kind of like those government programs that are kind of like doublespeak. You know, like the government program for freedom of the media that are in fact, you know, programs that remove your First Amendment rights.

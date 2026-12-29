@@ -332,10 +332,10 @@ And so, based on, I guess, their prejudice, pre-prejudice, they write either a r
 Yeah, who are professionals and whose opinion. I mean, I value everyone's opinion. Don't misunderstand me, folks. But I mean, these, you know, I guess, what is it they say? A jury of your peers, or you know, or professionals and so forth. The people who, like I say, will give it to you straight because they're professionals in the field and they've just been you know so positive about the book and they've read it in galleys. They don't have the book.
 
 [00:49:03] Art Bell:  
-That's right. But you know automatically when a review begins with something like the raving lunatic of late night airwaves has written another, you know you're in trouble, and you're not likely to get any sort of review. Just no.
+That's right. But you know automatically when a review begins with something like the raving lunatic of late night airwaves has written another, you know you're in trouble right away, and you're not likely to get any sort of review. Just-
 
 [00:49:20] Brad Steiger:  
-Well, I haven't checked it lately. And just one I'd like to comment about because I hope people don't misunderstand. Well, not implies - it speaks with great authority that the book is about Heaven's Gate.
+No, well, I haven't checked it lately. And just one I'd like to comment about because I hope people don't misunderstand. Well, not implies - it speaks with great authority that the book is about Heaven's Gate.
 
 [00:49:35] Art Bell:  
 Yeah, I know, I know.
@@ -1200,10 +1200,10 @@ Respectfully.
 Let me move us to one other area for a specific reason. In The Source,
 
 [01:49:42] Brad Steiger:  
-Don't want anything else to fall in.
+Because you don't want anything else to fall in here.
 
 [01:49:45] Art Bell:  
-Well, that's one good reason. That's right. I, you know, I just I don't handle these things well, Brad. I really don't. You handle them much. You've been in situations that you have described on this program. Encounters with entities.
+Well, that's one good reason. Yeah, that's right. I, you know, I just I don't handle these things well, Brad. I really don't. You handle them much. You've been in situations that you have described on this program. Encounters with entities.
 
 [01:49:58] Brad Steiger:  
 Right.
@@ -1595,8 +1595,11 @@ To me, heaven is a dimension that's all around us, ever present, ever near, and 
 [02:25:29] Art Bell:  
 To me, heaven is very much as you describe. I think that the movie "What Dreams May Come" may say it quite well. For me, I think that we are our own judges in the end, and I think we end up where we put ourselves. That's best I can do, caller. Anything else?
 
-[02:25:51] Caller 1:  
-I have the same philosophy, Art. Yes. Okay. And something you said earlier-you were quoting comments by young people about the year 2000 problem.
+[02:25:52] Brad Steiger:  
+I have the same philosophy, Art.
+
+[02:25:54] Caller 1:  
+Yes. Okay. And something you said earlier-you were quoting comments by young people about the year 2000 problem.
 
 [02:26:01] Art Bell:  
 Yeah, I've got them right here, by the way.

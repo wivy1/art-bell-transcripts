@@ -3070,7 +3070,7 @@ I think an hour number two I was kind of coming up against. Okay, well I
 Missed that.
 
 [03:11:47] Charles Ostman:  
-Okay, well again I'm kind of fading late, so I can't go through the details of it all. But the point is that yes, there will be, in my opinion, a layer of chaos. We're going to be transitioning away from these orthogonal, hard acid-based, geography-defying, autonomous nation-state-based economy systems, and going to a completely different realm, but that transitional layer, and it may be going to be chaos. It'll be chaos, and it'll be a lot of fallout. It'll be a lot of restructuring. That I already accept that to be the case, and I know that this coincides with just interestingly enough with the same timeline that all these other prophecy folks are talking about with the orthogonal countries. Who knows what these things are going to?
+Okay, well again I'm kind of fading late, so I can't go through the details of it all. But the point is that yes, there will be, in my opinion, a layer of chaos. We're going to be transitioning away from these orthogonal, hard asset-based, geographically defined, autonomous nation-state-based economy systems, and going to a completely different realm, but that transitional layer, and it may be going to be chaos. It'll be chaos, and it'll be a lot of fallout. It'll be a lot of restructuring. That I already accept that to be the case, and I know that this coincides with just interestingly enough with the same timeline that all these other prophecy folks are talking about with the orthogonal countries. Who knows what these things are going to?
 
 [03:12:29] Art Bell:  
 Just a big coincidence,

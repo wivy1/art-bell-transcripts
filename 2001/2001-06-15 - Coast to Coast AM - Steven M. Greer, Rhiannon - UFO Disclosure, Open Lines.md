@@ -1493,10 +1493,16 @@ Okay. What's your bottom line?
 Well, just that 90% of what America sees, are government-based UFOs.
 
 [02:11:39] Art Bell:  
-All right, but see that leaves 10%, and it's the 10% you've got to deal with. If 90, and you know what, I don't have a hard time believing that 90% of what we see probably comes from our own experimental programs. But that leaves 10%. And that also begs the question of what kind of technology and where did the technology come from that the 90% are using? Wildcard line, you're on the air. Hello. Hello.
+All right, but see that leaves 10%, and it's the 10% you've got to deal with. If 90, and you know what, I don't have a hard time believing that 90% of what we see probably comes from our own experimental programs. But that leaves 10%. And that also begs the question of what kind of technology and where did the technology come from that the 90% are using? Wildcard line, you're on the air. Hello.
+
+[02:12:11] Caller 14 (Tom):  
+Hello.
+
+[02:12:12] Art Bell:  
+Hello.
 
 [02:12:12] Caller 14 (Tom):  
-Hello. Yes, Tom from Pennsylvania.
+Yes, Tom from Pennsylvania.
 
 [02:12:14] Art Bell:  
 Hello, Tom.
@@ -2033,10 +2039,10 @@ Oh, that's a while back, all right.
 Yeah, and I was telling you about my wife who worked in NORAD.
 
 [02:38:00] Art Bell:  
-See if I remember something about that. Yes. Oh,
+See if I remem- I remember something about that. Yes. Oh, yes.
 
-[02:38:03] Caller 20 (Lamont):  
-Yes. Yes.
+[02:38:05] Caller 20 (Lamont):  
+Yes.
 
 [02:38:05] Art Bell:  
 Yes, I do remember.
@@ -2045,7 +2051,7 @@ Yes, I do remember.
 Well, unfortunately, I've moved to Indiana, but I just wanted to say a couple. I think it was last week you had a guest on talking about the face on Mars,
 
 [02:38:20] Art Bell:  
-Richard C. Hoagland.
+Richard Hoagland.
 
 [02:38:21] Caller 20 (Lamont):  
 Yes.
