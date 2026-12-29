@@ -2759,7 +2759,7 @@ How would he be aware? The caller asked. He would simply be aware. It would be s
 Yes, just as I know instinctively that I'm a man and that I'm male and that I think and feel it is his very nature.
 
 [03:05:58] Art Bell:  
-Then what would what what would what would key this man, this antichrist, toward his goal, start him toward his mission?
+Then what would what would key this man, this antichrist, toward his goal, start him toward his mission?
 
 [03:06:07] Malachi Martin:  
 Ah, his parentage. His parentage.

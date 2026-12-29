@@ -915,11 +915,11 @@ Love is the only thing that can cure it. Love is the only protection we have.
 [01:45:40] Art Bell:  
 You mentioned there were priests who do not believe that people are possessed.
 
-[01:45:45] Malachi Martin:  
-That's right.
+[01:45:43] Malachi Martin:  
+That's right. That's right. That's right.
 
-[01:45:46] Art Bell:  
-That's right. Do they carry that belief because of fear, do you think, for the most part, or...
+[01:45:48] Art Bell:  
+Do they carry that belief because of fear, do you think, for the most part, or...
 
 [01:45:54] Malachi Martin:  
 No. The cases I have known are priests whose faith has been diminished. See, faith is not a quantum like a bank balance or something in your pocket or clothes you wear. It's a dimension of soul, and that dimension can be great or less, greater or lesser, and it can be diminished by infidelities, by sin, by faithlessness, by carelessness. It can be increased by virtue. It can be increased by good actions. It can be increased by the grace of God, But it's usually because of the lack of faith, faith, when they think that there's no such thing as evil really. That it's okay, do what you like, just don't frighten the horses and stuff. You know the idea. And but there are iron laws, though. God has laws, and He doesn't allow them by violation. You can violate them, but you're going to pay the price. And one of the prices is that you slowly but surely edge towards that region of human existence where the demons are dominant, and they will satisfy you. They'll give you a good life, but you end up their prisoner. Their prisoner.
@@ -1432,7 +1432,13 @@ In a world where perhaps you don't want to live, that sort of thing.
 That's right. That's right.
 
 [02:33:19] Art Bell:  
-All right. A lot of misery. There are many, many people who want to speak with you, Doctor. Wildcard line, you're on the air with Doctor Martin. Good morning. Where are you, please?
+All right.
+
+[02:33:19] Malachi Martin:  
+A lot of misery.
+
+[02:33:20] Art Bell:  
+There are many, many people who want to speak with you, Doctor. Wildcard line, you're on the air with Doctor Martin. Good morning. Where are you, please?
 
 [02:33:27] Caller 2:  
 Yes, this is a doctor, and I'm a former seminarian. I would rather not give my name.
@@ -1549,7 +1555,7 @@ All right, East of the Rockies, you're on the air with Doctor Malachi Martin. Wh
 From Fort Myers, Florida. How you doing, Doctor?
 
 [02:37:13] Malachi Martin:  
-How you doing? That. What's on your mind?
+How you doing there? What's on your mind?
 
 [02:37:15] Caller 3:  
 Okay, it's something that's been worrying me. How a lot of leaders, religious leaders like the Pope and Mother Teresa, and even you know, political like George Yeltsin is you know very ill.
@@ -2197,7 +2203,13 @@ It looks like she could be possessed?
 It could be that she could be infested. Yeah.
 
 [03:16:59] Caller 7 (Rita):  
-Yeah, because you know, I've talked to a priest. I'm Catholic, and I've talked to a priest, and they think I'm crazy. What I see is I can't get her to open up or to be this way in front of anybody. But it's like the sheep that is the wolf that's under the sheepskin.
+Yeah, because you know, I've talked to a priest. See, I'm Catholic.
+
+[03:17:02] Malachi Martin:  
+Yep.
+
+[03:17:02] Caller 7 (Rita):  
+And I've talked to a priest, and they think I'm crazy. What I see is I can't get her to open up or to be this way in front of anybody. But it's like the sheep that is the wolf that's under the sheepskin.
 
 [03:17:18] Malachi Martin:  
 Yeah, I know. And you're being very much more accurate than you know in describing it. You must find a good priest.

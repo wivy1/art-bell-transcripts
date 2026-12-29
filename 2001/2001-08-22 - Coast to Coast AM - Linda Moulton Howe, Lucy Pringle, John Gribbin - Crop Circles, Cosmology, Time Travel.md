@@ -606,7 +606,13 @@ Well, here's something I don't get. Let's assume that we were able to snatch kno
 Right. Well, you're right there in the realm of all the time travel paradoxes, and the classic one working the other way round. If you go back in the past and you do something that leads to you not being born, then you can't go back in the past. And this is where the quantum physics comes into the serious science that's being done to investigate the possibility of time travel, because the quantum physics allows for the possibility of there being more than one reality. That there are different versions of everything. If you take it to the extreme, but in the simple case that when you have particles like electrons and they given a choice of doing one thing or another, turning left or right when they come to a particular obstruction, then in some sense the world splits in two, as you have one world in which it goes left and one in which it goes right. And the answer would be that the knowledge from the future that has changed us has changed our future, but that it came from another future, if you like, the future next door. And there was a wonderful book called Timescape. It's one word, so it's kind of a pun on time escape as well. By I think it was Gregory Benford, which looks at this whole problem, and that's about a project where communication with the future is established, and it does change the world. And once the world is changed, the communication stops because that's no longer our future; it's somebody else's future. So there are ways around all these problems if you look at the laws of physics and you think hard enough about it.
 
 [01:16:32] Art Bell:  
-Well, Professor, the way it was explained to me by Professor Kaku was that, at the instant, for example, that you killed your father or grandmother or whatever, there would, in effect, be a new universe, a new bubble. Yeah. There would be an entirely different stream of time and events.
+Well, Professor, the way it was explained to me by Professor Kaku was that, at the instant, for example, that you killed your father or grandmother or whatever, there would, in effect, be a new universe, a new bubble.
+
+[01:16:51] John Gribbin:  
+Yeah.
+
+[01:16:51] Art Bell:  
+That would be an entirely different stream of time and events.
 
 [01:16:55] John Gribbin:  
 That's right. I mean, you can think of it. Another analogy is like with the branches of a tree. You know, and we're sort of travelling up the trunk of the tree, and at the time we're still in the trunk, then it's possible, if time travel is possible, to get communication from all the branches above us. But when you do something that makes a decision of the kind you're talking about, that's like turning off into a side branch. And once you do that, then there are still different possibilities as the branch sort of turns into little branches and twigs and so on. So you haven't sort of finally crystallised everything, but you've turned away from one particular path, and so that path is no longer open, and you're heading in a different direction.
@@ -2388,7 +2394,13 @@ It's a good point, but I don't think, sir, it's college students.
 It doesn't. More the more I look at it, I have to agree with you. It isn't. So anyway, you know, I want I wanted to comment on that, but then on the way over, people were talking about ghost stories, and you didn't want to hear any more ghost stories.
 
 [03:00:34] Art Bell:  
-Well, I love ghost stories. So do I. Well, okay, but if you have one, hold it for me because I'm doing a Ghost to Ghost.
+Well, no, I love ghost stories.
+
+[03:00:36] Caller 22 (Stan):  
+Well, so do I.
+
+[03:00:36] Art Bell:  
+It's- well, okay, but if you have one, hold it for me because I'm doing a Ghost to Ghost.
 
 [03:00:41] Caller 22 (Stan):  
 Great, that's what I want to do. The other thing was remote viewing that I wanted to comment to you about.

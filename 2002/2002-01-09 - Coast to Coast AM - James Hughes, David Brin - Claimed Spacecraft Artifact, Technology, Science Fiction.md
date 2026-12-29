@@ -1902,7 +1902,13 @@ What's happening is the technologies are becoming so inexpensive that the natura
 Maybe we're looking in the wrong place.
 
 [01:48:46] David Brin:  
-Are are trying new things? Today, an amateur astronomer can have in his backyard a telescope that will automatically check the weather, automatically open up, and automatically start scouting for comets that to name after its master.
+Are are trying new things? Today, an amateur astronomer can have in his backyard a telescope that will automatically check the weather,
+
+[01:48:57] Art Bell:  
+Mm.
+
+[01:48:57] David Brin:  
+automatically open up, and automatically start scouting for comets that to name after its master.
 
 [01:49:04] Art Bell:  
 Sure.
@@ -2616,7 +2622,13 @@ I have a sliding scale of what I believe. I don't believe anything absolutely. I
 Well, actually, you know, the Brookings report, which you did pretty much dismiss, suggests that the group impacted the most by the realization of alien presence would be, believe it or not, scientists.
 
 [02:36:32] David Brin:  
-Well, of course, scientists would be. Will they be thrown? They would feel it intensely. They would. They would be fantastically thrilled. They'd be curious. Some of them would be deeply worried that all of their knowledge would be made obsolete overnight. The best scientists would be instantly thrilled and want whatever they hunger to find out what's going on.
+Well, of course, scientists would be. Will they be thrown? They would feel it intensely. They would. They would be fantastically thrilled. They'd be curious. Some of them would be deeply worried that all of their knowledge would be made obsolete overnight.
+
+[02:36:51] Art Bell:  
+Mm.
+
+[02:36:51] David Brin:  
+The best scientists would be instantly thrilled and want whatever they hunger to find out what's going on.
 
 [02:37:00] Art Bell:  
 As a matter of curiosity, what percentage would you make that out to be?

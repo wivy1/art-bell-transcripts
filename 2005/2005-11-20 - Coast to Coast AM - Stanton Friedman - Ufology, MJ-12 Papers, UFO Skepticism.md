@@ -512,7 +512,7 @@ Well, not while you're operating. The only thing is, if it crashes, you'd make a
 Well, yes, but would you make a-
 
 [01:00:11] Stanton Friedman:  
-You don't-
+You don't make a bomb.
 
 [01:00:11] Art Bell:  
 Make a radioactive mess? Let's put it that way.
@@ -818,13 +818,19 @@ After I talk about each of these large-scale scientific studies, I ask how many 
 Right?
 
 [01:21:24] Stanton Friedman:  
-So the first is ignorance. I've talked to as many as 2,000 people at once, thousand engineers and scientists at once. I never get more than 1% or 2% who've reviewed any of these large sources of data. Now I happen to believe if one is expressing a purportedly professional opinion from a publicly appointed pedestal, I like that alliteration there. One has an obligation to have studied the data, or to shut up, or at least preface one's remarks with "Look, I don't know anything about this subject. Here's my personal opinion. We're all entitled to those." But professional opinions about most things require knowledge and ethics.
+So the first is ignorance. I've talked to as many as 2,000 people at once, thousand engineers and scientists at once. I never get more than 1% or 2% who've reviewed any of these large sources of data. Now I happen to believe if one is expressing a purportedly professional opinion from a publicly appointed pedestal, I like that alliteration there. One has an obligation to have studied the data, or to shut up, or at least preface one's remarks with "Look, I don't know anything about this subject. Here's my personal opinion. We're all entitled to those." But professional opinions about most things require knowledge-
 
 [01:22:00] Art Bell:  
 Yes.
 
+[01:22:00] Stanton Friedman:  
+-and ethics.
+
+[01:22:01] Art Bell:  
+Yes.
+
 [01:22:01] Stanton Friedman:  
-Yes. The second problem is the fear of ridicule, the laughter curtain. I check all my audiences at the end of my lectures, never at the beginning, and find that about 10% believe they've seen a flying saucer. Then I ask how many of you reported what you saw. 90% of the hands go down. Biggest reason for not reporting: they'd think I was some kind of a nut.
+The second problem is the fear of ridicule, the laughter curtain. I check all my audiences at the end of my lectures, never at the beginning, and find that about 10% believe they've seen a flying saucer. Then I ask how many of you reported what you saw. 90% of the hands go down. Biggest reason for not reporting: they'd think I was some kind of a nut.
 
 [01:22:22] Art Bell:  
 Absolutely.
@@ -1932,11 +1938,20 @@ Well, no, but that needs to come out. And I've had UFOs following me all my life
 [02:39:14] Art Bell:  
 Falling on you?
 
-[02:39:15] Caller 6 (Carolyn):  
+[02:39:15] Stanton Friedman:  
 Following.
 
+[02:39:16] Caller 6 (Carolyn):  
+Following me.
+
 [02:39:16] Art Bell:  
-Following you? Oh, follow. Okay, you're, you know, you're one of many, many who actually say that UFOs follow them. It's quite common.
+Following you? Oh, follow. Okay, you're, you know, you're one of many, many who actually say that UFOs-
+
+[02:39:22] Caller 6 (Carolyn):  
+Yeah.
+
+[02:39:22] Art Bell:  
+-follow them. It's quite common.
 
 [02:39:24] Caller 6 (Carolyn):  
 It's protection. And excuse me, there was a UFO over Phoenix the day my father was injured. I've just had UFOs, and then on October 6, 1985, after coming from the World Trade Centers in Japan and making a speech, I was up at the city towers on Laguna Mountain, and what came down to meet me, and I know now that I have been getting information from the what the fire department here calls the mothership, the Holy City. Revelations 21 came down and crystallized. I was with someone. Those towers, the city towers, there are three big bubbles, as Stan probably knows, turned colors, and this bright cobalt blue light was bouncing around in the cloud. And as it came closer to the earth, it crystallized into the holy city as John describes in Revelation 21.

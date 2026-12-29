@@ -1178,10 +1178,10 @@ Right. Well, this predates that by a bit.
 A bit.
 
 [01:41:54] Richard L. Thompson:  
-Certainly, the literature is there. Whether they actually built such things or not? Well,
+Certainly, the literature is there. Whether they actually built such things or not?
 
 [01:42:02] Art Bell:  
-Is there anything in literature that describes something that would be aerodynamically sound that could fly, or is it more descriptive of something that would have a system that we don't even understand today to achieve?
+Well, is there anything in literature that describes something that would be aerodynamically sound that could fly, or is it more descriptive of something that would have a system that we don't even understand today to achieve?
 
 [01:42:21] Richard L. Thompson:  
 Well, curiously enough, there are two categories of flying machine accounts. Now, one of them, quite frankly, sounds like the modern-day UFO reports.

@@ -437,8 +437,14 @@ And then he put, for some reason, he decided because in some of his experiments 
 [00:27:30] Art Bell:  
 Sure.
 
+[00:27:30] Richard C. Hoagland:  
+Right?
+
+[00:27:31] Art Bell:  
+Sure.
+
 [00:27:31] Richard C. Hoagland:  
-Sure. I don't know the brand name, but it was a garden variety lawn grass from the farm outside.
+I don't know the brand name, but it was a garden variety lawn grass from the farm outside.
 
 And he had a one of those 78 rpm record changers. Remember record changers before CDs?
 

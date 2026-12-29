@@ -625,7 +625,13 @@ It's 2001, Art. I mean,
 My take on Arthur. Do you think that he was waiting for two thousand or do you think, Richard, that he just had his epiphany? You know, no, recently.
 
 [00:38:20] Richard C. Hoagland:  
-Now remember, I've known this man a long time. He is a brilliant genius. He is as sharp now at 84 as he was when I met him 30-some years ago. No, this is part of their plan. This is part of why they were telling us about 2001. It's time, and I think, and I'm going to put in the new version of Monuments that we're almost ready to put out some thoughts about him and me and Kubrick, which we've never put on paper before. But I think this is part of a plan, part of the disclosure plan, not the cover-up crowd, but the get it out there crowd. And I see Arthur is having a wonderful time. I mean, that email is dripping with his classic humor,
+Now remember, I've known this man a long time. He is a brilliant genius. He is as sharp now at 84 as he was when I met him 30-some years ago. No, this is part of their plan. This is part of why they were telling us about 2001. It's time, and I think, and I'm going to put in the new version of Monuments that we're almost ready to put out some thoughts about him and me and Kubrick, which we've never put on paper before. But I think this is part of a plan, part of the disclosure plan, not the cover-up crowd, but the get it out there crowd. And I see Arthur is having a wonderful time. I mean, that email is dripping
+
+[00:38:59] Art Bell:  
+Yes.
+
+[00:38:59] Richard C. Hoagland:  
+with his classic humor,
 
 [00:39:00] Art Bell:  
 Yes,
@@ -637,7 +643,7 @@ But it's going right to the point.
 It's all so very interesting, isn't it?
 
 [00:39:11] Richard C. Hoagland:  
-Cool.
+Isn't it cool?
 
 [00:39:12] Art Bell:  
 Yeah.
@@ -917,7 +923,13 @@ So then you're basically, I think, saying that our negative emotions are what? C
 They're completing the shadow people because they're basically inorganic beings.
 
 [01:08:26] Art Bell:  
-They're completing the shadow people. The implication of that would be though that there's some force that's already in existence that we're completing with these negative emotions. But that there's some form there prior to our what's the right word? Completing its existence.
+They're completing the shadow people.
+
+[01:08:27] Thunder Strikes:  
+Yes. They're inorganic beings.
+
+[01:08:28] Art Bell:  
+The implication of that would be though that there's some force that's already in existence that we're completing with these negative emotions. But that there's some form there prior to our what's the right word? Completing its existence.
 
 [01:08:47] Thunder Strikes:  
 I would say that what we're doing is we're assembling them into our world of perceptual reality because they exist in a parallel dimension within the seven streams of reality. The seven streams or seven dimensions of reality. There are actually 72 parallel dimensions to either side that the Zero Chiefs discovered, and these include your fifth dimension when you're dreaming at night. And every night when you dream, you demonstrate what our people call the laryn, the energy-sensitive perceptions of awareness. You go to heightened awareness in the normal way.
@@ -941,7 +953,19 @@ Inorganic,
 Inorganic beings, and that they appear because they feed in a vampiristic sense. They feed off of our emotional chaos, our emotional discharge of energy.
 
 [01:10:06] Art Bell:  
-So then you will excuse me if I get a little crude for you. I'm not as eloquent as you, but basically, if you were to see a shadow person a little more than in peripheral vision, it would scare the out of you, right? Example, you're suggesting it would feed on that fright.
+So then you will excuse me if I get a little crude for you. I'm not as eloquent as you, but basically, if you were to see a shadow person a little more than in peripheral vision, it would scare the, the, uh-
+
+[01:10:21] Thunder Strikes:  
+Yes.
+
+[01:10:22] Art Bell:  
+out of you, right? And
+
+[01:10:23] Thunder Strikes:  
+Example, you're-
+
+[01:10:23] Art Bell:  
+you're suggesting it would feed on that fright.
 
 [01:10:27] Thunder Strikes:  
 Yes, it will. And see if you know anything about animals, then I, you know, I'm not Doctor Dolittle, but I definitely learned to communicate with animals over my life because we call the animals sweet medicine, and because they have a natural harmony and a natural balance and alignment. And you don't see a dog going to a psychotherapist to learn why it's not a cat. I mean, you know, a dog's a dog and a cat's a cat. Well, we are animals. We're two-legged animals.
@@ -1391,7 +1415,7 @@ And passivity breeds it. So the passivity could be launched by people's helpless
 So the hope is that by telling people what these inorganic beings are, that they will begin to modify their own behavior, slowing-
 
 [01:40:33] Thunder Strikes:  
-On some emotional balance and control. Stop projecting their pretense out to life and onto others. In other words, wake up and assume authority, take responsibility, and be accountable for your life as a choice.
+Gain some emotional balance and control. Stop projecting their pretense out to life and onto others. In other words, wake up and assume authority, take responsibility, and be accountable for your life as a choice.
 
 [01:40:46] Art Bell:  
 Boy, that sure is easy to say and difficult to do.
@@ -1418,7 +1442,13 @@ Back now to Thunder Strikes, and I- just before we go to the lines, I've got a q
 Okay.
 
 [01:43:26] Art Bell:  
-Should I understand these beings to be? As we, many of us believe, we have been the creations of God. Separate creations. Should I imagine them to be here since the creation, since man has walked the earth? Have they always been here?
+Should I understand these beings to be? As we, many of us believe, we have been the creations of God. Separate creations?
+
+[01:43:37] Thunder Strikes:  
+Right.
+
+[01:43:37] Art Bell:  
+Should I imagine them to be here since the creation, since man has walked the earth? Have they always been here?
 
 [01:43:48] Thunder Strikes:  
 No, sir, they have not. And in fact, that's why they were first brought into awareness. If you look at what was going on in approximately the 1100s BC here in the Americas, and that's when we first began to see. Up to that point, there was very little tribal warfare.

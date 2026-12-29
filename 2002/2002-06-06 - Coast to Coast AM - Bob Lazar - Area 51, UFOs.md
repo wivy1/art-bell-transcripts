@@ -122,7 +122,13 @@ Yeah. Well, how many people do you think were out there?
 I would say probably about 1,000.
 
 [00:23:06] Art Bell:  
-1,000 people. Yeah. And how many people do you think started screaming? They saw something.
+1,000 people.
+
+[00:23:07] Caller 2 (Joel):  
+Yeah.
+
+[00:23:07] Art Bell:  
+And how many people do you think started screaming they saw something?
 
 [00:23:11] Caller 2 (Joel):  
 About 11 or 12.
@@ -1790,7 +1796,13 @@ A basketball sitting on the plate.
 Right.
 
 [01:31:54] Bob Lazar:  
-This was the reactor for the craft. It is. Produced a tremendous amount of energy, and also it was the source of the gravitational propulsion system, where it got its basic gravity wave from that they amplify. Now these are you know we know what the effects of gravity are, but we cannot produce gravity or anti-gravity. You know, I've spoken to a lot of people, and I ask people, you know, that you see in NASA training films, astronauts floating around, and you know that's all done in that large plane that they put into a crash dive, and people go weightless inside.
+This was the reactor for the craft.
+
+[01:31:57] Art Bell:  
+It is-
+
+[01:31:57] Bob Lazar:  
+This produced a tremendous amount of energy, and also it was the source of the gravitational propulsion system, where it got its basic gravity wave from that they amplify. Now these are you know we know what the effects of gravity are, but we cannot produce gravity or anti-gravity. You know, I've spoken to a lot of people, and I ask people, you know, that you see in NASA training films, astronauts floating around, and you know that's all done in that large plane that they put into a crash dive, and people go weightless inside.
 
 [01:32:40] Art Bell:  
 Vomit comet.
@@ -1877,7 +1889,19 @@ Back to New Mexico, huh?
 Yeah.
 
 [01:37:38] Art Bell:  
-Cool. That's a nice place to be. Yeah. All right. What you were describing, the first thing you were describing that you saw, that was obviously a driver, you know, in broadcasting, it'd be the driver unit, the generator itself. Right. And now you're starting to describe what terrestrials would regard as waveguide, or whatever carries this energy to some kind of amplifier, huh?
+Cool. That's a- that's a
+
+[01:37:40] Bob Lazar:  
+Literally.
+
+[01:37:41] Art Bell:  
+nice place to be. Yeah. All right. What you were describing, the first thing you were describing that you saw, that was obviously a driver, you know, in broadcasting, it'd be the driver unit, the generator itself.
+
+[01:37:51] Bob Lazar:  
+Right.
+
+[01:37:52] Art Bell:  
+And now you're starting to describe what terrestrials would regard as waveguide, or whatever carries this energy to some kind of amplifier, huh?
 
 [01:38:02] Bob Lazar:  
 Exactly. However, if I can take one second and just step back to the hydrogen thing, the only reason I'm saying this is because I guess because of the show.

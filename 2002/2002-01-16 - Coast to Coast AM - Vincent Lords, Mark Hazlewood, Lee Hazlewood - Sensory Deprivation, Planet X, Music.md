@@ -629,7 +629,13 @@ I see things and stuff.
 Do you have a sense of where this is going?
 
 [00:31:16] Vincent Lords:  
-No, I don't. I don't know where it's going to end up or what. I'm just scared. I'll be honest. This call is more just. God, give me some answers. Somebody, anybody. This is weird, you know. Very strange.
+No, I don't. I don't know where it's going to end up or what. I'm just scared. I'll be honest. This call is more just. God, give me some answers. Somebody, anybody. This is weird.
+
+[00:31:33] Art Bell:  
+Yeah.
+
+[00:31:33] Vincent Lords:  
+Very strange.
 
 [00:31:34] Art Bell:  
 Well, I just wonder if it's something that will fade or will deepen. I suppose either one is possible, huh?
@@ -1388,7 +1394,13 @@ Well, you know, Art, you know, you have a great show. You bring on interesting p
 Oh yeah,
 
 [01:31:54] Mark Hazlewood:  
-Issues, and you turn it into entertainment. I mean, a show where each time a show where people come back each time. If can you imagine a society where every classroom, every teacher, every learning institution took the entertainment value of presenting the subject just as serious as the subject. I mean, kids would run to school.
+Issues,
+
+[01:31:55] Art Bell:  
+Oh yeah.
+
+[01:31:55] Mark Hazlewood:  
+and, and you turn it into entertainment. I mean, a show where each time a show where people come back each time. If can you imagine a society where every classroom, every teacher, every learning institution took the entertainment value of presenting the subject just as serious as the subject. I mean, kids would run to school.
 
 [01:32:20] Art Bell:  
 Well, that's right. They'd be interested, fascinated, riveted. I believe that also, of course, Mark. I believe that.

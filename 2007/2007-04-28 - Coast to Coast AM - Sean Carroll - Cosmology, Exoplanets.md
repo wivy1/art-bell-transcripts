@@ -112,7 +112,13 @@ Yes.
 Or 9.81 meters per second squared. This relates to an unknown phenomena called gravity, which, as you can appreciate, is still being heavily researched, and the particle called gravitons is, in part, supposed to be responsible for this effect. Correct?
 
 [00:24:02] Art Bell:  
-Well, I'm not sure. I mean, gravity is a function of mass, right? Well, I don't know about gravitons.
+Well, I'm not sure. I mean, gravity is a function of mass, right?
+
+[00:24:07] Caller 1 (Clark):  
+Well, mass-
+
+[00:24:08] Art Bell:  
+I don't know about gravitons.
 
 [00:24:10] Caller 1 (Clark):  
 Well, graviton is a particle explanation for a phenomenon, including the gravity wave, which is part of the particle sort of duality and the wave particle duality problem that's going on right now. Which in this can would circumvent the need for either particle or wave. It would actually supersede, and this is sort of some of the new theories that are coming out. Of the most important of those new theories is one called the causal dynamical triangulation theory, which is talking about the absolute Planck-size space, and what we mean by that is ten to the negative thirty-four, which is a size very, very small. It's the smallest size you can possibly ever get to, according to current physics. And at that size, they're saying we've come to a new model for what that might be, and it brings us all the way back to the school of Pythagoras, which talked about seven sacred, and by Pythagoras's means, it was in fact holy and divine to speak about them, which was the seven Platonic solids.
@@ -226,7 +232,7 @@ Hello. Turn your radio off, please.
 Okay. Hold on a second.
 
 [00:30:51] Art Bell:  
-That's something to remember, all of you. When I say you're on the air, instantly turn your radio off.
+That's something to remember, all of you. When I say you're on the air, instantly turn your radio off. Otherwise you-
 
 [00:30:56] Caller 4:  
 How's going, Art?
@@ -669,10 +675,10 @@ And they worked out way back then that if this idea were true, then what would h
 But why in one direction, always away from the initial Big Bang? If there's energy there, one would imagine it would act. I don't know. Not only in one way. On what was initially, in other words, you fire a bullet, it slowly decelerates, right?
 
 [01:04:49] Sean Carroll:  
-That's right.
+That's right. But you have to remember-
 
 [01:04:50] Art Bell:  
-But you have to remember it's more analogy. But what I'm saying is, okay, there's energy. Why isn't the energy slowing the expansion?
+It's poor analogy. But what I'm saying is, okay, there's energy. Why isn't the energy slowing the expansion?
 
 [01:04:58] Sean Carroll:  
 Well, so there's two things. One is that there is no directionality anywhere in the Big Bang story. Every place in the universe looks more or less the same, and every direction looks more or less the same. This was not an explosion within a pre-existing space. This is space coming into existence and then getting bigger and bigger.
@@ -852,7 +858,10 @@ Quantum mechanics tells us that the number of things we can observe is enormousl
 Would gravity be a force that would move from one universe to another?
 
 [01:29:34] Sean Carroll:  
-Depends on what you mean by another universe. We're again in a realm here where the language hasn't quite caught up with the notion of parallel universes, for example.
+Depends on what you mean by another universe. We're again in a realm here where the language hasn't quite caught up with the poss-
+
+[01:29:42] Art Bell:  
+Okay. The notion of parallel universes, for example.
 
 [01:29:45] Sean Carroll:  
 Yeah. So there's different ways to have other universes. You can have other. We often talk about other universes, but we really we just mean parts of our universe that are very far away where conditions are very different. Cosmologists often talk that way. It's also possible that there are extra dimensions of space that we don't have access to quite yet. They could either be very small or very highly curved, so we can't notice them. And then there could be a whole other universe, sort of literally next door, a tiny fraction of a centimeter away from us, that we haven't noticed because it's a different location in the extra dimension. And this is the word "dimension" here also is fraught with meanings that it shouldn't necessarily have. We really mean just a physical dimension of space, just like up and down is a dimension of space, but a new one, one that we haven't seen yet. So in that case, it is very much true that gravity would be able to influence things from one universe to the next. And one of the reasons, one of the constraints on types of parallel universes, is that we haven't noticed any such gravity yet. Everything that we have observed the universe to be doing seems to make sense within the hypothesis that the things causing gravity are here in our universe. But this is something we need to keep an open mind about. We know a lot about the stuff that is in our universe, but there is still room for surprises.
@@ -1245,7 +1254,7 @@ Well, the what you have to realize is that when before Brookhaven turned on, thi
 Okay, Mike in Ohio, you're on with Dr. Sean Carroll. Hi.
 
 [02:12:58] Caller 13 (Mike):  
-Good evening, sir, Dr. Carroll.
+Good evening, Art and Dr. Carroll.
 
 [02:13:01] Sean Carroll:  
 Hi,

@@ -1305,10 +1305,10 @@ Bring it down for me. Are you telling me that they have some weapons program tha
 I knew this would happen.
 
 [01:35:38] Art Bell:  
-Well,
+Well, of course.
 
 [01:35:38] Edward A. Dames:  
-Of course. I use an example. I try to use an example that would be an analogy to set the problem up, and then people say, "Ed said this." Oh no, that's not what I'm saying.
+I use an example. I try to use an example that would be an analogy to set the problem up, and then people say, "Ed said this." Oh no, that's not what I'm saying.
 
 [01:35:46] Art Bell:  
 Okay, then clarify it for me. What specifically?

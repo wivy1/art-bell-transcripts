@@ -796,7 +796,13 @@ All right. When I said is it contemporary, I meant you know the last several wee
 I'm speaking probably within the last maybe 10 years. Within 10 years.
 
 [01:33:08] Art Bell:  
-Okay, so the last decade. Yeah. One would imagine in that span of time, if there was a great deal of activity, that there would have been some photographs to go with.
+Okay, so the last decade.
+
+[01:33:11] Caller 1 (Pete):  
+Yeah, yeah.
+
+[01:33:12] Art Bell:  
+One would imagine in that span of time, if there was a great deal of activity, that there would have been some photographs to go with.
 
 [01:33:19] Caller 1 (Pete):  
 Yeah, right.
@@ -1702,22 +1708,16 @@ Very scary. Also, what do you think about people that are Rh negative? There's s
 I think they mostly should be gathered together and dissected. I don't know. I don't know. What's the most evil thing you've ever done?
 
 [02:31:43] Caller 19 (Holly):  
-I actually, a friend of mine was going to throw a party for me, and I went to his house, and he was all drunk, and there were people there I didn't know, and I was about 17 years old, and the rest of them were about 17 years old, and I left in a huff, and I actually called the cops on them.
+I actually, a friend of mine was going to throw a party for me, and I went to his house, and he was all drunk, and there were people there I didn't know, and I was about 17 years old, and the rest of them were about 17 years old, and I left in a huff, and I actually called the cops on them. Underage drinking.
 
-[02:31:57] Art Bell:  
-Underage drinking. Pretty. Oh my God. Pretty cold and a good answer. Thank you.
+[02:32:00] Art Bell:  
+Pretty. Oh my God. Pretty cold and a good answer. Thank you.
 
 [02:32:05] Caller 19 (Holly):  
 Thank you. Have a good one.
 
 [02:32:05] Art Bell:  
-Yeah, you have a good night. Take care.
-
-[02:32:09] Caller 19 (Holly):  
-That's funny.
-
-[02:32:10] Art Bell:  
-All right, Duncan. I think it is. I don't know on Skype, you are on the air. Hello.
+Yeah, you have a good night. Take care. That's funny. All right, Duncan. I think it is. I don't know on Skype, you are on the air. Hello.
 
 [02:32:17] Caller 20 (Duncan):  
 Hey, how you doing, Art?

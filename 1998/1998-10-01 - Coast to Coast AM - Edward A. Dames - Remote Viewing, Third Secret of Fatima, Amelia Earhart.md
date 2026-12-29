@@ -254,7 +254,7 @@ And I see how it would work.
 Okay, now, the device, what we have - here's one of the big secrets. What we find is that thought at the receiving end generates a certain frequency of light immediately. In other words, there's something about thought, about the - whatever is being transmitted, and I use that term loosely - that gives genesis to a certain frequency of light at the switch. It creates light, and we use the receiver to amplify that light, and like a diode, and detect it like diodes. In fact, we use diodes to detect it and then trigger a servomechanism. But this amazing thing is that thought is creating light.
 
 [00:13:09] Art Bell:  
-All right. What I don't get about the electronic aspect of it is how you specifically receive an individual's any single individual's frequency, for lack of a better word, frequency. Or is that a secret? That's the part, no doubt.
+All right. What I don't get about the electronic aspect of it is how you specifically receive an individual's any single individual's frequency, for lack of a better word, frequency. Or is that a secret? That's the part, no doubt, that-
 
 [00:13:33] Edward A. Dames:  
 That is a proprietary part. I would very much like to tell you right now, but I'm going to have to wait a while to do that. Symmetry is the key. Symmetry is the- You know what? I think I am going to tell you because there's another part of the receiver device that is proprietary. That's the real trick that we had to use technical remote viewing to figure out. So I'm going to tell you. Symmetry is key in all of this. I've talked about this before. Radio crystals transmit, or tuning forks, or anything that's symmetric. It operates that way. It has frequency.
@@ -1001,10 +1001,10 @@ All right.
 Like the Ark of the Covenant or the Holy Grail.
 
 [01:11:23] Art Bell:  
-I've got you. Yes, it's a-
+I've got you. Yes, it's a- It's esoteric.
 
 [01:11:28] Edward A. Dames:  
-It's esoteric. It's supernatural under what we call supernatural. It's natural if your horizons are wider, but it's supernatural in terms of us menial human beings.
+It's supernatural under what we call supernatural. It's natural if your horizons are wider, but it's supernatural in terms of us menial human beings.
 
 [01:11:43] Art Bell:  
 For what period of time, can you tell us, will the world suffer the consequences of the sixth seal opening?

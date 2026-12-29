@@ -436,7 +436,7 @@ Well, we were on a boat, though. You got to remember that. But who knows?
 Well, look, hey, I've seen people dragged out of boats by creatures in the movies. I know it happens.
 
 [00:41:57] Caller 9 (Melissa):  
-Well, anyways, I also wanted to comment on the movie called -
+Well, anyways, I also wanted to comment on the movie called What Dreams Are -
 
 [00:41:59] Art Bell:  
 You know, the little porthole just shatters, and the hand comes in, and you get yanked out right through a little thin 18-inch portal.
@@ -1489,7 +1489,7 @@ Hi.
 The question I have is actually two. Do you know of anyone in the Salt Lake City area that teaches remote viewing? And have you ever tried to remote view like alien species or Bigfoot? And I'll take my answer on the air.
 
 [02:25:54] Art Bell:  
-All right. Well, have you ever remote viewed? I guess let's just throw it all.
+All right. Well, have you ever remote viewed? I guess let's just throw it all in -
 
 [02:25:58] Russell Targ:  
 Well, to find a remote viewing teacher, I would go to the website for the International Remote Viewing Association, which would be `irva.org`, and you'll find some people there who teach remote viewing, which is not me in general. I've done occasional workshops, but I'm not an active remote viewing teacher.
@@ -1684,19 +1684,19 @@ No.
 What the hell is the matter with this machine?
 
 [02:43:05] Caller 13:  
-Well, I'm sure you'll figure.
+Well, I'm sure you'll figure it out.
 
 [02:43:07] Art Bell:  
 We'll look into it.
 
 [02:43:08] Caller 13:  
-Engineer -
+You're a great engineer.
 
 [02:43:08] Art Bell:  
 I promise you, we'll look into it. All right.
 
 [02:43:11] Caller 13:  
-Hey, Russell. Thanks for taking my call. Great to be on the show. Thank you. Great to hear you guys. I have two questions that are very much interrelated, and I'll ask them, and I'll get off and listen on the air. They are, and they might be the same question. In fact, what happened? Can't you look forward and find out if there's a point when remote viewing is known by is a practice of most of the people, and what happens when remote viewing views itself? I'll take your -
+Hey, Russell. Thanks for taking my call. Great to be on the show. Thank you. Great to hear you guys. I have two questions that are very much interrelated, and I'll ask them, and I'll get off and listen on the air. They are, and they might be the same question. In fact, what happ- Can't you look forward and find out if there's a point when remote viewing is known by - is a practice of most of the people, and what happens when remote viewing views itself? I'll take your -
 
 [02:43:42] Art Bell:  
 Huh!

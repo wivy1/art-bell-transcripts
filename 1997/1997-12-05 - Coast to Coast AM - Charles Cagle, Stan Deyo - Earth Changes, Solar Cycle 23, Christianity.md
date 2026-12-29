@@ -120,7 +120,7 @@ Now, at best, they might point east and west, but that would never tell you wher
 Now, why would it be interesting or dangerous not to have a magnetic field?
 
 [00:11:43] Charles Cagle:  
-Okay, because at this time, right from the right through the core. Now, what we're going to do is look at the sun as a model, and the sun, and what my model shows is that that exactly when the dipole field rotates, when the current vector rotates degrees. Then, instead of very powerful current vector, develops right through the core of the Earth. And so in the core of the Earth, you have a really super dense current. Now, you know I'm going to well the very same thing happens on the Sun. And the evidence that the Sun has a really powerful current vector right through its core is the fact that it generates these huge magnetic loops that come popping out on the surface. And these magnetic loops, where they intersect the surface, are sunspots. And these are very very energy dense phenomena. And when these things collide and they collapse, they release catastrophic amounts of energy. Now, now what's dangerous here, or not? You know, it's not. I'm going to say is dangerous, but what we can do is we can look at the sun and we say here's our model of what happens to a dipole field when the current vector rotates 90 degrees and it develops a very strong poloidal current. You know, and so we watch the sun, and when that happens, the sun becomes exceedingly violent. Now, that indicates that if this happens to the earth, that the earth is going to become very, very violent as well.
+Okay, because at this time, right from the right through the core. Now, what we're going to do is look at the sun as a model, and the sun, and what my model shows is that that exactly when the dipole field rotates, when the current vector rotates 90 degrees, then instead a very powerful current vector develops right through the core of the Earth. And so in the core of the Earth, you have a really super dense current. Now, you know I'm going to well the very same thing happens on the Sun. And the evidence that the Sun has a really powerful current vector right through its core is the fact that it generates these huge magnetic loops that come popping out on the surface. And these magnetic loops, where they intersect the surface, are sunspots. And these are very very energy dense phenomena. And when these things collide and they collapse, they release catastrophic amounts of energy. Now, now what's dangerous here, or not? You know, it's not. I'm going to say is dangerous, but what we can do is we can look at the sun and we say here's our model of what happens to a dipole field when the current vector rotates 90 degrees and it develops a very strong poloidal current. You know, and so we watch the sun, and when that happens, the sun becomes exceedingly violent. Now, that indicates that if this happens to the earth, that the earth is going to become very, very violent as well.
 
 [00:13:18] Art Bell:  
 Our normal protection from the sun is the magnetic field. Correct?
@@ -560,22 +560,28 @@ In that case, we don't either.
 I don't. I don't believe that what they're saying has anything to do with what the Scripture says.
 
 [01:10:04] Art Bell:  
-Oh, I see. All right.
+Oh, I see. All right. Well-
 
 [01:10:05] Caller 4 (Bruce):  
-Until the end of time.
+Coming to the end of time.
 
 [01:10:06] Art Bell:  
-Okay. Now you said it. In other words, you don't believe that what they're saying represents signs of the last days. Is that right?
+Okay. Now you said it. In other words,
+
+[01:10:08] Caller 4 (Bruce):  
+Okay.
+
+[01:10:08] Art Bell:  
+You don't believe that what they're saying represents signs of the last days. Is that right?
 
 [01:10:15] Caller 4 (Bruce):  
 That's what I'm saying.
 
 [01:10:16] Art Bell:  
-Oh, okay. Okay.
+Oh, okay.
 
 [01:10:17] Charles Cagle:  
-Let me address this. You know, God, as we understand, God is a sovereign emperor of the universe. Now, He's declared, and as far as I understand, He's declared in His wisdom that the mystery of God should at last be finished. Now it's appropriate, I believe, that the mystery of God should first destroy the foundations of modern science, since through science men have sought most ardently to destroy the understanding and the knowledge of God from the world. So I see it in this manner that God has determined to make fools of the wise men of the world and to utterly cast them into the place of shame where they belong, because they have spent their time doing everything that they can, you know, trying to actually destroy the knowledge of God from the earth. Now what's God going to do? He's going to destroy them.
+Now, okay. Let me address this. You know, God, as we understand, God is a sovereign emperor of the universe. Now, He's declared, and as far as I understand, He's declared in His wisdom that the mystery of God should at last be finished. Now it's appropriate, I believe, that the mystery of God should first destroy the foundations of modern science, since through science men have sought most ardently to destroy the understanding and the knowledge of God from the world. So I see it in this manner that God has determined to make fools of the wise men of the world and to utterly cast them into the place of shame where they belong, because they have spent their time doing everything that they can, you know, trying to actually destroy the knowledge of God from the earth. Now what's God going to do? He's going to destroy them.
 
 [01:11:14] Art Bell:  
 Stan, we're going to wrap this up pretty soon, but I want you to make a kind of a final comment too. And do you generally now find yourself in agreement with Charles?
@@ -638,13 +644,7 @@ God bless you.
 Thank you.
 
 [01:16:17] Stan Deyo:  
-God bless.
-
-[01:16:17] Art Bell:  
-Bye.
-
-[01:16:18] Stan Deyo:  
-Bye.
+God bless. Bye-bye.
 
 [01:16:18] Art Bell:  
 Take care, all. All right, we are going to go into a typical.

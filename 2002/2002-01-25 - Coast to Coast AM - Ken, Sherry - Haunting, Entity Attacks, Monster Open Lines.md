@@ -426,7 +426,7 @@ Well, we kept it quiet. We they're very young, and we didn't want to frighten th
 So they really weren't being affected. Okay, so they weren't being affected particularly.
 
 [00:30:35] Sherry:  
-No, but my children. My oldest one's 26, and my younger one is 22. Second, 22, and they both had incidents with it too.
+No, but my children. My oldest one's 26, and my younger one is twenty-second, 22, and they both had incidents with it too.
 
 [00:30:48] Art Bell:  
 Oh.

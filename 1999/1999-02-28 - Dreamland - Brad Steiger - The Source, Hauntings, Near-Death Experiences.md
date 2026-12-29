@@ -732,7 +732,19 @@ Well, I just got a fascinating letter from an extreme fundamentalist minister wh
 Oh boy!
 
 [01:37:00] Brad Steiger:  
-And he said he was astonished when he saw souls of all religions, all cultures, assembling there. The angel said, basically, there is no process of selection; it doesn't make any difference. Now,
+And he said he was astonished when he saw souls of all religions, all cultures,
+
+[01:37:10] Art Bell:  
+Hmm.
+
+[01:37:11] Brad Steiger:  
+assembling there.
+
+[01:37:12] Art Bell:  
+Hmm.
+
+[01:37:13] Brad Steiger:  
+And the angel said, basically, there is no process of selection; it doesn't make any difference. Now,
 
 [01:37:22] Art Bell:  
 In other words, there wasn't a line at the Catholic gate.

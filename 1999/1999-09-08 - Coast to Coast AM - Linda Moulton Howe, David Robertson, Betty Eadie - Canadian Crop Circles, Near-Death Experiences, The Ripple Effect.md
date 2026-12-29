@@ -1462,8 +1462,8 @@ And abortion is one of those. And many of the letters I receive are from women t
 [02:20:57] Art Bell:  
 Betty, has there been any study of people who have attempted suicide and come as close to permanent death as you did, let us say?
 
-[02:21:10] Betty Eadie:  
-There are many people who have. In fact, after Embraced came out, I received a letter from a woman that actually had committed suicide.
+[02:21:09] Betty Eadie:  
+Yes. There are many people who have. In fact, after Embraced came out, I received a letter from a woman that actually had committed suicide.
 
 [02:21:21] Art Bell:  
 Right.

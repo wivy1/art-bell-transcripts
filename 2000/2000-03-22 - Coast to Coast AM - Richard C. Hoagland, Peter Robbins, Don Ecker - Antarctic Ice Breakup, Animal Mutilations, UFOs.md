@@ -562,7 +562,13 @@ It would be extraordinarily interesting because I think we need to keep the pres
 This is really odd. I mean, these two dueling stories about NASA, both apparently from NASA, it really is weird. One's got to say it's really weird. All right.
 
 [00:29:06] Richard C. Hoagland:  
-Well, if it's part of this war, which I discussed last week, the war with an out-of-control JPL that is doing anything it damn well wants, and no one seems to be able to hold it accountable. Right. And if another NASA center, the guys that want to go to Mars, all on Mission to Mars, saw this as their opportunity with the Young Report, because there is a report on the failure of Mars Polar Lander to come out next week, next Tuesday, which is authored and directed by Tom Young. Now, Tom Young, I actually know. I met him back during the good old Viking era. He was one of the top deputies under Jim Martin of the old Viking program. And then I think he went to Martin Marietta or Lockheed Martin. Anyway, he has now been. He was appointed by Goldin to conduct like a Rogers Commission review of the Challenger. Right. Except this was the Young Report of the failure of Mars Polar Lander, apparently it is scathing, and it is from some of the sources that gave information to Young that Oberg and UPI apparently built their story. Now, one of the really weird parts of this-
+Well, if it's part of this war, which I discussed last week, the war with an out-of-control JPL that is doing anything it damn well wants, and no one seems to be able to hold it accountable.
+
+[00:29:17] Art Bell:  
+Right.
+
+[00:29:17] Richard C. Hoagland:  
+And if another NASA center, the guys that want to go to Mars, a la Mission to Mars, saw this as their opportunity with the Young Report, because there is a report on the failure of Mars Polar Lander to come out next week, next Tuesday, which is authored and directed by Tom Young. Now, Tom Young, I actually know. I met him back during the good old Viking era. He was one of the top deputies under Jim Martin of the old Viking program. And then I think he went to Martin Marietta or Lockheed Martin. Anyway, he has now been. He was appointed by Goldin to conduct like a Rogers Commission review of the Challenger. Right. Except this was the Young Report of the failure of Mars Polar Lander, apparently it is scathing, and it is from some of the sources that gave information to Young that Oberg and UPI apparently built their story. Now, one of the really weird parts of this-
 
 [00:30:12] Art Bell:  
 Let me spike it once more here. Okay, there's also a number of stories running around the net right now suggesting that NASA is saying they're going to pull back from Mars.

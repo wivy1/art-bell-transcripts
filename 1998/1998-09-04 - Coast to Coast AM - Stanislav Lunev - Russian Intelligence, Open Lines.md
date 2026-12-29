@@ -557,7 +557,7 @@ Lansdale, Pennsylvania.
 Good. Okay. Is this a screener or am I on?
 
 [00:37:15] Art Bell:  
-I hate that. I don't have a call screener.
+God, I hate that. I don't have a call screener.
 
 [00:37:18] Caller 7:  
 That's correct. Okay, I'm listening to WPHT 1210 AM here in Philadelphia.
@@ -1661,10 +1661,10 @@ All right. Back to these phone lines. First-time caller line. You're on the air 
 Good evening, Art and Stan.
 
 [02:24:23] Art Bell:  
-Hi. You're going to have to yell at us, sir. Yes.
+Hi. You're going to have to yell at us, sir.
 
 [02:24:24] Caller 10 (Wayne):  
-This is Wayne calling from the Great Northwest KEX Radio.
+Yes, this is Wayne calling from the Great Northwest KEX Radio.
 
 [02:24:30] Art Bell:  
 Yes, sir.
@@ -2297,10 +2297,10 @@ You know, he could have said, he could have answered my question in the expected
 Right, right. That's but that I didn't. I didn't catch the part about the mass evacuation into the underground. That that changes the entire scope of.
 
 [03:07:56] Art Bell:  
-When was the last time, just out of curiosity, other than for storms or something like that, you ever heard one word on American television or radio about civil defense, possibility of war, where you would go, shelters? Oh,
+When was the last time, just out of curiosity, other than for storms or something like that, you ever heard one word on American television or radio about civil defense, possibility of war, where you would go, shelters?
 
 [03:08:11] Caller 16:  
-nowhere.
+Oh, nowhere.
 
 [03:08:11] Art Bell:  
 Yeah,

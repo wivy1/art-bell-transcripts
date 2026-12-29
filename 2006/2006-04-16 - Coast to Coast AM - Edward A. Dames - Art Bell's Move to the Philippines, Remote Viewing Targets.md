@@ -758,7 +758,13 @@ I'll give you a heads-up. If I had a, I had an international group, a group of i
 Great acronym. Yeah.
 
 [00:58:51] Edward A. Dames:  
-Yeah, in Scottsdale. And their target was General Yamashita's treasure, which was the biggest treasure, one of the biggest treasures in the world, and hidden somewhere on the island of Luzon. And that was a fascinating contract.
+Yeah, yeah, in Scottsdale.
+
+[00:58:52] Art Bell:  
+Yeah.
+
+[00:58:53] Edward A. Dames:  
+And their target was General Yamashita's treasure, which was the biggest treasure, one of the biggest treasures in the world, and hidden somewhere on the island of Luzon. And that was a fascinating contract.
 
 [00:59:08] Art Bell:  
 Is there anything spiritually wrong with seeking targets of rich,
@@ -1190,7 +1196,7 @@ Either that, or it's a miss on our part, which we don't.
 Oh, a miss? Could it be?
 
 [01:23:15] Edward A. Dames:  
-I don't think so. But that's what it would have to be - one or the other. We either have to miss it, or it's a-
+I don't think so. But that's what it would have to be - one or the other. We either have to miss it, or it's a man-made one.
 
 [01:23:21] Art Bell:  
 Yeah. Well, you got your neck pretty far out this morning.

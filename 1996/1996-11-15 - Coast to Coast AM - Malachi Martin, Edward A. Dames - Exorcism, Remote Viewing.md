@@ -296,7 +296,7 @@ It's very disturbing because that arouses up the good old territorial imperative
 Could what is coming, Doctor, be spiritual? In other words, something that will affect all of us?
 
 [00:25:28] Malachi Martin:  
-Actually, you know, and you've got a source of information that most people haven't got with your marvelous syndication, and your own intelligence. There's no doubt about it. We all know that the big change we sense and are afraid of, in that sense, because we don't know what it is, is in our spirit, in our human spirit, as such. We know there are forces moulding it, shaping it, as the consensus of a race of people, and not merely as 5 billion different consciousnesses. You understand me? Do you understand what I'm trying to say?
+Art, actually, you know, and you've got a source of information that most people haven't got with your marvelous syndication, and your own intelligence. There's no doubt about it. We all know that the big change we sense and are afraid of, in that sense, because we don't know what it is, is in our spirit, in our human spirit, as such. We know there are forces moulding it, shaping it, as the consensus of a race of people, and not merely as 5 billion different consciousnesses. You understand me? Do you understand what I'm trying to say?
 
 [00:26:05] Art Bell:  
 Yes, sir.

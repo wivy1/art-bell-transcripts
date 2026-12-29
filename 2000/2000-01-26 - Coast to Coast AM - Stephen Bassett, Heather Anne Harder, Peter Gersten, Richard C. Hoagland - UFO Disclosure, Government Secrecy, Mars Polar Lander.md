@@ -181,13 +181,19 @@ Are you going to get into any of the debates?
 Well, again, that's up to the American people. If I can raise the $5,000 in 20 states. I have to be invited into the debates because it's part of the rules. The stronger my base through popular support through the contributions as required by FEC.
 
 [00:24:11] Art Bell:  
-Excuse me. Do you mean $5,000 in each state or $5,000 in each twenty states?
+Excuse me. Do you mean $5,000 in each state or, or collect-
 
-[00:24:16] Heather Anne Harder:  
-In each of twenty.
+[00:24:15] Heather Anne Harder:  
+$5,000 in each twenty states.
 
-[00:24:18] Art Bell:  
-All right. I see.
+[00:24:17] Art Bell:  
+In each of twenty. All right.
+
+[00:24:18] Heather Anne Harder:  
+Mm-hmm.
+
+[00:24:19] Art Bell:  
+I see.
 
 [00:24:19] Heather Anne Harder:  
 It's a threshold of $100,000 that FEC recognizes as a credible candidate benchmark.
@@ -884,13 +890,19 @@ By the way, I'd like to make. I want to get this out early, so don't forget. As 
 All right, and those will be compiled. Yeah, I mean, with this big an audience, really, I do think if we make an effort, everybody to get at least each candidate asked once, if not more than once, then you're right. We can sort of figure something out at the end of it all if people will just go out and help.
 
 [01:33:38] Richard C. Hoagland:  
-All right, with all due respect to Joe, and it's a very good response to what we presented so far this evening. There's also an easy way around it. It's called redundancy. Remember, you know, one raindrop does not make a thunderstorm, but ten thousand, and you've got yourself a flood. The idea here is that it's not just one person or two people. It's ten people, twenty people, thirty people. If enough people start asking these questions, and they don't have to be just the questions on that website. I mean, we got intelligent listeners out there who have their own questions.
+All right, with all due respect to Joe, and it's a very good response to what we presented so far this evening. There's also an easy way around it. It's called redundancy. Remember, you know, one raindrop does not make a thunderstorm, but ten thousand, and you've got yourself a flood. The idea here is that it's not just one person or two people. It's ten people, twenty people, thirty people. If enough people start asking these questions, and they don't have to be just the questions on that website. I mean, we got intelligent listeners out there
+
+[01:34:06] Art Bell:  
+Sure.
+
+[01:34:06] Richard C. Hoagland:  
+who have their own questions.
 
 [01:34:07] Art Bell:  
 Sure.
 
 [01:34:08] Richard C. Hoagland:  
-Sure. The fact of the matter is that there is a trend, and the press are going to say, "Hey, wait a minute. These are things the American people really give a damn about. And it's novel. It's new. It's not taxes. It's not Social Security. It's not education. It's not health care."
+The fact of the matter is that there is a trend, and the press are going to say, "Hey, wait a minute. These are things the American people really give a damn about. And it's novel. It's new. It's not taxes. It's not Social Security. It's not education. It's not health care."
 
 [01:34:20] Art Bell:  
 It's even entertaining, and they'll like that.
@@ -1639,7 +1651,13 @@ No, no, no, not the parachute. I'm sorry, not not the Hubble. The Hubble could n
 Oh, that's right. It was the Surveyor in orbit. Thank you. That's right.
 
 [02:15:56] Richard C. Hoagland:  
-The Surveyor. But you brought up something else that my source tonight said. What? And again, well, first of all, let me let me qualify. The reason I'm not broadcasting his name, he gave me his full name and where he works and all this, is because I promised him not to, because he was terrified of his job.
+The Surveyor. But you brought up something else that my source tonight said.
+
+[02:16:01] Art Bell:  
+What?
+
+[02:16:02] Richard C. Hoagland:  
+And again, well, first of all, let me let me qualify. The reason I'm not broadcasting his name, he gave me his full name and where he works and all this, is because I promised him not to, because he was terrified of his job.
 
 Furthermore, his wife did not want him to call me at all, and I could hear her in the background during the conversation, being very upset and agitated. He was even talking to me. There is fear in the minds and hearts of these. But communicate to the candidates that this level of secrecy, this black ops nonsense, has gone to the level where people working in conjunction with a civilian space agency think they're taking their life or their job in their hands when they pick up the phone and talk to it.
 

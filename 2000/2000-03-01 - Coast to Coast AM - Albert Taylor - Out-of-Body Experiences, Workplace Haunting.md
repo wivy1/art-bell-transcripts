@@ -143,10 +143,10 @@ Okay, are you on a cellular?
 Yes, I am.
 
 [00:26:11] Art Bell:  
-You are. Okay. Well, sounds pretty good for as cellulars go, actually. I'm hearing a beeping sound in the background. Is that, that's...
+You are. Okay. Well, sounds pretty good for as cellulars go, actually. I'm hearing a beeping sound in the background. Is that-
 
 [00:26:20] Caller 1:  
-Always there every time I'm at my work. I don't know why.
+That's always there every time I'm at my work. I don't know why.
 
 [00:26:25] Art Bell:  
 Must be the machines.
@@ -431,13 +431,19 @@ Oh, what did he use to trap the ghost?
 Right. Just out of curiosity.
 
 [00:34:38] Art Bell:  
-He used some kind of microwave bug zappers. But you know, to and he had it somehow. He had trapped it in in a specific area. That was Rodney, actually. Ghost's name was Rodney, and it was. I wouldn't be depending on doing that, you know, in such a big area as a machine shop. Right.
+He used some kind of microwave bug zappers. But you know, to and he had it somehow. He had trapped it in in a specific area. That was Rodney, actually. Ghost's name was Rodney, and it was. I wouldn't be depending on doing that, you know, in such a big area as a machine shop.
 
 [00:35:05] Caller 1:  
-Well, thank you for your time, sir.
+Right. Well, thank you for your time, sir.
 
 [00:35:07] Art Bell:  
-Well, hey, listen, do what your gut tells you to do, man. All right. All right. Thanks. See you. Good luck. Let us know. Call us back. And Margaret's not even there. From the, she's going to tell the whole echelon story. I'm telling you, that's too odd. Just too odd. Where is Margaret? West of the Rockies, you're on the air. Hello.
+Well, hey, listen, do what your gut tells you to do, man. All right?
+
+[00:35:13] Caller 1:  
+All right. Thanks.
+
+[00:35:14] Art Bell:  
+See you. Good luck. Let us know. Call us back. And Margaret's not even there. From the, she's going to tell the whole echelon story. I'm telling you, that's too odd. Just too odd. Where is Margaret? West of the Rockies, you're on the air. Hello.
 
 [00:35:34] Caller 2 (Towasi):  
 Hello, Art Bell. This is Towasi calling from Eugene, Oregon.
@@ -1528,13 +1534,19 @@ Well, what's interesting about SDI, it's multi-layered. So you don't just have o
 Like a slinky.
 
 [01:27:11] Albert Taylor:  
-Oh, definitely. And then there's another vehicle that I really found fascinating. I can't remember the name of it right now, but I remember when we were testing it that it's capable of actually hovering in in not only in Earth's atmosphere, but you know, it's it matter of fact, it can hover in a room, which is fascinating. And that thing can move laterally and forward and all of that to home in on its target. Whoa! Yeah, it's incredible. Using
+Oh, definitely. And then there's another vehicle that I really found fascinating. I can't remember the name of it right now, but I remember when we were testing it that it's capable of actually hovering in in not only in Earth's atmosphere, but you know, it's it matter of fact, it can hover in a room, which is fascinating. And that thing can move laterally and forward and all of that to home in on its target.
+
+[01:27:36] Art Bell:  
+Whoa!
+
+[01:27:36] Albert Taylor:  
+There's- Yeah, it's incredible. Matter of fact, I-
 
 [01:27:38] Art Bell:  
-What kind of propulsion? Oh,
+Using what kind of propulsion to-
 
 [01:27:42] Albert Taylor:  
-It uses-it's nothing really that odd. It has nozzles and things like that. And matter of fact, they fire off. They almost sound like the old pulse jets. Do you remember those?
+Oh, it uses-it's nothing really that odd. It has nozzles and things like that. And matter of fact, they fire off. They almost sound like the old pulse jets. Do you remember those?
 
 [01:27:51] Art Bell:  
 Sure.
@@ -1980,10 +1992,10 @@ Well, that's just the tip of the iceberg. She was something else. She was the sp
 Well,
 
 [01:50:29] Albert Taylor:  
-Let's say that. But okay, now let's back up to the International Association of Near Death
+Let's say that. But okay, now let's back up to the International Association of Near Death Studies.
 
 [01:50:35] Art Bell:  
-Studies. Yes.
+Yes.
 
 [01:50:36] Albert Taylor:  
 A lot of people, 8 million people in the United States have had near-death experiences. Out of that percentage, a small, very, very small, maybe even 1% or less, actually have negative experiences. I mean, maybe, maybe. Let's just say 5%.
@@ -2019,13 +2031,19 @@ That's why you and I are always arguing about this,
 Right? Now this is the thing, though. This is the kicker that I found. Out of all the people who've had a near-death experience, most of them, except for Dannion, he's so fortunate. He's had three. Most people have one, one experience, and usually they don't understand it at the time, and maybe it was before the term near death was coined, and now they talk about it, and it's been years later on what they remember. One of the things that I found that if I were to just tell you about my first out-of-body experience, and if that were the only experience I'd ever had, it would be totally wrong and totally based on fear and totally negative because I was so afraid and horrible things happened. But I found out that a lot of the things that happen, I was creating. Because when you get in that state, it's almost like becoming a genie. Any kind of things you think about can manifest, but it doesn't mean that it's real. It can just contaminate the out-of-body experience that you're having.
 
 [01:52:45] Art Bell:  
-So you're saying then that an out-of-body experience is like an acid trip, set and setting. You know,
+So you're saying then that an out-of-body experience is like an acid trip, set and setting. You know, all of a sudden you're-
 
-[01:52:51] Albert Taylor:  
-All of a sudden you're. It's like having magical powers almost. You're having it.
+[01:52:52] Albert Taylor:  
+It's like having magical powers almost.
 
 [01:52:54] Art Bell:  
-Really, it's like having a bad acid trip, right? Right?
+You're having-
+
+[01:52:54] Albert Taylor:  
+Really.
+
+[01:52:55] Art Bell:  
+It's, it's like having a bad acid trip, right? Right?
 
 [01:52:57] Albert Taylor:  
 It's not. It can be very, very frightening.
@@ -2993,7 +3011,13 @@ No.
 to lead you to believe that there is an existence after death, because you would have to conclude logically in your own mind that, insofar as that experience was concerned, it's a function of a normal human living brain.
 
 [02:45:22] Albert Taylor:  
-Right. No, that didn't convince me at all. Nothing more. Leaving the body and moving around the room-that is not what did it.
+Right. Now that, that didn't convince me at all.
+
+[02:45:27] Art Bell:  
+Nothing more.
+
+[02:45:27] Albert Taylor:  
+Leaving the body and moving around the room-that is not what did it.
 
 [02:45:28] Art Bell:  
 But what did apparently do it was the meeting with this entity.
@@ -3328,7 +3352,10 @@ Do not fear. And I understand that's easy to say, but don't worry, you will retu
 [03:04:17] Caller 13:  
 All right. Thank you.
 
-[03:04:19] Art Bell:  
+[03:04:21] Albert Taylor:  
+Mm-hmm.
+
+[03:04:21] Art Bell:  
 Yeah. Well, that's reassuring. I mean, lose your keys or your wallet-that's bad enough.
 
 [03:04:23] Albert Taylor:  
@@ -3341,7 +3368,13 @@ Lose your body, and it's very traumatic. It's extremely.
 It's hard to find a new one.
 
 [03:04:28] Art Bell:  
-Yeah. You can't go down there and fill out a card and get a new one. First time, reissue. First-time caller line. You're on the air with Albert Taylor.
+Yeah. You can't go down there and fill out a card and get a new one. First time-
+
+[03:04:33] Albert Taylor:  
+Reissue.
+
+[03:04:33] Art Bell:  
+Yeah, reissue. First-time caller line. You're on the air with Albert Taylor.
 
 [03:04:37] Caller 14 (Andrew):  
 Hi, Art. This is Andrew from Boston.

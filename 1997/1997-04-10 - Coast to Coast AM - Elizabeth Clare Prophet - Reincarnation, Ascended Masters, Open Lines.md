@@ -518,13 +518,13 @@ And these souls who took their lives also had that option of free will. Now, if 
 Well, my question though goes now more to what you think is in store for us. I guess you have been handed some information. Hopefully, I, I guess you have that we don't have regarding our future. Can you tell us what you know?
 
 [00:52:25] Elizabeth Clare Prophet:  
-I think that the future can be bright if we walk in the footsteps of the great religious reformers of all time,
+I think that the future can be bright if we walk in the footsteps of the great religious reformers of all time.
 
 [00:52:37] Art Bell:  
-And
+Mm-hmm.
 
 [00:52:39] Elizabeth Clare Prophet:  
-I think that if we decide to go into drugs and allow our children to do so, we allow our civilization to go down.
+And I think that if we decide to go into drugs and allow our children to do so, we allow our civilization to go down.
 
 [00:52:47] Art Bell:  
 Exactly.

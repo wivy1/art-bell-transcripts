@@ -445,7 +445,13 @@ Wow. All of this is difficult to get your mind around. It seems to me that if yo
 Yeah.
 
 [00:47:46] Art Bell:  
-Not quite, but really round. So yes, you do come back to where you started. But-
+Not quite, but really round.
+
+[00:47:47] Janna Levin:  
+Yeah.
+
+[00:47:48] Art Bell:  
+So yes, you do come back to where you started. But-
 
 [00:47:50] Janna Levin:  
 That's right.

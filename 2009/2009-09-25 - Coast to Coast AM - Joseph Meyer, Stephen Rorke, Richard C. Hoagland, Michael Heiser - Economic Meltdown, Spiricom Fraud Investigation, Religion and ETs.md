@@ -829,10 +829,10 @@ Yeah.
 The other thing that happened is that I got called before you and I hitched up. Art, I got called by Christian radio networks, including one very bright guy out there in Southern California. And what astonished me, I had been on Good Morning America. I'd been on what's the one on ABC? Not that's Good Morning America. I'd been on with Charlie. I'd been on
 
 [01:34:59] Art Bell (recording):  
-Yes,
+Yes, yeah.
 
 [01:35:00] Richard C. Hoagland (recording):  
-Yeah, all the mainstream shows. The most penetrating, the most careful, thoughtful presentation of our data, and I've got the tape to date. Then was done by CBN by the Christian Broadcasting Network, by Pat Robertson, 700 Club.
+All the mainstream shows. The most penetrating, the most careful, thoughtful presentation of our data, and I've got the tape to date. Then was done by CBN by the Christian Broadcasting Network, by Pat Robertson, 700 Club.
 
 [01:35:19] Michael Heiser (recording):  
 What do you make of that, Art?
@@ -940,7 +940,7 @@ Boy, talk about having your cake and eating it too.
 No, it's
 
 [01:41:43] Art Bell (recording):  
-Ah yeah yeah. In other words, we were here with the dinosaurs, Mike. We were here with the dinosaurs created. Boom, just down there like that.
+Ay yi yi. In other words, we were here with the dinosaurs, Mike. We were here with the dinosaurs created. Boom, just down there like that.
 
 [01:41:50] Michael Heiser (recording):  
 No,
@@ -1432,7 +1432,7 @@ Well, do we want to really give it away?
 No, but-
 
 [02:09:57] Richard C. Hoagland (recording):  
-Because he's got some really cool-
+Because we've got some really cool-
 
 [02:09:58] Art Bell (recording):  
 Oh yeah, we do want to give it away.
@@ -1501,16 +1501,25 @@ I think that the Christian community needs to be exposed again to what Richard's
 Yes, it's the non-negotiables.
 
 [02:13:22] Michael Heiser (recording):  
-That doesn't the fact that there is a non-negotiable does not damage the pursuit of what Richard is trying to do. In other words, does everyone have to agree 100% with Richard Hoagland to say yes?
+That doesn't the fact that there is a non-negotiable does not damage the pursuit of what Richard is trying to do. In other words, does everyone have to agree 100% with Richard Hoagland
 
 [02:13:37] Art Bell (recording):  
-No, but
+No, but-
+
+[02:13:37] Michael Heiser (recording):  
+To say yes,
 
 [02:13:39] Art Bell (recording):  
-No,
+No, the lar-
 
 [02:13:39] Michael Heiser (recording):  
-They're onto something, and this matters.
+You're onto something,
+
+[02:13:41] Art Bell (recording):  
+Yes.
+
+[02:13:41] Michael Heiser (recording):  
+And this matters?
 
 [02:13:42] Art Bell (recording):  
 But the larger issue here is not whether Richard is precisely right or wrong. It's even a larger issue. It's well, there probably are aliens, and if their presence, if
@@ -1528,10 +1537,13 @@ If it didn't bother Aquinas, you know, I'll give you another name: C.S. Lewis. V
 Perelandra, Out of the Silent Planet.
 
 [02:14:28] Michael Heiser (recording):  
-Perelandra, Out of the Silent Planet, That Hideous Strength, where he dealt with this. I mean, this is old stuff that Christian theologians have tackled.
+Perelandra, Out of the Silent Planet, That Hideous Strength, where he dealt with this. I mean, this is old stuff
 
 [02:14:34] Art Bell (recording):  
 Is our-
+
+[02:14:35] Michael Heiser (recording):  
+That Christian theologians have tackled.
 
 [02:14:36] Art Bell (recording):  
 Is our origin negotiable?
@@ -1642,13 +1654,19 @@ Well, sure.
 I read you that paragraph so that you could all out there listen to the overwhelming political fears inspired by Brookings. They're not concerned about Christians believing this or believing that. They're concerned about fundamentally religious people of many different stripes enacting their beliefs at the ballot box.
 
 [02:19:52] Art Bell (recording):  
-Let me tell you something, brother. In our Constitution, religion and the state are separated. But in reality, in politics, there is nothing at all separated.
+Let me tell you something, brother. In our Constitution, religion and the state are separated. But in reality, in politics,
+
+[02:20:00] Richard C. Hoagland (recording):  
+Oh, look at Jerry Falwell.
+
+[02:20:01] Art Bell (recording):  
+There is nothing at all separated.
+
+[02:20:02] Richard C. Hoagland (recording):  
+Look at- Well, what I'm-
 
 [02:20:03] Art Bell (recording):  
-Well, and politicians have to act all the time with religious belief in mind.
-
-[02:20:09] Art Bell (recording):  
-Oh, you bet.
+And politicians have to act all the time with religious belief in mind. Oh, you bet.
 
 [02:20:10] Richard C. Hoagland (recording):  
 What Brookings did not forecast, which I found interesting in hindsight, is the rise of the fundamentalist Christian political perspective in the central mainstream American body politic, particularly in the 1980 election?

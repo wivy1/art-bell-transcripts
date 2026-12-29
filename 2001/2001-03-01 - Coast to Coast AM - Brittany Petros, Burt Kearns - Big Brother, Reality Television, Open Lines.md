@@ -202,13 +202,25 @@ All right,
 You know what I mean.
 
 [00:16:06] Art Bell:  
-Well, I told you I was sitting watching on the web, and those who watched on the web saw an awful lot more than those who watched on television. Yeah. They made up what a 30-minute show every night.
+Well, I told you I was sitting watching on the web, and those who watched on the web saw an awful lot more than those who watched on television.
+
+[00:16:14] Brittany Petros:  
+Yeah.
+
+[00:16:14] Art Bell:  
+Because they made up what, a 30-minute show every night.
 
 [00:16:16] Brittany Petros:  
 Yeah.
 
 [00:16:16] Art Bell:  
-And there were only certain things they could use, and a lot of things they couldn't use.
+And there were only certain things they could use,
+
+[00:16:18] Brittany Petros:  
+Yeah.
+
+[00:16:19] Art Bell:  
+and a lot of things they couldn't use.
 
 [00:16:20] Brittany Petros:  
 Yeah.
@@ -982,7 +994,13 @@ One thing that Big Brother did show is that reality is often boring. It's not a 
 Well, as you considered possibly producing that TV show, what were your thoughts about how you would have produced it? Would it have been different than what we saw on TV?
 
 [00:54:12] Burt Kearns:  
-Were I producing Big Brother, first of all, I would have begged them not to put it on every night. I think it would also depend on which characters you're following every day. They tried to split it up a lot, as far as you know who they were following and what kind of action was going on. Right. The worst thing about the show, and not that it was a bad show, was that the TV audience was allowed to vote every week. So I found that the most compelling characters were getting thrown off the show.
+Were I producing Big Brother, first of all, I would have begged them not to put it on every night. I think it would also depend on which characters you're following every day. They tried to split it up a lot, as far as you know who they were following and what kind of action was going on.
+
+[00:54:30] Art Bell:  
+Right.
+
+[00:54:31] Burt Kearns:  
+The worst thing about the show, and not that it was a bad show, was that the TV audience was allowed to vote every week. So I found that the most compelling characters were getting thrown off the show.
 
 [00:54:41] Art Bell:  
 That's right.
@@ -1456,7 +1474,13 @@ Yeah.
 You just want them to just get rid of.
 
 [01:29:51] Art Bell:  
-So they've tried a couple of things, you know, adding a lot of money. I think they're almost up to $2 million or something, unless somebody won. I haven't seen it in a while. Yeah. They've tried a number of things to spruce it up. The host was a good host. There's no question about that. He did a great job.
+So they've tried a couple of things, you know, adding a lot of money. I think they're almost up to $2 million or something, unless somebody won. I haven't seen it in a while.
+
+[01:29:59] Burt Kearns:  
+Yeah.
+
+[01:30:00] Art Bell:  
+But they've tried a number of things to spruce it up. The host was a good host. There's no question about that. He did a great job.
 
 [01:30:05] Burt Kearns:  
 He's great.
@@ -2716,7 +2740,19 @@ Yeah.
 Oh yeah.
 
 [02:38:29] Art Bell:  
-Maybe even cocaine. They found. Yeah. In other words, he did some writings that were interpreted one way, but now they're beginning to interpret them another way because they found pipes with apparent traces of marijuana, cocaine, and maybe even cocaine.
+Maybe even cocaine. They found-
+
+[02:38:31] Burt Kearns:  
+Yeah.
+
+[02:38:32] Art Bell:  
+In other words, he did some writings that were interpreted one way, but now they're beginning to interpret them another way because they found pipes with apparent traces of marijuana.
+
+[02:38:43] Burt Kearns:  
+Cocaine, and-
+
+[02:38:43] Art Bell:  
+And maybe even cocaine.
 
 [02:38:45] Burt Kearns:  
 Yeah.

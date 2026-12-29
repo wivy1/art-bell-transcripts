@@ -323,10 +323,16 @@ There you go. Hey, Art, one more comment on that drunk that the cops were chasin
 Can you imagine that? Trying to make shoes out of toilet paper.
 
 [00:20:18] Caller 5:  
-Well, it just goes to show you when it comes to alcoholics, they don't know which end is up when it comes to used toilet paper. Have a good one, Art.
+Well, it just goes to show you when it comes to alcoholics, they don't know which end is up when it comes to used toilet paper. Have a good one, Art. Thanks, buddy.
 
-[00:20:26] Art Bell:  
-Thanks, buddy. Bye, bye. Goodbye. I, of course, have a copy of the top ten stories in 1998 from the Associated Press. I also have a copy of the top ten UFO-related news stories of 1998. But we'll hold these both for our show about predictions. That's coming up at the end of this week. Toward the end of this week, this gives you, the audience, the chance to make a numbered prediction that will be recorded, and put in the Bell vault for a year and then dredged out to embarrass those who made it last year, or perhaps in some cases to praise them. This is Coast to Coast AM.
+[00:20:27] Art Bell:  
+Yeah.
+
+[00:20:28] Caller 5:  
+Bye-bye.
+
+[00:20:29] Art Bell:  
+Goodbye. I, of course, have a copy of the top ten stories in 1998 from the Associated Press. I also have a copy of the top ten UFO-related news stories of 1998. But we'll hold these both for our show about predictions. That's coming up at the end of this week. Toward the end of this week, this gives you, the audience, the chance to make a numbered prediction that will be recorded, and put in the Bell vault for a year and then dredged out to embarrass those who made it last year, or perhaps in some cases to praise them. This is Coast to Coast AM.
 
 [00:23:18] Art Bell:  
 From the front page of the San Francisco Examiner, and from the science writer, I think it's Keay Davidson. If you thought San Francisco's mega blackout was bad, just wait until mid 2000 when our old friend the sun turns against us. Like Norman Bates in Psycho, the sun goes a little crazy now and then by hurling million-degree fireballs and star-sized electrically charged clouds toward Earth. Its next celestial fit is likely to come in mid 2000, possibly even as early as next summer, and could bring continent-sized power outages, global cell phone screw ups, and other techno mishaps that could make the December blackout in San Francisco look like a burned-out refrigerator light bulb. He goes on, quote, "We're more vulnerable to such electrical cataclysms than we used to be because of the increasing interconnection of society." Certainly, right about that. He is one of many scientists who study the sun's 11-year bouts of manic-depressed behavior. I don't know why I would have used that phrase. Consider the new power grids used by deregulated utilities seeking cheap electrical power. The lines extend thousands of miles, linking Canadian hydroelectric dams to Southern California. The bigger they are, the harder they fall, goes an old saying, and nothing illustrates that better than these super long power lines, which could go quote as dead as dried noodles during a big solar storm. The results: imagine being stuck in a Muni tunnel - that's San Francisco talk - for hours, or eating melted ice cream from an on the blink fridge, all because the sun has just undergone one of its periodic nervous breakdowns. Its next peak of violence, technically known as solar maximum, is expected in mid 2000. So there you have it. And it's interesting that the sun should be the subject because it's going to be discussed by Robert Ghost Wolf shortly. Our sun.
@@ -817,7 +823,7 @@ All right, we'll come back to that. Associated Press, today. This is today's sto
 That's it. I mean, animals of all sorts at the lower end of the chain, albeit, but nevertheless, creatures of the earth are beginning to die out. There's got to be a big, big message there.
 
 [01:03:19] Robert Ghost Wolf:  
-There's a big message. What are people going to hear it? This goes on now with the sun. Two years ago, essentially two years ago, there was an alignment, and the alignment happened between the planets and the constellations. And basically, somehow the sun didn't get into the right position the way it should have been, which is an important thing I think to bring out as we go through prophecies, people very often confuse prophet, psychic,
+There's a big message. But are people going to hear it? This goes on now with the sun. Two years ago, essentially two years ago, there was an alignment, and the alignment happened between the planets and the constellations. And basically, somehow the sun didn't get into the right position the way it should have been, which is an important thing I think to bring out as we go through prophecies, people very often confuse prophet, psychic,
 
 [01:03:52] Art Bell:  
 I know,
@@ -1128,7 +1134,13 @@ You sound nervous. You know, you're on national radio.
 Yeah, I caught onto that.
 
 [01:35:05] Art Bell:  
-That's really-he's telling me a true story now. That it's where it occurred. You helped him find my website.
+That's really-he's telling me a true story now, that it's-
+
+[01:35:08] Caller 13 (Deborah):  
+Yeah.
+
+[01:35:08] Art Bell:  
+It's the way it occurred? You helped him find my website?
 
 [01:35:11] Caller 13 (Deborah):  
 Yeah, I had just been up there, and I had had a similar problem where I got this error message that said something about could not locate server, and what I had to do was click the OK button and hit enter each, and I did that about five times and I finally got on. When he did, when he got the error message, I just hit enter once and it just automatically brought us to your webpage.
@@ -1260,7 +1272,13 @@ These are NASA photographs taken by SOHO. Let me explain. They're not taken as s
 All right.
 
 [01:40:56] Robert Ghost Wolf:  
-And if we go to the, are you at the Stargate page? Two. We can go through this linearly.
+And if we go to the, are you at the Stargate page?
+
+[01:41:01] Art Bell:  
+Um.
+
+[01:41:02] Robert Ghost Wolf:  
+Two. We can go through this linearly.
 
 [01:41:05] Art Bell:  
 Okay. Listen, I'm telling you right now, there are going to be you know gazillions of people going up there very quickly, and so it's going to be very, very difficult.
@@ -1293,10 +1311,13 @@ Well, even stay with this shot for just a second, SOHO One. It's very clear. It'
 Right?
 
 [01:43:01] Art Bell:  
-And they come through quite clearly. I see no other artifacts. What would be called artifacts, but this object to the left of the sun, which looks like the rear end of an Edsel.
+And they come through quite clearly. I see no other artifacts. What would be called artifacts, but this object to the left of the sun-
+
+[01:43:12] Robert Ghost Wolf:  
+Which looks like the rear end of an Edsel.
 
 [01:43:15] Art Bell:  
-It well, or you know, some would say a flying saucer. It kind of looks like a flying saucer, frankly, Robert. A ship.
+It- well, or you know, some would say a flying saucer. It kind of looks like a flying saucer, frankly, Robert. A ship.
 
 [01:43:24] Robert Ghost Wolf:  
 Well, yeah, you could say that, but NASA said it's Mars.

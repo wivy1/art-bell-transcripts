@@ -1470,7 +1470,7 @@ Hi, Art.
 Hi.
 
 [01:53:11] Caller 7:  
-Hi. I don't want to say who I am or anything.
+Hi. I don't want to say who I am or anything, but-
 
 [01:53:15] Art Bell:  
 That's fine.

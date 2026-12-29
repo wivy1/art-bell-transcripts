@@ -456,7 +456,13 @@ All right, Ben on Skype, you're on the air.
 Yeah, hi, Art.
 
 [01:26:13] Art Bell:  
-Hi. Back away from your micro- just a little bit. You're loud.
+Hi. Back away from your micro-
+
+[01:26:14] Caller 3 (Ben):  
+Doctor-
+
+[01:26:14] Art Bell:  
+Just a little bit. You're loud.
 
 [01:26:16] Caller 3 (Ben):  
 There you go. Pardon me. So, doctor, just a quick question. It's clear that you're definitely an expert on climatology and especially global warming and climate change. But I'm just curious when you make a statement that a policy such as taxation or carbon tax, you're not an economist or a sociologist, correct?

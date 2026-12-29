@@ -568,8 +568,17 @@ What happens, of course, is a terrible kind of split develops between the child 
 [00:48:47] Art Bell:  
 Sure.
 
+[00:48:48] Budd Hopkins:  
+So-
+
 [00:48:48] Art Bell:  
-All right, Budd. One other thing you brought up politics. So one question, then we'll go to the phones, and that is, this administration-they've revealed an awful lot about the nuclear testing and a bunch of other baloney that's going on. What kind of hopes do you have that they're going to release information or what they know about UFOs?
+All right, Budd. One other thing you brought up politics. So one question, then we'll go to the phones,
+
+[00:48:52] Budd Hopkins:  
+Sure.
+
+[00:48:52] Art Bell:  
+And that is, this administration-they've revealed an awful lot about the nuclear testing and a bunch of other baloney that's going on. What kind of hopes do you have that they're going to release information or what they know about UFOs?
 
 [00:49:04] Budd Hopkins:  
 Well, my hopes are slender, sad to say. I mean, I, we have been hearing day after year after year after year that this is the year, and they're going to come clean and so on and so forth. I honestly don't see how they can do that without really terrifying the country. They've put themselves in a completely terrible position by the government cover-up program because by denigrating the experiences of literally millions of people. They're really saying you didn't have these experiences. You're either made them up, you're a liar, or you're mentally ill. It didn't happen. Some some problem psychologically.

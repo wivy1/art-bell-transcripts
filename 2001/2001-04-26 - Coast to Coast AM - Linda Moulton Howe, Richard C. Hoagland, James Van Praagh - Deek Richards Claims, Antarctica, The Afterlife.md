@@ -80,13 +80,13 @@ I did do some military service that I am very proud of for six years. I was in t
 But you do not- or there is not a single thing that you said about this crash and retrieval operation that is true.
 
 [00:05:13] Deek Richards (recording):  
-Nope.
+About the- no.
 
-[00:05:16] Linda Moulton Howe (recording):  
-It's all made up.
+[00:05:14] Linda Moulton Howe (recording):  
+It's all made up. It's all made up.
 
 [00:05:17] Deek Richards (recording):  
-It was. It was. It was all made up. It was an Air Force jet aircraft that did crash. Yes, it was. And that was what I got this from.
+Yeah, it was. It was. It was all made up. It was an Air Force jet aircraft that did crash. Yes, it was. And that was what I got this from.
 
 [00:05:29] Linda Moulton Howe:  
 Even though this man seems to be a chronic liar or calculated misinformer, Art, over the years there have been serious military and civilian eyewitnesses who have reported many strange aircraft over Germany, even some at Fulda Gap.
@@ -377,7 +377,13 @@ Sounds like a mockingbird to me.
 Fluttering on the lawn.
 
 [00:30:21] Richard C. Hoagland:  
-On the lawn. Just keep that image, folks, in mind. The mockingbird fluttering away while the real story goes in the other direction.
+On the lawn. Just keep that image, folks, in mind. The mockingbird fluttering away while-
+
+[00:30:24] Art Bell:  
+Yeah.
+
+[00:30:25] Richard C. Hoagland:  
+The real story goes in the other direction.
 
 [00:30:26] Art Bell:  
 That's real.

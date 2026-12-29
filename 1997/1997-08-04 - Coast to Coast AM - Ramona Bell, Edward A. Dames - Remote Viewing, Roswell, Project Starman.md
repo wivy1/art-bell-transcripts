@@ -2420,16 +2420,22 @@ I think you're mixing a lot of things together here. Ed, did you say aliens are 
 There is a race. I would not call them aliens for other reasons. I'd say they're very, very similar to ourselves genetically. They're similar. So I don't call them aliens.
 
 [03:03:45] Caller 16 (Kathy):  
-Okay, they are watching it.
+Okay, they are watching us.
 
 [03:03:46] Art Bell:  
 Yes.
 
 [03:03:47] Ed Dames:  
-Yes. They are angry. Yes.
+Yes.
+
+[03:03:47] Caller 16 (Kathy):  
+They are angry.
+
+[03:03:48] Ed Dames:  
+Yes.
 
 [03:03:49] Caller 16 (Kathy):  
-Why are they angry?
+All right. Why are they angry?
 
 [03:03:51] Ed Dames:  
 Because this is their. This is a home. Think of them as colonists.

@@ -1958,7 +1958,13 @@ I sent you a fax some time back about how I'd gone to Sunspot National Solar Obs
 Right.
 
 [02:39:27] Caller 15 (Tim):  
-Last summer, and how those people over there were getting a little bit on edge about the way the Earth or the Sun has been acting. Right. So it kind of blends into what Major Dames is saying here, but also what I was going to say too was there's a couple of Marian prophecies coming out of Bosnia, right? That say, number one, that there would be an event which allows everyone to see each other or see ourselves as God sees us, so to speak. We would be able to see ourselves truly as we are, and that was kind of like a precursor to when Our Lady describes it as being fire falling from the sky afterwards. So there's a kind of synchronicity to these prophecies and what Major James is saying here.
+Last summer, and how those people over there were getting a little bit on edge about the way the Earth or the Sun has been acting.
+
+[02:39:35] Art Bell:  
+Right.
+
+[02:39:36] Caller 15 (Tim):  
+So it kind of blends into what Major Dames is saying here, but also what I was going to say too was there's a couple of Marian prophecies coming out of Bosnia, right? That say, number one, that there would be an event which allows everyone to see each other or see ourselves as God sees us, so to speak. We would be able to see ourselves truly as we are, and that was kind of like a precursor to when Our Lady describes it as being fire falling from the sky afterwards. So there's a kind of synchronicity to these prophecies and what Major James is saying here.
 
 [02:40:12] Art Bell:  
 Dames.

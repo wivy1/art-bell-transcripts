@@ -686,14 +686,20 @@ Yes, relevant. Yes.
 [01:21:23] Art Bell:  
 Would you imagine that the person who wrote this had been privy in some way to the original text?
 
-[01:21:30] Malachi Martin:  
-Yes.
+[01:21:29] Malachi Martin:  
+Yes. Yes.
 
 [01:21:30] Art Bell:  
-Yes.
+Yes?
 
 [01:21:31] Malachi Martin:  
-Yes. Certainly. At least, at least by word of mouth, if not by
+Yes. Yes. Certainly.
+
+[01:21:32] Art Bell:  
+Oh, my.
+
+[01:21:32] Malachi Martin:  
+At least, at least by word of mouth, if not by
 
 [01:21:35] Art Bell:  
 I understand
@@ -1689,10 +1695,10 @@ All right. Well. Okay. I can almost answer that. I would say that a medical diag
 Spiritual, yes.
 
 [02:17:06] Art Bell:  
-There are many older people in this country now, worldwide. In fact, we're living longer, and dementia occurs. Dementia of various sorts begins to occur in people, and it's very easy to mistake that for something that would require an exorcism, and you'd have to go an awful long way before you would make that determination. Is that right, ma'am?
+There are many older people in this country now, worldwide. In fact, we're living longer, and dementia occurs. Dementia of various sorts begins to occur in people, and it's very easy to mistake that for something that would require an exorcism, and you'd have to go an awful long way before you would make that determination. Is that correct, Father?
 
-[02:17:28] Malachi Martin:  
-He's right.
+[02:17:27] Malachi Martin:  
+He's right, ma'am. He's right.
 
 [02:17:28] Art Bell:  
 Yeah. Okay.
@@ -2190,13 +2196,13 @@ Okay, try and get a hold of that picture. It's her last vision in 1929.
 I will do. That's great news. Can I ask you another question? Because sometimes you say this Pope is more attuned with the New World Order, but in other places, and I may have been misreading this, you say that he's opposed to it at the same time. Am I misreading?
 
 [02:37:46] Malachi Martin:  
-No, he's opposed to certain things. No,
+No, he's opposed to certain things in it.
 
 [02:37:48] Caller 16:  
-Certain things. Yes,
+Oh, certain things. Yes.
 
 [02:37:49] Malachi Martin:  
-Yeah, certain things. Then, but he his attitude is we can't stop the New World Order.
+Yeah, certain things in it, but he- he, his attitude is we can't stop the New World Order.
 
 [02:37:54] Caller 16:  
 Right.

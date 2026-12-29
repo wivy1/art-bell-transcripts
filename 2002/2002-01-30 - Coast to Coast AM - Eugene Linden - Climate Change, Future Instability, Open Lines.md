@@ -699,11 +699,17 @@ Yes.
 [00:44:41] Eugene Linden:  
 And temperatures dropped globally by about two degrees Celsius, and it threw the world into havoc. Actually, we'd all be speaking Norwegian were it not for the Little Ice Age, because that wiped out the Viking colonies up in Greenland and favored the maritime countries like Britain and France, and then the Little Ice Age died down, began to calm down about 150 years ago. Well, a little more than that, in the early 19th century. So the last 150 or so years has been relatively good weather, and during that period we've seen extraordinarily growth in economic development and in human numbers, and so our whole all you know are all our prosperity and everything else seems to be tied to this period of climate stability nested in climate stability.
 
-[00:45:37] Art Bell:  
-Simple, and going back, way back. Very simple equation. So it's a very simple equation. Then it's a good weather. It's a good economy.
+[00:45:36] Art Bell:  
+Simple and-
 
-[00:45:46] Eugene Linden:  
-Yes, that's right. Good weather, more food, more people, and so if climate changes, it portends instability. And then think about it again. We've now about 6 billion people on the planet. Population's grown extraordinarily, and so the stakes are that much higher.
+[00:45:37] Eugene Linden:  
+Going back, way back. And so if climate changes-
+
+[00:45:38] Art Bell:  
+Very simple equation. So it's a very simple equation then. It's a good weather. It's a good economy.
+
+[00:45:44] Eugene Linden:  
+Good weather, more people. Yes, that's right. Good weather, more food, more people, and so if climate changes, it portends instability. And then think about it again. We've now about 6 billion people on the planet. Population's grown extraordinarily, and so the stakes are that much higher.
 
 [00:46:07] Art Bell:  
 Define instability.
@@ -913,7 +919,13 @@ Laugh. Go ahead and laugh.
 It's getting close to that. I think that that's what's interesting about instability is it changes everything. On the other hand, you know xenophobia, fear of foreigners, and things like that would become more pronounced.
 
 [01:04:58] Art Bell:  
-And gee, we don't have that.
+Mm-hmm.
+
+[01:04:59] Eugene Linden:  
+And-
+
+[01:04:59] Art Bell:  
+Gee, we don't have that.
 
 [01:05:02] Eugene Linden:  
 I know. The borders have shut down, and that leads to other types of instability because another of the clues I choose for instability has to do with international migration.
@@ -1402,10 +1414,22 @@ Yeah, I was kind of hoping, but I might you know within a few years there might 
 I'm not sure I agree with all that, but okay.
 
 [01:46:50] Eugene Linden:  
-Well, anyway, the argument's been advanced. I find it plausible. There is a convergence of economic and environmental costs. For instance, in the Pacific Northwest, you have salmon fishermen against loggers, because the logging can affect the salmon stream and put the salmon fishermen out of work. In the Northeast, cod fishery, when it collapsed, it put 30,000 people out of work in Canada. In China, deforested the upper reaches of the Yangtze River, and then they had '98. They had these enormous floods as a result, killed 3,600 people, put 14 million homeless, and did about $8 billion in damage. That was the downstream people subsidizing the logging upstream. You have shrimp farmers in Thailand and in Ecuador who cut mangroves, and they're annoying the offshore fishermen because the fish that the offshore fishermen fish for spend their finger some of their early life in the mangroves. So there's a loser for every one of these things. Each of those losers is a political voice.
+Well, anyway, the argument's been advanced. I find it plausible. There is a convergence of economic and environmental costs. For instance, in the Pacific Northwest, you have salmon fishermen against loggers, because the logging can affect the salmon stream and put the salmon fishermen out of work. In the Northeast, cod fishery, when it collapsed, it put 30,000 people out of work in Canada. In China, deforested the upper reaches of the Yangtze River, and then they had '98. They had these enormous floods as a result, killed 3,600 people, put 14 million homeless, and did about $8 billion in damage. That was the downstream people subsidizing the logging upstream. You have shrimp farmers in Thailand and in Ecuador who cut mangroves, and they're annoying the offshore fishermen because the fish that the offshore fishermen fish for spend their finger some of their early life in the mangroves. So there's a loser for every one of these things.
+
+[01:47:54] Art Bell:  
+Certainly, you're correct.
+
+[01:47:54] Eugene Linden:  
+And each of those losers is a political voice.
 
 [01:47:56] Art Bell:  
-Certainly, you're correct, but all those are microcosms of human effect compared to a real rapid climate shift.
+Certainly, you're correct, but all those are microcosms of-
+
+[01:48:00] Eugene Linden:  
+Mm-hmm.
+
+[01:48:01] Art Bell:  
+Human effect compared to a real rapid climate shift.
 
 [01:48:07] Eugene Linden:  
 That's right.

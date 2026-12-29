@@ -1838,13 +1838,7 @@ The impression I got from what you were saying earlier was that because of what 
 I'm sorry. I read it the exact same way as this man in North Carolina. That you were in effect justifying his acquittal or his release, if you will, as a prisoner of war because of a tit-for-tat situation. You did say that, Douglas.
 
 [01:37:25] Douglas Palaschak:  
-Okay. Well, yes, it does have to do with Waco, absolutely.
-
-[01:37:27] Art Bell:  
-But
-
-[01:37:28] Douglas Palaschak:  
-Yeah, yeah. Okay. Well, yes.
+Okay. Well, yes, it does have to do with Waco, absolutely. But, yeah, yeah. Okay. Well, yes.
 
 [01:37:31] Art Bell:  
 So, we just declare this a little bitty war. We declare a truce, set him free, and go back then to the laws of the land as we normally live by them. Is that about right?

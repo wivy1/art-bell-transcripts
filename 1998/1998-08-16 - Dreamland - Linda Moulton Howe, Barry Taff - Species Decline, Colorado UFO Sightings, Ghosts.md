@@ -497,7 +497,13 @@ Right.
 And I said these aren't traumatic injuries; these are degenerative problems, and describe bone spurs and the whole bit. And she, I just saw the scans, and they were exactly what I saw in my mind. So what is it I'm doing, and how do I do it? And if I knew that, you know, I don't know. I mean, I probably would be living here right now.
 
 [00:50:07] Art Bell:  
-Okay, so now you began this odyssey at UCLA as sort of a, you said a pet psychic, the house pet psychic. Did they do a lot of work and testing on you?
+Okay, so now you began this odyssey at UCLA as sort of a, you said a pet psychic.
+
+[00:50:16] Barry Taff:  
+Right.
+
+[00:50:17] Art Bell:  
+The house pet psychic. Did they do a lot of work and testing on you?
 
 [00:50:22] Barry Taff:  
 Well, there were two studies done, and I said one was done by Dr. Moss, which was published in a medical journal, which mostly dealt with telepathy, but within that telepathy there was some clairvoyance sort of snuck in and some precognition snuck in, and that was the first hint to me, among many other things, that developed in our early remote viewing development work, was that this phenomena, what we call you know telepathic or clairvoyance or precognition, are all different aspects of the same thing. It's all determined by where and time, space and time, it appears to come from, and where we are when we perceive it. So it's all very subjective.
@@ -719,7 +725,19 @@ That manifestation of a human mind.
 That it's the product of a living human psyche. That, but we occasionally get those cases where, to anyone but you know anyone but a blind man, the evidence is all compiled up on one end, and that is that something of someone is still hanging around.
 
 [01:18:58] Art Bell:  
-Okay, let's take those 90% and throw them away, and talk about the 10%. In your opinion, if you document those 10%, how conclusive is the evidence?
+Okay, let's take those 90% and throw them away.
+
+[01:19:02] Barry Taff:  
+Mm-hmm.
+
+[01:19:02] Art Bell:  
+And talk about the 10%.
+
+[01:19:04] Barry Taff:  
+Mm-hmm.
+
+[01:19:05] Art Bell:  
+In your opinion, if you document those 10%, how conclusive is the evidence?
 
 [01:19:12] Barry Taff:  
 Well, I'll give you an example. One of the most, in my 30 years of work, the most spectacular case, bar none, what I call the Mount Everest of my cases, took place in 1976 in the Hollywood Hills. We call it the Hollymont case, and this is in chapter 1 in my book. And what makes this case unique is that no one was living in the house while I was investigated initially. That no pubescent adolescent children, no emotionally troubled or disturbed adults, and that we found a body buried under the house. 1922.
@@ -1358,10 +1376,7 @@ The whole thing is when you leave your body, what is it that leaves the body, an
 That's what I want to know.
 
 [02:20:44] Art Bell:  
-And is it really? Can we actually document that people leave their bodies?
-
-[02:20:54] Barry Taff:  
-There does seem to be a body of evidence.
+And is it really? Can we actually document that people leave their bodies? There does seem to be a body of evidence.
 
 [02:20:56] Barry Taff:  
 Reputational evidence. Yeah, some part, Dr. Charles Tart at UC Davis has done some of the most remarkable research, strongly suggesting that something quasi-tangible can be detected by perhaps animals or instrumentation, and certainly that we can bring back objective information remote from our body.
@@ -1469,16 +1484,22 @@ Although the government, I recall Hazel O'Leary walking out and saying, "We've b
 Oh yeah.
 
 [02:40:02] Art Bell:  
-I mean, an astounding revelation.
+I mean, an astounding revelation. Astounding.
 
 [02:40:05] Barry Taff:  
-Astounding. But I don't think these pale by comparison. You see, my attitude is this: our government has only a couple major concerns about the population. One is that they're governable. Panic stricken, anxiety ridden, you know, depressed, self-procuted population
+But I don't think these pale by comparison. You see, my attitude is this: our government has only a couple major concerns about the population. One is that they're governable. Panic stricken, anxiety ridden, you know, depressed,
+
+[02:40:26] Art Bell:  
+Populace.
+
+[02:40:26] Barry Taff:  
+Self-defeated population
 
 [02:40:28] Art Bell:  
-Would not be governable. Right,
+Would not be governable.
 
 [02:40:29] Barry Taff:  
-And they the one they would not write checks every April 15 because they wouldn't care. If we're not the supreme rulers on this world. Why are they going to look up to the government and pay them their money every year?
+Right. And they would not write checks every April 15 because they wouldn't care. If we're not the supreme rulers on this world. Why are they going to look up to the government and pay them their money every year?
 
 [02:40:43] Art Bell:  
 Boy, are you right about that.

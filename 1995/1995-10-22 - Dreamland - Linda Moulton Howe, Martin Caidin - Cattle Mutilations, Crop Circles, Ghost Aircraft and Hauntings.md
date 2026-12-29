@@ -298,10 +298,10 @@ I don't disagree, Martin. I've been interviewed and misquoted enough times to si
 Exactly, unknown but reliable sources.
 
 [00:28:21] Art Bell:  
-You got
+You got exactly right.
 
-[00:28:21] Martin Caidin:  
-Exactly, which is actually a bad joke right down the damn line.
+[00:28:22] Martin Caidin:  
+Which is actually a bad joke right down the damn line.
 
 [00:28:25] Art Bell:  
 Yeah, I agree with you.
@@ -775,7 +775,7 @@ It could be an anti-magnetic levitator. We've had these for years. It could be w
 Well, this one made no noise, Martin-not even a whisper. Let Let me go to our wild card line. You're on the air with Martin Caidin. Hi.
 
 [01:13:43] Caller 3 (Owen):  
-Hello, Martin. Martin.
+Hello, Art and Martin.
 
 [01:13:44] Art Bell:  
 Hi. Where are you, sir?
@@ -835,13 +835,13 @@ Yeah.
 And the pilots decided to go after it. Three of the Mustangs did not have any oxygen. In fact, none of the Mustangs had oxygen aboard their aircraft. And three of the pilots quit at about 14 to 15 thousand feet and came back down. One pilot, Captain Thomas Mantell, just poured the coal to the P-51 and went after it as high and as fast as his Mustang would fly. He lost consciousness due to hypoxia, lack of oxygen. There was a farmer's wife who saw his P-51 come out of the sky with full power, doing about 650 or 700 miles an hour, just before it impacted the ground, the pilot was fighting to come out. One wing lifted, and the nose began to lift, and the airplane impacted. When this happened, I was in intelligence in the Continental Air Command at Mitchell Field. I was sent out to investigate it. That's why I have the kind of detail today.
 
 [01:16:07] Caller 4:  
-Okay, stand corrected.
+Okay, I stand corrected.
 
 [01:16:08] Art Bell:  
 All right. Well, we thank you.
 
 [01:16:10] Martin Caidin:  
-Not wrong. It's just what you heard.
+You're not wrong. It's just what you heard.
 
 [01:16:11] Art Bell:  
 All right. We thank you for the call. What happens, of course, is these stories get, as a natural course of events, embellished and changed a little bit. I guess, don't they?
@@ -910,7 +910,7 @@ Well, he asked about a very spooky story about some entities that were seen in V
 The big yellow.
 
 [01:18:39] Art Bell:  
-Oh, well, I'm glad you know what he's talking about. What is
+Oh, well, I'm glad you know what he's talking about. What is he-
 
 [01:18:42] Martin Caidin:  
 David Gower, who's now in Saint Louis, I believe, is a very large and very husky marine, and was leading a patrol into the bush in Vietnam. They were being followed by what they reported to be very large, hairy, about seven foot tall, strange beings that were more animal than human. And the being and they tried to get away from them, and suddenly they were attacked by them. And David went down on one knee and emptied his BAR into this one creature. Most of the slugs were seen going through the creature without any damage. Several hit him directly in the head and the chest because David was a marksman. And still the creature came at him. That's when David threw away his gun and started to run.

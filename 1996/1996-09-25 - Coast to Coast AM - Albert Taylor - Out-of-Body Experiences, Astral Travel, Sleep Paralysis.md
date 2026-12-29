@@ -28,7 +28,13 @@ It's great to have you, and I can't tell you, Albert, you just you wouldn't beli
 Wonderful.
 
 [00:15:36] Art Bell:  
-Really. Not everybody who feels it, Albert, thinks it's wonderful and great.
+Really?
+
+[00:15:36] Albert Taylor:  
+That's great.
+
+[00:15:38] Art Bell:  
+Not everybody who feels it, Albert, thinks it's wonderful and great.
 
 [00:15:42] Albert Taylor:  
 Right. I understand that.
@@ -94,10 +100,16 @@ I've also heard doctors say grand mal seizure.
 Ah, yeah, yeah. I think I've heard that.
 
 [00:17:42] Art Bell:  
-And then I've heard sleep apnea. You know that that I think it's where you can sometimes skip heartbeats or something like that.
+And then I've heard sleep apnea. You know that that I think it's where you can sometimes skip heartbeats or-
 
-[00:17:52] Albert Taylor:  
-Stop breathing for a few seconds.
+[00:17:50] Albert Taylor:  
+Mm-hmm.
+
+[00:17:50] Art Bell:  
+Something like that.
+
+[00:17:51] Albert Taylor:  
+Mm-hmm. Stop breathing for a few seconds.
 
 [00:17:53] Art Bell:  
 That's right. That's you know, and people who snore a lot, that sort of thing.
@@ -727,7 +739,19 @@ Do you remember the movie Flatliners?
 Yes.
 
 [01:09:00] Art Bell:  
-They induced clinical death to determine what was on the other side. That occurs naturally every day. People with heart attacks, strokes, you know, near death, right?
+They induced clinical death-
+
+[01:09:04] Albert Taylor:  
+Mm-hmm.
+
+[01:09:05] Art Bell:  
+To determine what was on the other side.
+
+[01:09:07] Albert Taylor:  
+Mm-hmm.
+
+[01:09:07] Art Bell:  
+That occurs naturally every day. People with heart attacks, strokes, you know, near death, right?
 
 [01:09:12] Albert Taylor:  
 Right.

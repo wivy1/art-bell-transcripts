@@ -62,7 +62,7 @@ Absolutely asleep. Sleep of the just.
 You slid from the dream state-
 
 [00:02:42] Richard C. Hoagland:  
-From this dream where I was exploring with other figures the concept of fear used as a control mechanism to where I suddenly realized there was something wrong and I really hurt. I felt really, really, really bad. There was a radiating sensation, pressure - the classic "elephant on your chest" kind of description.
+From this dream where I was exploring with other figures the concept of fear used as a control mechanism to where I suddenly realized there was something wrong, that I really hurt. I felt really, really, really bad. There was a radiating sensation, pressure - the classic "elephant on your chest" kind of description.
 
 [00:03:06] Art Bell:  
 Sure.

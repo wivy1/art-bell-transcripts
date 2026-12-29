@@ -86,10 +86,10 @@ Quick question: When somebody dies and they do Kirlian photography, what do they
 They show the lights. They seem to see the lights going out slowly and some movement away from the body. Well, I don't know if Kirlian photography. I don't know if they ever had a camera where you could track it going off into the great beyond. I really don't know that, but you can certainly see it leave and things like that as it moves away. Now another thing that goes with this, let me just go back for just a second to Kafka because it's a very nice story of what his psychic saw. And this again, this is what the psychic saw. This is not necessarily proven scientifically, but they also saw reported back, and this is in the 1930s that the dead person then went through what they called quote a panoramic review of all their life. You know the idea of like flash before my eyes as I'm drowning.
 
 [00:04:41] Art Bell:  
-Sure.
+Sure. Sure.
 
 [00:04:42] Lynn Schroeder:  
-Sure. Well, what's sort of extraordinary about this, and this they wrote this up for years and years in the '30s. This is exactly paralleled with the near death experiences reports now, and there're 18 million or so of those or something. And but in the '30s nobody was talking about near-death experiences. They weren't that many. There's probably a few, but they didn't have the instruments to see people alive, so they hadn't. So it's very interesting. It's kind of out of left field confirmation of what a lot of the near death experiences are now saying.
+Well, what's sort of extraordinary about this, and this they wrote this up for years and years in the '30s. This is exactly paralleled with the near death experiences reports now, and there're 18 million or so of those or something. And but in the '30s nobody was talking about near-death experiences. They weren't that many. There's probably a few, but they didn't have the instruments to see people alive, so they hadn't. So it's very interesting. It's kind of out of left field confirmation of what a lot of the near death experiences are now saying.
 
 [00:05:13] Art Bell:  
 All right. There are so many areas for us to touch on. I want to ask you a little bit about. I cover a lot about UFOs, and boy, do we have a flap going on down in Phoenix. I'm sure you've seen all about it. And so, our astronaut reports of UFOs seem very restricted, shielded, protected, put under wraps. What do we know about what cosmonauts have seen?

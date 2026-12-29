@@ -994,7 +994,13 @@ Well, that wasn't very long ago, so you've only been out of this period of darkn
 Very short time.
 
 [01:26:05] Art Bell:  
-Yeah. All right, Zeph. Listen, hold on. We're here at the top of the hour, so take a break. This is some pretty wild stuff, and this is one of those programs you can listen to, and you know definitely make your own decisions about. Actually, they're all that way. It is the unusual we deal with on this program. I'm Art Bell.
+Yeah. All right, Zeph.
+
+[01:26:07] Zeph Daniel:  
+And I-
+
+[01:26:07] Art Bell:  
+Listen, hold on. We're here at the top of the hour, so take a break. This is some pretty wild stuff, and this is one of those programs you can listen to, and you know definitely make your own decisions about. Actually, they're all that way. It is the unusual we deal with on this program. I'm Art Bell.
 
 [01:28:40] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell
@@ -1840,7 +1846,7 @@ That's interesting. All right, right. Let's ask. In other words, when you ask fo
 Well, a good way of phrasing that would be: How do you know it's not the devil tricking you? You know, and how do you know it's God?
 
 [02:23:27] Art Bell:  
-Oh, God's a good question. Yes.
+Oh, that's a good question. Yes.
 
 [02:23:28] Zeph Daniel:  
 You know, and one the very best way I know is to get quiet time alone, where I can say I just ask the question, just like I'd be talking on the phone here. That's you know, in prayer. People say it's in prayer, but I think we need to do more than just pray once in a while. You need to be in a relationship, and you're going, well, God, is that you, or is that something else? Is that my own ego? Is that you know a demon? Is that you? And that's and you kind of stumble along. I think we all stumble and we all struggle with this. And sometimes we are deceived, and then we learn a lesson. Oftentimes, when we make a mistake and we say, "Oh, that's God's will," it was really my will. You stumble, you fall, and then you get back up, and then you dust yourself off, and you say, "Hey, I learned something there." And maybe that lesson sticks, and you don't do it again. You know, there's no guarantee we're not going to have pain, and we're not going to make mistakes. We're going to make mistakes, and every time we make a mistake, all I guess ultimately, you know, if the soul keeps progressing, it would all always be God's will in the end. But in terms of that kind of discernment, that has to come in time. That's why they call wise men wise men because they are better at that discernment, and foolish men are foolish men.

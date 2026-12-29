@@ -1676,7 +1676,13 @@ Well, our intelligence has been pretty crappy since the Vietnam War, when the CI
 I remember that one.
 
 [02:36:46] Charles R. Smith:  
-And wrong, absolutely.
+And-
+
+[02:36:47] Art Bell:  
+Wrong.
+
+[02:36:48] Charles R. Smith:  
+Absolutely.
 
 [02:36:49] Art Bell:  
 Yes.

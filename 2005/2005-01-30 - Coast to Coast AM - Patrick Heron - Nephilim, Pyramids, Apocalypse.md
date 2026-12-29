@@ -260,10 +260,16 @@ Oh yes, yes, yes, yes. Actually, you know, when you called, I quickly went to th
 Yeah.
 
 [00:32:22] Art Bell:  
-Yeah. It was -
+Yeah.
+
+[00:32:23] Caller 5 (Jamie):  
+Yeah.
+
+[00:32:23] Art Bell:  
+I- it was, it was -
 
 [00:32:24] Caller 5 (Jamie):  
-Well my well you know we soon forget that not too long ago we were inundated with these photos that were taken of Iraqi prisoners. You know, well, obviously everybody kind of knows, and who's to say that this has not already been tested and that this was part of-
+Well my- well you know we soon forget that not too long ago we were inundated with these photos that were taken of Iraqi prisoners. You know, well, obviously everybody kind of knows, and who's to say that this has not already been tested and that this was part of-
 
 [00:32:47] Art Bell:  
 Well, most of those photographs that you saw though were things that were done at gunpoint, so I doubt it was a result of a drug. However, I didn't even know they had anything that would do that. I mean, what do they do? Are they dropping the little blue pill or something? Or what? What did they contemplate doing? What could possibly? That laughter came from the other room. What? Well, I guess I'll not pursue that. International line, you're on the air. Hello.
@@ -509,7 +515,7 @@ And he was talking to - Oh, he was talking about Billy Meier.
 Oh yeah.
 
 [00:40:58] Caller 11:  
-Now I'm a long-time listener, first-time caller. I - every time he would talk about EFP or anything like that, I would call and research it. And in this case, I checked into Billy Meier about his ex-wife denouncing him, et cetera, and I find it to be a hoax. And then I was on the phone, and yet you didn't take any calls. Was that a -
+Now I'm a long-time listener, first-time caller. I - every time he would talk about EFP or anything like that, I would call and research it. And in this case, I checked into Billy Meier about his ex-wife denouncing him, et cetera, and I find it to be a hoax. And then I was on the phone, and yet you didn't take any calls. Was that a- a repeat?
 
 [00:41:17] Art Bell:  
 No. When we have a guest who's only on for one hour, sir, which was the case with Michael Horn last night, there's not time to take calls. We do that with, you know, our three-hour guests, or you know, and then a couple of hours of discussion or whatever, an hour and a half, and then we go to the phones. But when we have a very short guest on like that, we don't have time to take calls. That's all.
@@ -1631,7 +1637,7 @@ All right. All right.
 Patrick. Do as he asked. By all means, plug your book.
 
 [02:39:48] Patrick Heron:  
-Thank you. The name of the book is called The Nephilim. N-E-P-H-I-L-I-M. Nephilim. And my name is Patrick Heron. H-E-R-O-N. A wading bird.
+Thank you. The name of the book is called The Nephilim. N-E-P-H-I-L-I-M. Nephilim. And my name is Patrick Heron. H-E-R-O-N. A wading bird. Five letters.
 
 [02:39:58] Art Bell:  
 And I assume, Patrick, that your book is available on `amazon.com` and all the normal -

@@ -1394,10 +1394,19 @@ Ramona, God bless her, comes in, obviously not been a fan of this, you know.
 That's right.
 
 [01:14:40] Richard C. Hoagland:  
-It's okay, Ramona. I love you still. She looks at it and she knows what she's seeing instantly.
+It's okay, Ramona. I love you still. She looks at it.
+
+[01:14:43] Art Bell:  
+Yeah.
+
+[01:14:43] Richard C. Hoagland:  
+And she knows what she's seeing.
+
+[01:14:45] Art Bell:  
+Instantly.
 
 [01:14:46] Richard C. Hoagland:  
-Yeah, it's like an O. My God!
+Yeah, it's like an "Oh my God!"
 
 [01:14:49] Art Bell:  
 Yeah, it really is. And so then you've really got something with the cities, in my opinion. You really have something. You take these two and you put them together, and you begin to make a pretty darn good case for a civilization having been on Mars.

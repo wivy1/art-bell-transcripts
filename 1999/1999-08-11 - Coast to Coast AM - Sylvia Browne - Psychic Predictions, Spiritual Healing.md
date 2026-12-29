@@ -32,7 +32,13 @@ Sylvia, I am not a psychic. At least, don't think I am. But several years ago no
 Well, I don't want to, you know, I'm not a doomsday, I guess you want to say, prophet so much, but I think eventually, and not too far distant future, maybe 30, 40 years, we're going to have to start living in domed cities.
 
 [00:04:59] Art Bell:  
-Domed cities. Huh. Domed cities, and well, you say you're not a doomsday prophet, but you know that's I don't know if people would- Some people would certainly consider that kind of like doomsday, in other words, domed cities to protect ourselves from the ravages of what's going on on Earth. That's pretty bad, Sylvia. If that's not doomsday, what is it?
+Domed cities.
+
+[00:05:00] Sylvia Browne:  
+Uh-huh.
+
+[00:05:04] Art Bell:  
+Domed cities, and well, you say you're not a doomsday prophet, but you know that's I don't know if people would- Some people would certainly consider that kind of like doomsday, in other words, domed cities to protect ourselves from the ravages of what's going on on Earth. That's pretty bad, Sylvia. If that's not doomsday, what is it?
 
 [00:05:27] Sylvia Browne:  
 Yeah, it's not the you know, it's not what I mean is the end of the world, so to speak. But I think that because of the atmospheric conditions, it's almost like we're going to have to have some kind of controlled atmosphere. Because look at the heat wave that hit the East. I mean, people were dropping like flies. I mean, there was just no respite from it.

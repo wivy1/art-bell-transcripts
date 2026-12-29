@@ -1846,7 +1846,7 @@ But I- at this distance, it's impossible to say. But the peculiar drawing is fun
 No, he actually the father just kind of like blows it off and says, "Hey, you know, it's just my son doing strange things, you know." But
 
 [01:39:30] Malachi Martin:  
-Oh, chief, is that's a good checklist.
+Oh, gee whiz, that's a good checklist.
 
 [01:39:31] Caller 4 (Alex):  
 I kind of have a feeling that you know maybe I should get someone, or if not myself, get someone to exorcise him. So where would I? I

@@ -1198,13 +1198,19 @@ He told me personally. He was a friend of our family, and we've been going to hi
 Okay.
 
 [02:08:28] Caller 12 (Akaya):  
-And he was telling us because we were talking about different experiences we had had, and he said that one night he woke up and this black thing was in his chest, choking him, and he couldn't breathe. And he said all he could do was in his mind say, "Jesus, help me," and the thing let go.
+And he was telling us because we were talking about different experiences we had had, and he said that one night he woke up and this black thing was in his chest, choking him, and he couldn't breathe. And he said all he could do was in his mind say, "Jesus, help me."
+
+[02:08:45] Art Bell:  
+Uh-huh.
+
+[02:08:45] Caller 12 (Akaya):  
+And the thing let go.
 
 [02:08:47] Art Bell:  
 Okay.
 
 [02:08:48] Caller 12 (Akaya):  
-And as soon as he did, I'm sorry.
+And as soon as he did, and he- I'm sorry, what?
 
 [02:08:50] Art Bell:  
 I'm sorry, Akaya. It's hard to continue because you're kind of breaking up on us a little bit. But anyway, he called upon his God, and that cured it.
@@ -1285,7 +1291,7 @@ Real quick, Roswells to you.
 Okay, are you on a speakerphone or something, Robert?
 
 [02:13:12] Caller 14 (Robert):  
-I'm using my palm thing here.
+I'm using my, like, palm thing here to try and talk to you.
 
 [02:13:16] Art Bell:  
 Palm thing. All right, you're going to have to talk right into it.

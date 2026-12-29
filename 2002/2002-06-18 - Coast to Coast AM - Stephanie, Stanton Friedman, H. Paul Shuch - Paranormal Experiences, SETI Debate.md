@@ -224,7 +224,13 @@ Yes,
 Me, and my two kids. And there's five marks.
 
 [00:11:53] Art Bell:  
-Like what? Like claw marks?
+Like cla-
+
+[00:11:53] Stephanie:  
+And I thought that was-
+
+[00:11:54] Art Bell:  
+Like, like claw marks?
 
 [00:11:57] Stephanie:  
 They you could say that they're like pointy. It's sort of like like points. I don't know. It's weird. It's kind of weird to explain though. But when I touched it, it's like feels slimy, like. But they're like sort of. It's like brownish.

@@ -533,13 +533,19 @@ Yep.
 Do you concur with Ingo with regard to the telepathy aspect of it being an important part of the end of it all?
 
 [01:09:04] Paul H. Smith:  
-Of course, Ingo had had a part of the picture I didn't have, and I had a part that he didn't have at the time, and I didn't know. Well, I of course knew about that development because I was being taught how to do that, how to you know get intentions and things such as that from people at the target location that you might be remote viewing. So I knew about the technology, and it worked quite well. We had some very interesting results. It began-
+Of course, Ingo had had a part of the picture I didn't have, and I had a part that he didn't have at the time, and I didn't know. Well, I of course knew about that development because I was being taught how to do that, how to you know get intentions and things such as that from people at the target location that you might be remote viewing. So I knew about the technology, and it worked quite well. We had some very interesting results.
 
 [01:09:30] Ingo Swann:  
-It began to work quite well.
+Well, it began- it began to work quite well.
 
 [01:09:33] Paul H. Smith:  
-Okay, within the limits of how far to develop, it worked quite well. But I and of course that it didn't occur to me or my colleagues at the time that there would be any kind of a concern of the food chain about that, but you know we were busy with our work and we were really wrapped up in this. Ingo, of course, had more of a focus on the outside politics of it than we did. But you know, you think about after the fact, what a powerful thing that is to be able to get that kind of information.
+Okay, within the limits of how far it had developed, it worked quite well.
+
+[01:09:37] Ingo Swann:  
+Yeah.
+
+[01:09:39] Paul H. Smith:  
+But I and of course that it didn't occur to me or my colleagues at the time that there would be any kind of a concern of the food chain about that, but you know we were busy with our work and we were really wrapped up in this. Ingo, of course, had more of a focus on the outside politics of it than we did. But you know, you think about after the fact, what a powerful thing that is to be able to get that kind of information.
 
 [01:10:05] Art Bell:  
 Dangerous.
@@ -721,14 +727,26 @@ And that even within the electromagnetic spectrum and or other kind of spectrums
 [01:28:28] Art Bell:  
 Yes, and I mean, wouldn't these results and the fact this has been going on for some time now tend to underscore what you'd all do as telepaths, remote viewers? Wouldn't it underscore?
 
-[01:28:43] Ingo Swann:  
-Absolutely.
+[01:28:42] Ingo Swann:  
+Oh, absolutely. Absolutely.
 
-[01:28:44] Art Bell:  
-Absolutely. It seems to me like it's all coming from the same totality of a non-locality, which is- right?
+[01:28:45] Art Bell:  
+It seems to me like it's all coming from the same totality of a non-locality, which is-
+
+[01:28:51] Ingo Swann:  
+That's right.
+
+[01:28:52] Art Bell:  
+Right?
 
 [01:28:52] Ingo Swann:  
-That's right. So that these are called non-locality experiments, and you know, what's his name? Oh, I can't think of his name at this late date. I'm getting old, you know.
+That's right.
+
+[01:28:53] Art Bell:  
+So that that's-
+
+[01:28:54] Ingo Swann:  
+These are called non-locality experiments, and you know, what's his name? Oh, I can't think of his name at this late date. I'm getting old, you know.
 
 [01:29:08] Art Bell:  
 Dean Radin, is that who you're thinking of?
@@ -1169,7 +1187,13 @@ Well, I've never smelled success myself. If I had, I'd have probably not done re
 Although more times than not, that little blip is rejected entirely or not digested in any meaningful way. Correct?
 
 [02:12:58] Ingo Swann:  
-Ten million of them are rejected every second. So, now you can certainly train awareness, and you can train attention, and you can therefore training perception. And this kind of training goes on in every field, every act, every human activity. So, Doctor Puthoff's genius at the project. By the way, the remote viewing development project at SRI came about because of Doctor Harold Puthoff, who was the first to propose it to his Washington people and things like that, and got going and was under his guidance and genius that the work was converted to information theory rather than parapsychology and things like that. So I believe him to be the SRI father of remote viewing, because without him, I would have been nothing myself. At any rate, if you can get, you can train attention. Can you not train attention? You can train attention.
+Ten million of them are rejected every second. So-
+
+[02:13:02] Art Bell:  
+Huh.
+
+[02:13:02] Ingo Swann:  
+Now, you can certainly train awareness, and you can train attention, and you can therefore training perception. And this kind of training goes on in every field, every act, every human activity. So, Doctor Puthoff's genius at the project. By the way, the remote viewing development project at SRI came about because of Doctor Harold Puthoff, who was the first to propose it to his Washington people and things like that, and got going and was under his guidance and genius that the work was converted to information theory rather than parapsychology and things like that. So I believe him to be the SRI father of remote viewing, because without him, I would have been nothing myself. At any rate, if you can get, you can train attention. Can you not train attention? You can train attention.
 
 [02:14:03] Art Bell:  
 Yes.

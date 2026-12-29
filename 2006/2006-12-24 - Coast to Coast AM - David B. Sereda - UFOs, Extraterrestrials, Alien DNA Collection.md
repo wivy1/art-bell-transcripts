@@ -410,7 +410,7 @@ Yeah, I think that you know maybe if we can seed chlorophyll on Mars, there's ta
 No, it wouldn't, David. And if we cannot, in the process of its death, save our own planet, then what in the world are we doing, going to either our own moon or Mars or beyond? And what gives us any any hope whatsoever that we're going to do any better anywhere else?
 
 [00:56:41] David B. Sereda:  
-I know if that's what you know. In the end of my new film, From Here to Andromeda, I suppose that if we could even get to another galaxy and find an Earth-like planet, we'd be lucky to find something as beautiful as this. And if we make it past this critical juncture, what life might be like on this planet 300 years from now. I mean, with anti-gravity technology, I mean this is what Gary McKinnon is saying. He's saying the government is withholding technology that could save the planet right now if it was distributed evenly amongst all the, you know, the nations of the world. Anti-gravity and zero-point energy, limitless.
+I know if that's what you know. In the end of my new film, From Here to Andromeda, I suppose that if we could even get to another galaxy and find an Earth-like planet, we'd be lucky to find something as beautiful as this. And if we make it past this critical juncture, what life might be like on this planet 300 years from now. I mean, with anti-gravity technology, I mean this is what Gary McKinnon is saying. He's saying the government is withholding technology that could save the planet right now if it was distributed evenly amongst all the, you know, the nations of the world. Anti-gravity and zero-point energy, limitless supply.
 
 [00:57:17] Art Bell:  
 With what? With what is the motive, David?
@@ -790,7 +790,13 @@ We were looking in the northwest at Sycamore Canyon.
 At Sycamore Canyon, this huge crescent moon-shaped, green, luminous UFO came out of the northerly direction. Or, or you describe it.
 
 [01:44:29] Caller 8 (Blair):  
-Well, that's exactly what it was-a greenish-white crescent-and it moved at a 20-degree angle rapidly and silently. You know, careening into Sycamore Canyon. There's no sound, but you remember the cloud cover was coming in, so it brightened up that whole field to the west-a greenish-white color. The whole cloud just lit up. Yeah.
+Well, that's exactly what it was-a greenish-white crescent-and it moved at a 20-degree angle rapidly and silently. You know, careening into Sycamore Canyon. There's no sound, but you remember the cloud cover was coming in, so it brightened up that whole field to the west-a greenish-white color. The whole cloud just lit up.
+
+[01:44:46] David B. Sereda:  
+It was huge!
+
+[01:44:47] Caller 8 (Blair):  
+Yeah.
 
 [01:44:48] David B. Sereda:  
 And then all of a sudden, we hear this these thumping blades of a you know massive blackhawk helicopter, I would presume. And we're in the middle of nowhere. I mean, we're way out there. We're not near any towns, and right after the UFO sighting, you hear the helicopters coming.

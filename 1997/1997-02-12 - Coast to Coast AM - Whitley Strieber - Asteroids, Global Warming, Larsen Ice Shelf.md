@@ -1414,9 +1414,19 @@ Hi, Bud.
 I just have one quick question, and then I'll get off here and listen. Do you think the- you guys think the repairing of the Hubble right now in any way coincides with the coming of the comet? That's all I want to know.
 
 [02:13:10] Art Bell:  
-All right. A lot of people have had that on their mind. They are doing some upgrades or repair to the Hubble, and the timing is rather interesting, Whitley. Yeah.
+All right. A lot of people have had that on their mind. They are doing some upgrades or repair to the Hubble, and the timing is rather interesting, Whitley.
 
-There haven't been a lot of pictures, recent ones, from Hubble of the comet, and why in the heck not?
+[02:13:21] Whitley Strieber:  
+Yes.
+
+[02:13:21] Art Bell:  
+There haven't been a lot of pictures, recent ones, from Hubble
+
+[02:13:26] Whitley Strieber:  
+Of the comet, no.
+
+[02:13:26] Art Bell:  
+of the comet, and why in the heck not?
 
 [02:13:28] Whitley Strieber:  
 Well, there's one. There's one recent picture of the comet. The reason that there were no pictures in January is that if the Hubble mirrors were to touch the rim of the sun, it would vaporize the telescope.

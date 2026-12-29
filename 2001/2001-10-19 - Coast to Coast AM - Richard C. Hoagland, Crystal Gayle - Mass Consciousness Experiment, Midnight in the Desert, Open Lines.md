@@ -505,7 +505,13 @@ Well, from listening, and you know, just being part of it. I mean, you bring in 
 Well, I've been just absolutely blown away by it. You did a show tonight. You just finished, right?
 
 [00:51:20] Crystal Gayle:  
-I finished. I had to. Yeah, I met some people, and we just came on up and got my shoes off. My feet are feeling better. That's good. Putting my feet up. We had a great time. Good people out here.
+I finished. I had to. Yeah, I met some people, and we just came on up and got my shoes off. My feet are feeling better.
+
+[00:51:31] Art Bell:  
+Good. Good.
+
+[00:51:31] Crystal Gayle:  
+Putting my feet up. We had a great time. Good people out here.
 
 [00:51:35] Art Bell:  
 The guitar in this thing is absolutely awesome.
@@ -964,10 +970,16 @@ Isn't that the truth?
 Yeah. So I wonder if there's a well, I believe there is. I'm not sure what it is yet, but the fact that it happened that particular night and-
 
 [01:22:05] Art Bell:  
-My only my major quandary right now is the people at Princeton are asking obviously for more. Yeah. Do I do that?
+My only my major quandary right now is the people at Princeton are asking obviously for more.
+
+[01:22:13] Caller 10 (Glenn):  
+Yeah.
+
+[01:22:13] Art Bell:  
+Do I do that?
 
 [01:22:14] Caller 10 (Glenn):  
-I think you have to do it at least one more time. I think it's obvious to all of us that it's a success. That it's real.
+I think you have to, Art, at least one more time. I think it's obvious to all of us that it's a success. That it's real.
 
 [01:22:23] Art Bell:  
 I wonder how many times I would have to do it to prove it to the scientists. You know, I they just not going to want to believe this.
@@ -2125,7 +2137,13 @@ Chaos versus order. That's very close, isn't it?
 Yeah. And until we, I guess, meet these alleged beings that are supposed to come back in the year 2012,
 
 [02:28:37] Art Bell:  
-The end of the Mayan calendar. Yeah. I yeah I listen I'm with you all the way. Thank you. Chaos versus order, randomness versus non-randomness. Sure. Good parallels. But we're all sort of grasping in the dark here to some degrees. East of the Rockies, you're on the air. Hello.
+The end of the Mayan calendar.
+
+[02:28:39] Caller 30 (John):  
+Yeah.
+
+[02:28:41] Art Bell:  
+I- yeah, I- listen, I'm with you all the way. Thank you. Chaos versus order, randomness versus non-randomness. Sure. Good parallels. But we're all sort of grasping in the dark here to some degrees. East of the Rockies, you're on the air. Hello.
 
 [02:29:01] Caller 31 (Nancy):  
 Hello.

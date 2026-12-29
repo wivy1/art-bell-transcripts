@@ -953,10 +953,22 @@ Well, it was very unusual lights because they split out and came back together a
 Okay, so there's nothing strange there.
 
 [01:02:43] Art Bell:  
-No, not there. But back on March 13th, it's really strange, especially when you look at what Dilettoso is said to have said. Now I can't confirm that right now. I've got to talk to Mr. Dilettoso. Yeah, that's strange.
+No, not there. But back on March 13th, it's really strange, especially when you look at what Dilettoso is said to have said. Now I can't confirm that right now. I've got to talk to Mr. Dilettoso.
 
-[01:02:54] Caller 16 (Vince):  
-You know, I didn't get a chance to ask Richard, but you know, the thing about the guess Larry Hunter's out in Giza, or he was out in Giza, looking over the Great Pyramid there, yes, to see if there was this ceremony that was going to be going on. Right. I really find that kind of I don't understand what the heck you know. Richard Hoagland had said that there's some high profile people that were in the pyramid due to this secret dig, and I just can't understand what that's all about. Do you have any idea?
+[01:02:53] Caller 16 (Vince):  
+Yeah, that's strange. You know, I didn't get a chance to ask Richard, but you know, the thing about the- I guess Larry Hunter's out in Giza, or he was out in Giza, looking over the Great Pyramid there,
+
+[01:03:05] Art Bell:  
+Yes.
+
+[01:03:06] Caller 16 (Vince):  
+To see if there was this ceremony that was going to be going on.
+
+[01:03:10] Art Bell:  
+Right.
+
+[01:03:11] Caller 16 (Vince):  
+I really find that kind of I don't understand what the heck you know. Richard Hoagland had said that there's some high profile people that were in the pyramid due to this secret dig, and I just can't understand what that's all about. Do you have any idea?
 
 [01:03:27] Art Bell:  
 Yes, I have an idea. I don't understand it either. It has to do with Masonic ritual, and frankly, I can't give you details except to say that it is Richard's contention that Events at Giza, dates and things going on at Giza have driven the NASA program. Very specifically, have driven the NASA program. So you would have to listen very carefully to his show to understand that, and I'm certainly not the right guy to explain it. First-time caller line, you're on the air. Hi.

@@ -1981,10 +1981,10 @@ We all know as Dracula.
 Yes.
 
 [01:30:09] J. Gordon Melton:  
-And so ever since then, people have been giving serious consideration to the phenomena. I think in the long run, we've come to the conclusion that there's not any real good evidence that dead bodies come back to life and go roaming around the countryside sucking the blood of their
+And so ever since then, people have been giving serious consideration to the phenomena. I think in the long run, we've come to the conclusion that there's not any real good evidence that dead bodies come back to life and go roaming around the countryside sucking the blood of their near and dear.
 
 [01:30:31] Art Bell:  
-Is there any evidence?
+Is there any-is there any evidence?
 
 [01:30:34] J. Gordon Melton:  
 Not that I can really spot.
@@ -2233,7 +2233,7 @@ Really.
 18 times, Dracula has been made into a movie, and there are about 150 movies with Dracula as a character. He's right up there with Tarzan and Sherlock Holmes as the most popular fictional character, and the movies have latched on to.
 
 [01:49:41] Art Bell:  
-Why do you think? What accounts for the popularity of movies about vampires?
+Uh-huh. Why do you think? What accounts for the popularity of movies about vampires?
 
 [01:49:48] J. Gordon Melton:  
 Ah, sex and immortality. To be quite blunt about it.
@@ -2323,7 +2323,7 @@ Thank goodness you're here. Under the circumstances, thank goodness.
 Yes, there's only this one group in Kentucky that's ever been involved in anything illegal or certainly homicidal.
 
 [01:56:23] Art Bell:  
-Uh huh. The legend has it that of the traditional blood-sucking vampires, it-I saw Bram Stoker's, of course, Dracula-and they try not to go to humans sustenance, they are able at some stage to use animals. Is that indeed part of the legend?
+Uh huh. The legend has it that of the traditional blood-sucking vampires, it-I saw Bram Stoker's, of course, Dracula-and they try not to go to humans for their sustenance. They are able at some stage to use animals. Is that indeed part of the legend?
 
 [01:56:49] J. Gordon Melton:  
 Very much a part of it, but in fact the most likely victim of a vampire is member members of their own family.
@@ -2413,7 +2413,13 @@ Bishop. Here's what I'm doing. It's on this vampire thing.
 No. I mean, I think if I probably if I got up in the pulpit and started. Advocating vampirism as a nice alternative lifestyle. He might have some
 
 [02:02:02] Art Bell:  
-Might be a problem. Yeah,
+Might be a problem, huh?
+
+[02:02:03] J. Gordon Melton:  
+Yeah.
+
+[02:02:04] Art Bell:  
+Mm-hmm.
 
 [02:02:04] J. Gordon Melton:  
 But you know, being a scholar in this kind of world that we live in, there are all kinds of phenomena that.

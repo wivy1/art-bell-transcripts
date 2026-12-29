@@ -346,10 +346,10 @@ Could it turn into a cult film?
 It may. It may. How does one define a cult film? I mean, 2001, which started out being a bomb in the eyes of the critic, is a cult film. But how do you define a cult? This is a film now.
 
 [00:19:28] Art Bell:  
-Well, that's just a phrase. I mean, you know. No,
+Well, that's just a phrase. I mean, you know.
 
-[00:19:31] Richard C. Hoagland:  
-No. I mean, you know. Bob Jones called the Catholic Church a cult, so we're kind of in good company here.
+[00:19:30] Richard C. Hoagland:  
+Well, no, no. I mean, you know. Bob Jones called the Catholic Church a cult, so we're kind of in good company here.
 
 [00:19:36] Art Bell:  
 Yeah, no. Well, I didn't mean it in that sense. I meant it in a good sense. A movie that 20 years from now, people are going to be still watching religiously.

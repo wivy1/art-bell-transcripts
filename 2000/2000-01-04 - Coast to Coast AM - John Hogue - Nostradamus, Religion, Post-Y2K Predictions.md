@@ -898,10 +898,10 @@ An equal opportunity provoker of new thinking.
 Well,
 
 [01:19:20] John Hogue:  
-Because those have charges, those labels, and might have your book would not be yours.
+Because those, those have charges, those labels, and my definition would not be yours.
 
-[01:19:25] Art Bell:  
-Has your book yet made it to Iran? You may be joining Salman Rushdie in a bunker somewhere.
+[01:19:24] Art Bell:  
+Has your book, has your book, has your book, has your book yet made it to Iran? You may be joining Salman Rushdie in a bunker somewhere.
 
 [01:19:33] John Hogue:  
 There are things worth writing and dying for.

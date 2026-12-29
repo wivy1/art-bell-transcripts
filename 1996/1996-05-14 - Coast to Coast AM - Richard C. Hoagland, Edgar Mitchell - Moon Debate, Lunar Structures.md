@@ -926,10 +926,10 @@ Okay.
 The answer. I will. I will grant. I will say it's a very, very low probability event, but I can conceive of scenarios where that might be the case. I just don't think it's a very likely explanation.
 
 [01:20:13] Richard C. Hoagland:  
-No, wait. A low probability event. What are we talking about? Which which which series of events are we talking about? Oh,
+No, wait. A low probability event. What are we talking about? Which which which series of events are we talking about?
 
 [01:20:20] Edgar Mitchell:  
-That the phenomenon you are explaining for your photographs as being intelligent made structures sometime in the past. I say that is a very low probability of being the explanation for what you're looking at.
+Oh, that the phenomenon you are explaining for your photographs as being intelligent made structures sometime in the past. I say that is a very low probability of being the explanation for what you're looking at.
 
 [01:20:41] Art Bell:  
 All right, let me jump in here. Roswell is likely, and Gordon Cooper, who went on Paranormal Borderline in this last week and described an incident at Edwards Air Force Base where a saucer came down while a military film crew was filming, extended landing gear landed. The film crew went toward it, continuing to film this event. It lifted off the ground, retracted the gear, and shot straight up into the sky. Now, that's what he said happened at Edwards when he was there, and the report was filed, and the film was sent to Washington, and it all disappeared. Well, if that is so, and if Roswell is at least probable, then why not think of it as probable for there to be remains of civilizations that have been long, long established, long gone, perhaps?

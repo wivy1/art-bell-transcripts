@@ -1957,10 +1957,10 @@ Really?
 Yeah.
 
 [01:48:36] John A. Nolan:  
-Yeah. Started out in like $18.70, then apparently
+Yeah. Started out at like $18.70, then apparently it's-
 
 [01:48:39] Art Bell:  
-It's. It says you save one dollar and thirty cents, 5%.
+It says you save one dollar and thirty cents, 5%.
 
 [01:48:43] John A. Nolan:  
 My goodness.
@@ -2888,10 +2888,10 @@ Sure,
 Is certainly not necessarily preventing all of that going on right now. And oh no,
 
 [02:19:52] John A. Nolan:  
-No, absolutely not. I would be the first to suggest that when just about anything to include the towels in the Lincoln bedroom are for sale, courtesy of this administration, you can buy anything in this world from me. Yeah.
+No, absolutely not. I would be the first to suggest that when just about anything to include the towels in the Lincoln bedroom are for sale, courtesy of this administration, you can buy anything in this world from me.
 
-[02:20:09] Art Bell:  
-Well, so then the Poindexter example stands more as an example of why it's bad to be caught.
+[02:20:08] Art Bell:  
+Yeah. Well, so then the Poindexter example stands more as an example of why it's bad to be caught.
 
 [02:20:17] John A. Nolan:  
 Yeah, exactly, and so that's the major disincentive is is the getting caught part.

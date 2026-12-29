@@ -109,8 +109,8 @@ Yes, I just wanted to talk to you a minute. I've talked to you over the summer a
 [00:25:40] Art Bell:  
 Well, it's warmer there than it is. It's warmer.
 
-[00:25:44] Caller 3:  
-Yeah.
+[00:25:43] Caller 3:  
+Yeah. Yeah. There's no ice.
 
 [00:25:44] Art Bell:  
 What's going on with our weather?
@@ -134,7 +134,7 @@ I mean, it's brownish green, but it's grown enough that I'm going to have to cut
 That's incredible. It's incredible, and here we've got you know, I'm sitting here with a much lower temperature than you, and 55 mile an hour winds to sort of hurry it along.
 
 [00:26:23] Caller 3:  
-Now that that storm that's coming off the Pacific right now is a whopper, as we call it, because we're going to get it tomorrow and into Saturday. But you know, I'm a driver at night, and I listen to you forever, and you know, you've kept me up so many nights and got me through some bad nights. I tell you, but in all honesty, things are changing. Our this is a warning a blind man could see.
+Now that that storm that's coming off the Pacific right now is a whopper, as we call it, because we're going to get it tomorrow and into Saturday. But you know, I'm a driver at night, and I listen to you forever, and you know, you've kept me up so many nights and got me through some bad nights. I tell you, but in all honesty, things are changing, Art. This is a warning a blind man could see.
 
 [00:26:43] Art Bell:  
 I know.
@@ -154,13 +154,17 @@ Yes, sir.
 [00:27:21] Caller 4:  
 Hello, Art. First, first time listener, long time caller. No, I did. I had to say that to you. Listen, man, you really pulled one off, son of a gun. I had no idea. I had no idea that you were going to be back here. I got to tell you, pal. I felt cheated when, if I may put it that way, when you headed over to the Philippines. I can't blame you under the circumstances, but I felt let down and so forth. And my gosh, when you said you were back, holy smoke, man! You made my whole week.
 
-I, I'm telling you,
+[00:27:51] Art Bell:  
+I-
+
+[00:27:51] Caller 4:  
+I'm telling you.
 
 [00:27:52] Art Bell:  
-I pulled off surprise.
+I pulled off surprise, didn't I?
 
 [00:27:53] Caller 4:  
-You really did. I, I got. This sounds corny, but I got goosebumps. I'm so damn glad you're back. I tell you, pal. And someday I'd love to meet you and sit down and just chat because you're my kind of guy. By the way, are you going to now be playing Crystal Gayle's sign off? Too.
+You really did. I, I got. This sounds corny, but I got goosebumps. I'm so damn glad you're back. I tell you, pal. And someday I'd love to meet you and sit down and just chat because you're my kind of guy. By the way, are you going to now be playing Crystal Gayle's sign-off tune?
 
 [00:28:11] Art Bell:  
 You know what? Thank you for mentioning that. And hello there, studio. If you've got it, do it. When we sign tonight, Midnight in the Desert would be most appropriate.
@@ -915,7 +919,7 @@ Oh, good morning to both of you. My question to you is: Have you ever read or ev
 Interesting synchronicity there. A copy of the book Urantia was given to me in Boulder, Colorado, just this November, just less than two months ago. And my goodness, it's a very big book.
 
 [02:29:17] Caller 15 (Kathy):  
-It's a very big book.
+It's a very big book. You know something?
 
 [02:29:18] Graham Hancock:  
 But it's sitting on my shelves, and it came to me with such powerful recommendations from people I respect that I am going to be reading that book.

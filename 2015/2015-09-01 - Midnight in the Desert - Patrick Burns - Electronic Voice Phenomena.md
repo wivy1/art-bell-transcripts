@@ -177,7 +177,13 @@ I know, I know. I attribute my scratches mostly to demons. Some of them are just
 Yes, they were.
 
 [00:24:40] Art Bell:  
-Okay. What modality do you use to record them? Tell me about it. What do you use?
+Okay.
+
+[00:24:40] Patrick Burns:  
+Yes, they were.
+
+[00:24:41] Art Bell:  
+What modality do you use to record them? Tell me about it. What do you use?
 
 [00:24:48] Patrick Burns:  
 I use, of all things, you know, is as you probably know, and as many of your listeners know, recording EVP. It's not the actual process of recording these, making these recordings, is not difficult at all. It involves pressing record on an audio recorder and asking questions.
@@ -276,7 +282,7 @@ But I wanted to sound like I was, you know. Where do you learn the phrase "cold 
 I'm sorry, say again. I missed that.
 
 [00:28:41] Art Bell:  
-Where did you learn the phrase "cold reading"?
+I said, where did you learn the phrase "cold reading"?
 
 [00:28:45] Patrick Burns:  
 What about the phrase "cold reading"?
