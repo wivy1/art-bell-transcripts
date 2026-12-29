@@ -1058,7 +1058,13 @@ Thank you, ma'am. Yeah, bartering-that would be as well another alternative to c
 Yes.
 
 [01:31:49] Art Bell:  
-I've got this. You've got that. Let's trade.
+I've got this. You've got that.
+
+[01:31:51] Gary North:  
+Yes.
+
+[01:31:51] Art Bell:  
+Let's trade.
 
 [01:31:51] Gary North:  
 But remember, Art. Yes, it can be done. But the brilliance of the free market modern economy is that you do it by money because barter is not very efficient. I mean, if you don't have what I've got, I'm out of luck.

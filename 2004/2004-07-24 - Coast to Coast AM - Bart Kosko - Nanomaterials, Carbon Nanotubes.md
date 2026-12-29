@@ -656,7 +656,7 @@ And that's made a big difference in many other technologies. As here, the troubl
 How serious?
 
 [01:15:30] Bart Kosko:  
-Embryo cell research and right down the list, even you know anything related to
+Stem cell research and right down the list, even you know anything related to
 
 [01:15:34] Art Bell:  
 Back to cloning for a second. How serious will it be if the U.S. is unable to take advantage of exploration there?
@@ -989,13 +989,19 @@ Well, could nanotechnology, for example? I mean, they talk about this all the ti
 Sure.
 
 [01:41:50] Art Bell:  
-Or national group, or any group with any pattern
+Or national group, or any group with distinctive-
 
-[01:41:55] Bart Kosko:  
-Of the genome.
+[01:41:54] Bart Kosko:  
+Or any pattern of the genome.
 
 [01:41:56] Art Bell:  
-Exactly. Yeah. We, you know, I mean, a lot of sciences are converging on this almost at once, aren't they?
+Exactly.
+
+[01:41:58] Bart Kosko:  
+Yeah.
+
+[01:41:58] Art Bell:  
+We, you know, I mean, a lot of sciences are converging on this almost at once, aren't they?
 
 [01:42:03] Bart Kosko:  
 Absolutely. That's a more likely scenario of targeted targets in that way of targeted chemical targets, biological targets than the gray goo. But it's the same principle, though, that you can modify matter and chemical interactions with that matter to obliterate. Again, it's a lot easier to destroy than build. That's all that requires.

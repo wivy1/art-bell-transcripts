@@ -13,7 +13,13 @@ From the high desert and the great American Southwest, I bid you all good evenin
 All right, here we go. Who is Brittany Petros? Well, along with 10 other people, she, in her case at least, she gave up her job, quit her job, in order to go into the Big Brother house with 10 other people. In a big reality TV experiment, it had been done all over Europe, and it was the hottest thing in Europe. And they thought they'd try it here in the U.S. and they did, and Brittany was selected to be one of the ten people who go into this house. She was born in Robbinsdale, Minnesota, on September 4, 1974, and here she is, Brittany. Welcome to the program.
 
 [00:05:32] Brittany Petros:  
-Hi, thank you. Thanks for having me. What an introduction. Wow. Thank you.
+Hi, thank you. Thanks for having me. What an introduction. Wow.
+
+[00:05:35] Art Bell:  
+Well-
+
+[00:05:36] Brittany Petros:  
+Thank you.
 
 [00:05:36] Art Bell:  
 Well, we really, as I said, my wife and I fell in love with the show. So, what we want to do, if we can, by the way, the guest I'm going to have on in the next hour turned down the job of producing Big Brother.
@@ -103,7 +109,13 @@ Yeah, I don't know. I mean, there were some nuts that were down there, and they,
 But wait, wait a minute, people were hooking up even then.
 
 [00:10:42] Brittany Petros:  
-Yeah, people were having sex in the hotel, and they got disqualified, obviously. But I'm like, wow, because they knew each other, and you know, we got down there, we were told that if we interacted with each other, we were automatically disqualified. And so-
+Yeah.
+
+[00:10:43] Art Bell:  
+And having se-
+
+[00:10:43] Brittany Petros:  
+People were having sex in the hotel, and they got disqualified, obviously. But I'm like, wow, because they knew each other, and you know, we got down there, we were told that if we interacted with each other, we were automatically disqualified. And so-
 
 [00:10:57] Art Bell:  
 Some of them couldn't help themselves.
@@ -3789,7 +3801,13 @@ But you're actually doesn't sound like there's anything. Aspirin is not a fever 
 Well, I'm you know trying to keep the temperature down.
 
 [03:23:42] Caller 30:  
-Yeah. Well, adults don't tolerate a temperature very well. I know. Children tolerate a temperature very well because you know, like I had a little girl that's two, and you know, notice maybe she's acting a little funny, but she's running around.
+Yeah. Well, adults don't tolerate a temperature very well.
+
+[03:23:46] Art Bell:  
+I know.
+
+[03:23:47] Caller 30:  
+Children tolerate a temperature very well because you know, like I had a little girl that's two, and you know, notice maybe she's acting a little funny, but she's running around.
 
 [03:23:55] Art Bell:  
 Yeah, but I mean, why won't this thing die? You think you've got it beaten? Your temperature goes to normal for a little while, then you exert yourself a little, and you're at 100 and a half again.

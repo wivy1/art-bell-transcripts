@@ -439,10 +439,16 @@ Hello. Hi. I wanted to comment on that FBI thing with tapping every hundred phon
 No, sir. 1 in 100.
 
 [00:36:58] Caller 7:  
-Okay. Yes, I'm sorry. Excuse me. But there's something to prevent that. If anybody has access to the internet, use Netscape and MIT. If you go to HTTP colon backslash backslash www. dot mit. dot edu, they have something called PGP phone, which is pretty good privacy, and it will encrypt your voice. Yeah. So it can't. Well, you can
+Okay. Yes, I'm sorry. Excuse me. But there's something to prevent that. If anybody has access to the internet, use Netscape and MIT. If you go to HTTP colon backslash backslash www. dot mit. dot edu, they have something called PGP phone, which is pretty good privacy, and it will encrypt your voice.
+
+[00:37:23] Art Bell:  
+Yeah.
+
+[00:37:24] Caller 7:  
+So it can't do that.
 
 [00:37:24] Art Bell:  
-Digitally encrypt your voice, but anything digitally encrypted can be unencrypted.
+Well, you can digitally encrypt your voice, but anything digitally encrypted can be unencrypted.
 
 [00:37:29] Caller 7:  
 Well, actually, this guy who developed this- this is, I mean, the government, I mean, it would take- they figured out it would take a Cray computer like several years to encrypt.
@@ -786,10 +792,16 @@ If there's like something like say a personal injury case or a case on contingen
 Yeah. Right. So wouldn't it follow that eventually, it may take a generation, but eventually, lawyers will have all the money?
 
 [00:49:54] Caller 9:  
-Well, assuming they don't spend it on fast cars, loud sport jackets, and the fast women. Yes. Whatever. Yeah.
+Well, assuming they don't spend it on fast cars, loud sport jackets, and, and the- I don't know.
 
-[00:50:02] Art Bell:  
-I mean, really, eventually, lawyers will accumulate all of the money.
+[00:50:00] Art Bell:  
+Fast women.
+
+[00:50:01] Caller 9:  
+Yes, whatever.
+
+[00:50:01] Art Bell:  
+Yeah. I mean, really, eventually, lawyers will accumulate all of the money.
 
 [00:50:07] Caller 9:  
 Well, I think that one lawyer, gosh, what is the guy's name? There's a very famous jurist and instructor, and I forget his name at the moment, who said that the law, as a way of settling people's problems, is vastly overrated. I think that he was right.
@@ -3046,7 +3058,13 @@ All right, Stan. Do you relate what you are finding scientifically? Do you corre
 Oh, no question about it. Yes, I do indeed. As I said before, I'm a confirmed Christian. I believe in Jesus Christ as my Savior. There's no question about that. But I have a head start on a lot of folks in that I nearly died back in '69 from a bacteria that I contacted, and I got out of my body for a short while and out there, and so I have an edge in that I know that we do live outside the body, and there is a world to deal with after we leave the body, and that's basically if I had to do anything on your program or anything else from now until the time I die that was very important, it would be to say, people, you do live after you die out of this body. It is most important that you come to grips with how you're going to deal with that. You know the pros and cons of it. Investigate that and get to the bottom of it urgently, because I think you haven't got very much time left.
 
 [02:53:51] Art Bell:  
-Could we ask you? Could we ask you about that experience? Exactly what did you experience?
+Could we ask you-
+
+[02:53:52] Stan Deyo:  
+Art-
+
+[02:53:52] Art Bell:  
+Could we ask you about that experience? Exactly what did you experience?
 
 [02:53:55] Stan Deyo:  
 Well, when I started to leave the body, I was in a great deal of pain. I was laying in a bed, and they had given me some acromycin four, which is an antibiotic at the time as an experiment.
@@ -3078,7 +3096,13 @@ All right.
 He's from Texas, my old stomping grounds. First name is Stephen. In your opinion, he says, are we in for a believable and convincing global alien attack with devastating consequences as an attempt to consolidate political and military power as the powers at be move toward the new world order? We stop there? Do I explain that?
 
 [03:00:04] Art Bell:  
-We stop there, and at the bottom of the hour, out of the bottom of the hour shoot here. You can explain it. Yes. All right, Stan, stay right there. My guest from Australia, Perth, is Stan Deyo. Interesting question. In a moment, the answer.
+We stop there.
+
+[03:00:06] Stan Deyo:  
+All right.
+
+[03:00:06] Art Bell:  
+And at the bottom of the hour, out of the bottom of the hour chute here, you can explain it. Yes. All right, Stan, stay right there. My guest from Australia, Perth, is Stan Deyo. Interesting question. In a moment, the answer.
 
 [03:02:31] Art Bell:  
 Well, I'll tell you, the world's getting to be a small place. From Gil, the following facts at 3:20 a.m. Art, there is now a link from your web page to Stan Deyo's web page. So there it is, folks. It already exists. If you can get to my page, you can get to Stan's. Incredible. Really is a small world. And Stan Deyo, Stan, it really is getting to be a small world, isn't it?

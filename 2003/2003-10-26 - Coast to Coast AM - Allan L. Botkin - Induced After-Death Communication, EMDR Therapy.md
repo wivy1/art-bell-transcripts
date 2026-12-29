@@ -65,7 +65,13 @@ Of course.
 So you know he had to. He got his mother for support, and he so he took his mother over there. But I, he was telling them in the hallway of the house, and to some stranger, I guess the kids were just in the hallway. So he just was standing there and he was talking to them. And he said, he says, Antoinette, he says, your mom is no longer with us. She died today. And the little girl, she says, "no, Daddy, mommy's right behind you." So he turned around, looked, and he you know of course he knew she wasn't gonna be there, but you know he didn't see anything. But then she says, "Daddy, don't you see her? She's walking right towards you, Daddy. Daddy, she just walked right through you." This is what Marco told me. So I says, "Wow, you got to be kidding." So, and then she said, you know, she went into the living room, and then she said she would come in and visit her at night and sit on the bed, not talk to her, pick up her chain. So I thought this was what was that?
 
 [00:13:55] Art Bell:  
-This is a little five-year-old girl, right? Uh huh. And so, how did you requested to interview her?
+This is a little five-year-old girl.
+
+[00:13:57] Caller 1 (Russ):  
+Right.
+
+[00:13:58] Art Bell:  
+Uh huh. And so, how did you- you requested to interview her?
 
 [00:14:02] Caller 1 (Russ):  
 Yes, I you know children forget things, and I just figured I would get her over as soon as possible and interview her. So you know, so I did that. Marco brought her over one day, and I sat her down, and you'll hear the tape.
@@ -1340,7 +1346,13 @@ That's a great question, and I welcome the opportunity to answer that.
 Fire away.
 
 [01:40:25] Allan L. Botkin:  
-Out of the few thousand ADCs that I and my colleagues have done, they have all been positive. Now that even includes people who have ADC'd horribly abusive fathers, and one would think that by having the patient access the memory of the deceased father and so on and so forth, and if a person was imagining this, they would see in their ADC this horribly abusive father. But these horribly abusive fathers always come across as sincerely apologetic, sincerely willing to take all responsibility for what they did. They seem to be very. They're experienced as very, very different, and I think I know why. When a person has a near-death experience or a death experience rather, one of the components is the life review. In people who have had a life review as a part of their near-death experience, come back as completely changed people. Yes. What happens is you not only experience all the feelings that you had in life from moment to moment, you also experience the feelings you caused in others. So you can imagine an abusive person or a person who was, by all standards, a bad guy in life, having a life review, and seeing the pain and the agony that you've caused in other people, that life review is really a life-changing experience. It's a real eye opener.
+Out of the few thousand ADCs that I and my colleagues have done, they have all been positive. Now that even includes people who have ADC'd horribly abusive fathers, and one would think that by having the patient access the memory of the deceased father and so on and so forth, and if a person was imagining this, they would see in their ADC this horribly abusive father. But these horribly abusive fathers always come across as sincerely apologetic, sincerely willing to take all responsibility for what they did. They seem to be very. They're experienced as very, very different, and I think I know why. When a person has a near-death experience or a death experience rather, one of the components is the life review. In people who have had a life review as a part of their near-death experience, come back as completely changed people.
+
+[01:41:40] Art Bell:  
+Yes.
+
+[01:41:40] Allan L. Botkin:  
+Because what happens is you not only experience all the feelings that you had in life from moment to moment, you also experience the feelings you caused in others. So you can imagine an abusive person or a person who was, by all standards, a bad guy in life, having a life review, and seeing the pain and the agony that you've caused in other people, that life review is really a life-changing experience. It's a real eye opener.
 
 [01:42:13] Art Bell:  
 I have interviewed many. Oh yes, indeed.
@@ -1919,7 +1931,19 @@ Okay. Let's say I have a patient, or there's a person who was physically abused 
 Yes.
 
 [02:22:38] Allan L. Botkin:  
-And this person recently lost a friend. All right. And this person would want to ADC the friend. Yes. Well, when you sit down and give yourself self eye movement, right? What might happen in instead of having an ADC with your friend, you might end up pulling up some old trauma and get stuck in a really a bad place.
+And this person recently lost a friend. All right. And this person would want to ADC the friend.
+
+[02:22:45] Art Bell:  
+Yes.
+
+[02:22:45] Allan L. Botkin:  
+Well, when you sit down and give yourself self eye movement.
+
+[02:22:50] Art Bell:  
+Right.
+
+[02:22:50] Allan L. Botkin:  
+What might happen in instead of having an ADC with your friend, you might end up pulling up some old trauma and get stuck in a really a bad place.
 
 [02:23:00] Art Bell:  
 You copy that, ma'am?

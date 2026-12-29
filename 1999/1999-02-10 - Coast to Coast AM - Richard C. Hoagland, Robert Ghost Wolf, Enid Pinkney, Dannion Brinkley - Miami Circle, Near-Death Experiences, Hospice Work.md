@@ -67,7 +67,7 @@ Hello. How are you?
 I'm fine. Is your - did your group in fact get this delayed in court, and what'd you do?
 
 [00:09:16] Enid Pinkney:  
-Well, actually, we filed suit to do that, but we were not awarded that opportunity. The judge did not agree.
+Well, actually, we filed suit to do that, but we were not awarded that opportunity. The judge did not agree with that.
 
 [00:09:32] Art Bell:  
 So he actually ruled against you then.
@@ -775,7 +775,13 @@ God, what an expert on something that he's never had!
 It's that's a point well taken.
 
 [00:51:16] Dannion Brinkley:  
-I mean, here's somebody. But I believe. Listen, Hal Lindsey prophesizes his interpretation of the Bible. He interprets the Bible and what it says, and then he takes a very strong stand on the fact that this is what the Bible, as he interprets, prophesies, like the Book of Revelation.
+I mean, here's somebody-
+
+[00:51:17] Art Bell:  
+In other words, he's never, never been there.
+
+[00:51:19] Dannion Brinkley:  
+But I believe. Listen, Hal Lindsey prophesizes his interpretation of the Bible. He interprets the Bible and what it says, and then he takes a very strong stand on the fact that this is what the Bible, as he interprets, prophesies, like the Book of Revelation.
 
 [00:51:36] Art Bell:  
 Right.
@@ -1357,10 +1363,10 @@ and he takes care of his people and he handles this. And for someone to tell me 
 I feel the same way about that. Then I feel the same way. But bottom line is, just so that I'm straight and everybody's straight here, you believe Jesus was a real man who walked upon the earth, Yehoshua ben Joseph, who was a grandmaster, but one of many, and not necessarily as described, the precise son of our Creator God.
 
 [01:37:12] Dannion Brinkley:  
-Well, not in the true context that's being pushed so adamantly by the Protestant and Reform movement.
+Well, not in the true context that's being pushed so adamantly by the Protestant and Reform movements. No.
 
 [01:37:22] Art Bell:  
-No, not in the most literal sense, as delivered by mainstream.
+Not, not, not in the most literal sense, as delivered by mainstream dogma.
 
 [01:37:25] Dannion Brinkley:  
 No, I don't believe that.

@@ -1201,7 +1201,13 @@ Hi, Art. This is Joe in Flint, Michigan.
 Hi, Joe.
 
 [01:49:27] Caller 15 (Joe):  
-Yeah. I consider myself just an average American, and I've been listening to all this politics stuff going on for years and years and years. Sure. And I don't consider myself a Democrat or a Republican. You know, I was thinking about it for a while when I grew up. You know, I was taught you know the Democrats you know they seem to be for the people, and then I grew older and I went in the army and spent some time in there. I thought about the Republicans; they seem to be you know more apt for the military. And now I'm thinking the only way to solve our problem in politics is for an independent to get in there, somebody that has their own money, their set, somebody that you know doesn't have to favor special interest or anything like that. Like Ross Perot. I know a lot of people laugh about him, but I mean this little guy; he's got all the bucks. He isn't worried about you know, hey, am I going to get reelected, or you know, am I going to make some money out of special interest? Somebody like that, somebody who can go in there, bang some heads.
+Yeah. I consider myself just an average American, and I've been listening to all this politics stuff going on for years and years and years.
+
+[01:49:35] Art Bell:  
+Sure.
+
+[01:49:36] Caller 15 (Joe):  
+And I don't consider myself a Democrat or a Republican. You know, I was thinking about it for a while when I grew up. You know, I was taught you know the Democrats you know they seem to be for the people, and then I grew older and I went in the army and spent some time in there. I thought about the Republicans; they seem to be you know more apt for the military. And now I'm thinking the only way to solve our problem in politics is for an independent to get in there, somebody that has their own money, their set, somebody that you know doesn't have to favor special interest or anything like that. Like Ross Perot. I know a lot of people laugh about him, but I mean this little guy; he's got all the bucks. He isn't worried about you know, hey, am I going to get reelected, or you know, am I going to make some money out of special interest? Somebody like that, somebody who can go in there, bang some heads.
 
 [01:50:24] Art Bell:  
 Our country had that chance.
@@ -1237,7 +1243,13 @@ Boy, I'm really cynical tonight. You know what's going on over in Russia with th
 Yes.
 
 [01:53:05] Caller 16 (Nonpartisan Tim):  
-If that were to happen here, if things were to get so bad that a lot of the American people were going hungry, we would take any solution that was handed to us. I know it. To hear these people talk and to just you know watch people how they support Clinton after all of his. I know. Blows me away. American people walk around, you know.
+If that were to happen here, if things were to get so bad that a lot of the American people were going hungry, we would take any solution that was handed to us. I know it. To hear these people talk and to just you know watch people how they support Clinton after all of his-
+
+[01:53:25] Art Bell:  
+I know. Blows me away.
+
+[01:53:28] Caller 16 (Nonpartisan Tim):  
+American people walk around, you know.
 
 [01:53:30] Art Bell:  
 If you listen carefully to Luba Brezhnev in that interview, it's not really going to much matter how the election turns out because that country is split down the middle, and that is the prescription in the shape they're in for a civil war, and that's what's going to come.
@@ -1428,7 +1440,13 @@ It's going to be a little humor, but I'm saying let's get Jack Kevorkian behind 
 You you want Jack Kevorkian for president?
 
 [02:10:12] Caller 21:  
-Yeah. Why not? Is that right? Well, I'm a libertarian, and I just heard him, you know, talk about the seriousness of a Harry, and voted for Harry in the primaries, but I agree, it's not not going to happen. So.
+Yeah. Why not?
+
+[02:10:12] Art Bell:  
+Is that right?
+
+[02:10:13] Caller 21:  
+Well, I'm a libertarian, and I just heard him, you know, talk about the seriousness of a Harry, and voted for Harry in the primaries, but I agree, it's not not going to happen. So.
 
 [02:10:26] Art Bell:  
 Well, if you think Harry Browne is not viable, how and. well, I won't use his name. How in the heck do you think Jack Kevorkian would be viable?
@@ -1595,7 +1613,13 @@ I know. It was the weirdest thing I ever heard. I mean, it was really this dirge
 Yeah, that's typical of what they do. A lot of pirate stations pick me up and run some of the stuff I do. So you know.
 
 [02:15:30] Caller 23:  
-But this was a recording where they put this in the music. I know. That was real strange.
+But this was a recording where they put this in the music.
+
+[02:15:32] Art Bell:  
+I know. That's, that's ty-
+
+[02:15:32] Caller 23:  
+That was real strange.
 
 [02:15:33] Art Bell:  
 No, it's typical.
@@ -2065,7 +2089,25 @@ No
 No. And wait a minute. Let me finish. I gave you I gave you your shot, and I hear what you want to happen, and I want these things to happen too. And you imagine there's a tiger in his tank that I don't see. I'm sorry.
 
 [02:41:25] Caller 30:  
-It's going to happen, and also there's one other thing that's going to change the whole political process. There's one word. Yes. It's got three syllables. Yes. Indictment.
+It's going to happen, and also there's one other thing that's going to change the whole, the whole political process.
+
+[02:41:32] Art Bell:  
+Yes.
+
+[02:41:32] Caller 30:  
+There's one word.
+
+[02:41:33] Art Bell:  
+Yes.
+
+[02:41:33] Caller 30:  
+It's got three syllables.
+
+[02:41:35] Art Bell:  
+Yes.
+
+[02:41:35] Caller 30:  
+Indictment.
 
 [02:41:37] Art Bell:  
 Well, that would be now. There, I agree with you. I have said right along. The only way that Bill Clinton is going to be whooped is if Bill Clinton whoops Bill Clinton, and that could happen.

@@ -464,7 +464,25 @@ Oh well, I'm listening to you on something here.
 You're hearing me on something, yeah?
 
 [00:42:14] Caller 7 (Santos):  
-Yeah, I was just curious. I've been listening to you since January thereabouts this January. Right. And I notice you many of your shows place emphasis on you know earth changes. Yes. And the dramatic weather phenomenon that's taking place.
+Yeah, I was just curious. I've been listening to you since January
+
+[00:42:21] Art Bell:  
+Mm-hmm.
+
+[00:42:21] Caller 7 (Santos):  
+Thereabouts, this January.
+
+[00:42:22] Art Bell:  
+Right.
+
+[00:42:23] Caller 7 (Santos):  
+And I notice you, many of your shows place emphasis on, you know, earth changes.
+
+[00:42:29] Art Bell:  
+Yes.
+
+[00:42:30] Caller 7 (Santos):  
+And the dramatic weather phenomenon that's taking place.
 
 [00:42:34] Art Bell:  
 Yes.
@@ -632,7 +650,13 @@ So next time you get a chance, maybe after you come back from vacation, you can 
 Okay.
 
 [00:48:56] Caller 9 (Steve):  
-The reason I was calling you this morning was I sent a package to you there last week about the SHEBA project, and that's the Arctic project. Oh yes. It's called SHEBA. It's an acronym for Surface Heat Budget of the Arctic Ocean, and it's the largest and most expensive science research experiment that's been going on in the Arctic for the last.
+The reason I was calling you this morning was I sent a package to you there last week about the SHEBA project, and that's the Arctic project.
+
+[00:49:06] Art Bell:  
+Oh yes.
+
+[00:49:07] Caller 9 (Steve):  
+It's called SHEBA. It's an acronym for Surface Heat Budget of the Arctic Ocean, and it's the largest and most expensive science research experiment that's been going on in the Arctic for the last.
 
 [00:49:22] Art Bell:  
 What what exactly are they going to do?
@@ -3932,13 +3956,25 @@ Probably not. If the guest and the caller didn't say specifically what was being
 Yeah. No. Well, I heard it. In other words, his wife works for a company, and as many people are doing these days, they're going to give her a computer and let her do her job from home instead of taking up office space. And the question is, is there any risk to the company's files if she goes online?
 
 [03:37:51] Garph:  
-I'm sure that that whoever's giving the company that gives her the computer that they're at least going to do a little cursory look around to make sure that nothing is being compromised. But I'm quite sure that the company isn't would probably install little snooping software to look at what she's doing and then report back to the company.
+I'm sure that that whoever's giving the company that gives her the computer that they're at least going to do a little cursory look around to make sure that nothing is being compromised. But I'm quite sure that the company isn't would probably install little snooping software to look at what she's doing and then
+
+[03:38:13] Art Bell:  
+Oh my.
+
+[03:38:14] Garph:  
+Report back to the company.
 
 [03:38:15] Art Bell:  
 Are there a lot of companies now that are doing that?
 
 [03:38:19] Garph:  
-Yeah, there's software out there that'll look at a company's network to see who is looking at dirty pictures at a particular time. Really? If there's someone playing games like Quake on company time, and then go squeal on them.
+Yeah, there's software out there that'll look at a company's network to see who is looking at dirty pictures at a particular time.
+
+[03:38:30] Art Bell:  
+Really?
+
+[03:38:31] Garph:  
+If there's someone playing games like Quake on company time, and then go squeal on them.
 
 [03:38:38] Art Bell:  
 Now, when a company does that, is that a way for you guys to get in? In other words, if you find their little door to be looking at everything, then you're looking at everything.
@@ -4220,7 +4256,13 @@ Should know how the system works. If you ever use a hack you don't understand, d
 In other words, know what you're using. Don't just take what is it, the Script Kiddie program, and go to work.
 
 [03:46:44] Pete Shipley:  
-Well, come on, it's disgusting. How many people drive their cars? Yeah, don't even know what oil is.
+Well, come on, it's disgusting. How many people drive their cars
+
+[03:46:46] Art Bell:  
+Yeah.
+
+[03:46:46] Pete Shipley:  
+Yet don't even know what oil is?
 
 [03:46:49] Art Bell:  
 It's true, and you see a lot of them broken down on the side of the road too.
@@ -4271,7 +4313,13 @@ Yeah, that doesn't make any sense.
 You have no idea what you're doing. You just know that you do this little trick, and it gets you in. I have no no idea of any functionality whatsoever.
 
 [03:48:14] Art Bell:  
-So you're running on the back of somebody else's work. Exactly. That's what it boils down to. All right, West of the Rockies, you're on the air with a group. Hello.
+So you're, you're riding on the back of somebody else's work.
+
+[03:48:17] Pete Shipley:  
+Exactly.
+
+[03:48:17] Art Bell:  
+That's what it boils down to. All right, West of the Rockies, you're on the air with the group. Hello.
 
 [03:48:22] Caller 32 (Kevin):  
 Art.
@@ -4481,7 +4529,13 @@ Yeah, this is Drew from Kansas City.
 Hey there.
 
 [04:07:36] Caller 35 (Drew):  
-I just want to say this is a really good show, and I respect their ability as far as hacking so forth. But as people, I wasn't really impressed because just because they've been around and they've been able to attain high contacts within the hacking community seems like they feel like they that justifies their behavior. I don't really know why they're really well. They're really considered any different from bad hackers. Yeah. Because I mean, don't when they at some point started out as newbies and bad hackers.
+I just want to say this is a really good show, and I respect their ability as far as hacking so forth. But as people, I wasn't really impressed because just because they've been around and they've been able to attain high contacts within the hacking community seems like they feel like they that justifies their behavior. I don't really know why they're really well. They're really considered any different from bad hackers.
+
+[04:08:05] Art Bell:  
+Yeah.
+
+[04:08:06] Caller 35 (Drew):  
+Because, I mean, don't, wouldn't they at some point started out as newbies and bad hackers.
 
 [04:08:10] Art Bell:  
 Yeah, of course. In other words, they are at the top of the heap right now, and they have a certain amount of arrogance. Most people in that position get a certain amount of arrogance, and I heard that. I mean, you know, look, I presented it for the good and the bad and the understanding, and just so you understand the people that we're dealing with out there. You heard them. I mean, it was real.
@@ -4616,16 +4670,52 @@ Well, in that case, you should have called one of them.
 Well, yeah, but I don't have their numbers directly.
 
 [04:13:00] Art Bell:  
-I see.
+I see. Nobody does.
 
-[04:13:01] Caller 38 (Tim):  
-Nobody does. That's true. Just a little thing to mention.
+[04:13:03] Caller 38 (Tim):  
+That's true. Just a little thing to mention.
 
 [04:13:04] Art Bell:  
-I had to, you know, the you know the paper I had the numbers on. Yes, sir. I had to eat it. Oh man, that should give you indigestion. Yeah, during the news, I had to eat it. Grape jelly? Raw. Well, any topping at all, or just? No, just raw, straight raw. Oh, that's no fun. Well, it's okay after it gets moist enough. It's rough. It's kind of rough at first. Well, yeah, anything if you chew on it long enough, you'll eventually be able to eat it. Thank you. Thank you. First-time caller line, you're on the air. Hello. No, we just missed a wildcard line. You're on the air. Good morning.
+I had to, you know, the, you know the paper I had the numbers on?
+
+[04:13:08] Caller 38 (Tim):  
+Yes, sir.
+
+[04:13:08] Art Bell:  
+I had to eat it.
+
+[04:13:10] Caller 38 (Tim):  
+Oh man, that should give you indigestion.
+
+[04:13:11] Art Bell:  
+Yeah, during the news, I had to eat it.
+
+[04:13:13] Caller 38 (Tim):  
+Grape jelly?
+
+[04:13:14] Art Bell:  
+Raw.
+
+[04:13:16] Caller 38 (Tim):  
+Well, any topping at all, or just?
+
+[04:13:18] Art Bell:  
+No, just raw, straight raw.
+
+[04:13:19] Caller 38 (Tim):  
+Oh, that's no fun.
+
+[04:13:20] Art Bell:  
+Well, it's okay after it gets moist enough. It's kind of rough at first.
+
+[04:13:25] Caller 38 (Tim):  
+Well, yeah, anything, if you chew on it long enough, you'll eventually be able to eat it then.
+
+[04:13:29] Art Bell:  
+All right. Thank you. First-time caller line, you're on the air. Hello. No, we just missed him. Wildcard line, you're on the air. Good morning.
 
 [04:13:39] Caller 39 (Howard):  
-Oh, hi. All right. This is Howard calling from Honolulu, KHVH.
+Oh, hi, Art. This is Howard calling from Honolulu, KHVH.
 
 [04:13:43] Art Bell:  
 Yes, sir.
@@ -5345,13 +5435,19 @@ Hey, how you doing?
 I'm doing.
 
 [04:47:56] Caller 52:  
-Comments here.
+Two quick comments here.
 
 [04:47:57] Art Bell:  
 Yes.
 
 [04:47:58] Caller 52:  
-Okay. First of all, about the Y2K problem. Yes. The reason they find it so boring is because it's a pretty trivial fix. If everybody maintained their own software, if everybody would.
+Okay. First of all, about the Y2K problem.
+
+[04:48:01] Art Bell:  
+Yes.
+
+[04:48:01] Caller 52:  
+The reason they find it so boring is because it's a pretty trivial fix. If everybody maintained their own software, if everybody would.
 
 [04:48:08] Art Bell:  
 But they don't.

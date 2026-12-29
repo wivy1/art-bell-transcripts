@@ -1665,10 +1665,10 @@ Well, the Chinese are developing it as hard as they can using children. Horrible
 Yes, that - that's correct. So -
 
 [01:45:10] Art Bell:  
-I'm just saying -
+And causing -
 
 [01:45:11] Edward A. Dames:  
-I don't teach this to the -
+I'm just saying I don't teach this to the -
 
 [01:45:12] Art Bell:  
 And causing what kind of effects, in your opinion? What are they able to do specifically?
@@ -1692,13 +1692,37 @@ We are affecting when mind is directed and coherent, just like a laser. Once you
 Uh huh. But if there is one particular material that is more easily affected with that kind of power, that that would be very valuable because you could then begin to conclude the nature of the power that has done the damage.
 
 [01:46:46] Edward A. Dames:  
-It actually we can deduce certain things. You bet. Already by looking at it, by knowing that we're affecting magnetic field.
+It actually we can deduce certain things.
+
+[01:46:51] Art Bell:  
+You bet.
+
+[01:46:52] Edward A. Dames:  
+Already by looking at it, by knowing that we're affecting magnetic field.
 
 [01:46:56] Art Bell:  
-Is it burned? Is it is a piece of it gone completely? Is it dysfunctional in some manner?
+Is it burned? Is it -
 
-[01:47:03] Edward A. Dames:  
-Transient charges, transient electrical impulses.
+[01:46:58] Edward A. Dames:  
+No, no.
+
+[01:46:58] Art Bell:  
+Is a piece of it gone -
+
+[01:46:59] Edward A. Dames:  
+No, no.
+
+[01:47:00] Art Bell:  
+Completely? Is it -
+
+[01:47:00] Edward A. Dames:  
+No, no, no.
+
+[01:47:01] Art Bell:  
+Dysfunctional in some manner?
+
+[01:47:02] Edward A. Dames:  
+No, no. Transient charges, transient electrical impulses.
 
 [01:47:06] Art Bell:  
 Well, that's pretty ruinous. All right.

@@ -1161,10 +1161,10 @@ Oh, okay. Well, when I was very young, five or eight or nine years old, maybe, I
 Yes.
 
 [00:51:49] Caller 15 (Tom):  
-And this really brought it all back to me. And I wondered, I'd like to hear some more people talk about that. Have some more people
+And this really brought it all back to me. And I wondered, I'd like to hear some more people talk about that. Have some more people call in.
 
 [00:51:56] Art Bell:  
-Call in. Have more input. All right. Well, yes, it was Dannion Brinkley and Gordon-Michael Scallion, and it wasn't geographic, but geometric shapes they saw. And this was during a time of wakefulness, certainly for Gordon-Michael Scallion, not not dreaming. East of the Rockies, you're on the air. Hello.
+Have more input, huh? All right. Well, yes, it was Dannion Brinkley and Gordon-Michael Scallion, and it wasn't geographic, but geometric shapes they saw. And this was during a time of wakefulness, certainly for Gordon-Michael Scallion, not not dreaming. East of the Rockies, you're on the air. Hello.
 
 [00:52:19] Caller 16 (Mark):  
 Hello, Art.
@@ -3719,13 +3719,13 @@ Well, it was like I've been. I haven't been with a woman for quite a while.
 So it could have been hormonal.
 
 [02:33:50] Caller 51:  
-Yeah, maybe, but I don't think so because I've been real careful. I've been, you know, really looking for a certain person, and I don't know. Well, maybe
+Yeah, maybe, but I don't think so because I've been real careful. I've been, you know, really looking for a certain person, and I don't find anybody.
 
-[02:34:00] Art Bell:  
-This this may be it
+[02:33:59] Art Bell:  
+Well, maybe this, this may be it then.
 
-[02:34:01] Caller 51:  
-Then. I can't find anybody else.
+[02:34:02] Caller 51:  
+I can't find anybody else.
 
 [02:34:04] Art Bell:  
 No, that maybe you're the one. Okay,

@@ -312,7 +312,10 @@ Yes.
 And everywhere I go, youngsters, every school in Japan has a radio club, and they have over twice as many radio amateurs as we have, with half our population. Is it under? Is it any wonder that they're running circles around us?
 
 [00:22:21] Art Bell:  
-Well, the question is why? Why in electronics?
+Well, the question is why? Why?
+
+[00:22:23] Wayne Green:  
+In electronics?
 
 [00:22:24] Art Bell:  
 Yes, why? Well,
@@ -1516,7 +1519,13 @@ Where'd they come from? All of a sudden, we had another quantum leap from hunter
 Oh, yes.
 
 [01:33:31] Wayne Green:  
-And that called for another whole, you know, paradigm shift. That's right. So he points out that the ancient documents support that beings from space were gods and that we worship them and so forth, and that they came and went. And I think if we look at our present day prayers, "Our Father who art in heaven," well, why have it? Why is heaven up there in space?
+And that called for another whole, you know, paradigm shift.
+
+[01:33:36] Art Bell:  
+That's right.
+
+[01:33:37] Wayne Green:  
+So he points out that the ancient documents support that beings from space were gods and that we worship them and so forth, and that they came and went. And I think if we look at our present day prayers, "Our Father who art in heaven," well, why have it? Why is heaven up there in space?
 
 [01:34:03] Art Bell:  
 The only reason I can think that they there was more.
@@ -2082,10 +2091,16 @@ Well, the speed, of course, varies in the energy ball because it is a- has a vor
 Right.
 
 [02:05:40] Wayne Green:  
-And your it is electrons the exactly energy, whatever it is, and we don't know what energy. Yes,
+And your, uh, el- it isn't electrons, the, um-
+
+[02:05:44] Caller 8 (Steve):  
+Exactly.
+
+[02:05:45] Wayne Green:  
+Energy, whatever it is, and we don't know what energy is.
 
 [02:05:48] Caller 8 (Steve):  
-One-tenth the speed of light. Okay.
+Yeah, one-tenth the speed of light. Okay.
 
 [02:05:50] Wayne Green:  
 Okay.
@@ -2409,7 +2424,13 @@ Wow. I want to hear more about the scooter too. So hold on. We're at the bottom 
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:22:36] Art Bell:  
-Once again, here I am. Wayne Green will be with us for the entire period. So if you have questions, come ahead. All right, back now to Wayne Green, 73 Magazine. Wayne Green. Oh yeah, and Wayne, here we go again. There's a lot of people who want to talk to you. So let us begin. West of the Rockies, you're on the air with Wayne Green. Hi there. Where are you, please?
+Once again, here I am. Wayne Green will be with us for the entire period. So if you have questions, come ahead. All right, back now to Wayne Green, 73 Magazine's Wayne Green.
+
+[02:22:58] Wayne Green:  
+Hiya.
+
+[02:22:59] Art Bell:  
+And Wayne, here we go again. There's a lot of people who want to talk to you. So let us begin. West of the Rockies, you're on the air with Wayne Green. Hi there. Where are you, please?
 
 [02:23:08] Caller 13 (Brett):  
 I'm in Dana Point, California.
@@ -2793,10 +2814,25 @@ Yeah.
 You found some hams down there, did you?
 
 [02:36:13] Caller 18:  
-Yeah. Oh, I knew they were on there, but I didn't know they had TV until, oh yeah, about a year ago.
+Yeah. Oh, I knew they were on there, but I didn't know they had TV until-
+
+[02:36:17] Art Bell:  
+Oh, yeah.
+
+[02:36:17] Caller 18:  
+About a year ago.
 
 [02:36:19] Wayne Green:  
-Thousands. Thousands of hams on TV. You bet. They're having a ball with it. And I think ham radio is going to make a big comeback if people get tired of paying their cellular bill.
+Thousands. Thousands of hams on TV.
+
+[02:36:21] Art Bell:  
+You bet.
+
+[02:36:21] Wayne Green:  
+They're having a ball with it.
+
+[02:36:23] Caller 18:  
+And I think ham radio is going to make a big comeback if people get tired of paying their cellular bill.
 
 [02:36:28] Art Bell:  
 That may well be. But I think it's wishful thinking. We need something startlingly new for ham radio, and, uh...
@@ -3686,8 +3722,14 @@ You know, returning just for a second to the subject of aging and time, we are s
 [03:15:15] Wayne Green:  
 Well, it's, you know, it comes down to the sun comes up and goes down every day, and there's no way to avoid being aware of the passage of time.
 
+[03:15:24] Art Bell:  
+That is true. First time-
+
+[03:15:26] Wayne Green:  
+No matter how we split it up.
+
 [03:15:29] Art Bell:  
-That is true. First time- no matter how we split it up. First-time caller line, you're on the air with Wayne Green. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Wayne Green. Good morning.
+First-time caller line, you're on the air with Wayne Green. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Wayne Green. Good morning.
 
 [03:15:41] Caller 31:  
 Hi, Art. I had an answer to that question.
@@ -3744,10 +3786,10 @@ Okay, that's simple.
 Yep, yep.
 
 [03:17:11] Art Bell:  
-Free plug for Damark.
+Free plug for Damark. There you go.
 
-[03:17:12] Caller 32:  
-There you go. Great.
+[03:17:13] Wayne Green:  
+Right.
 
 [03:17:13] Caller 32:  
 Thank you.
@@ -3798,7 +3840,13 @@ Yes, yes. Imagine.
 And so forth.
 
 [03:18:21] Art Bell:  
-First-time caller line. I'm sorry, Wayne. We're so short on time. You're on the air with Wayne Green. Hello.
+First-time caller line. I'm sorry, Wayne.
+
+[03:18:22] Wayne Green:  
+Yeah.
+
+[03:18:22] Art Bell:  
+We're so short on time. You're on the air with Wayne Green. Hello.
 
 [03:18:26] Caller 33:  
 Hello. Thanks for having me on. Thanks for having Wayne on.

@@ -392,13 +392,19 @@ Let's see. I suppose on your website there is an email address or something, rig
 Mm-hmm.
 
 [00:24:47] Art Bell:  
-Ah, well, for example, there's this guy named Randi, you know, who keeps claiming the Amazing
+Ah, well, for example, there's this guy named Randi, you know, who keeps claiming-
 
 [00:24:52] Vincent Lords:  
-Randi.
+The Amazing Randi.
 
 [00:24:52] Art Bell:  
-Yeah, the Amazing Randi. Yes. Who claims he's got 1 million bucks, ready to go for somebody just like yourself.
+Yeah, the Amazing Randi.
+
+[00:24:54] Vincent Lords:  
+Yes.
+
+[00:24:54] Art Bell:  
+Who claims he's got 1 million bucks, ready to go for somebody just like yourself.
 
 [00:24:59] Vincent Lords:  
 Right.
@@ -710,7 +716,13 @@ So if you were to head to the airport and you saw that your flight was 11:38 Chi
 Yeah, I ain't going. I have that much, just from the experiences that have happened. There's no way something, somewhere, someone, something's trying to say. Eleven thirty-eight means something. It might be good. Maybe it's a lottery number. I don't know. However, I'm not going to attempt it. I've already been to my funeral once.
 
 [00:35:32] Art Bell:  
-Been to your funeral once. Yeah. Well, I like your specific prediction, and it's not very far away either. So we're going to find out very, very, absolutely, very quickly. I don't know what to tell you about all this. Are you going to seek professional assistance of some kind?
+Been to your funeral once. Yeah. Well, I like your specific prediction, and it's not very far away either. So we're going to find out very, very-
+
+[00:35:41] Vincent Lords:  
+Absolutely.
+
+[00:35:42] Art Bell:  
+Very quickly. I don't know what to tell you about all this. Are you going to seek professional assistance of some kind?
 
 [00:35:49] Vincent Lords:  
 I'm seeing my facilitator in hypnosis. However, I haven't told him I call the levitations. I mean, you're honestly the first person that I've really gone public with this.
@@ -1850,7 +1862,19 @@ Okay, I'll tell you what would have changed. You see, that's why you're the mast
 I'm not completely oblivious to this argument. I've done some experiments, as you well know, with human mind, that
 
 [02:00:46] Caller 6 (Michael):  
-Yes, that's it exactly. And what I'm saying is that, you know, they say know the truth and the truth shall make you free. Well, here's the point: what is the knowing of the truth if not to reorient one's mind, one's consciousness, and the setting free is from the implications of what could have happened. In other words, this planet will either destroy us or bring us back into balance. Now, here's the stretch in consciousness: how can our attitudes on Earth influence something as large as a planet? See, there's the stretch in consciousness, and that way. Sure. But I mean, that's why I say I wouldn't want to push in that direction at this point. But to suggest that there is, I think Mark kind of mentioned a spiritual implications in the behavior of mankind that sets up a field in one's heart, in one's consciousness, in one's body, as it were, that interacts with creation out there, including the planet. In other words, what I'm suggesting, we're much more of a living organism than we imagine. Exactly, and you know, we look at it mechanistic. And what I meant when I said,
+Yes, that's it exactly. And what I'm saying is that, you know, they say know the truth and the truth shall make you free. Well, here's the point: what is the knowing of the truth if not to reorient one's mind, one's consciousness, and the setting free is from the implications of what could have happened. In other words, this planet will either destroy us or bring us back into balance. Now, here's the stretch in consciousness: how can our attitudes on Earth influence something as large as a planet? See, there's the stretch in consciousness, and that way.
+
+[02:01:20] Art Bell:  
+Sure.
+
+[02:01:21] Caller 6 (Michael):  
+But I mean, that's why I say I wouldn't want to push in that direction at this point. But to suggest that there is, I think Mark kind of mentioned a spiritual implications in the behavior of mankind that sets up a field in one's heart, in one's consciousness, in one's body, as it were, that interacts with creation out there, including the planet. In other words, what I'm suggesting, we're much more of a living organism
+
+[02:01:49] Art Bell:  
+Than we imagine.
+
+[02:01:50] Caller 6 (Michael):  
+Exactly, and you know, we look at it mechanistic. And what I meant when I said,
 
 [02:01:55] Art Bell:  
 Yeah, no, I'm listen, I'm with you.

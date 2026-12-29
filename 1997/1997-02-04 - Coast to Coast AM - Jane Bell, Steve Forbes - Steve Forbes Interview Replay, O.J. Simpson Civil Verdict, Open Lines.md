@@ -2544,10 +2544,10 @@ It was flirting then.
 Yeah, we kind of laughed it off, you know. If someone made that kind of remark, we treated it lightly and usually it went away.
 
 [01:47:30] Art Bell:  
-So now people really know.
+So the answer's really no.
 
-[01:47:32] Jane Bell:  
-Yeah, people tend to get very upset and sue about it.
+[01:47:30] Jane Bell:  
+Now people- Yeah, people tend to get very upset and sue about it.
 
 [01:47:36] Art Bell:  
 Yeah, they go to court. That's right. So it wasn't a big deal then.

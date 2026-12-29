@@ -590,7 +590,19 @@ An acceleration in all areas of human events, socially, politically, economicall
 Oh, I believe it. Yeah.
 
 [00:50:19] Art Bell:  
-And I would begin to talk to my listeners about this, and many would call in, and they would say, "No, Art, it just seems that way because we have mass communications, because we hear about things instantly." So I thought, well, I'd finally, I got so fed up with it that I wrote a book called The Quickening, which actually documents that things are accelerating at an exponential pace, and I believe we are headed. Do you know? I'm not a prophet, Dolores, but we are headed towards some kind of event or series of events. Oh yes. And so I documented that much, but I have certainly have never spoken with Nostradamus, and so now we are headed toward. You agree then?
+And I would begin to talk to my listeners about this, and many would call in, and they would say, "No, Art, it just seems that way because we have mass communications, because we hear about things instantly." So I thought, well, I'd finally, I got so fed up with it that I wrote a book called The Quickening, which actually documents that things are accelerating at an exponential pace, and I believe we are headed. Do you know? I'm not a prophet, Dolores, but
+
+[00:50:46] Dolores Cannon:  
+Yeah.
+
+[00:50:47] Art Bell:  
+we are headed towards some kind of event
+
+[00:50:50] Dolores Cannon:  
+Oh yes.
+
+[00:50:50] Art Bell:  
+or, or series of events. And so I documented that much, but I have certainly have never spoken with Nostradamus, and so now we are headed toward. You agree then?
 
 [00:51:00] Dolores Cannon:  
 Oh yes, I do. And he even backed that up because he said the main thing we have to do is get through the decade of the '90s. He said there will be more tremendous events happening during the decade of the '90s than ever in the history of man before. But he said you chose to live in this time and you can work off more karma by living in this time in one life than you normally would take 10. So you could see that things are speeded up. They would have to be, and we have so many things coming at us. Used to be we could work on one problem at a time, but now it's all coming at us all at once.
@@ -1142,7 +1154,19 @@ All right. Now let me stop you and make you talk a little bit about your books. 
 In this.
 
 [01:25:19] Art Bell:  
-Of Conversations with Nostradamus. Yeah. You have written many books, but obviously the interest is going to be in these. Yeah. And if people want to get them, how do they get them, Dolores?
+Of Conversations with Nostradamus.
+
+[01:25:22] Dolores Cannon:  
+Yeah.
+
+[01:25:23] Art Bell:  
+You have written many books, but obviously the interest is going to be in these.
+
+[01:25:27] Dolores Cannon:  
+Yeah.
+
+[01:25:28] Art Bell:  
+And if people want to get them, how do they get them, Dolores?
 
 [01:25:32] Dolores Cannon:  
 Okay. If you can't find them in your local bookstore where they should be, but I get letters that say they're not there, then you can call our 800 number and we can ship them immediately.

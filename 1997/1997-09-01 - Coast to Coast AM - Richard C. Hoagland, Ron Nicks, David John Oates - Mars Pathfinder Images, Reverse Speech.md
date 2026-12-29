@@ -284,16 +284,16 @@ You're a rich man. Right. Have a great evening.
 Looking forward to hear the guys at midnight.
 
 [00:31:22] Art Bell:  
-All right, thank you. Listen, that's right. Go up to the website. You can still go over to the Rogue Market. Market, and we're having a lot of fun with that-more fun than you can possibly imagine. My stock is up through the roof, and it is going to continue. And you can still do it. I would estimate that my stock, oh say in another month, will be ten times the level it is right now. So obviously, it is a very, very good time to go over to the Rogue Market. And you just go up on my website, `www.artbell.com`, and after you've seen the Alaska photographs, which are really cool, and it took a lot to get them up there. By the way, we had to get all of the photographs developed in Alaska so that we had them when I got home, and we got home last night. I got a few hours' sleep. Got up this morning and scanned those photographs, so they would be on there for tonight. Fast work. Whoosh. At any rate, while you're up there taking a look, click also on the Rogue Market. There you will go over and fill out a form, and you ten thousand rogue dollars. Fill out another form and you get fifteen thousand rogue dollars. Then proceed into the area where you can. I think it's listings. You need to click on listings and then talk radio. And you go over there and take a look, and you'll be able to buy shares of Art Bell. The talk show hosts, the major syndicated talk show hosts, from Howard Stern to Doctor Laura to Rush to Ollie North to Tom Leykis to myself and more. And you can buy stock. And if you buy our Art Bell stock now, I can assure you that within a month you're going to be a very rich rogue market person. It's kind of fun because it gives you an idea of how to play in the stock market and to see what happens to your money. It's really very much like the real stock market. I understand you can win prizes too. Now, speaking of the real stock market, it's going to be rather interesting to see what it does when it opens in the morning and during the week. It's as though we are in a bit of a bear market. We're down several hundred points from the peak point. Now, it'll be interesting to see how much of a correction we have over, say, the next two months. But I'm anticipating 15 or 20%. East of the Rockies, you are on the air.
+All right, thank you. Listen, that's right. Go up to the website. You can still go over to the Rogue Market. Market, and we're having a lot of fun with that-more fun than you can possibly imagine. My stock is up through the roof, and it is going to continue. And you can still do it. I would estimate that my stock, oh say in another month, will be ten times the level it is right now. So obviously, it is a very, very good time to go over to the Rogue Market. And you just go up on my website, `www.artbell.com`, and after you've seen the Alaska photographs, which are really cool, and it took a lot to get them up there. By the way, we had to get all of the photographs developed in Alaska so that we had them when I got home, and we got home last night. I got a few hours' sleep. Got up this morning and scanned those photographs, so they would be on there for tonight. Fast work. Whoosh. At any rate, while you're up there taking a look, click also on the Rogue Market. There you will go over and fill out a form, and you ten thousand rogue dollars. Fill out another form and you get fifteen thousand rogue dollars. Then proceed into the area where you can. I think it's listings. You need to click on listings and then talk radio. And you go over there and take a look, and you'll be able to buy shares of Art Bell. The talk show hosts, the major syndicated talk show hosts, from Howard Stern to Doctor Laura to Rush to Ollie North to Tom Leykis to myself and more. And you can buy stock. And if you buy our Art Bell stock now, I can assure you that within a month you're going to be a very rich rogue market person. It's kind of fun because it gives you an idea of how to play in the stock market and to see what happens to your money. It's really very much like the real stock market. I understand you can win prizes too. Now, speaking of the real stock market, it's going to be rather interesting to see what it does when it opens in the morning and during the week. It's as though we are in a bit of a bear market. We're down several hundred points from the peak point. Now, it'll be interesting to see how much of a correction we have over, say, the next two months. But I'm anticipating 15 or 20%. East of the Rockies, you are on the air. Good morning.
 
 [00:34:27] Caller 5:  
-Good morning.
+Good morning. How you doing?
 
 [00:34:28] Art Bell:  
-Good morning. Hi.
+Hi. Just fine.
 
-[00:34:28] Caller 5:  
-Just fine. I was just calling about you know the weather this year.
+[00:34:29] Caller 5:  
+I was just calling about you know the weather this year.
 
 [00:34:33] Art Bell:  
 Yes, sir.
@@ -422,19 +422,25 @@ Oh, safe bet. Yeah, absolutely, sir. I do agree with you. Safe bet. Some variati
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:45:13] Art Bell:  
-It is that I'm Art Bell. Good morning. Here's a very cogent fax from Scott in Butte Creek Farm, Oregon, listening, of course, to the mighty KEX Portland. Hi, Art. I, like everyone else, was saddened by Princess Diana's death. She had a beauty, poise, charisma, rarely seen. The blame for her death has been given to her intoxicated chauffeur and the slimy photographers chasing her car. And they must take the immediate blame. But there are two other responsible parties not yet mentioned. The first are the millions of people who buy those idiotic tabloids, void of taste, morals, ethics, and usually the truth. These papers will do anything to make a buck, and yet people around the world will spend millions of dollars and countless hours of their short lives reading this trash. If these people would get off their lazy butts and get a life, they could be at world making a difference like Diana. The second responsible party must be Diana herself. She used her charisma, beauty, and royal status to champion selected causes. Her popularity made her an awesome but it also made her a favorite target of the tabloids and their henchmen. In the end, she wanted her cake and eat it too. She wanted to be in the limelight when it suited her needs, but she also wanted and needed a more private life. It wasn't too much to ask, but it seemed it was too much for the world to give her. May she rest in peace, Scott, Bead Creek Farm, Oregon. And I, for the most part, agree with that. It is a First Amendment country we live in, and pretty close to it in Britain, Great Britain as well. Not quite freedom that we enjoy with our First Amendment, but pretty close. And so there is that aspect, and I think the tabloids. You know, I don't call for them to be out of business. They're always going to be in business. The First Amendment protects them, and public people are public people. That's all there is to it. I have been subject to much of the same sort of attention, and so I understand it, and I understand that it's a two-way street. In other words, you can use it, and it uses you. I think that, from my personal observation to this point, I blame the driver. He didn't have to be going that fast. He simply didn't have to be going that fast. He certainly didn't have to be drunk, and he didn't have to be going that fast. I suppose they wanted to get away from the paparazzi, and they're constantly in that battle trying to get away from them. But obviously, that was reckless, even criminal, with regard to his intoxication levels. And I guess the major observation I made was the way the media jumped in with the way they were going to tell the story. Be damned the facts, and even after the facts came along with regard to the alcohol levels in the driver's body and that sort of thing. It's like it's a story. Their story was going to be the paparazzi. They were going to really lay into him, boy, in the tabloids. What a great opportunity to lay into them! And even after the news broke, for many, many hours or even a day, it's like the media didn't want to turn their attention away from the paparazzi because that's the way they wanted to tell the story. And here was news spoiling that. But Rockies, you're on the air.
+It is that I'm Art Bell. Good morning. Here's a very cogent fax from Scott in Butte Creek Farm, Oregon, listening, of course, to the mighty KEX Portland. Hi, Art. I, like everyone else, was saddened by Princess Diana's death. She had a beauty, poise, charisma, rarely seen. The blame for her death has been given to her intoxicated chauffeur and the slimy photographers chasing her car. And they must take the immediate blame. But there are two other responsible parties not yet mentioned. The first are the millions of people who buy those idiotic tabloids, void of taste, morals, ethics, and usually the truth. These papers will do anything to make a buck, and yet people around the world will spend millions of dollars and countless hours of their short lives reading this trash. If these people would get off their lazy butts and get a life, they could be at world making a difference like Diana. The second responsible party must be Diana herself. She used her charisma, beauty, and royal status to champion selected causes. Her popularity made her an awesome but it also made her a favorite target of the tabloids and their henchmen. In the end, she wanted her cake and eat it too. She wanted to be in the limelight when it suited her needs, but she also wanted and needed a more private life. It wasn't too much to ask, but it seemed it was too much for the world to give her. May she rest in peace, Scott, Bead Creek Farm, Oregon. And I, for the most part, agree with that. It is a First Amendment country we live in, and pretty close to it in Britain, Great Britain as well. Not quite freedom that we enjoy with our First Amendment, but pretty close. And so there is that aspect, and I think the tabloids. You know, I don't call for them to be out of business. They're always going to be in business. The First Amendment protects them, and public people are public people. That's all there is to it. I have been subject to much of the same sort of attention, and so I understand it, and I understand that it's a two-way street. In other words, you can use it, and it uses you. I think that, from my personal observation to this point, I blame the driver. He didn't have to be going that fast. He simply didn't have to be going that fast. He certainly didn't have to be drunk, and he didn't have to be going that fast. I suppose they wanted to get away from the paparazzi, and they're constantly in that battle trying to get away from them. But obviously, that was reckless, even criminal, with regard to his intoxication levels. And I guess the major observation I made was the way the media jumped in with the way they were going to tell the story. Be damned the facts, and even after the facts came along with regard to the alcohol levels in the driver's body and that sort of thing. It's like it's a story. Their story was going to be the paparazzi. They were going to really lay into him, boy, in the tabloids. What a great opportunity to lay into them! And even after the news broke, for many, many hours or even a day, it's like the media didn't want to turn their attention away from the paparazzi because that's the way they wanted to tell the story. And here was news spoiling that. But Rockies, you're on the air. Hi.
 
 [00:49:16] Caller 7 (Gina):  
-Hi. Good morning, Art.
+Good morning, Art.
 
 [00:49:18] Art Bell:  
 Good morning.
 
 [00:49:18] Caller 7 (Gina):  
-We're almost. Okay.
+Or, well, almost.
 
 [00:49:20] Art Bell:  
-I understand it's wet your way. Raining, it is. Yes.
+Okay.
+
+[00:49:21] Caller 7 (Gina):  
+I understand it's wet your way.
+
+[00:49:23] Art Bell:  
+Raining, it is. Yes.
 
 [00:49:25] Caller 7 (Gina):  
 I'm just watching local news here. I'm Pasadena. My name is Gina, and I'm watching the desert storms out here in San Bernardino County. Boy, they got some bad floods.
@@ -962,10 +968,10 @@ Legal limit, and you're doing 121 miles an hour, it's a good bet something bad i
 Yeah.
 
 [01:13:02] Art Bell:  
-I appreciate your call. Thank you very much. Princess Di is now frozen in time, like Elvis Presley, like a lot of others who have died young. Her memory now will be frozen forever, as it is. Good or bad, I don't know. Tragic life. She just wanted a little bit of happiness and was possibly on the verge of attaining that. And she just, you know, she died too young before she could resolve what she was supposed to resolve in this life. And so then maybe she'll have another. I doubt she's done. Wildcard line, you're on the air.
+I appreciate your call. Thank you very much. Princess Di is now frozen in time, like Elvis Presley, like a lot of others who have died young. Her memory now will be frozen forever, as it is. Good or bad, I don't know. Tragic life. She just wanted a little bit of happiness and was possibly on the verge of attaining that. And she just, you know, she died too young before she could resolve what she was supposed to resolve in this life. And so then maybe she'll have another. I doubt she's done. Wildcard line, you're on the air. Hello.
 
 [01:13:59] Caller 13 (Rick):  
-Hello. Good evening, Art.
+Good evening, Art.
 
 [01:14:00] Art Bell:  
 Good evening.
@@ -1961,7 +1967,19 @@ That's right, and too much fuel for the weight of the spacecraft it carried. I r
 That is consistent with what I found. Released our brain in the east Cydonia, east or northeast of the current landing site.
 
 [02:35:30] Richard C. Hoagland:  
-Now remember, we have been looking at Cydonia, which of course is the only site that we you know knew existed as a potential connection point between events on Mars and events on the Earth. And what is the most important event on Earth that we could possibly want to connect an ancient civilization on Mars to? Obviously, the origin and evolution of Homo sapiens, the appearance of us on planet Earth. Of course. And what differentiates us, gentlemen, from everything else on Earth? Our brains. So when you start thinking in terms of metaphors and origins, and this white man's skull, a lot of these pieces are going to be able to finally draw together on Thursday night at the DoubleTree in Pasadena on the 11th.
+Now remember, we have been looking at Cydonia, which of course is the only site that we you know knew existed as a potential connection point between events on Mars and events on the Earth. And what is the most important event on Earth that we could possibly want to connect an ancient civilization on Mars to? Obviously, the origin and evolution of Homo sapiens, the appearance of us on planet Earth.
+
+[02:35:59] Art Bell:  
+Of course.
+
+[02:36:00] Richard C. Hoagland:  
+And what differentiates us, gentlemen, from everything else on Earth? Our brains. So when you-
+
+[02:36:07] Art Bell:  
+Oh.
+
+[02:36:07] Richard C. Hoagland:  
+Start thinking in terms of metaphors and origins, and this white man's skull, a lot of these pieces are going to be able to finally draw together on Thursday night at the DoubleTree in Pasadena on the 11th.
 
 [02:36:23] Art Bell:  
 All right, David. In this series, are you pretty well done?
@@ -1987,11 +2005,11 @@ Yes.
 [02:37:14] David John Oates:  
 And going back with weaponry. We missed that. Move the weapon. Hear that?
 
-[02:37:17] Art Bell:  
-Yes. Not as clearly, but I do hear it. Yes. Right. It's certainly there as far as I can tell.
+[02:37:22] Art Bell:  
+Yes. Not as clearly, but I do hear it. Yes.
 
-[02:37:29] David John Oates:  
-And one more on the same token. This one is also a puzzle to me, and, point of fact, I'm more puzzled about these reversals than I have been on any others. But then I've only just done very few of them, and really haven't had a chance to digest the information yet. He's talking about the mission they're going back on in 2005.
+[02:37:26] David John Oates:  
+Right. It's, it's certainly there as far as I can tell. And one more on the same token. This one is also a puzzle to me, and, point of fact, I'm more puzzled about these reversals than I have been on any others. But then I've only just done very few of them, and really haven't had a chance to digest the information yet. He's talking about the mission they're going back on in 2005.
 
 [02:37:49] Unknown Speaker 3 (recording):  
 In 2005, we'll send a sample return mission. Provided the budget passes Congress, we'll send a sample return mission to bring some pieces of Mars back to Earth so we can really start to really understand Mars.

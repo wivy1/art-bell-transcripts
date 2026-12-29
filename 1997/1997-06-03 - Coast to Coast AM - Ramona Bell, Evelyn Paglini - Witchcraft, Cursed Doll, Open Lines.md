@@ -323,7 +323,13 @@ I believe that's called the Peter Principle that people are ultimately promoted 
 Right.
 
 [00:37:54] Art Bell:  
-That that is almost like a rule of nature. I think so. Yeah. Uh huh. And if they just keep quiet and don't make waves, they progress in the chain of advancement until they finally reach a position for which they are utterly not qualified.
+That that is almost like a rule of nature. Law of nature.
+
+[00:37:58] Caller 1 (Jim):  
+I think so. Yeah.
+
+[00:37:59] Art Bell:  
+Uh huh. And if they just keep quiet and don't make waves, they progress in the chain of advancement until they finally reach a position for which they are utterly not qualified.
 
 [00:38:11] Caller 1 (Jim):  
 Yeah. I had gone to schools. I had gone to schools and it sponsored by you know them and it didn't matter where you. I would always put my best effort into it, and other people would just kind of sit back and coast through it. Well, we both got the same pay. We both got promoted. I didn't, you know, get any extra recognition, and I'm just irritated, you know. I always put forth a good effort, and other people would just sit there and, like a bump on a log, and they just move right along, you know. And it just it was irritating. It was very frustrating for a conscientious person.
@@ -1247,7 +1253,13 @@ Ah, well, cool. Ah, so you're actually in Orlando.
 I'm in Orlando, Florida.
 
 [01:37:37] Art Bell:  
-Okay, and listening to WWNZ. Correct. and when did you begin hearing the program?
+Okay, and listening to WWNZ.
+
+[01:37:40] Caller 11:  
+Correct.
+
+[01:37:41] Art Bell:  
+And when did you begin hearing the program?
 
 [01:37:44] Caller 11:  
 Well, a coworker of mine had the radio station on, and when they took a break, I was kind of in the coffee room, and I overheard the radio station, and I started listening since it was a talk show.
@@ -2260,7 +2272,19 @@ So in other words, you picked up an accent without picking up Spanish.
 Well, I know the bad words.
 
 [02:15:14] Art Bell:  
-You know the bad words? Oh, Samantha. Do you know any good words? No, don't say them because I don't know any words, and I wouldn't know the difference, and it could be that you would say a bad word, I wouldn't know it. But actually, you do have an accent. Oh. That's very interesting, and it's just from being so close to so many, huh?
+You know the bad words? Oh, Samantha. Do you know any good words?
+
+[02:15:19] Caller 20 (Samantha):  
+Um.
+
+[02:15:20] Art Bell:  
+No, don't say them because I don't know any words, and I wouldn't know the difference, and it could be that you would say a bad word, I wouldn't know it. But actually, you do have an accent.
+
+[02:15:30] Caller 20 (Samantha):  
+Oh.
+
+[02:15:31] Art Bell:  
+That's very interesting, and it's just from being so close to so many, huh?
 
 [02:15:36] Caller 20 (Samantha):  
 Yeah, I grew up here.
@@ -2556,10 +2580,10 @@ All right.
 Is that better?
 
 [02:27:29] Art Bell:  
-A little bit. Okay.
+A little bit.
 
-[02:27:31] Caller 22 (Janine):  
-Anything to make it a little bit better for you, Art? I've been listening to you for three years and loved every minute of it. This is a great show.
+[02:27:30] Caller 22 (Janine):  
+Okay. Anything to make it a little bit better for you, Art? I've been listening to you for three years and loved every minute of it. This is a great show.
 
 [02:27:39] Art Bell:  
 Thank you.
@@ -2673,7 +2697,13 @@ No, no. Wiccan again is kind of a generic term. You can call yourself Wiccan. Th
 Are there LDS witches? Might as well cover the whole spectrum here.
 
 [02:31:33] Caller 22 (Janine):  
-Oh, I was calling because what the man said really piqued my interest when he was talking about justice in that sense. When I first heard him say that he practiced light and dark, I was like, oh. Yeah. But it was it really piqued my interest because.
+Oh, I was calling because what the man said really piqued my interest when he was talking about justice in that sense. When I first heard him say that he practiced light and dark, I was like, uh-oh.
+
+[02:31:42] Art Bell:  
+Yeah.
+
+[02:31:43] Caller 22 (Janine):  
+But it was it really piqued my interest because.
 
 [02:31:46] Art Bell:  
 Mine too, because I had always heard that anything evil or bad or dark done will come back to you by three or whatever, in the world of witchcraft. However, if what you're doing is pursuing justice, that that karmically that might not be true.

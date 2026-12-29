@@ -1226,13 +1226,13 @@ Well, you know, I'm a realist, and I realize we still live in a rough and tumble
 Well, the first key, if you don't want to be continually in an arms race, you got to stop giving your advanced technology away to your enemies. And maybe this is the corporate key behind the situation. Maybe the people that really run the show want to keep the arms race going. Want to keep the big corporations like.
 
 [01:20:13] Art Bell:  
-Yeah, but okay. Here's the way they think. In other words, you're saying don't give away your technology. Even Ronald Reagan recognized that we should have some sort of missile defense, right?
+Yeah, but okay. Here's the way they think. In other words, you're saying don't give away your technology. Even Ronald Reagan recognized that we should have some sort of missile defense, right? Correct?
 
 [01:20:29] Philip Hoag:  
-Correct. Correct. Yes,
+Correct.
 
 [01:20:30] Art Bell:  
-And he also seemed to recognize that that missile defense would be regarded by our enemies as a unacceptable advantage. And that's when I recall that he offered sharing some technology with the Soviets at that point for that reason, so they would not feel overwhelmed and feel the need while they're slipping backwards economically to use the nukes they have and just get it on while they still can, isn't that about right?
+Yes. And he also seemed to recognize that that missile defense would be regarded by our enemies as a unacceptable advantage. And that's when I recall that he offered sharing some technology with the Soviets at that point for that reason, so they would not feel overwhelmed and feel the need while they're slipping backwards economically to use the nukes they have and just get it on while they still can, isn't that about right?
 
 [01:21:05] Philip Hoag:  
 Yes, basically. But see, the part you don't realize is that the Russians were in the process of deploying at that time their own space-based missile defense system. See, they, for being a bankrupt country, they have historically done many more space shots than the U.S.
@@ -1511,7 +1511,13 @@ I know.
 Because we have a certain, we have a definite control on the.
 
 [01:40:17] Art Bell:  
-But the opposite psychology, Philip, is also worth considering, and that is that if we get too far ahead of them, if they see us getting too far ahead of them, either on the ground or at sea, or in space, then there is a danger. There is a danger on that side as well. If we get too far ahead, and they've got nothing but antiques that may or may not work after a certain amount of time, and they see us in space with all kinds of heavy-duty stuff, before we get too far ahead, they may decide to roll the dice.
+But the opposite psychology, Philip,
+
+[01:40:20] Philip Hoag:  
+Right.
+
+[01:40:20] Art Bell:  
+is also worth considering, and that is that if we get too far ahead of them, if they see us getting too far ahead of them, either on the ground or at sea, or in space, then there is a danger. There is a danger on that side as well. If we get too far ahead, and they've got nothing but antiques that may or may not work after a certain amount of time, and they see us in space with all kinds of heavy-duty stuff, before we get too far ahead, they may decide to roll the dice.
 
 [01:40:53] Philip Hoag:  
 And you know, I'm not arguing that. And ultimately, don't get me wrong, I'm not into the global divide and conquer game. I think the Russian people are just as good of people as the U.S. the American people. I think the Chinese people are good people. They're like us. They want life. They want the best for their children.
