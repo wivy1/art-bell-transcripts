@@ -225,7 +225,7 @@ Well, I mean, you know, this is what happened. All of a sudden, I'm slammed back
 Conscious at that point?
 
 [00:26:28] Dannion Brinkley:  
-Oh, I was conscious. You never
+Oh, I was conscious. You never lose-
 
 [00:26:30] Art Bell:  
 Yeah. To have that much pain, remember that pain, you would have had to have been conscious.
@@ -676,10 +676,22 @@ If it goes the wrong way, Dannion, what are we facing? Geophysical changes, eart
 Well geophysically, and that's going to happen anyway. And I don't try to get people to understand that I'm not like every other earthquake prophesier.
 
 [01:07:36] Art Bell:  
-Well, that's the question. In other words, did you see? Oh yeah. Let's forget earthquakes. Did you see earth changes?
+Well, that's the question. In other words, did you see-
+
+[01:07:38] Dannion Brinkley:  
+Oh yeah.
+
+[01:07:39] Art Bell:  
+Let's forget earthquakes. Did you see earth changes?
 
 [01:07:43] Dannion Brinkley:  
-Oh, tremendous earth changes. Okay. And when people, when I hear people aren't tell me that they're being punished, and why is God doing this to us, and the earth changes, do you realize that this is one little small planet in a solar system, and in that solar system, the Hubble telescope has just discovered another universe right next to this one, and then a universe slightly to the north of this one. Each one of them contains roughly 4 billion planets and 150,000 stars. What the Earth is doing is it is in its growth cycle, like we in our physical spiritual cycles. What it's doing is it's working in conjunction with 8 billion other planets to keep alignment, to keep evolving the way the universe has set forth for us to spiritually do to evolve.
+Oh, tremendous earth changes.
+
+[01:07:44] Art Bell:  
+Okay.
+
+[01:07:44] Dannion Brinkley:  
+And it's- and when pe- when I hear people, Art, tell me that they're being punished, and why is God doing this to us, and the earth changes, do you realize that this is one little small planet in a solar system, and in that solar system, the Hubble telescope has just discovered another universe right next to this one, and then a universe slightly to the north of this one. Each one of them contains roughly 4 billion planets and 150,000 stars. What the Earth is doing is it is in its growth cycle, like we in our physical spiritual cycles. What it's doing is it's working in conjunction with 8 billion other planets to keep alignment, to keep evolving the way the universe has set forth for us to spiritually do to evolve.
 
 [01:08:33] Art Bell:  
 The American Native has had a long held belief that Earth is almost a living entity. Oh,
@@ -781,10 +793,10 @@ Well, I think that's a thrilling idea, Art. I'm sick of tired of the lying dogs 
 Yes, I do.
 
 [01:16:09] Dannion Brinkley:  
-But you would go next door to see what your friend's doing and what your neighbor's doing, and then you would create a true economy instead of a piece of green paper with a dead man's picture on it, and we'd help each other again, and we would begin to build a true way. I mean, when you hear economic collapse, okay, so what? Big deal. We are collapsed. We are at bankruptcy. It's just a big lie. I mean, and that's what it is. I
+But you would go next door to see what your friend's doing and what your neighbor's doing, and then you would create a true economy instead of a piece of green paper with a dead man's picture on it, and we'd help each other again, and we would begin to build a true way. I mean, when you hear economic collapse, okay, so what? Big deal. We are collapsed. We are at bankruptcy. It's just a big lie. I mean, and that's what it is.
 
 [01:16:34] Art Bell:  
-Just don't think the neighbor helping neighbor part would come until after the neighbor killing neighbor part.
+I just don't think the neighbor helping neighbor part would come until after the neighbor killing neighbor part.
 
 [01:16:40] Dannion Brinkley:  
 Well, I believe that if the government is doing what it's doing with Medicaid and Medicare, HMOs controlled, cutting off welfare, all that kind of stuff, they're going to create roving bands of people of outcasts. Yes, and they've planned this. This is. I'm not saying that the government's evil, but I see FEMA. I see the how. When you let me slow down, Art, because I'm getting having too much fun.
@@ -939,10 +951,16 @@ I understand. You're going to say, are you sure of this? I mean, you you were th
 Yes. You watch it. I think that Paranormal Borderline and to be able Scott Catamas, the producer, said, "Listen, Daniel, because I'm really careful. You know the shows that I do, and I don't get myself caught up in controversy. I do, I stay in controversy, but things I know about, I know about death and dying. But when I saw Neil Armstrong, he's going to say, 'Look, I'm tired of it. I'm saw I saw them on my mission. I saw them around. They took pictures. They've known about it. I was there.' Edgar can tell. I know, Mister Mitchell, and he can say anything. Everybody has opinions about what might have been happening. There's a lot of information, and it's been proven that that was that.
 
 [01:27:35] Art Bell:  
-Well, Neil Armstrong has hinted in the past. I mean, he went to the White House for heaven's sakes and said there are things out there you can't imagine, things lying ahead you can't imagine. He's always hinted, but you're
+Well, Neil Armstrong has hinted in the past. I mean, he went to the White House for heaven's sakes and said there are things out there you can't imagine, things lying ahead you can't imagine. Now he's always hinted, but you're telling us-
 
 [01:27:46] Dannion Brinkley:  
-Telling it straight up, as straightforward as you'll ever hear it on Paranormal Borderline. And I'm really proud because these are the issues that once we start opening up our consciousness and we realize how controlled that we are. Just like what you're talking about the money. The money has to be able to devalue the United States. They're going to have blue bills and let's see, greenbacks, bluebacks, and redbacks. And that's so that our money can stay domestic. That you can't transfer your money unless you change it into the different kinds of currency. And I mean, that was a part of the vision that I saw. But I really think that the biggest problem they're all going to have, especially those who try to control us and take our rights, like HMOs. You know, I've got this big thing about HMOs and managed care, because I think it's literally the most horrendous thing that's going to happen to our moms and dads, and I fight against it. But they forget this art.
+Well, he tells it straight up,
+
+[01:27:47] Art Bell:  
+Oh my.
+
+[01:27:47] Dannion Brinkley:  
+as straightforward as you'll ever hear it on Paranormal Borderline. And I'm really proud because these are the issues that once we start opening up our consciousness and we realize how controlled that we are. Just like what you're talking about the money. The money has to be able to devalue the United States. They're going to have blue bills and let's see, greenbacks, bluebacks, and redbacks. And that's so that our money can stay domestic. That you can't transfer your money unless you change it into the different kinds of currency. And I mean, that was a part of the vision that I saw. But I really think that the biggest problem they're all going to have, especially those who try to control us and take our rights, like HMOs. You know, I've got this big thing about HMOs and managed care, because I think it's literally the most horrendous thing that's going to happen to our moms and dads, and I fight against it. But they forget this art.
 
 [01:28:40] Art Bell:  
 Boy, Dannion, I'm telling you, if Neil Armstrong says what you say, he's going to say it's going to blow everything wide open.

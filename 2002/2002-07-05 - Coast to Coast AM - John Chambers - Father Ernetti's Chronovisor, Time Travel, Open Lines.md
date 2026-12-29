@@ -504,13 +504,19 @@ Yes, I'm calling from Ithaca, New York.
 Ithaca, New York. Okay.
 
 [01:03:39] Caller 2:  
-Yes, and we don't have a radio station here, so I
+Yes, and we don't have a radio station here, so-
 
 [01:03:44] Art Bell:  
-Am. I'm very impressed that you were able to get through on the West of the Rockies line from Ithaca, New York.
+I am. I'm very impressed that you were able to get through on the West of the Rockies line from Ithaca, New York.
 
 [01:03:49] Caller 2:  
-Oh, West of the Rockies line? Is that what I call that?
+Oh, West of the Rockies line?
+
+[01:03:50] Art Bell:  
+Yeah.
+
+[01:03:50] Caller 2:  
+Is that what I call that?
 
 [01:03:51] Art Bell:  
 That's what you're calling. Somehow.

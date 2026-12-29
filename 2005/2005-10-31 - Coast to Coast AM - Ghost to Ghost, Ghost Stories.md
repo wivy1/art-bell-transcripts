@@ -163,10 +163,16 @@ And so there she was.
 And she was well. My mother hadn't seen, visited her, but I mean, the old lady she saw would have put her in the long brown hair. Now, then, when she looked back, it would have been exactly as she would picture my mother.
 
 [00:12:22] Art Bell:  
-Do you think it's that the departed wants, I don't know, somehow to comfort the living, let them know there is still an existence? I'm still here. Something I don't know.
+Do you think it's that the departed wants, I don't know, somehow to comfort the living, let them know there is still an existence?
+
+[00:12:31] Caller 2 (Dan):  
+Well...
+
+[00:12:32] Art Bell:  
+I'm still here. Something, I don't know.
 
 [00:12:33] Caller 2 (Dan):  
-It's really something because they repeated your 1993 show, I believe, last night.
+You know, it's really something because they repeated your 1993 show, I believe, last night.
 
 [00:12:39] Art Bell:  
 That's right.
@@ -640,7 +646,13 @@ Okay. Well, you asked for some somebody to send you an email on ghost stories. I
 All right. Well, we only have time for the scariest of them all.
 
 [00:33:32] Caller 6 (Ivy):  
-All right. Well, we were living with my in-laws at the time I was married, and I was working the night shift, and it was my night off. Everybody else upstairs sleeping, and I was sitting in the semi-darkened living room, lit only by a streetlight outside, meditating on nothing in particular. Suddenly, there was a presence in the room by the TV. Nearly everyone's had the experience of sitting in a crowded auditorium and felt someone staring at the back of their head. Sure. Sure. That one person. That's how I sense entities. Anyhow, I've had several such experiences, but this one was very strong. I also sensed basic emotions such as anger, fear, confusion, and so on, and I was sensing great fear. I saw nothing but the inside of the room. I said something like, "It's okay, go outside, and someone will be there to meet you." In just an instant, whatever or whoever it was, was beside my chair and gave me a hug that almost knocked the wind out of me.
+All right. Well, we were living with my in-laws at the time I was married, and I was working the night shift, and it was my night off. Everybody else upstairs sleeping, and I was sitting in the semi-darkened living room, lit only by a streetlight outside, meditating on nothing in particular. Suddenly, there was a presence in the room by the TV. Nearly everyone's had the experience of sitting in a crowded auditorium and felt someone staring at the back of their head-
+
+[00:33:59] Art Bell:  
+Sure. Sure.
+
+[00:33:59] Caller 6 (Ivy):  
+Turned around and looked at that one person. That's how I sense entities. Anyhow, I've had several such experiences, but this one was very strong. I also sensed basic emotions such as anger, fear, confusion, and so on, and I was sensing great fear. I saw nothing but the inside of the room. I said something like, "It's okay, go outside, and someone will be there to meet you." In just an instant, whatever or whoever it was, was beside my chair and gave me a hug that almost knocked the wind out of me.
 
 [00:34:30] Art Bell:  
 A hug.
@@ -1477,7 +1489,7 @@ Just see right through. You know, I've heard that term "shadow people" for all t
 Well, I was almost going to jump to that myself. Anyway, did this all end, or how did it?
 
 [01:26:24] Caller 16 (Murray):  
-No, you know, did I mention that they were wearing period clothes? It was evident to us that...
+No, you know, did I mention that they were wearing period clothes? It was evident to us that they were just...
 
 [01:26:29] Art Bell:  
 Oh no, you did not mention that.

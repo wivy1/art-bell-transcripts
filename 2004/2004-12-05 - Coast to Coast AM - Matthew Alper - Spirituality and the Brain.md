@@ -156,7 +156,13 @@ As soon as their first copy is put out, the whole world has it for free.
 I'm totally on your side. Really, I am. Honestly, I am. I mean, you're talking about file sharing and that sort of thing. Here, though, that's not what we're. Go ahead and address what we're talking about in this story, the ability to skip ahead through commercials. Can you argue on the side of well, the omnibus bill here and say we ought to be forced, damn well forced, to watch those commercials? Come on, let's talk about that.
 
 [00:29:31] Caller 1:  
-Well, as I said in the beginning, I am against forcing any consumer who already has a TiVo to stop them from using that TiVo. They spent money when it was legal.
+Well, as I said in the beginning, I am against forcing any consumer who already has a TiVo
+
+[00:29:37] Art Bell:  
+Yes.
+
+[00:29:37] Caller 1:  
+To stop them from using that TiVo. They spent money when it was legal.
 
 [00:29:41] Art Bell:  
 However, you want to see future TiVos.

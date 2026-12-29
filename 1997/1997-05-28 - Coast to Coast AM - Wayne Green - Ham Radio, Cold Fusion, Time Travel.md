@@ -332,7 +332,13 @@ Well, I believe that we're not going to see any civilization that makes the same
 All right, hold tight a sec. We'll be right back.
 
 [00:21:19] Art Bell:  
-Guess who's here? Wayne Green. You're in for a real treat. Stay put. I'm telling you. Back now to Wayne Green. Wayne, yeah. There are days, and I just thought about this when I was talking about WebTV. There are days when I love my computers. I love them. I mean, it's actually a really well, no, it's more. It's like love. It's a relationship between a machine and man, and I love it. And then there are other days when things go wrong.
+Guess who's here? Wayne Green. You're in for a real treat. Stay put. I'm telling you. Back now to Wayne Green. Wayne, yeah. There are days, and I just thought about this when I was talking about WebTV. There are days when I love my computers. I love them. I mean, it's actually a relation-
+
+[00:21:46] Wayne Green:  
+They are addictive, aren't they?
+
+[00:21:47] Art Bell:  
+Well, no, it's more. It's like love. It's a relationship between a machine and man, and I love it. And then there are other days when things go wrong.
 
 [00:22:00] Wayne Green:  
 Oh, they can be extreme. Well, almost as frustrating as a wife.

@@ -612,10 +612,10 @@ Precisely. And for the best of my knowledge, what I'll say is that there have ne
 I am still trying desperately to digest in a manner that allows me to articulate what I felt when I was in there.
 
 [00:51:54] Gregg Braden:  
-Well, you may not be able to articulate that, Art, because it happened to you on the level of human emotion, which from the ancient perspective was a highly sophisticated technology. Emotion is a powerful technology, and our language doesn't allow for us to articulate that emotion. But
+Well, you may not be able to articulate that, Art, because it happened to you on the level of human emotion, which from the ancient perspective was a highly sophisticated technology. Emotion is a powerful technology, and our language doesn't allow for us to articulate that emotion in any way.
 
 [00:52:14] Art Bell:  
-I'm a wordsmith. I'm supposed to be a wordsmith.
+But I'm a wordsmith. I'm supposed to be a wordsmith.
 
 [00:52:16] Gregg Braden:  
 Well, and myself as well.

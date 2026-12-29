@@ -544,7 +544,7 @@ Yeah, that would be something.
 A computer-animated version of what the Battle of Armageddon will be like. Wow!
 
 [00:57:20] Caller 8 (Ed):  
-So I'll be faxing that newspaper article to you.
+Yep. So I'll be faxing that newspaper article to you.
 
 [00:57:23] Art Bell:  
 I will look forward to that.

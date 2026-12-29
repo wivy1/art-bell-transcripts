@@ -68,10 +68,10 @@ Back, I know.
 So, you know, all of us who are trying to deal in this, we'll call it the areas that are not accepted in the general social paradigm. We all are like fish swimming upstream to a certain extent. But consider that around the world, eyewitness reports have been going on for decades, maybe even centuries. And right now, the very past two weeks, there are more triangles in the skies acting extremely oddly, defying what we would consider to be terrestrial physics. Peter Davenport at the National UFO Reporting Center in Seattle. He called me and he told me that since November 17th, he has received several reports from Greensboro, North Carolina, all the way to Allentown, Pennsylvania, about huge, silent, lighted triangles. One of the eyewitnesses, Kathy Schreck from Wind Gap, Pennsylvania, about an hour from where I am right now, told me that she pulled her car over to the side of the road around 10:15 p.m. Friday, November 17th, because she wanted to get a better look at a strange light in the sky that was only about 50 feet above her car. She could see what looked like solid gray-black metal in the shape of a huge triangle, hovering completely silently without any motion at all. She estimated that there were 25 or 30 round white lights. She said, like car headlights on the bottom. She watched for 5 to 10 minutes, not wanting to take her eyes off the triangle, and then it suddenly took off and became a pinpoint of light in the distance. She was so unnerved by the experience that she called the local airport and was referred to the Seattle UFO Reporting Center. Peter Davenport there is trying to gather as many reports as possible, check them with airports and experts, and correlate sighting data. And for those listening, I'll just give the 24-hour hotline number in Seattle because it is a good place to network in terms of reports for correlation, and that is area code 206-722-3000. The 24-hour hotline number in Seattle is area code 206-722-3000. Now, strange lights have also been reported in Puerto Rico, along with a continuing rash of strange animal deaths that have local authorities now very concerned. Less than one week ago, on Tuesday, November 28th, a cow was found dying on the farm of a Puerto Rico district senator near Aguas Buenas, about 45 minutes southwest of San Juan. The mayor of Aguas Buenas called El Vocero newspaper photographer Eddie Deese Conde to go and take photographs. Eddie has been photographing these unusual animal deaths for the past two months throughout the island, and he talked to me today about the Aguas Buenas and other cases, and described the unknown creature called chupacabras or the goat sucker that residents in Puerto Rico have been reporting, and even school children have been drawing. And here is Eddie Deese Conde.
 
 [00:13:08] Eddie Deese Conde (recording):  
-And the mayor called me. He says Eddie, I need to see you because they I have a cow that's still alive and has two holes where this this creature has bitten and sucked out half of the blood of this big blue cow. We're talking about a cow that was pregnant. She had a calf and she was, you know, it was still alive when I got there around 11:30 at the at midnight, you know, when I got there, she was still alive, and the cow had two holes for at least an inch and an inch and a half, two inches of separation, and they looked like they were punch, ice pick punch, and it was completely clean. The This was
+And the mayor called me. He says Eddie, I need to see you because they I have a cow that's still alive and has two holes where this this creature has bitten and sucked out half of the blood of this big blue cow. We're talking about a cow that was pregnant. She had a calf and she was, you know, it was still alive when I got there around 11:30 at the at midnight, you know, when I got there, she was still alive, and the cow had two holes for at least an inch and an inch and a half, two inches of separation, and they looked like they were punch, ice pick punch, and it was completely clean. The area-
 
-[00:13:59] Linda Moulton Howe (recording):  
-On the side of the cow's neck.
+[00:13:57] Linda Moulton Howe (recording):  
+This was on the side of the cow's neck?
 
 [00:14:00] Eddie Deese Conde (recording):  
 That is correct.
@@ -98,13 +98,7 @@ Everything that has been reported to the police, it's been exactly the same way.
 Is that some people are reporting this strange creature with the spines running from the head down the back and with these large red eyes?
 
 [00:15:36] Eddie Deese Conde (recording):  
-Okay, you know, looking at a a bullfrog, the way the back of a bullfrog with the with the stuff like that. Right. This is the kind of creature we're talking about that people have seen. They describe this kind of material that this animal is sort of made out of. Reminds them of a frog. It could be a a giant frog,
-
-[00:16:03] Linda Moulton Howe (recording):  
-A
-
-[00:16:04] Eddie Deese Conde (recording):  
-Flying giant frog with with sort of mixed with with maybe a monkey or something. It's gonna be something that was created. It could be in an laboratory or something. It's something that very strange. And everybody describes the same kind of lumpy type, big claws, big eyes. We had just three weeks ago, two weeks ago, we had a whole henhouse that lost 79 chickens and one and one shot deal one night. They lost the whole 79 chickens.
+Okay, you know, looking at a a bullfrog, the way the back of a bullfrog with the with the stuff like that. Right. This is the kind of creature we're talking about that people have seen. They describe this kind of material that this animal is sort of made out of. Reminds them of a frog. It could be a giant frog, a flying giant frog with sort of mixed with maybe a monkey or something. It's gonna be something that was created. It could be in an laboratory or something. It's something that very strange. And everybody describes the same kind of lumpy type, big claws, big eyes. We had just three weeks ago, two weeks ago, we had a whole henhouse that lost 79 chickens and one and one shot deal one night. They lost the whole 79 chickens.
 
 [00:16:38] Linda Moulton Howe (recording):  
 Did the chickens have the same holes?
@@ -817,14 +811,20 @@ We fell out of the tree.
 [01:16:53] Art Bell:  
 Well, I think we got thrown out.
 
+[01:16:53] Moira Timms:  
+And we have to get back up to it.
+
+[01:16:55] Art Bell:  
+We got thrown out.
+
 [01:16:57] Moira Timms:  
-Back up
+Yes.
 
 [01:16:57] Art Bell:  
-To it. We we
+Nice. Mhm.
 
 [01:16:58] Moira Timms:  
-Got thrown out. Yes. Nice. Vanished. So, what this means is we have free will, and the point of the whole exercise is to get back to the place we left and qualify for godhood. And so, the fact of the world doing the things it does and the people behaving the way they do has absolutely nothing to do with God. He says, if you want to do it this way, do it and learn by your own mistakes.
+Banished. So, what this means is we have free will, and the point of the whole exercise is to get back to the place we left and qualify for godhood. And so, the fact of the world doing the things it does and the people behaving the way they do has absolutely nothing to do with God. He says, if you want to do it this way, do it and learn by your own mistakes.
 
 [01:17:30] Art Bell:  
 It's called free will.
@@ -986,7 +986,13 @@ Something- The way I understood it was like at 19.5 degrees above or below the e
 Yes.
 
 [01:25:24] Moira Timms:  
-is where interdimensional stuff comes into the system of a revolving sphere, or goes out. So what? The place that is opposite Etna, being the Fiji Basin, is 19.5 degrees. That is the largest subduction zone in the Pacific. One plate folds under another. So 19.5 above the equator is the Hawaiian Islands, where the biggest outpouring of volcanic
+is where interdimensional stuff comes into the system of a revolving sphere, or goes out. So what? The place that is opposite Etna, being the Fiji Basin, is 19.5 degrees. That is the largest subduction zone in the southwest Pacific.
+
+[01:25:42] Art Bell:  
+Yeah, oh yes indeed.
+
+[01:25:43] Moira Timms:  
+One plate folds under another. So 19.5 above the equator is the Hawaiian Islands, where the biggest outpouring of volcanic
 
 [01:25:53] Art Bell:  
 Again correct

@@ -604,7 +604,13 @@ No, I didn't. I didn't say that.
 No, no, I know you didn't. But I have read it in kind of some of the more extreme literature that that is, or maybe what's happening.
 
 [00:49:23] Art Bell:  
-Well, if you okay. Well, if you think like our top defense chiefs would have to think. Then one of the things that you would have to think would be, if we have a war, the first thing that we want to knock out is the enemy's satellites. They've got to go, boom, like that. They've got to be the first thing that goes. Take communications away from them, and you take, you know, you... So I just, I guess, for one second, I don't believe that we don't have the capability to blast a satellite the hell out of space if we want to.
+Well, if you-
+
+[00:49:24] Nick Cook:  
+I don't see any evidence for that.
+
+[00:49:25] Art Bell:  
+Okay. Well, if you think like our top defense chiefs would have to think. Then one of the things that you would have to think would be, if we have a war, the first thing that we want to knock out is the enemy's satellites. They've got to go, boom, like that. They've got to be the first thing that goes. Take communications away from them, and you take, you know, you... So I just, I guess, for one second, I don't believe that we don't have the capability to blast a satellite the hell out of space if we want to.
 
 [00:49:59] Nick Cook:  
 Oh, I am. I have no doubt that that capability exists. I mean, you're absolutely right. Given that, as you say, modern warfare relies, if not wholly, then almost wholly, on the ability to rely on information derived from space, and America knows that. America's rivals know that. And if you want to disable that capability, the capability of your enemy, you're absolutely right. What you have to do is deploy space weapons, and I've no doubt that that capability is ready for deployment. But that doesn't mean that it's up there waiting in space.

@@ -968,7 +968,19 @@ You've given us an awful lot to chew on.
 Oh, I was also to tell you this. You are this year, 2005. You and your wife. There is this evolvement that you have made in the last few years. You are now spiritually on the level for contact, and the woman who spoke about the cat that is coming to you, the tomcat that's coming to you. Let me. I want to let you know something. Is that through this particular entity that's coming, it's going to heighten your contact level, and when you are contacted-
 
 [01:04:27] Art Bell:  
-All right. Listen, you hold on. Okay, you hold on. We've got a break coming up. I don't know. I don't know if I bargained for all of this tonight. I'm getting far more than I bargained for already. That's this program though. Coast to Coast AM. From the High Desert in the middle of the night. I'm Art Bell. Stay right where you are.
+All right. Listen, you hold on.
+
+[01:04:29] Caller 8:  
+Okay.
+
+[01:04:29] Art Bell:  
+You hold on.
+
+[01:04:30] Caller 8:  
+Okay.
+
+[01:04:31] Art Bell:  
+We've got a break coming up. I don't know. I don't know if I bargained for all of this tonight. I'm getting far more than I bargained for already. That's this program though. Coast to Coast AM. From the High Desert in the middle of the night. I'm Art Bell. Stay right where you are.
 
 [01:06:16] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2444,7 +2456,13 @@ Austin. Okay.
 How are you?
 
 [02:18:36] Art Bell:  
-Quite well. Listening to all kinds of really interesting stories this morning. Do you have one too? Yes. Do you have one too?
+Quite well. Listening to all kinds of really interesting stories this morning. Do you have one too?
+
+[02:18:42] Caller 22 (Sandy):  
+Very.
+
+[02:18:43] Art Bell:  
+Yes. Do you have one too?
 
 [02:18:45] Caller 22 (Sandy):  
 Yes, sir. This happened about 25 years ago. I put my son to bed. He was about five years old, and I had gone to sleep. And all of a sudden, I was like going to this tunnel really, really fast, and there was these bricks, colored bricks, along the side of the tunnel.
@@ -2507,7 +2525,7 @@ And on the other side of the room, my father walked out of the cloud into the mi
 It never occurred to you that you might be dead yourself?
 
 [02:22:04] Caller 22 (Sandy):  
-Well, well, no, not at the time because I didn't know a whole lot about near-death experiences at the time. This was like 25 years ago.
+Well, well, no, not at the time because I didn't know a whole lot about near-death experiences at the time. This was like 25 years ago, and I never-
 
 [02:22:12] Art Bell:  
 I know, but just the association of meeting your father who had died and all the other people who had died at that point, you've got to start to say to yourself, if you're really sitting there or standing there thinking rationally, hey, these are all dead people.

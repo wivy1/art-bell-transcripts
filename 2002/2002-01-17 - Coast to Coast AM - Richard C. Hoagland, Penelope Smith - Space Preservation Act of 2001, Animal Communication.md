@@ -1332,10 +1332,16 @@ Because you would think that.
 They have an awareness of what their situation is. And in fact, many domesticated animals do not want to have babies. They don't want to. They want to focus on their service, their task, their life, their familyhood with their people.
 
 [01:46:27] Art Bell:  
-Yes, but gosh, our purpose is to be fruitful and multiply. It says so right there in the Bible, and you know I'm sure that instinctually animals
+Yes, but gosh, our purpose is to be fruitful and multiply. It says so right there in the Bible, and you know I'm sure that
+
+[01:46:37] Penelope Smith:  
+Okay.
+
+[01:46:38] Art Bell:  
+Instinctually animals must have-
 
 [01:46:41] Penelope Smith:  
-We have population control too.
+And we have population control too.
 
 [01:46:43] Art Bell:  
 Well, yes, it's a very good point. But a separate point. In other words, with animals, you would think though that there would be an instinctual urge to reproduce. You know, put there just by nature.

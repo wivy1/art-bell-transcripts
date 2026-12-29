@@ -290,10 +290,10 @@ Right?
 They would not be in the proper circular mapping orbit until March of 1999.
 
 [00:18:27] Art Bell:  
-Okay. And then they
+Okay.
 
 [00:18:27] Richard C. Hoagland:  
-Gave us
+And then they gave us-
 
 [00:18:28] Art Bell:  
 Now that that means 300 miles equally above the surface.
@@ -527,10 +527,16 @@ Wrong, pale face.
 Now we get to the meat of it here.
 
 [00:30:41] Richard C. Hoagland:  
-Well, Dr. Malin, a few days ago on his website made a rather remarkable announcement. And let me read it to you verbatim. It is on. It is on our website. It is linked through yours. Everybody, go to
+Well, Dr. Malin, a few days ago on his website made a rather remarkable announcement. And let me, let me read it to you verbatim.
 
-[00:30:54] Art Bell:  
-My website. Just go down to the Enterprise Mission. Click on that, and you'll be able to verify what you're about to hear. Go ahead, Richard.
+[00:30:50] Art Bell:  
+Please.
+
+[00:30:50] Richard C. Hoagland:  
+It is on- it is on our website. It is linked through yours. W W W-
+
+[00:30:53] Art Bell:  
+Everybody, go to, go to my website. Just go down to the Enterprise Mission. Click on that, and you'll be able to verify what you're about to hear. Go ahead, Richard.
 
 [00:31:02] Richard C. Hoagland:  
 All right. This is from the Malin Space Science Systems website. The title is Mars Global Surveyor Mars Orbiter Camera. The subtitle is Mars Orbiter Camera MOC High Resolution Images. Paren shown by Vice President Gore on 2/2/98. Mission and camera update. As of January 31, 1998, the Mars Global Surveyor spacecraft has completed 112 orbits of Mars, during which it has reduced its orbital period from 45 to 19 hours. The local time at the equator of that orbit has decreased from roughly 6 p.m. to about 12:30 p.m. On February 16th, that was a few days ago, the sun will be in the orbit plane. That is local noon. Thereafter, the orbits will be in the morning rather than the afternoon. Now, let me tell you why that's exciting. Because Viking, of course, took its best shots from Cydonia in afternoon light.
@@ -797,7 +803,13 @@ Then we're on the same side.
 We're on the same side, but only marginally. We disagree. We disagree on the effect that it's going to have on society, and that is something that I weigh in my own mind.
 
 [00:53:48] Richard C. Hoagland:  
-Well, I do too, and I have for 15 years. I not too much. You don't. I consider this every single day. The trend curve I see is of ordinary Americans, folks that we're talking to tonight, who have the guts and the stamina and the stick-to-itiveness to be Americans, to be pioneers, to carve out new terrain and go where no one's gone before, are at the mercy of a handful of, frankly, mad magicians, elitists, who out of the one side of their mouth keep mouthing, giving lip service to the search for truth, for science, for integrity, and on the other side of their mouth they are double dealing, they are lying, they are deceiving, and they're hypocrites to the core of their being.
+Well, I do too, and I have for 15 years. I didn't get into this lightly.
+
+[00:53:51] Art Bell:  
+Not, not too much, you don't.
+
+[00:53:53] Richard C. Hoagland:  
+I, I, I consider this every single day. The trend curve I see is of ordinary Americans, folks that we're talking to tonight, who have the guts and the stamina and the stick-to-itiveness to be Americans, to be pioneers, to carve out new terrain and go where no one's gone before, are at the mercy of a handful of, frankly, mad magicians, elitists, who out of the one side of their mouth keep mouthing, giving lip service to the search for truth, for science, for integrity, and on the other side of their mouth they are double dealing, they are lying, they are deceiving, and they're hypocrites to the core of their being.
 
 [00:54:31] Art Bell:  
 But Richard, when you're talking to my audience and saying those things, you are preaching to the choir. If anything, I certainly have an audience that would be capable of assimilating this with, I think, the-
@@ -1256,7 +1268,7 @@ They're in your computer called the central sequencer, the general sequencer, wh
 Right?
 
 [01:32:12] Richard C. Hoagland:  
-And what it's doing is sending commands liquid fuel engines. You know, you see the sparklers, and then those three liquid hydrogen engines come on.
+And what it's doing is sending commands to ignite the solid- the liquid fuel engines. You know, you see the sparklers, and then those three liquid hydrogen engines come on.
 
 [01:32:22] Art Bell:  
 Absolutely.
@@ -2153,7 +2165,13 @@ Not after 15 years.
 Well, what it basically is is, would you consider this civilization ours right now to be a civilization with amnesia?
 
 [02:43:05] Richard C. Hoagland:  
-Yes. Wow. See, well, you know that Graham Hancock and Robert Bauval and I are friends and colleagues, and that Graham was on Tom Snyder years ago and said some very nice and eloquent things about our research and how it correlates with his research. If we are looking at Mars in terms of a prior human civilization, if we're not looking at aliens, if we're looking at our stuff, then it frankly makes even more sense that this group, which I'm going in on naming, would be the last ones to want us to know that, because their claim is they're the only ones who should have access to this kind of knowledge and information, in terms of lineal descendancy and heritage, and may I use the word racial preferences? And we'll leave it at that for tonight.
+Yes.
+
+[02:43:06] Caller 11:  
+Wow.
+
+[02:43:07] Richard C. Hoagland:  
+See, well, you know, you know that Graham Hancock and Robert Bauval and I are friends and colleagues, and that Graham was on Tom Snyder a year or so ago and said some very nice and eloquent things about our research and how it correlates with his research. If we are looking at Mars in terms of a prior human civilization, if we're not looking at aliens, if we're looking at our stuff, then it frankly makes even more sense that this group, which I'm going in on naming, would be the last ones to want us to know that, because their claim is they're the only ones who should have access to this kind of knowledge and information, in terms of lineal descendancy and heritage, and may I use the word racial preferences? And we'll leave it at that for tonight.
 
 [02:43:54] Art Bell:  
 All right. Okay.
@@ -2210,7 +2228,25 @@ Good morning.
 Good morning. Where are you?
 
 [02:46:28] Caller 13:  
-Calling from the very wet Mojave Desert near Edwards Air Force Base. Indeed. I, he stole some of my thunder. It was similar to that question, so I'll go something else. I was doing some research. Of course, you know we. This is the birthplace of the space shuttle. All of the shuttles were built here.
+Calling from the very wet Mojave Desert near Edwards Air Force Base.
+
+[02:46:31] Art Bell:  
+Oh, yes. Indeed.
+
+[02:46:34] Caller 13:  
+I- he stole some of my thunder.
+
+[02:46:38] Richard C. Hoagland:  
+Aw.
+
+[02:46:38] Caller 13:  
+It was similar to that question.
+
+[02:46:40] Richard C. Hoagland:  
+It goes with the rain.
+
+[02:46:41] Caller 13:  
+So I'll go something else. I was doing some research. Of course, you know we. This is the birthplace of the space shuttle. All of the shuttles were built here.
 
 [02:46:52] Richard C. Hoagland:  
 Where the Enterprise first flew.

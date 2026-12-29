@@ -1195,7 +1195,13 @@ Yeah, you know,
 Wait a minute, wait a minute, and he blew it. That's all there is to it. I was a big Perot supporter. I voted for Perot, even even after he quit like an idiot, and then came back again. And that's where he blew it. You know, he was leading everybody. If he'd really had his act together, if he'd have been the right guy, he could have done it. That would have been the year.
 
 [01:50:51] Caller 15 (Joe):  
-Yeah, I agree. I agree totally. But I'm thinking that maybe not lost Perot, but some independent, somebody that's out there. Who? You know, I don't know who. They're out there. They're out there. They're the people with the money, and they're the people that are complaining. You know, hey, let's get somebody in there that isn't going to be, you know, tempted by special interests or, you know, these other groups, and can actually run the show. You know, I'm with you. He'll be, you know, for the Republicans, so the Democrats will be against him. Or if he's a Democrat, he won't have all the Republicans against him.
+Yeah, I agree. I agree totally. But I'm thinking that maybe not lost Perot, but some independent, somebody that's out there. Who? You know, I don't know who. They're out there. They're out there. They're the people with the money, and they're the people that are complaining. You know, hey, let's get somebody in there that isn't going to be, you know, tempted by special interests or, you know, these other groups, and can actually run the show. You know,
+
+[01:51:13] Art Bell:  
+I'm with you.
+
+[01:51:15] Caller 15 (Joe):  
+He'll be, you know, for the Republicans, so the Democrats will be against him. Or if he's a Democrat, he won't have all the Republicans against him.
 
 [01:51:21] Art Bell:  
 All right, maybe somebody like Lebed in Russia, huh? I look, I know, but where is this knight, shining knight, with all the money, and the independence? And yes, oh yes, my heart longs for such a person. And I agree, this election stinks. You know, that's how I feel about it. It stinks. Bob Dole is a good person, but he's not a good candidate. Bill Clinton is good candidate, but he's not a good person. I don't. I really don't like either alternative. I don't see any bright future ahead for us either way. I'm lost. I'm ticked off at politics. I'm ticked off at the American people's apathy. I'm just fed up. I just. I'm really fed up with politics. And I don't see any outcome of this election, whether Miss Clinton self immolates politically, and Bob Dole gets in, or whatever happens. there is not going to be a very discernible difference in the next years ahead, short of somebody on a shining night trotting in on a horse at the last moment. And I don't think that's going to happen. I don't know. I'm just discouraged. Politics. West of the Rockies, you're on the air. Hello.

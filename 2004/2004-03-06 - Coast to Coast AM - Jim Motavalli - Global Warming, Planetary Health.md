@@ -1072,7 +1072,7 @@ You know, one of the funny things about Mad Max is supposedly there's a worldwid
 Probably not. But again, the larger picture of what I'm talking about there-a sort of an environment gone crazy, that's pictured in a lot of science fiction right now. Is that a possibility if we don't turn things around?
 
 [01:30:52] Jim Motavalli:  
-Yes, I think we're already seeing signs of the very worrying signs that we're disturbing some of the basic processes of the environment. As your caller mentioned, disturbing and reducing the amount of phytoplankton in the water has ripples all through the water column, and that is what we are beginning to experience. We haven't seen the dire effects of all of these things yet. It's a cumulative thing; they're beginning to add up.
+Yes, I think we're already seeing signs of the very worrying signs that we're disturbing some of the basic processes of the environment. As your caller mentioned, disturbing and reducing the amount of photoplankton in the- phytoplankton in the water has ripples all through the water column, and that is what we are beginning to experience. We haven't seen the dire effects of all of these things yet. It's a cumulative thing; they're beginning to add up.
 
 [01:31:27] Art Bell:  
 If you were to make a guess at when we will see the dire effects, ones that will make the average person go, whatever. Damn, you know, this is really serious. More serious than terrorism or whatever. You know, get to that point that the Pentagon forecast. When might that be? How far away?

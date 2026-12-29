@@ -2651,7 +2651,7 @@ And you know, to find out that there is a gene that can promote immortality is, 
 Very exciting. Yes.
 
 [02:23:05] James V. Hardt:  
-But we can do a lot also with our minds. If you look at the Type A personality, there are subcategories of the Type A that are most at risk of heart disease. Those are the ones that have cynicism and a sense of time urgency. And with this training, you can take people who are cynical, which is a kind of a hostility that's in some kind of a way turned inward, and you can have them forgive whatever it was that put them in that state, and they can do forgiveness, and then the cynicism goes away and is replaced by joy.
+But we can do a lot also with our minds. If you look at the Type A personality, there are subcategories of the Type A that are most at risk of heart disease. Those are the ones that have cynicism and a sense of time urgency. And with this training, you can take people who are cynical, which is a kind of a hostility that's in some kind of a way turned inward, and you can have them forgive whatever it was that put them in that state, and they can do forgiveness, and then the cynicism goes away and is replaced by joy. Whole lot healthier to be joyful than cynical.
 
 [02:23:41] Art Bell:  
 Some people, doctor, would call me cynical. Other people might look at me, for example, and say, "No, realistic." Now, is it not realistic to perhaps be somewhat cynical in today's world?

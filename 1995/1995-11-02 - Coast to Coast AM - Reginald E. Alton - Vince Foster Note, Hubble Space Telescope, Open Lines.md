@@ -831,7 +831,13 @@ I'm in Memphis, Tennessee, listening to WMC.
 The Mighty WMC. Yes, sir.
 
 [01:00:13] Caller 10:  
-Yes. You were talking with the guy about the FM station, the AM station, the paperwork being just about the same. At all.
+Yes. You were talking with the guy about the FM station, the AM station, the paperwork being just about the same?
+
+[01:00:21] Art Bell:  
+Um, yeah.
+
+[01:00:22] Caller 10:  
+Not at all. Not at all...
 
 [01:00:23] Art Bell:  
 Well, now it depends on what you're filing. If you're filing a very complicated filing where you're putting up a very directional AM signal, then, yes, it does get far more complicated. All your
@@ -953,10 +959,10 @@ Okay. Well, the picture that, that NASA released is like these dark, almost like
 That's what I saw. Tree trunks. Yeah.
 
 [01:09:19] Caller 11 (Ron):  
-Yeah, conglomerating together, but they don't fit into the
+Yeah, conglomerating together, but they don't fit into the actual star formation.
 
 [01:09:23] Art Bell:  
-One on the network actually showed a star out on the end of one of the branches of the trunk. It's the only way I can think to put it, and several stars, and it was just an amazing thing. You thought, you thought creepy, huh?
+Okay, the one on the network actually showed a star out on the end of one of the branches of the trunk. It's the only way I can think to put it, and several stars, and it was just an amazing thing. You thought, you thought creepy, huh?
 
 [01:09:41] Caller 11 (Ron):  
 Well, that was my first reaction. Kind of scary looking. You know, the first time I've ever seen anything quite like that.
@@ -1169,7 +1175,13 @@ And following through on with what was happening in Dayton, Ohio, at Wright-Patt
 By the way, there was not one word of news on NBC anyway last night about the talks at Wright-Patt. The curtain of silence and secrecy has now descended. You know, we got to see him shaking hands grudgingly, and I think that's the last thing we're going to see.
 
 [01:17:48] Caller 14 (Jeff):  
-Well, you know, and I agree with you 100%. And I guess I have to agree with you on a lot of things that you were discussing. In particular, the veil of secrecy that our government is not informing us, or that they don't want us to know what's going on. And then, in particular, with what Stan Deyo had said regarding the, I may have gotten this just a little bit off, but he was talking about the anti-grav, or that was the thing that that technology was there. Yes,
+Well, you know, and I agree with you 100%. And I guess I have to agree with you on a lot of things that you were discussing. In particular,
+
+[01:17:56] Art Bell:  
+Well, you don't have to.
+
+[01:17:57] Caller 14 (Jeff):  
+The veil of secrecy that our government is not informing us, or that they don't want us to know what's going on. And then, in particular, with what Stan Deyo had said regarding the, I may have gotten this just a little bit off, but he was talking about the anti-grav, or that was the thing that that technology was there. Yes,
 
 [01:18:21] Art Bell:  
 Back in the '50s.

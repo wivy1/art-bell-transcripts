@@ -274,7 +274,7 @@ You can actually see the shock waves from the explosions.
 That's correct.
 
 [00:21:39] Richard C. Hoagland:  
-The difference here is that if this was a shock wave due to some physical explosion, wouldn't be anything left in the center of Arizona. So what we have is a signature in the atmosphere, ordered snowflakes painted by radar that somehow has been frozen in place for a few minutes by some other set of forces.
+The difference here is that if this was a shock wave due to some physical explosion, a thermonuclear blast, there wouldn't be anything left in the center of Arizona. So what we have is a signature in the atmosphere, ordered snowflakes painted by radar that somehow has been frozen in place for a few minutes by some other set of forces.
 
 [00:22:02] Art Bell:  
 No, I'm with you. I'm with you.

@@ -468,7 +468,13 @@ Well, I guess you've got to keep going. That's what you've got to do.
 Keep going through all of them.
 
 [00:58:53] Art Bell:  
-Yeah. Mm-hmm. Just keep going back further and further. It's there.
+Yeah. Mm-hmm.
+
+[00:58:55] Caller 9:  
+Okay.
+
+[00:58:55] Art Bell:  
+Just keep going back further and further. It's there.
 
 [00:58:58] Caller 9:  
 Okay. Well, I appreciate it.

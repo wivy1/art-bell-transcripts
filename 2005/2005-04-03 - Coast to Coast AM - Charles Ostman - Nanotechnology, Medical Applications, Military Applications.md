@@ -578,7 +578,13 @@ Well, it's like your book, The Quickening. Only it's the quickening in this cont
 Maybe you could call it nano quickening.
 
 [00:49:28] Charles Ostman:  
-If you wish, but one way to measure this process, in other words, there's different, you know, many many different people now have a vision of nanotech in their own particular realm of familiarity. But from my vantage point, I work with a lot of patent attorneys and also a lot of these are venture capitalists, and so I have to wear a very specific kind of hat. I have to measure technologies not from a gee whiz how interesting, but rather will it make money and is it legally definable as a patentable item?
+If you wish, but one way to measure this process, in other words, there's different, you know, many many different people now have a vision of nanotech in their own particular realm of familiarity. But from my vantage point, I work with a lot of patent attorneys and also a lot of-
+
+[00:49:45] Art Bell:  
+I know.
+
+[00:49:45] Charles Ostman:  
+These are venture capitalists, and so I have to wear a very specific kind of hat. I have to measure technologies not from a gee whiz how interesting, but rather will it make money and is it legally definable as a patentable item?
 
 [00:49:59] Art Bell:  
 Apparently.

@@ -1668,7 +1668,7 @@ Outrageous. I know, and I'm a coffee drinker, and I don't intend to put up with 
 I don't know, but you know, I think it's another one of those sin taxes.
 
 [01:37:47] Art Bell:  
-I. You mean coffee is now going to become sinful? Yeah, you're probably.
+I. You mean coffee is now going to become sinful? Yeah, you're probably right.
 
 [01:37:52] Caller 23:  
 Well, there are some people that would tell you it's a sin to drink coffee.
@@ -1677,7 +1677,13 @@ Well, there are some people that would tell you it's a sin to drink coffee.
 Oh well, they're full of it.
 
 [01:37:58] Caller 23:  
-And speaking of sins, yes. Another comment I would like to make: just, it's. I'm very disturbed by the gall of some of your listeners who feel that they have the right to call and criticize your spiritual views.
+Well, and speaking of sins-
+
+[01:38:00] Art Bell:  
+Yes.
+
+[01:38:00] Caller 23:  
+Another comment I would like to make: just, it's. I'm very disturbed by the gall of some of your listeners who feel that they have the right to call and criticize your spiritual views.
 
 [01:38:14] Art Bell:  
 Oh, they do.
@@ -2308,13 +2314,19 @@ Well, what he was implying was that the government had planted the explosives in
 Well, I've seen videos and stuff on public television here where they've shown holes drilled in the foundation and everything for like demolition charges. I've seen it on film, and it's strange. I don't know what's going on. Maybe some of the listeners can help out here. I don't trust the government one bit.
 
 [02:09:27] Art Bell:  
-Well, I don't trust them either. Nobody should, but short of compelling evidence, and I'm sorry, but I have not seen compelling evidence.
+Well, I don't trust them either. Nobody should, but short of compelling evidence, and I'm sorry, but I have not seen compelling evidence that the government blew up-
 
 [02:09:37] Caller 28 (Kenny):  
 Well, they have all the power. They ain't gonna leave no evidence around.
 
 [02:09:39] Art Bell:  
-Well, okay, so then you are reduced to speculation, right? See, you speculate all you want.
+Well, okay, so then you are reduced to speculation, right?
+
+[02:09:43] Caller 28 (Kenny):  
+Sí, señor.
+
+[02:09:43] Art Bell:  
+You speculate all you want.
 
 [02:09:45] Caller 28 (Kenny):  
 All right, buddy. Thanks.

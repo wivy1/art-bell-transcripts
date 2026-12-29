@@ -407,7 +407,7 @@ Yeah. Okay.
 A pole shift.
 
 [00:34:26] Caller 6 (David):  
-Oh, neat. Okay. Because I faxed Punnett this vision I had.
+Oh, neat. Okay. Because I had- I faxed Punnett this vision I had.
 
 [00:34:33] Art Bell:  
 A vision.

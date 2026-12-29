@@ -2323,7 +2323,13 @@ We have measured. We have run signals back and forth in and out of the field, bo
 I see. I had wondered because the caller earlier had asked about traveling kind of through time, and this goes towards a warp like a warp drive, if you will, if you have something that can actually encompass that field where you get some particle off of it actually could go through time kind of as a warp drive almost. That's why I was wondering that.
 
 [02:29:26] David Anderson:  
-Yeah, we call it a time warp field because we slightly twist time. I mean, maybe we probably shouldn't have used the word warp in hindsight, but that was 13 years ago that we put the label on it, and now it stuck, so.
+Yeah, we call it a time warp field because we slightly twist time. I mean, maybe we should-
+
+[02:29:30] Caller 5:  
+Right.
+
+[02:29:30] David Anderson:  
+We probably shouldn't have used the word warp in hindsight, but that was 13 years ago that we put the label on it, and now it stuck, so.
 
 [02:29:35] Caller 5:  
 I understand.

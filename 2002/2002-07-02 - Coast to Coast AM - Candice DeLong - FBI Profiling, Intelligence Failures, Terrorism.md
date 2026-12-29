@@ -563,7 +563,10 @@ Mm-hmm.
 Echelon listens to telephone conversations, has computers listening to conversations, looking for keywords, kicking out interesting conversations for people to listen to. Now, I know they're not supposed to listen domestically, but if Great Britain uses Echelon and acts on a request of the U.S. to listen to a U.S. citizen, same effect, Candice. You know, U.S. citizens' telephone calls are being monitored. If they'll monitor our calls, why not our library books?
 
 [01:01:21] Candice DeLong:  
-Well,
+Well, hmm.
+
+[01:01:23] Art Bell:  
+Hmm.
 
 [01:01:25] Candice DeLong:  
 I think it might be for me at this point. It's a quantum leap. And I say that only because I know how protective librarians are of their that information. I know that nobody would talk to me without a subpoena. I know that I can't imagine that that that the Privacy Act. I think you'd have to get rid of it.
@@ -1851,10 +1854,10 @@ Well, short of his admission, I don't know how much proof we're holding on to. D
 No.
 
 [02:50:15] Art Bell:  
-Yeah, but the
+Yeah. Your, your-
 
 [02:50:16] Candice DeLong:  
-Two taped interviews are good enough for me.
+But the two, the two taped interviews are good enough for me.
 
 [02:50:19] Art Bell:  
 Your book is Special Agent: My Life on the Front Lines as a Woman in the FBI. How's your book doing?

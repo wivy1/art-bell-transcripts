@@ -1274,10 +1274,10 @@ While he's talking about that, like I said, Art, even though you have all that, 
 Well, you might not go after my files, and that's fine.
 
 [01:36:52] Disorder:  
-Considering you're one of what 30 million people on the internet, it's a matter of is there a reason to go after them? I'm not going to sit down and actively go after them. If but like I said earlier, if you are in the path of something else and I stumble across you, hey, it might be cool to go look at your email correspondence to see what your show is next week, just because no one else knows that.
+Considering you're one of what 30 million people on the internet, it's a matter of is there a reason to go after them? I'm not going to sit down and actively go after them. If but like I said earlier, if you are in the path of something else and I stumble across you, hey, it might be cool to go look at your email correspondence to see what your show is next week, just because no one else knows that. Or-
 
-[01:37:15] Art Bell:  
-Or, uh huh.
+[01:37:16] Art Bell:  
+Uh-huh.
 
 [01:37:17] Disorder:  
 Or anything along those lines.
@@ -3140,10 +3140,10 @@ Don't you even start on that one.
 All right. Here's another one. This guy's Kurt says it's a no-brainer, but how safe is purchasing something online?
 
 [03:05:20] Pete Shipley:  
-Not very. Okay, I have two statements for this. There's purchasing things online, which, by the way, can be argued to be said to be, well, yes, it can be insecure and it can be secure. But why do I want to steal your credit card of maybe $5,000 when I can break into the company that's selling you the hardware, that's selling you the product, and steal tens of thousands of credit cards, each of which worth $5,000 and $10,000? Right.
+Not very. Okay, I have two statements for this. There's purchasing things online, which, by the way, can be argued to be said to be, well, yes, it can be insecure and it can be secure. But why do I want to steal your credit card of maybe $5,000 when I can break into the company that's selling you the hardware, that's selling you the product, and steal tens of thousands of credit cards, each of which worth $5,000 and $10,000?
 
-[03:05:45] Disorder:  
-Why go after one when you can go after 10,000?
+[03:05:44] Disorder:  
+Right. Why go after one when you can go after 10,000?
 
 [03:05:48] Art Bell:  
 Yeah. Great answer. All right. Here's one. Ask your guests. This is an interesting question. Now, it's an ethical question, and it's a good one. Would you, for example, be willing to hack into a government computer to get information about things that the government keeps secret like Roswell, the Kennedy assassination, any of that sort of thing?

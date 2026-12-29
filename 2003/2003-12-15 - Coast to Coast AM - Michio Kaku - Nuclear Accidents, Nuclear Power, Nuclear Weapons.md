@@ -983,13 +983,13 @@ Well, in the area called Kyshtym, near the village of Kozly, there was a plutoni
 Yes,
 
 [01:21:27] Michio Kaku:  
-Because all of a sudden, in the literature,
+Because all of a sudden, in the literature, get this.
 
 [01:21:30] Art Bell:  
-Remember that I remember muted reports of this. I
+I remember that. I remember muted reports of this. I-
 
-[01:21:35] Michio Kaku:  
-Try. The CIA was onto it. What happened was, in the journals, scientific journals, the Russians were all of a sudden writing reports about the transport of plutonium through, you know, aqueous environments.
+[01:21:36] Michio Kaku:  
+That's right. The CIA was onto it. What happened was, in the journals, scientific journals, the Russians were all of a sudden writing reports about the transport of plutonium through, you know, aqueous environments.
 
 [01:21:48] Art Bell:  
 Yes,
@@ -1127,7 +1127,7 @@ I don't think so. In the sense that I went the other way, I thought that any tec
 Yes,
 
 [01:33:06] Michio Kaku:  
-Should have enormous benefits for the rest of the world. So when I was very young, I was quite enamored of nuclear technology. You know, I built an atom smasher when I was in high school, and I assembled 400 pounds of transformer steel. I wound 22 miles of copper wire on the football field, and I created a 2.3 million electron volt betatron electron accelerator.
+Should have enormous benefits for the rest of the world. So when I was very young, I was quite enamored of nuclear technology. You know, I built an atom smasher when I was in high school, and I assembled 400 pounds of transformer steel. I wound 22 miles of copper wire on the football field, and I created a 2.3 million electron volt betatron electron accelerator in my garage.
 
 [01:33:30] Art Bell:  
 Didn't that disturb people?
@@ -1519,13 +1519,19 @@ Yes.
 [01:59:39] Michio Kaku:  
 So like a poker game, a nuclear winter. I mean, the first strike is a royal flush, but it's part of a continuum. So I think we have to realize that the military does not see any big difference between conventional and nuclear. Nuclear is just the royal flush. That's all to them, and politicians view this as a weapon of coercion. Now the average American doesn't think that way. The average American just says, "Well, they hit us, we hit them back. Period. That's it. End of story. We're John Wayne. We never get angry. We always fire second." They don't realize that nuclear weapons, in some sense, are used every day to threaten, to like a poker game, basically, to threaten an enemy with a royal flush, and to create uncertainty in the minds of an adversary. That's why, at the beginning of the Gulf War, for example, the first Gulf War back in '91, Newsweek magazine had a full, had a big spread laying out the nuclear option, interviewing senior military officials of the first Bush administration, laying out the nuclear option on Iraq.
 
-[02:00:42] Art Bell:  
-Can I pose a question to you, please? Yeah. Let me put you in a position for a moment of being adviser to the president.
+[02:00:46] Art Bell:  
+Can I pose a question to you, please?
 
-[02:00:51] Michio Kaku:  
+[02:00:50] Michio Kaku:  
+Yeah.
+
+[02:00:51] Art Bell:  
+Let me put you in a position for a moment of being adviser to the president.
+
+[02:00:55] Michio Kaku:  
 Mm-hmm.
 
-[02:00:52] Art Bell:  
+[02:00:56] Art Bell:  
 And suppose the president received information that Russia was secretly planning a first strike against us. No doubt about it. It was going to happen. Would you counsel a president to under that in that situation initiate a first strike yourself before the Russians hit us, knowing full well they absolutely were going to hit us, or would you say, no, Mr. President, something's got to be left of the human race. Don't do it.
 
 [02:01:26] Michio Kaku:  
@@ -1586,7 +1592,7 @@ Exactly.
 So this is called, you know, counterforce calculus, the calculus of nuclear warfare. But yeah, what was the question now?
 
 [02:02:52] Art Bell:  
-The question was if you couldn't give that answer. In other words, if there was solid, absolute intelligence that you were going to get hit first. Could you and would you counsel our own first strike? Just if you had to push yourself into that scenario and couldn't give that that answer. I mean, it was obvious they were about to strike us. Would you counsel to strike them first, or would is your morality and ethics and thinking go well beyond our borders and just around the world? So you'd answer for the world, not
+The question was if you couldn't give that answer. In other words, if there was solid, absolute intelligence that you were going to get hit first. Could you and would you counsel our own first strike? Just if you had to push yourself into that scenario and couldn't give that that answer. I mean, it was obvious they were about to strike us. Would you counsel to strike them first, or would is your morality and ethics and thinking go well beyond our borders and just around the world? So you'd answer for the world, not for the U.S.?
 
 [02:03:28] Michio Kaku:  
 Well, what I would do is again, we're talking, I guess, in the '50s because now, of course, it's incredible. In the '50s, it was credible.

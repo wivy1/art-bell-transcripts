@@ -3160,10 +3160,10 @@ Oh no, no, no! I went to school and learned. I've studied ancient time.
 Learned how to sound twentieth century ish.
 
 [03:14:42] Caller 30:  
-Correct. Plus, in order for me to talk, this is me trying to talk to you. Would be you trying to talk
+Correct. Plus, in order for me to talk, this is me trying to talk to you, would be you trying to talk to-
 
-[03:14:51] Art Bell:  
-To a rock?
+[03:14:52] Art Bell:  
+A rock?
 
 [03:14:52] Caller 30:  
 No, would be more or less if you went back to someone twenty B.C. or before Christ, as you guys call it. Religion has changed too.

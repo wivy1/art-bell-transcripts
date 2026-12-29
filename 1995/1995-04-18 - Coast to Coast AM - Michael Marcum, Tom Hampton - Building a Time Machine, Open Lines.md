@@ -738,10 +738,10 @@ Pretty much.
 Oh, Michael.
 
 [00:28:07] Michael Marcum:  
-Because I figured if I called the power company and had them reinforce the cable to my house, I'd like draw suspicion.
+Because I figured if I called the power company and had them reinforce the cable to my house, I'd, like, draw suspicion, so.
 
 [00:28:14] Art Bell:  
-So. Uh-huh. So. So. Well, I'm sure it would. Yes, it would. They would want to know why.
+Uh-huh. So, so. Well, I'm sure it would. Yes, it would. They would want to know why.
 
 [00:28:19] Michael Marcum:  
 Yeah. Why? Why I need a cable that carries 2,000 amps instead of the usual 200?

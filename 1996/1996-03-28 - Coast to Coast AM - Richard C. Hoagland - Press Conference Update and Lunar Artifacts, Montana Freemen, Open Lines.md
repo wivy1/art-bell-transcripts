@@ -558,7 +558,7 @@ Right.
 1703.
 
 [00:38:37] Art Bell:  
-1703. And you would like anybody's help with either information or where?
+1703. And you would like anybody's help with either information or where do you-
 
 [00:38:43] Richard C. Hoagland:  
 Well, we have had additional NASA people write to us and fax us. If you are a NASA person, either with the agency or formerly, remember there are people inside who are helping us because they know we're not crazy. We are not kooks. We are very serious,
@@ -1282,7 +1282,7 @@ Then in peculiar, it said God's peculiar treasure, holy scriptures. I don't know
 Ah, yes, oh, it does, and I believe that ours is a free government, as close to the definition that is of one as exists in the world. And I've seen a lot of them.
 
 [01:36:15] Caller 10 (recording):  
-Okay, there's another one out of Bouvier's.
+Okay, there's another one out of Ballentine's Law-
 
 [01:36:17] Art Bell (recording):  
 Have you, sir? I've had enough definitions.
@@ -2487,10 +2487,10 @@ Well, you bring back memories to me, my friend.
 Well, I love old radios, and that's what I do. I collect old radios, and that's just stuff. But I hear you always talk about. I'm going to have to talk to you sometime. Of course, I can't give my call letters over the air, but.
 
 [02:41:42] Art Bell:  
-Well, please don't. But
+Well, please don't. But I'll-
 
 [02:41:43] Caller 22:  
-Sometimes I will catch you on what do you run usually? Yeah, thirty thirty five twenty two or somewhere in that area.
+Sometimes I- sometime I will catch you on- what do you run usually? Thirty thirty five twenty two or somewhere in that area.
 
 [02:41:50] Art Bell:  
 No, you'll find me up around thirty eight eighty five.

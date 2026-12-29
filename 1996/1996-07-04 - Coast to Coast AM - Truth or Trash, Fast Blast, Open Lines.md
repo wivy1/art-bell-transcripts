@@ -325,7 +325,19 @@ And right there, right there, a lot of people are gonna have a problem. A whole 
 $100 bills. Yeah. And he turned it over to the company owner, who said that he was gonna wait and see if the money was claimed, and apparently the money was never claimed, and he gave a portion of the money to this guy and kept the rest, and now he seems to be buying up a lot of the other companies, like a limo company and other airport taxi services.
 
 [00:27:57] Art Bell:  
-Wait a minute! Now the taxi driver turned it over to his boss. The boss waited for somebody to claim it. Uh huh. Nobody did, and then he kept a lot of the money.
+Wait a minute! Now the taxi driver turned it over to his boss.
+
+[00:28:00] Caller 6 (Vinny):  
+Yeah.
+
+[00:28:00] Art Bell:  
+The boss waited for somebody to claim it.
+
+[00:28:02] Caller 6 (Vinny):  
+Uh-huh.
+
+[00:28:03] Art Bell:  
+Nobody did, and then he kept a lot of the money?
 
 [00:28:06] Caller 6 (Vinny):  
 Excuse me.

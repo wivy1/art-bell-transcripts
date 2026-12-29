@@ -770,7 +770,7 @@ That's okay. I knew you liked reality TV. Have you watched Fear Factor?
 Someone just asked me that a few minutes ago. Yes.
 
 [00:33:13] Caller 11 (Laura):  
-Oh, geez, I'm sorry. You must have been out of the room.
+Oh, geez, I'm sorry. I must have been out of the room.
 
 [00:33:15] Art Bell:  
 Oh yes, indeed, Laura.

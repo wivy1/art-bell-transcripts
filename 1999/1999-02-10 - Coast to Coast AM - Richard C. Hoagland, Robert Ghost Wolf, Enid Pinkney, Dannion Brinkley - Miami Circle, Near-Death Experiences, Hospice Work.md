@@ -817,7 +817,7 @@ No question.
 And you know, did you hear? This is very confusing, Dan. The young lady who was on here talking about this horrible NDE she had. You know what she was doing when it happened to her? She was riding a bicycle, Dan, on her way home from church, Dan. And a car hit her from the rear and threw her 60 feet into the air, and she broke and internally hemorrhaged everything she had.
 
 [00:54:27] Dannion Brinkley:  
-A baby.
+Poor baby.
 
 [00:54:27] Art Bell:  
 I mean, she was you know as like as serious as what happened to you. And here she was. I mean, here you were the meanest bastard in town, and here she was coming back from a church social voluntary function, got whacked by a car and went to hell. Now, let's stop and think about this for a minute.

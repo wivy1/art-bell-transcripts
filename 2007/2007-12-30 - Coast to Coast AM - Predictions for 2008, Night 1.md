@@ -1416,7 +1416,7 @@ Yeah.
 The ultimate improvised device.
 
 [01:26:01] Caller 28 (Gary):  
-Well, it would kill thousands.
+Well, it would kill thousands. Especially a few of them.
 
 [01:26:06] Art Bell:  
 Actually,

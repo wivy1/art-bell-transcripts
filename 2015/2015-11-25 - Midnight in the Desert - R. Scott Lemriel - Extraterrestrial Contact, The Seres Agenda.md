@@ -1772,7 +1772,7 @@ It's time you put up or shut up.
 With that physical proof, well, maybe he hasn't received it yet. Scott hasn't received it yet. Okay, fine. I'm saying go to these Seres you talk about and tell them in order to properly explain to the people that are listening to what you're saying, you need some kind of proof, something you can lay out for them. It's a reasonable request, Scott.
 
 [02:12:10] R. Scott Lemriel:  
-The first thing that's going to happen for your listeners and you, I can say from my experience, they're going to have experiences when they leave their body at night first, because they all do, even if they don't remember what it is they did when they come back.
+The first thing that's going to happen for your listeners and you, I can say from my experience, they're going to have experiences when they leave their body at night first, because they all do, even if they don't remember what it is they did when they come back in the morning.
 
 [02:12:23] Art Bell:  
 Well, see, again. You're going to perhaps a reasonable area to explain the extraordinary, and you're giving us the extraordinary, but saying, well, leave your bodies. Yeah, people, I think probably can leave their bodies. That's something humans probably can do, but that doesn't prove the galactic-

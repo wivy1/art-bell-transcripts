@@ -1430,7 +1430,7 @@ No, I don't know if it's like Pandora's box or what. I don't have. It might be a
 In other words, whether there would be, I guess, what we would consider a spiritual or paranormal event associated with the opening, or whether it would be, as you correctly forecast, a non-event with Y2K.
 
 [01:52:30] Edward A. Dames:  
-Well, I'm not saying it would be a non-event. I am definitely
+Well, I'm not saying it would be a non-event. I am not definitely-
 
 [01:52:33] Art Bell:  
 For humanity. It would be a gigantic event, whether there was a paranormal event connected with it or not, or a spiritual event.

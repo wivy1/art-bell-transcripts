@@ -2522,10 +2522,10 @@ Thank you, sir.
 Art, I want to speak about the transition that we're in with the Earth, I want to ask you: Do you believe that the extraterrestrials, per se, are helping us with our evolution in this transition? I do believe that myself. I know it almost encryptically, so to speak.
 
 [02:55:15] Art Bell:  
-You know, I can only give you what I think, not
+You know, I can only give you what I think, not what I-
 
 [02:55:18] Caller 16:  
-What?
+Speculate.
 
 [02:55:18] Art Bell:  
 not what I know.

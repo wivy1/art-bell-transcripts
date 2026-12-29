@@ -1444,10 +1444,10 @@ Fine, let's talk about that for a second because that bothers the heck out of me
 No. If you read in the scriptures, His reply is that they bring it upon themselves. That the-
 
 [01:36:56] Art Bell:  
-Back to that old free will thing.
+Back to that old free will thing, right?
 
 [01:36:58] Stewart Best:  
-Right. It's actually free will. It's like the concept of hell. A lot of people say, "Well, how could a God of love and that kind of power assign people to such a terrible place?" Well, the answer is He doesn't. They assign themselves. Mankind has-
+It's actually free will. It's like the concept of hell. A lot of people say, "Well, how could a God of love and that kind of power assign people to such a terrible place?" Well, the answer is He doesn't. They assign themselves. Mankind has-
 
 [01:37:16] Art Bell:  
 But these are the kind of questions got me knocked out of Sunday school. Because after all, we are the Lord's creation. We are made in His image, and why didn't He make us better?

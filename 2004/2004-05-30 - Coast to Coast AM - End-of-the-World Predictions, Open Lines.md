@@ -1465,7 +1465,7 @@ The possibility is high. Let's say we will probably enter a serious problem with
 Why do I have this feeling that you're telling us more what you know as opposed to what you're guessing?
 
 [01:16:08] Caller 19 (Robert):  
-Well, I'd say I lost my ticket to a facility, so I'm looking for a new home because I'd prefer to at least let the world know instead of let them be blindsided. I prefer someone to be prepared, look, you know, look and try to prepare for the worst, but hope for the best.
+Well, I'd say I lost my ticket to a facility, so I'm looking for a new home because I'd prefer to at least let the world know instead of let them be blindsided. I prefer someone to be prepared, look, you know, look and try to prepare for the worst, but hope for the best and have that outcome.
 
 [01:16:24] Art Bell:  
 If somebody were to ask you your opinion of whether extraterrestrial craft have crashed on Earth. What would your opinion be?
@@ -2425,7 +2425,7 @@ Ever since the posting.
 Well, maybe it has something to do with Edna's attitude, like yours.
 
 [01:55:53] Caller 31 (J.C. Webster III):  
-Well, Edna's a good lady who knows her place, who walks behind the man and keeps her mouth shut. No women need to get in the kitchen and off the battlefield. We wouldn't be having atrocities and humiliations like that, and they're trying to pin it on our wonderful administration, the administration that God.
+Well, Edna's a good lady who knows her place, who walks behind the man and keeps her mouth shut. No women need to get in the kitchen and off the battlefield. We wouldn't be having atrocities and humiliations like that, and they're trying to pin it on our wonderful administration, the administration that God put in there.
 
 [01:56:08] Art Bell:  
 I hope that Edna is listening to this right now.
@@ -2860,13 +2860,25 @@ I have to think about that.
 Yeah, you give that a little bit of thought. In other words, if everybody had to tell the truth to everybody else under any circumstance whatsoever, you could not tell even a little white lie. The death toll would be devastating. East of the Rockies, you're on the air. Hello.
 
 [02:15:28] Caller 38 (Sean):  
-Hello, Art. Hi. Hi, this is Sean from Liverpool, New York.
+Hello, Art.
+
+[02:15:29] Art Bell:  
+Hi.
+
+[02:15:30] Caller 38 (Sean):  
+Hi, this is Sean from Liverpool, New York.
 
 [02:15:32] Art Bell:  
 Yes.
 
 [02:15:32] Caller 38 (Sean):  
-A couple quick comments. One on the end of the earth. Uh huh. I think hopefully one thing that all the listeners and callers tonight are aware of that these are nothing more than a particular hypothesis because of the mindset of the human brain, we are all, I guess you could say, doomed to have to accept the limitations of our thoughts.
+A couple quick comments. One on the end of the earth.
+
+[02:15:35] Art Bell:  
+Uh-huh.
+
+[02:15:35] Caller 38 (Sean):  
+I think hopefully one thing that all the listeners and callers tonight are aware of that these are nothing more than a particular hypothesis because of the mindset of the human brain, we are all, I guess you could say, doomed to have to accept the limitations of our thoughts.
 
 [02:15:52] Art Bell:  
 It is, though, interesting that so many people have thoughts regarding the end of the world. I mean, there is no shortage of opinions. Oh no, the lines are just berserk.
@@ -3334,7 +3346,13 @@ Yeah, and congratulations on The Day After Tomorrow.
 Thank you.
 
 [02:34:57] Caller 46 (Matt):  
-Yes. One thing I want to talk about that was really bizarre. I was coming into work today. I drive from St. Pete to Tampa every day. It's about 20 miles. Uh huh. Huge cloud of black smoke, like probably 1,000 feet up in the air. Obviously, a big petroleum fire.
+Yes. One thing I want to talk about that was really bizarre. I was coming into work today. I drive from St. Pete to Tampa every day. It's about 20 miles.
+
+[02:35:05] Art Bell:  
+Uh-huh.
+
+[02:35:06] Caller 46 (Matt):  
+Huge cloud of black smoke, like probably 1,000 feet up in the air. Obviously, a big petroleum fire.
 
 [02:35:12] Art Bell:  
 Right.

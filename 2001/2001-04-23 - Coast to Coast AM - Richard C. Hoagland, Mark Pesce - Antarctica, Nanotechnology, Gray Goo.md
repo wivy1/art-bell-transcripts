@@ -1337,7 +1337,13 @@ Aye aye, Mark. I never even thought about such a thing- the gray goo scenario. G
 And be prolific, and reduce the Earth to a burnt-out shell. Now this also then means that when we develop nanotechnology, the other thing we'll probably develop is an immune system for nanotechnology. So that the same way our body has an immune system to fight back bacteria infections, when we use nanotechnology in the environment, we will probably also release the reverse of it, something that eats up any potential infectious agents in the environment.
 
 [01:25:57] Art Bell:  
-Oh, I bet you use computers right now, don't you? I bet you use computers like crazy right now, don't you? Right?
+Oh, I bet you use computers right now, don't you?
+
+[01:26:00] Mark Pesce:  
+Hmm?
+
+[01:26:00] Art Bell:  
+I bet you use computers like crazy right now, don't you? Right?
 
 [01:26:05] Mark Pesce:  
 Absolutely, and you have virus software on there for that.

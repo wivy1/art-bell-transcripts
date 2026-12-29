@@ -878,7 +878,13 @@ And also, some of them do tend to roll over more easily than regular cars.
 But that's isn't that where most of the energy is going? It's going into our cars. In fact, there's the question: Is it what percentage of our energy or oil goes into continuing to keep the wheels rolling?
 
 [01:30:54] Richard Heinberg:  
-Yeah, a very high percentage of our petroleum usage goes to personal cars, and this is something that, again, sadly, we could be doing much better with. The hybrids, of course, Japanese hybrids get much better gas mileage, and the U.S. car companies had the opportunity to develop hybrid technology at the same time as the Japanese companies, and refused to do so. Also, there are alternative fuel vehicles. I personally drive a 25-year-old Mercedes diesel that I run with modified vegetable oil, called biodiesel.
+Yeah, a very high percentage of our petroleum usage goes to personal cars, and this is something that, again, sadly, we could be doing much better with. The hybrids, of course, Japanese hybrids get much better gas mileage, and the U.S. car companies had the opportunity to develop hybrid technology at the same time as the Japanese companies, and refused to do so. Also, there are alternative fuel vehicles. I personally drive a 25-year-old Mercedes diesel that I run with modified vegetable oil,
+
+[01:31:33] Art Bell:  
+Really?
+
+[01:31:33] Richard Heinberg:  
+a fuel called biodiesel.
 
 [01:31:35] Art Bell:  
 So you go down the road smelling like French fries.

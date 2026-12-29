@@ -746,13 +746,19 @@ Because I think over time, as we develop better energy sources, power generation
 Like you know, like, you know, who's doing it?
 
 [00:54:46] Mark McLaughlin:  
-Here's an example: Iceland. Iceland is a very, you know, is a very small country. A lot of geothermal activity there, so they're really tapping into that. They're using that geothermal heat to create power, to separate the hydrogen, and they want to become a hydrogen economy. And Iceland could probably pull it off, but Iceland is Iceland, and the U.S. is the big boy, and has a lot greater demand on those kinds of sources. So if you now let's just follow this one step further, the fantasy will be to use clean renewable energy like solar power or wind power or biomass to
+Here's an example: Iceland. Iceland is a very, you know, is a very small country. A lot of geothermal activity there, so they're really tapping into that. They're using that geothermal heat to create power, to separate the hydrogen, and they want to become a hydrogen economy. And Iceland could probably pull it off, but Iceland is Iceland, and the U.S. is the big boy, and has a lot greater demand on those kinds of sources. So if you now let's just follow this one step further, the fantasy will be to use clean renewable energy like solar power or wind power or biomass or some-
 
 [00:55:30] Art Bell:  
-Make the electricity.
+To make the electricity.
 
 [00:55:32] Mark McLaughlin:  
-To make the electricity and then create the hydrogen. And when the wind dies and the sun goes down, you burn the hydrogen.
+To make the electricity-
+
+[00:55:33] Art Bell:  
+Mm-hmm.
+
+[00:55:34] Mark McLaughlin:  
+And then create the hydrogen. And when the wind dies and the sun goes down, you burn the hydrogen.
 
 [00:55:39] Art Bell:  
 Well, how much energy does it cost to create the hydrogen?

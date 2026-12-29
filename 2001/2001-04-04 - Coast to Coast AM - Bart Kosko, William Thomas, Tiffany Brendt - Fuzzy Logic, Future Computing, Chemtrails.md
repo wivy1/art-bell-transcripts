@@ -1118,13 +1118,25 @@ Yeah, and I think it's just that, but nevertheless, it's a big number. And by th
 Professor, what's my clock speed?
 
 [00:55:19] Bart Kosko:  
-That's a good question. And actually, no, I had mine measured recently. I had a problem with my hand, and there's experiments, and what they do is they shock the heck out of you, poking various nerve fibers, and then measure it, looking at the waveform that pops out, and as you know, most people propagate signals at about 40 or 50 meters per second, and that's the classic explanation why if you're at ground zero at a nuclear burst, you'll never know it because the wires will melt before it gets to your brain.
+That's a good question. And actually, no, I had mine measured recently. I had a problem with my hand, and there's experiments, and what they do is they shock the heck out of you, poking various nerve fibers, and then measure it, looking at the waveform that pops out, and as you know, most people propagate signals at about 40 or 50 meters per second, and that's the classic explanation why if you're at ground zero at a nuclear burst, you'll never know it because
+
+[00:55:41] Art Bell:  
+That's pretty slow.
+
+[00:55:41] Bart Kosko:  
+the wires will melt before it gets to your brain.
 
 [00:55:43] Art Bell:  
 Yeah, that's pretty slow, huh?
 
 [00:55:44] Bart Kosko:  
-Pretty slow, actually. I mean, it's good enough for biological work.
+Pretty slow.
+
+[00:55:45] Art Bell:  
+Actually, I mean-
+
+[00:55:45] Bart Kosko:  
+It's good enough for biological work.
 
 [00:55:49] Art Bell:  
 But it's nowhere near a Pentium.

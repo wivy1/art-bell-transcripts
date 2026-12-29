@@ -714,10 +714,16 @@ I can show you 16 hours of pictures, and I'm quite sure you'd be persuaded. But 
 But the magic of radio is that you can draw mental pictures for people.
 
 [01:30:02] Maurice Cotterell:  
-Not pictures like these. Not pictures like these. You see, people imagine that. Oh, I know what this guy wants. I know what he's talking about. I went to the conference in Nevada two weeks ago. They asked me what equipment I needed. I said I needed an overhead projector and an overhead projector screen. When I got there, there was no overhead projector and no overhead projector screen, and they said, "But what we've got is better." I said, "I don't want better. I want what I need to show you these pictures." And this is the problem. But you can't imagine the complexity of these pictures. You can't imagine why I need to do the things the way I do them, because I've tried thousands of times, and it's the only way. This stuff is wonderful. It's beautiful. It's off a different planet. It's off from a different dimension. The rules of engagement are completely different when we start looking at this stuff. And as I say, if you look at the pictures on the website, the decoding of these pictures, how they unfold and how they manifest themselves, I can never describe 1,000 of those to you over. You know, to-
+Not pictures like these. Not pictures like these. You see, people imagine that. Oh, I know what this guy wants. I know what he's talking about. I went to the conference in Nevada two weeks ago. They asked me what equipment I needed. I said I needed an overhead projector and an overhead projector screen. When I got there, there was no overhead projector and no overhead projector screen, and they said, "But what we've got is better." I said, "I don't want better. I want what I need to show you these pictures." And this is the problem. But you can't imagine the complexity of these pictures. You can't imagine why I need to do the things the way I do them, because I've tried thousands of times, and it's the only way. This stuff is wonderful. It's beautiful. It's off a different planet. It's off from a different dimension. The rules of engagement are completely different when we start looking at this stuff. And as I say, if you look at the pictures on the website, the decoding of these pictures, how they unfold and how they manifest themselves, I can never describe 1,000 of those to you over. You know, to give you a-
 
 [01:31:12] Art Bell:  
-Nor would I expect you to. You know, I don't expect you to. So, however, what I can do along with the audience is go to your website and take a look, perhaps at a couple, and you can talk to us about them.
+Nor would I expect you to.
+
+[01:31:15] Maurice Cotterell:  
+You know.
+
+[01:31:15] Art Bell:  
+I don't expect you to. So, however, what I can do along with the audience is go to your website and take a look, perhaps at a couple, and you can talk to us about them.
 
 [01:31:24] Maurice Cotterell:  
 By all means.

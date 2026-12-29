@@ -1382,13 +1382,19 @@ All right, Mike. For the late audience, I need to ask again. I know that you obv
 Didn't ask her, Art, and you're assuming I've talked to her since.
 
 [01:44:24] Art Bell:  
-That's true. Well, I presume that she knew about it before you did it, and I was wondering if she was apprehensive about it, thought it was okay, or I-
+That's true. Well, I presume that she knew about it before you did it, and I was wondering if she was apprehensive about it, thought it was okay, or- How did-
 
 [01:44:35] Mike:  
-Can't. I can't talk.
+I, I can't. I can't talk.
 
 [01:44:36] Art Bell:  
-No, no comment on that. Okay, no comment at all. All right. I'm going to repeat the question I asked earlier, as best as you can explain it. Why is Jayna refusing- Jayna refusing interviews?
+No, no comment on that. Okay.
+
+[01:44:38] Mike:  
+No, no comment at all.
+
+[01:44:39] Art Bell:  
+All right. I'm going to repeat the question I asked earlier, as best as you can explain it. Why is Jayna refusing- Jayna refusing interviews?
 
 [01:44:51] Mike:  
 No one says she's refusing them. I think it comes down to a question of, you know, you get so many people wanting something, and it's in until people really know your motives and what the heck's going on. Everybody's apprehensive, you know. This- if this turns out to- no matter what happens here on our investigation, this is still the biggest crime story, you know, that there is right now. And it's terrible, and it's the biggest story around, and everybody and their dog that's involved in media wants this story.
@@ -1779,10 +1785,10 @@ Well, in my surveillance video, I have a perfect left-side profile of this numbe
 Oh, almost the way Alfred Hitchcock used to walk into the shadow of his own image.
 
 [02:06:48] Mike:  
-Right. Right, and, and he has offset ears- are, are odd on the composite. Is- it is an eerie, eerie likeness.
+Right. Right, and, and he has offset ears- are, are odd on the composite. It is, it is an eerie, eerie likeness. It's something you have to see.
 
 [02:06:56] Art Bell:  
-All right, and again for the audience, your presence with me this morning is because of the talk on this station, on this network, I should say, over the last couple of days, and the powers that be have consented in your being here. Correct?
+All right, and- and again for the audience, your presence with me this morning is because of the talk on this station, on this network, I should say, over the last couple of days, and the powers that be have consented in your being here. Correct?
 
 [02:07:16] Mike:  
 Correct.
@@ -2978,7 +2984,7 @@ Okay, we're off here, so too bad because I enjoy listening to you. I guess what 
 Well, there was video of him. You'll recall, under arrest. The transfer. Yeah, when they transferred him, yeah.
 
 [03:09:20] Caller 37 (Rick):  
-And it just dawned on me at time when I seen that the other day for the team time, that, you know, kind of reminded me of Oswald a bit.
+And it just dawned on me at the time when I seen that the other day for the umpteenth time, that, you know, kind of reminded me of Oswald a bit.
 
 [03:09:29] Art Bell:  
 Of Oswald. You are- thank you. I think the whole situation, in some ways, is reminiscent of that, and probably as time grows and mythology grows, if we don't ever get to the bottom of all this, it will begin resembling it in even yet more ways.
@@ -3249,7 +3255,13 @@ Yes.
 I'm glad you don't want to see regulation, but first of all, it's impossible to regulate it. You can't. It's like regulating a phone call. They would have to go snip the wires. There's no way. It's kind of like the gun control, only much worse, in that, you know, you know-
 
 [03:22:54] Art Bell:  
-I just cut you off for a second to demonstrate there is a way. I mean, I can throw a switch and, boom, you're gone. Uh-huh. So, you know, there's lots of people with lots of switches, so it can be done. Don't say- What we should say is it shouldn't be done.
+I just cut you off for a second to demonstrate there is a way. I mean, I can throw a switch and, boom, you're gone.
+
+[03:23:01] Caller 41 (Joe):  
+Uh-huh.
+
+[03:23:01] Art Bell:  
+So, you know, there's lots of people with lots of switches, so it can be done. Don't say- What we should say is it shouldn't be done.
 
 [03:23:07] Caller 41 (Joe):  
 They would have to snip the borders. I mean, even if they went and confiscated hard drives all over the country.

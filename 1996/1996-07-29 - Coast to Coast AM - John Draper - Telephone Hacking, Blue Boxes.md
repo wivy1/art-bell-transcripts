@@ -1094,10 +1094,10 @@ How old were these? How old were you then?
 Oh, I was still in my mid thirties.
 
 [00:57:28] Art Bell:  
-You were in your mid thirties, but a
+You were in your mid thirties, but then a lot of your-
 
 [00:57:30] John Draper:  
-Lot of these kids were near seventeen, sixteen years old.
+A lot of these kids were near seventeen, sixteen years old.
 
 [00:57:33] Art Bell:  
 Typical hacker age.

@@ -833,10 +833,16 @@ Three years. So for three years, you were moving from place to place, evading th
 It wasn't so hard, you know. I was really good at creating new identity, so I was actually had you know good government identity. And my first identity was you know paying homage to Harry Houdini because my first cover identity was Eric Weiss, and that's Harry Houdini's real name. Of course, the FBI had no sense of humor, but I thought it was quite funny.
 
 [00:59:03] Art Bell:  
-I'm sure you've learned by now, from donuts to whatever. The yeah, Harry Houdini.
+I'm sure you've learned by now, from donuts to whatever. The-
 
 [00:59:08] Kevin Mitnick:  
-They didn't like Harry Houdini,
+Yeah, Harry Houdini.
+
+[00:59:08] Art Bell:  
+They don't-
+
+[00:59:09] Kevin Mitnick:  
+They didn't like Harry Houdini.
 
 [00:59:09] Art Bell:  
 Right? They don't have a sense of humor. Government guys, the ones that carry guns, no sense of humor at all.
@@ -1040,7 +1046,7 @@ Don't. I can give it to you. It's changed. It was Sony S O N Y M L, which is his
 Oh no!
 
 [01:11:29] Kevin Mitnick:  
-So you kind of wonder, like, how can this guy pick such a stupid password? I mean, I already know like the pattern. I'm sure next month it would have been M L four. The one after that M L five. So they really had sloppy security, and so it's not surprising if it would be surprising if anybody could hack them. To be honest with you,
+So you kind of wonder, like, how can this guy pick such a stupid password? I mean, I already know like the pattern. I'm sure next month it would have been M L four. The one after that M L five. So they really had sloppy security, and so it's not surprising if, if... It would be surprising if anybody couldn't hack them, to be honest with you.
 
 [01:11:54] Art Bell:  
 My God, that's lax. I mean, I worked for a company a couple of years ago, they sent me a computer, and with it came a key fob. And this key fob would come up with a new security code for each time you would have to log in. I'll tell you, I hated it so much. I sent them back the computer and the key fob, and I said, "I don't want anything to do with your system. Send me a laptop, plain old, plain Jane Windows Seven laptop, and you can take yours and make other use of it."

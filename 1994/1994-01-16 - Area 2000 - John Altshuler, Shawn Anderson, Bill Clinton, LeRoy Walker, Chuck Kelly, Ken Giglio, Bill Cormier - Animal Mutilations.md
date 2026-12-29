@@ -212,7 +212,7 @@ Well, you know, there may be a number of cases, but what I'm really trying to co
 Yes. I take it then, in the last few years, you are frequently called when one of these comes up. You mentioned going once to Oklahoma. Do you generally get there far after the fact, too much after the fact, to come to good conclusions? Or
 
 [00:24:59] John Altshuler:  
-Well, sometimes it's very difficult. I can tell you there are a number of major problems involved with this entire investigational effort. The first one is that the ranchers and the farmers are reticent at best to tell anyone about it. It is an economic loss for these people, and you have to recognize that that is true, and that's a major factor for them. They're losing substantial amount of investment when they
+Well, sometimes it's very difficult. I can tell you there are a number of major problems involved with this entire investigational effort. The first one is that the ranchers and the farmers are reticent at best to tell anyone about it. It is an economic loss for these people, and you have to recognize that that is true, and that's a major factor for them. They're losing substantial amount of investment when they have an animal killed.
 
 [00:25:31] Art Bell:  
 And I'm sure they have no interest in publicity over the matter at all.

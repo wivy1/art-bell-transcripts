@@ -135,7 +135,7 @@ That's right.
 Well, when we talk about our brain, and our consciousness, and our soul, is that would that elicit the same kind of answer?
 
 [00:22:30] Larry Dossey:  
-Yeah, I think so. My favorite term is consciousness, but you know we don't have a good vocabulary for what it is we're talking about because all of the terms have been so loaded down with erroneous baggage through the decades that they really are misleading when they pop out of her mouth. But I still prefer consciousness to just about any other term.
+Yeah, I think so. My favorite term is consciousness, but you know we don't have a good vocabulary for what it is we're talking about because all of the terms have been so loaded down with erroneous baggage through the decades that they really are misleading when they pop out of our mouth. But I still prefer consciousness to just about any other term, Art.
 
 [00:22:54] Art Bell:  
 The people working on artificial intelligence tell me that consciousness is measured by self-awareness. Is that too simplistic?
@@ -658,7 +658,7 @@ Sure, it does. You know, the skeptics look at that Jefferson event, and the typi
 as it turns out, Art, he wasn't the only president who died on that particular day. Up the road, John Adams, the second president of the United States, also died on July 4th, the 50th anniversary of the signing of the Declaration of Independence. But that does not impress the you know the skeptics who just aren't prepared to go there.
 
 [01:10:06] Art Bell:  
-No, to those people, you have to come at them with the Duke type studies, and even then, I would imagine there's still some consternation and disbelief. And well, we've got to do a lot more testing. The sample's not big enough. I'm sure I could you know sound just like they do.
+No, to those people, you have to come at them with the Duke type studies, and even then, I would imagine there's still some consternation and disbelief. And well, you've got to do a lot more testing. The sample's not big enough. I'm sure I could you know sound just like they do.
 
 [01:10:22] Larry Dossey:  
 Well, that's exactly right, and I think that you know this has been called the rubber ruler. You know, they have sort of selective criteria for judging the study. You know they'll let something under the wire a lot more easily if they love it, but the bar keeps getting raised higher and higher for-

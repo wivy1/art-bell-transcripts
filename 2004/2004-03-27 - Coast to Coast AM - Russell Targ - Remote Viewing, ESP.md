@@ -1076,7 +1076,13 @@ It depends where he's hidden. When we were searching for Patricia Hearst, we wer
 Do you believe, Russell, that remote influencing is possible?
 
 [02:18:53] Russell Targ:  
-Well, the evidence for distant mental influence, with regard to healing, is very well documented. As you know, my daughter Elisabeth was a psychiatrist and conducted early experiments about three years ago, four years ago, where she was working with 60 AIDS patients in San Francisco, and she had people all over the country praying for her AIDS patients. We were divided in two groups. 30 were in the prayed-for group, and their pictures were sent out to healers of various persuasions. These would be Native Americans, Reiki healers, Barbara Brennan energy healers, spiritual healers of various types. And the 30 men for whom prayers were said had very much better outcomes than the people for whom no prayers were said. The men receiving prayers had fewer trips to the hospital, fewer opportunistic illnesses, fewer days in the hospital.
+Well, the evidence for distant mental influence, with regard to healing, is very well documented. As you know, my daughter Elisabeth was a psychiatrist and conducted early experiments about three years ago, four years ago, where she was working with 60 AIDS patients in San Francisco, and she had people all over the country praying for her AIDS patients.
+
+[02:19:23] Art Bell:  
+Mm-hmm.
+
+[02:19:24] Russell Targ:  
+They were divided in two groups. 30 were in the prayed-for group, and their pictures were sent out to healers of various persuasions. These would be Native Americans, Reiki healers, Barbara Brennan energy healers, spiritual healers of various types. And the 30 men for whom prayers were said had very much better outcomes than the people for whom no prayers were said. The men receiving prayers had fewer trips to the hospital, fewer opportunistic illnesses, fewer days in the hospital.
 
 [02:20:00] Art Bell:  
 There's no doubt. I am very familiar,

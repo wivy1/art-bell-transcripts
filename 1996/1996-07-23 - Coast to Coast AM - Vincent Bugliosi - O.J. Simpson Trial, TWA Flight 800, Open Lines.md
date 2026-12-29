@@ -496,7 +496,7 @@ James in Seattle.
 Yeah.
 
 [01:00:39] Vincent Bugliosi:  
-Well, he said that Manson did not participate in these murders. Hitler wasn't at Auschwitz either, but Manson was the architect of the conspiracy murders, he was convicted of nine murders. Is believed to be responsible for 35. And I say 35 because the Manson family claims to have oft o f t e d 35 people. I've always referred to Manson as a very evil, sophisticated con man. Someone who knows Manson a lot better than I do-because he lived with Manson-said Charlie, death, death is Charlie's trip. Death is Charlie's trip. He wanted to murder as many people as he could have. If he had an opportunity, he would not have stopped.
+Well, he said that Manson did not participate in these murders. Hitler wasn't at Auschwitz either, but Manson was the architect of the conspiracy to commit these murders. He was convicted of nine murders, is believed to be responsible for 35. And I say 35 because the Manson family claims to have oft o f t e d 35 people. I've always referred to Manson as a very evil, sophisticated con man. Someone who knows Manson a lot better than I do-because he lived with Manson-said Charlie, death, death is Charlie's trip. Death is Charlie's trip. He wanted to murder as many people as he could have. If he had an opportunity, he would not have stopped.
 
 [01:01:21] Art Bell:  
 What he seemed to say in the interviews now the charges they left the best part of him on the cutting room floor. No,
@@ -924,7 +924,13 @@ Where is Parkland?
 That's just north of Fort Lauderdale.
 
 [01:41:41] Art Bell:  
-So it's near you. Uh huh. What, have they identified what creature it is yet?
+So it's near you.
+
+[01:41:43] Caller 10:  
+Uh-huh.
+
+[01:41:44] Art Bell:  
+Um, what, have they identified what creature it is yet?
 
 [01:41:49] Caller 10:  
 Yeah, the thing that you mentioned. I can't pronounce it. The chupa, whatever it is.
@@ -981,7 +987,7 @@ Well,
 I take it you're not taking any late-night walks right now.
 
 [01:42:42] Caller 10:  
-Well, no. So, well, it's up in Parkland. It's away from me. So I'm not too worried about it.
+Well, no. I don't think so. Well, it's up in Parkland. It's away from me. So I'm not too worried about it.
 
 [01:42:49] Art Bell:  
 Yeah, but you know, you know what they've said about the chupacabra? You might not want to know this.
@@ -1029,7 +1035,7 @@ All right. Yeah, could it have been a submarine?
 Yes.
 
 [01:43:40] Caller 11:  
-Do you think could that?
+Do you think, could that be possible?
 
 [01:43:41] Art Bell:  
 Do I think it was? No.
@@ -3008,13 +3014,13 @@ I'm so excited.
 Good.
 
 [03:18:10] Caller 37 (Katie):  
-Art, do you know anything about? Okay, first of all, I'm Katie, and I listen to KCNR in Salt Lake City, Utah. KCNR,
+Art, do you know anything about? Okay, first of all, I'm Katie, and I listen to KCNR in Salt Lake City, Utah.
 
-[03:18:18] Art Bell:  
-Salt Lake, yep.
+[03:18:19] Art Bell:  
+KCNR, Salt Lake, yep.
 
 [03:18:20] Caller 37 (Katie):  
-Huh. And Martin Davis had a fellow on his program last Friday that was talking about the Philadelphia Experiment.
+Uh-huh. And Martin Davis had a fellow on his program last Friday that was talking about the Philadelphia Experiment.
 
 [03:18:28] Art Bell:  
 Oh yes.

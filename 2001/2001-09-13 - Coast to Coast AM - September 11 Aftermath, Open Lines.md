@@ -60,7 +60,7 @@ Well, one of the things is that they said that the they want the president and t
 Yes. Okay.
 
 [00:06:18] Caller 1 (Jenny):  
-But what they don't need to do is they don't need to tell the world over their broadcast that the world listens to. They don't need to tell the world where these guys are staying at. Why are they doing that? They're giving away our safety.
+But what they don't need to do is they don't need to tell the world over their broadcast that the world listens to. They don't need to tell the world where these guys are staying at. Why are they doing that? They're giving away our safety all over again.
 
 [00:06:35] Art Bell:  
 Well, listen. Has it occurred to you that what they say publicly and what may be true privately may be two very different things?
@@ -725,13 +725,19 @@ But we've been told that we need to get our work done now because at some point,
 You raise a good point. It really does make you a bigger target, doesn't it? And yet I'm sure they've thought of that. They've got a lot of jet fighter coverage, and you know.
 
 [00:51:20] Caller 15:  
-Oh yeah, they're going around here now. You know, and seeing the helicopter gunships, which would you ever see that flying around New York City? No, it's incredible. It really is. The whole thing is, it hasn't sunk in yet. Even with all the shock I've gone through, it the whole thing hasn't sunk in, and where we're going from here, oh my, oh my.
+Oh yeah, they're going around here now. You know, and seeing the helicopter gunships, which would you ever see that flying around New York City?
 
-[00:51:43] Art Bell:  
-I appreciate your call, sir.
+[00:51:29] Art Bell:  
+No.
+
+[00:51:29] Caller 15:  
+I mean, it's incredible. It really is.
+
+[00:51:32] Art Bell:  
+The whole thing is, it hasn't sunk in yet. Even with all the shock I've gone through, it- the whole thing hasn't sunk in, and where we're going from here, oh my, oh my. I appreciate your call, sir.
 
 [00:51:44] Caller 15:  
-All right, Art.
+All right, Art. Take care.
 
 [00:51:45] Art Bell:  
 Thank you. Thank you very much, and take care. Wildcard line, you're on the air. Hi.
@@ -2242,7 +2248,7 @@ And I don't think that it's. What did one of my emailers say about this thing? H
 Yes.
 
 [02:43:31] Art Bell:  
-Thank you very much for the call. I think it's exact. It's a horrendous picture. I mean, you be the judge. The young man who emailed me this photograph, this unretouched photograph that was circulated widely in the media. So you certainly are welcome to check it out for yourself. It is unretouched. It's astounding, absolutely astounding. And there's no way in the world, folks, in my opinion, and you're welcome to render yours to me or to anybody else you talk to, that this is any sort of coincidence. It is exactly what it seems to be. And then I suppose you could say things like, "What are the odds?" Wildcard line, you're on the air. Hello.
+Thank you very much for the call. I think it's exact. It's a horrendous picture. I mean, you be the judge. The young man who emailed me this photograph, this unretouched photograph that was circulated widely in the media. So you certainly are welcome to check it out for yourself. It is unretouched. It's just... It's astounding, absolutely astounding. And there's no way in the world, folks, in my opinion, and you're welcome to render yours to me or to anybody else you talk to, that this is any sort of coincidence. It is exactly what it seems to be. And then I suppose you could say things like, "What are the odds?" Wildcard line, you're on the air. Hello.
 
 [02:44:21] Caller 47 (Raymond):  
 Yeah. Hello. Hi, Art. This is Raymond calling from Michigan.

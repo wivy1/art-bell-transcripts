@@ -11,11 +11,17 @@ It's about three minutes and 10 seconds. It comes out of Luke Air Force Base wit
 Let me start the tape and I'll put a time mark on. For the record, it's 03:20 hours on Friday, the 14th of March, '97. I'm talking with a gentleman who's just calling from Phoenix. Okay, sir, go ahead.
 
 [00:00:19] Unknown Speaker 1 (recording):  
-That’s correct. Luke Air Force Base is actually in [unclear: Litchfield]. I got off shift about 30 minutes ago. At 8:15, the ready alert at Luke Air Force Base, which is the two F-15s that we keep on ready alert. They're part of the Air Force One and Air Force Two protection group, protecting when they come west of the Rocky Mountains whenever the president or any dignitary is on board. 
+That’s correct. Luke Air Force Base is actually in Litchfield. I got off shift about 30 minutes ago. At 8:15, the ready alert at Luke Air Force Base, which is the two F-15s that we keep on ready alert. They're part of the Air Force One and Air Force Two protection group, protecting when they come west of the Rocky Mountains whenever the president or any dignitary is on board. 
 
 They were launched because all hell broke loose, basically. Apparently, we got a call from Prescott Valley Airport, a smaller airport north of us. I'm sorry, northwest, and reporting an object that had a near miss with a small Cessna aircraft. The call came up [unclear] approximately 8:32, from my understanding, that they encountered something over the sky, over Phoenix, Arizona, over the area of Seventh Avenue and Indian School Road. 
 
-They don't know what it was. The description that one of the pilots stated that they had a visual on it. They've got gun camera film of it. They have no radar tape of it. It scared the hell out of them. I've never seen this [unclear]. I'm talking about the command pilot of this particular flight. He'll never talk. He's a real professional. Never seen this man. Oh, I've never seen this man scared. Are you familiar with the term white noise blanking out radar? My understanding is that's what they got. Was strictly white noise. 
+They don't know what it was. The description that one of the pilots stated that they had a visual on it. They've got gun camera film of it. They have no radar tape of it. It scared the hell out of them. I've never seen this [unclear]. I'm talking about-
+
+[00:01:20] Peter Davenport (recording):  
+Yes.
+
+[00:01:20] Unknown Speaker 1 (recording):  
+The command pilot of this particular flight. He'll never talk. He's a real professional. Never seen this man. Oh, I've never seen this man scared. Are you familiar with the term white noise blanking out radar? My understanding is that's what they got. Was strictly white noise. 
 
 His statement was that they followed this aircraft. It went on a straight line course heading towards Vector Harbor Airport, which is one of our main airports here. And it entered pattern, Sky Harbor Airport, crossed the pattern of the outbound runways, the outbound runways at that time. The wind was coming in from the west. They encountered going in originally two 737s and a DC-10 taking off from Sky Harbor. We have an America West hub here, so we've got a lot of flights. This aircraft stated it was. His understanding was that it was at approximately 18,000 feet descending to 10,500. When it got to angels ten, ten-five, it was completely dark. He doesn't know if it was one aircraft or several aircraft. 
 

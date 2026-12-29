@@ -713,10 +713,10 @@ But you're saying CAUS will, like the phoenix, rise again.
 Of course, very, very soon.
 
 [00:41:20] Art Bell:  
-Of course. Of course. All right, gentlemen. Well, good one. That's.
+Of course. Of course. All right, gentlemen. Well, good one. That's all I can say.
 
 [00:41:26] Richard C. Hoagland:  
-There's only one way to wind this up.
+Hey, Art, there's only one way to wind this up.
 
 [00:41:28] Art Bell:  
 Yes.

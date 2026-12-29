@@ -659,7 +659,7 @@ You mean leaving like a thousandth of a something? I have to have 10% open.
 Exactly, I need some shred of hope here. By the way, I was kind of curious in reading about the nuclear waste, which would be placed in Nevada. Did they not just have an earthquake that went that would have been direct?
 
 [00:40:54] Art Bell:  
-Why, yes, they did. Four point something or another, my dear. Right, and it was actually centered at Yucca Mountain, where all this stuff would be. Now, of course, they advertised they could take eight or nines or whatever. I mean, the caskets that these things are going to be in, I guess, would defy Mother Earth herself.
+Why, yes, they did. Four point something or another, my dear. Right, and it was actually centered at Yucca Mountain, where all this stuff would be. Now, of course, they advertised they could take eight or nines or whatever. I mean, the caskets that these things are going to be in, I guess, would defy Mother Earth herself. I don't know. Okay.
 
 [00:41:15] Caller 12:  
 It's nice to know I'm not the only optimist, Art.

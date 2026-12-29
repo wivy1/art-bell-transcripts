@@ -506,13 +506,19 @@ Well, see, people think that somehow you need some great big massive machine to 
 No, I haven't seen it.
 
 [01:09:45] Fred Alan Wolf:  
-Well, if you saw Twelve, the Twelve Monkeys, oh yes, that was a blown up two-hour version of a 20-minute movie, which is a masterpiece. I highly recommend anybody to find the videotape of La Jetée and watch it. It's well. The premise,
+Well, if you saw Twelve, the Twelve Monkeys, oh yes, that was a blown up two-hour version of a 20-minute movie, which is a masterpiece. I highly recommend anybody to find the videotape of La Jetée and watch it. It's well worth seeing.
 
-[01:10:04] Art Bell:  
-The premise, I take it was the same
+[01:10:03] Art Bell:  
+The premise, the premise, I take it, was the same?
 
 [01:10:06] Fred Alan Wolf:  
-Time travel, and the premise is time travel through the mind, and the premise has to do with what would make a person do it. Marker, I mean, Marker had a vision that I think was consistent, logical, and it made perfect sense, and it was a wonderful, romantic, moving story. I mean, what more can you have for a 20-minute movie?
+Time travel.
+
+[01:10:07] Art Bell:  
+Mm-hmm.
+
+[01:10:07] Fred Alan Wolf:  
+And the premise is time travel through the mind, and the premise has to do with what would make a person do it. Marker, I mean, Marker had a vision that I think was consistent, logical, and it made perfect sense, and it was a wonderful, romantic, moving story. I mean, what more can you have for a 20-minute movie?
 
 [01:10:24] Art Bell:  
 That's right. No, that's right. Oh, I have wished for time travel for so long. For so long, yeah, and still, I can't help but think that most, even theoretical physicists, would begin rebelling at the metaphysical point. They, you know, there's scientists that they would say, keep me away from that stuff.

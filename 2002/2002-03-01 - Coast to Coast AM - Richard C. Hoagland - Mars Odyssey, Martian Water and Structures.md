@@ -1349,10 +1349,22 @@ Why? All right. If my scientific caution wasn't enough for you, then let's have 
 Well, go to the next image. All right, go to you know the whole rigmarole. Guests tonight. Go to "Image Demonstrates Remarkable Geometry."
 
 [01:40:39] Art Bell:  
-Oh really? Okay, I'm at the wrong one then. Hold on. Yeah. Okay.
+Oh really? Okay.
+
+[01:40:41] Richard C. Hoagland:  
+Yep.
+
+[01:40:41] Art Bell:  
+I'm at the wrong one then. Hold on.
 
 [01:40:43] Richard C. Hoagland:  
-The third. Quick.
+Yep.
+
+[01:40:43] Art Bell:  
+Yeah. Okay.
+
+[01:40:44] Richard C. Hoagland:  
+It's the third. Quick.
 
 [01:40:45] Art Bell:  
 Oh God! What is this?

@@ -492,6 +492,9 @@ Why?
 [00:41:43] Jennifer Ouellette:  
 Why?
 
+[00:41:44] Art Bell:  
+Mm-hmm.
+
 [00:41:44] Jennifer Ouellette:  
 Well, there's a lot of different reasons. A lot of it is, I think, cultural. A lot of it is the fact that you know, basically, it's been a male-dominated field for a very long time. Certain ways, you know, certain traditions and things are in place there that kind of, you know, favor a male culture. Women bring something different, I think, to the table.
 
@@ -508,7 +511,13 @@ Yeah. So I wonder why that is. I just does that really need to completely change
 No, I don't think so. I think that you know, women might approach the subject differently. They might think in a different way, but that doesn't mean they can't bring something valuable to it without sacrificing specifically what makes them, you know, uniquely female.
 
 [00:42:40] Art Bell:  
-Oh, I completely agree. Completely agree. I just finished reading, and we were talking in the first hour about quantum computers. There's an announcement of a company in British Columbia that is releasing a quantum computer, albeit a very early one, but it's an actual quantum computer.
+Oh, I completely agree. Completely agree. I just finished reading, and we were talking in the first hour about quantum computers. There's an announcement of a company in British Columbia
+
+[00:42:50] Jennifer Ouellette:  
+Yes.
+
+[00:42:50] Art Bell:  
+That is releasing a quantum computer, albeit a very early one, but it's an actual quantum computer.
 
 [00:42:59] Jennifer Ouellette:  
 Right, sixteen qubits apparently.

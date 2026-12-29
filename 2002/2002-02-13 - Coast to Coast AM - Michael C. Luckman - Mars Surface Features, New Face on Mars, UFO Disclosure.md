@@ -434,7 +434,13 @@ All right, I will take a listen.
 It coins your show to the dot.
 
 [00:33:51] Art Bell:  
-To the dot, huh? All right. Thank you very much. Cell phone blasting through the night in a big rig, obviously. Yeah, I'll take a listen. Wildcard line, you're on the air. Hello.
+To the dot, huh?
+
+[00:33:52] Caller 6:  
+Yeah.
+
+[00:33:52] Art Bell:  
+All right. Thank you very much. Cell phone blasting through the night in a big rig, obviously. Yeah, I'll take a listen. Wildcard line, you're on the air. Hello.
 
 [00:34:03] Caller 7 (Bob):  
 Hey, hello, Art. How are you doing?
@@ -712,7 +718,7 @@ We have never spoken before, to the best of my knowledge, have we?
 No, we haven't.
 
 [00:47:03] Art Bell:  
-Well, how have you escaped my attention, as high profile as you are? According to
+Well, how have you escaped my attention, as high profile as you are, according to what I read?
 
 [00:47:08] Michael C. Luckman:  
 I have no idea.
@@ -1027,7 +1033,13 @@ All right, we were talking about polls a minute ago. Yeah. For a long time, the 
 Yeah, I think so. I think so. I don't think that all these pictures necessarily would be available to us. Obviously, when they dumped 65,000 pictures out, they knew that it would be pored over by people like you and me and so many other scientists, astronomers, and whatnot. And so they allowed them out. I think that that says quite a lot right there. There is also a very much a I would say a political effect.
 
 [01:08:22] Art Bell:  
-Well, I know, but that's a little like you know if you're an attorney, you're in the middle of a lawsuit. You request a document, and they bring in a warehouse. You know, and they bring in a warehouse of documents, and you've got to go through that warehouse to maybe find the document you're looking for. They can drown you in information.
+Well, I know, but that's a little like you know if you're an attorney, you're in the middle of a lawsuit. You request a document, and they bring in a warehouse. You know, and they bring in a warehouse of documents, and you've got to go through that warehouse to maybe find the document you're looking for.
+
+[01:08:39] Michael C. Luckman:  
+Yeah.
+
+[01:08:39] Art Bell:  
+They can drown you in information in some degree.
 
 [01:08:41] Michael C. Luckman:  
 Yeah, well, they know it would take you know a certain amount of time, but that people would be persistent, and that eventually it would come out. I also think that the Bush administration probably because for fairly obvious reasons, the fact that people that you know that people are so worried now about the terrorist problem, that this is a way of you know taking attention away from that and you know putting attention off onto some great adventure to go to Mars.
@@ -1728,7 +1740,22 @@ Why don't you think? Why don't in your blurb on your website? Why don't you make
 Yeah, yeah. No, Tom and I have discussed the second face, and Tom and I have discussed the second face, and he believes, as apparently you do, that it definitely adds. You know, from a technical standpoint, it definitely adds to the fact that it has to be artificial.
 
 [01:54:20] Art Bell:  
-Well, yeah, when you when the possibility of this occurring by chance in two separate locations, then you begin to really pile the numbers up pretty high. I've got to agree with that. Right, Richard. I don't know what to say. Thank you.
+Well, yeah, when you when the possibility of this occurring by chance in two separate locations-
+
+[01:54:26] Richard C. Hoagland:  
+Is infinitesimal.
+
+[01:54:29] Art Bell:  
+Then you begin to really pile the numbers up pretty high. I've got to agree with that.
+
+[01:54:32] Richard C. Hoagland:  
+Exactly.
+
+[01:54:34] Michael C. Luckman:  
+Right.
+
+[01:54:34] Art Bell:  
+Richard, I don't know what to say. Thank you.
 
 [01:54:37] Richard C. Hoagland:  
 You're quite welcome.
@@ -1785,13 +1812,19 @@ Well, the public has demanded, you know, answers on the Cydonia face has become 
 And you believe,
 
 [01:57:21] Michael C. Luckman:  
-And in turn accelerating the interest in a manned mission, which is something, of course, that the Bush's father had been in favor of all along when he was president. These incidentally, these pictures are could be released as early as mid March, from the
+And in turn accelerating the interest in a manned mission, which is something, of course, that the Bush's father had been in favor of all along when he was president. These incidentally, these pictures are could be released as early as mid March.
 
 [01:57:50] Art Bell:  
-Current spacecraft up there.
+From the current spacecraft up there.
 
 [01:57:51] Michael C. Luckman:  
-Yeah. Do you? But I do have to admit it's a very interesting thing that they're making it a priority at this particular time.
+Yeah.
+
+[01:57:52] Art Bell:  
+Mm-hmm. Do you- do you expect there-
+
+[01:57:55] Michael C. Luckman:  
+But I do have to admit it's a very interesting thing that they're making it a priority at this particular time.
 
 [01:58:01] Art Bell:  
 Yes, it is. Do you think there will be? If you were to guess, Michael, do you think when we get the photographs, there is there going to be this incredible, startling admission that maybe there is something to it after all?

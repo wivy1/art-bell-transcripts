@@ -2048,10 +2048,16 @@ I don't happen to have a direct thing going from my computer to the phone.
 Yeah, I understand.
 
 [02:03:20] Caller 19 (Israel):  
-It was on the computer.
+It was on the computer. And-
 
 [02:03:22] Art Bell:  
-Actually, if you want to know the truth, I thought it sounded weird both ways. I appreciate the call, sir, and the people do that. They take grab things off the air and then redo them. But I thought that sounded weird both ways. How about you, first-time caller line? You're on the air. Hi.
+Actually, if you want to know the truth,
+
+[02:03:24] Caller 19 (Israel):  
+Mm-hmm.
+
+[02:03:25] Art Bell:  
+I thought it sounded weird both ways. I appreciate the call, sir, and the people do that. They take grab things off the air and then redo them. But I thought that sounded weird both ways. How about you, first-time caller line? You're on the air. Hi.
 
 [02:03:40] Caller 20:  
 Hi, I know what that picture is on your web page.
