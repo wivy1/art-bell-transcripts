@@ -659,13 +659,10 @@ Well, gee, it sounds like the Japanese really are becoming Americanized in that 
 Well, I guess I mean in the States you have alternative sources, at least like oil. They don't have that here, and they see that as a huge problem. I mean, you know, the answer perhaps should be freer trade, but the Japanese have still the kind of mentality, the island mentality, that they have to be self-sufficient. They've got to be self-sufficient in rice. They have to be self-sufficient in energy. So they have this goal, and because they've got this goal, they find it very difficult to give out information which might lead people to think that the nuclear industry here is not safe.
 
 [01:02:18] Art Bell:  
-Well, you certainly would think, with the history of that Japan has at the end of the Second World War, their attitude about freedom of information regarding things nuclear would be a little bit different. But in fact, during the incident you just described, the reporting was woefully, what be the right word? Inadequate. Not not. Inadequate,
+Well, you certainly would think, with the history of that Japan has at the end of the Second World War, their attitude about freedom of information regarding things nuclear would be a little bit different. But in fact, during the incident you just described, the reporting was woefully, what be the right word? Inadequate. Not necessar-
 
 [01:02:44] Peter Hadfield:  
-Certainly. Yeah.
-
-[01:02:45] Peter Hadfield:  
-Well, I remember well because I was up all night reporting on it myself, and trying to get information was extremely difficult.
+Inadequate, certainly. Yeah. Well, I remember well because I was up all night reporting on it myself, and trying to get information was extremely difficult.
 
 [01:02:54] Art Bell:  
 And what were they telling you?

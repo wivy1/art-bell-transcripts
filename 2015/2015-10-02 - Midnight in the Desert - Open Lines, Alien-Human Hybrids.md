@@ -2325,13 +2325,19 @@ That's what it felt. It felt as though I was back in time to when I was nine yea
 Were you physically identical?
 
 [01:46:40] Caller 27 (John):  
-I don't know. It felt as though like I regressed into myself back then.
+I don't know. It felt as though like I regressed into myself
+
+[01:46:45] Art Bell:  
+Right.
+
+[01:46:45] Caller 27 (John):  
+Back then.
 
 [01:46:46] Art Bell:  
 Right.
 
 [01:46:48] Caller 27 (John):  
-Right. If that makes sense.
+If that makes sense.
 
 [01:46:49] Art Bell:  
 It does. It does.

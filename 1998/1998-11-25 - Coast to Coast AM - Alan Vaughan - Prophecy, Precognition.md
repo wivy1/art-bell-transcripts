@@ -400,10 +400,10 @@ Yes, sir.
 Yeah. Speaking of product endorsements, you were saying you are a little overweight.
 
 [00:34:53] Art Bell:  
-I am. Yes. Yes. I have a.
+I am. Yes. Yes. I have a belly.
 
 [00:34:55] Caller 6 (Kevin):  
-Have you been taking your Chitoslim product?
+Have you- have you been taking your, your Chitoslim product?
 
 [00:35:00] Art Bell:  
 No, I have not yet. No, I have not yet. What I have done is stopped eating as much.

@@ -567,7 +567,7 @@ Oh, gee, I bet the brokerage houses just would love you.
 Well, yeah. If the trick is, of course, to pick a stock that's going to go the way you want it to, and then predict the correct direction.
 
 [00:54:44] Art Bell:  
-Right. Right?
+Right.
 
 [00:54:45] Paul H. Smith:  
 If you pick a stock that you end up predicting is going down, you can't buy it anyway. So,
@@ -609,7 +609,7 @@ But there's a little more to it, which goes beyond just the remote viewing aspec
 You use absolute standard remote viewing techniques to do it, right?
 
 [00:56:21] Paul H. Smith:  
-Yes.
+Yes. Uh-huh.
 
 [00:56:22] Art Bell:  
 Uh-huh. All right. When we get back, we're at the bottom of the hour now. Anybody can do it, huh? All right. Well, that should be intriguing a few of you out there. Yeah, that's what everybody's always screaming. Come on, if they could really do that, they'd be millionaires. They'd be making a lot of money. Well, they have been making money. Huh? That's interesting. When we come back, we'll find out what it takes for all of you to do what they're doing. We'll be right back.

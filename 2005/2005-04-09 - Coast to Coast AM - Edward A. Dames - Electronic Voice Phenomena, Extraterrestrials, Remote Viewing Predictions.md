@@ -670,7 +670,13 @@ Absolutely.
 Yeah. Well, I would too.
 
 [01:04:28] Art Bell:  
-So that's sort of a hint. In other words, who would the government be interested in having a conversation with?
+So that's sort of a hint. In other words,
+
+[01:04:32] Edward A. Dames:  
+Right.
+
+[01:04:32] Art Bell:  
+Who would the government be interested in having a conversation with?
 
 [01:04:35] Edward A. Dames:  
 Well, I mean, he's not home anymore. So what the heck?

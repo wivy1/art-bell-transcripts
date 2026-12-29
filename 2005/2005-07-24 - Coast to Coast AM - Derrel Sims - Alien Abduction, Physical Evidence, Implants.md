@@ -755,7 +755,7 @@ Oh, I'm sure at least. So you could feel it jam up through your nose, literally 
 Well, that was- that started me many years later on a trek to try to find out if other people had had a similar type procedure.
 
 [00:54:05] Art Bell:  
-Do you have any idea the motivation or intent of the procedure other than utter terror in you? What else was it supposed to do? Did you? Did they?
+Do you have any idea the motivation or intent of the procedure other than utter terror in you? What else was it supposed to do? Did you? Did they ever?
 
 [00:54:16] Derrel Sims:  
 I never. And I don't know ultimately what that was all about, but I do have a little better sense perhaps now because a gentleman just emailed me not a few months ago, and he showed me one of the most remarkable implantations I've ever seen out of the dozens of cases I have.

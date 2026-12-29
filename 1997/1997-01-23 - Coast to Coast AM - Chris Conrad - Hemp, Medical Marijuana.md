@@ -801,7 +801,7 @@ No, that's maybe it is Costa Rica. I have to look at my map here. But he's under
 Well, I don't think though that it's restricted to one political side of the spectrum because look at all the questions surrounding Mena.
 
 [01:23:31] Chris Conrad:  
-Right. No, I absolutely agree with you, Art. Unfortunately, this is not part of an issue here. Both parties are up in neck up to their necks in these special interests and this dirty dealing that's been going around, and there's plenty of blame to go around. Just as I think there's plenty of cred to go around for heroic people who are willing to risk their own liberty in order to help out sick and dying people, like the Medical Buyers Club around the country.
+Right. No, I absolutely agree with you, Art. Unfortunately, it's a nonpartisan issue here. Both parties are up to their necks in these special interests and this dirty dealing that's been going around, and there's plenty of blame to go around. Just as I think there's plenty of cred to go around for heroic people who are willing to risk their own liberty in order to help out sick and dying people, like the Medical Buyers Club around the country.
 
 [01:23:54] Art Bell:  
 All right, east of the Rockies, you're on the air with Chris Conrad. Where are you, please?

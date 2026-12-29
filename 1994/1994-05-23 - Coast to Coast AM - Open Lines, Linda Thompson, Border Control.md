@@ -478,10 +478,16 @@ Okay, keep your eyes open for it. Art, Linda Thompson has she's played a trump c
 No, we don't.
 
 [00:26:41] Caller 7 (Bob):  
-I think so. No,
+I think so. Well, now-
 
 [00:26:42] Art Bell:  
-No, we don't, sir. The tree, no, no, sir. The tree is our Constitution.
+No, no, we don't, sir. The tree-
+
+[00:26:43] Caller 7 (Bob):  
+Well-
+
+[00:26:44] Art Bell:  
+No, no, sir. The tree is our Constitution, and-
 
 [00:26:46] Caller 7 (Bob):  
 I agree. Okay, I'm talking about the government.
@@ -872,7 +878,7 @@ We are about to be enslaved, buddy.
 About to be? Oh, you mean it hasn't happened yet?
 
 [00:42:11] Caller 12:  
-No, they're working on it already.
+No, they're working on it awful hard.
 
 [00:42:13] Art Bell:  
 So you're going to execute people for a deed that has not yet been committed? That's a new kind of justice, far as I can tell.
@@ -3228,7 +3234,13 @@ Oh, now I remember Dave. Yes.
 Yeah, and I really don't necessarily disagree with him.
 
 [02:13:20] Art Bell:  
-Why? Why? Why is Mexico better?
+Why?
+
+[02:13:21] Caller 41 (Sean):  
+Why?
+
+[02:13:21] Art Bell:  
+Why is Mexico better?
 
 [02:13:23] Caller 41 (Sean):  
 Well, Mexico's. I mean, you can live a lot cheaper than you can in the United States. I mean, I'm working really hard for what I have here trying to pay my rent, trying to pay my bills, trying to pay my taxes, and it just doesn't seem like I'm getting anywhere.

@@ -547,7 +547,7 @@ I don't know. Maybe the alleged- the alleged. We all saw the same thing at the s
 Okay, but at this point, with this much phenomenon going on that you're documenting, even getting photographs of, you've got to begin to believe the lady when she says she's getting raped.
 
 [00:58:12] Barry Taff:  
-Yes, we believed that she experienced something. The rape is difficult to document because obviously she wasn't a virgin. We weren't there. We weren't able to take the proper medical test. But what was more impressive were- one night we got a frantic call and the woman says that the poster boards had been torn off the wall, so we come to the house in the middle of the night, and they had indeed all been torn down from the ceiling and the walls, taking the duct tape with it, plus the plaster and the paint, and the room was a shambles. And of course, the woman could have done that, but it's unlikely from what we've seen. It- that didn't-
+Yes, we believed that she experienced something. The rape is difficult to document because obviously she wasn't a virgin. We weren't there. We weren't able to take the proper medical test. But what was more impressive were- one night we got a frantic call and the woman says that the poster boards had been torn off the wall, so we come to the house in the middle of the night, and they had indeed all been torn down from the ceiling and the walls, taking the duct tape with it, plus the plaster and the paint, and the room was a shambles. And of course, the woman could have done that, but it's unlikely from what we've seen. It- that didn't occur.
 
 [00:58:46] Art Bell:  
 These were the ones that you had put up?

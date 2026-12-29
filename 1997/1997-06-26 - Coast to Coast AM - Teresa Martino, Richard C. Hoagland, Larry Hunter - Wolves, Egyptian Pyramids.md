@@ -833,7 +833,13 @@ High. Now this may seem pretty wild, but I'll try it out on you. I am convinced 
 Mm-hmm.
 
 [00:52:21] Art Bell:  
-Telepathically, I guess it's telepathic. I don't know what else to call it or what other word that people would understand. But I can put my head down near this cat and doing nothing else, holding it, which I can now finally do. It hears me. I don't say anything, but it hears me and it begins purring. Yeah. It knows. It there's some sort of communication that's occurring between the two of us, and it knows. Do you feel that kind of communication is possible?
+Telepathically, I guess it's telepathic. I don't know what else to call it or what other word that people would understand. But I can put my head down near this cat and doing nothing else, holding it, which I can now finally do. It hears me. I don't say anything, but it hears me and it begins purring.
+
+[00:52:45] Teresa Martino:  
+Yeah.
+
+[00:52:45] Art Bell:  
+It knows. It- there's some sort of communication that's occurring between the two of us, and it knows. Do you feel that kind of communication is possible?
 
 [00:52:57] Teresa Martino:  
 Yeah, I do. And I again, I'm like you. I'm not sure if it's actually telepathy. In the horse work with horses that I've done, the old masters didn't talk about it as telepathy, but it's to me, it is something that comes not necessarily body language, but it comes from your body. I trust my body, trust my gut, so to speak.
@@ -932,7 +938,13 @@ All right. What is your background, Teresa?
 I'm half Italian. My dad was first generation Italian in this country, and my mother is mixed blood, Scotch Irish, Osage Indian.
 
 [00:57:20] Art Bell:  
-Wow, that's some background. Interesting. What took you to an island off Washington?
+Wow, that's some background.
+
+[00:57:22] Teresa Martino:  
+Interesting.
+
+[00:57:23] Art Bell:  
+What took you to an island off Washington?
 
 [00:57:28] Teresa Martino:  
 I don't know. It was again, it was this weird synchronicity. I was down in Northern California schooling horses. That's what I do for a living, and I was kind of burned out on the big business aspect of the horse world. I wanted to do it more as an art.
@@ -1925,7 +1937,25 @@ On this latest trip.
 All right. So the U.S. intervened. Hawass was put back in place, and the practice continued of allowing organizations and people to come in and do research, and then suddenly they were booted out, and Hawass would then proceed with the investigation on his own.
 
 [02:02:35] Larry Hunter:  
-But what you're missing is is that Hawass is known about these things for years before his attempts to get Gantenbrink in there to put ventilation for the pyramid was, in my opinion, a front because he installed a very looks like cheap fan and built a very multi-million dollar robot. And what was the objective? If it was to keep the pyramid cooler. Today, when you go in there, that fan seems to have blocked all airflow. So hot that when you're in there, it's almost like a sauna. Sweat profusely, and it gets about 100 degrees. It gets all over the video cameras, and you have to take them away from your face because the video is sensitive to water. Right. And I personally have experienced the high increase in the temperatures in that pyramid so much so that when you come out, you're soaking wet.
+But what you're missing is is that Hawass is known about these things for years before his attempts to get Gantenbrink in there to put ventilation for the pyramid was, in my opinion, a front because he installed a very looks like cheap fan and built a very multi-million dollar robot. And what was the objective? If it was to keep the pyramid cooler. Today, when you go in there, that fan seems to have blocked all airflow. So hot that when you're in there, it's almost like a sauna.
+
+[02:03:08] Art Bell:  
+Mm.
+
+[02:03:08] Larry Hunter:  
+Sweat profusely, and it gets-
+
+[02:03:10] Richard C. Hoagland:  
+It's about 100 degrees.
+
+[02:03:12] Larry Hunter:  
+It gets all over the video cameras, and you have to take them away from your face because the video is sensitive to water.
+
+[02:03:17] Art Bell:  
+Right.
+
+[02:03:18] Larry Hunter:  
+And I personally have experienced the high, high increase in the temperatures in that pyramid so much so that when you come out, you're soaking wet.
 
 [02:03:27] Richard C. Hoagland:  
 When we were trying to think of someone who could be a representative of Enterprise, this very broad investigation into connections between Egypt, Mars, NASA, and now ultimately Phoenix, Larry came to mind because of his unique background. So I think what we need to do is to have Larry tell you what he's been doing in general terms for about 18 years, and what other information he has developed separately regarding what is in the pyramid that Hawass could have known about and had been trying to use other mechanisms to get to, other than those that were known by other people in Egypt.
@@ -2345,7 +2375,13 @@ You're cramming 10 days of-
 I understand that, but we have 10 minutes.
 
 [02:33:03] Larry Hunter:  
-10 minutes. All right. This morning, before I left Egypt, or the evening before, I had already been to the police, and I had already informed them of this. I had tried to get to Doctor Ali Hassan and have meetings with him, but he was not available. Not available after repeated calls. I informed his secretary that I would go to the newspapers in Egypt and give them the evidence, and I would let them go to him and ask the question. Right. So then, I also at that time, before I went to the newspapers, I informed the general that I was going to go to the newspapers. He said, "Don't do that yet." But when I couldn't get to Doctor Ali Hassan, who also left very shortly thereafter, Egypt, not available to be gotten, so that I could get permission from him to be the meditation group, of which is is sort of the business at a tune of somewhere in a thousand and above for his signature to do that. That was my second option to get the ladder up. Right. He wasn't available, so I turned all this evidence over to the police and to the newspapers, and knowing that I was leaving, I went to the general as the last person and informed him that his investigation should go pretty quick because if he doesn't.
+10 minutes. All right. This morning, before I left Egypt, or the evening before, I had already been to the police, and I had already informed them of this. I had tried to get to Doctor Ali Hassan and have meetings with him, but he was not available. Not available after repeated calls. I informed his secretary that I would go to the newspapers in Egypt and give them the evidence, and I would let them go to him and ask the question.
+
+[02:33:29] Art Bell:  
+Right.
+
+[02:33:29] Larry Hunter:  
+So then, I also at that time, before I went to the newspapers, I informed the general that I was going to go to the newspapers. He said, "Don't do that yet." But when I couldn't get to Doctor Ali Hassan, who also left very shortly thereafter, Egypt, not available to be gotten, so that I could get permission from him to be the meditation group, of which is is sort of the business at a tune of somewhere in a thousand and above for his signature to do that. That was my second option to get the ladder up. Right. He wasn't available, so I turned all this evidence over to the police and to the newspapers, and knowing that I was leaving, I went to the general as the last person and informed him that his investigation should go pretty quick because if he doesn't.
 
 [02:34:14] Art Bell:  
 What general?

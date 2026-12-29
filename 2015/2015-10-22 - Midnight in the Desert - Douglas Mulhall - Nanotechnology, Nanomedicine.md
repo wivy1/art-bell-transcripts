@@ -38,7 +38,13 @@ Yes, I have.
 How does it strike you? And no, here's it. Well, no. How does it strike you first?
 
 [00:12:58] Douglas Mulhall:  
-I think your observation that we're not ready is the most important one. The reactions from individuals. Of course, there's the natural skepticism, but there's a difference between skepticism and denial.
+I think your observation that we're not ready is the most important one.
+
+[00:13:10] Art Bell:  
+Yeah.
+
+[00:13:11] Douglas Mulhall:  
+The reactions from individuals. Of course, there's the natural skepticism, but there's a difference between skepticism and denial.
 
 [00:13:24] Art Bell:  
 Well said.

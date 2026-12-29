@@ -596,10 +596,10 @@ Is it possible to actually tell, for example, blows that were given after death 
 Yes, sometimes you can absolutely because just think of the analogy of wood, like a fresh branch. When it is broken, it'll tend to bend first and then break.
 
 [00:53:28] Art Bell:  
-Right.
+Right. Right.
 
 [00:53:29] Janis Amatuzio:  
-Right. And that will be just like fresh bone, which is still wet and alive. And the postmortem fractures will tend to just crack like dry, brittle wood. So there are many times, not always, but many times, where we can differentiate premortem and perimortem fractures. And by perimortem, I mean just right before death or right after death from fractures that have occurred weeks, months, years after, sometimes we have skeletonized remains in the woods. A hunter might discover them, might step on them, and there will be a break. And sometimes we can see that, and it really is different than the injuries that might have occurred, are in and around the time of death. It is fascinating stuff.
+And that will be just like fresh bone, which is still wet and alive. And the postmortem fractures will tend to just crack like dry, brittle wood. So there are many times, not always, but many times, where we can differentiate premortem and perimortem fractures. And by perimortem, I mean just right before death or right after death from fractures that have occurred weeks, months, years after, sometimes we have skeletonized remains in the woods. A hunter might discover them, might step on them, and there will be a break. And sometimes we can see that, and it really is different than the injuries that might have occurred, are in and around the time of death. It is fascinating stuff.
 
 [00:54:20] Art Bell:  
 How many of the death investigations that you do, percentage wise, are interesting? As in, you're really trying to figure out something that's complicated. In other words, it might be a murder. It might be a natural death, and it's on your head to figure out which.
@@ -1081,7 +1081,13 @@ Well, I've heard from many physicians, Doctor. I'm sorry to interrupt. That ther
 That would not surprise me at all, and I can tell you, my father, while he was still feeling good, expressed those same concerns to me. He said, "You know, Janis, I think in medicine these days sometimes we take better care of our animals than we do our people." And he was referring to the fact that sometimes we, you know, put our animals down when they're suffering. And I looked at him and I said, "I know, Dad. I agree." But you know, you're really in a dilemma because you know how does a physician handle this? And the only choice the physicians have right now is to obey the law. And so the only thing we can do is to change the laws. But -
 
 [02:05:08] Art Bell:  
-But you've got some tough calls to make, Doctor. In other words, if you, my God, if you do an autopsy and you find a level of morphine that technically is lethal. And you find I don't know.
+But you've got some tough calls to make, Doctor.
+
+[02:05:11] Janis Amatuzio:  
+Oh, yes.
+
+[02:05:11] Art Bell:  
+In other words, if you, my God, if you do an autopsy and you find a level of morphine that technically is lethal. And you find I don't know.
 
 [02:05:26] Janis Amatuzio:  
 Oh, let me give you an example.

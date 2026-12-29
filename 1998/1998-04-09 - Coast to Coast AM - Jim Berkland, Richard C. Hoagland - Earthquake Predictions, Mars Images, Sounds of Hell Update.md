@@ -205,10 +205,16 @@ Are you? He's still growing, is he?
 [00:16:28] Jim Berkland:  
 Well, I hope that this is about it because he takes me for walks and I hardly control him.
 
-[00:16:37] Art Bell:  
-I bet, yeah. So this, Doctor Malin.
+[00:16:33] Art Bell:  
+I bet, yeah.
 
-[00:16:40] Jim Berkland:  
+[00:16:35] Jim Berkland:  
+So this-
+
+[00:16:40] Art Bell:  
+Doctor Malin.
+
+[00:16:41] Jim Berkland:  
 Yes, and what did I? Oh, I looked in the dictionary under to malinger. Malinger.
 
 [00:16:48] Art Bell:  

@@ -267,7 +267,7 @@ Well, what about the sun? It gets more garbage thrown into it in this part of th
 What do you mean by garbage?
 
 [00:49:24] Caller 1:  
-Well, it gets stuff that falls in there. You fuel, and it is.
+Well, it gets stuff that falls in there. You know, fuel. And it is true.
 
 [00:49:33] Art Bell:  
 Well, it's a constant nuclear fusion type reaction, so it doesn't really need a lot of fuel.

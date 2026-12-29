@@ -920,7 +920,13 @@ On the phone, you're on the air with Professor Mallett. Hello.
 Good evening, Art. Hi, Professor Ron. The given would have to be: let's assume that the physics, and I have two questions, but that the physics here on Earth, as we experience it, is the same anywhere in the universe. So put that aside. That's a given. Could this technology that you have discovered be used for two ways? Could it be used to transport an object? And if so, how big? Back through time into the future, as big as a city, as small as a person. That's the first part of the question.
 
 [01:53:11] Art Bell:  
-Okay, hold on, hold on. Let's get an answer.
+Okay, hold on, hold on.
+
+[01:53:12] Caller 4:  
+Okay.
+
+[01:53:12] Art Bell:  
+Let's get an answer.
 
 [01:53:14] Ronald L. Mallett:  
 Right. No, it would. I mean, at least what I'm doing, it would be information. You couldn't send, you know, because these things depend on energy. You know, you have you're sending the larger the thing is, the more energy you're going to need. So, no, it would actually be you know something as small as a neutron, nothing larger than that in the technology that I'm developing.

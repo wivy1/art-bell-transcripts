@@ -504,10 +504,10 @@ I think it's a very cunning, interesting approach, Richard. And if you can get p
 [00:31:19] Richard C. Hoagland:  
 Well, the key is to get them all over the world, and the web gives us that because you see, if we're right, if Bruce was right, there should be latitude dependence.
 
-Grass grown at 19.5. Are you listening, you guys in Hawaii? Should grow differently over a rotating system than grass grown in New York. It's 40.868,
+Grass grown at 19.5. Are you listening, you guys in Hawaii? Should grow differently over a rotating system than grass grown in New York at 40.868, etc., etc.
 
-[00:31:38] Art Bell:  
-Etc. In what way? In other words, how should the people in Hawaii see the grass differently? How should if they were about to look? And many of them will, as we speak. What will they see or notice?
+[00:31:39] Art Bell:  
+In what way? In other words, how should the people in Hawaii see the grass differently? How should if they were about to look? And many of them will, as we speak. What will they see or notice?
 
 [00:31:50] Richard C. Hoagland:  
 Well, I'm not sure. I mean, I'm. This is going to be a learning experience for all of us because some of this we can predict, and some of it is going to be literally the most extraordinary science because it's going to be stepping into the unknown. That's why we're calling this enterprise art. It is the heart and soul of what my dear friend Gene Roddenberry had in mind, and we're going to take everybody with us.

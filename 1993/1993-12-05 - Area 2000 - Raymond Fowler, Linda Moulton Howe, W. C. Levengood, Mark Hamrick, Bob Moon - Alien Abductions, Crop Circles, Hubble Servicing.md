@@ -636,9 +636,15 @@ I talked to another person who wasn't really supposed to tell me this stuff, but
 Now wait a minute. You mean after Project Blue Book, the government's interest actually did not wane?
 
 [01:13:24] Raymond Fowler:  
-Ah well, this is back in the '50s. Alright,
+Ah well, this is back in the '50s.
 
-In fact, 146, revision E, specifically states that the Aerospace Defense Command is responsible for collecting information on unidentified flying objects from both civilian and military sources, regardless of Project Blue Book.
+[01:13:27] Art Bell:  
+All right. I see. Okay.
+
+[01:13:28] Raymond Fowler:  
+Back in the '50s.
+
+In fact, JANAP 146, revision E, specifically states that the Aerospace Defense Command is responsible for collecting information on unidentified flying objects from both civilian and military sources, regardless of Project Blue Book.
 
 Project Blue Book, since 1953, was probably just a public information group that that was used to. Well, they did send some of the better reports onward somewhere, but basically it was just a three-person group at the Pentagon. That Well, not the Pentagon at Wright-Patterson Air Force Base, and a public information officer at the Pentagon that essentially tried to assuage public panic or interest in the subject by explaining them away as natural phenomena or manmade objects or hoaxes and so forth.
 
@@ -675,10 +681,10 @@ Gone.
 They change frequency again. It's there. That's documented. In fact, at one time he even got out in the local newspaper that it happened before you know it got to where it was supposed to go, and then quelled.
 
 [01:17:19] Art Bell:  
-Well, I'm not, I'm surely not an expert on stealth technology, but that capability is different, I think, is it not, Ray, than the normal stealth technology we have, which
+Well, I'm not, I'm surely not an expert on stealth technology, but that capability is different, I think, is it not, Ray, than the normal stealth technology we have, which would-
 
 [01:17:29] Raymond Fowler:  
-Now that that is. But you know, the fellow I was talking today, Barry Greenwood, I don't know if you ever talked to him before. He's probably got one of the largest civilian libraries of on government documents and everything to do with UFOs.
+No, that is. But you know, the fellow I was talking today, Barry Greenwood, I don't know if you ever talked to him before. He's probably got one of the largest civilian libraries of on government documents and everything to do with UFOs.
 
 We were talking about stealth today, and he was saying that he had documents that go way back, oh, I think into the '60s, where the Air Force was trying to, who came up with the conclusion that a disc-shaped object would have very little visibility on radar, and that's when they were starting a joint project with Canada to build a disc-shaped object, the Avro company. And the problem was it was very unstable, and there was really no room to have a lot of fuel. I mean, you have airplanes, you've got these wings that fuel, and then you have the fuel tanks and so forth. But you have this disc-shaped thing, and it was very unstable. It only got a few feet off the ground. I've seen, in fact, I've actually seen movies of it tested.
 
@@ -686,7 +692,13 @@ We were talking about stealth today, and he was saying that he had documents tha
 So a disc to be stable would require the kind of technology we've heard about that's very different than that which we have to propel one in normal aerodynamic flight.
 
 [01:18:46] Raymond Fowler:  
-My opinion is the flying disc, so-called, the flying saucers don't fly. They are the equivalent of what we would call a diving bell. What you have is it's something.
+My opinion is the flying disc, so-called, the flying saucers don't fly. They are the equivalent of what we would call a diving bell.
+
+[01:18:55] Art Bell:  
+Hmm.
+
+[01:18:56] Raymond Fowler:  
+What you have is, it's something-
 
 Usually you don't have an object that comes down and goes from point A to B. You do some point some sometimes, but most of these sightings you have, they come down, they go around a very, very local area, and it like something pulls them up on a kind of a rubber band. You know, it's almost like and they come down in a falling leaf motion, almost like they didn't have any weight or mass, and then they just sucked right up. It's almost like They aren't aerodynamic. They just lower them down to do their thing and then take it up again.
 
@@ -840,8 +852,12 @@ In fact, he when he was in the Air Force back in '51 for two days, he was the le
 Sure, another aspect of this, Ray, would be something that's not talked about a lot. That is, we have a gigantic series of KH satellites and Landsats and other satellites that are capable of looking down on Earth. And one would imagine that if there were things flying about, there would have been significant evidence gathered from that.
 
 [01:33:23] Raymond Fowler:  
-Sure, I'm sure that there are. I'm also. I talked to an Air Force Colonel, for example, that was working with the U.S. recently. I was at the C.E.D. He recently just got and he is the commander of one of the optical tracts. Huge telescopes, and would be tracking things in orbit, things that are known and things that are unknown, and giving the azimuth, elevation, right ascension, declination, whatever they use to what was Northrop's announcement. Yes, Defense Command announced space bomb. Right.
+Sure, I'm sure that there are. I'm also. I talked to an Air Force Colonel, for example, that was working with the U.S. recently. I was at the C.E.D. He recently just got and he is the commander of one of the optical tracts. Huge telescopes, and would be tracking things in orbit, things that are known and things that are unknown, and giving the azimuth, elevation, right ascension, declination, whatever they use to what was Nor- the North American Air Defense Command there, now SpaceCom.
 
+[01:34:02] Art Bell:  
+Right.
+
+[01:34:03] Raymond Fowler:  
 He claimed that there were things coming into orbit and out of orbit, and they asked him started asking questions about this. He was just told to mind his own business. There was a blue ribbon panel looking into this, and that his job was just to send the data in.
 
 [01:34:20] Art Bell:  
@@ -932,10 +948,10 @@ I think the same thing with medical doctors for years ignored the near-death exp
 Just as doctors ignore alternative treatments that many times are very effective.
 
 [01:42:11] Raymond Fowler:  
-Oh, but now you have medical doctors writing books on NDEs
+Oh, but now you have medical doctors writing books on NDEs, and-
 
 [01:42:15] Art Bell:  
-And exactly.
+Exactly.
 
 [01:42:15] Raymond Fowler:  
 You know, it's got out of the grassroots interest and into the medical, you know, profession. I think the same thing is happening with the abduction experiences. It's getting into the area of health professionals and well, look at Dr. Mack at Harvard University. Who would have ever thought that the professor of psychiatry at Harvard University would become an abduction researcher?

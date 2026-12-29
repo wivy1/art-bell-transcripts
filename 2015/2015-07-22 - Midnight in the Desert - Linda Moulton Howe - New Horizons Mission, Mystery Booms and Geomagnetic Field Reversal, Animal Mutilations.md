@@ -657,10 +657,10 @@ Just fine. Go ahead.
 Okay. Good. This is Charlie in Thailand. Okay. I'm calling in just to say that the realized Buddhist masters for over 1,000 years have known, not guessed, but known, 99% of what is being discussed on this show and other places. And secondly, the other comment I wanted to make is, I don't care if Pluto is a planet or not. It does not have its own solar system. It has its own moons. But who cares? Let's call it, you know, an X if we want.
 
 [02:19:12] Art Bell:  
-I guess. Not the X planet.
+I guess.
 
-[02:19:12] Caller 4 (Charlie):  
-Okay, that's it.
+[02:19:13] Caller 4 (Charlie):  
+Not the X planet. Okay, that's it.
 
 [02:19:15] Art Bell:  
 Okay, thank you. I guess a rock is a rock is a rock. But there are some people who are very emotional about this, and they want Pluto to have its planetary status back.
@@ -713,7 +713,7 @@ Oh yeah.
 [02:22:22] Caller 6:  
 We hear them here. It shakes the entire house.
 
-[02:22:25] Art Bell:  
+[02:22:27] Linda Moulton Howe:  
 Where are you physically?
 
 [02:22:29] Caller 6:  

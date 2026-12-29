@@ -1143,7 +1143,7 @@ Who gets vaccinated? Researchers, farmers, military,
 Politicians.
 
 [01:45:18] Candice DeLong:  
-Now they do, yeah. So, and I think, in many ways, this case is the anthrax case is very much like the Unabomber case.
+Now they do, yeah. So, and I think, in many ways, this case is the anthrax case is very much like the Unabom case.
 
 [01:45:29] Art Bell:  
 Well, all right, yeah, okay. Let me stop you. Are do you not believe in the coincidence of the 9/11 occurrences and the anthrax attacks? Is that too much coincidence?
@@ -1743,7 +1743,13 @@ Yeah. Plus, Iraq is Saddam Hussein is an easy target for Americans to, you know,
 Perhaps a necessary target, actually.
 
 [02:38:02] Candice DeLong:  
-Well, how about this, Art? 15 of the 19 suicide pilots were Saudis. Do you have any doubt that if 15 of the 19 suicide pilots were Iraqi. That there'd be a Starbucks on every corner in Baghdad right now.
+Well, how about this, Art? 15 of the 19 suicide pilots
+
+[02:38:08] Art Bell:  
+Yes.
+
+[02:38:09] Candice DeLong:  
+Were Saudis. Do you have any doubt that if 15 of the 19 suicide pilots were Iraqi. That there'd be a Starbucks on every corner in Baghdad right now.
 
 [02:38:19] Art Bell:  
 That's a good point.

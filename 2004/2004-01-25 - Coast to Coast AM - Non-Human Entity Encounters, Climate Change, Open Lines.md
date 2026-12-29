@@ -208,7 +208,7 @@ Yeah, and it was a much, much larger group this time. It was like standing in th
 So now, what did you do?
 
 [00:32:40] Caller 2:  
-Well, we just sat there. Yeah.
+Oh, well, we just sat there. We, uh...
 
 [00:32:43] Art Bell:  
 And at no time did you shoot at the shadow people?
@@ -2522,7 +2522,13 @@ But have they swapped places?
 Well, you know, I mean, something happened to Mars. I can give you that. I mean, you've been millions of years ago. Yes, Mars had an atmosphere and water and all the rest of that sort of thing. We now know. So something very, very drastic occurred on Mars. I mean, even more drastic than we're contemplating might occur in this article, bad as it is. We're talking about an entire planetary atmosphere being stripped. The water, if it exists now, only underground. East of the Rockies, you're on the air. Hello.
 
 [02:16:52] Caller 31 (Gloria):  
-Hello, Mr. Bell.
+Hello.
+
+[02:16:53] Art Bell:  
+Hi.
+
+[02:16:53] Caller 31 (Gloria):  
+Mr. Bell?
 
 [02:16:53] Art Bell:  
 Yes.
@@ -2570,7 +2576,13 @@ If I may say one last thing, please.
 Wasn't that right?
 
 [02:17:43] Caller 31 (Gloria):  
-Yes, you're right. I appreciate it. It says five places in the Bible. Even Christ said that there's going to be a tribulation period, but the sun shall be darkened, and the moon shall not give her light, and the stars that fall from heaven, and the powers of the heavens shall be shaken before the Lord appears, and I think this is dangerous to be tampering with the planets. It's like building a. It says that, by the way, five places in the Bible. Peter said it. It's in the Book of Revelation. It's in the Old Testament. Joel, the prophet, said it, and I believe Isaiah said it too. And I think it's very dangerous to be tampering with the. It's like building a Tower of Babel.
+Yes, you're right.
+
+[02:17:44] Art Bell:  
+Yes.
+
+[02:17:44] Caller 31 (Gloria):  
+I appreciate it. It says five places in the Bible. Even Christ said that there's going to be a tribulation period, but the sun shall be darkened, and the moon shall not give her light, and the stars that fall from heaven, and the powers of the heavens shall be shaken before the Lord appears, and I think this is dangerous to be tampering with the planets. It's like building a. It says that, by the way, five places in the Bible. Peter said it. It's in the Book of Revelation. It's in the Old Testament. Joel, the prophet, said it, and I believe Isaiah said it too. And I think it's very dangerous to be tampering with the. It's like building a Tower of Babel.
 
 [02:18:24] Art Bell:  
 Well, I'm not so sure that we can tamper with it. It may be way beyond our ability to tamper. There are many things we can tamper with, but the dynamics that are driving all of this, I think, are probably beyond us. But what do I know? Maybe they have some secret Tesla technology that will pull our fat out of the fire. I just, I rather doubt that. West of the Rockies, you're on the air. Hello.

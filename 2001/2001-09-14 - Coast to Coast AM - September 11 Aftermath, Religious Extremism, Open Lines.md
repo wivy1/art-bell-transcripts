@@ -1673,19 +1673,25 @@ I'm sure, like everybody else, that's on my job, and all the agencies across the
 Of course, yeah, of course.
 
 [01:49:36] Caller 27 (Robert):  
-Well, when I got down there was nothing to do. The damage was so bad; it was all you had to be. They all they need was iron workers, heavy equipment operators, and the dump truck drivers. The damage. I mean, like you think in a movie, you know, you're going to go down there and you start tossing concrete around, you know, looking for bodies or survivors. Yeah.
+Well, when I got down there was nothing to do. The damage was so bad; it was all you had to be. They all they need was iron workers, heavy equipment operators, and the dump truck drivers. The damage. I mean, like you think in a movie, you know, you're going to go down there and you start tossing concrete around,
 
-[01:50:03] Art Bell:  
-Well, there is some.
+[01:49:59] Art Bell:  
+Yeah.
 
-[01:50:03] Caller 27 (Robert):  
-I mean, there's got to be some of that that's going on.
+[01:49:59] Caller 27 (Robert):  
+You know, looking for bodies
 
-[01:50:06] Art Bell:  
-Some of that is going on. But it's so minute.
+[01:50:00] Art Bell:  
+Yeah.
 
-[01:50:08] Caller 27 (Robert):  
-It's so minute. The twisted metal is incredible.
+[01:50:00] Caller 27 (Robert):  
+Or survivors.
+
+[01:50:01] Art Bell:  
+Yeah. Well, there is some. I mean, there's got to be some of that that's going on. Some of that is going on.
+
+[01:50:07] Caller 27 (Robert):  
+But it's so minute. It's so minute. The twisted metal is incredible.
 
 [01:50:11] Art Bell:  
 I mean, yeah. Well, there I agree with you. I do agree. I've seen it a million times.
@@ -2309,7 +2315,19 @@ Enjoying the broadcast so far. Just wanted to bring something up. I've been watc
 Well, I'll say it again. When you roll these war dice, you never know really where it's going, or who's going to ultimately be involved, or what you're really getting into. It's a big thing to do.
 
 [02:24:44] Caller 37 (Ryan):  
-Right. Right. I understand that. I mean, I firmly support a U.S. action. And the other thing, I don't. A lot of these people that I've been talking to don't realize. They keep saying, "Oh, it's just going to be another, you know, Middle East Persian Gulf thing." But I don't think they realize that we're upon probably one of the largest wars we've seen since World War II, if not larger. Because I've been hearing things different places on the internet, you know, and I've heard some other broadcasters say it about some talks between the Chinese government and the Talibanian government and some of the agreements they've had. And I wonder if the Muslims that did this had the tenacity to do this without having some sort of large backing country.
+Right. Right. I understand that. I mean, I firmly support a U.S.-
+
+[02:24:47] Art Bell:  
+Absolutely.
+
+[02:24:48] Caller 37 (Ryan):  
+U.S. action.
+
+[02:24:48] Art Bell:  
+Yep.
+
+[02:24:48] Caller 37 (Ryan):  
+And the other thing, I don't. A lot of these people that I've been talking to don't realize. They keep saying, "Oh, it's just going to be another, you know, Middle East Persian Gulf thing." But I don't think they realize that we're upon probably one of the largest wars we've seen since World War II, if not larger. Because I've been hearing things different places on the internet, you know, and I've heard some other broadcasters say it about some talks between the Chinese government and the Talibanian government and some of the agreements they've had. And I wonder if the Muslims that did this had the tenacity to do this without having some sort of large backing country.
 
 [02:25:33] Art Bell:  
 No, I don't think anybody really believes that. I think that we all believe there was official involvement, and that's why the president has been saying the kinds of things that he's been saying. Obviously, because they do believe that. You know, a war with these religious extremists has been almost a given for me for years. I've been knowing it was inevitable, only a matter of when.
@@ -2603,7 +2621,13 @@ But there's a lot of false alarms, like with bomb threats to schools, large buil
 Yeah, there's a lot of sadistic Joe blows, but I believe there are terrorists of this particular group still here, still who are going to try something. I think it is not over, and our own government just virtually said that earlier in the day. It is not over. They are still here, and we've got to think about that.
 
 [02:42:02] Caller 41 (Keith):  
-Is that true? There were 90 in one day in New York. A- 90 bomb threats in New York in one day.
+Is that true there were 90 in one day in New York?
+
+[02:42:06] Art Bell:  
+A ninety-
+
+[02:42:07] Caller 41 (Keith):  
+90 bomb threats in New York in one day?
 
 [02:42:10] Art Bell:  
 You know, I'm not aware of that, and I think probably a present policy is not to talk publicly about bomb threats if you can avoid it. Now, obviously, when you have to evacuate the Capitol building and all the senators and the Congress people and so forth are bounced out onto the lawn on their ears, you're not going to hush that one up.

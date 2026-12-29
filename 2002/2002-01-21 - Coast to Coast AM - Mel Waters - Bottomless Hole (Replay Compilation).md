@@ -848,7 +848,7 @@ You've never felt drawn to the hole personally, have you? I mean, in terms of, y
 You mean in terms of some sort of spiritual involvement, or
 
 [00:25:36] Art Bell:  
-No suicide, Mel?
+No, suicide, Mel. Suicide.
 
 [00:25:37] Mel Waters:  
 No, oh no, no. I mean, I keep the lid on it there because it's an attractive nuisance. You don't want local kids there climbing on the wall and falling in.
@@ -3414,7 +3414,7 @@ Over a mile at that point there, and I was still going. You know, was still goin
 Now a number of people said after that first show that after a while the weight on the end of the line would be insignificant with reference to the weight of the line itself.
 
 [02:13:09] Mel Waters:  
-Yes, and in fact, I quite in fact recalled that, and I was curious to about it myself. And the best I could do was, and I wasn't going to bring up all the line I had let down at the point that I- we talked about this.
+Yes, and in fact, I quite, quite in fact recall that, and I was curious too about it myself. And the best I could do was, and I wasn't going to bring up all the line I had let down at the point that I- we talked about this.
 
 [02:13:29] Art Bell:  
 Yeah, you'd be cranking.

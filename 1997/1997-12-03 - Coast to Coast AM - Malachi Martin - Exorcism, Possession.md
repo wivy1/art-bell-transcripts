@@ -673,13 +673,25 @@ That's right. Thank God.
 Well, yep, thank God. But I've got to tell you, I don't ever recall any time that I said that I'd give anything, I'd give my soul, or anything like that. I don't recall a time like that.
 
 [00:39:04] Malachi Martin:  
-I'm sure you didn't.
+No, I'm sure you didn't.
 
 [00:39:06] Art Bell:  
-But since I've had this much success, there have been some times, particularly, I must say, since I heard you describe the perfectly possessed, when I have worried, did I do something mentally? Did I make some pact that I'm not consciously recalling? I worry constantly. It's like,
+But since I've had this much success,
+
+[00:39:11] Malachi Martin:  
+Yes.
+
+[00:39:12] Art Bell:  
+there have been some times, particularly, I must say, since I heard you describe the perfectly possessed,
+
+[00:39:17] Malachi Martin:  
+Yes.
+
+[00:39:18] Art Bell:  
+when I have worried, did I do something mentally? Did I make some pact that I'm not consciously recalling? I worry constantly. It's like,
 
 [00:39:30] Malachi Martin:  
-Let me make a remark about that. Perfect possession is consequent on a very conscious step, consciously taken step. It's not something that's implicit. To contrast, to make a contrast, we now get young people, twenty somethings or thirty somethings in age, and they do come and say, "Look, I made a pact with the devil because I needed this job. I needed to be. I needed this woman. I really wanted to marry her, and I wanted to get this job abroad, and I want to get this loan. And now I can't get rid of it." That's something else. They were simply very stupid and foolish, and generally they can be helped, and it's a thing they regret. Be perfectly possessed through a certain graduation, it's a gradual thing. It's not all. It's not suddenly overnight. The devil doesn't appear in the morning with a scroll and say, "Sign this, and your 50 years of happiness may come to hell with me." The Faustian picture, you know, Aristophanes,
+Yeah. Let me make a remark about that. Perfect possession is consequent on a very conscious step, consciously taken step. It's not something that's implicit. To contrast, to make a contrast, we now get young people, twenty somethings or thirty somethings in age, and they do come and say, "Look, I made a pact with the devil because I needed this job. I needed to be. I needed this woman. I really wanted to marry her, and I wanted to get this job abroad, and I want to get this loan. And now I can't get rid of it." That's something else. They were simply very stupid and foolish, and generally they can be helped, and it's a thing they regret. Be perfectly possessed through a certain graduation, it's a gradual thing. It's not all. It's not suddenly overnight. The devil doesn't appear in the morning with a scroll and say, "Sign this, and your 50 years of happiness may come to hell with me." The Faustian picture, you know, Aristophanes,
 
 [00:40:46] Art Bell:  
 Yeah, Hollywood,
@@ -2617,10 +2629,34 @@ Because the self hypnosis is really relying upon your own inner powers of concen
 I see.
 
 [02:06:27] Malachi Martin:  
-At the moment of prayer,
+At the moment of prayer.
 
 [02:06:29] Art Bell:  
-They are, Father, presently doing studies on the power of prayer, actual scientific studies, and it would appear to be absolutely scientifically verifiable that power that prayer actually works.
+They are,
+
+[02:06:29] Malachi Martin:  
+Two distinct things.
+
+[02:06:31] Art Bell:  
+They are, Father, presently doing studies
+
+[02:06:33] Malachi Martin:  
+Uh-huh.
+
+[02:06:35] Art Bell:  
+on the power of prayer, actual scientific studies,
+
+[02:06:39] Malachi Martin:  
+Mm-hmm.
+
+[02:06:40] Art Bell:  
+and it would appear to be absolutely scientifically verifiable
+
+[02:06:44] Malachi Martin:  
+Mm.
+
+[02:06:44] Art Bell:  
+that the power, that prayer actually works.
 
 [02:06:48] Malachi Martin:  
 Yes, it does. It works. There's no doubt about that. And the question that Paul just gave us is very interesting.
@@ -2773,10 +2809,10 @@ Oh yeah, Arthur was real. It was genuinely gruesome and real, and yeah, it was v
 Do you think that whatever was there is still there?
 
 [02:12:45] Malachi Martin:  
-I've been trying to think it is there because it was never properly cleaned.
+I'd be inclined to think it is there because it was never properly cleansed, as far as I know.
 
-[02:12:53] Art Bell:  
-Well, I'll be doggone if I'd move into that.
+[02:12:54] Art Bell:  
+Well, I'll be doggone if I'd move into that house.
 
 [02:12:59] Malachi Martin:  
 Neither would I. Be doggone too. No, I wouldn't move into a place like that at all.
@@ -3172,7 +3208,13 @@ Yeah, he's murdering their souls, really, their souls, really, making it easy fo
 I don't know. Will he meet the souls of those he dispatched?
 
 [02:22:45] Malachi Martin:  
-God only knows, but one speculates that yes, he will, but in a very warm place. But I mean, he is doing the work of the devil, there's no doubt.
+God only knows, but one speculates that yes, he will, but in a very warm place.
+
+[02:22:54] Art Bell:  
+Mm.
+
+[02:22:55] Malachi Martin:  
+But I mean, he is doing the work of the devil, there's no doubt about that.
 
 [02:23:04] Art Bell:  
 Boy, I hate to imagine that those souls that he dispatched, those suffering souls.

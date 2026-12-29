@@ -598,7 +598,13 @@ This Edgar Cayce organization, the Association for Research and Enlightenment, i
 Yes.
 
 [01:26:21] Graham Hancock:  
-And he said to me, "I'm working with a private guy who is a personal friend of Hawass, and that that Zahi Hawass again. Right. And we are absolutely going to drum this thing to death. Whatever the event we are going to stage, it will be televised live.” And he says that they're looking to raise $10 million from the United States television networks for this so-called live opening of the door. In other words, the Great Pyramid, the last surviving wonder of the ancient world, and perhaps its last and greatest secret, the contents of a hidden chamber, has been sold to the highest bidder. And this monument, the research in this monument has been delayed for three years for reasons of human greed and ego.
+And he said to me, "I'm working with a private guy who is a personal friend of Hawass, and that that Zahi Hawass again.
+
+[01:26:29] Art Bell:  
+Right.
+
+[01:26:29] Graham Hancock:  
+And we are absolutely going to drum this thing to death. Whatever the event we are going to stage, it will be televised live.” And he says that they're looking to raise $10 million from the United States television networks for this so-called live opening of the door. In other words, the Great Pyramid, the last surviving wonder of the ancient world, and perhaps its last and greatest secret, the contents of a hidden chamber, has been sold to the highest bidder. And this monument, the research in this monument has been delayed for three years for reasons of human greed and ego.
 
 [01:27:07] Art Bell:  
 Okay, having said that, Graham, at the same time you called for media coverage.

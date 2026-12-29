@@ -122,7 +122,13 @@ It's literally a phenomena unto itself. It's been going on since July 11, 1991. 
 All right. Now, now let me just say, the eclipse. That means that they were taking photographs of things that might have come from or were near the corona of the sun.
 
 [00:11:40] Lee Elders:  
-Yes. Yes. Absolutely. An amazing thing about this, it was a disc-shaped object that was hovering near the eclipsing sun. There is rotation to it. It seems to be counterclockwise in nature. We know it's metallic of some sort because the sun was bouncing off of it. This was filmed by, as Brit said, 17 people on the ground, and very few of those people filming that day or videotaping that day were even cognizant of the fact they had videotaped it until later on they started looking at their footage because they were out there videotaping the solar eclipse.
+Yes.
+
+[00:11:41] Brit Elders:  
+Yes.
+
+[00:11:41] Lee Elders:  
+Absolutely. An amazing thing about this, it was a disc-shaped object that was hovering near the eclipsing sun. There is rotation to it. It seems to be counterclockwise in nature. We know it's metallic of some sort because the sun was bouncing off of it. This was filmed by, as Brit said, 17 people on the ground, and very few of those people filming that day or videotaping that day were even cognizant of the fact they had videotaped it until later on they started looking at their footage because they were out there videotaping the solar eclipse.
 
 [00:12:21] Art Bell:  
 Huh. Ah, there are several things to be said here. One is that generally the last thing anybody does is look at the sun.
@@ -1256,7 +1262,16 @@ Or nationalistic, Lee?
 Definitely. Definitely.
 
 [01:35:46] Art Bell:  
-And he's right. If there was something beyond, it would tend to meld those differences away. And you've got to wonder if governments, which thrive on nationalism, are scared to death of that. It's a good point. That's a very good point. All right, west of the Rockies. You're on the air with Lee and Brit Elders. Hi, where are you, please?
+And he's right. If there was something beyond, it would tend to meld those differences away. And you've got to wonder if governments, which thrive on nationalism, are scared to death of that. It's a good point.
+
+[01:36:01] Lee Elders:  
+That's a very good point.
+
+[01:36:01] Brit Elders:  
+It is.
+
+[01:36:02] Art Bell:  
+All right, west of the Rockies. You're on the air with Lee and Brit Elders. Hi, where are you, please?
 
 [01:36:09] Caller 6 (Chuck):  
 This is Chuck in Alameda, California.

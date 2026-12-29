@@ -682,7 +682,13 @@ Oh, you've got another piece coming out tomorrow.
 Tomorrow, yes.
 
 [00:34:26] Art Bell:  
-Any hints? Any hints on what it's going to be. What'd you say?
+Any hints?
+
+[00:34:29] David Giammarco:  
+Any hints on?
+
+[00:34:30] Art Bell:  
+What it's going to be. What'd you say?
 
 [00:34:32] David Giammarco:  
 Since I wrote it, yeah, it's more of you know what I started two weeks ago. I mean, it's more discussing the film, the interviews, and you know this sort of this enigma of what's going on behind this film. I mean, how these mixed messages that are coming out here. You know, on the one hand, you have NASA endorsing this film, and then on the other hand, they're saying that they're behind a conspiracy and a cover up.

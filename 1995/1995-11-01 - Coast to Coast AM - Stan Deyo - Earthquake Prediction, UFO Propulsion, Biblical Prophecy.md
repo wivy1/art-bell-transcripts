@@ -364,10 +364,16 @@ Well, what's on your mind here?
 Well, I'm calling because on that one question you had about them tapping the lines of every hundred people.
 
 [00:34:34] Art Bell:  
-1 out of 100.
+1 out of 100. Yeah.
 
 [00:34:35] Caller 5 (Valina):  
-Yeah. Yeah. I think that would be completely wrong myself, because I mean that that's a person's privacy, you know, and so I'm completely against that.
+Yeah.
+
+[00:34:36] Art Bell:  
+Mm-hmm.
+
+[00:34:37] Caller 5 (Valina):  
+I think that would be completely wrong myself, because I mean that that's a person's privacy, you know, and so I'm completely against that.
 
 [00:34:47] Art Bell:  
 Well, they're saying in high crime areas now. A lot of these people are saying, you know, when can you get the cocaine over here or something like that? Now,
@@ -2605,7 +2611,7 @@ Stan, some of what you see in those in that video would appear to be doing exact
 Yeah, I know. If you looked at the whole video before the laser burst and everything else, or the plasma burst that went up, apparently, you see a lot of things flying around in the atmosphere at high speed that you don't normally see. I'm still not sure whether all that traffic was real items or whether it was thermal anomalies, but whatever they were, were traveling very fast and making most erratic movements.
 
 [02:09:53] Art Bell:  
-Exactly the kind of turn you just talked about. One of-
+Exactly the kind of turn you just talked about. One of 'em ma-
 
 [02:09:56] Stan Deyo:  
 Exactly. Look. Look, I understand how all this happens. I mean, I've seen photographs inside the assembly area over in Saudi Arabia, where at Jabal Tawuk, where they did some of this. The Americans did some of this testing, and these crafts are just big flat, flat bar coils wrapped around something like a donut, a square section donut, and they generate a tremendous field by building it up over a period of time. 

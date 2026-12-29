@@ -970,7 +970,13 @@ Because it made more sense. It was more realistic to me that that is very logica
 Somebody's asking, was there a smell?
 
 [01:24:15] Jonathan Reed:  
-Yes, there was. It had a terrible pungent odor that I have decided that it's similar to rotting fruit, the odor of rotting fruit.
+Yes, there was. It had a terrible pungent odor that I have decided that it's similar to rotting fruit.
+
+[01:24:28] Art Bell:  
+Mm.
+
+[01:24:28] Jonathan Reed:  
+The odor of rotting fruit.
 
 [01:24:30] Art Bell:  
 Right.
@@ -1537,7 +1543,19 @@ Okay, we don't have him yet. So
 Okay,
 
 [02:00:29] Art Bell:  
-We've and we've got two other witnesses. So just tell me, Rob. You sort of told me Robert would verify that what he saw all the evidence. Did he? Did Robert see things that we have not seen photographs of or heard?
+We've- and we've got two other witnesses.
+
+[02:00:29] Jonathan Reed:  
+But, but he's-
+
+[02:00:31] Art Bell:  
+So-
+
+[02:00:31] Jonathan Reed:  
+Rob- Robert-
+
+[02:00:31] Art Bell:  
+Just tell me. Just tell me, Rob. You sort of told me Robert would verify that what he saw all the evidence. Did he? Did Robert see things that we have not seen photographs of or heard?
 
 [02:00:44] Jonathan Reed:  
 Yeah, he did.
@@ -1918,7 +1936,13 @@ It's functional.
 And its function is what?
 
 [02:22:48] Jonathan Reed:  
-Well, it's kind of a communication device, and also a type of teleportation device.
+Well, it's kind of a communication device, and also-
+
+[02:22:53] Art Bell:  
+Mm-hmm.
+
+[02:22:54] Jonathan Reed:  
+A type of teleportation device.
 
 [02:22:58] Art Bell:  
 And you have this device now.
@@ -2059,7 +2083,13 @@ Exactly.
 Okay. And you worked with the J. Allen Hynek Group and you worked with MUFON, right?
 
 [02:34:46] Dan McEvoy:  
-Well, yes. And you know this case has put a schism between those folks. You know, there's been so much controversy. You know that they did nothing for me and was just abused and just a not you know the organizations aren't what they used to be.
+Well, yes. And you know this case has put a schism between those folks. You know, there's been so much controversy. You know that they did nothing for me and-
+
+[02:35:09] Art Bell:  
+Right.
+
+[02:35:09] Dan McEvoy:  
+Was just abused and just a not- you know, the organizations aren't what they used to be.
 
 [02:35:17] Art Bell:  
 I understand.

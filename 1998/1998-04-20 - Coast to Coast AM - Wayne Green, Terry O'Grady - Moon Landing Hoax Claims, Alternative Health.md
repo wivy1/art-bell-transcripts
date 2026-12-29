@@ -527,7 +527,7 @@ From the solar flares, according to the scientific estimates, once you get outsi
 Ah, to keep you from getting a fatal dose.
 
 [00:26:49] Wayne Green:  
-Right. Now, the LEM, was made of foam plastic.
+Right. Now, the L-E-M, the LEM, had- was made of foam plastic.
 
 [00:26:59] Art Bell:  
 Now, I have a question. Would this be under a condition of a flare?
@@ -565,8 +565,8 @@ Now, their story was that there was no such flare, and you're saying that's wron
 [00:28:31] Wayne Green:  
 I'm saying that the yeah that there definitely were flares. I believe the number is 26 flares during their various trips.
 
-[00:28:44] Art Bell:  
-Well,
+[00:28:42] Art Bell:  
+Hmm. Well,
 
 [00:28:45] Wayne Green:  
 Because they're they have flares every day.

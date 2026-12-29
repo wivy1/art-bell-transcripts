@@ -790,10 +790,10 @@ You know, who are they going to bomb? You know use them against the Albanians? Y
 You bet.
 
 [01:41:50] Richard C. Hoagland:  
-So you have a concerted effort to probe with the most sophisticated technology, multinationally, and then I have to bring in the work of Bruce Cathie, and
+So you have a concerted effort to probe with the most sophisticated technology, multinationally, and then I have to bring in the work of Bruce Cathie.
 
 [01:42:02] Art Bell:  
-That's where HAARP comes into the picture.
+And that's where HAARP comes into the picture.
 
 [01:42:04] Richard C. Hoagland:  
 HAARP comes in and the French nuclear tests because the way you tweak the spider web of hyperdimensional physics is you pluck the web with nuclear weapons placed at certain strategic latitudes and longitudes. And Bruce Cathie was the first to recognize this, although he thought you could only detonate a nuclear weapon at those latitudes and longitudes. In fact, I think they were using the weapons over the last 30 years to probe this hyperdimensional grid. And again, we're not talking about most of the military-industrial complex. We're talking about a tiny group within that uses resources of nations and corporations and institutions to fulfill their own ends while ostensibly in service to other objectives.

@@ -118,7 +118,7 @@ Don't you worry a little bit when you write about the Mafia? Isn't that a worris
 I think it is if you don't have proper guidance. I was writing about - specifically about a murder story that had occurred, involved a gangster from Newark, New Jersey, which is kind of a hub of mob activity in the United States.
 
 [00:11:20] Art Bell:  
-I live there, Michael. I know-
+I lived there, Michael. I know.
 
 [00:11:22] Michael H. Brown:  
 Branch Brook Park, and at any rate, he had got caught in this murder with several other people or a couple other people, and turned into state witness in order to himself avoid jail, and ended up ratting on over 70 of his former buddies, including a lot of heavy hitters. I mean, they used to call them stone-cold killers in the parlance.
@@ -543,7 +543,13 @@ All right, you investigated. I know you investigated telekinesis, didn't you?
 I did.
 
 [00:52:49] Art Bell:  
-That phenomenon - is it real? I mean, are people able to move things or affect material things with their mind?
+That phenomenon-
+
+[00:52:50] Michael H. Brown:  
+That's right.
+
+[00:52:50] Art Bell:  
+Is it real? I mean, are people able to move things or affect material things with their mind?
 
 [00:52:56] Michael H. Brown:  
 Well, they're certainly - they're certainly able. Yeah, I believe the answer. The short answer is yes, and the long answer, and I won't make it that long, is that I've been in laboratories where they did experiments with what they call random event generators and found out that that people could divert the randomness of these machines against odds of up to, I think it was 10 billion to 1 against chance. These atomic-type machines, or machines run on thermal noise. So there's a lot of evidence for that.
@@ -632,10 +638,10 @@ And we have to remember that this type of hitchhiker phenomenon has been reporte
 When you interview people, how do you judge or try to judge their credibility? I mean, as they tell you a story, did these people seem credible to you? Did they seem kind of off the edge a little bit, religious fanatics, or maybe, you know?
 
 [00:57:42] Michael H. Brown:  
-I'm sure you have listeners who consider me a religious fanatic, and in fact, 10 years ago or 12 years ago, I would have considered myself, looking at myself now, a religious fanatic. So, I can understand certainly where they're coming from. And there are, there certainly are people in any walk of life who go off the edge or who believe everything and anything, and it gets to be sometimes. Well -
+I'm sure you have listeners who consider me a religious fanatic, and in fact, 10 years ago or 12 years ago, I would have considered myself, looking at myself now, a religious fanatic. So, I can understand certainly where they're coming from. And there are, there certainly are people in any walk of life who go off the edge or who believe everything and anything, and it gets to be sometimes the-
 
 [00:58:05] Art Bell:  
-That's right. I'm asking you whether those people were in that category, in your opinion.
+Well, that's all right. I'm asking you whether those people were in that category, in your opinion.
 
 [00:58:11] Michael H. Brown:  
 Those people were the hitchhikers?
@@ -1577,10 +1583,10 @@ Did you did you hear me?
 Yeah, KFON.
 
 [02:25:10] Art Bell:  
-That's right. And
+That's right.
 
 [02:25:10] Caller 14:  
-What—what letter, what number?
+And what—what letter, what number?
 
 [02:25:12] Art Bell:  
 Hold on. Excuse me, I'm having to look through a bunch of stuff here. Let's see, Texas, Texas. Keep talking. Say something.

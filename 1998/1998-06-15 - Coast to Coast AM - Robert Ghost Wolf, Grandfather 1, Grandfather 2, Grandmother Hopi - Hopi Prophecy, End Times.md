@@ -304,8 +304,11 @@ Time for you know the end times here that that was prophesized and through the d
 [00:23:58] Art Bell:  
 Might we ask how old Grandfather One is? His age?
 
-[00:24:07] Grandfather 2:  
-He is seventy-five. 75 years old.
+[00:24:11] Grandfather 1:  
+Seventy-five.
+
+[00:24:13] Grandfather 2:  
+75 years old.
 
 [00:24:15] Art Bell:  
 75 years old. And how old are the prophecies that we are talking about now?

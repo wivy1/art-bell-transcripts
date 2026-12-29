@@ -314,13 +314,19 @@ Right. And the key is what we're seeing when we talk about global warming and th
 No, there are some people who believe, some scientists who believe that not only is it increasing now exponentially, but that somewhere down the line, maybe not too far away, there's some kind of trigger and there's some kind of threshold, and when we pass it, you know, we'll be headed toward the atmosphere of Venus. Is it possible there's some kind of trigger like that out there?
 
 [00:30:21] Noam Mohr:  
-Well, there's all sorts of tipping points that they don't necessarily need to lead to something as extreme as the atmosphere of Venus. But take the Arctic ice cap, which is disappearing.
+Well, there's all sorts of tipping points that they don't necessarily need to lead to something as extreme as the atmosphere of Venus. But take the Arctic ice cap,
+
+[00:30:32] Art Bell:  
+Yes.
+
+[00:30:33] Noam Mohr:  
+Which is disappearing.
 
 [00:30:34] Art Bell:  
 Yes.
 
 [00:30:35] Noam Mohr:  
-Yes. When temperatures rise, of course, the ice melts, and then if temperatures lower, then ice will freeze again. But at some point, enough of the ice melts that all that white area is no longer reflecting sunlight, and the dark area of the water without the ice absorbs sunlight and makes it warmer. And at that point, it kind of is a runaway process. It just gets warmer, and the ice melts, absorbing more sunlight until it's all gone.
+When temperatures rise, of course, the ice melts, and then if temperatures lower, then ice will freeze again. But at some point, enough of the ice melts that all that white area is no longer reflecting sunlight, and the dark area of the water without the ice absorbs sunlight and makes it warmer. And at that point, it kind of is a runaway process. It just gets warmer, and the ice melts, absorbing more sunlight until it's all gone.
 
 [00:30:59] Art Bell:  
 The warmer it gets, the warmer it gets.

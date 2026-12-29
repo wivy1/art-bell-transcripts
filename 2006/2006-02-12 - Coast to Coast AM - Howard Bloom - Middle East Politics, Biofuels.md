@@ -198,7 +198,13 @@ Okay, so some sort of infection.
 Yeah.
 
 [00:24:52] Art Bell:  
-Yeah. Well, then after you use something as strong as that, of course you've got to replace the cultures.
+Okay.
+
+[00:24:52] Caller 3 (Joe):  
+Yeah, you got-
+
+[00:24:52] Art Bell:  
+Well, then after you use something as strong as that, of course you've got to replace the cultures.
 
 [00:24:57] Caller 3 (Joe):  
 That's true. Plus, I also found out that most of these pharmaceutical antibiotics also contain these mycotoxins.

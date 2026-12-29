@@ -1131,10 +1131,10 @@ What do you mean?
 They don't want to get a big head, and they're afraid that publicity will make them feel vain and proud about their way of life.
 
 [01:43:48] Art Bell:  
-Oh.
+Oh. Oh.
 
-[01:43:50] Eric Brende:  
-Oh. So I never even tell them when anything I've written anything about them. They don't know about this book. I haven't told them about this book because they wouldn't want to know.
+[01:43:51] Eric Brende:  
+So I never even tell them when anything- I've written anything about them. They don't know about this book. I haven't told them about this book because they wouldn't want to know.
 
 [01:43:58] Art Bell:  
 And they sure as hell won't be hearing it on the radio. So no problem there, but I suppose somebody might tell them. I mean, word might make it back that my God, Eric's gone forth and he's written about us.

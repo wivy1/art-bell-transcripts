@@ -94,10 +94,22 @@ Yes,
 I can remember. Well, I was told by some naval military guys about 15 years ago that, and they were talking in terms of years before then that the Americans had a very sophisticated line-of-sight radar, which could actually determine the types of engines from the fan blades of Russian Bear bombers.
 
 [00:21:11] Art Bell:  
-Wow, that is a wow. They get that kind of. I'm curious, Timothy, on radar, how would that be represented, or would it be interpreted by a computer?
+Wow. Wow, that is a wow.
+
+[00:21:14] Timothy Good:  
+Yeah.
+
+[00:21:14] Art Bell:  
+They get that kind of- I'm curious, Timothy, on radar, how would that be represented, or would it be interpreted by a computer?
 
 [00:21:25] Timothy Good:  
-Well, I wouldn't. I wouldn't know. I don't have the technical expertise to answer that one, Art. But that's amazing. Certainly, the radar is extremely sophisticated and getting increasingly sophisticated, if not completely perfected by now.
+Well, I wouldn't. I wouldn't know. I don't have the technical expertise to answer that one, Art. But-
+
+[00:21:31] Art Bell:  
+That's amazing.
+
+[00:21:31] Timothy Good:  
+Certainly, certainly, the radar is extremely sophisticated and getting increasingly sophisticated, if not completely perfected by now.
 
 [00:21:43] Art Bell:  
 Oh, I can only imagine what the top level, you know, military stuff is able to do. They're always way, way ahead of the rest of us. That's amazing. That's really amazing.

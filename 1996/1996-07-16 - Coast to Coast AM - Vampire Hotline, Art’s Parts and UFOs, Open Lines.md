@@ -280,16 +280,22 @@ Around five megahertz. It's up above five megahertz.
 Just up above, huh? And they read numbers.
 
 [00:38:49] Caller 5 (Scott):  
-Yeah. All they do is cinco, cinco,
+Yeah. All they do is cinco, cinco, dos,
 
 [00:38:51] Art Bell:  
-Dos,
+Uh-huh.
 
 [00:38:52] Caller 5 (Scott):  
 Tres,
 
-[00:38:52] Art Bell:  
-Cuatro. Yes. Ah, it's all yes, it's all code. Usually meaning something like meet you at Mina at four. No, I don't know what they are. I have no idea.
+[00:38:53] Art Bell:  
+Yes.
+
+[00:38:53] Caller 5 (Scott):  
+Cuatro.
+
+[00:38:54] Art Bell:  
+Yes. Ah, it's all-yes, it's all code. Usually meaning something like meet you at Mina at four. No, I don't know what they are. I have no idea.
 
 [00:39:05] Caller 5 (Scott):  
 I was just tuning around and I heard them in there, and I wonder if Art would know what the heck these things are.
@@ -3967,10 +3973,22 @@ Okay.
 Anything else, sir?
 
 [03:17:04] Caller 50 (Dave Pinhead):  
-Well, that's about it. I just thought you'd kind of stop doing
+Well, that's about it. I just thought you'd kind of stop doing that, maybe.
 
-[03:17:06] Art Bell:  
-That, maybe. Oh yes, I admit it. It's a joke, sir. Okay. Got to go. Okay, thanks. West of the Rockies, you're on the air alone.
+[03:17:08] Art Bell:  
+Oh yes, I admit it. It's a joke, sir.
+
+[03:17:12] Caller 50 (Dave Pinhead):  
+Okay, Art.
+
+[03:17:12] Art Bell:  
+Got to go.
+
+[03:17:13] Caller 50 (Dave Pinhead):  
+Okay, thanks.
+
+[03:17:16] Art Bell:  
+West of the Rockies, you're on the air. Hello.
 
 [03:17:17] Caller 51 (Phil):  
 You know, Phil in Downey, California.

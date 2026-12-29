@@ -812,16 +812,16 @@ Yes.
 And you can almost imagine what I bought him from Crane Company. Yeah, I got one, and one for myself too. So.
 
 [01:31:16] Art Bell:  
-Oh, you did,
+Oh, you did, huh?
 
 [01:31:17] Caller 1 (Richard):  
-Huh? He'll have a radio with that that he'll be able to use without batteries.
+He'll have a radio that he'll be able to use without batteries.
 
 [01:31:21] Art Bell:  
-Oh, you got. Oh. Oh. Yeah.
+Oh, you got - oh! Oh! Okay.
 
-[01:31:24] Caller 1 (Richard):  
-The crank. Yeah.
+[01:31:23] Caller 1 (Richard):  
+Yeah, the crank. Yeah.
 
 [01:31:25] Art Bell:  
 Yes, of course.

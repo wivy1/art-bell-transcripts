@@ -237,7 +237,13 @@ Something external, though.
 "Something external." And she stopped, and Art, She looked at me and she said, "You got me." So this woman-
 
 [00:24:40] Art Bell:  
-So then Madalyn Murray O'Hair was not an atheist.
+So-
+
+[00:24:41] James Napier:  
+Who-
+
+[00:24:42] Art Bell:  
+Then, then, then Madalyn Murray O'Hair was not an atheist.
 
 [00:24:48] James Napier:  
 I think she was an atheist, as a totally committed atheist, as far as traditional-

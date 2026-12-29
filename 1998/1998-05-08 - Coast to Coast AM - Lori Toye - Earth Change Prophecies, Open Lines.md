@@ -491,13 +491,19 @@ It matches. It's very interesting. You can see the fault lines. You can see, you
 I have an odd feeling sitting here in Southern Nevada that it's true, particularly about my area being roughly ground zero. And I've done a lot of thinking about that, Lori. Believe me, I've done a lot of thinking about that, and I don't feel compelled to leave. I feel compelled, Lori, to accept what will be, and it's not that that I don't think it's going to happen because I do, and so strangely at the same time, I'm compelled to remain and be part of it. Now, how do you feel about that?
 
 [00:42:33] Lori Toye:  
-Well, I think we're among you know many others who feel the same way. We get many calls from people who are living in California or living on the Oregon coast, and I think that they you know, they're very kind people. They feel that maybe part of their purpose is to be where they are at for whatever reason.
+Well, I think we're among you know many others who feel the same way. We get many calls from people who are living in California or living on the Oregon coast, and I think that they you know, they're very kind people. They feel that maybe part of their purpose is to be where they are at-
 
-[00:42:52] Art Bell:  
+[00:42:51] Art Bell:  
+Yes.
+
+[00:42:51] Lori Toye:  
+For whatever reason.
+
+[00:42:53] Art Bell:  
 Yes.
 
 [00:42:53] Lori Toye:  
-Yes. That there's people that they need to contact or work they need to do in those areas that would be most helpful for this time, because they always say with prophecy that the time is now, that we're in the times of changes now. So the things that we do today will create the world that we live in tomorrow. So you never know where your kindness and your service might really make a difference.
+That there's people that they need to contact or work they need to do in those areas that would be most helpful for this time, because they always say with prophecy that the time is now, that we're in the times of changes now. So the things that we do today will create the world that we live in tomorrow. So you never know where your kindness and your service might really make a difference.
 
 [00:43:16] Art Bell:  
 Well, let me put it to you this way, Lori. My audience will testify for me for years and years and years. I have been talking on the air about an asteroid impact, speculating about it, talking about it. I have even gone so far as to say, I would go outside and talk it in. You know, is this thing?
@@ -839,7 +845,7 @@ So as I say, I guess it's part of the job description.
 There you go. Here's another fax. Ed in Cincinnati, the Edgar Cayce readings say that parts of Illinois, Indiana, and Ohio are among the safe areas. The late Chippewa shaman Sun Bear said that southwestern Ohio was a safe area, but to stay away from the cities. Does that resonate with you? And then he wants to know about-
 
 [01:17:28] Lori Toye:  
-Yes. And the I Am America map, which is the final map, it shows the changes after everything has settled down. Illinois is relatively safe. Of course, you're going to have some flooding of the Mississippi River, and you know, Ohio is in good shape, and so is Indiana. But you know, you do have the Ohio River, and you're going to have the breaking of Lake Michigan. Now, in the updated map, which shows the progression of the changes, it's pretty important to understand that you know some of these areas could have quite a bit of flooding, and just because they're safe after the fact, I think that there could still be some changes that are going to happen in the quote unquote safe places. I'm really of the opinion that we're going to see changes everywhere.
+Well, yes. And the I Am America map, which is the final map, it shows the changes after everything has settled down. Illinois is relatively safe. Of course, you're going to have some flooding of the Mississippi River, and you know, Ohio is in good shape, and so is Indiana. But you know, you do have the Ohio River, and you're going to have the breaking of Lake Michigan. Now, in the updated map, which shows the progression of the changes, it's pretty important to understand that you know some of these areas could have quite a bit of flooding, and just because they're safe after the fact, I think that there could still be some changes that are going to happen in the quote unquote safe places. I'm really of the opinion that we're going to see changes everywhere.
 
 [01:18:22] Art Bell:  
 I want to read you another fax from Tennessee, and this is just puts kind of a stamp, Lori, on what we've been talking about with regard to the beginning of the weather changes. Mike from Tennessee writes, "Art, a quick note on some rather strange weather. I've lived in Cleveland, Tennessee, a small town just north of Chattanooga, all my life, as my mother and grandmother have. The day before yesterday, Wednesday, May 6th, we had a severe thunderstorm watch. It's been fairly common here this spring, but suddenly it turned into a tornado warning. Our warning being a local TV station. At that point, it began to hail. Art, when I say hail, I mean really hailing. It began the size of quarters. Within one to two minutes, the size of golf balls, then baseballs, then mixed in with the baseballs, some stones the size of softballs. I nor any of my elders has ever witnessed anything like this in our generations. I have seen these stones knock birds out of the sky, knock bark off trees. My car was parked under a large oak, and it still broke my windshield, my grill, and the finish looks as though somebody took a ball peen hammer to it."
@@ -1835,7 +1841,19 @@ All right. May I ask one other thing?
 One other thing.
 
 [02:28:23] Caller 12 (Robert):  
-With all this interest with the Titanic, yes. Thinking of the Titanic. Well, the other day, May the 7th was the day of 1915 when the German U-boat sank the Lusitania, and 1,200 people were lost. Do you remember in the '80s where a crew went down and found the Lusitania, and the British Admiralty told them to close it up and get out of there?
+With all this interest with the Titanic-
+
+[02:28:28] Art Bell:  
+Yes.
+
+[02:28:28] Caller 12 (Robert):  
+The sinking of the Titanic. Well, the other day, May the 7th was the day of 1915 when the German U-boat sank the Lusitania-
+
+[02:28:37] Art Bell:  
+Mm-hmm.
+
+[02:28:37] Caller 12 (Robert):  
+And 1,200 people were lost. Do you remember in the '80s where a crew went down and found the Lusitania, and the British Admiralty told them to close it up and get out of there?
 
 [02:28:48] Art Bell:  
 I do recall. Yes.

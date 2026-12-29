@@ -1279,12 +1279,18 @@ Well, they've been testing on you guys before.
 February 10th. Since it was all on clear days and with a sea breeze blowing to the east, I thought okay. But on the 22nd, they sprayed, and I got an illness, which I've never had and never heard of that entered my every joint in my back took four days to continue down the back all the way to the feet. Meanwhile, again, now we have the Marines doing their so-called war games here.
 
 [02:44:30] Art Bell:  
-Yeah, I hear they're attacking your Monterey.
+Yeah, I hear they're attacking your -
 
-[02:44:33] Caller 5 (Ken):  
-Okay, no, no, they're in San Francisco. They're in Oakland.
+[02:44:32] William Thomas:  
+Attacking Monterey.
+
+[02:44:32] Caller 5 (Ken):  
+Yeah. Okay, no, no, they're in San Francisco. They're in Oakland.
 
 [02:44:36] Art Bell:  
+Are they?
+
+[02:44:36] William Thomas:  
 Oh, really?
 
 [02:44:36] Caller 5 (Ken):  

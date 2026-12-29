@@ -2203,7 +2203,13 @@ I have no experience with that. In the yogi tradition, that's a, excuse me, that
 Do you believe that Jesus was in fact an entity that walked the earth as described in the Bible?
 
 [03:38:36] Russell Targ:  
-I believe that. I believe that Jesus was one of the realized masters, like Buddha, and some of the other Hindu masters that we know about. People who walked with God, whose everyday, wide awake awakened experience was one of living in love.
+I believe that. I believe that Jesus was one of the realized masters, like Buddha, and some of the other Hindu masters that we know about. People who walked with God,
+
+[03:38:50] Art Bell:  
+Mm-hmm.
+
+[03:38:51] Russell Targ:  
+Whose everyday, wide awake awakened experience was one of living in love.
 
 [03:38:59] Art Bell:  
 If scienti-

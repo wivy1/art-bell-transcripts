@@ -1004,7 +1004,13 @@ Yes. So we're not going to show the photograph for that reason. And thirdly, we'
 Of course.
 
 [01:36:28] Ed Dames:  
-What is capable of doing? Can we really see an individual's face and color of eyes? Can we really see through buildings? Those kinds of things. Well, if we can, it's going to be known when we show the photograph. Can we? Can we see through engineer?
+What it's capable of doing. Can we really see an individual's face and color of eyes? Can we really see through buildings? Those kinds of things. Well, if we can, it's going to be known when we show the photograph, because you can-
+
+[01:36:42] Art Bell:  
+Can we, can we see through-
+
+[01:36:43] Ed Dames:  
+Back engineer.
 
 [01:36:43] Art Bell:  
 Yeah. Can we see through buildings, Ed?

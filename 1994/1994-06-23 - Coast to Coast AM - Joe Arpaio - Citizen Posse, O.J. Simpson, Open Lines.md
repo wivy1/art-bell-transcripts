@@ -1127,7 +1127,13 @@ All right, all right. He's asking, are you against all drugs, even marijuana?
 I'm against all drugs being legalized.
 
 [00:58:56] Art Bell:  
-Do you think the marijuana- Do you think the laws regarding marijuana reflect the seriousness of the crime? Somebody, in other words, caught with marijuana.
+Do you think the-
+
+[00:58:56] Joe Arpaio:  
+Even marijuana.
+
+[00:58:57] Art Bell:  
+Do you think the laws regarding marijuana reflect the seriousness of the crime? Somebody, in other words, caught with marijuana.
 
 [00:59:07] Joe Arpaio:  
 Well, I, you know, being an ex-fed, I used to go after tons. In fact, I never really worked on marijuana. Quite frankly, I always concentrated on heroin and cocaine, but now I'm the sheriff. But I don't go after marijuana users and so on.

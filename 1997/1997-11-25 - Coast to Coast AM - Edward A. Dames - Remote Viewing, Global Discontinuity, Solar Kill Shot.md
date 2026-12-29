@@ -1169,10 +1169,10 @@ I beg your pardon?
 Polynesia. That's where Project Starman is centered. For most of my work now will be on the internet, teaching technical remote viewing. I'm there part of every day teaching, and all of our work will be centered on Project Starman.
 
 [01:30:42] Art Bell:  
-Rough place to go, Polynesia. Project Starman is an effort to establish contact with others.
+Rough place to go, Polynesia. Project Starman is an effort to establish contact with others, correct?
 
-[01:30:54] Edward A. Dames:  
-Correct. Deals with contact and it deals with post global cataclysmic reconstruction.
+[01:30:55] Edward A. Dames:  
+Deals with contact and it deals with post global cataclysmic reconstruction.
 
 [01:31:04] Art Bell:  
 Post global cataclysmic reconstruction. Oh, here we go. All right, there was, and you've been telling me this. How long have you and I been doing interviews now? For two, two, three years?

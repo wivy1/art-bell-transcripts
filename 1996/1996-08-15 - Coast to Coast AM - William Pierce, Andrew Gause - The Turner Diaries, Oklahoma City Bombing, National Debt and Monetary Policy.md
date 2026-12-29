@@ -803,16 +803,16 @@ That's right.
 So people are doing both at the same time. They're jumping into the market because of low interest rates. That's what I see on the one hand. But on the other hand, people are rushing to safety. Gold. What's going on?
 
 [01:25:15] Andrew Gause:  
-Well, basically, what's going on, Art, is we don't have a closed sum game, and the reason for the run-up in gold and the reason for the run-up in the stock market is all this fresh money that came into the market as a result of Treasury Secretary Rubin's shenanigan by taking the money from the civil service trust funds and converting it into instant money in one.
+Well, basically, what's going on, Art, is we don't have a closed sum game, and the reason for the run-up in gold and the reason for the run-up in the stock market is all this fresh money that came into the market as a result of Treasury Secretary Rubin's shenanigan by taking the money from the civil service trust funds and converting it into instant money, M1.
 
 [01:25:40] Art Bell:  
 Is that legal?
 
 [01:25:42] Andrew Gause:  
-Well, yes, it is legal.
+Well, yes.
 
 [01:25:45] Art Bell:  
-I mean, there are Republicans talking about impeaching him.
+It is legal. I mean, I mean, there are Republicans talking about impeaching him.
 
 [01:25:48] Andrew Gause:  
 Well, they're talking to the wrong guy. See, because as the secretary of the Treasury, his actions were proper and prudent. In other words, he acted to save the Treasury of the United States. But as the trustee of the government employees trust fund, to my mind, he breached his fiduciary responsibility as a trustee of that fund. He allowed the fund to be effectively looted. You know, he took an IOU from a deadbeat. Effectively, if in fact the nation is on the brink of default, and his action was taken simply to avoid default, then wasn't he breaching his fiduciary responsibility as the trustee of the trust fund?

@@ -539,7 +539,13 @@ You know that Saddam Hussein firmly believes he is the reincarnation of Nebuchad
 He does, in fact, yes.
 
 [00:32:18] Richard C. Hoagland:  
-And he has been doing an extraordinary program of restoring ancient sites and temples, funding archaeology, rebuilding palaces and esplanades, and you know that he used to talk about the glory that was Rome. Well, this is much, much more ancient. This is almost to the dawn of written civilization.
+And he has been doing an extraordinary program of restoring ancient sites and temples,
+
+[00:32:25] Art Bell:  
+Mm-hmm.
+
+[00:32:26] Richard C. Hoagland:  
+Funding archaeology, rebuilding palaces and esplanades, and you know that he used to talk about the glory that was Rome. Well, this is much, much more ancient. This is almost to the dawn of written civilization.
 
 [00:32:42] Art Bell:  
 You know, Richard, I hope that you bring up a very interesting point, and I hope that somehow Saddam has not uncovered some information about a physics that we have yet to understand and don't want to be surprised by when our bombers head over Baghdad.
@@ -911,10 +917,10 @@ Went around with a shotgun and dispatched them. I think.
 Ah, was a Marlin thirty six caliber rifle.
 
 [00:53:45] Art Bell:  
-Yeah. Okay. And he's now serving, I think, six consecutive
+Yeah. Okay. And he's now serving, I think, six life-
 
-[00:53:50] George Lutz:  
-Consecutive life terms, supposedly with no possibility for parole, but a hearing comes up every year or so.
+[00:53:49] George Lutz:  
+Consecutive, consecutive life terms, supposedly with no possibility for parole, but a hearing comes up every year or so.
 
 [00:53:57] Art Bell:  
 I imagine the house had been cleaned up. There was no sign of the massacre that had occurred there.

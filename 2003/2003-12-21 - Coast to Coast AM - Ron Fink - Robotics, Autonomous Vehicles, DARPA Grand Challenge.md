@@ -1485,7 +1485,13 @@ I do understand. All right, would the vehicle, in your opinion, opt to protect i
 That's an excellent question.
 
 [01:01:54] Art Bell:  
-Well, since the guy owns it, since it's his artificial intelligence, why not have it opt ethically? Or would that be unethical? I mean, you know, you could be headed toward a car full of little tiny kitties and puppies and stuff.
+Well, since the guy owns it,
+
+[01:01:55] Ron Fink:  
+Right.
+
+[01:01:55] Art Bell:  
+Since it's his artificial intelligence, why not have it opt ethically? Or would that be unethical? I mean, you know, you could be headed toward a car full of little tiny kitties and puppies and stuff.
 
 [01:02:09] Ron Fink:  
 We actually have a. All of our people are on this particular committee. We have a ethics committee.

@@ -1257,7 +1257,13 @@ And now they found something else, some sort of vertical shaft. Now you bear in 
 Oh yeah,
 
 [01:51:28] Art Bell:  
-It's close. They found a vertical shaft that goes down 30 feet. Now, how can that be? 30 feet into what?
+It's close. They found a vertical shaft that goes down 30 feet.
+
+[01:51:31] Brad Steiger:  
+Mm-hmm.
+
+[01:51:32] Art Bell:  
+Now, how can that be? 30 feet into what?
 
 [01:51:38] Brad Steiger:  
 Well, that's a very good question.
@@ -1881,7 +1887,13 @@ Yeah, and yeah.
 Well, well, I've had a number, and-
 
 [02:31:14] Caller 2 (Dave):  
-Yeah. I had two others that were, were, the first one was like I say, nothing. It wasn't really there was really no motion at all. But then as I got older, and had them in like quasi dreams. Right. Then it got to be very, very distressing, very oppressive.
+Yeah. I had two others that were, were, the first one was like I say, nothing. It wasn't really there was really no motion at all. But then as I got older, and had them in like quasi dreams.
+
+[02:31:27] Brad Steiger:  
+Right.
+
+[02:31:28] Caller 2 (Dave):  
+Then it got to be very, very distressing, very oppressive.
 
 [02:31:33] Brad Steiger:  
 Well, a number of people heard your response and did send in, and there's a variety. I thank you for that. It helps with the research.

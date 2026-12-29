@@ -164,7 +164,13 @@ Well, you're leading me down to a certain conclusion, and I want to tell you tha
 Oh, you are a listener, aren't you?
 
 [00:18:10] Blanche Barton:  
-Yeah. Well, exactly. Or what is it? The Field, McTaggart.
+Yeah.
+
+[00:18:11] Art Bell:  
+Okay.
+
+[00:18:12] Blanche Barton:  
+Well, exactly. Or what is it? The Field, McTaggart.
 
 [00:18:15] Art Bell:  
 Yes.
@@ -447,7 +453,13 @@ I think it's to recognize that humans. I see Satan as a quintessentially human m
 Are there sins in Satanism?
 
 [00:57:21] Blanche Barton:  
-Yes, yes, there are. Actually, strange you should ask that. Anton LaVey came up with it.
+Yes, yes, there are, actually. Strange you should ask that.
+
+[00:57:26] Art Bell:  
+How about-
+
+[00:57:26] Blanche Barton:  
+Anton LaVey came up with the-
 
 [00:57:28] Art Bell:  
 Okay, how about commandments? Have commandments?

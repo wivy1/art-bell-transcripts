@@ -307,10 +307,22 @@ Well, in a general way, it did. Yes, the world is going through some very tremen
 No, no, no, no. Listen.
 
 [00:31:38] Art Bell:  
-All right. If I'm angry with anyone?
+All right.
 
-[00:31:39] Guy Finley:  
-Yes. First of all, that is not saying that someone didn't do something stupid. That man or woman, whoever it was that did that, it's inexcusable. Art, I absolutely can I couldn't agree with you more.
+[00:31:38] Guy Finley:  
+If, if I'm- if I'm angry, Art-
+
+[00:31:41] Art Bell:  
+Yes. Yes.
+
+[00:31:41] Guy Finley:  
+With anyone-
+
+[00:31:42] Art Bell:  
+Yes.
+
+[00:31:44] Guy Finley:  
+First of all, that is not saying that someone didn't do something stupid. That man or woman, whoever it was that did that, it's inexcusable. Art, I absolutely can I couldn't agree with you more.
 
 [00:31:58] Art Bell:  
 Well, if they do something stupid that affects themselves, that in from my way of looking at it is their freedom. They're free to do that to be stupid. However, if their stupidity ends up stepping on my toe, I'm stepping back.
@@ -331,7 +343,13 @@ I think that I know a lot of people, Guy, that are angry people. They just have 
 Exactly.
 
 [00:34:00] Art Bell:  
-However, not reacting to something that somebody does to you, in my opinion, is wimpy. Ah, okay. I don't think that I suffer in any way by reacting rationally in return to somebody who has wronged me.
+However, not reacting to something that somebody does to you, in my opinion, is wimpy.
+
+[00:34:14] Guy Finley:  
+Ah, okay.
+
+[00:34:14] Art Bell:  
+I don't think that I suffer in any way by reacting rationally in return to somebody who has wronged me.
 
 [00:34:26] Guy Finley:  
 Okay.
@@ -340,10 +358,16 @@ Okay.
 Okay. That otherwise called revenge.
 
 [00:34:28] Guy Finley:  
-Yes. Now, you said a word that I want to touch on. You said reacting rationally towards a situation. Yes.
+Yes. Now, you said a word that I want to touch on. You said reacting rationally-
 
-[00:34:38] Art Bell:  
-There's rational anger and there's irrational anger.
+[00:34:35] Art Bell:  
+Mm-hmm.
+
+[00:34:36] Guy Finley:  
+Towards a situation.
+
+[00:34:37] Art Bell:  
+Yes. There's rational anger and there's irrational anger.
 
 [00:34:41] Guy Finley:  
 All right. I would say, is it not possible? And will you not think this through with me, Art, for the benefit of ourselves and everyone that's listening? Could it be that there is something higher that a man can do at a given moment, beyond that which is that flood of thoughts and feelings that come up in him? And I'm going to say to you again, Art, I empathize. I know what that would feel like. I've had similar situations happen. People do the stupidest things. It's almost unbelievable that they could do that, but does it make any sense for me to then hurt myself because they did something?
