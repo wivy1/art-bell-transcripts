@@ -158,7 +158,19 @@ The words "possibly involving extraterrestrial intelligence"-
 Yes, of course.
 
 [00:16:05] Zecharia Sitchin:  
-Were excised by whoever in the Late City Edition of the New York Times.
+Were excised-
+
+[00:16:08] Art Bell:  
+By?
+
+[00:16:10] Zecharia Sitchin:  
+By whoever-
+
+[00:16:11] Art Bell:  
+Who?
+
+[00:16:11] Zecharia Sitchin:  
+In the Late City Edition of the New York Times.
 
 [00:16:15] Art Bell:  
 Who would you imagine applied the pressure that made those words disappear, Zecharia?
@@ -1106,10 +1118,10 @@ It took them 10 minutes, 8 minutes. They were on their way there. I watched this
 I know, but was there, Dan? Was there, sorry to interrupt, a consciousness that, in other words, at that moment that you looked at your hand, your ethereal hand or whatever it was, and you actually did see it, but it sort of blended in. At some- I want to try to understand whether you had good conscious, cognitive thoughts or whether it was still sort of all. Oh, I don't know.
 
 [01:14:26] Dannion Brinkley:  
-It was a little confusing, Art. Don't- in those early minutes. Don't let anybody, you know, even the great Wonder Wizard Dannion. You know, it was some confusing stuff.
+It was a little confusing, Art. Don't- in those early minutes. Don't let anybody, you know, even the great Wonder Wizard Dannion. You know, it was some confusing stuff, son.
 
 [01:14:39] Art Bell:  
-Yeah, okay.
+Yeah, okay. All right.
 
 [01:14:40] Dannion Brinkley:  
 You know, you're trying to get a grip on it.
@@ -1769,7 +1781,7 @@ Absolutely.
 And this is important because he, Dannion, chronicled all this. You see, in his book, Saved by the Light, right?
 
 [01:53:24] Dannion Brinkley:  
-Yeah, been talking about it for 25 years.
+Yeah, been talking about it for 25 years, Art.
 
 [01:53:26] Art Bell:  
 Yeah, my point is that a lot of the predictions, which we won't go through now, I mean, very specific things that you knew were going to happen, or you were shown would happen.

@@ -287,7 +287,13 @@ Anyway, welcome back, everybody. Seth Shostak is my guest, and we're talking abo
 Thanks, sir.
 
 [00:45:21] Art Bell:  
-That is what it's going to come down to, you know, in the end. Them. Oh, by the way. Oh, I forgot. I was doing a little research for the show, and I heard that Jill Tarter is retiring, right?
+That is what it's going to come down to, you know, in the end. Them.
+
+[00:45:27] Seth Shostak:  
+Sounds like a sci-fi film.
+
+[00:45:27] Art Bell:  
+Oh, by the way. Oh, I forgot. I was doing a little research for the show, and I heard that Jill Tarter is retiring, right?
 
 [00:45:39] Seth Shostak:  
 Yes, she has done that, at least from her, if you will, day job. But she still holds the chair for SETI research at the SETI Institute, and honestly, I think she's in the office as often now as she was before the retirement.

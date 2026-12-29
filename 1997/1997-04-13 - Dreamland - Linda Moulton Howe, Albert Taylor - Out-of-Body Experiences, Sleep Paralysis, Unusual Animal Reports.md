@@ -257,7 +257,13 @@ Would it be true then that a sleepwalker doesn't have enough of that chemical?
 Ah, possibly. Yes,
 
 [00:41:38] Art Bell:  
-I'd say so. I'd say so. Wait, what about that? All right. So you're in this weird little state of paralization, and how do you make it progress?
+I'd say so. I'd say so. Wait, what about that? All right. So you're in this weird little state
+
+[00:41:46] Albert Taylor:  
+Mm-hmm.
+
+[00:41:47] Art Bell:  
+of paralization, and how do you make it progress?
 
 [00:41:52] Albert Taylor:  
 Okay. Well, basically, something happens while you're in the paralysis. Usually, you start feeling like a low-level vibration, and it may start anywhere in the body or all over the body. What you have to do is consciously think, "I want to increase the vibration," and it readily responds to anything that you want or desire. And as it does increase, it gets to a point where you may even hear a click or a pop, or you may be totally just disconnecting and start rapidly rising up above the body, or a small portion of your body, like the legs, may start floating upward.
@@ -266,7 +272,7 @@ Okay. Well, basically, something happens while you're in the paralysis. Usually,
 Huh? Your legs independently?
 
 [00:42:33] Albert Taylor:  
-Well, yeah. That's in the beginning. See, it was really funny because in the beginning, sometimes my legs would just float upward, and I couldn't dislodge any part of my body above the waist, so I would literally be stuck. Maybe sometimes even-
+Oh, yeah. That's in the beginning. See, it was really funny because in the beginning, sometimes my legs would just float upward, and I couldn't dislodge any part of my body above the waist, so I would literally be stuck. Maybe sometimes even-
 
 [00:42:48] Art Bell:  
 Half in, half-

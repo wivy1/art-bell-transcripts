@@ -321,10 +321,22 @@ Like, if it were possible,
 You're saying then that you think time travel via the science fiction machine is not possible.
 
 [00:48:29] Sean Carroll:  
-That's right. If time travel is possible, and I want to keep saying if, it would look like space travel. It would look like space travel under certain very specific circumstances. That's right.
+That's right. If time travel is possible, and I want to keep saying if,
+
+[00:48:33] Art Bell:  
+Okay.
+
+[00:48:34] Sean Carroll:  
+it would look like space travel. It would look like space travel under certain very specific circumstances. That's right.
 
 [00:48:39] Art Bell:  
-Well, what about if we are able to create a black hole? Now they're working on that little idea at CERN, albeit a very tiny little one at the moment, but suppose they were able to create a substantial black hole. Aside from the possible catastrophic results of doing such thing, if we could create a black hole, then one would think that that could be incorporated into some sort of machine, which would allow you to get near its event horizon and zip from one time to another. Essentially,
+Well, what about if we are able to create a black hole? Now they're working on that little idea at CERN,
+
+[00:48:46] Sean Carroll:  
+That's right.
+
+[00:48:46] Art Bell:  
+albeit a very tiny little one at the moment, but suppose they were able to create a substantial black hole. Aside from the possible catastrophic results of doing such thing, if we could create a black hole, then one would think that that could be incorporated into some sort of machine, which would allow you to get near its event horizon and zip from one time to another. Essentially,
 
 [00:49:12] Sean Carroll:  
 Well, it's related, but it's not the same thing. And so, in fact, if we made a black hole in the conventional way, if one can speak of such things, we waited for yeah. We don't make black holes every day, but the universe makes black holes every day. Stars explode and collapse and form black holes and what would happen if we stayed far outside, and a friend of ours zoomed in close to the black hole but didn't enter, stayed there for a while and came back, is that if from our point of view, much more time would have passed than from their point of view. So if anything, a black hole is a machine that will take you into the future even faster. So if you turn it around and you zoom close to the event horizon and you hover there for a moment and you come back, to you only a day has passed, but to the rest of the world it's been 500 years.

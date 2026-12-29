@@ -714,8 +714,11 @@ Right.
 [01:01:09] Matthew Alper:  
 So obviously these same people, separated, raised in completely different environments, when raised to adulthood, ended up having a much a 50% higher likelihood of having the same type of religious conviction or belief. Now that doesn't mean religious conviction is in like you know they believed in the same religion. They just were asked to like write out like in a number of pick you know out of one to ten how strongly religious you are how often you attend church how often you pray etc. And so they found that there is a genetic there's obviously a connection through our genes you know that correlates to our sense of religiosity and spirituality.
 
-[01:01:49] Matthew Alper:  
-And a 50% greater, you know, corollary as compared to fraternal twins that were given the same study.
+[01:01:49] Art Bell:  
+Hmm. And a 50% -
+
+[01:01:52] Matthew Alper:  
+Greater, you know, corollary as compared to fraternal twins that were given the same study.
 
 [01:01:59] Art Bell:  
 Yeah, that'd be a wow. Okay.
@@ -903,8 +906,17 @@ Oh, now we really did read different articles.
 [01:22:56] Matthew Alper:  
 Well, I'm just that's I'm just going by November 10th Newsweek. You know, whether one wants to trust Newsweek as an authority, as a respectable, you know, source of information, that's up to one's you know subjectivity. Personally, I don't believe that it's possible that the act of prayer without one's knowledge. Now, I believe a lot of you know people might think that because I believe there's no God, then I believe that praying wouldn't even have a beneficial medical consequence.
 
+[01:23:27] Art Bell:  
+Yes, but Matthew -
+
 [01:23:27] Matthew Alper:  
-And I do. I see the statistics for that.
+And I do.
+
+[01:23:28] Art Bell:  
+But Matthew -
+
+[01:23:28] Matthew Alper:  
+I see the statistics for that.
 
 [01:23:30] Art Bell:  
 Ah, okay. Well, Matthew, even if it's true that prayer does have effect, that the aiming of consciousness in a effort by many does have an effect, that still doesn't ruin your theory.

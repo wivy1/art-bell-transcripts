@@ -1145,10 +1145,10 @@ Yeah.
 And they were once used basically for sonar.
 
 [01:24:15] Art Bell:  
-Sonar. So
+Sonar.
 
 [01:24:16] John Hutchison:  
-This material, barium titanate, is actually classified by the Aircraft Safety Commission people as a self-reactive material. So if I go back and study self-reactive materials, I understand that Westinghouse, for instance, would make common tar and wax self-reactive through vaporization process and pass it through a high tension direct current, maybe 40,000 volts, and it's re-liquefied in a capacitor. So I have one of these old self-reactive capacitors.
+So this material, barium titanate, is actually classified by the Aircraft Safety Commission people as a self-reactive material. So if I go back and study self-reactive materials, I understand that Westinghouse, for instance, would make common tar and wax self-reactive through vaporization process and pass it through a high tension direct current, maybe 40,000 volts, and it's re-liquefied in a capacitor. So I have one of these old self-reactive capacitors.
 
 [01:24:49] Art Bell:  
 So then they get what? They get something that produces a voltage.
@@ -1553,7 +1553,13 @@ Yes.
 And then there's hoverings where they'll just simply hover there and do nothing, like float.
 
 [01:41:38] Art Bell:  
-Oh, really? And are you in control of what occurs, or once this process that you unleash begins, is can is it one of those things where anything can happen, or what's the deal?
+Oh, really?
+
+[01:41:40] John Hutchison:  
+And-
+
+[01:41:40] Art Bell:  
+And are you in control of what occurs, or once this process that you unleash begins, is can is it one of those things where anything can happen, or what's the deal?
 
 [01:41:52] John Hutchison:  
 Well, it kind of anything can happen, except in the later years I had it down to an area, a test area, actually between two walls, where I'd go out and film it, and the other crew would have the lab running on its own without adjusting all the controls and voltages and that.
@@ -1886,7 +1892,13 @@ Yeah, but it did have a mainstream 32 gauge polythermalized wire with 20,000 vol
 Have you run into a lot of landlord trouble?
 
 [01:56:57] John Hutchison:  
-Well, let's just say in the last one with Griffin Films, yes, and also prior to that for Fox Television, there was neighbors that were very upset, and the police came. And
+Well, let's just say in the last one with Griffin Films, yes, and also prior to that for Fox Television, there was neighbors that were very upset, and the police came.
+
+[01:57:09] Art Bell:  
+Mm-hmm.
+
+[01:57:10] John Hutchison:  
+And-
 
 [01:57:11] Art Bell:  
 What did the police do?

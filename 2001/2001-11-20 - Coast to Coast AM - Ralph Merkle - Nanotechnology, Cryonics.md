@@ -577,10 +577,10 @@ Yes. Good morning. This is George speaking from Oslo, Norway.
 Oslo, Norway.
 
 [00:34:11] Caller 7 (George):  
-Yes.
+Yes, yes.
 
 [00:34:11] Art Bell:  
-Yeah. Yeah. Yeah. It must be. What is it now in Oslo? Middle of the day.
+Ay yi yi. It must be - what is it now in Oslo? Middle of the day?
 
 [00:34:17] Caller 7 (George):  
 Well, it's actually almost eight o'clock.

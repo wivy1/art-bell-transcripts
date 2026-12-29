@@ -121,7 +121,13 @@ Hi, Art. How are you?
 Okay, sir.
 
 [00:26:11] Caller 3:  
-Thank you very much for taking my call. This is what I believe to have been a case of a remarkably strong psychic vampire, and I've had a couple experiences with them. This is the most extraordinary one. About three years ago, my wife and I were having a romantic dinner together in a rather nice restaurant here in Los Angeles, California. Right. And about five minutes after we had sat down at the table, this frankly gorgeous woman, this platinum blonde hair, tall, she was dressed in like black with some silver jewelry, walks in past our table, but then she stops and she stared directly at my wife and at myself, and kind of gave me like a flirtatious look, which of course angered my wife.
+Thank you very much for taking my call. This is what I believe to have been a case of a remarkably strong psychic vampire, and I've had a couple experiences with them. This is the most extraordinary one. About three years ago, my wife and I were having a romantic dinner together in a rather nice restaurant here in Los Angeles, California.
+
+[00:26:31] Art Bell:  
+Right.
+
+[00:26:32] Caller 3:  
+And about five minutes after we had sat down at the table, this frankly gorgeous woman, this platinum blonde hair, tall, she was dressed in like black with some silver jewelry, walks in past our table, but then she stops and she stared directly at my wife and at myself, and kind of gave me like a flirtatious look, which of course angered my wife.
 
 [00:26:55] Art Bell:  
 Oh, in other words, you didn't take that moment to say, "Well, hello there. Would you like to meet my maid?"
@@ -403,10 +409,22 @@ I guess I'm off the line again.
 No, you're on the line. You know what? I got a feeling this guy can't hear me. Can you hear me? He can't hear me. Oh. Now let me think. What could be causing this? Obviously, my callers cannot hear me. And interestingly, I see something that is not lighting up that should be lighting up. I see a unit down here that is not lighting up the way it's supposed to, indicating it's probably not working. This is not good. This would mean I couldn't take phone calls. This is really bad. Now, I'll tell you what I think I'm going to do. I'm going to make a modification as you listen. Pull an equipment rack out here, and I'm going to actually see if there's something askew with this unit, and for some reason it's not allowing calls to come in. That would be-that's very bad news, you know. When you do a talk show, you-you really have to be able to talk to your callers, or you don't have a talk show. That was an interesting sound. Now, we'll try putting this back together again. There we go. Put the rack back in place. This is the advantage of being your own engineer to some degree. Now, this is no guarantee whatsoever that it is fixed, of course. But at least I gave it a good jog. Looks like all the lines have discombobulated. Well, let me try and answer one. See what happens. Wildcard line, you're on the air. Maybe. Hello there. Hello there. Are you there? Oh, this is a bummer. Yeah. See, the person's on the other end of the line. They just can't hear a word I'm saying. Let's see here. What else could it be? Obviously, we're not getting any audio from my voice down the line. No audio whatsoever. Normally, I should be seeing a nice little light, which would be. Let's try a couple of things and check these buttons. See if they're all in order, and we can try answering again. Wildcard line, you're on the air. Hello.
 
 [00:42:09] Caller 7:  
-Hello, there.
+Hello, there. Are you there?
 
-[00:42:11] Art Bell:  
-Are you there? I'll see. They're coming. Hello, can you hear me? Can you hear me? You can't hear me, can you? No, you can't hear me. Ah, I can hear them, but they can't hear me. This is just not going to work. I have no idea what is causing, what's going on right now. All I can try doing is, actually, there's nothing I can do. How can you do a talk show without someone to talk to? Impossible. All right. Tell you what we're gonna do. We're gonna probably prepare up there at the network to roll a tape very quickly, and then we're going to try and fix whatever it is that's causing this massive dysfunction. The law of unintended consequences, folks. That's what it is. Nothing changed. I mean, this like happened. Just boom. It just happened. So, not knowing what the situation is, however, knowing clearly, I cannot get anybody on the air. What we're gonna do is roll tape for a few minutes, and I'm gonna try and get this fixed. Assuming I can get it working again, I will be back shortly. I will now begin to kick things harder than I would kick them for you here on the air. So if you're prepared at the network, please at this time, roll tape, folks.
+[00:42:12] Art Bell:  
+Oh, see, they've got the radio on.
+
+[00:42:12] Caller 7:  
+Hello?
+
+[00:42:13] Art Bell:  
+Hello, can you hear me? Can you hear-
+
+[00:42:16] Caller 7:  
+Hello?
+
+[00:42:16] Art Bell:  
+Can- you can't hear me, can you? No, you can't hear me. Ah, I can hear them, but they can't hear me. This is just not going to work. I have no idea what is causing, what's going on right now. All I can try doing is, actually, there's nothing I can do. How can you do a talk show without someone to talk to? Impossible. All right. Tell you what we're gonna do. We're gonna probably prepare up there at the network to roll a tape very quickly, and then we're going to try and fix whatever it is that's causing this massive dysfunction. The law of unintended consequences, folks. That's what it is. Nothing changed. I mean, this like happened. Just boom. It just happened. So, not knowing what the situation is, however, knowing clearly, I cannot get anybody on the air. What we're gonna do is roll tape for a few minutes, and I'm gonna try and get this fixed. Assuming I can get it working again, I will be back shortly. I will now begin to kick things harder than I would kick them for you here on the air. So if you're prepared at the network, please at this time, roll tape, folks.
 
 [00:43:47] Art Bell (recording):  
 Carefully, everybody. Now in Germany and South America, which will attempt?

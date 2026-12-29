@@ -319,7 +319,7 @@ Correct.
 Correct.
 
 [00:28:47] Richard C. Hoagland:  
-Okay. What is the singular property of glass that makes it makes us realize that we're looking at something made of glass?
+Okay. What is the singular property of glass that makes us realize that we're looking at something made of glass?
 
 [00:28:58] Art Bell:  
 Well, at some angles, reflectivity certainly.

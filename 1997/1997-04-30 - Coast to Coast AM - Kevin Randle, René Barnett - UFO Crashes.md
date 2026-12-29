@@ -203,7 +203,7 @@ Ooh, okay. René, when you began to do this, you know, move toward this segment 
 How did I select the top ten?
 
 [00:13:15] Art Bell:  
-Yeah, what was the criteria for selecting?
+Yeah, what was the criterion for selecting?
 
 [00:13:18] René Barnett:  
 Well, certainly, as you mentioned, there were certain ones that immediately came to mind, and then that's when I made the call to Kevin Randle.
@@ -928,7 +928,7 @@ I know it.
 You know, I had a fellow who said he went to a book signing by Jimmy Carter, and he actually managed to make eye contact with Jimmy Carter and asked him that question, and tears formed in Carter's eyes.
 
 [01:15:32] Kevin Randle:  
-What we understand is they revealed the truth to Carter, and it was of a nature that he just felt he couldn't pass it along to the rest of us.
+What we understand is they revealed the truth to Carter, and it was of a nature that he just felt he couldn't pass it along to the rest of us. And I-
 
 [01:15:46] Art Bell:  
 Can you imagine in your mind what they could have told him that would have been so incredible, that Jimmy Carter, who whatever else he was, was an honest guy, put that kind of silence across him? What could they have told him that would have been so serious, Kevin?

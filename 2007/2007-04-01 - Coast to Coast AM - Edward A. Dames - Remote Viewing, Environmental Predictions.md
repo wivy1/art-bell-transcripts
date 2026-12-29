@@ -342,7 +342,13 @@ Hello, Art.
 Yes, sir.
 
 [00:35:36] Caller 10:  
-How are you? I had a question regarding the human race coming from another planet. Okay. And I heard from-I recently moved to Georgia, and I met this interesting. Okay, I'm going to approach this a different way, if you don't mind. Actually, I've heard a few times, even the other night, someone talking about the possibility of the human race, or at least humans, coming to this Earth that we live on from another planet or another. Well, yes, another planet. But I've also heard variations in which someone told me that Caucasians were the only ones who came to this planet from some other planet.
+How are you? I had a question regarding the human race coming from another planet.
+
+[00:35:46] Art Bell:  
+Okay.
+
+[00:35:48] Caller 10:  
+And I heard from-I recently moved to Georgia, and I met this interesting. Okay, I'm going to approach this a different way, if you don't mind. Actually, I've heard a few times, even the other night, someone talking about the possibility of the human race, or at least humans, coming to this Earth that we live on from another planet or another. Well, yes, another planet. But I've also heard variations in which someone told me that Caucasians were the only ones who came to this planet from some other planet.
 
 [00:36:27] Art Bell:  
 Hmm.
@@ -1569,8 +1575,11 @@ Okay, my question is: Has your guest seen anything about Iran's capability of st
 [02:25:43] Edward A. Dames:  
 No.
 
-[02:25:44] Art Bell:  
-No. Well, I think what he means is he hasn't looked at it, right, Ed?
+[02:25:44] Caller 24 (Ken):  
+No.
+
+[02:25:46] Art Bell:  
+Well, I think what he means is he hasn't looked at it, right, Ed?
 
 [02:25:49] Edward A. Dames:  
 Correct.

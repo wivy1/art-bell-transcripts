@@ -1104,10 +1104,10 @@ Just not as much as children.
 That's right. Now children get it at school all the time. It's part of the food food pyramid.
 
 [01:27:23] Art Bell:  
-Mm hmm. Gotcha. All right. So that is our mystery rash, and you're saying it's just a
+Mm hmm. Gotcha. All right. So that is our mystery rash, and you're saying it's just-
 
 [01:27:30] Edward A. Dames:  
-Microbial toxin,
+A microbial toxin,
 
 [01:27:31] Art Bell:  
 And it's just going to disappear, and we're not going to ever really know what you just told us.
@@ -2157,13 +2157,22 @@ To Ed, your statement: the cattle mutilations.
 Yes.
 
 [02:32:03] Caller 13 (Keith):  
-The DCTs, ah, around the world, we butcher our own animals. Were these extraterrestrials also the cause of the worldwide epidemic of mad cow and the foot and mouth disease?
+These ETs, ah, around the world, we butcher our own animals. Were these extraterrestrials also the cause of the worldwide epidemic of mad cow and the foot and mouth disease?
+
+[02:32:16] Art Bell:  
+You know what's funny? He-
 
 [02:32:17] Edward A. Dames:  
-You know what? I didn't call them experts.
+I didn't call them extraterrestrials.
 
-[02:32:17] Art Bell:  
-Yeah, I was going to say that he didn't say they were eating. Okay, yeah, yeah. But this, this, whatever it is, Ed, could it be the cause of the mad cow disease?
+[02:32:18] Art Bell:  
+Yeah, I was going to say that. He didn't say they were ETs.
+
+[02:32:20] Caller 13 (Keith):  
+Okay, yeah, yeah.
+
+[02:32:21] Art Bell:  
+But this, this, whatever it is, Ed, could it be the cause of the mad cow disease?
 
 [02:32:26] Edward A. Dames:  
 I, I, I don't know. We'd have to actually look at that disease origin and not the origin of the disease necessarily, because the origin of the disease as an epidemiological factor is a group of cows, you know, are transmitting this. We have to look at the origin of the prion. The prion condition itself.

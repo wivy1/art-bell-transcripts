@@ -1979,13 +1979,19 @@ You know, where it's just going to be too much, and we'll have. I think I was al
 Well, I try to look at both, and while Graham's work and Robert Bauval's very interesting, very interesting.
 
 [01:46:53] Caroline Davies:  
-Yes.
+Yes, it is.
 
 [01:46:54] Art Bell:  
-It is on the mechanical kind of side of things. There is another side to these. You know, what are they, Caroline? Are these monuments? Are these? I mean, the old idea was that the pyramids were burial places for pharaohs and kings and such.
+On the mechanical kind of side of things. There is another side to these. You know, what are they, Caroline? Are these monuments? Are these? I mean, the old idea was that the pyramids were burial places for pharaohs and kings and such.
 
 [01:47:13] Caroline Davies:  
-I don't personally believe that. I'm not saying that's not the truth.
+I don't personally believe that.
+
+[01:47:15] Art Bell:  
+What do- what do-
+
+[01:47:15] Caroline Davies:  
+I'm not saying that's not the truth.
 
 [01:47:17] Art Bell:  
 I understand. What do you think? Well,

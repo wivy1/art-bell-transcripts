@@ -1673,7 +1673,13 @@ I don't think I come to that decision. This is, by the way, the same president, 
 Well, not teaching evolution is just stupid.
 
 [01:56:13] Peter Ward:  
-Yeah. Well, we just elected a senator in South Dakota who went in on a plank of not teaching evolution. As a senator, he overcame the speaker, or actually the head of the Senate, Daschle, was taken out by John Thune, who says that evolution never took place.
+Yeah. Well, we just elected a senator in South Dakota who went in on a plank of not teaching evolution. As a senator.
+
+[01:56:23] Art Bell:  
+Hmm.
+
+[01:56:24] Peter Ward:  
+He overcame the speaker, or actually the head of the Senate, Daschle, was taken out by John Thune, who says that evolution never took place.
 
 [01:56:34] Art Bell:  
 Yeah, that's pretty frightening.

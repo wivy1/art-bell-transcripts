@@ -236,10 +236,10 @@ And from that point.
 Well, from that point, you know, he kept. He was. He worked from December until March 21st, 1989, which will always be a date that we'll always remember, and that you know, the Tuesday before the 21st was a Wednesday. The day before, we was over at his house, and he said, "You want to go see a disc fly tomorrow?" I said, "Well, how?" And he said, "Well, I know a place that we can watch it, and they always test on Wednesdays at sunset, because that is the time that this road is least traveled." I said, "Great, let's go." So, Gene Huff and me and Bob got my motor home, and I think Bob's wife was with us, and we drove up there, and just south of the Black Mailbox, which we didn't know about then,
 
 [00:33:45] Art Bell:  
-The now infamous Black Mailbox, right?
+The now infamous Black Mailbox.
 
-[00:33:49] John Lear:  
-And I set up this telescope, and here this thing comes up from behind the mountains where Groom Lake was, and it flitted around, and I'm trying to focus this 8-inch Celestron telescope, which is you know very difficult.
+[00:33:48] John Lear:  
+Right. And I set up this telescope, and here this thing comes up from behind the mountains where Groom Lake was, and it flitted around, and I'm trying to focus this 8-inch Celestron telescope, which is you know very difficult.
 
 [00:34:04] Art Bell:  
 Bad idea,

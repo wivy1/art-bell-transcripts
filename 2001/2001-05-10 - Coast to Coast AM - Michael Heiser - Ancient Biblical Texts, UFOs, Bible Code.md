@@ -947,7 +947,7 @@ All right.
 Titanos curiously has a homonym. Okay, the word that's spelled the same way, but has a different meaning. Guess what the meaning is?
 
 [01:29:36] Art Bell:  
-I couldn't possibly try.
+I couldn't possibly. Try me.
 
 [01:29:39] Michael Heiser:  
 Gray.
@@ -974,10 +974,16 @@ Well, they're there to help.
 Then you should be able to say, "Be gone in the name of Christ," and they should wisp away. Yes.
 
 [01:31:23] Michael Heiser:  
-Here's another thing that makes me popular with again people of faith. If that's the case, why can't we just say to any human attacker, any human evil, "Begone in the name of Christ"?
+Here's another thing that makes me popular with again people of faith. If that's the case, why can't we just say to any human attacker, any human evil, "Begone in the name of Christ"? The New Testament...
 
 [01:31:37] Art Bell:  
-Well, because humans are not humans are human, right?
+Well, because humans are not... Humans are human.
+
+[01:31:41] Michael Heiser:  
+Yes, but...
+
+[01:31:41] Art Bell:  
+Right?
 
 [01:31:42] Michael Heiser:  
 They're motivated from the same source. Okay.

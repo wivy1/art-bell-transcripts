@@ -1399,7 +1399,13 @@ One of the things, since we have thousands of trials per day by hundreds of peop
 Interesting question. Yes.
 
 [01:32:08] Dean Radin:  
-And so we end up with a graph, and now it's been going for about 1,300 days, starting in August of 2000. Know, going through 9/11 and up to today, and so I was looking at this data for a completely different reason. And two weeks ago, I happened to analyze it in a way that I hadn't looked at it before, and I saw a whopping anomaly. And I didn't know at the time when I looked at it when is that you know when and date what the date is it.
+And so we end up with a graph, and now it's been going for about 1,300 days.
+
+[01:32:13] Art Bell:  
+Uh-huh.
+
+[01:32:13] Dean Radin:  
+Starting in August of 2000. You know, going through 9/11 and up to today, and so I was looking at this data for a completely different reason. And two weeks ago, I happened to analyze it in a way that I hadn't looked at it before, and I saw a whopping anomaly. And I didn't know at the time when I looked at it when is that you know when and date what the date is it.
 
 [01:32:39] Art Bell:  
 Gotcha.
@@ -1447,7 +1453,7 @@ So it's a pretty dramatic effect. It's visually very obvious, and as I said, if 
 And in what manner is it demonstrated? Like a graph?
 
 [01:34:20] Dean Radin:  
-There's a graph.
+There's a graph. Yep.
 
 [01:34:20] Art Bell:  
 There's a graph. Okay.
@@ -2046,10 +2052,10 @@ That's good to hear.
 Yeah. In the old days, one of the things I would do was help to debrief defecting at the time Red Chinese scientists.
 
 [02:13:47] Art Bell:  
-Right.
+Right. Right.
 
 [02:13:48] Dean Radin:  
-Right. And so we would get a sense of what they're up to, and it became very clear that they're not much beyond where we are. In fact, they're, if anything, behind where we are. So I'm not too nervous that somebody is way ahead, but I am nervous that there is research that's going on that, and within the United States at least, it is considered to be beneath contempt, which means that there that people who should be paying attention to this are probably not, and that means that other countries.
+And so we would get a sense of what they're up to, and it became very clear that they're not much beyond where we are. In fact, they're, if anything, behind where we are. So I'm not too nervous that somebody is way ahead, but I am nervous that there is research that's going on that, and within the United States at least, it is considered to be beneath contempt, which means that there that people who should be paying attention to this are probably not, and that means that other countries.
 
 Well, I mean, here's an example. In the United States today, the Institute of Noetic Sciences is one of less than a handful of scientific labs that is devoted to studying these things. By comparison, in Europe, we have probably about 20 universities in England and Scotland, Germany, France, primarily, also Portugal, where this stuff is being taught in universities. And there isn't a single university in the United States that is teaching students these topics.
 

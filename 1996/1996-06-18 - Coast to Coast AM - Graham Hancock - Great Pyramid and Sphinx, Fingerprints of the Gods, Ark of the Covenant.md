@@ -340,10 +340,10 @@ Well, we would like a gang of Egyptologists.
 Well, all right, but-
 
 [00:44:05] Graham Hancock:  
-We would like-
+We would like dozens of them to come.
 
 [00:44:06] Art Bell:  
-Even if just one- Graham, Graham, even if just one shows up, will he get a good, fair debate?
+Even if just one- yeah, but Graham, Graham, even if just one shows up, will he get a good, fair debate?
 
 [00:44:11] Graham Hancock:  
 Oh yes, very much so. We feel that fair debate is very important because we don't claim what they claim. We don't claim to be the sole source of knowledge on this subject. Our main role is to raise questions and to show that so far the questions have not been answered. But we think that the best way forward is through constructive debate and dialogue. And we'll all be presenting papers at that conference, but we would like Egyptologists to come and present papers, and we will set up a forum for debate where these issues can be openly aired in front of the public. And no, they certainly won't be ganged up on, and that's more than we can say for what they've done to us over the years.

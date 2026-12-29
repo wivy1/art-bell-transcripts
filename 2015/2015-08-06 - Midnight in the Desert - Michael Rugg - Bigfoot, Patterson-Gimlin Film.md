@@ -136,7 +136,19 @@ Oh, I bet you have. In your view, is the Abominable Snowman and Bigfoot the same
 I don't believe so.
 
 [00:13:43] Art Bell:  
-You don't think so? All right, but hold that thought. Hold that thought. We have to take a break, and I better take it. Not the same thing. Why couldn't it be the same thing? Same fur, same height, same look. One's cold, one's not. Seems to me it could be the same thing. When we get back, we'll ask about that. I'm Art Bell, and this is Midnight in the Desert.
+You don't think so? All right, but-
+
+[00:13:44] Michael Rugg:  
+No.
+
+[00:13:44] Art Bell:  
+Oh, yeah. Hold that thought. Hold that thought.
+
+[00:13:46] Michael Rugg:  
+Okay.
+
+[00:13:46] Art Bell:  
+We have to take a break, and I better take it. Not the same thing. Why couldn't it be the same thing? Same fur, same height, same look. One's cold, one's not. Seems to me it could be the same thing. When we get back, we'll ask about that. I'm Art Bell, and this is Midnight in the Desert.
 
 [00:15:44] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
@@ -178,7 +190,13 @@ Yes,
 Through what's called the survival of the fittest.
 
 [00:20:13] Art Bell:  
-Yes, and while we're here, is Bigfoot an endangered species?
+Yes, and while we're here-
+
+[00:20:16] Michael Rugg:  
+Mm-hmm.
+
+[00:20:16] Art Bell:  
+Is Bigfoot an endangered species?
 
 [00:20:21] Michael Rugg:  
 Well, I don't believe so. But I think that with the current condition and with as many people now involved in Bigfoot hunting, so we call it, I think that they may become endangered as more people are willing to believe that they exist. There, I think, are going to be more people who want to go out and shoot one.

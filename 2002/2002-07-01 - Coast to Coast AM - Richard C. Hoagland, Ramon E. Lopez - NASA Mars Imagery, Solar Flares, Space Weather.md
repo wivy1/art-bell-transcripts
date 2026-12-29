@@ -401,7 +401,13 @@ they told me last week. By the way, they called again this afternoon after the c
 Yes.
 
 [00:29:13] Richard C. Hoagland:  
-They told us last week that the reason this was happening is because, pursuant to Dr. Weiler's initiative in May of 2001, the system was just kind of getting around to being responsive. And I brought this up with Garvin. I said we had from our administration sources word that you guys are being cooperative now because you've basically been told to be cooperative by the White House. And he did not deny the statement. But what he did do was to put a lot of interesting stuff on the table. So in the time we got remaining, let me run through the list very quickly because I'm extremely encouraged by this conversation. Yeah, go ahead. And I don't say that lightly.
+They told us last week that the reason this was happening is because, pursuant to Dr. Weiler's initiative in May of 2001, the system was just kind of getting around to being responsive. And I brought this up with Garvin. I said we had from our administration sources word that you guys are being cooperative now because you've basically been told to be cooperative by the White House. And he did not deny the statement. But what he did do was to put a lot of interesting stuff on the table. So in the time we got remaining, let me run through the list very quickly because I'm extremely encouraged by this conversation.
+
+[00:29:52] Art Bell:  
+Yeah, go ahead.
+
+[00:29:52] Richard C. Hoagland:  
+And I don't say that lightly.
 
 [00:29:54] Art Bell:  
 No, go ahead.

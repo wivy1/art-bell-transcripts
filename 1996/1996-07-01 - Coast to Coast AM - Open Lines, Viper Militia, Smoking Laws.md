@@ -2159,10 +2159,10 @@ Yeah, they should go out and do something good for the community and say, look, 
 Mm-hmm.
 
 [02:08:45] Caller 35 (Mike):  
-I mean, I right now I wouldn't want to be associated with a militia group, and I'm really I'm not eligible. I'm a member of the National Guard. In fact, one of the buildings they planned to blow up was very close to where I do duty once a month. That's right.
+I mean, I right now I wouldn't want to be associated with a militia group, and I'm really I'm not eligible. I'm a member of the National Guard. In fact, one of the buildings they planned to blow up was very close to where I do duty once a month.
 
-[02:08:58] Art Bell:  
-That's exactly right. The armory building there.
+[02:08:56] Art Bell:  
+That's right. That's exactly right. The armory building there.
 
 [02:09:00] Caller 35 (Mike):  
 Yeah, that was just up the hill.
@@ -3259,19 +3259,19 @@ Last time I saw you, we were head for Hong Kong.
 Oh, that's right.
 
 [02:43:55] Caller 52 (Nick):  
-You get a little bit of misinformation on that. Our smoke-free early monsoon, southern
+You get a little bit of misinformation on that. Our smoke-free early monsoon, southern valley.
 
 [02:44:01] Art Bell:  
-Valley. Yeah.
+Yeah.
 
 [02:44:02] Caller 52 (Nick):  
-Little misinformation. It's not against a lot of smoke on the street. What they have removed is ashtrays or your smoking areas outside of buildings, waiting to get in
+Little misinformation. It's not against the law to smoke on the street. What they have removed is ashtrays or your smoking areas outside of buildings, waiting to get in.
 
 [02:44:14] Art Bell:  
-From all
+Yeah.
 
 [02:44:14] Caller 52 (Nick):  
-Your government offices, all your
+From all your government offices, all your
 
 [02:44:16] Art Bell:  
 Okay, but everybody's been calling and saying not within so many feet of a public building, like a you know a store or whatever.

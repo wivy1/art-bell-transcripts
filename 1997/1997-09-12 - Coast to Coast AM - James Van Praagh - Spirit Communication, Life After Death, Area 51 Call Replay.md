@@ -839,13 +839,13 @@ The only sense that I get really, Art, is that people will be definitely becomin
 All right. Here's the fax. Can you please ask James the following? My dad died of lung cancer in 1995. During his last few years, he treated my mother and myself horribly. Only in his last week of life did we find that the cancer had spread to his brain and probably accounted for the things he did. When he died, he took his cats. Each time we took his cats, each time when I found myself thinking about him and what he'd done, his 18-year-old cat would stand up and stare into space. At one point, I took a picture, below which he includes in the fax, and captured a white ball of light.
 
 [00:55:46] James Van Praagh:  
-Spirit light.
+Mm-hmm. Spirit light. Mm-hmm.
 
 [00:55:46] Art Bell:  
-Uh huh. Is this spirit trapped here because of the things he did, even though he was under the influence of an illness? Mm.
+Uh huh. Is this spirit trapped here because of the things he did, even though he was under the influence of an illness?
 
-[00:55:54] James Van Praagh:  
-Very interesting.
+[00:55:53] James Van Praagh:  
+Mm. Very interesting.
 
 [00:55:55] Art Bell:  
 And I've got a picture of this ball of light. It's pretty weird.
@@ -1002,10 +1002,10 @@ I've got the September-October. Somebody sent just sent it to me. 1997 Backwoods
 Yes, yes, definitely. It is now in so many ways. I've done it.
 
 [01:11:15] Art Bell:  
-My God! You've done it. You've done it.
+My God! You've done it. You've done it. Right. Exactly.
 
-[01:11:17] James Van Praagh:  
-Right. Exactly. Well, you've probably heard of Dr. Brian Weiss, Many Lives, Many Masters.
+[01:11:19] James Van Praagh:  
+Well, you've probably heard of Dr. Brian Weiss, Many Lives, Many Masters.
 
 [01:11:23] Art Bell:  
 Yes.
@@ -1248,25 +1248,43 @@ Is it possible to do what you do on a medium like this on radio? Can you actuall
 I have done it before. Yes.
 
 [01:27:31] Art Bell:  
-You have. Huh. You're not on your portable phone again, are you?
+You have.
+
+[01:27:32] James Van Praagh:  
+Uh-huh.
+
+[01:27:32] Art Bell:  
+You're not on your portable phone again, are you?
 
 [01:27:35] James Van Praagh:  
 I'm not on my portable phone now.
 
 [01:27:36] Art Bell:  
-Oh, because it's got kind of an echo to it. Okay,
+Oh, because it's got kind of an echo to it.
 
 [01:27:38] James Van Praagh:  
-Let me move my chair here.
+Okay, let me move my chair here.
 
 [01:27:40] Art Bell:  
-Okay. How was that?
+Okay.
 
-[01:27:43] James Van Praagh:  
+[01:27:41] James Van Praagh:  
+How's that?
+
+[01:27:42] Art Bell:  
 Better.
 
+[01:27:43] James Van Praagh:  
+Okay.
+
 [01:27:43] Art Bell:  
-Okay. Mucho better. Are you ready for the public?
+Mucho better.
+
+[01:27:44] James Van Praagh:  
+Mucho better.
+
+[01:27:45] Art Bell:  
+Are you ready for the public?
 
 [01:27:47] James Van Praagh:  
 Sure.
@@ -3090,7 +3108,13 @@ It depends. Sometimes suicides are very hard to come through, and sometimes it c
 Caller, is it possible that it wasn't suicide?
 
 [02:15:58] Caller 11 (Dave):  
-There were investigations. Several people involved that knew her very well knew that suicide was never, ever an option for this person. This girl would not do it. No.
+There were investigations. Several people involved that knew her very well knew that suicide was never, ever an option for this person.
+
+[02:16:06] James Van Praagh:  
+This girl would not do it.
+
+[02:16:07] Caller 11 (Dave):  
+No.
 
 [02:16:09] Art Bell:  
 Maybe somebody ought to look into that. All right, thank you. That's very interesting, and maybe that's why you couldn't get it right. East of the Rockies, you're on the air with James Van Praagh. Hello.
@@ -3768,7 +3792,13 @@ First of all, have you ever heard of a scientific journal called the Skeptical I
 Sure, they write about me all the time.
 
 [02:40:25] Caller 18:  
-They do. Okay. Well, I did notice your name in there.
+They do?
+
+[02:40:25] Art Bell:  
+Oh yeah.
+
+[02:40:25] Caller 18:  
+Okay. Well, I did notice your name in there.
 
 [02:40:27] Art Bell:  
 Oh yeah, I'm their favorite guy.

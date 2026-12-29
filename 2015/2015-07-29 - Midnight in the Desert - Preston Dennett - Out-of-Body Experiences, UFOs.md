@@ -1993,7 +1993,13 @@ People have been successful at doing this. Sort of a psychic, you know, investig
 Sort of time travel, actually.
 
 [01:57:31] Preston Dennett:  
-Right. Absolutely, we have the ability to do this. Time is not what we think it is. It's a on the physical plane, at least. It's a fault of perception. The truth is, time is simultaneous.
+Right. Absolutely, we have the ability to do this. Time is-
+
+[01:57:35] Art Bell:  
+Wow.
+
+[01:57:35] Preston Dennett:  
+Not what we think it is. It's a pers- on the physical plane, at least. It's a fault of perception. The truth is, time is simultaneous.
 
 [01:57:44] Art Bell:  
 All right, all the way across the country, Florida, DeLand, Florida. I think you're on the air.
@@ -2229,6 +2235,9 @@ Wow!
 
 [02:14:27] Preston Dennett:  
 To transfer your soul?
+
+[02:14:29] Art Bell:  
+Yeah.
 
 [02:14:29] Caller 10 (Donald):  
 Into another vessel, per se.

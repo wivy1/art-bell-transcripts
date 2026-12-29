@@ -678,7 +678,13 @@ I always accept that something can be faked. Now, when you get a computer photog
 Very convincing picture, and as I say, we know angels were there if those people got out alive.
 
 [01:15:39] Art Bell:  
-Well, the thing is that then there are the stories, the millions of stories that people have of apparent intervention by angels, I guess angels. You know, it's as good a word as any, I suppose.
+Well, the thing is that then there are the stories, the millions of stories that people have of apparent intervention by angels, I guess angels.
+
+[01:15:56] Brad Steiger:  
+Well-
+
+[01:15:56] Art Bell:  
+You know, it's as good a word as any, I suppose.
 
 [01:15:59] Brad Steiger:  
 It's as good a word as any.
@@ -1461,10 +1467,16 @@ right?
 Who's a kind of a fundamentalist mainstream kind of guy.
 
 [02:14:01] Brad Steiger:  
-Yeah, well,
+Yeah, well, yes.
 
 [02:14:02] Art Bell:  
-Yes. And he said that it is his view that those who have lived to see the formation of the nation of Israel will be the generation that will see the beginning of the end of it all. That that would be us.
+And he said that it is his view that those who have lived to see the formation of the nation of Israel
+
+[02:14:14] Brad Steiger:  
+Mm-hmm.
+
+[02:14:15] Art Bell:  
+will be the generation that will see the beginning of the end of it all. That that would be us.
 
 [02:14:26] Brad Steiger:  
 That would be us.
@@ -1485,7 +1497,7 @@ Sherry, of course, is the Bible prophecy buff, as wouldn't surprise you, of cour
 The Steiger household, yes.
 
 [02:15:21] Brad Steiger:  
-And we see things basically the same. I think she may be, you know, she would probably hear a little bit more to what Lindsey is feeling. I feel again that it's an opportunity for all. I guess the only objection I have to some points of view is that they seem to limit it to a certain group of people.
+And we see things basically the same. I think she may be, you know, she would probably adhere a little bit more to what Lindsey is feeling. I feel again that it's an opportunity for all. I guess the only objection I have to some points of view is that they seem to limit it to a certain group of people.
 
 [02:15:50] Art Bell:  
 Well, I really, really enjoyed. He was a wonderful interview. He was. He obviously believes everything that he says.

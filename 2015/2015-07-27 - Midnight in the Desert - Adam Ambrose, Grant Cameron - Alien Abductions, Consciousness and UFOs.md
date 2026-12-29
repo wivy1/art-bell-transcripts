@@ -198,7 +198,13 @@ Yes.
 And I also could see in my peripheral vision that the other two beings were standing near a couple other children. Now, the next thing I remember is that we were moving toward the craft.
 
 [00:18:35] Art Bell:  
-Oh, excuse me. I've really got to. I've got to ask. You said there was communication going on. What was imparted to you?
+Oh, excuse me.
+
+[00:18:35] Adam Ambrose:  
+And I do remember-
+
+[00:18:36] Art Bell:  
+I've really got to- I've got to ask. You said there was communication going on. What was imparted to you?
 
 [00:18:43] Adam Ambrose:  
 Well, see, that's the thing. I cannot remember it like a conversation, literally word for word.
@@ -512,7 +518,7 @@ Yeah, it has all the main factors. Like he talked about the Oz factor, where tim
 Apparently so. There's a janitor, if he's still alive. There would be the other school children, if they want to talk about it, and if their memories had not been wiped of this incident, all of that, right?
 
 [00:49:24] Grant Cameron:  
-Yeah, it's a major story. I mean, he said 50 to 70 kids. I mean, that's a major story.
+Yeah, it's a major story. I mean, he said 50 to 70 kids. I mean, that's a major, major story.
 
 [00:49:31] Art Bell:  
 Yes, it is.
@@ -521,7 +527,13 @@ Yes, it is.
 Major witnesses.
 
 [00:49:32] Art Bell:  
-Yes, yes, exactly. Was his story? And remember, he said he had been abducted since he was in the crib. I didn't pursue that, but I will with him. But obviously, all his life.
+Yes, yes, exactly. Was his story? And remember, he said he had been abducted since he was in the crib.
+
+[00:49:42] Grant Cameron:  
+Yeah.
+
+[00:49:42] Art Bell:  
+I didn't pursue that, but I will with him. But obviously, all his life.
 
 [00:49:48] Grant Cameron:  
 All almost all experiencers will describe this.

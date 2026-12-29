@@ -1047,10 +1047,10 @@ Feel at home there in those places.
 What about these really big things, like where you've got concerts with a gazillion people out there? Is that harder?
 
 [00:58:52] Willie Nelson:  
-Well, it's different in a way. It's not
+Well, it's different in a way. It's...
 
 [00:58:55] Art Bell:  
-As personal.
+Not as personal.
 
 [00:58:56] Willie Nelson:  
 It's not as personal and as being close up with, you know, 200 or 300 people in a club.

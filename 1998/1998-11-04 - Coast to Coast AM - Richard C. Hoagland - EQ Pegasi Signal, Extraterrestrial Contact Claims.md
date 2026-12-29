@@ -165,7 +165,7 @@ They do not. In fact, they say it might possibly be related, and then they never
 10 seconds.
 
 [00:15:28] Richard C. Hoagland:  
-That's it, boys and girls. They devoted a full 10 seconds to the possible discovery of the millennium.
+That's it, boys and girls. They devoted a full 10 seconds to the possible discovery of the millennium. And this is called-
 
 [00:15:35] Art Bell:  
 And then we had another large site that- wasn't it in Germany?- that said that they found nothing. What was it? Their quote, "except for a few anomalies."
@@ -634,10 +634,10 @@ If you just back up in the URL address a little bit, apparently you find some En
 He is a good man.
 
 [00:43:49] Art Bell:  
-Yes, he is. All right. So again, it is your belief, in summary, that this whole Pegasus business that was on GeoCities now covered with the scary NSA symbol, with all the information taken down, that in itself is very weird, is a well-orchestrated, and it was well-orchestrated, hoax to cover up part of it?
+Yes, he is. All right. So again, it is your belief, in summary, that this whole Pegasus business that was on GeoCities now covered with the scary NSA symbol, with all the information taken down, that in itself is very weird, is a well-orchestrated, and it was well-orchestrated, hoax to cover up, to cover-
 
-[00:44:13] Richard C. Hoagland:  
-I think part of it was a hoax. I'm beginning to think the Dore part was a hoax.
+[00:44:12] Richard C. Hoagland:  
+Well, I think part of it- I think part of it was a hoax. I'm beginning to think the Dore part was a hoax.
 
 [00:44:16] Art Bell:  
 To cover up the fact that there really is a signal?

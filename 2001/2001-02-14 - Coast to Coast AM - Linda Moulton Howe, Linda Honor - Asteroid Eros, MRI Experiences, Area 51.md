@@ -359,10 +359,10 @@ Well, I think what I've seen in the literature is some work that's been done in 
 Okay. Again, looking at least what I think are the two major possibilities: one that there's a physiological effect, and that's all it is, and the other that it's very real that the electromagnetic field is producing the ability to see what may normally be all around us. Do you give equal credibility to both possibilities?
 
 [01:14:29] Linda Honor:  
-I would suppose so. I think that that might be possible. Yeah.
+I would suppose so. I think that that might be possible.
 
-[01:14:35] Art Bell:  
-Well, I can't tell you how I'm feeling on tonight, and I know that you do it at risk of some ridicule from colleagues.
+[01:14:34] Art Bell:  
+Yeah. Well, I can't tell you how I'm feeling on tonight, and I know that you do it at risk of some ridicule from colleagues.
 
 [01:14:43] Linda Honor:  
 That's all right. I think sometimes when you're a pioneer and you're taking steps into unknown regions and blazing the path for others, sometimes it takes it requires some risk taking.
@@ -1973,10 +1973,13 @@ I was a prototype to become like to stop eating and to go into another dimension
 Hold it, back up! Back up! There was something you were going to tell me that you didn't want to talk about on the air, right?
 
 [02:55:35] Caller 12 (Holly):  
-Oh, that was you.
+Oh, that was you?
 
 [02:55:35] Art Bell:  
-Oh, what do you mean? That was me. Of course, I'm the only one here.
+Oh, what do you mean, that was me? Of course, I'm the only one here.
+
+[02:55:37] Caller 12 (Holly):  
+I didn't know that was you.
 
 [02:55:38] Caller 12 (Holly):  
 Okay.
@@ -2621,10 +2624,10 @@ So you're one of those people who like when you have some spare time, it's like,
 After that drive, after I heard that doctor talk about what it might do to your DNA, all that.
 
 [03:29:59] Art Bell:  
-Doctor this morning.
+Oh, the doctor this morning, yes.
 
 [03:30:00] Caller 16:  
-Yeah. Yeah. Well, I haven't. I've had about, I'd say, three or four. But the last one.
+Yeah. Well, I haven't. I've had about, I'd say, three or four. But the last one.
 
 [03:30:05] Art Bell:  
 Some of them probably totally unjustified, huh?

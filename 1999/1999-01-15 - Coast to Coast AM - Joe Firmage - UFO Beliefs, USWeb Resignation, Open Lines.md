@@ -1633,10 +1633,10 @@ Hi, Art. How are you?
 Fine.
 
 [03:12:25] Caller 8:  
-I had a solution to your left-handedness early. You know, they live nine years shorter than right-handed people. Why?
+I had a solution to your left-handedness early. You know, they live nine years shorter than right-handed people. Was the-
 
 [03:12:33] Art Bell:  
-Why?
+Why? Why?
 
 [03:12:34] Caller 8:  
 Well, if you think about it, the heart is actually located on more on the left side of the body than the right. So, if person is left-handed,

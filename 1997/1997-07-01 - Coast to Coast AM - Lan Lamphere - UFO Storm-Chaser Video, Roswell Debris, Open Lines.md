@@ -230,7 +230,7 @@ Well, Richard, with regard to the Australian city, did a great deal of research 
 I'd like to see it myself. I've got some of the other missions that Hamilton's furnished me.
 
 [00:14:43] Art Bell:  
-I understand. I'm holding this right now. With respect for Richard Hoagland, I would love to make an AVI file of it and upload it.
+Well, I'm- I understand. I'm holding this right now. With respect for Richard Hoagland, I would love to make an AVI file of it and upload it.
 
 [00:14:52] Caller 3 (John):  
 Mm-hmm.

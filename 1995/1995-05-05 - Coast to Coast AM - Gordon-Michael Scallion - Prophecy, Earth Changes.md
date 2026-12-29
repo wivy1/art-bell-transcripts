@@ -1046,13 +1046,19 @@ So so it's so it's even better than just a map. In other words, it is a map, but
 [01:35:24] Gordon-Michael Scallion:  
 Correct, and it gives you the stages, and it actually shows you with insets. This is what happens first. This is what happens second, and seventh, and third. So you can see see that. And we've been talking about the West Coast, but there's also going to be changes in the central portions of the states and the East Coast. That map I've made it affordable for people just to get it out. It's $12 plus a shipping charge.
 
-And the other item is to keep people informed is our newsletter. It's a monthly newsletter. It's called the Earth Changes Report. It's mailed out first-class mail, so I want to be sure that everybody gets it, that it's not not locked up in some post office because of bulk mail demands.
+And the other item is to keep people informed is our newsletter. It's a monthly newsletter. It's called the Earth Changes Report. It's mailed out first-class mail, so I want to be sure that everybody gets it, that it's not not locked up in some post office because of bulk mail
 
 [01:36:05] Art Bell:  
 Right.
 
+[01:36:05] Gordon-Michael Scallion:  
+demands.
+
+[01:36:06] Art Bell:  
+Right.
+
 [01:36:06] Gordon-Michael Scallion:  
-Right. So it gets there. We try to get it to people so they get it anywhere in the United States around the first two days of the month. It updates the predictions, and it also covers other visions I've seen in other areas. That's a valuable tool, and that's $36 for the year. And those things can be you can get those things through our toll-free number. We have a we have operators that are that with Service Bureau are 24 hours they're on duty right now, and that number is 1-800-628-7493.
+So it gets there. We try to get it to people so they get it anywhere in the United States around the first two days of the month. It updates the predictions, and it also covers other visions I've seen in other areas. That's a valuable tool, and that's $36 for the year. And those things can be you can get those things through our toll-free number. We have a we have operators that are that with Service Bureau are 24 hours they're on duty right now, and that number is 1-800-628-7493.
 
 [01:36:43] Art Bell:  
 7493\. In other words, you've got a staff on right now.
@@ -1521,8 +1527,8 @@ I mean, everything is perfect. And you look at this thing and you say, there is.
 [02:16:59] Art Bell:  
 And gave up. I heard that. Yes.
 
-[02:17:01] Gordon-Michael Scallion:  
-They and they used everything, technology, the whole nine yards, and they could not do it.
+[02:17:00] Gordon-Michael Scallion:  
+Yeah. They - and they used everything, technology, the whole nine yards, and they could not do it.
 
 [02:17:05] Art Bell:  
 Gordon, stand by. God, this is fascinating stuff. A lot of new stuff. If you would like to order a copy of this program, please be patient. The lines, of course, are jammed, but they are open 24 hours a day, throughout the weekend and the week. The number is 1-800-917-4278. 1-800-917-4278. We'll be right back.

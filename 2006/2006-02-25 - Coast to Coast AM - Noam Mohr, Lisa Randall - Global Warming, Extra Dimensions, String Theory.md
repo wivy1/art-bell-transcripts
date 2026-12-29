@@ -290,7 +290,13 @@ The way that modern animal agriculture has become is a perversion of what most p
 That's right.
 
 [00:28:26] Noam Mohr:  
-Where they're just living in their own filth and they can't move and they're often subjected to mutilations or starvations or they're treated as objects not as animals and that has brought a lot of concern from animal welfare groups. But one of the downsides is that these conditions are extremely unhealthy for the animals and it's no surprise that diseases like bird flu explode in conditions like these or that these mad cow disease, Johne's disease, and all sorts of other problems are arising as a result.
+Where they're just living in their own filth and they can't move and they're often subjected to mutilations or starvations or they're treated as objects not as animals and that has brought a lot of concern from animal welfare groups. But one of the downsides is that these conditions are extremely unhealthy for the animals and it's no surprise that diseases like bird flu explode in conditions like these or that these mad cow disease -
+
+[00:28:55] Art Bell:  
+Mm-hmm.
+
+[00:28:55] Noam Mohr:  
+Johne's disease, and all sorts of other problems are arising as a result.
 
 [00:28:59] Art Bell:  
 I didn't intend to ascribe any motive to Mother Nature. Mother Nature doesn't get angry; she gets even. And so, in other words, when a problem is of disproportionate size, I guess the environment tries to act in some way to correct that. Would that be fair?
@@ -719,7 +725,19 @@ It does, and we've seen lots of evidence for it. Now we see multiple images of o
 So then, light would have to. Could you say that light would have some gravitational effect of its own?
 
 [00:59:41] Lisa Randall:  
-Indeed, indeed it does. Anything that experiences gravity is also affecting the gravitational field. Yes, in the example I gave, I was considering one light ray bending around an enormous star. So that's why the star's gravitational field was more important. But certainly, light can create its own gravity if it carries energy. Anything that carries energy affects the gravitational field. Yeah.
+Indeed, indeed it does. Anything that experiences gravity is also affecting -
+
+[00:59:45] Art Bell:  
+Gravity.
+
+[00:59:45] Lisa Randall:  
+The gravitational field.
+
+[00:59:47] Art Bell:  
+Yes -
+
+[00:59:47] Lisa Randall:  
+In the example I gave, I was considering one light ray bending around an enormous star. So that's why the star's gravitational field was more important. But certainly, light can create its own gravity if it carries energy. Anything that carries energy affects the gravitational field. Yeah.
 
 [01:00:02] Art Bell:  
 Wow, I'm trying to digest that. Light.

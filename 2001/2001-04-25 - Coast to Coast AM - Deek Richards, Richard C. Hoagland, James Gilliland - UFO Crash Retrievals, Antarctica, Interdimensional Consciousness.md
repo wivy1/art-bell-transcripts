@@ -1259,7 +1259,19 @@ Yes.
 Was everybody rounded up?
 
 [00:49:27] Deek Richards:  
-Yes, everybody was rounded up. We had to drive back to the garrison area. We weren't allowed to speak to anybody. We were put onto a bus out of the field area and shipped up the hill to the 11th ACR kaserne where the 11th ACR was, where they had the barracks and everything. Right. And we were put into one barracks. It was the first and the 13th. And we were on the first floor. And they put us all in there. And when this- when the full-bird colonel come walking in, and this was our debriefing. And well, if you want to call it debriefing, what it was, I do. You're reading the riot act.
+Yes, everybody was rounded up. We had to drive back to the garrison area. We weren't allowed to speak to anybody. We were put onto a bus out of the field area and shipped up the hill to the 11th ACR kaserne where the 11th ACR was, where they had the barracks and everything.
+
+[00:49:49] Art Bell:  
+Right.
+
+[00:49:50] Deek Richards:  
+And we were put into one barracks. It was the first and the 13th. And we were on the first floor. And they put us all in there. And when this- when the full-bird colonel come walking in, and this was our debriefing. And well, if you want to call it debriefing, what it was-
+
+[00:50:10] Art Bell:  
+I do, yeah.
+
+[00:50:11] Deek Richards:  
+Read the riot act.
 
 [00:50:12] Art Bell:  
 Okay, what did they say to you?

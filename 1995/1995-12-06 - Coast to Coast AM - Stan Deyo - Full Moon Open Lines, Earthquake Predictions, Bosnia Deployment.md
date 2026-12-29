@@ -689,10 +689,10 @@ Live out your life in Switzerland.
 Yeah, anyway, you know, because it's a nice country and it's neutral.
 
 [01:08:47] Art Bell:  
-Well, I'm not sure it's exempt. I haven't had a good look at the map. I don't know what the Swiss have to face, but. Yeah.
+Well, I'm not sure it's exempt. I haven't had a good look at the map. I don't know what the Swiss have to face, but-
 
-[01:08:53] Caller 12 (Joe):  
-Hey, anyway, what about the Bosnia and Bosnia Herzegovina? It's the Mujahideen and the Shiite Muslims over there. How come Bill Clinton's backing a some terrorist organizations there?
+[01:08:54] Caller 12 (Joe):  
+Yeah. Hey, anyway, what about the Bosnia and Bosnia Herzegovina? It's the Mujahideen and the Shiite Muslims over there. How come Bill Clinton's backing a some terrorist organizations there?
 
 [01:09:08] Art Bell:  
 Well, the Mujahideen are supposed to be moving on out.

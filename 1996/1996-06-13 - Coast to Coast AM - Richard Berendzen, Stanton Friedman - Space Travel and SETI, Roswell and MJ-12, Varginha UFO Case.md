@@ -845,7 +845,7 @@ No, I certainly don't think so. I know that there are people who do believe that
 Right.
 
 [01:22:23] Richard Berendzen:  
-What people like to do is to point out things which are rather vaguely stated, and then try to interpret it after the fact and say this is what it was referring to, and pick any event at any time, and you can make some sort of a claim. You don't have to be an Nostradamus to do that. I can make vague enough statements, and sometime within the next 10 years, 100 years, 1,000 years, there's going to be something that's sort of going to seem like it. But does that mean I'm seeing the future?
+What people like to do is to point out things which are rather vaguely stated, and then try to interpret it after the fact and say this is what it was referring to, and pick any event at any time, and you can make some sort of a claim. You don't have to be an Nostradamus to do that. I can make vague enough statements, and sometime within the next 10 years, 100 years, 1,000 years, there's going to be something that's sort of going to seem like it. But does that mean I'm seeing the future? No.
 
 [01:22:52] Art Bell:  
 And the quatrains indeed were sort of vague and seem to apply to many things. All right. One other question, kind of far out, from a physicist's point of view, what is a ghost?

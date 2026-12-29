@@ -1448,10 +1448,10 @@ Yes, sir. Yep.
 Wow.
 
 [01:51:27] Caller 24 (Mike):  
-And they got streets closed. Some of the there's a couple of the main big streets that run through there. They got them blocked
+And they got streets closed. Some of the there's a couple of the main big streets that run through there. They got them blocked off.
 
 [01:51:32] Art Bell:  
-Off. Holy smokes! And all of this because of a couple of rats.
+Holy smokes! And all of this because of a couple of rats.
 
 [01:51:36] Caller 24 (Mike):  
 Well, he's got like 16 of them in there, I guess.
@@ -2766,7 +2766,7 @@ Mm-hmm. I agree.
 But that's something for y'all to sleep on.
 
 [02:49:11] Art Bell:  
-All right. Thank you. We're not sleep on. No, he's right. He certainly is correct. It is the worst of all scenarios. When the first when the thing happened in Oklahoma City, I was wishing, hoping, praying that it was foreign. Because of the divisive nature of domestic violence. And now that would be the worst thing that could ever happen. If TWA 800 was brought down by domestic terrorism of some kind, oh God, help us. That'd just rip this country apart. If it was brought down by our own military by mistake and covered up, same deal. Rip this country up. So it's the last thing you want to happen.
+All right. Thank you. Or not sleep on. No, he's right. He certainly is correct. It is the worst of all scenarios. When the first when the thing happened in Oklahoma City, I was wishing, hoping, praying that it was foreign. Because of the divisive nature of domestic violence. And now that would be the worst thing that could ever happen. If TWA 800 was brought down by domestic terrorism of some kind, oh God, help us. That'd just rip this country apart. If it was brought down by our own military by mistake and covered up, same deal. Rip this country up. So it's the last thing you want to happen.
 
 [02:50:00] Art Bell:  
 First-time caller line, you're on the air. Hello.
@@ -3153,13 +3153,19 @@ Hey, the Flight 800 thing about a week, maybe a week and a half ago, in the Omah
 Well, what about the military officers who were on a commercial flight and said it was a missile?
 
 [03:08:08] Caller 46 (Mike):  
-I guess
+I guess they were not credible.
 
 [03:08:09] Art Bell:  
-How did they discred? Not credible,
+How did they dis- Not credible, huh?
 
 [03:08:11] Caller 46 (Mike):  
-Huh? Well, according to this FBI guy, you know, they just discounted said most of these people probably had heard things on the news or whatever. And well, I'm sure there was a lot of that. Where they were making up their stories.
+Well, according to this FBI guy-
+
+[03:08:13] Art Bell:  
+Uh-huh.
+
+[03:08:14] Caller 46 (Mike):  
+You know, they just discounted said most of these people probably had heard things on the news or whatever. And well, I'm sure there was a lot of that. Where they were making up their stories.
 
 [03:08:24] Art Bell:  
 Yep, I'm sure there was a lot of that. There always is.
@@ -3303,10 +3309,16 @@ We
 Versus versus the response time after the radio call to get the patrol car to the scene of the break-in.
 
 [03:12:29] Caller 47 (Sean):  
-Certainly, and we will get there as fast as we can, as readily as possible. The higher the priority call. What I believe in is what we call life over property. We go over to life-threatening things over the property
+Certainly, and we will get there as fast as we can, as readily as possible. The higher the priority call. What I believe in is what we call life over property. We-
+
+[03:12:39] Art Bell:  
+Sure.
+
+[03:12:39] Caller 47 (Sean):  
+We go over to life-threatening things over the property issues.
 
 [03:12:41] Art Bell:  
-Issues. Of course.
+Of course.
 
 [03:12:42] Caller 47 (Sean):  
 And a lot of people don't consume that. But if I can ask one more question, sir.

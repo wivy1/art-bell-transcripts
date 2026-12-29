@@ -847,10 +847,10 @@ Yeah, I think it's. I'm very positive about that. I think there's a very good ch
 Well, that would mean though that they would have space travel and would have been either here or near, right? Because we've only been transmitting radio and television waves so long,
 
 [00:50:21] David Darling:  
-Right? But yeah, that's true. That those radio waves have probably only gone out, you know, maybe 50 light years or so, or 60, 70 light years.
+Right? But yeah, that's true. That those radio waves have probably only gone out, you know, maybe 50 light years or so, or 60, 70 light years. Not very far.
 
 [00:50:29] Art Bell:  
-Not very far, exactly.
+No, exactly. Exactly.
 
 [00:50:30] David Darling:  
 But nevertheless, you would be able to detect life signs, you know, signs of advanced life, even plant life, for example, by detecting the gases in the atmosphere that are released by, for example, oxygen-producing plants.
@@ -1219,10 +1219,10 @@ You think they could then be in our backyard, which raises the question. I mean,
 Yeah, well, it you know, there's no really good reason for that. It's just that that's the way we started out, and you know, the early SETI search for extraterrestrial intelligence people that started out back in the '60s. They were radio astronomers, you know, and you know, and they were communications engineers, and we. This was the era when we first built giant radio telescopes, so we had the capability for listening for signals at that period. And so we started doing it, and it just became the paradigm, you know. It just became the thing, the way SETI went, you know. It we it this whole field was inhabited by people who were brought up on you know ham radio, and they just like listening for signals from afar, and that's what they did, and it just became centre stage, and we ignored our own backyard. And the other reason, I think, that scientists have tended to look away from our own solar system for evidence of alien presence. Is the very fact of UFOs, you know, and the way you know UFOs have been, you know, elevated in some ways in the popular mind.
 
 [01:13:01] Art Bell:  
-Well, most astronomers huff and puff. Yeah,
+Well, most astronomers huff and puff, Professor.
 
-[01:13:05] David Darling:  
-Yeah, yeah. Scientists don't like to be associated with anything that they consider to be fringe or marginal because their jobs are at stake.
+[01:13:04] David Darling:  
+Yeah. Yeah, yeah. Scientists don't like to be associated with anything that they consider to be fringe or marginal because their jobs are at stake.
 
 [01:13:13] Art Bell:  
 So if they found it several thousand light years away, that'd be cool. But finding it here would just get you would just lose you your career.

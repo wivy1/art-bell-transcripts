@@ -865,13 +865,13 @@ I've had-
 All right.
 
 [01:22:00] Art Bell:  
-Oh, I've had calls, John. That's why I asked. All right, east of the
+Oh, I've had calls, John.
 
-[01:22:04] John Ronner:  
-Well, you would have been.
+[01:22:02] John Ronner:  
+Okay.
 
-[01:22:05] Art Bell:  
-West of the Rockies, you're on the air with John Ronner.
+[01:22:02] Art Bell:  
+That's why I asked. All right, east of the- Well, you would have been. West of the Rockies, you're on the air with John Ronner.
 
 [01:22:08] Caller 5 (Nancy):  
 Hi.
@@ -921,10 +921,16 @@ Wichita, Kansas. All right.
 [01:27:58] Caller 6:  
 I wanted to tell a story about my mother. She had a premonition or a dream the night before my grandfather was in a mining accident. His men had gone down and set a charge the day before, and the charge didn't go off, so he went down to check it himself. Well, anyway, in her dream, she dreamed that he was in an explosion and that he was hurt badly. Well, she went to take his lunch to him and begged him to come home, and he wouldn't come home. She told him what you know she had dreamed, and he didn't come home. And they went on. She and my grandmother went to Pittsburg, Kansas, and they had to come find them because he had been blown up in an explosion in the mine. He lost his eyesight and his body was all blue where the shot went into his body, and he almost died. A little Catholic nun took care of him and kept him alive for six months.
 
-But then, when he was 81 years old, she told me I was pregnant with my son and had to go back to Wichita, and couldn't stay with her while she was taking care of him at home. And she said, "I had a dream that Grandpa was going to die on my birthday, and he died on her birthday." Was really a strange experience.
+But then, when he was 81 years old, she told me I was pregnant with my son and had to go back to Wichita, and couldn't stay with her while she was taking care of him at home. And she said, "I had a dream that Grandpa was going to die on my birthday." And he died on her birthday.
 
-[01:29:29] John Ronner:  
-I think we're all there's evidence that when tragedy is about to strike, that we may be aware on a subconscious level, or there may be a spiritual prompting from the other side about this. However, you want to interpret it. The parapsychologist at the University of Virginia, Ian Stevenson, did a famous study on coincidences and premonitions surrounding the sinking of the Titanic that became a classic. Very often, people seem to be aware through dreams or through hunches that something is about to happen.
+[01:29:26] Art Bell:  
+Hmm.
+
+[01:29:28] Caller 6:  
+Was really a strange experience.
+
+[01:29:31] John Ronner:  
+I think we're all- There's evidence that when tragedy is about to strike, that we may be aware on a subconscious level, or there may be a spiritual prompting from the other side about this. However, you want to interpret it. The parapsychologist at the University of Virginia, Ian Stevenson, did a famous study on coincidences and premonitions surrounding the sinking of the Titanic that became a classic. Very often, people seem to be aware through dreams or through hunches that something is about to happen.
 
 W. E. Cox, a researcher in the 1950s, conducted a study of railroad accidents, and he discovered that there was a statistically significant drop-off in ridership on trains that were doomed to crash on the days that they actually did crash. And there was a further drop-off in ridership in the cars that suffered the worst damage. He called this phenomenon accident avoidance, and his theory was that people were aware subconsciously that the accident was about to occur, and probably in most cases without any conscious knowledge, they simply stayed away. Maybe they lingered over breakfast a little bit longer and were late, like the members of the Westside Baptist Church that we talked about earlier. I think in most cases, when we experience something like this, it often does occur subconsciously.
 
@@ -1147,8 +1153,11 @@ Kind of in between the Rockies. Anyway, I'm sure you've heard. I think I heard y
 [01:47:18] Art Bell:  
 Yes.
 
-[01:47:18] Caller 10:  
-Yeah. It's a trick, according to people.
+[01:47:18] John Ronner:  
+Yeah.
+
+[01:47:19] Caller 10:  
+It's a trick, according to people.
 
 [01:47:22] Art Bell:  
 It's true, sir. Thank you. Let me relate this, John. An old friend of mine who is a UFO buff, almost the granddaddy of UFO investigation in this country, John Lear, the son of Bill Lear, who you know the Lear Jet guy, once said that it had been said to him, and he passed on to me, and it has driven me crazy ever since. He said, "Don't go to the light; it's a trick. Go to the darkness." I have never been bothered so much by a statement in all my life. You know, it seems so easy. Light is good; darkness is bad. Yeah, it's a trick. Go to the darkness. Any comments?
@@ -1337,13 +1346,10 @@ Recently, I underwent a most profound spiritual awakening within my own self aft
 All right. Well, we're way short on time. Do you have a question?
 
 [01:58:21] Caller 14 (Sanaka):  
-I wanted to ask you what you or your guest knew about the new star,
+I wanted to ask you what you or your guest knew about the new star.
 
 [01:58:27] Art Bell:  
-John.
-
-[01:58:28] Caller 14 (Sanaka):  
-New star.
+John? New star?
 
 [01:58:29] John Ronner:  
 Well, I'll have to ask you about that, Sanaka. Could you inform me?

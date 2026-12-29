@@ -1423,7 +1423,7 @@ Well, you can even observe, Terence, a macrocosm of that in your own life. In ot
 Well, you put your finger on it when you said we see this pattern even macrocosmically in our own lives. We see it in history. We see it in the planet's history. We see it at every scale where we define time, and I maintain right down to a few minutes or a few milliseconds, and that in a way we have to switch lenses when we look at nature. And probability theory carries you from complete ignorance to a blurry vision of how nature works. Then, if you will turn your attention toward time and actually propound a more complex model than simply that time is invariant, then the rest of nature will snap into being. The part we can't understand yet: societies, processes. This is where our thing is not yet ready for prime time scientific explanation.
 
 [03:44:13] Art Bell:  
-When you this new drug that you have been so enthusiastic about recently. What is, even though in real time or linear time it's only a few minutes, what is your perception during that trip on DMT?
+When you do this new drug that you have been so enthusiastic about recently. What is, even though in real time or linear time it's only a few minutes, what is your perception during that trip on DMT?
 
 [03:44:33] Terence McKenna:  
 Well, concerning time, you mean?

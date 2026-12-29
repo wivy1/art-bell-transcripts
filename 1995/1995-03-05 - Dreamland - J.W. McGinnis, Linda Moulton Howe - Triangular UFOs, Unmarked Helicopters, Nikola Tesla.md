@@ -919,10 +919,16 @@ For a decade, we've been more or less disinterested in the moon, and now all of 
 Well, there's quite a few things that are going on there, Art, but from several different angles. First off, some of the early photography that was released from the different vehicles that circumvented or went around the moon and so forth.
 
 [01:08:43] Art Bell:  
-Yes.
+Yes. Yes.
 
 [01:08:44] J.W. McGinnis:  
-Yes. There are some items that have shown up on the photography that they cannot explain, and in one of the earlier books in Art, I forgot the name of it right offhand, but it had something to do with anomalies on the moon.
+There are some items that have shown up on the photography that they cannot explain, and in
+
+[01:08:49] Art Bell:  
+That's right.
+
+[01:08:49] J.W. McGinnis:  
+One of the earlier books, and Art, I forgot the name of it right offhand, but it had something to do with anomalies on the moon.
 
 [01:08:56] Art Bell:  
 Oh, absolutely.

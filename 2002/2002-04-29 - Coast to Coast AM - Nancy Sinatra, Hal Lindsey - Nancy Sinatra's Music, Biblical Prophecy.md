@@ -869,7 +869,7 @@ We're so close to a war there now.
 Exactly, and this is exactly what is predicted? For instance, in the prophecies of Ezekiel, 2,650 years ago, he predicted this in chapters 36 through 39. He takes us right through a systematic, chronological order of what would happen. He talks about them returning to a land that would be completely destroyed. That would be like the surface of the moon. That would be so destroyed, and that when these people would begin to return, that the land would begin to respond to them. And then he talks about the fact that all the people of the surrounding nations who had usurped that land would begin to fight against them, and that they would. Of course, all of the surrounding nations are Muslim.
 
 [01:21:08] Art Bell:  
-Now, in your view, even with the best of intentions of our president and people all over the world, I mean, even the even some nations that have not made peace overtures are making them now. Will all of that ultimately, predictably, inevitably fail?
+Hal, in your view, even with the best of intentions of our president and people all over the world, I mean, even the even some nations that have not made peace overtures are making them now. Will all of that ultimately, predictably, inevitably fail?
 
 [01:21:29] Hal Lindsey:  
 Yes, it will. There will be a time. There's a time coming when a great leader will rise in Rome, and he will become the leader of the European nations over there. He will go in and he will make a kind of a peace between these two ancient peoples. You know, the really amazing thing is that the two peoples that are warring there are from the same forefather, Abraham, and they've been at odds with each other for 4,000 years. And so, the fact that they're warring with each other, it's all something that both in history and in prophecy. But according to these predictions, they will continue to be in a conflict until they draw the whole world into it. And this leader from Rome will appear to make a permanent solution to it. This will break down and war will break out, which will draw the whole world into it.
@@ -2165,7 +2165,7 @@ There are also discoveries being made here on Earth right now at an incredibly r
 Off Egypt, too.
 
 [03:46:42] Art Bell:  
-In India. I mean, just all over the world. Yes, off Egypt as well. That may lead some to believe that, gosh, the history as we thought it was isn't. How was to put it?
+In India. I mean, just all over the world. Yes, off Egypt as well. That may lead some to believe that, gosh, the history as we thought it was isn't. I don't know how else to put it.
 
 [03:47:00] Hal Lindsey:  
 It's true, and I believe that that is true.

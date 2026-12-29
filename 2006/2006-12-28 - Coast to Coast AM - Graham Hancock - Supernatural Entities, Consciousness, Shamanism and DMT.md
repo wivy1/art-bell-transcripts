@@ -621,8 +621,11 @@ All right. Well, all of this might be looked at by some as encouraging drug use.
 [01:37:01] Graham Hancock:  
 Yes.
 
+[01:37:01] Art Bell:  
+And -
+
 [01:37:03] Graham Hancock:  
-Grave danger. Grave danger of that. And I realize that I'm playing into the hands of the propagandists here by presenting a positive picture and a positive image of dimethyltryptamine. There's a couple of things I need to say about this. First of all, ayahuasca, the sacred brew of the Amazon, which has been drunk in the Amazon for at least 10,000 years, ayahuasca is completely legal throughout the Amazon region, and it is legal and it is protected under laws of religious freedom. More interestingly, ayahuasca is used in clinics, and more and more of them are opening all over the world to get people off hard drugs. People who are addicted to heroin and cocaine, after five sessions with ayahuasca, more than half of them abandon the addiction forever and never return to it. They and they don't have withdrawal symptoms. They go through an astonishing process of personal transformation where they realize they don't need that monkey on their back anymore.
+Grave danger of - grave danger of that. And I realize that I'm playing into the hands of the propagandists here by presenting a positive picture and a positive image of dimethyltryptamine. There's a couple of things I need to say about this. First of all, ayahuasca, the sacred brew of the Amazon, which has been drunk in the Amazon for at least 10,000 years, ayahuasca is completely legal throughout the Amazon region, and it is legal and it is protected under laws of religious freedom. More interestingly, ayahuasca is used in clinics, and more and more of them are opening all over the world to get people off hard drugs. People who are addicted to heroin and cocaine, after five sessions with ayahuasca, more than half of them abandon the addiction forever and never return to it. They and they don't have withdrawal symptoms. They go through an astonishing process of personal transformation where they realize they don't need that monkey on their back anymore.
 
 [01:38:00] Art Bell:  
 But that's not true in Great Britain or in America, is it?
@@ -775,7 +778,7 @@ What about all that Christ physically manifested according to the Bible on Earth
 Sorry, say again, Art.
 
 [02:06:47] Art Bell:  
-I I say, what about all of the physical manifestations of Christ? The things.
+I say, what about all of the physical manifestations of Christ? The things He did.
 
 [02:06:54] Graham Hancock:  
 Well, I would yes, I would say that Christ, you know, Christ, Christ, like all of us, was a spiritual being, but a very special spiritual being who manifested in a physical form for a certain period of time. Of course, there is the Gnostic tradition in Christianity, which argues that the physical appearance of Christ was an apparition, and that he was not a physical entity like the rest of us. That particular take on Christianity has been rather edited out of the record with the grotesque suppression of the Gnostics from the third century onwards. But they never regarded Christ as a fully physical being. They regarded him as all spirit who appeared in a physical form, but was not in fact physical. But I have no problem with these crossovers between the physical and the spirit realm. I think this is the human condition that we are beings who exist. It is our birthright to exist in multiple dimensions, and it's really a kind of mistake of the society we live in now, which is forcing us to focus our attention entirely on the material dimension and never consider the spiritual dimension at all, except in the sanitized, organized, and controlling way that mainstream modern religions have now offer us.

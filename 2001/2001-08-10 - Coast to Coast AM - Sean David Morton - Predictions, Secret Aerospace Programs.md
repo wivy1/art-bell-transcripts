@@ -743,7 +743,19 @@ No, it doesn't. Art, it doesn't have anything to do with being self-centered. It
 So yeah, but you know, I think it gets me in constant trouble, though.
 
 [01:53:16] Sean David Morton:  
-Well, because the people at the top look at it as being, it's chaos, it's anarchy. You can't not screen your calls. You can't have people calling in with their crazy theories. What, are you mad? This is balderdash.
+Well, because the people at the top look at it as being, it's chaos, it's anarchy. You can't not screen your calls.
+
+[01:53:22] Art Bell:  
+Oh, I know.
+
+[01:53:22] Sean David Morton:  
+You can't have people calling in with their crazy theories.
+
+[01:53:24] Art Bell:  
+I know.
+
+[01:53:24] Sean David Morton:  
+What, are you mad? This is balderdash.
 
 [01:53:26] Art Bell:  
 I know. Well, they don't quite come at it that way, but there are other ways. Believe me, there are other ways. So anyway.

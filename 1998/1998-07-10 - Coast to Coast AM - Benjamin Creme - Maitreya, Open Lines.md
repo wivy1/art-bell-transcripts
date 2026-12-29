@@ -1049,13 +1049,16 @@ I'm only joking.
 I see. All right. Okay. East of the Rockies, you're on the air with Benjamin Creme. Hello. Where are you, please?
 
 [01:26:47] Caller 5 (Arnold):  
-Yes, I'm Arnold, and I'm from St. Paul, and I wanted to ask Mr. Creme, does it bother him? Our two questions, actually, does it bother him that he's stating about my Master Jesus is with this other Master he's talking about, and it is ironic to me that this Maitreya, as he calls him, he's standing on the same platform as what they state to Antichrist. This ain't vile. This is what it states. I mean that he would come in doing peaceful things and then turn around after in the middle of a seven-year tribulation, three and a half years, to do the dirt that he's going to do, and I wanted to ask him specifically: How does he feel about the delusion that the devil was sent through this man, not up front, but come in as a choirboy?
+Yes, I'm Arnold, and I'm from St. Paul, and I wanted to ask Mr. Creme, does it bother him? Our two questions, actually, does it bother him that he's stating about my Master Jesus is with this other Master he's talking about, and it is ironic to me that this Maitreya, as he calls him, he's standing on the same platform as what they state to Antichrist. This ain't vile. This is what it states. I mean that he would come in doing peaceful things and then turn around after in the middle of a seven-year tribulation, three and a half years, to do the dirt that he's going to do, and I wanted to ask him specifically: How does he feel about the delusion that the devil was sent through this man, not up front, but come in as a choirboy and then go out as Hitler?
 
-[01:27:36] Art Bell:  
-But I get what you're saying. Yeah. Okay. There you are. I told you there'd be a lot of that.
+[01:27:36] Benjamin Creme:  
+Well, I get what you're saying. Yes. Well, of course-
+
+[01:27:38] Art Bell:  
+Yeah. Okay. There, there you are. I told you there'd be a lot of that.
 
 [01:27:40] Benjamin Creme:  
-You believe in that interpretation of your scriptures? I don't. I believe that the scriptures are real. They are prophetic and truth. But it is a question of how you interpret them. They are not meant to be taken literally. They are symbolic, and symbolically and esoterically interpreted, they show a very different picture to what your expectations, no doubt, are. But let's not try to be clever about this. The tree is known by its fruit. When you see Maitreya, when you experience his love, his wisdom, the insight, the mind which is crystal clear and can cut through to the heart of every problem and illuminate the problems for us, when you see his total, absolute compassion, I believe that you will have no difficulty in seeing him as he is, the Lord of Love. Return this time himself with Jesus and a whole group of other masters, some of whom were the disciples around Jesus in Palestine, who are now masters in their own right, and this will change your view not only of Maitreya but of the Bible interpretation which you take literally and accept as the pronounced truth.
+You believe, you believe in, in that interpretation of your scriptures? I don't. I believe that the scriptures are real. They are prophetic and truth. But it is a question of how you interpret them. They are not meant to be taken literally. They are symbolic, and symbolically and esoterically interpreted, they show a very different picture to what your expectations, no doubt, are. But let's not try to be clever about this. The tree is known by its fruit. When you see Maitreya, when you experience his love, his wisdom, the insight, the mind which is crystal clear and can cut through to the heart of every problem and illuminate the problems for us, when you see his total, absolute compassion, I believe that you will have no difficulty in seeing him as he is, the Lord of Love. Return this time himself with Jesus and a whole group of other masters, some of whom were the disciples around Jesus in Palestine, who are now masters in their own right, and this will change your view not only of Maitreya but of the Bible interpretation which you take literally and accept as the pronounced truth.
 
 [01:29:01] Art Bell:  
 All right. Oh...
@@ -1568,7 +1571,13 @@ Well, I think the one caller had a point. Why would Maitreya, even though we liv
 I don't know. You know what was interesting about this ad? Let's see. This appeared. Believe it or not, I saved this, Art. I don't know why, but I did. Appeared Sunday, April 25th, 1982.
 
 [02:00:17] Art Bell:  
-You're going to have to hold on during the break if you want to continue. All right. Well, then hold on. Back in '82, huh? I just don't understand why somebody of that stature would have to take out ads. But who am I? I'm Art Bell, actually.
+You're going to have to hold on during the break if you, if you want to continue.
+
+[02:00:20] Caller 14:  
+Sure will.
+
+[02:00:21] Art Bell:  
+All right. Well, then hold on. Back in '82, huh? I just don't understand why somebody of that stature would have to take out ads. But who am I? I'm Art Bell, actually.
 
 [02:02:01] Art Bell:  
 Well, something very disturbing has occurred. As you know, I'm a smoker, and it looks like I have smokers know. Every now and then, you lose the fire at the end of your cigarette. It came off intact and landed somewhere, and I can't find it. I originally thought it might have landed in my lap, which is a particularly upsetting thing for a smoker. And generally, you don't determine that it has dropped into your lap until it announces its unwelcome presence. That hasn't occurred, and I can't find it. I don't know where it's gone. So, up in smoke. Well, okay, Keith has done it again, and you would have to go looking for it otherwise. But if you will go to my website right now, under the latest website additions, there is something that says Who Is Maitreya, and if you click on that, you will go directly. I repeat, directly to a picture of Maitreya. I wonder how this photograph was captured. Anyway, if you're curious, there it is. Just go up to my website, `www.artbell.com`, and there will be that first item says Who Is Maitreya. Click on that and take a look and see who you think that looks like. Oh God! If we didn't get a photograph, he should have told us. Benjamin should have told us about that. Anyway, I would take it that would be Maitreya in one form or the real form or what, because he apparently morphs at other times. All right, back now to my caller. You're back on the air again.
@@ -2525,7 +2534,13 @@ Philadelphia area, all right.
 Linda Howe country.
 
 [02:38:36] Art Bell:  
-Linda Howe, Linda Moulton Howe country, yeah. Yes. All right.
+Linda Howe, Linda Moulton Howe country, yeah.
+
+[02:38:38] Caller 25 (Alan):  
+Yes.
+
+[02:38:39] Art Bell:  
+All right.
 
 [02:38:39] Caller 25 (Alan):  
 And the other night, a gentleman called in.
@@ -3143,13 +3158,13 @@ Please.
 Okay, stand by. We'll be right back. From the High Desert, this is Coast to Coast AM.
 
 [03:03:02] Art Bell:  
-Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Well, all right, from Terence the following: "Art, the eye of the needle is a place, a narrow passage where a camel can get through and barely get through loaded. Hence, a rich man like yourself, quite a presumption on your part, I must add, can get to heaven, but it's a rough passage." Thanks, Terence. Who says I'm rich? Besides, what is rich? Really not rich. First-time caller line, you're back on the air.
+Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Well, all right, from Terence the following: "Art, the eye of the needle is a place, a narrow passage where a camel can get through and barely get through loaded. Hence, a rich man like yourself, quite a presumption on your part, I must add, can get to heaven, but it's a rough passage." Thanks, Terence. Who says I'm rich? Besides, what is rich? Really not rich. First-time caller line, you're back on the air. Hi.
 
-[03:03:49] Caller 30 (Jeffrey):  
-Hi. Hi, hi there. Well, looks like I made it through the break. That's good. I'm from the U.S.
+[03:03:50] Caller 30 (Jeffrey):  
+Hi, hi there. Well, looks like I made it through the break. That's good. I'm from the U.S.
 
-[03:03:54] Art Bell:  
-It's true.
+[03:03:53] Art Bell:  
+You did. It's true.
 
 [03:03:55] Caller 30 (Jeffrey):  
 So, really, the main reason I called was, like I started to say, I've spent about a year and a half really digging into this whole Share International slash Benjamin Creme slash Maitreya bit.

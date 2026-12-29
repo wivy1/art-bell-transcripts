@@ -617,16 +617,16 @@ You listening to if you've been on the road?
 No, I look. I own a very large RV, 37-foot RV diesel, and when I'm out on the road, brother, it's the truckers who saved my butt. I can't tell you how many times. So, you don't you're preaching to the choir here, but it's going to be history. BPL is going to push it right out of the way, along with short wave and foreign broadcast, and man, we're going to look back on these as the good old days, my friend. I mean, I hope you're right about the truckers. I hope they'll be that angry.
 
 [00:41:51] Caller 12:  
-Well, I hope one thing the truckers will do, and if they will do this tonight, burn your phone lines up, burn it, and let's see just how mad these truck drivers can get. And
+Well, I hope one thing the truckers will do, and if they will do this tonight, burn your phone lines up, burn it, and let's see just how mad these truck drivers can get.
 
 [00:42:04] Art Bell:  
-Call who? Call you?
+And call who?
 
-[00:42:07] Caller 12:  
-Come call me.
+[00:42:06] Caller 12:  
+Call you!
 
 [00:42:07] Art Bell:  
-I'm about to have a guest on. No, look.
+Call me? I'm about to have a guest on. No, look.
 
 [00:42:10] Caller 12:  
 I know that.
@@ -872,13 +872,19 @@ Nevertheless, we don't understand how the macro communication or the quantum com
 That's right. That's correct.
 
 [00:57:33] Art Bell:  
-Okay, so there must
+Okay, so there must-
 
 [00:57:34] Michael Shermer:  
-That's a quantum level, not the macro level at which we live at.
+But that's a quantum level, not the macro level at which we live at.
 
 [00:57:39] Art Bell:  
-Well, I mean, if there's that much we don't know about the quantum process, then gee, reasonable speculation could go all over the place here.
+Well-
+
+[00:57:40] Michael Shermer:  
+I mean, it's not-
+
+[00:57:40] Art Bell:  
+If there's that much we don't know about the quantum process, then gee, reasonable speculation could go all over the place here.
 
 [00:57:49] Michael Shermer:  
 Okay, here's the problem: is that we have two mysteries. One is how does the quantum effects occur, and two, how do you explain consciousness from neurons firing?
@@ -950,10 +956,16 @@ Yeah.
 Yeah. Well, obviously if cold fusion was real, we'd have cold fusion machines in our kitchens by now, and we don't.
 
 [01:02:14] Art Bell:  
-Well,
+Well-
 
 [01:02:15] Michael Shermer:  
-And so this jumps into another interesting area. There's something wrong with the claimed effect if virtually no one can get it to occur again.
+And so-
+
+[01:02:16] Art Bell:  
+You know, this jumps into another interesting area.
+
+[01:02:16] Michael Shermer:  
+If the effect is- there's something wrong with the claimed effect if virtually no one can get it to occur again.
 
 [01:02:23] Art Bell:  
 Well, but that wasn't true. There were a number of universities that did, and then a number that didn't, and a big controversy. I'll grant you. And I'm not saying that cold fusion is real, although the experiments now have been relegated to Europe, as I'm sure you're aware.
@@ -2038,10 +2050,10 @@ Well, then there's God's will. I mean, that's most of these
 Diagnosed terminal cancers. The patients die. We only hear about the miraculous recoveries because, well, they're so unusual. But in fact, most people that get these kinds of cancers, they just die. No matter what new therapies they're trying, whatever placebo effects, whatever positive thinking, none of that has any effect. They just die. We don't hear about them. But the family members who are told, "Well, you know, you should have done this or you should have done that,"
 
 [02:09:14] Art Bell:  
-Maybe it works a little more on the margins, doctor. In other words, you're taking terminal cancer as your example. There's an awful lot more that's in between. Sure.
+Maybe it works a little more on the margins, doctor. In other words, you're taking terminal cancer as your example. There's an awful lot more that's in between, that-
 
-[02:09:25] Michael Shermer:  
-Clinical depression, headaches, things like that, are more subjective, and there the placebo effect has a much stronger effect.
+[02:09:24] Michael Shermer:  
+Sure. Clinical depression, headaches, things like that, are more subjective, and there the placebo effect has a much stronger effect.
 
 [02:09:32] Art Bell:  
 Listen, I okay, I've got to take a break here. We are indeed at the top of the hour. And when we come back, Doctor Michael Shermer is going to be all yours. He's a pretty bright guy, so you better come well armed, I would suggest. From the high desert in the middle of the night, I'm Art Bell.

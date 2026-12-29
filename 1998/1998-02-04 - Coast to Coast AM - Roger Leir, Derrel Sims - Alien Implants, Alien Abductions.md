@@ -1164,7 +1164,7 @@ No, that's true. Interestingly enough, the demand for us is greater overseas tha
 The other reason for that, Art, is that we've been promised a lot of things over the last year or two, and people ask us, "Please don't give things away." You know.
 
 [01:39:59] Art Bell:  
-Yeah. Yep. Yep.
+Yeah. Yep. Yep. Yep.
 
 [01:39:59] Roger Leir:  
 So, you know, who do you listen to? Because neither Derrel or myself are certainly experts, and you know, in Hollywood, there's some bad people here, and it's hard to tell whose advice to listen to. It's true. One thing we were told: don't give your stuff up at conferences. Stay away from the little, you know, bad television shows. So we have done some, you know, some fairly decent major television work, and most of the time we can we're in a position where we have an agent who was a producer here in Hollywood, and so we can kind of pick and choose. And I think we've done better on most. It doesn't mean that we don't get stung because, as you were a witness to the Lake County thing, which you didn't know, was I was filmed in there too.

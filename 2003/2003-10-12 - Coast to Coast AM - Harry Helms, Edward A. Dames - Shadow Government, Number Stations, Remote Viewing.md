@@ -26,10 +26,16 @@ That's not how I use the term. However, the shadow government, as I say in the b
 Uh huh. What are they up to?
 
 [00:08:20] Harry Helms:  
-Well, for example, they have, believe it or not, real plans for relocation of people in the event of a presidential national emergency, seizing your bank account, seizing your car, or telling you that you get to relocate to a certain part of the country and work at a specified job, whether you like it or not.
+Well, for example, they have, believe it or not, real plans for relocation of people in the event of a presidential national emergency, seizing your bank account, seizing your car, or telling you that you get to relocate to a certain part of the country and work at a specified job,
+
+[00:08:36] Art Bell:  
+All right.
+
+[00:08:36] Harry Helms:  
+Whether you like it or not.
 
 [00:08:37] Art Bell:  
-Why would they want? Well, I don't know. We can only handle these one at a time. Why would they want my bank account?
+Why would they want my- well, I don't know. We can only handle these one at a time. Why would they want my bank account?
 
 [00:08:43] Harry Helms:  
 Is part of controlling of the economy in the event of a national emergency. These plans have come about ever since the early days of the Cold War in response to a Soviet attack, and like many government programs, they kept growing and growing to the point that It's large and somewhat out of control now.
@@ -52,8 +58,8 @@ Yes.
 [00:09:54] Harry Helms:  
 And declared a national emergency. The problem is that it is the president who decides what is and what is not a national emergency. So the president could, by signing the appropriate executive order, in effect rule like a czar for, say, a period of up to six months before Congress could overrule him.
 
-[00:10:17] Art Bell:  
-Do you think that this power? Well, you have no way of knowing, of course, whether it will be used inappropriately. But that's obviously your concern.
+[00:10:14] Art Bell:  
+Mm-hmm. Do you think that this power- well, you have no way of knowing, of course, whether it will be used inappropriately. But that's obviously your concern.
 
 [00:10:26] Harry Helms:  
 That's the real concern, Art. We certainly do need some sort of standby emergency powers for the president in the event of a catastrophic event, say like if the September 11th attacks had been directed against the White House in the Capitol instead of the World Trade Center.

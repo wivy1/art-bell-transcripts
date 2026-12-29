@@ -656,10 +656,10 @@ California goes.
 California goes. I mean, it's. I think they've been hearing that for a long time now. But that is part of the prophecies. I think that that matches a lot of other prophecies from other prophets.
 
 [00:55:34] Art Bell:  
-They've been hearing it so long; it's almost a joke. Well,
+They've been hearing it so long; it's almost a joke, you know.
 
 [00:55:37] Lori Toye:  
-I'm sure it is. I can imagine it's kind of like, you know, Henny Penny, the sky is falling.
+Well, I'm sure it is. I can imagine it's kind of like, you know, Henny Penny, the sky is falling.
 
 [00:55:41] Art Bell:  
 Yeah.

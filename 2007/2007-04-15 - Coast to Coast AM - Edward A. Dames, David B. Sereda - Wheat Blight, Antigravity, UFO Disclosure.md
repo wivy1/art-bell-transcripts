@@ -633,7 +633,13 @@ All right. Well, what exactly did he demonstrate for you, and what did you captu
 Okay, the first thing is a very simple experiment. It's this little thing called a celt or a rattleback. If you look it up on Wikipedia, they were found in ancient Egypt and in England. In the in you know early explorers in England found these things. And essentially, what they are, they look like an ark or a canoe that you spin on your table. And I have one. In fact, I spin it. I should make a little video of this and put it on the internet. And what he says is, according to Newton, you know Galileo, Newtonian, Einstein's physics. Once you set something in motion, it tends to remain in motion unless it's acted on by an outside force. And all forces are equal in opposite directions. So your positive and negative forces in your atom. This is what physicists believe today, cancel each other out to a big fat zero. And I've always believed that wasn't true. I've always believed there's something called differentials. Now, when you spin this thing counterclockwise, it spins very freely. When you spin it clockwise, it starts to vibrate and rattles back and wants to go back counterclockwise. Now he says, as simple as that.
 
 [01:25:46] Art Bell:  
-Wait a minute, David. If you start something in motion, it does not continue in motion indefinitely
+Wait a minute, David. If you start something in motion,
+
+[01:25:49] David B. Sereda:  
+Mm-hmm.
+
+[01:25:50] Art Bell:  
+It does not continue in motion indefinitely
 
 [01:25:52] David B. Sereda:  
 Unless it's acted upon by an outside force. And the outside force is called inertia. Inertia is-
@@ -956,10 +962,16 @@ Well, I had a curious question. I know it didn't want to turn out to be a sighti
 What year?
 
 [02:08:48] Caller 6 (Danny):  
-It was the year of '97. It was going to be '98. It was the night before New Year's Eve.
+It was the year of '97. It was going to be '98.
+
+[02:08:51] David B. Sereda:  
+Mm-hmm.
+
+[02:08:52] Caller 6 (Danny):  
+It was the night before New Year's Eve.
 
 [02:08:53] David B. Sereda:  
-There were tons of sightings in Topanga and the Palisades during-
+There were tons of sightings in Topanga and the Palisades during those years.
 
 [02:08:56] Caller 6 (Danny):  
 Yeah, during that time. Yeah, we actually also seen the triangle one and it actually we were out in Malibu and we used to Baja around there on Mulholland but that's getting away but we also seen the triangle thing and it actually interfered with the our radio but we noticed we were mentioned like the radio is not on it's the tape player so but anyway yeah we were seeing these and they were doing all similar test flight patterns and then it would all come back to the initial area that they were hovering at and then we witnessed other several larger at the time we were they were like going you know lights and so we were just blown away fascinated just beyond you know, it was actually just changing their spectra of their religion. They had to like fight back. They were consciously seeing this, you know. Some of my friends and the spectra.

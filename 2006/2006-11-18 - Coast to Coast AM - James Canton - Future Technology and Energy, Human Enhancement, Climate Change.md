@@ -844,7 +844,13 @@ Yes, but by decreasing the salinity in places where the ocean is overly saline, 
 Why?
 
 [02:06:01] Caller 9 (Sean):  
-Why? Because it would, because it would reduce the overall saline content, and the fresh the ice would be less susceptible to melting.
+Why?
+
+[02:06:03] Art Bell:  
+Yes.
+
+[02:06:03] Caller 9 (Sean):  
+Because... because it would, because it would reduce the overall saline content, and the fresh the ice would be less susceptible to melting.
 
 [02:06:18] Art Bell:  
 The ice would oh, I see by having less salt. I don't think I necessarily follow that as logical. Right now, we are having a significant problem with ocean currents because of the decreasing salinity of many parts of the oceans, or at least that's my understanding of what the scientists are saying. That as much of the ice melts, we get less salinity in the oceans, and some of the ocean currents that we depend on for moderating climates, for example, Europe's climate, are in quite a bit of danger. So if we were to remove more salt from the oceans, which I guess with the process he talked about certainly would be possible, I'm not sure we wouldn't make the problem worse. I don't know. I'm obviously not a scientist, but it didn't sound right to me. West of the Rockies, you're on the air, Liz.

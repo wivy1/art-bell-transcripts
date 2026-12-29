@@ -95,7 +95,7 @@ Right.
 And you said they weighed 160 grams each.
 
 [00:05:33] Linda Moulton Howe:  
-Yeah, the five. And out of the 10 pieces that you sent, 8 of the 10 had a common denominator of each being 6 millimeters wide. So there were five that were perfectly square. There were two elliptical that were 6 millimeters by 8 millimeters, and the circle was 6 millimeters in diameter. So 6 millimeter seemed to be a constant at least in some of these dimensions, now on the, we'll call it the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual that anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawed off from something that's unknown. He thought that was strange that it should measure so exactly.
+Yeah, the five. And out of the 10 pieces that you sent, 8 of the 10 had a common denominator of each being 6 millimeters wide. So there were five that were perfectly square. There were two elliptical that were 6 millimeters by 8 millimeters, and the circle was 6 millimeters in diameter. So 6 millimeter seemed to be a constant at least in some of these dimensions, now on the, we'll call it the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientist thought was unusual that anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawed off from something that's unknown. He thought that was strange that it should measure so exactly.
 
 [00:06:26] Art Bell:  
 Hmm.
@@ -149,7 +149,7 @@ That we talked about.
 Yes.
 
 [00:11:34] Linda Moulton Howe:  
-And he said it was pure silver, shiny, appeared to have no other structural details. And at this point, it appears that though that at least is just aluminum, aluminum, aluminum, aluminum. And as he said to me, in this universe, where as far as we look, when we look at all of the elements and we look at the stars and the galaxies, we keep seeing the same spectrums of the same element. So if it is aluminum and aluminum and aluminum over and over and over again, what we do not know is function. We know we have aluminum on this planet. There must be aluminum throughout the universe and other places. But what are the function of these? And to this date, there is nothing about any of this that, to the scientists or even some of the people he has worked with and they have discussed, there is nothing that even indicates any kind of function from these pieces at this point.
+And he said it was pure silver, shiny, appeared to have no other structural details. And at this point, it appears that though that at least is just aluminum, aluminum, aluminum, aluminum. And as he said to me, in this universe, where as far as we look, when we look at all of the elements and we look at the stars and the galaxies, we keep seeing the same spectrums of the same element. So if it is aluminum and aluminum and aluminum over and over and over again, what we do not know is function. We know we have aluminum on this planet. There must be aluminum throughout the universe and other places. But what are the function of these? And to this date, there is nothing about any of this that, to the scientist or even some of the people he has worked with and they have discussed, there is nothing that even indicates any kind of function from these pieces at this point.
 
 [00:12:34] Art Bell:  
 In other words, no earthly use they can discern.

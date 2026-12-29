@@ -552,10 +552,10 @@ Yes, it is. It's nice to be able to tap into a full national audience and get al
 I'm calling from Santa Barbara, California.
 
 [00:48:51] Art Bell:  
-Okay, QSB country.
+Okay, QSB country. Yes.
 
-[00:48:52] Caller 8:  
-Yes. Yeah, Santa Barbara. We call it. Anyway, I declare November 8th the new Mexican Independence Day here in Santa Barbara.
+[00:48:53] Caller 8:  
+Yeah, Santa Barbecue, we call it. Anyway, I declare November 8th the new Mexican Independence Day here in Santa Barbara.
 
 [00:49:02] Art Bell:  
 Really?
@@ -2116,7 +2116,7 @@ Yes, and for that, for that, I shall not easily or soon forgive him. But he is g
 I know, but I wouldn't want him as president. I don't. I think he's wasting his time as far as running for president in ’96. There's too many people. Remember, you know, and it wasn't the Republicans that threw Mike Synar out in Oklahoma. It was the Democrats.
 
 [02:04:43] Art Bell:  
-Well, look, it's everybody that's been angry at the Democrats, even the Democrats. That's right.
+Well, look, it's everybody that's been angry at the Democrats, even the Democrats. That's right. You're absolutely correct.
 
 [02:04:48] Caller 35:  
 That's what I'm saying. The Democrats are just as angry as the Republicans. Republicans didn't do what happened Tuesday by themselves.
@@ -3221,7 +3221,7 @@ I'd be glad to do it.
 All right, Barb. I'll look for it.
 
 [02:52:50] Caller 51 (Barb):  
-Trade all kinds of trade disputes. Oh, Rush Limbaugh made me smile two nights ago. He said, when Ross Perot leaves and cleans out his desk, Someone needs to remind him to be sure to pick up his stamps.
+Create all kinds of trade disputes. Oh, Rush Limbaugh made me smile two nights ago. He said, when Ross Perot leaves and cleans out his desk, Someone needs to remind him to be sure to pick up his stamps.
 
 [02:53:05] Art Bell:  
 Thanks for the call, Barb. Yeah, you know he was involved in the postal allegations of scandal and all that, which is yet to be unwound. Maybe it will now properly unwind, along with a lot of other investigations.

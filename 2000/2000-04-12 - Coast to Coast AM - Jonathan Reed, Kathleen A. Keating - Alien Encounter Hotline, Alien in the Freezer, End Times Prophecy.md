@@ -1301,7 +1301,19 @@ Actually, Kathleen, to be honest, there's been a change in me. Now, when I was i
 Right. It changes into admiration rather than lust.
 
 [01:10:02] Art Bell:  
-Yes. Yes. Yes. Exactly right. But I think that has more to do with hormonal changes than it does some great spiritual change that has occurred.
+Yes.
+
+[01:10:03] Kathleen Keating:  
+Right.
+
+[01:10:03] Art Bell:  
+Yes.
+
+[01:10:04] Kathleen Keating:  
+Right.
+
+[01:10:04] Art Bell:  
+Yes. Exactly right. But I think that has more to do with hormonal changes than it does some great spiritual change that has occurred.
 
 [01:10:15] Kathleen Keating:  
 Or is it because you're getting closer to meeting the Creator?

@@ -191,13 +191,19 @@ Oh, an exquisite experience.
 You saw it which day?
 
 [00:10:39] Richard C. Hoagland:  
-I saw it Saturday night.
+I saw it Saturday night with friends.
 
 [00:10:40] Art Bell:  
-It was Friday night.
+Saturday night.
 
-[00:10:40] Richard C. Hoagland:  
-Here in Albuquerque, and the theater was packed. And fortunately, they had arrived earlier and gotten tickets. Otherwise, we would not have gotten in. What's remarkable at that level is that there has been this incredible, you know, drumbeat of negative. Because I have never seen a film, a major motion picture film, since maybe I don't know, The Bonfire of the Vanities, which was a film done with Bruce Willis as one of the stars and directed by De Palma, which has received so much pre-negative publicity. So I was going in expecting, you know, grimly. Well, we were able to throw a dog here, and remember the fact that you're cheering for the folks that are dying?
+[00:10:41] Richard C. Hoagland:  
+Here in Albuquerque,
+
+[00:10:42] Art Bell:  
+Mm-hmm.
+
+[00:10:43] Richard C. Hoagland:  
+And the theater was packed. And fortunately, they had arrived earlier and gotten tickets. Otherwise, we would not have gotten in. What's remarkable at that level is that there has been this incredible, you know, drumbeat of negative. Because I have never seen a film, a major motion picture film, since maybe I don't know, The Bonfire of the Vanities, which was a film done with Bruce Willis as one of the stars and directed by De Palma, which has received so much pre-negative publicity. So I was going in expecting, you know, grimly. Well, we were able to throw a dog here, and remember the fact that you're cheering for the folks that are dying?
 
 [00:11:20] Art Bell:  
 Yeah.

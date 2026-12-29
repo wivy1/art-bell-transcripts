@@ -480,10 +480,10 @@ Okay. After Jmmanuel returned from India, having studied under the great masters
 Well, there's another one.
 
 [00:37:06] James W. Deardorff:  
-Yeah, that's another big one. Yeah,
+Yeah, that's another big one.
 
 [00:37:08] Art Bell:  
-It sure is. Reincarnation and karma.
+Yeah, it sure is. Reincarnation and karma.
 
 [00:37:11] James W. Deardorff:  
 Yeah. You've had, I think, aspects of that on your- from your shows before.

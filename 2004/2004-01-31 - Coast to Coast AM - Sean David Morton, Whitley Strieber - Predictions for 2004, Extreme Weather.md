@@ -1057,10 +1057,16 @@ Or a specific name like Rainier or Washington D.C. or what have you.
 Okay, I now understand the process. I think. Why do you suppose such information would be encoded in the Bible?
 
 [01:42:25] Sean David Morton:  
-Well, in the first five books of the Bible, which are a bit unique from the rest of the Bible, you have a body of work that has been copied religiously. It's said if you change a jot, a tittle of the Torah, that you destroy the universe. Yes. The saying goes. So you have a body of work that, for 5,000 years, has been copied assiduously.
+Well, in the first five books of the Bible, which are a bit unique from the rest of the Bible, you have a body of work that has been copied religiously. It's said if you change a jot, a tittle of the Torah, that you destroy the universe,
+
+[01:42:41] Art Bell:  
+Yes.
+
+[01:42:41] Sean David Morton:  
+as the saying goes. So you have a body of work that, for 5,000 years, has been copied assiduously.
 
 [01:42:47] Art Bell:  
-You are satisfied that that level of integrity really has been always true regarding translations.
+You are satisfied that that level of integrity really has been always true regarding translations, Sean? I mean-
 
 [01:42:55] Sean David Morton:  
 I believe so because there's also a mathematical sequence that you can plug in that actually makes sure that you're getting a proper translation, should I say, of the code itself.
@@ -1191,7 +1197,7 @@ So phase two is going to be SARS part two, that is going to affect most of the A
 Well, Sean, I've been seeing some interesting stories suggesting that SARS and the bird flu have perhaps mutated, and they've become what's the right word? They've become able to utilize man as a more efficient host.
 
 [02:00:03] Sean David Morton:  
-Yeah, they jump species.
+Yeah, they jump species. Right, exactly.
 
 [02:00:05] Art Bell:  
 Yes, yes, but then there's been a mutation since last year's variety in China. So, you know that might suggest what you're saying could be true-that somebody made a shot and now they're going to take another shot. I mean, it could work either way. It could be natural causes, or it could be the hand of man.

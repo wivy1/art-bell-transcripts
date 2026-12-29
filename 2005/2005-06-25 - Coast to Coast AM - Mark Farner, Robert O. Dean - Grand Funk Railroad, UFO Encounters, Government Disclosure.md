@@ -560,10 +560,10 @@ I didn't even want copies of them. I looked at that and I said, "Are you kidding
 Yeah.
 
 [00:36:41] Mark Farner:  
-This is what's going on.
+This is what's going on? Okay.
 
 [00:36:43] Art Bell:  
-Okay. Do you think those files still exist?
+Do you think those files still exist?
 
 [00:36:47] Mark Farner:  
 Oh yeah, I believe so.
@@ -926,7 +926,13 @@ They concluded first of all that it was not a military threat to Allied forces i
 But Robert, you know, even in years, years later, years later, the U.S. government and the military continues to say, "Whatever these things are, we've concluded that they are not a threat to national security."
 
 [00:55:48] Robert O. Dean:  
-That's exactly what the NATO study concluded in '64. They concluded, Art, that if these objects, if this civilization, if this technology were hostile or malevolent, that the game would have been up a long time ago.
+That's exactly what the NATO study concluded in '64.
+
+[00:55:53] Art Bell:  
+Ah.
+
+[00:55:53] Robert O. Dean:  
+They concluded, Art, that if these objects, if this civilization, if this technology were hostile or malevolent, that the game would have been up a long time ago.
 
 [00:56:06] Art Bell:  
 Yeah, I'll vote for that.
@@ -983,19 +989,31 @@ And he reached the same conclusion I have that it's too soon. The people are not
 Can you recall or name or agree with or disagree with any of the things that John said?
 
 [00:58:22] Robert O. Dean:  
-Well, I don't remember it exactly, Art, but I can tell you a few basic reasons that I've concluded about why this can't come out not only now, but maybe not for another 50 years.
+Well, I don't remember it exactly, Art, but I can tell you a few basic reasons that I've concluded about why this can't come out
+
+[00:58:30] Art Bell:  
+That'll do.
+
+[00:58:30] Robert O. Dean:  
+Not only now, but maybe not for another 50 years.
 
 [00:58:33] Art Bell:  
 That's fine.
 
 [00:58:34] Robert O. Dean:  
-And that is that the theological implications are absolutely mind-boggling. There has been evidence that has been collected by respectable people in the military and in the national security agencies over the years.
+And that is that the theological implications are absolutely mind-boggling.
+
+[00:58:40] Art Bell:  
+Hmm.
+
+[00:58:41] Robert O. Dean:  
+There has been evidence that has been collected by respectable people in the military and in the national security agencies over the years.
 
 [00:58:51] Art Bell:  
 Yes,
 
 [00:58:52] Robert O. Dean:  
-That these intelligences, one in particular, but there are several. At least we, I knew about four different groups that are some time back.
+That these intelligences, one in particular, but there are several. At least we, I knew about four different groups, Art, some time back.
 
 [00:59:02] Art Bell:  
 But you were about to say one particular.
@@ -1709,10 +1727,10 @@ Oh, I know it to be the case. I'm a great admirer of Michio Kaku, and he so much
 Yes. Theoretical physicists that's correct believe there'd be 11 or more dimensions.
 
 [01:35:59] Robert O. Dean:  
-Yeah, I've concluded that we are confronted by what Michio would call a Type II civilization, at least Type II, maybe a Type III. God knows.
+Yeah, I've concluded that we are confronted by what Michio would call a Type II civilization, at least Type II, maybe a Type III. God knows. You know.
 
 [01:36:13] Art Bell:  
-You know. And you believe that their interest in us is as our creators.
+And you believe that their interest in us is as our creators.
 
 [01:36:21] Robert O. Dean:  
 Well, I believe that the one group -

@@ -265,7 +265,13 @@ Faxing or what?
 I could email.
 
 [00:35:43] Art Bell:  
-Email? Art Bell. `ArtBell@aol.com`.
+Email?
+
+[00:35:44] Caller 2:  
+Yeah.
+
+[00:35:44] Art Bell:  
+Art Bell. `ArtBell@aol.com`.
 
 [00:35:46] Caller 2:  
 Okay, you've got it.

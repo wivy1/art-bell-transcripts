@@ -761,11 +761,11 @@ Are these good, clear?
 [00:56:40] Richard C. Hoagland:  
 Oh, they're stunning. Oh, they are. They're absolutely stunning, and we have the film. We have the actual film as opposed to just video, and we're making film transfers in the computers.
 
-[00:56:51] Art Bell:  
-Sure.
+[00:56:50] Art Bell:  
+Sure. Sure.
 
 [00:56:52] Richard C. Hoagland:  
-Sure. So you can really see that this is distorted, and what's remarkable, and what I was able to show, is that Bob Fiertek, who is one of our architects, who is with us in Washington, was able to do a mathematical model. In other words, what he did was assume there is a dome over the edge of the moon where the moon is coming, where the Earth is coming up.
+So you can really see that this is distorted, and what's remarkable, and what I was able to show, is that Bob Fiertek, who is one of our architects, who is with us in Washington, was able to do a mathematical model. In other words, what he did was assume there is a dome over the edge of the moon where the moon is coming, where the Earth is coming up.
 
 [00:57:13] Art Bell:  
 Yes.
@@ -3334,10 +3334,16 @@ Oh, really?
 The Zond 3 lunar dome on the on our website and on our site corresponds to Gassendi, which also corresponds. By the way, ask Ed Mitchell this, Art. Why did the Bell people, Bellcom, pick and then reject Gassendi as one of the two last landing sites for Apollo 17 before they switched up to Taurus-Littrow. And why, coincidentally, does Gassendi happen to correspond to the site of the Zond 3 lunar dome?
 
 [03:06:59] Art Bell:  
-All right,
+All right.
 
 [03:07:00] Caller 12 (Steve):  
-Interesting. All right, all right, Carl. I overlaid my overhead and I drew lines to correspond to those three little curves in the crater rim, and it forms like a Star of David.
+Interesting.
+
+[03:07:01] Art Bell:  
+All right. All right, call-
+
+[03:07:02] Caller 12 (Steve):  
+Well, I overlaid my overhead and I drew lines to correspond to those three little curves in the crater rim, and it forms like a Star of David.
 
 [03:07:12] Richard C. Hoagland:  
 Yep, and if you look at the Zond 3 photo, you'll see that you're seeing a three-sided tetrahedral shape in the form of that dome, edge on.

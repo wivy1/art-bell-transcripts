@@ -407,10 +407,16 @@ Awful,
 Really does. It really feels awful. You feel extremely vulnerable, and you recognize that it's just not real.
 
 [00:49:08] Art Bell:  
-A lot of people, nevertheless, would like to feel your pain. So
+A lot of people, nevertheless, would like to feel your pain.
+
+[00:49:10] Craig Winn:  
+Yeah.
+
+[00:49:10] Art Bell:  
+So I take it that-
 
 [00:49:11] Craig Winn:  
-I take it it's not painful in that sort of sense. It's just there's a sense of vulnerability that comes with that, and an awesome sense of responsibility.
+It's not painful in that sort of sense. It's just there's a sense of vulnerability that comes with that, and an awesome sense of responsibility.
 
 [00:49:23] Art Bell:  
 I assume that when the stock bubble burst, your billion went down to millions or less.
@@ -674,13 +680,19 @@ You got to be worried, and you also have to be worried when your government, the
 Well, you know, historically, of course, America has trained and armed many who turn around and put the bullets in Americans. So,
 
 [01:11:26] Craig Winn:  
-Well, for example, we saved Stalin in World War II, and as a result of us of us giving the guns and the and the tanks and the and the food to Stalin, and the same thing with Mao in China, or
+Well, for example, we saved Stalin in World War II, and as a result of us of us giving the guns and the-
 
-[01:11:44] Art Bell:  
-More recently the Mujahideen. Doesn't matter. We've done it historically. All
+[01:11:35] Art Bell:  
+Sure.
 
-[01:11:48] Craig Winn:  
-Through all through time, the last 60 years, all we have is a history of manufacturing our next enemy.
+[01:11:35] Craig Winn:  
+And the tanks and the and the food to Stalin, and the same thing with Mao in China-
+
+[01:11:42] Art Bell:  
+Or, or more recently the Mujahideen. Doesn't matter. We've done it historically. We arm-
+
+[01:11:46] Craig Winn:  
+All, all through, all through time, the last 60 years, all we have is a history of manufacturing our next enemy.
 
 [01:11:52] Art Bell:  
 We are, after all, the world's biggest arms dealer. We are
@@ -851,7 +863,13 @@ Those words, extremely simple.
 Give me a few.
 
 [01:20:11] Craig Winn:  
-Okay, let's take a couple of these and get an idea what Muslims are actually told to believe and think.
+Okay, let's take a couple of these and get an idea what Muslims are actually told-
+
+[01:20:19] Art Bell:  
+Yeah.
+
+[01:20:19] Craig Winn:  
+To believe and think.
 
 [01:20:22] Art Bell:  
 Go right ahead.
@@ -968,7 +986,19 @@ Indeed.
 And because we, as a nation, and we as free people, didn't take the time to understand the doctrine that caused men to behave badly-that was the consequence. So it is far more important. We in America have this tendency to do what we have done in Afghanistan and Iraq.
 
 [01:32:26] Art Bell:  
-But my question, though, is a strategic one, Craig. In other words, given your understanding and stipulating that what you say is true, based on that, then what would you, as president, order to be done, either diplomatically or militarily? What would you order be done?
+But my question, though, is a strategic one-
+
+[01:32:26] Craig Winn:  
+Yeah.
+
+[01:32:26] Art Bell:  
+Craig. In other words, given your understanding and-
+
+[01:32:29] Craig Winn:  
+Yeah.
+
+[01:32:29] Art Bell:  
+And stipulating that what you say is true, based on that, then what would you, as president, order to be done, either diplomatically or militarily? What would you order be done?
 
 [01:32:45] Craig Winn:  
 Yeah. Well, the first thing is to correctly identify the enemy. That is huge. The second thing that I would do is to recognize that the largest wealth transfer in the history of the world is going from the United States and other Western nations to the specific kingdoms that are manufacturing terrorists, we send a billion dollars and oil.

@@ -970,7 +970,13 @@ Hi, William. Yeah, I have no idea how that occurred or what occurred, but well, 
 I've lived in Hong Kong and I rode out more than one typhoon in Hong Kong, and boy, I don't know. Typhoons are much bigger storms in area. They're extremely violent. They're hurricanes on amphetamines, really. So
 
 [01:54:39] Art Bell:  
-They are. They have much more time to build going out across the Pacific Ocean. So his question is pretty interesting.
+They are. They have much more time to build going out across the Pacific Ocean.
+
+[01:54:44] William Thomas:  
+Right.
+
+[01:54:44] Art Bell:  
+So his question is pretty interesting.
 
 [01:54:47] William Thomas:  
 Well, Art, we're seeing again and again in news accounts after hurricanes make landfall in Florida, angry fingers pointed at contractors cutting corners. I heard something fascinating during all of these events in the past few weeks. That changing the nails, okay, the nails on roofing in Florida to a different type of nail can keep your roof on your house up to much greater wind speeds. But if you try to save a dime, your roof comes off at lower wind speeds.

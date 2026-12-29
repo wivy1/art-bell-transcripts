@@ -320,8 +320,8 @@ Describe that sound a little better. Thumping?
 [00:21:44] Daryl Smith:  
 It was kind of - one way of thinking of it is, imagine being pulled up to a stoplight and you have a young teenager next to you with a radio that's kind of bigger than your car.
 
-[00:21:56] Art Bell:  
-Oh yeah, yeah, and it's got a big bass thump to it. All right.
+[00:21:54] Art Bell:  
+Okay. Yeah, and it's got a big bass thump to it. All right.
 
 [00:21:58] Daryl Smith:  
 Exactly.
@@ -2316,7 +2316,7 @@ Hi, gentlemen. This is Kevin from Dallas.
 Kevin, you're going to have to yell at us.
 
 [02:33:49] Caller 11 (Kevin):  
-Okay. This is Kevin from Dallas. Yeah, I'm kind of curious or intrigued. There, there's a statement that Peter's made several times. Something's coming, and there's a certain tentativeness about the way he's saying that, or vague. It sounds like an intentional vagueness. I know.
+Okay. This is Kevin from Dallas. Yeah, I'm kind of curious or intrigued. There, there's a statement that Peter's made several times. Something's coming, and there's a certain tentativeness about the way he's saying that, or vague. It sounds like an intentional vagueness. I know that -
 
 [02:34:08] Art Bell:  
 No, that's from me, Art Bell. I'm vague about it because I don't know. Peter has been quite a bit more specific.
@@ -2835,7 +2835,7 @@ This is Beth from Minnesota.
 Hello, Beth.
 
 [03:00:53] Caller 20 (Beth):  
-I want to clarify. You know, I listen to your program every night because I work at night, and I hear things, and sometimes I'm not sure if I'm hearing them correctly or remembering correctly. Did you not have? I think it was a prophet who was on who said that President Clinton was going to be the one to blow everything wide open on the UFO situation in America.
+I want to clarify. You know, I listen to your program every night because I work at night, and I hear things, and sometimes I'm not sure if I'm hearing them correctly or remembering correctly. Did you not have? I think it was a prophet who was on who said that President Clinton was going to be the one to blow everything wide open on the UFO situation in America. And the government -
 
 [03:01:14] Art Bell:  
 I'm sure one time or another I did. Yes.

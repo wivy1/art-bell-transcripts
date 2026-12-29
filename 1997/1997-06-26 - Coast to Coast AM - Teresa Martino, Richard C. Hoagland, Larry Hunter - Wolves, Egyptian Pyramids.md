@@ -284,10 +284,10 @@ Well, wouldn't your scent as a human being spoil if the wind was the wrong way? 
 You watched that. You watched where the wind was.
 
 [00:18:17] Art Bell:  
-You watch where the wind was. Yeah,
+You watch where the wind was.
 
 [00:18:19] Teresa Martino:  
-And also, well, if you're in bear country too, you want to really watch where the wind is. You want the bears to know you're coming.
+Yeah, and also, well, if you're in bear country too, you want to really watch where the wind is. You want the bears to know you're coming.
 
 [00:18:26] Art Bell:  
 I'm sure that's true. All right, Teresa, stand by. We'll get back to you in a moment. Her book is The Wolf, the Woman, and the Wilderness. And she actually took a wolf back to the wilderness and taught it how to be a wolf again. Can you imagine? I'm Art Bell. This is CBC.

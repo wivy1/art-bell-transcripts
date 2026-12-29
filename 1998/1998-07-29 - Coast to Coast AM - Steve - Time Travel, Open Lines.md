@@ -140,13 +140,13 @@ No, not necessarily. You could do that as well. I'm simplifying it by saying, in
 Well, you can do that when you go to a psychiatrist.
 
 [00:22:27] Caller 2 (Peter):  
-Sure. You can also think about it in terms of what's happening right in the present. Time travel isn't okay if you want to think of it as a physical process of taking this body and moving it to the past.
+Sure. You can also think about it in terms of what's happening right in the present. Time travel isn't- Okay, if you want to think of it as a physical process of taking this body and moving it to the past.
 
 [00:22:44] Art Bell:  
-Yes.
+Yes. Yes.
 
-[00:22:45] Caller 2 (Peter):  
-Yes. Then I don't know how that works.
+[00:22:46] Caller 2 (Peter):  
+Then I don't know how that works.
 
 [00:22:49] Art Bell:  
 Okay. Well, then I'm sorry, but you don't qualify to be on my line. How about that? What did I say that line was for? You can call me on any other line, but that line is being restricted to those who, in fact, know time travel, physical time travel, is possible because they have done it. I wish you had the opportunity to hear the Dreamland last that we did with Doctor Goldberg, I'm sure many of you have. If you don't get Dreamland, ask your local affiliate to pick it up. It airs Sunday between 6 and 9 p.m. Pacific time. East of the Rockies, you're on the air.

@@ -1349,7 +1349,13 @@ Or study it.
 And the oil companies, then, stupid as they are, may participate in that kind of nonsense. It would give them, let's say, a few more years of polluting the planet with their oil.
 
 [02:07:36] Art Bell:  
-So unrealistically, next heating season. Yeah. Realistically, years and years. Colin.
+So unrealistically, next heating season.
+
+[02:07:40] Eugene Mallove:  
+Yep.
+
+[02:07:40] Art Bell:  
+Realistically, years and years. Colin.
 
 [02:07:42] Eugene Mallove:  
 No, no, no. I hope I'm an optimist in this, despite the fact that I've been, and we've all in the cold fusion field been terribly abused and neglected by this outrageous performance of places like MIT, Caltech, and the Department of Energy.
