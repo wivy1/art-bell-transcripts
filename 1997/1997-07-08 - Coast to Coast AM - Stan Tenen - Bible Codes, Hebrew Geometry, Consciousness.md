@@ -1901,16 +1901,16 @@ Well, that may be. That I mean, you can lay out all kinds of hypothetical theori
 Yes, I agree. Yes, I have one question. I was wondering, has Richard Hoagland ever mentioned the Egyptian hieroglyphs in Southwest Colorado?
 
 [03:13:46] Art Bell:  
-Oh yes, yes. Thank you. Of course, they have been mentioned in passing, in connection with hieroglyphs all over the place. Sure, he's mentioned them. We've talked extensively about those. In a way, I think Richard is caught up in what he accuses some scientists of being in fear of. Uh, the Brookings report, after all, suggested that the one group of people who would be most wounded, most hurt, if it turned out there was extraterrestrial life or something like that, would be the scientists. And I believe that Richard is caught up in that same problem. In other words, his paradigm is upset by the fact that we have landed on Mars. In effect, he is refusing to accept that. Now you watch. After all this, it'll get down line several months, and there'll be some evidence we never did land on Mars. But I am personally convinced that we have. So there you are, wild card line. You're on the air.
+Oh yes, yes. Thank you. Of course, they have been mentioned in passing, in connection with hieroglyphs all over the place. Sure, he's mentioned them. We've talked extensively about those. In a way, I think Richard is caught up in what he accuses some scientists of being in fear of. Uh, the Brookings report, after all, suggested that the one group of people who would be most wounded, most hurt, if it turned out there was extraterrestrial life or something like that, would be the scientists. And I believe that Richard is caught up in that same problem. In other words, his paradigm is upset by the fact that we have landed on Mars. In effect, he is refusing to accept that. Now you watch. After all this, it'll get down line several months, and there'll be some evidence we never did land on Mars. But I am personally convinced that we have. So there you are, wild card line. You're on the air. Hi.
 
-[03:15:03] Caller 17 (Chris):  
-Hi. Oh, hi. How you doing?
+[03:15:04] Caller 17 (Chris):  
+Oh, hi. How you doing?
 
 [03:15:05] Art Bell:  
 I'm doing okay.
 
 [03:15:05] Caller 17 (Chris):  
-I'm Chris from Fountain Valley.
+Yeah, I'm Chris from Fountain Valley.
 
 [03:15:07] Art Bell:  
 Yes, sir.

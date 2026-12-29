@@ -254,7 +254,25 @@ Yes, I noticed there earlier you were talking about New Orleans.
 Uh huh.
 
 [00:35:49] Caller 6 (Gus):  
-And I want to say I was there for a little bit this year, doing work down there for a major gypsum company, and it really depressed me. The longer I stayed there, right? Because you got to see the destruction up ahead. Even as you just, I just went up the road to just a small deli, just to buy some sandwich stuff or whatever, or I went over to the grocery store and buy, you know, even some frozen food or something just to have in my trailer there. And I had my wife come in, and we were going, you know, she and she's from Texas, also. She went in, and she went, "You know what? No one laughs here or anything else." And I was sitting, well, I'm going back and going, just saying to myself, well, I can see why they don't have anything to laugh about. They just got destroyed.
+And I want to say I was there for a little bit this year, doing work down there for a major gypsum company.
+
+[00:35:57] Art Bell:  
+Mm-hmm.
+
+[00:35:58] Caller 6 (Gus):  
+And it really depressed me the longer I stayed there.
+
+[00:36:05] Art Bell:  
+Right.
+
+[00:36:06] Caller 6 (Gus):  
+Because you got to see the destruction up ahead. Even as you just, I just went up the road to just a small deli, just to buy some sandwich stuff or whatever, or I went over to the grocery store and buy, you know, even some frozen food or something just to have in my trailer there.
+
+[00:36:21] Art Bell:  
+Mm-hmm.
+
+[00:36:22] Caller 6 (Gus):  
+And I had my wife come in, and we were going, you know, she and she's from Texas, also. She went in, and she went, "You know what? No one laughs here or anything else." And I was sitting, well, I'm going back and going, just saying to myself, well, I can see why they don't have anything to laugh about. They just got destroyed.
 
 [00:36:45] Art Bell:  
 Yeah, that's right. The city, beyond any shadow of a doubt, or at least some certain portions of it, were absolutely destroyed. And what wasn't destroyed had to be leveled and completely rebuilt. Now, I hope to God the levees hold this time. But with the global changes going on, and these are global changes in our climate, in the ocean levels, and all the rest of it, how long New Orleans is going to remain viable? I think is a big question. Now, I recall our government making noises about restoring New Orleans to its absolute former glory. Well, that has not yet occurred, of course, and it really doesn't look like it is going to occur. I suppose eventually, if enough storms miss for long enough, and the Army Corps of Engineers manages to get the levees high enough, it might occur. But it's going to be a long time. It's obviously not occurring as quickly as the government had hoped that it would. And frankly, I wondered at the time about that statement at all. And there may have been a moment or two when our government, somebody in our government, should have considered the possibility that it might not be wise to restore New Orleans to its former glory. It might be wiser to move it a little bit and rebuild it in a place where that was unlikely to happen for a number of years yet. Let us go to. Let's see. This is an interesting one. A former guest, I guess. Joe, welcome to the show.
@@ -912,7 +930,13 @@ Yeah, hi. Well, I had an experience on psilocybin mushrooms that I'd like to sha
 I would be immediately suspicious of a dinner plateful of anything.
 
 [01:31:15] Caller 16 (Paul):  
-What was I thinking? This was my best friend, somebody that I would almost say that I was. Now I look back at it and say I was under a spell. I wasn't really thinking. I can't believe it. But anyway, so I can't believe I'm telling you this story. But anyway, so once I notice that I'm, you know, overdosed, he started telling me that today's the day that I go to hell, and that he's the messenger, and they've decided up above that you know Paul needs to go to hell that day.
+What was I thinking? This was my best friend, somebody that I would almost say that I was. Now I look back at it and say I was under a spell.
+
+[01:31:27] Art Bell:  
+Mm-hmm.
+
+[01:31:28] Caller 16 (Paul):  
+I wasn't really thinking. I can't believe it. But anyway, so I can't believe I'm telling you this story. But anyway, so once I notice that I'm, you know, overdosed, he started telling me that today's the day that I go to hell, and that he's the messenger, and they've decided up above that you know Paul needs to go to hell that day.
 
 [01:31:52] Art Bell:  
 Right. This is not your friend, Paul.
@@ -1514,7 +1538,13 @@ Yes, I believe that.
 Okay, you do. Then perhaps you'd be the one to answer this. What good does reincarnation do anybody if there's no conscious memory of it? How can one improve on oneself if there's no conscious memory of what deed was done that needs to be rectified or improved upon in the next life?
 
 [02:26:45] Caller 30:  
-I don't think that it's - In my opinion, I don't believe that. See if I can put it this way: human beings are really stuck on this physical properties. We're worried about mortgage payments. We're worried about cars. I think if we were to carry on a memory that revolved around physical objects like that, we would never truly reach a spiritual goal that we were meant to reach. I think that we do have a memory of past lives.
+I don't think that it's - In my opinion, I don't believe that. See if I can put it this way: human beings are really stuck on this physical properties. We're worried about mortgage payments. We're worried about cars. I think if we were to carry on a memory that revolved around physical objects like that, we would never truly reach a spiritual goal that we were meant to reach.
+
+[02:27:20] Art Bell:  
+Mm-hmm.
+
+[02:27:20] Caller 30:  
+I think that we do have a memory of past lives.
 
 [02:27:25] Art Bell:  
 You just don't think it includes material things. You think it includes just spiritual movement.

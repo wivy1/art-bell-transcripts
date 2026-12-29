@@ -1902,10 +1902,10 @@ Turn your radio off, please.
 Turn your radio off.
 
 [02:05:17] Caller 28 (Rachel):  
-Radio off.
+Radio off. Radio off.
 
 [02:05:18] Art Bell:  
-Radio off. Right.
+Right.
 
 [02:05:19] Caller 28 (Rachel):  
 Okay. My name is Rachel. I'm calling from Canada.

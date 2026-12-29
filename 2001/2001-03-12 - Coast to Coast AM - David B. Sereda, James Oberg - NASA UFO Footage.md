@@ -654,7 +654,13 @@ All right. Listen, David, you've got to hold it right there. We'll be right back
 Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:02:51] Art Bell:  
-David Sereda is here talking about NASA's UFOs. They don't like talking about UFOs. Their black and white space shuttle cameras are equipped to see into the near ultraviolet light spectrum, and David Sereda thinks we're seeing craft. I'm telling you right now, this saxophone does the soul good, soul medicine. Anyway, we'll get right back to David Sereda, and we will establish that that is in fact what he's talking about. Stay right there. Back now to David Sereda and his presentation about NASA's UFOs. David, I want to rush ahead a little bit, I guess, so that we can discuss some of the photographs that we've got on the website. Now, again, these black and white cameras, obviously, I think you've established, capture things the human eye cannot see, and you're talking about energy of the kind that it would take to propel a craft across, I guess, interstellar space, right?
+David Sereda is here talking about NASA's UFOs. They don't like talking about UFOs. Their black and white space shuttle cameras are equipped to see into the near ultraviolet light spectrum, and David Sereda thinks we're seeing craft. I'm telling you right now, this saxophone does the soul good, soul medicine. Anyway, we'll get right back to David Sereda, and we will establish that that is in fact what he's talking about. Stay right there. Back now to David Sereda and his presentation about NASA's UFOs. David, I want to rush ahead a little bit, I guess—
+
+[01:03:43] David B. Sereda:  
+Okay.
+
+[01:03:44] Art Bell:  
+so that we can discuss some of the photographs that we've got on the website. Now, again, these black and white cameras, obviously, I think you've established, capture things the human eye cannot see, and you're talking about energy of the kind that it would take to propel a craft across, I guess, interstellar space, right?
 
 [01:04:03] David B. Sereda:  
 Exactly.

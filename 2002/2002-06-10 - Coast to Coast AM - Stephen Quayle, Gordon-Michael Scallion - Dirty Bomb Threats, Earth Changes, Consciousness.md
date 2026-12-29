@@ -146,7 +146,13 @@ And this stuff could last as long as 20,000 years.
 Well, some of the radioactive isotopes have a half-life. That wouldn't be the case functionally. But you're talking. Look at Chernobyl. That's a good example, and that wasn't half as dirty as a radiological bomb would be. Remember that Russia had to move everyone out of the Ukraine, pretty much in the immediate vicinity of Chernobyl, and they're dealing with the after effects. I'm not saying it lasts 20,000 years, but it would mean that it would be virtually uninhabitable for a number of years.
 
 [00:13:13] Art Bell:  
-My God. And that the political ramifications, the economic ramifications of something like that in Washington or New York, would you couldn't calculate them. You couldn't calculate them, Stephen. It would just it would put us on our knees, and they're vowing you're saying you're telling us they're vowing to do exactly that. Now, you know, I've asked on this program, and I'll ask again: if you've got somebody coming after you like this, if the barbarians are right at the gate, and their only care, their only intent is to kill you, as Stephen Quayle has just outlined. I mean, that's what they just said.
+My God. Um.
+
+[00:13:15] Stephen Quayle:  
+And that's, that's, that's big news.
+
+[00:13:15] Art Bell:  
+The, you know, the, the politi- Big news. The political ramifications, the economic ramifications of something like that in Washington or New York, would you couldn't calculate them. You couldn't calculate them, Stephen. It would just it would put us on our knees, and they're vowing you're saying you're telling us they're vowing to do exactly that. Now, you know, I've asked on this program, and I'll ask again: if you've got somebody coming after you like this, if the barbarians are right at the gate, and their only care, their only intent is to kill you, as Stephen Quayle has just outlined. I mean, that's what they just said.
 
 [00:13:56] Stephen Quayle:  
 That's a Reuters article.
@@ -1253,10 +1259,10 @@ Our gains have always been the same. Our gains is oil, and we can you know debat
 That would be us.
 
 [02:19:37] Gordon-Michael Scallion:  
-Now we've been really blessed here in this country. I mean, totally blessed. I mean, Israel every day. You know, you watch some mad person blowing themselves up, and these are children now, and women, and teenagers, and so they just don't know when the next one is going to come from. Like we said earlier, you know, it's the not knowing. We've been blessed here. You know, we've had a big event, but the next events that are going to hit the United States, as a result of the as this war begins to build up, and it actually occurs, we're going to see more of that kind of the same events that occur in-
+Now we've been really blessed here in this country. I mean, totally blessed. I mean, Israel every day. You know, you watch some mad person blowing themselves up, and these are children now, and women, and teenagers, and so they just don't know when the next one is going to come from. Like we said earlier, you know, it's the not knowing. We've been blessed here. You know, we've had a big event, but the next events that are going to hit the United States, as a result of the as this war begins to build up, and it actually occurs, we're going to see more of that kind of the same events that occur in, um, in Israel will occur in the States.
 
 [02:20:14] Art Bell:  
-Bottom line, you're saying that there will be a nuclear war and fairly soon in the Middle East, but it will stay contained.
+So you, you- Bottom line, you're saying that there will be a nuclear war and fairly soon in the Middle East, but it will stay contained.
 
 [02:20:27] Gordon-Michael Scallion:  
 Yeah, I don't see nuclear war. I have seen a vision of a nuclear device in the United States, but I don't see it in the short term. The short term would be, you know, the next five years. I don't, but I have seen it. I've seen the mushroom cloud, and I know that it's somewhere in the United States. But I've never, I only had one or two visions on it until I get at least three, if not more, where I can kind of pinpoint what's going on. Then I can tell by the vision the way it is that it's not short term, but in our lifetimes we will experience in the United States a nuclear disaster, whether that's a power plant or whether it's a terrorist activity. I can't say, but I do not see missiles, you know, with nuclear devices coming in. Right. The things that we have to watch out for now, I think, are our boats. Boats is the big big thing for the United States that I'm concerned about. Any kind of boats.

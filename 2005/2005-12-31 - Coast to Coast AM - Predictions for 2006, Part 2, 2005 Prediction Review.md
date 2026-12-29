@@ -350,10 +350,10 @@ I mean, normally, unless something really awful happens, Israel does not act. I 
 Well, it could be sparked by just about anything. Yeah, you will be able to say that they were provoked when it happens. But actually, the consensus is going to end up being that they vacated their settlements in order to be able to do a really mass attack where the people would not be in harm's way.
 
 [00:17:33] Art Bell:  
-All right, got it. That'll be by the way number seventy-two. That Israel, for whatever reason, conducts a gigantic bombing campaign on the West Bank, and that could lead to God knows what. And he is the only one who knows. East of the Rockies, you're on the air.
+All right, got it. That'll be by the way number seventy-two. That Israel, for whatever reason, conducts a gigantic bombing campaign on the West Bank, and that could lead to God knows what. And he is the only one who knows. East of the Rockies, you're on the air. Hi.
 
 [00:17:52] Caller 7:  
-Hi. Hello?
+Hello?
 
 [00:17:53] Art Bell:  
 Hello.
@@ -362,7 +362,13 @@ Hello.
 Is that you?
 
 [00:17:55] Art Bell:  
-It's me. Is it? Is it you though?
+It's me. Is it-
+
+[00:17:57] Caller 7:  
+How about that?
+
+[00:17:57] Art Bell:  
+Is it you though?
 
 [00:17:58] Caller 7:  
 Actually, I'm trying to figure that out.
@@ -458,10 +464,10 @@ So the bird flu hits the U.S.
 Yes, sir.
 
 [00:20:55] Art Bell:  
-You think that's going to happen in 2006? 2000, the
+You think that's going to happen in 2006?
 
-[00:20:59] Caller 8 (Raymond Sanchez):  
-Late November, or December, 2006.
+[00:20:58] Caller 8 (Raymond Sanchez):  
+2000, the late, late November, or December of 2006.
 
 [00:21:05] Art Bell:  
 Actually, being really honest with you, sir, what you just predicted is one of my greatest fears. I had to write down my greatest fears right now for us all. The bird flu would be at the top of my list, and the things I, you know, I've done quite a bit of looking into it, and the mortality rate is just horrible, horrible. And so, I think it's a very serious matter if the bird flu got loose and became transmissible human to human. Without question, what would you do?
@@ -695,7 +701,13 @@ Correct, and I'm surprised that they're doing it in such a laughing way, as if I
 And Netanyahu's a very strong leader. I would compare him, thank you, to Maggie Thatcher, in a way. I mean, there are some leaders around the world that I identify with just because of their strength. Maggie Thatcher certainly was one of them. Ronald Reagan, I thought, was one of them. Benjamin Netanyahu, I think, is one of them as well. And I've sort of looked up to him. And it wouldn't surprise me, but that he would again lead Israel. You never know. First-time caller line, you're on the air.
 
 [00:31:59] Caller 13 (Janice):  
-Hello. Hi, Mr. Bell.
+Hello.
+
+[00:31:59] Art Bell:  
+Hi.
+
+[00:32:00] Caller 13 (Janice):  
+Mr. Bell?
 
 [00:32:00] Art Bell:  
 Yes.
@@ -2427,7 +2439,7 @@ I don't know, three or four or five, maybe. But you know, we you have many fans 
 I appreciate the call, sir. Thank you very much. And the prediction, all right. I'll put it down. Number 108 officially. And by the way, we're on track here to exceed, probably by quite a number, the number of predictions made last year. Just thought you'd want to know. Wildcard line, you're on the air. Hi.
 
 [01:45:18] Caller 45 (Tree Planter):  
-How you doing? All right. Happy New Year.
+How you doing, Art? Happy New Year.
 
 [01:45:20] Art Bell:  
 Thank you, and the very same to you. Extinguish your radio for me.
@@ -3040,10 +3052,10 @@ You sound just like my guy. All right, buddy. Thanks.
 Appreciate it.
 
 [02:07:06] Art Bell:  
-Take care. Wildcard line, you're on the air.
+Take care. Wildcard line, you're on the air. Hello.
 
 [02:07:09] Caller 57 (Robert):  
-Hello. Hello.
+Hello.
 
 [02:07:10] Art Bell:  
 Turn your radio off, please.
@@ -3223,10 +3235,10 @@ Yeah.
 It's killing me. I've got a high definition video camera that I love.
 
 [02:15:28] Caller 60 (Wade):  
-Yeah, the Sony.
+Yeah, the Sony?
 
 [02:15:29] Art Bell:  
-Yes. Uh huh.
+A Sony, yes. Uh huh.
 
 [02:15:30] Caller 60 (Wade):  
 I was thinking I'd get one of those. What are they like? Are they nice?

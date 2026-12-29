@@ -62,10 +62,10 @@ Deepest parts of the ocean with volcanic venting.
 Now we find it on Mars, which is not a nice place to live. There's no question whatsoever about that, and it means that you couple that with the recent discovery that there must be literally tens of billions of rocky planets like Mars and Earth in our galaxy, you come right back to the question that I have been debating, that you and I have been talking about for years. I've been debating ever since I had my close encounter in 1986. Is why is it so quiet? If I mean, what is really going on out there?
 
 [00:08:32] Art Bell:  
-Well, it's why we do this program, right?
+Well, it's why we do this program, Whitley.
 
 [00:08:34] Whitley Strieber:  
-Exactly.
+Right. Exactly.
 
 [00:08:35] Art Bell:  
 It's the basis for it, and I still don't know the answer to that one. But that is why we're here to try and find the answer to that one, along with some other things.
@@ -942,7 +942,13 @@ And indeed they find you know natives in the jungles who've not been around anyb
 Well, that's the naturalist interpretation of the human felt need for religious worship. That we it's a survival mechanism, and so that evolution concocted to try to project this image of a higher god. But I certainly don't buy into that interpretation. In fact, I think the evidence from neurosciences points strongly to the non-materiality of the mind. I'm getting away a far away.
 
 [01:20:15] Art Bell:  
-That's- you know what, that's just fine, because I want to ask you about things metaphysical a little bit besides ufology, Professor, and SETI's search, which we should talk more about. There are these seeming imponderables having to do with the human mind, and what it perceives, and some of the amazing things that it seems capable of. And so, how about that sort of side of it?
+That's- you know what, that's just fine, because I want to ask you about things metaphysical
+
+[01:20:20] Guillermo Gonzalez:  
+Okay.
+
+[01:20:21] Art Bell:  
+A little bit besides ufology, Professor, and SETI's search, which we should talk more about. There are these seeming imponderables having to do with the human mind, and what it perceives, and some of the amazing things that it seems capable of. And so, how about that sort of side of it?
 
 [01:20:46] Guillermo Gonzalez:  
 Well, I do think there's pretty good evidence that the mind is immaterial. John Eccles, a neurologist, believes that the mind cannot be equated with brain processes and that it's something immaterial. In fact, many neurologists are coming to this conclusion from neurological experiments. Stimulating the brain, for example,
@@ -1536,7 +1542,7 @@ Compared to the duration of civilization so far, a civilized society, yes, techn
 I'm not sure that I can grasp that, but okay. East of the Rockies, you're on the air with Professor Gonzalez. Hello. Hello.
 
 [02:05:36] Caller 3 (Clyde):  
-Yes. That's Clyde. You know, Robinson Landing, Oklahoma. I was wondering if, according to the Big Bang Theory, the ever-expanding universe, and astronomers said they've seen the edge of the universe. If there's going to be life out there, wouldn't it be really close to us? Because everything's expanding away from us, aren't they behind us in any type of evolution or anything like that, since they're younger than we are and we've been around longer? How does that work?
+Yes. That's Clyde. You know, Robinson Landing, Oklahoma. I was wondering if, according to the Big Bang Theory, the ever-expanding universe, and, you know, astronomers said they've seen the edge of the universe. If there's going to be life out there, wouldn't it be really close to us? Because everything's expanding away from us, aren't they behind us in any type of evolution or anything like that, since they're younger than we are and we've been around longer? How does that work?
 
 [02:06:04] Art Bell:  
 All right, in the Big Bang, kaboom, from something smaller than a quark into all that now is, and the things that would be closer to the middle of that bang would be younger than we are. He's suggesting, and the things further out, older than we are.

@@ -2380,7 +2380,19 @@ No,
 Because the value of the lost and trampled corn pales into insignificance when you add up the fact that once word gets around, as long as you put a couple of people at the gate and take a pound a time for someone to come in and lurk over the course of a long summer's weekend, certain farmers could stand to make several thousand pounds because the interest, of course, is that big. So, again, choosing my words carefully, the issue about not being discovered and things like that. Well, they might have some inside help or even inside sponsorship to produce these patterns.
 
 [02:19:27] Art Bell:  
-Well, I mean, you've certainly seen them. Some of them are gigantic, complex beyond all reason for a bunch of kids with boards or whatever.
+Well, I mean, you've certainly seen them. Some of them are gigantic,
+
+[02:19:31] Nick Pope:  
+Oh, they're-
+
+[02:19:31] Art Bell:  
+complex beyond all reason
+
+[02:19:34] Nick Pope:  
+Yeah.
+
+[02:19:35] Art Bell:  
+for a bunch of kids with boards or whatever.
 
 [02:19:37] Nick Pope:  
 Well, I think it's more sophisticated than that.

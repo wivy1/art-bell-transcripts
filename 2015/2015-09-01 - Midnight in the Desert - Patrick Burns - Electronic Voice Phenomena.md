@@ -615,7 +615,13 @@ But we're actively listening for it. We're listening for these lower fidelity, t
 All right, fine. Let's try another. Yet another. All right. Are these all at the antique store?
 
 [00:54:34] Patrick Burns:  
-Yeah, yeah. Those so far, those last two were at the antique shop. This one, quite simply, is nothing more than creepy cackling female laughter that you'll hear, and you want to talk. We were mentioning a little while ago. You had said how the EVPs come through as breathy, whispery voices, and people ask, "do you ever get actual vocalizations of an actual voice?" We do. It's much more rare, but it does happen. This is an example of a vocalization. You're going to hear a very very hearty female laughter coming through on this recording. So we'll go ahead and cue it up here.
+Yeah, yeah. Those so far, those last two were at the antique shop. This one, quite simply, is nothing more than creepy cackling female laughter that you'll hear, and you want to talk. We were mentioning a little while ago. You had said how the EVPs come through as breathy, whispery voices.
+
+[00:54:57] Art Bell:  
+Mm-hmm.
+
+[00:54:58] Patrick Burns:  
+And people ask, "do you ever get actual vocalizations of an actual voice?" We do. It's much more rare, but it does happen. This is an example of a vocalization. You're going to hear a very very hearty female laughter coming through on this recording. So we'll go ahead and cue it up here.
 
 [00:55:21] Patrick Burns (recording):  
 18th at 11:05 p.m. Standing outside 432 Abercorn. Who wants to sleep?
@@ -1398,7 +1404,19 @@ Oh, yes, you're right. Could be that. Yeah.
 Yeah.
 
 [01:40:30] Art Bell:  
-Rather not think of that. But yes, you're right. I think we have one more, and then we'll do a break, and we'll ask the audience what they want to ask.
+Rather not think of that. But yes, you're right.
+
+[01:40:33] Patrick Burns:  
+Mm-hmm.
+
+[01:40:34] Art Bell:  
+I think we have one more, and then-
+
+[01:40:36] Patrick Burns:  
+Okay.
+
+[01:40:37] Art Bell:  
+Then we'll do a break, and we'll ask the audience what they want to ask.
 
 [01:40:42] Patrick Burns:  
 Absolutely. Okay. So this one, I actually filmed with a Ukrainian film crew here in Savannah back in June. It was for a reality TV program, not a paranormal based show, but they were they wanted a ghost tour. They wanted to go with a ghost hunter around Savannah, so I took them to a location called the Sorrel Weed House here in Savannah, and it is it was made famous on several of the ghost shows out there. But this was actually the first time that I had ever been inside the house, and we got a. When I was recording this, the camera was literally inches away from my face. They were trying to get an extreme close-up on my face, and in the recording, hopefully it'll come across clear enough for your listeners and for you here. You'll hear a voice say, "Go away, camera! Go away, camera!"

@@ -2452,19 +2452,31 @@ All right. I've got a lot of people who would like to talk to you.
 Okay.
 
 [02:34:39] Art Bell:  
-So let's rock. I'm ready. First-time caller line, you're on the air with Robert W. Morgan. Hi.
+So let's rock.
 
-[02:34:45] Caller 9:  
-Hello? Hello?
+[02:34:41] Robert W. Morgan:  
+I'm ready.
+
+[02:34:42] Art Bell:  
+First-time caller line, you're on the air with Robert W. Morgan. Hi.
+
+[02:34:46] Caller 9:  
+Hello?
 
 [02:34:46] Art Bell:  
-Yes. Where are you?
+Hello.
+
+[02:34:47] Caller 9:  
+Yes.
+
+[02:34:48] Art Bell:  
+Where are you?
 
 [02:34:48] Caller 9:  
-I'm in Lansing, Michigan.
+Lansing, Michigan.
 
 [02:34:49] Art Bell:  
-Okay. Far away.
+Okay. Fire away.
 
 [02:34:50] Caller 9:  
 I was calling to find- ask him, I know that Bugs mentioned that when he first spotted the Bigfoot that they had bright, deep red eyes.

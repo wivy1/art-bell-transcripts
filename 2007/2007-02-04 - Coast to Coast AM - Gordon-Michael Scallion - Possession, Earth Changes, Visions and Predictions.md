@@ -462,10 +462,10 @@ Yeah, it's small, it's an energy device. It's no pollution and nothing like that
 Oh well, I might. All right, Amos. Well, listen, thank you very much for the effort, and believe me, I will look for it when I get back there. Tom in Vista, California, you're on the air.
 
 [00:35:18] Caller 10 (Tom):  
-Hey, Art, man, great to talk to you. I got this great invisibility story to tell you, but at a later date. I was watching the football game today, and I saw the symbols on the football helmets, and the Indianapolis Colts had a horseshoe shaped, a U shaped, and the Chicago Bears had the a C shaped, and I just wanted to know if you or any of your listeners had any kind of inference that this was a very peculiar shape.
+Hey, Art, man, great to talk to you. I got this great invisibility story to tell you, but at a later date. I was watching the football game today, and I saw the symbols on the football helmets, and the Indianapolis Colts had a horseshoe shaped, a U shaped, and the Chicago Bears had the a C shaped, and I just wanted to know if you or any of your listeners had any kind of inference that this was a very peculiar shape. Hello?
 
 [00:36:08] Art Bell:  
-Hello. Yes, yes, I'm listening. I'm just. I'm wondering what it is you're really asking. In other words, the U shape is to I think represent a horseshoe, since they're called the Colts, and in the case of Chicago, why, a C would be you know obviously for Chicago.
+Yes, yes, I'm listening. I'm just. I'm wondering what it is you're really asking. In other words, the U shape is to I think represent a horseshoe, since they're called the Colts, and in the case of Chicago, why, a C would be you know obviously for Chicago.
 
 [00:36:26] Caller 10 (Tom):  
 Yes, that's correct. I was.

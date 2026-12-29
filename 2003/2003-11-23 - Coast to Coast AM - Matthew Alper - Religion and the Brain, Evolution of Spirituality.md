@@ -140,7 +140,19 @@ Exactly. There was a gentleman that was interviewed, I believe it was by George,
 Well, for the last couple of weeks, my friend, I've been covering a story about a nice green leaf down in the mountains in Peru, where apparently there was lush tropical type climate at one point, and then boom, it changed overnight, and that has been has remained frozen for thousands and thousands and thousands of years, and the climate has not changed since. So that indicates that literally happened within a matter of hours or a few days.
 
 [00:28:24] Caller 2 (James):  
-Sure, and that's just frightening. I can't imagine at least half the Earth's population being able to survive something like that. Lord knows the mammoths and animals ten times the size of humans weren't able to survive it, so I don't see us being able to. I'm just lucky I'm on the south side of the Missouri River, and the glacier won't get to my two miles south of it. But I don't feel that I'm in a safe zone. But I think it's absolutely happening. I hope it doesn't happen as fast as he's saying it's going to happen. But as far as the rapid change in water, I've spent lots of time on the East Coast and in Ocean City, Maryland. Over the summer, there was a report from documenters out there who document water temperature. The water temperature dropped 10 degrees overnight. Oh yeah, that's just unheard of. I know. And for water to be changing at that temperature and where it's coming from, it really ought to be paid attention to. And I don't see anything in the mainstream news about it. That's why I'm a Streamlink subscriber, and I get the news that I think is important, not the news that we're fed. And I recommend it to everybody. But I really think we need to pay attention to that. And my other question is, how familiar are you with the, for lack of a better term, death zone, around the supervolcano, and at what point does that 100% death zone stop, and then, you know, sporadic survival more and more?
+Sure, and that's just frightening. I can't imagine at least half the Earth's population being able to survive something like that. Lord knows the mammoths and animals ten times the size of humans weren't able to survive it, so I don't see us being able to. I'm just lucky I'm on the south side of the Missouri River, and the glacier won't get to my two miles south of it. But I don't feel that I'm in a safe zone. But I think it's absolutely happening. I hope it doesn't happen as fast as he's saying it's going to happen. But as far as the rapid change in water, I've spent lots of time on the East Coast and in Ocean City, Maryland. Over the summer, there was a report from documenters out there who document water temperature. The water temperature dropped 10 degrees overnight.
+
+[00:29:09] Art Bell:  
+Oh yeah.
+
+[00:29:09] Caller 2 (James):  
+That's just unheard of.
+
+[00:29:11] Art Bell:  
+I know.
+
+[00:29:12] Caller 2 (James):  
+And for water to be changing at that temperature and where it's coming from, it really ought to be paid attention to. And I don't see anything in the mainstream news about it. That's why I'm a Streamlink subscriber, and I get the news that I think is important, not the news that we're fed. And I recommend it to everybody. But I really think we need to pay attention to that. And my other question is, how familiar are you with the, for lack of a better term, death zone, around the supervolcano, and at what point does that 100% death zone stop, and then, you know, sporadic survival more and more?
 
 [00:29:52] Art Bell:  
 It would depend on the thank you on the magnitude of the explosion, of course. Going back to your first question, yes, of course. If you observe the changes going on in our weather, which I believe are related to the changes going on with our sun, if you observe the changes at the North Pole and at the South Pole, and put together all of the weather data and the climate data that we're seeing right now, and you don't come up with a sum total of hey, it's changing, and I tire of the argument of whether it's man's hand or a cyclic change doesn't matter. Seems to me it doesn't matter one bit because it is changing, and there's nothing we're going to do to stop it. So what we should be doing is adjusting to that change, and planning our agriculture and the rest of what we do based on the obvious fact that it is changing. In effect, otherwise we fiddle as Rome, this being Rome in this case, burns. So I don't know. It's obvious. It's changing, and I wish we would begin to pay attention to how to live through it instead of arguing about why. East of the Rockies, you are on the air. Hello.
@@ -1597,10 +1609,22 @@ If you studied the Skeptics Society, Matthew, all you did was look at a bunch of
 Yeah, but you know, but I also read Time and Newsweek and the New York Times and the major papers, and I listen to the major news channels. And when there's one instance, one positive instance of somebody proving the paranormal, we're now talking to Ingo Swann or Steve Smith or whoever it is who he can guess whatever number you're thinking. And they'll take people, and they'll have all kinds of people come on the show, and they'll say, "We're now with this celebrity. We're now with Senator Clinton, and she's going to try it."
 
 [02:23:50] Art Bell:  
-Nevertheless, Matthew, you're squirming away from it. If you don't know who Ingo Swann is, what an Ingo Swann is, an honest god. Sorry. You know what's somewhere there's a to goodness, you have not studied this enough, and I'm asking you to take a harder look.
+Nevertheless, Matthew, you're squirming away from it. If you don't know who Ingo Swann is, what an Ingo Swann is, an honest to God- sorry.
+
+[02:23:58] Matthew Alper:  
+You know what? Somewhere there's a premier ghost hunter.
+
+[02:23:59] Art Bell:  
+Honest to goodness, honest to goodness, you have not studied this enough, and I'm asking you to take a harder look.
 
 [02:24:07] Matthew Alper:  
-Like I said, I've taken I think a sufficient look at every type of paranormal experience. Can I tell you the name of the premier ghost hunter out there, the person who claims that they are the best at hunting ghosts? No. Can I tell you the premier necromancer, the person who supposedly is the best at communicating with the dead? No, because I think they're all charlatans, and I've pursued the study of the science itself, and I've seen zero results.
+Like I said, I've taken I think a sufficient look at every type of paranormal experience.
+
+[02:24:13] Art Bell:  
+Well, I disagree.
+
+[02:24:13] Matthew Alper:  
+Can I tell you the name of the premier ghost hunter out there, the person who claims that they are the best at hunting ghosts? No. Can I tell you the premier necromancer, the person who supposedly is the best at communicating with the dead? No, because I think they're all charlatans, and I've pursued the study of the science itself, and I've seen zero results.
 
 [02:24:34] Art Bell:  
 But you are making this judgment, my friend, in the blind. You're making it in the blind.

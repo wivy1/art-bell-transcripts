@@ -2806,7 +2806,13 @@ Yeah, leave it off, please.
 Oh yeah, I've got it off as far as it'll go.
 
 [03:23:36] Art Bell:  
-All right, all we've got is people who have come close. We don't have anybody yet who really has been dead, dead, dead?
+All right, all we've got is people who have come close.
+
+[03:23:40] Caller 17 (Patricia McGill):  
+Mm-hmm.
+
+[03:23:41] Art Bell:  
+We don't have anybody yet who really has been dead, dead, dead?
 
 [03:23:44] Caller 17 (Patricia McGill):  
 Yes, we have. Don't you remember? I, somebody asked me this when I was on your show. There is a guy by the name of George Rodonaia, who was a Russian gentleman who was trying to get out of Russia. The KGB didn't want him to leave. They ran him over. He was in the morgue for three days, literally in the morgue. He didn't come back to the body until they started to do an autopsy on him. And when they started to do the body autopsy, that's when he came to.
@@ -2974,7 +2980,13 @@ Correct.
 Why can't something be installed on a Los Angeles freeway system that would generate power to some kind of reactor by driving over it? Has anybody ever thought of something like that?
 
 [03:30:45] Art Bell:  
-A road that absorbs the energy from the cars that are on it and transfers it into electricity.
+A road that absorbs the energy from the cars that are on it
+
+[03:30:50] Caller 19 (Dale):  
+Right.
+
+[03:30:51] Art Bell:  
+and transfers it into electricity.
 
 [03:30:53] Caller 19 (Dale):  
 Correct.

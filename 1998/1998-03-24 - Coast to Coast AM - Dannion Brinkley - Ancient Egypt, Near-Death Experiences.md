@@ -718,7 +718,13 @@ Yeah,
 I read this really interesting story about this poor guy, Dannion. You wouldn't believe it. And I'll see if I can dig it out during the break. I've got it here somewhere. Absolutely unbelievable. In the meantime, East of the Rockies, you're on the air with Dannion Brinkley. Hello.
 
 [00:54:38] Caller 5:  
-Hello. Hello. Oh, hi. I didn't know if I was on.
+Hello.
+
+[00:54:38] Art Bell:  
+Hello.
+
+[00:54:39] Caller 5:  
+Oh, hi. I didn't know if I was on.
 
 [00:54:40] Art Bell:  
 Yep, you're on.
@@ -1009,10 +1015,16 @@ Dannion, and do you think that all the things that are going on on the earth rig
 Well, I don't know quite that, but I know we're hitting a an energy pitch, a fever, let's say, of all of these things happening in such a magnitude or a magnified force that lets us know we're living in an era of transition, great and rapid transition, social unrest, spiritual unrest, an uneasiness in the many religious perspectives as well as everyday religions, institutions, and governments-they're passing away. But our spiritual selves are becoming heightened and more aware and more determined to change things for the good. I really believe it. I mean, I'm I believe it more now. You know, I was a little pessimistic for about 10 years after the second near-death experience, but I am more convinced of the magnificence of who we are and the greatness of the times that we live in and the potential that we, as a collective group, are capable of achieving. And you know, Gary, I believe we'll do it. Whereas I never would have said that five or six years ago, but I see too much. I mean, I have the opportunity to be around people and watch us and see the spiritual commitment we're making to ourselves. Because most of us are making decisions about parents and children, and we have to find a spiritual perspective so we know how to bring our children into a world of safety that they'll inherit, and how to help our moms and dads and families leave this world.
 
 [01:16:58] Art Bell:  
-Dannion, you're a lot more optimistic than I am. We don't have a lot of time here. West of the Rockies, you're on the air with Dannion Brinkley. Hello. Good morning.
+Dannion, you're a lot more optimistic than I am. We don't have a lot of time here. West of the Rockies, you're on the air with Dannion Brinkley. Hello.
+
+[01:17:06] Caller 9 (Gilbert):  
+Good morning.
+
+[01:17:07] Art Bell:  
+Good morning.
 
 [01:17:07] Caller 9 (Gilbert):  
-Good morning. Yes, this is Gilbert in Denver.
+Yes, this is Gilbert in Denver.
 
 [01:17:09] Art Bell:  
 Hi, Gilbert.

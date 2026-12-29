@@ -1043,7 +1043,19 @@ Well, I think we're probably biased by the experiment we're doing, and we probab
 Well, I'm with you there, but I mean, would you transmit an interrupted carrier? Would you transmit prime numbers? Would you? What would you transmit as a beacon?
 
 [01:16:43] Seth Shostak:  
-Well, as a beacon, I think you would just send you know maybe a picture, as it were. That happened in Contact, and because a picture, everybody can decode. It's just a bunch of bits that you turn into what's called a bitmap. People who do graphics at home know. Bitmap? Sure. Bitmaps? Sure. So you might send that, and the contents of the bitmap would be to tell you how to get more message, as it were. It's sort of the key to the time capsules, which is somewhere else. Might be at infrared frequencies or somewhere else, other radio frequencies, maybe even spread spectrum, whatever it is, that this signal is merely to get your attention and to tell you how to unlock the rest of it.
+Well, as a beacon, I think you would just send you know maybe a picture, as it were. That happened in Contact, and because a picture, everybody can decode. It's just a bunch of bits that you turn into what's called a bitmap. People who do graphics at home know about-
+
+[01:16:57] Art Bell:  
+Bitmap? Sure.
+
+[01:16:58] Seth Shostak:  
+Bitmaps.
+
+[01:16:59] Art Bell:  
+Sure.
+
+[01:17:00] Seth Shostak:  
+So you might send that, and the contents of the bitmap would be to tell you how to get more message, as it were. It's sort of the key to the time capsules, which is somewhere else. Might be at infrared frequencies or somewhere else, other radio frequencies, maybe even spread spectrum, whatever it is, that this signal is merely to get your attention and to tell you how to unlock the rest of it.
 
 [01:17:25] Art Bell:  
 So that's what you would transmit.
@@ -1769,7 +1781,7 @@ Really.
 Yeah, but I mean, you might want to consider this. Just imagine this scenario on some planet, you know, 100 light years from here, in their parliament where the guys are considering a motion on the floor to spend 100 zillion galactic cruzeiros to know, this way, and so you know, so what's this motion again? We're going to send a spacecraft at an enormous cost to this distant planet. When we get there, we're going to have our crew carve patterns in their wheat. Now, everybody in favor of this idea, raise your hand. It seems pretty far fetched to me.
 
 [02:04:03] Art Bell:  
-I know, I know it does. But is it not at least possible that we're dealing with a natural phenomena of some sort, magnetic anomaly, some sort of?
+I know, I know it does. But is it not at least possible that we're dealing with a natural phenomena of some sort, magnetic anomaly, some sort of freak weather condition?
 
 [02:04:14] Seth Shostak:  
 No, it takes a lot of energy to knock down wheat. I mean, you know, I can imagine some sort of weather conditions might be able to do things, but they wouldn't make those in the far right.
@@ -1778,10 +1790,10 @@ No, it takes a lot of energy to knock down wheat. I mean, you know, I can imagin
 Well, I interview frequently, Doctor Levengood.
 
 [02:04:25] Seth Shostak:  
-Good.
+Yeah.
 
 [02:04:25] Art Bell:  
-Yeah, you know that name?
+You know that name?
 
 [02:04:27] Seth Shostak:  
 I don't.
@@ -1889,10 +1901,10 @@ That's right. That's right.
 Okay. "Art, I know we are listening. Seth and his colleagues are listening. But does Seth know whether we are actually sending any signals out, trying to contact anybody?" From Tom in Austin, Texas.
 
 [02:13:18] Seth Shostak:  
-Well, that's a good question from Tom. Actually, we don't broadcast deliberately into space. Actually, now of course, you know the TV stations do, but that's not a very easily found signal. You need a big antenna to get that at the other end. Plus, there's
+Well, that's a good question from Tom. Actually, we don't broadcast deliberately into space. Actually, now of course, you know the TV stations do, but that's not a very easily found signal. You need a big antenna to get that at the other end.
 
 [02:13:31] Art Bell:  
-A lot of collective noise.
+Plus, there's a lot of collective noise.
 
 [02:13:33] Seth Shostak:  
 There's a lot of noise, and the TV signals, you know, go on and off. The station runs on a rotating earth, so for 12 hours a day, you don't see it at all, and so forth. We don't deliberately broadcast, although there have been occasional attempts. There was one in 1974 using that big antenna down in Puerto Rico, the Arecibo telescope, and there was a message sent for 3 minutes into space. But it was sent to a big star cluster in our galaxy, a globular cluster called M13.

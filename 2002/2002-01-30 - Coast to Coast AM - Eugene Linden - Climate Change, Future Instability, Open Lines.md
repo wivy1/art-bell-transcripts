@@ -970,7 +970,13 @@ Well, the other thing it does is increase UVB radiation, which happens when you 
 Well, let's assume, for the sake of this conversation, the worst and assume that it occurs and that the instability follows. What kind of world do you envision? In other words, obviously, some cities are going to probably be underwater.
 
 [01:13:24] Eugene Linden:  
-Yeah, I think sea level rise would be an issue. I think the bigger issues would be a lot more disease, a lot more new diseases emerging, a lot of changes of ecosystems. Strife over water would be a huge issue. We already have a lot of nations at each other's throats over water. I mean, humans just for our own use, we use 50% of, or more than 50% of all the available fresh water on Earth. And water is, for all the notions that you can desalinate the oceans, it's still very expensive, and you can't really do that on a scale that makes agriculture affordable. You can produce water, drinking water for people, but you know, 85 to 90% of water is used for irrigation around the world, and so you'd have real constraints on food supply. One of my scenarios is set in Kansas, in a world that's been on a farm, in a world that has been racked by climate change. And this farmer, one, he's a deeply religious guy, he's very conservative. He's more like a you know a Pennsylvania Dutch farmer,
+Yeah, I think sea level rise would be an issue. I think the bigger issues would be a lot more disease, a lot more new diseases emerging, a lot of changes of ecosystems. Strife over water would be a huge issue. We already have a lot of nations at each other's throats over water. I mean, humans just for our own use, we use 50% of, or more than 50% of all the available fresh water on Earth. And water is, for all the notions that you can desalinate the oceans, it's still very expensive, and you can't really do that on a scale that makes agriculture affordable. You can produce water, drinking water for people, but you know, 85 to 90% of water is used for irrigation around the world,
+
+[01:14:14] Art Bell:  
+Sure.
+
+[01:14:14] Eugene Linden:  
+and so you'd have real constraints on food supply. One of my scenarios is set in Kansas, in a world that's been on a farm, in a world that has been racked by climate change. And this farmer, one, he's a deeply religious guy, he's very conservative. He's more like a you know a Pennsylvania Dutch farmer,
 
 [01:14:37] Art Bell:  
 Right?
@@ -1429,7 +1435,13 @@ Yeah, uh, I've been to Shenzhen, the economic province, and then up into China.
 Um, yeah, I've been in various parts of China. That's you know, China. I think is a it's another potential place for instability. The economic benefits of entering the world market have really affected only peoples on the coast, and they have 800 million people who aren't a part of this game, but who'd like to be.
 
 [01:56:35] Art Bell:  
-But China's changing really fast, and when I went to China, I saw what reminded me of an early industrial America. Trucks everywhere, zillions of trucks, miles and miles of factories, and industrialization and pollution. And oh boy, it looked like early America. It was absolutely amazing. And when you consider the size of China and the number of people, and what that's going to mean if they keep going in that direction,
+But China's changing really fast, and when I went to China, I saw what reminded me of an early industrial America.
+
+[01:56:45] Eugene Linden:  
+Mm-hmm.
+
+[01:56:46] Art Bell:  
+Trucks everywhere, zillions of trucks, miles and miles of factories, and industrialization and pollution. And oh boy, it looked like early America. It was absolutely amazing. And when you consider the size of China and the number of people, and what that's going to mean if they keep going in that direction,
 
 [01:57:05] Eugene Linden:  
 Well, there's a huge difference between China and early America. When America was industrializing, it had almost all its resources, vast amounts of minerals, huge forests. You know, it was basically, in that respect, an undeveloped continent. China is attempting to do the same thing in a fully exploited country, and one of the big limits that's going to stop China from reaching American pace of industrialization.
@@ -1546,7 +1558,13 @@ The animals were sent to an AIDS medical lab.
 Yep.
 
 [02:12:29] Eugene Linden:  
-Where they were infected with the disease at a point where no one knew whether they'd get sick or not, and I just thought that was wrong. I don't think I mean there's a minute element of risk to humans. You know, the argument was, well, we will get a speedier route to a vaccine if we can test if we can infect an animal and test vaccines on a close relative. There are other ways to do this, and I just was
+Where they were infected with the disease at a point where no one knew whether they'd get sick or not.
+
+[02:12:33] Art Bell:  
+Mm-hmm.
+
+[02:12:34] Eugene Linden:  
+And I just thought that was wrong. I don't think I mean there's a minute element of risk to humans. You know, the argument was, well, we will get a speedier route to a vaccine if we can test if we can infect an animal and test vaccines on a close relative. There are other ways to do this, and I just was
 
 [02:12:58] Art Bell:  
 Was the premise correct though?
@@ -1735,7 +1753,13 @@ Yeah. About what he just said, I'm a motocrosser.
 Okay.
 
 [02:26:22] Caller 11:  
-And if you're familiar with the sport, I think you'll see more of motocross and supercross and freestyle motocross. If you these are very entertaining sports that involve risk, and there's always going to be people that will want to do that. You know, there's always going to be people that will want to imitate Evel Knievel.
+And if you're familiar with the sport, I think you'll see more of motocross and supercross and freestyle motocross. If you- these are very entertaining sports that involve risk.
+
+[02:26:37] Eugene Linden:  
+Mm-hmm.
+
+[02:26:39] Caller 11:  
+And there's always going to be people that will want to do that. You know, there's always going to be people that will want to imitate Evel Knievel.
 
 [02:26:48] Eugene Linden:  
 Oh, sure, I don't disagree with that. I mean, that's but that's a different issue than we were just talking about. No, I think that people like to push the limits, and that's human nature, and it's always been thus, and always will be.

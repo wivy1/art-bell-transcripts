@@ -367,7 +367,7 @@ Hey, he's the elected sheriff down in that county. I know him very well. He has 
 Make a mistake.
 
 [00:19:57] Joe Arpaio:  
-But I have to take the chance. I have to protect the lives of the people. And if I mess up, I'll go public. I'll apologize, and that's why I was elected sheriff to help the people, and that's what I'm going to do.
+Mess up. But I have to take the chance. I have to protect the lives of the people. And if I mess up, I'll go public. I'll apologize, and that's why I was elected sheriff to help the people, and that's what I'm going to do.
 
 [00:20:09] Art Bell:  
 Very good, Sheriff. On the first-time caller line, you're on the air with Sheriff Arpaio. Hello.
@@ -1793,10 +1793,10 @@ Oh, they really have.
 If I may be facetious, so what if he's innocent? You know, O.J. would not be the-
 
 [01:52:10] Art Bell:  
-First.
+Well-
 
-[01:52:11] Caller 25 (Tim):  
-Innocent person to go to jail.
+[01:52:10] Caller 25 (Tim):  
+First innocent person to go to jail.
 
 [01:52:13] Art Bell:  
 Well-
@@ -2612,7 +2612,7 @@ Yes. Yes.
 God Himself said, "Whoever sheds man's blood, by man his blood shall be shed." So it kind of takes out the idea. I mean, if he believes in God, he should believe what God says. So-
 
 [02:25:23] Art Bell:  
-Yeah. Did that seem an ambiguous statement to you? No, it was quite clear, wasn't-
+Yeah. Did that seem an ambiguous statement to you? No, it was quite clear, wasn't it?
 
 [02:25:30] Caller 36:  
 Yeah.

@@ -978,7 +978,13 @@ There are some very negative people living in the house with her, and she feels 
 Right.
 
 [01:13:04] Laurie Jacobson:  
-She was snapping an Instamatic type camera just at rooms at will, and when she developed the film, these bizarre sort of honeycomb-like white spirals appeared in the room. One of them was pushing down on her cat. One was traveling through the room, and the one thing in the room that she that the one thing in the house that had any religious connotation was a calendar that had a picture of Mary and the baby Jesus on it. And this bizarre figure clamped on to that calendar. It had eyes, a little head. It was very weird. We looked it up in a book. We found a drawing exactly like this white translucent image attached to the calendar, and it said it was a 13th century Bohemian demon.
+She was snapping an Instamatic type camera just at rooms at will, and when she developed the film, these bizarre sort of honeycomb-like white spirals appeared in the room. One of them was pushing down on her cat. One was traveling through the room, and the one thing in the room that she that the one thing in the house that had any religious connotation was a calendar that had a picture of Mary and the baby Jesus on it.
+
+[01:13:48] Art Bell:  
+Uh-huh.
+
+[01:13:48] Laurie Jacobson:  
+And this bizarre figure clamped on to that calendar. It had eyes, a little head. It was very weird. We looked it up in a book. We found a drawing exactly like this white translucent image attached to the calendar, and it said it was a 13th century Bohemian demon.
 
 [01:14:15] Art Bell:  
 If you, by the way, Laurie, are you're on a portable phone?
@@ -1299,7 +1305,13 @@ Behind the movie screen.
 No.
 
 [01:44:27] Laurie Jacobson:  
-So I learned in my research that even though I tried to explain away having been afraid of him, I learned that you really need to go with your first instinct. And I sensed I invaded somebody's space, and they were angry about it. And you know, you don't just arbitrarily pick a spot to kill yourself in a public place. It's very well thought out. That's his spot. Nobody goes back there now. So what was I doing there?
+So I learned in my research that even though I tried to explain away having been afraid of him, I learned that you really need to go with your first instinct. And I sensed I invaded somebody's space, and they were angry about it.
+
+[01:44:46] Art Bell:  
+Mm-hmm.
+
+[01:44:47] Laurie Jacobson:  
+And you know, you don't just arbitrarily pick a spot to kill yourself in a public place. It's very well thought out. That's his spot. Nobody goes back there now. So what was I doing there?
 
 [01:45:00] Art Bell:  
 I don't know, but I guess you didn't go back, huh?
@@ -1383,7 +1395,13 @@ Not, you know, one foot in, one foot out.
 Huh. And Ricky Nelson.
 
 [01:49:53] Laurie Jacobson:  
-Oh, this is the most amazing story. I have never told this story before. Ricky Nelson bought Errol Flynn's old estate, and when he was separated from his wife, he lived there with his daughter Tracy.
+Oh, this is the most amazing story. I have never told this story before. Ricky Nelson bought Errol Flynn's old estate—
+
+[01:50:05] Art Bell:  
+Mm-hmm.
+
+[01:50:06] Laurie Jacobson:  
+and when he was separated from his wife, he lived there with his daughter Tracy.
 
 [01:50:11] Art Bell:  
 Right.
@@ -1686,7 +1704,13 @@ Take care. Do ghosts frequently or entities? Do they follow people? I mean, usua
 Sure, the Entity case was an example of that, where she actually moved away, states away, and it continued to go with her. You know, like I said, ghosts were humans. You know, they attach themselves to houses, to favorite rocking chairs, to. It's why the even the ancient Egyptians said you're not supposed to remove anything from this tomb. It meant something to someone. It was in a sacred spot.
 
 [02:13:43] Art Bell:  
-Well, you know, there are in fact, pretty well documented stories about people who have opened tombs. Who have? I mean, the amount of misfortune and death that followed the people who opened certain tombs was beyond all reason and calculation, Laurie. You know that. So I don't know what is that. Is that a? Is it like? Is it a curse or is it the spirit of what was in there carrying out what was promised?
+Well, you know, there are in fact, pretty well documented stories about people who have opened tombs. Who have? I mean, the amount of misfortune and death that followed the people who opened certain tombs was beyond all reason and calculation, Laurie. You know that.
+
+[02:14:11] Laurie Jacobson:  
+Mm-hmm.
+
+[02:14:12] Art Bell:  
+So I don't know what is that. Is that a? Is it like? Is it a curse or is it the spirit of what was in there carrying out what was promised?
 
 [02:14:26] Laurie Jacobson:  
 Very odd, since the majority of people don't believe in curses anymore, and so they don't seem to really.
@@ -1935,7 +1959,13 @@ It's not my house.
 I got you.
 
 [02:35:13] Caller 5 (Amber):  
-Well, speaking still of the photos, is there in the photo where you there's actually it looks like a daylight photograph of the religious calendar? Is there a woman sitting under that in that photo?
+Well, speaking still of the photos, is there in the photo where you there's actually it looks like a daylight photograph of the religious calendar?
+
+[02:35:24] Laurie Jacobson:  
+Mm-hmm.
+
+[02:35:24] Caller 5 (Amber):  
+Is there a woman sitting under that in that photo?
 
 [02:35:28] Laurie Jacobson:  
 No, there's a picture so you can see the calendar clearly, and then there's the other picture with the demon.
@@ -2058,7 +2088,13 @@ Well, I'm trying to remember what part it was. I think it was at the part after 
 What?
 
 [02:40:43] Laurie Jacobson:  
-Yeah, that that is an odd rumor that has circulated for the last several years that one of the Munchkins hanged themselves in the back of the picture, and the picture's been playing for 60 years, and people just picked it up. No, it's actually when you look at it, it's a an odd ostrich-like bird, you know, with the head bobbing. And you know, now when you see it, you'll clearly see that that's what it was.
+Yeah, that that is an odd rumor that has circulated for the last several years that one of the Munchkins hanged themselves in the back of the picture, and the picture's been playing for 60 years, and people just picked it up. No, it's actually when you look at it, it's a an odd ostrich-like bird—
+
+[02:41:06] Caller 7 (Lisa):  
+Okay.
+
+[02:41:07] Laurie Jacobson:  
+you know, with the head bobbing. And you know, now when you see it, you'll clearly see that that's what it was.
 
 [02:41:13] Caller 7 (Lisa):  
 But why would it? Why would a bird be on there?

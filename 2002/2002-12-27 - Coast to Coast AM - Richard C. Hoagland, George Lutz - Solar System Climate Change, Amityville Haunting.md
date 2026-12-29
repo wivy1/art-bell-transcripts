@@ -1292,7 +1292,13 @@ Yes.
 Well, that's what the sound was. The kid that was with me, I thought he was going to faint. But again, that's the house. The house is deceptive. It will take an innocent person, and I believe Kathy was such a sweet and innocent child, a girl, a young woman, and it affected the house. It affected curious children, and Lee was the strength in that house, so the house could never really affect him, only make him angry and want to find out what was the matter.
 
 [01:22:53] Art Bell:  
-You're very well aware the investigators, Mary caught a photograph when there was no child in the home, an eerie photograph that'll stand the hair on the back of your neck straight up, up at the top of that stairwell. Caught a photograph of a child when there was no photograph of any or no child in there to be photographed. They got a photograph of what appears to be a ghost child. I've got that on the website right now, `www.artbell.com`. Is there any question in your mind that photograph is one of the Lutz? Excuse me, not the Lutz, the DeFeo. God forbid. Yeah, God forbid. Right, the DeFeo children.
+You're very well aware the investigators, Mary caught a photograph when there was no child in the home, an eerie photograph that'll stand the hair on the back of your neck straight up, up at the top of that stairwell. Caught a photograph of a child when there was no photograph of any or no child in there to be photographed. They got a photograph of what appears to be a ghost child. I've got that on the website right now, `www.artbell.com`. Is there any question in your mind that photograph is one of the Lutz? Excuse me, not the Lutz, the DeFeo, the DeFeo.
+
+[01:23:28] Mary Pascarella:  
+No. God forbid.
+
+[01:23:29] Art Bell:  
+Yeah, God forbid. Right, the DeFeo children.
 
 [01:23:33] Mary Pascarella:  
 I believe that since I was not allowed up on the third floor to the to where the children were, the boys I believe were that it was probably one of those. And do I believe they were trapped? Yes, I do. I think that the girl escaped into what may have been another room of haven, and that what Father felt was a presence, without being able to be aware that there was a presence there. You know, us Catholics are trained in a very different way.

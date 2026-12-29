@@ -770,10 +770,10 @@ Well, that's conceivable because one quantum event could cause a miscarriage in 
 Okay, I'm a little confused here. In other words, I understand the concept of 11 dimensions. Let's say, are you suggesting that going back and doing something awful would put you into another dimension, or would put you into something else that is not one of the identified or not yet identified 11 dimensions?
 
 [01:15:56] Michio Kaku:  
-Well, these 11 dimensions are dimensions of space. They're dimensions that are beyond human ken. And again, you know, many physicists believe in these things. The dominant physics laboratories of the world work on string theory in 10 and 11 dimensions.
+Well, these 11 dimensions are dimensions of space. They're dimensions that are beyond human ken. And again, you know, many physicists believe in these things. The dominant physics laboratories of the world work on string theory in 10 and 11 dimensions. Okay?
 
 [01:16:10] Art Bell:  
-Okay. Right.
+Right.
 
 [01:16:11] Michio Kaku:  
 Here we're talking about quantum universes. You don't really know where the electron is, right? We learned that in chemistry class. That's why electrons are in orbitals around the atom.

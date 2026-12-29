@@ -514,7 +514,7 @@ Well, in his world, he's implementing the logic in silicon, but he obviously is 
 Container.
 
 [00:53:57] Charles Ostman:  
-He's like an abandoned silicon. The happier I am, and I understand exactly where this guy is going, and there's other people I know who are doing the same thing. But in his literature, he talks about growing dendritic structures, growing structures that can be influenced by input stimuli to then reorganize their branching structure so they become optimized to respond to a certain kind of stimulus. Not too much, sure. And why does the telco want to invest in this? Because rather than just building more switches and routers, they want to make their routers and switches intelligent. They want to have them use a process called adaptive resonance, so they can anticipate peak load patterns and reconstruct themselves on the fly.
+Soon as I can abandon silicon, the happier I am, and I understand exactly where this guy is going, and there's other people I know who are doing the same thing, really. But in his literature, he talks about growing dendritic structures, growing structures that can be influenced by input stimuli to then reorganize their branching structure so they become optimized to respond to a certain kind of stimulus. Not too much, sure. And why does the telco want to invest in this? Because rather than just building more switches and routers, they want to make their routers and switches intelligent. They want to have them use a process called adaptive resonance, so they can anticipate peak load patterns and reconstruct themselves on the fly.
 
 [00:54:36] Art Bell:  
 Right.
@@ -1192,13 +1192,37 @@ Huh.
 Corporate CEO types, guys that have gone to the most expensive, you know, Brown schools or whatever, the most, you know, any you name a top school, they've gone there, they're parked on a desk, they've got all the you know sort of quasi corporate power one can dream of, and yet they don't know what's going on. They're pleading for some way to have a crystal ball. They come to people like me, you know. And if you saw me, people blight because I have a bunch of hair and a beard and so on. And they think I'm going to have the answer. Well, this is the stuff that the future is going to be made.
 
 [01:36:21] Art Bell:  
-Yeah, you're saying the answer to our questions, space travel, does not lie with solid fuel rockets or liquid rockets or any blunderbuss method like that. The answer to our disease control, to our longevity, even immortality, to our food supply problems, to everything you can imagine, lies not out there,
+Yeah, you're saying that the answer to our questions, space travel, does not lie with solid fuel rockets or liquid rockets or any blunderbuss method like that. The answer to our disease control, to our longevity,
+
+[01:36:37] Charles Ostman:  
+Correct.
+
+[01:36:37] Art Bell:  
+Even immortality,
+
+[01:36:39] Charles Ostman:  
+Right.
+
+[01:36:40] Art Bell:  
+To our food supply problems,
+
+[01:36:42] Charles Ostman:  
+Correct.
+
+[01:36:42] Art Bell:  
+To everything you can imagine,
+
+[01:36:44] Charles Ostman:  
+Right.
+
+[01:36:44] Art Bell:  
+Lies not out there,
 
 [01:36:45] Charles Ostman:  
-But
+But in here.
 
 [01:36:45] Art Bell:  
-In here. In here,
+But in here.
 
 [01:36:46] Charles Ostman:  
 And knowing how to cross synergize, I will submit to you that these are all vectors on a synergy grid. That synergy grid is where the value is, not the points in the vector, not the vector points. How you connect the dots, if I can say it that way.
@@ -1609,13 +1633,13 @@ Yeah, but see, I guess I'm suggesting again that you are not the right guys to d
 Well, yes and no.
 
 [01:53:01] Art Bell:  
-But
+But more yes than no, I think.
 
 [01:53:01] Charles Ostman:  
-More yes than no. Personally, I have walked away from things that I thought were too disagreeable.
+I have, I, me personally, I have walked away from things that I thought were too disagreeable.
 
-[01:53:07] Art Bell:  
-Like what?
+[01:53:06] Art Bell:  
+Like what? Like what?
 
 [01:53:08] Charles Ostman:  
 Well, some of which I honestly can't even say at this moment. But there are some folks out there who blindly, in fact, will just plow ahead, and I understand the mentality real well. I've seen it myself personally. And is there any methodology of control? See, for me, there's a membrane here, the membrane, the porosity of which is controlled by the following thing. If you have too much control, where the people that have no scientific knowledge at all,
@@ -1660,7 +1684,7 @@ In a sense, what I'm hearing is a decentralization of standard centralized indus
 And what I'm saying is metaphors that consider self-organization by itself, that self-produce.
 
 [01:55:11] Charles Ostman:  
-Well, a major portion of the current biomolecular nano project that I'm currently aware of are just that. They are self-induced, self-organizing, self-constructing materials that perform very specific tasks. That really is. There's a whole branch of science of that.
+Well, a major portion of the current biomolecular nano project that I'm currently aware of are just that. They are self-induced, self-organizing, self-reconstructing materials that perform very specific tasks. That really is. There's a whole branch of science of that.
 
 [01:55:29] Caller 10 (Hector):  
 And my question has to do: Is there any way of implying or putting into play some organic sort of feeling into it?

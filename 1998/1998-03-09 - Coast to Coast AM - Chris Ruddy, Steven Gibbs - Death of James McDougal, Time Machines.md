@@ -785,13 +785,13 @@ Yeah.
 And then what?
 
 [00:50:22] Steven Gibbs:  
-Okay. Then, while you're turning the dials and stroking the rubbing plate, you concentrate on the time period you want to go to. Let's say you wanted to go to, oh, like May 5, 2000, which is supposed to be the day of that cataclysm.
+Okay. Then, while you're turning the dials and stroking the rubbing plate, you concentrate on the time period you want to go to. Let's say you wanted to go to, oh, like May 5, 2000, which is supposed to be the day of that cataclysm, but, and...
 
 [00:50:40] Art Bell:  
-But and wouldn't it be a bad idea to go to a cataclysmic day?
+Wouldn't it be a bad idea to go to a cataclysmic day?
 
 [00:50:45] Steven Gibbs:  
-I don't know. It just popped into my head for some.
+I don't know. It just popped into my head for some odd reason.
 
 [00:50:49] Art Bell:  
 No, I understand that. I mean, but that is a day when people say everything could suddenly stop and everybody could be dead.

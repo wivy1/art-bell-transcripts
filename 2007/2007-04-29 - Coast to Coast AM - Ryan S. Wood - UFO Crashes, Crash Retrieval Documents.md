@@ -367,7 +367,13 @@ Do you actually have any latitude longitude figures for people? Make it easier.
 Yeah, I can probably dig those up here. Let me try to hunt those down, and I'll give them to you in a minute.
 
 [00:56:18] Art Bell:  
-Yeah, all right, very good. You know, one important question that you said you can answer is why. And I'm very curious about this: why saucers or extraterrestrial craft crash at all? One would imagine, with that kind of technology, something as simple as a lightning bolt or anything that we would throw at them would not cause any harm at all.
+Yeah, all right, very good. You know, one important question that you said you can answer is why. And I'm very curious about this: why saucers or extraterrestrial craft crash at all?
+
+[00:56:32] Ryan S. Wood:  
+Yeah.
+
+[00:56:32] Art Bell:  
+One would imagine, with that kind of technology, something as simple as a lightning bolt or anything that we would throw at them would not cause any harm at all.
 
 [00:56:43] Ryan S. Wood:  
 Yeah, you know, that's the common thinking is that you know how can they travel across the universe and screw up so badly as to crash here?
@@ -454,7 +460,13 @@ Yeah, it narrows it down. But it's looking for things in the desert was humbling
 Yes.
 
 [01:09:24] Ryan S. Wood:  
-And I'm going back with a magnetometer crew as the next final step to hopefully get parts out of the ground. But without parts, you have just an interesting story. You know, it's got some newspaper articles. I think I've confirmed it. I've got some physical tracing going on. I've got the mining sites identified. It's mostly there, but I wouldn't rate it past a 50-50 sort of thing right now. But if I had some parts that were weird, then I would pop up to 80%.
+And I'm going back with a magnetometer crew as the next final step to hopefully get parts out of the ground. But without parts, you have just an interesting story. You know, it's got some newspaper articles. I think I've confirmed it. I've got some physical tracing going on. I've got the mining sites identified. It's mostly there, but I wouldn't rate it past a 50-50 sort of thing right now.
+
+[01:09:55] Art Bell:  
+Okay.
+
+[01:09:56] Ryan S. Wood:  
+But if I had some parts that were weird, then I would pop up to 80%.
 
 [01:10:02] Art Bell:  
 Yeah, it's not even if you get parts, Ryan. It's not a slam dunk.
@@ -886,13 +898,25 @@ Yep, and that's when I become as paranoid and skillful as I possibly can.
 All right. Hypothetically, Ryan, let's say that you found something like that, or even bigger. How would you handle it? Have you thought about that? How in the world would you handle it?
 
 [01:55:49] Ryan S. Wood:  
-Well, there are lots of things to think about. Is it radioactive? How are you going to transport it? How are you going to isolate it? Do you know you want to fly it or drive it? Who do you tell? Who do you not tell? Do you slice up parts and send them in the mail to 20 different people? Do you get a piece? Do you do multiple videotaping? You wear gloves. You do lots of things like these to ensure that the evidence is secured credibly and forensically, as well as for the public good and your ultimate safety. So, I've thought about it a little bit.
+Well, there are lots of things to think about. Is it radioactive? How are you going to transport it? How are you going to isolate it? Do you know you want to fly it or drive it? Who do you tell? Who do you not tell?
+
+[01:56:07] Art Bell:  
+Hm.
+
+[01:56:08] Ryan S. Wood:  
+Do you slice up parts and send them in the mail to 20 different people? Do you get a piece? Do you do multiple videotaping? You wear gloves. You do lots of things like these to ensure that the evidence is secured credibly and forensically, as well as for the public good and your ultimate safety. So, I've thought about it a little bit.
 
 [01:56:43] Art Bell:  
 And then, how do you go public in a way that keeps you alive?
 
 [01:56:47] Ryan S. Wood:  
-Well, going public is a tricky thing. What you need to do is to have multiple credible experts already lined up endorsing your case, and you need to think about who the counter arguments or people would be. Who would CNN draw on? Who would the other major media draw on to rebut or provide perspective, and make sure that they're already on in your camp?
+Well, going public is a tricky thing. What you need to do is to have multiple credible experts already lined up endorsing your case,
+
+[01:57:00] Art Bell:  
+Mm-hmm.
+
+[01:57:00] Ryan S. Wood:  
+and you need to think about who the counter arguments or people would be. Who would CNN draw on? Who would the other major media draw on to rebut or provide perspective, and make sure that they're already on in your camp?
 
 [01:57:23] Art Bell:  
 And are you truly confident enough in the major media? You can mention CNN or Fox or any group you wanted. The major networks. Are you confident enough in the major media in America that you would go to them and feel that they would handle it honestly?

@@ -2697,7 +2697,13 @@ And have cautioned me not to use it or secretly weave me into the plot and make 
 Well, all right. As just suggested, there can be a separate account set up. It doesn't matter as long as communication.
 
 [02:03:19] Michael Bara:  
-Well, you know the other thing too. We've got to keep in mind that there are tools on the internet and tools that the government has that everybody knows about, where they basically can find out anything about you, anything you've ever typed on the web can be taken and spliced into anything else. So none of us are really all that secure in our identities on the web, as Art, I guess you know, have been talked about. You have to remember that these are nothing but text files on web pages.
+Well, you know the other thing too. We've got to keep in mind that there are tools on the internet and tools that the government has that everybody knows about, where they basically can find out anything about you, anything you've ever typed on the web can be taken and spliced into anything else.
+
+[02:03:34] Art Bell:  
+Yeah.
+
+[02:03:34] Michael Bara:  
+So none of us are really all that secure in our identities on the web, as Art, I guess you know, have been talked about. You have to remember that these are nothing but text files on web pages.
 
 [02:03:45] Art Bell:  
 That's right.
@@ -2929,7 +2935,7 @@ All right, but again, this is very specific, and I want specifics.
 Okay, well, I'm going to get to the specifics here, and actually, John is the person to tell you the specifics.
 
 [02:23:37] Art Bell:  
-John, we have evidence on a website. Is that correct?
+John Pinella, but did- we have evidence on a website. Is that correct?
 
 [02:23:42] Michael Bara:  
 Okay, he found a reversal that implicated, at least implied, that Paul Dore had something to do with what had been going on. I asked him to send that to David because we said let's test him, let's see if he's really hearing the same things we're hearing or what's going on now.
@@ -2938,10 +2944,22 @@ Okay, he found a reversal that implicated, at least implied, that Paul Dore had 
 Right, and the reversal said we can't use the f word, but it said what?
 
 [02:24:03] Michael Bara:  
-It said, "Mr. Bell, I believe it said Mr. Bell in this order. Mr. Bell, it's December, or the one it is December, and I am the other bleeping effing fib."
+It said, "Mr. Bell, I believe it said Mr. Bell in this order. Mr. Bell, it's December, or the one it is December, and I am the other bleeping fib."
+
+[02:24:15] Art Bell:  
+Effing.
+
+[02:24:17] Michael Bara:  
+Effing fib.
 
 [02:24:18] Art Bell:  
-I am the other effing fib. So somebody, so this John Pinella sent this to David Oates.
+I am the other effing fib. So
+
+[02:24:20] Michael Bara:  
+Right.
+
+[02:24:20] Art Bell:  
+Somebody, so this John Pinella sent this to David Oates.
 
 [02:24:23] Michael Bara:  
 Right now, the interesting thing about John is that we discussed bringing NASA with December seven and this other reversal, and he and I hear these things exactly the same. So you know, I felt like I was working with somebody who definitely was on top of the technology.

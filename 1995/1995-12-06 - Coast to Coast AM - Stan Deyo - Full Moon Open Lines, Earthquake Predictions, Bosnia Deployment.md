@@ -2722,11 +2722,8 @@ I guess the water's not a good place to be, or is?
 [02:41:41] Art Bell:  
 I don't know. It depends on your point of view. If you're previously, if you were previously on land and you're in water, that's not good.
 
-[02:41:47] Caller 40:  
-Okay, buddy.
-
-[02:41:50] Caller 40:  
-Thank you.
+[02:41:49] Caller 40:  
+Okay, buddy. Thank you.
 
 [02:41:50] Art Bell:  
 See you later. You've got to maintain a sense of humor. West of the Rockies, you're on the air.

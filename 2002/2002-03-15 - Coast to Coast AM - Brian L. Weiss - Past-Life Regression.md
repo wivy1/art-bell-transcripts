@@ -1565,7 +1565,13 @@ Yes, I in my first experience, I had that opportunity to confirm, so that was mo
 Has this now driven you to Judaism and Islam?
 
 [02:19:36] Brian L. Weiss:  
-No, driven me to psychiatry. That's what's happened. The priest of the 20th century.
+I don't know. It's driven me to psychiatry. That's what's happened.
+
+[02:19:40] Art Bell:  
+Uh-huh.
+
+[02:19:41] Brian L. Weiss:  
+The priest of the 20th century.
 
 [02:19:41] Art Bell:  
 How has this affected your religious whole attitude about religion?

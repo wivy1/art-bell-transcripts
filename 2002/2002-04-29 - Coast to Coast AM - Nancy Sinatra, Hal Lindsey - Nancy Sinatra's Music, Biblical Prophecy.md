@@ -1349,7 +1349,19 @@ Yeah.
 And all of this, all of these signs-I don't know-they seem to be there. They seem to be there in increasing amounts, and so I guess a lot of people, you know, a lot of sort of non-religious people can't help but look at this. As I said earlier, just pragmatic people, and you know, sort of nervously say, "Oh, gee, you know, that does that kind of sounds like what you're talking about. Maybe this is the beginning." What is the also? I wanted to ask you about these horsemen, these horsemen of the apocalypse. What sort of modern interpret? How do you imagine that?
 
 [02:41:09] Hal Lindsey:  
-Well, those are, of course, allegorical figures that are depicting something, but I can reel them off here. First, the first horseman is the man on the white horse who comes forth with a crown, conquering, and that is the Antichrist. That's depicting the judgment where the Antichrist is going to be turned loose on the world, and the world's going to think he's the best man that's ever lived. He's the answer. He's the one that's going to bring the world out of this terrible period of war.
+Well, those are, of course, allegorical figures that are
+
+[02:41:16] Art Bell:  
+Yes.
+
+[02:41:16] Hal Lindsey:  
+depicting something,
+
+[02:41:17] Art Bell:  
+Yes.
+
+[02:41:17] Hal Lindsey:  
+but I can reel them off here. First, the first horseman is the man on the white horse who comes forth with a crown, conquering, and that is the Antichrist. That's depicting the judgment where the Antichrist is going to be turned loose on the world, and the world's going to think he's the best man that's ever lived. He's the answer. He's the one that's going to bring the world out of this terrible period of war.
 
 [02:41:46] Art Bell:  
 And by the way, why do you believe he is alive now? What leads you to believe he is alive now?
@@ -1433,7 +1445,13 @@ But if you follow what Jesus said, that doesn't fit at all, because Jesus didn't
 There was still this eye for an eye thing, and when you take two big buildings down in New York City and hit our Pentagon and try to hit our White House, probably there's a lot of eye to eye stuff, eye for an eye stuff here, and we get involved anyway. So
 
 [02:50:32] Hal Lindsey:  
-Yeah, well, even in Christianity, there is the principle of self-defense, and there's like in Romans chapter 13, it even says that duly appointed government is an instrument of God for keeping peace, and it says it doesn't bear the sword in vain. Well, you don't fight people with swords.
+Yeah, well, even in Christianity, there is the principle of self-defense,
+
+[02:50:40] Art Bell:  
+Uh-huh.
+
+[02:50:41] Hal Lindsey:  
+and there's like in Romans chapter 13, it even says that duly appointed government is an instrument of God for keeping peace, and it says it doesn't bear the sword in vain. Well, you don't fight people with swords.
 
 [02:50:56] Art Bell:  
 True, but what is seen as self-defense.

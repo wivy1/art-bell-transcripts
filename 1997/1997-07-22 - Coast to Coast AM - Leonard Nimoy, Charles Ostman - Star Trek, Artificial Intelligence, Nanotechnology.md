@@ -41,7 +41,13 @@ No, I'm very comfortable with it. That's why the last book that I wrote, I Am Sp
 Do you think that Gene Roddenberry would approve of the repeat direction and usage of original characters that have been now exhaustively repeated in you know so many other knockoffs?
 
 [00:05:01] Leonard Nimoy:  
-Well, I don't think Gene had any problem with perpetuating Star Trek. I think he would always enjoy the idea of the success of the franchise. But I do think that he would be at least interested in seeing that the thematic ideas were strong. That's what Star Trek really is about when it's at its best: is the thematic ideas. It should be great entertainment, great adventure, but it should be about something.
+Well, I don't think Gene had any problem with perpetuating Star Trek. I think he would always enjoy the idea of the success of the franchise. But I do think that he would be at least interested in seeing that the thematic ideas were strong. That's what Star Trek really is about when it's at its best,
+
+[00:05:24] Art Bell:  
+Mm-hmm.
+
+[00:05:24] Leonard Nimoy:  
+Is the thematic ideas. It should be great entertainment, great adventure, but it should be about something.
 
 [00:05:31] Art Bell:  
 Yes, and Star Trek always was. Is it moving away from that slowly? The knockoffs.

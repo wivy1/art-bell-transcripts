@@ -746,7 +746,7 @@ Yes, yes. Dr. Clifford Burdick, before he passed away in Tucson, sent me some in
 Alley Oop.
 
 [01:22:41] Brad Steiger:  
-But again, I think what we're talking about is probably visitors. You see, we can't move away from the hypothesis completely, Art, that these giants could have come from elsewhere.
+But again, I think what we're talking about is probably visitors who may... You see, we can't move away from the hypothesis completely, Art, that these giants could have come from elsewhere.
 
 [01:23:02] Art Bell:  
 Well, they may have been coming then, as they came now, or maybe they were here in great numbers at that point. Or, gosh, who knows? This is total speculation. But what's not speculation are the artifacts.

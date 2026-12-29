@@ -1041,10 +1041,10 @@ But first of all, I'm the only UFO investigator that I know of that was asked to
 Okay, but you use terms like you know, in fact, or the fact is, or and I find it hard to listen to people who use words like fact when there's no documented evidence that's there for the entire world to see and actually experiment or see for themselves.
 
 [02:22:55] Derrel Sims:  
-Well, if I can,
+Well, if- if I can- if-
 
 [02:22:56] Caller 14 (Myra):  
-Words that you're using that kind of are a little disturbing to me and make me feel like there's somewhat of an agenda there, and also the mention of like money and real estate and stuff. I mean, I'm just wondering where you're coming from exactly.
+And there's- there's certain words that you're using that kind of are a little disturbing to me and make me feel like there's somewhat of an agenda there, and also the mention of like money and real estate and stuff. I mean, I'm just wondering where you're coming from exactly.
 
 [02:23:07] Derrel Sims:  
 Well, if first of all, I finance all my own work. I ask no one of anything. I don't. I've always paid for everything. Not one person out there has ever been charged a penny for anything I do, and there are people in the UFO community that could never say that. My point is that I don't have any interest in I want to pursue the phenomena and find out where this thing leads, and I'm willing to pay for that out of my own pocket.

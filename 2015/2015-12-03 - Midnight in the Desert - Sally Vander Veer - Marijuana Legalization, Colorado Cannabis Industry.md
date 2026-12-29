@@ -1912,10 +1912,10 @@ Yes.
 How they're not used by any other. I'm getting echo. Yeah.
 
 [02:11:29] Art Bell:  
-Yeah, there's something wrong with this connection, Michael. I'm sorry. What you can try doing once you get on Skype, there is an echo server. It's called an echo server. So you can just click on that and talk into it, and it will play back your audio to you. So if you're trying to test and get your audio right, use the Skype echo server. And when you've got it right, call back. Marysville, something or another.
+Yeah, there's something wrong with this connection, Michael. I'm sorry. What you can try doing once you get on Skype, there is an echo server. It's called an echo server. So you can just click on that and talk into it, and it will play back your audio to you. So if you're trying to test and get your audio right, use the Skype echo server. And when you've got it right, call back. Marysville, something or another. Hello.
 
-[02:11:53] Caller 16:  
-Hello. Hi. Is this me?
+[02:11:56] Caller 16:  
+Hi. Is this me?
 
 [02:11:57] Art Bell:  
 It well, only you know that for sure. But it sounds a lot like you, sir.
@@ -1927,7 +1927,7 @@ Hi, Art.
 Hi.
 
 [02:12:02] Caller 16:  
-Oh, I almost asked, how are you doing? I really don't like that. Hey, I'd like to say I'm in California, and marijuana is legal here for medicinal purposes.
+Oh, I almost asked, how are you doing? I know they don't like that. Hey, I'd like to say I'm in California, and marijuana is legal here for medicinal purposes.
 
 [02:12:13] Art Bell:  
 Right.

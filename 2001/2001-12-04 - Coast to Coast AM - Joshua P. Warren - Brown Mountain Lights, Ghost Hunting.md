@@ -1589,7 +1589,13 @@ When it first happened, oh heck, you couldn't even hear yourself think. But I'd 
 When you say them, you mean those who perished in it?
 
 [02:05:22] Caller 7:  
-Yeah, that's that was in the forefront of the thoughts. That's what everyone was thinking. That's all that we were thinking about. Where are they? Can we hear them? You know, picture thousands of people trying to tune in to find them, exploring the voids and stuff. My question is, how do you determine what is your mind talking as opposed to an external spirit?
+Yeah, that's that was in the forefront of the thoughts. That's what everyone was thinking. That's all that we were thinking about. Where are they? Can we hear them? You know, picture thousands of people trying to tune in to find them, exploring the voids and stuff. My question is, how do you determine what is your mind talking
+
+[02:05:46] Art Bell:  
+Yeah.
+
+[02:05:46] Caller 7:  
+as opposed to an external spirit?
 
 [02:05:50] Art Bell:  
 That's a very good question.

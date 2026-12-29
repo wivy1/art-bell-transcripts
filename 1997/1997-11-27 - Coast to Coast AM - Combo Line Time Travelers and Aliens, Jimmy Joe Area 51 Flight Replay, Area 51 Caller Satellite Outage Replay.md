@@ -316,7 +316,13 @@ I recognize your voice.
 Yeah, I called. I was. I called. I think in '96 as one of the aliens.
 
 [00:24:27] Art Bell:  
-Oh, you did. Yeah. Long ago. All right. Well, what kind of alien are you, Prato?
+Oh, you did. That -
+
+[00:24:28] Caller 3:  
+Yeah, that was -
+
+[00:24:29] Art Bell:  
+That long ago. All right. Well, what kind of alien are you, pray tell?
 
 [00:24:32] Caller 3:  
 Okay. Well, I'm the kind of alien that evolves through about 43 million different conscious personality states.
@@ -2344,7 +2350,19 @@ What is it that we would find very interesting?
 Well, the whole Area 51, the gentleman that the whole videotape is completely for real. The videotape that you're advertising, and there's a lot of skepticism out there. It's
 
 [01:47:48] Art Bell:  
-You mean Alien Fifty One, the Alien at Area 51, the interview tape. Right. Yes.
+You mean Alien Fifty One, the Alien at Area 51, the inter-
+
+[01:47:51] Caller 20:  
+Right.
+
+[01:47:51] Art Bell:  
+The interview tape.
+
+[01:47:52] Caller 20:  
+Right.
+
+[01:47:52] Art Bell:  
+Yes.
 
 [01:47:53] Caller 20:  
 Completely, completely for real.
@@ -2566,7 +2584,13 @@ To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial you
 Actually, let me modify that international thing a little bit. If you're trying to get through, it's hard to direct dial it. Get the AT&T operator on the line, then you tell her to call 800-893-0903. It's easiest way to do it. Don't try to direct dial it. Get the AT&T operator on the line, and then call. Have her call 800-893-0903, and it will be toll free from anywhere in the known universe. Anyway, welcome back. Well, I'll tell you, everybody is a director, Art. If you let me read this from Lincoln, Art, if you could get a time traveler on the phone, maybe you could ask about historical facts that wouldn't affect the future. For example, who killed Kennedy? How did they build the pyramids? What in heaven's name gives you any idea, sir, that they would have the answer to those questions that far into the future? I don't think we're ever going to know who killed Kennedy. I don't think we're ever going to know who. Well, we might someday know who built the pyramids. Now he asks one good question: the guy from 2018 should have asked him who was president. See, 2018 still be a Clinton by then. Maybe a Gore. Maybe the son of Gore. First-time caller line. No, no, no. On my combo line, you're on the air. Hello.
 
 [02:02:56] Caller 22 (Yhoen):  
-Hello. Hello. Yes, my name is Yhoen.
+Hello.
+
+[02:02:57] Art Bell:  
+Hello.
+
+[02:02:57] Caller 22 (Yhoen):  
+Yes, my name is Yhoen.
 
 [02:03:00] Art Bell:  
 How would you spell that?
@@ -2836,7 +2860,13 @@ Well, I'll get one of those crazy supercomputers figuring who I am. Well, like I
 All right. Maybe they'll consider that an invitation. I appreciate your call from whatever island you're on. But he would definitely have to be out of America to be in on that line. Wonder where he was calling from. Interesting. East of the Rockies, you're on the air. Good morning.
 
 [02:14:29] Caller 24 (Tommy Boy Malloy):  
-Hey, Mister Bell. Yes. Hey, it's Tommy Boy Malloy from Brooklyn.
+Hey, Mister Bell.
+
+[02:14:30] Art Bell:  
+Yes.
+
+[02:14:30] Caller 24 (Tommy Boy Malloy):  
+Hey, it's Tommy Boy Malloy from Brooklyn.
 
 [02:14:33] Art Bell:  
 Yes, sir.
@@ -3673,7 +3703,13 @@ It's kind of secret. Well, that's kind of secret. It's like a secret organizatio
 All right.
 
 [02:36:47] Art Bell:  
-Anyway, all right. Thank you. I appreciate the call on my combo line. You're on the air. Hello. I think we just missed you, wildcard line. You're on the air. Hello. Hello there. Going once. Going twice. Hello. Yes, hello.
+Anyway, all right. Thank you. I appreciate the call on my combo line. You're on the air. Hello. I think we just missed you, wildcard line. You're on the air. Hello. Hello there. Going once. Going twice.
+
+[02:36:57] Caller 30 (Jim):  
+Hello.
+
+[02:36:58] Art Bell:  
+Yes, hello.
 
 [02:36:59] Caller 30 (Jim):  
 Is this Art Bell?
@@ -3751,7 +3787,13 @@ I'm going to have to ask you to hold. Can you hold? I've got a couple things I'v
 Art Bell is taking your calls in the Kingdom of Nye from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:39:54] Art Bell:  
-All right, thank you for holding on so long, caller. You're back on the air. Hi. Hi.
+All right, thank you for holding on so long, caller. You're back on the air.
+
+[02:39:57] Caller 30 (Jim):  
+Hi.
+
+[02:39:57] Art Bell:  
+Hi.
 
 [02:39:58] Caller 30 (Jim):  
 I guess it was Doug Ruby that was referred to there.
@@ -4828,7 +4870,13 @@ Possibly that it was just here, but reason why I called was just for other peopl
 I've got you. All right. Well, we'll search and see what we find. I'm not exactly sure. Was Atlantis in the South Pacific? Was it off the coast of California? Was Atlantis in the Atlantic, midway between our continent and the African? I don't know. East of the Rockies, you're on the air. Hi.
 
 [03:13:58] Caller 45 (Russell):  
-Hello. Hello. Yes, is this Art Bell?
+Hello.
+
+[03:13:59] Art Bell:  
+Hello.
+
+[03:14:00] Caller 45 (Russell):  
+Yes, is this Art Bell?
 
 [03:14:02] Art Bell:  
 It is.

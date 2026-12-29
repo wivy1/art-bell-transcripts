@@ -1255,7 +1255,22 @@ If, if, if in your life there is some imperative coming out of left field, not o
 Yes.
 
 [02:20:53] Malachi Martin:  
-You know. Yes. And you you you you channeled. The difficulty, Art, is this. But if you do that, you are sitting duck.
+You know.
+
+[02:20:54] Art Bell:  
+Yes.
+
+[02:20:54] Malachi Martin:  
+And you channeled. The difficulty, Art, is this. But if you do that,
+
+[02:21:01] Art Bell:  
+You open a door.
+
+[02:21:01] Malachi Martin:  
+You are a sitting duck.
+
+[02:21:02] Art Bell:  
+You open a door.
 
 [02:21:02] Malachi Martin:  
 You open the door and say, "Come in." And the same thing with the Ouija board. And the same thing with many channeling activities.
@@ -2875,7 +2890,19 @@ Sure.
 West of the Rockies, you're on the air with Dr. Malachi Martin. Hi.
 
 [04:02:56] Caller 12 (Bob):  
-Yeah, good evening, Art. Good morning, I guess. Good morning, everybody. Bob from Pocatello.
+Yeah, good evening, Art.
+
+[04:02:57] Malachi Martin:  
+Good evening.
+
+[04:02:57] Caller 12 (Bob):  
+Good morning, I guess.
+
+[04:02:58] Malachi Martin:  
+Good morning, everybody.
+
+[04:02:59] Caller 12 (Bob):  
+Bob from Pocatello.
 
 [04:03:01] Malachi Martin:  
 Bob.

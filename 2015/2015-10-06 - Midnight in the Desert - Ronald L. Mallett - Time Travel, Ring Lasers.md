@@ -1220,7 +1220,7 @@ No, because we haven't been able to do the experiment yet, but if you mean as fa
 All right. Practical application, not yet. Go ahead.
 
 [02:14:50] Caller 12:  
-Theoretically, right. So I pose that you are going to struggle immensely with this simply because of the energy density requirement. So as you know, we cannot do high energy density particle physics with a laser yet. We can do nuclear physics with a laser, but not particle physics. The highest energy density that we have on the planet would be found in a particle accelerator, something like CERN, you know, hadron collider. Even there, the energy densities are not sufficient enough to warp spacetime. So,
+Theoretically, right. So I pose that you are going to struggle immensely with this simply because of the energy density requirement. So as you know, we cannot do high energy density particle physics with a laser yet. We can do nuclear physics with a laser, but not particle physics. The highest energy density that we have on the planet would be found in a particle accelerator, something like CERN, you know, hadron collider. Even there, the energy densities are not sufficient enough to warp spacetime. So if this is an experiment -
 
 [02:15:23] Ronald L. Mallett:  
 I mean, that may be true, but what we're talking about is actually you can distort space with the equation actually has if you look at the equation, it has

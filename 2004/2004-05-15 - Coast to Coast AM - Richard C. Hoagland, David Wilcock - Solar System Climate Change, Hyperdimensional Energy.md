@@ -743,7 +743,7 @@ All right. What would be a conventional sounding explanation for global warming 
 It has to do with the ice caps, the regions that are at the poles being tilted more towards the sun, and they claim that because that's going on, that it warms up the planet and melts the ice caps.
 
 [01:14:34] Art Bell:  
-And they are melting, aren't they? They are melting.
+And they are melting, aren't they? They are melting, right?
 
 [01:14:37] David Wilcock:  
 Oh, dramatically so. Yeah.
@@ -805,11 +805,14 @@ These are Genesis-like changes.
 [01:17:22] Richard C. Hoagland:  
 Huge.
 
-[01:17:23] Art Bell:  
-We're talking-
-
 [01:17:23] David Wilcock:  
-About the whole world's atmosphere all at once having a dramatic decline in sulfur in five years.
+We're talking about-
+
+[01:17:23] Richard C. Hoagland:  
+Huge!
+
+[01:17:24] David Wilcock:  
+The whole world's atmosphere all at once having a dramatic decline in sulfur in five years.
 
 [01:17:29] Art Bell:  
 Got it.
@@ -1520,7 +1523,19 @@ Yeah.
 So that the production increased and they got that much more out.
 
 [02:06:11] Richard C. Hoagland:  
-Yeah. One of the side effects is it changes molecular viscosities. There's umpteen experiments in labs all over the world. I mean, if we were to go and do the same thing for physics and chemistry that we're trying to do for planetary science in this three-part paper, we'd have the work for the next decade cut out for us. It's just, Art, that no one has assembled this data into a coherent, different paradigm picture of really what's going on. You guys stuck with some very old ideas, and my question, and this is going to sound almost treasonous, is: are we stuck with this through ignorance, or because somebody wants a lot of people to die?
+Yeah. One of the side effects is it changes molecular viscosities. There's umpteen experiments in labs all over the world. I mean, if we were to go and do the same thing for physics and chemistry that we're trying to do for planetary science in this three-part paper, we'd have the work for the next decade cut out for us. It's just, Art, that no one has assembled this data into a coherent, different paradigm picture-
+
+[02:06:36] David Wilcock:  
+Right.
+
+[02:06:36] Richard C. Hoagland:  
+Of really what's going on.
+
+[02:06:38] David Wilcock:  
+You guys remember the-
+
+[02:06:38] Richard C. Hoagland:  
+Stuck with some very old ideas, and my question, and this is going to sound almost treasonous, is: are we stuck with this through ignorance, or because somebody wants a lot of people to die?
 
 [02:06:53] David Wilcock:  
 Well, it's worth thinking about.

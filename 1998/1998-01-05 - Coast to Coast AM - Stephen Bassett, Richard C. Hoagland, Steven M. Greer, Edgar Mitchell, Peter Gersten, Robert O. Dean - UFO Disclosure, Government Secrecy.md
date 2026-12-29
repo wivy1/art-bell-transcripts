@@ -1441,10 +1441,10 @@ Yes. Yes. For you guys, I mean, I'm listening to this thing go south very quickl
 That's why you normally do call-ins in your fifth hour. I begin to figure out.
 
 [03:16:15] Art Bell:  
-Well, that's all right. We have disseminated a lot of very important information throughout the night, and people tend to get angry and don't like lawyers and want them at the bottom of the ocean and all the rest of it. And I've had a bunch of faxes like that, but I think that I
+Well, that's all right. We have disseminated a lot of very important information throughout the night, and people tend to get angry and don't like lawyers and want them at the bottom of the ocean and all the rest of it. And I've had a bunch of faxes like that, but I think that-
 
 [03:16:28] Peter Gersten:  
-Agree. I agree. I don't like lawyers either.
+I agree. I agree. I don't like lawyers either.
 
 [03:16:31] Art Bell:  
 Is that right?

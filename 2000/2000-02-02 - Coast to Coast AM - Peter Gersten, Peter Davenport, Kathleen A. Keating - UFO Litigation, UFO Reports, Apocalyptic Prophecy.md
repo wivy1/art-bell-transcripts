@@ -897,7 +897,7 @@ Where?
 I have sources within those. Those well, let's say scientific communities that have pretty much told me that yeah, it's there, but what are you going to do? It's out there too far. It's not going to hurt us for a long time. And you've got the prophets now that are saying, oh yes, it's going to hurt us. It's speeding up. They're misjudging the speed of the thing. It's going to be down on [unclear: Mohanas].
 
 [00:59:40] Art Bell:  
-My mind.
+My, my.
 
 [00:59:40] Kathleen A. Keating:  
 Yeah.
@@ -1145,13 +1145,22 @@ That's what this woman said, and the reason I guess that he could not enter into
 So it would have had to have been her free will.
 
 [01:08:49] Kathleen A. Keating:  
-Her free will that would allowed that door to be opened.
+Her free will that would have allowed that door.
+
+[01:08:50] Art Bell:  
+That, that allowed a change to be opened.
 
 [01:08:53] Kathleen A. Keating:  
 Right. Right, and there are a lot of contexts from what I have found out.
 
 [01:08:57] Art Bell:  
-So do you think that this man who was in your backyard, who walked into thin air. Do you think that if you had engaged him in conversation, you would have been offered the same deal?
+So do you think that this man who was in your backyard-
+
+[01:09:00] Kathleen A. Keating:  
+Uh-huh.
+
+[01:09:01] Art Bell:  
+Who walked into thin air. Do you think that if you had engaged him in conversation, you would have been offered the same deal?
 
 [01:09:10] Kathleen A. Keating:  
 I think so. I think so. Obviously, they don't want the story out. It would spoil the fun, so to speak.
@@ -2593,7 +2602,13 @@ Oh, they're going to have a lot of questions.
 Questions are good.
 
 [02:34:35] Art Bell:  
-All right. Well, then let's keep them coming. First-time caller line. You're on the air with Kathleen Keating. Hi.
+All right. Well, then let's keep them coming.
+
+[02:34:38] Kathleen A. Keating:  
+Okay.
+
+[02:34:38] Art Bell:  
+First-time caller line. You're on the air with Kathleen Keating. Hi.
 
 [02:34:41] Caller 9 (Julia):  
 Hello. Hi. This is Julia from Tennessee.

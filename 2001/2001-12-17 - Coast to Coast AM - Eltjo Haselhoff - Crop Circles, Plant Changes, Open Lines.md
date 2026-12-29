@@ -308,7 +308,13 @@ Okay, but here again, here is my problem. In the case of the lady who had the an
 Yes, I listened to that. I tried to call that night because I wanted to speak to her.
 
 [00:33:14] Art Bell:  
-Yes, but in that case, they cooled the body so that the brain tissue minus the blood carrying the oxygen wouldn't die. In your case,
+Yes, but in that case, they cooled the body so that the brain tissue minus the blood carrying the oxygen
+
+[00:33:21] Caller 3 (Diana):  
+I know.
+
+[00:33:21] Art Bell:  
+wouldn't die. In your case,
 
 [00:33:23] Caller 3 (Diana):  
 They did nothing because they tried everything to revive me, and I would not come back.

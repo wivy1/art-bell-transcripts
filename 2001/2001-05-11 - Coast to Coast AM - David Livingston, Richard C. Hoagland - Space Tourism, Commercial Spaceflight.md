@@ -194,7 +194,13 @@ Yeah. You know. And because I, this is a medium book.
 All right. Well, listen. Get all right. Fine. Get me the information. I'm glad to look at it. I can understand that reasoning, can't you? That in a way, intentionally harming or torturing an animal, could be in the eyes of God a greater sin than what you might do with man. Why? Because man can at least has the ability to protect himself. Animals don't. They're helpless, and if you choose to torture them, you are torturing those who cannot defend themselves in any way at all. Sure. I'd have to think about it, but it's an interesting argument, huh? First-time caller line, you're on the air. Hello.
 
 [00:29:53] Caller 4:  
-Hello. Hello. Yeah, Art.
+Hello.
+
+[00:29:53] Art Bell:  
+Hello.
+
+[00:29:54] Caller 4:  
+Yeah, Art.
 
 [00:29:55] Art Bell:  
 Yes.
@@ -2018,13 +2024,13 @@ So who knows what he's got?
 Well, during the STS-80 mission, we know that the crew, while the incredible things that I brought that video down and showed you there in Pahrump, was going on outside. Inside the astronauts, we actually have a timeline. We know what they were doing. They were screwing bolts and nuts into a big metal plate with some kind of electric drill, in the mid deck of the shuttle. Nobody was looking out the windows, and everything that was captured on those cameras was being done by remote control from Houston.
 
 [02:46:22] Art Bell:  
-By the way, Richard, maybe you can help me out here. I asked you when you brought the STS-80 stuff to me. You may recall. I said, "Man, we ought to get this on the web." And there were certain reasons then not to do it. Why can't we make up an MPEG of the STS-80 video, or one certainly exists somewhere, and get it up?
+By the way, Richard, maybe you can help me out here. I asked you when you brought the STS-80 stuff to me. You may recall. I said, "Man, we ought to get this on the web." And there were certain reasons then not to do it. Why can't we make up an MPEG of the STS-80 video, or one certainly exists somewhere, and get it up for people?
 
 [02:46:42] Richard C. Hoagland:  
-It's time.
+It's time. Let's do it.
 
-[02:46:43] Art Bell:  
-Let's do it. Really?
+[02:46:44] Art Bell:  
+Really?
 
 [02:46:44] Richard C. Hoagland:  
 Yep. Let's go for it.

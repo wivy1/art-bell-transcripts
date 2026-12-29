@@ -512,7 +512,13 @@ That's correct.
 Yes,
 
 [00:52:17] Carl Edward Baugh:  
-We have over 50 scientists, educators, and engineers involved in the research project. Yes, and we have a workable biosphere online, and now we're building a very large one, 62 feet long, 11 feet in diameter.
+We have over 50 scientists, educators, and engineers involved in the research project.
+
+[00:52:22] Art Bell:  
+Okay.
+
+[00:52:22] Carl Edward Baugh:  
+Yes, and we have a workable biosphere online, and now we're building a very large one, 62 feet long, 11 feet in diameter.
 
 [00:52:30] Art Bell:  
 And what? And exactly what are the conditions inside?

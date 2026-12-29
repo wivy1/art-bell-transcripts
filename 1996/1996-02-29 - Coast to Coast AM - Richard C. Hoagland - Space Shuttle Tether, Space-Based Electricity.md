@@ -386,7 +386,7 @@ Well, this tether was more than 10 times stronger, terms of tensile strength, be
 No sharks.
 
 [00:17:48] Richard C. Hoagland:  
-[unclear: Ten]. No sharks. No. No bluefin tuna in orbit. So when you look at the close-ups, now I have freeze-framed and grabbed frames from the video and put them into Photoshop and other programs, and I've zoomed in and enlarged and enhanced, this tether looks like it had fried and pulled apart like taffy. All right?
+Ten- no sharks. No. No bluefin tuna in orbit. So when you look at the close-ups, now I have freeze-framed and grabbed frames from the video and put them into Photoshop and other programs, and I've zoomed in and enlarged and enhanced, this tether looks like it had fried and pulled apart like taffy. All right?
 
 [00:18:10] Art Bell:  
 Hm.

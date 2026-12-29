@@ -239,7 +239,7 @@ You don't, huh? All right.
 Nobody actually listens to me. My family don't either.
 
 [00:29:40] Art Bell:  
-Yeah.
+Yeah, I see.
 
 [00:29:41] Caller 3 (Dan):  
 But anyway, I appreciate talking to the master.
@@ -2198,7 +2198,25 @@ No, it's got good-
 Yeah.
 
 [02:37:08] Art Bell:  
-What's the word? It's got good science behind all the stories. They're not flaked out stories. This is really what's going on, folks. That's why I go there. Yeah. And it's Unknown Country.
+What's the word? It's got good science behind all the stories.
+
+[02:37:12] Whitley Strieber:  
+And good credibility.
+
+[02:37:12] Art Bell:  
+They're not flaked out stories.
+
+[02:37:15] Whitley Strieber:  
+No.
+
+[02:37:15] Art Bell:  
+This is really what's going on, folks. That's why I go there.
+
+[02:37:18] Whitley Strieber:  
+Yeah.
+
+[02:37:18] Art Bell:  
+And it's Unknown Country.
 
 [02:37:20] Whitley Strieber:  
 `unknowncountry.com`.

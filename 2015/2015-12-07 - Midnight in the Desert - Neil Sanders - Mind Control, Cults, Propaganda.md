@@ -274,10 +274,10 @@ Well, I mean, I'll put it this way: Okay, what's certainly strange about ISIS as
 Oh.
 
 [00:32:57] Neil Sanders:  
-Now it transpired that not only is that not representative of how lesbians are treated in Syria, but it also transpired that not only was this person not living in Syria, but there was a gentleman, a CIA agent, living in Scotland called Tom MacMaster, whose wife was involved in some firm that was trying to redevelop. She was - no, she had a master's degree in Syrian economics or something like that, and she was also connected to intelligence.
+Now it transpired that not only is that not representative of how lesbians are treated in Syria, but it also transpired that not only was this person not living in Syria, but there was a gentleman, a CIA agent, living in Scotland called Tom MacMaster, whose wife was involved in some firm that was trying to redevelop. She was - no, she had a master's degree in Syrian economics or something like that, and she was also connected to intelligence agencies.
 
 [00:33:23] Art Bell:  
-So, how are lesbians treated in Syria?
+All right. So, how are lesbians treated in Syria?
 
 [00:33:27] Neil Sanders:  
 Well, as far as I'm aware, better than in certain other places.

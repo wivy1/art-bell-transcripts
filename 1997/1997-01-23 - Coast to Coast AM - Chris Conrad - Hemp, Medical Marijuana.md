@@ -939,10 +939,7 @@ Yeah, asleep at the switch. East of the Rockies, you're on the air with Chris Co
 Ah, hello, Art. This is Michelle from Orlando.
 
 [01:39:31] Art Bell:  
-Orlando, Florida.
-
-[01:39:33] Art Bell:  
-All right.
+Orlando, Florida. All right.
 
 [01:39:33] Caller 7 (Michelle):  
 Oh yeah, and I would like to inform your guests that I am a glaucoma casualty, and I believe that if I had been given at least an experimental basis marijuana, I probably wouldn't be blind today. Because I have a, you know, a lot of complications with my eyes, and you know, two eye operations, and you know, I just believe that it could all be prevented. I mean, I know that you can't really cure glaucoma, but you can sure reduce its effects on the optic nerve if you've got something that will remove the fluid from the eye. And these drugs that they give us, the eye drops, you know, you have to take more and more and more of those to get the same effect, and yet I'm hearing that with marijuana that isn't the case.

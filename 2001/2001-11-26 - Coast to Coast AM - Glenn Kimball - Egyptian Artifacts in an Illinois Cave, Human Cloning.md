@@ -1469,7 +1469,13 @@ Yeah. These are there is a there's rumored to be a store of arms inside this cav
 Arms.
 
 [01:32:17] Glenn Kimball:  
-That means breastplates, swords, shields, helmets. These, and that, there were a line of helmets hung on the walls inside this cave.
+That means breastplates, swords, shields, helmets. These, and that, there were a line of helmets hung on the walls
+
+[01:32:26] Art Bell:  
+Wow.
+
+[01:32:27] Glenn Kimball:  
+inside this cave.
 
 [01:32:28] Art Bell:  
 All right.

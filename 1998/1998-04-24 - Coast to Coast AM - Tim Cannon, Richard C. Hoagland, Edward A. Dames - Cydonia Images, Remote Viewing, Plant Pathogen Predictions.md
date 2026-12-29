@@ -1733,10 +1733,10 @@ All right, good. Because right now it would you know the Mars thing is going so 
 Yeah. `trv-psitech.com`.
 
 [02:47:52] Art Bell:  
-Gotcha, West of the Rockies. You're on the air with Ed Dames.
+Gotcha, West of the Rockies. You're on the air with Ed Dames. Hi.
 
 [02:47:55] Caller 7:  
-Hi. Hello.
+Hello.
 
 [02:47:56] Art Bell:  
 Hello. Where are you?
@@ -1745,10 +1745,10 @@ Hello. Where are you?
 I'm in Kirkland, Washington.
 
 [02:47:59] Art Bell:  
-Okay. Yes,
+Okay.
 
 [02:47:59] Caller 7:  
-And to change the subject a little bit from Mars to back on Earth, I've got a question about Korea.
+Yes, and to change the subject a little bit from Mars to back on Earth, I've got a question about Korea.
 
 [02:48:07] Art Bell:  
 All right.
@@ -1780,11 +1780,11 @@ Well, you would think that if the Koreans wanted South Korea for the food, for t
 [02:50:13] Edward A. Dames:  
 Mine is not to reason why.
 
-[02:50:17] Art Bell:  
-First-time caller line. You're on the air with Major Ed Dames.
+[02:50:15] Art Bell:  
+I understand. Um, indeed. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:50:20] Caller 8 (Pete):  
-Hi. Hi, Art. Hi, Ed. This is Pete calling from Boise, Idaho.
+Hi, Art. Hi, Ed. This is Pete calling from Boise, Idaho.
 
 [02:50:23] Art Bell:  
 Yes, sir.
@@ -2237,10 +2237,10 @@ In fact, tonight I did state what I would be communicating with. I would be attr
 Oh, okay. Well, I must have misunderstood last time.
 
 [03:12:03] Art Bell:  
-All right, sir. Appreciate the call. Glad you got it now. First-time caller line. You're on the air with Major Ed Dames.
+All right, sir. Appreciate the call. Glad you got it now. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [03:12:09] Caller 16 (Nancy):  
-Hi. Hi. This is Nancy from Pennsylvania.
+Hi. This is Nancy from Pennsylvania.
 
 [03:12:11] Art Bell:  
 Hi, Nancy.

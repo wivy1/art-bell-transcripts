@@ -1298,7 +1298,13 @@ Probably not. Yeah, probably not. During the movie Independence Day, you recall 
 Yeah, yeah. Oh, in the movie?
 
 [01:41:20] Art Bell:  
-Yeah. Do not. Well, I think they did. They said, "Don't shoot at the UFOs." People were shooting at them.
+Yeah. Mm-hmm. Do not-
+
+[01:41:22] Ellen Crystall:  
+I don't remember that.
+
+[01:41:23] Art Bell:  
+Do not- Well, I think they did. They said, "Don't shoot at the UFOs." People were shooting at them.
 
 [01:41:28] Ellen Crystall:  
 Yeah. Well, that's. I mean, all you know, all the old science fiction. That's the first thing anybody does is shoot at them. You know, it's terrible.

@@ -1292,10 +1292,16 @@ All right.
 Now, when you use a compass in either of these two locations, the compass will be pointing at magnetic north and rotational north at the same time.
 
 [01:30:23] Art Bell:  
-Well, I've heard that in these areas, certainly in the Bermuda Triangle, compasses spin or have been known to spin, right?
+Well, I've heard that in these areas, certainly in the Bermuda Triangle, compasses spin or have been known to spin.
+
+[01:30:33] David Wilcock:  
+Right.
+
+[01:30:33] Art Bell:  
+Yes?
 
 [01:30:34] David Wilcock:  
-Yes. Yeah, and that ultimately has to do with the fact that there is a higher level of energy that streams through the planet at these points. I'm going to try to move quickly through some of this stuff so we can get to The Time of Global Shift and tie this all into the big picture here. These are only two points, and there was a researcher by the name of Ivan T. Sanderson, who in the early 1970s did a massive, massive, massive compilation of data regarding marine and aircraft losses and disappearances. In other words, he compiled this incredible amount of data worldwide for as long as he could find, and tried to determine with a map and with little tacks that he put on the map or some such thing, tried to determine where these points were. And he discovered that there were actually 12 points distributed evenly across the Earth's surface. They were all perfectly positioned one from the other. Now, when you connect 12 points that are equidistant from each other together, you're going to get something that looks a little bit like one of those mirror balls that you see on the disco dance floor, if any of us go back that far.
+Yeah, and that ultimately has to do with the fact that there is a higher level of energy that streams through the planet at these points. I'm going to try to move quickly through some of this stuff so we can get to The Time of Global Shift and tie this all into the big picture here. These are only two points, and there was a researcher by the name of Ivan T. Sanderson, who in the early 1970s did a massive, massive, massive compilation of data regarding marine and aircraft losses and disappearances. In other words, he compiled this incredible amount of data worldwide for as long as he could find, and tried to determine with a map and with little tacks that he put on the map or some such thing, tried to determine where these points were. And he discovered that there were actually 12 points distributed evenly across the Earth's surface. They were all perfectly positioned one from the other. Now, when you connect 12 points that are equidistant from each other together, you're going to get something that looks a little bit like one of those mirror balls that you see on the disco dance floor, if any of us go back that far.
 
 [01:31:57] Art Bell:  
 Please. I don't. You know, I was born in 1973. You're talking about one of those things that casts little blurbs of light all around the walls and the floor and everywhere, right?
@@ -2216,7 +2222,13 @@ Yes.
 Okay. The galaxy does that, and where each one of those lines are, there's a different quadrant of energy. My research, which is way too complex to talk about tonight, has emphatically determined that there are exactly 8,640 zones in the galaxy. What's happening to us is that we're moving into a zone that's amping up the total energetic quality. If you look at the heliosphere, which is this sphere of energy around our solar system, you look at the leading edge of the heliosphere. That's what is blowing into the galaxy, the energy in the galaxy. Okay, there is an area of excited energy or plasma at the front, and historically, it's been measured as 10 astronomical units, an astronomical unit being 93 million miles, which is the distance between the Earth and the Sun.
 
 [03:01:25] Art Bell:  
-Right. Yes.
+Right.
+
+[03:01:25] David Wilcock:  
+Okay?
+
+[03:01:25] Art Bell:  
+Yes.
 
 [03:01:26] David Wilcock:  
 That has increased by 1,000% in its depth. It is now 100 astronomical units instead of 10. That shows us unequivocally that we're moving into an area where the energy is higher. That's what's collapsing the timeline, but it doesn't mean that all time stops. It just means that we reach this temporary node where there's no time, but then it kicks in at this higher frequency level.

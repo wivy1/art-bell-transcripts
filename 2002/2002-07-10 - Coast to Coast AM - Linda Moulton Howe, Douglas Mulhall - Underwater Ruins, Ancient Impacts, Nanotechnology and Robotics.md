@@ -494,7 +494,13 @@ Well, yes, except that when you combine Gould's position about it's called punct
 Yes, that's exactly where I was going. Actually, the next catastrophic jump could be by our own hand.
 
 [01:15:04] Douglas Mulhall:  
-Could be by our own hands. And the real question is: Are we going to enhance ourselves as Homo sapiens, or are we going to allow our machines to carry on by themselves? There are a number of technologists who argue today that. Within the next 20 to 40 years, and I don't want to put a time span on it because that's always dangerous. But within our lifetimes, the ability to process information is proceeding at such a logarithmic rate. In other words, it's not 1, 2, 3, 4; it's 2, 4, 8, 16, et cetera. That we our machines currently are about as smart as a spider, but at this rate of progress, the ability to reach the computing capacity of the human mind will probably be reached sometime they say around the year 2030 or so.
+Could be by our own hands. And the real question is: Are we going to enhance ourselves as Homo sapiens, or are we going to allow our machines to carry on by themselves? There are a number of technologists who argue today that. Within the next 20 to 40 years, and I don't want to put a time span on it because that's always dangerous. But within our lifetimes, the ability to process information is proceeding at such a logarithmic rate. In other words, it's not 1, 2, 3, 4; it's 2, 4, 8, 16, et cetera.
+
+[01:15:41] Art Bell:  
+That's right. That's right.
+
+[01:15:43] Douglas Mulhall:  
+That we- our machines currently are about as smart as a spider, but at this rate of progress, the ability to reach the computing capacity of the human mind will probably be reached sometime they say around the year 2030 or so.
 
 [01:16:02] Art Bell:  
 2030\. So in other words, but it won't. But they are. It won't just stop there. It'll. It'll keep going.
@@ -806,9 +812,21 @@ Now, so that's option A. Is you can then you can bring thousands of tons of mate
 Ah, but again, Douglas, isn't it possible that our evolutionary leaps have been produced by these every now and then big rocks that slam into Earth?
 
 [01:56:18] Douglas Mulhall:  
-Absolutely correct. That's absolutely correct, and not only that, but that actually brings up the next issue, and that is, you know, for many years the environmental sciences have always described Earth as a closed ecosystem. That is, it's closed off and it's separate from space.
+Absolutely correct. That's absolutely correct, and not only that, but that actually brings up the next issue, and that is, you know, for many years the environmental sciences have always described Earth as a closed ecosystem.
+
+[01:56:38] Art Bell:  
+Right.
+
+[01:56:38] Douglas Mulhall:  
+That is, it's closed off and it's separate
 
 [01:56:42] Art Bell:  
+Right.
+
+[01:56:42] Douglas Mulhall:  
+from space.
+
+[01:56:43] Art Bell:  
 Right.
 
 [01:56:43] Douglas Mulhall:  
@@ -920,7 +938,13 @@ So if you can have a transparent, super strong, nanofiber reinforced coating on 
 You would simply go into the buildings that would be strong enough to withstand whatever would be thrown at them.
 
 [02:08:14] Douglas Mulhall:  
-That's correct, and it could be most buildings because if you have self-assembling nanoscale materials, their construction costs are very, very low. It's the impacts on the cost of construction that is going to be one of the revolutionary impacts of nanotechnology.
+That's correct, and it could be most buildings because if you have self-assembling nanoscale materials,
+
+[02:08:23] Art Bell:  
+Mm-hmm.
+
+[02:08:23] Douglas Mulhall:  
+their construction costs are very, very low. It's the impacts on the cost of construction that is going to be one of the revolutionary impacts of nanotechnology.
 
 [02:08:36] Art Bell:  
 In that world, who makes the money?

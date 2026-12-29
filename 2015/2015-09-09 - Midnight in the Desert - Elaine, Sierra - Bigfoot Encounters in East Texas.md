@@ -754,7 +754,13 @@ Yes, yes, he has. When we first met, he tried to talk love talk to me. It was li
 You know, again, I honestly think that if you wanted to hoax this up, you could have done it. It doesn't sound like a hoax to me. Doesn't sound like you're hoaxing anybody. And why did you finally decide to come on the radio?
 
 [00:58:39] Elaine:  
-Well, because to me it's an interesting story. You know, nobody else, nobody's going to tell it. Like my neighbor, she had an aggressive dog. He got pulled and to apart in shreds. His legs, his body was completely pulled apart. You know, and that's the second one that's like that. And my other neighbor, they have a little dog that barks like crazy. And I was out front one night and I heard him growling at the little punk dog that makes all the trouble. I'm surprised he didn't kill him, but you know, it's happening. It's here.
+Well, because to me it's an interesting story. You know,
+
+[00:58:43] Art Bell:  
+Oh, very.
+
+[00:58:44] Elaine:  
+Nobody else, nobody's going to tell it. Like my neighbor, she had an aggressive dog. He got pulled and to apart in shreds. His legs, his body was completely pulled apart. You know, and that's the second one that's like that. And my other neighbor, they have a little dog that barks like crazy. And I was out front one night and I heard him growling at the little punk dog that makes all the trouble. I'm surprised he didn't kill him, but you know, it's happening. It's here.
 
 [00:59:16] Art Bell:  
 Here's somebody, Terry, who says, "Look, when she said the Bigfoot was wearing a flannel shirt, that can't be. I can't see how it can wear a flannel shirt without ripping or tearing it because the arms are too big, the shoulders too wide for any normal shirt to fit on something that big."

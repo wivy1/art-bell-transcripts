@@ -448,10 +448,10 @@ Oh my God. Well, now see, they missed that one in the movie, too, really.
 Uh-huh.
 
 [00:19:51] Art Bell:  
-So you're saying the craft- and you were how far from it? Still quarter- quarter of a-
+So you're saying the craft- and you were how far from it? Still a quarter of a-
 
 [00:19:54] Mike Rogers:  
-Mile away.
+Quarter of a mile away.
 
 [00:19:55] Art Bell:  
 Quarter of a mile away, and you saw it lift up and streak away at this point?

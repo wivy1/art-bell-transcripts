@@ -658,10 +658,16 @@ Well, now let me ask you about something. There are many military bases there in
 Wait, wait, no. Hello? Art, Art Bell?
 
 [00:47:55] Art Bell:  
-Yes,
+Yes.
 
 [00:47:55] Caller 11:  
-Art Bell. Yes, for a moment, Okay.
+Art Bell?
+
+[00:47:56] Art Bell:  
+Yes.
+
+[00:47:56] Caller 11:  
+Wait for a moment because, uh, for a moment, huh? Okay.
 
 [00:48:01] Art Bell:  
 Okay, I think we're holding for something here. I can't figure out what.
@@ -1237,7 +1243,13 @@ I must be getting at a different time.
 No, you're not.
 
 [01:36:00] Caller 20 (Scott):  
-No. Okay. My name is Scott from Boulder.
+No.
+
+[01:36:00] Art Bell:  
+No.
+
+[01:36:00] Caller 20 (Scott):  
+Okay. My name is Scott from Boulder.
 
 [01:36:03] Art Bell:  
 Yes, sir.
@@ -2412,13 +2424,13 @@ All right.
 And I also have one more question. At the beginning of the last hour, what was the name? What Cusco CD was that on?
 
 [02:40:10] Art Bell:  
-I don't know. I don't know. I'm sorry, but I just grab bumper music from a great pile here. There's no order to it, and I can't remember what I played. So. All right.
+I don't know. I don't know. I'm sorry, but I just grab bumper music from a great pile here. There's no order to it, and I can't remember what I played. So.
 
-[02:40:20] Caller 30 (Brad):  
-Well, thanks a lot, Art Bell. Right.
+[02:40:19] Caller 30 (Brad):  
+All right. Well, thanks a lot, Art Bell.
 
 [02:40:21] Art Bell:  
-Thank you. Take care. I just, you know, it's a random thing, folks. So I really don't know.
+Right. Thank you. Take care. I just, you know, it's a random thing, folks. So I really don't know.
 
 [02:43:01] Art Bell:  
 First-time caller line, you're on the air. Hello.
@@ -2478,7 +2490,13 @@ I was the guy with the first audiobook sign there at the book signing.
 Yes, sir.
 
 [02:44:59] Caller 31 (Bill):  
-Yes, sir. Hey, I wanted to talk to you a little bit about that California incident down there. Okay, it's just a crying shame with the attention that it's getting. You know, this boil has been coming up to a head for a long time down there, and unfortunately, I think that a officer or officers that were involved were just building up and relieving some of the steam that's actually building up on everybody down there as a whole.
+Yes, sir. Hey, I wanted to talk to you a little bit about that California incident down there.
+
+[02:45:04] Art Bell:  
+Okay.
+
+[02:45:05] Caller 31 (Bill):  
+It's just a crying shame with the attention that it's getting. You know, this boil has been coming up to a head for a long time down there, and unfortunately, I think that a officer or officers that were involved were just building up and relieving some of the steam that's actually building up on everybody down there as a whole.
 
 [02:45:27] Art Bell:  
 Well, I would like to know how many times CNN has showed that particular the end part of that chase.

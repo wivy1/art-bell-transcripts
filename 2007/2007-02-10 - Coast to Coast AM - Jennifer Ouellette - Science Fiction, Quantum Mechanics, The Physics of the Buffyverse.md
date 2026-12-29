@@ -2149,7 +2149,13 @@ Okay. I just have a comment on your experience, Mr. Bell.
 Sure.
 
 [02:32:06] Caller 19 (Rex):  
-About I think I was doing a bit of mind reading, if you don't mind my bragging. It seems to me the first thing you ought to do would be to analyze your thoughts about your neighbor. I mean, maybe you subconsciously saw your neighbor in a bad mood that you had the parking too close. Maybe there was a wild teenager that you noticed. You know, there's a whole host of those things that you didn't go to first. I don't think you know, at least on the air, you know. Well, I think I was reading Jennifer's mind. I know she was probably thinking the same thing.
+About I think I was doing a bit of mind reading, if you don't mind my bragging. It seems to me the first thing you ought to do would be to analyze your thoughts about your neighbor. I mean, maybe you subconsciously saw your neighbor in a bad mood that you had the parking too close. Maybe there was a wild teenager that you noticed. You know, there's a whole host of those things that you didn't go to first. I don't think you know, at least on the air, you know.
+
+[02:32:33] Art Bell:  
+Well, there's a whole-
+
+[02:32:33] Caller 19 (Rex):  
+So I think I was reading Jennifer's mind. I know she was probably thinking the same thing.
 
 [02:32:37] Art Bell:  
 There's a whole host of things, but none of them provides an easy explanation for what happened to me, and I don't really want to go over it again. But it was not a subtle thing that happened to me. It was anything but subtle. It was demanding. It was overwhelming, and I wouldn't begin to try to explain where it came from, why it happened, or any of the rest of it-just that it did happen. Justin in Oregon, you're on with Jennifer. Hi.

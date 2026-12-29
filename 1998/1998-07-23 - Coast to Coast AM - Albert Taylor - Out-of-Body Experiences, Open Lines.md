@@ -383,10 +383,10 @@ On around the 9th of November. What about it?
 Okay, later on in there, this thing is two columns and it's six inches long. Anyway, the first Znamya 2. So what I gather from that, the 2.5 must be bigger.
 
 [00:30:19] Art Bell:  
-Yes, you are correct, sir, and it will radiate about 10 times the brightness of a full moon. And this is still only a test shot. The real program lays down line a bit, and it would produce hundreds of satellites. Each one, I repeat, each one capable of producing 100 times the brightness of a full moon. You gotta lay back a little bit and think about that. That's a lot of light. Just what the Antarctic needs. West of the Rockies, you're on the air.
+Yes, you are correct, sir, and it will radiate about 10 times the brightness of a full moon. And this is still only a test shot. The real program lays down line a bit, and it would produce hundreds of satellites. Each one, I repeat, each one capable of producing 100 times the brightness of a full moon. You gotta lay back a little bit and think about that. That's a lot of light. Just what the Antarctic needs. West of the Rockies, you're on the air. Hi.
 
-[00:30:59] Caller 7:  
-Hi. Hi, Art.
+[00:31:00] Caller 7:  
+Hi, Art.
 
 [00:31:01] Art Bell:  
 Yes.
@@ -989,7 +989,7 @@ All right, wildcard line. You're on the air with Albert Taylor.
 Hi.
 
 [01:23:22] Caller 11 (Dan):  
-Hi, Arthur. This is Dan in Virginia.
+Hi, Art. This is Dan in Virginia.
 
 [01:23:24] Art Bell:  
 Yes, sir.
@@ -1322,16 +1322,22 @@ Now, after putting out your email address after tonight's program, I will be mor
 It's getting harder. You know.
 
 [01:39:31] Art Bell:  
-All right, soul traveler at aol dot com. Wildcard line, you're on the air with Albert Taylor.
+All right, soul traveler at aol dot com. Wildcard line, you're on the air with Albert Taylor. Hi.
 
 [01:39:36] Caller 15 (Jeff):  
-Hi. Hi, this is Jeff from Northern California, listening on KOH.
+Hi, this is Jeff from Northern California, listening on KOH.
 
 [01:39:40] Art Bell:  
 Hi, Jeff.
 
 [01:39:42] Caller 15 (Jeff):  
-And great to talk to you, Al. Yes, sir. My question for you is kind of in regards to your conversation with your I guess I wouldn't call her a dead aunt, but an aunt that passed from the physical plane. Does she have any perception of time, or does she have any perception of your life? Is she living in the physical plane, or did you only contact when you're in the astral plane?
+And great to talk to you, Al.
+
+[01:39:44] Albert Taylor:  
+Yes, sir.
+
+[01:39:44] Caller 15 (Jeff):  
+My question for you is kind of in regards to your conversation with your I guess I wouldn't call her a dead aunt, but an aunt that passed from the physical plane. Does she have any perception of time, or does she have any perception of your life? Is she living in the physical plane, or did you only contact when you're in the astral plane?
 
 [01:40:05] Albert Taylor:  
 Okay, well, time is an element of the physical.
@@ -1553,10 +1559,10 @@ You know, there was not even a moment when I wondered whether I had a dream. I k
 Very true. Very true. It is not a dream.
 
 [01:49:18] Art Bell:  
-That's it. Wildcard line, you're on the air with Albert Taylor.
+That's it. Wildcard line, you're on the air with Albert Taylor. Hi.
 
 [01:49:22] Caller 19 (Marianne):  
-Hi. Hi.
+Hi.
 
 [01:49:23] Art Bell:  
 Where are you?
@@ -3047,10 +3053,10 @@ I'm glad that you got out safely.
 Yeah, I still came up out ahead.
 
 [03:05:18] Art Bell:  
-Good for you. You take care and good luck. And that's what I advise everybody: if you're holding any of my stock on the rogue market, if you're able to get in at all, cash in, take your money, and run. And one of these days they'll get it fixed, and then we'll play again. West of the Rockies, you're on the air.
+Good for you. You take care and good luck. And that's what I advise everybody: if you're holding any of my stock on the rogue market, if you're able to get in at all, cash in, take your money, and run. And one of these days they'll get it fixed, and then we'll play again. West of the Rockies, you're on the air. Hi.
 
 [03:05:37] Caller 41 (Leonard):  
-Hi. Good morning, Art.
+Good morning, Art.
 
 [03:05:38] Art Bell:  
 Good morning.
@@ -3125,10 +3131,10 @@ Well, I. You know what I think. I think that we could use some of our Star Wars 
 But you know they can use those also to direct laser beams, and they're doing it right over the Arctic to shine light on the on Siberia.
 
 [03:08:14] Art Bell:  
-Great idea. Let's do that and just melt them and raise sea levels 20 feet. Great idea. By the way, John writes the following to me: Art, with regard to our being run by a machine, we all are already. It is called government. Wildcard line, you're on air.
+Great idea. Let's do that and just melt them and raise sea levels 20 feet. Great idea. By the way, John writes the following to me: Art, with regard to our being run by a machine, we all are already. It is called government. Wildcard line, you're on air. Hi.
 
 [03:08:36] Caller 42 (Darren):  
-Hi. Hi, Art.
+Hi, Art.
 
 [03:08:37] Art Bell:  
 Yes.
@@ -3206,10 +3212,10 @@ Okay?
 A little too extreme. All right, ask Whitley about that. Thank you.
 
 [03:10:14] Art Bell:  
-All right, take care. Yo, Whitley's going to be on the program Monday. Yeah, no Viagra jokes. Generally, they're just pretty gross, and so I don't allow them here. Go to somebody else's show and tell them there. Just gross. One night we may talk about Viagra, but we'll have a serious talk about it and/or other things that claim to do the same thing as one of our sponsors does. West of the Rockies, you're on the air.
+All right, take care. Yo, Whitley's going to be on the program Monday. Yeah, no Viagra jokes. Generally, they're just pretty gross, and so I don't allow them here. Go to somebody else's show and tell them there. Just gross. One night we may talk about Viagra, but we'll have a serious talk about it and/or other things that claim to do the same thing as one of our sponsors does. West of the Rockies, you're on the air. Hi.
 
-[03:10:43] Caller 43 (Ed):  
-Hi. Hi, this is Ed in Alaska.
+[03:10:44] Caller 43 (Ed):  
+Hi, this is Ed in Alaska.
 
 [03:10:47] Art Bell:  
 Hello, Ed.

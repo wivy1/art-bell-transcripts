@@ -1456,7 +1456,13 @@ Thank you.
 Thank you. Oh, that's a wild one. A whole Indian nation arose around them that night. Lucky to live through that, man. East of the Rockies, you're on the air. Hello.
 
 [01:08:21] Caller 14 (Lynette):  
-Hello. Hi. Yes.
+Hello.
+
+[01:08:22] Art Bell:  
+Hi.
+
+[01:08:23] Caller 14 (Lynette):  
+Yes.
 
 [01:08:24] Art Bell:  
 What is your first name?
@@ -1786,7 +1792,13 @@ I have one question out there for the lost people. There's it's told that there'
 All right, we'll see what we get. East of the Rockies. You're on the air. Good morning.
 
 [01:27:47] Caller 18 (Scott):  
-Hello. Hello. Yeah, my name is Scott. I'm originally from Alabama, but now I live in Burlington, Vermont.
+Hello.
+
+[01:27:47] Art Bell:  
+Hello.
+
+[01:27:48] Caller 18 (Scott):  
+Yeah, my name is Scott. I'm originally from Alabama, but now I live in Burlington, Vermont.
 
 [01:27:53] Art Bell:  
 Yes, sir.
@@ -2203,10 +2215,10 @@ Well, it's good to know there's diesels on the other side.
 Yeah.
 
 [01:50:59] Art Bell:  
-Thank you. Okay.
+Thank you.
 
 [01:50:59] Caller 23 (Patty):  
-Good night.
+Okay. Good night.
 
 [01:51:00] Art Bell:  
 Good night. Take care. There, just is something about those who take their own life. They're in for a bit of a different ride, I suspect. You're not supposed to do that. A first-time caller line. You're on the air. Hello.
@@ -2389,10 +2401,10 @@ Yeah. That's your version of I see dead people. There's a lot of stories, you kn
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:00:00] Art Bell:  
-That's Gordon Lightfoot. I got to interview Gordon, and he's a haunting kind of guy. In real life, he really is. His music is absolutely incredible and reflective of the kind of person that he is. When you hear an interview with Gordon Lightfoot, it's kind of listening to this song. Anyway, we'll be right back. More Ghost to Ghost right around the corner. Once again, into a Halloween night, 2001. Hi there. What is your first name and where are you, please?
+That's Gordon Lightfoot. I got to interview Gordon, and he's a haunting kind of guy. In real life, he really is. His music is absolutely incredible and reflective of the kind of person that he is. When you hear an interview with Gordon Lightfoot, it's kind of listening to this song. Anyway, we'll be right back. More Ghost to Ghost right around the corner. Once again, into a Halloween night, 2001. Hi there. What is your first name and where are you, please? Hello.
 
 [02:00:43] Caller 26 (Matt):  
-Hello. Hi.
+Hi.
 
 [02:00:44] Art Bell:  
 Yes, hi.

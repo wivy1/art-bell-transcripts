@@ -418,7 +418,13 @@ And you told them going in that you were a virgin.
 Yeah.
 
 [00:24:17] Art Bell:  
-Now, obviously, they wanted action in the house. Now, how likely are they to get it with a virgin, and therefore, how likely are you to be picked to go into the house? So, what do you think was the psychology behind their picking you?
+Now, obviously, they wanted action in the house.
+
+[00:24:21] Brittany Petros:  
+Mm-hmm.
+
+[00:24:22] Art Bell:  
+Now, how likely are they to get it with a virgin, and therefore, how likely are you to be picked to go into the house? So, what do you think was the psychology behind their picking you?
 
 [00:24:32] Brittany Petros:  
 Well, after I got out, I found out that they had kind of already decided to pick me before I told them I was a virgin. Because that's not something I said right away, because I didn't want to be on the show because of that.
@@ -502,7 +508,19 @@ Yeah. Ah, anyway.
 Yeah.
 
 [00:28:06] Art Bell:  
-Anyway, listen. Ah, I loved you in this show, and I think a lot of people loved you. I want to ask you a couple of tough questions about a couple of the other contestants. Okay. Jamie, the beauty queen. The- ah, to some- some would say the somewhat vacuous beauty queen. But then again, I wasn't in the house with her for all that time. You were. What are your impressions of Jamie post show?
+Anyway, listen. Ah, I loved you in this show, and I think a lot of people loved you. I want to ask you a couple of tough questions about a couple of the other contestants.
+
+[00:28:15] Brittany Petros:  
+Okay.
+
+[00:28:18] Art Bell:  
+Jamie, the beauty queen. The- ah, to some- some would say the somewhat vacuous beauty queen.
+
+[00:28:29] Brittany Petros:  
+Mm-hmm.
+
+[00:28:31] Art Bell:  
+But then again, I wasn't in the house with her for all that time. You were. What are your impressions of Jamie post show?
 
 [00:28:42] Brittany Petros:  
 Post show.
@@ -562,7 +580,13 @@ Uh-huh. Yes.
 It's just, yeah.
 
 [00:30:48] Art Bell:  
-Yeah. All right. I'll just leave it there. Listen, why do you think the American public- this is what puzzled me, drove me absolutely nuts- the American public consistently voted out the most interesting, confrontational people? It must have been driving CBS out of their minds. I mean, they put in a certain number of very confrontational people, and you all in the house nominated them, and the American public on a regular basis voted out the most interesting people. Why?
+Yeah. All right. I'll just leave it there.
+
+[00:30:51] Brittany Petros:  
+Okay.
+
+[00:30:51] Art Bell:  
+Listen, why do you think the American public- this is what puzzled me, drove me absolutely nuts- the American public consistently voted out the most interesting, confrontational people? It must have been driving CBS out of their minds. I mean, they put in a certain number of very confrontational people, and you all in the house nominated them, and the American public on a regular basis voted out the most interesting people. Why?
 
 [00:31:23] Brittany Petros:  
 Well, I think the most interesting people are usually the people that have the most out there personality. When you have the most out there personality, you have the most people that comment. I mean, if somebody doesn't do anything, how can you not like them? Because they don't do anything. They just kind of sit there. So you're gonna go towards someone that's a more obvious pick. And I think that the viewers became identified with us on a personal level because we're not actors; we're us. And everybody in that house reminded a viewer of someone in their past or someone in their current life. And you know, say Will reminded you of a bully that you hated growing up. Here's your chance to get him, vote him out. You know, and in a way, you get you know, I don't know, pleasure. I think of getting rid of the bad people. And I think that it's not only the most interesting. It's, I mean, the most interesting to watch. Unfortunately, are usually the most conniving, the meanest, because you're like, oh my God, I can't believe they're doing that.

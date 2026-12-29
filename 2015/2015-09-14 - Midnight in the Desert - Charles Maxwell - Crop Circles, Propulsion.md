@@ -1507,7 +1507,7 @@ Well, from what I heard from him, it's sort of a contention that I have with a l
 No, but I mean, there is torture. You can torture them until they believe.
 
 [01:53:07] Caller 14 (Chris):  
-Well, I try to stay away from that, at least at least with people I don't know very well. But he did not sound like a particularly scientifically minded person, even though I do believe that he studies, or at least reads about science. I find it hard to believe that he himself actually participates in any scientific experiments. Well, that's one of the issues that I have with a lot of, well, I guess popular atheists is that they will rely on scientific theories, but they themselves do very little exploration in those matters. So in the end, they are still relying on other people to get their information. So for
+Well, I try to stay away from that, at least at least with people I don't know very well. But he did not sound like a particularly scientifically minded person, even though I do believe that he studies, or at least reads about science. I find it hard to believe that he himself actually participates in any scientific experiments. Well, that's one of the issues that I have with a lot of, well, I guess popular atheists is that they will rely on scientific theories, but they themselves do very little exploration in those matters. So in the end, they are still relying on other people to get their information. So for someone to-
 
 [01:53:57] Art Bell:  
 Well, I mean, a lot of us rely on others for information, right?

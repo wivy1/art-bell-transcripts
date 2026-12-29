@@ -1238,10 +1238,22 @@ But your point is?
 Yeah. And I notice you talk about sometimes about pastos on your. It's me, because I was originally the person that you go to pastos and that you talk about on your program. You know, like I have three royal, like I don't, I live a very quiet life, but I have three royal stamps on my arms. My family came to North America and went to the U.S. and came to Canada, and you know, so I believe that I am a prince.
 
 [02:12:44] Art Bell:  
-You believe you're a prince? All right. And do you have a question for my guest?
+You believe you're a prince? All right.
+
+[02:12:45] Caller 10 (Joe):  
+And I-
+
+[02:12:45] Art Bell:  
+Do you have a question for my guest?
 
 [02:12:47] Caller 10 (Joe):  
-Yes, I do. I wondering why he's no. I'm a prince because I come from the Stuart Watson.
+Yes, I do. I wondering why he's-
+
+[02:12:48] Art Bell:  
+Which is?
+
+[02:12:49] Caller 10 (Joe):  
+No, I'm a prince because I come from the Stuart Watson as well.
 
 [02:12:52] Art Bell:  
 Okay, I got that. The question is?

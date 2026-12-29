@@ -194,7 +194,13 @@ And when Mr. Hoover spoke, everybody listened.
 Oh, exactly, exactly.
 
 [00:10:45] Art Bell:  
-So this trailer then really exists. 25 years of cover up. It shows the actual face on Mars at Cydonia. And this, what does this mean to you that there are two trailers out there running, and even possibly two versions of the ending of the film? Could that be true?
+So this trailer then really exists. 25 years of cover up. It shows the actual face on Mars at Cydonia.
+
+[00:10:53] David Giammarco:  
+Mm-hmm.
+
+[00:10:54] Art Bell:  
+And this, what does this mean to you that there are two trailers out there running, and even possibly two versions of the ending of the film? Could that be true?
 
 [00:11:06] David Giammarco:  
 It's. I checked out the film as I said. I saw it two weeks ago, and I checked it out again last night. And the print that was here in Toronto still was the exact same version I saw in L.A. So, as of last night, it was still the same print.
@@ -601,7 +607,13 @@ Right.
 If you believe what Tom Jacobson said in the interviews to you, David, and his brother worked with us for 10 years. I mean, this is not rocket science. This is pretty straightforward.
 
 [00:32:42] Art Bell:  
-David, I have a question for you. As a journalist, could you follow up and find out who produced this second incredible trailer that is running, and maybe somebody would talk?
+David, I have a question for you.
+
+[00:32:44] David Giammarco:  
+Mm-hmm.
+
+[00:32:45] Art Bell:  
+As a journalist, could you follow up and find out who produced this second incredible trailer that is running, and maybe somebody would talk?
 
 [00:32:55] David Giammarco:  
 I could try. I could certainly try and find out who was behind it,

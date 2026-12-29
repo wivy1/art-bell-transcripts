@@ -1294,10 +1294,10 @@ Glad you have the strength to ask the question, caller.
 You betcha.
 
 [01:34:39] Art Bell:  
-Thank you. Now you bet. East of the Rockies, you're on the air with Dr. Lorraine Day.
+Thank you. Now you bet. East of the Rockies, you're on the air with Dr. Lorraine Day. Hello.
 
-[01:34:43] Caller 3 (Dale):  
-Hello. Good morning, friends.
+[01:34:44] Caller 3 (Dale):  
+Good morning, friends.
 
 [01:34:46] Art Bell:  
 Good morning.
@@ -1915,7 +1915,13 @@ Oh yeah, yeah. I'm a big vegetable eater myself. That's hard to believe. And har
 Short of going to jail, the one she talked about, there's no hope for me. All right. Thank you very much. First-time caller line, you're on the air with Dr. Lorraine Day.
 
 [02:10:27] Caller 12:  
-Hi there, Art. Hi. Hi, Doctor Day.
+Hi there, Art.
+
+[02:10:28] Art Bell:  
+Hi.
+
+[02:10:29] Caller 12:  
+Hi, Doctor Day.
 
 [02:10:30] Lorraine Day:  
 Hello.

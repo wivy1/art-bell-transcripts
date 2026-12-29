@@ -864,7 +864,13 @@ Wasn't in the military unit or anything, and within the first day, I was getting
 All right. Well, look, I appreciate, I really appreciate the call. I wonder why they call them targets. Targets. You would think there would be another word that would more aptly describe somebody who's thinking you're trying to discern. ‘Hi, Art. Subject: Short Wave from Dennis in Kansas City. Art, forget all those Eastern European transmitters. Go out and build your own on top of Everest with 666 million watts and blow everybody away. After all, you are the Antichrist, right? Grin.’ Subject: Brando. Sounds like Brando wants to make mankind an offer they cannot refuse. Talk about ultimate control. I'm sure any government would love to have such technology. Complete mind control is what it would be, with never any fear the people would rebel. Wasn't that ever so true? Marlon Brando again talking about genetic research to remove violent tendencies from mankind. What do you think about that idea? Personally, it's what I think. In other words, I think with violence would go a lot of other characteristics that many of us cherish: drive, productivity, emotion. It would take wouldn't it sort of take the edge off just about all emotions, maybe even love, passion. Wouldn't all of that go with violent tendencies? It's sort of all meshed together in some God-given way. Wildcard line, you're on the air. Hello.
 
 [01:06:33] Caller 14 (Dan the Man):  
-Hello, Art Bell. Yes. This is Dan the Man.
+Hello, Art Bell?
+
+[01:06:34] Art Bell:  
+Yes.
+
+[01:06:34] Caller 14 (Dan the Man):  
+This is Dan the Man.
 
 [01:06:36] Art Bell:  
 Yes, sir.
@@ -918,7 +924,13 @@ Oh, oh, of course. On the back of the letter, it's Section 6331. It's supposed t
 All right. Well, look again. Without going into all the morbid technical details, yes, I know all of that. But my advice is, don't begin trying to decipher the U.S. tax code and try to figure out ways around it. If you owe them 87¢, or $87, or 870, or 8,000, pay it. I mean, if it's legitimately owed tax, pay it. If you have a bitch about paying taxes in general, then go and vote for somebody who's trying to implement a flat tax or a total revision of the IRS. You know, unless you just are one of the type of people who enjoys going to war with the government and it's not very enjoyable. Work within the system we have to change it. That's just my advice. I pay my tax, and I groan and I grumble about it, and I would be willing to vote for somebody who would work for a revision of our tax system. I've been calling for it for years, but I don't think that I would go and fight it for 87¢ or whatever. West of the Rockies, you're on the air. Hello.
 
 [01:10:03] Caller 15 (Todd):  
-Hello, Mr. Bell. Hi. Hi. How you doing?
+Hello, Mr. Bell?
+
+[01:10:03] Art Bell:  
+Hi.
+
+[01:10:04] Caller 15 (Todd):  
+Hi. How you doing?
 
 [01:10:04] Art Bell:  
 Okay.
@@ -2677,7 +2689,7 @@ Also, another comment. I have heard you speak of the sperm count being lowered i
 Yes.
 
 [02:36:24] Caller 44 (G H):  
-There was also a program on here about four months ago that was a special on 48 hours or 48 minutes.
+There was also a program on here about four months ago that was a special on 48 hours or 48 minutes, I'm sorry.
 
 [02:36:32] Art Bell:  
 Right. Yes.
@@ -2929,7 +2941,13 @@ Well, thanks, Art.
 All right, thank you, sir. I had somebody do something very interesting, and I've got the file. He, it's another example of people having too much time on their hands. But he took the bigfoot yell, got a good recording of it, and did a digital enhancement of it, taking random noises out, and it was even, if anything, worse than the original. I should get that and play it for you. The digitally enhanced Bigfoot scream-it's really awful. West of the Rockies, you're on the air. Hi.
 
 [02:53:14] Caller 50 (Matt):  
-Hello, Art. Hello, sir. Matt from Idaho again.
+Hello, Art.
+
+[02:53:15] Art Bell:  
+Hello, sir.
+
+[02:53:16] Caller 50 (Matt):  
+Matt from Idaho again.
 
 [02:53:17] Art Bell:  
 Yes.

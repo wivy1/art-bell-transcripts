@@ -116,7 +116,13 @@ Four to six minutes.
 But you know, a lot of the children we resuscitated were cold water drownings, and there's an old adage that if you're not warm and dead you're not dead and you know so the cold water has a protective effect on the brain and we have resuscitated patients who were underwater for as long as 45 minutes and you know that and also reported in the literature those kinds of extraordinary resuscitations.
 
 [00:11:37] Art Bell:  
-Is there any possibility, doctor? It's a weird question that somebody who has just died is in some way still able to hear or understand some bit of what's going on around them, even though they have died. Might they hear somebody like you say, "I'm sorry, he's gone," and the preparations to begin taking the body away?
+Is there any possibility, doctor? It's a weird question that somebody who has just died is in some way still able to hear or understand some bit of what's going on around them, even though they have died. Might they hear somebody like you say, "I'm sorry, he's gone,"
+
+[00:12:02] Melvin Morse:  
+Sure.
+
+[00:12:02] Art Bell:  
+And the preparations to begin taking the body away?
 
 [00:12:05] Melvin Morse:  
 Oh, absolutely, Art. I think that's the main. Oh my. When people are profoundly comatose, you know, they still might hear little bits of conversation, or they might, you know, yeah, you know, there's when people are described as being in profound comas, you know, there's still some brain activity and there's still something going on. So I think, in fact, that's what most physicians think near-death experiences are. Most physicians, or medical scientists, would think that a near-death experience is just that your brain comes to the point of death. But of course, while you're comatose, maybe you hear little snatches of the operating room conversation. That's right. Maybe you hear little things going on around you, little, you know blips and blaps, and then when you're resuscitated, your mind hates a memory gap, and you hate the idea that you might have died, and so then you know you create a pleasing fantasy, something that you're calling confabulation.
@@ -158,7 +164,19 @@ Oh really?
 Yeah. So I think there is an initial disorientation in those first few minutes, because you don't expect to be conscious. You know, I always thought when you died, you just kind of, you know.
 
 [00:16:35] Art Bell:  
-Yeah. I have yet another question, doctor. If so few are resuscitated, percentage-wise, nationally, or even worldwide, it's probably even worse.
+Yeah. I have yet another question, doctor.
+
+[00:16:38] Melvin Morse:  
+Mm-hmm.
+
+[00:16:38] Art Bell:  
+If so few are resuscitated, percentage-wise, nationally,
+
+[00:16:42] Melvin Morse:  
+Mm-hmm. Yeah.
+
+[00:16:43] Art Bell:  
+Or even worldwide, it's probably even worse.
 
 [00:16:45] Melvin Morse:  
 For sure.
@@ -923,7 +941,13 @@ Yes, I agree. I think if you look at the reincarnation research carefully, it re
 Of course.
 
 [01:08:14] Melvin Morse:  
-And you know, so what we're dealing with is you know children who are recalling past lives, and then people like Dr. Stevenson rigorously investigate these, and find out that sure enough, quite frequently they do report, you know, true past lives that seemingly they would have no way of knowing. And-
+And you know, so what we're dealing with is you know children who are recalling past lives, and then people like Dr. Stevenson rigorously investigate these,
+
+[01:08:23] Art Bell:  
+Yes.
+
+[01:08:23] Melvin Morse:  
+And find out that sure enough, quite frequently they do report, you know, true past lives that seemingly they would have no way of knowing. And-
 
 [01:08:32] Art Bell:  
 Sometimes doing it in other languages, Doctor. Is there-

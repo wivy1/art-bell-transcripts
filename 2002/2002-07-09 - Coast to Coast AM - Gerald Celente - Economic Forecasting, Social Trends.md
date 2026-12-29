@@ -1801,7 +1801,7 @@ Okay, go ahead.
 Before,
 
 [02:18:51] Art Bell:  
-Yeah. Oh no, no, no! You can't call twice in the show. See, you just digged yourself in. East of the Rockies, you're on the air with Gerald Celente. Hello.
+Yeah. Oh no, no, no! You can't call twice in the show. See, you just did yourself in. East of the Rockies, you're on the air with Gerald Celente. Hello.
 
 [02:19:00] Caller 16:  
 Hello.

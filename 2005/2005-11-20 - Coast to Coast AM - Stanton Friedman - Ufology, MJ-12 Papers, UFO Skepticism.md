@@ -1657,7 +1657,7 @@ Yes.
 You know what? What color hair did they have? Was it blonde, black, red? And there's a long pause.
 
 [02:24:43] Art Bell:  
-He was very careful in his controls.
+He was very careful in his controls, wasn't he?
 
 [02:24:46] Stanton Friedman:  
 That's right.
@@ -1684,7 +1684,7 @@ So you've got to sort and sift, and that's the price you pay. I mean, if I'm loo
 Well, then maybe you're qualified to answer the big ones for us, or at least to offer up something in response. And the big ones are: Who are they? Do you believe? Why are they here? What are their motivations? What do they want?
 
 [02:26:55] Stanton Friedman:  
-Okay. Now we've just killed the next three programs. You're going to
+Okay. Now we've just killed the next three programs you're going to do.
 
 [02:26:58] Art Bell:  
 Well, we're going to squeeze it tight.

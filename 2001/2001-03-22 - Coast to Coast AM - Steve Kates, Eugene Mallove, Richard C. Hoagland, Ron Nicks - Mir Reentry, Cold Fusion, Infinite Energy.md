@@ -803,7 +803,7 @@ But I'm just going by what you said, Doc.
 Sure, sure, sure. But he, now look, here we're talking the science or technology. What it has come down to now is this: people are very impatient. People want new energy desperately.
 
 [01:32:49] Art Bell:  
-Yeah, we've got people getting blacked out.
+Yeah, we've got people getting blacked out in California.
 
 [01:32:51] Eugene Mallove:  
 Exactly. They desperately want the energy. Of course they want the energy, but they want it right now, and I don't blame them. One minute, I want it now. In fact, our laboratory is working on not things that will, you know, create a heater in your, you know, for your room. We just want to get to step one, which we had hoped would have been done a long time ago.

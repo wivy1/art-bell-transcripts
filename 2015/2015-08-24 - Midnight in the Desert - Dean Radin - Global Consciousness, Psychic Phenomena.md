@@ -36,7 +36,13 @@ And it keeps getting a stronger effect the longer the experiment goes.
 All right. Well, a lot of people don't know what it is. It is an experiment at Princeton, which is trying to figure out if consciousness, human consciousness, has an effect or even predicts something that will happen to human beings globally or in a very wide area. Is that describing it fairly?
 
 [00:10:24] Dean Radin:  
-Yeah. Pretty much. You mentioned the term "EGG," and I should mention here that the idea of this was to imagine that we could put the equivalent of an EEG, an electroencephalogram, which has lots of little electrodes that you stick on your head, but instead we'd use the head of Gaia, the head of the globe.
+Yeah. Pretty much. You mentioned the term "EGG."
+
+[00:10:28] Art Bell:  
+Yes.
+
+[00:10:28] Dean Radin:  
+And I should mention here that the idea of this was to imagine that we could put the equivalent of an EEG, an electroencephalogram, which has lots of little electrodes that you stick on your head, but instead we'd use the head of Gaia, the head of the globe.
 
 [00:10:45] Art Bell:  
 Right.
@@ -1577,7 +1583,13 @@ I'll take the answer off the air.
 All right, off the air it will be then, Doctor.
 
 [02:06:47] Dean Radin:  
-Yeah, a responsibility of course. We have a responsibility for our actions. This pushes it into responsibility for our thoughts. And I accept the evidence that we've seen in the lab and our colleagues see in the lab, suggesting that at least to a small extent, your intentions are not just inside your head. They do push the world around. So, yeah, we do have that responsibility. It's not always easy to carry it out, but yeah, it makes a difference.
+Yeah, a responsibility.
+
+[02:06:49] Art Bell:  
+Sure.
+
+[02:06:49] Dean Radin:  
+Of course. We have a responsibility for our actions. This pushes it into responsibility for our thoughts. And I accept the evidence that we've seen in the lab and our colleagues see in the lab, suggesting that at least to a small extent, your intentions are not just inside your head. They do push the world around. So, yeah, we do have that responsibility. It's not always easy to carry it out, but yeah, it makes a difference.
 
 [02:07:21] Art Bell:  
 All right, Billy on Skype. Hi.

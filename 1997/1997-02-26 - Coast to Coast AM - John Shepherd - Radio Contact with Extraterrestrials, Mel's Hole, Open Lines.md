@@ -523,8 +523,14 @@ You develop how much voltage to power this now again?
 [00:48:27] John Shepherd:  
 Okay, between the two potential sides of the circuit, since it's basically single phase, but you've got 180 degrees difference between your signal, your output stages in the system. So you it's high as 150 kilovolts. By that time, though, when you're running at that high a voltage, you can hear and feel it in the air around you, and you can smell the ozone. That room. We got big ventilator fans. We've had to add to the room to reduce the ozone concentration.
 
-[00:48:57] Art Bell:  
-Yeah, I'm sure that's true. I'm sure that's true. And you're broadcasting from 40 to 1,000 hertz. Is that about right? Or...
+[00:48:55] Art Bell:  
+Oh my God.
+
+[00:48:57] John Shepherd:  
+Yeah.
+
+[00:48:58] Art Bell:  
+I'm sure that's true. I'm sure that's true. And you're broadcasting from 40 to 1,000 hertz. Is that about right? Or...
 
 [00:49:07] John Shepherd:  
 Actually, efficiently between 40 hertz is a good. It's really good on the low end at 40 hertz. It tapers off as you go above about 800, 1,000 hertz. But we still push it to about 12 kilohertz. So we really push it at 12. Things get warm at 12.

@@ -1057,7 +1057,7 @@ Sample. You know, basically of different.
 You have hours of this, really?
 
 [01:27:39] Ron Morehead:  
-Yes. Yes. They were coming in quite regularly for us. We would leave food out, and again, we weren't threatening them, and I think that we just got lucky.
+Yes. Yes. They were coming in quite regularly for us. We would leave food out, and again, we weren't threatening them, and I think that we just got lucky, I guess is the word.
 
 [01:27:50] Art Bell:  
 Okay, then let me ask Scott if there are hours of this, Scott, you've heard a lot more than we have.

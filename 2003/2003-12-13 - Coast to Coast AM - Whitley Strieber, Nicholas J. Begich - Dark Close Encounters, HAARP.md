@@ -23,10 +23,10 @@ Oh, are you really?
 Indeed, and he's-I've met him briefly already. He's a really, really good guy, and I have never seen anything of the movie but the trailer.
 
 [00:05:18] Art Bell:  
-Awesome, me too. And awesome.
+Awesome, me too. And-
 
 [00:05:20] Whitley Strieber:  
-And he says, "Well, you know those effects aren't even finished."
+It's awesome. And he says, "Well, you know those effects aren't even finished."
 
 [00:05:24] Art Bell:  
 Yeah, I gasped. I, you know, we watched the trailer, and my wife and I, wow.
@@ -299,7 +299,7 @@ And I'm a cat lover, so I grab the proverbial shotgun. Believe me, if I latched 
 If only you could. But I we talked. Linda talked to those cops in Austin when this after this happened. She's talked to many policemen after it's happened, and they are at their wits end. They can't find out who does nor can they really understand exactly what is done and what kind of instrument is used on these animals.
 
 [00:28:36] Art Bell:  
-Well, all right. Here's another more terrestrial explanation to at least consider. As you know, I frequently interviewed Father Malachi, Father Malachi Martin, and he indicated evil was on the rise at just an unprecedented rate, and there are certain types of cults and evil cults that sacrifice animals.
+Well, all right. Here's another more terrestrial explanation to at least consider. As you know, I frequently interviewed Father Malachi, the late Father Malachi Martin, and he indicated evil was on the rise at just an unprecedented rate, and there are certain types of cults and evil cults that sacrifice animals.
 
 [00:29:01] Whitley Strieber:  
 Yeah.

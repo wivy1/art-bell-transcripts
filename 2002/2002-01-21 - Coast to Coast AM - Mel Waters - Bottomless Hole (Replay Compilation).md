@@ -3165,7 +3165,7 @@ I don't think so. You just hear a scream disappearing.
 Yeah, just kind of going on into infinity. But I'd written to you and I said I've basically let like 80,000 feet worth of monofilament fishing line, you know.
 
 [02:02:54] Art Bell:  
-Well, yeah, but there's even more before that. I mean, you said that people were throwing like dead cows.
+Well, yeah, but there's even more before that. I mean, you said that people were throwing like dead cows in there.
 
 [02:02:59] Mel Waters:  
 Oh yeah, cows. I used to love. One of my favorite things to chuck in there was like television tubes. Man, I'd throw television tubes, the picture tube down there, and

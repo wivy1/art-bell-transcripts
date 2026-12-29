@@ -176,7 +176,13 @@ All right, look, you call me again. Thank you so very much.
 Hang on, can you have about two minutes, talk to my husband Tom? He's really -
 
 [00:25:21] Art Bell:  
-Of course, yes. Yeah, put him on. Put him on. Sure.
+Of course, yes. Yeah, put him on. Put him on.
+
+[00:25:23] Caller 3 (Nena):  
+Hang on.
+
+[00:25:23] Art Bell:  
+Sure.
 
 [00:25:24] Caller 3 (Nena):  
 Tom, Tom.
@@ -185,7 +191,13 @@ Tom, Tom.
 Sure.
 
 [00:25:24] Caller 4 (Tom):  
-Yeah. Hi, Art. I'm wondering about ham radio. I know it's on the back burner right now, but eventually, do you think you'll get on 20 meters or 15 or 10 meters or whatever? Whatever you're thinking about on the rooftop there.
+Yeah. Hi, Art. I'm wondering -
+
+[00:25:26] Art Bell:  
+Hi there.
+
+[00:25:26] Caller 4 (Tom):  
+About ham radio. I know it's on the back burner right now, but eventually, do you think you'll get on 20 meters or 15 or 10 meters or whatever? Whatever you're thinking about on the rooftop there.
 
 [00:25:38] Art Bell:  
 All right, all right. Here's the story. Listen, if you would please, on the air. Yes, of course, I want to get on here. Right next to me right now is all of my ham gear. I got it all over here, in fine shape. And as you all know, or I think you know, I'm on the 19th floor of a condominium. I have one floor between me and the roof. We have very, very nice guards here. Very nice. Ayala is the company that owns the building. They own a lot of property here in the Philippines, and they're very, very good company. Now, whether or not I can get to the roof is a proposition that I have yet to explore. However, I fully intend to explore it, and if I can get to the roof, I'm going to put a vertical antenna up. Rely mainly on 20, 15, and 10 meters, and of course we're entering a the upside of a sun cycle very shortly now, so it should be a lot of fun. I'm looking forward to it, but yes, it's not real high on the priority list in terms of what I have to do, but it's coming up soon, folks. It's definitely coming up soon. All right, let's go to east of the Rockies and say hello there. You're on the air.

@@ -1121,10 +1121,10 @@ Yeah, there you go. So, so, so you know, this is a project I think for a few hun
 We could create something that would be a real, hey, here we are, kind of signal.
 
 [01:10:24] Seth Shostak:  
-We could create a real blast.
+We could create a real blast. Yep.
 
 [01:10:27] Art Bell:  
-Yep. Mm-hmm. We're working now on. We're getting closer to artificial intelligence. In fact, the area you live in there is probably leading the way.
+Mm-hmm. We're working now on. We're getting closer to artificial intelligence. In fact, the area you live in there is probably leading the way.
 
 [01:10:37] Seth Shostak:  
 That's what they tell me.
@@ -1393,7 +1393,13 @@ And of course, we would, you know, as a matter of courtesy, we would call them u
 Who would you go to in the government? Just out of curiosity.
 
 [01:29:51] Seth Shostak:  
-I suspect that the people we would, you know, I think that the government would already know at this point because they would be watching CNN, or-
+I suspect that the people we would, you know, I think that the government would already know at this point because they'd- they'd hear it.
+
+[01:29:59] Art Bell:  
+Yeah, they- they would.
+
+[01:30:00] Seth Shostak:  
+If they would be watching CNN, or-
 
 [01:30:02] Art Bell:  
 Well,
@@ -1810,9 +1816,9 @@ And that's such an you know overwhelming thought. It's one thing to talk about i
 Were you?
 
 [01:48:30] Seth Shostak:  
-Yeah, I was.
+Yeah, I was. And I got-
 
-[01:48:31] Art Bell:  
+[01:48:33] Art Bell:  
 Well, you weren't quite, I guess, to the point where you were going to pick up the phone and get hold of somebody in the government, but you weren't that far away from it either. You had no doubt begun to think about it.
 
 [01:48:41] Seth Shostak:  

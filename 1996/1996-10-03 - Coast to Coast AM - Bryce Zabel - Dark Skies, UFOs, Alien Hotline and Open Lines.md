@@ -4229,7 +4229,7 @@ Right, and we feel interfering would really limit your creativity to build your 
 Did you say warships?
 
 [03:16:23] Caller 51:  
-Yes.
+Yes. It-
 
 [03:16:23] Art Bell:  
 All right. Well, see, that's where you leave me cold. You're an alien. You're talking about warships, warships of all things. Would anybody from a galactic federation use the phrase warships? I don't think so. Wildcard line, you're on the air.

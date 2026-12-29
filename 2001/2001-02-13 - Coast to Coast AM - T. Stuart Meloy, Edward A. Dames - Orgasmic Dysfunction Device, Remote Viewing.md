@@ -1481,7 +1481,13 @@ Now we didn't know what the cause was. Actually, we still don't know. We have no
 This would seem to be a good candidate. The way things are going, I mean, I'm just an observation.
 
 [01:55:17] Ed Dames:  
-I think that we there's no need to look any further. I think that that warning is good enough. Mothers don't give your children at least mothers in the future at some point in the future, and that point may be starting now. Do not feed your children cow's milk. Feed them soy milk or mother's milk, but not cow's milk, because cow's milk in the future, as far as we're concerned, and I still stand by this. I'll put my institute's reputation on the line, on my own reputation on the line. What's left of it, is this. It is the most dire and the most important and most significant over the horizon prediction and forecast that I have ever had in my business that cow's milk is going to kill a lot of babies because there's something in the milk that is ostensibly killing that's damaging the immune system or that the immune system of these children cannot take, and it's killing them.
+I think that we there's no need to look any further. I think that that warning is good enough. Mothers don't give your children at least mothers in the future at some point in the future, and that point may be starting right now.
+
+[01:55:31] Art Bell:  
+Mm-hmm.
+
+[01:55:32] Ed Dames:  
+Do not feed your children cow's milk. Feed them soy milk or mother's milk, but not cow's milk, because cow's milk in the future, as far as we're concerned, and I still stand by this. I'll put my institute's reputation on the line, on my own reputation on the line. What's left of it, is this. It is the most dire and the most important and most significant over the horizon prediction and forecast that I have ever had in my business that cow's milk is going to kill a lot of babies because there's something in the milk that is ostensibly killing that's damaging the immune system or that the immune system of these children cannot take, and it's killing them.
 
 [01:56:18] Art Bell:  
 That's absolutely consistent with what you've always said. All right,
@@ -2390,7 +2396,13 @@ They are more durable than we are. Their bodies are more durable.
 That's something to look forward to, I guess. More durable. And then he did draw a line and say, "Look, after all is said and done, are there what we would call aliens as well?"
 
 [03:10:48] Ed Dames:  
-Well, there's at least one class that we know of and is responsible for things in the sky, but they're not vehicles. It's a projection. It's like the opening of a window in the sky, and we see this opening moving around and call it a vehicle, but when in fact it's a very distant world, very an intelligent race of what on a very large gas giant, hot planet, like it would be like Venus, only a much bigger planet, and this these things that I have described as upright newts. You know what a newt is. Looks like an upright newt, about three and a half, four feet tall, has this very advanced technology, and it can actually open up a window and move the window around in our in on our world and in our atmosphere and look around.
+Well, there's at least one class that we know of and is responsible for things in the sky, but they're not vehicles. It's a projection. It's like the opening of a window in the sky, and we see this opening moving around and call it a vehicle, but when in fact it's a very distant world, very an intelligent race of what on a very large gas giant, hot planet, like it would be like Venus, only a much bigger planet, and this these things that I have described as upright newts. You know what a newt is.
+
+[03:11:22] Art Bell:  
+Mm-hmm.
+
+[03:11:23] Ed Dames:  
+Looks like an upright newt, about three and a half, four feet tall, has this very advanced technology, and it can actually open up a window and move the window around in our in on our world and in our atmosphere and look around.
 
 [03:11:36] Art Bell:  
 So, so short answer is yes.
@@ -2402,10 +2414,16 @@ Yes, there are aliens. Yes,
 But the intervention that's going on right now is not alien intervention. It's human intervention from the future.
 
 [03:11:49] Ed Dames:  
-It's not necessarily human. It's human in conjunction with another system. The system has recruited certain humans to assist. It's sort of a self help program.
+It's not necessarily human. It's human in conjunction with another system. The system has recruited certain humans to assist. It's sort of a self help program, Art.
 
 [03:12:00] Art Bell:  
-Self help. If half of what you say comes true in the future, we're going to need a lot of help, self and otherwise.
+Self help.
+
+[03:12:01] Ed Dames:  
+Mm-hmm.
+
+[03:12:05] Art Bell:  
+If half of what you say comes true in the future, we're going to need a lot of help, self and otherwise.
 
 [03:12:11] Ed Dames:  
 Yes, we're going to need help repairing the when the ozone layer. We did a study many years ago for Laurance Rockefeller's Human Potential Foundation, and that was called Planetary Ozone Depletion: Projected Consequences and Remedial Technologies. That was done in 1991 or '92. There are no remedial technologies, and the ozone layer is going to completely fail. And an attempt, and in the future, we'll have help in putting up another gas layer. It won't be ozone. It'll be another substitute, replacement or substitute.
@@ -2738,7 +2756,13 @@ Linda, I am not familiar with that syndrome.
 Okay.
 
 [03:31:06] Ed Dames:  
-If were I to study it, I would take instead of taking the whole collective idea, I would take one specific example. Let's say one child or one adult, one incident, and I would use that as a remote viewing target to find out what that malady was.
+If were I to study it, I would take instead of taking the whole collective idea, I would take one specific example.
+
+[03:31:13] Caller 10 (Linda):  
+Okay.
+
+[03:31:13] Ed Dames:  
+Let's say one child or one adult, one incident, and I would use that as a remote viewing target to find out what that malady was.
 
 [03:31:22] Caller 10 (Linda):  
 Okay.

@@ -214,7 +214,13 @@ Yes.
 So it's like one vision. It's like a vision with Hillary Clinton and a nuclear missile. Somehow that works. All right. Well, listen. Thank you very much. And coming out of the desert, I hope that doesn't mean out of our area here and going to Georgia. Well, that's a pretty scary one, isn't it? I know it sounds wild, but remember, these are going to sound wild. I mean, these are of large events that people are going to say will occur soon. Even if we were to only get you know one or two direct hits, as it were, with our prophecy tonight, it would be pretty wild, wouldn't it? East of the Rockies, you're on the air. Hello.
 
 [00:28:06] Caller 3:  
-Hi, Art. Hi. Hi. Happy Fourth. Hi. First, I need to let you and your audience know that not all White House leaks come in the form of a printed memo. I have very good reason to believe myself that it's the intention of the powers that be to institute martial law in the U.S. in 2005.
+Hi, Art.
+
+[00:28:07] Art Bell:  
+Hi.
+
+[00:28:07] Caller 3:  
+Hey, happy Fourth to you. Hey, first, I need to let you and your audience know that not all White House leaks come in the form of a printed memo. I have very good reason to believe myself that it's the intention of the powers that be to institute martial law in the U.S. in 2005.
 
 [00:28:29] Art Bell:  
 On over what? I mean, you've got to have. I mean, would there be some sort of terrorist incident that would cause it? I mean, you couldn't just declare martial law.
@@ -598,7 +604,13 @@ You too.
 All right, I'm rooting for her. That would be nice, wouldn't it? That the Middle East calms down. Whoever would be elected, the Middle East calming down would sure be a nice thing. And it sure doesn't look very plausible right now. But she says Kerry wins by a very small margin, and then there's something done in the Middle East. There's a deal cut, and the Middle East calms down. That would be very nice indeed. East of the Rockies, you are on the air. Hello.
 
 [00:52:58] Caller 10:  
-Hello. Hi. Hi. Boy, you're not gonna. I've listened to this before, and you're not gonna believe this one. During the break, you had me on hold, and there was that song playing by the Doors.
+Hello.
+
+[00:52:59] Art Bell:  
+Hi.
+
+[00:52:59] Caller 10:  
+Hi. Boy, you're not gonna. I've listened to this before, and you're not gonna believe this one. During the break, you had me on hold, and there was that song playing by the Doors.
 
 [00:53:09] Art Bell:  
 Yes.
@@ -1321,7 +1333,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 I must say that last prediction was right in the dead spirit of things. I want the prophets out there, the visionaries, to call me and tell me something that's just about to happen, a near-term event came the last caller Saturday to be Osama bin Laden's last day because he's going to be buried alive by an earthquake a 7.2 earthquake that's going to occur at 9 a.m. Eastern Daylight Time. With the exception of about two of these predictions made thus far, I would have to say I sure hope none of the rest of them come true. Now these are particularly interesting because these are short-term predictions, things that are about to happen. Hopefully, being issued by those out there who are truly just not guessing at something, but have had something come to them. First-time caller line, you are on the air. Hello.
 
 [01:28:41] Caller 18:  
-Hello. Hi. Hi. I have one. Mexico City is going to have an earth event, and FEMA is going to go over there and take care of it.
+Hello.
+
+[01:28:41] Art Bell:  
+Hi.
+
+[01:28:42] Caller 18:  
+Hi. I have one. Mexico City is going to have an earth event, and FEMA is going to go over there and take care of it.
 
 [01:28:48] Art Bell:  
 Mexico is going to have what? An earthquake?
@@ -1732,7 +1750,13 @@ Gotcha. All right, there you have it. Within 18 months.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:07] Art Bell:  
-I think we're going to call this the Prophet Show, and of course, all of you are the prophets. So, if you've got a vision, truly a vision, not just to call up and be hear yourself on the air, but if you've got a real vision out there, something that's going to happen in the short term, I mean, very soon, then we want to hear from you. And I'll wager you that some of what you're hearing tonight is going to happen once again, ladies and gentlemen. The prophets. First-time caller line. You're on the air. Hello. Hi. Hi.
+I think we're going to call this the Prophet Show, and of course, all of you are the prophets. So, if you've got a vision, truly a vision, not just to call up and be hear yourself on the air, but if you've got a real vision out there, something that's going to happen in the short term, I mean, very soon, then we want to hear from you. And I'll wager you that some of what you're hearing tonight is going to happen once again, ladies and gentlemen. The prophets. First-time caller line. You're on the air. Hello.
+
+[01:49:51] Caller 25 (Brianna):  
+Hi.
+
+[01:49:51] Art Bell:  
+Hi.
 
 [01:49:53] Caller 25 (Brianna):  
 This is Brianna from Chicago.
@@ -2017,7 +2041,13 @@ Hello.
 Hello.
 
 [02:00:25] Caller 30 (Margaret Ann):  
-Hello, Art. Hi. This is Margaret Ann.
+Hello, Art.
+
+[02:00:26] Art Bell:  
+Hi.
+
+[02:00:27] Caller 30 (Margaret Ann):  
+This is Margaret Ann.
 
 [02:00:29] Art Bell:  
 Margaret Ann.
@@ -2359,7 +2389,13 @@ Yes, I am not confusing it at all. Okay.
 Abducted by aliens and arrested by terrestrial police.
 
 [02:16:56] Caller 33:  
-Yes. I see. All in combination together as a secret operative, where they were taking humans off the street.
+Yes.
+
+[02:16:57] Art Bell:  
+I see.
+
+[02:16:57] Caller 33:  
+All in combination together as a secret operative, where they were taking humans off the street.
 
 [02:17:08] Art Bell:  
 Yes.
@@ -2848,7 +2884,13 @@ Thank you.
 Right, you're very welcome. International line, you're on the air. Hello.
 
 [02:39:10] Caller 41 (Debbie):  
-Hello. Hi. Hi, this is Debbie from Spokane, Washington.
+Hello.
+
+[02:39:11] Art Bell:  
+Hi.
+
+[02:39:12] Caller 41 (Debbie):  
+Hi, this is Debbie from Spokane, Washington.
 
 [02:39:14] Art Bell:  
 Hello, Debbie.

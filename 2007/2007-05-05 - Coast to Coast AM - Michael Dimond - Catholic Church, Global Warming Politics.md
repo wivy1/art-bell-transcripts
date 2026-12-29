@@ -192,7 +192,13 @@ Very wide.
 Yeah, very wide, about a mile, as I said. That's incredible. All right, thank you very, very much for the call. Yeah, it's horrible. What's going on in the middle part of the country is absolutely horrible, and it's not over yet. My understanding is that it will continue to some degree, or lesser or greater degree tomorrow. So I guess I'm glad I'm not there. I really used to enjoy that sort of thing when I was younger, but at a distance, you can actually reasonably safely chase thunderstorm lines and systems that probably are going to produce tornadoes if you know what you're doing. Now, I was with somebody who knew what he was doing, but there were a few times that we got too close for comfort, and you can easily make a mistake. Wildcard line, you're on the air.
 
 [00:27:30] Caller 5 (Bob):  
-Yeah, Art. Yes, this is Bob. I'm calling from Kentucky, but I'm from Iowa.
+Yeah, Art?
+
+[00:27:31] Art Bell:  
+Yes.
+
+[00:27:31] Caller 5 (Bob):  
+This is Bob. I'm calling from Kentucky, but I'm from Iowa.
 
 [00:27:36] Art Bell:  
 Yes, sir.
@@ -345,10 +351,16 @@ The Australians sure can use it.
 Well, I think that with our audience, that with our collective mind power, tapping into that matrix field, we could make it happen.
 
 [00:36:15] Art Bell:  
-Possibly, but again, the worry, and the reason why I've stopped tampering, as it were, with the weather is, I suppose we were able to cause it to rain in Australia. We might then take rain from another area. In other words, rain that was supposed to go somewhere else might suddenly go to Australia, or they might get flooding. I don't know. I'm giving the whole thing a lot of thought. I certainly have not given up on the idea of mass consciousness experiments, and that's what the last two callers have been talking about. I've definitely not given up on it, and I definitely would use it if I thought the situation was urgent enough-really, life and death kind of urgent. And I guess it's getting close to that in Australia. So, believe me, folks, I'm thinking about it. Wildcard line, you're on the air. Hi. Hello.
+Possibly, but again, the worry, and the reason why I've stopped tampering, as it were, with the weather is, I suppose we were able to cause it to rain in Australia. We might then take rain from another area. In other words, rain that was supposed to go somewhere else might suddenly go to Australia, or they might get flooding. I don't know. I'm giving the whole thing a lot of thought. I certainly have not given up on the idea of mass consciousness experiments, and that's what the last two callers have been talking about. I've definitely not given up on it, and I definitely would use it if I thought the situation was urgent enough-really, life and death kind of urgent. And I guess it's getting close to that in Australia. So, believe me, folks, I'm thinking about it. Wildcard line, you're on the air. Hi.
+
+[00:37:08] Caller 9 (Larry):  
+Oh, hello.
+
+[00:37:09] Art Bell:  
+Hello.
 
 [00:37:12] Caller 9 (Larry):  
-Hello. Oh, I take headphones off. Hello.
+Oh, I had to take the headphones off. Hello.
 
 [00:37:16] Art Bell:  
 Yes, hello. Again.
@@ -937,10 +949,16 @@ Yeah, the issue of Mary has always kind of bothered me because you know the appa
 Well, that's not what the Bible says. Says, "The prayer of a just man availeth much." So, how much more the mother of Jesus, the mother of God? You know, her intercession with her son is far greater than anyone, and obviously much greater than a just man. So, if the just man's prayer availeth much before God, how much more the prayer of Our Lady?
 
 [01:54:25] Art Bell:  
-All right, Louis in Las Vegas, you're on the air with Brother Dimond. Hello.
+All right, Louis in Las Vegas, you're on the air with Brother Dimond.
+
+[01:54:29] Caller 16 (Louis):  
+Hello?
+
+[01:54:30] Art Bell:  
+Hello.
 
 [01:54:31] Caller 16 (Louis):  
-Hello. Oh yes, hi, Art. How you doing? Hello, Brother Dimond.
+Oh yes, hi, Art. How you doing? Hello, Brother Dimond.
 
 [01:54:36] Michael Dimond:  
 Hi.

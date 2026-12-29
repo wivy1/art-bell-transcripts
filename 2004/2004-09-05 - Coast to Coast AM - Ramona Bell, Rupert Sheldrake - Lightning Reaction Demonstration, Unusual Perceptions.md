@@ -724,7 +724,19 @@ Okay.
 So I think it would be very unlikely that on the occasions I was involved through paging her, it was responding to me rather than her. Yes. Dogs, after all, normally respond to only to one or two people-the people they're closest to-and although I know the dog, it's not particularly close to me.
 
 [01:17:16] Art Bell:  
-The reason that I asked the question was because of the Princeton experiments, and the graph four hours prior to nine eleven, there was this gigantic spike four hours before nine eleven. In in print at, you know, are you aware? I'm sure you are of what the work going on at Princeton, and that that would seem to indicate there is some element of time involved. I mean, how can there an intention be recognized prior to an event, unless say it was looking at the intent of the people who were going to destroy those buildings?
+The reason that I asked the question was because of the Princeton experiments, and the graph four hours prior to nine eleven, there was this gigantic spike four hours before nine eleven. In, in Prin- at, you know, are you aware, I'm sure you are, of what-
+
+[01:17:35] Rupert Sheldrake:  
+Oh, yes.
+
+[01:17:35] Art Bell:  
+The work going on at Princeton?
+
+[01:17:37] Rupert Sheldrake:  
+Yes.
+
+[01:17:37] Art Bell:  
+And that that would seem to indicate there is some element of time involved. I mean, how can there an intention be recognized prior to an event, unless say it was looking at the intent of the people who were going to destroy those buildings?
 
 [01:17:57] Rupert Sheldrake:  
 I doubt if it was the intent in that case. I don't think that you get a mass consciousness response to someone's intent. My own view is that these effects are more precognitive. I think precognition and premonitions really happen, and the reason I say that is because I've studied them in quite some detail in people and in animals. With animals, I'm convinced this can happen in relation to earthquakes. There's innumerable cases of dogs, cats, and other animals getting anxious or excited hours, even days before major earthquakes. I've tracked all the major earthquakes in the last 20 years, and this has been the case in practically all of them.

@@ -1658,7 +1658,25 @@ Yeah. Yeah.
 I know. I'm just saying. On the phone, you're on the air with Kevin Mitnick. Hello.
 
 [01:50:57] Caller 2:  
-Hi. Hi. Hi. First of all, Art. Listen, you've been in the background soundtrack for many years of late-night hacking sprees. So thank you for coming back. We used to hang out in the same circles. I have a question for you regarding the novel attack against a Tsutomu Shimomura. Correct. Did you come up with that approach, or did someone else provide that exploit for you?
+Hi.
+
+[01:50:58] Art Bell:  
+Hi.
+
+[01:50:58] Caller 2:  
+Hi. First of all, Art.
+
+[01:51:00] Art Bell:  
+Yes.
+
+[01:51:00] Caller 2:  
+Listen, you've been in the background soundtrack, soundtrack for many years of late-night hacking sprees. So thank you for coming back. We used to hang out in the same circles. I have a question for you regarding the novel attack against a Tsutomu Shimomura.
+
+[01:51:19] Kevin Mitnick:  
+Correct.
+
+[01:51:21] Caller 2:  
+Did you come up with that approach, or did someone else provide that exploit for you?
 
 [01:51:28] Kevin Mitnick:  
 No, we were actually. I was working with this guy JSZ. It's actually detailed in Ghost in the Wires, and we were talking about this method of exploitation. And JSZ and I think two other individuals actually coded the attack. I didn't actually code it, but I was discussing it and discussing the technique prior to the implementation of the code because we were trying to compromise Shimomura

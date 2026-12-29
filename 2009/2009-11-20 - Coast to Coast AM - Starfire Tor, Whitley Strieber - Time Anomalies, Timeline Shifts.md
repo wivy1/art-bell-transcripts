@@ -1012,7 +1012,13 @@ Yeah. Hi, Starfire.
 Oh, hi.
 
 [02:23:01] Caller 7 (Anthony):  
-I love your show, Mr. Bell. I've been listening for over 12 years. You're a definite impact in my life, and I hope nobody goes anywhere. In fact, the show's replaced in place of my TV, so I don't even watch TV anymore. But I have a couple of things I just want to bring up again with the Circuit City situation.
+I love your show, Mr. Bell. I've been listening for over 12 years.
+
+[02:23:06] Art Bell:  
+Thank you.
+
+[02:23:06] Caller 7 (Anthony):  
+You're a definite impact in my life, and I hope nobody goes anywhere. In fact, the show's replaced in place of my TV, so I don't even watch TV anymore. But I have a couple of things I just want to bring up again with the Circuit City situation.
 
 [02:23:24] Starfire Tor:  
 Okay?

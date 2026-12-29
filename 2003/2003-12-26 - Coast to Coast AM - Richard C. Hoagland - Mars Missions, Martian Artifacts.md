@@ -635,10 +635,22 @@ So then one would presume they would find very quickly the Martian cities.
 You got it. Now, what I find stunning about this is that our previous U.S. spacecraft were supposed to carry this kind of radar, and at the last minute, after George Shultz went to the Soviet Union and had a little meeting with Shevardnadze, who was the foreign minister of the Soviet Union at that time, they pulled off the radar unit and they substituted the laser unit, which only bounced signals off the surface.
 
 [00:38:46] Art Bell:  
-Now, wait a minute. You said George Shultz shortly after meeting with yes, yes, I recall. I well recall meeting with Shevardnadze. You said, well, okay, that's
+Now, wait a minute. You said George Shultz -
 
-[00:38:56] Richard C. Hoagland:  
-A foreign secretary.
+[00:38:48] Richard C. Hoagland:  
+George Shultz.
+
+[00:38:48] Art Bell:  
+Shortly after meeting with -
+
+[00:38:49] Richard C. Hoagland:  
+He was Secretary of State under Ronald Reagan.
+
+[00:38:51] Art Bell:  
+Yes, yes, I recall. I well recall. Meeting with Shevardnadze, you said. Well, okay, that's -
+
+[00:38:55] Richard C. Hoagland:  
+He was foreign secretary at that time.
 
 [00:38:57] Art Bell:  
 Okay, so the implication of your statement is that at that level some information was exchanged, which resulted in that radar being removed.

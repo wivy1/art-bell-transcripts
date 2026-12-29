@@ -163,7 +163,7 @@ Yeah,
 To manipulation of physical things by the brain? I mean that's quite a leap.
 
 [00:15:04] Neil Slade:  
-Well, it's not such a leap because brain and behavior research is always looking for neurological explanations for why a person may behave in such a way. What is the connection between the state of the brain and behavior? And of course, all our behavior comes out of the brain. So if you can understand how the brain works, then you'll understand how-
+Well, it's not such a leap because brain and behavior research is always looking for neurological explanations for why a person may behave in such a way. What is the connection between the state of the brain and behavior? And of course, all our behavior comes out of the brain. So if you can understand how the brain works, then you'll understand how behavior-
 
 [00:15:31] Art Bell:  
 Well, I don't understand how the brain works. I'm being honest with you. I don't understand how our brains could, for example, when concentrating on a cloud, punch a hole in the cloud, or even better yet, cause that cloud to dissipate entirely. And here's where I'm sure a lot of eyes out in the audience roll.

@@ -2028,7 +2028,13 @@ Yeah, I thought it would be. I thought you'd enjoy that.
 And for my guest.
 
 [02:46:41] Caller 20 (Dottie):  
-Right, and Charles, I heard at the beginning when Art gave your credentials that you worked at Martin Marietta on the computer systems and whatnot. Are you familiar with people in the area in New Jersey hearing a high-pitched whistling sound from these systems, and what is it that they're hearing?
+Right, and Charles, I heard at the beginning when Art gave your credentials that you worked at Martin Marietta on the
+
+[02:46:52] Charles Shults III:  
+That's correct.
+
+[02:46:52] Caller 20 (Dottie):  
+Computer systems and whatnot. Are you familiar with people in the area in New Jersey hearing a high-pitched whistling sound from these systems, and what is it that they're hearing?
 
 [02:47:05] Charles Shults III:  
 I've heard some stories, different stories, and based on the area you're in and the type of noise and what people thought it was. For instance, the roar some people hear out in the desert, and in other places they hear a high-pitched sound. In cases where you're hearing a high-pitched sound, it is possible that what you're hearing is a radio frequency or microwave signal. Some people can actually hear the effects of it because it creates an effect known as cavitation. Tiny bubbles are created and collapse inside your head or inside your inner ear, and you can interpret this as sound. So some people literally can hear a radio or microwave signal of the right intensity or frequency.

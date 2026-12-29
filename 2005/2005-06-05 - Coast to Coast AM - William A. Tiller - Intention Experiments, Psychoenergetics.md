@@ -207,7 +207,13 @@ How fast can you go?
 Ah, it's not the speediest vehicle in the world, but maybe 25 something like that.
 
 [00:20:29] Art Bell:  
-25? That's not bad. That's not bad. Sounds like fun.
+25? That's not bad.
+
+[00:20:30] Caller 4 (Andrea):  
+Mm-hmm.
+
+[00:20:31] Art Bell:  
+That's not bad. Sounds like fun.
 
 [00:20:33] Caller 4 (Andrea):  
 It's fun and it stops traffic. So every time I take it out, I get some visitations from the traffic police. Also, it's really - it stands out a little bit.
@@ -1139,7 +1145,13 @@ Mm-hmm.
 We try to do the same thing, in this regard, and so it's almost as if the unseen universe does the heavy lifting.
 
 [01:02:10] Art Bell:  
-Apparently, so it. I don't want to break into this, but I did experiments on the air using millions of minds. I did this quite some time ago, and it did seem to have a tremendous effect on weather systems. I'm just not going to go into the whole story right now, but we did these experiments, and I realized the power of consciousness. It hit me like a brick. Not quick enough because I did about 10 or 11 experiments before it hit me, but it did hit me. And then I started looking at what Princeton is doing, and now comes you, Professor, with more really serious, hard evidence.
+Apparently, so it. I don't want to break into this, but I did experiments on the air using millions of minds. I did this quite some time ago, and it did seem to have a tremendous effect on weather systems. I'm just not going to go into the whole story right now, but we did these experiments, and I realized the power of consciousness. It hit me like a brick. Not quick enough because I did about 10 or 11 experiments before it hit me, but it did hit me. And then I started looking at what Princeton is doing.
+
+[01:02:48] William A. Tiller:  
+Yes.
+
+[01:02:49] Art Bell:  
+And now comes you, Professor, with more really serious, hard evidence.
 
 [01:02:54] William A. Tiller:  
 Right, and I should add one thing to the tail end of the statistical experiments with the biological systems, and we found that the statistical probability, the p-value, was better than 0.001, which means that there was less than one part in a thousand chance that it occurred as a random phenomenon. So it was- These are very robust experimental results. And the if you ask yourself, well, what does this tell us? Of course, the first thing it tells us is that the unstated assumption of conventional establishment science
@@ -1580,7 +1592,13 @@ In space-time, yes, it would appear that way. And so you have point A and point 
 But without any modern equipment capable of measuring, in actually how this is happening, or measuring it happening, would be another way to put it.
 
 [01:37:07] William A. Tiller:  
-Too early in the process because there is another complication. I keep pulling them on you, but the other complication is that the mathematics that indicates something about this coarse physical vacuum suggests that everything there goes faster than light. Okay, and now you've got a problem. Relativity theory says that you can't interact across the light barrier.
+Too early in the process because there is another complication. I keep pulling them on you, but the other complication is that the mathematics that indicates something about this coarse physical vacuum suggests that everything there goes faster than light. Okay?
+
+[01:37:31] Art Bell:  
+Yes.
+
+[01:37:31] William A. Tiller:  
+And now you've got a problem. Relativity theory says that you can't interact across the light barrier.
 
 [01:37:39] Art Bell:  
 That's correct.
@@ -2542,7 +2560,13 @@ Okay. No form of quantum mechanics, as it is presently framed mathematically, ca
 And you do understand, Professor, why people see the parallel on the surface?
 
 [02:32:32] William A. Tiller:  
-Oh, sure. Oh, sure. I mean, because in it turns out that the things that they're applying quantum mechanics to is that once you accept wave particle duality, you can solve all the mathematics in space-time. But I'm saying the nonlocal forces, the information entanglement, those kinds of things-they're really tapping into this other level, this duplex space level. So I'm saying that the mathematics of quantum mechanics at this point in time are they're convenient,
+Oh, sure. Oh, sure. I mean, because in it turns out that the things that they're applying quantum mechanics to is that once you accept wave particle duality,
+
+[02:32:45] Art Bell:  
+Uh-huh.
+
+[02:32:46] William A. Tiller:  
+you can solve all the mathematics in space-time. But I'm saying the nonlocal forces, the information entanglement, those kinds of things-they're really tapping into this other level, this duplex space level. So I'm saying that the mathematics of quantum mechanics at this point in time are they're convenient,
 
 [02:33:10] Art Bell:  
 Right?

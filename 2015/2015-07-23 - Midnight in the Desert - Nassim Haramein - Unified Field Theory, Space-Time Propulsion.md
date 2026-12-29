@@ -414,7 +414,13 @@ Well, it's true,
 And we don't experience huge impact from that. Other than the sun becomes very active and throws out sun flares, and if we were hit by one of those sun flares like directly, could be catastrophic for the Earth.
 
 [00:57:31] Art Bell:  
-Well, here's the thing. Let me just interject. We do have the magnetic field, which is exactly what protects us from those sun flares, right? So if it gets really, really weak before it decides to do its flip thing, and there's a big sun flare, it'll cook. It'll cook us alive, literally.
+Well, here's the thing. Let me just interject. We do have the magnetic field, which is exactly what protects us from those sun flares, right?
+
+[00:57:41] Nassim Haramein:  
+That's correct.
+
+[00:57:41] Art Bell:  
+So if it gets really, really weak before it decides to do its flip thing, and there's a big sun flare, it'll cook. It'll cook us alive, literally.
 
 [00:57:53] Nassim Haramein:  
 Yeah, it could be a big problem. For instance, if it got really weak, even without a big sun flare, just from galactic cosmic rays and radiation from the sun and all this, it could be a big problem.
@@ -543,7 +549,19 @@ They mentioned very clearly in the abstract of the paper that most likely what t
 Okay, please repeat. NASA said?
 
 [01:10:21] Nassim Haramein:  
-That basically what happens is that the density gradient, the change in density from the front of the cone to the back of the cone of this little drive is creating a flow in the structure of space-time in the fluctuations of the vacuum at the quantum level around it. You can think of it as like a fluid.
+That basically what happens is that the density gradient, the change in density from the front of the cone to the back of the cone of
+
+[01:10:32] Art Bell:  
+Yes.
+
+[01:10:32] Nassim Haramein:  
+This little drive
+
+[01:10:33] Art Bell:  
+Yes.
+
+[01:10:34] Nassim Haramein:  
+Is creating a flow in the structure of space-time in the fluctuations of the vacuum at the quantum level around it. You can think of it as like a fluid.
 
 [01:10:47] Art Bell:  
 Well, there's no minor matter at all. In fact, if you were in space, you would just check me if I'm wrong here. But if what you say is true, you would continually accelerate, right?
@@ -585,7 +603,13 @@ Imminent is a really good word, and that really-I mean, you're right. It's the o
 Oh, absolutely. Because space time is everywhere, and so basically, what you're doing is you're warping the fabric of space time. You're you know you're kind of creating a funnel, just like maybe a little bit a propeller on a motor of a of an airplane or in a boat motor is creating a depression even either in the air or in the water to create a force moving in a certain direction. You're basically doing that with the fabric of space time wherever you are in the universe.
 
 [01:16:04] Art Bell:  
-Okay, well you heard me earlier, Nassim, mention what they're calling Earth 2.0, Kepler-452b. It is 1,400 light years from Earth. Now, to even in your wildest imagination, to think about getting to Earth 2.0, you would have to travel many times the speed of light to ever even imagine getting there, in a single lifetime. Is what you're suggesting with modulation of gravity something that would begin you on a trip that would get you there in some reasonable amount of time?
+Okay, well you heard me earlier, Nassim, mention what they're calling Earth 2.0, Kepler-452b. It is 1,400 light years from Earth. Now, to even in your wildest imagination, to think about getting to Earth 2.0, you would have to travel many times the speed of light to ever even imagine getting there, in a single lifetime.
+
+[01:16:39] Nassim Haramein:  
+Right.
+
+[01:16:39] Art Bell:  
+Is what you're suggesting with modulation of gravity something that would begin you on a trip that would get you there in some reasonable amount of time?
 
 [01:16:51] Nassim Haramein:  
 Yeah, you know this brings us back to the beginning of our conversation about wormholes because if you're able to warp space-time and this is what some of the fellows at NASA are working on, if you're able to warp space-time into a wormhole, then all of a sudden you could transfer the information across the universe extremely, almost instantaneously, as we were discussing,
@@ -854,7 +878,13 @@ Food?
 Well, take seeds. Okay, I don't know. All right, thank you, thank you very much for the call. Yes, of course we would have to sustain ourselves, but if we could travel at the kind of speeds that Nassim is talking about, then it wouldn't be a problem. We could run back and get seeds or whatever.
 
 [01:43:47] Nassim Haramein:  
-That's right, and we may not have to go that far. Meaning, we could, for instance, terraform Mars very rapidly. I mean, there's many efforts right now, millions and millions of dollars being poured into trying to set up a little colony on Mars, and by very large organizations, private organizations, and you know. And they're planning on doing this with rockets, which is not really feasible. It would take thousands of rocket trips to put on Mars even a small community. But if you are able to control gravity or you have gravity control, I mean, you could do trips within a few minutes to Mars, and you could easily. When you have this type of technology, when you have this type of power of control, you can do all sorts of things that makes absolutely no sense with anything less. For instance, you can transport large amount of water. You can transport all kinds of materials. You can even capture materials that are floating around, like for instance in the asteroid belt, and bring them to where you need them, and so on.
+That's right, and we may not have to go that far. Meaning, we could, for instance, terraform Mars very rapidly. I mean, there's many efforts right now, millions and millions of dollars being poured into trying to set up a little colony on Mars,
+
+[01:44:09] Art Bell:  
+Right.
+
+[01:44:10] Nassim Haramein:  
+And by very large organizations, private organizations, and you know. And they're planning on doing this with rockets, which is not really feasible. It would take thousands of rocket trips to put on Mars even a small community. But if you are able to control gravity or you have gravity control, I mean, you could do trips within a few minutes to Mars, and you could easily. When you have this type of technology, when you have this type of power of control, you can do all sorts of things that makes absolutely no sense with anything less. For instance, you can transport large amount of water. You can transport all kinds of materials. You can even capture materials that are floating around, like for instance in the asteroid belt, and bring them to where you need them, and so on.
 
 [01:45:09] Art Bell:  
 Yeah, and you can go back and get your rocket keys you left on Earth if you. Let's go to the phone lines. There's so many people. You're on the air with Nassim. Hi.

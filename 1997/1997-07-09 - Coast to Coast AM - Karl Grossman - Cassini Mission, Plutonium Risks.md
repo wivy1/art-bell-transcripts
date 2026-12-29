@@ -2417,13 +2417,13 @@ Well, I mean that is what it amounts to, isn't it? All right. Well, listen. I re
 Mr. Bell. Keep in mind, if you have your email filed on computer, try to find that.
 
 [02:23:07] Art Bell:  
-All right. I'll see what I can do. Otherwise, send it again. Thanks for the call and call us again. Have a good
+All right. I'll see what I can do. Otherwise, send it again. Thanks for the call and call us again.
 
 [02:23:12] Caller 20:  
-Evening, Mr. Bell.
+Have a good evening, Mr. Bell.
 
-[02:23:13] Art Bell:  
-Yeah. You too. Only here, only with unscreened calls. You think you would have heard that on anybody else's program? No way, Jose.
+[02:23:12] Art Bell:  
+All right? Yeah. You too. Ciao. Only here, only with unscreened calls. You think you would have heard that on anybody else's program? No way, Jose.
 
 [02:25:28] Art Bell:  
 Reading from the Associated Press again. Stayton woman says she found a double crop circle in a wheat field near Highway 22. Marianne Koch says the formation is about 50 to 60 feet across and is located in a field about 100 yards northeast of the Silver Creek Falls exit. Koch admits she's fascinated by crop circles, so she contacted the media in order to document this one. The first recorded case is from England in 1973, but public interest waned in the early 1990s when two British men confessed to having made the first formation. The circles, of course, are typically found in wheat or barley fields. Guess who I've got on the phone? I've got Marianne Koch on the phone, the one who found this particular circle. Coming up in a moment. Well, all right. Here is Marianne Koch. Marianne, are you there?
@@ -2615,7 +2615,7 @@ Yes, we are.
 Well, look, I sincerely appreciate the information and any follow-ups. Do you have my address?
 
 [02:35:20] Caller 21 (Marianne Koch):  
-I have your fax address, but I don't know.
+I have your fax address, but I don't know if you have-
 
 [02:35:24] Art Bell:  
 No, no, no, no. You need my mailing address. You're going to send.

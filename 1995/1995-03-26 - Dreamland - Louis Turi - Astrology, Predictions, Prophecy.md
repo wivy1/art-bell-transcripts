@@ -1532,6 +1532,9 @@ East of the Rockies.
 [01:23:44] Art Bell:  
 Where?
 
+[01:23:46] Louis Turi:  
+What city?
+
 [01:23:46] Caller 22:  
 Readingville, Pennsylvania.
 

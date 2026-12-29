@@ -1568,7 +1568,13 @@ As of late, it wouldn't surprise me.
 Ship, then they got off the ship and walked up to you, and they had a high vibration, but the implants in you would freak you out. You'd be terrorized because of what you don't know is there. They know that, so they want to help people get prepared to be able to accept an invitation to go aboard if it's offered. You think you might just get right on, but you'd be surprised.
 
 [02:00:34] Art Bell:  
-All right. Very quickly to the phone. You're on the air with Scott. Hello. Going once. Hello. Yes. Hi.
+All right. Very quickly to the phone. You're on the air with Scott. Hello. Going once.
+
+[02:00:42] Caller 5:  
+Hello?
+
+[02:00:42] Art Bell:  
+Yes. Hi.
 
 [02:00:43] Caller 5:  
 Hello.

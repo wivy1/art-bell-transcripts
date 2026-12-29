@@ -217,7 +217,13 @@ Yeah, yeah, we'll be in fair communication.
 All right, now further on, photos 15, 16 will give people some idea of the interior of what ultimately is going to go up there and turn into. And we should talk about this a little bit. I don't know what it's going to turn into. Is it going to turn into? I suppose at first, Bigelow astronauts will be occupying this immense amount of space, and it's a lot of space. In fact, as you go down the photographs, 18, 19, 20, take a look. 21. The outside of these modules. These will be. These are pressurized modules that Bob has built and will be building mockups of them here, and they're big. They're going to be big enough to ultimately be a hotel in space, aren't they, Bob?
 
 [00:29:53] Robert Bigelow:  
-Well, let me back up just a little bit and give some credit here to NASA, and then we'll go on forward to the use and these structures and like that. We acquired. I actually was introduced to this expandable technology through started off being a magazine article, and I was astounded to learn that NASA had created this kind of technology. And of course, with the by the infinite wisdom of Congress, their program was cut. This is part of the politics problem we're talking about, right?
+Well, let me back up just a little bit and give some credit here to NASA, and then we'll go on forward to the use and these structures and like that.
+
+[00:30:05] Art Bell:  
+Sure.
+
+[00:30:05] Robert Bigelow:  
+We acquired. I actually was introduced to this expandable technology through started off being a magazine article, and I was astounded to learn that NASA had created this kind of technology. And of course, with the by the infinite wisdom of Congress, their program was cut. This is part of the politics problem we're talking about, right?
 
 [00:30:29] Art Bell:  
 Yeah, yeah.
@@ -577,7 +583,13 @@ All right.
 Absolutely.
 
 [01:03:49] Art Bell:  
-In addition to that, aside from a possible little gray face or something like that, the STS cameras have, on occasion, caught things that are very, very curious. I mean, things that just almost can't be. They've caught objects apparently shooting at other objects. They've caught all kinds of things, Bob. And you're going to have cameras focused in the same area. So if you catch something like that, you'll make that available, won't you?
+In addition to that, aside from a possible little gray face or something like that, the STS cameras have, on occasion, caught things that are very, very curious. I mean, things that just almost can't be. They've caught objects apparently shooting at other objects. They've caught all kinds of things, Bob.
+
+[01:04:09] Robert Bigelow:  
+Correct.
+
+[01:04:10] Art Bell:  
+And you're going to have cameras focused in the same area. So if you catch something like that, you'll make that available, won't you?
 
 [01:04:16] Robert Bigelow:  
 Absolutely, absolutely. If we see something crossing in a certain direction and makes a right angle turn, that is anomalous.

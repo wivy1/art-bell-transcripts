@@ -400,7 +400,7 @@ But it would be an interesting scenario to see the Dome of the Rock removed by H
 Well, I'm not sure I'd like to see that happen, but it would be interesting. Thanks for the call. Next up, let's go east of the Rockies. Your turn on Coast to Coast. Hi there.
 
 [00:44:09] Caller 6 (Michael):  
-Hey. Hey, good.
+Hey, how you doing?
 
 [00:44:09] George Noory:  
 Good. Where are you calling from?

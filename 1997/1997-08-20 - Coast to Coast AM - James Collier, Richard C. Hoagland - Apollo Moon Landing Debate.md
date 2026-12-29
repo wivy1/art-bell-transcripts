@@ -1347,10 +1347,10 @@ And it costs 23 bucks.
 Includes the shipping,
 
 [01:29:10] Art Bell:  
-And when you're done viewing this, you'll know we never went to the moon. Right.
+And when you're done viewing this, you'll know we never went to the moon.
 
-[01:29:13] James Collier:  
-It's a 90-minute tape, and nobody has ever seen it, including hard-boiled newsmen I've shown it to, who ever again believed that we went to the moon.
+[01:29:12] James Collier:  
+Right. It's a 90-minute tape, and nobody has ever seen it, including hard-boiled newsmen I've shown it to, who ever again believed that we went to the moon.
 
 [01:29:22] Art Bell:  
 All right, hold on. Now, to be fair, Richard,
@@ -2069,7 +2069,13 @@ No, no, just because he found something doesn't mean he did accurate measurement
 Maybe the military did the measurements.
 
 [02:16:08] Richard C. Hoagland:  
-They put it up on the Explorer 1 end. There were two. James, there were all kinds of spacecraft that we sent on sizzling lunar trajectories between 1958, when Explorer 1 went up, and 1968, when the first Apollo 8 went around the moon. Those spacecraft carried all kinds of measurement instruments to actually measure the belts, not theoretical profiles, but actual measurements at different times, different you know solar flare activity, et cetera. The fact that the radiation is high does not mean it was lethal. Now, here's the question I have for you. Okay. What is the ratio of cancer in the human population in the United States as a whole per 100,000?
+They put it up on the Explorer 1 end. There were two. James, there were all kinds of spacecraft that we sent on sizzling lunar trajectories between 1958, when Explorer 1 went up, and 1968, when the first Apollo 8 went around the moon. Those spacecraft carried all kinds of measurement instruments to actually measure the belts, not theoretical profiles, but actual measurements at different times, different you know solar flare activity, et cetera. The fact that the radiation is high does not mean it was lethal. Now, here's the question I have for you.
+
+[02:16:44] James Collier:  
+Okay.
+
+[02:16:45] Richard C. Hoagland:  
+What is the ratio of cancer in the human population in the United States as a whole per 100,000?
 
 [02:16:53] James Collier:  
 I don't know.

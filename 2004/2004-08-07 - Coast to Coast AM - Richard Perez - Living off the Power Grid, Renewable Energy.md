@@ -184,13 +184,25 @@ Yes, I do.
 Okay, well that's an extremely interesting question, and I asked a guest, I think it was last week, about whether we are. He pointed out that we certainly overestimated the Soviet Union in terms of what they could do and the likelihood of an attack through the Fulda Gap and all the rest of it, right? And he said, yes, we vastly overestimated their capability, though we all do know they had the nuclear-tipped multiple reentry type capability. Nevertheless, we did overestimate their capability, and we may be doing that with Al Qaeda. Now, will another something or another occur? I don't know. I really don't know. Are we overestimating their capability? I don't know. But they did do what they did, so you have to assume that they would try something of that magnitude or greater again. And to not assume that would be to not prepare for it. And to not prepare for that would be criminal. So, I think what the government is doing right now is okay. East of the Rockies, you're on the air.
 
 [00:20:00] Caller 3:  
-Art Bell, what an honor to speak to you again. Good to have you. The other night, George Noory had on Jayna Davis.
+Art Bell, what an honor to speak to you again.
+
+[00:20:02] Art Bell:  
+Good to have you.
+
+[00:20:02] Caller 3:  
+Hey, the other night, George Noory had on Jayna Davis.
 
 [00:20:06] Art Bell:  
 Yeah.
 
 [00:20:07] Caller 3:  
-And she was following about the 9/11 and all that. Well, she was speaking about that Muhammad Hussein, and I heard on the news yesterday where the FBI has arrested him.
+And she was following about the 9/11 and all that. Well, she was speaking about that Muhammad Hussein.
+
+[00:20:16] Art Bell:  
+Yeah.
+
+[00:20:16] Caller 3:  
+And I heard on the news yesterday where the FBI has arrested him.
 
 [00:20:21] Art Bell:  
 Really?
@@ -915,7 +927,13 @@ Yes, large storage cell batteries. I can store about 65 kilowatt hours of energy
 That's excellent.
 
 [00:55:22] Richard Perez:  
-Right, and when you know, second third day of no sun and no wind, we start conserving, and then we start. You know, oh no, it's not time to vacuum the house. Oh no, it's not time to do the wash. It can wait till later, and you know, eventually, if the sun doesn't come out, we'll light up that gas generator. We'll burn it for two or three hours, and then everything goes on.
+Right, and when you know, second third day of no sun and no wind, we start conserving,
+
+[00:55:29] Art Bell:  
+Sure.
+
+[00:55:29] Richard Perez:  
+and then we start. You know, oh no, it's not time to vacuum the house. Oh no, it's not time to do the wash. It can wait till later, and you know, eventually, if the sun doesn't come out, we'll light up that gas generator. We'll burn it for two or three hours, and then everything goes on.
 
 [00:55:47] Art Bell:  
 All right. Let me further ask: Do you take the output of the battery bank that you have, and then convert it into 110 volts or 240 or something like that? Do you have inverters? In other words,
@@ -1185,7 +1203,13 @@ Yes, indeed.
 Yes, this stuff is as efficient as the compact fluorescent is to the incandescent. The LED is that much more efficient than the compact fluorescent.
 
 [01:15:42] Art Bell:  
-Yes, they're beginning to make these folks now in 110-volt fixtures, these LED arrays, and man, they're incredible. I mean, I've got a few of them around here, and they use how much power for the equivalent of whatever?
+Yes, they're beginning to make these folks now in 110-volt fixtures,
+
+[01:15:47] Richard Perez:  
+Right.
+
+[01:15:48] Art Bell:  
+these LED arrays, and man, they're incredible. I mean, I've got a few of them around here, and they use how much power for the equivalent of whatever?
 
 [01:15:59] Richard Perez:  
 Well, for a say a 40-watt reading lamp on your desk, you'd use a watt and a half.
@@ -1398,7 +1422,13 @@ Right.
 This is why we have regulators on the PVs to keep from overcharging the batteries.
 
 [01:29:56] Art Bell:  
-So you mean then that the grid needs your electricity? That's what you meant.
+So you mean then that the grid needs your electricity?
+
+[01:29:59] Richard Perez:  
+Yes.
+
+[01:30:00] Art Bell:  
+That's what you meant.
 
 [01:30:01] Richard Perez:  
 It needs your surplus generation.
@@ -2592,10 +2622,16 @@ Is that right, Richard?
 I run mine down to about 35 degrees. I've been running our refrigerator that way for I'll see almost 11 years now, no problems.
 
 [02:50:20] Art Bell:  
-Okay, well, you know, I guess everybody wants to, you know, separate the bull from the real McCoy, and Home Hardware Magazine does that.
+Okay, well, you know, I guess everybody wants to, you know, separate the bull from the real McCoy, and Home Power Magazine does that.
 
 [02:50:33] Richard Perez:  
-Yes, I mean, our entire crew lives with the products that we write up, and you know, we have a half the crew off the grid. The rest of them are utility intertied. You know, when we write something up, it's no bull. We're talking about personal experience here.
+Yes, I mean, our entire crew lives with the products that we write up, and you know, we have a half the crew off the grid.
+
+[02:50:42] Art Bell:  
+Good point.
+
+[02:50:43] Richard Perez:  
+The rest of them are utility intertied. You know, when we write something up, it's no bull. We're talking about personal experience here.
 
 [02:50:52] Art Bell:  
 That's certainly worthwhile. So you all live what you write. You live it.

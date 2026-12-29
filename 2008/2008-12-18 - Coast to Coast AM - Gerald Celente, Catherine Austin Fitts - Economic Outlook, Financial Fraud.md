@@ -1047,7 +1047,13 @@ The other thing is I don't see. I certainly don't see violent revolution happeni
 No, you're right, Catherine. Here's Richard in Las Vegas. You're on the air with Catherine. Good morning.
 
 [02:08:36] Caller 2 (Richard):  
-Ah, good morning. Good morning, Art. God bless you and your family in this upcoming New Year. I wish you both, all of you, the best. Same for you, Catherine. And I appreciate you taking my call, Art. You're making my night not so spiffy. I have a couple of points, and then just a couple of quick questions.
+Ah, good morning. Good morning, Art. God bless you and your family in this upcoming New Year.
+
+[02:08:43] Art Bell:  
+Thank you.
+
+[02:08:43] Caller 2 (Richard):  
+I wish you both, all of you, the best. Same for you, Catherine. And I appreciate you taking my call, Art. You're making my night not so spiffy. I have a couple of points, and then just a couple of quick questions.
 
 [02:09:00] Art Bell:  
 Go ahead.
@@ -1082,10 +1088,10 @@ That's right.
 Right, and it's kind of scary because it means that any old employee can take the toxic assets and mark them, basically mark them down and sell them quickly, which could mark to market the whole market. So it's you kind of shake your head and say, "What's that about?"
 
 [02:12:24] Art Bell:  
-All right, Jason in Lansing, Michigan, you're up with Catherine Austin Fitts.
+All right, Jason in Lansing, Michigan, you're up with Catherine Austin Fitts. Hi.
 
 [02:12:30] Caller 3 (Jason):  
-Hi. Hi. Let me wish you guys both a happy and safe holiday, first of all.
+Hi. Let me wish you guys both a happy and safe holiday, first of all.
 
 [02:12:33] Art Bell:  
 Thank you.

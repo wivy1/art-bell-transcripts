@@ -3584,7 +3584,13 @@ Oh yes, [unclear: I] was shot down. Actually, yes.
 Did you hear more about that?
 
 [02:16:52] Art Bell:  
-No. No, no,
+Um, no.
+
+[02:16:54] Caller 46:  
+No?
+
+[02:16:54] Art Bell:  
+No.
 
 [02:16:54] Caller 46:  
 Okay, I haven't either. I just-

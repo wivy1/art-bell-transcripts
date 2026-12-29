@@ -1387,7 +1387,19 @@ But we all have stem cells within us that are waiting there to replace cells as 
 And so, the promise of stem cell research is
 
 [01:54:21] Ronald Klatz:  
-Is regeneration and rejuvenation of every system in our bodies. Stem cells are being used clinically right now to reverse sickle cell disease. Are being used experimentally in cystic fibrosis, experimentally in Alzheimer's disease, in stroke, and in heart attack. And it's working. It's working to one extent or another in almost, not almost, in all these disease conditions.
+Is regeneration and rejuvenation of every system in our bodies.
+
+[01:54:26] Art Bell:  
+Wow.
+
+[01:54:26] Ronald Klatz:  
+Stem cells are being used clinically right now to reverse sickle cell disease.
+
+[01:54:33] Art Bell:  
+Right.
+
+[01:54:33] Ronald Klatz:  
+Are being used experimentally in cystic fibrosis, experimentally in Alzheimer's disease, in stroke, and in heart attack. And it's working. It's working to one extent or another in almost, not almost, in all these disease conditions.
 
 [01:54:48] Art Bell:  
 So then, where might this lead?
@@ -2002,7 +2014,19 @@ And the reason why I don't is because if that were the case, then people who cam
 And so if immortality came to be, that would still be God's will. I mean, you'd still look at it that way.
 
 [02:24:49] Ronald Klatz:  
-You know, you know, God has given us the intellectual horsepower and the technology to discover our universe and both the exterior universe, or the stars and the planets, and the interior universe, the micro world of the cells and DNA and quarks and microatomic particles. Now, why would God give us this ability to understand the actual underpinnings of His mechanism if He didn't want us to discover it?
+You know, you know, God has given us the intellectual horsepower and the technology to discover our universe and both the exterior universe, or the stars and the planets, and the interior universe, the micro world of the cells and DNA
+
+[02:25:07] Art Bell:  
+That's right.
+
+[02:25:07] Ronald Klatz:  
+and quarks and microatomic particles.
+
+[02:25:10] Art Bell:  
+That's true.
+
+[02:25:11] Ronald Klatz:  
+Now, why would God give us this ability to understand the actual underpinnings of His mechanism if He didn't want us to discover it?
 
 [02:25:21] Art Bell:  
 That's a good point. Wildcard line, you're on the air with Dr. Ronald Klatz. Hello.

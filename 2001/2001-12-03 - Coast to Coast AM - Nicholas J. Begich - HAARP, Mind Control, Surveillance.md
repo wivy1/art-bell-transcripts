@@ -170,7 +170,7 @@ This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 Ah, it is. Well, I'm watching the sun very carefully as always. I've done that all my life, and our sun is really going berserk. In fact, if you're a ham radio operator as I am, you might have experienced openings now to Europe on 50 megahertz, six meters, which is astounding, not unheard of, but absolutely astounding. And I say that as I comment on the general world situation: wars, rumors of wars, terrorism. It's all happening. The financial markets are skewed. Everything is cattywampus. Environmentally, it's a disaster out there. And to a large degree, I blame a lot of human behavior and misbehavior on activity on the sun, and the way the Earth affects the rather the way the sun affects the Earth's magnetic field, and hence all of us. I've just been following this for years. Things are clearly quickening. No question about that. That process very well underway. Oh, Wildcard line, you're on the air. Good morning,
 
 [00:21:21] Caller 5:  
-Brother Bell, how's the day?
+Brother Bell, how fares the day?
 
 [00:21:22] Art Bell:  
 Yes, yes, sir. Just fine, sir.
@@ -464,7 +464,7 @@ Listen to the show.
 Yes, sir. Yes.
 
 [00:34:26] Caller 10:  
-I just keep reread, dial, read, dial.
+I just keep re- re- redial, redial, redial.
 
 [00:34:28] Art Bell:  
 Yes, sir. Where are you located?
@@ -766,10 +766,10 @@ Well, this is interesting because you know all the time that you know that we an
 I saw it.
 
 [00:58:30] Nicholas J. Begich:  
-And you know, one of the things that they indicated very clearly is where this technology is based in the fact that the full power contracts that are being negotiated now, even in the last few weeks, with ARCO Power Technologies Inc., which was later bought out by E-Systems and then Raytheon Corporation, has actually begun the negotiating process for full power.
+And you know, one of the things that they indicated very clearly is where this technology is based in the fact that the full power contracts that are being negotiated now, even in the last few weeks, with ARCO Power Technologies Inc., which was later bought out by E-Systems and then Raytheon Corporation, has actually begun the negotiating process for full power, which is-
 
 [00:58:52] Art Bell:  
-Full power figures.
+For full power. It figures.
 
 [00:58:54] Nicholas J. Begich:  
 Right. Which is the 1 billion watts of effective radiated power desired at the very beginning of this program.
@@ -1559,13 +1559,13 @@ And Doctor, if you take a project like HAARP or any of the others that we've bee
 Not enough. I mean, in the case of HAARP, for instance, in all these years that we've complained about it, and other political bodies now have complained about it, you know, they've never put sort of the biological team on the project, people with the requisite background in the right fields of science that they have available to them that publish for them on the project sort of look at the effects, what they've defaulted to is whatever safety standards and rationale that they can lead to, and then occasionally they exceed the limits of their permits and their rationale, and blame it on whatever contractor error or whatever, which they've done in the past. The fact is now they're getting special permissions under the emergency you know powers that go into effect with many of the pieces of legislation. Bear in mind now they're accelerating the funding of this project. The missile defense is going forward at about $80 billion is what's anticipated to be spent over the next few years. You know a lot of money is being pledged into these projects that before were being incrementally dropped in on us. Now they're coming in mass, and it's going to change the complexion of warfare and have a dramatic effect on democracies in the way in which they operate.
 
 [02:22:37] Art Bell:  
-All right, east of the Rockies, you're on the air with Dr. Nick Begich in Alaska.
+All right, east of the Rockies, you're on the air with Dr. Nick Begich in Alaska. Hello.
 
 [02:22:42] Caller 20 (Boyden):  
 Hello.
 
-[02:22:42] Art Bell:  
-Hello. Yes, sir.
+[02:22:43] Art Bell:  
+Yes, sir.
 
 [02:22:44] Caller 20 (Boyden):  
 Yes, Boyden from Independence, Missouri. How you doing, Nick?

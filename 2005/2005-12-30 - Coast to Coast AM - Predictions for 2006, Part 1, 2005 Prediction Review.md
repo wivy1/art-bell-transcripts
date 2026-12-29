@@ -811,7 +811,13 @@ Yes, sir.
 And my prediction is basically earthquake for California, 8.0 or greater, sometime late spring, early summer.
 
 [00:46:14] Art Bell:  
-Boy, that's about when they seem to happen. April is a bad month for earthquakes, and it's for California.
+Boy, that's about when they seem to happen. April is a bad month for earthquakes,
+
+[00:46:21] Caller 16 (Andy):  
+Yeah.
+
+[00:46:21] Art Bell:  
+and it's for California.
 
 [00:46:23] Caller 16 (Andy):  
 Right.
@@ -1741,7 +1747,13 @@ Well, what number was it?
 Number 100.
 
 [01:20:22] Art Bell:  
-Number 100. I can review that right away. Number 100. Hold it. Was racial wars Canada and America?
+Number 100. I can review that right away. Number 100. Hold it. Was racial wars.
+
+[01:20:30] Caller 33 (Keith):  
+Yes.
+
+[01:20:30] Art Bell:  
+Canada and America?
 
 [01:20:32] Caller 33 (Keith):  
 No, not Canada and America. No, I just said race wars. I said there'll be wars, and you know, you look at what happened-the Paris riots. That was you know ten times the size of Rodney King. There were two in Australia.
@@ -2854,7 +2866,13 @@ Well, I've been trying to tell the callers that, but they feel they-they have th
 Well, you can recognize a Canadian because when we bump into a piece of furniture, we usually end up apologizing to it. It was that polite. In any event, I really enjoyed this program for years, and I've never felt compelled to call or had anything to contribute.
 
 [02:03:28] Art Bell:  
-I'm going to remember that forever. Okay, you have a prediction, right?
+I'm going to remember that forever.
+
+[02:03:30] Caller 53 (Richard):  
+Thank you.
+
+[02:03:32] Art Bell:  
+Okay, you have a prediction, right?
 
 [02:03:34] Caller 53 (Richard):  
 Yes. Well, if I would, if you wouldn't mind me just giving a little bit of background, I am a sensitive, and I usually am able to predict anecdotal things, but I've never had what some of your actual guests have had is a map drawn for me in a dream or a vision. And at one time, about three weeks ago, I think I saw a map of China, and I'm not even familiar with the geography of Asia because it was neglected in my education. We knew Europe and North America, but it's all kind of vague for me.
@@ -3112,7 +3130,13 @@ Fort Lauderdale.
 Fort Lauderdale. Okay.
 
 [02:13:04] Caller 58 (Dan):  
-In the states that gave birth to Jim Morrison and ultimately caused his death, I believe. But I don't want this prediction to come true. I really, really don't. First of all, to preface this.
+In the states that gave birth to Jim Morrison and ultimately caused his death, I believe.
+
+[02:13:10] Art Bell:  
+Mm-hmm.
+
+[02:13:11] Caller 58 (Dan):  
+But I don't want this prediction to come true. I really, really don't. First of all, to preface this.
 
 [02:13:19] Art Bell:  
 Well, most people don't. I mean, we have yet to receive one positive prediction for the night. Most of them are, of course, in the negative category. But proceed.
@@ -3202,7 +3226,25 @@ The extreme left, who are basically socialists, but they're in the Democrat Part
 Uh huh.
 
 [02:16:22] Caller 59 (Bruce):  
-They have basically and will continue to alienate Americans. Americans don't want to be told constantly that they're bad people, that they stand for bad things, and they're going to split the party. The socialist wing will end up starting another form. They can call it whatever they want, but it'll be the socialist.
+They have basically and will continue to alienate Americans. Americans don't want to be told constantly that they're bad people,
+
+[02:16:32] Art Bell:  
+Mm.
+
+[02:16:32] Caller 59 (Bruce):  
+that they stand for bad things,
+
+[02:16:34] Art Bell:  
+Uh-huh.
+
+[02:16:35] Caller 59 (Bruce):  
+and they're going to split the party.
+
+[02:16:39] Art Bell:  
+Uh-huh.
+
+[02:16:39] Caller 59 (Bruce):  
+The socialist wing will end up starting another form. They can call it whatever they want, but it'll be the socialist.
 
 [02:16:47] Art Bell:  
 And why is it you don't want to see this happen? I mean, I sense you're not a Democrat.
@@ -3472,7 +3514,13 @@ Hello there.
 Hi.
 
 [02:25:58] Caller 65:  
-I got a prediction. I think Castro is going down. He's going to die this year, and the person that takes over the power is going to align himself with Mexico, and they're going to declare parts of the Southwest and Florida, their country.
+I got a prediction. I think Castro is going down. He's going to die this year,
+
+[02:26:04] Art Bell:  
+Mm-hmm.
+
+[02:26:04] Caller 65:  
+and the person that takes over the power is going to align himself with Mexico, and they're going to declare parts of the Southwest and Florida, their country.
 
 [02:26:20] Art Bell:  
 That would be very upsetting for us.

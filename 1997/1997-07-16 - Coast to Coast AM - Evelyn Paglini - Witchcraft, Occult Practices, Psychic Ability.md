@@ -230,7 +230,13 @@ Well, the color black can be used to remove a negativity. In other words, when y
 An image candle.
 
 [00:25:49] Evelyn Paglini:  
-Yes, an image candle is a wax figure in the shape of either a male or a female, and what it does is it presents or represents a subject, an individual that you are going to work on, be it yourself, another family member, a friend, a colleague, or even someone who has done you an so, depending on the color of the image candle, what you are doing is making a representation or an effigy. You are going to consecrate it in the individual's name, and then after saying a few words, it becomes that individual, and therefore, what you do to it is done to that person.
+Yes, an image candle is a wax figure in the shape of either a male or a female, and what it does is it presents or represents a subject, an individual that you are going to work on, be it yourself, another family member, a friend, a colleague, or even someone who has done you an injustice.
+
+[00:26:15] Art Bell:  
+Mm-hmm.
+
+[00:26:16] Evelyn Paglini:  
+And so, depending on the color of the image candle, what you are doing is making a representation or an effigy. You are going to consecrate it in the individual's name, and then after saying a few words, it becomes that individual, and therefore, what you do to it is done to that person.
 
 [00:26:40] Art Bell:  
 It's called imitative magic. A very simplistic, straight-out question: Is magic real?
@@ -2035,10 +2041,16 @@ Oh, very much so. In fact, if you abstain from sex, you can use the sexual drive
 In other words, that that unfulfilled need is a power in itself that can be directed.
 
 [02:58:57] Evelyn Paglini:  
-That is absolutely right on. You're getting it.
+That is absolutely right on. You're getting it. You're getting it.
 
-[02:59:02] Art Bell:  
-You're getting it. I'm afraid. Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello.
+[02:59:03] Art Bell:  
+Yeah, I'm afraid I might be, yeah.
+
+[02:59:04] Evelyn Paglini:  
+You're good.
+
+[02:59:05] Art Bell:  
+Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello.
 
 [02:59:08] Caller 19 (Dan):  
 Hello. This is Dan in Virginia.

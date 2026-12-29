@@ -326,7 +326,13 @@ Or was it something that was on somebody's foot and fell off? I know I discussed
 Well, you've had probably more experience with physical evidence than almost any other investigator, save perhaps Crop Circle Investigate. So of those items that you have removed from people, how many? What percentage of those? Only ten. But what percentage are anomalous today?
 
 [00:28:41] Roger Leir:  
-Well, the total number of the surgeries was 10 to date, and the number of objects was 11.
+Well, the total number of the surgeries was 10 to date.
+
+[00:28:45] Art Bell:  
+Yes.
+
+[00:28:45] Roger Leir:  
+And the number of objects was 11.
 
 [00:28:48] Art Bell:  
 11.
@@ -1721,19 +1727,31 @@ Right. Well, there's a large difference between human and humanoid. Richard, you
 Because if you actually look at the numbers and the biology people and their independent evolutionary statistics, even humanoid is impossible, unless it's related.
 
 [01:37:36] Michael Heiser:  
-Well, that would be like saying. I mean, to me, that's a logical jump. That would be like saying
+Well, that would be like saying. I mean, to me, that's a logical jump. That would be like saying because we-
 
 [01:37:40] Richard C. Hoagland:  
-Because that's where they are. You were saying where theologians are. That's where they are.
+That's where they are. You were saying where theologians are?
+
+[01:37:43] Michael Heiser:  
+Right.
+
+[01:37:43] Richard C. Hoagland:  
+That's where they are.
 
 [01:37:45] Michael Heiser:  
-Oh yeah,
+Oh yeah.
 
 [01:37:46] Richard C. Hoagland:  
-Looks humanoid.
+It looks humanoid.
 
 [01:37:46] Michael Heiser:  
-I would agree that it's part of a number of people make that connection.
+I would agree that-
+
+[01:37:47] Richard C. Hoagland:  
+It's part of the family.
+
+[01:37:47] Michael Heiser:  
+I would agree that a number of people make that connection.
 
 [01:37:51] Richard C. Hoagland:  
 Well, I'm talking fairly like George Gaylord Simpson, who was a huge big biologist back in the '50s and '60s at Harvard. He basically coined the phrase: "If you threw the dice again, you might get intelligence, but it wouldn't look anything like us." And that has been the canonical standard. Finding a human face on Mars means it's humanity somewhere involved, and that would be the theological no-no, a la Mister Bell.
@@ -2533,7 +2551,13 @@ So we've come light years. I really agree with Mike. We are not the culture that
 But you see, I don't. Yeah, but their basic conclusions were as true today as they were then. And I can't say that. When I refer to that, I refer to the fact that society couldn't handle it any better today than it could then. I don't see what's changed that's going to allow that. Nothing's changed.
 
 [02:24:45] Richard C. Hoagland:  
-Look, I have always argued from the moment I got into this and realized that these ruins on Mars could be real, might be real, possibly could be real, that the safest way to back down from the Brookings position to educate the middle of the bell curve was to start dealing with the most unthreatening aspect, which to me is ruins lying on another world, not guys landing on the White House lawn, but ruins, boys and girls, libraries, technology, wonders, medical advances. I mean, you talked to your friend last night, the good doctor, about anti-aging.
+Look, I have always argued from the moment I got into this and realized that these ruins on Mars could be real, might be real, possibly could be real, that the safest way to back down from the Brookings position.
+
+[02:25:00] Art Bell:  
+Yes.
+
+[02:25:00] Richard C. Hoagland:  
+To educate the middle of the bell curve was to start dealing with the most unthreatening aspect, which to me is ruins lying on another world, not guys landing on the White House lawn, but ruins, boys and girls, libraries, technology, wonders, medical advances. I mean, you talked to your friend last night, the good doctor, about anti-aging.
 
 [02:25:23] Art Bell:  
 Yep.

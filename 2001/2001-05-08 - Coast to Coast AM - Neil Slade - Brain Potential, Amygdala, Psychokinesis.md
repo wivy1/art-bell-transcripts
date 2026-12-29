@@ -65,7 +65,13 @@ Well, I'm telling you again, the Antichrist will dabble in things that will affe
 I don't know.
 
 [00:31:30] Art Bell:  
-Oh yeah, no, it's not. All right, thanks. It's not. Yeah, you bet. No, I don't think he's the Antichrist. Not President Bush. East of the Rockies, you're on the air. Hello. Hello.
+Oh yeah, no, it's not. It's-
+
+[00:31:32] Caller 1 (Jeremy):  
+All right, thanks.
+
+[00:31:32] Art Bell:  
+It's, it's not. Yeah, you bet. No, I don't think he's the Antichrist. Not President Bush. East of the Rockies, you're on the air. Hello. Hello.
 
 [00:31:45] Caller 2 (Teresa):  
 This Teresa.

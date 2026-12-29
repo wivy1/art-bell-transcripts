@@ -5180,7 +5180,13 @@ Oh absolutely. It was a teacher, and he was with an 18-year-old student, and it 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:25:47] Art Bell:  
-I don't know. There's a song that must have come out when I was overseas. It's just such a simple, silly, happy little love song that I like it. Isn't that nice? Leland Gregory will be right back. And yes, we will open the phone lines. I know you've been waiting a long time, so coming up. Well, all right. Once again, Leland Gregory, who's brought us a whole night's entertainment here. Leland, welcome back. Here's somebody with a kind of a question that I guess I can ask. It comes from ostensibly, anyway. It claims to come from the Indiana 911 Center. Brad, "Does your guest have a 911 call with a guy and a vibrator? If so, that call originated at this center. Very funny. If he doesn't have it, I can send it to him. Just advise on the air." Now, obviously, this is either one of the ones we skipped or you didn't include.
+I don't know. There's a song that must have come out when I was overseas. It's just such a simple, silly, happy little love song that I like it. Isn't that nice? Leland Gregory will be right back. And yes, we will open the phone lines. I know you've been waiting a long time, so coming up. Well, all right. Once again, Leland Gregory, who's brought us a whole night's entertainment here. Leland, welcome back. Here's somebody with a kind of a question that I guess I can ask. It comes from ostensibly, anyway. It claims to come from the Indiana 911 Center.
+
+[02:26:36] Leland Gregory:  
+Uh-huh.
+
+[02:26:36] Art Bell:  
+Brad, "Does your guest have a 911 call with a guy and a vibrator? If so, that call originated at this center. Very funny. If he doesn't have it, I can send it to him. Just advise on the air." Now, obviously, this is either one of the ones we skipped or you didn't include.
 
 [02:26:55] Leland Gregory:  
 Yeah, you're looking at track 22.

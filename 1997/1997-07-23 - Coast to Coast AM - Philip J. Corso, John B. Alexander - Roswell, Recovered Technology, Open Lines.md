@@ -344,22 +344,28 @@ I can't answer that.
 Okay. Where is that sergeant now? Do you know?
 
 [00:32:37] Philip J. Corso:  
-It's been 50 years, Art. I don't know.
+It's been 50 years, Art. I don't know. I wish I did know.
 
-[00:32:38] Art Bell:  
-I wish I did know. Because he was
+[00:32:40] Art Bell:  
+Okay.
 
 [00:32:40] Philip J. Corso:  
-A good boy, you know.
+Because he was a good boy, you know.
 
 [00:32:42] Art Bell:  
-Well, he may be a master sergeant.
+Well, he may be listening.
 
-[00:32:44] Philip J. Corso:  
+[00:32:43] Philip J. Corso:  
+He's a master sergeant.
+
+[00:32:44] Art Bell:  
 A master sergeant at that time.
 
-[00:32:46] Art Bell:  
-Yes. So he may or may not still be with us.
+[00:32:46] Philip J. Corso:  
+Yes.
+
+[00:32:47] Art Bell:  
+So he may or may not still be with us.
 
 [00:32:49] Philip J. Corso:  
 That, Art, I can't answer. I don't know.
@@ -2155,7 +2161,7 @@ In the sense that both involve amplification.
 Oh, you know, well, yeah, it is.
 
 [02:30:41] Caller 8:  
-Obviously, one involves solid state, and the other is a completely different form of technology. But what you know, what I'm really alluding to is the advance of technology over time, the progression of technology over time, and I think that that when Corso's book first came out, didn't somebody look at and actually interview some of the major companies that held patents or whose employees had actually patented?
+Obviously, one involves solid state, and the other is a completely different form of technology. But what you know, what I'm really alluding to is the advance of technology over time, the progression of technology over time, and I think that that when Corso's book first came out, didn't somebody look at and actually interview some of the major companies that held patents or whose employees had actually patented some of this technology?
 
 [02:31:07] Art Bell:  
 Did you not hear Colonel Corso say that they were encouraged to file patents on this technology that was developed with budget money that he supplied?

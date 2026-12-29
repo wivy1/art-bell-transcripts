@@ -443,7 +443,7 @@ Oh yeah.
 You did, huh? All right,
 
 [00:43:12] Caller 4 (Casey):  
-My dog.
+Scared my dog.
 
 [00:43:13] Art Bell:  
 Uh huh. Well, I've got something else I want. If there's anything that'll keep the people in Detroit inside, try and imagine this outside. Listen carefully now.
@@ -3213,10 +3213,13 @@ This is Dan from Fairbanks.
 Yes, Dan.
 
 [03:01:47] Caller 33 (Dan):  
-I was about eighteen, just graduated from high school, and this girl and I were playing with the Ouija board one night, and didn't think much of it. And I went home and woke up the next morning, and I had a big antique Chinese mirror that sat on my dresser. It was oh, probably 3 foot by 4 foot, probably weighed about 60 or 70 pounds. Mm-hmm.
+I was about eighteen, just graduated from high school, and this girl and I were playing with the Ouija board one night, and didn't think much of it. And I went home and woke up the next morning, and I had a big antique Chinese mirror that sat on my dresser. It was oh, probably 3 foot by 4 foot, probably weighed about 60 or 70 pounds.
 
-[03:02:13] Caller 33 (Dan):  
-I woke up. This mirror was sitting right at the foot of my bed on the floor, face down. I didn't think much of it, except that I had a bunch of model cars that I had collected and built, and bottles of cologne and stuff sitting on top of my dresser, and nothing had been disturbed. Which meant that for this mirror to get where it was, it would have had to been lifted up off of the dresser, over everything that was on the dresser, moved about two feet from the dresser, turned at a 90-degree angle, and laid face down on the floor. Well, and that next night we played with the Ouija board again. Went home, went to bed early in the morning, about 2 or 3 o'clock in the morning. I hear this big, loud crash. I wake up. The mirror is in the same position on the floor, in the same exact spot, with the mirror broken into 100 or so little pieces, and everything on the dresser was laying all over the floor.
+[03:02:14] Art Bell:  
+Mm-hmm.
+
+[03:02:16] Caller 33 (Dan):  
+Well, I woke up. This mirror was sitting right at the foot of my bed on the floor, face down. I didn't think much of it, except that I had a bunch of model cars that I had collected and built, and bottles of cologne and stuff sitting on top of my dresser, and nothing had been disturbed. Which meant that for this mirror to get where it was, it would have had to been lifted up off of the dresser, over everything that was on the dresser, moved about two feet from the dresser, turned at a 90-degree angle, and laid face down on the floor. Well, and that next night we played with the Ouija board again. Went home, went to bed early in the morning, about 2 or 3 o'clock in the morning. I hear this big, loud crash. I wake up. The mirror is in the same position on the floor, in the same exact spot, with the mirror broken into 100 or so little pieces, and everything on the dresser was laying all over the floor.
 
 [03:03:14] Caller 33 (Dan):  
 Needless to say, that was the last time I ever touched a Ouija board.

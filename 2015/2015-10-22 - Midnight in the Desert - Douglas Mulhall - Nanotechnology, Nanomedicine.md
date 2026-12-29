@@ -506,7 +506,13 @@ Exactly. Think Edward Teller.
 Yeah, sure. The whole atmosphere could have gone up in a chain reaction. They weren't sure.
 
 [00:58:43] Douglas Mulhall:  
-Yeah, and that you know, 10 years ago on this show, you and I talked about the article that was written by Bill Joy, called "Why the Future Doesn't Need Us." And at the time, it was the most published article in the history of humanity. It went like wildfire through the internet. And Bill basically said exactly that. He said there are some technologies we just shouldn't simply go there. But I think that Bill has come to the inevitable conclusion that we're going to go there anyways. So Bill Joy's article still stands out there as an iconic example of where we're going. And in the ensuing 10 years, I have yet to see a better piece than what he wrote. All of the, you know, everyone, Kurzweil, Rothblatt, everyone who very, very smart people. I haven't seen an evolution beyond that would in any way contradict what Joy said in that article.
+Yeah.
+
+[00:58:43] Art Bell:  
+They pushed it.
+
+[00:58:43] Douglas Mulhall:  
+And that, you know, 10 years ago on this show, you and I talked about the article that was written by Bill Joy, called "Why the Future Doesn't Need Us." And at the time, it was the most published article in the history of humanity. It went like wildfire through the internet. And Bill basically said exactly that. He said there are some technologies we just shouldn't simply go there. But I think that Bill has come to the inevitable conclusion that we're going to go there anyways. So Bill Joy's article still stands out there as an iconic example of where we're going. And in the ensuing 10 years, I have yet to see a better piece than what he wrote. All of the, you know, everyone, Kurzweil, Rothblatt, everyone who very, very smart people. I haven't seen an evolution beyond that would in any way contradict what Joy said in that article.
 
 [00:59:56] Art Bell:  
 They're saying that what they're doing are going to do at CERN. By the way, it's going to the highest power it's ever gone, and this experiment is, I believe, expected perhaps within the week. And this experiment may cause, they said, some magnetic waves from here to leak into another dimension.

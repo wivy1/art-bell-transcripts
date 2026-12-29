@@ -947,7 +947,13 @@ You're talking about something so extremely important that it's amazing.
 Do you? Do you agree with that?
 
 [01:22:27] Howard Bloom:  
-Complacency. Yes. And here's the history of complacency. Here are the history, briefly, of societies that have been toppled by unshaven barbarians.
+Talking about complacency.
+
+[01:22:28] Art Bell:  
+Yes.
+
+[01:22:29] Howard Bloom:  
+And the com- here's the history of complacency. Here are the history, belief- briefly, of societies that have been toppled by unshaven barbarians.
 
 [01:22:38] Art Bell:  
 Oh no! You mean it's happened in the past?

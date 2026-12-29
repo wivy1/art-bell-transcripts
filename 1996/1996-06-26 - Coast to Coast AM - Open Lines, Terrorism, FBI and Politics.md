@@ -421,10 +421,16 @@ Fine, Jeff.
 Good, good. I don't have a radio in my house. I just I work out of my truck quite a bit and drive around, and was listening to you talk a little bit earlier, and you were discussing a bit of your frustration with the American people over the 17-point lead that Bill Clinton still maintains over
 
 [00:35:22] Art Bell:  
-In the very same poll that showed 7 out of 10 people think that Bill Clinton used those files for political purpose.
+In the very same poll that showed 7 out of 10 people think that Bill Clinton used those files for political purpose. Yes.
 
 [00:35:27] Caller 7 (Jeff):  
-Yes. Right. Right. Well, let me tell you my point of view. I support Bill Clinton in this election, and honestly, I wish I had someone else to support. I can't align myself with the Republican Party, and there's one reason why. And tell me what you think. It's religious freedom. I'm not a Christian, and I don't. I feel I'm a very moral person. I just don't base my morality on the Judeo-Christian structure that most Americans do. I guess.
+Right. Right.
+
+[00:35:28] Art Bell:  
+Mm-hmm.
+
+[00:35:29] Caller 7 (Jeff):  
+Well, let me tell you my point of view. I support Bill Clinton in this election, and honestly, I wish I had someone else to support. I can't align myself with the Republican Party, and there's one reason why. And tell me what you think. It's religious freedom. I'm not a Christian, and I don't. I feel I'm a very moral person. I just don't base my morality on the Judeo-Christian structure that most Americans do. I guess.
 
 [00:35:59] Art Bell:  
 And yet I would imagine that if you are a moral person, you would have a hard time drawing a distinction between, say, what's outlined in the Ten Commandments and what you feel personally.
@@ -910,7 +916,13 @@ Okay,
 Have a good morning. Pay for it? Somebody has to pay for it. Generation? What comes after Generation X? Why? Is that what we're going to call them, Generation Y? Why are we here? Wildcard line, you're on the air. Hello.
 
 [01:08:40] Caller 15:  
-Hello, Art. How are you? Oh, I've been trying to get hold of you for a long time now. Thank you very much.
+Hello, Art.
+
+[01:08:41] Art Bell:  
+How are you?
+
+[01:08:42] Caller 15:  
+Oh, I've been trying to get hold of you for a long time now. Thank you very much.
 
 [01:08:45] Art Bell:  
 Sure.
@@ -988,7 +1000,13 @@ This is Don, Art, how you doing tonight?
 I am fine, Don.
 
 [01:13:37] Caller 16 (Don):  
-I'm calling from New Orleans. Yes, sir. This will blow your mind. At the end of Nightline tonight, they interviewed Orrin Hatch. Of course, they split the program between the bombing and the Filegate deal.
+I'm calling from New Orleans.
+
+[01:13:39] Art Bell:  
+Yes, sir.
+
+[01:13:40] Caller 16 (Don):  
+This will blow your mind. At the end of Nightline tonight, they interviewed Orrin Hatch. Of course, they split the program between the bombing and the Filegate deal.
 
 [01:13:51] Art Bell:  
 All right.
@@ -1108,10 +1126,10 @@ How you doing, Art?
 Okay.
 
 [01:17:23] Caller 17:  
-I'm calling from Detroit,
+I'm calling from Detroit, Michigan.
 
 [01:17:26] Art Bell:  
-Michigan. Yes, sir.
+Yes, sir.
 
 [01:17:26] Caller 17:  
 I listen to you regularly.

@@ -335,7 +335,13 @@ Yeah, I get the idea. That's a pretty good, clear thinking, sir. Thank you very 
 Good morning. Hi, this is Andy.
 
 [00:39:18] Art Bell:  
-Andy, turn off your radio, please, and proceed. Where are you, Andy?
+Andy, turn off your radio, please, and proceed.
+
+[00:39:20] Caller 7 (Andy):  
+It's down.
+
+[00:39:21] Art Bell:  
+Where are you, Andy?
 
 [00:39:22] Caller 7 (Andy):  
 In Omaha.
@@ -920,7 +926,7 @@ And it's gone.
 I know that's the problem. See, I can discharge it, touch it to ground, right, and then touch it to ground an instant later, and I get two sparks, and then three sparks, and then in other words, it's constantly there.
 
 [01:28:52] Michio Kaku:  
-You sure you're not picking up electrical activity in the air, like in a thunderstorm?
+You sure you're not picking up electrical activity in the air, like in a, in a thunderstorm, for example?
 
 [01:28:57] Art Bell:  
 No, I'm not sure at all. But I'm telling you, dead clear skies with no wind.
@@ -1739,10 +1745,10 @@ That's interesting. All right. Well, the bubble thing first. You remember the ta
 Right. Sonoluminescence.
 
 [02:32:43] Art Bell:  
-Right. That's right. Yes. Yeah.
+Right. That's right. Yes.
 
 [02:32:44] Michio Kaku:  
-Now, first of all, it was Nazi scientists who first investigated propellers of their submarines and ships, and they found that these Nazi propellers were giving off bubbles that luminesce, and they were caused by the collapsing, very even spherical collapse of gases that heated them up to about 7,000, 10,000 degrees, which is about the surface of the sun, in fact, and caused them to spark. You can actually see these things in the ocean. Now, nothing came of it because there was no weapon you could devise out of it. But scientists now are trying to collapse these bubbles, not just to have the surface of the sun temperatures like 10,000 degrees, but the interior of the sun, where we're talking about tens of millions of degrees, where fusion takes place. And fusion is the secret of the stars. It is the way in which Einstein's E equals M C squared is unleashed.
+Yeah. Now, first of all, it was Nazi scientists who first investigated propellers of their submarines and ships, and they found that these Nazi propellers were giving off bubbles that luminesce, and they were caused by the collapsing, very even spherical collapse of gases that heated them up to about 7,000, 10,000 degrees, which is about the surface of the sun, in fact, and caused them to spark. You can actually see these things in the ocean. Now, nothing came of it because there was no weapon you could devise out of it. But scientists now are trying to collapse these bubbles, not just to have the surface of the sun temperatures like 10,000 degrees, but the interior of the sun, where we're talking about tens of millions of degrees, where fusion takes place. And fusion is the secret of the stars. It is the way in which Einstein's E equals M C squared is unleashed.
 
 [02:33:35] Art Bell:  
 So, in other words, this is the same thing. I've taken several cruises, and at night you can go back to the back of the cruise boat and look down, and there's this green luminescent trail behind the ship, you know, with these great big props, and so that's exactly what that is, right?

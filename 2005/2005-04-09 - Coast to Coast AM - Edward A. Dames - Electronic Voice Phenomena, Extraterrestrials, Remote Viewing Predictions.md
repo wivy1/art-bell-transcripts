@@ -157,10 +157,10 @@ Okay, I see that, and I hear the radio, and they're not going to cooperate with 
 Hey, how are you doing?
 
 [00:36:46] Art Bell:  
-I'm doing fine. Turn your radio off. Yeah.
+I'm doing fine. Turn your radio off, please.
 
 [00:36:48] Caller 6:  
-Oh, yes, sir. You betcha. I'm sorry, I wasn't prepared for you to jump on so quick.
+Yeah. Oh, yes, sir. You betcha. I'm sorry, I wasn't prepared for you to jump on so quick.
 
 [00:36:52] Art Bell:  
 Well, I don't screen calls. So anyway, what's up?

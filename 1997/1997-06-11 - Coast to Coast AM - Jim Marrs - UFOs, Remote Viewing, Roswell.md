@@ -863,10 +863,10 @@ All right, let me warn you what we're about to do. We're going to go to the phon
 Bring them on.
 
 [01:35:26] Art Bell:  
-Yeah, bring them on. All right. East of the Rockies, you're on the air with Jim Marrs. Hi. Hi.
+Yeah, bring them on. All right. East of the Rockies, you're on the air with Jim Marrs. Hi.
 
 [01:35:33] Caller 1 (Dan):  
-This is Dan in Virginia.
+Hi. This is Dan in Virginia.
 
 [01:35:34] Art Bell:  
 How you doing?
@@ -1028,7 +1028,13 @@ And I had an interesting character on the show, a show I'll never forget, Terenc
 That's a conundrum, isn't it?
 
 [01:45:38] Art Bell:  
-Yes. First-time caller line. You're on the air with Jim Marrs. Hi. Hi. Hello. Where are you?
+Yes. First-time caller line. You're on the air with Jim Marrs. Hi.
+
+[01:45:43] Caller 3:  
+Hi.
+
+[01:45:44] Art Bell:  
+Hello. Where are you?
 
 [01:45:45] Caller 3:  
 I'm in Salem, Oregon.
@@ -1715,10 +1721,10 @@ Hi. Where are you?
 I'm here in Yakima.
 
 [02:34:27] Art Bell:  
-Yakima, Washington. All right. Yes, sir.
+Yakima, Washington. All right.
 
 [02:34:29] Caller 11:  
-Listen, I'd like to first mention one thing. I ordered the Kido Slim. I've been on it five days, and I've lost 3 pounds. Wonderful product.
+Yes, sir. Listen, I'd like to first mention one thing. I ordered the Kido Slim. I've been on it five days, and I've lost 3 pounds. Wonderful product.
 
 [02:34:36] Art Bell:  
 Oh, Kido Slim, yes.
@@ -1850,13 +1856,22 @@ I had a couple of things. Actually, the first thing had to do with the governmen
 I don't think that as an individual you're going to be able to push the federal government around very much. But I'll tell you where I think you could make a big difference because, and it fits in line with what Art and I were just talking about the media. The media, for all its problems, still it likes to at least think of itself as being very responsive to the public. And if you would simply make a phone call, write a letter, send an email, send a fax, whatever, get your friends to do likewise, and simply hold the media's feet to the fire and make them do what they say they do, which is go out and cover the news of what's going on.
 
 [02:42:59] Caller 13:  
-Yeah, exactly. And I was thinking, I don't know, sounds crazy, probably, but if you could somehow get some nationwide publicity of something and get like a million man march thing from a couple years ago and have hundred thousand people show up at Area 51 and walk across the restricted area line, march up to the gate. You know what would they be able to do? They would have to do something. They would.
+Yeah, exactly. And I was thinking, I don't know, sounds crazy, probably, but if you could somehow get some nationwide publicity of something and get like a million man march thing from a couple years ago and have hundred thousand people show up at Area 51 and walk across the restricted area line, march up to the gate. You know what would they be able to do? They would have to do something.
 
 [02:43:20] Art Bell:  
-They would arrest us.
+Oh, they would. They would arrest us.
+
+[02:43:21] Jim Marrs:  
+Yeah.
 
 [02:43:21] Caller 13:  
-Yeah. Couldn't arrest half the country. You know. Yeah. Oh yes.
+Couldn't arrest half the country. You know.
+
+[02:43:23] Jim Marrs:  
+Yeah.
+
+[02:43:24] Art Bell:  
+Oh, yes, they-
 
 [02:43:24] Jim Marrs:  
 Art, wasn't there some kind of thing like that tried that they tried up in Washington about UFOs and about some kind of march, some kind of picket around the White House or something? I'm vague on it because again there was a news blackout. They didn't talk about it. But didn't they try that a few years back?
@@ -2700,7 +2715,19 @@ Quiet, Phil. And, uh, sorry about that.
 It’s all right.
 
 [03:25:34] Caller 22:  
-I called another talk show over the weekend, and I asked to talk about Art Bell. Yes. I said no, and I said, "Well, why not?" And they said, "I just don't want to talk about him." They hung up on me, and I my feelings were hurt.
+I called another talk show over the weekend, and I asked to talk about Art Bell.
+
+[03:25:41] Art Bell:  
+Yes.
+
+[03:25:41] Caller 22:  
+They said no, and I said, "Well, why not?" And they said, "I just don't want to talk about him." They hung up on me.
+
+[03:25:47] Art Bell:  
+Aw.
+
+[03:25:48] Caller 22:  
+And I- my feelings were hurt.
 
 [03:25:50] Art Bell:  
 Who was it?

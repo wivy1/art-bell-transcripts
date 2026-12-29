@@ -173,7 +173,13 @@ Yes.
 [00:10:53] Richard C. Hoagland:  
 Bruce is the brother of the famous Hollywood director Brian De Palma, which is kind of interesting. I found that out a couple years ago and was quite intrigued because creativity definitely does run in the family. Except Bruce's is in physics and Brian's, of course, is in the creative arts and sciences of the National Academy. You know, which gives out the Academy Awards.
 
-Bruce was doing many years ago was studying all different facets of rotation, massive spinning systems. And this was you know decades before we met. This was back in the 1960s and ’70s, long before I was even beginning to think in these directions. Certainly long before I could have influenced him to do any experiments. And what I got from one of his presentations was a piece of videotape of a lecture of a seminar where he had placed living organism, in this case ordinary lawn grass, in a shielded metal dish with nutrients.
+Bruce was doing many years ago was studying all different facets of rotation, massive spinning systems. And this was you know decades before we met. This was back in the 1960s and ’70s, long before I was even beginning to think in these directions. Certainly long before I could have influenced him to do any experiments.
+
+[00:11:37] Art Bell:  
+Mm-hmm.
+
+[00:11:38] Richard C. Hoagland:  
+And what I got from one of his presentations was a piece of videotape of a lecture of a seminar where he had placed living organism, in this case ordinary lawn grass, in a shielded metal dish with nutrients.
 
 [00:11:58] Art Bell:  
 All right, we're at the bottom of the hour, so we'll get to the results of that experiment in just a moment. From New York City, in the middle of the night, it is Richard C. Hoagland. This is CBC.
@@ -572,7 +578,13 @@ And you have uniform lighting, and you put the you know you have the same humidi
 Are you admitting?
 
 [00:40:24] Richard C. Hoagland:  
-Yeah. Well, you want an aluminum plate to put the grass in because you want to shield the grass from possible electromagnetic effects. This is a non-electromagnetic experiment. That's what makes it so elegant, because it goes through magnetic media and conducting media and metals and things like that.
+Yeah. Well, you want an aluminum plate to put the grass in because you want to shield the grass from possible electromagnetic effects.
+
+[00:40:33] Art Bell:  
+Okay.
+
+[00:40:34] Richard C. Hoagland:  
+This is a non-electromagnetic experiment. That's what makes it so elegant, because it goes through magnetic media and conducting media and metals and things like that.
 
 [00:40:44] Art Bell:  
 And again, the whole point of this for the audience joining us is that when you perform this experiment, you will find that you have found something that does not fit into the present scheme of known physics, and you will be helping to prove that what we know about physics right now is not necessarily all we ought to know.

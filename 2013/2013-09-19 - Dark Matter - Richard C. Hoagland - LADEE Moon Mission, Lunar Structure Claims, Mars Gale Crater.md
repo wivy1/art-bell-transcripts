@@ -1116,7 +1116,13 @@ But they have to be able to get the evidence out. You understand? If the evidenc
 I do, yes.
 
 [01:01:43] Richard C. Hoagland:  
-If Snowden hadn't carefully, carefully stashed away on all those thumb drives, these documents, these papers, would anybody be paying attention to a guy named Snowden? If he just came out and said, "There's this stuff going on."
+If Snowden hadn't carefully, carefully stashed away on all those thumb drives, these documents, these papers, would anybody be paying attention to a guy named Snowden? If he just-
+
+[01:01:56] Art Bell:  
+No.
+
+[01:01:56] Richard C. Hoagland:  
+Came out and said, "There's this stuff going on."
 
 [01:01:59] Art Bell:  
 No, no, and I'm saying if there was a Snowden within NASA, he'd pack away on microfilm or whatever he had to pack it away in the real photographs and get them to us.

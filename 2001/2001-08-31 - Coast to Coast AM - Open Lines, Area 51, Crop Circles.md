@@ -1012,7 +1012,7 @@ That would be me. Good morning everybody. I've got an idea. You know I've got th
 And here's Raven again. Raven, you're back on.
 
 [01:04:49] Caller 15 (Raven):  
-Yes.
+Yes, thank you.
 
 [01:04:50] Art Bell:  
 So let us continue.
@@ -1186,7 +1186,13 @@ Well, there's not any way they can trace this line.
 It does sound different. That's for sure. Anything else you want to get on before we terminate?
 
 [01:10:18] Caller 16 (Dark Eagle):  
-Well, I just want you to know aliens are real. They are in Area 51 all the time, and they work closely with think that we are the only hope of any world peace. They are very, very hesitant to help us design weaponry.
+Well, I just want you to know aliens are real. They are in Area 51 all the time, and they work closely with us. They think that we are the only hope of any world peace.
+
+[01:10:36] Art Bell:  
+I-
+
+[01:10:36] Caller 16 (Dark Eagle):  
+They are very, very hesitant to help us design weaponry.
 
 [01:10:43] Art Bell:  
 Well, good for them.
@@ -2011,10 +2017,16 @@ Oh my gosh, you sound different on the phone. Well, anyway, my dad was a high-ra
 I didn't know that.
 
 [01:38:12] Caller 27 (Dan):  
-Yeah, the man that married woman whose marriage was annulled, asked to be introduced to me. He was a friend of John Lear's.
+Yeah, the man that married woman whose marriage was annulled, asked to be introduced to me. He was a friend of John Lear's. And-
 
 [01:38:26] Art Bell:  
-And I know John very well. Still there, close personal friend.
+I know John very well. He's-
+
+[01:38:26] Caller 27 (Dan):  
+And Bill Lear.
+
+[01:38:27] Art Bell:  
+Close personal friend.
 
 [01:38:28] Caller 27 (Dan):  
 Okay, well, you can verify this part.
@@ -2023,13 +2035,13 @@ Okay, well, you can verify this part.
 I certainly can.
 
 [01:38:31] Caller 27 (Dan):  
-Yeah, and his name was.
+Yeah, and his name was Lynn.
 
 [01:38:34] Art Bell:  
-No, no, no, no, no!
+No, no, no, no!
 
 [01:38:36] Caller 27 (Dan):  
-I'm not going to give you the last name.
+No, I'm not going to give you the last name.
 
 [01:38:38] Art Bell:  
 All right.
@@ -2815,7 +2827,7 @@ And when this was going on, basically his whole thing was that this isn't someth
 What made your family member, even at that late age, decide to suddenly speak?
 
 [02:19:59] Caller 40:  
-Well, he was because he was dying. He had cancer, and I think you know when that kind of happens, maybe he had just felt that maybe he had received this from the base. But one of the things he did was in a note in this diary form that he left was basically like a warning, and his warning came out to basically saying that when you start seeing information being disclosed, and basically governments coming out and saying that yes, this exists, they exist, and if disclosure stops happening, in essence, that basically we're being sold out at that point.
+Well, he was- I guess because he was dying. He had cancer, and I think, you know, when, when that kind of happens, maybe he had just felt that maybe he had received this from the base. But one of the things he did was in a note in this diary form that he left was basically like a warning, and his warning came out to basically saying that when you start seeing information being disclosed, and basically governments coming out and saying that yes, this exists, they exist, and if disclosure stops happening, in essence, that basically we're being sold out at that point.
 
 [02:20:39] Art Bell:  
 Sold out.

@@ -1898,7 +1898,13 @@ If we, if you, if someone records, someone's speech while it's going backwards, 
 In other words, if you played, if you turn backward speech around, would it be forward? Yes, absolutely.
 
 [02:38:35] Caller 17:  
-Okay. All right. Yep.
+Okay.
+
+[02:38:38] Art Bell:  
+All right?
+
+[02:38:38] Caller 17:  
+Yep.
 
 [02:38:38] Art Bell:  
 Well, I'm glad that answered it for you. That was a lot of pain to go through to get all that, but yes. What is played forward can be played in reverse. What is played in reverse, will be indeed what was said forward. In other words, put another way, reverse speech is nothing but a precise mirror image of what is said forward, but in reverse. I hope that doesn't confuse you. Wildcard line, you're on the air.

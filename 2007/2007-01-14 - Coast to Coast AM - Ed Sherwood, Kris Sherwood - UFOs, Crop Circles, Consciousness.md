@@ -836,13 +836,25 @@ Yes, yeah, I'd like to say as soon as I saw it, because I've worked in animation
 Okay, let me ask you too. What percentage of crop circles, in your opinion, are the real McCoy versus man-made?
 
 [01:46:36] Ed Sherwood:  
-Okay, if you were to collect together all of the known reports of all formations from every country going back many decades,
+Okay, if you were to collect together all of the known reports of all formations from every country going back
+
+[01:46:45] Art Bell:  
+Mm-hmm.
+
+[01:46:46] Ed Sherwood:  
+many decades,
 
 [01:46:48] Art Bell:  
 Yes,
 
 [01:46:48] Ed Sherwood:  
-I feel that if you took that number and you put that question into the computer, you would find that less than 10% have been non-man-made. More than 90% at this point have been man-made. Unfortunately, the human hoaxing problem or deceptive circle-making problem was clear and evident in 1990, and it has been with us ever since. And there are some very determined groups been going out every year, getting mechanically better at what they do. Although obviously they cannot duplicate certain things.
+I feel that if you took that number and you put that question into the computer, you would find that less than 10% have been non-man-made. More than 90% at this point have been man-made.
+
+[01:47:02] Art Bell:  
+Wow.
+
+[01:47:02] Ed Sherwood:  
+Unfortunately, the human hoaxing problem or deceptive circle-making problem was clear and evident in 1990, and it has been with us ever since. And there are some very determined groups been going out every year, getting mechanically better at what they do. Although obviously they cannot duplicate certain things.
 
 [01:47:22] Kris Sherwood:  
 No, but they can fool a lot of people, which they have done.
@@ -1583,7 +1595,13 @@ Right.
 Who knows? Okay. Appreciate the call. Thank you very much. Intriguing junk DNA, Jim in Lakewood, Ohio. You're on the air.
 
 [02:28:47] Caller 24 (Jim):  
-Hi, Art. You know what? You with JC? I want JC to understand that Jack Kevorkian recently got paroled, and if there's a medical consult, that's the way to go. But anyway, my thing about cats-about you know-you have cats. I have-I've always had cats. And the ancient ancient Egyptians used to evacuate cats out of a burning house before women and children because they idolized them. They used to shave their eyebrows during the period of mourning when a cat died, and I feel like that. I have a condition called mitral valve prolapse where my heart palpitates sometimes. My little cat used to lay on my chest and make me feel better than any medicine I've ever had. That that purring, that purring the cats have, they look for years as to why the purring has a certain sound to it.
+Hi, Art. You know what? You with JC? I want JC to understand that Jack Kevorkian recently got paroled, and if there's a medical consult, that's the way to go. But anyway, my thing about cats-about you know-you have cats. I have-I've always had cats. And the ancient ancient Egyptians used to evacuate cats out of a burning house before women and children because they idolized them. They used to shave their eyebrows during the period of mourning when a cat died, and I feel like that. I have a condition called mitral valve prolapse where my heart palpitates sometimes.
+
+[02:29:22] Art Bell:  
+Right.
+
+[02:29:22] Caller 24 (Jim):  
+My little cat used to lay on my chest and make me feel better than any medicine I've ever had. That that purring, that purring the cats have, they look for years as to why the purring has a certain sound to it.
 
 [02:29:38] Art Bell:  
 Actually, they have no idea, sir, why cats purr.

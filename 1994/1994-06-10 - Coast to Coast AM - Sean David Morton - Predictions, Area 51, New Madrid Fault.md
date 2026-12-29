@@ -1351,10 +1351,7 @@ Correct.
 Call the wild card lines, area 702-727-1295.
 
 [01:55:30] Art Bell:  
-All right. Well, there's no point in going on with that one, I suppose. He'll just keep saying that and saying it. On the toll-free line, you're on the air with Sean Morton.
-
-[01:55:38] Art Bell:  
-Hello.
+All right. Well, there's no point in going on with that one, I suppose. He'll just keep saying that and saying it. On the toll-free line, you're on the air with Sean Morton. Hello.
 
 [01:55:39] Caller 7 (Bill):  
 Art, Bill from Phoenix.
@@ -2278,10 +2275,7 @@ Would you advise people get out of the cities?
 It would. I don't think they have to do it right away. I mean, I'm trying to. I'm trying to point out that there are going to be a number of events that will occur as triggers. You know, of course, my my ultimately suggestion would be is to get to a place where you have access to water, access to land, and a place to grow food, and eventually one way or the other, people are going to come start coming out of the cities as they are now, and begin to grow food and begin to form primarily physical, social, and spiritual communities, and those who get out of the cities first and begin to form those communities first, they will notice that many, many other people will also begin to come out of the cities and follow their example.
 
 [02:52:39] Art Bell:  
-All right, on the first-time caller line, you're on the air with Sean Morton.
-
-[02:52:43] Art Bell:  
-Hi.
+All right, on the first-time caller line, you're on the air with Sean Morton. Hi.
 
 [02:52:44] Caller 19 (Mark):  
 Hi, this is Mark in Berkeley listening to KSRO out of Santa Rosa.
@@ -2305,10 +2299,7 @@ That's right. Lots of adversity, but we've got them covered. All right, back to 
 Oh my goodness.
 
 [02:54:53] Art Bell:  
-On the toll-free line, you're on the air with Sean Morton.
-
-[02:54:56] Art Bell:  
-Hi.
+On the toll-free line, you're on the air with Sean Morton. Hi.
 
 [02:54:58] Caller 20 (Bill):  
 Hello, Art.

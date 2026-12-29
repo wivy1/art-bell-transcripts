@@ -1005,7 +1005,13 @@ Hello.
 Hello.
 
 [01:08:23] Caller 17 (Sharon):  
-Oh, hey, Art. Yes. My name's Sharon. I'm calling from Orange County, California.
+Oh, hey, Art.
+
+[01:08:23] Art Bell:  
+Yes.
+
+[01:08:24] Caller 17 (Sharon):  
+My name's Sharon. I'm calling from Orange County, California.
 
 [01:08:26] Art Bell:  
 Hi, Sharon.
@@ -1601,13 +1607,25 @@ So I was going to take the Red Cross across to Riverside to drive down to the si
 Uh huh.
 
 [01:49:03] Caller 27 (Robert):  
-So I thought, well, the Staten Island ferry. So I go down to the Staten Island ferry and was met down there by the Red Cross. They gave me gloves, flashlight, and mask. Yes. Get on the ferry. I went across.
+So I thought, well, the Staten Island ferry. So I go down to the Staten Island ferry and was met down there by the Red Cross. They gave me gloves, flashlight, and mask.
+
+[01:49:15] Art Bell:  
+Yes.
+
+[01:49:15] Caller 27 (Robert):  
+Get on the ferry. I went across.
 
 [01:49:17] Art Bell:  
 Right.
 
 [01:49:18] Caller 27 (Robert):  
-And when I got across, I'm thinking, you know, okay, I'm going to go over there. I'm going to start tossing single blocks and pieces of concrete and things like that. Right. I'm sure, like everybody else, that's on my job, and all the agencies across the city were feeling that need to be down there to help.
+And when I got across, I'm thinking, you know, okay, I'm going to go over there. I'm going to start tossing cinder blocks and pieces of concrete and things like that.
+
+[01:49:26] Art Bell:  
+Right.
+
+[01:49:26] Caller 27 (Robert):  
+I'm sure, like everybody else, that's on my job, and all the agencies across the city were feeling that need to be down there to help.
 
 [01:49:33] Art Bell:  
 Of course, yeah, of course.
@@ -2156,7 +2174,19 @@ Well, that would be enough, since we know that in one case, one of the planes di
 Right. Well, apparently they were down on fuel, but they hit the hijack button instead.
 
 [02:22:05] Art Bell:  
-Well, that created a lot of problems. That would really do the trick, now, wouldn't it? Yes. Yeah.
+Well, that would-
+
+[02:22:06] Caller 36:  
+That created a lot of problems.
+
+[02:22:07] Art Bell:  
+That would really do the trick, now, wouldn't it?
+
+[02:22:11] Caller 36:  
+Yes.
+
+[02:22:12] Art Bell:  
+Yeah.
 
 [02:22:14] Caller 36:  
 And one thing that came to my attention that was sort of right up your alley, I thought, was that September the 11th was the New Year's celebration for the Coptic Church, I haven't heard anything about that.

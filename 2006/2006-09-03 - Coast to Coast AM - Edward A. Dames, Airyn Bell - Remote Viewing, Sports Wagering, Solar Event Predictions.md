@@ -181,10 +181,10 @@ I'll take your suggestion to heart. Why not?
 All right, I ask George, maybe get somebody on.
 
 [00:32:35] Art Bell:  
-All right, take care. Sure. I think though that you've got it wrong. You seem to be sort of saying that dinosaurs became birds, and I don't think that's the way it happened. I think birds are just said to be the last remaining dinosaurs. Not that a T Rex suddenly sprouted wings and began to fly. That certainly is more than just a little unlikely. Let us go to well. Let's see. So many choices. Let's go here and say I think from Los Angeles somewhere. You're on the air.
+All right, take care. Sure. I think though that you've got it wrong. You seem to be sort of saying that dinosaurs became birds, and I don't think that's the way it happened. I think birds are just said to be the last remaining dinosaurs. Not that a T Rex suddenly sprouted wings and began to fly. That certainly is more than just a little unlikely. Let us go to well. Let's see. So many choices. Let's go here and say I think from Los Angeles somewhere. You're on the air. Hello.
 
 [00:33:08] Caller 5 (Jim):  
-Hello. Yes, that's correct. Jim in Los Angeles.
+Yes, that's correct. Jim in Los Angeles.
 
 [00:33:11] Art Bell:  
 Hello, Jim.
@@ -229,7 +229,13 @@ I keep a constant supply of chocolate ice cream in the freezer. If that - yes, e
 Well, may I direct your attention to an ice cream product of the Philippines? I don't recall the brand, so I know there's no plugging involved, but it was made with cheddar cheese.
 
 [00:34:27] Art Bell:  
-Really? And I don't know if that sounds good to me.
+Really?
+
+[00:34:28] Caller 5 (Jim):  
+And I-
+
+[00:34:29] Art Bell:  
+I don't know if that sounds good to me.
 
 [00:34:32] Caller 5 (Jim):  
 Well, it worked. I never would have thought of it myself, but -
@@ -617,13 +623,19 @@ Can only handle so much, you know. Doom and gloom. Even Doctor Doom can.
 Even Doctor Doom, huh? Oh, by the way, do you? So you stand by the very worst of the predictions that you've made, or have any of the really? And you've made some rough ones over the years. Had they all still stand?
 
 [01:26:19] Edward A. Dames:  
-They stand. In fact, there's even more. But I've stopped talking about them. The worst one I've seen so far is that I did not pick up earlier. Is the contamination of genetically modified crops and the damage that it will do? It's unbelievably worse than people could think. That experiment injecting genetically modified crops into agriculture worldwide is going to cause more hardship than people could possibly imagine. It is.
+They stand. In fact, there's even more. But I've stopped talking about them. The worst one I've seen so far is that I did not pick up earlier. Is the contamination of genetically modified crops and the damage that it will do? It's unbelievably worse than people could think. That experiment injecting genetically modified crops into agriculture worldwide is going to cause more hardship than people could possibly imagine. It is deadly.
 
 [01:26:49] Art Bell:  
-Really? Really?
+Really?
 
-[01:26:52] Edward A. Dames:  
-Yeah, yeah.
+[01:26:50] Edward A. Dames:  
+Mm-hmm.
+
+[01:26:50] Art Bell:  
+Really?
+
+[01:26:51] Edward A. Dames:  
+Mm-hmm. Yeah, yeah.
 
 [01:26:52] Art Bell:  
 I know it certainly has scared the hell out of the Japanese. They stopped importing our rice. They weren't wild about doing that anyway, long grain rice. But they stopped as soon as it was admitted that it did get out. Now, I don't know if they know that there's any real damage as a result of it. Not that I'm aware of, but they are concerned about it. So, I don't know. You say you missed that one?
@@ -701,7 +713,13 @@ Oh, you have to. It reminds me of analogously of intent and attention. For insta
 All right. Well, you've already told us, Ed, how you feel about yourself as a teacher. You think you're a damn good teacher, and frankly, most of the other remote viewers absolutely agree with you. How do you rate yourself as a remote viewer?
 
 [01:38:55] Edward A. Dames:  
-I surely would not put myself up there with, let's say. Let me give you an example. Paul Smith is 20 years behind the power curve in terms of technology, remote viewing technology. But I, when Paul worked with me and for me, and Mel Riley worked with me and for me, I think both of them are better remote viewers than I am. Okay. And I think you interviewed at least one of those.
+I surely would not put myself up there with, let's say. Let me give you an example. Paul Smith is 20 years behind the power curve in terms of technology, remote viewing technology. But I, when Paul worked with me and for me, and Mel Riley worked with me and for me, I think both of them are better remote viewers than I am.
+
+[01:39:19] Art Bell:  
+Okay.
+
+[01:39:19] Edward A. Dames:  
+And I think you interviewed at least one of those.
 
 [01:39:21] Art Bell:  
 Oh, I interviewed Paul.

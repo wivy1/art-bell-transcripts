@@ -1277,7 +1277,7 @@ Yeah, I had it on speakerphone to try to keep the phone from frying my brain on 
 I don't know. I'm not a geophysicist.
 
 [02:12:43] Art Bell:  
-I don't know either. It's an it they certainly lightning strikes generate ozone. Whether it gets to the ozone layer is an entirely separate question. I don't.
+I don't know either. It's an it they certainly lightning strikes generate ozone. Whether it gets to the ozone layer is an entirely separate question. I don't think either-
 
 [02:12:51] Caller 10 (Ray):  
 Well, it's lighter than air, so it goes up. Now, my comment about the moon is: I personally believe that the moon is getting larger. I think it's going to dip down. It's not going to. It's not going to be like it's going to crash into the Earth, but it's-

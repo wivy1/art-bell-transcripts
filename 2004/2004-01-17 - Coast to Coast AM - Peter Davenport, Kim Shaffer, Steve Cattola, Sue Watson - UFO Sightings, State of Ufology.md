@@ -1510,10 +1510,16 @@ And then there's one more here. The annual international symposium of MUFON.
 MUFON, their annual symposium. It's going to be held in Denver, Colorado, this July 16th, 17th, and 18th. And I was deeply flattered two three days ago to have been invited to be one of the key speakers there this year. I'm really looking forward to it. It's going to be a great conference, and I'm already mentally preparing an all-new presentation to share with the people there. I'm going to be talking about all sorts of things, not just cases, but some of the things I see in the future for ufology, some of the things we can do, and so on.
 
 [02:16:00] Art Bell:  
-All right. Well, I guarantee the folks on the phone have lots of good questions, so let us begin. First-time caller line, you're on the air with Peter Davenport. Hi. Good evening.
+All right. Well, I guarantee the folks on the phone have lots of good questions, so let us begin. First-time caller line, you're on the air with Peter Davenport. Hi.
+
+[02:16:09] Peter Davenport:  
+Good evening.
+
+[02:16:10] Art Bell:  
+Good evening.
 
 [02:16:11] Caller 1:  
-Good evening. It's a pleasure to be on the show. Thank you for having me, Peter. I was just let me preface my call by saying I am not a religious zealot or anything like that. I do believe in a higher power, and I have just started reading the Bible in terms to get my own perspective on things. I was wondering how the topic, or how the how ufology, addresses the topic of religion.
+Good, good evening. It's a pleasure to be on the show. Thank you for having me, Peter. I was just let me preface my call by saying I am not a religious zealot or anything like that. I do believe in a higher power, and I have just started reading the Bible in terms to get my own perspective on things. I was wondering how the topic, or how the how ufology, addresses the topic of religion.
 
 [02:16:36] Art Bell:  
 Oh, what a very, very, very, very good first question.

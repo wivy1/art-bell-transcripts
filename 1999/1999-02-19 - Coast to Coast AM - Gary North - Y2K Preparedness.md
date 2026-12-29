@@ -92,7 +92,13 @@ They defined away their compliance problem. They said we are compliant if you're
 Not specifying that the state code.
 
 [00:13:17] Gary North:  
-The state eligibility codes through which people sign up for Social Security, another 33 million lines of code, non-compliant under the jurisdiction of 50 different states. Which interact with the Social Security system because it's part of the Social Security system, that code is not compliant.
+The state eligibility codes through which people sign up for Social Security, another 33 million lines of code, non-compliant under the jurisdiction of 50 different states. Which interact with the Social Security system
+
+[00:13:33] Art Bell:  
+Ah. Ah.
+
+[00:13:33] Gary North:  
+Because it's part of the Social Security system, that code is not compliant.
 
 [00:13:37] Art Bell:  
 So, let me see if I understand. Does that mean that the computers at the state level might talk to the computers at the federal level and declare a whole lot of people, or some people, or randomly declare people not to be eligible for Social Security?
@@ -951,7 +957,13 @@ Thanks, Art.
 Gary, I have think I'm going to get in trouble for you know some of the things I'm saying. I probably will, but I'm telling you, and you must go through the same exact throes of internal moral dilemma about what to say and what not to say. And you must have done that some time ago. You're way ahead of me. So, what did you go through, and what did you?
 
 [01:38:02] Gary North:  
-Well, the everybody goes through some stages of Y2K denial and awareness, and then action. Mine happened rather fast, as I have said in the past, because a particular friend, old Arkansas Bill, laying down the rules to me on what Medicaid problems he expected, and that convinced me because he's a first-rate marketer. He's a friend. I have no reason to think that he's not telling the truth. And I've watched him restructure his whole life and where he lives and everything else in terms of Y2K,
+Well, the everybody goes through some stages of Y2K denial and awareness, and then action. Mine happened rather fast, as I have said in the past, because a particular friend, old Arkansas Bill, laying down the rules to me on what Medicaid problems he expected, and that convinced me because he's a first-rate marketer. He's a friend. I have no reason to think that he's not telling the truth.
+
+[01:38:28] Art Bell:  
+Mm-hmm.
+
+[01:38:29] Gary North:  
+And I've watched him restructure his whole life and where he lives and everything else in terms of Y2K,
 
 [01:38:36] Art Bell:  
 As you have done,

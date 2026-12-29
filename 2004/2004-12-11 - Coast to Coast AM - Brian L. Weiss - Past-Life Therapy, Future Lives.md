@@ -1246,7 +1246,7 @@ I think so. And we also have free will. We can accelerate that. We can bring it 
 Uh huh. Well, I guess it's going to happen one way or the other, right? So -
 
 [02:03:43] Brian L. Weiss:  
-I think so. I don't want this to sound like fact. This is just my research with individuals and with several thousand people, progressing them in groups and giving them questionnaires. But just the sheer consensus is telling me that we're headed in that direction.
+I think so. I don't want this to sound like fact. This is just my research in giving- with individuals and with several thousand people, progressing them in groups and giving them questionnaires. But just the sheer consensus is telling me that we're headed in that direction.
 
 [02:04:02] Art Bell:  
 Well, in a sense, when you take somebody to a future life, and I'm curious how you do that, but when you take somebody to a future life, gee, you're sort of traveling in - you are time traveling.

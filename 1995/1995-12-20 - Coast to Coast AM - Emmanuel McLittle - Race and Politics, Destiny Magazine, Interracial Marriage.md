@@ -2509,10 +2509,10 @@ If you don't feel like the relationship is working, then ditch them, and you and
 Do what you can to be patient with your wife and park your car outside our new house and and if you love her, make sure that if she separates from you, she doesn't do it with a firm knowledge that you loved in a way that she cannot duplicate. She won't die a happy death, my friend. I'm not saying to wish that on her, but don't yourself give up on it. Something may have happened to her. We're not inside each other's minds. We can't make judgments about. You can't even make a judgment about your wife. I don't know your particular situation, but follow her to work, get on the freeway, and get behind her. 29 years. Don't let it go so easy. Make your wife know that there's a love, deep love for her in your own self.
 
 [02:39:40] Art Bell:  
-All right, now you're sounding more like the psychologist. But that's all right. East of the Rockies, you're on the air with Emmanuel McLittle.
+All right, now you're sounding more like the psychologist. But that's all right. East of the Rockies, you're on the air with Emmanuel McLittle. Hi.
 
-[02:39:49] Caller 18 (Alicia):  
-Hi. Hi, Art. This is Alicia calling from Colorado.
+[02:39:50] Caller 18 (Alicia):  
+Hi, Art. This is Alicia calling from Colorado.
 
 [02:39:53] Art Bell:  
 Yes.
@@ -2587,19 +2587,34 @@ Hello.
 Yes, Art, the previous caller accused you of being a bigot.
 
 [02:44:52] Art Bell:  
-Oh yes, where are? Not that. Not that. Where are you, ma'am?
+Oh yes, uh-huh. Where- where are-
+
+[02:44:53] Emmanuel McLittle:  
+Not that.
+
+[02:44:54] Art Bell:  
+Where are-
+
+[02:44:54] Emmanuel McLittle:  
+Not that.
+
+[02:44:55] Art Bell:  
+Where are you, ma'am?
 
 [02:44:55] Caller 19 (Roxanne):  
-I'm from Seattle. My name is Roxanne.
+I'm fr- I'm from Seattle. My name is Roxanne.
+
+[02:44:57] Art Bell:  
+Yeah.
+
+[02:44:58] Caller 19 (Roxanne):  
+Calling from Seattle.
 
 [02:44:58] Art Bell:  
-Okay. From Seattle.
+Okay. All right.
 
-[02:44:59] Art Bell:  
-All right.
-
-[02:44:59] Caller 19 (Roxanne):  
-I listened to you during the Million Man March, and you were very fair. And I also disagree with Charlie about the funds. All the funds in Seattle are given to the black schools first. The pools get built there first, and then the whites get them last. But I have a question, Emmanuel.
+[02:45:00] Caller 19 (Roxanne):  
+I- I listened to you during the Million Man March, and you were very fair. And I also disagree with Charlie about the funds. All the funds in Seattle are given to the black schools first. The pools get built there first, and then the whites get them last. But I have a question, Emmanuel.
 
 [02:45:19] Emmanuel McLittle:  
 Yes.

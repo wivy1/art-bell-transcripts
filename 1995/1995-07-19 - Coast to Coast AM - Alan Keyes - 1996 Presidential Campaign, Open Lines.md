@@ -294,7 +294,13 @@ Yesterday, the president gave his long-awaited, anticipated speech on affirmativ
 Well, I think the president's position is basically a lot of double talk. It represents no change in the existing situation. The thing that I've noticed about the proponents of quotas and all of that is that now that they've realized that the overwhelming majority of the American people are against those things, they are turning around and say, "Oh, quotas! We never were favoring anything like that. Far be it from us to have ever suggested anything like that." It's all doublespeak. And what essentially Clinton's speech was today was the same thing. How, may I ask, are you going to have a situation of preferences when you don't have reverse discrimination?
 
 [00:24:10] Art Bell:  
-I don't know. How do you have affirmative action without quotas? Really, I don't understand that either.
+I don't know. I-
+
+[00:24:10] Alan Keyes:  
+It doesn't make any sense.
+
+[00:24:11] Art Bell:  
+How do you have affirmative action without quotas? Really, I don't understand that either.
 
 [00:24:16] Alan Keyes:  
 The notion, if you were to return to the original notion that you were going to have, oh, I don't know, outreach. If you were going to make sure that certain portions and areas of the country and disadvantaged groups of people were given, you know, information, access, that you make sure your recruiters for companies would visit high schools that were in these areas, make sure kids were apprised of opportunities, help to create programs that would give people who were disadvantaged special training and so forth. That kind of action, I don't think anybody in the country objects to, especially if you're targeting disadvantage to bring people up to a you know even place at the starting line.

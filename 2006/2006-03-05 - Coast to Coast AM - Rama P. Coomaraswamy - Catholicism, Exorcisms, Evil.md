@@ -410,7 +410,16 @@ Yes, he is. And it's a true story, this is a true story.
 So this goose just wanted a gander.
 
 [00:28:57] Caller 7:  
-You know what? That's the truth. I found out he was widowed. The people who owned him ate his mate, and he decided that I was it. And he hung around for months and months and months and months.
+You know what? That's the truth. I found out he was widowed. The people who owned him ate his mate.
+
+[00:29:05] Art Bell:  
+Oh, man.
+
+[00:29:06] Caller 7:  
+And he decided that I was it. And he hung around for months and months and months and months.
+
+[00:29:15] Art Bell:  
+Really, really? Well-
 
 [00:29:17] Caller 7:  
 He followed me around. It was and you know what, Art? It was one of the darkest, most miserable periods of my life. And I think if it hadn't been for that goose to give me some sort of wonder and awe at life, I might not be here.

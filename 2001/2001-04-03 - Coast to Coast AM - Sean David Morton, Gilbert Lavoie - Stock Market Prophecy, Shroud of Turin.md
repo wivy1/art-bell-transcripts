@@ -191,10 +191,10 @@ Yeah. We had a blast from the sun that perhaps was an X22 biggest one they've ev
 Well, absolutely, because the financial markets are all related directly back to the sun, because the sun controls the most primal function in the human body, which is the limbic system. The entire markets and all economies run on two basic principles: greed and fear. And what happens is when people get greedy, they buy. When they get afraid, they sell. What happens at a solar whenever you have usually a massive solar ejecta, it triggers something in the limbic system of the brain, and you have these massive collapses in the market. And for the last few years, as we've seen, I mean, there's a reason why the market is as huge as it is.
 
 [00:47:57] Art Bell:  
-Maybe people have a primal fear about the sun doing this, because at some time in our distant past, something came along from the sun and wiped out a lot of life. Maybe, and maybe we have some sort of genetic memory of some event in the past. And there's-
+Maybe people have a primal fear about the sun doing this, because at some time in our distant past, something came along from the sun and wiped out a lot of life. Maybe, and maybe we have some sort of genetic memory of some event in the past. And it-
 
-[00:48:16] Sean David Morton:  
-A lot of things. There's a lot of strange things going on, and I'm sure you've seen. I remember as far back as 1996 when Pleiadian contactee Adrain told me that the Pleiadians were doing something with the sun and showed me a series of photographs that he claimed to have actually taken on a craft that had the sun in the background with the Pleiadians. He said we're somehow fixing the magnetic field of the sun, and that the sun would get that without this, the sun would get completely out of control. Right around 2000, 2001 or so, and now with a lot of the. As a matter of fact, I'm working on two parts of the newsletter right now. I'm working on sort of a UFO section, which shows a series of photos from the SOHO satellite that then are compared to a series of Pleiadian spacecraft that are supposed to be around the sun fixing it, and you actually see the SOHO photos with these craft the same shape. And I'm also working on everything that I think people should be buying right now. That if they're selling out of the market, or if they got out of the market when they told them to get out, then they're sitting pretty. But I'm putting everything together right now as far as a whole series of analysis of what I think is not only going to survive, but what I think is going to thrive.
+[00:48:15] Sean David Morton:  
+Well, there's a lot of things. There's a- there's a lot of strange things going on, and I'm sure you've seen. I remember as far back as 1996 when Pleiadian contactee Adrain told me that the Pleiadians were doing something with the sun and showed me a series of photographs that he claimed to have actually taken on a craft that had the sun in the background with the Pleiadians. He said we're somehow fixing the magnetic field of the sun, and that the sun would get that without this, the sun would get completely out of control. Right around 2000, 2001 or so, and now with a lot of the. As a matter of fact, I'm working on two parts of the newsletter right now. I'm working on sort of a UFO section, which shows a series of photos from the SOHO satellite that then are compared to a series of Pleiadian spacecraft that are supposed to be around the sun fixing it, and you actually see the SOHO photos with these craft the same shape. And I'm also working on everything that I think people should be buying right now. That if they're selling out of the market, or if they got out of the market when they told them to get out, then they're sitting pretty. But I'm putting everything together right now as far as a whole series of analysis of what I think is not only going to survive, but what I think is going to thrive.
 
 [00:49:25] Art Bell:  
 All right, well, plug your newspaper- newsletter. How do I get your newsletter?
@@ -410,7 +410,13 @@ So the fact that you have a negative on an ancient cloth, I mean, that's a very 
 Of course,
 
 [01:25:55] Gilbert Lavoie:  
-Because who would create a negative before even understanding what their negative image would be… result in a positive?
+Because who would create a negative before even understanding what their negative image would be-
+
+[01:26:00] Art Bell:  
+Oh, they- they couldn't have.
+
+[01:26:01] Gilbert Lavoie:  
+Result in a positive?
 
 [01:26:02] Art Bell:  
 Oh, right, they couldn't have. So there's no question about that.

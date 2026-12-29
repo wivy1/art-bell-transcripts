@@ -656,10 +656,10 @@ How? How did this appear to you? Did it appear like a portrait or a simple refle
 It was like a reflection in the mirror, but it was very blurry. I couldn't make out a lot of facial features.
 
 [00:49:53] Art Bell:  
-Okay. It
+Okay.
 
 [00:49:54] Caller 8 (Kelly):  
-Was, you know, it was almost like you might describe seeing something in a dream. You can see it, but not totally clear.
+It was, you know, it was almost like you might describe seeing something in a dream. You can see it, but not totally clear.
 
 [00:50:01] Art Bell:  
 Okay. Okay,
@@ -995,10 +995,10 @@ Okay.
 So I know what it is. All right.
 
 [01:12:31] Caller 9 (Mike):  
-We'll do all right.
+Will do, Art.
 
 [01:12:32] Art Bell:  
-Thank you, and take care. Oh, isn't that ever interesting? He's so right about that, and and I'm and I'm so right about the other aspect of it that's so interesting is to move out from the center, either up, down, left, or right, or actually at any angle from center. You begin to bend the infinite images, the infinite, the whole thing. The whole it's like a giant tunnel of images, and it bends, doesn't it? Fascinating. Wildcard line, you're on the air.
+All right. Thank you, and take care. Oh, isn't that ever interesting? He's so right about that, and and I'm and I'm so right about the other aspect of it that's so interesting is to move out from the center, either up, down, left, or right, or actually at any angle from center. You begin to bend the infinite images, the infinite, the whole thing. The whole it's like a giant tunnel of images, and it bends, doesn't it? Fascinating. Wildcard line, you're on the air.
 
 [01:13:13] Caller 10:  
 Hello. Art, you know, people should be aware that playing around with mirrors might be in the same category as playing around with a Ouija board.
@@ -1934,10 +1934,10 @@ And whoa, I felt the shift again.
 What kind of shift? What do you mean?
 
 [02:08:23] Caller 22 (Trace):  
-I felt like my energy was being pulled into the
+Well, I felt like my energy was being pulled into the mirror.
 
 [02:08:27] Art Bell:  
-Mirror. Your energy was being pulled into the mirror.
+Your energy was being pulled into the mirror?
 
 [02:08:30] Caller 22 (Trace):  
 Yes, it's a it was it's a very strange sensation. That's the only way I can really express it. And I thought, oh well, okay, let's see. I mean, it wasn't that I was standing in there saying, "Okay, come on, let's go and let's do everything."
@@ -2571,10 +2571,13 @@ I'd have to say about 15 years ago, or more, maybe 17 years ago.
 But you remember it vividly.
 
 [02:36:35] Caller 28 (Jeremy):  
-Oh, completely. I
+Oh, completely. I, I can remember.
 
 [02:36:36] Art Bell:  
-Can remember. You don't think you've added drama to it or anything else? I mean, this is the way it happened.
+You don't think you- you don't think you've added drama to it or anything else? I mean, this is the way it happened.
+
+[02:36:40] Caller 28 (Jeremy):  
+No, no.
 
 [02:36:41] Caller 28 (Jeremy):  
 No, no, not at all. It was. It was just. It was it was just an event in my life, like any other, except that it was very odd, and it was one that you know normal reality does can't explain under you know normal circumstances.

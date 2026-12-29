@@ -823,7 +823,13 @@ As a matter of fact, yes, I do.
 Well, son of a gun, really.
 
 [01:33:23] Charles Shults III:  
-Antimatter is all is identical to normal matter except that the charges and spins of the particles are reversed. Think of it as mirror matter.
+Antimatter is all is identical to normal matter except that the charges and spins of the particles are reversed.
+
+[01:33:30] Art Bell:  
+Mm-hmm.
+
+[01:33:31] Charles Shults III:  
+Think of it as mirror matter.
 
 [01:33:33] Art Bell:  
 Okay.
@@ -1705,7 +1711,13 @@ I want to ask Charles what he thinks of, or if he knows about the glass tubes th
 Oh, the glass tubes. Yeah. Yes, yes, yes. I'm sure you've seen the Hoagland photographs, haven't you? I call them that.
 
 [02:38:02] Charles Shults III:  
-Yes, I've seen a number of those, and one of the most outstanding images of the glass tubes I looked at. It turns out the light is coming from the bottom of the image. If you turn it upside down, you see that this particular one is a valley with a whole range of dunes running across it. So it actually isn't a tube at all. It's the opposite of a tube.
+Yes, I've seen a number of those, and one of the most outstanding images of the glass tubes I looked at. It turns out the light is coming from the bottom of the image. If you turn it upside down, you see that this particular one is a valley with a whole range of dunes running across it.
+
+[02:38:22] Art Bell:  
+Mm-hmm.
+
+[02:38:22] Charles Shults III:  
+So it actually isn't a tube at all. It's the opposite of a tube.
 
 [02:38:26] Art Bell:  
 It's a depression.

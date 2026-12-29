@@ -510,10 +510,10 @@ Here is a fax from Ralph in Tacoma. In President Clinton's speech, he stated he 
 Oh, thank you for answering my call.
 
 [00:48:23] Art Bell:  
-I can barely hear you, sir. So you're going to have to speak up for us. Yes.
+I can barely hear you, sir. So you're going to have to speak up for us.
 
 [00:48:26] Caller 8:  
-Good evening, Art.
+Yes. Good evening, Art.
 
 [00:48:27] Art Bell:  
 Yes. Good evening.
@@ -1138,10 +1138,16 @@ Lake County.
 Yeah. While I'm listening to you on KOH in Reno.
 
 [01:17:54] Art Bell:  
-Mighty KOH.
+Mighty KOH. Yes, sir.
 
 [01:17:55] Caller 19:  
-Yes. Yeah, I get it from there, and I can't get anything locally here. Once in a while, I get it from a station close, but it fades in and out. Okay. Anyhow, I just want to say that you know I've been voting since 1948. And the other night, I think I was the second happiest day of my life when all this took about on the voting.
+Yeah, I get it from there, and I can't get anything locally here. Once in a while, I get it from a station close, but it fades in and out.
+
+[01:18:03] Art Bell:  
+Okay.
+
+[01:18:04] Caller 19:  
+Anyhow, I just want to say that you know I've been voting since 1948. And the other night, I think I was the second happiest day of my life when all this took about on the voting.
 
 [01:18:17] Art Bell:  
 It was a revolution, sir, without a shot being fired.
@@ -2139,10 +2145,22 @@ Everybody's got to keep an eye out for this guy because it'll he he will probabl
 Probably. Ah, good point, man. All right, thank you very much for the call. Good point. Of course, you've got to watch, but still, there's a very great deal of hope because remember, the Democrats have had the power now in the House for about 40 years. 40 years, so there's bound to be a good change. Yes, of course. Given enough time, the Republicans would eventually fall into the exact same trap that the Democrats have been in. But finally, we've made our move, and there is a change-a big change in the wind. So have hope. On the toll-free line, you're on the air. Good morning.
 
 [02:09:20] Caller 37 (Larry):  
-Hello, Art. Yes. That's Larry from Omaha.
+Hello, Art?
+
+[02:09:20] Art Bell:  
+Yes.
+
+[02:09:21] Caller 37 (Larry):  
+It's Larry from Omaha.
 
 [02:09:22] Art Bell:  
-Hi, Larry. Hi there. How's Omaha, Nebraska?
+Hi, Larry.
+
+[02:09:23] Caller 37 (Larry):  
+Hi there.
+
+[02:09:23] Art Bell:  
+How's Omaha, Nebraska?
 
 [02:09:25] Caller 37 (Larry):  
 Yeah. I tell you what. No matter how the election went.

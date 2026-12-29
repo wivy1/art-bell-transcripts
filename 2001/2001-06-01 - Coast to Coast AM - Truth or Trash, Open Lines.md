@@ -121,7 +121,19 @@ All right. Let's see how it works here. In fact, put him on hold, and here we go
 I, well, I believe it's true. I really do.
 
 [00:24:46] Art Bell:  
-One for truth. Thank you very much. Wildcard line, you are on the air. Truth or trash. Hi. Hi. So. So truth or trash for the story?
+One for truth. Thank you very much. Wildcard line, you are on the air. Truth or trash.
+
+[00:24:52] Caller 3:  
+Hi.
+
+[00:24:53] Art Bell:  
+Hi.
+
+[00:24:54] Caller 3:  
+Um, so.
+
+[00:24:55] Art Bell:  
+So, so truth or trash for the story?
 
 [00:24:57] Caller 3:  
 As far as I mean, it very well could be truth. I'm trying to get through though.
@@ -352,7 +364,13 @@ Hello.
 Hello.
 
 [00:32:38] Art Bell:  
-Hello. Yes. Shall we dance?
+Hello.
+
+[00:32:39] Caller 9:  
+Yes.
+
+[00:32:39] Art Bell:  
+Shall we dance?
 
 [00:32:41] Caller 9:  
 Hello.
@@ -3007,10 +3025,10 @@ You think it's true?
 Yeah.
 
 [01:59:42] Art Bell:  
-Okay, one for truth. Thank you very much, fellow Canadian, I guess. West of the Rockies, you're on the air. What do you think of Keith's story? No, you're not. First-time caller line, you're on the air. Hello.
+Okay, one for truth. Thank you very much, fellow Canadian, I guess. West of the Rockies, you're on the air. What do you think of Keith's story? No, you're not. First-time caller line, you're on the air. Hello. Hello.
 
-[01:59:56] Caller 66 (Jennifer):  
-Hello. Hi.
+[01:59:57] Caller 66 (Jennifer):  
+Hi.
 
 [01:59:58] Art Bell:  
 Hi. Yes, you're on the air. What is your name?
@@ -3109,13 +3127,19 @@ All right. Let's find out. I'm dying of curiosity myself. All right. All right, 
 Hello, my friend. The girl having a bath sounded more believable than me.
 
 [02:01:42] Art Bell:  
-Well, she had sound effects, you know. Yeah.
+Well, she had sound effects, you know.
 
-[02:01:45] Caller 64 (Keith):  
-No, completely trash.
+[02:01:44] Caller 64 (Keith):  
+Yeah. No, completely trash.
 
 [02:01:46] Art Bell:  
-Completely trash. Oh yeah. Well, you fooled them.
+Completely trash, huh?
+
+[02:01:47] Caller 64 (Keith):  
+Oh yeah.
+
+[02:01:48] Art Bell:  
+Well, you fooled them.
 
 [02:01:49] Caller 64 (Keith):  
 Thanks a lot.
@@ -3922,10 +3946,16 @@ Ah, not tonight.
 No, this was a while ago. Probably about six weeks ago, and he's kind of like the one that started it all.
 
 [02:25:46] Art Bell:  
-Oh yes.
+Oh yes. Uh-huh.
 
 [02:25:47] Caller 81:  
-Huh. Okay, he mentioned about the ninja suit. Yes. Okay. Well, I'm actually related to this guy, and he mentioned that story to me before he talked to you about it.
+Okay, he mentioned about the ninja suit.
+
+[02:25:50] Art Bell:  
+Yes.
+
+[02:25:50] Caller 81:  
+Okay. Well, I'm actually related to this guy, and he mentioned that story to me before he talked to you about it.
 
 [02:25:58] Art Bell:  
 Okay. Yes.

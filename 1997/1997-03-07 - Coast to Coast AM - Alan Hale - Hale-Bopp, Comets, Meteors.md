@@ -2119,7 +2119,13 @@ Yes, sir.
 Take care. I don't know. Maybe one day we'll speed up, and we'll all be thrown off like flies off a horse's butt. What? West of the Rockies, you're on the air. Hello.
 
 [02:19:07] Caller 11:  
-Hi there. Hi there. Well, you know what? This is first time I've actually gotten through here.
+Hi there.
+
+[02:19:07] Art Bell:  
+Hi there.
+
+[02:19:08] Caller 11:  
+Well, you know what? This is first time I've actually gotten through here.
 
 [02:19:12] Art Bell:  
 Well, how about that? Just turn your radio off.

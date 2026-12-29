@@ -1487,10 +1487,10 @@ Yeah, darn it. Anyway, I've got about four things to talk about. They'll be real
 All right.
 
 [01:58:06] Caller 22 (Sub Boy):  
-A number one is the second half of your cat story was just touching and brought a tear to my eye, and all that with the purring cat and such. Number two, gosh, I've got a list. It's horrible. The energy captured in leaves from the sun is held in the bonds between molecules, so there's no actual conversion of.
+A number one is the second half of your cat story was just touching and brought a tear to my eye, and all that with the purring cat and such. Number two, gosh, I've got a list. It's horrible. The energy captured in leaves from the sun is held in the bonds between molecules, so there's no actual conversion of the energy.
 
 [01:58:29] Art Bell:  
-No, there goes that theory.
+Well, there goes that theory.
 
 [01:58:31] Caller 22 (Sub Boy):  
 Yep. And nicotine, as opposed to marijuana, nicotine, or that is tobacco, nicotine shuts off the cilia, which gets the. God, I'm nervous. Anyway,

@@ -808,7 +808,13 @@ Right. Okay. My idea involves your show, and it's kind of like with the shadow p
 Yes.
 
 [00:48:39] Caller 13:  
-And I guess we could sift through your millions of listeners until we find at least one individual with viable superpowers that we could use to defeat Bin Laden or at least protect ourselves civilly. It's not a really, you know, it's you know, I was thinking out of the box. All right. Well, no.
+And I guess we could sift through your millions of listeners until we find at least one individual with viable superpowers
+
+[00:48:47] Art Bell:  
+Right.
+
+[00:48:48] Caller 13:  
+That we could use to defeat Bin Laden or at least protect ourselves civilly. It's not a really, you know, it's you know, I was thinking out of the box. All right. Well, no.
 
 [00:48:58] Art Bell:  
 What would you? Let's assume this person exists and that we could find him or her. What would you have them do?

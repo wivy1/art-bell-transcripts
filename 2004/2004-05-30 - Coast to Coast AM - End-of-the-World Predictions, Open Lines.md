@@ -1945,7 +1945,13 @@ Galactic superstorms. Yes, I saw your movie and what happened? You know the Big 
 Yes.
 
 [01:39:46] Caller 27 (Miller):  
-The universe expanding. What would happen is: imagine yourself standing outside, looking up at the sky, and all of a sudden you see a huge galaxy on the sky, and it's approaching.
+The universe expanding. What would happen is: imagine yourself standing outside, looking up at the sky.
+
+[01:39:52] Art Bell:  
+Mm-hmm.
+
+[01:39:53] Caller 27 (Miller):  
+And all of a sudden you see a huge galaxy on the sky, and it's approaching.
 
 [01:40:01] Art Bell:  
 Oh, you mean colliding galaxies? Oh, that would be very bad.
@@ -2680,7 +2686,13 @@ Okay. I want. I was calling not just on the end of the world, but on the end of 
 Yes, very well.
 
 [02:06:11] Caller 35 (Dave):  
-Must have been about a year and a half ago. And she was talking about Bible Code.
+Must have been about a year and a half ago.
+
+[02:06:14] Art Bell:  
+Mm-hmm.
+
+[02:06:15] Caller 35 (Dave):  
+And she was talking about Bible Code.
 
 [02:06:18] Art Bell:  
 Oh yes.

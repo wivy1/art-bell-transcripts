@@ -908,7 +908,13 @@ Okay.
 All right. Well, then I plan to write on a piece of paper and say three times aloud before I go to sleep tomorrow, Alicia Silverstone. All right. West of the Rockies, you're on the air with the Dream Team.
 
 [01:44:07] Caller 3:  
-Hello. Hello. Hi.
+Hello?
+
+[01:44:07] Art Bell:  
+Hello.
+
+[01:44:08] Caller 3:  
+Hi.
 
 [01:44:09] Art Bell:  
 Hi. Where are you?

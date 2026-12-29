@@ -752,7 +752,7 @@ You know, I think we're about to finally, without equivocation, in fact, without
 Right.
 
 [00:47:58] Robert Zimmerman:  
-And I have no reason not to believe them. Two-man mission for at least five days. At the truth, right now they have the best manned space capsule of any nation because we don't have anything, and the Russians is not as good as theirs. Russia just last week said they're going to try to do a flyby of Mars by 2014, and based on what I wrote about in Leaving Earth, they have all the pieces in place. They understand how to do it much better.
+And I have no reason not to believe them. Two-man mission for at least five days. At the truth, right now they have the best manned space capsule of any nation because we don't have anything, and the Russians is not as good as theirs. Russia just last week said they're going to try to do a flyby of Mars by 2014, and based on what I wrote about in Leaving Earth, they have all the places- pieces in place. They understand how to do it much better than-
 
 [00:48:23] Art Bell:  
 Why do a flyby of Mars? I mean, it's going to take a long time and a lot of resources to get to Mars. Arguably, in a flyby, they're not going to gather any more information certainly than our photographic robots and or our little creepy crawlies have gathered by flying by Mars. So -
@@ -1238,7 +1238,7 @@ But putting them aside.
 Yes.
 
 [01:32:50] Robert Zimmerman:  
-Putting them aside, there are companies that have actually reserved. People have paid for and reserved tickets for flights, suborbital flights sometime in the next three years, at least three companies. One is based out of Oklahoma, called Rocketplane. They have a very sweet tax deferment deal with the state of Oklahoma, and they have an airport to work out of, and they have operations and they're building a plane. There's of course the there's Burt Rutan's Scaled Composites that's putting together their deal with Richard Branson's Virgin Atlantic to do it by '08.
+Putting them aside, there are companies that have actually reserved. People have paid for and reserved tickets for flights, suborbital flights sometime in the next three years, at least three companies. One is based out of Oklahoma, called Rocketplane. They have a very sweet tax deferment deal with the state of Oklahoma, and they have an airport to work out of, and they have operations and they're building a plane. There's of course the there's Burt Rutan's Scaled Composites that's putting together their deal with Richard Branson's Virgin Atlantic to do it by '08, they think.
 
 [01:33:27] Art Bell:  
 Boy, that too was cool. I mean, the flight around the world without refueling-that was pretty exciting. I mean, these we have these moments when people are so inspired, and at those moments, I guess we realize how much it means to us. But then that moment is gone, and whatever comes next is up in the news.

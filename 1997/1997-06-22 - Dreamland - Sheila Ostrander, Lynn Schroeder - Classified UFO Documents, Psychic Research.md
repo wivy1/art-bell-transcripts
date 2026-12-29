@@ -530,10 +530,16 @@ Well, of course, we have what we call Project HAARP in Alaska. Yes. And speaking
 Hi. This is Diana from Fairbanks.
 
 [00:45:51] Art Bell:  
-Fairbanks, Alaska. Way up there. Yes.
+Fairbanks, Alaska. Way up there.
+
+[00:45:53] Caller 4 (Diana):  
+Yes.
+
+[00:45:53] Art Bell:  
+Yes.
 
 [00:45:54] Caller 4 (Diana):  
-We have beautiful weather. Our, we have had a lot of contact with Russians since the opening up of, you know, the Soviet Union, and we had occasion to have a laser physicist stay with us for about four months.
+We have beautiful weather, Art. We have had a lot of contact with Russians since the opening up of, you know, the Soviet Union, and we had occasion to have a laser physicist stay with us for about four months.
 
 [00:46:10] Art Bell:  
 Really.
@@ -593,7 +599,7 @@ Yeah, how you gonna react to that?
 All right, wildcard line. You're on the air with my guests Sheila Ostrander and Lynn Schroeder. Hi.
 
 [00:49:52] Caller 5 (Walter):  
-Hi. Hello. Yeah, my first name is Walter, and I was calling to see what kind of hard evidence our government might have on the existence of God and something that scares them. And I believe I channel the Holy Spirit, so I'm kind of looking forward to seeing if Mary and God and the crew are coming back.
+Hello. Yeah, my first name is Walter, and I was calling to see what kind of hard evidence our government might have on the existence of God and something that scares them. And I believe I channel the Holy Spirit, so I'm kind of looking forward to seeing if Mary and God and the crew are coming back.
 
 [00:50:11] Art Bell:  
 Walter, where are you?

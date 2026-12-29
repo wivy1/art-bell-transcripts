@@ -1028,7 +1028,13 @@ Well, no, actually, one of the stories is that a woman happened to be was at the
 So she like cowered in the kitchen and listened.
 
 [01:03:26] Caller 7:  
-No, actually, she kept her ear to the living room door, and they initiated her into the order. It was either that or do something drastic because in those days.
+No, actually, she kept her ear to the living room door,
+
+[01:03:30] Art Bell:  
+Uh-huh.
+
+[01:03:31] Caller 7:  
+And they initiated her into the order. It was either that or do something drastic because in those days.
 
 [01:03:36] Art Bell:  
 Oh my God! You mean, in other words, she heard.
@@ -2285,7 +2291,13 @@ Yep. Well, there's nothing special, I don't think, about the Masons. And once
 That causes me great suspicion.
 
 [01:41:21] Caller 17:  
-Once you're at the 32nd degree, then the Shrine is actually something different. You have to be a 32nd degree Mason to join the Shrine. And that's kind of like the fun part of Masonry.
+Once you're at the 32nd degree, then the Shrine is actually something different. You have to be a 32nd degree Mason to join the Shrine.
+
+[01:41:29] Art Bell:  
+Mm-hmm.
+
+[01:41:30] Caller 17:  
+And that's kind of like the fun part of Masonry.
 
 [01:41:33] Art Bell:  
 What's fun about it?
@@ -3839,7 +3851,25 @@ And it's got a legislative branch, and that's 300 people.
 Is that the what people call the Committee of 300?
 
 [02:43:28] Caller 27:  
-Mm-hmm. That's the Committee of 300. And say if you take a family, let's take the Rockefeller family, because they're an Illuminati family, and they go down for generations with John D. and the sons and the sons and the sons, and stuff like that. And now sometimes they'll try to hide the bloodlines or work their power in. And the now the father of Bill Clinton we have is Laurance Rockefeller, with the mother being Virginia Dell Cassidy, and so Virginia Dell Cassidy's lines go to the Russell family.
+Mm-hmm. That's the Committee of 300.
+
+[02:43:30] Art Bell:  
+Oh, yes.
+
+[02:43:31] Caller 27:  
+And say if you take a family, let's take the Rockefeller family,
+
+[02:43:34] Art Bell:  
+Okay.
+
+[02:43:35] Caller 27:  
+Because they're an Illuminati family, and they go down for generations with John D. and the sons and the sons and the sons,
+
+[02:43:41] Art Bell:  
+Mm.
+
+[02:43:42] Caller 27:  
+And stuff like that. And now sometimes they'll try to hide the bloodlines or work their power in. And the now the father of Bill Clinton we have is Laurance Rockefeller, with the mother being Virginia Dell Cassidy, and so Virginia Dell Cassidy's lines go to the Russell family.
 
 [02:44:02] Art Bell:  
 Is it hard to get an Illuminati through the eye of a needle?

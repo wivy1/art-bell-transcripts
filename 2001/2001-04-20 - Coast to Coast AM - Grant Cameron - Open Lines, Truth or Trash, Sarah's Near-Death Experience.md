@@ -2042,7 +2042,13 @@ Okay. That would be me, Art Bell.
 Okay.
 
 [02:01:39] Art Bell:  
-P.O. Box 4755. 4755. In Pahrump. That's P as in Paul, A-H-R-U-M-P.
+P.O. Box 4755.
+
+[02:01:43] Caller 9 (Claudia):  
+4755.
+
+[02:01:44] Art Bell:  
+In Pahrump. That's P as in Paul, A-H-R-U-M-P.
 
 [02:01:50] Caller 9 (Claudia):  
 Okay.

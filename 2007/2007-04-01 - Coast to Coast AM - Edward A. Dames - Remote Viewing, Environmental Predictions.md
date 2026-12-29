@@ -512,7 +512,19 @@ Very soon. Uh-huh.
 Can you reach back and recall what you said? How many years ago now about honeybees?
 
 [00:47:12] Edward A. Dames:  
-There was a problem in New Zealand with flowers changing color, and you asked me about that, and I used remote viewing to look into the source of that. What was happening is that the high levels of UV radiation, because of ozone loss, right, were causing bees. Well, I'm going to get into this technically in a moment, but the bees could not find the flowers, and the flowers were having to adapt to these high levels of UV in an attempt for Mother Nature to lure back the bees. I'll get into that systematically in a moment, but it was because of intense UV radiation, UVB, short wave UVB, was blinding the bees essentially. They couldn't find it, and we'll be talking a lot about that momentarily.
+There was a problem in New Zealand with flowers changing color, and you asked me about that, and I used remote viewing to look into the source of that. What was happening is that the high levels of UV radiation, because of ozone loss,
+
+[00:47:28] Art Bell:  
+Right.
+
+[00:47:28] Edward A. Dames:  
+were causing bees. Well, I'm going to get into this technically in a moment, but the bees could not find the flowers, and the flowers were having to adapt to these high levels of UV in an attempt for Mother Nature to lure back the bees. I'll get into that systematically in a moment, but it was because of intense UV radiation, UVB, short wave UVB, was blinding the bees essentially.
+
+[00:47:55] Art Bell:  
+Uh-huh.
+
+[00:47:56] Edward A. Dames:  
+They couldn't find it, and we'll be talking a lot about that momentarily.
 
 [00:48:01] Art Bell:  
 All right. Well, people, the people who dislike you, Ed, consistently point out what they think that you have gotten wrong. Now, you've talked, of course, a great deal about the sun. Now, I must-I've really got to point out to my audience that the scientists lately, and I'm talking about the ones at NASA, you know, the very best we can respect, are saying that we are about to have between now and 2012, we're about to have the biggest, strongest monster of a sun cycle that anybody's ever seen, potentially bigger than anything ever seen by man. Not that we've been around on Earth that long, but they're saying we're going to have giant flares, Ed. Now you said a thing or two about the sun too, right?

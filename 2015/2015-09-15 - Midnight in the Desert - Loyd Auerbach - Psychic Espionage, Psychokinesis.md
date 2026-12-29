@@ -1238,10 +1238,10 @@ Well, why such differences? I guess just cultural differences, right?
 Yeah, they're cultural differences. There you know, there's a long history in parts of the world for the way that they believe in certain things.
 
 [01:51:01] Art Bell:  
-Well, certainly far more acceptance in the East than here in the West, and I guess it's just pretty much religion-based. I don't know. And you're on the air on Skype.
+Well, certainly far more acceptance in the East than here in the West, and I guess it's just pretty much religion-based. I don't know. And you're on the air on Skype. Hi.
 
 [01:51:11] Caller 8 (Anne):  
-Hi. Hi. I was calling about something that you had said about the early on the broadcast about people remembering and not being able to remember their after death their near-death experiences, right? And I wanted to throw and there was a drug called Versed that is given to most surgery patients, and I wondered how many people actually had near-death experiences and didn't remember it because they were given that drug.
+Hi. I was calling about something that you had said about the early on the broadcast about people remembering and not being able to remember their after death their near-death experiences, right? And I wanted to throw and there was a drug called Versed that is given to most surgery patients, and I wondered how many people actually had near-death experiences and didn't remember it because they were given that drug.
 
 [01:51:42] Loyd Auerbach:  
 That's an interesting question. I don't know of any research on that. That- it doesn't. The drug itself doesn't sound familiar to me, but that's something that would be very interesting to look into. You know, of course, people have near-death experiences also out when they're in crisis outside the hospital too. And then some people have-they're declared dead by paramedics or other folks. Of course, they're not checking their brain activity at that point, but they certainly coded in other ways, and they don't have the near-death experience when they're resuscitated. So it's-it's not. It may be related to the drug, and it may not be. But it'd be interesting to look into that, certainly.

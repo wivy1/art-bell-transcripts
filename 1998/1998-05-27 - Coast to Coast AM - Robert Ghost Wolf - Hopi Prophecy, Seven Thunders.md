@@ -1136,10 +1136,10 @@ All right, great. The third thunder is already occurred, and we're in the fourth
 Good morning from the High Desert. My guest is Native American Métis Robert Ghost Wolf. We're going to be talking about well, we are talking about the seven thunders. The first three have already occurred, and I'll briefly go over those. And we are now in the fourth. The fourth marks, according to prophecy, the point of no return. That's what I call it, anyway. A time during which, if you have not corrected your ways, what is to come is inevitable. We'll continue with all of that in a moment. Well, all right. The seven thunders. This is Native American prophecy, a lot of it Hopi prophecy you're hearing, and we have already gone through the first three thunders, and the first three thunders really have already occurred. For example, number one, testing nature to the limits. We've done that. Definitely have done that, haven't we? Second thunder, and I'm giving these are very short. There was much more to them. Are the ocean beginning to die, with marine life escaping to land? Sound familiar? The third thunder. The crossbreeding of animals will begin. Tampering with DNA will begin. Cloning. Cloning soulless people for slavery, flesh-eating viruses, no perceivable cure. In the third thunder, we are now in the fourth thunder, and Robert tells me that with the fourth thunder, in essence, I use the phrase the point of no return. In other words, by the time you're actually in the fourth thunder, it is going to go forward inevitably. Robert,
 
 [01:25:19] Robert Ghost Wolf:  
-What is going to occur cannot be reversed; it can only be softened. We can change the outcome, the
+What is going to occur cannot be reversed; it can only be softened. We can change the outcome.
 
 [01:25:27] Art Bell:  
-Degree of it,
+The degree of it.
 
 [01:25:28] Robert Ghost Wolf:  
 The degree of it, if we catch hold of what the fourth thunder is all about, and it comes back. We're not quite through with the third thunder yet,
@@ -1859,10 +1859,10 @@ Yes,
 And that's not going to go away for a while. And as these volcanoes begin to increase in activity, I mean they're already erupting, but as they begin to explode and move around, things are going to get very volatile down there, and you're going to see a lot of flooding in around the delta areas because you're going to have that whole Mississippi Valley, that whole Mississippi River is going to be very strongly affected, and so will the Great Lakes, because as the volcanoes start to increase in their activity, the temperature is going to like really go up. We're already, I mean, the ice is receding at such a rate you can almost watch it.
 
 [02:37:39] Art Bell:  
-Oh, it's true. You
+Oh, it's true.
 
 [02:37:40] Robert Ghost Wolf:  
-up in Alaska? You can go. Five years ago, it's back 40, 50 feet from where it was.
+I mean, you go up in Alaska, You can go. Five years ago, it's back 40, 50 feet from where it was.
 
 [02:37:45] Art Bell:  
 Oh, glaciers worldwide. There was just a science report on this. They're disappearing, actually. Disappearing.
