@@ -3340,7 +3340,13 @@ Now, if you take the year, which is 2001,
 Had the '57 Chevy. Yes, 2001.
 
 [02:16:23] Caller 20 (Astor):  
-Let's take the year 2001. Let me see. Let's add 666 to the year 2001.
+Let's take the year 2001.
+
+[02:16:25] Art Bell:  
+Let me see. 2001.
+
+[02:16:25] Caller 20 (Astor):  
+Let's add 666 to the year 2001.
 
 [02:16:28] Art Bell:  
 All right.
@@ -4360,9 +4366,15 @@ At some point, they self-actualize. Now they're smart enough. It's smart enough 
 What an incredible thought! In other words, you're telling me that we don't, as in human biological human beings, invent time travel, but rather a machine, a computer, does it?
 
 [02:46:42] Caller 29:  
-Right. Well, it also ties in with the Bible because I think people. And doesn't the beast right? Well, I'm saying that it. Look, people try to think of the devil as the man with cloven hooves, red skin, and pointed ears in Hades. What if it's just a force, an entity? This would also explain the photograph. What if it doesn't matter if it was George Al Gore?
+Right. Well, it also ties in with the Bible because I think people have-
 
-[02:46:58] Art Bell:  
+[02:46:44] Art Bell:  
+And doesn't- the beast, right?
+
+[02:46:47] Caller 29:  
+Well, I'm saying that it- Look, people try to think of the devil as the man with cloven hooves, red skin, and pointed ears in Hades. What if it's just a force, an entity? This would also explain the photograph. It didn't matter if it was Bush or Al Gore.
+
+[02:46:55] Art Bell:  
 What if it's a super Pentium?
 
 [02:47:00] Caller 29:  

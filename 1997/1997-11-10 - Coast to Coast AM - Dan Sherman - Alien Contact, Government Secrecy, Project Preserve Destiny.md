@@ -1667,10 +1667,10 @@ I always like saying that. All right, Dan. I have two questions for you, and I'l
 All right.
 
 [01:56:29] Caller 5 (Mike):  
-After the answer. And number one is, when did such projects begin and end, if ever? And how would you know if you were participate participated in one of these projects, willingly or unwillingly? I'll hang up for the answer. Thank you.
+After the answer. And number one is, when did such projects begin and end, if ever? And how would you know if you were participate participated in one of these projects, willingly or unwillingly? I'll hang up for the answer. Thank you. Bye.
 
-[01:56:43] Art Bell:  
-Bye. Okay. Well, I'm not sure I understand the questions. When did they begin? When did they end?
+[01:56:44] Art Bell:  
+Okay. Well, I'm not sure I understand the questions. When did they begin? When did they end?
 
 [01:56:49] Dan Sherman:  
 Well, I can kind of elaborate a little bit on when the actual communication phase began. My commander said that physiologically we weren't at our prime as communicators until we were about 25 years old, and that's about the time that I was recruited into it.

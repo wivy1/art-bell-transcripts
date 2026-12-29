@@ -1497,10 +1497,16 @@ Not if he's- not if it's a federal contract.
 Well, then you have to play by a different set of rules, don't you?
 
 [01:52:08] Caller 8 (Charles):  
-Exactly. That's what Chris is talking about.
+Exactly, and that's what Bill Clinton is talking about.
 
 [01:52:08] Caller 9 (DJ):  
-Yes, you do. And let's take an example, Charlie.
+According to the affirmative action laws, yes, you do.
+
+[01:52:10] Caller 8 (Charles):  
+And the different set of rules for that federal contract-
+
+[01:52:11] Caller 9 (DJ):  
+Now let's say, for example, Charlie, if you-
 
 [01:52:13] Art Bell:  
 All right, all right, all right, all right. I'm getting into the middle of this now. Time's up. It's- thank you both very much. That was a good spirited debate subject. Subject of worth giving it a little bit of time, so I did. And you're welcome to comment on it. And we'll be back with more.

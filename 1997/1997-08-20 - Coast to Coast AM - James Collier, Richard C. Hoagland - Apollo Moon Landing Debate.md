@@ -639,19 +639,31 @@ Because the stars are too damn dim.
 Okay, don't go any farther. I don't want to hear that's a too damn dim. You just said that the film was could take pictures that was so sensitive, and I'm going to get this tape back to Art Bell.
 
 [00:58:11] Richard C. Hoagland:  
-James, do the numbers. Sit down with a calculator and do the numbers. All right,
+James, do the numbers. Sit down with a calculator and do the numbers.
 
 [00:58:15] James Collier:  
-Okay, we won't go any farther.
+All right, all right. Okay, we won't go any farther.
 
 [00:58:16] Richard C. Hoagland:  
-No, no, no,
+All right?
+
+[00:58:16] James Collier:  
+There is no-
+
+[00:58:17] Richard C. Hoagland:  
+No, no, no, no. There's a-
 
 [00:58:17] James Collier:  
-The Earth would have had any stars in any NASA photo ever.
+If they would have had any stars in any NASA photo ever.
 
 [00:58:20] Richard C. Hoagland:  
-Wait a critical point, James. You asked a question. I'm going to answer. Go ahead. Stars, the brightest star in the sky, and I wish I had a table in front of me here. Something I have to do this for memory. Compared to the sun, is probably at least 1 million times dimmer than sunlight. The film that Charlie developed was only good for 10,000 to 1, not 1 million to 1. So you're basically photographing astronauts on a bright, sunlit landscape in broad daylight.
+Wait a critical point, James. You asked a question. I'm going to answer.
+
+[00:58:23] James Collier:  
+Go ahead.
+
+[00:58:25] Richard C. Hoagland:  
+Stars. The brightest star in the sky, and I wish I had a table in front of me here. Something I have to do this for memory. Compared to the sun, is probably at least 1 million times dimmer than sunlight. The film that Charlie developed was only good for 10,000 to 1, not 1 million to 1. So you're basically photographing astronauts on a bright, sunlit landscape in broad daylight.
 
 [00:58:52] James Collier:  
 Yeah, but

@@ -2110,10 +2110,10 @@ Yeah, but I, I thank God. Don't hold it to if you don't know what you're really 
 What exactly did you do?
 
 [02:01:44] Caller 24:  
-Well, you have to drink. Well, you don't have to drink blood, but to drink blood, you-it is all sexual. I mean, people do horrible things for sex, and
+Well, you have to drink. Well, you don't have to drink blood, but to drink blood, you-it is all sexual. I mean, people do horrible things for sex, and, um-
 
 [02:01:58] Art Bell:  
-Um-that's true.
+That's true.
 
 [02:01:59] Caller 24:  
 Yeah, that lady that's saying it wasn't-it is. It's

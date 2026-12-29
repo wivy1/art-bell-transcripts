@@ -3931,7 +3931,7 @@ I don't, but like I said, they don't live forever, but they do live longer.
 Do you feed, and how often do you need to feed?
 
 [02:48:08] Caller 31:  
-Well, only once a week. But I only killed one person. I was a vampire, so I don't kill my people that I run into. I just take a little bit of blood, not enough to kill them.
+Well, only once a week. But I only killed one person. I was a vampire, so I don't kill my people that I run into. I just take a little bit of their blood, not enough to kill them.
 
 [02:48:17] Caller 29:  
 He's getting more realistic all the time, Art.

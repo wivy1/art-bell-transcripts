@@ -2957,13 +2957,13 @@ But then as I go into that next speed range, rather than having the deficit of t
 Now, if I come up to Oregon, when you land, can I get an interview with you pretty quick, or will you concentrate on the networks and work your way down?
 
 [02:45:08] Brian Walker:  
-Well, you know what? I can sit here and say, in a perfect world, I would tell the networks to all the no, no,
+Well, you know what? I can sit here and say, in a perfect world, I would tell the networks to all take a hike, and-
 
 [02:45:15] Art Bell:  
-No,
+No, no, no, no. No.
 
-[02:45:15] Brian Walker:  
-No, but no, I really can't. You know what? I can only- If you're there, I'm going to give you an interview, and-
+[02:45:16] Brian Walker:  
+But no, I really can't. You know what? I can only- If you're there, I'm going to give you an interview, and-
 
 [02:45:21] Art Bell:  
 All right.
@@ -3680,9 +3680,12 @@ And I knew Tim a little bit.
 As you know, he was launched.
 
 [03:20:17] Caller 20 (Isometria):  
-He was launched, but finally,
+He was launched, but-
 
-[03:20:20] Brian Walker:  
+[03:20:19] Art Bell:  
+Finally.
+
+[03:20:19] Brian Walker:  
 And the Moody Blues do the song about him.
 
 [03:20:21] Caller 20 (Isometria):  

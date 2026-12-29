@@ -71,7 +71,13 @@ We're growing, and Saturday night is successful not just because we like to cons
 Wow! All right, I didn't see that one coming. I didn't hear about that one coming. That should be a fascinating interview, and that begins tomorrow night at various time zones. When?
 
 [00:22:41] Ian Punnett:  
-Right, six o'clock Western. You know, we go Pacific, and then to eight o'clock in the Midwest. But I mean, he, I've, Art, I've had, I have a stack of legal affidavits in my lap from things that he has explored either on his own or with his attorney, evidence, DNA, and an ongoing legal attempt to make his case in court that Charles Lindbergh got rid of the baby because of imperfections in the child, and-
+Right, six o'clock Western. You know, we go Pacific, and then-
+
+[00:22:45] Art Bell:  
+Right.
+
+[00:22:45] Ian Punnett:  
+to eight o'clock in the Midwest. But I mean, he, I've, Art, I've had, I have a stack of legal affidavits in my lap from things that he has explored either on his own or with his attorney, evidence, DNA, and an ongoing legal attempt to make his case in court that Charles Lindbergh got rid of the baby because of imperfections in the child, and-
 
 [00:23:15] Art Bell:  
 That's incredible.

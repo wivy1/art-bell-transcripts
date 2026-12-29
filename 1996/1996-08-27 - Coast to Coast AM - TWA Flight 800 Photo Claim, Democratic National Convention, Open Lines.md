@@ -3501,10 +3501,10 @@ I want a decent wage for the middle class, where they don't have both the husban
 What would you say to a company that's considering opening a plant, for example, in Mexico? Would you say no? You can't do that.
 
 [03:19:24] Caller 48:  
-I'd say that, you know, where did this- This company got to its position in this country through having the breaks benefits of being in this country. I say that they have a responsibility to give it back to keep generating wealth for this country for everyone in this country. I say that if if if it's going to well,
+I'd say that, you know, where did this- This company got to its position in this country through having the breaks benefits of being in this country. I say that they have a responsibility to give it back to keep generating wealth for this country for everyone in this country. I say that if it's going to, um-
 
 [03:19:46] Art Bell:  
-Listen. I wish we had more time for this, but my program is ending. So you're going to get the honors this morning.
+Well, listen, I wish we had more time for this, but my program is ending. So you're going to get the honors this morning.
 
 [03:19:53] Caller 48:  
 You let me do this.
