@@ -104,7 +104,13 @@ Yeah, it definitely goes down much further.
 Now you also told me that the USGS apparently threw some dye into the hole.
 
 [00:02:48] Robert McCallum:  
-Yeah. Now, like I said I haven't found any of these reports yet. I'm still looking for them. But the what I was told was that they had placed dye in the hole. Right. And it is right next to a lake. You can see it in the picture. It's on the left-hand side of the hole there in the picture, is the lake.
+Yeah. Now, like I said I haven't found any of these reports yet. I'm still looking for them. But the what I was told was that they had placed dye in the hole.
+
+[00:03:00] Art Bell:  
+Right.
+
+[00:03:00] Robert McCallum:  
+And it is right next to a lake. You can see it in the picture. It's on the left-hand side of the hole there in the picture, is the lake.
 
 [00:03:07] Art Bell:  
 Right.

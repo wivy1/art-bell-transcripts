@@ -356,7 +356,13 @@ Yeah, aren't you sort of in a way like a high-class aviation paparazzi?
 Well, I suppose so. Without the kind of the kick down door element, I hope. I've always believed in a kind of softly, softly approach to my subject matter and my interviewees. But yeah, I guess in a sense-
 
 [00:51:39] Art Bell:  
-But if the door, Nick, is left open, yes, right.
+But if the door, Nick, is left open-
+
+[00:51:43] Nick Cook:  
+Yes.
+
+[00:51:44] Art Bell:  
+Right?
 
 [00:51:45] Nick Cook:  
 Well, if the door is left open, if the door is closed, I mean, in this business, it's difficult to go around kicking them in.
