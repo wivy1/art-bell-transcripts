@@ -170,7 +170,13 @@ Top of the hour, coming up: Dan Aykroyd and David Sereda. Let's see, where was I
 By the way, we have got a really, really, really, really cool photo for you to see. If you'll go to my website, we've got a link to it, and it's called "Why Did the Salmon Cross the Road?" And here is- here's this salmon, this monster of a salmon crossing the road. Now, there's been a little bit of flooding going on. It says a male chum salmon tries to get across the Skokomish Valley Road to re-enter the Skokomish River and continue its journey to the salmon hatchery upstream. The fish and the others along the side of the road seem to wait for the wake of a passing vehicle to make their dash across the road. And this was a photograph taken by a Seattle photographer for the newspaper there, and so we've got a link to the page. Seattle Times. Harley Soltes, S-O-L-T-E-S, took the photograph, and it's amazing. God, it's amazing. Here are all these salmon waiting on the side of the road in some standing water for their shot to cross the road. And here, this guy is taking his shot as a car is coming down the street. And this is one big mama of a salmon. So they cross roads to get in streams, and we've got the photograph to prove it. Now, how do you get the photograph? Everybody's going to ask me. It's really a cool photo. You go to my website `artbell.com`. You click on What's New, and then you make your cursor go up instead of down. When it goes up, you go to News, News, and other websites, and it is the first listed link. Why did the salmon cross the road? It's worth seeing. I mean, it's an amazing, amazing photograph, absolutely amazing. This fish is just wiggling his way across the road. I wouldn't believe this unless I've seen it for myself. And there's a whole line of them waiting their chance to go across. God, amazing! All right, back to open lines. First-time caller line, you're on the air. Hi.
 
 [00:25:12] Caller 4 (Jeff):  
-Hi, Art. Yes. It's great to talk to you. It's Jeff in White Plains, New York.
+Hi, Art.
+
+[00:25:13] Art Bell:  
+Yes.
+
+[00:25:14] Caller 4 (Jeff):  
+It's, it's great to talk to you. It's Jeff in White Plains, New York.
 
 [00:25:17] Art Bell:  
 Oh, welcome.
@@ -1816,7 +1822,13 @@ Right? And they talk about it.
 Yeah, they talk about it.
 
 [02:46:01] Dan Aykroyd:  
-Yeah, we don't. And the Brazilian defense guy there, who was in the last couple of years speaking about his activities and his studies and the investigations that he undertook.
+Yeah.
+
+[02:46:02] Art Bell:  
+But we don't.
+
+[02:46:02] Dan Aykroyd:  
+And the Brazilian defense guy there, who was in the last couple of years speaking about his activities and his studies and the investigations that he undertook.
 
 [02:46:12] Art Bell:  
 Well, listen, you two, we're out of show. We're out of time. Boy, that went fast. That was three hours. Boom, just like that.

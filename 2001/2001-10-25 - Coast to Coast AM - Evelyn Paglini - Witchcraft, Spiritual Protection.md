@@ -80,7 +80,13 @@ Hello.
 Hello.
 
 [00:15:00] Caller 3 (Stephen):  
-Art. Yes. Uh huh. I thought I was on the first-time caller line.
+Art?
+
+[00:15:01] Art Bell:  
+Yes.
+
+[00:15:01] Caller 3 (Stephen):  
+Uh-huh. I thought I was on the first-time caller line. Sorry.
 
 [00:15:04] Art Bell:  
 No, you're on the West. Are you a first-time caller?
@@ -143,13 +149,25 @@ Have you been studying under Richard C. Hoagland?
 No, I haven't. So my last thought is, and then I'll hang up. Is that with a plane crashing into the Pentagon, what is the thought form that went into the grid or the dodecahedron of the planet?
 
 [00:17:06] Art Bell:  
-All right, or the collective consciousness of the planet. I don't know. It certainly was a really, really, really major event, wasn't it? So I'm not surprised that it created the spike it did in the graph on September 11th. Not surprised one bit. Okay, first-time caller line, you are on the air now. Hello.
+All right, or the collective consciousness of the planet. I don't know. It certainly was a really, really, really major event, wasn't it? So I'm not surprised that it created the spike it did in the graph on September 11th. Not surprised one bit. Okay, first-time caller line, you are on the air now.
+
+[00:17:32] Caller 4 (Damian):  
+Hello?
+
+[00:17:33] Art Bell:  
+Hello.
 
 [00:17:33] Caller 4 (Damian):  
-Hello. Oh yes, I got it. Hey, oh hold on, let me turn off my radio, okay?
+Oh yes, I got on. Hey, oh hold on, let me turn off my radio, okay?
 
 [00:17:36] Art Bell:  
-Oh, yeah, thanks. That's a must. Yes, first thing all callers should do: turn off radio. Okay, all right, that's all right. Where are you?
+Oh, that's-
+
+[00:17:37] Caller 4 (Damian):  
+Yeah, thanks.
+
+[00:17:37] Art Bell:  
+That's a must. Yes, first thing all callers should do: turn off radio. Okay, all right, that's all right. Where are you?
 
 [00:17:46] Caller 4 (Damian):  
 I'm in Pomona, California. My name's Damian. And I've been listening since boy, high school. I'm about 23 right now. Actually, 24. I just had my birthday. Well, anyway, Art, I wanted to mention something that on your website for about oh since earlier this year, remember how you were having the timeline people calling up a time?
@@ -209,7 +227,13 @@ Well, okay, I'll accept that. But again, you know, just on the basis of one pred
 Haunts me, haunts me. This is Coast to Coast AM.
 
 [00:20:18] Art Bell:  
-Right, here we go once again into the night. First-time caller line, you're on the air. Hello. Hello. Yes, yes.
+Right, here we go once again into the night. First-time caller line, you're on the air. Hello.
+
+[00:20:24] Caller 5:  
+Art?
+
+[00:20:24] Art Bell:  
+Hello. Yes, yes.
 
 [00:20:26] Caller 5:  
 I'm loving the show.
@@ -1397,10 +1421,16 @@ Ah, when in my youth, again, it's very difficult when someone touches a member o
 I'm kind of curious what you did to them.
 
 [01:27:21] Evelyn Paglini:  
-Well, don't want to talk about it.
+Well.
 
 [01:27:23] Art Bell:  
-Don't want to talk about it. Okay.
+Don't want to talk about it.
+
+[01:27:24] Evelyn Paglini:  
+Don't want to talk about it.
+
+[01:27:26] Art Bell:  
+Okay.
 
 [01:27:28] Evelyn Paglini:  
 Let's just say that they certainly paid very, very dearly. And unfortunately, first I took every person around them, and then them. I made them watch.
@@ -1904,10 +1934,10 @@ Yes. This is the old ways. This is the old traditions.
 Okay. Wildcard line. You're on the air with Dr. Paglini. Hello. Hello.
 
 [01:51:31] Caller 17 (Cliff):  
-Hello.
+Hello. Yes, sir.
 
-[01:51:31] Art Bell:  
-Yes, sir. Yes. Yes.
+[01:51:32] Art Bell:  
+Yes. Yes.
 
 [01:51:33] Caller 17 (Cliff):  
 Yes, Art. My question is-is this or let me tell you a little background first.
@@ -2681,13 +2711,19 @@ Okay. Well, I've already sent you an email. I've been looking more.
 Yeah, more than happy to answer it. Just make sure you have some patience because it took me a little over a month to get back to most of them.
 
 [02:28:01] Art Bell:  
-And the email address is `qep@msn.com`. Question: Evelyn Paglini. That's `qep@msn.com`. Easy.
+And the email address is `qep@msn.com`. Question: Evelyn Paglini. That's `qep@msn.com`. Easy. All right?
 
 [02:28:11] Evelyn Paglini:  
-All right. Just people have patience.
+Just people have patience.
 
 [02:28:13] Art Bell:  
-All right, caller. Thank you. Uh-huh. Take care. Wildcard line. You're on the air with Dr. Evelyn Paglini. Hello.
+All right, caller. Thank you.
+
+[02:28:14] Caller 30 (Ryan):  
+Uh-huh.
+
+[02:28:15] Art Bell:  
+Take care. Wildcard line. You're on the air with Dr. Evelyn Paglini. Hello.
 
 [02:28:19] Caller 31 (Corey):  
 Hi. Yes, I have the question for her.

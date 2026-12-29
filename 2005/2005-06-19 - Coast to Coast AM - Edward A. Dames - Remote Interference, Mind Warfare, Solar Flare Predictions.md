@@ -154,13 +154,13 @@ Hey, Art. This is Brian from Oakland.
 Brian from Oakland. Yes, sir.
 
 [00:20:08] Caller 3 (Brian):  
-Yeah, I wanted to make a comment about the new podcast.
+Yeah, I wanted to make a comment about the new podcast. You know,
 
 [00:20:12] Art Bell:  
-You know, the podcast. Oh man, I've been getting email about the podcast.
+Oh, the podcast. Oh man, I've been getting email about the podcast. Yes.
 
 [00:20:17] Caller 3 (Brian):  
-Yes. Yeah. What I mean, can't - is there anything that we can do?
+Yeah. What if - I mean, can't - is there anything that we can do to help?
 
 [00:20:21] Art Bell:  
 No, I tell you exactly what's up, man. I bitched myself. I called the network and I said, "Hey, what the hell's up with this? You can't take the bumper music out of the show. It's like cutting the right arm off." You know, we use bumper music. I do anyway. I use bumper music to sort of accent whatever I'm doing at the time. And here's the deal: if they put the music in the pod thing broadcast, then they have to pay this enormous, outrageous fee that would then have to be passed on to the podcast users. And so instead of doing that, they chop it out, which is rough, but it makes it affordable for podcast users. So that's what they were faced with. You know, either charge them a lot more or take out the music and just give you the meat.
@@ -937,7 +937,13 @@ And they pretended like they didn't hear me, which I thought was interesting.
 Really? Huh. You know, I can understand that because here in America, if you encountered a Russian and he told you he used to be a Russian spy, you'd kind of go whoa. So I would imagine that's the equivalent sort of not speaking is a whoa.
 
 [00:56:40] Edward A. Dames:  
-No, I think I've talked to intelligence officers who spied on us, and we've had good conversations and acknowledged each other's profession, former profession. I still my profession, but not in the U.S. government.
+No, I think I've talked to intelligence officers who spied on us, and we've had good conversations and acknowledged each other's profession, former profession.
+
+[00:56:54] Art Bell:  
+Oh, really?
+
+[00:56:54] Edward A. Dames:  
+Actually still my profession, but not in the U.S. government.
 
 [00:56:57] Art Bell:  
 Have you actually talked to people who were in the Russian mind spy unit?

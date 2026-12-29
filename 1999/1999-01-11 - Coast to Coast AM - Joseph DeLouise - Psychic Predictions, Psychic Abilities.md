@@ -1621,7 +1621,7 @@ I don't see any damage.
 No damage.
 
 [01:47:03] Joseph DeLouise:  
-It could hit the lawn. It could hit you know. There's a lot of space there. But the scare that they can do that, and I also, you listen, this is one of them that Hussein is going to try. Well, he's going to try to take Kuwait again without any problems. It's only a matter of time. And you know, you were talking about this big machine that digs tunnels.
+It could hit the lawn. It could hit you know. There's a lot of space there. But the scare that they can do that, and I also feel - listen, this is one of them that Hussein is going to try. Well, he's going to try to take Kuwait again without any problems. It's only a matter of time. And you know, you were talking about this big machine that digs tunnels.
 
 [01:47:29] Art Bell:  
 That's right.

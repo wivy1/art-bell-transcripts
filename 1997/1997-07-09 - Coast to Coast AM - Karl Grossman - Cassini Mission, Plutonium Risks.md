@@ -245,7 +245,13 @@ Some or all structures
 In New York or L.A.
 
 [00:31:33] Karl Grossman:  
-This is going to take quite a lot of work. Relocate affected population permanently. NASA without tax money, and they're talking about relocating affected population permanently. I mean, the Cassini mission is to cost $3.4 billion. It's the single most expensive space shot ever. I mean, that's a lot of our tax money.
+This is going to take quite a lot of work. Relocate affected population permanently.
+
+[00:31:41] Art Bell:  
+Um, what? What?
+
+[00:31:41] Karl Grossman:  
+NASA without tax money, and they're talking about relocating affected population permanently. I mean, the Cassini mission is to cost $3.4 billion. It's the single most expensive space shot ever. I mean, that's a lot of our tax money.
 
 [00:31:58] Art Bell:  
 What would it cost to relocate everybody in New York City?

@@ -1525,7 +1525,13 @@ Doctor Goldberg, thanks for coming on the show. First of all, Art, I'd like to, 
 Sure, go ahead.
 
 [02:01:07] Caller 17 (Jim):  
-The comment I'd like to make is again, thanks for the show Friday night with John Lear. That was the most intense show you've ever done, and it seems to fall in line with a lot of what Doctor Goldberg's talking about, the soul being a universal thing that just carried simply by- housed by people, whatever, extraterrestrials. He touched on that a little bit. That was most interesting.
+The comment I'd like to make is again, thanks for the show Friday night with John Lear.
+
+[02:01:13] Art Bell:  
+Sure.
+
+[02:01:13] Caller 17 (Jim):  
+That was the most intense show you've ever done, and it seems to fall in line with a lot of what Doctor Goldberg's talking about, the soul being a universal thing that just carried simply by- housed by people, whatever, extraterrestrials. He touched on that a little bit. That was most interesting.
 
 Okay, the main questions I have for Doctor Goldberg. Doctor Goldberg, hey, how's it going?
 

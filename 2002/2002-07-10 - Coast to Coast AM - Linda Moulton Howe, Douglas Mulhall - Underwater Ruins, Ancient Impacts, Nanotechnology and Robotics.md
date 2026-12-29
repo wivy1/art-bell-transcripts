@@ -904,8 +904,14 @@ Yeah, I don't have one.
 [02:04:04] Douglas Mulhall:  
 Well, the wall. Well, actually, you know, I'll give you an example: is Sony's robot, the pet robot.
 
+[02:04:11] Art Bell:  
+Yeah, that's all it is, though.
+
+[02:04:11] Douglas Mulhall:  
+AIBO.
+
 [02:04:12] Art Bell:  
-Yeah, that's all I do. Yeah, I know. I've seen it.
+Yeah, I know. I've seen it.
 
 [02:04:13] Douglas Mulhall:  
 And they've just come on the market, and you have to forgive these guys for being out by 10 or 20 years. But there is one beautiful example. The Wall Street Journal, when we came to the millennium, talked about bad predictions, and they quoted Isaac Asimov, who said that at the turn of the millennium, we would be manufacturing factories, solar factories that would be manufacturing energy for our use. And they said, "Gee, that was wrong." Well, actually, it was right. There is a solar factory. It's up there in space, and it's being used to fuel the space station.
@@ -1235,10 +1241,10 @@ Oh, hi. You were talking about calcification, and I think you said nanobacteria 
 I think you should go to the Nanobac Labs website and read about it because they are the authority on it. And the short answer to your question is, a study has just been published that definitively shows that tetracycline can inhibit the development of nanobacteria. For further information, I suggest that you go to their website and they have a lot of really good data on it, and also there's a good article in Nanotechnology Magazine, which is `nanozine.com`, and they have another number of other articles on similar topics. So those are the two sources that I would go to.
 
 [02:43:43] Art Bell:  
-All right, East of the Rockies, you're on the air with Douglas Mulhall. Hi.
+All right, East of the Rockies, you're on the air with Douglas Mulhall. Hi. Hello.
 
 [02:43:48] Caller 4 (Robert):  
-Hello. Yes, Art.
+Yes, Art.
 
 [02:43:49] Art Bell:  
 Yes.

@@ -209,7 +209,13 @@ Okay.
 I don't know if you have time, but hey, okay. I don't know if I ever was abducted, but I know somebody who was, and I was a witness to this.
 
 [00:13:52] Art Bell:  
-You saw an abduction? You actually saw an abduction?
+You saw an abduction?
+
+[00:13:53] Caller 2 (Amelia):  
+Mm-hmm.
+
+[00:13:54] Art Bell:  
+You actually saw an abduction?
 
 [00:13:56] Caller 2 (Amelia):  
 Well, this is when I was a little kid.

@@ -890,7 +890,19 @@ Well, let's, for example, look at the Tesla-type technology that I believe was u
 I mean, how do we know this? Since we haven't discovered Atlantis.
 
 [01:12:03] James McCanney:  
-Well, there again, I believe that we have that it has been discovered in the South China Sea. The U.S. Navy, since the '90s, has been excavating there, and much of which the recent discoveries in Iraq, for example, relate back to electrical devices, including batteries. There, I always find it interesting, for example, that the first batteries invented in modern times, for example, the Edison battery, was a carbon copy of the ancient seawater batteries, and Edison used a slightly different chemical combination in his alkaline liquid batteries, but it was basically the same principle as the seawater battery.
+Well, there again, I believe that-
+
+[01:12:07] Art Bell:  
+We have?
+
+[01:12:08] James McCanney:  
+That it has been discovered in the South China Sea. The U.S. Navy, since the '90s, has been excavating there, and-
+
+[01:12:17] Art Bell:  
+Oh.
+
+[01:12:18] James McCanney:  
+And much of which the recent discoveries in Iraq, for example, relate back to electrical devices, including batteries. There, I always find it interesting, for example, that the first batteries invented in modern times, for example, the Edison battery, was a carbon copy of the ancient seawater batteries, and Edison used a slightly different chemical combination in his alkaline liquid batteries, but it was basically the same principle as the seawater battery.
 
 [01:12:57] Art Bell:  
 So, do you believe that he gleaned that concept from some archaeological digs?
@@ -1190,7 +1202,13 @@ Well, let's take an example of a hurricane, like say Floyd, big one.
 All right.
 
 [01:33:21] James McCanney:  
-That hurricane has enough energy in it. If you could say convert it to one to one with say a 25% efficiency that we normally have converting energy from one source into electricity, there's enough energy there to run our country for about a year.
+That hurricane has enough energy in it. If you could say convert it to one to one with say a 25% efficiency that we normally have converting energy from one source into electricity,
+
+[01:33:33] Art Bell:  
+Mm-hmm.
+
+[01:33:33] James McCanney:  
+there's enough energy there to run our country for about a year.
 
 [01:33:38] Art Bell:  
 Gotcha.

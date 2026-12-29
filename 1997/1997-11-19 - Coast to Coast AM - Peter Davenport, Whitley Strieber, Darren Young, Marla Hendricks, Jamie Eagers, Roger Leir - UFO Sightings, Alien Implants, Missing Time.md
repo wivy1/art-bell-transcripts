@@ -844,8 +844,11 @@ And then as you're watching the rainbow cloud, all of a sudden at the top of the
 [01:27:40] Art Bell:  
 So in other words, you all four of you, is that correct?
 
+[01:27:45] Jamie Eagers:  
+Yep.
+
 [01:27:45] Marla Hendricks:  
-Yep, four of us. Right.
+Four of us. Right.
 
 [01:27:46] Art Bell:  
 Actually did taping. Whitley, how long is the videotape?

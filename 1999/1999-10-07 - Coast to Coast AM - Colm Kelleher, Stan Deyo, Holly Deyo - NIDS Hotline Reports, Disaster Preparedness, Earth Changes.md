@@ -215,7 +215,19 @@ And the person who saw everything was again using a pair of night vision binocul
 Yes.
 
 [00:20:50] Colm Kelleher:  
-And it may be as simple as that, but that the key is that there's a lot happening in the infrared part of the spectrum that we're not actually seeing with our own eyes, but I would have thought that something that was blacking out the stars to that extent and was 60 feet in diameter and only 50 yards away should have been visible to the naked eye. Yeah, but it wasn't because I was as I was taking these long exposure infrared photographs, I was concentrating on the tripod and the camera, but I was looking up all the time to see that I was aiming properly, and I just did not see anything. So this person was standing 15 feet away from me, so it was a very interesting I thought lesson for coming up against corroborative evidence when you're talking to eyewitnesses and other investigations, because I'm a lot slower to, for example, dismiss the Oklahoma case I discussed based on the idea that the second person did not corroborate what the first person said.
+And it may be as simple as that, but that the key is that there's a lot happening in the infrared part of the spectrum that we're not actually seeing with our own eyes, but I would have thought that something that was blacking out the stars to that extent
+
+[00:21:09] Art Bell:  
+Yeah.
+
+[00:21:10] Colm Kelleher:  
+and was 60 feet in diameter and only 50 yards away should have been visible to the
+
+[00:21:17] Art Bell:  
+Naked eye.
+
+[00:21:17] Colm Kelleher:  
+Eye. Yeah, but it wasn't because I was as I was taking these long exposure infrared photographs, I was concentrating on the tripod and the camera, but I was looking up all the time to see that I was aiming properly, and I just did not see anything. So this person was standing 15 feet away from me, so it was a very interesting I thought lesson for coming up against corroborative evidence when you're talking to eyewitnesses and other investigations, because I'm a lot slower to, for example, dismiss the Oklahoma case I discussed based on the idea that the second person did not corroborate what the first person said.
 
 [00:22:08] Art Bell:  
 But I'm not. I'm still puzzling on what that suggests to us that there may be a metaphysical aspect of it. One person spiritually open to be able to see this, or it could be a control of the mechanism of whatever the hell it is that's out there, which would enable itself to be seen by one person but not another.
@@ -1863,7 +1875,13 @@ No, this was far more serious than that. This is communication they had, and the
 And they went ahead and went in.
 
 [02:33:32] Art Bell:  
-They went ahead and used what they used. You need to read the article.
+They went ahead and used what they used.
+
+[02:33:36] Caller 6 (Carl):  
+Yeah.
+
+[02:33:37] Art Bell:  
+You need to read the article.
 
 [02:33:39] Caller 6 (Carl):  
 By all means, you know. By the way, before I get on a roll here, I know the bass player that played on that "In the Year 2525."

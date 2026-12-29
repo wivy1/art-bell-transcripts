@@ -1375,8 +1375,8 @@ Now, now you tell me that Professor Van Flandern has seen these, right? And said
 [02:17:49] Richard C. Hoagland:  
 He actually started looking at the tetrahedron last night. I urged him before one of his briefings today, and he said, "I see it. I see it."
 
-[02:18:00] Art Bell:  
-For a change, Richard, I can agree and say the same thing. Oh my God, I see it! I see it! Finally, I see it!
+[02:17:58] Art Bell:  
+Yes, that's exactly- For a change, Richard, I can agree and say the same thing. Oh my God, I see it! I see it! Finally, I see it!
 
 [02:18:06] Richard C. Hoagland:  
 Well, one of the advantages is we're dealing with solid surfaces. We're not dealing with a lot of glass. There is glass down there, by the way, and I'm working on something now that's going to be even more mind blowing because I'm going to show you the reflections off the glass grid that's suspended above the city.
@@ -1421,13 +1421,19 @@ All ready. All right. One point, Art. The I did. I did see the photo. I just ran
 Yes, sir.
 
 [02:20:37] Edward A. Dames:  
-All the way to the right, where the where that the lines converge, the white lines converge that are overwritten on a photograph. Yes, sir. That's the structure I'm talking about on the small tetrahedron perched on that crater.
+All the way to the right, where the where that the lines converge, the white lines converge that are overwritten on a photograph.
+
+[02:20:45] Art Bell:  
+Yes, sir.
+
+[02:20:46] Edward A. Dames:  
+That's the structure I'm talking about on the small tetrahedron perched on that crater.
 
 [02:20:55] Art Bell:  
-Isn't that remarkable? I mean, that's just remarkable,
+Isn't that remarkable? I mean, that's just remarkable, Ed.
 
 [02:20:59] Edward A. Dames:  
-Start of something wonderful.
+Well, it's the start of something wonderful.
 
 [02:21:03] Art Bell:  
 Ah, it certainly is. I mean, these are just astounding photographs, and I think a lot of the people who, like me, have average eyes, not archaeological eyes, are going to this time go, "Oh my!" Now I see. Anyway, here we go. East of the Rockies, you are on the air with Major Ed Dames. Hi.

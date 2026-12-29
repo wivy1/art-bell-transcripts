@@ -819,7 +819,19 @@ Yes, yes. There are people, and of course, a good news for you as well as others
 It's roaring back, Doctor. Remember the old days when you'd see a kid going down the street with a transistor radio plastered to his ear. Okay, today they're plastered to hips and pocketbooks and they're called iPhones and Androids.
 
 [01:32:55] Neil deGrasse Tyson:  
-Yes, exactly, exactly with a Bluetooth headphone connection. You don't even see the device anymore. So, yeah. There's no end of communication on this. And by the way, just in case people haven't seen or heard an episode, just if I can spend 15 seconds describing the structure.
+Yes, exactly, exactly with a Bluetooth headphone connection.
+
+[01:32:59] Art Bell:  
+That's it.
+
+[01:32:59] Neil deGrasse Tyson:  
+You don't even see the device anymore.
+
+[01:33:01] Art Bell:  
+That's right.
+
+[01:33:01] Neil deGrasse Tyson:  
+So, so, so, yeah. There's no end of communication on this. And by the way, just in case people haven't seen or heard an episode, just if I can spend 15 seconds describing the structure.
 
 [01:33:14] Art Bell:  
 Go for it.

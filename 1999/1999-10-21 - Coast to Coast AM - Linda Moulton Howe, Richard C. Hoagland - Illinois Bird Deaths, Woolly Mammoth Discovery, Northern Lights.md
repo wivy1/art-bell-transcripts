@@ -83,13 +83,25 @@ And time will tell if we have been correct. There's a lot of things that I want 
 We don't have a lot of time, Richard. Based on what's happened to the two of us over recent times, I don't have any doubt. We'll leave it at that. Okay. All right. And that means not just you, but it means me too. They don't come after you for nothing, Richard. I don't think so. Yeah. Okay. All right. We do have a lot to talk about. I do want to get your comments. This amazing story now, just hours old, about the frozen body of a mammoth, a woolly mammoth, a full 60-ton adult woolly mammoth with green grass in the ice. Scientists going to take hair dryers and slowly, slowly, slowly melt the ice until they can get to the mammoth and the grass, for that matter. And then they are going to obviously have fresh meat, and they are going to get a full DNA sequence. And we may get a woolly mammoth. And I think you know more about how.
 
 [00:07:08] Richard C. Hoagland:  
-Well, I think this is an extraordinary step forward scientifically. I heard you discussing with Linda. There's a possible downside. I don't see it. In fact, I think this poor little guy, when he or she is born, little. Well, they start little. Is going to be definitely on the endangered list because, A, there will only be one,
+Well, I think this is an extraordinary step forward scientifically. I heard you discussing with Linda. There's a possible downside. I don't see it. In fact, I think this poor little guy, when he or she is born-
+
+[00:07:19] Art Bell:  
+Little?
+
+[00:07:20] Richard C. Hoagland:  
+Well, they start little. Is going to be definitely on the endangered list because, A, there will only be one,
 
 [00:07:28] Art Bell:  
 Yeah,
 
 [00:07:28] Richard C. Hoagland:  
-On the entire planet, and B, since, I mean, let's go through what they're going to do. They're going to try to get cells which will reproduce. They will basically do the same procedure they did with Dolly, the infamous sheep in Scotland, and they will then have to implant this genetic material in the nucleus of another animal, another kind of cell, to bring it to term. And they have chosen, as I understand from the literature, an elephant.
+On the entire planet, and B, since, I mean, let's go through what they're going to do.
+
+[00:07:33] Art Bell:  
+Okay.
+
+[00:07:33] Richard C. Hoagland:  
+They're going to try to get cells which will reproduce. They will basically do the same procedure they did with Dolly, the infamous sheep in Scotland, and they will then have to implant this genetic material in the nucleus of another animal, another kind of cell, to bring it to term. And they have chosen, as I understand from the literature, an elephant.
 
 [00:07:58] Art Bell:  
 An elephant.
@@ -125,7 +137,13 @@ And it will be a pristine virgin birth. Here's the problem. This little guy live
 Yeah, he faces that danger.
 
 [00:09:24] Richard C. Hoagland:  
-He faces an extraordinary danger, and they will have to keep him in isolation from even simple things.
+He faces an extraordinary danger,
+
+[00:09:26] Art Bell:  
+Sure.
+
+[00:09:26] Richard C. Hoagland:  
+and they will have to keep him in isolation from even simple things.
 
 [00:09:30] Art Bell:  
 What about though the unfrozen body of the fresh meated woolly mammoth that they're going to take the DNA sequencing from?

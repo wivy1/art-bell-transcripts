@@ -1295,7 +1295,13 @@ Excuse me, sir?
 Are you one of my students?
 
 [01:29:33] Caller 4 (Terrible Tim):  
-Yes. Yeah, I've been in your chat room, and it's Terrible Tim calling.
+Yes. Yeah, I've been in your chat room, and
+
+[01:29:36] Edward A. Dames:  
+Okay.
+
+[01:29:36] Caller 4 (Terrible Tim):  
+It's Terrible Tim calling.
 
 [01:29:38] Edward A. Dames:  
 All right.

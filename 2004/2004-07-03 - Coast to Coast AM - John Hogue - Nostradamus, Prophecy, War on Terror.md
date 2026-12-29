@@ -428,7 +428,13 @@ Well, there will be a time when there actually will be no prime minister, but fo
 Now, how does that happen, though? I mean, Israel has a constitution and so forth. So, how does this come to pass?
 
 [00:39:15] Caller 6 (Daniel):  
-Right. What happens is the government of Israel, as we know it today, the state of Israel, which is ruled by let's call it a non religious government, which historically has never occurred in Israel throughout its long 3,000-year history, will end.
+Right. What happens is the government of Israel, as we know it today, the state of Israel,
+
+[00:39:23] Art Bell:  
+Yes.
+
+[00:39:24] Caller 6 (Daniel):  
+which is ruled by let's call it a non religious government, which historically has never occurred in Israel throughout its long 3,000-year history, will end.
 
 [00:39:36] Art Bell:  
 Yeah, I've heard that already. I mean, I'm asking you the mechanism. How does it end? I mean, they just say we don't want any more government, and what?
@@ -1822,7 +1828,13 @@ Yes, very quickly. I'm not going to be there in that future. I kind of got that 
 Yes.
 
 [02:51:17] John Hogue:  
-But you know, half the world religions believe that we live only one life. The other half believe we live many lives. So there's a 50-50 chance that if you don't make the world today better, you may be reincarnated in your own mess. So make it better.
+But you know, half the world religions believe that we live only one life. The other half believe we live many lives. So there's a 50-50 chance
+
+[02:51:27] Art Bell:  
+Yeah.
+
+[02:51:27] John Hogue:  
+that if you don't make the world today better, you may be reincarnated in your own mess. So make it better.
 
 [02:51:33] Art Bell:  
 That's a whole nother program which we can surely do, John.

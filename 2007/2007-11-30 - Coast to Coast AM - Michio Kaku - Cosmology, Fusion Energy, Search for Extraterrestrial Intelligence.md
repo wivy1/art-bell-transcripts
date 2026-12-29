@@ -14,7 +14,19 @@ You want your Saturday night back yet? Is that what this is about?
 I don't want it back. No, no, it's all yours, buddy. And what do you have planned?
 
 [00:21:01] Ian Punnett:  
-Well, first of all, let me just say, always a pleasure to hear you on. And secondly, I had a, I thought you'd, I got to get this to you. A friend of mine named David Mack, who writes Daredevil and a couple of other comics. He's written a children's book. He sent me a copy of it to give to you for Asia Rayne. Ah, about a little girl who wants to be the vet for Bigfoot, Yeti, and Loch Ness Monster and other shy creatures.
+Well, first of all, let me just say, always a pleasure to hear you on. And secondly, I had a, I thought you'd, I got to get this to you. A friend of mine named David Mack, who writes Daredevil and a couple of other comics.
+
+[00:21:13] Art Bell:  
+Yeah.
+
+[00:21:14] Ian Punnett:  
+He's written a children's book. He sent me a copy of it to give to you for Asia Rayne.
+
+[00:21:20] Art Bell:  
+Aw.
+
+[00:21:21] Ian Punnett:  
+About a little girl who wants to be the vet for Bigfoot, Yeti, and Loch Ness Monster and other shy creatures.
 
 [00:21:30] Art Bell:  
 I know she wants to get to my Yeti. She keeps reaching out for him. Soon she'll be able to do it, and then my cats will learn real fear.
@@ -566,7 +578,19 @@ Oh well, for about a year. I graduated from Harvard, and I was looking for fello
 All right. Why, in your best guess, have we not been able to sustain a controlled fission reaction, fusion reaction?
 
 [00:58:07] Michio Kaku:  
-Yeah, well, it's very simple. The sun contracts by gravity because gravity is based on what I call monopoles. You know, single poles. Every rock, every piece of garbage on the Earth itself is a monopole, and gravity squeezes evenly. That's why the Earth is round. That's why the sun is round. But you see, magnetism has a north pole and a south pole. It's not a monopole at all. It's a dipole,
+Yeah, well, it's very simple. The sun contracts by gravity because gravity is based on what I call monopoles. You know, single poles. Every rock, every piece of garbage on the Earth itself is a monopole, and gravity squeezes evenly. That's why the Earth is round.
+
+[00:58:25] Art Bell:  
+Mm-hmm.
+
+[00:58:25] Michio Kaku:  
+That's why the sun is round.
+
+[00:58:26] Art Bell:  
+Right.
+
+[00:58:26] Michio Kaku:  
+But you see, magnetism has a north pole and a south pole. It's not a monopole at all. It's a dipole,
 
 [00:58:32] Art Bell:  
 Right?
@@ -704,7 +728,13 @@ Gas costs many times that amount in the United States. Get used to it. Okay. We'
 The question is, though, again, we are all geared up for the distribution of petrol and oil-based products. Can we really redo everything and have the economy survive that redo?
 
 [01:10:52] Michio Kaku:  
-Well, retooling is not going to be easy. You know, when Henry Ford and Thomas Edison had that famous contest about 100 years ago, Thomas Edison was backing electricity, and Henry Ford was backing gasoline internal combustion engines. People criticized Ford and said, "You're stupid. There's going to be a gas refueling station in every block, okay, cars are going to crash. People are going to die in flames when your gasoline-fired car crashes." Well, both predictions turned out to be true. 50,000 Americans die, 40,000 Americans die every year in car accidents and horrible deaths. And we have a gas, a gasoline pump in every block. So it came to pass. Now people are saying that hydrogen will kill you, and that we'll have to have hydrogen refueling stations every block. Well, that may come to pass too.
+Well, retooling is not going to be easy. You know, when Henry Ford and Thomas Edison had that famous contest about 100 years ago, Thomas Edison was backing electricity, and Henry Ford was backing gasoline internal combustion engines. People criticized Ford and said, "You're stupid. There's going to be a gas refueling station in every block, okay, cars are going to crash. People are going to die in flames when your gasoline-fired car crashes." Well, both predictions turned out to be true. 50,000 Americans die, 40,000 Americans die every year in car accidents and horrible deaths.
+
+[01:11:31] Art Bell:  
+Yes.
+
+[01:11:31] Michio Kaku:  
+And we have a gas, a gasoline pump in every block. So it came to pass. Now people are saying that hydrogen will kill you, and that we'll have to have hydrogen refueling stations every block. Well, that may come to pass too.
 
 [01:11:44] Art Bell:  
 But again, what you're describing is simply a stopgap measure, and that's going to be a hard political argument at best. Now maybe it's the only thing you can argue, but that's what it is, kind of a stopgap, right?
@@ -1091,7 +1121,13 @@ Well, yeah, we've got the whole VHF, UHF, and then microwave region to be lookin
 Yeah,
 
 [01:48:48] Art Bell:  
-And you know the hydrogen frequency is but one, and kept fairly clear for the purposes we're discussing right now. But my gosh, it could be virtually anywhere. So even these 350 telescopes are going to be looking at or near the hydrogen frequency.
+And you know the hydrogen frequency is but one, and kept fairly clear for the purposes we're discussing right now.
+
+[01:48:56] Michio Kaku:  
+Mm-hmm.
+
+[01:48:59] Art Bell:  
+But my gosh, it could be virtually anywhere. So even these 350 telescopes are going to be looking at or near the hydrogen frequency.
 
 [01:49:07] Michio Kaku:  
 That's right, and they're not going to look for laser frequencies, for example. You know, instead of having these radiations spread out as the inverse square law, you can have laser beams concentrate energy much more efficiently than electromagnetic spectrum. What they're looking for is waste heat. That is the second law of thermodynamics: waste electromagnetic radiation that leaks out. They're looking for the "I Love Lucy" transmissions that accidentally seep out into outer space, and you have no control over them, right? If these aliens communicate by laser beams, they'll be directed, and it'll be much more difficult to eavesdrop on their conversations if they use directed energy like lasers. But of course, you know our equipment is not sensitive to those frequencies, so that's why I only give it a few percent. But it's the best shot we've had since the beginning of this whole process back in the post-war era.

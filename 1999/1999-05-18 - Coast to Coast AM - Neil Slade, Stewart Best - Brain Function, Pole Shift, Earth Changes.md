@@ -808,7 +808,7 @@ Destruction.
 You mean dead?
 
 [00:48:53] Stewart Best:  
-Death. Yes.
+Death. Yes. Yes.
 
 [00:48:55] Art Bell:  
 Well, what would kill us?

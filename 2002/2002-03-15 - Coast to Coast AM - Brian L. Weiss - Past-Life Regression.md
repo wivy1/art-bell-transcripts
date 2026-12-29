@@ -167,7 +167,19 @@ It was something that we've never seen before. We've done quite a bit of reading
 You're pretty sure this wasn't a missile launch or an interception?
 
 [00:33:15] Caller 3 (Alan):  
-No, no, no, not at all, not at all.
+No, no.
+
+[00:33:16] Art Bell:  
+Okay.
+
+[00:33:16] Caller 3 (Alan):  
+No.
+
+[00:33:16] Art Bell:  
+All right.
+
+[00:33:16] Caller 3 (Alan):  
+No, not at all, not at all.
 
 [00:33:18] Art Bell:  
 And the times don't jive, and you stand by the same time and same description as the.
@@ -648,7 +660,13 @@ Where heart and lungs were implanted into a woman who then began to have the cra
 Yes.
 
 [01:08:22] Art Bell:  
-And you're also familiar with the concept of, or the possibility of genetic, some sort of genetic memory. So I wonder if you consider any of these anomalies, you know, as one possible answer for what you're finding.
+And you're also familiar with the concept of, or the possibility of genetic, some sort of genetic memory. So I wonder if you consider any of these-
+
+[01:08:35] Brian L. Weiss:  
+Well, I did, of course-
+
+[01:08:36] Art Bell:  
+These anomalies, you know, as one possible answer for what you're finding.
 
 [01:08:39] Brian L. Weiss:  
 Yes, as scientists, I have to look at other explanations. I always do this because if you don't do that, you're not acting in an intelligent way.
@@ -845,7 +863,13 @@ Yes, the belief in reincarnation was there for several centuries after Jesus, an
 How much do we know about that sit-down, the one that resulted in reincarnation being yanked, eliminated? I wonder. I wonder how much text was burned or shredded or whatever they did at the time.
 
 [01:22:19] Brian L. Weiss:  
-Yeah, probably a lot. The deletions were made. The largest library now of reincarnational literature is in the Vatican. We just don't have access to it, but that's where it is. Another approach I've taken is in Mirrors of Time, the newest book that I've written, and it's a smaller book. It has a CD of an actual regression in it. That is, people listening to the CD can have their own regressions. This is my way of increasing the N. You know, of getting people play the CD, have your own regressions, and let me know about it.
+Yeah, probably a lot. The deletions were made. The largest library now of reincarnational literature is in the Vatican. We just don't have access to it, but that's where it is. Another approach I've taken is in Mirrors of Time, the newest book-
+
+[01:22:34] Art Bell:  
+Yes.
+
+[01:22:35] Brian L. Weiss:  
+That I've written, and it's a smaller book. It has a CD of an actual regression in it. That is, people listening to the CD can have their own regressions. This is my way of increasing the N. You know, of getting people play the CD, have your own regressions, and let me know about it.
 
 [01:22:53] Art Bell:  
 Or wait, wait, wait, wait, wait. You say there's a regression. Do you mean? Do you mean that you on the CD actually take somebody into a state so that they have their own regression? Is that what you're telling me?
@@ -1298,7 +1322,13 @@ You should be proud. Yes, I remember debating on Larry King television show year
 Oh yes.
 
 [01:54:03] Brian L. Weiss:  
-Yeah, we had again some very vivid regressions, not of Larry, but of other people, and they showed that. And then they brought Randi out from the wings, different dressing rooms. You know how they do it, a kind of covert operation.
+Yeah, we had again some very vivid regressions, not of Larry, but of other people, and they showed that. And then they brought Randi out from the wings.
+
+[01:54:15] Art Bell:  
+The-
+
+[01:54:15] Brian L. Weiss:  
+Different dressing rooms. You know how they do it, a kind of covert operation.
 
 [01:54:19] Art Bell:  
 The not-so-amazing Randi.

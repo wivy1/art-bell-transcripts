@@ -701,10 +701,10 @@ Right, and you know we did a simple test that we kind of talked about in the las
 How frequently does that occur?
 
 [00:49:52] Seth Shostak:  
-Well, every couple of days, you get a source that you know passes a lot of the tests, and in fact, it kind of sets the threshold, the sensitivity for the experiment, because if it was too much more often than that, you'd probably go batty. So you know you kind of crank up the sensitivity till it beeps at you that often, but it happens every couple of days, and then what the telescope does is it moves off the source. In other words, you're pointing at some star system, right? Some nearby star, 50 light years away or something. Right.
+Well, every couple of days, you get a source that you know passes a lot of the tests, and in fact, it kind of sets the threshold, the sensitivity for the experiment, because if it was too much more often than that, you'd probably go batty. So you know you kind of crank up the sensitivity till it beeps at you that often, but it happens every couple of days, and then what the telescope does is it moves off the source. In other words, you're pointing at some star system, right? Some nearby star, 50 light years away or something.
 
-[00:50:21] Art Bell:  
-Right.
+[00:50:20] Art Bell:  
+Right. Right.
 
 [00:50:21] Seth Shostak:  
 And you're getting this signal. So you say, well, now if that's ET, then I can prove that by moving the antenna half a degree or a degree away and make sure that the signal goes away.

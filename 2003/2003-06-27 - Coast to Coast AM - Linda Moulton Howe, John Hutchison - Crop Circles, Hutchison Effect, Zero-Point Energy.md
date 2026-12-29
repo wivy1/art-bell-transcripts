@@ -1573,7 +1573,19 @@ All right, we had a lot of samples that were analyzed by the Max Planck group, a
 You mean objects after they had done some of this?
 
 [01:43:25] John Hutchison:  
-They have wood inside of them, blocks of wood. There's a big silence there at the other end. There are blocks of wood, pieces of wood inside of the material.
+They have wood inside of them, blocks of wood.
+
+[01:43:32] Art Bell:  
+What now?
+
+[01:43:33] John Hutchison:  
+There's a big silence there at the other end there, Art.
+
+[01:43:35] Art Bell:  
+Yeah, well-
+
+[01:43:35] John Hutchison:  
+Blocks of wood, pieces of wood inside of the material.
 
 [01:43:36] Art Bell:  
 What kind of material inside of what?
@@ -2515,7 +2527,13 @@ That yeah? Because I like history and I like to study history. Electrical mechan
 Yes,
 
 [02:24:42] John Hutchison:  
-Made out these transistors out of iron sulfide and some other metals, and this thing was able to draw in a lot of energy and power light bulbs. Documented in the book called, I think it was called, "The Sea of Energy." But it happened. I mean, this event happened. But why? It's you know, why does it disappear?
+Made out these transistors out of iron sulfide and some other metals, and-
+
+[02:24:51] Art Bell:  
+Mm-hmm.
+
+[02:24:52] John Hutchison:  
+This thing was able to draw in a lot of energy and power light bulbs. Documented in the book called, I think it was called, "The Sea of Energy." But it happened. I mean, this event happened. But why? It's you know, why does it disappear?
 
 [02:25:02] Art Bell:  
 I don't know, John.

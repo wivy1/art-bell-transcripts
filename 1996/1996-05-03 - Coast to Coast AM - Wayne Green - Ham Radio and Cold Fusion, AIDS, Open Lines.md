@@ -434,7 +434,7 @@ What was upsetting him?
 Well, it was about the supposed alien artifacts from Roswell.
 
 [00:38:34] Wayne Green:  
-Yes. Right.
+Oh, yes. Right.
 
 [00:38:35] Art Bell:  
 And I just can't imagine General LeMay, Curtis LeMay, reacting that way if there's not something to it.
@@ -1343,7 +1343,13 @@ Well, I've had it now for almost 60 years. So yeah, I guess so.
 60 years. Wow. Do you know I was once W2CKS, Wayne?
 
 [01:26:12] Wayne Green:  
-Oh, be darned. Well, I know you're now W6OBB. That's right. Right.
+I'll be darned. Well, I know you're now W6OBB.
+
+[01:26:15] Art Bell:  
+That's right.
+
+[01:26:16] Wayne Green:  
+Right.
 
 [01:26:17] Art Bell:  
 All right. Look, I I have I've taken you all over the map here, Wayne. I want to give you a chance to light up any topic you would like. I know there are some things close to your heart. So
@@ -2912,7 +2918,13 @@ Pardon.
 I say, why should I be cheap about it?
 
 [02:11:19] Caller 10:  
-Sure. Okay. When I transfer the heat energy, I'm going to try that experiment. What would be the easiest way to transfer the energy to usable energy?
+Sure. Okay. When I transfer the heat energy, I'm going to try that experiment.
+
+[02:11:24] Wayne Green:  
+Mm-hmm.
+
+[02:11:24] Caller 10:  
+What would be the easiest way to transfer the energy to usable energy?
 
 [02:11:29] Wayne Green:  
 Well, you want to build a little something a little bit larger than a glass on the table for that.
@@ -3454,13 +3466,28 @@ Hello, Art Bell.
 Hello.
 
 [02:28:36] Caller 18:  
-Boy, it's been a long time. Wayne Green. Yeah. I'm a sightless ham operator, and I'm wondering if there would be possible for you to somehow or another get your ' 73 magazine recorded for we sightless hams who can't avail ourselves of that.
+Boy, it's been a long time. Wayne Green.
+
+[02:28:39] Wayne Green:  
+Yeah.
+
+[02:28:39] Caller 18:  
+I'm a sightless ham operator, and I'm wondering if there would be possible for you to somehow or another get your ' 73 magazine recorded for we sightless hams who can't avail ourselves of that.
 
 [02:28:52] Art Bell:  
 It's a good point, Wayne. It's not that hard to do.
 
-[02:28:55] Caller 18:  
-Right. We used to have that, and I think the service finally it didn't have enough customers, so they gave up on it. Have you ever considered going through something like the Library of Congress or the American Printing House for the Blind or something like that? Well, I don't know much about it. Okay. I would like to do that, and can I just get somebody to send you a letter for me and get a list of all this stuff you have available? And
+[02:28:55] Wayne Green:  
+Right. We used to have that, and I think the service finally it didn't have enough customers, so they gave up on it.
+
+[02:29:02] Caller 18:  
+Have you ever considered going through something like the Library of Congress or the American Printing House for the Blind or something like that?
+
+[02:29:08] Wayne Green:  
+Well, I don't know much about it.
+
+[02:29:09] Caller 18:  
+Okay. I would like to do that, and can I just get somebody to send you a letter for me and get a list of all this stuff you have available? And
 
 [02:29:17] Wayne Green:  
 You bet, I've got a list available.
@@ -3814,7 +3841,13 @@ I do. We bring it back in tubs.
 Right. I'm still getting letters every day, from when I was on in November.
 
 [02:39:29] Art Bell:  
-No kidding. No kidding. Now you're going to get lots more mail, and your fax number again.
+No kidding.
+
+[02:39:30] Wayne Green:  
+No kidding.
+
+[02:39:30] Art Bell:  
+Well, now you're going to get lots more mail, and your fax number again.
 
 [02:39:36] Wayne Green:  
 603.
@@ -4315,7 +4348,7 @@ Has that that that has been approved by FDA?
 That's right. I believe FDA has or is in the process of approving it right now. Yes.
 
 [02:57:34] Caller 31 (Val):  
-Huh. So it will be out within a matter of months.
+Mm-hmm. So it will be out in- within a matter of months?
 
 [02:57:37] Art Bell:  
 Yes.
@@ -4405,7 +4438,13 @@ All right. Well, yeah. There's nothing in this letter about that. As a matter of
 Hello, Mister Bell. This is Mike in Casper, Wyoming.
 
 [03:04:04] Art Bell:  
-Hello, Mike. Good night. Yes, sir.
+Hello, Mike.
+
+[03:04:05] Caller 33 (Mike):  
+-tonight?
+
+[03:04:06] Art Bell:  
+Yes, sir.
 
 [03:04:06] Caller 33 (Mike):  
 Yeah, I've got a question. Have you ever considered putting yourself on a pseudo subcarrier of USSB? I'm sure there's got to be a channel out there with space for you on one of their foreign language broadcasts.

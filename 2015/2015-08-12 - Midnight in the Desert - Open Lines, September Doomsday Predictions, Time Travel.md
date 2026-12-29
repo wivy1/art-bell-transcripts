@@ -2651,7 +2651,13 @@ No, what happens now is each family member individually sits around with their i
 Right. So people like me, who have built their career on being an expert on being an artful director of the news, we're looking at a future of internet-based news, not television news.
 
 [02:06:23] Art Bell:  
-It's so obvious. Yes. Oh, you know, television will still be here. Don't worry too much. The difference is that television. Well, for example, as you know, probably, DirecTV was just eaten by AT&T, right? And it's my understanding that as of now, beginning now or a few days ago, you could watch all of your DirecTV channels on the internet.
+It's so obvious. Yes. Oh, you know, television will still be here. Don't worry too much. The difference is that television. Well, for example, as you know, probably, DirecTV was just eaten by AT&T, right?
+
+[02:06:37] Caller 23 (John):  
+Mm-hmm.
+
+[02:06:37] Art Bell:  
+And it's my understanding that as of now, beginning now or a few days ago, you could watch all of your DirecTV channels on the internet.
 
 [02:06:48] Caller 23 (John):  
 Right.

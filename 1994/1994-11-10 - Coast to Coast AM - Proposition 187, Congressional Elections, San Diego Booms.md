@@ -696,7 +696,13 @@ I assume you, being a neighbor here, know what the politics are kind of like her
 Well, I believe Arizona passed a concealed dealy.
 
 [00:55:54] Caller 11 (Schmooz):  
-We have the concealed carry law here, and we're definitely a gun-toting state. A political consultant for the Karan English and Sam Coppersmith campaign brought in Sarah Brady. Okay, imagine how that went over.
+We have the concealed carry law here,
+
+[00:55:57] Art Bell:  
+Yeah. Mm-hmm.
+
+[00:55:57] Caller 11 (Schmooz):  
+and we're definitely a gun-toting state. A political consultant for the Karan English and Sam Coppersmith campaign brought in Sarah Brady. Okay, imagine how that went over.
 
 [00:56:14] Art Bell:  
 Well, I guess in Arizona, like a lead balloon.
@@ -1087,7 +1093,13 @@ No, I'm just another mind-numbed robot. Anyhow, would you agree with the premise
 Well, under Bill Clinton, we were one.
 
 [01:14:17] Caller 17:  
-Well, yeah, that's my problem. Something like a social system, like a government, is a hugely complicated thing, and no human being, no matter how smart he is, can push over that first domino and predict what's going to knock into the next thing, to knock into the next thing, to finally what the outcome is going to be.
+Well, yeah, that's my problem. Something like a social system, like a government, is a hugely complicated thing,
+
+[01:14:25] Art Bell:  
+Uh-huh.
+
+[01:14:26] Caller 17:  
+and no human being, no matter how smart he is, can push over that first domino and predict what's going to knock into the next thing, to knock into the next thing, to finally what the outcome is going to be.
 
 [01:14:39] Art Bell:  
 Yeah, that's true.

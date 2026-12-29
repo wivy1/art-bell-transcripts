@@ -2095,7 +2095,7 @@ It is only a matter of time, I think, until we hear of the zombie defense in cou
 Yeah, no doubt. No doubt at all. And sure enough, I mean, if somebody were trying to pin me down to take a chunk off my face, why I'd fill them full of holes, no question about it. To the phone we go. Hello, you're on the air. Hello? Yes, hello.
 
 [02:02:25] Caller 18:  
-Is kudos or mega kudos still in the in?
+Is kudos or mega kudos still in the, in the terminology?
 
 [02:02:30] Art Bell:  
 If you wish, probably it would be Mega Roswells, but sure, go ahead.

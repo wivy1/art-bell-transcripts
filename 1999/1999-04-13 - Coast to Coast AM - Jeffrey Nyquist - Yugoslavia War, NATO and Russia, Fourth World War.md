@@ -330,7 +330,13 @@ Well, Edward Luttwak wrote about this in the late '70s and early '80s, and he sa
 Would they?
 
 [00:26:37] Jeffrey Nyquist:  
-Russian military doctrine does not seem to favor mass extermination of the cities. However, they have a concept in their military doctrine called unsalvageable populations. That's the term they use. It means that populations that are irredeemably bourgeois that cannot be reeducated or reoriented to- and this is, of course, under the old Soviet period. And of course, if they determined that the population was unmanageable, that they couldn't occupy it or change its form of government, they would then go to exterminate.
+Russian military doctrine does not seem to favor mass extermination of the cities. However, they have a concept in their military doctrine called unsalvageable populations. That's the term they use. It means that populations that are irredeemably bourgeois that cannot be reeducated or reoriented
+
+[00:26:59] Art Bell:  
+Mm-hmm.
+
+[00:26:59] Jeffrey Nyquist:  
+to a socialist way of life. And this is, of course, under the old Soviet period. And of course, if they determined that the population was unmanageable, that they couldn't occupy it or change its form of government, they would then go to exterminate.
 
 [00:27:18] Art Bell:  
 Well, I can tell you, here in Nevada, we'd be the first to go. I mean, we'd be right at the top of the list.
@@ -492,7 +498,13 @@ Yeah, and in fact, a week ago Thursday there was a big march in Russia, in Mosco
 I think the last time you were on this program, you said something that shocked a lot of people. You said, "Again, let's go over launch on warning means if our northern defense network of radar were to detect a massive launch coming from Russia, it would on warning turn the keys and we would launch our missiles, causing a full exchange." And I've got a little fax here reminding me, David in Salinas, California, that our president apparently has done away with launch on warning. In other words, and what that means is that before we would launch anything, a nuclear detonation would have to occur on the U.S. mainland.
 
 [00:38:31] Jeffrey Nyquist:  
-Yes. Yes, that's right. We have ground sensors to detect the nuclear hits on our territory, and the rule now is, from a presidential directive decision, that we will not launch our rockets until our ground sensors have detected this. Now, to be fair to the president, I think that this was anticipating the Y2K problem because of the possible failure of early warning systems this year. We don't want to trigger an accidental nuclear war, and the only surefire way of knowing for sure you've been hit is to register with those ground sensors. The thing that is most disturbing, though, is the permissive action links on the submarines, and I haven't been able to confirm this, but I've been told by various sources that Clinton has taken the capability of independently launching the missiles from the submarines.
+Yes. Yes, that's right. We have ground sensors to detect the nuclear hits on our territory, and the rule now is, from a presidential directive decision, that we will not launch our rockets until our ground sensors have detected this. Now, to be fair to the president, I think that this was anticipating the Y2K problem because of the possible failure of early warning systems this year. We don't want to trigger an accidental nuclear war.
+
+[00:39:02] Art Bell:  
+No, we don't.
+
+[00:39:02] Jeffrey Nyquist:  
+And the only surefire way of knowing for sure you've been hit is to register with those ground sensors. The thing that is most disturbing, though, is the permissive action links on the submarines, and I haven't been able to confirm this, but I've been told by various sources that Clinton has taken the capability of independently launching the missiles from the submarines.
 
 [00:39:25] Art Bell:  
 I'm well aware of that.
@@ -771,7 +783,13 @@ In fact, earlier this year, the North Koreans said that this year, the United St
 Jeffrey, just a logistical question: If we were to send, let's say, we sent 200,000 American troops to Yugoslavia. Now, suppose that hostilities broke out in, oh, let's say, Korea. Let's say the Koreans came south. What would we be capable logistically of doing to prevent that?
 
 [01:05:09] Jeffrey Nyquist:  
-We would be very hard put. You got to remember that we are pinned down in the Middle East because in January Saddam Hussein mobilized, right? Okay, put the pressure on Kuwait. North Korea mobilized its military in December, that putting the pressure on there. China has been mobilizing opposite Taiwan, and has invaded the Spratly Islands and has been building bases there, and has built 100 to 150 new missiles opposite Taiwan to bombard it in the event of war. And so you have this huge circle, and not only that, but the Russian-backed general in Afghanistan is advancing on Kabul now, and you've got Russia and China have now brought India into their alliance, have brought Iran into their alliance, and of course Syria and Iraq are there already, so you have this massive, massive frontal block of countries ready to move. And right now, we're down from 37 Air Force wings to 13. Our Navy has gone from 541 ships down to 339. We're down to 10 divisions in our army, and unless we have a major mobilization in the next weeks, we would be absolutely flat-footed. We could not prevail on all those fronts. We would have to lose on I would say two out of three of them, but that may be debatable.
+We would be very hard put. You got to remember that we are pinned down in the Middle East because in January Saddam Hussein mobilized, right? Okay, put the pressure on Kuwait. North Korea mobilized its military in December, that putting the pressure on there. China has been mobilizing opposite Taiwan, and has invaded the Spratly Islands and has been building bases there,
+
+[01:05:34] Art Bell:  
+That's correct.
+
+[01:05:34] Jeffrey Nyquist:  
+and has built 100 to 150 new missiles opposite Taiwan to bombard it in the event of war. And so you have this huge circle, and not only that, but the Russian-backed general in Afghanistan is advancing on Kabul now, and you've got Russia and China have now brought India into their alliance, have brought Iran into their alliance, and of course Syria and Iraq are there already, so you have this massive, massive frontal block of countries ready to move. And right now, we're down from 37 Air Force wings to 13. Our Navy has gone from 541 ships down to 339. We're down to 10 divisions in our army, and unless we have a major mobilization in the next weeks, we would be absolutely flat-footed. We could not prevail on all those fronts. We would have to lose on I would say two out of three of them, but that may be debatable.
 
 [01:06:34] Art Bell:  
 I've heard that even now our military services have dropped for the first time in recent memory the requirement that you have a high school education to get into the military. In other words, they cannot get enough people to volunteer. So the stand- you know, the standards have been dropped.

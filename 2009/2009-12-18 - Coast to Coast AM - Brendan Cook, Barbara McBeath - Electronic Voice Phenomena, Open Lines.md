@@ -953,8 +953,14 @@ There was no reason to loop that one. That's evident of what it was.
 [01:18:00] Art Bell:  
 And you're absolutely certain there were no women carrying children around or something like that.
 
+[01:18:06] Brendan Cook:  
+No.
+
 [01:18:06] Barbara McBeath:  
-All right, this was probably like one o'clock in the morning. Yeah.
+Art, this was probably like one o'clock in the morning.
+
+[01:18:09] Brendan Cook:  
+Yeah.
 
 [01:18:10] Art Bell:  
 God. All right, we're going to do cut 11 again. Again, folks, this is not loop. This is just straight stuff recorded in a cemetery late at night. Yeah, you can hear the wind. All right, cut 11 again, please. Oh God, that's really scary. There was kind of a- an eerie sound associated not just with this one, but with many of them. What gives it that eerie sound? Can you comment on that?
@@ -1903,7 +1909,10 @@ That does. I mean, it's obvious, and sometimes just like what took place here wi
 You don't take the hint.
 
 [02:33:02] Barbara McBeath:  
-Well, there's nothing harmful. I mean, all it's just noise and banging. There's nothing. No, nobody gets hurt. If the noise scares you, then you probably shouldn't be in there because your fear can cause you to get hurt. Right.
+Well, there's nothing harmful. I mean, all it's just noise and banging. There's nothing. No, nobody gets hurt. If the noise scares you, then you probably shouldn't be in there because your fear can cause you to get hurt.
+
+[02:33:22] Brendan Cook:  
+Right.
 
 [02:33:23] Art Bell:  
 That's a good point, Jason in Sacramento. You're on with GIS. Good morning.

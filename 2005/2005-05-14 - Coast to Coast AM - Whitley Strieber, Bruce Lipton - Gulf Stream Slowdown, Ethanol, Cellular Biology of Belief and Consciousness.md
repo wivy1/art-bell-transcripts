@@ -333,7 +333,13 @@ And made the mistakes. I think so. And you know that gets me, by the way, to the
 Of course.
 
 [00:41:12] Whitley Strieber:  
-And everyone, after a while, it was all debunked and said it was all nonsense. It wasn't nonsense. The reason it wasn't nonsense, I can tell you very simply, is I had one of the best anatomists in this country examine that footage for me. And those are real skeleton. There's real skeletons inside those bodies when they move the legs around. There's no question about it. They're not moving like something that was made. Those are real corpses. Who knows whether they put artificial hands on them? The hands with six fingers. If we had polydactylyism, the sixth finger would be identical to one of the other five because we don't have the genetic encoding for a sixth finger that's proportional to the other five.
+And everyone, after a while, it was all debunked and said it was all nonsense.
+
+[00:41:17] Art Bell:  
+Mm-hmm.
+
+[00:41:18] Whitley Strieber:  
+It wasn't nonsense. The reason it wasn't nonsense, I can tell you very simply, is I had one of the best anatomists in this country examine that footage for me. And those are real skeleton. There's real skeletons inside those bodies when they move the legs around. There's no question about it. They're not moving like something that was made. Those are real corpses. Who knows whether they put artificial hands on them? The hands with six fingers. If we had polydactylyism, the sixth finger would be identical to one of the other five because we don't have the genetic encoding for a sixth finger that's proportional to the other five.
 
 [00:41:58] Art Bell:  
 Well, Whitley, I've always said if the real thing came along and hit us right in the nose, we wouldn't know it because there's such a plethora of stuff out there. Much of it.

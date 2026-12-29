@@ -254,7 +254,13 @@ Okay.
 Sure.
 
 [00:10:38] Art Bell:  
-This shows objects, solid objects of all kinds, just suddenly taking off from the floor and from shelves. It shows a plastic bottle squeezing in all by itself. It shows my God, object after object, just taking off from the floor. Now.
+This shows objects, solid objects of all kinds,
+
+[00:10:43] John Hutchison:  
+Mm-hmm.
+
+[00:10:43] Art Bell:  
+Just suddenly taking off from the floor and from shelves. It shows a plastic bottle squeezing in all by itself. It shows my God, object after object, just taking off from the floor. Now.
 
 [00:10:59] John Hutchison:  
 Mm-hmm.
@@ -511,10 +517,10 @@ And I looked through my you know I just let the machines run. I went to the back
 Three feet
 
 [00:22:42] John Hutchison:  
-Three feet movement. I said, "Gee, this is dangerous because the wires are coming to my place." So I went outside and looked, and I didn't see any car tangled in any guy wires. And people are starting to come out and look around, and I thought, "Oh, it could be the equipment, could it?" So I slammed the main breakers down. Once it did that, it stopped.
+Three feet movement. I said, "Gee, this is dangerous because the wires are coming to my place." So I went outside and looked, and I didn't see any car tangled in any guy wires. And people are starting to come out and look around, and I thought, "Oh, it could be the equipment, could it?" So I slammed the main breakers down. Once it did that, it stopped. Yeah.
 
-[00:23:02] Art Bell:  
-Yeah, John, you only sort of know what you're doing, huh? In other words, you know you've learned how to fine tune frequencies and produce effects, but you're not totally sure, are you? What this is all about?
+[00:23:05] Art Bell:  
+John, you only sort of know what you're doing, huh? In other words, you know you've learned how to fine tune frequencies and produce effects, but you're not totally sure, are you? What this is all about?
 
 [00:23:21] John Hutchison:  
 Many things I'm not sure. It's always an exploration, and that's what makes, you know, life so interesting, is this ongoing exploration. I haven't got all the answers.
@@ -1603,13 +1609,19 @@ I have thought in many areas why I'm like this, why I have this drive to do thes
 And do you think that this Tesla technology is actually tapping into zero, what's called zero-point energy, to do this?
 
 [01:18:23] John Hutchison:  
-Without a question, yeah,
+Without a question, yeah.
 
 [01:18:24] Art Bell:  
-Without a
+Uh-huh.
 
-[01:18:25] John Hutchison:  
-You know, without a doubt. Because it gives all the energy you need to perform these effects. You can't you can have a terawatt of radio frequency stuff being poured out. Wouldn't do anything except maybe heat up a metal sample at a little bit at maybe 20 feet. But again, it's a combination of these fields that seem to produce something else.
+[01:18:24] John Hutchison:  
+Without a- you know, without a doubt.
+
+[01:18:25] Art Bell:  
+Uh-huh. Um-
+
+[01:18:26] John Hutchison:  
+Because it gives all the energy you need to perform these effects. You can't you can have a terawatt of radio frequency stuff being poured out. Wouldn't do anything except maybe heat up a metal sample at a little bit at maybe 20 feet. But again, it's a combination of these fields that seem to produce something else.
 
 [01:18:48] Art Bell:  
 Right, right. In every case we've heard with these sorts of effects, it's been these exact combinations. There was a connection to Area 51 with Lockheed Martin. What was that all about?

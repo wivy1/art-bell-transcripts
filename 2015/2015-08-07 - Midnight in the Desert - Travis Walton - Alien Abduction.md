@@ -24,7 +24,13 @@ Good evening.
 Good evening. It has been, I don't know, 6 years, 10 years, like forever since we have had an opportunity to talk. So yes, it's really an honor to have you back. And I was serious about scratching out that alleged stuff. What happened to you happened. Period. That's it.
 
 [00:08:00] Travis Walton:  
-Absolutely. I mean, we're at the tipping point. Back in the day, they used to say anybody who believes in such things is a kook. Now we're actually coming to the point where the debunkers and the skeptics are the kooks, because the definition of a kook is someone who believes things that are at odds with known facts and accepted beliefs, and that's them, not us.
+Absolutely. I mean, we're at the tipping point. Back in the day, they used to say anybody who believes in such things is a kook. Now we're actually coming to the point where the debunkers and the skeptics are the kooks, because the definition of a kook is someone who believes things that are at odds with known facts and accepted beliefs,
+
+[00:08:28] Art Bell:  
+Thank you.
+
+[00:08:28] Travis Walton:  
+and that's them, not us.
 
 [00:08:31] Art Bell:  
 That's right. That is them, and there is so much to prove it now. And I really hate taking you back to this story again, but that's what I have to do because they'd crucify me otherwise. Are- you're still married, right, to Mike Rogers' sister?
@@ -408,7 +414,13 @@ It was dimly lit, and I could hear the sounds of movement around me, and I could
 Were you describe what you were on, if you can? Were you on a slab?
 
 [00:40:19] Travis Walton:  
-I was lying on my back, and I was close enough to the ceiling before I even looked over and saw them. I figured I was on some kind of a gurney or a raised operating table, and I thought, you know, that I'd been hurt somehow and taken to the hospital. But then, when I finally focused on what I thought were medical people, it was these aliens, and I just flipped out.
+I was lying on my back, and I was close enough to the ceiling before I even looked over and saw them. I figured I was on some kind of a gurney or a raised operating table, and I thought, you know, that I'd been hurt somehow and taken to the hospital.
+
+[00:40:34] Art Bell:  
+Uh-huh.
+
+[00:40:34] Travis Walton:  
+But then, when I finally focused on what I thought were medical people, it was these aliens, and I just flipped out.
 
 [00:40:41] Art Bell:  
 Okay.
@@ -1232,7 +1244,13 @@ Yeah, you just wash your hands, and they want to shake your hand. They are meeti
 Always,
 
 [01:48:05] Travis Walton:  
-No, actually, I have total patience for that. I totally understand. You know, one thing that you know, Doctor Harder, right after it happened, put me on the phone with Betty Hill, and I got some advice from her about that, about not letting it change you. And I really took that to heart. I've worked very hard at not letting it affect me one way or the other. I'm not going to accept the idea that I'm a crazy kook or a liar. And by the same token, I can't accept the idea that I'm some kind of a great person. What happened was an extraordinary event that doesn't necessarily make me an extraordinary person. See,
+No, actually, I have total patience for that. I totally understand. You know, one thing that you know, Doctor Harder, right after it happened, put me on the phone with Betty Hill, and I got some advice from her about that, about not letting it change you.
+
+[01:48:23] Art Bell:  
+Mm-hmm.
+
+[01:48:24] Travis Walton:  
+And I really took that to heart. I've worked very hard at not letting it affect me one way or the other. I'm not going to accept the idea that I'm a crazy kook or a liar. And by the same token, I can't accept the idea that I'm some kind of a great person. What happened was an extraordinary event that doesn't necessarily make me an extraordinary person. See,
 
 [01:48:51] Art Bell:  
 I do, and I do understand what it's like to deal with celebrity, and you have to be patient with people because at times they do jump in at the oddest moments.

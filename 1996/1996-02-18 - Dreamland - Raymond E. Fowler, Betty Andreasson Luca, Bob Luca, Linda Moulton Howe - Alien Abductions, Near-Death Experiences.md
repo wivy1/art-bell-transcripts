@@ -477,10 +477,13 @@ Right. No, it causes a lot of strange storms and also a lot of electrical storms
 Also, they mentioned that with Project HAARP, they could use it to bounce X-rays off the ionosphere into the earth to see if enemy countries are hiding below the surface of the earth, nuclear weapons and so forth. But my question again is, what happens to the people that happen to be standing between the surface of the earth and the ionosphere?
 
 [01:02:11] Art Bell:  
-That's exactly the question I asked Saturday morning. In other words, to get into the earth, it's got to pass through us,
+That's exactly the question I asked Saturday morning. In other words, to get into the earth, it's got to pass through us.
+
+[01:02:16] Bob Luca:  
+Right.
 
 [01:02:16] Betty Andreasson Luca:  
-Right? Right, and we resonate at eight hertz, and these extremely low frequencies can cause even death. Can cause cancer, can cause the mind to, you know, go haywire. So I mean, it really is extremely dangerous.
+Right, and we resonate at eight hertz, and these extremely low frequencies can cause even death. Can cause cancer, can cause the mind to, you know, go haywire. So I mean, it really is extremely dangerous.
 
 [01:02:35] Art Bell:  
 Well, I you would think that as we get closer to Project HAARP, cranking up the really big power, or other conditions worsen, the incidents of rings or messages from those people that talk to you would increase. In other words, they would become increasingly concerned as we keep going in the wrong direction.

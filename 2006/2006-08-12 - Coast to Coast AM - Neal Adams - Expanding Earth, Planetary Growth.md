@@ -679,7 +679,13 @@ Right, right.
 2 feet off to the left, it's happening. In the next room. It's happening. It's happening all the time. Now, just as a person who is reading about this, initially I go, wait a second. Doesn't that mean that whatever it is that it's making this stuff out of must be kind of everywhere? For in other words, for something to exist that's invisible, we can't identify, but something hits it and it breaks into these two pieces of matter. It has to be everywhere. It has to fill the universe. In other words, you have to ask the question. I have to ask the question. Maybe not you, but I have to ask it. Is the universe filled with an ocean of this pre-matter stuff? And energy just kind of smacks it and turns it into positrons and electrons all the time.
 
 [01:31:27] Art Bell:  
-I'm actually willing to buy that. It is kind of a continuous creation theory, and it does sort of make sense. I wonder how does the Big Bang theory fit in or not fit in? I would assume not.
+I'm actually willing to buy that. It is kind of a continuous creation
+
+[01:31:30] Neal Adams:  
+Well.
+
+[01:31:30] Art Bell:  
+theory, and it does sort of make sense. I wonder how does the Big Bang theory fit in or not fit in? I would assume not.
 
 [01:31:41] Neal Adams:  
 Into this theory as nonsense.

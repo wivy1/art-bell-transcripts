@@ -214,7 +214,13 @@ Okay. So we are studying four things at ISSO. First, is we're studying new physi
 Okay.
 
 [00:38:38] Joseph Firmage:  
-In other words, understandings of how to engineer new types of devices which accelerate as if they were falling in directions other than down. So, having a spacecraft fall in a new direction like up.
+In other words, understandings of how to engineer new types of devices which accelerate as if they were falling in directions other than down.
+
+[00:38:50] Art Bell:  
+Mm-hmm.
+
+[00:38:50] Joseph Firmage:  
+So, having a spacecraft fall in a new direction like up.
 
 [00:38:56] Art Bell:  
 Yeah, I've got you. Okay, new physics.
@@ -484,7 +490,13 @@ Yeah, they're very concentrated sources of emission of radiation.
 Right.
 
 [01:06:40] Joseph Firmage:  
-And they have extreme- as a rule, they have extremely high redshifts, which have been presumed and interpreted by physicists to mean that these objects are in fact the most distant objects observable in the universe, and they are flying away from us at astonishing velocities, and thereby leaving us with redshifted light arriving here at Earth.
+And they have extreme- as a rule, they have extremely high redshifts, which have been presumed and interpreted by physicists to mean that these objects are in fact the most distant objects observable in the universe,
+
+[01:06:59] Art Bell:  
+Right.
+
+[01:07:00] Joseph Firmage:  
+and they are flying away from us at astonishing velocities, and thereby leaving us with redshifted light arriving here at Earth.
 
 [01:07:12] Art Bell:  
 Correct.
@@ -508,7 +520,13 @@ No, no, no, no, no.
 Or that's what it's supposed to mean.
 
 [01:08:25] Joseph Firmage:  
-Well, that's- well, that- yes, exactly. That- what the traditional cosmological view would say would be, well, the quasar is billions of light-years further away from us than the galaxy. Well, these observations fly directly and unequivocally in the face of that idea. So, what we are staring in the face here is something very, very fundamental. If it is in fact proven out, it is this: redshift can be caused by something other than recession. In other words, the entire hypothesis of the expanding universe, based on redshift among other- a small number of other ideas like cosmic background radiation, is open to question.
+Well, that's- well, that- yes, exactly. That- what the traditional cosmological view would say would be, well, the quasar is billions of light-years further away from us
+
+[01:08:38] Art Bell:  
+Right.
+
+[01:08:39] Joseph Firmage:  
+than the galaxy. Well, these observations fly directly and unequivocally in the face of that idea. So, what we are staring in the face here is something very, very fundamental. If it is in fact proven out, it is this: redshift can be caused by something other than recession. In other words, the entire hypothesis of the expanding universe, based on redshift among other- a small number of other ideas like cosmic background radiation, is open to question.
 
 [01:09:29] Art Bell:  
 Could be wrong.

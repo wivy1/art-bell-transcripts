@@ -619,10 +619,28 @@ Well, that's correct. Again, every level of nature has a cleanup crew, and that 
 But we don't actually. Again, we don't really know what caused that first prion to malform or whatever happened to it that caused it to become malformed.
 
 [00:47:30] Lorraine Day:  
-Actually, we do. We do. We do know because again, orthodox medicine will not admit this. But all disease is caused by a violation of ten laws of health. All right. Now you know that there are laws that govern the nature, such as the law of gravity. Right. The law of gravity is working whether you know about it or not, whether you like it or not. Right. It's working.
+Actually, we do. We do. We do know because again, orthodox medicine will not admit this. But all disease is caused by a violation of ten laws of health. All right. Now you know that there are laws that govern the nature, such as the law of gravity.
+
+[00:47:48] Art Bell:  
+Right.
+
+[00:47:48] Lorraine Day:  
+Right?
+
+[00:47:48] Art Bell:  
+Right.
+
+[00:47:48] Lorraine Day:  
+The law of gravity is working whether you know about it or not, whether you like it or not. Right. It's working.
 
 [00:47:53] Art Bell:  
-True. Pull or push, whatever it works.
+True.
+
+[00:47:53] Lorraine Day:  
+Okay.
+
+[00:47:53] Art Bell:  
+Pull or push, whatever, it works.
 
 [00:47:56] Lorraine Day:  
 That's right. And the laws of momentum and inertia and the laws of the tides-they're all working, whether we know about them, whether we like them, whether we disagree with them or not-they work.
@@ -709,9 +727,15 @@ Would not. All right. Well, then it's the same sort of thing. It's the saying, "
 Yes.
 
 [00:54:11] Lorraine Day:  
-And so we tell our kids that, but when we grow up, we just grow into bigger bodies, and we say, "Now that I'm not a kid anymore, now I can eat whatever I want." And you can eat whatever you want, except the natural laws of health are operating. And when you're well, it seems like it's great fun to do whatever you want. But when you're sick, it doesn't seem like it was that much fun. All right. Well.
+And so we tell our kids that, but when we grow up, we just grow into bigger bodies, and we say, "Now that I'm not a kid anymore, now I can eat whatever I want." And you can eat whatever you want, except the natural laws of health are operating. And when you're well, it seems like it's great fun to do whatever you want. But when you're sick, it doesn't seem like it was that much fun. All right?
 
 [00:54:32] Art Bell:  
+Well-
+
+[00:54:32] Lorraine Day:  
+See what I mean?
+
+[00:54:33] Art Bell:  
 Right. Yes. Right.
 
 [00:54:34] Lorraine Day:  
@@ -1261,7 +1285,13 @@ No, nobody beat it with a mallet. But they allowed the putrefactive bacteria to 
 Great. Wildcard line, you're on the air with Dr. Lorraine Day. Hello.
 
 [01:33:29] Caller 2 (Eric):  
-Hello, Art. Yes. Yeah, this is Eric from Bozeman, Montana.
+Hello, Art.
+
+[01:33:30] Art Bell:  
+Yes.
+
+[01:33:31] Caller 2 (Eric):  
+Yeah, this is Eric from Bozeman, Montana.
 
 [01:33:33] Art Bell:  
 Hi, Eric.
@@ -1801,7 +1831,13 @@ Yeah, but try and get them to eat. Oh, I don't know, a string bean. Forget it. I
 Well, you have to be an example for them.
 
 [02:02:22] Art Bell:  
-West of the Rockies, you're on the air with Dr. Lorraine Day. Hello. Hello. Hi, I can barely hear you yell at us.
+West of the Rockies, you're on the air with Dr. Lorraine Day. Hello.
+
+[02:02:25] Caller 10:  
+Hello.
+
+[02:02:26] Art Bell:  
+Hi, I can barely hear you. Yell at us.
 
 [02:02:28] Caller 10:  
 Oh, okay. Is this better?

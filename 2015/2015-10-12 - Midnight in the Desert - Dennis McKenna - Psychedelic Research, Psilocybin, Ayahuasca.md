@@ -473,10 +473,16 @@ Besides that, doctor, trying to imagine this, people will kick a Coke machine be
 Right. Well, that's why you get it from a pharmacist, right? Because we can't. Yeah, but you know, but ideally, that's the thing. You cannot, you know, you can't prevent people from altering their consciousness. It's built into human behavior. What you can do is encourage them to, if they're going to do that with artificial chemistry or plant chemistry or whatever, then teach them how to make good choices, you know, or teach them ways to get there without drugs. There are plenty of those ways too. So meditation, all this stuff, should be encouraged. But people are going to take drugs. This is a fact of life. Partly, it's because people are made of drugs. This is what I have started saying in my lectures. People take drugs because they're made of drugs. The reason drugs work is because we are essentially bags of neurotransmitters and hormones and all these biochemical processes on some levels that drugs work on. So you know, it's just a fact of life. We have to acknowledge that we're.
 
 [00:54:45] Art Bell:  
-It is a fact of life. In fact, a lot of people have to take drugs because their bodies don't make enough of that drug. Right.
+It is a fact of life. In fact, a lot of people have to take drugs because their bodies don't make enough of that drug, right?
 
 [00:54:53] Dennis McKenna:  
-Well, in some cases, yeah, yeah. I mean, not as a rule, but a lot of cases, like thyroxine, for example the you know the thyroid hormone. People have had thyroid surgery. They have to take artificial thyroid hormone forever, and that's just a replacement of what their body doesn't make. Or, Parkinson. We don't make enough dopamine, so you get Parkinson's disease. Take precursors to Parkinson's. Yeah, so sometimes that's what drugs do.
+Well, in some cases, yeah.
+
+[00:54:56] Art Bell:  
+Yes.
+
+[00:54:56] Dennis McKenna:  
+Yeah. I mean, not as a rule, but a lot of cases, like thyroxine, for example the you know the thyroid hormone. People have had thyroid surgery. They have to take artificial thyroid hormone forever, and that's just a replacement of what their body doesn't make. Or, Parkinson. We don't make enough dopamine, so you get Parkinson's disease. Take precursors to Parkinson's. Yeah, so sometimes that's what drugs do.
 
 [00:55:26] Art Bell:  
 Okay, or the other way around. I mean, as you point out, we are made up of drugs and a body that creates drugs for its own safety,

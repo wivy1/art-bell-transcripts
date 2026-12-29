@@ -2603,7 +2603,13 @@ Ah, first of all, I don't speak French.
 Uh-huh.
 
 [03:05:10] Art Bell:  
-The first problem. Nor do I read French, except an occasional word. And so no, I didn't.
+The first problem. Nor do I read French, except an occasional word.
+
+[03:05:14] Caller 33:  
+Mm-hmm.
+
+[03:05:14] Art Bell:  
+And so no, I didn't.
 
 [03:05:16] Caller 33:  
 And actually, I was wondering, you know, what's their slant on this thing?

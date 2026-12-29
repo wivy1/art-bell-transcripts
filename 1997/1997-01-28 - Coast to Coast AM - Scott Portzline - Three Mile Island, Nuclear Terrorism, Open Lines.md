@@ -1601,10 +1601,10 @@ That is a good question. That really is a good question. 100,000 years. How dare
 What if the Egyptians put something in those pyramids that we are constantly spending $1 billion a year to maintain? We'd be mad at them, wouldn't we?
 
 [01:55:29] Art Bell:  
-Ah, That's an understatement. First-time caller line, you're on the air with Scott Portzline. Hi. Yes, good morning,
+Ah, That's an understatement. First-time caller line, you're on the air with Scott Portzline. Hi.
 
-[01:55:36] Caller 21 (Clark):  
-Art. To tell you to speak with you and your guest, this is Clark from Chicago.
+[01:55:35] Caller 21 (Clark):  
+Yes, good morning, Art. It's a pleasure to speak with you and your guest. This is Clark from Chicago.
 
 [01:55:40] Art Bell:  
 Yes, Clark.
@@ -2611,7 +2611,37 @@ Because they expected anybody that was going to look up at a Pink Floyd concert 
 You've got a very good point there.
 
 [02:38:35] Caller 36 (Doc):  
-And I have one question for you. Yes. The man on the time machines. Yes. I sent away for a catalog. Yes. Have you gotten yours yet? I am dying to see this. I want to know more about it.
+Okay, and I have one question for you.
+
+[02:38:37] Art Bell:  
+Yes.
+
+[02:38:38] Caller 36 (Doc):  
+The man on the time machines.
+
+[02:38:42] Art Bell:  
+Yes.
+
+[02:38:42] Caller 36 (Doc):  
+I sent away for a catalog.
+
+[02:38:44] Art Bell:  
+Yes.
+
+[02:38:45] Caller 36 (Doc):  
+Have you gotten yours yet?
+
+[02:38:46] Art Bell:  
+I, I ha-
+
+[02:38:46] Caller 36 (Doc):  
+I am dying to see this.
+
+[02:38:48] Art Bell:  
+Yes.
+
+[02:38:48] Caller 36 (Doc):  
+I want to know more about it.
 
 [02:38:48] Art Bell:  
 Yes, I've got it here.

@@ -1697,7 +1697,13 @@ A quick comment and one good question, please.
 Sure.
 
 [02:20:33] Caller 11:  
-Art, I had a T-shirt made up for the Starwood Festival that says, "Is our memory an experience?" Question mark. Are our thoughts an experience? Question mark. And is experience an experience? Question mark. Dr. Parnia, since we interpret our sensations through the electrical chemical processes in our brain, what makes the car going by any more real than, say, our dreams or doing DMT, for example?
+Art, I had a T-shirt made up for the Starwood Festival that says, "Is our memory an experience?" Question mark.
+
+[02:20:42] Art Bell:  
+Hmm.
+
+[02:20:42] Caller 11:  
+Are our thoughts an experience? Question mark. And is experience an experience? Question mark. Dr. Parnia, since we interpret our sensations through the electrical chemical processes in our brain, what makes the car going by any more real than, say, our dreams or doing DMT, for example?
 
 [02:21:06] Art Bell:  
 Ah,

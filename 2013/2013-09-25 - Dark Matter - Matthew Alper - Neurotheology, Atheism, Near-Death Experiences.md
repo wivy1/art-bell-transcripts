@@ -479,13 +479,13 @@ It's an ongoing investigation. I'll let you know when we get results.
 It really is true. I mean, on top of everything else, I remember on the old shows we ran, we had I would get these emails afterwards, raging, and then at the bottom they'd always put, and besides, I can't stand his New York accent.
 
 [00:55:54] Matthew Alper:  
-Yeah. Well, sorry about that, people.
+Yeah. Well, sorry about that, people. Deal with it.
 
-[00:55:56] Art Bell:  
-Deal with it. Yeah. Okay. Now.
+[00:55:58] Art Bell:  
+Yeah. Okay. Now.
 
 [00:56:01] Matthew Alper:  
-Okay. Shall I sell it?
+Okay. Shall I, shall I continue, or-
 
 [00:56:02] Art Bell:  
 You separate, you separate, right? Religious and spiritualism. Religion and spiritualism.
@@ -1714,8 +1714,11 @@ You're right. You're right. Those are some of the happiest countries in the worl
 [02:37:33] Caller 6:  
 I can't tell if am I on the air.
 
+[02:37:38] Matthew Alper:  
+You're on the air.
+
 [02:37:38] Art Bell:  
-You're on the air. Yes.
+Yes, you are. Yes.
 
 [02:37:41] Caller 6:  
 Okay. Okay. Well, I do have a question for Matthew, but first off, I wanted to I just wanted to quote something out of the Bible, which I have been studying for about 36 years, but because I had one of those experiences he's talking about.

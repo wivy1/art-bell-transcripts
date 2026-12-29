@@ -1551,7 +1551,13 @@ My question again is: Was it at high speed?
 Well, I'm thinking really high speed because they're like that at that distance and at those angles. They must have been going 10 miles at a shot.
 
 [01:09:46] Art Bell:  
-Okay. All right. I've got it. Well, what I would say is, if that's what you had, you would have somebody inside that was jelly. Now, if they were a human, they would be just you know jelly. You can't make sharp turns going really fast without turning biological mass, as we understand it, pretty much into. Now, jelly is a rough term, but you get the idea, right? Let's go here and see what we've got. Hello, on the phone. Hello. Yes. Hello.
+Okay. All right. I've got it. Well, what I would say is, if that's what you had, you would have somebody inside that was jelly. Now, if they were a human, they would be just you know jelly. You can't make sharp turns going really fast without turning biological mass, as we understand it, pretty much into. Now, jelly is a rough term, but you get the idea, right? Let's go here and see what we've got. Hello, on the phone. Hello.
+
+[01:10:18] Caller 19 (Nathan):  
+Hello.
+
+[01:10:19] Art Bell:  
+Yes. Hello.
 
 [01:10:20] Caller 19 (Nathan):  
 Hello, Art.
@@ -1566,7 +1572,13 @@ Okay. Yeah. Yeah.
 My goodness, guy.
 
 [01:10:25] Caller 19 (Nathan):  
-Really sorry. Okay. All right. Sorry. Hey, Art. Thanks for taking my call.
+Really sorry. Okay.
+
+[01:10:26] Art Bell:  
+Yes. All right.
+
+[01:10:27] Caller 19 (Nathan):  
+There you go. Sorry. Hey, Art. Thanks for taking my call.
 
 [01:10:30] Art Bell:  
 Sure.

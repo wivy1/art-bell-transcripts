@@ -28,7 +28,7 @@ Hello, Mr. Arthur Art.
 Yes, hi.
 
 [00:10:59] Caller 1:  
-My prediction is New York City hit with unknown virus.
+My prediction is New York City will get hit with unknown virus.
 
 [00:11:03] Art Bell:  
 New York City hit with virus, huh?
@@ -169,7 +169,7 @@ Nevertheless, this is a very serious prediction, and you're really telling me yo
 Yeah, either a hostile, you know, suicide attack or maybe anti-ship missiles by Iran.
 
 [00:15:44] Art Bell:  
-And in the first half of the year?
+And this'll be in the first half of the year?
 
 [00:15:47] Caller 2 (Wade):  
 Most likely.

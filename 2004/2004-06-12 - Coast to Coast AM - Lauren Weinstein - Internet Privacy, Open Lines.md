@@ -199,7 +199,7 @@ You were looking for a frequency around 1420 megahertz.
 Yes.
 
 [00:32:43] Caller 4:  
-And early on, astronomers were concerned that
+And early on, astronomers were concerned that intermodula-
 
 [00:32:45] Art Bell:  
 Let me, if you don't mind, clarify that we had received a signal that some number of us were hearing on 1,420 megahertz, which is hydrogen frequency, and that's got a little stir going at SETI, and that's what you're referring to.

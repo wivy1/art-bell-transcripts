@@ -574,8 +574,14 @@ All right, I had to ask.
 [00:57:29] David John Oates:  
 I'm sure. Okay. Well, where should we go? Move on to NASA. We ready to do that?
 
-[00:57:35] Art Bell:  
-No. Okay. No, after the bottom of the hour.
+[00:57:34] Art Bell:  
+Um.
+
+[00:57:35] David John Oates:  
+No. Okay.
+
+[00:57:37] Art Bell:  
+No, after the bottom of the hour.
 
 [00:57:39] David John Oates:  
 All right. Well, let me do the new one on kids.
@@ -1877,10 +1883,10 @@ The issue here is that no one who has ever been in the presence of these beings 
 I'm sorry, that's not what he said in that statement. But he said that just earlier. And in reverse, that's a great machine. That's a great machine.
 
 [02:14:29] Art Bell:  
-That's a great machine. Very clear. Yeah.
+That's a great machine. Very clear.
 
-[02:14:31] David John Oates:  
-So not too sure what he means by that, unless there's mechanical as well as biological functions, you know.
+[02:14:30] David John Oates:  
+Yeah. So not too sure what he means by that, unless there's mechanical as well as biological functions, you know.
 
 [02:14:39] Art Bell:  
 Some of this is so clear, it's going to have to be left to the audience to decide what it is that's meant by this. And I assure you, we're going to hear from the audience on what's meant. So you know, people followed this very closely. Anyway, continue.
@@ -2291,7 +2297,13 @@ Oh, what I mean by that is they, when they're autopsied, they have the organs of
 That was he says. They grow in my head. Yeah. And then he says, "Listen, they walk erect."
 
 [02:36:56] Art Bell:  
-Wow. Yeah. Wow, that's clear.
+Wow.
+
+[02:36:57] David John Oates:  
+Yeah.
+
+[02:36:58] Art Bell:  
+Wow, that's clear.
 
 [02:36:59] David John Oates:  
 I know. Let me play those again. And then listen, they walk erect. There we go.
@@ -2465,16 +2477,22 @@ All right, let's take a couple of calls. Then I know that you've got one of you'
 Yeah, actually, it's one of my regular contributors to my website. They submitted these to me today.
 
 [02:45:25] Art Bell:  
-All right, let's take a couple of calls first, though. First-time caller line, you're on the air with David Oates.
+All right, let's take a couple of calls first, though. First-time caller line, you're on the air with David Oates. Hi.
 
 [02:45:31] Caller 1 (Tammy):  
-Hi. Yes, my name is Tammy, and I'm from Phoenix, Arizona.
+Yes, my name is Tammy, and I'm from Phoenix, Arizona.
 
 [02:45:34] Art Bell:  
 Hi, Tammy.
 
 [02:45:35] Caller 1 (Tammy):  
-Hi, Art, and hi, David. Hi, Ellie. I'm wondering how this was kind of developed. I wonder. I have ADD, and I've noticed some really weird things with it's natural, it's real natural for me to want to go backwards, right? And to look at things in that kind of direction, I understand it better. Does this have anything to do with that?
+Hi, Art, and hi, David.
+
+[02:45:38] David John Oates:  
+Hi, how are you?
+
+[02:45:39] Caller 1 (Tammy):  
+I'm wondering how this was kind of developed. I wonder. I have ADD, and I've noticed some really weird things with it's natural, it's real natural for me to want to go backwards, right? And to look at things in that kind of direction, I understand it better. Does this have anything to do with that?
 
 [02:46:01] David John Oates:  
 Oh, sure. You see, I believe that reversing functions in the human mind are very natural. The brain operates forwards and backwards. The left and right brain hemisphere are mirror images of each other, and I think many people slip into that mode just automatically. It could be caused by cross wiring of the mind. I don't totally understand what happens, but and I think that as we begin to accept that this exists and it is real, we can understand the way the human mind functions a lot better than what we do now.
@@ -2720,7 +2738,16 @@ I certainly agree. Let's see, east of the Rockies. You're on the air with David 
 Yes. Hello.
 
 [02:55:37] Art Bell:  
-Hello. Hi. Yes, we hear you fine. Where are you?
+Hello.
+
+[02:55:39] David John Oates:  
+Hi.
+
+[02:55:39] Caller 6:  
+Hear me?
+
+[02:55:40] Art Bell:  
+Yes, we hear you fine. Where are you?
 
 [02:55:41] Caller 6:  
 Yes, I'm calling from West Hartford, Connecticut.

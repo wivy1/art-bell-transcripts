@@ -1450,10 +1450,10 @@ You're in the city.
 Right. Well, Tempe, Chandler. It's mainly Phoenix.
 
 [01:18:40] Art Bell:  
-Phoenix is a sprawling, gigantic place.
+Phoenix is a sprawling, gigantic place now.
 
-[01:18:43] Caller 1:  
-Basically, like you know, LA, more or less, with the population so big, what do you do? Because I mean, you know, the year 2000's rolling around right around the corner, Lia.
+[01:18:42] Caller 1:  
+Exactly. I mean, it's basically, like you know, LA, more or less, with the population so big, what do you do? Because I mean, you know, the year 2000's rolling around right around the corner, Lia.
 
 [01:18:54] Lia Marie Danks:  
 So what exactly are you asking me? Please clarify that.
@@ -2004,7 +2004,13 @@ What runs the boilers?
 Yeah.
 
 [01:44:40] Caller 6 (Tina):  
-Yeah. What electricity? I think or coal. One of the two.
+Yeah.
+
+[01:44:41] Lia Marie Danks:  
+What is the fuel?
+
+[01:44:41] Caller 6 (Tina):  
+Electricity, I think, or coal. One of the two.
 
 [01:44:44] Art Bell:  
 Electricity or coal?

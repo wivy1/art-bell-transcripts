@@ -383,13 +383,13 @@ Are you off the painkillers?
 I'm totally off painkillers now. I take you know Advil if I need something.
 
 [00:17:11] Art Bell:  
-It's a funny thing I have found when I've been in pain that painkillers make me dumb and I still have pain, but aspirin seems to work.
+It's a funny thing I have found when I've been in pain that painkillers make me dumb and I still have pain, but aspirin seems to work. I don't know why.
 
 [00:17:20] Kathy Keeton:  
-Aspirin works quite well,
+Aspirin works quite well, really.
 
 [00:17:22] Art Bell:  
-Really. Yeah, it really does.
+Yeah, it really does.
 
 [00:17:23] Kathy Keeton:  
 I've been off painkillers since for a couple of months at least.
@@ -575,7 +575,13 @@ Yes.
 All right. In that case, I would like to take a couple of questions from the audience. And so, folks, if you have a question for Kathy Keeton, now would be a good time to come. And I know that many of you do. I'm sure that I've not managed to think of everything. So I'm going to open the phone lines, and we'll see what we get. East of the Rockies, you're on the air with Art Bell and Kathy Keeton. Good evening.
 
 [00:25:42] Caller 1:  
-Good evening. Good evening. Yes, I'm from Michigan here. What I called about was that I like to get some information about your letter because I can't hear you on the radio because the station, the only station that carries you, it doesn't put out enough.
+Good evening.
+
+[00:25:43] Kathy Keeton:  
+Good evening.
+
+[00:25:44] Caller 1:  
+Yes, I'm from Michigan here. What I called about was that I like to get some information about your letter because I can't hear you on the radio because the station, the only station that carries you, it doesn't put out enough.
 
 [00:26:04] Art Bell:  
 Well, about what letter, sir? You, what do you want to get?

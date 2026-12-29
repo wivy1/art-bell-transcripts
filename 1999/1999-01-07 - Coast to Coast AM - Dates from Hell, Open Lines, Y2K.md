@@ -3496,16 +3496,22 @@ Yeah, but
 Would you, Art? Would you have got back in that car with him after the restaurant?
 
 [02:30:51] Art Bell:  
-After the restaurant? No, no, no. But Kathy, there is there's a certain law that applies here. It's the very same law that sends every woman in a low cut dress down to the basement where the evil noise is coming from. That's where they always go.
+After the restaurant? No, no, no. But Kathy, there is there's a certain law that applies here. It's the very same law that sends every woman in a low cut dress down to the basement where the evil noise is coming from. That's where they always go, down to the basement.
 
 [02:31:12] Caller 37 (Kathy):  
-Don't touch that door. Whatever you do, don't go to that door.
+Yeah, don't, don't touch that door. Whatever you do, don't go to that door.
 
 [02:31:16] Art Bell:  
 Yeah, that's right. They go right there.
 
 [02:31:18] Caller 37 (Kathy):  
-Better believe it. Well, I was an idiot too because I had a, I had I was it was 1971 and I had three, three dates from hell in one month. But I'll get to the one that's easy to tell. A girlfriend set me up. She says, "Look, I don't want to go to this house at this party. I want you to be double date with me." Well, I don't even know who the hell I'm dating here, you know?
+Better believe it.
+
+[02:31:18] Art Bell:  
+Yeah.
+
+[02:31:19] Caller 37 (Kathy):  
+Well, I was an idiot too because I had a, I had I was it was 1971 and I had three, three dates from hell in one month. But I'll get to the one that's easy to tell. A girlfriend set me up. She says, "Look, I don't want to go to this house at this party. I want you to be double date with me." Well, I don't even know who the hell I'm dating here, you know?
 
 [02:31:44] Art Bell:  
 Sure.
@@ -3946,7 +3952,7 @@ Okay. So one of the guys I was working with-he was the he was directing the shoo
 Uh huh.
 
 [02:56:32] Caller 41 (Kaya):  
-So I don't want to say.
+So I don't want to say the name.
 
 [02:56:35] Art Bell:  
 Yeah, don't. You don't have to.

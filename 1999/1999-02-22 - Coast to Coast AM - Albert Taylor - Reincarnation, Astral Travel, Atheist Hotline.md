@@ -652,7 +652,19 @@ These are all from some single source that we don't fully understand yet, and th
 Right, right, and even scientists are coming to the point now. NASA scientists are coming to the point now where they're admitting that 90% of the matter in the universe is dark matter, and you can't perceive it. So if we're only seeing 10%, then my God, what is out there, and what is all around us, even? So and people say, "well, if I can't see it or touch it, then how do I know it exists?" Well, you can't see or touch radio waves either, and they exist. So our five senses are very limited on what we can perceive, and there is a whole spectrum of things out there that we can't readily discern.
 
 [00:35:44] Art Bell:  
-I can, however, explain radio waves. I can explain the process and how it occurs, and why you don't see it. But I can't explain reincarnation. I can't explain soul travel. I can't explain coming out of your body with your soul, and I still can't even conceive exactly what my soul is.
+I can, however, explain radio waves. I can explain the process and how it occurs, and why you don't see it.
+
+[00:35:53] Albert Taylor:  
+Mm-hmm.
+
+[00:35:54] Art Bell:  
+But I can't explain reincarnation.
+
+[00:35:57] Albert Taylor:  
+Right.
+
+[00:35:58] Art Bell:  
+I can't explain soul travel. I can't explain coming out of your body with your soul, and I still can't even conceive exactly what my soul is.
 
 [00:36:10] Albert Taylor:  
 Well, seven years ago, I didn't. I wouldn't. I would have never thought I'd be explaining it. But I can tell you this: the only thing that makes sense to me is that you know, and it really goes back to all kinds of religious and spiritual beliefs that people have, where they talk about us having an eternal soul. If we have an eternal soul, and in the Bible it says, "Before I placed thee in the womb, I knew thee." So if we're talking about this soul that existed prior to being human or prior to being born, then that it makes sense to me that that soul is not permanently connected to the physical body. If it's you know, and through the near-death experience, people find that soul dislodged. But you don't have to have a near-death experience to find out that the soul and the body are two different things. And that's where the out of body or spontaneous out of body kicks in. And that's where you find out that truly, you really are this intelligent life form of some sort that is eternal. So I think that's that explains the out-of-body experience because the soul is something that definitely exists beyond the physical. It's just right now it's just occupying the physical body.

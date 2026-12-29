@@ -1480,10 +1480,10 @@ I understand.
 And so, please, people out there, cleanse the home. It's a very simple task, and you will notice the difference immediately. And then you can bring in good energy.
 
 [02:21:30] Art Bell:  
-Good. West of the Rockies, you're on the air with Dr. Evelyn Paglini.
+Good. West of the Rockies, you're on the air with Dr. Evelyn Paglini. Hello.
 
 [02:21:35] Caller 15 (Jeff):  
-Hello. Hi. This is Jeff in Caspar, California, and it's always great to hear you two interact. Evelyn, last night George mentioned that you'd been under the weather recently, and I'm glad to hear you sounding so good tonight.
+Hi. This is Jeff in Caspar, California, and it's always great to hear you two interact. Evelyn, last night George mentioned that you'd been under the weather recently, and I'm glad to hear you sounding so good tonight.
 
 [02:21:46] Evelyn Paglini:  
 Well, thank you.

@@ -2375,7 +2375,7 @@ Or exactly.
 Well, can we sort of use that technology to beam some stuff up into HAARP?
 
 [03:14:33] Art Bell:  
-Yeah, it's a it's an interesting question, Ed. Nobody really knows for certain what they're doing with HAARP. We know what their stated goals are, but we don't really know what they're doing with HAARP. And one might imagine they feel they can excite the ionosphere, and actually cause a tremendous effect from a relatively small billion watts. It's actually very big, but compared to the world, it's small. Compared to the ionosphere, it's small, and they could actually start vibratory effect that would affect all of the ionosphere. And you've got to wonder if they're not looking towards some sort of event or protecting from or.
+Yeah, it's a it's an interesting question, Ed. Nobody really knows for certain what they're doing with HAARP. We know what their stated goals are, but we don't really know what they're doing with HAARP. And one might imagine they feel they can excite the ionosphere, and actually cause a tremendous effect from a relatively small signal. It's a billion watts. It's actually very big, but compared to the world, it's small. Compared to the ionosphere, it's small, and they could actually start vibratory effect that would affect all of the ionosphere. And you've got to wonder if they're not looking towards some sort of event or protecting from or.
 
 [03:15:19] Edward A. Dames:  
 Yeah, I think an event like a missile launch on the part of another superpower that reached a certain height and got EMPed, got its communications and guidance system electronics knocked out. How about something like that?

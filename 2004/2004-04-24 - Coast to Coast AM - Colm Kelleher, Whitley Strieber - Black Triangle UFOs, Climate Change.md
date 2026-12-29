@@ -1486,7 +1486,13 @@ That's right.
 Moving at in excess of 50 knots. Yes. You know, and this was mostly in the China Sea back in the 1950s, where these objects, you know, this kind of technology was not available.
 
 [02:48:43] Art Bell:  
-Yes, I'm aware of this. They would seem to move through the earth when they do, and through the sea, just as we would move almost through the air. Yeah. You know, in some sort of airplane, it just doesn't seem to matter to them the density of the ocean or of the land versus the air is as if it didn't exist. You know, the difference.
+Yes, I'm aware of this. They would seem to move through the earth when they do, and through the sea, just as we would move almost through the air.
+
+[02:48:52] Colm Kelleher:  
+Yeah.
+
+[02:48:53] Art Bell:  
+You know, in some sort of airplane, it just doesn't seem to matter to them the density of the ocean or of the land versus the air is as if it didn't exist. You know, the difference.
 
 [02:49:04] Colm Kelleher:  
 Yeah, and that was one of the reports I'm thinking of specifically in the China Sea was monitoring that with sonar because apparently propellers make cavitation patterns in the water.

@@ -1778,7 +1778,13 @@ Right.
 And so he's talking about using the kind of energy you're talking about, James, to power that process.
 
 [02:25:40] James McCanney:  
-To separate water. Yes. Yeah. Of course, every time you use another process, there's an inefficiency there.
+To separate water. Yes.
+
+[02:25:43] Art Bell:  
+Yeah. Yeah.
+
+[02:25:44] James McCanney:  
+Of course, every time you use another process, there's an inefficiency there.
 
 [02:25:47] Caller 8 (Dave):  
 We've got lots of energy.
@@ -1835,10 +1841,10 @@ No, they're for transmitting and sending.
 Huh. And if they used a thirty-cycle second Tesla-powered device, they wouldn't have those heavy batteries to carry around on their knapsacks or something.
 
 [02:28:08] Art Bell:  
-Oh, sure. In other words, is that a reasonable power source for that? Right.
+Oh, sure. In other words, is that a reasonable power source for that? Right?
 
 [02:28:14] James McCanney:  
-Let me make a comment about transmitting, which is one of Tesla's ideas. Of course, was to transmit without wire.
+Yeah. Let me make a comment about transmitting, which is one of Tesla's ideas. Of course, was to transmit without wire.
 
 [02:28:20] Art Bell:  
 Yes.

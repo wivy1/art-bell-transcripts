@@ -1004,10 +1004,10 @@ When you talk about nuclear weapons, obviously, if there were a full exchange, w
 Right. So you were talking about EMP.
 
 [01:56:54] Art Bell:  
-I am.
+I am. Yes. Mm-hmm.
 
-[01:56:54] Charles Faddis:  
-Yes. And you know, if you're talking about airburst of nuclear weapons, yes, you're going to have. That is a very real effect of the use of the weapon, and the more technologic, you know, the more dependent we become on technology, the more vulnerable we are to that. I mean, at this point, you know, it's not. You're talking about your entire financial system, and really,
+[01:56:55] Charles Faddis:  
+And you know, if you're talking about airburst of nuclear weapons, yes, you're going to have. That is a very real effect of the use of the weapon, and the more technologic, you know, the more dependent we become on technology, the more vulnerable we are to that. I mean, at this point, you know, it's not. You're talking about your entire financial system, and really,
 
 [01:57:20] Art Bell:  
 Oh yes,
@@ -1169,7 +1169,13 @@ I'm there, Art.
 Okay.
 
 [02:09:56] Caller 12 (Michael):  
-Welcome to welcome back. Thank you, Charles. Do you believe that at one point the Israelis will just have enough and just go after the is the Iranian sites?
+Welcome to welcome back.
+
+[02:09:59] Art Bell:  
+Thank you.
+
+[02:09:59] Caller 12 (Michael):  
+Charles, do you believe that at one point the Israelis will just have enough and just go after the is the Iranian sites?
 
 [02:10:10] Art Bell:  
 Yeah, that's an excellent question. Thank you. It really is a good question. They probably view this agreement about the way you seem to, Charles. Are they going to throw up their hands and go in?

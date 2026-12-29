@@ -383,8 +383,14 @@ I was just thinking about that Mars thing, about all the water and stuff you wer
 [00:31:49] Art Bell:  
 Well, here's one way of thinking about it. If life is a common thing, and that's what I was trying to preach before the bottom of the hour, and I think it absolutely is, then life could well have been a common thing before modern man arrived. Long before modern man arrived.
 
-[00:32:06] Caller 6:  
-Yes. Right. Right.
+[00:32:05] Caller 6:  
+Yes.
+
+[00:32:06] Art Bell:  
+Right?
+
+[00:32:07] Caller 6:  
+Right.
 
 [00:32:07] Art Bell:  
 Life may have come and may have gone several times on this planet.
@@ -777,10 +783,10 @@ What happened?
 It was a cop-out, and in fact, I failed. It was the hardest task that I've had in my career, and one particular case, I failed to locate a child before she was murdered, and that had a profound effect on me. I would do it. In fact, I almost retired from the field at that point. But I pulled myself up by my bootstraps, and I said, Look, you know, I like challenges. That's why I got into this to begin with. This is the toughest one, you know. Don't quit. Don't be a quitter. And I promised myself that I would take on this challenge and succeed. And we're doing that now. And but we've we really pushed the envelope in terms of what we can get out of the technical remote viewing techniques. If you if your listeners would like to see examples of our work, I will be in Los Angeles on. Let's see, Sunday there's a Mindazzle workshop that's filled, but I'll be in Las Vegas, in your neck of the woods, on the 19th Sunday, the 19th of August.
 
 [00:59:07] Art Bell:  
-Really?
+Really? Really?
 
 [00:59:08] Edward A. Dames:  
-Really? Yes, I will be, and I will bring examples of some of our Operation Goldeneye, that's search for child murderers that we have, and we do not take reward money. We do not capitalize on other people's grief. This is entirely funded by proceeds from our remote viewing kit sales, and we're looking for again children who have been murdered, their bodies, and their murderers, and that's what Operation Goldeneye is all about.
+Yes, I will be, and I will bring examples of some of our Operation Goldeneye, that's search for child murderers that we have, and we do not take reward money. We do not capitalize on other people's grief. This is entirely funded by proceeds from our remote viewing kit sales, and we're looking for again children who have been murdered, their bodies, and their murderers, and that's what Operation Goldeneye is all about.
 
 [00:59:40] Art Bell:  
 Okay, I remember at the time you said that it was just simply too hard on you. That in essence, in a way, reliving all of this, and I want to come back to what we were talking about in terms of putting the pieces of the puzzle together. When you move on to who committed the murder? How do you do that from a remote viewing point of view?
@@ -1436,7 +1442,13 @@ Yes, the atmosphere. Yes, I do. I know a lot about it, but suffice it to say, th
 All right, all right. I promise going to the phones, and so we shall. First-time caller line, you're on the air with Major Dames and Art Bell. Hi. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air with Major Ed Dames and Art Bell. Hi.
 
 [02:00:11] Caller 10 (Barb):  
-Hello. Hello. Hi, Art.
+Hello.
+
+[02:00:11] Art Bell:  
+Hello.
+
+[02:00:12] Caller 10 (Barb):  
+Hi, Art.
 
 [02:00:13] Art Bell:  
 Hi. Where are you?
@@ -1748,7 +1760,13 @@ Well, we'll see what pops out of that. You can qualify it any way you want, but 
 Okay, all right. First-time caller line. You're on the air with Major Ed Dames. Hello.
 
 [02:15:42] Caller 13 (Ron):  
-Hello. Hello. I didn't hear it quick.
+Hello.
+
+[02:15:42] Art Bell:  
+Hello.
+
+[02:15:43] Caller 13 (Ron):  
+Oh, I didn't hear it click.
 
 [02:15:44] Art Bell:  
 Well, yeah, we have a very silent system now. Where are you, sir?

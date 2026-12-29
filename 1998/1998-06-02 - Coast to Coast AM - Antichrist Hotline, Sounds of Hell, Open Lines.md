@@ -4546,13 +4546,19 @@ Is that like a B movie?
 No, the B faction. You see, we're the serpent faction, the B faction. The whole point of the B faction is they try to set up a kind of hive mind. Okay, you understand what I'm getting at?
 
 [02:57:23] Art Bell:  
-Of course. Okay. I saw Dark Skies. Actually, I was in.
+Of course.
+
+[02:57:25] Caller 47:  
+Okay.
+
+[02:57:25] Art Bell:  
+I saw Dark Skies. Actually, I was in.
 
 [02:57:26] Caller 47:  
 Well, Dark Skies was actually a pretty good movie.
 
 [02:57:28] Art Bell:  
-Well, there,
+Well, there, you know, hive mind, I know.
 
 [02:57:28] Caller 47:  
 Well, you see, there was an esoteric side to that show that's often not missed. You notice the creatures that went inside people's heads and all?
@@ -4680,8 +4686,8 @@ Yeah. You've been operating there, living there for a long time.
 [03:02:51] Caller 48:  
 I've lived on the West Coast all my life. Yes.
 
-[03:02:56] Art Bell:  
-What age, roughly, are you now?
+[03:02:54] Art Bell:  
+Mm-hmm. What age, roughly, are you now?
 
 [03:02:59] Caller 48:  
 Could say I'm 42,000 years old.

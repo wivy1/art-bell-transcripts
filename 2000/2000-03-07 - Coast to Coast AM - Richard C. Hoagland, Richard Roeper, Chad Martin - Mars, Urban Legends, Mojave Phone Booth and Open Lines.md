@@ -174,7 +174,13 @@ And talk directly to the American people, to the film community, to CNN, to you,
 Oh yeah, I mean I'm sure we're putting dollars in the box office already. I'm sure.
 
 [00:11:58] Richard C. Hoagland:  
-Well, I emphatically want to urge people to on Friday and across the weekend go see this film because it turns out that this is like a magical mystery tour of the monuments of Mars, and what we're going to probably think of between you and me is some kind of prize for the person who calls in, you know, in the next few days, having seen the film and spots all of the hyperdimensional Cydonia monuments of Mars, Enterprise, Hoagland, clinky-dinkies. All right, and I'm apparently buried in this.
+Well, I emphatically want to urge people to on Friday and across the weekend go see this film because it turns out that this is like a magical mystery tour of the monuments of Mars, and what we're going to probably think of between you and me is some kind of prize for the person who calls in, you know, in the next few days, having seen the film and spots all of the hyperdimensional Cydonia monuments of Mars, Enterprise, Hoagland, clinky-dinkies.
+
+[00:12:26] Art Bell:  
+All right, and I'm -
+
+[00:12:26] Richard C. Hoagland:  
+That apparently are buried in this thing.
 
 [00:12:28] Art Bell:  
 There's going to be a ton of that. I mean, that will be a contest. But here comes the clincher, folks. This is a clincher. Now, I've seen the trailer that's running for Mission to Mars, and in the trailer that I've seen, they show a face, and the face could be more said to be more closely resembling an alien gray than the face that is we all know, at Cydonia.

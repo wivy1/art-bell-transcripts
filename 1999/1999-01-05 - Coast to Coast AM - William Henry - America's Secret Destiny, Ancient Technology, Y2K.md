@@ -1242,7 +1242,13 @@ You know what else is happening that you may or may not know about. I am friends
 Certainly,
 
 [01:33:05] Art Bell:  
-Dr. Hawass has said he is getting ready to close the Great Pyramid forever. Had you heard that?
+Dr. Hawass has said he is getting ready to close the Great Pyramid forever.
+
+[01:33:10] William Henry:  
+Mm-hmm.
+
+[01:33:11] Art Bell:  
+Had you heard that?
 
 [01:33:13] William Henry:  
 I heard that too.

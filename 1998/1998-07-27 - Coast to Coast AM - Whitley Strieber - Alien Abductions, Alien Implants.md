@@ -1542,7 +1542,13 @@ Yeah, in a hotel called the Delta Chelsea Hotel in room 2454. Remember it very e
 You're on the air right now in Toronto, so well, there will be people trying to book that room. I'm sure now.
 
 [01:28:53] Whitley Strieber:  
-Maybe so, but in any case, I there was a knock on the door, and for some reason, I thought that I had fallen asleep waiting for room service, which and I jumped up out of the bed, which I normally I would not do in the middle of the night, and rushed to the door, yelling, "Oh, I'm terribly sorry!" I threw the door open, and this man walked in. He was not as tall as I was. I am. He was shorter. He was. He looked sort of familiar to me. He didn't look like an alien at all.
+Maybe so, but in any case, I there was a knock on the door, and for some reason, I thought that I had fallen asleep waiting for room service, which and I jumped up out of the bed, which I normally I would not do in the middle of the night, and rushed to the door, yelling, "Oh, I'm terribly sorry!" I threw the door open,
+
+[01:29:17] Art Bell:  
+Uh-huh.
+
+[01:29:17] Whitley Strieber:  
+and this man walked in. He was not as tall as I was. I am. He was shorter. He was. He looked sort of familiar to me. He didn't look like an alien at all.
 
 [01:29:32] Art Bell:  
 Yeah.

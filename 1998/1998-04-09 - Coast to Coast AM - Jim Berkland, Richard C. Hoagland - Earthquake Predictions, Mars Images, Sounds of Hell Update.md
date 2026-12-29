@@ -32,7 +32,13 @@ And by the way, just as a matter of curiosity, Robert Ghost Wolf went into the R
 Yep. At your advice, I went over and I downloaded it and made a little picture of it here, and I'm looking at it right now, and it definitely is quite face-like. I would say its nose is in better shape than that of the real Sphinx because I was over there too. John Anthony West, oh, just a few months before you were.
 
 [00:07:35] Art Bell:  
-Ah, no kidding. Yeah. What? Well, that's a whole separate thing. Anyway, continue to comment on this photograph.
+Ah, no kidding.
+
+[00:07:36] Jim Berkland:  
+Yeah.
+
+[00:07:37] Art Bell:  
+What? Well, that's a whole separate thing. Anyway, continue to comment on this photograph.
 
 [00:07:44] Jim Berkland:  
 Okay. It is most intriguing. It does look like it's in a very massive rock, either a very massive sandstone or granite. And from this angle, it there's no question questioning that it is face-like.
@@ -1667,7 +1673,13 @@ All right, we'll give that again here in a second. What's in that newsletter?
 Well, we talk. We always have a prediction for the month. We describe what happened in the previous month, and we have a little history and some details that sometimes are personal and sometimes just from the historic record. We have a little bit of philosophy here and there. For example, after I came away from Giza, I realized the meaning of life. You know, you often search for it, and all of a sudden it became. And.
 
 [01:53:24] Art Bell:  
-It's so hard to describe. Oh, isn't it? Yeah.
+It's so hard to describe.
+
+[01:53:26] Jim Berkland:  
+Oh, isn't it?
+
+[01:53:27] Art Bell:  
+Yeah.
 
 [01:53:27] Jim Berkland:  
 Your whole body becomes in tune.

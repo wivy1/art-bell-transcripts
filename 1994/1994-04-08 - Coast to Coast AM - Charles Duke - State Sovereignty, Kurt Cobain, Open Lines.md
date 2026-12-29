@@ -1345,7 +1345,16 @@ Okay, I'm back on the line.
 Yes. Go ahead.
 
 [01:42:41] Caller 15:  
-Okay. Thanks. I'm calling from Sacramento. I'm a law student. And I've been listening with a lot of interest to what the representative from Colorado has been saying. The state representative, Mr. Duke, right? Is that right? Okay.
+Okay. Thanks. I'm calling from Sacramento. I'm a law student. And I've been listening with a lot of interest to what the representative from Colorado has been saying. The state representative, Mr. Duke?
+
+[01:42:55] Art Bell:  
+Right.
+
+[01:42:55] Charles Duke:  
+Right.
+
+[01:42:55] Caller 15:  
+Is that right? Okay.
 
 Well, I was thinking. You know, I think that what you're saying is very interesting. I think that it's very positive in the sense that we've all got to get back to local power as opposed to being reliant too heavily on federal power. You know, for providing for us. I mean, we need we need we need to be more responsible for ourselves, so to speak. Right.
 

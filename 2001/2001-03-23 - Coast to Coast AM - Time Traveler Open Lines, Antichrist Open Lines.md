@@ -31,16 +31,40 @@ Yeah.
 Okay, Frank. It's pretty rough out here right now. And you, and do you have anything to do with that?
 
 [00:25:33] Caller 1 (Frank):  
-Well, I went to Granite Hills High School myself. When I was in like 10th grade.
+Well, I went to Granite Hills High School myself.
+
+[00:25:36] Art Bell:  
+Uh-huh.
+
+[00:25:37] Caller 1 (Frank):  
+When I was in like 10th grade.
 
 [00:25:40] Art Bell:  
 Following the period when you were spawned.
 
 [00:25:43] Caller 1 (Frank):  
-Part, yeah. Yeah. Yeah.
+Part, yeah.
+
+[00:25:44] Art Bell:  
+Yeah.
+
+[00:25:44] Caller 1 (Frank):  
+Yeah.
 
 [00:25:45] Art Bell:  
-So you claim to be the Antichrist. Now, are you a Antichrist or the Antichrist? Which do you claim to be? Because there apparently, according to many, are you know there are many antichrists.
+So you claim, you claim to be-
+
+[00:25:48] Caller 1 (Frank):  
+The anti-guy.
+
+[00:25:48] Art Bell:  
+Now, are you a Antichrist or the Antichrist?
+
+[00:25:53] Caller 1 (Frank):  
+The.
+
+[00:25:53] Art Bell:  
+Which do you claim to be? Because there apparently, according to many, are you know there are many antichrists.
 
 [00:25:59] Caller 1 (Frank):  
 The Antichrist comes in many different varieties and different shapes and forms with different ideas, but the problem is there's only one. There's only like one equation that can equate the whole universe within one, and it takes a much powerful equation. The equation has to be so powerful that it has to take everything that exists and not have a shadow. You see?
@@ -2299,7 +2323,13 @@ Yeah.
 Okay. Did you ever hear any more information about the night the satellite went down? The satellite feed.
 
 [01:44:34] Art Bell:  
-Actually, I'm kidding you. I really don't remember the other two myself. You know, the satellite feed. Well, no, we have only a couple of people who are claiming credit for having done it. Let me put it that way to you. Both of them claim to be from three-letter agencies. How would that make you feel if you were me?
+Actually, I'm kidding you. I really don't remember the other two myself. You know, the satellite feed. Well, no, we have only a couple of people who are claiming credit for having done it. Let me put it that way to you. Both of them claim to be from three-letter agencies.
+
+[01:44:51] Caller 16 (Steve):  
+Uh-huh.
+
+[01:44:52] Art Bell:  
+How would that make you feel if you were me?
 
 [01:44:55] Caller 16 (Steve):  
 Oh, very scary.
@@ -3499,7 +3529,13 @@ Well, not exactly. I want people to build wealth. I think that people need to bu
 If you want people to build wealth, then what are you doing? Screwing around, taking the Nasdaq from what, about 5,000 down to the paltry figure it's at now, what nineteen something or another.
 
 [02:33:16] Caller 25:  
-Yeah, down there. Catastrophic. Well, however, you know that happens, and also I'd like to mention on these kids killing kids. Well, that is a bit overboard. I wouldn't suggest that. That's kind of.
+Yeah, down there. Catastrophic. Well, however, you know that happens, and also I'd like to mention on these kids killing kids.
+
+[02:33:26] Art Bell:  
+Yeah?
+
+[02:33:27] Caller 25:  
+Well, that is a bit overboard. I wouldn't suggest that. That's kind of.
 
 [02:33:33] Art Bell:  
 What do you mean you wouldn't suggest it?
@@ -3829,7 +3865,13 @@ Oh, hi, Art.
 Yes.
 
 [02:40:21] Caller 28 (Esther):  
-Yeah. Hi. This is Esther from Little Neck, listening on WABC, and I hope I'll continue to listen to you because WABC, well, it's the best show on the air, and I just hope that we continue with it.
+Yeah. Hi. This is Esther from Little Neck, listening on WABC,
+
+[02:40:25] Art Bell:  
+Yes.
+
+[02:40:26] Caller 28 (Esther):  
+and I hope I'll continue to listen to you because WABC, well, it's the best show on the air, and I just hope that we continue with it.
 
 [02:40:34] Art Bell:  
 Thank you.

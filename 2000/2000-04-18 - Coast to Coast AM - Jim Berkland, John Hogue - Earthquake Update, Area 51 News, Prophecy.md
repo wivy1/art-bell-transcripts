@@ -626,10 +626,10 @@ Yeah.
 Glen Ellen, home of Jack London, G-L-E-N-E-L-L-E-N, California, 95442. And if you've got your computer, look at my website at syzygyjob, S-Y-Z-Y-G-Y-J-O-B.
 
 [00:50:42] Art Bell:  
-We've got that linked also. Okay.
+We've got that linked also on the website.
 
-[00:50:44] Jim Berkland:  
-Yes. Great.
+[00:50:43] Jim Berkland:  
+Okay. Yes. Great.
 
 [00:50:44] Art Bell:  
 All right. Listen here, my friend. The years have been great between us.

@@ -1037,10 +1037,10 @@ The white witchcraft, right?
 Well, personally, my belief in that is magic is in the intent of the heart of the witch. It's neither white nor black. It's the intent in which you send it out.
 
 [01:08:08] Art Bell:  
-Well, now, what kind of Wiccan are you? Most Wiccans, I do believe, think that there is no such thing as what I call a real broom-riding cauldron-stirring witch, they don't think there's any such thing. Only Wicca, right?
+Well, now, what kind of Wiccan are you? Most Wiccans, I do believe, think that there is no such thing as what I call a real broom-riding cauldron-stirring witch, they don't think there's any such thing. Only Wicca.
 
-[01:08:20] Caller 10 (Kimberly):  
-Well, I-it's-I happen to be very open to all forms of witchcraft that are out there. Although Wicca is the religion part of it, but I mean, I would-I personally don't believe in casting harm on someone, but if it was deemed necessary, I could try to find a safe way to do it without harming too many people,
+[01:08:19] Caller 10 (Kimberly):  
+Right. Well, I-it's-I happen to be very open to all forms of witchcraft that are out there. Although Wicca is the religion part of it, but I mean, I would-I personally don't believe in casting harm on someone, but if it was deemed necessary, I could try to find a safe way to do it without harming too many people,
 
 [01:08:43] Art Bell:  
 Including yourself,
@@ -1715,7 +1715,13 @@ And yeah, and I saw a crash, and it was a mortal wound to the driver. And I call
 Okay, this would be more commonly referred to as precognition. You saw something that was about to happen. I suppose, in a sense, that's time travel, isn't it? Precognition. I had one experience like that only, and so you made a call.
 
 [01:44:10] Caller 18 (Steve):  
-Yes, I told mom, and so I said, “Let me know what happens,” because I saw something very frightening, and indeed, everything I saw was what happened about two hours later. And as far as spatial is concerned, I'm one of those people that every time you have a guest on, I've had almost every experience that most of your guests have. It's just been like that my whole life since I was a small kid.
+Yes, I told mom, and so I said, “Let me know what happens,” because I saw something very frightening, and indeed, everything I saw was what happened about two hours later.
+
+[01:44:21] Art Bell:  
+Mm-hmm.
+
+[01:44:23] Caller 18 (Steve):  
+And as far as spatial is concerned, I'm one of those people that every time you have a guest on, I've had almost every experience that most of your guests have. It's just been like that my whole life since I was a small kid.
 
 [01:44:37] Art Bell:  
 Well, I've been on the air a long time, had a lot of guests. That would mean that you are a very experienced person, indeed.
@@ -2279,7 +2285,19 @@ And he energized it, and he did it again for a second time.
 Dog goeth and cometh.
 
 [02:13:50] Caller 22:  
-Now the dog has gone. Approximately 10 minutes later, he makes the dog return. Now he asks, "Do I have any volunteers?" Now again, I think this is a magic trick.
+Now the dog has gone.
+
+[02:13:52] Art Bell:  
+Mm-hmm.
+
+[02:13:52] Caller 22:  
+Approximately 10 minutes later, he makes the dog return.
+
+[02:13:56] Art Bell:  
+Mm-hmm.
+
+[02:13:58] Caller 22:  
+Now he asks, "Do I have any volunteers?" Now again, I think this is a magic trick.
 
 [02:14:04] Art Bell:  
 Uh huh. And so
@@ -2525,7 +2543,19 @@ And I thank you so much for meeting you. When you're here, book signing-that was
 Oh, excellent.
 
 [02:21:36] Caller 23 (Vicky):  
-Yeah. Anyway, I was wondering about the proposed movie. I guess originally it was going to be a TBS movie, Coming Global Superstorm, and then it got. I heard on your show it was going to be a bigger picture, and then I guess production problems or something, it was the last I heard.
+Yeah. Anyway, I was wondering about the proposed movie. I guess originally it was going to be a TBS movie,
+
+[02:21:46] Art Bell:  
+Oh.
+
+[02:21:46] Caller 23 (Vicky):  
+Coming Global Superstorm,
+
+[02:21:48] Art Bell:  
+Oh, yeah.
+
+[02:21:48] Caller 23 (Vicky):  
+And then it got- I heard on your show it was going to be a bigger picture, and then I guess production problems or something, it was the last I heard.
 
 [02:21:56] Art Bell:  
 Well, not problems. You know, the man who did Independence Day is the man doing that movie.
@@ -2714,7 +2744,13 @@ Mm-hmm. But at this point, I was looking at myself before the lightning struck. 
 Right.
 
 [02:31:42] Caller 25 (Phil):  
-That as things were progressing, it started moving a little quicker and a little quicker, and at the point where the ball of lightning came through the mouthpiece of the phone and struck me in the head, and my body came off the couch, my body started moving towards my essence, and at that time, things started moving a little quicker. Like the best way to describe it is when a you're watching a film and the reel starts to slip.
+That as things were progressing, it started moving a little quicker and a little quicker,
+
+[02:31:47] Art Bell:  
+Hmm.
+
+[02:31:47] Caller 25 (Phil):  
+And at the point where the ball of lightning came through the mouthpiece of the phone and struck me in the head, and my body came off the couch, my body started moving towards my essence, and at that time, things started moving a little quicker. Like the best way to describe it is when a you're watching a film and the reel starts to slip.
 
 [02:32:11] Art Bell:  
 Yeah.

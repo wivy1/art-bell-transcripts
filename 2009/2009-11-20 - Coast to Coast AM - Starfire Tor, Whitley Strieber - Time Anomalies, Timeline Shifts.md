@@ -194,16 +194,19 @@ In fact, here's one for both of you. I talked about this years ago. I thought in
 Oh yeah.
 
 [00:35:10] Art Bell:  
-That he had died. I remembered distinctly that he had passed, and of course not. He had then gone on to, you know, head up South Africa, and I was absolutely, for the longest time, completely befuddled. I thought absolutely he had passed, but that was in some other world, some other time, some other place. Apparently, because obviously...
+That he had died. I remembered distinctly that he had passed, and of course not. He had then gone on to, you know, head up South Africa, and I was absolutely, for the longest time, completely befuddled. I thought absolutely he had passed, but that was in some other world, some other time, some other place. Apparently, because obviously he...
+
+[00:35:37] Whitley Strieber:  
+That happens all the time.
 
 [00:35:38] Starfire Tor:  
-Right.
+Right. I actually-
 
 [00:35:39] Whitley Strieber:  
-Actually, Starfire can tell you about that. I've called her about that many times. Different things.
+Well, Starfire can tell you about that. I've called her about that many times. Different things.
 
-[00:35:43] Starfire Tor:  
-I do have the answer to that for you. I can solve the mystery for you right now.
+[00:35:42] Starfire Tor:  
+Right. I do have the answer to that for you. I can solve the mystery for you right now.
 
 [00:35:48] Art Bell:  
 Please.
@@ -701,10 +704,16 @@ You know, I think that the act of time travel is not just a one stop shop. I thi
 Yes.
 
 [01:45:51] Starfire Tor:  
-And we talked about coexisting timelines. Well, one of the realizations that I came to, and there's always room for growth in these types of realizations, is that when somebody makes an attempt to say go forward or backward in time, just the very act of doing so puts them into a coexisting timeline. What that means is you really cannot go forward or past in the timeline that you've departed from. So that very act of time traveling, whether or not you can utilize your brain to actually cause you to shift from one timeline to another, or you have some sort of a machine or something that is a cross between a machine and biogenetic that can cause you to move about in time. You're not ever in the same timeline. I think that there's a great deal of evidence just in something called OOPARTS. You've probably talked about them on your show. These are things that are found by archaeologists, like the Baghdad Battery, that are just what was that doing in the ground? You know, spark plugs embedded in a rock.
+And we talked about coexisting timelines. Well, one of the realizations that I came to, and there's always room for growth in these types of realizations, is that when somebody makes an attempt to say go forward or backward in time, just the very act of doing so puts them into a coexisting timeline. What that means is you really cannot go forward or past in the timeline that you've departed from. So that very act of time traveling, whether or not you can utilize your brain to actually cause you to shift from one timeline to another, or you have some sort of a machine or something that is a cross between a machine and biogenetic that can cause you to move about in time. You're not ever in the same timeline. I think that there's a great deal of evidence just in something called OOPARTS. You've probably talked about them on your show. These are things that are found by archaeologists, like the Baghdad Battery, that are just what was that doing in the ground?
 
-[01:47:18] Art Bell:  
-Yeah, yeah, that's right.
+[01:47:13] Art Bell:  
+Mm-hmm.
+
+[01:47:14] Starfire Tor:  
+You know, in a time period where there was just Cro-Magnon man or something.
+
+[01:47:14] Art Bell:  
+Spark plugs, spark plugs embedded in a rock. Yeah, yeah, that's right.
 
 [01:47:19] Starfire Tor:  
 You know, it just makes no sense. It does make sense when you add knowledge about the core matrix and time shifts and time travel, moving through coexisting timelines. Then you realize that there is a great sharing of data, bits, bytes, copy pasting, people, ourselves, moving around. One way that I know that we time travel. Now, this is just a definition of time travel. Is it is possible for some people to just be like walking down a road, and suddenly they turn a corner and they find themselves in another time. Where are they? This has been talked about for years. People have been talking about their out of time experiences for years. Or there's a very interesting case of the man who was flying his plane from, I think, Miami. He was in the Bermuda Triangle, and he finds himself in some sort of a vortex. The clouds closed in around him. He was lost on radar. Then he suddenly comes out of this. He calls it electronic fog, and he is in a completely other location physically than he ever could have been or should have been flying that particular plane.
@@ -1138,10 +1147,16 @@ Are you on a cell phone or something? You're cutting out.
 No, unfortunately, I'm on Skype. I just want some tips and tricks on having out-of-body experience- a body when I'm having an out-of-body experience.
 
 [02:30:54] Art Bell:  
-Okay. I don't know how into out-of-body experiences you are, Starfire.
+Okay. I don't know how into out-of-body experiences you are, Starfire. It's a whole separate-
 
 [02:30:59] Starfire Tor:  
-I actually teach it, so if you just go to my Inter-Dimension list and join, I'll give you everything. It's totally free.
+I actually teach it, so-
+
+[02:31:01] Art Bell:  
+You teach it. Okay.
+
+[02:31:01] Starfire Tor:  
+If you just go to my Inter-Dimension list and join, I'll give you everything. It's totally free.
 
 [02:31:06] Art Bell:  
 Okay. While we're on the subject, what is your where do you recommend people go? You mentioned your Facebook page.

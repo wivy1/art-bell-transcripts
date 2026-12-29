@@ -14,7 +14,7 @@ Good morning, Art. This is John in Los Angeles.
 Hi, John.
 
 [00:15:28] Caller 1 (John):  
-Years ago, you had a guest on that was talking about a free energy device that they had developed, and they just needed some funding for it. Do you recall?
+A year or so ago, you had a guest on that was talking about a free energy device that they had developed, and they just needed some funding for it. Do you recall?
 
 [00:15:39] Art Bell:  
 No. There have been. They're all like that. All free energy devices would be in every home, save for development money, or the fact that the oil companies have been killing their relatives, pulling their limbs off one limb at a time. So, I mean, they're all that way. So, I don't remember the specific one.
@@ -1814,7 +1814,7 @@ And can there be, do you know of any, or is anyone trying to remote influence th
 Oh, oh, both really good questions. Is the future, as you see it, Ed, written in stone?
 
 [02:10:44] Edward A. Dames:  
-The only thing that, from based upon my experience, 18 years as a professional in this business, some things appear to be written in stone. Some large geophysical events appear to be written in stone. As far as other things go, I do not know. I honestly do not know, and nor do I really know if we can influence the future or influence the past. For instance, you know, theoretically, quantum mechanics at the macro scale levels, time flows backwards, just as easily as it flows forward. We see that in modern quantum theory. So that would imply that we can that something that we do in this moving present of ours, this now, can influence both the future and the past. But in terms of how that affects us, where up here where the river meets the road-
+The only thing that, from based upon my experience, 18 years as a professional in this business, some things appear to be written in stone. Some large geophysical events appear to be written in stone. As far as other things go, I do not know. I honestly do not know, and nor do I really know if we can influence the future or influence the past. For instance, you know, theoretically, quantum mechanics at the microscale levels, time flows backwards, just as easily as it flows forward. We see that in modern quantum theory. So that would imply that we can that something that we do in this moving present of ours, this now, can influence both the future and the past. But in terms of how that affects us, where up here where the river meets the road-
 
 [02:11:41] Art Bell:  
 Right?

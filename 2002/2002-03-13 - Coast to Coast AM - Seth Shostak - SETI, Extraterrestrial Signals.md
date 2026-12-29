@@ -267,7 +267,13 @@ Well, you know, people say, "God, what trash, what baloney, what tabloid stuff."
 Yeah. So why did I bring it up? I bring it up because I'm very, very interested in it. There is something out there, and if it backs up an ancient story about you know big time Earth changes and why they occur on a certain schedule, then it bears investigation, doesn't it?
 
 [00:33:47] Caller 3:  
-Yeah, well, yeah, and especially if astronomers think it's there. And even if it's half right, some of the stuff we're hearing about the effects of it. Yeah, I think the most foolish thing to do is completely rule it out. And I know there are a lot of people out there who, you know, have got a whole lot of knowledge about it. You know, you think you're getting any of those people on your show?
+Yeah, well, yeah, and especially if astronomers think it's there. And even if it's half right, some of the stuff we're hearing about the effects of it.
+
+[00:33:54] Art Bell:  
+Yeah.
+
+[00:33:54] Caller 3:  
+You know, I think the most foolish thing to do is completely rule it out. And I know there are a lot of people out there who, you know, have got a whole lot of knowledge about it. You know, you think you're getting any of those people on your show?
 
 [00:34:07] Art Bell:  
 I'm doing the best I can. Thank you very much. I had Mark Hazlewood on, of course, and that's sort of more the myth side of it. But he had some hard science, and and then again I rest my laurels on this `abcnews.com` story in which exactly what is described by Sitchin and others is said to be out there now. I don't know who else we can have on and how we can go further into this. That's pretty hard science article. Where we go, you know, who I would reach out to and grab as a guest to tell me more about this. I don't know. If you know, you tell me. West of the Rockies, you're on the air. Hello.
@@ -387,10 +393,10 @@ Atlanta's great. Hey, listen, I keep raptors, hawks, and owls and things.
 Oh, yes.
 
 [00:38:29] Caller 7 (Monteen):  
-And you can't do the wing thing unless you have a tail attached because that gives you brakes and the steering.
+And you can't do the wing thing unless you have a tail attached because that gives you brakes and the steering. So you can't have one without the other.
 
-[00:38:36] Art Bell:  
-Are you kidding me? Absolutely right. You really well. You see, that was mentioned in the article, though.
+[00:38:38] Art Bell:  
+You're absolutely right. You really - well, You see, that was mentioned in the article, though.
 
 [00:38:43] Caller 7 (Monteen):  
 Yeah.
@@ -2006,7 +2012,13 @@ Is there any contention between the groups?
 Not that I've noticed, because I think the groups have tremendous overlap. Those two dozen people are all the same two dozen people, you know, because they say, "Hey, well, here's another way to do it. Let's try this too." And they happen to have the expertise, so a lot of the same people are involved, and it would be wonderful if you had more people involved. That's, as I say, mostly a question of money.
 
 [02:39:48] Art Bell:  
-All right. West of the Rockies. You're on the air with Dr. Seth Shostak. Hello. No, I'm sorry, I didn't push the button. Now you're on the air. Hello. Hello. Yes, sir.
+All right. West of the Rockies. You're on the air with Dr. Seth Shostak. Hello. No, I'm sorry, I didn't push the button. Now you're on the air. Hello.
+
+[02:39:56] Caller 12 (Joe):  
+Hello.
+
+[02:39:56] Art Bell:  
+Yes, sir.
 
 [02:39:57] Caller 12 (Joe):  
 Hi there. This is Joe. I'm calling you from East Los Angeles, KFI, 640 AM

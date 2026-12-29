@@ -1211,7 +1211,13 @@ Yes.
 You do. You know, I've said to my audience, half jokingly, you know, with a nervous little laugh, what if you woke up one day, and every Christian you knew was suddenly gone? I mean, just flat gone from the face of the earth. What would you conclude? That stops people cold.
 
 [01:26:33] Hal Lindsey:  
-It does. I don't call it the rapture. You know, in the passage that promises this, the Greek word that's used is harpazo, which was a word for pickpockets. It says that, you know, Jesus is going to descend in the clouds above the earth. He's not going to come to the earth, and he is going to snatch up every living believer in himself. And take them out before the unfolding of the final seven years of countdown before the earth is nearly destroyed by holocaust.
+It does. I don't call it the rapture. You know, in the passage that promises this, the Greek word that's used is harpazo, which was a word for pickpockets.
+
+[01:26:49] Art Bell:  
+Mm-hmm.
+
+[01:26:50] Hal Lindsey:  
+It says that, you know, Jesus is going to descend in the clouds above the earth. He's not going to come to the earth, and he is going to snatch up every living believer in himself. And take them out before the unfolding of the final seven years of countdown before the earth is nearly destroyed by holocaust.
 
 [01:27:14] Art Bell:  
 As in depicted in The Seventh Sign. By the way, somebody wrote to me and said, "Interesting, you should mention." I just watched The Seventh Sign again.
@@ -1481,7 +1487,13 @@ You know, I've watched for a long time the shift in the way people think in Amer
 That's right.
 
 [01:43:29] Hal Lindsey:  
-And so, you know, morality today is the 51% majority, and as the general level of morality sinks, the whole thing goes down with it because what 51% thinks gets less and less. I would say that the trial of Bill Clinton has been more a trial of the American people. There's one thing that troubles me though, and this is not speaking as a Christian or a religious person. If you read the Constitution of the United States, it was written with the assumption that the majority of the American people would be honest and honorable.
+And so, you know, morality today is the 51% majority.
+
+[01:43:37] Art Bell:  
+Mm-hmm.
+
+[01:43:38] Hal Lindsey:  
+And as the general level of morality sinks, the whole thing goes down with it because what 51% thinks gets less and less. I would say that the trial of Bill Clinton has been more a trial of the American people. There's one thing that troubles me though, and this is not speaking as a Christian or a religious person. If you read the Constitution of the United States, it was written with the assumption that the majority of the American people would be honest and honorable.
 
 [01:44:16] Art Bell:  
 That's right.

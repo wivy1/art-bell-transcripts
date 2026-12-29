@@ -1867,7 +1867,13 @@ Yes, 5/5/2000, May 5th.
 Right now, there's another date in June where the same amount of planets, maybe one or two less, are also in a line, and I never ever hear anybody talk about it.
 
 [02:42:19] Art Bell:  
-Maybe that's you remember the old theory that there were so many nuclear weapons in the world that eventually the ones coming down would only reshuffle the atomized dust that lay on the ground.
+Maybe that's you remember the old theory that there were so many nuclear weapons in the world
+
+[02:42:26] Caller 11 (Mitch):  
+Yes.
+
+[02:42:26] Art Bell:  
+that eventually the ones coming down would only reshuffle the atomized dust that lay on the ground.
 
 [02:42:34] Caller 11 (Mitch):  
 Yeah.

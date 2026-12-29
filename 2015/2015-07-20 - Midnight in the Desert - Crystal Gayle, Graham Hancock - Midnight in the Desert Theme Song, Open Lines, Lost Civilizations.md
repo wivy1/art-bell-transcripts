@@ -581,7 +581,19 @@ And we are looking at a situation here where actually we, as a civilization, cou
 If we saw it coming,
 
 [01:18:20] Graham Hancock:  
-Well, not. But we can see it coming. It's something that we should be taking an intense interest in. Instead of the petty squabbles that divide us all at the moment, the ridiculous wars over ancient religious ideas which people have received as children and never questioned. The territorial conflicts, the greed, the stupidity, the hatred, the fear and suspicion being manipulated in society by the powers that be. If the civilizations on this planet were to put their heads together and say, all the evidence suggests that there is a real and present danger from the skies. What can we do about it? The answer is we could do plenty about it. There's no need, no need for another extinction-level event. We have to grow up first.
+Well, not. But we can see it coming. It's something that we should be taking an intense interest in. Instead of the petty squabbles that divide us all at the moment, the ridiculous wars over ancient religious ideas which people have received as children and never questioned.
+
+[01:18:38] Art Bell:  
+Yes.
+
+[01:18:38] Graham Hancock:  
+The territorial conflicts, the greed, the stupidity, the hatred, the fear and suspicion being manipulated in society by the powers that be. If the civilizations on this planet were to put their heads together and say, all the evidence suggests that there is a real and present danger from the skies. What can we do about it? The answer is we could do plenty about it. There's no need, no need for another extinction-level event.
+
+[01:19:04] Art Bell:  
+Okay, well-
+
+[01:19:04] Graham Hancock:  
+We have to grow up first.
 
 [01:19:05] Art Bell:  
 Maybe we should be crowdfunding NASA. You know, just say use this money, please, to find what may cause an ELE. Graham, Graham.
@@ -1098,7 +1110,13 @@ It also, so at a physical level, it's very tough. But it also plunges you into t
 Other levels of reality, or do you think possibly other dimensions?
 
 [02:15:52] Graham Hancock:  
-Well, that's what I mean, really. By other levels of reality, I mean other dimensions.
+Well, that's what I mean, really.
+
+[02:15:54] Art Bell:  
+Yes.
+
+[02:15:55] Graham Hancock:  
+By other levels of reality, I mean other dimensions.
 
 [02:15:57] Art Bell:  
 I guess we could define reality, perhaps, as this dimension.
@@ -1489,7 +1507,13 @@ Okay, great, great. I'm sure I can figure out from that. And where's your wife f
 She is. No, she's from there now. Now, anyway, we've got a guest. So, do you have a question?
 
 [02:50:36] Caller 7 (Pete):  
-Quick question for Graham. I love traveling, and I love old temple complexes. I've been to the pyramids in Egypt. I've been to Chichén Itzá, Tikal, Java, Prambanan, some places like that, Thailand, Angkor Wat.
+Quick question for Graham.
+
+[02:50:38] Art Bell:  
+Yes.
+
+[02:50:38] Caller 7 (Pete):  
+I love traveling, and I love old temple complexes. I've been to the pyramids in Egypt. I've been to Chichén Itzá, Tikal, Java, Prambanan, some places like that, Thailand, Angkor Wat.
 
 [02:50:50] Graham Hancock:  
 Have you been to Borobudur in Java?

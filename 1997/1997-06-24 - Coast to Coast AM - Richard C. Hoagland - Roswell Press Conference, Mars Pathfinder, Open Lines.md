@@ -1013,13 +1013,19 @@ No, but I know that sometimes when it's bright, really bright, it'll shine even 
 Yes, it can. But it doesn't do what I just described. It doesn't follow an airplane, a military jet, and then stop dead and then take off south and up.
 
 [01:23:18] Caller 12:  
-Well, I've heard the airports explain some sightings as the planet
+Well, I've heard the airports explain some sightings as the planet Venus.
 
 [01:23:22] Art Bell:  
 Uh huh. This was not Venus.
 
 [01:23:25] Caller 12:  
-Okay. Okay. All right, Art.
+Okay.
+
+[01:23:25] Art Bell:  
+Okay?
+
+[01:23:26] Caller 12:  
+All right, Art.
 
 [01:23:26] Art Bell:  
 Thank you. See you later. As a matter of fact, here let me read you this. Hello, Art. Perhaps we saw the same object on Memorial Day that you did. My husband and I stopped in Mesquite on our way back from a camping trip. There was a hot rod show and we stopped there. A group of people were pointing skyward, so we looked. We saw two contrails, the same ones you described. Then we spotted the white glowing round orb. It seemed to be very high, higher even than the airliner. It was not an airliner, by the way. I could resolve it was a military jet. It remained stationary for the time we watched, two or three minutes. Then we continued on to Las Vegas. That was the night. I was startled to hear you describe what you and your wife had seen. The time we saw it was after lunch, about two p.m. perhaps. But I don't look at my watch much on holidays. Now it's a little scary to look up at the sky, half expecting to see it again, half in fear of it. But we will keep looking. Thanks for your show and all your varied guests, Fran. P.S. It appeared, she says, to be have been directly above us in Mesquite, so that sounds like she saw exactly what we saw. A first-time caller line, you're on the air. Hi.
@@ -1511,13 +1517,19 @@ Well, I don't know. I thought it lined up with Sedona on Mars or something. Anyw
 Oh, Magellan. I'm glad you asked about Magellan. I'm I won't answer that right now. I'm going to let Richard do it because I know he's got some information on Magellan. So I'll refrain from giving you the answer. I would rather let Richard do that.
 
 [01:57:08] Caller 20 (Tootie):  
-Okay, but if that's not what the thing is on the ship that is a Magellan, is it? Two different things.
+Okay, but if that's not what the thing is on the ship that is a Magellan, is it two different things?
 
 [01:57:15] Art Bell:  
 That is a Magellan. Now I don't know what you mean.
 
 [01:57:17] Caller 20 (Tootie):  
-Well, somebody said something earlier about being on a ship, and if they really wanted to know where they were, they would.
+Well, you-
+
+[01:57:18] Art Bell:  
+But Magellan-
+
+[01:57:18] Caller 20 (Tootie):  
+Somebody said something earlier about being on a ship, and if they really wanted to know where they were, they would.
 
 [01:57:24] Art Bell:  
 Oh, that Magellan.

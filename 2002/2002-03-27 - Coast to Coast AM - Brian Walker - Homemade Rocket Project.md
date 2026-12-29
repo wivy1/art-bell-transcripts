@@ -1484,7 +1484,13 @@ Yeah. Oh, by the way, has your Russian bride-to-be asked you anything about insu
 No.
 
 [01:50:38] Art Bell:  
-No. Okay. No. All right.
+No? Okay.
+
+[01:50:38] Brian Walker:  
+No.
+
+[01:50:38] Art Bell:  
+Well, all right.
 
 [01:50:39] Brian Walker:  
 No.
@@ -1769,7 +1775,7 @@ All right. Lots of questions, of course. First-time caller line. You're on the a
 Hello. Hi, Mr. Bell.
 
 [02:06:18] Art Bell:  
-Yes, you have noise and crackling.
+Yes, you have noise and crackling on your phone.
 
 [02:06:20] Caller 6 (Mike):  
 I'm sorry. I do have a signal phone.

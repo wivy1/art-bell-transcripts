@@ -3860,10 +3860,16 @@ Yeah, but you didn't give me like a PO box, any kind of information, nothing. Ho
 You gotta know I can't do that.
 
 [03:14:14] Caller 44 (Michael):  
-Okay. Well, what would you recommend? I mean, if I just wanted to look into it and to find out if I would qualify, because I just, you know, I feel that I've done well.
+Okay. Well, what would you recommend? I mean, if I just wanted to look into it and to find out if I would qualify, because I just, you know, I feel that I've done a lot of research.
 
 [03:14:24] Art Bell:  
-You don't qualify based on what you told me yesterday. You thought men in black were researchers.
+Well, you don't qualify. Based on what-
+
+[03:14:27] Caller 44 (Michael):  
+Okay.
+
+[03:14:28] Art Bell:  
+Based on what you told me yesterday. You thought men in black were researchers.
 
 [03:14:33] Caller 44 (Michael):  
 Okay.

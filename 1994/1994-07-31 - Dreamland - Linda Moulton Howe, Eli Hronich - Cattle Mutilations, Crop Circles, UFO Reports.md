@@ -918,7 +918,13 @@ The idea that we would have now almost 45-some cases (that's hard evidence, it's
 And the caller is not addressing at all the history of phenomena that have been reported now for 30-some years worldwide. The photographs and the bodies and the medical evidence, the necropsies, necropsies in which it's on record. This man is apparently not reading my books or looking at the documentaries or studying the research. Seems to be more interested in making some kind of a sweeping statement about egos, which he doesn't know anything about because anybody who would have walked in my shoes for the last 14 years would know how difficult this is. It is just overwhelming to constantly be trying to deal with facts and present them to the public.
 
 [01:26:54] Art Bell:  
-Linda, I've been doing this now for years, and it strikes me that this man is one of those who responds to this kind of material, no matter what kind of careful presentation is made, with anger. And there are a certain number of people who absolutely get red-faced angry about this kind of thing. And I'm not sure if it's a religious response or it's a fear-based response. I'm not certain, but I know a lot of people like this, Linda.
+Linda, I've been doing this now for years, and it strikes me that this man is one of those who responds to this kind of material, no matter what kind of careful presentation is made, with anger.
+
+[01:27:07] Linda Moulton Howe:  
+Right.
+
+[01:27:07] Art Bell:  
+And there are a certain number of people who absolutely get red-faced angry about this kind of thing. And I'm not sure if it's a religious response or it's a fear-based response. I'm not certain, but I know a lot of people like this, Linda.
 
 [01:27:23] Linda Moulton Howe:  
 Yes, and there was a rancher that I interviewed in my new film, A Strange Harvest '93, and she said it about as well as anybody I've ever heard. She said people are in denial. She said it's a coping mechanism. If they deny it, it doesn't exist. It goes away, and they don't have to deal with it, think about it, or handle the implications.

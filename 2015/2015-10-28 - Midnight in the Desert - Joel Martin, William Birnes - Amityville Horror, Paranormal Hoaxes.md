@@ -236,7 +236,13 @@ When you said George was going down, excuse me, Arthur, when you said George was
 Portrayed as going down.
 
 [00:28:52] Joel Martin:  
-Well, he was portrayed that way, but people who knew him well suggested that he was in emotional trouble because, frankly, they were having some difficulties emotionally as a result of economics. There was a problem economically, as well as whatever you know fear they might have had from being in that house. I wouldn't have lived in that house right after six people were murdered. Call me superstitious, call me childish, whatever. I don't think I would do it.
+Well, he was portrayed that way, but people who knew him well suggested that he was in emotional trouble because, frankly, they were having some difficulties emotionally as a result of economics. There was a problem economically,
+
+[00:29:10] Art Bell:  
+Sure.
+
+[00:29:10] Joel Martin:  
+as well as whatever you know fear they might have had from being in that house. I wouldn't have lived in that house right after six people were murdered. Call me superstitious, call me childish, whatever. I don't think I would do it.
 
 [00:29:21] Art Bell:  
 I'm with you. I wouldn't either. So you know, so George was exhibiting emotional, I don't know, trauma of some sort.
@@ -251,7 +257,13 @@ Right,
 But $80,000 in 1974 was, or 75, was an expensive house.
 
 [00:30:07] Art Bell:  
-Let me back up for historical accuracy and for the audience here. How did the DeFeo trial, based on haunting, work out?
+Let me back up for historical accuracy and for the audience here.
+
+[00:30:12] Joel Martin:  
+Yes.
+
+[00:30:12] Art Bell:  
+How did the DeFeo trial, based on haunting, work out?
 
 [00:30:17] Joel Martin:  
 Based on haunting, it didn't work out at all. What they simply had to do was plead him guilty. There was nothing they could do.
@@ -1484,7 +1496,13 @@ We're looking at this from three possibilities. I mean, Joel can certainly talk 
 Still argued.
 
 [01:54:42] William Birnes:  
-Right, and then after Edison and Tesla butted heads at the outset of World War One over Tesla's plans for a robotic missile, a homing torpedo, things like that. Tesla was way ahead of his time, so Edison deep sixed all that stuff. Finally, in the last decade of his life, around 1920, this is after the Great Age of Spiritualism that Joel is the expert on. Edison saw the potential that he thought that if human beings were simply collections of subatomic particles, if that's what we were, he was very influenced by Max Planck. He felt that if we were simply collections of those, maybe a constellation of those particles would have some form of consciousness, some form of sentience. So his idea was
+Right, and then after Edison and Tesla butted heads at the outset of World War One over Tesla's plans for a robotic missile, a homing torpedo, things like that. Tesla was way ahead of his time,
+
+[01:54:55] Art Bell:  
+Mm-hmm.
+
+[01:54:56] William Birnes:  
+so Edison deep sixed all that stuff. Finally, in the last decade of his life, around 1920, this is after the Great Age of Spiritualism that Joel is the expert on. Edison saw the potential that he thought that if human beings were simply collections of subatomic particles, if that's what we were, he was very influenced by Max Planck. He felt that if we were simply collections of those, maybe a constellation of those particles would have some form of consciousness, some form of sentience. So his idea was
 
 [01:55:38] Art Bell:  
 Theoretical at first.
@@ -1824,7 +1842,13 @@ He's also a history specialist, and these intelligence agencies use specialists 
 So you're not surprised at all, huh?
 
 [02:18:29] Caller 10 (Michael):  
-Well, also he was a Jesuit, and he was also effectively an occult specialist too. So if there's any bleed over into this area, he was a perfect man to not just go and pick it up and move it. He wasn't just being a courier. He would have verified what he was picking up when he picked it up.
+Well, also he was a Jesuit,
+
+[02:18:31] Art Bell:  
+Yes.
+
+[02:18:32] Caller 10 (Michael):  
+and he was also effectively an occult specialist too. So if there's any bleed over into this area, he was a perfect man to not just go and pick it up and move it. He wasn't just being a courier. He would have verified what he was picking up when he picked it up.
 
 [02:18:52] Art Bell:  
 All right. Where are you, by the way?

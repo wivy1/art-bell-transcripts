@@ -275,7 +275,25 @@ That's- yeah. Things would be smoother that way. Yeah.
 You'll have to excuse me every now and then. It's very serious stuff, but I can't resist. It says that, and this one really, really tossed me. It says that 80%. Now, in polls, even in politics, rarely do you get any result that 80% of the American people agree on. 80% of influential Americans, and I need to ask you about that, think the U.S. government would classify or suppress evidence of extraterrestrial life. Now, did Roper consider all of those surveyed to be influential Americans, or how? Why did you use this line?
 
 [00:17:42] Colm Kelleher:  
-Well, Roper, for the last 30 or 40 years, have been doing, as you know, a lot of polling, and they've constructed a description of the political, social activist, which comes from a lot of their questions on how involved these people are in political organizations? Have they held political office? Have they written letters to the editors of newspapers? So they define a subset of the American population as influentials or political social activists. And we were very, very surprised by this. The percentage overall, the percentage of Americans who thought that the U.S. government would classify or suppress information was in the low seventies. I believe it was 72%. But the influentials were actually higher. So these are the trendsetters, the people who determine trends, and that really surprised us that it was higher than the normal, you know, the rest of the American population.
+Well, Roper, for the last 30 or 40 years, have been doing, as you know, a lot of polling, and they've constructed a description of the political, social activist, which comes from a lot of their questions on how involved these people are in political organizations?
+
+[00:18:03] Art Bell:  
+Right.
+
+[00:18:03] Colm Kelleher:  
+Have they held political office?
+
+[00:18:05] Art Bell:  
+Right.
+
+[00:18:05] Colm Kelleher:  
+Have they written letters to the editors of newspapers?
+
+[00:18:08] Art Bell:  
+Right.
+
+[00:18:08] Colm Kelleher:  
+So they define a subset of the American population as influentials or political social activists. And we were very, very surprised by this. The percentage overall, the percentage of Americans who thought that the U.S. government would classify or suppress information was in the low seventies. I believe it was 72%. But the influentials were actually higher. So these are the trendsetters, the people who determine trends, and that really surprised us that it was higher than the normal, you know, the rest of the American population.
 
 [00:18:46] Art Bell:  
 Well, again, let me do what I probably shouldn't do and turn the question on you. You are an influential American. You have a doctorate. You're immersed in studies of this very thing, and so you're the perfect person to ask. Really, have you considered yourself, Doctor, whether our government, in your opinion, would suppress evidence if they had it of extraterrestrial life?
@@ -587,7 +605,13 @@ Indeed, one of our nation's great theoretical physicists, Dr. Michio Kaku, who I
 Right.
 
 [00:45:25] Art Bell:  
-And it is his view that very, very few civilizations, and there are many, he contends, would ever make it out of Type 0 to Type I. In other words, past the discovery and use or abuse of element 92. Would you agree with that hypothesis?
+And it is his view that very, very few civilizations, and there are many, he contends, would ever make it out of Type 0 to Type I. In other words, past the discovery and use or abuse of element 92.
+
+[00:45:44] Colm Kelleher:  
+Right.
+
+[00:45:45] Art Bell:  
+Would you agree with that hypothesis?
 
 [00:45:50] Colm Kelleher:  
 Well, it's always intrigued me as it has others that the explosions in Hiroshima and Nagasaki were followed about two years later by a vast increase in the number of sightings being reported by people in North America, especially.
@@ -1208,7 +1232,13 @@ Okay. Well, see, I can- I've used since I was very, very young, three-dimensiona
 Okay, then what did you sense?
 
 [01:48:52] Caller 3 (Dan):  
-Well, it depended. Like for example, they would show me these beams of heat that would move in these patterns all over my body. They would place around me these tunnels or contours of energy so that I could sense myself being within them. And there were a whole variety of things that were done to me.
+Well, it depended. Like for example, they would show me these beams of heat that would move in these patterns all over my body. They would place around me these tunnels or contours of energy so that I could sense myself being within them.
+
+[01:49:10] Art Bell:  
+Mm-hmm.
+
+[01:49:11] Caller 3 (Dan):  
+And there were a whole variety of things that were done to me.
 
 [01:49:16] Art Bell:  
 Wow. All right, sir. I very much appreciate your call. Thank you. That's very interesting. So there you have somebody without the sight aspect, and nevertheless sensory impressions.

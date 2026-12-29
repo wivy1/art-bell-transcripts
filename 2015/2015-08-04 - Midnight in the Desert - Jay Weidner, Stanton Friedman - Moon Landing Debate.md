@@ -1449,14 +1449,17 @@ And, Art, it's a pleasure talking to you. And Mr. Friedman, I followed your care
 [02:22:13] Stanton Friedman:  
 What do I have to explain? You've got some smart astronauts doing clever things.
 
-[02:22:22] Jay Weidner:  
+[02:22:22] Art Bell:  
 Okay.
 
 [02:22:22] Stanton Friedman:  
 I didn't say that wasn't real.
 
 [02:22:25] Jay Weidner:  
-I didn't either. So. Yeah.
+I didn't either. So.
+
+[02:22:27] Stanton Friedman:  
+Yeah.
 
 [02:22:28] Art Bell:  
 All right, there you go, agreeing again. Let's see.

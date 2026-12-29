@@ -197,7 +197,13 @@ Yes. There was. That's when I said the three of us that were close to this all h
 Okay.
 
 [00:21:37] John Burroughs:  
-Sergeant Penniston remembers this. He actually got up after we hit the ground, went towards it. The light, as the lights dimmed, he saw a triangular object. Okay, and within the triangular object, he was able to walk around it, and he was able to touch it, and there was glyphs on it. And when he touched the glyphs, he had some kind of download from it. So he remembers it more in depth as far as being a triangular object with glyphs and everything else.
+Sergeant Penniston remembers this. He actually got up after we hit the ground, went towards it. The light, as the lights dimmed, he saw a triangular object. Okay?
+
+[00:21:52] Art Bell:  
+Mm-hmm.
+
+[00:21:53] John Burroughs:  
+And within the triangular object, he was able to walk around it, and he was able to touch it, and there was glyphs on it. And when he touched the glyphs, he had some kind of download from it. So he remembers it more in depth as far as being a triangular object with glyphs and everything else.
 
 [00:22:16] Art Bell:  
 You're aware of the recent statements that the code that was uploaded or downloaded to him is remembered bit for bit.
@@ -209,7 +215,13 @@ Yes, yes. There was he wrote out a certain amount of pages after the event, righ
 Are you free to discuss the message and the coordinates?
 
 [00:22:57] John Burroughs:  
-I don't have it right in front of me, but it had to do with mankind itself. There were seven locations, three of them in the western side of the world, three on the other side, over in the European area, Egypt, China, and in Greece, and then the three in the northern hemisphere. Would it be- there would be one in Central America, one in South America, and one in Arizona in the Southwest in Arizona.
+I don't have it right in front of me, but it had to do with mankind itself.
+
+[00:23:02] Art Bell:  
+Mm-hmm.
+
+[00:23:02] John Burroughs:  
+There were seven locations, three of them in the western side of the world, three on the other side, over in the European area, Egypt, China, and in Greece, and then the three in the northern hemisphere. Would it be- there would be one in Central America, one in South America, and one in Arizona in the Southwest in Arizona.
 
 [00:23:24] Art Bell:  
 John, do you recall his making that walk toward the object?

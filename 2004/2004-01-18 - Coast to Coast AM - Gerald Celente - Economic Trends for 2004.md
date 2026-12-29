@@ -1816,6 +1816,9 @@ Good signal. And I have a couple of questions. One is, I went to your guest webs
 [02:18:18] Art Bell:  
 Oh yeah, yeah. I got a fast blast about that. That's right.
 
+[02:18:20] Caller 8 (Bill):  
+Yeah, I was wondering-
+
 [02:18:21] Gerald Celente:  
 That's an error. We're going to be taking very shortly.
 
@@ -2284,8 +2287,11 @@ All right, say it louder.
 [02:42:10] Caller 14:  
 Do you equate that to the rats jumping the ship?
 
-[02:42:13] Gerald Celente:  
-Equate what? Pardon?
+[02:42:13] Art Bell:  
+Equate what?
+
+[02:42:14] Caller 14:  
+Pardon?
 
 [02:42:15] Art Bell:  
 Equate what?

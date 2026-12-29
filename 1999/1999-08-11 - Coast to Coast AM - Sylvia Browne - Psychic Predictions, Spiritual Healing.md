@@ -1205,7 +1205,7 @@ No, my publisher said it's never been heard of.
 Holy smokes! You must be very proud, very happy.
 
 [01:37:32] Sylvia Browne:  
-Well, I'm very thankful to God, and I'm very pleased. I mean, it's and I think what prompted me to write the book was, like I told you in the beginning of this, is that everybody kept asking me, you know, and after 40-some-odd years of doing research, I thought, well, why not put it down? I had no really because I'm not psychic about myself. I had no expectations that it would take off like that.
+Well, I'm very thankful to God, and I'm very pleased. I mean, it's and I think what prompted me to write the book was, like I told you in the beginning of this, is that everybody kept asking me, you know, and after 40-some-odd years of doing research, I thought, well, why not put it down? I had no really because I'm not psychic about myself. I had no expectations that it would take off like that. I didn't.
 
 [01:37:59] Art Bell:  
 Well, all right, give us an encapsulation of the book itself. Is it exactly what it says? Is it a description of?

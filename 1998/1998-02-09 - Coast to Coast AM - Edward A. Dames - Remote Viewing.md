@@ -890,7 +890,7 @@ Now remember, you're going to have. There's a lot of natural psychics out there.
 I know. And as you look ahead in time, Ed, what do you see the repercussions of that being?
 
 [01:31:35] Ed Dames:  
-I know it's a world without secrets, but other than that, I think all I can surmise, I don't see anything except that young people will take this. This will be second nature to them.
+I know it's a world without secrets, but other than that, I think all I can surmise, I don't see anything except that young people will take this as sec- This will be second nature to them. To young-
 
 [01:31:50] Art Bell:  
 There is something very different about today's young people. They're calling them the Millennium Children, and they seem to be very much more spiritual, very much more in tune with something different than my generation. Ed,
@@ -908,7 +908,13 @@ I'm in West Memphis, Arkansas.
 Okay.
 
 [01:32:41] Caller 5:  
-I've got three questions. The first one: Have you done any work on the Kennedy assassination? The second, it would be: What is the extent of the government's knowledge of? And why are they covering it up? And third, yeah, they just slipped my mind.
+I've got three questions. The first one: Have you done any work on the Kennedy assassination? The second, it would be: What is the extent of the government's knowledge of the UFOs, and why are they covering it up? And-
+
+[01:33:05] Art Bell:  
+Okay. Third?
+
+[01:33:09] Caller 5:  
+Yeah, it just slipped my mind.
 
 [01:33:11] Art Bell:  
 All right, we'll deal with two then: the Kennedy assassination and off-ass question.
@@ -1556,10 +1562,16 @@ I have a couple of questions for the major. First, a couple of friends have told
 Thank you.
 
 [02:37:18] Caller 13 (Omar):  
-Anyways, the first question is, what's the major's view concerning AIDS? Ah. And the second thing, I'm from the Middle I would like to know what's his view concerning the Middle East as far as the peace process.
+Anyways, the first question is, what's the major's view concerning AIDS?
+
+[02:37:26] Art Bell:  
+Ah.
+
+[02:37:27] Caller 13 (Omar):  
+And the second thing, I'm from the Middle East, and I would like to know what's his view concerning the Middle East as far as the peace process, and-
 
 [02:37:39] Art Bell:  
-And all right, both very good questions. First, let's tackle AIDS. Major, man-made? What do you know about AIDS? It's a likely target.
+All right, both very good questions. First, let's tackle AIDS. Major, man-made? What do you know about AIDS? It's a likely target.
 
 [02:37:51] Ed Dames:  
 There was a contract that my company floated years ago, and in that contract, we were we did some exploratory work on the origin of AIDS. Right, it is not man-made. It is it actually was a simian virus, and researchers are now realizing that it was in the simian community, the monkey community. But what we did was look at the origin of the AIDS virus. Now remember, as remote viewers, if we target AIDS, we're targeting the disease, an epidemiological thing, a topic.

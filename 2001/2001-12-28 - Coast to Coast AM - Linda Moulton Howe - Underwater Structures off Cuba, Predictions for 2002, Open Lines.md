@@ -2116,16 +2116,22 @@ Oh, I okay. So in actuality, it would be a teleporter, really.
 Right. All right. And by 2012, everybody will be basically be able to teleport by means of nanobot gas, and we will have eternal life.
 
 [02:00:30] Art Bell:  
-I got it. All right, thank you. 2012, huh? Maybe that's why everything stops in 2012 because everybody's fed up with Earth and they teleport their butts to a better place, and so all of these psychics and remote viewers that hit this barrier at 2012. They hit it because there's nobody left. Everybody's teleported their butt somewhere better. First-time caller line. You're on the air.
+I got it. All right, thank you. 2012, huh? Maybe that's why everything stops in 2012 because everybody's fed up with Earth and they teleport their butts to a better place, and so all of these psychics and remote viewers that hit this barrier at 2012. They hit it because there's nobody left. Everybody's teleported their butt somewhere better. First-time caller line. You're on the air. Hi.
 
-[02:00:57] Caller 22:  
-Hi.
+[02:00:58] Caller 22:  
+Yes, this Art Bell?
 
 [02:00:59] Art Bell:  
-Yes, this hotel? It is, yes. You're in a truck someplace.
+It is, yes. You're in a truck someplace.
 
 [02:01:02] Caller 22:  
-Yes, sir. I'm in Gainesville, Florida. Okay. Yes, sir. I have a prediction.
+Yes, sir. I'm in Gainesville, Florida.
+
+[02:01:04] Art Bell:  
+Okay.
+
+[02:01:05] Caller 22:  
+Yes, sir. I have a prediction.
 
 [02:01:07] Art Bell:  
 Yes.
@@ -2317,10 +2323,22 @@ They are saying that, though.
 We have like no place to put it right now.
 
 [02:10:14] Art Bell:  
-Yeah. What's it like? What's it like? Yeah.
+Yeah. What's it like?
+
+[02:10:15] Caller 25:  
+What's it like?
+
+[02:10:16] Art Bell:  
+Yeah.
 
 [02:10:17] Caller 25:  
-It's like being stuck in a house for a couple days with nothing to do except see snow. I can't complain. You know, it's nice.
+It's like being stuck in a house for a couple days with nothing to do except see snow.
+
+[02:10:23] Art Bell:  
+Except see snow.
+
+[02:10:23] Caller 25:  
+I can't complain. You know, it's nice.
 
 [02:10:25] Art Bell:  
 I mean, like, is it up to the windows?
