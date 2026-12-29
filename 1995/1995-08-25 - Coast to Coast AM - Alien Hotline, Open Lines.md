@@ -1468,7 +1468,13 @@ Well, look, it's been damn near every night in the West Northwest lately. There'
 Okay, and I just hope everyone watches that show on Monday and takes a good, serious look at what they see.
 
 [01:09:23] Art Bell:  
-Well, you can bet we'll be talking about it 11 o'clock Pacific Monday night after everybody has seen it. Okay, great. Thank you. And I'm very, very curious about the human reaction to it.
+Well, you can bet we'll be talking about it 11 o'clock Pacific Monday night after everybody has seen it.
+
+[01:09:30] Caller 17:  
+Okay, great.
+
+[01:09:31] Art Bell:  
+Thank you. And I'm very, very curious about the human reaction to it.
 
 Speaking of which, alien line, you're on the air.
 
@@ -3323,7 +3329,7 @@ Yes, we. Well, we've got that already.
 [02:21:50] Art Bell:  
 Yes, we do. All right, we do. Thank you. By the way, this just in from my friend Blaine in New Orleans, listening to Who Dat. Now, is that a set of call letters or what? WODT, and they call it Who Dat. Art, it might have been a meteorite, but it did not set a mobile home on fire. That is the latest word from officials in Windsor, Ontario, one of the many cities in eastern Canada and the U.S. where a brilliant streaking flash of light was seen early yesterday. Police in the city across the river from Detroit say the mobile home caught fire about the same time, and they initially said that it had been hit by a piece of the meteorite. But police now say a preliminary report by the Ontario Fire Department Marshal indicates the fire was deliberately set and not by extraterrestrial force.
 
-So there you have it. Wild line, you're on the air. Hello.
+So there you have it. Wild card line, you're on the air. Hello.
 
 [02:23:02] Caller 37:  
 Yeah, Las Vegas.

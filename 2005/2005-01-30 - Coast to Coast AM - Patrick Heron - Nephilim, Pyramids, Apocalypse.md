@@ -1838,7 +1838,13 @@ Well, for one, in the Old Testament, it says an eye for an eye, and in the New T
 The difference being that the administration or the period that that was addressed to in the Old Testament is different from when he came in. You see, when he came in, he ushered in a totally new era: the time of love, the time of grace, the time of love God with all your heart, soul, mind, and strength, and love your neighbor as yourself. He said all the laws hang on these two. That's why it's a New Testament, a new covenant, a new thing. He came in with the law of love and showed people what the true God wanted for them on the one hand, you know, and what the other God, the God of this world, wants to do to them. He said, "The thief comes not but for to steal, to kill, and to destroy." On the other hand, he said, "I am come that you might have life and have it more abundantly." And also one of the great verses that I love in the New Testament, in John 8:32, he said, "They shall know the truth, and the truth shall set them free."
 
 [02:49:37] Caller 18 (Leah):  
-But many people, like the last caller said, many people know many truths, and you're talking about you were talking about other religions that are willing to die for their beliefs. Weren't the Crusaders one of those religions? Weren't the Christian Crusaders part of that? They were willing to kill for their beliefs, weren't they?
+But many people, like the last caller said, many people know many truths, and you're talking about you were talking about other religions that are willing to die for their beliefs. Weren't the Crusaders one of those religions? Weren't the Christian Crusaders part of that? They were-
+
+[02:49:54] Patrick Heron:  
+Well-
+
+[02:49:54] Caller 18 (Leah):  
+They were willing to kill for their beliefs, weren't they?
 
 [02:49:57] Patrick Heron:  
 Yeah, but I know. But I mean, look at what the Roman Catholic Church did to Christians for a couple of centuries in the Inquisitions. I mean, the original people that went to America on the Mayflower, the reason they went there was to escape persecution by their own governments because of their religious beliefs. You see, we're always looking at people, but what you've got to do is look behind the people and look at the spiritual realities, the invisible spiritual realities. There is a devil. There is a lot of evil spirits, and they hate.

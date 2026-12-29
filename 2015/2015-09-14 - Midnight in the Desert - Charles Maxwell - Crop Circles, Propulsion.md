@@ -1474,13 +1474,19 @@ Sure. Why not?
 All right, Bendigo.
 
 [01:49:31] Art Bell:  
-Okay. Well, see, I don't know.
+Okay. Well, see, I don't even know where that is.
 
 [01:49:32] Caller 14 (Peter):  
 It's a place north of Melbourne. That's about 150 k.
 
 [01:49:36] Art Bell:  
-All right, that was a very important part of the story. Oh my goodness, what a story! Good one too. Yeah. All right, buddy. Thank you very, very much. He left out the part that suddenly made you go, "Oops! My goodness, Chris, somewhere or another." Hello,
+All right, that was a very important part of the story. Oh my goodness, what a story! Good one too.
+
+[01:49:42] Caller 14 (Peter):  
+Yeah.
+
+[01:49:43] Art Bell:  
+All right, buddy. Thank you very, very much. He left out the part that suddenly made you go, "Oops!" My goodness. Chris, somewhere or another, hello.
 
 [01:49:52] Caller 15 (Chris):  
 Hello, Art.
