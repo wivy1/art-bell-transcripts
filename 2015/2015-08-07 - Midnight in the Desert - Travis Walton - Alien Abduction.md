@@ -83,14 +83,20 @@ Jim Peterson.
 [00:10:51] Art Bell:  
 Jim Peterson, right? Ken, or the- is Ken Peterson or-
 
-[00:10:57] Travis Walton:  
-Ken Peterson, Kenneth Peterson,
+[00:10:56] Travis Walton:  
+Me. Ken Peterson.
+
+[00:10:58] Art Bell:  
+Okay.
+
+[00:10:58] Travis Walton:  
+Kenneth Peterson.
 
 [00:10:59] Art Bell:  
-Right? John Goulette.
+Right. John Goulette.
 
-[00:11:01] Travis Walton:  
-John Goulette, Dwayne Smith, who always gets confused with my brother Duane. It's a different spelling of Dwayne, but and then there was Steve Pierce and Allen Dalis.
+[00:11:00] Travis Walton:  
+Me. John Goulette, Dwayne Smith, who always gets confused with my brother Duane. It's a different spelling of Dwayne, but and then there was Steve Pierce and Allen Dalis.
 
 [00:11:13] Art Bell:  
 Okay. I'm going to go to the movie for this, and I know the movie probably got an awful lot of stuff wrong, but there's something I want to ask about, and that is, well, you know what? I shouldn't ask about that yet. Tell the story as I suppose Mike might have told it that night. The movie is it close enough for comfort, or is it far away from what actually occurred?
@@ -1028,10 +1034,10 @@ That's right.
 But I also posit that with their level of technology so far beyond ours, that they are perfectly capable of doing everything that they're doing here and remain completely undetected. There would be no ufology. There would be no sightings. They could accomplish that, I believe.
 
 [01:36:16] Art Bell:  
-Sure.
+Sure. Sure.
 
 [01:36:17] Travis Walton:  
-Sure. So you have to explain why it's neither extreme. In my view, this these glimpses, which are just barely provable enough to let this knowledge, this awareness, filter through the population in a way that doesn't have the kind of overwhelming disruptive effect that just instant open disclosure would have.
+So you have to explain why it's neither extreme. In my view, this these glimpses, which are just barely provable enough to let this knowledge, this awareness, filter through the population in a way that doesn't have the kind of overwhelming disruptive effect that just instant open disclosure would have.
 
 [01:36:44] Art Bell:  
 Right, caller.

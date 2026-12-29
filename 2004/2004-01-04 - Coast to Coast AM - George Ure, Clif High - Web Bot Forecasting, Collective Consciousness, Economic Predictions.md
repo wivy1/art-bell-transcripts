@@ -917,10 +917,10 @@ And you know they're called Kondratiev cycles. And I started corresponding with 
 This would be Clif, I think.
 
 [00:47:24] George Ure:  
-That's Clif,
+That's Clif, exactly.
 
 [00:47:24] Art Bell:  
-Exactly. All right.
+Okay. All right.
 
 [00:47:26] George Ure:  
 So we began exchanging correspondence, and in July of 2001, Clif's web bot predicted a major world-changing event would occur.
@@ -1901,13 +1901,16 @@ Well, that's why that's why you need the CIA.
 That's why we need linguists to do this on a serious way.
 
 [01:52:15] Art Bell:  
-Correct? Or you know, some large agency type, but
+Or NSA.
+
+[01:52:16] Clif High:  
+Correct.
+
+[01:52:16] Art Bell:  
+Or, you know, some large agency type, but-
 
 [01:52:19] Clif High:  
-Deep
-
-[01:52:19] George Ure:  
-Pocket.
+Yeah, some deep pocket.
 
 [01:52:20] Art Bell:  
 They are the exact people who should be interested in this. Now, have you had any follow-up to the letter from the CIA at all, or are you going to follow up?

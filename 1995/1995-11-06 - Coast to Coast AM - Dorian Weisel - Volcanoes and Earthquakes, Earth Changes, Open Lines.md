@@ -1966,10 +1966,19 @@ I know. I kind of believe that too, and I'm just common old person. And I, but I
 Okay, so I personally am one that believes that all is okay. It's like there's some sense of perfection, even though I can't see it. So I guess you might call that faith. I have faith in perfection, even though I can't achieve a vision of it myself and around me. So I spoke of agony. I spoke of hurt. I spoke of all sorts of things I see, and somehow I sense that there is. I have this faith that there's a way out of this. There's a gift in this, as you said, some other person might have observed. There's a gift in this.
 
 [02:17:20] Art Bell:  
-My network person, who is in Medford during the break, I talked to him, and he said, "Magma boldly going where no magma has gone before." There you go.
+My network person, who is in Medford during the break, I talked to him, and he said, "Magma boldly going where no magma has gone before."
+
+[02:17:29] Dorian Weisel:  
+There you go.
 
 [02:17:30] Art Bell:  
-And that that seems. Yeah, is that going? Is that nationwide? Excuse me, worldwide. In other words, are there enough signs worldwide to basically say this, or there is a commonality that there has been a shift? Is that a safe scientific assumption?
+And that, that seems-
+
+[02:17:31] Dorian Weisel:  
+Got the title for the show.
+
+[02:17:32] Art Bell:  
+Yeah, is that going- is that nationwide? Excuse me, worldwide. In other words, are there enough signs worldwide to basically say this, or there is a commonality that there has been a shift? Is that a safe scientific assumption?
 
 [02:17:51] Dorian Weisel:  
 A safe scientific thing to say would be there's there's obviously an increase in the tectonic aspects of the Earth.

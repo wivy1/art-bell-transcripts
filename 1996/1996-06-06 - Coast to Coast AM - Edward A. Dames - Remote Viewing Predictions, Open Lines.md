@@ -1853,7 +1853,13 @@ That'd be sort of an irony for Major Dames.
 That's what I was going to say.
 
 [01:51:11] Art Bell:  
-Yeah, he'd go running out to some island, a major tectonic movement, and Major Dames and company are deep gone. Yeah.
+Yeah, he'd go running out to some island, a major tectonic movement, and Major Dames and company are...
+
+[01:51:17] Caller 23:  
+Yep, bloop. Gone.
+
+[01:51:17] Art Bell:  
+Deep-sixed. Yeah.
 
 [01:51:19] Caller 23:  
 So what do you think?
@@ -2759,7 +2765,7 @@ Anyway, I just think that he's kind of a loser. If he's calling you an Antichris
 You know, that's a very good question. I mean, it really is. If you thought somebody was the Antichrist, would you listen to him?
 
 [02:28:58] Caller 38:  
-Oh no,
+Oh no, definitely not.
 
 [02:28:58] Art Bell:  
 The answer is no. You wouldn't want it in your ear, right?

@@ -539,7 +539,13 @@ The botanist who did the work on this herself got sick, and somebody else you sa
 Oh, in the laboratory they have had problems. 10 different researchers in six different labs have suffered from a range of symptoms similar to what we're talking about.
 
 [00:44:52] Art Bell:  
-We're killing ourselves. We're out of our minds. I all right. How many of the waterways in North Carolina would you estimate are affected?
+We're killing ourselves. We're out of our minds.
+
+[00:44:55] Rodney Barker:  
+Yeah.
+
+[00:44:56] Art Bell:  
+I- all right. How many of the waterways in North Carolina would you estimate are affected?
 
 [00:45:05] Rodney Barker:  
 Well, what we're talking about is primarily the Pamlico Sound, which is the large sound, the Albemarle and the Pamlico Sound, which are held in by the outer banks. You have three main rivers that feed them: the Pamlico, the Neuse, and the New River. But it's also been found in the Cape Fear River. I mean, all those waters along that area seem to be the epicenter of the problem right now.

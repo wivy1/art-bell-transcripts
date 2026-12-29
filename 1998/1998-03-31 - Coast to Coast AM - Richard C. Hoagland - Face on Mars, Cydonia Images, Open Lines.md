@@ -2015,7 +2015,7 @@ In other words, just because you don't like the idea of conspiracy,
 Actually, the president was asking about not one but two.
 
 [02:53:15] Richard C. Hoagland:  
-But we know. I mean, you can argue that UFOs are a separate category, which is not even a field, let alone the sufficient evidence.
+But two. But we know. I mean, you can argue that UFOs are a separate category, which is not even a field, let alone the sufficient evidence.
 
 [02:53:26] Art Bell:  
 Oh, I wouldn't argue that.

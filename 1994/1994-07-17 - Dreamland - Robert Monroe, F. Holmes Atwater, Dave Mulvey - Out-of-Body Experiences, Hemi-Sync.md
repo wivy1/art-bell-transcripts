@@ -922,10 +922,10 @@ Yes.
 I read his book, both of his books, in fact. I read Journeys Out of the Body and also Far Journeys. And Mr. Monroe, I have a question for you. In your book, Journeys Out of the Body, you talk about this one incident where you go to, you have the intent of visiting this one person at this house. You give his initials as E. W.
 
 [01:16:08] Robert Monroe:  
-Yeah.
+Yeah. Mm-hmm.
 
-[01:16:08] Caller 4:  
-Mm-hmm. And you, in before you do this, you end up going to this garage, and after that, you wonder why you ended up there instead of visiting this one person. And later, you visit this area, and you find out that there were these power primaries near the garage.
+[01:16:10] Caller 4:  
+And you, in before you do this, you end up going to this garage, and after that, you wonder why you ended up there instead of visiting this one person. And later, you visit this area, and you find out that there were these power primaries near the garage.
 
 [01:16:34] Robert Monroe:  
 Well, the thing is, go ahead.

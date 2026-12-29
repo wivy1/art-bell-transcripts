@@ -101,10 +101,10 @@ When you guys walked in the door at NBC and they said, "okay, what have you got?
 Sure.
 
 [00:12:44] Art Bell:  
-What kind of reception did you get? Well,
+What kind of reception did you get?
 
 [00:12:47] Bryce Zabel:  
-I got to tell you, we-that's kind of normally how you might sell a TV series. But everything about getting Dark Skies on the air has been a little different than what normally is the procedure. For example, when Brent and I decided to do this, one of my greatest concerns was that if we just simply went in and pitched kind of a cool UFO story, somebody could dismiss it by saying, "Well, that's really a terrific story, but you can never come up with five years' worth of stories for it." So Brent and I decided to work very hard to answer that objection. So we literally arced out five seasons' worth of stories, wrote a timeline that went from 75 million BC to the year 2008, and packaged it all up in this ultra classified briefing book. So by the time we actually and of course we sent that around to well actually Jeff Sagansky at Sony picked up on it right away and by the time we got to the various networks we knew we had a pretty hot property.
+Well, I got to tell you, we-that's kind of normally how you might sell a TV series. But everything about getting Dark Skies on the air has been a little different than what normally is the procedure. For example, when Brent and I decided to do this, one of my greatest concerns was that if we just simply went in and pitched kind of a cool UFO story, somebody could dismiss it by saying, "Well, that's really a terrific story, but you can never come up with five years' worth of stories for it." So Brent and I decided to work very hard to answer that objection. So we literally arced out five seasons' worth of stories, wrote a timeline that went from 75 million BC to the year 2008, and packaged it all up in this ultra classified briefing book. So by the time we actually and of course we sent that around to well actually Jeff Sagansky at Sony picked up on it right away and by the time we got to the various networks we knew we had a pretty hot property.
 
 [00:13:45] Art Bell:  
 Wait a minute, five five seasons in one book?
@@ -377,7 +377,7 @@ All right, here's a fax. Would love to say, I want to say I love Dark Skies. Thi
 Well, that is the you know for everyone who says, well, that's the same old thing, seen it before. I don't think anyone has actually said that the ganglion which is controlling the greys is now seeping into the human population, which I think is at least a pretty provocative new idea in the whole thing. That you know we can talk about the ganglions, you know, later. What was the first part of that question on the fax?
 
 [00:31:45] Art Bell:  
-Ah, how much of the show is based?
+Ah, how much of the show is based on fact?
 
 [00:31:47] Bryce Zabel:  
 How much of it is based on fact? Well, it depends, and it goes you know is the real answer, and it goes episode by episode. I think if you watch, for example, the pilot, you'll notice that for example, Betty and Barney Hill are interviewed in the pilot by John Loengard.
@@ -2723,10 +2723,10 @@ It's gone anyway.
 If a star were to burn up in our atmosphere, we wouldn't be having this discussion.
 
 [02:24:47] Caller 27:  
-Yeah, I suppose not. Yeah.
+Yeah, I suppose not.
 
 [02:24:49] Art Bell:  
-Well, I appreciate the comment. How is Saskatchewan this morning?
+Yeah. Well, I appreciate the comment. How is Saskatchewan this morning?
 
 [02:24:53] Caller 27:  
 Not bad. Little nice and calm, and oh, a little cool. Maybe about thirty-two or something.
@@ -3191,7 +3191,7 @@ Well, a pleasant good morning to you from Oklahoma.
 Yes, sir.
 
 [02:40:06] Caller 35:  
-Yes, sir. I suspected when I heard about this bolide tonight that you would figure it out what it was, and you're going to hold your lines open next half hour, are you?
+Yes, sir. I suspicioned when I heard about this bolide tonight that you would figure it out what it was, and you're going to hold your lines open next half hour, are you?
 
 [02:40:16] Art Bell:  
 Oh yes.
@@ -4235,7 +4235,7 @@ Right. But recently there has been. Okay, take the recent discovery of the Mars 
 Yes.
 
 [03:10:52] Caller 50:  
-It was found in the Antarctic.
+It was found in the Antarctic. Okay?
 
 [03:10:55] Art Bell:  
 That's correct. Yes.

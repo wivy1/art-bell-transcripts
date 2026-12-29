@@ -1676,10 +1676,28 @@ Wow!
 So that is, you know, you don't have to go by what I say.
 
 [01:21:24] Art Bell:  
-Oh no, no, no! Listen, one of my trust me when I tell you, one of my listeners, within the hour, I can guarantee will find the exact photograph you're talking about if it exists. Yeah. Send me the URL and/or send Keith a URL, and we'll get it up and take a look. And you, you're claiming...
+Oh no, no, no! Listen, one of my trust me when I tell you, one of my listeners, within the hour, I can guarantee will find the exact photograph you're talking about...
+
+[01:21:34] Mel Waters:  
+Yep.
+
+[01:21:34] Art Bell:  
+...if it exists.
+
+[01:21:35] Mel Waters:  
+Yeah.
+
+[01:21:36] Art Bell:  
+Send me the URL and/or send Keith a URL, and we'll get it up and take a look. And you, you're claiming...
 
 [01:21:43] Mel Waters:  
-It's not there, but it's been expunged.
+It's not there.
+
+[01:21:44] Art Bell:  
+But, but that-
+
+[01:21:44] Mel Waters:  
+It has been expunged.
 
 [01:21:45] Art Bell:  
 Well, expunge away they might, but that still would identify the exact location.

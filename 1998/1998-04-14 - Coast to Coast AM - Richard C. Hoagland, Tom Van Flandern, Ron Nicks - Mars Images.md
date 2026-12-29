@@ -368,10 +368,16 @@ New images, yes. And again, Tom does not have to comment, but he can look and en
 Dr. Van Flandern, the first night we had the raw images of the face on Mars. What were your thoughts then? A week ago, when we had those first blurry non-images,
 
 [01:02:59] Tom Van Flandern:  
-My very first thoughts were disappointment in the quality of the images. I did not appreciate how raw images meant. Yes.
+My very first thoughts were disappointment in the quality of the images. I did not appreciate how raw "raw images" meant.
+
+[01:03:17] Art Bell:  
+Yes.
+
+[01:03:18] Tom Van Flandern:  
+And -
 
 [01:03:19] Richard C. Hoagland:  
-And now, 42 shades of gray is pretty raw.
+Now, 42 shades of gray is pretty raw.
 
 [01:03:21] Art Bell:  
 And you were, I suppose, privately concluding, "Oh God, it's nothing but rocks."
@@ -442,11 +448,17 @@ Yes
 [01:12:28] Richard C. Hoagland:  
 Go from the green about 5,000 angstroms down to 9,000 angstrom which is in the infrared and infrared light cuts through haze so if anything we should have gotten a clearer image than Viking 20 years ago.
 
-[01:12:42] Art Bell:  
+[01:12:43] Art Bell:  
+So then what -
+
+[01:12:43] Richard C. Hoagland:  
+No matter how you slice it.
+
+[01:12:44] Art Bell:  
 So then what are you saying? Are you saying his explanation is bogus?
 
 [01:12:49] Richard C. Hoagland:  
-I look. I have said from the beginning that we need documentation from the get-go, from Mars to Earth, of exactly how we get these frames.
+I - look. I have said from the beginning that we need documentation from the get-go, from Mars to Earth, of exactly how we get these frames.
 
 [01:12:57] Art Bell:  
 Right.
@@ -962,16 +974,22 @@ Oh, I'm not sure you could garner the political support for that.
 But remember, there are all kinds of studies at JPL that indicate now that with current technology, you can make rocket fuel, you can make oxygen to breathe, you can produce water to drink, you make foodstuffs. In other words, you'd basically be setting up a long-term colony, and you would send the rockets to bring them home later. And they could be nuclear rockets, they could be chemical rockets. There's lots of different ways. We are 30 plus years mature in the space program now, and there was a program way back before Apollo, which was seriously considered for a while, and then Kennedy apparently put the kibosh on it. It was called the Pilgrim Project, and the idea was to send a Mercury capsule on a one-way mission to the moon to land an astronaut and to keep him in supplies until the Apollo program developed the technology to go and bring him home.
 
 [01:53:12] Art Bell:  
-All right, Ron, we've been a little neglectful of you here, and unfortunately, we're asking you to do the impossible, and that is to analyze something on the fly. It's really not fair. So going back to the face on Mars and Dr. Van Flandern's very concrete statement, would you suggest to the audience that you are in agreement with him? I mean, he's talking about 1 billion to 1.
+All right, Ron, we've been a little neglectful of you here, and unfortunately, we're asking you to do the impossible, and that is to analyze something on the fly. It's really not fair. So going back to the face on Mars and Dr. Van Flandern's very concrete statement, would you suggest to the audience that you are in agreement with him? I mean, he's talking about 1 billion
+
+[01:53:40] Ron Nicks:  
+Yes.
+
+[01:53:40] Art Bell:  
+to 1.
 
 [01:53:41] Ron Nicks:  
-Yes. Yes. And I'll tell you what Dr. Van Flandern's statement did for me. It if you recall when I was on last talking, we were talking about Pathfinder and some of the things
+Yes. And I'll tell you what Dr. Van Flandern's statement did for me. It if you recall when I was on last talking, we were talking about Pathfinder and some of the things with Twin Peaks and all that.
 
-[01:53:56] Art Bell:  
-With Twin Peaks
+[01:53:57] Art Bell:  
+Yes.
 
 [01:53:57] Ron Nicks:  
-And all that. Yes. And you asked me how confident I was.
+And you asked me how confident I was.
 
 [01:53:59] Art Bell:  
 That's right.

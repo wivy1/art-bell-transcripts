@@ -706,7 +706,7 @@ No, it doesn't.
 And what happens with most of the Hollywood movies today, and it's not because these are bad people running the studios, because by and large, and I know it may surprise a lot of people, these are very decent, well-meaning people to a great extent. But because of the corporate takeover of Hollywood over the last 15 years, there is a lot less entrepreneurship and a lot less looking to the future, like saying, "Hey, movies for the internet is the future, guys." I mean, we're going to be doing that real soon, and there's going to be hundreds of millions of dollars made, and there are going to be movies that never get any distribution other than the internet, and these movies about people looking at again, what does it mean to be human? These kinds of things that are happening as a result of the Millennium Consciousness is happening. This is the growth. This is the future. We can't do that within the system that we have now, and that's why we're becoming independent of it. As far as the, we can't do it on a consistent basis. We got Dreams made. We're doing other things as well. As far as this debate that's going on right now, the film business has traditionally not led anything. The film business, if you look back through history, has basically reflected what's going on in society. And it is my belief that that's the same thing that's going on now. I think that a lot of these violent films that have been made, which have certainly contributed to a lack of love, a lack of respect, and a lack of empowerment in the society, would not be made if people weren't paying and going to see them.
 
 [01:10:29] Art Bell:  
-Well, argument made is that it desensitizes people to violence to the point where young people simply sort of begin to accept that.
+Well, the argument made is that it desensitizes people to violence to the point where young people simply sort of begin to accept that.
 
 [01:10:39] Stephen Simon:  
 And I completely agree with that. And this is a terrible paradox that we live in. We live in a country that has the First Amendment, which is unique, very unique, and it is what it makes us unique in the world.
@@ -898,10 +898,16 @@ So you're saying it can still be done today, in other words, in this atmosphere 
 Well, yes, in some ways it is, but at the same time there is a large independent film community, and television now, particularly with the proliferation of all of these cable channels, and as I said, with the vision of the future-
 
 [01:26:44] Art Bell:  
-The internet.
+The internet ahead.
+
+[01:26:45] Stephen Simon:  
+The internet, and-
+
+[01:26:46] Art Bell:  
+Sure.
 
 [01:26:46] Stephen Simon:  
-The internet, and you know that that technology is already there. There's a company called `sightsound.com` that owns all the technology to putting movies over the internet, and they've already done it. I mean, they've already put a movie on the internet, and I actually saw it on a computer. And if you think that television and films are now big, wait until the country is wired and people have high-speed, either cable or high-speed ISDN lines, and they can download movies off their computer in five or six or seven minutes. The explosion is going to be enormous, and there'll be a lot more films that will be needed. And if you're 15 years old, you're coming in at just the right time. If you really love it, if you don't, don't try because it's too competitive.
+You know that that technology is already there. There's a company called `sightsound.com` that owns all the technology to putting movies over the internet, and they've already done it. I mean, they've already put a movie on the internet, and I actually saw it on a computer. And if you think that television and films are now big, wait until the country is wired and people have high-speed, either cable or high-speed ISDN lines, and they can download movies off their computer in five or six or seven minutes. The explosion is going to be enormous, and there'll be a lot more films that will be needed. And if you're 15 years old, you're coming in at just the right time. If you really love it, if you don't, don't try because it's too competitive.
 
 [01:27:28] Art Bell:  
 There are already early indications that stars are born on the internet. Look at Matt Drudge.

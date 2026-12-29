@@ -2173,7 +2173,13 @@ And it had minute particles of metal in the concrete, and they have no idea how 
 In other words, the metallic content allows the radar return.
 
 [02:24:04] Caller 23 (Herr Wilhelm):  
-Evidently, it had it was it was as though the sand they used in the concrete had minute particles of metal in the sand.
+Evidently, it had it was it was as though...
+
+[02:24:07] Art Bell:  
+Oh, that's something.
+
+[02:24:08] Caller 23 (Herr Wilhelm):  
+The sand they used in the concrete had minute particles of metal in the sand.
 
 [02:24:12] Art Bell:  
 Sure. Sure. Well, it would. I mean, there are minerals, and it may be that what they used had a high mineral content.
@@ -2406,8 +2412,11 @@ Sorry.
 [02:30:54] Caller 25:  
 You know what?
 
+[02:30:55] Art Bell:  
+Mm.
+
 [02:30:55] Caller 25:  
-I think that FM radio station would be cool.
+I think that FM radio station thing would be cool.
 
 [02:30:57] Art Bell:  
 It is cool.
@@ -2425,7 +2434,7 @@ You know, to be in the '90s, you have to have a conspiracy theory.
 Yeah. Oh, yeah.
 
 [02:31:05] Caller 25:  
-So yeah, I'd be conspiracy theory radio.
+So yeah, I'd be conspiracy theory radio. You know?
 
 [02:31:07] Art Bell:  
 You know who the? You know who the? You know really who could do it well would be somebody in an apartment building.

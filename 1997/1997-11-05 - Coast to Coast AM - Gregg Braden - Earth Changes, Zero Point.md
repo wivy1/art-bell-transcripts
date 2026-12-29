@@ -68,10 +68,28 @@ Well, it was a beautiful introduction to precisely what we'll do this evening. I
 You need also to look at the work of Boris Said. He went over there with ground penetrating radar, and determined in his opinion, without question, that of Dr. Dobecki, that beneath the left paw of the Sphinx there is a large rectangular chamber, and then there is an ascending passageway that would appear to offer the opportunity to get to that. So either you could dig straight down to it, something they probably will not allow, or find the passageway and make your way to it. And of course, the rumor is that in this chamber is basically the knowledge of an entire earlier civilization. Do you think that might be?
 
 [00:04:27] Gregg Braden:  
-I believe personally. I believe that's precisely what we're witnessing. I've spent time with Boris. I've spent recently in a conference with Robert Bauval and Graham Hancock, and we've spoken of this at length. There appear to be multiple chambers under the Sphinx, actually. Yes.
+I believe personally. I believe that's precisely what we're witnessing. I've spent time with Boris. I've spent-
 
-[00:04:49] Art Bell:  
-Well, try and imagine Graham and Robert in the same room in a debate with Zahi Hawass.
+[00:04:34] Art Bell:  
+Oh.
+
+[00:04:35] Gregg Braden:  
+Recently in a conference with Robert-
+
+[00:04:39] Art Bell:  
+Bauval?
+
+[00:04:39] Gregg Braden:  
+Bauval and Graham Hancock, and we-
+
+[00:04:41] Art Bell:  
+Yes.
+
+[00:04:42] Gregg Braden:  
+We've spoken of this at length. There appear to be multiple chambers under the Sphinx, actually, and-
+
+[00:04:48] Art Bell:  
+Yes. Well, try and imagine Graham and Robert in the same room in a debate with Zahi Hawass.
 
 [00:04:57] Gregg Braden:  
 That's why I was so interested in the cruise that you were just describing.
@@ -750,7 +768,13 @@ There's a whole new body of research that's now it's been published in the Ameri
 Yes,
 
 [01:02:22] Gregg Braden:  
-Which is a moving of electrical potential across cell membranes, emotion appears to be a switch or a trigger that either enables or disables these patterns of genetic codes.
+Which is a moving of electrical potential across cell membranes,
+
+[01:02:26] Art Bell:  
+Right.
+
+[01:02:27] Gregg Braden:  
+Emotion appears to be a switch or a trigger that either enables or disables these patterns of genetic codes.
 
 [01:02:37] Art Bell:  
 Wow.

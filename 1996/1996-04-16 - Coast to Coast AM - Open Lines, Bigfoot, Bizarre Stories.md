@@ -1636,7 +1636,7 @@ I tuned in after the show was on about 12:40. Was when I tuned in, but I had an 
 Well, briefly, yeah, sure.
 
 [01:33:24] Caller 23:  
-Okay, well, we were on our way to Reno. We're up by Mount Shasta, about 25 miles out in the woods. By the way, I contacted Ray Crowe and told him my story, and he believed me. And we stopped to rest, and we got out and started to walk around, looking around in the forest and stuff. And there was a like an old fence up there. We saw a long strand of hair; it's probably two feet long, and we took that and said, "Oh, this must be an elk or something like that, up here, horse or something like that." And so we discarded it, and we went back into Mount Shasta to talk to some people at the store and get some groceries and things. And they told us that there was no elk, and up that area, there's no horses or anything that are ridden up there. There's a real, real dense forest up there, and we wish we could have kept that hair, and we just, you know, threw it out the window as we were going back to Mount Shasta, laughing about it, thought it was probably just horse hair. And they said, "No, but there have been sightings of Bigfoot up there," and we heard some noises down in the brush, so we went down to investigate. during that time, and it was like a grunting sound. And we went down in there, and it would move away from us. And when we come back up to the car, just before we left, we it was right back in the same area, making sort sort of like big heavy grunt noises. And by that time, we said we're just going to get in the car and get out of here. This is too weird. But that's the only encounter I've ever had with something that could have been Bigfoot.
+Okay, well, we were on our way to Reno. We're up by Mount Shasta, about 25 miles out in the woods. By the way, I contacted Ray Crowe and told him my story, and he believed me. And we stopped to rest, and we got out and started to walk around, looking around in the forest and stuff. And there was a like an old fence up there. We saw a long strand of hair; it's probably two feet long, and we took that and said, "Oh, this must be an elk or something like that, up here, horse or something like that." And so we discarded it, and we went back into Mount Shasta to talk to some people at the store and get some groceries and things. And they told us that there was no elk, and up that area, there's no horses or anything that are ridden up there. There's a real, real dense forest up there, and we wish we could have kept that hair, and we just, you know, threw it out the window as we were going back to Mount Shasta, laughing about it, thought it was probably just horse hair. And they said, "No, but there have been sightings of Bigfoot up there," and we heard some noises down in the brush, so we went down to investigate. during that time, and it was like a grunting sound. And we went down in there, and it would move away from us. And when we come back up to the car, just before we left, we it was right back in the same area, making sort sort of like big heavy grunt noises. And by that time, we said we're just going to get in the car and get out of here. This is too weird. But that's the only encounter I've ever had with something that could have been Bigfoot, but-
 
 [01:34:54] Art Bell:  
 Well, what did you think? Oh, you say you didn't hear the story?
@@ -3303,13 +3303,13 @@ There are now three more that have come down with it, and they are saying they m
 Let me ask you. Let me ask you a question. If there were a virus that that struck in the United States that it that we could you know judge down to a certain area, certain geographic area, would you be in favor of cutting those people off, installing the military, and perhaps say eliminating this group of people in order to keep the virus from spreading? Or would you consider that to be communistic? Or what would be your feelings on dealing with that?
 
 [03:09:47] Art Bell:  
-Now you're describing the scenario and outbreak.
+Yeah, you're describing the scenario in Outbreak.
 
 [03:09:49] Caller 50 (Charlie Liberal):  
-Exactly.
+Exactly. What are your feelings?
 
-[03:09:52] Art Bell:  
-What are your feelings? It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that 90% would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
+[03:09:53] Art Bell:  
+It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that 90% would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
 
 [03:10:14] Caller 50 (Charlie Liberal):  
 Well, yeah, I would agree with that to an extent, and I think unfortunately there are people out there who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being terribly evil, the other one being not as evil. And sometimes you have to make that decision. It's not a good decision.
@@ -3411,7 +3411,7 @@ Exactly. That's why I'm.
 No, it's a good observation. Thank you very much. And I would rather believe that that is the message that's resonating so heavily with females, as opposed to the difference in appearance between the two men, but I continue to suspect that that is also a factor. First-time caller line, you're on the air. Hi.
 
 [03:16:12] Caller 52:  
-Good morning, sir.
+Good morning, Art.
 
 [03:16:13] Art Bell:  
 Hello, where are you?

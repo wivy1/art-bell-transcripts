@@ -932,13 +932,19 @@ I'm very libertarian.
 From - yeah, well, all right. You've come a long way. You've moved a long way since the last time you were on the program, so I consider that actually progress for you.
 
 [01:03:53] Robert Zimmerman:  
-Well, thank you. My approach always is to look at the facts. If the facts start to show a result in the direction of global warming, I'm going to say sure. I'm still going to say, look. For example, there was a report a few weeks ago from Science about how the glaciers in Greenland have been shrinking dramatically.
+Well, thank you. My approach always is to look at the facts. If the facts start to show a result in the direction of global warming, I'm going to say sure. I'm still going to say, look. For example, there was a report a few weeks ago from Science about how the glaciers in Greenland have been shrinking
 
-[01:04:14] Art Bell:  
+[01:04:13] Art Bell:  
 Yes.
 
+[01:04:13] Robert Zimmerman:  
+dramatically.
+
+[01:04:14] Art Bell:  
+Well, yes.
+
 [01:04:15] Robert Zimmerman:  
-Yes. Yes. And so I, you know, tonight because we're going to be on the show, I did a little bit of research and I pulled up those reports and I also pulled up the actual data, the actual data, not the press releases and not the CBS reports, but the actual data.
+Yes. And so I, you know, tonight because we're going to be on the show, I did a little bit of research and I pulled up those reports and I also pulled up the actual data, the actual data, not the press releases and not the CBS reports, but the actual data.
 
 [01:04:29] Art Bell:  
 Yes.
@@ -1372,7 +1378,13 @@ Yes.
 Like, you know, they've had evidence, fossil evidence, in Antarctica that used to be a tropical forest.
 
 [01:43:50] Robert Zimmerman:  
-Yes. Part of that is because Antarctica wasn't always at the South Pole. But you're right. There's been climate change in the past, so there's no reason to think that climate change can't happen again on the Earth in significant amounts. Whether that's happening now is an unknown. As far as I'm concerned, I don't think the facts are solid enough to make any firm conclusions yet. At least where I'm coming from.
+Yes. Part of that is because Antarctica wasn't always at the South Pole. But you're right. There's been climate change in the past, so there's no reason to think that climate change can't happen again on the Earth in significant amounts. Whether that's happening now is an unknown. As far as I'm concerned, I don't think the facts are solid enough to make any firm conclusions yet. At least where
+
+[01:44:13] Caller 2:  
+Yeah.
+
+[01:44:13] Robert Zimmerman:  
+I'm coming from.
 
 [01:44:14] Art Bell:  
 All right.

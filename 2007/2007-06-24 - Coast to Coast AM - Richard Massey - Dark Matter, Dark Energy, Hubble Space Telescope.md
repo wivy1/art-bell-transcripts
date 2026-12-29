@@ -473,25 +473,25 @@ Yes, it was actually. It started to collapse. So the universe started out as thi
 You do believe in the Big Bang, right?
 
 [00:50:42] Richard Massey:  
-I do. Yes.
+I do. Yes. Yeah.
 
 [00:50:43] Art Bell:  
-Okay. Was dark matter present prior to the Big Bang? Do you think?
+Uh-huh. Okay. Was dark matter present prior to the Big Bang? Do you think?
 
 [00:50:48] Richard Massey:  
-Well, we have no idea what happened prior to the Big Bang.
+Well, we have no idea-
+
+[00:50:50] Art Bell:  
+I, I know.
+
+[00:50:51] Richard Massey:  
+-what happened prior to the Big Bang. So-
 
 [00:50:54] Art Bell:  
-Sorry, I had to ask. Ah,
+Sorry, I had to ask.
 
 [00:50:56] Richard Massey:  
-Yeah,
-
-[00:50:56] Art Bell:  
-Yeah,
-
-[00:50:57] Richard Massey:  
-Yeah.
+Ah, yeah, yeah, yeah.
 
 [00:50:57] Art Bell:  
 So we don't know that the dark matter could have appeared along with everything else.

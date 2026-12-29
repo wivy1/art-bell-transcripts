@@ -394,7 +394,13 @@ All this really happened to him.
 He was in extreme distress.
 
 [00:33:18] Robert Raith:  
-Yes, he was. Very difficult to watch.
+Yes, he was.
+
+[00:33:19] Art Bell:  
+You could hear -
+
+[00:33:19] Robert Raith:  
+Very difficult to watch.
 
 [00:33:21] Art Bell:  
 Very difficult. I mean, he was just almost out of breath. I'm surprised he, frankly, didn't begin to hyperventilate and pass out.
@@ -2340,7 +2346,7 @@ And in fact, what I did as a prediction, I said if this is true, then there shou
 Much of what you say, I mean a lot of what you say, particularly with respect to the generation of energy in planets, again parallels what Richard Hoagland has had to say. Have you been following his -
 
 [03:37:34] Paul LaViolette:  
-Oh, he's aware of my work. I've sent him copies of my books.
+Oh, he's aware of my work. Yeah, I've sent him copies of my books, and - yeah.
 
 [03:37:42] Art Bell:  
 I would imagine the two of you would have a great deal in common, Doctor. It has been a real pleasure having you on the air, and we're out of time.

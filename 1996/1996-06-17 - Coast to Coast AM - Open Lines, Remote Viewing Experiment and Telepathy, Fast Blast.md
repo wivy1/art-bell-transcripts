@@ -3062,7 +3062,13 @@ But what I want to talk about was Major Dames.
 Yes.
 
 [02:04:51] Caller 41 (Joe):  
-I've heard. I don't know how many shows you've done with you, but I've heard the last two. Right. And each time I listen them, I find myself walking around them like frightened, thinking, okay, how serious is this? How legitimate? But I want to ask you, how legitimate is a, to your knowledge, how legitimate is that?
+I've heard. I don't know how many shows you've done with you, but I've heard the last two.
+
+[02:04:56] Art Bell:  
+Right.
+
+[02:04:56] Caller 41 (Joe):  
+And each time I listen to them, I find myself walking around them like frightened, thinking, okay, how serious is this? How legitimate? But I want to ask you, how legitimate is a, to your knowledge, how legitimate is that?
 
 [02:05:07] Art Bell:  
 Well, if you look into his record and his military record and what he did for the military, and I've got quite a bit of documentation. You know, I don't like to legitimize future predictions based on past success.

@@ -884,7 +884,13 @@ That's not a train, is it?
 No, that's the signal across the street.
 
 [00:56:43] Art Bell:  
-Actually, it would have been really cool to hear probably a high speed Japanese train come in. Yeah.
+Actually, it would have been really cool to hear probably a high speed-
+
+[00:56:46] Caller 9 (Michelle):  
+Really?
+
+[00:56:47] Art Bell:  
+Japanese train come in. Yeah.
 
 [00:56:49] Caller 9 (Michelle):  
 Actually, this stop is does have a Shinkansen, but I haven't heard one come through. I tried to stand kind of away from one so that you didn't get too much noise.

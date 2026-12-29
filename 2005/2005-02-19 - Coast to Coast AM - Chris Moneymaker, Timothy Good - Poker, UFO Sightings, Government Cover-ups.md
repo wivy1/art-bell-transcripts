@@ -535,7 +535,13 @@ You can get it online at Amazon, or you can get it at Barnes & Noble. Any major 
 Haven't read it yet, Chris. But let me ask you this: If somebody who's sort of interested in all of this right now, and they're watching on TV, and maybe they played a little internet Texas Hold'em, could they buy this book, Chris? And after reading it, maybe would it teach them enough to go make a stab at it themselves?
 
 [00:42:05] Chris Moneymaker:  
-It'll help. I mean, basically, what it is, it just tells my story and it sort of gives a play-by-play throughout the main event that I won, sort of what I was thinking in certain key hands, and basically where I came from and how I got to into the World Series and what I've done a little bit of what I've done since. So, in the thinking process of what was going through my mind during some of these hands, it will help some. Yeah.
+It'll help. I mean, basically, what it is, it just tells my story and it sort of gives a play-by-play throughout the main event that I won, sort of what I was thinking in certain key hands, and basically where I came from and how I got to into the World Series and what I've done a little bit of what I've done since. So, in the thinking process of what was going through my mind
+
+[00:42:26] Art Bell:  
+Yeah.
+
+[00:42:26] Chris Moneymaker:  
+during some of these hands, it will help some. Yeah.
 
 [00:42:28] Art Bell:  
 So there is a lot of that.
@@ -1257,10 +1263,28 @@ It's story specifically about the events at Malmstrom Air Force Base in 1967, wh
 Deactivated.
 
 [01:45:26] Timothy Good:  
-Deactivated, precisely so. Yes.
+Deactivated.
+
+[01:45:27] Art Bell:  
+Yeah.
+
+[01:45:27] Timothy Good:  
+Precisely so. Yes.
 
 [01:45:28] Art Bell:  
-I have interviewed some of the individuals who were involved in that, and I absolutely, completely, 100% believe that it occurred. And craft were seen. It was just.
+I have interviewed some of the individuals who were involved in that, and I
+
+[01:45:32] Timothy Good:  
+Yep.
+
+[01:45:33] Art Bell:  
+absolutely, completely, 100% believe that it occurred. And craft
+
+[01:45:36] Timothy Good:  
+Yep.
+
+[01:45:36] Art Bell:  
+were seen. It was just.
 
 [01:45:39] Timothy Good:  
 It wasn't just there. It was many, a number of Strategic Air Command bases where you know where the Minutemen were deployed,
@@ -1919,7 +1943,19 @@ Yes.
 You interviewed a friend of mine about his encounter when he was back in the '70s when he was in the Navy-
 
 [02:47:54] Timothy Good:  
-Yes, Bill. Yes, indeed, I did indeed, and we talked about that. He came on the show in August with George Noory, a terrific story, and I interviewed him for many hours. And I find this a compelling story. He only got a couple of points wrong. The incident took place not in 1975 as he thought. It was 1976 on board the USS Forrestal. When to cut a long story short, there was a NASA shockwave test, which I have found did definitely take place because I'm doing a lot of research into that case.
+Yes, Bill.
+
+[02:47:55] Caller 7 (Kerry):  
+Yes.
+
+[02:47:56] Timothy Good:  
+Indeed.
+
+[02:47:56] Caller 7 (Kerry):  
+And-
+
+[02:47:56] Timothy Good:  
+I did indeed, and we talked about that. He came on the show in August with George Noory, a terrific story, and I interviewed him for many hours. And I find this a compelling story. He only got a couple of points wrong. The incident took place not in 1975 as he thought. It was 1976 on board the USS Forrestal. When to cut a long story short, there was a NASA shockwave test, which I have found did definitely take place because I'm doing a lot of research into that case.
 
 [02:48:30] Caller 7 (Kerry):  
 Yeah, I was going to ask you.

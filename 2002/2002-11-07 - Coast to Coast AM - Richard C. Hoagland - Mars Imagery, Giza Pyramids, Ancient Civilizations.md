@@ -2770,7 +2770,7 @@ I don't mean Downing Street.
 Right.
 
 [02:11:57] Richard C. Hoagland:  
-What BAMF very neatly did in his own caption, he said that he carefully registered. He carefully put these images together so they could be registered. What do you do when you register an image? You put one image over the other.
+What BAMF very neatly did in his own caption, he said that he'd carefully regist- he'd carefully put these images together so they could be registered. What do you do when you register an image? You put one image over the other.
 
 [02:12:15] Art Bell:  
 Yes.

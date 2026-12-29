@@ -2937,7 +2937,13 @@ It's Frog Books. That's Berkeley, California.
 Frog Books.
 
 [02:21:06] Bruce Rux:  
-Right. Right. That would be at P.O. Box 12327. That is in Berkeley, CA 94712.
+Right.
+
+[02:21:07] Art Bell:  
+Right.
+
+[02:21:07] Bruce Rux:  
+That would be at P.O. Box 12327. That is in Berkeley, CA 94712.
 
 [02:21:17] Art Bell:  
 All right.

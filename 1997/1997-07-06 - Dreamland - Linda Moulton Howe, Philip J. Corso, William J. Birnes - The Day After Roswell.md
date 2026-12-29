@@ -524,13 +524,13 @@ Many times it wasn't, and I threatened sometimes I had authority to cancel contr
 Yes.
 
 [01:18:06] Philip J. Corso:  
-As a matter, the projects were not were normal research and development contracts.
+'Cause remember, the projects that went out were normal research and development contracts.
 
 [01:18:11] Art Bell:  
-Makes sense. Yes.
+Makes sense.
 
-[01:18:12] Philip J. Corso:  
-They weren't sub rosa or anything like that, right? Or any so we can't tell you enough. We put them out in essence. And this program started to operate. And start. And then one day, I pulled out of the file a bunch of wires. Well, I thought they were wires, but they were emitting colors. There was some sort of, must have been some sort of circuit in there, or some sort of power source. I had no idea what it was. I don't know if it was a wire, was something plastic. But finally, we got those people working on some of it. In fact, lately I talked to some scientists over in that area, and this was used in. And I think one of the ones that was used in was Bell Laboratories. From that, fiber optics developed.
+[01:18:11] Philip J. Corso:  
+Yes. They weren't sub rosa or anything like that, right? Or any so we can't tell you enough. We put them out in essence. And this program started to operate. And start. And then one day, I pulled out of the file a bunch of wires. Well, I thought they were wires, but they were emitting colors. There was some sort of, must have been some sort of circuit in there, or some sort of power source. I had no idea what it was. I don't know if it was a wire, was something plastic. But finally, we got those people working on some of it. In fact, lately I talked to some scientists over in that area, and this was used in. And I think one of the ones that was used in was Bell Laboratories. From that, fiber optics developed.
 
 [01:18:58] Art Bell:  
 Fiber optics.

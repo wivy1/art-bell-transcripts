@@ -602,7 +602,13 @@ No,
 You don't.
 
 [00:53:43] Kent Hovind:  
-Well, the Big Bang is coming. It's going to end that way. It didn't start that way.
+Well, the Big Bang is coming.
+
+[00:53:44] Art Bell:  
+No Big Bang.
+
+[00:53:45] Kent Hovind:  
+It's going to end that way, but it didn't start that way.
 
 [00:53:46] Art Bell:  
 I see. Well, the theory, of course, is that there was a Big Bang from some central point. Nobody knows what happened one second before the Big Bang theory. But then it everything exploded outward. So therefore, if that was true, if we were the center of that, everything should have a shift of red to it, shouldn't it?
@@ -698,7 +704,13 @@ The layers are dated by the fossils they contain. Now, those fossils are arrange
 Mm-hmm.
 
 [00:58:45] Kent Hovind:  
-That was all done really 2,000 years ago with Aristotle and these guys with their great chain of being. Darwin kind of copied that and said, "Well, you know, let's arrange things in order, and we go from you know man at the top down to simple life forms at the bottom." It's no different than what Aristotle and these guys said, you know, 2,500 years ago. So really, they arranged things in order that they thought they would have evolved in. They picked a time for how long it would take to change from a fish to an amphibian to a reptile to a mammal, etc. And then, if you find a bird fossil, for instance, in a certain layer of rock, the rock will be dated because of the fossil. Layers of rock are dated by the types of fossils they contain, and then they turn right around and date the fossils by which layer they're found in. It's called circular reasoning.
+That was all done really 2,000 years ago with Aristotle and these guys with their great chain of being. Darwin kind of copied that and said, "Well, you know, let's arrange things in order, and we go from you know man at the top down to simple life forms at the bottom." It's no different than what Aristotle and these guys said, you know, 2,500 years ago. So really, they arranged things in order that they thought they would have evolved in. They picked a time for how long it would take to change from a fish to an amphibian to a reptile to a mammal, etc. And then, if you find a bird fossil, for instance, in a certain layer of rock, the rock will be dated because of the fossil. Layers of rock are dated by the types of fossils they contain, and then they turn right around and date the fossils by which layer they're found in.
+
+[00:59:31] Art Bell:  
+Hmm.
+
+[00:59:31] Kent Hovind:  
+It's called circular reasoning.
 
 [00:59:33] Art Bell:  
 Circular reasoning. I see.

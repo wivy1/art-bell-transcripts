@@ -1818,10 +1818,10 @@ All right.
 Suburb.
 
 [02:19:01] Art Bell:  
-Suburb.
+Suburb. Right.
 
 [02:19:02] Caller 14:  
-Right. Right. Yeah. You, you're greatly appreciated, and I don't know how much longer you yourself are going to be on the air.
+Right. Yeah. You, you're greatly appreciated, and I don't know how much longer you yourself are going to be on the air.
 
 [02:19:11] Art Bell:  
 You never know.

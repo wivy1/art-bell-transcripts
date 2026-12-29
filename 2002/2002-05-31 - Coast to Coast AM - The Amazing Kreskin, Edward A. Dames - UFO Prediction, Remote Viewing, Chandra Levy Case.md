@@ -1394,7 +1394,7 @@ Uh...
 And the security at that site is abysmally poor. So, as you might guess, I've sent notices to the FBI, to Ridge's office, and to all of the cognizant authorities connected with that particular site.
 
 [01:34:25] Art Bell:  
-Okay, that brings up a really interesting question that I would like answered. You remote view something as a target. You know that there are enemy resources being directed against this target. Does your telling the government or coming on this program and naming that target, or telling people where they can get the name in this case, does that almost automatically change the outcome?
+Well, okay, that brings up a really interesting question, Ed, that I would like answered. You remote view something as a target. You know that there are enemy resources being directed against this target. Does your telling the government or coming on this program and naming that target, or telling people where they can get the name in this case, does that almost automatically change the outcome?
 
 [01:34:55] Edward A. Dames:  
 I hope so.

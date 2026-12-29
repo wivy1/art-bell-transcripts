@@ -210,7 +210,13 @@ In Kuwait.
 It was on the southern border, just before we began the ground phase of Desert Storm.
 
 [00:23:12] Art Bell:  
-I see. Something I've always wondered about: we have one of the largest nuclear stashes in the world, if not the largest. Why do we not threaten to use nuclear weapons? You would think that in itself would be such a psychologically disabling threat as to just cause everybody to give up and say, "No, thank you. That's it."
+I see. Something I've always wondered about: we have one of the largest nuclear stashes in the world, if not the largest. Why do we not threaten to use nuclear weapons? You would think that in itself would be such a psychologically disabling threat...
+
+[00:23:35] John B. Alexander:  
+Mm-hmm.
+
+[00:23:36] Art Bell:  
+...as to just cause everybody to give up and say, "No, thank you. That's it."
 
 [00:23:43] John B. Alexander:  
 Well, in my estimation, this is just a personal issue. We have created an artificial boundary, and that is one that says nuclear weapons are so special
@@ -796,10 +802,16 @@ Right. I don't care which part, but something that you have actually burned up t
 Doctor, were you aware there is a regulation that allows, with 30 days' notice, for the United States to experiment biologically or chemically on civilian populations, with 30 days' notice to local authorities, that can be done.
 
 [01:34:38] John B. Alexander:  
-I have never heard of that, and I'd have to see that.
+I have never heard of that...
+
+[01:34:42] Art Bell:  
+Mm-hmm.
+
+[01:34:42] John B. Alexander:  
+...and I'd have to see that.
 
 [01:34:44] Art Bell:  
-Okay, I'll arrange that.
+Okay, I'll arrange that for you.
 
 [01:34:45] John B. Alexander:  
 I would. I would like that. If you get back to even when we were doing simple things like remote viewing and psychokinesis work, we always had what was called a human use board. Now we're all aware of certain misapplications that have been done in testing in the past, but my experience was that these boards were terribly conservative, and you really had to demonstrate to both technically sophisticated people and lay people what you were going to do, and that anybody who was involved understood the risks. That's why I'd be really surprised if you were going to do it on any large-scale population.

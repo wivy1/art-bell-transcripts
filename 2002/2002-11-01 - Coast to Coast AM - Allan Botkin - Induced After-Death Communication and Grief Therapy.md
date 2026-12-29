@@ -1015,7 +1015,13 @@ Many therapists who attempt this for the first time sort of blend it with their 
 Ah, okay.
 
 [01:48:33] Allan Botkin:  
-So therapists who are trained in IADC really need to follow the protocol pretty exactly. The second conclusion is that the procedure in nearly all cases completely resolves grief, but I need to explain that. Okay. To me, loss occurs on two levels. Particularly, people who have parents who have a child die. If the parents ADC their deceased daughter, let's say, it helps them resolve that deep sadness and that deep feeling of disconnection from their daughter.
+So therapists who are trained in IADC really need to follow the protocol pretty exactly. The second conclusion is that the procedure in nearly all cases completely resolves grief, but I need to explain that.
+
+[01:48:53] George Noory:  
+Okay.
+
+[01:48:57] Allan Botkin:  
+To me, loss occurs on two levels. Particularly, people who have parents who have a child die. If the parents ADC their deceased daughter, let's say, it helps them resolve that deep sadness and that deep feeling of disconnection from their daughter.
 
 [01:49:22] George Noory:  
 Sure.
