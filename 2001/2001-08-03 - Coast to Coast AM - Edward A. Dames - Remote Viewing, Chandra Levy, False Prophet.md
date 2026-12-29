@@ -879,7 +879,13 @@ What will you do with this information on Chandra Levy?
 I have contacts, and I used to work in the Pentagon, as you know. So, her murderer lives not in the Washington, in the District of Columbia, in that area, and I'll take it to people I know in that area.
 
 [01:07:01] Art Bell:  
-What kind of greeting will you generally expect to get at the law enforcement agencies? Yeah, you bet.
+What kind of greeting will you generally expect to get?
+
+[01:07:05] Edward A. Dames:  
+At the law enforcement agencies?
+
+[01:07:06] Art Bell:  
+Yeah, you bet.
 
 [01:07:07] Edward A. Dames:  
 Well, if officers come to us or chiefs of police come to me with a request, then we're going to get a good greeting. Now, that's happened many times in the past, but it's been with adults, and my resources are all and my resources are very limited, and they're all turned toward child murderers, monster hunts, I call them.

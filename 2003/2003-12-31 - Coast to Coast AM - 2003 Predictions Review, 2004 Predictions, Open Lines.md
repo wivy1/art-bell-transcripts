@@ -121,7 +121,13 @@ I mean, prove me wrong or prove me right. In what I do remember.
 In what circumstance, sir? In what circumstance? What speech? What appearance did he talk about?
 
 [00:10:23] Caller 2:  
-Oh, you know, I really can't tell you, but it was after 9/11. It could have been in the month of December, and he had mentioned about the shadow government and working behind the scenes and stuff like that. And I think the shadow government will have something to do with catching the capture of Bin Laden.
+Oh, you know, Art, I, I really can't-
+
+[00:10:26] Art Bell:  
+Ah, darn.
+
+[00:10:27] Caller 2:  
+Tell you, but it was after 9/11. It could have been in the month of December, and he had mentioned about the shadow government and working behind the scenes and stuff like that. And I think the shadow government will have something to do with catching the capture of Bin Laden.
 
 [00:10:44] Art Bell:  
 Really?

@@ -1302,7 +1302,19 @@ Oh, I see.
 So I'll tell you if you're asking what my thesis is, I'll tell you what it is. It's Darwin's theory. 100 years ago, not only Darwin, but nearly all of his prominent contemporaries agreed that there was a superior race, the white race, and there's scientific reasons. There's all kinds of theories. Myself, before I read this just recently, I thought there might be some reason, and it seems to me there could be many reasons. But one of the reasons is that the people in Northern Europe had to be brighter to survive. By comparison, in Africa, where perhaps the weather doesn't change, I'm only talking about the paradigms here. One only needs to learn how to hunt to survive. In the winter you hunt, in the summer you hunt, in the spring you hunt, in the fall you hunt. By comparison, in Northern Europe, in the summer you hunt, in the winter you die, unless you're a little bit brighter than that. I think by long-term action of this sort of activity, the weak got weeded out. This is Darwin's theory: survival of the fittest. And I've studied the history of this country. There are some trends, and they are observable in the larger cities like Los Angeles.
 
 [01:27:31] Caller 24 (Curtis):  
-That sounds like you have a psychological problem. Sounds like you have too much time on your hands. I don't see what the problem is. First of all, I'm from Generation X. I'm young. I'm only 27, and I don't see racism. I don't see color, and I don't. You're from a different a different generation than I am, obviously, and you know you're a product of the way you were raised. But however you are an adult, you're an adult now. You're able to make a decision. You're able to know from right wrong. All
+That sounds like you have a psychological problem. Sounds like you have too much time on your hands.
+
+[01:27:36] Caller 23 (Douglas):  
+Just sounds like an ad hominem-
+
+[01:27:36] Caller 24 (Curtis):  
+I don't see, I don't see what the problem is there.
+
+[01:27:38] Caller 23 (Douglas):  
+You've got an ad hominem-
+
+[01:27:38] Caller 24 (Curtis):  
+First of all, I'm from Generation X. I'm young. I'm only 27, and I don't see racism. I don't see color, and I don't. You're from a different a different generation than I am, obviously, and you know you're a product of the way you were raised. But however you are an adult, you're an adult now. You're able to make a decision. You're able to know from right wrong. All
 
 [01:27:59] Art Bell:  
 Right, now wait a minute, one at a time, or we can't hear anybody.
@@ -1314,16 +1326,16 @@ I only developed this theory in the last two years. You're telling me
 It doesn't Make Any sense.
 
 [01:28:09] Caller 23 (Douglas):  
-Let's not make this an ad hominem argument. Don't attack me. I must be wrong. I'm going to attack you because you
+Let's not make this an ad hominem argument. Don't attack me. I must be wrong because I'm older than you.
 
-[01:28:13] Caller 24 (Curtis):  
-Have a psychological problem. What you're
+[01:28:12] Caller 24 (Curtis):  
+I'm gonna attack you because you have a psychological problem. What you're saying has no substance.
 
 [01:28:15] Caller 23 (Douglas):  
-Saying. You don't even know about my psychology. That's an ad hominem argument. Because you don't know what that is.
+You don't even know about my psychology. That's an ad hominem argument. Perhaps you don't know what that is.
 
-[01:28:19] Caller 24 (Curtis):  
-You Need to check yourself.
+[01:28:18] Caller 24 (Curtis):  
+What you're saying has no substance. You need to check yourself.
 
 [01:28:21] Caller 23 (Douglas):  
 What?
@@ -1581,7 +1593,10 @@ There's another problem besides intelligence. Genetic behavior comprises many fa
 Caller,
 
 [01:34:15] Caller 24 (Curtis):  
-I disagree with that. You said individually. I think we can appreciate everyone on the spectrum individually. Everyone has the capability of you know being intellectually superior, whatever you want to call can be superior.
+I disagree with that. You said individually. I think we can appreciate everyone on the spectrum individually. Everyone has the capability of you know being intellectually superior, whatever you want to call it.
+
+[01:34:30] Caller 23 (Douglas):  
+Not everyone can be superior.
 
 [01:34:33] Art Bell:  
 All right, we have now in America, I believe, about 14% of black population, somewhere between 10 and 14%, I believe. What would you say should be done with these black people?
@@ -1998,10 +2013,10 @@ Well, my forefathers came over to this country from England,
 And mine came from England and Ireland and Scotland and Wales and France and etc. But one of us met the boat. One of us met the boat when it came over here. So I belong here more than you belong here. My point is that it has been probably the white race that has gone so far with technology that we have made the smokestacks, we have made the atomic bomb, we have polluted the rivers, the streams, the oceans, and after our alabaster selves have outsmarted ourselves out of existence, it won't be particularly the white man, it will be the wily, the wise, and the tough who survive after the white man and his technology has ruined the world.
 
 [01:54:58] Caller 28 (Dale):  
-No, where the point lies is, is we, our forefathers brought the blacks over here as slaves and the Asians and so forth. Well, once they started getting more freedom and everything started becoming a little more lax, as them being in the community and them being in the surrounding and getting more opening. I
+No, where the point lies is, is we, our forefathers brought the blacks over here as slaves and the Asians and so forth. Well, once they started getting more freedom and everything started becoming a little more lax, as them being in the community and them being in the surrounding and getting more opening. Uh, it-
 
 [01:55:18] Caller 29 (Shirley):  
-Heard you say that before.
+I heard you say that before.
 
 [01:55:20] Caller 28 (Dale):  
 Right. It. What happened was it created a population mass, and with that, with that, that much opening of freedom for different, different cultures, it everything started getting swamped here, and that's where it started coming more abundant. People started rushing in over here because there was more openness, there was more freedom as far as the government. Everything was more relaxed.
@@ -2154,10 +2169,10 @@ Yeah, I was going to say, you know, I'm not for stringing up non-whites with A R
 Nobody is asking you to be in denial.
 
 [02:05:13] Caller 31 (Mike):  
-Well, I
+Well, I think that-
 
 [02:05:14] Art Bell:  
-Think I know of.
+That I know of.
 
 [02:05:15] Caller 31 (Mike):  
 I heard everybody talk, and it was like I look at all the other ethnic groups in America, and they talk about themselves. You know, Cinco de Mayo or Martin Luther King Day. It's like we, the black people in America, they are a people. The Mexican Americans, they are a people. Their own culture. You know, I don't see anybody in the white community saying we are a people. We have, you know, we have to recognize that. You know, we are a people in this country, whether we like it or not, and just trying to just pass it off as an individual thing. Like, well, I'm just a white individual. I've got nothing to do with anybody else except her on an individual basis. Why every other culture runs around saying we are a people? I think that's insane, and I think that's what's bringing this country down. And it's not being against anybody, in my view.
@@ -2226,10 +2241,16 @@ Well, I sort of like try to deny it for a while, but I've been like robbed sever
 Disproportionate number of blacks.
 
 [02:08:20] Caller 32 (Beverly):  
-I think so. That's what I've heard. I don't know if
+I think so.
+
+[02:08:21] Art Bell:  
+Mm-hmm.
+
+[02:08:21] Caller 32 (Beverly):  
+That's what I've heard. I don't know if that's exactly true.
 
 [02:08:23] Art Bell:  
-So. What would your solution be?
+So what would your- What would your solution be?
 
 [02:08:26] Caller 32 (Beverly):  
 I don't know that I have one, really.

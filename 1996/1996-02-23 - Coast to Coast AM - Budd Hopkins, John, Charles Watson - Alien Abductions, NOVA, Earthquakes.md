@@ -153,10 +153,10 @@ Right, well, the first thing that came up, and this was not something that John 
 Remembering consciously the rest of the experience. And when John told me this, he wasn't putting any particular weight to it.
 
 [00:26:22] Art Bell:  
-May I stop you and ask you, do you think that that lack of remembrance or the foggy ending to it all is a product of something that they have caused to happen to the abductee or a mind.
+May I stop you and ask you, do you think that that lack of remembrance or the foggy ending to it all is a product of something that they have caused to happen to the abductee or a simple protectionist mechanism of the abductee?
 
 [00:26:42] Budd Hopkins:  
-Well, it's probably a little of each.
+Well, it's probably a little of each. But I definitely think that the UFO occupants are able to block memory, to force memory to be somehow retained in the unconscious and not the conscious mind.
 
 [00:26:54] Budd Hopkins:  
 But I do think that there is a very human built-in device which says I don't want to really remember this. And the thing was, John wasn't paying too much attention to this. But when we first with that particular incident, but that was the first one we decided to look into, and we explored it first with as much information as he could recall. Then when we did hypnotic regression, out came a pretty disturbing experience, which he can tell you about.

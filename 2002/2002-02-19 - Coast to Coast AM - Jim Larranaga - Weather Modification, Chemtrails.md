@@ -859,7 +859,13 @@ And you've heard probably more recently about the Kokomo hum.
 No, I haven't heard that one.
 
 [01:29:30] Art Bell:  
-Oh, you haven't heard that one? Really? Well, the people of Kokomo, Indiana, are experiencing pretty much what people in Taos, New Mexico, have been experiencing for a very long time. This horrible hum.
+Oh, you haven't heard that one?
+
+[01:29:31] Jim Larranaga:  
+No.
+
+[01:29:31] Art Bell:  
+Really? Well, the people of Kokomo, Indiana, are experiencing pretty much what people in Taos, New Mexico, have been experiencing for a very long time. This horrible hum.
 
 [01:29:42] Jim Larranaga:  
 Yeah.

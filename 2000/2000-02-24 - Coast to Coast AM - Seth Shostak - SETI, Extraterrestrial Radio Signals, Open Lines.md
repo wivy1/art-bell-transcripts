@@ -449,10 +449,28 @@ All right. I am against it.
 You're against it.
 
 [00:31:58] Caller 4 (Kawasi):  
-I feel that it is inherently inherently evil to kill someone, regardless of the reasoning. Taking someone's life is wrong. The whole golden rule: do unto others as you'd have them do unto you. So I would like to know. I
+I feel that it is inherently inherently evil to kill someone, regardless of the reasoning. Taking someone's life is wrong. The whole golden rule: do unto others as you'd have them do unto you.
+
+[00:32:13] Art Bell:  
+Mm-hmm.
+
+[00:32:14] Caller 4 (Kawasi):  
+So I would like to know
 
 [00:32:16] Art Bell:  
-Feel I feel differently about the golden rule than you do. In other words, argue with this: if I went out and I don't know robbed a Seven Eleven, right, and killed the guy behind the counter as I left, sort of for good measure.
+Yeah, but I-
+
+[00:32:17] Caller 4 (Kawasi):  
+what is yours?
+
+[00:32:17] Art Bell:  
+I feel, I feel differently about the golden rule than you do.
+
+[00:32:23] Caller 4 (Kawasi):  
+Uh-huh.
+
+[00:32:23] Art Bell:  
+In other words, argue with this: if I went out and I don't know robbed a Seven Eleven, right, and killed the guy behind the counter as I left, sort of for good measure.
 
 [00:32:38] Caller 4 (Kawasi):  
 Right.

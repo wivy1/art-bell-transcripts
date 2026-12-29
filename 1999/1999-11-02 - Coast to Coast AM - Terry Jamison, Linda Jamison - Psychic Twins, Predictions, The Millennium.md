@@ -3061,13 +3061,22 @@ Oh, I'm happy. Almost gave me a heart failure because I want you to be there on 
 I'm going to be here. As a matter of fact, not only am I going to be here, but I'm going to be here two, maybe even three hours early.
 
 [02:39:37] Caller 38 (Connie):  
-Oh, wonderful! I'm all alone. I live all by myself, and I want you
+Oh, wonderful! I'm all alone. I live all by myself, and I want you-
 
 [02:39:45] Art Bell:  
-Well, then we will be there. We will together bring in the new year. Okay.
+Well, then we will-
+
+[02:39:46] Caller 38 (Connie):  
+Be there.
+
+[02:39:47] Art Bell:  
+We will together bring in the new year.
 
 [02:39:49] Caller 38 (Connie):  
-All right.
+Okay.
+
+[02:39:50] Art Bell:  
+All right?
 
 [02:39:51] Caller 38 (Connie):  
 Thank you very much.

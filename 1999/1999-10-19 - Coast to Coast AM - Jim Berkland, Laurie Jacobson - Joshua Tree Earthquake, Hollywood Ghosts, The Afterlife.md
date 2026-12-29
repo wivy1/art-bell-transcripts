@@ -882,7 +882,13 @@ So,
 Boy, imagine what the prior life of that child must have been like to be choosing Sharon Tate. Anyway, Hollywood for some reason appears to be just filled with ghosts, and some obviously ones that we all know of, like Lucille Ball, for example. And I watched Lucy. I Love Lucy for years and years and years. And you're telling me that her spirit was seen.
 
 [01:08:38] Laurie Jacobson:  
-Her spirit was seen. Now, I don't know, hopelessly haunting the earth in search of more laughs or anything like that. As I said, spirits stick around for very human reasons.
+Her spirit was seen. Now, I don't think she's, you know, hopelessly haunting the earth
+
+[01:08:45] Art Bell:  
+Yeah.
+
+[01:08:45] Laurie Jacobson:  
+in search of more laughs or anything like that. As I said, spirits stick around for very human reasons.
 
 [01:08:53] Art Bell:  
 Yes.

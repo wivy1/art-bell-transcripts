@@ -678,7 +678,19 @@ Uh huh.
 And he couldn't help but wonder what was that thing doing as far south as it was, because air traffic control generally keeps them well north of that. And there was some kind of an exercise going on out there.
 
 [00:45:10] Art Bell:  
-There was, but wait a minute. Hold on. Okay. Important fact to note here, and I've checked on it. The exercise that was going on that a lot of people think was live fire was not. None of those aircraft, not one, was armed.
+There was, but-
+
+[00:45:11] Caller 7 (Kansas Corn Conservative):  
+They had KC-
+
+[00:45:12] Art Bell:  
+But wait a minute. Hold on.
+
+[00:45:13] Caller 7 (Kansas Corn Conservative):  
+Okay.
+
+[00:45:14] Art Bell:  
+Important fact to note here, and I've checked on it. The exercise that was going on that a lot of people think was live fire was not. None of those aircraft, not one, was armed.
 
 [00:45:26] Caller 7 (Kansas Corn Conservative):  
 No, none of the aircraft were. But this could well have been a surface-to-air missile that belonged to the United States Navy. In other words, I think it wasn't terrorism. I don't think it was a mechanical accident with the plane. I think it was hit by a missile.
@@ -2073,7 +2085,13 @@ All right. Have a good morning, sir. Thank you.
 [unclear], Kevin.
 
 [01:48:48] Art Bell:  
-Okay, Kevin. Okay, thanks. Take care. East of the Rockies, you're on the air. Hello.
+Okay, Kevin.
+
+[01:48:49] Caller 25 (Kevin):  
+Okay, thanks.
+
+[01:48:50] Art Bell:  
+Take care. East of the Rockies, you're on the air. Hello.
 
 [01:48:53] Caller 26:  
 Hi, Art.
@@ -4126,7 +4144,13 @@ Yeah, yeah, then it's man. It's called manslaughter.
 Huh.
 
 [02:59:05] Art Bell:  
-And and we don't levy the death penalty for manslaughter. Only for first degree murder, premeditated, planned murder. Uh huh. Okay.
+And and we don't levy the death penalty for manslaughter. Only for first degree murder, premeditated, planned murder.
+
+[02:59:15] Caller 47:  
+Uh huh.
+
+[02:59:16] Art Bell:  
+Okay?
 
 [02:59:17] Caller 47:  
 Okay.

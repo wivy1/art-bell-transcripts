@@ -2804,7 +2804,13 @@ Yes.
 It's you know perhaps maybe you know scientists are going to have to look at the origins of speech going back a lot further than.
 
 [02:36:25] Art Bell:  
-I think this is going to open up a line of research, and I really think there may be something to this after listening to it, and after hearing reverse speech in that sing-songy fashion. Mm-hmm. It's there's something about it that rings true.
+I think this is going to open up a line of research, and I really think there may be something to this after listening to it, and after hearing reverse speech in that sing-songy fashion.
+
+[02:36:41] Caller 15 (Matt):  
+Uh-huh.
+
+[02:36:42] Art Bell:  
+It's- there's something about it that rings true.
 
 [02:36:45] Caller 15 (Matt):  
 Well, with the like you said, the ones with the little kids, you know, you listen to it, you think, "Oh, you know, what a bunch of gibberish." But it was so queer backwards, and yes, again that sing-songy quality to it.

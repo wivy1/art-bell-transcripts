@@ -176,7 +176,13 @@ Actually, no. Actually, no. I'm just watching them show up, but we still have th
 And you know, the sun is going to begin doing its thing sometime between now and 2011.
 
 [00:29:47] Edward A. Dames:  
-Indeed, indeed, I think it's already started doing its thing. I think just science does not understand the linkage between the sun and weather. In fact, I don't think science understands a lot of things in terms of-
+Indeed, indeed, I think it's already started doing its thing. I think just science does not understand the linkage between the sun and weather. In fact, I don't think science understands a lot of things.
+
+[00:29:59] Art Bell:  
+Mm-hmm.
+
+[00:30:00] Edward A. Dames:  
+In terms of geophysics.
 
 [00:30:01] Art Bell:  
 The speed with which global warming, as such, seems to be consuming the ice and changing our climate, is a little frightening. And I wonder how much you've looked at that, Ed. Or is it just is it another one of those things that you would say, "Look, it doesn't really much matter because of what the sun is going to do."

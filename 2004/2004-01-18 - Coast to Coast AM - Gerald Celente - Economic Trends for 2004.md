@@ -1010,7 +1010,13 @@ It's really interesting. For example, in the computer world now, if you have a p
 Right.
 
 [01:23:32] Art Bell:  
-India. Oh, okay. Airline. How long have you been here? Well, I'm not here. Where are you? Oh, I'm in India. What? What? You're in India. So even tech support jobs, it seems, are going overseas.
+India. Oh, okay.
+
+[01:23:34] Gerald Celente:  
+Airline reserva-
+
+[01:23:35] Art Bell:  
+How long have you been here? Well, I'm not here. Where are you? Oh, I'm in India. What? What? You're in India. So even tech support jobs, it seems, are going overseas.
 
 [01:23:48] Gerald Celente:  
 That's right. And this is open markets. Again, so most say it's good, bad, right, wrong, indifferent. It's not the issue. These are the facts.

@@ -1496,7 +1496,13 @@ Well, thank you.
 Okay. As far as Wilmington, it's on the west end of, L.A. Harbor.
 
 [01:19:08] Art Bell:  
-Oh, is it really? Yeah. Now this is where the 1950s vintage car supposedly fell from the sky. We have yet to find out about that, but it's near L.A. Anyway.
+Oh, is it really?
+
+[01:19:10] Caller 20:  
+Yes, it is.
+
+[01:19:10] Art Bell:  
+Now this is where the 1950s vintage car supposedly fell from the sky. We have yet to find out about that, but it's near L.A. Anyway.
 
 [01:19:18] Caller 20:  
 Yes. I have no idea. I haven't heard anything about that. But something that your listeners may like. You can get *The Tenth Insight* in the libraries now.
@@ -1597,7 +1603,13 @@ Yeah.
 You said you had some information.
 
 [01:21:25] Caller 21 (Dean):  
-Yes. Are you familiar with Perceptions Magazine? I'm sure you. Yes. Been contacted. You have a copy?
+Yes. Are you familiar with Perceptions Magazine? I'm sure you-
+
+[01:21:29] Art Bell:  
+Yes.
+
+[01:21:29] Caller 21 (Dean):  
+have been contacted. You have a copy?
 
 [01:21:31] Art Bell:  
 Not presently, but I know the magazine. Why?

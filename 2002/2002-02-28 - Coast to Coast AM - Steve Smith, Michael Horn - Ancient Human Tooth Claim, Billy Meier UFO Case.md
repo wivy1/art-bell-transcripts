@@ -56,10 +56,10 @@ So, JPEGs come out okay?
 Oh, they came out beautifully. Yes.
 
 [00:11:37] Steve Smith:  
-Okay. Well, he was in the Navy, stationed in California, and got out at the end of the war, and went to a college here in Shreveport called Centenary College, and graduated with a bachelor's degree in geology. And his first job, he wasn't actually in the oil field. He worked for sampling, a coring sample company that evaluated core samples that petroleum companies would send in in this area. It's a big. I suppose that's the way it works.
+Okay. Well, he was in the Navy, stationed in California, and got out at the end of the war, and went to a college here in Shreveport called Centenary College, and graduated with a bachelor's degree in geology. And his first job, he wasn't actually in the oil field. He worked for sampling, a coring sample company that evaluated core samples that petroleum companies would send in in this area. It's a big oil field area.
 
-[00:12:11] Art Bell:  
-In other words, you're drilling for oil and you're constantly sending in cores so you know if you're getting closer, you're on the right track, or something like that.
+[00:12:10] Art Bell:  
+I suppose that's the way it works. In other words, you're drilling for oil and you're constantly sending in cores so you know if you're getting closer, you're on the right track, or something like that.
 
 [00:12:18] Steve Smith:  
 Right, right, right. They would take these samples. The they were long cylinders, and they would break out about a 3-inch section, and it was about a. He said from a two and a half to a three and a half inch diameter, and they would send these samples in, and he would inspect them visually for traces of oil, and also would smell them for trace smells of petroleum, and one day, well, a lot of these contained fossils. And being geologist, he was interested in. Ain't sure. In that, you know, the old stuff like that.

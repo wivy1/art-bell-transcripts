@@ -2890,7 +2890,7 @@ Before I make my suggestion, I was wondering. I sent you some snail mail the lat
 Yes, sir.
 
 [02:19:04] Caller 41 (Glenn):  
-And it was a picture of a tornado demon. You.
+And it was a picture of a tornado demon. You- could you possibly recall it?
 
 [02:19:09] Art Bell:  
 I think there's a high probability that your mail is in the great holding pen of mail that nobody wants to open right now.

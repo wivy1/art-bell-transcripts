@@ -1191,7 +1191,13 @@ Oh no! The only one I know is from the band, you know.
 Mhm. Oh, so you do know him?
 
 [01:04:43] Fred Bell:  
-Well, yeah, yeah. The Grateful Dead people. Mhm. Yeah, yeah. I've met a few of those guys. I worked a number of years with a band called the Moody Blues. So.
+Well, yeah, yeah. The, the Grateful Dead people?
+
+[01:04:44] Caller 1:  
+Mhm.
+
+[01:04:45] Fred Bell:  
+Yeah, yeah. I've met a few of those guys. I worked a number of years with a band called the Moody Blues. So.
 
 [01:04:53] Caller 1:  
 I see. But you never you never did any work with those, as far as you know. You were talking about musical instruments and the various places they can take you.
@@ -3699,13 +3705,16 @@ Yeah, so she's a few years off. But it's interesting this idea of old world shal
 Yep.
 
 [02:52:20] Caller 43 (Clay):  
-The French Revolution and on and on and on and on. You
+The French Revolution and on and on and on and on. It-
 
-[02:52:24] Art Bell:  
-Know what you know what I think it's going to sound like?
+[02:52:22] Art Bell:  
+You know what I- you know what I think it's going to sound like?
 
 [02:52:27] Caller 43 (Clay):  
-What? Just like this.
+What?
+
+[02:52:27] Art Bell:  
+Just like this.
 
 [02:52:37] Art Bell:  
 And then everything's going to start falling down. One day, west of the Rockies, you're on the air. Good morning. Oh no, east of the Rockies, you're on the air. Howdy.
@@ -4139,8 +4148,14 @@ The very dry air of the desert is good for her.
 [03:04:06] Caller 51:  
 Well, you know what I've heard that the ocean air is a lot better for you.
 
+[03:04:08] Art Bell:  
+No, uh, whenever she-
+
+[03:04:09] Caller 51:  
+Especially if you have allergies.
+
 [03:04:10] Art Bell:  
-No. Whenever she goes toward the ocean, she gets attacks. So in her case, dry air is better, and that's she loves it here. As do I.
+Whenever she goes toward the ocean, she gets attacks. So in her case, dry air is better, and that's she loves it here. As do I.
 
 [03:04:21] Caller 51:  
 I see. Well, I have a son that has quite a few allergies.

@@ -1148,10 +1148,16 @@ All right, we'll see if we can.
 Hey, you know, one thing I wanted to say is this is a real thrill being on your show. You may not know it, but you probably have a huge fraction of your audience that is astronomers because we're up in the middle of the night, you know, we're up at telescopes on mountaintops all over the world and listening to AM radio. It's a great thrill; it really is.
 
 [02:22:40] Art Bell:  
-All right. Thank you. It's great to have you. Steve in Miami, You're on with Professor Bell.
+All right. Thank you. It's great to have you. Steve in Miami, You're on with Professor Bell. Hi.
 
 [02:22:45] Caller 11 (Steve):  
-Hi. Hi, Art Bell. How are you? Hi, hi, Professor Bell.
+Hi. Hi, Art Bell. How are you?
+
+[02:22:47] Art Bell:  
+Fine.
+
+[02:22:47] Caller 11 (Steve):  
+Hi, hi, Professor Bell.
 
 [02:22:50] Jim Bell:  
 Hey there, Steve.

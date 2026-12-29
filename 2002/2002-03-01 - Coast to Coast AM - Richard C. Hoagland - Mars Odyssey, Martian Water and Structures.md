@@ -1064,7 +1064,13 @@ So the catastrophe, the southern zone of intense cratering and all that, which t
 Dinosaur age.
 
 [01:19:41] Richard C. Hoagland:  
-A date, of course, is when the dinosaurs bought it. That's because a big chunk of rock came screaming out of the sky and hit the Yucatan. Big coincidence. You understand why this is huge news?
+A date, of course, is when the dinosaurs bought it. That's because a big chunk of rock came screaming out of the sky and hit the Yucatan.
+
+[01:19:49] Art Bell:  
+Big coincidence, huh?
+
+[01:19:49] Richard C. Hoagland:  
+And there went- You understand why this is huge news?
 
 [01:19:53] Art Bell:  
 Yes.
@@ -1199,7 +1205,7 @@ So then Mars was a moon, a temperate climate moon of a much larger planet.
 Much larger planet, it would have had a climate and environment similar to Earth now, for the same amount of time. Now, if evolution proceeded here to produce the incredible complexity that we see around us today,
 
 [01:35:37] Art Bell:  
-Big argument about that the other night.
+Yeah, we had a big argument about that the other night.
 
 [01:35:39] Richard C. Hoagland:  
 Okay, well I'm
@@ -2231,7 +2237,13 @@ How long do you think the American government has known about it and kept it sec
 I think since the Eisenhower administration, I have quotes from the science advisor to Dwight Eisenhower, Dr. S. Fred Singer, regarding Phobos as a huge artificial moon placed in orbit around Mars by ancient races of Martians.
 
 [02:19:02] Art Bell:  
-Well, Richard, for how long now have I been telling you that I think Brookings is as relevant today as it was the day it was done? Yeah, but segregation. How long have I been saying that?
+Well, Richard, for how long now have I been telling you that I think Brookings is as relevant today as it was the day it was done?
+
+[02:19:11] Richard C. Hoagland:  
+Yeah, but segregation-
+
+[02:19:11] Art Bell:  
+How long have I been saying that?
 
 [02:19:13] Richard C. Hoagland:  
 Segregation also was the law of the land, and we broke free of that set of chains. How long are we going to let this mindset keep us not just in the twentieth century, but back in the sixteenth century?
@@ -2423,7 +2435,13 @@ We're not changed soap. I mean, we have done nothing different.
 I know. I'm getting thousands of emails. There, you know, the government right now is not telling us the totality of what they know because I just know that because of what I know. I'm getting thousands of emails from all over the country.
 
 [02:36:41] Caller 11:  
-I heard you talking about rashes on your show. Yeah. And from what I remember, it was a as a back east caller, and I never connected to what was happening until you know me and my wife really got talking about it, and a lot of times I'm you know sleeping, getting ready to go to work, I can't listen to the complete show, but it's just anything we use, you know, we there's no lotion out there that will get rid of this.
+Two months ago I heard you talking about rashes on your show.
+
+[02:36:44] Art Bell:  
+Yeah.
+
+[02:36:45] Caller 11:  
+And from what I remember, it was a back east caller, and I never connected to what was happening until you know me and my wife really got talking about it, and a lot of times I'm you know sleeping, getting ready to go to work, I can't listen to the complete show, but it's just anything we use, you know, we there's no lotion out there that will get rid of this.
 
 [02:37:08] Art Bell:  
 How did this come on?

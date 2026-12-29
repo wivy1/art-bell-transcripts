@@ -95,7 +95,13 @@ What percentage of people, as a matter of interest, are helped by this?
 Generally around 70 to 80%. You have to be extremely careful in your patient selection, though, because there's some people that you're just not going to be able to help. Sometimes it's for psychological reasons. Sometimes it's just because you can't match the Stimulation pattern to the pain pattern.
 
 [00:06:48] Art Bell:  
-Since you deal with pain, I have a completely unrelated question to ask you. It may be a tough one. You don't have to answer it. Go ahead. I have a lot of friends who have passed away of cancer and other extremely painful things. And there's a big controversy in America about medication. In other words, when somebody truly is in a very great deal of pain, are doctors in America, in your opinion, undermedicating people who really need the help?
+Since you deal with pain, I have a completely unrelated question to ask you. It may be a tough one. You don't have to answer it.
+
+[00:06:54] T. Stuart Meloy:  
+Go ahead.
+
+[00:06:54] Art Bell:  
+I have a lot of friends who have passed away of cancer and other extremely painful things. And there's a big controversy in America about medication. In other words, when somebody truly is in a very great deal of pain, are doctors in America, in your opinion, undermedicating people who really need the help?
 
 [00:07:18] T. Stuart Meloy:  
 Well, I need to draw a distinction between two circumstances. One would be pain from a malignant origin, like a cancer, for example, right? And then the second is pain from a non-malignant origin, and we use back pain as an example from a herniated disc.
@@ -287,7 +293,7 @@ I think a lot of patients wouldn't exactly say that. They would. They would say 
 Well, we do give patients a certain amount of sedation while the procedure is going on. So you know that may have disinhibited her to a certain degree.
 
 [00:17:38] Art Bell:  
-Uh huh. Uh huh. True. It's a good point. So once you figured that out, what you had done? Did you attempted obviously to repeat it immediately?
+Uh huh. Uh, true. It's a good point. So once you figured that out, what you had done, did you- you attempted obviously to repeat it immediately?
 
 [00:17:51] T. Stuart Meloy:  
 Well, just to verify that it had something to do with the application of the electricity to the electrodes. Once we'd verified that, I moved the electrode back in an effort to capture her leg, and which was the painful area, and we succeeded in that and finished the case.
@@ -1778,7 +1784,13 @@ All right. I guess I want to say something. I want to tell you a little story, E
 Yes, they are. But of course, as I just mentioned, and as many, many researchers know, it is that the message that unconscious tries to get up to percolate up through conscious awareness. Dreams, of course, are processing a lot of trash. You need to process that, but sometimes dreams can be revelatory.
 
 [02:27:37] Art Bell:  
-All right. Well, let me give you an example, Ed. Uh huh. Try this out for size. I in all the years and all the dreams that I've ever had in my whole life, and I do I own cats. I have three cats. My wife and I have three cats. I haven't told the audience this yet. I've never had a dream about a cat. Never in my life. And several weeks ago, Ed, I woke up one morning, just about in tears, and I told my wife that I dreamed that one of our cats was really sick. Actually, I said one of our cats was dying. That's what I said. And she said, "God, what an awful dream." Ed. Two days later, the cat that my wife and I have had since the night we got married in Las Vegas, Abby, fell rapidly, unaccountably, incredibly ill. Abby was dying. Abby had his liver shut down on him. Abby is actually him. Everybody says her; it's he's a him. His liver shut down. Ed. Abby was in the hospital for three weeks.
+All right. Well, let me give you an example, Ed.
+
+[02:27:40] Ed Dames:  
+Mm-hmm.
+
+[02:27:40] Art Bell:  
+Uh, try this out for size. I in all the years and all the dreams that I've ever had in my whole life, and I do I own cats. I have three cats. My wife and I have three cats. I haven't told the audience this yet. I've never had a dream about a cat. Never in my life. And several weeks ago, Ed, I woke up one morning, just about in tears, and I told my wife that I dreamed that one of our cats was really sick. Actually, I said one of our cats was dying. That's what I said. And she said, "God, what an awful dream." Ed. Two days later, the cat that my wife and I have had since the night we got married in Las Vegas, Abby, fell rapidly, unaccountably, incredibly ill. Abby was dying. Abby had his liver shut down on him. Abby is actually him. Everybody says her; it's he's a him. His liver shut down. Ed. Abby was in the hospital for three weeks.
 
 [02:28:46] Ed Dames:  
 I remember you mentioning this on an earlier show.
@@ -1865,7 +1877,7 @@ Oh, absolutely.
 All right. I'm going to try and ask you about this again. This is a brick wall that I ran into with you some time ago, and I'll probably run right back into it again. But I've got to ask, chemtrails. What are being called chemtrails? These things in our sky that don't seem to be normal contrails. They don't behave like normal contrails, and there are many, many people out there who think that something's going on, and I might even be one of those people. And I've asked you about this before, and my recollection is you said you can't go there. Still true?
 
 [02:38:12] Ed Dames:  
-It's still true. Yeah. True. It's simply because I'm no good to anyone if I'm in a slammer somewhere, and this what is not all obviously not all chemtrails are. Some chemtrails are simply contrails, and we know that,
+It's still true, Art. Yes. Mm-hmm. Still true. It's simply because I'm no good to anyone if I'm in a slammer somewhere, and this what is not all obviously not all chemtrails are. Some chemtrails are simply contrails, and we know that,
 
 [02:38:34] Art Bell:  
 Sure.
@@ -2645,10 +2657,16 @@ So what you do is you just do non-future or past, future or present, and remote 
 We look. We can look at physical, tangible event, physical, tangible things in the past, present, or the future, but we cannot look at it. We cannot. We do not have chain of custody of esoteric things. Such as a soul. We have no way to relate to it. We can't get a hook into it. Our minds can't grasp it, so we can't follow it.
 
 [03:28:43] Art Bell:  
-Well, I'm glad you have no hook into my soul. Wildcard line, you're on the air with Major Ed Dames.
+Well, I'm glad you have no hook into my soul. Wildcard line, you're on the air with Major Ed Dames. Hi.
 
 [03:28:48] Caller 9 (Joe):  
-Hi. Hi, Art. How you doing? All right, Joe from Boston. I wish we could get you on an FM station so you'd be on the full six five hours, but they don't do that here in Boston. They screw around. So I've already spoke to affiliate relations. I'm doing my part.
+Hi, Art. How you doing?
+
+[03:28:50] Art Bell:  
+All right.
+
+[03:28:50] Caller 9 (Joe):  
+Joe from Boston. I wish we could get you on an FM station so you'd be on the full six five hours, but they don't do that here in Boston. They screw around. So I've already spoke to affiliate relations. I'm doing my part.
 
 [03:29:00] Art Bell:  
 All right, my friend. Welcome.

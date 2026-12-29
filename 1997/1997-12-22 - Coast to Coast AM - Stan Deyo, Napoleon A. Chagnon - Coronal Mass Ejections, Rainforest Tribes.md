@@ -419,7 +419,13 @@ Hello.
 I'd like to address the issue of the Guatemalans. First of all, what as Christians make us think? Not us. I'm not Christian myself, but why do we have the feeling that we need to go in and change people because they're not like us? And haven't Christians learned yet that they need to actually practice the humility, the mercifulness of the God they preach?
 
 [00:36:41] Art Bell:  
-But does the quality of mercy include allowing what Christians understand to be mortal sin to continue? That's not an easy question to answer. I'm not all that Christian myself. I'm generally Christian. I generally certainly believe in a creator, but you know I'm kind of like you. I'm out at the edge, and I look at this and I'm not really sure. Part of me says, part of me says they ought to be left alone, and part of me says somehow we ought to help. And I'm not sure. So I'm not. I'm trying to be honest with you. I haven't settled on a complete answer yet.
+But does the quality of mercy include allowing what Christians understand to be mortal sin to continue? That's not an easy question to answer. I'm not all that Christian myself. I'm generally Christian. I generally certainly believe in a creator, but you know I'm kind of like you. I'm out at the edge, and I look at this and I'm not really sure. Part of me says, part of me says they ought to be left alone, and part of me says somehow we ought to help. And I-
+
+[00:37:17] Caller 8 (Carrie):  
+Right.
+
+[00:37:17] Art Bell:  
+I'm not sure. So I'm not. I'm trying to be honest with you. I don't, I don't, haven't settled on a complete answer yet.
 
 [00:37:22] Caller 8 (Carrie):  
 Right. I understand that. I just don't understand how it is helping by us going in and totally destroying everything those people have known. Would we feel the same way about them coming into our life and doing that to us?

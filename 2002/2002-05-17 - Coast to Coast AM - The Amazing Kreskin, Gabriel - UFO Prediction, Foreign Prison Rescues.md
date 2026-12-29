@@ -35,10 +35,16 @@ Did one week of documentary, one hour each week night on UFOs, and they had me a
 And wait a minute, what did you say? What did you tell them? Well, they asked your viewpoint on abduction. What did you say?
 
 [00:06:23] The Amazing Kreskin:  
-Well, on the abduction incident, and I have felt that I've never been convinced of abductions. I know that people are sincere, but I felt that most abductions were working best, if it were a few guys fishing in a swamp that have been drinking heavily. Don't misunderstand me. I know there are some people who are seriously convinced they've been abducted, and just as there's some people who've been seriously convinced that they are multiple personalities, and the pattern, personality pattern, seems to be the same. That the memories seem to be dredged up that they didn't seem to be aware of for a long, long time, which interests me because while we are under the influence, the opinion in the Western world that under some highly specialized techniques such as hypnosis, people can be made to recall repressed memories regarding hypnosis. That's a
+Well, on the abduction incident, and I have felt that I've never been convinced of abductions. I know that people are sincere, but I felt that most abductions were working best, if it were a few guys fishing in a swamp that have been drinking heavily. Don't misunderstand me. I know there are some people who are seriously convinced they've been abducted, and just as there's some people who've been seriously convinced that they are multiple personalities, and the pattern, personality pattern, seems to be the same. That the memories seem to be dredged up that they didn't seem to be aware of for a long, long time, which interests me because while we are under the influence, the opinion in the Western world that under some highly specialized techniques such as hypnosis, people can be made to recall repressed memories regarding hypnosis. That's a bunch of hogwash.
 
 [00:07:15] Art Bell:  
-Well, yeah. Well, the controversy is that such ideas can be injected. Yeah. As well.
+Well, yeah. Well, the controversy is that such ideas can be injected-
+
+[00:07:20] The Amazing Kreskin:  
+Yeah.
+
+[00:07:21] Art Bell:  
+As well.
 
 [00:07:22] The Amazing Kreskin:  
 Yeah. But also the interesting thing is that if you really get to know individuals who've had traumatic experiences, such as servicemen, they really aren't. Don't forget the experiences. You, it's very difficult to forget something you don't want to think about. Try not to think of the word octopus. And when they're traumatic, what is found? And my background's in psychology, and I've known psychologists for the years. Is that they don't talk about it; they just push it away.
@@ -67,11 +73,23 @@ And describe to me how you do that.
 [00:08:51] The Amazing Kreskin:  
 Well, you have to have a mindset. You have to rehearse certain stress reactions to innocuous things as well as things that.
 
-[00:09:02] Art Bell:  
-Do you use biofeedback practices?
+[00:09:01] Art Bell:  
+Do you use, do you use biofeedback-
+
+[00:09:03] The Amazing Kreskin:  
+Yes.
+
+[00:09:03] Art Bell:  
+Practices?
 
 [00:09:04] The Amazing Kreskin:  
-Yes, you can teach. Now I'm not saying everybody, but you know the light. You know the lie detector, as we know, is a machine. It's the interpretation of the lie detector. One of my close friends for years, Tom McFadden, who was a very fine polygraph expert in the New Jersey, unfortunately passed on. Well, he used to tell me most of the confessions they got with the polygraph was before they plugged it in. The machine is ominously scary, and if you believe it works, it tends to have much more effectiveness than if you really, if you kind of have yourself disinterested. Now I'm not saying that this proves or disproves. I believe many people believe they were abducted. I believe they absolutely believe. And I listen. I am no authority on abductions. I just had to place it from my viewpoint. But they came to me in Canada because they were aware of the first two programs and so forth. And they asked me, and I found it interesting. The as you talked about the 42% and so forth. And I came to make a statement, and that was simply this: I felt very, very strongly that the next great sightings of UFOs, and when I say sightings are, I don't mean a group of guys as I said fishing or a few people partying in some corner of a remote forest. But I mean when I say sightings, I mean scores of people, not 10, 15. I mean scores of people.
+Yes.
+
+[00:09:04] Art Bell:  
+Yeah.
+
+[00:09:05] The Amazing Kreskin:  
+You can teach. Now I'm not saying everybody, but you know the light. You know the lie detector, as we know, is a machine. It's the interpretation of the lie detector. One of my close friends for years, Tom McFadden, who was a very fine polygraph expert in the New Jersey, unfortunately passed on. Well, he used to tell me most of the confessions they got with the polygraph was before they plugged it in. The machine is ominously scary, and if you believe it works, it tends to have much more effectiveness than if you really, if you kind of have yourself disinterested. Now I'm not saying that this proves or disproves. I believe many people believe they were abducted. I believe they absolutely believe. And I listen. I am no authority on abductions. I just had to place it from my viewpoint. But they came to me in Canada because they were aware of the first two programs and so forth. And they asked me, and I found it interesting. The as you talked about the 42% and so forth. And I came to make a statement, and that was simply this: I felt very, very strongly that the next great sightings of UFOs, and when I say sightings are, I don't mean a group of guys as I said fishing or a few people partying in some corner of a remote forest. But I mean when I say sightings, I mean scores of people, not 10, 15. I mean scores of people.
 
 [00:10:27] Art Bell:  
 You're talking about something the magnitude of the Phoenix Lights.
@@ -1094,10 +1112,10 @@ No, no, because there's a reason why they're going overseas, doing that sort of 
 Well, even so, let's say that you go after somebody who's in jail for some other reason. I used bank robbery a little while ago. That would work, right? I mean, if they
 
 [01:11:31] Gabriel:  
-Yeah, I don't see why not.
+Yeah, I don't see why not. I mean, you can-
 
-[01:11:33] Art Bell:  
-I mean, you can- all right. If you go into a country and you get this person out of jail and you have to kill in the process of doing that, then perhaps not from your own point of view nor the point of view of those listening, since you know you're a patriotic American, you're not a hitman, right? But to the people who got hit with the bullets that you threw, to those people, you're a hitman.
+[01:11:34] Art Bell:  
+All right. If you go into a country and you get this person out of jail and you have to kill in the process of doing that, then perhaps not from your own point of view nor the point of view of those listening, since you know you're a patriotic American, you're not a hitman, right? But to the people who got hit with the bullets that you threw, to those people, you're a hitman.
 
 [01:11:56] Gabriel:  
 I am an expert in less lethal tactics. I don't kill unless I have to.

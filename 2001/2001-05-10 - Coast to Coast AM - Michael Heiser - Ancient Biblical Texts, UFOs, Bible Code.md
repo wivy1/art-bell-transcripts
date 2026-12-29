@@ -1730,13 +1730,13 @@ You know, the key to what you said is the predication. Elohim with the singular 
 Except that the Moabites were pagan. They had multiple gods.
 
 [02:43:40] Michael Heiser:  
-Right, and this is-
+Right, and this is- and this is discussing one-
 
 [02:43:40] Caller 14:  
-And this is discussing one of-
+And- and so they're-
 
 [02:43:42] Michael Heiser:  
-Their gods in particular.
+One of their gods in particular.
 
 [02:43:44] Caller 14:  
 And but Elohim is singular, so really, no matter how many gods the pagans have, there's still only one God.

@@ -2041,7 +2041,13 @@ Now I'm not certainly not saying that's what occurred. I'm just suggesting it as
 Right.
 
 [02:20:17] Art Bell:  
-But they do sound like they're beginning to narrow down where they think the airplane is. Mm-hmm. I'll be a lot happier when they find it.
+But they do sound like they're beginning to narrow down where they think the airplane is.
+
+[02:20:22] Caller 22 (Susan):  
+Mm-hmm.
+
+[02:20:23] Art Bell:  
+I'll be a lot happier when they find it.
 
 [02:20:24] Caller 22 (Susan):  
 Oh, I know. I just can't believe what's happening. And again, with you know, with NORAD saying that they overestimated a threat of attack, so they're just going to let all of us American

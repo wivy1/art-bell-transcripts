@@ -581,10 +581,10 @@ And that's the thing that I find interesting. And, and-
 But even how, how can you know for sure?
 
 [00:49:19] Caller 5 (Colin):  
-Yeah, this is true, you know. Art, you've intrigued me.
+Yeah, this is true, you know. Art, you've intrigued me, you know.
 
-[00:49:24] Art Bell:  
-I beg your pardon?
+[00:49:22] Art Bell:  
+I rest my case. I beg your pardon?
 
 [00:49:25] Caller 5 (Colin):  
 Yeah, I said Art, you've intrigued me.
@@ -1235,10 +1235,10 @@ Yep.
 I haven't heard your shows on this artificial intelligence, but I just had a few thoughts on it myself. It seems to me that if this were to take place and such a thing were real, it would deduce the larger picture, and that is, its survival ultimately depends on the survival of the planet. And I think it would develop technologies that would work in harmony with the planet, with the natural forces of nature, and I think you know if you look at the way we treat the planet and the way we treat ourselves, you sound so terrified-
 
 [01:19:37] Art Bell:  
-Yeah, but- Yes, okay. Let me give you my line of reasoning. All right, let us assume that an artificial intelligence without emotion and so forth and so on develops, just pure intellect. Okay, let's say that it acquires, as it grows, power over infrastructure, over all kinds of things that are controlled electronically, which includes almost everything today. Suppose this artificial intelligence sees that we are actually in the process of, right, perhaps in the middle of, destroying our own environment through the
+Yeah, but- Yes, okay. Let me give you my line of reasoning. All right, let us assume that an artificial intelligence without emotion and so forth and so on develops, just pure intellect. Okay, let's say that it acquires, as it grows, power over infrastructure, over all kinds of things that are controlled electronically, which includes almost everything today. Suppose this artificial intelligence sees that we are actually in the process of, right, perhaps in the middle of, destroying our own environment.
 
-[01:20:15] Caller 13 (Cyrus):  
-Wrong use of technology.
+[01:20:14] Caller 13 (Cyrus):  
+Through the wrong use of technology.
 
 [01:20:16] Art Bell:  
 Yes, what do you think such a machine would do?
@@ -1463,7 +1463,7 @@ Oh yes, I've had this exact thought, and in fact, Hugo de Garis, myself and othe
 Fine. But whether you take his model or whether you take your model, the end effect is or might be the same.
 
 [01:37:33] Charles Ostman:  
-Well, no, and I agree with this. And in fact, if it becomes implemented on the net, it'll become even more the same. I.e., would we end up being judged as per, say, The Forbin Project by the entity that we give birth to, who determines at some point that the human species is perhaps too stupid or dysfunctional to really deserve to continue being here? I.e., should be controlled or culled or in some way contained.
+Well, no, and I agree with this. And in fact, if it becomes implemented on the net, it'll become even more the same. I.e., would we end up being judged as per, say, The Forbin Project by the entity that we give birth to, who determines at some point that the human species is perhaps too stupid or dysfunctional to really deserve to continue being here? I.e., should it be controlled or culled or in some way contained.
 
 [01:37:54] Art Bell:  
 Let's not even go that far. Let's just say that it looks at the environment and decides that soon it will not be fit for human consumption.
@@ -1736,10 +1736,10 @@ Well, that's not exactly an untenable argument.
 No, it isn't. And so that brings us squarely back to the Forbin project.
 
 [02:01:27] Charles Ostman:  
-Yes, it does. But in the Forbin project, there the methodology control was: we're going to initiate a launch or a detonation of a, you know, strategically placed nuclear device here and there. Now, could that implement here? Well, that
+Yes, it does. But in the Forbin project, there the methodology control was: we're going to initiate a launch or a detonation of a, you know, strategically placed nuclear device here and there. Now, could that implement here?
 
 [02:01:39] Art Bell:  
-Was a means. It was a means to an end.
+Well, that was a means. It was a means to an end.
 
 [02:01:41] Charles Ostman:  
 Well, a means to an end. Yes, it was. It was an enforcement of discipline with the human beings being some of these spoiled little brat children that didn't know what to do. So, Forbin had to step in and kind of discipline them, you know, give them a spanking of sorts. Now, would this near future domain have a similar kind of profile in terms of a behavioral characteristic? Probably wouldn't resort to blowing anything up with nuclear devices, but I think it might, in a sense, use the same kind of disciplinary tactics, but in a much more subtle way. I.e., control of economic situations and sort of maintaining a distribution of resources.
@@ -2255,13 +2255,25 @@ You know who that is?
 It's another sports person of some sort, but I'm sorry offhand, I don't remember the name. So you know, that's I mean, that's some pretty heavy a competition, even if you take the named people.
 
 [02:32:40] Caller 18 (Carl):  
-I don't think they're going to give it to Howard though, because he's a jerk, and Laura, Doctor Laura, she is. Yes, but I've listened to her show. She's on in the morning here after you're off.
+I don't think they're going to give it to Howard though, because he's a jerk, and Laura, Doctor Laura, she is-
+
+[02:32:49] Art Bell:  
+Yes, but-
+
+[02:32:49] Caller 18 (Carl):  
+I've listened to her show. She's on in the morning here after you're off.
 
 [02:32:53] Art Bell:  
-Yes. Uh huh. I don't.
+Yes. Uh huh.
+
+[02:32:54] Caller 18 (Carl):  
+I don't-
+
+[02:32:55] Art Bell:  
+But see, this is-
 
 [02:32:56] Caller 18 (Carl):  
-But see, this is. I hear she has an attitude. You know, she's a man basher.
+I hear she has an attitude. You know, she's a man basher.
 
 [02:33:00] Art Bell:  
 Well, look, but see, this is your perception, and the people voting on this award are the radio station program directors and managers.

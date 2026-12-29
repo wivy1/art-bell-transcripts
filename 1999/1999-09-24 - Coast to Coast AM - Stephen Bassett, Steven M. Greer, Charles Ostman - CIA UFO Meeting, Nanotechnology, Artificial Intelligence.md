@@ -508,10 +508,10 @@ That's kind of where I draw the dividing line myself. I call it synthetic sentie
 We don't have self-aware machines yet, do we?
 
 [01:03:37] Charles Ostman:  
-You would be surprised what I
+You would be surprised what I have seen.
 
 [01:03:39] Art Bell:  
-Surprise me.
+Well, surpri- surprise me.
 
 [01:03:41] Charles Ostman:  
 Okay, I was at the ISI, which is the Information Sciences Institute in Southern California. A lot of their work, by the way, is financed by DARPA and things of this ilk. And there's been very, very strong push to create various types of what I might call sentient engines, really to enhance decision rendering process under duress. Most notably, things like battlefield simulations, where you might have the equivalent of several thousand entities called autonomous agents, and the agents move around in the field. They act as if they were living things, as people.

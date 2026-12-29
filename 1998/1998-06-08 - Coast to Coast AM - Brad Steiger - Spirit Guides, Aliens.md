@@ -1279,7 +1279,19 @@ I see. Thank you very much.
 Thank you.
 
 [01:52:09] Art Bell:  
-Thank you. I interview frequently, Father Malachi Martin. Mhm. You know Malachi or heard of him?
+Thank you. I interview frequently, Father Malachi Martin.
+
+[01:52:13] Brad Steiger:  
+Mhm.
+
+[01:52:13] Art Bell:  
+You know Malachi or
+
+[01:52:14] Brad Steiger:  
+Sure.
+
+[01:52:14] Art Bell:  
+heard of him?
 
 [01:52:15] Brad Steiger:  
 Sure.
@@ -1297,7 +1309,25 @@ Well, I would say, what do you mean, we, Tonto? I'm pretty pessimistic, and I so
 Right.
 
 [01:53:34] Art Bell:  
-Children who are really young, who don't care about their own lives, and sure as hell don't care about yours or mine. Mm-hmm. They don't care about anything. It's like they're soulless little creatures, and we've got an awful lot of that going on right now.
+Children who are really young,
+
+[01:53:36] Brad Steiger:  
+Mm-hmm.
+
+[01:53:36] Art Bell:  
+who don't care about their own lives,
+
+[01:53:38] Brad Steiger:  
+Mm-hmm.
+
+[01:53:38] Art Bell:  
+and sure as hell don't care about yours or mine.
+
+[01:53:40] Brad Steiger:  
+Mm-mm. Mm-mm.
+
+[01:53:41] Art Bell:  
+They don't care about anything. It's like they're soulless little creatures, and we've got an awful lot of that going on right now.
 
 [01:53:48] Brad Steiger:  
 Sherry and I were watching the news the other night when that one of the latest came, the Oregon one, and we said, possession is as good an answer as any, because there is no explanation. I mean, there is no reason. And when these people are interviewed and the families interviewed, there is no reason. Now, again, of course, other people will pull out their hair in dismay at hearing me say such a thing. But in line with Reverend Martin, Malachi Martin, again, there is something afoot. This is a time of testing on schoolhouse Earth, and that's why I told this sincere gentleman who called, "Don't fall for any deception. You know, be very wary, be very cautious. Test the spirits as we are told to do in Scripture."
@@ -1714,7 +1744,13 @@ Okay. I got sick. So many people, again, as I said, the people who filled out th
 Huh.
 
 [02:29:10] Brad Steiger:  
-And this I have encountered from people around the world. Something very interesting is going on.
+And this I have encountered from people around the world.
+
+[02:29:14] Caller 10:  
+Oh, thank you.
+
+[02:29:14] Brad Steiger:  
+Something very interesting is going on.
 
 [02:29:17] Caller 10:  
 Thank you so much. I've wondered about that hand for 40 years.

@@ -1615,10 +1615,10 @@ I think, I think.
 And they're withholding the information so we all freak out and go Mad Max.
 
 [01:26:02] Caller 24 (Denise):  
-Yeah, I think so. I think they actually have, you know, it probably some Cargill, you know, chemical or something like that, and they don't really want to, you know, talk about it or whatever. And that's sort of make DDT
+Yeah, I think so. I think they actually have, you know, it probably some Cargill, you know, chemical or something like that, and they don't really want to, you know, talk about it or whatever. And that's sort of my, my feeling on it.
 
-[01:26:18] Art Bell:  
-Seem like Kool Aid, huh?
+[01:26:16] Art Bell:  
+Something that'll make DT, DDT seem like Kool Aid, huh?
 
 [01:26:20] Caller 24 (Denise):  
 Yeah, and these type of chemicals are fairly easy to test. I used to do testing of drugs for cancer drugs and things like that.

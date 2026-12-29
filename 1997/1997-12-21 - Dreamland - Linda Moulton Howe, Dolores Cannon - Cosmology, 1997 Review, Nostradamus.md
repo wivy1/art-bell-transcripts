@@ -968,7 +968,13 @@ All right, there you are. Well, you mentioned cellular memory. Yeah. I interview
 Yeah.
 
 [01:18:55] Art Bell:  
-She had the immediate cravings of this young man. Uh huh. She had what apparently must have been cellular memory. She actually dreamt the name of her donor, which was never given. She knew all of this. That would indicate there is some sort of cellular transference of memory.
+She had the immediate cravings of this young man.
+
+[01:19:00] Dolores Cannon:  
+Uh-huh.
+
+[01:19:01] Art Bell:  
+She had what apparently must have been cellular memory. She actually dreamt the name of her donor, which was never given. She knew all of this. That would indicate there is some sort of cellular transference of memory.
 
 [01:19:16] Dolores Cannon:  
 Yes, I think it sounds like it. Because you know they say that they can clone another you just from one cell.

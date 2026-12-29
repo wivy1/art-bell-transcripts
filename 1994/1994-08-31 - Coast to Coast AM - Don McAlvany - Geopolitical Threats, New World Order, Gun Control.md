@@ -365,10 +365,10 @@ An arsenal. Or or if you have a thousand rounds of ammunition, and that may to a
 And the ATF, those are the good folks that shot up Waco, Texas. They began it, and the FBI finished it. The ATF would then have the right to come into your home with a warrantless search three times a year in search your home to make sure that you, in fact, are maintaining your arsenal correctly. There's a lot more in the-
 
 [00:47:11] Art Bell:  
-All right, Don. Let me stop you and tell you, I've got a lot of people in the audience who, for whatever reason, have been saying they feel something big is a-coming. Something's pending. Something's going to happen. They don't have much of a sense of what it is, but something's coming. Now, I-
+All right, Don. Let me stop you and tell you, I've got a lot of people in the audience who, for whatever reason, have been saying they feel something big is a-coming. Something's pending. Something's going to happen. They don't have much of a sense of what it is, but something's coming. Now,
 
 [00:47:26] Don McAlvany:  
-Agree with-
+I agree with 'em.
 
 [00:47:27] Art Bell:  
 Put that together with a lot of what I'm hearing underground, Don. I guess you know about the Linda Thompson business, don't you? What she said she was going to do September 19th and all the rest of it.

@@ -92,13 +92,10 @@ I don't know. We've got a long way to go before all the paradigms fundamentally 
 All right, Doctor, I understand to some degree how the military remote viewing worked. In other words, these people, these separate from each other remote viewers, would be given random numbers, which actually were targets that the team was supposed to view independently, and that's how they would get their accuracy rating. Now, when you do your remote viewing with the scientific remote viewing protocols, and you target something like Mars, like Hale-Bopp, do you use multiple remote viewers?
 
 [00:19:10] Courtney Brown:  
-Yes, we do. We have a number of professionals, and we have lots of trainees working up the ranks as well. And what we do when we're interested in something, you know, really that needs to be answered, we send a number of remote viewers to that target. For example, when the information came out
-
-[00:19:31] Courtney Brown:  
-On.
+Yes, we do. We have a number of professionals, and we have lots of trainees working up the ranks as well. And what we do when we're interested in something, you know, really that needs to be answered, we send a number of remote viewers to that target. For example, when the information came out today-
 
 [00:19:32] Art Bell:  
-That's a good cliffhanger. For an example, is where we'll pick it up. It's the bottom of the hour already because of so many announcements that I had to get on. My web page is `www.artbell.com`. You're going to want to go up there and take a look based on what we're about to talk about. We'll be right back.
+Well, hold, hold on. That's a good cliffhanger. For an example, is where we'll pick it up. It's the bottom of the hour already because of so many announcements that I had to get on. My web page is `www.artbell.com`. You're going to want to go up there and take a look based on what we're about to talk about. We'll be right back.
 
 [00:20:09] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -791,10 +788,10 @@ And then he goes on. It is on a journey, a mission of awakening, from the center
 So the photos are used to feed misinformation?
 
 [01:13:47] Courtney Brown:  
-Yes, because they're looking at the photos and saying, "What is this? Is this a device? Is this a weapon? Are we under threat?" They're not understanding the purpose of the object, which is to wake us up to ourselves, to our true selves, so that we can be active participants in the galaxy of life. The whole problem is the government has decided to go the route of secrecy and not educate the people, and now they've got a problem on their hands because of that. Now they've got the problem of trying to deal with a panicky populace that's not been educated for decades, and they have to announce, and the E.T.s can't wait any longer, and they finally have to send some large ship in here to help awaken us. And the other events that I've already announced on our web page, which is just basically describing the remote viewing data that our remote viewers are are getting, are all. If it's rattling to the people, it's not the E.T.s' fault. We have to change our behavior. We have to understand that education, education. I'm a professor. Believe me, Art. I know. Education, knowledge is the antidote for fear. If the government has a problem on their hands right now, it's one of their own making. They need to
+Yes, because they're looking at the photos and saying, "What is this? Is this a device? Is this a weapon? Are we under threat?" They're not understanding the purpose of the object, which is to wake us up to ourselves, to our true selves, so that we can be active participants in the galaxy of life. The whole problem is the government has decided to go the route of secrecy and not educate the people, and now they've got a problem on their hands because of that. Now they've got the problem of trying to deal with a panicky populace that's not been educated for decades, and they have to announce, and the E.T.s can't wait any longer, and they finally have to send some large ship in here to help awaken us. And the other events that I've already announced on our web page, which is just basically describing the remote viewing data that our remote viewers are are getting, are all. If it's rattling to the people, it's not the E.T.s' fault. We have to change our behavior. We have to understand that education, education. I'm a professor. Believe me, Art. I know. Education, knowledge is the antidote for fear. If the government has a problem on their hands right now, it's one of their own making. They've got to stop the secrecy.
 
-[01:14:47] Art Bell:  
-Stop the secrecy. Doctor, I've got a little my own fear right now. I'm sitting here on my own website looking at this photograph.
+[01:14:48] Art Bell:  
+All right, well, I- I'm, I'm- Doctor, I've got a little my own fear right now. I'm sitting here on my own website looking at this photograph.
 
 [01:14:54] Courtney Brown:  
 Yeah,
@@ -905,7 +902,13 @@ I have not spoken to Richard tonight.
 Again, there's no way to place this object with respect to its proximity to Hale-Bopp. But if it is approximate to Hale-Bopp, it would be about four times the size of Earth.
 
 [01:25:47] Chuck Shramek:  
-That's rough, but I would say that's real close. Yeah. All right. It appears on that frame there on my picture, it looks about as big as Saturn does. However, that thing, whatever I photographed tonight, is three times closer than Saturn. Uh huh. So it's smaller than Saturn, larger than the Earth, maybe a third the size of Saturn, four times the size of Earth. I have to get down and actually do some pixel computations to figure out the exact size.
+That's rough, but I would say that's real close. Yeah. All right. It appears on that frame there on my picture, it looks about as big as Saturn does. However, that thing, whatever I photographed tonight, is three times closer than Saturn.
+
+[01:26:06] Art Bell:  
+Uh huh.
+
+[01:26:07] Chuck Shramek:  
+So it's smaller than Saturn, larger than the Earth, maybe a third the size of Saturn, four times the size of Earth. I have to get down and actually do some pixel computations to figure out the exact size.
 
 [01:26:19] Art Bell:  
 Yeah,
@@ -1571,10 +1574,10 @@ And I don't know what it's going to. Well,
 I had to ask.
 
 [02:31:06] Courtney Brown:  
-Yeah, it's a great question. I personally am interested in the answer myself. Is it time for me to get into the third viewer? Because they well, no, we'll
+Yeah, it's a great question. I personally am interested in the answer myself. Is it time for me to get into the third viewer? Because they have-
 
 [02:31:14] Art Bell:  
-Do that after the top of the hour break. You have given us so much information this morning. You study social phenomena. You look at politics. That's part of what you do.
+Well, no, we'll do that after the top of the hour break. You have given us so much information this morning. You study social phenomena. You look at politics. That's part of what you do.
 
 [02:31:26] Courtney Brown:  
 That's my specialty.

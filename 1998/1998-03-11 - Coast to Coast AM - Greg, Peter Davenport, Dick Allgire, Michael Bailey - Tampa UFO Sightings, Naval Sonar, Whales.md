@@ -1223,7 +1223,13 @@ And this vessel is actually skimming up and down the coast, about two miles offs
 It could easily be conducting many other types of activities there at night and even other times. We even heard over the past year, for example, of people diving off Kona, of people that go night diving and they see these beautiful manta rays that that soar through the water at these night dives, hearing underwater sounds. The Navy denies it's them, yet we really don't know who else it could possibly be.
 
 [01:52:53] Caller 4:  
-I'm looking at the ship right now, Art. I'm looking at the ship right now. I'm looking at her lights right now. Right there, it's definitely a. Right off of the Kona International Airport, about maybe two three miles offshore.
+I'm looking at the ship right now, Art. I'm looking at the ship right now. I'm looking at her lights right now.
+
+[01:52:59] Michael Bailey:  
+It's right there. It's definitely a thing that we should all be concerned about.
+
+[01:53:00] Caller 4:  
+Right off- right off of the- right off the- off of the Kona International Airport, about maybe two three miles offshore.
 
 [01:53:07] Art Bell:  
 Wow.

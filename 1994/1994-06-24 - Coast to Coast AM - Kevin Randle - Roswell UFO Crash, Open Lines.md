@@ -3418,10 +3418,10 @@ It's in trouble.
 Hopefully.
 
 [03:19:01] Art Bell:  
-Yeah, hopefully it's in trouble. The president is a
+Yeah, hopefully it's in trouble. The president's-
 
 [03:19:04] Caller 45:  
-Police state empowerment bill, and it will empowerment a police state quite a bit if it ever gets through. And I hope it won't. It looks like...
+What it is is a police state empowerment bill, and it will empowerment a police state quite a bit if it ever gets through. And I hope it won't. It looks like...
 
 [03:19:18] Art Bell:  
 Well, if it dies, it's not going to die because it's a police state bill. It's going to die because there are things in it that the Republicans will not swallow and will not allow, and it will be talked to death.

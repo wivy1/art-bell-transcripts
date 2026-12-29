@@ -1157,7 +1157,13 @@ All right. Look, the moon is a pretty inhospitable place. It doesn't have air.
 Right.
 
 [01:35:47] Art Bell:  
-It may have water, but that's going to have to be mined, like your helium-3. Mm-hmm. So how do we establish a colony on the moon? Is it realistic to even try?
+It may have water, but that's going to have to be mined, like your helium-3.
+
+[01:35:51] Charles Proser:  
+Mm-hmm.
+
+[01:35:52] Art Bell:  
+So how do we establish a colony on the moon? Is it realistic to even try?
 
 [01:36:00] Charles Proser:  
 Well, NASA has announced that we're going back there for an extended stay. If you look at the moon, to get into this idea of inhospitable moon, if you look at the moon and you see the dark areas,

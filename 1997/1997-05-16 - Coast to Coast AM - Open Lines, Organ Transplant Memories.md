@@ -193,7 +193,7 @@ Well, I was wondering all this business with these photographs from these astron
 Yes.
 
 [00:24:46] Caller 3 (Dennis):  
-If that woman there, if you could ever get a hold of her in one way and ask, they've been heading that that space station after for how many years now? And I was just wondering if
+If that woman there, if you could ever get a hold of her in one way and ask, they've been heading that that space station up there for how many years now? And I was just wondering if
 
 [00:24:57] Art Bell:  
 There is no way, sir. I repeat, no. I know exactly where you're going, and I would love to go there, and I appreciate the call. But that man is saying, invite a current astronaut on the program to try and tell what he or she has seen. And you're particularly correct when you would pick on somebody who's been up there for say a half year. That's a lot of window gazing, half year, isn't it? So very likely she would have seen something, but the odds of her being able to talk about it, are slim and none. In other words, she remains on active duty in the astronaut corps, and there is no way in hell that even if she did see anything, she's going to talk about it. Not until retirement, don't you know? First-time caller line, you're on the air.
@@ -385,10 +385,10 @@ Okay. Well, I think he's a super guest. I really
 Malachi will say every time that any time I ask him to come on, he will come on. It's as simple as that.
 
 [00:34:08] Caller 6 (Wes):  
-Yeah, I, I, he's just. He's a
+Yeah, I, I, he's just-
 
-[00:34:10] Art Bell:  
-One of a kind, sir.
+[00:34:09] Art Bell:  
+He's a one of a kind, sir.
 
 [00:34:11] Caller 6 (Wes):  
 Certainly, certainly a one of a kind. But I don't know if you've ever read any of his books. I've read several of them, and there's several things that he kind of talks about, and there's a kind of a side to him and what he presents in his material that I've never heard on your show, and I've only heard him, I think, maybe twice. I-
@@ -576,13 +576,13 @@ Hello.
 Hello there. Where are you?
 
 [00:52:26] Caller 8:  
-Birmingham, Alabama.
+Birming- Excuse me. Birmingham, Alabama.
 
 [00:52:29] Art Bell:  
 All right. You've got to get into that phone. Make a little noise at us here.
 
 [00:52:31] Caller 8:  
-Okay, can you hear me? Okay, now.
+Okay, can you hear me okay now?
 
 [00:52:33] Art Bell:  
 Yes, I can.
@@ -2349,10 +2349,10 @@ What?
 Was going to have their five year and a half year old daughter.
 
 [02:19:45] Art Bell:  
-They have a five-and-a-half-year-old daughter, and what these
+They have a five-and-a-half-year-old daughter, and what?
 
 [02:19:48] Caller 28:  
-People were going to at the hearings of the partial birth abortion.
+These people were gonna at the hearings of the partial birth abortion.
 
 [02:19:52] Art Bell:  
 And the five-and-a-half-year-old was going to testify to say what?

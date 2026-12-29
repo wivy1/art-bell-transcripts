@@ -234,10 +234,10 @@ No, no, not mine.
 I mean, it looked like a big electromagnet, but it had. Was not attached to anything, and it was.
 
 [00:36:02] Art Bell:  
-What do you mean? It looked like a big, like a
+What do you mean? It looked like a big- What?
 
 [00:36:04] Caller 3:  
-Big piece of iron
+Like a big piece of iron
 
 [00:36:06] Art Bell:  
 With wrappings around it to be an electromagnet.
@@ -785,10 +785,10 @@ Oh yeah.
 There are a lot of things in your life that you're fighting there, sir. Some inner conflicts here.
 
 [01:19:51] Art Bell:  
-Who? What? Who me? What?
+Who? What? Who me? Moi?
 
 [01:19:53] Katia Romanoff:  
-Relax and open up.
+You need to relax and open up.
 
 [01:19:55] Art Bell:  
 Well, I'm not a relaxed person. I am a Type A personality all the way.
@@ -992,7 +992,13 @@ Now, now that's interesting. But I'd be a lot more interested if two people saw 
 Actually, yes, but someone else might see a red chair. But there was always one significant thing that would make them all believe that they all were there and saw each other in some form, because you know how dreams speak to us in weird symbols and images.
 
 [01:34:12] Art Bell:  
-Do you believe that? Well, do you believe that actual out-of-body experiences are possible?
+Do you believe that-
+
+[01:34:13] Lauri Quinn Loewenberg:  
+Not quite literal.
+
+[01:34:14] Art Bell:  
+Well, do you believe that actual out-of-body experiences are possible?
 
 [01:34:20] Lauri Quinn Loewenberg:  
 Well, Cox is pretty good at answering that kind of question.

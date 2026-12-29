@@ -980,7 +980,7 @@ Well, all I know is that bang scared the hell out of me. Yeah, yeah. All right, 
 No, to me, Jesus speaks of a God of love, and that's the God that I feel obeisance to.
 
 [01:56:08] Art Bell:  
-Yeah, there we are.
+Yeah, there you are.
 
 [01:56:09] Brad Steiger:  
 The attitude of the pastor, again, as I said, I don't know why it's always so confusing for people to comprehend this, and my own family, you know, we have many born again Christians. We have harmony because we respect each other as individuals and recognize that we can differ on certain points. If there was unanimity, I mean, how many sects of the Christian Church are there in the United States? I mean, there are hundreds. Sure. If there was one Christian faith, you know, but there isn't, which indicates that even in the most devout, traditionally religious people, there are different points of view. So I think if we can practice love and respect for one another, and like I say, see the face of God in everyone, then these the one caller who said, well, that was cowardly in our family, not to discuss. It's or to argue. We discuss, but it's pointless to try to convince a rock that it's a raindrop. That's right. Now, if that drop of rain can form ice or can evaporate, is willing to explore other forms. But when someone is totally rock set, it is a waste of time to argue. You can only say that is your truth. I respect your truth. I'm happy for you that you feel fulfilled in your truth. But it may not be totally my truth. The pastor who said he agrees, maybe one thing, not in another. Wonderful.

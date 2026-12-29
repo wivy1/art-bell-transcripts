@@ -140,7 +140,19 @@ Is indeed exactly what we have on this new video from England.
 This is what the lady photographed.
 
 [00:17:06] Robert Kiviat:  
-Right. So here's the X file, if you will. If you're writing a drama, which I like to stay in the reality end. Sure. Let's stick with the basics. A good story, usually a true one, is as good as any fiction, if not better. So here's the line. The line is: Can you imagine a UFO shot by NASA and recorded on videotape by many people here down on Earth that appears to show UFOs going behind this 90 mile away tether? That means these UFOs are like 3 miles wide. Right. The same thing or very similar was recorded over England in October. So why would that be? Now, if a camera is the same as NASA uses, then maybe we could say it's the same shape caused by the camera trying to make sense of light. But I don't see it. So right now, if you remove that, you're dealing with a great mystery, and we are now talking to the right people really to get NASA to go public about this and say, okay, well, why don't we consider discussing for the first time the chance that our own cameras have captured UFOs in space? They tend to always pooh-pooh the stuff as if it's debris, ice that was released by the exhaust of the shuttle, or anything.
+Right.
+
+[00:17:06] Art Bell:  
+She photographed a giant craft.
+
+[00:17:07] Robert Kiviat:  
+So, so here's the X file, if you will. If you're writing a drama, which I like to stay in the reality end, so-
+
+[00:17:12] Art Bell:  
+Sure.
+
+[00:17:12] Robert Kiviat:  
+Let's stick with the basics. A good story, usually a true one, is as good as any fiction, if not better. So here's the line. The line is: Can you imagine a UFO shot by NASA and recorded on videotape by many people here down on Earth that appears to show UFOs going behind this 90 mile away tether? That means these UFOs are like 3 miles wide. Right. The same thing or very similar was recorded over England in October. So why would that be? Now, if a camera is the same as NASA uses, then maybe we could say it's the same shape caused by the camera trying to make sense of light. But I don't see it. So right now, if you remove that, you're dealing with a great mystery, and we are now talking to the right people really to get NASA to go public about this and say, okay, well, why don't we consider discussing for the first time the chance that our own cameras have captured UFOs in space? They tend to always pooh-pooh the stuff as if it's debris, ice that was released by the exhaust of the shuttle, or anything.
 
 [00:18:16] Art Bell:  
 Anything, anything but, usually.
@@ -713,10 +725,10 @@ The producers, the camera people, and all the rest of it-they've got two locatio
 They were nonplussed to say the least, because people really don't know how powerful this tool is until they actually see it. And I want- I would not do that television show unless I was promised that the viewing audience would see how much work it is to remote view. I did not want the viewing on the television viewing audience to be left with the idea that this was a layback, relax, close your eyes, and tell me what you see soundbite thing.
 
 [01:01:21] Art Bell:  
-It's not that. It's
+No, it's not that.
 
 [01:01:22] Ed Dames:  
-A lot of work.
+It's a lot of work.
 
 [01:01:23] Art Bell:  
 It's a lot of work, and when you have seen it demonstrated, as I'm sure many of you have, you understand that remote viewing absolutely real. I mean, it's real. That's all there is to it. Ed, it comes from collecting information from the collective consciousness. What is the collective consciousness? Is there what's your best definition?
@@ -1192,7 +1204,7 @@ Yeah, I understand. Ed, I'm curious. I sent emails your way last time we had a p
 I got about 200, 300, something like that.
 
 [01:51:38] Art Bell:  
-There they are from one night of show, two or three hundred emails. So it's a really really common. I got thousands of emails, Ed. It's an incredibly common phenomenon now.
+Yeah, there, there you are from one night of show, two or three hundred emails. So it's a really really common. I got thousands of emails, Ed. It's an incredibly common phenomenon now.
 
 [01:51:49] Ed Dames:  
 But this means for the people who have really seen the shadow form on the wall that there really is a ghost. What we call a ghost present. I don't mean poltergeist. I mean a ghost, and the ghost is interfering with light. There has to be backlighting. In other words, you're not going to see a shadow form if there's no light.
@@ -1453,7 +1465,13 @@ Okay,
 But the sun. Now we're in a solar max, and there is a very, very great linkage, a flux between the sun and Earth's weather. So you have these short-term changes that are really not understood. Lots of energy being pumped into the Earth's atmosphere. In addition to global warming, but in the long term, we've got a very serious situation, and you have really written about it in The Coming Global Superstorm. This, these long-term changes are a result of Earth's diminishing ozone layer. As I've mentioned before, not only is there an increasingly larger seasonal ozone hole, that's resulting in lots of weather surprises. But what science doesn't understand, and actually what some meteorologists do know, and they are not saying to the public, is that not only is there an ozone hole, but there is a metastasis of the ozone layer around the rest of the globe.
 
 [02:12:09] Art Bell:  
-That's absolutely correct. No, it's correct, and I think that we've seen. I'm trying to remember how many percent change over North America, which equates to the rest of the world pretty much. But it was several percent, and with each percent, I'm recalling that skin cancers go up by some percent, and it's getting, it's really getting pretty bad, pretty fast. And you're right; they're not. They don't talk about that. They talk about the hole like it's somewhere else. Don't worry about it. Wrong.
+That's absolutely correct.
+
+[02:12:09] Ed Dames:  
+That nobody's telling you about.
+
+[02:12:10] Art Bell:  
+No, it's correct, and I think that we've seen. I'm trying to remember how many percent change over North America, which equates to the rest of the world pretty much. But it was several percent, and with each percent, I'm recalling that skin cancers go up by some percent, and it's getting, it's really getting pretty bad, pretty fast. And you're right; they're not. They don't talk about that. They talk about the hole like it's somewhere else. Don't worry about it. Wrong.
 
 [02:12:38] Ed Dames:  
 Oh, I would put antenna up and watch for the following, and in if for real perceptive people, you might suspect that if science, as the National Oceanographic and Atmospheric Administration, in conjunction with NASA and the Department of Defense, is aware that there is a very big problem out there, if that problem becomes one of national security,
@@ -1537,7 +1555,13 @@ Right.
 And so it's a very good thing. I encourage people to go to it and meet some of the principals involved in the remote viewing community.
 
 [02:16:29] Art Bell:  
-All right. Weather. Yeah, the weather. Where is there any way to tell, Ed, where the least affected areas will be in the fairly near term? I mean, people always want practical information if they can get it. So, where would be a better place to be than not?
+All right. The weather.
+
+[02:16:30] Ed Dames:  
+But harking back to the weather.
+
+[02:16:31] Art Bell:  
+Yeah, the weather. Where is there any way to tell, Ed, where the least affected areas will be in the fairly near term? I mean, people always want practical information if they can get it. So, where would be a better place to be than not?
 
 [02:16:47] Ed Dames:  
 The better places appear to be in the southern hemisphere,
@@ -1609,13 +1633,19 @@ But North America's got an X for a target written right all over it.
 North America does, and the things you'll see first are the UK, the waters, and as I mentioned before, the fresh water in UK will completely die. There'll be dead water in the UK. The water will be totally because of both pollution and the results of depleted ozone over British Isles. You're going to see dead water in the UK, it's sterile water, and right there, that'll be the zone that gets hit the hardest the first.
 
 [02:21:52] Art Bell:  
-And what's your best guess about when we'll start to see these serious events? I mean, there's one way of looking at it, and that is that already there are very serious events going on in the UK, mad cow disease and other things striking them in the UK that just seem.
+And what's your best guess about when we'll start to see these serious events? I mean, there's one way of looking at it, and that is that already there are very serious events going on in the UK, mad cow disease and other things striking them in the UK that just seem-
 
 [02:22:12] Ed Dames:  
-Okay, the key indicator is there.
+Okay.
+
+[02:22:13] Art Bell:  
+Odd.
+
+[02:22:13] Ed Dames:  
+The key, the key indicator to watch for-
 
 [02:22:15] Art Bell:  
-Is there a relationship?
+Is, is there, is there a relationship?
 
 [02:22:20] Ed Dames:  
 I'm not sure if there's a relationship between the current diseases, the bovine spongiform encephalopathy and other things. But I will tell you what the touchstone here is the canary in the mine, almost a good analogy is the canary in the mine. When there's a gas leak, the canary keels over, and you run the heck out.

@@ -1828,10 +1828,10 @@ Right. The 9/11 families are not at all satisfied with the whitewash that came o
 But isn't it possible he was?
 
 [02:23:54] Joel Skousen:  
-No, not possible.
+No, not possible at all.
 
 [02:23:56] Art Bell:  
-Not possible.
+It's not possible.
 
 [02:23:57] Joel Skousen:  
 It just flies in the face of all of the evidence, especially the ones that have come across, you know, in the past 20 years. But in any case, what I'm saying is that if government can whitewash one investigation, they can whitewash two or three. So we need a real independent investigation, in my opinion.

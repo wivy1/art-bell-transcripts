@@ -1747,7 +1747,7 @@ And I heard Philip talk about the suitcase situation, then plutonium and etc.
 Yep.
 
 [01:38:26] Caller 7:  
-Well, I read a lot of fiction, and one writer seems to think that perhaps maybe an alien could go into the future and stop those nuclear suitcases from going off, and then return to the past, etc., etc. That's what you have involved in the Area 51 with those artificial aliens.
+Well, I read a lot of fiction, and one writer seems to think that perhaps maybe an alien could go into the future and stop those nuclear suitcases from going off, and then return to the past, etc., etc. That's what you have involved in the Area 51 with those artificial aliens going back and forth.
 
 [01:38:51] Art Bell:  
 Well, you know, while that's an intriguing theory, I don't think I'd depend on it if I were anywhere near the suitcase. How about you?

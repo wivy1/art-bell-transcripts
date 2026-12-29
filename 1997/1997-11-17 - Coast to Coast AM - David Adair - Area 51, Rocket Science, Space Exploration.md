@@ -536,7 +536,7 @@ Sure. A standard operation. Everybody knows that.
 I didn't know that.
 
 [00:35:40] David Adair:  
-Well, yeah. That's well. That's the way it is. All the astronauts know that. If you lose control of your craft and it starts arcing back into the landmass, you won't even make it over the beach. They'll detonate you out over the water. What? You'll be gone. That's part of the accepted job. I tell you what makes you respect astronauts a lot more, doesn't it? They know this, and they accept it as part of the job risk. And it's the thing
+Well, yeah. That's well. That's the way it is. All the astronauts know that. If you lose control of your craft and it starts arcing back into the landmass, you won't even make it over the beach. They'll detonate you out over the water. What? You'll be gone. That's part of the accepted job. I tell you what makes you respect astronauts a lot more, doesn't it? They know this, and they accept it as part of the job risk. And it's the thing that nobody-
 
 [00:36:11] Art Bell:  
 That's incredible.
@@ -1694,7 +1694,13 @@ Like two big round spheres.
 I can imagine.
 
 [01:47:39] David Adair:  
-With all this tremendous piping, pipe ducting all through it. What that was, mine was similar in nature, but boy, this thing was so radically different. Those I would assume were more like twin particle accelerators, which they would accelerate the mass and then they would. The thing had a figure eight pattern to it, so it looked like they were converging the power into a figure eight pattern, which would make a lot of sense. It would give you an infinity loop, and then now that infinity loop would allow you to create the electromagnetic fields you need, and be a great way to sustain it. Which, quite frankly, that was a great day for me because I was like showing you a test, the answers to the test, and I went, "Cool, this will work." So then I asked, I had to ask him. I said, "I thought, hey guys, if we have this engine, you know, we're about to launch Apollo 14. It's 1971, and I said, 'Why are we using liquid fuel engines when you guys got this thing? You know,' and they go, 'Well, it's still pretty much experimental, son, and you can tell by the damage it's had. We're having some problems with it, and we- that's true. And we brought you in here. We'd like to have your opinion on it. And I went, well, where's the guys that built the thing? Well, they're not here right now. They're on vacation.
+With all this tremendous piping, pipe ducting all through it. What that was, mine was similar in nature, but boy, this thing was so radically different. Those I would assume were more like twin particle accelerators, which they would accelerate the mass and then they would. The thing had a figure eight pattern to it, so it looked like they were converging the power into a figure eight pattern, which would make a lot of sense. It would give you an infinity loop, and then now that infinity loop would allow you to create the electromagnetic fields you need, and be a great way to sustain it. Which, quite frankly, that was a great day for me because I was like showing you a test, the answers to the test, and I went, "Cool, this will work." So then I asked, I had to ask him. I said, "I thought, hey guys, if we have this engine, you know, we're about to launch Apollo 14. It's 1971, and I said, 'Why are we using liquid fuel engines when you guys got this thing? You know,' and they go, 'Well, it's still pretty much experimental, son, and you can tell by the damage it's had. We're having some problems with it, and we-
+
+[01:48:52] Art Bell:  
+Uh-huh.
+
+[01:48:53] David Adair:  
+That's the reason we brought you in here. We'd like to have your opinion on it. And I went, well, where's the guys that built the thing? Well, they're not here right now. They're on vacation.
 
 [01:49:00] Art Bell:  
 Yeah, right.
@@ -2231,7 +2237,19 @@ Yeah. I wanted to say hello, David.
 Hey.
 
 [02:22:54] Caller 6:  
-And I wanted to say that I am an experiencer, and I have had contact with extraterrestrials. I can't get into that right now. But David, I'm an artist, and I have a visual conception of the description you gave of this engine. Yeah, this engine. And I was wondering exactly. I'm trying to form a mental picture here. Where exactly were the gills set up on the sides? Were they on the tentacles or on the bulbs on the ends? And where exactly did you see the fiber optic brainstem, so to speak?
+And I wanted to say that I am an experiencer, and I have had contact with extraterrestrials. I can't get into that right now. But David, I'm an artist, and I have a visual conception of the description you gave of this-
+
+[02:23:13] Art Bell:  
+Engine?
+
+[02:23:13] Caller 6:  
+Yeah, this engine.
+
+[02:23:14] Art Bell:  
+Propulsion system.
+
+[02:23:14] Caller 6:  
+And I was wondering exactly. I'm trying to form a mental picture here. Where exactly were the gills set up on the sides? Were they on the tentacles or on the bulbs on the ends? And where exactly did you see the fiber optic brainstem, so to speak?
 
 [02:23:33] Art Bell:  
 All right. All right.

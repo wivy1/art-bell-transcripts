@@ -539,7 +539,13 @@ When they hit you.
 Yeah, they're not. And some people, doctor, would say, well, that's why we're having these really horrible hurricanes because it is warmer and so the air conditioner is cranked up harder. But of course you would say nonsense.
 
 [00:50:52] Roy Spencer:  
-Well, I would say okay. So mankind has made it warmer in the Atlantic, but not in the Pacific, because you know they're below normal for typhoons. Again, we know that there's been these cycles, these natural cycles in the net in the general circulation of the atmosphere that changes not just the temperature, but the wind shear conditions. It takes more than warm sea surface temperatures to build a hurricane. Otherwise, they'd have hurricanes in the Arabian Sea, in the Mediterranean Sea, and in other areas where there aren't ever any hurricanes because the wind shear conditions aren't right. So it just was, you know, this last year everything came together perfect, if you want to put it that way, for a lot of hurricanes.
+Well, I would say okay. So mankind has made it warmer in the Atlantic, but not in the Pacific, because you know they're below normal for typhoons. Again, we know that there's been these cycles, these natural cycles in the net in the general circulation of the atmosphere that changes not just the temperature, but the wind shear conditions. It takes more than warm sea surface temperatures to build a hurricane. Otherwise, they'd have hurricanes in the Arabian Sea, in the Mediterranean Sea, and in other areas where there aren't ever any hurricanes because the wind shear conditions aren't right. So it just was, you know, this last year everything came together perfect, if you want to put it that way,
+
+[00:51:34] Art Bell:  
+This-
+
+[00:51:34] Roy Spencer:  
+for a lot of hurricanes.
 
 [00:51:36] Art Bell:  
 Yeah, this story from the Boston Globe ends this way. It says you can argue with Hansen if you want, but you better bring along pretty a pretty big data set with you. He's been right so far. Now, is that fair to say?
@@ -734,7 +740,13 @@ You think he'll? Do you think he will now even even further increase the striden
 He's had a pretty strident tone lately. Oh yeah. Hard for me to imagine it getting more severe than it is now, but who knows? You know, he's on a mission. He's trying to save the world. I understand what he's trying to do.
 
 [01:06:49] Art Bell:  
-Well, there has to be some percentage of chance that he is right, and if he is right.
+Well, there has to be some percentage of chance that he is right, and if he-
+
+[01:06:53] Roy Spencer:  
+That's true. There is.
+
+[01:06:54] Art Bell:  
+And if he is right-
 
 [01:06:55] Roy Spencer:  
 I have no idea what that percentage is, though.
@@ -1495,7 +1507,7 @@ And my comment is thus: Why are we even arguing about it? If there's even a 5 to
 I agree with you. It's a hell of an end game,
 
 [01:53:36] Caller 12:  
-And there's it's really time for us to start finding ways to protect ourselves. And it's really sad when you consider that most of the research institutions and a lot of the scientists they're having to skew the results in the favor of those who actually pay their bills, the corporations, and so they're having to put out false data. There's a lot of propaganda going back and forth about this, and I really think it's time for the communities to step up and really decide to take the initiative. Take things back.
+And there's it's really time for us to start finding ways to protect ourselves. And it's really sad when you consider that most of the research institutions and a lot of the scientists they're having to skew the results in the favor of those who actually pay their bills, the corporations, and so they're having to put out false data. There's a lot of propaganda going back and forth about this, and I really think it's time for the communities to step up and really decide to take the initiative. Take things back in their own hands.
 
 [01:54:01] Art Bell:  
 And sir, for the same reason, they will not speak out. They can't speak out. There are certain guidelines, and they just can't speak out. I mean, look. You know, you've got to think of this as men with well-established careers and families and children, probably in college, and expenses. And hey, look, I understand. Don't you?
@@ -1765,10 +1777,10 @@ Yes, sir.
 Yeah, you had a gentleman earlier in the program referred to the year 2012, April.
 
 [02:06:26] Art Bell:  
-Yeah. I
+Yeah.
 
 [02:06:27] Caller 16:  
-Hope he is.
+And Hopi Indians.
 
 [02:06:28] Art Bell:  
 Yeah.
@@ -1810,7 +1822,7 @@ It's an honor to be on the show.
 Glad to have you.
 
 [02:07:31] Caller 17:  
-I wanted to ask you about something you mentioned probably two or three weeks ago. I don't remember what show it was on, but you had mentioned a study done a few years ago where people, I think, were under hypnosis, given quarters to hold in their hands, and they were given the suggestion that the quarters were red hot, and they actually received burn marks.
+I wanted to ask you about something you mentioned probably two or three weeks ago. I don't remember what show it was on, but you had mentioned a study done a few years ago where people, I think, were under hypnosis, given quarters to hold in their hands, and they were given the suggestion that the quarters were red hot, and they actually received burn marks from them.
 
 [02:07:53] Art Bell:  
 Oh, that's right. Yes. Oh, yes.

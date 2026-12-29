@@ -150,7 +150,13 @@ They are. In fact, you know, it'd almost be interesting to do a show just of voi
 Although I thought the ones we got on tape were pretty dang clear for that time period.
 
 [00:19:33] Art Bell:  
-Well, they were, but they were a little hissy. You know, it added noise, obviously. Yeah, and with the digital age, yeah, it's cleared them up. All right, you two, hold tight. So, what you're going to hear tonight is scary stuff. There's no question about it. It'll put a little bit of a chill down your spine, and maybe as the evening goes on, you'll be able to for yourself answer the question that we've posed tonight, and that is what it is that we're hearing in these recordings. That's the big question, isn't it? We'll be right back from Manila in the Philippines, other side of the world from the majority of you. Good - Well, evening, morning, afternoon, whatever it is, wherever you are. Sitting in my lap is Miss Asia Bell, who wants to wish everybody happy Halloween.
+Well, they were, but they were a little hissy. You know, it added noise, obviously.
+
+[00:20:09] Barbara McBeath:  
+Yeah, but they were still pretty clear.
+
+[00:20:10] Art Bell:  
+And with the digital age, yeah, it's cleared them up. All right, you two, hold tight. So, what you're going to hear tonight is scary stuff. There's no question about it. It'll put a little bit of a chill down your spine, and maybe as the evening goes on, you'll be able to for yourself answer the question that we've posed tonight, and that is what it is that we're hearing in these recordings. That's the big question, isn't it? We'll be right back from Manila in the Philippines, other side of the world from the majority of you. Good - Well, evening, morning, afternoon, whatever it is, wherever you are. Sitting in my lap is Miss Asia Bell, who wants to wish everybody happy Halloween.
 
 [00:20:24] Asia Bell:  
 Happy Halloween!

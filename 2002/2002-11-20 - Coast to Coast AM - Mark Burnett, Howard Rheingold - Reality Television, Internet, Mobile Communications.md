@@ -1584,7 +1584,13 @@ You know, and you don't need to have a highway patrol car with a radar gun to de
 Oh yes.
 
 [02:20:05] Howard Rheingold:  
-All they need to do is do a simple computation of well, you were at one place two hours ago, and you were you're 100 miles away an hour later. How the hell did you do that? A little bit too fast. We're automatically going to find you and deduct the money from your account.
+All they need to do is do a simple computation of well, you were at one place two hours ago, and you were you're 100 miles away an hour later.
+
+[02:20:18] Art Bell:  
+How the hell did you do that?
+
+[02:20:18] Howard Rheingold:  
+You're traveling a little bit too fast. We're automatically going to fine you and deduct the money from your account.
 
 [02:20:26] Art Bell:  
 Caller? Do you, caller? Do you think they know how fast you're going?

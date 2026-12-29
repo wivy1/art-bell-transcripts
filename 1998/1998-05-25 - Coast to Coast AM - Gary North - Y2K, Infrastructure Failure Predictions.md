@@ -911,7 +911,7 @@ Well, you're in Des Moines, which is actually among cities, probably a pretty go
 A mobile home and a well.
 
 [01:25:29] Gary North:  
-Yeah, it sound like a lot of money, and compared to what most people have in their 401(k)s, it isn't a lot of money. But people won't do it.
+Yeah, it doesn't sound like a lot of money, and compared to what most people have in their 401(k)s, it isn't a lot of money. But people won't do it.
 
 [01:25:37] Art Bell:  
 Well, that's what I've got-a mobile home and a well.
@@ -1184,7 +1184,7 @@ Uh huh. Yeah, I'm in a. Well, I'm in a small city, but
 San Diego's pretty good size.
 
 [01:37:06] Caller 5:  
-Yeah, I'm in a small city in San Diego, and I don't know what to do. I talk to my family that does have money. They do have jobs. My aunt works for a big company that makes a lot of money in computers, and you know, I talk to her about, oh, don't worry about blah blah blah. She's bragging about money she's making out. It's going to be gone. Then what are they going to do? What am I going to do? Because nobody that does have money right now that could set up something ahead of time. Don't listen to me, you know.
+Yeah, I'm in a small city in San Diego, and I don't know what to do. I talk to my family that does have money. They do have jobs. My aunt works for a big company that makes a lot of money in computers, and you know, you talk to her about, oh, don't worry about blah blah blah. She's bragging about money she's making out. It's going to be gone. Then what are they going to do? What am I going to do? Because nobody that does have money right now that could set up something ahead of time. Don't listen to me, you know.
 
 [01:37:34] Gary North:  
 I-

@@ -470,7 +470,7 @@ Yes, you know the old definition of snafu. I don't think we can say it on the ra
 Well, how about FUBAR?
 
 [00:30:49] Richard C. Hoagland:  
-It could be a FUBAR too. Anyway, many a slip twixt the cup and the directive to put them on the web. And Mr. Weiler, of course, not wanting egg on his face, and the agency not wanting their reputation to rest on a lie. Obviously, when he came back, went in a meeting, and what they've decided to do apparently is something significant to be announced tomorrow, to be held next week.
+It could be a FUBAR too. Anyway, many a slip twixt the cup and the directive to put them on the web. And Mr. Weiler, of course, not wanting egg on his face, and the agency not wanting their reputation to rest on a lie. Obviously, when he came back, went in a meeting, and what they've decided to do apparently is something significant to be announced tomorrow, to be held next week, probably Wednesday.
 
 [00:31:16] Art Bell:  
 Well, here's a line of thinking for you, Richard. Why would they have a news conference to do what they've already done? Meaning, in other words, yeah, we have the cat box pictures.

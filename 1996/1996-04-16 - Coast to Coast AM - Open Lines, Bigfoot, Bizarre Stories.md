@@ -525,10 +525,10 @@ Well, I don't have that information.
 They came out on CNN about an hour ago.
 
 [00:39:21] Art Bell:  
-Okay. Well, of course they did disobey a lawful order, so I expected that they
+Okay. Well, of course they did disobey a lawful order, so I expected that-
 
 [00:39:25] Caller 9:  
-Were sentenced to one week restriction on base and a letter reprimand.
+Correct. They were sentenced to one week restriction on base and a letter of reprimand.
 
 [00:39:32] Art Bell:  
 Well, it's not so bad.
@@ -726,10 +726,10 @@ You figured he wouldn't go very far.
 No, he's not going to go very far.
 
 [00:54:20] Art Bell:  
-So he's
+So-
 
 [00:54:21] Caller 11 (Bugs):  
-Been hit at least three times by or four by both weapons. He's not going very far.
+I mean, been hit at least three times by or four by both weapons. He's not going very far.
 
 [00:54:27] Art Bell:  
 Right, and he didn't. You came back when the next day, roughly.
@@ -3300,10 +3300,10 @@ Over in L.A.
 Yes, sir.
 
 [03:14:15] Caller 51:  
-Last night you were using on the support that Clinton is evoking from the female population. It's about a 27-point difference between Clinton and Dole as far as females are concerned.
+Last night you were using on the support that Clinton is evoking from the female population.
 
-[03:14:28] Art Bell:  
-Yes. Uh huh.
+[03:14:23] Art Bell:  
+It's about a 27-point difference between Clinton and Dole as far as females are concerned. Yes. Uh huh.
 
 [03:14:28] Caller 51:  
 During the one of the campaign debates, the CNN CNN people set up a set of people, female on one side and male on the other. I guess.

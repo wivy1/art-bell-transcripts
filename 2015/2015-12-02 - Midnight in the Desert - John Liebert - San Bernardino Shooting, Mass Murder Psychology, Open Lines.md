@@ -167,10 +167,10 @@ There's guns everywhere here.
 I don't think we need assault rifles, you know.
 
 [00:31:40] Art Bell:  
-Well, I don't know. I mean, if the guy trying to get you has an assault rifle, probably
+Well, I don't know. I mean, if the guy trying to get you has an assault rifle, probably you should have one too.
 
-[00:31:47] John Liebert:  
-You know. I hear the Republicans like talking about you know. Well, if everybody had a gun, you know, this wouldn't happen. I don't know. You know, I just kind of wonder what kind of society do they want to build.
+[00:31:46] John Liebert:  
+Well, that's the thing, you know. I hear the Republicans like talking about you know. Well, if everybody had a gun, you know, this wouldn't happen. I don't know. You know, I just kind of wonder what kind of society do they want to build.
 
 [00:32:01] Art Bell:  
 Well, there aren't many people who carry guns in San Bernardino. I'll tell you that here in Pahrump, Nevada. You know, there's a joke going around. Somebody will walk into Walmart and some recent person who moved here from I don't know California, for example, will go into Walmart and they'll see some guy wearing a gun, and they call the sheriff. Oh my God! Oh my God! This guy wearing a gun. Well, is he shooting people? No.
@@ -371,10 +371,10 @@ Yes, that's the factory town, right?
 Yes, it is. Yes, I'm here. I'm listening to you all the time. I'm so glad you're back in on the air. You're a great man. Thank you. I want to tell you a little story that I had. I a couple of years ago, I was coming back from Poland, and I was sitting next to a man, and he was well dressed, and he wanted to buy me a drink. Well, I know that they usually don't have a lot of money, and then he started to talk. He says, "I'm a lawyer, and I'm from Russia." And he said, "I hope, I wish that we would have guns. Otherwise, these people would have never done this to us." And he was talking about the Communist Party. I was really shocked when he said that to me. But I just wanted to
 
 [00:49:29] Art Bell:  
-Man, I single call I've had so far has been, we need guns. I agree, we need guns. That
+Man, I- every single call I've had so far has been, we need guns. I agree, we need guns.
 
 [00:49:37] Caller 5 (Joe):  
-Happened in Croatia too. Russia didn't attack them because everybody had a gun underneath their bed. And Tito said, "Okay, you want to come?" He said, "I've got 8 million men. They'll hit the streets, and they didn't attack and take Yugoslavia, Croatia at that time."
+That happened in Croatia too. Russia didn't attack them because everybody had a gun underneath their bed. And Tito said, "Okay, you want to come?" He said, "I've got 8 million men. They'll hit the streets, and they didn't attack and take Yugoslavia, Croatia at that time."
 
 [00:49:53] Art Bell:  
 Well, so you know where you live, you know where you live. You can't have a gun.
@@ -434,10 +434,10 @@ Fox is banned here.
 Really?
 
 [00:51:39] Caller 5 (Joe):  
-CNN isn't, but Fox is banned. You know, they're conservative. Like the University of Chicago is. Is it's very liberal and they love the
+CNN isn't, but Fox is banned. You know, they're conservative. Like the University of Chicago is. It's very liberal and they love the University of Chicago.
 
-[00:51:46] Art Bell:  
-University of Chicago. So Fox is banned in China, CNN isn't.
+[00:51:47] Art Bell:  
+So C- so Fox is banned in China, CNN isn't.
 
 [00:51:51] Caller 5 (Joe):  
 Right.
@@ -611,10 +611,10 @@ I know. I know, I'm tired of it too.
 BS. I'm tired. But you know, I'm trying to get real here. Let's just clean it up, get everything out of there. ISIS, everybody, clean the borders up on Iraq, and let's get Iran on a good note. And let's say, hey, you know, I know the people in Iran. They're really nice people. It's the government that's doing their game or whatever with whoever, and they have their fingers in every pot, and they want this big pipeline of oil to go through Syria. Remember that?
 
 [01:00:28] Art Bell:  
-Mm-hmm. Mm-hmm.
+Mm-hmm.
 
-[01:00:30] Caller 7 (Roxanne):  
-And so now everybody's saying, oh well, that's why we're there, you know. Well, we've got hundreds of thousands of refugees that have left everything they know, and we're not talking about just poor people. We're talking about people that own land. We're talking about people who love their land, who've been there for generations. This hurts, you know them.
+[01:00:29] Caller 7 (Roxanne):  
+Mm-hmm. And so now everybody's saying, oh well, that's why we're there, you know. Well, we've got hundreds of thousands of refugees that have left everything they know, and we're not talking about just poor people. We're talking about people that own land. We're talking about people who love their land, who've been there for generations. This hurts, you know them.
 
 [01:00:51] Art Bell:  
 So,

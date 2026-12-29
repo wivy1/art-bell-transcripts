@@ -1880,10 +1880,16 @@ In other words, then we will get photographs from a fixed location. You got it.
 No stereo and no digital taking revealed.
 
 [02:43:20] Art Bell:  
-Yep. Well, they think they're going to be able to correct it, but they let's watch it carefully. Well, so we shall. East of the Rockies, you're on the air with Richard Hoagland.
+Yep. Well, they think they're going to be able to correct it, but they do-
+
+[02:43:24] Richard C. Hoagland:  
+Let's watch it carefully.
+
+[02:43:26] Art Bell:  
+Well, so we shall. East of the Rockies, you're on the air with Richard Hoagland. Hello.
 
 [02:43:30] Caller 7:  
-Hello. Yes, hello. I have two questions for Richard Hoagland.
+Yes, hello. I have two questions for Richard Hoagland.
 
 [02:43:33] Art Bell:  
 All right.
@@ -2030,13 +2036,19 @@ Send it to me.
 Is it on the web page that I have here, your address?
 
 [02:50:39] Art Bell:  
-My look. Do you have a pencil?
+My ad- Look. Do you have a pencil?
 
 [02:50:43] Caller 11 (Chad):  
 Ah yes, somewhere around here, sure.
 
 [02:50:45] Art Bell:  
-Well, if it's going to be difficult, my e. Do you have a computer? Uh huh. Okay. My email address is ArtBell at AOL dot com.
+Well, if it's going to be difficult, my e- Do you have a computer?
+
+[02:50:50] Caller 11 (Chad):  
+Uh huh.
+
+[02:50:51] Art Bell:  
+Okay. My email address is ArtBell at AOL dot com.
 
 [02:50:55] Caller 11 (Chad):  
 Mhm.

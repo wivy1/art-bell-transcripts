@@ -288,10 +288,22 @@ Turn your radio off, please.
 My radio off?
 
 [00:34:00] Art Bell:  
-Oh yes, uh huh. Okay. Yes, because you're on, and there's a delay, and it will confuse you and me as well.
+Oh yes, uh huh.
+
+[00:34:01] Caller 6:  
+Okay.
+
+[00:34:02] Art Bell:  
+Yes, because you're on, and there's a delay, and it will confuse you and me as well.
 
 [00:34:07] Caller 6:  
-Oh yeah, yeah. Yes. There probably is a delay.
+Oh yeah, yeah.
+
+[00:34:08] Art Bell:  
+Yes.
+
+[00:34:08] Caller 6:  
+There probably is a delay.
 
 [00:34:09] Art Bell:  
 Yes. Anyway, what's up?
@@ -1971,7 +1983,7 @@ All right, Evelyn. All right, that brings up something I want to talk about with
 All right.
 
 [02:17:53] Art Bell:  
-There are people who are disturbed, Evelyn, who think that, you know, they get the god complex. It's a common psychological difficulty, and they're mentally disturbed. And so, how do you in the world do you delineate between those who are mentally disturbed? I'm not saying whether that man was or wasn't, and those who are under some sort of psychic attack. How do you know? Because they, frankly, they sound they're going to sound somewhat similar. They're going to both be very convinced that they're being attacked.
+There are people who are disturbed, Evelyn, who think that, you know, they get the god complex. It's a common psychological difficulty, and they ha- they're mentally disturbed. And so, how do you in the world do you delineate between those who are mentally disturbed? I'm not saying whether that man was or wasn't, and those who are under some sort of psychic attack. How do you know? Because they, frankly, they sound they're going to sound somewhat similar. They're going to both be very convinced that they're being attacked.
 
 [02:18:32] Evelyn Paglini:  
 And if they are being attacked, they are going to give me a description, and they're going to give me telltale signs, and they will have telltale signs of an actual attack by an incubus or a succubus,
@@ -2169,7 +2181,13 @@ Oh yes, very much so. Imitative, sympathetic magic. They had it right there.
 The big problem was is that I had a hard time trying to figure out what on earth happened until I decided just to lay quiet and act as if I wasn't in the room. And sure enough, in the morning, they had slept in the same bed in my roommate's bedroom, and I could hear this conversation whispering, trying to suppress it, and then laughing, cackling actually, cackling, and then my roommate saying, "I can't believe you did that! I can't believe you did it!" Right. And then sure enough, after that progressed, you know, for 30 minutes or whatever, they came out later thinking I was gone, and they talked about the whole situation. And I thought, wow, do I ever need a tape recorder? No one's going to believe this, and they're going to deny it. Wow. He said exactly verbatim what went on, and my roommate kept saying she couldn't believe it, you know, that she did that, and I kept bad vibing the woman to go. I couldn't believe it, and I acted as if I wasn't there, and sure enough, I came out finally when she had gone, talked to my roommate about the situation, and I said, I can't believe this has happened to me. I don't quite understand, but understand, but now that I've heard what's gone on, there's no denying. And I said I would never do anything like this to you or cause any harm to you. I can't believe you've done this to me, or allowed this to happen. And because I spoke from the heart, she broke down right then and there. And then, when she finally gathered her composure, she opened up some of the books that she was quite aware of for years, and showed me various ways of protecting myself, and certain things to wear according to my ethnic background and whatnot. And then later on, she tried to get me involved in her circle. And I remember she had me stay outside for about an hour. Like I went off and went to a cafe when she had some people over from another city, and were doing some sort of a ritual.
 
 [02:29:06] Art Bell:  
-Can you hold on, sir? Sir, sir, sir. Hello. Wait. Stop. Wait. Pause. We're at a break point. Can you hold on? All right. Stay right there. Fascinating calls, absolutely fascinating. Dr. Evelyn Paglini is my guest. We're talking about sex and witchcraft. I'm Art Bell.
+Can you hold on, sir? Sir, sir, sir. Hello. Wait. Stop. Wait. Pause. We're at a break point. Can you hold on?
+
+[02:29:12] Caller 14:  
+Sure. Sure.
+
+[02:29:13] Art Bell:  
+All right. Stay right there. Fascinating calls, absolutely fascinating. Dr. Evelyn Paglini is my guest. We're talking about sex and witchcraft. I'm Art Bell.
 
 [02:31:05] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2598,10 +2616,16 @@ Okay.
 So that they empower themselves.
 
 [02:49:28] Caller 19:  
-Okay, that's the whole idea. For those people who would use it for negative purposes, though, what you know, that's always
+Okay.
 
-[02:49:33] Evelyn Paglini:  
-Going to be,
+[02:49:28] Evelyn Paglini:  
+That's the whole idea.
+
+[02:49:28] Caller 19:  
+And for those people who would use it for negative purposes, though, what, you know, how would you-
+
+[02:49:32] Evelyn Paglini:  
+That's always going to be.
 
 [02:49:34] Art Bell:  
 Yeah,

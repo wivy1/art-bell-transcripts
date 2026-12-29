@@ -1619,10 +1619,10 @@ It decides what's priorities. It decides what's nonsense and pseudoscience.
 Yes.
 
 [02:15:52] Richard C. Hoagland:  
-In order for a scientist to maintain a living, to put his kids through school, to pay for his car, keep a house over his head, he has to get grants. If the only trough you get a grant from is from agencies that tell you what is acceptable and not acceptable, you quickly learn to fall in line with what's acceptable. Gene said.
+In order for a scientist to maintain a living, to put his kids through school, to pay for his car, keep a house over his head, he has to get grants. If the only trough you get a grant from is from agencies that tell you what is acceptable and not acceptable, you quickly learn to fall in line with what's acceptable. Gene said in our last conversation, Gene-
 
 [02:16:14] Art Bell:  
-But that's not answering my question. That's the business end of what you consider to be a conspiracy. My question was.
+But, but that's not answering my question. That's the business end of what you consider to be a conspiracy. My question was.
 
 [02:16:22] Richard C. Hoagland:  
 No, but without business, you have no science anymore.
