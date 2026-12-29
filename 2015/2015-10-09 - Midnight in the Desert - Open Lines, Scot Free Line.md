@@ -1039,17 +1039,23 @@ Okay, well, for some reason during this summer, I was very interested in stargaz
 [01:02:53] Art Bell:  
 Yeah, and you know, I'm. You are on my Scot-Free line now. Does this end up being a scot-free story?
 
-[01:03:00] Caller 13:  
-No,
+[01:03:02] Caller 13:  
+Um.
 
-[01:03:00] Art Bell:  
-Huh?
+[01:03:03] Art Bell:  
+No, huh?
 
-[01:03:00] Caller 13:  
-Let me. It doesn't matter.
+[01:03:04] Caller 13:  
+I, I, let me- it does not, but, uh-
 
 [01:03:07] Art Bell:  
-Oh no. See, all right. Thank you. Sorry. Cruel, mean me. That's only for scot-free stuff. You know, if you have a UFO story to call, I'm happy to hear from you. Just call one of the normal lines. Do not call my special line. That line is reserved for people who got away with something scot-free. And if I don't observe the rules, then others will break them again and again and again and again. From I think I'm not going to say where you are, but you're on the air. Hello.
+Oh no. See,
+
+[01:03:08] Caller 13:  
+Let me-
+
+[01:03:08] Art Bell:  
+all right. Thank you. Sorry. Cruel, mean me. That's only for scot-free stuff. You know, if you have a UFO story to call, I'm happy to hear from you. Just call one of the normal lines. Do not call my special line. That line is reserved for people who got away with something scot-free. And if I don't observe the rules, then others will break them again and again and again and again. From I think I'm not going to say where you are, but you're on the air. Hello.
 
 [01:03:42] Caller 14:  
 Hi, I'm from Oklahoma.
@@ -1502,13 +1508,13 @@ Okay, I was a neighbor to an elderly couple. They were very good friends of mine
 Right.
 
 [01:23:14] Caller 20 (Jack):  
-Elderly lady developed Alzheimer's disease.
+Uh, the elderly lady developed Alzheimer's disease.
 
 [01:23:19] Art Bell:  
 Yes, sir.
 
-[01:23:20] Caller 20 (Jack):  
-And her husband always had a hard time, you know, explaining who he was to her, things like that, because she would forget.
+[01:23:19] Caller 20 (Jack):  
+Which was sad. And her husband always had a hard time, you know, explaining who he was to her, things like that, because she would forget.
 
 [01:23:30] Art Bell:  
 Right.
@@ -2477,13 +2483,13 @@ It has been years and years and years. I used to listen to you, and
 Now you've grown up.
 
 [02:06:26] Caller 30:  
-You remember me, anyway.
+You remember me? Oh, anyway.
 
 [02:06:32] Art Bell:  
 Yes.
 
 [02:06:32] Caller 30:  
-I got away with my life, and to this day, when I think about it, I can't even think about it too hard, or I start to freak out.
+I, I got away with my life, and to this day, when I think about it, I can't even think about it too hard, or I start to freak out.
 
 [02:06:43] Art Bell:  
 What happened?

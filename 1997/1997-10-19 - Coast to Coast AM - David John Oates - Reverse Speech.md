@@ -1381,13 +1381,25 @@ Yeah.
 What reaction do you generally get from people? Do you find that it changes them? Does it work on them as a psychiatrist would go to work on them, or do they get angry?
 
 [00:48:56] David John Oates:  
-It depends on the person. It depends on how congruent they are with each other, with themselves. I remember one case at the top of my head where the person got so angry and so vicious, they stormed out of my office halfway through the presentation, and I had a sheriff knock on my door a week later with a summons to appear in court. And they were absolutely livid and were suing me for malpractice. I want to-
+It depends on the person. It depends on how congruent they are with each other, with themselves. I remember one case at the top of my head where the person got so angry and so vicious, they stormed out of my office halfway through the presentation, and I had a sheriff knock on my door a week later with a summons to appear in court. And they were absolutely livid and were suing me for malpractice. I won the case.
 
 [00:49:25] Art Bell:  
-Excuse me, malpractice? Huh. Malpractice? How are they going to nail you for malpractice?
+Excuse me, malpractice?
+
+[00:49:27] David John Oates:  
+Uh-huh.
+
+[00:49:27] Art Bell:  
+Malpractice?
+
+[00:49:28] David John Oates:  
+That's right.
+
+[00:49:28] Art Bell:  
+How are they going to nail you for malpractice?
 
 [00:49:30] David John Oates:  
-Well, they can't. They have no basis. They were essentially saying that I, the basis of the lawsuit was that I tore their psyche apart.
+Well, they can't. They had no basis. They were essentially saying that I, the basis of the lawsuit was that I tore their psyche apart.
 
 [00:49:42] Art Bell:  
 I see.

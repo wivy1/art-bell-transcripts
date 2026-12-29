@@ -374,7 +374,13 @@ Absolutely.
 Okay, I'll
 
 [00:33:16] Art Bell:  
-Fax it to me. Send it to me an email. Get it to me one way or the other, and I will pursue it. You bet.
+Fax it to me.
+
+[00:33:17] Caller 5:  
+I'll get a-
+
+[00:33:17] Art Bell:  
+Send it to me an email. Get it to me one way or the other, and I will pursue it. You bet.
 
 [00:33:22] Caller 5:  
 I'll get a copy of the article run off, and I'll mail it off to you then.
@@ -1334,13 +1340,13 @@ We can.
 I might do that. In fact, I'd love to do that. Actually, I will do it.
 
 [02:13:17] Caller 12 (Curtis):  
-We can.
+We can
 
 [02:13:17] Art Bell:  
 Thank you.
 
 [02:13:17] Caller 12 (Curtis):  
-God or something altogether.
+pray to God or something all together.
 
 [02:13:19] Art Bell:  
 All right, now your question.
@@ -1760,7 +1766,13 @@ I think that people will find it accessible and informative.
 It sure has been fun having you on the radio. I hope that I have not kept you up too late. Do you have to... Do you teach later this morning?
 
 [02:40:00] Albert A. Harrison:  
-Yeah, but what the heck? I don't have to get up another three or four hours. I have an eight o'clock class. I will be there and do a great job for him.
+Yeah, but what the heck? I don't have to get up for another three or four hours. Yeah, I have an eight o'clock class, and I will
+
+[02:40:05] Art Bell:  
+Oh, my.
+
+[02:40:06] Albert A. Harrison:  
+be there and do a great job for him.
 
 [02:40:07] Art Bell:  
 Professor, thank you so much.

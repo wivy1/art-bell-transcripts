@@ -25,11 +25,20 @@ Well, Whitley and I got together, and the two of us were able to manage to get s
 [00:08:18] Art Bell:  
 Oh yes, sir. And in this unusual area of ufology, we're always looking for proof of something from somewhere else. I mean, that really is what it's all about. Whether it's the presence of aliens or the presence of alien artifacts, or I guess almost any category at all. This one would fall in the artifact category, I suppose. Either one of you. Where did this damn thing come from? Come from? Can you tell us?
 
+[00:08:46] Whitley Strieber:  
+That's-
+
 [00:08:46] Roger Leir:  
-Yes, Whitley, you want?
+Yes, Whitley, you want-
 
 [00:08:48] Whitley Strieber:  
-No, you go ahead. Tell us as much as you can.
+No, you go ahead.
+
+[00:08:49] Roger Leir:  
+Okay.
+
+[00:08:50] Whitley Strieber:  
+Tell him as- tell him- tell us as much as you can.
 
 [00:08:53] Roger Leir:  
 This has been authenticated to have come from New Mexico, from a UFO crash site in 1947. We've been asked, "is it from Roswell?" And the truth of that is that we don't know.
@@ -293,10 +302,10 @@ Shall we tell them how flat it is?
 How flat is it?
 
 [00:25:16] Whitley Strieber:  
-It's real flat.
+It's real flat. But go ahead and explain it.
 
 [00:25:17] Roger Leir:  
-Go ahead and explain this. It is 0.0002.
+Ask me how flat it is. It is 0.0002.
 
 [00:25:26] Art Bell:  
 Okay, that's definitely manufactured.
@@ -1550,7 +1559,13 @@ That's the quickening in a nutshell. However, it's not just these... It's not ju
 Actually, that's just a part of the- that's the Earth changes part of the quickening. The quickening is a broader thing than that.
 
 [01:44:18] David Wilcock:  
-Right. I mean, that's the quantitative, throw it up on a graph and show everybody, "Hey, look at this," kind of the quickening. Whereas there's more subjective things having to do with social deterioration, political changes, economic changes,
+Right. I mean, that's the quantitative, throw it up on a graph and show everybody, "Hey, look at this," kind of the quickening. Whereas there's more subjective things having to do with social deterioration, political changes,
+
+[01:44:31] Art Bell:  
+Economic changes.
+
+[01:44:31] David Wilcock:  
+Overall- Right.
 
 [01:44:32] Art Bell:  
 On and on. Every area of human behavior, actually.
@@ -1952,7 +1967,13 @@ Good question. Yes, I can tackle that one. If your listeners would like to find 
 And it's also linked on our site tonight.
 
 [02:21:57] David Wilcock:  
-Oh, great! You want to go up there now? Once you've got your After Dark newsletter and you get your Kita Slim and Ultimate HGH, get my book. You know, you're all set. Oh, and the radio too.
+Oh, great!
+
+[02:21:57] Art Bell:  
+You want to go up there.
+
+[02:21:58] David Wilcock:  
+Now, once you've got your After Dark newsletter and you get your Kita Slim and Ultimate HGH, get my book. You know, you're all set. Oh, and the radio too.
 
 [02:22:08] Art Bell:  
 All right. So-
@@ -2548,8 +2569,11 @@ Likewise, in the future.
 [03:23:00] Art Bell:  
 All right. They say all of this is inevitable, this coming. Yet, if one was to be OBE at the time of the coming, what then?
 
+[03:23:09] Scott Mandelker:  
+Well-
+
 [03:23:09] David Wilcock:  
-Let me say that one.
+Let me- let me say that one.
 
 [03:23:11] Scott Mandelker:  
 It doesn't matter.

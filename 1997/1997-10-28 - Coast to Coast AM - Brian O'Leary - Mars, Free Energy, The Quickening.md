@@ -422,7 +422,13 @@ Haiku. H-A-I-K-U, Hawaii, Paradise. ZIP code 96708. Again, that's Dr. Brian O'Le
 That's correct.
 
 [00:37:15] Art Bell:  
-All right, Doctor. We will do a longer show in the near future. Thank you. But I very, very much appreciate your being a guest tonight and taking the time out. I guess at some earlier hour there in Hawaii. By the way, is it like paradise tonight?
+All right, Doctor. We will do a longer show in the near future.
+
+[00:37:20] Brian O'Leary:  
+Thank you.
+
+[00:37:20] Art Bell:  
+But I very, very much appreciate your being a guest tonight and taking the time out. I guess at some earlier hour there in Hawaii. By the way, is it like paradise tonight?
 
 [00:37:33] Brian O'Leary:  
 Oh, it's very beautiful here, very, very beautiful.

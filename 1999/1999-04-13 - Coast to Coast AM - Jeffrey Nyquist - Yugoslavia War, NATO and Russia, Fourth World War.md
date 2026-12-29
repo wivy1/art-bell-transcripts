@@ -357,10 +357,10 @@ Mm-hmm.
 to a socialist way of life. And this is, of course, under the old Soviet period. And of course, if they determined that the population was unmanageable, that they couldn't occupy it or change its form of government, they would then go to exterminate.
 
 [00:27:18] Art Bell:  
-Well, I can tell you, here in Nevada, we'd be the first to go. I mean, we'd be right at the top of the list.
+Well, I can tell you, here in Nevada, we'd be the first to go. I mean, we'd be right at the top of the list. I'm sure.
 
-[00:27:23] Jeffrey Nyquist:  
-I'm sure.
+[00:27:24] Jeffrey Nyquist:  
+Mm-hmm.
 
 [00:27:28] Art Bell:  
 So, that's what could happen.
@@ -1185,16 +1185,28 @@ Yeah. It's Newsmax `www.newsmax.com` and they can explore the site. And my name 
 All right, that's 1-800-NEWSMAX. Do you have the numbers for that, Jeffrey?
 
 [01:24:41] Jeffrey Nyquist:  
-Well, I can look at my phone.
+Well, I can look at my phone. 1-800.
 
-[01:24:43] Art Bell:  
+[01:24:45] Art Bell:  
 1-800.
 
 [01:24:45] Jeffrey Nyquist:  
-N is 6, E is 3, W is 9, S is 7, and then M is 6, A is 2, and X is 9.
+N is 6, E is 3, W is 9.
+
+[01:24:53] Art Bell:  
+Right.
+
+[01:24:53] Jeffrey Nyquist:  
+S is 7, and then M is 6, A is 2, and X is 9.
 
 [01:25:02] Art Bell:  
-That's why I hate those numbers. Yeah, I mean I know they're effective because people remember them, but give me the numbers any day. 1-800-639-7629 or 1-800-NEWSMAX if that's easier for you. Caller, anything else?
+That's why I hate those numbers.
+
+[01:25:04] Jeffrey Nyquist:  
+Yeah.
+
+[01:25:04] Art Bell:  
+I mean I know they're effective because people remember them, but give me the numbers any day. 1-800-639-7629 or 1-800-NEWSMAX if that's easier for you. Caller, anything else?
 
 [01:25:18] Caller 7:  
 Actually, I had a little humorous note for you specifically, Art.
@@ -1254,7 +1266,7 @@ Reflexive control.
 Reflexive control, and what it is is that you see reality through the eyes of your enemy. You look at what the facts he believes are true, and then you decide what if this happens, what decision would he arrive at?
 
 [01:27:02] Art Bell:  
-Oh, I see. It's another kind of- it's another way of playing a kind of a war game. Hold on, Jeff. We're at the bottom of the hour. Words of love, but acts of war. I'm Art Bell. This is Coast to Coast AM. First-time caller line. You're on the air with Jeffrey Nyquist and Art Bell. Hi.
+Oh, I see. It's another kind of- it's another way of playing a kind of a war game. Hold on, Jeff. We're at the bottom of the hour. Words of love, but acts of war. I'm Art Bell. This is Coast to Coast AM. First-time caller line. You're on the air with Jeffrey Nyquist and Art Bell. Hi. Hello.
 
 [01:27:32] Caller 9 (Mary):  
 Hello.
@@ -1262,8 +1274,8 @@ Hello.
 [01:27:32] Art Bell:  
 Hello.
 
-[01:27:32] Caller 9 (Mary):  
-Hello. Is this Art Bell?
+[01:27:34] Caller 9 (Mary):  
+Is this Art Bell?
 
 [01:27:35] Art Bell:  
 Yes, it is. Turn your radio off.

@@ -1108,10 +1108,10 @@ Thank you, thank this gentleman very, very much. I don't want to take his faith 
 I I am, Robert. I am shocked, actually shocked and surprised at the phone response, the fax response so far. I'm really shocked. First-time caller line, you're on the air with Robert Morning Sky. Hello.
 
 [01:25:38] Caller 12:  
-Yes, I'd like to ask Robert Morning Sky if he's referring to the Merovingian dynasty of France, and if Jesus was supposedly not crucified on the cross, escaped and went to France, and the dynasty was from Charlemagne on, and does that have something to do with it? Sounds about right.
+Yes, I'd like to ask Robert Morning Sky if he's referring to the Merovingian dynasty of France, and if Jesus was supposedly not crucified on the cross, escaped and went to France, and the dynasty was from Charlemagne on, and does that have something to do with it?
 
-[01:25:58] Art Bell:  
-Is that it?
+[01:25:57] Art Bell:  
+Sounds about right. Is that it?
 
 [01:25:59] Caller 12:  
 Holy Blood, Holy Grail.
@@ -1217,7 +1217,10 @@ Hi.
 Hi.
 
 [01:37:25] Caller 14:  
-Is there any chance that when he was hit by that car that it was just an accident, maybe a drunk driver? Yes, I would like to believe that.
+Is there any chance that when he was hit by that car that it was just an accident, maybe a drunk driver?
+
+[01:37:31] Robert Morning Sky:  
+Yes. I would like to believe that.
 
 [01:37:33] Art Bell:  
 It's a fair question, but it was eleven thirty at night and the headlights were off.
@@ -1493,7 +1496,7 @@ Not a specific yes.
 Exactly,
 
 [01:57:35] Robert Morning Sky:  
-Because I do believe that the CFR, the California Foreign Relations, is a front for the family. I do believe that's the case. I do believe that the powers in the White House behind the throne in England, et cetera, are a part of the secret family. So it's a very qualified. Yes, they are not specifically the P2, the Knights of Malta, Knights Templar, the CFR, the Trilateral Commission. They are not specifically that. These organizations are the front for the family.
+Because I do believe that the CFR, the Council on Foreign Relations, is a front for the family. I do believe that's the case. I do believe that the powers in the White House behind the throne in England, et cetera, are a part of the secret family. So it's a very qualified. Yes, they are not specifically the P2, the Knights of Malta, Knights Templar, the CFR, the Trilateral Commission. They are not specifically that. These organizations are the front for the family.
 
 [01:58:07] Art Bell:  
 All right. First-time caller line, you're on the air with Robert Morning Sky. Hello.
@@ -1813,8 +1816,11 @@ Yes, I understand. All right. Well, all right. One other question. No, wait, wai
 [02:13:31] Robert Morning Sky:  
 I'm familiar with the the- I'm familiar with the video. I have not seen it. The gentleman who was responsible for the book on the secret of the Shroud of Turin, I believe his name is either Kerster or Kirsten. I apologize, I don't recall. His work is familiar to me. We did examine it. I do not have any difficulty in accepting that the shroud, there is some sort of phenomena attached to it. I, however, have difficulty connecting it with the figure known as Christ. I believe that there is perhaps a little more the shroud than we have been told. However, there's a leap of faith here between the shroud and the Jesus story that I can't quite make. So I'm not denying that there is something with the shroud. I just can't quite make that link with the story of Jesus.
 
-[02:14:31] Caller 28 (Mike):  
-Okay, caller. And one other thing, as he mentioned that he believes that all this information was fabricated. So isn't it also conceivable that the fabrication that Christ wasn't who he said he was, or those scriptures are not correct, is also fabricated to create like a double whammy? In other words, to debunk the faith of the Christians and also bring a large following of people to so-called Antichrist.
+[02:14:31] Art Bell:  
+Okay, caller?
+
+[02:14:32] Caller 28 (Mike):  
+And one other thing, as he mentioned that he believes that all this information was fabricated. So isn't it also conceivable that the fabrication that Christ wasn't who he said he was, or those scriptures are not correct, is also fabricated to create like a double whammy? In other words, to debunk the faith of the Christians and also bring a large following of people to so-called Antichrist.
 
 [02:15:00] Robert Morning Sky:  
 That's absolutely correct. And my position, again, as I stated much earlier in the program, is that I have a newspaper background, and I am not comfortable with making a statement or in accepting a statement until I have three separate and distinct sources that aren't going to affect one another. And we believe that we have found sources in Europe, in Egypt, and believe it or not, even in Native America that support the conclusions that we've come to. So you're absolutely correct. Virtually any statement, anything written, anything videotaped, can be altered, distorted, or a complete fabrication. That's why I think it is necessary to look at as many sources as possible so that one is comfortable with the conclusion, and so the gentleman is correct. We have at least three to four sources on all of our documentation, and that's why I'm a little comfort, a little more comfortable.
@@ -2179,7 +2185,13 @@ Good morning, Art.
 Good morning.
 
 [02:33:09] Caller 38:  
-Good morning, Robert. Good morning, sir. Ah, what I think is really amazing. I listened to you all night long, and was Graham Hancock last night, and it seems like you're both coming from the same direction.
+Good morning, Robert.
+
+[02:33:10] Robert Morning Sky:  
+Good morning, sir.
+
+[02:33:11] Caller 38:  
+Ah, what I think is really amazing. I listened to you all night long, and was Graham Hancock last night, and it seems like you're both coming from the same direction.
 
 [02:33:26] Art Bell:  
 I began to discern the same thing. Graham, of course, more indirectly, but there's certainly a tie, isn't there?

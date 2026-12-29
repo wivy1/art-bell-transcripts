@@ -338,7 +338,7 @@ I'm familiar with that. What is the executive order number?
 I don't have that, you know, right hand. But what I'm saying is that he took our missiles off alert.
 
 [00:28:27] Art Bell:  
-That I-
+That I know.
 
 [00:28:27] Joel Skousen:  
 This is very important because you see, if our satellites determined that they had made a launch and run up to the president and said, "Hey, we've got to reverse that launch on warning doctrine, but we've got to launch right now," you can't do it because it takes more than 20 minutes to warm up the missiles so that they can launch.
@@ -959,7 +959,7 @@ Not because of any natural will of the people. It's coming because of political 
 You think it's a trick, as you think Russia, and what was the Soviet Union, aside perhaps from the Baltics, is just simply feigning weakness, waiting for the right moment to strike.
 
 [01:17:21] Joel Skousen:  
-Even Erich Honecker in his memoir said that he was told to step down. There was no unilateral feeling of giving up power. This was not something that naturally occurred. He had orders from Moscow to allow the Leipzig riots to occur and to not to crack down. It orders from Moscow to step down.
+Even Erich Honecker in his memoir said that he was told to step down. There was no unilateral feeling of giving up power. This was not something that naturally occurred. He had orders from Moscow to allow the Leipzig riots to occur and to not to crack down. He had orders from Moscow to step down.
 
 [01:17:41] Art Bell:  
 Okay. I'm-
@@ -1067,10 +1067,10 @@ And I've lived there for about two years.
 Okay.
 
 [01:24:31] Caller 6 (Chad):  
-And I have for Joel. That's his name, right? Joel.
+And I have for Joel. That's his name, right?
 
 [01:24:35] Art Bell:  
-Yes.
+Joel, yes.
 
 [01:24:37] Caller 6 (Chad):  
 If this is, I want to make this clear to myself. Is this the new world order? This is their next step, correct? In order to like make you know one world society, I guess you could say, or one world government.
@@ -1430,10 +1430,10 @@ That is correct.
 All that he's done. I'm no fan of President Clinton. I mean, by a long shot. But all he's really done is make things safer because those submarines that won't be destroyed are a very credible and effective second strike capability.
 
 [01:43:39] Art Bell:  
-No, but okay. But wait a minute now. If we actually allow a first strike to hit us, Joel, I understand that we can't stop it. But if we were a lot to allow a first strike to hit before we retaliated, there's every possibility that the communication centers that are able to talk to our submarines would be destroyed. And you and in fact, our submarines no longer are autonomous. They don't have the authority to launch, short of a direct communication from the president, or from whoever is
+No, but okay. But wait a minute now. If we actually allow a first strike to hit us, Joel, I understand that we can't stop it. But if we were a lot to allow a first strike to hit before we retaliated, there's every possibility that the communication centers that are able to talk to our submarines would be destroyed. And you and in fact, our submarines no longer are autonomous. They don't have the authority to launch, short of a direct communication from the president.
 
-[01:44:18] Caller 8:  
-Next on down the chain of command.
+[01:44:17] Caller 8:  
+Or from whoever is next on down the chain of command.
 
 [01:44:20] Art Bell:  
 That's right.
@@ -1808,7 +1808,13 @@ No question.
 And they just can't keep this going on forever.
 
 [02:12:59] Art Bell:  
-The possibility of civil war is distinct.
+The possibility of civil war is
+
+[02:13:01] Joel Skousen:  
+Yeah.
+
+[02:13:01] Art Bell:  
+Distinct.
 
 [02:13:02] Joel Skousen:  
 So there is a squeeze play that the Russian leadership is in. Is how far can we milk the West for aid? If we can continue to build up our high tech equipment to get ready for this war, and then how far can how long can we stave off our people and their discontent and the military and other things that they're facing? So it's a definite balance that they're playing. But it's amazing how much support they're getting from the West towards keeping their economic problems afloat today. There are accurate reports of huge supplies of cash, $100 bills being shipped to Moscow every single week out of Kennedy Airport, and that explains all of the flush $100 bills going into the ex-communist mafia people roving around Europe.

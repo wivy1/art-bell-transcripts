@@ -1034,7 +1034,7 @@ All right,
 All right, and it's Post Office Box 98072, Washington, D.C. 20090. Once again, make the check out to Gesundheit Institute, Post Office Box 98072, Washington, D.C. 90090, and so that never the rest of your life can you bitch about the way healthcare is without saying I'm doing something about it.
 
 [01:14:36] Art Bell:  
-Yeah, and you're a tax free thing, so they
+Yeah, and you're a tax free thing, so they can deduct-
 
 [01:14:38] Patch Adams:  
 Absolutely we're tax free, and that you know if everyone listening sent a dollar, we would build our hospital. That's what's so astounding to it is that together we can do it.
@@ -1568,7 +1568,7 @@ Yes, this is Aben in Selma, Oregon.
 Yes, sir.
 
 [01:55:15] Caller 8 (Aben):  
-Yes, and I want to talk about Patch. I think it's great that you had him on the show. And Pat, I met Patch Adams when I was a hitchhiker, and during the days that I was traveling back in the early '70s on into the-
+Yes, and I want to talk about Patch. I think it's great that you had him on the show. And Pat, I met Patch Adams when I was a hitchhiker, and during the days that I was traveling back in the early '70s on into the '80s.
 
 [01:55:30] Art Bell:  
 Really?
@@ -2438,7 +2438,7 @@ And I was wondering whatever happened to that-
 Outside. She's an outside dog.
 
 [02:37:04] Caller 19 (Robert):  
-Oh, so you still have the dog?
+Oh, so you still have the dog there?
 
 [02:37:05] Art Bell:  
 Oh, yes, she's an outside dog.
@@ -2498,7 +2498,7 @@ And I have never tried cloud busting, although I've been busted by a cloud more 
 You know what the trouble is, sir?
 
 [02:40:24] Caller 20 (Barbara Carroll):  
-Yeah. What's the alternative? Well, let me put it this way, Art. For five years in Sonoma County, California, five years in Guerneville, specifically five years. Although it was eight years before that, and then a break, and then five years. In the last five years, 1991 through 1995. Yes, I publicly consulted the oracle through the *Yi King*.
+Yeah. What's the alternative? Well, let me put it this way, Art. For five years in Sonoma County, California, five years in Guerneville, specifically five years. Although it was eight years before that, and then a break, and then five years. In the last five years, 1991 through 1995. Yes, I publicly consulted the oracle through the *Yi King*, *I Ching*.
 
 [02:40:54] Art Bell:  
 What? What? What? Wait a minute. You consulted who?

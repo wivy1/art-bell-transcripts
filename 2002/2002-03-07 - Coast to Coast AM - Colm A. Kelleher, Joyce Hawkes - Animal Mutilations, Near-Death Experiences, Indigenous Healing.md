@@ -425,7 +425,13 @@ Well, once people are finished giggling about this, then they get real serious. 
 You mean the UFO?
 
 [00:37:43] Art Bell:  
-Yeah, absolutely. In other words, if these things are beyond the control of our military, that has really significant meaning. Yeah. No matter how you, if they are from our military, that has really significant meaning. I mean, we've got at least anti-gravitic propulsion, that sort of thing. It's a gigantic story of the century, either way.
+Yeah, absolutely. In other words, if these things are beyond the control of our military, that has really significant meaning.
+
+[00:37:55] Colm A. Kelleher:  
+Yeah.
+
+[00:37:56] Art Bell:  
+No matter how you, if they are from our military, that has really significant meaning. I mean, we've got at least anti-gravitic propulsion, that sort of thing. It's a gigantic story of the century, either way.
 
 [00:38:07] Colm A. Kelleher:  
 Yeah, and you know, since 9/11, I think the skies have been so incredibly closely watched.

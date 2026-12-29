@@ -2122,10 +2122,16 @@ All right. Is your radio off?
 No.
 
 [02:26:56] Art Bell:  
-Turn it off. All right. Going to be very confusing for you otherwise.
+Turn it off.
+
+[02:26:58] Caller 7 (Matt):  
+All right.
+
+[02:26:58] Art Bell:  
+Going to be very confusing for you otherwise.
 
 [02:27:02] Caller 7 (Matt):  
-Okay. We go.
+Um, okay, there we go.
 
 [02:27:03] Art Bell:  
 Okay, go ahead.
@@ -2266,7 +2272,13 @@ Yeah, that would take a show to do with John Alexander, which by the way I have 
 Right?
 
 [02:35:26] Art Bell:  
-And we're shooting at each other, I'm better off wounding one of your guys because when I do, it's going to take one or two more of your guys to take him behind the lines. And in other words, you take out not just one but two or three.
+And we're shooting at each other,
+
+[02:35:28] Caller 9 (Pat):  
+Mm-hmm.
+
+[02:35:28] Art Bell:  
+I'm better off wounding one of your guys because when I do, it's going to take one or two more of your guys to take him behind the lines. And in other words, you take out not just one but two or three.
 
 [02:35:45] Caller 9 (Pat):  
 Yeah, I hear what you're saying, Art, but I've heard so many other times also that there's no rules to war and you just go in and just annihilate them.
@@ -2323,7 +2335,7 @@ Yeah, I am.
 Okay. Turn it off, please. I'm going to have I'm going to have to leave the line if you don't turn it off.
 
 [02:38:14] Caller 10:  
-I'm lined.
+I'm, uh, blind.
 
 [02:38:16] Art Bell:  
 All right, goodbye. East of the Rockies, you're on the air. Hello.
@@ -2335,13 +2347,13 @@ Hi.
 Hi. Turn your radio off, please.
 
 [02:38:22] Caller 11:  
-Radio, turn off.
+Radio's now off.
 
 [02:38:23] Art Bell:  
-Thank you. Hi,
+Thank you.
 
 [02:38:23] Caller 11:  
-I'm calling from New Brunswick, Canada.
+Hi, I'm calling from New Brunswick, Canada.
 
 [02:38:25] Art Bell:  
 Yes, sir.
@@ -2779,10 +2791,10 @@ But he also said that he was not all that sure about the location. If you recall
 Okay. And what about the gal in California whose brother was supposedly buried along a creek somewhere in Montana?
 
 [03:12:10] Art Bell:  
-Yes, I don't. There's been no resolution to that. That's in the hands of the police, sir, and I don't have any information yet. Okay.
+Yes, I don't. There's been no resolution to that. That's in the hands of the police, sir, and I don't have any information yet.
 
-[03:12:18] Caller 18 (Rob):  
-All righty. Well, thank you.
+[03:12:17] Caller 18 (Rob):  
+Okay. All righty. Well, thank you.
 
 [03:12:20] Art Bell:  
 All right. Take care. East of the Rockies, you're on the air. Hello. Hello there. All righty. Well. No, we've got another radio on the line. Wildcard line, you're on the air. Hi.

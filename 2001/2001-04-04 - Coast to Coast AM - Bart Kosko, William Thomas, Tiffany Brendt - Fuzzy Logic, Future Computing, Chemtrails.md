@@ -245,10 +245,10 @@ And then Will had contacted us after that.
 Well, Will made a frantic call to me. I don't know that was a few days ago, Will, and I made reference to it on the air. Will said, "I not only have the smoking gun, I've got the smoking bomb," and you had a tape that you were having very great difficulty in playing. You don't have a lot of luck with tape, Will.
 
 [00:17:18] William Thomas:  
-Not having a lot of luck with secondhand tape,
+Not having a lot of luck with secondhand tape, no.
 
-[00:17:20] Art Bell:  
-No. And so you tried to play it for me and never could. I take it that was the first of the two tapes that we're going to hear tonight. Is that correct?
+[00:17:21] Art Bell:  
+Yeah, that's right. And so you tried to play it for me and never could. I take it that was the first of the two tapes that we're going to hear tonight. Is that correct?
 
 [00:17:30] Tiffany Brendt:  
 Yes, it is.
@@ -2174,7 +2174,7 @@ It would surprise me to no end.
 Would it?
 
 [02:10:27] Bart Kosko:  
-It would literally surprise the bejesus out of-
+It would literally surprise the bejesus out of me.
 
 [02:10:30] Art Bell:  
 Yes, I'm sure it would. Would it cause you to give up pursuing this technology?
@@ -2297,7 +2297,7 @@ Not that far.
 Cloning right now is suddenly upon us, and we hardly know how to handle it. Whether to legislate, not legislate, leave it alone, regulate it. We don't know what to do with it right now.
 
 [02:17:51] Bart Kosko:  
-So the post office felt about email tenure.
+How the post office felt about email ten years ago.
 
 [02:17:53] Art Bell:  
 Yeah, that's right. Well, we're going to have other moments like that as we go to 2020 and 2030, right?
@@ -2306,10 +2306,10 @@ Yeah, that's right. Well, we're going to have other moments like that as we go t
 Absolutely.
 
 [02:17:59] Art Bell:  
-Not such fuzzy moments. When we,
+Not such fuzzy moments. When we-
 
 [02:18:02] Bart Kosko:  
-My point is, I think we can take our existing legal system and adapt it. Just think about the legal system of 100 years ago adapted to the computer industry. It did it just fine. Yeah, there were a lot of cases and so forth, but it made it just fine. And I don't think it'll be that much different here. There's nothing in principle different about bringing someone into being through sex the old-fashioned way or through in vitro fertilization, a variety of other techniques, and that shades into cloning. The probabilities or possibilities of damage are a different matter, and the law has traditionally dealt with that in terms of expanding the sphere of liability.
+But Art, my point is, I think we can take our existing legal system and adapt that. Just think about the legal system of 100 years ago adapted to the computer industry. It did it just fine. Yeah, there were a lot of cases and so forth, but it made it just fine. And I don't think it'll be that much different here. There's nothing in principle different about bringing someone into being through sex the old-fashioned way or through in vitro fertilization, a variety of other techniques, and that shades into cloning. The probabilities or possibilities of damage are a different matter, and the law has traditionally dealt with that in terms of expanding the sphere of liability.
 
 [02:18:35] Art Bell:  
 Yes, but we're not that far away from the ability to improve human beings. The genome is now unraveled, I'm told, and the next step, of course, is the manipulation of the genome, and then you can begin to improve human beings. And then, when you have improved human beings, you have a problem.

@@ -508,13 +508,16 @@ And Doctor, thank you for coming on. This is a great subject. Of course, the ide
 Yeah, we. In fact, this is an appropriate time to direct people to the photograph gallery on Coast to Coast AM as some of the photos that will go along with our discussion. You know, you're right. We do need to get into the photographic anomalies. It's really the centerpiece of anyone's line of questioning about the authenticity of the Apollo record. What do you find most interesting, perhaps, in one of the gallery photos, or what do you find questionable about the Apollo record?
 
 [01:25:14] Caller 2 (Jay):  
-Well, I find, you know, I mean, of course, the discrepancy with the shadows converging and this type of thing, and then some of the video evidence of, of course, Buzz Aldrin coming down the ladder, where he's in a complete shadow, and all of a sudden a bright light comes on him and illuminates him.
+Well, I find, you know, I mean, of course, the discrepancy with the shadows converging and this type of thing, and then some of the video evidence of, of course, Buzz Aldrin coming down the ladder, where he's in a complete shadow, and all of a sudden a bright light comes on him and illuminates him. But I have-
 
 [01:25:32] Stephen Rorke:  
-But I have actually-
+Ah, actually, sir,
+
+[01:25:34] Caller 2 (Jay):  
+Yeah.
 
 [01:25:34] Stephen Rorke:  
-Sir, this is a perfect time. I have every intention of hearing what you say, but it's the perfect time to play that actual NASA audio of the ladder descent in darkness. It's only 17 seconds. It's cut 30, and it's the exact astronaut, the exact moment you're talking about when they say visibility is not too great. Descending ladder in darkness.
+This is a perfect time. I have every intention of hearing what you say, but it's the perfect time to play that actual NASA audio of the ladder descent in darkness. It's only 17 seconds. It's cut 30, and it's the exact astronaut, the exact moment you're talking about when they say visibility is not too great. Descending ladder in darkness.
 
 [01:25:55] Art Bell:  
 All right, let's do it.
@@ -562,12 +565,18 @@ Oh yeah, my understanding. Yeah, my understanding is that not all the NASA photo
 Yeah, I mean, it's possible, but I doubt if he was actually leaning on a ladder. The other, just one more point. I'll get off the air with you, but thank you for letting me come on. And of course, I don't believe there's any really real photograph of Neil Armstrong on the moon, is there?
 
 [01:29:38] Stephen Rorke:  
-Ah, there's a reflection in the visor of another astronaut that clearly shows Buzz. So yeah, I mean, there are photos of Neil, of-
+Ah, there's a reflection in the visor of another astronaut that clearly shows Buzz. So yeah, I mean, there are photos-
+
+[01:29:52] Art Bell:  
+Now, you mentioned-
 
 [01:29:53] Caller 2 (Jay):  
+Of Neil, of Neil Armstrong.
+
+[01:29:55] Art Bell:  
 Neil Armstrong.
 
-[01:29:54] Stephen Rorke:  
+[01:29:55] Stephen Rorke:  
 I'm sorry, yeah, Neil Armstrong. I apologize.
 
 [01:29:57] Caller 2 (Jay):  

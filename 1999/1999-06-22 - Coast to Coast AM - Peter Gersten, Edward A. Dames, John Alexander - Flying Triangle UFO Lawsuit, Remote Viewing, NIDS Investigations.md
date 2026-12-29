@@ -1724,7 +1724,19 @@ And the most meaningful element of humanity.
 No question about it, would be understood alone in this tent with observers a mile away, would be understood by them to be the key. In other words, we would have arisen. We would have risen to the occasion.
 
 [01:54:58] Edward A. Dames:  
-The occasion that would allow the next step, in our understanding, it would be a new carrot. The contact would arise probably with the mother and child, not necessarily. But by doing that, with our intent of here, we, you know, this is what we have to offer you. Think of and the fantasy stories where you stake out the virgin for the dragon. Right. You need to propitiate a dragon. In legends of old, you put a virgin out there. And these days we- a mother and child, which represents our knowledge of what is most important to our humanness and to humanity in general. Although we're starting to monkey with that these days, and that maybe you know that may cause our demise. But this whole system is presenting itself as a conundrum, a challenge. Think of the Sphinx with a riddle. The Sphinx has- it has a riddle. If you don't, or the troll, if you don't answer the troll's riddle, you can't cross the bridge, and he eats you. The Sphinx eats you if you can't answer the riddle. But if you answer it, you get the object of your desire. The king gives you his daughter if you answer the riddle. If you don't, your head's off. Those kinds of things. It's that kind of fantasy brought up to a much higher level, a level that may mean our survival or the survival of a good part of the human race, I suspect.
+The occasion that would allow the next step, in our understanding, it would be a new carrot. The contact would arise probably with the mother and child, not necessarily. But by doing that, with our intent of here, we, you know, this is what we have to offer you. Think of and the fantasy stories where you stake out the virgin for the dragon.
+
+[01:55:24] Art Bell:  
+Yeah.
+
+[01:55:24] Edward A. Dames:  
+Right?
+
+[01:55:25] Art Bell:  
+Yeah.
+
+[01:55:25] Edward A. Dames:  
+You need to propitiate a dragon. In legends of old, you put a virgin out there. And these days we- a mother and child, which represents our knowledge of what is most important to our humanness and to humanity in general. Although we're starting to monkey with that these days, and that maybe you know that may cause our demise. But this whole system is presenting itself as a conundrum, a challenge. Think of the Sphinx with a riddle. The Sphinx has- it has a riddle. If you don't, or the troll, if you don't answer the troll's riddle, you can't cross the bridge, and he eats you. The Sphinx eats you if you can't answer the riddle. But if you answer it, you get the object of your desire. The king gives you his daughter if you answer the riddle. If you don't, your head's off. Those kinds of things. It's that kind of fantasy brought up to a much higher level, a level that may mean our survival or the survival of a good part of the human race, I suspect.
 
 [01:56:26] Art Bell:  
 So then, this has to actually occur pretty soon, doesn't it?
@@ -1913,7 +1925,13 @@ Yes.
 Would have to. You know, if I were in Bob's place, I don't know that I can make that decision.
 
 [02:08:14] Edward A. Dames:  
-You know, I didn't think about that, and I know they, you know, that's a bunch of very responsible people. Yes, I don't know what to say, Art. I did- that did not- those things did not occur to me from my angle of attack, which is you know, via consciousness looking at the system, system's MOs, our MOs, and what would be required to initiate a new level of interaction. I didn't think about those administrative-
+You know, I didn't think about that, and I know they, you know, that's a bunch of very responsible people, but-
+
+[02:08:20] Art Bell:  
+Yes.
+
+[02:08:21] Edward A. Dames:  
+I don't know what to say, Art. I did- that did not- those things did not occur to me from my angle of attack, which is you know, via consciousness looking at the system, system's MOs, our MOs, and what would be required to initiate a new level of interaction. I didn't think about those administrative-
 
 [02:08:41] Art Bell:  
 Real-world problems.

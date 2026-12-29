@@ -484,11 +484,17 @@ I would think his motive, not that I should think about what he thinks, but real
 [00:37:23] Joel Martin:  
 You got it. That's exactly right.
 
-[00:37:25] Art Bell:  
-Okay.
+[00:37:24] Art Bell:  
+I do? Okay.
 
 [00:37:25] Joel Martin:  
-Yes, you do. Yes, you do. Okay. That's exactly right. And what he needed to do was find a forum. He needed an outlet for exactly what you just suggested. So he went to all of the major network affiliate stations in New York.
+Yes, you do. Yes, you do.
+
+[00:37:27] Art Bell:  
+Okay.
+
+[00:37:27] Joel Martin:  
+That's exactly right. And what he needed to do was find a forum. He needed an outlet for exactly what you just suggested. So he went to all of the major network affiliate stations in New York.
 
 [00:37:38] Art Bell:  
 Oh,
@@ -1716,7 +1722,13 @@ I've enjoyed you for years.
 Uh huh. Thank you.
 
 [02:09:32] Caller 6:  
-Aloha. Okay. Aloha. Art.
+Aloha. Okay.
+
+[02:09:33] Art Bell:  
+Yeah.
+
+[02:09:33] Caller 6:  
+Aloha, Art.
 
 [02:09:34] Art Bell:  
 Take care. All right. So, Bill, how about it?
