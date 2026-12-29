@@ -1406,7 +1406,7 @@ My feeling is similar to getting action on AIDS, similar to ending the Vietnam W
 Yeah. East of the Rockies, you're on the air with Peter Gorman. Good morning.
 
 [02:02:05] Caller 16 (Frenchy):  
-Good morning. Good morning, Peter.
+Good morning, Art. Good morning, Peter.
 
 [02:02:06] Art Bell:  
 Where are you, sir?

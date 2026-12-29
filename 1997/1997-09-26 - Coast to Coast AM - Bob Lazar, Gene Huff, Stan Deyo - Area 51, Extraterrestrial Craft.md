@@ -719,7 +719,16 @@ I did, yeah.
 What did he say?
 
 [01:06:22] Bob Lazar:  
-I don't remember. I think he said he gave me a shot of painkiller, Demerol, I believe it was, and he took a urine sample, a blood test, and he asked if I had any previous problems, anything strange, and you know obviously I said no, no, no. Certainly didn't mention anything about getting an injection in a strange place in the middle of desert.
+I don't remember. I think he said he gave me a shot of painkiller, Demerol, I believe it was, and he took a urine sample, a blood test, and he asked if I had any previous problems, anything strange, and you know obviously I said no, no, no. Certainly didn't mention anything about getting an injection
+
+[01:06:47] Art Bell:  
+Right.
+
+[01:06:47] Bob Lazar:  
+in a strange place in the middle of desert.
+
+[01:06:49] Art Bell:  
+Right.
 
 [01:06:50] Gene Huff:  
 Didn't they do X-rays or a CAT scan or something and find no kidney stones?

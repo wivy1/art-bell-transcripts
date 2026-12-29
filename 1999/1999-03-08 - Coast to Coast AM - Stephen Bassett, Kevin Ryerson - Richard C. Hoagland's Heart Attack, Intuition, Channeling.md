@@ -1217,7 +1217,13 @@ Unfortunately, yes. I have a very long drive, and listen to you on my drive.
 Yes, sir.
 
 [02:12:25] Caller 11:  
-I have to admit, I didn't hear much of the show, but I did hear the notions that our actions and our spirituality and our lack thereof affect the way the world reacts, and that the world, the earth, and of course its surrounding ecosystem reacts to our actions. What's in those manners?
+I have to admit, I didn't hear much of the show, but I did hear the notions that our actions and our spirituality and our lack thereof affect the way the world reacts, and that the world, the earth, and of course its surrounding ecosystem reacts to our
+
+[02:12:39] Art Bell:  
+Yes.
+
+[02:12:40] Caller 11:  
+actions, whatso- in those manners.
 
 [02:12:42] Art Bell:  
 Yes, sir.

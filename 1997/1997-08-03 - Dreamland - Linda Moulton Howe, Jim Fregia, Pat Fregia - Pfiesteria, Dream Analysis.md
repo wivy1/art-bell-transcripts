@@ -1865,7 +1865,7 @@ I could see the faces, but it as the demons were flying at the windows, it kept 
 All right, folks, we've got to cut it off here. I'm sorry, we're way short on time. Any comment for her?
 
 [02:51:43] Pat Fregia:  
-There are many books out with Mary, visionaries that have had prophetic information about this into the three days.
+There are many books out with Mary, visionaries that have had prophetic information about this into the three days of darkness.
 
 [02:51:50] Art Bell:  
 All right, listen, you two. Thank you very, very much. The Dream Team, Pat and Jim Fregia, and by the way, if you want their book and you want to know more, the book is $12.95. The video is $17.95. The book is called Know Your Dreams, Know Yourself. There's one eight hundred number that serves all. It's 1-800-247-6553. That's 1-800-247-6553. Good night, team.

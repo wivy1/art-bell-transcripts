@@ -878,7 +878,25 @@ Yeah. Oh yeah. Yeah.
 And I didn't knock back, and so it knocked back real hard. You know that last little bit that it just slammed it into the wall.
 
 [01:12:29] Art Bell:  
-I experienced that once here several months ago in the studios, Sandy. I'm telling you the truth now. All of a sudden there was a crash on my door. I mean I've got a studio inside my home, and there's nobody here. Some cats, right? And they were all asleep on the bed with my wife, and of course I didn't know that at the time. But I mean it's like in the movies where you see that horrible crash and a door bends inward. Oh yeah. I'm not saying it bent inward. It didn't. But I mean I thought my God, 200 pounds just hit that door. It was a big crash, and I ran over and opened the door, and there was absolutely nothing there. Ran across the house into the bedroom. My wife was asleep with all three cats sitting right there. So I know about these horrible knocks and bangs.
+I experienced that once here several months ago in the studios, Sandy. I'm telling you the truth now. All of a sudden there was a crash on my door. I mean I've got a studio inside my home.
+
+[01:12:44] Caller 6 (Sandy):  
+Uh-huh.
+
+[01:12:45] Art Bell:  
+And there's nobody here. Some cats, right?
+
+[01:12:47] Caller 6 (Sandy):  
+Uh-huh.
+
+[01:12:48] Art Bell:  
+And they were all asleep on the bed with my wife, and of course I didn't know that at the time. But I mean it's like in the movies where you see that horrible crash and a door bends inward.
+
+[01:12:58] Caller 6 (Sandy):  
+Oh yeah.
+
+[01:12:58] Art Bell:  
+I'm not- I'm not saying it bent inward. It didn't. But I mean I thought my God, 200 pounds just hit that door. It was a big crash, and I ran over and opened the door, and there was absolutely nothing there. Ran across the house into the bedroom. My wife was asleep with all three cats sitting right there. So I know about these horrible knocks and bangs.
 
 [01:13:18] Caller 6 (Sandy):  
 Same ghost, maybe.

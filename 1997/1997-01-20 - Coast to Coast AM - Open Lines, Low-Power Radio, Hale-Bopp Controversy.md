@@ -4123,7 +4123,13 @@ Yes, I will.
 Standard instruction number one: when you get on the air, turn your radio off.
 
 [03:15:02] Caller 57:  
-Hold on. Yeah, I started listening back in November. I think the Whitley Strieber show was the first show I listened to.
+Hold on.
+
+[03:15:03] Art Bell:  
+Okay.
+
+[03:15:03] Caller 57:  
+Yeah, I started listening back in November. I think the Whitley Strieber show was the first show I listened to.
 
 [03:15:10] Art Bell:  
 I see.
@@ -4357,10 +4363,10 @@ The comets and stuff.
 Right.
 
 [03:20:48] Caller 61:  
-So when we, being good people, have to go back and say, hey, you know, they came out. It was a hoax. We were defrauded. Everybody's all upset. You should have heard them going last night. Real embarrassing. The ones who were the holdouts, meaning the ones who didn't hear us being right and become Art Bell listeners, they said they told you you're right, weirdos, and they stopped listening to what we're talking about. And a lot of us believe that what we're talking about is kind of doing a public service in helping people out for what's coming. So the cost also is to-
+So when we, being good people, have to go back and say, hey, you know, they came out. It was a hoax. We were defrauded. Everybody's all upset. You should have heard them going last night. Real embarrassing. The ones who were the holdouts, meaning the ones who didn't hear us being right and become Art Bell listeners, they said they told you you're right, weirdos, and they stopped listening to what we're talking about. And a lot of us believe that what we're talking about is kind of doing a public service in helping people out for what's coming. So the cost also is to the-
 
 [03:21:17] Art Bell:  
-The cost. There is a cost, but on the other hand, consider the cost if at some- if this had been sort of all washed under the carpet and or swept under the carpet. I guess not washed under, sweeped under, and the truth had never come out or had come out in some other way. Then there would have been real damage. At least we are now seen as having followed the path as far as we can.
+The co- there is a cost, but on the other hand, consider the cost if at some- if this had been sort of all washed under the carpet and or swept under the carpet. I guess not washed under, sweeped under, and the truth had never come out or had come out in some other way. Then there would have been real damage. At least we are now seen as having followed the path as far as we can.
 
 [03:21:46] Caller 61:  
 Oh yeah, absolutely, absolutely. I'm talking more, I guess, in terms of why it's still being talked about, why we're so hot about it, and it's going on and on and on.

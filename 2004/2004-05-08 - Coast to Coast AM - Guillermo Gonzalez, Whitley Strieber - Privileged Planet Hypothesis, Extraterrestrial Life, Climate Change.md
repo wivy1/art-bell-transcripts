@@ -674,16 +674,22 @@ But yeah. But so you add that many more to get to how many? 20.
 Well, if you give a conservative 10% to each of the first 13, which are primarily astrophysical, then 10 to the or 0.1 to the 13th power is 10 to the minus 13. Light up a number of stars in the galaxy, 10 to the 11, that gives you 10 to the minus 1. If you just assume 10% for each one, so I think some of them are much less than 10%. So in my personal opinion, we're alone in the galaxy, at least as far as an intelligent civilization is concerned. But I can't say that for the entire universe. I can't say that we're alone.
 
 [00:59:38] Art Bell:  
-I'm still. You went through the numbers very quickly. Yeah. What does that mean?
+I'm still. You went through the numbers very quickly.
 
-[00:59:44] Guillermo Gonzalez:  
+[00:59:41] Guillermo Gonzalez:  
 Yeah.
 
+[00:59:42] Art Bell:  
+What does that mean?
+
+[00:59:44] Guillermo Gonzalez:  
+Yeah. So-
+
 [00:59:44] Art Bell:  
-Break it down for me. Yeah.
+Break it down for me.
 
 [00:59:46] Guillermo Gonzalez:  
-So the factors include such things as being in the right distance from the host star, so you can have liquid water on the surface of the planet.
+Yeah. So the factors include such things as being in the right distance from the host star, so you can have liquid water on the surface of the planet.
 
 [00:59:54] Art Bell:  
 Right.
@@ -1821,7 +1827,13 @@ Really?
 Yeah.
 
 [02:23:51] Art Bell:  
-I guess I should talk to one of them. Yeah. Be very interesting. International line, you're on the air with Professor Gonzalez. Hello. Hello. Hello. Yes, sir.
+I guess I should talk to one of them. Yeah. Be very interesting. International line, you're on the air with Professor Gonzalez. Hello. Hello.
+
+[02:24:00] Caller 6:  
+Hello.
+
+[02:24:00] Art Bell:  
+Yes, sir.
 
 [02:24:01] Caller 6:  
 Yes. Hi.
@@ -2172,13 +2184,19 @@ Moreland.
 Last crazy, way out there point possibility. If it served from a theistic point of view, if it served a God's purpose, communicating with other civilizations out there via the speed of intercessory prayer, which could be instantaneous.
 
 [02:44:03] Art Bell:  
-Okay. Well, you're right. That's way out there. Yeah.
+Okay. Well, you're right. That's way out there.
 
 [02:44:05] Guillermo Gonzalez:  
-That one, I don't know. I want to speculate on that one.
+Yeah. That one, I don't- I don't know I want to speculate on that one.
 
 [02:44:10] Art Bell:  
-Okay. We were working on the speed of gravity here a couple weeks ago. Now, speed of prayer. West of the Rockies, you're on the air with Professor Gonzalez. Hello.
+Okay.
+
+[02:44:11] Guillermo Gonzalez:  
+Yeah.
+
+[02:44:12] Art Bell:  
+We were working on the speed of gravity here a couple weeks ago. Now, speed of prayer. West of the Rockies, you're on the air with Professor Gonzalez. Hello.
 
 [02:44:19] Caller 10 (Anne):  
 Hi, Art. Hi. How are you?

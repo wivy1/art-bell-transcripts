@@ -1825,10 +1825,10 @@ Uh huh.
 But there, there's one about 75 miles south of us.
 
 [01:49:03] Art Bell:  
-All right, that's right. I believe there is a big one, but it's not gone in a long, long time. Right. Yeah.
+All right, that's right. I believe there is a big one, but it's not gone in a long, long time.
 
 [01:49:09] Caller 18 (Tyrone):  
-They said it's been over 100 years.
+Right. Yeah, they said it's been over 100 years.
 
 [01:49:11] Art Bell:  
 That was the earthquake, I believe, that changed the course of the Mississippi, wasn't it? Yes.
@@ -3145,7 +3145,19 @@ Yeah, I thought it was weird that they were denying that, and I thought, plus th
 I rather doubt that. Again, I think the Occam's Razor principle is operative here. Early in the day, I posted a Chicago Tribune story that I thought was right on the money, on my website, and then I thought that was rather confirmed by the CNN story indicating that there was a thrust reversal right up, and it was disabled. They said in Los Angeles. Now, you never know about these stories, but It would seem to me if the thrust reverser were deployed in mid-flight, it is one thing that could do exactly what occurred, and that is take an airplane at 33,000 feet, moving 550 miles an hour or so, and send it straight down to the sea in 36 seconds. It would do that, but not too many other things in the world would. East of the Rockies, you're on the air. Hello.
 
 [02:44:00] Caller 41 (Brian):  
-Hello. Hello. Hi. Hi. Is Arthur?
+Hello?
+
+[02:44:01] Art Bell:  
+Hello.
+
+[02:44:02] Caller 41 (Brian):  
+Hi.
+
+[02:44:02] Art Bell:  
+Hi.
+
+[02:44:03] Caller 41 (Brian):  
+Is Art there?
 
 [02:44:06] Art Bell:  
 I'm the only one here, actually. So. Yes.

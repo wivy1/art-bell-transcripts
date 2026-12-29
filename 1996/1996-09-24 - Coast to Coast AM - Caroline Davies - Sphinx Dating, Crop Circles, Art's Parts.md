@@ -2306,10 +2306,7 @@ That's what makes them so spectacular and beautiful.
 All right, east of the Rockies, you're on the air with Caroline Davies. Hi.
 
 [02:16:25] Caller 29:  
-Hi.
-
-[02:16:26] Caller 29:  
-This is [unclear: Rory], and I'm calling from St. Louis, Missouri.
+Hi, Art. This is [unclear: Rory], and I'm calling from St. Louis, Missouri.
 
 [02:16:29] Art Bell:  
 Yes, sir.

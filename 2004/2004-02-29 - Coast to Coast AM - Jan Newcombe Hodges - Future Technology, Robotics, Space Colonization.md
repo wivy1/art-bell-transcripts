@@ -3072,7 +3072,13 @@ It's so far down that.
 West of the Rockies, you're on the air with Jan Hodges. Hello.
 
 [02:43:19] Caller 21:  
-Hi. Hi. Hello.
+Hi.
+
+[02:43:21] Art Bell:  
+Hi.
+
+[02:43:21] Caller 21:  
+Hello.
 
 [02:43:22] Art Bell:  
 Hello.

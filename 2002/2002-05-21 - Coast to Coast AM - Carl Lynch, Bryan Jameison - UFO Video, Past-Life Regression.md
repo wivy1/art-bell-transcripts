@@ -2144,10 +2144,16 @@ Yeah, I don't know anything.
 I don't find that we're learning an awful lot. When you get right down to it, you know, theoretically, in the beginning we were you know one step removed from primates, and you know we use our stone clubs on each other and did a lot of raping and pillaging and were absolutely thoughtless about our actions, the effect of our actions on other people, and then slowly through the centuries we are supposed to evolve into Buddha consciousness or Christ consciousness, and then we don't have to come back here anymore. That's the belief. But I had I found people back in the caves that are a hell of a lot more spiritually advanced than people out of a monastery today. In those days, you needed each other and you respected life more.
 
 [02:12:24] Art Bell:  
-Hi, first-time caller line. You're on the air with Bryan Jameison. Good morning.
+All right, first-time caller line. You're on the air with Bryan Jameison. Good morning.
 
 [02:12:28] Caller 7:  
-Hi. Hi, Art Bell. And I guess Mr. Jameison, I wish to compliment you on your soulmate opinion that you had, or with your wife. I think that's very accurate.
+Hi.
+
+[02:12:29] Art Bell:  
+Hi.
+
+[02:12:29] Caller 7:  
+Art Bell. And I guess Mr. Jameison, I wish to compliment you on your soulmate opinion that you had, or with your wife. I think that's very accurate.
 
 [02:12:41] Art Bell:  
 In my case, sir, it's not an opinion. It's an absolute belief.

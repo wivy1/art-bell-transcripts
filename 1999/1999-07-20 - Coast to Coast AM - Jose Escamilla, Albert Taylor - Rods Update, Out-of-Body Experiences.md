@@ -1738,7 +1738,13 @@ Yes.
 Yep, the BayGen is great. Well, anyway, do you have a question for Al?
 
 [02:08:37] Caller 4:  
-Yes, I do. I had an experience that happened several years ago, and it's a little bit different than what your guest has been talking about tonight. But I thought he might have something he could explain to me or add to it.
+Yes, I do. I had an experience that happened several years ago,
+
+[02:08:41] Albert Taylor:  
+Mm-hmm.
+
+[02:08:42] Caller 4:  
+and it's a little bit different than what your guest has been talking about tonight. But I thought he might have something he could explain to me or add to it.
 
 [02:08:53] Art Bell:  
 All right.
@@ -1750,7 +1756,22 @@ I had some guests at my home. One was a professor from University of Washington.
 Unconscious?
 
 [02:09:24] Caller 4:  
-Well, see, I don't know what happened. It just felt like there was a big vacuum cleaner, giant vacuum cleaner on my back, and I was being sucked up out of my body. And then I was kind of hovering over, watching what's going on. He ran over to me, and obviously he must have known what was going on because I sure didn't. He was yelling, "Don't do this! Don't do this! Don't leave me! You come back here right now!" And that's what he was saying: "Come back here right now," and then, "Draw your strength from me." And he just laid down and they threw blankets over me and stuff like that, and I just watched what was going on. But it was so strange because they had that, like I said, a giant vacuum cleaner sucking me up out, and then-
+Well, see, I don't know what happened. It just felt like there was a big vacuum cleaner, giant vacuum cleaner on my back,
+
+[02:09:34] Albert Taylor:  
+Uh-huh.
+
+[02:09:34] Caller 4:  
+and I was being sucked up out of my body. And then I was kind of hovering over, watching what's going on.
+
+[02:09:43] Albert Taylor:  
+Mm.
+
+[02:09:43] Art Bell:  
+Wow.
+
+[02:09:43] Caller 4:  
+He ran over to me, and obviously he must have known what was going on because I sure didn't. He was yelling, "Don't do this! Don't do this! Don't leave me! You come back here right now!" And that's what he was saying: "Come back here right now," and then, "Draw your strength from me." And he just laid down and they threw blankets over me and stuff like that, and I just watched what was going on. But it was so strange because they had that, like I said, a giant vacuum cleaner sucking me up out, and then-
 
 [02:10:14] Art Bell:  
 Wow.
@@ -2029,7 +2050,13 @@ You're on.
 Yes, you are.
 
 [02:26:27] Caller 7:  
-Okay, Mr. Taylor. You said it's possible for interplanetary travel through out-of-body experience, right? Okay, is it possible to contact other life forms through this experience?
+Okay, Mr. Taylor. You said it's possible for interplanetary travel through out-of-body experience, right?
+
+[02:26:35] Albert Taylor:  
+Mm-hmm.
+
+[02:26:36] Caller 7:  
+Okay, is it possible to contact other life forms through this experience?
 
 [02:26:42] Albert Taylor:  
 I can only say that it is possible. It is possible for you to perceive. Whether they can communicate with you, I don't know about the life forms.
@@ -2371,7 +2398,19 @@ Hi, Bob.
 Hi, Bob.
 
 [02:38:28] Caller 12 (Bob):  
-Okay, this has been happening to me for about two years. You know what we were talking about. I've had, you know, I've had the vibration coming out of that, but I've never quite come out of the body yet. Get kind of nervous about it just before that happens. But and then I've also had, you know, the you hear the voices just before it happens too.
+Okay, this has been happening to me for about two years. You know what we were talking about. I've had, you know, I've had the vibration coming out of that, but I've never quite come out of the body yet.
+
+[02:38:42] Albert Taylor:  
+Mm-hmm.
+
+[02:38:43] Caller 12 (Bob):  
+Get kind of nervous about it just before that happens.
+
+[02:38:46] Albert Taylor:  
+Mm-hmm.
+
+[02:38:47] Caller 12 (Bob):  
+But and then I've also had, you know, the you hear the voices just before it happens too.
 
 [02:38:52] Albert Taylor:  
 Right.
@@ -2638,7 +2677,25 @@ It kind of stopped.
 Mm.
 
 [02:52:44] Caller 14:  
-Or well, like that loud hum became the soft buzz. It just became like a dull hum. And since I was about 16, I'm 34 now. Since I was about 16, I've only had two experiences that I remember. One was sleeping, and I went to Australia for two weeks and woke up six hours later, didn't know why I didn't have a tan. And then after my grandfather passed away, I had a visitation from him.
+Or well, like that loud hum became the soft buzz. It just became like a dull hum.
+
+[02:52:52] Albert Taylor:  
+Mm-hmm.
+
+[02:52:54] Caller 14:  
+And since I was about 16, I'm 34 now. Since I was about 16, I've only had two experiences that I remember. One was sleeping, and I went to Australia for two weeks
+
+[02:53:07] Albert Taylor:  
+Mm-hmm.
+
+[02:53:08] Caller 14:  
+and woke up six hours later, didn't know why I didn't have a tan.
+
+[02:53:12] Albert Taylor:  
+Mm-hmm.
+
+[02:53:13] Caller 14:  
+And then after my grandfather passed away, I had a visitation from him.
 
 [02:53:19] Albert Taylor:  
 Excellent.

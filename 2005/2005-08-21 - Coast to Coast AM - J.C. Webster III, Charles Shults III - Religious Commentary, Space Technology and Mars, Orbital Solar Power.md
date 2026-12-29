@@ -795,7 +795,7 @@ Well, that's a boldface lie, because it was stolen from God by the devil's peopl
 I've had enough.
 
 [00:29:14] Art Bell:  
-Okay. Right. Thank you very much. Have a good morning.
+Okay. All right. Thank you very much. Have a good morning.
 
 [00:29:17] Caller 3:  
 Goodbye.

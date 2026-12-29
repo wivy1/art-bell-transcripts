@@ -1348,10 +1348,10 @@ And so you've rewritten your own program.
 You've rewritten your program, and it's not doing it through talking to the subconscious. It has nothing to do with that. In sense, you first have to get into the brain balanced state. That's like pushing a record button, and when because when we learn our experiences, those early ones, especially, we are in a brain balanced state. So every experience has both like a logical component and an emotional component. If you then get older, and after you get out of that childhood age, you don't really stay in a brain balanced state. You're either in the emotional side or the logic side. Well, here's the point: try to adjust. You know, if you're in the logic side of your brain and you're trying to change a program, you haven't dealt with the emotional side of it because that's not operating now. And vice versa, if you're in the emotional side, then the logical things what happen don't make sense. And so and the issue is, brain balance opens up a window which leads to a status that's similar to super learning, and you actually can download a belief that will rewrite a database, and it usually takes about five minutes for each particular belief statement that you need to correct about the value of your life and who you really are-the divinity within you, which has been beaten out of you in that sense.
 
 [02:48:15] Art Bell:  
-That's amazing. All right, East of the Rockies, you're on the air with Dr. Lipton.
+That's amazing. All right, East of the Rockies, you're on the air with Dr. Lipton. Hi.
 
-[02:48:19] Caller 6:  
-Hi. Good morning, guys. I want to wish you both health and happiness.
+[02:48:20] Caller 6:  
+Good morning, guys. I want to wish you both health and happiness.
 
 [02:48:23] Art Bell:  
 Thank you.

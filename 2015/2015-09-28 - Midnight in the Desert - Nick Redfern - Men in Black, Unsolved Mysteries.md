@@ -222,10 +222,16 @@ Well, you know, people are funny. I mean, they say, "Ah, man, he gave in." But i
 Well, I think they would. I think they would leave it alone, maybe. But I mean, I'm the sort of character when you know, if somebody says, "Don't do this," it's like a red rag to a bull, as they say. You know what I mean?
 
 [00:41:59] Art Bell:  
-I do. But when it's family, when it's family-
+I do. But when- but when it's family,
+
+[00:42:01] Nick Redfern:  
+I'm sort of one of these people, I don't-
+
+[00:42:03] Art Bell:  
+When it's family, Nick-
 
 [00:42:03] Nick Redfern:  
-That's true. Yeah, I mean, it's one thing to investigate UFOs; it's another thing to have your family threatened. So, you know, I do understand that. Equally, I also think, you know, that I would like to think if they ever sort of knocked on my door, I would stand up to them. But one of the interesting things-and again, we parallel what David Jacobs says-is that the men in black seem to have the ability to affect people's minds. You know, not just mind reading, but mind control, almost, to where the person essentially becomes like a slave during the interrogation. And
+Well, that's true. Yeah, I mean, it's one thing to investigate UFOs; it's another thing to have your family threatened. So, you know, I do understand that. Equally, I also think, you know, that I would like to think if they ever sort of knocked on my door, I would stand up to them. But one of the interesting things-and again, we parallel what David Jacobs says-is that the men in black seem to have the ability to affect people's minds. You know, not just mind reading, but mind control, almost, to where the person essentially becomes like a slave during the interrogation. And
 
 [00:42:40] Art Bell:  
 Ding, ding, ding.

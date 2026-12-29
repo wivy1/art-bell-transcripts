@@ -52,7 +52,13 @@ So asking callers who have serious knowledge about this to call in, if not today
 Well, okay. I mean, I hope you're right. I hope there is serious knowledge about this out there, but right now, I don't think there is. Could Saddam Hussein have done that? Well, yeah, heck yeah, sure he could have. He could have done a lot of things. I mean, these things could be buried so deep nobody's going to find them. I don't know. I don't know. I don't know about the whole thing right now. I don't know why we're going to war. Not specifically. I have a general idea that we think that there's weapons of mass destruction, you know, being hidden. But before the first American troops have to stomp across Iraqi soil, we really ought to know fairly specifically why we're doing it. I think. East of the Rockies, you're on the air. Hello.
 
 [00:25:44] Caller 2:  
-All right. Hi. Hi, I'm calling from Canada. I prefer not to give my name, if that's okay.
+Art?
+
+[00:25:45] Art Bell:  
+Hi.
+
+[00:25:45] Caller 2:  
+Hi, I'm calling from Canada. I prefer not to give my name, if that's okay.
 
 [00:25:49] Art Bell:  
 Well, sure, it's okay. But I mean, you must be going to say something that you don't want to be responsible for, then.

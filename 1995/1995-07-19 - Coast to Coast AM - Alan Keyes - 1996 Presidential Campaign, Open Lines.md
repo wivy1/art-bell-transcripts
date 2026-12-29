@@ -172,7 +172,13 @@ That's right. So the mother cannot be forced to give up her life, and since she 
 That does not mean that one could not counsel her as to what the moral choice might be, especially as a parent. You know, I think parents, when we put ourselves in the way of having children, are also putting ourselves in the way of the obligation to risk our lives for their sake. But that is not something I believe that the state can coerce. And so, in that situation, you have to make, in this case, an exception where the there is a direct threat to the physical life of the mother.
 
 [00:14:22] Art Bell:  
-All right, you are very strictly then pro-life. I think we've defined that here in the last few moments. Suppose you were to be the Republican candidate running against Bill Clinton. The polls all show, and the American liberal press constantly repeats them, that about two-thirds of the American people are pro-choice.
+All right, you are very strictly then pro-life. I think we've defined that here in the last few moments. Suppose you were to be the Republican candidate running against Bill Clinton.
+
+[00:14:35] Alan Keyes:  
+Mm-hmm.
+
+[00:14:36] Art Bell:  
+The polls all show, and the American liberal press constantly repeats them, that about two-thirds of the American people are pro-choice.
 
 [00:14:46] Alan Keyes:  
 That's not true. The only way they reach that figure is by including as pro-choice rape, incest, life of the mother exception makers, and they are not pro-choice. They are pro-life.
@@ -648,7 +654,13 @@ Hey, I wanted to comment on those Waco hearings.
 Yes.
 
 [01:14:19] Caller 3 (Jerry):  
-No surprise there, I suppose. But I thought it was very inappropriate to have this poor little girl testify today. I did not think that was germane to what this hearing should be finding about, since there was no jurisdiction on the part of the federal government to pursue any of this line of questioning.
+No surprise there, I suppose. But I thought it was very inappropriate to have this poor little girl testify today.
+
+[01:14:26] Art Bell:  
+Why?
+
+[01:14:26] Caller 3 (Jerry):  
+I did not think that was germane to what this hearing should be finding about, since there was no jurisdiction on the part of the federal government to pursue any of this line of questioning.
 
 [01:14:38] Art Bell:  
 I, I think nevertheless, though, Jerry, it had impact. It did on me.

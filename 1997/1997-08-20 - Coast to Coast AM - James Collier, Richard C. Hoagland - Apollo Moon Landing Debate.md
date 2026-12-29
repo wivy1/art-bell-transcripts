@@ -1850,7 +1850,19 @@ And they had incredible difficulty pounding it in a few feet away in other place
 Then how? There's another question we're going to deal with, but that's geology. But let me go to something else here because that's going to be a debate. Those people who want to believe that a 10,000-pound down thrust engine holding up tons of metal on the moon isn't going to blow away a crater under the Apollo 16 shot of it that's in everybody's book in their home that they can go look at
 
 [02:00:30] Richard C. Hoagland:  
-Crater on any of the missions. Look at Apollo 11. Look at 12. Look at 14. It didn't blow a crater, right? Huh?
+It didn't blow a crater on any of the missions.
+
+[02:00:32] James Collier:  
+They what?
+
+[02:00:32] Richard C. Hoagland:  
+Look at- look at Apollo 11. Look at 12. Look at 14. Look at 15.
+
+[02:00:36] James Collier:  
+It didn't blow a crater, right?
+
+[02:00:37] Richard C. Hoagland:  
+Huh?
 
 [02:00:38] James Collier:  
 Didn't? It never blew a crater.
@@ -3029,7 +3041,13 @@ Well, let's not do to the degree of dead air.
 All right, I'll concede that to you now.
 
 [03:16:38] Richard C. Hoagland:  
-What I want to know from NASA is why they have lied about details of an extraordinary project, including what we found. What you seem to be focused on is hanging them for never doing it at all and avoiding looking at the evidence. You have a prejudice against glass houses on the moon.
+What I want to know from NASA is why they have lied about details of an extraordinary project, including what we found.
+
+[03:16:48] James Collier:  
+Right.
+
+[03:16:48] Richard C. Hoagland:  
+What you seem to be focused on is hanging them for never doing it at all and avoiding looking at the evidence. You have a prejudice against glass houses on the moon.
 
 [03:16:59] James Collier:  
 Yes.

@@ -98,7 +98,13 @@ Everything that has been reported to the police, it's been exactly the same way.
 Is that some people are reporting this strange creature with the spines running from the head down the back and with these large red eyes?
 
 [00:15:36] Eddie Deese Conde (recording):  
-Okay, you know, looking at a a bullfrog, the way the back of a bullfrog with the with the stuff like that. Right. This is the kind of creature we're talking about that people have seen. They describe this kind of material that this animal is sort of made out of. Reminds them of a frog. It could be a giant frog, a flying giant frog with sort of mixed with maybe a monkey or something. It's gonna be something that was created. It could be in an laboratory or something. It's something that very strange. And everybody describes the same kind of lumpy type, big claws, big eyes. We had just three weeks ago, two weeks ago, we had a whole henhouse that lost 79 chickens and one and one shot deal one night. They lost the whole 79 chickens.
+Okay, you know, looking at a a bullfrog, the way the back of a bullfrog with the with the stuff like that.
+
+[00:15:48] Linda Moulton Howe (recording):  
+Right.
+
+[00:15:48] Eddie Deese Conde (recording):  
+This is the kind of creature we're talking about that people have seen. They describe this kind of material that this animal is sort of made out of. Reminds them of a frog. It could be a giant frog, a flying giant frog with sort of mixed with maybe a monkey or something. It's gonna be something that was created. It could be in an laboratory or something. It's something that very strange. And everybody describes the same kind of lumpy type, big claws, big eyes. We had just three weeks ago, two weeks ago, we had a whole henhouse that lost 79 chickens and one and one shot deal one night. They lost the whole 79 chickens.
 
 [00:16:38] Linda Moulton Howe (recording):  
 Did the chickens have the same holes?
@@ -353,7 +359,25 @@ It is indeed. Good evening, everybody. I'm Art Bell. My guest is Moira Timms, an
 Back now to Moira Timms. Moira,
 
 [00:40:10] Moira Timms:  
-Hello, Art. Hi. Yes, I was just finishing up telling you something about personal action, and I just wanted to make the point about that because some years ago there was a study done of school children, and many of them felt depressed because they didn't feel that they would really necessarily grow up to be adults or see much adulthood, and this was because of the nuclear shadow. Yes. And so much of the success of peace work that has been done that reduces people's fear levels is to get them involved in participating in the solution. You see, when you are active for something that's part of the, you know, problem solving, then that takes the edge off the fear and off the sense of being a sitting duck. You see.
+Hello, Art.
+
+[00:40:11] Art Bell:  
+Hi.
+
+[00:40:11] Moira Timms:  
+Yes, I was just finishing up telling you something about personal action, and I just wanted to make the point about that.
+
+[00:40:20] Art Bell:  
+Please.
+
+[00:40:20] Moira Timms:  
+Because some years ago there was a study done of school children, and many of them felt depressed because they didn't feel that they would really necessarily grow up to be adults or see much adulthood, and this was because of the nuclear shadow.
+
+[00:40:35] Art Bell:  
+Yes.
+
+[00:40:36] Moira Timms:  
+And so much of the success of peace work that has been done that reduces people's fear levels is to get them involved in participating in the solution. You see, when you are active for something that's part of the, you know, problem solving, then that takes the edge off the fear and off the sense of being a sitting duck. You see.
 
 [00:40:56] Art Bell:  
 I remember when I was young, Moira. I'm 50 now, so I grew up through the Cold War. My little sister used to cry at night. She was convinced there was going to be a nuclear holocaust and that she would never grow up. So she was one of them.
@@ -716,16 +740,16 @@ Well, just because some people want to hear all science, that's what's real to t
 Now that that comment, I don't understand. One first, see, I may ask a question. I do not understand what you just said.
 
 [01:08:58] Moira Timms:  
-My perception is that Christians only want Jesus to say what is so. If somebody else says the same thing as Jesus, they take argument with it. And I am saying there's one truth, and Jesus spoke it. But other people spoke it too in its essential elements. And so I don't believe that we have to be exclusive about
+My perception is that Christians only want Jesus to say what is so. If somebody else says the same thing as Jesus, they take argument with it. And I am saying there's one truth, and Jesus spoke it. But other people spoke it too in its essential elements. And so I don't believe that we have to be exclusive about the truth.
 
 [01:09:21] Caller 1:  
-The truth. So that you're saying that other people can be prophets.
+So that you're saying that other people can be prophets.
 
 [01:09:25] Moira Timms:  
-Yes. Okay.
+Yes.
 
-[01:09:26] Caller 1:  
-Then would you agree that the test of a true prophet is 100% accuracy?
+[01:09:25] Caller 1:  
+Okay. Then would you agree that the test of a true prophet is 100% accuracy?
 
 [01:09:32] Moira Timms:  
 No.

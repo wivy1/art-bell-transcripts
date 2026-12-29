@@ -223,8 +223,8 @@ And judging from just from the road tracks, I'm estimating here, but I'd say it'
 [00:09:55] Art Bell:  
 You're judging that based on the width of the path or whatever you want to call it.
 
-[00:10:01] Caller 1 (Thomas):  
-Tracks coming in,
+[00:09:57] Caller 1 (Thomas):  
+The trail of the vehicle tracks coming in,
 
 [00:10:02] Art Bell:  
 Yeah.
@@ -3075,7 +3075,13 @@ The capabilities of your automatic or atomic vehicles. For example, if you had a
 As sadly Brett Favre's father just appears to have. By the way, yes, late breaking news, and the car, of course, crashed and ran off the roadway.
 
 [02:19:48] Caller 10:  
-Exactly. Would your atomic vehicles be able to read the fact that a human was suffering a severe medical condition? Right. Be able to gain control of the vehicle, notify, say, like OnStar, which seems to be the GPS major thing, and notify that it's having this type of emergency situation. Drive the vehicle to the hospital.
+Exactly. Would your atomic vehicles be able to read the fact that a human was suffering a severe medical condition?
+
+[02:19:57] Art Bell:  
+Right.
+
+[02:19:58] Caller 10:  
+Be able to gain control of the vehicle, notify, say, like OnStar, which seems to be the GPS major thing, and notify that it's having this type of emergency situation. Drive the vehicle to the hospital.
 
 [02:20:13] Art Bell:  
 All right. Well, all superb questions, and I think the answers are yes. That's pretty much what you described at the beginning of the program, isn't it, Ron?
@@ -3576,10 +3582,16 @@ Ah. Oh. My guess is real practical.
 Yes, real practical. In fact, that's one of the market segments we're looking at. We're forming an alliance with somebody who already does enhanced mobility controls for vehicles right now as a marketing alliance for what we're planning, so we see that people who are blind and people who are handicapped literally can have it handled for them, and that would be great.
 
 [02:45:59] Caller 13:  
-Well, that's wonderful because I
+Well, that's wonderful because I-
 
 [02:46:00] Ron Fink:  
-Just a whole new- I'm sorry. Imagine a whole new level of freedom that can be yours if you're impaired in any way. You can still do whatever it is that you want that you can't do now. I think that would be one of the ways that this enhances freedom. A good example.
+Just a whole new-
+
+[02:46:00] Caller 13:  
+I'm sorry.
+
+[02:46:01] Ron Fink:  
+A whole- imagine a whole new level of freedom that can be yours if you're impaired in any way. You can still do whatever it is that you want that you can't do now. I think that would be one of the ways that this enhances freedom. A good example.
 
 [02:46:20] Art Bell:  
 Boy, I certainly agree with that right down the line, and for her, of course, it would be oh the incredible amount of freedom that comes with able to go places, gosh. All right, listen. Do you have any? Do you want to give out your email address? You're welcome to if you do. Or your do you have a website? Or have you written a book? Or

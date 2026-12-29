@@ -2741,10 +2741,16 @@ I do.
 Yes, you do. Believe it or not. Anyway, they go into a lot of this very esoteric and secret societies and things. But when you start reading it, you can. I see where he's linking it. But then again, how many people would read that type of arcane?
 
 [03:00:52] Art Bell:  
-There is one grand exception that I really enjoyed. Do you remember the Old Navy stores? Yeah,
+There is one grand exception
 
-[03:01:00] Caller 19:  
-Yeah.
+[03:00:55] Caller 19:  
+Mm-hmm.
+
+[03:00:55] Art Bell:  
+that I really enjoyed. Do you remember the Old Navy stores?
+
+[03:00:59] Caller 19:  
+Yeah, yeah.
 
 [03:01:00] Art Bell:  
 That was incredible.

@@ -331,7 +331,13 @@ Really a lot of reports coming out of Mexico, and a lot of those have been logge
 All right. Since we're on that subject, are there any good videos or even fair videos of what we're talking about right now? Something that it would be a flying cryptid. Has anybody caught it on camera or on video?
 
 [00:55:22] Ken Gerhard:  
-You know, in terms of the flying humanoids, there are several videos that can be found on online, and these were made by Mexican UFO researchers, and these are referred to as unidentified flying humanoids (UFHs). Now, the videotape quality is not that great. Essentially, what you are going to see in these videotapes are, you are going to see a manlike figure. I mean, you can definitely make out two legs hanging down, two arms hanging down. But these are very different from the Mothman. They don't have any wings or any visible means of propulsion. But these figures, whatever they are, essentially hovering around or flying around high up in the atmosphere, and they have been videotaped in many locations around Mexico, going back to the year 2000, and again in areas where UFOs have been reported as well. So, I do cover these in the book because they do seem to be related in many ways to the Mothman type figure. Although they do not have wings or any visible way to fly, they're just merely up there, very high in the air, flying around.
+You know, in terms of the flying humanoids, there are several videos that can be found on online, and these were made by Mexican UFO researchers, and these are referred to as unidentified flying humanoids (UFHs). Now, the videotape quality is not that great. Essentially, what you are going to see in these videotapes are, you are going to see a manlike figure. I mean, you can definitely make out two legs hanging down, two arms hanging down. But these are very different from the Mothman. They don't have any wings or any visible means of propulsion. But these figures, whatever they are, essentially hovering around or flying around high up in the atmosphere, and they have been videotaped in many locations around Mexico, going back to the year 2000, and again in areas where UFOs have been reported as well.
+
+[00:56:13] Art Bell:  
+Okay.
+
+[00:56:13] Ken Gerhard:  
+So, I do cover these in the book because they do seem to be related in many ways to the Mothman type figure. Although they do not have wings or any visible way to fly, they're just merely up there, very high in the air, flying around.
 
 [00:56:26] Art Bell:  
 Okay, since you're in San Antone, please comment for me on the chupacabra because when I was on the air, you know, a decade or two ago, the chupacabra thing was actually going on at the time. I saw some pretty awful pictures of what the chupacabra did, and pictures that were represented to be a chupacabra. What do you know about that thing?
@@ -801,7 +807,13 @@ So you know, again, it's a question of how long ago whatever Sasquatch or Bigfoo
 Okay, well, that brings another question in mind. Caller, hold on one second. I'll bring you back. I know that they found hair. I know that they found other, you know, leavings from Bigfoot. Have they ever done a DNA analysis?
 
 [01:45:43] Ken Gerhard:  
-Well, there are controversial claims of DNA analysis that have been out there now for a few years. A geneticist from Texas claims that she's actually collected Sasquatch DNA from, I believe, three different sources, and that she has mapped that DNA, and that it indicates similar to what this gentleman is inferring. I think some type of hybrid between a human and some type of archaic hominid. But DNA is obviously it's a comparative science, so you know if you don't have a source type of a Sasquatch DNA, then you have no basis for comparison. So if someone produces DNA and says it's from a Sasquatch, there's no archetype that you refer to, so it's you know it's a bit of a circular type of-
+Well, there are controversial claims of DNA analysis that have been out there now for a few years. A geneticist from Texas claims that she's actually collected Sasquatch DNA from, I believe, three different sources, and that she has mapped that DNA, and that it indicates similar to what this gentleman is inferring. I think some type of hybrid between a human and some type of archaic hominid.
+
+[01:46:12] Art Bell:  
+Okay.
+
+[01:46:13] Ken Gerhard:  
+But DNA is obviously it's a comparative science, so you know if you don't have a source type of a Sasquatch DNA, then you have no basis for comparison. So if someone produces DNA and says it's from a Sasquatch, there's no archetype that you refer to, so it's you know it's a bit of a circular type of-
 
 [01:46:38] Art Bell:  
 I get it. All right.

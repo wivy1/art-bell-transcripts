@@ -1306,7 +1306,7 @@ Yeah, she'd be out there twitching on the doorknob.
 [01:15:15] Caller 16:  
 You're cruel, Art. You're cruel.
 
-[01:15:17] Caller 16:  
+[01:15:17] Jane Bell:  
 Yes.
 
 [01:15:17] Art Bell:  
@@ -1399,7 +1399,7 @@ I'm calling. Have you ever seen a UFO?
 [01:16:52] Art Bell:  
 Oh my!
 
-[01:16:52] Jane Bell:  
+[01:16:52] Caller 18:  
 Yes.
 
 [01:16:53] Jane Bell:  
@@ -1648,10 +1648,7 @@ Thank you, Don.
 My question to you is, do you have the same fascination with the nether world that your son does?
 
 [01:22:38] Jane Bell:  
-Yes.
-
-[01:22:39] Caller 22 (Don):  
-Yes.
+Yes. Yes.
 
 [01:22:40] Caller 22 (Don):  
 Do you? So it is somewhat hereditary there, or have you discussed it with him?
@@ -2212,10 +2209,10 @@ Well, that's the way I go. Maybe, maybe not. But you can answer for yourself.
 Well, I do the same thing. I take some with a grain of salt. I try to keep an open mind. I find it all fascinating to listen to.
 
 [01:41:05] Art Bell:  
-Yeah, that's a good answer. I mean, that's really me too. I don't take anything as gospel any more than I do from our politicians. Wildcard line, you're on the air with Art and Ma Bell.
+Yeah, that's a good answer. I mean, that's really me too. I don't take anything as gospel any more than I do from our politicians. Wildcard line, you're on the air with Art and Ma Bell. Hi.
 
 [01:41:17] Caller 33 (Dave):  
-Hi. Hi, hi, Art. Hi, Ma.
+Hi, hi, Art. Hi, Ma.
 
 [01:41:20] Jane Bell:  
 Hi.
@@ -2357,7 +2354,7 @@ Well, he may be.
 [01:43:30] Caller 34 (Fred):  
 Yes, sir. God bless you. Hang in there.
 
-[01:43:32] Caller 34 (Fred):  
+[01:43:32] Jane Bell:  
 Thank you.
 
 [01:43:33] Art Bell:  
@@ -3087,10 +3084,10 @@ Thanks, Katie.
 All right, bye bye.
 
 [02:05:44] Art Bell:  
-See you later. Sure. If they can clone sheep, they can. Now whether they will or not is another question. I frankly think that a lot of this kind of experimentation, Frankenstein style, is going on in secret because of course you couldn't really conduct it, couldn't get away with conducting it in public. But you can believe it's going on in private out there. You know it is. West of the Rockies, you're on the air.
+See you later. Sure. If they can clone sheep, they can. Now whether they will or not is another question. I frankly think that a lot of this kind of experimentation, Frankenstein style, is going on in secret because of course you couldn't really conduct it, couldn't get away with conducting it in public. But you can believe it's going on in private out there. You know it is. West of the Rockies, you're on the air. Hi.
 
 [02:06:12] Caller 47:  
-Hi. Hi, Art. Didn't get a chance to talk to Ma Bell, but I wanted to. I was gonna ask her, but I suppose you can answer this question. If you had an imaginary playmate when you were a kid, and I got a joke for you too.
+Hi, Art. Didn't get a chance to talk to Ma Bell, but I wanted to. I was gonna ask her, but I suppose you can answer this question. If you had an imaginary playmate when you were a kid, and I got a joke for you too.
 
 [02:06:25] Art Bell:  
 No, I didn't. I had real playmates.
@@ -4929,10 +4926,10 @@ All right.
 Thanks a lot, Art.
 
 [03:08:22] Art Bell:  
-Take care. Oh, we're out here in the middle of the serious desert, or as it was put on Strange Universe, my neighbors are lizards and I forget what else. Coyotes. Wildcard line, you're on the air.
+Take care. Oh, we're out here in the middle of the serious desert, or as it was put on Strange Universe, my neighbors are lizards and I forget what else. Coyotes. Wildcard line, you're on the air. Hi.
 
 [03:08:40] Caller 75 (Don):  
-Hi. Hi, Art. This is Don in Campbell, California, and I would just like to say to a lady that called about an hour ago or so about the Constitution giving us a certain right. In her case, it was the right to keep and bear arms.
+Hi, Art. This is Don in Campbell, California, and I would just like to say to a lady that called about an hour ago or so about the Constitution giving us a certain right. In her case, it was the right to keep and bear arms.
 
 [03:08:53] Art Bell:  
 Yes.

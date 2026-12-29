@@ -763,7 +763,7 @@ Okay. EQ, Latin equine, equus, horse.
 Horse.
 
 [00:49:45] Richard C. Hoagland:  
-Of all the stars to get a signal from, it's the one flare star in the whole Pegasus system with the designation that refers to Pegasus. EQ equus, which is horse in Latin. For those people who never took Latin or fell asleep during Latin, and on and on. In other words, if you then flash forward the film, there was running on CNN last night and has been running for months, two commercials, twin commercials for Qwest, which is a communications company. You know, "Ride the light," fiber optics, communications.
+Of all the stars to get a signal from, it's the one flare star in the whole Pegasus system with the designation that refers to Pegasus. EQ equus, which is horse in Latin. For those who- people who never took Latin or fell asleep during Latin, and on and on. In other words, if you then flash forward the film, there was running on CNN last night and has been running for months, two commercials, twin commercials for Qwest, which is a communications company. You know, "Ride the light," fiber optics, communications.
 
 [00:50:21] Art Bell:  
 I've seen it. I've seen it.
@@ -1668,7 +1668,7 @@ All right.
 It is a nice excuse to get the public looking at 415, and I think that those guys are piggybacking on this story, to get the word out that I mean listening is listening. The other part of this, and we're symbolic now, is if you're flagging attention to a listening program to eavesdrop on Earth on U.S. citizens, you turn it around. The code here is, "Yes, we're listening to the signal." In other words, they didn't pick any old satellite; they picked this incredible eavesdropping system. So what does that tell us? We're eavesdropping officially on this signal. Pay attention. With a logo up there, still as of 10 seconds ago.
 
 [01:38:03] Art Bell:  
-It is up there now. That's absolutely astounding. I really almost ought to bring Keith on to tell you what we went through with the FBI and how quickly, by the way, we went through it. And I- the NSA, if anything, is spookier and meaner than the FBI. I don't mean that in a derogatory manner for the FBI, but I mean they're a pretty bad group. So hold on, Richard. We'll get back to you in a moment. Now, the story of what happened when we just played a simple little fun April Fool's joke is perhaps relevant to what's going on right now and still going on on this GeoCities site. This is really interesting. Whatever it is, it's interesting. From the High Desert, this is Coast to Coast AM.
+It is up there now. That's absolutely astounding. I really almost ought to bring Keith on to tell you what we went through with the FBI and how quickly, by the way, we went through it. And I say again, the NSA, if anything, is spookier and meaner than the FBI. I don't mean that in a derogatory manner for the FBI, but I mean they're pretty bad. They're a pretty bad group. So hold on, Richard. We'll get back to you in a moment. Now, the story of what happened when we just played a simple little fun April Fool's joke is perhaps relevant to what's going on right now and still going on on this GeoCities site. This is really interesting. Whatever it is, it's interesting. From the High Desert, this is Coast to Coast AM.
 
 [01:39:06] Art Bell:  
 All right, back now to Richard C. Hoagland. Richard, you're back on the air again. We've got a lot of people on the phone here.

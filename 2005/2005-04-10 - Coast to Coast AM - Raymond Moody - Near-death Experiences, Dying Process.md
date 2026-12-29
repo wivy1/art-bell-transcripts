@@ -68,7 +68,13 @@ I mean, yeah, it is. Of course, the Constitution is being eroded. You know, in t
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:55] Art Bell:  
-Those are the numbers. They're a little different over the weekend, so you might make note of them. We'll be in open lines for the next half hour. Top of the hour, though, comes actually the world's biggest expert, the world's foremost expert on the whole phenomena of near-death experiences, the Honorable Raymond, Doctor Raymond Moody. I think it sort of threw that in. Very, very great guy, Doctor Moody, and he essentially began all of this in the modern era. He's quite a guy, and if you've been curious about near death, he's the man. Coming up, no, in less than half an hour. And so into open lines again. At the top of the hour comes Dr. Raymond Moody. Wildcard line, you're on the air. Hello. Hello. Hello. Yes. Hi. You're on the air.
+Those are the numbers. They're a little different over the weekend, so you might make note of them. We'll be in open lines for the next half hour. Top of the hour, though, comes actually the world's biggest expert, the world's foremost expert on the whole phenomena of near-death experiences, the Honorable Raymond, Doctor Raymond Moody. I think it sort of threw that in. Very, very great guy, Doctor Moody, and he essentially began all of this in the modern era. He's quite a guy, and if you've been curious about near death, he's the man. Coming up, no, in less than half an hour. And so into open lines again. At the top of the hour comes Dr. Raymond Moody. Wildcard line, you're on the air. Hello. Hello.
+
+[00:25:03] Caller 2:  
+Hello?
+
+[00:25:04] Art Bell:  
+Yes. Hi. You're on the air.
 
 [00:25:07] Caller 2:  
 Oh, how you doing, Art?
@@ -1342,13 +1348,19 @@ I had been hit by a car and I didn't know it. A drunk, a drunk station wagon.
 Oh, oh, oh! Yeah, I wonder how many people are unaware of even what happened to them. That's a good thought. So, so first thing, you didn't even know about the accident. You just saw it when you were out of your body. Got it.
 
 [02:42:18] Caller 16 (James):  
-And it seemed like they were having a court. One had a real rough voice, and one had a kind voice, and both of them wanted me to go with them. And I, you know, I was getting tireder and tireder as the thing was going on. Finally, I said, "I don't care who I go with. Quit this arguing." And next thing I knew, I was waking up about six weeks later in a hospital. Wow.
+And it seemed like they were having a court. One had a real rough voice, and one had a kind voice, and both of them wanted me to go with them. And I, you know, I was getting tireder and tireder as the thing was going on. Finally, I said, "I don't care who I go with. Quit this arguing." And next thing I knew, I was waking up about six weeks later in a hospital.
+
+[02:42:35] Raymond Moody:  
+Wow.
 
 [02:42:36] Art Bell:  
 Six weeks later.
 
+[02:42:37] Raymond Moody:  
+Wow.
+
 [02:42:37] Caller 16 (James):  
-Wow. Yeah, I guess they kept me, you know, kind of medicated.
+Yeah, I guess they kept me, you know, kind of medicated.
 
 [02:42:40] Raymond Moody:  
 Wow.

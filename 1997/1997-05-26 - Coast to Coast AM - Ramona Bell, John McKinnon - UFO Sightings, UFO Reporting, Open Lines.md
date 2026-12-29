@@ -86,7 +86,13 @@ Couldn't be a commercial liner.
 Well, total about six minutes total.
 
 [00:11:51] Art Bell:  
-Four to six minutes, somewhere in there. Long time. And finally, it left its sitting position, and like a bat out of hell, started going south, and gaining altitude. And at that point, I began to lose track of it. My wife, who has better eyes, no doubt than I do, she was able to hold on to it as it went up in altitude. We did not lose it at the horizon. No. We lost it at altitude. It turned into what, like a just a pinpoint, and then finally gone. Gone. And so there it is, folks. Our second sighting. Now, we both were. What's the right word?
+Four to six minutes, somewhere in there. Long time.
+
+[00:11:54] Ramona Bell:  
+Mm-hmm.
+
+[00:11:55] Art Bell:  
+And finally, it left its sitting position, and like a bat out of hell, started going south, and gaining altitude. And at that point, I began to lose track of it. My wife, who has better eyes, no doubt than I do, she was able to hold on to it as it went up in altitude. We did not lose it at the horizon. No. We lost it at altitude. It turned into what, like a just a pinpoint, and then finally gone. Gone. And so there it is, folks. Our second sighting. Now, we both were. What's the right word?
 
 [00:12:39] Ramona Bell:  
 Awake.
@@ -1455,7 +1461,13 @@ Hey, Art. This is Dixie in [unclear] Berkeley.
 Yes, sir.
 
 [01:36:02] Caller 20 (Dixie):  
-If John is still listening, there's a committee called the Committee on Democratic Communications, the National Committee of the National Lawyers Guild, and he should get in touch with them at 558 Capp Street, C-A-P-P, in San Francisco, 94110. Or he can call them at.
+If John is still listening, there's a committee called the Committee on Democratic Communications, the National Committee of the National Lawyers Guild,
+
+[01:36:13] Art Bell:  
+Mm-hmm.
+
+[01:36:13] Caller 20 (Dixie):  
+And he should get in touch with them at 558 Capp Street, C-A-P-P, in San Francisco, 94110. Or he can call them at.
 
 [01:36:25] Art Bell:  
 No, no, no, no.

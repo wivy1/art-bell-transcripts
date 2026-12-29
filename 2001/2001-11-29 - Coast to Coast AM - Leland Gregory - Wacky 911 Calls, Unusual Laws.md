@@ -3062,10 +3062,28 @@ Cooked up. I see.
 And the deer kicked out the back window of his car.
 
 [01:44:58] Art Bell:  
-I see. Actually, you know, I some people think these are put-ons, right? And I've heard that from a number, but I've also read a number of legitimate Associated Press and UPI stories about this. This really did and has happened. People think these animals are dead, and they say load them in the car for some good venison. And about halfway home, they're not dead, and they're also not happy. So it really does happen.
+I see. Actually, you know, I some people think these are put-ons, right? And I've heard that from a number, but I've also read a number of legitimate Associated Press and UPI stories about this. This really did and has happened. People think these animals are dead, and they say
+
+[01:45:18] Leland Gregory:  
+Right.
+
+[01:45:18] Art Bell:  
+load them in the car for some good venison.
+
+[01:45:21] Leland Gregory:  
+Mm-hmm.
+
+[01:45:21] Art Bell:  
+And about halfway home, they're not dead, and they're also not happy. So it really does happen.
 
 [01:45:28] Leland Gregory:  
-Yeah, here I remember I heard a story. Or actually a friend of my friend of mine, a guy I know. They were at the beach, and they saw a scorpion laying on a rock. And the scorpion, of course, wasn't moving, and they thought, "Oh, cool, scorpion's dead. Let's take it home." And of course the scorpion was simply sunning himself. So they pick him up and they put him in a bag and they put him in the van and they're driving around, and of course the scorpion wakes up because it's not getting any more sun.
+Yeah, here I remember I heard a story. Or actually a friend of my friend of mine, a guy I know. They were at the beach, and they saw a scorpion laying on a rock. And the scorpion, of course, wasn't moving, and they thought, "Oh, cool, scorpion's dead. Let's take it home." And of course the scorpion was simply sunning himself.
+
+[01:45:49] Art Bell:  
+Uh-huh.
+
+[01:45:50] Leland Gregory:  
+So they pick him up and they put him in a bag and they put him in the van and they're driving around, and of course the scorpion wakes up because it's not getting any more sun.
 
 [01:46:00] Art Bell:  
 Right, right.

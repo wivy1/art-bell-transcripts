@@ -2411,10 +2411,10 @@ That's absolutely true.
 So there's no danger in listening.
 
 [02:26:43] Art Bell:  
-All right. Wildcard line, you're on the air with Seth Shostak.
+All right. Wildcard line, you're on the air with Seth Shostak. Hi.
 
 [02:26:48] Caller 5 (Mike):  
-Hi. Hi.
+Hi.
 
 [02:26:49] Art Bell:  
 Hello. Where are you?

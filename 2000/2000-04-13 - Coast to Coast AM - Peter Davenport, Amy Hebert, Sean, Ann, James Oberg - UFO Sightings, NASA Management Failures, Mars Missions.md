@@ -1502,7 +1502,13 @@ Let me just quote you and say it right back to you because I think that those ar
 All right. Here's somebody I think with a really relevant question. First-time caller line. You're on the air with James Oberg. Hi.
 
 [02:07:08] Caller 2 (Bert):  
-Hello, Art. Hi. This is Bert from Houston.
+Hello, Art.
+
+[02:07:09] Art Bell:  
+Hi.
+
+[02:07:09] Caller 2 (Bert):  
+This is Bert from Houston.
 
 [02:07:10] Art Bell:  
 Hi, Bert. Houston, huh?

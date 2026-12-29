@@ -1331,7 +1331,13 @@ That's what they would be. They would be, in essence, some sort of wormhole.
 Right.
 
 [01:19:57] Art Bell:  
-Sure. And it might be that it might even be this might be stretching it, or maybe it isn't stretching it. If creatures can come from one side to this side, then why not have the opposite be true?
+Sure. And it might be that it might even be this might be stretching it, or maybe it isn't stretching it.
+
+[01:20:05] Rob Riggs:  
+Mm-hmm.
+
+[01:20:06] Art Bell:  
+If creatures can come from one side to this side, then why not have the opposite be true?
 
 [01:20:15] Rob Riggs:  
 Right?
@@ -1709,7 +1715,13 @@ Hi, my name's Travis. I'm calling from Conroe, Texas.
 All right.
 
 [01:39:28] Caller 3 (Travis):  
-Yes, yes. And well, I actually grew up in the Sour Lake area, and I spent most of my young life hunting out on a piece of property that butts up against the Big Thicket. And we'll hunt, you know, in the woods, and in addition to that, up and down pipelines.
+Yes, yes. And well, I actually grew up in the Sour Lake area, and I spent most of my young life hunting out on a piece of property that butts up against the Big Thicket.
+
+[01:39:42] Rob Riggs:  
+Mm-hmm.
+
+[01:39:42] Caller 3 (Travis):  
+And we'll hunt, you know, in the woods, and in addition to that, up and down pipelines.
 
 [01:39:49] Rob Riggs:  
 Right.
@@ -1721,7 +1733,13 @@ And I've been sitting in a deer blind, looking down a pipeline, and seeing a man
 Right. Can you describe those noises?
 
 [01:40:29] Caller 3 (Travis):  
-It would sound a lot like the howling Art was playing earlier. It was real faint though. I mean, I couldn't.
+It would sound a lot like the howling Art was playing earlier.
+
+[01:40:32] Rob Riggs:  
+Mm-hmm.
+
+[01:40:33] Caller 3 (Travis):  
+It was real faint though. I mean, I couldn't.
 
 [01:40:37] Rob Riggs:  
 Like in the distance?
@@ -1742,7 +1760,19 @@ Well, it is, sir, and your part of the world is responding big time. Here's a ve
 Yeah, that's near Conroe.
 
 [01:41:19] Art Bell:  
-And his dogs didn't like that sound at all. But that would figure, wouldn't it? In other words, a dog would instinctually know that whatever that is, it doesn't like them.
+And his dogs didn't like that sound at all.
+
+[01:41:24] Rob Riggs:  
+Yeah.
+
+[01:41:24] Art Bell:  
+But that would figure, wouldn't it?
+
+[01:41:25] Rob Riggs:  
+Yeah.
+
+[01:41:26] Art Bell:  
+In other words, a dog would instinctually know that whatever that is, it doesn't like them.
 
 [01:41:32] Rob Riggs:  
 Right.
@@ -1790,7 +1820,19 @@ Well, I lived most of my life in Montana.
 Yeah.
 
 [01:42:27] Caller 4:  
-I have a good friend. He's basically a mountain man. He's been in the woods for nearly 40 years, and last spring, him and another guy found tracks deep in the woods in the Bull River area. And he said, and he was really- I mean, he knows every animal in the woods. And he said the track just ended; it just disappeared. There's no way, unless that thing just flew. Yeah. I mean, this guy's very- I mean, if you walk through the woods, he could tell if you were there. I mean, he's. Yeah.
+I have a good friend. He's basically a mountain man. He's been in the woods for nearly 40 years, and last spring, him and another guy found tracks
+
+[01:42:38] Rob Riggs:  
+Mm-hmm.
+
+[01:42:39] Caller 4:  
+Deep in the woods in the Bull River area.
+
+[01:42:43] Rob Riggs:  
+Mm-hmm.
+
+[01:42:44] Caller 4:  
+And he said, and he was really- I mean, he knows every animal in the woods. And he said the track just ended; it just disappeared. There's no way, unless that thing just flew. Yeah. I mean, this guy's very- I mean, if you walk through the woods, he could tell if you were there. I mean, he's. Yeah.
 
 [01:42:59] Rob Riggs:  
 I hear those stories over and over again.

@@ -1694,6 +1694,9 @@ Yeah. I'd like to speak later too, but Michael can do a better job of pulverizin
 [02:14:07] Art Bell:  
 Well, now, pulverizing is not socially acceptable.
 
+[02:14:08] Caller 1:  
+All right, all right. Discuss it in a gentlemanly way.
+
 [02:14:11] Simeon Hein:  
 Oh please! I mean, we have the right to disagree without pulverizing each other. Come on, we're civilized people here. Now let's not start burning witches at the stake because I don't agree with some of the fundamentalist researchers. I mean, I'm entitled to my point of view.
 

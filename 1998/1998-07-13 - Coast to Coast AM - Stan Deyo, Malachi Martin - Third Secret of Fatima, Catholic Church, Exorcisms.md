@@ -585,7 +585,13 @@ I can't make that decision. I have no assurance that's God's will. And since thi
 Father, in what manner were you shown the third secret?
 
 [01:11:05] Malachi Martin:  
-Because the cardinal who showed it to me had been present at a meeting held by Pope John XXIII in that year, 1960, to outline to a certain number of cardinals and prelates what he thought should be done with secrets. John the Twenty-third, Pope John the Twenty-third, then Pope in 1960, did not think that he should publish the secrets. It would ruin his at that time ongoing negotiations with Nikita Khrushchev, the boss of all the Russians. And he also had a different outlook on life, which, in 2 years later, opening the Vatican Council, he echoed very succinctly and almost contemptuously in the middle of his speech on October 11, 1962, in St. Peter's, to the assembled bishops who had come for the Vatican Council and the visitors. The place was crowded, a huge basilica. He derided, contemptuously, the people he called prophets of doom. And there was no doubt in any of our minds he was talking about the three prophets of Fatima. He was against that.
+Because the cardinal who showed it to me had been present at a meeting held by Pope John XXIII in that year, 1960, to outline to a certain number of cardinals and prelates what he thought should be done with secrets. John the Twenty-third, Pope John the Twenty-third, then Pope in 1960, did not think that he should publish the secrets. It would ruin his at that time ongoing negotiations with Nikita Khrushchev, the boss of all the Russias.
+
+[01:11:51] Art Bell:  
+Mm-hmm.
+
+[01:11:53] Malachi Martin:  
+And he also had a different outlook on life, which, in 2 years later, opening the Vatican Council, he echoed very succinctly and almost contemptuously in the middle of his speech on October 11, 1962, in St. Peter's, to the assembled bishops who had come for the Vatican Council and the visitors. The place was crowded, a huge basilica. He derided, contemptuously, the people he called prophets of doom. And there was no doubt in any of our minds he was talking about the three prophets of Fatima. He was against that.
 
 [01:12:44] Art Bell:  
 There are those within the church who minimize what is contained in the third secret,
@@ -1608,7 +1614,13 @@ Yes. Yeah, I heard him. What I got was that he has no perception that anybody is
 Right.
 
 [02:18:40] Malachi Martin:  
-Well, that's a common perception, all right. But he should cultivate his angel. How do you cultivate him? You pray to him and ask his intercession, and you do something in his honor. You say a prayer in his honor, or you visit a church in his honor. Cultivate him, and he will talk.
+Well, that's a common perception, all right. But he should cultivate his angel. How do you cultivate him? You pray to him and ask his intercession,
+
+[02:18:51] Art Bell:  
+Wow.
+
+[02:18:51] Malachi Martin:  
+and you do something in his honor. You say a prayer in his honor, or you visit a church in his honor. Cultivate him, and he will talk.
 
 [02:19:04] Art Bell:  
 That's remarkable, remarkable advice. I had a guest on Sunday. Brad Steiger is his name.

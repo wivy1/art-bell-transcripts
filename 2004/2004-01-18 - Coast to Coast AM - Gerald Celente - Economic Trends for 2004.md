@@ -1388,7 +1388,13 @@ Exactly. People hold on to their ideology.
 Yeah, yeah, very strongly. So that's why I keep coming back to you. You're really not. You are really apolitical. You're not.
 
 [01:53:53] Gerald Celente:  
-You know, I say I always when I do lectures I say you know I'm blessed to be living in the United States, but I consider myself a citizen of the world, and I say that over and over.
+You know, I say I always when I do lectures I say you know I'm blessed to be living in the United States, but I consider myself a citizen of the world.
+
+[01:54:03] Art Bell:  
+Mm-hmm.
+
+[01:54:04] Gerald Celente:  
+And I say that over and over, and I believe it.
 
 [01:54:05] Art Bell:  
 Well, I have done a lot of travel, as you mentioned earlier, and there are people in Europe that have perceptibly a better lifestyle than we do. Not as much crime to live with, by long shot, and you know, people in the United States. You tend to think of Europe in a very different way than the way it really is, and that applies to a lot of the world. But then again, there is also a true third world out there, and I am sure you are quite well aware of that.
@@ -2189,10 +2195,16 @@ Right, and then we're saying you know it's good, but you know we like gold. Okay
 Okay, well there you are, and I understand exactly what you're saying about gold. Wildcard line, you're on the air with Gerald Celente. Hello.
 
 [02:38:52] Caller 13:  
-Yeah, hello. I'd like to say that this is the golden age of radio may be over, but this is a platinum age because of Coast to Coast and Art Bell. Thank you. I'd also like to say that I think that digital photography should not take over entirely, because you can't get special films like infrared and other films. So I hope that regular photography is here to stay. My question.
+Yeah, hello. I'd like to say that this is the golden age of radio may be over, but this is a platinum age because of Coast to Coast AM and Art Bell.
+
+[02:39:03] Art Bell:  
+Thank you.
+
+[02:39:04] Caller 13:  
+I'd also like to say that I think that digital photography should not take over entirely, because you can't get special films like infrared and other films. So I hope that regular photography is here to stay. My question-
 
 [02:39:17] Gerald Celente:  
-I wouldn't say that digital is better either. By the way, I'm just saying that, for instance, you know, you have companies like Kodak just announcing last week that they're abandoning some of their you know regular film camera projects and going more into digital. So when I talk about silver, you know, silver was used a lot in the photographic industry.
+Well, I wouldn't say that digital is better either. By the way, I'm just saying that, for instance, you know, you have companies like Kodak just announcing last week that they're abandoning some of their you know regular film camera projects and going more into digital. So when I talk about silver, you know, silver was used a lot in the photographic industry.
 
 [02:39:40] Art Bell:  
 In processing, sure.

@@ -1627,16 +1627,22 @@ Yeah.
 All right, listen, I got to go. That's ham radio talk. Old radios versus newer technology. People laugh at me for my radio, but I'll tell you something. The old Kenwood 830 - that's a DXer's radio. That's ham talk too. Wildcard line, you're on the air. Hello.
 
 [01:51:17] Caller 18:  
-Hello, Art. Yes. My gosh, I can't believe I got through.
+Hello, Art.
+
+[01:51:17] Art Bell:  
+Yes.
+
+[01:51:18] Caller 18:  
+My gosh, I can't believe I got through.
 
 [01:51:20] Art Bell:  
 It would seem you have.
 
 [01:51:22] Caller 18:  
-I've been listening to you for a few years, and I just want to let you know that I really appreciate your show. Thank you.
+I've been listening to you for a few years, and I just want to let you know that I really appreciate your show.
 
-[01:51:27] Art Bell:  
-Where are you?
+[01:51:26] Art Bell:  
+Well, thank you. Where are you?
 
 [01:51:28] Caller 18:  
 I'm in Las Vegas.
@@ -2649,7 +2655,13 @@ Take care. It is that impressive. The photograph obviously is going to rapidly c
 I've got a fax here that I'm going to read, and I'll deal with it in a second concerning Vince Foster and the hearings yesterday. And I was aware of it. I will read the fax and deal with it. I didn't bring it up for a good reason, but I will read the fax. Here we go, Art. The following occurred yesterday in the Senate Whitewater hearings. During a series of intense questions regarding phone records, Maggie Williams, Mrs. Clinton's chief of staff, answered, "Quote, the night Vince was killed." End quote, and then quickly corrected herself to the night Vince committed suicide. This was about a half hour into the hearing. I've got it on tape. If you'd like to hear it, I did hear it. Thank you. Please verify an error if you feel it is relevant. Either way, it sure was an interesting slip of the tongue. I was going to phone, but I felt you'd rather have the choice of airing this or not? Thanks again for all the great information, Bonnie of Foster City. Well, Bonnie, yes, I was aware of it. It's just that I think that if we want the investigation to move forward, we're not going to do it on the backs or the back of a slip of the tongue. We're going to do it with what the kind of thing that I gave you and everybody else this morning. That is what's going to push a deeper investigation. So I was aware of it. It is interesting, but it would be regarded as generally irrelevant by anybody who would be considering a, you know, a further investigation or probe into the whole Vince Foster matter. Now what I gave you this morning is not irrelevant, and would be considered by anybody judging whether to further investigate as undeniably important information demanding a pursuit. So I chose not to air that, even though I am... I was aware of it. I saw it. Interesting, but maybe I watch too much of Judge Ito. You know, when you're considering what it will take to force a further look, a slip of the lip will not do it, but a world-renowned handwriting expert and two others will. East of the Rockies, you're on the air. Good morning.
 
 [02:55:02] Caller 29 (Terry):  
-Ah yes, Mister Bell. Yes. Yeah, this is Terry. I'm from Alton, Illinois, which is right next to St. Louis.
+Ah yes, Mister Bell?
+
+[02:55:03] Art Bell:  
+Yes.
+
+[02:55:04] Caller 29 (Terry):  
+Yeah, this is Terry. I'm from Alton, Illinois, which is right next to St. Louis.
 
 [02:55:07] Art Bell:  
 Yes, sir.

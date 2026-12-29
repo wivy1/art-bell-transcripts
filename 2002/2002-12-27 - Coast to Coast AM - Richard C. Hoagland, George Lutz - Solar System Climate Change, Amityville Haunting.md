@@ -2377,20 +2377,26 @@ No, no, she realized it. She could look in the mirror, and when her mom was ther
 [02:40:04] Art Bell:  
 Yeah, remember, sir. Her mother saw this as well. It wasn't just George, right?
 
-[02:40:12] Caller 2:  
-Yes. Okay. Thank you.
-
-[02:40:13] Art Bell:  
-You're welcome. You're very welcome. West of the Rockies, you're on the air with George Lutz. Do you have a question?
-
-[02:40:18] Caller 3:  
+[02:40:10] George Lutz:  
 Yes.
 
-[02:40:18] Art Bell:  
+[02:40:10] Caller 2:  
+Okay. Thank you.
+
+[02:40:11] George Lutz:  
+You're welcome.
+
+[02:40:11] Art Bell:  
+You're very welcome. West of the Rockies, you're on the air with George Lutz. Do you have a question?
+
+[02:40:15] Caller 3:  
+Yes, hello?
+
+[02:40:16] Art Bell:  
 Hello.
 
-[02:40:20] Caller 3:  
-Hello. Art Bell, this is my last farewell. I'm a great fan.
+[02:40:17] Caller 3:  
+Um, Art Bell, this is my last farewell. I'm a great fan.
 
 [02:40:23] Art Bell:  
 Thank you.

@@ -381,7 +381,13 @@ I guess, yes, sir.
 What kind of experiences?
 
 [00:38:27] Caller 11 (Susan):  
-Well, I've seen a shadow person, but it wasn't a dark shadow. It was a white shadow, and my eyes were closed, and I could see him walking up to me, and he put a little box on my lap, and it was light, and it was like I could see it and feel it, but my eyes were still closed.
+Well, I've seen a shadow person, but it wasn't a dark shadow. It was a white shadow.
+
+[00:38:37] Art Bell:  
+Okay.
+
+[00:38:38] Caller 11 (Susan):  
+And my eyes were closed, and I could see him walking up to me, and he put a little box on my lap, and it was light, and it was like I could see it and feel it, but my eyes were still closed.
 
 [00:38:55] Art Bell:  
 Yes.
@@ -536,7 +542,13 @@ That is correct.
 All right. When was that, and what was that?
 
 [00:47:09] Dick Criswell:  
-It was in 1953 when I lived in Wheeling, West Virginia. We lived on a farm, and I was playing one day in my yard. We had a we had about 30 acres on this farm, and out of nowhere, I'd never seen a craft or anything like that. But these two greys appeared, and the greys were about three foot tall, three and a half foot tall, and of course, you know the typical with the cranium heads and so forth. And the interesting thing, Art, when they would talk to me, they wouldn't move their lips. It was just kind of like if you've ever experienced like a Bose Wave system, this was in my head. It was kind of telepathic,
+It was in 1953 when I lived in Wheeling, West Virginia.
+
+[00:47:14] Art Bell:  
+Okay.
+
+[00:47:15] Dick Criswell:  
+We lived on a farm, and I was playing one day in my yard. We had a we had about 30 acres on this farm, and out of nowhere, I'd never seen a craft or anything like that. But these two greys appeared, and the greys were about three foot tall, three and a half foot tall, and of course, you know the typical with the cranium heads and so forth. And the interesting thing, Art, when they would talk to me, they wouldn't move their lips. It was just kind of like if you've ever experienced like a Bose Wave system, this was in my head. It was kind of telepathic,
 
 [00:48:05] Art Bell:  
 Right?
@@ -602,7 +614,13 @@ Yes, they told me. They told me that I didn't understand the concept of going th
 Huh? Did you tell anybody else, your parents, others, about these encounters?
 
 [00:51:51] Dick Criswell:  
-Did not tell my parents until I was about 45 years of age, Art. For the simple fact, my parents did not believe this stuff.
+Did not tell my parents until I was about 45 years of age, Art. For the simple fact-
+
+[00:51:57] Art Bell:  
+Really?
+
+[00:51:58] Dick Criswell:  
+For the simple fact, my parents did not believe this stuff.
 
 [00:52:04] Art Bell:  
 Uh huh. Oh well, a lot of people don't, Dick.
@@ -809,7 +827,13 @@ What do you mean by that?
 Well, there are two things that the aliens call me. When I was a child, they called me the emissary, and here recently, I come across a gentleman that had no way of knowing me, and he was telling me that these aliens call me the portal, and I said, "Well, how do you know that these were we these were aliens?" And he says, "Well, they told me things that they had no way of knowing. So that's what I know about."
 
 [01:06:23] Art Bell:  
-Okay, if you are the emissary, if you are the portal, then you should have a very strong message for us of some sort from them about us or our future or something. You did say the stuff I wrote about in my book. Actually, the book with Whitley Strieber.
+Okay, if you are the emissary, if you are the portal, then you should have a very strong message for us of some sort from them about us or our future or something. You did say the stuff I wrote about in my book.
+
+[01:06:41] Dick Criswell:  
+Mm-hmm.
+
+[01:06:42] Art Bell:  
+Actually, the book with Whitley Strieber.
 
 [01:06:44] Dick Criswell:  
 Right.
@@ -1583,7 +1607,13 @@ Now, I had an intense psychic, for lack of better words, I'm not an educated man
 That's fine.
 
 [01:54:37] Caller 23:  
-I felt that I should follow this thing, and there was something telling me to follow this thing and jump in my car and go and follow this. And when I got to this bluff, it was still there. I would say a mile off of the coastline. Well, you know how everybody says that they see these lights in the sky and they zigzag and they go up and zap out of your vision and all that kind of thing.
+I felt that I should follow this thing, and there was something telling me to follow this thing and jump in my car and go and follow this. And when I got to this bluff, it was still there. I would say a mile off of the coastline.
+
+[01:54:59] Art Bell:  
+Mm-hmm.
+
+[01:55:00] Caller 23:  
+Well, you know how everybody says that they see these lights in the sky and they zigzag and they go up and zap out of your vision and all that kind of thing.
 
 [01:55:11] Art Bell:  
 Yes,

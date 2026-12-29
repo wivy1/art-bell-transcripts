@@ -451,7 +451,13 @@ Right.
 I don't know. I guess I think they probably do have their guy, but geez, as far as seeking the death penalty for somebody like this, why not?
 
 [00:35:11] Art Bell:  
-What? Let's look at when the death penalty should be applied. It should be applied when you have murder with malice and forethought. When it is premeditated, and if there ever was a case of premeditated murder, it is what the Unabomber did. I'm not saying Kaczynski because he is not convicted, but should he be, that is the clearest case of premeditated murder I've ever seen.
+What? Let's look at when the death penalty should be applied.
+
+[00:35:16] Caller 7:  
+Okay.
+
+[00:35:16] Art Bell:  
+It should be applied when you have murder with malice and forethought. When it is premeditated, and if there ever was a case of premeditated murder, it is what the Unabomber did. I'm not saying Kaczynski because he is not convicted, but should he be, that is the clearest case of premeditated murder I've ever seen.
 
 [00:35:39] Caller 7:  
 Cold blooded too.
@@ -930,7 +936,19 @@ Well, I don't want to go to jail.
 Well, it's been a long time. You're coming forward now. What made you decide to come forward?
 
 [01:02:57] Caller 11 (Bugs):  
-I mean, even halfway. I've never told no one except my wife, and I told her about this probably a year and a half, two years ago. And I guess the basic reason I used to own every kind of weapon there was. Been an ex-marine, you know. What the heck? But after that happened, I don't even own a weapon anymore. It did something to me.
+I mean, even halfway. I've never told no one except my wife, and I told her about this probably a year and a half, two years ago.
+
+[01:03:06] Art Bell:  
+Uh-huh.
+
+[01:03:07] Caller 11 (Bugs):  
+And I guess the basic reason I used to own every kind of weapon there was.
+
+[01:03:12] Art Bell:  
+Mm-hmm.
+
+[01:03:13] Caller 11 (Bugs):  
+Been an ex-marine, you know. What the heck? But after that happened, I don't even own a weapon anymore. It did something to me.
 
 [01:03:23] Art Bell:  
 That makes sense.

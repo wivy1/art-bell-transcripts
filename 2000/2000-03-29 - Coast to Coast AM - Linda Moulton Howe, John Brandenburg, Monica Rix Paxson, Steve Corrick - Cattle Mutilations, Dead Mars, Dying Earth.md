@@ -2231,7 +2231,13 @@ If those photographs came back and appeared to confirm everything we believe we 
 Well, I think that there would be all kinds of reactions, and they would run the complete range of reaction, possible reactions. I don't think that there's one way that people would be about it. Some people would be horrified, other people would be thrilled. But I do think that we are at a point in our own human evolution that we have to consider life elsewhere.
 
 [02:40:49] Art Bell:  
-Yes, indeed. [unclear: Doug], listen, you too. I'm sorry, we're out of time. Hold on, we'll be back and go to the phones after the break. I'm Art Bell. This is Coast to Coast AM. Stay right where you are. We're not done yet.
+Yes, indeed.
+
+[02:40:50] Monica Rix Paxson:  
+And, and we are-
+
+[02:40:50] Art Bell:  
+[unclear: Doug], listen, you two. I'm sorry, we're out of time. Hold on, we'll be back and go to the phones after the break. I'm Art Bell. This is Coast to Coast AM. Stay right where you are. We're not done yet.
 
 [02:42:01] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

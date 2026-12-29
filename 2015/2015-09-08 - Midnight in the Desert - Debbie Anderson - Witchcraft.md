@@ -2179,7 +2179,37 @@ Yeah.
 Well, there are certain people who wouldn't, and because they're Quakers and they don't believe in violence, regardless of the circumstances. But most of us would kill to defend a loved one. So that's one set of circumstances. Another is, it all too often happens that somebody is in the wrong place at the wrong time. There is a misidentification. There are lots of people who are in jail for something they didn't do.
 
 [02:06:17] Art Bell:  
-There you have it. You see it on TV all the time on the news. People getting released after 30 years. Yeah, right. How do you pay them back for that? Fort Lauderdale, I think. Hi. Yes. Hello. Hello. Debbie. I am. You're kind of broken up, caller. All broken up. No, not very well. We'll try again, but not very well. You're breaking up. Is it any better now or no? A little. Try your question. Let's see if we can get it.
+There you have it. You see it on TV all the time on the news. People getting released after 30 years. Yeah, right. How do you pay them back for that? Fort Lauderdale, I think. Hi.
+
+[02:06:29] Caller 17:  
+Yes. Hello, Art.
+
+[02:06:30] Art Bell:  
+Hello.
+
+[02:06:31] Caller 17:  
+Debbie? Hello.
+
+[02:06:33] Debbie Anderson:  
+Hi.
+
+[02:06:33] Caller 17:  
+I am a Satanist.
+
+[02:06:35] Art Bell:  
+You're kind of broken up, caller. All broken up.
+
+[02:06:38] Caller 17:  
+Can you hear me?
+
+[02:06:39] Art Bell:  
+No, not very well. We'll try again, but not very well. You're breaking up.
+
+[02:06:44] Caller 17:  
+Is it any better now or no?
+
+[02:06:46] Art Bell:  
+A little. Try your question. Let's see if we can get it.
 
 [02:06:51] Caller 17:  
 Yeah, just a quick question. I practice the left-hand path. I am a Satanist.
@@ -2188,10 +2218,10 @@ Yeah, just a quick question. I practice the left-hand path. I am a Satanist.
 You're a Satanist.
 
 [02:06:57] Caller 17:  
-Just a
+Just a few... Yes.
 
 [02:06:59] Art Bell:  
-Yes. All right. Try to call back, Satanist. It's just not good enough. I'm sorry. Washington, Georgia. Hello.
+All right. Try to call back, Satanist. It's just not good enough. I'm sorry. Washington, Georgia. Hello.
 
 [02:07:08] Caller 18:  
 Hi, Art.

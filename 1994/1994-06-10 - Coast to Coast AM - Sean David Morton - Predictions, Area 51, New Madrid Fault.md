@@ -504,7 +504,19 @@ In certain points, it did. Yes, as a matter of fact, because the landmass began 
 Wow.
 
 [00:50:05] Sean David Morton:  
-What you're seeing now, and specifically with the last lunar eclipse that we had, with that lunar eclipse basically eclipsing the United States and then centering over the whole midwestern part of the United States, as you've seen, as of the 10th of May, not only an activation in the fault lines in California, but also a major activation in the New Madrid Fault, and the that quake in Bolivia was actually felt as far up as Canada. Why? Because it rocked that platelet on the eastern seaboard, running up through the Midwest. It went all the way up through the New Madrid Fault. So that tells you that the New Madrid Fault is basically ready for a major release of energy. And I think that that release of energy is going to possibly come at some point this summer, possibly within the next 90 to 120 days.
+What you're seeing now, and specifically with the last lunar eclipse that we had, with that lunar eclipse basically eclipsing the United States and then centering over the whole midwestern part of the United States, as you've seen, as of the 10th of May, not only an activation in the fault lines in California, but also a major activation in the New Madrid Fault, and the that quake in Bolivia was actually felt as far up as Canada.
+
+[00:50:31] Art Bell:  
+Canada.
+
+[00:50:31] Sean David Morton:  
+Why?
+
+[00:50:32] Art Bell:  
+Right.
+
+[00:50:32] Sean David Morton:  
+Because it rocked that platelet on the eastern seaboard, running up through the Midwest. It went all the way up through the New Madrid Fault. So that tells you that the New Madrid Fault is basically ready for a major release of energy. And I think that that release of energy is going to possibly come at some point this summer, possibly within the next 90 to 120 days.
 
 [00:50:52] Art Bell:  
 Brother, remember you've got a lot of people in St. Louis listening to you right now, and all across that fault line.
@@ -1747,7 +1759,13 @@ Who who by that uncanonized book, sir, was sealed up. I now I'm not a religious 
 He was the leader of the sons, the fallen sons of God. You're exactly right.
 
 [02:14:29] Caller 12:  
-Correct. Okay. Now now, do you see where I'm getting at here? I mean, the names are so close that it's somewhat scary. You know, and I just I'm wondering where, you know, all these names, and I see these names, and I read these publications, and they're one, two, three, four letters off of the classic demon names. You know, and you know, and I'm-as I said, I'm not a religious man. I'm a Buddhist. But you know, Pat Robertson, these other folks are claiming it's a demonic situation.
+Correct. Okay. Now now, do you see where I'm getting at here? I mean, the names are so close that it's somewhat scary.
+
+[02:14:40] Sean David Morton:  
+Mm-hmm.
+
+[02:14:42] Caller 12:  
+You know, and I just I'm wondering where, you know, all these names, and I see these names, and I read these publications, and they're one, two, three, four letters off of the classic demon names. You know, and you know, and I'm-as I said, I'm not a religious man. I'm a Buddhist. But you know, Pat Robertson, these other folks are claiming it's a demonic situation.
 
 [02:15:11] Art Bell:  
 All right, good. Hold it there. A demonic situation, Sean. Some people would say that what you're saying and the source of what you're saying is demonic. What do you say to them?

@@ -1281,7 +1281,13 @@ And so a combination is very, very useful.
 I've interviewed many times Budd Hopkins. He has described a couple of absolutely incredible abductions seen by witnesses, highly placed witnesses. In fact, I'm sure you're familiar with-
 
 [01:24:32] Ann Druffel:  
-Oh yes, he's my buddy. Uh-huh.
+Oh yes.
+
+[01:24:33] Art Bell:  
+Budd.
+
+[01:24:33] Ann Druffel:  
+He's my buddy. Uh-huh.
 
 [01:24:35] Art Bell:  
 Well, you know, I've asked him several times, and people have tried things like video recording.
@@ -2555,8 +2561,8 @@ The Division of Consciousness. Yes.
 [02:27:58] Ann Druffel:  
 Division. Uh-huh.
 
-[02:28:00] Art Bell:  
-All right. We're short on time. Wildcard line, you're on the air with Ann Druffel. Hi.
+[02:27:59] Art Bell:  
+Hmm. All right. We're short on time. Wildcard line, you're on the air with Ann Druffel. Hi.
 
 [02:28:05] Caller 21 (Jay):  
 Hi. My name is Jay, and I have a kind of a complex, short story really about my life, and I just want to know what your comment really would be on it.

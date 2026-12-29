@@ -1075,7 +1075,13 @@ All your memories would be intact, and you'd be in this new universe where every
 Well, it might look similar, except for one thing: there is no second you there to talk about. There's these great time travel movies where guys go back in time and they meet themselves, and you know, and then there's a thing about what happens if you meet yourself in a parallel universe.
 
 [01:37:41] Art Bell:  
-This absolutely answers that as well. Obviously, of course, you wouldn't be there. You're in a totally different universe.
+This absolutely answers that as well. Obviously,
+
+[01:37:43] Fred Alan Wolf:  
+Yeah, yeah.
+
+[01:37:44] Art Bell:  
+of course, you wouldn't be there. You're in a totally different universe.
 
 [01:37:47] Fred Alan Wolf:  
 Yeah, but there are situations. If you like paradoxes, I got a whole flock full.

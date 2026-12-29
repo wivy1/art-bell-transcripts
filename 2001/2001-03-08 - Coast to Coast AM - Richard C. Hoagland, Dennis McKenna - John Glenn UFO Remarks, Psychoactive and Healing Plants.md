@@ -1841,7 +1841,13 @@ She lived a long time. She was about 87 or 88 when she died, I believe.
 Exactly. What I really, I think, really set off my interest in herbs was the Prevention magazine article, February of 1996, about her and her what she found. And here we have this population problem. And in the Indian areas there near Iquitos, a mother with a girl reaching puberty just gives her one potion, one dose, and then she doesn't have a child for the next six or seven years. And the other plants are the shortest acting one, contraceptive wise, was about one year, so it went to the, and they had different other ones that worked better for arthritis, for stopping bleeding, so that if you had to extract a tooth without pain and bleeding from a hemophiliac, where it might be really a problem. I don't know what's the you were with the shamanic pharmacy.
 
 [03:00:20] Dennis McKenna:  
-Shaman Pharmaceuticals, yeah, there when they were first founded in around 1990, from 1990 to 1992. But that's a good point. They were attempting to exactly what you say, systematically investigate some of these rainforest remedies.
+Shaman Pharmaceuticals, yeah.
+
+[03:00:22] Caller 11:  
+Shaman Pharmaceuticals.
+
+[03:00:22] Dennis McKenna:  
+I worked there when they were first founded in around 1990, from 1990 to 1992. But that's a good point. They were attempting to exactly what you say, systematically investigate some of these rainforest remedies.
 
 [03:00:40] Caller 11:  
 What happened,

@@ -2875,7 +2875,13 @@ Because it can bleed through.
 Yeah, it really can. So to be sure of what you're doing, use a blank tape. West of the Rockies, you're on the air with the GIS. Good morning.
 
 [02:25:08] Caller 20 (Sophia):  
-Hi. Hi. This is Sophia from Eureka, California.
+Hi.
+
+[02:25:09] Art Bell:  
+Hi.
+
+[02:25:10] Caller 20 (Sophia):  
+This is Sophia from Eureka, California.
 
 [02:25:13] Art Bell:  
 Hi, Sophia.

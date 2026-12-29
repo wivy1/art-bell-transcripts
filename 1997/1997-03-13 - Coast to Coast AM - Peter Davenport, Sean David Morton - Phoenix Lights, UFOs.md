@@ -1587,7 +1587,7 @@ Hey, George, you're right next door.
 Good morning, Mister Morton.
 
 [02:51:08] Sean David Morton:  
-Hey, good morning.
+Hey, good morning. How are you?
 
 [02:51:10] Caller 5 (George):  
 I used to live in Hermosa Beach. I loved it.
@@ -1752,7 +1752,7 @@ Mount Rainier, yes.
 And there's lots of seismologists and geologists that they predict that it's about due to erupt at any time. What do you see about that?
 
 [02:57:32] Sean David Morton:  
-I don't think it's right away. Once again, I don't see it happening for another year. they've been pretty good about. My vision of Mount Rainier was can I say sort of a very grumpy Indian man, like an American Indian who was cloaked in a white cloak with his legs being very uncomfortable and it was almost as if he was readjusting his legs in order to get more comfortable. I see the mountain actually shifting. I think that actually Mount Baker is more volatile than Rainier is. Remember that if the Rainier was to actually blow, there would be so much soot and ash and gas coming out of Rainier that it would have the potential of actually lowering the temperature of the North American continent by almost three degrees. Mount Pinatubo in the Philippines when it blew in '91 lowered the temperature of North America by almost one degree, which has had a lot to do with causing a lot of the freak weather of the early 1990s. This is once again one of those things where, because I work with maps and because I do meditations with maps, that the closer I get to an event, the easier it is for me to see and feel.
+I don't think it's right away. Once again, I don't see it happening for another year. They've been pretty good about... My, my vision of Mount Rainier was of a, how can I say, sort of a very grumpy Indian man, like an American Indian who was cloaked in a white cloak with his legs being very uncomfortable and it was almost as if he was readjusting his legs in order to get more comfortable. I see the mountain actually shifting. I think that actually Mount Baker is more volatile than Rainier is. Remember that if the Rainier was to actually blow, there would be so much soot and ash and gas coming out of Rainier that it would have the potential of actually lowering the temperature of the North American continent by almost three degrees. Mount Pinatubo in the Philippines when it blew in '91 lowered the temperature of North America by almost one degree, which has had a lot to do with causing a lot of the freak weather of the early 1990s. This is once again one of those things where, because I work with maps and because I do meditations with maps, that the closer I get to an event, the easier it is for me to see and feel.
 
 [02:58:48] Art Bell:  
 Of all the prophecy envisions that you have had, Sean, what would you say is the scariest and most foreboding?

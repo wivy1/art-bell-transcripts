@@ -1321,7 +1321,7 @@ Oh, it's Silwan.
 And where are you calling from exactly?
 
 [01:42:27] Caller 5 (Silwan):  
-I'm El Granada, California. It's probably about 22, 23 miles south of San Francisco.
+I'm El Granada, California. It's probably about 22, 23 miles south of San Francisco. Right on the coast.
 
 [01:42:33] Uri Geller:  
 Wow, that's amazing. That's great. You see, you see, Art. With nothing else, I save a lot of money to people. It doesn't have to take his car to be fixed, you know, and so many thousands of watches are ticking now. So I bet that the watchmaker associations are really going to be upset at me.

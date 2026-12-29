@@ -2959,7 +2959,19 @@ Al Bielek, and
 Could easily have been.
 
 [02:44:11] Caller 44 (Dean):  
-You know, your canter is very much like Paul Harvey's. I think so. What your voice? And now and your timing.
+You know, your canter is very much like Paul Harvey's.
+
+[02:44:15] Art Bell:  
+Really?
+
+[02:44:16] Caller 44 (Dean):  
+I think so. The, what, your voice.
+
+[02:44:19] Art Bell:  
+And now...
+
+[02:44:20] Caller 44 (Dean):  
+And your timing.
 
 [02:44:21] Art Bell:  
 The rest of the story.

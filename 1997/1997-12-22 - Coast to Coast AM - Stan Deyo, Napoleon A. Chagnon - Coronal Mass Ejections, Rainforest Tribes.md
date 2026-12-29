@@ -314,7 +314,7 @@ Greenville, Pennsylvania.
 Okay. Well, go ahead.
 
 [00:29:44] Caller 5:  
-Hello. Yeah, I think Major Dames is probably right on the money with his prediction. I mean, this kind of you know taking the events you know is kind of a really coming true, and I would be pretty cautious in '99.
+Hello. Yeah, I think Major Ed Dames is probably right on the money with his prediction. I mean, this kind of you know taking the events you know is kind of a really coming true, and I would be pretty cautious in '99.
 
 [00:29:59] Art Bell:  
 Well, if, as the last caller said, the world's going to end in 1999, I'm not sure that's the moment for caution.

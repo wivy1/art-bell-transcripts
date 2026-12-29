@@ -332,7 +332,19 @@ Hi, Art. How are you?
 Okay.
 
 [00:29:34] Caller 7:  
-Long time no speak. Anyhow, I'm calling you from Honolulu. I've called you before. Yes. And you wouldn't believe what they were talking about this morning. I had to let you know they're talking about an idea of having daylight savings time over here
+Long time no speak. Anyhow, I'm calling you from Honolulu.
+
+[00:29:38] Art Bell:  
+Uh-huh.
+
+[00:29:39] Caller 7:  
+I've called you before.
+
+[00:29:40] Art Bell:  
+Yes.
+
+[00:29:41] Caller 7:  
+And you wouldn't believe what they were talking about this morning. I had to let you know they're talking about an idea of having daylight savings time over here
 
 [00:29:49] Art Bell:  
 In Hawaii?
@@ -1937,7 +1949,13 @@ You know, it's like the slightest evidence to back them up. It's their 15 second
 Now I'm not. What is your view on the internet? There are a variety of takes on the internet. One is that the internet is actually slowing our growth, our process as a civilization because it is coming worldwide. The top ten ideas prevail worldwide. Innovation suffers.
 
 [02:53:33] Stanton Friedman:  
-Well, I tend to go along with that. The internet it bothers me something because it's in print or on television, and it seems to me, you know, there are things called libraries where you can do in-depth investigation. There are things called journals where you know anyway communicate cheaply and certainly better than the post office if the other person happens to have a computer. But I notice that one of the things that bothers me is I get stuff. I don't know who it's from. You know, no address, no phone number, no background, no stationery. That kind of bothers me. I'd like to know, and I'd like more direct communication. If somebody wants to call me, you know, but because the internet is cheap, you know, you pay a certain fee. Period. I get stuff that isn't well thought out. And because my email address is in my book, Top Secret/MAJIC, much more thoughtful than the stuff I get on the internet.
+Well, I tend to go along with that. The internet it bothers me something because it's in print or on television, and it seems to me, you know, there are things called libraries where you can do in-depth investigation. There are things called journals where you know anyway communicate cheaply and certainly better than the post office if the other person happens to have a computer. But I notice that one of the things that bothers me is I get stuff. I don't know who it's from. You know, no address, no phone number, no background, no stationery. That kind of bothers me. I'd like to know, and I'd like more direct communication. If somebody wants to call me, you know, but because the internet is cheap, you know, you pay a certain fee. Period. I get stuff that isn't well thought out.
+
+[02:54:27] Art Bell:  
+Mm-hmm.
+
+[02:54:28] Stanton Friedman:  
+And because my email address is in my book, Top Secret/MAJIC, much more thoughtful than the stuff I get on the internet.
 
 [02:54:36] Art Bell:  
 Well, if somebody's willing to pick up a phone, they probably thought harder about it. East of the Rockies, you're on the air with Stanton Friedman. Good morning.

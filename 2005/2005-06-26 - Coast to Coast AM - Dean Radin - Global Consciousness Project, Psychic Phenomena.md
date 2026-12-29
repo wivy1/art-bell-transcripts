@@ -146,10 +146,10 @@ No, sir, I've killed very little. I'm a sustenance, subsistence.
 Well, I don't know what to tell you. Maybe, as you say, perhaps somebody in the audience will be able to say what that means. If, in fact, it means, well, it does sound like it means something. Actually, I'd be very careful. West of the Rockies, you're on the air. Hello.
 
 [00:15:55] Caller 3 (Bill):  
-Hello. Hello.
+Hello.
 
 [00:15:56] Art Bell:  
-Turn your radio off, please.
+Hello. Turn your radio off, please.
 
 [00:15:58] Caller 3 (Bill):  
 Yes.
@@ -371,10 +371,10 @@ Actually, that was not free will. Now that I come to think of it, it was- what t
 Yes, sir. Yeah, I'd like to talk. You were talking about oil earlier, and one thing that concerns me, I guess, as a Canadian. First off, I don't know if your listeners know that Canada or Alberta supplies half of the oil to the U.S. at this time, and apparently, I was reading last week right that the Chinese, which is communist, we all know, are bidding to buy the rights to the oil sands up in Alberta. They don't; their dollar doesn't float, and they have. They don't really participate in the world, in my opinion, very well with labor, the way that they pay their you know common laborers and what have you. I just think I'd really prefer to see this stay in the hands of North Americans. And so-
 
 [00:27:31] Art Bell:  
-No, it's not going to happen. The truth of the matter is, the oil market is a world market, and it doesn't matter where the oil comes from, whether it comes from our own Earth, Canada's Earth, Alaska's Earth, the Earth in the deserts under the Middle East, or the Spratly Islands. Should they discover it there, wherever the oil comes from, it's a world commodity, and it's going to be driven. The price of oil is going to be driven by the world market, which now absolutely includes China. And by the way, it was vanity, that final sin. Some of you will know the movie I'm talking about. Nevertheless, there was a line in there: "Free will, it's a bitch, huh?" And that was the moment that he chose to defy the devil with that free will. First-time caller line, you're on the air.
+No, it's not going to happen. The truth of the matter is, the oil market is a world market, and it doesn't matter where the oil comes from, whether it comes from our own Earth, Canada's Earth, Alaska's Earth, the Earth in the deserts under the Middle East, or the Spratly Islands. Should they discover it there, wherever the oil comes from, it's a world commodity, and it's going to be driven. The price of oil is going to be driven by the world market, which now absolutely includes China. And by the way, it was vanity, that final sin. Some of you will know the movie I'm talking about. Nevertheless, there was a line in there: "Free will, it's a bitch, huh?" And that was the moment that he chose to defy the devil with that free will. First-time caller line, you're on the air. Hi.
 
-[00:28:21] Caller 9:  
-Hi. Hello?
+[00:28:22] Caller 9:  
+Hello?
 
 [00:28:23] Art Bell:  
 Hello?
@@ -569,10 +569,7 @@ Yes.
 Talk about consciousness tonight. I've tried to get this word off before, but I've always had to call during a break or something. Ask him if they've ever done any type of studies or ponderous studies having to do with what would happen if the world's con- the whole world if they were all conscious at the same time, or if the whole world was you know asleep or unconscious at the same time? What would that have to do with like how would that affect reality? You know, they say reality is based on what our consciousness is. You know, I've heard that you know through like Buddhist teachings and things like that that everything we perceive around us is you know based through consciousness. And I'm wondering if what would happen like if everybody on the whole planet was awake at the same time, or what would happen if everybody was asleep at the same time?
 
 [00:36:32] Art Bell:  
-Maybe absolutely nothing. I mean, that's a fascinating question because if there's nobody to observe, nobody at all to observe ongoing reality, then is it actually ongoing, or does the simple fact of observation propel it into action? Interesting question. Wildcard line, you're on the air. Hello.
-
-[00:36:58] Art Bell:  
-Hello.
+Maybe absolutely nothing. I mean, that's a fascinating question because if there's nobody to observe, nobody at all to observe ongoing reality, then is it actually ongoing, or does the simple fact of observation propel it into action? Interesting question. Wildcard line, you're on the air. Hello. Hello?
 
 [00:36:59] Caller 14:  
 Hello, Mister Bell.
@@ -1958,10 +1955,10 @@ And I guess some choose not to blank that out, and maybe that was a case of that
 It sounds like it. Yeah.
 
 [02:08:57] Art Bell:  
-East of the Rockies, you're on the air with Dean Radin.
+East of the Rockies, you're on the air with Dean Radin. Hi.
 
-[02:08:59] Caller 18 (Jonathan):  
-Hi. Hi, Art and Dean. This is Jonathan in New Orleans, and my question, Dean, is: Did you examine a subset of the eggs in the vicinity of the tsunami for interesting activity? And also, I was wondering if your website explains how the random numbers are generated, and if not, can you explain that?
+[02:09:00] Caller 18 (Jonathan):  
+Hi, Art and Dean. This is Jonathan in New Orleans, and my question, Dean, is: Did you examine a subset of the eggs in the vicinity of the tsunami for interesting activity? And also, I was wondering if your website explains how the random numbers are generated, and if not, can you explain that?
 
 [02:09:21] Art Bell:  
 Okay.

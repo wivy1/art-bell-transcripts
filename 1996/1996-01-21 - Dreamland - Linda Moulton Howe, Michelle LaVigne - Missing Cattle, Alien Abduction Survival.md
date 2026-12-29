@@ -592,10 +592,7 @@ Did it appeal to their silly sense of humor?
 Well, I found that if you hum for a half hour, you get a sore, dry throat. Ha! You know, and it doesn't stop an abduction, but sub sub subjectively in subjective reality, it may have worked for someone in the past. Say someone has been picked up by aliens, and they're on an examining table, and they start humming on this note, and the ETs are becoming annoyed because this person just won't stop this annoying sound, and stun them, and the person is put out cold, and so the last thing they remember is lying on this table humming. The next thing they remember, they're lying in their bed. They have no conscious memory of what transpired in the middle. They don't remember.
 
 [00:40:28] Art Bell:  
-I don't know if that's good or bad. Maybe the moral of that story is it's good not to annoy an alien.
-
-[00:40:32] Art Bell:  
-I don't know. I don't know.
+Well, I don't know if that's good or bad. Maybe the moral of that story is it's good not to annoy an alien. I don't know. I don't know.
 
 [00:40:34] Michelle LaVigne:  
 I don't know. Maybe it was good to annoy them in his case because he was he might have been very pleased that the next thing he remembered was being home.

@@ -100,7 +100,19 @@ Why, yes, he did.
 Guess we have to give this one to him, right?
 
 [00:26:24] Art Bell:  
-Well, I don't know. We'll wait and see. But would you turn down your radio or TV or whatever that is? Okay, not from me, please. Yeah, yes, Ed did.
+Well, I don't know. We'll wait and see. But would you turn down your radio or TV or whatever that is
+
+[00:26:30] Caller 2 (Cliff):  
+Okay.
+
+[00:26:30] Art Bell:  
+in the background for me, please?
+
+[00:26:31] Caller 2 (Cliff):  
+Yeah. Okay.
+
+[00:26:32] Art Bell:  
+Yes, Ed did predict
 
 [00:26:32] Caller 2 (Cliff):  
 And Bonnie Crystal.
@@ -721,10 +733,10 @@ Yeah.
 Because of that, because it might not be Y2K compliant. And we're going to be talking to each other. I guess while everybody else is out partying at midnight, our president and Boris Yeltsin will be on the phone saying, "How's it going there?" I doubt it.
 
 [00:54:20] John Hogue:  
-Same people who say the nuclear reactors in Russia will be Y2K compliant, you know, it doesn't. It doesn't make me feel very confident. But I wonder if they've done any testing over there.
+Same people who say the nuclear reactors in Russia will be Y2K compliant, you know, it doesn't. It doesn't make me feel very confident. But be that as it-
 
-[00:54:34] Art Bell:  
-Now, I know that there have been problems with, oh, John, how to put it, reports that are not wholly truthful that have been given regarding our nuclear power plants. Yeah, not wholly truthful. But imagine in Russia, where their attitude has been publicly stated: well, we're gonna wait and see what happens and then fix it.
+[00:54:30] Art Bell:  
+I wonder if they've done any testing over there. Now, I know that there have been problems with, oh, John, how to put it, reports that are not wholly truthful that have been given regarding our nuclear power plants. Yeah, not wholly truthful. But imagine in Russia, where their attitude has been publicly stated: well, we're gonna wait and see what happens and then fix it.
 
 [00:54:59] John Hogue:  
 Yeah. It's a very, very much when I lived in Asia, and you know every culture has its different positives and negatives. And one thing I found was kind of a cultural given was that often things they wait till it goes bad, and then it gets fixed. You know, in power outages that I experienced in India and other places. With living there and knowing how sometimes things are done, I'm not very confident when I hear people say, "Oh yes, it'll be all ready when the time comes around." It's almost like and let's you know rub a rabbit foot.

@@ -1077,10 +1077,16 @@ Yeah. Yeah. You know, Art. Another thing too. I don't know if I misunderstood yo
 Oh, I'm against legalizing drugs.
 
 [01:04:49] Caller 13 (Ron):  
-You know, you were
+You know, you were saying about-
 
 [01:04:50] Art Bell:  
-Saying about and that's no. I've talked about being for decriminalization of marijuana.
+And that's- and that's-
+
+[01:04:51] Caller 13 (Ron):  
+Oh.
+
+[01:04:52] Art Bell:  
+No, I've talked about being for decriminalization of marijuana.
 
 [01:04:56] Caller 13 (Ron):  
 Yeah.

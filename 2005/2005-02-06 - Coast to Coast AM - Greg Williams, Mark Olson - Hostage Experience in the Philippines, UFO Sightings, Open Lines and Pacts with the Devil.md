@@ -2562,7 +2562,13 @@ So, your calls for the devil have rung as hollow as for God.
 Right.
 
 [02:36:39] Art Bell:  
-What are you going to do if you know? Suppose, just suppose, that you hang up for me, and it makes an appearance and says, "Well, okay, I heard you. Now you are on national radio, so I'm here. I'm ready to make the deal. What do you want?"
+What are you going to do if you know? Suppose, just suppose, that you hang up from me -
+
+[02:36:48] Caller 15:  
+Uh-huh.
+
+[02:36:48] Art Bell:  
+And it makes an appearance and says, "Well, okay, I heard you. Now you are on national radio, so I'm here. I'm ready to make the deal. What do you want?"
 
 [02:37:03] Caller 15:  
 I'm not sure.
@@ -2841,7 +2847,19 @@ Capture souls.
 Yes, and well, here was an opportunity to put one foot on the ladder. So -
 
 [02:49:25] Caller 18 (Kathy):  
-And I have to say, since I had no, I was not prepared for this at all. I had not been asking for any pact with the devil at all. I had no preparation, and in the moment it was so alluring that was so it was so quite seductive that I started to reach out toward him. He reached his hand out toward me, and I started to reach out toward him because it was so just so you know -
+And I have to say, since I had no, I was not prepared for this at all. I had not been asking for any pact with the devil at all. I had no preparation, and in the moment it was so alluring that was so it was so quite seductive -
+
+[02:49:41] Art Bell:  
+Mm.
+
+[02:49:42] Caller 18 (Kathy):  
+That I started to reach out toward him. He reached his hand out toward me -
+
+[02:49:46] Art Bell:  
+Yes.
+
+[02:49:47] Caller 18 (Kathy):  
+And I started to reach out toward him because it was so just so you know -
 
 [02:49:52] Art Bell:  
 Attractive.

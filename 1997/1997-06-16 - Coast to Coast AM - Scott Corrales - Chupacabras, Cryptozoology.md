@@ -323,7 +323,13 @@ Well, we could start by saying that the island of Puerto Rico has always been us
 Right.
 
 [00:29:57] Scott Corrales:  
-Radiation, thalidomide, all kinds of nasty things have been tested there. So, it would not be surprising, given the track record, that such a thing could be produced there. Although, to what purpose remains a big question. What would anyone gain?
+Radiation, thalidomide, all kinds of nasty things have been tested there.
+
+[00:30:02] Art Bell:  
+Mm-hmm.
+
+[00:30:03] Scott Corrales:  
+So, it would not be surprising, given the track record, that such a thing could be produced there. Although, to what purpose remains a big question. What would anyone gain?
 
 [00:30:14] Art Bell:  
 Well, what do we gain by cloning, Scott?

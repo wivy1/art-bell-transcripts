@@ -2454,10 +2454,10 @@ Oh, and some of them are on our website.
 Okay, there you go. So on the website, that is very interesting. You know, a lot of us conclude that animals have souls, as do humans, and so it would make sense, I guess, if humans go to the other side, so do our pets. How often have you encountered the sounds of animals?
 
 [02:16:39] Brendan Cook:  
-Oh, it's rare. I mean,
+Oh, it's rare. I mean, very rarely.
 
 [02:16:40] Barbara McBeath:  
-I think out of all the recordings we've got, I can think offhand about three.
+I- I think, I think out of all the recordings we've got, I can think offhand about three.
 
 [02:16:45] Art Bell:  
 About three. Well, I guess it would be unusual, but I guess I'm glad to hear that they are over there. All right, you two, stand by. We're going to come back and do one segment of nothing but questions from the audience. So, if something here has piqued your interest or you thought you heard something a little different, indeed. So this is Art Bell in tonight for George, who's taking a well-earned day off. Brendan Cook, Barbara McBeath, the GIS are my guests. What you heard for the last several hours were the voices, I believe. Well, for the most part, anyway, save the last several from the other side. And in a moment, if you have a question for these two, we're up for it. Stay right where you are. Ghost to Ghost is coming up very quickly. I want to remind everybody: this year we're going to do unscreened ghost stories. That's right, unscreened. In addition to that, if you wish to send in a ghost story, I will read some good ones on the air. Just simply email me `artbell@mindspring.com` or `artbell@aol.com`. And if you two are ready, we're going to go to more questions.

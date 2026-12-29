@@ -816,10 +816,10 @@ You think it's economic?
 That's right.
 
 [01:18:45] Art Bell:  
-You think this is economic? All right.
+You think this is econo- All right.
 
 [01:18:47] Steven Jacobson:  
-That is. That's why economic warfare and psychological warfare always work together. It's a twin pincer movement. It's like a vice.
+And that is, that's- that's why economic warfare and psychological warfare always work together. It's a twin pincer movement. It's like a vice.
 
 [01:18:56] Art Bell:  
 All right, Steven. Listen, we've got a break here. We're at the top of the hour, and we'll be right back. Steven Jacobson is my guest. He's talking about mind control. I'm Art Bell, and this is Dreamland.
@@ -1133,7 +1133,7 @@ So there is no single specific thing that you point to in this conspiracy, but r
 That is correct. A lot of things working together. A key element of programming is simply repetition of the message. In the case of a lot of popular music that young people listen to, you cannot clearly distinguish the lyrics consciously, and that poses some special problems because if you cannot understand the words clearly, you cannot make the conscious free will choice to accept or reject the message.
 
 [01:46:54] Art Bell:  
-Well, if you're not understanding it, you must be suggesting that though your conscious mind is not understanding it, your subconscious is receiving the message.
+Well, if you're not understanding it, you must be suggesting that though your conscious mind is not understanding it, your subconscious is receiving the message out loud and clear.
 
 [01:47:03] Steven Jacobson:  
 Oh, that's the point. It's that information is getting lodged in the subconscious, and we're not adding our file information. We're not coding it with whether or not we accept or reject it, someone else is coding it, and that means it can be triggered, activated at a later time.

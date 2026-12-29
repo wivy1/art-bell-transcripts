@@ -1177,7 +1177,13 @@ Hey, Diane.
 Okay. You want predictions?
 
 [01:20:51] Art Bell:  
-If you've got them, I'll take them. It'll be number twenty-six.
+If you've got them, I'll take them. It would be number-
+
+[01:20:53] Caller 18 (Diane):  
+Yeah, I've got-
+
+[01:20:53] Art Bell:  
+It'll be number twenty-six.
 
 [01:20:54] Caller 18 (Diane):  
 Okay. Well, actually, they're just two little ones.
@@ -1819,16 +1825,10 @@ Yeah. I mean, yeah, it's yes, sir. It's a foregone conclusion. So more hackers b
 Hello?
 
 [02:00:06] Art Bell:  
-Yes?
+Yes, hello.
 
 [02:00:07] Caller 27 (Mikey):  
-Hello? Hello, Art.
-
-[02:00:08] Art Bell:  
-I'm sorry.
-
-[02:00:09] Caller 27 (Mikey):  
-This is Mikey in the Music City, listening to you on WLAC 1510.
+Hello? Hello, Art. I'm sorry. This is Mikey in the Music City, listening to you on WLAC 1510.
 
 [02:00:14] Art Bell:  
 Nashville. Yes, sir.
@@ -1873,10 +1873,10 @@ No, no. I mean, there's something about disaster that causes people to act like 
 Right.
 
 [02:01:54] Art Bell:  
-Safe bet. Your prediction is recorded, sir. Thank you. All right. Right. Babies. He's right, of course. People feel threatened, and when they feel threatened, they get closer together. And when they get closer together, well, they do what people do. And so, nine months from that time, there will be more babies born. I'm sure he's exactly correct. Probably a pretty safe prediction. Just about June, huh? I wonder if all the support companies for infants, you know, like formula makers, diaper producers, cradle makers. I mean, all the things that you need when you have a baby, and boy, you need a lot of stuff that you never even knew existed. You know, all these things you've got to get to boil, sterilize bottles and nipples, and it goes on and on and on. I wonder if all of these companies, if their stock is up. Anybody give that a thought? It's like war after a war. Boy, all of a sudden, baby boom. That's why they call it the baby boom generation. But I wonder if they're all ratcheting up for June. West of the Rockies, You're on the air.
+Safe bet. Your prediction is recorded, sir. Thank you. All right. Right. Babies. He's right, of course. People feel threatened, and when they feel threatened, they get closer together. And when they get closer together, well, they do what people do. And so, nine months from that time, there will be more babies born. I'm sure he's exactly correct. Probably a pretty safe prediction. Just about June, huh? I wonder if all the support companies for infants, you know, like formula makers, diaper producers, cradle makers. I mean, all the things that you need when you have a baby, and boy, you need a lot of stuff that you never even knew existed. You know, all these things you've got to get to boil, sterilize bottles and nipples, and it goes on and on and on. I wonder if all of these companies, if their stock is up. Anybody give that a thought? It's like war after a war. Boy, all of a sudden, baby boom. That's why they call it the baby boom generation. But I wonder if they're all ratcheting up for June. West of the Rockies, you're on the air. Hello.
 
 [02:03:16] Caller 28 (Mark):  
-Hello. Hello, Art.
+Hello, Art.
 
 [02:03:17] Art Bell:  
 Yes, sir.

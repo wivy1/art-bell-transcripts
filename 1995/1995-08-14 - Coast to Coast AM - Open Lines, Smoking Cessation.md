@@ -2592,7 +2592,19 @@ Yes.
 Uh-huh.
 
 [02:18:02] Caller 36:  
-I have also one other thing to comment on. I saw an article that someone was coming up with wrapping radioactive barrels with glass to insulate them, and then they would bury them, and basically it would encase the radioactive material away from the environment, and you know, no water, no, they just don't leach.
+I have also one other thing to comment on. I saw an article that someone was coming up with wrapping radioactive barrels with glass to insulate them, and then they would bury them, and basically it would encase the radioactive material
+
+[02:18:26] Art Bell:  
+Right.
+
+[02:18:26] Caller 36:  
+Away from the environment, and
+
+[02:18:28] Art Bell:  
+Right.
+
+[02:18:28] Caller 36:  
+You know, no water, no, they just don't leach.
 
 [02:18:30] Art Bell:  
 I got you.
@@ -2862,7 +2874,13 @@ And we were talking about that tonight at work. There, I'm a nurse, so we're all
 I don't think it's a sexist thing to say that she shouldn't be there. I just think that it's like you said, there should be places where boys and girls can go if they want to have a same gender, you know, education.
 
 [02:27:36] Art Bell:  
-Yes. Yes, and you know, if you have an all-man's military training facility, there's something special about it, and you know she's going to change some of that. That's all, and it's- it's not- it's- I, I don't like it.
+Yes. Yes, and you know, if you have an all-man's military training facility, there's something special about it, and you know she's going to change some of that. That's all.
+
+[02:27:51] Caller 39 (Joanne):  
+Well-
+
+[02:27:51] Art Bell:  
+And it's- it's not- it's- I, I don't like it.
 
 [02:27:54] Caller 39 (Joanne):  
 I don't either. If she- if one of the guys asked to not have the haircut, I don't think they would be able to get away with it.
@@ -3467,7 +3485,13 @@ Well, it just- you know, it, it really doesn't make sense unless there was some 
 Yeah, I mean I actually agree. I think that what they should do in a situation like that is make maybe actually make a Braille pamphlet up and you know telling you what the functions of the ATM are and what the you know what you will be asked to do when you-
 
 [02:50:11] Art Bell:  
-Now I've got an idea. How about this? This would be technically feasible, that the ATM on request would give you voice commands of what is being digitally read out. Now there is an idea.
+Now I've got an idea. How about this?
+
+[02:50:14] Caller 47 (Marty):  
+Mm-hmm.
+
+[02:50:15] Art Bell:  
+This would be technically feasible, that the ATM on request would give you voice commands of what is being digitally read out. Now there is an idea.
 
 [02:50:26] Caller 47 (Marty):  
 That's a good idea.

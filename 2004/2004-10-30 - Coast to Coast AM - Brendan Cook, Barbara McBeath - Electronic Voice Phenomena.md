@@ -1441,7 +1441,19 @@ We've done three, no, four. Four prisons.
 And do you have any idea, for example, do you interview anybody who's had? Is this a current prison? What prison is this?
 
 [01:31:58] Brendan Cook:  
-No, no. Actually, all four prisons that we have been to have all been since closed down, decommissioned. Yeah, two of them, actually three of them, had been turned into museums. But what was really nice, especially this one, the Deer Lodge Prison in Montana. I mean, it was just so amazing for us to do because, I mean, it was just a massive, massive, huge place. If you go to our website, you can see we've laid out kind of a virtual tour of it.
+No, no. Actually, all four prisons that we have been to have all been since closed down.
+
+[01:32:07] Barbara McBeath:  
+Decommissioned.
+
+[01:32:08] Brendan Cook:  
+Yeah, two of them, actually three of them, had been turned into museums.
+
+[01:32:11] Art Bell:  
+Uh-huh.
+
+[01:32:12] Brendan Cook:  
+But what was really nice, especially this one, the Deer Lodge Prison in Montana. I mean, it was just so amazing for us to do because, I mean, it was just a massive, massive, huge place. If you go to our website, you can see we've laid out kind of a virtual tour of it.
 
 [01:32:28] Art Bell:  
 Yes.
@@ -1453,7 +1465,13 @@ You can see how massive it was, and we had it was a couple of years ago had star
 Oh.
 
 [01:32:47] Brendan Cook:  
-Visitors saying that they see all these things in the courtyard, and I mean, eventually it just led us to have to contact them and say, you know, we've got these hundreds of emails saying, you know, you guys have something here. Is there has there been any kind of activity that you've noticed? And we actually ended up talking to the director of the prison.
+Visitors saying that they see all these things in the courtyard, and I mean, eventually it just led us to have to contact them and say, you know, we've got these hundreds of emails saying, you know, you guys have something here. Is there has there been any kind of activity that you've noticed?
+
+[01:33:03] Art Bell:  
+Uh-huh.
+
+[01:33:03] Brendan Cook:  
+And we actually ended up talking to the director of the prison.
 
 [01:33:07] Art Bell:  
 Yes.
@@ -1798,7 +1816,13 @@ Well, the problem with that is these cells were rotated, so a prisoner would sta
 God. All right. Number eight.
 
 [01:57:16] Barbara McBeath:  
-On this one, you're going to hear. Well, I think it was Brendan that recorded this voice, and this was in the solitary confinement area that they called Siberia. And you're going to hear Barry ask, "Any ghosts that are there? Did the guards kill you, or did you kill yourself?" And the response is, "I almost had the key."
+On this one, you're going to hear. Well, I think it was Brendan that recorded this voice, and this was in the solitary confinement area that they called Siberia.
+
+[01:57:31] Art Bell:  
+Mm-hmm.
+
+[01:57:32] Barbara McBeath:  
+And you're going to hear Barry ask, "Any ghosts that are there? Did the guards kill you, or did you kill yourself?" And the response is, "I almost had the key."
 
 [01:57:45] Art Bell:  
 Oh really? All right, here we go.
@@ -2269,7 +2293,13 @@ Yes, that's correct.
 Why would you be at this particular private? I guess you're not going to name it, but what? Why would you be here?
 
 [02:22:35] Barbara McBeath:  
-Because of activity taking place in this house. The lady that lives there-it was just her and her father that live in this house. We investigated the house several different times. The father was never home when we were there.
+Because of activity taking place in this house.
+
+[02:22:39] Art Bell:  
+Uh-huh.
+
+[02:22:41] Barbara McBeath:  
+The lady that lives there-it was just her and her father that live in this house. We investigated the house several different times. The father was never home when we were there.
 
 [02:22:54] Brendan Cook:  
 And I think, you know, honestly, she was probably the most disturbed by the activity. Out of all the people we've come in contact with, yes, that have activity happening in their home, she was the most disturbed. I mean, it bothered her to a point where I mean, she was just upset when she would talk to us about it.

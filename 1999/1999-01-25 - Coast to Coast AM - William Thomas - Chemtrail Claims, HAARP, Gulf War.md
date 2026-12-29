@@ -790,10 +790,10 @@ Yes, sir.
 4,686,605. 4,686,605. August 11th, 1987. I have a copy of the patent in one of these boxes here, but anyway, that number can be checked.
 
 [01:07:29] Art Bell:  
-Okay. First-time caller line. You're on the air with William Thomas.
+Okay. First-time caller line. You're on the air with William Thomas. Hi.
 
-[01:07:33] Caller 5:  
-Hi. Hi, Art.
+[01:07:34] Caller 5:  
+Hi, Art.
 
 [01:07:35] Art Bell:  
 Yes.
@@ -814,10 +814,10 @@ Well, we're just starting out on what this could be and how it's transmitted. Is
 I would agree. And by the way, U.S. Navy Intruders fly routinely out of Whidbey Island Naval Air Station. And again, for sick people, please visit my website. I may be able to help.
 
 [01:09:26] Art Bell:  
-All right. Wildcard line, you're on the air with William Thomas.
+All right. Wildcard line, you're on the air with William Thomas. Hi.
 
-[01:09:29] Caller 6:  
-Hi. Hi. Thank you for having programs like this, Art. It just means so much to us. The program with the jelly blobs with the white blood cells in them was on Unsolved Mysteries.
+[01:09:30] Caller 6:  
+Hi. Thank you for having programs like this, Art. It just means so much to us. The program with the jelly blobs with the white blood cells in them was on Unsolved Mysteries.
 
 [01:09:41] Art Bell:  
 And I have the lady on my program as well.

@@ -38,10 +38,10 @@ Well, and you understand that tomography means being able to somehow see underne
 That's all I mean. That's the only way I relate to that word, right?
 
 [00:03:50] Linda Moulton Howe (recording):  
-And what
+And what would happen-
 
 [00:03:51] Clare Zickuhr (recording):  
-Would happen for you and I, lay people, you know, X-raying would be the thing we would relate to that's similar. Although I'm sure this isn't radiation rays like a gamma ray.
+For you and I, lay people, you know, X-raying would be the thing we would relate to that's similar. Although I'm sure this isn't radiation rays like a gamma ray.
 
 [00:04:02] Linda Moulton Howe (recording):  
 Well, has any of the congressional discussion on this project, HAARP, discussed the impact of these strong electromagnetic focused beams bounced back or whatever on biological systems?

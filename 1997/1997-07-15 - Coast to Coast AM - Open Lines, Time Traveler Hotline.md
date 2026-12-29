@@ -580,10 +580,16 @@ Yeah, and I, it's great to hear at least four out of the five hours of your prog
 I'm going to have quite a bit of open lines this week, but coming up Friday night, Saturday, Dannion Brinkley is going to be here. You're not going to want to miss that.
 
 [00:39:36] Caller 7 (Michelle):  
-Wow, yeah, I mean it's been great, and I just wanted to let you know that I'm still out here and I'm still listening, and You know that kind of thing, so I hope you have a good trip to Egypt. If I don't talk to you before then, oh,
+Wow, yeah, I mean it's been great, and I just wanted to let you know that I'm still out here and I'm still listening, and you know that kind of thing, so -
+
+[00:39:47] Art Bell:  
+Okay.
+
+[00:39:47] Caller 7 (Michelle):  
+I hope you have a good trip to Egypt if I don't talk to you before then.
 
 [00:39:53] Art Bell:  
-I bet you will. That won't be till October.
+Oh, I bet you will. That won't be till October.
 
 [00:39:55] Caller 7 (Michelle):  
 Yeah, and you're going to Alaska before then.

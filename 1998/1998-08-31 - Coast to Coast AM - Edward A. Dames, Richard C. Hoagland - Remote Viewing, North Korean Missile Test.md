@@ -704,7 +704,7 @@ It is. You have located the wreckage.
 We've located the wreckage. Actually, we've got the wreckage within a two-kilometer circle in Micronesia, and we. I could say a number of things about that. I'll have a national press release. But before we PSI TECH release has his press release, we'll let your listeners know where this location is.
 
 [00:51:42] Art Bell:  
-What are your plans? Are you actually are you Dames, and your vice president, going to the actual location where this wreckage is, or how are you going to handle it?
+What are your plans? Are you actually- are you, PSI TECH, Ed Dames and your vice president, going to the actual location where this wreckage is, or how are you going to handle it?
 
 [00:51:54] Ed Dames:  
 We well, let me give you some background first. We chose this project because it was not doom and gloom.

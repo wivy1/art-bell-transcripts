@@ -53,7 +53,7 @@ He said that there was three, three ships, which was filmed by a ground camera a
 Like kind of a falling leaf?
 
 [00:04:30] Robert Emenegger (recording):  
-Yes, kind of a falling leaf, and it landed at the base. But it seemed like there was some understanding ahead of time. I'm not sure about that because they said they dispatched a couple of, uh, [unclear] I think it was, big, monstrous [unclear] flying around it.
+Yes, kind of a falling leaf, and it landed at the base. But it seemed like there was some understanding ahead of time. I'm not sure about that because they said they dispatched a couple of, uh, F-104s, I think it was, big, monstrous [unclear] flying around it.
 
 [00:04:53] Linda Moulton Howe (recording):  
 To guide it down or to secure the area?
@@ -65,7 +65,7 @@ Well, they did have an alert at the base, and I understood that the, I was told 
 Right.
 
 [00:05:30] Robert Emenegger (recording):  
-[unclear] thin mouth. They had a, almost like a Sumerian-looking hat. As a matter of fact, [unclear] design, even a Sumerian-looking face. It looked like that to me.
+Face, thin mouth. They had a, almost like a Sumerian-looking hat. As a matter of fact, [unclear] design, even a Sumerian-looking face. It looked like that to me.
 
 [00:05:42] Linda Moulton Howe (recording):  
 With a very large, almost beak-like nose?
@@ -107,7 +107,7 @@ That staff, which is a half, uh, caduceus, is it?
 It looked like, yeah, a coil around a staff.
 
 [00:07:53] Robert Emenegger (recording):  
-He did mention that that was a communication, sort of the ability to, uh, [unclear] to paralyze or to do whatever. It was like the leadership role. And it's very interesting that we have, through our military history, we've had the short baton as a power, as a symbol of leadership, of power. And I kept wondering, I wonder if this is something that we, in our ancient past, have copied by, you know, by little humans that we are.
+He did mention that that was a communication, sort of the ability to also, I imagine, to paralyze or to do whatever. It was like the leadership role. And it's very interesting that we have, through our military history, we've had the short baton as a power, as a symbol of leadership, of power. And I kept wondering, I wonder if this is something that we, in our ancient past, have copied by, you know, by little humans that we are.
 
 [00:08:26] Linda Moulton Howe:  
 All right, I want to double check. Is this coming through at all clearly?

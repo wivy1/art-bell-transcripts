@@ -1472,10 +1472,10 @@ And he says this city is, is like smack dab in the middle, like where you'd want
 All right. Well, we'll all know soon. Thank you very much for the call, and we'll be back in a flash.
 
 [01:35:59] Art Bell:  
-On the wild card line, you're on the air.
+On the wild card line, you're on the air. Hello.
 
 [01:36:02] Caller 18 (Bob):  
-Hello. Good morning, Art. This is Bob from Sacramento.
+Good morning, Art. This is Bob from Sacramento.
 
 [01:36:05] Art Bell:  
 Hello, Bob.
@@ -2809,10 +2809,10 @@ Yeah. Not not necessarily, sir. If that wallboard was on fire, then you would se
 Well, I know, but there's enough of the video there that, as I watched it, you can watch the flame kind of curl back underneath the tank, and you don't see anything else burning at that point. It kind of dissipates at that point, and that's just before she does cut away from it. And now I'm not saying anything about her editing or anything like that because I can't you know without having seen all the footage that was available for her to be utilizing for that.
 
 [02:33:00] Art Bell:  
-Of course,
+Of course we can't, no.
 
 [02:33:00] Caller 31:  
-We can't question that aspect of it.
+I can't question that aspect of it, but-
 
 [02:33:03] Art Bell:  
 I think that arguing about this one scene is not really productive. I think that the overall tape that she had was devastating. I think that what happened at Waco was devastating, and I'm sorry. There's a great dispute about this one scene because-

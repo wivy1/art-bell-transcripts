@@ -593,7 +593,13 @@ Yes.
 And their position was, it's not a maybe anymore. This is happening. In fact, one of them said, even if we were to stop all the emissions dead cold on Earth today, we would still, for hundreds of years, experience warming with dire consequences.
 
 [00:41:40] Robert Zimmerman:  
-See, the problem with what that guy said, is very, I find, in a sense, humorous because that's exactly what the pro-global warming people were saying about 10 years ago. We now know for sure, and we thank the skeptics for having to check, for forcing us to check. But we now know for sure. But the truth is, they - it's - it's a - you see, you have to separate the information available about what's going on versus those who have, quite honestly, partisan motives for what they're doing.
+See, the problem with what that guy- what that guy said, is very, I find, in a sense, a little humorous because-
+
+[00:41:47] Art Bell:  
+Humorous?
+
+[00:41:47] Robert Zimmerman:  
+That's exactly what the pro-global warming people were saying about 10 years ago. We now know for sure, and we thank the skeptics for having to check, for forcing us to check. But we now know for sure. But the truth is, they - it's - it's a - you see, you have to separate the information available about what's going on versus those who have, quite honestly, partisan motives for what they're doing.
 
 [00:42:13] Art Bell:  
 Well, that said, you've got them too, right?

@@ -1175,7 +1175,13 @@ How long ago, Jimmy?
 A year.
 
 [01:32:18] Art Bell:  
-A year ago. Jimmy, what happened to you, and why did you go to Dr. Botkin, and what happened?
+A year ago.
+
+[01:32:19] Caller 9 (Jimmy):  
+Mm-hmm.
+
+[01:32:20] Art Bell:  
+Jimmy, what happened to you, and why did you go to Dr. Botkin, and what happened?
 
 [01:32:26] Caller 9 (Jimmy):  
 Well, I was part of the PTSD program, and he was running the ITP, that's intensive trauma programming.
@@ -1655,7 +1661,13 @@ I think so. I think some people ask the question, "Well, gee, you know, if it's 
 No, yeah.
 
 [02:04:50] Allan L. Botkin:  
-And the answer to that is no. And to any of those who might consider suicide, I would want you to think of this: which suicide is ultimately a very selfish act, because generally, whether you've got a million friends or one friend in life or one person that cares about you, when you kill yourself, you're going to hurt those other people. And in your life review, in your near-death experience, you're going to experience the hurt you caused in other people,
+And the answer to that is no. And to any of those who might consider suicide, I would want you to think of this: which suicide is ultimately a very selfish act, because generally, whether you've got a million friends or one friend in life or one person that cares about you, when you kill yourself, you're going to hurt those other people.
+
+[02:05:13] Art Bell:  
+Uh-huh.
+
+[02:05:14] Allan L. Botkin:  
+And in your life review, in your near-death experience, you're going to experience the hurt you caused in other people,
 
 [02:05:22] Art Bell:  
 And that will not be one of the better moments.
@@ -1958,7 +1970,13 @@ Yes, yes, sir. Uh huh.
 You have. Okay. All right. I wonder how she knows she's seeing color. Yeah. That's really smart.
 
 [02:24:42] Allan L. Botkin:  
-I have worked with one patient I can recall right off the bat who was legally blind. He did have some slight vision, and was able to follow a large object moving in front of his face. And I don't think it's what you see that's important. It's what's important is that you get your eyes shifting, whether you're seeing anything or not. The other thing is, eye movement works not just with the shifting of the eyes, but any kind of bilateral stimulation. So sometimes you can do alternating clicks in the ears with earphones or bilateral tapping. You can tap a person on the left and right hand alternately back and forth. That seems to have the same effect as the movement of the eyes.
+I have worked with one patient I can recall right off the bat who was legally blind. He did have some slight vision, and was able to follow a large object moving in front of his face.
+
+[02:24:57] Art Bell:  
+Uh-huh.
+
+[02:24:57] Allan L. Botkin:  
+And I don't think it's what you see that's important. It's what's important is that you get your eyes shifting, whether you're seeing anything or not. The other thing is, eye movement works not just with the shifting of the eyes, but any kind of bilateral stimulation. So sometimes you can do alternating clicks in the ears with earphones or bilateral tapping. You can tap a person on the left and right hand alternately back and forth. That seems to have the same effect as the movement of the eyes.
 
 [02:25:31] Art Bell:  
 Have you looked into the work that Robert Monroe was doing?

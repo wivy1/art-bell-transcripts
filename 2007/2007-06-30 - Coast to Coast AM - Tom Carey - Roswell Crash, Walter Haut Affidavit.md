@@ -620,7 +620,7 @@ Yes, exactly. And along the way, three occupants were blown out and landed two a
 Tom, how detailed a description of the occupants do we have? What what what is the best?
 
 [01:11:13] Tom Carey:  
-They are all the same.
+They're, they're all the- they are all the same.
 
 [01:11:16] Art Bell:  
 They're all the same.

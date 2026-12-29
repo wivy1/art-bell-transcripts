@@ -454,7 +454,13 @@ Yeah, yeah. He could actually fall off that bridge because there's no safety res
 Okay, so you're saying he could have fallen off.
 
 [00:32:57] Caller 9 (Nick):  
-Oh yeah, definitely. Had people fall off, jump off.
+Oh yeah, definitely.
+
+[00:32:59] Art Bell:  
+Uh-huh.
+
+[00:33:00] Caller 9 (Nick):  
+We've had people fall off, jump off.
 
 [00:33:04] Art Bell:  
 Jump off, one could understand. Fall off is a little bit harder. You know what's making people nervous and a little bit suspicious is that so many people working in this area of molecular biology science, right, have been dying in a series of rather bizarre circumstances.

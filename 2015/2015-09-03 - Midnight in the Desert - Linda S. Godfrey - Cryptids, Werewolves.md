@@ -734,7 +734,16 @@ There you go.
 Okay, let's go. Let's go to Washington, Georgia. Hello.
 
 [01:21:52] Caller 3:  
-Hello, Linda. Hello, Art. Hi. Hi. I saw a creature when I was camping in Pennsylvania. I don't know if you're familiar with that area at all.
+Hello, Linda. Hello, Art.
+
+[01:21:54] Art Bell:  
+Hi.
+
+[01:21:55] Linda S. Godfrey:  
+Hi.
+
+[01:21:55] Caller 3:  
+I saw a creature when I was camping in Pennsylvania. I don't know if you're familiar with that area at all.
 
 [01:22:02] Linda S. Godfrey:  
 Somewhat. I get a lot of reports from there.

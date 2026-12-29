@@ -62,7 +62,7 @@ I you know quite frankly, I think there's a I feel that and I always have felt t
 What were your own personal first thoughts when you began to think, "My God, this is artificial"?
 
 [00:08:28] Mark Carlotto (recording):  
-Like I said, it was almost an intuition when I first saw the face on Mars in the newspaper article. Something about it just sort of grabbed me. And even though the caption [unclear] face staring up [unclear] the surface of Mars, even though it kind of made light of it, there's something about it that just sort of grabbed me.
+Like I said, it was almost an intuition when I first saw the face on Mars in the newspaper article. Something about it just sort of grabbed me. And even though the caption [unclear] real artificial face staring up [unclear] the surface of Mars, even though it kind of made light of it, there's something about it that just sort of grabbed me.
 
 [00:09:03] Linda Moulton Howe (recording):  
 And the more you worked with it,

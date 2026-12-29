@@ -496,11 +496,14 @@ Okay, I'm sorry, but could it possibly be that after seven years, and he finally
 [00:37:35] Art Bell:  
 Wait a minute. You mean it took him seven? Did I just hear you say it took him seven years to come to the realization that that was her wish? Is that what I heard?
 
-[00:37:48] Art Bell:  
-Okay, if I understand this correctly, I mean, that is what -
+[00:37:48] Caller 11:  
+Okay, if I understand this correctly -
 
-[00:37:51] Caller 11:  
-For seven years.
+[00:37:49] Art Bell:  
+I mean, that is what -
+
+[00:37:50] Caller 11:  
+She languished for seven years.
 
 [00:37:52] Art Bell:  
 That is what you just said, right?

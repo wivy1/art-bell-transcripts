@@ -134,10 +134,10 @@ Good point.
 I'd have to guess they would have caught them before they hit the plane.
 
 [00:25:10] Art Bell:  
-So it's a very good point, sir. And I would imagine some of that face recognition technology could probably run on a Pentium 4, wouldn't you think? Pentium 4 is pretty doggone fast. They're coming out with what 1.8 meg processors, something like that. So they could probably run that software on a PC, maybe not. I don't know. Anyway, it's a good idea. Wildcard line, you're on the air.
+So it's a very good point, sir. And I would imagine some of that face recognition technology could probably run on a Pentium 4, wouldn't you think? Pentium 4 is pretty doggone fast. They're coming out with what 1.8 meg processors, something like that. So they could probably run that software on a PC, maybe not. I don't know. Anyway, it's a good idea. Wildcard line, you're on the air. Hi.
 
 [00:25:36] Caller 4 (Karen):  
-Hi. Hi, Karen from Iowa.
+Hi, Karen from Iowa.
 
 [00:25:38] Art Bell:  
 Hi, Karen.

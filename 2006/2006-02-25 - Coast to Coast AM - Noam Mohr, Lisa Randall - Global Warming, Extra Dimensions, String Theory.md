@@ -1559,10 +1559,10 @@ Some people say that Ed Witten, who does string theory and math, is brilliant in
 It's quite a high standard these days.
 
 [02:03:55] Art Bell:  
-All right, east of the Rockies, you're on the air with Professor Randall.
+All right, east of the Rockies, you're on the air with Professor Randall. Good morning.
 
 [02:03:59] Caller 5 (Terry):  
-Good morning. Hi, this is Terry from Harrisburg.
+Hi, this is Terry from Harrisburg.
 
 [02:04:02] Art Bell:  
 Yes, sir.
@@ -1997,19 +1997,19 @@ We don't see branes that way. I mean, branes really are objects, and like I said
 He's already gone.
 
 [02:24:49] Lisa Randall:  
-Okay. Sorry about that.
-
-[02:24:50] Art Bell:  
-Do you remember?
-
-[02:24:52] Lisa Randall:  
-No.
+Okay. Sorry about that. Do you remember?
 
 [02:24:52] Art Bell:  
-Okay. East of the Rockies. You're on the air.
+No.
+
+[02:24:52] Lisa Randall:  
+Okay.
+
+[02:24:53] Art Bell:  
+East of the Rockies. You're on the air. Hello.
 
 [02:24:55] Caller 13 (Charles):  
-Hello. Good morning, and thanks for the opportunity to talk to the doctor.
+Good morning, and thanks for the opportunity to talk to the doctor.
 
 [02:24:58] Art Bell:  
 Sure.

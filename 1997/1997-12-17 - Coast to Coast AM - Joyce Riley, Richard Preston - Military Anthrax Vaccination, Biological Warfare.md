@@ -418,7 +418,13 @@ Forgot the reason I even mentioned the quickening. Another item sent to me confi
 Hello, Art.
 
 [00:47:49] Art Bell:  
-Hi there. Good. It's great to have you. I have been wanting to interview you for well ever since the day I made a special trip into Las Vegas and plunked down $23 for The Hot Zone, which I then proceeded to go through until I was done, straight through. What a book! It is a true story, isn't it?
+Hi there.
+
+[00:47:50] Richard Preston:  
+Nice to be with you.
+
+[00:47:51] Art Bell:  
+Good. It's great to have you. I have been wanting to interview you for well ever since the day I made a special trip into Las Vegas and plunked down $23 for The Hot Zone, which I then proceeded to go through until I was done, straight through. What a book! It is a true story, isn't it?
 
 [00:48:10] Richard Preston:  
 Absolutely, it's nonfiction reporting.
@@ -1204,7 +1210,13 @@ All right, caller.
 All right, that does it.
 
 [02:12:37] Art Bell:  
-All right, thank you very much. You like The Cobra Event, huh? No, are you still there?
+All right, thank you very much.
+
+[02:12:39] Caller 5 (Dustin):  
+You like The Cobra Event, huh?
+
+[02:12:41] Art Bell:  
+Oh, you... Are you still there?
 
 [02:12:42] Caller 5 (Dustin):  
 Yeah.

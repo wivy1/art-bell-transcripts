@@ -630,8 +630,8 @@ Hi there. Who am I speaking with, please?
 [01:25:53] Joe:  
 Joe, from Seattle.
 
-[01:25:56] Art Bell:  
-From Seattle. Okay, Joe. Did you just decide to take a you know a trip to the Gilliland Ranch, or how did you get there?
+[01:25:55] Art Bell:  
+Joe. From Seattle. Okay, Joe. Did you just decide to take a you know a trip to the Gilliland Ranch, or how did you get there?
 
 [01:26:04] Joe:  
 No, we've been looking at it for five or six years, and decided to come down this Saturday afternoon and leave tomorrow and see for ourselves.
@@ -1120,10 +1120,10 @@ All right, but you're not denying there are doors that open. Maybe, maybe doors 
 Yeah, there are doors. There's a lot of ancient ceremonies that people do. They do, you know, peyote and they do the ayahuasca and things of that nature. But, you know, personally, I don't really recommend it because there are ways of doing it spiritually without the drugs. And once you're trained, you're in control of the experience versus being in the control of the drug.
 
 [02:16:11] Art Bell:  
-Gotcha. All right. First-time caller line, you're on the air with James Gilliland.
+Gotcha. All right. First-time caller line, you're on the air with James Gilliland. Hi.
 
-[02:16:15] Caller 10 (Troy):  
-Hi. Hello. This is Troy from Colorado Springs.
+[02:16:16] Caller 10 (Troy):  
+Hello. This is Troy from Colorado Springs.
 
 [02:16:18] Art Bell:  
 Hey, Troy.

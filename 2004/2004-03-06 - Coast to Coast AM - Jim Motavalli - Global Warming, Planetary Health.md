@@ -928,7 +928,13 @@ They do. They enforce. I think this is actually breaking down a bit, but they ha
 Right.
 
 [01:19:24] Jim Motavalli:  
-And I think in some cases you can have two children now, but it's interesting because the world fertility, the number of children people have, is actually falling around the world. That's why world population is expected to level off, probably around 9 to 10 billion, and it actually could start shrinking after that. The problem is that all of the population increase, 97% of it, is in the third world, which means that the places least able to support greater populations are where they're going to be. We're talking about Africa and Asia. Asia is already under a brown cloud of particulate matter caused by burning cooking fires and auto rickshaws. And you were in Asia, so you've had this experience.
+And I think in some cases you can have two children now, but it's interesting because the world fertility, the number of children people have, is actually falling around the world. That's why world population is expected to level off, probably around 9 to 10 billion, and it actually could start shrinking after that. The problem is that all of the population increase, 97% of it, is in the third world,
+
+[01:19:51] Art Bell:  
+Right.
+
+[01:19:52] Jim Motavalli:  
+which means that the places least able to support greater populations are where they're going to be. We're talking about Africa and Asia. Asia is already under a brown cloud of particulate matter caused by burning cooking fires and auto rickshaws. And you were in Asia, so you've had this experience.
 
 [01:20:15] Art Bell:  
 I experienced it, and it's hard for any American to understand how really bad it is. I mean, it's so bad that you take in a lungful of air, and it hurts.
@@ -1873,7 +1879,13 @@ Solution-oriented stuff.
 Let's do it.
 
 [02:34:32] Jim Motavalli:  
-If we look at what causes climate change, what causes carbon dioxide emissions, we can basically get it down to a number of C words: coal, cars, and chainsaws. One way of reducing it.
+If we look at what causes climate change, what causes carbon dioxide emissions, we can basically get it down to a number of C words: coal, cars, and chainsaws. Is one way of...
+
+[02:34:48] Art Bell:  
+What?
+
+[02:34:49] Jim Motavalli:  
+One way of reducing it, because...
 
 [02:34:50] Art Bell:  
 Chainsaws.

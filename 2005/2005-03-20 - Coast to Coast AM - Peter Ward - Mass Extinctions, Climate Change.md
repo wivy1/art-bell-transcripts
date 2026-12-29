@@ -2194,7 +2194,7 @@ Where are-
 [02:26:05] Caller 14 (Paul):  
 How are you? This is Paul from Big Ditch, California. That's in Spanish. That's Arroyo Grande.
 
-[02:26:11] Caller 14 (Paul):  
+[02:26:11] Art Bell:  
 Okay.
 
 [02:26:12] Caller 14 (Paul):  
@@ -2435,10 +2435,7 @@ A phone.
 A phone. You're going to have to yell at us because you're not very loud.
 
 [02:45:26] Caller 18 (Patrick):  
-Okay.
-
-[02:45:27] Caller 18 (Patrick):  
-My question is, what if what are the odds of a meteor coming down and coming to the Earth's atmosphere and becoming a new moon?
+Okay. My question is, what if- what are the odds of a meteor coming down and coming to the Earth's atmosphere and becoming a new moon?
 
 [02:45:43] Peter Ward:  
 Ah, becoming a new moon.

@@ -1757,10 +1757,10 @@ Well, well, you know, I would have said that the government able to freely liste
 Oh, and you have a real point there. You know, there if something like this is developed successfully and it can be used covertly, that's the real key. Then there, you know, yeah, they'll use it, but it's the sort of thing that right now it is such a delicate process that you can't simply pick up somebody's thoughts with it. They have to have the helmet on their head. They have to be in a very quiet room, yet suppressed magnetic fields. So it's not an easy thing to do at this point.
 
 [01:52:05] Art Bell:  
-Right. I said yet, but obviously you're telling me this technology is well on the way.
+Right. I said yet, but obviously you're telling me this technology is well on the way. And-
 
 [01:52:13] Charles Shults III:  
-And there is a form of it on the way. Yes.
+Well, there is a form of it on the way. Yes.
 
 [01:52:15] Art Bell:  
 And if the president of the United States could prevent terrorism by, you know, taking a quick look at what somebody's thinking, you just know darn well there's going to be a signature, and presidential power will allow it to occur for our safety.
@@ -2057,10 +2057,10 @@ Well, I can't even say that there is evidence of no free will, and I'll tell you
 International line, you're on the air with Sir Charles. Hi.
 
 [02:08:50] Caller 10 (Rod):  
-Hi.
+Hi. How are you?
 
-[02:08:51] Art Bell:  
-How are you? Quite well, sir.
+[02:08:52] Art Bell:  
+Quite well, sir.
 
 [02:08:53] Caller 10 (Rod):  
 It's a pleasure to speak with you, Art.

@@ -462,13 +462,16 @@ What do you think the purpose of the pyramids and the Sphinx are?
 Well, I think the purpose were I think the purpose was to let us know that there was someone here before we grew into the civilized culture that we are. That there was a culture that existed that was as advanced and that it came into existence and these are symbols left for us to identify because Egypt, China, the Yucatan, South America, all have these places, these pyramids, this type of construction and its observatories and its place. What I'm trying to do is as I went to Egypt because they the story was that I go on Thanksgiving and the story was that a great event was supposed to transpire and the opening of the halls of records and the great Cayce predictions and some guy was going to hum and the great secret passage would open. Well, I was there.
 
 [01:04:35] Art Bell:  
+This-
+
+[01:04:35] Dannion Brinkley:  
 It didn't happen.
 
 [01:04:36] Art Bell:  
-It didn't happen. Now we had Richard C. Hoagland on the program, and he maintains that his sources say somebody found some kind of a statue of a black man holding an ankh. It was said toward Orion. You're saying, uh-uh. You were there. Didn't happen.
+It didn't happen. Now we had Richard Hoagland on the program, and he maintains that his sources say somebody found some kind of a statue of a black man holding an ankh. It was said toward Orion. You're saying, uh-uh. You were there. Didn't happen.
 
 [01:04:54] Dannion Brinkley:  
-I'm saying, uh-uh. Didn't happen. And I like I know Richard C. Hoagland. I mean, he's a great guy, good people. He's out there just like everyone else is, trying to really find the truth. And he deals with Mars and the whole Orion, the six tiers, and all of that. But I was there. If that didn't happen, I was there.
+I'm saying, uh-uh. Didn't happen. And I like- I know Richard Hoagland. I mean, he's a great guy, good people. He's out there just like everyone else is, trying to really find the truth. And he deals with Mars and the whole Orion, the six tiers, and all of that. But I was there. If that didn't happen, I was there.
 
 [01:05:19] Art Bell:  
 All right. What did Zahi Hawass say about the opening of anything, anytime? What is coming? Does he have any plans for '97?
@@ -954,7 +957,13 @@ Yes.
 So they send a little caterpillar up.
 
 [01:45:31] Art Bell:  
-That's right. The robot, the one that- Right. Yes.
+That's right. The robot, the one that-
+
+[01:45:32] Caller 2 (Bill):  
+Right.
+
+[01:45:33] Art Bell:  
+Yes. Mm-hmm.
 
 [01:45:34] Caller 2 (Bill):  
 So there was nothing went on at the Sphinx. Period.
