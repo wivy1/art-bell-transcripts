@@ -34,16 +34,22 @@ That's correct.
 Okay.
 
 [00:05:22] Randall L. Eaton:  
-And there were some earlier rumors. No one's confirmed this. That before any of the strandings were actually observed, there was also a baby orca that had accompanied these two adult orcas. But there's been no sightings of the young orca since the actual strandings were seen.
+And there were some earlier rumors. No one's confirmed this. That before any of the strandings were actually observed, there was also a baby orca that had accompanied these two adult orcas. But there's been no sightings of the young orca since the actual strandings were seen. Now, since then, local orcas-
 
-[00:05:40] Art Bell:  
-Now, since then, why do you call them strandings? By the way, to me, it's suicide.
+[00:05:42] Art Bell:  
+Why do you call them strandings, by the way? To me, it's suicide.
 
 [00:05:46] Randall L. Eaton:  
-Well, it's a matter of interpretation, of course. You know, the scientists who typically work with cetaceans, the whales and dolphins, have given different ideas on why these creatures go ashore, why they put their bodies out of the water onto the beach, and they try to come up with all kinds of explanations. And there may be it may be that none of them are mutually exclusive. For example, pilot whales often beach off the certain coast of northeastern North America, and they think that perhaps this has something to do with polarities in the surface of the earth that throw them off on their movements.
+Well, it's a matter of interpretation, of course. You know, the scientists who typically work with cetaceans, the whales and dolphins, have given different ideas on why these creatures go ashore, why they put their bodies out of the water onto the beach, and they try to come up with all kinds of explanations. And there may be it may be that none of them are mutually exclusive. For example, pilot whales often beach off the certain coast of northeastern North America, and they think that perhaps this has something to do with polarities in the surface of the earth that throw them off on their movements, and there's all kinds-
 
-[00:06:29] Art Bell:  
-Magnetic lines, navigation, that kind of thing.
+[00:06:28] Art Bell:  
+Magnetic lines.
+
+[00:06:29] Randall L. Eaton:  
+That's right.
+
+[00:06:30] Art Bell:  
+Navigation, that kind of thing, yeah.
 
 [00:06:31] Randall L. Eaton:  
 Exactly. But the thing is that no one still can explain why it is they would throw themselves up on shore. I mean, even if your directions your bearings are wrong, certainly a whale knows that land does not see.
@@ -844,7 +850,7 @@ Wait a minute! Wait a minute! How do you know that?
 Well, it's in the book of Genesis, as Adam was formed.
 
 [01:13:04] Art Bell:  
-Then, when a baby is at seven or eight months and in the womb and kicking the crap out of the womb and just moving around and smiling and moving with the opposable thumbs and stuff like that's not life.
+Well, listen, then when a baby is at seven or eight months and in the womb and kicking the crap out of the womb and just moving around and smiling and moving with the opposable thumbs and stuff like that's not life.
 
 [01:13:17] Caller 7:  
 No, it's it. It said Adam was formed.

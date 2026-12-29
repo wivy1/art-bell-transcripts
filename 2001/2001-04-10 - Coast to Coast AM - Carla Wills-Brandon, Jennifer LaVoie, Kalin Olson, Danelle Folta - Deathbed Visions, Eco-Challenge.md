@@ -996,7 +996,13 @@ Certainly, as my guest is Dr. Carla Wills-Brandon. We're talking about deathbed 
 All right, back now to our guest, Dr. Carla Wills-Brandon. Dr. Brandon, welcome back.
 
 [01:05:52] Carla Wills-Brandon:  
-Hello. Hi there. Solar flares again, huh?
+Hello.
+
+[01:05:53] Art Bell:  
+Hi there.
+
+[01:05:53] Carla Wills-Brandon:  
+Solar flares again, huh?
 
 [01:05:54] Art Bell:  
 Oh yes. We're boy, are we in the middle of some serious solar flare activity? Really serious stuff. We may have aurora borealis again tomorrow night.

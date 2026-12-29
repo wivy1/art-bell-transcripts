@@ -1292,7 +1292,13 @@ Mm-hmm.
 I don't-
 
 [01:12:57] James Van Praagh:  
-Well, I've done thousands and thousands of readings from all around the world, and I've had many times. I've never had a spirit say that's not the way. They've often said I'm very ashamed of how I live my life. I'm ashamed of what I thought about someone, and they often say it wasn't the big thoughts, the little things, the little things. Really. For instance, I was very proud about smiling at someone one day and wishing them a happy day because I knew it changed their way of thinking. Very interesting. It's like a rippling effect, and we see how we affect others by our thoughts and our words, our expressions to them, how we behave to them.
+Well, I've done thousands and thousands of readings from all around the world, and I've had many times. I've never had a spirit say that's not the way. They've often said I'm very ashamed of how I live my life. I'm ashamed of what I thought about someone, and they often say it wasn't the big thoughts, the little things, the little things.
+
+[01:13:10] Art Bell:  
+Really?
+
+[01:13:11] James Van Praagh:  
+Mm-hmm. For instance, I was very proud about smiling at someone one day and wishing them a happy day because I knew it changed their way of thinking. Very interesting. It's like a rippling effect, and we see how we affect others by our thoughts and our words, our expressions to them, how we behave to them.
 
 [01:13:34] Art Bell:  
 Well, I admit I've done a lot of things in my life that I'm not looking forward to reliving. I'm actually rather pleased that they passed, is my attitude.
@@ -1523,7 +1529,13 @@ It's so weird, though, because precognition. With my experiences, I didn't know 
 It just happened. There it is. There it is. And most of the time, when people will learn to meditate and become aware of, if you will, speeding up their frequency, their energy vibration, they will have more experiences of telepathic precognition. Sure.
 
 [01:34:01] Art Bell:  
-All right. But again, going back to those. The spirit.
+All right. But again, going back to those, you-
+
+[01:34:02] James Van Praagh:  
+Back to the spirit.
+
+[01:34:03] Art Bell:  
+Yes.
 
 [01:34:04] James Van Praagh:  
 Well, the spirit comes through, and I've had it. Where they've spoken about future events. Now remember, they're not in a linear world, and they can't measure time in a linear fashion as we do here.
@@ -2738,7 +2750,13 @@ Yeah, I was going to go to bed early tonight, and something just forced me to tu
 That's how we work here at the network. We send out a beam.
 
 [02:38:00] Caller 10:  
-Yeah, I just started reading James's book, Healing Grief. Just a few, I'm just a few pages into it and love it. Thank you. Most of my family has passed over, so it was giving me a great sense of consolation.
+Yeah, I just started reading James's book, Healing Grief. Just a few, I'm just a few pages into it and love it.
+
+[02:38:07] James Van Praagh:  
+Thank you.
+
+[02:38:07] Caller 10:  
+And it's- Most of my family has passed over, so it was giving me a great sense of consolation.
 
 [02:38:16] James Van Praagh:  
 Oh, great! I'm glad to hear it.

@@ -1094,7 +1094,13 @@ Yeah. But the problem is that the audience, during the course of the program, sc
 Right. Right.
 
 [02:12:56] Art Bell:  
-And so they decided that it wouldn't be perhaps it wouldn't be such a good idea. I mean, who wants to get charged with murder? Right. And so they disappeared pronto.
+And so they decided that it wouldn't be perhaps it wouldn't be such a good idea. I mean, who wants to get charged with murder?
+
+[02:13:03] Caller 5 (Kevin):  
+Right.
+
+[02:13:03] Art Bell:  
+And so they disappeared pronto.
 
 [02:13:04] Caller 5 (Kevin):  
 Did they?
@@ -1846,8 +1852,14 @@ Bye.
 [02:40:27] Art Bell:  
 Thank you. First-Time Caller line, you're on the air. Hello.
 
-[02:40:30] Caller 15:  
-Hi. Hi. I had a couple things I wanted to bring up. One was I'm a Canadian. I'm a-
+[02:40:31] Caller 15:  
+Hi.
+
+[02:40:32] Art Bell:  
+Hi.
+
+[02:40:32] Caller 15:  
+Um, I had a couple things I wanted to bring up. One was I'm a Canadian. I'm a-
 
 [02:40:41] Art Bell:  
 A tasty Canadian.

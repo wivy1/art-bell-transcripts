@@ -236,7 +236,7 @@ I'm doing okay, sir.
 I think what people mostly forget about the Second Amendment is it was stated to help us, you know, just in case the government got out of control, as our way of fighting that.
 
 [00:33:06] Art Bell:  
-That's one of the reasons. Yes, huh? Right. It makes everybody a little uneasy, as they should be, and that means not just criminals, but our government too. It's what the Second Amendment is all about. It should make those who wish to do evil uncomfortable, because most well intentioned, good citizens are armed. Something anybody of evil intent would have to keep in mind before committing it. First-time caller line, you're on the air. Good morning.
+That's one of the reasons. Yes. Uh-huh. Right. It makes everybody a little uneasy, as they should be, and that means not just criminals, but our government too. It's what the Second Amendment is all about. It should make those who wish to do evil uncomfortable, because most well intentioned, good citizens are armed. Something anybody of evil intent would have to keep in mind before committing it. First-time caller line, you're on the air. Good morning.
 
 [00:33:37] Caller 7:  
 Yeah, I got an analogy for your buddy who is a medicinal surgeon guy that uses the ham radio. The brain is simply a computer, and it transmits and receives much like a ham radio with video.

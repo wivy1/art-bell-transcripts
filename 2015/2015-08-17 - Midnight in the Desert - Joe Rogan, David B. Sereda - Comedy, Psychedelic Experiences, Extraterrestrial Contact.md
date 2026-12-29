@@ -1648,7 +1648,13 @@ Well, see, there's way beyond binaural beats. I mean, I found like the pyramid i
 Can you record that one for us?
 
 [02:07:41] David B. Sereda:  
-I'll send it to you. Absolutely. I mean, actually, the sounds would blow you away if you have really good. I use ESS speakers, and I can shake the whole house down.
+I'll send it to you. Absolutely.
+
+[02:07:42] Art Bell:  
+I would love to hear it.
+
+[02:07:43] David B. Sereda:  
+I mean, actually, the sounds would blow you away if you have really good. I use ESS speakers, and I can shake the whole house down.
 
 [02:07:50] Art Bell:  
 We've got pretty good audio, so we'll shake them up.

@@ -254,7 +254,13 @@ Hello.
 Hello.
 
 [00:33:18] Caller 2:  
-Oh, Art. Yes. First off, it's an honor to talk with you. I've been a fan of the show for about two or three years now.
+Oh, Art.
+
+[00:33:18] Art Bell:  
+Yes.
+
+[00:33:19] Caller 2:  
+First off, it's an honor to talk with you. I've been a fan of the show for about two or three years now.
 
 [00:33:25] Art Bell:  
 Okay, where are you, sir?
@@ -392,7 +398,13 @@ My name is Brad.
 Okay, Brad. What's up?
 
 [00:41:15] Caller 4 (Brad):  
-I just wanted to mention one real quick thing. I wanted to thank you for replying to my email that I sent to you. I emailed you about my cats and how to get them to get along.
+I just wanted to mention one real quick thing. I wanted to thank you for replying to my email-
+
+[00:41:22] Art Bell:  
+You're very-
+
+[00:41:22] Caller 4 (Brad):  
+That I sent to you. I emailed you about my cats and how to get them to get along.
 
 [00:41:24] Art Bell:  
 Oh, yes. You're very welcome.
@@ -902,10 +914,16 @@ Exactly,
 You know, he's a very good physicist, and I think he's got a lot of integrity. You know, over the years as we've gotten to know Dr. Eastlund, you know, he was interested in this project for all of the right reasons as a scientist and inventor. The problem has become, and I think, and he would be the first to say it, and he does in fact say it. Many of his papers since is the lack of generalists, or at least sort of the overview view of sciences. Everyone's so specialized that no one really considers perhaps the implications of their own science against what else it might be doing, and that's the case of these high energy systems used for all of the applications are being contemplated right now. Well, and that's where electrophysiologists and others need to go.
 
 [01:38:26] Art Bell:  
-Even though we don't know, doctor, I can honestly tell you that a lot of ham operators out there are going, "What the hell is going on?" They really are with communications. It's that bad. That's the ionosphere.
+Even though we don't know, doctor, I can honestly tell you that a lot of ham operators out there are going, "What the hell is going on?" They really are with-
+
+[01:38:37] Nicholas J. Begich:  
+Right.
+
+[01:38:37] Art Bell:  
+With communications. It's that bad. That's the ionosphere. So-
 
 [01:38:40] Nicholas J. Begich:  
-Right. Right.
+Right. Right. And-
 
 [01:38:41] Art Bell:  
 Something weird and bad is happening. Then we look at the weather, we look at the viruses, and you begin to put the whole picture together, along with global warming. For example, Doctor, if you look south to the calving icebergs and look north to the lack of ice,

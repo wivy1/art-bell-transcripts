@@ -77,7 +77,19 @@ Yeah, well, it's very exciting. Last Friday night, and I think you've got some r
 Well, it's gotten even more interesting, and I'm absolutely delighted to be back this soon because a lot of water has crossed the dam since our first report from up here on Friday night. And a lot of emails.
 
 [00:08:12] Art Bell:  
-I've been getting nothing but email after email, Peter. Wanting an update on what the hell happened this past Friday. Absolutely. We, okay. Hold on, just one sec here. Okay, go ahead. There you go, Peter. I think no. Let me do this a different way. I'm going to have to do this a different way. Let's see. We'll do that and we'll do this, and there you are. I think, Peter, you should be there.
+I've been getting nothing but email after email after email, Peter.
+
+[00:08:17] Peter Davenport:  
+Yeah.
+
+[00:08:17] Art Bell:  
+Wanting an update on what the hell happened this past Friday.
+
+[00:08:20] Peter Davenport:  
+Absolutely. We-
+
+[00:08:22] Art Bell:  
+Okay. Hold on, just one sec here. Okay, go ahead. There you go, Peter. I think no. Let me do this a different way. I'm going to have to do this a different way. Let's see. We'll do that and we'll do this, and there you are. I think, Peter, you should be there.
 
 [00:08:38] Peter Davenport:  
 Sounds good to me.
@@ -539,7 +551,13 @@ Yup, that'd be my reaction too.
 Mine too. Which scared me. I was having fun up to that point, and I jumped down into the floorboard and started to cry. And you know, we really raced out of there. And you know, thinking back, well, certainly it couldn't have been a hitchhiker on the road running, you know, because this went on for probably a good seven to eight minutes before I decided to get my mom's attention, so you know, a seven-minute run in a deluge at 30 miles an hour, I don't think is a possibility for a human.
 
 [01:00:54] Art Bell:  
-Well, to a five-year-old, knocks on the window are lots of fun, even at 30 miles an hour. Oh yeah. To an adult, it's absolutely terrifying.
+Well, to a five-year-old, knocks on the window are lots of fun, even at 30 miles an hour.
+
+[01:01:00] Darren Young:  
+Oh yeah.
+
+[01:01:01] Art Bell:  
+To an adult, it's absolutely terrifying.
 
 [01:01:05] Whitley Strieber:  
 Could you all see out the window at all?
@@ -572,7 +590,16 @@ Yeah, we'd reached Glenrock, and just we heard different sounds in the house tha
 Like thumpings or.
 
 [01:03:42] Darren Young:  
-Well, actually, it was the old. I don't know if any of you guys ever had the hippie beads that used to hang in the doorways. Oh sure. Those swayed back and forth all night long, and you know all the windows were shut. We had a central furnace at that time that, you know, did not give off waves of air. You know, and so thinking back, there was just no-there was no draft in the house to make those beads move. Which like it's haunted almost. Yeah, it. Well, actually, that you know that's a whole different story. But that house was haunted, at least.
+Well, actually, it was the old. I don't know if any of you guys ever had the hippie beads that used to hang in the doorways.
+
+[01:03:50] Whitley Strieber:  
+Oh sure.
+
+[01:03:50] Art Bell:  
+Sure.
+
+[01:03:51] Darren Young:  
+Those swayed back and forth all night long, and you know all the windows were shut. We had a central furnace at that time that, you know, did not give off waves of air. You know, and so thinking back, there was just no-there was no draft in the house to make those beads move. Which like it's haunted almost. Yeah, it. Well, actually, that you know that's a whole different story. But that house was haunted, at least.
 
 [01:04:19] Whitley Strieber:  
 The whole town is haunted. I was in the-we stayed at the hotel, Higgins Hotel there when we were. I'm doing.
@@ -944,7 +971,13 @@ That was my voice. Yes.
 Do you remember saying that, Marla?
 
 [01:33:56] Marla Hendricks:  
-You know, I we were so excited, you know, to see that shape appear, and that's what I wish people could see that the still, the 35-millimeter photo. Yes. Of it, because that's where you can see the shape, the actual shape.
+You know, I we were so excited, you know, to see that shape appear, and that's what I wish people could see that the still, the 35-millimeter photo.
+
+[01:34:04] Art Bell:  
+Yes.
+
+[01:34:05] Marla Hendricks:  
+Of it, because that's where you can see the shape, the actual shape.
 
 [01:34:10] Art Bell:  
 Well, you get it to me, and we'll if you can get it to me, Marla, we'll get it up on the website, and people will see it.
@@ -1067,7 +1100,13 @@ Well, no, not that I, you know, not that she ever has before. My family before I
 That means so it Whitley. Do you recognize that as?
 
 [01:37:58] Whitley Strieber:  
-Well, no, we don't. We're going to really listen to this carefully. To be quite frank, it's not coming out as English words right now. It we'll have to see. There's a it ends in a burst of static, and then as you heard a moment ago, there's a lot of noise from a basketball game that she had filmed later. I'm sure you overheard that when I flipped when I was turning the system off. Yes. But we will analyze that carefully. What I have to do is pull all the static out of it without removing any parts of the voice, and I need to do that visually. And I have not been able to do that. And we can get it to the point where we have nothing left at all but the sound of the voice, and then we'll know what's being said.
+Well, no, we don't. We're going to really listen to this carefully. To be quite frank, it's not coming out as English words right now. It we'll have to see. There's a it ends in a burst of static, and then as you heard a moment ago, there's a lot of noise from a basketball game that she had filmed later. I'm sure you overheard that when I flipped when I was turning the system off.
+
+[01:38:25] Art Bell:  
+Yes.
+
+[01:38:27] Whitley Strieber:  
+But we will analyze that carefully. What I have to do is pull all the static out of it without removing any parts of the voice, and I need to do that visually. And I have not been able to do that. And we can get it to the point where we have nothing left at all but the sound of the voice, and then we'll know what's being said.
 
 [01:38:43] Art Bell:  
 Indeed, that can be done. All right, we'll look forward to that. I want to thank Marla, and I want to thank Jamie. Thank you both for helping us unwind the story of the strange occurrences in Glenrock.
@@ -1262,7 +1301,13 @@ So it moved back and it's grown. And you can't move it around at all?
 It is fixed there again, just as it was before the surgery.
 
 [02:02:48] Art Bell:  
-All right. So now everybody's up to date on your implant. Yes. And all right. In a moment, we're going to bring on Doctor Roger Leir, who is probably the pioneer implant this country, and we're going to talk to him about implants. But again, quite an offer from Whitley. I would say quite an offer. I call his tape pure dynamite. He calls it Pure Balance. It teaches you actually how to get into contact with if you really want that. And again, I warn people: be careful what you wish for. These beings, or to get out of it, apparently to go either way. $24.90. That includes shipping and handling. And he'll autograph it. Whitley Strieber will autograph it for you. You can order it now only through this program and only now at 1-800-350-4639. 1-800-350-4639. Autograph stuff is fun to have, at any rate. In a moment, Doctor Leir. Where- all right, once again, Whitley Strieber, and here comes Doctor Roger Leir. Doctor, are you there?
+All right. So now everybody's up to date on your implant.
+
+[02:02:52] Whitley Strieber:  
+Yes.
+
+[02:02:53] Art Bell:  
+And all right. In a moment, we're going to bring on Doctor Roger Leir, who is probably the pioneer implant this country, and we're going to talk to him about implants. But again, quite an offer from Whitley. I would say quite an offer. I call his tape pure dynamite. He calls it Pure Balance. It teaches you actually how to get into contact with if you really want that. And again, I warn people: be careful what you wish for. These beings, or to get out of it, apparently to go either way. $24.90. That includes shipping and handling. And he'll autograph it. Whitley Strieber will autograph it for you. You can order it now only through this program and only now at 1-800-350-4639. 1-800-350-4639. Autograph stuff is fun to have, at any rate. In a moment, Doctor Leir. Where- all right, once again, Whitley Strieber, and here comes Doctor Roger Leir. Doctor, are you there?
 
 [02:04:09] Dr. Roger Leir:  
 Yes, I am, Art.
@@ -1451,7 +1496,13 @@ So we used a sharp surgical blade, and second surprise, we couldn't cut through 
 Sure.
 
 [02:20:21] Dr. Roger Leir:  
-But when you can't cut through something which is definitively soft tissue, that's a bit of a shock. So, for the sake of good medical and surgical practice, we set the object aside and closed the wound, and then went on to the other side of the toe to go after the other object. Yes. When we got to that one, which was smaller than the T-shaped object, we touched it. We had the same violent objection again, and still more anesthetic. Removed it and found that it was a small cantaloupe seed-shaped object, also covered with this same strange gray, glistening dark membrane, and again we took a surgical scalpel, tried to open it because we wanted to see what was inside, and couldn't cut through it. Well, that was pretty high strangeness.
+But when you can't cut through something which is definitively soft tissue, that's a bit of a shock. So, for the sake of good medical and surgical practice, we set the object aside and closed the wound, and then went on to the other side of the toe to go after the other object.
+
+[02:20:39] Art Bell:  
+Yes.
+
+[02:20:40] Dr. Roger Leir:  
+When we got to that one, which was smaller than the T-shaped object, we touched it. We had the same violent objection again, and still more anesthetic. Removed it and found that it was a small cantaloupe seed-shaped object, also covered with this same strange gray, glistening dark membrane, and again we took a surgical scalpel, tried to open it because we wanted to see what was inside, and couldn't cut through it. Well, that was pretty high strangeness.
 
 [02:21:21] Art Bell:  
 High strangeness indeed.
@@ -1463,7 +1514,13 @@ Well, again, for the sake of good medical practice, we forego that sort of busin
 Anyway, I've got to ask, what did you do with? Obviously, you couldn't cut through this, so you must have pursued later in some way, trying to get into this object.
 
 [02:22:21] Dr. Roger Leir:  
-Oh, absolutely. The tissue we removed two sections of soft tissue. I want to make this perfectly clear. We removed tissue that surrounded this object, which was eventually sent in for analysis. And then we placed the objects themselves in what I consider to be a safe transport media, because some things that I have read in the literature, and I'm sure Whitley will attest to this, some people have tried these things to remove things, and I read all kinds of things like they evaporated, they turned to powder. Sure. You know, somebody dropped them, a dog ate it. You know, but they never came back.
+Oh, absolutely. The tissue we removed two sections of soft tissue. I want to make this perfectly clear. We removed tissue that surrounded this object, which was eventually sent in for analysis. And then we placed the objects themselves in what I consider to be a safe transport media, because some things that I have read in the literature, and I'm sure Whitley will attest to this, some people have tried these things to remove things, and I read all kinds of things like they evaporated, they turned to powder.
+
+[02:22:59] Art Bell:  
+Sure.
+
+[02:23:01] Dr. Roger Leir:  
+You know, somebody dropped them, a dog ate it. You know, but they never came back.
 
 [02:23:05] Whitley Strieber:  
 That happened. That was one case.
@@ -1748,7 +1805,13 @@ You know, I thought for a long time that the reason we don't see a lot of anomal
 Everybody's looking up, and there was this huge response. Everybody was looking up. Jaime was on television from on one of the they have programs there that go on until interest dies down. Call in television programs, right? And this was a program that normally ended at two o'clock in the morning. I believe it was. Finally, everybody in Mexico became so exhausted trying to get through to the program, they gave up and it ended. There was that much interest, and the result, I think, there was a response because subsequently, since then, Mexico has had the most extraordinary series of UFO encounters and films and videos ever made. The their some of the material is available here in the United States in a couple of videos distributed by Britt and Lee Elders called Masters, I believe, of the Stars. And but much of it still has not been seen. These are remarkable pieces of video. One is a video of an apparent alien, which is as close to being authentic as anything we have. It's a remarkable little piece of video taken by a woman at night who came home to find this strange glowing backyard. Now, what makes it so incredible is that the night before there had been a UFO hanging over the town of Metepec, where this video was made, and it had been observed on the Mexico City tower radar. As well as observed from the town of Tula nearby, visually by air traffic controllers, and like you say, unlike it, and they told Jaime Maussan all about it. So
 
 [03:06:59] Art Bell:  
-Jaime Maussan, for those who don't know, did the equivalent of 60 Minutes. In fact, it was called that, I think, in Mexico. That's right. For years and years, so he was a class A anchor.
+Jaime Maussan, for those who don't know, did the equivalent of 60 Minutes. In fact, it was called that, I think, in Mexico.
+
+[03:07:07] Whitley Strieber:  
+That's right.
+
+[03:07:08] Art Bell:  
+For years and years, so he was a class A anchor.
 
 [03:07:13] Whitley Strieber:  
 Absolutely, the Mike Wallace of Mexico. Sure, and he still is. Jaime and I are together fairly frequently, and when he comes up to San Antonio, when we go out to the eight thirty Mexicana flight back to Mexico City to take him to the plane, on the flight immediately recognized him. He's a superstar in Mexico. In any case, here's what happened after the UFO was observed over Metepec. The next night, the lady took this video of this strange thing. The next day, they found that a cornfield where the creature had been moving toward was all trampled down. Now, incredibly, over the next few weeks, the tower kept reporting to Jaime that this UFO was reappearing in different places around the area. He took and went to each coordinate that the tower had given him, and in each place, found the same thing: the crops had been crushed and trampled under the area where the UFO had appeared. It's a remarkable story.
@@ -1913,10 +1976,16 @@ No, it's been there's been with more than one. There's been quite a number of pe
 All right. No, that's just fine. I had an interesting guest I'll tell you about the other night, David Adair.
 
 [03:22:37] Whitley Strieber:  
-I sure I know David well.
+Sure, I know David well.
 
-[03:22:40] Art Bell:  
-You know David well. Sure. He testified in front of Congress a closed thing for Steven Greer and CSETI, and he said the young representatives, congressmen, senators, when they heard this, their mouths and senators acted as though they were hearing something they already knew about.
+[03:22:39] Art Bell:  
+You know David well.
+
+[03:22:40] Whitley Strieber:  
+Sure.
+
+[03:22:41] Art Bell:  
+He testified in front of Congress a closed thing for Steven Greer and CSETI, and he said the young representatives, congressmen, senators, when they heard this, their mouths and senators acted as though they were hearing something they already knew about.
 
 [03:23:00] Whitley Strieber:  
 Well, I think that the three senators, Byrd and Senator Moynihan, in my opinion,
@@ -2027,7 +2096,13 @@ There is some videotape that I have not seen yet. That's just been made in Scotl
 Whitley, did you think really hard before deciding to release this Pure Balance tape?
 
 [03:28:57] Whitley Strieber:  
-Yeah, I made it about a year ago, and I was all set to release it, but I then held it back because I wanted to spend some time with it and you know just leave it sitting for a while and then look at it again because I spent 10 years trying to make my close encounter experience work and be a little bit more coherent and trying to answer the questions of all the people who are curious about whether or not they could get into contact in any way. Yes. And you know, I want the thing to be my best shot, and I think it is. That's why I've released it.
+Yeah, I made it about a year ago, and I was all set to release it, but I then held it back because I wanted to spend some time with it and you know just leave it sitting for a while and then look at it again because I spent 10 years trying to make my close encounter experience work and be a little bit more coherent and trying to answer the questions of all the people who are curious about whether or not they could get into contact in any way.
+
+[03:29:25] Art Bell:  
+Yes.
+
+[03:29:26] Whitley Strieber:  
+And you know, I want the thing to be my best shot, and I think it is. That's why I've released it.
 
 [03:29:32] Art Bell:  
 You are the first one, the first one in all the years that I've been doing this that has ever offered something of this sort to actually promote a close encounter. If that's really what you want,

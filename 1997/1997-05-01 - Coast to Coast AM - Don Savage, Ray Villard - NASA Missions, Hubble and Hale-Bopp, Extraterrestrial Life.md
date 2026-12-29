@@ -1160,10 +1160,22 @@ All right. The first one is it. It might seem kind of cynical, but do you yourse
 Yeah, I think it's very likely that there is intelligent life. You bet I do. However, I'm not in the category of what you would call a believer, somebody who absolutely says it is so. Because until I see evidence of it, I think that's a foolish statement. I think it's very likely there is life, more likely than not. Well,
 
 [02:27:25] Caller 9 (James):  
-I agree with that, and what that leads to is the gentleman said on NASA about you know something. You asked the question if something like that was ever discovered, that would it be released right away? And they said they had to go through their you know different steps to release it. Yes. You possibly, or I don't think that the government would really release something like that.
+I agree with that, and what that leads to is the gentleman said on NASA about you know something. You asked the question if something like that was ever discovered, that would it be released right away? And they said they had to go through their you know different steps to release it.
+
+[02:27:40] Art Bell:  
+Yes.
+
+[02:27:41] Caller 9 (James):  
+Do you possibly, or I don't think that the government would really release something like that because-
 
 [02:27:48] Art Bell:  
-I absolutely and completely agree with you. It is my way when I do an interview to not pin people up against the wall. I didn't do that with him. Yeah. But my answer is: look, if they discovered something unambiguously incredible, life, you know, absolute life, no question about it, or a saucer, would we hear about that? No. My answer is no.
+I absolutely and completely agree with you. It is my way when I do an interview to not pin people up against the wall. I didn't do that with him.
+
+[02:27:58] Caller 9 (James):  
+Yeah.
+
+[02:27:58] Art Bell:  
+But my answer is: look, if they discovered something unambiguously incredible, life, you know, absolute life, no question about it, or a saucer, would we hear about that? No. My answer is no.
 
 [02:28:12] Caller 9 (James):  
 Well, I would agree with you because of the the not only religious ramifications, but just the fanatics out there that would just cause so much chaos. Well,
@@ -1343,19 +1355,25 @@ Which one?
 The fly in to Area 51.
 
 [02:37:12] Art Bell:  
-Oh, that was on April
+Oh, that was on April 2nd.
 
 [02:37:13] Caller 12 (Dennis):  
-2nd. Well, it was yes, yes, April April one, April two. No, it was April two. The what I detected from that, you had indicated that there was a microphone that cut out all
+Well, it was yes, yes, April April one, April two.
+
+[02:37:19] Art Bell:  
+No, it was April two.
+
+[02:37:21] Caller 12 (Dennis):  
+The what I detected from that, you had indicated that there was a microphone that would cut out all sound.
 
 [02:37:32] Art Bell:  
-Sound. Oh yeah, it's called a noise canceling mic.
+Oh yeah, it's called a noise canceling mic. There's no question about it.
 
-[02:37:33] Caller 12 (Dennis):  
-There's no question about it. Right, his radio was off. His girlfriend had called you and told you to keep a line open. Well, she. Oh no,
+[02:37:35] Caller 12 (Dennis):  
+Right, his radio was off. His girlfriend had called you and told you to keep a line open. He called you on a cellular phone.
 
-[02:37:44] Art Bell:  
-Wait a minute. Let's get it straight. She sent a fax and asked me to keep a line open.
+[02:37:43] Art Bell:  
+Well, she- Oh no, let's- No, wait a minute. Let's get it straight. She sent a fax and asked me to keep a line open.
 
 [02:37:50] Caller 12 (Dennis):  
 Right. Would there be a noise reducer for a cellular phone?
@@ -1810,7 +1828,19 @@ They maybe.
 Well, they are, and it can actually be proven.
 
 [02:48:26] Art Bell:  
-Where do you think this is going? I mean, we're more and more now. We've got people hold up. We've got standoffs. We've got people with automatic weapons. God, I saw one of the weapons I collected from these people that are on the way to the standoff, and it looked like it would hold about 500 rounds. You know. Yeah. And then now we've got people with and big enough to blow up three city blocks and all this crap going on. Where's all this going in your mind?
+Where do you think this is going? I mean, we're more and more now. We've got people holed up. We've got standoffs. We've got people with automatic weapons. God, I saw one of the weapons they collected from these people that are on the way to the standoff, and it looked like it would hold about 500 rounds. You know.
+
+[02:48:42] Caller 17 (Kevin):  
+Yeah.
+
+[02:48:43] Art Bell:  
+And then now we've got people with bombs and big enough to blow up three city blocks and all this crap going on.
+
+[02:48:49] Caller 17 (Kevin):  
+Yeah.
+
+[02:48:49] Art Bell:  
+Where's all this going in your mind?
 
 [02:48:51] Caller 17 (Kevin):  
 Well, I'll tell you where it's all going in my mind is to ultimately what what'll happen is we're going to see the federal government, the U.S. government, declare martial law and it's going to be involving a lot of foreign forces who are will be under the jurisdiction of basically the UN.

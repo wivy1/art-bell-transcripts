@@ -547,7 +547,7 @@ It was quite a process with these individuals because they were concerned about 
 Understand.
 
 [01:00:56] Jonathan Reed:  
-We made the contact. It was Gary. We did verify this. I made arrangements to go to him, which was a great distance away, and in fact reunited with my old friend. Now, many people have said, "Well, you sent samples to a university to have studied, and then I lost those samples because I went back to find them, and there was no sign that they had ever been there."
+We made the contact. It was Gary. We did verify this. I made arrangements to go to him, which was a great distance away, and in fact reunited with my old friend. Now, there are many people have said, "Well, you sent samples to a university to have studied, and then I lost those samples because I went back to find them, and there was no sign that they had ever been there."
 
 [01:01:25] Art Bell:  
 Right.

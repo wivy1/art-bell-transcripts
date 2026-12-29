@@ -36,10 +36,10 @@ Man, I just want to say it's an honor to actually be speaking with you.
 Thank you.
 
 [00:14:37] Caller 1 (James):  
-I've been a listener since I was probably oh, 17. But I want to talk to you about something I seen once, a couple five years ago, and a friend of mine was actually with me. He's seen the same thing. It was a silhouette that looked like a- It was dark out, and we were standing around a truck. You know, Osawatomie, Kansas, is a very small town, so he's out in the fields, and I seen this what appeared to be like a silhouette of a helicopter, and you know looked at it and I didn't think none of it. Went back to talk to my friend, and my brain processed. I was like, that's not right. What you just seen is not right. There's no noise, and it just didn't look right. And I looked back at it and pointed it out to my friend Josh. He's like, Yeah, what is that? You know, and it shifted shapes, and what you know, I've seen other people talk about this on TV shows, and kind of drew what I seen, and it just kind of moved around and it took off, and we were like, Wow! And I didn't know if you knew anything about that. What if has anybody ever talked to you about something like that or
+I've been a listener since I was probably oh, 17. But I want to talk to you about something I seen once, a couple five years ago, and a friend of mine was actually with me. He's seen the same thing. It was a silhouette that looked like a- It was dark out, and we were standing around a truck. You know, Osawatomie, Kansas, is a very small town, so he's out in the fields, and I seen this what appeared to be like a silhouette of a helicopter, and you know looked at it and I didn't think none of it. Went back to talk to my friend, and my brain processed. I was like, that's not right. What you just seen is not right. There's no noise, and it just didn't look right. And I looked back at it and pointed it out to my friend Josh. He's like, Yeah, what is that? You know, and it shifted shapes, and what you know, I've seen other people talk about this on TV shows, and kind of drew what I seen, and it just kind of moved around and it took off, and we were like, Wow! And I didn't know if you knew anything about that. What if has anybody ever talked to you about something like that or anything like that?
 
 [00:15:45] Art Bell:  
-No? They haven't. Well, I mean, I've heard a little bit, James, about shape shifting stuff. But it occurs to me that if you're an alien craft and you're observing Earth, what better way could there be to do it, other than shape shifting and turning yourself into a traditional aircraft, something that nobody would be alarmed at seeing, for example, a helicopter. So, if you could shape shift, if you could make yourself into something that nobody would be alarmed at seeing, well, we all know if you look up and see a saucer flitting across the sky at unreasonable speeds, you're going to get noticed. But if you look like a helicopter, nobody's going to give you a second look. Do we ever consider, or a 747 traversing the sky with a little bit of trail behind it, 40,000 feet? Nobody'd notice that, would they? But a saucer? Oh yes. West of the Rockies in Phoenix, where I hear it snowed. Kirk.
+No, they haven't. Well, I mean, I've heard a little bit, James, about shape shifting stuff. But it occurs to me that if you're an alien craft and you're observing Earth, what better way could there be to do it, other than shape shifting and turning yourself into a traditional aircraft, something that nobody would be alarmed at seeing, for example, a helicopter. So, if you could shape shift, if you could make yourself into something that nobody would be alarmed at seeing, well, we all know if you look up and see a saucer flitting across the sky at unreasonable speeds, you're going to get noticed. But if you look like a helicopter, nobody's going to give you a second look. Do we ever consider, or a 747 traversing the sky with a little bit of trail behind it, 40,000 feet? Nobody'd notice that, would they? But a saucer? Oh yes. West of the Rockies in Phoenix, where I hear it snowed. Kirk.
 
 [00:16:55] Caller 2 (Curt):  
 You know what? It's Curt, C-U-R-T. Curt.
@@ -195,10 +195,10 @@ No, but look, if you look at probabilities, the probabilities are there is life 
 But the probabilities have to be based upon actually seeing if there is, because there could be unique. If we use probabilities, the probabilities would say that if there's, if the universe is infinite, with an infinite amount of different areas you can go, there could possibly be another Art Bell out there. But I wouldn't believe that until we actually found one, and if we did find one, then I can extrapolate and say, you know what? There could be a billion Art Bells out there. You see what I'm saying?
 
 [00:27:51] Art Bell:  
-Yes. I mean, I wish you wouldn't use me as an analogy, but I-I'll
+Yes. I mean, I wish you wouldn't use me as an analogy, but I see what you're saying.
 
 [00:27:56] Caller 4 (Andy):  
-Use me, another Andy out there.
+I'll use me, another Andy out there.
 
 [00:27:58] Art Bell:  
 Another Andy.

@@ -437,7 +437,7 @@ Okay. A 360-degree sine wave. All right. My first task was to look at the first 
 Understand.
 
 [00:31:23] Dan Sherman:  
-And the premise was, as soon as I did find that tone, I would start to hone in the line, moving the sine wave. Now, mind you, I wasn't touching the computer screen or anything. I mean, there was nothing between me and the computer screen.
+And the premise was, as soon as I did find that tone, I would start to hone in on moving the line, moving the sine wave. Now, mind you, I wasn't touching the computer screen or anything. I mean, there was nothing between me and the computer screen.
 
 [00:31:42] Art Bell:  
 All right, it was like a next generation biofeedback.
@@ -455,7 +455,7 @@ Exactly.
 Except that in this case, there were no you were not hardwired to anything, and you're telling me that once you mentally matched the audio tone, you'd begin to move the sine wave. That is a kind of a biofeedback.
 
 [00:32:14] Dan Sherman:  
-Well, it was actually a very, very momentous occasion because I could definitely sense when that happened. It was like something had fallen into place, and I call it in the book. I call it clicking. I clicked on it. It wasn't a physical clicking, but it's the closest thing I can come to describing it. No, okay, and it's in it. I must caution everybody to understand that this is not a tonal type of thing either. It's just that the tone that was going into my ears was the only way that they could begin my mental process to understand what was going on, and it was kind of like a gradual process, and up with my mind clicking onto what it needed to click onto. It's a very, very difficult thing to describe.
+Well, it was actually a very, very momentous occasion because I could definitely sense when that happened. It was like something had fallen into place, and I call it in the book. I call it clicking. I clicked on it. It wasn't a physical clicking, but it's the closest thing I can come to describing it. No, okay, and it's in it. I must caution everybody to understand that this is not a tonal type of thing either. It's just that the tone that was going into my ears was the only way that they could begin my mental process to understand what was going on, and it was kind of like a gradual process, and it ended up with my mind clicking onto what it needed to click onto. It's a very, very difficult thing to describe.
 
 [00:33:06] Art Bell:  
 And there would be ten of these, and you would have to manipulate finally each one by clicking on it, or coming in harmony with it, or however you want to put it.
@@ -869,7 +869,7 @@ E six. I was shooting for sevens.
 I left it as an E six. Okay. That's what I meant. In other words, did your work in this area, oh, cross in any way to the other work you were doing? Did you advance at a faster rate? Did you get any special privilege?
 
 [01:07:22] Dan Sherman:  
-No. No. No, not because of the of my gray, the gray project. No. I. lot of things that I was kind of in an interesting career field and interesting jobs, whereby I was treated fairly well, but not because of the gray project, but because of other lesser classified projects. The I'd kind of like to go back to the onion effect, sure, and try to get people to understand why it's very, very difficult to come out with a story like this. The gray project is hidden behind the black project. A black project is hidden behind Top Secret and code word and compartmental type of things, and then it just goes right on down the line. What you when you pass by a base when you by a base, you see you know planes or radar dishes or whatever. These are what you can readily see with your eyes. That's an unclassified mission. Whatever it is that you see, that's unclassified information, obviously, because they can't hide visual things. Right. And then you step up into confidential, and for official use only, whatever you want to call it. And then you would go to secret, and then top secret, and then black, and then gray. When you have a gray project, you have to have the black project surrounding it because that is what actually protects the gray project from being found out by government officials and anybody who is doing any snooping around in that particular location, the base or the unit or whatever? So there's a hierarchy of information, and if you do release any gray information, and just locations like you were talking about, are just locations. If I mention a location and the word black in the same sentence or in the same ideas, that is release of government classified information.
+No. No. No, not because of the of my gray, the gray project. No. I. lot of things that I was kind of in an interesting career field and interesting jobs, whereby I was treated fairly well, but not because of the gray project, but because of other lesser classified projects. The I'd kind of like to go back to the onion effect, sure, and try to get people to understand why it's very, very difficult to come out with a story like this. The gray project is hidden behind the black project. A black project is hidden behind Top Secret and code word and compartmental type of things, and then it just goes right on down the line. What you when you pass by a base when you by a base, you see you know planes or radar dishes or whatever. These are what you can readily see with your eyes. That's an unclassified mission. Whatever it is that you see, that's unclassified information, obviously, because they can't hide visual things. Right. And then you step up into confidential, and for official use only, whatever you want to call it. And then you would go to secret, and then top secret, and then black, and then gray. When you have a gray project, you have to have the black project surrounding it because that is what actually protects the gray project from being found out by government officials and anybody who is doing any type of snooping around in that particular location, the base or the unit or whatever? So there's a hierarchy of information, and if you do release any gray information, and just locations like you were talking about, are just locations. If I mention a location and the word black in the same sentence or in the same ideas, that is release of government classified information.
 
 [01:09:27] Art Bell:  
 Mm-hmm. So you've got to dance very carefully.
@@ -926,13 +926,13 @@ Which were what?
 Well, and again, that's issue that I can't really get into, but it's a way that the military has to get people out. And I went by, I went through it, or I went, I did it through my unclassified chain of command and my classified chain of command. I know that they tried to intercede and stop it, but they couldn't because of the nature of my discharge, why I was getting out. So it was very interesting. It was very tense moments, a very tense couple months where I was back and forth as to whether I was getting out, and it was just like a point of no return.
 
 [01:13:30] Art Bell:  
-Tell us the nature of your discharge.
+And you can't tell us the nature of your discharge?
 
 [01:13:39] Dan Sherman:  
-Well, it's in my DD two fourteen.
+Well, it's in my DD two fourteen, so -
 
 [01:13:43] Art Bell:  
-So. Did you make something up?
+Did you make something up?
 
 [01:13:47] Dan Sherman:  
 That I can't discuss. All right. I'm sorry. I'm sorry if I'm being a little bit evasive, but yeah, and again, it's because of well, in this particular case, it has nothing to do with classification; it has to do with legal matters.
@@ -1640,7 +1640,7 @@ At the end, the lines would just-they were just-it looked like a-they were just 
 Okay. All right. Here's a question for you, our interesting guest. Are his? Has his DNA been altered? The answer to that, according to you, Dan, is yes. And so, an obvious question is: Have you considered having your DNA looked at?
 
 [02:13:27] Dan Sherman:  
-I would be more than willing to do people have asked me about that in past, and I'm all for it. I kind of I'm curious as well. Obviously, I mean, if there's something there that's different, that's readily identifiable, that would be kind of neat. It certainly would lend credibility to the experience, obviously.
+I would be more than willing to do that. Some people have asked me about that in past, and I'm all for it. I kind of I'm curious as well. Obviously, I mean, if there's something there that's different, that's readily identifiable, that would be kind of neat. It certainly would lend credibility to the experience, obviously.
 
 [02:13:51] Art Bell:  
 Yes.
@@ -2300,19 +2300,19 @@ Good morning, Mr. Bell.
 Hi. Where are you?
 
 [02:56:13] Caller 18:  
-I'm in Memphis, right.
+I'm in Memphis, Tennessee.
 
 [02:56:15] Art Bell:  
-Yes, sir.
+Memphis. All right.
 
-[02:56:17] Caller 18:  
-Your guest. In any of your contact with these aliens, did they ever mention if they listened to Howard Stern?
+[02:56:16] Caller 18:  
+Yes, sir. Your guest. In any of your contact with these aliens, did they ever mention if they listened to Howard Stern?
 
 [02:56:28] Art Bell:  
-Actually, my guess would be not if they want their world, wherever it is, to remain stable. You know,
+Actually, my guess would be not if they want their world, wherever it is, to remain stable.
 
 [02:56:36] Dan Sherman:  
-Actually, I think one of them was Howard Stern.
+You know, actually, I think one of them was Howard Stern.
 
 [02:56:40] Art Bell:  
 Thank you. West of the Rockies. You're on the air with Dan Sherman.
@@ -2330,7 +2330,7 @@ What do aliens eat? And do they go to church?
 I don't suppose you're able to answer either one of those.
 
 [02:56:55] Dan Sherman:  
-Well, the eating aspect, the impression that they did have some sort of nourishment. I guess that would be obvious. Interesting enough, though, I kind of touched on the lifespan issue, and I got the impression that they had a similar lifespan than us, as far as our concept of time, and perhaps even shorter lifespan than us.
+Well, the eating aspect, no, I had the impression that they did have some sort of nourishment. I guess that would be obvious. Interesting enough, though, I kind of touched on the lifespan issue, and I got the impression that they had a similar lifespan than us, as far as our concept of time, and perhaps even shorter lifespan than us.
 
 [02:57:27] Art Bell:  
 Really? Can you give me any sense of how you came away with that impression?

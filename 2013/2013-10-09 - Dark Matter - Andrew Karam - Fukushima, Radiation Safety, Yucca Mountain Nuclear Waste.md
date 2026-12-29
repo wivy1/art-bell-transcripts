@@ -283,10 +283,10 @@ One of the other things that we rely on, and I know that this kind of verges int
 Okay, Andy, I you know the trained professionals part of it. I'm with you there. Now, if we're depending on our Congress, our senators to implement the right kind of checks and be sure that regulation is as it should be, I'm not with you at all, Andy. I mean, look what happened with the banks in 2008. These are the guys we're going to depend on to oversee any future nuclear plants that might be built or you know the regulation of the ones that exist right now. If that's the case, I'm not with you at all.
 
 [00:35:22] Andrew Karam:  
-Well, no, you got a good point because your regulators have to know what they're doing, and we have to trust not only their competence.
+Well, no, you got a good point because your regulators have to know what they're doing, and we have to trust not only their competence, but we also-
 
-[00:35:29] Art Bell:  
-But what would you say about trust and verify a little while ago?
+[00:35:30] Art Bell:  
+What did you say about trust and verify a little while ago?
 
 [00:35:33] Andrew Karam:  
 Oh, I know. For in the for what it's worth category, I used to work for the state of Ohio. I did not do nuclear power plant inspections, but I did, or I looked at radioactively contaminated sites and stuff like that. And I got to know a lot of the nuclear regulatory inspectors, the ones who did oversee the power plants. And most of them are ex Navy nukes, or I shouldn't say most, but a large number of them are ex-navy nukes, and the reason that's significant to me is, first of all, we had a lot of training, and second of all, Admiral Rickover was incredibly-I guess the polite way to put it would be detail-oriented-and it just-it's a culture that does not take kindly to mistakes or to incompetence.
@@ -1886,7 +1886,13 @@ I hope not. I really hope not. But since we don't know where they are, and they'
 Yeah, and I guess what I mean when I say they probably won't get washed into the ocean, I'm kind of picturing the entire core being sucked out to sea and being deposited in one mass out in the ocean, and so that probably won't happen.
 
 [02:29:07] Art Bell:  
-Probably won't. But you know, doctor, you've got to consider that when this earthquake occurred, there are actually parts of Japan that have been moved from above sea level to actually below sea level, so that when high tide comes in, they flood every day. Well, so something that can move the land like that, well, you know, you have to think that it's a lot of power.
+Probably won't. But you know, doctor, you've got to consider that when this earthquake occurred, there are actually parts of Japan that have been moved from above sea level to actually below sea level, so that when high tide comes in, they flood every day.
+
+[02:29:23] Andrew Karam:  
+Well-
+
+[02:29:23] Art Bell:  
+So something that can move the land like that, well, you know, you have to think that it's a lot of power.
 
 [02:29:29] Andrew Karam:  
 Well, and that's a good point. I hadn't really thought about that part of it, but no, you're right. An earthquake could shift the land so that it would be underwater and become part of the bottom of the bay instead of part of the shoreline. If that were to happen, well, I guess the flippant answer is they would still be underwater, so they'd still be cool. The a little bit less flippant is that it would make it possible to wash a lot more radioactivity out into the ocean, and that's something that we certainly do not want to see happen.

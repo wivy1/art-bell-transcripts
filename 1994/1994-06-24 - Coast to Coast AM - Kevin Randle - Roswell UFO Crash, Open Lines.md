@@ -679,10 +679,10 @@ Yes, I am.
 All right, let us go to the telephone, Kevin. On the first-time caller line, you're on the air. Good, good morning.
 
 [00:56:55] Caller 3:  
-Hello. Hello.
+Hello.
 
-[00:56:57] Art Bell:  
-Yes, sir.
+[00:56:56] Art Bell:  
+Hello. Yes, sir.
 
 [00:56:58] Caller 3:  
 I like to be on the air.
@@ -931,7 +931,7 @@ We can trace the stuff in '47 to the bases in Ohio, and we've got evidence it wa
 [01:07:49] Art Bell:  
 So the best guess is it's here in Nevada. Nearly anything anybody can't explain seems to end up in Nevada. All right, caller, thank you very much. We are the repository, in some cases the suppository, for a great deal of the nation's ills.
 
-On the toll-free line, you're on the air with Kevin Randle. Hello.
+On the toll-free line, you're on the air with Kevin Randle. Good morning.
 
 [01:08:32] Caller 10:  
 Hi. Good morning, Art. Glad to talk to you. Calling from Portland, Oregon.

@@ -92,7 +92,13 @@ We're in good company anyway. So I find it difficult to warm up to the you know 
 Yeah, yeah, I understand. You're really in a business that is going to be challenged, if not now, shortly. Really, it already is by what's going on with the internet.
 
 [00:06:02] Bob Guccione:  
-Oh yes, the internet is going to be the next generation, huge generation of communications. We find that we actually we moved into the onto the internet a long time ago. We put Omni was the very first magazine in the country to be online, so we always knew that the internet is going to be the place to go. And we did that, I think, back in 1983. So we were very conscious of the potential of the internet. And today, I'm happy to say, as a result of the Nielsen auditing the international web, they determined that Penthouse was far and away the most frequented spot on the internet. Wow, we do have the most popular site. We get between five and eight million hits a subscription to what we call a private collection. So if you come to the Penthouse homepage, there are lots of things you can do and look at and read and so on. But if you want to see and become part of the private collection, which is where we put lots of very exciting pictures and text, where
+Oh yes, the internet is going to be the next generation, huge generation of communications. We find that we actually we moved into the onto the internet a long time ago. We put Omni was the very first magazine in the country to be online, so we always knew that the internet is going to be the place to go. And we did that, I think, back in 1983. So we were very conscious of the potential of the internet. And today, I'm happy to say, as a result of the Nielsen auditing the international web, they determined that Penthouse was far and away the most frequented spot on the internet.
+
+[00:06:52] Art Bell:  
+Wow.
+
+[00:06:52] Bob Guccione:  
+We do have the most popular site. We get between five and eight million hits a subscription to what we call a private collection. So if you come to the Penthouse homepage, there are lots of things you can do and look at and read and so on. But if you want to see and become part of the private collection, which is where we put lots of very exciting pictures and text, where
 
 [00:07:14] Art Bell:  
 Where the real meat is.
@@ -338,7 +344,13 @@ Absolutely, we want the government to invest as little as $5 million. Never mind
 And the incidence of cancer per capita has increased
 
 [00:31:44] Bob Guccione:  
-Per capita. I know. It was one out of seven. It became two out of five. It's three out of five. I know. So everybody, at some point in time, is going to get something akin to cancer, or they're going to have someone very near and dear to them who's going to come down with cancer. And this the condition, despite the billions, has not improved.
+Per capita. I know. It was one out of seven. It became two out of five. It's three out of five.
+
+[00:31:50] Art Bell:  
+I know.
+
+[00:31:51] Bob Guccione:  
+So everybody, at some point in time, is going to get something akin to cancer, or they're going to have someone very near and dear to them who's going to come down with cancer. And this the condition, despite the billions, has not improved.
 
 [00:32:02] Art Bell:  
 Do you have any thoughts?

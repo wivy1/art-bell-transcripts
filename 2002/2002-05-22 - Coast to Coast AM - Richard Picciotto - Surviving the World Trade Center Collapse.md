@@ -1385,7 +1385,13 @@ Yeah, that's what I thought. It was hopeless. I mean, it was you know we explore
 Right.
 
 [01:52:00] Richard Picciotto:  
-So I was in contact with Mark, and I had this bullhorn that had a siren on it. It was a pretty loud siren. So every once in a while, I would tell him to just listen for the siren. I would have the siren sounding in the you know where we were, and it was loud. It was almost as loud as a siren on a fire engine. Oh. And they couldn't hear it. So I said, well, you know, you can't, you know, even though they could hear me on the radio on the handy talkie, they couldn't hear me. They couldn't hear the loud sirens, so I said, "You just have to move, and you know, wait 15 minutes, and I'll do it again."
+So I was in contact with Mark, and I had this bullhorn that had a siren on it. It was a pretty loud siren. So every once in a while, I would tell him to just listen for the siren. I would have the siren sounding in the you know where we were, and it was loud. It was almost as loud as a siren on a fire engine.
+
+[01:52:23] Art Bell:  
+Oh.
+
+[01:52:23] Richard Picciotto:  
+And they couldn't hear it. So I said, well, you know, you can't, you know, even though they could hear me on the radio on the handy talkie, they couldn't hear me. They couldn't hear the loud sirens, so I said, "You just have to move, and you know, wait 15 minutes, and I'll do it again."
 
 [01:52:38] Art Bell:  
 Oh my God, what were you saying to the others at this point?
@@ -1817,7 +1823,13 @@ Hello. My name is Joey.
 Hi, Joey.
 
 [02:22:37] Caller 9 (Joey):  
-Chief. Yes. I know. First of all, I just want to say we love you in South Texas. I'm coming from South Texas, McAllen, and we. I mean, what you did out there and what you guys did out there, it's an honor to know that we have people that are so, I mean, awesome. Really. Just want to let you know. My question was on September 11th. Your title was chief, and being a chief is the highest, you know, authority in the fire department. At the time, did you not want to be the chief, knowing that you had to deal with a lot of decisions, and did you regret any decisions that you made at the time?
+Chief.
+
+[02:22:38] Richard Picciotto:  
+Yes.
+
+[02:22:39] Caller 9 (Joey):  
+I know. First of all, I just want to say we love you in South Texas. I'm coming from South Texas, McAllen, and we. I mean, what you did out there and what you guys did out there, it's an honor to know that we have people that are so, I mean, awesome. Really. Just want to let you know. My question was on September 11th. Your title was chief, and being a chief is the highest, you know, authority in the fire department. At the time, did you not want to be the chief, knowing that you had to deal with a lot of decisions, and did you regret any decisions that you made at the time?
 
 [02:23:20] Richard Picciotto:  
 No, I wanted to be the chief. I wanted to be chief my whole career. I guess it's the type of personality that calls on the fire department. You know, and that studies to become a chief. I studied hard. These are life and death decisions. Someone has to make them, and I feel I'm competent to make them. I, you know, they're tough decisions to make, but I feel I'm competent to do it.
@@ -1904,7 +1916,13 @@ Yeah, this is Joe. I'm calling you from the main streets of East Los Angeles ove
 Yes, Joe. Welcome.
 
 [02:27:53] Caller 10 (Joe):  
-Hey, I'm really appreciate, Chief. Yes. Well, first, I'm very frustrated when you were naming the people responsible. You didn't quite, you know, give the target and who they were.
+Hey, I'm really appreciate, Chief.
+
+[02:27:57] Richard Picciotto:  
+Yes.
+
+[02:27:58] Caller 10 (Joe):  
+Well, first, I'm very frustrated when you were naming the people responsible. You didn't quite, you know, give the target and who they were.
 
 [02:28:06] Richard Picciotto:  
 Right.

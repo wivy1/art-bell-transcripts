@@ -128,7 +128,13 @@ But before anybody scoffs at the possibility of it occurring within a period of 
 Right.
 
 [00:12:14] Art Bell:  
-You should listen very carefully to what Whitley is about to say. There is evidence to indicate it happened before. That's right. And some of the latest is what Whitley.
+You should listen very carefully to what Whitley is about to say. There is evidence to indicate it happened before.
+
+[00:12:22] Whitley Strieber:  
+That's right.
+
+[00:12:23] Art Bell:  
+And some of the latest is what, Whitley?
 
 [00:12:25] Whitley Strieber:  
 Well, now that evidence of the mammoths has been just tossed aside and totally debunked and ignored by science.
@@ -990,13 +996,25 @@ In what sense?
 In that we argue that this unusual or surprising pattern that life, where it exists, has the opportunity to make discoveries about the universe around it implies that that life was intended, was created with the intention to discover things around it, to learn about the universe. That science itself was built into the laws of the universe from the beginning. Science was predetermined.
 
 [01:22:50] Art Bell:  
-There are those, professor, who believe that ultimately we will ourselves, in effect, become gods. We will. Yes. I wonder if you would be one of those that we will learn to manipulate our own genetic code and therefore control our own futures, perhaps immortality, perhaps designer children, perhaps a lot of things.
+There are those, professor, who believe that ultimately we will ourselves, in effect, become gods. We will-
+
+[01:23:00] Guillermo Gonzalez:  
+Yes.
+
+[01:23:01] Art Bell:  
+I wonder if you would be one of those that we will learn to manipulate our own genetic code and therefore control our own futures, perhaps immortality, perhaps designer children, perhaps a lot of things.
 
 [01:23:15] Guillermo Gonzalez:  
 I don't think we'll become gods because I don't think we'll have the wisdom to modify ourselves in such a way that we will be successful. In fact, I think we may end up destroying ourselves if we go along that dangerous path of, for example, downloading ourselves to a floppy disk.
 
 [01:23:33] Art Bell:  
-Well, floppy would definitely be out. That's right. Update from that. I don't know some other form of memory, but we are getting pretty close.
+Well, floppy would definitely be out. You have to
+
+[01:23:36] Guillermo Gonzalez:  
+That's right.
+
+[01:23:37] Art Bell:  
+update from that. I mean, I don't know some other form of memory, but we are getting pretty close.
 
 [01:23:41] Guillermo Gonzalez:  
 I mean, Ray Kurzweil, for example, the futurist and computer expert, argues that according by using Moore's law of advancement in computer technology, within only a few decades, we will be able to transfer our minds into machines, into-
@@ -1506,7 +1524,19 @@ Hey, Art. Hello, Professor Gonzalez. Hello. Before I ask a question to you, I ha
 I've never had quite that description, but I appreciate it.
 
 [02:00:38] Caller 2:  
-Okay. So, Professor Gonzalez, I want to ask you about a friend of mine, a very bold, humorous, and yet highly esteemed astrophysicist at Princeton. Who I'm sure you know about, Professor Richard Gott. Oh yeah. The book, yeah, book on time travel. But he's also infamous for his doomsday argument. Yeah, based on the Copernican principle that we humans are not special. And what he does, Art, is he kind of I'm sure Art, you had him on your show one time, I think, and he might have mentioned it, but he back engineers predictions based on known you know statistics, and then he sort of uses that to extrapolate and then you know kind of push forward into the future based on those you know past statistics like impacts from you know craters on the moon, etc., and human extinction, which he puts at about 8.1 million years, etc. And I was wondering, some people are now saying, from what I research I've done, that his argument is a little bit shoddy because it doesn't conform to the Bayesian conditionalization. I was wondering what you thought about that.
+Okay. So, Professor Gonzalez, I want to ask you about a friend of mine, a very bold, humorous, and yet highly esteemed astrophysicist at Princeton. Who I'm sure you know about, Professor Richard Gott.
+
+[02:00:51] Guillermo Gonzalez:  
+Oh yes.
+
+[02:00:51] Caller 2:  
+He wrote the book, yeah, book on time travel. But he's also infamous for his doomsday argument.
+
+[02:00:59] Guillermo Gonzalez:  
+Doomsday, yeah.
+
+[02:01:00] Caller 2:  
+Yeah, based on the Copernican principle that we humans are not special. And what he does, Art, is he kind of I'm sure Art, you had him on your show one time, I think, and he might have mentioned it, but he back engineers predictions based on known you know statistics, and then he sort of uses that to extrapolate and then you know kind of push forward into the future based on those you know past statistics like impacts from you know craters on the moon, etc., and human extinction, which he puts at about 8.1 million years, etc. And I was wondering, some people are now saying, from what I research I've done, that his argument is a little bit shoddy because it doesn't conform to the Bayesian conditionalization. I was wondering what you thought about that.
 
 [02:01:47] Guillermo Gonzalez:  
 Well, I know his argument vaguely, and we do mention it briefly in our book. We do criticize the Copernican principle in the book, and so that aspect of it we believe is weak. But also, we believe that another weak part of his argument is that the argument goes that we shouldn't be living near the beginning of civilization. If civilization should be lasting a long time, then we shouldn't find ourselves living right at the very beginning of it. Okay. Therefore, the probability is that civilization will end in the relatively near future, because we shouldn't be living in a special time.

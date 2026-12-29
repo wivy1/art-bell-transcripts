@@ -2547,13 +2547,19 @@ Okay? I this was has a yellow light on top. I've seen this before at a beach cal
 Oh, you have a whole journal on your website.
 
 [02:24:26] Chad Martin:  
-Yes, I have a journal of just my adventures out there in the desert. But I touched briefly on an incident at a beach called McClures Beach. It was a very, very intense, intense incident. I it was the same light. It was the same light this time, except it was so close I could see actually more than a light. This was the very first time, Art, I have ever seen a solid structure. I've always seen, you know. Oh, I heard so.
+Yes, I have a journal of just my adventures out there in the desert. But I touched briefly on an incident at a beach called McClures Beach. It was a very, very intense, intense incident. I it was the same light. It was the same light this time, except it was so close I could see actually more than a light. This was the very first time, Art, I have ever seen a solid structure. I've always seen, you know, a light.
 
-[02:24:53] Art Bell:  
-So it was more than a light. You actually saw a.
+[02:24:52] Art Bell:  
+Oh, I hear you. So, so it was more than a light. You actually saw a vehic-
 
 [02:24:55] Chad Martin:  
-It was close enough. Oh my! It was zigzagging toward me, and I'd like to go into more detail about what was in my mind and all that.
+It was close enough.
+
+[02:24:56] Art Bell:  
+Oh my!
+
+[02:24:57] Chad Martin:  
+It was zigzagging toward me, and I'd like to go into more detail about what was in my mind and all that.
 
 [02:25:04] Art Bell:  
 Well, yeah. Here, let me imagine what might be in your mind. I mean, you're 24 miles or whatever from anything.
@@ -3170,10 +3176,10 @@ You'll see that Handsome Lake prophecy.
 Yep.
 
 [02:52:44] Caller 14 (Dave):  
-That says you know the maples will start dying.
+That says you know the maples will start dying, you know.
 
 [02:52:47] Art Bell:  
-You know. Yes.
+Yes.
 
 [02:52:48] Caller 14 (Dave):  
 I mean, NASA, you know, it is observing all this.

@@ -1613,7 +1613,13 @@ Could you say? Could you mention something about the gas prices?
 Yeah, I already did. But anyway, I explained to him about what it would do. Okay, I said I don't think that they have told you everything, and so I explained it to him and just left it at that.
 
 [01:34:32] Art Bell:  
-Well, so boy, a big thank you. Do you think?
+Well.
+
+[01:34:32] Caller 11:  
+So-
+
+[01:34:33] Art Bell:  
+Boy, a big thank you. Do you think because you're-
 
 [01:34:35] Caller 11:  
 Well, everybody can do this. I mean,

@@ -163,7 +163,19 @@ Okay, we sent say 100 scientists out to this island, and they stay there for 20 
 Well, I'll think about it for more than a second. I don't have any immediate answer for you, Dell. I'm not. I'm not sure. I'm going to have to give that a lot of thought because you're talking about travel in space as well as time, or it may be that some aspect of time travel actually would be travel in space. So I've got to get that first part worked out before I can begin to answer the details of your question. Jim in New Jersey. You're on the air.
 
 [00:34:49] Caller 5 (Jim):  
-How are you doing, Art? This is Jim, longtime listener, and I'd like to ask you a question about propagation over there in Philippines on the amateur bands and wave in general. How is it over there compared to where you used to live in Nevada?
+How are you doing, Art? This is Jim, longtime listener, and I'd like to ask you a question about propagation over there in Philippines on the amateur bands and
+
+[00:34:59] Art Bell:  
+Sure.
+
+[00:35:00] Caller 5 (Jim):  
+wave in general.
+
+[00:35:01] Art Bell:  
+Yes.
+
+[00:35:01] Caller 5 (Jim):  
+How is it over there compared to where you used to live in Nevada?
 
 [00:35:06] Art Bell:  
 Well, as I mentioned last night on the air, it's completely opposite of North America. In other words, are you a ham?
@@ -698,10 +710,10 @@ I say it. Well, look, listen to me now. Just your repeating it does not constitu
 Well, that's a good point. All right, Art. I said, if just you know, if life would pick up, if the misery would stop, I will sell my soul. And I don't, I didn't, like I said, I didn't think anything would really happen, but as the days went on and I started to notice things. Things were little things to start that would just suddenly go my way. Like I would - I'm a pretty compulsive gambler, and all of a sudden, started winning very large sums of money, very large sums of money, and I couldn't explain it. I'd never been, I'd never had any sort of luck, and all of a sudden, you know,
 
 [01:23:46] Art Bell:  
-There it was, just being dumped right in your lap.
+There it was, just being dumped right in your lap. Yes.
 
 [01:23:50] Caller 15 (Chris):  
-Yes, yes, more or less, and even you know, with relationships and things, and you know, I started getting involved with a woman not too long after that either, and you know, I hate to say it, but maybe fortunately or unfortunately for me, my life has taken a turn for the better since the proverbial deal was made.
+Yes, more or less, and even you know, with relationships and things, and you know, I started getting involved with a woman not too long after that either, and you know, I hate to say it, but maybe fortunately or unfortunately for me, my life has taken a turn for the better since the proverbial deal was made.
 
 [01:24:21] Art Bell:  
 Yes, yes, yes, and I'm sure that as you get comfortable with your winnings and your women, at some point you think back and you say to yourself, "Oh my God, I did make that deal, and now it's going better." Is there a way I can take it back?
@@ -1856,7 +1868,7 @@ And they all felt they wanted me dropping money on the floor from my feet. I'm l
 Oh, you know what that means? Come on.
 
 [02:20:40] Caller 23 (Karen):  
-No, I didn't, and I still have never.
+No, I didn't, and I still have never been told.
 
 [02:20:43] Art Bell:  
 They're not throwing it up there just to see the green flash in the light, you know.

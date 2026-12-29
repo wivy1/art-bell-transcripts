@@ -566,16 +566,28 @@ Thank you very much.
 Doctor, have you heard of Dannion Brinkley?
 
 [00:44:44] Melvin Morse:  
-Oh, of course. I kind of, I guess, was responsible a little bit for unleashing Dannion on the world because I was on the Larry King Show and I needed a guest and I knew Raymond Moody and Raymond said, "Well, you've got to have Dannion Brinkley on." And I think pretty much the rest is history after that. Yeah, unleashed on the world,
+Oh, of course. I kind of, I guess, was responsible a little bit for unleashing Dannion on the world because I was on the Larry King Show and I needed a guest and I knew Raymond Moody and Raymond said, "Well, you've got to have Dannion Brinkley on." And I think pretty much the rest is history after that.
+
+[00:45:04] Art Bell:  
+Yeah, unleashed on the world -
+
+[00:45:04] Melvin Morse:  
+Yeah, Dannion's quite a character.
 
 [00:45:05] Art Bell:  
-Character unleashed on the world is the proper way to put it. All right.
+Unleashed on the world is the proper way to put it. All right.
 
 [00:45:09] Melvin Morse:  
 Yeah.
 
 [00:45:09] Art Bell:  
-I want to take you off course for just one second, or maybe it's not off course. A few days ago, Doctor, I stumbled into this thing where a lady called me on the phone and said, "Art, I'm an MRI tech, and I've been working in MRI for years."
+I want to take you off course for just one second, or maybe it's -
+
+[00:45:12] Melvin Morse:  
+Sure.
+
+[00:45:12] Art Bell:  
+Not off course. A few days ago, Doctor, I stumbled into this thing where a lady called me on the phone and said, "Art, I'm an MRI tech, and I've been working in MRI for years."
 
 [00:45:26] Melvin Morse:  
 Yeah.
@@ -1265,7 +1277,13 @@ The non-local reality. I don't know. Okay, but you know, Doctor, take Dannion Br
 Sure.
 
 [01:28:28] Art Bell:  
-The two of you would agree to a certain point, and then you'd really disagree because Dannion will tell you, "Don't fear death. It's not the end. It's only the beginning."
+The two of you would agree to a certain point, and then you'd really disagree because -
+
+[01:28:34] Melvin Morse:  
+Oh, sure.
+
+[01:28:35] Art Bell:  
+Dannion, Dannion will tell you, "Don't fear death. It's not the end. It's only the beginning."
 
 [01:28:42] Melvin Morse:  
 Sure, he's had this experience. But there's one thing that Dannion and I agree with, and that is that the experience itself is of tremendous importance for dying patients, and that we need to start to educate them that the process of dying is spiritually dynamic. It's not to be feared. Here's let me. I've tried to twist your brain so many times. I'm going to give you one more little teaser. If we listened up to near-death experiences and we forgot all this business about life after death, and we just understood that they're real and they happen to us when we die. I believe we could save $4 billion a year in this country in healthcare costs. How could I make such a dramatic statement? Well, because we spend $4 billion a year in this country unnecessarily over treating and over medicating dying patients, providing them with care that will not prolong life one second, care that they usually don't want, care that physicians usually don't want to deliver, but just feel sort of it's sort of like the machine just grinds on.

@@ -1750,10 +1750,16 @@ Thank you for the radio analogy that made it so easy for me.
 Good.
 
 [01:46:39] Art Bell:  
-All right, look, I have an audience that is going to string me up if I don't answer some calls because it's just going crazy over here with questions. Maybe I should take a few from the computer and then we'll open the line so you guys know what the number is.
+All right, look, I have an audience that is going to string me up if I don't answer some calls because it's just going crazy over here with questions. Maybe I should take a few from the computer and then we'll open the line so you guys know
 
 [01:46:53] Gregory Paxson:  
-Sure. Great.
+Sure.
+
+[01:46:53] Art Bell:  
+what the number is, right?
+
+[01:46:54] Gregory Paxson:  
+Great.
 
 [01:46:54] Art Bell:  
 Go ahead and call. Oh, let me set it up. We have a little system that allows us to automatically answer the phone, so I don't have to sit here and answer it time after time. But okay, lines are open. Let me go to the computer here and ask a few of the questions. They're pummeling me with questions. Okay, have you ever run into anyone who had a past life as an animal? That's from Joy in Santa Cruz.

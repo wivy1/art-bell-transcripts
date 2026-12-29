@@ -1168,7 +1168,10 @@ Yes.
 [01:46:49] Caller 15 (Darkman):  
 Got a couple questions, and then I'll listen on the air. How close to the Seattle area have there been reports of any kind of UFO activity? That's my first question.
 
-And my second question is, with all the UFO activity that's been reported over, you know, countless years, has there been any evidence at all that there is some, maybe another race that has discovered us, and maybe some rivalry between- I realize this is kind of an outlandish question, but has there been any evidence at all of any kind of conflict? You know what I'm saying?
+And my second question is, with all the UFO activity that's been reported over, you know, countless years, has there been any evidence at all that there is some, maybe another race that has discovered us, and maybe some rivalry between the ra- I realize this is kind of an outlandish question, but has there been any evidence at all of any kind of conflict? You know what I'm saying?
+
+[01:47:26] Linda Moulton Howe:  
+Yeah.
 
 [01:47:27] Art Bell:  
 Conflict? You mean between those who might be here?

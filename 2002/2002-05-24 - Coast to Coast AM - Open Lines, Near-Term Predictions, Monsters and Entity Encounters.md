@@ -1606,7 +1606,13 @@ You didn't, but he did.
 Yes, and the boy is looking quite a bit like the. See, he's quite a bit younger. He's only eight now. Okay, a few years. Okay, I guess it was more than a couple years ago. Yeah.
 
 [01:41:00] Art Bell:  
-That's. That's an incredible story. That's an incredible story. I
+That's-
+
+[01:41:00] Caller 14:  
+Eight years.
+
+[01:41:01] Art Bell:  
+That's an incredible story. That's an incredible story. I
 
 [01:41:05] Caller 14:  
 And his mother and father-they're both on suicide missions. Excuse me.
@@ -2446,7 +2452,13 @@ This feels more physical, you know.
 I hear you. So you're really sure? There's no question in your mind? It wasn't a dream.
 
 [02:37:13] Caller 23 (Elena):  
-I really don't think so. I can almost still like feel his hands on me afterwards, you know, and it just feels like a very malevolent, you know, entity or something. Well, I do pray.
+I really don't think so. I can almost still like feel his hands on me afterwards, you know, and it just feels like a very malevolent, you know, entity or something.
+
+[02:37:26] Art Bell:  
+Well-
+
+[02:37:26] Caller 23 (Elena):  
+You know, I do pray and-
 
 [02:37:27] Art Bell:  
 Are you? Yeah, I was going to ask you, what are you trying? What are you going to do?

@@ -1334,19 +1334,25 @@ Well, I don't remember all the details from the movie, but from what you say, I 
 That's just fine. East of the Rockies, you're on the air with Professor Albert Harrison and Art Bell. Hello.
 
 [02:16:06] Caller 13 (Andrew):  
-Good evening, sir.
+Good evening, sir. Art-
 
 [02:16:07] Art Bell:  
 Good evening. Where are you?
 
 [02:16:08] Caller 13 (Andrew):  
-Montreal.
+And Professor. Montreal.
 
 [02:16:09] Art Bell:  
 Montreal.
 
+[02:16:09] Caller 13 (Andrew):  
+Yeah.
+
+[02:16:10] Art Bell:  
+All right.
+
 [02:16:10] Caller 13 (Andrew):  
-Andrew is speaking.
+Andrew speaking.
 
 [02:16:12] Art Bell:  
 All right.

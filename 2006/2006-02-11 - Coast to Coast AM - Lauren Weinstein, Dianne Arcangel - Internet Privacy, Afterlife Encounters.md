@@ -1992,7 +1992,7 @@ This is Jared. I'm calling from Decatur, Illinois.
 Yes.
 
 [02:23:17] Caller 7 (Jared):  
-And I just had a question for Dianne. I would like to know your opinion, actually, on whether or not entheogens can open a person's psyche up to the spiritual world. And by entheogens, I mean, like, say, fungi such as Psilocybe cubensis.
+And I just had a question for Dianne. I would like to know your opinion, actually, on whether or not entheogens can open a person's psyche up to the spiritual world. And by entheogens, I mean, like, say, fungi such as Psilocybe cubensis, such as -
 
 [02:23:36] Art Bell:  
 Are those hallucinogens?

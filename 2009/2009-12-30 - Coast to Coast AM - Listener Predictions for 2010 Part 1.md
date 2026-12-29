@@ -334,7 +334,13 @@ Hand transplant, double hand transplant,
 And he's going to become sort of like a celebrity, I guess.
 
 [00:32:11] Art Bell:  
-Well, because of that. Yeah, I guess there would be some celebrity attached to that. All right, thank you very much. A weird one, double hand transplant, interracial at that. Strange. Okay, first-time caller line. You're on the air. Hello.
+Well-
+
+[00:32:11] Caller 6 (George):  
+Because of that.
+
+[00:32:13] Art Bell:  
+Yeah, I guess there would be some celebrity attached to that. All right, thank you very much. A weird one, double hand transplant, interracial at that. Strange. Okay, first-time caller line. You're on the air. Hello.
 
 [00:32:35] Caller 7:  
 Hello.
@@ -668,13 +674,13 @@ Hey, Laurie.
 Hi. Hi. My prediction. Your one of your past guests, just like a few moments ago.
 
 [00:52:51] Art Bell:  
-You mean callers?
+You mean, you mean callers?
 
 [00:52:52] Caller 14 (Laurie):  
-Yes. Yeah. He was talking about like. A few states going down, like major bankruptcy because of a natural disaster. At least one,
+Yes. Yeah. He was talking about like. A few states going down, like major bankruptcy because of a natural disaster.
 
-[00:53:03] Art Bell:  
-Yeah, one- at least one state.
+[00:53:00] Art Bell:  
+Well, he said at least- at least one. Yeah, one- at least one state.
 
 [00:53:05] Caller 14 (Laurie):  
 Right. I saw the disaster.

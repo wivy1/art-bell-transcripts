@@ -11,13 +11,19 @@ From the high desert and the Great American Southwest, I bid you all good evenin
 Hi, Art. Good evening.
 
 [00:15:36] Art Bell:  
-Good evening, Seattle. Yes, sir.
+Good evening.
+
+[00:15:36] Caller 1:  
+Seattle.
+
+[00:15:37] Art Bell:  
+Yes, sir.
 
 [00:15:38] Caller 1:  
-Yeah, I had talked to you a couple weeks ago. Well, we talked about the running of the bulls that was going on, and oh, and
+Yeah, I had talked to you a couple weeks ago. Well, we talked about the running of the bulls that was going on, and-
 
 [00:15:44] Art Bell:  
-Nevada.
+Oh, in Nevada.
 
 [00:15:45] Caller 1:  
 Correct.

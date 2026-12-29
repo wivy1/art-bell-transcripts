@@ -1090,19 +1090,19 @@ Yeah, it's called the Printomatic.
 Okay, yeah. And these were taken out, and they were laid on tables, and then the count was given to us people who were interested for our different candidates.
 
 [01:07:57] James Collier:  
-Well, if you heard the beginning of the show, I talked about that, and yeah, how does that work? How they rig election?
+Well, if you heard the beginning of the show, I talked about that, and
+
+[01:08:01] Caller 4:  
+Yeah, how does that work?
+
+[01:08:01] James Collier:  
+that's how they rig elections.
 
 [01:08:03] Caller 4:  
-Yeah,
+Yeah. I didn't catch how that works. How... Is that already done?
 
-[01:08:03] James Collier:  
-I didn't
-
-[01:08:04] Caller 4:  
-Catch how that works. How is that already done? Yeah,
-
-[01:08:07] James Collier:  
-Pre pre done pre done ahead of time.
+[01:08:06] James Collier:  
+Yeah, pre pre done pre done ahead of time.
 
 [01:08:09] Caller 4:  
 No kidding.
@@ -4622,10 +4622,10 @@ Okay. No, I don't know. We've talked about it. You haven't.
 Have you ever had anybody on?
 
 [03:17:06] Art Bell:  
-Well, yes. A couple of Dreamland guests have discussed it. Yes. And
+Well, yes. A couple of Dreamland guests have discussed it. Yes.
 
-[03:17:12] Caller 48 (Mike):  
-Is there any? Is it like legit, or is it like a college thesis?
+[03:17:11] Caller 48 (Mike):  
+And is there any? Is it like legit, or is it like a college thesis?
 
 [03:17:19] Art Bell:  
 Or I pray to the book every day myself. I don't know. It's you know it's one of those things. Do you believe? Do you not believe? That sort of.

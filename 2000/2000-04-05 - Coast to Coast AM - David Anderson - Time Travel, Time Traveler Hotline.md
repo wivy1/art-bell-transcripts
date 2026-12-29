@@ -134,7 +134,7 @@ Yes, that is possible. Basically, the technology-
 What about the- what about this terrible conundrum of not being able to meet yourself? Though, I mean, what if I came with you and met Senator Bell? Wouldn't I possibly blink out?
 
 [00:10:49] Caller 1 (Robert):  
-No, no, you're just a different person from him. You're there's you're not sort of difficult to explain. I don't know. I'm my job basically is pretty much to go out. I'm retired. My job.
+No, no, you're just a different person from him. You're there's you're not sort of difficult to explain. I don't know. I'm my job basically is pretty much to go out. I'm retired. My job was to go out.
 
 [00:11:04] Art Bell:  
 I can hear the southern accent in you. No question about it.

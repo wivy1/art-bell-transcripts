@@ -607,7 +607,13 @@ Yes, I had. After that, I had this tingling in the palm of my hands, and I could
 Understood. I take it the man came and retrieved his Tesla box.
 
 [00:38:54] Caller 7 (Wanda):  
-He did. I wish I had taken a picture of it. I should. So often think of it, and I gave him all the information I had, but they weren't all. And until you said they were all retrieved, I did not know that they had tried to scoop them all up, and was very naive because I just opened the store about some of these things.
+He did. I wish I had taken a picture of it.
+
+[00:38:58] Art Bell:  
+I wish you had too.
+
+[00:38:59] Caller 7 (Wanda):  
+I so often think of it, and I gave him all the information I had, but they weren't all. And until you said they were all retrieved, I did not know that they had tried to scoop them all up, and was very naive because I just opened the store about some of these things.
 
 [00:39:15] Art Bell:  
 Well, that's incredible. So a lady opens a store. She's delivered a box from Nikola Tesla, and she uses it. Brave, I must say, brave. And then she ends up with some sort of powers to heal, or at least the heat that's normally associated with the laying on of hands. It was a phrase she used. West of the Rockies, you're on the air. Hello.
@@ -1579,7 +1585,7 @@ I don't know why I'm laughing. I don't know. I have no idea why I'm laughing. I'
 That would be a sick message, wouldn't it?
 
 [01:43:44] Art Bell:  
-Yes.
+Yes, it would.
 
 [01:43:44] David Darling:  
 Yeah.
@@ -2709,7 +2715,7 @@ I'm just I can't wait for that to come out.
 Well, you should have mentioned that a little earlier. I'm extremely interested in teleportation.
 
 [02:51:31] David Darling:  
-I want to save that for a show that's near the publication date of May. But fascinating subject.
+I want to save that for a show that's near the publication date, if I may. But fascinating subject.
 
 [02:51:36] Art Bell:  
 Yeah, secrets to be told, eh?

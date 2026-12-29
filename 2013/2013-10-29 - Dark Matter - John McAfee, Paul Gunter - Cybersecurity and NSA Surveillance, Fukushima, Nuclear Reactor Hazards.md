@@ -1177,7 +1177,7 @@ There's nothing that you can buy right now. You know, certainly if it gets hot e
 Okay, Washington brings Brian. Hi, Brian.
 
 [02:32:53] Caller 5 (Brian):  
-Hey, Art, mega Roswells and hello. Good, good topic tonight. Hey, I live in Washington State, about 5 to 10 miles away from the Hanford Nuclear Power Plant. And lately, we've been having quite a bit of tornadoes up in the area, about 60 miles away from the plant. I do know that they're also doing a lot of hazardous material cleanup with the dirt and stuff like that. And I was just wondering if there was any threat from the tornadoes up in the Washington area, as well as any threat for the hazardous material dirt that they're cleaning up.
+Hey, Art, mega Roswells and hello. Good, good topic tonight. Hey, I live in Washington State, about 5 to 10 miles away from the Hanford Nuclear Power Plant. And lately, we've been having quite a bit of tornadoes up in the area, about 60 miles away from the plant. I do know that they're also doing a lot of hazardous material cleanup with the dirt and stuff like that. And I was just wondering if there was any threat from the tornadoes up in the Washington area, as well as any threat for the hazardous material dirt that they're cleaning up. I'll take my-
 
 [02:33:34] Art Bell:  
 Okay, off the air. Okay, tornadoes in Washington, eh?
@@ -1266,8 +1266,11 @@ Oh, thousands, we've had thousands, thousands, and certainly
 [02:44:43] Caller 8 (Mike):  
 That's- Well, move. I told them they got to remove the rods on top of the reactors. Once they move, remove the rods. Wouldn't it be better just to have one small flash, and instead of that, four cores? He said the cores are in the ground, right?
 
-[02:45:00] Art Bell:  
-We don't know where they are. Small flash. Most nuclear explosions are not generally described as small.
+[02:45:00] Paul Gunter:  
+We don't know where they are. We believe they're on their way.
+
+[02:45:01] Art Bell:  
+You said small, small flash. Most nuclear explosions are not generally described as small.
 
 [02:45:09] Caller 8 (Mike):  
 Okay, but you know, one, two kiloton blast, and the stuff would all burn out.
@@ -1377,11 +1380,14 @@ All right, let's review this now. I wasn't aware of it. You may have been, Paul,
 [02:59:01] Paul Gunter:  
 An inland tsunami. And if that was associated with, you know, an earthquake that caused not only power disruption but the dam to break, you've got the same scenario, you know, loss of offsite power and a huge wall of water that takes out the emergency power. It's just you know so you know the industry likes to paint the U.S. industry likes to paint that disaster over there as completely remote and so extreme that you don't need to worry about it here. Won't happen. But we've got the identical technology. I mean, we were I was monitoring the Cooper nuclear power plant during a major flood in the 1990s, I'm trying to recall if it was '93, but there was a major flood. That plant looked like a boat dock out in the with floodwaters. There were dikes breaking all around it, and there was water coming in through the floor drains into the nuclear reactor. And the water, even according to the NRC's own records, which didn't come out for a couple of years after the floodwaters receded, but the water levels were encroaching upon electrical circuits in the Cooper Nuclear Power Plant. We had I think it's around a couple two years ago the Fort Calhoun nuclear power plant was inundated by flood and the they surrounded the plant with a rubber berm that then failed when a backhoe tore it open and the floodwaters went right to the walls of that plant I can tell you today that Fort Calhoun there and he's your caller is correct that the U.S. Nuclear Regulatory Commission and Omaha Public Power District are under the gun to get this plant back online, but they know that a lot of the electrical circuitry in that was installed below grade at that plant was never qualified to be submerged, and you know these are the kinds of shortcuts, you know, subordinating financial concerns or you know basically prioritizing financial concerns and subordinating public health concerns to get these plants back online.
 
-[03:02:07] Art Bell:  
-Okay, caller.
+[03:02:07] Caller 10 (Brian):  
+If I can just add one more thing.
 
-[03:02:08] Caller 10 (Brian):  
-One more thing: they have a pool. They've had to expand their waste pool two times in order add more and more of the rods into that, so it's dangerous not only in the fact that it's going to come back online, but every day it's a ticking time bomb as long as that waste pool has to be continually. And they had a fire in their electric, their main electrical system that qualified as the second worst nuclear disaster accident in the last 10 years. So it and it's an old plant. They had a lot of deficiencies. They have Teflon wires that are known to break down if they're exposed to any level of radiation. That would have shut down all the control mechanisms in that plant. And now they've also recognized that there's gaps in the tubing that connects where all the electrical conduit and control systems run through, that if there was a there'd be no containment, and that a you know leak or a steam would go from one area to another. So it's a domino effect that's just waiting to happen. It would contaminate the water all throughout the southern part of the United States, through Tennessee, Missouri, down to Louisiana. Nobody would have fresh water in that whole reserve. That that river provides water for about 20% of the U.S. and it would be a wasteland.
+[03:02:08] Art Bell:  
+Okay, caller. Go ahead.
+
+[03:02:09] Caller 10 (Brian):  
+They have a pool. They've had to expand their waste pool two times in order add more and more of the rods into that, so it's dangerous not only in the fact that it's going to come back online, but every day it's a ticking time bomb as long as that waste pool has to be continually. And they had a fire in their electric, their main electrical system that qualified as the second worst nuclear disaster accident in the last 10 years. So it and it's an old plant. They had a lot of deficiencies. They have Teflon wires that are known to break down if they're exposed to any level of radiation. That would have shut down all the control mechanisms in that plant. And now they've also recognized that there's gaps in the tubing that connects where all the electrical conduit and control systems run through, that if there was a there'd be no containment, and that a you know leak or a steam would go from one area to another. So it's a domino effect that's just waiting to happen. It would contaminate the water all throughout the southern part of the United States, through Tennessee, Missouri, down to Louisiana. Nobody would have fresh water in that whole reserve. That that river provides water for about 20% of the U.S. and it would be a wasteland.
 
 [03:03:35] Paul Gunter:  
 Let me just point out though that Fort Calhoun isn't expanding the spent fuel pool, as it is more that they're densely packing more nuclear waste into that pool. So you're correct that they're expanding the nuclear waste volume and the radioactivity in that pool, but it means that they're packing it tighter and tighter and tighter.

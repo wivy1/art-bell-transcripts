@@ -1554,7 +1554,19 @@ And I think that that is probably one of the best movies that was ever made phil
 Indeed, wildcard line. You're on the air with Doctor LaViolette. Hi.
 
 [02:38:47] Caller 6:  
-Yes. Hi. Good morning, Art. Good morning, sir. From Citrus Heights, California. All right, Doctor. I have a few questions for you. If a person's perspective could be moved or shifted down to the quantum level, would the universe appear somewhat as a quark fog, with differentiated swirls and turns in it that would indicate matter, presence of matter, or vacuum?
+Yes. Hi. Good morning, Art. Doctor.
+
+[02:38:48] Art Bell:  
+Good morning, sir. Where-
+
+[02:38:49] Caller 6:  
+From Citrus Heights, California.
+
+[02:38:51] Art Bell:  
+All right.
+
+[02:38:52] Caller 6:  
+Doctor, I have a few questions for you. If a person's perspective could be moved or shifted down to the quantum level, would the universe appear somewhat as a quark fog, with differentiated swirls and turns in it that would indicate matter, presence of matter, or vacuum?
 
 [02:39:15] Paul LaViolette:  
 Okay, I tend to steer away from the idea of the what's called quantum electrodynamics view, where you have these virtual particles popping into existence and disappearing. I rather tend towards a view of an ether that's fluctuating, and so you have these sort of like a choppy sea in a way. That, in other words, that you've heard of the concept of zero point energy.

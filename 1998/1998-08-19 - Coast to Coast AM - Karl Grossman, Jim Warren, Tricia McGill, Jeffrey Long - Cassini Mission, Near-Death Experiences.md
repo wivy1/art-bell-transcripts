@@ -731,7 +731,10 @@ All right, I'll repeat that for everybody. You got your pencils out there, folks
 Oh yes, we I do have two interesting ones. But Jeff's motioning to me that he'd like to tell you about something.
 
 [01:01:13] Jeffrey Long:  
-Yeah, N D E R F stands for the nonprofit organization that we founded that we're going to be featuring on the website. That stands for the Near Death Experience Research Foundation. I thought I'd explain that since we've used that abbreviation previously. All right.
+Yeah, N D E R F stands for the nonprofit organization that we founded that we're going to be featuring on the website. That stands for the Near Death Experience Research Foundation. I thought I'd explain that since we've used that abbreviation previously.
+
+[01:01:26] Art Bell:  
+All right.
 
 [01:01:27] Tricia McGill:  
 Okay, thanks. All right, let me just tell you about this one that I got last week. That's quite incredible. It's a little gory, so I will try not to.
@@ -1046,10 +1049,10 @@ What do you consider to be? Are you familiar with Dr. White in Chicago?
 No.
 
 [01:26:04] Art Bell:  
-And his research, Dr. White, I interviewed him and I've read about his research and he did some kind of interesting things. He removed the head of one monkey and attached it to the body of another monkey.
+And his research, Dr. White, I interviewed him and I've read about his research and he did some kind of interesting things. He removed the head of one monkey and attached it to the body of another monkey. Now-
 
 [01:26:21] Jeffrey Long:  
-Now I have heard of that. Yes.
+I have heard of that. Yes.
 
 [01:26:22] Art Bell:  
 Okay. Now they obviously were not able to attach the spinal cord. We don't have that kind of ability yet. However, in every other way, the monkey was responsive with eye movement. The monkey would follow you. The monkey was able to function in every other way other than, I suppose, being paralyzed. Obviously, but in every other way, appeared to be normal. Now, I don't know if they can do that kind of experimentation anymore, but it goes to there are a lot of questions: What is the soul? What is our consciousness? Is our consciousness and our souls are they the same thing? And as long as the blood keeps flowing, does it remain there? Is it in your brain? Is it within your brain? Care to even address these kinds of questions?
@@ -1100,7 +1103,25 @@ But doesn't that suggest that it doesn't make a tinker's bit of difference what 
 Yes. I think that that is implied by the fact that the experience, that the near-death experience, seems to be so constant. I think that's a strong, suggestive evidence that all of us are going to end up in quote, "the same place," unquote because of the consistency of that experience across so many diverse cultures. And if people had, if their entire life history preceding the near-death experience was to have a strong bearing on what happened to them or what they perceived at the near-death experience, you know, I.e., if it was a physiological or brain chemistry thing, you know, that would be one thing. But, Art, that's not what we're seeing. We're seeing consistency and persistency of the experience across a tremendous diversity of cultures and times and religious beliefs. And I think that really suggests that there's something lying out there beyond.
 
 [01:32:15] Art Bell:  
-Well, then, and that really suggests again. I walk down the rough road here. That the individual religious rules and could you turn on the radio, please? Okay, that's going to have to stay off during the interview, Doug. Okay, that suggests to me that all the individual religious rules, and I'll say rules, involve, for example, in Catholicism, and I'm not picking on that by any means, are really sort of out the window, and these are made up things made up by man, and that really there is something that happens, but it's a common thing that does- doesn't have anything specifically to do with any specific religion, because each one of these religions is always running around saying we're the only path. You go down any other path, and you know where you're going. You're going to hell. Isn't that right?
+Well, then, and that really suggests again. I walk down the rough road here.
+
+[01:32:20] Jeffrey Long:  
+Uh-huh.
+
+[01:32:21] Art Bell:  
+That the individual religious rules and could you turn on the radio, please?
+
+[01:32:28] Jeffrey Long:  
+Okay.
+
+[01:32:29] Art Bell:  
+That's going to have to stay off during the interview, Doc.
+
+[01:32:32] Jeffrey Long:  
+Okay.
+
+[01:32:34] Art Bell:  
+That suggests to me that all the individual religious rules, and I'll say rules, involve, for example, in Catholicism, and I'm not picking on that by any means, are really sort of out the window, and these are made up things made up by man, and that really there is something that happens, but it's a common thing that does- doesn't have anything specifically to do with any specific religion, because each one of these religions is always running around saying we're the only path. You go down any other path, and you know where you're going. You're going to hell. Isn't that right?
 
 [01:33:11] Jeffrey Long:  
 Art, nothing that I'm encountering in our research or in my talking with people that have had NDE experiences or reading about them, nothing at all seems to contradict any of the teachings of any of the major religions that I'm aware of. I think if anything, this helps substantiate the major religions and their teaching that
@@ -1796,13 +1817,13 @@ I would be intrigued by it. Absolutely.
 Okay. All right. Next question for both of you, either one or both can answer. On this program, we've dealt extensively with OBEs, out-of-body experiences. What is the difference, if any, between an OBE and an NDE?
 
 [02:11:05] Tricia McGill:  
-Okay, I'll start with that one.
+Okay, I'll start with that one, Art.
 
 [02:11:07] Art Bell:  
 Okay. Sure.
 
 [02:11:10] Tricia McGill:  
-The best thing I can say is that an N an OBE, actually OBE, for out of the body experience is a necessary part of the NDE. However, you do not have to have an NDE in order to have an OBE, as you well know because you had one recently, right?
+The best thing I can say is that an N-D- an OBE, actually OBE standing for out of the body experience is a necessary part of the NDE. However, you do not have to have an NDE in order to have an OBE, as you well know because you had one recently, right?
 
 [02:11:28] Art Bell:  
 Yeah, I had a whopper. I had a whopper, and I will briefly describe it. But is there a difference, and or are they the same thing?

@@ -944,7 +944,13 @@ Thank you.
 Ah, there you go, Sue. Boy, classic, absolute classic. And I understand exactly where that man is coming from. I wouldn't come forward either. You say you have experience with somebody who did and lost their job.
 
 [01:09:51] Sue Kovach:  
-Yeah, there's a couple cases like that. Actually, something you said earlier struck me, and I could tell in the way he was talking about it. When you said there would be officers out there who would not want to talk about their experience, but they have often a real need to talk about it. And he sounded like he had a need to get that off his chest.
+Yeah, there's a couple cases like that. Actually, something you said earlier struck me, and I could tell in the way he was talking about it. When you said there would be officers out there who would not want to talk about their experience, but they have often a real need to talk about it.
+
+[01:10:11] Art Bell:  
+Oh, sure.
+
+[01:10:11] Sue Kovach:  
+And he sounded like he had a need to get that off his chest.
 
 [01:10:14] Art Bell:  
 I agree with you.

@@ -3426,7 +3426,13 @@ Let's talk about enhancing freedom for a second, Ron. Right now, we have a lot o
 Let's look at what happened in Iraq. The biggest scare that we had was when a supply line with people drivers went astray and was captured.
 
 [02:39:15] Art Bell:  
-That is a true statement. Yes, that's where Jessica. That's right. Yes,
+That is, that's a true statement. Yes, that's where Jessica
+
+[02:39:16] Ron Fink:  
+That's right.
+
+[02:39:17] Art Bell:  
+Yes, yes,
 
 [02:39:19] Ron Fink:  
 And the rest of her team.

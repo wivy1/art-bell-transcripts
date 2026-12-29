@@ -429,13 +429,7 @@ Yeah, it could be a big problem. For instance, if it got really weak, even witho
 Yes, exactly. Yeah. Fortunately, perhaps fortunately, as I mentioned last night, because we talked about this last night, we're having a minimum. We're according to the scientists, we may enter a period where there'll be absolutely no sunspots at all-the Maunder Minimum-and that could go on for a number of years. And one has to wonder if whoever is watching out for us, and I hope there's somebody, has decided if we've got to have a flip, let's have low sun activity, right?
 
 [00:58:41] Nassim Haramein:  
-Yes. Well, that's yeah, convenient.
-
-[00:58:45] Art Bell:  
-It certainly is.
-
-[00:58:46] Nassim Haramein:  
-You know, I think, Art, at the end of the day, what we're getting to is that eventually we have to learn to fly. I like to think of it that way. We have to learn.
+Yes. Well, that's yeah, convenient. It certainly is. You know, I think, Art, at the end of the day, what we're getting to is that eventually we have to learn to fly. I like to think of it that way. We have to learn.
 
 [00:59:01] Art Bell:  
 We have to learn to fly.
@@ -1168,8 +1162,11 @@ Well, that's a really good question.
 [02:03:12] Art Bell:  
 There's a lot of questions, actually. The butterfly effect was asked about.
 
+[02:03:16] Nassim Haramein:  
+Uh-huh.
+
 [02:03:17] Caller 7 (Ra):  
-Huh. Yeah.
+Yeah.
 
 [02:03:18] Art Bell:  
 All right, let him answer. What about the butterfly effect? In other words, well, explain what the butterfly effect is.
@@ -1403,7 +1400,13 @@ All right, all right, sir. Do you have a question? Because we're way short on ti
 I do. I'm so sorry. Okay. My question is, how do you create the because if you're traveling, you have to basically you are pulling instead of pushing. If you know what I'm saying.
 
 [02:20:57] Art Bell:  
-He knows what you're saying. He set that up. He's the one told you yes.
+He knows what you're saying. He set that up. He's the one told you.
+
+[02:20:59] Caller 11 (Javier):  
+Yes, yes.
+
+[02:21:00] Art Bell:  
+Yes.
 
 [02:21:01] Caller 11 (Javier):  
 Yes. Well, how do you create such a vast depression, basically?

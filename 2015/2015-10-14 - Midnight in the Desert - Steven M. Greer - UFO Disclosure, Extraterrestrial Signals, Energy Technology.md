@@ -371,7 +371,13 @@ I've got you.
 This is a scientist.
 
 [00:53:14] Art Bell:  
-I've got you. Essentially, Brookings, right? Right? It's essentially Brookings. What they said. Brookings did a study. You may recall, Doctor.
+I've got you. Essentially, Brookings, right? Right? It's essentially Brookings. What they said. Brookings did a study. You may recall,
+
+[00:53:26] Steven M. Greer:  
+Yep.
+
+[00:53:26] Art Bell:  
+Doctor.
 
 [00:53:27] Steven M. Greer:  
 Yep. Oh, I do know it. Yeah, I have it.

@@ -163,7 +163,13 @@ Absolutely, and I don't know how I did this or what's going on, but unless you'r
 No, I'm not doing a retro show. This is live, I guarantee you. Well, I mean it's live. Well, it's live here now, and yet you're hearing it there, and you're saying you're in... you must be in 2008.
 
 [00:29:32] Caller 2:  
-Yes. Well, yes.
+Yes.
+
+[00:29:33] Art Bell:  
+Well-
+
+[00:29:34] Caller 2:  
+Yes, it's March-
 
 [00:29:35] Art Bell:  
 Quickly, while we have the connection.
@@ -2122,7 +2128,13 @@ And this is a strategic area. There's always- there were always lights up there.
 To Nevada? You mean why? Why would you have money you wouldn't want to bring into Nevada?
 
 [01:38:12] Caller 15:  
-Well, let's just- I'm using the word money, and let's say it might have been something else.
+Well, let's just say-
+
+[01:38:13] Art Bell:  
+It's the reason we welcome people here.
+
+[01:38:14] Caller 15:  
+I'm using the word money, and let's say it might have been something else.
 
 [01:38:17] Art Bell:  
 It's the reason we welcome people. Oh.
@@ -2707,10 +2719,10 @@ Yeah, he's considered the Edisonist. Of course, it's actually, you know, it's an
 He's kind of like an icon. He's like an icon and iron.
 
 [02:03:23] Caller 18:  
-Exactly. Gotcha.
+Exactly.
 
-[02:03:24] Art Bell:  
-All right. Well, I really appreciate your call, time traveler from 2050. So can you imagine that? It's like we had the Columbus here on our show, the Columbus of time travel. Huh. Wonder who hocked her jewels. East of the Rockies, you're on the air.
+[02:03:23] Art Bell:  
+Gotcha. All right. Well, I really appreciate your call, time traveler from 2050. So can you imagine that? It's like we had the Columbus here on our show, the Columbus of time travel. Huh. Wonder who hocked her jewels. East of the Rockies, you're on the air.
 
 [02:03:47] Caller 19:  
 Oh, hi. Is this Art Bell?
@@ -4477,10 +4489,22 @@ You created cell phones and rap music.
 Yes. Yes.
 
 [02:59:47] Art Bell:  
-We're all going to be after you. Yeah. Yeah, me especially. Me, perhaps first of all. You created cell phones. Yeah. That's the darkest damn thing I ever heard.
+We're all going to be after you.
+
+[02:59:49] Caller 33:  
+Yeah.
+
+[02:59:51] Art Bell:  
+Yeah, me especially. Me, perhaps first of all. You created cell phones.
+
+[02:59:56] Caller 33:  
+Yes.
+
+[02:59:56] Art Bell:  
+That's the darkest damn thing I ever heard.
 
 [02:59:59] Caller 33:  
-Yes. Hey, Bill. Yeah, I got something else coming up pretty soon. It's that Ginger.
+Yes. Yes. Hey, Bill. Yeah, I got something else coming up pretty soon. It's that Ginger.
 
 [03:00:05] Art Bell:  
 Oh, yes, Ginger.
@@ -5203,10 +5227,10 @@ Yeah, I knew it.
 Absolutely, and I'm actually in Halifax,
 
 [03:21:44] Art Bell:  
-Halifax, Nova Scotia, yes. Right.
+Halifax, Nova Scotia, yeah.
 
 [03:21:45] Caller 39:  
-And we're going to lose your program.
+Right, and we're going to lose your program.
 
 [03:21:47] Art Bell:  
 Let me tell you something. Somebody over in the main part of Canada, the same part of Canada, warned me about you. You guys in Nova Scotia, they said you're all a little wacky.

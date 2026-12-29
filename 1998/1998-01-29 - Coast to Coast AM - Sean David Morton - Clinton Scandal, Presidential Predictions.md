@@ -200,7 +200,13 @@ Well, and remember too that it was not. It was not, and this came out in the Wat
 Yeah, it's interesting. I saw Henry Kissinger on TV the other day and commenting on this whole thing, and I couldn't believe it. I said, "Wow, look, Henry Kissinger! I didn't know he was still around."
 
 [00:21:19] Sean David Morton:  
-Isn't it interesting that you had Colby and G. Gordon Liddy in jail, saying that you know here we are rotting in jail while the guy that ordered the break-in is getting the Nobel Peace Prize? Isn't that rather ironic? That's right. So here's where it continues with the rather bizarre allegories with Clinton, and this freaked me out when I heard about it. Is that the so now we have Monica Lewinsky who's coming out of the you know the thing from out of the Watergate compound again, we have the tapes originally of Nixon, and now we've got tapes with Clinton in which he'll be hoisted upon. Now here's the even stranger thing. Remember when his plane they had a big national live news media thing when Air Force One broke?
+Isn't it interesting that you had Colby and G. Gordon Liddy in jail, saying that you know here we are rotting in jail while the guy that ordered the break-in is getting the Nobel Peace Prize? Isn't that rather ironic?
+
+[00:21:31] Art Bell:  
+That's right.
+
+[00:21:31] Sean David Morton:  
+So here's where it continues with the rather bizarre allegories with Clinton, and this freaked me out when I heard about it. Is that the so now we have Monica Lewinsky who's coming out of the you know the thing from out of the Watergate compound again, we have the tapes originally of Nixon, and now we've got tapes with Clinton in which he'll be hoisted upon. Now here's the even stranger thing. Remember when his plane they had a big national live news media thing when Air Force One broke?
 
 [00:22:02] Art Bell:  
 Of course.
@@ -334,7 +340,13 @@ Hold on, David. We'll be right back to you. This is Coast to Coast AM.
 And that documented, apparently, an entire family being abducted, and it was horrific. It went on for an hour. It was stunning to say the very least. But was it real? That's the question. I had a million faxes about this. As a matter of fact, this is due to rerun. I've got the time, someplace or another here. It's going to run again, so you can see it. I had an opportunity to talk briefly with Sean about this incredible program, and let's find out what he thinks now. Sean, you saw that, I presume?
 
 [00:34:47] Sean David Morton:  
-Well, yes, it was on, and you know, of course, I called you. I think it was the next day. That's right. You know, because I feel that you're, you know, you're very much the man of the hour as far as this goes, and you know, you're a voice that's a voice of reason in the field and a voice that's listened to. And I was just shocked. I mean, I was completely outraged by the whole thing. I called the president of UPN and yelled at him. You know that how dare he put this crap on the air when we're trying to get legitimate stuff on the program and of course I've produced I was one of the original team of creator producers for Strange Universe for the pilot for Strange Universe
+Well, yes, it was on, and you know, of course, I called you. I think it was the next day.
+
+[00:34:52] Art Bell:  
+That's right.
+
+[00:34:53] Sean David Morton:  
+You know, because I feel that you're, you know, you're very much the man of the hour as far as this goes, and you know, you're a voice that's a voice of reason in the field and a voice that's listened to. And I was just shocked. I mean, I was completely outraged by the whole thing. I called the president of UPN and yelled at him. You know that how dare he put this crap on the air when we're trying to get legitimate stuff on the program and of course I've produced I was one of the original team of creator producers for Strange Universe for the pilot for Strange Universe
 
 [00:35:28] Art Bell:  
 Yes.
@@ -718,7 +730,13 @@ Well, and but these nukes are what they call Excalibur nukes. And what the Excal
 Bunker busters.
 
 [01:22:57] Sean David Morton:  
-Bunker busters. Right. And those are the tactical nuclear weapons that they're going to be using against the Iraqis. And remember, we're going into this fight on our own. We do not have the help of any of the Arab republics, like we did in Desert Storm. That's right. We do not have the support of the Russians, the French, the Germans. The Iraqis, as far as the European community is concerned, have done every single thing that the United Nations has asked them to do. The Europeans want the embargo lifted. The price of oil was plummeting in the United States, and of course, what do we do? We go over there and smack the Iraqis around in order to raise the price of oil here in the U.S. And of course, you know, do I hear wag the dog in there somewhere?
+Bunker busters. Right. And those are the tactical nuclear weapons that they're going to be using against the Iraqis. And remember, we're going into this fight on our own. We do not have the help of any of the Arab republics, like we did in Desert Storm.
+
+[01:23:09] Art Bell:  
+That's right.
+
+[01:23:10] Sean David Morton:  
+We do not have the support of the Russians, the French, the Germans. The Iraqis, as far as the European community is concerned, have done every single thing that the United Nations has asked them to do. The Europeans want the embargo lifted. The price of oil was plummeting in the United States, and of course, what do we do? We go over there and smack the Iraqis around in order to raise the price of oil here in the U.S. And of course, you know, do I hear wag the dog in there somewhere?
 
 [01:23:34] Art Bell:  
 You know, David Oates did a reversal on the president that said something like, "The hell with Earth, the desert, the desert will answer." And I wonder if it might have some relationship to what you see occurring in the Middle East. I certainly hope not.
@@ -748,10 +766,22 @@ Art, how did you get it? You know, you're out in the middle of no place.
 Nobody knows. Nobody knows. And the strange thing is, I got it first. My wife goes out occasionally, right?
 
 [01:26:56] Sean David Morton:  
-I mean, the radio station's in like a you know biological clean room, isn't it? I mean, absolutely. Your house looks like the looks like something out of The Andromeda Strain. Absolutely. How did you pick up the flu?
+I mean, the radio station's in like a you know biological clean room, isn't it? I mean, you-
+
+[01:27:00] Art Bell:  
+Absolutely.
+
+[01:27:01] Sean David Morton:  
+Your house looks like the looks like something out of The Andromeda Strain, for God's sake.
+
+[01:27:04] Art Bell:  
+Absolutely.
+
+[01:27:05] Sean David Morton:  
+How did you pick up the flu?
 
 [01:27:07] Art Bell:  
-Unknown. And so, I guess I would ask you, what do you see coming on that front? We've got this horrid flu making the rounds. Talked to a doctor earlier tonight. Hospital beds are all full. It's getting worse and worse and worse. You look at CNN. The flu report warnings are everywhere now. It's descending on us. It seems to be getting just worse and worse and worse.
+Unknown. Unknown. And so, I guess I would ask you, what do you see coming on that front? We've got this horrid flu making the rounds. Talked to a doctor earlier tonight. Hospital beds are all full. It's getting worse and worse and worse. You look at CNN. The flu report warnings are everywhere now. It's descending on us. It seems to be getting just worse and worse and worse.
 
 [01:27:28] Sean David Morton:  
 Well, that was a. I hate to sound like a busted record, but that was something that we talked about on the show on December 28th. Also, I said, you know, watch for this flu epidemic. That things carried through the air. The you know the establishment explanation for this is that it's an Australian flu. There's no immunity for it apparently because as it was explained to me by the doctor when I went to go see him, and of course all they do is poke you and say, "Well, I don't know what's wrong with it here. Take some of these."
@@ -868,7 +898,19 @@ Yeah. That's well. So am I. I'm just getting over not the flu. I was lucky. I ju
 Ah.
 
 [01:41:02] Caller 2 (Frank):  
-But I'm going to throw something by you with your success, Sean David, and predictions. I've ran this through my mind over the period of years now, and if you look at Revelation, and it looks like we're really going into the area of time just prior to Revelations, when you're looking at the floods, you know the incident of major earthquakes, droughts, the crazy weather. It's been 48, 50 degrees here the last three weeks in midwinter. Isn't it not the weight of an object, let's say a an object, plus the distribution of the weight of the object, and we're talking about the Earth now, plus the speed of the object that keeps it in orbit. Yes. You know, if the weight decreases, would not the orbit decay, throwing the object, the sphere into space, or draw it into the sun, or cause it to begin to wobble and destroy itself.
+But I'm going to throw something by you with your success, Sean David, and predictions. I've ran this through my mind over the period of years now, and if you look at Revelation, and it looks like we're really going into the area of time just prior to Revelations, when you're looking at the floods, you know the incident of major earthquakes, droughts, the crazy weather. It's been 48, 50 degrees here the last three weeks in midwinter. Isn't it not the weight of an object, let's say a an object, plus the distribution of the weight of the object, and we're talking about the Earth now,
+
+[01:41:45] Sean David Morton:  
+Mm-hmm.
+
+[01:41:46] Caller 2 (Frank):  
+plus the speed of the object that keeps it in orbit?
+
+[01:41:50] Sean David Morton:  
+Yes.
+
+[01:41:51] Caller 2 (Frank):  
+You know, if the weight decreases, would not the orbit decay, throwing the object, the sphere into space, or draw it into the sun, or cause it to begin to wobble and destroy itself.
 
 [01:42:04] Sean David Morton:  
 Well, if the weight decreases, but you know, I, you know, the planet is always going to be two thirds water, one third land.
@@ -1017,7 +1059,13 @@ Okay, the biggest thing going on right now is that you're, as I said, you're goi
 Oh, it bottomed at about 280. It's hovering around 300, I believe.
 
 [01:53:35] Sean David Morton:  
-Yeah, it's going to be you know, and that's just because the stock market is so strong. The reason you want to get pre-1933 gold coins is because they're grandfathered and are not covered by the Federal Gold Confiscation Act. That's right. So if you get the $20 gold pieces, or if you get the silver gold pieces, right now they are so dead low as far as the price goes. It's going to be one of the best investments of the year, unless you know how to pick technology stocks, because there's going to be a lot of medical stocks that are going to be skyrocketing. Entertainment stocks are going to be going through the roof. This is going to be one of the best years ever for Hollywood. It's already a good year, but that's very short-term stuff. And in the long term, you know where you're living at in Indiana, it's always good to have a hard currency on hand, and you know a lot about how to grow food and how to build buildings, and you know learn how to do practical stuff with your hands.
+Yeah, it's going to be you know, and that's just because the stock market is so strong. The reason you want to get pre-1933 gold coins is because they're grandfathered and are not covered by the Federal Gold Confiscation Act.
+
+[01:53:48] Art Bell:  
+That's right.
+
+[01:53:48] Sean David Morton:  
+So if you get the $20 gold pieces, or if you get the silver gold pieces, right now they are so dead low as far as the price goes. It's going to be one of the best investments of the year, unless you know how to pick technology stocks, because there's going to be a lot of medical stocks that are going to be skyrocketing. Entertainment stocks are going to be going through the roof. This is going to be one of the best years ever for Hollywood. It's already a good year, but that's very short-term stuff. And in the long term, you know where you're living at in Indiana, it's always good to have a hard currency on hand, and you know a lot about how to grow food and how to build buildings, and you know learn how to do practical stuff with your hands.
 
 [01:54:28] Art Bell:  
 Look, the golden rule is buy low, sell high, whether it's the market or gold.

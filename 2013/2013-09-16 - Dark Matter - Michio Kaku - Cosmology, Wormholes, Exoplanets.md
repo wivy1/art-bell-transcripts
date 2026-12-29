@@ -287,7 +287,13 @@ I hope it doesn't happen that way. But you know, if they do what the Russians di
 All right. What about the fish? What about the sea life? What about the ocean? You're an environmentalist as well as everything else. So how bad is it?
 
 [00:56:06] Michio Kaku:  
-Well, that's what we're fearful of. You know, cesium, strontium, and iodine occur in water soluble form, and they will eventually wind up in into the food chain. In fact, even in Tokyo, some housewives bring Geiger counters when they go shopping. There are hotspots outside the evacuation zone of Fukushima. You know, because it rains and the radiation was distributed unevenly, there are hotspots. And as you get closer to Fukushima, there are dead zones. You know, areas that, just like at Chernobyl, will be off limits for centuries to come. And it does mean that we have to inspect the fish because strontium, iodine, cesium will accumulate in muscle tissue and different kinds of organs of the fish. So it is something that has to be monitored. So far, so good. So far, there has been no major dumping of radioactive waste. But hey, it could happen. It's seeping slowly, but so far we have not yet seen a catastrophic breach of the water.
+Well, that's what we're fearful of. You know, cesium, strontium, and iodine occur in water soluble form, and they will eventually wind up in into the food chain. In fact, even in Tokyo, some housewives bring Geiger counters when they go shopping. There are hotspots,
+
+[00:56:24] Art Bell:  
+Boy.
+
+[00:56:25] Michio Kaku:  
+hotspots outside the evacuation zone of Fukushima. You know, because it rains and the radiation was distributed unevenly, there are hotspots. And as you get closer to Fukushima, there are dead zones. You know, areas that, just like at Chernobyl, will be off limits for centuries to come. And it does mean that we have to inspect the fish because strontium, iodine, cesium will accumulate in muscle tissue and different kinds of organs of the fish. So it is something that has to be monitored. So far, so good. So far, there has been no major dumping of radioactive waste. But hey, it could happen. It's seeping slowly, but so far we have not yet seen a catastrophic breach of the water.
 
 [00:57:09] Art Bell:  
 Okay, professor, if you were a one-man committee in charge of deciding what the world needs to do with nuclear power and nuclear power plants, and where we go as a world from here for energy, what would your advice to the world be with respect to nuclear power?
@@ -1085,7 +1091,7 @@ But think of the horrid possibilities for that.
 Well, that's why we have to make sure that you control your memories; that you don't let someone else gain control over them. This could have problems if you can inject false memories into a witness in a murder trial, the witness does not know what really happened because a false memory has been injected into their mind. So we would have to make sure that people have control over the memories that are injected into them. Once
 
 [02:10:00] Art Bell:  
-Professor, every every advance you make, and every time we talk, there's many more advances. They have such a, I don't know, such a scary side to them. Injecting memories into people or thoughts into people. I mean, at some point, governments. Do I have to say any more? Governments.
+Professor, every, every advance, every advance you make, and, and every time we talk, there's many more advances. They have such a, I don't know, such a scary side to them. Injecting memories into people or thoughts into people. I mean, at some point, governments. Do I have to say any more? Governments.
 
 [02:10:23] Michio Kaku:  
 Well, governments will do what it takes to govern, and if they think that's what it takes to govern, they'll try it. And that's why in a democracy, you know, people have to make sure that there are reins and checks and balances and controls on these things.

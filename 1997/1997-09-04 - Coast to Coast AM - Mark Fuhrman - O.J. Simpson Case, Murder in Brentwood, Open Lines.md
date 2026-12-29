@@ -122,7 +122,13 @@ Kids that maybe weren't great students or didn't have a great home life, or they
 So the whole nature of gangs changed, and cocaine did that.
 
 [00:12:37] Mark Fuhrman:  
-Yeah, and at the same time, the federal government put a lot of pressure on organized crime, which did have control of a lot of the narcotics trafficking in the country, and how their own enforcement of narcotics would be enforced, if you can understand what I mean-a actual a police force on criminality. Sure. So we had a lot of things going on at the same time that that really didn't help out middle class America a whole lot.
+Yeah, and at the same time, the federal government put a lot of pressure on organized crime, which did have control of a lot of the narcotics trafficking in the country, and how their own enforcement of narcotics would be enforced, if you can understand what I mean-a actual a police force on criminality.
+
+[00:12:58] Art Bell:  
+Sure.
+
+[00:12:59] Mark Fuhrman:  
+So we had a lot of things going on at the same time that that really didn't help out middle class America a whole lot.
 
 [00:13:10] Art Bell:  
 And then I guess became, as you said, a battle for territory and what they did control they were selling in, and what they wanted control they fought for.
@@ -218,7 +224,19 @@ We ignored it. I can remember in the '70s, we used to go down every day. We're w
 Heroin is a misdemeanor.
 
 [00:19:45] Mark Fuhrman:  
-Possession, internal possession, in other words, usage where you're under the influence is a misdemeanor in Los Angeles. Wow. So, you know that is the open door to narcotics enforcement is getting a user and having something to hold over his head.
+Possession, internal possession, in other words, usage where you're under the influence
+
+[00:19:49] Art Bell:  
+Oh.
+
+[00:19:50] Mark Fuhrman:  
+is a misdemeanor in Los Angeles.
+
+[00:19:52] Art Bell:  
+Wow.
+
+[00:19:52] Mark Fuhrman:  
+So, you know, that is, that is the open door to narcotics enforcement is getting a user and having something to hold over his head.
 
 [00:20:06] Art Bell:  
 I take it you would prefer the laws, for example, in my state. I'm in Nevada. Possession of marijuana is a felony.
@@ -1631,7 +1649,13 @@ I actually had I was laying on my back in bed, and you said, "Come up with your 
 I remember that.
 
 [02:58:32] Caller 8:  
-Yeah. So. God, I remember that, innit? We did go over that, and you know, this particular year, that was my prominent thought was this. You know, I didn't want to predict death. I just said four people being in an accident. Four, I said no less than four people, because I was thinking it could be somewhere like at a concert and the stage collapse or whatever. And then you pressed it, saying four celebrities all at once, and I said, well, it'll be two celebrities and their wives or whatever.
+Yeah. So.
+
+[02:58:34] Art Bell:  
+God, I remember that, innit?
+
+[02:58:35] Caller 8:  
+We did go over that, and you know, this particular year, that was my prominent thought was this. You know, I didn't want to predict death. I just said four people being in an accident. Four, I said no less than four people, because I was thinking it could be somewhere like at a concert and the stage collapse or whatever. And then you pressed it, saying four celebrities all at once, and I said, well, it'll be two celebrities and their wives or whatever.
 
 [02:58:57] Art Bell:  
 All right. Well, I will. I promise at the appropriate time give you credit. We'll pull those out. We do predictions between Christmas and New Year's. Every year. As a ritual, I've done that for too many years now, and so we'll pull that out and give you a ding, ding, ding, ding when the time comes. East of the Rockies, you're on the air. Hello.

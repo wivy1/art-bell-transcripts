@@ -828,10 +828,34 @@ Second one: they can come forward and say these are incredible allegations, whic
 And that's what they're doing.
 
 [01:32:25] Stephen Bassett:  
-And they're ignoring him. Now the reason they're ignoring him is because they know that the media posture will not cover it. Why? Because if the moment the government responds to Corso, that is a legitimate story. Of course, that is a coverable story. Of course. And the moment they do it, the media will be all over it. And so they're playing the same game they've done many times before.
+And they're ignoring him. Now the reason they're ignoring him is because they know that the media posture will not cover it. Why? Because if the moment the government responds to Corso, that is a legitimate story.
+
+[01:32:37] Art Bell:  
+Of course.
+
+[01:32:37] Stephen Bassett:  
+That is a coverable story.
+
+[01:32:39] Art Bell:  
+Of course.
+
+[01:32:39] Stephen Bassett:  
+And the moment they do it, the media will be all over it. And so they're playing the same game they've done many times before.
 
 [01:32:46] Art Bell:  
-Plus, of course, plus of course, Steve, the government's history of response to UFO allegation is very poor indeed. Witness the sure, you know, witness the Roswell response. Pathetic,
+Plus, of course-
+
+[01:32:46] Stephen Bassett:  
+And they're getting away with it for now.
+
+[01:32:47] Art Bell:  
+Plus of course, Steve, the government's history of response to UFO allegation is very poor indeed. Witness the-
+
+[01:32:54] Stephen Bassett:  
+Sure.
+
+[01:32:55] Art Bell:  
+You know, witness the Roswell response. Pathetic,
 
 [01:33:01] Stephen Bassett:  
 But it's getting better. It is changing, and this Barwood is an example. But I can give you many others. The government is playing a very careful game. It is playing a dangerous game, and it's running out of room and time. It's thinking that somehow this is the same old scheme from years ago, that this thing will just fade away. Well, the internet wasn't there years ago, and the level of awareness wasn't there, and the documentaries on TLC were not there, and the extra hundreds of thousands of people that have really gotten relatively directly involved are were not there. That's no longer the case. This is not going away. So we're sitting there waiting for the other shoe to drop, and the media is sitting there, not doing anything yet. Well, let me give you your first soundbite of tonight.
@@ -1496,7 +1520,13 @@ That's fine. I think the Area 51 we've wrapped up. Let me add one thing. If anyb
 All right, good enough. All right, here we go. Line one. Good morning. You're on the air with Steve Bassett.
 
 [02:42:38] Caller 1:  
-Good morning, Art. Good morning. Since it's apparent that we have to broaden our interpretation of national security with grave geophysical and atmospheric and environmental threats announcing their imminence, any persons or entities that prevent the public from taking advantage of all of the apparently very capable assistance is at hand to mitigate dangers is itself a threat to national security. And therefore, I want to commend your timely courage and also yours as well, Art, for continuing to bring such guests on your program. Because since individuals with a different priority and loyalty have insinuated themselves into the government. We are all being put in jeopardy. My question: Would you consider it to be an advantage to have some further, very, very apparent manifestations of this higher order that's here to help us to be of any benefit in perhaps persuading leaders in this government and perhaps around the world?
+Good morning, Art.
+
+[02:42:40] Art Bell:  
+Good morning.
+
+[02:42:40] Caller 1:  
+Since it's apparent that we have to broaden our interpretation of national security with grave geophysical and atmospheric and environmental threats announcing their imminence, any persons or entities that prevent the public from taking advantage of all of the apparently very capable assistance is at hand to mitigate dangers is itself a threat to national security. And therefore, I want to commend your timely courage and also yours as well, Art, for continuing to bring such guests on your program. Because since individuals with a different priority and loyalty have insinuated themselves into the government. We are all being put in jeopardy. My question: Would you consider it to be an advantage to have some further, very, very apparent manifestations of this higher order that's here to help us to be of any benefit in perhaps persuading leaders in this government and perhaps around the world?
 
 [02:43:57] Art Bell:  
 You're not suggesting you can provide that, are you?

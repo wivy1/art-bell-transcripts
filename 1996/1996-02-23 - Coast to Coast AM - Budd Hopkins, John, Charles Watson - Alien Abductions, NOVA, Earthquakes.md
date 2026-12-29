@@ -1275,7 +1275,7 @@ I had one two weeks ago call me on that, one in the San Francisco Bay Area.
 Are you talking to everybody in San Francisco right now?
 
 [01:55:09] Charles Watson:  
-That's all right. They know. They know who I am. had to not stop. I had to say to one newspaper down in Southern California, "I'm sorry, but you know this isn't going to work. I cannot portray that information to to the public in that way." And we just we just severed our It's. I think that I have an excellent product, and I. I think that what I do is toned down enough, or even a six-footer. I mean, I give talks at local schools here in Reno about earthquakes. I'm on the state seismic safety commission, so I'm. I've got. I've bent it down on how to tell people about this, and yeah,
+That's all right. They know. They know who I am. But the thing is, is that, and then, in fact, I even had to- not sto- I had to say to one newspaper down in Southern California, "I'm sorry, but you know this isn't going to work. I cannot portray that information to to the public in that way." And we just we just severed our It's. I think that I have an excellent product, and I. I think that what I do is toned down enough, or even a six-footer. I mean, I give talks at local schools here in Reno about earthquakes. I'm on the state seismic safety commission, so I'm. I've got. I've bent it down on how to tell people about this, and yeah,
 
 [01:55:51] Art Bell:  
 That's what I'm enjoying about you right now.

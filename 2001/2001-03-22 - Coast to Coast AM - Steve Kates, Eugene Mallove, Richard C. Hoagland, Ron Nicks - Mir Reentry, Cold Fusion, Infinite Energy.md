@@ -644,10 +644,16 @@ No, no, no, no. Listen. We have to.
 This is where Gene and I part company.
 
 [01:18:53] Eugene Mallove:  
-Now, just a second here. We have cold fusion has climbed up a cliff. I defy any group. It's a heroic effort. I think it's been thrown off a cliff. Thrown off a cliff and climbed up a cliff. But listen, okay. It's not as though all the cold fusion researchers have been killed off. Far from it. In fact, it's impossible to kill cold fusion. We have now proved conclusively the effect in increasingly robust ways. Now, if we had, if it had been a highly reproducible phenomenon initially, like high temperature superconductivity was, this war would have been over in the first week, or two weeks, or three, you know, a month or two. High school students would have been doing it without question and having it succeed every single time. But since it was more like the transistor in 1947, that did not happen. And so what happened was, while the establishment was attacking and while the evolved conspiracy was happening, yes, it wasn't a conspiracy, an evolved public conspiracy, you might say. While that was happening, cold fusion kept going, and now has proved it doesn't have devices. And in fact, we've just had a Supreme Court decision stating to the total disgrace of the legal process that they won't even hear a case stemming out of the U.S. Patent Office's rejection of the patent of Dr. Mitchell Swartz of Massachusetts, an MIT graduate, okay, who filed a patent in 1989. All right, on the loading of heavy hydrogen into palladium, and would you believe, even though the particular patent that he applied for has nothing to do with excess heat, it was formally stated this is just a method of helping to assess the loading of palladium by heavy hydrogen. Okay, they still rejected it because it had something to do with cold fusion. All right, disgraceful.
+Now, just a second here. We have cold fusion has climbed up a cliff. I defy any group. It's a heroic effort. I think it's been thrown off a cliff. Thrown off a cliff and climbed up a cliff. But listen, okay. It's not as though all the cold fusion researchers have been killed off. Far from it. In fact, it's impossible to kill cold fusion. We have now proved conclusively the effect in increasingly robust ways. Now, if we had, if it had been a highly reproducible phenomenon initially, like high temperature superconductivity was, this war would have been over in the first week, or two weeks, or three, you know, a month or two. High school students would have been doing it without question and having it succeed every single time. But since it was more like the transistor in 1947, that did not happen. And so what happened was, while the establishment was attacking and while the evolved conspiracy was happening, yes, it wasn't a conspiracy, an evolved public conspiracy, you might say. While that was happening, cold fusion kept going, and now has proved it doesn't have devices. And in fact, we've just had a Supreme Court decision stating to the total disgrace of the legal process that they won't even hear a case stemming out of the U.S. Patent Office's rejection of the patent of Dr. Mitchell Swartz of Massachusetts, an MIT graduate, okay, who filed a patent in 1989. All right, on the loading of heavy hydrogen into palladium, and would you believe, even though the particular patent that he applied for has nothing to do with excess heat, it was formally stated this is just a method of helping to assess the loading of palladium by heavy hydrogen. Okay, they still rejected it because it had something to do with cold fusion.
 
 [01:20:49] Art Bell:  
-Yes. All right, fine.
+All right.
+
+[01:20:49] Eugene Mallove:  
+Disgraceful.
+
+[01:20:50] Art Bell:  
+Yes. All right, fine. Disgraceful.
 
 [01:20:51] Eugene Mallove:  
 So how does a company, basically? How does a company? How does a company survive if it can't, A, make a working device that powers a car?
@@ -848,7 +854,13 @@ Let me make a prediction. I want to make one prediction here. First of all, I do
 Well, then maybe we ought to shift our discussion. Richard, you want to say something?
 
 [01:35:30] Richard C. Hoagland:  
-Yeah, I've been extraordinarily patient and quiet here, which is a characteristic. Let me say a couple things. Sure. You know, Gene's analogy with the history of flight is only good up to a point, because the history of flight was building on a well-developed science of aerodynamics, fluid dynamics, etc., that was literally 100 years old. It was a very mature science. It was a very immature technology, and immature engineering, but it was based on a very mature science.
+Yeah, I've been extraordinarily patient and quiet here, which is a characteristic. Let me say a couple things.
+
+[01:35:37] Art Bell:  
+Sure.
+
+[01:35:37] Richard C. Hoagland:  
+You know, Gene's analogy with the history of flight is only good up to a point, because the history of flight was building on a well-developed science of aerodynamics, fluid dynamics, etc., that was literally 100 years old. It was a very mature science. It was a very immature technology, and immature engineering, but it was based on a very mature science.
 
 [01:36:05] Eugene Mallove:  
 Richard, I would just differ a little on that. I don't think the science of aerodynamics was that mature when the Wright brothers flew. In fact, they built their own wind tunnel and had to make their own measures.
@@ -1013,7 +1025,13 @@ All right, all right. We'll do that, then.
 Then Buzz Aldrin.
 
 [01:43:04] Art Bell:  
-All right, their conversation. All right. Oh, really? All right, we'll do that when we get back. Arthur Clarke, Buzz Aldrin, and then we will get back to what machines do work. I'm intensely interested in that. And again, folks, I don't mean to be down on anybody. It's just I've been waiting and saying this for years, and still the machines do not come. I'm Art Bell, and this is Coast to Coast AM.
+All right.
+
+[01:43:04] Richard C. Hoagland:  
+And their conversation.
+
+[01:43:05] Art Bell:  
+All right. Oh, really? All right, we'll do that when we get back. Arthur Clarke, Buzz Aldrin, and then we will get back to what machines do work. I'm intensely interested in that. And again, folks, I don't mean to be down on anybody. It's just I've been waiting and saying this for years, and still the machines do not come. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:43:36] Ross Mitchell (recording):  
 The wildcard line is open at 1-775-727-1295, and to call out on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1172,7 +1190,13 @@ Greed is good because I'll tell you how greed is going to work. Government has n
 And as this program proceeds, I can read computer messages sent to me instantly from listeners, and I'm just going to give you Jack in Kentucky. Jack in Kentucky just said, with the rest of what you just said, Doctor. Sure. Aren't you got ripped off? They aren't giving you anything except buy the book, right? Buy the magazine.
 
 [01:59:05] Eugene Mallove:  
-Oh come on. Yeah, you know something. Let me respond to this guy in Kentucky. Sure. Okay. I don't make a big salary, my friend. My friend. I'm making a salary that is what I made in 1991, and I consider that large. Okay, okay, okay. For some years, while we were trying to get this magazine off, we are in 42 countries, but we only have several thousand readers. So you don't we do not make a profit on this magazine. It has required been required that benefactors and investors help it along.
+Oh come on. Yeah, you know something. Let me respond to this guy in Kentucky.
+
+[01:59:11] Art Bell:  
+Sure.
+
+[01:59:11] Eugene Mallove:  
+Okay. I don't make a big salary, my friend. My friend. I'm making a salary that is what I made in 1991, and I consider that large. Okay, okay, okay. For some years, while we were trying to get this magazine off, we are in 42 countries, but we only have several thousand readers. So you don't we do not make a profit on this magazine. It has required been required that benefactors and investors help it along.
 
 [01:59:39] Art Bell:  
 Well, no,
@@ -1484,7 +1508,13 @@ I do. I will urge him strongest terms to go on your program ASAP.
 Thank you.
 
 [02:20:13] Richard C. Hoagland:  
-Okay. When we come back after the break at the bottom of the hour, I want to get to the surprise. Oh yeah, we haven't because the surprise is directly connected to what Arthur has said in the last few weeks, to what Gene has now said, you know, in the last few minutes regarding these extraordinary photographs and what Clarke says is probably there. And there today, not only did Mir come down, but something else went up. And there is a very important announcement I have to make, and a surprise guest, Art, that I'm going to bring on, who's an old friend of Gene and mine, who you didn't know we had in store.
+Okay. When we come back after the break at the bottom of the hour, I want to get to the surprise.
+
+[02:20:19] Art Bell:  
+Oh yeah, we haven't got-
+
+[02:20:20] Richard C. Hoagland:  
+Because the surprise is directly connected to what Arthur has said in the last few weeks, to what Gene has now said, you know, in the last few minutes regarding these extraordinary photographs and what Clarke says is probably there. And there today, not only did Mir come down, but something else went up. And there is a very important announcement I have to make, and a surprise guest, Art, that I'm going to bring on, who's an old friend of Gene and mine, who you didn't know we had in store.
 
 [02:20:51] Art Bell:  
 I had no idea. You're kidding.
@@ -1544,7 +1574,13 @@ Well, today we reached a new height on that climb. About a year ago, I was appro
 What TV?
 
 [02:25:48] Richard C. Hoagland:  
-PAX TV, which is owned partially by the NBC television network. Oh. And it is going to be part of a series called Encounters with the Unexplained, which is hosted by Jerry Orbach. It will deal solely with the question of is there something remarkable and artificial on the planet Mars, and the title of the show is What Is Really on Mars. Now, this subject has been dealt with as a snippet, as a soundbite, in various other shows, but it's never had a solid hour devoted to something.
+PAX TV, which is owned partially by the NBC television network.
+
+[02:25:52] Art Bell:  
+Oh.
+
+[02:25:53] Richard C. Hoagland:  
+And it is going to be part of a series called Encounters with the Unexplained, which is hosted by Jerry Orbach. It will deal solely with the question of is there something remarkable and artificial on the planet Mars, and the title of the show is What Is Really on Mars. Now, this subject has been dealt with as a snippet, as a soundbite, in various other shows, but it's never had a solid hour devoted to something.
 
 [02:26:22] Art Bell:  
 That's right. No, that's right.
@@ -1802,13 +1838,34 @@ On Friday night and Sunday night. And normally they run these things a week apar
 Good.
 
 [02:41:25] Eugene Mallove:  
-Maybe they'll even broadcast the cold fusion documentary eventually. Again? Maybe they'll even broadcast our cold fusion documentary.
+Maybe they'll even broadcast the cold fusion documentary eventually.
+
+[02:41:29] Richard C. Hoagland:  
+Say again?
+
+[02:41:30] Eugene Mallove:  
+Maybe they'll even broadcast our cold fusion documentary.
+
+[02:41:32] Richard C. Hoagland:  
+No, Gene. The thought had crossed my mind.
 
 [02:41:36] Art Bell:  
-No, Gene. The thought had crossed my mind. All right, gentlemen, listen. I want to thank both of you for being here tonight. You're welcome. Listen, take a moment before you go to sleep. Go to CNN. Check out Mir reentering, coming over Fiji. They have some absolutely spectacular...
+All right, gentlemen, listen. I want to thank both of you for being here tonight.
+
+[02:41:40] Eugene Mallove:  
+You're welcome.
+
+[02:41:41] Art Bell:  
+Listen, take a moment before you go to sleep. Go to CNN. Check out Mir reentering, coming over Fiji. They have some absolutely spectacular...
 
 [02:41:51] Richard C. Hoagland:  
-I've been watching it with the TV on in the background. Pretty awesome stuff, huh? Awesome. And very, very sad. This is not a good day. This is a bad day for space because that should not have come home that way.
+I've been watching it with the TV on in the background.
+
+[02:41:53] Art Bell:  
+Pretty awesome stuff, huh?
+
+[02:41:55] Richard C. Hoagland:  
+Awesome. And very, very sad. This is not a good day. This is a bad day for space because that should not have come home that way.
 
 [02:42:03] Art Bell:  
 All right, Richard. As always, thank you, my friend. Doctor Mallove, thank you.

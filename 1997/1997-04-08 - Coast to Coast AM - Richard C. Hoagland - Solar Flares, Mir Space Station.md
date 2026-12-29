@@ -932,13 +932,31 @@ I'm going to investigate what we can do because the only thing this country resp
 So you would do it to get the? In other words.
 
 [00:36:05] Richard C. Hoagland:  
-No, I would do it because I don't like to be called nonsensical. I'm not nonsensical, and the scientists that are working with us, who four of whom, no, eight of whom, stood up in front of the world press at the National Press Club one year ago, last month, including Sarah McClendon. All right, who I guess you had on your show.
+No, I would do it because I don't like to be called nonsensical. I'm not nonsensical, and the scientists that are working with us, who four of whom, no, eight of whom, stood up in front of the world press at the National Press Club one year ago, last month, including Sarah McClendon. All right,
+
+[00:36:21] Art Bell:  
+Oh.
+
+[00:36:21] Richard C. Hoagland:  
+Who I guess you had on your show.
 
 [00:36:22] Art Bell:  
-I did have her on. She was wonderful,
+I did have her on. She was wonderful.
 
 [00:36:24] Richard C. Hoagland:  
-Wasn't she? Isn't she incredible? I saw her at today's press conference, and she is eighty-eighty-five, I believe, and going strong. Anyway, she thought we were treated shabbily, and unless someone makes an issue of it, and I think to bring us in as the hind leg of the dog, when from day one I was saying, be careful, this comet is not what everyone is claiming is something more interesting. Tom Van Flandern and I did your show to provide another serious model for unusual aspects.
+Wasn't she?
+
+[00:36:25] Art Bell:  
+Yeah.
+
+[00:36:25] Richard C. Hoagland:  
+Isn't she incredible?
+
+[00:36:26] Art Bell:  
+Absolutely wonderful.
+
+[00:36:26] Richard C. Hoagland:  
+I saw her at today's press conference, and she is eighty-eighty-five, I believe, and going strong. Anyway, she thought we were treated shabbily, and unless someone makes an issue of it, and I think to bring us in as the hind leg of the dog, when from day one I was saying, be careful, this comet is not what everyone is claiming is something more interesting. Tom Van Flandern and I did your show to provide another serious model for unusual aspects.
 
 [00:36:54] Art Bell:  
 Absolutely, we did all kinds of shows, and so where-

@@ -1019,10 +1019,16 @@ And if we took a day off from work, or if a boss that was oppressive got a littl
 I tell you that I believe 90% plus of the people in this country are in that position, Steve.
 
 [01:33:37] Steve Shenk:  
-That's right. And do you realize that this Y2K thing is an opportunity for those families to stop and say, "Wait a minute!" Because of their concern for something that could possibly happen, if they were being told, "Look, guys, if this thing goes down, and we don't know that it does, if this goes down, try and get yourself prepared so that you have a little something to eat, you have a little bit of cash if you need it, you've got some place to stay, and you don't have a lot of heavy bondage to the extent that you can, because we can't take care of all of you if it does go down." If it doesn't go down, what'll you have? You'll have a little bit of cash if you ever need it. You don't have to get a loan to buy a new tire for your silly truck, you know. And if you are in-
+That's right. And do you realize that this Y2K thing is an opportunity for those families to stop and say, "Wait a minute!" Because of their concern for something that could possibly happen, if they were being told, "Look, guys, if this thing goes down, and we don't know that it does, if this goes down, try and get yourself prepared so that you have a little something to eat, you have a little bit of cash if you need it, you've got some place to stay, and you don't have a lot of heavy bondage to the extent that you can, because we can't take care of all of you if it does go down." If it doesn't go down, what'll you have? You'll have a little bit of cash if you ever need it. You don't have to get a loan to buy a new tire for your silly truck, you know. And if you are in a situ-
 
 [01:34:28] Art Bell:  
-If it really got bad, Steve, let's really take worst case for a second.
+If it really got bad, Steve, let's really
+
+[01:34:30] Steve Shenk:  
+Yeah.
+
+[01:34:30] Art Bell:  
+take worst case for a second.
 
 [01:34:31] Steve Shenk:  
 Okay.

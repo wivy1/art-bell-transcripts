@@ -44,7 +44,13 @@ It's extraordinary. I have dozens of these amazing formations that Peter Sorense
 Linda, I'd like to congratulate you for being on this story just about a year before the main mainstream press.
 
 [00:10:23] Linda Moulton Howe:  
-Well, in fact, I've been reporting about it for two years, and it's at last. It seems like that political bodies are beginning to respond and fund changes. And in fact, my lead today, tonight is from the proceedings of the National Academy of Sciences to popular newspapers such as USA Today. There are increasing headlines about the alarming disappearance of amphibians around the world. Yes. In the United States alone, it is now estimated that one third of the toad, frog, and salamander population is gone.
+Well, in fact, I've been reporting about it for two years, and it's at last. It seems like that political bodies are beginning to respond and fund changes. And in fact, my lead today, tonight is from the proceedings of the National Academy of Sciences to popular newspapers such as USA Today. There are increasing headlines about the alarming disappearance of amphibians around the world.
+
+[00:10:53] Art Bell:  
+Yes.
+
+[00:10:54] Linda Moulton Howe:  
+In the United States alone, it is now estimated that one third of the toad, frog, and salamander population is gone.
 
 [00:11:02] Art Bell:  
 Wow.

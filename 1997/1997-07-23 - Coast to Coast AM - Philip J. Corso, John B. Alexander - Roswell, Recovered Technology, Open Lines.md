@@ -824,13 +824,13 @@ Yeah, the atoms were lined up in it. I wrote them a letter, and I also wrote Wal
 Correction, by the way. That's Lincoln Lab.
 
 [01:05:05] Philip J. Corso:  
-Oh, that's Lincoln. You're right, John. I'm glad you caught that. That was Lincoln Lab. Livermore's on California. So they did that, and they remind me that we made them send all copies back to us. Keep nothing in their file, and we funded after all, so they did that. Then I had now this is an interesting story. Art, I had a piece of look like
+Oh, that's Lincoln. You're right, John. I'm glad you caught that. That was Lincoln Lab. Livermore's on California. So they did that, and they remind me that we made them send all copies back to us. Keep nothing in their file, and we funded after all, so they did that. Then I had- Now this is an interesting story, Art. I had a piece of str- looked like string.
 
 [01:05:28] Art Bell:  
 String.
 
-[01:05:28] Philip J. Corso:  
-String. The atoms were aligned in it. It was so tough you couldn't burn it and you couldn't even cut it.
+[01:05:29] Philip J. Corso:  
+The atoms were aligned in it. It was so tough you couldn't burn it and you couldn't even cut it.
 
 [01:05:34] Art Bell:  
 Was it metallic or was it light string or thread? Like thread,

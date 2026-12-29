@@ -217,7 +217,13 @@ Well, I know, I know, I know that the real one. Yeah, the reviews have not actua
 But see, the reviewers, who cares? It's kicking butt. It's going to do $100 million over the weekend. Reviewers have always done that. They say one thing, and the American public says something else with their dollars.
 
 [00:18:53] Caller 3 (Bruce):  
-Oh, I know. It's only live theater reviews that people seem to pay any attention to. When it comes to movies, people just go and see, you know, whatever, and they don't care what the reviews are. But the end of the world. Yes. Now, are we talking literally about like the complete and total extinction of all life, or we?
+Oh, I know. It's only live theater reviews that people seem to pay any attention to. When it comes to movies, people just go and see, you know, whatever, and they don't care what the reviews are. But the end of the world.
+
+[00:19:05] Art Bell:  
+Yes.
+
+[00:19:06] Caller 3 (Bruce):  
+Now, are we talking literally about like the complete and total extinction of all life, or we?
 
 [00:19:11] Art Bell:  
 Well, you may take it any way you want. If all human beings are gone, then the world is over for us. So, if you want to take it from that point of view, be my guest.
@@ -1003,7 +1009,13 @@ So it was a really interesting output.
 Do me a favor. If that occurs again, get hold of me right away. I'd like to be able to cross check it. I can go out and check my own gauges and see what the output of my panels is doing. I'd love to see that.
 
 [00:52:26] Caller 12 (Jeff):  
-Yeah, it was real interesting. So anyway, end of the world. Yeah. This came to me a few weeks ago, or a few a month ago, or so. You had some guests on; they were talking politics, and they're talking about how George Bush is probably going to-
+Yeah, it was real interesting. So anyway, end of the world.
+
+[00:52:30] Art Bell:  
+Yes.
+
+[00:52:31] Caller 12 (Jeff):  
+This came to me a few weeks ago, or a few a month ago, or so. You had some guests on; they were talking politics, and they're talking about how George Bush is probably going to-
 
 [00:52:41] Art Bell:  
 Politics may end the world, sir. Anyway, go ahead.
@@ -1786,10 +1798,10 @@ I'm not beyond considering that. Oh, sure. I mean, when look, when a hurricane h
 Hello.
 
 [01:32:20] Art Bell:  
-Hello. Hello.
+Hello.
 
-[01:32:22] Caller 25 (Mark):  
-Yeah. Okay. I wasn't sure if I was on there yet.
+[01:32:21] Caller 25 (Mark):  
+Hello. Yeah. Okay. I wasn't sure if I was on there yet.
 
 [01:32:24] Art Bell:  
 That's you.
@@ -2257,16 +2269,10 @@ Yeah, all waving people into dying and everything like that. That's right.
 All orchestrated from above, or well, maybe below.
 
 [01:51:49] Caller 30 (Keith):  
-Yeah. All right. Good to talk to you.
+Yeah. All right. Good to talk to you, Art.
 
 [01:51:51] Art Bell:  
-All right. Take care, sir.
-
-[01:51:53] Caller 30 (Keith):  
-Yeah.
-
-[01:51:54] Art Bell:  
-West of the Rockies, you're on the air. Cheerio.
+All right. Take care, sir. Yeah. West of the Rockies, you're on the air. Cheerio.
 
 [01:51:57] Caller 31 (J.C. Webster III):  
 Yes. It's about time that you open the mind to the Lord.

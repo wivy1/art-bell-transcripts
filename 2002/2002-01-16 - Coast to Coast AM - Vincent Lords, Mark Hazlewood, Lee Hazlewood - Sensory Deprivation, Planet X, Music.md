@@ -1838,10 +1838,22 @@ Like I said, I agree. He thought he
 Yes, but you're saying it's kind of a cop out in a way. You're saying yeah, sure, you can avoid it individually because you can conclude it's real and get to a safe place. He was saying the planetary mechanics would actually change and it would never happen. So that's a point of fairly significant disagreement.
 
 [02:03:32] Mark Hazlewood:  
-Right. That is true. But it all boils down to the individual. I mean, if you change your consciousness and perhaps don't even prepare, there's a greater chance you'll get lucky, and while the majority perish around you, you are still there. You, in some way or fashion, led yourself to.
+Right. That is true. But it all boils down to the individual. I mean, if you change your consciousness and perhaps don't even prepare, there's a greater chance you'll get lucky, and while the majority perish around you, you are still there. You, in some way or fashion,
+
+[02:03:53] Art Bell:  
+Okay.
+
+[02:03:53] Mark Hazlewood:  
+Led yourself to-
 
 [02:03:54] Art Bell:  
-All right, well, okay. I see you meet that far. Wildcard line, you're on the air with Mark Hazlewood. Hello.
+All right, well, I-
+
+[02:03:55] Mark Hazlewood:  
+To that luck.
+
+[02:03:56] Art Bell:  
+Yeah, okay. All right. I see you meet that far. Wildcard line, you're on the air with Mark Hazlewood. Hello.
 
 [02:04:02] Caller 7 (Kat):  
 Good evening, gentlemen. Or good morning, as it may be.
@@ -2126,10 +2138,10 @@ Well, actually, the first time I came across the dome idea was way back when I w
 Well, that's the originator, I suppose. So you just feel it's at least one personal defensive type thing that you can do is to live in a dome home in the right place.
 
 [02:31:07] Mark Hazlewood:  
-Absolutely. In fact, I was just on vacation in Arizona, and I walked to a girl up to a girl in Walmart. I was looking for another suitcase, and she was. I found out she was from Orlando. I'm in, you know, visiting Arizona, and I meet this girl from Atlanta. Her and her husband came to you know the upper parts of the winter wonderland of Arizona, and they said they were building a dome home for the up and coming Earth changes, and we were talking about the hydroponic farm they were putting in just underneath the dome home. And I just thought, geez, what a coincidence!
+Absolutely. In fact, I was just on vacation in Arizona, and I walked to a girl up to a girl in Walmart. I was looking for another suitcase, and she was. I found out she was from Orlando. I'm in, you know, visiting Arizona, and I meet this girl from Atlanta. Her and her husband came to you know the upper parts of the winter wonderland of Arizona, and they said they were building a dome home for the up and coming Earth changes, and we were talking about the hydroponic farm they were putting in just underneath the dome home. And I just thought, geez, what a coincidence! This can't be a coincidence.
 
 [02:31:43] Art Bell:  
-There are no, there are people doing this. I am aware of it as well.
+There are- No, there are, there are people doing this. I am aware of it as well.
 
 [02:31:48] Mark Hazlewood:  
 But from my hometown, she came from my hometown Orlando to that specific spot where I was vacationing with her husband, specifically to get away from Earth changes. They knew nothing of Planet X.

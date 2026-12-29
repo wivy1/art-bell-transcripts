@@ -216,7 +216,13 @@ Huh.
 You know, are you suggesting to me that you both your parents were in on your abduction? It sounds
 
 [00:18:00] Caller 2 (Don):  
-Maybe against their will, you know. Well, I don't think Mother was aware. I think she may have been like just turned off or whatever.
+Maybe against their will, you know.
+
+[00:18:02] Art Bell:  
+Well, it-
+
+[00:18:03] Caller 2 (Don):  
+I don't think Mother was aware. I think she may have been like just turned off or whatever.
 
 [00:18:12] Art Bell:  
 Okay. It sounds a little the other way to me, but okay.

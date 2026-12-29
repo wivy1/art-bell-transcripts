@@ -1264,10 +1264,16 @@ Yes.
 And they passed you know these decrees saying that reincarnation is heresy.
 
 [01:47:14] Art Bell:  
-Oh, I've seen speakers of the House do that in the House. Yeah, well, and
+Oh, I've seen speakers of the House do that in the House.
 
-[01:47:18] Walter Semkiw:  
-Listen to this. This is the kicker. The Pope at the time, his name was Pope Vigilius.
+[01:47:17] Walter Semkiw:  
+Yeah.
+
+[01:47:17] Art Bell:  
+They just-
+
+[01:47:17] Walter Semkiw:  
+Well, and listen to this. This is the kicker. The Pope at the time, his name was Pope Vigilius.
 
 [01:47:24] Art Bell:  
 Yes.

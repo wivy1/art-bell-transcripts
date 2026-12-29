@@ -676,7 +676,7 @@ Good morning, welcome.
 [01:03:47] Art Bell:  
 My guest is Lindsey Williams. See, I couldn't resist that music. And he's talking about new diseases. He wrote a book called "You Can Live!" He has a videotape. We will find out about that.
 
-Also, right on target. This here is- we're going back now to Lindsey Williams. "Aren't your guest warned of problems with vaccinations and went so far as to warn mothers to avoid having their children vaccinated? However, here and in many other areas, a child can't even be registered for school without presenting a doctor's certificate proving the child has had certain vaccinations. Could you ask your guest to respond to this?” It's Ron in Birmingham, Alabama. It- Lindsey.
+Also, right on target. This here is- we're going back now to Lindsey Williams. "Aren't your guest warned of problems with vaccinations and went so far as to warn mothers to avoid having their children vaccinated? However, here and in many other areas, a child can't even be registered for school without presenting a doctor's certificate proving the child has had certain vaccinations. Could you ask your guest to respond to this?” It's Ron in Birmingham, Alabama. Respond to it, Lindsey.
 
 [01:04:31] Lindsey Williams:  
 Yes, Ron. I understand that there's not a state in America that it is mandatory by law to have vaccinations. Now, I may be wrong in some that have passed laws just recently, but from what I understood recently, they will harass you, they will intimidate you, but there is a form that you can sign whereby your child can go to school. And if there's an epidemic of some type in the school, they will in turn have your child stay out of school for a period of time. Or if your child comes down with something, they likewise will ask you to keep them at home.
@@ -1380,7 +1380,7 @@ And there'll be two things given to them with the videotape. Number one, a copy 
 That's right.
 
 [01:48:20] Lindsey Williams:  
-And I want them to know that there is something out there that I don't mention products on the air. I don't work for any company. I do not sell any products. I'm a lecturer and author only. But if you want to know what the doctors say will work, there are books that you can. At least we give you an idea as to where you can find the information. So we'll give you that condensed pamphlet. We'll also give you a copy of my book, "You Can Live." $25 plus $4 for postage and handling, and this is a one-hour video. A doctor in Phoenix, Arizona, actually gives statistics on vaccinations. We talk about- We go into the to the lab, and you see the cultures grown. The doctors explain why all this has happened, and there are interviews with doctors around the country, as well as a portion of the tape I narrate is a portion of a lecture, but actual documentation from doctors themselves on TV AIDS, and also the soldiers that came back from the Middle East. We have a lengthy documentary on the anthrax shot, which was given to the soldiers, and all of this on the videotape. Now, if you'd like to order it by mail, and you do not use a credit card.
+And I want them to know that there is something out there that I don't mention products on the air. I don't work for any company. I do not sell any products. I'm a lecturer and author only. But if you want to know what the doctors say will work, there are books that you can. At least we give you an idea as to where you can find the information. So we'll give you that condensed pamphlet. We'll also give you a copy of my book, "You Can Live." The videotape is $25 plus $4 for postage and handling, and this is a one-hour video. A doctor in Phoenix, Arizona, actually gives statistics on vaccinations. We talk about- We go into the to the lab, and you see the cultures grown. The doctors explain why all this has happened, and there are interviews with doctors around the country, as well as a portion of the tape I narrate is a portion of a lecture, but actual documentation from doctors themselves on TV AIDS, and also the soldiers that came back from the Middle East. We have a lengthy documentary on the anthrax shot, which was given to the soldiers, and all of this on the videotape. Now, if you'd like to order it by mail, and you do not use a credit card.
 
 [01:49:31] Art Bell:  
 Right.
@@ -1474,7 +1474,7 @@ Hi, Mr. Williams. I was wondering, do you remember what happened to the Indians 
 Yes.
 
 [01:56:48] Caller 13:  
-When they came in contact with the white men, they used herbs or processed foods. I was wondering, would wipe them out, and do you think antibiotics would help them?
+When they came in contact with the white men, they didn't use herbs or processed foods. I was wondering what wiped them out, and do you think antibiotics would help them?
 
 [01:56:58] Art Bell:  
 All right. Yeah, they came in contact with white men and new diseases all of a sudden that they hadn't faced before, I suppose. And they should have had great immune systems, sitting around eating herbs, doing things close to the earth, and yet they died like crazy, Lindsey.

@@ -1090,10 +1090,16 @@ Well, this one's not in the can, except our can, and it's live on the air. Now, 
 That is an unanswered question at this point because we don't know if the creature in the tent footage is live or not. It may be because the lighting is iffy. It's hard to tell exactly what the technicians are doing, and some people who have looked at the footage have said that what they're doing is they're applying a bandage to a wound in the creature's side.
 
 [01:04:57] Art Bell:  
-Well, you don't put bandages on dead people, right?
+Well, you don't put bandages on dead people.
 
 [01:04:59] Bob Shell:  
-So if that interpretation is correct, then the creature is alive, but probably comatose or unconscious for some other reason. It's not moving. Whether it's breathing or not would require careful frame-by-frame analysis of the film,
+Right. So if-
+
+[01:05:00] Art Bell:  
+Or creatures.
+
+[01:05:00] Bob Shell:  
+If that interpretation is correct, then the creature is alive, but probably comatose or unconscious for some other reason. It's not moving. Whether it's breathing or not would require careful frame-by-frame analysis of the film,
 
 [01:05:17] Art Bell:  
 Which I presume will be done.
@@ -2475,7 +2481,7 @@ West northwest was the last. In fact, I'll read it for you, if I may do that.
 You may. Please.
 
 [02:28:54] Lee Carle:  
-Okay. The hurricane. Let's see. The 5 a.m. center of Luis was located near latitude 17.4 north, longitude 61.4 west, or about 35 miles northeast of Antigua and 65 miles north of Guadeloupe. Luis has slowed now to 9 miles an hour, traveling in the westward direction, and here's the part that really disturbs us a little bit. The gradual turn to the west-northwest is expected later today. That means the turn toward us.
+Okay. The hurricane. Let's see. The 5 a.m. center of Luis was located near latitude 17.4 north, longitude 61.4 west, or about 35 miles northeast of Antigua and 65 miles north of Guadeloupe. Luis has slowed now to 9 miles an hour, traveling in the westerly direction, and here's the part that really disturbs us a little bit. The gradual turn to the west-northwest is expected later today. That means the turn toward us.
 
 [02:29:26] Art Bell:  
 Yes.

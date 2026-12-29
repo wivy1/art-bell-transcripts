@@ -1265,7 +1265,7 @@ That I understand. Thank you very much. West of the Rockies, you're on the air w
 Hello, Art.
 
 [01:49:02] Art Bell:  
-Hi there.
+Hi there. Where are you-
 
 [01:49:03] Caller 6:  
 Welcome back. Thank you very much for returning to the air.
@@ -1856,7 +1856,13 @@ Oh, I'm calling from Fairbanks, Alaska.
 Way up north.
 
 [02:35:34] Caller 14:  
-Yes, I am. Okay. Okay. There was obviously I haven't been able to see the photos, but I heard that there was a head wound and blood.
+Yes, I am.
+
+[02:35:35] Art Bell:  
+Okay.
+
+[02:35:36] Caller 14:  
+Okay. There was obviously I haven't been able to see the photos, but I heard that there was a head wound and blood.
 
 [02:35:43] Art Bell:  
 Yes.

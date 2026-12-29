@@ -542,10 +542,16 @@ Okay. All right. Now I've got another big one here for you. If you look at the S
 Actually, we could verify that they had this type of warning signs in the 1940s, even during World War II,
 
 [01:09:47] Art Bell:  
-Even during World War II. Yes. So is there?
+Even during World War II.
+
+[01:09:49] Michael Hesemann:  
+Yes.
+
+[01:09:49] Art Bell:  
+So is there
 
 [01:09:50] Michael Hesemann:  
-Ended 1945.
+It ended 1945.
 
 [01:09:52] Art Bell:  
 So okay, Michael. Is there anything at all about the Santilli film that you can find fraudulent? Anything?
@@ -1043,7 +1049,7 @@ Following that midcourse, nothing was posted by NASA. Now, this to me is a funda
 You're gonna have to hold it there, Richard. We've got a break. We'll be right back.
 
 [01:50:22] Art Bell:  
-Richard C. Hoagland is my guest here to answer and then take your calls the events of the day. And it does appear as though Mars Pathfinder has indeed landed on Mars. That is my belief, and I think I disagree with Richard, but I can live with disagreements. Now, I'll kind of profile something in a moment for you, and we'll ask Richard a very direct question. By the way, here's a fact from somebody. Art, great show. Do you think one clear night you might take a video cam outside, pointed toward the Nevada Sky Mountains and Area 51? Who knows what we may see? Yes, Bill, in Fairfield, I might do that. We have a studio cam. You can see me doing this program earlier today for the fun of it. I put a picture up of my spa, and one of these nights I'm going to take one out. I'll take a video cam out, mount it on a tripod, and we'll cycle to that, or even keep it going and point it right over toward Area 51, and you guys can sit there and watch for whatever you want to see. A live cam on Area 51? Why not?
+Richard C. Hoagland is my guest here to answer and then take your calls the events of the day. And it does appear as though Mars Pathfinder has indeed landed on Mars. That is my belief, and I think I disagree with Richard, but I can live with disagreements. Now, I'll kind of profile something in a moment for you, and we'll ask Richard a very direct question. By the way, here's a fax from somebody. Art, great show. Do you think one clear night you might take a video cam outside, pointed toward the Nevada Sky Mountains and Area 51? Who knows what we may see? Yes, Bill, in Fairfield, I might do that. We have a studio cam. You can see me doing this program earlier today for the fun of it. I put a picture up of my spa, and one of these nights I'm going to take one out. I'll take a video cam out, mount it on a tripod, and we'll cycle to that, or even keep it going and point it right over toward Area 51, and you guys can sit there and watch for whatever you want to see. A live cam on Area 51? Why not?
 
 [01:52:51] Art Bell:  
 Richard and I have watched the same events during the day, and I and I've come to very different conclusions. I conclude we are in fact on Mars, that Pathfinder did in fact land on Mars, and Richard I think has serious doubts. And Richard is a very good friend of mine, and I will tell you straight out, Richard, that because of your very self-confident presentation when you're on the air, in you know over the years that we've been talking, you have a very self-confident presentation. That with the apparent landing of Pathfinder on Mars, there are people faxing in saying that you should eat brown stuff and die, to put it gently, and they want to see you eat crow or worse. And so I guess I should ask you directly: Are you convinced at this point that this is some sort of cover-up: we have not, in fact, landed on Mars, that we're being shown hoaxed photographs, that the whole landing was hoaxed, that the technicians, unaware of the hoaxing? Is that what you think at this moment occurred, or do you think, in fact, Pathfinder did land on Mars?

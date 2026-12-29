@@ -594,13 +594,31 @@ Right.
 You know, there are other tours going on, and I obviously it's not ideal conditions to record under. There's a lot of contamination, but what I find is I develop an ear for this. The more I do it, I've developed an ear, and I know I can tell by listening back. I can say, okay, that's EVP. That's somebody talking off in the distance. That's somebody half a block away screaming at the top of their lungs. I and I do a good job of tagging the other the external sounds as well as I come across them. But you develop an ear for this after a while. After you do it as many times as I have, it's it just it's it starts to become basically you know just second nature for you. The more you do it, the better you get at it.
 
 [00:52:10] Art Bell:  
-I guess so. I think a lot of people would hear this kind of thing, and it might startle them, or they might totally ignore it. I mean, just as noise. Unless you listen very carefully, you can't really make out. You wouldn't make out. Your brain wouldn't make out anything but noise.
+I guess so. I think a lot of people would hear this kind of thing, and it might startle them, or they might totally ignore it. I mean, just as noise. Unless-
+
+[00:52:21] Patrick Burns:  
+Sure.
+
+[00:52:21] Art Bell:  
+Unless you listen very carefully, you can't really make out. You wouldn't make out. Your brain wouldn't make out anything but noise.
 
 [00:52:31] Patrick Burns:  
-Well, and I think also what we're suffering through here is, you know, the connection, the audio connection, retransmitting it over. What I do is I make these recordings on the spot, and then I have a pretty high quality speaker that I external speaker that I plug the device into and I play them back. And I think maybe you know we're getting some if it's not coming through.
+Well, and I think also what we're suffering through here is, you know, the connection, the audio connection, retransmitting it over. What I do is I make these recordings on the spot, and then I have a pretty high quality speaker that I external speaker that I plug the device into and I play them back. And I think maybe you know we're getting some- if it's not coming through as clearly-
 
 [00:52:59] Art Bell:  
-Oh, trust me, look, trust me, it's coming through very clearly. Okay. This is digital radio all the way to the listener's ear, so it's coming through very clearly. That's not the problem. I'm just saying that unless you were listening for it, if you listen back to a recording that you, you know, you were, I don't know, making a recording for whatever reason, you're, you'd hear that. Your brain would hear that as noise, wouldn't necessarily register it as what it is.
+Oh, trust me, look, trust me, it's coming through very clearly.
+
+[00:53:02] Patrick Burns:  
+Okay.
+
+[00:53:03] Art Bell:  
+This is
+
+[00:53:03] Patrick Burns:  
+Okay.
+
+[00:53:04] Art Bell:  
+digital radio all the way to the listener's ear, so it's coming through very clearly. That's not the problem. I'm just saying that unless you were listening for it, if you listen back to a recording that you, you know, you were, I don't know, making a recording for whatever reason, you're, you'd hear that. Your brain would hear that as noise, wouldn't necessarily register it as what it is.
 
 [00:53:29] Patrick Burns:  
 Sure. Absolutely.

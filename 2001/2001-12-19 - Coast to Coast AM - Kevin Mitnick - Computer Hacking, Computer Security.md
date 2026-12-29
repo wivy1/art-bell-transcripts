@@ -158,7 +158,13 @@ Oh yes, I you know, and that gets into the you know the kind of a conspiracy the
 I understand. No, it's not a conspiracy, sir. It might feel like one, I'm sure, but in fact, you know, the educational system in America is aimed at the center. You know, and we argue a lot about where that center is intellectually, but it's aimed at the center, and so your son does not belong there, and I guess it's incumbent on you. I mean, who else is going to do it? If you know you've got a genius on your hands, and you've got to get him to a special school, that's all there is to it. Move if you have to. Wildcard line, you're on the air. Hello.
 
 [00:25:47] Caller 3:  
-Hi, Art. Hello. How you doing?
+Hi, Art.
+
+[00:25:47] Art Bell:  
+Hello.
+
+[00:25:48] Caller 3:  
+How you doing?
 
 [00:25:49] Art Bell:  
 Okay, sir. What's up?
@@ -392,7 +398,13 @@ This is Kevin Bryant.
 I can hardly hear you, sir. You're on a cell phone, right?
 
 [00:38:24] Caller 7 (Kevin Bryant):  
-Yes, I am. Okay. I'm in a truck. I haul the U.S. mail.
+Yes, I am.
+
+[00:38:25] Art Bell:  
+Okay.
+
+[00:38:26] Caller 7 (Kevin Bryant):  
+I'm in a truck. I haul the U.S. mail.
 
 [00:38:29] Art Bell:  
 Oh, there's. Oh, okay. There's a little interruption in the cell phone. You haul U.S. mail.

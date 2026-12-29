@@ -353,10 +353,10 @@ Yeah. Well, besides the very mundane, obvious reason that if he's receiving moni
 That's fine. No, you don't have to go beyond that. Money is always a motivator.
 
 [00:55:53] Stephen Rorke:  
-Well, no, I think, but we can go beyond it because the psychology of O'Neil comes into play, where you know at some level he may not be entirely responsible for what he did, and I don't think I'm showing too much sympathy if the person was mentally ill. I think that has to be taken into account. You know there are plenty of psychiatric symptoms like O'Neil's, it's led to interesting research on the cognitive nature of delusions.
+Well, no, I think, but we can go beyond it because the psychology of O'Neil comes into play, where you know at some level he may not be entirely responsible for what he did, and I don't think I'm showing too much sympathy if the person was mentally ill. I think that has to be taken into account. You know there are plenty of psychiatric symptoms like O'Neil's, it's led to interesting research on the cognitive nature of delusions. He could have-
 
 [00:56:26] Art Bell:  
-He could have. Was there any diagnosis that you're aware of? Actual diagnosis?
+Was there any diagnosis that you're aware of? Actual diagnosis of O'Neil?
 
 [00:56:31] Stephen Rorke:  
 Oh yeah. Oh yeah. He O'Neil died in care at the Torrance State Mental Hospital in Pennsylvania. He was his diagnosis was that of schizophrenia, and I have that on the death certificate indicated that other conditions besides the one that led to his death were schizophrenia and a couple of other.

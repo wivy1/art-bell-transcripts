@@ -17,13 +17,13 @@ Hi. Good morning to you.
 Oh, it's so good to hear your voice without the delay that we get when I called you one night in London.
 
 [00:01:29] Graham Hancock:  
-Yes, that's right. Or one morning, as it was in my case.
+Yes, that's right. Or one morning, as it was in my case. Yes.
 
 [00:01:33] Art Bell:  
-Yes, that's right. Absolutely.
+That's right, it was.
 
 [00:01:34] Graham Hancock:  
-We had a bad line that time.
+Absolutely. We had a bad line that time.
 
 [00:01:36] Art Bell:  
 Well, listen, it's great to have you on the program. And Richard Hoagland, who I have interviewed many, many times, badgered me and badgered me as if he had to, to get you on the program.

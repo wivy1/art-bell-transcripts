@@ -356,7 +356,13 @@ Well, as you mentioned, just the just being able to, you know, in effect, you co
 Oh yes. And I suppose you could have special observation decks.
 
 [00:49:54] Gene Meyers:  
-Right. The central column that I was talking about, that sort of goes through the wheel like an axle does. Right. That would be made up of two external tanks, sort of butted up against each other, and it would be divided into floors. And at the two or at one of the ends, you could have a clear, very large clear observation dome. People would- they have contoured chairs in this one design that the Hawaiian guys came up with.
+Right. The central column that I was talking about, that sort of goes through the wheel like an axle does.
+
+[00:50:00] Art Bell:  
+Right.
+
+[00:50:00] Gene Meyers:  
+That would be made up of two external tanks, sort of butted up against each other, and it would be divided into floors. And at the two or at one of the ends, you could have a clear, very large clear observation dome. People would- they have contoured chairs in this one design that the Hawaiian guys came up with.
 
 [00:50:23] Art Bell:  
 It would be like spacewalking without the bulky suit.
@@ -1109,7 +1115,13 @@ This is Eichos Valadar. Hi there, Art.
 Where are you located?
 
 [01:55:59] Caller 1 (Eichos):  
-Oh, I'm in Seattle, Washington. Okay. Yeah. Gene, I'm really excited about your project here.
+Oh, I'm in Seattle, Washington.
+
+[01:56:01] Art Bell:  
+Okay.
+
+[01:56:01] Caller 1 (Eichos):  
+Yeah. Gene, I'm really excited about your project here.
 
 [01:56:05] Gene Meyers:  
 Thanks, Eichos.
@@ -2117,13 +2129,19 @@ Yes, I know. You know, but I saw one of his seminars at a college in Los Angeles
 And I just don't think that he had put together the practical aspects of it that Gene has and others have that makes it make it financially feasible, financially possible, and financially profitable.
 
 [03:20:40] Gene Meyers:  
-And Leary and Gerry O'Neill and some of the other guys that have talked about large-scale space colonies in the past somehow always assumed that the government would pay for it. Yeah, and they always sort of had this. They either didn't know how to approach corporations, you know, for corporate sponsorship like the Olympics
+And Leary and Gerry O'Neill and some of the other guys that have talked about large-scale space colonies in the past somehow always assumed that the government would pay for it.
 
-[03:21:00] Caller 19 (Mike):  
-Sure,
+[03:20:50] Art Bell:  
+Yeah.
+
+[03:20:50] Gene Meyers:  
+And they always sort of had this. They either didn't know how to approach corporations, you know, for corporate sponsorship like the Olympics or-
+
+[03:21:00] Art Bell:  
+Sure.
 
 [03:21:00] Gene Meyers:  
-Or are they just? It just to me, it was the missing link in this idea. The engineering has been worked out in detail for quite some time, but nobody figured out how to get the corporations excited about it. And you know, audiences like yours are the ones that could actually make that happen.
+Or, or they just- it just- to me, it was the missing link in this idea. The engineering has been worked out in detail for quite some time, but nobody figured out how to get the corporations excited about it. And you know, audiences like yours are the ones that could actually make that happen.
 
 [03:21:14] Art Bell:  
 All right, east of the Rockies, you're on the air with Gene Meyers and Art Bell. Hi.

@@ -1744,10 +1744,10 @@ No, but for most people, if you tell them that I'm an ER doc, so if I told peopl
 You're an ER doctor?
 
 [01:38:39] Caller 25:  
-Mm-hmm. Yeah.
+Mm-hmm. Yeah. And, um-
 
 [01:38:42] Art Bell:  
-And you don't mention this to your patients.
+You don't mention this to your patients.
 
 [01:38:45] Caller 25:  
 There's a lot of people who have a tremendous amount of psychic power. I'm sure you know this.

@@ -1810,10 +1810,10 @@ Fine.
 Don't you get tired of getting asked that question?
 
 [02:05:05] Edward A. Dames:  
-No. No.
+No.
 
 [02:05:05] Caller 9 (Don):  
-Are you familiar with kinesiology?
+No. Are you familiar with kinesiology?
 
 [02:05:09] Edward A. Dames:  
 Yes.

@@ -169,7 +169,13 @@ Hello.
 Hello.
 
 [00:31:35] Caller 5:  
-Hello. Yeah, Art, I enjoy your program. Thank you. I have a comment, a question, and one thing. I have a cat named Misha, and she likes to lick her reflection in the mirror.
+Hello. Yeah, Art, I enjoy your program.
+
+[00:31:39] Art Bell:  
+Thank you.
+
+[00:31:39] Caller 5:  
+I have a comment, a question, and one thing. I have a cat named Misha, and she likes to lick her reflection in the mirror.
 
 [00:31:50] Art Bell:  
 That's even worse.
@@ -993,10 +999,10 @@ Yeah, they were going to. That's right. And they had ordered. And funny thing wa
 All right, I've got another one for you then. In my trying to understand this, Bill, were they unstable in regular everyday life? Did you see instability in their personalities that might suggest an action like suicide?
 
 [01:45:28] Bill Sweet:  
-Yes, having a they were introverts and they had odd beliefs. Now, that doesn't does that make a person unstable? Not...
+Yes, having a they were introverts and they had odd beliefs. Now, that doesn't does that make a person unstable or not? I thought they were-
 
 [01:45:39] Art Bell:  
-I thought they were. I don't know. It depends on how odd their beliefs are. I guess.
+I don't know. It depends on how odd their beliefs are. I guess.
 
 [01:45:43] Bill Sweet:  
 Yes. Yeah. Well, they had plenty of odd beliefs. I think we all do. I think in our group we have very different, unconventional ideas about things. And I think sometimes maybe this would identify with some of the people you've interviewed, and you'd understand that sometimes when you're out there in a new area, you're hanging on a flagpole and blowing in the wind, you're all alone. You don't have that many people you can talk to, and it's hard to find references, find things to reference. You're kind of hanging out there, and nobody wants to have anything to do with you.
@@ -1927,7 +1933,13 @@ Wildcard line, you're on the air with Bill Sweet. Good morning. Hello. Going onc
 Hello?
 
 [02:49:38] Art Bell:  
-Yes, hello. Turn your radio off, please. Okay. That's good. Off, off, off.
+Yes, hello. Turn your radio off, please.
+
+[02:49:41] Caller 19:  
+Okay.
+
+[02:49:42] Art Bell:  
+That's good. Off, off, off.
 
 [02:49:44] Caller 19:  
 I was listening to you. I've been listening to your program for about six months now.

@@ -230,10 +230,10 @@ What's hap- What's happening to our people? I, I, you know, it's just not the sa
 No, it's not. We can understand a natural catastrophe: a flood, a hurricane, a tornado, a landslide, which is all going to take place. But that's nature. But this is senseless.
 
 [00:34:50] Art Bell:  
-What I can't grasp, Evelyn. You know, I'm not a deeply religious person. I do believe there is God. I do believe there is a God, and therefore, I guess I believe there's an equal evil force, perhaps not equal in strength, but there and apparently growing. And so, I guess I feel that everybody must, at least in the corner of their mind, have this idea that there is a maker, that there is something after death, and for somebody to completely ignore that possibility to the degree that they'll take a gun or guns and begin killing as many people as they can kill before taking their own life, it's unthinkable to me. It's so completely unthinkable that I just it's you shake your head.
+What I can't grasp, Evelyn. You know, I'm not a deeply religious person. I do believe there is God. I do believe there is a God, and therefore, I guess I believe there's an equal evil force, perhaps not equal in strength, but there and apparently growing. And so, I guess I feel that everybody must, at least in the corner of their mind, have this idea that there is a maker, that there is something after death, and for somebody to completely ignore that possibility to the degree that they'll take a gun or guns and begin killing as many people as they can kill before taking their own life, it's unthinkable to me. It's so completely unthinkable that I just- it's, it's- you shake your head and you go-
 
 [00:35:36] Evelyn Paglini:  
-The only way they can have power and control, they have never had power and control, and this is their way of having it as well as living forever. The one thing that bothered me about the video that he sent is that he really subliminally put out a call to others like himself, telling them that they have no other option than to commit this kind of horrendous crime.
+But that's the only way they can have power and control, they have never had power and control, and this is their way of having it as well as living forever. The one thing that bothered me about the video that he sent is that he really subliminally put out a call to others like himself, telling them that they have no other option than to commit this kind of horrendous crime.
 
 [00:36:02] Art Bell:  
 Yeah, and then it was aired by everybody.
@@ -1403,10 +1403,10 @@ Well, I think a lot of it goes to everybody's trying to look out for themselves,
 Fair enough, that's true.
 
 [02:18:07] Caller 31 (Ted):  
-Yeah, that motive is just not there. And the doctors, they're trying not to be bad guys, Art. They're trying to see all the patients that they can. And what's happening is doctors are not getting paid as much as they used to. And something that my dad and mom told me is if you live in a society where policemen and firemen, teachers, and doctors aren't reimbursed for their services, society is going to go into a downfall. And already, policemen and firemen, we all know they don't get paid anything. Why they? Well-
+Yeah, that motive is just not there. And the doctors, they're trying not to be bad guys, Art. They're trying to see all the patients that they can. And what's happening is doctors are not getting paid as much as they used to. And something that my dad and mom told me is if you live in a society where policemen and firemen, teachers, and doctors aren't reimbursed for their services, society is going to go into a downfall. And already, policemen and firemen, we all know they don't get paid anything. Why they do it-
 
 [02:18:37] Art Bell:  
-I was going to go along with you on the policemen and the firemen and the teachers, but I'm not sure that I'd lump them in with the doctors.
+Well, I was going to go along with you on the policemen and the firemen and the teachers, but I'm not sure that I'd lump them in with the doctors.
 
 [02:18:45] Caller 31 (Ted):  
 Well, the doctors, they are getting reimbursed the same, but they're doing a lot more work as time goes on. I have a cousin that's a doctor, and I've discussed with him a lot about what's going on his office. And he's a general practitioner, the old family doctor, and they're just getting overwhelmed with patients, and they're trying their best to see them as well as they can. But at some point, you can't make any more doctors that quick. There's a big shortage of pharmacists. Same thing. You can't just stamp a badge on somebody's name and here you go. Here's a doctor. Here's a pharmacist. We now have enough healthcare providers to handle the growing aging population, and so everybody's getting pushed. Everybody's getting pushed, and then the insurance companies, the people there, they're just trying to do their job. They're trying to make money for their company instead of everybody looking at the big picture. And we oftentimes need to sacrifice ourselves for someone else because we know in the Creator's bigger picture that is what we need to do.

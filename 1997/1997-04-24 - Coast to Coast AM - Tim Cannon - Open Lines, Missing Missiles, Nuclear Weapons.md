@@ -182,10 +182,10 @@ Right?
 It's KEX country.
 
 [00:20:08] Caller 3:  
-That's right. Sorry about that. You can bleep that one if you want.
+That's right. Sorry about that. You can bleep that one if you want. Go ahead.
 
 [00:20:12] Art Bell:  
-Go ahead. No, I don't have to bleep it. I'm just telling you it's KEX Country and surveys show it.
+No, I don't have to bleep it. I'm just telling you it's KEX Country and surveys show it.
 
 [00:20:16] Caller 3:  
 That's right. Thanks, Mr. Bell.
@@ -1762,10 +1762,16 @@ Ah, fine. Don't have a lot of time, so you better let her rip.
 Okay. Well, my first question is, when I go back to Austin in June, I'd like to get the number from you for the San Antonio Art Bell Chat Club.
 
 [01:17:43] Art Bell:  
-All right. I don't happen to have that handy, but okay, it's on the air from time to time. So. Right.
+All right. I don't happen to have that handy, but-
 
-[01:17:48] Caller 26 (Bland):  
-Second thing, when you come back from your break, could you talk about Mr. David Oates, please?
+[01:17:47] Caller 26 (Bland):  
+Okay.
+
+[01:17:47] Art Bell:  
+It's on the air from time to time. So.
+
+[01:17:50] Caller 26 (Bland):  
+Right. Second thing, when you come back from your break, could you talk about Mr. David Oates, please?
 
 [01:17:53] Art Bell:  
 What would you want me to tell you? His house was burned down.
@@ -1792,7 +1798,13 @@ Well, from Ed in Nashville, "Art, you said those missiles been missing now four 
 West of the Rockies, you're on the air. Hello.
 
 [01:21:32] Caller 27:  
-Art. Hello. Hey, I was just listening to the news.
+Art.
+
+[01:21:33] Art Bell:  
+Hello.
+
+[01:21:34] Caller 27:  
+Hey, I was just listening to the news.
 
 [01:21:36] Art Bell:  
 Yes.
@@ -3717,7 +3729,13 @@ West of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. G
 Hello.
 
 [02:21:34] Art Bell:  
-Hello. Yes.
+Hello.
+
+[02:21:35] Caller 48 (Dave):  
+Art.
+
+[02:21:35] Art Bell:  
+Yes.
 
 [02:21:36] Caller 48 (Dave):  
 This is Dave in Bakersfield.

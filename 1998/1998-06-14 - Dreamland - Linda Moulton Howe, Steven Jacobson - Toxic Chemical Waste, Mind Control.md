@@ -855,13 +855,19 @@ And so that a dishonest economic system designed to place pressure on people is 
 Yes,
 
 [01:22:23] Steven Jacobson:  
-You have this factor of the influence that media has on them. There is a direct connection between the graphic depiction of violence in media and what happens out here in the street. Now, many motion pictures have precipitated violence over the years, going all the way back to D. W. Griffith and The Birth of a Nation, that caused riots in different cities where it played, up to the 1970s. The different gang-related movies that also caused violence.
+You have this factor of the influence that media has on them. There is a direct connection between the graphic depiction of violence in media and what happens out here in the street. Now, many motion pictures have precipitated violence over the years, going all the way back to D. W. Griffith and The Birth of a Nation, that caused riots in different cities where it played, up to the 1970s. The different gang-related movies
+
+[01:22:52] Art Bell:  
+That's true.
+
+[01:22:52] Steven Jacobson:  
+that also caused violence.
 
 [01:22:53] Art Bell:  
-That's correct. Okay.
+That's correct.
 
-[01:22:55] Steven Jacobson:  
-Now, but in spite of all that, and then we have the Deer Hunter example, where the press reported that about 28 people imitated the Russian roulette scene in that movie and committed suicide. And then John Hinckley and his reference to the movie Taxi Driver, giving him the idea to assassinate President Reagan.
+[01:22:54] Steven Jacobson:  
+Okay. Now, but in spite of all that, and then we have the Deer Hunter example, where the press reported that about 28 people imitated the Russian roulette scene in that movie and committed suicide. And then John Hinckley and his reference to the movie Taxi Driver, giving him the idea to assassinate President Reagan.
 
 In spite of those examples, one example alone indicates that there's a problem, and that is that the military, and in particular a doctor at NATO, has used film to desensitize men who were not inclined to go into a battlefield situation, to desensitize them so that they could do their job as soldiers. Now they were shown films of people being killed violently and being maimed. Now, if the military uses film in that way to obtain that kind of result, it's not such a great stretch to consider the impact that graphic violence has on young people, in particular, who grow up with a steady diet of violence from the cartoon violence that shows no consequences for violence, and it's played as slapstick, to movies like the Home Alone series, we have a youngster doing things that in real life would cause serious injury or even death, and being played for laughs. Well, children look at television in a different way than adults do, and they think things are real until they get a little older. And even then, a lot of people will accept what they are seeing, and it gives them messages about how society works. And very often, violence is presented as an acceptable means.
 

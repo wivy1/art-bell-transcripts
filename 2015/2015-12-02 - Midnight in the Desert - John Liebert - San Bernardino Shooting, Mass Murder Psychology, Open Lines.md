@@ -812,7 +812,13 @@ Well, okay, so it's not that you ignore it. Again, you we come back to Chamberla
 Mr. President? Don't draw lines that that you're not going to react to if they're crossed.
 
 [01:11:01] Caller 8 (Dutch):  
-Well, the first time you know an American interests are attacked, whether it's Russian or Chinese or Iraq or Iran, then yeah, we have to react. But if there's no danger. Then if it's a if it's an error or it's even if it's just a snub nose, sometimes you have to turn the other cheek and let diplomacy work behind the scenes.
+Well, the first time you know an American interests are attacked, whether it's Russian or Chinese or Iraq or Iran, then yeah, we have to react. But if there's no danger. Then if it's a if it's an error or it's even if it's just a snub nose, sometimes you have to turn the other cheek and let
+
+[01:11:23] Art Bell:  
+Turn the other-
+
+[01:11:24] Caller 8 (Dutch):  
+Diplomacy work behind the scenes.
 
 [01:11:25] Art Bell:  
 All right, all right, sir. I appreciate your call, and I can see that turned cheek. Yes, siree, sir. There'll be some reaction to that, guaranteed. Hi, you're on the air.

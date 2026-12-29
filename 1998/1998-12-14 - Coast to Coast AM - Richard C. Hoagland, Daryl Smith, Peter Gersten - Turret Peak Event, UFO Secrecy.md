@@ -354,7 +354,7 @@ Exactly. So as that was going on, that was starting to make us a little uneasy. 
 Okay.
 
 [00:23:44] Daryl Smith:  
-And so this went on while we were changing the tire for a good 45 minutes of time. Now after we got now as this was going on, we were also periodically cycling the car on and off, on and off, just because we would turn the car off because the exhaust the car was right where we were changing a tire, and we were choking on lots of diesel exhaust, and so we were cycling the car off and back on.
+And so this went on while we were changing the tire for a good 45 minutes of time. Now after we got now as this was going on, we were also periodically cycling the car on and off, on and off, just because we would turn the car off because the exhaust pipe of the car was right where we were changing the tire, and we were choking on lots of diesel exhaust, and so we were cycling the car off and back on.
 
 [00:24:07] Art Bell:  
 Right.
@@ -1220,7 +1220,7 @@ Sure.
 Big news all around the UFO community. The new so-called MJ-12 or Majestic documents brought forward by Dr. Bob Wood. Who I interviewed. Now I've got a full copy of the documents here. I presume you have seen them or been able to peruse them.
 
 [01:13:08] Peter Gersten:  
-No, I don't know. Unfortunately, because of the EQ Peg, because of Richard's work, that's where my path has gone down. I'd sooner stay in 1998 than go back to the 1940s. So my priority is basically in the present. But you know, people have asked me my opinion. I haven't looked at the documents, and I will not give my opinion until I do.
+No, I don't know. Unfortunately, or fortunately, because of the EQ Peg, because of Richard's work, that's where my path has gone down. I'd sooner stay in 1998 than go back to the 1940s. So my priority is basically in the present. But you know, people have asked me my opinion. I haven't looked at the documents, and I will not give my opinion until I do.
 
 [01:13:29] Art Bell:  
 Sure.

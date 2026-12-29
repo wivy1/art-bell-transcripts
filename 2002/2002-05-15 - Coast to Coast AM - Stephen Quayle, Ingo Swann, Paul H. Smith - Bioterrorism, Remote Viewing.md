@@ -1148,7 +1148,13 @@ Yes.
 Okay. I mean, it's done in music, it's done in sports, it's done in horse racing, it's done in Wall Street and everything. So, everything depends upon those signals that get through to the cortex that you can become attentive to, and you can really do anything you want with this, including remote viewing training and smelling T-shirts and looking at stars and all of this is coming from the conventional sciences now. The conventional sciences are catching up with all of this.
 
 [02:14:38] Art Bell:  
-Well, we know that, for example, autistic some autistic children, to all the world barely functional, in the society we understand are capable of strange, wonderful things, bizarre and wonderful things, mathematical calculations that take the very best computer we have to figure out, and so you must imagine there's some connections made there that aren't made for us, eh?
+Well, we know that, for example, autistic some autistic children, to all the world barely functional, in the society we understand are capable of strange,
+
+[02:14:54] Ingo Swann:  
+Wonderful things.
+
+[02:14:55] Art Bell:  
+Bizarre and wonderful things, mathematical calculations that it would take the very best computer we have to figure out, and so you must imagine there's some connections made there that aren't made for us, eh?
 
 [02:15:12] Ingo Swann:  
 Well, you know, I mean, you know, you have to think from the species level downwards, not from the individual level upwards. Nothing can happen in us and to us as an individual unless it's already encoded. Its potentials are already encoded into our species profile, and so people who are not operating on their sociological software programming like autistic people are probably getting information bits about these other things right along. We could do that too, hypothetically, anyway.
@@ -1451,7 +1457,7 @@ In the United States, if everything you're talking about is going to be accepted
 Paul, you can answer that one too.
 
 [02:41:24] Paul H. Smith:  
-Well, you know, I think the use of the term prayer implies that you understand some higher power is involved.
+Well, you know, I think the use of the term prayer implies that you're, you understand some higher power is involved.
 
 [02:41:33] Art Bell:  
 Not necessarily.

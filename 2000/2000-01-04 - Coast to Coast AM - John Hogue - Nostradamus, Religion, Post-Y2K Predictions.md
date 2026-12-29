@@ -682,7 +682,13 @@ Faith.
 That is faith. That's what faith. There's another kind of faith, which other mystical groups sometimes believe in, and that is faith in embracing the unknown, that I don't know. As you were saying last hour, that to be in a state of non-knowing, or what Bodhidharma used to say, is one of the patriarchs of Zen. When asked who he was, he said, "No knowing."
 
 [01:03:14] Art Bell:  
-Did you hear my first hour? If it did, good. Then you heard me say, with regard to God or the devil, I don't know. With regard to UFOs from somewhere else or ours, I don't know. Exactly. I really, honestly, don't know. If you press me to the wall, I don't know.
+Did you hear my first hour? If it did, good. Then you heard me say, with regard to God or the devil, I don't know. With regard to UFOs from somewhere else or ours, I don't know.
+
+[01:03:26] John Hogue:  
+Exactly.
+
+[01:03:27] Art Bell:  
+I really, honestly, don't know. If you press me to the wall, I don't know.
 
 [01:03:32] John Hogue:  
 And if I investigate through my years as being a meditator and studying around the world different religious movements, which is one of my other major studies, which will yet have some books coming out, the thing I find is the deeper I go into the examination, the observation of the mysteries and the miracles of being alive.
@@ -1216,7 +1222,13 @@ And you know, it's a strange thing because if people are 100% sure of their beli
 Oh, a worm,
 
 [01:51:52] John Hogue:  
-A worm, a bad guy. All of that snake spit. Yeah. So so it's like I mean I just laugh. I just you know some of the emails I get I just laugh. I thank these people because in my meditation they keep showing me if I'm still identified with or attached to people liking me or not liking me. It's also irrelevant in the eternity of things. And what's important to me is the truth as I experience it. And sometimes when my truth rubs up against other people. It indicates that maybe I'm getting somewhere with it. If I'm disturbing people a lot, well, that's another way to look at. You could say, and this man may be right. Maybe I'm a dilettante and a fool and a jerk and an irresponsible person. Okay, that's fine. The other side I would add is that maybe I'm saying something that's shaking a lot of people's slumbers.
+A worm, a bad guy. All of that.
+
+[01:51:55] Art Bell:  
+Snake spit.
+
+[01:51:56] John Hogue:  
+Yeah. So so it's like I mean I just laugh. I just you know some of the emails I get I just laugh. I thank these people because in my meditation they keep showing me if I'm still identified with or attached to people liking me or not liking me. It's also irrelevant in the eternity of things. And what's important to me is the truth as I experience it. And sometimes when my truth rubs up against other people. It indicates that maybe I'm getting somewhere with it. If I'm disturbing people a lot, well, that's another way to look at. You could say, and this man may be right. Maybe I'm a dilettante and a fool and a jerk and an irresponsible person. Okay, that's fine. The other side I would add is that maybe I'm saying something that's shaking a lot of people's slumbers.
 
 [01:52:54] Art Bell:  
 You are. You are. Now, if you think you're shaking them now, when you begin talking about this new world order, for lack of a better phrase, that's what George Bush called it. And I got a, you know, I've got to. I hate that phrase. I look at George Bush Jr. And every time I see his face, I think new world order. Yep, I mean it's all over him somehow.
@@ -1441,7 +1453,25 @@ Oh yes, I know. But are you aware that a lot of apocalyptic literature has? I've
 Well, some of the older books that may actually be may actually contain may actually be even from even older books. I mean, like pre-diluvian stuff, even at least contain references to that stuff. I mean, there's truth in all kinds of places. If people, if all religions didn't contain some amount of truth, no one would pay attention to them.
 
 [02:14:23] John Hogue:  
-Well, they do. This we can agree on. But I'm saying that you're just the dogma just holds fragments of it. It does not hold the inflections. You weren't there. Oh sure. The life of Jesus. You weren't there walking with him, talking with him.
+Well, they do. This we can agree on. But I'm saying that you're just the dogma just holds fragments of it. It does not hold the inflections.
+
+[02:14:35] Caller 5:  
+I'm sorry?
+
+[02:14:37] John Hogue:  
+You weren't there
+
+[02:14:38] Caller 5:  
+Oh sure.
+
+[02:14:39] John Hogue:  
+in the life of Jesus. You weren't there
+
+[02:14:41] Caller 5:  
+No.
+
+[02:14:41] John Hogue:  
+walking with him, talking with him.
 
 [02:14:43] Caller 5:  
 No, I wasn't.
@@ -1662,7 +1692,13 @@ Yeah.
 Let me get your reaction to the Bible code. Well, I mean, how much difference is there really between toying with anagrams and the science of the Bible code, or do you?
 
 [02:28:58] John Hogue:  
-Well, there is a big difference. Yes. Big difference because oh, there in the volume of words in Nostradamus, very handful of them are anagrams. About a hundred out of 36,000. Not a lot of words. So there's a lot of other words that you can use, it's not purely fixed in one kind of idea as the Bible Code is, which is a variation. I've seen books like Theomatics and others where people have taken the ancient words, which all have numbers represented behind the letters, and kind of spell it out mathematically. I've seen I have in my possession in my library several attempts at this in the past. The Bible Code being the most recent.
+Well, there is a big difference.
+
+[02:29:00] Art Bell:  
+Yes.
+
+[02:29:00] John Hogue:  
+There is a big difference because oh, there in the volume of words in Nostradamus, very handful of them are anagrams. About a hundred out of 36,000. Not a lot of words. So there's a lot of other words that you can use, it's not purely fixed in one kind of idea as the Bible Code is, which is a variation. I've seen books like Theomatics and others where people have taken the ancient words, which all have numbers represented behind the letters, and kind of spell it out mathematically. I've seen I have in my possession in my library several attempts at this in the past. The Bible Code being the most recent.
 
 [02:29:40] Art Bell:  
 All right,

@@ -2066,7 +2066,19 @@ You couldn't?
 Well, were they large or was that just-
 
 [02:33:44] Art Bell:  
-Yes. Yeah. Large black orbs. Yeah. You should be able to see that clearly on your monitor.
+Yes.
+
+[02:33:45] Caller 19 (Josh):  
+Yeah, I thought so.
+
+[02:33:45] Art Bell:  
+They were large black orbs.
+
+[02:33:47] Caller 19 (Josh):  
+Yeah.
+
+[02:33:47] Art Bell:  
+You should be able to see that clearly on your monitor.
 
 [02:33:50] Caller 19 (Josh):  
 Yeah, I thought so.

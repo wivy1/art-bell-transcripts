@@ -652,7 +652,13 @@ I mean, I mean that doesn't make any sense.
 No, right. West of the Rockies, you're on the air with Marshall Barnes. Hi.
 
 [00:52:20] Caller 4:  
-Hi. How you doing tonight, Art? Fine. Hey, I had the opportunity to talk to Al Bielek down here for about 40 minutes at a Lecture that he was given, right? And I know he had like he was telling me there was four big generators on that ship.
+Hi. How you doing tonight, Art?
+
+[00:52:22] Art Bell:  
+Fine.
+
+[00:52:23] Caller 4:  
+Hey, I had the opportunity to talk to Al Bielek down here for about 40 minutes at a Lecture that he was given, right? And I know he had like he was telling me there was four big generators on that ship.
 
 [00:52:36] Art Bell:  
 Anyway,
@@ -1687,7 +1693,13 @@ The state legislature refused them and told them no way, not until you you know,
 All right, all right. Thank you. I'll see what I can do. You're right. I don't keep it handy. I have so many guests on a guest a day sometimes, and so we don't. I don't keep it all handy. It would be burdensome, but I do have it, and we'll see what we can do for you. West of the Rockies, you're on the air. Good morning.
 
 [01:47:01] Caller 19 (Clyde):  
-Yeah. Hi, Art. Hello. Clyde from Las Vegas.
+Yeah. Hi, Art.
+
+[01:47:02] Art Bell:  
+Hello.
+
+[01:47:03] Caller 19 (Clyde):  
+Clyde from Las Vegas.
 
 [01:47:04] Art Bell:  
 Yes, sir.
@@ -3709,10 +3721,16 @@ Right. Right.
 Wouldn't do.
 
 [03:09:24] Caller 51 (Tom):  
-Wouldn't do.
+Wouldn't do?
 
 [03:09:25] Art Bell:  
-No, I need. I need longer. I want a longer horn, a stronger horn, but that sound.
+No, I need-
+
+[03:09:26] Caller 51 (Tom):  
+You need something longer than that?
+
+[03:09:27] Art Bell:  
+I need longer. I want a longer horn, a stronger horn, but that sound.
 
 [03:09:31] Caller 51 (Tom):  
 I see. Okay. Last night you were talking about strange occurrences in Phoenix.

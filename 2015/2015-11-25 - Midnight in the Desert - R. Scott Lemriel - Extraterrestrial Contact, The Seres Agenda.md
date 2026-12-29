@@ -1385,10 +1385,10 @@ Yes.
 And to listen anyway.
 
 [01:50:10] Art Bell:  
-That is true, and a lot of them, if not all of them, believe that there are many races on Earth, and/or visiting us, or having to do with our progress or lack of it. Yeah, yeah,
+That is true, and a lot of them, if not all of them, believe that there are many races on Earth, and/or visiting us, or having to do with our progress or lack of it. Yeah.
 
 [01:50:23] R. Scott Lemriel:  
-Good and bad. Yeah, that's true.
+Yeah. Good and bad. Yeah, that's true.
 
 [01:50:27] Art Bell:  
 All right, let's go to Salt Lake on the phone. You're on the air with Scott. Hi.
@@ -1739,13 +1739,13 @@ In Washington.
 Ah, yes, that'd be good. Or okay, show us how you control people, or do something, some anything to help us believe beyond you.
 
 [02:10:10] R. Scott Lemriel:  
-Ah, well, that's coming. You'll experience it in your lifetime, that's for sure. So I'm not the one who calls the shots on people being picked up in a crowd.
+Ah, well, that's coming. You'll experience it in your lifetime, that's for sure. So I'm not the one who calls the shots on people being picked up in a crowd and that kind of thing.
 
-[02:10:23] Art Bell:  
-I get that. Yep.
+[02:10:22] Art Bell:  
+I get, I get that. Yep. I get that.
 
 [02:10:24] R. Scott Lemriel:  
-I get that. No, I wouldn't claim that. I mean, I'm in touch with such people. If they're going to make that decision, they're extremely careful, from my experience with them, in dealing with the sanctity of an individual, not to imbalance their life here, which means people need to be a little prepared for such experiences, or it will really shock them and imbalance their life because of what's in their subconscious. Still, they know how this stuff works, and they know how to neutralize it. For instance, if one was to come to you, say out where you live, they have a little device that can shut down the effect of implants on a person, so your true nature can make the right decision in say going further to learn more about this.
+No, I wouldn't claim that. I mean, I'm in touch with such people. If they're going to make that decision, they're extremely careful, from my experience with them, in dealing with the sanctity of an individual, not to imbalance their life here, which means people need to be a little prepared for such experiences, or it will really shock them and imbalance their life because of what's in their subconscious. Still, they know how this stuff works, and they know how to neutralize it. For instance, if one was to come to you, say out where you live, they have a little device that can shut down the effect of implants on a person, so your true nature can make the right decision in say going further to learn more about this.
 
 [02:11:07] Art Bell:  
 All right.
@@ -2072,7 +2072,13 @@ Well, you have a very good point there. Actually, if it happened, somebody would
 Probably, so it has to be more. It has to be more than just some communication through the World Wide Web or TV channels. There has to be something that goes beyond what people see that will convince them. Yeah, because if they see that and hear that, how are they going to trust that? Where's the proof of that?
 
 [02:22:08] Art Bell:  
-All right. Well, you have a point there, but, you know, if there was a worldwide something, I'm sure we'd blame it on everything, and we'd have conspiracy theories about it. Yeah. Okay. There'd be all that.
+All right. Well, you have a point there, but, you know, if there was a worldwide something, I'm sure we'd blame it on everything, and we'd have conspiracy theories about it.
+
+[02:22:17] R. Scott Lemriel:  
+How do you know who's orchestrating it? Right.
+
+[02:22:18] Art Bell:  
+Yeah. Okay. There'd be all that.
 
 [02:22:20] R. Scott Lemriel:  
 Each individual has to be connected in some way to where they know it's true.

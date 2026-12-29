@@ -160,10 +160,10 @@ Look, the way things go today, I promise you, and I'm afraid to say this because
 Well, this was actually from nineteen in the early seventies. After the mission, Apollo 10 didn't have time to have a post-mission party, so this is certainly not current technology. This is this was quite some time ago.
 
 [00:26:58] Art Bell:  
-I know, but what I'm—thank you. What I'm trying to point out is, you can add anything to anything. Believe me, and you can do it so that the truth simply cannot be discerned. You know the alien autopsy. Some wild person out there managed to morph me into the alien autopsy, and I get serious questions about it all the time. They've got a young Art Bell with a microphone, a ham microphone in his hand, sitting next to this poor creature being autopsied, and it looks as real can be, but it's not. It's simply a very talented person, and so that's a- it's a lesson well learned, and believe me, they could put me in a spacesuit and put me on Mars faster than you can say a CorelDRAW. Wild card line, you're on the air.
+I know, but what I'm—thank you. What I'm trying to point out is, you can add anything to anything. Believe me, and you can do it so that the truth simply cannot be discerned. You know the alien autopsy. Some wild person out there managed to morph me into the alien autopsy, and I get serious questions about it all the time. They've got a young Art Bell with a microphone, a ham microphone in his hand, sitting next to this poor creature being autopsied, and it looks as real can be, but it's not. It's simply a very talented person, and so that's a- it's a lesson well learned, and believe me, they could put me in a spacesuit and put me on Mars faster than you can say a CorelDRAW. Wild card line, you're on the air. Hi.
 
-[00:27:53] Caller 5 (Vince):  
-Hi. Yeah, Art. This is Vince in Chicago.
+[00:27:54] Caller 5 (Vince):  
+Yeah, Art. This is Vince in Chicago.
 
 [00:27:56] Art Bell:  
 Hello, Vince.
@@ -187,7 +187,19 @@ Some of his reversals there were really kind of telling. He talked about Lucifer
 I remember. I remember the program. Yes.
 
 [00:28:25] Caller 5 (Vince):  
-Yeah, and he's going to give. They're going to give you a mark, and you will be slaves. Yeah. It's like the Antichrist in Revelations. Yeah. And it kind of got me to thinking. Did you do you ever recall Richard C. Hoagland ever explaining the number six six six?
+Yeah, and he's going to give. They're going to give you a mark, and you will be slaves.
+
+[00:28:30] Art Bell:  
+Yeah.
+
+[00:28:30] Caller 5 (Vince):  
+It's like the Antichrist in Revelations.
+
+[00:28:33] Art Bell:  
+Well, yeah.
+
+[00:28:35] Caller 5 (Vince):  
+And it kind of got me to thinking. Did you do you ever recall Richard C. Hoagland ever explaining the number six six six?
 
 [00:28:43] Art Bell:  
 No, I think that's one number he's not publicly tackled.
@@ -604,7 +616,13 @@ Hello.
 Hello.
 
 [00:47:51] Caller 13 (Alex):  
-Hello. Yes.
+Hello.
+
+[00:47:52] Art Bell:  
+Hello.
+
+[00:47:52] Caller 13 (Alex):  
+Yes.
 
 [00:47:53] Art Bell:  
 Yes.
@@ -1042,7 +1060,13 @@ Who do they imagine put them there?
 Ah, you'll laugh too. Uh, the Hohokam, they think, did.
 
 [01:03:57] Art Bell:  
-Really? No, I'm not laughing.
+Really?
+
+[01:03:57] Caller 19:  
+Mm-hmm.
+
+[01:03:58] Art Bell:  
+No, I'm not laughing.
 
 [01:03:59] Caller 19:  
 So, but yeah, something my I rode by one time, just out my my travels, and saw it, looked at it, thought, oh, this is interesting. And then looking at the map and thought about it.
@@ -2539,7 +2563,13 @@ Las Vegas. All right.
 And I had a question for Miss Sylvia. I was wondering what it you know feels like wondering if you're going to get the organ when you're on the list, and that just seems like it'd be too much to even contemplate.
 
 [02:30:09] Art Bell:  
-Well, with a weak heart already, yeah, I see what you mean. Yeah. That the tension of waiting.
+Well, with a weak heart already, yeah, I see what you mean.
+
+[02:30:12] Caller 29:  
+Yeah.
+
+[02:30:13] Art Bell:  
+That the tension of waiting.
 
 [02:30:15] Claire Sylvia:  
 It was difficult. It was very difficult, but I took it each day at a time, and lived with a sense of that I wasn't really waiting. That I lived the fullest that I could each day because I never really knew if it was going to come.
@@ -2770,7 +2800,13 @@ You know, it would have been a very interesting experiment. Kirlian photography 
 Yeah, that's great. I wonder. Yes.
 
 [02:41:51] Art Bell:  
-East of the Rockies, you're on the air with Claire Sylvia. Hello. Hello. Yes, sir.
+East of the Rockies, you're on the air with Claire Sylvia. Hello.
+
+[02:41:55] Caller 35 (Bob):  
+Hello.
+
+[02:41:56] Art Bell:  
+Yes, sir.
 
 [02:41:57] Caller 35 (Bob):  
 Yeah, this is Bob calling from Detroit.

@@ -188,7 +188,13 @@ That's part of the way I make it work. I also investigate my cases thoroughly. I
 Wow!
 
 [00:16:02] Debbie Anderson:  
-Candle and and ask that my client be given every advantage, consideration possible.
+To burn a candle and ask that my client be given every-
+
+[00:16:09] Art Bell:  
+Advantage?
+
+[00:16:10] Debbie Anderson:  
+Consideration possible.
 
 [00:16:13] Art Bell:  
 Yes, and how many judges who were looking like they were going to rule against you had strokes before they could?
@@ -1013,13 +1019,13 @@ All right. Let's make this a rolling conversation, Barbara, on Skype. You're on 
 Hi, Barbara.
 
 [01:07:20] Caller 4 (Barbara):  
-You hear me?
+Hi, can you hear me?
 
 [01:07:21] Art Bell:  
 Yes, we hear you.
 
 [01:07:22] Caller 4 (Barbara):  
-Yes, to that. Okay. This is a very interesting show, and I have a lot of interest in the whole witch thing, partly because I've been very interested in it since I was a child. I kind of always thought I was a witch, and I don't know if that's fantasy, but I do have strong ESP. I live by it. I have dreams that come true on occasion. I have a lot of interaction with ghosts, and I don't know if that has anything to do with witches or not. But I listen to their advice. I'm never sure if that's what I'm doing.
+Hate to ask you that. Okay. This is a very interesting show, and I have a lot of interest in the whole witch thing, partly because I've been very interested in it since I was a child. I kind of always thought I was a witch, and I don't know if that's fantasy, but I do have strong ESP. I live by it. I have dreams that come true on occasion. I have a lot of interaction with ghosts, and I don't know if that has anything to do with witches or not. But I listen to their advice. I'm never sure if that's what I'm doing.
 
 [01:07:58] Art Bell:  
 You listen to the advice of ghosts?
