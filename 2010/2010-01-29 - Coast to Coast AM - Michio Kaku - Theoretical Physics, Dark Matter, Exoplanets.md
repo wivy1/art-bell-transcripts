@@ -286,10 +286,16 @@ Or effectively bend space.
 That's right. You can- we're bending space either by curling it up, compressing it in the forward direction, expanding it in the backward direction, or actually drilling a hole right through the carpet, a shortcut, and that's called a wormhole. And by the way, on the TV series that I host, Sci-Fi Science on the Science Channel, every Tuesday at 10, it airs. It's a weekly show, and we actually animated this process. We actually brought in physicists from Princeton and different places, and we showed with animation how a warp drive engine would look like. And we actually built using graphics a hypothetical warp drive engine on the program.
 
 [00:50:31] Art Bell:  
-Again, that's the Science Channel. Science Channel, right? Science, right?
+Again, that's the Science Channel.
+
+[00:50:35] Michio Kaku:  
+Science Channel, right.
+
+[00:50:35] Art Bell:  
+Sci-Fi Science, right?
 
 [00:50:36] Michio Kaku:  
-Or Discovery Channel. Some places.
+Or Discovery Channel in some places.
 
 [00:50:37] Art Bell:  
 Tuesday night at 10.
@@ -889,7 +895,10 @@ But is it possible a cat was sensing something that our instruments simply haven
 Well, it's conceivable, but again, you know, science deals with measurable quantities that are reproducible. Right. It's hard to reproduce that experiment because people only die once, and so. But again, if people wanted to study this, they would put this cat in a hospital, and of course, all the patients would run for their lives. But you know, in a ward where they had terminally ill people, perhaps you can experiment with this under controlled conditions. So it's hard to say unless you have a controlled environment like the emergency ward of a hospital.
 
 [02:25:15] Art Bell:  
-Well, in this new quantum world, it's hard to say impossible. Period.
+Mm-hmm. Well, in this new quantum world, it's hard to say impossible. Period.
+
+[02:25:18] Michio Kaku:  
+Mm-hmm.
 
 [02:25:19] Art Bell:  
 Okay, to Dallas, Texas, and Tony. Hi, you're on the air, Tony.
@@ -962,6 +971,9 @@ Okay. Thank you. Thank you very much.
 
 [02:37:16] Art Bell:  
 Good night, my friend.
+
+[02:37:17] Michio Kaku:  
+Mm-hmm.
 
 [02:37:18] Art Bell:  
 All right, there you have it. That's one of the great minds of the universe. I will- well, I can actually tell you when I'll see you again. It'll be Sunday evening in the U.S., Monday afternoon here in Manila, Philippines. So, from Southeast Asia, I'm Art Bell. Good night, all.

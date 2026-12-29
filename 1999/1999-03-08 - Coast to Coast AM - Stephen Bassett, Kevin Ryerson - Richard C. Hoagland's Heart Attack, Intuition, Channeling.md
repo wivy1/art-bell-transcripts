@@ -93,10 +93,10 @@ Right.
 Is that the one thing I learned is this is not a fair game. It is a rigged game with an unbalanced playing field. There aren't enough degrees. There is no college you can graduate from. There are no prizes, Pulitzers, Nobels. There is not enough accolades that you could ever accrue that would give you full credibility in the eyes of the mainstream. The moment you are in this field, you are fundamentally ghettoized. They have created an intellectual pogrom around this, and we are all the same. And then they stand on the walls of this ghetto and they look down upon us and watch us fight among them, among ourselves, and say, "Boy, have we done a great job." John Mack had every credential he could possibly have, and they tried to destroy him. And so, for us to attack each other over our approaches or our mistakes or some chink in our positions is wasteful. It's destructive, and it completely plays into the hands of those people in the government that are determined to keep the public out of this issue until they are ready, whenever that is, God knows when. And until we decide to put an end to this, this is going to go on. There's going to be more heart attacks, more divorces, more illnesses, more cancers, more God knows what. And it's simply ridiculous.
 
 [00:28:49] Art Bell:  
-Stephen,
+Stephen, I-
 
 [00:28:49] Stephen Bassett:  
-I wish. Sorry to get upset, Art, but I really am upset about this. I guess Dick's illness has just brought it to a head. But believe me, Dick isn't the first person to suffer in this way. There's going to be more, and I just had to speak my mind on it.
+I wish- I'm sorry to get upset, Art, but I really am upset about this. I guess Dick's illness has just brought it to a head. But believe me, Dick isn't the first person to suffer in this way. There's going to be more, and I just had to speak my mind on it.
 
 [00:29:02] Art Bell:  
 I appreciate it, Stephen. Thank you for coming on.
@@ -1157,7 +1157,13 @@ Ah, good evening, Art and Kevin. Oh. First, don't hey, can you hear me?
 Yes.
 
 [02:07:38] Caller 9:  
-Okay, yeah, I was on my cell phone, so I thought I might have went out. I well, I have a question for the guests. First of all, I wanted to say I'm praying for Richard, and the world's a much more interesting place with him in it.
+Okay, yeah, I was on my cell phone, so I thought I might have went out. I well, I have a question for the guests. First of all, I wanted to say I'm praying for Richard,
+
+[02:07:46] Art Bell:  
+Thank you.
+
+[02:07:46] Caller 9:  
+And the world's a much more interesting place with him in it.
 
 [02:07:48] Art Bell:  
 Yes, it is.
@@ -1289,13 +1295,7 @@ Mm-hmm.
 But I believe there's a lot. I guess I would call it on the left wing of this type of thing, on the opposite side of the right wing religious groups who are saying that you know trying to pull down the ecological movement. Is that I think it may be a little on the arrogant side to presume that we can really affect the Earth in any really in any real significant.
 
 [02:15:06] Art Bell:  
-All right, all right, caller. Caller, caller, caller. Hold on. Your point is well taken. There is extremism on both sides. However, I think you are correct that it is arrogant of us to presume that we could destroy the world. We will not destroy the world. It was here long before we began to walk upon it. It will be here.
-
-[02:15:26] Kevin Ryerson:  
-Wait.
-
-[02:15:26] Art Bell:  
-It will be here long after we no longer walk upon it. What we can do, what humanity can do, is to ruin our chances to continue to walk on the Earth. After we're gone, it will continue to go around.
+All right, all right, caller. Caller, caller, caller. Hold on. Your point is well taken. There is extremism on both sides. However, I think you are correct that it is arrogant of us to presume that we could destroy the world. We will not destroy the world. It was here long before we began to walk upon it. It will be here. Wait. It will be here long after we no longer walk upon it. What we can do, what humanity can do, is to ruin our chances to continue to walk on the Earth. After we're gone, it will continue to go around.
 
 [02:15:41] Caller 11:  
 Right. So basically, we're not the. I guess it's a terminology thing that kind of grates me a little bit because it plays on the fears that really.

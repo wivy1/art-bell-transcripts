@@ -1661,7 +1661,19 @@ All right, what is the speculation there about what this damn thing is?
 Well, there's there are those of us you know who think that something exists, some kind of mutated vampire bat or something, and then there are some people right now in the Mexican media, saying that it's just an invention of the Mexican government, so that people have something else to think about besides, you know, the economic difficulties.
 
 [01:38:24] Art Bell:  
-Yes. Let me ask you about those, as long as I've got you. Yeah. I was in Mazatlan. Yeah. Not long ago.
+Yes. Let me ask you about those, as long as I've got you.
+
+[01:38:27] Caller 13 (Enrique):  
+Yeah.
+
+[01:38:27] Art Bell:  
+I was in Mazatlan.
+
+[01:38:29] Caller 13 (Enrique):  
+Yeah.
+
+[01:38:29] Art Bell:  
+Not long ago.
 
 [01:38:30] Caller 13 (Enrique):  
 Mm-hmm.
@@ -2150,7 +2162,13 @@ Well, see, I don't know. It washed up on the lake, and some kids found it, threw
 You've got to be kidding. And they've detected. The caller said they've detected some sort of heartbeat or something.
 
 [01:57:27] Caller 22:  
-Yeah, there's vital signs. What? And I don't understand, but I want to get the. Basically, the news thinks that it's a hoax, but they're not letting anyone see it right now in quarantine.
+Yeah, there's vital signs.
+
+[01:57:28] Art Bell:  
+What? What?
+
+[01:57:29] Caller 22:  
+And I don't understand, but I want to get the. Basically, the news thinks that it's a hoax, but they're not letting anyone see it right now in quarantine.
 
 [01:57:43] Art Bell:  
 And where is it exactly?

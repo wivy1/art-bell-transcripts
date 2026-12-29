@@ -1189,13 +1189,13 @@ Well, for one, my occipital bone in our accident was seriously damaged, and I ha
 Yeah.
 
 [01:07:58] Caller 16 (Nicholas):  
-And according to at least the doctors, I was not supposed to regain sight because once that bone is damaged and the trauma to the optic nerve and so forth-but regain
+And according to at least the doctors, I was not supposed to regain sight because once that bone is damaged and the trauma to the optic nerve and so forth-
 
-[01:08:10] Art Bell:  
-Sight.
+[01:08:09] Art Bell:  
+But you regained sight.
 
 [01:08:11] Caller 16 (Nicholas):  
-I regain sight, and
+I regained sight, and-
 
 [01:08:12] Art Bell:  
 Well, what does that have to do with being the Antichrist?

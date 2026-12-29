@@ -228,10 +228,10 @@ Our weather's erratic up here in Ontario as well. We had a late winter, and it s
 I'm sorry to hear that. I don't think that you know. I have so many people tell me, including my own wife, that it's cold that causes cold. Well, it's not. It's viruses. But I suppose cold can make you a little more susceptible to a virus.
 
 [00:29:39] Caller 5 (Mike):  
-It depletes your immune system. Yeah,
+It depletes your immune system.
 
 [00:29:41] Art Bell:  
-Yeah.
+Yeah, yeah.
 
 [00:29:42] Caller 5 (Mike):  
 These climatic changes we're having. I've been pondering these thoughts about maybe some causes. What would stimulate it? Mars passing by at its closest point arc in 60,000 years keeps coming back to me. And what about a tractor pull effect on the Earth that would bring it slightly closer to the sun, not enough to burn it to a crisp, but more than less than the 98 million miles of the orbit that we've had for quite some time, and maybe it is a cycle that we're going through.
@@ -1017,10 +1017,16 @@ So if you're concerned about bird flu, go to your grocery store, go to your wher
 Okay, got it, and we appreciate it. Thank you. West of the Rockies, Mary in Utah, you're on the air with John.
 
 [02:10:10] Caller 13 (Mary Michael):  
-Hi, John, and Art, this is Mary Michael, and I grew up with a series of earthquakes in Salt Lake City, you know, years ago. We're right on the Wasatch Fault, and they keep saying we expect one every day, but that's only local. I listen to this program every night, and I've never heard anybody say anything about Utah. Have you?
+Hi, John, and Art.
+
+[02:10:12] John Jay Harper:  
+Hello.
+
+[02:10:12] Caller 13 (Mary Michael):  
+This is Mary Michael, and we- I grew up with a series of earthquakes in Salt Lake City, you know, years ago. We're right on the Wasatch Fault, and they keep saying we expect one every day, but that's only local. I listen to this program every night, and I've never heard anybody say anything about Utah. Have you? Or is-
 
 [02:10:39] John Jay Harper:  
-Or I have not, but maybe Art has.
+Well, I have not, but maybe Art has.
 
 [02:10:41] Caller 13 (Mary Michael):  
 I don't know if you have, Art, or not either, but I did read an article that we were once Lake Bonneville, you know, and I've been to Moab, Utah, and found seashells and you know all these kinds of things.
@@ -1098,7 +1104,10 @@ There you go, wild card line, Eric. I think in Grand Rapids, you're on with John
 Hi, Art and John.
 
 [02:15:46] Art Bell:  
-Hello,
+Hi.
+
+[02:15:46] John Jay Harper:  
+Hello.
 
 [02:15:46] Caller 16 (Eric):  
 Third time caller. I just had a couple questions for you. I was pursuant and seemingly in line with other civilians and people online. What are your thoughts on about the implications of attacks on satellites, affecting not only the civilian functions like banking, cell phones, etc., but the possibility affecting serious military functions, as far as like target acquisition and?
@@ -1271,13 +1280,16 @@ These tags?
 Yeah, the RFID tags.
 
 [02:31:41] Caller 21 (Greg):  
-Yes, it's an ink or tag or whatever they want to call it.
+Yes, sir, it's a ink or tag or whatever they want to call it.
+
+[02:31:44] John Jay Harper:  
+Art-
 
 [02:31:44] Art Bell:  
-Okay,
+Okay.
 
 [02:31:45] John Jay Harper:  
-Will know more about that than I do. Yes, I'm aware of it, but I don't know anything more than that.
+Art will know more about that than I do. Yes, I'm aware of it, but I don't know anything more than that.
 
 [02:31:49] Art Bell:  
 Well, I'm also aware of it, but I'm not necessarily aware of what the specific danger associated with it is. So I'll leave it at that. First-time caller line, Bob in Seattle. You're on with John.

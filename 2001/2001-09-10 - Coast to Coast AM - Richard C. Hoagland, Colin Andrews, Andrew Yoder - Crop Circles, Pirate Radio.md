@@ -2577,10 +2577,22 @@ Let's go a little closer home. You remember a few years ago before you went to t
 Yeah.
 
 [02:39:21] Caller 6:  
-I won't call it. I won't call it vacation.
+I won't call it - I won't call it retirement or anything,
 
 [02:39:23] Art Bell:  
-Right. My vacation. Yeah. Sounds good to me. My vacations are disasters. All right. Yes. What about it?
+Vacation.
+
+[02:39:23] Caller 6:  
+Right? Vacation.
+
+[02:39:24] Art Bell:  
+My vacation, yeah.
+
+[02:39:25] Caller 6:  
+That sounds good to me.
+
+[02:39:26] Art Bell:  
+My vacations are disasters. All right. Yes. What about it?
 
 [02:39:29] Caller 6:  
 I loved when you came back, by the way.

@@ -63,7 +63,13 @@ This is a long time ago, right? You're older than that now, right?
 That's correct. I'm 52.
 
 [00:10:34] Art Bell:  
-Oh, okay. So it's a long time ago. Continue.
+Fif- oh, okay.
+
+[00:10:35] Adam Ambrose:  
+So -
+
+[00:10:35] Art Bell:  
+So it's a long time ago. Continue.
 
 [00:10:37] Adam Ambrose:  
 It is. Yes, I do have quite a vivid recall of it. However, I do have a good memory, and this left a really strong impression on me. This particular memory.
@@ -443,7 +449,19 @@ So I'm in this lecture. I'm not really paying attention. And as I said, for 37 y
 So he's talking about consciousness. And in 2012, I couldn't have cared less about consciousness. I couldn't have spelled the word. I had no interest in it whatsoever. And suddenly, what happened was, I, as I said, I had chased the Canadian government. The early 1950s. There is a top secret Canadian government document that I had quoted. Stanton Friedman has quoted, and we've talked about it endlessly. It's a legitimate top secret Canadian government document from November of 1950, where the Canadians go to the Americans and they're asking the American officials, "What's the deal with flying saucers?" And they're told, "Flying saucers are for real. It's the most highly classified subject in the United States. There's a small group headed by Dr. Vannevar Bush, who's trying to figure out what's going on, and that the subject is of tremendous significance to the Americans." When this download, the first piece of the download came to me, it was the very next line in that document, and the very next line in the document said, and we were also told by American officials that other things might be associated with the flying saucers, such as mental phenomena, and the Americans aren't doing very well because they said if we're working on the problem, they're willing to exchange credentials and talk to us, and this is through classified channels. And suddenly I realized that this was very important because in 1950 there was nobody talking to aliens. The first contactees would not appear until a couple days after the detonation of the hydrogen bomb in November of 1952. The first abductees were not Betty and Barney Hill. That was in the 1960s. In 1950, November 1950, nobody was claiming to be talking to aliens.
 
 [00:43:38] Art Bell:  
-Okay, I'm going to have to ask you. Slow down. Slow down. Yeah. Just slow down. I want you to back up a little bit. What you said was exceptional about the communication to the Canadian government officials. So I'm going to ask you.
+Okay, I'm going to have to ask you. Slow down. Slow down.
+
+[00:43:42] Grant Cameron:  
+Yeah.
+
+[00:43:42] Art Bell:  
+Just slow down. I want you to back up a little bit.
+
+[00:43:45] Grant Cameron:  
+Yeah.
+
+[00:43:45] Art Bell:  
+What you said was exceptional about the communication to the Canadian government officials. So I'm going to ask you.
 
 [00:43:52] Grant Cameron:  
 Yeah.
@@ -623,7 +641,13 @@ I will.
 Do you see any positive aspects to this? I would say that he has his he sees that there are some positive aspects to this. To me it's it to me it's very important that what these people are doing. I when I did my first consciousness lecture in Phoenix, Arizona, I had a woman. I don't know if you've ever gone into the life between life stuff of Dr. Michael Newton, who did 7,000 regressions of people and took them into their between lives. I had a woman who went and did one of these regressions after she heard my lecture, and in that regression, she was asked, "Did you volunteer to be an experiencer?" She said, "I didn't volunteer. I earned it. I worked hard to be in this position." That this is. I see these people as very high level people. They're bringing a message to the world. They're doing something to me that's very valuable. And but we've come to the world. If you believe in reincarnation, we've come to the world to do something. We've got some sort of lesson to do. And so I see that part. I don't see really much random. I don't think I randomly saw UFOs in the wrong place at the wrong time or the right place at the right time. That's why I say, if you see a UFO, you're part of the game. That you're part of what this whole thing's all about.
 
 [01:00:17] Art Bell:  
-I wonder if I am. I do. I mean, in a way, when you think about it, it drove me. The experience drove me much harder to talk about all this kind of thing. So maybe you're right. I don't know.
+I wonder if I am. I do.
+
+[01:00:20] Grant Cameron:  
+Yeah, well,
+
+[01:00:20] Art Bell:  
+I mean, in a way, when you think about it, it drove me. The experience drove me much harder to talk about all this kind of thing. So maybe you're right. I don't know.
 
 [01:00:31] Grant Cameron:  
 Yeah, well, you've had your thing. You've done a major mission in getting the word out and getting people talking about it. And I think that's all they're trying to do is they're trying to get people to talk about it. I firmly believe that if there are as many civilizations as we now sort of guess that there might be in the universe, like billions or trillions of civilizations that are running around, they may have done this a thousand times on a thousand different planets. They know exactly what they're going to do because if you take a look at the pattern, you will see that I've been in this a long time. You've been in this a long time. I know in 1975 what happened then doesn't happen now. We have we had landing traces in the 1970s where they land and they leave the pod marks and the burned grass doesn't happen anymore. In those days there was people seeing aliens looking out windows of crafts doesn't happen anymore. That the patterns have all changed. We had foo fighters during World War II. What happened to the foo fighters? Where did they go? In after World War II we had the green fireballs. What happened to the green fireballs?
@@ -903,13 +927,13 @@ Yes.
 And you know that once you've got the bug, you.
 
 [01:31:17] Art Bell:  
-Yeah, but again, Grant, I'm telling you, he has changed. He has dropped.
+Yeah, but again, Grant, I'm telling you, he has changed. He has dropped -
 
-[01:31:22] Grant Cameron:  
-Okay.
+[01:31:21] Grant Cameron:  
+Yeah. Okay. Yeah.
 
-[01:31:22] Art Bell:  
-Yeah. Okay. It's like he came to some conclusion, Grant, and then he switched. Now, I'd love to have Bob, and I would love to get Bob to ask him that question.
+[01:31:23] Art Bell:  
+It's like he came to some conclusion, Grant, and then he switched. Now, I'd love to have Bob, and I would love to get Bob to ask him that question.
 
 [01:31:33] Grant Cameron:  
 Yeah,
@@ -1187,7 +1211,13 @@ Okay.
 I just have a question for you, actually.
 
 [01:48:10] Art Bell:  
-For me? Oh, you've got to have something for my guest.
+For me?
+
+[01:48:11] Caller 1:  
+I'm, uh -
+
+[01:48:12] Art Bell:  
+Oh, you've got to have something for my guest.
 
 [01:48:14] Caller 1:  
 Well, I'm, I was just a big fan of your show, and I used to listen to it on satellite. And I was wondering if there was ever a chance that you're going to go back to satellite radio.
@@ -1702,13 +1732,19 @@ All right. This is Guy in Amarillo, Texas.
 Amarillo. Okay.
 
 [02:23:38] Caller 13 (Guy):  
-Yeah. I wanted to know. Terence McKenna came up earlier, and he talks about in some of his DMT explorations running into what he describes as self-transforming machine elves.
+Yeah. I wanted to know. Terence McKenna came up earlier, and he talks about in some of his DMT explorations running into what he describes as self-transforming
 
-[02:23:54] Art Bell:  
+[02:23:53] Art Bell:  
+Right.
+
+[02:23:53] Caller 13 (Guy):  
+machine elves.
+
+[02:23:55] Art Bell:  
 Right.
 
 [02:23:55] Caller 13 (Guy):  
-Right. And I wonder if maybe Grant thinks that might be a more accurate or better way of thinking about or conceiving of aliens.
+And, and I wonder if maybe Grant thinks that might be a more accurate or better way of thinking about or conceiving of aliens.
 
 [02:24:04] Art Bell:  
 Okay, actually, it's a superb question, Grant. There are plenty of people who think that some drugs are a key to the kind of realms that you've been talking about. Yeah, it is worth a comment. And what do you say?

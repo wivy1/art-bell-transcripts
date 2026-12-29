@@ -475,7 +475,19 @@ That's right. That's right. That's exactly right. Now, talk to me about the bank
 That's very much a function of public perception. Let me-
 
 [00:45:14] Art Bell:  
-Let's use CNN. CNN ran a survey that will sort of bolster us here, so we can talk about this. Okay. CNN said that 47% of the American people surveyed, big survey, plan to go and withdraw extra money. They didn't say how much from the bank for Y2K. If that happens, what happens?
+Let's use CNN. CNN ran a survey that-
+
+[00:45:17] Gary North:  
+Yeah.
+
+[00:45:17] Art Bell:  
+Will sort of bolster us here, so we can talk about this.
+
+[00:45:22] Gary North:  
+Okay.
+
+[00:45:23] Art Bell:  
+CNN said that 47% of the American people surveyed, big survey, plan to go and withdraw extra money. They didn't say how much from the bank for Y2K. If that happens, what happens?
 
 [00:45:41] Gary North:  
 The American Red Cross has released a Y2K related document telling people what they ought to do, and it's a traditional kind of thing, like they would give you if you were going to go through a hurricane. The trouble is, it's the same hurricane's going to hit everywhere on Earth on the same day. That's the problem. It's a big, big hurricane, and the Red Cross has said, as a number of organizations, responsible type, conservative organizations, has said, well, you better get a few days of cash. Well, let's talk about that, Art.
@@ -954,7 +966,7 @@ Good morning, everybody. I'm Art Bell, and my guest is Gary North. The subject i
 Thanks, Art.
 
 [01:37:34] Art Bell:  
-Gary, I have think I'm going to get in trouble for you know some of the things I'm saying. I probably will, but I'm telling you, and you must go through the same exact throes of internal moral dilemma about what to say and what not to say. And you must have done that some time ago. You're way ahead of me. So, what did you go through, and what did you?
+Gary, I half think I'm going to get in trouble for you know some of the things I'm saying. I probably will, but I'm telling you, and you must go through the same exact throes of internal moral dilemma about what to say and what not to say. And you must have done that some time ago. You're way ahead of me. So, what did you go through, and what did you?
 
 [01:38:02] Gary North:  
 Well, the everybody goes through some stages of Y2K denial and awareness, and then action. Mine happened rather fast, as I have said in the past, because a particular friend, old Arkansas Bill, laying down the rules to me on what Medicaid problems he expected, and that convinced me because he's a first-rate marketer. He's a friend. I have no reason to think that he's not telling the truth.

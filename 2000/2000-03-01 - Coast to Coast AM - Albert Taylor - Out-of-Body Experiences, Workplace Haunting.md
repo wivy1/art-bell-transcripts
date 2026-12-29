@@ -2430,16 +2430,22 @@ That's what I share with them. Okay,
 But but you seem to imply that the deed, when it was done, was done outside the realm of this person's normal spiritual existence.
 
 [02:16:55] Albert Taylor:  
-Well,
+Well, these are the questions they're asking -
 
 [02:16:56] Art Bell:  
-That's what your statement sounded like.
+I mean, that's what your statement - that's what your statement sounded like.
 
 [02:16:59] Albert Taylor:  
-This is the question that they're asking me:
+This is the question that they're asking me, is that they feel that -
 
 [02:17:01] Art Bell:  
-Is that they feel that? Then, if that's true, why would they then be held karmically responsible for that?
+So then, if that's true,
+
+[02:17:04] Albert Taylor:  
+And -
+
+[02:17:04] Art Bell:  
+Why would they then be held karmically responsible for that?
 
 [02:17:08] Albert Taylor:  
 Well, I don't think that that is true necessarily. I think everything we do, we have, we are. We're not passengers. We initiate action. Karma. The definition of karma is action. It could be positive or negative action. Karma itself is not a negative thing. So we have free will, and because of whatever weaknesses we may have, desires, wants, or whatever, we can sacrifice those actions. Instead of doing the right thing, we can try because of our those motivations. We can act negative negatively. So that's something that we have we hold total responsibility for. And just because an individual feels differently now after they've committed a heinous crime or an act, doesn't mean that now I'm shrugging off all responsibility, and I, you know, the devil made me do it, like Flip Wilson used to say.

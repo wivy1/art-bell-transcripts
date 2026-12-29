@@ -331,14 +331,23 @@ Yeah, you called. I had just finished the last scan when you called the first ti
 [00:25:02] Art Bell:  
 Incredible luck.
 
+[00:25:02] Steve Smith:  
+Pretty good timing.
+
 [00:25:03] Art Bell:  
-It was really good timing. Steve, thank you, and please for me, thank your brother Randy.
+It's really good timing. Steve, thank you, and please for me, thank your brother Randy.
 
 [00:25:09] Steve Smith:  
 I'll do it. Thanks for having me.
 
 [00:25:10] Art Bell:  
-Take care, my friend. Okay. All right. So there you are. There's your follow-up, folks. We'll see where it goes from there. No, I report stories. I don't make them up. So there's your evidence. There's your follow-up, and we'll see where it goes.
+Take care, my friend.
+
+[00:25:11] Steve Smith:  
+Okay.
+
+[00:25:12] Art Bell:  
+All right. So there you are. There's your follow-up, folks. We'll see where it goes from there. No, I report stories. I don't make them up. So there's your evidence. There's your follow-up, and we'll see where it goes.
 
 Let's see what is going on in the world. At least 76 killed as Hindu rioters attack Muslims. It was in a Muslim neighborhood in India Thursday. Kept firefighters away for a number of hours. At least 76 died in a revenge attack. So it goes on. An autopsy confirmed today the body of a child found in the a desert town that is is that in fact of seven-year-old Danielle van Dam disappeared from home a month ago. So that is now confirmed. Down in Cuba, the prisoners we have there from Afghanistan, about two thirds of them at least are on a hunger strike. Throwing things around and on a big hunger strike, and I don't know. They were chanting God is great in Arabic. It is their first mass protest since arriving, and I say let them strike and strike and strike and strike. Solve a problem, right? An Air India jetliner carrying nearly 400 people was shadowed by jet fighters all the way to New York today. Turned out to be nothing though. Somebody was thought to be on a list of known terrorists or wanted, most wanted terrorists, but so they just got a nice. Can you imagine being a passenger in a jet and looking out your window and seeing an F-16 on your wingtip, or just behind you, or just ahead of you, or probably all of the above? That would be, you know, you'd probably ring the little thing and say, "Excuse me, stewardess, could you?" And she'd say, "No, I can't." And then you'd sit there and have a pretty troubled flight. I imagine the rest of the way, huh?
 
@@ -393,10 +402,10 @@ Clinical death, like Leonardo going down, DiCaprio Titanic. When I came out, my 
 Oh my God. Can you document this?
 
 [00:34:32] Caller 1 (Sage):  
-Yeah, I yeah yeah it caused me my relationship and a lot of other things. But
+Yeah, I yeah yeah it caused me my relationship and a lot of other things.
 
 [00:34:38] Art Bell:  
-I mean, do you have medical records?
+But I mean, do you have medical records?
 
 [00:34:41] Caller 1 (Sage):  
 Ah, only of the people rescuing me, and but as far as like the actual cancer,
@@ -1144,7 +1153,13 @@ Okay. So he wanted to verify that they had seen these things. They had in their 
 Okay. All that's very impressive. Is there any other terrestrial way that Mr. Meier could have known all of this?
 
 [01:37:53] Michael Horn:  
-No, because first of all, we still don't know that Jupiter has seventeen moons. Right. We've come to sixteen. Maybe it's pronounced. Is it pronounced Io?
+No, because first of all, we still don't know that Jupiter has seventeen moons.
+
+[01:37:58] Art Bell:  
+Right.
+
+[01:37:58] Michael Horn:  
+We've come to sixteen. Maybe it's pronounced. Is it pronounced Io?
 
 [01:38:04] Art Bell:  
 Io's one moon, yes.
@@ -1237,13 +1252,19 @@ Good enough for me. That's what I consider a solid base of information. People c
 Right. And there's a lot of it.
 
 [01:41:43] Art Bell:  
-All right. Fine. Now, if you wouldn't mind, Michael, give us begin to give us information that pertains
+All right. Fine. Now, if you wouldn't mind, Michael, give us- begin to give us information that-
 
 [01:41:51] Michael Horn:  
-To now more.
+Pertains to now more?
 
 [01:41:52] Art Bell:  
-Well, now and the future. In other words, stuff that has not yet happened, but nevertheless is being warned about is warned the right word?
+Well, now and the future.
+
+[01:41:55] Michael Horn:  
+Sure.
+
+[01:41:55] Art Bell:  
+In other words, stuff that has not yet happened, but nevertheless is being warned about is warned the right word?
 
 [01:42:02] Michael Horn:  
 Yeah, I think it is. It's a simple, accurate word. It's kind of like we're being nudged. Hey, folks, if you want to wake up, because their thing is, if we want to destroy ourselves, no one's going to come and there's not going to be a liftoff. No one's coming to save us. We own our consequences of our own actions. So let me give you something that seemed to be, you know, because a lot of people say, "well, why don't they help us with these things?" Here's something they told Meier in '94 about mad cow disease, and they said that these BSE pathogens cannot be destroyed through the temperature methods that we're currently using. That we actually have to look at temperatures that are anywhere between 1,228 degrees Fahrenheit and 1,768 degrees.
@@ -1798,11 +1819,20 @@ So people can get it from your site, or they can probably go to Amazon, or you k
 [02:29:02] Michael Horn:  
 They'll probably get it quicker from the publishers because they're sitting there with boxes of them and they want to ship them out.
 
+[02:29:06] Art Bell:  
+Yeah, yeah, yeah.
+
 [02:29:06] Michael Horn:  
 I guess that's the truth of the matter.
 
 [02:29:08] Art Bell:  
-Amazing book and a lot of really well detailed, high quality images in the book too. They didn't spare. They didn't skimp. Yeah, they really didn't skimp. In a lot of books, you can never get anywhere close to these kind of color images.
+Amazing book and a lot of really well detailed, high quality images in the book too. They didn't spare-
+
+[02:29:16] Michael Horn:  
+They didn't skimp.
+
+[02:29:17] Art Bell:  
+Yeah, they really didn't skimp. In a lot of books, you can never get anywhere close to these kind of color images.
 
 [02:29:23] Michael Horn:  
 One last thing you should know: on Meier's website, they have a video that was done in 1981. If anybody doubts that Meier is taking pictures of real spaceships, this will do it for him. So I just say they can get there through `andyettheyfly.com`. Come on down, we're dealing here. I don't know. It's 2 in the morning on the West Coast, and you've been gracious to host my conversation with you.

@@ -1226,7 +1226,13 @@ To my guest last night, these things would have been, demons.
 Yes.
 
 [01:08:34] Art Bell:  
-He would say they're demons. Now, what do you really think they are? Demons? Actually, the spirits of the the Native Americans that were buried there. No. What is what is what is this man encountering?
+He would say they're demons. Now, what do you really think they are? Demons? Actually, the spirits of the the Native Americans that were buried there?
+
+[01:08:48] Katia Romanoff:  
+No.
+
+[01:08:48] Art Bell:  
+What is what is what is this man encountering?
 
 [01:08:52] Katia Romanoff:  
 Native Americans who have passed on have been disturbed and have unfinished business, and so they have not been stirred up into the ether, the gene pool mixed in and reborn. They are still a cluster of their original life form, their thoughts, their whole spirit. That almost as though we're still living in the flesh, but it isn't. It's not a demon. Demons and angels are terms that we assign through the centuries as we grapple with these unseen entities, these clusters of living people that are still left behind, even though they die. They have unfinished business.
@@ -2174,7 +2180,13 @@ Oh?
 And I need to mention that because we are getting a ton of emails right now from your listeners, and yes, our website is having some glitches, but they are being worked on as we speak this very moment.
 
 [02:09:25] Art Bell:  
-Well, if you give out your website address, it's linked, of course, from our website, and that's why you're getting the traffic. But if you give it out, good luck. Go right ahead. Be my guest. But-
+Well, if you give out your website address, it's linked, of course, from our website, and that's why you're getting the traffic.
+
+[02:09:30] Lauri Quinn Loewenberg:  
+Yes.
+
+[02:09:31] Art Bell:  
+But if you give it out, good luck. Go right ahead. Be my guest. But-
 
 [02:09:38] Lauri Quinn Loewenberg:  
 It is thedreamzone.com, and we are not getting a lot of the information that you people are sending in through the submit your dream page and the gift zone page. We are not getting that information. So please bookmark the site and keep checking back. We're very proud of it. We're just having a few minor

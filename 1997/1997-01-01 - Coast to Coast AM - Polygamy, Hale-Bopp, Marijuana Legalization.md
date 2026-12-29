@@ -667,16 +667,13 @@ Correct. Correct. A similar trick was used by the cotton industry to get cannabi
 Well, do you see any way that that is a constitutional law?
 
 [00:47:56] Caller 11 (Robert):  
-Not at all.
-
-[00:47:57] Art Bell:  
-Not at all.
+Not at all. Not at all.
 
 [00:47:59] Art Bell:  
 So, somebody could challenge it?
 
 [00:48:03] Caller 11 (Robert):  
-Yeah, that's true.
+Yeah, that's true. That's true.
 
 [00:48:04] Art Bell:  
 Somebody, for example, arrested for bigamy, could challenge it.
@@ -1294,10 +1291,7 @@ It's true. It's true, and before long, we'll probably have a vehicle that looks 
 Oh no, no, no, no way! But I thought they're just getting us used to seeing that shape.
 
 [01:12:35] Art Bell:  
-Ah. All right.
-
-[01:12:39] Art Bell:  
-Thank you very much.
+Ah. All right. Thank you very much.
 
 [01:12:40] Caller 19:  
 Good night.
@@ -2887,10 +2881,7 @@ Yeah.
 But that means you've got to travel outside Gillette to somewhere else?
 
 [01:54:07] Caller 38 (Wayne):  
-Yeah, it's no big deal to get out of Gillette, though.
-
-[01:54:10] Caller 38 (Wayne):  
-Not a bad thing. It's only a couple hours.
+Yeah, it's no big deal to get out of Gillette, though. Not a bad thing. It's only a couple hours.
 
 [01:54:12] Art Bell:  
 How many traffic lights do you have?
@@ -4388,6 +4379,9 @@ Yes, sir.
 
 [02:42:00] Caller 53 (Mike):  
 Another Tar Heel.
+
+[02:42:01] Art Bell:  
+Mm.
 
 [02:42:02] Caller 53 (Mike):  
 And I would like to say Happy New Year from Toby, Missy, Callista, and Spot. Toby is currently 15 pounds of tuxedo cat sitting in my lap.

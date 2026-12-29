@@ -305,10 +305,10 @@ What kind of telephone do you have?
 I'm working on that. What is this? This is a, I think, a 2-gigahertz phone.
 
 [00:39:50] Art Bell:  
-Really? It's not a cell, is it?
+Really?
 
-[00:39:52] Caller 8:  
-Is it a problem?
+[00:39:51] Caller 8:  
+It's, it's not a cell. Is it, is it a problem?
 
 [00:39:53] Art Bell:  
 I'm telling you, the state of our telephone production in the world right now is regrettable. Anyway, sir, proceed. We don't have a lot of time, so I'm okay.

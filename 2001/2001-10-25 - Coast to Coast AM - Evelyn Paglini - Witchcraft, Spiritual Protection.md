@@ -656,10 +656,16 @@ Bin Laden keeps saying Americans must leave Saudi Arabia, and I want your listen
 He's really screwing up because we're never going to do that.
 
 [00:38:07] Caller 11:  
-Yeah.
+Yeah. Well, that's my point.
 
 [00:38:07] Art Bell:  
-Well, that's never going to do that. And I wonder that's where the oil is. We'd kill him ten thousand times before we'd pull out of Saudi Arabia? Who are you kidding?
+We're never going to do that.
+
+[00:38:09] Caller 11:  
+And I wonder-
+
+[00:38:09] Art Bell:  
+That's where the oil is. We'd kill him ten thousand times before we'd pull out of Saudi Arabia? Who are you kidding?
 
 [00:38:17] Caller 11:  
 I wonder.
@@ -1862,13 +1868,22 @@ Okay. Now there's a mosque in L.A. Okay, King Fahd Mosque in Culver City. Sponso
 Well, what you would do is a black image candle, and if most of the congregation is male, then that would be the gender that you would use. And what you would be doing is causing exposure. In other words, confusion and exposure will give them away.
 
 [01:41:12] Caller 13 (Joe):  
-No, but so therefore you would be able to weed them out. If you want to identify them, how would you do this? That's what she just told me.
+No, but if you want to know who it is-
+
+[01:41:12] Evelyn Paglini:  
+And so therefore you would be able to weed them out.
+
+[01:41:15] Caller 13 (Joe):  
+If you want to identify them, how would you do this?
+
+[01:41:17] Art Bell:  
+Well, that's what he- she just told you.
 
 [01:41:18] Evelyn Paglini:  
-That's how I'm telling you that they have to cause them to be exposed, to make a mistake, to do something wrong, to cause a sin to themselves.
+That's how I'm telling you that they have to cause them to be exposed, to make a mistake, to do something wrong, to cause attention to themselves.
 
-[01:41:25] Caller 13 (Joe):  
-In front of you, like if I stand in front of the mosque.
+[01:41:24] Caller 13 (Joe):  
+In front of you? In front of you, like if I stand in front of the mosque.
 
 [01:41:28] Evelyn Paglini:  
 Yeah, either in front of you or by their actions. You don't care how and when it happens, as long as they're exposed, as long as they're rooted out.
@@ -2647,7 +2662,7 @@ Except they can arrive the same way, depending on how they're sent. East of the 
 [02:18:02] Caller 24:  
 Hello, Art.
 
-[02:18:03] Evelyn Paglini:  
+[02:18:03] Art Bell:  
 Hi.
 
 [02:18:03] Caller 24:  
@@ -2869,8 +2884,17 @@ Yeah, you try to add it up or try to figure out, you know, like how do I measure
 [02:25:05] Evelyn Paglini:  
 Keep a journal. It will start adding up.
 
-[02:25:06] Art Bell:  
-Yeah. There you are. Keep a journal. Good idea. Thank you. All right. Take care, sir. West of the Rockies. You're on the air with Dr. Evelyn Paglini.
+[02:25:06] Caller 28 (Keith):  
+Yeah.
+
+[02:25:07] Art Bell:  
+There you are. Keep a journal. Good idea.
+
+[02:25:09] Caller 28 (Keith):  
+Thank you.
+
+[02:25:10] Art Bell:  
+All right. Take care, sir. West of the Rockies. You're on the air with Dr. Evelyn Paglini.
 
 [02:25:15] Caller 29 (Diane):  
 This is Diane in Sacramento. Actually, Carmichael now. First of all, I did feel that power after she called up the names, and I wasn't expecting to because I was going around the apartment doing things, and I didn't even hear it very well.

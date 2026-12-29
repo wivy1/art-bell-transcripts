@@ -964,10 +964,22 @@ Right now.
 Sure.
 
 [00:47:05] Caller 17:  
-Cool.
+Cool. All right.
 
 [00:47:05] Art Bell:  
-All right. Well, no, wait. Let me count to three. One, two, three. All right, go now.
+Well, no, wait. Let me count to three. One, two-
+
+[00:47:08] Caller 17:  
+Two.
+
+[00:47:08] Art Bell:  
+Three.
+
+[00:47:09] Caller 17:  
+Three.
+
+[00:47:09] Art Bell:  
+All right, go now.
 
 [00:47:09] Caller 17:  
 Hey, all right. Well, you know, my prediction is that people are going to wake up and realize Barack Obama is not the savior that they all thought he was, and I think the liberal media pretty much just fed us the crap down our throat that they did, and that's what makes him look so pretty. But people are going to realize he's not the saint; he's not the one for the job, and there's better people out there that are better suited for it. And we're going to realize that here in the next couple years. But unfortunately, we're stuck with him.

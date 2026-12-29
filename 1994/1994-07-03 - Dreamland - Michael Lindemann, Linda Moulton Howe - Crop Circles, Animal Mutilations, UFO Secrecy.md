@@ -1604,7 +1604,13 @@ All right, I get the message.
 Can I comment on that?
 
 [02:03:16] Art Bell:  
-Yeah, please go right. It's a good one. And by the way, some of the people he mentioned are not at the center of the scientific community investigating this phenomenon. That is true. Go ahead, Michael.
+Yeah, please go right. It's a good one. And by the way, some of the people he mentioned are not at the center of the scientific community investigating this phenomenon, but-
+
+[02:03:23] Michael Lindemann:  
+That is true.
+
+[02:03:24] Art Bell:  
+Go ahead, Michael.
 
 [02:03:25] Michael Lindemann:  
 All right. Bottom line, I have great respect for Jacques Vallée. Jacques Vallée is an important, you might say, an almost a dissident voice in UFO research today. But he operates at an almost unique level of subtlety, and for that reason, he cannot be ignored. Even if he is making statements that make everybody angry, and he does that on a regular basis, but the fact is that Dr. Vallée is basically saying our, our analysis tends to be too simplistic, too linear, too Western scientistic. We are trying too hard to squeeze a round peg in a square hole. This ufology business is not a bunch of aliens that look approximately like us driving around in Toyota spacecraft. It isn't like that at all.

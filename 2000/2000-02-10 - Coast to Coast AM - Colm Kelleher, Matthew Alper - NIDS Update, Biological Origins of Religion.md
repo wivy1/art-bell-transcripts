@@ -208,10 +208,16 @@ This seems pretty convincing to me, and it sure does point away from the militar
 The alternative is definitely pretty interesting.
 
 [00:23:54] Art Bell:  
-Yeah, it's either got to be. I've gone over this a million times. Somebody or somebodies from elsewhere, or else when, or some other dimension. Any one of the above would be really interesting. Yeah.
+Yeah, it's either got to be. I've gone over this a million times. Somebody or somebodies from elsewhere, or else when, or some other dimension. Any one of the above would be really interesting.
+
+[00:24:11] Colm Kelleher:  
+Yeah.
+
+[00:24:11] Art Bell:  
+Yeah.
 
 [00:24:12] Colm Kelleher:  
-Well, we had a really going from the very, very large to the very, very small. We had another interesting case that we came up with recently, and it was in Utah, in that same area where the infamous ranch is. But this was not actually on the ranch; it was in the same area, because the ranch is located in an area that has probably for the last 50 years has had literally hundreds and possibly thousands of different different sightings. But this one happened in the morning on in November, 11 a.m. in the morning, when the rancher was just beside a water trough, he was just filling it with his hose when he noticed something brightly lit in the sky. It was moving pretty quickly down towards where he was sitting, right on the-
+Well, we had a really- going from the very, very large to the very, very small. We had another interesting case that we came up with recently, and it was in Utah, in that same area where the infamous ranch is. But this was not actually on the ranch; it was in the same area, because the ranch is located in an area that has probably for the last 50 years has had literally hundreds and possibly thousands of different different sightings. But this one happened in the morning on in November, 11 a.m. in the morning, when the rancher was just beside a water trough, he was just filling it with his hose when he noticed something brightly lit in the sky. It was moving pretty quickly down towards where he was sitting, right on the-
 
 [00:25:00] Art Bell:  
 Since we have not identified where this is, Colm, how far from the ranch?
@@ -684,13 +690,19 @@ Well, okay, what you confused me was when you said wire the brain. They have wha
 Now that's really interesting. So it is a specific part of the brain that responds to music.
 
 [01:08:43] Matthew Alper:  
-Oh yeah, yeah. For every cognitive function that we have, whether it's our language functions, and we also know this because we know that there are parts of the brain that, for instance, they're called aphasias. If they're damaged, then what it does is it affects that part of your consciousness. So for instance, you can have a language aphasia. It can happen whether a tumor might erupt in that region of the brain, any kind of damage during surgery, a gunshot.
+Oh yeah, yeah. For every cognitive function that we have, whether it's our language functions, and we also know this because we know that there are parts of the brain that, for instance, they're called aphasias. If they're damaged, then what it does is it affects that part of your consciousness. So for instance, you can have a language aphasia. It can happen whether a tumor might erupt in that region of the brain, any kind of damage during surgery,
+
+[01:09:10] Art Bell:  
+Right.
+
+[01:09:10] Matthew Alper:  
+A gunshot.
 
 [01:09:11] Art Bell:  
 Right.
 
 [01:09:12] Matthew Alper:  
-Right. And if you suffer damage to this part of the brain, you'll lose, for instance, your ability to comprehend certain words, or the way you can the manner in which you can comprehend words. So, for instance, certain linguistic aphasia, you might suffer a brain trauma, and be able to read words and understand words that you read, but not understand the same
+And if you suffer damage to this part of the brain, you'll lose, for instance, your ability to comprehend certain words, or the way you can the manner in which you can comprehend words. So, for instance, certain linguistic aphasia, you might suffer a brain trauma, and be able to read words and understand words that you read, but not understand the same
 
 [01:09:33] Art Bell:  
 Words as they're spoken. I've got the spirit of that. Can you cite even one case in which somebody had head trauma of any kind
@@ -1020,10 +1032,10 @@ No, but
 You know, it's it wouldn't matter what we called it. But there is such a thing in the spectrum. Yes.
 
 [01:22:53] Matthew Alper:  
-Again, it's a human. It's a contrived term. I see where he's going. He's saying, well,
+Again, it's a human. It's a contrived term. I see where he's going. He's saying-
 
 [01:22:57] Art Bell:  
-No, I haven't even...
+Well, no, I haven't even finished. I-
 
 [01:22:58] Matthew Alper:  
 By the fact that we perceive it and it's real, isn't the same true of God? I get it.
@@ -1125,9 +1137,15 @@ Okay.
 Really? Okay.
 
 [01:27:13] Matthew Alper:  
-I'm not sure. I think I might have missed something. His friend was in his arms, dying, and he said, "There's a suicide."
+I'm not sure. I think I might have missed something.
 
-[01:27:20] Art Bell:  
+[01:27:16] Art Bell:  
+Well, no, no-
+
+[01:27:16] Matthew Alper:  
+His friend was in his arms, dying, and he said, "There's a suicide-"
+
+[01:27:19] Art Bell:  
 No, no, no, no, no. His friend was dead when he found him. D E A D, dead, dirt, in your your terms.
 
 [01:27:28] Matthew Alper:  

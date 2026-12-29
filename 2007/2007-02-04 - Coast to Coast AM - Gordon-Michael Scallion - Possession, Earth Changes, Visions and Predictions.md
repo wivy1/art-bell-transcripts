@@ -1118,13 +1118,19 @@ Sure.
 And you know, there's no loss in it to give it a try.
 
 [02:03:27] Art Bell:  
-Okay, and
+Okay, uh, let's-
 
-[02:03:28] Gordon-Michael Scallion:  
-Your idea, your feedback idea, is an excellent one.
+[02:03:27] Gordon-Michael Scallion:  
+And your idea, your feedback idea, is an excellent one.
 
 [02:03:30] Art Bell:  
-Yeah, that's well, that's the way I can decide for myself, I guess, and a lot of others will take the same tack. They probably won't go and do it, but if I start getting a lot of emails saying, "Oh my God, it worked," then maybe we're really on to something, Gordon. So it's worth a shot. Yeah, feedback. Heather in Spokane, Washington. You're on with Gordon.
+Yeah, that's well, that's the way I can decide for myself,
+
+[02:03:34] Gordon-Michael Scallion:  
+Mm-hmm.
+
+[02:03:35] Art Bell:  
+I guess, and a lot of others will take the same tack. They probably won't go and do it, but if I start getting a lot of emails saying, "Oh my God, it worked," then maybe we're really on to something, Gordon. So it's worth a shot. Yeah, feedback. Heather in Spokane, Washington. You're on with Gordon.
 
 [02:03:52] Caller 12 (Heather):  
 Hi, Art. I have a specific question. When I do move my bed because the deviation of true magnetic north is that where because you know there's north and then your compass has a it deviates about oh 15 to 18 degrees. Is are we to be pointing the bed toward the magnetic north or true north?
@@ -1380,6 +1386,9 @@ I'm actually a music theory student, and I was wondering if we could discuss for
 
 [02:27:19] Gordon-Michael Scallion:  
 I believe that if we look at Bach, as a student, I'm sure you've been exposed to it, and I don't know how severe, but I believe that he, you know, we can use the old '80s analogy of channeling. I believe he literally channeled this music, and this music is what I would call music of the spheres. It's written in such a way that these notes literally electrify the body, the human body. It's a tune-up process. The only way I can describe it, and so you know, I think that's the key to it. I've played it on vinyl records. I've played it on digital music. I've even gone to live concerts, and in the order of the effectiveness, the live concert was the most effective. And I assume that's because the vibrations of all the instruments were right there.
+
+[02:28:15] Art Bell:  
+Mm-hmm.
 
 [02:28:15] Caller 19 (Tyler):  
 Can I add something to that?

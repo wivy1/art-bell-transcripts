@@ -1024,10 +1024,10 @@ They are not teaching a skill. Well, we're in another business after that. I'll 
 All right, dear Art, I'm sorry, but it seems to me that everyone, including you in this case, are confusing the issue about Courtney Brown and the fake photo. Ed Dames implies that all of the Courtney Brown remote viewing was false because the photo he received from the alleged professor was not was false rather, but the Courtney people were not remote viewing that photo. They were viewing the Ed, actually Chuck Shramek photo, which has not been shown to be a fake. Well, there's big argument about that, but it is true that what Courtney claimed to remote view was the Shramek photograph, not the one that he used as backup, that that has now been shown to be a fraud, but the Shramek photograph. Now, let me ask you this, in all fairness to Courtney, Ed, he did find something definitely anomalous and hollow. He said, following or near Hale-Bopp, you are describing a sphere, hollow.
 
 [01:35:08] Ed Dames:  
-I a
+A cylinder.
 
 [01:35:09] Art Bell:  
-Cylinder. A cylinder. I'm sorry.
+A cylinder. I'm sorry.
 
 [01:35:10] Ed Dames:  
 Affixed, affixed to the comet itself.
@@ -1345,7 +1345,13 @@ All right, sir. Where are you?
 I'm in Washington.
 
 [01:56:27] Art Bell:  
-D.C. or state? State. All right.
+D.C. or state?
+
+[01:56:29] Caller 3:  
+State.
+
+[01:56:30] Art Bell:  
+All right.
 
 [01:56:31] Caller 3:  
 Okay, I got a problem. For I'm 75 years old, and I have studied this remote viewing. I have thought about it. I read a book that that was written quite a while ago. The name of it is the Restricted or Time Unrestricted World. You've ever heard of that, Art?
@@ -1564,10 +1570,7 @@ That's just common sense.
 Yep. Wild card line. You're on the air with Major Ed Dames. Hi.
 
 [02:11:16] Caller 5 (Dave):  
-Yeah. Hi. This is Dave from St. Louis,
-
-[02:11:18] Caller 5 (Dave):  
-Missouri.
+Yeah. Hi. This is Dave from St. Louis, Missouri.
 
 [02:11:18] Art Bell:  
 Yes, sir.
@@ -1969,10 +1972,10 @@ Art, please ask Ed who is sending the cylinder of antibiotics to take us out. Go
 I think the ones that put it here, the gardener. The gardener.
 
 [02:29:44] Art Bell:  
-West of the Rockies, you're on the air with Major Ed Dames.
+West of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:29:46] Caller 12:  
-Hi. On the air. Hi.
+I'm on the air. Hi.
 
 [02:29:48] Art Bell:  
 Hello.
@@ -1999,10 +2002,7 @@ Not a long one, Ed.
 No, short one. My understanding was that the timeline would be given by Major Dames sometime in the near future.
 
 [02:30:12] Art Bell:  
-He's already given it,
-
-[02:30:13] Caller 12:  
-Ed.
+He's already given it. Ed?
 
 [02:30:13] Ed Dames:  
 We got the beginning of economic collapse, mid ninety eight, beginning of famine in Africa, mid ninety eight, and things degrade from there. I think it'll be over before 10 years.
@@ -2659,10 +2659,10 @@ Technical remote viewing.
 Okay, why don't you technically remote view the inside of a extraterrestrial body so we can find out, you know, what they're made of. I mean, that would seem to be some of the most important questions to pose to a technical remote viewer.
 
 [03:07:47] Ed Dames:  
-Oh, that's an interesting question. What would you do with that information? You can't validate anything. Yeah,
+Oh, that's an interesting question. What would you do with that information? You can't validate anything, except take-
 
-[03:07:54] Caller 25:  
-But it would sure look great on the website.
+[03:07:53] Caller 25:  
+Yeah, but it would sure look great on the website.
 
 [03:07:56] Ed Dames:  
 I'll tell you what. Why don't you take our home study course and do it yourself?
@@ -2979,10 +2979,13 @@ And I mean, actually, be with them during these times because those are the type
 Yeah, yeah. I mean, I'm not personally concerned about surviving myself. I've escaped death on at least 15 occasions that I know of, and had the privilege of drowning. And when I realized that I was drowning, panic just hit, and I thought, "Wow, this is really interesting. You know, what a fascinating state to be in. However, in this panic, I can't be aware of anything else,
 
 [03:22:35] Art Bell:  
-Ma'am. We are so short on time. I love your outlook on things, and I would love to have more of a conversation with you. But the program is ending. To get Ed's tapes, you can call 1-800-556-0391, correct?
+Ma'am. We are so short on time. I love your outlook on things, and I would love to have more of a conversation with you. But the program is ending. To get Ed's tapes, you can call 1-800-556-0391, correct, Ed?
 
 [03:22:52] Ed Dames:  
-Technical remote viewing home study course.
+That's a technical remote viewing home study course.
+
+[03:22:55] Art Bell:  
+Yep.
 
 [03:22:55] Ed Dames:  
 Home training course.

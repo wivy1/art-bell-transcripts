@@ -1043,13 +1043,19 @@ Okay. Okay, now hold on. I just eliminated that. I didn't want to put that phone
 Yeah.
 
 [01:24:00] Art Bell:  
-Say we have lost Tricia.
+So, you say we have lost Tricia?
 
 [01:24:03] Jeffrey Long:  
-Oh, you've lost that line.
+Oh, you've lost that line. Uh-huh.
 
 [01:24:06] Art Bell:  
-Uh huh. Okay, we'll reconnect with that at the bottom of the hour. Okay. In the meantime, I would I've got lots of really good questions for you.
+Uh huh. Okay, we'll reconnect with that at the bottom of the hour.
+
+[01:24:10] Jeffrey Long:  
+Okay.
+
+[01:24:11] Art Bell:  
+In the meantime, I would- I've got lots of really good questions for you.
 
 [01:24:20] Jeffrey Long:  
 Uh-huh.
@@ -2855,7 +2861,13 @@ It's N D E R F.
 Okay.
 
 [02:55:27] Art Bell:  
-That's Near Death Research Foundation, actually, is what it stands for. N D. Right, E R F. Thank you. P.O. Box 36543.
+That's Near Death Research Foundation, actually, is what it stands for.
+
+[02:55:32] Tricia McGill:  
+Near Death Experience Research Foundation.
+
+[02:55:33] Art Bell:  
+N, N D. Right, E R F. Thank you. P.O. Box 36543.
 
 [02:55:42] Caller 5 (Sharon):  
 36543\.
@@ -2869,8 +2881,11 @@ Okay.
 [02:55:46] Art Bell:  
 And the zip code is 89133.
 
+[02:55:49] Tricia McGill:  
+Correct.
+
 [02:55:49] Caller 5 (Sharon):  
-Correct. Okay, I'd be very interested in talking with them, and I won't take a lot of time on the air. I had an experience, a near-death experience, when I was about thirteen, and was very different from anything that I've heard discussed, and I've never really been able to talk with anyone that's had an experience.
+Okay, I'd be very interested in talking with them, and I won't take a lot of time on the air. I had an experience, a near-death experience, when I was about thirteen, and was very different from anything that I've heard discussed, and I've never really been able to talk with anyone that's had an experience.
 
 [02:56:07] Art Bell:  
 Okay, different in what respect? We don't have a lot of time. How different?
@@ -2879,7 +2894,22 @@ Okay, different in what respect? We don't have a lot of time. How different?
 Well, the end result was I was drowning. I was having a went through what you were talking about with your out-of-body experience, the feeling of euphoria, just absolute bliss. And I was having a conversation, and the end result of the conversation, I was told, you have to go back. I didn't want to go back to the surface. I was told I had to. It was not my time yet. And then there was a perception of this, and it may sound silly, but you have to remember, I was 13. Of this gigantic hand that just pushed, lift me up very gently and push me to the surface.
 
 [02:56:46] Art Bell:  
-Oh, that's absolutely. Oh yeah. That was that's an amazing story. I've heard that before. All right, hold on, everybody, hold on. If you want to hold on, we'll be right back. This is Coast to Coast AM.
+Oh, that's absolutely-
+
+[02:56:47] Caller 5 (Sharon):  
+Oh yeah. It was incredible.
+
+[02:56:48] Art Bell:  
+That's an amazing story.
+
+[02:56:49] Tricia McGill:  
+I've heard that before.
+
+[02:56:51] Caller 5 (Sharon):  
+Have you?
+
+[02:56:51] Art Bell:  
+All right, hold on, everybody, hold on. If you want to hold on, we'll be right back. This is Coast to Coast AM.
 
 [02:57:16] Art Bell:  
 Glad you're along. My guests this morning are now open and running on automatic, automatic, which is the best way to have them. Doctor Long, Doctor Jeff Long, and Doctor Tricia McGill, a clinical psychologist. Doctor Long is a oncologist. We're talking about near death, and I guess a lot more. We'll get right back to them.
@@ -3344,10 +3374,10 @@ Yeah.
 Okay. It could be that you were knocked somewhat unconscious and saw stars. That's the old version of
 
 [03:12:28] Caller 7 (Doreen):  
-Right. I actually thought about that. It. Yeah.
+Right. I actually thought about that. It- they almost-
 
 [03:12:31] Tricia McGill:  
-You remember the old, just like the old saying, "There's a light at the end of the tunnel." You might have just been knocked slightly unconscious for a short time and saw stars. But it's possible that you had an NDE to the degree that you went to this void, and then the little stars are actually angelic figures who are somewhat watching over you.
+Yeah. You remember the old, just like the old saying, "There's a light at the end of the tunnel." You might have just been knocked slightly unconscious for a short time and saw stars. But it's possible that you had an NDE to the degree that you went to this void, and then the little stars are actually angelic figures who are somewhat watching over you.
 
 [03:12:58] Caller 7 (Doreen):  
 There was one other quick thing, if I have time. I don't know if I could.

@@ -3247,7 +3247,7 @@ Hi, I'm calling from St. Louis, 550, and I have a question regarding the camera 
 It's both. It's an old Nikon that has an automatic setting, but also a manual override.
 
 [03:57:30] Caller 32 (Melissa):  
-Okay, and did you use that manual override when you?
+Okay, and did you use that manual override when you took those?
 
 [03:57:32] Jonathan Reed:  
 Yes, I did because we-

@@ -166,7 +166,7 @@ Are they still laughing?
 No,
 
 [00:14:30] Art Bell:  
-No,
+No, I didn't think so.
 
 [00:14:31] Lia Marie Danks:  
 And they. So I realized that there was a demand for this kind of information. And the thing that really got me going on it was about this time last year. Actually, I started looking for some of the resources I knew from back in the '70s and the '80s when I was doing a lot of simple living, and I couldn't find them. You know, they just sort of atrophied over the years. And as we got into the '90s, a lot of that back to the land movement just went by the wayside.
@@ -1126,10 +1126,16 @@ Did you?
 Yeah, I tried it.
 
 [01:04:54] Lia Marie Danks:  
-It worked.
+It work?
 
-[01:04:56] Art Bell:  
-No, it didn't. And I, every time I take an airplane flight, you know, I go to the other side of the world somewhere on vacation, I get sick every time, every single time. And so this one time, I thought, why? Somebody sent me colloidal silver, and I started a regimen of taking all different types of it. Really well done, and then I even took it with me and inhaled some of it on the airplane, and I got sicker than a dog.
+[01:04:54] Art Bell:  
+I'll tell you, um, no, it didn't.
+
+[01:04:57] Lia Marie Danks:  
+Yeah.
+
+[01:04:57] Art Bell:  
+And I, every time I take an airplane flight, you know, I go to the other side of the world somewhere on vacation, I get sick every time, every single time. And so this one time, I thought, why? Somebody sent me colloidal silver, and I started a regimen of taking all different types of it. Really well done, and then I even took it with me and inhaled some of it on the airplane, and I got sicker than a dog.
 
 [01:05:21] Lia Marie Danks:  
 Oh boy!
@@ -2099,16 +2105,16 @@ Do you have a phone number?
 [01:46:41] Lia Marie Danks:  
 Yes, I have an 88 number. It's 888
 
-[01:46:47] Art Bell:  
+[01:46:45] Art Bell:  
 Right.
 
-[01:46:47] Lia Marie Danks:  
+[01:46:45] Lia Marie Danks:  
 240
 
-[01:46:47] Art Bell:  
+[01:46:48] Art Bell:  
 Right.
 
-[01:46:47] Lia Marie Danks:  
+[01:46:48] Lia Marie Danks:  
 9074\.
 
 [01:46:51] Art Bell:  
@@ -2484,7 +2490,13 @@ Yeah,
 I'm sorry.
 
 [02:05:19] Lia Marie Danks:  
-I think our only safety is in numbers, in the sense that if you can band together with others of like mind, either along you know social, cultural, religious lines, and you can support one another, and you know contribute your various skills to the group. There's you know there's people are ingenious and there's a lot of talent in the world, and I think groups can do more for themselves and for others than isolated persons here and there. And if we could sort of coagulate into various groups that could assist one another with tools and equipment and skills, I think it's going to be a regionalization to some extent.
+I think our only safety is in numbers,
+
+[02:05:22] Art Bell:  
+Mm-hmm.
+
+[02:05:22] Lia Marie Danks:  
+In the sense that if you can band together with others of like mind, either along you know social, cultural, religious lines, and you can support one another, and you know contribute your various skills to the group. There's you know there's people are ingenious and there's a lot of talent in the world, and I think groups can do more for themselves and for others than isolated persons here and there. And if we could sort of coagulate into various groups that could assist one another with tools and equipment and skills, I think it's going to be a regionalization to some extent.
 
 [02:06:02] Art Bell:  
 Bob in Chicago writes in a fax. What about getting gasoline from the electric pumps at gas stations? What are the alternatives?
@@ -3141,7 +3153,7 @@ And didn't,
 And I didn't.
 
 [02:36:46] Art Bell:  
-I feel exactly the same way about it. I guess I just I'm getting too old. I don't care anymore.
+Mm-hmm. I feel exactly the same way about it. I guess I just I'm getting too old. I don't care anymore.
 
 [02:36:51] Lia Marie Danks:  
 It's a big job.

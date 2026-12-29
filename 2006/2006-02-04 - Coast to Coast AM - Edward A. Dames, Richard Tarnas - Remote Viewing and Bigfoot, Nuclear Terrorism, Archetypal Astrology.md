@@ -632,7 +632,7 @@ All right, it's a short hour, Ed. It's almost over, and as always, I want to giv
 I'm a teacher, a professional educator. I teach on the web at `learnrv.com`, and if you're interested in the products themselves, there's a toll-free number to dial, and you can buy those products, and you will learn remote viewing.
 
 [00:36:50] Art Bell:  
-Well, go ahead, give your toll-free number for heaven's sake.
+Well, go ahead, give your, give your toll-free number for heaven's sake.
 
 [00:36:53] Edward A. Dames:  
 866-607-8439.

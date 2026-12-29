@@ -503,7 +503,7 @@ I haven't given it a lot of attention, but I do know one thing: it is not the co
 All right. Again, you know how to get hold of me privately, doctor. So, if anything becomes suddenly very clear to you, don't hesitate for one second.
 
 [00:37:08] Evelyn Paglini:  
-I won't.
+I won't, Art.
 
 [00:37:08] Art Bell:  
 And I'll find a way to get it on the air. Joe in Delaware, you're on with Dr. Paglini. Not a lot of time here.
@@ -755,10 +755,7 @@ There, you know, originally I was a skeptic. I didn't believe this. I thought th
 Extremely low. I don't buy it either. I think that what you're getting is absolutely legitimate. I've never quite figured out what it means about life after death. I think it does confirm that there is some continuation of consciousness after death. It does confirm that, but it doesn't so much confirm the nature of it. Or would you two say you have kind of figured it out?
 
 [00:54:59] Brendan Cook:  
-No, I haven't.
-
-[00:55:01] Brendan Cook:  
-Definitely.
+No, I haven't, definitely.
 
 [00:55:02] Barbara McBeath:  
 My theory is that these are people that are either very sad or in some kind of emotional turmoil that they have not resolved something in their life when they were alive, but still carrying on into their death after their you know they've died.
@@ -2684,8 +2681,11 @@ I mean, I mean, they sound like such tortured souls.
 [02:22:07] Art Bell:  
 Yes, they do.
 
-[02:22:08] Caller 13 (Ronnie):  
-Some of them do sound that way. Yeah. Yeah, like they're having conversations with each other, and then when you come in and ask a question, you interrupt them. For instance, it seemed to me like when he had that creaky door when he opened that door and the guy he asked, and the guy asked him a question, and then he asked the question, answered the question before he answered it.
+[02:22:08] Barbara McBeath:  
+Some of them do sound that way, yes.
+
+[02:22:10] Caller 13 (Ronnie):  
+Yeah, like they're having conversations with each other, and then when you come in and ask a question, you interrupt them. For instance, it seemed to me like when he had that creaky door when he opened that door and the guy he asked, and the guy asked him a question, and then he asked the question, answered the question before he answered it.
 
 [02:22:37] Brendan Cook:  
 I don't, you know, I don't know if it's so much we interrupt them, but without a doubt, the majority certainly seem aware of us. They seem to be aware of what we're doing.
@@ -2832,7 +2832,10 @@ Hi. How are you?
 Quite well, thank you. Go ahead.
 
 [02:29:12] Caller 17 (Mark):  
-Two things. I think someone just called in a minute ago, or a few minutes ago, about the he broke my neck.
+Two things. I think someone just called in a minute ago, or a few minutes ago, about the "he broke my neck."
+
+[02:29:20] Art Bell:  
+Mm-hmm.
 
 [02:29:21] Caller 17 (Mark):  
 And when I listened to that, I heard who, or yeah, who broke my neck?

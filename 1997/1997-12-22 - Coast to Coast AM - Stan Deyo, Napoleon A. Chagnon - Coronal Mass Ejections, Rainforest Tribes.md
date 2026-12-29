@@ -41,7 +41,13 @@ Nor can I, Stan. I you know I listen to my guests, and Ed Dames' predictions are
 It's strange he used that word, Art, because you know biblical prophecies do indicate there's going to be a precursive disaster, and I guess you could relate it to solar and even alien encounter type things, and economic failure, which will and kind of get people ready for a new world order at the hands of someone who can solve their problems. And I think that's probably why I would call it precursor, because this ain't, sorry, this ain't, this isn't anything yet. Whatever's going to happen will scare us, but the real difficult things will come later in that seven-year period that they speak of as the tribulation.
 
 [00:13:38] Art Bell:  
-Okay, I think it's precursive. Okay, yeah, and that's the other thing that caught my attention was the view is of an event that is not pointed at Earth. However, if this is a precursor flare to an ejecta that would occur in several days, then we might be reporting back to you on something else again. Is that a fair explanation, Stan?
+Okay.
+
+[00:13:38] Stan Deyo:  
+So I think it's precursive.
+
+[00:13:40] Art Bell:  
+Okay, yeah, and that's the other thing that caught my attention was the view is of an event that is not pointed at Earth. However, if this is a precursor flare to an ejecta that would occur in several days, then we might be reporting back to you on something else again. Is that a fair explanation, Stan?
 
 [00:14:03] Stan Deyo:  
 That's a fair explanation. I think you've done the right thing putting the link up on your site, same as we've done, so that people can check daily. And I'm sure that Lockheed or NOAA, SOHO, someone will say, "Look, we think we've got an event here." When it does happen.
@@ -95,7 +101,7 @@ No, no. If I haven't heard of side one, then it goes. I wouldn't have heard side
 It was on an old forty-five.
 
 [00:23:08] Art Bell:  
-Well, I'm old enough to have played plenty of forty-fives in my day, bleep.
+Well, I'm old enough to have played plenty of forty-fives in my day, believe me.
 
 [00:23:11] Caller 1 (Barbara):  
 But you never heard of that.
@@ -326,7 +332,19 @@ Well, maybe beforehand, huh?
 Yeah, as I told him, you know, if you believe that, then you should get your affairs in order.
 
 [00:30:17] Caller 5:  
-Well, I always have my affairs in order. And plan for a big year. Yeah. Yeah. Am I feeling for those people down in South America? I think we should leave them alone.
+Well, I always have my affairs in order.
+
+[00:30:19] Art Bell:  
+And plan for a big year.
+
+[00:30:20] Caller 5:  
+Yeah.
+
+[00:30:21] Art Bell:  
+Yeah.
+
+[00:30:21] Caller 5:  
+And my feelings on those people down in South America? I think we should leave them alone.
 
 [00:30:27] Art Bell:  
 Do you?
@@ -452,9 +470,15 @@ If they taught us passively, yes, I think that would be good. Giving us informat
 Right, right.
 
 [00:38:16] Caller 8 (Carrie):  
-Typically, in the past, Christians have been evangelizing.
+Typically, in the past, Christians have been very aggressive.
 
-[00:38:19] Art Bell:  
+[00:38:18] Art Bell:  
+Evangelizing, in other words.
+
+[00:38:20] Caller 8 (Carrie):  
+Yes.
+
+[00:38:20] Art Bell:  
 In other words, if it wasn't an evangelistic type thing they were doing-
 
 [00:38:23] Caller 8 (Carrie):  
@@ -530,10 +554,10 @@ Yes, I'm a new listener to your show. I work third shift and I listen to it. I c
 Yes.
 
 [00:39:54] Caller 9 (Arun):  
-And one of the things that I wanted to do first of all is set the record.
+And one of the things that I wanted to do first of all is set the record. Excuse me?
 
 [00:40:00] Art Bell:  
-Excuse me? You got some kind of noise going on there, sir. Feedback or something.
+You've got some kind of noise going on there, sir. Feedback or something.
 
 [00:40:04] Caller 9 (Arun):  
 Well, I'm- it's the- I'm doing audit. I work at a hotel, so that's probably what it is.

@@ -2546,10 +2546,16 @@ We don't hear about the ones that got away, and there have got to be the ones th
 Chapter 5 in my book, Over the Counter: The Tylenol Murderer.
 
 [02:20:10] Art Bell:  
-Oh, the Tylenol Murderer. Yes.
+Oh, the Tylenol Murderer.
+
+[02:20:11] Candice DeLong:  
+Yes.
+
+[02:20:12] Art Bell:  
+You, you were-
 
 [02:20:12] Candice DeLong:  
-Remember that pesky guy.
+Remember that pesky guy?
 
 [02:20:13] Art Bell:  
 Oh, of course you were on that case.
@@ -2948,7 +2954,10 @@ Mm-hmm.
 And not all mentally ill people lack a conscience.
 
 [02:41:38] Candice DeLong:  
-Absolutely, I agree with you. Of course.
+Absolutely, I agree with you.
+
+[02:41:39] Art Bell:  
+Oh, of course.
 
 [02:41:40] Caller 12 (Victor):  
 I am one. I have a problem with theft.

@@ -1812,13 +1812,19 @@ Well, you know we went from Sasquatch to Sasquatch living in the fifth dimension
 Well, touching on the out-of-body experiences thing, that's a very easy thing to do for I think everyone can do that.
 
 [01:16:59] Art Bell:  
-Right, I believe that. And
+Right, I believe that.
 
 [01:17:01] Caller 14:  
-They're you know relaxing.
+And they're, you know, relaxing.
 
 [01:17:02] Art Bell:  
-Uh huh. Yes, I believe that. And I believe it's a legitimate field of inquiry. I just for my taste and the way it was presented.
+Uh huh.
+
+[01:17:03] Caller 14:  
+And, uh-
+
+[01:17:03] Art Bell:  
+Yes, I believe that. And I believe it's a legitimate field of inquiry. I just for my taste and the way it was presented.
 
 [01:17:13] Caller 14:  
 Yeah, it should have been more focused on the Bigfoot thing instead of him going off on all these other tangents.

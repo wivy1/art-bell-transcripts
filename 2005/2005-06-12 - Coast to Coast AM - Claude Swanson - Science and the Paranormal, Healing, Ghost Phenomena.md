@@ -1678,7 +1678,7 @@ Yes. And of course, there's no anesthesia. He'll just touch the person to kind o
 Then I'll tell you if I saw some guy coming at me with a rusty butcher knife ready to take after my eye, I'd be-
 
 [01:47:22] Claude Swanson:  
-My friend - there's a room off to the side where-
+My friend - there, there is a room off - there's a room off to the side - there's a room off to the side where-
 
 [01:47:29] Art Bell:  
 What? Where people bleed after being treated?
@@ -2260,10 +2260,10 @@ It does sound sincere, and it is certainly important to keep that in mind. And I
 Oh, I'm sure. But the medical community also doesn't like quacks.
 
 [02:19:47] Claude Swanson:  
-Of course.
+Of course. Of course.
 
 [02:19:48] Art Bell:  
-Of course. So I wonder.
+And so I wonder.
 
 [02:19:51] Claude Swanson:  
 What I was going to say is that my understanding is that they used to do a lot more of these sort of public demonstrations, and they've kind of gone behind the scenes now because of legal problems. But -
@@ -2386,10 +2386,10 @@ Hedge your bets. Yeah.
 Well, yeah, hedge my bets.
 
 [02:26:48] Claude Swanson:  
-Sure.
+Sure. Sure.
 
 [02:26:49] Art Bell:  
-Would you hedge yours?
+Would you, would you hedge yours?
 
 [02:26:50] Claude Swanson:  
 I think so. It depends, probably on the disease too. I mean, obviously some things the body really does seem to respond very well to if it's if the immune system, the healing powers of the body, like a lot of cancers for example, our medical science does not seem to have a good handle on. You know, the chemotherapy and things a lot of times are very hard on the body itself, and it may be even worse than the disease sometimes. So it depends on how well our medical system is able to handle a particular problem. I think.

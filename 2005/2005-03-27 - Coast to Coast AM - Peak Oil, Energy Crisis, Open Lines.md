@@ -338,6 +338,9 @@ Do you think that Americans and Canadians, I'll add Canadians, can accept the ki
 [00:39:42] Caller 5:  
 I absolutely do believe in that myself. I'm only 20. I'm ready for reality. I think this whole world needs a reality wake-up call and maybe take a step back. I do believe the government is always hiding information. We can take that even from John F. Kennedy. They won't allow his files to open up for 75 years.
 
+[00:40:07] Art Bell:  
+Hmm. Yeah.
+
 [00:40:08] Caller 5:  
 Why do they have to hide things from us? Why are Why is it not only the Canadian government but the American government putting these ideas in our head that we're all five-year-olds and that we don't know how to look after ourselves? With them keep shielding us.
 
@@ -844,13 +847,23 @@ Oh, hi, Scott.
 [01:07:43] Caller 11 (Scott):  
 How you doing?
 
+[01:07:44] Art Bell:  
+Close by.
+
+[01:07:44] Caller 11 (Scott):  
 Love your show.
 
 [01:07:45] Art Bell:  
 Yes, sir.
 
 [01:07:45] Caller 11 (Scott):  
-And anyway, you were reading the Rolling Stone article, and he was talking about alternative energies. And for some reason, whenever I hear people talk about alternative energies, they always talk about solar and all that stuff. But I never hear anyone say how we could vastly increase-and I mean vastly increase-the hydropower of the United States. There's two great books out: "Cadillac Desert" and "Water Wars." Everyone ought to read them. They're mainly concerned. Maybe you've read them. I don't know, but they're concerned mainly about water usage and things like that in the Southwest. But they also talk about hydropower and how it can be increased. And you know, and real quickly, first off, the capacities of all of our existing. Now I'm only I'm 60 miles right now from one of the biggest hydro dams in the entire world, the Hoover Dam.
+And anyway, you were reading the Rolling Stone article.
+
+[01:07:50] Art Bell:  
+Yes.
+
+[01:07:50] Caller 11 (Scott):  
+And he was talking about alternative energies. And for some reason, whenever I hear people talk about alternative energies, they always talk about solar and all that stuff. But I never hear anyone say how we could vastly increase-and I mean vastly increase-the hydropower of the United States. There's two great books out: "Cadillac Desert" and "Water Wars." Everyone ought to read them. They're mainly concerned. Maybe you've read them. I don't know, but they're concerned mainly about water usage and things like that in the Southwest. But they also talk about hydropower and how it can be increased. And you know, and real quickly, first off, the capacities of all of our existing. Now I'm only I'm 60 miles right now from one of the biggest hydro dams in the entire world, the Hoover Dam.
 
 [01:08:36] Art Bell:  
 That's right.
@@ -976,10 +989,7 @@ I will do that. But I believe that in some dark CEO boardroom, there's probably 
 Yeah, we know what it is, but let's use up all the oil first, and then we'll pull this one out of the bag. Man, I hope that's true. I know it's a popular opinion. It's very popular that there is some secret magic bullet, but it will not be employed until the very last drop of extremely expensive oil is gouged from our bleeding pockets. I hope that's true, but I don't know. East of the Rockies, you're on the air. Hello.
 
 [01:14:19] Caller 13 (Sla):  
-Yes. How are you, Mr. Bell? Listen -
-
-[01:14:21] Caller 13 (Sla):  
-My name is Sla. I'm calling from Brooklyn, New York.
+Yes. How are you, Mr. Bell? I've been listen- My name is Sla. I'm calling from Brooklyn, New York.
 
 [01:14:25] Art Bell:  
 Your name is Sla?
@@ -1399,10 +1409,13 @@ And I heard just several years ago, just on a sideline story, when I really wasn
 All right. Well, no matter what it is, if it comes down to Mad Max time, would you kill or steal if necessary to feed your family?
 
 [01:37:41] Caller 17 (Jim):  
-Oh, yes, I would, but not people. I'd kill animals. It depends on if you're talking about people who are going to be stuck in their suburban homes or people who are willing and are planning on being nomadic. In Colorado, in Colorado, I would just head to the hills and be a you know a hunter and a gatherer, fisher. Hunter gatherer,
+Oh, yes, I would, but not people. I'd kill animals. It depends on if you're talking about people who are going to be stuck in their suburban homes or people who are willing and are planning on being nomadic. In Colorado, in Colorado, I would just head to the hills and be a you know a hunter and a gatherer, fisher.
 
-[01:38:01] Art Bell:  
-Huh?
+[01:38:00] Art Bell:  
+A hunter-gatherer, huh?
+
+[01:38:02] Caller 17 (Jim):  
+Right.
 
 [01:38:02] Art Bell:  
 Right back to the old Stone Age or something.
@@ -2072,6 +2085,9 @@ Yeah.
 [02:06:33] Caller 23:  
 And it ran on it.
 
+[02:06:34] Art Bell:  
+Hmm.
+
 [02:06:35] Caller 23:  
 And after some more refining, when we progressed to where we have a 55 Chevy, he says, "Here, let's try it in your '55 Chevy." So we fill up the tank. Of all things, it runs on it.
 
@@ -2184,10 +2200,22 @@ Oh, you do know where it is.
 Yes, I do.
 
 [02:08:17] Art Bell:  
-You must have a death wish. Yeah, right. Calling a talk show like this with a story like that.
+You must have a death wish.
+
+[02:08:20] Caller 23:  
+Yeah, right.
+
+[02:08:21] Art Bell:  
+Calling a talk show like this with a story like that.
 
 [02:08:23] Caller 23:  
-How do we get that out without dying? Ended up in the same problem he had.
+How do we get that out without -
+
+[02:08:27] Art Bell:  
+Dying.
+
+[02:08:27] Caller 23:  
+Ended up in the same problem he had?
 
 [02:08:30] Art Bell:  
 I imagine a big oil truck rolled over him or something, right?

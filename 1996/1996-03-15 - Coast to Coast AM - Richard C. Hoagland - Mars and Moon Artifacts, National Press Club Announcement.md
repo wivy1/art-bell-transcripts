@@ -346,10 +346,22 @@ Absolutely. Anybody who drives in the sunlight knows that.
 Yeah, but primarily glass is known for its refractive properties, meaning its ability to bend light that goes through it, and it cannot go through it unless glass were what?
 
 [00:29:29] Art Bell:  
-Clear, clear,
+Clear? Clear?
 
 [00:29:30] Richard C. Hoagland:  
-Clear, transparent. Yeah, you got it. Okay, so these two properties, transparency and the ability to bend light going through it, are the hallmark of glass.
+Clear, transparent.
+
+[00:29:31] Art Bell:  
+Yeah.
+
+[00:29:31] Richard C. Hoagland:  
+You got it.
+
+[00:29:32] Art Bell:  
+Yeah.
+
+[00:29:32] Richard C. Hoagland:  
+Okay, so these two properties, transparency and the ability to bend light going through it, are the hallmark of glass.
 
 [00:29:39] Art Bell:  
 Okay,

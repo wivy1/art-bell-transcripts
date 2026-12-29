@@ -1008,7 +1008,13 @@ Well, briefly, a Type One civilization is a planetary civilization that harnesse
 All right. Stopping there for a second, folks. He's describing a Type One. We are a zero.
 
 [01:30:45] Michio Kaku:  
-We're zero. Zero. We get our energy from dead plants, oil and coal.
+We're zero.
+
+[01:30:46] Art Bell:  
+Zero.
+
+[01:30:46] Michio Kaku:  
+We can - we get our energy from dead plants, oil and coal.
 
 [01:30:49] Art Bell:  
 Right.

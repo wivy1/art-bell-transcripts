@@ -438,7 +438,25 @@ Excuse me, their newspaper is called Pentagram?
 Pentagram. Yeah. Funny, isn't it? What's even funnier about that, actually, the Fire in the Sky movie is completely inaccurate. The entire abduction experience is not at all what Travis Walton reported.
 
 [00:25:59] Art Bell:  
-Una momento. Now I interviewed Travis, and I interviewed his boss. Okay. And while you're absolutely correct that they took a great deal of dramatic license, and do you know who it was that did that? The screenwriter. Well, I mean that's what Hollywood does, though.
+Una momento. Now I interviewed Travis,
+
+[00:26:03] Bruce Rux:  
+Mm-hmm.
+
+[00:26:04] Art Bell:  
+And I interviewed his boss.
+
+[00:26:06] Bruce Rux:  
+Okay.
+
+[00:26:06] Art Bell:  
+And while you're absolutely correct that they took a great deal of dramatic license -
+
+[00:26:12] Bruce Rux:  
+And do you know who it was that did that? The screenwriter?
+
+[00:26:14] Art Bell:  
+Well, I mean that's what Hollywood does, though.
 
 [00:26:15] Bruce Rux:  
 I know, but do you know who that screenwriter was?
@@ -1780,7 +1798,13 @@ Hello, Art Bell.
 Yes,
 
 [01:31:55] Caller 8 (Thomas):  
-You're doing a fantastic job. Thanks. This is Thomas from Oklahoma. I'm a free thinker. My wife's an astrochanneler, and I do remote viewing.
+You're doing a fantastic job.
+
+[01:31:57] Art Bell:  
+Thank you.
+
+[01:31:57] Caller 8 (Thomas):  
+This is Thomas from Oklahoma. I'm a free thinker. My wife's an astrochanneler, and I do remote viewing.
 
 [01:32:02] Art Bell:  
 An astrochanneler?

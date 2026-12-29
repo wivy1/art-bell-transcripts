@@ -365,7 +365,13 @@ Absolutely.
 Who have you reported all of this stuff to? I mean, you're now seeing light beings. You're doing all kinds of things you ought not be doing. You're in a different world since this has happened. So who have you talked to since?
 
 [00:23:19] Vincent Lords:  
-You. That's me. Because I'll be honest, I'm scared to tell my physician. I'm scared to tell people, for fear that they're going to lock me up. But now I'm at the point I feel like if I don't tell somebody, I'm going to lock myself up. I'm scared. I don't. This isn't for publicity. I'm not. People say you know write a book. I mean the guy with the camera said, you know, you ought to write a book about this buried alive. This is deep and it's beyond that. I'm not doing this for publicity. I'm not doing this for attention.
+You.
+
+[00:23:21] Art Bell:  
+Yeah, just me?
+
+[00:23:21] Vincent Lords:  
+That's all, because I'll be honest, I'm scared to tell my physician. I'm scared to tell people, for fear that they're going to lock me up. But now I'm at the point I feel like if I don't tell somebody, I'm going to lock myself up. I'm scared. I don't. This isn't for publicity. I'm not. People say you know write a book. I mean the guy with the camera said, you know, you ought to write a book about this buried alive. This is deep and it's beyond that. I'm not doing this for publicity. I'm not doing this for attention.
 
 [00:23:47] Art Bell:  
 How did you get this photograph? I mean, in what way were you intending to do this for the camera or
@@ -1160,7 +1166,19 @@ Not putting this together.
 It's a good point.
 
 [01:10:42] Mark Hazlewood:  
-It does not make any sense at all. And Earth is not being singled out. Every planet in this solar system is experiencing some significant changes. I don't know if you've noticed that Saturn is a lot brighter. Our moon is developing an atmosphere. Mars is called a dust storm, an unprecedented dust storm. That is true. The solar cycles are way out of sync. Oh, way out. The ancient Egyptians identified all the solar cycles we know about, plus another major one.
+It does not make any sense at all. And Earth is not being singled out. Every planet in this solar system is experiencing some significant changes. I don't know if you've noticed that Saturn is a lot brighter. Our moon is developing an atmosphere. Mars is called a dust storm, an unprecedented dust storm.
+
+[01:11:04] Art Bell:  
+That is true.
+
+[01:11:05] Mark Hazlewood:  
+The solar cycles are way out of sync.
+
+[01:11:08] Art Bell:  
+Oh, way out. Way out.
+
+[01:11:09] Mark Hazlewood:  
+The ancient Egyptians identified all the solar cycles we know about, plus another major one.
 
 [01:11:16] Art Bell:  
 Big announcement about the ice cap on Mars melting two or three weeks ago, about two weeks ago, I think.
@@ -1301,7 +1319,13 @@ Yeah, I guess a dome is good in the wind, isn't it?
 Oh yeah, it's good the quakes also. There's something about the structure of a dome. When you put pressure on any side of it, the entire structure takes that pressure and relieves that pressure. Whereas, you know, a normal home, when you press on one side, all of the pressure goes on that one side.
 
 [01:22:48] Art Bell:  
-Yeah, goes down like matchsticks, basically, in a big quake. Yeah. A dome, a dome. So some people are getting really serious about this, is what you're telling me.
+Yeah, goes down like matchsticks, basically, in a big quake.
+
+[01:22:52] Mark Hazlewood:  
+Yeah.
+
+[01:22:52] Art Bell:  
+A dome, a dome. So some people are getting really serious about this, is what you're telling me.
 
 [01:22:59] Mark Hazlewood:  
 Yeah. In fact, just in the last three weeks, I've run across a website that you, if someone could ask about, because I can't rattle off the top of my head, where people are building rammed earth dome homes for just $1,000. I mean, they're just taking earth. They're putting in sandbags. They're putting barbed wire to hold it together, and then finishing it off. And they look like beautiful little hobbits, you know. And not spending much money doing it. That's the point here, because not everyone.
@@ -1826,7 +1850,13 @@ And a historical reference, I guess, 3,000 years ago. Is there any type of docum
 We're talking around between 1600 and 1700 BC. There's quite a bit of evidence. I mean, here's something you cannot argue with: tree rings worldwide were narrowed during that time. That gives rise to volcanoes going off and screwing up the atmosphere for years, and the sea levels worldwide dropped 15 to 20 feet. I think somewhere the bowels of the oceans opened up and poured into the bowels of the earth. Is what I meant.
 
 [01:53:24] Art Bell:  
-All right, hold on, Mark. If you're willing to keep going, I certainly am. All right. Yes. Stay right there. Rest here at the top of the hour, and we'll bring more people on with you. Planet X. That's what we're talking about. It's a big one. It's a dense one. And when it comes by, things are going to change. What a wise man knows. What a fool believes. Is that what this is, or what a wise man knows? Something happened in our distant past, and a lot of people are saying it's about to happen again. In a moment, we'll continue with Mark Hazlewood. Stay right there. You know, Mark mentioned Father Malachi Martin. One of the things that Father Malachi Martin confirmed when he was on the air was that the Vatican, as I think I've told you before, I think it's on Mount Graham, if I'm correct, something like that. I went into Arizona and to a mountaintop and blew by all kinds of environmental concerns very quickly to get this observatory built in Arizona, and the Vatican is looking really, really hard at something out there, and they're trying to find something. I mean, you would have to presume to push through all these environmental concerns to get something up with influence all the way from Rome to get it done. They're looking for something out there. You given any thought to that, Mark?
+All right, hold on, Mark. If you're willing to keep going, I certainly am. All right?
+
+[01:53:30] Mark Hazlewood:  
+Yes.
+
+[01:53:30] Art Bell:  
+Stay right there. Rest here at the top of the hour, and we'll bring more people on with you. Planet X. That's what we're talking about. It's a big one. It's a dense one. And when it comes by, things are going to change. What a wise man knows. What a fool believes. Is that what this is, or what a wise man knows? Something happened in our distant past, and a lot of people are saying it's about to happen again. In a moment, we'll continue with Mark Hazlewood. Stay right there. You know, Mark mentioned Father Malachi Martin. One of the things that Father Malachi Martin confirmed when he was on the air was that the Vatican, as I think I've told you before, I think it's on Mount Graham, if I'm correct, something like that. I went into Arizona and to a mountaintop and blew by all kinds of environmental concerns very quickly to get this observatory built in Arizona, and the Vatican is looking really, really hard at something out there, and they're trying to find something. I mean, you would have to presume to push through all these environmental concerns to get something up with influence all the way from Rome to get it done. They're looking for something out there. You given any thought to that, Mark?
 
 [01:55:15] Mark Hazlewood:  
 Absolutely. There are four or five different religions actually that own observatories. The reason being is because they have access to ancient texts that they're not letting on that talk about the incoming planet in more detail than the text that the general population is allowed to look at. So they're all fully aware of it, and they, you know, they've been told to stay silent, and they're trying to figure out exactly when it will come. And pretty much, they already know, and they're looking at it.
@@ -2270,12 +2300,24 @@ No, no, I don't think so. I absolutely love it where I am. It's been great to me
 You know, my father, he would not make a decision based on anything I've done. In fact, even before I read this book, he decided he was probably more than likely going to move up into a rural area, maybe in Wyoming, Montana, and I believe now he's made his decision to do that, and it wasn't based on you know anything that I've written, but he wants to build a log cabin. He doesn't care about no.
 
 [02:33:02] Art Bell:  
-Well, he sounds like a Montana kind of guy when you talk to him. Yeah. Anyway.
+Well, he sounds like a Montana kind of guy when you talk to him.
 
-[02:33:08] Mark Hazlewood:  
-Right. A log cabin, Montana kind of guy. Now is what he's become. I guess in his early seventies. Well, that's okay.
+[02:33:06] Mark Hazlewood:  
+Yeah.
 
-[02:33:14] Art Bell:  
+[02:33:07] Art Bell:  
+Anyway. Right?
+
+[02:33:09] Mark Hazlewood:  
+Well, a log cabin, Montana kind of guy. Now is what he's become. I guess in his early seventies.
+
+[02:33:15] Art Bell:  
+Well, that's okay.
+
+[02:33:16] Mark Hazlewood:  
+Yeah.
+
+[02:33:16] Art Bell:  
 That's absolutely okay. But he's not going up there because of what you are saying.
 
 [02:33:20] Mark Hazlewood:  

@@ -1927,10 +1927,10 @@ Wow. I'm blown away.
 I know. Me too.
 
 [02:56:14] Caller 1:  
-Mr. Brown. Your that's
+Mr. Brown. Your interview on-
 
 [02:56:17] Art Bell:  
-Doctor Brown.
+That's Doctor Brown.
 
 [02:56:18] Caller 1:  
 I'm sorry, Doctor Brown.

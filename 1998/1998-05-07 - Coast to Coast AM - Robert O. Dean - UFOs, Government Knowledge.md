@@ -1571,10 +1571,10 @@ Sure.
 With a 10-megaton warhead. Now, that if you know anything about nuclear or thermonuclear power? Is an absolute unbelievable warhead.
 
 [01:39:50] Art Bell:  
-Yes, I know. Take out
+Yes, I know. When you-
 
 [01:39:52] Robert O. Dean:  
-Moscow, literally.
+Take out Moscow, literally.
 
 [01:39:53] Art Bell:  
 Oh, and a lot around it. When you're talking about megatonnage,

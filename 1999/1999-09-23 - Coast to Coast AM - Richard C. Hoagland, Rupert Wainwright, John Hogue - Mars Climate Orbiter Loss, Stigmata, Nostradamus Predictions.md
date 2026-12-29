@@ -489,10 +489,28 @@ Oh well, he's a hell of an interview. I've interviewed Paul Davids, as you all k
 As you know, Scotty, I've asked you guys to do this now twice before.
 
 [00:34:43] Art Bell:  
-Stop for a second. Scotty is on his way to Los Angeles. Oh, good. Otherwise, we could get a link up immediately. All right. So I'm going to have to give out this address again because I'm thinking he can get there. Yeah, he can do that probably later tonight or tomorrow. But again, folks, we'll have the link on our site
+Stop for a second. Scotty is on his way to Los Angeles.
 
-[00:35:02] Richard C. Hoagland:  
-And on `enterprisemission.com` so that you just click on our site and you'll go right to that.
+[00:34:47] Richard C. Hoagland:  
+Oh, good.
+
+[00:34:47] Art Bell:  
+Otherwise, we could get a link up immediately.
+
+[00:34:50] Richard C. Hoagland:  
+All right.
+
+[00:34:51] Art Bell:  
+So I'm going to have to give out this address again because I don't think
+
+[00:34:53] Richard C. Hoagland:  
+Well, he can do that with his laptop.
+
+[00:34:55] Art Bell:  
+He can get there. Yeah, he can do that probably later tonight or tomorrow. But again, folks, the
+
+[00:34:59] Richard C. Hoagland:  
+We'll have the link on Art's site and on `enterprisemission.com` so that you just click on our site and you'll go right to that.
 
 [00:35:06] Art Bell:  
 It's not there yet. So right now, if you want to send the email, it's `www.universalpictures.com`.

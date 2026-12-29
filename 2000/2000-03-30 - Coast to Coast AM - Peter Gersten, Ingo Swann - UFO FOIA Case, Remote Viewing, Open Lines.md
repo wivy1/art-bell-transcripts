@@ -263,7 +263,13 @@ What if the damn things run by remote control? Then it's not a mode of transport
 Or it's a life form.
 
 [00:18:32] Art Bell:  
-Or it's a life. Yeah. Or any of the above. Right. Yeah. Why did he feel it necessary to put that specific?
+Or it's a life. Yeah. Or any of the above, right?
+
+[00:18:34] Peter Gersten:  
+Yeah. Yeah, well-
+
+[00:18:35] Art Bell:  
+Why did he feel it necessary to put that specific?
 
 [00:18:39] Peter Gersten:  
 I don't know. I've never heard any of these things described. Aerial modes of transportation. Maybe he's trying to tell us something. I don't know. I don't know what that means. I don't know who came up. A M T's. I never heard that expression before.

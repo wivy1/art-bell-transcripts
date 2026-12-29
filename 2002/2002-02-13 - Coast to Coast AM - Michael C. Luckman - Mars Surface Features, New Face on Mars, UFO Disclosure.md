@@ -868,10 +868,22 @@ Right.
 The face, besides the face, the previous strip shows building like objects off to the edge, which greatly enhances the likelihood, of course, that the face is artificially constructed.
 
 [00:51:31] Art Bell:  
-Building like objects. What sort of building like objects?
+Building like objects?
+
+[00:51:33] Michael C. Luckman:  
+Yeah.
+
+[00:51:33] Art Bell:  
+What sort of building like objects?
 
 [00:51:35] Michael C. Luckman:  
-Well, I haven't seen that picture myself, but that was the description that the Tom Van Flandern gave me. You yes, and you know, I couldn't pin him down any more than that. I don't think he's you know given. Obviously, he's not given to hyperbole, so last person to be. So you know, that's as far as we could make it. But he feels as I do that this greatly enhances the likelihood that it's artificially constructed, meaning that it was actually built by somebody.
+Well, I haven't seen that picture myself, but that was the description that the Tom Van Flandern gave me.
+
+[00:51:42] Art Bell:  
+Gave to you. Okay.
+
+[00:51:43] Michael C. Luckman:  
+Yes, and you know, I couldn't pin him down any more than that. I don't think he's you know given. Obviously, he's not given to hyperbole, so last person to be. So you know, that's as far as we could make it. But he feels as I do that this greatly enhances the likelihood that it's artificially constructed, meaning that it was actually built by somebody.
 
 [00:52:07] Art Bell:  
 By somebody or by us? I mean, I mean, I, I-

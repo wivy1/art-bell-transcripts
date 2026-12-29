@@ -1319,7 +1319,7 @@ Oh, I do.
 You didn't let those outside things push you, you know.
 
 [01:52:30] Art Bell:  
-That's true.
+That's, that's correct.
 
 [01:52:31] Edward A. Dames:  
 You followed an internal compass.

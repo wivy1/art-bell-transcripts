@@ -1103,7 +1103,13 @@ Hi. Good evening. This is Matt from Madison, Wisconsin.
 Hi, Matt.
 
 [02:03:48] Caller 4 (Matt):  
-Hi, Mark. I'm going to give you a welcome reprieve from the previous questions. This has nothing to do with the Simpson case whatsoever. Good. This is purely about your opinion as a police officer. I've had a friend who has been through highways in South Dakota several times. He has a VW van, and it's decked out with Grateful Dead stickers, things like that.
+Hi, Mark. I'm going to give you a welcome reprieve from the previous questions. This has nothing to do with the Simpson case whatsoever.
+
+[02:03:56] Mark Fuhrman:  
+Good.
+
+[02:03:56] Caller 4 (Matt):  
+This is purely about your opinion as a police officer. I've had a friend who has been through highways in South Dakota several times. He has a VW van, and it's decked out with Grateful Dead stickers, things like that.
 
 [02:04:11] Mark Fuhrman:  
 I can hear him.

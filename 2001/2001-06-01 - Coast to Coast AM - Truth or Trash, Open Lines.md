@@ -631,7 +631,13 @@ I was listening to your show a couple of weeks ago.
 Yes.
 
 [00:38:44] Caller 12 (Steve):  
-And Dr. Kaku, is that his name correct?
+And Dr. Kaku,
+
+[00:38:46] Art Bell:  
+Yes.
+
+[00:38:46] Caller 12 (Steve):  
+Is that his name correct?
 
 [00:38:47] Art Bell:  
 Dr. Kaku. Yes.
@@ -641,6 +647,9 @@ He has a. Would it be considered his love child? His theory of everything?
 
 [00:38:55] Art Bell:  
 No, that's his quest.
+
+[00:38:56] Caller 12 (Steve):  
+No?
 
 [00:38:57] Caller 12 (Steve):  
 That's his quest.
@@ -2338,10 +2347,10 @@ Okay.
 All right.
 
 [01:33:33] Caller 38 (Checkmate):  
-All right.
+All right. Thank you.
 
 [01:33:33] Art Bell:  
-Thank you. All right. Thank you. Well, I'm going to say he fooled the jury. But we have to always bear in mind that in this case the jury could be right, and he could easily. On the other hand, he sounded awfully serious, didn't he? A wildcard line. Hello.
+All right. Thank you. Well, I'm going to say he fooled the jury. But we have to always bear in mind that in this case the jury could be right, and he could easily. On the other hand, he sounded awfully serious, didn't he? A wildcard line. Hello.
 
 [01:33:53] Caller 42 (Ed):  
 Hi there. I had a story for Art.
@@ -4018,10 +4027,16 @@ Yes, I am.
 Yes,
 
 [02:25:03] Caller 76 (Troy):  
-Yes, I am. And by the way, the pictures of Yeti are just so cute.
+Yes, I am. And by the way, the pictures of Yeti are just so cute. They are.
 
 [02:25:07] Art Bell:  
-They are nice, aren't they? All right, thank you very much. All right, there you have it. He beat you, big time. True story. Victoria's Secret. And Fido spell the end to a marriage. Pathetic. East of the Rockies, you're on the air. Hello.
+They are nice, aren't they?
+
+[02:25:09] Caller 76 (Troy):  
+They are.
+
+[02:25:09] Art Bell:  
+All right, thank you very much. All right, there you have it. He beat you, big time. True story. Victoria's Secret. And Fido spell the end to a marriage. Pathetic. East of the Rockies, you're on the air. Hello.
 
 [02:25:26] Caller 81:  
 Hey, Art. How you doing?
@@ -4810,10 +4825,16 @@ A bear.
 I figure a motorboat's going to beach itself real hard right where I'm sitting. You can't see me.
 
 [02:57:24] Art Bell:  
-Right.
+Right. Right.
 
 [02:57:25] Caller 37 (Steve):  
-Right. So I crawl on my hands and knees as quick as I can up to the beach, about 20 feet, and roll over on my back to see this full-grown orca, killer whale. Orca. Beach itself on the beach, thinking I was a seal trying to take my leg off.
+So I crawl on my hands and knees as quick as I can up to the beach, about 20 feet, and roll over on my back to see this full-grown orca, killer whale.
+
+[02:57:33] Art Bell:  
+Or- Orca!
+
+[02:57:35] Caller 37 (Steve):  
+Beach itself on the beach, thinking I was a seal trying to take my leg off.
 
 [02:57:39] Art Bell:  
 Oh my word! And this thing beached itself and died?
@@ -5788,7 +5809,13 @@ I don't know who Slashdot is.
 Oh, they're an internet website. Can I give the address?
 
 [03:30:04] Art Bell:  
-No. No. No. No.
+No.
+
+[03:30:05] Caller 102:  
+No.
+
+[03:30:06] Art Bell:  
+No. No.
 
 [03:30:06] Caller 102:  
 Well, I'll give you an email about it.

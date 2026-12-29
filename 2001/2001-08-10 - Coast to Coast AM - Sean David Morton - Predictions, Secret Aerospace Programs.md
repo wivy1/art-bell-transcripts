@@ -38,7 +38,13 @@ Thank you, thank you. It's just it's so nice to be back. So I've got friends out
 Ah, yes. As everybody out there should be. You know, what a really interesting answer he gave, huh?
 
 [00:13:15] Sean David Morton:  
-Well, I mean, consider Ventura's background. It's the fact that he was, you know, a former Navy SEAL, and you know, was in the military and was in special forces and special operations, and I'm sure he probably has. Well, you know, you were in the military. I'm sure. I think anybody that comes from a military background, or even from, and you especially, because you come from a navy background first, I believe. Air Force, sorry. And then the media aspect, you begin to realize that the reality that's spun for the majority of well, not only Americans but people all around the world is just this kind of bizarre and interesting tissue thin veil of lies. And all you have to do is poke a few holes in it and ask a few questions of the right people, and you'll notice that this veil begins to kind of fall away.
+Well, I mean, consider Ventura's background. It's the fact that he was, you know, a former Navy SEAL, and you know, was in the military and was in special forces and special operations, and I'm sure he probably has. Well, you know, you were in the military. I'm sure. I think anybody that comes from a military background, or even from, and you especially, because you come from a navy background first, I believe.
+
+[00:13:40] Art Bell:  
+Air Force.
+
+[00:13:41] Sean David Morton:  
+Air Force, sorry. And then the media aspect, you begin to realize that the reality that's spun for the majority of well, not only Americans but people all around the world is just this kind of bizarre and interesting tissue thin veil of lies. And all you have to do is poke a few holes in it and ask a few questions of the right people, and you'll notice that this veil begins to kind of fall away.
 
 [00:14:09] Art Bell:  
 Well, our government thrives on secrecy. Without secrecy, we wouldn't have half the budgets we've got. Most of them black.

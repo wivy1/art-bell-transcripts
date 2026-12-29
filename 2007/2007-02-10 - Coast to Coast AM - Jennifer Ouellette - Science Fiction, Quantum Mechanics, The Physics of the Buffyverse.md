@@ -1492,7 +1492,19 @@ Yeah, there it is. That's somebody's cell phone.
 Well, it's not. It's not mine. I'm really -
 
 [01:50:49] Art Bell:  
-I left mine in the other room for exactly that reason. No. It may be one of our board ops or somebody at the network with a cell phone, and that's very interesting.
+I left mine in the other room for exactly that reason.
+
+[01:50:52] Jennifer Ouellette:  
+No.
+
+[01:50:52] Art Bell:  
+But it may be one of our board ops or somebody at the network with a cell phone, and -
+
+[01:50:57] Jennifer Ouellette:  
+Okay, 'cause mine's in the -
+
+[01:50:58] Art Bell:  
+That's very interesting.
 
 [01:50:59] Jennifer Ouellette:  
 Mine's in the other room as well. Weird radio waves. Yeah, weird things happen.

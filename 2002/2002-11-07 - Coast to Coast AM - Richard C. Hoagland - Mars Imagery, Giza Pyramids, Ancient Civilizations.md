@@ -159,7 +159,7 @@ Long time.
 Yeah, I don't know. There are people who would say, I mean, apparently that was the little girl's father, and the mom was trapped.
 
 [00:16:58] Caller 2:  
-It was, yeah. I did. There was a - I was like -
+It was, yeah. I guess. There was a - I was like -
 
 [00:17:02] Art Bell:  
 So what did you do? You called 911 or what?
