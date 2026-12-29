@@ -1361,16 +1361,22 @@ Well, that's true, and it's interesting because there are limited methods of int
 Okay, but won't the emerging technology, nanotechnology, potentially take care of that glitch?
 
 [01:24:20] Charles Shults III:  
-Well, it could, and we've got a few bridge technologies that are getting us there, so we understand how. For instance, many organic plastics exist now that you can make transistors and other semiconductors out of, and some of them you might not have a rejection problem with. So you could grow organic transistors that would plug right into your existing neurons, and they would probably use a capacitive effect to couple the neurons. But they've got another way. When they were working on the artificial eyes with the ceramic films, they also found that they could use neurotransmitters, chemical interface, and directly talk to the nerves that way. Now, eventually, we're going to probably see nano interfaces as the cleanest and best way of doing it. But you know, there's another unusual thing that emerged, and believe it or not, it came of all places from studies of UFO abductees. And this is a very interesting.
+Well, it could, and we've got a few bridge technologies that are getting us there, so we understand how. For instance, many organic plastics exist now that you can make transistors and other semiconductors out of, and some of them you might not have a rejection problem with. So you could grow organic transistors that would plug right into your existing neurons, and they would probably use a capacitive effect to couple the neurons. But they've got another way. When they were working on the artificial eyes with the ceramic films, they also found that they could use neurotransmitters, chemical interface, and directly talk to the nerves that way.
+
+[01:24:56] Art Bell:  
+Huh.
+
+[01:24:56] Charles Shults III:  
+Now, eventually, we're going to probably see nano interfaces as the cleanest and best way of doing it. But you know, there's another unusual thing that emerged, and believe it or not, it came of all places from studies of UFO abductees. And this is a very interesting.
 
 [01:25:10] Art Bell:  
 You've got to be kidding!
 
 [01:25:11] Charles Shults III:  
-No, absolutely, very, very odd things have been discovered due to investigation of this sort of phenomenon. And when you hear what I got to say, young,
+No, absolutely, very, very odd things have been discovered due to investigation of this sort of phenomenon. And when you hear what I got to say, you'll understand.
 
 [01:25:20] Art Bell:  
-No, go right ahead. I want to understand how you know anything to do with abduction is going to produce something in the real world. So sure,
+Yeah, no, go right ahead. I want to understand how you know anything to do with abduction is going to produce something in the real world. So sure,
 
 [01:25:30] Charles Shults III:  
 Okay. They were studying people who had reported cases of abduction, and they found that in some cases, people had been exposed to high voltage discharges nearby, such as a lightning strike or power line falling.
@@ -1976,7 +1982,19 @@ Good evening, Sir Charles. It's a pleasure to talk with you. I've called to ask 
 Yeah, that's a good question. All right.
 
 [02:01:51] Charles Shults III:  
-Well, I know that some people that I've talked with are working on adaptive operating systems that can take care of their own damage and repair it very easily, and can also adapt to the environment that they are in. The only problem with that sort of technology is maintaining compatibility. If your operating system is smart enough to grow itself or repair itself, it may change itself so severely that you can't operate off-the-shelf software anymore. So that's one of the concerns.
+Well, I know that some people that I've talked with are working on adaptive operating systems that can take care of their own damage and repair it very easily, and can also adapt to the environment that they are in. The only problem with that sort of technology is maintaining compatibility. If your operating system is smart enough to grow itself or repair itself,
+
+[02:02:09] Art Bell:  
+Yes.
+
+[02:02:09] Charles Shults III:  
+It may change itself so severely that you can't operate off-the-shelf software anymore.
+
+[02:02:15] Art Bell:  
+Well -
+
+[02:02:15] Charles Shults III:  
+So that's one of the concerns.
 
 [02:02:16] Art Bell:  
 That wouldn't be all that different than what we have now.
@@ -2024,13 +2042,31 @@ Hey, this is Buddy from Mississippi.
 Yes, sir.
 
 [02:03:51] Caller 6 (Buddy):  
-First-time caller. I'm very interested in what y'all talking about. I'm a light worker. I woke up to a greater consciousness of the universe that says that we're all one mind. That mind that thinks as the union of our minds, being collectively known as the awakening. What you speak of, as far as the technology, all that comes from the source of all being, which is God, and that is happening right now as we speak.
+First-time caller. I'm very interested in what y'all talking about. I'm a light worker. I woke up to a greater consciousness of the universe that says that we're all one mind. That mind that thinks as the union of our minds, being collectively known as the awakening.
+
+[02:04:10] Art Bell:  
+Hmm.
+
+[02:04:11] Caller 6 (Buddy):  
+What you speak of, as far as the technology, all that comes from the source of all being, which is God, and that is happening right now as we speak.
 
 [02:04:22] Art Bell:  
-All right, let's ask Sir Charles about that. Is - that's a tough question? Well, as we -
+All right, let's ask Sir Charles about that. Is - that's a tough question.
 
 [02:04:28] Charles Shults III:  
-There may be a very good answer for that, because of the way that we're progressing. We expect that pretty soon we may see direct mind-to-machine interface. And you have to ask yourself the question: What happens when 100 or 1,000 or 1 billion people link their minds together in a network? Is it something that will allow them to think together as one, or is it something that will give everyone an induced epileptic seizure? It's difficult to say. I think that we can only wait and hold our breath and see what happens.
+Well, you know,
+
+[02:04:28] Art Bell:  
+As, as we -
+
+[02:04:29] Charles Shults III:  
+There, there may be a very good answer for that,
+
+[02:04:31] Art Bell:  
+Yes.
+
+[02:04:31] Charles Shults III:  
+Because of the way that we're progressing. We expect that pretty soon we may see direct mind-to-machine interface. And you have to ask yourself the question: What happens when 100 or 1,000 or 1 billion people link their minds together in a network? Is it something that will allow them to think together as one, or is it something that will give everyone an induced epileptic seizure? It's difficult to say. I think that we can only wait and hold our breath and see what happens.
 
 [02:04:58] Art Bell:  
 Okay, wildcard line. You're on the air with Sir Charles. Hi.

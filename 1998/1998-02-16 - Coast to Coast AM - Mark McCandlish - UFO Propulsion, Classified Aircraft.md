@@ -932,7 +932,13 @@ Okay. Is do you have another question?
 Yeah, my other question is that I've read a couple of different stories about Tesla harnessing zero point energy, tapping energy, and I was wondering if your guests knew anything about that.
 
 [01:42:10] Art Bell:  
-All right, really, it's the same question. Pretty much. What the hell is zero point energy, and how would you tap into it?
+All right, really, it's the same question.
+
+[01:42:14] Caller 2 (Brett):  
+Pretty much.
+
+[01:42:14] Art Bell:  
+What the hell is zero point energy, and how would you tap into it?
 
 [01:42:18] Mark McCandlish:  
 Well, first, let me answer the previous question: Was he able to create a power system that used this? There are some people that believe that the tower, the power broadcasting tower that Tesla had proposed and was preparing to build at Wardenclyffe, New York, on Long Island, was in fact going to be the prototype for such a system. Now, it's my understanding that one of the people basically funded all of his experiments was J.P. Morgan, who unfortunately died in the sinking of the Titanic. And after that point, Nikola Tesla was practically penniless. So I suppose you can generate another conspiracy based on that too. But the idea was that he was going to try and use the electrical resonance of the Earth and create basically an electrical shock wave that would then travel through the crust of the Earth. And if you had the proper device, the proper antenna, so to speak, that you could drive into the ground, you could pick up this electrical pulse or this reinforcing of the Earth's electrical field and tap into that frequency and actually draw upon it using.

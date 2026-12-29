@@ -79,10 +79,22 @@ I don't know how they protested. The phone call, the switchboard was lighting up
 But you were that accurate?
 
 [00:07:27] Ingo Swann (recording):  
-Well, I mean, you know, if you look at it, you can say 65% very easily, and more, actually. And this is before our project got classified even. That's been popping up in the public domain. So that was the first one that really blew us away, not only because of the remote viewing and the quality of it, but because of the repercussions and the impact it caused. That you were that accurate that two foreign nations would actually respond to Washington. That was a spontaneous thing. You can call that spontaneous RV. It was definitely 65% or more efficient. And do you know what the result was? What? We got offered more money.
+Well, I mean, you know, if you look at it, you can say 65% very easily, and more, actually. And this is before our project got classified even. That's been popping up in the public domain. So that was the first one that really blew us away, not only because of the remote viewing and the quality of it, but because of the repercussions and the impact it caused. That you were that accurate that two foreign nations would actually respond to Washington. That was a spontaneous thing. You can call that spontaneous RV. It was definitely 65% or more efficient. And do you know what the result was?
 
-[00:08:15] Unknown Speaker 1 (recording):  
-Right. Right. Okay, that's the bottom line, right? And it kept going on like that for at least 20 years.
+[00:08:11] Linda Moulton Howe (recording):  
+What?
+
+[00:08:12] Ingo Swann (recording):  
+We got offered more money.
+
+[00:08:15] Linda Moulton Howe (recording):  
+Right.
+
+[00:08:16] Ingo Swann (recording):  
+Right. Okay, that's the bottom line, right?
+
+[00:08:19] Linda Moulton Howe (recording):  
+And it kept going on like that for at least 20 years.
 
 [00:08:21] Ingo Swann (recording):  
 And it kept going on like that for, well, for 18 years that I know of, actually.
@@ -105,17 +117,14 @@ Yeah. Well, did you personally, I mean, do you feel at this day it was a UFO beh
 [00:08:59] Ingo Swann (recording):  
 Well, if you read Howard Blum's book, you'll see the whole thing. He got it all right, except that the table was round and not square. And there was all sorts of brass sitting there, and Puthoff was on my left, and this military sergeant general was on my right, and I was hunching away. They gave me the cordon, and I was hunching away. This was one of these big test things that went on, you know, with witnesses. And the room was filled. And so I was doing my remote viewing, you know, through the booth.
 
-[00:09:32] Unknown Speaker 2 (recording):  
+[00:09:32] Linda Moulton Howe (recording):  
 Right.
 
 [00:09:32] Ingo Swann (recording):  
 And on the... Taylor passed something and I stopped it in my tracks, and I looked at that, and oh my God! So I whispered over in Hal's ear, and I said, Hal, I don't know what to do. I think this submarine shot down a UFO, or a UFO fired on him. What shall I do? And poor Puthoff went as pale as an egg, you know. And he looked at me, and he said, whispered back, he said, Oh Christ, Ingo, it's your show. You do what you think you should do. So I just simply sketched out this picture of the UFO, and there's this guy sitting on my right, and he grabbed that from me and he said, what's that written for? And I said, sir, I think it's rather obvious what that is. And he took that paper and he stood up and when he stood up, everybody else stood up except me and Puthoff. And they walked out of the room, all of them. So Puthoff and I went back to the hotel and I said, "Oh Christ, we've blown the program." So we went out and got drunk on margaritas and stuff like that, but back there, it's all right. So two days later, Puthoff got a call. The call said, okay, how much money do you want?
 
-[00:10:42] Unknown Speaker 2 (recording):  
-Wow.
-
-[00:10:43] Linda Moulton Howe (recording):  
-Did you ever see anything like that disc again in any of the other remote viewing sessions you did?
+[00:10:42] Linda Moulton Howe (recording):  
+Wow. Did you ever see anything like that disc again in any of the other remote viewing sessions you did?
 
 [00:10:50] Ingo Swann (recording):  
 No, but, well, not for the, not none of them for the sponsors, but, you know, we did a lot of playing around in private work and things like that.
@@ -126,11 +135,11 @@ And you encountered the disks and and into this issue of a non-human intelligenc
 [00:11:07] Ingo Swann (recording):  
 Well, this complicates this particular issue. I'll only say that I know we are not alone.
 
-[00:11:14] Unknown Speaker 2 (recording):  
+[00:11:14] Linda Moulton Howe (recording):  
 Right.
 
-[00:11:15] Linda Moulton Howe:  
-So there it is from the master teacher and the inventor of remote viewing, that he has a different view on the reliability and the ability for remote viewing to work with other intelligence gathering methods to find some things that they might not have found otherwise.
+[00:11:17] Linda Moulton Howe:  
+So Art, there it is from the master teacher and the inventor of remote viewing, that he has a different view on the reliability and the ability for remote viewing to work with other intelligence gathering methods to find some things that they might not have found otherwise.
 
 [00:11:36] Art Bell:  
 Sometimes the flow of my program scares me. I don't know how we do it. In other words, we'll open up on some topic during the week, and there you will be with somebody popping up right on Dreamline. That's incredible, absolutely incredible. All right, Linda. As usual, we're way short on time, so let us have your address, contact number, fax numbers, date of birth, social security number, whatever. Okay.
@@ -282,10 +291,10 @@ Yes.
 About one part in 5,000, but I can elaborate on that story and talk about filtering techniques to amplify effects to as much as one part in five. But at any rate, if you just take the data cumulatively, you find that in the trials where people attempt to influence the results, you do get results, and sometimes it's the opposite of intention. But the point is, it's non-random. And so they've been doing these experiments now in Princeton for now 16 years, the same length of time that I've been exploring new science. And their results, I think, are very important. That provides the database you need from a scientific perspective to establish beyond any reasonable doubt that psychokinesis is real. That, in other words, we humans can, in fact, virtually all of us can influence outcomes in the material world. And that's a very exciting result.
 
 [00:22:20] Art Bell:  
-Oh, we can influence outcomes. Can we influence material objects? In other words, can we actually produce? anybody documented? I know the Russians have worked heavily on it. Physical movement of an object with the power of the mind. Oh
+Oh, we can influence outcomes. Can we influence material objects? In other words, can we actually produce- has anybody documented- I know the Russians have worked heavily on it- physical movement of an object with the power of the mind?
 
 [00:22:36] Dr. Brian O'Leary:  
-Yes, there have been a lot of experiments on that too. I myself haven't attended any of those, but probably the most dramatic demonstrations of that kind of thing that I've seen in my world travels. And by the way, my trilogy is based on my world travels, photojournalistically. I've been around the world many times, and Thomas Green Morton in Brazil. I visited him. He's written up in the Second Coming of Science, and he was able to like bend spoons at a distance. He was able to materialize perfume from the back of his hand and roll down his fingers to the fingertips and form puddles on the table. And there was a case, you know, about the eight martini. Well, he had a fifth of rum. The more that he drank, the more he was able to do, which is kind of the opposite of Sai Baba, who is another very very talented, an Indian swami that's very well known. And I have now visited him privately and personally, or with small groups, on four occasions now over the last three years, and I've seen him manifest many many things out of thin air.
+Oh yes, there have been a lot of experiments on that too. I myself haven't attended any of those, but probably the most dramatic demonstrations of that kind of thing that I've seen in my world travels. And by the way, my trilogy is based on my world travels, photojournalistically. I've been around the world many times, and Thomas Green Morton in Brazil. I visited him. He's written up in the Second Coming of Science, and he was able to like bend spoons at a distance. He was able to materialize perfume from the back of his hand and roll down his fingers to the fingertips and form puddles on the table. And there was a case, you know, about the eight martini. Well, he had a fifth of rum. The more that he drank, the more he was able to do, which is kind of the opposite of Sai Baba, who is another very very talented, an Indian swami that's very well known. And I have now visited him privately and personally, or with small groups, on four occasions now over the last three years, and I've seen him manifest many many things out of thin air.
 
 [00:23:39] Art Bell:  
 Doctor, that would that that leads us down an interesting path. The influence of chemicals on on with regard to attaining some sort of altered state. Now you mentioned alcohol. What about the large group of drugs in the LSD family? That that sort of hallucinogenic type thing.
@@ -327,13 +336,13 @@ Oh yes, SciTech.
 Yeah, that's SciTech. That's correct. And then I had another doctor on, following him. Both of them said the same thing. Major Dames only a very quick reference to it, but there have been experiment. There's been some experimentation with remote viewing, and those in it say they have contact with non-human intelligence. What do you know about that?
 
 [00:26:11] Dr. Brian O'Leary:  
-I don't know about the SciTech work. To be honest with you, I haven't researched that. And no, not
+I don't know about the SciTech work. To be honest with you, I haven't researched that. And-
 
-[00:26:18] Art Bell:  
-Specifically. I just meant as a general rule. Have you also heard this? Well,
+[00:26:17] Art Bell:  
+No, not specifically. I just meant as a general rule. Have you also heard this?
 
-[00:26:21] Dr. Brian O'Leary:  
-I have kind of tangentially, but again, I'm not a really a real expert in remote viewing. I had my own remote viewing experience, which then triggered this whole new paradigm of science for me and made me just totally change my life. And that's that was my purpose of pointing that out. But I would check that out with Ingo Swann or some of the real experts in that area.
+[00:26:24] Dr. Brian O'Leary:  
+Well, I have kind of tangentially, but again, I'm not a really a real expert in remote viewing. I had my own remote viewing experience, which then triggered this whole new paradigm of science for me and made me just totally change my life. And that's that was my purpose of pointing that out. But I would check that out with Ingo Swann or some of the real experts in that area.
 
 [00:26:47] Art Bell:  
 Well, he clearly said we are not alone.
@@ -423,7 +432,7 @@ Correct.
 And of course, there have been allegations that perhaps NASA actually did get pictures, but was covering them up, and other allegations that well, maybe there's some alien activity around Mars because Phobos Two of the Soviet Union also failed when it got to Mars. So there are a number of speculations, but that's the realm of speculation. The realm of solid research suggests very strongly that these objects are artificial constructions, and if they are, obviously this is an extremely important element in the whole search for extraterrestrial intelligence. And the fact that NASA has been stonewalling this through the years was very eloquently stated in a report by Professor Emeritus Philosophy Stanley McDaniel at Sonoma State University, and he wrote what's called the McDaniel Report. And he looked at what scientists call the or philosophers call the epistemology, fancy word that basically means how do we know what we know behind investigations into these features. And he became very surprised to find that the responsible outside investigations that some of us had carried out through the years were in the peer-reviewed literature, were certainly far more solidly based scientifically than the allegations against and the ridicule, the obfuscation, the propaganda issued by NASA and by Carl Sagan on these things. Carl wrote an article in Parade magazine. He seems to like to do that. In this particular one, a number of years ago, one of the pictures of the face appears to have been doctored from its original version, which really, you know, this really gets me concerned because these are the people I used to work with, and I thought scientists were totally honest in their approach to scientific questions.
 
 [00:39:35] Art Bell:  
-Richard C. Hoagland's work is based on something that he calls tetrahedral physics. Now, do examined that? Have you looked at that?
+Richard C. Hoagland's work is based on something that he calls tetrahedral physics. Now, do you- have you examined that? Have you looked at that?
 
 [00:39:48] Dr. Brian O'Leary:  
 I haven't, to be honest with you. You know, each of these subjects could take a scientist months to do. So I have to make my choices, and it's very difficult to do so. I do know one thing is that Dick Hoagland. I admire his work a lot. He's an excellent speaker, and I think he has a lot of very valid points to raise. However, sometimes arguments based on geometry or latitudes and that kind of thing, I think, need tighter criteria to pin it down. If you know what I mean.
@@ -987,10 +996,10 @@ All right, and the number to buy your book again is 1-800-
 Yes, 1-800-842-8338, and I'll say that again is 1-800-842-8338. Miracle in the Void is is the latest of my New Science trilogy, and that's available for $25 postpaid if you call that number, and you'll get it by Christmas. Or the whole trilogy of books, my New Science trilogy, which includes my other books, Exploring Inner and Outer Space, The Second Coming of Science, and Miracle in the Void, which is really a compilation of 10 years of personal odyssey and photojournalistic and scientific journeys in layman's language to all of these realms of UFOdom and face on Mars and crop circles and-
 
 [01:26:14] Art Bell:  
-I'm curious about something, Doctor. If I were to go to NASA and I were to ask NASA about Doctor O'Leary, who's over on Maui, what do you think NASA would say? Oh,
+I'm curious about something, Doctor. If I were to go to NASA and I were to ask NASA about Doctor O'Leary, who's over on Maui, what do you think NASA would say?
 
 [01:26:22] Dr. Brian O'Leary:  
-I'm sure they'd make snide remarks, but it doesn't really matter anymore because I see NASA as kind of a decadent bureaucracy working on problems that are relatively trivial compared to what we need to do to save this planet.
+Oh yeah, I'm sure they'd make snide remarks, but it doesn't really matter anymore because I see NASA as kind of a decadent bureaucracy working on problems that are relatively trivial compared to what we need to do to save this planet.
 
 [01:26:38] Art Bell:  
 In other words, you see them about the same way Richard C. Hoagland does.

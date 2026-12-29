@@ -250,17 +250,32 @@ Warmer.
 [00:16:09] Richard C. Hoagland:  
 The occultation of this star showed the atmosphere was fluffier.
 
+[00:16:13] Art Bell:  
+How could that be?
+
 [00:16:13] Richard C. Hoagland:  
 There was more activity.
 
 [00:16:14] Art Bell:  
-Yeah, how could that be?
+Yeah, how could that be? Now-
 
 [00:16:15] Richard C. Hoagland:  
-No, exactly.
+Exactly.
 
 [00:16:16] Art Bell:  
-All right, you know, first jump I would make, Richard. I mean, the only common thread locally would be what? The sun. The sun getting hotter, the sun getting brighter, the sun changing in some way, causing changes in all the planets that it shares relative space with. That's what you know. The first talk show host, yeah, right.
+All right.
+
+[00:16:16] Richard C. Hoagland:  
+That's the big question.
+
+[00:16:17] Art Bell:  
+You know, first jump I would make, Richard. I mean, the only common thread locally would be what? The sun. The sun getting hotter, the sun getting brighter, the sun changing in some way, causing changes in all the planets that it shares relative space with. That's what, you know, the first dummy talk show host-
+
+[00:16:36] Richard C. Hoagland:  
+That's the logical inference.
+
+[00:16:37] Art Bell:  
+Yeah, right.
 
 [00:16:38] Richard C. Hoagland:  
 The problem with that is it ain't happening. The sun is doing exactly, except for the sunspot cycle, which is very, very minor. The sun is radiating exactly as much heat and light as it always has. It's not getting brighter. It's not, you know, being an expanding variable. It's not doing any of the weird stuff that would cause these progressive changes, warming all over the solar system from Earth all the way out to Pluto.
@@ -275,10 +290,7 @@ It's the hyperdimensional model. I mean, you and Whit touched on it when you tal
 Yes,
 
 [00:17:16] Richard C. Hoagland:  
-That instead of global warming on Earth being due to civilization and technology and burning of fossil fuels, there may be long-term intrinsic changes in climate. But that's really not answering the question. It merely says it's nature, but it doesn't explain what nature does. What we've been trying to do is to apply this physics to these changes and predict that, in fact, these changes are due to a general change in the energy pass through, if I can use that word, of the whole solar system, and that this is being triggered by the movements in the model of unseen planets far beyond Pluto, that have not been generally discovered or acknowledged yet, but they will be.
-
-[00:18:07] Art Bell:  
-That's part of, I mean, I know it's not Tuesday night, midnight.
+That instead of global warming on Earth being due to civilization and technology and burning of fossil fuels, there may be long-term intrinsic changes in climate. But that's really not answering the question. It merely says it's nature, but it doesn't explain what nature does. What we've been trying to do is to apply this physics to these changes and predict that, in fact, these changes are due to a general change in the energy pass through, if I can use that word, of the whole solar system, and that this is being triggered by the movements in the model of unseen planets far beyond Pluto, that have not been generally discovered or acknowledged yet, but they will be. That's part of, I mean, I know it's not Tuesday night, midnight.
 
 [00:18:10] Art Bell:  
 Are you talking about? You're not talking about what people popularly call Planet X, are you?
@@ -2450,10 +2462,22 @@ Art.
 Yes.
 
 [02:38:54] Caller 1:  
-Okay. Has- I want to ask him if the proof of this personal proof of evil in his life has resulted in, really, a personal proof of goodness. I mean.
+Okay. Has- I want to ask him if the proof of this personal proof of evil in his life-
+
+[02:38:58] Art Bell:  
+Mm-hmm.
+
+[02:38:58] Caller 1:  
+Has resulted in, really, a personal proof of goodness. I mean.
 
 [02:39:08] Art Bell:  
-Oh yeah, that's a good question. I think we answered it the other way around. Yeah. But really, George, the fact that you experience that evil validates the fact there's this good as well, right?
+Oh yeah, that's a good question. I think we answered it the other way around.
+
+[02:39:09] Caller 1:  
+Yeah.
+
+[02:39:09] Art Bell:  
+But really, George, the fact that you experience that evil validates the fact there's this good as well, right?
 
 [02:39:21] George Lutz:  
 Father Ray taught me something very interesting that at first almost sounded sacrilegious in a way. It sounded weird. He said, "You know, the thing about prayer is that it makes God say yes when He had said no all along."

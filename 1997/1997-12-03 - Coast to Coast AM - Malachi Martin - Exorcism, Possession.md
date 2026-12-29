@@ -832,7 +832,19 @@ So then, how does that fit in?
 Well, it fits in the sense that each one is different. Each person is different, and I've never found two patients are reacting in the same way. But it's always a question of how they will take it as the will of God or as simply an affliction, and they count it as a curse. And they can though they can count it as a hidden blessing.
 
 [00:51:37] Art Bell:  
-Father, we are once again at the bottom of the hour. So Jessica, we'll be right. Oh, boy! Jessica flies by. That has is Coast to Coast. Hey, yeah. Anybody have a sense of humor out there?
+Father, we are once again at the bottom of the hour. So just rest a moment.
+
+[00:51:41] Malachi Martin:  
+It runs away.
+
+[00:51:42] Art Bell:  
+We'll be right- Oh, boy, it just flies by, doesn't it?
+
+[00:51:45] Malachi Martin:  
+Runs away.
+
+[00:51:46] Art Bell:  
+This is Coast to Coast AM. Anybody have a sense of humor out there?
 
 [00:52:10] Art Bell:  
 Father Malachi Martin is my guest from Manhattan. And Father, I have interviewed many people who claim to do past life regressions.
@@ -2026,7 +2038,13 @@ Ah, yes. It's very harrowing, and resulted in bodily injury, grievous bodily inj
 For a year.
 
 [01:47:01] Malachi Martin:  
-A year, yeah. The damage. Ooh. Mm.
+A year, yeah. The damage.
+
+[01:47:04] Art Bell:  
+Ooh.
+
+[01:47:05] Malachi Martin:  
+Mm.
 
 [01:47:06] Art Bell:  
 And one other. And this is much lighter. Finally, a light question. You know, we're talking about Christmas and Christmas giving and so forth, and we know that you have been close to two popes.

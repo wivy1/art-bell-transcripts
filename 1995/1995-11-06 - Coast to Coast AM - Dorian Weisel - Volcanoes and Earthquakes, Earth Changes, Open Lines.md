@@ -187,25 +187,28 @@ And I, I'm not. So you're right. Wishful thinking. It is a comment on the field 
 Mm-hmm.
 
 [00:14:59] Art Bell:  
-And I think Mr. Buchanan. I love Pat. I've had him on as a guest. I agree with him more than any other candidate. But the realistic political side of me knows, if you say people would be scared of Dole, they would be scared to death of Pat Buchanan.
+And I think Mr. Buchanan. I love Pat. I've had him on as a guest. I agree with him more than any other candidate. But the realistic political side of me knows, if you say people would be scared of Dole, they would be scared to death-
 
-[00:15:17] Caller 2:  
+[00:15:15] Caller 2:  
 Oh, of course.
 
-[00:15:17] Art Bell:  
-Of Pat Buchanan.
+[00:15:16] Art Bell:  
+Of Pat Buchanan. So-
 
 [00:15:17] Caller 2:  
-Oh yeah.
-
-[00:15:18] Caller 2:  
-He doesn't stand a snowball's chance in hell.
+Oh yeah. He doesn't stand a snowball's chance in hell.
 
 [00:15:21] Art Bell:  
-No, I know him. I know.
+No, I know. I know.
 
 [00:15:22] Caller 2:  
-You know, I mean, he may be a nice guy and a smart guy and all that, but just he ain't going to do it.
+You know, I mean, he may be a nice guy-
+
+[00:15:24] Art Bell:  
+He is!
+
+[00:15:24] Caller 2:  
+And a smart guy and all that, but just he ain't gonna do it.
 
 [00:15:26] Art Bell:  
 Right.
@@ -545,7 +548,7 @@ I know, but see, they use all these flowery words. Gordon does it. Other visiona
 Do the math. That's a lot of dead people. Now, now you can say, well, yes, but they're going on to a better spiritual existence, and maybe they are. If that should occur, but it's still a lot of dead people, and I think serving it up with these words of, but it'll be a good change, and we should all want it. I don't know if I'm in that place. See,
 
 [00:32:01] Caller 5:  
-Well, that's what surprises me. Right? Are you excited about what happens? I mean, it sounds like you're excited about what's going on, as opposed to scared or doomsday or that kind of thing. And I'm excited too.
+Well, that's what surprises me, Art. Are you excited about what happens? I mean, it sounds like you're excited about what's going on, as opposed to scared or doomsday or that kind of thing. And I'm excited too.
 
 [00:32:15] Art Bell:  
 Well, I don't know what you mean by excited. I'm not in a hurry to move on spiritually. I like I kind of enjoy my life here on Earth at the moment, and so if you ask me, would I like it to occur tomorrow? My answer is no.
@@ -1372,10 +1375,7 @@ Okay.
 How much of the changing of the volcanoes, of the hurricanes, of the different elements going. How much of it can be? I feel can be contributed to the space program because every time they send something up there, we have a disaster someplace with hurricanes or with too much rain or with flooding or whatever.
 
 [01:43:06] Art Bell:  
-Okay, well that's kind of what he just touched on, Dorian. You want to underscore it again? You think the space shuttle might have something?
-
-[01:43:13] Dorian Weisel:  
-Well, of course.
+Okay, well that's kind of what he just touched on, Dorian. You want to underscore it again? You think the space shuttle might have something to- Well, of course.
 
 [01:43:14] Dorian Weisel:  
 Well, the main component of ozone depletion is chlorine, and it's a main component of the exhaust of the solid rocket boosters of the space shuttle. The there have been many groups outside of the United States who have begged our government through the auspices of the United Nations to stop the space shuttle program until we figure out another fuel.
@@ -1510,13 +1510,10 @@ Yeah, it depends which way those waves come from. But we are in a very, very vol
 True, it's true. I tell you, it's true. I saw an Associated Press article that backs up exactly what you just said.
 
 [01:54:46] Dorian Weisel:  
-They're equating the amount of ice that's now free-floating into many tens of feet in ocean sea level rise, and we're not talking about something that happens after we all die. We're talking about something that's happening in a very short period of time, and this is just scientific fact. Go on the net. There's an amazing amount of information on Antarctica on the net, and they're scared. We're talking about.
+They're equating the amount of ice that's now free-floating into many tens of feet in ocean sea level rise, and we're not talking about something that happens after we all die. We're talking about something that's happening in a very short period of time, and this is just scientific fact. Go on the net. There's an amazing amount of information on Antarctica on the net, and they're scared. We're talking about-
 
 [01:55:10] Art Bell:  
-No,
-
-[01:55:11] Art Bell:  
-You're absolutely right, Dorian. I want to tell you something. A caller from Honolulu. Anything else?
+No, you're absolutely right, Dorian. I want to tell you something. A caller from Honolulu. Anything else?
 
 [01:55:16] Caller 12 (Mark):  
 I'd just like to ask him what he thinks if, if in the sense that the Earth has its own consciousness, what do you think that it's trying to tell us at this time? Because, like you said, we're not here forever as a species.
@@ -2582,9 +2579,12 @@ That's what we just said.
 Yeah, I'm looking, and this was before I heard you. That's why it's amazing. I've been getting these printouts from off the internet showing just a series of low-level quakes in that area, just a literal line. And because of the deformation there by San Bernardino, I'm expecting a huge one. In fact, my little prediction is that somewhere within the 50-mile radius of San Bernardino within the next few months, there's going to be at least an eight-point quake.
 
 [02:50:48] Art Bell:  
-Well, that's the same prediction other people have been making.
+Well, you're about-
 
-[02:50:51] Caller 24 (Dave):  
+[02:50:49] Caller 24 (Dave):  
+That's the same prediction other people have been making, huh?
+
+[02:50:51] Art Bell:  
 That's right.
 
 [02:50:52] Caller 24 (Dave):  

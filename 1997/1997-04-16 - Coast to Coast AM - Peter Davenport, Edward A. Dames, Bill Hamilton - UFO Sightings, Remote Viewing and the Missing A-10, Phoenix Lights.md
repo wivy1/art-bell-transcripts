@@ -530,7 +530,13 @@ Yeah, but you wouldn't think that that would cause a rise in our DEFCON status.
 No, I wouldn't either. I still believe the A-10 was stolen. I think we have a pilot that got bought off and disappeared.
 
 [00:51:52] Art Bell:  
-Well, personally, well, okay, that that of course is speculation. Thank you. But there is a little more for us on Cheyenne Mountain, east of the Rockies. You're on the air with Peter Davenport. Hello.
+Well-
+
+[00:51:53] Caller 4:  
+Personally.
+
+[00:51:53] Art Bell:  
+Any- well, okay, that that of course is speculation. Thank you. But there is a little more for us on Cheyenne Mountain, east of the Rockies. You're on the air with Peter Davenport. Hello.
 
 [00:52:03] Caller 5:  
 Hello, Art.
@@ -545,7 +551,13 @@ In Wyoming?
 Yes, sir. Oh, Wyoming. All right.
 
 [00:52:07] Caller 5:  
-I called primarily. I've toured both NORAD and Peterson Air Force Base in Colorado Springs as a civilian. Right. And I would imagine that they've shown maybe 10% of NORAD to the people that they take on the public tours.
+I called primarily. I've toured both NORAD and Peterson Air Force Base in Colorado Springs as a civilian.
+
+[00:52:16] Art Bell:  
+Right.
+
+[00:52:16] Caller 5:  
+And I would imagine that they've shown maybe 10% of NORAD to the people that they take on the public tours.
 
 [00:52:22] Art Bell:  
 Yeah, I bet that's a good guess.
@@ -650,7 +662,13 @@ I wouldn't want to change it at all. I think it's a good policy. But let's go ba
 All right.
 
 [00:58:29] Peter Davenport:  
-The night of that incident, I talked to a number of people. The calls were pouring into the UFO Reporting Center nose to tail all night long, and for about a week after. Frankly, that night I called the switchboard at Luke Air Force Base. Right. And I talked to Operator Number Five, a very very nice young woman, and I said, "Have you?" This is just before I was on your program, actually, and I asked her, "Have you taken calls?" And she said, "Frankly, we've been inundated." Now that's what I heard, and many, many people reported to me that they had called Luke. By the next day, the official position was that the lights were flares, military flares.
+The night of that incident, I talked to a number of people. The calls were pouring into the UFO Reporting Center nose to tail all night long, and for about a week after. Frankly, that night I called the switchboard at Luke Air Force Base.
+
+[00:58:44] Art Bell:  
+Right.
+
+[00:58:45] Peter Davenport:  
+And I talked to Operator Number Five, a very very nice young woman, and I said, "Have you?" This is just before I was on your program, actually, and I asked her, "Have you taken calls?" And she said, "Frankly, we've been inundated." Now that's what I heard, and many, many people reported to me that they had called Luke. By the next day, the official position was that the lights were flares, military flares.
 
 [00:59:09] Art Bell:  
 Right.

@@ -1610,7 +1610,13 @@ I mean, you always have to imagine it could go there, and you have to imagine it
 Yes.
 
 [01:44:35] Art Bell:  
-Yeah, yeah, yes. You know, you're listen. I don't just don't have much more time here. Sorry. But wait a minute. That isn't what I wanted. That isn't what I wanted. That wasn't going to work right anyway. I've got a special piece of music I want for you. This works right. The words just fit just right. Yeah. You roll those war dice. You're rolling the dice.
+Yeah, yeah, yes.
+
+[01:44:36] Caller 26 (John):  
+Well, you know, you're-
+
+[01:44:37] Art Bell:  
+Listen, I just don't have much more time here. Sorry. But wait a minute. That isn't what I wanted. That isn't what I wanted. That wasn't going to work right anyway. I've got a special piece of music I want for you. This works right. The words just fit just right. Yeah. You roll those war dice. You're rolling the dice.
 
 [01:46:47] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

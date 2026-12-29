@@ -254,7 +254,7 @@ It's sort of like diamond shape, a diamond-shaped telephone booth.
 A diamond-shaped telephone booth. Who are these three friends of yours, anyway?
 
 [00:28:58] Caller 2:  
-Well, you know what, I'd rather not say. No.
+Well, you know what, I'd rather not say now.
 
 [00:29:00] Art Bell:  
 Do they want to talk?
@@ -557,10 +557,10 @@ Maybe give me an average.
 Probably once a week.
 
 [00:38:00] Art Bell:  
-Once? Oh, 52 times a year for all those years?
+Once? Oh, 52 times a year for all those years? Wow.
 
 [00:38:05] Caller 6:  
-Wow, maybe even more than that. Actually, it's sort of-
+Maybe even more than that. Actually, it's sort of-
 
 [00:38:08] Art Bell:  
 It's like you're living there and living here so much.
@@ -1466,28 +1466,40 @@ Hi, Art. Hi, Matthew. I wanted to say good evening, and Art, pleasure to be on y
 Thank you. Where are you?
 
 [01:53:58] Caller 8 (Jim):  
-I'm in Missouri right now, headed northbound. I'm actually going to get off the exit here in a little bit. All right, just a chat.
+I'm in Missouri right now, headed northbound. I'm actually going to get off the exit here in a little bit.
+
+[01:54:02] Art Bell:  
+All right.
+
+[01:54:02] Caller 8 (Jim):  
+Just to chat.
 
 [01:54:03] Art Bell:  
 Okay.
 
 [01:54:04] Caller 8 (Jim):  
-Anyway, head up. I applaud you, Matthew, for your book. I think it's a very good book and what it's presenting to people. I personally have none of these things, but I have a great desire to get involved in these areas.
+Anyway, head up. I applaud you, Matthew, for your book. I think it's a very good book and what it's presenting to people. I personally have none of these things, but I have a great desire to get involved in these areas-
 
 [01:54:20] Matthew Stein:  
-Well,
+Well, one of the nice things about the book-
 
 [01:54:20] Caller 8 (Jim):  
-One of the nice things about the book is that it's a good desire to do that. So you know, I just wanted to say thank you for that.
+Of self-sufficiency, because it's a good desire to do that. So you know, I just wanted to say thank you for that.
 
 [01:54:27] Matthew Stein:  
-One of the nice things about the book is it's a great CYA book. You know, cover your behind. Right. You can have it on your shelf, and even if you haven't really prepared, if things go down, you will be way, way, way better off with my book on the shelf. Now, whether it's just going down for a week, perhaps as a hurricane, perhaps as an earthquake, perhaps as a terrorist act, perhaps just you know something causes the grid to fry for a while, whether it's two days or a week or a month or a year, you're going to be in much better shape if you have my book than if you don't. Naturally, if you have the book, you might become motivated to read some of it and make some preparations, so you're a little bit better prepared than just having the book. But just having the book is a whole lot better than nothing.
+One of the nice things about the book is it's a great CYA book. You know, cover your behind.
+
+[01:54:32] Caller 8 (Jim):  
+Right.
+
+[01:54:32] Matthew Stein:  
+You can have it on your shelf, and even if you haven't really prepared, if things go down, you will be way, way, way better off with my book on the shelf. Now, whether it's just going down for a week, perhaps as a hurricane, perhaps as an earthquake, perhaps as a terrorist act, perhaps just you know something causes the grid to fry for a while, whether it's two days or a week or a month or a year, you're going to be in much better shape if you have my book than if you don't. Naturally, if you have the book, you might become motivated to read some of it and make some preparations, so you're a little bit better prepared than just having the book. But just having the book is a whole lot better than nothing.
 
 [01:55:12] Caller 8 (Jim):  
-Right, which was my whole thing with the Y2K preparation. You know, from listening to Art's show, you know, I went out and got two years of food and all that stuff. And some folks said, "Ah, just you know, you just wasted your money." But you know, I didn't look at it like that, and I still do not look at it like that. For who knows? You know, you don't know what's going to happen tomorrow and there might be a great need for that in your life and actually just to get you over the edge to get you through. Yep.
+Right, which was my whole thing with the Y2K preparation. You know, from listening to Art's show, you know, I went out and got two years of food and all that stuff. And some folks said, "Ah, just you know, you just wasted your money." But you know, I didn't look at it like that, and I still do not look at it like that. For who knows? You know, you don't know what's going to happen tomorrow and there might be a great need for that in your life and actually just to get you over the edge to get you through.
 
 [01:55:36] Art Bell:  
-All right, caller, thank you. Actually, you know, it's a kind of a dark humor sort of thing, but a lot of people did prepare for the worst with Y2K. They spent billions of dollars. They actually pretty much cured the Y2K problems, but now, I mean, here we are, not that far away from the Y2K moment, and now almost everything that everybody feared about Y2K appears to be occurring now.
+Yep. All right, caller, thank you. Actually, you know, it's a kind of a dark humor sort of thing, but a lot of people did prepare for the worst with Y2K. They spent billions of dollars. They actually pretty much cured the Y2K problems, but now, I mean, here we are, not that far away from the Y2K moment, and now almost everything that everybody feared about Y2K appears to be occurring now.
 
 [01:56:04] Matthew Stein:  
 Right. And I didn't do much preparation for Y2K. People asked me, "What do you think's going to happen?" And I definitely had some stuff around. I wanted to be prepared in the event that things went down for you know a week or two. I thought perhaps something will affect the grid, but in the long run, I feel that yeah, I didn't think much was going to go on with Y2K, but I do feel within the next 10 years you're gonna look back at today and say, boy, remember when gas was this much and when you know you could just go to the grocery store and get everything you wanted anytime you wanted and all that stuff. So I don't know when it's coming or what's going to cause it, but I believe you'll just see an increasing instability in things.
@@ -1616,7 +1628,25 @@ Good morning, sir. This is Robert from the San Joaquin Valley, California.
 Hey, Robert.
 
 [02:03:41] Caller 10 (Robert):  
-Mr. Stein, your appearance on Mr. Bell's show this evening is very interesting. I appreciate it very much. Thank you. Two quick questions. First of all, about your book, how does somebody who really appreciates it and wants to get the news out to many others, you know, over here in California, talk about people freaking out? I think around July and August of this year, that's what's going to happen to a lot of Californians with no power. I live, yes, yeah, so 110 in the Central Valley, 120, and no power for the AC. It's going to be hard on a lot of people. It's going to be very tough, and I would like very much to present your book to people. So I'll be picking up a bunch of them. I guess I can get those through Barnes and Noble. Also, could I not?
+Mr. Stein, your appearance on Mr. Bell's show this evening is very interesting. I appreciate it very much.
+
+[02:03:47] Matthew Stein:  
+Thank you.
+
+[02:03:49] Caller 10 (Robert):  
+Two quick questions. First of all, about your book, how does somebody who really appreciates it and wants to get the news out to many others, you know, over here in California, talk about people freaking out? I think around July and August of this year, that's what's going to happen to a lot of Californians with no power.
+
+[02:04:08] Matthew Stein:  
+I live- Yes.
+
+[02:04:09] Caller 10 (Robert):  
+Yeah, so-
+
+[02:04:10] Matthew Stein:  
+110 in the Central Valley, 120, and no power for the AC. It's going to be hard on a lot of people.
+
+[02:04:15] Caller 10 (Robert):  
+It's going to be very tough, and I would like very much to present your book to people. So I'll be picking up a bunch of them. I guess I can get those through Barnes and Noble. Also, could I not?
 
 [02:04:26] Matthew Stein:  
 And you can get them through Barnes and Noble. You can order it at any bookstore.
@@ -2600,7 +2630,13 @@ With the equipment.
 I have an open window right now, and actually, it's 50.9 where I am outside, and I have an open window inside the studio. It's still almost 75 degrees, even with cooling.
 
 [02:39:19] Caller 19 (Keith):  
-Say, have they ever finished the double-lane road going up to Pahrump? Yes, because the last time I was there was-
+Say, have they ever finished the double-lane road going up to Pahrump?
+
+[02:39:23] Art Bell:  
+Yes.
+
+[02:39:24] Caller 19 (Keith):  
+Because the last time I was there was-
 
 [02:39:25] Art Bell:  
 No, it is finished, with the exception of a little bit down on the Las Vegas side. It's all four lanes coming here from Las Vegas now.

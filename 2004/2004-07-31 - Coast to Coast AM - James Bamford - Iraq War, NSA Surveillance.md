@@ -14,10 +14,16 @@ Mark.
 Hello there.
 
 [00:16:02] Caller 1 (Mark):  
-How you doing?
+How you doing, Art?
 
 [00:16:02] Art Bell:  
-I'm doing all right. Turn your radio off, please. Get it off. That's excellent. Where are you?
+I'm doing all right. Turn your radio off, please.
+
+[00:16:04] Caller 1 (Mark):  
+I got it off.
+
+[00:16:05] Art Bell:  
+That's excellent. Where are you?
 
 [00:16:06] Caller 1 (Mark):  
 I'm in Texas.
@@ -410,7 +416,7 @@ He was trying to give Venus landing instructions. Yeah.
 He thought it was an airliner, you know, 4 or 5 miles out with all its lights on. Oh well. Venus can be extremely bright. It's the second brightest natural object in the night sky.
 
 [00:31:28] Art Bell:  
-Yeah, it's really it. There's no question about it. It's very bright. Thank you. But again, it's still nothing more than a bright pinpoint of light. Is the best way you could describe it. Now, I suppose if you had very blurry vision, it could perhaps bloom out a little bit. But something the size of a softball. Come on now. International line, you are on the air. Where are you calling from, please?
+Yeah, it surely is. Well, there's no question about it. It's very bright. Thank you. But again, it's still nothing more than a bright pinpoint of light. Is the best way you could describe it. Now, I suppose if you had very blurry vision, it could perhaps bloom out a little bit. But something the size of a softball. Come on now. International line, you are on the air. Where are you calling from, please?
 
 [00:31:57] Caller 6:  
 I'm calling from Halifax, Nova Scotia.
@@ -1412,7 +1418,10 @@ Yeah, I think that could be right.
 And I saw the video before the second plane hit. I saw it.
 
 [02:12:36] James Bamford:  
-Well, you know, talk to the 9/11 Commission. They did. I guess they should, but I think Fox would have that recording?
+Well, you know, talk to the 9/11 Commission. They did a whole study on it.
+
+[02:12:41] Caller 10:  
+Yeah, I guess they should, but I think Fox would have that recording.
 
 [02:12:45] Art Bell:  
 Yeah, that shouldn't be very hard.

@@ -1353,7 +1353,13 @@ Get it in there. Poke sticks at it and see what it does. I don't know. All right
 In this next one, me and Roger had gone into a cemetery that we had previously investigated, and there was some people there, and I was about to get out of the car, and Roger, you'll hear him say, "Let them be gone." He wanted me to stay in the car before we started walking around, and this ghost repeats him and says, "Be gone."
 
 [01:45:57] Art Bell:  
-Really? All right, let's see. Be gone. Be gone. Be gone. Ah, be gone. Ah, be gone could be taken a lot of different ways, of course. Yes, they could. Huh. And I would be gone right away as soon as I deciphered that. But most of this, then, you don't find until you get home and sit down. What do you all do? Sit, put this on a table, and just sit there for hours on end, listening to it, or what?
+Really? All right, let's see. Be gone. Be gone. Be gone. Ah, be gone. Ah, be gone could be taken a lot of different ways, of course.
+
+[01:46:18] Brendan Cook:  
+Yes, it could.
+
+[01:46:19] Art Bell:  
+Uh-huh. And I would be gone right away as soon as I deciphered that. But most of this, then, you don't find until you get home and sit down. What do you all do? Sit, put this on a table, and just sit there for hours on end, listening to it, or what?
 
 [01:46:34] Barbara McBeath:  
 Yes, it takes- you know, you figure you're on an investigation for two hours. It takes two hours when you get home to review that tape.

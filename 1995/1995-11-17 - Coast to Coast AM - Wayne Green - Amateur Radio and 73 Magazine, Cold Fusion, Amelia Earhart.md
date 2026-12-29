@@ -719,10 +719,13 @@ Well, we could do a lot more. I've been plugging to have the fundamentals of ele
 Why are we not doing it, Wayne?
 
 [00:45:17] Wayne Green:  
-Well, I mean, we are-
+Well.
+
+[00:45:19] Art Bell:  
+I mean, we are-
 
 [00:45:20] Wayne Green:  
-You know, you're well aware of the sad state of our educational system.
+Well, you know, you're well aware of the sad state of our educational system.
 
 [00:45:24] Art Bell:  
 I am.
@@ -1396,10 +1399,16 @@ All right. Is there a telephone number people can call to order things or?
 Yes, you can order through 800-274-7373.
 
 [01:25:11] Art Bell:  
-Okay, and what is it they can order? Okay,
+Okay, and what is it they can order?
 
 [01:25:13] Wayne Green:  
-We have Wayne Green's recommended book list, which has 49 books that you're crazy if you don't read, and that's 2 bucks just to cover the handling and shipping.
+Okay, we have Wayne Green's recommended book list,
+
+[01:25:16] Art Bell:  
+Mm-hmm.
+
+[01:25:17] Wayne Green:  
+which has 49 books that you're crazy if you don't read, and that's 2 bucks just to cover the handling and shipping.
 
 [01:25:24] Art Bell:  
 Right.
@@ -1693,13 +1702,13 @@ Good. We've only got about 20 minutes. It's the stretch run, but again, a lot of
 Well, I'm into an awful lot of different things.
 
 [01:36:17] Art Bell:  
-That must be it. West of the Rockies, you're on the air with Wayne Green.
-
-[01:36:20] Wayne Green:  
-Hi.
+That must be it. West of the Rockies, you're on the air with Wayne Green. Hi.
 
 [01:36:21] Caller 8 (Jake):  
 Oh, good morning, Wayne Green. Good morning, Art.
+
+[01:36:23] Art Bell:  
+Hi.
 
 [01:36:23] Caller 8 (Jake):  
 This is Jake from out here in Paso Robles, California, at KPRL.
@@ -1759,7 +1768,7 @@ And things like that. But one of the results of this is that we've had to reinsp
 All right, good. West of the Rockies, you're on the air with Wayne Green. Where are you calling from, please?
 
 [01:40:20] Caller 10 (Dave):  
-This is Dave the Exeter in Honolulu, Hawaii.
+This is Dave the DXer in Honolulu, Hawaii.
 
 [01:40:23] Art Bell:  
 Yes, sir.
@@ -1938,11 +1947,8 @@ The major record companies would love to see me dead. The power companies, the A
 [01:46:48] Art Bell:  
 Maybe even the phone company. I mean, it's a lot of people. West of the Rockies, you're on the air with Wayne Green. Hi.
 
-[01:46:53] Wayne Green:  
-Hi.
-
 [01:46:54] Caller 15 (Ray):  
-This is Ray from Southern Oregon on KPNW.
+Hi. This is Ray from Southern Oregon on KPNW.
 
 [01:46:56] Art Bell:  
 Yes, sir.

@@ -1823,7 +1823,13 @@ Yeah, I don't know why this particular cemetery is extremely active. Although re
 Well, I'll be damned! I'm dead. All right, number 25, folks.
 
 [01:36:55] Barbara McBeath:  
-All right. Oh yeah, that's on yours. I'm sorry.
+Uh.
+
+[01:36:55] Brendan Cook:  
+All right.
+
+[01:36:56] Barbara McBeath:  
+Oh yeah, that's on yours. I'm sorry.
 
 [01:36:59] Brendan Cook:  
 No, this one is kind of neat. It mocks Barbara's husband, Roger. You hear Barbara's husband say, "Sit and wait there."

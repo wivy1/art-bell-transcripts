@@ -536,7 +536,13 @@ Torn up like pretzels. Is that what you said?
 That's the exact words he says. They were bent like pretzels.
 
 [00:56:12] Art Bell:  
-Bent like pretzels. Wow. Imagine what it would take to bend the track, a train track. Imagine what it would take.
+Bent like pretzels.
+
+[00:56:14] Jeremy Meador:  
+Yeah.
+
+[00:56:14] Art Bell:  
+Wow. Imagine what it would take to bend the track, a train track. Imagine what it would take.
 
 [00:56:23] Jeremy Meador:  
 Oh yeah. Well, so they managed to stop this train just in the nick of time, I guess. And I guess he said when they stopped the train, they didn't know what had happened to the rails. But I guess if they look off to your immediate left, off on the base of this mountain, they had seen where the this object. You didn't know what it was at this point in time, but the UFO had come from the sky, crashed into the ground, and skidded into the small brush and small trees at the base of the mountain. And he told me that the thing was still smoking. It had just happened. This was around noon, by the way. He said 12 or 12:30, so it had just happened recently.
@@ -2021,7 +2027,19 @@ But
 That doesn't help you out as far as the crash goes. I'm sorry, I've never seen anything about that. I hope there's something there. And I used to have to drive right up to Cherry Creek, and there is no big towns up there. It's just one or two buildings. There might be some people in them here and there. The railroad is still there. That railroad was used to haul the ore from the Ruth mine, which was the largest open copper pit mine, up to McGill, which was the processing plant for processing ore into gold and silver.
 
 [02:46:04] Art Bell:  
-All right. Well, you heard Jeremy Meador's story. Yes, I did about it. Right. Yes, I did. Other than the fact that he was a little splintered in the way he told it, what did you think of the story?
+All right. Well, you heard Jeremy Meador's story.
+
+[02:46:07] Caller 14 (Bill):  
+Yes, I did.
+
+[02:46:08] Art Bell:  
+About it, right?
+
+[02:46:09] Caller 14 (Bill):  
+Yes, I did.
+
+[02:46:09] Art Bell:  
+Other than the fact that he was a little splintered in the way he told it, what did you think of the story?
 
 [02:46:15] Caller 14 (Bill):  
 It was a very interesting story. He was a little bit discombobulated, but other than that, if he had gotten a little more into it or knew more about the area, I don't know. I knew a lot of the areas he talked about, but then any. Anyhow, I think you know. I think it's a good possibility, but I'd never heard of it, and I've been
@@ -2147,7 +2165,19 @@ There you go. That's it. You really sure you wanted to hear that, huh?
 Well, I remember it very clearly, but I'd always wondered if hell was maybe more transdimensional than something was just in the middle of the earth.
 
 [02:55:20] Art Bell:  
-Listen, I don't know what it is. It's horrible, and horrible. It sounds like hell to me. I pull over to the side of the road. Well, I'm glad. I'm glad you've enjoyed it.
+Listen, I don't know what it is. It's horrible, and-
+
+[02:55:24] Caller 16:  
+It's horrible.
+
+[02:55:26] Art Bell:  
+It sounds like hell to me.
+
+[02:55:27] Caller 16:  
+I had to pull over to the side of the road.
+
+[02:55:31] Art Bell:  
+Yeah, well, I'm glad. I'm glad you've enjoyed it.
 
 [02:55:38] Caller 16:  
 Well, I don't know if I enjoyed it, but thank you so much, Mister Bell, and thank you so much for coming back.

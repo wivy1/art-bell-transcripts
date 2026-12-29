@@ -1032,10 +1032,10 @@ Hopi prophecies?
 Yes, where I saw this just the other day, it shows a plus sign and a zero sign. Now let's drop back 2,000 years. Okay, this time of Jesus, what he was teaching was not crucifix. He was teaching positive energy. That's what's going to unite this right now. It is. It's hard for me to talk because it's taken three years to bring this out.
 
 [02:44:27] Art Bell:  
-Well, we don't have three years. No, no,
+Well, we don't have three years.
 
 [02:44:28] Caller 4:  
-No. Listen, just listen, please.
+No, no, no. Listen, just listen, please.
 
 [02:44:30] Art Bell:  
 I'm listening, but you're going to have to get it out.

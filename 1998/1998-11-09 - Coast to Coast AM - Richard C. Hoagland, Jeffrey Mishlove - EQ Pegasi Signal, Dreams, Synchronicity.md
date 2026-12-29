@@ -615,10 +615,22 @@ Even a second or two, because you sit there saying-
 Well, a second or two, the echo would have to come back from the moon.
 
 [00:30:18] Art Bell:  
-Ah, that's right. And at 3.5 megahertz, there's no way that's reflected by the ionosphere, Richard. There's no way.
+Ah, that's right. And at 3.5-
+
+[00:30:20] Richard C. Hoagland:  
+How far away is-
+
+[00:30:21] Art Bell:  
+At 3.5 megahertz, there's no way that's reflected by the-
+
+[00:30:24] Richard C. Hoagland:  
+That's right.
+
+[00:30:24] Art Bell:  
+The ionosphere, Richard. There's no way.
 
 [00:30:26] Richard C. Hoagland:  
-Where are they coming from?
+So where are they coming from?
 
 [00:30:27] Art Bell:  
 I have no idea.
@@ -798,10 +810,10 @@ We'll find out.
 Yeah, we'll find out. This story is interesting no matter which way it goes now, and I'm going to stay on it till I find who began all this. And-
 
 [00:38:57] Richard C. Hoagland:  
-Well, congratulations on your Screwed Candle. I mean, your-
+Well, congratulations on your Screwed Candle. I mean, your, um, your, your award.
 
 [00:39:01] Art Bell:  
-No, that's good. Actually, that's my Screw Candle. I appreciate that, Richard. Thank you. And take care. And we'll do an update as they are warranted. But we're going to stay on this until we figure out what's going on, who did it. Then when we get them, we'll shove bamboo up their fingernails. And if that doesn't work, we'll try torture. We'll be right back.
+No, that's good. Actually, that's my Screwed Candle Award. I appreciate that, Richard. Thank you. And take care. And we'll do an update as they are warranted. But we're going to stay on this until we figure out what's going on, who did it. Then when we get them, we'll shove bamboo up their fingernails. And if that doesn't work, we'll try torture. We'll be right back.
 
 [00:39:57] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the USA, then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.

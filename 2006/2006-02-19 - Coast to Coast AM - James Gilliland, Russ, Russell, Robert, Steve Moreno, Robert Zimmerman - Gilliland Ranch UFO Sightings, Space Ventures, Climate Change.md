@@ -50,7 +50,7 @@ Well, we have two people that are work in the aerospace industry, and we won't s
 It would be fair to say in one of the nation's largest aerospace companies.
 
 [00:04:06] James Gilliland:  
-Yes, huh? And we've got another guy that was very involved in the aviation industry and knows about every plane you can imagine. Watches them, did maintenance on them, and you know, very involved in that industry. And he, you know, will come forward. We've got quite a few witnesses. I don't know if we'll get to all of them. And then we have Steve Moreno with PSI Applications. That's one of the lead investigators here. That has he actually filmed one of these giant motherships hovering right just west of the ranch, and that should be on the- I don't know if they put it up on Coast to Coast yet or not.
+Yes, uh-huh. And we've got another guy that was very involved in the aviation industry and knows about every plane you can imagine. Watches them, did maintenance on them, and you know, very involved in that industry. And he, you know, will come forward. We've got quite a few witnesses. I don't know if we'll get to all of them. And then we have Steve Moreno with PSI Applications. That's one of the lead investigators here. That has he actually filmed one of these giant motherships hovering right just west of the ranch, and that should be on the- I don't know if they put it up on Coast to Coast yet or not.
 
 [00:04:48] Art Bell:  
 All right. Well, you had a very disproportionately large number of UFO sightings. Now, do you attribute that to this NDE you had?
@@ -371,7 +371,13 @@ Okay, well, thank you much.
 Thank you, guys. Both of them aerospace workers. So, you know that's pretty heavy stuff from my point of view. Anyway, you said you had a guest, James?
 
 [00:21:52] James Gilliland:  
-Yes, there's some other guests I should be on the list, but oh, the guests, yeah. It's what's happening right now is you know people ask you know why don't they land on the White House lawn? You know, in '52, they did fly over the White House lawn quite a bit.
+Yes, there's some other guests I should be on the list, but oh, the guests, yeah. It's what's happening right now is you know people ask you know why don't they land on the White House lawn?
+
+[00:22:00] Art Bell:  
+That's right.
+
+[00:22:00] James Gilliland:  
+You know, in '52, they did fly over the White House lawn quite a bit.
 
 [00:22:03] Art Bell:  
 They did actually, yes.
@@ -698,7 +704,19 @@ Going to take another decade to really have a sense of this, and even then, it's
 Why do you think the U.S. Navy is presently laying out plans to navigate because it's all going to be water and no ice?
 
 [00:45:17] Robert Zimmerman:  
-I, my, I, you know, the Navy. If they're smart, they're taking no chances. They're going after every possibility. They want to be prepared because if it does go away, they have to be prepared to be able to navigate it to do the defensive work they need to do. If they're not prepared for that, they're not doing their job. I.
+I, my, I, you know, the Navy. If they're smart, they're taking no chances. They're going after every possibility. They want to be prepared because if it does go away, they have to be prepared to be able to navigate it to do the defensive work they need to do.
+
+[00:45:32] Art Bell:  
+Mm-hmm.
+
+[00:45:32] Robert Zimmerman:  
+If they're not prepared for that,
+
+[00:45:34] Art Bell:  
+Yes.
+
+[00:45:34] Robert Zimmerman:  
+They're not doing their job. I-
 
 [00:45:35] Art Bell:  
 There you are. Now, if we're going to have massive climate change, if that's in the cards as a possibility sooner than you think, then kind of like the Navy, shouldn't we be preparing as best we can with agriculture and other things that will change and affect our ability to eat and you know things like that?
@@ -857,13 +875,13 @@ Doctor-
 So that's the first thing about-
 
 [00:58:59] Art Bell:  
-Doctor Hansen is complaining for no reason other than what you just stated.
+Doctor Hansen is complaining for no reason other than what you just stated. In other words, there's not-
 
 [00:59:02] Robert Zimmerman:  
 No, but there's more to it than that.
 
 [00:59:04] Art Bell:  
-Oh, there is.
+Oh, there is. Okay.
 
 [00:59:05] Robert Zimmerman:  
 That's part of it.
@@ -1375,7 +1393,13 @@ Yeah, hi, Mr. Zimmerman. I just had one question. With all the activity going on
 I'm not sure. I'm not sure about the poles of the Mars melting. They actually melt naturally seasonally.
 
 [01:42:33] Art Bell:  
-Actually, they are melting. Yeah, you know, and on Mars, no question.
+Actually, they are melting.
+
+[01:42:35] Robert Zimmerman:  
+Yeah.
+
+[01:42:35] Art Bell:  
+You know, and on Mars, no question.
 
 [01:42:37] Robert Zimmerman:  
 The Earth, there is a factor here that isn't talked about. There has been a 10%. The caller just mentioned this, and people. This is a factor. We don't know what its consequences are, and we don't even know what the long-term final result of it will be. But in the last 150 years, there has been a 10% decline in the strength of the Earth's magnetic field, and some scientists say could this be the beginning of a magnetic flip, a polarity flip from north to south? We don't know what causes them. In the past, they've happened many times. We don't know how long they took in the past, though they have sense of several thousand, hundred thousand years. That's happening now. Does that have any effect on the climate? We actually don't know. Who knows? There's no way of knowing at this stage because the good global climate research that's been going on has only been going on since the dawn of the space race, you know that vast waste of money, and it's going to take several decades to have, I think, a stronger inkling of the future.
@@ -1726,7 +1750,7 @@ Caller -
 I'm sorry. That's where I stand.
 
 [02:07:23] Art Bell:  
-That's all right. Caller, anything else?
+Okay. That's all right. Caller, anything else?
 
 [02:07:25] Caller 8:  
 Yeah. Well, there's plenty of historical evidence for warming trends in the past. For example, if you go to Sweden, you'll find that there are some sites associated with the Vikings from the seventh, eighth, and ninth century, which are seaports, but they're a couple of miles from the sea.

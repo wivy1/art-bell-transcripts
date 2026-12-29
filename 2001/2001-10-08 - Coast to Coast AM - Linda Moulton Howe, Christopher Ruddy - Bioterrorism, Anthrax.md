@@ -1184,7 +1184,7 @@ That's right, and but that's not the general impression that the average Muslim 
 That's true.
 
 [02:08:10] Caller 8 (David):  
-America is.
+Of who America is.
 
 [02:08:11] Art Bell:  
 That's absolutely true.
@@ -1304,13 +1304,13 @@ Yeah. Thank you, Art.
 All right. Take care. I'm sure they're selling out everywhere. Will there be that kind of attack? There may be. You know, that's something I think we have to face up to, and I think we can face up to it, and I think that I would like our government to tell us the truth. That was a core of a lot of what we talked about with Chris Ruddy. I would like to be told the truth. I think Americans can handle it, and there might be some quick buying of gas masks, stocking up on antibiotics, and so forth and so on. But so what? That's not exactly an irrational reaction to what's happening, what's going on right now, is it? Preparation is not an irrational reaction at all. It's rational. And if I'm angry with our government for anything at all, it's for not telling us the truth, for coddling us. I just I don't like that. And I think that we're capable of understanding the truth and the threat that we face. We understand what war is. I understand what war is, and I'm sure you do too, and what the implications and possibilities are when you roll the war dice, right? So that's one thing that our government could do that I think would inspire some confidence. They could tell the people the truth about what they're facing, and if the people want to prepare for it, then allow them to prepare for it. There's nothing wrong with that. After all, it may really come to that. I'm Art Bell. Back into the night, back onto the phones. Here we go. On the first-time caller line, you are on the air. Hello.
 
 [02:14:15] Caller 11:  
-Art.
+Yes, Art?
 
 [02:14:15] Art Bell:  
-Yes,
+Yes.
 
-[02:14:15] Caller 11:  
-You were discussing with Chris Ruddy about this anthrax breakout in Florida and why would they would pick that multimedia building?
+[02:14:17] Caller 11:  
+Your discussion with Chris Ruddy about this anthrax breakout in Florida and why would they would pick that multimedia building?
 
 [02:14:24] Art Bell:  
 Yeah.
@@ -1817,10 +1817,16 @@ Yes.
 I saw that Nightline the other night, and what, you know, you might want to check up on this, but I thought what they said was, you, if you, if you're exposed to the anthrax, the antibiotics, they don't cure it, but they-
 
 [02:32:38] Art Bell:  
-Buy time.
+Buy time?
 
 [02:32:38] Caller 21:  
-They keep it in bay, and eventually, you need to get the vaccine.
+They keep it in bay, and-
+
+[02:32:40] Art Bell:  
+Yeah, they buy time.
+
+[02:32:40] Caller 21:  
+eventually, you need to get the vaccine.
 
 [02:32:41] Art Bell:  
 Yes. So in other words, it buys time for you.

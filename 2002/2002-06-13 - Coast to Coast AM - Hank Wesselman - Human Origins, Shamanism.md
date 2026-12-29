@@ -332,7 +332,17 @@ She talked about Planet X.
 [00:28:03] Art Bell:  
 Oh, that's correct. Yes.
 
-I'm gonna do. We're gonna do a show on that Friday, I think. At least partially.
+[00:28:04] Caller 3 (Paul):  
+Um.
+
+[00:28:05] Art Bell:  
+I'm gonna do- we're gonna do a show on that Friday, I think.
+
+[00:28:07] Caller 3 (Paul):  
+Yeah.
+
+[00:28:07] Art Bell:  
+At least partially.
 
 [00:28:09] Caller 3 (Paul):  
 Yes.

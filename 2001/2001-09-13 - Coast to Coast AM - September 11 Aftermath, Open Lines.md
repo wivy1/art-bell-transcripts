@@ -959,7 +959,19 @@ Hi, this is Mark from Brighton, Colorado, about 20 miles north of Denver, cattle
 Yes, sir.
 
 [01:05:53] Caller 19 (Mark):  
-Oh, this is great. It's been so very long trying to get in and talk to you, but this is a terrible part of a nation's history that we've gone through right now. It is. I am a truck driver, and you sat shotgun with me for many years. Thank you. Anyway, I was stunned by seeing that the very day that it happened, my mother called me, woke me up just when I was coming out of Indianapolis. I just came out of New York, by the way, and also Washington D.C. a couple days ago. She woke me up and she says, "Did you see what's happened on TV?" I don't know. I told her I just woke up, and so I turned my TV on here in the truck, and I was just in time to see the second building rammed by that jet airplane, and I'm sat there numb.
+Oh, this is great. It's been so very long trying to get in and talk to you, but this is a terrible part of a nation's history that we've gone through right now.
+
+[01:06:04] Art Bell:  
+It is.
+
+[01:06:05] Caller 19 (Mark):  
+I am a truck driver, and you sat shotgun with me for many years.
+
+[01:06:09] Art Bell:  
+Thank you.
+
+[01:06:11] Caller 19 (Mark):  
+Anyway, I was stunned by seeing that the very day that it happened, my mother called me, woke me up just when I was coming out of Indianapolis. I just came out of New York, by the way, and also Washington D.C. a couple days ago. She woke me up and she says, "Did you see what's happened on TV?" I don't know. I told her I just woke up, and so I turned my TV on here in the truck, and I was just in time to see the second building rammed by that jet airplane, and I'm sat there numb.
 
 [01:06:42] Art Bell:  
 You wouldn't imagine how many people just had their sets on in the background without sound, particularly going, and they saw it and they actually dismissed it because they thought it was a scene from a movie

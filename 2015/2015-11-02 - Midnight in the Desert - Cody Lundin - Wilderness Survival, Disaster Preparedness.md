@@ -1481,10 +1481,22 @@ Well, I'm telling you, then they know you're ready. They know you've probably go
 Cody can be very mobile when Cody needs to be mobile, and Cody is very good at being out in the landscape. So as much as I would hate to give up my homestead, Cody can be very mobile. The other thing I'm trying to do, instead of promote fear, is I'm trying to educate people that they too can be independent and self reliant, and that's part of the reason I have my company, and that's part of the reason what's what I stand for.
 
 [01:50:47] Art Bell:  
-Not fear, Cody, but I mean, what I'm saying, what I'm trying to say, and I guess I better say it directly: is somebody's going to come and take your stuff away.
+Not fear, Cody, but I mean, what I'm saying, what I'm trying to say, and I guess I better say it directly:
+
+[01:50:50] Cody Lundin:  
+I understand what you're saying.
+
+[01:50:51] Art Bell:  
+is somebody's going to come and take your stuff away.
 
 [01:50:54] Cody Lundin:  
-Understand what you're saying? You know, totally get it.
+I understand what you're saying, you know?
+
+[01:50:55] Art Bell:  
+So-
+
+[01:50:56] Cody Lundin:  
+I totally get it.
 
 [01:50:57] Art Bell:  
 All right, tell me, what do you do? Do you protect it with weapons if necessary?
@@ -1508,7 +1520,25 @@ No, that's a different profession.
 Yeah, yeah, yeah.
 
 [01:51:20] Cody Lundin:  
-We'll see what happens. But my whole thing is, is you know I know people that their game plan is to go raid the Mormon population. I know that type of personality, and it disgusts me because it's a parasite. I don't like parasites. So my deal is to try to educate as many people as possible. And yes, I'm slightly evading your question. I understand completely what you're talking about, Art, because I lived in the woods for two years in a brush shelter, man. So I know about tracking people out and living illegally in the woods, and I've done all that stuff, etc. But I don't want that out there per se. I'd rather hold out education and hope people take that. And if not, then they can go in the stew pot.
+We'll see what happens. But my whole thing is, is you know I know people that their game plan is to go raid the Mormon population. I know that type of personality, and it disgusts me because it's a parasite. I don't like parasites. So my deal is to try to educate as many people as possible. And yes, I'm slightly evading your question.
+
+[01:51:43] Art Bell:  
+Mm-hmm.
+
+[01:51:43] Cody Lundin:  
+I understand completely what you're talking about, Art,
+
+[01:51:46] Art Bell:  
+Okay.
+
+[01:51:46] Cody Lundin:  
+because I lived in the woods for two years in a brush shelter, man. So I know about tracking people out and living illegally in the woods,
+
+[01:51:53] Art Bell:  
+Yep.
+
+[01:51:53] Cody Lundin:  
+and I've done all that stuff, etc. But I don't want that out there per se. I'd rather hold out education and hope people take that. And if not, then they can go in the stew pot.
 
 [01:52:07] Art Bell:  
 The stew pot, okay. Well, I can't top that. I mean, if you're going to turn them into protein,
@@ -1682,7 +1712,7 @@ Hello, Art. 73s, Cody and Art.
 That's ham lingo.
 
 [02:01:12] Caller 1 (James):  
-London, Ohio.
+James, London, Ohio.
 
 [02:01:13] Art Bell:  
 Yes.

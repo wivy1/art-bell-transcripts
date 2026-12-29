@@ -921,7 +921,7 @@ I just feel strange feeling around the world is how it feels. It just it just I'
 Right.
 
 [01:50:08] Caller 9:  
-And it's strange to be an epileptic at this age. I've made a lot of mistakes in my life.
+And it's strange to be an epileptic at this age. Life is- I've made a lot of mistakes in my life.
 
 [01:50:22] Art Bell:  
 What is the prognosis for your epilepsy? You say you're 27 years old now.
@@ -1526,7 +1526,13 @@ This is Buck from northeast Ohio.
 Yes, sir.
 
 [02:20:03] Caller 20 (Buck):  
-And I just had four brief questions. Four. Yeah, just four brief ones. One on the carbon dioxide, the CO2. How many gallons of fuel does one passenger jet use on one trip?
+And I just had four brief questions.
+
+[02:20:07] Art Bell:  
+Four.
+
+[02:20:07] Caller 20 (Buck):  
+Yeah, just four brief ones. One on the carbon dioxide, the CO2. How many gallons of fuel does one passenger jet use on one trip?
 
 [02:20:26] Art Bell:  
 Well, I suppose it depends on where you're going, but it uses a great many gallons of fuel, sir. It uses what do I hear them measure? Thousands of pounds of fuel. So it uses a lot, sir. The answer.
@@ -1741,16 +1747,31 @@ And these two guys, the Friday night 10 p.m. Frank of Queens, John of Staten Isl
 And so now they've got their own show.
 
 [02:36:04] Caller 26:  
-Now they finally gave them their own shows. All right. And they love you, Art. And if you ever tune in on 10 p.m. Friday nights, and it's the shortwave dial 7.415. Okay,
+Now they finally gave them their own shows.
+
+[02:36:06] Art Bell:  
+Well, all right.
+
+[02:36:06] Caller 26:  
+And they love you, Art. And if you ever tune in on 10 p.m. Friday nights, and it's the shortwave dial 7.415.
 
 [02:36:14] Art Bell:  
-That'd be 7 o'clock here, right? You're quoting East Coast times.
+Okay, that'd be 7 o'clock here, right? You're quoting-
+
+[02:36:16] Caller 26:  
+Right.
+
+[02:36:17] Art Bell:  
+East Coast times.
 
 [02:36:18] Caller 26:  
 I'm talking Eastern time.
 
 [02:36:20] Art Bell:  
-I'll check it out. Check it out.
+I'll check it out.
+
+[02:36:20] Caller 26:  
+Check it out.
 
 [02:36:21] Art Bell:  
 I love shortwave.

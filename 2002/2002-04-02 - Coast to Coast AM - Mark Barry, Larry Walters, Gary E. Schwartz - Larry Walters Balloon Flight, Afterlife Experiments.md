@@ -290,8 +290,8 @@ All right, so okay, folks, here we go.
 [00:23:52] Larry Walters (recording):  
 Do you read me, anyone? Ron, the center inspection reads me over.
 
-[00:24:01] Larry Walters (recording):  
-Right there, I can hear you.
+[00:24:01] Carol Van Deusen (recording):  
+Right now I can hear you!
 
 [00:24:04] Larry Walters (recording):  
 Okay, evidently I lost my glasses.
@@ -300,7 +300,13 @@ Okay, evidently I lost my glasses.
 Ron, cut! They cut him down. You gotta come down if you can't see. Cut him down.
 
 [00:24:14] Larry Walters (recording):  
-I've got my other glasses. I can see perfectly. Don't worry. Okay, okay, okay. Everything's a-okay. Notify all the proper authorities, etc. Do you copy? Over.
+I've got my other glasses. I can see perfectly. Don't worry.
+
+[00:24:18] Carol Van Deusen (recording):  
+Is everything okay?
+
+[00:24:20] Larry Walters (recording):  
+Everything's a-okay. Notify all the proper authorities, etc. Do you copy? Over.
 
 [00:24:31] Carol Van Deusen (recording):  
 I copy. Are you sure you're okay? There's planes up there. We can hear them. Are you okay?
@@ -369,7 +375,19 @@ Altitude right now. What's your altitude?
 2,300 feet.
 
 [00:26:13] Carol Van Deusen (recording):  
-2,300? 2,300. We can see your - we can see your clusters. We can't see you, but we see your clusters. Okay, notify - is someone notifying LAX? They're notifying LAX. Larry, talk again.
+2,300?
+
+[00:26:15] Larry Walters (recording):  
+2,300.
+
+[00:26:16] Carol Van Deusen (recording):  
+We can see your - we can see your clusters. We can't see you, but we see your clusters.
+
+[00:26:22] Larry Walters (recording):  
+Okay, notify - is someone notifying LAX?
+
+[00:26:26] Carol Van Deusen (recording):  
+They're notifying LAX. Larry, talk again.
 
 [00:26:34] Larry Walters (recording):  
 Elevation 2,500. Everything's A-okay.
@@ -443,16 +461,12 @@ Altitude, 4,750 feet. All systems are normal here.
 [00:30:24] Carol Van Deusen (recording):  
 You're coming down San Pedro area now, but I can't promise you, but there's so many -
 
-[00:30:30] Larry Walters (recording):  
-What?
-
-[00:30:31] Carol Van Deusen (recording):  
-How many balloons are there? Forty-four?
+What? How many balloons are there, Larry? Forty-four?
 
 [00:30:35] Larry Walters (recording):  
 I believe forty-four, yeah.
 
-[00:30:37] Ground crew (recording):  
+[00:30:37] Carol Van Deusen (recording):  
 Thirty-two, I think, or forty-four. I don't remember. What's the difference? Okay, forty-two. Over. Keep talking.
 
 [00:30:42] Larry Walters (recording):  
@@ -641,7 +655,7 @@ Roger, that's affirmative. Stand by this frequency.
 [00:37:55] Larry Walters (recording):  
 I'll stay on the frequency. Over.
 
-[00:37:57] Larry Walters (recording):  
+[00:37:57] Mark Barry (recording):  
 Okay.
 
 [00:38:02] Art Bell (recording):  
@@ -2097,13 +2111,19 @@ Yes.
 I can't think of a single reading where any spontaneous conversation about either religion or God was communicated. Now that doesn't mean that if we asked deceased people about what is your experience of a God process, or have you seen any angels, or how have your perceptions of religion changed as a result of your experience, that we wouldn't get answers to those questions. It's just that, believe it or not, it has never, to my knowledge, come up spontaneously come up in these readings. Isn't that interesting?
 
 [02:09:28] Art Bell:  
-That is extremely interesting. Yes, extremely interesting. And the answer could be that you have not yet asked the question specifically, or made that part of the experiment. Or, well, gosh, I'll leave it to everybody's imagination. Look, I was watching Larry King. Oh, gee, I don't know. Seems months ago now. And on Larry King, I think it was Sylvia Browne, and I'm going to have Sylvia back myself pretty soon. And I hope I'm not wrong about that, but I think it was Sylvia Browne. And Larry King was going to conduct some experiments. Actually, he had the less than fully amazing Randi on with her, is my recollection, and they really kind of got into it. I thought she did comported herself very well in the face of what Randi was spewing out. But I never found out the results of those experiments, and I know that I guess Larry is not the only one doing this. Rosie O'Donnell is doing something along these lines, and you've got a lot to say about all of this.
+That is extremely interesting. Yes, extremely interesting. And the answer could be that you have not yet asked the question specifically, or made that part of the experiment. Or, well, gosh, I'll leave it to everybody's imagination. Look, I was watching Larry King. Oh, gee, I don't know. Seems months ago now. And on Larry King, I think it was Sylvia Browne, and I'm going to have Sylvia back myself pretty soon. And I hope I'm not wrong about that, but I think it was Sylvia Browne. And Larry King was going to conduct some experiments. Actually, he had the less than fully amazing Randi on with her, is my recollection, and they really kind of got into it. I thought she did comported herself very well in the face of what Randi was spewing out. But I never found out the results of those experiments, and I know that I guess Larry is not the only one doing this. Rosie O'Donnell is doing something along these lines, and you've got a lot to say about all of this. What?
 
-[02:10:45] Gary E. Schwartz:  
-What?
+[02:10:49] Gary E. Schwartz:  
+Hmm?
 
 [02:10:50] Art Bell:  
-I ended up. I said I know you've got a lot to say about all of this, and I wonder what it is.
+I ended up. I said I know you've got a lot to say about all of this,
+
+[02:10:54] Gary E. Schwartz:  
+Yes.
+
+[02:10:54] Art Bell:  
+and I wonder what it is.
 
 [02:10:56] Gary E. Schwartz:  
 Okay. Well, first of all, the experiment that Randi described on the Larry King Show, if I could be so blunt as to say this, is one of the poorest designed and most inadequate experiments that one could design to test the hypothesis, because although most of the most readers would remember this, and they are also not scientists, you know, most people watch the program. What James Randi was proposing was that a single sitter be read by Sylvia Browne, and then the single sitter would make a single rating, just an overall global rating, about how this information related to them. And then, in addition, this information would be given to other people to rate on some simple, single, global measure, and based on that one reading, and that one global measure, they would conclude whether she was a good medium or not. That's tantamount to asking Michael Jordan to shoot one basket and then making a decision about whether he's a superstar or not.
