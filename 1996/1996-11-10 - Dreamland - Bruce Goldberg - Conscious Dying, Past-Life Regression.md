@@ -1086,12 +1086,16 @@ Right. It'll be out next month.
 So we ought to talk about one that people could get.
 
 [00:57:48] Bruce Goldberg:  
-Okay, well there's also Past Lives, Future Lives, but
+Okay, well there's also Past Lives, Future Lives, but all right.
 
 [00:57:50] Art Bell:  
-All right.
+That's right, and The Search for Grace,
 
-That's right, and The Search for Grace available how?
+[00:57:52] Bruce Goldberg:  
+Right.
+
+[00:57:52] Art Bell:  
+Available how?
 
 [00:57:53] Bruce Goldberg:  
 Well, the Past Lives, Future Lives is a Ballantine book, which they can get in any bookstore, or they can call my 1-800-KARMA-4-U number, or 1-800-527-6248. The Search for Grace right now is only available through my office. Next year, Llewellyn, the new publisher of Soul Healing, will.

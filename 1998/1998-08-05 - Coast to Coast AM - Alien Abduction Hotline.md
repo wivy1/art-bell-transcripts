@@ -1765,7 +1765,7 @@ I didn't know what number to call, and obviously I got the wrong one.
 Yeah, you did. How'd you do that?
 
 [02:16:52] Caller 16 (Sarah):  
-I guess. I'm sorry.
+I guessed. I'm sorry.
 
 [02:16:56] Art Bell:  
 I see. Well, I really can't take your call on this line.
@@ -1774,7 +1774,7 @@ I see. Well, I really can't take your call on this line.
 All right. I don't know whatever number to call.
 
 [02:17:03] Art Bell:  
-Okay. Well, let's see. Did I just gave the numbers out? They just read the numbers on the air.
+Okay. Well, let's see. Did- I just gave the numbers out. They just read the numbers on the air.
 
 [02:17:09] Caller 16 (Sarah):  
 I must have been just listening.
@@ -2503,10 +2503,10 @@ For what? To what end?
 Excuse me.
 
 [02:58:33] Art Bell:  
-To what end? Why?
+To what end? Why, in other words?
 
-[02:58:34] Caller 22:  
-In other words, I still have not been able to decipher that.
+[02:58:36] Caller 22:  
+I still have not been able to decipher that.
 
 [02:58:39] Art Bell:  
 Why? Why would you do then something so obviously immoral?

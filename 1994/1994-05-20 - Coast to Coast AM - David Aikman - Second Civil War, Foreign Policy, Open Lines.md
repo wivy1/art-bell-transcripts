@@ -810,7 +810,13 @@ Oh, I see.
 Yes.
 
 [00:58:25] Art Bell:  
-Sure. When the Almond Tree Blossoms, and let me quickly ask, David. David, yeah. What does that title mean?
+Sure. When the Almond Tree Blossoms, and let me quickly ask, David. David?
+
+[00:58:32] David Aikman:  
+Yes.
+
+[00:58:32] Art Bell:  
+What, what does that title mean?
 
 [00:58:34] David Aikman:  
 Well, actually, the title is a quotation from the Book of Ecclesiastes in the Bible, which describes what happens when a person becomes old. And in the Middle East, when the almond tree blossoms, the blossoms are suddenly very white, and that's kind of an image of somebody becoming old. And maybe that's the image of a country suddenly becoming old in the circumstances of the Civil War.
@@ -1265,10 +1271,10 @@ Top of the morning, everybody. Those of you who just join us at this hour, you'r
 And back now to David Aikman, and it's a wide-ranging discussion. So, by the way, if you have questions about the world situation or the domestic situation or domestic politics or whatever it is you want to ask, it is an unusual opportunity to ask. David, are you there?
 
 [01:28:33] David Aikman:  
-I am.
+I am. Yep.
 
-[01:28:33] Art Bell:  
-Yep. All right. I just gave you a good plug.
+[01:28:34] Art Bell:  
+All right. I just gave you a good plug.
 
 [01:28:35] David Aikman:  
 Thank you. Enjoyed it.
@@ -2453,10 +2459,10 @@ In which case, if God Himself were to call in, you might forbid Him to quote His
 Well, I guess if I knew it was God, I'd bend the rule, Leonard.
 
 [02:36:19] Caller 34 (Leonard):  
-Well, that's the point I was getting to. I was going to ask you what you would do about it. To,
+Well, that's the point I was getting to. I was going to ask you what you would do about it to prevent that from happening.
 
 [02:36:22] Art Bell:  
-I mean, if God, you mean if God called me?
+Oh, you mean if God, you mean if God called me?
 
 [02:36:25] Caller 34 (Leonard):  
 Yes.
@@ -2539,7 +2545,13 @@ Oh, good.
 No, no, no, no.
 
 [02:39:13] Caller 35 (Devon):  
-That's what I took. You know, when you agreed with him, then that's what I took the gentleman to mean, and that's what I took you were agreeing with him to mean.
+That's what I took. You know, when you agreed with him, then that's what I took the gentleman to mean, and that's what I took-
+
+[02:39:17] Art Bell:  
+No, just-
+
+[02:39:18] Caller 35 (Devon):  
+You know, you were agreeing with him to mean.
 
 [02:39:19] Art Bell:  
 Yeah. No. Just the boob tube.

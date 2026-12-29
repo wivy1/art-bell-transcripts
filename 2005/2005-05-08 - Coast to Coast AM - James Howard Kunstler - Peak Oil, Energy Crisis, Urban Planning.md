@@ -837,7 +837,7 @@ In a way, this was necessary, right?
 Well, you know, it was necessary if we wanted that part of the world to remain stable.
 
 [01:16:47] Art Bell:  
-Well, we did.
+Well, we do.
 
 [01:16:49] James Howard Kunstler:  
 It was kind of spinning out of control, and you know, it was a desperate attempt also to keep the United States, life in the United States, stable, because you know we have this enormous kind of economic system cranked up that depends utterly on reliable oil production from that part of the world.
@@ -954,7 +954,13 @@ Well, that's a good question, and in fact, Robert Kaplan has a very interesting 
 Well, the signs of that are there now.
 
 [01:31:47] James Howard Kunstler:  
-Well, the signs of exhaustion are there. Yes. Yes. You know, you raised earlier the fact that the American public in polling seems to be wearying of the great adventure in Iraq.
+Well, the signs of exhaustion are there.
+
+[01:31:49] Art Bell:  
+Yes. Yes.
+
+[01:31:50] James Howard Kunstler:  
+You know, you raised earlier the fact that the American public in polling seems to be wearying of the great adventure in Iraq.
 
 [01:32:03] Art Bell:  
 No question.

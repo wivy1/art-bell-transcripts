@@ -921,10 +921,16 @@ And did you have a lunar lander in the CBS studio in New York?
 Yes.
 
 [01:10:44] James Collier:  
-I know. Actually, was that a best part of my story? That's
+I know.
+
+[01:10:44] Richard C. Hoagland:  
+Well, actually it was out at Bethpage.
+
+[01:10:45] James Collier:  
+That's part of my story. That's very true, you did.
 
 [01:10:46] Richard C. Hoagland:  
-Very true. It was out at Bethpage, Long Island, where Grumman was.
+It was out at Bethpage, Long Island, where Grumman was.
 
 [01:10:50] James Collier:  
 Exactly, you did. Everything was exactly what duplicate. And what you said is true. It was done here on Earth, and they did fake the video. One of the things that can prove.
@@ -1406,8 +1412,14 @@ We have a two major announcements tonight, and I guess Los Angeles has now joine
 [01:29:38] Art Bell:  
 That's right.
 
+[01:29:38] Richard C. Hoagland:  
+KABC.
+
+[01:29:39] Art Bell:  
+That's right.
+
 [01:29:40] Richard C. Hoagland:  
-That's right. A few weeks ago on your show, we did a rather remarkable historical thing, which was a simulcast on your show from Phoenix on the internet, et cetera, et cetera. We are holding a sequel in Pasadena on September 11th, which is a little less than a month away now. That night at around 6:30 California time, Pacific time, the second NASA spacecraft headed for Mars arrives. Mars Surveyor will be put into orbit. The deorbit burn will take place at about 6:30 California time.
+A few weeks ago on your show, we did a rather remarkable historical thing, which was a simulcast on your show from Phoenix on the internet, et cetera, et cetera. We are holding a sequel in Pasadena on September 11th, which is a little less than a month away now. That night at around 6:30 California time, Pacific time, the second NASA spacecraft headed for Mars arrives. Mars Surveyor will be put into orbit. The deorbit burn will take place at about 6:30 California time.
 
 [01:30:13] Art Bell:  
 Yes.
@@ -1605,7 +1617,13 @@ We put a super on the screen that says CBS News simulation.
 Oh, is that what you're saying? You did?
 
 [01:41:15] Richard C. Hoagland:  
-That's what I'm saying we did. All right. And I kept quibbling with my director because he kept putting it up there, and I said, "Leave the shot so we can see what the damn, you know."
+That's what I'm saying we did.
+
+[01:41:16] James Collier:  
+Okay. All right.
+
+[01:41:17] Richard C. Hoagland:  
+And I kept quibbling with my director because he kept putting it up there, and I said, "Leave the shot so we can see what the damn, you know."
 
 [01:41:24] James Collier:  
 Why did they go to that elaborate lengths to put that into a studio like that?

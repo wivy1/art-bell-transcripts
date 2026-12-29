@@ -1215,7 +1215,7 @@ Are you at all curious about the fact that Congressman Schiff, when he was alive
 But I haven't been following it in detail like that, so I can't. I can't comment it as an expert. Only as a today, as a kind of a distant observer. But I mean, if they produced a craft or pieces of a craft or alien bodies,
 
 [01:36:17] Art Bell:  
-You'd be very interesting.
+You'd be very interested.
 
 [01:36:18] Guillermo Gonzalez:  
 That would be convincing to me.
@@ -1479,7 +1479,13 @@ And not very well.
 Sometimes the evidence does just turn out to be erroneous, but at other times the evidence is reliable and it needs to be taken into account. And it sometimes causes a paradigm shift in science. Sometimes only a slight modification of the orthodoxy is necessary, but at rare times it does require a paradigm shift.
 
 [01:56:34] Art Bell:  
-Well, because careers come and go very quickly, when you know certain hypothesis explodes with a fact,
+Well, because careers come and go very quickly,
+
+[01:56:40] Guillermo Gonzalez:  
+Yes.
+
+[01:56:40] Art Bell:  
+When, you know, certain hypothesis explodes with a fact,
 
 [01:56:46] Guillermo Gonzalez:  
 That's right.

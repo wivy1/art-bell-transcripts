@@ -336,7 +336,13 @@ Dave, is there any pictograph evidence of this? In other words, if people in anc
 Yes,
 
 [00:41:15] Art Bell:  
-I can understand the mythology you're talking about, but I don't think there would be a lot of pictograph recordings of that.
+I can understand the mythology you're talking about, but I-
+
+[00:41:18] Dave Talbott:  
+Yes.
+
+[00:41:18] Art Bell:  
+Would think there would be a lot of pictograph recordings of that.
 
 [00:41:21] Dave Talbott:  
 Well, I think that that was a primary preoccupation, actually, of ancient star worshippers. The pictographs are everywhere, and, Art, I can tell you that I do not know of any recurring themes in the total body of pictographic evidence around the world. I do not know of a single theme that can be identified that answers to anything in our sky today. Not one, actually.
@@ -392,10 +398,16 @@ All right. If that was the order of things, is there any suggestion what mixed u
 Well, now I have to first hasten to add this reconstruction of a Saturn thesis and so on. It is Velikovsky at its inception. The work started under an inspiration provided by Velikovsky. Velikovsky never said that the ancient sun gods were the planet Saturn.
 
 [00:50:22] Art Bell:  
-So this is.
+So this is-
 
 [00:50:23] Dave Talbott:  
-That was my own research, but it is very well substantiated. And the idea of the central sun, in fact, has been noted by comparative mythologists on many occasions, but they've noted it without explanation. And when they've noted it, they have not also noted that that figure involves a name that was the name of the planet Saturn. 
+That was my own research,
+
+[00:50:24] Art Bell:  
+Dave Talbott.
+
+[00:50:24] Dave Talbott:  
+But it is very well substantiated. And the idea of the central sun, in fact, has been noted by comparative mythologists on many occasions, but they've noted it without explanation. And when they've noted it, they have not also noted that that figure involves a name that was the name of the planet Saturn. 
 
 So I did take the research significantly beyond Velikovsky's seminal work, and it began then a lifelong study of what I regard as the myth-making epoch, a discrete period before the birth of civilization, in which man experienced extremely catastrophic events. They were the most traumatic experiences ever for mankind, I believe. And at the same time, experienced celestial happenings and celestial events that were incredibly beautiful. 
 
@@ -1045,7 +1057,7 @@ Yes, sir. All right. Here's a fax in from Mike in Olympia. "Art and guest. I hav
 Well, actually, you're mentioning that right now is the first I've ever heard of that, and I would just have to group that with other predictions of doomsday events that they're just so completely outside my own area of expertise.
 
 [01:36:32] Art Bell:  
-Well, it is Velikovsky, and it's just-
+Well, it is Velikovsky, and it's just the future.
 
 [01:36:33] Dave Talbott:  
 It's a Velikovskyan idea, certainly. I mean, it has that that motif to it, and I'd be interested in seeing when people have something to suggest relative to an anticipated disaster and so on, I'd be interested in seeing the nature of the reasoning. I do think we have to apply normal rules of logic and demonstration, and not fall into the trap of just simply speculating on a subject randomly. And we do see a lot of that when it comes to this type of subject.
@@ -1227,10 +1239,10 @@ Hello.
 I'm calling from Arizona.
 
 [01:49:34] Art Bell:  
-I can barely hear you talking to your phone.
+I can barely hear you. Talk into your phone.
 
-[01:49:36] Caller 19:  
-Can you hear me now?
+[01:49:35] Caller 19:  
+Okay. Can you hear me now?
 
 [01:49:36] Art Bell:  
 Yeah, that's much better.

@@ -217,7 +217,13 @@ Thank you, Linda. And Art. Hello.
 Yes. Hi.
 
 [00:20:19] Linda Moulton Howe:  
-Well, you know, you've heard the Dover story now, John, and this comment from Bob Martin, the pilot, that he could see this triangle of stars seem to emerge right out of this constellation Auriga and move into Leo. Is there anything in Egyptian literature that suggests ancient knowledge about star formations that appear to move?
+Well, you know, you've heard the Dover story now,
+
+[00:20:22] John Anthony West:  
+Yes.
+
+[00:20:22] Linda Moulton Howe:  
+John, and this comment from Bob Martin, the pilot, that he could see this triangle of stars seem to emerge right out of this constellation Auriga and move into Leo. Is there anything in Egyptian literature that suggests ancient knowledge about star formations that appear to move?
 
 [00:20:43] John Anthony West:  
 Well, in a manner of speaking, yes. There's a generally not, but there's one ancient prophecy. It's about 2,000 years old. That's very dire. It seems to be promising the end of civilization and complete disruption on everything on Earth. Environmental disaster and so on, and there's one passage that says, "Then will the earth no longer stand unshaken, and the sea will bear no ships? Heaven will not support the stars in their orbits, nor will the stars pursue their constant course in heaven. All voices of the gods will of necessity be silenced and dumb. The fruits of the earth will rot, the soil will turn barren, etc., etc."
@@ -491,7 +497,7 @@ Sorry. Okay.
 Yeah, that's why.
 
 [00:35:14] John Anthony West:  
-Yeah, that's why. Yeah, anyway, yeah. Zahi, I mean, Zahi has now been made the director of antiquities, so he's now the big boss there. But he's kept his office on the Giza Plateau. He goes there every you know a couple of days every week. So he's the man in charge now, which from my point of view is actually good, believe it or not. I mean, a couple of years ago, you know, this was war, all-out war. It was like Israel and Palestine.
+Yeah, that's why. Yeah, anyway, yeah. Zahi, I mean, Zahi has now been made the director of antiquities, so he's now the big boss there. But he's kept his office on the Giza Plateau. He goes there every you know a couple of days every week. So he's the man in charge now, which from my point of view is actually good, believe it or not. I mean, a couple of years ago, you know, this was war, all-out war. It was like Israel and Palestine or something.
 
 [00:35:39] Art Bell:  
 I recall very well. Yes.
@@ -663,10 +669,10 @@ I've been hearing a lot about Nabta and other areas and things that are going on
 Yeah.
 
 [00:48:24] Art Bell:  
-Because there are other things going on in Egypt and the. Oh,
+Because there are other things going on in Egypt and the-
 
 [00:48:26] John Anthony West:  
-Nabta, yeah, but that's no secret. It's just hell to get to. It's way out by Abu Simbel and all the way out in the desert, so you know, it's not as though you can take a tourist bus out there.
+Oh, Nabta, yeah, but that's no secret. It's just hell to get to. It's way out by Abu Simbel and all the way out in the desert, so you know, it's not as though you can take a tourist bus out there.
 
 [00:48:38] Art Bell:  
 Ah, indeed.

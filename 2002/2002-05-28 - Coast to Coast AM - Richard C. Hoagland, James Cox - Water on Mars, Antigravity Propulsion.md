@@ -1397,10 +1397,10 @@ And you think airspeed 60 miles an hour and about 120 miles of range?
 Yes.
 
 [01:05:21] Art Bell:  
-Wow. That is flying.
+Wow. That is flying. That's just-
 
 [01:05:24] James Cox:  
-It's a extremely efficient system, highly efficient in utilization of energy, reducing pollution.
+It's extremely efficient system, highly efficient in utilization of energy, reducing pollution.
 
 [01:05:31] Art Bell:  
 And you don't think it would be too loud? You talk about noise level as low humming sound, muffled.
@@ -3284,7 +3284,13 @@ It is.
 And at 11 years old, you're awake. Okay.
 
 [02:26:13] Caller 7 (Chase):  
-Mhm. I wanted to ask Mr. Cox is what's the turning radius on his device?
+Mhm.
+
+[02:26:14] Art Bell:  
+Okay.
+
+[02:26:15] Caller 7 (Chase):  
+Well, I wanted to ask Mr. Cox is what's the turning radius on his device?
 
 [02:26:22] Art Bell:  
 What is the what radius?
@@ -3368,7 +3374,13 @@ No, I understand, but I mean, if this is investigated and if they proceed with t
 I think we would be competing with each other in a marketplace in which he would offer certain advantages that my system would not offer. Of course, he has to use superconductors and spin the thing, but my system has a clutching system in it. It has unbalanced weights. He it's conceivable that he could come up with a better system than mine.
 
 [02:31:12] Art Bell:  
-Are we liable to see you? Just I mean, you're 58 years old. How many years do you think you have left during which you would finally be willing to say test something like this yourself? I mean, get into it after you've done the appropriate tests and just go.
+Are we liable to see you? Just I mean, you're 58 years old.
+
+[02:31:19] James Cox:  
+Mhm.
+
+[02:31:19] Art Bell:  
+How many years do you think you have left during which you would finally be willing to say test something like this yourself? I mean, get into it after you've done the appropriate tests and just go.
 
 [02:31:33] James Cox:  
 Well, you know, I would love to go into space, and if that's what you're talking about, I,

@@ -47,10 +47,10 @@ About 15 past seven in the morning.
 Not yet. No.
 
 [00:05:09] Art Bell:  
-The sun is not up yet?
+The sun is not up yet? That's-
 
 [00:05:11] Michael Holm:  
-That's. Oh, we are going slowly, slowly. We are dripping into winter time, so early evening and late morning.
+Oh, we are going slowly, slowly. We are dripping into winter time, so early evening and late morning.
 
 [00:05:20] Art Bell:  
 I see. Well, do you go into some sort of? You come and you visit the American Southwest, and you try to learn as much as you can about the Native American. Then, what is the process you go through to actually create the music? To in your mind to create the music. How do you do that? Do you do some kind of concentration or what?
@@ -1871,10 +1871,10 @@ And you were justified, hon. But believe you me, I will say this before we go on
 Well, I don't know if I'll totally go totally in that direction. I'm very neutral.
 
 [02:38:36] Harlot the Witch:  
-I understand.
+I understand. I understand.
 
 [02:38:37] Caller 14 (Soror S.D.):  
-I understand. Just to myself, hey, if something gets me mad, then I have to take care of it. Then I got to do it.
+I just to myself, hey, if something gets me mad, then I have to take care of it. Then I got to do it.
 
 [02:38:41] Harlot the Witch:  
 You got all the natural ability there, hon. You got a you're on the right track. And you know, all I'm saying to you is that one day in your life, give it a shot. If you do, fine. If you don't, well, I'll see you. World.

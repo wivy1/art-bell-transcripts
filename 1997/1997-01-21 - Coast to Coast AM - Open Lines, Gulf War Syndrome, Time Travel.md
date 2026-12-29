@@ -4847,7 +4847,13 @@ No. This was about these two teenagers that got kidnapped, and it turned out the
 No. No, I didn't.
 
 [03:03:42] Caller 65 (Eric):  
-Oh. Well, it turned out the abductors were actually Air Force guys dressed up as aliens, and then they were abducted by another being that no one could figure out what it was. Huh. Here's a third thing. The Raiders coach. Do you have any idea who will be? Do you'd like to see?
+Oh. Well, it turned out the abductors were actually Air Force guys dressed up as aliens, and then they were abducted by another being that no one could figure out what it was.
+
+[03:03:50] Art Bell:  
+Huh.
+
+[03:03:51] Caller 65 (Eric):  
+Here's a third thing. The Raiders coach. Do you have any idea who will be? Do you'd like to see?
 
 [03:03:58] Art Bell:  
 Not at this moment. I'm thinking about that though.

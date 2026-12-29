@@ -809,7 +809,13 @@ Yeah. You know. By the way, I know you all are brave and all that stuff, but I w
 It really is not scary at the time.
 
 [01:19:57] Art Bell:  
-How could that? How could that not be scary?
+How could that-
+
+[01:19:57] Barbara McBeath:  
+It really is not.
+
+[01:19:58] Art Bell:  
+How could that not be scary?
 
 [01:20:00] Brendan Cook:  
 Well, I mean, we when we do this, we have such a mindset that these are people. I mean, you can't look at them as you know what Hollywood wants you to believe because that's just simply not the way they are. They're people that have lived and died, they've had a body, and they have the exact same personality they had in life. I mean, the majority of people you see in life are not mean. I mean, most of them are very nice.

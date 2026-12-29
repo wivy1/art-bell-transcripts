@@ -325,7 +325,13 @@ Very good.
 I've talked to you a couple other times in the past.
 
 [00:26:53] Art Bell:  
-Well, that means this is number three, then I guess, and so you're now you're hooked. Yeah.
+Well, that means this is number three, then I guess, and so you're now-
+
+[00:26:56] Caller 3:  
+Yep.
+
+[00:26:57] Art Bell:  
+You're hooked.
 
 [00:26:58] Caller 3:  
 Oh, I've been listening to you quite a bit. I can really Friday night is the only time I can
@@ -851,7 +857,13 @@ Wow.
 Where they put the critical equipment on board the deck of that ship, and they had other heavy equipment which is on two other ships adjacent, one starboard, one port. No one was on board the test vehicle, and they ran the equipment that was on board that ship on long cables because they didn't really know for sure what would happen.
 
 [01:00:48] Art Bell:  
-All right, Al. Again, I'm going to ask you to pause and I'll reset you right after this break. All right. Stand by. You're listening to Coast to Coast AM on the CBC Radio Network. I'm Art Bell. My guest is Al Bielek, and there's more coming up in just a moment.
+All right, Al. Again, I'm going to ask you to pause and I'll reset you right after this break, all right?
+
+[01:00:54] Al Bielek:  
+Fine. Okay.
+
+[01:00:54] Art Bell:  
+Stand by. You're listening to Coast to Coast AM on the CBC Radio Network. I'm Art Bell. My guest is Al Bielek, and there's more coming up in just a moment.
 
 [01:01:33] Ross Mitchell (recording):  
 You're listening to the CBC Radio Network. We own the night, and now for the best in live two-way talk radio. Here's your host, Art Bell.
@@ -2338,7 +2350,13 @@ All right, where are you calling from?
 I'm calling from Greeley, Colorado.
 
 [02:46:41] Art Bell:  
-Greeley, Colorado. Okay. Yes. Go ahead.
+Greeley, Colorado. Okay.
+
+[02:46:43] Caller 16:  
+Yes.
+
+[02:46:43] Art Bell:  
+Go ahead.
 
 [02:46:45] Caller 16:  
 Just wondering what Al thinks about Carlos Allende, better known as Carl Allen.
@@ -2610,7 +2628,7 @@ Well, I certainly do. I'm encouraged by having him him speak well of Tesla becau
 Many people believe that. All right, thank you very much for the call. That's Hawaii, and that certainly is true. Had he lived, and on the second wild card line, you're on the air with Al Bielek. Good morning.
 
 [02:58:51] Caller 21 (Gary):  
-Yeah, good morning, Art. Now it is Gary in Yucca Valley, California.
+Yeah, good morning, Art and Al. This is Gary in Yucca Valley, California.
 
 [02:58:53] Art Bell:  
 Yes. Yes. Go ahead.

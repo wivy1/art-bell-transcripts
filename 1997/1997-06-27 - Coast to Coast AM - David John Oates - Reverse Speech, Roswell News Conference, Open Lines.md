@@ -2050,7 +2050,13 @@ And you yourself were to read it, you know, word for word, would you get the exa
 No, you would not. And the reason is because the inflection, the amount of pressure somebody's under, the emotional nature of the response or you know to a question, yeah, is going to be different each time. And so you're not necessarily going to get exactly the same thing. If you managed to say it with the same inflection, the same emotion, then yes, you would.
 
 [02:21:54] Caller 1 (Charles):  
-So it's like subconsciously you're able to somehow arrange words. There you go. That's amazing.
+So it's like subconsciously you're able to somehow arrange words.
+
+[02:21:59] Art Bell:  
+There you go.
+
+[02:22:00] Caller 1 (Charles):  
+That's amazing.
 
 [02:22:00] Art Bell:  
 Yes, that is what it's all about, and you're doggone right. It's amazing.

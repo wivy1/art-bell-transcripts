@@ -275,10 +275,16 @@ Thomas. Thomas.
 That's your Air Force talking.
 
 [00:27:02] Art Bell:  
-Thomas, I have interviewed a number of people on the HAARP project. Dr. Begich, I've interviewed any number of times, and everybody who has debated Dr. Begich or come at him has, and the people, of course, who are responsible for HAARP deny that any goal of HAARP is weather modification.
+Thomas, I have interviewed a number of people on the HAARP project. Dr. Begich-
+
+[00:27:11] William Thomas:  
+Yeah.
+
+[00:27:11] Art Bell:  
+I've interviewed any number of times, and everybody who has debated Dr. Begich or come at him has, and the people, of course, who are responsible for HAARP deny that any goal of HAARP is weather modification.
 
 [00:27:31] William Thomas:  
-Oh well, that's really interesting, Art, because of the original patent application for Dr. Eastlund, they talked about the patent itself talked about modifying the weather thousands of miles away. That's why the patent was issued. One of the reasons, as well as disrupting communications.
+Oh well, that's really interesting, Art, because in the original patent application for Dr. Eastlund, they talked about the patent itself talked about modifying the weather thousands of miles away. That's why the patent was issued. One of the reasons, as well as disrupting communications.
 
 [00:27:53] Art Bell:  
 That now, what I originally let me tell you what I heard about.

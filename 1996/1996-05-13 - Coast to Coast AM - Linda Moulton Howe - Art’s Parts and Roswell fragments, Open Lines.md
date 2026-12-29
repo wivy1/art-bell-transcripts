@@ -476,7 +476,13 @@ Yo, Art,
 Yo sir.
 
 [00:46:37] Caller 11:  
-Yo, that was quick. Good. I didn't even go through a screening process.
+Yo, that was quick.
+
+[00:46:39] Art Bell:  
+Good.
+
+[00:46:39] Caller 11:  
+I didn't even go through a screening process.
 
 [00:46:42] Art Bell:  
 We don't screen calls, sir.

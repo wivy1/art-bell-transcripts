@@ -274,10 +274,16 @@ Yes, that's right.
 And isn't that where Bush wants to start dumping nuclear waste here?
 
 [00:35:16] Art Bell:  
-No, that's just further north than that.
+No, that's just further north than that, but-
 
 [00:35:18] Caller 3 (Alan):  
-Is a little further north. Good, good. I'm worried about that. I think that the government would probably know what those are because of.
+Is a little further north. Good, good.
+
+[00:35:20] Art Bell:  
+Yeah.
+
+[00:35:20] Caller 3 (Alan):  
+I'm worried about that. I think that the government would probably know what those are because of.
 
 [00:35:25] Art Bell:  
 Hey, you know, you might have just hit on something. I wonder. I wonder if the government wanted Mel's Hole in the first place because it was represented a possibility for dumping nuke waste.
@@ -3094,7 +3100,13 @@ Wait a minute. Didn't you tell me you've been in five air crashes?
 Yes, in Southeast Asia.
 
 [02:47:19] Art Bell:  
-Ah, right.
+Ah.
+
+[02:47:20] Caller 39 (Jim):  
+Right.
+
+[02:47:20] Art Bell:  
+Okay.
 
 [02:47:20] Caller 39 (Jim):  
 We were shot down.
@@ -3102,11 +3114,17 @@ We were shot down.
 [02:47:21] Art Bell:  
 All right, understand.
 
-[02:47:24] Caller 39 (Jim):  
-I fly a lot of World War II equipment around. I'm a ferry pilot, right? Right, and I'm type-rated, and so I fly this stuff. And some of the planes I fly in, I look at their history, find out where they've been at, and I have really some of the most horrible nightmares in my life.
+[02:47:22] Caller 39 (Jim):  
+All right. I fly a lot of World War II equipment around. I'm a ferry pilot.
+
+[02:47:28] Art Bell:  
+Right.
+
+[02:47:29] Caller 39 (Jim):  
+Right, and I'm type-rated, and so I fly this stuff. And some of the planes I fly in, I look at their history, find out where they've been at, and I have really some of the most horrible nightmares in my life. It's like-
 
 [02:47:44] Art Bell:  
-It's like maybe you're reliving some of the experiences of those who were in those planes. Planes, thank you very much, are a very haunted item, and I don't know whether all of you are following the news or not. It's pretty sensitive stuff, but as you know, there have been many, many, many, many, many hauntings from air crashes, and there are so many reports right now of hauntings involving the area around the crash of Flight 93. I just can't even begin to tell you. And of course, investigating that is a very sensitive thing to even contemplate. But it's all over the net, you know, in the circles that discuss this kind of thing. The haunting of the people who were on Flight 93. We will eventually be able to investigate and talk more about it, but we're still in that period in this country when that thing is so sensitive. West of the Rockies, you're on the air. Hello.
+Well, maybe you're reliving some of the experiences of those who were in those planes. Planes, thank you very much, are a very haunted item, and I don't know whether all of you are following the news or not. It's pretty sensitive stuff, but as you know, there have been many, many, many, many, many hauntings from air crashes, and there are so many reports right now of hauntings involving the area around the crash of Flight 93. I just can't even begin to tell you. And of course, investigating that is a very sensitive thing to even contemplate. But it's all over the net, you know, in the circles that discuss this kind of thing. The haunting of the people who were on Flight 93. We will eventually be able to investigate and talk more about it, but we're still in that period in this country when that thing is so sensitive. West of the Rockies, you're on the air. Hello.
 
 [02:48:45] Caller 40 (Derek):  
 Good evening, Art.

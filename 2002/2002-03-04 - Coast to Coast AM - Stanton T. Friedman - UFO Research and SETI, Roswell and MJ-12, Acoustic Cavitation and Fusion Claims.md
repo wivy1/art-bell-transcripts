@@ -62,7 +62,7 @@ Yeah,
 You really get them moving. So, the notion that you would get neutrons-that's the real surprise. The light is no surprise, but the neutrons are, and I'm very anxious to hear more about this. Now, everybody says, "Oh, so much easier." It, you know, yes, it is what goes on in the sun, but under very different conditions of temperature and pressure and all that sort of thing. And just as in some early cold fusion experiments, they actually blew up the device because there was a lot of energy involved. I did a lot of looking at ultrasonics, using sound waves appropriately to do all kinds of things, and it's amazing. Some of this stuff you can mix, get things, metals to mix better when you stir them up together, so to speak. When you extrude stuff from a die, you know you push a metal through a surface. If you apply ultrasonic energy to the die, it'll go a lot quicker.
 
 [00:13:45] Art Bell:  
-So is this automatically put in your- You have a little box.
+So is this automatically put in your- You have a little box you put the-
 
 [00:13:50] Stanton T. Friedman:  
 Gray basket.
@@ -1193,7 +1193,13 @@ Yeah, I thought so too. Why would you get it translated? I mean, the Fund arrang
 The report you cannot get.
 
 [01:23:45] Stanton T. Friedman:  
-Yeah, I mean, does that make any sense? No, no, it doesn't to me.
+Yeah, I mean, does that make any sense?
+
+[01:23:47] Art Bell:  
+No.
+
+[01:23:47] Stanton T. Friedman:  
+You know, it doesn't to me.
 
 [01:23:48] Art Bell:  
 No, it doesn't. No, all right. So that's on your website. Everybody can make it there. We've got a link up for that long address you gave, Stanton. A 42% increase in sightings where you are in Canada, what's going on there?
@@ -1658,7 +1664,13 @@ Yes, you certainly may.
 That's Stan Friedman UFO, if you want. Post Office Box 958, Houlton, H-O-U-L-T-O-N, Maine, which is M-E, 04730-0958.
 
 [02:04:07] Art Bell:  
-You better do that again. Okay. I've learned people are just reaching for pencils and that sort of thing.
+You better do that again.
+
+[02:04:08] Stanton T. Friedman:  
+Okay.
+
+[02:04:08] Art Bell:  
+I've learned people are just reaching for pencils and that sort of thing.
 
 [02:04:12] Stanton T. Friedman:  
 Yeah, it's Stan Friedman. Post Office Box 958, Houlton, H-O-U-L-T-O-N, Maine, M-E, 04730, dash- five eight. The last four digits: dash 0958.
@@ -1832,10 +1844,10 @@ And what principle do you believe is at work here? That-
 Well, the brain of a human works on electrical charges and circuitry and so forth. And there's a difference between a male and a female. And being situated at the four corners like that creates a zero point energy in the center.
 
 [02:12:34] Art Bell:  
-Okay. And
+Okay.
 
 [02:12:35] Caller 3:  
-The idea is that
+And the idea is that
 
 [02:12:36] Art Bell:  
 Yeah, I think I get the idea. You're saying it's a way to experiment with and demonstrate zero point. I kind of know what he's talking about. I've seen this done before.

@@ -2234,7 +2234,7 @@ For free.
 That's right.
 
 [02:35:35] Art Bell:  
-What do you think about artificial intelligence eventually attaining virtual human abilities? In other words, the recognition of self-that moment when we get a processor and storage.
+What do you think about artificial intelligence eventually attaining virtual human abilities? In other words, the recognition of self-that moment when we get a processor and storage sufficient-
 
 [02:35:50] John Milor:  
 Self awareness.
@@ -2243,7 +2243,13 @@ Self awareness.
 Self awareness. That's right.
 
 [02:35:53] John Milor:  
-Yes, I have a chapter devoted to artificial intelligence, and when you read in Revelation 13:11-18, you find this beast, this being, whatever it is, evil, demands of humanity to create another being that is a sentient life form. So you're talking about a living being that is alive, that is man-made. To me, that is artificial intelligence. And what does this being do as soon as it is in place? It establishes world dominating power, establishes a global economic system, something that I think the internet is geared right up for, and then there's a mark that it establishes like a global tracking system.
+Yes, I have a chapter devoted to artificial intelligence.
+
+[02:35:57] Art Bell:  
+Yes.
+
+[02:35:57] John Milor:  
+And when you read in Revelation 13:11-18, you find this beast, this being, whatever it is, evil, demands of humanity to create another being that is a sentient life form. So you're talking about a living being that is alive, that is man-made. To me, that is artificial intelligence. And what does this being do as soon as it is in place? It establishes world dominating power, establishes a global economic system, something that I think the internet is geared right up for, and then there's a mark that it establishes like a global tracking system.
 
 [02:36:48] Art Bell:  
 Yes.
@@ -2260,11 +2266,23 @@ Mm-hmm. Into this new consciousness, I believe that mark will be revolutionary c
 [02:36:59] Art Bell:  
 And you're using the same eventual mark to get your word out, huh?
 
-[02:37:06] John Milor:  
+[02:37:07] John Milor:  
 Oh yeah.
 
-[02:37:07] Art Bell:  
-Oh yeah. The internet. The internet. Isn't that interesting? All right, listen. You have been a fabulous guest, John. Thank you very much.
+[02:37:08] Art Bell:  
+Oh yeah.
+
+[02:37:09] John Milor:  
+Isn't that interesting?
+
+[02:37:09] Art Bell:  
+The internet.
+
+[02:37:10] John Milor:  
+The internet.
+
+[02:37:11] Art Bell:  
+Isn't that interesting? All right, listen. You have been a fabulous guest, John. Thank you very much.
 
 [02:37:15] John Milor:  
 Thank you very much for having me on.
@@ -2842,7 +2860,7 @@ Yeah, absolutely.
 [03:02:24] Art Bell:  
 Now there's some power.
 
-[03:02:25] Caller 13:  
+[03:02:28] Caller 13:  
 Yep. Yeah, I was hoping I could get through to John. I wanted to give him the answer to the riddle of Revelation.
 
 [03:02:35] Art Bell:  

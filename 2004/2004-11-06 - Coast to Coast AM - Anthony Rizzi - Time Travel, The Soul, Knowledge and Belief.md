@@ -1025,10 +1025,10 @@ Sorry, I had my phone on mute. I apologize.
 That's quite all right. I'll repeat it. I guess.
 
 [01:29:14] Anthony Rizzi:  
-No, no, I heard fine.
+No, no, I heard, I heard fine.
 
 [01:29:15] Art Bell:  
-You did hear it.
+Oh, you, you did hear it. Okay.
 
 [01:29:16] Anthony Rizzi:  
 Yeah. Yeah. So you don't mind, I hope, if I back up a little bit?

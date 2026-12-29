@@ -26,7 +26,7 @@ Morning, Dr. Kaku. Before you were talking about the possibility of multiverses.
 That's right.
 
 [00:00:45] Caller 1 (El):  
-And isn't it like dark matter? There's something like 90% of the universe is dark matter that can't account for.
+And isn't it like dark matter? There's something like 90% of the universe is dark matter they can't account for?
 
 [00:00:52] Michio Kaku:  
 That's correct.
@@ -41,13 +41,19 @@ I heard about that story.
 Right. Well, it turns out that at Princeton and MIT they are looking at this idea that perhaps this other parallel universe is only a few millimeters away from our universe. It would be invisible, but we would feel the gravity of this other universe, because gravity would then go across this millimeter, and that would account for dark matter. So dark matter may be a remnant of the gravity of another universe that's only a few millimeters off from ours. Now, if you read the book The Invisible Man by H. G. Wells, and you read him in the original, you realize that the invisible man was blown into the fourth dimension by an explosion, and he hovered. He just hovered a few inches off from our universe. So think of a sheet of paper, and think of just being a few inches off a sheet of paper. People living on the sheet of paper would not even see you, and that's how H. G. Wells explained invisibility. You see, so now we think that perhaps dark matter may be the influence, the gravitational tug, of a parallel universe, perhaps a few millimeters away from ours. Now, of course, this is just a theory. However, it is compatible with string theory. In fact, that's where this theory comes from. It comes from string theory, and the physicists at Princeton and MIT are very seriously looking at this possibility: that dark matter is nothing but the influence of an unseen parallel universe.
 
 [00:03:00] Caller 1 (El):  
-Wow, that's bringing up all sorts of questions. And like, if so, there are multiverses, and if we live in like a four dimension, well, let's say 10 dimensions, but we really only can perceive four of them. Someone that maybe can perceive like 10 dimensions and move about freely in 10 dimensions, they'd probably be able to jump from one universe to another. When-
+Wow, that's bringing up all sorts of questions. And like, if so, there are multiverses, and if we live in like a four dimension, well, let's say 10 dimensions, but we really only can perceive four of them. Someone that maybe can perceive like 10 dimensions and move about freely in 10 dimensions, they'd probably be able to jump from one universe to another. Wouldn't that be the case?
 
 [00:03:19] Michio Kaku:  
-That's the case, and again, to do this, to be able to leap across higher dimensions, you would have to be probably in a very advanced type two or type three civilization. But at the Planck energy, at the Planck energy, space and time becomes unstable, and baby universes open up, and these baby universes would be gateways connecting us to perhaps another universe. And again, this is far beyond anything that we can assemble in our laboratory, but is consistent with the laws of string theory. Okay, in fact, that's where many of these ideas come from. They come from string theory. This sounds bizarre. It sounds crazy. You know, talk to your high school physics teacher, and he'll laugh at you. But talk to a research physicist, and he won't laugh at you at all. And take you very seriously.
+That's right. And again, to do this, to be able to leap across higher dimensions, you would have to be probably in a very advanced type two or type three civilization. But at the Planck energy, at the Planck energy, space and time becomes unstable, and baby universes open up, and these baby universes would be gateways connecting us to perhaps another universe. And again, this is far beyond anything that we can assemble in our laboratory, but is consistent with the laws of string theory. Okay, in fact, that's where many of these ideas come from. They come from string theory. This sounds bizarre. It sounds crazy. You know, talk to your high school physics teacher, and he'll laugh at you. But talk to a research physicist, and he won't laugh at you at all. And take you very seriously.
 
 [00:04:02] Caller 1 (El):  
-Good grief! The concert or the possibilities are unlimited. Unlimited. Well, that's- Sir, I'm going to hang up and then just listen to your answer.
+Good grief! The conce- or the possibilities are unlimited.
+
+[00:04:07] Michio Kaku:  
+Unlimited, right.
+
+[00:04:08] Caller 1 (El):  
+Well, with that, sir, I'm going to hang up and then just listen to your answer. Thanks very much.
 
 [00:04:10] Art Bell:  
 All right, we appreciate the call all the way from South Korea. Thank you. Professor, here's a interesting question. There are a lot of really interesting, pretty far out experiments going on in some labs around the world. And what are the chances that, and I'm sure you've thought a lot about this, that somebody in some lab somewhere is going to, I don't know, create a black hole or do something in some way, maybe with a newly discovered power or a way to tap into energies that you talk a lot about? In other words, suddenly, I guess I'm just saying, push the wrong button.
@@ -161,7 +167,13 @@ Well, we have devices that have so far failed. They have flunked. Off the island
 But I'll bet you we haven't given up.
 
 [00:11:28] Michio Kaku:  
-I try, but however, you know, in a real war, the enemy may launch thousands of balloons.
+That's right, but however, you know, in a real war,
+
+[00:11:32] Art Bell:  
+Yes.
+
+[00:11:32] Michio Kaku:  
+The enemy may launch thousands of balloons.
 
 [00:11:34] Art Bell:  
 Yes.
@@ -197,7 +209,13 @@ Our missiles are pre-launched. We know when they're launched. We're told when we
 Yeah, but baby steps though. I mean, first you hit the one that's coming on a known trajectory, then you get a little fancier and a little fancier. And what I'm saying is we haven't given up.
 
 [00:13:27] Michio Kaku:  
-Yeah, but no, it's only money. So far we've spent almost $100 billion on this, and we haven't fielded one weapon. There's a problem: the laws of physics. Oops! It's very difficult to legislate the laws of physics. You throw money, and you cannot rewrite the laws of physics.
+Yeah, but no, it's only money. So far we've spent almost $100 billion on this,
+
+[00:13:33] Art Bell:  
+Yes.
+
+[00:13:33] Michio Kaku:  
+And we haven't fielded one weapon. There's a problem: the laws of physics. Oops! It's very difficult to legislate the laws of physics. You throw money, and you cannot rewrite the laws of physics.
 
 [00:13:43] Art Bell:  
 So you're telling us we're not going to be successful. You're saying it can't be done.

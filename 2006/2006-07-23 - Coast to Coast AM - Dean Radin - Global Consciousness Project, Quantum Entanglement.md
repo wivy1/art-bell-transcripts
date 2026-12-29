@@ -154,7 +154,13 @@ It's good to hear your voice from over in the Philippines there. I just saw Al G
 Oh, really?
 
 [00:31:00] Caller 3:  
-Yeah. They brought it up because people called up in Lake County in California and asked them to play it. You know, we figured they wouldn't have it up here at all, but boy, it's really compelling. You know, I learned some things from it that I didn't realize China has. You know, higher fuel mileage standards than we have in the United States right now. Right. And I'm looking at the thermometer, and it's pretty scary. I mean, it feels like it's you know, it's something that we can change. I think Steven Greer said We become accustomed to the things that we can change, and focus on things that you know are out of our realm, pretty much. But I think, and I think we should, you know, pay attention to the, you know, trying to change our habits. It's a real inspiring movie. It's got a lot of good solutions, and I would, you know, highly recommend it to anybody. But also, you know, if you wanted to do a prayer ahead of time before it's too late, maybe maybe a group prayer for peace in the Middle East is really appropriate right now.
+Yeah. They brought it up because people called up in Lake County in California and asked them to play it. You know, we figured they wouldn't have it up here at all, but boy, it's really compelling. You know, I learned some things from it that I didn't realize China has. You know, higher fuel mileage standards than we have in the United States right now.
+
+[00:31:23] Art Bell:  
+Right.
+
+[00:31:24] Caller 3:  
+And I'm looking at the thermometer, and it's pretty scary. I mean, it feels like it's you know, it's something that we can change. I think Steven Greer said We become accustomed to the things that we can change, and focus on things that you know are out of our realm, pretty much. But I think, and I think we should, you know, pay attention to the, you know, trying to change our habits. It's a real inspiring movie. It's got a lot of good solutions, and I would, you know, highly recommend it to anybody. But also, you know, if you wanted to do a prayer ahead of time before it's too late, maybe maybe a group prayer for peace in the Middle East is really appropriate right now.
 
 [00:32:01] Art Bell:  
 Steven Greer is Steven Greer, sir, is more of an optimist than I am. I would like to believe that it could be rectified and changed. And I suppose there are small things at the margins that we can do that might help out. But I'll tell you, if I'm going to be dead flat honest with you, I, given a choice to pick, we can stop all this, or it's too late. I'm afraid I'm in the too late category.
@@ -472,7 +478,13 @@ All right.
 How much more funding? And are you getting enough funding for this? I mean, this seems so incredibly important to me that the government and others ought to be all over it with funding. You can always use more funding. So, where are you with that? Are you beginning to get the attention of the mainstream scientific community now?
 
 [01:04:46] Dean Radin:  
-Well, you asked what's next for this project, and one of the things was to bring it to the attention of the scientific community more directly. So we have published papers in scientific journals, but I noticed on your on the Coast to Coast web page that the feature article is on a about a conference on retrocausation. So we were actually at that. I was there. Roger Nelson was there. Richard Shoup was there. We're all analysts on this project. We went to this meeting, which was at the University of San Diego, and it was part of the American Association for the Advancement of Science, part of the regional conference. It was primarily for physicists talking about the issue of retrocausation, and Roger Nelson presented the results of this two-hour precursor event because it looks like a retrocausation event. Right. And this is one of the ways we're reaching out to primarily the physics community to present an anomaly that physicists ought to first of all be interested in, second of all, or probably can help us understand what's going on.
+Well, you asked what's next for this project, and one of the things was to bring it to the attention of the scientific community more directly. So we have published papers in scientific journals, but I noticed on your on the Coast to Coast web page that the feature article is on a about a conference on retrocausation. So we were actually at that. I was there. Roger Nelson was there. Richard Shoup was there. We're all analysts on this project. We went to this meeting, which was at the University of San Diego, and it was part of the American Association for the Advancement of Science, part of the regional conference. It was primarily for physicists talking about the issue of retrocausation, and Roger Nelson presented the results of this two-hour precursor event because it looks like a retrocausation event.
+
+[01:05:42] Art Bell:  
+Right.
+
+[01:05:43] Dean Radin:  
+And this is one of the ways we're reaching out to primarily the physics community to present an anomaly that physicists ought to first of all be interested in, second of all, or probably can help us understand what's going on.
 
 [01:06:02] Art Bell:  
 Okay. Does I'm sorry. Does this have anything to do? It does, doesn't it, with entanglement, with entangled minds, and with the whole, you know, that you remember the IBM experiment with showing. What was it? Explain that IBM experiment where they actually.

@@ -464,7 +464,7 @@ All right, and now so that's one phase. Secondly, we're also going to discuss, A
 I do?
 
 [00:26:34] Bruce Goldberg:  
-Your Atlantean past life is a biggie. We've discussed this briefly before, so I do have your permission for this. I'm not breaching any confidentiality here.
+Your Atlantean past life is a biggie. We've discussed this briefly before, so I do have Art's permission for this. I'm not breaching any confidentiality here.
 
 [00:26:42] Art Bell:  
 We briefly touched on it, but you did not give me the details.
@@ -1403,10 +1403,10 @@ Oh, whatever you want. Or Drako can get his Atlantean ale.
 All right.
 
 [01:23:51] Bruce Goldberg:  
-Then there's also some of the problems are mind pirates, where people go around trying to steal thoughts, and not just brainwashing, but actually steal your thoughts.
+All right. Then there's also some of the problems are mind pirates, where people go around trying to steal thoughts, and not just brainwashing, but actually steal your thoughts. Okay? Like the-
 
-[01:24:02] Art Bell:  
-Okay, like the mind pirates.
+[01:24:03] Art Bell:  
+Mind pirates?
 
 [01:24:04] Bruce Goldberg:  
 Yeah, they're called mind pirates, and they're not cool. They tend to, you know, do the things. Holographic devices, sort of like the holodeck on Star Trek, is developed, of course, by long before 1,000 years from now. Phaser guns, like the Star Trek and the Star Wars, are going to be developed in about 100 and well over 100 years, if not less than that. Then there's also something called the Psi League, P-S-I, Psi League, which is a scientific organization that is responsible for telepathy, and so that everyone can literally telepathically communicate. Which means people won't lie because you can read their mind. So therefore, you can't do the Hollywood schmooze, if you will, and get away with it because people can read your mind, which means you can't lie and get away with it. Test-tube babies, so people will actually literally be able order a baby based on genetic mentality, almost like you're ordering a six-course meal in France. You know, I mean, you can do very, very exotic things because the cities will be built under glass on places like the moon, etc. So people can obviously breathe the atmosphere, artificial atmosphere terraforming, if you will, is what some people do. Glass. We're going to have things like two large crystal rings will be placed around the bodies prior to death, which cleanses the aura and allows for a more smooth transition into the astral plane, which allows for a quicker end to the karmic cycle. I describe something like this without using the rings in my book Peaceful Transition about how you can actually shorten your karmic cycle, but they use technology on the Earth plane anyway to do this by these large crystal rings. Remember, crystal refers always Atlantis. Atlantis was big on crystals as a source of energy. Basically, would you like to know what's going to happen next 25 years?

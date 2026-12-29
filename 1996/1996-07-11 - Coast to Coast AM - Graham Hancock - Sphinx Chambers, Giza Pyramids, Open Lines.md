@@ -38,10 +38,10 @@ That's right.
 You see the curvature of the earth beneath you and how small and how precious it all is, and how we are affected incredibly by the rhythms of life on this planet.
 
 [00:05:05] Art Bell:  
-How are your rhythms? Are you well?
+How are your rhythms? Are you-
 
 [00:05:07] Graham Hancock:  
-I'm not quite sure when I am or where I am, but I feel pretty good.
+Well, I'm not quite, not quite sure when I, when I am or where I am, but I feel pretty good.
 
 [00:05:13] Art Bell:  
 Well, you're your U.S. book tour was a smashing success, wasn't it?

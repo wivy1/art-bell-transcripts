@@ -848,7 +848,13 @@ Transcranial magnetic stimulation.
 Yes, but to treat depression.
 
 [01:43:03] Caller 4 (Wendy):  
-Correct. George and Wassermann, '96, '98. I have the references. I'm actually studying this. I've got all the references here. This was actually a brief that was published, a preliminary report. Certainly, this is very. It was blinded. Well, they used sham stimulations on patients that didn't get the treatment. They used a blinded evaluator who didn't know who got the treatments that were real. Right. So it was a well done in terms of the study, and it was done at U Dub, of course, where I'm going to school. They actually published the Department of Psychiatry and Behavioral Sciences, U Dub School of Medicine. Anyway, they basically talk about how it alters the brain, and I think that it's just interesting because in the brain, the biology of the brain, there's a lot of changes that take place based on voltage regulation and channels that open in and out in the brain.
+Correct. George and Wassermann, '96, '98. I have the references. I'm actually studying this. I've got all the references here. This was actually a brief that was published, a preliminary report. Certainly, this is very. It was blinded. Well, they used sham stimulations on patients that didn't get the treatment. They used a blinded evaluator who didn't know who got the treatments that were real.
+
+[01:43:26] Art Bell:  
+Right.
+
+[01:43:27] Caller 4 (Wendy):  
+So it was a well done in terms of the study, and it was done at U Dub, of course, where I'm going to school. They actually published the Department of Psychiatry and Behavioral Sciences, U Dub School of Medicine. Anyway, they basically talk about how it alters the brain, and I think that it's just interesting because in the brain, the biology of the brain, there's a lot of changes that take place based on voltage regulation and channels that open in and out in the brain.
 
 [01:43:58] Art Bell:  
 You betcha, you betcha.
