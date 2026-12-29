@@ -78,13 +78,19 @@ The 10th, I believe,
 Of July. Yeah,
 
 [00:10:58] Stanton Friedman (recording):  
-And I would have thought that that memo would have been pursued. Yeah, the Hoover
+And I would have thought that that memo would have been pursued.
 
 [00:11:03] Linda Moulton Howe (recording):  
-FBI.
+Yeah, the Hoover's, the FBI.
 
 [00:11:05] Stanton Friedman (recording):  
-I mean, the FBI. First of all, we're dealing with the head of the FBI. Right. For a lot of years. Second, we're dealing with an organization which has within its ranks people who are experts at handwriting analysis,
+I mean, the FBI. First of all, we're dealing with the head of the FBI.
+
+[00:11:09] Linda Moulton Howe (recording):  
+Right.
+
+[00:11:10] Stanton Friedman (recording):  
+For a lot of years. Second, we're dealing with an organization which has within its ranks people who are experts at handwriting analysis,
 
 [00:11:17] Linda Moulton Howe (recording):  
 And the very fact that that memo would not have been followed up in this GAO request does automatically raise a red flag about other sensitive compartmentalized information being off limits.
@@ -454,7 +460,7 @@ And that there is a an attempt to fix it.
 Maybe so. And if that's the case, I hope it works. But you know, it's been said that once Pandora's box is open, it's very hard-
 
 [00:53:04] Art Bell:  
-Who somehow another profit from the continuing mystery? What about that, Richard?
+Who somehow or another profit from the continuing mystery? What about that, Richard?
 
 [00:53:11] Richard Sauder:  
 Oh, I can now divulge the absolute truth of this. In my previous previous lifetime, when I was negative seven years old, I went to Roswell and ate the records.
@@ -552,13 +558,13 @@ All right, thank you.
 [00:58:37] Richard Sauder:  
 Yeah, sure. The hollow earth theory has been around for many years. It's had many different proponents and a number of different formulations. Essentially, it holds that the earth is hollow, that there is an outer shell of maybe several hundred miles or maybe a couple thousand miles of thickness, and that inside there is another habitable realm, much as we know on the surface, which with some kind of internal sun. On the face of it, it seems like a nice bit of science fiction.
 
-I don't presume to know the truth of this matter, not having ever been inside the earth and not knowing anyone who has, nevertheless-
+I don't presume to know the truth of this matter, not having ever been inside the earth and not knowing anyone who has.
 
 [00:59:19] Art Bell:  
-Wow! I like
+Nevertheless, wow! I like-
 
-[00:59:20] Richard Sauder:  
-It out of hand. But I have no way that I can prove or disprove such a notion.
+[00:59:19] Richard Sauder:  
+I don't dismiss it out of hand, but there's no way that I can prove or disprove such a notion.
 
 [00:59:24] Art Bell:  
 I like the part about the underground sun. I'd not heard that one before.
@@ -589,10 +595,16 @@ Anybody has, that you're aware of, dug?
 Well, the mining industry, for example, in South Africa, their gold mines is much just 3 miles underground.
 
 [01:00:52] Art Bell:  
-3 miles. Yeah. That's still not very far, is it?
+3 miles.
+
+[01:00:54] Richard Sauder:  
+Yeah.
+
+[01:00:55] Art Bell:  
+That's still not very far, is it?
 
 [01:00:57] Richard Sauder:  
-Well, it's pretty far if you count there.
+Well, it's pretty far if you're down there.
 
 [01:01:00] Art Bell:  
 Well, it is, but I mean, in terms of the-
@@ -911,8 +923,12 @@ It's to order a copy of Underground Bases and Tunnels. 1-800-497-6646. That's 1-
 How much? Wait a minute, Doctor. How much?
 
 [01:20:04] Richard Sauder:  
-Well, it sells for $13.95 plus the shipping and handling charge. All right.
+Well, it sells for $13.95 plus the shipping and handling charge.
 
+[01:20:08] Art Bell:  
+All right.
+
+[01:20:09] Richard Sauder:  
 The- I might also add that since the last time I was on your show, I've relocated from the Albuquerque area to northern Arizona, and now for those who would like to write to me with information, I'd be glad to hear from you. You may do that by writing to Richard Sauder, S-A-U-D-E-R, 1109 South Plaza Way, Suite 173, Flagstaff, Arizona, 86001. That's Richard Sauder, 1109 South Plaza Way, Suite 173, Flagstaff, Arizona, 86001. And if you don't mind, Art, we get that address on once more before we close the hour, and that way people can contact me.
 
 [01:20:58] Art Bell:  
@@ -1304,7 +1320,7 @@ Yeah, evidently they're around the planet here and there. There are nodal points
 Richard, we're running out of time. So, if you were to give everybody out there a warning based on all you know and all you think you know about what's coming, what would you say to people?
 
 [01:58:18] Richard Sauder:  
-I think this is the time for prayer.
+I think this is the time for prayer, first of all.
 
 [01:58:23] Art Bell:  
 Oh, oh boy!

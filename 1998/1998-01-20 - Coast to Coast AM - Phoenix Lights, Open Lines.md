@@ -133,7 +133,13 @@ And again, well, can you make it? Can you make a judgment or even a guess about 
 All I could say is they were on the other side of South Mountain, and from where I was at, South Mountain was probably 8 to 10 miles away.
 
 [00:10:25] Art Bell:  
-Okay, 8 to 10 miles plus then. Yes, and how large to the eye would these lights be? I mean, if you were to hold your thumb out as far as you could hold it, as large as your thumb, as large as a dime, a quarter-is there any reference you can give us?
+Okay, 8 to 10 miles plus then.
+
+[00:10:28] Caller 1 (David Johnson):  
+Yes.
+
+[00:10:29] Art Bell:  
+And how large to the eye would these lights be? I mean, if you were to hold your thumb out as far as you could hold it, as large as your thumb, as large as a dime, a quarter-is there any reference you can give us?
 
 [00:10:46] Caller 1 (David Johnson):  
 No, probably the only reference is the landing lights on the 737 that we were that was turning into the other runway. Were probably four or five times smaller, but of course-
@@ -359,16 +365,22 @@ Turn your radio off, please.
 Okay, hold on. Let me get under the covers.
 
 [00:24:12] Art Bell:  
-Right, let's first get under the covers. Sorry. Can you still hear it? Under the covers, turn your radio off.
+Right, that's the first thing. Get under the covers?
+
+[00:24:15] Caller 4:  
+Sorry. Can you still hear it?
+
+[00:24:17] Art Bell:  
+Get under the covers, turn your radio off.
 
 [00:24:19] Caller 4:  
 In the bathroom.
 
 [00:24:20] Art Bell:  
-Okay. Hold on while you do that.
+Okay. Hold on while you do that. Sorry, had to get the guy out of bed, I guess.
 
-[00:24:22] Caller 4:  
-Sorry, had to get the guy out of bed. I guess. I'm just talking to you about the lights.
+[00:24:27] Caller 4:  
+I'm just talking to you about the lights.
 
 [00:24:30] Art Bell:  
 Yes, the pilot.

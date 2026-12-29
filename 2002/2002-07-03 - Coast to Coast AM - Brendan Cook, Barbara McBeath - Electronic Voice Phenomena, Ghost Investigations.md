@@ -92,10 +92,16 @@ Wait a minute! I just thought I heard you say that religion was logical and rati
 No, no, no.
 
 [00:24:47] Art Bell:  
-It sounded that way. No,
+It sounded that way.
 
 [00:24:48] Caller 2 (Bill):  
-I'm saying I'm going to talk about it from a logical, rational, secular point of view. Because there seem to be negative things happening now, which might mimic or parallel some things that people seem to say are in the Bible, written thousands of years ago: pestilence, war, famine, et cetera, et cetera. A does not mean therefore that the things that will happen next, supposedly ultimately, where Jesus coming down in the cloud, people being raptured up, things disappearing, and then nuclear war with people going to heaven and Armageddon. All this religious stuff. Because the first part happens. What's happening now does not logically follow what that what people believe next will happen will happen. What I'm trying to say is what I utterly fear is religious people, particularly religious people in government. We have the most religious president of the United States right now in modern times, very conservative and very religious, more religious than Ronald Reagan, who I fear literally believes in all this stuff: the rapture, Armageddon, et cetera, et cetera. And what terrifies me as a, I'll say, non-believer. Okay, I use that word.
+No, I'm saying I'm going to talk about it from a logical, rational, secular point of view.
+
+[00:24:52] Art Bell:  
+I see.
+
+[00:24:52] Caller 2 (Bill):  
+Because there seem to be negative things happening now, which might mimic or parallel some things that people seem to say are in the Bible, written thousands of years ago: pestilence, war, famine, et cetera, et cetera. A does not mean therefore that the things that will happen next, supposedly ultimately, where Jesus coming down in the cloud, people being raptured up, things disappearing, and then nuclear war with people going to heaven and Armageddon. All this religious stuff. Because the first part happens. What's happening now does not logically follow what that what people believe next will happen will happen. What I'm trying to say is what I utterly fear is religious people, particularly religious people in government. We have the most religious president of the United States right now in modern times, very conservative and very religious, more religious than Ronald Reagan, who I fear literally believes in all this stuff: the rapture, Armageddon, et cetera, et cetera. And what terrifies me as a, I'll say, non-believer. Okay, I use that word.
 
 [00:25:48] Art Bell:  
 Well, you're an atheist. You're kind of like an atheist Spock.
@@ -248,10 +254,22 @@ Hi.
 I'm Aliza, and I'm calling you from KFI 6.40 in Norwalk, out of LA County.
 
 [00:30:38] Art Bell:  
-That's, well, the point is in the wrong place. It's just 640.
+That's, well, the point is in the wrong place. It's-
+
+[00:30:41] Caller 4 (Aliza):  
+Oh.
+
+[00:30:41] Art Bell:  
+It's just 640.
 
 [00:30:42] Caller 4 (Aliza):  
-Well, just 640. Okay. You know the gentleman that called last night about the birds dying here in LA count in LA?
+Well, just 640. Okay.
+
+[00:30:43] Art Bell:  
+AM. Mm-hmm.
+
+[00:30:44] Caller 4 (Aliza):  
+You know the gentleman that called last night about the birds dying here in LA count in LA?
 
 [00:30:49] Art Bell:  
 Oh yes, I do.
@@ -308,7 +326,13 @@ That's the way to do it.
 Uh huh. And I'd like to say a patriotic poem for tonight's show.
 
 [00:32:37] Art Bell:  
-No, we don't. We don't allow poems on the air, sir. Okay. I appreciate it. If you want to give us a thought, though, that's fine.
+No, we don't. We don't allow poems on the air, sir.
+
+[00:32:40] Caller 5 (Russell):  
+Okay, well-
+
+[00:32:40] Art Bell:  
+I appreciate it. If you want to give us a thought, though, that's fine.
 
 [00:32:43] Caller 5 (Russell):  
 Sure. I just like to say that I'm very proud of the men and women that are in the armed services right now that fight for our country, and we should remember them on this date because this is a very important day.
@@ -2003,7 +2027,7 @@ Well, when you hear it, sir, like tonight, what do you think you're hearing?
 Oh, it sounds a lot of it sounds very much like voices. They've had several programs, I think, on the Learning Channel where they've dealt with some EVP before.
 
 [01:54:20] Art Bell:  
-That's right. A lot of people assume this is, thank you, something unusual to my show and just some sort of catchy thing. It's not EVP as a science of its own. It's been around now for a long, long time. But the point he made about higher tech equipment that, for example, forensic police labs use to pick voices out, you might approach somebody in one of those labs, like the FBI crime lab, like they're not too busy, huh? Or something like that, and worm your way in, and see if you can get some of that technology because applied to what you're doing now could be incredible.
+That's right. A lot of people assume this is, thank you, something unusual to my show and just some sort of catchy thing. It's not. EVP is a science of its own. It's been around now for a long, long time. But the point he made about higher tech equipment that, for example, forensic police labs use to pick voices out, you might approach somebody in one of those labs, like the FBI crime lab, like they're not too busy, huh? Or something like that, and worm your way in, and see if you can get some of that technology because applied to what you're doing now could be incredible.
 
 [01:54:58] Brendan Cook:  
 Well, we would ask anybody who does have access to that technology or a background in audio engineering to contact us.
@@ -2264,7 +2288,13 @@ It is.
 Yes, it is.
 
 [02:02:33] Brendan Cook:  
-The reason is it's just so clear and loud. Okay. But then again, that goes back to what we were saying that even though they're loud, they're not so easy to discern what's being said.
+The reason is it's just so clear and loud.
+
+[02:02:36] Caller 12:  
+Okay.
+
+[02:02:36] Brendan Cook:  
+But then again, that goes back to what we were saying that even though they're loud, they're not so easy to discern what's being said.
 
 [02:02:43] Art Bell:  
 Yeah. Let's all listen again, number sixteen. And actually, number sixteen, they think, and I thought too, was very clear, and I thought it said out by the south side. Listen.

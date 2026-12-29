@@ -437,7 +437,13 @@ No, not really, but it sort of fits with things that have gone back for 100 year
 All right, let's take some calls. Wildcard line, you're on the air with Sheila Ostrander and Lynn Schroeder.
 
 [00:35:29] Caller 1 (Tony):  
-Good evening, Art. This is Tony in Las Vegas, listening to you on KXNT. Hi, Sheila. Hi, Lynn.
+Good evening, Art. This is Tony in Las Vegas, listening to you on KXNT.
+
+[00:35:33] Art Bell:  
+Yes, sir.
+
+[00:35:33] Caller 1 (Tony):  
+Hi, Sheila. Hi, Lynn.
 
 [00:35:34] Lynn Schroeder:  
 Hi.
@@ -533,7 +539,13 @@ Oh my!
 And this book is very, very old, so I was just curious if they had read that book.
 
 [00:44:11] Art Bell:  
-Knowing the discoveries behind the Iron Curtain. Yeah, have you? Do you know that book?
+Knowing, knowing the-
+
+[00:44:12] Caller 3:  
+Psychic Discoveries Behind the Iron Curtain.
+
+[00:44:14] Art Bell:  
+Yeah, knowing- Have you? Do you know that book?
 
 [00:44:16] Sheila Ostrander:  
 Yes. What we've done is we've done an abridgment of that book and put it in with this book because now that the Soviet regime has collapsed, we've been able to get some of the additional work and find out what was really going on. Some of the stuff that you mentioned happened to be some of the military research that was being done. And he told us, you know, there are very secret labs hidden away in far Kazakhstan or in Siberia, and there's really incredible stuff happening there. But you will never know about that. And now that the Soviet regime is gone, some of this material is filtering out.
@@ -830,7 +842,13 @@ Yeah, this is Mike in Lexington, Kentucky.
 Hi, Mike.
 
 [00:58:55] Caller 8 (Mike):  
-Hi. I wanted to ask the opinion of your guests on something that I've been thinking about for a long time. Art's in a really unique position right now. He's got this new webcam that he's been using, and it's a lot of fun. And I think it would be a neat idea if he would do a psychokinetic experiment on the air with his webcam, where he could have all of his listeners try to bend a fork or something of that nature, and oh, you know I do that. You know I would catch it on film on your webcam.
+Hi. I wanted to ask the opinion of your guests on something that I've been thinking about for a long time. Art's in a really unique position right now. He's got this new webcam that he's been using, and it's a lot of fun. And I think it would be a neat idea if he would do a psychokinetic experiment on the air with his webcam, where he could have all of his listeners try to bend a fork or something of that nature, and-
+
+[00:59:21] Art Bell:  
+Oh, you know I'd do that. You know I would.
+
+[00:59:23] Caller 8 (Mike):  
+Catch it on film on your webcam.
 
 [00:59:26] Lynn Schroeder:  
 It sounds to be like somebody been looking at Uri Geller's site. I don't know if you have, but he lives in England and he has a site, and you can win $1 million unless I get there first, where they have a fork or a spoon, one or the other, in a vault, and it's got a cam on it, and you have to register for the 15-minute thing, and if you can move it.

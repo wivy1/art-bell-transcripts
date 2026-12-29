@@ -185,7 +185,10 @@ So we will be exposed to ourselves. That is, it's going to be some sort of mirro
 We're going to see. We're going to- it's going to call to our attention everything we've ever said, everything we've ever thought, everything we ever did in life. There are no secrets hidden.
 
 [00:21:47] Art Bell:  
-Wow. All right, David, we're at the bottom of the hour, so rest for a moment. We'll come back and get much deeper into this. Okay.
+Wow. All right, David, we're at the bottom of the hour, so rest for a moment. We'll come back and get much deeper into this.
+
+[00:21:53] David Scott:  
+Okay.
 
 [00:21:53] Art Bell:  
 All right, David Scott is my guest from, I believe, probably well, I guess, up in the Salt Lake City area, and we're talking about life after death, what it's going to be like, what's up there, what we can expect.
@@ -803,8 +806,17 @@ No, no. He said concurrent.
 [01:04:12] Caller 4 (Scott):  
 Concurrent. Like when I meet somebody, like it could be a male, could be a female, could be another race.
 
+[01:04:17] David Scott:  
+Uh-huh.
+
 [01:04:17] Caller 4 (Scott):  
-Huh. We have a lot in common. People might- I think people get married to each other like that, and they don't even know the fact that they're having the same soul in different bodies. Right. Does that make sense?
+We have a lot in common. People might- I think people get married to each other like that, and they don't even know the fact that they're having the same soul in different bodies.
+
+[01:04:25] David Scott:  
+Right.
+
+[01:04:26] Caller 4 (Scott):  
+Does that make sense?
 
 [01:04:27] David Scott:  
 Well, it does make sense. I'm not convinced that that's a true doctrine.
@@ -1006,11 +1018,11 @@ Hi, Fritz.
 [01:18:27] Caller 7 (Fritz):  
 As man progresses in his evolution and grows up, it becomes now easier and easier to grasp your question, David: Who am I? Where do I come from? And where do I go? David, it is shows like this that educates the public. Keep up the good work.
 
-[01:18:44] Art Bell:  
+[01:18:44] David Scott:  
 Thank you.
 
 [01:18:45] Caller 7 (Fritz):  
-Odds to you too.
+And Art, to you too.
 
 [01:18:46] Art Bell:  
 Thanks, Fritz. And have a good evening. Just little praise there, David. On the wild card line, you're on the air with David Scott. Hi.
@@ -1895,10 +1907,10 @@ How you doing?
 Okay, where are you, sir?
 
 [02:05:30] Caller 25:  
-Wichita.
+Wichita, Kansas.
 
 [02:05:31] Art Bell:  
-Andy. Wichita, yes, sir.
+Wichita, yes, sir.
 
 [02:05:33] Caller 25:  
 I just want to give you- I'm a born-again Christian, so I get a little perspective. The one thing I wanted, I just want to make a couple quick points. One, Hebrews 9:27 says it says that it's committed to men once to die, then to judgment. So you can only accept Christ here on this earth, and after you die, your fate is determined. And once you die, the Bible says that either your spirit goes into eternal Hades, or eternal waiting place for the final judgment, or it goes to be with the Lord in heaven.

@@ -25,7 +25,7 @@ Now, what are the rules for predictions? A, that you only make one, one predicti
 Yesterday we were talking about anti-gravity. Somebody called up and said that they thought anti-gravity would become a reality. And somebody, Ron from Birmingham, Alabama, sent me a fax simply saying, "Art, here's another use for the anti-gravity device." And then in bold print it says trash disposal. Now let us think about this a little bit. Trash disposal. He goes on with anti-gravity. What goes up needn't necessarily come down. And he's got a pretty good point there. So the you'd simply put this little device on a trash can or even an entire landfill of trash, turn it on, and the whole pile would simply drift up and on out into space, maybe even into the sun, where it would be burned up and provide heat and light. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:18:09] Ross Mitchell (recording):  
-From East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
+To talk with Art Bell, from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [00:18:24] Art Bell:  
 Once again, here I am. Good morning, and a good New Year to you. If you're in a time zone where it's already happened, the New Year is racing across this great nation of ours, and it'll be connecting with the Mountain States in about 25 minutes. Eastward, it's already a fact. Well, all right, here we go. Open lines, predictions, whatever you want to talk about. East of the Rockies, you're on the air. Good morning. Where are you, please?
@@ -241,10 +241,10 @@ And it's a bathroom in my basement, so the plumbing here. I'm in the shower now.
 Well, I don't. Yeah, I can tell your phone's breaking up a little bit.
 
 [00:24:10] Caller 3:  
-Yeah, my prediction, though, I might get it out. Probably seismic activity.
+Yeah, my prediction, though, I'd like to get it out.
 
-[00:24:13] Art Bell:  
-All right, what is your prediction? It'll be number eight.
+[00:24:11] Art Bell:  
+Probably seismic activity. All right, what is your prediction? It'll be number fifty-eight.
 
 [00:24:14] Caller 3:  
 There's a lot of chemical testing that's going down here, and there's some the cows and the pastures they've been receiving this chemical, and so it's really messing with the environment here, and so the increase seepage into the ground is loosening up the tectonics, and it's making for a very... It's a very...
@@ -355,31 +355,46 @@ No, I want to go back on a prediction and see if I got it right.
 Okay. What do you mean?
 
 [00:27:36] Caller 5 (Robert):  
-I think Charlie. Call the wild card lines. Area 702-727-1295.
+I think Charlie-
+
+[00:27:38] Ross Mitchell (recording):  
+Call the wild card lines. Area 702-727-1295.
 
 [00:27:43] Art Bell:  
 The what?
 
 [00:27:44] Caller 5 (Robert):  
-That Charlie demanded a raise and Ramona fired him.
+That Charlie demanded a raise and Ramona fired him. Is that true or false?
 
-[00:27:48] Art Bell:  
-Is that true or false? Charlie demanded a raise and Ramona fired him. False. Totally bonk. Absolute bonk.
+[00:27:49] Art Bell:  
+Charlie demanded a raise and Ramona fired him. False. Totally bonk. Absolute bonk.
 
 [00:27:57] Caller 5 (Robert):  
-I want to hear number ten prediction. Number ten.
+I want to hear number ten prediction.
+
+[00:28:00] Art Bell:  
+Number ten?
+
+[00:28:01] Caller 5 (Robert):  
+Yeah.
 
 [00:28:01] Art Bell:  
-Yeah. A what? Shall I call in? Are you talking about this year or for next year or this what which year?
+A what?
+
+[00:28:02] Caller 5 (Robert):  
+Shall I call in?
+
+[00:28:02] Art Bell:  
+Are you, are you talking about of this year or for next year or this, what, which year?
 
 [00:28:07] Caller 5 (Robert):  
 1998.
 
 [00:28:09] Art Bell:  
-'98. Number ten.
+'98. Number ten, huh?
 
 [00:28:10] Caller 5 (Robert):  
-Huh. Or as Mister Ghostwood would say, 2003.
+Or as Mister Ghostwood would say, 2003.
 
 [00:28:14] Art Bell:  
 Yeah. Okay. Number ten is wild weather in Canada and the USA.

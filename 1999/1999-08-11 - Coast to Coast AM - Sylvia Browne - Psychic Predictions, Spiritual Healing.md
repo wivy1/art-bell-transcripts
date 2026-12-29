@@ -1843,6 +1843,9 @@ When they would start going insane, I guess losing their mind or something becau
 [02:07:21] Art Bell:  
 I don't think she said insane. Did you, Sylvia?
 
+[02:07:24] Sylvia Browne:  
+No, honey.
+
 [02:07:25] Caller 15 (Angela):  
 Like around, I guess, 1050.
 

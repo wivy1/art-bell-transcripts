@@ -329,7 +329,7 @@ Way before NIDS was formed.
 Oh, yes.
 
 [00:20:44] Colm Kelleher:  
-Before NIDS, late 1995. He uses the analogy of the whale- of a whale swimming through the water as for the U.S. government and a small parasite attached to the whale as being a small group that would have knowledge of these things. So the whale is not in any way knowledgeable about the parasite that's stuck on its back, but yet the parasite is tied in with private industry and is actually involved in suppressing knowledge of ET.
+He formed NIDS late 1995. He uses the analogy of the whale- of a whale swimming through the water as for the U.S. government and a small parasite attached to the whale as being a small group that would have knowledge of these things. So the whale is not in any way knowledgeable about the parasite that's stuck on its back, but yet the parasite is tied in with private industry and is actually involved in suppressing knowledge of ET.
 
 [00:21:20] Art Bell:  
 And that's an interesting way to put it.
@@ -1079,7 +1079,10 @@ And I was curious if you had done any research into the realm of electromagnetic
 [01:38:55] Colm Kelleher:  
 Well, Dr. Vallée is on our science advisory board, so we've been exposed to a lot of what he's been saying, and we would certainly say that a lot of the data that we've come across is suggesting that individuals who are in very close proximity to these events do have alterations in their- in some cases do have alterations in their perception. And Dr. Vallée's interpretation of that is that the intelligence or the control system is capable of manipulating both physical reality and psychic phenomena simultaneously. As a biologist, one of the things that I'm really interested in is that measuring the biological consequences of these close encounters, as well as these alleged abduction experiences, because many of the features have overlapping reports. And I would see the human being as the perfect readout system, especially at the level of the immune system. So ultimately, down the road, I think after we've done the documentation of the individual phenomena, I would be very interested in looking at the biological impact on human beings, because my prediction is that it's substantial.
 
-[01:40:31] Caller 1 (Henry):  
+[01:40:33] Art Bell:  
+Hmm.
+
+[01:40:33] Caller 1 (Henry):  
 I see. So, would you say that resonance may be involved?
 
 [01:40:43] Colm Kelleher:  

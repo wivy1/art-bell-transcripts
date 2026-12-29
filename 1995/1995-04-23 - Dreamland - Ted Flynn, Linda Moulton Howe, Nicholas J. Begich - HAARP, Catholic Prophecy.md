@@ -542,7 +542,7 @@ Yes.
 I have been hearing some things about the Earth coming into the photon belt. I'm not real sure what it is. It's real hard to find any kind of literature on it. I'm wondering if your guest knows anything about it, or if you have heard anything about it. But when the Earth goes into this photon belt, there will be three days of darkness. Anything electrical will quit working, and I'm just wondering if you know anything about that.
 
 [00:53:54] Art Bell:  
-Fascinating. I've not heard Ted.
+Fascinating. I'd not heard. Ted?
 
 [00:53:56] Ted Flynn:  
 See, that's interesting. I've never heard of the term photon belt, but it's interesting. Several of the messages. Again, I'm not a scientist, and all that we do is we analyze, on and research what we think are the major prophecies, the major prophets, the major apparitions.
@@ -751,19 +751,19 @@ Okay.
 You know, it's one of the most conservative dioceses, actually, in the United States, though.
 
 [01:06:09] Caller 4 (Richard):  
-Okay. What type of theological training do you have? I seems like you've read a lot, but have you ever?
+Okay. What type of theological training do you have? I- Seems like you've read a lot, but have you had any formal training?
 
 [01:06:14] Ted Flynn:  
 I've read a lot, but actually have no training theologically at all. And frankly, for me personally, I'm really not that interested in it. Personally, I read a lot, but when I look at the scriptures, I kind of see them really as a love letter from heaven to mankind. I don't really look at the philosophical side too much because
 
 [01:06:36] Caller 4 (Richard):  
-You do realize, you know, the Catholic Church has a whole teaching office and a magisterium, and we really don't give too much weight to a lot of these private apparitions, and but
+You do realize, you know, the Catholic Church has a whole teaching office and a magisterium, and we really don't give too much weight to a lot of these private apparitions, and, and, um-
 
 [01:06:49] Art Bell:  
-That that really does not seem true. The Catholic Church has has it not, Ted, sanctioned or I'm not even sure what the right word is, but but given credibility to
+But that, that really does not seem true. The Catholic Church has has it not, Ted, sanctioned or I'm not even sure what the right word is, but but given credibility to-
 
-[01:07:03] Ted Flynn:  
-Up until Vatican II, you know most of the priests knew about Fatima and Lourdes and La Salette, but really if you look at a lot of the messages of people like Father Gobbi, they're really speaking about the Church in a state of apostasy, and this is why where we are today.
+[01:07:02] Ted Flynn:  
+Well, no, actually, up until, up until Vatican II, you know most of the priests knew about Fatima and Lourdes and La Salette, but really if you look at a lot of the messages of people like Father Gobbi, they're really speaking about the Church in a state of apostasy, and this is why where we are today.
 
 [01:07:20] Art Bell:  
 All right, on the first-time caller line, you're on the air with Ted Flynn. Good evening.
@@ -787,13 +787,13 @@ And I love your show.
 Thank you.
 
 [01:07:37] Caller 5:  
-I love your show, and I'd like to hear more about your weekly show. So plug it.
+I love your show, and I'd like to hear more about your weekly show. So plug it. My question is-
 
 [01:07:42] Art Bell:  
-Well, it's on Tuesday night through Saturday morning, from 11 at night to 4 in the morning Pacific time.
+Well, it's, it's on Tuesday night through Saturday morning, from 11 at night to 4 in the morning Pacific time.
 
-[01:07:50] Caller 5:  
-That's what I like to sleep. Anyway, this is my question because I've been listening in and out as I was cleaning the van and everything. And my question is, what do we do? What's the good, positive side of all this?
+[01:07:51] Caller 5:  
+That's when I like to sleep! Anyway, this is my question because I've been listening in and out as I was cleaning the van and everything. And my question is, what do we do? What's the good, positive side of all this?
 
 [01:08:06] Ted Flynn:  
 That's a good question. I was hoping we'd get to that before we close.

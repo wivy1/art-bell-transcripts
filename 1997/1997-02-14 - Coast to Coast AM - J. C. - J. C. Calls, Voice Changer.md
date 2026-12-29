@@ -113,10 +113,7 @@ All right. Stay right where you are. Let's find out if he's really on the line f
 I am here.
 
 [00:02:58] Art Bell:  
-Oh, you certainly are.
-
-[00:02:59] Art Bell:  
-All you've rarely been on this early in the program, and I am now going to give you that for which you have always wished, and that is more of a forum to say what you want to say. You always claim I never give you enough time.
+Oh, you certainly are. All right, you've rarely been on this early in the program, and I am now going to give you that for which you have always wished, and that is more of a forum to say what you want to say. You always claim I never give you enough time.
 
 [00:03:12] J. C.:  
 That's correct. You always cut me off, and you subvert my words and turn them against me by calling me the devil's mouthpiece, which I am not.
@@ -233,10 +230,25 @@ Doesn't matter.
 He can't try to say I was ignorant of the law. Either you obey the law or not. If you murder and then you say, Oh, I did not know the law. That's not my standards. I'm not going to adhere to the law because I feel murder is something I can be wild and free and and give my love and hate freely and that I can just go and do whatever I want. And since I am not applying to those standards, well, Lord, well, Lord, that you have your standards, I have my standards, and and I'm going to do what I want. So it's okay for me to murder. It's okay for me to kill people and rape and pillage and do drugs and rock and roll and and whatever else you want to do. And so it's okay because I have a different standard. Well, let me tell you something. You don't have enough respect in your voice to be a Christian. And the fact that you come on here and claim to be a Christian is the fact that why we have so many people who are in the new age who are claiming Christianity and diverting Christians into the evil new age.
 
 [00:07:24] Art Bell:  
-Let her speak. Give me that, J. C. Let her speak.
+Let her speak.
 
-[00:07:27] Caller 1 (Cynthia):  
-All right, sir. I consider you to be an embarrassment to Christianity, and the reason why I say that is because as Christians we are to follow Christ, and Christ never went around slamming people, tossing them into the ground, burning, telling them they were going to burn in hell. He never ever said that.
+[00:07:24] J. C.:  
+So don't give me that!
+
+[00:07:25] Art Bell:  
+J. C., let her speak.
+
+[00:07:27] J. C.:  
+All right.
+
+[00:07:28] Caller 1 (Cynthia):  
+Sir?
+
+[00:07:29] Art Bell:  
+Yes.
+
+[00:07:29] Caller 1 (Cynthia):  
+I consider you to be an embarrassment to Christianity, and the reason why I say that is because as Christians we are to follow Christ, and Christ never went around slamming people, tossing them into the ground, burning, telling them they were going to burn in hell. He never ever said that.
 
 [00:07:46] J. C.:  
 Well, that should be enough. In fact, did not Christ say that to his apostles at one time?
@@ -260,7 +272,7 @@ Christ never went around telling people that they were going to burn in hell. No
 All right, J. C., there you go. See, she kind of made a good point there. She said, "Christ Himself never went around doing what you're doing, saying people are going to burn in hell."
 
 [00:08:26] J. C.:  
-Well, I am, Steve. I am charged with God's work. Someone's got to clean up this mess.
+Well, I am- see, I am charged with God's work. Someone's got to clean up this mess.
 
 [00:08:33] Art Bell:  
 You think you're above God, don't you?
@@ -303,10 +315,10 @@ Hold it, hold it.
 That's a little too excited. Your voice raises. You start talking at warp eight, where your mind's only doing sublight speed.
 
 [00:09:20] J. C.:  
-Oh no!
+Oh no, don't give me all your Star Trek talk!
 
 [00:09:20] Caller 2 (Charlie):  
-Don't get on the heart track, man. You doggone bit of good. You need to mellow out, man.
+You're not doing your blood pressure or your heart a doggone bit of good. You need to mellow out, man.
 
 [00:09:27] J. C.:  
 No, no, you're the one who has the problem.
@@ -365,8 +377,14 @@ Well, I don't know. We just-you can always tell.
 [00:10:43] Caller 2 (Charlie):  
 I am a happily married man. I love my wife very much. We're both night shift workers and day sleepers. I'm on my night off right now.
 
-[00:10:51] J. C.:  
-Day sleepers, we don't switch during the day. Try to call our. The devil's undead.
+[00:10:50] J. C.:  
+Oh, day sleepers! Well, you know what sleeps during the day?
+
+[00:10:52] Caller 2 (Charlie):  
+Try to call Art once in a while.
+
+[00:10:52] J. C.:  
+That's the devil's undead.
 
 [00:10:54] Art Bell:  
 Ah, J. C., you ought to apologize for this one. He's on your

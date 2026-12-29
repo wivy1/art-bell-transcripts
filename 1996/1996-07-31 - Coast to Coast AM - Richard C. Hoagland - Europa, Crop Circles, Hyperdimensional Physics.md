@@ -5,7 +5,13 @@
 **Topics:** Europa, Crop Circles, Hyperdimensional Physics  
 
 [00:00:00] Richard C. Hoagland:  
-Of one of the little moons of Jupiter, a place called Europa, and lo and behold, it occurred to him that Europa would be a dandy place to try to look for life in the solar system. Right. Extraterrestrial life.
+Of one of the little moons of Jupiter, a place called Europa, and lo and behold, it occurred to him that Europa would be a dandy place to try to look for life in the solar system.
+
+[00:00:10] Art Bell:  
+Right.
+
+[00:00:11] Richard C. Hoagland:  
+Extraterrestrial life.
 
 [00:00:12] Art Bell:  
 Right.
@@ -122,10 +128,10 @@ No.
 And what we're dealing with is an official denial, as profound as the kind of denial that seems to be going on around TWA 800. There is a general confluence art of events moving at an accelerating pace, and on some of them they're very they're very promising. Others are by no means as promising, and we need to be aware and alert to people who are attempting to divert us from the real events that are going on with spurious events. And we might, you know, get into that more later on in the morning.
 
 [00:07:03] Art Bell:  
-All right, just for your information, I'm sitting here with the Pentium next to me, and I just logged on to my own website, so she is up and running, and I went through AOL. So, looks like everything's cooking tonight. Okay.
+All right, just for your information, I'm sitting here with the Pentium next to me, and I just logged on to my own website, so she is up and running, and I went through AOL. So, looks like everything's cooking tonight.
 
-[00:07:16] Richard C. Hoagland:  
-Well, we have had a tremendous amount of problems, carries and tearing out her hair, and consulting with every expert that we have, and no one between Sprint and our web-our own server and ZNet can figure out what in the world could be going on?
+[00:07:15] Richard C. Hoagland:  
+Okay. Well, we have had a tremendous amount of problems, carries and tearing out her hair, and consulting with every expert that we have, and no one between Sprint and our web-our own server and ZNet can figure out what in the world could be going on?
 
 [00:07:30] Art Bell:  
 I hear you.
@@ -452,7 +458,19 @@ And he had a one of those 78 rpm record changers. Remember record changers befor
 Yes, I had to admit it, but of course I do.
 
 [00:27:45] Richard C. Hoagland:  
-With the little disk of aluminum that went around and around, and you could actually change it from yes 33⅓ to 45 to 78 rpm.
+With the little disk of aluminum that went around and around, and you could actually change it from
+
+[00:27:49] Art Bell:  
+Yes.
+
+[00:27:50] Richard C. Hoagland:  
+33⅓
+
+[00:27:51] Art Bell:  
+Yes.
+
+[00:27:51] Richard C. Hoagland:  
+To 45 to 78 rpm.
 
 [00:27:53] Art Bell:  
 That's right.
@@ -464,7 +482,19 @@ All right. Well, this is very important because in the photograph that we're goi
 Yeah.
 
 [00:28:10] Richard C. Hoagland:  
-Spinning at 70 rpm. Now the mass of the turntable was a few grams. All right. Right. Because you didn't want a big mass system because while playing Decca records required a small mass system to maintain stability.
+Spinning at 70 rpm. Now the mass of the turntable was a few grams. All right?
+
+[00:28:15] Art Bell:  
+Right.
+
+[00:28:16] Richard C. Hoagland:  
+Because you didn't want a big massive system because long-playing Decca records required a small mass system to
+
+[00:28:21] Art Bell:  
+Yeah.
+
+[00:28:22] Richard C. Hoagland:  
+Maintain stability.
 
 [00:28:23] Art Bell:  
 So how did the grass grow?
@@ -473,10 +503,16 @@ So how did the grass grow?
 Ah, let me tell you how the grass grew, and it was not over the septic tank. What he found was that when he had the grass growing over a non-rotating record changer, it grew at a certain rate. The control growing over a spinning system, same lighting, same watering, same food, same everything, grew faster, higher, quicker.
 
 [00:28:47] Art Bell:  
-Faster and higher grew grew in the vertical.
+Faster and higher. Grew-grew in the vertical?
 
 [00:28:50] Richard C. Hoagland:  
-Grew in the vertical, and it grew into a certain geometric configuration. Really, geometry.
+Grew in the vertical, and it grew into a certain geometric configuration.
+
+[00:28:55] Art Bell:  
+Really?
+
+[00:28:55] Richard C. Hoagland:  
+Geometry.
 
 Now, 20 years. We fast forward the film. What we have are crops, plants, relatives of lawn grass, lying down in extraordinary geometric patterns.
 

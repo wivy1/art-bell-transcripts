@@ -113,6 +113,12 @@ Absolutely,
 Serious thing.
 
 [00:07:02] David Giammarco:  
+Mm-hmm.
+
+[00:07:03] Art Bell:  
+So-
+
+[00:07:03] David Giammarco:  
 Absolutely.
 
 [00:07:04] Art Bell:  
@@ -164,7 +170,13 @@ Yes.
 In the trailer is of the actual pictures from the Viking mission, not the face that appears in the movie.
 
 [00:08:56] Art Bell:  
-This is impossible. It's impossible. I mean, it's impossible.
+This is impossible.
+
+[00:08:56] David Giammarco:  
+The CGI-
+
+[00:08:57] Art Bell:  
+It's impossible. I mean, it's impossible.
 
 [00:09:00] David Giammarco:  
 It's happening.
@@ -172,8 +184,11 @@ It's happening.
 [00:09:01] Art Bell:  
 They would destroy any future possibility they would ever have of having NASA consult on a movie.
 
+[00:09:07] David Giammarco:  
+Oh, a colleague at the-
+
 [00:09:07] Richard C. Hoagland:  
-Oh, a colleague at the other part of the government. Because remember, it's one big unhappy family. You screw with one part of the government, and the other part is going to say, "Heck, I'm not going to get into bed with those people."
+Or any other part of the government. Because remember, it's one big unhappy family. You screw with one part of the government, and the other part is going to say, "Heck, I'm not going to get into bed with those people."
 
 [00:09:18] Art Bell:  
 Oh, those probably audit half of them.
@@ -284,7 +299,13 @@ Yeah, I was going to say, I bet you got a real fast call, huh?
 Yeah. Which is also interesting is that I spoke to a colleague at the Washington Times, and she also happened to be at the junket as well and doing the interviews. And she also was trying to get a comment from NASA. One of her colleagues was trying to get NASA to speak about the film, and she said they got stonewalled as well. That they would not talk to them about the film either.
 
 [00:13:47] Art Bell:  
-So you think NASA feels like they've just been knifed in the back? I, or do you think they're just wanting to disconnect with what obviously they considered to be not a good movie? Or what's your best guess?
+So you think NASA feels like they've just been knifed in the back?
+
+[00:13:52] David Giammarco:  
+I, you-
+
+[00:13:53] Art Bell:  
+Or do you think they're just wanting to disconnect with what obviously they considered to be not a good movie? Or what's your best guess?
 
 [00:14:02] David Giammarco:  
 My best guess is they haven't evaluated the situation yet, and they're reserving any kind of comments. Because as I said, the official at NASA wasn't even aware of these trailers running and seemed a little shocked.
@@ -649,13 +670,10 @@ Really?
 Because they, you know, realized that this was a much better trailer, and they said, "Well, you know." I mean, the trailers up until now had been building it sort of as you know the space cowboys going out, you know, conquering the wild west of you know the new frontier out there in outer space, and it was patterned more after the Armageddon. This one, you know, cuts right to the chase.
 
 [00:33:33] Art Bell:  
-So then it seems to me that if we could get to the production company that churned the second trailer out, there is a story to be told there that might answer some of our
+So then it seems to me that if we could get to the production company that churned the second trailer out, there is a story to be told there that might answer some of our questions?
 
 [00:33:45] David Giammarco:  
-Mm-hmm.
-
-[00:33:45] Art Bell:  
-I do believe. I do believe.
+Mm-hmm. I do believe. I do believe.
 
 [00:33:48] Richard C. Hoagland:  
 Well, one of the things that David’s source in Washington was going to try to do is to get close to Dan Goldin, which apparently is possible, and ask him point blank what the hell is going on.

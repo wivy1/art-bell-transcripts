@@ -146,16 +146,16 @@ There's 17 degrees difference, and that airplane wasn't trying to cool a 90-degr
 Gotcha. Okay, now let's go on to what you're saying is smoking gun,
 
 [00:23:56] William S. Donaldson:  
-And it is. It's a big one. When I got to the hearings, I went as a credentialed reporter for Accuracy in Media, and to classify the thing as a public hearing is really a misnomer. There were very few of the actual people off the street that were allowed into the place. Anyway, I get this mountain of paper. One of the most critical things on an air crash investigation, and particularly in civil aviation, where they have these flight data recorders, you have a voice recorder and you have a flight data recorder. They call them black boxes. They're really not black; they're orange. They're
+And it is. It's a big one. When I got to the hearings, I went as a credentialed reporter for Accuracy in Media, and to classify the thing as a public hearing is really a misnomer. There were very few of the actual people off the street that were allowed into the place. Anyway, I get this mountain of paper. One of the most critical things on an air crash investigation, and particularly in civil aviation, where they have these flight data recorders, you have a voice recorder and you have a flight data recorder. They call them black boxes. They're really not black; they're orange, but-
 
 [00:24:32] Art Bell:  
-Separate, right?
+They're separate.
 
 [00:24:33] William S. Donaldson:  
-They're separate pieces of gear.
+Right. They're separate pieces of gear. Now,
 
 [00:24:35] Art Bell:  
-Now, one records the final voice of the cockpit crew.
+One records the final voice of the cockpit crew.
 
 [00:24:39] William S. Donaldson:  
 Right.
@@ -185,10 +185,16 @@ Gotcha.
 And in between seconds, there are even partial data blocks on some of the stuff. So when they get to the very end of the tape, the stuff that that the whole reason the gear is in the airplane, they literally drew a line through the last data block and made a note on the side, end of Flight 800 data. And when you look at it, you it's hard to read through it at first, and you assume, you know, I did that that this was some kind of previous recording or something, and I sort of skipped over it.
 
 [00:26:47] Art Bell:  
-Well, so in other words, you thought that this lined out last line was not part of the Flight 800 data at all, but rather was part of some previously recorded flights.
+Well, so in other words, you thought that this lined out last line was not part of the Flight 800 data at all, but rather was part of some previously recorded flight's-
 
 [00:26:59] William S. Donaldson:  
-Yeah. Well, data. Yeah, exactly. And as it turns out, this type of flight data recorder has about a 30-hour playback, and it was only on the first 30 minutes of you know flight, so there was no data that that was still on the tape.
+Yeah, well-
+
+[00:26:59] Art Bell:  
+Data.
+
+[00:27:00] William S. Donaldson:  
+Yeah, exactly. And as it turns out, this type of flight data recorder has about a 30-hour playback, and it was only on the first 30 minutes of you know flight, so there was no data that that was still on the tape.
 
 [00:27:19] Art Bell:  
 So they do not erase previous flights; they record over them, much as-
@@ -248,7 +254,13 @@ Okay. The way the altimeter works is that you have a what's called a static port
 All right. Important point. So this sensor is looking out the side of the aircraft.
 
 [00:29:48] William S. Donaldson:  
-Exactly. All right. Okay. Now, all of a sudden, you get this tremendous drop in the reading of altitude. What that means is that this instrument recorded a pressure that normally would be at 10,170 feet, or whatever the reading was.
+Exactly.
+
+[00:29:49] Art Bell:  
+All right.
+
+[00:29:50] William S. Donaldson:  
+Okay. Now, all of a sudden, you get this tremendous drop in the reading of altitude. What that means is that this instrument recorded a pressure that normally would be at 10,170 feet, or whatever the reading was.
 
 [00:30:07] Art Bell:  
 So, in other words, you're telling me this last data line recorded a change in pressure from 13,799 down into the 10,000 range.
@@ -290,7 +302,13 @@ The answer is 0.43 psi, pounds per square inch. That's using a figure 10 times w
 So in other words, there is no way on God's green earth and above it apparently that an explosion from the center fuel tank could have caused this pressure reading on the external pressure sensor.
 
 [00:32:39] William S. Donaldson:  
-Right, and that and see, translated the center tank didn't do this. No, in fact, the point being that it's again another point of common sense. The only power that you get on the aircraft is through the generators that are out on the wings, on the engines rather than the wings. Right. Now those that wiring routes right by the center wing tank on the way up to the forward part of the aircraft.
+Right, and that and see, translated the center tank didn't do this. No, in fact, the point being that it's again another point of common sense. The only power that you get on the aircraft is through the generators that are out on the wings, on the engines, rather, on the wings.
+
+[00:32:56] Art Bell:  
+Right. Right.
+
+[00:32:57] William S. Donaldson:  
+Now those- that wiring routes right by the center wing tank on the way up to the forward part of the aircraft.
 
 [00:33:03] Art Bell:  
 Uh huh. So in other words, had the center tank blown, the data would not have been, could not have been there because it would have blown that wiring to bits first.
@@ -359,7 +377,13 @@ So in other words, the direction of the prevailing wind suddenly utterly complet
 Changed, yeah. Changed to going almost perpendicular to the flight path of the aircraft.
 
 [00:35:24] Art Bell:  
-And again, the information you have just presented has come from the last line, which was lined out for some unknown reason.
+And again, the information you have just presented has come from the last line,
+
+[00:35:29] William S. Donaldson:  
+Right.
+
+[00:35:29] Art Bell:  
+Which was lined out for some unknown reason.
 
 [00:35:32] William S. Donaldson:  
 Well, they were handing out the media flight data recorder. Right, they were handing the-
@@ -380,10 +404,10 @@ It's in plain view. But let me finish on this angle of attack thing.
 Sure.
 
 [00:36:13] William S. Donaldson:  
-It's important. When the reason that it's important is that there's two more data hits on the angle of attack system before the system before it's it shuts off with power, and they happen a quarter second after the main data line, and then a half second after. And what it shows is that this angle of attack vane goes up to 106 degrees, then a quarter second later it's back down to 30 degrees, and a quarter second after that it's back down to 3 degrees, which is essentially normal position. Now, what that means is that this data is real.
+It's important. When the reason that it's important is that there's two more data hits on the angle of attack system before the system before it's it shuts off with power, and they happen a quarter second after the main data line, and then a half second after. And what it shows is that this angle of attack vane goes up to 106 degrees, then a quarter second later it's back down to 30 degrees, and a quarter second after that it's back down to 3 degrees, which is essentially normal position. Now, what that means is that this data is real. That's exactly what-
 
-[00:36:50] Art Bell:  
-That's exactly what it records the entire event.
+[00:36:51] Art Bell:  
+It records the entire event.
 
 [00:36:54] William S. Donaldson:  
 Right. And at least a half a second after the last full data block, and the vane did exactly what it would have done if it encountered an outside air explosion.
@@ -467,10 +491,10 @@ Bill, are you going to be safe?
 Oh yeah, I don't. I don't. I really. This thing has been. I've been on so much radio and television now. Okay, the 800 number for Accuracy in Media is 1-800-787-4567.
 
 [00:40:24] Art Bell:  
-All right, I'm not enough of an aviation expert to- to- what you've just said, but you know, off the top of my head, I don't see any holes in what you've just said.
+All right, I'm not enough of an aviation expert to- to poke any holes in what you've just said, but you know, off the top of my head, I don't see any holes in what you've just said. So-
 
-[00:40:41] William S. Donaldson:  
-So, well, the Congressman Traficant has already sent questions this morning addressing this very issue to the National Transportation Safety Board, demanding answers.
+[00:40:42] William S. Donaldson:  
+Well, the Congressman Traficant has already sent questions this morning addressing this very issue to the National Transportation Safety Board, demanding answers.
 
 [00:40:51] Art Bell:  
 Well, if it's true, God help us. Bill, thank you.

@@ -146,16 +146,22 @@ You were close enough to it that you should have been able to see. I really shou
 I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't hurt my eyes to look at it, and I could see the surface of it was very shiny and very, very smooth, and you know there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know, all of us saw the same thing, and we, you know, we described the same object. But when it moved like that, I was really scared, and you know, I jumped for cover. Right, right when that happened, I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there. And you know, tension was really building. I was pretty scared, and I made up my mind to make a run for it. And when I raised up, I just felt this shock go through my body. It was just kind of a like a tingling sort of a feeling.
 
 [00:07:24] Art Bell:  
-Well, everybody's had electrical shocks, or yeah, it was kind of like that, was it?
+Well, every- everybody's had electrical shocks, or most everybody.
+
+[00:07:26] Travis Walton:  
+Yeah, it was kind of like that.
+
+[00:07:27] Art Bell:  
+Was it?
 
 [00:07:28] Travis Walton:  
 Yeah, but you know, it also felt like I'd been hit too. You know, I you ever been blindsided? You know, in football or been tackled, where you're hit, your whole body is hit. You know, really hard from
 
 [00:07:43] Art Bell:  
-Yeah, kaboom. Yeah,
+Yeah, kaboom.
 
-[00:07:45] Travis Walton:  
-And you know that was the feeling. But anyway, what the guys in the truck described, which I didn't actually see because I lost consciousness.
+[00:07:44] Travis Walton:  
+Yeah. And you know that was the feeling. But anyway, what the guys in the truck described, which I didn't actually see because I lost consciousness.
 
 [00:07:54] Art Bell:  
 Okay, that's the end of your conscious memory there. So something hit you, Mike. You were in the truck along with the other four, right?
@@ -272,10 +278,28 @@ Stern but fair, huh? All right, I was just trying to determine. So somebody else
 Yeah, I'd like to say I was the first one to bring that up, but I think it probably was Ken Peterson to say it. But I mean, you know, the minute he said it, I knew that's what we needed to do, and then it was me and Ken with this concept. We got to go back and get Travis, and the other guys weren't buying it at first. In fact, it got to the point where I had to give the ultimatum: we're going back, you know. And anybody that wants to can stand here and wait for us, you know. But we're going to go back, and unlike the movie where they have me alone going back, they all elected to get back in the truck and go with me. But it was a little easier to go back. We'd already made the decision to go back. We were getting in the truck to go back, and as we're rounding the truck, I looked back over there, and this thing rose up. I mean, it was just a light through the trees. But then once it got above tree level, you know, I could see it clear clear, and it's just once it just got above tree level, it just bang, it was just gone like a bullet, and it just streaked away towards the northeast at an incredible rate of speed. I mean, one second and it was gone.
 
 [00:16:34] Art Bell:  
-All right, and everybody saw that because everybody was there.
+All right, and everybody saw that because everybody was there, right?
 
 [00:16:37] Mike Rogers:  
-Well, not everybody saw it. Okay. Not all of the guys, but it did make it easier to go back because we we knew, at least I knew for certain, a couple of the other guys knew that this thing must be gone. So, you know, even though we'd already made the decision to go back, seeing it leave made it a little easier.
+Well, not everybody saw it.
+
+[00:16:38] Art Bell:  
+Oh, okay.
+
+[00:16:39] Mike Rogers:  
+Not all of the guys, but it did make it easier to go back because we we knew, at least I knew for certain,
+
+[00:16:45] Art Bell:  
+That it was gone.
+
+[00:16:45] Mike Rogers:  
+A couple of the other guys
+
+[00:16:46] Art Bell:  
+Sure.
+
+[00:16:46] Mike Rogers:  
+Knew that this thing must be gone. So, you know, even though we'd already made the decision to go back, seeing it leave made it a little easier.
 
 [00:16:54] Art Bell:  
 All right. How much time do you think elapsed from when you left till when you got back?
@@ -302,10 +326,13 @@ Yeah, Hollywood.
 You know, some of the things they did in the film I can excuse. You know,
 
 [00:17:34] Art Bell:  
-Yeah, but weren't you guys advisors to the film in some? Travis
+Yeah, but weren't you guys, weren't you guys advisors to the film in some-
+
+[00:17:37] Mike Rogers:  
+Travis was advisor.
 
 [00:17:38] Travis Walton:  
-Was. Well, you know, in the early going, that was the case, and the script was already a script in its earliest form. It was much more accurate, and then as time went on, as more and more people bought the script and it changed hands and was sold to another person, another studio, and another producer. More and more people started pulling it this way and that way.
+Well, you know, in the early going, that was the case, and the script was already a script in its earliest form. It was much more accurate, and then as time went on, as more and more people bought the script and it changed hands and was sold to another person, another studio, and another producer. More and more people started pulling it this way and that way.
 
 [00:17:59] Art Bell:  
 I see. All right. So anyway, there you were all in the truck. You got back to the scene. You knew where Travis, roughly where his body, where you had last seen it. So obviously you rushed over there.
@@ -752,7 +779,7 @@ Apparently, yeah.
 So at that point, good night.
 
 [00:52:24] Travis Walton:  
-Mm And I went out real fast, just to grade right out.
+Mm-hmm. And I went out real fast, just grayed right out.
 
 [00:52:29] Art Bell:  
 And the next conscious memory,

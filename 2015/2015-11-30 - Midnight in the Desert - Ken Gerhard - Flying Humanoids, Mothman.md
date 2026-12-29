@@ -579,7 +579,7 @@ Ken, I worked for KENI in Anchorage for three years, so I know Alaska.
 Okay.
 
 [01:29:52] Art Bell:  
-Have a lot of friends still.
+Have a lot of friends still up in Alas-
 
 [01:29:53] Ken Gerhard:  
 Much better than I.
@@ -1221,7 +1221,7 @@ So echoing what you said, oh, that's weird. Okay, I appreciate the call, sir. Th
 Yes, hello, Art. Hello, Ken. Can you guys hear me okay?
 
 [02:13:51] Art Bell:  
-Ah, yeah, I'm just fine.
+Ah, yep, just fine.
 
 [02:13:52] Ken Gerhard:  
 Yep. Hi.

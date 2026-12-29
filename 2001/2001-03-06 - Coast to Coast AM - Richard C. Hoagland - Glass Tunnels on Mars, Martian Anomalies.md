@@ -32,7 +32,13 @@ Oh, you're 55 too. We're both 55, so then we can share this experience. By how m
 April.
 
 [00:05:09] Art Bell:  
-April. I'm June. Junior. I'm June 17th. No, but your attitudes do begin to change, and after a while, you get to the point where you would have exercised caution before. You say, "Oh, what the hell?"
+April?
+
+[00:05:10] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:05:11] Art Bell:  
+I'm June. Junior. I'm June 17th. No, but your attitudes do begin to change, and after a while, you get to the point where you would have exercised caution before. You say, "Oh, what the hell?"
 
 [00:05:25] Richard C. Hoagland:  
 Well, I'm kind of like the wrong person to talk to about this because I've never, ever been cautious.
@@ -227,7 +233,7 @@ Now, when we come back, we're going to get into, we're going to kind of parse wh
 He didn't quantify that one.
 
 [00:17:31] Richard C. Hoagland:  
-Former.
+He doesn't say former.
 
 [00:17:32] Art Bell:  
 He doesn't say former. No, he doesn't.
@@ -337,7 +343,13 @@ Some people hearing you might think it's just comedy, and there is a very good w
 Right,
 
 [00:22:29] Richard C. Hoagland:  
-With an open mic going to a tape recorder. Right, you had behind the glass in the control room, you had Roz and Frasier arguing about some inane, stupid nonsense that was funny,
+With an open mic going to a tape recorder.
+
+[00:22:32] Art Bell:  
+Right.
+
+[00:22:32] Richard C. Hoagland:  
+You had behind the glass in the, in the control room, you had Roz and Frasier arguing about some inane, stupid nonsense that was funny,
 
 [00:22:40] Art Bell:  
 And not listening to Glenn,
@@ -361,7 +373,13 @@ And it was so apart from the plot line. Think about that. It was a radical left-
 I, you know, I'd put it maybe a different way. I'd say that the entire plot seemed to support Glenn's being able to sit in there and say what he said.
 
 [00:23:32] Richard C. Hoagland:  
-Oh yeah, without that plot, you wouldn't have had him there. Yeah, but what he was saying had nothing to do with why he was supposed to be there.
+Oh yeah, without that plot, you wouldn't have had him there.
+
+[00:23:34] Art Bell:  
+Yeah. Yeah.
+
+[00:23:34] Richard C. Hoagland:  
+But what he was saying had nothing to do with why he was supposed to be there.
 
 [00:23:38] Art Bell:  
 I agree.
@@ -862,7 +880,13 @@ But that was the high side. In fact, the NASA at that time didn't want to go to 
 Well, if we use the newer fast, if we use the new technology, the faster, cheaper methods, and we really went for it, what do you think?
 
 [00:45:16] Richard C. Hoagland:  
-Well, we probably could do it for a few hundred billion in nineteen- in 2001 dollars. Okay. But compared to the trillion contingency fund, it wouldn't use it up. It would use maybe a third. Let's say it was a third, because we know a lot more now than we did then, and we can do a lot of things cheaper. And let me remind you that in the heyday of the old Bush administration, when the NASA folks were saying, "Oh, it's going to be $500 billion, et cetera, to do it." Dan Quayle quietly headed up a study group. He was head of the Space Council at that time.
+Well, we probably could do it for a few hundred billion in nineteen- in 2001 dollars, okay?
+
+[00:45:24] Art Bell:  
+Mm-hmm.
+
+[00:45:25] Richard C. Hoagland:  
+But compared to the trillion contingency fund, it wouldn't use it up. It would use maybe a third. Let's say it was a third, because we know a lot more now than we did then, and we can do a lot of things cheaper. And let me remind you that in the heyday of the old Bush administration, when the NASA folks were saying, "Oh, it's going to be $500 billion, et cetera, to do it." Dan Quayle quietly headed up a study group. He was head of the Space Council at that time.
 
 [00:45:52] Art Bell:  
 Right.
@@ -1369,7 +1393,19 @@ Okay.
 If you have organisms, what's the first thing an organism has to do to stay alive?
 
 [01:12:22] Art Bell:  
-Well, it has to stay alive. First thing, it has to eat. I guess exactly. Yeah.
+Well, it has to- to stay alive?
+
+[01:12:24] Richard C. Hoagland:  
+First thing.
+
+[01:12:25] Art Bell:  
+It has to eat, I guess.
+
+[01:12:26] Richard C. Hoagland:  
+Exactly.
+
+[01:12:27] Art Bell:  
+Yeah.
 
 [01:12:27] Richard C. Hoagland:  
 So if you've got a worm.

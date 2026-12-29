@@ -774,8 +774,8 @@ This one is undiscovered.
 [00:53:34] Art Bell:  
 Where are you going to post this on your website, brother? Not mine.
 
-[00:53:37] Edward A. Dames:  
-I'm going to give it to you right now.
+[00:53:36] Edward A. Dames:  
+I'm gonna- I'm gonna- I'm going to give it to you right now.
 
 [00:53:38] Art Bell:  
 No, no, no, no. This is what kind of land is this?
@@ -1339,9 +1339,12 @@ When it comes down to individuals, when we're dealing with an individual, whethe
 Well, I do know that people get very emotional about things. I get the emails from the listeners, and you know that they do say some of that. So,
 
 [01:33:30] Edward A. Dames:  
-Yeah, the gold and the predictions-they're very glamorous, and the people are watching those closely. But they're watching the missing children cases that we do for the wrong reason. And I don't care about taking hits in other arenas, but this is a very, as you know, missing children is a very, very important thing to me, and I just don't feel comfortable any longer talking about that publicly. We'll let whatever the press does with it; they can do that. Yes, we're bringing closure to a missing child's case in March when the snow melts in a particular area. Yes, we're going to roll up the BTK killer in Wichita, Kansas, and we will. I'm personally flying in to handle that one, but I'm not going to talk about it. I'm going. I'll just let you see the results. Okay.
+Yeah, the gold and the predictions-they're very glamorous, and the people are watching those closely. But they're watching the missing children cases that we do for the wrong reason. And I don't care about taking hits in other arenas, but this is a very, as you know, missing children is a very, very important thing to me, and I just don't feel comfortable any longer talking about that publicly. We'll let whatever the press does with it; they can do that. Yes, we're bringing closure to a missing child's case in March when the snow melts in a particular area. Yes, we're going to roll up the BTK killer in Wichita, Kansas, and we will. I'm personally flying in to handle that one, but I'm not going to talk about it. I'm going. I'll just let you see the results.
 
 [01:34:24] Art Bell:  
+Okay.
+
+[01:34:24] Edward A. Dames:  
 You'll see them.
 
 [01:34:25] Art Bell:  
@@ -1810,10 +1813,10 @@ Yeah, well, a pilot's head sticks up far enough so that you know you can hit him
 You can hit him. Can you bring down an airplane, disable a pilot with a laser?
 
 [02:02:51] Edward A. Dames:  
-You bet. Yeah, the Russians-they really did this. I mean, there are open-
+You bet. Yeah, the Russians-they really did this. I mean, there are open-source-
 
 [02:02:54] Art Bell:  
-I remember now. Listen, I remember the open-source stories about incidents over some Pacific Islands years ago.
+I- I remember. Oh, now listen, I remember the open-source stories about incidents over some Pacific Islands years ago.
 
 [02:03:03] Edward A. Dames:  
 Unfortunately, though the pilots didn't know because the Soviets used a carbon dioxide laser, very powerful. That goes right to the optic nerve, and you never see it.

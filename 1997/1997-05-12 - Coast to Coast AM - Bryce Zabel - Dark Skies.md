@@ -113,7 +113,10 @@ It's not the end of the line when you have international success because we are 
 Well, if you're pulling 20 shares in Britain where they're running it consecutively as it should be run, I would say there's definite hope.
 
 [00:10:34] Bryce Zabel:  
-There, you know, I know a lot. I've had some friends today call and say, "Gee, I'm really sorry to hear what happened." And the point is, the fans and myself, we've all been expecting this. We knew this was coming weeks ago. I mean, let's face it. When someone puts you in a nine-week preemption, that's pretty much you know you don't need to end of the line.
+There, you know, I know a lot. I've had some friends today call and say, "Gee, I'm really sorry to hear what happened." And the point is, the fans and myself, we've all been expecting this. We knew this was coming weeks ago. I mean, let's face it. When someone puts you in a nine-week preemption, that's pretty much, you know, you don't need to-
+
+[00:10:51] Art Bell:  
+End of the line.
 
 [00:10:52] Bryce Zabel:  
 Yeah, I don't think you need a newspaper headline to tell you what's happening. So we've been planning all along how to take the show on the road. And I have to tell you, I am quite heartened by what's going on. And I owe it all to the internet. Not only has the network situation changed, but the internet has allowed fans of television series to get together.
@@ -170,10 +173,10 @@ And if not, I'll do that right after the show.
 Okay.
 
 [00:14:36] Art Bell:  
-All right, and we will get it on the page, and then everybody can go up there and write an appropriate letter. And you're right, letters help. You can dump a big basket of them on somebody's desk,
+All right, and we will get it on the page, and then everybody can go up there and write an appropriate letter. And you're right, letters help. You can dump a big basket of them on somebody's desk, and it's very impressive.
 
 [00:14:47] Bryce Zabel:  
-And it's very impressive. Yeah, it it I think it gets their attention, and the thing is, just we have I actually haven't whined about the reasons too much. Let me just make a couple of quick hits that people can use in their letters. We did not fail on NBC because we were a bad show and people didn't want to watch. They put us on Saturday nights, which is historically the worst viewing night in all of television. They put us on at eight o'clock, which is the worst time slot on the worst night, and they put us on in a time slot where we were inappropriate. I mean, at eight o'clock at night is not when people are watching Dark Skies or should. It's got a lot of adult material in it.
+Yeah, it it I think it gets their attention, and the thing is, just we have I actually haven't whined about the reasons too much. Let me just make a couple of quick hits that people can use in their letters. We did not fail on NBC because we were a bad show and people didn't want to watch. They put us on Saturday nights, which is historically the worst viewing night in all of television. They put us on at eight o'clock, which is the worst time slot on the worst night, and they put us on in a time slot where we were inappropriate. I mean, at eight o'clock at night is not when people are watching Dark Skies or should. It's got a lot of adult material in it.
 
 [00:15:25] Art Bell:  
 May I ask you a question?
@@ -203,7 +206,13 @@ Anything but sit home and watch your TV or at least watch regular television pro
 Well, let me tell you, Bryce.
 
 [00:16:31] Art Bell:  
-Syndication is also not, by any means, is not out of consideration. And the reason I say this is, Strange Universe is doing quite well. Absolutely. And they're aired at midnight or twelve thirty or one o'clock in the morning in a lot of markets, and it just works fine.
+Syndication is also not, by any means, is not out of consideration. And the reason I say this is, Strange Universe is doing quite well.
+
+[00:16:42] Bryce Zabel:  
+Absolutely.
+
+[00:16:42] Art Bell:  
+And they're aired at midnight or twelve thirty or one o'clock in the morning in a lot of markets, and it just works fine.
 
 [00:16:49] Bryce Zabel:  
 I think syndication is a grand idea. You know, yesterday I flew back from a sci-fi convention next to J. Michael Straczynski, who's the executive producer of Babylon Five, which is syndicated. And I asked him how many people actually watch his show in a given week, and considering it's in all the different time slots, they think around 15 million people might watch it. Well, that's terrific. I go for those numbers any day.
@@ -638,7 +647,13 @@ Well, I think reasonably we could say that UPN is a very strong possibility beca
 What about networks in general, Bryce? They're getting in increasingly more trouble all the time. Their share is dropping as a general rule, isn't it?
 
 [00:40:29] Bryce Zabel:  
-Yep, that's so true, and that's also, I think, possibly one of the ways that we'll save ourselves. There's just a lot of other customers out there because there aren't just three networks. The big three are way, way down, but that-that's-that's good news for diversity of product. Yes, it is. One of the things that even HBO and Showtime are doing their own shows right now, and that's really, in fact, I mean, let's face it. If I had a creative place where you'd want to put Dark Skies, it would be on, say, Showtime, where they do Outer Limits or Poltergeist, because you could at least push the limits. The same for HBO. I mean, on cable, you can. Oh, there's a lot more. A lot of things you could do that you couldn't do on NBC. Although I have to say, there were certain episodes that we did, like the Warren Omission, where we talked about, you know, the whole Kennedy assassination, Roswell, Warren Commission testimony, and I found myself just shaking my head, saying, "I can't believe a national network is going to put this on the air," but they did. We even had Norman Schwarzkopf as a member of Majestic Twelve, and never heard a peep from anybody about it.
+Yep, that's so true, and that's also, I think, possibly one of the ways that we'll save ourselves. There's just a lot of other customers out there because there aren't just three networks. The big three are way, way down, but that-that's-that's good news for diversity of product.
+
+[00:40:47] Art Bell:  
+Yes, it is.
+
+[00:40:47] Bryce Zabel:  
+One of the things that even HBO and Showtime are doing their own shows right now, and that's really, in fact, I mean, let's face it. If I had a creative place where you'd want to put Dark Skies, it would be on, say, Showtime, where they do Outer Limits or Poltergeist, because you could at least push the limits. The same for HBO. I mean, on cable, you can. Oh, there's a lot more. A lot of things you could do that you couldn't do on NBC. Although I have to say, there were certain episodes that we did, like the Warren Omission, where we talked about, you know, the whole Kennedy assassination, Roswell, Warren Commission testimony, and I found myself just shaking my head, saying, "I can't believe a national network is going to put this on the air," but they did. We even had Norman Schwarzkopf as a member of Majestic Twelve, and never heard a peep from anybody about it.
 
 [00:41:36] Art Bell:  
 Interesting. Well, all right, Bryce. I want to thank you for coming on. I suspect that Dark Skies is far from done. So, though it may seem like a dark day, tomorrow's bound to be better. And you watch all the response.

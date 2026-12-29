@@ -1005,16 +1005,10 @@ Are there examples we can point to where such a policy is in place and working w
 Well, everyone talks about the Netherlands. You know, legal prostitution, lowest AIDS rate in Europe, legal heroin, lowest heroin addiction rate in Europe, no prison building going on. Young people are using cannabis. Yes, they are not using hard drugs. The connection between the soft and hard drugs seems to have been broken by legalization there. But our own drug czar completely distorted the Dutch position in public statements to the point where he later had to publicly retract what he said.
 
 [01:56:51] Art Bell:  
-I know. It was horrible.
+I know. It was horrible. It was absolutely horrible.
 
 [01:56:53] Terence McKenna:  
-Yeah.
-
-[01:56:53] Art Bell:  
-It was absolutely horrible.
-
-[01:56:55] Terence McKenna:  
-It was a disgrace.
+Yeah, it was just a disgrace.
 
 [01:56:55] Art Bell:  
 All right, hold on, Terence. We're at the bottom of the hour already. As I confidently say, maybe our power now will stick with us. It is true, our drug czar said so many just flat untruths with regard to what happened there that he had to retract them. It just- It's simply untrue. And yet we continue to maintain this fear-based regulation and law that comes from Washington nonstop. I wonder why. I'm Art Bell. This is Coast to Coast AM.
@@ -1839,10 +1833,22 @@ I went through Vacaville and another state mental institution in California. The
 And then when were you in Vacaville?
 
 [02:57:56] Caller 18:  
-I was in from '90- Let's see here, '91 until '94.
+I was in from '90- Let's see here, '91.
+
+[02:58:02] Terence McKenna:  
+Uh-huh.
+
+[02:58:03] Caller 18:  
+Until '94.
 
 [02:58:09] Terence McKenna:  
-So that was well after all these things that were charged about the '60s. But I'm sure you know all this work goes on. I mean, as Art said, these black budget agencies wouldn't be fulfilling the taxpayers' mandate if they weren't pursuing all these horrifying technologies and possibilities. This is always the argument.
+So that was
+
+[02:58:10] Caller 18:  
+'95.
+
+[02:58:10] Terence McKenna:  
+well after all these things that were charged about the '60s. But I'm sure you know all this work goes on. I mean, as Art said, these black budget agencies wouldn't be fulfilling the taxpayers' mandate if they weren't pursuing all these horrifying technologies and possibilities. This is always the argument.
 
 [02:58:31] Caller 18:  
 Yes, they continually do their little tricks and tricks of the trade. I was very aware of it due to some connections that I had prior to going in, and that's one of the reasons that I was in. And they, in fact, held me 6.5 years illegally without due process of law.

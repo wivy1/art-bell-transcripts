@@ -131,10 +131,10 @@ Okay.
 Now it was several hundred years ago when this was first noticed. Shortly after Galileo discovered there were sunspots, other astronomers coming after him noticed that there was sunspot activity which was quasi regular. That the sun was not blemish free as the church had been teaching, but in fact there were spots in heaven. There were spots on the sun, and you could actually use them to measure how fast the sun rotated. The spots at the equator go around in about 27 days. The spots at about you know 30 or 40 degrees latitude north and south go around in a much slower period, relatively speaking,
 
 [00:04:30] Art Bell:  
-Makes sense. Around
+Makes sense, sure.
 
 [00:04:31] Richard C. Hoagland:  
-30 days,
+Around 30 days,
 
 [00:04:32] Art Bell:  
 Sure,
@@ -377,10 +377,10 @@ Right,
 Like a spinning metallic spacecraft,
 
 [00:14:07] Art Bell:  
-Right, with
+Right.
 
 [00:14:08] Richard C. Hoagland:  
-Highly sensitive solid state chips and components and spinning gyros, in other words, quivering bundle of finely tuned high-tech hardware.
+With highly sensitive solid state chips and components and spinning gyros, in other words, quivering bundle of finely tuned high-tech hardware.
 
 [00:14:20] Art Bell:  
 Something like a satellite, say.
@@ -401,10 +401,10 @@ Well, Telstar-
 It will cause all kinds of havoc with finely tuned satellite hardware in space.
 
 [00:14:49] Art Bell:  
-Right. Telstar 401 was lost along with, I guess, a couple of military satellites when with a more minor occurrence than this not long ago. How... I guess it's anybody's guess, Richard. It could either come and be relatively harmless, or it could be very harmful to satellites. Which well,
+Right. Telstar 401 was lost along with, I guess, a couple of military satellites when with a more minor occurrence than this not long ago. How... I guess it's anybody's guess, Richard. It could either come and be relatively harmless, or it could be very harmful to satellites. Which is more-
 
 [00:15:08] Richard C. Hoagland:  
-I think the folks in the know know exactly how harmful, and they're not telling us, and that is bad news. That tells me that they're not being candid, and the fact that WWV four days after this event is not saying a damn thing about it indicates your government is not playing straight with you. If you wanted a more definitive example of how folks, when they get news they don't think we can handle, don't tell us the truth, that's a quintessence example.
+Well, I think the folks in the know know exactly how harmful, and they're not telling us, and that is bad news. That tells me that they're not being candid, and the fact that WWV four days after this event is not saying a damn thing about it indicates your government is not playing straight with you. If you wanted a more definitive example of how folks, when they get news they don't think we can handle, don't tell us the truth, that's a quintessence example.
 
 [00:15:33] Art Bell:  
 It absolutely was amazing. I mean, at eighteen past the hour, they forecast 24 hours ahead, and it's my understanding this is due to hit tomorrow, right?
@@ -443,16 +443,16 @@ At the margins, yeah.
 Yes, at the margins. So, all right. The fact that they're not saying anything. The fact that John Holliman actually got on and said, "We thought you ought to know."
 
 [00:16:37] Art Bell:  
-Yeah,
+Yeah, yeah.
 
-[00:16:37] Richard C. Hoagland:  
-Yeah. I thought was very telling.
+[00:16:38] Richard C. Hoagland:  
+I thought was very telling.
 
 [00:16:39] Art Bell:  
-Oh, it was a very serious
+Oh, it was a very serious report.
 
 [00:16:41] Richard C. Hoagland:  
-Report. NASA is scrambling to put together a press conference for sometime tomorrow. So you know that they're wanting to get on the side of the angels and say, "Oh, we were up front."
+NASA is scrambling to put together a press conference for sometime tomorrow. So you know that they're wanting to get on the side of the angels and say, "Oh, we were up front."
 
 [00:16:48] Art Bell:  
 NASA will have a press conference tomorrow.
@@ -527,10 +527,22 @@ Which moves at about 500 miles per second. It's an extremely thin. I mean, we're
 Yeah, but I've heard that spacecraft could be propelled by it.
 
 [00:20:33] Richard C. Hoagland:  
-No, that's light pressure. That is actual photon pressure from the light of the sun, solar wind, stuff like that.
+No, that's light pressure. That is actual photon pressure
+
+[00:20:37] Art Bell:  
+Oh.
+
+[00:20:38] Richard C. Hoagland:  
+From the light of the sun.
+
+[00:20:39] Art Bell:  
+Not solar wind. Okay.
+
+[00:20:39] Richard C. Hoagland:  
+Solar sails, stuff like that. All right?
 
 [00:20:41] Art Bell:  
-All right. Yeah, right.
+Yeah, right.
 
 [00:20:41] Richard C. Hoagland:  
 The solar wind is what's causing the blue ion tails to stream out behind Hale-Bopp. It's the interaction with the literal electrified atmosphere of the sun moving outward at in excess of escape velocity, which you can see near the sun during a solar eclipse as that pearly glow around the sun.
@@ -893,10 +905,16 @@ They have a what's called a storm cellar.
 Okay.
 
 [00:30:51] Richard C. Hoagland:  
-And it's basically a protected part of the center of the ship of the space station, surrounded by water tanks and other stuff which absorb protons and
+And it's basically a protected part of the center of the ship of the space station, surrounded by
 
-[00:31:02] Art Bell:  
-Electrons. Oh, I was going to say like the thing that the dentist puts in your lap when he takes pictures of your teeth.
+[00:30:57] Art Bell:  
+Right.
+
+[00:30:58] Richard C. Hoagland:  
+Water tanks and other stuff which absorb protons and electrons.
+
+[00:31:03] Art Bell:  
+Oh, I was going to say like the thing that the dentist puts in your lap when he takes pictures of your teeth.
 
 [00:31:08] Richard C. Hoagland:  
 Well, no, it. Well, part of it is metal, part of it's lead, but most of it is basically consumables and water. Water is an excellent absorber of this kind of particle radiation.
@@ -917,13 +935,16 @@ In the article. Isn't that interesting? I almost feel like Church Lady.
 Isn't that
 
 [00:32:43] Richard C. Hoagland:  
-Interesting? Leon Jaroff has had it out for this investigation from the beginning. When I was many years ago when we started this, I took Dr. David Webb, who was a member of President Reagan's Space Advisory Council, to New York to meet with Walter Cronkite to brief him his first briefing in person by me on the Mars
+Interesting? Leon Jaroff has had it out for this investigation from the beginning. When I was many years ago when we started this, I took Dr. David Webb, who was a member of President Reagan's Space Advisory Council, to New York to meet with Walter Cronkite to brief him his first briefing in person by me on the Mars investigation.
 
 [00:33:07] Art Bell:  
-Investigation.
+Mm-hmm.
 
 [00:33:07] Richard C. Hoagland:  
 And that same afternoon, we went across the street to Time Magazine to sit down with Leon Jaroff, their science editor,
+
+[00:33:15] Art Bell:  
+Mm-hmm.
 
 [00:33:15] Richard C. Hoagland:  
 And to brief him on our investigation. Jaroff subsequently wrote the most incredible hit piece on me in Time Magazine. This is like 10 years ago, something like that. That's when I knew that the deck was stacked when it was not an honest level playing field that somebody had it in for even asking the wrong question.
