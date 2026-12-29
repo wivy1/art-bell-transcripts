@@ -1328,7 +1328,7 @@ Sounds like that. It kind of sounds like a bunch of crap.
 Well, no, it's actually something that's been practiced in China for centuries.
 
 [02:00:59] Art Bell:  
-I know. To I mean, to the average American, it's not big baloney. I mean, the placement of things affects everything.
+I know. To I mean, to the average American, it's all baloney. I mean, the placement of things affects everything.
 
 [02:01:07] Neil Slade:  
 Well, I'll give you a good example, and I think most people could relate to this. Do you ever walk into your house when it was when things were just thrown all over the place, and things were scattered, and you didn't know where anything was, and you have got clothes that are thrown on the floor?
