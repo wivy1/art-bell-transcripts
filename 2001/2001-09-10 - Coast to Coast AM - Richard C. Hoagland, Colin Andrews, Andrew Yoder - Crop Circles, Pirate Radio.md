@@ -674,13 +674,13 @@ Right.
 Only inside the four satellites and marginally outside on the right-hand side of each of those satellites. So effectively, what we had when this was mapped out, all of the readings were mapped out. It showed us that there were magnetic dipoles underground in each of those satellite crop circles, or above in the air, and those that was measured whilst the crop circle was there, and again when it was harvested. So effectively, we'll be showing and sharing those results in great detail this weekend. But here we have another extraordinary anomaly. Completely, we cannot account for it, short of excavating that field, which might I guess come to that.
 
 [00:45:33] Art Bell:  
-Well, Colin, I've got a BBC story here in which you're quoted as saying that magnetism may account for the rest, those that are not fake, which display a simplicity of form compared with elaborate, beautiful patterns of the "hoaxes." Did you say that?
+Well, Colin, I've got a BBC story here in which you're quoted as saying that magnetism may account for the rest, those that are not fake, which display a simplicity of form compared with elaborate, beautiful patterns of the, quote, hoaxes, end quote. Did you say that?
 
 [00:45:51] Colin Andrews:  
-I guess I was very, very close to that.
+I guess I was very, very close to that, certainly.
 
 [00:45:54] Art Bell:  
-It's from the BBC. Yeah, it's from the BBC. So, in other words, I could imagine with those old, beautiful circles, these incredible circles that Mother Earth somehow could have done it. But the problem is now we've got a face and we've got an answer to a deep space message.
+That's from the BB- Yeah, it's from the BBC. So, in other words, I could imagine with those old, beautiful circles, these incredible circles that Mother Earth somehow could have done it. But the problem is now we've got a face and we've got an answer to a deep space message.
 
 [00:46:11] Colin Andrews:  
 Yes,

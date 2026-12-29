@@ -376,7 +376,13 @@ In front of my eyes. Five minutes after, everybody in the dormitory knew I'd see
 Well, there are two types after an experience like that. One is like you can't keep your mouth shut; going to have to tell everybody in sight just to feel better about it. And the other is, "I'm never telling anybody about this. I'm going to go have a little nap, and I'm going to see my future."
 
 [00:28:53] Caller 6:  
-Well, I lived across the field from General Blackjack's old house, Blackjack Pershing. Yes. And there were reports of lights and stuff in that building, his old house. And I had never believed anything until that soldier reported to me. Well, here's that was amazing.
+Well, I lived across the field from General Blackjack's old house, Blackjack Pershing.
+
+[00:28:58] Art Bell:  
+Yes.
+
+[00:28:59] Caller 6:  
+And there were reports of lights and stuff in that building, his old house. And I had never believed anything until that soldier reported to me. Well, here's that was amazing.
 
 [00:29:09] Art Bell:  
 Here's something that I've thought an awful lot about, and that is about battlefields. I too was in the Air Force to pile on here, and during Vietnam, and a lot of people died. And you know, there are a lot of ghosts on battlefields. And I've been- what if a ghost is really a human soul still here on Earth, then there would be in my mind zero righteousness in the world and a very unfair God to take any soldier who had died in defense of his country and keep him trapped, keep his soul trapped on Earth.
@@ -2404,7 +2410,13 @@ You know, let me tell you something. There are haunted houses. I really haven't 
 Oh, really?
 
 [02:15:36] Art Bell:  
-Yeah, right here. Of course, doesn't it figure right in my own little town? Of course. I mean, why not? It seems to happen everywhere else, so it might as well be here in my own hometown. And here you are, my final caller, with a haunting in Pahrump.
+Yeah, right here. Of course, doesn't it figure right in my own little town?
+
+[02:15:42] Caller 31:  
+Of course.
+
+[02:15:45] Art Bell:  
+I mean, why not? It seems to happen everywhere else, so it might as well be here in my own hometown. And here you are, my final caller, with a haunting in Pahrump.
 
 [02:15:54] Caller 31:  
 Yeah, and well, that's the only one I knew about. I lived there for about six years, and that's the only one I knew about happening in there.

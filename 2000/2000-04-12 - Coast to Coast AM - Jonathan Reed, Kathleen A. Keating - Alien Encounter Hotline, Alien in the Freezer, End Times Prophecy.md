@@ -446,7 +446,13 @@ Is Link: An Extraterrestrial Odyssey.
 Link: An Extraterrestrial Odyssey. All right.
 
 [00:23:58] Jonathan Reed:  
-But I didn't come on here to sell the book. That's right. What I came on to say is that, you know, my encounter did change my life, as I'm sure it does many, many people who walk through these doors, and you can never again go back because once you've seen this, it changes you forever.
+But I didn't come on here to sell the book.
+
+[00:24:00] Art Bell:  
+That's all right.
+
+[00:24:00] Jonathan Reed:  
+What I came on to say is that, you know, my encounter did change my life, as I'm sure it does many, many people who walk through these doors, and you can never again go back because once you've seen this, it changes you forever.
 
 [00:24:19] Art Bell:  
 Forever, of course, it does.
@@ -1256,7 +1262,13 @@ If not more so, because she enticed you.
 Well, I'm a big fan of beautiful women, and I guess not in every case do I really wish I could go to bed with this woman, but I can appreciate the aesthetic beauty of a truly beautiful woman. I always have, and I think most men are that way.
 
 [01:09:06] Kathleen Keating:  
-Oh, I think so too. But I think that you know that it can lead to other things that you start thinking or doing when you're concentrating on that beautiful woman. And I think that's where it gets into a problem. I mean, it's normal to think, wow, you know, that's a good-looking guy or gal. You know, I think that's normal. But I, but what we're doing now, thoughts aside, our actions are really causing us penalties that are beyond our comprehension.
+Oh, I think so too. But I think that you know that it can lead to other things that you start thinking or doing when you're concentrating on that beautiful woman. And I think that's where it gets into a problem. I mean, it's normal to think, wow, you know, that's a good-looking guy or gal. You know,
+
+[01:09:22] Art Bell:  
+Mm-hmm.
+
+[01:09:22] Kathleen Keating:  
+I think that's normal. But I, but what we're doing now, thoughts aside, our actions are really causing us penalties that are beyond our comprehension.
 
 [01:09:32] Art Bell:  
 Actually, Kathleen, to be honest, there's been a change in me. Now, when I was in my 20s and early 30s, I think that the appreciation was went hand in hand with a wish to be in bed with that woman. As I have grown older, I've it's translated more into a deep appreciation for beauty than it has a call to action, so to speak.

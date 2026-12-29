@@ -1148,7 +1148,13 @@ I think
 You've sold me on the idea that a
 
 [01:16:45] Robert O. Dean:  
-CBS guy who's interested in the bottom line could recognize if he just looks at the market to see what's been going on with Stargate, Star Trek, all the rest of that, that the subject is a matter of great interest to the typical American.
+CBS guy who's interested in the bottom line
+
+[01:16:48] Art Bell:  
+Yeah.
+
+[01:16:48] Robert O. Dean:  
+Could recognize if he just looks at the market to see what's been going on with Stargate, Star Trek, all the rest of that, that the subject is a matter of great interest to the typical American.
 
 [01:17:00] Art Bell:  
 Okay, again, let me stop you. You've sold me.

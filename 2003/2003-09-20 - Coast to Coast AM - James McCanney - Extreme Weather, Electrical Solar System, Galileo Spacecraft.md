@@ -440,13 +440,13 @@ Almost 400 volts coming from where?
 That's the atmospheric vertical field. That's what Tesla pulled his energy from, and that's what we could be doing with our grid system. But absolutely, you have basically a small collector there, and the vertical electric field is quite large. It's just that we have a very good dielectric material called air, which holds that. Ultimately, the ionosphere, which we were talking about, up above us, at bay in a capacitor. So basically, we're sitting under a tremendous capacitor, and of course.
 
 [00:51:24] Art Bell:  
-So was Tesla right?
+So was was Tesla right?
 
 [00:51:26] James McCanney:  
-Absolutely.
+Absolutely. Absolutely.
 
 [00:51:28] Art Bell:  
-Absolutely. All right. Well, I'm going to quickly get out on a limb with you here. But if Tesla was right, if there is virtual free energy available, if energy can be transferred virtually through the air, two things he said, among others, then why the hell aren't we doing it? I mean, they-they the government ran in and grabbed everything Tesla had when he passed on and took it away. And if there really was a way to do this, why aren't we doing it?
+All right. Well, I'm going to quickly get out on a limb with you here. But if Tesla was right, if there is virtual free energy available, if energy can be transferred virtually through the air, two things he said, among others, then why the hell aren't we doing it? I mean, they-they the government ran in and grabbed everything Tesla had when he passed on and took it away. And if there really was a way to do this, why aren't we doing it?
 
 [00:51:54] James McCanney:  
 Because you can't make money on free energy. Pretty-that's pretty much it, as far as I understand.
@@ -1505,10 +1505,10 @@ Yeah, it's a big operation.
 But what have you done in the lab? I mean, what have you accomplished? A situation in which you produced more output than input?
 
 [02:05:05] James McCanney:  
-Well, let's put it this way: I've produced the discharge, yeah. But to have a sustainable system in in in the you know in a laboratory scenario, no, I cannot say that I've you know produced all of this.
+Well, let's put it this way: I've produced the discharge, yeah. But to have a sustainable system in in in the you know in a laboratory scenario, no, I cannot say that I've you know produced all of this. No.
 
-[02:05:23] Art Bell:  
-No. Okay. Can would you be capable of sitting right now and designing on paper or coming up with a device that would demonstrate that?
+[02:05:25] Art Bell:  
+Okay. Can would you be capable of sitting right now and designing on paper or coming up with a device that would demonstrate that?
 
 [02:05:35] James McCanney:  
 Oh, absolutely. Right. A Tesla oscillator is a tuned circuit, and so there's some variables that you have to adjust after you build it. But basically, yes, it's you would build the basic structure and then you'd have to tune it and modify some components like in a tuned oscillating circuit. Basically, you're matching the impedance of the coil

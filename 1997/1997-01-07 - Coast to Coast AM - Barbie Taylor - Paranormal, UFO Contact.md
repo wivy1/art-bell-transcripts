@@ -563,10 +563,10 @@ I mean, you know, it was asinine enough last night. I mean, after the guy took h
 Did you write it down?
 
 [00:55:25] Art Bell:  
-No.
+No, of course not.
 
 [00:55:26] Caller 3 (Jake):  
-Could you have something?
+Could use that for something.
 
 [00:55:27] Art Bell:  
 I could.

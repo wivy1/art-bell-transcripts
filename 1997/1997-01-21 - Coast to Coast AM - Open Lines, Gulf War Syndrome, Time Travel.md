@@ -4182,7 +4182,7 @@ Well, a defense lab engineer at Sandia National Laboratory has proposed that it 
 A methane bubble?
 
 [02:44:04] Caller 59:  
-Yes, sir. Venting from the ocean floor. He gave a sighting of a recent explosion in Australia, and I was wondering if maybe the picture that was taken with Jose Estanis Rodnick may have been, in fact, a methane bubble. I was wondering what you thought about it.
+Yes, sir. Venting from the ocean floor. He gave a sighting of a recent explosion in Australia, and I was wondering if maybe the picture that was taken with Jose Escamilla's rod next to it may have been, in fact, a methane bubble. I was wondering what you thought about it.
 
 [02:44:27] Art Bell:  
 That is an interesting theory. I will think about it and I will talk to others about it. Basically, the ocean having gas. Yep. All right. Thank you very much. I would suppose scientifically something like that is possible. I don't know. I have been doing a lot of thinking about that. What about that object that traversed the upper atmosphere at one, one hundredth the speed of light. What if something like that were to connect with an airplane in flight? I don't know. I suppose the NTSB is beginning to embrace some pretty wild theories because they have no absolute evidence yet. West of the Rockies, you're on the air. Hi.
@@ -4795,8 +4795,8 @@ Yeah, I can barely hear you too.
 [03:05:12] Art Bell:  
 Ah, very odd. All right. Well, anyway.
 
-[03:05:16] Caller 66 (Todd):  
-Yeah. Anyhow, like the whole system that we have now, I think the quickening is like a the Earth way of getting rid of it, and like the end of the world won't be the end of the Earth, but just the end of this system that we have.
+[03:05:15] Caller 66 (Todd):  
+All right. Yeah, but anyhow, like the whole system that we have now, I think the quickening is like the Earth's way of getting rid of it, and like the end of the world won't be the end of the Earth, but just the end of this system that we have.
 
 [03:05:29] Art Bell:  
 Well, effectively for us, it's the end, right? In other words, if the world keeps going around and renews itself eventually, but we're not here to observe that. To us, it has ended.

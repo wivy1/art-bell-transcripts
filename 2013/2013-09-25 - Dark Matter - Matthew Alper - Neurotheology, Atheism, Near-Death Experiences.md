@@ -779,7 +779,19 @@ Right. Well, first of all, I mean, generally that with organic psychosyndromes, 
 Oh come on, we're nothing but chemistry.
 
 [01:20:37] Matthew Alper:  
-But that's not how it happened to me anyway. It's not like I had a bad LSD trip and suddenly I woke up and I was an atheist one day. No, I when I finally came out of this bad trip with the help of psychopharmacological drugs, you know, I was basically restored to my old self, which was a guy who was questioning, and I continued to question thereafter. But I now had a little bit more information about how the brain works and the chemistry of the brain. So, yeah.
+But that's not how it happened to me anyway. It's not like I had a bad LSD trip and suddenly I woke up and I was an atheist one day. No, I when I finally came out of this bad trip.
+
+[01:20:48] Art Bell:  
+Yes.
+
+[01:20:48] Matthew Alper:  
+With the help of psychopharmacological drugs.
+
+[01:20:54] Art Bell:  
+Right.
+
+[01:20:55] Matthew Alper:  
+You know, I was basically restored to my old self, which was a guy who was questioning, and I continued to question thereafter. But I now had a little bit more information about how the brain works and the chemistry of the brain. So, yeah.
 
 [01:21:10] Art Bell:  
 So why I had to ask?
@@ -2138,7 +2150,13 @@ Well.
 So certainly you see the chest. You see the chest stop moving up and down, and-
 
 [03:01:43] Caller 10:  
-But that happened. That happened many a time. This was over 14 days. Pancreatic cancer, and so you know. But we always knew. Okay, he's there, and like I said, I'm agnostic. I really don't. But these things make me stop and go.
+But that happened. That happened many a time. This was over 14 days. Pancreatic cancer.
+
+[03:01:48] Matthew Alper:  
+Okay.
+
+[03:01:50] Caller 10:  
+And so you know. But we always knew. Okay, he's there, and like I said, I'm agnostic. I really don't. But these things make me stop and go.
 
 [03:01:59] Art Bell:  
 Okay. Are you saying that when he actually did finally die, there was a difference that you detected? In other words, soul leaving the body, whatever.
@@ -2466,7 +2484,7 @@ Molecules at work.
 Yes, my name is Jordan. I called earlier. I wanted to talk about psychic ability.
 
 [03:24:05] Art Bell:  
-No, one call per customer, Jordan. My goodness gracious, all those people you got in place. You're on the air with Matthew Alper. Hello.
+No, one call per customer, Jordan. My goodness gracious, all those people, you got in twice. You're on the air with Matthew Alper. Hello.
 
 [03:24:15] Caller 16 (James):  
 Hello, this is James. I'm a- Hold on, let me turn my radio off.

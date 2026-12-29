@@ -1264,8 +1264,8 @@ A controllable amount.
 [01:35:25] James McCanney:  
 A controllable amount, exactly.
 
-[01:35:27] Art Bell:  
-Yes. And so the size of the hole drilled in the ionosphere by such a tower would determine the amount of voltage and current energy, in other words, that that he received.
+[01:35:26] Art Bell:  
+Yeah. Yes. And so the size of the hole drilled in the ionosphere by such a tower would determine the amount of voltage and current energy, in other words, that that he received.
 
 [01:35:39] James McCanney:  
 Right. And another big factor, which I've discovered, in addition to what Tesla did, is that in the temperate climates, the ionospheric belts move easterly, and the ions, the positively charged ions, are up in the ionosphere. Around the equator, the ion belt up there is literally electrons, and it moves westerly, and that's far more efficient to tap into that one than it is the temperate climate belts, which move easterly.

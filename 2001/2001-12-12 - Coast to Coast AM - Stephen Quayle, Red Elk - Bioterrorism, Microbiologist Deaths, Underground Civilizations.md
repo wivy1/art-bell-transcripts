@@ -953,7 +953,13 @@ As light.
 Yeah, as our night. It.
 
 [01:08:12] Art Bell:  
-Oh, that's right. Why? Well, I do. We've got the moon, we've got the sun, and the daytime moon. Who do they? But it's some. It has to be something.
+Oh, that's right. Why? Well, I do. We've got the moon, we've got the sun, and the daytime moon.
+
+[01:08:17] Red Elk:  
+Who do they?
+
+[01:08:19] Art Bell:  
+But it's some- It has to be something.
 
 [01:08:22] Red Elk:  
 It was God made, but the little God made. You know, it was from the beings. There was a reason to do this. Yet, a long time ago, first off, Lucifer came, all right, and he drilled a few holes, and he went down to where he wanted to go. And then, right behind him, you know, in time, Lucifer he spread out with his commanders, his angels, and stuff over all the galaxies, over all the universes, even the dimensions with other galaxies and universes. In time, again, understand we're speaking time that we're not familiar with a thousand years is but a blink of the eye,
@@ -1280,7 +1286,13 @@ Pardon me, no, oh no, no, huh? It'd just be safer for somebody from falling into
 Sure.
 
 [01:33:25] Red Elk:  
-Anyway, she watched three of these things walk in the road in front of her at night, and just start walking down, down, down, right through those, right through the road. Right. I know what these people are.
+Anyway, she watched three of these things walk in the road in front of her at night, and just start walking down, down, down, right through those, right through the road.
+
+[01:33:35] Art Bell:  
+Right through-
+
+[01:33:35] Red Elk:  
+And I, I know what these people are.
 
 [01:33:37] Art Bell:  
 Right through the road.
@@ -1964,10 +1976,10 @@ Hi. I was interested, Red Elk, in finding out. Was your father a chief in Orange
 My father, honey, was a drunk from Dakota.
 
 [02:14:42] Caller 2 (Carol):  
-Oh. And he was
+Oh.
 
-[02:14:44] Red Elk:  
-White.
+[02:14:43] Red Elk:  
+And he was white.
 
 [02:14:45] Caller 2 (Carol):  
 Oh. Okay. I'm sorry. I just thought maybe.

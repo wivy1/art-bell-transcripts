@@ -560,10 +560,10 @@ Oh well, that's well said. Yes. All right. Suppose I, at my late age now I'm 50.
 Well, the thing is, and this is an answer that not many people are going to like, especially people who are experiencing this. I have yet to find one thing that people say works to prevent an abduction that actually does prevent the abduction.
 
 [00:38:42] Art Bell:  
-I've heard of a million things. Run video recorders all night. So that
+I've heard of a million things. Run video recorders all night. So that-
 
 [00:38:46] Michelle LaVigne:  
-The people I know who've tried that have sleptwalked in the middle of the night and shut off their video recorders.
+Well, the people I know who've tried that have sleptwalked in the middle of the night and shut off their video recorders.
 
 [00:38:51] Art Bell:  
 Yeah.
@@ -764,10 +764,10 @@ Has it ever been an official cause for divorce that you know of?
 Officially, I I don't know I don't know if it would be the actually officially, but I have seen some marriages break up over it.
 
 [00:50:42] Art Bell:  
-I can imagine actually, and I've
+I can imagine, actually.
 
 [00:50:44] Michelle LaVigne:  
-Also seen some marriages actually make it through the struggle and come out better on the other side.
+Mm-hmm. And I've also seen some marriages actually make it through the struggle and come out better on the other side.
 
 [00:50:48] Art Bell:  
 All right, could you ask your guest? This is a tough one. If she's ever bothered to document for the rest of it, something along the line of say proof, proof of alien existence, possibly videotaping the event, proof of her abductions, like grabbing some sort of instrument from the examining table, and you know, really, if it's true, is the most important story the human race will ever realize. So it is. It's a good question. Have you ever tried to grab something or obtain good hard proof, or do you have? Do you have it?

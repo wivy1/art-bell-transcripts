@@ -1358,7 +1358,7 @@ Well, I think she is very forceful about what she's saying. Now, when you say pe
 Yes, in part, and I think that most of the people who are telling somewhat outlandish stories are telling very good stories that, when all put together, they sound persuasive. And perhaps hers is not quite as polished in the rest of that, and that's the way it should be.
 
 [01:09:23] Art Bell:  
-Yeah, that's a fair comment. All right, and to Cynthia Turnage, Cynthia, actually, Cynthia, are you ready
+Yeah, that's a fair comment. All right, and to C. L. Turnage, Cynthia, actually, Cynthia, are you ready
 
 [01:09:33] Cynthia L. Turnage:  
 For what?

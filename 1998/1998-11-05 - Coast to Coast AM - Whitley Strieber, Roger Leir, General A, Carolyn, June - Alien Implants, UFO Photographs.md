@@ -921,7 +921,10 @@ Oh!
 Many times.
 
 [01:11:37] Art Bell:  
-I wish. Oh, really? I haven't even seen it once yet.
+God, I wish. Oh, really? And I haven't even seen it once yet.
+
+[01:11:39] Whitley Strieber:  
+It's not finished yet.
 
 [01:11:40] Roger Leir:  
 Well, Whitley, you are out there because I haven't seen even the rough cut.

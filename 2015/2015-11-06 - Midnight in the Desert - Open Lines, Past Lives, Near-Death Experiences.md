@@ -2572,7 +2572,13 @@ Not connected to you at all.
 No. And that seems significant to me in the sense that you've heard a name you've never heard of before.
 
 [02:16:57] Art Bell:  
-And then you find it. I've got it. Okay. Well, I don't think that that necessarily adds to the conversation of reincarnation, exactly. But it was a sort of an interesting story. In Las Vegas. You're on the air, Las Vegas. Yes, hello.
+And then you find it. I've got it. Okay. Well, I don't think that that necessarily adds to the conversation of reincarnation, exactly. But it was a sort of an interesting story. In Las Vegas. You're on the air, Las Vegas.
+
+[02:17:16] Caller 39 (Joe):  
+Hello, Art?
+
+[02:17:17] Art Bell:  
+Yes, hello.
 
 [02:17:19] Caller 39 (Joe):  
 Oh, good. This is Joe on the other side of the hill.
@@ -2584,10 +2590,10 @@ Right, got it.
 Okay. First, I want to compliment you. You're one of the very few hosts that actually say or say your piece about global warming, and I'm very proud of that. I'm very proud of you. Very few people, as you know, conservative talk radio, that this is all a myth. So I applaud you.
 
 [02:17:44] Art Bell:  
-Well, that's because most of talk radio is right wing politically. You're kidding me.
+Well, that's because most of talk radio is right wing politically.
 
-[02:17:49] Caller 39 (Joe):  
-I never thought.
+[02:17:48] Caller 39 (Joe):  
+You're kidding me. I never thought.
 
 [02:17:51] Art Bell:  
 Come on.

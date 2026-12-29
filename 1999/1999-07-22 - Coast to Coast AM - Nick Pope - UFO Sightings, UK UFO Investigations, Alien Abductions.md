@@ -1150,10 +1150,16 @@ Well, as a matter of fact, in behalf of NIDS, a Colonel John Alexander called in
 That's excellent. I'm so glad to hear that, and that allies with everything I know about NIDS and how responsibly they handle that.
 
 [01:38:45] Art Bell:  
-Absolutely, absolutely. So
+Absolutely.
+
+[01:38:45] Nick Pope:  
+That's good.
+
+[01:38:46] Art Bell:  
+Absolutely. So, so-
 
 [01:38:48] Nick Pope:  
-We need to establish open two-way conversation with the extraterrestrials. Then that's what we should really be aiming to do.
+Because we need to establish open two-way conversation with the extraterrestrials. Then that's what we should really be aiming to do.
 
 [01:38:56] Art Bell:  
 But you agree then that human relationships, the bonding, is something they're apparently very interested in.

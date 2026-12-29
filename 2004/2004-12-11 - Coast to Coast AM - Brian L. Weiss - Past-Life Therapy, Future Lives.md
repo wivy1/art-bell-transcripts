@@ -324,7 +324,13 @@ Right.
 Never got reported. We had a volcano erupt, ashfall in Anchorage. Never got reported. There was now there was a big hurricane in Florida at the time, so that's kind of understandable. Florida, a lot more population, but you know our media is telling us that we've only warmed up by one degree in 100 years. Don't worry. Some places in Alaska have warmed 9 degrees in the last 35 years. Not reported except CBS News. And so, and I lived in the - last state I lived in, Colorado, in Denver, and - never even owned a gun or fired a gun in her life. And they know it. She just happened to be in the car with the man who had killed the cop and the guy who killed himself. So they had to target her as the scapegoat. And everybody knows it. She can't get a pardon. No publicity in that nationally. If that had happened in L.A., it would be a big cause. All the celebrities.
 
 [00:31:14] Art Bell:  
-Well, actually, are you aware? Let's go back to all the trees that are dying in parts of Alaska and some of the strangest things going on. I know. I lived in Alaska in Anchorage for three years.
+Well, actually, are you aware? Let's go back to all the trees that are dying in
+
+[00:31:20] Caller 6:  
+Yes.
+
+[00:31:20] Art Bell:  
+in parts of Alaska and some of the strangest things going on. I know. I lived in Alaska in Anchorage for three years.
 
 [00:31:28] Caller 6:  
 Yes.
@@ -1375,7 +1381,13 @@ And I would presume `amazon.com` is one source, and is it on bookshelves around?
 Yes, it's in bookstores. It's certainly in Amazon and online, and it's easy to get that way. But it's published by the Free Press, Simon and Schuster, so it's in all the bookstores also. And that book, the title "Same Soul, Many Bodies," comes from a quote from Plotinus, the Roman philosopher, because it has a double meaning to me. The meaning, of course, in past lives and future lives is that it's the same soul, our soul, going into many bodies, coming back again and again.
 
 [02:15:51] Art Bell:  
-Is there any way to understand if the number of souls is finite, or are there new souls being created? You think? Oh, I'm sorry. You do think there are new ones?
+Is there any way to understand if the number of souls is finite, or are there new souls being created?
+
+[02:15:59] Brian L. Weiss:  
+I think there are new souls coming.
+
+[02:16:01] Art Bell:  
+You think? Oh, I'm sorry. You do think there are new ones?
 
 [02:16:05] Brian L. Weiss:  
 Yeah, that's the numbers thing again. The number of bodies keeps expanding here as the population increases. So souls are coming here from other dimensions, from other schools, however you want to describe it, and yet there's another mechanism too that's come up from time to time. That's the concept of souls splitting and having more than one, being in more than one body at the same time, and that's the other meaning of Plotinus's quote. Maybe there's just one soul, same soul, many bodies. That's energizing all of our bodies, and that we're really connected. And there's one kind of master consciousness. And to me, it both exists that we're individuated. We feel ourselves as individuals, and yet there's something that connects all of us. Also, so just like I'm talking to you now, I'm sitting in a chair.

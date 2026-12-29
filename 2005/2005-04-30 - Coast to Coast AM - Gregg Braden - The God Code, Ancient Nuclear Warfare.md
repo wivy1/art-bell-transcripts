@@ -341,10 +341,10 @@ Yes.
 Yes.
 
 [00:34:56] Caller 6:  
-Yes, as a gray American, and I gave it up, and then I ended up having twins, and I lived my life, and I've lived my life, and I've lived my life, and now the twins.
+Yes, as a gray American, and I gave it up, and then I ended up having twins, and I lived my life, and I've lived my life, and I've lived my life, and now the thing is, is that-
 
-[00:35:08] Art Bell:  
-Wait a minute, wait, wait, wait. Are the twins also alien, half alien?
+[00:35:06] Art Bell:  
+Well, are you, are you- wait a minute, wait, wait, wait, wait. Are the twins also alien, half alien?
 
 [00:35:12] Caller 6:  
 The twins have aliens that come to visit.
@@ -1609,11 +1609,17 @@ Yes, Vinny.
 [02:20:35] Caller 13 (Vinny):  
 And I think that if his research is going to be confirmed, he's making the fuel for two very controversial fires. First of all, Darwinism.
 
-[02:20:47] Art Bell:  
-Where'd you go? Where? Where'd you go, buddy? Let's try again. Are you there?
+[02:20:50] Art Bell:  
+Where'd he go?
+
+[02:20:51] Gregg Braden:  
+I don't know.
+
+[02:20:51] Art Bell:  
+Where- where'd you go, buddy? Let's try again. Are you there?
 
 [02:20:55] Caller 13 (Vinny):  
-I'm here.
+Yeah, I'm here.
 
 [02:20:55] Art Bell:  
 Oh, you are there. Good.

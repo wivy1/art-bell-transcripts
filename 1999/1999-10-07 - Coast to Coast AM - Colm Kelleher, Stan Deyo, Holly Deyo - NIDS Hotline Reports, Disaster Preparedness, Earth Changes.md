@@ -1701,10 +1701,10 @@ Well, I think did we hear they're fixing to outlaw colloidal silver as well.
 No, I hadn't heard that. No.
 
 [02:24:47] Holly Deyo:  
-Now we had that from some people that distribute it. That are they're into herbal remedies. It's looking to be put under FDA jurisdiction, and that it would not be obtainable through the net. Well,
+Now we had that from some people that distribute it. That are they're into herbal remedies. It's looking to be put under FDA jurisdiction, and that it would not be obtainable through the net, but-
 
 [02:25:00] Art Bell:  
-I noticed that in your book there are very simple instructions on how to make your own colloidal silver.
+Well, I noticed that in your book there are very simple instructions on how to make your own colloidal silver.
 
 [02:25:07] Holly Deyo:  
 That's the whole point. It is so simple to do yourself. Them outlawing it is just-it's ridiculous.
@@ -1773,13 +1773,13 @@ Those three objects might be the same three objects that were the subject of the
 Right.
 
 [02:27:20] Art Bell:  
-Yes. The answer is yes. That if you want to follow this train of thought, if you want to believe these rumors, that's probably the genesis of them. These objects that were spotted during the eclipse. Now, again, as far as I know, at this stage, nobody out there should treat this as anything more than just a really strong internet rumor. It's all over the place, and I don't want to get anybody overly concerned about it. But on the other hand, I think it's fair to report on something that is ripping its way through the internet. But I'm reporting on it in that way. I don't want to hear one person out there say, "I said this is going to happen," because I am not saying that. I'm saying it as a damn rumor. I hope it's a rumor. East of the Rockies, you're on the air with Stan and Holly Deyo.
+Yes. The answer is yes. That if you want to follow this train of thought, if you want to believe these rumors, that's probably the genesis of them. These objects that were spotted during the eclipse. Now, again, as far as I know, at this stage, nobody out there should treat this as anything more than just a really strong internet rumor. It's all over the place, and I don't want to get anybody overly concerned about it. But on the other hand, I think it's fair to report on something that is ripping its way through the internet. But I'm reporting on it in that way. I don't want to hear one person out there say, "I said this is going to happen," because I am not saying that. I'm saying it as a damn rumor. I hope it's a rumor. East of the Rockies, you're on the air with Stan and Holly Deyo. Hi.
 
 [02:28:12] Caller 5:  
-Hi.
+Hello.
 
 [02:28:12] Art Bell:  
-Hello. Hello.
+Hello.
 
 [02:28:13] Caller 5:  
 Hey, how's it going?

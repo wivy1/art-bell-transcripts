@@ -728,7 +728,13 @@ Okay.
 Now, why is it interesting? Well, the reason that's interesting is because, excuse me, if you can coat the outer surface with a layer of quantum dots, and there's a special trick for doing that, then all of a sudden you can dramatically increase the efficiency because you can fine tune the exact characteristic of light that's reaching into the layers that's actually doing the conversion. And so there are several companies now, including one in Canada that I'm working with or familiar with, that's actually perfecting this process. And you'll see patents in the next year or two where you have the quantum dot enhanced version.
 
 [00:58:16] Art Bell:  
-I've heard of the quantum dots, and I've heard of the Canadian firm, I believe, that is doing this. Yes. Are people becoming successful in getting patents on this?
+I've heard of the quantum dots, and I've heard of the Canadian firm, I believe, that is doing this.
+
+[00:58:21] Charles Ostman:  
+Yes.
+
+[00:58:22] Art Bell:  
+Are people becoming successful in getting patents on this?
 
 [00:58:26] Charles Ostman:  
 Yes, they are. And in fact, not to plug my event too much, but we're actually sponsored by a law firm, Townsend, Townsend and Crew, and they're one of the major law firms that's filing IP as we speak.
@@ -890,7 +896,13 @@ Cars,
 Yes, cars utilizing this kind of a material, then all of a sudden you have a much lighter vehicle, which is much stronger than the current vehicles could ever possibly be.
 
 [01:10:33] Art Bell:  
-Lighter, stronger, then much more efficient. Correct. Less fuel to make it go from A to B.
+Lighter, stronger, then much more efficient.
+
+[01:10:35] Charles Ostman:  
+Correct.
+
+[01:10:35] Art Bell:  
+Less fuel to make it go from A to B.
 
 [01:10:37] Charles Ostman:  
 That's exactly right. And let me walk down the path a little further, since we did ask the question. Another concept is lubrication. The less friction you have, the more you gain. And there's a tremendous amount of opportunity in nanoscale materials that can be used as replacements for current lubricants.
@@ -998,10 +1010,28 @@ No, I think I was asking about how far the battery itself-the creation of a nano
 There are several companies working on them as we speak. I'm probably going to be a little bit hesitant to give you an exact answer, but I would say, from what I can understand, probably about five to seven years when you start seeing commercial prototypes.
 
 [01:16:02] Art Bell:  
-All right, I understand there are already there's clothing on the market right now made by nanotechnology. Correct. Is that right? What does this clothing do that that my shirt or my pants don't do now?
+All right, I understand there are already there's clothing on the market right now
+
+[01:16:08] Charles Ostman:  
+Yes, indeed.
+
+[01:16:08] Art Bell:  
+made by nanotechnology.
+
+[01:16:10] Charles Ostman:  
+That's correct.
+
+[01:16:10] Art Bell:  
+Is that right? What does this clothing do that that my shirt or my pants don't do now?
 
 [01:16:16] Charles Ostman:  
-Okay, well, I have a friend in England. Her name is Jenny Tillotson, and she's actually been working on something. She has a company called Sensory Designs, and her approach is to actually build sensors right into the fabric of the clothing itself. Now, her first product actually is going to be, believe it or not, to detect pregnancy in women. But I'm not kidding. By by, thermally related. Really? It's actually been supported by a British pharmaceutical company.
+Okay, well, I have a friend in England. Her name is Jenny Tillotson, and she's actually been working on something. She has a company called Sensory Designs, and her approach is to actually build sensors right into the fabric of the clothing itself. Now, her first product actually is going to be, believe it or not, to detect pregnancy in women. But I'm not kidding. By by, thermally related.
+
+[01:16:37] Art Bell:  
+Really?
+
+[01:16:37] Charles Ostman:  
+It's actually been supported by a British pharmaceutical company.
 
 [01:16:40] Art Bell:  
 So what what happens? My God, that's incredible. So a woman has a dress on, yeah, and it decides that she's pregnant and begins and begins. Let me get this straight. Let me just guess. It begins to grow with the baby.
@@ -1316,7 +1346,37 @@ Maybe like in China, yeah,
 Where they don't really have environmental regulations or health or safety codes or any of this stuff at all-not that we would recognize them anyway-they don't have limitations. I use that word kind of carefully on how they judge the efficacy of these concepts.
 
 [01:36:36] Art Bell:  
-Let me tell you something real quick, Charles. I got a call this morning from Bob Crane. He's one of my advertisers. Sure. He's in Shenzhen, China, right now. He said, you can't breathe. Yeah, oh, I understand. He said that right now it's so bad that your eyes water, everything you have waters, you sneeze all the time. It's not. It's almost not breathable air for human beings.
+Let me tell you something real quick, Charles.
+
+[01:36:38] Charles Ostman:  
+Please.
+
+[01:36:38] Art Bell:  
+I got a call this morning from Bob Crane.
+
+[01:36:41] Charles Ostman:  
+Hmm.
+
+[01:36:41] Art Bell:  
+He's one of my advertisers.
+
+[01:36:43] Charles Ostman:  
+Sure.
+
+[01:36:43] Art Bell:  
+He's in Shenzhen, China, right now.
+
+[01:36:45] Charles Ostman:  
+Uh-huh.
+
+[01:36:46] Art Bell:  
+He said, you can't breathe.
+
+[01:36:48] Charles Ostman:  
+Yeah, oh, I understand.
+
+[01:36:49] Art Bell:  
+He said that right now it's so bad that your eyes water, everything you have waters, you sneeze all the time. It's not. It's almost not breathable air for human beings.
 
 [01:37:01] Charles Ostman:  
 I understand. In fact, it's kind of like Soylent Green, sort of in a way, already taking place in China.
@@ -1907,7 +1967,13 @@ Yes.
 Where? essentially, to be honest with you, AIDS was discussed. They didn't call it AIDS necessarily, but they said exactly what it would do.
 
 [02:06:10] Charles Ostman:  
-Yes, they wanted to be able to, in a control way, suppress the immune system. Yeah. And should they have found the virus available in a monkey with a little bit of modification to see if it could be spread to the human population, it's certainly a possibility. I won't deny that's not possible. I don't have any specific evidence, but I wouldn't rule it out. I couldn't, in good conscience, rule it out.
+Yes, they wanted to be able to, in a control way, suppress the immune system.
+
+[02:06:13] Art Bell:  
+Yeah.
+
+[02:06:14] Charles Ostman:  
+And should they have found the virus available in a monkey with a little bit of modification to see if it could be spread to the human population, it's certainly a possibility. I won't deny that's not possible. I don't have any specific evidence, but I wouldn't rule it out. I couldn't, in good conscience, rule it out.
 
 [02:06:30] Art Bell:  
 God.

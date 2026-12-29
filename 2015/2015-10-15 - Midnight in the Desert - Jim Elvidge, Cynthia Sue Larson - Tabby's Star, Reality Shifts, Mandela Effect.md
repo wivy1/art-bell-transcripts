@@ -1009,7 +1009,13 @@ This is where I back. We're back to that. Science has a lot of splaining to do. 
 I know that's what Einstein wanted to do with the whole idea: sweep it under the rug. Spooky stuff at a distance. Get rid of this. Put it under the rug. Yeah,
 
 [01:43:19] Cynthia Sue Larson:  
-Right. Because we don't want to deal with it. It's too scary. It gets back to, you know, what does it mean if there's a superposition of states? And what we're finding through quantum biology and wonderful work of researchers that are taking a look at the way photosynthesis works and so forth, is this whole idea of quantum physics and all the so-called weirdness of it is happening at pretty much every scale? It's happening with DNA. It's happening with photosynthesis. I know those are small things, but then you go to the large scale. Yes. You're looking at the universe. You're looking at star clusters, and absolutely, scientists are definitely in agreement that we should expect to see, you know, as above, so below. That this idea of quantum superposition of states should hold for every single level of reality.
+Right. Because we don't want to deal with it. It's too scary. It gets back to, you know, what does it mean if there's a superposition of states? And what we're finding through quantum biology and wonderful work of researchers that are taking a look at the way photosynthesis works and so forth, is this whole idea of quantum physics and all the so-called weirdness of it is happening at pretty much every scale? It's happening with DNA. It's happening with photosynthesis. I know those are small things, but then you go to the large scale.
+
+[01:43:51] Art Bell:  
+Yes.
+
+[01:43:52] Cynthia Sue Larson:  
+You're looking at the universe. You're looking at star clusters, and absolutely, scientists are definitely in agreement that we should expect to see, you know, as above, so below. That this idea of quantum superposition of states should hold for every single level of reality.
 
 [01:44:12] Art Bell:  
 Do you think that a person could put themselves in a state in which they could precipitate a quantum jump, save their own life, or change what otherwise was going to happen? In other words, could it be a very strong projected intent that would cause this?

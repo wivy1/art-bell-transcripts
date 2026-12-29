@@ -56,7 +56,13 @@ I'll never forget that.
 After that, right? Some of the interesting similarities are not only was it the not only was it about the same degree, but also the same degree that JFK also took the oath of office when he was inaugurated in 1961. In the history of the republic, there has never been ever a president that has taken the oath of office under a void of course moon and survived either physically or politically that term. Every single one, you can trace it back all the way to the beginning, from when it first happened, I think with Tyler back in the 1820s, there has never been a president under void of course Moon that has managed to survive his term of office. Now, here's the other strange thing as well is that under this particular degree of void of course Moon, you're looking at not only legal attacks against him, but a good possibility of terrorist attacks as well. Some sort of
 
 [00:09:31] Art Bell:  
-May I stop you for a second because I want to ask you again about void of course Moon? I would assume that doing anything under void of course Moon for anybody, not just the president, but anybody, would be a poor idea.
+May I stop you for a second?
+
+[00:09:33] Sean David Morton:  
+Yes.
+
+[00:09:33] Art Bell:  
+Because I want to ask you again about void of course Moon? I would assume that doing anything under void of course Moon for anybody, not just the president, but anybody, would be a poor idea.
 
 [00:09:45] Sean David Morton:  
 Yes.
@@ -805,10 +811,10 @@ And they supposedly missed it, right?
 Well, you know, once again, I will reiterate the rather suspicious nature of this flu. Is this is a fifth incarnation or a strain of the original Spanish influenza virus, which killed 25 million people approximately 86 years ago, between 1918 and about 1922? The World Health Organization, a year and a half ago, and this was in Omni magazine and on the front page of the LA Times, were digging up Spanish flu victims, Irish Spanish flu victims, were pulling the virus out of their lungs and growing Spanish influenza in laboratories because, strangely enough, there was no immunity to this particular type of flu. We've lost our minds, and they were worried that this flu would actually get out, and that there would be no immunity to it. And of course, people get infected with it, and you know, the World Health Organization and the Center for Disease Control are already rather suspicious organizations. If you believe the accusation of what's going on with the AIDS virus, et cetera, et cetera. So I just saw. I thought it was, and I remember printing it in the newsletter, thinking, "Oh my God, are we insane? What the hell are we doing?" And you watch if this flu doesn't break out or somehow either get out of the laboratory or is somehow purposely, you know, purposely injected into the population. I mean, what I've seen in the future, as far as the long-term aspect of this, is that there are great plagues that sweep the world and kill millions of people around between 2005 and about 2009 or so. But that's you know a long ways off. You are seeing right now the beginning of the beginning of these plagues, of which there's going to be one after another after another after another, of which it just seems that there's it's just not going to end.
 
 [01:33:42] Art Bell:  
-Now you do predict a cure
+Now you do predict a cure for a serious sexual disease, possibly AIDS?
 
-[01:33:45] Sean David Morton:  
-For a serious sexual disease, possibly AIDS. It's going to be. Here's the biggest thing about this year. Right now, as a matter of fact, it's. I think it's very unique that you and I are speaking tonight. Something always amazing always happens when you and I connect.
+[01:33:49] Sean David Morton:  
+It's going to be. Here's the biggest thing about this year. Right now, as a matter of fact, it's. I think it's very unique that you and I are speaking tonight. Something always amazing always happens when you and I connect.
 
 [01:34:00] Art Bell:  
 I know.

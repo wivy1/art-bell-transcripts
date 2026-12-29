@@ -1115,7 +1115,13 @@ Well, you did in fact go to Australia because I had a couple of emails from you.
 I would contact you from time to time there just to let you know I was okay.
 
 [01:01:15] Art Bell:  
-And you were in Australia. Oh, I know that's true. So you had taken the money, and I figured you were probably sipping martinis in some nice Aussie outback location with lots of nice young Australian, yes, and just having a nice life,
+And you were in Australia. Oh, I know that's true. So you had taken the money, and I figured you were probably sipping martinis in some nice Aussie outback location with lots of nice young-
+
+[01:01:29] Mel Waters:  
+Yes. Very nubile.
+
+[01:01:29] Art Bell:  
+Australian, yes, and just having a nice life.
 
 [01:01:33] Mel Waters:  
 Combing my beard and all that stuff.
@@ -1172,7 +1178,13 @@ Well, what the hell happened to all the money?
 Well, I'll tell you what happened, and I had come back in December of what was it? When was I was on?
 
 [01:06:07] Art Bell:  
-Would have been 2000. You were on April of 2000, so.
+Would have been 2000. You were on-
+
+[01:06:08] Mel Waters:  
+Right.
+
+[01:06:08] Art Bell:  
+April of 2000, so.
 
 [01:06:11] Mel Waters:  
 2001\.
@@ -1991,7 +2003,13 @@ Okay, fine.
 This is their thing, but we, you know, we swap notes, we talked around a lot, and there are some specific.
 
 [01:35:31] Art Bell:  
-They knew who you were because of my program and press coverage, and yeah, okay.
+They knew who you were because of my program and-
+
+[01:35:33] Mel Waters:  
+Because of the show, yeah.
+
+[01:35:34] Art Bell:  
+Press coverage, and yeah, okay.
 
 [01:35:36] Mel Waters:  
 And so I went down there, and this was in early September of last year.

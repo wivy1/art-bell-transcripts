@@ -113,7 +113,13 @@ This array of lights is over a mile long, and there was no way, no structure, no
 All right. Well, let us discuss what was officially said. Now, the press reports I saw, and I was watching very carefully, as was Peter Davenport, early on the military. Quote: I guess the Air Force at that time said they were flares. In the very beginning, there were reports saying flares. Yes.
 
 [00:11:11] Jim Dilettoso:  
-Well, let me clarify that. Today, I got a telephone call. Michael Tanner here at our lab got the call. Actually, I've been speaking to the person, the public affairs officer of the National Guard. Yes. She was tired of the press and others accusing her and the National Guard of saying that they had ever said that they were flares.
+Well, let me clarify that. Today, I got a telephone call. Michael Tanner here at our lab got the call. Actually, I've been speaking to the person, the public affairs officer of the National Guard.
+
+[00:11:25] Art Bell:  
+Yes.
+
+[00:11:26] Jim Dilettoso:  
+She was tired of the press and others accusing her and the National Guard of saying that they had ever said that they were flares.
 
 [00:11:37] Art Bell:  
 All right, I got a call too. I've got to tell you, I just I'm going to level with you. Several people have called, yes, including somebody you know, Richard Motzer, I believe it is from State Field Investigator from MUFON.
@@ -230,7 +236,13 @@ Hi. Jim, maybe one of the things about all of this that has puzzled me no end is
 Well, we were surprised by it ourselves because all we were doing was giving another interview to a newspaper. Richard Price, that wrote the story, came by here today on his way to Roswell to go visit Hub Corn, and we talked about it for a little while. And he was actually very surprised by it all himself. We talked a little bit about how rapidly the deployment of the national media happened, and he was surprised about that himself. He said he had a very difficult time originally selling the concept of the story to the editor. Richard's a seasoned newspaper writer, has been in the newspaper business his whole life, and is this is the first time he's actually written a UFO story. He didn't know very much about the subject at all, but was a quick study. When that story came out, my phone started ringing at 5 o'clock in the morning. Local and national news on that day.
 
 [00:23:30] Art Bell:  
-For reference, I understand that the story had been decided on at about ten o'clock the previous evening. Yes. So, USA Today decided at ten at night their newspaper hits the stands about. Well, I don't know when. In the morning hours, sometime or another, and I think it's sent by computer across the nation and printed at certain locations. But what got me was that then CNN during the day and then the networks at night. It seemed as though they had pieces that were too slick, too well prepared to have been done on the basis of something that appeared in the USA Today. I don't buy it.
+For reference, I understand that the story had been decided on at about ten o'clock the previous evening.
+
+[00:23:38] Jim Dilettoso:  
+Yes.
+
+[00:23:39] Art Bell:  
+So, USA Today decided at ten at night their newspaper hits the stands about. Well, I don't know when. In the morning hours, sometime or another, and I think it's sent by computer across the nation and printed at certain locations. But what got me was that then CNN during the day and then the networks at night. It seemed as though they had pieces that were too slick, too well prepared to have been done on the basis of something that appeared in the USA Today. I don't buy it.
 
 [00:24:16] Jim Dilettoso:  
 Well, some of the stories that did go to the networks were locally produced or local crews did come to our facility. For the last year, the news media here in town, before the Phoenix Lights incident, had been covering UFO stories. In fact, for almost a year, I did a weekly UFO update on the local Fox affiliate. So we might say that we have a more than average local news media who is well versed in the topic and in particular this Phoenix Lights sighting, they had file footage, good background copy already. Nonetheless, I think the local news media here were very surprised when it reached the national level that it did. I've been involved in other UFO cases that became temporarily nationally prominent.
@@ -323,7 +335,25 @@ Now, how big, based on your examination, how big was this object?
 1,500 to 2,000 yards wide when it came to rest over the Estrella Mountains. When we take the descriptions of Tim Ley, I use his name because he's been public the last few days. But noted F-15 pilot, North Phoenix area that stood under it as it flew over, described it similar to Tim Ley, that it was awesome in size. He puts it at a square mile,
 
 [00:34:03] Art Bell:  
-A square mile. We're talking something akin to what was in ID-4, hanging over a major American metropolitan area with a couple of million people. That's right. For a total of 106 minutes. Yes. Well, I guess that begs many questions. Why it was not a gigantic story back on March 13th when it occurred, and why it suddenly became a gigantic story months later.
+A square mile. We're talking something akin to what was in ID-4, hanging over a major American metropolitan area with
+
+[00:34:13] Jim Dilettoso:  
+Yes.
+
+[00:34:14] Art Bell:  
+a couple of million people.
+
+[00:34:15] Jim Dilettoso:  
+That's right.
+
+[00:34:17] Art Bell:  
+For a total of 106 minutes.
+
+[00:34:19] Jim Dilettoso:  
+Yes.
+
+[00:34:22] Art Bell:  
+Well, I guess that begs many questions. Why it was not a gigantic story back on March 13th when it occurred, and why it suddenly became a gigantic story months later.
 
 [00:34:36] Jim Dilettoso:  
 Yes,
@@ -824,7 +854,19 @@ This is really unbelievable that this position is being taken on the
 The truth hurts sometimes.
 
 [01:06:48] Jim Dilettoso:  
-There is the truth of what you're saying. The truth of evidence. Yes. Okay, Richard. Supposedly flares, and I've been insulted to this degree about my motivation. What about the science that was done on testing the flares? We have your word to say that.
+There is the truth of what you're saying.
+
+[01:06:51] Caller 1 (Richard Motzer):  
+The truth of evidence.
+
+[01:06:53] Jim Dilettoso:  
+Yes.
+
+[01:06:54] Art Bell:  
+Okay, Richard.
+
+[01:06:55] Jim Dilettoso:  
+Supposedly flares, and I've been insulted to this degree about my motivation. What about the science that was done on testing the flares? We have your word to say that.
 
 [01:07:07] Caller 1 (Richard Motzer):  
 Once you have your flares, people can do that. Submit the papers.
@@ -982,8 +1024,11 @@ I stand corrected. On the wait, first of all, he said good work on this. I stand
 [01:13:50] Art Bell:  
 Right, right, right.
 
+[01:13:50] Caller 1 (Richard Motzer):  
+Lied to us.
+
 [01:13:51] Jim Dilettoso:  
-Lie to us? Absolutely not. I never.
+Absolutely not. I never-
 
 [01:13:52] Caller 1 (Richard Motzer):  
 Right. I've got to go.

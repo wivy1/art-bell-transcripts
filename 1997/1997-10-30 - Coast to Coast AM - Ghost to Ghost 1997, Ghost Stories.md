@@ -815,10 +815,10 @@ Absolutely.
 Oh, that's a weird one, sir. That's a weird one. I really appreciate your call.
 
 [01:43:15] Caller 8:  
-Yeah, well, thank you for taking that. Sure.
+Yeah, well, thank you for taking it. I love your show.
 
-[01:43:17] Art Bell:  
-Thank you. There you are. I've heard of these things before. I don't know what it is that we're talking about here. But as I said, I think a kind of a slip occasionally occurs. Maybe a dimensional slip, maybe a space-time continuum little crack in the wall in the dimensional wall. I don't know, but something comes across and it's there, or it's almost there, and then as quickly as it came, it's gone. Why is it so interesting? Because of what it tells us about what we may be living in, and that may be our own dimension that is occasionally broached or touched by another. East of the Rockies. If I can press the button, there we go. East of the Rockies. You're on Ghost to Ghost AM.
+[01:43:16] Art Bell:  
+Right. Thank you. There you are. I've heard of these things before. I don't know what it is that we're talking about here. But as I said, I think a kind of a slip occasionally occurs. Maybe a dimensional slip, maybe a space-time continuum little crack in the wall in the dimensional wall. I don't know, but something comes across and it's there, or it's almost there, and then as quickly as it came, it's gone. Why is it so interesting? Because of what it tells us about what we may be living in, and that may be our own dimension that is occasionally broached or touched by another. East of the Rockies. If I can press the button, there we go. East of the Rockies. You're on Ghost to Ghost AM.
 
 [01:44:15] Caller 9 (John):  
 Art. This is John from Oakdale, Long Island, New York.
@@ -1932,7 +1932,13 @@ Is it getting cold up there yet?
 Right now, it's anywhere between 5 and 10 below.
 
 [03:42:01] Art Bell:  
-It's getting cold. Oh yeah. All right. Welcome to the program.
+It's getting cold.
+
+[03:42:02] Caller 23 (Scotty):  
+Oh yeah.
+
+[03:42:03] Art Bell:  
+All right. Welcome to the program.
 
 [03:42:05] Caller 23 (Scotty):  
 Oh yeah. A story I got. One of my father told me that happened to him when he was about four years old. He's 72 now, so this happened like 60-some years ago.

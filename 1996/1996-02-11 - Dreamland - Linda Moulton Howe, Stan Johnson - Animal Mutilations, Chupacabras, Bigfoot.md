@@ -416,7 +416,13 @@ That's what they named them hundreds of years ago. They've dealt with them.
 No, I did not know that. It means large, gentle being.
 
 [00:20:46] Stan Johnson:  
-Yes. And that's just what they are. They go in and out of the fifth dimension. Now we've poisoned all their food. They're strictly vegetarians by the spray and stuff, and there's a big reward out for them. Dead or alive.
+Yes.
+
+[00:20:48] Art Bell:  
+Huh.
+
+[00:20:48] Stan Johnson:  
+And that's just what they are. They go in and out of the fifth dimension. Now we've poisoned all their food. They're strictly vegetarians by the spray and stuff, and there's a big reward out for them. Dead or alive.
 
 [00:21:02] Art Bell:  
 Well, were you aware that Sasquatch was officially put on the endangered species list?

@@ -1392,7 +1392,10 @@ Exactly.
 [01:31:12] Art Bell:  
 All right, Richard. Why do you think? I'll ask you a question. Why do you think Paul Dore, who first wanted to confront you, then did not, and now does again? Why do you think he wants to come on the air with you now? Why do you think?
 
-[01:31:26] Richard C. Hoagland:  
+[01:31:26] Peter Gersten:  
+You make a good attorney, uh, Art.
+
+[01:31:27] Richard C. Hoagland:  
 How do we know it's Paul Dore?
 
 [01:31:29] Art Bell:  

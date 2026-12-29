@@ -209,7 +209,19 @@ Paraplegics.
 Yes, perhaps. Yes,
 
 [00:18:55] Caller 2 (Kathy):  
-Maybe what happened to me is I got my first taste of his work via something I shouldn't have done. I had there was an animal station on via cable, at least a year ago, and they were showing it for PETA. Well, as you know, if you've ever seen anything that's been shown by PETA, it's usually sometimes it's doctored. Maybe 80% of the time it's doctored. It's hidden. It's hidden photography, and they had his lab shown, and it wasn't just about him; it was about all animal experimentation. And boy, did it piss me off what I saw. I, you know, I saw this picture of the Pope in the background of the laboratory. I know. I mean, then several months later, I saw it on Extra.
+Maybe what happened to me is I got my first taste of his work via something I shouldn't have done. I had there was an animal station on via cable, at least a year ago, and they were showing it for PETA. Well, as you know, if you've ever seen anything that's been shown by PETA, it's usually sometimes it's doctored. Maybe 80% of the time it's doctored. It's hidden. It's hidden photography, and they had his lab shown, and it wasn't just about him; it was about all animal experimentation. And boy, did it piss me off what I saw. I, you know, I saw this picture of the Pope in the background
+
+[00:19:38] Art Bell:  
+I know.
+
+[00:19:38] Caller 2 (Kathy):  
+of the laboratory.
+
+[00:19:39] Art Bell:  
+I know.
+
+[00:19:39] Caller 2 (Kathy):  
+I mean, then, then several months later, I saw it on Extra.
 
 [00:19:42] Art Bell:  
 I know, but
@@ -527,7 +539,13 @@ So I was listening to tonight's show.
 Yes.
 
 [00:33:51] Caller 7 (Bob):  
-And every time you'd have commercials on or a break, I would put on what I recorded last night. So I listened to two shows at once. Yes. And at the same time, watching Bill Maher on TV on closed captioning. So I think I've lost it.
+And every time you'd have commercials on or a break, I would put on what I recorded last night. So I listened to two shows at once.
+
+[00:33:59] Art Bell:  
+Yes.
+
+[00:34:00] Caller 7 (Bob):  
+And at the same time, watching Bill Maher on TV on closed captioning. So I think I've lost it.
 
 [00:34:07] Art Bell:  
 You mean you've gone mad?
@@ -767,7 +785,13 @@ Okay, we've been talking about the coming times.
 Yes.
 
 [00:49:40] Ted Wright:  
-Well, the coming times are here, Art. Yep. And what we see is what I have been trying to prepare for people for years. We can expect these changes to go on and to increase through 1998. Edgar Cayce and the Hopi Indians and everybody's been talking about this.
+Well, the coming times are here, Art.
+
+[00:49:44] Art Bell:  
+Yep.
+
+[00:49:44] Ted Wright:  
+And what we see is what I have been trying to prepare for people for years. We can expect these changes to go on and to increase through 1998. Edgar Cayce and the Hopi Indians and everybody's been talking about this.
 
 [00:50:00] Art Bell:  
 Well, let me ask you why you think it is. I mean, the weather-short term or long term-no question, it is changed. So, do you think these are permanent, increasing changes or not?
@@ -806,7 +830,13 @@ Even I am old enough to remember all of that.
 Now the government is keeping us in complete secrecy. There is a strong belief that it is required that the population be helpless because they're then easy to control. But there are very serious issues that face us as a public. The public, you know, Art. There is a noose around the American public's neck, and it's closing closer and closer. We had this tornado, a very, very strong one that killed 40 people. We have never in this country had a Kobe or a Chernobyl. We nearly did at Three Mile Island, which was kept very quiet. But we have never had a situation where several thousand people were in demand of services instantly. And if that ever happens here, I just bleed. I cry thinking about it.
 
 [00:54:25] Art Bell:  
-Well, of course, we have had a couple of very serious hurricanes, and there was much screeching and crying that FEMA was very late on the job. Oh, yeah. And when that many people are affected, it's hard to mobilize enough emergency aid to really get to everybody that quick. So you've got to be ready yourself, or else.
+Well, of course, we have had a couple of very serious hurricanes, and there was much screeching and crying that FEMA was very late on the job.
+
+[00:54:38] Ted Wright:  
+Well, you know,
+
+[00:54:38] Art Bell:  
+And when that many people are affected, it's hard to mobilize enough emergency aid to really get to everybody that quick. So you've got to be ready yourself, or else.
 
 [00:54:47] Ted Wright:  
 But you know there are things that can be done, and can only be done on an agency level. For example, when Hurricane Opal three years ago, I think it was three years, was coming in, there was a mass evacuation ordered. This is Florida, and within 30 minutes, the roads were so clogged and jammed that they were telling people to go back to their homes.

@@ -218,7 +218,7 @@ No, it isn't. On Mars, Mars Observer, they turned off the telemetry.
 Why?
 
 [00:17:52] Richard C. Hoagland:  
-They didn't really ever say. They claimed it was to prevent shock to the klystron tubes in the radio amplifier that sends the signal when they had to fire pyrotechnics.
+They didn't really ever say. They claimed it was to prevent shock to the klystron tubes in the radio amplifier that sends the signal when they had to fire pyrotechnics to pressurize-
 
 [00:18:03] Art Bell:  
 Yeah, but they're going to get the same physical shock whether they're on or off.

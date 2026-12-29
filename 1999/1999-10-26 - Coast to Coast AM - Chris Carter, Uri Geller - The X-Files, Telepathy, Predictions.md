@@ -1093,7 +1093,7 @@ I was trying the spoon thing to bend the spoon, and I was wondering if I should 
 Well, I usually tell people to put it on the radio
 
 [01:29:27] Caller 3:  
-On the stereo.
+On the stereo itself.
 
 [01:29:28] Uri Geller:  
 Yeah, because some reports when I say some thousands of people call up and write me and email me that actually the spoon leaps off the radio set. It's more rare, but it definitely happens, and that is really far out to see. Can you imagine? Suddenly the spoon takes off and just jumps off. Yeah, so it is a possibility. So why we're still on? You know, try to do it. Maybe it will happen to you. Okay. Thanks for calling.
@@ -1954,7 +1954,10 @@ At the time, I was alone in the room. My two daughters were in their bedroom.
 What words did you utter when that happened? Did you say something out loud?
 
 [02:24:51] Art Bell:  
-And be sure we can air this on the radio now. Yes.
+And be sure we can air this on the radio now.
+
+[02:24:53] Uri Geller:  
+Yes.
 
 [02:24:54] Caller 8 (Janice):  
 I didn't say anything. I was just in amazement. I was trying to figure out how did this happen. I didn't say anything. I didn't think anything in particular. I just picked it up as it was. It was a little clock that I had given to my husband as a birthday present, I believe, a number of years ago. And I don't know if that has any significance to it, but

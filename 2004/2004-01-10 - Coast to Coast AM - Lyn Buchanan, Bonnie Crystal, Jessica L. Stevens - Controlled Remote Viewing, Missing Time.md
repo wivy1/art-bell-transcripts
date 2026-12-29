@@ -626,7 +626,13 @@ It was now I can't really go into it a great deal because it was on the job, but
 Do you talk to your partner? Have you mentioned this to your partner, to others in the department?
 
 [00:39:48] Caller 10 (Brad):  
-I mentioned this to my partner, yeah. He did, and he's actually my twin brother.
+I mentioned this to my partner, yeah.
+
+[00:39:49] Art Bell:  
+You did.
+
+[00:39:50] Caller 10 (Brad):  
+And he's actually my twin brother.
 
 [00:39:52] Art Bell:  
 How did he? Oh my! How did he handle it?
@@ -1064,7 +1070,13 @@ Now that is not to say that the United States government officially used our ser
 This is saying that agents who were concerned with this did use you on their own.
 
 [01:12:16] Lyn Buchanan:  
-And question mark. That's right. And agents who knew about us and so on did. However, that does not mean that the government used us officially. There is quite a distinction there, and you have to be very careful on that one.
+And-
+
+[01:12:16] Art Bell:  
+Question mark?
+
+[01:12:17] Lyn Buchanan:  
+That's right. That's right. And agents who knew about us and so on did. However, that does not mean that the government used us officially. There is quite a distinction there, and you have to be very careful on that one.
 
 [01:12:32] Art Bell:  
 Well, there probably is a distinction there, but you know you do have to wonder if they weren't. Well, let's see. What did they know, and how much did they know, and when did they know it, and whether the boss of the agent knew, and there was a wink and a nod, and really it was a semi-official, official thing.
@@ -1802,7 +1814,19 @@ Well, it's serious stuff. It has a domino effect. I mean, think of the human liv
 I suppose so. Now, I don't think we're on the list offhand, although maybe to some degree in terms of increased mortality, we are. I don't know.
 
 [01:59:39] Lyn Buchanan:  
-Yeah, but what if you know? What if one of the life forms that goes away is the grasses? Then you don't feed the cattle, and the cattle, you know, humans. I know. So it's a domino effect.
+Yeah, but what if you know? What if one of the life forms that goes away is the grasses? Then you don't feed the cattle, and the cattle, you know-
+
+[01:59:49] Art Bell:  
+Oh.
+
+[01:59:49] Lyn Buchanan:  
+Feed humans.
+
+[01:59:50] Art Bell:  
+I know.
+
+[01:59:50] Lyn Buchanan:  
+And so it's a domino effect.
 
 [01:59:53] Art Bell:  
 Oh, I- clear. Believe me, I clearly see that, and I've been screeching and yelling about this for years now. This climate change, this rapid climate change, that now they're coming to believe, indeed can occur and has occurred in the past, and may be occurring right now, right now, in front of us, in our lifetimes. You usually think of these things, you know, in long geologic terms, and you don't worry about it in your lifetime or maybe even your child's lifetime. It's somewhere out there, but they're talking about our lifetimes. 25% of all the animals on earth, the oceans are increasing, the ice decreasing in the north, in the south, and the world is changing really quickly, and not too many people are paying attention.
@@ -1823,7 +1847,13 @@ Yeah. Now, see, if it can happen on Mars to the degree that we're up there looki
 Well, if the people who don't like it just find the solution is to turn off the TV, then it's going to continue happening.
 
 [02:01:19] Art Bell:  
-Which I might add, they do a lot of that. Oh sure. When people see something that either scares them or they don't agree with, because they're scared, that's what they do. They.
+Which I might add, they do a lot of that.
+
+[02:01:21] Lyn Buchanan:  
+Oh sure.
+
+[02:01:22] Art Bell:  
+When people see something that either scares them or they don't agree with, because they're scared, that's what they do. They.
 
 [02:01:28] Lyn Buchanan:  
 There's always a rerun of Friends you can watch instead.

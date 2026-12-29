@@ -269,10 +269,10 @@ It's like it's like sugarcoating everything that our esteemed quote president sa
 Well, maybe they're going to be depending on. Remember the Supreme Court Justice on pornography? He said, "Well, I can't define it, but I know it when I see it." Maybe that's what you end up with with the Saturday Night Special.
 
 [00:37:58] Caller 4:  
-What
+Mm-hmm.
 
 [00:37:59] Art Bell:  
-An ugly little cheap little gun! That's the Saturday Night Special.
+What an ugly little cheap little gun! That's the Saturday Night Special.
 
 [00:38:03] Caller 4:  
 Well, here a while back I wrote a letter that I was intending to send to our local anti-gun newspaper, but it never did get sent. But I did make some of the same points there, and it pretty well. But it said that it had to do. Let me see where I find it. It had something to do with the about dangerously inappropriate military looks, for example, like when they talk about the assault weapons.
@@ -2095,10 +2095,10 @@ Yes, I think is quite telling.
 I thought that was fascinating. As a matter of fact, that that he did, he did refer to a visitation.
 
 [02:44:23] Dr. Rod Lewis:  
-That's right. He met Elijah Muhammad aboard a UFO. That's
+That's right. He met Elijah Muhammad aboard a UFO.
 
 [02:44:27] Art Bell:  
-What he says.
+That's what he says.
 
 [02:44:28] Dr. Rod Lewis:  
 And he called this UFO the Wheel, which was actually something about the size of an asteroid.

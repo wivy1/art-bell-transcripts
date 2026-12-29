@@ -2432,10 +2432,10 @@ It would completely stop, then the lightning would go off, and then it would be 
 Sir, you were in an extremely dangerous situation. A two-meter antenna, Warren, is a short antenna.
 
 [03:14:36] Warren Faidley:  
-Right. Yeah.
+Right. Yeah, we have -
 
 [03:14:38] Art Bell:  
-Maybe 19 inches, or maybe double that, but no bigger. And so for that to be picking up, that means that he was in the immediate electrical field, immediately under electrical field of a storm. Yes.
+Maybe, maybe 19 inches, or maybe double that, but no bigger. And so for that to be picking up, that means that he was in the immediate electrical field, immediately under electrical field of a storm. Yes.
 
 [03:14:50] Warren Faidley:  
 Oh, absolutely. Matter of fact, our chase vehicles we probably have four or five antennas on there for CBs and scanners and cell phones and all kinds, and also a two-meter, 440 rigs we carry to communicate, and I

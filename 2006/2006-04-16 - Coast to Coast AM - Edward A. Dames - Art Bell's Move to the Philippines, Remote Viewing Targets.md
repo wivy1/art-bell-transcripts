@@ -1631,13 +1631,13 @@ Ed Dames, two Ds. `eddames@psispymaster.com`.
 Okay. And psi is P-S-I.
 
 [01:50:58] Edward A. Dames:  
-Right. Yeah. That's a romanization of the word.
+Right. Yeah. That's a romanization of the Greek-
 
-[01:51:00] Art Bell:  
-Ought to be able to.
+[01:50:59] Art Bell:  
+And Spymaster, everybody ought to be able to handle.
 
 [01:51:01] Edward A. Dames:  
-Psi is a romanization of the Greek letter Psi, which was commonly known in the West and in Europe as being related to parapsychology and paranormal things.
+Yeah. Psi is a romanization of the Greek letter Psi, which was commonly known in the West and in Europe as being related to parapsychology and paranormal things.
 
 [01:51:14] Art Bell:  
 And you would declare that the average person, or a very high percentage of the average population, would be trainable in RV. So it'd be a very small percentage that would be total flops.

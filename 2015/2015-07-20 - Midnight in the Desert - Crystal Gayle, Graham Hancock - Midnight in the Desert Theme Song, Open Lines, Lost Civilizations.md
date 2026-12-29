@@ -309,7 +309,7 @@ Well, it's kind of something like that. And it was just pitch. The whole bottom 
 Multicolored lights at the bottom. So it isn't like it was, not like it was on a rainbow, firing itself off on a rainbow or something.
 
 [00:30:39] Caller 1 (Rose):  
-No, it was like when the thing powered up and took off. There were like these multicolored lights, and my daughter speechless. I grabbed her and I was shaking her, trying to snap her out of it because she was terrified. Oh God! She was famous, pointing at it.
+No, it was like when the thing powered up and took off. There were like these multicolored lights, and my daughter speechless. I grabbed her and I was shaking her, trying to snap her out of it because she was terrified. All she was saying was, "Duh, duh, duh, duh," and pointing at it.
 
 [00:30:58] Art Bell:  
 Really?
@@ -770,7 +770,13 @@ There is, yeah.
 And
 
 [01:40:50] Graham Hancock:  
-Well, I'm just brimming with this stuff at the moment, you know, because I spent the last three years working on this, working on this new book, gathering the evidence, putting it together. I try to make data, complex data, as accessible as possible to open you know to open this up in a way that anybody can follow and understand, and in the process, I have to understand that data myself and really get on top of it. I think that's maybe the advantage of being a journalist rather than a scientist. I don't claim to be a scientist, and when the archaeologists call me a pseudo archaeologist, I have to laugh because I don't claim to be an archaeologist, and I don't want to be an archaeologist. I want to be an independent mind who's looking at the past. So for three years, I've been working on Magicians of the Gods. The book is now finished. It's at press. It's going to be published in Britain on the 10th of September. It's going to be published in America on the 10th of November. And if I can just do a little commercial, if anybody is interested, just go to my website `grahamhancock.com` and it will immediately take you to a page where you can learn more about Magicians of the Gods.
+Well, I'm just brimming with this stuff at the moment, you know, because I spent the last-
+
+[01:40:55] Art Bell:  
+I can hear it.
+
+[01:40:56] Graham Hancock:  
+The last three years working on this, working on this new book, gathering the evidence, putting it together. I try to make data, complex data, as accessible as possible to open you know to open this up in a way that anybody can follow and understand, and in the process, I have to understand that data myself and really get on top of it. I think that's maybe the advantage of being a journalist rather than a scientist. I don't claim to be a scientist, and when the archaeologists call me a pseudo archaeologist, I have to laugh because I don't claim to be an archaeologist, and I don't want to be an archaeologist. I want to be an independent mind who's looking at the past. So for three years, I've been working on Magicians of the Gods. The book is now finished. It's at press. It's going to be published in Britain on the 10th of September. It's going to be published in America on the 10th of November. And if I can just do a little commercial, if anybody is interested, just go to my website `grahamhancock.com` and it will immediately take you to a page where you can learn more about Magicians of the Gods.
 
 [01:42:03] Art Bell:  
 You can do as much commercial as you want, no problem.
@@ -892,7 +898,13 @@ Well, yes, we have. But the notion is not new to us any longer. Since the 1950s,
 Well, actually, modern physics backs you up on that.
 
 [01:52:06] Graham Hancock:  
-Sure, it does. And you know, I think we're just beginning to realize how mysterious the nature of reality actually is. We're just beginning to get that this thing we call reality that we access through our five senses is very complicated and multi-layered and deep and perhaps endless. And that there are many different levels of vibration and many different levels of quote unquote reality, and that they all intersect and interact. So, I think we should keep an open mind to what is behind the phenomenon that we are presently labeling as ET contacts. I wrote a whole book about this called Supernatural: Meetings with the Ancient Teachers of Mankind, where I set out my view. There's no doubt that something's going on, but let's keep an open mind as to what it is. Now, when it comes to the ancient astronaut question, I can only tell you this: that I have spent 25 years traveling around the world's most mysterious archaeological site.
+Sure, it does. And you know, I think we're just beginning to realize how mysterious the nature of reality actually is. We're just beginning to get that, that-
+
+[01:52:18] Art Bell:  
+Mm-hmm.
+
+[01:52:18] Graham Hancock:  
+That, that rea- this thing we call reality that we access through our five senses is very complicated and multi-layered and deep and perhaps endless. And that there are many different levels of vibration and many different levels of quote unquote reality, and that they all intersect and interact. So, I think we should keep an open mind to what is behind the phenomenon that we are presently labeling as ET contacts. I wrote a whole book about this called Supernatural: Meetings with the Ancient Teachers of Mankind, where I set out my view. There's no doubt that something's going on, but let's keep an open mind as to what it is. Now, when it comes to the ancient astronaut question, I can only tell you this: that I have spent 25 years traveling around the world's most mysterious archaeological site.
 
 [01:53:07] Art Bell:  
 I know.

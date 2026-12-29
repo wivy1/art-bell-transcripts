@@ -380,16 +380,22 @@ Nothing.
 And to where all kinds of fish are just jumping up out of the shallow ocean water. Well, it's about 100 foot below the continental shelf.
 
 [00:35:29] Art Bell:  
-Oh my! Well, that's
+Oh my! Well, that's quite serious.
 
 [00:35:30] Caller 4:  
-quite deep. And the drop zones where they were supposed to leave messages.
+It's quite deep. And the drop zones where they were supposed to leave messages
 
 [00:35:35] Art Bell:  
-Yeah, all covered. All covered in snow.
+Yeah, all covered.
+
+[00:35:35] Caller 4:  
+Were mainly in-
+
+[00:35:36] Art Bell:  
+All covered in snow.
 
 [00:35:37] Caller 4:  
-We're mainly in the major caverns where we knew they'd last a long time.
+Were mainly in the major caverns where we knew they'd last a long time.
 
 [00:35:41] Art Bell:  
 Well, you do have a problem, don't you?

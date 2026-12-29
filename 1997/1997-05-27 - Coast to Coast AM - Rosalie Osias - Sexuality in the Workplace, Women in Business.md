@@ -90,10 +90,10 @@ And you're beautiful.
 Well, I'm looking at your photo. You know something? No one knew I was beautiful. And I'm knocking on doors and I'm calling, and no one is giving me that appointment, and what I started doing was advertising in a provocative way, as an attorney. Why? Because bankers are all men. Women don't own banks, and my target were men. I wanted those men to stop and look and say, "What is this? Who is this?"
 
 [00:16:49] Art Bell:  
-All right. So, so what did you do? Go to journals and so forth that go right in. You know, the trade magazines
+All right. So, so what did you do? Go to journals and so forth that go right in, you know, that they trade type things, yeah?
 
 [00:16:56] Rosalie Osias:  
-Exactly, that bankers all read, and I took out full page ads.
+Trade magazines, exactly, that bankers all read, and I took out full page ads.
 
 [00:17:03] Art Bell:  
 Huh.
@@ -1348,7 +1348,13 @@ Yeah, but this is-
 In a way, you are. In other words, she is saying the feminist movement came along and changed originally good in a good way, nearly everything, and then went in the wrong direction. And so, in a way, you are listening to the 1950s because, folks, that's what was going on back then.
 
 [01:56:05] Rosalie Osias:  
-Well, you know, in the 1950s, women thought that they would advance themselves by sleeping with the boss and marrying him, and usually that's exactly what happened. Women did not think of owning the companies. I mean, it is a very different time. Although women had the right idea in the '50s that sexuality was definitely a weapon to be used.
+Well, you know, in the 1950s, women thought that they would advance themselves by sleeping with the boss and marrying him, and usually that's exactly what happens.
+
+[01:56:14] Art Bell:  
+That's right.
+
+[01:56:15] Rosalie Osias:  
+Women did not think of owning the companies. I mean, it is a very different time. Although women had the right idea in the '50s that sexuality was definitely a weapon to be used.
 
 [01:56:28] Art Bell:  
 Different goal. Different goal. Different goal. Same method.
@@ -1954,10 +1960,22 @@ That's the way they are everywhere.
 Conservative judges, I think they're going to have a problem with that. I don't know if you ever saw the movie My Cousin Vinny, but it's got that kind of a theme. The man is in a small town, and he's dressed New York, and his girlfriend is dressed New York, and they don't take him seriously at first. In fact, they give him a lot of flack.
 
 [02:23:50] Rosalie Osias:  
-There you go.
+There you go. But they won at the end, didn't they?
 
 [02:23:51] Caller 14 (Anastasia):  
-But they wanted later on they did because they were intelligent, and that's what really matters. But when you're talking about presentation, which is what you were talking about, presentation and getting ahead. You just made my argument. It depends on who you are, you know, making your presentation to. You change to accommodate the person.
+But then later on they did because they were intelligent, and that's what really matters. But when you're talking about presentation,
+
+[02:23:55] Rosalie Osias:  
+That's what I'm saying.
+
+[02:23:57] Caller 14 (Anastasia):  
+Which is what you were talking about, presentation and getting ahead.
+
+[02:24:01] Rosalie Osias:  
+So you just made my argument.
+
+[02:24:01] Caller 14 (Anastasia):  
+It depends. It depends on who you are, you know, making your presentation to. You change to accommodate the person.
 
 [02:24:09] Art Bell:  
 All right. Now, did you hear what she said? You change to accommodate the person.
@@ -2116,7 +2134,13 @@ I have a lot. Citibank, Chase. I mean, I can give you all the major institutiona
 Big banks. There's only five major banks in the world that are worth meeting.
 
 [02:28:39] Rosalie Osias:  
-But you know something? There may be five major banks in the world, but there are about 200 other banks that you don't know about.
+But you know something? There may be five major banks in the world,
+
+[02:28:42] Art Bell:  
+Wait a minute, sir.
+
+[02:28:43] Rosalie Osias:  
+But there are about 200 other banks that you don't know about.
 
 [02:28:46] Art Bell:  
 Oh, come on, sir. You asked her to name some of the clients. She did. They're the biggest.

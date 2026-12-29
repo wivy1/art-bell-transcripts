@@ -3232,10 +3232,10 @@ Hi, Art.
 Hello there.
 
 [02:30:05] Caller 26:  
-That one broke me up. I'm so sorry. Yeah, I learned to do something a long time ago, and I talked you off air a little bit. Anyway, I can separate traffic. Okay, And what I do is, this is Los Angeles. Listeners are on now. You can
+That one broke me up. I'm so sorry. Yeah, I learned to do something a long time ago, and I talked you off air a little bit. Anyway, I can separate traffic. Okay, and what I do is, is this is your Los Angeles listeners are on now, are they not?
 
 [02:30:20] Art Bell:  
-Set, oh, of course, you can separate traffic.
+You can se- Oh, of course. You can separate traffic?
 
 [02:30:23] Caller 26:  
 Yes. What I do is, is I learn to do this through a certain amount of meditation and incantation, and what I can do is I can separate them just by you meditate first, and you do this over a study of a period of time. And for the Los Angeles listeners, this will be important to them. Very. I used to work in Long Beach, and I used to go over to a San Pedro area, okay. And that 405 over there is about oh 10 lanes wide anyway, and I was in a hurry always because I worked the night shift.
@@ -3316,7 +3316,13 @@ Yeah, I live there. And the thing is, is we're getting fresh tuna right off the 
 And you take credit for that?
 
 [02:34:36] Caller 26:  
-No, no, no, I don't. No, no, no, no, no. Oh, yeah, get it straight. I take credit for this house that I live in not to be damaged.
+No, no, no, I don't. No, no, no, no, no.
+
+[02:34:38] Art Bell:  
+Oh.
+
+[02:34:38] Caller 26:  
+Yeah, get it straight. I take credit for this house that I live in not to be damaged.
 
 [02:34:44] Art Bell:  
 I see.

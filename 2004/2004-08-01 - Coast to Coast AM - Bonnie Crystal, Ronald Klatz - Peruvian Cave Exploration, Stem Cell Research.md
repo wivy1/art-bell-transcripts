@@ -1144,7 +1144,7 @@ I will try, but the amazing thing to me is that you have essentially a an incred
 Now, let me. Some of the countries you just named are every bit as Christian as are we.
 
 [01:29:34] Ronald Klatz:  
-Yes, they are. And the British government just about a month and a half ago opened a stem cell research center using embryonic stem cells and funding it to the $230 million, which for the Brits is you know a good chunk of change because their healthcare system is not nearly as well endowed as ours. The Indians. Indians have, you know, the nation of India has a big stem cell research project going. The Australians have announced huge stem cell projects. Even Harvard Medical School, excuse me, Harvard University is in the process of trying to privately fund a $100 million research center for stem cell research because that's how promising this technology is. Realize, stem cells have the potential; have already shown the ability to reverse diabetes.
+Yes, they are. And the British government just about a month and a half ago opened a stem cell research center using embryonic stem cells and funding it to the tune of $30 million, which for the Brits is you know a good chunk of change because their healthcare system is not nearly as well endowed as ours. The Indians. Indians have, you know, the nation of India has a big stem cell research project going. The Australians have announced huge stem cell projects. Even Harvard Medical School, excuse me, Harvard University is in the process of trying to privately fund a $100 million research center for stem cell research because that's how promising this technology is. Realize, stem cells have the potential; have already shown the ability to reverse diabetes.
 
 [01:30:34] Art Bell:  
 Let me understand something, Doctor. I think I've got the picture on what the possibilities are, and they're staggering. But, you know, in trying to understand what the law is right now is it simply public money that is not by law allowed to be used for this line of research, or does that include private money as well?
@@ -1504,13 +1504,13 @@ But I, you know, but I don't want to. I don't want to say things. I don't have f
 Well, but one would think that you know the pharmaceutical companies would get right into the middle of it and would be selling, you know, bags and bags of stem cells or something.
 
 [01:59:22] Ronald Klatz:  
-Well, when you have a drug, a pill that you can make
+Well, when you have a drug, a pill that you can make for a penny
 
 [01:59:26] Art Bell:  
-For a lot of money,
+For a lot of money. Yeah.
 
 [01:59:27] Ronald Klatz:  
-Yeah, and sell for you know $5 a pill,
+And sell for you know $5 a pill,
 
 [01:59:31] Art Bell:  
 Yeah.

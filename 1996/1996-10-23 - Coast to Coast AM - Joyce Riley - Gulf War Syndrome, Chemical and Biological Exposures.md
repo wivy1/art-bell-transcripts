@@ -137,10 +137,10 @@ Got you.
 Now, right now, we are seeing incredible numbers of multiple sclerosis diagnoses among 27, 29, 31-year-old young men and women. I just last week I got three letters from Gulf War veterans who have been diagnosed with MS. There are many others that are being diagnosed with Guillain-Barré and ALS, amyotrophic sclerosis, which is Lou Gehrig's disease.
 
 [00:14:35] Art Bell:  
-This almost sounds opportunistic. I mean, there are so many diseases that it's leading
+This almost sounds opportunistic. I mean, there are so many diseases that it's leading to.
 
 [00:14:41] Joyce Riley:  
-To. Well, you see, the reason that I believe, and I have to say at this point, I don't have all the answers. My God, I wish I did. I wish I could just pull it out of the hat and say, "Hey, DOD, Pentagon, here's the answer. Now treat our troops." But we have had to search. We've had to sacrifice everything that we have to try and find out what we have now, and we're finding this. The evidence shows that biologicals and chemicals were shipped to Saddam Hussein. At least 18 to 20 biological agents were shipped to Saddam Hussein from 1983, like I said, through 1989. Now these biological agents were used in something called a Soviet doctrine. The Soviet doctrine of multiple chemicals and multiple biologicals. They were mixed in the scuds. When the scuds went over at 200 feet, our patriots went after them, obviously, and we saw the fireworks on TV.
+Well, you see, the reason that I believe, and I have to say at this point, I don't have all the answers. My God, I wish I did. I wish I could just pull it out of the hat and say, "Hey, DOD, Pentagon, here's the answer. Now treat our troops." But we have had to search. We've had to sacrifice everything that we have to try and find out what we have now, and we're finding this. The evidence shows that biologicals and chemicals were shipped to Saddam Hussein. At least 18 to 20 biological agents were shipped to Saddam Hussein from 1983, like I said, through 1989. Now these biological agents were used in something called a Soviet doctrine. The Soviet doctrine of multiple chemicals and multiple biologicals. They were mixed in the scuds. When the scuds went over at 200 feet, our patriots went after them, obviously, and we saw the fireworks on TV.
 
 [00:15:33] Art Bell:  
 Right.
@@ -359,10 +359,10 @@ Yes. So we're getting reports now from gyms and from tanning beds and from. I ju
 I would like the answers to these questions too, Joyce. Listen, we're at the top of the hour, so I'm going to ask you to sit back, relax, and we'll be back to you in about well in a few moments. All right?
 
 [00:39:27] Joyce Riley:  
-You got
+You got it.
 
-[00:39:30] Art Bell:  
-It. Stay right there. Yikes! And that does not do it justice. You can't say on the radio what you ought to say at a moment like this, I suppose, huh? We're going to break top of the hour, and we'll be right back with Joyce Riley. This is CBC.
+[00:39:27] Art Bell:  
+Stay right there. Yikes! And that does not do it justice. You can't say on the radio what you ought to say at a moment like this, I suppose, huh? We're going to break top of the hour, and we'll be right back with Joyce Riley. This is CBC.
 
 [00:39:44] Ross Mitchell:  
 CBC Radio Network.
@@ -713,10 +713,10 @@ Couple years ago, we had a weird disease that's pretty much like what Joyce Rile
 Well, caller, I have to tell you that what you're experiencing is what we are getting tremendous numbers of reports from both National Guard reservists and active duty individuals. Is that there is some reason, and I cannot say why it is, but these vaccinations and immunizations are creating problems that are very similar to MS. Now, again, I am not giving medical advice, but I am seeing large numbers of these individuals, and I don't know why. But you see, the drug I mentioned earlier, the drug Paxil, and you're being treated with Paxil. They are finding that they are chronic fatigue-like symptoms that go into MS symptoms. Yes, I believe there's a corollary, and I think it is time that the CDC investigate this and find out why, because there are innocent people all over the country that are being affected with this disease. And I applaud you for your stamina to keep after this. And I can only hope that this will help to bring it out as to what is really going on.
 
 [01:07:44] Caller 2:  
-I contacted our county and state health departments, and they said there were too many symptoms for it to be a disease. I wrote to the CDC in Atlanta, and they never wrote back-not even a form letter. We had some interesting symptoms, such as the anorexia part of it. We felt like we had a gunny sack full of food already stuffed down our throats. Does that sound familiar? That
+I contacted our county and state health departments, and they said there were too many symptoms for it to be a disease. I wrote to the CDC in Atlanta, and they never wrote back-not even a form letter. We had some interesting symptoms, such as the anorexia part of it. We felt like we had a gunny sack full of food already stuffed down our throats. Does that sound familiar?
 
 [01:08:05] Joyce Riley:  
-Particular symptom, I'm not familiar with. Now,
+That particular symptom, I'm not familiar with, no.
 
 [01:08:07] Art Bell:  
 All right. Well, anyway, isn't that exactly what they said for years before they discovered the AIDS virus. There are just too many different things. Opportunistic diseases were killing people, and they didn't put it all together until they discovered the AIDS virus. Whether it was in France or here, a lot of controversy about that, I guess France. But until then, they dismissed all of it, didn't they? They

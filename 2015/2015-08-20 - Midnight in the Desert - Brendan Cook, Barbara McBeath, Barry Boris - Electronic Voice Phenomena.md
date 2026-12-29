@@ -1321,7 +1321,7 @@ No,
 No. Sorry, just had to mess with you.
 
 [01:03:46] Barbara McBeath:  
-I'm with a digital recorder, Art.
+I have a hard time with a digital recorder, Art.
 
 [01:03:49] Art Bell:  
 Right, I'm. I got you.

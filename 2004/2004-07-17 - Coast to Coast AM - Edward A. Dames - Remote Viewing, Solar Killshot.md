@@ -860,7 +860,7 @@ Yeah, agency.
 When-
 
 [01:15:19] Edward A. Dames:  
-Human, not-
+Not human, not-
 
 [01:15:20] Art Bell:  
 Ah.

@@ -624,16 +624,16 @@ But we got smart.
 Right. We got smart. And the other advantage that our educational system has is that it does allow the so-called genius to thrive. See, Bill Gates as a kid probably would not have done very well in China at all. While in this country, the Maverick, the Iconoclast, the Richard Feynman, the Bill Gates, they are allowed to flourish.
 
 [01:24:01] Art Bell:  
-So you assign a really big a quotient of importance to our individual entrepreneur.
+So you assign a really big a quotient of importance to our individual entrepreneur, like -
 
 [01:24:11] Michio Kaku:  
-Well, it is one of our secret weapons.
+Well, it is, it is one of our secret weapons.
 
 [01:24:15] Art Bell:  
 I guess it is. Yeah.
 
 [01:24:16] Michio Kaku:  
-We attract these people from around the world. They are innovative. They're not welcome in their home country because they are considered oddballs in their country, but in this country they're called geniuses, and so we prize them. And you know these people start entire industries. These people don't take away jobs from American citizens. They create entire industries.
+That we attract these people from around the world. They are innovative. They're not welcome in their home country because they are considered oddballs in their country, but in this country they're called geniuses, and so we prize them. And you know these people start entire industries. These people don't take away jobs from American citizens. They create entire industries.
 
 [01:24:37] Art Bell:  
 Well -

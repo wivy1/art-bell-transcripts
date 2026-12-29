@@ -446,7 +446,13 @@ Well, you know, you've had on your program, you've had Pamela Stonebrooke on you
 I absolutely have, yes.
 
 [01:05:12] John Mack:  
-And Pamela, Pam, Diva, likes to be called, she's had encounters with these reptilian beings and she's had a lot of guts to talk about this because, ho, ho, ho. I know. And sex with aliens, blah, blah, blah.
+And Pamela, Pam, Diva, likes to be called, she's had encounters with these reptilian beings and she's had a lot of guts to talk about this because, ho, ho, ho.
+
+[01:05:23] Art Bell:  
+I know.
+
+[01:05:23] John Mack:  
+And sex with aliens, blah, blah, blah.
 
 [01:05:25] Art Bell:  
 I know.

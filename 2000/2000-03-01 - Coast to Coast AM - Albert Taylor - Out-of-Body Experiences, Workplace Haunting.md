@@ -652,7 +652,13 @@ very first aircraft. We helped help design that thing, put it together,
 Doing doing what?
 
 [00:51:35] Albert Taylor:  
-I worked in the avionics bay is kind of-it's called an E-bay-and I had to do with the equipment rack design. Worked on the flight control areas. Wow. Did analysis on different configurations, analyzed if things would, you know, were feasible, if it would work, and actually did some hands-on work and actually helped construct the actual first stealth fighter ever. And we sent that off to for testing.
+I worked in the avionics bay is kind of-it's called an E-bay-and I had to do with the equipment rack design. Worked on the flight control areas.
+
+[00:51:48] Art Bell:  
+Wow.
+
+[00:51:48] Albert Taylor:  
+Did analysis on different configurations, analyzed if things would, you know, were feasible, if it would work, and actually did some hands-on work and actually helped construct the actual first stealth fighter ever. And we sent that off to for testing.
 
 [00:52:08] Art Bell:  
 Wow! I say again, pretty neat. Well, I've heard a number of things about, of course, the F-117. I guess is effective from a stealthy point of view, but I've heard a lot of things about the B-2, which uses essentially the same technology, and I'm told that a lot of older radars, they see B B-2s just fine. Is that true?
@@ -1444,7 +1450,19 @@ Thank you.
 You know, somebody going back for a moment, regressing for a moment. Somebody reminds me that about three weeks ago, maybe a little more now, we tried to fire something from California and shoot it down over the Pacific, and we missed. And so then they had a second test, and we reportedly destroyed whatever it was.
 
 [01:25:58] Albert Taylor:  
-Right. Yeah, I remember that. Yeah. Used a kinetic. It was a kinetic device of some sort. Right. You know, a million BBs or however, whatever they use. I don't know what they use. Anyway, a few different designs.
+Right. Yeah, I remember that.
+
+[01:26:00] Art Bell:  
+Yeah. Used a kinetic. It was a kinetic device of some sort.
+
+[01:26:04] Albert Taylor:  
+Right.
+
+[01:26:05] Art Bell:  
+You know, a million BBs or however, whatever they use. I don't know what they use. Anyway,
+
+[01:26:09] Albert Taylor:  
+There's a few different designs.
 
 [01:26:10] Art Bell:  
 Thousands of Ginsu knives. Who knows?
@@ -1558,7 +1576,13 @@ Oh God! First of all, when I first wrote this book. I self-published it, and I s
 Having all that experience, having all that experience in previous stealth work,
 
 [01:31:33] Albert Taylor:  
-Right? Well, you know, I had this weird idea that somebody would be interested in reading this information and what I've discovered about the night paralysis. Yes. Even though my wife, at the time I was married, at the time thought that that was it was everything was great. She was supportive as long as I didn't get carried away, like quit my job, you know, that kind of thing. So I had this idea. I really felt it deep, deep down in my soul that I wanted to get this book out there for the people to read, and I and it came to the point where I had to make a decision between aerospace and this book, and I chose I chose the book. Totally disrupted my home life, wrecked it, as a matter of fact. Next thing I knew, I found myself in divorce court, pretty much with the book was about all I got out of the divorce. And I'm sitting there thinking, okay, well then I'm just going to try to market this spiritual book the best I can. And I got a distributor, which was one of the top five distributors in the United States, which was Atrium at the time. They've since then gone defunct. But here, the book was beginning to sell, and this was before you and I contacted each other. You contacted me.
+Right? Well, you know, I had this weird idea that somebody would be interested in reading this information and what I've discovered about the night paralysis.
+
+[01:31:44] Art Bell:  
+Yes.
+
+[01:31:44] Albert Taylor:  
+Even though my wife, at the time I was married, at the time thought that that was it was everything was great. She was supportive as long as I didn't get carried away, like quit my job, you know, that kind of thing. So I had this idea. I really felt it deep, deep down in my soul that I wanted to get this book out there for the people to read, and I and it came to the point where I had to make a decision between aerospace and this book, and I chose I chose the book. Totally disrupted my home life, wrecked it, as a matter of fact. Next thing I knew, I found myself in divorce court, pretty much with the book was about all I got out of the divorce. And I'm sitting there thinking, okay, well then I'm just going to try to market this spiritual book the best I can. And I got a distributor, which was one of the top five distributors in the United States, which was Atrium at the time. They've since then gone defunct. But here, the book was beginning to sell, and this was before you and I contacted each other. You contacted me.
 
 [01:32:53] Art Bell:  
 Right here,
@@ -1848,7 +1872,13 @@ Well, because she didn't have a lot of her personality traits and ego and things
 A former shadow,
 
 [01:48:40] Albert Taylor:  
-Right? Exactly. She was more. She was in a in her pure pure form, rather than in a contaminated form like we are, you know, here.
+Right. Exactly. She was more. She was in a in her pure pure form,
+
+[01:48:45] Art Bell:  
+Well, that doesn't-
+
+[01:48:45] Albert Taylor:  
+rather than in a contaminated form like we are, you know, here.
 
 [01:48:49] Art Bell:  
 So you're saying she's better than she was?
@@ -2142,7 +2172,13 @@ Oh yeah.
 In summer of 2001, I thought, ha ha ha. He's found out.
 
 [02:10:13] Albert Taylor:  
-And you know, and I picked that topic, that subtitle, for a very good reason, because I am going to talk about in that book, and I'm probably getting way ahead of my publisher, who's going to call me tomorrow, tell me I should be talking about the paperback coming out in April, but the reason I picked that that subtitle is because in the astral plane there are areas that you can experience what people would probably consider to be a hell. Oh. But it's not Lucifer's hell. It's not something that is always there.
+And you know, and I picked that topic, that subtitle, for a very good reason, because I am going to talk about in that book, and I'm probably getting way ahead of my publisher, who's going to call me tomorrow, tell me I should be talking about the paperback coming out in April, but the reason I picked that that subtitle is because in the astral plane there are areas that you can experience what people would probably consider to be a hell.
+
+[02:10:35] Art Bell:  
+Oh.
+
+[02:10:36] Albert Taylor:  
+But it's not Lucifer's hell. It's not something that is always there.
 
 [02:10:40] Art Bell:  
 Well, then what is it? God's hell?
@@ -2346,7 +2382,13 @@ Okay,
 So there's a reason why we're here. Okay, everyone can change. Everyone can contribute. There's truly a reason why we are here, and I would come back if nothing else to assist as many people as I possibly can to try to discover their own self-awareness or their own consciousness.
 
 [02:20:03] Caller 5:  
-Okay, now let me make an observation, if I can. Sure. My background is from a born-again belief, and I've seen enough people who are possessed with the devil to know that what you see is nothing more than the spiritual actuality of demon dealing with demons, and one day, believe me, you will find that out. Have a good day.
+Okay, now let me make an observation, if I can.
+
+[02:20:06] Albert Taylor:  
+Sure.
+
+[02:20:07] Caller 5:  
+My background is from a born-again belief, and I've seen enough people who are possessed with the devil to know that what you see is nothing more than the spiritual actuality of demon dealing with demons, and one day, believe me, you will find that out. Have a good day.
 
 [02:20:27] Art Bell:  
 Well, see, he didn't want to debate that. So one of these days, what you've been seeing as this friendly little Casper guy is going to look more like something that was in Alien with the jaws and the dripping stuff.
@@ -2822,7 +2864,13 @@ Jibe well with a lot of the conspiracy theories that I was kind of taught, you k
 Sure, of course it, of course it jives.
 
 [02:44:28] Caller 9:  
-Yeah, about how you know the greatest trick he could pull would be to get people to believe that he doesn't exist, or even things like you know not fearing death because if you don't fear death, then you don't worry about this eternal rewards and punishments and all that kind of stuff. Yep. And you know, and like again, you know, we could talk about.
+Yeah, about how you know the greatest trick he could pull would be to get people to believe that he doesn't exist, or even things like you know not fearing death because if you don't fear death, then you don't worry about this eternal rewards and punishments and all that kind of stuff.
+
+[02:44:42] Art Bell:  
+Yep.
+
+[02:44:42] Caller 9:  
+And you know, and like again, you know, we could talk about.
 
 [02:44:45] Art Bell:  
 All right, all right. Well, let's separate this little bit for a second. Now, Al, having an out-of-body experience as such, a generic OBE, in other words, rising out of your body, maybe like the guy was talking about here on the phone a little while ago, being above the bed. That would not necessarily lead you to believe suddenly stop fearing death, to lead you to believe that there is an existence after death, because you would have to conclude logically in your own mind that, insofar as that experience was concerned, it's a function of a normal human living brain.
@@ -3503,7 +3551,13 @@ You would be snapped back right away.
 Right, it would be like crashing in from the ceiling. But you know, there's, I'm gonna, I can say this clearly, and and it's.
 
 [03:23:09] Art Bell:  
-Well, you know, Albert, this is the part where I say, yeah, but, a lot of people, you know, that you frequently hear the phrase, he died peacefully in his sleep, right? Huh. Well, how do you know he died peacefully in his sleep? He was alone. Maybe he woke up and went, Oh my God! Raising terrible pain, but you never know it, and they report later he died peacefully in his sleep. What do they know? Okay, so if you're out of your body and you start having an immediate, you know, terminal condition, then then what favor is done by snapping back into that?
+Well, you know, Albert, this is the part where I say, yeah, but, a lot of people, you know, that you frequently hear the phrase, he died peacefully in his sleep, right?
+
+[03:23:21] Albert Taylor:  
+Uh-huh.
+
+[03:23:22] Art Bell:  
+Well, how do you know he died peacefully in his sleep? He was alone. Maybe he woke up and went, Oh my God! Raising terrible pain, but you never know it, and they report later he died peacefully in his sleep. What do they know? Okay, so if you're out of your body and you start having an immediate, you know, terminal condition, then then what favor is done by snapping back into that?
 
 [03:23:47] Albert Taylor:  
 I can really answer that question, Art.
@@ -3683,7 +3737,13 @@ Yes, especially because of the nature of basically what I'm about ready to say.
 Fire away.
 
 [03:28:08] Caller 19:  
-Basically, you know, I'm a lot like Albert. Al, I've had these experiences since I can remember. I literally have pictures that I have drawn at two and a half that picture these things. Wonderful. But I do tend to agree with Art that it is a dualistic universe. You cannot have good unless you have bad. And in, I've seen a lot of different forms of entities. I've also seen them literally shift forms in front of me. So I know for a fact that sometimes when things look good, they're not good. And sometimes when things look not as oh beautiful as our human eyes tend to rate beauty. Sometimes they are very beautiful indeed. Right. It's a gut instinct that you got to go off of. I've seen the hooded figures. I have seen shadowy photo negative figures. I have seen blondes, beautiful blondes. I've seen little greys. I've seen everything. I've seen these things shift from one thing to another. And the only thing that keeps me from going crazy is I have had people literally see what I have seen in conjunction with what is happening to me.
+Basically, you know, I'm a lot like Albert. Al, I've had these experiences since I can remember. I literally have pictures that I have drawn at two and a half that picture these things.
+
+[03:28:22] Albert Taylor:  
+Wonderful.
+
+[03:28:24] Caller 19:  
+But I do tend to agree with Art that it is a dualistic universe. You cannot have good unless you have bad. And in, I've seen a lot of different forms of entities. I've also seen them literally shift forms in front of me. So I know for a fact that sometimes when things look good, they're not good. And sometimes when things look not as oh beautiful as our human eyes tend to rate beauty. Sometimes they are very beautiful indeed. Right. It's a gut instinct that you got to go off of. I've seen the hooded figures. I have seen shadowy photo negative figures. I have seen blondes, beautiful blondes. I've seen little greys. I've seen everything. I've seen these things shift from one thing to another. And the only thing that keeps me from going crazy is I have had people literally see what I have seen in conjunction with what is happening to me.
 
 [03:29:25] Art Bell:  
 Well, I want more beautiful blondes.

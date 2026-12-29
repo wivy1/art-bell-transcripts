@@ -458,13 +458,13 @@ Yes, and plus we gave them most of them too. So.
 All right. Well, again, we're probably ahead of things. So then there was one accurate prediction. Were there many more?
 
 [00:17:58] Vance Davis:  
-In fact, we were given some predictions that we wanted predictions. Let me clarify: predictions that could be reportable. In other words, that we would see in the paper or something.
+In fact, we were given some predictions that we wanted predictions. Let me clarify: predictions that could be reportable. In other words, that we would see in the paper or something of that nature.
 
 [00:18:12] Art Bell:  
 Yeah, I think it makes sense from an honest research point of view to do exactly what you were doing. That makes sense.
 
 [00:18:18] Vance Davis:  
-We didn't have to dig too hard to get.
+Right, something we didn't have to dig too hard to get.
 
 [00:18:20] Art Bell:  
 That's right.
@@ -961,10 +961,10 @@ Very weird. We were treated with kid gloves, Art, and that's not usual. That is 
 No, it isn't. Were you actually interrogated?
 
 [00:39:40] Vance Davis:  
-Yes, we were. We were supposed to be interrogated for three weeks at Fort Benning, Georgia, and it only lasted three days. When the captain came in, the captain became Captain Brown. He actually told us what was going on. We didn't even know we were in the news until he told us. We weren't allowed to watch TV, but they were doing the interrogation. And a guy, the captain came in, knocked on the door. Ken was being interrogated. Time told the guy he had a phone call, and the guy said, "Well, can we take it later?" And he said, "No, you have to take it now. It's the White House." Next thing we know,
+Yes, we were. We were supposed to be interrogated for three weeks at Fort Benning, Georgia, and it only lasted three days. When the captain came in, the captain became Captain Brown. He actually told us what was going on. We didn't even know we were in the news until he told us. We weren't allowed to watch TV, but they were doing the interrogation. And a guy, the captain came in, knocked on the door. Ken was being interrogated. Time told the guy he had a phone call, and the guy said, "Well, can we take it later?" And he said, "No, you have to take it now. It's the White House." Next thing we know, he went back.
 
 [00:40:16] Art Bell:  
-The White went. Excuse me, it was the White House.
+The White- wait, wait a minute. Excuse me, it was the White House?
 
 [00:40:18] Vance Davis:  
 It was his boss from the White House.
@@ -3234,13 +3234,13 @@ Yes, I can give you their. Yes, I believe my family, and absolutely, and I'm wil
 No, don't do that. But I mean, you can do it privately if you want.
 
 [02:10:47] Caller 24:  
-All right,
+But-
 
 [02:10:48] Art Bell:  
-Look, I'd be happy to talk to your brother-in-law. Have he?
+All right, look, I'd be happy to talk to your brother-in-law. Have he- have him-
 
 [02:10:51] Caller 24:  
-Can I give you privately?
+Can I give you privately? Put me up there and bring me back.
 
 [02:10:53] Art Bell:  
 Yes. Yes. Fax it to me. Fax it to me.

@@ -3092,19 +3092,25 @@ That's okay. So by then your own definition, you're not one.
 I said that I don't have a belief in a god. That makes me an atheist.
 
 [03:06:30] Art Bell:  
-If you, as an article of faith, believe there is not a god, it's not
+If you, as an article of faith, believe there is not a god-
 
-[03:06:35] Caller 41 (Aaron):  
-An article of faith. It's not.
+[03:06:33] Caller 41 (Aaron):  
+It's not an article of faith.
 
 [03:06:35] Art Bell:  
-No. In other words, you can't prove it one way or the other.
+It's not?
+
+[03:06:35] Caller 41 (Aaron):  
+No.
+
+[03:06:36] Art Bell:  
+In other words, you can't prove it one way or the other.
 
 [03:06:37] Caller 41 (Aaron):  
-I don't have to prove anything. I'm not the one making the ah.
+I don't have to prove anything. I'm not the one making the claim.
 
 [03:06:40] Art Bell:  
-You're an agnostic.
+Ah, you're an agnostic.
 
 [03:06:41] Caller 41 (Aaron):  
 Oh, label me and negate me. I don't care.

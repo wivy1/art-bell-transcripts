@@ -1121,10 +1121,10 @@ But my theory is that Ed is actually the real-life version of the X-Files cigare
 Yeah, we have.
 
 [01:29:13] Caller 4:  
-But I think sometimes it's actually your listeners that frighten me more than any of your guests. And pardon me, Ed, but those that nothing personal, but those that accept the Twilight Zone tales unquestioningly are to me most likely, excuse me, most likely the same people who believe that WWF is real and the Blair Witch Project is a true story.
+But I think sometimes it's actually your listeners that frighten me more than any of your guests. And pardon me, Ed, but those that nothing personal, but those that accept the Twilight Zone tales unquestioningly are to me most likely, excuse me, most likely the same people who believe that WWF is real and the Blair Witch Project is a true story. And I wanted to leave you with one-
 
 [01:29:33] Edward A. Dames:  
-I'm neither a TV watcher or a writer, so you're a lot of this is being lost on me.
+I'm not a moviegoer, a TV watcher or a writer, so you're - you're - a lot of this is being lost on me.
 
 [01:29:39] Art Bell:  
 Well,
@@ -2081,7 +2081,13 @@ I don't know.
 You might, huh?
 
 [02:12:16] Caller 16:  
-I'm not sure. I really can't say. The reason I pointed out though, it's actually a law in the books, and yet the government denies it. You know.
+I'm not sure. I really can't say.
+
+[02:12:19] Edward A. Dames:  
+There are still laws on the books with regard to missionary positions, too.
+
+[02:12:20] Caller 16:  
+The reason I pointed it out, though, that it's actually a law on the books, and yet the government denies it. You know.
 
 [02:12:26] Art Bell:  
 Well, it is a law in the books, as a matter of fact. I'm surprised that he would give us that answer, but maybe that's why they're not here yet, because of answers like that. All right. Well,

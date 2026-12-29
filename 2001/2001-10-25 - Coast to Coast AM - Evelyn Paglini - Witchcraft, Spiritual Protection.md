@@ -464,7 +464,13 @@ And there was a tornado in Monticello, Illinois, which is...
 I heard about that. Yes.
 
 [00:32:21] Caller 9:  
-It's the last time there was a tornado in October. Right. Was like the late 1800s.
+Yeah, and it's... The last time there was a tornado in October...
+
+[00:32:25] Art Bell:  
+Right.
+
+[00:32:26] Caller 9:  
+...was like the late 1800s.
 
 [00:32:29] Art Bell:  
 Well, we're going to get more and more extremes of weather, sir. That's not anything I can add to my Quickening. That was in it when it was originally written.

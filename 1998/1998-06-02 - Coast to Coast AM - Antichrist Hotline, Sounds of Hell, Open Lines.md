@@ -1945,10 +1945,16 @@ Is that you?
 Yes.
 
 [01:36:34] Art Bell:  
-And by what? I am a world. And by what means?
+And by what?
+
+[01:36:34] Caller 25:  
+I am a world-
+
+[01:36:35] Art Bell:  
+And by what means?
 
 [01:36:36] Caller 25:  
-Potential to be a world leader.
+I have the potential to be a world leader.
 
 [01:36:38] Art Bell:  
 And by what? Well, sure. By what means will you stop it?
@@ -2293,7 +2299,19 @@ Well, you tell me.
 You want some proof?
 
 [01:49:13] Art Bell:  
-Yeah. Okay. Absolutely. All right. Let's have it.
+Yeah.
+
+[01:49:14] Caller 31:  
+Okay.
+
+[01:49:14] Art Bell:  
+Absolutely.
+
+[01:49:15] Caller 31:  
+All right.
+
+[01:49:16] Art Bell:  
+Let's have it.
 
 [01:49:18] Caller 31:  
 Okay. There are six beasts in Genesis, and they start from Cainan and go to Lamech. If you want to take these numbers down and all your listeners too, get their pencils out. You'll have the verification.
@@ -2770,13 +2788,13 @@ Absolutely. Where do you think he gets his power?
 You know, once I had Father. The last time I had Father Malachi Martin. I don't know whether you happen to hear that or not.
 
 [02:03:21] Caller 34 (Nick):  
-No. No.
+No.
 
-[02:03:22] Art Bell:  
-He's a priest. Has consulted many priests.
+[02:03:21] Art Bell:  
+No. He's a priest. Has consulted-
 
-[02:03:26] Caller 34 (Nick):  
-Followers of me.
+[02:03:25] Caller 34 (Nick):  
+Many priests are followers of me.
 
 [02:03:28] Art Bell:  
 Well, that may remain. Yeah, that may be true. But what I'm getting to here is, I asked Father Martin whether Bill Clinton was perfectly possessed, and you know what he said? No comment. You find that humorous?

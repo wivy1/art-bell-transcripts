@@ -308,7 +308,19 @@ I'm not saying that that is not that's possible. But in the world that we live i
 If you could, you would prevent it, though. If
 
 [00:35:53] Emmanuel McLittle:  
-I don't, I think that there is something natural that prevents it. I think it's very difficult to exist in a mixed marriage. I think is I think. Yeah, but that doesn't. I think that the basis of all real love is directed towards yourself.
+I don't, I think that there is something natural that prevents it. I think it's very difficult to exist in a mixed marriage. I think it is, I think-
+
+[00:36:04] Art Bell:  
+Yeah, but that doesn't-
+
+[00:36:05] Emmanuel McLittle:  
+I think that the basis of all real love
+
+[00:36:07] Art Bell:  
+Yeah, but that's a-
+
+[00:36:08] Emmanuel McLittle:  
+is directed towards yourself.
 
 [00:36:09] Art Bell:  
 Emmanuel, that's a societal difference. It's not a natural one. You used the word natural a while ago.
@@ -392,7 +404,25 @@ The same, excuse me, race.
 Yes.
 
 [00:40:29] Art Bell:  
-Oh, sure, there are. Come on, the divorce rate in white America is terrible. It's probably worse in black America, but it's bad in white America too. Yes. People leave people for other people all the time. Yes. But in the case of leaving, as you point out, a black woman for a white woman, as he made it, you know, financially, boy, oh boy, I took calls, and I'm telling you, there was some serious anger.
+Oh, sure, there are. Come on, the divorce rate in white America is terrible. It's probably worse in black America, but it's bad in white America too.
+
+[00:40:38] Emmanuel McLittle:  
+Yes.
+
+[00:40:39] Art Bell:  
+People leave people for other people
+
+[00:40:41] Emmanuel McLittle:  
+Yes.
+
+[00:40:41] Art Bell:  
+all the time.
+
+[00:40:43] Emmanuel McLittle:  
+Yes.
+
+[00:40:43] Art Bell:  
+But in the case of leaving, as you point out, a black woman for a white woman, as he made it, you know, financially, boy, oh boy, I took calls, and I'm telling you, there was some serious anger.
 
 [00:40:57] Emmanuel McLittle:  
 Yes. Yes.
@@ -563,10 +593,10 @@ What you call irreconcilable differences is usually men who are not ready to rea
 Yeah, sure, but look, I'm all I'm trying to get through all of this fog is that these things that go right or go wrong can happen in a mixed marriage or a same race marriage.
 
 [00:56:31] Emmanuel McLittle:  
-Yes.
+Yes. Yes.
 
 [00:56:33] Art Bell:  
-Yes. Yes.
+Yes.
 
 [00:56:34] Emmanuel McLittle:  
 Quicker in mixed marriages. Quicker in mixed marriages. Check the statistics; they don't last long.
@@ -1654,7 +1684,13 @@ Loveland, Colorado.
 Welcome.
 
 [01:51:59] Caller 7:  
-Thank you. Good evening, Mr. McLittle. I have read your magazine and enjoyed it. Two issues you've brought up, I feel very strongly about. One I agree, and the other, I disagree with you. Okay. First of all, when it comes to liberals, you couldn't be more right. I feel that conservatives use their power and resources to empower big government and big business to continue exploiting people.
+Thank you. Good evening, Mr. McLittle. I have read your magazine and enjoyed it. Two issues you've brought up, I feel very strongly about. One I agree, and the other, I disagree with you.
+
+[01:52:10] Emmanuel McLittle:  
+Okay.
+
+[01:52:11] Caller 7:  
+First of all, when it comes to liberals, you couldn't be more right. I feel that conservatives use their power and resources to empower big government and big business to continue exploiting people.
 
 [01:52:24] Emmanuel McLittle:  
 Yes.
@@ -2749,13 +2785,19 @@ And they can't get their understanding is clouded by what they receive, so that 
 Right.
 
 [02:50:30] Emmanuel McLittle:  
-And it's like what we talk about on the surface, ma'am, is a clever distraction to avoid the deeper and the inner.
+And it's like what we talk about on the surface, ma'am, is a clever distraction
+
+[02:50:34] Caller 21:  
+Right.
+
+[02:50:34] Emmanuel McLittle:  
+to avoid the deeper and the inner.
 
 [02:50:37] Caller 21:  
-Right. Right.
+Right.
 
 [02:50:37] Emmanuel McLittle:  
-Distraction because it's painful in there.
+It's a distraction because it's painful in there.
 
 [02:50:41] Caller 21:  
 Mm-hmm.

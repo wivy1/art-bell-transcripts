@@ -306,10 +306,10 @@ How about On the Road Again?
 That that would be good.
 
 [00:38:24] Art Bell:  
-I gotta go. I gotta go. Okay.
+I gotta go. I gotta go.
 
-[00:38:26] Caller 3 (Kurt):  
-Well, thanks a lot, Art, and keep up the great work.
+[00:38:25] Caller 3 (Kurt):  
+Okay. Well, thanks a lot, Art, and keep up the great work.
 
 [00:38:29] Art Bell:  
 Good night. Jack Anderson, coming right up.
@@ -1863,10 +1863,10 @@ That's what they're doing.
 You were asking about the millennium.
 
 [02:25:18] Art Bell:  
-Yeah. I mean, we're two days away. Yeah.
+Yeah. I mean, we're two days away.
 
-[02:25:22] Jack Anderson:  
-What? Do you feel that this is going to bring significant change?
+[02:25:21] Jack Anderson:  
+Yeah. What? Do you feel that this is going to bring significant change?
 
 [02:25:32] Art Bell:  
 I've wavered back and forth on what I think. With regard to Y2K, even with some of the stories I'm getting now about Great Britain, which I told you about earlier. Yeah, I still think it's going to be more of a people problem than it's going to be a machine problem.

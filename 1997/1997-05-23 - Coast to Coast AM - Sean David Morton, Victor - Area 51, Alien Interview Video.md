@@ -1703,10 +1703,10 @@ Okay, and we connected into a system that asked for a pass, and we gave the one 
 Yes,
 
 [02:51:46] Caller 3:  
-And it connected through that, and it asked for a document number. So we put in the BLM number, and it said, you know, print out the land acquisition document again. And we said next document, and it started talking about. It was a. Started talking about like, the raid on Rancho Santa Fe that they were planning, and I'm not sure what that is. They didn't raid. I thought the people just like committed.
+And it connected through that, and it asked for a document number. So we put in the BLM number, and it said, you know, print out the land acquisition document again. And we said next document, and it started talking about. It was a. Started talking about like, the raid on Rancho Santa Fe that they were planning, and I'm not sure what that is. They didn't raid. I thought the people just like committed suicide, right?
 
 [02:52:16] Art Bell:  
-Excuse me, a raid on Rancho Santa Fe.
+Excuse me, a raid on Rancho Santa Fe?
 
 [02:52:19] Caller 3:  
 Yeah, like a weapons charge for like weapons and illegal chemicals.

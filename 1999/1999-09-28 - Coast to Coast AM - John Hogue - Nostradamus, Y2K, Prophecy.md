@@ -63,8 +63,11 @@ Well, with that I certainly agree. Thanks, Fritz.
 [00:20:19] Caller 1 (Fritz):  
 Take care.
 
-[00:20:20] Art Bell:  
-I agree with that. Something is going to happen. So, make wise use of your time.
+[00:20:19] Art Bell:  
+See ya.
+
+[00:20:22] Art Bell:  
+Yep. I agree with that. Something is going to happen. So, make wise use of your time.
 
 [00:22:53] Art Bell:  
 Good morning, everybody. I'm Art Bell. It's great to be here. It really is great to be here, and to stay here, you may need to make it through some rather interesting times coming up. And before I get into any great detail with regard to that, I'm supposed to do this.

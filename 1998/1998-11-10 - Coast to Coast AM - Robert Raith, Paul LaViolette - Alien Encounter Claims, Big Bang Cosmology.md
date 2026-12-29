@@ -1773,13 +1773,25 @@ Doctor, we're at a interesting point here. I had forgotten to tell the audience:
 I'm in Washington area.
 
 [02:48:30] Art Bell:  
-As in Washington DC. DC. Right,
+As in Washington DC.
+
+[02:48:31] Paul LaViolette:  
+DC.
+
+[02:48:31] Art Bell:  
+Uh-huh.
 
 [02:48:32] Paul LaViolette:  
-east coast.
+Right, east coast.
 
 [02:48:33] Art Bell:  
-Right, where it's coming up on five o'clock in the morning. Yeah. Now I have one final hour of the program to do, and you are welcome to it, or at this point, you are welcome to also go to bed and get some sleep.
+Right, where it's coming up on five o'clock in the morning.
+
+[02:48:36] Paul LaViolette:  
+Yeah.
+
+[02:48:37] Art Bell:  
+Now I have one final hour of the program to do, and you are welcome to it, or at this point, you are welcome to also go to bed and get some sleep.
 
 [02:48:46] Paul LaViolette:  
 I can keep going.

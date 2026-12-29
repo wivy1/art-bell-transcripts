@@ -551,7 +551,7 @@ Yeah, I would think so.
 Put it in the cauldron and stirred it up, or ground it up, or whatever. You'd say, hey,
 
 [00:38:30] Caller 9:  
-I mean, I would
+I mean, I- I would think so.
 
 [00:38:30] Art Bell:  
 Give me a suit, or I'm out of here, right?
@@ -1264,10 +1264,10 @@ Well, it occurred that one way. Like I say, no matter how many times you watch t
 Well, but you know, what would- if we were back trying to affect something? What would our- would we be seen? Would we not be seen? What would be?
 
 [01:28:01] J. Richard Gott III:  
-Oh no, you would be seen
+Oh no, you- you would- you would be seen.
 
 [01:28:03] Art Bell:  
-In the physical in every way. You
+In the physical in every way, you'd be-
 
 [01:28:05] J. Richard Gott III:  
 Oh absolutely. You'd be there. You have atoms, and you're made out of atoms. You would walk around like anyone else.

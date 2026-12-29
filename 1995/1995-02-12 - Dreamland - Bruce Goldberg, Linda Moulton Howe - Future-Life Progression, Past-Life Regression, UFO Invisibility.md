@@ -830,7 +830,13 @@ And white is always-you'll never lose with white. When somebody sees an aura and
 All right, east of the Rockies, you're on the air with Dr. Bruce Goldberg. Hi.
 
 [01:10:15] Caller 5 (Saul):  
-Yes. Hello. Hello. My name is Saul.
+Yes. Hello.
+
+[01:10:16] Art Bell:  
+Hello.
+
+[01:10:17] Caller 5 (Saul):  
+My name is Saul.
 
 [01:10:18] Art Bell:  
 All right, just give us your first name and where you're calling from.
@@ -1392,7 +1398,13 @@ Well, the devil really, you know, we don't really have any evidence of a devil o
 Even the attached entities that I work with with my patients, who've you know not been very nice to them, but they haven't made them spit up split pea soup and they haven't taken their soul away and they haven't put them into some dungeon of hell for eternity. I have not seen any evidence of that. So to me, the devil is just in your mind if you allow it to be, or if you happen to watch old Flip Wilson Flip Wilson TV shows, you know.
 
 [01:43:28] Art Bell:  
-All right. What about talk radio, Doctor? Now you didn't mention that, but I'll mention it. Talk radio concentrates mainly on the negative, because we concentrate on the news, and if you read the news, the news is mainly negative, and we talk about these things. Right. Well, then is it demonic?
+All right. What about talk radio, Doctor? Now you didn't mention that, but I'll mention it. Talk radio concentrates mainly on the negative, because we concentrate on the news, and if you read the news, the news is mainly negative, and we talk about these things.
+
+[01:43:42] Bruce Goldberg:  
+Right. Well, then-
+
+[01:43:43] Art Bell:  
+Is it, is it demonic?
 
 [01:43:46] Bruce Goldberg:  
 Well, I mean, you know, I wouldn't say it's demonic. I don't think the news is trying to say take your firstborn and slit its throat, you know, things like that. But don't forget the people who write the news. If you if if you reported the news or not, you mean specifically personally you, but if the news was presented with a more shall we say equal time of positivity to negativity, then I think that would affect a lot of people.

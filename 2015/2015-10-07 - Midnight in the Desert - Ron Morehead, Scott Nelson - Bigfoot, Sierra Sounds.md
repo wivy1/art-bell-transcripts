@@ -1261,10 +1261,10 @@ Yes.
 Very smart.
 
 [01:38:31] Art Bell:  
-Why
+Why-
 
 [01:38:32] Ron Morehead:  
-They were happy to see us,
+It's like they were happy to see us.
 
 [01:38:33] Art Bell:  
 Right? Everybody always asks, and I'm getting messages on my computer called the wormhole. Why no bones? Why no bones? Why no remains? Are they? Do they live forever or what?

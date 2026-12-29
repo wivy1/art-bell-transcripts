@@ -170,7 +170,13 @@ Oh, he was with you all the way.
 Okay.
 
 [00:17:36] Art Bell:  
-A very real Satan. In fact, he once made a comment, Father, that he would walk down the streets in New York City, and he would see people, and somehow he would know, instinctively or in a way that only he could know, that he was looking at what he called a perfectly possessed person. You ever hear that phrase?
+A very real Satan. In fact, he once made a comment, Father, that he would walk down the streets in New York City, and he would see people, and somehow he would know, instinctively or in a way that only he could know, that he was looking at what he called a perfectly possessed person.
+
+[00:18:01] Jack Ashcraft:  
+Mm-hmm. Mm-hmm.
+
+[00:18:02] Art Bell:  
+You ever hear that phrase?
 
 [00:18:03] Jack Ashcraft:  
 Oh yeah, of course. Yeah, I mean, anyone who's involved in exorcism ministry for any length of time, and I want to stress that that is just a small aspect of an overall sacerdotal ministry. But anyone who's been involved with it for any length of time develops a discernment and is able to recognize the signs of possession. And there are some who propose a perfect possession, which means that the demonic entity is in full and complete control, 24 hours, seven days a week,
@@ -553,13 +559,19 @@ Absolutely not.
 Thought not.
 
 [01:00:39] Jack Ashcraft:  
-You know, you're not going to see heads spinning and you know, the pea soup type thing. You know, you can see demonstrative outbursts, and you can sometimes witness objects moving, strange things, such as words forming underneath the skin of the possessed.
+You know, you're not going to see heads spinning and you know, the pea soup type thing. You know, you can see demonstrative outbursts, and you can sometimes witness objects moving, strange things, such as words forming underneath the skin...
+
+[01:01:01] Art Bell:  
+Ooh.
+
+[01:01:02] Jack Ashcraft:  
+...of the possessed.
 
 [01:01:03] Art Bell:  
 Have you seen that?
 
 [01:01:05] Jack Ashcraft:  
-I haven't personally seen that. No, I have heard several different voices emerge at the same time.
+I haven't personally seen that, no. I have heard several different voices emerge at the same time.
 
 [01:01:15] Art Bell:  
 Oh, at the same time?
@@ -1091,10 +1103,16 @@ Well, it's an approved apparition of the church, and so the Catholic faithful.
 Endorsed.
 
 [01:46:43] Art Bell:  
-Okay, I think he disappeared again. Yes. The answer to your question is yes. Okay.
+Okay, I think he disappeared again. Yes. The answer to your question is yes.
+
+[01:46:50] Caller 4:  
+Okay.
+
+[01:46:51] Art Bell:  
+He absolutely...
 
 [01:46:51] Caller 4:  
-He. I mean, I believe in it too. But the thing is, is that, in other words, the signal I'm getting from you is that just because it may not be endorsed by the Vatican, really doesn't mean anything when it comes to God.
+I mean, I believe in it too. But the thing is, is that, in other words, the signal I'm getting from you is that just because it may not be endorsed by the Vatican, really doesn't mean anything when it comes to God.
 
 [01:47:09] Art Bell:  
 I would let Father handle that one. Thank you, not me. Okay. He's temporarily disconnected, Father. If you can hear me, you might move your wires around a little bit or something. I don't know what's going on.
@@ -1521,10 +1539,10 @@ Correct.
 I mean, so I'm as anyway. Caller, you had another question.
 
 [02:08:01] Caller 10 (Kurt):  
-I don't. He's no Father Malachi. I'm just going to end the call now. Goodbye.
+I don't. He's no Father Malachi. I'm just going to end the call now. Goodbye. Good night, Art.
 
 [02:08:06] Art Bell:  
-Good night. Good night. All right. So he is no Father Malachi. He says he doesn't say he is Father Malachi.
+Good night. All right. So he is no Father Malachi. He says he doesn't say he is Father Malachi.
 
 [02:08:12] Jack Ashcraft:  
 Nope.

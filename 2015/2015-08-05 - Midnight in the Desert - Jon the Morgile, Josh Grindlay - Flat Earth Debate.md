@@ -1226,7 +1226,7 @@ Because it's on the opposite side of the sun, Jon. The sun's in the way.
 There are stars that should be totally invisible during the entire winter that we can see overhead in the winter, and we can also see them overhead in the summer. There's no way. There's no way we could ever see the same stars in the winter in compared to the summer because the sun would be behind, you know, in between the other those stars in your eye.
 
 [01:08:44] Josh Grindlay:  
-That's exactly why we don't see Vega in the winter. You're
+That's exactly why we don't see Vega in the winter. You're saying-
 
 [01:08:47] Jon the Morgile:  
 One star, one star.

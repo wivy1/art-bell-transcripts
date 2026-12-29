@@ -477,16 +477,16 @@ So what is it you're asking?
 What I'm asking is, I'm asking your listeners perhaps if. Reading in the
 
 [00:36:47] Art Bell:  
-You'll get it out. I really want to hear this. I do.
+You'll get it out. I really want to hear this. Go ahead. Go ahead.
 
-[00:36:50] Caller 10 (Tom):  
-It was just a peculiar thing that I noticed on both of the helmets that they if you were to have
+[00:36:49] Caller 10 (Tom):  
+I do. It was just a peculiar thing that I noticed on both of the helmets that they if you were to have
 
 [00:37:00] Art Bell:  
-Turn the C on a side it would be just like
+Turn the C on a side it would be just like the-
 
 [00:37:02] Caller 10 (Tom):  
-The C on the side and the horseshoe on its side it was the same.
+Turn the C on the side and the horseshoe on its side it was the same.
 
 [00:37:11] Art Bell:  
 All right. Yes. I guess those who watch the game may or may not have noticed that. Max in Canada, you're on the air. Hello.
