@@ -160,13 +160,19 @@ Yes, I am a master mason.
 You are a master mason. Now, how does that differ from a 33 degree?
 
 [00:28:25] Caller 2:  
-Well, let's talk about that real quick. First of all, I want to tell you about all the because I
+Well, let's talk about that real quick. First of all, I want to tell you about all the- about people-
 
 [00:28:31] Art Bell:  
-I don't know anything about Mason.
+Because I don't know anything about masonry.
 
 [00:28:33] Caller 2:  
-Okay, I mean let me tell you about what people consider levels, right?
+Okay.
+
+[00:28:33] Art Bell:  
+I mean nothing.
+
+[00:28:34] Caller 2:  
+Let me tell you about what people consider levels, right?
 
 [00:28:37] Art Bell:  
 Yes, yes, yes.
@@ -247,7 +253,19 @@ Well, there are some out there who would think that's being done so, you know, t
 No, no, nothing like that. In fact, most of the secrets of masonry, to the chagrin of a lot of masons, have come out in books and even on TV. A lot of the
 
 [00:31:07] Art Bell:  
-All the secrets are out? All the secrets? No, no, no. You said no. Wait. Let's qualify it. You said you're a master mason. How does that compare to a thirty- There is a 33rd degree Mason, right?
+All the secrets are out? All the secrets? No, no, no. You said no. Wait. Let's qualify it. You said you're a master mason.
+
+[00:31:14] Caller 2:  
+Uh-huh.
+
+[00:31:15] Art Bell:  
+How does that compare to a thirty- There is a 33-
+
+[00:31:18] Caller 2:  
+Yes.
+
+[00:31:18] Art Bell:  
+Degree Mason, right?
 
 [00:31:19] Caller 2:  
 And actually, I let's before I get into that, let's go into the levels, okay? What people call levels, there really aren't levels. Well, there's, there is and there isn't. Okay, I'm a master mason.
@@ -918,7 +936,13 @@ Horus was the son of Osiris.
 Oh, oh, that Horus. And what can you tell us of your organization and what goals it has and what secret rituals it has? I've never heard of it,
 
 [00:55:06] Caller 6:  
-But basically it deals with the revealing of concealed information. An initiate would receive certain specific texts, and by concentration of mind, yes, is is to unravel them, Mr.
+But basically it deals with the revealing of concealed information. An initiate would receive certain specific texts, and by concentration of mind-
+
+[00:55:26] Art Bell:  
+Yes.
+
+[00:55:28] Caller 6:  
+Is to unravel their mystery.
 
 [00:55:31] Art Bell:  
 In other words, you're giving certain you're given certain texts, and you read these, and you concentrate, and you come up with the appropriate answers, but they are not specifically spelled out on paper.
@@ -1484,16 +1508,22 @@ And the person that goes that saw him perform goes and tells five of his friends
 No, of course not. No.
 
 [01:15:02] Caller 8:  
-So, Jesus Christ, or Jesus of the Christ, or Jesus of the Unity, the Leader of the Love, was able to perform many, many things. He knew how to save people's lives. He knew how to create things with other. He had a well.
+So, Jesus Christ, or Jesus of the Christ, or Jesus of the Unity, the Leader of the Love, was able to perform many, many things. He knew how to save people's lives. He knew how to create things with other. He had a-
 
 [01:15:16] Art Bell:  
-But how about parting a sea? Now that's not a trivial thing.
+Well, but how about parting a sea? Now that's not a trivial thing.
 
 [01:15:21] Caller 8:  
 No, but that's a weather-related thing, Art.
 
-[01:15:24] Art Bell:  
-Weather-related? That's a weather-related anomaly. Which sea lately has parted because of any weather that we know of?
+[01:15:22] Art Bell:  
+Parting a sea. Weather-related?
+
+[01:15:25] Caller 8:  
+That's a weather-related anomaly.
+
+[01:15:27] Art Bell:  
+Which sea lately has parted because of any weather that we know of?
 
 [01:15:31] Caller 8:  
 Well, I can't really tell you, but the sea was only 6 inches tall.
@@ -3209,7 +3239,13 @@ It does.
 What is the Order of the Quest? Out of curiosity,
 
 [02:10:44] Caller 22:  
-The Order of the Quest and the Jason Society are the new societies that were developed between the heads of the Trilateral Commission and the Council of Foreign Relations (CFR). These are the people that are.
+The Order of the Quest and the Jason Society are the new societies that were developed between the heads of the Trilateral Commission and the Council of Foreign Relations.
+
+[02:10:53] Art Bell:  
+CFR.
+
+[02:10:54] Caller 22:  
+Mm-hmm. These are the people that are leading us into-
 
 [02:10:57] Art Bell:  
 And what what? Order of the Quest. What and Jason? What are the goals of these organizations?
@@ -3233,16 +3269,28 @@ Yeah, let me help you there. The Freemason, the 33rd degree Freemason.
 Yes.
 
 [02:11:38] Caller 22:  
-There's a split of the two. There's a 33rd degree Mason that doesn't have any idea what's going on, and then there's a 33rd degree Mason that moves on to the Knights Templar that moves forward to help with the huh. That moves forward to try to help with the.
+There's a split of the two. There's a 33rd degree Mason that doesn't have any idea what's going on, and then there's a 33rd degree Mason that moves on to the Knights Templar that moves forward to help with the-
+
+[02:11:48] Art Bell:  
+Oh.
+
+[02:11:49] Caller 22:  
+Huh. That moves forward to try to help with the-
 
 [02:11:53] Art Bell:  
 See, now there will be people. They're going to call up. I guarantee, and they're going to say, "This is so much crap."
 
 [02:11:58] Caller 22:  
-Oh, I know. You know that there are not secrets, and I've been in doubt of that, and suspecting the kind of thing you're talking about right now.
+Oh, I know.
+
+[02:11:58] Art Bell:  
+You know, that there are not secrets, and I've been in doubt of that, and suspecting the kind of thing you're talking about right now.
+
+[02:12:04] Caller 22:  
+Uh-huh.
 
 [02:12:05] Art Bell:  
-Huh. So you're saying even within the 33rd degree Mason there is a split.
+So you're saying even within the 33rd degree Mason there is a split.
 
 [02:12:09] Caller 22:  
 There is a split, yes.
@@ -3449,7 +3497,13 @@ Have you ever seen? Well, I'm not going to go into that. That's. I mean, you mig
 Let me read you. I want to read you something and see if you agree with it. What I'm going to read to you is from the BBC News. All right.
 
 [02:21:38] Caller 22:  
-Okay. And another media organization. Okay, but
+Okay. And another media organization.
+
+[02:21:42] Art Bell:  
+Okay, but-
+
+[02:21:43] Caller 22:  
+That's okay.
 
 [02:21:43] Art Bell:  
 October second, October second, BBC News. The headline is "Death to the New World Order." The conspiracy theory about the New World Order is not new, but it is one that everyone is talking about, and taking seriously as we draw closer to the year 2000. A growing number of Americans are so convinced that the New World Order is about to take power that they are making plans to fight back, stockpiling foods, weapons, ammunition. Major Boyd is a trooper in the New Mexico Militia, an armed unit of volunteers, farmers, salesmen, former police officers who are preparing to take the New World Order on. There are 19 million armed American patriots. It says here, this is the BBC, ready to take their country back. I love the BBC.

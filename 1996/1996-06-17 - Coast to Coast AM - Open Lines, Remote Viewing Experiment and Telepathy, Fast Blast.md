@@ -351,16 +351,19 @@ Say, I was listening to a show weeks ago with one of your guests. His name was D
 Who?
 
 [00:32:46] Caller 4:  
-Damon.
-
-[00:32:47] Caller 4:  
-Damon.
+Damon. Damon.
 
 [00:32:47] Art Bell:  
-Brinkley. Dannion Brinkley.
+Brinkley. Dannion Brinkley. Dannion Brinkley.
 
 [00:32:48] Caller 4:  
-Dannion Brinkley. And you guys were talking about this show that was going to be on UPN, and UPN is not available here.
+Dannion Brinkley.
+
+[00:32:49] Art Bell:  
+Yes, uh-huh.
+
+[00:32:51] Caller 4:  
+And you guys were talking about this show that was going to be on UPN, and UPN is not available here.
 
 [00:32:55] Art Bell:  
 Well, then you missed it.
@@ -1064,13 +1067,13 @@ That's the way to work.
 And then, as it balloons, why come to our network?
 
 [00:53:01] Caller 12:  
-Hey, we got some good stuff
+Hey, we got some good stuff too.
 
-[00:53:02] Art Bell:  
-Too. I know it's a wonderful business. No,
+[00:53:03] Art Bell:  
+I know. It's a wonderful business.
 
 [00:53:05] Caller 12:  
-I mean I already got some good stuff spiked.
+No, I mean I already got some good stuff spiked.
 
 [00:53:07] Art Bell:  
 I understand.
@@ -1421,7 +1424,7 @@ Sure.
 All right. Good. Hold on through the break. Here, by request, is Maria. All about my high desert. Listen carefully.
 
 [01:05:09] Art Bell:  
-Well, stand by. We're going to repeat the great remote viewing experiment. My wife is in the other room. She is prepared to back up what I'm about to do. Somebody sent me a fax earlier saying, Hey Art, I bet Vidian was on last time. Well, we didn't have Vidian last time, and it's not on now. So, and the item I've got is so strange that in a million years it could not be guessed. If anybody comes up with this, well, let's just put it this way. What we're about to do is really weird. But we thrive on weird here, and I've got an item that it's really cool. Anyway, great. Let me go back to the young lady who was holding, and then we'll do it. You're back on the
+Well, stand by. We're going to repeat the great remote viewing experiment. My wife is in the other room. She is prepared to back up what I'm about to do. Somebody sent me a fax earlier saying, Hey Art, I bet Vidian was on last time. Well, we didn't have Vidian last time, and it's not on now. So, and the item I've got is so strange that in a million years it could not be guessed. If anybody comes up with this, well, let's just put it this way. What we're about to do is really weird. But we thrive on weird here, and I've got an item that it's really cool. Anyway, great. Let me go back to the young lady who was holding, and then we'll do it. You're back on the air.
 
 [01:06:00] Caller 15:  
 Hi, Art.
@@ -1648,7 +1651,13 @@ Yeah, on K House six oh three, and I really enjoy your show, and I really miss i
 Okay, well, you try and find us on the internet before you come home.
 
 [01:15:13] Caller 18 (Salim):  
-Okay, I have a question about the new La Chupacabra picture. I oh yes. Photograph you have
+Okay, I have a question about the new La Chupacabra picture.
+
+[01:15:18] Art Bell:  
+I- oh, yes.
+
+[01:15:19] Caller 18 (Salim):  
+Photograph you have.
 
 [01:15:19] Art Bell:  
 Yes.
@@ -2770,13 +2779,25 @@ I don't know. I think I can only imagine, in my mind, that the motive is to begi
 Well, I don't think that they will be successful in that because I really don't think that any African Americans or whatever, I really don't think they're going to retaliate. I think they're going to feel sorry for these people who are doing this, and even pray for them.
 
 [01:53:50] Art Bell:  
-Well, I do. I feel very sorry for them. I don't feel like praying for them. Thank you very much for the call. I'm not that much of a Christian. I'm not a good enough Christian. I told you last week, if I was a church-going person and it was my church that burned and I know who did it, I'd go after him. You know, there's no two ways about it. I'd go after him. Naturally, I would be locked up and/or go to the electric chair or something or another. But I would. You know, I'd go after him. There's no question about it. First-time caller line. You're on the air. Hello. Hello. Turn your radio off, sir. That's number one.
+Well, I do. I feel very sorry for them. I don't feel like praying for them. Thank you very much for the call. I'm not that much of a Christian. I'm not a good enough Christian. I told you last week, if I was a church-going person and it was my church that burned and I know who did it, I'd go after him. You know, there's no two ways about it. I'd go after him. Naturally, I would be locked up and/or go to the electric chair or something or another. But I would. You know, I'd go after him. There's no question about it. First-time caller line. You're on the air.
 
-[01:54:25] Caller 37 (HF Bob):  
-This is HF Bob. HF Bob. Right. hello there,
+[01:54:22] Caller 37 (HF Bob):  
+Hello.
 
-[01:54:31] Art Bell:  
-HF Bob. How are you?
+[01:54:23] Art Bell:  
+Hello. Turn your radio off, sir. That's number one.
+
+[01:54:26] Caller 37 (HF Bob):  
+This is HF Bob.
+
+[01:54:28] Art Bell:  
+HF Bob.
+
+[01:54:29] Caller 37 (HF Bob):  
+Right.
+
+[01:54:30] Art Bell:  
+Hello there, HF Bob. How are you?
 
 [01:54:32] Caller 37 (HF Bob):  
 I'm pretty good. Called from Pahrump.
@@ -3164,10 +3185,10 @@ Have you heard about it?
 No, I haven't. But why do they say that will occur?
 
 [02:09:13] Caller 42 (Terry):  
-Well, it would take about a minute to read the article. I could read it. No, no,
+Well, it would take about a minute to read the article. I could read it pretty fast.
 
-[02:09:15] Art Bell:  
-No. Please don't. Just tell me why.
+[02:09:16] Art Bell:  
+No, no, no. Please don't. Just tell me why.
 
 [02:09:17] Caller 42 (Terry):  
 Well, the first time in a couple of centuries, they don't say why, but they do have. This is from the Space Environmental Laboratory.
@@ -3677,10 +3698,16 @@ Yeah, the number of your years total is higher than the number of your IQ, your 
 Well, thank you. That's so sweet of you. East of the Rockies, you're on the air.
 
 [02:25:50] Caller 87:  
-Quick question. A couple of days ago, you had a guy come on, just a caller who had dreams that were coming true about sports events. Yes, I was wondering which name did he say for the U.S.
+Quick question. A couple of days ago, you had a guy come on, just a caller who had dreams that were coming true about sports events?
 
-[02:26:03] Art Bell:  
-Open? I think it was Tom Watson, and I think he blew it. First-time caller line, you're on the air.
+[02:26:00] Art Bell:  
+Yes.
+
+[02:26:01] Caller 87:  
+I was wondering which name did he say for the U.S. Open? Right?
+
+[02:26:04] Art Bell:  
+I think it was Tom Watson, and I think he blew it. First-time caller line, you're on the air.
 
 [02:26:09] Caller 88:  
 Yeah. When will you have Major Ed Dames back on again?
@@ -5207,10 +5234,16 @@ I tell you what, the Republicans are going to have a backlash on this Whitewater
 They are.
 
 [03:04:51] Dr. Democrat:  
-They certainly are. D’Amato did not invite. He did not give Hillary an opportunity to defend these allegations. So, because of fairness and the lack of, they're going to get a backlash because. Not,
+They certainly are. D’Amato did not invite. He did not give Hillary an opportunity to defend these allegations. So, because of fairness and the lack of, they're going to get a backlash because-
 
-[03:05:05] Art Bell:  
-not, not, no way, Doc. What's going to happen is January 20th. Hey, Doc, you know that little dip the president just had in his ratings?
+[03:05:06] Art Bell:  
+Nah, nah, nah, no way, Doc. What's going to happen is-
+
+[03:05:08] Dr. Democrat:  
+Yeah, because on January, January 26th-
+
+[03:05:10] Art Bell:  
+Hey, Doc, you know that little dip the president just had in his ratings?
 
 [03:05:14] Dr. Democrat:  
 Yeah.

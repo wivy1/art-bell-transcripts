@@ -1614,7 +1614,13 @@ Yeah, that guy was real ignorant, but I really respect you for that. But the big
 What?
 
 [01:21:14] Caller 24 (Italian Stallion):  
-That is godlessness, and a few other reasons is because our children they see the $6 trillion deficit, and the kids are smart nowadays. They see that our great great grandparents and everybody have lived really good, and now we've left this big burden on these kids, and they have to pay all this money back. Right. America is really in a bad state right now. We don't realize it.
+That is godlessness, and a few other reasons is because our children they see the $6 trillion deficit, and the kids are smart nowadays. They see that our great great grandparents and everybody have lived really good, and now we've left this big burden on these kids, and they have to pay all this money back.
+
+[01:21:36] Art Bell:  
+Right.
+
+[01:21:36] Caller 24 (Italian Stallion):  
+And America's really in a bad state right now. We don't realize it.
 
 [01:21:41] Art Bell:  
 Well, there is that. Thank you. As a matter of fact, our children are going to be cursing us, and their children. I mean, we're doing all kinds of things that we're not quite thinking through clearly. Have you ever read the implications of storage of high-level nuclear materials, which they plan to store somewhere near me here at Yucca Mountain? We have very short lifespans-70, 80 years, if we're lucky. Some, a very few, longer, not much. That's about it. But we are proposing to store poisonous materials that will have to stay stored and safe for tens of thousands of years. Tens of thousands of years. Can you imagine that? I can barely imagine that these materials will have to stay safe from geologic disruption and trouble for tens of thousands of years. That, my friend, is quite an undertaking and somewhat egotistical. I know they show us containers that will hold this high-level nuclear stuff, and they drop them out of cars and out of airplanes and so forth and so on. Tens of thousands of years. Boy, a lot can happen in that kind of the Rockies, you're on the air. Hi.
@@ -1987,6 +1993,9 @@ It's been there for 20 years.
 
 [01:38:23] Art Bell:  
 Okay. How old are you now?
+
+[01:38:27] Caller 29 (Nancy):  
+Um...
 
 [01:38:28] Art Bell:  
 Roughly.
@@ -3303,13 +3312,19 @@ As a matter of fact, I don't mind it cold. I just hate it when it goes up and do
 Frankly, I have a hard time delineating between minus thirty and minus sixty. Both of me are cold as hell.
 
 [02:17:54] Caller 45:  
-Anyhow, you're talking about this cloning. I really think it's going to be bigger than the atom in a moral sense, so
+Anyhow, you're talking about this cloning. I really think it's going to be bigger than the atom in a moral sense.
 
 [02:18:00] Art Bell:  
-Do I.
+So do I. So do I.
 
 [02:18:01] Caller 45:  
-We don't know how to handle it. Where governments are rushing to ban it. What? By the way,
+We don't know how to handle it. Where governments are rushing to ban it.
+
+[02:18:08] Art Bell:  
+What- by the way,
+
+[02:18:09] Caller 45:  
+Yes.
 
 [02:18:09] Art Bell:  
 Our president, our president, has had a lot to say on cloning in the last few days, saying no government money and enjoining the private sector across three countries. Right? He's asking the private sector not to clone. What has your government in Canada had to say on the subject? Surely something.
@@ -3599,10 +3614,10 @@ I'll see what I can do.
 It might just be fun.
 
 [02:26:28] Art Bell:  
-I get so many of these sorts of things that I just can't hold on to them all the time. You know, I read them, and then after I've trashed them for two days, I start getting a million messages. Oh,
+I get so many of these sorts of things that I just can't hold on to them all the time. You know, I read them, and then after I've trashed them for two days, I start getting a million messages. "Oh, please send me a copy of that."
 
-[02:26:38] Caller 48:  
-Please send me a copy of that. I think it's because there's so many cat lovers and cat haters out there.
+[02:26:40] Caller 48:  
+I think it's because there's so many cat lovers and cat haters out there.
 
 [02:26:44] Art Bell:  
 That's true. Thank you very much for the call. And my cat Comet, by the way, Comet Report, is doing so well. Comet now spends 80% of his time out with the rest of us, as opposed to being under the bed, it used to be the other way around. You would only come out when people went to sleep. Now, Comet comes out and is becoming a social cat. I mean, not completely social, mind you. He has yet to intentionally come up and rub up against me, but that day is coming. That day is coming, and I can pick him up and I can cuddle him. It's a really weird thing. I can pick Comet up and cuddle him, but he doesn't like sitting on laps. But boy, if you cuddle him, he'll start to purr. Ooh, Comet is my wild cat, and when I say wild, we're talking 10 on a scale of 10. This cat was get me near a human, and I'm going to bite him and scratch him and die if I have to stay, you know, that kind of wild. So that's a long way. We've come a long way. It's been about what 9 or 10 months. Breaking here at the bottom of the hour. I'm your trilateral guy at CBC.
@@ -4178,7 +4193,19 @@ Well, okay.
 I mean, let's be fair here.
 
 [02:43:28] Caller 58:  
-Okay, bad news, but my take on it is that, and that these pathogens originated from some kind of alien presence or something like that. Isn't that right? I don't know. Well, anyway, hell, pops, only going to be the closest it's going to be is like 123 million miles from Earth.
+Okay, bad news, but my take on it is that, and that these pathogens originated from some kind of alien presence or something like that.
+
+[02:43:41] Art Bell:  
+Okay.
+
+[02:43:41] Caller 58:  
+Isn't that right?
+
+[02:43:42] Art Bell:  
+I don't know.
+
+[02:43:43] Caller 58:  
+Well, anyway, Hale-Bopp's only going to be- the closest it's going to be is like 123 million miles from Earth.
 
 [02:43:50] Art Bell:  
 That is true.
@@ -4444,8 +4471,8 @@ That's it.
 [02:52:45] Art Bell:  
 Uh huh. That's Maria Muldaur.
 
-[02:52:47] Art Bell:  
-What a classic.
+[02:52:47] Caller 61 (Jan):  
+What a classic tune.
 
 [02:52:48] Art Bell:  
 Oh man, she's a classy lady too. Although every time someone says my name to her, she keeps saying, "Art Bell, where's my money? My money. You're playing my song. Where's my money, Art Bell?"
@@ -5758,10 +5785,10 @@ Yeah, I enjoy it. I miss calling you and talking to you every once in a while.
 Well, how do you like? What are your impressions of Korea in general? I mean, it's a pretty big culture shock from Arizona to Korea.
 
 [03:26:15] Caller 75 (Heavy Barrel):  
-Yeah, it's a lot different. My dad was in the Air Force and we were on Guam for a while, so I had a little bit of Asian experience, not much, kind of an Americanized, you know, experience there. But now that you know I'm here, I've been getting out and you know going down and seeing some of the sights and so forth. Oh,
+Yeah, it's a lot different. My dad was in the Air Force and we were on Guam for a while, so I had a little bit of Asian experience, not much, kind of an Americanized, you know, experience there. But now that you know I'm here, I've been getting out and you know going down and seeing some of the sights and so forth.
 
 [03:26:36] Art Bell:  
-Look, Guam Guam is like Kansas compared to Korea.
+Oh, look, Guam Guam is like Kansas compared to Korea.
 
 [03:26:41] Caller 75 (Heavy Barrel):  
 You got that right, buddy. You definitely got that right.

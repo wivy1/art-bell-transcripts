@@ -65,7 +65,13 @@ Well, me and about 999,000 other people try to get through to you that night.
 Well, actually, we did it for two or three nights. I'm sorry you didn't make it through. Obviously, you wish to make one, huh?
 
 [00:16:38] Caller 2:  
-Well, you know how you acquired all those new listeners. You talk about controversial issues. Okay. Well, this is my prediction. Okay.
+Well, you know how you acquired all those new listeners. You talk about controversial issues.
+
+[00:16:43] Art Bell:  
+Mm-hmm.
+
+[00:16:45] Caller 2:  
+Okay. Well, this is my prediction, okay?
 
 [00:16:48] Art Bell:  
 Okay.
@@ -245,7 +251,13 @@ Well, in the Kingdom of Nye, on the Wildcard line, area code 702-727-1295. That'
 It is. Good morning, everybody. Glad to be here. It's a rainy night in the desert. The rain from California is coming this way with a vengeance. Man, I'll tell you, it's really something else out there. On the international line. You are on the air. Good morning.
 
 [00:25:42] Caller 5 (Russ):  
-Ah, Bill. Good morning. Hi, Russ Russow from the National UFO Hotline and Monitoring Center in Australia.
+Art Bell, good morning.
+
+[00:25:44] Art Bell:  
+Hi.
+
+[00:25:44] Caller 5 (Russ):  
+Russ Russow from the National UFO Hotline and Monitoring Center in Australia.
 
 [00:25:49] Art Bell:  
 Oh yes, sir.
@@ -1268,13 +1280,13 @@ Well, as far as I'm concerned, there's no question about certain parts of the st
 What about the bodies?
 
 [01:25:45] Stanton Friedman:  
-Well, there was nothing said about bodies then. That was later. And if you believe the MJ twist in Upseek Magic, the bodies were a couple miles away. So the rancher didn't see them. Just when I first heard about bodies, was when I spoke with friends - I guess is the simplest way to put it - of Barney Barnett, the civil engineer who discovered other wreckage out in the Plains of San Agustin, 160 miles away.
+Well, there was nothing said about bodies then. That was later. And if you believe the MJ twist in Upseek Magic, the bodies were a couple miles away. So the rancher didn't see them. Just when I first heard about bodies, was when I spoke with friends - I guess is the simplest way to put it - of Barney Barnett, the civil engineer who discovered other wreckage out in the Plains of San Agustin, 160 or so miles away.
 
 [01:26:16] Art Bell:  
-Here, here, where the actual craft was, not just craft
+Here, here, where the actual craft was, not just-
 
 [01:26:18] Stanton Friedman:  
-With a big gouge that looked like two parentheses face to face.
+Craft with a big gouge that looked like two parentheses face to face.
 
 [01:26:24] Art Bell:  
 Okay, you buy that. In other words, you buy the second part of the story of the second craft.
@@ -1405,11 +1417,11 @@ Oh, it sure is. Stanton Friedman is my guest. He is a real nuclear physicist. We
 [01:49:53] Stanton Friedman:  
 Probably not. I'd need a lot of help. I mean, if you had the components, that's one thing. It's very sophisticated kind of stuff. Not only with your technicians, but being able to measure stuff, you need instruments for monitoring radiation levels. Again, the machining of the parts. Just to put it anywhere as near together. There's always the danger, you know. One of these things going off prematurely. You don't get a big blast, but you get enough to kill anybody standing by.
 
-[01:50:24] Art Bell:  
-So build it in your. Here's a kid at Princeton or something who said he could do that.
+[01:50:22] Art Bell:  
+Mm.
 
-[01:50:29] Stanton Friedman:  
-Well, you know, if you add enough stuff along on the outside, on the perimeter, so to speak, enough other people doing enough things. But getting the fissionable material-that's why all the enriched isotopes of uranium, plutonium. These are called accountable materials. You keep track of them by the gram.
+[01:50:24] Stanton Friedman:  
+So build it in your- Here's a kid at Princeton or something who said he could do that. Well, you know, if you add enough stuff along on the outside, on the perimeter, so to speak, enough other people doing enough things. But getting the fissionable material-that's why all the enriched isotopes of uranium, plutonium. These are called accountable materials. You keep track of them by the gram.
 
 [01:50:48] Art Bell:  
 We've got a lot of missing by the pound.
@@ -1499,13 +1511,19 @@ Well, here's the point that I made was that you know the official birthdate of t
 So it was vicious.
 
 [01:57:40] Stanton Friedman:  
-Yeah, and I'm staying out of that. I mean, same here. Who's got time for that kind of stuff, and you know I'm waiting to see the so-called notebook. It wouldn't surprise me if indeed the transistor was stimulated to the nth degree, if you will, by knowledge of alien artifacts. But I'd sure like to see the evidence as opposed to the claims. It's easy to make claims.
+Yeah, and I'm staying out of that. I mean, I-
+
+[01:57:42] Art Bell:  
+Same here.
+
+[01:57:43] Stanton Friedman:  
+Who's got time for that kind of stuff, and you know I'm waiting to see the so-called notebook. It wouldn't surprise me if indeed the transistor was stimulated to the nth degree, if you will, by knowledge of alien artifacts. But I'd sure like to see the evidence as opposed to the claims. It's easy to make claims.
 
 [01:58:09] Art Bell:  
-Well, I'm talking to Howe, who went to see the sample that was supposed to be on display from Bell Labs of the transistor, and interestingly, she says that display was empty. Asked a guard, "Where is it?" "Don't know. It was empty." I'll be doing.
+Well, I've talked to Linda Howe, who went to see the sample that was supposed to be on display from Bell Labs of the transistor, and interestingly, she says that display was empty. Asked a guard, "Where is it?" "Don't know." It was empty.
 
-[01:58:29] Stanton Friedman:  
-Well, I'm not surprised. And the kicker, though, some people are saying this would have been illegal and so forth. I don't understand that. How could you patent it and so forth? Look, if it's unique and if it resulted from study of a strange artifact, it's still a new and patentable device. The aliens going to say, "Hey, we invented it first."
+[01:58:28] Stanton Friedman:  
+I'll be darned. Well, I'm not surprised. And the kicker, though, some people are saying this would have been illegal and so forth. I don't understand that. How could you patent it and so forth? Look, if it's unique and if it resulted from study of a strange artifact, it's still a new and patentable device. The aliens going to say, "Hey, we invented it first."
 
 [01:58:52] Art Bell:  
 Come on, on this planet, certainly.
@@ -2528,7 +2546,7 @@ So you don't get a receipt that way. I mean, you don't. You can't track it down 
 Oh, there sure are. All right, east of the Rockies, you're on the air with Stanton Friedman. Hello.
 
 [03:19:30] Caller 27 (David):  
-Is David from Ohio.
+Hi, Art. This is David from Ohio.
 
 [03:19:32] Art Bell:  
 Yes, David.

@@ -44,10 +44,13 @@ Yeah, I do. You were talking with Steven Greer in North Carolina.
 Oh, Steven Greer, Doctor Greer. As a matter of fact, I'm going to have him on this coming Friday, if I live. Anyway, so I had Doctor Greer on.
 
 [00:08:12] Jim Forbes:  
-And the kids can't stop listening. I can't stop listening. And Strange Universe is two weeks from going on the air, and I come back and I speak with Margaret Roberts, one of our executive producers, and I said, "Margaret, we've got to do a story on Art Bell." She said, "Well, you know, we tried to do it with our pilot, but Art said he doesn't do television." Right, Art's got to do television.
+And the kids can't stop listening. I can't stop listening. And Strange Universe is two weeks from going on the air, and I come back and I speak with Margaret Roberts, one of our executive producers, and I said, "Margaret, we've got to do a story on Art Bell." She said, "Well, you know, we tried to do it with our pilot, but Art said he doesn't do television."
 
-[00:08:32] Jim Forbes:  
-But I drive up there, fast forwarding, in November, fast driving. As a matter of fact, as the Nevada Highway Patrol now knows, as I'm coming over the hill in Pahrump.
+[00:08:29] Art Bell:  
+Right.
+
+[00:08:29] Jim Forbes:  
+Art's got to do television. But I drive up there, fast forwarding, in November, fast driving. As a matter of fact, as the Nevada Highway Patrol now knows, as I'm coming over the hill in Pahrump.
 
 [00:08:43] Art Bell:  
 Yeah, they got you, didn't they?
@@ -541,7 +544,7 @@ Reactionary society.
 Yeah.
 
 [00:48:39] Jim Forbes:  
-And that was the point I tried to get across in the piece. Where shoemakers were walking again along the edge, and I turned to him and I said, "Look, I don't want to be alarmist about this. This very well could be 1 million to 5 million years from now. What's to say it couldn't happen tomorrow?" And he turned to me, and this is the eminent geologist in this field. And he turned to me and said, "There's nothing to say it couldn't be tomorrow. Nothing at all."
+And that was the point I tried to get across in the piece with Shoemaker, as we're walking again along the edge, and I turned to him and I said, "Look, I don't want to be alarmist about this. This very well could be 1 million to 5 million years from now. What's to say it couldn't happen tomorrow?" And he turned to me, and this is the eminent geologist in this field. And he turned to me and said, "There's nothing to say it couldn't be tomorrow. Nothing at all."
 
 [00:49:01] Art Bell:  
 That's correct.
@@ -780,11 +783,17 @@ And-
 [01:01:14] Art Bell:  
 It's a very good point.
 
-[01:01:16] Caller 3 (Michael):  
-This new asteroid thing is kind of like the latest threat.
+[01:01:15] Caller 3 (Michael):  
+And I'm thinking that this new asteroid thing is kind of like-
 
 [01:01:20] Art Bell:  
-The yeah, I've got you, Jim. He makes a good point. We'll address it when we get back. It's the bottom of the hour, but I guess we do need an enemy, a threat, and without it, we seem directionless. I wonder what that says about us. We'll be right back from the high desert. This is the CBC Radio Network.
+The latest threat. The-
+
+[01:01:21] Caller 3 (Michael):  
+Right.
+
+[01:01:21] Art Bell:  
+Yeah, I've got you. Jim, he makes a good point. We'll address it when we get back. It's the bottom of the hour, but I guess we do need an enemy, a threat, and without it, we seem directionless. I wonder what that says about us. We'll be right back from the high desert. This is the CBC Radio Network.
 
 [01:02:12] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1503,25 +1512,43 @@ No, I was just going to step right up there and say, I know I'm certainly not qu
 I'm fascinated by time. I've always been fascinated by time, and I- I'm- I've been pursuing people who are working on machines. I've interviewed a couple of them. So I'll just leave it at that. I you know, if that's why I asked you if you had done anything at all on time or on time travel. First-time caller line, you're on the air with Jim Forbes from Strange Universe. Hello.
 
 [01:40:42] Caller 12:  
-Hello. How are you?
+Hello. How you doing tonight?
 
 [01:40:43] Art Bell:  
-Fine. Where are you?
+Hi. Fine. Where are you?
 
 [01:40:45] Caller 12:  
 I'm from Edmonton.
 
 [01:40:46] Art Bell:  
-Edmonton, Alberta. Alberta.
+Edmonton, Alberta.
+
+[01:40:47] Caller 12:  
+Alberta.
+
+[01:40:47] Art Bell:  
+All right.
 
 [01:40:48] Caller 12:  
-All right.
+Yes.
 
 [01:40:49] Art Bell:  
 Sir, do you get Strange Universe up there in Canada?
 
 [01:40:52] Caller 12:  
-Yes, we do. We get it at 12:30 now. All right. Yeah, I watch it mostly on a regular basis, and I've been listening to Art Bell for the past eight months, and I've been really wanting to say what I have on my mind about Hale-Bopp's companion.
+Yes, we do.
+
+[01:40:53] Art Bell:  
+You do?
+
+[01:40:53] Caller 12:  
+We get it at 12:30 now.
+
+[01:40:55] Art Bell:  
+All right.
+
+[01:40:57] Caller 12:  
+Yeah, I watch it mostly on a regular basis, and I've been listening to Art Bell for the past eight months, and I've been really wanting to say what I have on my mind about Hale-Bopp's companion.
 
 [01:41:09] Art Bell:  
 Oh yes.
@@ -1653,19 +1680,34 @@ Hi, Art. You have a great show.
 Thank you.
 
 [01:47:21] Caller 14 (Sam Spy):  
-You are very much live. I have one. I have a question for Jim Forbes. I hope it's not too stupid.
+And you are very much alive. I have one. I have a question for Jim Forbes. I hope it's not too stupid.
 
 [01:47:32] Jim Forbes:  
 There are no stupid questions.
 
 [01:47:34] Caller 14 (Sam Spy):  
-Okay. I have to go by Sam Spy. I can't give my real name. Okay. I have seen a spaceship in my backyard, hovering over my house, 350 feet up in the air. I don't take drugs. I don't drink and or chew gum.
+Okay. I have to go by Sam Spy. I can't give my real name.
+
+[01:47:38] Jim Forbes:  
+Okay.
+
+[01:47:38] Art Bell:  
+All right.
+
+[01:47:39] Caller 14 (Sam Spy):  
+I have seen a spaceship in my backyard, hovering over my house, 350 feet up in the air. I don't take drugs. I don't drink and or chew gum.
 
 [01:47:50] Art Bell:  
 Do you take pictures?
 
 [01:47:52] Caller 14 (Sam Spy):  
-I couldn't take a picture. This was really quick. This was about 30 seconds, half a minute. It hovered over my backyard and it took off very fast. It was humongous. It was three times as big as my home. My home is 18 square feet.
+I couldn't take a picture. This was really quick. This was about 30 seconds, half a minute.
+
+[01:47:59] Art Bell:  
+Right.
+
+[01:47:59] Caller 14 (Sam Spy):  
+It hovered over my backyard and it took off very fast. It was humongous. It was three times as big as my home. My home is 18 square feet.
 
 [01:48:10] Art Bell:  
 1,800.
@@ -2504,7 +2546,13 @@ Yeah.
 How do you like that? How do you like her apples?
 
 [02:27:14] Art Bell:  
-I didn't, Majak. Yeah.
+I didn't much. I-
+
+[02:27:15] Caller 27:  
+But-
+
+[02:27:15] Art Bell:  
+Yeah.
 
 [02:27:17] Caller 27:  
 I tell you what, Art.
@@ -3779,7 +3827,25 @@ Yes. Oh, yes, very well.
 Why don't you try that with Ed Dames? Try and put maybe-I don't know-run something out into the desert where it's by something that he'd be able to, you know.
 
 [03:16:33] Art Bell:  
-Well, it's because remote viewing is not something they do instantly. Right. It requires this longer process where they have a whole team of remote viewers go for it, and it just doesn't lend itself to instant results.
+Well, it's because remote viewing is not something they do instantly.
+
+[03:16:37] Caller 45:  
+Right.
+
+[03:16:37] Art Bell:  
+It requires this longer process
+
+[03:16:40] Caller 45:  
+Right.
+
+[03:16:40] Art Bell:  
+where they have a whole team of remote viewers go for it, and
+
+[03:16:43] Caller 45:  
+Right.
+
+[03:16:43] Art Bell:  
+it just doesn't lend itself to instant results.
 
 [03:16:47] Caller 45:  
 Right.
@@ -3815,7 +3881,13 @@ And touch it, and you'll hear it in your radio.
 But see, this does it when it's off.
 
 [03:17:35] Art Bell:  
-Yeah, I understand. That's because that's yes. Thank you. That's because your digital telephone, whether it's on or off, is always in contact with the base. It's passing a digital signal back and forth to the base unit, whether it's on or off. And you're probably hearing that digital switching going on when you put it right up next to a radio. Same effect as I said with a television remote control. West of the Rockies, you're on the air. Hi.
+Yeah, I understand.
+
+[03:17:36] Caller 45:  
+Oh, okay.
+
+[03:17:36] Art Bell:  
+That's because- That's- Yes. Thank you. That's because your digital telephone, whether it's on or off, is always in contact with the base. It's passing a digital signal back and forth to the base unit, whether it's on or off. And you're probably hearing that digital switching going on when you put it right up next to a radio. Same effect as I said with a television remote control. West of the Rockies, you're on the air. Hi.
 
 [03:18:05] Caller 46:  
 Hi, Art.

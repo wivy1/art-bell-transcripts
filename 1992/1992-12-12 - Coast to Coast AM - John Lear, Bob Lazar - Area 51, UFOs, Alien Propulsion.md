@@ -336,10 +336,10 @@ I'm surprised you're airing this now. Why have you decided to go public on this?
 Oh, it's just you've never asked me. I you know there's
 
 [00:43:41] Art Bell:  
-Well at the time we discussed it. You said uh-uh, the Jean Pierre. Oh,
+Well at the time we discussed it. You said, "Uh-uh, that can't be aired."
 
 [00:43:47] John Lear:  
-Because there was in case of a Senate investigation, my attorney said you know don't say anything to anybody. But since it's a dead issue now, I can certainly say.
+Oh, because there was in case of a Senate investigation, my attorney said you know don't say anything to anybody. But since it's a dead issue now, I can certainly say.
 
 [00:43:58] Art Bell:  
 Well, maybe it was a dead issue. Now that you said this,
@@ -971,7 +971,7 @@ That's their only chance.
 All right. Very quickly, we're short on time this hour. Wildcard line three, you're on the air, Coast to Coast AM with Art Bell and John Lear. Not a lot of time. Go ahead.
 
 [01:32:25] Caller 7:  
-Hi. This is San Diego Castillo.
+Hi. This is San Diego, KSDO.
 
 [01:32:27] Art Bell:  
 Yes, sir.
@@ -1131,7 +1131,7 @@ Yeah.
 It went from silver to white. It changed color. My portable phone went dead, and I ended up on the regular phone. It was. It wasn't scary. It was fascinating.
 
 [01:42:48] John Lear:  
-Yeah, a lot of that happens around the Las Vegas area, and they can fix it so that only the one that they want to see can see it, and you can even be in a crowd, and the rest of the people won't see it. And you're saying, well, what do you mean you can't see it? It's right there.
+Yeah, a lot of that happens around the Las Vegas area, and they can fix it so that only the one that they want to see can see it, and you can even be in a crowd, and the rest of the people won't see it. And you're saying, well, what do you mean you can't see it? It's right there. And they won't be able to see it.
 
 [01:43:03] Caller 9:  
 I don't like that.
@@ -1755,8 +1755,14 @@ All right, stay right there.
 [02:29:33] Unknown Speaker 1 (recording):  
 We invite you to participate on the Talk of the West.
 
-[02:29:36] Art Bell:  
-And now back to John Lear and Bob Lazar, you're both back on the air again. Yes. Well, this is all flooring me a bit, but it's fun.
+[02:29:40] Art Bell:  
+And now back to John Lear and Bob Lazar, you're both back on the air again.
+
+[02:29:46] John Lear:  
+Okay.
+
+[02:29:47] Art Bell:  
+Well, this is all flooring me a bit, but it's fun.
 
 [02:29:52] John Lear:  
 Just like to say, it's really a privilege to be on with Bob. You know, he is my friend, but he does never goes on any of these interviews, and it's just really nice to have him on for once. To he doesn't back me up on everything, but he does back me up on the stuff that he saw.
@@ -1914,13 +1920,10 @@ All right, go ahead.
 The first question is, this directed to John Lear. Do the aliens have a philosophy about their own creator or creation? Number two, the super collider that is to be built in Texas-is that going to give any clues to their technological advances?
 
 [02:40:00] Art Bell:  
-All right. Well, there's a question for each one of these two. Really,
+All right. Well, there's a question for each one of these two, really.
 
-[02:40:03] Caller 14:  
-the philosophy,
-
-[02:40:04] John Lear:  
-And I'd like to hear Bob's answer on the super collider. I've heard many people say, "Oh, they're building that to make 115," and I, you know, I never asked Bob about it.
+[02:40:02] John Lear:  
+I don't know the philosophy, and I'd like to hear Bob's answer on the super collider. I've heard many people say, "Oh, they're building that to make 115," and I, you know, I never asked Bob about it.
 
 [02:40:14] Art Bell:  
 Element 115, Bob. What about? What can you tell us about the super collider?
@@ -2103,7 +2106,13 @@ Well, neutrinos really don't do anything. That's I would find it difficult for i
 Would you think there would be something approximating miniature black holes? Would such a thing exist, Bob?
 
 [02:58:40] Bob Lazar:  
-Oh, I would think that's certainly possible. You know, remnants of a collapsed star, like any black hole, is theorized to come from. Certainly, there can be a small one. In fact, one of the explanations for what happened in the in where was that in Russian Tunguska? I think it's put out.
+Oh, I would think that's certainly possible. You know, remnants of a collapsed star, like any black hole, is theorized to come from. Certainly, there can be a small one. In fact, one of the explanations for what happened in the- in, where was that, in Russia, in Tunguska?
+
+[02:58:58] John Lear:  
+Yeah.
+
+[02:58:58] Bob Lazar:  
+I think it's pronounced.
 
 [02:58:59] Art Bell:  
 Oh yes, yes.
@@ -2915,10 +2924,10 @@ No, I have not.
 Well, I think you might. He held the audience in the palm of his hand, and everyone was absolutely not breathing. They were so entranced with everything that he had to say.
 
 [03:38:51] Art Bell:  
-Well, ma'am, what kind of things did he say? I mean, the rest of his.
+Well, ma'am, what kind of things did he say? I mean, the rest of us ha-
 
 [03:38:54] Caller 32 (Billy):  
-His knowledge of electronics is absolutely impeccable. I would love to hear Bob Lazar and Al Bielek get together. And if you like, Art, I will send you Al Bielek's number, and maybe sometime you could do a show with him.
+Well, his knowledge of electronics is absolutely impeccable. I would love to hear Bob Lazar and Al Bielek get together. And if you like, Art, I will send you Al Bielek's number, and maybe sometime you could do a show with him.
 
 [03:39:11] Art Bell:  
 Why not? Oh, why not? Indeed, call my network and.

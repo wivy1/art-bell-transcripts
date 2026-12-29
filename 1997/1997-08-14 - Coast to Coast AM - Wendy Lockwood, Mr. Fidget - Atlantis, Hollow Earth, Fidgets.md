@@ -1181,13 +1181,25 @@ Is this Art Bell?
 It is.
 
 [01:10:25] Caller 7:  
-Hey, Dr. Lockwood. Yes, hello. I've been hearing about what you're saying about Atlantis and all that, and I believe you wholeheartedly.
+Hey, Dr. Lockwood?
+
+[01:10:27] Wendy Lockwood:  
+Yes, hello.
+
+[01:10:27] Caller 7:  
+I've been hearing about what you're saying about Atlantis and all that.
+
+[01:10:31] Wendy Lockwood:  
+Mm-hmm.
+
+[01:10:31] Caller 7:  
+And I believe you wholeheartedly.
 
 [01:10:33] Wendy Lockwood:  
 Thank you, dear.
 
 [01:10:34] Caller 7:  
-Do you think that some of your teachings would outline the weather pattern that's fixing to hit?
+But do you think that some of your teachings would outline the weather pattern that's fixing to hit?
 
 [01:10:39] Wendy Lockwood:  
 Well, the weather, everything is tied in. The weather patterns are all part of the shift of the Earth's axis, which is beginning.
@@ -2256,7 +2268,13 @@ I don't know. I'm almost speechless myself.
 I am
 
 [02:00:54] Art Bell:  
-Because all of this is almost impossible to have occurred. I can't believe I found this. From the first phone call I got from him to the discussion of fidgets to the arrival of fidgets to his being able to get through tonight first time out of the shoot like that.
+Because all of this is almost impossible to have occurred.
+
+[02:00:57] Caller 13 (Todd):  
+I can't even believe I found him.
+
+[02:00:58] Art Bell:  
+From the first phone call I got from him to the discussion of fidgets to the arrival of fidgets to his being able to get through tonight first time out of the shoot like that.
 
 [02:01:10] Caller 13 (Todd):  
 Yeah.
@@ -2508,10 +2526,10 @@ Yeah, my philosophy. Art, boy, I told you this on my very first call I ever call
 All right, ma'am.
 
 [02:10:51] Caller 15:  
-One more question. I'm just really curious about how old. Oh,
+One more question. I'm just really curious about how old you are.
 
 [02:10:56] Art Bell:  
-That's a good question.
+Oh, that's a good question.
 
 [02:10:57] Mr. Fidget:  
 I'll be 29 a week from yesterday.
@@ -2637,7 +2655,13 @@ Swastika, and you think it's demonic.
 Well,
 
 [02:17:10] Art Bell:  
-Is that well? Is that accurate or not?
+Is that-
+
+[02:17:12] Caller 16 (Bill):  
+Well,
+
+[02:17:12] Art Bell:  
+Is that accurate or not?
 
 [02:17:14] Caller 16 (Bill):  
 You better believe it's accurate.
@@ -2645,8 +2669,11 @@ You better believe it's accurate.
 [02:17:16] Art Bell:  
 Okay,
 
-[02:17:16] Caller 16 (Bill):  
-I'm against it. You bet your bippy it's accurate.
+[02:17:16] Mr. Fidget:  
+I make mistakes.
+
+[02:17:17] Caller 16 (Bill):  
+You bet your bippy it's accurate.
 
 [02:17:20] Art Bell:  
 All right.
@@ -2862,16 +2889,16 @@ All right. All right. We'll be back.
 Well, I guess this sometimes is what happens when you just do radio. Good morning, everybody. We're actually talking with the Fidget guy, and I still have on my studio cam site pictures of five fidgets that I have received. That I received actually yesterday, and there is a story that goes with what occurred yesterday that I'm not prepared to tell at the moment. Thank you. But for some reason, the Fidget guy is really interesting, and I'll let you continue to interact with him as long as there seems to be a reason to do it. If there is, and somehow I feel there is, and I, you know what? I think that he answered the last caller pretty well too, as a matter of fact. Well, I just realized that I don't know exactly what to call you. So what about?
 
 [02:24:16] Mr. Fidget:  
-How are you going to visit my mother? I carried it with me the whole time, guarded it as if it were.
+How are you going to visit my mother? I carried it with me the whole time, guarded it as if it were my-
 
 [02:24:20] Art Bell:  
 Wait, wait, hello.
 
 [02:24:22] Mr. Fidget:  
-Oh, Art,
+Oh, Art, I'm sorry.
 
 [02:24:22] Art Bell:  
-We're back. We're back.
+We're back. We're back. Look-
 
 [02:24:23] Mr. Fidget:  
 I was talking to the crowd.
@@ -4473,10 +4500,10 @@ Wow, I can't believe it. You know what? I think I need a fidget. This is the sev
 But you don't have a fidget.
 
 [03:15:58] Caller 31 (Susan):  
-I know, and that's all I kept thinking is I need a fidget to get in here. He
+I know, and that's all I kept thinking is I need a fidget to get in here.
 
 [03:16:01] Mr. Fidget:  
-Sounds nice. Tell you what, Miss. If you'd like a fidget, here's the deal. I'm sending them out as quick as humanly possible, and actually, I may even do it as quick as superly humanly possible. If you send a five dollar check -
+She sounds nice. Tell you what, Miss. If you'd like a fidget, here's the deal. I'm sending them out as quick as humanly possible, and actually, I may even do it as quick as superly humanly possible. If you send a five dollar check or money order-
 
 [03:16:13] Caller 31 (Susan):  
 I wrote it down.

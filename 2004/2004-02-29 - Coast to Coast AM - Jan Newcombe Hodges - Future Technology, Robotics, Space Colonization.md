@@ -281,8 +281,11 @@ Ah, yes. Mm-hmm.
 [00:27:45] Caller 7 (Sam):  
 The- I- I don't think a religion should be involved in it one way or the other, or maybe even non-religion. If 90% of the country was religious and wanted to vote one way, fine. If 90% of the country was not religious and wanted to vote one way, well, fine. But they missed one point, I think, in the state. And nobody seems to say this. Bush said it one time, but in the state of California, we voted. Well, not we, but people voted that against that. And then when the judiciary branch goes ahead and does against what people voted for, I think that's maybe what Bush is. He's trying to enforce what people did vote for.
 
-[00:28:31] Caller 7 (Sam):  
-And that.
+[00:28:31] Art Bell:  
+Hmm.
+
+[00:28:32] Caller 7 (Sam):  
+And that's it.
 
 [00:28:33] Art Bell:  
 Yes, I. I. Some people would say that President Bush is making a. I mean, more are against it than not, for sure. Even I must tell you, an interesting matter. I've had hundreds of emails on the subject of gay marriage since I mentioned it last night. Hundreds, and it's about evenly split in the email. But that's perhaps because I, shockingly to some, came out for it, and somebody else fast fast blasted me and said, "Oh, hey, by the way, some caller to George's show said you were anti-gun. Is that true?" Oh, of course not. I've been licensed to carry a concealed weapon for the last 10 or 15 years, whatever, and have guns and am a ardent supporter of the Second Amendment. So heavens no, that's not true. And I think when people hear you take a position that they're shocked to hear you take, like on gay marriage, then they automatically assume, "Wow, he ate something weird and became a liberal." No, I'm not a liberal. I'm not a conservative. I'm not. I don't know what I am. I'm political atheist, almost, like somebody said once on my show. Actually, I just sort of believe in the golden rule, live and let live, and all the rest of that. That's simple. Your fist away from my nose, and we're fine. That kind of deal. And that's how I form a lot of my opinions. Yes, there are important things. And no, I don't want to see a constitutional amendment tried, even at the state level. You know, if they're going to go that way, it's never going to get through anyway. So it's political, a red herring. But it's tossed out in a timely fashion when President Bush is facing a lot of criticism from the left. And so, yeah, there you are. East of the Rockies, you're on the air.
@@ -1949,7 +1952,10 @@ Now the problem we're going to have, which we've had up to this point, has been 
 Thinking about all of this, Jan, and even developing you know prototypes and that sort of thing, how do you keep from starving to death?
 
 [01:46:12] Jan Newcombe Hodges:  
-I'm very busy with a lot of projects.
+I'm very busy with a lot of projects, let's say.
+
+[01:46:22] Art Bell:  
+Hmm.
 
 [01:46:23] Jan Newcombe Hodges:  
 I can't mention the companies I'm with, the departments I'm representing, the agencies.
@@ -2056,13 +2062,22 @@ And be read just like a passive tag.
 Huh.
 
 [01:53:22] Jan Newcombe Hodges:  
-Okay. Let's say I get a new car. The primer paint, 5% of the surface is got the VIN number in it. Is that cool or what?
+Okay. Let's say I get a new car. The primer paint, 5% of the surface is got the VIN number in it.
+
+[01:53:30] Art Bell:  
+God, is that cool or what?
 
 [01:53:32] Jan Newcombe Hodges:  
-You have a.
+You have a-
 
 [01:53:33] Art Bell:  
-I do. I do get the idea. And again, though, what you're calling the VIN number is actually the particular vibrational level, right?
+I do. I do get the idea.
+
+[01:53:34] Jan Newcombe Hodges:  
+Got that?
+
+[01:53:34] Art Bell:  
+And again, though, what you're calling the VIN number is actually the particular vibrational level, right?
 
 [01:53:40] Jan Newcombe Hodges:  
 Yeah, it's a sequence of frequencies that activate an output of a number.
@@ -3138,10 +3153,16 @@ So no doubt, Jan, you're going to get some emails from some people who are legit
 Certainly,
 
 [02:41:22] Art Bell:  
-It's got to be. It might even be that been that last man. No
+It's got to be.
 
-[02:41:26] Jan Newcombe Hodges:  
-Parallel development.
+[02:41:23] Jan Newcombe Hodges:  
+It's parallel-
+
+[02:41:23] Art Bell:  
+Might even be that- been that last man.
+
+[02:41:25] Jan Newcombe Hodges:  
+Parallel, parallel development.
 
 [02:41:27] Art Bell:  
 Yes, exactly.

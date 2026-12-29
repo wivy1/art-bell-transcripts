@@ -852,14 +852,26 @@ All right.
 [00:44:07] Caller 15 (Billy):  
 Disney is going to attempt to acquire Christmas. They want Santa. They want Rudolph the Red-Nosed Reindeer. They want everything because their revenues are going down, and they want profit next year for Christmas.
 
+[00:44:24] Art Bell:  
+So they-
+
 [00:44:24] Caller 15 (Billy):  
-I have nothing to do with Disney.
+I have nothing-
 
-[00:44:26] Caller 15 (Billy):  
-I don't have stock in Disney, but that's what they want. They're going to try.
+[00:44:25] Art Bell:  
+So Disney-
 
-[00:44:29] Art Bell:  
-They actually try to buy Christmas.
+[00:44:25] Caller 15 (Billy):  
+I have nothing to do with Disney. I don't have stock in Disney.
+
+[00:44:27] Art Bell:  
+I understand.
+
+[00:44:27] Caller 15 (Billy):  
+But that's what they want. They're going to try.
+
+[00:44:28] Art Bell:  
+So- they actually try to buy Christmas?
 
 [00:44:30] Caller 15 (Billy):  
 They're going to buy Christmas for next year, or at least attempt to. Anyway,

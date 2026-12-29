@@ -529,7 +529,13 @@ I went back to the maps that I had had pulled down from the JPL site, and I meas
 Yes.
 
 [00:37:28] Richard C. Hoagland:  
-I measured the position angle and the distance of the mystery objects from the center of the sun, which is about half a degree, about one solar diameter, and measured on the map, on the celestial globe, the position of Comet Lee, based on projections made before it was rounding the sun, and it's a good 20 degrees. I don't want to say 19.5, but actually it's closer to that. Away in the upper right-hand direction. In other words, it's a good 40 times farther away from the sun than these objects are in terms of optical diameter.
+I measured the position angle and the distance of the mystery objects from the center of the sun, which is about half a degree.
+
+[00:37:35] Art Bell:  
+Right.
+
+[00:37:35] Richard C. Hoagland:  
+About one solar diameter, and measured on the map, on the celestial globe, the position of Comet Lee, based on projections made before it was rounding the sun, and it's a good 20 degrees. I don't want to say 19.5, but actually it's closer to that. Away in the upper right-hand direction. In other words, it's a good 40 times farther away from the sun than these objects are in terms of optical diameter.
 
 [00:38:04] Art Bell:  
 Yeah, I'm looking at some of the images now. In fact, if you go to our website, folks, one of the links that you're going to see right away, under Richard's name, at the bottom. It says something anomalous seen during solar eclipse on a related page, and you'll see a bunch of JPEG things up there. Here's another related page that Keith has up called Something Wicked. I'm going to have to go take a look at that.

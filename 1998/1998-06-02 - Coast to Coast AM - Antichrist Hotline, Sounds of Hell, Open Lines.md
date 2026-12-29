@@ -367,7 +367,7 @@ I don't know.
 Why not? Well, anyway, I gotta go. It's the bottom of the hour. I remember the good old days when they'd let it ring, don't you? Today is silly.
 
 [00:22:29] Art Bell:  
-Do you think the Antichrist is doing right now? Well, Art, I think he's probably doing a late-night radio program. Yeah, I know. Don't say that you love me. Yep, probably next hour. I'm beginning to feel like I'm getting in the mood. In the mood for an Antichrist line. And you've got to sort of feel for this delicately and carefully before you decide whether it's a good night to do it. That's where it is.
+What do you think the Antichrist is doing right now? Well, Art, I think he's probably doing a late-night radio program. Yeah, I know. Yep, probably next hour. I'm beginning to feel like I'm getting in the mood. In the mood for an Antichrist line. And you've got to sort of feel for this delicately and carefully before you decide whether it's a good night to do it. That's where it is.
 
 [00:23:27] Art Bell:  
 Back to the phone lines, and on the international line, you're on the air. Hello.
@@ -1522,7 +1522,7 @@ You're referring to Vietnam.
 All right. Let's do it. All right. Thank you, people, listeners. Let's get Art Bell to have a radio telethon.
 
 [01:18:26] Art Bell:  
-No, wouldn't do it. No,
+No, I wouldn't do it. No,
 
 [01:18:27] Caller 18 (Carl):  
 Ramona, it can be a tandem telethon.
@@ -1675,7 +1675,19 @@ Now again, here's Art.
 There I am interrupting my own announcer. That's Ross Mitchell from KOH, by the way, in Reno. The very deep voice. Well, folks, we've got the Antichrist line open. It's open right now, and we have canceled the first-time caller line for the night, devoting it to the Antichrist line. Already, there have been a couple of very unnerving calls.
 
 [01:24:52] Art Bell:  
-Okay, here we go again. The Antichrist line. You're on the air. Hello. Hello. You. You claim to be the Antichrist.
+Okay, here we go again.
+
+[01:24:53] Announcer (recording):  
+On the Antichrist line, you're on the air.
+
+[01:25:01] Art Bell:  
+Hello.
+
+[01:25:02] Caller 22:  
+Hello.
+
+[01:25:03] Art Bell:  
+You- you claim to be the Antichrist?
 
 [01:25:08] Caller 22:  
 I claim to know what I know and to be who I am.
@@ -1900,13 +1912,19 @@ We may. You know what? We may bring about destruction the world through our thou
 Through my show.
 
 [01:30:00] Caller 24:  
-No,
+No, not through your show.
 
 [01:30:00] Art Bell:  
-Not my show. Destroy the entire. It could destroy the entire world.
+My show could destroy the entire-
+
+[01:30:01] Caller 24:  
+No, people are going to do it anyway.
+
+[01:30:02] Art Bell:  
+It could destroy the entire world.
 
 [01:30:04] Caller 24:  
-No, people are going to do it.
+No, people are going to do it anyway.
 
 [01:30:05] Art Bell:  
 Well, if that's what happened, wouldn't that be right down your alley?
@@ -3142,7 +3160,13 @@ That you said when I first heard you mention, you said had to do with the Antich
 Well, that's the traditional thought, yeah.
 
 [02:11:47] Caller 35:  
-Okay. Well, this is going to be untraditional. This might upset some people. This might not. This might make people interested. What? What? What? I did a little research about six six six because I was interested in it too.
+Okay. Well, this is going to be untraditional. This might upset some people. This might not. This might make people interested.
+
+[02:11:52] Art Bell:  
+What? What? What?
+
+[02:11:54] Caller 35:  
+I did a little research about six six six because I was interested in it too.
 
 [02:11:59] Art Bell:  
 And?
@@ -3472,7 +3496,7 @@ I mean, this is crazy. How can you have like 15 different guys calling you up te
 Well, what do you mean? How? I'm demonstrating how right now, aren't I?
 
 [02:18:57] Caller 38:  
-Well, this is—I can't, I can't believe that you're believing all these guys.
+Well, this is—I can't, I can't believe that you're believing all these guys are the An-
 
 [02:19:01] Art Bell:  
 I didn't say I believed all these guys were the Antichrist.
@@ -3943,10 +3967,7 @@ No, enlighten me. Of course not. That's one thing I have learned though. I thoug
 God, the school system in this country is going to-
 
 [02:31:00] Caller 40:  
-No, well, that's one of the-
-
-[02:31:02] Caller 40:  
-Well, that's one of the clues.
+No, well, that's one of the- well, that's one of the clues.
 
 [02:31:03] Art Bell:  
 You know where it's going.
@@ -4807,7 +4828,13 @@ All I gotta say is, don't take any wooden nickels, figuratively speaking, and I 
 All right. Don't take any wooden nickels. All right, I'm gonna be strict about it now. My antichrist line for the balance of the program is restricted to females. I mean that. Females. I'm gonna be tough. We haven't had any all night long. They've all been male, and that just isn't fair. So I'm now restricting it, and I mean it this time to females. Good morning, everybody. From the high desert, this is Coast to Coast AM.
 
 [03:01:13] Art Bell:  
-Good morning, everybody. Surprise. Morning.
+Good morning, everybody. Surprise.
+
+[03:01:35] Announcer (recording):  
+On the Antichrist line, you're on the air.
+
+[03:01:44] Art Bell:  
+Good morning.
 
 [03:01:45] Caller 48:  
 Thank you.

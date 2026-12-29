@@ -1652,10 +1652,19 @@ Good for people with computers, but again, just so it's really there, so people 
 I guess if I could have one last question of Grant, why is Grant not using the text that is closest to the time of inspiration, the Dead Sea Scroll text? Because if you use that text, all the work that's been done in codes just I think is just obliterated because of these dramatic, very dramatic letter differences. And I haven't even gotten to the notes that the scribes left themselves.
 
 [02:37:28] Art Bell:  
-All right, good question. Would you agree it is the closest text to the time? The closest event, the closest
+All right, good question. Would you agree it is the closest text to the time?
+
+[02:37:37] Michael Heiser:  
+To the inspiration event.
+
+[02:37:37] Grant Jeffrey:  
+Closest-
+
+[02:37:38] Art Bell:  
+To the inspiration.
 
 [02:37:38] Grant Jeffrey:  
-In time, yes. But certainly, many Bible scholars would not agree that the Dead Sea Scroll text is always to be to preferred to any other text. The Orthodox Jews, and in fact Jews throughout the world who use the Jewish scriptures, they use the Masoretic text that is used by virtually all the Bible code researchers, without exception. And most of them would find, I think they would find kind of a puzzling argument that Michael uses because they believe that the text they use in their Bibles is the inspired word of God, and this was certainly until 1947. In the discovery of the Dead Sea Scrolls, I think virtually all Christian scholars would have said that the text that you know was used by the King James and subsequent, you know, they felt that was inspired word of God.
+It's closest in time, yes. But certainly, many Bible scholars would not agree that the Dead Sea Scroll text is always to be to preferred to any other text. The Orthodox Jews, and in fact Jews throughout the world who use the Jewish scriptures, they use the Masoretic text that is used by virtually all the Bible code researchers, without exception. And most of them would find, I think they would find kind of a puzzling argument that Michael uses because they believe that the text they use in their Bibles is the inspired word of God, and this was certainly until 1947. In the discovery of the Dead Sea Scrolls, I think virtually all Christian scholars would have said that the text that you know was used by the King James and subsequent, you know, they felt that was inspired word of God.
 
 [02:38:29] Art Bell:  
 How many of those? How many of those scholars would say that now?
@@ -1811,7 +1820,13 @@ Okay, spelling differences.
 But I believe God.
 
 [02:46:38] Michael Heiser:  
-What about actual manuscript differences? For instance, the Book of Jeremiah is probably the most dramatic example. The Septuagint of the Book of Jeremiah is one seventh shorter than the Masoretic text. Right. Now, how do we know whether the Masoretic text is too long or the Septuagint is too short? The answer is we don't. And if you're talking about Jeremiah, which is 52 chapters long, one seventh of that book-that is hundreds of verses and thousands, if not tens of thousands, of letters difference.
+What about actual manuscript differences? For instance, the Book of Jeremiah is probably the most dramatic example. The Septuagint of the Book of Jeremiah is one seventh shorter than the Masoretic text.
+
+[02:46:51] Grant Jeffrey:  
+Right.
+
+[02:46:51] Michael Heiser:  
+Now, how do we know whether the Masoretic text is too long or the Septuagint is too short? The answer is we don't. And if you're talking about Jeremiah, which is 52 chapters long, one seventh of that book-that is hundreds of verses and thousands, if not tens of thousands, of letters difference.
 
 [02:47:07] Grant Jeffrey:  
 But that only.
@@ -2260,16 +2275,22 @@ I don't think it differs at all, except for that men will explain it differently
 Well, does the amount of time that goes by put the stamp of what would be the right word infallibility on it?
 
 [03:38:52] Caller 5 (Robert):  
-No, absolutely not. That's the delusion. That's the trick. That that you know that something is older it more validity. I mean, it's like whatever we read, whatever information we find, I think of it as sort of like nourishment for our mind. But the ordinary explanation is that the older that it is, the better it is.
+No, absolutely not. That's the delusion. That's the trick. That, you know, that something is older gives it more validity.
+
+[03:39:00] Art Bell:  
+Mm.
+
+[03:39:01] Caller 5 (Robert):  
+I mean, it's like whatever we read, whatever information we find, I think of it as sort of like nourishment for our mind. But the ordinary explanation is that the older that it is, the better it is.
 
 [03:39:11] Art Bell:  
 Exactly, exactly.
 
 [03:39:12] Caller 5 (Robert):  
-But
+But, but, you know-
 
-[03:39:12] Art Bell:  
-But you know, and I would also like to say that in no way affects or in any way takes away from the fact that I still think there's a creator.
+[03:39:13] Art Bell:  
+But, and I would also like to say that in no way affects or in any way takes away from the fact that I still think there's a creator.
 
 [03:39:23] Caller 5 (Robert):  
 No, it doesn't have to. I mean, to posit the notion of a creator doesn't at all, I think, defeat that idea. It's just saying that that what man produces out of his mind is is simply that,
@@ -2464,13 +2485,19 @@ Correct.
 And they found suddenly the remains of they thought a human being in this archaeological dig, and before you could say yellow tape, they had the whole thing cordoned off. The police were there. The investigation had begun, and there was a murder investigation underway. Now, I think that's how it works. If you find bones and they appear to be human, or seem to be human, or probably might be human, or humanoid, there's going to be a murder investigation. I mean, I just I don't see how you get around that.
 
 [03:47:06] Caller 9 (William):  
-One of the things that's good about Texas is that in the Constitution of Texas, it clearly lays out that the police cannot act until invited, they have to be invited into that archaeological dig, even when bones are found. Now, there have been there's an archaeological dig going on not too far away from the place that I'm sitting right now, where they have found unmarked graves. The police haven't been called in on it. Some of these bones, from what I've seen of the archaeologist pictures, could look like modern humans, and the police haven't even thought about getting involved.
+One of the things that's good about Texas is that in the Constitution of Texas, it clearly lays out that the police cannot act until invited, they have to be invited into that archaeological dig, even when bones are found. Now, there have been there's an archaeological dig going on not too far away from the place that I'm sitting right now, where they have found unmarked graves. The police haven't been called in on it. Some of these bones, from what I've seen of the archaeologist pictures, could look like modern humans.
+
+[03:47:43] Art Bell:  
+Mm.
+
+[03:47:44] Caller 9 (William):  
+And the police haven't even thought about getting involved.
 
 [03:47:47] Art Bell:  
-And
+Mm-hmm.
 
 [03:47:49] Caller 9 (William):  
-If it's treated and with a friend of mine at the district attorney's office, I won't name him. He said if it's treated like an archaeological dig, until such a time as the police are invited onto this property, which I would assume is private property, there's nothing that the police can do.
+And if it's treated and with a friend of mine at the district attorney's office, I won't name him. He said if it's treated like an archaeological dig, until such a time as the police are invited onto this property, which I would assume is private property, there's nothing that the police can do.
 
 [03:48:06] Art Bell:  
 Well, that's actually I appreciate the call. That's a good point. I don't know that it's private property. I don't know the nature of the property. It might even be a BLM or something like that, a Bureau of Land Management property or something. I have no idea. That's one thing I don't know the answer to. But we will have Bugs' answer, and I think in the next few days, before I head off on vacation, I think we'll try and get an answer. And I just I want to be sure because it's so serious for everybody involved that he is sure of his own decision. That's all. West of the Rockies, you're on the air. Hello.
@@ -2491,7 +2518,13 @@ Now, where do you hear about that?
 I gave the details to NASA.
 
 [03:48:57] Art Bell:  
-You gave the U.S. government. You gave the details to NASA?
+You gave-
+
+[03:48:58] Caller 10 (Dan):  
+To the U.S. government.
+
+[03:48:59] Art Bell:  
+You gave the details to NASA?
 
 [03:49:01] Caller 10 (Dan):  
 Yes.
@@ -2839,7 +2872,19 @@ Well, you know, the teachings of a lot of sacred texts, the Quran and others, ha
 Yes, it doesn't mean they're wrong, though, either.
 
 [04:10:17] Art Bell:  
-And it doesn't mean they're right. Well, but I mean, they really these are things that I think would occur to the mind of man, perhaps divinely, but to the mind of man who was seeking some sort of pure thought? I mean, how to treat others as we would treat ourselves, and you know these other basic tenets. Yes, they seem common.
+And it doesn't mean they're right.
+
+[04:10:20] Caller 13 (Chris):  
+Well-
+
+[04:10:20] Art Bell:  
+But I mean, they really, these are things that I think would occur to the mind of man, perhaps divinely, but to the mind of man who was seeking some sort of pure thought? I mean, how to treat others as we would treat ourselves, and you know these other basic tenets.
+
+[04:10:40] Caller 13 (Chris):  
+Yes.
+
+[04:10:40] Art Bell:  
+They seem common.
 
 [04:10:41] Caller 13 (Chris):  
 But don't forget that a lot of the authors and stuff were very much persecuted.
@@ -3136,13 +3181,13 @@ Okay.
 And what I was thinking was maybe to send him an edited copy of the tape from the show the other night, and put that in a player where he could put it out on his back porch or something and blast it so that maybe the Bigfoots could hear it.
 
 [04:35:27] Art Bell:  
-So they could hear it, huh?
+Oh, so they could hear it, huh?
 
 [04:35:28] Caller 20:  
-Yeah. And
+Yeah. And, and-
 
 [04:35:32] Art Bell:  
-And you know, but wait, what if the Bigfoots haven't really known exactly that he was the one who killed Grandma and Grandpa? Once the show is out there, there wouldn't be any doubt left about it, would there?
+You know, but wait, what if the Bigfoots haven't really known exactly that he was the one who killed Grandma and Grandpa? Once the show is out there, there wouldn't be any doubt left about it, would there?
 
 [04:35:45] Caller 20:  
 That's true.

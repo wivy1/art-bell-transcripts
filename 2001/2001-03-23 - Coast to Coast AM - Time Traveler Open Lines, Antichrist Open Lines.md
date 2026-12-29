@@ -1540,7 +1540,13 @@ Bill Clinton will go to prison over this.
 Aren't the troubles for him ever going to be- Apparently not.
 
 [01:15:45] Caller 10 (Jason):  
-No, they're just going to get over. He's done a lot of things in his term in office that come out over the next few years, and he's going to go to prison.
+No, they're just going to get worse.
+
+[01:15:46] Art Bell:  
+Never going to be over. Uh-huh.
+
+[01:15:47] Caller 10 (Jason):  
+He's done a lot of things in his term in office that come out over the next few years, and he's going to go to prison.
 
 [01:15:55] Art Bell:  
 Yeah, the thing about Bill Clinton is he's still pretty young, so obviously he is going to be around for some years of suffering.
@@ -3115,10 +3121,10 @@ Astor?
 Astor.
 
 [02:11:04] Art Bell:  
-That's your stage name though. But-
+That's your stage name though. But I-
 
 [02:11:06] Caller 20 (Astor):  
-I. I'll give my real name on the air.
+I will not give my real name on the air.
 
 [02:11:08] Art Bell:  
 I don't want your real name. I just want to know if you are, as advertised, the Antichrist.
@@ -3135,8 +3141,17 @@ To prove who I am?
 [02:11:27] Art Bell:  
 Yeah.
 
-[02:11:28] Art Bell:  
-Well, somebody earlier tonight said they would. Publicly, they said this. They said they would move a mountain. Now, can you top that? They said they'd move a mountain.
+[02:11:28] Caller 20 (Astor):  
+Well-
+
+[02:11:29] Art Bell:  
+Somebody earlier tonight said they would move-
+
+[02:11:31] Caller 20 (Astor):  
+Biblically, they say this-
+
+[02:11:32] Art Bell:  
+They said they would move a mountain. Now, can you top that? They said they'd move a mountain.
 
 [02:11:36] Caller 20 (Astor):  
 I'll put it this way: the power I have is the Earth's power. That's why it's all screwed up. Power of the Earth. I have the power of the Earth in my mind to screw it up. I can also use that frequency to screw up the minds of men. They can go chaotic nuts. I actually told.
@@ -3307,13 +3322,19 @@ Okay. I had an encounter back in '89. As they call extraterrestrial beings, some
 Go ahead.
 
 [02:16:00] Caller 20 (Astor):  
-But now, it took many years, and it took. But I'd like to tell you that I was born in 1957.
+But now, it took many years, and it took. But I'd like to tell you that I was born in 1957. Okay?
 
 [02:16:12] Art Bell:  
-Okay, it was a good year.
+It was a good year.
 
 [02:16:15] Caller 20 (Astor):  
-Okay, I mean otherwise. Now, if you take the year, which is 2001,
+Okay.
+
+[02:16:15] Art Bell:  
+I mean otherwise.
+
+[02:16:16] Caller 20 (Astor):  
+Now, if you take the year, which is 2001,
 
 [02:16:20] Art Bell:  
 Had the '57 Chevy. Yes, 2001.
@@ -5125,10 +5146,10 @@ Can you give us some slim idea of the timeline on this? When are we going to be 
 That's going to be really not any time real soon, but I would say probably not in your lifetime, but people maybe 10 years younger than you will see it.
 
 [03:08:06] Art Bell:  
-I remember in the song, Zager and Evans, "2525," they said your arms would hang slack at your side.
+I remember in the song, Zager and Evans, "2525," they said your arms would hang slack at your side, but they-
 
 [03:08:11] Caller 37:  
-But yeah, well,
+Yeah, well,
 
 [03:08:13] Art Bell:  
 Didn't say anything about no arms at all.
@@ -5368,13 +5389,31 @@ I have been doing this for thousands of years.
 You sound like you enjoy it.
 
 [03:17:26] Caller 38:  
-It is my way of establishing my own presence. I am the anti-god. 666 is the opposite of 999. I know the story. The number of God. I am the opposite of what God is. God is love. I am hate. God is good. I am bad.
+It is my way of establishing my own presence. I am the anti-god. 666-
+
+[03:17:34] Art Bell:  
+Yeah, I know.
+
+[03:17:35] Caller 38:  
+Is the opposite of 999.
+
+[03:17:37] Art Bell:  
+I know the story.
+
+[03:17:38] Caller 38:  
+The number of God. I am the opposite of what God is. God is love. I am hate. God is good. I am bad.
 
 [03:17:48] Art Bell:  
 You hate everything.
 
 [03:17:50] Caller 38:  
-I am hate because I cannot be nothing but. You are hate. I am the opposite of God. I must be what God is not.
+I am hate because I cannot be nothing but.
+
+[03:17:53] Art Bell:  
+You are hate.
+
+[03:17:54] Caller 38:  
+I am the opposite of God. I must be what God is not.
 
 [03:17:57] Art Bell:  
 Hate personified.

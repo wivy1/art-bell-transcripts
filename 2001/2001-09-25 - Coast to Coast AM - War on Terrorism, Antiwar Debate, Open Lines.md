@@ -686,7 +686,13 @@ Okay, I think that what Osama bin Laden is pointing out to us in a very, very tr
 Do you agree that this particular attack and our response when it comes will not be based on oil, one way or the other?
 
 [00:34:44] Caller 6:  
-Eventually, it will be because when George Bush went into the Gulf War, he said he characterized it as the new world order. He did. Yes, he did.
+Eventually, it will be because when George Bush went into the Gulf War, he said he characterized it as the new world order.
+
+[00:34:54] Art Bell:  
+He did, yeah.
+
+[00:34:54] Caller 6:  
+He has the same- Yes, he did.
 
 [00:34:56] Art Bell:  
 Yes.
@@ -1423,10 +1429,10 @@ I'm sorry.
 How hypocritical is that?
 
 [01:03:42] Caller 10 (Brian):  
-I missed the quote.
+I missed the quote. Did you say?
 
 [01:03:43] Caller 11 (Tony):  
-Why? Did you say? To the country, he quoted a psalm: "Though I walk through the valley of death."
+Why, in his speech to the country, he quoted a psalm: "Though I walk through the valley of death."
 
 [01:03:49] Caller 10 (Brian):  
 Right, that was a pretty innocuous one, I think.
@@ -1435,7 +1441,13 @@ Right, that was a pretty innocuous one, I think.
 Well, but yet he and he puts himself, you know, he even used the word crusade in his speech. I'm just really, really afraid of the you know the potential. Now we got to look for solutions.
 
 [01:04:04] Caller 10 (Brian):  
-We are afraid of the potential. Yes, but you're speaking as a reasonable person sitting in the lap of freedom. Yes, freedom to express those opinions.
+We are afraid of the potential. Yes, but you're speaking as a reasonable person sitting in the lap of freedom.
+
+[01:04:10] Caller 11 (Tony):  
+Yes.
+
+[01:04:10] Caller 10 (Brian):  
+With the freedom to express those opinions.
 
 [01:04:11] Caller 11 (Tony):  
 I was born in '72. I didn't. I probably live longer with this freedom than most.
@@ -1588,7 +1600,7 @@ Okay, and I've heard this compared to they're like a mafia. You know, have we ev
 Well, we put a pretty good crimp in them lately. Yeah, we've made some dents. I don't know.
 
 [01:07:32] Caller 11 (Tony):  
-They live in Las Vegas.
+Yeah, they live in Las Vegas.
 
 [01:07:33] Caller 10 (Brian):  
 The Italian mafia's been replaced by the Russian mafia and the Chinese mafia. I mean, we haven't. We but look at how soft we've been on crime. I mean, that's again part of our problem. The dedication hasn't been there to really getting to the root of the problem, and really taking out the bad guys. Not out of justice, not out of revenge. Let's just call it removal from the equation.
@@ -1624,7 +1636,19 @@ And I think that if we do this right now, that this is going to eventually launc
 It's possible.
 
 [01:08:38] Caller 12 (Melody):  
-And I think that the other caller was quite wrong. I think that it's a good thing that we support Israel, and maybe that's because I'm Christian. But and I'd also like to comment that yes, in chapter 18 of Revelation, it does talk about Babylon coming down in an hour, and there would be dust on their heads and weeping and wailing, it's the news has just been scary. And even Christ said that there would be wars and rumors of wars. And I wonder what these national security cards that they're proposing-yes, what is going to lead to? And as a Christian, there's got to be a lot of us out there looking at this.
+And I think that the other caller was quite wrong. I think that it's a good thing that we support Israel, and maybe that's because I'm Christian. But and I'd also like to comment that yes, in chapter 18 of Revelation, it does talk about Babylon coming down in an hour, and there would be dust on their heads and weeping and wailing, it's the news has just been scary. And even Christ said that there would be wars and rumors of wars.
+
+[01:09:08] Art Bell:  
+Mm-hmm.
+
+[01:09:08] Caller 12 (Melody):  
+And I wonder what these national security cards that they're proposing-
+
+[01:09:12] Art Bell:  
+Yes.
+
+[01:09:12] Caller 12 (Melody):  
+What it's going to lead to? And as a Christian, there's got to be a lot of us out there looking at this.
 
 [01:09:18] Art Bell:  
 Personally, I think it's just talk you're hearing. I don't think there's going to be a national ID card. Other countries have it. Germany has it. Even France has one. I don't think we're going to have one. They're talking about it, but I don't believe it will occur. I think we cherish our freedoms too much. However, I don't know how far we can be pushed. And as the danger begins to overwhelm our ability to deal with it, maybe they will go to that sort of thing. I don't know.
@@ -2372,10 +2396,16 @@ Okay. Well, the fact of the matter is, Dirk, that things like cannibalism and hu
 Well, don't you see that? Stupidity can't be stupidity and fear be condoned either, and that's exactly what kind of campaign the government's running is a stupidity and fear campaign. Okay?
 
 [01:45:14] Caller 21 (Lauren):  
-It sounds to me, Dirk, like you're the one who is living in fear at this moment. No, because you're not willing to stand up to these people. You're going to wait until you have anthrax and you might think about it.
+It sounds to me, Dirk, like you're the one who is living in fear at this moment.
 
-[01:45:22] Caller 20 (Dirk):  
-At all, I'm not in fear at all. I don't have to fear. My God has not given me a spirit of fear, but of peace, love, and sound mind.
+[01:45:17] Caller 20 (Dirk):  
+No. I'm not.
+
+[01:45:17] Caller 21 (Lauren):  
+Because you're not willing to stand up to these people. You're going to wait until you have anthrax and you might think about it.
+
+[01:45:20] Caller 20 (Dirk):  
+I am not in fear at all. I'm not in fear at all. I don't have to fear. My God has not given me a spirit of fear, but of peace, love, and sound mind.
 
 [01:45:31] Caller 21 (Lauren):  
 And peace and love and sound mind is that going to protect us from a biological or nuclear attack from Osama bin Laden?
@@ -2810,13 +2840,31 @@ So when a crop duster comes flying over Kansas City and they take out, oh, let's
 You have this problem. And so, when we go over there and find out whoever we're going to attack, whoever that could be, and attack them, you think that's going to stop these people who are already here in the country?
 
 [02:00:14] Caller 25 (Brad):  
-Look, it probably won't stop them. No, it won't at all. If we could curtail 90% of their activities, we're going to be far better off.
+Look, it probably won't stop them.
+
+[02:00:16] Caller 24 (Tim):  
+No, it won't at all.
+
+[02:00:16] Caller 25 (Brad):  
+But if we could curtail 90% of their activities,
+
+[02:00:20] Caller 24 (Tim):  
+How, when they're already here?
+
+[02:00:20] Caller 25 (Brad):  
+We're going to be far better off.
 
 [02:00:22] Caller 24 (Tim):  
-How? They're already here. How? They're already here in our country right now.
+How? They're already here in our country right now.
 
 [02:00:24] Caller 25 (Brad):  
-Well, that's how you got to stop them. You got to start clamping down on these guys. You got to.
+Well, that's how you got to stop them.
+
+[02:00:24] Caller 24 (Tim):  
+They're next door to you.
+
+[02:00:25] Caller 25 (Brad):  
+You got to start clamping down on these guys. You got to.
 
 [02:00:28] Caller 24 (Tim):  
 And they knew the consequences before. They knew we were going to bomb the hell out of them if we did if they did this. But they did it anyway. They don't care.
@@ -2944,14 +2992,14 @@ Well, there's people behind it. If they want to talk about it, we should give th
 [02:04:02] Caller 25 (Brad):  
 Look, all we can do to protect this country is do exactly what the president is doing. Let them do their investigation. They were able to track down the Libyan terrorists and all these other the people that shot down that plane over Lockerbie, Scotland. They were able to eventually track all these people down.
 
-[02:04:20] Caller 24 (Tim):  
-There's still more. Hey, look, we're going to track these guys down. There's still going to be more. Oh man, this is going to be endless. Okay, we're never going to get them all.
+[02:04:19] Caller 24 (Tim):  
+Yeah, we tracked them down. There's still more. Hey, look, we're going to track these guys down. There's still going to be more. Oh man, this is going to be endless. Okay, we're never going to get them all.
 
-[02:04:26] Caller 25 (Brad):  
-Right, but we got to at least try to stop them before-
+[02:04:25] Caller 25 (Brad):  
+Yeah, right, but we got to at least try to stop them before they run-
 
 [02:04:29] Caller 24 (Tim):  
-Try to find a different way instead of aggravating it more? Why don't we try to, you know, make peace instead of making more war? It's possible.
+Well, why don't we try to stop them in a different way instead of aggravating it more? Why don't we try to, you know, make peace instead of making more war? It's possible.
 
 [02:04:38] Caller 25 (Brad):  
 They don't understand peace.
@@ -3263,7 +3311,13 @@ Okay, and when you look at how Germany went through this problem in the '70s and
 Well, after listening tonight, are you now confident that we have the resolve to be in this for the long term-not 2 weeks, but 2 years, 10 years?
 
 [02:14:28] Caller 26 (Brad):  
-Oh, we're going to have to be in this for probably-I would say-at least 10 years. Yeah, and I mean full bore. And people are going to have to be behind the president, no matter who it is. And you're going to have to back this because, like I said, if you don't look at your wives, look at your-you know-look at your wife, look at your husband, look at your kids. Okay, look at your best friend. They're going to be the people that die. Now, any person-I heard this one guy, this last guy that they just had on-that was saying, "Give peace a chance." Any person, okay, that would not stand up to defend their neighbor under this kind of attack is just a flat coward. I'm not going to mince words. I'm not going to be nice. You're a coward, and you're not going to be the kind of people that solve this problem. So if you want to sit here and spout about all this stuff, go have peace rally somewhere. Keep it to yourself.
+Oh, we're going to have to be in this for probably-I would say-at least 10 years.
+
+[02:14:31] Art Bell:  
+Yeah.
+
+[02:14:32] Caller 26 (Brad):  
+And I mean full bore. And people are going to have to be behind the president, no matter who it is. And you're going to have to back this because, like I said, if you don't look at your wives, look at your-you know-look at your wife, look at your husband, look at your kids. Okay, look at your best friend. They're going to be the people that die. Now, any person-I heard this one guy, this last guy that they just had on-that was saying, "Give peace a chance." Any person, okay, that would not stand up to defend their neighbor under this kind of attack is just a flat coward. I'm not going to mince words. I'm not going to be nice. You're a coward, and you're not going to be the kind of people that solve this problem. So if you want to sit here and spout about all this stuff, go have peace rally somewhere. Keep it to yourself.
 
 [02:15:12] Art Bell:  
 Well, you know that's not going to happen.

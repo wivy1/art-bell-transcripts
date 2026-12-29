@@ -991,11 +991,8 @@ In Duluth. It washed up on Lake Superior.
 [01:07:29] Jerry Pournelle:  
 I know nothing of it. I, boy, I.
 
-[01:07:32] Caller 4:  
-Isn't that
-
-[01:07:33] Art Bell:  
-So?
+[01:07:32] Art Bell:  
+Isn't that something?
 
 [01:07:33] Jerry Pournelle:  
 I think I would want to stand well back or have an Abrams tank to be in when that thing hatches.
@@ -1556,10 +1553,10 @@ Well, yeah, I mean, you know, I mean, on how things work up there. I heard some 
 Really?
 
 [01:34:06] Caller 12 (Jeff):  
-Well, I heard stories about it. Well,
+Well, I heard stories about it. I talked to-
 
 [01:34:07] Art Bell:  
-One of the best places you can go in Alaska, sir, is in Kodiak, Alaska. Now, I've got an affiliate in Kodiak where they do a lot of fishing, commercial fishing, and canning and processing. And so, if you like, we'll see if we can get hold of somebody in Kodiak.
+Well, one of the best places you can go in Alaska, sir, is in Kodiak, Alaska. Now, I've got an affiliate in Kodiak where they do a lot of fishing, commercial fishing, and canning and processing. And so, if you like, we'll see if we can get hold of somebody in Kodiak.
 
 [01:34:21] Caller 12 (Jeff):  
 Okay, yeah, I'll listen the rest of the night. You're on. I'm in Tucson right now, and I'm listening on KTUC 1400 here.
@@ -2891,10 +2888,10 @@ No, Richard Hoagland does though.
 My uncle was a was probably was a big shot with NASA, and I was a kid in high school, and I was really into it. And he sent me just I got piles and piles of pictures, but I've only got one picture of the dark side of the moon from an Apollo mission number 10. And you know, my brother doesn't. My brother doesn't believe any of this stuff. But I've been looking at this thing now since I've heard about this.
 
 [02:35:03] Art Bell:  
-And
+And?
 
 [02:35:03] Caller 38:  
-Got a picture, and you can see there's something down here in this crater. But I, you know, if you knew what the, I don't know if this is maybe I'm just you know,
+I got a picture, and you can see there's something down here in this crater. But I, you know, if you knew what the, I don't know if this is maybe I'm just you know,
 
 [02:35:13] Art Bell:  
 Crazy.
@@ -3136,14 +3133,20 @@ Oh goodness gracious! All right, that's one. Secondly, regarding the water situa
 [02:45:12] Art Bell:  
 Well, they suspect, yes.
 
-[02:45:14] Caller 43:  
-Came over the newswires to us.
+[02:45:12] Caller 43:  
+They think. Came over the newswires to us.
 
 [02:45:16] Art Bell:  
-Well, I just talked to someone in Cheyenne. Give us the whole story, yes,
+Well, I just talked to someone in Cheyenne. Gave us the whole story.
+
+[02:45:18] Caller 43:  
+Right. Right.
+
+[02:45:19] Art Bell:  
+Yes, uh-huh.
 
 [02:45:20] Caller 43:  
-Huh. And the old chupacabra.
+And the old chupacabra.
 
 [02:45:22] Art Bell:  
 Yes.
@@ -3176,7 +3179,13 @@ Have a good morning, Odessa. KRIL, I think in Odessa. Boy, my memory's getting b
 Hi, it's Elizabeth.
 
 [02:46:15] Art Bell:  
-Elizabeth. Hey, you know what, Elizabeth? What? I got a cryptic message earlier tonight saying that you had been banned from the local talk station up there.
+Elizabeth. Hey, you know what, Elizabeth?
+
+[02:46:18] Caller 44 (Elizabeth):  
+What? What?
+
+[02:46:19] Art Bell:  
+I got a cryptic message earlier tonight saying that you had been banned from the local talk station up there.
 
 [02:46:26] Caller 44 (Elizabeth):  
 Well.
@@ -3260,10 +3269,10 @@ Well, I was trying to explain that to him.
 Well, true conservatism is... there is none. I mean, it's completely evaporated from our culture. We have no true conservatism. That's why we have the Montana militia, you know, who think that they're conservatives, but they've made a pact, they've made a covenant with YHWH. You know, they want to start a revolution. They've had a revelation.
 
 [02:48:57] Art Bell:  
-True
+Well, I know.
 
 [02:48:58] Caller 44 (Elizabeth):  
-Conservatism is not revolutionary. You know, it's not like Reverend Rush has a revelation, and you know, we're going to have a right-wing revolution and all that stuff. It's not like that.
+True conservatism is not revelationary. You know, it's not like Reverend Rush has a revelation, and you know, we're going to have a right-wing revolution and all that stuff. It's not like that.
 
 [02:49:10] Art Bell:  
 The Reverend Rush.
@@ -3890,10 +3899,10 @@ Well, especially since my grandparents bought a cabin on the Lake Okanagan in BC
 Yes.
 
 [03:14:14] Caller 52:  
-Where there's supposed to be a lake monster.
+Where there's supposed to be a lake monster there?
 
 [03:14:15] Art Bell:  
-There, right?
+Right.
 
 [03:14:16] Caller 52:  
 And last time I went there, I don't know, just looking out at the oh, the lake in the middle of night, you get this feeling in the pit of your stomach like something might be out there.
@@ -4043,10 +4052,10 @@ Hi, Mike.
 Last night you had a caller that said.
 
 [03:17:33] Art Bell:  
-Mike, turn your radio off. Yeah,
+Mike, turn your radio off.
 
 [03:17:34] Caller 55 (Mike):  
-Yeah, okay. He said here some cowboy over in Mexico killed one of those chupacabras or whatever.
+Yeah, yeah, okay. He said here some cowboy over in Mexico killed one of those chupacabras or whatever.
 
 [03:17:42] Art Bell:  
 That's right.

@@ -688,7 +688,19 @@ Air conditioning, maybe. Well, nice to talk to you, Art.
 Now, now, now it's fixed. All right.
 
 [00:42:54] Caller 7:  
-Well, good. I actually have about a three-minute story to tell you, if I can. And it actually comes to mind. It's a true story. And the other day, before I went to bed here in Atlanta, I heard you talking about something in regards to propelling objects through the air using magnetics, as far as propulsion and not using a thrust. Right. Basically, my father encountered an engineer who was developing this technology. And my father had a company that was in Minneapolis. He used to work for Control Data, which was a big superpower, and he used to be making computer, I'm sorry, supercomputers along with Cray. 1992, he got laid off and started his own company.
+Well, good. I actually have about a three-minute story to tell you, if I can. And it actually comes to mind. It's a true story. And the other day, before I went to bed here in Atlanta, I heard you talking about something in regards to propelling objects through the air using magnetics, as far as propulsion and not using a thrust.
+
+[00:43:15] Art Bell:  
+Right.
+
+[00:43:16] Caller 7:  
+Basically, my father encountered an engineer who was developing this technology.
+
+[00:43:23] Art Bell:  
+Mm.
+
+[00:43:24] Caller 7:  
+And my father had a company that was in Minneapolis. He used to work for Control Data, which was a big superpower, and he used to be making computer, I'm sorry, supercomputers along with Cray. 1992, he got laid off and started his own company.
 
 [00:43:39] Art Bell:  
 By the way, sir, let me quickly interject. Cray computers go for about 10 million bucks apiece.
@@ -821,8 +833,20 @@ I understand. Let's California dreaming, right?
 [01:02:55] Ellen Crystall:  
 I guess.
 
-[01:02:56] Art Bell:  
-Nice weather. No particular reason. Beach was whatever. Yep. Okay. So you were told there were UFOs circling the Hollywood area nearly nightly, huh?
+[01:02:57] Art Bell:  
+Yeah.
+
+[01:02:57] Ellen Crystall:  
+Nice weather.
+
+[01:02:58] Art Bell:  
+Yep, yep, yep, yep.
+
+[01:02:59] Ellen Crystall:  
+No particular reason.
+
+[01:03:00] Art Bell:  
+Beach was whatever. Yep. Okay. So you were told there were UFOs circling the Hollywood area nearly nightly, huh?
 
 [01:03:07] Ellen Crystall:  
 Right. I mean that's what we were told. So I said show me. So the first night, people in this apartment complex showed us things in the sky, and I said okay, there are lights in the sky. There's also airplanes. You know, they was too far. But over the next few weeks and ultimately a few months, the lights became bigger and bigger, and all of a sudden we it was a transition from lights to all of a sudden craft, and it was close. It was close enough to see what it was, and at that time it was flying saucers.
@@ -2278,7 +2302,19 @@ Well, absolutely. Anything out of the range on the far side of any planet. These
 Well, I mean, you've got a good point. So they're spending a lot of money, gross national alien product, to get these ships here to do something with us.
 
 [02:37:56] Ellen Crystall:  
-Yeah. So they're not doing. They're not doing it for fun and games, and they're not experimenting. Everything is too perfect. Right. They have the whole routine perfect. Right. They have us pegged perfectly. They know our reactions. They know how everybody's going to behave. They know what to do with the photographs to confuse people. They know how to really mess up your perception. They do a good job messing with people's minds. I mean, and everything is perfect. There are no mistakes. They never. I mean, there are so many times when we've been in fields where the ships were in, the ships took off, and we comb the fields looking for something that they may have left behind accidentally. And only one time in all the years I did this did a ship actually come back and do I forget what it's called? Where the military has a name for it. You go across a field, back and forth over a field, searching, searching, like search and reconnaissance or recovery. I think there's a term. I can't think what it's called.
+Yeah. So they're not doing. They're not doing it for fun and games, and they're not experimenting. Everything is too perfect.
+
+[02:38:03] Art Bell:  
+Right.
+
+[02:38:04] Ellen Crystall:  
+They have the whole routine perfect.
+
+[02:38:05] Art Bell:  
+Right.
+
+[02:38:06] Ellen Crystall:  
+They have us pegged perfectly. They know our reactions. They know how everybody's going to behave. They know what to do with the photographs to confuse people. They know how to really mess up your perception. They do a good job messing with people's minds. I mean, and everything is perfect. There are no mistakes. They never. I mean, there are so many times when we've been in fields where the ships were in, the ships took off, and we comb the fields looking for something that they may have left behind accidentally. And only one time in all the years I did this did a ship actually come back and do I forget what it's called? Where the military has a name for it. You go across a field, back and forth over a field, searching, searching, like search and reconnaissance or recovery. I think there's a term. I can't think what it's called.
 
 [02:38:59] Art Bell:  
 Well, there was one in Vietnam called Search and Destroy.
@@ -2293,10 +2329,16 @@ Did it not ever occur to you that what you were doing was potentially really dan
 Absolutely, and a lot of times I would tell people.
 
 [02:39:40] Art Bell:  
-Well, what about the liability of the crowds that were with you? These 20 or 30 people at a time. I mean, what if one of them got? Well, you know, whatever. I mean, you'd be.
+Well, what about the liability of the crowds that were with you? These 20 or 30 people at a time. I mean, what if one of them got- Well, you know, whatever. I mean, you'd be- Wouldn't you-
 
 [02:39:51] Ellen Crystall:  
-With whatever abducted. Well, abducted is not my responsibility.
+With whatever, abducted?
+
+[02:39:53] Art Bell:  
+Well-
+
+[02:39:54] Ellen Crystall:  
+Abducted is not my responsibility.
 
 [02:39:56] Art Bell:  
 Well, did you have them sign waivers?
@@ -2392,7 +2434,19 @@ And 1442 Hemlock Farms.
 How do you spell that?
 
 [02:43:17] Ellen Crystall:  
-It's H E M L O C K, just like the plant. Farms, as in funny. Okay. And it's Hawley, H A W L E Y, Pennsylvania, 18428, and I. It is not a street address. You cannot show up at my door. I'm in a private gated community in the heart of the Poconos. So, just to let people know, but I answer all my mail.
+It's H E M L O C K, just like the plant.
+
+[02:43:22] Art Bell:  
+Oh, Hemlock. Hemlock.
+
+[02:43:22] Ellen Crystall:  
+Farms, as in funny.
+
+[02:43:24] Art Bell:  
+Uh-huh.
+
+[02:43:25] Ellen Crystall:  
+And it's Hawley, H A W L E Y, Pennsylvania, 18428, and I. It is not a street address. You cannot show up at my door. I'm in a private gated community in the heart of the Poconos. So, just to let people know, but I answer all my mail.
 
 [02:43:47] Art Bell:  
 Did you find that people did that a lot when they could get to you?
@@ -3099,10 +3153,22 @@ The craft they're using is so spacecraft. You can't get any more spacecraft. I m
 Yeah, it's a good point. It's a good point, but I guess once in space, you know, it doesn't really matter what shape an object is. Frankly, it doesn't have to be shaped like a rocket. It has to be shaped like a rocket to get out of the atmosphere. We're using traditional fuel and propulsion systems.
 
 [03:30:12] Ellen Crystall:  
-Well, no, it doesn't have to be in our technology. It's got to be shaped like a rocket because that's all we're capable.
+Well, no, it doesn't have to be- In our technology, it's got to be shaped like a rocket
+
+[03:30:17] Art Bell:  
+Right.
+
+[03:30:17] Ellen Crystall:  
+Because that's all we're capable-
 
 [03:30:18] Art Bell:  
-That's what I said. Using traditional propulsion systems. Oh, okay. But once you're in space, if you had some sort of anti-gravitic capability, why, obviously, it wouldn't matter what shape it was.
+That's what I said. Using traditional propulsion systems.
+
+[03:30:20] Ellen Crystall:  
+Oh, okay.
+
+[03:30:22] Art Bell:  
+But once you're in space, if you had some sort of anti-gravitic capability, why, obviously, it wouldn't matter what shape it was.
 
 [03:30:30] Ellen Crystall:  
 Well, and that's the case because there are a whole load of different shapes, and I mean, they just take off. You know, zero to light-year speed is, I mean, in the blink of an eye, they're gone, and it's just obvious that it's spacecraft.
@@ -3270,7 +3336,13 @@ So, what did this craft do? I mean, we don't have a lot of time here.
 Oh, it just stood there in midair with complete silence, and then it took off very quick to the left of me, and I looked around, and it was up in the air still, higher up above, behind some trees, and then it just went up and it looked like it was a part of the stars again.
 
 [03:36:53] Art Bell:  
-Well, I don't know what to say about that. I'm enjoying the club. Welcome to the club. Yeah, many of us have seen things like that.
+Well, I don't know what to say about that. I mean, join the club. Welcome to the club.
+
+[03:36:58] Caller 13 (Robert):  
+Yeah.
+
+[03:36:59] Art Bell:  
+Many of us have seen things like that.
 
 [03:37:00] Ellen Crystall:  
 I always tell people draw a picture and write up the account because it helps you articulate better what you experienced, and also you tend to remember little details that you wouldn't remember if you hadn't written it down and thought about it.
@@ -3789,10 +3861,16 @@ You ever heard of the books called the Gilgamesh Scribes?
 No. Have I? I mean, it's vaguely familiar, only.
 
 [04:03:13] Caller 15 (Jason):  
-If you could find any information, I think you would be pretty much intrigued. From what little bit that I do understand, they can't even do carbon-14 tests on it. They said the book is so old, you know, it's supposedly not even written in any text that they can decipher. And there's a lot to it. It talks about like the creation of Earth, and it really upsets a lot of people who are deep into their roots in the religion.
+If you could find any information, I think you would be pretty much intrigued. From what little bit that I do understand, they can't even do carbon-14 tests on it. They said the book is so old, you know, it's supposedly not even written in any text that they can decipher. And there's a lot to it. It talks about like the creation of Earth, and it really upsets a lot of people who are deep into their roots in the religion. So-
 
-[04:03:39] Art Bell:  
-So. In some movies, all they find is a badge. Anyway, I gotta go, sir. Yes, sir. Thank you. Good luck to you. Wildcard line, you're on the air. Hi.
+[04:03:40] Art Bell:  
+In some movies, all they find is a badge and a b- Anyway, I gotta go, sir.
+
+[04:03:45] Caller 15 (Jason):  
+Yes, sir. Thank you, Art.
+
+[04:03:46] Art Bell:  
+Good luck to you. Wildcard line, you're on the air. Hi.
 
 [04:03:49] Caller 16:  
 Yes, sir. I'm just wondering if you or your guest have are familiar with the Urantia Foundation or the Urantia Book.
@@ -4122,16 +4200,28 @@ So in other words, you see a flash.
 No, it was a fireball. It had a tail, and it was light blue.
 
 [04:14:43] Art Bell:  
-Well, it could have been a.
+Well, it could have been a- I mean, they always-
 
 [04:14:45] Caller 20:  
-I mean, I was just going to turn off your show and.
+Actually, I was just going to turn off your show and
 
-[04:14:48] Art Bell:  
-Oh, you mean you Babylon 5 on? I mean, you just are you saying you just now saw it?
+[04:14:49] Art Bell:  
+Oh, you mean you just-
+
+[04:14:49] Caller 20:  
+Watch Babylon 5 on TV.
+
+[04:14:50] Art Bell:  
+I mean, you just- Are you saying you just now saw it?
 
 [04:14:53] Caller 20:  
-No, this was about a month ago. Okay. It was raining out. Yeah, and about alien abductions, it's your government that's abducting people.
+No, this was about a month ago.
+
+[04:14:56] Art Bell:  
+Okay.
+
+[04:14:57] Caller 20:  
+It was raining out. Yeah, and about alien abductions, it's your government that's abducting people.
 
 [04:15:09] Art Bell:  
 My government?

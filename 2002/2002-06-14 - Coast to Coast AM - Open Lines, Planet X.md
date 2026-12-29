@@ -1376,10 +1376,10 @@ There's no question in my mind.
 Well, okay, then I have a question for you. Then would you be a slave or a slave owner?
 
 [01:18:32] Caller 16:  
-I believe that that once this event occurs, which I for many, many years referred to as the fall, that once this does happen, that men like myself will gather people to them, and they'll kind of sweep across, and there's no one that will really be able to, in the long run, stay outside of any faction, because the people that don't want to fight will be slaughtered by people not saying the like you. And
+I believe that that once this event occurs, which I for many, many years referred to as the fall, that once this does happen, that men like myself will gather people to them, and they'll kind of sweep across, and there's no one that will really be able to, in the long run, stay outside of any faction, because the people that don't want to fight will be slaughtered by people, not saying that I'm gonna-
 
-[01:19:00] Art Bell:  
-Let's let's be frank here. You would be, if I'm if I heard you correctly, and I believe I did. You would be a warlord.
+[01:18:59] Art Bell:  
+Like you. And you're- Let's, let's be frank here. You would be, if I'm if I heard you correctly, and I believe I did. You would be a warlord.
 
 [01:19:06] Caller 16:  
 That's correct.
@@ -1742,10 +1742,16 @@ No doubt about it. And so they would have to be. They'd have to have the bigger 
 They would have to take them out with a decisive strike before the population realized that it wasn't just passed by; that it wasn't going to be a pretty light show; that it was a very serious emergency.
 
 [01:33:05] Art Bell:  
-Do you honestly think the United States, and we are supposed to be bigger
+Do you honestly think the United States, and we are supposed to be bigger-
 
 [01:33:10] Caller 22 (Steve):  
-At that point, there would be no United States to win or take all?
+At that point, there would be no United States.
+
+[01:33:12] Art Bell:  
+Wait. Well, I know, but-
+
+[01:33:13] Caller 22 (Steve):  
+It'd be winner take all.
 
 [01:33:14] Art Bell:  
 Well, well, really. So, you think the whole concept of our government, which is thought to be so good, would just go right out the door right away?
@@ -1865,10 +1871,7 @@ Right.
 If 9 out of 10 people die, which is what some of the X people are saying, that's close enough to the end of the world for me.
 
 [01:36:57] Caller 23 (Will):  
-True.
-
-[01:36:58] Caller 23 (Will):  
-True. I mean, you got to you know toss the cards up on the air and hope that your ace lands face up.
+True. True. I mean, you got to, you know, toss the cards up on the air and hope that your ace lands face up so you can-
 
 [01:37:03] Art Bell:  
 So, where would you go?
@@ -1972,7 +1975,13 @@ Well, they almost have to be.
 Well, yeah, they have to be at this point.
 
 [01:40:10] Art Bell:  
-So now we know there's been a 4.4 earthquake at Yucca Mountain. It was literally zero time right there at Yucca Mountain, from what I can see. Now, isn't that like a message from God or something? You know, look here. You said solid geography, right? there at Yucca Mountains, very solid, so we can store stuff for tens of thousands of years. And boom, earthquake. Now it's like a message saying, rethink this.
+So now we know there's been a 4.4 earthquake at Yucca Mountain. It was literally zero time right there at Yucca Mountain.
+
+[01:40:20] Caller 24 (David):  
+Yeah.
+
+[01:40:20] Art Bell:  
+From what I can see. Now, isn't that like a message from God or something? You know, look here. You said solid geography, right? there at Yucca Mountains, very solid, so we can store stuff for tens of thousands of years. And boom, earthquake. Now it's like a message saying, rethink this.
 
 [01:40:41] Caller 24 (David):  
 Well, there might be another message here.
@@ -2245,10 +2254,7 @@ Okay, well, I'm not a robust person. I'm a diabetic and an older, heavyset woman
 Well, I did say earlier though that plump people would be looked at perhaps down the line as in a new, very respectful way.
 
 [01:57:13] Caller 26:  
-Aha.
-
-[01:57:14] Caller 26:  
-But, you know, just thinking what options for those robust people who like to, you know, the thought that they'd live off the land and I don't know how much that would be left.
+Aha. But, you know, just thinking what options for those robust people who like to, you know, the thought that they'd live off the land and I don't know how much that would be left.
 
 [01:57:28] Art Bell:  
 As well as their own fat.
@@ -2448,10 +2454,7 @@ No soul. How can you go around killing people who have?
 Well, you know, you know what I think the answer to that seems to be that today there are a lot of people running around who are soulless. I mean, truly, they don't appear to have souls.
 
 [02:02:53] Caller 28 (Natalie):  
-I agree.
-
-[02:02:54] Art Bell:  
-I agree.
+I agree. I agree.
 
 [02:02:55] Art Bell:  
 So.
@@ -3098,17 +3101,20 @@ Yes, but that doesn't destroy you. We can clean that up. What about cars too? Th
 [02:29:54] Art Bell:  
 Yeah, I, I, okay, I think of it about somewhat that way. In other words, I've got a pool table in my living room, actually, it's a real cool pool table. It's the old kind where you got to put a quarter in, and the balls roll down. Really a nice piece, and Ramona and I like pool. And if you take, you know, some balls and you put them on the table, then you know, if you can imagine the cue ball blasting in, and missing some and hitting others and scattering a few to the wind, then it's probably kind of like that. That's probably a pretty good analogy. It's kind of like sending that cue ball in, you know, scattering the table. First-time caller line, you're on the air.
 
+[02:30:42] Caller 36:  
+All right.
+
 [02:30:42] Art Bell:  
-All right. Hello.
+Hello.
 
 [02:30:43] Caller 36:  
 How you doing?
 
 [02:30:43] Art Bell:  
-I'm doing good.
+I'm doing.
 
 [02:30:44] Caller 36:  
-I have a little question, really quick. I'm in the United States Air Force.
+Good. I had a real question really quick. I'm in the United States Air Force.
 
 [02:30:48] Art Bell:  
 Oh.

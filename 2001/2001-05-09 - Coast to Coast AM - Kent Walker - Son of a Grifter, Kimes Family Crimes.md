@@ -20,7 +20,13 @@ Hey, Art. How are you doing tonight?
 I'm doing okay, sir. Where are you?
 
 [00:24:41] Caller 1 (Matt):  
-My name is Matt. I'm in St. Pete, Florida. I'm a cab driver down here. Okay. Do you want to talk about the weather or the ghost I've got in my cab?
+My name is Matt. I'm in St. Pete, Florida. I'm a cab driver down here.
+
+[00:24:45] Art Bell:  
+Okay.
+
+[00:24:46] Caller 1 (Matt):  
+Do you want to talk about the weather or the ghost I've got in my cab?
 
 [00:24:50] Art Bell:  
 You have a ghost in your cab?
@@ -713,7 +719,13 @@ Kenny's case is so complicated and varied. You know, he was born with two extrao
 And you were,
 
 [01:02:22] Kent Walker:  
-And I was. I'm 13 years his senior, so I was 24. Right, and I felt such joy that moment that he was actually upset that I was doing something like this. I went back and paid for it, but it just really brought a lot of joy to my life because it confirmed the fact that he had been sheltered from the bad stuff that I never was at that point.
+And I was. I'm 13 years his senior, so I was 24.
+
+[01:02:25] Art Bell:  
+Right.
+
+[01:02:26] Kent Walker:  
+And I felt such joy that moment that he was actually upset that I was doing something like this. I went back and paid for it, but it just really brought a lot of joy to my life because it confirmed the fact that he had been sheltered from the bad stuff that I never was at that point.
 
 [01:02:43] Art Bell:  
 But in the end, you know, in the end, he was right there with your mom. If he was properly convicted, right?
@@ -1685,7 +1697,7 @@ Three days after that, two police officers with the Las Vegas Metro came to my o
 Right.
 
 [01:59:12] Kent Walker:  
-And here I just had every news agency I've ever heard of, and then some, in my face. And here's a representative of all the law enforcement. They didn't know who I so it was pretty scary stuff. And then,
+And here I just had every news agency I've ever heard of, and then some, in my face. And here's a representative of all the law enforcement. They didn't know who I was. So it was pretty scary stuff. And then,
 
 [01:59:25] Art Bell:  
 How long have you been married?
@@ -1964,7 +1976,13 @@ Yeah.
 Yeah, yeah. Okay.
 
 [02:17:08] Kent Walker:  
-I'm not a doctor, so there's a little bit of Greek there for me. I can tell you this though, she was examined by many doctors. And the problem is this: my mother would sit down and figure out, okay, what symptoms should I show to help? Yeah, exhibit to help lessen my sentence, and so she could fool the best of them. Like I said, I've spoken with a lot of behavioral therapists. I've talked to people who would know, and I've not found an answer that I feel comfortable with yet. And none of the answers they can give, they would always say, "Well, you know, with your mother, she is so unique that it's almost impossible to tell because you can't tell if she's lying or not." So it's one of those questions that I wish I could give you an answer to, but as far as I'm concerned, it's just what she is at this point.
+I'm not a doctor, so there's a little bit of Greek there for me. I can tell you this though, she was examined by many doctors. And the problem is this: my mother would sit down and figure out, okay, what symptoms should I show-
+
+[02:17:27] Art Bell:  
+Exhibit.
+
+[02:17:27] Kent Walker:  
+To help? Yeah, exhibit to help lessen my sentence, and so she could fool the best of them. Like I said, I've spoken with a lot of behavioral therapists. I've talked to people who would know, and I've not found an answer that I feel comfortable with yet. And none of the answers they can give, they would always say, "Well, you know, with your mother, she is so unique that it's almost impossible to tell because you can't tell if she's lying or not." So it's one of those questions that I wish I could give you an answer to, but as far as I'm concerned, it's just what she is at this point.
 
 [02:18:01] Art Bell:  
 Well, you know, it's interesting. On this program, we've dealt with the question of evil. You know, whether there really is an external evil or not, whether it really is inside singly the person involved, and there's no external influence at all. We've had that discussion a million times, and I've used as an example of what I thought was pure evil Manson. You know, I've seen interviews with Manson…
@@ -2393,16 +2411,22 @@ Hi, Mark.
 Hi. I was wondering, Kent, on your travels with you and your mother and family, did you run into any other scam artists?
 
 [02:44:39] Kent Walker:  
-A couple, actually. That's a very good question. A couple. Here's what happened. You know, my mother had gone through every decent attorney in the Las Vegas area, and pretty soon she ended up with attorneys who their desk was the kitchen table in their houses, and a couple of those attorneys got her for not a lot of money, but they scammed her a couple times, and so so even
+A couple, actually. That's a very good question. A couple. Here's what happened. You know, my mother had gone through every decent attorney in the Las Vegas area, and pretty soon she ended up with attorneys who their desk was the kitchen table in their houses, and a couple of those attorneys got her for not a lot of money, but they scammed her a couple times, and so, to answer your question, yes.
 
 [02:45:08] Art Bell:  
-Even she got scammed a couple of times.
+So even she got scammed a couple of times.
 
 [02:45:11] Kent Walker:  
-Yeah, yeah, she did, and she was infuriated. Boy, that you want to see an apparition? I'll bet. Sante Kimes getting caught or getting scammed-that that wasn't a pretty sight. She got pretty upset about it.
+Yeah, yeah, she did, and she was infuriated. Boy, that you want to see an apparition?
+
+[02:45:16] Art Bell:  
+I'll bet.
+
+[02:45:17] Kent Walker:  
+Sante Kimes getting caught or getting scammed-that that wasn't a pretty sight. She got pretty upset about it.
 
 [02:45:21] Art Bell:  
-Yeah, I'm told actually the easiest people to scam are scammers. Now, now that your mother might have been the top.
+Yeah, I'm told actually the easiest people to scam are scammers. Now, now that your mother might have been the top of the heap.
 
 [02:45:29] Kent Walker:  
 My experience tells me different. Be honest with you.
@@ -2549,7 +2573,13 @@ And if they hadn't been caught, if they hadn't been tripped up that way, yeah, i
 Yeah, bigger and grander scale.
 
 [02:49:56] Art Bell:  
-And again, you have no idea. You believe they were working towards something really, really big, but you don't know what that was. Yeah, because your brother's never told you.
+And again, you have no idea. You believe they were working towards something really, really big, but you don't know what that was.
+
+[02:50:03] Kent Walker:  
+Yeah, because of-
+
+[02:50:04] Art Bell:  
+Your brother's never told you.
 
 [02:50:05] Kent Walker:  
 My brother, I've not heard anything from mom or Kenny at all in that respect. But some friends who, or people I have befriended with the media of the book, who've been part of this investigation on the media side since 1996, has told me some things, and I think the money was going to the Bahamas to pull something really big off. It was all speculation, no proof, no just the opinion of Kent Walker.
@@ -2708,10 +2738,13 @@ You're getting the news firsthand here.
 Okay, you made a point during your interview, and you mentioned conning a con.
 
 [02:58:48] Art Bell:  
-Conning a con, yes. I think I said that one of the easiest marks would be a con artist.
+Conning a con, yes.
 
 [02:58:50] Caller 17:  
 Yeah.
+
+[02:58:50] Art Bell:  
+I think I said that one of the easiest marks would be a con artist.
 
 [02:58:55] Caller 17:  
 Right, and I, and I…
