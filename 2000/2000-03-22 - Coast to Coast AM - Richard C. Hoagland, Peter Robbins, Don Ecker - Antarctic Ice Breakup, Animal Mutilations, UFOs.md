@@ -137,7 +137,13 @@ This is pretty creepy. This is pretty interesting. I've been following the cattl
 Right.
 
 [00:06:44] Richard C. Hoagland:  
-And when I first met Linda, I mean, no one knows this. Me, she may not even remember this. But Linda Moulton Howe and I met around the situation of cattle mutilations. I went to visit her in Denver when she lived there, and I spent about a week, you know, going over a whole range of things from the Cydonia research to the areas that she was highly intrigued with, which involved the cattle mutilations. And I actually wrote a white paper for Linda, an analysis of what we knew of the cattle mutilations at that time. And one of the things that I identified and laid out long before I realized how important it was going to become to our work, descending from Cydonia. Yes, was the heavy symbolic component, the magical ritual symbolic component that was even evident then. I mean, this is quite a while ago. This is maybe 10, 15 years back.
+And when I first met Linda, I mean, no one knows this. Me, she may not even remember this. But Linda Howe and I met around the situation of cattle mutilations. I went to visit her in Denver when she lived there, and I spent about a week, you know, going over a whole range of things from the Cydonia research to the areas that she was highly intrigued with, which involved the cattle mutilations. And I actually wrote a white paper for Linda, an analysis of what we knew of the cattle mutilations at that time. And one of the things that I identified and laid out long before I realized how important it was going to become to our work, descending from Cydonia-
+
+[00:07:22] Art Bell:  
+Yes.
+
+[00:07:22] Richard C. Hoagland:  
+Was the heavy symbolic component, the magical ritual symbolic component that was even evident then. I mean, this is quite a while ago. This is maybe 10, 15 years back.
 
 [00:07:33] Art Bell:  
 Well, magical, mystical. What do you mean?
@@ -230,10 +236,10 @@ Or if there is symbolism, I can't even imagine. I can't imagine what it would be
 Yeah, but who says it has to be human beings who were into ritual?
 
 [00:12:59] Art Bell:  
-Nobody says that.
+Nobody says that, but, um, Occam's razor is-
 
-[00:13:00] Richard C. Hoagland:  
-But all I'm saying is, razor and prints appear to me not to be practical, but to be heavily symbolic. And whoever the perpetrators are, they're trying to send a message, and it's a consistent message for over 20 years.
+[00:13:01] Richard C. Hoagland:  
+All I'm saying is the fingerprints appear to me not to be practical, but to be heavily symbolic. And whoever the perpetrators are, they're trying to send a message, and it's a consistent message for over 20 years.
 
 [00:13:14] Art Bell:  
 Yeah, but everything is sort of symbolic to you.
@@ -427,14 +433,20 @@ Thank you, Art.
 [00:21:08] Art Bell:  
 Good night. All right, there you go from the NBC affiliate up in Bend, Oregon. Oh my. Hmm. And oh, by the way, we just had a monstrous X-class flare, and it may be affecting some satellites. So there's more news breaking than we can handle all at once here. Are you on the internet? Well, all right, Richard. Thank you for being patient. I wanted to get that on here.
 
-[00:21:42] Richard C. Hoagland:  
-That was fascinating. You know, really, a field report.
+[00:21:41] Richard C. Hoagland:  
+Oh, that was, that was fascinating. You know, direct field reports.
 
-[00:21:45] Art Bell:  
-Stuff, Richard.
+[00:21:43] Art Bell:  
+Really, that's weird, weird stuff, Richard. Uh, we just-
 
-[00:21:46] Richard C. Hoagland:  
-We just seeing Holstein calves in the middle of cattle country where there are Herefords and Black Angus, and not a dairy cow in sight.
+[00:21:45] Richard C. Hoagland:  
+Eighteen Holstein calves
+
+[00:21:47] Art Bell:  
+Yeah.
+
+[00:21:47] Richard C. Hoagland:  
+In the middle of cattle country where there are Herefords and Black Angus, and not a dairy cow in sight.
 
 [00:21:52] Art Bell:  
 Right, and a pig,
@@ -539,7 +551,13 @@ Now, on to something else. UPI, a NASA spokesperson has vigorously denied a Unit
 Yeah, this is a major accusation against the agency. And what's bizarre, as I said to you off the air, we were talking about this, it's coming not from UPI. I mean UPI is the other big you know wire service compared to AP, Associated Press, United Press International is what the UPI initials stand for. But the guy who actually wrote this is Jim Oberg, who, as I said earlier, we locked horns with. Jim Oberg was a former employee of NASA. In fact, he may still be an employee of NASA, based out of Houston, out of the Johnson Space Center. He is a propulsion engineer, and I think he actually works for a subcontractor, not directly for the agency, to clear that up. But the point is, he is very close to the Houston folks, and for him to do this story, basically nailing JPL.
 
 [00:26:10] Art Bell:  
-Well, now this is. Let me tell you something now. Well, yeah, by James Oberg, space writer for UPI. Yep, yeah, you're right.
+Well, now this is. Let me tell you something now. I, well, yeah, by James Oberg, space writer for UPI.
+
+[00:26:17] Richard C. Hoagland:  
+Yep.
+
+[00:26:18] Art Bell:  
+Yeah, you're right.
 
 [00:26:18] Richard C. Hoagland:  
 And I listened to his commentary on a BBC broadcast this afternoon. That unfortunately, because of copyright, we can't run. And what's really remarkable is this is one NASA center attacking another NASA center through the guise of Jim Oberg, and it's the Houston center, Johnson, that wants to go to Mars quickly with men and women, a la Mission to Mars.
@@ -588,11 +606,11 @@ Well, this is all beginning to sound a little schizoid. We're going to send men.
 [00:30:51] Richard C. Hoagland:  
 Well, remember, Goldin also said on CNN in the last week that he was upping the timetable.
 
-[00:30:58] Art Bell:  
-Schizoid here. Unless they're going to junk the faster, cheaper model and go for the more expensive manned
+[00:30:56] Art Bell:  
+It's schizoid here. Unless they're going to junk the faster, cheaper model and go for the more expensive manned model.
 
 [00:31:05] Richard C. Hoagland:  
-Model. Well, one of the things that came out of Pilcher's comments. Remember, Pilcher's in charge of unmanned spacecraft and science. He's deputy administrator for space science.
+Well, one of the things that came out of Pilcher's comments. Remember, Pilcher's in charge of unmanned spacecraft and science. He's deputy administrator for space science.
 
 [00:31:12] Art Bell:  
 Right.

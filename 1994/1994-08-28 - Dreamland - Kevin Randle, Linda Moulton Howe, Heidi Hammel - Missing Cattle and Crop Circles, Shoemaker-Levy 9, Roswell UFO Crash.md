@@ -161,10 +161,10 @@ You can write to Linda Moulton Howe at Post Office Box 538 in Huntingdon Valley,
 All right, there you've got it. We'll give that out again in the program. Linda, as always, thank you.
 
 [00:16:13] Linda Moulton Howe:  
-Thank you, right?
+Thank you, Art.
 
 [00:16:14] Art Bell:  
-Right, Linda Moulton Howe, our reporter slash investigator in Philadelphia and frequently elsewhere. She travels around the world to look at this sort of phenomenon, and we will continue to have her on the program.
+Right, Linda Howe, our reporter slash investigator in Philadelphia and frequently elsewhere. She travels around the world to look at this sort of phenomenon, and we will continue to have her on the program.
 
 All right, Dreamland continues in a moment with something a lot of people have been waiting for: a crash at Roswell. We're going to reach out to Cedar Rapids, Iowa, I hope, and find Kevin Randle. Hi, Kevin. Are you there?
 
@@ -507,10 +507,10 @@ Wow, in the movie, Major Marcel's had more than just one of the pieces of foil. 
 He, I think, a more accurate portrayal of what he had, according to his son Jesse Jr., who was on the set with us, as a matter of fact.
 
 [00:39:43] Art Bell:  
-Oh, no kidding. After
+Oh, no kidding.
 
-[00:39:45] Kevin Randle:  
-After the movie Roswell, there was a short little thing they showed, and you see Jesse Jr. sitting in a chair out in the desert talking about that. Well, that was on the scene where they were filming the film. But according to him, the symbology was more of geometric shapes, squares and circles and triangles and things like that. But he described it as being hieroglyphic-like. I think Mac Brazel told people that it was like Chinese writing, the Chinese symbol writing, of course.
+[00:39:44] Kevin Randle:  
+After- after the movie Roswell, there was a short little thing they showed, and you see Jesse Jr. sitting in a chair out in the desert talking about that. Well, that was on the scene where they were filming the film. But according to him, the symbology was more of geometric shapes, squares and circles and triangles and things like that. But he described it as being hieroglyphic-like. I think Mac Brazel told people that it was like Chinese writing, the Chinese symbol writing, of course.
 
 [00:40:18] Art Bell:  
 All right, still just as strange, Kevin. I've got to ask you to hold on for a sec. We're at the top of the hour. We're going to do a little bit of news here at the top of the hour, and we'll be back. Radio is a wonderful land to be in. We have enough time to explore an issue the way it should be. Kevin Randle is my guest, and we're talking about The Truth About the UFO Crash at Roswell.
@@ -1003,7 +1003,7 @@ Radio Free America.
 Hello.
 
 [01:13:16] Caller 11:  
-I've got two questions, Art. One would be what the witness has described as the aliens to look like, and the other is on the 48 Hours piece that was talking about Roswell. Witness said that she had seen the form of the metal poured out like a liquid. My question is, how would something that is made of that molecular structure break up if it could form itself into a liquid? Now, listen to your answer. Thank you.
+I've got two questions, Art. One would be what the witness has described as the aliens to look like, and the other is on the 48 Hours piece that was talking about Roswell. Witness said that she had seen the form of the metal poured out like a liquid. My question is, how would something that is made of that molecular structure break up if it could form itself into a liquid? And I'll listen to your answer. Thank you.
 
 [01:13:49] Art Bell:  
 All right, very good.
@@ -1215,7 +1215,7 @@ What they did was they set up a straw man. Yeah, we have a flying saucer. Three 
 It was a brilliantly conceived operation. I'm amazed that they actually thought of, thought of it. But if you take a look at what happened, it worked brilliantly and would still be working today if Jesse Marcel had not spoken to a number of people about handling pieces of a flying saucer.
 
 [01:28:36] Art Bell:  
-All right, this is from Jeff in St. Louis. Would the citing information on Roswell be available to anybody under the Freedom of Information Act? In other words, how much would anybody who filed get?
+All right, this is from Jeff in St. Louis. Would the sighting information on Roswell be available to anybody under the Freedom of Information Act? In other words, how much would anybody who filed get?
 
 [01:28:48] Kevin Randle:  
 Once you mention the word Roswell, you've kind of given it away, what you're looking for, and you're dead in the water. You have to go at it in a sort of a clever way, not suggesting you want Roswell.
@@ -1279,10 +1279,10 @@ All right, from Greg in Seattle, why weren't the archaeologists who were near th
 I think that was probably just there was only so much they could do in the movie. And you know, frankly, I would have liked to see them do a lot more in the movie. And everybody I've talked to seems to wish the movie had been longer.
 
 [01:32:52] Art Bell:  
-All right. The end of the movie, Jesse. Remember the gentleman who met with Jesse Marcel in the empty hangar? Now with Townsend character, Martin Sheen,
+All right. The end of the movie, Jesse. Remember the gentleman who met with Jesse Marcel in the empty hangar at the- at the very-
 
-[01:33:00] Kevin Randle:  
-Yes.
+[01:32:58] Kevin Randle:  
+That was Tow- the Townsend character, Martin Sheen, yes.
 
 [01:33:01] Art Bell:  
 Uh-huh. Is there any indication that really occurred?
@@ -1359,7 +1359,7 @@ Yes, Greg.
 I was wondering if your guest is familiar with the three books by Charles Striver, Majestic, Communion, Transformation, and I'm wondering why I never hear any of the ufologists.
 
 [01:37:37] Art Bell:  
-My guys, that'd be Whitley Strieber.
+My God, that'd be Whitley Strieber.
 
 [01:37:39] Caller 17 (Greg):  
 Yeah, Whitley Strieber. That's what it is.
@@ -1683,7 +1683,7 @@ I agree. Well, what have you found, or Don?
 [01:56:00] Kevin Randle:  
 I found another witness named Leo Spear, who was an MP at Roswell in July of 1947, and he's in the yearbook. We can document him there.
 
-[01:56:08] Unknown Speaker 6:  
+[01:56:08] Caller 24 (Dennis):  
 Wow.
 
 [01:56:09] Kevin Randle:  

@@ -2031,13 +2031,37 @@ This is Michael. So I've lived in Lake Charles, born and raised here, but in 200
 Ah.
 
 [01:59:55] Caller 11 (Michael):  
-I was living in Seward, and had was invited to come and speak at a church in Fairbanks. It's about a nine-hour drive from the south. Not used to. I was got there in January. This was in February. I took out on this trip by myself, and had been given tips. And this is where you want to stop. This is where you don't want to stop. Gas is real expensive here. Things like that. So I got out of just north of Anchorage, north of Wasilla, and up in that part of the country. I had been. The people that I had been with had stopped and picked up hitchhikers, and they just said it's just kind of a thing. You don't really do it in Louisiana, but here it's life and death. If you see somebody on the road, that's not going to. So I saw a man walking north on the road, and I pulled over. He got in the truck, and I remember distinctly he had a kind of a little bit of a body odor smell. He smelled like a campfire. His he was unshaven. His name he told me was Alex. He spoke with a Russian accent, and he said he was a mountain climber. And he was, he said his favorite place on earth was the top of Mount Everest, and that he was in Alaska to climb Mount McKinley. So he was on his way to Denali Park. He rode with me in the car for about 2.5 hours, asking me about why I was there, about my calling that I felt on my life and feel on my life. Discussed those types of things with me. Gave me tips about driving in the ice and told me not to do things that would have caused error.
+I was living in Seward, and had was invited to come and speak at a church in Fairbanks.
+
+[02:00:04] Art Bell:  
+Mm-hmm.
+
+[02:00:05] Caller 11 (Michael):  
+It's about a nine-hour drive from the south. Not used to. I was got there in January. This was in February. I took out on this trip by myself, and had been given tips. And this is where you want to stop. This is where you don't want to stop.
+
+[02:00:21] Art Bell:  
+Sure.
+
+[02:00:21] Caller 11 (Michael):  
+Gas is real expensive here. Things like that.
+
+[02:00:23] Art Bell:  
+Yes.
+
+[02:00:24] Caller 11 (Michael):  
+So I got out of just north of Anchorage, north of Wasilla, and up in that part of the country. I had been. The people that I had been with had stopped and picked up hitchhikers, and they just said it's just kind of a thing. You don't really do it in Louisiana, but here it's life and death. If you see somebody on the road, that's not going to. So I saw a man walking north on the road, and I pulled over.
+
+[02:00:51] Art Bell:  
+Mm-hmm.
+
+[02:00:51] Caller 11 (Michael):  
+He got in the truck, and I remember distinctly he had a kind of a little bit of a body odor smell. He smelled like a campfire. His he was unshaven. His name he told me was Alex. He spoke with a Russian accent, and he said he was a mountain climber. And he was, he said his favorite place on earth was the top of Mount Everest, and that he was in Alaska to climb Mount McKinley. So he was on his way to Denali Park. He rode with me in the car for about 2.5 hours, asking me about why I was there, about my calling that I felt on my life and feel on my life. Discussed those types of things with me. Gave me tips about driving in the ice and told me not to do things that would have caused error.
 
 [02:01:47] Art Bell:  
 Right.
 
 [02:01:47] Caller 11 (Michael):  
-And we came to a town called Trapper Creek. I don't know if you're familiar. And I was not going to get gas there. It was one of the places I was told they will the prices will kill you there. And he said you'll want to stop here because the weather is too bad. Denali is the park where I was planning to stop - they're going to be closed - and so I said, "Okay." And he'd been in the car for 2.5 hours. We talked extensively about Everest and his plan to see the top of Mount McKinley. Well, we stopped. I got out, started fueling the car. He grabbed his small backpack that he had, walked into - I saw him walk into the gas station, a little junction station had a little cafe in it. He walked through the doors. When I finished filling up, I went in to use the restroom and pay and grab a bite. And I asked the clerk, I said, "Where's the man that just walked in?" And she looked at me and said, "You're the only one who's been here for hours."
+And we came to - we came to a town called Trapper Creek. I don't know if you're familiar. And I was not going to get gas there. It was one of the places I was told they will the prices will kill you there. And he said you'll want to stop here because the weather is too bad. Denali is the park where I was planning to stop - they're going to be closed - and so I said, "Okay." And he'd been in the car for 2.5 hours. We talked extensively about Everest and his plan to see the top of Mount McKinley. Well, we stopped. I got out, started fueling the car. He grabbed his small backpack that he had, walked into - I saw him walk into the gas station, a little junction station had a little cafe in it. He walked through the doors. When I finished filling up, I went in to use the restroom and pay and grab a bite. And I asked the clerk, I said, "Where's the man that just walked in?" And she looked at me and said, "You're the only one who's been here for hours."
 
 [02:02:56] Art Bell:  
 Mm-hmm.

@@ -482,7 +482,7 @@ No, you can't. No, you absolutely cannot. No, if you know the truth about the be
 Well, the bees are dying.
 
 [00:34:34] Art Bell:  
-You're like a guy, an author who comes on and you know, I ask him to talk about what's in his book, and he says, "Well, it's in the book." Don't tell me what it is. What you're like? Tell me what it is. What's the truth about the bees?
+You're like a guy, an author who comes on and you know, I ask him to talk about what's in his book, and he says, "Well, it's in the book." Doesn't tell me what it is. What you're like. Tell me what it is. What's the truth about the bees?
 
 [00:34:45] Caller 7:  
 Well, the plants are being genetically modified. The trees are being genetically modified, and they're carrying the bacteria of E. coli in the genetics of the trees. You understand what I'm saying?
@@ -1199,12 +1199,18 @@ Yeah.
 Well, this we don't know. I mean, this is one of the interesting things: is why would we be so affected by these very subtle effects, these tiny effects, and not be affected by these big, gross effects? Well, I guess my answer to one thing is that we actually are affected by cell phones and all of that. We just don't realize it. But the geomagnetic effects there seems to that seems to be a primary pulse, like the Earth pulse, that we're tuned into, and all living things are tuned into. I mean, for instance, when there are big when there are serious geomagnetic effects, homing pigeons can't find their way home. You know, animals of all sorts get knocked off course when they're not tapping into sort of this this this general, you know, the psychic pulse of the world. I guess is the only way to put it. So, in looking at a lot of this, I've come to the conclusion that we're just one energy, part of a much bigger energy system, and that we have to be, you know, we are have to tune in on on onto we have to tune into that. We also have to allow that that you know that that's so, and acknowledge it and work with it.
 
 [01:56:18] Art Bell:  
-Well, there's some animals that have magnetite, I believe, in their brains, or a little bit, and so they are affected. In other words, they can't navigate properly.
+Well, there's some animals that have magnetite, I believe, in their brains, or a little bit, and so they are affected. In other words, they can't navigate properly. But-
 
 [01:56:28] Lynne McTaggart:  
 Absolutely.
 
-Well, they find, you know, but they find that with all of us, you know, it may be we have a you know. Some people believe it has to do with our pineal gland, that gland that you know that that has to do with our wake-sleep cycle, and there seems to be definitely a rhythm that we are involved with that isn't just circadian rhythms, but that all of our it's like the sun is our metronome, and the sun is working with all kinds of things. They find it just on a biological level. are there are when there's a lot of geomagnetic activity, there's twice the number of heart attacks. You know, blood viscosity gets much, much thicker. There's a lot more psychiatric admissions. There's a lot more epilepsy. You know, we're definitely biologically tied to the sun.
+Well, they find, you know, but they find that with all of us, you know, it may be we have a you know. Some people believe it has to do with our pineal gland.
+
+[01:56:37] Art Bell:  
+Mm-hmm.
+
+[01:56:38] Lynne McTaggart:  
+That gland that you know that that has to do with our wake-sleep cycle, and there seems to be definitely a rhythm that we are involved with that isn't just circadian rhythms, but that all of our it's like the sun is our metronome, and the sun is working with all kinds of things. They find it just on a biological level. are there are when there's a lot of geomagnetic activity, there's twice the number of heart attacks. You know, blood viscosity gets much, much thicker. There's a lot more psychiatric admissions. There's a lot more epilepsy. You know, we're definitely biologically tied to the sun.
 
 [01:57:18] Art Bell:  
 I believe that,
@@ -1338,6 +1344,9 @@ Hi. How you doing?
 [02:06:55] Caller 11 (Sam):  
 Good. Good. I was a couple comments. The thing that you're talking about with Muhammad Ali, the term is called an offensive mindset. I'm an extreme fighter, and we definitely utilize that all the time.
 
+[02:07:07] Lynne McTaggart:  
+Mm-hmm.
+
 [02:07:08] Art Bell:  
 I'm sorry. You're an extreme what?
 
@@ -1347,10 +1356,17 @@ An extreme fighter, like a cage fighter.
 [02:07:13] Art Bell:  
 Okay.
 
-[02:07:14] Lynne McTaggart:  
+[02:07:14] Caller 11 (Sam):  
 Yeah.
 
-And can you describe that a bit more? What kind of focus?
+[02:07:14] Lynne McTaggart:  
+Ah.
+
+[02:07:15] Caller 11 (Sam):  
+And-
+
+[02:07:16] Lynne McTaggart:  
+Can you describe that a bit more? What kind of, what kind of focus?
 
 [02:07:19] Caller 11 (Sam):  
 It's a mixed martial art. It involves boxing, kickboxing, and judo, and like wrestling, all in one event.
@@ -1426,6 +1442,9 @@ Power of intention. You check with the lady who caught the call. You know entang
 
 [02:10:33] Art Bell:  
 That's right.
+
+[02:10:33] Lynne McTaggart:  
+Yes.
 
 [02:10:34] Caller 12 (Bob):  
 Is that the same sort of realm as what you're, you know, this intent? Like my intention to.
@@ -1686,7 +1705,13 @@ Lynne, it's a great honor to hear you speak, and, Art, you're a fantastic man.
 Thank you.
 
 [02:29:15] Caller 17 (Dante):  
-I have a question as intention relates to something done by the great man Deepak Chopra. He made a statement in a lecture once that a whole group of people of his level of intellect got together and over a period of time prayed at the same time, regardless where they lived in the world, for the fall of the wall in Berlin. I find this interesting because there is no actual solid reason why the wall fell when it fell, and obviously this would be intention. Can you comment as to whether you think that was a valid statement that he made?
+I have a question as intention relates to something done by the great man Deepak Chopra. He made a statement in a lecture once that a whole group of people of his level of intellect got together and over a period of time prayed at the same time, regardless where they lived in the world, for the fall of the wall in Berlin. I find this interesting because there is no actual solid reason why the wall fell when it fell.
+
+[02:29:46] Lynne McTaggart:  
+Mm-hmm.
+
+[02:29:47] Caller 17 (Dante):  
+And obviously this would be intention. Can you comment as to whether you think that was a valid statement that he made?
 
 [02:29:53] Art Bell:  
 Well, there was that, Mr. Gorbachev, tear this wall down.
@@ -1710,7 +1735,7 @@ I think it's a fantastic idea. You do that.
 Thank you.
 
 [02:30:25] Caller 17 (Dante):  
-And I'm sure all the listeners to our show would participate, even the wackos.
+And I'm sure all the listeners to Art's show would participate, even the wackos.
 
 [02:30:29] Art Bell:  
 Oh, I agree. And you never know what a person you might call a wacko might be one of those magically gifted people that would make the experiment work. When I engage millions of minds, I have no way of knowing if it's millions of minds doing the job, or as I said earlier in the show, whether we're just lucky in having so many that obviously we're going to corral in a few of the really truly great natural gifted minds that get the job done. Who knows?

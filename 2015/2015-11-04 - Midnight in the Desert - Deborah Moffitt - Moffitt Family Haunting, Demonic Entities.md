@@ -354,10 +354,16 @@ Three houses were all connected.
 Let's deal with the house you were in. Was it limited to that house, by the way?
 
 [00:32:31] Deborah Moffitt:  
-No. It went all three houses were affected.
+No. It went- All three houses were affected.
 
 [00:32:34] Art Bell:  
-Oh my goodness! All right, all right. Start with the first thing that ever happened.
+Oh my goodness! All right.
+
+[00:32:35] Deborah Moffitt:  
+Yes.
+
+[00:32:36] Art Bell:  
+All right. Start with the first thing that ever happened.
 
 [00:32:39] Deborah Moffitt:  
 No, I can start with the first thing that happened that I can confirm because I actually saw it.
@@ -2069,7 +2075,7 @@ That's where it was standing.
 And if you look right behind, there's like a little white square on there. Like to the left of the buttons?
 
 [02:00:12] Art Bell:  
-The yeah, it's an LCD
+The- Yeah, it's- it's an LCD-
 
 [02:00:13] Caller 6:  
 If you look right behind that.
@@ -2192,7 +2198,7 @@ Scary enough, not to think about it, huh?
 Yeah, it is. I just let it go.
 
 [02:04:01] Art Bell:  
-I must say,
+I must say, you- you-
 
 [02:04:01] Caller 8 (Joseph):  
 All right, thanks a lot, Art.
@@ -2465,7 +2471,7 @@ It was like they didn't want to address the situation. So that's what happened. 
 Okay. Anything else, caller?
 
 [02:20:13] Caller 12:  
-Well, there is one thing. I you were talking to the young one about the picture on the like of the Denon.
+Well, there is one thing. I- You were talking to the young one about the- the picture on the- the, like, of the Denon.
 
 [02:20:20] Art Bell:  
 Yes.
@@ -2495,7 +2501,7 @@ No, like where the twist is? Or-
 It's right below the black and white wires. It's actually sitting on a ferrite, which is a kind of a round thing. So trust me, it's not a mouse.
 
 [02:20:59] Caller 12:  
-Okay, but I can sure understand where the youngling came through.
+Okay. But I can- I can sure understand where the youngling came through.
 
 [02:21:04] Art Bell:  
 Yes.

@@ -176,10 +176,10 @@ I'll tell you what else we have nothing of right now. You can't use a credit car
 Yeah, I understand. You know, we've had one since Sunday.
 
 [00:11:34] Art Bell:  
-Oh, I know it's been wicked, real bad.
+Oh, I know it's been wicked.
 
-[00:11:36] Caller 2:  
-And I tried to call you the Fourth of July, 1998. I tried to get in. I couldn't get in. I was standing in the backyard between 9:30 and 10:00, Fourth of July evening.
+[00:11:35] Caller 2:  
+Real bad. And I tried to call you the Fourth of July, 1998. I tried to get in. I couldn't get in. I was standing in the backyard between 9:30 and 10:00, Fourth of July evening.
 
 [00:11:51] Art Bell:  
 Hmm.
@@ -239,13 +239,13 @@ So I called the sheriff's department.
 And what'd they say?
 
 [00:12:43] Caller 2:  
-No reports. The next morning I got a phone call about 10 o'clock. A friend of mine that lives over on Thousandaire. Yes, they're horrible, right? He says, "Hey, you know, I was sitting out on the patio watching the fireworks downtown." He says, "All of a sudden-" I said, "Yeah, a green bean."
+No reports. The next morning I got a phone call about 10 o'clock. A friend of mine that lives over on Thousandaire. Yes, they're horrible, right? He says, "Hey, you know, I was sitting out on the patio watching the fireworks downtown." He says, "All of a sudden-" I said, "Yeah, a green beam."
 
 [00:13:03] Art Bell:  
-Yes, right.
+Yes.
 
-[00:13:05] Caller 2:  
-Well, listen, hey, it's good to talk to you.
+[00:13:04] Caller 2:  
+Right. Well, listen, hey, it's good to talk to you.
 
 [00:13:08] Art Bell:  
 Okay, my friend, take care in that wind out there.
@@ -341,7 +341,19 @@ Hi. How are you doing tonight?
 Well, you can tell.
 
 [00:14:57] Caller 4:  
-Right, right. Well, I haven't been able to get a hold of you since you left, or hear your show since you left the FM station. Oh, and I went and got you know I ordered one of those CCRadios. It didn't help. It didn't help. Nope.
+Right, right. Well, I haven't been able to get a hold of you since you left, or hear your show since you left the FM station.
+
+[00:15:06] Art Bell:  
+Oh.
+
+[00:15:07] Caller 4:  
+And I went and got you know I ordered one of those CCRadios. It didn't help.
+
+[00:15:15] Art Bell:  
+It didn't help?
+
+[00:15:16] Caller 4:  
+Nope.
 
 [00:15:16] Art Bell:  
 You should be able. Gee, you ought to be able to get me on. Did you hear the last guy was on?
@@ -392,13 +404,19 @@ Yeah, well.
 Listen, I appreciate your call. You hanging in there in the wind?
 
 [00:17:21] Caller 4:  
-Oh yeah, oh yeah, got everything tied down. I mean, we've been here for a while, so we know.
+Oh yeah, oh yeah, got everything tied down. I mean, we've been here for a while, so we know, yeah.
 
 [00:17:26] Art Bell:  
-Yeah. What can do?
+What it can do.
 
 [00:17:27] Caller 4:  
-Yeah, yeah. I lost two when I first came out here. I lost two awnings. I figured that one out though.
+Yeah, yeah. I lost two when I first came out here. I lost two awnings.
+
+[00:17:31] Art Bell:  
+Yep.
+
+[00:17:32] Caller 4:  
+I figured that one out though.
 
 [00:17:34] Art Bell:  
 All right. Listen. Thank you very much.
@@ -416,10 +434,16 @@ This is Coast to Coast AM from the Kingdom of Nye. And you'll notice, once again
 Thank you. That's Ross Mitchell. KOH is Ross Mitchell, my announcer, and you'll notice that we gave out no numbers in that break, because you can't call me. I'm talking to you in the blind. All long-distance service from the valley I live in to the outside world has been down since about 5:30 this afternoon, so nobody can call me except people here in Pahrump, Nevada. And we'll continue to talk to people here in Pahrump through the top of the hour, but if by then we don't have long-distance service restored, we're going to go ahead and go to tape. Is what we're going to do. It's really weird. It's a one way night, except for the people here in Pahrump. I've been through a lot in my career, but this one's new to me, a one-way talk show. Maybe we're getting- I'm getting a little taste. Pahrump's getting a little taste of Y2K. Who knows? We have no idea actually why the service is out right now. We are having extremely high winds here in the desert, and that may be the cause, or it may be something else. But you know, whether it's the weather or it's Y2K, having a little storeable food around is a really good idea. Now, if I wanted to call J. Michael Stevens right now, I couldn't do it, but you can, and I would advise it. They're saying, let's see, what is today's date? The 22nd. They're saying the- well, actually the 21st, going into the 22nd here, and they're saying that if you order before December 28th, a few days from now, they will get food to you before January 1st. If you have decided it's a good idea to prepare you and your family for whatever may be coming, so you call J. Michael Stevens because I can't. The number is 1-800-377-0700. We give that to you again. 1-800-377-0700. This season, why not send someone a truly unique? All right. How weird can it get, huh? The winds are howling out there. The telephone service is completely dead from our town, and whether it is a Y2K test or not, I think we're getting a little taste of what could happen. Now, I'm able to talk to people via ham radio, amateur radio, and I am able to communicate from here. But otherwise, we are cut off here in the valley, and have been since about 5:30 in the afternoon. So let me continue to take calls from Pahrump here for about another 20 minutes, and if we have not restored phone service to the outside world by then, I guess we'll go to tape. The Pahrump numbers. Done this, so it's kind of fun. The Pahrump number is 727-1222, and 727-1295, 727-1295, and so here we go. On the first-time caller line, you're on the air. Hi,
 
 [00:23:34] Caller 5 (Dave):  
-Hi. How are you doing?
+Hi.
 
-[00:23:35] Art Bell:  
-Good. How are you? You're here in Pahrump, I take.
+[00:23:34] Art Bell:  
+How are you doing?
+
+[00:23:35] Caller 5 (Dave):  
+Good. How are you?
+
+[00:23:36] Art Bell:  
+You're here in Pahrump, I take.
 
 [00:23:37] Caller 5 (Dave):  
 Yeah, this is Dave. I'm about 5 miles north of you right now.
@@ -962,13 +986,13 @@ No, we listen to you all the time. Now I'm retired. I have even more time to lis
 Well, I'm so sorry it closed. And did you hear that man who actually squirrelled away some of it?
 
 [00:39:29] Caller 9 (Joe):  
-Yes, I did.
+Yes, I did. He's one of the lucky ones, huh?
 
-[00:39:31] Art Bell:  
-You're one of the lucky ones, huh?
+[00:39:33] Art Bell:  
+Yeah.
 
 [00:39:33] Caller 9 (Joe):  
-Yeah. Well, if I get tired of being retired, we'll have to get your business going there, huh?
+Well, if I get tired of being retired, we'll have to get your business going there, huh?
 
 [00:39:39] Art Bell:  
 Yeah. Well, you know, first Joe's punch. I tell you, it would go like crazy.

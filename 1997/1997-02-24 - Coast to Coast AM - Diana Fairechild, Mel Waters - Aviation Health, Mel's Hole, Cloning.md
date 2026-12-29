@@ -2198,7 +2198,7 @@ Well-
 And they haul in a bunch of people.
 
 [02:10:55] Art Bell:  
-Then you know what you'd be? You'd be a dead martyr. You take a gun up to a military.
+Then you know what you'd be? You'd be a dead martyr. You take a gun up to a military checkpoint.
 
 [02:10:59] Caller 11 (Philip):  
 No, I'd have the press with me, and I mean I would not go at this alone.
@@ -2726,7 +2726,13 @@ All right, here's Daryl in Rancho Mirage who says, "Kidding aside, Mel's hole. I
 That that is that is exactly what I believe. And again, I have something on the property. I have an old prowler trailer out there that's been gutted, and it's where I do a lot of the work I do with the plants I have. And you know, I have solvents there. I have alcohol there. I have drying equipment out there. And you know, it would take them 30 seconds to make it look like a you know a methamphetamine lab or whatever it is. I mean, it it just you know it's already my lab. I mean, that's where I do my work.
 
 [02:35:06] Art Bell:  
-I hear you. All right, first-time caller line. You're on the air with Mel. Hello. Hello. Hello. Where are you?
+I hear you. All right, first-time caller line. You're on the air with Mel. Hello.
+
+[02:35:12] Mel Waters:  
+Hello.
+
+[02:35:12] Art Bell:  
+Hello. Where are you?
 
 [02:35:13] Caller 19:  
 Hello, I'm calling from Reno, Nevada.
@@ -2999,10 +3005,10 @@ All right, take care. That's Mel and the story of Mel's Hole, and that's the lat
 Well, well, well. Good morning, everybody. I am Art Bell, and we'll be here for yet another hour. I do want to talk to you, and we'll talk to you in a moment about cloning. I told you I'd get to that, but probably not the way everybody else is getting to it. We'll do it a different way because that's the way we do things. East of the Rockies, you're on the air. Good morning.
 
 [02:50:24] Caller 25:  
-Good morning, sir. How are you today? Well,
+Good morning, sir. How are you today?
 
 [02:50:26] Art Bell:  
-I'm all right.
+Well, I'm all right.
 
 [02:50:27] Caller 25:  
 Be careful with that glue. Just be glad you didn't have to go to the bathroom. Now, I'd like to comment about this show you've had tonight.
@@ -3014,10 +3020,16 @@ Okay.
 Have you noticed the ripple effect from the Courtney Brown affair that people are just a little gun shy? I think.
 
 [02:50:47] Art Bell:  
-Oh well, they're always going to be gun shy, and I'm always going to continue to present this stuff that's out on the edge. You know, I don't care. Hey, I love it. You know, that's what I do, and everybody else can do what they do, and I'll do what I do, and I'll be happy, and they'll be happy, and everybody up and down the dial can sit and argue about politics all they want. There's other stuff in the world, correct? Like cloning, for example. Cloning,
+Oh well, they're always going to be gun shy, and I'm always going to continue to present this stuff that's out on the edge. You know, I don't care. Hey, I love it. You know, that's what I do, and everybody else can do what they do, and I'll do what I do, and I'll be happy, and they'll be happy, and everybody up and down the dial can sit and argue about politics all they want. There's other stuff in the world.
+
+[02:51:09] Caller 25:  
+Correct.
+
+[02:51:09] Art Bell:  
+Like cloning, for example.
 
 [02:51:11] Caller 25:  
-And then there's Will. Would you like to have Will cloned?
+Cloning. And then there's Will. Would you like to have Will cloned?
 
 [02:51:15] Art Bell:  
 Ah, no.
@@ -3092,10 +3104,9 @@ All right. Well then,
 not even surrounded by the media.
 
 [02:53:34] Art Bell:  
-All right. Well, see. All right then. At least you're being honest. Thank you. I don't think it's fair to call. For one thing, he hasn't even made a decision yet. Has he? So I mean, throw the word.
+All right. Well, see. All right then. At least you're being honest. Thank you. I don't think it's fair to call. For one thing, he hasn't even made a decision yet. Has he? So I mean, throw the word around, the coward word around. I don't think that's quite fair myself.
 
-[02:54:43] Art Bell:  
-They have the ability now. To take one cell. A scraping from under your fingernail. One cell. Maybe even a cell from a dead person. Maybe even a cell from a long dead person. Extract the DNA using the same process they used to get the cloned lamb, and creating an exact duplicate, not close, not a twin, an exact duplicate. You, somebody else, long gone. That's what the- that's what can be done. And I think, frankly, you'd have to be very, very naive to believe they're not already doing it. So, so we've really got a serious situation with this cloning biz. East of the Rockies, you're on the air. Hello.
+Now, cloning. This cloning thing is really serious. For those of you that do not understand what has occurred, we're really up against it this time, folks. We have done shows. I've done programs on cloning before. I know a lot about cloning. And people always said, "Oh, they're never going to be able to clone. Oh sure, in vitro fertilization, they can do that, but that's not cloning, Art!" And I kept saying, "Soon they're going to be able to clone." And people said, "No, no, no, no, no!" Yes, yes, yes, yes, yes! They can clone. Real cloning, that means they have the ability now. To take one cell. A scraping from under your fingernail. One cell. Maybe even a cell from a dead person. Maybe even a cell from a long dead person. Extract the DNA using the same process they used to get the cloned lamb, and creating an exact duplicate, not close, not a twin, an exact duplicate. You, somebody else, long gone. That's what the- that's what can be done. And I think, frankly, you'd have to be very, very naive to believe they're not already doing it. So, so we've really got a serious situation with this cloning biz. East of the Rockies, you're on the air. Hello.
 
 [02:55:53] Caller 27 (Josie):  
 Hi, Art. This is Josie from Richmond, Virginia.
@@ -3370,8 +3381,8 @@ I got a little bit of kind of humor for you. Me and a friend of mine, Travis, ki
 [03:08:52] Art Bell:  
 It's a chain of things, sir. It's the way it occurs.
 
-[03:08:56] Caller 32:  
-what happened after that.
+[03:08:57] Caller 32:  
+I forget what happened after that.
 
 [03:08:59] Art Bell:  
 Yeah. I appreciate your call.
@@ -3461,13 +3472,19 @@ Well, you know, that's a cool idea and we'd go for it, but the way it stands as 
 Oh, he can't even get in now?
 
 [03:11:35] Art Bell:  
-No, no, no. It's all roped off. You know, all cordoned off now. There's military in there. Well,
+No, no, no. It's all roped off. You know, all cordoned off now. There's military in there.
+
+[03:11:42] Caller 33:  
+Hmm.
+
+[03:11:43] Art Bell:  
+So-
 
 [03:11:43] Caller 33:  
-he may never find out, but at least he got the attention to it he wanted.
+Well, he may never find out, but at least he got the attention to it he wanted.
 
-[03:11:45] Art Bell:  
-maybe that's exactly, you know, in a way, I felt guilty because I'm the one who called him, despite what everybody thinks. He may have sent me a fax, but I called the guy and put him on the air, and then all of this happened. So I feel.
+[03:11:46] Art Bell:  
+Well, maybe that's exactly, you know, in a way, I felt guilty because I'm the one who called him, despite what everybody thinks. He may have sent me a fax, but I called the guy and put him on the air, and then all of this happened. So I feel.
 
 [03:12:00] Caller 33:  
 Well, you know, he was the one who sent you the fax, and so he chose to answer your call and go on there. Don't feel guilty over that one.

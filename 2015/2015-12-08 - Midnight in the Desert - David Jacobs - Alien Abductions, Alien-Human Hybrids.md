@@ -504,7 +504,25 @@ Right. Well, the word "returned" is probably not right. It's set loose on Earth 
 Okay, and they've been in virtually in tanks until that point, or at some point do they come out of the tanks? Do they go through some sort of oh god, I don't know what the right word is, briefing procedure? I mean, they've got to be told something about Earth,
 
 [00:58:01] David Jacobs:  
-Right? Well, we've never seen them actually taken out of tanks, but we see them in various areas of growth. In other words, we see little tiny fetuses. We see them larger and larger and larger, and then people will say it looks like a baby that's floating in there, you know, and then they're removed, and I don't know exactly what time. Once again, we don't know the backstory, and they then have a society that they live in on the UFO, and they learn things about Earth, even the ones who are not going to be here to live here learn things about Earth for reasons that I do not know, and some of them might become part of the workforce as well, and we don't know what happens to all the rest of them who don't measure up to being perfectly normal. We don't know whether they're jettisoned into deep space, or they're used for food, or whatever they're used for, we don't know that.
+Right? Well, we've never seen them actually taken out of tanks, but we see them in various areas of growth. In other words, we see little tiny fetuses. We see them larger and larger and larger, and then people will say it looks like a baby that's floating in there, you know, and then they're removed, and I don't know exactly what time. Once again, we don't know the backstory, and they then have a society that they live in on the UFO,
+
+[00:58:32] Art Bell:  
+Mm-hmm.
+
+[00:58:33] David Jacobs:  
+and they learn things about Earth, even the ones who are not going to be here to live here learn things about Earth for reasons that I do not know, and some of them might become part of the workforce as well, and we don't know what happens to all the rest of them who don't measure up
+
+[00:58:54] Art Bell:  
+Right.
+
+[00:58:54] David Jacobs:  
+to being perfectly normal. We don't know whether they're jettisoned into deep space,
+
+[00:58:59] Art Bell:  
+Mm-hmm.
+
+[00:58:59] David Jacobs:  
+or they're used for food, or whatever they're used for, we don't know that.
 
 [00:59:04] Art Bell:  
 I hope not food.
@@ -1136,7 +1154,7 @@ There is. If you see a baby that's half alien, half not, you'll know right away.
 I understand, Logan. You're on the air.
 
 [01:59:26] Caller 8 (Logan):  
-How's the donkey looking?
+How's it going? Can you hear me okay?
 
 [01:59:27] Art Bell:  
 You sound way too loud. Back away a little bit.
@@ -1160,7 +1178,19 @@ The first one is: If this is true, then surely our government and several others
 Very, very good question. Pause now, please. Doctor, you know what he says is a good point. Surely the government must be at some level aware of the agenda and what's going on. What do you say?
 
 [02:00:04] David Jacobs:  
-Well, this and I've got round and round about this for years and years and years and years, and the answer is I have not yet been convinced. Although some people have put up good arguments that I hadn't thought of before, but I am not yet convinced that they know anything at all about this subject. I keep getting information about how the government is studying UFOs and compiling data on UFOs. On- well, if they're compiling data on UFOs, they have no idea what they're doing, and they know nothing about the subject whatsoever because they're concerned with the outside shells of objects as opposed to what's going on inside. Who are the beings inside? What are they up to? Why are they here? What's the program? This and that. That's the only thing that matters. Why are they here? How they, their propulsion, where they're from, how they get here, all that sort of stuff. That doesn't mean anything. The only thing that has serious meaning to our existence is what's in these beings' minds. What are they going to do with us?
+Well, this- and I've gone round and round about this for years and years and years and years, and the answer is I have not yet been convinced. Although some people have put up good arguments that I hadn't thought of before, but I am not yet convinced that they know anything at all about this subject. I keep getting information about how the government is studying UFOs
+
+[02:00:30] Art Bell:  
+Mm-hmm.
+
+[02:00:30] David Jacobs:  
+and compiling data on UFOs. On-
+
+[02:00:32] Art Bell:  
+Right.
+
+[02:00:33] David Jacobs:  
+Well, if they're compiling data on UFOs, they have no idea what they're doing, and they know nothing about the subject whatsoever because they're concerned with the outside shells of objects as opposed to what's going on inside. Who are the beings inside? What are they up to? Why are they here? What's the program? This and that. That's the only thing that matters. Why are they here? How they, their propulsion, where they're from, how they get here, all that sort of stuff. That doesn't mean anything. The only thing that has serious meaning to our existence is what's in these beings' minds. What are they going to do with us?
 
 [02:01:11] Art Bell:  
 Motive, yeah.

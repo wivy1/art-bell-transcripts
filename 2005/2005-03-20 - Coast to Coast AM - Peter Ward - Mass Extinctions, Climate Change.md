@@ -94,6 +94,9 @@ Man, I've been an AM DXer all my life. KOA in Denver. I'm sure you DXed them ple
 [00:26:31] Caller 3 (Charlie):  
 Well, they were pretty near me actually.
 
+[00:26:33] Art Bell:  
+Uh-huh.
+
 [00:26:33] Caller 3 (Charlie):  
 But so here I am in Juárez, and about my best shot of getting you seems to be these days KFI.
 
@@ -1337,7 +1340,10 @@ Well, the best statistic I heard was sort of an incredible number where I read t
 No, what I'm asking is not that, but why can't you, as scientists, come up with something that will modify the environment, something that will affect in some positive way the environment? Why not look to science for some great solution?
 
 [01:34:20] Peter Ward:  
-Well, here's a homily about that. Before I get at that question,
+Well, here's a homily about that. Before I get at that question.
+
+[01:34:23] Art Bell:  
+All right.
 
 [01:34:24] Peter Ward:  
 I learned to my great interest the great difference between animals and bacteria, and it turns out that animals and all creatures that have a nucleus in their cell figured out evolutionarily a long time ago that when you've got an environment that's a problematical place, you build some new body part to deal with it. When you were a fish and you want to get on land, you built some lungs and some legs and this and that. Bacteria are so alien. What bacteria do when faced with an environment that they don't like, they change the environment. They don't change themselves, and they do this by creating and building chemicals, and they expel these chemicals out of their cell walls until the environment has been so radically changed that there's no longer a problem.
@@ -1961,10 +1967,10 @@ Oh sure.
 What about the downside that some people have talked about-that you smash it into many pieces that then become even more deadly for the planet than the original sized monster?
 
 [02:10:26] Peter Ward:  
-Yeah, that's nonsense. They're not going to move
+Yeah, that's nonsense. They're not going to move that.
 
 [02:10:28] Art Bell:  
-That. Nonsense.
+Nonsense.
 
 [02:10:28] Peter Ward:  
 It'll all miss you, so that's what you want to do.
@@ -2050,7 +2056,7 @@ that's pretty self-evident."
 [02:16:49] Art Bell:  
 Okay, Wildcard line, you're on the air with Peter Ward. Hello.
 
-[02:16:52] Peter Ward:  
+[02:16:52] Caller 12 (Erica):  
 Hello.
 
 [02:16:53] Art Bell:  
@@ -2390,7 +2396,7 @@ Should there be? Could there be?
 I don't know. I suppose the engineers could really take a good hard look at this. But the extraction process in the Arctic would probably not be a good one because the stuff is so diffuse. It's not present in any particular small area in high enough concentration.
 
 [02:40:57] Art Bell:  
-Done it.
+Got it.
 
 [02:40:57] Peter Ward:  
 The entire gigantic area in which it's stored that makes it of a very large volume. In terms of the Black Sea, I don't know, but that's the scariest one because the Black Sea we know is the only ocean that has so much organic material at the bottom more than any of the other oceans because there's no oxygen down there, so every bit of organic material that goes down isn't oxidized; it stays in the reduced form, and it's the reduced compounds that have all the energy in them.
@@ -2612,7 +2618,13 @@ Hello.
 Hi.
 
 [02:50:33] Caller 20:  
-Hi. Good morning. I have two-part question. Okay. I love your show.
+Hi. Good morning. I have two-part question.
+
+[02:50:36] Art Bell:  
+Okay.
+
+[02:50:36] Caller 20:  
+Art, I love your show.
 
 [02:50:37] Art Bell:  
 Thank you.
@@ -2755,7 +2767,10 @@ All right, well it has been a pleasure as always having you on. You promise a go
 [02:54:03] Peter Ward:  
 Well, I've got this book coming out in November.
 
-[02:54:04] Peter Ward:  
+[02:54:05] Art Bell:  
+November.
+
+[02:54:05] Peter Ward:  
 My book company is just dying and going to heaven to think I could do a show after it came out.
 
 [02:54:09] Art Bell:  
