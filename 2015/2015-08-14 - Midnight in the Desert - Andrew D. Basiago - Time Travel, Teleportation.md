@@ -1112,9 +1112,15 @@ Right?
 Second summers of '72, in which different life events occurred.
 
 [02:12:09] Art Bell:  
-Right. Okay. Good. Asheville, North Carolina. You're on with Andy Basiago. Hi, Asheville, North Carolina. Going once, going twice. Gone. Oh, you are there. Sorry, I missed you, buddy. Ah, you were just a little late. Trenton, New Jersey. You're on the air with my guest.
+Right. Okay. Good. Asheville, North Carolina. You're on with Andy Basiago. Hi, Asheville, North Carolina. Going once, going twice. Gone.
 
-[02:12:31] Caller 10:  
+[02:12:19] Caller 10:  
+I'm here. I'm-
+
+[02:12:20] Art Bell:  
+Oh, you are there. Sorry, I missed you, buddy. Ah, you were just a little late. Trenton, New Jersey. You're on the air with my guest.
+
+[02:12:31] Caller 11:  
 Yes, I was hoping your guest could describe in detail the clothes that you were wearing, possibly when he met you.
 
 [02:12:43] Art Bell:  
@@ -1132,13 +1138,13 @@ And she actually softened up, and I'm convinced that she didn't bring him up on 
 [02:13:29] Art Bell:  
 Okay, well, the Art Bell on this timeline remembers being like that for sure. On Skype, you're on the air. Hello,
 
-[02:13:37] Caller 11:  
+[02:13:37] Caller 12:  
 Hello, Art. Hello, Andy.
 
 [02:13:39] Andrew D. Basiago:  
 Hi.
 
-[02:13:40] Caller 11:  
+[02:13:40] Caller 12:  
 By the way, that caller who was talking about the blacksmith was making a joke about a Back to the Future movie, the final Back to the Future movie, where he went and he talked about having a train. He was yanking your chain.
 
 [02:13:53] Art Bell:  
@@ -1153,7 +1159,7 @@ Yeah, yeah.
 [02:13:55] Andrew D. Basiago:  
 I haven't seen it, so I can't comment.
 
-[02:13:57] Caller 11:  
+[02:13:57] Caller 12:  
 Exactly. I've often wondered about the time travel thing. Shouldn't like those of us who aren't going anywhere be bumping into time travelers here and there? Like in other words, wouldn't there be a cumulative effect of all these, you know, more and more people doing this, and like more and more people bumping into them, such that it would kind of, you know, become more known?
 
 [02:14:18] Art Bell:  

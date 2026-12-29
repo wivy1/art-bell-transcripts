@@ -354,7 +354,13 @@ Yes.
 Well, guess what? Nathan Keys does not exist, as far as they know.
 
 [00:24:27] Art Bell:  
-Well- I'll continue. Yeah. Okay, but here's- well, let me interject one thing. You know what made this story jump out as real to an awful lot of people? The fact that the BBC, which is normally not exactly an organization that jumps on anything, did a rather extensive report on the whole Pegasus business, and the BBC just doesn't do that.
+Well- all right.
+
+[00:24:28] Richard C. Hoagland:  
+Let me continue.
+
+[00:24:29] Art Bell:  
+Yeah. Okay, but here's- well, let me interject one thing. You know what made this story jump out as real to an awful lot of people? The fact that the BBC, which is normally not exactly an organization that jumps on anything, did a rather extensive report on the whole Pegasus business, and the BBC just doesn't do that.
 
 [00:24:48] Richard C. Hoagland:  
 Doctor David Whitehouse. By the way, that's an interesting name, isn't it? Whitehouse.
@@ -1821,7 +1827,13 @@ Richard, I think you're absolutely correct because out of chaos, order, and that
 Absolutely.
 
 [01:49:03] Caller 6:  
-With the Golden Knights, do you know where he parachuted from? The Yuma Proving Grounds. And you know where that is? It's 33 degrees where he landed.
+With the Golden Knights, do you know where he parachuted from? The Yuma Proving Grounds.
+
+[01:49:08] Richard C. Hoagland:  
+33 degrees.
+
+[01:49:10] Caller 6:  
+And you know where that is? It's 33 degrees where he landed.
 
 [01:49:15] Richard C. Hoagland:  
 Yes.

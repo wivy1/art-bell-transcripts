@@ -1117,7 +1117,13 @@ Okay, all right. Yes, he's referring, of course, to the infamous now emails. I t
 East of the Rockies? No, that'd be west of the Rockies. I'm sorry, you're on the air.
 
 [02:26:10] Caller 16 (Downtown Dave):  
-Hello, Art. This is Downtown Dave. I used to call you quite a bit from Anchorage, Alaska, but now I live in Washington. Art, I just want to tell you how much I miss you and how much I appreciated you over the years. You're like an old friend. And my question is, is tonight your happiness level? It seemed like around 1997 there was a lot of bad stuff going on, and now your life has changed quite radically. Could you comment on where you're at when it comes to being happy, and also any benefits or challenges you have with the new wife that you got? Because I really admire you for that. God bless you, Art. God bless you, brother.
+Hello, Art. This is Downtown Dave. I used to call you quite a bit from Anchorage, Alaska, but now I live in Washington. Art, I just want to tell you how much I miss you and how much I appreciated you over the years. You're like an old friend.
+
+[02:26:23] Art Bell:  
+Thank you.
+
+[02:26:24] Caller 16 (Downtown Dave):  
+And my question is, is tonight your happiness level? It seemed like around 1997 there was a lot of bad stuff going on, and now your life has changed quite radically. Could you comment on where you're at when it comes to being happy, and also any benefits or challenges you have with the new wife that you got? Because I really admire you for that. God bless you, Art. God bless you, brother.
 
 [02:26:57] Art Bell:  
 Okay. Thank you very much. Oh, I don't know. My happiness level is high. Things are going well in life, and challenges. Challenges. Well, I'm keeping up with my young wife, and that's a challenge. My daughter is a challenge and a joy. My general happiness level. I, you know, I can't spend a lot of time on this, but it's high. I'm very happy indeed. Very happy with my life, and very happy to be where I am right now. And I think my happiness level went up several notches when I was able to get my antenna up. No, I'm happy. We've got a remarkable life here, and I would live. I really would love sometime to talk about what it's like to live in an exotic country like the Philippines, and just chat with you about it. There are so many differences that I wouldn't even know where to begin. It's if you've ever come to the Far East, and not many Americans do. They just don't come to the Far East. They tend to go on vacation in Europe or you know wherever, but very rarely do they come to the Far East. And Southeast Asia is an amazing part of the world. It is so very different that I would need a full program to explain it to you to discuss it with you. It's an amazing part of the world, simply amazing. So, I'll leave it at that for now because there's just not enough time. But I let me express the opinion that again, I would like the time to discuss it with you.

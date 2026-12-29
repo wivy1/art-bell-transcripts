@@ -1532,13 +1532,13 @@ All right, let's go to Jeff. I think it is in Morro Bay, California. You're on w
 Great, thank you. I'm interested in knowing if you understand the. This subject is much like the climate, global warming. It's the beep that government doesn't want us to talk about, and that the internet has been a boon of information. And I've come across this book that is a, written by a Roswell crash survivor by Commander Sanni Emyetti Ceto, who is a Zeti reincarnated, as a woman now, and she has described her whole experience of the Roswell crash, and her memories of it.
 
 [02:13:00] Art Bell:  
-You say she's
+Do you say she's-
 
 [02:13:01] Caller 14 (Mary Lee):  
-Grew up as a woman.
+As she grew up as a woman. Are you familiar with that?
 
 [02:13:02] Art Bell:  
-Are you saying that? You say she's reincarnated from the crash.
+You say she's- You say she's reincarnated from the crash?
 
 [02:13:07] Caller 14 (Mary Lee):  
 Yeah, incarnated as a woman now.
