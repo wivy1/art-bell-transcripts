@@ -1012,7 +1012,13 @@ Right,
 I would have put dents in it. So how it didn't have dents, I do not know.
 
 [01:01:01] Art Bell:  
-I don't even want to. Yeah, I don't even want to think what it could have been.
+I don't even want to-
+
+[01:01:01] Caller 10 (Jason):  
+And it was a metal door.
+
+[01:01:02] Art Bell:  
+Yeah, I don't even want to think what it could have been.
 
 [01:01:06] Caller 10 (Jason):  
 I don't either, but I'll tell you what I you know ever since I was doing that branch the day after you know the days after that
@@ -1267,7 +1273,13 @@ And the other story I wanted to kind of elaborate, or maybe you could elaborate 
 We thought we were close to him then. Yeah.
 
 [01:11:43] Caller 13 (Larry):  
-Yeah. Yeah. And so they were in some. So I guess some of the Marines went up, remember into the caves.
+Yeah.
+
+[01:11:43] Art Bell:  
+Yeah.
+
+[01:11:43] Caller 13 (Larry):  
+And so they were in some ca- So I guess some of the Marines went up, remember into the caves.
 
 [01:11:48] Art Bell:  
 I do.

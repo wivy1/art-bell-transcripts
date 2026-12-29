@@ -1316,7 +1316,19 @@ So. Okay. All right. Here's a question for you from Bangor, Maine. Art, how did 
 Well, this is obviously something that it was in concert with the alien species and us or our government, you know, I don't know the exact channels by which they kept that information, or communicated that information to one another. I have no idea, but it was obviously in concert with one another, so they would absolutely know, you know, what the names were.
 
 [01:46:02] Art Bell:  
-And it's true, if there was a deal that had been cut between some alien race and our government, there are many who believe that. Then that would be the kind of information that was transferred, of course. Sure. And you apparently were the conduit for their half of the information. There must have been others like you. Oh yeah. Was he ever given a thought picture of what the physical appearance of the alien intelligence was?
+And it's true, if there was a deal that had been cut between some alien race and our government, there are many who believe that. Then that would be the kind of information that was transferred, of course.
+
+[01:46:13] Dan Sherman:  
+Sure.
+
+[01:46:13] Art Bell:  
+And you apparently were the conduit for their half of the information. There must have been others like you.
+
+[01:46:19] Dan Sherman:  
+Oh yeah.
+
+[01:46:20] Art Bell:  
+Was he ever given a thought picture of what the physical appearance of the alien intelligence was?
 
 [01:46:27] Dan Sherman:  
 Never. I never. Well, actually, the you mean the physical appearance of the aliens?
@@ -2540,13 +2552,25 @@ Okay, in Genesis 6, but so a lot of that he credits a lot of this to the so-call
 You think perhaps Dan is a modern-day Nephilim?
 
 [03:07:53] Caller 24:  
-Oh no, not at all. No, no, no.
+Oh no, not at all.
 
-[03:07:56] Dan Sherman:  
-But have been called worse.
+[03:07:55] Art Bell:  
+No?
+
+[03:07:55] Caller 24:  
+No.
+
+[03:07:55] Art Bell:  
+All right.
+
+[03:07:56] Caller 24:  
+No, but he-
+
+[03:07:57] Dan Sherman:  
+I've been called worse.
 
 [03:07:58] Caller 24:  
-Yeah, he tends to think that these aliens or so-called aliens are another attempt of Satan to create a new race of Nephilim. Could be half angel, half human, so to speak.
+Yeah, he, he tends to think that these aliens or so-called aliens are another attempt of Satan to create a new race of Nephilim. Could be half angel, half human, so to speak.
 
 [03:08:14] Dan Sherman:  
 Well, you know, I've had a lot of people, or not a lot, but a few people write me and ask me if I felt that I was possessed in some way, and these were the communications that I was having, and of course I don't know I've never been actively possessed, so I don't know exactly what it feels like, but I don't think this was possession. And as far as your question about the spiritual realm, you know, there's just so many different avenues again that we can go down that way, and I have absolutely no idea. I believe, I firmly believe, because of the fabric of the content or the content of the conversations and the communication, I believe that it was another intelligence, a created intelligence from God. I didn't sense that it was evil intelligence, inherently evil anyway. So I don't know where to go with that question.

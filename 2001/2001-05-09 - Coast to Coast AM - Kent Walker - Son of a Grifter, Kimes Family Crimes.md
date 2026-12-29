@@ -995,7 +995,7 @@ Yes, she was in. You know, it sounds almost like someone dear in awe again. But 
 Well, what about the dynamics between you and your brother? How did that go? Other than the one incident you told me about, there must have begun to be a very big difference between the two of you. I mean, I'm with your, I'm with mom, and you're not kind of deal.
 
 [01:19:09] Kent Walker:  
-Well, Kenny, what happened, Kenny? And it's a sad situation. He's facing the death penalty out there. I mean, I've been assured by his attorneys that the California authorities will face, will ask for the death penalty. And I want to do everything I can to prevent that from happening. That was actually a motivation for the book. There's circumstances here.
+Well, Kenny, what happened with Kenny, and it's a sad situation. He's facing the death penalty out there. I mean, I've been assured by his attorneys that the California authorities will face, will ask for the death penalty. And I want to do everything I can to prevent that from happening. That was actually a motivation for the book. There's circumstances here.
 
 [01:19:31] Art Bell:  
 You don't think he deserves the death penalty?
@@ -1010,10 +1010,16 @@ But there's obviously something mitigating here about your brother.
 There's, there's circumstances here with Kenny that that would not serve justice. That would be vindictive, and the kid never had a chance. And you know, another thing that I realize now about the death penalty is that there's a lot more victims involved in that. You know, I don't care who you are, how bad you are, someone loves you, and having to deal with someone you love being executed is is is where's the justice in that? And I've got three children, who love these people. My kids haven't done nothing wrong, and I'm not sure how to explain that one to them.
 
 [01:20:32] Art Bell:  
-Well, you know, we could spend the rest of the night arguing the death penalty.
+Well, you know, we could spend the rest of the night arguing the death penalty, I guess.
 
 [01:20:36] Kent Walker:  
-No argument. That's just my opinion. That's all.
+No argument.
+
+[01:20:37] Art Bell:  
+You know, one way or the other.
+
+[01:20:37] Kent Walker:  
+That's just my opinion. That's all.
 
 [01:20:38] Art Bell:  
 I hear you. What I'm interested in is the dynamics between the two of you. There had to come a time, or many times even, when your brother was with your mom all the way, and you weren't. And how do they view that? I mean, did they view you as
@@ -1277,10 +1283,16 @@ I don't. I have some theories and some ideas. You know, before that, to qualify 
 That's right. Yes.
 
 [01:36:33] Kent Walker:  
-And I think that there's some surprises still left in the Bahamas. I think that I have no proof on this or anything like that. But from what I've learned and research for the book and doing the media for the book, that there's some very interesting things going to be found out.
+And I think that there's some surprises still left in the Bahamas. I think that I have no proof on this or anything like that. But from what I've learned and research for the book and doing the media for the book, that there's some
+
+[01:36:49] Art Bell:  
+Okay.
+
+[01:36:49] Kent Walker:  
+very interesting things going to be found out in the Bahamas.
 
 [01:36:51] Art Bell:  
-Okay. They always say follow the money. Is in this whole affair, is there a whole lot of money missing?
+Well, okay. Well, they always say follow the money. Is in this whole affair, is there a whole lot of money missing?
 
 [01:36:59] Kent Walker:  
 Well, as far as my stepfather's fortune, no. But as far as what happened in the Bahamas, I mean, there's a bank collapse and some very interesting facts. The FBI wanted to help the Bahamian officials in 1996 track Mom down and Kenny down because of the missing banker, which is another deal that they're accused of at this point, and they refused. So, you know, I don't like the spin and speculation, but it's pretty hard to ignore sometimes.

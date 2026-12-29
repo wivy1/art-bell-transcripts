@@ -652,7 +652,13 @@ Yes.
 I could just feel it. I was going, "Oh, jeez, I'm sorry I said anything," you know.
 
 [01:11:06] Art Bell:  
-Actually, that's a very, very good analogy, sir. Very good. Every man out there, and probably every woman too, from the other side, knows exactly what you're talking about. Oh yes, I know that. Oh yeah. Oh yes.
+Actually, that's a very, very good analogy, sir. Very good. Every man out there, and probably every woman too, from the other side, knows exactly what you're talking about. Oh yes, I know that feeling.
+
+[01:11:16] Caller 4:  
+Oh yeah.
+
+[01:11:17] Art Bell:  
+Oh yes.
 
 [01:11:18] Caller 4:  
 And that's the only thing I've gotten to that one. But in the previous house, we used to have windows fly open, doors fly open, lights go on, banging, pounding on doors. We called them Bob.
@@ -781,7 +787,19 @@ Want me to?
 All right. I mean, that's a hell of a story.
 
 [01:16:30] Caller 5 (Joe):  
-Was not finished yet. Oh, okay. That's not the freaky part. The freaky part. Oh, it worked for me. Yeah. Next morning, we go out. Me and my friend were going to go out there because he was going to drive home, and went out and looked at his car, and there were two muddy handprints on the side of his car. Now that's freaky.
+Well, it's not finished yet.
+
+[01:16:31] Art Bell:  
+Oh, okay.
+
+[01:16:32] Caller 5 (Joe):  
+That's not the- That's not the freaky part. The freaky part is this.
+
+[01:16:34] Art Bell:  
+Oh, it worked for me!
+
+[01:16:35] Caller 5 (Joe):  
+Yeah. Next morning, we go out. Me and my friend were going to go out there because he was going to drive home, and went out and looked at his car, and there were two muddy handprints on the side of his car. Now that's freaky.
 
 [01:16:51] Art Bell:  
 Yeah, that's freaky. Let me say, yeah,

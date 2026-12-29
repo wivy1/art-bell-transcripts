@@ -476,7 +476,13 @@ And I couldn't determine from those pictures anything different than what I'd se
 Boy, I could. Now, I am a baby boomer. I was born in '45. But contrast.
 
 [00:33:44] Caller 7:  
-No no no no no. You're- if you were born in '45. I'm pre baby boom. Yeah, unless you were.
+No no no no no. You're- if you were born in '45-
+
+[00:33:48] Art Bell:  
+I'm pre-baby boom?
+
+[00:33:50] Caller 7:  
+Yeah, unless you were born at-
 
 [00:33:51] Art Bell:  
 Well, I'm kind of on the cusp of the baby boomers. I mean, my mom was in the Marine Corps, and my dad fought the Second World War, and I ended my mom's Marine career when I was born on Camp Lejeune, North Carolina. So, I was kind of like it's kind of like on the cusp of baby boomer.

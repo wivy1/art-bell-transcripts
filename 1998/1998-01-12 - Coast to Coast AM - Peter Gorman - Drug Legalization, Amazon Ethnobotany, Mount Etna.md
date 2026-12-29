@@ -977,7 +977,13 @@ Right.
 And now I can actually remember them.
 
 [01:34:29] Art Bell:  
-I don't know what Peter. Does that mean that short-term memory loss associated with marijuana smoking extends itself to dreams as well?
+Hmm.
+
+[01:34:30] Peter Gorman:  
+Good.
+
+[01:34:31] Art Bell:  
+So, I don't know what- Peter, does that mean that short-term memory loss associated with marijuana smoking extends itself to dreams as well?
 
 [01:34:43] Peter Gorman:  
 No, but I think. Excuse me. No. And I, if we had time, I'd debate you on short-term memory loss. I think what's learned under the influence of cannabis is recalled under the influence of cannabis better. So, so I would debate that point. But I do think anybody who's been smoking since seventh grade ought to take a break. What the heck? You know what I mean? First. And secondly, I think if you go to bed under the influence of anything and put yourself in a very deep sleep, you're going to have a difficult time recalling your dreams. So I think it's probably simply a product of your sleep is not quite as it's not being enforced as deeply. But that I mean that's just a supposition on my part. But by all means, take a break, stay clean for a couple of years, and you know why not.
@@ -1472,7 +1478,13 @@ Hi. A couple questions about the magazine. One, it's kind of strange after all t
 No.
 
 [02:06:11] Caller 18 (John):  
-Yeah, I mean, of course you're not going to find it next to Better Homes and Gardens and stuff, but it's not even next to Men's Health. Times, I could promise. Yeah. I can imagine why a lot of supermarkets wouldn't want to carry it. But my other question was, this might be hogwash, but I heard that that Big Brother has a way of tracking who subscribes to your magazine and if that's true and does that have anything to do why you delivered in a big brown envelope?
+Yeah, I mean, of course you're not going to find it next to Better Homes and Gardens and stuff, but it's not even next to Mad Magazine.
+
+[02:06:16] Peter Gorman:  
+Better gardens with High Times, I could promise.
+
+[02:06:18] Caller 18 (John):  
+Yeah. I can imagine why a lot of supermarkets wouldn't want to carry it. But my other question was, this might be hogwash, but I heard that that Big Brother has a way of tracking who subscribes to your magazine and if that's true and does that have anything to do why you delivered in a big brown envelope?
 
 [02:06:38] Art Bell:  
 All right, no, that's a really actually a really good question. I think a lot of people worry that if they have a subscription, they're on a list somewhere, are they?

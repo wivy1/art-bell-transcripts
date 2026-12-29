@@ -506,7 +506,13 @@ But you are cooking. I mean, I used to be in cable television, and I recall work
 Absolutely, absolutely. That's what microwaves do. They get absorbed by water.
 
 [01:13:57] Art Bell:  
-Yes. Well, that's actually the beginning of cooking you more or less. Yeah.
+Yes. Well, that's actually the beginning of cooking you,
+
+[01:14:01] John C. Mankins:  
+Yeah, this is true.
+
+[01:14:01] Art Bell:  
+more or less. Yeah.
 
 [01:14:03] John C. Mankins:  
 Yeah.
@@ -1318,8 +1324,11 @@ Hi.
 [02:21:04] Caller 11:  
 I had a question. It's a little on the smaller scale about solar energy, and like about how much it would take to run like your shop tools, like a water feature in your yard.
 
-[02:21:23] Art Bell:  
-Mm-hmm. Okay. Well, let's try and answer that, and then I don't know, even expand it to a home, for example. I could actually answer that. I well, no, I can't. I don't know what it takes today, John.
+[02:21:23] John C. Mankins:  
+Mm-hmm.
+
+[02:21:24] Art Bell:  
+Okay. Well, let's try and answer that, and then I don't know, even expand it to a home, for example. I could actually answer that. I well, no, I can't. I don't know what it takes today, John.
 
 [02:21:36] John C. Mankins:  
 Well, nominally, if you want to run your home, you need something like depending on the size of the home, something from like 3 to 5 kilowatts. Depending on what you do at night, for the - there's a lot of - a great many websites these days that offer insight or information into what you can do with home solar photovoltaic systems. The production is so high, and the market has just grown so much in the last 5, 10 years. In general, the efficiencies are going to be something like 10 to 20%, which means something like 10 to 20% of the sunlight which falls on that part of your roof is going to be turned into voltage. And so, if the - if it's the middle of the day, so it's not in the afternoon, if it's the middle of the day, you might get 100 or 200 watts per square yard of solar array, and so it would depend on how much power that you want to have come from solar versus from the grid.

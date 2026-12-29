@@ -1941,7 +1941,19 @@ Much better.
 Okay. I like to make little calls to your callers to talk about Christian about 20 minutes ago. The Bible it is just only a map to showing human being direction. Buddhism, Catholic, or Christian, it's just only a what I'm trying to explain is like a map showing what's bad, what is good. The real God is inside all of us. Yeah.
 
 [02:28:09] Art Bell:  
-Well, a lot a lot of people that would argue with that. They say hogwash. That's New Age hogwash. That that God is the God of the Bible. Yeah. The one who had Jesus here. That's God.
+Well, a lot a lot of people that would argue with that. They say hogwash. That's New Age hogwash. That-
+
+[02:28:15] Caller 20:  
+Well.
+
+[02:28:15] Art Bell:  
+That God is the God of the Bible.
+
+[02:28:18] Caller 20:  
+Yes.
+
+[02:28:18] Art Bell:  
+The one who had Jesus here. That's God.
 
 [02:28:20] Caller 20:  
 Yes.
@@ -2130,7 +2142,13 @@ Sorry about that.
 That's right.
 
 [02:33:38] Caller 22:  
-There's those electrical wall socket testers, you know, they test the current and whatnot. Yes. I'm wondering if that's a normal thing for it to go on when someone touches it without it being plugged in the wall.
+There's those electrical wall socket testers, you know, they test the current and whatnot.
+
+[02:33:42] Art Bell:  
+Yes.
+
+[02:33:42] Caller 22:  
+And I'm wondering if that's a normal thing for it to go on when someone touches it without it being plugged in the wall.
 
 [02:33:50] Art Bell:  
 Now, you're telling me that you can turn on electric, 110-volt electric wall socket testers?

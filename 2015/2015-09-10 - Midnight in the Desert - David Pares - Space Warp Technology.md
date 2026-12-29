@@ -365,8 +365,20 @@ Well, he's not that kind of guy.
 [00:37:07] Art Bell:  
 I understand. Actually, I don't drink either.
 
+[00:37:09] David Pares:  
+Right.
+
+[00:37:10] Art Bell:  
+Just an expression.
+
 [00:37:10] David Pares:  
-Just right to the pumps. So he typically would use 38 gallons. He has nine gallons of fuel that was never expended. He only put in 29. Usually uses 38. So there's nine gallons of unexplained overage on the fuel that he never used, and so if he would have went the 100 miles, he would have used the nine gallons of fuel.
+Right to the pumps.
+
+[00:37:11] Art Bell:  
+Yeah.
+
+[00:37:12] David Pares:  
+So he typically would use 38 gallons. He has nine gallons of fuel that was never expended. He only put in 29. Usually uses 38. So there's nine gallons of unexplained overage on the fuel that he never used, and so if he would have went the 100 miles, he would have used the nine gallons of fuel.
 
 [00:37:34] Art Bell:  
 So in most every way, except a tragic end, this is like every other Bermuda Triangle aircraft story that we've heard, right?

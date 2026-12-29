@@ -2867,13 +2867,13 @@ They belch out gases. They create a greenhouse effect. Get warm temperatures. Yo
 Yes.
 
 [02:07:50] Richard C. Hoagland:  
-You get a parallel development with similar temperatures and a similar amount of time, and I'm going to argue that you had similar type evolution.
+You get a parallel development with similar temperatures and a similar amount of time, and I'm going to argue that you had similar type evolution on Mars.
 
 [02:07:59] Art Bell:  
 I think a reasonable person would conclude that. Yeah.
 
 [02:08:02] Richard C. Hoagland:  
-Now, last year when we found the water stains and published them, we also found some other things that, frankly, were so unbelievable that I kind of buried them in a in the middle of one of our reports, we found things, Art, that look, for all the world, like huge fossilized life forms. I'm talking huge. I'm talking enormous life forms, life forms, ancient skeletons. And we have them on our website. All right. I don't have the link up there right tonight because we published them a year ago. And I don't, I can't prove it yet because I haven't talked to him, you know. But I'm beginning to suspect because Arthur C. has been following what we're doing at Enterprise.
+Yeah. Now, last year when we found the water stains and published them, we also found some other things that, frankly, were so unbelievable that I kind of buried them in a in the middle of one of our reports, we found things, Art, that look, for all the world, like huge fossilized life forms. I'm talking huge. I'm talking enormous life forms, life forms, ancient skeletons. And we have them on our website. All right. I don't have the link up there right tonight because we published them a year ago. And I don't, I can't prove it yet because I haven't talked to him, you know. But I'm beginning to suspect because Arthur C. has been following what we're doing at Enterprise.
 
 [02:08:44] Art Bell:  
 Apparently.

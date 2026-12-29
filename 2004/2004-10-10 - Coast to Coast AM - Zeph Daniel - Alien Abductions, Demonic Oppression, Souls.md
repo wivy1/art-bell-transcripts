@@ -2128,10 +2128,10 @@ Sounded like you were talking about the same to me, and it was just a matter of 
 I pray, you know, that I have not offended.
 
 [02:40:44] Art Bell:  
-All right, west of the Rockies, your chance to be offended by Zeph Daniel.
+All right, west of the Rockies, your chance to be offended by Zeph Daniel. Hello.
 
 [02:40:50] Caller 16:  
-Hello. Yeah, no. Thanks for the program. What, taking my call? I'm listening in Santa Barbara, California, KTMS 990.
+Yeah, no. Thanks for the program. What, taking my call? I'm listening in Santa Barbara, California, KTMS 990.
 
 [02:40:58] Art Bell:  
 Yes, sir.

@@ -2021,7 +2021,13 @@ Yeah, it's your next step that you're reaching for. It's like an escalator you'r
 Well, I hope you're right, but I fear you're not.
 
 [02:39:05] Caller 12 (Mark):  
-Well, yeah, we're all like I said. The best thing to do is go with the flow, enjoy it, and get to try to get to know them and give them our highest qualities. If we're going to be abducted, yeah.
+Well, yeah, we're all like I said. The best thing to do is go with the flow, enjoy it, and get to try to get to know them and give them our highest qualities. If we're going to be abducted.
+
+[02:39:16] Art Bell:  
+All right.
+
+[02:39:17] Caller 12 (Mark):  
+Yeah.
 
 [02:39:17] Art Bell:  
 All right, I've got it. I appreciate the call. Thank you. Fascinating. West of the Rockies, you're on the air. Hello.

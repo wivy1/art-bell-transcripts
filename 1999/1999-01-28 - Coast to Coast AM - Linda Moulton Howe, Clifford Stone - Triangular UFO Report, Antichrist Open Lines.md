@@ -2299,7 +2299,13 @@ Well, I'm in Eugene, Oregon.
 Okay.
 
 [02:01:00] Caller 18:  
-KPNW. Of course. Anyway, you don't know how many times I've tried to call your show to get on.
+KPNW.
+
+[02:01:00] Art Bell:  
+Of course.
+
+[02:01:01] Caller 18:  
+Anyway, you don't know how many times I've tried to call your show to get on.
 
 [02:01:05] Art Bell:  
 How many times?

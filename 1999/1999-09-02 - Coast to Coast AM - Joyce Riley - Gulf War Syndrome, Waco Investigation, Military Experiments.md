@@ -2049,7 +2049,13 @@ Really?
 Daybreak, yes. And then the next night, I looked for them, and they weren't there. And then I start walking back, and I looked west in your direction, and they were there. And they stayed stationary in the sky, and there seemed to be like four. One the night before, there we had quite a few.
 
 [03:04:25] Art Bell:  
-Yes. Well, let's think about this for a moment. Let's think about this for a moment. For an object, and I'm not a scientist, as you know, but for an object to be seen, from where I am, for example, and as far north as Vancouver, and as far east as the Midwest, to be seen simultaneously from all of those locations would require, you know, you could work that out, but it would require something in space. In other words, we would be looking at something. We would have to be looking at something in space. Anywhere within the atmosphere would be too low, in my opinion, to be seen from that varied kind of geographic location. So whatever it was, it would have had to have been in space, and if that were true, then based on the relative size, as I saw it, whatever it would be would have to be really, really big. Wildcard line, you're on the air.
+Yes.
+
+[03:04:26] Caller 25:  
+As far as I could see.
+
+[03:04:26] Art Bell:  
+Well, let's think about this for a moment. Let's think about this for a moment. For an object, and I'm not a scientist, as you know, but for an object to be seen, from where I am, for example, and as far north as Vancouver, and as far east as the Midwest, to be seen simultaneously from all of those locations would require, you know, you could work that out, but it would require something in space. In other words, we would be looking at something. We would have to be looking at something in space. Anywhere within the atmosphere would be too low, in my opinion, to be seen from that varied kind of geographic location. So whatever it was, it would have had to have been in space, and if that were true, then based on the relative size, as I saw it, whatever it would be would have to be really, really big. Wildcard line, you're on the air.
 
 [03:05:31] Caller 26:  
 Good morning, Art. How are you?
@@ -2248,6 +2254,9 @@ They were using a lot of noise warfare towards these people, and most of the Apa
 
 [03:13:04] Art Bell:  
 Right. That's what I tried to explain to that man.
+
+[03:13:05] Caller 29 (Todd):  
+That's what they're set up to do.
 
 [03:13:07] Caller 29 (Todd):  
 And they would be very easily hidden from all the other stuff going on, especially if they got Hueys flying around down low.

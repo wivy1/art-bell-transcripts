@@ -1044,7 +1044,7 @@ Is that what's going on? In other words, this is- we are experiencing Satan's wo
 He is. He is. It was an entity, and we've talked about this before. I don't honestly know. In the case, again, we work a case-by-case basis. I did not research the horrible event at Columbine, and I don't know what is behind that. But I did institute some- an initiative action program on our part to try to hopefully ameliorate the conditions in that region of Colorado, and we've done that already.
 
 [01:32:21] Art Bell:  
-Well, one of these kids had- now they found some sort of behavioral modification, low level of drug in his system, but otherwise they had no- they weren't druggies. They weren't. They weren't what you would expect. Everybody, when something horrible like this happens, they want to look for and find something they can pin it on. You know, these kids were on drugs. These kids were criminals, or you know, whatever. But-
+Well, one of these kids had- now they found some sort of behavioral modification, low level of drug in his system, but otherwise they had no- they weren't druggies. They weren't. They weren't what you would expect. Everybody, when something horrible like this happens, they want to look for and find something they can pin it on. You know, these kids were on drugs. These kids were criminals, or you know, whatever. But there's nothing.
 
 [01:32:46] Edward A. Dames:  
 I think, Art, that children today are children. They're not even certain that there's such a thing as truth, much less having the ability to discern it. So I think that this idea, this light of truth, is being snuffed out, and the darkness is descending allegorically.

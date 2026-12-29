@@ -3106,7 +3106,7 @@ Oh yeah, yeah. I'm laying on my stomach, and he goes in, and they're all taking 
 Right.
 
 [02:29:53] Caller 32 (Roger):  
-He says, "Okay, time to put them back together." So they come along with this cast, and I can remember right now when he put it on. You know how this material just gets red hot as it's solidifying on your leg, and it was the exact same material that they put on a cameo. I says, "Wait a minute! You told me this was an experimental cast." Says, "Well, that was just to get you over here. We had to double check everything." Oh, and I-I don't know what it was that hit my leg, what it was that kicked me, anything else.
+He says, "Okay, time to put them back together." So they come along with this cast, and I can remember right now when he put it on. You know how this material just gets red hot as it's solidifying on your leg, and it was the exact same material that they put on at Kaneohe. I says, "Wait a minute! You told me this was an experimental cast." Says, "Well, that was just to get you over here. We had to double check everything." Oh, and I-I don't know what it was that hit my leg, what it was that kicked me, anything else.
 
 [02:30:26] Art Bell:  
 Sounded like they wondered what it was.

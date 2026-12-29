@@ -719,7 +719,7 @@ Okay, just one more thing.
 Yes.
 
 [01:18:34] Caller 6 (Steve):  
-Are you still on AOL or you not having?
+Are you still on AOL or are you not having any fun?
 
 [01:18:37] Art Bell:  
 I know I am on AOL and it looks as though we have reached some sort of agreement.
@@ -2191,13 +2191,13 @@ Mm-hmm.
 Are you a witch?
 
 [02:14:10] Caller 20 (Samantha):  
-No.
+No. I was calling-
 
 [02:14:10] Art Bell:  
-With a name like that, you ought to be darned.
+With a name like that, you ought to be, darn it.
 
-[02:14:15] Caller 20 (Samantha):  
-No, I'm calling in because of that chupacabra mentioning over there in Florida.
+[02:14:13] Caller 20 (Samantha):  
+I should be. No, I'm calling in because of that chupacabra mentioning over there in Florida.
 
 [02:14:19] Art Bell:  
 Yes, that sounded actually fairly serious, didn't it?
@@ -2901,7 +2901,7 @@ Is it?
 Yeah, they are.
 
 [02:36:46] Art Bell:  
-You know what I'm thinking. I'm sure glad you reminded me because you know what I want-not just the little piece of Toto that I have, but I want the whole thing. I'm going to start playing the whole thing.
+You know what I'm thinking of doing is, I'm sure glad you reminded me because you know what I want-not just the little piece of Toto that I have, but I want the whole thing. I'm going to start playing the whole thing.
 
 [02:36:59] Caller 23:  
 Oh yeah, that would be nice. I was going to ask you that too if you could play a little bit longer of it.
@@ -3410,7 +3410,13 @@ Well, let me hear. Oh God, I'm on my computer here. Let me shut down for a secon
 Well, why would your computer stop you?
 
 [02:56:14] Caller 29:  
-Well, I can't remember the exact lines here. You wrote it. I know, but I've written so many that it's kind of hard. Okay, let me see how to start. Cattle dead for no reason. Zombies' bed is a freezing. The curses of a make our bells dead. Walking in a paranormal land. Oh my. Then it goes into. In the meadow, there's a chupacabra hanging from an elephant's neck. Came straight up from the depths of hell with the potato in his hand.
+Well, I can't remember the exact lines here.
+
+[02:56:17] Art Bell:  
+You wrote it!
+
+[02:56:18] Caller 29:  
+I know, but I've written so many that it's kind of hard. Okay, let me see. How does it start? Cattle dead for no reason. Zombies' bed is a freezing. The curses of a make our bells dead. Walking in a paranormal land. Oh my. Then it goes into. In the meadow, there's a chupacabra hanging from an elephant's neck. Came straight up from the depths of hell with the potato in his hand.
 
 [02:56:58] Art Bell:  
 Well, you know what you need.

@@ -40,6 +40,9 @@ I do indeed.
 [00:10:09] Kynthia:  
 I'm happy to be here.
 
+[00:10:09] Richard C. Hoagland:  
+Hi, Kynthia.
+
 [00:10:10] Art Bell:  
 Okay, Richard, I'm going to let you lead the parade here. NASA, certainly you had it right when you came on the air the other day and said, "Tomorrow there'll be something from NASA." Well, there certainly was. Big surprise, boom! There was photo. You may want to give a little history on how it happened.
 

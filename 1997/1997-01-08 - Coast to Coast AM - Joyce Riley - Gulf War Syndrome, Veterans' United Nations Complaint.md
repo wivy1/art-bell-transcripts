@@ -1890,7 +1890,13 @@ Net effect? All right, even risky. Terribly risky. George Bush may be a lot of t
 Yep.
 
 [02:22:57] Art Bell:  
-Second term, about to be inaugurated again, right? Uh huh. He's privy to the same kind of secret information that George Bush was, so he would have to be part of the cover-up.
+Second term, about to be inaugurated again, right?
+
+[02:23:00] Caller 27 (David):  
+Mm-hmm.
+
+[02:23:01] Art Bell:  
+He's privy to the same kind of secret information that George Bush was, so he would have to be part of the cover-up.
 
 [02:23:11] Caller 27 (David):  
 I don't believe that he would be privy anywhere to the same degree that Bush's head of the CIA was, and I have to believe that there's a major difference in character, in spite of the flaws.
@@ -2039,7 +2045,13 @@ Well, then I'm afraid your theory is destroyed. Sorry about that. Thank you very
 The quickening is real. The social deterioration, the economic deterioration. Do you know that? Do you know how many people today have no regard for money whatsoever, and they go out and get every credit card they can lay their hands on, run them all up to the limit, and then declare bankruptcy? Do you know how many people are doing that today? Where do you think they learned that kind of behavior? East of the Rockies, you're on the air.
 
 [02:34:04] Caller 30:  
-Hello, let me turn the radio down. Hello, Art. Hi. I got a couple things. You know how you talk about to legalize marijuana?
+Hello, let me turn the radio down. Hello, Art.
+
+[02:34:07] Art Bell:  
+Hi.
+
+[02:34:09] Caller 30:  
+I got a couple things. You know how you talk about to legalize marijuana?
 
 [02:34:15] Art Bell:  
 Decriminalize, yes.

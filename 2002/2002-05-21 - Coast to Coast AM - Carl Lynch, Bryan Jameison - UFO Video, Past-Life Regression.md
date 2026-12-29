@@ -542,7 +542,7 @@ I was a blacksmith in a small town outside of Amsterdam, and the other fellow wa
 Right.
 
 [00:45:14] Bryan Jameison:  
-And that's how he began his as being dropped off as a baby. And both of us, neither one of us were very bright in the particular lives. So it was not the kind of life you're going to sit around fantasizing, you know. And in any case, Anne finished her work, and then I got requests a couple of more times from her, and asked if she'd teach me how to do it, and she did. And then I used her process for about six months, and I'd heard somewhere that anything you do with hypnosis, you can do without it. I don't know if that's true, but that's what I was told.
+And that's how he began his as being dropped off as a baby. And both of us, neither one of us were very bright in the particular lives. So it was not the kind of life you're going to sit around fantasizing, you know. And in any case, Anne finished her work, and then I got regressed a couple of more times from her, and asked if she'd teach me how to do it, and she did. And then I used her process for about six months, and I'd heard somewhere that anything you do with hypnosis, you can do without it. I don't know if that's true, but that's what I was told.
 
 [00:45:47] Art Bell:  
 Well, by now you know if it's true.

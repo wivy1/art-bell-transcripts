@@ -743,10 +743,22 @@ No problem. No problem, man.
 And actually, every one of us goes on that trip. It's called the Big D.
 
 [01:23:05] Art Bell:  
-Have you done any study on in that area near death?
+Have you done any study
+
+[01:23:07] Fred Alan Wolf:  
+On?
+
+[01:23:07] Art Bell:  
+In that, in that area?
+
+[01:23:08] Fred Alan Wolf:  
+On, on death?
+
+[01:23:09] Art Bell:  
+Near death, near death, yeah.
 
 [01:23:10] Fred Alan Wolf:  
-Yeah. Yes yes I have I've looked into it to some extent, yeah.
+Yes yes I have I've looked into it to some extent, yeah.
 
 [01:23:17] Art Bell:  
 Do you think that the near-death experience is the same realm that people who claim to be able to remote view, people who do the kind of dreaming you were talking about earlier, all these are they the same realm, Doctor?
@@ -787,10 +799,22 @@ I can hang for a little while longer.
 [01:25:37] Art Bell:  
 All right, good. Stay right where you are. I interviewed recently somebody who certainly agrees with you. His name is Terence McKenna. Very, very interesting fellow. We talked about the same sorts of things. I'm Art Bell. This is Coast to Coast AM.
 
-To experiment with in your view, which chemicals?
+To experiment with in your view?
+
+[01:26:12] Fred Alan Wolf:  
+Which?
+
+[01:26:14] Art Bell:  
+Chemicals.
 
 [01:26:15] Fred Alan Wolf:  
-Oh. Yes, definitely. I think it's a mistake that we don't experiment with them. For example, I spent time with indigenous peoples in various parts of the world. I wrote a book about it called The Eagle's Quest, where I also did whatever the shamans were doing in order for me to understand what they were doing. And there are medical clinics now being built in the jungle where people are looking at various diseases that human beings are subject to and are working ways out to heal or to bring about radical change in people that would not normally be healed through this through the use of hallucinogenic substances, which are poisonous to the body.
+Oh.
+
+[01:26:16] Art Bell:  
+Oh.
+
+[01:26:17] Fred Alan Wolf:  
+Yes, definitely. I think it's a mistake that we don't experiment with them. For example, I spent time with indigenous peoples in various parts of the world. I wrote a book about it called The Eagle's Quest, where I also did whatever the shamans were doing in order for me to understand what they were doing. And there are medical clinics now being built in the jungle where people are looking at various diseases that human beings are subject to and are working ways out to heal or to bring about radical change in people that would not normally be healed through this through the use of hallucinogenic substances, which are poisonous to the body.
 
 [01:27:10] Art Bell:  
 Is the drug war a fraud?
@@ -1129,10 +1153,10 @@ Go for this. Go for that.
 Yes, sir.
 
 [01:43:26] Art Bell:  
-Go for coffee. Go for whatever. Yes.
+Go for coffee. Go for whatever.
 
-[01:43:28] Kent:  
-Well, I didn't really do the bit. I was basically your usual errand boy. I didn't bring Chinese takeout or anything, and but I was your basic errand boy there. I ran errands for the upper mucky mucks and the big wigs and just basic every everyday stuff.
+[01:43:27] Kent:  
+Yes. Well, I didn't really do the coffee bit. I was basically your usual errand boy. I didn't bring Chinese takeout or anything, and but I was your basic errand boy there. I ran errands for the upper mucky mucks and the big wigs and just basic every everyday stuff.
 
 [01:43:48] Art Bell:  
 All right, you were employed by JPL as of about what date?
@@ -1207,7 +1231,13 @@ These are the photographs that were in your possession to be turning over to Fed
 Yes, and I set them down onto the table so I could hold so I could eat my crackers and hold my book.
 
 [01:47:24] Art Bell:  
-I understand. Yeah. Okay.
+I understand.
+
+[01:47:25] Kent:  
+Yeah.
+
+[01:47:25] Art Bell:  
+Okay.
 
 [01:47:26] Kent:  
 And I set them down right there at the edge of the table. And the gentleman had come sit down there to you know we were talking, and he had sat down, and he's right-handed, and his cup when he sat down it on when he sat down the coffee cup onto the table.

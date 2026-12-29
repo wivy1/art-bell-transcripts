@@ -1427,7 +1427,7 @@ Oh, all right, Oklahoma City.
 Oklahoma City, all right.
 
 [02:38:59] Caller 13:  
-Previous caller was mentioning about the fly into Area 51.
+Yep. Your previous caller was mentioning about the fly into Area 51.
 
 [02:39:05] Art Bell:  
 Yes. You don't have a very good phone, sir. You're kind of hard to hear.

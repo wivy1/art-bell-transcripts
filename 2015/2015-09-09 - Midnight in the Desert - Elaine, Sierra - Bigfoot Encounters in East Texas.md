@@ -2025,10 +2025,10 @@ No, and he won't bother the food. If I put the food out there next to the scat, 
 Have you ever seen him eat in front of you?
 
 [02:19:42] Elaine:  
-No, I just seen him stand up and look at me, and then I seen him across the road, and I saw him and the junior with him in the driveway, and they just stood there real still, looking at me like, "Oh, I'm caught." But it was just. Oh
+No, I just seen him stand up and look at me, and then I seen him across the road, and I saw him and the junior with him in the driveway, and they just stood there real still, looking at me like, "Oh, I'm caught." But it was just -
 
 [02:20:02] Caller 20:  
-Well. Really, I'm very glad you're telling your story, Elaine, because I know it's true. I know it's true. You know, my nephew, like I said, for a long, long time, he kept talking about it, and I had a hard time believing it. I mean, he was my nephew, right? But when I was out there and I experienced the whole thing, there's no denying it. And I'm glad you're telling your story. I really appreciate it.
+Oh, well, really, I'm so glad you're telling your story, Elaine, because I know it's true. I know it's true. You know, my nephew, like I said, for a long, long time, he kept talking about it, and I had a hard time believing it. I mean, he was my nephew, right? But when I was out there and I experienced the whole thing, there's no denying it. And I'm glad you're telling your story. I really appreciate it.
 
 [02:20:25] Art Bell:  
 Thank you so much for the call and take care. Let's go to Skype and Al. Hello, Al.

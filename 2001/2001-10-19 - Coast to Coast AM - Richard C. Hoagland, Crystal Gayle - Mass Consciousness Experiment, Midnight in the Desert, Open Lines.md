@@ -880,7 +880,13 @@ Yeah.
 So you tore him away from a beautiful. And you tell me
 
 [01:19:07] Caller 9:  
-Not at that moment. Let me explain now. I concentrated on two or three nights, and then I thought, eh, this is not working, you know, and I forgot about it. Yeah. And then about a week later, he comes in the club, and he walks over and does it.
+Not at that moment. Let me explain now. I concentrated on two or three nights, and then I thought, eh, this is not working, you know, and I forgot about it.
+
+[01:19:15] Art Bell:  
+Yeah.
+
+[01:19:15] Caller 9:  
+And then about a week later, he comes in the club, and he walks over and does it.
 
 [01:19:21] Art Bell:  
 And all right, I've got it. And you tore him away from a beautiful girl. Now that is power. That's real power. That is power that cannot be toyed with. This is going to give me the heebie-jeebies all weekend long. Now, totally the heebie-jeebies. Too much, really too much. First-time caller line, you're on the air. Hello.

@@ -847,8 +847,8 @@ Mm-hmm.
 [00:46:24] Art Bell:  
 Oh, you were at Amityville.
 
-[00:46:26] Preston Nichols:  
-10 miles west of here.
+[00:46:24] Preston Nichols:  
+Amityville is only about 10 miles west of here.
 
 [00:46:27] Art Bell:  
 What? Very briefly, let's take a sidetrack because that's fascinating. What did you find at Amityville? You know, I've seen the movie. I don't know how much relationship that has to what really happened.

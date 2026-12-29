@@ -314,7 +314,13 @@ Oh, that that aired on Strange Universe. Correct. And I think, again, I'm dubiou
 All right.
 
 [00:22:38] René Barnett:  
-Speaking Speaking of that alien interview, as it's called by Rocket Pictures, who who owns the full 2 minutes and 55 seconds of available footage on that. We're doing a follow up on that next Tuesday on Strange Universe. Oh really? Right, and we're still continuing to continuing our investigation into that and seeking out any evidence that anyone might have to corroborate this or to disprove it. Okay.
+Speaking Speaking of that alien interview, as it's called by Rocket Pictures, who who owns the full 2 minutes and 55 seconds of available footage on that. We're doing a follow up on that next Tuesday on Strange Universe.
+
+[00:22:54] Art Bell:  
+Oh really?
+
+[00:22:55] René Barnett:  
+Right, and we're still continuing to continuing our investigation into that and seeking out any evidence that anyone might have to corroborate this or to disprove it. Okay.
 
 [00:23:09] Art Bell:  
 Another category, then, and this is probably the most important to me of them all, and it is hard physical evidence, evidence that can be examined, analyzed, and all the rest of it. Now, I happen to be in possession of something affectionately called Art's Parts, made up of two shipments. We got one of aluminum pieces, which are extremely pure, but not very interesting beyond the fact of their purity. The second shipment, though, was of material made up of bismuth and magnesium.
@@ -410,7 +416,13 @@ Yeah, it's a lot of time. Absolutely. I wonder if I were to say, well, I'd like 
 You can give it a try.
 
 [00:34:52] Art Bell:  
-I will. All right. I'm willing to do that. I'll give it a try because I know you had many questions. In the meantime, the big one coming up tomorrow night: the top ten. Would you say of contemporary UFO incidents or all time?
+I will. All right. I- I'm willing to do that. I'll give it a try.
+
+[00:34:57] René Barnett:  
+Sure, let me know.
+
+[00:34:57] Art Bell:  
+Because I know you- you had many questions. In the meantime, the big one coming up tomorrow night: the top ten. Would you say of contemporary UFO incidents or all time?
 
 [00:35:13] René Barnett:  
 I would say, well, contemporary UFO incidents, but I guess in some ways that is for all time, because the real evidence and documentation that we have on UFOs has really been only in contemporary times, starting back 50 years ago.
@@ -970,16 +982,22 @@ I have yet to understand why they are so rabid in their debunking and that they'
 I agree. West of the Rockies, you're on the air with Kevin Randle. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Kevin Randle. Kevin, I may be doing something wrong here.
 
 [01:26:05] Kevin Randle:  
-Hold on. I thought maybe everybody got
+Hold on. I thought maybe everybody got mad.
 
 [01:26:06] Art Bell:  
-Mad. No, no, no, no. A wild card line. Let me try this. You're on the air with Kevin Randle. Hello. Hello. Oh, you are there. Good.
+No, no, no, no. A wild card line. Let me try this. You're on the air with Kevin Randle. Hello.
+
+[01:26:11] Caller 4 (George):  
+Hello.
+
+[01:26:12] Art Bell:  
+Oh, you are there. Good.
 
 [01:26:13] Caller 4 (George):  
 My name's George. Calling from L.A.
 
-[01:26:14] Art Bell:  
-L.A. Hi, George.
+[01:26:15] Art Bell:  
+Hi, George.
 
 [01:26:15] Caller 4 (George):  
 Kevin, I wonder, have you ever heard any kind of report, official or otherwise, coming from Palomar concerning possible sightings of any kind of UFOs?

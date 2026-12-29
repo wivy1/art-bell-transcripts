@@ -2129,7 +2129,19 @@ The little green aliens.
 You know about I don't want to be a doctor. You know about the outer space? Gonna lay on the table? Gonna die of fright?
 
 [02:05:31] Art Bell:  
-Oh, I think I know what you're talking about. Well, it's on a CD and it was done especially for me. And I think I know the one that you're talking about. That one. Let me see. Hold on here. Hold on a second. All right. Uh-huh. Okay. Hold on.
+Oh, I think I know what you're talking about. Well, it's on a CD and it was done especially for me. And I think I know the one that you're talking about.
+
+[02:05:42] Caller 21 (Sue):  
+That one.
+
+[02:05:43] Art Bell:  
+Let me see. Hold on here. Hold on a second. All right?
+
+[02:05:46] Caller 21 (Sue):  
+Uh-huh.
+
+[02:05:46] Art Bell:  
+Okay. Hold on.
 
 [02:05:50] Dana Ray Band (recording):  
 Please, Lord, if I'm abducted, don't let it be the Grays. The short little guys with the big black eyes from a galaxy far, away.

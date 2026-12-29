@@ -967,7 +967,7 @@ That's exactly right. So it's a very and so I've been writing a book myself, not
 I remember that.
 
 [01:36:18] Charles Ostman:  
-Okay, so throws the bone up in the air and it's spinning around a little bit, and suddenly it morphs into this spaceship in orbit. We are at that point now. We've just thrown the bone up in the air, and we're about that point where we see the spaceship. I e. That's the level of transition we're about to step through. If we, as a society, as a system, as a species system, can learn to understand these tools and use them in some positive, proactive way, hopefully, we actually can really trans transgress ourselves past the point we are now with all the physical limitations, food, disease, adverse, et etc., and go to a different kind of dimension. However, if we don't, the flip side of that coin could be very dark indeed. And the point, and where I personally have my trepidations, lines. If you had to plot two lines on a graph, it says here's technical prowess, here's technical acceleration, almost as a vertical line. But if you look at what I might call the spiritual health or the cultural health index of the population bases at large, almost a flat line at the bottom. Trying to figure out how to converge those two lines, that is the challenge we're facing. I agree with you, and my biggest concern is not from China or the former Soviet bloc, although that's a scary one. It is what really concerns me is some little tiny, not even a country, not even autonomous nation state, just some bunch of lunatics, with a couple of scientists they can hire from one of these former Soviet labs, and with the right sort of religious focus or whatever drives them to do these things, could with a surprisingly small amount of equipment and material actually create one of these strange anomalous critters that are a mutation of some existing thing. That's what concerns me.
+Okay, so throws the bone up in the air and it's spinning around a little bit, and suddenly it morphs into this spaceship in orbit. We are at that point now. We've just thrown the bone up in the air, and we're about that point where we see the spaceship. I e. That's the level of transition we're about to step through. If we, as a society, as a system, as a species system, can learn to understand these tools and use them in some positive, proactive way, hopefully, we actually can really trans transgress ourselves past the point we are now with all the physical limitations, food, disease, avarice, etc., and go to a different kind of dimension. However, if we don't, the flip side of that coin could be very dark indeed. And the point, and where I personally have my trepidations, lines. If you had to plot two lines on a graph, it says here's technical prowess, here's technical acceleration, almost as a vertical line. But if you look at what I might call the spiritual health or the cultural health index of the population bases at large, almost a flat line at the bottom. Trying to figure out how to converge those two lines, that is the challenge we're facing. I agree with you, and my biggest concern is not from China or the former Soviet bloc, although that's a scary one. It is what really concerns me is some little tiny, not even a country, not even autonomous nation state, just some bunch of lunatics, with a couple of scientists they can hire from one of these former Soviet labs, and with the right sort of religious focus or whatever drives them to do these things, could with a surprisingly small amount of equipment and material actually create one of these strange anomalous critters that are a mutation of some existing thing. That's what concerns me.
 
 [01:38:00] Art Bell:  
 All right, there's the music that says you've got to pause. You know, I'm sorry, but I see the bone in the air. I don't see the pan to the spaceship. What I see is a crushed skull. But that's me. We'll be right back.
@@ -1020,7 +1020,25 @@ I have seen the evidence firsthand, but let me just suggest one other thing. In 
 Yes,
 
 [01:49:56] Charles Ostman:  
-Rockets, satellites, beam weapons, whatever it is. The Soviet approach in general is build big and lots of it. Our approaches tend to be very precise, surgical, you know, highly technology oriented. So in their world, they just produced naturally occurring pathogens, you know, hybridized them so they'd be particularly effective, but then made huge amounts of it. So there, in their particular stations, they had thousands of tons, and I do mean tons of anthrax of all different flavors, smallpox, malarial play, you name it. I mean, they could fetch it up in mass.
+Rockets, satellites, beam weapons, whatever it is. The Soviet approach in general is build big and lots of it. Our approaches tend to be very precise, surgical, you know, highly technology oriented. So in their world, they just produced naturally occurring pathogens, you know, hybridized them so they'd be particularly effective, but then made huge amounts of it. So there, in their particular stations, they had thousands of tons, and I do mean tons of anthrax of all different flavors,
+
+[01:50:28] Art Bell:  
+Right.
+
+[01:50:28] Charles Ostman:  
+Smallpox,
+
+[01:50:29] Art Bell:  
+Right.
+
+[01:50:29] Charles Ostman:  
+Bubonic plague, you name it. I mean,
+
+[01:50:31] Art Bell:  
+I know.
+
+[01:50:31] Charles Ostman:  
+They could fetch it up en masse.
 
 [01:50:31] Art Bell:  
 I know.

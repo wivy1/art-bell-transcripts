@@ -113,7 +113,13 @@ What a thought, eh?
 Yes.
 
 [00:10:10] Caller 2 (Catherine):  
-Imagine diving into something like that. Yeah. Anyway, that's all I wanted to say.
+Imagine diving into something like that.
+
+[00:10:13] Art Bell:  
+Yeah.
+
+[00:10:13] Caller 2 (Catherine):  
+Anyway, that's all I wanted to say.
 
 [00:10:15] Art Bell:  
 All right. Well, thank you very much for saying it. Have a good morning, first-time caller line. You're on the air. Good morning.

@@ -871,10 +871,10 @@ But you're talking about real feral humans, as in, I don't know, let's say someb
 Exactly, exactly. I believe there's been documented cases of it throughout history or recent history, so I'm wondering if this still happens.
 
 [00:56:20] Art Bell:  
-It's a very good question you raise. I don't know. There was a movie. What can you remember the name of that? It was about a feral, a little feral girl, I believe.
+It's a very good question you raise. I don't know. There was a movie. What can you remember the name of that? It was about a feral, a little feral girl, I believe. There was a mov-
 
 [00:56:32] Caller 7 (Andy):  
-There was the only one I can think of is the Jungle Book, that Disney movie.
+The only one I can think of is the Jungle Book, that Disney movie.
 
 [00:56:37] Art Bell:  
 No, no, I don't think so. Somebody will come along and suggest it. There is a movie about a feral girl, and she was something, really something. So, sure, I'd be glad to work on that. Any other thoughts?
@@ -1537,7 +1537,13 @@ I well, it causes me to think when I get into open lines. I want some woman to c
 Yes, and do tell us all about it, and if even possible-I don't know if this would be possible-but even put the black-eyed child on the line.
 
 [01:40:44] Art Bell:  
-Yeah, I don't know about that. Oh. Presumably a black-eyed soulless child probably wouldn't talk to us, or is yet they might.
+Yeah, I don't know about that.
+
+[01:40:46] Heather Wade:  
+Oh.
+
+[01:40:48] Art Bell:  
+Presumably a black-eyed soulless child probably wouldn't talk to us, or worse yet, they might.
 
 [01:40:54] Heather Wade:  
 I'd like to find out.

@@ -2225,7 +2225,25 @@ Yes, I'm calling you from Kansas, and I listen to KSTP.
 Yes, sir.
 
 [02:17:18] Caller 7:  
-And when I looked at that picture, it's like, wow, it just hits you right in the face. I mean, there's no question. It just you just go, damn, that looks real. It just oh, it is real. It has a pedigree. It has. Know where it came from. I mean, when you look at it, I mean, you know, it's just remarkable. It's incredible, and you know, the first thing that hits you in your mind is how long has the government known about this, and it's just like they've been spewing foodness the whole time, just holding everything back until a certain time or something.
+And when I looked at that picture, it's like, wow, it just hits you right in the face. I mean, there's no question. It just- you just go, damn, that looks real. It just-
+
+[02:17:28] Richard C. Hoagland:  
+Oh, it is real.
+
+[02:17:30] Caller 7:  
+It, uh-
+
+[02:17:30] Richard C. Hoagland:  
+It has a pedigree.
+
+[02:17:32] Caller 7:  
+It, uh-
+
+[02:17:32] Richard C. Hoagland:  
+You know where it came from.
+
+[02:17:34] Caller 7:  
+I mean, when you look at it, I mean, you know, it's just remarkable. It's incredible, and you know, the first thing that hits you in your mind is how long has the government known about this, and it's just like they've been spewing foodness the whole time, just holding everything back until a certain time or something.
 
 [02:17:52] Richard C. Hoagland:  
 Sir, this is exactly what I was trying to get across to my dear friend on the other end of this phone line. He asked me earlier in the evening why NASA would do this today, down pedal, basically say nothing and just put out the pictures and the data.

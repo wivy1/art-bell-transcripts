@@ -1256,7 +1256,13 @@ Let me just deepen the mystery a little bit, and here's something fascinating. T
 I take it you heard the program with Graham?
 
 [02:33:39] Whitley Strieber:  
-Yeah, yeah, absolutely. And I know Graham too. Yeah. So, anyway, there's this. There is a huge structure here, a great plan, an enormous mystery, and those of us living in this time, which is obviously an end time of some sort, but like all endings, it's also a beginning.
+Yeah, yeah, absolutely. And I know Graham too.
+
+[02:33:43] Art Bell:  
+Yeah.
+
+[02:33:45] Whitley Strieber:  
+So, anyway, there's this. There is a huge structure here, a great plan, an enormous mystery, and those of us living in this time, which is obviously an end time of some sort, but like all endings, it's also a beginning.
 
 [02:34:04] Art Bell:  
 That's right.

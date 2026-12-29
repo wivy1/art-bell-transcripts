@@ -248,7 +248,13 @@ Mm-hmm. Well, all I can say, Amy, is welcome to the club. There are thousands of
 Not a lot. Not a lot. It was quite an experience.
 
 [00:29:00] Art Bell:  
-All right, Amy, I want to thank you, and I want to thank your mom, and I want you to put your fiance on for us. Okay. By the way, Amy, when are you going to get married? By the night.
+All right, Amy, I want to thank you, and I want to thank your mom, and I want you to put your fiance on for us.
+
+[00:29:06] Amy:  
+Okay.
+
+[00:29:06] Art Bell:  
+By the way, Amy, when are you going to get married? Tie the knot.
 
 [00:29:10] Amy:  
 You know, we're not really for sure yet. Not quite for sure yet. I'll put him on though. Okay.
@@ -338,7 +344,13 @@ Yeah, when it was gone, I remember thinking, "Is this really happening?" I was l
 So you turn to each other and you begin to relate what you saw.
 
 [00:32:31] David Palmer:  
-Well, we was all freaking out. It's like, oh my god! Yes. You know, yeah, we seen it too. I mean, I'm still. I mean, I'm. I've had this tingling feeling ever since it happened. I mean, they don't believe I'm scared, you know, because I'm supposed to be the man. But I mean, it's not a shaking feeling, but it's like a tingling feeling, like some kind of rush.
+Well, we was all freaking out. It's like, oh my god!
+
+[00:32:34] Art Bell:  
+Yes.
+
+[00:32:34] David Palmer:  
+You know, yeah, we seen it too. I mean, I'm still. I mean, I'm. I've had this tingling feeling ever since it happened. I mean, they don't believe I'm scared, you know, because I'm supposed to be the man. But I mean, it's not a shaking feeling, but it's like a tingling feeling, like some kind of rush.
 
 [00:32:52] Art Bell:  
 Could you blink your eyes or move your eyes when you were looking at this, David?
@@ -1630,10 +1642,10 @@ They said, and and their comment was, well, the local authorities are handling i
 It just brings on reminds me of what happened that young girl that was being stalked, and they let the idiot go, and he flashed her and threw acid in her face.
 
 [02:42:51] Art Bell:  
-I know, I know. Listen, I appreciate your call. I that's exactly correct. The laws have got to be changed. They really do, and that's as much of a reason why I brought it up tonight as not. I really would have, under normal circumstances, not told you. But I weighed all of this in my mind. One thing, first, I thought the audience has a right to know what happened. It was an emergency. And then, of course, I've got to weigh the copycat crap that inevitably follows against the value of talking to you about this issue, and I decided that the talking to you about this issue wins. Can you imagine being as helpless as that, to not even be told and know that somebody's on the way to kill you because they're protecting the privacy of the would-be killer? I mean, it's just unbelievable, unbelievable. I can't recall having been so angry in a long time. West of the Rockies, you're on the air.
+I know, I know. Listen, I appreciate your call. I that's exactly correct. The laws have got to be changed. They really do, and that's as much of a reason why I brought it up tonight as not. I really would have, under normal circumstances, not told you. But I weighed all of this in my mind. One thing, first, I thought the audience has a right to know what happened. It was an emergency. And then, of course, I've got to weigh the copycat crap that inevitably follows against the value of talking to you about this issue, and I decided that the talking to you about this issue wins. Can you imagine being as helpless as that, to not even be told and know that somebody's on the way to kill you because they're protecting the privacy of the would-be killer? I mean, it's just unbelievable, unbelievable. I can't recall having been so angry in a long time. West of the Rockies, you're on the air. Hi.
 
-[02:44:07] Caller 12:  
-Hi. Oh, Art, how are you doing?
+[02:44:08] Caller 12:  
+Hello, Art, how are you doing?
 
 [02:44:09] Art Bell:  
 Okay.

@@ -120,7 +120,7 @@ What's that?
 We talk about free energy a lot. Yes.
 
 [00:27:29] Caller 3 (Tom):  
-Yes, I was wondering if you wanted to have a solution to building one.
+Yes, I was wanting to know if you wanted to have a solution to building one.
 
 [00:27:37] Art Bell:  
 I'm listening.

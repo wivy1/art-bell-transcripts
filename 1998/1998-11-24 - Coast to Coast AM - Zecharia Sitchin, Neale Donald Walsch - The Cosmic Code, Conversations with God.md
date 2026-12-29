@@ -1871,7 +1871,13 @@ What about them?
 What do you mean?
 
 [03:08:27] Art Bell:  
-Well, I mean, can there be but one path? I don't think so. I think that those who live a proper life, whether it's guided by Buddhism, Catholicism, Christianity in general, whatever it is, there are many paths. I just have to believe that.
+Well, I mean-
+
+[03:08:28] Caller 19 (Sue):  
+About them?
+
+[03:08:29] Art Bell:  
+Can there be but one path? I don't think so. I think that those who live a proper life, whether it's guided by Buddhism, Catholicism, Christianity in general, whatever it is, there are many paths. I just have to believe that.
 
 [03:08:50] Caller 19 (Sue):  
 Yeah, that's how I was raised, Art. And but you know, Jesus does make these exclusive claims, and he does say he knows that that will be a stumbling block to people because he says he is the way, the truth, the-

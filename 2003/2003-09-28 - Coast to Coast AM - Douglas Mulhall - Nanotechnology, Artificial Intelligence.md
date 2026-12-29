@@ -1487,10 +1487,7 @@ I'm serious. It's well.
 If you want to learn more about it, Wired Magazine in their September 11th edition has a full feature on it, and it's a very good article.
 
 [02:18:36] Art Bell:  
-Incredible. All right, here we do go. West of the Rockies, you're on the air with Douglas Mulhall.
-
-[02:18:43] Art Bell:  
-Hello.
+Incredible. All right, here we do go. West of the Rockies, you're on the air with Douglas Mulhall. Hello.
 
 [02:18:43] Caller 7:  
 Good morning, Art, and Douglas.
@@ -1498,8 +1495,11 @@ Good morning, Art, and Douglas.
 [02:18:45] Art Bell:  
 Hi.
 
-[02:18:45] Caller 7:  
-Hi. I have a question about the diamond technology, also.
+[02:18:46] Douglas Mulhall:  
+Hi.
+
+[02:18:46] Caller 7:  
+I have a question about the diamond technology, also.
 
 [02:18:50] Art Bell:  
 Oh, good.

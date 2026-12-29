@@ -478,7 +478,13 @@ Yes. Turn your radio off, sir.
 Huh?
 
 [00:33:57] Art Bell:  
-Turn your radio. Yes, off. Okay, good.
+Turn your radio off.
+
+[00:33:58] Caller 4 (John):  
+It's off.
+
+[00:33:59] Art Bell:  
+Okay, good.
 
 [00:34:00] Caller 4 (John):  
 Was there anyone that yelled, "There she blows"?
