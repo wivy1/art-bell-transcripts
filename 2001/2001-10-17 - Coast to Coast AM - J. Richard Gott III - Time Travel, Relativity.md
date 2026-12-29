@@ -857,10 +857,16 @@ Yes. Well, I guess I'd err on the side of optimism and say yes at 200,000 years.
 You're not so sure.
 
 [00:57:53] J. Richard Gott III:  
-Then it's less likely that we're around because there's by the Copernican principle, there's a 2.5% chance you're in the first fortieth of human history. Because
+Then it's less likely that we're around because there's by the Copernican principle, there's a 2.5% chance you're in the first fortieth of human history. Because-
 
 [00:58:08] Art Bell:  
-One fortieth, professor, hold it on that note. We're at the bottom bar, and we'll be right back. Stay right there.
+All right, Professor-
+
+[00:58:08] J. Richard Gott III:  
+One fortieth-
+
+[00:58:10] Art Bell:  
+Professor, hold it on that note. We're at the bottom of the hour, and we'll be right back. Stay right there.
 
 [00:58:16] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

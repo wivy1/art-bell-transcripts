@@ -995,10 +995,10 @@ All right, one great road for you to walk down, John. It seems to me would be to
 Well, there's one application I'm thinking about, and it's a very simple process and factory compatible.
 
 [01:18:40] Art Bell:  
-Well, what
+Well, what-
 
 [01:18:41] John Hutchison:  
-Related to the Hutchison effect, but it would allow me to continue on with the experiments. But it's a zero-point energy cell.
+Not related to the Hutchison effect, but it would allow me to continue on with the experiments. But it's a zero-point energy cell.
 
 [01:18:47] Art Bell:  
 That'll work. A zero-point energy cell.
@@ -2893,10 +2893,16 @@ Yeah.
 And so you're just talking about. You're not even going further with a new lab and current experiments and going further.
 
 [02:37:26] John Hutchison:  
-It's more been in the '90s. More of invitations to Japan and other countries to go on lecture tours, and there was a huge, huge in Hiroshima City a huge Tesla lab set up there for me. But it just seemed to be, I call it the Roaring Nineties of doing. The
+It's more been in the '90s. More of invitations to Japan and other countries to go on lecture tours, and there was a huge, huge in Hiroshima City a huge Tesla lab set up there for me.
+
+[02:37:40] Art Bell:  
+Oh.
+
+[02:37:40] John Hutchison:  
+But it just seemed to be, I call it the Roaring Nineties of doing lectures.
 
 [02:37:46] Art Bell:  
-Nineties were roaring for you. You did the work in the '80s. It got noticed and to some degree funded in the '90s. But now, not not so much. Is that true?
+The Nineties were roaring for you. You did the work in the '80s. It got noticed and to some degree funded in the '90s. But now, not not so much. Is that true?
 
 [02:37:57] John Hutchison:  
 Well, it seems to be more media people are coming here, and more people, especially with Nick's book that just was released too. Lockheed Martin has a technology kind of thing. Things are rolling faster. I mean, in regards to interest around the world, I guess it's because it's spread all over the world.

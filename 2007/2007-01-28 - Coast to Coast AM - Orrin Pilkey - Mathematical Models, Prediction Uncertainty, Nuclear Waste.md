@@ -1376,7 +1376,7 @@ To neutralize it.
 Well, Doctor, there are other people who would like to launch it into the sun.
 
 [02:35:14] Orrin Pilkey:  
-Yes, that's true, and there was some talk about burying it in the deep sea in trenches. The problem there being that eventually that would be that the way trenches work, eventually maybe 1,000, 2,000, 10,000 years, it might be coming back as volcanic as volcanoes, and you know, launched into the air. So into the -
+Yes, that's true, and there was some talk about burying it in the deep sea in trenches. The problem there being that eventually that would be that the way trenches work, eventually maybe 1,000, 2,000, 10,000 years, it might be coming back as volcanic as volcanoes, and you know, launched into the air, so into the atmosphere.
 
 [02:35:37] Art Bell:  
 Just what we'd need, just what we'd need. Listen, Dr. Pilkey, it has been a pleasure. I hope your book is not taken and used as inappropriate material to knock a lot of things that are going on down. I hope it's used in the right way.

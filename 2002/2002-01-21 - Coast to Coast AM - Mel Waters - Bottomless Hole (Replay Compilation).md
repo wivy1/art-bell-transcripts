@@ -4380,16 +4380,16 @@ I was without my belt buckle, and that really, you know,
 They took your belt buckle.
 
 [02:46:13] Mel Waters:  
-Yeah, I
+Yeah, I had made a-
 
 [02:46:14] Art Bell:  
-Now that's really
+Now that's really low. I mean-
 
 [02:46:15] Mel Waters:  
-Well. I made
+Well, I had made a-
 
 [02:46:16] Art Bell:  
-Take a prisoner's teeth, but you take their belt buckle.
+Take a prisoner's teeth, but you take their belt buckle, that's-
 
 [02:46:19] Mel Waters:  
 Well, well, it was just you know I had everything else, and I there was another belt buckle on here is dope, but I'd made a belt buckle out of silver fork eating fork.

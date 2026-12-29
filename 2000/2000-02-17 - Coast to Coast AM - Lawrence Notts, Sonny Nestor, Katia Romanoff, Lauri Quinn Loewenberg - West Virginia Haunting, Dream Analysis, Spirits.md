@@ -1616,19 +1616,31 @@ Yes, the answer to that is absolutely yes. In other words, I've dreamt all my 54
 Right?
 
 [01:35:18] Art Bell:  
-And I sit and analyze it. It was kind of interesting, and you know, I mentally remember some of them, even relate some of them to my wife, that kind of thing. When you have an exceptional dream, but always I was very aware this was a dream, and I'm totally aware what I've been having is more than a dream. If that answers your question,
+And I sit and analyze it. It was kind of interesting, and you know, I mentally remember some of them, even relate some of them to my wife, that kind of thing. When you have an exceptional dream, but always I was very aware this was a dream, and I'm totally aware what I've been having is more than a dream. If that answers your question.
 
 [01:35:36] Lauri Quinn Loewenberg:  
-It does. Yeah, I'd say, are you aware while in the dream that this is a past life you are experiencing?
+Okay.
+
+[01:35:37] Katia Romanoff:  
+It does.
+
+[01:35:37] Lauri Quinn Loewenberg:  
+Yeah, I'd say. Are you aware while in the dream that this is a past life you are experiencing?
 
 [01:35:46] Art Bell:  
-No, it's just no. I'm not aware of that. No, not at all. I'm. You're
+No, it's just no. I'm not aware of that. No, not at all. I'm -
 
 [01:35:52] Katia Romanoff:  
 You're really living it.
 
 [01:35:53] Art Bell:  
-I'm living the life. Yeah. I'm. I'm. It's like I'm dropped. It just
+I'm living it, the life.
+
+[01:35:54] Katia Romanoff:  
+Yeah.
+
+[01:35:55] Art Bell:  
+I'm - it's like I'm dropped. It just
 
 [01:35:58] Lauri Quinn Loewenberg:  
 Like you're thrown back into it.
@@ -2906,28 +2918,34 @@ Well, you know, it's really easy to advise somebody to get the heck out, and I u
 Also, with Indians, I mean, think about what they've been through. They've lived there for generations themselves. You know.
 
 [02:54:13] Art Bell:  
-Yeah, you're right. You know, you're right. Maybe
+Yeah, you're right.
+
+[02:54:15] Caller 7:  
+You know, and -
+
+[02:54:16] Art Bell:  
+You're right. Maybe that's -
 
 [02:54:17] Caller 7:  
-That sage might help.
+And I think sage might help.
 
 [02:54:19] Art Bell:  
-Sage advice or sage sage.
+Sage advice or sage sage?
 
 [02:54:21] Caller 7:  
-No sage as far as
+No, sage as far as sage, the plant.
 
 [02:54:24] Art Bell:  
-Sage plant. Sage plant, huh?
+Sage plant, huh?
 
 [02:54:24] Caller 7:  
 Yes.
 
 [02:54:25] Art Bell:  
-All right.
+All right. Well -
 
 [02:54:26] Caller 7:  
-Well, that does help.
+That does help.
 
 [02:54:27] Art Bell:  
 Let's consider that. Pass on then. I think sage wisdom is a good idea too, and the wisdom might be to get the hell out. It is really easy advice to dispense, as you know. We dispassionately, to some degree at least, sit here and we're not in his shoes, in his house, on his land. And so it's easy to say, and for him, understandably, I mean, after all, his mother left, his fiance left, and he's lost a lot of the people, friends that he knew, who will not come round anymore. So I don't know. People make their choices, I guess. You know, wild card line. You're on the air. Hi.

@@ -1232,16 +1232,16 @@ Yes,
 An enormous amount of effort is being spent on how to make buildings and houses much more efficient using materials kind of like this in a way. In other words, if we can, how can I say, is capture both waste heat and waste light,
 
 [01:24:30] Art Bell:  
-Absolutely, and convert
+Absolutely.
 
 [01:24:31] Charles Ostman:  
-It into something useful. That's an enormous breakthrough.
+And convert it into something useful. That's an enormous breakthrough.
 
 [01:24:34] Art Bell:  
-Absolutely, and
+Absolutely.
 
 [01:24:35] Charles Ostman:  
-I would suggest there are dozens of companies now who are pushing at this because they see the dollars waiting for them, so they're going for it.
+And there- I would suggest there are dozens of companies now who are pushing at this because they see the dollars waiting for them, so they're going for it.
 
 [01:24:42] Art Bell:  
 Well, that's it. But the dollars are waiting for them because all of this can be patented, right?

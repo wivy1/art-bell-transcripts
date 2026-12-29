@@ -652,13 +652,25 @@ Hi, Art. I'm calling. You had a caller the other night.
 Oh, you're going to have to get close to the phone and really yell at me, hon. You're not too loud.
 
 [00:53:11] Caller 12:  
-All right. I'm in Las Vegas here. Okay. I'm calling about the bright light that you had a caller from California call in,
+All right. I'm in Las Vegas here.
+
+[00:53:12] Art Bell:  
+Okay.
+
+[00:53:13] Caller 12:  
+I'm calling about the bright light that you had a caller from California call in, Gene?
 
 [00:53:17] Art Bell:  
-Gene. Yes.
+Oh, yes.
 
 [00:53:18] Caller 12:  
-And I've been watching a light every night for several weeks. That's got the bright colors shooting off of it. Like to hear more about that.
+And I've been watching a light every night for several weeks. That's got the bright colors shooting off of it.
+
+[00:53:27] Art Bell:  
+Hmm.
+
+[00:53:28] Caller 12:  
+Like to hear more about that.
 
 [00:53:29] Art Bell:  
 Is it? You're sure you're not seeing a star?

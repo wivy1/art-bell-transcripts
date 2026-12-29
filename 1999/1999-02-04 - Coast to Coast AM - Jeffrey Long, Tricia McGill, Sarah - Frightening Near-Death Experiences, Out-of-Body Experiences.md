@@ -823,13 +823,19 @@ Yes, I was still seeing, and I was still aware, completely aware of myself. Do y
 Yes. I mean. Yes. You said obviously without feet. Now you're not walking. Were you able to intentionally produce motion? Could you move yourself in a direction?
 
 [00:47:53] Sarah:  
-Yes. Well, it happened that at I was as I was gazing in this tunnel, going, "Okay." Now I'm here, and now I'm a blue star. Two little other blue stars appeared on either side of me, and they pushed me into the tunnel. So then I started moving, kind of floating into the tunnel, and that all seemed very normal at the time. I know it sounds fantastic, but
+Yes. Well, it happened that at I was as I was gazing in this tunnel, going, "Okay." Now I'm here, and now I'm a blue star. Two little other blue stars appeared on either side of me, and they pushed me into the tunnel. So then I started moving, kind of floating into the tunnel, and that all seemed very normal at the time. I know it sounds fantastic, but it-
 
 [00:48:23] Art Bell:  
-To say now I know, but to you at that time that it was just what was happening and normal.
+To say now, I know, but to you at that time that-
+
+[00:48:26] Sarah:  
+Yeah.
+
+[00:48:26] Art Bell:  
+It was just what was happening and normal. Yeah.
 
 [00:48:27] Sarah:  
-Yeah, right.
+Right.
 
 [00:48:27] Art Bell:  
 I do understand.

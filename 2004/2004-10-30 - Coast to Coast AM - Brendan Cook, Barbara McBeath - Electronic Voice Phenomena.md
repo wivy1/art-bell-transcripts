@@ -2743,10 +2743,13 @@ No, I mean we didn't have anything malicious happen. I mean it was a fairly good
 Mm-hmm.
 
 [02:43:10] Brendan Cook:  
-I just
+I just-
+
+[02:43:11] Art Bell:  
+I-
 
 [02:43:11] Barbara McBeath:  
-They haven't had anything aggressive or anything happen against them. Just the experiences that are taking place in the home just unrattles them, you know.
+They haven't had anything aggressive or anything happen against them. Just the experiences that are taking place in the home just unravels them, you know.
 
 [02:43:22] Art Bell:  
 It certainly would unravel me. You got this website Ghostpix, g h o s t p I x, dot com, which is probably right now overloaded, and there's more than just audio on there. I'm getting messages from, you know, fast blast messages saying there's some extremely disturbing video up there as well.

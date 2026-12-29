@@ -985,13 +985,19 @@ And if you want to know what a quadrillion is, it's a one followed by fifteen ze
 Oh.
 
 [01:04:22] Harry Braun:  
-So we use 95 of those every year in terms of our oil and coal and nuclear. And we're
+So we use 95 of those every year in terms of our oil and coal and nuclear. And-
 
 [01:04:28] Art Bell:  
-Big consumers with regard to the rest of the world,
+And we're big consumers with regard to the rest of the world now.
 
 [01:04:31] Harry Braun:  
-Big time, big time. Yes, but literally 10 million one-megawatt wind machines could make 95 quads easily. Now, how long does it take to build 10 million wind machines?
+Big time, big time.
+
+[01:04:32] Art Bell:  
+Yes.
+
+[01:04:32] Harry Braun:  
+But literally 10 million one-megawatt wind machines could make 95 quads easily. Now, how long does it take to build 10 million wind machines?
 
 [01:04:43] Art Bell:  
 How long?

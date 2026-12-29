@@ -737,10 +737,10 @@ I contacted our county and state health departments, and they said there were to
 That particular symptom, I'm not familiar with, no.
 
 [01:08:07] Art Bell:  
-All right. Well, anyway, isn't that exactly what they said for years before they discovered the AIDS virus. There are just too many different things. Opportunistic diseases were killing people, and they didn't put it all together until they discovered the AIDS virus. Whether it was in France or here, a lot of controversy about that, I guess France. But until then, they dismissed all of it, didn't they? They
+All right. Well, anyway, isn't that exactly what they said for years before they discovered the AIDS virus. There are just too many different things. Opportunistic diseases were killing people, and they didn't put it all together until they discovered the AIDS virus. Whether it was in France or here, a lot of controversy about that, I guess France. But until then, they dismissed all of it, didn't they?
 
 [01:08:33] Joyce Riley:  
-Certainly did. And the problem with the Gulf War illness is the very same thing. Gee, your complaints are too strange. We can't identify them. That's what I was told, and I would not accept that response. I would not accept that answer. But too many Gulf War veterans did. They believed, well, maybe I am under stress. Maybe my marriage is a problem since I got back from the Gulf War. But now we have the children getting this disease, the very same symptoms the parents have, and we haven't even touched on the incredible deformities that we are seeing in the Gulf War veterans.
+They certainly did. And the problem with the Gulf War illness is the very same thing. Gee, your complaints are too strange. We can't identify them. That's what I was told, and I would not accept that response. I would not accept that answer. But too many Gulf War veterans did. They believed, well, maybe I am under stress. Maybe my marriage is a problem since I got back from the Gulf War. But now we have the children getting this disease, the very same symptoms the parents have, and we haven't even touched on the incredible deformities that we are seeing in the Gulf War veterans.
 
 [01:09:03] Art Bell:  
 Well, I want to talk about that. I definitely want to talk about that. But tell me something: How would a child acquire that disease? You're talking about a child born since the Gulf War, for example.

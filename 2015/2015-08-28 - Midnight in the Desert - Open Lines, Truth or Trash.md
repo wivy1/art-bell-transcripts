@@ -2451,7 +2451,7 @@ No! And then straight after that, two blocks of lights, either way from me, blin
 So you shouted the lights out.
 
 [01:22:46] Caller 4 (Kaal):  
-It was the emotional anger inside me
+It was the emotional anger inside me that somehow triggered-
 
 [01:22:48] Art Bell:  
 That blew out the lights. That's it. Okay, all right, all right. What do you guys think? Truth or trash?

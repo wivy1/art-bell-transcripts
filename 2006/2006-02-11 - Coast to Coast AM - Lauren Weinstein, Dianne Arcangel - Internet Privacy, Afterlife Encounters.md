@@ -2001,13 +2001,13 @@ All right, well, we don't have a lot of time, so you're going to have to lay it 
 Okay, my sister gets visitings from people that die on a regular basis. There is, I mean, absolutely, positively, the truth. And the weird thing is so does my daughter, and my daughter is 30. My sister is 48 or whatever. I mean, I could go into like about a hundred stories.
 
 [02:21:50] Art Bell:  
-No, you -
+No, you couldn't.
 
 [02:21:50] Caller 6:  
-Could, but I mean, I could, but I don't have time. But I mean, I don't know what - I don't know where to begin exactly. And what, you know, if you, you know, ask me questions.
+Um, but I mean, I could, but I don't have time. But I mean, I don't know what - I don't know where to begin exactly. And what, you know, if you, you know, ask me questions.
 
-[02:22:02] Art Bell:  
-I can. No, that's all right. I don't have to. I can clearly hear the intense excitement in your voice. So Dianne, there's somebody who is a true believer and very, very excited. I take it that you probably back away a little bit from that, or have to in what you do.
+[02:22:01] Art Bell:  
+All right, well, I can. No, that's all right. I don't have to. I can clearly hear the intense excitement in your voice. So Dianne, there's somebody who is a true believer and very, very excited. I take it that you probably back away a little bit from that, or have to in what you do.
 
 [02:22:25] Dianne Arcangel:  
 And actually, what I do, Art, is just ask them to contact me through my website. I get a lot of people who email me who have information like this and they don't know what to do with it. They don't know where to take it. They don't know how to help people with it.

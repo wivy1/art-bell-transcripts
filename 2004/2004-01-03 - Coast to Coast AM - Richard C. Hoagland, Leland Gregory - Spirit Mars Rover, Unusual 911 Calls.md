@@ -1652,19 +1652,25 @@ Yeah, and they and I've heard several. They'll start saying, "Well, hey Cheryl, 
 A lot of patience is going to have to go with that job description.
 
 [01:08:01] Leland Gregory:  
-Well, yeah, I mean it's probably you need you know psychological training. You have to have the patience of a saint. I mean, why would you do a job like that if you're a mean person? In
+Well, yeah, I mean it's probably you need you know psychological training. You have to have the patience of a saint. I mean, why would you do a job like that if you're a mean person anyway?
 
 [01:08:13] Art Bell:  
 When you do a job like that, usually you need psychological help.
 
 [01:08:17] Leland Gregory:  
-Okay, I wasn't going to go there, Art, but since you were former nine one one dispatcher, I can do that.
+Help. Okay, I wasn't going to go there, Art.
+
+[01:08:21] Art Bell:  
+Yeah.
+
+[01:08:21] Leland Gregory:  
+But since you were former nine one one dispatcher, I can do that.
 
 [01:08:24] Art Bell:  
-That's right, but
+That's right. Actu-
 
 [01:08:25] Leland Gregory:  
-Really they.
+But really, they-
 
 [01:08:25] Art Bell:  
 Let me tell you the truth about the real kind of serious truth, Leland, about nine one one. I did it for a year, and I left because it was too much, Leland. I'm really serious about that. You know, you're hearing the lighter side of it here tonight, but I can assure you there were lots of life and death situations that did happen, children, that kind of thing, and I'm the kind of person who took that stuff home with me at night. And after a year, I said, you know what? I won't live long if I do this because I can't shake it off. I just can't give it up. A good nine one one operator has to become somewhat immune to the serious side of life.

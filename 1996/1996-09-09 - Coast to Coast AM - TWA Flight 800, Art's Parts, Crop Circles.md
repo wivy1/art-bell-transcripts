@@ -2994,13 +2994,13 @@ You aren't talking about the Democrats. Here's one thing for you. Why don't you 
 So now it's going to turn into a personal attack. I thought we were talking about government. I'm going to tell you what what government will do. You know, one thing. Government stopped the Nazis. It stopped the communists. It.
 
 [02:33:22] Art Bell:  
-Hey, you guys. Hey, you guys.
+Hey, you guys. Hey, you guys. Hey, you guys.
 
-[02:33:23] Caller 32 (Socialist from Kansas City):  
-The military
+[02:33:23] Caller 33 (Ben):  
+The military stopped the communists.
 
 [02:33:24] Art Bell:  
-Stopped the communists. Hey, you guys. Hold on. Just say. Now, now listen to this. Listen to what you said.
+Hey, hey, hey, hey, you guys. Hold on just a second. Now, now listen to this. Listen to what she said.
 
 [02:33:51] Art Bell:  
 Talk about family values. Sheesh.

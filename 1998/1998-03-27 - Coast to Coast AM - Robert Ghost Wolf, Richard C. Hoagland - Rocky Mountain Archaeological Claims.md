@@ -1792,13 +1792,13 @@ I agree. I agree. And I thank you for the call. Do you have any questions you wa
 I have one other thing to throw in because it's just it's kind of strange, but I know it goes along the whole thing. And it's another part of this that that people haven't been talking about much is that giant bird sightings are recently. There was even a program on some cable show about a giant bird sighting, and I saw myself in the middle of the city of Houston with other witnesses, a giant bird about 18 feet tall with about 22-foot wings. And then a couple weeks later, somebody told me about another thing about a giant bird that had actually attacked a dog or something up there in the Colorado somewhere or something. And I wonder if there's any response on that. That I looked all over the internet for different kinds of things. I found a lot of different things about in Missouri a giant bird with people.
 
 [02:36:38] Art Bell:  
-A lot of recent anomalies. Yes, Robert, you alluded to that anyway.
+A lot of recent anomalies. Yes, Robert, you alluded to that anyway, in this area, that there had-
 
-[02:36:42] Robert Ghost Wolf:  
-In this area, the return of the Thunderbirds. This is one of the signs of the seventh thunder,
+[02:36:45] Robert Ghost Wolf:  
+It's the return of the Thunderbirds. This is one of the signs of the seventh thunder.
 
 [02:36:52] Art Bell:  
-The seventh thunder. Oh, we! I really meant to cover these seven thunders tonight, but this information, these photographs, are so astounding that it's hard to get off on anything else. We will, though. Wildcard line, you're on the air with Robert Ghost Wolf. Hello.
+The seventh thunder. Oh, we- I really meant to cover these seven thunders tonight, but this information, these photographs, are so astounding that it's hard to get off on anything else. We will, though. Wildcard line, you're on the air with Robert Ghost Wolf. Hello.
 
 [02:37:05] Caller 16 (Ian):  
 Hi, this is Ian in San Luis Obispo, home of the Chumash Indians.

@@ -1839,10 +1839,10 @@ Okay, no problem. I mean, you got your facts, and I just I say it's way too smal
 Well, the reason it's better, you know, now that we've got online, the reason it's better to go online is especially with rapidly evolving technologies like this.
 
 [02:39:07] Caller 17:  
-Right, they got these submarines in. It says '79 and '80. So, I mean, they got the one you're building. It's come. It hasn't even come out yet. It says 2006. They're building around the
+Right, they got these submarines in. It says '79 and '80. So, I mean, they got the one you're building. It's com- it hasn't even come out yet. It says 2006. They're building that one over in Pak-
 
 [02:39:17] Howard Bloom:  
-90B. The it's constantly being updated.
+The Agosta 90B? It's constantly being updated.
 
 [02:39:21] Art Bell:  
 All right, do as he said. Do as he said, and check the DCN site and see what they say there.

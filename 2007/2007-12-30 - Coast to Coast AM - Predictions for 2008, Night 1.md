@@ -1906,7 +1906,7 @@ Oh, they attacked Syria. Okay. So well, then you're going to bonk it. Hell with 
 Right. Sorry.
 
 [01:44:06] Caller 34 (Don):  
-Okay. My prediction is
+Okay. My prediction is we're going to have a bad-
 
 [01:44:09] Art Bell:  
 Number 30. Number 33. Whatever it is. Go ahead.

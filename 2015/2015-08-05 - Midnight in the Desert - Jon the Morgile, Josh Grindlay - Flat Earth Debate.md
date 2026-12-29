@@ -467,10 +467,10 @@ No, no, nobody's. The astronauts never went to the moon. That was all a film. Th
 Well, Jon, that's really disappointing to hear you say that. I know others have said that, but I'm surprised that a guy of your age, I don't know how old you are, but that you would subscribe to this.
 
 [00:35:01] Art Bell:  
-I am too, doctor. The fact that he
+I am too, doctor. The fact that he-
 
 [00:35:03] Josh Grindlay:  
-Real live hardware, just all an elaborate fake, I guess, huh?
+What about all that real live hardware? Just all an elaborate fake, I guess, huh? And rockets taking off-
 
 [00:35:07] Jon the Morgile:  
 Well, it's not that elaborate.

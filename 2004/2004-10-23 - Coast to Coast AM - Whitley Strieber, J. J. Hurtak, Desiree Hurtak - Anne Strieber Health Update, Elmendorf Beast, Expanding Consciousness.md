@@ -621,19 +621,25 @@ Yes, not only extraterrestrials, but ultra-terrestrials. And my follow-up to you
 All right. We're saying the word extraterrestrials is that perhaps not accurate. I mean, when the audience thinks of ET, they think of from another physical star system somewhere, some other planet, is that necessarily so? Or
 
 [01:10:41] J. J. Hurtak:  
-In conventional terminology, that Allen Hynek and the classical experts, ET would be in some other part of the universe or planetary system apart from our Mother Earth. And the Spielberg film Close Encounters of the Third Kind closes with that amazing scene of trying to send out musical signals or vibrations to make contact with the ET. That's
+In conventional terminology, that Allen Hynek and the classical experts, ET would be in some other part of the universe or planetary system apart from our Mother Earth. And the Spielberg film Close Encounters of the Third Kind closes with that amazing scene of trying to send out musical signals or vibrations to make contact with the ET.
 
 [01:11:09] Art Bell:  
-Right.
+That's right.
 
 [01:11:10] J. J. Hurtak:  
 Who uses a different syntax, namely a language that transcends what we normally use or think of
 
 [01:11:15] Art Bell:  
-Universal, right? Music is math, and that's universal, probably.
+Universal.
+
+[01:11:16] J. J. Hurtak:  
+Right.
+
+[01:11:17] Art Bell:  
+Music is math, and that's universal, probably.
 
 [01:11:21] J. J. Hurtak:  
-Working with the signals of music, not only with land targets throughout the world with use of remote sensing, remote viewing, but also with off-planetary intelligence. And in the process of our work, we've actually been able to map out some of the signal ranges of other life systems, of which we've cataloged more than 57 of these so-called ETs or extraterrestrial civilizations.
+Right. Now I've been working with the signals of music, not only with land targets throughout the world with use of remote sensing, remote viewing, but also with off-planetary intelligence. And in the process of our work, we've actually been able to map out some of the signal ranges of other life systems, of which we've cataloged more than 57 of these so-called ETs or extraterrestrial civilizations.
 
 [01:11:47] Art Bell:  
 All right. Again, my question: Are these beings you believe on other planets, on other in other star systems, or are they with in the same physical plane with us, but another dimension. That's what I'm trying to get clear.

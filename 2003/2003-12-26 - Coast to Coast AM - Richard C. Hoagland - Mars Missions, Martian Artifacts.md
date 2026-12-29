@@ -2954,16 +2954,16 @@ All life in the universe is spirit on Earth.
 Well, what I mean is, okay, we're kind of we're all from all over the universe, but we all live here on Earth
 
 [02:42:25] Richard C. Hoagland:  
-At this moment. You mean?
+At this moment, you mean?
 
 [02:42:28] Caller 6 (Meredith):  
 Yes.
 
 [02:42:29] Art Bell:  
-Okay. Life,
+Okay.
 
 [02:42:30] Caller 6 (Meredith):  
-Life as we know it, anyway.
+Life, life as we know it, anyway.
 
 [02:42:33] Art Bell:  
 All right. It's all Earth centric.

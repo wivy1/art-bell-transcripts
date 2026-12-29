@@ -1058,19 +1058,19 @@ These entities clandestinely operate in men's mind. They seed ideas in very fert
 Father Malachi Martin said something that will always stick with me, like the remark passed on by John Lear. Father Martin said to me, "Art, there are many, many perfectly possessed people in the world. You can walk in the streets of Manhattan. They've made their deal long ago with Satan, and they're quite content in this life with what they are reaping, and the deal they have made. And when you pass them on the street, you can feel a chill." Said Father Martin, 'You know you're passing them.' He called them the perfectly possessed, and he said there are more than you want to believe there are.
 
 [02:01:44] Edward A. Dames:  
-They're Manchurian candidates, and they can enjoy the rest of their life in any way they want to enjoy it, but they're gone forever after that, and that's a heavy price
+They're Manchurian candidates, and they can enjoy the rest of their life in any way they want to enjoy it, but they're gone forever after that, and that's a heavy price to pay.
 
 [02:01:55] Art Bell:  
-To pay. Boy, that's going to be quite a surprise, isn't it?
+Boy, that's going to be quite a surprise, isn't it?
 
 [02:01:58] Edward A. Dames:  
 It won't be a surprise at all.
 
 [02:02:00] Art Bell:  
-For them,
+For them.
 
 [02:02:00] Edward A. Dames:  
-Become as if they never were.
+They'll become as if they never were.
 
 [02:02:03] Art Bell:  
 They'll become as if they never were.
@@ -1136,10 +1136,16 @@ Mm-hmm.
 Yes. So you're saying there is somebody in Iran.
 
 [02:05:28] Edward A. Dames:  
-There at the state level who the devil is manipulating like a puppet, and this person thinks that they have planned this. They're full of hatred. They think that they've planned this, but it is actually the devil's plan. They're sending a three-man assassination team to target a popular Israeli cleric or cabinet official in Israel. So whether or not the Israelis become aware who sponsored this assassination team? I don't know. When did you become
+There at the state level who the devil is manipulating like a puppet, and this person thinks that they have planned this. They're full of hatred. They think that they've planned this, but it is actually the devil's plan. They're sending a three-man assassination team to target a popular Israeli cleric or cabinet official in Israel. So whether or not the Israelis become aware who sponsored this assassination team? I don't know.
+
+[02:05:58] Art Bell:  
+When did you-
+
+[02:05:59] Edward A. Dames:  
+There's going to be a- Yeah.
 
 [02:06:00] Art Bell:  
-Aware of this?
+When did you become aware of this?
 
 [02:06:02] Edward A. Dames:  
 About a week and a half ago. No, two weeks ago. Two weeks ago, I had to work it a number of times to make sure it was correct. So there'll be this would result in a sympathetic detonation, you know, in Indonesia is 90% Muslim, and the point here, and this individual's mind, and he doesn't realize that it's not his idea. Satan wants to promote an unholy war before the holy war against Israel is really carried out, because the Muslim people are not united in their hatred against Israel. Allah did not preach hatred. The Prophet did not preach the kind of the hatred that only the extremists. The extremists have to unite the Muslim people in their hatred. That's why I, and this is my term, by the way, I am saying that the devil is promoting an unholy war first to inflame the situation, so that the Muslim peoples become at least reach a threshold amount of hatred, so that the holy war, the other jihad, can be finally mounted against Israel. Otherwise, it will fail.

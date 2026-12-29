@@ -26,7 +26,7 @@ Yeah, yeah, oh, yeah.
 Actually, Pahrump is a Native American name as well, which means big water. And we hosted you out here, and you were nice enough to name one of your songs, "Pahrump, Big Water"
 
 [00:04:27] Michael Holm:  
-That was a great evening
+That was a great evening together with you.
 
 [00:04:29] Art Bell:  
 On the new CD. I'm so sorry you didn't get to see me this last time. I came down with a terrible cold, which I still have after coming back from Europe. And everybody should know that you just arrived in Europe. Back in Europe, when did you get back there?

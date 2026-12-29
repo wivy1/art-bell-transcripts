@@ -591,10 +591,10 @@ Yeah, all of the above.
 This is where I believe I see the tremendous continuity between what we're living today and what the ancient and the indigenous traditions, the mystical traditions, the mystery schools have prepared certain groups of people for hundreds and thousands of years, and just to kind of flesh that statement out, as we said earlier, almost universally, the traditions, the calendars, the systems of timekeeping, texts, and the oral traditions point to this time in history as being unique. Now, for the first time, I believe that we're measuring, we're digitally measuring at least these two changes. There are many other things happening, certainly, all the outrageous phenomena that are unfolding now.
 
 [00:45:38] Art Bell:  
-Well, I'm sure we'll get to those,
+Well, I'm sure we'll get to those, but I mean, I-
 
 [00:45:39] Gregg Braden:  
-But I mean, we're measuring these
+We're measuring these
 
 [00:45:41] Art Bell:  
 Again. If we if the actual magnetic field disappears.

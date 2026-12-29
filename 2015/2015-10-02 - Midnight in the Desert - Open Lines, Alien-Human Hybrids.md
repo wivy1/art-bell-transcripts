@@ -1653,13 +1653,13 @@ No.
 He was one of your.
 
 [01:19:24] Art Bell:  
-One of my.
+One of my what?
 
 [01:19:25] Caller 20:  
-Started your competition, but not really. He had a television show about.
+Sort of your competition, but not really. He had a television show about-
 
 [01:19:30] Art Bell:  
-I never saw it
+Oh, I never saw it.
 
 [01:19:31] Caller 20:  
 Years ago. You never met the man?

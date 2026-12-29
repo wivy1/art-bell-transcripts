@@ -1751,7 +1751,13 @@ You know, in the end, that's going to happen because in the end, just like the U
 The people -
 
 [02:15:02] Robert Zimmerman:  
-To say that the politics will never be there at all is silly and naive. Human society needs some form of governmental structure to make a civilization function, and it's better to recognize that and be honest and objective about it and thoughtful about it than to just make believe. No, no, no. We can live in a fantasy land, which is what the Soviet Union tried to do, and that sure didn't work.
+To say that the politics will never be there at all is silly and naive.
+
+[02:15:07] Art Bell:  
+Yes.
+
+[02:15:07] Robert Zimmerman:  
+Human society needs some form of governmental structure to make a civilization function, and it's better to recognize that and be honest and objective about it and thoughtful about it than to just make believe. No, no, no. We can live in a fantasy land, which is what the Soviet Union tried to do, and that sure didn't work.
 
 [02:15:25] Art Bell:  
 Well, you just know the Moonites are going to eventually do that. They're going to say those damn Earthlings-they don't know what we need. They don't. They're a far. They're a long ways away. You know. They just. We need to be free, and there's going to be a Moon revolt.

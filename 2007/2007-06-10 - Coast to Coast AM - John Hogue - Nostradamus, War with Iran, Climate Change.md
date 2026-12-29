@@ -830,10 +830,16 @@ Reported here in America. We are in such a censorship situation these days. And 
 Who the hell cares? I'm so sick of that stuff.
 
 [01:50:47] John Hogue:  
-There's 230,000 Turkish soldiers that have been on the border with Kurdistan since May, and right as we speak, they are shelling back and forth on the border, about to go in to fight 4,000 PKK Kurdish rebels, we have a situation there that alone could be the tripwire to a number of things escalating, and it's happening right now. And we're worried about whether Paris Hilton is seeing her shrink in the jail or not. Yeah, something that directly impact the area where all our fossil fuels, the majority of them, come, and affect and impact everybody's life in the world. If this thing should go unravel,
+There's 230,000 Turkish soldiers that have been on the border with Kurdistan since May, and right as we speak, they are shelling back and forth on the border, about to go in to fight 4,000 PKK Kurdish rebels, we have a situation there that alone could be the tripwire to a number of things escalating, and it's happening right now. And we're worried about whether Paris Hilton is seeing her shrink in the jail or not.
+
+[01:51:19] Art Bell:  
+Yeah. Well, I'm not.
+
+[01:51:20] John Hogue:  
+Something that directly impact the area where all our fossil fuels, the majority of them, come, and affect and impact everybody's life in the world. If this thing should go unravel out of control.
 
 [01:51:33] Art Bell:  
-Of course it would. Yeah, of course it would.
+Well, of course it would. Yeah, of course it would.
 
 [01:51:35] John Hogue:  
 Yeah, and the thing is, while before the break, when I'll find that quote, the one thing that a lot of us would probably remember is the 60 Minutes interview that George Bush, our president, gave, where he was asked, "Do you talk to your father, the former president, about things?" And he said, "I talk to a higher father. I get my advice from a higher father." So even in national U.S. TV, the president made it clear that he talks to God and gets messages from God.

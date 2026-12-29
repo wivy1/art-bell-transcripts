@@ -1985,10 +1985,10 @@ Well, you might be surprised, caller, to know that your story is not unusual, an
 Did you send those sounds to me?
 
 [03:15:50] Art Bell:  
-No, I think he sent them to me, Whitley, and I don't recall them. Because
+No, I think he sent them to me, Whitley, and I don't recall them.
 
 [03:15:56] Whitley Strieber:  
-Somebody sent me some absolutely extraordinary sounds, and I have we somehow or another misplaced the tape, and it's something I have regretted losing for about two or three years.
+Because somebody sent me some absolutely extraordinary sounds, and I have we somehow or another misplaced the tape, and it's something I have regretted losing for about two or three years.
 
 [03:16:08] Art Bell:  
 Well, again, I'm going to remind you to stay close to the phone for me, and if that's the case, then give your email address out, and maybe you'll get another copy.

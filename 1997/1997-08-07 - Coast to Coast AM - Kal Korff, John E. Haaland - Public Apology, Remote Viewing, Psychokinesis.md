@@ -116,16 +116,52 @@ Okay. I think he'd be a great guest for your show.
 Refresh my memory on Mr. Collier. Yeah,
 
 [00:19:23] Caller 2 (Dave):  
-He's a guy who claims to be in contact with a race of extraterrestrial humans from Andromeda, and he puts out his information on videotapes and/or audio tapes. And the website that you can find his information on is True Facts, and you can get his stuff through the website, and you can order his videotapes and so forth. And all
+He's a guy who claims to be in contact with a race of extraterrestrial humans from Andromeda, and he puts out his information on videotapes and/or audio tapes. And the website that you can find his information on is True Facts, and you can get his stuff through the website, and you can order his videotapes and so forth. And-
 
 [00:19:54] Art Bell:  
-Right, well, I don't want to turn this into an advertisement for him right now, because he's got something very interesting to talk about. Yeah, it is. You know, I would be interested in pursuing it. So okay, I we'll see. I remember hearing his name in many different places, and I'll check into it for you.
+All right, well, I don't want to turn this into an advertisement for him right now.
+
+[00:19:57] Caller 2 (Dave):  
+Okay.
+
+[00:19:58] Art Bell:  
+If he's got something very interesting to talk about,
+
+[00:20:00] Caller 2 (Dave):  
+Yeah, it is.
+
+[00:20:01] Art Bell:  
+You know, I would be interested in pursuing it. So-
+
+[00:20:04] Caller 2 (Dave):  
+Okay.
+
+[00:20:04] Art Bell:  
+I- we'll see. I remember hearing his name
+
+[00:20:07] Caller 2 (Dave):  
+Mm-hmm.
+
+[00:20:07] Art Bell:  
+In many different places, and I'll check into it for you.
 
 [00:20:09] Caller 2 (Dave):  
 Okay.
 
 [00:20:10] Art Bell:  
-All right. Thank you. All right. Thank you very much. All right. We're going to break here at the bottom of the hour, and again, what's coming ahead at the top of the hour is nothing short of remarkable. You're going to love it, Doctor Haaland from PEAR Inc. We'll be right back.
+All right.
+
+[00:20:10] Caller 2 (Dave):  
+Thank you.
+
+[00:20:11] Art Bell:  
+All right. Thank you very much.
+
+[00:20:11] Caller 2 (Dave):  
+Bye-bye.
+
+[00:20:12] Art Bell:  
+All right. We're going to break here at the bottom of the hour, and again, what's coming ahead at the top of the hour is nothing short of remarkable. You're going to love it, Doctor Haaland from PEAR Inc. We'll be right back.
 
 [00:21:05] Art Bell:  
 Here's the fax that just came in, David. Thank you for the fax. Dear Art, ABC Nightly News in Maryland, eight people hospitalized. People, I said, eight people hospitalized, and up to 10,000 fish found dead today in the mouth of the Chesapeake Bay. And state officials cite Pfiesteria. ABC interviewed North Carolina state official Dr. Stanley Music, state epidemiologist, and I quote: We have seen nothing yet to send up red urgent flags where we have give special warnings. Unquote. However, Maryland state officials are taking it seriously and closed five miles of the river at the mouth of the bay. God, I ask you. I ask you, folks. We have seen nothing yet to send up urgent red flags. Oh, doctor. Let me get this straight. Eight people are hospitalized, and 10,000 fish are found dead in the mouth of the Chesapeake, and he doesn't see red flags. This epidemiologist is color blind. That's what I say. He's color blind. My God, why it's coming! It began in North Carolina in the estuaries, and it spread to the ocean to the salt water, and now it's as far north as Maryland, and they don't see a problem. I worry for us. I really really worry for us. The present shuttle mission, which launched successfully earlier today, has the main mission of trying to decide what is going on with our ozone. Did you know that? Did you know why the shuttle was launched? It has disgorged a German satellite, which will monitor the ozone depletion, and they will try and figure out why it is occurring. And so I guess we could return to the ozone argument, but I don't really think we need to if this country and Germany and others involved in the project think it's sufficiently important to launch the very expensive shuttle with the main mission of looking at the ozone. It does not take, in my opinion, a brain surgeon to come to the conclusion that there may be a very serious problem. What do you guys think? West of the Rockies, you're on the air. Good morning.
@@ -653,16 +689,16 @@ Well, I mean, I call it a revelation because everything- it's like the whole tra
 Well, hit us with it, and let's see if we feel it's a revelation.
 
 [00:39:21] Caller 8 (Rod):  
-Okay. Now, I'm kind of nervous.
+Okay. Now, I'm kind of nervous, so-
 
-[00:39:24] Art Bell:  
-That's cool. Just
+[00:39:25] Art Bell:  
+That's cool.
 
-[00:39:25] Caller 8 (Rod):  
-Relax.
+[00:39:26] Caller 8 (Rod):  
+Okay, um-
 
 [00:39:26] Art Bell:  
-Crop circles are what?
+Just relax. Crop circles are what?
 
 [00:39:28] Caller 8 (Rod):  
 Okay, they are. Somebody called earlier, and you mentioned that you believe their messages.
@@ -2465,10 +2501,10 @@ Starting all over again: 1-888-488-3206.
 That's right.
 
 [03:07:42] Art Bell:  
-Oh, and then
+Oh-
 
 [03:07:42] John E. Haaland:  
-also we have a post office box you can mail us.
+And then also we have a post office box you can mail us.
 
 [03:07:44] Art Bell:  
 All right.

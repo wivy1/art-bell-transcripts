@@ -1205,16 +1205,28 @@ What about the Dow, which is you know hovering around 10,000 again?
 Well, it's that's it's exactly as expected. We just put out an issue. As a matter of fact, everybody that subscribes to the newsletter on this show, or they can subscribe to the website at `delphiassociates.org`, or call our number at 888-452-7999. We just did a money issue of the newsletter called Money Matters, and the headline for it is all about the Benjamins. And I gave you, I sent. I hope Daylani and the gang got you these, but did you get the three charts that I sent you to put up on the website?
 
 [01:42:41] Art Bell:  
+Um, no.
+
+[01:42:42] Sean David Morton:  
 There were three charts on the website.
 
+[01:42:43] Art Bell:  
+I'm just- obviously not.
+
 [01:42:44] Sean David Morton:  
-They should be there because I sent them to Dayloni, and she says that she's
+They should be there because I sent them to Dayloni, and she says that she sent them on to Keith.
 
 [01:42:46] Art Bell:  
-Not one to keep. Okay, well then they're probably. I'll tell you in about one second.
+No. Okay, well then they're pro- I'll tell you in about one second.
 
 [01:42:49] Sean David Morton:  
-Okay, the first chart specifically was cycle 20- was cycle 23. This is the sunspot number prediction in March of 2002. This comes off the NASA website that actually directly shows you the range that they thought cycle 23 would go through, beginning in 1996, peaking in 2000, 2001, and then coming down the other side in approximately 2004.
+Okay.
+
+[01:42:49] Art Bell:  
+Continue.
+
+[01:42:49] Sean David Morton:  
+The first chart specifically was cycle 20- was cycle 23. This is the sunspot number prediction in March of 2002. This comes off the NASA website that actually directly shows you the range that they thought cycle 23 would go through, beginning in 1996, peaking in 2000, 2001, and then coming down the other side in approximately 2004.
 
 [01:43:13] Art Bell:  
 All right, Sean, those are not specifically on the website. What we have is your three books and website. Your website, `delphiassociates.org`. So

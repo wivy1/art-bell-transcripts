@@ -1547,10 +1547,10 @@ There's nothing in anything that I know. Al Baghdadi said. I know you. You will 
 Well, certainly they do have had the attitude that either you convert or you die, right? They've had that attitude,
 
 [02:00:52] Caller 13:  
-And they're done with the converting part because they're also killing Muslims
+And they're done with the converting part because they're also killing Muslims of the Sunni faith.
 
-[02:00:57] Art Bell:  
-Of the Sunni faith. I think, sir, that they have concluded that we're not going to convert, and that leaves us with the die part.
+[02:00:56] Art Bell:  
+I think, sir, that they have concluded that we're not going to convert, and that leaves us with the die part.
 
 [02:01:04] Caller 13:  
 Indeed, and secondly, I wanted to point out that there's definitely going to be no Russia versus the United States or Warsaw Pact versus NATO because Putin, as despotic as he seems and as much of an iron grip as he seems to have on Russia, if you look at his popularity with the Russians, he's constantly polling at 80, 90%.

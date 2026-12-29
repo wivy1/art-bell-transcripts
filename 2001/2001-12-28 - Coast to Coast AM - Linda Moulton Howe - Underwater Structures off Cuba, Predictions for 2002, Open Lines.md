@@ -940,10 +940,16 @@ Beginning April 20th, 300 million dead from a Magog attack.
 April 20th.
 
 [01:17:11] Caller 6:  
-April 20th. Beginning this.
+April 20th.
+
+[01:17:12] Art Bell:  
+April 20th.
+
+[01:17:12] Caller 6:  
+Beginning this.
 
 [01:17:14] Art Bell:  
-Hundred million dead. Was that
+300 million dead, was that?
 
 [01:17:16] Caller 6:  
 300 million dead from a Magog attack.
@@ -2086,19 +2092,19 @@ We'll see.
 Yeah, you said you were afraid. I predict you will not be afraid, and you will do something.
 
 [01:56:36] Art Bell:  
-No, I don't think "afraid" is exactly the right word. I'm mindful. I'm thoughtful, and I understand that we're onto something big. It's just that I don't understand it well enough to tamper around with it. I mean, look what Kathy in Woodbridge did to Buffalo.
+No, I don't think "afraid" is exactly the right word. I'm mindful. I'm thoughtful, and I understand that we're onto something big. It's just that I don't understand it well enough to tamper around with it. I mean, look what Kathy in Woodbridge did to Buffalo. God.
 
-[01:56:53] Caller 20 (Joy):  
-God, I know. Well, I surround Syracuse every day with a triple protection of white light.
-
-[01:56:58] Art Bell:  
-I should think
-
-[01:57:01] Caller 20 (Joy):  
-Other people can think about that.
+[01:56:54] Caller 20 (Joy):  
+I know. Well, I surround Syracuse every day with a triple protection of white light. I should think other people can think about that.
 
 [01:57:03] Art Bell:  
-All right, I appreciate the call. Thank you. Right, that's a big issue with me. I don't know if we'll do more or not. I'm not sure what's right to do, and it's been an amazing odyssey. This whole thing with these experiments-it's been a truly amazing odyssey. It kind of goes along in some ways with the information you know that we're getting from the Lancet and the bit about life after death and all the rest of it. Getting some pretty serious scientific proof in areas where we've never had it before, on a lot of things. West of the Rockies, you're on the air, huh?
+All right, I appreciate the call. Thank you.
+
+[01:57:05] Caller 20 (Joy):  
+Thank you.
+
+[01:57:06] Art Bell:  
+Right, that's a big issue with me. I don't know if we'll do more or not. I'm not sure what's right to do, and it's been an amazing odyssey. This whole thing with these experiments-it's been a truly amazing odyssey. It kind of goes along in some ways with the information you know that we're getting from the Lancet and the bit about life after death and all the rest of it. Getting some pretty serious scientific proof in areas where we've never had it before, on a lot of things. West of the Rockies, you're on the air, huh?
 
 [01:57:48] Caller 21 (Rick):  
 Hi, Art.

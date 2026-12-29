@@ -1873,10 +1873,16 @@ Yes, this is Richard in Azusa.
 Yes, sir.
 
 [02:28:22] Caller 12 (Richard):  
-I had a comment and a question. I am a dog breeder, amateur dog breeder, and I have seen definite differences in intelligence levels in various breeds. And I was wondering if there's been any studies that would actually rank the intelligences of the various breeds.
+I had a comment and a question. I am a dog breeder, amateur dog breeder, and I have seen definite differences in intelligence levels in various breeds. And I was wondering if there's been any studies that would actually rank the-
+
+[02:28:44] Art Bell:  
+Huh.
+
+[02:28:44] Caller 12 (Richard):  
+Intelligences of the various breeds and all-
 
 [02:28:46] Art Bell:  
-All right, that's a very
+All right, that's a very good question.
 
 [02:28:48] Eugene Linden:  
 That's a very good question. And there's, I mean, there's certainly an enormous amount of anecdotal information on it, and I'm not going to say there haven't been studies. I'm just not aware of them. I mean, it's an open question, for instance, in studies about whether dogs are more intelligent than cats or cats are more intelligent than dogs. And if you have debate at that level, it's very hard to have scientific debate within a particular species. There, you know, let's. I'll use an analogy.

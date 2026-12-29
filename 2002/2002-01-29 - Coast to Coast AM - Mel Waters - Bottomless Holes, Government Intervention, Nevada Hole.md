@@ -2729,10 +2729,10 @@ But I want to respect my access, okay?
 What about an experiment, Mel, similar to the one you did in Washington, lowering some sort of line, or better yet, some sort of camera on the end of a line, or-
 
 [02:00:42] Mel Waters:  
-We didn't do that between the Basque and the Native Americans and me. We you know we don't have you know too many nickels to rub together. But I will tell you what we did do. One one of the Basque, kind of a wise acres, he wanted to lower some marijuana into the hole and see if would improve its stability. And so
+We didn't do that between the Basque and the Native Americans and me. We you know we don't have you know too many nickels to rub together. But I will tell you what we did do. One one of the Basque, kind of a wise acres, he wanted to lower some marijuana into the hole and see if would improve its stability. And, you know-
 
 [02:01:15] Art Bell:  
-Then it would be a pothole, right?
+So then it would be a pothole, right?
 
 [02:01:17] Mel Waters:  
 Well, I guess it could be that. That I hadn't thought of it that way, but he wanted to do that, and one guy wanted to be lowered into the hole himself.

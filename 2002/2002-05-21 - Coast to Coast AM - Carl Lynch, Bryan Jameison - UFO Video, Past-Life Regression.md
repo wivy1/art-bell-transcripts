@@ -1664,10 +1664,10 @@ No, quite often they think it's a baloney after they're done with it.
 Oh, really?
 
 [01:43:36] Bryan Jameison:  
-Oh, sure. I mean, during the process, somebody will be regressed into some past life, and they'll say, you know, I've got to be making this all up. And I say, well, what are you doing? Well, I'm eating gruel. Well, how does your gruel taste? You know, and it tastes horrible. So, you know, it's just not the kind of experiences that people would choose to fantasize. And at least half of the people that I regress the first 10 years in doing this didn't believe in reincarnation and didn't believe in past lives and didn't believe that
+Oh, sure. I mean, during the process, somebody will be regressed into some past life, and they'll say, you know, I've got to be making this all up. And I say, well, what are you doing? Well, I'm eating gruel. Well, how does your gruel taste? You know, and it tastes horrible. So, you know, it's just not the kind of experiences that people would choose to fantasize. And at least half of the people that I regress the first 10 years in doing this didn't believe in reincarnation and didn't believe in past lives and didn't believe they could be regressed.
 
 [01:44:03] Art Bell:  
-Some of the trouble with all this is that people have guilt about things they've done in this life, and so when they turn to fantasy, they in effect are punishing themselves. Now, that could be true, couldn't it?
+But some of the trouble with all this is that people have guilt about things they've done in this life, and so when they turn to fantasy, they in effect are punishing themselves. Now, that could be true, couldn't it?
 
 [01:44:18] Bryan Jameison:  
 Sure, it could be. Anything could be true. I mean, I'm not going to, you know, stand on a stack of Bibles and say, no, I know that all these past lives that people have come up with are absolutely true. I would not say that because there's no way of proving it.

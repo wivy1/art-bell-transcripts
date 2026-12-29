@@ -1079,10 +1079,10 @@ He tore their bodies apart with his teeth.
 Oh my God!
 
 [01:34:21] Brendan Cook:  
-So anyway, and he also had the fastest execution. He went straight in, and within I think it was two months they had executed him. But they did gas him. He lasted longer in the gas chamber than anyone in that prison. He lasted five minutes. It took him five minutes to die. And he, the guards were afraid of him. They in his cell, they would claim that there was this horrible stench that would come out of the cell. They would claim that they would hear children's voices coming out of the cell. When obviously there was
+So anyway, and he also had the fastest execution. He went straight in, and within I think it was two months they had executed him. But they did gas him. He lasted longer in the gas chamber than anyone in that prison. He lasted five minutes. It took him five minutes to die. And he, the guards were afraid of him. They in his cell, they would claim that there was this horrible stench that would come out of the cell. They would claim that they would hear children's voices coming out of the cell. When obviously-
 
 [01:34:53] Barbara McBeath:  
-Other voices also coming out of his cell that were not his voice.
+There was other voices also coming out of his cell that were not his voice.
 
 [01:34:57] Brendan Cook:  
 Exactly, and this is

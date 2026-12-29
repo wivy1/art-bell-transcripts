@@ -640,7 +640,7 @@ Yes, I take his point. I guess my counterpoint is the airplanes are fueled. The 
 That's true, but
 
 [01:15:07] William Thomas:  
-A major project. Aluminum oxide, I'm told by scientists, is about as common and ubiquitous as sand. It's a pretty easy material to come by.
+It's a major project. Aluminum oxide, I'm told by scientists, is about as common and ubiquitous as sand. It's a pretty easy material to come by.
 
 [01:15:15] Art Bell:  
 Well, okay, that's true, but there would be a point, a place at which, at some factory where they would have to introduce this safely to the fuel, right?

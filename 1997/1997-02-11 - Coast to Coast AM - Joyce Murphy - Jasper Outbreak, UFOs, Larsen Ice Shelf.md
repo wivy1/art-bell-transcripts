@@ -3392,7 +3392,7 @@ Well, like I say, it's too much to go into detail right now in the air. And
 Try me, sir.
 
 [02:42:18] Caller 37:  
-Well, how much longer are you going to be on?
+Oh, well, how much longer are you going to be on?
 
 [02:42:21] Art Bell:  
 Well, look, quit asking me how much longer we're going to be on. Just start talking.

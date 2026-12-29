@@ -1684,10 +1684,10 @@ Mesa. Oh, Mesa, Arizona.
 Okay,
 
 [01:13:29] Caller 15 (Mel):  
-Mesa,
+Mesa, Arizona, yeah.
 
-[01:13:29] Art Bell:  
-Arizona. Yeah. Yeah,
+[01:13:30] Art Bell:  
+Right.
 
 [01:13:31] Caller 15 (Mel):  
 Are we still on? I can talk about any subject.

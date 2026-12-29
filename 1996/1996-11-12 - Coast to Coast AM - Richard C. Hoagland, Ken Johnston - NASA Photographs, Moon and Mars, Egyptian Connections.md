@@ -776,10 +776,10 @@ All right.
 You can't do it without me.
 
 [01:14:47] Art Bell:  
-You see, I do. Apparently, we agree somewhat, Richard, Ken, and I do. That I'm telling you right now, Richard, just take this as a working hypothesis. If something came down and some little guys walked out, there would be enough people who would regard these little guys, wherever they were from, as devils, as agents from the devil, whatever, and they would take their shotguns down and fill them so full of lead before any sign, any of you
+You see, I do. Apparently, we agree somewhat, Richard, Ken, and I do. That I'm telling you right now, Richard, just take this as a working hypothesis. If something came down and some little guys walked out, there would be enough people who would regard these little guys, wherever they were from, as devils, as agents from the devil, whatever, and they would take their shotguns down and fill them so full of lead before any scien-, any of you scientists-
 
 [01:15:18] Richard C. Hoagland:  
-Signed. Wait, wait, wait, wait! It's a far cry from little guys coming down to looking at ruins on a set of official pictures taken on another planet, millions of miles away from your backyard.
+Oh, wait, wait, wait, wait, wait! It's a far cry from little guys coming down to looking at ruins on a set of official pictures taken on another planet, millions of miles away from your backyard.
 
 [01:15:30] Art Bell:  
 True, but

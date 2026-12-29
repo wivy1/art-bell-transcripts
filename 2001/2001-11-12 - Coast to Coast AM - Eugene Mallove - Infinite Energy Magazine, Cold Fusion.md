@@ -2096,13 +2096,19 @@ Another venture failed. Huh.
 No, no, it was completely based on a fiction, namely that Dennis Lee and his group actually have the wherewithal to make anything like that, they don't apparently, and he certainly doesn't have one. If he had one, he should show a report, a technical report. He doesn't have to sell them yet. I'm not objecting on that basis, but if he has a device that he claims is going to generate free energy, and it is possible to do this, I know because I've seen it in real devices that I've personally tested. Okay, but if he has one, at least he should report some kind of numbers from it, or have someone report numbers from it, and then and that's it.
 
 [03:08:13] George Noory:  
-Is this going to be? But is this going to be one of those things, Gene, where people will just pop out of nowhere and say, "We've got this now. We've been waiting on it, and now we're ready to go."
+Is this going to be? But is this going to be one of those things, Gene, where people will just pop out of nowhere and say, "We've got this now. We've been waiting on it."
+
+[03:08:22] Eugene Mallove:  
+Yeah.
+
+[03:08:22] George Noory:  
+"And now we're ready to go."
 
 [03:08:23] Eugene Mallove:  
-Yeah. Well, that's
+Yeah. Well, that's what-
 
-[03:08:23] George Noory:  
-What is it going to come out that way?
+[03:08:24] George Noory:  
+Is it going to come out that way?
 
 [03:08:26] Eugene Mallove:  
 Well, there is going to be a time I predict where a shock like that is going to happen. A real company is going to come out with a new energy. We call them new energy devices. Devices that rely on a source of energy that heretofore physicists did not agree existed. The physicists do not agree that cold fusion exists. They do not agree that ether energy exists.
@@ -2862,13 +2868,13 @@ The search for Free Energy: The Race to Zero Point.
 Yes,
 
 [03:53:44] Eugene Mallove:  
-Right. It's not a bad video. It describes a lot of different inventors, some of them who really do have something, and some who don't have something probably. And it's kind of a it's a nice video to kind of give you a variety of understanding of some of these things, we happen to sell that video too, by the way. But yeah, you know, Tesla was far ahead of his time, as time will show. Future will show. He was not given the credit that he should have been given. Many people fall into that category. Unfortunately, they brilliant inventors ahead of their time, abused by various
+Right. It's not a bad video. It describes a lot of different inventors, some of them who really do have something, and some who don't have something probably. And it's kind of a it's a nice video to kind of give you a variety of understanding of some of these things, we happen to sell that video too, by the way. But yeah, you know, Tesla was far ahead of his time, as time will show. Future will show. He was not given the credit that he should have been given. Many people fall into that category. Unfortunately, they brilliant inventors ahead of their time, abused by various-
 
-[03:54:30] George Noory:  
-Ideas stolen.
+[03:54:31] George Noory:  
+Ideas stolen sometimes?
 
-[03:54:31] Eugene Mallove:  
-Sometimes stolen. Yes, Marconi was not the inventor of radio. He was. The Supreme Court eventually adjudicated that. But you know, to this day, kids in school are not taught that Tesla invented the radio. So basically, you know, they still say Marconi did.
+[03:54:32] Eugene Mallove:  
+Stolen, yes. Marconi was not the inventor of radio. He was. The Supreme Court eventually adjudicated that. But you know, to this day, kids in school are not taught that Tesla invented the radio. So basically, you know, they still say Marconi did.
 
 [03:54:51] George Noory:  
 What this exercise today has shown me, though, that there are a lot of people out there that are very interested.

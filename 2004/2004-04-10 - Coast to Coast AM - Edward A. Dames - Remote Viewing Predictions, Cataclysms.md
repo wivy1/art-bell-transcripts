@@ -50,13 +50,13 @@ Yes, Harry of course is a Libertarian candidate. Was a Libertarian candidate for
 Okay. Yes, I'm well aware of that. What my question is, I mean, are there? Can you mention, or can Harry Browne, or can anybody, come up with a culture, or a nation, state, or anything, any group of people that has not been a warlike people?
 
 [00:25:57] Art Bell:  
-Probably not.
+Probably not. And -
 
 [00:25:58] Caller 1:  
-Other than possibly the. When I
+Other than possibly the -
 
-[00:26:00] Art Bell:  
-Hold it, sir. When I say we're a warlike people, I'm not. That's not necessarily any knock on us at all. It's just what we are, and the world is a warlike place.
+[00:25:58] Art Bell:  
+And, you know, when I - hold it, sir. When I say we're a warlike people, I'm not. That's not necessarily any knock on us at all. It's just what we are, and the world is a warlike place.
 
 [00:26:09] Caller 1:  
 Yes. So, and I would agree with that. And that being the case, I mean, especially with the, you know, in the case of, you mentioned Harry.

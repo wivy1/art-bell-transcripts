@@ -278,10 +278,16 @@ Maybe I would say about 30, yeah, and they control most of what's heard in the A
 I often wonder, Sean, how I'm able to do what I do. I'm owned by one of the largest broadcasting corporations in the world.
 
 [00:19:51] Sean David Morton:  
-You know, it has a lot to do with you know these guys are they know what the people want, and I think that they you've been very, very successful doing what you do, and you know I'm surprised they haven't put more restraints on what it is you're doing. But me too. You've been
+You know, it has a lot to do with you know these guys are they know what the people want, and I think that they you've been very, very successful doing what you do, and you know I'm surprised they haven't put more restraints on what it is you're doing. But-
+
+[00:20:05] Art Bell:  
+Me too.
+
+[00:20:06] Sean David Morton:  
+You've been-
 
 [00:20:07] Art Bell:  
-They can't.
+But they can't.
 
 [00:20:08] Sean David Morton:  
 Certainly nothing's changed about your show that I've seen over you know since I've been coming on the show.

@@ -648,10 +648,16 @@ It's reached the point by looking at certain nooks and crannies spiritually with
 Yes.
 
 [00:45:21] Edward A. Dames:  
-Then there are no dark areas. The darkest areas are within our own. Therefore, there's
+Then there are no dark areas.
+
+[00:45:24] Malachi Martin:  
+Yes.
+
+[00:45:24] Edward A. Dames:  
+The darkest areas are within our own minds.
 
 [00:45:27] Malachi Martin:  
-No need of faith. You conclude.
+Therefore, there's no need of faith, you conclude.
 
 [00:45:29] Edward A. Dames:  
 I'm sorry.
@@ -1158,7 +1164,13 @@ There, there, there, there may well be, and I think we should talk about that be
 Okay.
 
 [01:19:11] Malachi Martin:  
-public radio. But the- an answer to Art Bell's question: No, I have no. I'm not. I'm not even chary about entrusting myself to the methods and the technology used because it seems to me, Major Ed, and I'm speaking as a priest here, and as an exorcist, it seems to me that you are overshadowed by a godliness which I can only ascribe to my Savior. Now I'm using my Christian language, and you'll forgive that. But it's-
+Public radio.
+
+[01:19:11] Art Bell:  
+Wow.
+
+[01:19:12] Malachi Martin:  
+But the- an answer to Art Bell's question: No, I have no. I'm not. I'm not even chary about entrusting myself to the methods and the technology used because it seems to me, Major Ed, and I'm speaking as a priest here, and as an exorcist, it seems to me that you are overshadowed by a godliness which I can only ascribe to my Savior. Now I'm using my Christian language, and you'll forgive that. But it's-
 
 [01:19:42] Edward A. Dames:  
 No need to forgive that.
@@ -2524,19 +2536,37 @@ Do you? Okay, it's very interesting book, man. It brought a lot of questions upo
 I'm sure it did, but he has views of his own, and it's beautifully done.
 
 [02:26:49] Caller 6:  
-Yeah. Where
+Yeah.
 
 [02:26:50] Art Bell:  
 Where are you calling?
 
 [02:26:51] Caller 6:  
-I'm calling from Memphis, Tennessee. Memphis, all right.
+I'm calling from Memphis, Tennessee.
 
-[02:26:52] Malachi Martin:  
-Memphis,
+[02:26:52] Art Bell:  
+Memphis, all right.
+
+[02:26:53] Malachi Martin:  
+Memphis, Tennessee.
 
 [02:26:53] Caller 6:  
-Tennessee. Yes. Yes. By the way, I wanted to mention Art Bell. You've got a great show going on, man. I just recently started listening to it. It's the best show on the face of this earth. It's pretty good.
+Yes. Yes. By the way, I wanted to mention Art Bell. You've got a great show going on, man. I just recently started listening to it.
+
+[02:26:59] Malachi Martin:  
+It's the best show on the face of this earth.
+
+[02:26:59] Art Bell:  
+Thank you.
+
+[02:27:01] Caller 6:  
+Yeah, it's pretty g-
+
+[02:27:02] Art Bell:  
+Thank-
+
+[02:27:03] Caller 6:  
+It's pretty good.
 
 [02:27:03] Malachi Martin:  
 It really is. Nobody has done this thing. Only Art Bell.

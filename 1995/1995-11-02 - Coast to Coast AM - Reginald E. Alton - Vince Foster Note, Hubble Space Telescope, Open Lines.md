@@ -2170,9 +2170,15 @@ And I was listening. I just last couple months. I'm a wild mushroom picker, harv
 You know that's a very dangerous profession up in Oregon.
 
 [02:02:39] Caller 23:  
-That's exactly where I've been doing this, my wife and I, for the last 6 years since '89. However, is it the
+That's exactly where I've been doing this, my wife and I, for the last 6 years since '89. However-
 
 [02:02:46] Art Bell:  
+Is it-
+
+[02:02:46] Caller 23:  
+To the-
+
+[02:02:47] Art Bell:  
 Is it dangerous there?
 
 [02:02:49] Caller 23:  

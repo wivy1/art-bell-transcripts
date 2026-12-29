@@ -1724,7 +1724,13 @@ Okay. Not all of it. Any particular elevation that's more attractive to you than
 Well, I would say you know 900 feet or higher, but like I said, stay away from the mountains. Why do you think the mountains are there? I mean, during past passages, the you know tectonic plates hit each other and quick
 
 [01:48:54] Art Bell:  
-Mountains got made. Yes, pardon me. Big, big mountains got made.
+Mountains got made. Yes.
+
+[01:48:56] Mark Hazlewood:  
+Pardon me?
+
+[01:48:56] Art Bell:  
+Big, big mountains got made.
 
 [01:48:58] Mark Hazlewood:  
 Right, exactly. And if you're there, you'll be part of that making again, and you'll meet your maker.

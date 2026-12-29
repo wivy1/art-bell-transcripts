@@ -95,10 +95,10 @@ Well, yes and no. They people have spontaneous ADCs which occur during sleep, an
 That's what the eye fluttering when you're sleeping.
 
 [00:14:30] Allan Botkin:  
-Well, okay, now you're kind of getting into it. Because
+Well, okay, now you're kind of getting into it.
 
 [00:14:33] George Noory:  
-I've heard of the eye flutter, which is a little bit of what you're doing, right?
+'Cause I've heard of the eye flutter, which is a little bit of what you're doing, right?
 
 [00:14:37] Allan Botkin:  
 Well, the reason, like I said before, EMDR seems to work is it greatly accelerates the brain's ability to process information. It just makes things move much, much quicker,

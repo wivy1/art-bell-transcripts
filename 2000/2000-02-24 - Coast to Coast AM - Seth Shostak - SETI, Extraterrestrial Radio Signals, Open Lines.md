@@ -2263,10 +2263,10 @@ But really, really though, some scientists are in the exact same position with r
 Well, in principle, there's nothing wrong with that. Actually, I mean, it would be you know pretty pigheaded to say you know let's let's just ignore it all. That's not the way science works either.
 
 [02:29:08] Art Bell:  
-Well, it shouldn't be, but that's the argument people are always using against what you do. Shouldn't be doing it at all. What
+Well, it shouldn't be, but that's the argument people are always using against what you do. Shouldn't be doing it at all. What a waste of time. Money.
 
 [02:29:13] Seth Shostak:  
-A waste of time. I might get that.
+You know, I might get that, yes.
 
 [02:29:15] Art Bell:  
 You get that occasionally, right?

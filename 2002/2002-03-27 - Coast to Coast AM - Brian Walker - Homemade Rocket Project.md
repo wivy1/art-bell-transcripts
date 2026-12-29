@@ -1649,7 +1649,7 @@ Yes, it's about time.
 What about at 30 miles now? If you take a like you know a 757 or 747 a trip to Europe, you get up pretty high and you know like I'm trying to remember now, but about 38,000, 39,000 feet, they display the temperature for you and it goes down to like. Oh, I've seen it at 60 below zero.
 
 [01:53:59] Brian Walker:  
-Oh yeah, it gets you know, and whenever I was up in the MiG, for instance, it was you know it was probably 100 degrees.
+Oh yeah, it gets you know, and whenever I was up in the MiG, for instance, it was you know it was probably 100 degrees below-
 
 [01:54:04] Art Bell:  
 100 below zero. Okay, well, but up at 30 miles, what's the temperature liable to be?

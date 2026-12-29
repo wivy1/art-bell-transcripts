@@ -743,7 +743,13 @@ Yes, that is that contamination has been ongoing since March of 2011, and it has
 Cesium-137 has a half-life of
 
 [01:33:23] Paul Gunter:  
-30 years, and you expect a biological hazard anywhere from 10 to 20 half-lives. So this accident has introduced a biocide you know into the environment that has an effect that represents an effective hazard for 300 to 600 years,
+30 years.
+
+[01:33:24] Art Bell:  
+30 years.
+
+[01:33:24] Paul Gunter:  
+And you expect a biological hazard anywhere from 10 to 20 half-lives. So this accident has introduced a biocide you know into the environment that has an effect that represents an effective hazard for 300 to 600 years,
 
 [01:33:50] Art Bell:  
 And we're adding to it every day, right?

@@ -1708,13 +1708,13 @@ And very well done videotape. It was just released in January this year, and tho
 Okay. You ready for a question?
 
 [02:00:14] Gregg Braden:  
-I am ready for a question. Actually, you asked me a question before the top of the hour, and I'd like to have completion on these.
+I am ready for a qu- Actually, you asked me a question before the top of the hour, and I'd like to have completion on these.
 
 [02:00:19] Art Bell:  
-I'm always doing that
+I'm always doing that.
 
 [02:00:20] Gregg Braden:  
-As we go on. You asked me if I believe science would be the ones to save us, and what I have to say is I believe we're birthing a new science right now. Our present science is incomplete.
+As we go on. You asked me if I believe science would be the ones to save us, and Art, what I have to say is I believe we're birthing a new science right now. Our present science is incomplete.
 
 [02:00:32] Art Bell:  
 Okay, but my question was the spirit of my question was we are now mapping the human genome.

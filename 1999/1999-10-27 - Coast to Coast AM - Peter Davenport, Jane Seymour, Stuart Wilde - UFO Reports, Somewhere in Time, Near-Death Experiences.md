@@ -2219,10 +2219,16 @@ And I've never been able to find anybody who could explain what was happening.
 Was the noise like a crack? Like
 
 [02:52:48] Caller 10:  
-Ah, more of a crescendo, like
+Ah, more of a crescendo, like -
 
 [02:52:51] Stuart Wilde:  
-Crescendo. Okay, so again, it's something touching you ethereally. Like I've been in trance states where I've seen an animal, like a dog, like a German Shepherd, that came over and touched me on the knee. You know, something somewhere is like whacking you on the head, saying, "Wake up, bro! Wake up to yourself. You're a transdimensional angelic being. Go discover it."
+Crescendo.
+
+[02:52:53] Caller 10:  
+Yeah.
+
+[02:52:53] Stuart Wilde:  
+Okay, so again, it's something touching you ethereally. Like I've been in trance states where I've seen an animal, like a dog, like a German Shepherd, that came over and touched me on the knee. You know, something somewhere is like whacking you on the head, saying, "Wake up, bro! Wake up to yourself. You're a transdimensional angelic being. Go discover it."
 
 [02:53:13] Caller 10:  
 So it was a wake-up call.

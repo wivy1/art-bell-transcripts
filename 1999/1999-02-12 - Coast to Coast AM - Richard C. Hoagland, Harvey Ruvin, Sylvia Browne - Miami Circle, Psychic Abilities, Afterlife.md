@@ -466,10 +466,10 @@ Well, that'd be easy to check, but I didn't hear any
 Yeah.
 
 [00:47:16] Caller 4 (Greg):  
-Little cough there at all, and that was otherwise. They sounded like
+Little cough there at all, and that was- otherwise they sounded like identical.
 
 [00:47:20] Art Bell:  
-Identical. I agree with you, sir. Thank you. Thank you very much. That's worth observing. East of the Rockies, you're on the air. Hello.
+Like- I agree with you, sir. Thank you. Thank you very much. That's worth observing. East of the Rockies, you're on the air. Hello.
 
 [00:47:27] Caller 5 (Don):  
 Yeah, is this the Millennium Master?

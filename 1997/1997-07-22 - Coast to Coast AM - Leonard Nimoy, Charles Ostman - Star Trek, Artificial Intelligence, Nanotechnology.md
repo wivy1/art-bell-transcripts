@@ -797,10 +797,10 @@ In about two weeks, WLS begins Dreamland.
 Oh, excellent. I've been getting that out of Cleveland 1100.
 
 [00:58:08] Art Bell:  
-Well, it's coming to Chicago. What's happening is the surveys are coming out, and here we are again, number one in Los Angeles. Here we are, 25-54, way out, number one in San Francisco. Your Chicago numbers came in, and I believe. Pull the
+Well, it's coming to Chicago. What's happening is the surveys are coming out, and here we are again, number one in Los Angeles. Here we are, 25-54, way out, number one in San Francisco. Your Chicago numbers came in, and I believe-
 
 [00:58:30] Caller 7 (Gary):  
-Stack off, huh?
+Blowing the stack off, huh?
 
 [00:58:30] Art Bell:  
 Give you a little idea. Yeah, blowing the stack off is right. Each survey that we've had now, a couple in Chicago, we have doubled the numbers each time.

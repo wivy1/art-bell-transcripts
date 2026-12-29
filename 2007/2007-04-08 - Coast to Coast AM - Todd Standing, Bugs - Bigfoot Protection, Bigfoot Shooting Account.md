@@ -1487,13 +1487,13 @@ That's correct. I talked to attorney. My wife didn't want me doing it because sh
 Todd, how would you advise him? Now you've heard the story. If you have any questions, feel free to ask them or advise him. You see the problem he's got.
 
 [02:05:29] Todd Standing:  
-Yeah, well, the story really just scares me entirely because you shot at something in the field that was crouched down. I mean, it really could have been a man at that. You know, like there's
+Yeah, well, the story really just scares me entirely because you shot at something in the field that was crouched down. I mean, it really could have been a man at that. You know, like there's a point where-
 
 [02:05:38] Bugs:  
 No, no, no, no. It was. We knew it was not a man.
 
 [02:05:42] Todd Standing:  
-But when it was crouched down,
+But when it was crouched down, I mean-
 
 [02:05:43] Bugs:  
 When it was crouched down, it looked like a bear. We and you got to understand another thing: where we were hunting, there wasn't a human being living within 20 miles of that place. We, I mean, we knew the area. We knew this was not a man.

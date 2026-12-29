@@ -35,10 +35,10 @@ It is assisted, Richard, by a very, very lazy American press. In other words, th
 Well, I think you could say that that was the case up until maybe two or three years ago, and now because of the internet, because of the very interesting competition between the so-called mainstream media and the so-called tabloid press, and how many times have we seen the New York Times laud the National Enquirer for being first on a decent story? I mean, I remember when I was at CBS, we used the National Enquirer to wipe our shoes. It was kind of lying there as waste paper every morning. Things are changing in media land, and I really can see the day when far-out ideas are treated as they should be, which is unproven but not kooky just because they're far out. Who was it who used to say that truth is stranger than fiction? If anyone had told me tonight that we would be conducting this show, where we're apparently at DEFCON four at Cheyenne Mountain, yeah, a $9 million ground attack aircraft has somehow disappeared for twelve plus days in Colorado. Ah, you know, government officials are nervously looking over their shoulders as we approach the anniversary of Oklahoma City and of Waco, and there are strange things appearing on our satellites in the stratosphere. If anybody had told me, you know, even two years ago that we'd be sitting on the radio discussing, you know, the validation by NASA of my theory of alien life twenty some years ago, almost twenty years ago, on the radio in front of 15 million people. I would have said that that was kind of far out, but that's the lay of the landscape as you and I are having this conversation with America tonight.
 
 [00:07:47] Art Bell:  
-Well, you're right about the internet. It has certainly, you know, it helps and it hurts. It's a two-edged sword, but it is at least another conduit, one that we did not have before. So it does help, I think,
+Well, you're right about the internet. It has certainly, you know, it helps and it hurts. It's a two-edged sword, but it is at least another conduit, one that we did not have before. So it does help, I think, on balance.
 
 [00:07:59] Richard C. Hoagland:  
-On balance. Well, I'm hoping it's going to help because I've spent a lot of time and effort getting some stuff over to Keith Rowland, our able web webmaster.
+Well, I'm hoping it's going to help because I've spent a lot of time and effort getting some stuff over to Keith Rowland, our able web webmaster.
 
 [00:08:08] Art Bell:  
 Well, let us begin there, so that everybody has an opportunity to begin heading in that direction, what do you have up on the web tonight?
@@ -1982,10 +1982,10 @@ When something happens in mathematics, it's called a singularity. When all the n
 Well, it sounds like you're talking. You're beginning to mix physics with metaphysics.
 
 [02:30:36] Richard C. Hoagland:  
-Oh my gosh!
+Oh my gosh! Horrors.
 
 [02:30:37] Art Bell:  
-Horrors. Are you? Are you not?
+Are you? Are you not?
 
 [02:30:38] Richard C. Hoagland:  
 Yes, of course.
@@ -1997,7 +1997,7 @@ Uh huh. That's
 When I say the background to reality. What do you think I'm talking about?
 
 [02:30:43] Art Bell:  
-That is no small step for Richard.
+That is no small step for Richard Hoagland.
 
 [02:30:46] Richard C. Hoagland:  
 It is no small physics, of course. Why do you think it's so important that we reconnect with what Maxwell and those folks 100 years ago were trying to do? They were trying to invent this physics, reinvent it, rediscover it. And if something hadn't happened, which I'm beginning to strongly suspect was political, which was a deterrence to keep us from looking in all aspects of this set of possibilities, then we would be 100 years further down the road to gaining an upper hand in how to use this, how to create appropriate technologies that would utilize it, how to basically understand the changes that are occurring and view them in a different perspective psychologically than fearing change, you know. This is why I don't totally agree with your saying that everything is going to hell in a handbasket. I see an awful lot of very positive things that are breaking out. For one thing, I keep getting faxes from lots of people asking questions who never ask questions before.

@@ -59,7 +59,7 @@ So before I go into a brief excerpt from an interview with the Kansas farmer abo
 It's a gutsy thing to do, Linda. Go ahead.
 
 [00:06:50] Linda Moulton Howe:  
-Yeah, I know. Well, if this is the only way I know to make this contact in terms of reports,
+Yeah, I know. Well, it - this is the only way I know to make this contact in terms of reports,
 
 [00:06:58] Art Bell:  
 Fast, yes.

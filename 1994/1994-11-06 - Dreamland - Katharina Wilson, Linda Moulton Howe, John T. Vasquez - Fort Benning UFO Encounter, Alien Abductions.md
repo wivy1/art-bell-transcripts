@@ -431,10 +431,10 @@ Well, that particular experience. The only part about that one- and that one is 
 
 But I, you know, can go back and there is a hybrid being that I call the Doctor that I have a picture of in the book that I've seen several times. He told me he had been visiting me since I- since 1965, which was when I was about five or six years old. I was born in 1960.
 
-And the crafts, you know, the ones that I see him in are usually very, very large. You know, some people will call these motherships. I refer to them in the book sometimes as three-story malls, which is probably why I hate going to the mall and- but they're, they're- again, this particular craft is large. There's usually a hospital or clinic-type part- portion to the craft. Very wide hallways, curved walls. Sometimes there's slopes, sloping walkways within the craft. And in the hospital-like areas, there are clinical hospital rooms. They're usually fairly bare. There's a maybe a bed or a glass box. Very-
+And the crafts, you know, the ones that I see him in are usually very, very large. You know, some people will call these motherships. I refer to them in the book sometimes as three-story malls, which is probably why I hate going to the mall and- but they're, they're- again, this particular craft is large. There's usually a hospital or clinic-type part- portion to the craft. Very wide hallways, curved walls. Sometimes there's slopes, sloping walkways within the craft. And in the hospital-like areas, there are clinical hospital rooms. They're usually fairly bare. There's a maybe a bed or a glass box.
 
 [00:38:50] Art Bell:  
-Similar to the descriptions given by other abductees.
+Very similar to the descriptions given by other abductees.
 
 [00:38:53] Katharina Wilson:  
 Yeah, yeah, and like the glass box situations are usually during the presentation of infants and children. They present- present a lot of these babies and infants in glass boxes, and that was a very vivid experience with the doctor. He was presenting me this black infant in a glass box and told me that this was my baby. And-

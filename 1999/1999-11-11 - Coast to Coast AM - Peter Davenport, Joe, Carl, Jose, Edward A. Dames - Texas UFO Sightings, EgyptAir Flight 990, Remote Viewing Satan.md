@@ -2059,10 +2059,10 @@ Because you must be one of them. Well, I was one of them, and I did come forward
 Is there ever really a clean separation? Or once you've done high-level intelligence work, to some degree, are you not always bound not only by what you knew, but ongoing contacts you might have?
 
 [02:31:17] Edward A. Dames:  
-There are no ongoing contacts except with regard to generally CIA. CIA likes to keep strings. Well, that's
+There are no ongoing contacts except with regard to generally CIA. CIA likes to keep- string people along.
 
 [02:31:24] Art Bell:  
-Non-trivial. CIA is non-trivial.
+Well, that's non-trivial. CIA is non-trivial.
 
 [02:31:26] Edward A. Dames:  
 Yes, but what's with army and navy and Air Force intelligence officers, the break is clean. You just, I mean, you're not free to discuss operational intelligence. Of course, highly classified things, our nation's systems, and the higher the clearance that you have, the more serious it becomes if you do breach

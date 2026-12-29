@@ -1004,13 +1004,19 @@ Okay, so this was at the same Boston funeral home. It was that same night, but i
 I do.
 
 [01:14:41] Brendan Cook:  
-Okay, here's the thing that scares me, and this is where Jimmy and I, I think we talked about this quite a bit, on: Are these actually kids, or are they demons, or are they trying to pretend they're kids? Because you're going to hear me ask, can you describe what it's like where you're at, which is a common question that I ask because that's why we're doing this. I mean,
+Okay, here's the thing that scares me, and this is where Jimmy and I, I think we talked about this quite a bit, on: Are these actually kids, or are they demons, or are they trying to pretend they're kids? Because you're going to hear me ask, can you describe what it's like where you're at, which is a common question that I ask because -
 
-[01:15:06] Jimmy Chunga:  
-Right?
+[01:15:04] Art Bell:  
+Right.
 
-[01:15:06] Brendan Cook:  
-We're trying to find out what's there, nature of the other side,
+[01:15:05] Brendan Cook:  
+That's why we're doing this. I mean, you know -
+
+[01:15:06] Art Bell:  
+Right. We're trying to find out what's there.
+
+[01:15:07] Brendan Cook:  
+Yeah, we're - nature of the other side.
 
 [01:15:10] Art Bell:  
 Of course.

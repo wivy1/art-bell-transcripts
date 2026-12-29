@@ -497,13 +497,19 @@ Based on their charter, and the welfare and the information that this brings to 
 Why not just another FOIA request indicating nose, lips, ears, eyes.
 
 [00:33:04] Peter Gersten:  
-That's right.
+That's right. You're in a rare mood tonight, Arthur.
 
-[00:33:08] Art Bell:  
-You're in a rare mood tonight, officer. A comma Mars. A
+[00:33:10] Art Bell:  
+A comma, Mars.
 
-[00:33:13] Peter Gersten:  
-Comma right. Department on the face of Mars.
+[00:33:12] Peter Gersten:  
+A comma, right.
+
+[00:33:15] Art Bell:  
+Oh, God.
+
+[00:33:15] Peter Gersten:  
+Department on the face of Mars.
 
 [00:33:18] Art Bell:  
 Yeah. D-O-M, Department of Mars. Listen. All right. So, really, you do need the support. I always want to get a plug in for you. You have a free email. I don't know newsletter or teaser or daily information bulletin that you send out to anybody who wants it is free of charge. All you have to do is go over to Peter's website and ask for it. It will appear then in your email box every day, right, Peter?
@@ -1628,9 +1634,9 @@ Well, how do we delineate though between the attraction caused by armpits and th
 I don't know. I mean, I don't know everything, but the fact is that the nose does more than smell smells. It smells emotions, and
 
 [01:56:03] Art Bell:  
-Fear,
+And fear.
 
-[01:56:03] Ingo Swann:  
+[01:56:04] Ingo Swann:  
 And fear. Yeah, you know, and these were all called forms of ESP before, but in fact, there are physical receptors in the nose that do this. So you have to depart from what was thought in the past and find out what's being discovered in the now.
 
 [01:56:20] Art Bell:  

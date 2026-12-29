@@ -1405,7 +1405,7 @@ To me, it seemed like, oh yeah. And the thing is, is that there's buildings and 
 Wow. All right. Way short on time, but let's jump to first-time caller line in Las Vegas, Nevada, over the hill. Hi.
 
 [02:04:46] Caller 8 (Mike):  
-Hi, Art. This is Mike. I hate to bring this up, but you talk about the violence. I'm familiar with the act, and that's why I picked up the projection. But I've
+Hi, Art. This is Mike. I hate to bring this up, but you talk about the violence. I'm familiar with the act, and that's why I picked up the projection. But I've found-
 
 [02:05:02] Art Bell:  
 You've got some noise going on there in the background.

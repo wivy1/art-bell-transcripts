@@ -973,13 +973,13 @@ And I tried to get from C-SPAN. You know, C-SPAN is becoming my pain in the, you
 Indeed. Well, I think NASA feels a pain, or not NASA, but C-SPAN feels a pain in about the same location with your name on it.
 
 [01:17:26] Richard C. Hoagland:  
-Anyway, so taking a cue from Alan Keyes, I realized that what the Star Trek community had done many years ago, when they overrode NASA's insistence on calling the first space shuttle Constitution, And wrote 400,000 letters, which I must admit I was, you know, responsible for engineering, to the White House to President Ford at that time, to get him to override Jim Fletcher at NASA and to call it Enterprise. Succeeded. The democratic aspect of grassroots America, real citizens voting with their, you know, feet for a space program that was worthy of the name demanded of the White House and got from a President of the United States the first space shuttle of the fleet named
+Anyway, so taking a cue from Alan Keyes, I realized that what the Star Trek community had done many years ago, when they overrode NASA's insistence on calling the first space shuttle Constitution, And wrote 400,000 letters, which I must admit I was, you know, responsible for engineering, to the White House to President Ford at that time, to get him to override Jim Fletcher at NASA and to call it Enterprise. Succeeded. The democratic aspect of grassroots America, real citizens voting with their, you know, feet for a space program that was worthy of the name demanded of the White House and got from a President of the United States the first space shuttle of the fleet named Enterprise.
 
 [01:18:12] Art Bell:  
-Enterprise. And so appropriate it is that you changed the name.
+Enterprise. And so appropriate it is that you changed the name to that.
 
 [01:18:15] Richard C. Hoagland:  
-So we decided this morning we're going to call this institution we're framing around a real space program to boldly go where someone apparently has gone before.
+So we decided this morning we're going to call this institution we're framing around a real space program to boldly go where someone apparently has gone before. The Enterprise Mission.
 
 [01:18:26] Art Bell:  
 That's great. All right, the Enterprise Mission. On behalf of Ken, Richard, if somebody else out there with artifacts and more than memories stored away wants and photographs and photographs, whatever wants to get hold of you and is willing to come forward, how do they do it?

@@ -1153,10 +1153,16 @@ Didn't it occur? Well, I guess it's better to be thrown up against a board than 
 Yeah, they were actually kind of ashamed. I think because we didn't know what was going on. They've taken me to dream psychologists and
 
 [01:06:01] Art Bell:  
-Dream psychologists. Hey, listen, getting tossed through the window-that's a pretty loose.
+Dream psychologists. Hey, listen, getting tossed through the window-that's a pretty lucid-
 
 [01:06:04] Caller 11:  
-Well, they thought that I was doing it for attention. They thought because I was afraid of the dark. Because from two to seven, they were not violent. They would come in my room and play with me.
+Well, they thought that I was doing it for attention.
+
+[01:06:08] Art Bell:  
+Oh.
+
+[01:06:08] Caller 11:  
+They thought because I was afraid of the dark. Because from two to seven, they were not violent. They would come in my room and play with me.
 
 [01:06:14] Art Bell:  
 So they were. Your parents were perhaps embarrassed at their daughter sailing out the window every now and then.
@@ -2515,7 +2521,7 @@ You're not alone. I mean,
 Maybe a guardian angel trying to show me something that's there.
 
 [02:00:51] Art Bell:  
-Maybe, but I can tell you there are many, many people who experience what you experience, so you're not alone.
+Maybe. Maybe, but I can tell you there are many, many people who experience what you experience, so you're not alone.
 
 [02:00:58] Caller 22:  
 Yeah, so I mean, I've never heard anybody ever talk about this, and I've never talked about it to anybody. Trust me, until I heard it on your show about two weeks ago. Like, oh my god!

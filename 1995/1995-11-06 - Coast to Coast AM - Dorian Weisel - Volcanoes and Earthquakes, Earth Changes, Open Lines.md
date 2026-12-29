@@ -1037,7 +1037,7 @@ Right.
 And thus we bind and gag all of all officials in all capacities, public and private, in our society via our court structure, our laws. And these people have to behave in accordance with that. They're all employed by somebody,
 
 [01:12:15] Art Bell:  
-Of course. So you are uniquely qualified to be able to say what you're saying without necessarily giving names and that kind of thing. But really, that happened. In other words, you went to the Moscalleans.
+Of course. So you are uniquely qualified to be able to say what you're saying without necessarily giving names and that kind of thing. But really, that happened. In other words, you went to them with Scallion's stuff.
 
 [01:12:26] Dorian Weisel:  
 I did not go to the government officially. I went to individuals that were.
@@ -1885,16 +1885,16 @@ Well, what happened was in 1983, Kilauea began to erupt, and that eruption has c
 Okay, but then did you get involved with tectonic?
 
 [02:14:11] Dorian Weisel:  
-I what what I have done is I began by volunteering for the U.S. Geological Survey and offering my time, and worked two days a week for a number of years in their offices and in the field, and gained a considerable education by endlessly bugging them. Why? And I would recommend anyone who wants to educate themselves to go volunteer for the active participation, and you know, in what really
+I what what I have done is I began by volunteering for the U.S. Geological Survey and offering my time, and worked two days a week for a number of years in their offices and in the field, and gained a considerable education by endlessly bugging them. Why? And I would recommend anyone who wants to educate themselves to go volunteer for the active participation, and you know, in what's really happening.
 
-[02:14:38] Caller 16:  
-Now what what background do you really have in tectonic?
+[02:14:37] Caller 16:  
+Okay, but now what background do you really have in tectonic?
 
 [02:14:41] Dorian Weisel:  
-I have no background. I have see
+I have no background. I have no educa-
 
 [02:14:43] Caller 16:  
-This Scallion. I've never heard this Scallion because I'm in St. Louis, and somehow I've never heard any of these interviews with this Scallion. He sounds like a modern day Nostradamus.
+See, this Scallion- I've never heard this Scallion because I'm in St. Louis, and somehow I've never heard any of these interviews with this Scallion. He sounds like a modern day Nostradamus.
 
 [02:14:54] Art Bell:  
 Well, he is. All right, sir. Thank you very much for the call. Yeah, that's what I would actually. The modern day Edgar Cayce would be a little closer to it, for my taste. But yeah, all right. First-time caller line, you're on the air with Dorian Weisel. Hi.

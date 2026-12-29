@@ -1951,7 +1951,7 @@ They were obviously working on something at Giza. I mean, you can right. Archaeo
 Well, it's strong evidence they were building something, but we don't know what. Now they may have been building the Chephren Pyramid and or the Mycerinus Pyramid, which are the two pyramids flanking the Great Pyramid.
 
 [01:44:42] Art Bell:  
-Well, as I suggested, perhaps they were essentially Tom Sawyered by those who immigrated from Mars.
+Well, as I suggested, perhaps they were essentially Tom Sawyered by the Mar- by those who immigrated from Mars.
 
 [01:44:50] Richard C. Hoagland:  
 You almost said the M word,
