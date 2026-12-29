@@ -2113,7 +2113,13 @@ Mr. Bell, Mr. Roberts, San Joaquin Valley, California.
 Yes, sir.
 
 [02:40:46] Caller 16 (Mr. Roberts):  
-Always a pleasure to talk to you, sir. Pleasure to talk to you, Mr. Ed Dames.
+Always a pleasure to talk to you, sir.
+
+[02:40:48] Art Bell:  
+Thank-
+
+[02:40:48] Caller 16 (Mr. Roberts):  
+Pleasure to talk to you, Mr. Ed Dames.
 
 [02:40:50] Ed Dames:  
 That's my pleasure.
@@ -2287,10 +2293,10 @@ Well, I've had you on the show. I don't know four, five, six times, whatever it 
 And we have two future modules in development, and those will be advanced skills and professional scientific technical series for geologists and archaeologists and things like that. But I don't know if we're going to have time to finish all of those. The rate things are going, we're quickly being overcome by events. I need to mention my new website one more time. We have graduates, including a brain surgeon and Joni Dourif, our vice president, in the chat rooms on that website, and that's `www.trv-psitech.com`, and Psi Tech is spelled P-S-I, T-E-C-H.
 
 [02:48:54] Art Bell:  
-Okay, very good. East of the Rockies, you're on the air with Major Ed Dames.
+Okay, very good. East of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:48:58] Caller 19 (Jolene):  
-Hi. Hi. This is Jolene from Waterloo, Nebraska.
+Hi. This is Jolene from Waterloo, Nebraska.
 
 [02:49:02] Art Bell:  
 All right.

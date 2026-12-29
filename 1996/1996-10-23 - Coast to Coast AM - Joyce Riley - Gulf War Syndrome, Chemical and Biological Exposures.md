@@ -1241,10 +1241,7 @@ Just for information.
 This is the CBC Radio Network.
 
 [01:39:54] Art Bell:  
-Wildcard line, you're on the air with Joyce Riley in Houston.
-
-[01:39:58] Art Bell:  
-Hello,
+Wildcard line, you're on the air with Joyce Riley in Houston. Hello.
 
 [01:39:58] Caller 9:  
 Hello, Joyce.

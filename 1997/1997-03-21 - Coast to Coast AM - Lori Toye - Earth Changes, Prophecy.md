@@ -2167,19 +2167,19 @@ And the third idea is, and this is really where the preparation idea starts to c
 [02:26:32] Art Bell:  
 All right, east of the Rockies, you're on the air with Lori Toye. Good morning.
 
-[02:26:37] Caller 19:  
+[02:26:37] Caller 19 (Lon):  
 Yes, Lon Falkingham in Hanover, Ontario.
 
 [02:26:39] Art Bell:  
 Yes, sir.
 
-[02:26:40] Caller 19:  
+[02:26:40] Caller 19 (Lon):  
 And I wanted to find out what was going to go on with Lori's idea. And I had Scallion's map here a little while ago, and it shows the Great Lakes being practically disappearing. And I live about 2.5 hours north of Toronto and 30 kilometers, 30 miles from Lake Huron, and I just wondered what kind of conditions are going to be in our area.
 
 [02:27:07] Lori Toye:  
 Well, again, those Great Lakes, they do flood. I would assume that that's from the overall global warming that is prophesied to happen during the times of changes. In fact, I think we're seeing some of that now with the flooding of the Mississippi and the Missouri rivers. But a lot of that area is going to be swampland, and then of course, then with the breaking of Lower Lake Michigan, that that opens up the whole Mississippi area to a huge bay. Now the same thing happens with the St. Lawrence River; it gets very huge and then it sort of erodes and breaks away and almost forms almost a bay-like area in there, in that area. I know that Montreal and Quebec, that Quebec is flooded over during the times of changes and so is Montreal, and I can't remember for certain, but I think Montreal is the one city that is flooded over and then rehabilitated after the times of changes.
 
-[02:28:08] Caller 19:  
+[02:28:08] Caller 19 (Lon):  
 Yeah, I realize that the climactic change and everything else, but I'm sitting here at 263 feet above Lake Huron and I can't seem to imagine that coming up that high is just incredible.
 
 [02:28:20] Lori Toye:  
@@ -2188,13 +2188,13 @@ I know they are pretty incredible changes to understand, but if these things did
 [02:28:29] Art Bell:  
 It is not only close to feasible, but sir, even if you consult the mainstream scientists and you ask them what would occur to ocean and water levels, should the caps begin to melt?
 
-[02:28:41] Caller 19:  
+[02:28:41] Caller 19 (Lon):  
 Right,
 
 [02:28:42] Art Bell:  
 You'll find it quite feasible.
 
-[02:28:45] Caller 19:  
+[02:28:45] Caller 19 (Lon):  
 Yeah, going to need bigger waders, I guess.
 
 [02:28:48] Art Bell:  

@@ -205,13 +205,13 @@ Who are we talking to?
 Well, take a guess.
 
 [00:09:04] Caller 3:  
-This is Art Bell.
+This is Art Bell?
 
 [00:09:06] Art Bell:  
-Bingo. Good job.
+Bingo.
 
 [00:09:07] Caller 3:  
-I've done this call that I listen to your show for the last three years now. I'm calling from Halifax, Nova Scotia, by the way.
+Good job. I've done this call that I listen to your show for the last three years now. I'm calling from Halifax, Nova Scotia, by the way.
 
 [00:09:14] Art Bell:  
 Way up in Nova Scotia.

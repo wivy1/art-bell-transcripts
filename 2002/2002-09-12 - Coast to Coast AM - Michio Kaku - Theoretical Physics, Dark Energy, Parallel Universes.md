@@ -173,10 +173,10 @@ Okay, I'm listening.
 Border area 21. Now the 21 is spelled with an XX.
 
 [00:31:36] Art Bell:  
-No, no, no, no. That is a web. I'm sorry. Can't do it. I just can't do it. He was another way to get a web address in there, a URL, and I can't allow that on the air. The reason that we don't do that is because we've been had in the past. You know, somebody gives out a web address. It sounds innocuous enough, and then everybody rushes to their computer, and you know, it's triple X material or something like that. So we don't put on anything until it's screened or comes from a known commodity, like a guest that we've vetted, something like that. Okay, first-time caller line. You're on the air. Hello. Going once, going twice, gone. A wild card line. You're on the air.
+No, no, no, no. That is a web. I'm sorry. Can't do it. I just can't do it. He was another way to get a web address in there, a URL, and I can't allow that on the air. The reason that we don't do that is because we've been had in the past. You know, somebody gives out a web address. It sounds innocuous enough, and then everybody rushes to their computer, and you know, it's triple X material or something like that. So we don't put on anything until it's screened or comes from a known commodity, like a guest that we've vetted, something like that. Okay, first-time caller line. You're on the air. Hello. Going once, going twice, gone. A wild card line. You're on the air. Hi.
 
 [00:32:21] Caller 4 (Ed):  
-Hi. Hi, Art. This is Dr. Ed calling from Tehachapi. I run a newspaper that you may see a magazine. I won't give the name of it, but I'm also a Ph.D. electrical engineer, and I've been listening to the interesting suggested answers to your antenna problem. And it's actually quite a simple problem, but it's a very fascinating and fundamental part of our atmosphere. And that is that there actually is a, if you could draw a little picture in front of you, the Earth is negative with respect to the ionosphere.
+Hi, Art. This is Dr. Ed calling from Tehachapi. I run a newspaper that you may see a magazine. I won't give the name of it, but I'm also a Ph.D. electrical engineer, and I've been listening to the interesting suggested answers to your antenna problem. And it's actually quite a simple problem, but it's a very fascinating and fundamental part of our atmosphere. And that is that there actually is a, if you could draw a little picture in front of you, the Earth is negative with respect to the ionosphere.
 
 [00:32:52] Art Bell:  
 Right. Gotcha.

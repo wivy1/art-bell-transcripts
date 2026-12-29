@@ -44,10 +44,10 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is indeed under the category of questions, more of them that really need answers. I don't know about the question, but have you ever noticed that when you blow in a dog's face, he gets mad at you? But when you take him on a car ride, he sticks his head out the window. That's true, right? And the biggest question of them all that may plague mankind until his last day on earth: Why doesn't glue stick to the inside of the bottle?
 
 [00:24:20] Art Bell:  
-Welcome back. One heck of a show coming really at the top of the hour. It's going to be amazing. I think one of those stories that a has never been told before, and b a story that absolutely corroborates all this work going on at Princeton and elsewhere about human consciousness. And I think you're going to find it staggering. The two men, father and a son, were investigating consciousness and prayer and its effect, and ended up committing suicide. It's quite a story. That's coming up at the top of the hour, but twixt now and then, it's all you. First-time caller line, you're on the air.
+Welcome back. One heck of a show coming really at the top of the hour. It's going to be amazing. I think one of those stories that a has never been told before, and b a story that absolutely corroborates all this work going on at Princeton and elsewhere about human consciousness. And I think you're going to find it staggering. The two men, father and a son, were investigating consciousness and prayer and its effect, and ended up committing suicide. It's quite a story. That's coming up at the top of the hour, but twixt now and then, it's all you. First-time caller line, you're on the air. Hello.
 
 [00:25:03] Caller 2 (Dan):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:25:04] Art Bell:  
 Hi.
@@ -97,10 +97,10 @@ That's a whopper, no kidding. That's a beaut. Thank you very much.
 You're welcome. Good night.
 
 [00:26:59] Art Bell:  
-Good night. Oh, that's a beaut. Makes you wonder, doesn't it, about what realm of communication may someday be opened between human beings and animals? Wow, what a story! What a story! Waiting for that experience at a sweat lodge. Bang! The experience happens, and it's a cat saying, basically, "Hey, I need a house. I need a family. I need you." And so you drive over to where you knew this cat had been, and there it is, waiting. It jumps in the car, and it's yours from henceforth. That's one hell of a story. Wildcard line, you're on the air.
+Good night. Oh, that's a beaut. Makes you wonder, doesn't it, about what realm of communication may someday be opened between human beings and animals? Wow, what a story! What a story! Waiting for that experience at a sweat lodge. Bang! The experience happens, and it's a cat saying, basically, "Hey, I need a house. I need a family. I need you." And so you drive over to where you knew this cat had been, and there it is, waiting. It jumps in the car, and it's yours from henceforth. That's one hell of a story. Wildcard line, you're on the air. Hello.
 
 [00:27:38] Caller 3 (Rick):  
-Hello. Hey. Good morning, Art.
+Hey. Good morning, Art.
 
 [00:27:39] Art Bell:  
 Good morning.
@@ -249,10 +249,7 @@ Probably do. I don't know much about the subject.
 Zeta Reticulans, I don't think are occupying our moon, and I don't think the moon is a Death Star. Is just our moon, and I think there are pretty good, pretty good evidence to indicate the moon was actually carved out of the Earth at some point by something big, by some very large collision. The moon is a Death Star. There is a concept. First-time caller line, you're on the air. Hello.
 
 [00:36:02] Caller 7:  
-Hello.
-
-[00:36:04] Art Bell:  
-Yes.
+Hello. Yes.
 
 [00:36:06] Art Bell:  
 Yes. It sounds like you've got something big going on behind you. That's better.
