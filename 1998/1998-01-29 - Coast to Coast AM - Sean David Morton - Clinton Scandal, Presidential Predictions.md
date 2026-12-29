@@ -451,7 +451,7 @@ And would the psychology behind-
 One answer?
 
 [00:43:51] Sean David Morton:  
-Yes.
+Yes, please.
 
 [00:43:51] Art Bell:  
 Ratings.
@@ -541,10 +541,16 @@ And then it's going to be October 1st, or 10-01-99 for the federal government be
 Well, what is the real net effect for people? I mean, are my IRS records going to suddenly be scrambled and destroyed, or what?
 
 [00:57:13] Sean David Morton:  
-Yep, and your Social Security, and any mutual funds, and bank accounts, and credit cards. I don't.
+Yep, and your Social Security, and any mutual funds, and bank accounts,
+
+[00:57:19] Art Bell:  
+My God.
+
+[00:57:19] Sean David Morton:  
+and credit cards, and—
 
 [00:57:21] Art Bell:  
-I could cease to exist.
+My God, I could cease to exist.
 
 [00:57:22] Sean David Morton:  
 Yeah, but here's the trick, though. What are they going to use? You know, everybody's saying, "Oh, well, this is great," and I'm going to cease to exist, and you know, isn't it wonderful that the government's not doing anything about this? Of course, the guy that they've just put in as the new commissioner of the IRS for the first time in the history of the IRS is not a tax attorney or a tax accountant. He's a computer programmer. All he's trying to do is actually keep the IRS working, and the reports that have been put out over the internet is that they just want to try to keep the Internal Revenue Service in business. Not even talking about collecting new taxes, but it's not only the fact that they have to rewrite the code, and there are not enough programmers now in the world that speak the COBOL code and speak all these various languages, but it's also that the tax code is not in one place. It's spread out through 10 regional offices, which means that they have to now get the malleable, constantly changing tax code all in one place to do this. The bottom line is, not only can they not fix it, they are not going to fix it, and they don't want to fix it because it's my belief that what's going to happen is they going they are going to allow Social Security to go under, they're going to allow the IRS to go under. They're going to allow the Federal Reserve to go under, but what are they going to replace it with? And I think that they are going to replace it initially with the smart cards. And the smart cards are going to have the computer chips in them. This is where they're going to bring in the supercomputers that were being that have been developed at Area 51. And this is where it gets really freaky.
@@ -592,7 +598,7 @@ Do you see anything else there? I mean, I've never heard of this.
 Well, they were going to close it. I did hear that they were closing it between November of 1999 and February of 2000. I had also heard something rather ominous that there was apparently a very wealthy, very powerful group that had actually rented the Giza Plateau, literally giving the Egyptian government a chunk of money. I haven't confirmed that, but it's pretty weird. I mean, I actually saw the hole that everybody is talking about. I you know I was you know I'm very good friends with people on the Giza Plateau. I went to the British International School in Cairo when I was a kid. One of my best friends' brother was a guard on the Giza Plateau for years and years and years. So I've got a pretty good insight. I met with Zahi when I was there. I guess you're taking a boat trip with him very soon, aren't you?
 
 [01:04:52] Art Bell:  
-That's right. That's right.
+That's right. That's right, in May.
 
 [01:04:53] Sean David Morton:  
 You're going to Alaska with him, aren't you?
@@ -601,13 +607,13 @@ You're going to Alaska with him, aren't you?
 That's correct for a grand debate.
 
 [01:04:56] Sean David Morton:  
-With a whole bunch of other experts.
+With a whole bunch of other experts that-
 
 [01:04:58] Sean David Morton:  
-That I hope Zahi makes it back alive.
+I hope Zahi makes it back alive, actually.
 
 [01:05:00] Art Bell:  
-Actually, I hope I make it back alive.
+I hope I make it back alive.
 
 [01:05:03] Sean David Morton:  
 The only area or location that that is of interest now is that there is sort of a diamond shaped crack in the floor in the Sphinx Temple complex, not by the Sphinx, but actually to the right of the Sphinx's paw, down a couple of hundred yards or so. There's a locked gate where actually got access into this locked gate, and you know they just have a big rock on top of it, and you move this rock, and there's a it's about the size of a manhole where you can actually go down into this. When I was there in December of '96, it had actually been flooded out. They'd had some flooding in Cairo, so you couldn't get down into it. But this was the area where Zahi Hawass went down. You can go towards the pyramid about 100 yards or so, right? And there's a big sort of red block like a stone door, and this is where Zahi made his famous videotape where he's standing in front of this stone block, saying, "Oh, Indiana Jones would wish that he would be here."
@@ -952,7 +958,7 @@ We've also got Etna coming alive. We've got a volcano that seems to be brewing o
 Yeah, there's a huge one, actually directly. Yeah, you're right, off the coast of Oregon, Washington. That's a that's an oceanic quake. But in some ways, that's good because it's actually taking a lot of the pressure off of Mount Rainier and Mount Baker, the land based quakes. It's bad in the fact that if that ruptures and blows, you're looking at tidal wave activity through Washington and Oregon. You know, the biggest trigger for this is going to be once again. You know, I predicted the eruption of Montserrat, but Montserrat is just the beginning of a chain or a pattern that Montserrat blew approximately 14 months before Mount Pelée blew in 1902. So you're looking at the exact same pattern as happening again with Mount Pelée. So you're going to see the eruptions. You've already seen eruptions of Etna and Vesuvius, but in that chain, you're going to see Mount Pelée is going to go on the Isle of Martinique. You're going to see Etna and Vesuvius begin to erupt. You've had an entire series of earthquakes in Italy, which is going to bring about you know political, religious, along with geological changes as well.
 
 [01:44:42] Art Bell:  
-Listen, we've got photographs on Etna. I'll hold on right where you are, Sean. We'll be back to you right after the break. I want to tell everybody once more because of the volume of information in the program you're hearing right now, and that will continue for yet another hour. If you want to get a copy, and I know gazillions of you do, we have a 24-hour number, and you can order a copy of this show and sort of pick it apart piece by piece. The number is 1-800-917-4278. Operators are lounging about now, waiting for your call. 1-800-917-4278. This is Coast to Coast AM.
+Listen, we've got photographs on Etna. Hold on right where you are, Sean. We'll be back to you right after the break. I want to tell everybody once more because of the volume of information in the program you're hearing right now, and that will continue for yet another hour. If you want to get a copy, and I know gazillions of you do, we have a 24-hour number, and you can order a copy of this show and sort of pick it apart piece by piece. The number is 1-800-917-4278. Operators are lounging about now, waiting for your call. 1-800-917-4278. This is Coast to Coast AM.
 
 Why does he think there has been a NASA cancellation of all manned flights to the Moon and Mars? Now they may be backtracking on this a little bit, but the other day they in fact announced a virtual quarantine that we would not go to Mars, we would not go to the Moon with men or anywhere else for that matter for a long time. Any thoughts on that, Sean?
 
@@ -1230,7 +1236,13 @@ Well, we really already answered that question. Yeah. The quarantine, if you wan
 We're on the moon already. You said yes, and I think that's what Area 51 and Pine Gap and all these top-secret bases are all about. That we're freely coming and going from the moon using this technology, and that there are bases on the backside, and you know there's Tycho Brahe, King Crater, you know there's bases all over the moon and structures, and I think we've reactivated ancient structures that have been there for a long time.
 
 [02:02:29] Art Bell:  
-You know, it's interesting. I got a call from John Lear the other day. John, who I've not heard from in so long.
+You know, it's interesting. I got a call from John Lear the other day. John-
+
+[02:02:32] Sean David Morton:  
+Oh.
+
+[02:02:33] Art Bell:  
+John, who I've not heard from in so long.
 
 [02:02:34] Sean David Morton:  
 Yeah, he's been wow.

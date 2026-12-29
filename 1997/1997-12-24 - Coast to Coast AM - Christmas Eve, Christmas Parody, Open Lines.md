@@ -379,7 +379,13 @@ I didn't know. My name's Dorothy, and how do you do?
 How do you do?
 
 [00:12:01] Caller 5 (Dorothy):  
-You know what I do is I just write directly. When I'm like, since I was in first grade, I would just. We always were taught to write, "Dear Mr. President," "Dear Senator," "Dear Mayor Daley," you know, things like that. From Chicago, Hillary Clinton's hometown.
+You know what? You know what I do is I just write directly. When I'm like, since I was in first grade, I would just. We always were taught to write, "Dear Mr. President," "Dear Senator," "Dear Mayor Daley."
+
+[00:12:13] Ramona Bell:  
+Yes.
+
+[00:12:13] Caller 5 (Dorothy):  
+You know, things like that. From Chicago, Hillary Clinton's hometown.
 
 [00:12:16] Ramona Bell:  
 Mm-hmm.

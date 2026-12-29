@@ -75,10 +75,10 @@ Are statistically way out of bounds.
 Yeah, we noticed too.
 
 [00:11:40] Richard C. Hoagland:  
-You know, Jim was on the other night.
+You know, Jim was on the other night, I guess.
 
 [00:11:42] Art Bell:  
-I guess. I know there was then there was an earthquake after he was on in Northern California. Then there was one in Ohio.
+I know there was- then there was an earthquake after he was on in Northern California. Then there was one in Ohio.
 
 [00:11:48] Richard C. Hoagland:  
 Well, I'm looking to leave town as soon as possible, but I had to be here because there's some very important events going on here. One of which I'll get to in the second half hour of our time together tonight, which is so coincidental, it is a major announcement which we can now tonight make, and we can get some folks to help us do something that can put an end to this nonsense. So before the top of the hour, we will get to what is going to happen and what they can do. But this is just too much. There is no doubt in my mind, this is not accidental. Let me tell you how I know. Right? Space missions only work because of exquisite, meticulous planning, pre-planning.
@@ -93,10 +93,16 @@ Oh, sure, because you have to be very precise in your navigation. They're talkin
 Yeah, toast. I know.
 
 [00:12:54] Richard C. Hoagland:  
-72, you know, pounds.
+72, you know, pounds of plutonium.
 
 [00:12:56] Art Bell:  
-I know. In other words, oops, it reentered. Now, may I ask you about one line in the story first? It says human or software error was to blame. Well, I don't see the difference between the two because humans write the software.
+I know. In other words, oops, it reentered. Now, may I ask you about one line in the story first?
+
+[00:13:02] Richard C. Hoagland:  
+Sure.
+
+[00:13:04] Art Bell:  
+It says human or software error was to blame. Well, I don't see the difference between the two because humans write the software.
 
 [00:13:12] Richard C. Hoagland:  
 I was going to say, do they have monkeys writing software these days over at the agency? When I was there, we had human beings writing software. We had human beings checking software.
@@ -126,7 +132,13 @@ All right. Well, how high above the surface was this spacecraft supposed to be?
 Okay, they were aiming for a little tiny slot in the sky above Mars, about 93 miles above the Martian surface. 93. That was their first dip through the atmosphere. They were going to establish that as the low point of the orbit. The burn of the engine, the retro rocket, started about five minutes before they went over the hill. Meaning they went around the back of Mars and disappeared, radio line of sight from the Earth because they went into the shadow, the radio shadow of the planet.
 
 [00:14:37] Art Bell:  
-So in other words, there was radio silence. Radio silence. Whenever this happened.
+So in other words, there was radio silence.
+
+[00:14:39] Richard C. Hoagland:  
+Radio silence.
+
+[00:14:40] Art Bell:  
+Whenever this happened.
 
 [00:14:40] Richard C. Hoagland:  
 And then they were supposed to. Well, they had five minutes of ground link where they saw, obviously delayed because the speed of light is bringing the signal to you after it's already happened. They saw the engine light up. They saw the attitudes. They saw they had a good burn. They were cheering at JPL according to my sources. And then they kind of realized that they were going to be deeper by something like 12.5 to 15 miles.
@@ -306,10 +318,10 @@ Mars Global Surveyor.
 That's right, because you have been on here urging people to get better pictures of the face on Mars at Cydonia.
 
 [00:28:26] Richard C. Hoagland:  
-And we just-
+And we just passed a critical milestone.
 
-[00:28:26] Art Bell:  
-That's a beautiful milestone. But so if you're going to kill spacecraft going to Mars, so that we don't see something. Why not kill that one too?
+[00:28:27] Art Bell:  
+And so if you're- But so if you're going to kill spacecraft going to Mars, so that we don't see something. Why not kill that one too?
 
 [00:28:35] Richard C. Hoagland:  
 Because those pictures are coming down through one pipeline that goes through Michael Malin's office, and he, by contract, doesn't have to show anybody else in NASA anything he ever takes.
@@ -420,10 +432,10 @@ That's why I'm here.
 I'll be damned.
 
 [00:32:09] Richard C. Hoagland:  
-No,
+I am able to tell you-
 
 [00:32:09] Art Bell:  
-I knew nothing of this, folks.
+No, I knew nothing of this, folks.
 
 [00:32:11] Richard C. Hoagland:  
 Tonight, no, Art's known nothing about it.
@@ -483,7 +495,13 @@ Stop for a second. Scotty is on his way to Los Angeles. Oh, good. Otherwise, we 
 And on `enterprisemission.com` so that you just click on our site and you'll go right to that.
 
 [00:35:06] Art Bell:  
-It's not there yet. So right now, if you want to send the email, it's `www.universalpictures.com`. Yep. Yep, and when it asks you what movie, you type in the Face on Mars.
+It's not there yet. So right now, if you want to send the email, it's `www.universalpictures.com`.
+
+[00:35:15] Richard C. Hoagland:  
+Yep.
+
+[00:35:16] Art Bell:  
+And when it asks you what movie, you put the- what, type in the Face on Mars?
 
 [00:35:20] Richard C. Hoagland:  
 Type in the Face on Mars.

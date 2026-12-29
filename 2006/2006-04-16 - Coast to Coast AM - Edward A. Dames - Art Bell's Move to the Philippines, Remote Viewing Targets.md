@@ -383,7 +383,19 @@ Thank you.
 I was there. My fiance lives there now, and we're just almost getting her paperwork done. Everything was cleared in the states, so we should be getting her over here in about three months.
 
 [00:32:33] Art Bell:  
-Well, you see, I chose to go the other way. Yeah. My bride just doesn't care about coming here, so.
+Well, you see, I chose to go the other way.
+
+[00:32:36] Caller 7:  
+Yeah.
+
+[00:32:37] Art Bell:  
+My bride does-
+
+[00:32:37] Caller 7:  
+Thought about that too.
+
+[00:32:38] Art Bell:  
+Just doesn't care about coming here, so.
 
 [00:32:40] Caller 7:  
 Yeah.

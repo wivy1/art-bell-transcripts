@@ -1387,7 +1387,7 @@ Yeah, and then now you come back and guess what? I got like six XMs that I was g
 I'm glad you're here. What's up?
 
 [03:09:58] Caller 11:  
-Nothing much, man. Yeah, I had a story to tell you about a Twilight Zone Outer Limits of the third kind that I experienced when I first found out about you back in '96 in the spring of '96. But it's a long story. But if I ever get to talk to you again, I'll tell it to you. But it's just good to hear you, Art. And it's good to hear you that you're back. Yeah.
+Nothing much, man. Yeah, I had a story to tell you about a Twilight Zone Outer Limits of the third kind that I experienced when I first found out about you back in '96 in the spring of '96. But it's a long story. But if I ever get to talk to you again, I'll tell it to you. But it's just good to hear you, Art. And it's good to hear you that you're back again.
 
 [03:10:21] Art Bell:  
 All right, my friend. Thank you very much for the call. After 15 years, the man calls, and he had a story all set, and then decided not to tell it after 15 years of effort. You're on Dark Matter. Hello.
@@ -1531,7 +1531,7 @@ So he turns around and he looks, and there's he knows the area well. It's dark, 
 Okay, but it was your dad, not you, right?
 
 [03:16:15] Caller 13 (Dean):  
-It was my dad.
+It was my dad. That is-
 
 [03:16:16] Art Bell:  
 Yeah. Okay. Well, all right. Here's the deal, folks. I appreciate the story, but it was secondhand. You know, I know close at hand with your dad. But if you ever see one yourself, it's going to change your life. You know, I understand people joke about this and make light of it, and you know, I've heard the other radio hosts just, you know, really goofing on it. But the fact of the matter is, if you have a real experience, and I had one, your own eyes, close enough that you feel like you could touch it, it will change your life. You will go into sort of a period of shock. You will even go into denial about what you saw, but there is no question about what you saw. In my case, it was a triangle. It was immediately above my head. It was floating, not flying. It couldn't have been doing more than 45 miles an hour. It was deadly silent, so silent you could hear crickets a quarter of a mile away. It was the real McCoy, and once you have seen this, you can't go back. So I appreciate the story, but I appreciate first-person stories more. They're very impactful. Hearing stories about my brother who saw one or my dad who saw one, while interesting, not quite the same. Dark Matter, and you're on the air.

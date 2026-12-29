@@ -710,7 +710,7 @@ And he would not go back. And he ran out the door.
 Three nights later, I come home from work off the graveyard. I'd come home early because I'd worked like a half shift. My mother and my wife are sitting on the tailgate of my pickup. I drove my mother's car that night because my truck wasn't running right. And my wife says, "I want to move." She says, "I want to move tonight." And I said, "What's wrong?" She says, "You know we've been having these problems." I said, "I've never had a problem." She says, "Let me show you something." Went upstairs, and all of our Bibles were on the floor, and they were all open to the area of the Bible where it talks about King David quite often. And my mother-
 
 [00:56:44] Art Bell:  
-First- for one thing, let me stop you. I agree with your wife. I'd be gone.
+Uh, look, I- I- for- for one thing, let me stop you. I agree with your wife. I'd be gone.
 
 [00:56:49] Caller 11 (Dave):  
 Well, we did move immediately, actually, that next week. My mother believes it was my grandmother who was upset with her because I was out of the state when she died. One more thing that did happen was a chandelier would swing at any given time in the dining room. My cat one time flew backwards out of this room that I liked, and the cat wouldn't come back in our apartment.
@@ -1979,10 +1979,10 @@ I was- I had just come home from work. It was probably around ten. So it was dar
 Okay. Yeah. Well, I- my room is about 16 feet from the garage door. And that's from the inside. And I was just getting ready to go to bed, and I heard something- a loud crash in the garage. And I went out there, and we had a workbench out there.
 
 [02:13:28] Caller 28:  
-I turned on the light, and there was my cat sitting on the workbench. It had knocked over a can of gasoline, and apparently it drank some.
+I turned on the light, and there was my cat sitting on the workbench. It had knocked over a can of gasoline, and apparently it- it drank some. Okay.
 
-[02:13:37] Art Bell:  
-Okay. Oh boy.
+[02:13:38] Art Bell:  
+Oh. Oh boy.
 
 [02:13:39] Caller 28:  
 Well, what happened was, it started- What really got my attention was it was howling. It was just shrieking, and it- it started- It took off. It was on a odd course. It was making circles, I'd say, around the floor.
@@ -2310,7 +2310,13 @@ I'm 23 now, but at the time I was about 12 years old, and my family and I moved 
 Yes.
 
 [02:30:59] Caller 34 (Rusty):  
-Of rock. Well, that was how- our basement was full of that. It was actually, if you were small enough, you could get back and, like, go into caves and stuff in our house, the basement.
+Of rock. Well, that was how- our basement was full of that. It was actually, if you were small enough, you could get back and, like, go into caves and stuff in our house.
+
+[02:31:06] Art Bell:  
+Hmm.
+
+[02:31:06] Caller 34 (Rusty):  
+The basement.
 
 [02:31:07] Art Bell:  
 Wow.

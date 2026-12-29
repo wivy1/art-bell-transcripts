@@ -1184,7 +1184,7 @@ Art Bell.
 That would be me. Yes.
 
 [01:49:10] Caller 5 (Jason Bell):  
-Glad you are back on the air.
+I'm so glad you are back on the air.
 
 [01:49:12] Art Bell:  
 Thank you.

@@ -606,7 +606,13 @@ Well, I don't-I don't know about stealth, but I suspect it's possible that one o
 Yes, sir. And I believe it's something that is not easily detected by radar and X-rays because bismuth is used in making shot for waterfowl hunting because it's nontoxic.
 
 [00:54:30] Art Bell:  
-I know that it is next to lead on the elemental scale. That's correct.
+I know that it is next to lead on the elemental scale.
+
+[00:54:34] Caller 9:  
+Uh-huh.
+
+[00:54:35] Art Bell:  
+That's correct.
 
 And also, I'm told that bismuth may be around element 115. People are thinking now it's lower on the element scale, and there's something about, you know, I am not a physicist, all right, but I'm listening to the reports, and that I'm getting from those who are, and what we've got is a layered bismuth magnesium, piece about fifty. I don't know twenty, at least twenty layers. I guess you'd have to count them. I think they have, and they're doing all sorts of tests, which I really can't talk about right now, but this particular piece of metal is so exotic that no exotic metals manufacturer knows about it, knows whether it can be made or ever has been made. They know nothing. We have gone to some of the best physicists in the country, and they're throwing up their hands. They believe this may be some sort of a power power gathering material that might have indeed been on the outside of a craft of some kind. There are certain anti-gravitic elements to this. I really, I just, I can't talk too much about it right now because there is some very, very important testing going on, and so we'll let you know. East of the Rockies, you're on the air.
 

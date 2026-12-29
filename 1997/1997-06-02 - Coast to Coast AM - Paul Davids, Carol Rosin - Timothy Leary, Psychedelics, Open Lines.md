@@ -464,10 +464,22 @@ Art, simply one of the most extraordinary and charismatic men of the second half
 They sentenced him for two roaches, 30 years.
 
 [00:52:02] Paul Davids:  
-Yeah, the actual initial sentence was 10 years, but he didn't follow their dictates, escaped from jail, and the escape compounded the time.
+Yeah, the actual initial sentence was 10 years.
+
+[00:52:06] Art Bell:  
+Yes.
+
+[00:52:06] Paul Davids:  
+But he didn't follow their dictates, escaped from jail, and the escape compounded the time.
 
 [00:52:15] Art Bell:  
-And so he was not what you'd you would imagine. Tim would have been a model prisoner.
+Hmm.
+
+[00:52:15] Paul Davids:  
+And-
+
+[00:52:16] Art Bell:  
+So he was not what you'd- You would imagine Tim would have been a model prisoner.
 
 [00:52:20] Paul Davids:  
 Actually, you know, in many respects, he was a model prisoner, which is part of the irony. I just wanted to go back a step and say that Tim was an academician. You know, I'm from an Ivy League school from Princeton, and he was a professor at Harvard in the psychology department.
@@ -485,10 +497,10 @@ There are many in society, of course, who think that for doing that, if he was n
 You know, people have all ranges of opinions. We know, and some of those who hold the most unpopular opinions die before discovering that their opinions become the mainstream.
 
 [00:53:47] Art Bell:  
-But
+Mm-hmm.
 
-[00:53:48] Paul Davids:  
-A lot of the opinions that Tim held about the psychedelics are very old opinions. They're opinions that go back thousands of years to the tribal native cultures, the Native Americans who have had peyote rituals using mescaline to come closer to the deities, to the force, if you will, to use Star Wars terms. These traditions go back very, very far in native cultural religions. Tim had his first exposure to this with the psilocybin drug, which comes from the magic mushrooms, as they call them in Mexico. And he said that in a few hour experience or trip on those mushrooms, that he was illumined in the field of psychology more than he had accomplished in 15 years of study and research. And he was a very accomplished man in the field of psychology, at that point, for these opinions and for calling our attention to these very old beliefs and truths, he paid a very, very severe price. Actually, he ended up in a cell next to Charles Manson on the drug charges.
+[00:53:47] Paul Davids:  
+But a lot of the opinions that Tim held about the psychedelics are very old opinions. They're opinions that go back thousands of years to the tribal native cultures, the Native Americans who have had peyote rituals using mescaline to come closer to the deities, to the force, if you will, to use Star Wars terms. These traditions go back very, very far in native cultural religions. Tim had his first exposure to this with the psilocybin drug, which comes from the magic mushrooms, as they call them in Mexico. And he said that in a few hour experience or trip on those mushrooms, that he was illumined in the field of psychology more than he had accomplished in 15 years of study and research. And he was a very accomplished man in the field of psychology, at that point, for these opinions and for calling our attention to these very old beliefs and truths, he paid a very, very severe price. Actually, he ended up in a cell next to Charles Manson on the drug charges.
 
 [00:55:03] Art Bell:  
 Really?
@@ -692,7 +704,13 @@ And then there was always the outside possibilities that could brain could be br
 Yes,
 
 [01:09:37] Paul Davids:  
-I do this, and it invites the audience to draw the conclusion that what they've just seen may not have been fact. All right, I give you an alternative that you can think about. In magic, you know, you call it misdirection.
+I do this, and it invites the audience to draw the conclusion that what they've just seen may not have been fact. All right?
+
+[01:09:48] Art Bell:  
+Mm-hmm.
+
+[01:09:48] Paul Davids:  
+I give you an alternative that you can think about. In magic, you know, you call it misdirection.
 
 [01:09:57] Art Bell:  
 Yes.
@@ -1166,10 +1184,10 @@ Right.
 But he spoke to Timothy's stepson, who told him that the cryonics didn't happen, that there was a change of mind, and he blisteringly attacked me in an article in Newsweek at that time. And yet, in spite of that, the current issue of People magazine and I never spoke to the writer for People. There was never any interview. I didn't influence what they said in any way, shape, or form. States distinctly: those with weak stomachs should know beforehand that the movie shows Leary's actual beheading immediately following his death. Actual beheading. Those are not my words. Somehow the writer came to that decision.
 
 [01:42:54] Art Bell:  
-All right. This is the very controversial end of the film, and I assume, Paul, there is a great deal more to the film than the controversial end about the death.
+All right. This is the very controversial end of the film, and I assume, Paul, there is a great deal more to the film than the controversial end.
 
-[01:43:02] Paul Davids:  
-Yeah.
+[01:43:01] Paul Davids:  
+About the death, yeah.
 
 [01:43:03] Art Bell:  
 So, what else do we learn in this movie? What take did you have on Tim Leary's life?

@@ -1681,7 +1681,13 @@ But I know that's not what happened, and that's kind of the way it's been all th
 So I take it over the years, then it began to get progressively more serious.
 
 [01:24:28] Claire Sylvia:  
-The disease, yeah, was going. Well, I had a three-year respite because my brother-in-law, who had found, did some research in New York and found a drug for me called Procardia, which is commonly used for hypertension. I finally persuaded the doctors to let me use that, and found that that almost made my life normal for about three years.
+The disease, yeah, was going. Well, I had a three-year respite because my brother-in-law, who had found, did some research in New York and found a drug for me called Procardia, which is commonly used for hypertension. I finally persuaded the doctors to let me use that,
+
+[01:24:51] Art Bell:  
+Uh-huh.
+
+[01:24:51] Claire Sylvia:  
+and found that that almost made my life normal for about three years.
 
 [01:24:58] Art Bell:  
 Slowed it up.
@@ -2935,7 +2941,7 @@ And some of the centers in the U.S. are closing down. They're not doing them at 
 Wow, I had no idea that it was that bad, and so they're actually stopping it.
 
 [02:43:33] Claire Sylvia:  
-Well, they're still doing them in different centers, but the shortage program of the organs is is affecting. It's the cost prohibitive, and now they're able to take the three organs—the two lungs and the heart—and save three people rather than one person with three.
+Well, they're still doing them in different centers, but the shortage program of the organs is is affecting. It's the cost prohibitive, and now they're able to take the three organs—the two lungs and the heart—and save three people rather than one person with the three organs.
 
 [02:43:55] Art Bell:  
 Are you convinced that if the doctors would pay more attention to the spiritual side of it, along with the medical side of it, that the success rate would go way up?

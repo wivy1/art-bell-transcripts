@@ -1460,10 +1460,16 @@ Oh gosh, did I say that?
 Yes, yes, ma'am, you did.
 
 [01:47:28] Tricia McGill:  
-Okay. Yes.
+Okay. Yes. Actually-
 
-[01:47:29] Art Bell:  
-Look, this is radio. We'll just lay it out here on the table. You can say this. You can say it.
+[01:47:30] Art Bell:  
+Look, this is radio. We'll just lay it out here on the table.
+
+[01:47:33] Tricia McGill:  
+Okay.
+
+[01:47:33] Art Bell:  
+You can say this. You can say it.
 
 [01:47:35] Tricia McGill:  
 All right. It's not that I was hedging the question. It is. I think the way I tried to put it was that after a certain amount of research into the dangers, the risks, everything I can find out about this drug.

@@ -1300,17 +1300,23 @@ So who do you have to get permission from to do something like that?
 [01:23:02] Ky Michaelson:  
 Well, you know, all the way you have to go through the highest echelon of the. You know, I mean, we've done a lot of things that. I mean, we've had to, you know, drop some money here and there to do things, and the insurance is really the big thing-is getting the insurance.
 
-[01:23:17] Art Bell:  
-No, drop money here and there.
+[01:23:16] Art Bell:  
+Oh, no. Drop money here and there?
 
 [01:23:18] Ky Michaelson:  
-Well, sometimes you know, sometimes you gotta talk to them. Oh boy, that brings up one. But anyways, yeah, you know, I mean, there's that. Sometimes you just have to talk to people that you know. They do that.
+Well, sometimes you know, sometimes you gotta, you gotta talk to them.
+
+[01:23:25] Art Bell:  
+You gotta grease, grease the wheels.
+
+[01:23:25] Ky Michaelson:  
+Oh boy, that brings up one. But anyways, yeah, you know, I mean, there's that. Sometimes you just have to talk to people that you know. They do that.
 
 [01:23:35] Art Bell:  
 Yeah, people do that.
 
 [01:23:36] Ky Michaelson:  
-Yeah, they do. They do it. I mean, the production companies.
+Yeah, they do. They do it. I mean, the production companies, not me personally.
 
 [01:23:39] Art Bell:  
 Would you would you have would you have done that jump?
@@ -1598,7 +1604,7 @@ The theory is out there. That's going to be a fun deal if that happens because t
 Well, at the very least, it has implications for energy needs for this country because that kind of propulsion system, of course, would create energy in a way that we really, really, really, really need right now. And-
 
 [01:44:07] Ky Michaelson:  
-Well, I've seen something, another real interesting propulsion system, and that's using a laser. And I was at a seminar where they had a like a small flying saucer that was made out of titanium.
+Well, I've seen something, another real interesting propulsion system, and that's using a laser. And I was at a seminar where they actually, they had like a small flying saucer that was made out of titanium.
 
 [01:44:21] Art Bell:  
 Mm-hmm.
@@ -2039,7 +2045,13 @@ because that's true, and so you really think it is possible that we have been or
 Who knows what's light years out there? I mean, you know, there's no reason why there can't be a planet like Earth. And
 
 [02:04:06] Art Bell:  
-Now we're chasing these things, and we're shooting at them. What do you think about that? Especially the shooting.
+Now we're chasing these things, and we're shooting at them. What do you think about that?
+
+[02:04:13] Ky Michaelson:  
+You know-
+
+[02:04:14] Art Bell:  
+Especially the shooting.
 
 [02:04:15] Ky Michaelson:  
 There can be technology that's so far out there. You know, one of my hardest things for me to understand if I'm laying in bed and try to start thinking about infinity.

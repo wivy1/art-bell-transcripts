@@ -90,7 +90,13 @@ Keep it all year long.
 Yeah. What's the point in playing games? Just leave it alone.
 
 [00:25:12] Art Bell:  
-There is no point. It's just done by cruel people. Yeah. For unknown reasons.
+There is no point. It's just done by cruel people.
+
+[00:25:17] Caller 2 (Jim):  
+Yeah.
+
+[00:25:17] Art Bell:  
+For unknown reasons.
 
 [00:25:20] Caller 2 (Jim):  
 Okay, I thought that was your favorite subject. So you.

@@ -1601,7 +1601,13 @@ All right, take care. And Steve, I think we're going to end it here.
 Very well. Thank you.
 
 [01:43:52] Art Bell:  
-It's been a productive session. Thank you. And back to the future.
+It's been a productive session. Thank you.
+
+[01:43:54] Caller 11 (Steve):  
+Very much.
+
+[01:43:55] Art Bell:  
+And back to the future.
 
 [01:43:56] Caller 11 (Steve):  
 Okay.

@@ -1073,10 +1073,10 @@ Well, no, in this case, this man felt that what they were doing was wrong.
 Oh, I understand.
 
 [00:56:13] Candice DeLong:  
-And however, in answer to your question, yes, sometimes we do have informants undercover in criminal groups, and although they are not, they're almost never sanctioned to be involved in committing a crime. You know, sometimes they are there when crimes are committed.
+And however, in answer to your question, yes, sometimes we do have informants undercover in criminal groups, and although they are not, they're almost never sanctioned to be involved in committing a crime. You know, sometimes they are there when crimes are committed. And-
 
-[00:56:32] Art Bell:  
-And boy, that's one fine line.
+[00:56:33] Art Bell:  
+Boy, that's one fine line.
 
 [00:56:35] Candice DeLong:  
 Well, yes, it is, and there's I, you know, I mean the bureau has policies set up for this kind of thing, and all kinds of you know hierarchy, you know, authorities and has to be granted and goes all the way up to the Department of Justice. Very, very complex, and in fact, it almost never happens. That I mean, and because we are sworn officers, we are sworn to prevent crime, but then there's crimes, and then there's crimes.
@@ -1889,7 +1889,13 @@ How were they lured out of their apartment? Was the what was the approach? Were 
 And so, from all of that, you then jump to a profile that would fit that modus operandi, right?
 
 [01:42:27] Candice DeLong:  
-Well, that individual and a profile that we give to the police basically is approximate. You know, obviously, race of the offender, gender is almost always male. Sorry, and approximate age within five years.
+Well, that individual and a profile that we give to the police basically is approximate. You know, obviously, race of the offender, gender is almost always male.
+
+[01:42:39] Art Bell:  
+Mm.
+
+[01:42:40] Candice DeLong:  
+Sorry, and approximate age within five years.
 
 [01:42:44] Art Bell:  
 I'm hearing that more women than ever are committing violent crimes.
@@ -2060,19 +2066,25 @@ Right.
 And I do talk about this in my book because I did most of the crimes that I was involved in profiling. The victims are were women or children. Women and children tend to be the victims of sex offenders.
 
 [01:53:25] Art Bell:  
-Let's why not? Let's get. I'm sorry. I'm sorry. I was just going to say, let's get your take on the whole Chandra Levy thing.
+Mm-hmm. Let's- why not? Let's- let's get-
+
+[01:53:29] Candice DeLong:  
+Well, thirty percen-
+
+[01:53:31] Art Bell:  
+I'm sorry. I'm sorry. I was just going to say, let's get your take on the whole Chandra Levy thing.
 
 [01:53:37] Candice DeLong:  
-Okay. Well,
+Okay. Well, I'll-
 
 [01:53:38] Art Bell:  
-It's absolutely. I've never seen anything like it. I don't see people can stand it. It's dominating all.
+It's absolutely dom- I've never seen anything like it. I don't see people can stand it. It's dominating all the press.
 
 [01:53:42] Candice DeLong:  
 Thank you, Mr. Condit, for an interesting summer.
 
 [01:53:44] Art Bell:  
-Yeah.
+Yeah. Summer is right.
 
 [01:53:45] Candice DeLong:  
 All right. Here's another statistic. In response to your question about let's talk about the Chandra Levy case.

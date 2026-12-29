@@ -1429,7 +1429,19 @@ It's really easy. Think about it this way: there are two possible courses of act
 Right.
 
 [01:35:15] Ralph Merkle:  
-Now, if you don't sign up, or if it doesn't work, well, we know the outcome in that case. If you do sign up and it does work, then you will have a very long and very healthy life in a very technologically advanced future. Well, we know it will be technologically advanced because we know sure we require advanced technology to.
+Now, if you don't sign up, or if it doesn't work, well, we know the outcome in that case. If you do sign up and it does work, then you will have a very long and very healthy life in a very technologically advanced future.
+
+[01:35:36] Art Bell:  
+Well-
+
+[01:35:36] Ralph Merkle:  
+We know it will be technologically advanced because we know-
+
+[01:35:39] Art Bell:  
+Sure it will.
+
+[01:35:39] Ralph Merkle:  
+-that we require advanced technology to-
 
 [01:35:42] Art Bell:  
 As long as we don't blow ourselves up, I would agree with you. Yes, as long as we don't blow ourselves to smithereens with this technology, then we will indeed have an advanced world. 100, 500, 1,000 years.
@@ -1672,7 +1684,13 @@ Would they be made, doctor, or grown? In other words,
 Well, now that's an interesting question. Essentially, at a fundamental level, we don't have to answer that question as long as we are sure that there is at least one approach that will work. Certainly, the advances in biotechnology suggest that the ability to grow individual organs or individual components could be extended to replace all the tissues that are needed. Alternatively, you could consider other methods, such as replacing tissue by simply building it to order. That would require rather more advanced technology, but in essence, there are a range of possibilities. There are a lot of ways it could be done, and any one of those would be entirely satisfactory.
 
 [01:46:24] Art Bell:  
-Would you? I hate to get into this area, but I can't resist. Would you say that if it can be done, then it's okay with God?
+Would you? I hate to get into this area, but I can't resist.
+
+[01:46:28] Ralph Merkle:  
+Mm.
+
+[01:46:29] Art Bell:  
+Would you say that if it can be done, then it's okay with God?
 
 [01:46:36] Ralph Merkle:  
 The theological issue. Well,

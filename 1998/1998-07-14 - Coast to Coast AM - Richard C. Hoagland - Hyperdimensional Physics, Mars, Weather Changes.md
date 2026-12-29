@@ -726,11 +726,11 @@ That's my question.
 [00:51:53] Richard C. Hoagland:  
 You have to go to a type one. You must control the energies on a planetary scale, and that means you have to think in terms of generators, in terms of grid points. You know, remember we keep talking about latitudes and longitudes in this hyperdimensional model.
 
-[00:52:09] Art Bell:  
-Yes.
+[00:52:08] Art Bell:  
+Ah, yes. Yes.
 
 [00:52:10] Richard C. Hoagland:  
-Yes. Well, we have relics, we have ancient architecture scattered around this planet that that our guys have now told us are basically tombs.
+Well, we- we have relics, we have ancient architecture scattered around this planet that that our guys have now told us are basically tombs.
 
 [00:52:21] Art Bell:  
 Right. Pyramids.

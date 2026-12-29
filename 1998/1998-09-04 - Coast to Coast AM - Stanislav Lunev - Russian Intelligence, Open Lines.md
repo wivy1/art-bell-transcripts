@@ -107,7 +107,13 @@ Great, great. Well, I'll try to get up to Denver and see you here in about two w
 September 19th.
 
 [00:17:54] Caller 2 (John):  
-September 19th. Yep. Okay. Well, I'm glad you got the book, and I'd like to see you do a show on that.
+September 19th.
+
+[00:17:55] Art Bell:  
+Yep.
+
+[00:17:55] Caller 2 (John):  
+Okay. Well, I'm glad you got the book, and I'd like to see you do a show on that.
 
 [00:17:59] Art Bell:  
 All right. Thank you. It's pretty much. Conspiratorial central, Alternative 3. The various alternatives have been published. Conspiratorial stuff. I'm going to check at the half-hour mark, but I think Keith might have this third secret Fatima version up. Came from a 16-year-old boy. Interestingly, very interested in your opinion. It is very graphic and specific. East of the Rockies, you're on the air. Hi. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
@@ -2099,7 +2105,13 @@ Doggone. Well, anyway, good luck with your computer. And I believe what Stan sai
 Mr. Bell.
 
 [03:02:44] Art Bell:  
-Yes, turn your radio off, please. Good. Where are you?
+Yes, turn your radio off, please.
+
+[03:02:46] Caller 15 (Brian):  
+Yes, sir, it's off now.
+
+[03:02:47] Art Bell:  
+Good. Where are you?
 
 [03:02:48] Caller 15 (Brian):  
 Memphis, Tennessee. My name's Brian.

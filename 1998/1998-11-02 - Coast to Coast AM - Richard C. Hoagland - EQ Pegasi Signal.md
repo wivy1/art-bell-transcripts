@@ -485,7 +485,7 @@ And it had a transmitter, and it was near 1,420,
 Yes.
 
 [00:33:12] Richard C. Hoagland:  
-And the transmitter oscillator was broken, or there was a thermal problem, and it was drifting. I mean, you could think of all kinds.
+And the transmitter oscillator was broken, or there was a thermal problem, and it was drifting. I mean, you could think of all kinds of glitches.
 
 [00:33:19] Art Bell:  
 That's a lot of drift, Richard. For-
@@ -680,7 +680,13 @@ Yeah. Well-
 You mean we can finally get Matt off Monica?
 
 [00:41:42] Art Bell:  
-Apparently. Every now and then he even reported on me during my absence from the program. So every now and then you can drag Drudge from Monica for something else, and I'd be interested in exactly what he found out. So Matt, if you're out there, I'd love to hear from you. In the meantime, Richard, for next hour's audience, I'm going to hold you over for just a few minutes, if I might, to kind of summarize for the New York audience, which comes online at that hour, where we are with all of this again, so that we can be clear. And I don't want to be alarmist. I don't want to help perpetrate a hoax. But on the other hand, I'll be damned if I'm not going to report on something as important, potentially important, earthshaking as this. And again-
+Apparently.
+
+[00:41:42] Richard C. Hoagland:  
+Wow.
+
+[00:41:43] Art Bell:  
+Every now and then he even reported on me during my absence from the program. So every now and then you can drag Drudge from Monica for something else, and I'd be interested in exactly what he found out. So Matt, if you're out there, I'd love to hear from you. In the meantime, Richard, for next hour's audience, I'm going to hold you over for just a few minutes, if I might, to kind of summarize for the New York audience, which comes online at that hour, where we are with all of this again, so that we can be clear. And I don't want to be alarmist. I don't want to help perpetrate a hoax. But on the other hand, I'll be damned if I'm not going to report on something as important, potentially important, earthshaking as this. And again-
 
 [00:42:29] Richard C. Hoagland:  
 One of the things that we need to do is to do- We need to do two things. We need to call for, again, serious amateurs in the Art Bell audience, coast to coast and around the world. For God's sake, if you got the equipment, turn it toward EQ Peg and let us know what you hear and send screen dumps, and by all means use the best equipment you have, so we can get precision and nail down this Doppler shift because that's critical to the model as to what this thing really is.

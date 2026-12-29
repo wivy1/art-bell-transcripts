@@ -1613,10 +1613,16 @@ Okay. One more. This is Kevin in Boise, Idaho, asked kind of an interesting ques
 Sure, good question. In that little book we give out, there's an answer to that, or on my website under Frequently Asked Questions about the Starlight. I'll give you the shortened version here now. Okay. The you cannot measure the distance to a star beyond about 100 light years with parallax trigonometry, and I taught trig and science for years. The stars probably are billions of light years away. There's no question. Okay, but we just can't measure it. And I love you out there where you live in the desert, especially looking up at the stars in the dark night.
 
 [01:33:46] Art Bell:  
-Oh, you bet! Incredible.
+Oh, you bet!
 
 [01:33:47] Kent Hovind:  
-Yes, but we don't know the distance to the stars. Number one, number two, nobody knows what light is. We don't, you know, we don't. Is it a package of energy or, you know, is it a photon or wave or particle? We don't know what it is. We know what it does, and we use it obviously, but we don't know fundamental, you know, give me a jar of it and paint it red kind of stuff. You know, we don't know what it is. Thirdly, I think it's been demonstrated all through history that, especially in the last few hundred years, the speed of light is not proven to be a constant all through time or space or history. At Harvard University, over the last couple of years, they've slowed light down finally to zero. Back in '99, they slowed it down.
+Incredible. You know.
+
+[01:33:47] Art Bell:  
+Yes.
+
+[01:33:48] Kent Hovind:  
+But we don't know the distance to the stars, number one. Number two, nobody knows what light is. We don't, you know, we don't. Is it a package of energy or, you know, is it a photon or wave or particle? We don't know what it is. We know what it does, and we use it obviously, but we don't know fundamental, you know, give me a jar of it and paint it red kind of stuff. You know, we don't know what it is. Thirdly, I think it's been demonstrated all through history that, especially in the last few hundred years, the speed of light is not proven to be a constant all through time or space or history. At Harvard University, over the last couple of years, they've slowed light down finally to zero. Back in '99, they slowed it down.
 
 [01:34:23] Art Bell:  
 Well, well, let's pickle on that point when we get back. We're at the bottom of the hour. There's some great argument about that, but they really didn't slow it or stop it. That they sort of did a parlor trick that had that effect, but it didn't really happen. Kept going. Basically, the speed of light. Not quite at the speed of light. We will return.

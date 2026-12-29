@@ -1280,7 +1280,7 @@ Can you name them?
 You know, I can name most of them. One is San Diego. One is Seattle, Washington. That whole area is just full of military targets. Another is Norfolk, Virginia, Washington D.C., Kings Bay, Jacksonville, Florida area. Major cluster around Colorado Springs, which has two or three bases, including Cheyenne Mountain. There's Offutt Air Force Base, all the secondary command and control in Nebraska. East of Kansas City is the Whiteman Air Force Base. The B-2 bombers are there. There's Great Falls, Montana, around Malmstrom Airport, Malmstrom Air Force Base, Cheyenne, Wyoming, Warren Air Force Base. Those are the major cities. Which-
 
 [01:36:44] Art Bell:  
-Right. Right now, you're talking to every single one of the cities you just mentioned, every single one of them. So, what do you say to those people?
+All right. Right now, you're talking to every single one of the cities you just mentioned, every single one of them. So, what do you say to those people?
 
 [01:36:54] Joel Skousen:  
 Those people, frankly, need to be out of there if they're listening to me.
@@ -1316,19 +1316,19 @@ Here's something I've always wondered about. Are Russian missiles sufficiently a
 Yes, because in the Nixon administration, we transferred that very accurate technology to them, and that technology transfer has just taken place this year to China as well for the special ball bearing technology, which allowed them to get down within a 100-foot error probable circle.
 
 [01:38:40] Art Bell:  
-All right. Listen, I'm going to ask a selfish, selfish question. In most prophecy, I'm doomed where I live. I live about 65 miles west of Las Vegas in the desert, serious desert. What would you?
+All right. Listen, I'm going to ask a selfish, selfish question. In most prophecy, I'm doomed where I live. I live about 65 miles west of Las Vegas in the desert, serious desert. What would you-
 
 [01:38:59] Joel Skousen:  
-Nevada? Well,
+Area 51?
 
 [01:39:01] Art Bell:  
-Yeah. Mercury test site.
+Well, yeah. Mercury test site.
 
 [01:39:04] Joel Skousen:  
-Uh-huh. So what was wrong?
+Uh-huh.
 
-[01:39:07] Art Bell:  
-Not good.
+[01:39:05] Art Bell:  
+So forth and so on. Not good?
 
 [01:39:08] Joel Skousen:  
 Probably not good. Although they're moving a lot of their secret stuff out of Area 51 now.

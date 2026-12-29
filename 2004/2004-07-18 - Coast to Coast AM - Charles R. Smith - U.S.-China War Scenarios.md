@@ -290,13 +290,25 @@ And we're going to survive it.
 Well, I'm sure the dinosaurs probably said that sort of thing to themselves too. "Look how big we are! What the hell could bother us? We tower over even the trees." Kaboom!
 
 [00:26:47] Caller 5 (James):  
-Well, well, that was an asteroid, wasn't it? I heard you talking about asteroid earlier.
+Well, well, that was an asteroid, wasn't it? I heard you talking about asteroid earlier. But-
 
 [00:26:52] Art Bell:  
-But I'm sure they had that attitude, though. Right?
+But I- I'm sure they had that
+
+[00:26:53] Caller 5 (James):  
+Climate change-
+
+[00:26:54] Art Bell:  
+Attitude, though. Right? Wouldn't they?
 
 [00:26:56] Caller 5 (James):  
-Wouldn't they? I got your idea, but climate change, it comes slowly, and we'll be able to handle it.
+Right. I got your- I got your idea.
+
+[00:26:57] Art Bell:  
+Yeah.
+
+[00:26:57] Caller 5 (James):  
+But climate change, it comes slowly, and we'll- we'll be able to handle it.
 
 [00:27:02] Art Bell:  
 Well, hopefully you're right. The indications are, sir, that the rapidity of the climate change is increasing exponentially. It's getting pretty bad, and we, what you're right about one thing, we'll survive it. But we need to start making adjustments in view of how quickly it's changing, and that means adjustments in where we grow things and recognize what's happening so that we can keep feeding people. That's really important.
@@ -1193,10 +1205,10 @@ Okay, I don't see at this point with what you just described. I don't see how at
 You know, going across that nuke line, even if you have either a superiority or inferiority in weapons, is a big- is a political decision. It's not a military decision.
 
 [01:34:03] Art Bell:  
-Yes.
+Yes. Yes.
 
 [01:34:06] Charles R. Smith:  
-Yes. So so far it's been strictly conventional. In order for us to come forward, we're going to have to confront some of their nuclear-powered submarines. We have submarine and submarine battle. We have surface warship battle. We have air strikes. We have air combat. All this is still non-nuclear.
+So so far it's been strictly conventional. In order for us to come forward, we're going to have to confront some of their nuclear-powered submarines. We have submarine and submarine battle. We have surface warship battle. We have air strikes. We have air combat. All this is still non-nuclear.
 
 [01:34:27] Art Bell:  
 Yeah.
@@ -1625,7 +1637,13 @@ There's an old doctrine that says all we really need would be enough to be the t
 Tripwire.
 
 [02:26:15] Art Bell:  
-Tripwire. Okay, tripwire. Right. Yeah.
+Tripwire. Okay, tripwire.
+
+[02:26:16] Charles R. Smith:  
+Right.
+
+[02:26:17] Art Bell:  
+Yeah.
 
 [02:26:17] Charles R. Smith:  
 And maybe not even that, because once again, as we've put on display here, there's two different types of war to deal with. The actual physical combat of a major war would be fought with our advanced weapons, our air power, as we've witnessed, our naval capability, missiles, Tomahawk, etc. That's the high tech and extremely expensive end. We've seen most of that relieved of its duty in the Middle East. That's why we've been able to do a force restructure pointing towards the Pacific in a deterrence prevention mode. The flip side is the other, garrisoning in Afghanistan or in Iraq? The point there, and I think this is going to be, you'll see this, and over the course of the next few years, is we're going to be turning this back over to the Iraqis to deal with for themselves. It's their country. Us standing around out there is just providing targets. So this manpower problem with the army that they're facing will go away one as we stand down, and two as they begin to gear up because the army never really took this seriously through the 1990s anyway.

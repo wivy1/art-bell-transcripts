@@ -181,11 +181,11 @@ Right.
 [00:35:07] Linda Moulton Howe:  
 And now, I am going to go to William J. Birnes, the writer with Colonel Corso, to explain what was happening at the time that John F. Kennedy was president of the United States for a period of time before he was assassinated, and during those three crucial years, this is William Birnes' analysis of this internecine warfare in the world picture.
 
-[00:35:38] Art Bell:  
-Hi, hi, Rod.
+[00:35:37] Art Bell:  
+All right.
 
-[00:35:39] William J. Birnes:  
-How are you?
+[00:35:38] William J. Birnes:  
+Hi, Art. How are you?
 
 [00:35:40] Art Bell:  
 Mr. Birnes, welcome to the program.
@@ -881,16 +881,19 @@ Well, I think Bill Birnes testified that there was a came out with this. There w
 Cut.
 
 [01:48:44] Philip J. Corso:  
-End the project. But and there's all the photographs. In fact, right here she has writing her hand a book. You know what's a page number?
+End the project. But and there's all the photographs. In fact, right here she has right in her hand a book. Now what's the page number?
 
 [01:48:52] Art Bell:  
-Colonel, why don't you answer the phone to Linda Moulton Howe for just one moment, if you can?
+Colonel, why don't you hand the phone to Linda Howe for just one moment, if you can?
 
 [01:48:56] Philip J. Corso:  
-Yes, sir. Okay, Linda.
+Yes, sir. Okay, Linda, for one minute.
+
+[01:48:58] Linda Moulton Howe:  
+All right.
 
 [01:48:58] Art Bell:  
-All right, Linda. Two things very quickly. One, I'm trying to make sense of all this. The elect, the electromagnetic, the direct energy weapon he mentioned.
+Linda. Two things very quickly. One, I'm trying to make sense of all this. The elect, the electromagnetic, the direct energy weapon he mentioned.
 
 [01:49:09] Linda Moulton Howe:  
 Right.
@@ -1019,10 +1022,10 @@ All right. Is the technology Linda just talked about what we now know as night v
 Yes, yes. It's imaging intensifiers. That's night vision. We call it the night vision lab.
 
 [02:10:01] Art Bell:  
-My mind.
+My, my.
 
 [02:10:01] Philip J. Corso:  
-Bomb dust. It was pioneer's dust and bomb dust. Now to tell you a little story right at the end of what she just read you. General Trudeau called me one day and said, "Here's a new ball. It's a budget of night viewing laboratory. Now you go down with your inspection team, and I took German scientists and engineers and see how they're doing, how they're progressing. If you're happy, give them the budget. So I went to Fort Belvoir, and the colonel received this. Told me you went to accident review. He said we were leery when we heard you were coming down. I told him, “Is my reputation that bad, or am I a hatchet man?” I told him well, in this case, might be a little different. So we had done a good job, and you know, as my German friend, he never smiles, but he smiled, so he liked what he saw. So if we change, I think I'll play Santa Claus. I told him, here's your, take this envelope, it's yours. The decision is left to me to give it to you now. You're doing a good job. He opened it up. It was a $60 million budget. And I told him no. I said now, there's a little hitch to that. You don't get that free. The war's heating up in Vietnam. Give us a night viewing device in three to six months. They did. So that's the real story about the night viewing device and infrared view. And now also to go back beyond this, the Germans had an infrared, which was very good, and we took that. We also did infuse that, and I had a great advantage. Not only did I have the German documents, but I had German scientists who could read it and explain it to me,
+Bomb dust. It was pioneer's dust and bomb dust. Now to tell you a little story right at the end of what she just read you. General Trudeau called me one day and said, "Here's an envelope. It's a budget of night viewing laboratory. Now you go down with your inspection team, and I took German scientists and engineers and see how they're doing, how they're progressing. If you're happy, give them the budget. So I went to Fort Belvoir, and the colonel received this. Told me you went to accident review. He said we were leery when we heard you were coming down. I told him, “Is my reputation that bad, or am I a hatchet man?” I told him well, in this case, might be a little different. So we had done a good job, and you know, as my German friend, he never smiles, but he smiled, so he liked what he saw. So if we change, I think I'll play Santa Claus. I told him, here's your, take this envelope, it's yours. The decision is left to me to give it to you now. You're doing a good job. He opened it up. It was a $60 million budget. And I told him no. I said now, there's a little hitch to that. You don't get that free. The war's heating up in Vietnam. Give us a night viewing device in three to six months. They did. So that's the real story about the night viewing device and infrared view. And now also to go back beyond this, the Germans had an infrared, which was very good, and we took that. We also did infuse that, and I had a great advantage. Not only did I have the German documents, but I had German scientists who could read it and explain it to me,
 
 [02:11:43] Art Bell:  
 Colonel. May I stop you and ask you a question?
