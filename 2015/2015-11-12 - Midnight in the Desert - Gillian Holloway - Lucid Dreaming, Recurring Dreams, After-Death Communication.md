@@ -1613,10 +1613,16 @@ Yeah. Yeah.
 Okay.
 
 [01:46:28] Caller 10 (Deborah Ann):  
-Just wanted to share.
+Well, just wanted to share. Thanks.
 
 [01:46:30] Art Bell:  
-Thanks, Deborah. Thank you very much. Wow, really amazing. Everybody is in on this. There's no question about it.
+Deborah Ann, thank you very much.
+
+[01:46:30] Gillian Holloway:  
+Thank you, Deborah Ann.
+
+[01:46:33] Art Bell:  
+Yep. Wow, really amazing. Everybody is in on this. There's no question about it.
 
 [01:46:38] Art Bell:  
 Let's go to Phoenix on the phone. You're on the air.
@@ -1775,7 +1781,16 @@ Really? So, so are you consciously entering the dream as you're falling asleep? 
 Yes, you are, and you may even feel as though you are pushing through a little bit of a membrane or a little bit of a force field, or as though you're, you know, when Art was talking about that sensation of walking through a wall in an OBE, you might feel a little bit of resistance. That's often described as you push into the dream realm, but if you don't feel it, just imagine it. Just go with it as if you were visualizing it, and you'll get there.
 
 [01:54:52] Caller 12 (Scott):  
-Okay, and is it? I mean, I found keeping a dream diary was for me really the key to getting to where I could become lucid in my dreams. Does it? Do you want? Is there anything like that to do? You know, like if you wake up and you know want to go back into it, should you track that sort of thing too?
+Okay, and is it? I mean, I found keeping a dream diary was for me really the key to getting to where I could become lucid in my dreams. Does it? Do you want? Is there anything like that to do? You know,
+
+[01:55:06] Art Bell:  
+Does it help?
+
+[01:55:07] Gillian Holloway:  
+Mm-hmm.
+
+[01:55:07] Caller 12 (Scott):  
+Like if you wake up and you know want to go back into it, should you track that sort of thing too?
 
 [01:55:14] Gillian Holloway:  
 Just keeping some kind of a dream diary, even once a week, you know, one dream a week, that kind of thing, that's going to help enormously.

@@ -1319,7 +1319,7 @@ No, no, no. You certainly can't. So that's that would be a yes.
 Yes.
 
 [01:42:16] Art Bell:  
-How do you see that? I'm curious. Developing as I mean, we are occupying Iraq. Have we ratcheted up the oil production of Iraq yet? And if not, is it because of all the resistance we're currently meeting, or what?
+Uh-huh. How do you see that, I'm curious, developing as- I mean, we are occupying Iraq. Have we ratcheted up the oil production of Iraq yet? And if not, is it because of all the resistance we're currently meeting, or what?
 
 [01:42:37] Joseph Meyer:  
 Well, I think the answer to that, Art, is twofold. I think number one, you're absolutely right that we are meeting much stiffer resistance a year after the invasion that certainly anyone could have contemplated. But I think more importantly, in the initial first weeks and months of the war, we had a lot of the transmission lines, which are very key to transmitting that oil out of Iraq, destroyed. And those transmission lines will take years to repair in billions of dollars, and the Iraqis destroyed them. So that's the reason I believe we've not seen the oil come out of Iraq that everyone believed we would certainly have.
@@ -1457,7 +1457,7 @@ Oh my!
 Do you know what state had the highest bankruptcy filings? Take a guess.
 
 [01:56:10] Art Bell:  
-Afraid to? I'm afraid to what?
+Afraid to- I'm afraid to. What?
 
 [01:56:12] Joseph Meyer:  
 Utah.

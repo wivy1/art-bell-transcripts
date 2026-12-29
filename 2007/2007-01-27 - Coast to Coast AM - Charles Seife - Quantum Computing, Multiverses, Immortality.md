@@ -414,10 +414,16 @@ And that person would then be aware. That person would be. Well, what would they
 Well, what is consciousness is a central issue. I mean, do you need to have a body, or is a simulacrum of a body necessary? I mean, if your brain is fooled into thinking that there's a body, how is there any difference from actually having a body? We're getting into this Matrix idea. Our brains receive sensory input from nerves that go down our spine and into our extremities. And if you had a device that gave electrical impulses to the spinal cord in the right ways, our brain would think that our hands are receiving input and our hands are moving and touching something.
 
 [00:50:08] Art Bell:  
-But they wouldn't be, though. I mean, it would all be simulation. But here's another idea, and this comes from a recent book I read, and that would be why not keep essentially a recent record of yourself, kind of the way we copy a computer's memory and we have a backup just in case, right, of a system crash. So why not keep a copy a month, no more than a month old, let's say, of all the information in your brain, and then if you die, well, we are pretty close to cloning, right?
+But they wouldn't be, though. I mean, it would all be simulation. But here's another idea, and this comes from a recent book I read, and that would be why not keep essentially a recent record of yourself, kind of the way we copy a computer's memory and we have a backup just in case, right, of a system crash.
+
+[00:50:31] Charles Seife:  
+Mm-hmm.
+
+[00:50:32] Art Bell:  
+So why not keep a copy a month, no more than a month old, let's say, of all the information in your brain, and then if you die, well, we are pretty close to cloning, right?
 
 [00:50:44] Charles Seife:  
-Yes.
+Yes. Yeah.
 
 [00:50:44] Art Bell:  
 So that if you die, you just take that month old information at the most and upload it to the new body.
@@ -815,7 +821,19 @@ All right.
 Yes.
 
 [01:25:22] Art Bell:  
-All right. I'm going to try something out, really weird on you. I didn't mean to interrupt you, but I want you to consider this. We now, in the last, I don't know how long - 20 years, 15 years - there's been finally just about a computer in almost every home. In my home, there are many, many computers. Now, if you sit at a computer and for hours every day, you're exposing your eyes and your brain, therefore, to a certain refresh level, whatever refresh level you've got your computer set at. You're exposing yourself to that. Now, this is a little way out there, but we had this big discussion about something called shadow people on this program. That it's kind of a silly term, perhaps, but these beings that people see, kind of in their peripheral vision, you know, flitting little images of something rushing by that people can't quite make out, but they see it in their peripheral vision. Now, this is something that's come up in recent years since the use of computers. Is it possible that sitting in front of a computer with a different refresh level, sort of tunes? I mean, for example, television. We know that some people can go into epileptic fits because of something shown on TV. So, is it possible that hours and hours in front of a computer, attunes your brain into some kind of different vibrational level?
+All right. I'm going to try something out, really weird on you. I didn't mean to interrupt you, but I want you to consider this.
+
+[01:25:27] Charles Seife:  
+Mm-hmm.
+
+[01:25:28] Art Bell:  
+We now, in the last, I don't know how long - 20 years, 15 years - there's been finally just about a computer in almost every home.
+
+[01:25:38] Charles Seife:  
+Mm-hmm.
+
+[01:25:39] Art Bell:  
+In my home, there are many, many computers. Now, if you sit at a computer and for hours every day, you're exposing your eyes and your brain, therefore, to a certain refresh level, whatever refresh level you've got your computer set at. You're exposing yourself to that. Now, this is a little way out there, but we had this big discussion about something called shadow people on this program. That it's kind of a silly term, perhaps, but these beings that people see, kind of in their peripheral vision, you know, flitting little images of something rushing by that people can't quite make out, but they see it in their peripheral vision. Now, this is something that's come up in recent years since the use of computers. Is it possible that sitting in front of a computer with a different refresh level, sort of tunes? I mean, for example, television. We know that some people can go into epileptic fits because of something shown on TV. So, is it possible that hours and hours in front of a computer, attunes your brain into some kind of different vibrational level?
 
 [01:27:06] Charles Seife:  
 I would think, actually, I mean, and this is a very this is a good point because you know different piece of equipment have different refresh rates and affect people in different ways. And this epileptic thing that you mentioned, the TVs in Japan are much more vulnerable to causing seizures than the TVs in the United States because they're tuned to a different frequency. So there's definitely an effect there. Whether or not it tunes you, I'm not so sure. But what being the skeptic, I would wager that there is a refresh level that our peripheral vision kind of reacts faster than our central vision, and so what happens is you get this effect sometimes with fluorescent lights. Also,

@@ -1369,7 +1369,13 @@ And and and with another hybrid and and and taking a couple of people and and ab
 I wonder if there's any kind of difference or development in the medical community that's been observed, but not necessarily reported on, or anything like that.
 
 [02:23:06] David Jacobs:  
-Right, and that's an excellent question. And what you're dealing with here primarily is is doctors who see anomalies in patients that they have never seen before. If I had a nickel for every time I heard the phrase, you know, I've never seen like this before. It's the first time I've ever seen this. That an abductee that they told, and I was like, "Hey, I could have retired from Temple years ago." But the fact is, though, that they don't take it in context. All they know is they're looking at the strangest kind of scarring, for example, or a scar pattern that exists on both shoulders of a man in a certain kind of circular pattern with dots forming a design on both sides of his shoulders.
+Right, and that's an excellent question. And what you're dealing with here primarily is is doctors who see anomalies in patients that they have never seen before. If I had a nickel for every time I heard the phrase, you know, I've never seen like this before. It's the first time I've ever seen this. That an abductee that they told, and I was like, "Hey, I could have retired from Temple years ago." But the fact is, though, that they don't take it in context. All they know is they're looking at the strangest kind of scarring, for example, or a scar pattern-
+
+[02:23:44] Art Bell:  
+Yes.
+
+[02:23:44] David Jacobs:  
+-that exists on both shoulders of a man in a certain kind of circular pattern with dots forming a design on both sides of his shoulders.
 
 [02:23:53] Art Bell:  
 But trained trained trained very carefully to think in a certain way, they would dismiss any oddity of the pattern. They wouldn't be concerned with that. They'd be concerned with patching it up. I mean,

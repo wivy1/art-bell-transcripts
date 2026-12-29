@@ -1328,7 +1328,13 @@ That's an excellent statement, and I'll tell you why. There are some programs ou
 Many, many, many firefighters died. I think over half the force died.
 
 [02:08:49] Craig O. Thompson:  
-Tremendous loss. Yes. And you know, there's a rule of thumb, and I-and my God, I don't want to have anybody misunderstand this or diminish what they did in any way. But let me just point it out from this particular standpoint, if it were a biological event and they didn't assess the situation first, it could have been even more catastrophic.
+Tremendous loss.
+
+[02:08:50] Art Bell:  
+Yes.
+
+[02:08:50] Craig O. Thompson:  
+And you know, there's a rule of thumb, and I-and my God, I don't want to have anybody misunderstand this or diminish what they did in any way. But let me just point it out from this particular standpoint, if it were a biological event and they didn't assess the situation first, it could have been even more catastrophic.
 
 [02:09:06] Art Bell:  
 Well, they did what they were trained. They did what they were trained to do.

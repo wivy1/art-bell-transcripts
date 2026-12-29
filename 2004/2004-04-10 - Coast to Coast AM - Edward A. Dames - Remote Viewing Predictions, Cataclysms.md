@@ -659,13 +659,13 @@ And this is seriously disturbing stuff. So be warned. If you're easily disturbed
 Aaron was a former student of mine. Is a former student of mine, and he essentially made some decisions that and some choices that I could not support, sustain. So I divorced myself of him.
 
 [01:06:49] Art Bell:  
-He is, he's very interesting, very disturbing, as she said, very disturbing. And actually, he spoke highly of you, Ed.
+Hmm. He is, he is, he's very interesting, very disturbing, as she said, very disturbing. And actually, he spoke highly of you, Ed.
 
 [01:07:01] Edward A. Dames:  
-No, I'm aware of that. I'm just saying he's made some choices that I just can't understand. Yeah.
+No, I'm, I'm, I'm aware of that. I'm just saying he's made some choices that I just can't, I can't-
 
 [01:07:06] Art Bell:  
-Yeah, he's aware of that. He is, he's over there on the kind of the dark side. I mean, most people would say you're kind of on the dark side, Ed. But I mean, for-
+Yeah, yeah, he's, he's aware of that. He is, he's over there on the kind of the dark side. I mean, most people would say you're kind of on the dark side, Ed. But I mean, for-
 
 [01:07:16] Edward A. Dames:  
 We all have a dark and a light side.
@@ -1289,7 +1289,7 @@ Yes, yeah, all that's true. I did. I do. That's what I do. But I-
 Whether or not this you ever knew, you ever heard me say these things before, believed me, or heard Gordon-Michael Scallion speak. Whether or not it was true, you'd still probably be okay, because you've all that you followed that internal compass.
 
 [01:52:55] Art Bell:  
-But how does that necessarily, with a global disaster of these proportions, save?
+But how does that necessarily, with, with a global disaster of these proportions, save me?
 
 [01:53:03] Edward A. Dames:  
 Because the people that don't follow their internal compass need some assistance. I was one of those for many years, so I know. I can put myself back in time and say, you know, I would, how would I feel if someone knew this and didn't say anything to me? That's all, you know, do unto others type of a arrangement.

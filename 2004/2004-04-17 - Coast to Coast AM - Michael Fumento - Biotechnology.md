@@ -1700,7 +1700,7 @@ Absolutely, it is. But again, I'm a science-based writer, not just a science wri
 Okay. I guess that would be under the category of one of the biggest myths about biotechnology.
 
 [02:20:24] Michael Fumento:  
-Oh, Agent Orange has nothing to do with biotech. Just a simpler.
+Oh, Agent Orange has nothing to do with biotech. Just a simpler herbicide.
 
 [02:20:28] Art Bell:  
 Well, well, okay, fine. But let's say a myth. Would you regard that then as a great myth? The fact that Agent Orange is a toxic-

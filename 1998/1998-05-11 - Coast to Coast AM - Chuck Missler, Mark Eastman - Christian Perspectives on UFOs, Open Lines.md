@@ -2452,13 +2452,22 @@ And well, actually, I'm sorry to say the text is from Walt Brown Hydroplate. I u
 I appreciate that. Thank you.
 
 [03:04:58] Caller 15 (Roger):  
-But my question originally was from Loeffler. He had mentioned years ago that all the plants that they find at all the crop circles have been chemically altered. That's right.
+But my question originally was from Loeffler. He had mentioned years ago that all the plants that they find at all the crop circles have been chemically altered.
 
-[03:05:10] Chuck Missler:  
+[03:05:10] Art Bell:  
+That's right.
+
+[03:05:11] Chuck Missler:  
 Yes.
 
-[03:05:11] Caller 15 (Roger):  
-And that hasn't been brought up tonight. All right. Well, let us see it happening. I'd just like you to explain.
+[03:05:12] Caller 15 (Roger):  
+And that hasn't been brought up tonight.
+
+[03:05:14] Art Bell:  
+All right. Well, let- let us-
+
+[03:05:15] Caller 15 (Roger):  
+See it happening. I'd just like you to explain.
 
 [03:05:16] Art Bell:  
 Let us bring it up. Indeed, it is true. Dr. Levengood has been carefully testing and declaring either as fake or legitimate crop circles based on cellular changes that he observes and documents in crop circles. Anybody want to take a shot at crop circles here?

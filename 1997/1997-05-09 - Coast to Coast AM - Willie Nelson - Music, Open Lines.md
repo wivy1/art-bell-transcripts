@@ -89,13 +89,19 @@ There's a, might as well talk about it. There's been a lot of women in your life
 No, no, I don't. Haven't changed my attitude at all.
 
 [00:07:25] Art Bell:  
-Not at all.
+Not at all, huh?
 
 [00:07:28] Willie Nelson:  
 No, no, that would never happen.
 
 [00:07:31] Art Bell:  
-Then, then how how would you describe it? One of I'll let you. One of admiration. Admiration. I feel exactly the same way.
+Then, then how how would you describe it? One of- I'll let you-
+
+[00:07:34] Willie Nelson:  
+One of admiration.
+
+[00:07:35] Art Bell:  
+Admiration. I feel exactly the same way.
 
 [00:07:39] Willie Nelson:  
 Yeah.

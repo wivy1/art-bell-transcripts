@@ -46,7 +46,25 @@ You know, let me tell you a little story back, now.
 Okay.
 
 [00:12:37] Art Bell:  
-I saw a movie the other night. I can't recall the name of it, unfortunately. Now a million people will send it to me, but it was about a man who went to work in a morgue, and he was a guard in the morgue, and he would have his little guard desk, and he'd have his little - you know, guards have keys, and they have to make the rounds and turn the key so that the owner knows they really made their assigned rounds at night. And he had a desk and a work station when he wasn't having to make his rounds, and there was this red light behind him. And in the morgue, they would have the bodies all lined up on these cots covered with sheets in a cold, what's called a cold room. But above each body, there was a pull cord. You know, a cord you could pull.
+I saw a movie the other night. I can't recall the name of it, unfortunately. Now a million people will send it to me, but it was about a man who went to work in a morgue.
+
+[00:12:48] Caller 1 (Carrie):  
+Uh-huh.
+
+[00:12:49] Art Bell:  
+And he was a guard in the morgue.
+
+[00:12:53] Caller 1 (Carrie):  
+Mm-hmm.
+
+[00:12:54] Art Bell:  
+And he would have his little guard desk, and he'd have his little - you know, guards have keys, and they have to make the rounds and turn the key so that the owner knows they really made their assigned rounds at night. And he had a desk and a work station when he wasn't having to make his rounds, and there was this red light behind him. And in the morgue, they would have the bodies all lined up on these cots covered with sheets in a cold, what's called a cold room.
+
+[00:13:25] Caller 1 (Carrie):  
+Mm-hmm.
+
+[00:13:26] Art Bell:  
+But above each body, there was a pull cord. You know, a cord you could pull.
 
 [00:13:33] Caller 1 (Carrie):  
 Just in case.
@@ -751,7 +769,13 @@ Well, yeah, you know
 You're- That's like you're really inviting it.
 
 [00:54:38] Caller 7 (Paul):  
-Well, yeah, that's what I like. I didn't take part. I sat off in the corner, going, "No, I just this isn't for me." Besides, I didn't really believe in that stuff at the time. After that I really changed. Halfway through the séance, I kept hearing these strange noises, and we were sitting in his basement, and they just kept going, “Stop making noises!” And I was like, “Well, it's not me.” They're like, “Yeah, sure, just shut up.” We're trying to get a hold of this ghost, and all of a sudden, I something made me look off in the corner. He had an old TV that his dad was going to throw out, sitting in the corner. Well, when I looked, I noticed it started to glow.
+Well, yeah, that's what I like. I didn't take part. I sat off in the corner, going, "No, I just this isn't for me."
+
+[00:54:45] Art Bell:  
+Uh-huh.
+
+[00:54:46] Caller 7 (Paul):  
+Besides, I didn't really believe in that stuff at the time. After that I really changed. Halfway through the séance, I kept hearing these strange noises, and we were sitting in his basement, and they just kept going, “Stop making noises!” And I was like, “Well, it's not me.” They're like, “Yeah, sure, just shut up.” We're trying to get a hold of this ghost, and all of a sudden, I something made me look off in the corner. He had an old TV that his dad was going to throw out, sitting in the corner. Well, when I looked, I noticed it started to glow.
 
 [00:55:17] Art Bell:  
 Mm.
@@ -782,6 +806,12 @@ Well, I mean, yeah, but what about the television? You said the television-
 
 [00:56:09] Caller 7 (Paul):  
 Oh, they all saw the TV explode. His mom came downstairs yelling, "What happened?" We were just not saying. Like I couldn't tell her. Well, there was someone on top of the TV made it blow up.
+
+[00:56:21] Art Bell:  
+Mm-hmm.
+
+[00:56:23] Caller 7 (Paul):  
+And-
 
 [00:56:23] Art Bell:  
 First of all, a television under no circumstance sitting there sedentary, not plugged in. Televisions do not explode. Period.
@@ -817,7 +847,13 @@ Oh, that's what I've thought. And the thing is, though, like I said, I'm not afr
 Maybe you should be afraid.
 
 [00:57:32] Caller 7 (Paul):  
-Well, everyone says that, but I don't know. Like I said, there's something about him doesn't seem to be scary. He just seems to be there. He doesn't seem to be presenting any harm to me.
+Well, everyone says that, but I don't know. Like I said, there's something about him doesn't seem to be scary.
+
+[00:57:39] Art Bell:  
+Uh-huh.
+
+[00:57:40] Caller 7 (Paul):  
+He just seems to be there. He doesn't seem to be presenting any harm to me.
 
 [00:57:47] Art Bell:  
 Uh huh. I mean, you've got to consider that he's there for a reason.
@@ -2062,7 +2098,7 @@ Yeah, especially at night they have vampire tours now.
 Vampire tours?
 
 [02:11:26] Caller 20:  
-In the French Quarter. You can take a vampire tour. You can take haunted, you know, mansion tours.
+Uh-huh. In the French Quarter. You can take a vampire tour. You can take haunted, you know, mansion tours.
 
 [02:11:32] Art Bell:  
 I absolutely am coming to New Orleans.
@@ -2227,7 +2263,7 @@ Okay. She was mad. You could tell she was just mad.
 Yeah.
 
 [02:22:51] Caller 21 (Kelly):  
-So I'd run upstairs and calm her down, put her back to sleep, and I'd go back down to bed. Well, one particular night it was hot, was just dripping sweat. I got to bed. I told my husband if that booger wakes her up tonight, I'm going to be so mad. He's going to get it. You know. I don't know what. How do you get a ghost? So she woke him up, or he woke her up. And at 12:26, I go up the stairs. I'm trying to calm her down. I'm ripping this ghost a new butt. And I finally get her calmed down. I go back downstairs. I'm even more dripping wet because of the heat from upstairs, and I'm tossing and turning, trying to go back to sleep. And all of a sudden, I feel this, like, cool fingers go across my neck. And I was turning around to, you know, ask my husband what he did that for, and he's rolled over on his other side, sound asleep.
+So I'd run upstairs and calm her down, put her back to sleep, and I'd go back down to bed. Well, one particular night it was hot, was just dripping sweat. I got to bed. I told my husband if that booger wakes her up tonight, I'm going to be so mad. He's going to get it. You know. I don't know what. How do you get a ghost, right? So she woke him up, or he woke her up. And at 12:26, I go up the stairs. I'm trying to calm her down. I'm ripping this ghost a new butt. And I finally get her calmed down. I go back downstairs. I'm even more dripping wet because of the heat from upstairs, and I'm tossing and turning, trying to go back to sleep. And all of a sudden, I feel this, like, cool fingers go across my neck. And I was turning around to, you know, ask my husband what he did that for, and he's rolled over on his other side, sound asleep.
 
 [02:23:45] Art Bell:  
 Oh my!
@@ -2260,7 +2296,13 @@ Where are you?
 I'm from Redding, California.
 
 [02:26:07] Art Bell:  
-Redding, California. All right, you've been having some earthquakes up there, haven't you?
+Redding, California.
+
+[02:26:08] Caller 22 (Heidi):  
+Mm-hmm.
+
+[02:26:09] Art Bell:  
+All right, you've been having some earthquakes up there, haven't you?
 
 [02:26:11] Caller 22 (Heidi):  
 Oh yeah, yes I have.

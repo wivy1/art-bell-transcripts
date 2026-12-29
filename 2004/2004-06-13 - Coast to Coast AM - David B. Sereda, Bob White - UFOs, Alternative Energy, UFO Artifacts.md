@@ -1667,7 +1667,13 @@ Now, before we go to Mexico again, let's go to. Okay, Dan Aykroyd was producing 
 Yeah, and everybody will recall I had Dan Aykroyd on the show with you as well.
 
 [01:30:24] David B. Sereda:  
-That was December 5th, 2001. So then, what happens is Aykroyd tells me in the interview the other day I was interviewing him on the set, and he said within 24 hours he was standing outside during one of the breaks, and Oberg, he said, was very disturbed by Steven Greer, the fact that he had so many credible, you know, Air Force pilots and astronauts like Cooper testifying to having seen UFOs. Aykroyd said he was on his cell phone. This is kind of funny. He was talking to Britney Spears, and he turned and looked, and he saw a black sedan, long sedan with men standing outside, black sunglasses, black suits, and with these earpieces in. And he said they beckoned him with a look of total intimidation. And then Britney said something to him. He said he turns his head.
+That was December 5th, 2001. So then, what happens is Aykroyd tells me in the interview the other day I was interviewing him on the set, and he said within 24 hours he was standing outside during one of the breaks, and Oberg, he said, was very disturbed by Steven Greer, the fact that he had so many credible, you know, Air Force pilots and astronauts like Cooper
+
+[01:30:47] Art Bell:  
+Oh yes.
+
+[01:30:47] David B. Sereda:  
+Testifying to having seen UFOs. Aykroyd said he was on his cell phone. This is kind of funny. He was talking to Britney Spears, and he turned and looked, and he saw a black sedan, long sedan with men standing outside, black sunglasses, black suits, and with these earpieces in. And he said they beckoned him with a look of total intimidation. And then Britney said something to him. He said he turns his head.
 
 [01:31:13] Art Bell:  
 You mean like want to take a ride?

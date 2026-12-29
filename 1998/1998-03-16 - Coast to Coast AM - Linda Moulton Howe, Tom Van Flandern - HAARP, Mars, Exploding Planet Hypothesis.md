@@ -448,8 +448,8 @@ I know this is a very contentious issue with your colleagues. Are you beginning 
 [01:03:21] Tom Van Flandern:  
 Yes, well there are a lot of specific questions that arise. There is no one objection to the idea that has persisted over the years. Each objection that has been raised has been answered, and as a result, papers on the subject have passed peer review and are in the technical literature. Even though they always get a lot of criticism in the review process.
 
-[01:03:48] Art Bell:  
-Very interesting. Now, would it be possible that something could collide with our Earth that would have the same rough effect on our atmosphere as whatever hit Mars had on that atmosphere?
+[01:03:46] Art Bell:  
+Mm-hmm. Very interesting. Now, would it be possible that something could collide with our Earth that would have the same rough effect on our atmosphere as whatever hit Mars had on that atmosphere?
 
 [01:04:03] Tom Van Flandern:  
 Well, to lose 99% of your atmosphere would require a blast relatively close by.
@@ -484,8 +484,8 @@ Now, if it hit water, something 5 miles wide, what would happen? Say it came dow
 [01:05:52] Tom Van Flandern:  
 Well, it would still churn up a lot of debris into the atmosphere because the oceans itself are barely 5 miles thick in places. But of course, the principal thing is going to do is cause a huge tidal wave to sweep over the coastal regions of all the continents.
 
-[01:06:17] Art Bell:  
-So, depending on the size of what hit us, if we were hit, most of the plant and animal life on Earth could go the way of the dinosaurs.
+[01:06:15] Art Bell:  
+Mm-hmm. So, depending on the size of what hit us, if we were hit, most of the plant and animal life on Earth could go the way of the dinosaurs.
 
 [01:06:29] Tom Van Flandern:  
 Yes, that's true. If something as large as 5 to 10 miles were to hit Earth today, we'd be in serious trouble as far as the biosphere goes. Luckily, impacts of objects that large are in the category of one every 50 million years or so on average. So I don't think that impacts that big are something that we ought to stay up nights worrying about because, first, the impacts are very rare, and second, objects that large, we have probably discovered most of by now.

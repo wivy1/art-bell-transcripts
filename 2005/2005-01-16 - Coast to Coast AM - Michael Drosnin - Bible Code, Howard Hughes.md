@@ -863,7 +863,13 @@ I guess.
 Which is to try to avoid at all costs taking the responsibility for dealing with a terrible can of worms. The CIA and the FBI, at the highest levels, made the decision that they didn't want to open the can of worms because if they opened it, they had to deal with it. They had no choice under law. Whereas if I opened it, they didn't have to deal with it, and they didn't.
 
 [01:37:57] Art Bell:  
-And plus, they can deny it, of course. Deniability. I mean, well, I mean, they easily not easily.
+And plus, they can deny it, of course. Deniability. I mean, well, I mean, they can...
+
+[01:38:01] Michael Drosnin:  
+Not easily.
+
+[01:38:03] Art Bell:  
+Not easily.
 
 [01:38:04] Michael Drosnin:  
 No one ever denied one word in my book, Citizen Hughes. No one.
@@ -971,7 +977,13 @@ Well, then why would he be there?
 Well, one might say if you're going to hide out from the world, why the Las Vegas Strip? I mean, the most garish place in the universe, the most public place.
 
 [01:45:06] Art Bell:  
-One is asking, why there? Why? Yes, why?
+One is asking, why?
+
+[01:45:07] Michael Drosnin:  
+Why there?
+
+[01:45:08] Art Bell:  
+Why? Yes, why?
 
 [01:45:09] Michael Drosnin:  
 And the only answer is -

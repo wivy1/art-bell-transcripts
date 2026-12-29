@@ -539,7 +539,13 @@ Oh yes. In fact, some of that's mentioned in the book, and I described the extra
 So technically, he was part of the craft.
 
 [00:46:46] Philip J. Corso:  
-Yes, he was part of the craft. Aha! And he was the guidance system.
+Yes, he was part of the craft.
+
+[00:46:49] Art Bell:  
+Aha!
+
+[00:46:50] Philip J. Corso:  
+And he was the guidance system.
 
 [00:46:54] Art Bell:  
 Colonel, Colonel, Colonel, if I may, how did they make that determination? In other words, all they had, or maybe I'm wrong, was dead bodies. Did they have any live?

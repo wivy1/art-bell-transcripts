@@ -982,7 +982,13 @@ Uh-huh.
 I haven't focused or meditated on something like that, and I'd say a good three years.
 
 [00:46:14] Art Bell:  
-Well, you know what that does? Yeah, it opens the door. You've got that right. All right, thank you very much. I appreciate the story. Yes, well, the combination of your participation in the experiment, and listening to Evelyn Paglini, and being in the state that you were in, without getting a lot of sleep, really had you totally open to this sort of thing. Now, bear in mind, everybody, that generally when there is a ghost seeing, if you are able to record it, you will record a significant electromagnetic phenomena associated with an appearance or an occurrence. And a sufficiently large electromagnetic phenomena would affect the electrical circuits that surround you. Bear in mind, you know, the way it happened: first one room, and then another room, then back to the other room. Pretty strange. Wildcard line. You're on the air.
+Well-
+
+[00:46:14] Caller 9 (Melanie):  
+And it opened the door.
+
+[00:46:15] Art Bell:  
+You know what that does? Yeah, it opens the door. You've got that right. All right, thank you very much. I appreciate the story. Yes, well, the combination of your participation in the experiment, and listening to Evelyn Paglini, and being in the state that you were in, without getting a lot of sleep, really had you totally open to this sort of thing. Now, bear in mind, everybody, that generally when there is a ghost seeing, if you are able to record it, you will record a significant electromagnetic phenomena associated with an appearance or an occurrence. And a sufficiently large electromagnetic phenomena would affect the electrical circuits that surround you. Bear in mind, you know, the way it happened: first one room, and then another room, then back to the other room. Pretty strange. Wildcard line. You're on the air.
 
 [00:47:21] Caller 10 (Paul):  
 Good morning, Art. Happy Halloween.
@@ -1666,7 +1672,13 @@ I didn't used to, but there's another. Can I tell you something else real quick?
 Real quick.
 
 [01:17:10] Caller 15 (Heather):  
-I was in my apartment one time and I was sitting there. It was 8:30 at night and I was reading a book. It was I mean, I was wide awake. Okay, and my boyfriend was in the living room watching TV. And I looked down at the end of my bed, and something I couldn't see it. Four little paw prints jump up on the bed like a kitten or a puppy. Starts running towards me, and right when it got to my leg, it disappeared. I go, "What the hell is that?" So I know that wasn't a person. It's obviously a little animal. So I'm assuming that. I guess they do. I mean, I don't know if they have souls. I really don't think they do. But I can. I. I don't know. I don't know. Maybe. Maybe animals are like that too. They don't know if they're dead or not. Maybe they do. Has nine lives.
+I was in my apartment one time and I was sitting there. It was 8:30 at night and I was reading a book. It was I mean, I was wide awake. Okay, and my boyfriend was in the living room watching TV. And I looked down at the end of my bed, and something I couldn't see it. Four little paw prints jump up on the bed like a kitten or a puppy. Starts running towards me, and right when it got to my leg, it disappeared. I go, "What the hell is that?" So I know that wasn't a person. It's obviously a little animal. So I'm assuming that. I guess they do. I mean, I don't know if they have souls. I really don't think they do. But I can. I. I don't know. I don't know. Maybe. Maybe animals are like that too. They don't know if they're dead or not.
+
+[01:17:43] Art Bell:  
+Maybe they don't.
+
+[01:17:43] Caller 15 (Heather):  
+Especially a cat that has nine lives.
 
 [01:17:44] Art Bell:  
 All right. Thanks for the story.

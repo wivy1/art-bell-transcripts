@@ -410,7 +410,7 @@ Yes, yes, I have, Richard. This is the heaviest year for crop circles in the his
 And they are
 
 [00:27:37] Art Bell:  
-Most unreported, and they are complex. They are incredibly-
+And the most unreported, and they are complex. They are incredibly-
 
 [00:27:43] Richard C. Hoagland:  
 And they're a tour de force of hyperdimensional physics.
@@ -1400,7 +1400,19 @@ Whereas the average businessman who would decide to take this route without your
 They might very well do that, and that's one of the reasons that we wrote the book for small and medium-sized companies as well, because the large guys have got the bodacious bucks that they can put into a business intelligence organization. Whereas our approach to it is helping small and medium-sized companies as well as larger ones understand how much information is already inside the company.
 
 [01:50:05] Art Bell:  
-Without going into details, I have a sponsor as a friend of mine, Bob Crane, C. Crane Company, and he has invented a number of proprietary products, things that he invented or that I helped him invent, one way or the other, they were invented and they have been ravaged. I mean, stolen and ideas ripped off, and on and on and on and on. And it's something he's faced. He's a what I would call somewhere between, probably now, a medium-sized company. When I first met him, he was, you know, in his kitchen putting things together to sell. He's now at least a medium-sized company, and he's really, really got problems of the sort you're talking about.
+Without going into details, I have a sponsor as a friend of mine, Bob Crane, C. Crane Company, and he has invented a number of proprietary products,
+
+[01:50:15] John A. Nolan:  
+Sure.
+
+[01:50:16] Art Bell:  
+things that he invented or that I helped him invent, one way or the other,
+
+[01:50:19] John A. Nolan:  
+Right.
+
+[01:50:19] Art Bell:  
+They were invented and they have been ravaged. I mean, stolen and ideas ripped off, and on and on and on and on. And it's something he's faced. He's a what I would call somewhere between, probably now, a medium-sized company. When I first met him, he was, you know, in his kitchen putting things together to sell. He's now at least a medium-sized company, and he's really, really got problems of the sort you're talking about.
 
 [01:50:50] John A. Nolan:  
 Sure.
@@ -1607,7 +1619,19 @@ From the movie The Conversation. So it's not a new treatment, but rather an olde
 Well, wasn't there an incident in which back during the kidnappings in Iran and so forth and so on, where some Russians were kidnapped, and I seem to recall the Russian intelligence services sent a whole bunch of body parts back to family members, to the kidnappers, and
 
 [02:09:48] John A. Nolan:  
-Indeed, and that was always a very profound lesson to get seven of your brother's fingers to somebody who was doing that. Yeah, the Russians were not going to play the games. The Israelis don't play the game very much. I mean, they play by their own rules. And you know, we might say, "Please let our people go. Please let our people go. We're going to file a diplomatic protest. We're going to send you a diplomatic note." Well, you know, that really doesn't bother a whole lot of people. What bothers them is if somebody takes directed actions against them, such as exactly the case that you just described, where the Iranians, the new Iranians, stopped doing dastardly things to the Russians because they knew that the price they'd have to pay was just not a satisfactory price.
+Indeed, and that was always a very profound lesson to get seven of your brother's fingers to somebody who was doing that. Yeah, the Russians were not going to play the games. The Israelis don't play the game very much. I mean, they play by their own rules. And you know, we might say, "Please let our people go. Please let our people go. We're going to file a diplomatic protest. We're going to send you a diplomatic note." Well, you know, that really doesn't bother a whole lot of people. What bothers them is if somebody takes directed actions against them, such as
+
+[02:10:26] Art Bell:  
+That's right.
+
+[02:10:27] John A. Nolan:  
+exactly the case that you just described,
+
+[02:10:29] Art Bell:  
+Yes.
+
+[02:10:30] John A. Nolan:  
+where the Iranians, the new Iranians, stopped doing dastardly things to the Russians because they knew that the price they'd have to pay was just not a satisfactory price.
 
 [02:10:41] Art Bell:  
 Yeah, limbs coming back. Yep. All right. Then he goes on here a little more mundane and down the alley of your book here. How easy is it? He asks for contract security officers or janitors even to get secret information for companies who are the targets. Who are the targets?

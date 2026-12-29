@@ -1422,13 +1422,19 @@ Yes, sir.
 Ah, that's pretty scary.
 
 [01:25:04] Caller 27 (Steve):  
-Yes, it was. I woke up from that dream. Literally, I mean, it was so realistic. And I said, "Yep, something big time is going to happen there." So. Wow. But listen, the best to you and your new family. I'm so happy for you.
+Yes, it was. I woke up from that dream. Literally, I mean, it was so realistic. And I said, "Yep, something big time is going to happen there." So.
+
+[01:25:13] Art Bell:  
+Wow.
+
+[01:25:13] Caller 27 (Steve):  
+But listen, the best to you and your new family. I'm so happy for you.
 
 [01:25:16] Art Bell:  
 Thank you.
 
 [01:25:17] Caller 27 (Steve):  
-You take care.
+You take care. Happy New Year.
 
 [01:25:18] Art Bell:  
 Thank you so very much, and take care. So Zahi steps down. Okay, that is number 26. Each one gets a number, and we review it a year later. You. Let's see. This will be one of the wild card lines. You're on the air.
@@ -2173,7 +2179,13 @@ In a dream, okay. Well, he's certainly surging away, isn't he?
 Oh, he is.
 
 [01:55:09] Art Bell:  
-And almost amazingly so. So that's an interesting prediction. Mike Huckabee, next president. Yes. Recorded as number 39.
+And almost amazingly so. So that's an interesting prediction. Mike Huckabee, next president.
+
+[01:55:16] Caller 40 (Charles):  
+Yes.
+
+[01:55:16] Art Bell:  
+Recorded as number 39.
 
 [01:55:20] Caller 40 (Charles):  
 Thank you, sir.
@@ -2344,7 +2356,13 @@ Nick.
 Nick. Okay. You have a prediction, I.
 
 [02:01:08] Caller 44 (Nick):  
-I do. Yes. That the United States and the or the international community will boycott the '08 Olympics.
+I do.
+
+[02:01:09] Art Bell:  
+Oop. Yes.
+
+[02:01:10] Caller 44 (Nick):  
+That the United States and the or the international community will boycott the '08 Olympics.
 
 [02:01:19] Art Bell:  
 Oh, really?

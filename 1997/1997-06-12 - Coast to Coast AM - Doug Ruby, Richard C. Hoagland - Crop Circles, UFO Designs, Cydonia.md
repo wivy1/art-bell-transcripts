@@ -151,7 +151,7 @@ Sure.
 That that makes absolute sense.
 
 [00:20:34] Doug Ruby:  
-There was a bonding that took place.
+There was a bonding that took place there.
 
 [00:20:35] Art Bell:  
 A bonding? Yes, I'm sure that's right. And so then you-
@@ -815,11 +815,11 @@ And by taking this long period of time here, we're seeing a tremendous patience,
 [01:37:30] Richard C. Hoagland:  
 Well, it's a respect for who we really are.
 
-[01:37:34] Doug Ruby:  
-Exactly.
+[01:37:35] Doug Ruby:  
+Exactly. Exactly.
 
-[01:37:34] Richard C. Hoagland:  
-Exactly. And the thing that has bothered me so much about a lot of the UFO stuff, which is why I stay light years away from it, except tonight, is that so much of the so-called contact material, the channel material, the whatever you want to call it, has an incredible whining, manipulative tone to it.
+[01:37:37] Richard C. Hoagland:  
+And the thing that has bothered me so much about a lot of the UFO stuff, which is why I stay light years away from it, except tonight, is that so much of the so-called contact material, the channel material, the whatever you want to call it, has an incredible whining, manipulative tone to it.
 
 [01:37:52] Doug Ruby:  
 Yes.
@@ -1929,7 +1929,7 @@ What do they mean when they say four and a little more?
 Four and a little more.
 
 [02:58:31] Caller 16 (Dan):  
-Yeah, because it's $39.95 for 12 issues.
+Yeah, because it's $39.95 for 12 issues, right?
 
 [02:58:34] Art Bell:  
 Oh, foreign? No, they're saying foreign a little more. In other words, outside the country.

@@ -743,7 +743,13 @@ I think they knew prayer worked then too.
 Well, and let's make that.
 
 [00:34:17] Dannion Brinkley:  
-Oh yeah, there's no question about it. The other thing is, I'd like to say this: that absolutely unequivocally, there were existences and civilizations before this one. And that capstone is a machine, and I know this. And why the capstone was supposed to put on at this particular point is because of the solar storms. It would take that electromagnetic energy, diffuse it back into the world, and let it create a pure energy. So as the shift comes, it would be easier or more balanced and harmony in control the solar storms. That's what it was about. Somebody knows that.
+Oh yeah, there's no question about it. The other thing is, I'd like to say this: that absolutely unequivocally, there were existences and civilizations before this one.
+
+[00:34:32] Art Bell:  
+Obviously.
+
+[00:34:33] Dannion Brinkley:  
+And that capstone is a machine, and I know this. And why the capstone was supposed to put on at this particular point is because of the solar storms. It would take that electromagnetic energy, diffuse it back into the world, and let it create a pure energy. So as the shift comes, it would be easier or more balanced and harmony in control the solar storms. That's what it was about. Somebody knows that.
 
 [00:35:01] Art Bell:  
 That could easily be true. I don't discount that thought at all. And the sun has an effect on our weather, which has an effect on the shifts that occur. It all works together. Now, let me turn to Robert for a second. Robert, what are your? You have a late publication, don't you? Two, two. What are they?
@@ -1258,10 +1264,22 @@ That eight hundred number is 800-646-770, 646-77 zero.
 Now wait a minute, you're missing a number. 646-7770, three sevens and a zero. And the other number, the fax line, is 1-888, right, 690-3970. Okay, both of these are available, like right now.
 
 [01:09:51] Robert Ghost Wolf:  
-Yeah, and if they order them through us, they get an autographed copy. Oh, and they're doing all sorts of crazy things down there. I don't know. They're giving everything away down there because of Christmas.
+Yeah, and if they order them through us, they get an autographed copy.
+
+[01:09:54] Art Bell:  
+Oh.
+
+[01:09:55] Robert Ghost Wolf:  
+And they're doing all sorts of crazy things down there. I don't know. They're giving everything away down there because of Christmas.
 
 [01:10:01] Art Bell:  
-I've got a couple of questions, and then we're going to go to the phones. All right. Could these? This is from Plano, Texas, Dave, and it's as good a question as any, considering what we're talking about tonight-the impossibility of it all. Could these artifacts of Robert Ghost Wolf's digs be evidence of time travel?
+I've got a couple of questions, and then we're going to go to the phones.
+
+[01:10:05] Robert Ghost Wolf:  
+Go ahead.
+
+[01:10:05] Art Bell:  
+Um, could these- This is from Plano, Texas, Dave, and it's as good a question as any, considering what we're talking about tonight-the impossibility of it all. Could these artifacts of Robert Ghost Wolf's digs be evidence of time travel?
 
 [01:10:28] Robert Ghost Wolf:  
 I'm going to say that at this point, there's some things that we have not put up here. I mean, like I said, we have over 200 artifacts that I've seen. I have close to 2,000 photographs. There are things there that indicate that that could be a total probability, and then beyond that, we go into a personal understanding, which is that it's totally probable because it happens.

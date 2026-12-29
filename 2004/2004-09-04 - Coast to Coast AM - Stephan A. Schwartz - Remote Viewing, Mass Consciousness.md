@@ -1601,7 +1601,13 @@ You should expect to see in an average remote viewing, just sort of over a perio
 It is possible under controlled conditions to produce a 95% probability of accuracy.
 
 [01:41:01] Art Bell:  
-All right. Well, I was going to say I've had remote viewers on the program who say, look, Art, with a trained remote viewing crew. That means you know six or eight remote viewers who are really good. When they get a certain percentage of agreement among the remote viewers, they put it in the high nineties. Some claim 100% that they just flat can't be wrong past a certain point.
+All right. Well, I was going to say I've had remote viewers on the program who say, look, Art, with a trained remote viewing crew. That means, you know,
+
+[01:41:09] Stephan A. Schwartz:  
+Yeah.
+
+[01:41:09] Art Bell:  
+six or eight remote viewers who are really good. When they get a certain percentage of agreement among the remote viewers, they put it in the high nineties. Some claim 100% that they just flat can't be wrong past a certain point.
 
 [01:41:24] Stephan A. Schwartz:  
 Well, I've never seen 100% accuracy in anything. Certainly not, maybe an individual thing. But what I would say, and I'm willing to back this up with published papers. I mean, anybody's interested can go up to my website and get them.
@@ -2543,10 +2549,16 @@ Yeah.
 Most people who try it, how whatever form they do it with, the first time have a sufficiently positive effect that it demonstrates its reality to them, and they pursue it. That's why it's becoming a- that's why I say it's like a modern mental martial art.
 
 [02:41:40] Art Bell:  
-Well, you're certainly correct. I mean, it wouldn't be growing exponentially if there was nothing to it. Yeah. That's right. That's right.
+Well, you're certainly correct. I mean, it wouldn't be growing exponentially if
+
+[02:41:43] Stephan A. Schwartz:  
+Yeah.
+
+[02:41:43] Art Bell:  
+there was nothing to it. That's a fair- a fair comment.
 
 [02:41:44] Stephan A. Schwartz:  
-I mean, why would people do this? And what's interesting about it is that it has is that the population who are interested in this of practitioners is about fifty-fifty, male and female.
+That's right. I mean, well, why would people do this? And what's interesting about it is that it has is that the population who are interested in this of practitioners is about fifty-fifty, male and female.
 
 [02:41:55] Art Bell:  
 Are we going to have a future world, Stephan, where it is so refined and so many people are doing it that literally it does become the end of secrets?
@@ -2627,10 +2639,16 @@ And-
 Yeah, that's a good comment.
 
 [02:44:15] Art Bell:  
-Yes, it is because I think that you know, number one, it would. Two, really, it would be irresistible for the CIA not to use this, but they blew it wide open and said, "Well, we did, but we're not anymore." I don't know about that. I don't know if they are not.
+Yes, it is because I think that you know, number one, it would. Two, really, it would be irresistible for the CIA not to use this, but they blew it wide open and said, "Well, we did, but we're not anymore." I don't know about that. I don't know if they are not anymore.
 
 [02:44:31] Stephan A. Schwartz:  
-Everybody asks me this question: Is there some part of the government that's doing? All I can tell you is that if they are doing it on such deep background that none of us in the remote viewing community know about it. Because I talk, I know everybody in the community, and well,
+Everybody asks me this question:
+
+[02:44:33] Art Bell:  
+Of course.
+
+[02:44:34] Stephan A. Schwartz:  
+Is there some part of the government that's doing- All I can tell you is, is that if they are doing it on such deep background that none of us in the remote viewing community know about it. Because I talk, I know everybody in the community, and well,
 
 [02:44:49] Art Bell:  
 They probably
@@ -2675,7 +2693,13 @@ Would you say
 Now it's a whole coverall word for anomalous perception?
 
 [02:46:50] Art Bell:  
-Then, like everything else in the world, Stephan, would you say that the successful remote viewers in America and the world are the world's movers, shakers, rich people, and powerful people?
+Then, like everything else in the world, Stephan, would you say that the successful remote viewers in America and the world
+
+[02:46:57] Stephan A. Schwartz:  
+Yeah.
+
+[02:46:58] Art Bell:  
+are the world's movers, shakers, rich people, and powerful people?
 
 [02:47:03] Stephan A. Schwartz:  
 The people who are the best remote viewers, as a group, are accomplished people who have had successful careers in other fields and whose primary self-definition is not that they are remote viewers.

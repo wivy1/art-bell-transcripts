@@ -3420,7 +3420,7 @@ Ah, perhaps you could. I'm sending you a mental communication right now, real ha
 No.
 
 [02:56:48] Art Bell:  
-No. Well, it's saying that we're at a break, and I'm afraid I've got to go. So we'll get. I have to get the rest of that story later. Telepathy. Bottom of the hour, thirty to go. We'll be right back. This is the American CBC Radio Network.
+No. Well, it's saying that we're at a break, and I'm afraid I've got to go. So we'll get- I'll have to get the rest of that story later. Telepathy. Bottom of the hour, thirty to go. We'll be right back. This is the American CBC Radio Network.
 
 [02:57:59] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -3498,16 +3498,22 @@ Okay. I have. I've got what I basically faxed right here, but I. I would much ra
 All right.
 
 [03:01:49] Caller 30 (JJ):  
-Have you heard anything about Soul Hybrid? Have you ever dealt with anything like that on your show? Soul Hybrid. Yeah, or Hybrid Souls.
+Have you heard anything about Soul Hybrid? Have you ever dealt with anything like that on your show?
+
+[03:01:54] Art Bell:  
+Soul Hybrid?
+
+[03:01:56] Caller 30 (JJ):  
+Yeah, or Hybrid Souls, rather.
 
 [03:01:57] Art Bell:  
 Hybrid Souls.
 
 [03:01:58] Caller 30 (JJ):  
-Yeah. No.
+Yeah.
 
-[03:02:05] Art Bell:  
-I don't think so.
+[03:02:03] Art Bell:  
+No, I don't think so.
 
 [03:02:06] Caller 30 (JJ):  
 Well, I've got a- I've just created a new Art Bell fan that was wanting me to ask you something about it, and apparently he knows something about this, but it sounds sounds kind of interesting.

@@ -1406,7 +1406,7 @@ No. Why is it hard?
 It's incredibly hard. I have a friend. Actually, he's a psychiatrist and he works with IANDS.
 
 [01:39:03] Art Bell:  
-What about the churches? They ought to be berserk to pay something like this.
+What about the churches? They ought to be berserk to prove something like this.
 
 [01:39:07] Carla Wills-Brandon:  
 Do you know how hard? I have an appendix in the back of my book, and it was for the clergy, for mental health workers, and for the medical community. It was almost impossible for me to get any of these people to sit down and write out the proper way to address and deal with somebody who comes to them sharing a deathbed vision. None of them wanted to do it. I finally got.

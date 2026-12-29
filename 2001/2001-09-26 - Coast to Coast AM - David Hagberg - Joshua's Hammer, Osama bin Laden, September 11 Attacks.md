@@ -579,7 +579,7 @@ Yeah, it's my morning. Listen, believe me, with regard to Joshua's Hammer, when 
 Yeah, I yeah I was amazed when you were telling me where it was. Shame on me! I've never heard of Pahrump,
 
 [00:49:36] Art Bell:  
-Noel Klaus Pahrump,
+Well, close. Pahrump.
 
 [00:49:37] David Hagberg:  
 Pahrump,

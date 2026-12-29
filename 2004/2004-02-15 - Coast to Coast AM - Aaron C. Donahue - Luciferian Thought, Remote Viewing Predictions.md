@@ -2078,7 +2078,19 @@ Yes, it's going to be a future source of nutrition for people, and it's within t
 Uh huh. So there would be the administration of those certainly as well at Camp New World or whatever.
 
 [02:37:40] Aaron C. Donahue:  
-Well, these are just aspects of the camps that I've viewed, and they're perfectly humane. And the now I don’t... Okay, Art, I’m going to say it. We deprogram the religiosity from people. We deprogram Christians and Muslims.
+Well, these are just aspects of the camps that I've viewed, and they're perfectly humane.
+
+[02:37:48] Art Bell:  
+Mm-hmm.
+
+[02:37:48] Aaron C. Donahue:  
+And the- the- it- now I don’t... Okay, Art, I’m going to say it.
+
+[02:37:53] Art Bell:  
+What?
+
+[02:37:53] Aaron C. Donahue:  
+We deprogram the religiosity from people. We deprogram Christians and Muslims and Hindus.
 
 [02:38:00] Art Bell:  
 Take that religion right out of them.

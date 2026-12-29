@@ -761,7 +761,13 @@ That, as I said, his is perhaps a little more intense than most people's. But he
 All right. Whether we're talking about NDEs or out-of-body experiences or remote viewing, are we talking? Do you think about the same realms or perhaps levels of these realms, but sort of in the same area?
 
 [01:35:05] Douglas G. Richards:  
-It all kinds of blend kind of blends together. Yeah. In many ways, it seems to be the same realm in the sense that what you frequently get a lot of the experiences I had reported to me were various mixtures of near death and out of body and mystical experiences and this sort of thing. And people who haven't read all the books often don't know how to label it, so they just describe what happened. And so a typical one that I got several reports of is a woman in childbirth in intense pain, all of a sudden floating above her body, looking down at the body and feeling no pain. And then for some of those people, they pop back into their body, and that's about it. For others, they get closer to death and end up going down the tunnel and seeing the being of light and that sort of thing, and then returning to find out that they almost died in childbirth. And so you'll see things that kind of grade into each other, and then perhaps they had a vision of the doctors and the nurses working on them, and see things that they couldn't possibly have seen from any vantage point except actually being up at the ceiling, showing a kind of remote viewing ability. So, you often see that kind of mixture when people actually report these things, where you can't classify it.
+It all kinds of blend-kind of blends together.
+
+[01:35:07] Art Bell:  
+Together, yeah.
+
+[01:35:08] Douglas G. Richards:  
+In many ways, it seems to be the same realm in the sense that what you frequently get a lot of the experiences I had reported to me were various mixtures of near death and out of body and mystical experiences and this sort of thing. And people who haven't read all the books often don't know how to label it, so they just describe what happened. And so a typical one that I got several reports of is a woman in childbirth in intense pain, all of a sudden floating above her body, looking down at the body and feeling no pain. And then for some of those people, they pop back into their body, and that's about it. For others, they get closer to death and end up going down the tunnel and seeing the being of light and that sort of thing, and then returning to find out that they almost died in childbirth. And so you'll see things that kind of grade into each other, and then perhaps they had a vision of the doctors and the nurses working on them, and see things that they couldn't possibly have seen from any vantage point except actually being up at the ceiling, showing a kind of remote viewing ability. So, you often see that kind of mixture when people actually report these things, where you can't classify it.
 
 [01:36:13] Art Bell:  
 60 Minutes did a really, really, really interesting experiment story about NDEs, and they covered a hospital in which I guess the surgeon was so interested in this that he took a large digital clock and put it at a high location in the operating room, where if somebody were to be hovering on the ceiling, they would be able to see this digital clock, and several, even many people, reported NDEs in that very operating room, but not one of them was able to come back, and even report the fact that they had seen a digital clock strangely way up there, pointed at the ceiling. Now, do you think that would that goes toward disproving that people actually rise above their bodies on these occasions, or do you simply think that it means that the focus is not on such objects, but rather on the experience and the body and all the rest of it, and the last thing they'd be looking for is a digital clock?
@@ -1796,7 +1802,13 @@ I've been listening to your show for about a half a year now, and
 You're still sane.
 
 [03:05:12] Caller 8:  
-Well, no, I'm not. No. That's why I'm calling.
+Well, no, I'm not.
+
+[03:05:13] Art Bell:  
+No?
+
+[03:05:14] Caller 8:  
+That's why I'm calling.
 
 [03:05:15] Art Bell:  
 I see.

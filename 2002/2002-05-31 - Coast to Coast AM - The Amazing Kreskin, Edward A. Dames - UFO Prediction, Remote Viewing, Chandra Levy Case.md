@@ -1499,10 +1499,10 @@ No, it hasn't. I'm really sticking it out this time. Now, if you do the calculat
 Oh, that that is early.
 
 [01:45:42] Edward A. Dames:  
-Yeah, it's early. As early
+Yeah, it's early.
 
 [01:45:44] Art Bell:  
-Early as 2003, and there will be. But you're saying three months' warning. You think you think the public would be aware three months beforehand?
+As early as 2003, and there will be. But you're saying three months' warning. You think you think the public would be aware three months beforehand?
 
 [01:45:54] Edward A. Dames:  
 I think I think that astronomers worldwide, including amateurs, would see this thing and know that it's inbound. But there would be no way, really, because it's such a surprise until the trajectory is-

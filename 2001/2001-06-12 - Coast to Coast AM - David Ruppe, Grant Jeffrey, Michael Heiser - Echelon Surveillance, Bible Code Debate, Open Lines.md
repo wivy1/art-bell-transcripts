@@ -89,7 +89,7 @@ Email.
 Overseas? Sure, it does, absolutely. And you know, if you would speak to U.S. government officials candidly about the capabilities of their collection, as I have, they would tell you, sure, you know, we're bringing in all sorts of things, but we have specific rules designed to prevent illegal or you know improper use of U.S. person information.
 
 [00:17:21] Art Bell:  
-How personally comforted are you by that?
+Mm-hmm. How personally comforted are you by that state-?
 
 [00:17:26] David Ruppe:  
 Well, that's a very good question because ultimately it comes down to trust, and you know that's what they say. They say, look, you know, we train our people so that they don't, you know, deviate from the regulations, and we have oversight within the federal government, within the Congress. But you know, ultimately, it's you know, day to day they're making decisions about you know which information to keep and which information not to keep.

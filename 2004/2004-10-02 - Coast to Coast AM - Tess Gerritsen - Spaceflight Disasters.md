@@ -151,7 +151,13 @@ Right. You know, from an idealistic point of view, Art, and we talk a lot, or ra
 Absolutely.
 
 [00:28:30] Caller 2:  
-And you know, it just always idealistically, it always irks me when I hear about human beings vying for more control of the Earth, especially in an ecosystem as fragile as, as you know, the North Pole. You know, looking for resources and stuff buried beneath. I mean, it could eventually, you know, digging under the ice or doing whatever could, you know, contribute to a lot of these Earth changes and just sort of the negative effect that we have on the planet as a species.
+And you know, it just always idealistically, it always irks me when I hear about human beings vying for more control of the Earth, especially in an ecosystem as fragile as, as you know, the North Pole. You know, looking for resources and stuff buried beneath. I mean,
+
+[00:28:51] Art Bell:  
+Yep.
+
+[00:28:52] Caller 2:  
+it could eventually, you know, digging under the ice or doing whatever could, you know, contribute to a lot of these Earth changes and just sort of the negative effect that we have on the planet as a species.
 
 [00:29:03] Art Bell:  
 Well, all right, let's just for grins, right now, let us say there is a land connection between Greenland and the North Pole. Would that, for you, make Denmark's case that they basically own it?
@@ -181,7 +187,13 @@ I don't necessarily agree with that.
 All right. Thank you very much. It'll be interesting to see how the rest of you feel about that. Denmark, however, absolutely thinks that it may be theirs, and I suppose if there is a land connection, I suppose they really could make that claim. I wonder how the rest of the world would react. East of the Rockies, you're on the air. Hello.
 
 [00:30:06] Caller 3:  
-Hello. Yeah, talking about propaganda and propagandizing population on different issues. I know you've covered the topic once in a while.
+Hello. Yeah, talking about propaganda and propagandizing population
+
+[00:30:10] Art Bell:  
+Sure.
+
+[00:30:10] Caller 3:  
+on different issues. I know you've covered the topic once in a while.
 
 [00:30:15] Art Bell:  
 You bet.
@@ -624,7 +636,13 @@ No. So you need two different sets of tools because you know they're using milli
 Well, now where's the international cooperation there?
 
 [00:55:58] Tess Gerritsen:  
-I think that they're trying to be sensitive to the cultural differences, but you know we shouldn't cut down the Russians. They actually managed to have quite an impressive space program on a very tight budget.
+I think that they're trying to be sensitive to the cultural differences, but you know we shouldn't cut down the Russians. They actually managed to have quite an impressive space program
+
+[00:56:09] Art Bell:  
+Oh, yes.
+
+[00:56:09] Tess Gerritsen:  
+on a very tight budget.
 
 [00:56:11] Art Bell:  
 Oh, indeed, so boy, they stayed up there for incredible amounts of time.
@@ -1619,7 +1637,13 @@ Could potentially break out with as much proportion as in Kosovo.
 Yes, I mean we have the same human beings have the same genetics everywhere.
 
 [01:57:41] Art Bell:  
-Your website does demonstrate that you have high interest in the weird. Now, the morbid, perhaps even.
+Your website does demonstrate that you have high interest in the weird. Now,
+
+[01:57:45] Tess Gerritsen:  
+Yes, I do.
+
+[01:57:46] Art Bell:  
+the morbid, perhaps even.
 
 [01:57:49] Tess Gerritsen:  
 Well, I think I'm interested in things that other people are fascinated by. You know, for instance, just my most recent book before Body Double was The Sinner about leprosy.
@@ -2453,7 +2477,13 @@ Oh, man could come up with truly horrifying things. We could make if we wanted t
 I hope you're right. Wildcard line, you're on the air with Dr. Gerritsen. Hi.
 
 [02:43:44] Caller 13 (Orville):  
-Yes. Hi, Art. Excellent show tonight. This is Orville calling from Miami, Florida. I listen to you on Winc 610 radio.
+Yes. Hi, Art. Excellent show tonight.
+
+[02:43:46] Art Bell:  
+Thank you.
+
+[02:43:47] Caller 13 (Orville):  
+This is Orville calling from Miami, Florida. I listen to you on WINZ 610 radio.
 
 [02:43:51] Art Bell:  
 Way to go.

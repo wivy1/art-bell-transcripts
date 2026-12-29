@@ -791,7 +791,13 @@ You know, it's very important to remember as you're doing now the good side of t
 A very important tool, Lauren. It's you notice you don't have people going door to door anymore selling encyclopedias. One of the reasons for that is because the encyclopedias in the little box there, you go to Google and you can find out about anything in the world. The importance of this is can't be calculated.
 
 [01:11:56] Lauren Weinstein:  
-Kids are growing up now who will never have known a world where you couldn't get the answer to almost any question a couple of seconds away at a screen sitting in their bedroom.
+Kids are growing up now who will never have known a world where you couldn't get the answer to almost any question-
+
+[01:12:03] Art Bell:  
+That's right.
+
+[01:12:04] Lauren Weinstein:  
+A couple of seconds away at a screen sitting in their bedroom.
 
 [01:12:07] Art Bell:  
 Yes, sir.
@@ -1073,10 +1079,10 @@ Well, the incremental cost of long distance now is rapidly going down to zero, e
 Okay, this is an interesting era. We live in an era when you know people drive airplanes into buildings, and terrorists have networks. And these networks, it seems to me, Lauren, would find the internet the ideal tool to communicate with each other and plan their terrorism, wouldn't you think?
 
 [01:33:00] Lauren Weinstein:  
-You would think so, wouldn't you?
+You would think so, wouldn't you? Yeah.
 
 [01:33:02] Art Bell:  
-So I'm sure if Lauren and Art can figure that out, our government can too. And so, where are we with what's being watched on the internet? In other words, how carefully is the internet monitored? If I send a message, what are my expectations of privacy, Lauren?
+Mm. So I'm sure if Lauren and Art can figure that out, our government can too. And so, where are we with what's being watched on the internet? In other words, how carefully is the internet monitored? If I send a message, what are my expectations of privacy, Lauren?
 
 [01:33:25] Lauren Weinstein:  
 If you send an unencrypted message,

@@ -893,7 +893,13 @@ Let me answer this kind of indirectly.
 Okay.
 
 [01:01:16] Whitley Strieber:  
-We will not be able to understand a predator that preys on mankind any better than a gazelle can understand a pack of lions. The lions make the gazelle nervous.
+We will not be able to understand a predator that preys on mankind any better than a gazelle can understand a pack of lions.
+
+[01:01:31] Art Bell:  
+Uh-huh.
+
+[01:01:31] Whitley Strieber:  
+The lions make the gazelle nervous.
 
 [01:01:35] Art Bell:  
 Yes.

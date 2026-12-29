@@ -1361,7 +1361,19 @@ That El-Baz be hired. Ed Nixon was Richard Milhouse Nixon's brother.
 No kidding.
 
 [01:37:01] Richard C. Hoagland:  
-The man who ended Apollo abruptly after six missions. And Farouk El-Baz's brother is currently on the senior staff of Hosni Mubarak, the current president of Egypt. Do you begin to get the picture?
+The man who ended Apollo abruptly after six missions.
+
+[01:37:09] Art Bell:  
+Huh.
+
+[01:37:11] Richard C. Hoagland:  
+And Farouk El-Baz's brother is currently on the senior staff of Hosni Mubarak, the current president of Egypt.
+
+[01:37:21] Art Bell:  
+Hmm.
+
+[01:37:22] Richard C. Hoagland:  
+Do you begin to get the picture?
 
 [01:37:24] Art Bell:  
 I do.

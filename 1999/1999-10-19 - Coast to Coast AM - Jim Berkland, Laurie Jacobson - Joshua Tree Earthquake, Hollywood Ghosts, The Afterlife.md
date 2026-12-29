@@ -942,7 +942,19 @@ Yes, yes.
 If it gets a year or two old, it gets torn down.
 
 [01:09:22] Laurie Jacobson:  
-And I must say, the whole neighborhood gathered around to watch it. I mean, it was a landmark. Everyone knew where Lucy lived. You could always see Lucy pulling out of her house or the kids, and so it was a sad thing. And one of Lucy's friends was driving by, and he saw this house half torn down. You could see inside to some of the rooms where this man had been visiting Lucy. You could see the wallpaper, and he was so startled. He pulled over to the side of the road, and he looked at the house, and peripherally he saw a tall, thin woman walking along the perimeter of the property, also looking at the devastation, and he noticed that she was a redhead, and when she turned around, it was Lucy.
+And I must say, the whole neighborhood gathered around to watch it. I mean, it was a landmark.
+
+[01:09:28] Art Bell:  
+Of course.
+
+[01:09:28] Laurie Jacobson:  
+Everyone knew where Lucy lived.
+
+[01:09:30] Art Bell:  
+Of course.
+
+[01:09:30] Laurie Jacobson:  
+You could always see Lucy pulling out of her house or the kids, and so it was a sad thing. And one of Lucy's friends was driving by, and he saw this house half torn down. You could see inside to some of the rooms where this man had been visiting Lucy. You could see the wallpaper, and he was so startled. He pulled over to the side of the road, and he looked at the house, and peripherally he saw a tall, thin woman walking along the perimeter of the property, also looking at the devastation, and he noticed that she was a redhead, and when she turned around, it was Lucy.
 
 [01:10:15] Art Bell:  
 It was Lucy,
@@ -1350,7 +1362,13 @@ I don't know, but I guess you didn't go back, huh?
 No. That was enough.
 
 [01:45:06] Art Bell:  
-Oh, Laurie, I was sort of joking about the commercial I just had on, but you know, actors and people who perform-they have egos. I should know, right? And pretty big egos. And I have a feeling, just a feeling, since you work with the hauntings that occur in Hollywood. Most specifically, that well, how to present this to you? I talk to a lot of people who talk to me of spiritual things, and they always say that to get in the right state, you must subvert the ego. In almost every discipline you can name, you must subvert your own ego to pass into any sort of different realm or state of consciousness. You must defeat your own ego. People in Hollywood, oh, they have big egos, big egos, and I wonder if that has anything to do with the stubborn sort of behavior that Hollywood ghosts seem to exhibit in sticking around.
+Oh, Laurie, I was sort of joking about the commercial I just had on, but you know, actors and people who perform-they have egos. I should know, right? And pretty big egos. And I have a feeling, just a feeling, since you work with the hauntings that occur in Hollywood. Most specifically, that well, how to present this to you? I talk to a lot of people who talk to me of spiritual things, and they always say that to get in the right state, you must subvert the ego. In almost every discipline you can name,
+
+[01:45:54] Laurie Jacobson:  
+Mm-hmm.
+
+[01:45:54] Art Bell:  
+You must subvert your own ego to pass into any sort of different realm or state of consciousness. You must defeat your own ego. People in Hollywood, oh, they have big egos, big egos, and I wonder if that has anything to do with the stubborn sort of behavior that Hollywood ghosts seem to exhibit in sticking around.
 
 [01:46:23] Laurie Jacobson:  
 Well, I know it does with the ghost of Clifton Webb. Do you remember him?
@@ -1962,7 +1980,13 @@ Thank you for taking my call. Good morning, Laurie.
 Good morning.
 
 [02:34:10] Caller 5 (Amber):  
-I have a question regarding the photos on Art's web page. You mentioned the occupants of the residence are negative. What is negative about them? I mean, are we talking negativity like grumpy Gus or actual negatively evil?
+I have a question regarding the photos on Art's web page. You mentioned the occupants of the residence are negative?
+
+[02:34:18] Laurie Jacobson:  
+Mm-hmm.
+
+[02:34:18] Caller 5 (Amber):  
+What is negative about them? I mean, are we talking negativity like grumpy Gus or actual negatively evil?
 
 [02:34:27] Laurie Jacobson:  
 They are described to me as just not nice people. You can see the house is just a
@@ -2001,13 +2025,13 @@ Is there a woman sitting under that in that photo?
 No, there's a picture so you can see the calendar clearly, and then there's the other picture with the demon.
 
 [02:35:36] Caller 5 (Amber):  
-Oh no, you know what? It is the one. It is the one with the as you say, the 13th century Bohemian demon. Is there's not a woman sitting below that? Maybe it's just the way I'm seeing it.
+Oh no, you know what? It is the one. It is the one with the as you say, the 13th century Bohemian demon. There's not a woman sitting below that?
 
-[02:35:48] Laurie Jacobson:  
-Yeah.
+[02:35:47] Laurie Jacobson:  
+Uh, no.
 
-[02:35:50] Caller 5 (Amber):  
-There, as you said, there seems to be a lot of food and clutter about. Are there several people in the residence?
+[02:35:47] Caller 5 (Amber):  
+Okay. Maybe it's just the way I'm seeing it. There, as you said, there seems to be a lot of food and clutter about. Are there several people in the residence?
 
 [02:35:55] Laurie Jacobson:  
 Yes.
@@ -2082,7 +2106,13 @@ Yes.
 And they wouldn't let us back.
 
 [02:38:38] Art Bell:  
-Yeah. Yes. Well, again, I believe, and I really do, that dealing with this kind of stuff brings it on, and it begs the question of whether the investigator, even some investigators like yourself, are more likely to see or have an experience with what we regard as an entity of some kind, a ghost, if you will. And it's because we deal with this material; we're open to it. It's like using a Ouija board and opening the door. You ever think about that?
+Yeah. Yes. Well, again, I believe, and I really do, that dealing with this kind of stuff brings it on, and it begs the question of whether the investigator, even some investigators like yourself, are more likely to see or have an experience with what we regard as an entity of some kind, a ghost, if you will. And it's because we deal with this material; we're open to it. It's like using a Ouija board and opening the door.
+
+[02:39:10] Laurie Jacobson:  
+Mm-hmm.
+
+[02:39:11] Art Bell:  
+You ever think about that?
 
 [02:39:14] Laurie Jacobson:  
 Well, you know, as many times as I went out, and I was told that I was in the presence of a spirit, and as you know, the psychics could and Barry, they could outline exactly where they felt this energy. I couldn't see or feel anything, and I so wanted to, and I believed. But you know, as one of the psychics said, I just wasn't tuned into the right frequency.
@@ -2517,7 +2547,19 @@ Good morning. I'm fine.
 I wondered how the kitties did in your earthquake.
 
 [03:05:04] Art Bell:  
-Ran like bats out of hell. Oh man, yeah, especially my wild one. I have not seen him move so fast since he's been here. He tore across the room and went into the. He lives half his life in my closet, still.
+Ran like bats out of hell.
+
+[03:05:06] Caller 13:  
+Did they? They come back?
+
+[03:05:07] Art Bell:  
+Oh man, yeah, especially my wild one. I have not seen him move so fast
+
+[03:05:11] Caller 13:  
+Oh.
+
+[03:05:11] Art Bell:  
+Since he's been here. He tore across the room and went into the. He lives half his life in my closet, still.
 
 [03:05:22] Caller 13:  
 At that now, especially.

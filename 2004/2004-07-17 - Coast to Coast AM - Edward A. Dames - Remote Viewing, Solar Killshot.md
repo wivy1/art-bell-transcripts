@@ -1046,7 +1046,13 @@ I don't know. My, I don't know. I honestly don't know.
 I mean, will there be masses of humanity? Masses left, or?
 
 [01:25:22] Edward A. Dames:  
-Well, there'll be relative masses, but there'll be relative masses that don't make it through as well. Oh, all right. For instance, what will happen is for those of you on the dark side of the planet looking at the moon.
+Well, there'll be relative masses, but there'll be relative masses that don't make it through as well, too.
+
+[01:25:29] Art Bell:  
+Oh, all right.
+
+[01:25:30] Edward A. Dames:  
+For instance, what will happen is for those of you on the dark side of the planet looking at the moon.
 
 [01:25:35] Art Bell:  
 Yes, very quickly.

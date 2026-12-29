@@ -1805,10 +1805,22 @@ And we used to play cards near them, and I started noticing after I was exposed 
 Really?
 
 [01:47:51] Caller 11 (Cat):  
-Yeah. And this made the other supervisors a little bit nervous. Shall we say squirrely? Because they didn't want me anywhere near their test equipment.
+Yeah. And this made the other supervisors a little bit, uh-
 
-[01:48:00] Art Bell:  
-Well, I would agree with them.
+[01:47:57] Art Bell:  
+Nervous?
+
+[01:47:57] Caller 11 (Cat):  
+Shall we say squirrely?
+
+[01:47:58] Art Bell:  
+Yeah.
+
+[01:47:58] Caller 11 (Cat):  
+Because they didn't want me anywhere near their test equipment.
+
+[01:48:01] Art Bell:  
+Uh-huh. Well, I would agree with them.
 
 [01:48:03] Caller 11 (Cat):  
 And I still have a little bit of a problem. Batteries still go dead on me. Do not like cordless phones, or I even have trouble with handhelds.

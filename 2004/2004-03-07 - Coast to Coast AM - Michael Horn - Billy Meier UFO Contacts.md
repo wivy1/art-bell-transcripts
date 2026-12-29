@@ -958,7 +958,19 @@ Which one?
 This last attack on Iraq, when the war started, let me not play you know guessing games. It's called shock and awe.
 
 [01:22:36] Art Bell:  
-Shock and awe, and Desert Storm. That's right.
+Shock and awe,
+
+[01:22:37] Michael Horn:  
+If you-
+
+[01:22:37] Art Bell:  
+and Desert Storm.
+
+[01:22:38] Michael Horn:  
+That's right.
+
+[01:22:38] Art Bell:  
+Yeah.
 
 [01:22:39] Michael Horn:  
 If you look up the synonym, synonym for shock, you get stunned, and if you look up stunned, you get shocked. So Meier threw the word in there in 1995, and then he right after that he correctly predicted the following upsurge in unrest and violence from Islamic fundamentalists.
@@ -1016,7 +1028,13 @@ Yeah, they actually called you know they keep correcting us that they're somethi
 Yes.
 
 [01:31:31] Michael Horn:  
-Right. Yes. And both and predictions are those things which are already set in stone, and they may often have a what you might call a cosmic origin, and simply means like a comet or you know an asteroid coming through or some kind of thing that's greater.
+Right?
+
+[01:31:31] Art Bell:  
+Yes.
+
+[01:31:32] Michael Horn:  
+And both- and predictions are those things which are already set in stone, and they may often have a what you might call a cosmic origin, and simply means like a comet or you know an asteroid coming through or some kind of thing that's greater.
 
 [01:31:45] Art Bell:  
 Sure.

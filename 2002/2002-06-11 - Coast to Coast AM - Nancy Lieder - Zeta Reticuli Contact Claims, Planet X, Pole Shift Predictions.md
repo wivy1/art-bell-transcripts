@@ -866,7 +866,7 @@ So they made it. They made it look like evolution.
 Yeah, yeah, yeah. Well, you know, it happened rapidly, and people say, "Where's the missing link?" and they keep looking, and they can't find it. And well, there's a lot of clues. There's something. It wasn't evolution alone. Apparently, the apes have forty-seven chromosomes, and we have forty-six, and there's just gaps, and there's things that.
 
 [01:13:14] Art Bell:  
-So then, who specifically engineered us? Is it was a group effort of alien cultures?
+So then, who specifically engineered us? You say it was a group effort of alien cultures?
 
 [01:13:22] Nancy Lieder:  
 Yeah, actually, whenever the time for genetic engineering comes, the various groups, and there's many, many of them, talk about who should be in charge of it, and actually the reason we have a split brain, conscious and subconscious, is because the engineers at that time were reptilian, and they wanted to pass forward our the you know sometimes we're told we have a reptilian brain.

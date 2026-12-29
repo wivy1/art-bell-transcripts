@@ -509,7 +509,13 @@ Let me interrupt for a second.
 Yeah.
 
 [00:51:28] Richard C. Hoagland:  
-Before I went with Cronkite, before I became a NASA consultant, long before, you know, I met Ken Johnston or was interested in any of this stuff. This is the 10, 20, 30 years ago. I was in the museum field, Art. I was curator of astronomy and space science at the Museum of Science in Springfield, Massachusetts, I kind of cut my eye teeth on science at the museum level. Later, I was the assistant director of the Gengras Science Center, which was a big natural history museum in West Hartford, Connecticut. And then I went on to be head of special projects at Hayden Planetarium in New York City. And in each of those three capacities, if NASA people had come to us and said, "We've got some film we want to get rid of. Would you take it off our hands?" 
+Before I went with Cronkite, before I became a NASA consultant, long before, you know, I met Ken Johnston or was interested in any of this stuff. This is the 10, 20, 30 years ago. I was in the museum field, Art. I was curator of astronomy and space science at the Museum of Science in Springfield, Massachusetts, I kind of cut my eye teeth on science at the museum level.
+
+[00:51:50] Art Bell:  
+Mm-hmm.
+
+[00:51:51] Richard C. Hoagland:  
+Later, I was the assistant director of the Gengras Science Center, which was a big natural history museum in West Hartford, Connecticut. And then I went on to be head of special projects at Hayden Planetarium in New York City. And in each of those three capacities, if NASA people had come to us and said, "We've got some film we want to get rid of. Would you take it off our hands?" 
 
 [00:52:11] Art Bell:  
 Yeah, we're going to have to throw this away if you don't take it.
@@ -569,7 +575,7 @@ Now to our guests, Richard C. Hoagland and Ken Johnston. Richard, you're back on
 Well, we were before the break and before the news. We were talking about how when Ken was at Johnson Space Center, at now the Manned Spacecraft Center, or actually was then the Manned Spacecraft Center, now it's Johnson. As head of data, he was instructed to get rid of, to destroy multiple copies of this priceless original Apollo data. And as you said just before the break, you know, if you can prove that they have done strange things, then in terms of future representations of the authenticity or the accuracy or the integrity of the NASA data chain.
 
 [00:57:41] Art Bell:  
-Well, guy, I'll put it more strongly, Richard. If they'll screw with you once, they'll screw with you twice, and if they'll modify or destroy data once, they'll sure as hell do it again.
+Well, guy, I'll put it more strongly, Richard. If they'll screw with you once, they'll screw with you twice, and if they'll modify or destroy data once, they'll sure as hell do it again. How's that?
 
 [00:57:49] Richard C. Hoagland:  
 Well, the thing that was so interesting to me is that there we are at Cape Canaveral. We're surrounded by working members of the press. We have our own camera crew. You know, we have lights, we have sound, we have technicians, we have directors. I'm, you know, doing basically network kind of standup pieces in front of the rocket. And this officious JPL person tries to get me to get rid of a quote offending prop because she and her boss cannot stand that the other members of the press will see this and will maybe ask questions. As I said to many of the people who interviewed me that afternoon, if the system was totally honest, why would this person have been doing what she was trying to do? What is it about this data which is so disturbing to so many people in the agency that someone would attempt to literally intervene in the First Amendment process and to censor and to get the Air Force to throw us off the site?
@@ -1414,10 +1420,16 @@ That's what I said on CBN.
 Good enough. And even having said that on CBN, Richard, they still didn't want to air it?
 
 [01:55:30] Richard C. Hoagland:  
-Well, no, I don't know actually whether the piece ever ran. I have a copy of the tape. I know the piece that the reporter produced. In fact, let me correct that. I do know that it ran. I know that after Robertson saw it, that's when his displeasure was exemplified, and that's
+Well, no, I don't know actually whether the piece ever ran. I have a copy of the tape. I know the piece that the reporter produced. In fact, let me correct that. I do know that it ran. I know that after Robertson saw it, that's when his displeasure was exemplified, and that's when-
 
-[01:55:49] Art Bell:  
-When he said no more. Exactly. All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hi. Hello. Going once, twice, gone. West of the Rockies, you're on the air with Richard C. Hoagland. Hello.
+[01:55:48] Art Bell:  
+I see. And, and, and that's when he said no more.
+
+[01:55:51] Richard C. Hoagland:  
+Exactly.
+
+[01:55:52] Art Bell:  
+All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hi. Hello. Going once, twice, gone. West of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
 [01:56:02] Caller 8 (Chris):  
 Yes, Art Bell?
@@ -1710,7 +1722,19 @@ Well, that's what I'm saying. I'm saying that all you said tonight goes right al
 See, in fact, I think the Bible is a lot more astonishing and amazing than most people believe because they've been listening to ministers as opposed to really, really getting into what the words are saying.
 
 [02:09:10] Caller 13 (Chris):  
-And that's a very good point. Also, one of the other things I have for you on your video about the moon and the structure that was found on one of the moon photographs that led you to discover that there might have been hexagonal structures on the moon.
+And that's a very good point.
+
+[02:09:13] Art Bell:  
+All right.
+
+[02:09:13] Caller 13 (Chris):  
+Also, one of the other things I have for you on your video about the moon and the structure that was found on one of the moon photographs
+
+[02:09:20] Art Bell:  
+Mm-hmm.
+
+[02:09:20] Caller 13 (Chris):  
+that led you to discover that there might have been hexagonal structures on the moon.
 
 [02:09:24] Richard C. Hoagland:  
 Yes.

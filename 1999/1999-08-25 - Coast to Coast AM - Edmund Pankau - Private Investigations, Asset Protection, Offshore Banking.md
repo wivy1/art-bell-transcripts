@@ -55,7 +55,13 @@ But I was just going to tell you that you know that story about all the mother l
 The mother lode of mummies.
 
 [00:21:23] Caller 1 (Chris):  
-Yeah, it was in it was an AP story. Yep. Couple months ago.
+Yeah, it was in it was an AP story.
+
+[00:21:25] Art Bell:  
+Yep.
+
+[00:21:26] Caller 1 (Chris):  
+Couple months ago.
 
 [00:21:27] Art Bell:  
 Well, I but not the wrapped in gold part.
@@ -622,7 +628,13 @@ Women are much more detail-oriented and make much better court record researcher
 Well, I bet they're also, in some cases, better as PIs. Period, because when you're making a phone call and you're saying you're somebody from some credit agency or whatever it is you guys do to get information, why, a woman, for some reason, seems much more trustworthy than a man with those kinds of questions, don't they?
 
 [00:45:42] Edmund Pankau:  
-Well, many times they do, and two, it depends on what kind of person you're talking to. I have a woman that works for me that has a voice that no man can hang up on, and as long as she'll talk, they'll listen and answer questions just for her voice.
+Well, many times they do, and two, it depends on what kind of person you're talking to. I have a woman that works for me that has a voice that no man can hang up on, and as long as she'll talk, they'll listen and answer questions
+
+[00:45:57] Art Bell:  
+Yes.
+
+[00:45:57] Edmund Pankau:  
+just for her voice.
 
 [00:45:58] Art Bell:  
 I see. I understand. Believe me, I understand. And so that is her asset.

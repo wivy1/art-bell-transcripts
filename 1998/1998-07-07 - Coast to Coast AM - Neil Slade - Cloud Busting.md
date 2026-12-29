@@ -1379,7 +1379,13 @@ Oh, it's amazing.
 And it's also absolutely true.
 
 [01:24:18] Neil Slade:  
-There is a guy named Jack Schwarz who I've seen on television, and he will take a large darning needle and shove it right through. He'll roll it around on the floor and get it really dirty first, and then he'll shove it through his biceps muscle. Then he'll pull it out, right? No pain, no bleeding, and then they'll do a close-up on it, and the wound within five minutes is completely cleared up. And he does this with mind control. And they ask him, "Well, what do you think about when you're doing this?" He says, "Oh, fields and flowers." He clicks into positive frontal lobe imagery, and what this does is it turns off all the negative influences.
+There is a guy named Jack Schwarz who I've seen on television, and he will take a large darning needle and shove it right through. He'll roll it around on the floor and get it really dirty first.
+
+[01:24:32] Art Bell:  
+Yeah.
+
+[01:24:32] Neil Slade:  
+And then he'll shove it through his biceps muscle. Then he'll pull it out, right? No pain, no bleeding, and then they'll do a close-up on it, and the wound within five minutes is completely cleared up. And he does this with mind control. And they ask him, "Well, what do you think about when you're doing this?" He says, "Oh, fields and flowers." He clicks into positive frontal lobe imagery, and what this does is it turns off all the negative influences.
 
 [01:25:07] Art Bell:  
 Don't try this at home.
@@ -1733,7 +1739,13 @@ It doesn't work with super dense, hard edged, or rain clouds. Okay. You're not Z
 That's right.
 
 [01:52:06] Neil Slade:  
-Okay, so you're gonna pick a day where the clouds are pretty much just hanging in the sky. Find a cloud that looks like it's not going anywhere. Okay. Find a cloud that maybe is surrounded by clouds, other clouds, one that you could probably cover with your outstretched hand. Okay. Gotcha. If you're trying to figure out size, some people need a little guidance. So hold your hand out at arm's length, and then find a cloud that'll hide behind your hand, as the outstretched palm of your hand.
+Okay, so you're gonna pick a day where the clouds are pretty much just hanging in the sky. Find a cloud that looks like it's not going anywhere. Okay. Find a cloud that maybe is surrounded by clouds, other clouds, one that you could probably cover with your outstretched hand. Okay.
+
+[01:52:26] Art Bell:  
+Gotcha.
+
+[01:52:27] Neil Slade:  
+If you're trying to figure out size, some people need a little guidance. So hold your hand out at arm's length, and then find a cloud that'll hide behind your hand, as the outstretched palm of your hand.
 
 [01:52:38] Art Bell:  
 Gotcha.

@@ -212,7 +212,13 @@ Okay, where do I go here? I'm on your website right now, and it's got a big Q fa
 Right. Okay. Now click on that.
 
 [00:17:16] Art Bell:  
-Oh, on the Q itself. Yeah. The big Q. Okay. I'm there.
+Oh, on the Q itself?
+
+[00:17:17] Stephen Quayle:  
+Yeah.
+
+[00:17:17] Art Bell:  
+The big Q. Okay. I'm there.
 
 [00:17:18] Stephen Quayle:  
 Takes you to news alert over on the left, flashing red.

@@ -938,7 +938,13 @@ Might you get worried enough if your visions become specific enough that you wou
 I would call immediately, and yes, I would make sure I got the hell out of Dodge.
 
 [01:39:31] Art Bell:  
-Okay, so California and the next within the next year,
+Okay, so California and
+
+[01:39:33] Evelyn Paglini:  
+Yes.
+
+[01:39:33] Art Bell:  
+The next, within the next year,
 
 [01:39:37] Evelyn Paglini:  
 Within the next year, two major earthquakes,
@@ -947,7 +953,7 @@ Within the next year, two major earthquakes,
 Two major earthquakes,
 
 [01:39:42] Evelyn Paglini:  
-Two strong earthquakes want to hit California, and I've been doing everything I can with a group of individuals that I know that have really, really been focusing their attention on not having this happen or to lessen the damage or to lessen the intensity.
+Yes. Two strong earthquakes want to hit California, and I've been doing everything I can with a group of individuals that I know that have really, really been focusing their attention on not having this happen or to lessen the damage or to lessen the intensity.
 
 [01:40:02] Art Bell:  
 Okay, fingers crossed. I want to ask you about this: demon possession. Is demon possession real? Is demon possession rare, or is it more common than we know? Or tell me about it.

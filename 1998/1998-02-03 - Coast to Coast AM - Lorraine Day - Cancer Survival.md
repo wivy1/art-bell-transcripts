@@ -409,7 +409,13 @@ How did you? In what way did you get the photographs? It seems to me somebody in
 Well, I knew that. I knew I was going to get better. I didn't know how. I had great faith, and my husband took the pictures. I said to him, "We've got to take pictures because if I don't, nobody will believe it when I am well."
 
 [00:40:19] Art Bell:  
-You're absolutely correct. Nobody would have believed this. Nobody. All right, first-time caller line. You're on the air with Doctor Day. Where are you, please?
+You're absolutely correct. Nobody would have believed this.
+
+[00:40:21] Lorraine Day:  
+That's right.
+
+[00:40:21] Art Bell:  
+Nobody. All right, first-time caller line. You're on the air with Doctor Day. Where are you, please?
 
 [00:40:26] Caller 1 (Troy):  
 My name is Troy, and I'm in Minneapolis.

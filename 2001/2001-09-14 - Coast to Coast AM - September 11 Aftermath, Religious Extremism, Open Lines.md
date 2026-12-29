@@ -845,8 +845,14 @@ That's all right. It's impossible not to.
 [00:59:37] Caller 15:  
 I'm tired of OPEC.
 
-[00:59:38] Art Bell:  
-Yes, I am. What do you plan to do?
+[00:59:39] Art Bell:  
+Are you?
+
+[00:59:40] Caller 15:  
+Yes, I am.
+
+[00:59:41] Art Bell:  
+What do you plan to do?
 
 [00:59:43] Caller 15:  
 It's about time that Ford or GMC, any of these car manufacturing companies, come together, develop a car that runs on solar energy or peanut oil.

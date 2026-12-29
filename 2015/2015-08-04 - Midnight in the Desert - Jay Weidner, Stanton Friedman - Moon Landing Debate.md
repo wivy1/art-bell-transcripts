@@ -972,7 +972,7 @@ Well, this is actually how I got started on my whole journey years ago. I discov
 All right, here's somebody I think might agree with you from Cleveland, Ohio. Something about Freemasons. Hello.
 
 [01:48:47] Caller 1:  
-Yes. Hi.
+Yes, Art. Hi.
 
 [01:48:48] Art Bell:  
 Hi.
@@ -1456,7 +1456,13 @@ Hi, this is Steve from Indiana.
 Yes.
 
 [02:21:45] Caller 9 (Steve):  
-And, Art, it's a pleasure talking to you. And Mr. Friedman, I followed your career for years, and I'm entitled to agree with you. And the reason I say that is, how would you explain if we had such advanced technology at the time and we were using it? How would you explain the Apollo 13 that Tom Hanks brought to light?
+And, Art, it's a pleasure talking to you.
+
+[02:21:48] Art Bell:  
+Thank you.
+
+[02:21:48] Caller 9 (Steve):  
+And Mr. Friedman, I followed your career for years, and I'm entitled to agree with you. And the reason I say that is, how would you explain if we had such advanced technology at the time and we were using it? How would you explain the Apollo 13 that Tom Hanks brought to light?
 
 [02:22:13] Stanton Friedman:  
 What do I have to explain? You've got some smart astronauts doing clever things.

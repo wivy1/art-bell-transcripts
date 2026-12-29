@@ -212,7 +212,13 @@ Well, Discordia is the Roman name for the Greek goddess Eris, who's the goddess 
 In other words, present American domestic and foreign policy.
 
 [00:21:56] Robert Anton Wilson:  
-Yes, I am a Discordian Pope. There are about 10 million Discordian Popes now. We set out in the late '60s to make every man, woman, and child on the planet a Pope, and we're still working on it. And I'd like to take one giant step forward since you've got a very huge audience. I now appoint everybody listening in. They are they're all Discordian Popes now. Well, spectacles, testicles, brandies, cigars-they're all Popes.
+Yes, I am a Discordian Pope. There are about 10 million Discordian Popes now. We set out in the late '60s to make every man, woman, and child on the planet a Pope, and we're still working on it. And I'd like to take one giant step forward since you've got a very huge audience. I now appoint everybody listening in. They are- they're all Discordian Popes now.
+
+[00:22:21] Art Bell:  
+Wow.
+
+[00:22:22] Robert Anton Wilson:  
+Spectacles, testicles, brandy, cigars-they're all Popes.
 
 [00:22:25] Art Bell:  
 Well, thank you. There's also a fellow out there somewhere who has just dubbed himself Master of the Universe, and I believe that he's selling plots on Mars and cleaning up quite well. So,

@@ -1755,11 +1755,35 @@ Okay.
 [01:50:53] Caller 37 (Melanie):  
 So you know how there's more gay people right now, homosexual people right now, than are admitting it?
 
+[01:51:00] Art Bell:  
+Mm.
+
+[01:51:01] Caller 37 (Melanie):  
+Yeah?
+
 [01:51:01] Art Bell:  
-Oh, yeah, I'm sure. Yeah.
+Oh, yeah, I'm sure.
+
+[01:51:02] Caller 37 (Melanie):  
+Yeah.
+
+[01:51:02] Art Bell:  
+Yeah.
 
 [01:51:03] Caller 37 (Melanie):  
-Okay. Well, I think that within the next like couple months, like March or April, there's going to be a lot more people coming out, right? Like an extreme amount. Like, well, this is what I think. Like two thirds of the population, in at least in America, and because of it.
+Okay. Well, I think that within the next like couple months, like March or April,
+
+[01:51:09] Art Bell:  
+Yes.
+
+[01:51:09] Caller 37 (Melanie):  
+There's going to be a lot more people coming out, right? Like an extreme amount.
+
+[01:51:13] Art Bell:  
+Well, I don't know.
+
+[01:51:14] Caller 37 (Melanie):  
+Like, well, this is what I think. Like, like two thirds of the population, in at least in America, and because of it.
 
 [01:51:21] Art Bell:  
 Wait a minute. Wait a minute. Two thirds of the population.
@@ -2351,7 +2375,7 @@ Well, my prediction in 2010 will be a great year, and the stock market will get 
 Wow. 14,500?
 
 [02:19:18] Caller 49 (Pete):  
-14,500. Yeah, 14,500. Correct.
+One thousand four- yeah, 14,500. Correct.
 
 [02:19:22] Art Bell:  
 Wow. You. What's going to take it so high?

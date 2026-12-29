@@ -1193,10 +1193,10 @@ Oh yeah, you weren't following electric cars by any means.
 Well that's pretty good. That's damn good actually. So why not do that now to all cars?
 
 [00:59:34] Bob Lazar:  
-I am. I mean, I'm going to convert my car over.
+I am. I mean, I'm going to convert my car over, but-
 
-[00:59:38] Art Bell:  
-But you already told your wife is okay with this, right?
+[00:59:40] Art Bell:  
+You already told- your wife is okay with this, right?
 
 [00:59:42] Bob Lazar:  
 Right.

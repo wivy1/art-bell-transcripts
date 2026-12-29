@@ -374,12 +374,18 @@ She mentions my name. Okay, we'll pull that one up too. And she's in the bath, t
 I have always heard in that David help me something David. Again, I hear a second David. Ah,
 
 [00:37:10] David John Oates:  
-Well, you know what? I actually cut it off before I go that far. Let's have a listen again. Well, where did you hear that?
+Well, you know what? I actually cut it off before I go that far. Let's have a listen again. Well, where did you hear that? Right at the end?
 
-[00:37:24] Art Bell:  
-Right at the end. Ah, right at the end. It wasn't a full David, but it sounded like another David to me.
+[00:37:25] Art Bell:  
+Ah, right at the end. It wasn't a full David, but it-
 
-[00:37:29] David John Oates:  
+[00:37:27] David John Oates:  
+Ah, okay.
+
+[00:37:27] Art Bell:  
+It sounded like another David to me.
+
+[00:37:31] David John Oates:  
 Okay, I can hear what you're hearing. Yeah, see, I wouldn't. Okay, see, I wouldn't document that. I have very strict pro to goals for what is a genuine reversal and what is not. In my classes, I tell all my students to make sure that every letter is there, every syllable there, every vowel sound is there.
 
 [00:37:50] Art Bell:  

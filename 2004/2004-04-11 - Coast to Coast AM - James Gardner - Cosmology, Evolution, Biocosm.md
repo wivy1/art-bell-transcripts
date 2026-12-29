@@ -1220,7 +1220,13 @@ Well, I'm in the process right now of attempting to develop other possible tests
 Well, what would happen, for example, if you went back and created, or I'm sorry, you don't have to go back to create, but went back and created a sort of a biodome, if you will, with all the accurate soups and conditions that must have been present at the moment that life emerged? You could try and prove it that way.
 
 [01:34:45] James Gardner:  
-That would be one way. Another is obviously to keep searching, searching patiently, as we are doing on Mars right now, but search on other planetary venues.
+That would be one way.
+
+[01:34:46] Art Bell:  
+Uh-huh.
+
+[01:34:46] James Gardner:  
+Another is obviously to keep searching, searching patiently, as we are doing on Mars right now, but search on other planetary venues.
 
 [01:34:56] Art Bell:  
 Do you expect now the hints are getting pretty strong? They're pretty interesting. Methane and all the rest of that on Mars that there may even be life there now.

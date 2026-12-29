@@ -721,7 +721,13 @@ And of course, we saw that occur.
 Yeah. So it's the only eclipse he could be talking about because a cycle of centuries is a millennium. So after that, he then says this. He says, let's see, where is it? Yes. "And then there shall be in the month of October some great movement and transference, and it will be such that one will think that the Earth has lost its natural movement, and that it will be plunged into an abyss of perpetual darkness. There will be initial omens in the spring," I mean, spring of 2000, "and extraordinary changes in rapid succession thereafter. Reversals of kingdoms and mighty earthquakes will increase. This will increase with the new Babylon," which may be an allusion to Iraq. So, lots of things there.
 
 [00:52:27] Art Bell:  
-Well, now, well, let's take it the next step, wouldn't you? When you were on the other day, you said, imagine a prophet, like Nostradamus, looking ahead and into the future, and being used to seeing light, and then one day in his vision, looking across the world and seeing large portions of the world go dark.
+Well, now, well, let's take it the next step, wouldn't you? When you were on the other day, you said, imagine a prophet,
+
+[00:52:35] John Hogue:  
+Yeah.
+
+[00:52:35] Art Bell:  
+Like Nostradamus, looking ahead and into the future, and being used to seeing light, and then one day in his vision, looking across the world and seeing large portions of the world go dark.
 
 [00:52:51] John Hogue:  
 Yeah. Yes, it would be like.
@@ -1174,7 +1180,13 @@ You know, it is. As I was trying to say, there are things that horrify me today 
 That's true.
 
 [01:42:01] John Hogue:  
-We see the blessing of it. As me, as a 20th century man with my 20th century conditioning, I have to own up that I have a hard time with that. But in my 30 years of studying prophecy, I've constantly had to encounter my limitations in seeing things that will come that are so alien to my understandings, to my sense of morality. It happened in the past to prophets. It's happening to prophet interpreters today. It's imagine. I mean, we could look at many a number of themes that would be horrifying to us in the distant future, that people might bless, like the end of sexuality, the yeah, something like that, the end of love, the end of many things. In fact, the end of 1000 for 2000. I have a section called the hard to swallow future, where we just list a lot of collective themes.
+We see the blessing of it. As me, as a 20th century man with my 20th century conditioning, I have to own up that I have a hard time with that. But in my 30 years of studying prophecy, I've constantly had to encounter my limitations in seeing things that will come that are so alien to my understandings, to my sense of morality. It happened in the past to prophets. It's happening to prophet interpreters today. It's imagine. I mean, we could look at many a number of themes that would be horrifying to us in the distant future, that people might bless, like the end of sexuality, the-
+
+[01:42:40] Art Bell:  
+What?
+
+[01:42:41] John Hogue:  
+Yeah, something like that, the end of love, the end of many things. In fact, the end of 1000 for 2000. I have a section called the hard to swallow future, where we just list a lot of collective themes.
 
 [01:42:55] Art Bell:  
 Let's stick with the end of sex. Now, where'd you come up with that one?

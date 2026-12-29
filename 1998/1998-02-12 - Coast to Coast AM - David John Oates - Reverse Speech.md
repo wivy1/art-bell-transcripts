@@ -719,10 +719,13 @@ Yeah. Actually, let's run that whole lot forwards and backwards again. I think i
 There is more agreement than at first it appears about the necessity to push this thing through to the end.
 
 [00:42:35] David John Oates:  
-Okay. The shoot for the assassin. The shoot for the assassin.
+Okay.
 
-[00:42:40] Art Bell:  
-The shoot for the assassin. Oh boy.
+[00:42:36] Bill Clinton (recording):  
+The shoot for the assassin. The shoot for the assassin. The shoot for the assassin.
+
+[00:42:41] Art Bell:  
+Oh boy.
 
 [00:42:42] David John Oates:  
 I mean, there's no doubt over that one.
@@ -731,7 +734,13 @@ I mean, there's no doubt over that one.
 No, there's no doubt, and everybody here should note that reversals, an extremely high percentage of the time, are congruent. In other words, whatever is said in reverse, whether it reveals a lie or the truth, relates to the topic being discussed in forward language. Right.
 
 [00:43:03] David John Oates:  
-Yeah, I was just about to make exactly the same comment that you did. You've got to look at the contextual relationship here. I mean, you know, I mean, he didn't say let's shoot the assassin while he's denying the Monica Lewinsky charges. What do we get there? We get I had sex. You know, the mummer in the sheet.
+Yeah, I was just about to make exactly the same comment
+
+[00:43:07] Art Bell:  
+Yeah.
+
+[00:43:07] David John Oates:  
+that you did. You've got to look at the contextual relationship here. I mean, you know, I mean, he didn't say let's shoot the assassin while he's denying the Monica Lewinsky charges. What do we get there? We get I had sex. You know, the mummer in the sheet.
 
 [00:43:21] Art Bell:  
 Yeah.

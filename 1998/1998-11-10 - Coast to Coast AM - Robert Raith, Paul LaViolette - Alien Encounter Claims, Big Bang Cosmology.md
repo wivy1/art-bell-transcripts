@@ -2271,10 +2271,10 @@ Yes, Yes.
 Probably a few days. They would have seen it coming. They would have seen this huge outburst from the sun. Probably it would have radiated a lot of X-rays and gamma rays initially. They would have -
 
 [03:32:19] Art Bell:  
-They would have gotten here very quick.
+They - they would have got- gotten here very quick.
 
 [03:32:20] Paul LaViolette:  
-But then they knew the worst was going to hit later, which was this particle blast because they were probably observing this activity on the sun, these luminous balls being shot out into space. They could see this. You know, I mean, you hear myths about the dragon.
+But then they knew the worst was, was gonna hit later, which was the, these, this particle blast because they were probably observing this activity on the sun, these luminous balls being shot out into space. They could see this. You know, I mean, you hear myths about the dragon.
 
 [03:32:37] Art Bell:  
 Yes.

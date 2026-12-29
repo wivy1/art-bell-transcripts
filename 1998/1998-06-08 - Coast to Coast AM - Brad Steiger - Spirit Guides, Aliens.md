@@ -1462,10 +1462,10 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 Once again, here I am. Anybody out there listening to shortwave lately? And I'll tell you, the activity on the sun is absolutely incredible, and the shortwave bands are beginning to really open up big time. All right, back now to Brad Steiger. Brad, do you know the name Terence McKenna?
 
 [02:00:06] Brad Steiger:  
-Yes.
+Yes. Mm-hmm.
 
 [02:00:07] Art Bell:  
-You know that he was well. He's kind of the modern-day Tim Leary.
+You know that he was- well, he's kind of the modern-day Tim Leary.
 
 [02:00:14] Brad Steiger:  
 Right.

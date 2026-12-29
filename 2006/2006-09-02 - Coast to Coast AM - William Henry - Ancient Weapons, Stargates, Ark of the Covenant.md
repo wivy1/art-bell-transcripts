@@ -973,16 +973,22 @@ Yeah, that would certainly be. That makes a lot of sense.
 I don't think I have one in my backyard. Is what I'm saying.
 
 [02:14:30] William Henry:  
-Are you saying a literal elephant dropped out?
+Are you saying a literal elephant dropped out, or that's a, a meta-
 
 [02:14:32] Caller 13 (Denise):  
-No, I'm saying something that is like as if an elephant.
+No, I'm saying something that -
 
 [02:14:35] William Henry:  
-Okay.
+It's like as if an elephant. Okay, yeah.
 
 [02:14:35] Caller 13 (Denise):  
-Yeah. Right. Yeah, it was huge. It was so huge. If, but I don't think it was this dimension because we didn't see light. We didn't, but we heard it. But the shooting that went on, and we heard the feet hit. I mean, hit so hard it was as though, I mean, the thing had to be mammoth, whatever it was.
+Yeah.
+
+[02:14:36] William Henry:  
+Right.
+
+[02:14:36] Caller 13 (Denise):  
+It was huge. It was so huge. If, but I don't think it was this dimension because we didn't see light. We didn't, but we heard it. But the shooting that went on, and we heard the feet hit. I mean, hit so hard it was as though, I mean, the thing had to be mammoth, whatever it was.
 
 [02:14:55] William Henry:  
 And you think it was cloaked, in other words, it was invisible?

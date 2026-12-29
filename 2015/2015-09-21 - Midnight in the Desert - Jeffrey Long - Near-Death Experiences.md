@@ -190,7 +190,13 @@ When they have that out-of-body experience, they're over their body, and often v
 You know, if true, for me, even that's enough. I mean, if people can come back and actually describe what was done, or the order in which it was done, or what was said while they were gone, you know, that's proof. However, I seem to remember it may have been a sixty-minute segment, something like that, where at one emergency room somewhere, they put a clock up. I actually put a clock up on top of equipment, so that if somebody were to float to the top of the room and look down and see the clock, they would be able to say A, they saw the clock and B, I guess what time it was or whatever. And nobody ever came back and described that clock, and yet people are able to describe these resuscitation efforts, even things that are being said. So, you knew about that?
 
 [00:36:34] Jeffrey Long:  
-Yeah, there's been about we're up to six now. Prospective near-death experiences are called where they put and they call them targets, and they can be clocks. One of the more sophisticated methodologies was actually a laptop computer that played different colors, pictures, and words, and they would be placed in an area where they thought there would be people that would have like cardiac arrests, operating well, not usually not so much operating rooms. They need to keep those sterile, but emergency rooms. I guess occasionally operating rooms, but just places where people were emergency rooms, places where people were critically ill. Of those six prospective studies, there have been, as of I think the most recent data, thirteen that had a near-death experience and had an out-of-body experience. None of them described a target, but if you read these articles, none of them had their consciousness directed toward the target. You see, when you're putting a target in the emergency room, in something like the critical care unit, you really have to put that way up on the side out of the shelf. People need to have access to the patient. You can't put it directly above them because that's a patient care area. So it's not surprising to me that people, if they haven't had their consciousness directed toward that target and they don't see it, you can't really say it wasn't there. Of course, when they have a cardiac arrest and your consciousness goes above the body, what are you going to look for? Are you going to go look for a target placed in the room, or are you going to look down at that action, your own body, and the resuscitation going on?
+Yeah, there's been about we're up to six now. Prospective near-death experiences are called where they put and they call them targets, and they can be clocks. One of the more sophisticated methodologies was actually a laptop computer that played different colors, pictures, and words, and they would be placed in an area where they thought there would be people that would have like cardiac arrests, operating well, not usually not so much operating rooms. They need to keep those sterile, but emergency rooms. I guess occasionally operating rooms, but just places where people were emergency rooms, places where people were critically ill. Of those six prospective studies, there have been, as of I think the most recent data, thirteen that had a near-death experience and had an out-of-body experience. None of them described a target, but if you read these articles, none of them had their consciousness directed toward the target. You see, when you're putting a target in the emergency room, in something like the critical care unit, you really have to put that way up on the side out of the shelf. People need to have access to the patient. You can't put it directly above them because that's a patient care area. So it's not surprising to me that people, if they haven't had their consciousness directed toward that target and they don't see it, you can't really say it wasn't there. Of course, when they have a cardiac arrest and your consciousness goes above the body, what are you going to look for? Are you going to go look for a target placed in the room,
+
+[00:38:00] Art Bell:  
+Oh, no.
+
+[00:38:00] Jeffrey Long:  
+or are you going to look down at that action, your own body, and the resuscitation going on?
 
 [00:38:05] Art Bell:  
 Absolutely. I was going to add that. I mean, come on. If I'm out of my body and I'm looking down at myself, possibly dead, I've got a lot more on my mind than what's on and you know what's on a clock or a laptop somewhere.
@@ -903,16 +909,34 @@ Yeah, let me make really sure that I get this because it's pretty incredible. Yo
 No, no, I just saw what in my mind was spectacles, but later when I saw a pair of forceps,
 
 [02:03:13] Art Bell:  
-You realized it was the handles. Gotcha,
+You realized-
+
+[02:03:13] Caller 9 (Jo):  
+It was the handles.
+
+[02:03:15] Art Bell:  
+Gotcha.
 
 [02:03:15] Caller 9 (Jo):  
-The round handles on the forceps.
+The round handles
+
+[02:03:16] Art Bell:  
+Gotcha.
+
+[02:03:16] Caller 9 (Jo):  
+on the forceps.
 
 [02:03:18] Art Bell:  
-That's still incredible.
+That's still incredible. Oh man!
 
 [02:03:19] Caller 9 (Jo):  
-And I thought that was pretty bloody amazing, and it stuck with me. And I'm 58 now, and I'm so happy to speak with you. And you have made my nights complete. I don't sleep on weekends.
+And I thought that was
+
+[02:03:20] Art Bell:  
+Wow.
+
+[02:03:20] Caller 9 (Jo):  
+pretty bloody amazing, and it stuck with me. And I'm 58 now, and I'm so happy to speak with you. And you have made my nights complete. I don't sleep on weekends.
 
 [02:03:31] Art Bell:  
 You don't sleep on weekends?
@@ -963,7 +987,13 @@ Hi, good evening, Art and Doctor Long. Thanks for taking my call. I'll make this
 Okay, should be a good one too. Really good question.
 
 [02:07:19] Jeffrey Long:  
-Yeah, interdimensional. I mean, these seem to be spiritual beings. Are very common. These are unearthly, not physical. Often seem to be made of energy, and often in a realm where time doesn't exist. So interdimensional beings are very common in near-death experiences. Now Anthony's great question is about alien beings, in other words, beings that seem to be more of a physical type beings that are not of this earth. And interestingly, we have a few near-death experiences, and I find this fascinating. I'm sure your listeners will too. A few near-death experiences describe going into space, and sometimes they'll see other. It's not at all uncommon for them to describe other suns, seemingly viewing other galaxies. And on relatively uncommon occasions, But we do have reports of this. They actually go and visit other worlds, and there can be other life forms and other beings. In fact, I'm recalling one near-death experience where they specifically asked the beings with them if they could see another planet that had life and beings that were less well developed, less advanced than they have on Earth. And they were shown sort of humanoid type beings that were less culturally developed than here on Earth, sort of like cavemanish, sort of, but not quite. That's analogous. And then he wanted to see a alien existence that was more advanced. And boom, there he was, seeing something that was technologically far more advanced than we have on Earth. So very interesting observations from these occasional near-death experiences that seem to strongly suggest that we're not alone in the universe and that there are indeed other planets throughout the universe that have life, either more or less developed than what we know on Earth.
+Yeah, interdimensional. I mean, these seem to be spiritual beings. Are very common. These are unearthly, not physical. Often seem to be made of energy, and often in a realm where time doesn't exist. So interdimensional beings are very common in near-death experiences. Now Anthony's great question is about alien beings, in other words, beings that seem to be more of a physical type beings that are not of this earth.
+
+[02:07:46] Art Bell:  
+Sure.
+
+[02:07:46] Jeffrey Long:  
+And interestingly, we have a few near-death experiences, and I find this fascinating. I'm sure your listeners will too. A few near-death experiences describe going into space, and sometimes they'll see other. It's not at all uncommon for them to describe other suns, seemingly viewing other galaxies. And on relatively uncommon occasions, But we do have reports of this. They actually go and visit other worlds, and there can be other life forms and other beings. In fact, I'm recalling one near-death experience where they specifically asked the beings with them if they could see another planet that had life and beings that were less well developed, less advanced than they have on Earth. And they were shown sort of humanoid type beings that were less culturally developed than here on Earth, sort of like cavemanish, sort of, but not quite. That's analogous. And then he wanted to see a alien existence that was more advanced. And boom, there he was, seeing something that was technologically far more advanced than we have on Earth. So very interesting observations from these occasional near-death experiences that seem to strongly suggest that we're not alone in the universe and that there are indeed other planets throughout the universe that have life, either more or less developed than what we know on Earth.
 
 [02:09:07] Art Bell:  
 All right, Allentown, Pennsylvania. I think.

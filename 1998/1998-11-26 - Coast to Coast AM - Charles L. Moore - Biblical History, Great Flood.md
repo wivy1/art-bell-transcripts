@@ -3043,8 +3043,11 @@ To check out your website. It's great to listen to Father Moore tonight, and I w
 [03:06:10] Charles L. Moore:  
 Yeah.
 
+[03:06:10] Caller 24:  
+And they believe-
+
 [03:06:10] Art Bell:  
-Yes. Absolutely. If you read or listen to Hopi prophecy, and you listen to what Father Moore said tonight, there are parallels all the way down the line.
+Yes, if you- absolutely. If you read or listen to Hopi prophecy, and you listen to what Father Moore said tonight, there are parallels all the way down the line.
 
 [03:06:20] Caller 24:  
 Yeah. And White Bear was speaking at the Philosophical Research Society here in Los Angeles one day, and I got to ask him a question. And I asked him, did he think that negative extraterrestrials were controlling the U.S. government? And most of the people laughed when I asked that question, but they got quiet when he said- He kind of laughed and he said- I remember his words exactly. He said, "Well, of course they are. Why do you think we're in the trouble we're in right now?" I don't know if he was speaking of extraterrestrials in a third-dimensional sense, or whether maybe he was referring to you know multi-dimensional entities that he believes would possibly be influencing certain decisions of our leaders. But I wanted to kind of throw that over to Father Moore and see what he had to say about that.
@@ -3239,10 +3242,10 @@ Well, the answer to that is the reason why the gods made us. Now you see, the go
 Well, you know, I feel that we all feel this on a certain level. I am so frustrated, especially in modern times, with our not only knowledge of science and psychology and so many different areas of academia, why we cannot just more or less recognize the truth that we have this wonderful potential, and why don't we just-
 
 [03:16:45] Charles L. Moore:  
-Get on- overhaul?
+Get on with it.
 
 [03:16:46] Caller 27:  
-Yeah, overhaul the system and get on with it, because we could have an oasis, this wonderful world on this beautiful jewel we live on.
+Overhaul, yeah, overhaul the system and get on with it, because we could have an oasis, this wonderful world on this beautiful jewel we live on.
 
 [03:16:57] Charles L. Moore:  
 Well, absolutely right.

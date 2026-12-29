@@ -881,7 +881,13 @@ Where are you calling from, sir?
 Oh, I'm calling from Winnipeg, Canada.
 
 [01:24:15] Art Bell:  
-Winnipeg. All right. Very good. Interesting. So, it will happen. This world government, this world, whatever it's going to be, is indeed on the way, right?
+Winnipeg.
+
+[01:24:16] Caller 12:  
+Yeah.
+
+[01:24:16] Art Bell:  
+All right. Very good. Interesting. So, it will happen. This world government, this world, whatever it's going to be, is indeed on the way, right?
 
 [01:24:27] John Hogue:  
 Within the next 30 years, nations will, as we know them, will disappear. We will be one world, and it could happen much sooner, depending on surprise factors like extraterrestrial discoveries or things like that, which bring the world together overnight.

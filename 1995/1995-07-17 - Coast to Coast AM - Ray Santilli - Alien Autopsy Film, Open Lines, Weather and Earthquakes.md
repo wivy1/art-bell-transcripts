@@ -1946,10 +1946,16 @@ So, and I feel the same about Warren Christopher as you do.
 Really? I- there's something about that guy. God, he's just nothing but a mouthpiece, a tool. It's like he has no original thought. What he says about Bosnia makes me sick. Our policy about Bosnia makes me sick. I suppose you could say he's saying what he should say. It's what the president feels, but it's disgusting.
 
 [01:51:58] Caller 26 (Casey):  
-Looks like Charlie Chan to me.
+Mm-hmm. Looks like Charlie Chan to me.
 
 [01:52:00] Art Bell:  
-Yeah, thank you, thank you, thank you so much. Clay County, Missouri, huh?
+Yeah, thank you, thank you, thank you so much.
+
+[01:52:04] Caller 26 (Casey):  
+Okay.
+
+[01:52:04] Art Bell:  
+Clay County, Missouri, huh?
 
 [01:52:05] Caller 26 (Casey):  
 Yes, that's Kearney. That's northeast of here. I live in Kansas City North, which is on the north side of the river.
@@ -2115,7 +2121,13 @@ Well, maybe. But every time it's mentioned, he brings up the word veto.
 Yeah.
 
 [01:57:49] Art Bell:  
-So maybe he'll do that. But the indications are that he's going to veto it, and on the other hand, he's a very shrewd politician, and he can count. So can his chief of staff, and if they determine that it is veto-proof numbers, maybe he will sign it.
+So maybe he'll do that. But the indications are that he's going to veto it, and on the other hand, he's a very shrewd politician, and he can count. So can his chief of staff.
+
+[01:58:03] Caller 28 (Ken):  
+Uh-huh.
+
+[01:58:04] Art Bell:  
+And if they determine that it is veto-proof numbers, maybe he will sign it.
 
 [01:58:09] Caller 28 (Ken):  
 Well, it's I think it's the best way out for him, you know, because that way he can say, well, you know, everybody's against me, and I might as well just do this because I'll end up losing on it anyway.

@@ -1629,8 +1629,8 @@ Now here's where it gets interesting.
 [01:36:18] Art Bell:  
 Well, it's already interesting. It sounds like crop circle formations, but go ahead.
 
-[01:36:25] Caller 16:  
-Put the word God in the in top circle. Put the word you in the bottom.
+[01:36:22] Caller 16:  
+Mm-hmm. Put the word God in top circle. Put the word you in the bottom.
 
 [01:36:35] Art Bell:  
 Okay.

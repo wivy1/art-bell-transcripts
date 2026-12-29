@@ -775,7 +775,13 @@ Some very good engineering was done at Arecibo. I asked Dr. Paul Goldsmith, who 
 Who is the actual agency that forbids that? Do you know?
 
 [01:19:28] H. Paul Shuch:  
-There's actually a proposal that was made by the International Astronautical Union through the United Nations. The UN, if we are indeed signatory to it.
+There's actually a proposal that was made by the International Astronomic- or Astronautical Union through the United Nations.
+
+[01:19:35] Art Bell:  
+The UN.
+
+[01:19:35] H. Paul Shuch:  
+You know, if we are indeed signatory to it.
 
 [01:19:37] Art Bell:  
 So the UN forbids transmission of a beacon of the sort we're discussing right now. They actually forbid it.

@@ -347,7 +347,7 @@ Well, first off, I was wondering, have you ever been to Rochester, New York?
 You know what? That is a city I have never visited.
 
 [00:27:46] Caller 4 (Tim):  
-Been close, like Buffalo or Syracuse?
+Have you been close, like Buffalo or Syracuse, or-
 
 [00:27:48] Art Bell:  
 Yeah, I've been to Buffalo.
@@ -359,7 +359,7 @@ Do you like it up here?
 Oh, it's beautiful.
 
 [00:27:51] Caller 4 (Tim):  
-Yeah. Well, I was wondering, are you going to come up around here ever anytime for a book signing?
+Yeah. Well, I was wondering if- are you going to come up around here ever anytime for a book signing, or-
 
 [00:27:58] Art Bell:  
 It's a good question. I don't have an answer for it right now. You never know. I might. Possibly.
@@ -3575,7 +3575,13 @@ Yes. Are you an Illuminati member?
 Yes, we are.
 
 [03:04:01] Art Bell:  
-We? You? Are there more than one?
+We?
+
+[03:04:01] Caller 36:  
+I am.
+
+[03:04:02] Art Bell:  
+You? Are there more than one?
 
 [03:04:05] Caller 36:  
 Well, no, I'm almost here alone.

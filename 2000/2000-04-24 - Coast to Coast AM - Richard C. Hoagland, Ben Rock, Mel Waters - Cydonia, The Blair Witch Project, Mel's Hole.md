@@ -380,16 +380,28 @@ No twist, no obstruction. The basically I let the line go down freely with the w
 You must have been scratching your head, saying, "How many feet was that again?"
 
 [00:15:26] Mel Waters:  
-About thirty. That was 3,600.
+About thirty- that was 3,600.
 
 [00:15:27] Art Bell:  
-3,600 feet. I guess there are holes that go down 3,600 feet. I'm not an expert on holes, but-
+3,600 feet.
+
+[00:15:28] Mel Waters:  
+Yeah.
+
+[00:15:29] Art Bell:  
+I guess there are holes that go down 3,600 feet. I'm not an expert on holes, but-
 
 [00:15:34] Mel Waters:  
 That's a little- that's what, a little bit more than half a mile, right?
 
 [00:15:38] Art Bell:  
-Yeah, and so I guess there are holes that maybe go that deep down.
+Yeah.
+
+[00:15:38] Mel Waters:  
+Okay.
+
+[00:15:38] Art Bell:  
+And so I guess there are holes that maybe go that, that, that deep down.
 
 [00:15:43] Mel Waters:  
 That's right,
@@ -863,16 +875,25 @@ Yes.
 Well, that's really intimidating. I've been in countries where I've encountered people with fully automatic weapons who frowned at me, and I didn't like it.
 
 [00:34:17] Mel Waters:  
-You went to Israel. You got used to seeing people everywhere you go.
+You went to Israel. You got used to seeing people-
 
-[00:34:23] Art Bell:  
-Everywhere you go, Israel. That's right.
+[00:34:22] Art Bell:  
+Everywhere you go there's guns in Israel. That's right.
+
+[00:34:23] Mel Waters:  
+Everywhere you go.
 
 [00:34:26] Mel Waters:  
 You bet.
 
 [00:34:27] Art Bell:  
-Mel, hold on. We'll be right back. This is Coast to Coast AM.
+Mel, hold on.
+
+[00:34:28] Mel Waters:  
+I'll be here.
+
+[00:34:28] Art Bell:  
+We'll be right back. This is Coast to Coast AM.
 
 [00:34:56] Art Bell:  
 Once again, Mel from Mel's Hole fame. And Mel, somebody just sent me a really interesting fax.
@@ -1612,14 +1633,14 @@ Right.
 [01:01:54] Mel Waters:  
 To put in the back of his car so he can get out of there because he wasn't getting any traction. So you know normally you know out there when you're in that part of the country, you always carry a couple of bags of sand or something in the back of your vehicle for traction.
 
-[01:02:06] Art Bell:  
-Sure. Sure.
+[01:02:05] Art Bell:  
+Sure. Sure, sure. Sure.
 
 [01:02:06] Mel Waters:  
-So he has a couple of buckets of rocks and possibly dirt and stuff that I want to get on my hands.
+So he has a couple of buckets of rocks and possibly dirt and stuff that I want to get on my hand- my hands on.
 
 [01:02:14] Art Bell:  
-So you think then that anything that came from that area has unusual properties?
+So you think, you think then that anything that came from that area has unusual properties?
 
 [01:02:18] Mel Waters:  
 I'm beginning to believe that. I'm beginning to believe that. And if we reel this story up to Australia, is that I was approached when I was in Australia because I was dealing with some people in the various ministries there, the government things, the ministries of health and different things there, and they were kind of interested in what I was doing. And I was approached at one point to take some of the things that I had brought from the U.S. and we gave them to some people up there. Three men who had like advanced HIV.

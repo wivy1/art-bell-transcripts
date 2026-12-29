@@ -974,13 +974,19 @@ We've just begun.
 I'm going to ask you. I understand, but I'm going to ask you to look for me at the other side for just a moment. Is there anything that Meier predicted with information from the Pleiadians or whatever name we want to call them, that did not come true in the specified time period? In other words, misses. Did he have any misses? I'm.
 
 [01:27:56] Michael Horn:  
-I'll be honest, Mark.
+I'll be honest, Mark. Uh, Mark.
 
 [01:27:57] Art Bell:  
-Mark. I'm Art.
+I'm Art.
 
 [01:27:58] Michael Horn:  
-Art. That's right. I get all excited about this stuff. I have not yet finished researching everything. To the best of my knowledge, what I found so far, the closest thing I can say to that is he was given dates for things which I will get to that were missed in some cases by four to five days at least, according to the searches I did on the internet as to when these things were happening.
+Art.
+
+[01:27:58] Art Bell:  
+That's right.
+
+[01:27:59] Michael Horn:  
+I get all excited about this stuff. I have not yet finished researching everything. To the best of my knowledge, what I found so far, the closest thing I can say to that is he was given dates for things which I will get to that were missed in some cases by four to five days at least, according to the searches I did on the internet as to when these things were happening.
 
 [01:28:19] Art Bell:  
 But that's as much of a miss as you've seen?
@@ -1613,7 +1619,13 @@ And you never know where shows are going to go.
 You know, I mean, clearly, you know, I was hesitant about going all the way with this, but this is what it is, and this man has stood up, you know, to a lot of different types of onslaughts to bring this forward. Now maybe he's just crazy and he's manufactured it all, maybe he hasn't. But here's what I think about the moment now: you have allowed this to go out over the airwaves to I don't know how many listeners you have, a couple million for all I know, and if people will just think and start thinking, how do we change our own individual relationship to the world? We don't have to tomorrow undam all the waters and flood the land, but if we will start in our own way questioning and asking, if we will even look at what we're doing as a nation, what this war is going to lead to, it's been laid out. This will not put an end to terrorism. It's creating more terror, but it's inevitable because we don't have the self control to pull ourselves.
 
 [02:19:51] Art Bell:  
-Yeah, but you know something. I've got to be honest with you here. I understand. These bastards took down two our two tallest buildings in New York City.
+Yeah, but you know something. I've got to be honest with you here.
+
+[02:19:55] Michael Horn:  
+I understand.
+
+[02:19:56] Art Bell:  
+Uh, these bastards took down two, uh, our two tallest buildings in New York City.
 
 [02:20:02] Michael Horn:  
 Yes.
@@ -1646,7 +1658,13 @@ Well, but you know, I'm sure that ultimately we're going to find out if we're re
 You know what? I understood at the time that we began this war in Afghanistan, the time we went after them, I told the audience that we're throwing the war dice, and when you do that, you really don't know what's going to come up. And I stand by that, and I feel that still today, and that we're far from having this solved. A lot of people are beginning to relax and say, "You know, we got them." Well, we haven't got them yet, and it may well be that we are going to experience some future real terror in this country. It may not be over at all, and everybody has to imagine that might be the case. And I think most people do. So, yeah, when you know roll the dice, you could get you can come up with craps, but if on the other hand, you know that the animal, instinctual, deep part of me says if people, if you know, this is done to you and to your country, and you don't respond, then maybe you no longer deserve to stand any longer, and that is stronger than my fear of where this might lead.
 
 [02:24:19] Michael Horn:  
-We all have to individually and collectively wrestle with this one. Yep. I can I share a quick personal thing that happened to me? I'll just make it as brief as I can.
+We all have to individually and collectively wrestle with this one.
+
+[02:24:22] Art Bell:  
+Yep.
+
+[02:24:23] Michael Horn:  
+Um, I- can I share a quick personal thing that happened to me? I'll just make it as brief as I can.
 
 [02:24:27] Art Bell:  
 Sure.

@@ -644,10 +644,10 @@ Yeah,
 He says very clearly, and it's on our post now, which Keith will have up there momentarily, that the full CCD resolution of the array is supposed to be 2,048 pixels. That is, think of it as kind of like a comb, all right? And the motion of the spacecraft at right angles to the width of the comb, the little detector elements in the CCD, produces the picture as the CCD is continually being interrogated about the light values it is recording.
 
 [00:47:00] Art Bell:  
-Correct. Yes.
+Correct. Yes. Okay.
 
 [00:47:01] Richard C. Hoagland:  
-Okay. And so you get a long narrow strip of a picture.
+And so you get a long narrow strip of a picture.
 
 [00:47:04] Art Bell:  
 Right.
