@@ -650,9 +650,15 @@ The other thing, yeah, and it will raise sea levels. The other thing, though, th
 Right.
 
 [00:46:14] Whitley Strieber:  
-And there are other scientists who are recording reduced flow in ocean currents in both the Atlantic and the Pacific now, which is of course one of a big part of our scenario. The one in the Atlantic they reported has slowed by 40%.
+And there are other scientists who are recording reduced flow in ocean currents in both the Atlantic and the Pacific now, which is of course one of a big part of our scenario.
+
+[00:46:27] Art Bell:  
+The one in the Atlantic they reported has slowed by 40%.
 
 [00:46:33] Art Bell:  
+40%?
+
+[00:46:34] Whitley Strieber:  
 40%.
 
 [00:46:34] Whitley Strieber:  
