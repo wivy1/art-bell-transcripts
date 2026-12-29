@@ -1244,13 +1244,19 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 You know, all things considered, the trouble the one rover did have. We're having a whole lot of success right now, apparently, with the rovers on Mars. They're, I think, down both now and gathering information, photographs. We're going to find out about water on Mars. It's pretty big in the space program, and that's what Robert Zimmerman is here talking about. So we'll ask him about the rovers in a moment. Well, all right, Robert, we've got them on the ground. They're doing, it would seem, incredibly well. The Mars rovers. What do you think so far?
 
 [01:06:52] Robert Zimmerman:  
-Oh, it's quite exhilarating. I was just, in fact, during the break, looking at pictures again. Both landers landed in places that no landing has ever gone before on any other planet.
+Oh, it's quite exhilarating. I was just, in fact, during the break, looking at pictures again. Both landers landed in places that no landing has ever gone before.
+
+[01:07:07] Art Bell:  
+Right.
+
+[01:07:07] Robert Zimmerman:  
+On any other planet.
 
 [01:07:08] Art Bell:  
 Right.
 
 [01:07:09] Robert Zimmerman:  
-Right. I mean, the first one, Spirit, landed when those pictures first came out. It's completely different than any of the other landers on Mars because it was like a sandy beach with little cobblestones, and they the cobble the stones looked like the kind you'd see in a stream that got kind of smoothed out.
+I mean, the first one, Spirit, landed when those pictures first came out. It's completely different than any of the other landers on Mars because it was like a sandy beach with little cobblestones, and they the cobble the stones looked like the kind you'd see in a stream that got kind of smoothed out.
 
 [01:07:23] Art Bell:  
 Yes.
@@ -1772,13 +1778,19 @@ Yeah, and basically, our guys eat that. That's right.
 Is that what we're still eating?
 
 [01:43:49] Robert Zimmerman:  
-Well-
+Well, they use-
 
 [01:43:50] Art Bell:  
 While the Russians are having fresh vegetables?
 
+[01:43:51] Robert Zimmerman:  
+Well, it's not as bad as- They use-
+
+[01:43:53] Art Bell:  
+Good Lord!
+
 [01:43:53] Robert Zimmerman:  
-They use dried stuff, and it's not bad. But the point is, what the space agriculture stuff is trying to do is, if you can grow your plants in space, not only are you growing your food, which means you have a resupplyable stock,
+They use freeze-dried stuff, and it's not bad. But the point is, what the space agriculture stuff is trying to do is, if you can grow your plants in space, not only are you growing your food, which means you have a resupplyable stock,
 
 [01:44:07] Art Bell:  
 Seems logical.
@@ -1865,13 +1877,19 @@ Traveling to other worlds, you've got to be able to do construction.
 Sure.
 
 [01:51:37] Robert Zimmerman:  
-And they wanted to see if this alloy was going to work in orbit as well, in weightlessness. So these two guys, this is in July of 1991, they go out there, and one of them gets a great idea. You know, he says, "I'm a construction worker. I'm building a girder in space. So I'm going to do like every construction worker." He goes out and he buys himself a hammer and sickle flag, and he's going to put it at the top of this girder when they finish building it. They had about. It took them about four space walks. They built section by section on the outside of the station in spacesuits. They would assemble them. They had actually a work table. They set up outside the station and they would assemble the pieces and then they hinged it upwards so it was vertical, 45 feet. And then he decided, look, I got to get the flag up to the top, and we want to test the rigidity of this girder. So he climbs up to the top. And they have to understand that the Russian spacesuit at that time only gives you about seven hours per space walk before you run out of air.
+And they wanted to see if this alloy was going to work in orbit as well, in weightlessness. So these two guys, this is in July of 1991, they go out there, and one of them gets a great idea. You know, he says, "I'm a construction worker. I'm building a girder in space. So I'm going to do like every construction worker." He goes out and he buys himself a hammer and sickle flag, and he's going to put it at the top of this girder when they finish building it. They had about. It took them about four space walks. They built section by section on the outside of the station in spacesuits. They would assemble them. They had actually a work table. They set up outside the station and they would assemble the pieces and then they hinged it upwards so it was vertical, 45 feet. And then he decided, look, I got to get the flag up to the top, and we want to test the rigidity of this girder. So he climbs up to the top. And they have to understand that the Russian spacesuit at that time only gives you about seven hours per space walk before-
+
+[01:52:25] Art Bell:  
+Right.
+
+[01:52:26] Robert Zimmerman:  
+You run out of air.
 
 [01:52:27] Art Bell:  
 Right.
 
 [01:52:28] Robert Zimmerman:  
-Right. And so he's climbing. They've been already out about four hours, five hours. He climbs up to the top, and he puts the flag there, the hammer and sickle, and then at that point the thermal system in his space suit fails, which means that the it fogs up. He can't see anything. Here he is, four and a half stories up in the air on top of this girder on a space station that's 250 miles in the air, and he's quite a distance away from the airlock. He's got to come down the girder and cross two modules to get up to where the airlock is.
+And so he's climbing. They've been already out about four hours, five hours. He climbs up to the top, and he puts the flag there, the hammer and sickle, and then at that point the thermal system in his space suit fails, which means that the it fogs up. He can't see anything. Here he is, four and a half stories up in the air on top of this girder on a space station that's 250 miles in the air, and he's quite a distance away from the airlock. He's got to come down the girder and cross two modules to get up to where the airlock is.
 
 [01:52:54] Art Bell:  
 Right.
@@ -2042,7 +2060,13 @@ Okay, so if you were living on Mars, this wouldn't be an issue.
 The bone loss itself is no longer an issue.
 
 [02:04:53] Art Bell:  
-Okay, it's just space travel. All right.
+Okay, it's just space travel.
+
+[02:04:54] Robert Zimmerman:  
+There are issues, of course.
+
+[02:04:55] Art Bell:  
+All right.
 
 [02:04:55] Robert Zimmerman:  
 I mean, what you have now? See, that's the interesting thing about Bush's proposal because he's talking about setting up moon bases and he's talking about using the space station to learn about long-term weightlessness. And you see, there's two components. If you're going to go to Mars and set up bases on Mars, you have to learn two things. You have to learn how to travel to Mars.

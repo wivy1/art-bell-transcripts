@@ -1687,10 +1687,10 @@ Yeah. Hey, you know, I was thinking. You know, you're always saying you don't kn
 In other words.
 
 [02:19:07] Caller 20 (Paul):  
-And.
+And... yeah.
 
 [02:19:08] Art Bell:  
-Yeah. Yeah, I don't know whether there is a continued existence. Of course.
+Yeah, I don't know whether there is a continued existence. Of course.
 
 [02:19:13] Caller 20 (Paul):  
 Right. I want to say well two things. I was thinking one thing that I would suggest is that I think that like a lot of times you know you struggle for an answer. Like I hear you struggling.
@@ -2200,7 +2200,7 @@ California.
 Yes,
 
 [02:42:01] Caller 25:  
-At KSTE.
+At KST.
 
 [02:42:04] Art Bell:  
 Yes,

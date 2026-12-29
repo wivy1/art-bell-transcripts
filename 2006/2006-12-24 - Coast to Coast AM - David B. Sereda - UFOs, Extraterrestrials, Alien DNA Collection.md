@@ -384,10 +384,28 @@ Well, that's my that was what our debate was about. We had this huge debate in t
 That's right.
 
 [00:52:24] David B. Sereda:  
-They are they're hovering. They're watching over us. And I often wonder, and this came up in the debate as well, that what if our forefathers and ancestors saw the dinosaurs living down there? They came in spaceships from another planet and said, "There's no way we could live down there with those things." So let's engineer the destruction of the dinosaurs by sending a giant rock into the Yucatán and creating an extinction, a mass extinction event. And then, you know, thousands of years later, when the dust settles, you can come down and and start, you know, you know, seeding life down here. We will have that ability ourselves one day if we get past this crisis where we are literally destroying ourselves. We're creating our own extinction event. I was just interviewing a college professor at Santa Monica College named David Phillips who told me in an interview that he believes and his colleagues believe there's only a 5 to 10 year window to correct our ways, or otherwise we will go extinct.
+They are they're hovering. They're watching over us. And I often wonder, and this came up in the debate as well, that what if our forefathers and ancestors saw the dinosaurs living down there? They came in spaceships from another planet and said, "There's no way we could live down there with those things." So let's engineer the destruction of the dinosaurs by sending a giant rock into the Yucatán and creating an extinction, a mass extinction event. And then, you know, thousands of years later, when the dust settles, you can come down and and start, you know, you know, seeding life down here. We will have that ability ourselves one day if we get past this crisis where we are literally destroying ourselves. We're creating our own extinction event. I was just interviewing a college professor at Santa Monica College named David Phillips who told me in an interview that he believes and his colleagues believe there's only a 5 to 10 year window to correct our ways, or otherwise-
+
+[00:53:22] Art Bell:  
+Yes.
+
+[00:53:22] David B. Sereda:  
+We will go extinct.
 
 [00:53:24] Art Bell:  
-Well, David, look, pull yourself back from the planet and look down on Earth as perhaps an alien would, and you tell me: what do you think would be more dangerous to the planet-a bunch of big, mostly plant-eating and some meat-eating giant trionosaurus whatevers-or what we're doing to the planet right now? Which is more dangerous to the planet?
+Well, David, look, pull yourself back from the planet-
+
+[00:53:28] David B. Sereda:  
+Yeah.
+
+[00:53:28] Art Bell:  
+And look down on Earth as perhaps an alien would-
+
+[00:53:33] David B. Sereda:  
+Mm.
+
+[00:53:33] Art Bell:  
+And you tell me: what do you think would be more dangerous to the planet-a bunch of big, mostly plant-eating and some meat-eating giant trionosaurus whatevers-or what we're doing to the planet right now? Which is more dangerous to the planet?
 
 [00:53:51] David B. Sereda:  
 You know, it's really terrible to say this, but we are. I mean, it's what we're choosing to do right now, and I really believe most people, if we, if the corporations made it attainable for them to have a sustainable home that's running on solar power and wind power, and in one day, you know, helium-3 fusion, you know, fuel cells, they would do it. But the problem is they're not going to go very far out of their way to do that. I mean, I use energy saving light bulbs. I ride my bicycle when I can. I have a 40 mile per gallon car, but that even that is not enough. If the population doubles and you have these hybrids out there that are reducing emissions by even 50%, we're still not there.

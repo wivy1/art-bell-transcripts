@@ -1207,7 +1207,19 @@ That's right.
 If the technology I'm seeking is advanced enough, its signals will be so strong that I don't need an Arecibo to detect it. And if I'm very lucky, I'll find a signal that Arecibo could easily have missed.
 
 [01:09:05] Art Bell:  
-Well, all right, you heard what I said, didn't you? Coming out of the break, I said I've said exactly that. Absolutely. Smaller dish, and I compared you, Doctor. I compared you to amateur astronomers. In other words, who finds most of these comets? It's the amateurs.
+Well, all right, you heard what I said, didn't you? Coming out of the break, I said I've said exactly that, that-
+
+[01:09:10] H. Paul Shuch:  
+Absolutely.
+
+[01:09:10] Art Bell:  
+You know, smaller dish, and I compared you-
+
+[01:09:12] H. Paul Shuch:  
+And when I'm surveying the sky-
+
+[01:09:14] Art Bell:  
+Doctor, I compared you to amateur astronomers. In other words, who finds most of these comets? It's the amateurs.
 
 [01:09:21] H. Paul Shuch:  
 It's a very apt analogy, Art, and I believe amateur radio astronomers have the opportunity to make tremendous serendipitous discoveries in the area of astrophysics and natural phenomenon, and maybe hit pay dirt. The holy grail of SETI, of course, is finding confirmed artificial signals. We're not there yet, but the chances are very good for the amateurs. Now, I can't look at Zeta Reticuli. I'm in the northern hemisphere.

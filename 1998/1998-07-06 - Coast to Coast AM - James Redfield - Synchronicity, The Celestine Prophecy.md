@@ -815,7 +815,7 @@ And you know there's groups out there that are greatly powerful, and I think the
 I know. I hear a lot of it.
 
 [01:15:09] James Redfield:  
-And I think that you know we're going to have to build to the you know can we you know turn the sun make it go back around the other way? Can we stop the earth from spinning? You know, maybe in some great ideal nirvana, but I don't think we can do it now. What we have to do is concentrate on specific areas, small things that we can do,
+And I think that you know we're going to have to build to the you know can we you know turn the sun make it go back around the other way? Can we stop the earth from spinning? You know, maybe in some great ideal nirvana, but I don't think we can do it now. What we have to do is concentrate on specific areas, small things that we can do, help-
 
 [01:15:33] Art Bell:  
 Like getting them to stop cutting down trees.

@@ -127,7 +127,7 @@ It's not going to stop?
 It's as simple as that. No, it's going to get worse.
 
 [00:31:02] Caller 3 (Al):  
-Too much.
+Too much dope coming-
 
 [00:31:03] Art Bell:  
 The more the governments theirs and ours crack down on it, the worse it's going to get. I'm afraid. And as long as there's an appetite for drugs in the U.S., they're going to continue to propagate their way across the Mexican border, and the violence is going to increase the harder they crack down.
@@ -477,13 +477,10 @@ Not big ones. They're just so weird that our moon is so large compared to the si
 Well, yeah, all right. But I'm not sure it makes the argument. In other words, from this point of view, and by the way, I guess I'm not scared that there is not life. I'd be sad if there wasn't other life out there. Sad is the right word. We sort of tend to sit here on Earth with what intelligence we have and say, "Look, everything is absolutely perfect, or we couldn't be here." I mean, like for example, the moon and any number of other things. I guess you could discuss the moon's an important one, and all the elements we have and it's just a miracle. It's amazing, but could it really be any other way, Professor? It has to be this way for us to be here as we are right now. So, it's not perhaps as amazing as you think. It's how it has to be for us to be having this conversation right now.
 
 [01:10:02] Peter Ward:  
-Yeah, I don't know. That's called the anthropic principle. I've never bought that thing. I don't like that. I kind of just feel that we are we've won some cosmic lottery. But you know, somebody wins a lottery every single day in this country.
-
-[01:10:14] Art Bell:  
-It's rare, but it's not impossible.
+Yeah, I don't know. That's called the anthropic principle. I've never bought that thing. I don't like that. I kind of just feel that we are we've won some cosmic lottery. But you know, somebody wins a lottery every single day in this country. It's rare, but it's not impossible.
 
 [01:10:16] Art Bell:  
-It's Occam's razor, like though. I mean, it's what it is.
+Yeah, but it's Occam's razor-like, though. I mean, it's what it is.
 
 [01:10:19] Peter Ward:  
 Yeah, I don't know. Just this whole sense that the universe was designed for life. That everything was put up so that life could evolve. I just intuitively, I can't. I don't like it. I don't know why. It makes us too important somehow.
@@ -1000,16 +997,19 @@ Why does evolution rule out intelligent design anyway? Why could it not be that 
 You know, very well could be, and but science can't speak to that. Again, the supernatural, which God would be, is not something that any scientific law can look at. It doesn't mean it doesn't exist. It just means that science can't address it.
 
 [02:11:39] Art Bell:  
-Fair enough. Cornelius in Alexandria, Louisiana. You're on with Professor Ward.
-
-[02:11:44] Peter Ward:  
-Hello.
+Fair enough. Cornelius in Alexandria, Louisiana. You're on with Professor Ward. Hello.
 
 [02:11:45] Caller 10 (Cornelius):  
 Hello, Art. God bless you and Mr. Ward, and thank you to your call screener, Miss Gina. I just wanted to ask: with it, with the global warming and stuff, would the pandemic be more like an outbreak killing millions or billions of people, and that's my question. I'll take it off the air.
 
 [02:12:03] Peter Ward:  
-Well, you're right about warming. Actually, the thing about diseases is that you need a vector to send them, and the biggest scare that I have is malaria. Actually, not so much the viruses. Malaria is transmitted by mosquitoes that like warm temperatures, and so as we warm the earth, these particular warm temperature mosquitoes can spread as well, and who knows what viruses they could be picking up too. So this is a it's a very great concern by a lot of people. So-
+Well, you're right about warming. Actually, the thing about diseases is that you need a vector to send them, and the biggest scare that I have is malaria. Actually, not so much the viruses. Malaria is transmitted by mosquitoes that like warm temperatures, and so-
+
+[02:12:19] Art Bell:  
+Mm-hmm.
+
+[02:12:20] Peter Ward:  
+As we warm the earth, these particular warm temperature mosquitoes can spread as well, and who knows what viruses they could be picking up too. So this is a it's a very great concern by a lot of people. So-
 
 [02:12:32] Art Bell:  
 That's right.
@@ -1279,7 +1279,13 @@ So you're not talking about a physical evolution. You're talking about a technol
 Well, that too, but it is physical evolution at the level of the genome, gene substitution, and the number of mutations that are taking place within the human genome. We're evolving faster now than any time in the last 15,000 years, according to new studies, and it is simply because 15,000 years ago there was no agriculture, we were so few in number. Now that we live in cities and now that we eat all this different kind of food, we are evolving to deal with that, and it's mainly from the new parasites, the new diseases. But like lactose intolerance, humans can now drink cow's milk. 15,000 years ago, none of us could. So these new-
 
 [02:34:56] Art Bell:  
-Professor, you're not going to believe this. We're out of time. That's it. I mean, we're out of time. Show's over. I we could have I covered half the material I wanted to cover with you. So obviously, we will have you back again, Professor Peter Ward. Bless your heart and thank you. And good night.
+Professor, you're not going to believe this. We're out of time.
+
+[02:34:59] Peter Ward:  
+No.
+
+[02:34:59] Art Bell:  
+That's it. I mean, we're out of time. Show's over. I- we could have- I- but I covered half the material I wanted to cover with you. So obviously, we will have you back again, Professor Peter Ward. Bless your heart and thank you. And good night.
 
 [02:35:13] Art Bell:  
 I- It's over that quick. I don't know where four hours goes. Listen, everybody, anybody out there is welcome to email me. I'm easy to get to. Try to answer as many as I can. I'm Art Bell. That's A R T B E L L at Mindspring dot com. Once again, Art Bell at Mindspring, M I N D S P R I N G, dot com, and I really do make an effort to answer as many as I can. Obviously, you can't get to them all, but if it seems reasonable, I generally answer it. So, from Southeast Asia, the Philippines, I'm Art Bell. Night all.

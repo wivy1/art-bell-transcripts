@@ -55,10 +55,10 @@ They always get away. No, I'm with you. I'm sorry for laughing. It's -
 I know. I know.
 
 [00:15:38] Art Bell:  
-They always get away.
+They always get away, you know.
 
 [00:15:38] Caller 1 (Mike):  
-This is another fish story, the one that got away. But this is. But at the same time, I saw myself standing at the pond, all disgusted.
+Probably this is another fish story, the one that got away. But this is. But at the same time, I saw myself standing at the pond, all disgusted.
 
 [00:15:48] Art Bell:  
 Well, sure, it got away. You know, here's the thing, though. I mean, all right, look. If I was one moment sitting in a chair, and then boom, like that, the next moment I was standing there with a fishing pole in front of a lake, I would be so freaked out, I'd drop the fishing pole and probably faint on the ground. I mean, how did you avoid that kind of shock?
@@ -927,13 +927,13 @@ Yeah. Well, what she's talking about is something I hear a lot of, this physical
 It is fascinating. All right, Whitley, hold tight. We're here at the bottom of the hour, but you know, so many different perceptions, so many that have had this experience. But my God, so many different perceptions about what these creatures are, what these creatures want, what they did, whether it was religious or secular. I mean, just so completely different that if you didn't know better, it sounds crackpotish, doesn't it? I'm Art Bell.
 
 [02:19:36] Art Bell:  
-Hello, all. I use the term. It sounds kind of crackpotish, doesn't it? And I meant that in no derogatory sense at all. But if you listen to these people that have had these experiences, these experiencers, if you will, the people who have encountered the visitors, their perceptions are so different. Their faith is so different. The way they tell their stories is so different, and the way they perceive what happened to them is so different that, frankly, it does sound a little crazy when you listen to these various stories. It's hard to separate it, and it's damn easy to sit back and sort of listen to a program like this and go well. What a bunch of crackpots! But this is something that's really happening. We are being visited, folks. And the fact that you're hearing different perceptions of those visitations doesn't mean it's crazy. It is happening. Whitley Strieber, who knows a lot about it, back in a moment. Once again, Whitley Strieber. Whitley, I hope you're following what I'm saying.
+Hello, all. I use the term. It sounds kind of crackpotish, doesn't it? And I meant that in no derogatory sense at all. But if you listen to these people that have had these experiences, these experiencers, if you will, the people who have encountered the visitors, their perceptions are so different. Their faith is so different. The way they tell their stories is so different, and the way they perceive what happened to them is so different that, frankly, it does sound a little crazy when you listen to these various stories. It's hard to separate it, and it's damn easy to sit back and sort of listen to a program like this and go well. What a bunch of crackpots! But this is something that's really happening. We are being visited, folks. And the fact that you're hearing different perceptions of those visitations doesn't mean it's crazy. It is happening. Whitley Strieber, who knows a lot about it, back in a moment. Once again, Whitley Strieber. Whitley, I hope you're following what I'm saying. Somebody tuning-
 
 [02:20:58] Whitley Strieber:  
-Oh yeah. Yeah, yeah.
+Oh yeah.
 
 [02:21:00] Art Bell:  
-Somebody tuning into the middle of this program, listening to these descriptions. I'm sure, probably half of them are sitting back, and I know not all of them because I'm getting a lot of very sincere responses here. But as people listen to these descriptions, because of all these different perceptions and faiths and ideas and the way they greet the visitors and their understanding of what just happened to them, it just there's no thread or there's very few threads, Whitley, that go through this that make you know sense to somebody listening to it.
+Yeah, somebody tuning into the middle of this program, listening to these descriptions. I'm sure, probably half of them are sitting back, and I know not all of them because I'm getting a lot of very sincere responses here. But as people listen to these descriptions, because of all these different perceptions and faiths and ideas and the way they greet the visitors and their understanding of what just happened to them, it just there's no thread or there's very few threads, Whitley, that go through this that make you know sense to somebody listening to it.
 
 [02:21:31] Whitley Strieber:  
 What's happening is this: they are trying to describe in a language that was not designed to describe an experience that they have very little actual information about what it really is. The only thing you can say that's clear from what we're hearing is that people have had something surpassingly strange happen to them. So strange that maybe it is beyond the imagination of the average person to come up with a description like this. But whether or not what is being said and what really factually happened, instant by instant, are the same thing, is a whole different kettle of fish. This is why this is one of the core reasons that I wrote the Grays as fiction, so that I could help people who are having the experiences to explore what was for me a long, years-long process of clarifying my understanding of this in such a way that I could communicate meaningfully with the visitors a little bit. But you know, we know there are other creatures on this planet like dolphins who have complicated languages, and we can teach dolphins to do things, but we can't understand a single word they say to each other. We're not even close.

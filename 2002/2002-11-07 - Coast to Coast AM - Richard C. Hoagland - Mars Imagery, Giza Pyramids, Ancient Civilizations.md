@@ -1528,7 +1528,13 @@ Let me finish, if I can, that little story about the Great Pyramid, because it d
 Sure.
 
 [01:27:51] Richard C. Hoagland:  
-My friend Gypsy Graves was in this meeting in Tennessee in late '80s, '87, '88, somewhere around there. Right. And she reported that one of the archaeologists from the Council of Antiquities from Egypt was making a presentation, and he talked about them officially drilling into the side wall of the passage that goes to the Queen's Chamber, which is the lower chamber of the Great Pyramid. This was a wall that the Japanese, a year or so before, in '86, had found readings from gravimeters. These are gadgets that basically measure slight gravity variations.
+My friend Gypsy Graves was in this meeting in Tennessee in late '80s, '87, '88, somewhere around there.
+
+[01:28:01] Art Bell:  
+Right.
+
+[01:28:01] Richard C. Hoagland:  
+And she reported that one of the archaeologists from the Council of Antiquities from Egypt was making a presentation, and he talked about them officially drilling into the side wall of the passage that goes to the Queen's Chamber, which is the lower chamber of the Great Pyramid. This was a wall that the Japanese, a year or so before, in '86, had found readings from gravimeters. These are gadgets that basically measure slight gravity variations.
 
 [01:28:39] Art Bell:  
 Right.
@@ -2137,13 +2143,13 @@ Well,
 Ramona, please find it for him.
 
 [01:54:53] Art Bell:  
-Yeah, if anybody can find it,
+Yeah, if anybody can find it, she will.
 
 [01:54:55] Richard C. Hoagland:  
 Women can always find things. I don't know how they do it.
 
 [01:54:58] Art Bell:  
-I know, I know. I don't either. It's eerie. All right. Well, so all of that, though, if even perhaps true, eats away at what Zahi really fervently wishes to believe and does believe. Richard, he believes the Egyptians and only the Egyptians built this, although he's at a loss to explain how, and he truly is at a loss. He will just stop and tell you, "I have no idea. Ah, but Art, that is the mystery, isn't it?" That's what he says.
+I know. I know, I know. I don't either. It's eerie. All right. Well, so all of that, though, if even perhaps true, eats away at what Zahi really fervently wishes to believe and does believe. Richard, he believes the Egyptians and only the Egyptians built this, although he's at a loss to explain how, and he truly is at a loss. He will just stop and tell you, "I have no idea. Ah, but Art, that is the mystery, isn't it?" That's what he says.
 
 [01:55:35] Richard C. Hoagland:  
 Well, but I think that's a political position because remember, if you've experimented with pieces, you know, with watches and radioactive stuff, he's had access to all this for decades. You don't imagine that he hasn't been listening to the show. I mean, he used to listen. I know regularly.

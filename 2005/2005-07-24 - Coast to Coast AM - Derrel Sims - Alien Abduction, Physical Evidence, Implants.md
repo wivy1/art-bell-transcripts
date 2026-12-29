@@ -305,7 +305,13 @@ Hey.
 Buddy, I really appreciate your kind words about Lance Armstrong. He, I think the American media is really overlooking this guy.
 
 [00:33:37] Art Bell:  
-Did you see the network coverage of the scientific work that they did on him to achieve, you know, begin to slice seconds off with aerodynamic changes in the helmet and the what he wears and every little tiny aspect? Everything. The bike Discovery Channel did it.
+Did you see the network coverage of the scientific work that they did on him to achieve, you know, begin to slice seconds off with aerodynamic changes in the helmet and the what he wears and every little tiny aspect?
+
+[00:33:55] Caller 4 (Captain Spike Mike):  
+Everything.
+
+[00:33:56] Art Bell:  
+Everything. The bike. Discovery Channel did it, and-
 
 [00:33:58] Caller 4 (Captain Spike Mike):  
 And he went and took his VO2 max test, which is a volume high oxygen.
@@ -1040,7 +1046,7 @@ Well, first of all, intuition shows up in your handwriting. I said, and it's in 
 So the nurse and I both want to know how do you how did you even know to look?
 
 [01:14:03] Derrel Sims:  
-First of all, I suspected and gotten put the police hat back on. If a crime has been committed, in my view, there are crimes. If a crime of abduction has been done,
+First of all, I suspected and gotten- let's put the police hat back on. If a crime has been committed, in my view, there are crimes. If a crime of abduction has been done,
 
 [01:14:16] Art Bell:  
 Absolutely.
@@ -2240,13 +2246,19 @@ I'll do just exactly as you've instructed. In the final event, it seems to me, a
 Abduction.
 
 [02:15:47] Derrel Sims:  
-And abduction, and the things that they do to these people-it is unimaginable that any sentient being would do this for any reasonable purpose whatsoever. Some of the things absolutely make no sense when you talk to geneticists. They even the genetics aspect of this doesn't really make sense. You don't need hundreds of thousands and millions of subjects to get a genetic example from a population. You just don't need.
+And abduction, and the things that they do to these people-it is unimaginable that any sentient being would do this for any reasonable purpose whatsoever. Some of the things absolutely make no sense when you talk to geneticists. They even the genetics aspect of this doesn't really make sense. You don't need hundreds of thousands and millions of subjects to get a genetic sample from a population. You just don't need that.
 
 [02:16:14] Art Bell:  
 So then, what you think? It's terror. That's the objective?
 
 [02:16:18] Derrel Sims:  
-A case in point. Yes, I do, and because in one case the lady here's a perfect example of how people get sued in the multi-million-dollar suits using hypnosis, a lady I worked with, the whole family had gone through a horrific event. It split the family. They later divorced over the series of events of abduction events. They couldn't deal with it as a family. They split up and went in all directions.
+A case in point. Yes, I do.
+
+[02:16:21] Art Bell:  
+Okay.
+
+[02:16:21] Derrel Sims:  
+And because in one case the lady here's a perfect example of how people get sued in the multi-million-dollar suits using hypnosis, a lady I worked with, the whole family had gone through a horrific event. It split the family. They later divorced over the series of events of abduction events. They couldn't deal with it as a family. They split up and went in all directions.
 
 [02:16:43] Art Bell:  
 Right.

@@ -740,13 +740,13 @@ Mm-hmm.
 In your opinion, if you document those 10%, how conclusive is the evidence?
 
 [01:19:12] Barry Taff:  
-Well, I'll give you an example. One of the most, in my 30 years of work, the most spectacular case, bar none, what I call the Mount Everest of my cases, took place in 1976 in the Hollywood Hills. We call it the Hollymont case, and this is in chapter 1 in my book. And what makes this case unique is that no one was living in the house while I was investigated initially. That no pubescent adolescent children, no emotionally troubled or disturbed adults, and that we found a body buried under the house. 1922.
+Well, I'll give you an example. One of the most, in my 30 years of work, the most spectacular case, bar none, what I call the Mount Everest of my cases, took place in 1976 in the Hollywood Hills. We call it the Hollymont case, and this is in chapter 1 in my book. And what makes this case unique is that no one was living in the house while I was investigated initially. That no pubescent adolescent children, no emotionally troubled or disturbed adults, and that we found a body buried under the house from 1922.
 
 [01:19:44] Art Bell:  
-You're kind of leaping ahead here in the story. There were no adolescents living in the house. Was there anybody living in the house? Well, what happened?
+You're kind of leaping ahead here in the story. There were no adolescents living in the house. Was there anybody living in the house?
 
-[01:19:52] Barry Taff:  
-The story is really impressive.
+[01:19:51] Barry Taff:  
+Well, what happened, the story is really impressive.
 
 [01:19:53] Art Bell:  
 All right.

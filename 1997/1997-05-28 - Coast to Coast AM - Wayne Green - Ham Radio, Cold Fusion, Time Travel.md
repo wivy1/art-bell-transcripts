@@ -1061,7 +1061,13 @@ I see. In that case, I'm safe. I'll keep my parts. I'm still smoking.
 One of the things that you mentioned earlier had to do with the diseases coming from space.
 
 [00:59:56] Art Bell:  
-Oh yeah. As a matter of fact, let's get back on that the snowball business. Yeah. I love it when scientists say no, this is ridiculous, and they ruin somebody's career, and then they're forced later to come back and say, "Oh, oh, looks like we were wrong." Stay right there. Wayne Green is my guest. I'm Art Bell.
+Oh yeah. As a matter of fact, let's get back on that, the snowball business.
+
+[01:00:00] Wayne Green:  
+Yeah.
+
+[01:00:01] Art Bell:  
+I love it when scientists say no, this is ridiculous, and they ruin somebody's career, and then they're forced later to come back and say, "Oh, oh, looks like we were wrong." Stay right there. Wayne Green is my guest. I'm Art Bell.
 
 [01:01:53] Art Bell:  
 This may be breaking news. I need confirmation of it. But let me read you what I've got from James, listening in Ridgecrest, California. “Art, I'm surprised that you did not mention the flash at the top of the hour news. They covered the flash occurred some kind of flash in a lab at Los Alamos. Government says that radioactivity localized to a small spot on the floor of a lab. There, what do you make of that?” Well, I don't. Number one, I don't know it is so. I would appreciate anybody filling me in. Fascinating stuff. I wonder what has happened at Los Alamos. Yikes! Anyway, thank you very much, James. And that is fax from a listener, not a news item until I know otherwise. If anybody else has information on it, I would appreciate that very much.
@@ -2606,7 +2612,13 @@ Yep, you bet.
 Okay.
 
 [02:12:49] Wayne Green:  
-There's a couple of things that I am not a medical doctor. Right. But you certainly want to read the book by Bruno Comby, Doctor Bruno Comby. Read that right away. Read the one on water.
+There's a couple of things that- I am not a medical doctor.
+
+[02:12:54] Caller 4 (Joy):  
+Right.
+
+[02:12:56] Wayne Green:  
+But you certainly want to read the book by Bruno Comby, Doctor Bruno Comby. Read that right away. Read the one on water.
 
 [02:13:03] Caller 4 (Joy):  
 Wait, wait, wait, Bruno Comby.
@@ -3382,11 +3394,20 @@ Earlier in the program, Wayne was talking about a cure for AIDS that some compan
 [02:37:15] Art Bell:  
 Nutritional, I believe.
 
-[02:37:16] Caller 9 (Dan):  
-Right. Nutritional. Yep. What was the name of that book? Name.
+[02:37:16] Wayne Green:  
+Right.
 
-[02:37:22] Wayne Green:  
-It's "Innocent Casualties." It's a 1996 book. "Innocent Casualties: The FDA's War Against Humanity" by Elaine Feuer, F-E-U-E-R. Innocent Casualties.
+[02:37:16] Caller 9 (Dan):  
+All right, nutritional.
+
+[02:37:18] Wayne Green:  
+Yep.
+
+[02:37:18] Caller 9 (Dan):  
+What was the name of that book? And-
+
+[02:37:21] Wayne Green:  
+Okay. It's "Innocent Casualties." It's a 1996 book. "Innocent Casualties: The FDA's War Against Humanity" by Elaine Feuer, F-E-U-E-R. Innocent Casualties.
 
 [02:37:36] Caller 9 (Dan):  
 Okay. The second thing I wanted to discuss with you is I just faxed Art two reports on mercury, and one was on the front page of the Washington Post and its state senators' press for report on mercury threat, and then I also faxed a study by Dr. Cleanheart, who states that in the University of Calgary, Canada, they have absolute proof that dental amalgam fillings, you know, are hazardous and cause chronic fatigue and you know all these other immune problems. So you might want to check that out, and I'll be glad to- It's an eleven-page report.

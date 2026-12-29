@@ -1147,11 +1147,11 @@ I play a lot of the Moody Blues, you know.
 [01:29:47] Brad Steiger:  
 Sherry brought me the complete collection of the Moody Blues last year. And I think there's something going on there. I know the first time I heard "Nights in White Satin," I was in the car, and I actually had to pull over. I mean, it just that group has touched something that seems to simulate, stimulate, or otherwise encourage mystical experiences.
 
-[01:30:17] Art Bell:  
-I know.
+[01:30:16] Art Bell:  
+I know. I know.
 
 [01:30:18] Brad Steiger:  
-I know. We've done a couple seminars with Patrick Moraz, the keyboardist for the group, and very, very tuned-in spiritual group.
+We've done a couple seminars with Patrick Moraz, the keyboardist for the group, and very, very tuned-in spiritual group.
 
 [01:30:27] Art Bell:  
 Simply no question about it, and I agree with you completely. And as I mentioned, I use them all the time as bumper music. I don't know why.

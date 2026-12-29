@@ -248,7 +248,13 @@ I wanted to know what you thought about Michael Moore's new movie Fahrenheit 9/1
 I don't know a lot about it, but it. Well, of course, I'm familiar with the story, and it sure looks like it's going to be a good movie.
 
 [00:25:43] Caller 3 (Mike):  
-Why does Disney not want to touch it? I don't know. Disney was, you know, just want to ever want to distribute the thing.
+Why does Disney not want to touch it?
+
+[00:25:45] Art Bell:  
+I don't know.
+
+[00:25:46] Caller 3 (Mike):  
+Disney was, you know, just want to ever want to distribute the thing.
 
 [00:25:49] Art Bell:  
 I don't know.

@@ -501,7 +501,7 @@ And yet,
 And Yet,
 
 [00:53:13] Nicholas J. Begich:  
-Carry their own.
+still carry their own.
 
 [00:53:14] Art Bell:  
 And yet, communicate with say submarines at sea. So they're creating modulated EMP pulse,
@@ -531,7 +531,19 @@ Right.
 Of course they would research it, and I'm sure others are, as well. But do they? The big question is: Do they know what the hell they're doing, and do they know what the effects will be when they first detonated an atomic weapon? There were people who thought, fortunately it didn't happen, that air molecules might actually ignite, or chain react, and we could blow up our whole atmosphere. Now I'm not saying something like this will happen with HAARP, but do they really know when they start pumping a billion? What is it, 100 billion watts?
 
 [00:55:59] Nicholas J. Begich:  
-That's the that's what they desire. What they have right now designed is for 1 billion watts. Headed on phase two, which the contract is led on, but not funded yet, 4.7 billion watts, and then it's modular. It's designed to be added to continuously. Right. What what the question is, what will it do, and do they really know? I think all of the scientists involved on the front end of the project,
+That's the that's what they desire. What they have right now designed is for 1 billion watts. Headed on phase two, which the contract is led on, but not funded yet, 4.7 billion watts, and then
+
+[00:56:11] Art Bell:  
+Mm-hmm.
+
+[00:56:11] Nicholas J. Begich:  
+it's modular. It's designed to be added to continuously.
+
+[00:56:14] Art Bell:  
+Right.
+
+[00:56:15] Nicholas J. Begich:  
+What what the question is, what will it do, and do they really know? I think all of the scientists involved on the front end of the project,
 
 [00:56:22] Art Bell:  
 Yes,
@@ -2003,16 +2015,28 @@ What about let's go to one?
 And I look, I'm a skeptic too. I've simply said, if there is such a thing, if there is a real thing, Scallion's the one. That's all I've said.
 
 [02:48:53] Caller 23 (Kevin):  
-What about Nostradamus? Have you ever seen anything printed actually printed and published prior to say the 1920s?
+What about Nostradamus? Have you ever seen anything printed, actually
+
+[02:48:57] Art Bell:  
+Well, Nostradam-
+
+[02:48:57] Caller 23 (Kevin):  
+printed and published
+
+[02:48:58] Art Bell:  
+Right.
+
+[02:48:58] Caller 23 (Kevin):  
+prior to, say, the 1920s?
 
 [02:48:59] Art Bell:  
 But he's dead.
 
 [02:49:01] Caller 23 (Kevin):  
-Did he predicted Hitler?
+That he- that he predicted Hitler?
 
 [02:49:02] Art Bell:  
-Yeah, he's dead.
+Yeah, he's, he's dead.
 
 [02:49:04] Caller 23 (Kevin):  
 Right.

@@ -185,7 +185,13 @@ Let's get them again: lights, in other words, power, banking, and what else?
 Phones.
 
 [00:29:16] Art Bell:  
-Phones, communication. That's right, phones. All right, one at a time. Power.
+Phones.
+
+[00:29:16] Edward Yourdon:  
+Telecommunication.
+
+[00:29:17] Art Bell:  
+That's right, phones. All right, one at a time. Power.
 
 [00:29:21] Edward Yourdon:  
 Well, the problem with power, and really most everything else, you start looking at, is that we're not talking about just one power company. Where again, you might imagine the Hollywood miracle through you know the combination of genius and extremely hard work and so on. Maybe they'd fix it. In the case of power, we're dealing with roughly 7,300 utility companies in the United States, right? Of which 108 are nuclear power plants, and of which zero, none whatsoever, are year 2000 compliant at the moment.
@@ -482,7 +488,7 @@ To reality.
 To reality. Now, if it turns out that half the states collapse and cannot send out monthly pension checks, then there is a risk, obviously, which none of us want to contribute to. But I don't think we're going to be a factor at that point. If people are convinced, as say the Russian citizens seem to be today, that things are not going well, they're going to be down at the bank trying to get their money out.
 
 [00:54:18] Art Bell:  
-Well, all right. Let's approach it this way. What have you done? Without giving me specifics, what have you personally done to prepare? Have you taken? I'm. Well, I don't know how you even asked this. Have you taken steps to personally prepare financially?
+Well, all right. Let's approach it this way. What have you done? Without giving me specifics, what have you personally done to prepare? Have you taken- I'm- Boy, I don't know how you even ask this. Have you taken steps to personally prepare financially?
 
 [00:54:46] Edward Yourdon:  
 I've taken some. I'm still up in the air about some others because the options are not easy and obvious.

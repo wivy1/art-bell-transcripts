@@ -1769,7 +1769,25 @@ Well, I'll tell you. You know, at first I started thinking, well, you know, ther
 Yeah,
 
 [02:24:54] Ronald Klatz:  
-Many of them being murders, suspicious suicides. One guy being chopped up into little pieces and stuffed into three different suitcases. You kind of go, what is happening here? And a suspicious amount of them are involved in microbiology and associated with government sponsored research.
+Many of them being murders, suspicious suicides.
+
+[02:24:57] Art Bell:  
+So true.
+
+[02:24:58] Ronald Klatz:  
+One guy being chopped up into little pieces and
+
+[02:25:00] Art Bell:  
+Right.
+
+[02:25:00] Ronald Klatz:  
+stuffed into three different suitcases.
+
+[02:25:04] Art Bell:  
+Uh-huh.
+
+[02:25:05] Ronald Klatz:  
+You kind of go, what is happening here? And a suspicious amount of them are involved in microbiology and associated with government sponsored research.
 
 [02:25:17] Art Bell:  
 Well, you must have colleagues who are in those in the fields of microbiology.
@@ -1804,10 +1822,10 @@ No,
 You have a way of squeezing it out of me, Art.
 
 [02:26:34] Art Bell:  
-Well, you really are the first doctor who's said this out loud. So I appreciate it. And
+Well, you really are the first doctor who's said this out loud. So I appreciate it.
 
 [02:26:42] Ronald Klatz:  
-Again, I'm not saying that there absolutely is something to it, but it's. But it deserves an explanation. Let's put it that way.
+Okay, and I- and, and again, I'm not saying that there absolutely is something to it, but it's. But it deserves an explanation. Let's put it that way.
 
 [02:26:52] Art Bell:  
 Wildcard line, you're on the air with Dr. Klatz. Good morning.

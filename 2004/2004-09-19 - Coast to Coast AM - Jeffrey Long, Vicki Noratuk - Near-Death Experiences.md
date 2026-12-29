@@ -1373,10 +1373,10 @@ And so this experience healed a lot of that. And she was there to meet me becaus
 How do you know? How do you know that was Jesus?
 
 [01:37:39] Vicki Noratuk:  
-It was like direct link, mind to mind, spirit to spirit. It was a total understanding of him and he of me, and like there was nothing that could be hidden. And I immediately recognized him and knew that that was who it was.
+It was like direct link, mind to mind, spirit to spirit. It was a total understanding of him and he of me, and like there was nothing that could be hidden. And I immediately recognized him and knew that that was who it was. And-
 
 [01:37:59] Art Bell:  
-And he said to you, or communicated to you, it is not your time.
+And he said to you, or communicated to you, it is not your time?
 
 [01:38:04] Vicki Noratuk:  
 Yes, he said it is not your time yet. I know when every sparrow falls. It is not your time yet. And he said you may not go to my father's house now. You must go back and give birth to your children, and I knew then that I wanted to go back because at first I told him no, I don't want to leave you, and he embraced me. It was like he surrounded me with himself, and the only analogy I can think of is it was the difference between recording with a microphone as the way we talk, and the way that he communicated was like recording with a patch cord.

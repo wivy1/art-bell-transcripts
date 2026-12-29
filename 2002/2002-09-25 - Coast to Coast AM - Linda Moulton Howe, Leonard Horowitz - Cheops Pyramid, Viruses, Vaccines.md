@@ -695,10 +695,28 @@ No, it's on the Congressional Record.
 Beyond, beyond. No, no, with reference to the allegation you made, I eliminated that. I want you to know because I, you said "must be." You didn't document "was," and so we've got to be very careful here.
 
 [01:17:59] Leonard Horowitz:  
-What is that, Art?
+What's that? What is that, Art?
 
 [01:18:02] Art Bell:  
-You said, "I must be on the take," instead of. And so, when you say that, "must be," that's not proof. That's Doctor Horowitz saying, "I think."
+You said-
+
+[01:18:03] Leonard Horowitz:  
+I think-
+
+[01:18:03] Art Bell:  
+"Must be on the take," instead of. And so, when you say that, "must be," that's-
+
+[01:18:10] Leonard Horowitz:  
+Look, look, Art-
+
+[01:18:11] Art Bell:  
+That's not proof.
+
+[01:18:12] Leonard Horowitz:  
+You know what?
+
+[01:18:12] Art Bell:  
+That's Doctor Horowitz saying, "I think."
 
 [01:18:14] Leonard Horowitz:  
 I'll get you proof. You know what?
@@ -728,10 +746,16 @@ If it's true, we do. Yes.
 Well, you know what? Then if it's really true, then why would the GAO have just committed scientific fraud? That's another. On the `healingcelebrations.com` website, the last article that's on the right-hand side is US GAO commits scientific fraud in the AIDS inquiry. We're about to launch a lawsuit against the United States General Accounting Office for taking my testimony and totally distorting it, editing it, and I've got it recorded. And they then lied about the scientific researchers from the Aaron Diamond Institute that cited, as I have, that the vaccines are the most likely cause of the spread of HIV/AIDS.
 
 [01:20:15] Art Bell:  
-I don't doubt that vaccines have their risks, but what they would argue is, yes, there are risks attendant to the distribution of vaccines, but the pluses outweigh the risks, and that again, for example, with polio,
+I don't doubt that vaccines have their risks, but what they would argue is, yes, there are risks attendant to the distribution of vaccines, but the pluses outweigh the risks, and that-
+
+[01:20:33] Leonard Horowitz:  
+Again, Art-
+
+[01:20:34] Art Bell:  
+For example, with polio, and-
 
 [01:20:35] Leonard Horowitz:  
-And you don't believe me, and 50%, as you mentioned, of the people emailing you now do not believe me. I have said it to you, and I'll say it to you again. I'll go to my grave saying it. If you do not believe me, then go ahead and get vaccinated, and be prepared to suffer the great wonderful outcomes that the government promises you that you're going to get from getting vaccinated. The smallpox vaccine, by the way, Bush administration's proposal for smallpox.
+You don't believe me, and 50%, as you mentioned, of the people emailing you now do not believe me. I have said it to you, and I'll say it to you again. I'll go to my grave saying it. If you do not believe me, then go ahead and get vaccinated, and be prepared to suffer the great wonderful outcomes that the government promises you that you're going to get from getting vaccinated. The smallpox vaccine, by the way, Bush administration's proposal for smallpox.
 
 [01:21:04] Art Bell:  
 Yes.
@@ -914,7 +938,13 @@ Okay.
 Because I have routinely gone out and spoken before audiences across this great nation. I have had people in my seminars who are less than trustworthy, some of whom have, like people in your audience, Art, gotten arrested, and some of those people were held as suspects. Particularly since the FBI wanted to pin the anthrax mailings on the fundamentalist Christian right-wing patriots, I've had many of those people in my audiences, and so there was one fellow who was arrested who said that, "Well, Doctor Horowitz provides a lot of information that you guys need to attend to." And so then they came to me and said, "Did you speak in such and such? Did you know this person such and such?" And that's where they wanted to pin me.
 
 [01:32:54] Art Bell:  
-Well, as a matter of curiosity, Doctor, usually FBI policy, at least since Hoover, has followed the general political dictates, beliefs of the administration in office at the time. Now, why would the Bush administration wish to pin this on right wing Christian patriots? I mean, that doesn't jive.
+Well, as a matter of curiosity, Doctor, usually FBI policy, at least since Hoover, has followed the general political dictates, beliefs of the administration in office at the time. Now, why would the Bush administration wish to pin this on right wing Christian patriots?
+
+[01:33:16] Leonard Horowitz:  
+Oh, it's perfect.
+
+[01:33:16] Art Bell:  
+I mean, that doesn't jive.
 
 [01:33:17] Leonard Horowitz:  
 No, it does jive. It's perfect.

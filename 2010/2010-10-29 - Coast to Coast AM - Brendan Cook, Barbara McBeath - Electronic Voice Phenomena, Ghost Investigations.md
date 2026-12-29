@@ -96,7 +96,7 @@ I have not accepted it truly, not completely. I kind of lean in that direction, 
 That's what's happening.
 
 [00:15:55] Art Bell:  
-Oh, I know. I know. Have you made that?
+Oh, I know. I know. Have you made that, that leap?
 
 [00:15:58] Brendan Cook:  
 Well, ultimately, really, that's why we do this. I mean, we do this to try and prove to ourselves, you know, there is something on the other side. You know, I'd like nothing more than to record the voice of one of my lost relatives, just to say, oh, you know, everything's going to be okay. And we still haven't done anything like that. But I think that's what keeps pushing us. Is you know, I mean, because I'll be completely honest, I still haven't proven to myself that there is something else on the other side.
@@ -2166,7 +2166,13 @@ Hi, I - I would like to know if your guest has ever worked with. It's a new item
 In other words, it's a voice box enabling the spirits to say something aloud. Of course, there has been some research and some controversy in that area, right, guys?
 
 [02:34:54] Brendan Cook:  
-Yeah, it's basically like Spiricom was. Right. Relies upon the same pretty much principle. No, we haven't used it. You know, there's been some questions about the Spiricom stuff, and that's a lot of why we haven't got into it.
+Yeah, it's basically like Spiricom was.
+
+[02:34:57] Art Bell:  
+Right.
+
+[02:34:59] Brendan Cook:  
+Relies upon the same pretty much principle. No, we haven't used it. You know, there's been some questions about the Spiricom stuff, and that's a lot of why we haven't got into it.
 
 [02:35:11] Art Bell:  
 Yes, but it's still, regardless of what Spiricom was, whether it was legit or not, it's a good idea. In other words,

@@ -480,7 +480,13 @@ No?
 I saw The Martian.
 
 [00:51:44] Art Bell:  
-The Martian. The Martian. Okay, good. That's fine. That's a good example. CGI has come so far, Kevin, that you know it. What we see on the screen can be made to look more real than real. So the end of you know it's over. I mean, anything can be faked, and it can be faked to look really, really good. My experience is that if you have a blurry UFO photograph, everybody goes ah, another blurry photograph. If it's too clear, they go ah, it's too clear.
+The Martian. Okay, good. That's fine. That's a good example. CGI has come so far, Kevin, that-
+
+[00:51:52] Kevin D. Randle:  
+Oh yes.
+
+[00:51:53] Art Bell:  
+You know, it- what we see on the screen can be made to look more real than real. So the end of you know it's over. I mean, anything can be faked, and it can be faked to look really, really good. My experience is that if you have a blurry UFO photograph, everybody goes ah, another blurry photograph. If it's too clear, they go ah, it's too clear.
 
 [00:52:19] Kevin D. Randle:  
 Yes, I've run into that too. No matter what you do in the way of the UFO spectrum, they're going to complain about it for some reason. But that was my point: is that the computer generated graphics, images that you can do on your home computer can look so real.
@@ -1030,10 +1036,7 @@ Right, I was aware of that.
 Financial pressure on them to do anything. That was Philip Klass's idea.
 
 [01:44:34] Art Bell:  
-Yeah, well, Philip.
-
-[01:44:36] Art Bell:  
-Let's go to Troy on Skype. Hello, Troy.
+Yeah, well, Philip. Let's go to Troy on Skype. Hello, Troy.
 
 [01:44:41] Caller 3 (Troy):  
 Hey, Art, how you doing?
@@ -1099,10 +1102,10 @@ If they were friendly, I would think they would just come down, you know, say hi
 I guess it depends what your intentions are, Kevin.
 
 [01:47:41] Kevin D. Randle:  
-Well, I've always thought of a lot of this as the prime directive, which was observe but don't meddle. Kind of an anthropological point of view, where you observe the primitive people and see how their society works without really injecting anything from your culture into it. So if you're a space-faring race, it'd be much easier to observe what we're doing on Earth without getting involved in our day-to-day lives. So, I've always kind of thought of it as the prime directive: observe, but don't participate. And that's a fairly benign thing. But there's always the possibility that we're dealing with more than one race. So, one or two races may be benign, and one of them is kind of malevolent.
+Well, I've always thought of a lot of this as the prime directive, which was observe but don't meddle. Kind of an anthropological point of view, where you observe the primitive people and see how their society works without really injecting anything from your culture into it. So if you're a space-faring race, it'd be much easier to observe what we're doing on Earth without getting involved in our day-to-day lives. So, I've always kind of thought of it as the prime directive: observe, but don't participate. And that's a fairly benign thing. But there's always the possibility that we're dealing with more than one race. So, one or two races may be benign, and one of them is kind of malevolent. So you've got to kind of look at all the evidence.
 
 [01:48:24] Art Bell:  
-Is that what you think? That is that what you think that we're dealing with many races?
+Is that what you think, that we're- is that what you think that we're dealing with many races?
 
 [01:48:32] Kevin D. Randle:  
 I think that if you're looking at it, there probably is more than one race involved. And I think that if there is any kind of galactic communication out there, and I don't know that there is, but if you're involved in that and you tell your pals on another star system, you know you got to go out to take a look at Earth, see what they're doing, that it would inspire them to come and take a look at it as well. So there may be more than one group involved, and I know that there is some evidence, some suggestion that there's more than one race involved. And if you look at the information from the abductees, for example, you get a wide variety of descriptions of the creatures involved.
@@ -1616,7 +1619,7 @@ Art?
 Yes, there you are.
 
 [02:20:58] Caller 15 (Howard):  
-I am listening to you on KXL 101 out of Portland, Oregon.
+I am listening to you on KXL 101 out of Vanc- out of Portland, Oregon.
 
 [02:21:04] Art Bell:  
 That's the way to do it. Thank you.

@@ -352,10 +352,10 @@ I've got to agree with you. This is very important evidence, Richard, and bolste
 There's been some pretty interesting publicity. I must tell you, this is a newsflash. Mel Gibson's personal assistant called me two days ago,
 
 [00:30:20] Art Bell:  
-And
+Uh-huh.
 
 [00:30:21] Richard C. Hoagland:  
-This was before. No, it was right after he had won the director's award and best picture.
+And this was before. No, it was right after he had won the director's award and best picture.
 
 [00:30:27] Art Bell:  
 Yes.
@@ -564,10 +564,10 @@ Right.
 Well, we have had additional NASA people write to us and fax us. If you are a NASA person, either with the agency or formerly, remember there are people inside who are helping us because they know we're not crazy. We are not kooks. We are very serious,
 
 [00:38:58] Art Bell:  
-And
+Yes.
 
 [00:38:58] Richard C. Hoagland:  
-We're going to get to the bottom of this. If you're one of those people and you know something or want to share something, and do it even anonymously at this point, we will respect that and we will abide by your wishes. But please help us. If you want to be of help with the media, continue making the calls. It is having an effect. The American people can make their wishes known by picking up the phone and dialing various media. The NPR experience tonight is demonstrable evidence that you can make a difference.
+And we're going to get to the bottom of this. If you're one of those people and you know something or want to share something, and do it even anonymously at this point, we will respect that and we will abide by your wishes. But please help us. If you want to be of help with the media, continue making the calls. It is having an effect. The American people can make their wishes known by picking up the phone and dialing various media. The NPR experience tonight is demonstrable evidence that you can make a difference.
 
 [00:39:28] Art Bell:  
 All right. These latest photographs that you've talked about, that without enhancement show a lot of what you've been talking about.
@@ -737,7 +737,7 @@ Yes,
 It's
 
 [01:00:37] Art Bell:  
-It's strong evidence, and anybody with any ethical, ethical look at this can't just joke about it, and if they do, then the joke's on them.
+It's strong evidence, and anybody with any ethical look at this can't just joke about it, and if they do, then the joke's on them.
 
 [01:00:52] Caller 3:  
 Yeah. Hey, on to something lighter. Yes, someone donated me a old military ham radio.
@@ -1126,7 +1126,7 @@ Well, it all ties into that.
 Well, all right, fine, but let's keep it so that we can all understand it. Why was there an order for you to remain in the county, or why did they say there was one? For on what grounds?
 
 [01:29:10] Caller 10 (recording):  
-Well, on and I've been in contact with the Freemen. I guess, unlawful acts. What I would consider from, you know, agents, the county government, basically on the right to travel. And
+Well, on and I've been in contact with the Freemen, fighting, I guess, unlawful acts. What I would consider from, you know, agents, the county government, basically on the right to travel. And I was-
 
 [01:29:31] Art Bell (recording):  
 Sir, nobody disputes the right to travel.
@@ -2123,7 +2123,13 @@ We better be.
 [02:22:08] Caller 18 (Bill):  
 I'm sorry.
 
-My radio is down, and I'm calling from Montana.
+My radio is down.
+
+[02:22:10] Art Bell:  
+That's, that's good.
+
+[02:22:10] Caller 18 (Bill):  
+And I'm calling from Montana.
 
 [02:22:13] Art Bell:  
 Yes, sir. Where are you in Montana?

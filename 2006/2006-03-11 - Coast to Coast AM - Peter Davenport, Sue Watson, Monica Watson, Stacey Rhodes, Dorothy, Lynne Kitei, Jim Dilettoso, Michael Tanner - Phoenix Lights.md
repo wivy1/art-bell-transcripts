@@ -2152,10 +2152,10 @@ And they were taken up there allegedly to have their health checked. Quote, "the
 Was there any reason given to not be talking about this?
 
 [02:23:56] Peter Davenport:  
-No, not that I'm aware of. No.
+No, not that I'm aware of.
 
-[02:23:58] Art Bell:  
-Oh, is this weird or what?
+[02:23:57] Art Bell:  
+No. Oh, is this weird or what?
 
 [02:23:59] Peter Davenport:  
 It is a very, very strange story. We have I placed a two or three page summary of just the facts on our website a number of years ago. It's generated a great deal of interest, a great deal of controversy.

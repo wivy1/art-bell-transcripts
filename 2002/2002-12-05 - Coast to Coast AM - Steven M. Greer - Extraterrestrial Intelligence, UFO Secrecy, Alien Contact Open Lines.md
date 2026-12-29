@@ -819,7 +819,13 @@ But if you think about our guns and think about what their guns must be like to 
 Of course.
 
 [01:07:52] Art Bell:  
-Why would any? Well, so.
+Why would any-
+
+[01:07:53] Steven M. Greer:  
+Of course.
+
+[01:07:53] Art Bell:  
+Well, so.
 
 [01:07:54] Steven M. Greer:  
 Well, on one level, I think there are some folks who know that that response is unlikely because, it you know, my own view on this, having studied this for now a number of years, and actually since I was about eight years of age, when my uncle was designing the lunar module, I got interested in these things, and after I had an encounter with one of these craft and the creatures on it. I came to the conclusion that that is unlikely that that civilizations could evolve to the point of escaping their own solar system or perhaps even their own biosphere for any length of time without destroying each other, unless they had socially and spiritually, if I can say so, evolved past that kind of naked aggression and violence. And this is why I seriously doubt that's what we're facing. However, it's not to say that perhaps there's a big cosmic mirror being held up to us. I mean, in the sense, and let me be clear what I mean by that: we have a situation where a society from other star systems were to observe us in the last 100 years, they would be concerned about our capacity to be some trouble out there. So perhaps we have tried to do some things to stretch our wings out there in space and have been tossed back like a bad penny. And I'm not so sure that's not appropriate, but it may have angered those who would like to have stretched their wings.
@@ -1509,10 +1515,16 @@ Only you know that for sure. But it sounds like you.
 Okay, well, I'm sorry because I didn't. I'm sorry, Art.
 
 [01:54:02] Art Bell:  
-That's all right. Go ahead. So, where are you?
+That's all right. Go ahead. So where, where are you?
 
 [01:54:04] Caller 13:  
-Well, I would prefer to stay anonymous because I, if you don't mind.
+Well, I would prefer to stay anonymous because I-
+
+[01:54:07] Art Bell:  
+Okay. That's-
+
+[01:54:08] Caller 13:  
+If you don't mind.
 
 [01:54:09] Art Bell:  
 All right. Well, we know you're east of the Rockies.
@@ -1566,16 +1578,28 @@ I remember being on a gurney.
 So they didn't take your tonsils. Then what do you think they did?
 
 [01:55:05] Caller 13:  
-Well, I'm not sure. That's why I want to know, and I want you to help me, and I want your people to help me. And I remember screaming, and I remember going in, and that they were putting a mask over my face and dropping something on it. And then I remember, you know the old Twilight Zone with the little, like, target thing that goes around and around, you know, on the
+Well, I'm not sure. That's why I want to know, and I want you to help me, and I want your people to help me. And I remember screaming, and I remember going in, and that they were putting a mask over my face and dropping something on it. And then I remember, you know the old Twilight Zone with the little, like, target thing that goes around and around, you know, on the Twilight Zone.
 
 [01:55:35] Art Bell:  
-Oh, oh, yes, yes, yes, yes, the circle within a circle. Right, right.
+Oh, oh, yes, yes, yes, yes, the-
 
-[01:55:39] Caller 13:  
-That goes around and around.
+[01:55:36] Caller 13:  
+Okay.
+
+[01:55:37] Art Bell:  
+The circle within a circle.
+
+[01:55:38] Caller 13:  
+Right, right, that goes around and around.
 
 [01:55:40] Art Bell:  
-Yeah, little spiral, actually.
+Yeah.
+
+[01:55:41] Caller 13:  
+Little target thing.
+
+[01:55:41] Art Bell:  
+Spiral, actually spiral.
 
 [01:55:42] Caller 13:  
 Spiral, yes, thank you. And that's the last thing I remember. And from that point on, Art, my mother- my grandmother, I say mother's grandmother because they were the ones who raised me. I would go to school, but at night when I'd go out to play, she said the first thing you'd do is go out on the porch, and you look up in the sky and you look at stars.
@@ -2019,10 +2043,10 @@ Well, I have type two diabetes now, but I didn't then, and I think yes, I think 
 If you had been tested positive for being fertile, what do you think would have happened? They would have taken sperm, or what?
 
 [02:17:48] Caller 17:  
-They did.
+Well, they did.
 
 [02:17:49] Art Bell:  
-Oh, well, I see. So that's how they tell you now.
+Oh, they- well, okay, I see. So that's how they figured out.
 
 [02:17:52] Caller 17:  
 They took blood. They did something to my eyes. They something up my nose. They did a number of things to me.

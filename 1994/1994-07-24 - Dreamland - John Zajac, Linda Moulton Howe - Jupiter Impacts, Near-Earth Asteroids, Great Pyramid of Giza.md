@@ -1113,7 +1113,13 @@ All right, let me stop you here, John. You are making the case, are you not, tha
 Absolutely.
 
 [01:33:40] Art Bell:  
-All... All right. If you - if you can - if, if you can mathematically derive the biblical events that you talked about, can you derive any further prophecy or as yet unrevealed prophecy from the same numbers?
+All... All right. If you - if you can - if, if you can mathematically derive the biblical events that you talked about-
+
+[01:33:49] John Zajac:  
+Mm-hmm.
+
+[01:33:50] Art Bell:  
+Can you derive any further prophecy or as yet unrevealed prophecy from the same numbers?
 
 [01:34:00] John Zajac:  
 I can't. There is a date further up where the Grand Gallery, you know, ends, and that's the year 1914, start of World War I, first global war, invention, if you will, or the culmination of modern technology from a medical standpoint, aviation standpoint, technology really started exploding in the beginning of the 20th century.

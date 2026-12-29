@@ -1706,7 +1706,7 @@ Okay, so -
 It's a possibility, and everyone would say it's a possibility.
 
 [02:08:56] Art Bell:  
-Would you?
+Would you class-
 
 [02:08:56] Lisa Randall:  
 I just don't know if people would say it's likely.
@@ -2005,8 +2005,11 @@ Yes. Good evening, Art. Good evening, Doctor.
 [02:23:00] Art Bell:  
 Good evening.
 
+[02:23:00] Lisa Randall:  
+Good evening.
+
 [02:23:00] Caller 11:  
-Good evening. My question to you, Doctor, is: Have you ever figured out or considered a time phase or time shift theory that inputs everything into your quantum mechanics theory?
+My question to you, Doctor, is: Have you ever figured out or considered a time phase or time shift theory that inputs everything into your quantum mechanics theory?
 
 [02:23:11] Lisa Randall:  
 I don't even know what that means. I'm afraid.
@@ -2123,16 +2126,13 @@ It's been pretty - It's been doing pretty well, and people like it. It's been ve
 All right. Well, I want to thank you. I want to thank you for being here.
 
 [02:27:07] Lisa Randall:  
-Thank you for having me. It's been - and thank you, your audience, for listening and answering good questions.
+Thank you for having me. It's been - and thank you, your audience, for listening and asking good questions.
 
-[02:27:12] Art Bell:  
-Where are you located?
+[02:27:11] Art Bell:  
+And I had forgotten to ask, where are you located?
 
 [02:27:13] Lisa Randall:  
-I'm in Cambridge.
-
-[02:27:15] Art Bell:  
-In general.
+I'm in Cambridge, in general.
 
 [02:27:16] Art Bell:  
 So you're really pretty tired right now.

@@ -710,7 +710,13 @@ Sexy, all right.
 Yeah. And the extrasolar planets are really exciting to find them, obviously. And in fact, there are so many nowadays that just the discovery of a new planet doesn't make news. It has to be special in some way. And this particular one was very exciting because it happened to be just in the right place in its solar system. It was not too hot. It's not too cold. It's just right, like the Earth, to for water to be in the liquid form. If it were too cold, if it were a bit further away from its sun, the water would freeze, and you'd end up just with ice everywhere. If it were too hot, it would all boil away. But this one is just in the right place, it seems, for water to exist on the surface. And what we certainly know is that all life on Earth, or at least all terrestrial life, needs fresh water to survive. And it was a crucial ingredient in the development of life. So this is one of the big candidates for where we might find some life outside our own planet.
 
 [01:12:22] Art Bell:  
-Yes, well, indeed, and that is very exciting. You could perhaps take a human being, transport them to that planet, and they'd find temperatures in the mid seventies or so. They'd probably find running water, probably find foliage, and perhaps life at some level.
+Yes, well, indeed, and that is very exciting. You could perhaps take a human being, transport them to that planet, and they'd find temperatures in the mid seventies or so. They'd probably find running water,
+
+[01:12:35] Richard Massey:  
+Yes.
+
+[01:12:35] Art Bell:  
+probably find foliage, and perhaps life at some level.
 
 [01:12:42] Richard Massey:  
 Yeah, who knows? What probably not? I don't know. I'm skeptical about the idea that there's going to be advanced life anywhere in the-
@@ -1397,7 +1403,7 @@ Okay. Hey.
 How small could a sustainable black hole be?
 
 [02:12:06] Richard Massey:  
-Those holes are great. So the question is, sort of, would we be able to see any of these small small black holes? And in fact, we might be able to see small black holes or even dark matter if it by if it sort of evaporates and turns into a shower of light in the form of gamma rays. And there is actually an experiment that's going to be launched soon. Another satellite called GLAST. I forget what this stands for. Gamma rays observation space telescope something or other. We're very good at coming up with acronyms, but not quite knowing what they stand for. But this thing is going to try and spot the decay of things like of specifically dark matter, if it happens to eventually turn into light, and that might also find things like the showers of particles produced when black holes evaporate and fizzle away. So there are experiments underway to sort of test these things, but we haven't found any yet. We're still still looking.
+Those hoagies are great. So the question is, sort of, would we be able to see any of these small small black holes? And in fact, we might be able to see small black holes or even dark matter if it by if it sort of evaporates and turns into a shower of light in the form of gamma rays. And there is actually an experiment that's going to be launched soon. Another satellite called GLAST. I forget what this stands for. Gamma rays observation space telescope something or other. We're very good at coming up with acronyms, but not quite knowing what they stand for. But this thing is going to try and spot the decay of things like of specifically dark matter, if it happens to eventually turn into light, and that might also find things like the showers of particles produced when black holes evaporate and fizzle away. So there are experiments underway to sort of test these things, but we haven't found any yet. We're still still looking.
 
 [02:13:13] Art Bell:  
 Well, I asked how small a sustainable black hole might be.

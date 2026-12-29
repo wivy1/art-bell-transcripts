@@ -629,10 +629,22 @@ All right. Let's, without delay- I'll tell you, you can hold the phone a little 
 Okay, we'll go.
 
 [00:30:04] Art Bell:  
-Go to the second critical tape. Same man. Second interview, folks. Here we go. Go ahead, Tiffany. Go ahead and put it on.
+Go to the second critical tape. Same man. Second interview, folks.
+
+[00:30:09] Tiffany Brendt:  
+Yes.
+
+[00:30:10] Art Bell:  
+Here we go. Go ahead, Tiffany.
+
+[00:30:11] Tiffany Brendt:  
+Okay.
+
+[00:30:11] Art Bell:  
+Go ahead and put it on. Once again-
 
 [00:30:13] Tiffany Brendt (recording):  
-Once again, it's April 3rd, and this is a follow-up to the interview of March 21st, 2001, with my Deep Sky source. We've spoken with each other via phone, and we've met before, correct?
+It's April 3rd, and this is a follow-up to the interview of March 21st, 2001, with my Deep Sky source. We've spoken with each other via phone, and we've met before, correct?
 
 [00:30:23] Deep Sky (recording):  
 Yes.

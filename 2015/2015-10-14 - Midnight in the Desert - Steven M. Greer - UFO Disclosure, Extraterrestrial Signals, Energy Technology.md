@@ -1207,7 +1207,7 @@ Billy Meier.
 Yeah, and my comment was that I think that maybe the reason that you, as a host, have a problem with things like shadow people and the Ouija board or whatever is because it takes a person who is extremely spiritual and morally sound to be able and of courage to have a lot of courage to be able to deal with having a positive experience with these entities because if not you're vulnerable to those negative entities. Sorry, I'm super nervous talking about it, but I think that's why certain people have the experience that they do, and they are more afraid of it because they-
 
 [02:21:42] Art Bell:  
-All right. Well, this is a subject here for open lines or something between you and I. No problem. We can talk about it, but we've got Doctor Greer here. So,
+All right. Well, this is a subject, sir, for open lines or something between you and I. No problem. We can talk about it, but we've got Doctor Greer here. So,
 
 [02:21:52] Caller 13 (Kelsey):  
 Okay.

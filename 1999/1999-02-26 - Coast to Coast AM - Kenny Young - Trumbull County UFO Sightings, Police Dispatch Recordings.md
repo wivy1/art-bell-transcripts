@@ -485,7 +485,7 @@ Yeah. How about that? Well. You know, I want to see the science involved in draw
 Yeah, they probably have a chapter in their little handbook about how to debunk even the most obvious and real cases of UFO or saucer sightings.
 
 [00:32:14] Kenny Young:  
-When we get into the details of this, we're going to see that the twinkling star scenario is viable here. Not in every case, but as things later progress, I can see where that explanation can be you know.
+When we get into the details of this, we're going to see that the twinkling star scenario is viable here. Not in every case, but as things later progress, I can see where that explanation can be, you know, bandied, bantered about or something, but-
 
 [00:32:33] Art Bell:  
 Well, all right. That that will be then as a result of your audiotapes because it sure as hell wasn't the result of Confirmation. Now, in Confirmation, if you weren't laughing when you heard the fellow talk about star as an explanation, then you weren't watching. You weren't listening.
@@ -1517,10 +1517,10 @@ He really did not exhibit any curiosity about this. And shoot, you know, if some
 Absolutely, because you're sitting there watching normal air traffic, bored as hell.
 
 [01:11:07] Kenny Young:  
-And think of this also. Now, this is just for our you know interest here to surmise on the FAA tower operator asked the dispatcher, "How close is this to a hospital?" And his reasoning for doing so would be
+And think of this also. Now, this is just for our you know interest here to surmise on this. The FAA tower operator asked the dispatcher, "How close is this to a hospital?" And his reasoning for doing so would be maybe-
 
 [01:11:24] Art Bell:  
-Maybe helicopter
+Helicopter.
 
 [01:11:25] Kenny Young:  
 To assert right that this could be a life flight helicopter.
@@ -3502,8 +3502,8 @@ A good, very good question. I think not all police departments, of course, have 
 [02:23:43] Kenny Young:  
 That was something I tried to get details about. I think, like you say, Art, they don't all have them. This was '94, so I think today you're more apt to find something like that.
 
-[02:23:58] Art Bell:  
-Yep. However, he was right about the Polaroids. However, it may-I wonder if there are some private Polaroids circulating about.
+[02:23:56] Art Bell:  
+Yep. Yep. However, he was right about the Polaroids. However, it may-I wonder if there are some private Polaroids circulating about.
 
 [02:24:09] Kenny Young:  
 Well, I'd be curious to know if there's a private home video somewhere.

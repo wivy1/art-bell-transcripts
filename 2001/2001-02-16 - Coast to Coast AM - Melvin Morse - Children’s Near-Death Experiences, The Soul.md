@@ -104,7 +104,25 @@ And we will.
 I certainly though that there's you know there's lots of people that are sort of living in a semi comatose state that are never expected to revive. You know, all the debate over life and death applies to those patients.
 
 [00:10:46] Art Bell:  
-I think my question is, doctor, after your heart has stopped and the vitals have stopped, how long are you still able to detect some emanations from the brain?
+I think my ques-
+
+[00:10:46] Melvin Morse:  
+I'm talking about, you know-
+
+[00:10:47] Art Bell:  
+You know, I think my question is, doctor, after your heart has stopped
+
+[00:10:52] Melvin Morse:  
+Mm-hmm.
+
+[00:10:53] Art Bell:  
+and the vitals have stopped,
+
+[00:10:54] Melvin Morse:  
+Yeah.
+
+[00:10:55] Art Bell:  
+how long do you- are you still able to detect some emanations from the brain?
 
 [00:11:01] Melvin Morse:  
 Well, you know, in an ideal situation, about four to six minutes before the brain dies.
@@ -2159,7 +2177,7 @@ And I was in there for about 25 minutes, and while I was in there, I actually wa
 Mm-hmm. All right.
 
 [02:15:14] Melvin Morse:  
-Well, we studied people that had near-death experiences, and we found that their psychic abilities were clearly heightened. We looked at adults that had near-death experiences as children, and we found that they had more verifiable psychical experiences than professional psychics that we used as controls. And this goes back to what we were talking about earlier, Art, about the importance of understanding how personal the experience is. You know, you were saying, well, gosh, if the experience is so personalized, et cetera, well, that sort of devalues it. But on the other hand, it helps to understand our caller's experience because our caller certainly had a near-death experience, but it just contained imagery that didn't fit with, you know, our conventional description of a near-death experience.
+Well, we studied people that had near-death experiences, and we found that their psychic abilities were clearly heightened. We looked at adults that had near-death experiences as children, and we found that they had more verifiable psychical experiences than professional psychics that we used as controls. And this goes back to what we were talking about earlier, Art, about the importance of understanding how personal the experience is. You know, you were saying, well, gosh, if the experience is so personalized, et cetera, well, that sort of devalues it. But on the other hand, it helps to understand our caller's experience because our caller certainly had a near-death experience, but it just contained imagery that didn't fit with, you know, our conventional description of a near-death experience. You know, it's just that simple.
 
 [02:16:03] Art Bell:  
 Well, all it devalues is the concept of consciousness continuing.

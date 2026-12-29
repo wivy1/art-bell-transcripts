@@ -35,19 +35,31 @@ Well, that's the first thing that came to my mind. Later on, I talked to him abo
 And all the missiles were shutting down.
 
 [00:02:58] Robert Salas (recording):  
-Well. My recollection was that most of our missiles shut down. The
+Well. My recollection was that most of our missiles shut down.
 
 [00:03:06] Linda Moulton Howe (recording):  
-Implication was that there was some connection between this red UFO at the gate and an electronic and electromagnetic interruption with the missiles.
+The implication was that there was some connection between this red UFO at the gate and an electronic and electromagnetic interruption with the missiles.
 
 [00:03:17] Robert Salas (recording):  
 Yes, there was some. So this was very unusual. We reported it. We we got got maintenance crews to go out there, and while we're still down there, before we were relieved, we got another call from another flight, and this was Echo Flight. That the same thing had happened at their flight, and all of their missiles shut down. All ten missiles of their ten missiles shut down.
 
 [00:03:45] Linda Moulton Howe (recording):  
-This on the same day, March 16th, 1967? Yes. So you're saying that maybe at least five in your command, and ten and another, so for a total of at least 15 missiles went down.
+Was this on the same day, March 16th, 1967?
+
+[00:03:48] Robert Salas (recording):  
+Yes.
+
+[00:03:49] Linda Moulton Howe (recording):  
+So you're saying that maybe at least five in your command and ten in another, so for a total of at least 15 missiles went down.
 
 [00:03:57] Robert Salas (recording):  
-Yes. That Air Force has been on record, and I've got copies of what they have stated that no UFO incident has ever had any impact on the national security of the United States. And that that is false. That is false. Absolutely. And this was a statement made by the Air Force in 1969. This happened in 1967.
+Yes. That Air Force has been on record, and I've got copies of what they have stated that no UFO incident has ever had any impact on the national security of the United States.
+
+[00:04:16] Linda Moulton Howe (recording):  
+And that that is false.
+
+[00:04:18] Robert Salas (recording):  
+That is false. Absolutely. And this was a statement made by the Air Force in 1969. This happened in 1967.
 
 [00:04:28] Linda Moulton Howe (recording):  
 Well, why do you think they chose a policy of lying about it?
@@ -65,10 +77,16 @@ Yes.
 And did they have any explanation for how this could have happened?
 
 [00:05:21] Robert Salas (recording):  
-No, we've been able to contact two of the engineers who have to be have worked for Boeing at the time that investigated this incident, and they both told us that they were never able to determine the cause, definitive cause. The Air Force considered this a very critical incident. I have one of the documents we received under FOI request. I believe it was Fifteenth Air Force Headquarters to to Boeing asking for assistance in doing. evaluation, and they said this was a to use the words document was very a cause of grave concern to to the Air Force, and I don't think they would use that terminology if they had any ideas as to how this could have happened.
+No, we've been able to contact two of the engineers who have to be have worked for Boeing at the time that investigated this incident, and they both told us that they were never able to determine the cause, definitive cause. The Air Force considered this a very critical incident. I have one of the documents we received under FOI request. I believe it was Fifteenth Air Force Headquarters to to Boeing.
+
+[00:05:57] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:05:58] Robert Salas (recording):  
+Asking for assistance in doing an evaluation, and they said this was a to use the words document was very a cause of grave concern to to the Air Force, and I don't think they would use that terminology if they had any ideas as to how this could have happened.
 
 [00:06:19] Linda Moulton Howe (recording):  
-And has the military of the United States accepted that as a benign warning, or has there been an effort to be at conflict with this present?
+And has the military of the United States accepted that as a benign warning, or has there been an effort to be at conflict with this presence?
 
 [00:06:31] Robert Salas (recording):  
 Well,
@@ -83,10 +101,16 @@ Right, and you've come forward on this because another person had filed Freedom 
 Right,
 
 [00:07:19] Linda Moulton Howe (recording):  
-Came up with some information. Right, and now you would like to see if there are others who were there at Malmstrom in 1967.
+Came up with some information.
+
+[00:07:22] Robert Salas (recording):  
+Right.
+
+[00:07:22] Linda Moulton Howe (recording):  
+And now you would like to see if there are others who were there at Malmstrom in 1967.
 
 [00:07:28] Robert Salas (recording):  
-Oh yes. Oh. regard to my flight, I know there were at least three guards upstairs and then other guards out in the field that saw UFOs. At the Echo Flight, there were also guards and maintenance personnel that saw UFOs over the Echo Flight launch facilities. And I have, to this date, been unable to locate any of those individuals. So, if there's anybody out there that was present on March 16, 1967, and saw UFOs over any of these facilities, at Malmstrom Air Force. At Malmstrom Air Force Base, I'd sure like to hear from them.
+Oh yes. With regard to my flight, I know there were at least three guards upstairs and then other guards out in the field that saw UFOs. At the Echo Flight, there were also guards and maintenance personnel that saw UFOs over the Echo Flight launch facilities. And I have, to this date, been unable to locate any of those individuals. So, if there's anybody out there that was present on March 16, 1967, and saw UFOs over any of these facilities, at Malmstrom Air Force. At Malmstrom Air Force Base, I'd sure like to hear from them.
 
 [00:08:14] Linda Moulton Howe (recording):  
 And how should they contact you?

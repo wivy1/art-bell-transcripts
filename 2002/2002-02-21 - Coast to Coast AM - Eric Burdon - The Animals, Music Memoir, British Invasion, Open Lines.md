@@ -1430,10 +1430,10 @@ So she kind of—well, still, I know, but there's roots.
 Yeah.
 
 [01:38:00] Art Bell:  
-Usually, there's roots. Yeah.
+Usually, there's roots.
 
 [01:38:02] Eric Burdon:  
-But it, you know, she did change his life, and for a while, I he was very happy. You could see that he was extremely happy for the first time in his life. He lost weight because he always hated being pointed out as the Beatle would get fat first. You know, the pudgy guy.
+Yeah. Yeah. But it, you know, she did change his life, and for a while, I he was very happy. You could see that he was extremely happy for the first time in his life. He lost weight because he always hated being pointed out as the Beatle would get fat first. You know, the pudgy guy.
 
 [01:38:21] Art Bell:  
 Yeah.

@@ -227,10 +227,16 @@ Well, this medical professional, this nurse, and she introduced herself as a nur
 Yeah.
 
 [00:26:34] Lindsey Williams:  
-Now she said if that doorknob stays moist, it can stay there for seven to ten, maybe twelve hours. Yeah. She said another person comes along and touches that doorknob, and in turn puts their hand to their nose when they cough or maybe touch their eyes or put their finger in their mouth or eat food. She said this is airborne.
+Now she said if that doorknob stays moist, it can stay there for seven to ten, maybe twelve hours.
+
+[00:26:40] Art Bell:  
+Yeah.
+
+[00:26:40] Lindsey Williams:  
+She said another person comes along and touches that doorknob, and in turn puts their hand to their nose when they cough or maybe touch their eyes or put their finger in their mouth or eat food. She said this is airborne. Now-
 
 [00:26:55] Art Bell:  
-No. Well, all right, but not then airborne in the sense that achoo, I sneeze, and somebody a couple feet away from me comes down with the same flu virus.
+Well, all right, but not then airborne in the sense that achoo, I sneeze, and somebody a couple feet away from me comes down with the same flu virus.
 
 [00:27:06] Lindsey Williams:  
 She stated that a sneeze or a cough, or maybe even talking rather loudly at times, that a person 7 feet away can be touched by the particles that come out of your mouth and nose. This was this person's explanation of airborne.
@@ -291,7 +297,19 @@ If a news person wanted a shocking story, and they wanted to get in and actually
 Yeah.
 
 [00:32:45] Lindsey Williams:  
-They have not actually shown the pictures of people right now. Oh, that's leading for every office.
+They have not actually-
+
+[00:32:46] Art Bell:  
+That's true.
+
+[00:32:46] Lindsey Williams:  
+-shown the pictures of people right now-
+
+[00:32:49] Art Bell:  
+Oh, that's-
+
+[00:32:49] Lindsey Williams:  
+-bleeding from every orifice.
 
 [00:32:50] Art Bell:  
 Oh, you know that really? I doubt they're going to show those. You know, that's really a good point. The only thing we've seen up until this moment. Oh, Lindsey, I'm so glad you said that. Stock footage. Now -
@@ -778,13 +796,19 @@ I, I really don't actually.
 Okay, this was June the 9th, 1993, International AIDS Conference. It was held in Berlin, Germany, and I took from the minutes a cure for AIDS, and I'll read it. It's only two and a half paragraphs here.
 
 [01:22:01] Art Bell:  
-Well, we only got about 30 seconds. Well, why? I'll tell you what. We're at the top of the hour here, and a newscast. Can you give us another hour?
+Well, we only got about 30 seconds.
+
+[01:22:04] Lindsey Williams:  
+Well-
+
+[01:22:04] Art Bell:  
+Why- I'll tell you what. We're at the top of the hour here, and a newscast. Can you give us another hour?
 
 [01:22:10] Lindsey Williams:  
-Oh, gladly, Art. I'll stay with you any day.
+Oh, gladly, Art. I'll stay with you any day. You-
 
 [01:22:13] Art Bell:  
-You. All right. Very good. Lindsey Williams is my guest.
+All right. Very good. Lindsey Williams is my guest.
 
 Good morning, everybody. This is really frightening stuff. So use discretion in who you allow to hear it, but it is dealing with something horribly apparently real going on in Zaire and apparently spreading in Zaire, it's the Ebola virus.
 
@@ -1179,10 +1203,16 @@ I hope so. Yes, that's really what we try to do here, Lindsey. We've got a zilli
 [01:59:46] Caller 5 (Frances):  
 Saint Louis, Art. This is Frances. I'm calling about a wonderful book called Prescription for Nutritional Healing. It's by Doctor James Balch and Phyllis Balch, CNC It's like an 8-by-10 book, 400 pages. It will give you all the complete description of contents, uses for each herb, vitamin, mineral, antioxidant.
 
-It's wonderful for this immune system problem that we may be having now. There are some things you can take like Suma Coenzyme Q10, Powdered Dearchol,
+It's wonderful for this immune system problem that we may be having now. There are some things you can take like suma, coenzyme Q10, pau d'arco,
 
 [02:00:21] Art Bell:  
-Concrete Tea. Right, right, right. Okay, let's hold it there. You don't need to go through the whole list. Thank you. I would like to ask you what you know about antioxidants, Lindsey. They are kind of faddish right now, but you know they seem to work. So, what is this about antioxidants?
+Right, right, right.
+
+[02:00:21] Caller 5 (Frances):  
+Parsley tea.
+
+[02:00:22] Art Bell:  
+Okay, let's hold it there. You don't need to go through the whole list. Thank you. I would like to ask you what you know about antioxidants, Lindsey. They are kind of faddish right now, but you know they seem to work. So, what is this about antioxidants?
 
 [02:00:40] Lindsey Williams:  
 Well, this is what I was referring to a moment ago. I'm so glad to hear you advertising Big Nodginol, a positive must in our modern day world of so much pollution, because we're coming in contact with everything from electrical magnetic pollution to pollution in the air, water, everything imaginable. These free radicals, and I would highly recommend what our callologist talked about, and what you're advertising on your show tonight is excellent. I wouldn't be without it.

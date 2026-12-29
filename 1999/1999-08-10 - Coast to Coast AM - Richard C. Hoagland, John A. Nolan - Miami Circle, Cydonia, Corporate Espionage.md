@@ -944,7 +944,7 @@ All right, I'm probably going to venture into areas where I'm sure that John wil
 I think it's absolutely possible. They've not had a good control of their tactical, nor very good command and control of their strategic nuclear forces.
 
 [01:02:52] Art Bell:  
-Oh my God!
+Oh my God! I mean-
 
 [01:02:53] John A. Nolan:  
 And we also know that the Spetsnaz guys, the Russian or the Soviet version of our special forces have always had, not always, but for the past decades, at least two have all been equipped with suitcase-sized nuclear devices for the express purpose of being able to carry them into various countries and use them for a variety of nefarious purposes. It's a heck of a lot more difficult to intercept them if they're given that mission than it is to intercept an intercontinental ballistic missile.
@@ -1208,7 +1208,7 @@ How would you argue to the business person out there? You know, I mean, the old 
 Well, let's say that John D. Rockefeller was a fairly successful entrepreneur. One of the things that he felt was a necessary ingredient was that knowing everything about your own. Next to knowing everything about your own business, the next best thing is next is knowing all about the other guy's business, and he was fairly successful doing that.
 
 [01:30:10] Art Bell:  
-Oh yeah.
+Oh yes.
 
 [01:30:11] John A. Nolan:  
 If you've got stockholders, say for example, you're IBM, and IBM of course had a body blow shock when their whole world got turned around by two guys hanging out in Steve Jobs's mother's garage in Cupertino, California.
@@ -1825,8 +1825,8 @@ Well, all right, here we go once again. John Nolan is my guest, and if you have 
 [02:27:28] John A. Nolan:  
 Oh, Clark Kent, probably.
 
-[02:27:34] Art Bell:  
-This certainly is an issue. I mean, in the computer age, encryption. I guess anything encrypted can be unencrypted, but what kind of safeguards can somebody?
+[02:27:31] Art Bell:  
+Yeah. This certainly is an issue. I mean, in the computer age, encryption. I guess anything encrypted can be unencrypted, but what kind of safeguards can somebody?
 
 [02:27:47] John A. Nolan:  
 Well, the first thing that you can appreciate is that most people are not going to be read. I mean, there it's so incredible the number of emails, for example, that are going out being received. There's no way that somebody's just going to willy-nilly go through every encryption protocol, nor try and just rip off your email in the first place. There are a whole bunch of things that you shouldn't say, just like you shouldn't say things in conversation. And of course, the informality of the web causes people to do more and more

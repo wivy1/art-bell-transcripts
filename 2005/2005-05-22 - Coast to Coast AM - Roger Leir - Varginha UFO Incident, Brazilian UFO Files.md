@@ -691,7 +691,7 @@ Yeah, I've heard about the 100 pictures. Let me stop you there. Do you have any 
 Well, from what I've been able to understand as of late, they are wonderful. You know, Air Force photos taken of objects at varying distances, at varying speeds. There's documents indicating you know the radar sightings. There are evidently also photos taken from jets, with numerous jets were scrambled to chase these things.
 
 [00:53:24] Art Bell:  
-Do you think they're clear, unambiguous photographs, though?
+You think they're clear, unambiguous photographs, Doctor?
 
 [00:53:27] Roger Leir:  
 Well, I haven't seen them, but from what I heard, you don't have to be a scholar to recognize these as discs.
@@ -976,7 +976,13 @@ Dead of unknown causes until just recently.
 What? Excuse me. Oh, you mean the cause was just recently discovered?
 
 [01:20:44] Roger Leir:  
-That's correct. The one of the witnesses that I interviewed was the wife of the deceased military police officer, young man Marco Eli Chereze.
+That's correct.
+
+[01:20:45] Art Bell:  
+Uh-huh.
+
+[01:20:46] Roger Leir:  
+The- one of the witnesses that I interviewed was the wife of the deceased military police officer, young man Marco Eli Chereze.
 
 [01:20:55] Art Bell:  
 That healthy young officer.

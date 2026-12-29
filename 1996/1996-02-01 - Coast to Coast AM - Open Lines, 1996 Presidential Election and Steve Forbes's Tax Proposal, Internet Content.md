@@ -137,7 +137,7 @@ Right.
 And what I do is, like, if I'm outside, which isn't too much with the windchill and everything right now, but you know, or upstairs away from you know my studio, I just patch it in there, and I've got you know perfect the music that I pick on my radio. It's great.
 
 [00:25:59] Art Bell:  
-I know.
+No, I know.
 
 [00:26:00] Caller 2 (Frigid Jimmy):  
 It's the coolest.
@@ -278,10 +278,10 @@ I would love it if it would get there because what we do is so different from mo
 Oh, you're absolutely right. Listen, I'm short on time. You said you had something on our demise.
 
 [00:28:56] Caller 2 (Frigid Jimmy):  
-No, I said this was something separate from our
+No, I said this was something separate from our demise.
 
 [00:28:58] Art Bell:  
-Demise. Demise. All right, separate from. That's good. Thank you. All right, from the state of Illinois. Yes, the internet. I really am a fan of this telecommunications bill. It's going to set everything loose. It's deregulation. It's a good idea. It's going to create competition in the short run. Maybe cable rates are going to go up a little bit. So what? I'm beginning to wonder how long the cable companies, TV stations, even radio is going to be around with direct satellite communication, the internet, the web, all of these things. My show, my program, for as long as it remains popular, will follow whatever medium dispenses it or distributes it. Doesn't matter satellite, internet, we'll be there. You know, if there is an audience and there are ratings and people want it, the distribution system for it really does not matter. So I'm really a fan of all this. I'm looking forward to it. I really enjoy the information age. I was very angry at my computer earlier today. It did something wrong, which is probably a lie. It probably didn't do anything at all. I did it. You know, I should not blame a machine that simply responds to human error. First-time caller line. You're on the air. Hello.
+Demise. All right, separate from. That's good. Thank you. All right, from the state of Illinois. Yes, the internet. I really am a fan of this telecommunications bill. It's going to set everything loose. It's deregulation. It's a good idea. It's going to create competition in the short run. Maybe cable rates are going to go up a little bit. So what? I'm beginning to wonder how long the cable companies, TV stations, even radio is going to be around with direct satellite communication, the internet, the web, all of these things. My show, my program, for as long as it remains popular, will follow whatever medium dispenses it or distributes it. Doesn't matter satellite, internet, we'll be there. You know, if there is an audience and there are ratings and people want it, the distribution system for it really does not matter. So I'm really a fan of all this. I'm looking forward to it. I really enjoy the information age. I was very angry at my computer earlier today. It did something wrong, which is probably a lie. It probably didn't do anything at all. I did it. You know, I should not blame a machine that simply responds to human error. First-time caller line. You're on the air. Hello.
 
 [00:30:30] Caller 3 (Joe):  
 Hi, Art. This is Joe. I'm calling from Evanston, Illinois.
@@ -1720,7 +1720,7 @@ No.
 No.
 
 [01:29:51] Art Bell:  
-No. You know why I must. You know why I have to say that. You know, don't you? Why would you call me on the air with such a question? If I were to say yes.
+No. You know why I must. You know why I have to say that. You know, don't you? Why would you call me on the air with such a question? If you were to—if I were to say yes.
 
 [01:29:58] Caller 17:  
 Okay.
@@ -1973,13 +1973,19 @@ Well, how about a flat tax? That seems fair.
 It is definitely. It's the lowest flat tax yet.
 
 [01:36:28] Art Bell:  
-Well, a fair tax. You mean lower than seventeen? Oh,
+Well—
+
+[01:36:30] Caller 19:  
+A fair tax.
+
+[01:36:30] Art Bell:  
+You mean lower than seventeen percent?
 
 [01:36:31] Caller 19:  
-Definitely.
+Oh, definitely.
 
-[01:36:33] Art Bell:  
-How can it be and be revenue neutral?
+[01:36:32] Art Bell:  
+Yeah. How can it be and be revenue neutral?
 
 [01:36:35] Caller 19:  
 It is when they've already explained it better than I can.
@@ -2744,7 +2750,7 @@ Down at the border.
 Yeah, you are a border guard, right? U.S. Border Patrol agent.
 
 [02:01:38] Caller 26 (Charlie):  
-No, I mean U.S. Customs.
+No, I'm a U.S. Customs agent. It's kind of different.
 
 [02:01:40] Art Bell:  
 Customs. Oh, I'm sorry, Customs. That's right.

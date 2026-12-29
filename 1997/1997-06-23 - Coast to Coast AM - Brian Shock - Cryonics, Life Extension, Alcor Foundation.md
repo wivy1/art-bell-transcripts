@@ -871,8 +871,20 @@ Are these people generally that are wealthy? Are they people who are head of cor
 [01:26:56] Brian Shock:  
 I would say that our membership is probably wealthier than average. I would not say that they are terribly wealthy for the most part. We do have people who are millionaires who have made these arrangements, but then again, we also have people who are quite poor. Well, not quite poor, but let's say quite lower middle class. I think I have to count myself among that too.
 
-[01:27:20] Art Bell:  
-What happens, by the way? This is a horrible question, but if somebody's money somehow runs out,
+[01:27:23] Art Bell:  
+What happens, by the way?
+
+[01:27:24] Brian Shock:  
+Mm-hmm.
+
+[01:27:26] Art Bell:  
+This is a horrible question,
+
+[01:27:28] Brian Shock:  
+Mm-hmm.
+
+[01:27:29] Art Bell:  
+but if somebody's money somehow runs out,
 
 [01:27:33] Brian Shock:  
 Okay. Well, that's probably not going to happen. You see, the money is pooled. We have a patient care trust fund, and it's not a number of individual accounts; it's one big account.

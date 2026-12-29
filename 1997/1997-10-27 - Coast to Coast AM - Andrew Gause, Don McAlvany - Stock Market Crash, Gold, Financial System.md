@@ -1085,10 +1085,10 @@ Between a hundred to one,
 Oh my God.
 
 [01:52:12] Don McAlvany:  
-A thousand to one leverage.
+And up to a thousand to one leverage. I'd call that highly leveraged.
 
-[01:52:13] Art Bell:  
-I call that highly leveraged. Oh my God. Well, the whole idea, back in the crash of a '29 crash, I understand that the crash was able to occur because of the amount of leverage there was. So I thought we learned our lesson and we weren't leveraging things anymore?
+[01:52:15] Art Bell:  
+God. Oh my God. Well, the whole idea, back in the crash of a '29 crash, I understand that the crash was able to occur because of the amount of leverage there was. So I thought we learned our lesson and we weren't leveraging things anymore?
 
 [01:52:33] Don McAlvany:  
 No, no, quite to the contrary. In the stock market today, and in the bond, we are in the most highly leveraged situation in the world today. It's done with computers. It's very sophisticated today. But if you take the bond market, if you take the so-called yen carry trade, where you would have large institutions in Japan and the Pacific Rim, they would go out and borrow money in Japanese yen at half a percent or 1%, turn around and come in and take that money and use a hundred to one leverage and buy U.S. government bonds, long government bonds on a hundred to one leverage. How'd you like to be in that position? A 1% rise and you've just doubled your money. A 1% drop and you've just lost all your money. 1994, the crash of the U.S. bond market. Long U.S. bonds dropped 29%. It was the greatest drop since 1926. $1.5 trillion was extinguished. How would you like to have watched that night that that 29% drop and been leveraged a hundred to one in those bonds? There were major institutions all over the world got wiped out by that. But it and they don't put this in the headlines of the financial press and Wall Street Week and these kind of people don't talk about it. But that's one of the areas of vulnerability. Okay, getting back to the overall debt bubble, you've got this $20 trillion debt bubble in the United States. Another $20 trillion in derivatives. By the way, $40 trillion in derivatives on a global basis.

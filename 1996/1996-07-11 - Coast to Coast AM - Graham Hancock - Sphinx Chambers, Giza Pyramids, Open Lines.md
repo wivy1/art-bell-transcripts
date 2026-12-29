@@ -1458,13 +1458,13 @@ Oh, what?
 You had Wayne Green on before, and he was talking about this guy that invented that machine for zapping your blood.
 
 [02:20:44] Art Bell:  
-Yes.
+Yes, uh-huh.
 
 [02:20:45] Caller 21 (Dick):  
-Huh. Okay. Or Bob Beck, that's who it was.
+Okay. Or Bob Beck, that's who it was.
 
 [02:20:47] Art Bell:  
-Yes.
+Yes. Mhm.
 
 [02:20:49] Caller 21 (Dick):  
 You ever had him on, or can you get him on?

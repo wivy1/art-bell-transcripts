@@ -32,7 +32,7 @@ Yeah. Oh, Yale. All right. Yale. Wow. And you have done this all your life. You 
 Not quite retired yet. I'm still a consultant on global positioning system problems and that sort of thing. But I'm currently active in astronomy research and edit a journal that reports on research results every quarter. Also, of course, authored one book that you mentioned before the book Dark Matter, Missing Planets, and New Comets.
 
 [00:06:28] Art Bell:  
-Yes. Let me ask you then the standard some background. So let me ask you the standard question before we get into these latest photographs about the origins. You said you did some work on the origins of us. You know, all that is, the universe. Are you a subscriber to the Big Bang theory?
+Yes. Let me ask you then the standard qu- I mean, that's some background. So let me ask you the standard question before we get into these latest photographs about the origins. You said you did some work on the origins of us. You know, all that is, the universe. Are you a subscriber to the Big Bang theory?
 
 [00:06:45] Tom Van Flandern:  
 No, I'm not. I'm one of the minority of astronomers that feels that the evidence is strongly against the Big Bang, and there are half a dozen other models on the table too for what the for the origin of the nature of the universe. But they don't get much press because funding has gotten very centralized in recent years, and now alternative models all through the field don't compete successfully for funding with the mainstream models. And I think that's a bad trend in science in general, in our field in particular.
@@ -119,10 +119,10 @@ Yes, well, each of the three photos that we have has some very interesting featu
 So it does the same thing to you?
 
 [00:16:51] Tom Van Flandern:  
-It does to me, yes, very much so. I have the same kind of reaction as you do. But let me just put it in perspective for you, if I may. Looking at these photos, for someone, many of the astronomers have seen thousands or even tens of thousands of photos of different features on surfaces all over the solar system that have been photographed by spacecraft. Now our moon, Mercury, yes, Mars, the outer Galilean satellites, planets and satellites all through the solar system. And I have to tell you that though we've seen a lot of different and strange things, what's interesting about Cydonia is that almost everything in this region is anomalous in some way and is unlike anything we've seen, even on the rest of Mars, let alone anywhere else in the solar system. These features are quite unique, and they have the characteristics that we associate with artificiality. That is, instead of being fractal as natural things are, which basically means irregular and continuously irregular the closer you look at it, the Cydonia things tend to be regular, symmetric, and angular. Lots of right angles and sharp turns and corners on things.
+It does to me, yes, very much so. I have the same kind of reaction as you do. But let me just put it in perspective for you, if I may. Looking at these photos, for someone, many of the astronomers have seen thousands or even tens of thousands of photos of different features on surfaces all over the solar system that have been photographed by spacecraft. Now our moon, Mercury, yes, Mars, the outer Galilean satellites, planets and satellites all through the solar system. And I have to tell you that though we've seen a lot of different and strange things, what's interesting about Cydonia is that almost everything in this region is anomalous in some way and is unlike anything we've seen, even on the rest of Mars, let alone anywhere else in the solar system. These features are quite unique, and they have the characteristics that we associate with artificiality. That is, instead of being fractal as natural things are, which basically means irregular and continuously irregular the closer you look at it, the Cydonia things tend to be regular, symmetric, and angular. Lots of right angles and sharp turns on- and corners on things, and-
 
 [00:18:23] Art Bell:  
-And yes, yeah, exactly. So, exactly. I mean, I know people come after me for this, but there in the ruins photograph, for example, I can quite clearly see what seems to me to be a building missing a roof and part of one wall. Otherwise, to me, it looks like a building with straight edges. How could that possibly be?
+Yes. Yeah, exactly. Some- exactly. I mean, I- I know people come after me for this, but there in the ruins photograph, for example, I can quite clearly see what seems to me to be a building missing a roof and part of one wall. Otherwise, to me, it looks like a building with straight edges. How could that possibly be?
 
 [00:18:45] Tom Van Flandern:  
 Yes, quite so, and I agree with that impression. And there's another one that looks like a building with huge windows in it.
@@ -169,7 +169,13 @@ Yes, we missed most of the fort. The fortress is a fascinating object because ev
 Well, I guess what is the rest of what they're looking at Mars? They're looking at flood plains, I guess. They're looking at I'm not sure what
 
 [00:27:57] Tom Van Flandern:  
-Huge canyons like Valles Marineris, the volcanoes like the Olympus Mons and the Tharsis region, and lots of craters, lots of mountains, rills, valleys that have been washed out by this huge flood that occurred on the planet. But all kinds of features that are natural and known to occur on other planets or moons too. But in Cydonia, we see things that only occur in Cydonia. And another one that's in the new picture that we've just got this last week is, has a lot of people buzzing like the tracks that we saw in the first picture. The new one is a series of embedded triangles.
+Huge canyons like Valles Marineris, and-
+
+[00:28:00] Art Bell:  
+Uh-huh.
+
+[00:28:01] Tom Van Flandern:  
+The volcanoes like the Olympus Mons and the Tharsis region, and lots of craters, lots of mountains, rills, valleys that have been washed out by this huge flood that occurred on the planet. But all kinds of features that are natural and known to occur on other planets or moons too. But in Cydonia, we see things that only occur in Cydonia. And another one that's in the new picture that we've just got this last week is, has a lot of people buzzing like the tracks that we saw in the first picture. The new one is a series of embedded triangles.
 
 [00:28:44] Art Bell:  
 Yes. Are you referring to the massive tetrahedral ruin photograph?
@@ -183,8 +189,8 @@ Right.
 [00:28:52] Tom Van Flandern:  
 That was in the first photograph. Yeah. In the new photograph, there's a series of embedded triangles that's only been noticed in the last few days. Each time we go back to these photographs and study them with a different resolution or magnification, we discover new features we didn't notice before.
 
-[00:29:12] Art Bell:  
-Well, I do you think you know? You said that any open-minded, well-trained scientist is going to understand or agree with. Do you think we have enough open-minded scientists, specifically Dr. Malin, for example, who will be convinced enough to take additional pictures of Cydonia?
+[00:29:10] Art Bell:  
+Well, I- do you think that, you know, you said that any open-minded, well-trained scientist is going to understand or agree with. Do you think we have enough open-minded scientists, specifically Dr. Malin, for example, who will be convinced enough to take additional pictures of Cydonia?
 
 [00:29:37] Tom Van Flandern:  
 Well, that is a very good question. Anyone trained in scientific method would know the difference between predicting something before the fact and afterwards, and the difference between a fulfilled prediction that can be dismissed and one that has to be paid attention to. But unfortunately, these rules of scientific method are no longer taught, and I think for the very good reason that if they were taught to the young generation today, a lot of the mainstream theories in a lot of fields of science would immediately fall. And so, science has kind of developed a conflict of interest with its own methods. And in the sense of self-preservation, scientists don't really want to examine their own theories critically, and as a result, not everybody knows these rules for what kind of statistical things can arise by chance and what kind cannot, and have to be paid attention to. But those who know the rules of scientific method and apply them will see that in the case of quite a number of features that were found in the face structure two weeks ago from the April 5th photos, that there the odds against that being anything but artificial are, as we discussed before, better than a billion to one.
@@ -202,7 +208,13 @@ Well, as you know, for many, many years, yourself along with Richard C. Hoagland
 Well, some of the people that came out against artificiality a bit too early and were involved in ridiculing the face when the first picture was released on April 5th have indeed fallen silent. But I read that not so much that they have changed their minds. I think they honestly haven't even wasted what they consider wasting their time to look at these photos and study them, but I think that we saw NASA crack down and enforce its announced policy of not commenting publicly. And those who, even though they weren't NASA employees like Mike Malin, but contractors, those who came out and made public statements that seemed to be NASA views, I think have been told that wasn't going to be allowed because they appear to be representing NASA and that is not NASA's position.
 
 [00:34:24] Art Bell:  
-Well, right now, yeah, right now NASA really doesn't have a position. They have not commented. They've been totally silent on the matter. Do you expect them to remain silent, or do you think they'll have something to say at some point here?
+Well, right now, yeah, right now NASA really doesn't have a position. They have not commented. They've been totally silent on the matter.
+
+[00:34:32] Tom Van Flandern:  
+Mm-hmm.
+
+[00:34:33] Art Bell:  
+Do you expect them to remain silent, or do you think they'll have something to say at some point here?
 
 [00:34:41] Tom Van Flandern:  
 No, I expect them to remain silent because there are thousands of scientists within NASA, and they're as divided as the public is over artificial versus natural. Too many people have too much at stake on this one, and so it's it NASA is to be complimented greatly, I think, for sort of getting together enough to agree to take these pictures of Cydonia.
@@ -262,7 +274,7 @@ And where can people get it?
 North Atlantic Books is the publisher. Either their favorite bookstore, or they can order it through my website at Meta Research. Will you have a link?
 
 [00:40:34] Art Bell:  
-We have a link there right now.
+We have a- we have a link there right now.
 
 [00:40:35] Tom Van Flandern:  
 Okay, good.

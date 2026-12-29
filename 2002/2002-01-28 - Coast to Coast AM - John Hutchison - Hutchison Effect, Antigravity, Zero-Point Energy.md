@@ -41,10 +41,16 @@ Well, I was always fascinated by Tesla technology, especially in the '60s. In th
 Yes.
 
 [00:03:40] John Hutchison:  
-And the information at that time period is very vague. Actually,
+And the information at that time period is very vague. So-
 
 [00:03:45] Art Bell:  
-It still is. Yeah. A lot of what Tesla did, we don't know. They scooped it, you know, all his work up.
+Actually, it still is.
+
+[00:03:46] John Hutchison:  
+Yeah.
+
+[00:03:47] Art Bell:  
+A lot of what Tesla did, we don't know. They scooped it, you know, all his work up.
 
 [00:03:52] John Hutchison:  
 I know. But in the '70s, I got this great inspiration with a machine shop to reproduce 18th century standards. A lot of the equipment, high frequency converters and generators, all that neat stuff.

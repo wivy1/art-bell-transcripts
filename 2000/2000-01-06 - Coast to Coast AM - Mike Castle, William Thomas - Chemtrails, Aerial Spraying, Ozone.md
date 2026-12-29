@@ -410,7 +410,13 @@ Selenium, in fact, that is a standard material used in xerography, and it produc
 That's right. Actually, you can smell it.
 
 [00:40:40] Mike Castle:  
-Yeah, for some degree, yes, you can. Ozone is really a neat chemical. I mean, it will completely replace dry cleaning fluids and clean your clothes with ozone. But it will virtually destroy rubber and things of that nature. And that's ozone. Now, selenium is something that is black. It is gray black when it's exposed to air. Right. And it's a non-metallic material, amorphous. In some forms, and it would tend to stay in the atmosphere if it's dispensed there for quite a long time. And that was the other thing that I had talked with Richard about was this massive transmitter in at the North Pole, based on what I heard on your show, in the attempt to change weather patterns.
+Yeah, for some degree, yes, you can. Ozone is really a neat chemical. I mean, it will completely replace dry cleaning fluids and clean your clothes with ozone. But it will virtually destroy rubber and things of that nature. And that's ozone. Now, selenium is something that is black. It is gray black when it's exposed to air.
+
+[00:41:11] Art Bell:  
+Right.
+
+[00:41:12] Mike Castle:  
+And it's a non-metallic material, amorphous. In some forms, and it would tend to stay in the atmosphere if it's dispensed there for quite a long time. And that was the other thing that I had talked with Richard about was this massive transmitter in at the North Pole, based on what I heard on your show, in the attempt to change weather patterns.
 
 [00:41:43] Art Bell:  
 It's in Gakona, Alaska, actually.
@@ -862,7 +868,19 @@ All right. Well, you're getting a little far away from us here, but Bob, feel fr
 I was unaware myself. That's the first I heard about that. That's what I went to the websites and your website looking for some information like that, and I did not find it. So I think that would be whatever he has. I think it would certainly go for let's just say a non-clinical review of what's there. I look at the chemistry of things. Right. You understand the chemistry of contamination. You can understand the rest of it.
 
 [01:10:23] Art Bell:  
-Right. Well, with your background, I really, really, really think I would like to hear a discussion, perhaps between you and William Thomas. Yeah. Maybe I can make that happen. Stay right where you are, okay? And we'll see if we can make that happen. All right?
+Right. Well, with your background, I really, really, really think I would like to hear a discussion, perhaps between you and William Thomas.
+
+[01:10:30] Mike Castle:  
+Yeah.
+
+[01:10:31] Art Bell:  
+Maybe I can make that happen. Stay right where you are.
+
+[01:10:33] Mike Castle:  
+Okay.
+
+[01:10:34] Art Bell:  
+And we'll see if we can make that happen. All right?
 
 [01:10:36] Mike Castle:  
 Yes, sir.

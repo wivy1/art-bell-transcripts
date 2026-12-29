@@ -469,7 +469,13 @@ But I mean, have you ever gone and watched?
 No.
 
 [00:31:22] Art Bell:  
-Gone and followed, maybe watched a pickup and followed to see where it goes and how the animals are disposed of.
+Gone and followed, maybe watched a pickup and followed to see where it goes and
+
+[00:31:29] Ann N. Martin:  
+No.
+
+[00:31:29] Art Bell:  
+How the animals are disposed of.
 
 [00:31:30] Ann N. Martin:  
 No. No. I was invited by one inspector for the government to go with him to one of the rendering plants, and I asked, and I don't think I could have gone, but I asked to go to a particular rendering plant where I knew cats and dogs were being rendered, and he said no. He said no.
@@ -868,9 +874,12 @@ That is not true. No, that is not the dogs and cats.
 Not the dogs and cats. You know that caller?
 
 [00:53:25] Caller 2:  
-That is correct. I used to be a driver for Animal Control, or actually Animal Shelter, where I used to pick up dead animals, and also used to have to put animals that had been PTS, which is put to sleep, into barrels for a rendering company. Right.
+That is correct. I used to be a driver for Animal Control, or actually Animal Shelter, where I used to pick up dead animals, and also used to have to put animals that had been PTS, which is put to sleep, into barrels for a rendering company.
 
-[00:53:46] Art Bell:  
+[00:53:44] Ann N. Martin:  
+Right.
+
+[00:53:47] Art Bell:  
 Great. Great.
 
 [00:53:52] Ann N. Martin:  
@@ -1036,18 +1045,30 @@ Yeah.
 But there again, that's a section of the industry that is not near where the animal feed and so on is processed.
 
 [00:59:28] Caller 4:  
-Well, the other gentleman was talking about the part of the industry that's right where the slaughterhouse is. That's for human consumption. Right. That's made for edible cattle.
+Well, the other gentleman was talking about the part of the industry that's right where the slaughterhouse is. That's for human consumption.
+
+[00:59:37] Ann N. Martin:  
+Right.
+
+[00:59:38] Caller 4:  
+That's made for edible tallow.
 
 [00:59:40] Ann N. Martin:  
 Right, but a lot of that is used in cosmetics too.
 
 [00:59:43] Caller 4:  
-Yeah. Right. We also sent to cosmetic factories.
+Yeah.
 
-[00:59:47] Ann N. Martin:  
-You did
+[00:59:44] Ann N. Martin:  
+Right.
 
-[00:59:50] Caller 4:  
+[00:59:45] Caller 4:  
+But we also sent to cosmetic factories. The-
+
+[00:59:49] Art Bell:  
+You did?
+
+[00:59:49] Caller 4:  
 Yes.
 
 [00:59:50] Ann N. Martin:  
@@ -1056,28 +1077,40 @@ Did your rendering plant render the animals with their fur?
 [00:59:53] Caller 4:  
 Yeah, but he's right. See the cattle they came in. The fur was removed off them.
 
-[00:59:59] Ann N. Martin:  
-Right,
-
-[01:00:00] Caller 4:  
-Right, but
-
-[01:00:01] Ann N. Martin:  
-The small animals.
+[01:00:00] Ann N. Martin:  
+Right.
 
 [01:00:01] Caller 4:  
-Not the not the dogs, not the cats. The cats and dogs and that kind of thing-they'd go through with the fur,
+And the hi-
+
+[01:00:01] Ann N. Martin:  
+Right, but the small animals.
+
+[01:00:02] Art Bell:  
+Not the dogs, not the cats.
+
+[01:00:04] Caller 4:  
+The cats and dogs and that type of thing, they'd go through with their fur on.
 
 [01:00:07] Ann N. Martin:  
-Right?
+Right.
 
-[01:00:07] Caller 4:  
-Oh, yeah. But see, that wasn't our choice, though.
+[01:00:08] Art Bell:  
+Oh, God.
 
-[01:00:12] Art Bell:  
-I know. No, nobody's blaming you, sir.
+[01:00:09] Ann N. Martin:  
+Yeah.
 
-[01:00:14] Caller 4:  
+[01:00:09] Caller 4:  
+But see, that wasn't our choice, though.
+
+[01:00:13] Art Bell:  
+I- no, I'm- nobody's blaming you, sir.
+
+[01:00:15] Ann N. Martin:  
+No.
+
+[01:00:15] Caller 4:  
 No, that wasn't the renderers. We were just trying to discourage that process because the pet food companies got wind of it after a while. They wouldn't accept our product, so we had to discontinue taking the dogs and the cats.
 
 [01:00:33] Art Bell:  

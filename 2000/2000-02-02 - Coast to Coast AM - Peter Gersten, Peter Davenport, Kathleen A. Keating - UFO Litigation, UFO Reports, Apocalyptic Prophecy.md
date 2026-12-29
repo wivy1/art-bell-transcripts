@@ -346,7 +346,13 @@ Speed. Relatively slow. Certainly, its angular velocity is really all we can dis
 Damn, Peter, you never said anything about this before. You know, you should be signing an affidavit, like I did, and having it notarized.
 
 [00:22:55] Peter Davenport:  
-You know, we have so many hundreds of triangles on our website. I'll be signing affidavits until long after the trial. Peter, I hope Peter will consider going to our website, clicking on our database, clicking on triangles, chevrons, and so on, and printing out the list of hundreds. I think we have about three or four or five hundred reports just of triangles on our website, but that is what I saw, and I, like you, have seen the phenomenon with my own eyes. It makes me wonder what the relationship between the few sightings I've had is, and my, I guess, preoccupation with the subject of ufology. I, I am intellectually trapped. I am addicted to this subject. I know that. But going back to the ice circle for a moment, if I may, you know, as we broke at the bottom of the hour, you mentioned, you, you invited the question rhetorically. I know who's going diving after that.
+You know, we have so many hundreds of triangles on our website. I'll be signing affidavits until long after the trial. Peter, I hope Peter will consider going to our website, clicking on our database, clicking on triangles, chevrons, and so on, and printing out the list of hundreds. I think we have about three or four or five hundred reports just of triangles on our website, but that is what I saw, and I, like you, have seen the phenomenon with my own eyes. It makes me wonder what the relationship between the few sightings I've had is, and my, I guess, preoccupation with the subject of ufology. I, I am intellectually trapped. I am addicted to this subject. I know that.
+
+[00:23:43] Art Bell:  
+Hmm.
+
+[00:23:44] Peter Davenport:  
+But going back to the ice circle for a moment, if I may, you know, as we broke at the bottom of the hour, you mentioned, you, you invited the question rhetorically. I know who's going diving after that.
 
 [00:23:58] Art Bell:  
 That's right.
@@ -2267,9 +2273,9 @@ Do you believe there will be a rapture? In other words, will some be taken from 
 Wouldn't that be nice to be able to get that ticket out of here?
 
 [02:12:21] Art Bell:  
-Yeah.
+Yeah. I guess.
 
-[02:12:21] Kathleen A. Keating:  
+[02:12:22] Kathleen A. Keating:  
 I do believe in the rapture. Not all Catholics do, which is unfortunate. It is. It is in the Catholic teachings, but they, of course, don't teach that anymore. That's part of the change. I'm not one that believes like the Protestants say of the pre-trib rapture and the post-tribulation rapture. According to information that I have researched, the rapture will start shortly after the warning.
 
 [02:12:48] Art Bell:  

@@ -341,7 +341,7 @@ These folks are listening to Art Bell because everybody listens to Art Bell.
 Well, maybe if you're making
 
 [00:32:21] Caller 3 (Jimmy Joe) (recording):  
-I gotta get permission.
+Airspeed. I gotta get some airs-
 
 [00:32:22] Art Bell (recording):  
 You're making a bad calculation because if they're not listening, you're going to be shot down.
@@ -536,7 +536,19 @@ Well, because we have gone beyond the edge in terms of the climate. The climate 
 Yeah, that that word is filled with a lot of. No, I don't know what the right word for it is, but but a lot of meaning, a lot of
 
 [01:01:19] Whitley Strieber:  
-It's got a lot of weight because when we started out, I mean, I remember going out on the radio. I mean, going out on TV and stuff and being scoffed at pretty much by people who I thought at the time were idiots, and I still do. And it was unpleasant for both of us. And what was astonishing, though, is to see the way the world weather systems began to set themselves up for just what we were afraid of.
+It's got a lot of weight because
+
+[01:01:22] Art Bell:  
+Yeah.
+
+[01:01:22] Whitley Strieber:  
+when we started out, I mean, I remember going out on the radio. I mean, going out on TV and stuff and being scoffed at pretty much
+
+[01:01:30] Art Bell:  
+Mm.
+
+[01:01:30] Whitley Strieber:  
+by people who I thought at the time were idiots, and I still do. And it was unpleasant for both of us. And what was astonishing, though, is to see the way the world weather systems began to set themselves up for just what we were afraid of.
 
 [01:01:50] Art Bell:  
 I wonder how many people remember that interview that we did with Matt Lauer.
@@ -632,7 +644,13 @@ Well, it certainly wasn't predicted on there in the by the Met? That's for sure.
 Right?
 
 [01:12:50] Whitley Strieber:  
-So right, and but it's a you know the thing is the other thing is it happens with people are thinking well there's nothing we can do about this.
+So-
+
+[01:12:50] Art Bell:  
+Right.
+
+[01:12:50] Whitley Strieber:  
+And but it's a you know the thing is the other thing is it happens with people are thinking well there's nothing we can do about this.
 
 [01:13:00] Art Bell:  
 I'm one of those people, Whitley. That's where you and I start to differ. If we figure it out, if we got enough computer power and we determined what kind of change was going on right now, my bet would be that we can't do a damn thing about it.
@@ -929,16 +947,16 @@ We are part of something. And the thing that's interesting about it is, it's big
 And
 
 [01:52:39] Whitley Strieber:  
-Now, so far, as least since Saturday, nobody has gone looking for this. And maybe they will find something, and maybe they won't. That could be. It could be a meteor. If it was a meteor, it's a very unusual meteor sound. That that it's quite unusual for a meteor to sound like that. But it's possible that's what it was. However, in Russia, in Siberia, a couple of months ago, there was a very similar incident. And the government sent helicopters out to look for whatever it was that had crashed, that the villagers said had crashed, and nothing had, and they didn't find anything, and so they said it was just the you know the villagers were all nuts or something, and they blew it off. But and yet now it happens again in South Africa, and then there's this thing that happened in New Jersey, Freehold Township in New Jersey, day before yesterday, that they've been laughing about in the American media again. Oh
+Now, so far, as least since Saturday, nobody has gone looking for this. And maybe they will find something, and maybe they won't. That could be. It could be a meteor. If it was a meteor, it's a very unusual meteor sound. That that it's quite unusual for a meteor to sound like that. But it's possible that's what it was. However, in Russia, in Siberia, a couple of months ago, there was a very similar incident. And the government sent helicopters out to look for whatever it was that had crashed, that the villagers said had crashed, and nothing had, and they didn't find anything, and so they said it was just the you know the villagers were all nuts or something, and they blew it off. But and yet now it happens again in South Africa, and then there's this thing that happened in New Jersey, Freehold Township in New Jersey, day before yesterday, that they've been laughing about in the American media again.
 
 [01:53:49] Art Bell:  
-Yes,
+Oh yes.
 
 [01:53:50] Whitley Strieber:  
-Where this strange
+Where this strange object-
 
 [01:53:51] Art Bell:  
-Object. Maybe maybe maybe some of these things, Whitley, were not crashes. Maybe they were landings.
+Maybe maybe maybe some of these things, Whitley, were not crashes. Maybe they were landings.
 
 [01:54:00] Whitley Strieber:  
 Well, I don't know about that. They could have been, I guess. Certainly not the thing that happened in New Jersey, but goodness only knows what happened in South Africa.
@@ -1126,8 +1144,8 @@ They've been researching on my website to see if to see if there's anything if i
 [02:17:37] Art Bell:  
 Whitley, hold the thought. I'm sorry, I've got to got to do it right here. I'm Art Bell. Indeed, here I am, a country where they turn back time. They are out there, and I suggest that most Americans, when you get the opportunity, go and visit one. The Year of the Cat. That song just has a great deal of meaning to me. Good morning, everybody. I'm Art Bell. Whitley Strieber is my guest. We're what is it we're doing? We're doing a special weather report, and we'll be right back. When I had to rudely interrupt you because of the clock, Whitley, you were talking about a notice to air traffic types about what was going to be appearing, almost as though they knew.
 
-[02:18:22] Whitley Strieber:  
-Yeah, I'm sorry, I missed the cue at the bottom of the hour. I
+[02:18:21] Whitley Strieber:  
+Yeah. Yeah, I'm sorry, I missed the cue at the bottom of the hour. I
 
 [02:18:25] Art Bell:  
 That's all right.

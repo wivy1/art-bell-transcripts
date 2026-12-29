@@ -110,7 +110,13 @@ All right, so we have a lot of ground to cover here. I see you've got it mapped 
 I thought it would be really fun to sort of take your audience now with you and with me back to. I'm going back to, and I'm holding it in my hand. It is the original audio cassette that I put in my analog audio cassette player for you, and it's labeled 1978 Bigfoot Howls, one minute edited for Dreamland with Art Bell dated.
 
 [00:31:16] Art Bell:  
-Oh my! Yeah, that's dated. All right.
+Oh my!
+
+[00:31:17] Linda Moulton Howe:  
+June eigh-
+
+[00:31:17] Art Bell:  
+Yeah, that's dated all right.
 
 [00:31:19] Linda Moulton Howe:  
 Yeah, dated June 18th, 1995.

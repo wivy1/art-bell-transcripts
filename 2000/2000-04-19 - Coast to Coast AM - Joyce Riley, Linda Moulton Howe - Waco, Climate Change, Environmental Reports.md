@@ -416,10 +416,13 @@ Yes, sir.
 Hi. I have a question for Linda.
 
 [01:30:12] Art Bell:  
-Okay. Okay.
+Okay.
 
-[01:30:14] Caller 1 (Jim):  
-I would like to know a little bit about your own frustrations and basically the public, you know, apathy. And well, I think you know what I'm talking about.
+[01:30:12] Linda Moulton Howe:  
+Yeah.
+
+[01:30:13] Caller 1 (Jim):  
+Okay. I would like to know a little bit about your own frustrations and basically the public, you know, apathy. And well, I think you know what I'm talking about.
 
 [01:30:27] Linda Moulton Howe:  
 Yes. Well, I think my own personal frustration is that I am an investigative reporter and a TV producer, and I've been working in science, medicine, and the environment since I did documentaries at Stanford University, at the Stanford Linear Accelerator, and with the medical school, and I produced a whole series of medical programs with Tim Johnson, who is ABC's medical editor, and I did environmental programming at the CBS station in Denver, the ABC station in Boston, the NBC station in Los Angeles, and I've always worked on hard, factual-based subjects and content.
@@ -451,13 +454,10 @@ Which is not in being an investigative reporter.
 Well, I didn't say it was. I just said you have that responsibility. All right, Wildcard line, you're on the air with Linda Moulton Howe. Hello.
 
 [01:37:15] Caller 2 (Bill):  
-Yes. Hi, Art. Hi, Linda.
+Yes. Hi, Art. Hi, Linda. Hi. This is Bill from West Hartford, Connecticut.
 
-[01:37:17] Linda Moulton Howe:  
-Hi.
-
-[01:37:17] Caller 2 (Bill):  
-This is Bill from West Hartford, Connecticut.
+[01:37:19] Art Bell:  
+Hi, Bill. Yeah.
 
 [01:37:19] Linda Moulton Howe:  
 Hello.
@@ -603,9 +603,9 @@ Silver threads and gold needles. Good morning, everybody. Linda Moulton Howe is 
 Oh, now here's an Associated Press story you're going to love. Los Angeles, California officials want to make a splash by taking recycling to the next step, turning toilet water into drinking water. Officials insist their toilet to tap program, that's what they're calling it, toilet to tap program, is feasible, safe, and in fact a solution to California's water shortage problem. Are you listening, Californians? If you residents think the idea is revolting, the three-year pilot program could begin as early as today in the San Fernando Valley. Although reclaimed water won't actually reach faucets for five years, so in other words, you will have aged reclaimed toilet to tap water. Mmm. What do you think, Linda?
 
 [01:57:28] Linda Moulton Howe:  
-Oh my! What is behind all of this? It seems to me.
+Oh my! What is behind all of this, it seems to me, is-
 
-[01:57:32] Art Bell:  
+[01:57:34] Art Bell:  
 Maybe with little nutritional chunks inside.
 
 [01:57:37] Linda Moulton Howe:  
@@ -734,11 +734,20 @@ I said these would be the same people who did the metric to feet connection. And
 [02:08:44] Caller 6 (Chris):  
 Good morning, Art and Linda.
 
+[02:08:46] Art Bell:  
+Hi.
+
 [02:08:47] Linda Moulton Howe:  
 Hello.
 
 [02:08:47] Caller 6 (Chris):  
-Hi, I'm calling from Carterville, Illinois. My name is Chris. Yes, I'm listening to you on the 1140 WJPF.
+Hi, I'm calling from Carterville, Illinois. My name is Chris.
+
+[02:08:51] Art Bell:  
+Yes.
+
+[02:08:51] Caller 6 (Chris):  
+I'm listening to you on the 1140 WJPF.
 
 [02:08:55] Art Bell:  
 Yes, sir.
@@ -753,7 +762,13 @@ Yeah, it's not just that book though. I mean, we've been on this subject with Li
 Oh yes, I have gotten faxes from people in the past, not so much in the last year, but I used to get faxes after I would do a straightforward interview with a scientist who was reporting data concerning a global warming trend, and I would get a fax that would be addressed to something like, "You must be a communist. You want to undermine this country? Why don't you go to Russia?" And that kind of perverse thinking was so bizarre, and you would realize that there were people that were somehow so threatened by a discussion, a straightforward factual discussion with scientists about a change on the Earth that was huge and was not going to change, that it would make people go into denial. And the fact is, we can't be in denial anymore. We've got to deal with what is happening.
 
 [02:11:05] Art Bell:  
-Yeah, the only thing that has changed really is that the people who send those kinds of emails and faxes have begun to shut up for good cause. That's all that's changed. The global warming continues.
+Yeah, the only thing that has changed really is that the people who send those kinds of emails and faxes have begun to shut up for good cause. That's all that's changed.
+
+[02:11:15] Linda Moulton Howe:  
+Yeah.
+
+[02:11:16] Art Bell:  
+The global warming continues.
 
 [02:11:17] Linda Moulton Howe:  
 Yeah.
@@ -761,7 +776,7 @@ Yeah.
 [02:11:18] Art Bell:  
 Caller, thank you.
 
-[02:11:19] Linda Moulton Howe:  
+[02:11:19] Caller 6 (Chris):  
 Thank you.
 
 [02:11:19] Art Bell:  
@@ -935,6 +950,9 @@ Thank you.
 [02:34:21] Art Bell:  
 They are saying that, Linda. They always say that.
 
+[02:34:22] Linda Moulton Howe:  
+Well-
+
 [02:34:23] Caller 9:  
 We're on the pace to hit 60, Linda.
 
@@ -948,7 +966,7 @@ We're on the pace to hit 60 eruptions this year.
 Yeah.
 
 [02:34:30] Caller 9:  
-We average 15.
+Where we average 15.
 
 [02:34:31] Linda Moulton Howe:  
 Well, the thing is, is that we are on continents where there is motion, and there's motion deep, and there's motion surface, and that's why we have earthquakes and everything else, and volcanoes are all part of that.

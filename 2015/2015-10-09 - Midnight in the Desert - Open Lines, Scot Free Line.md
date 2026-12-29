@@ -254,7 +254,13 @@ Anyway, let's just say you were working for a company in Indonesia, right?
 That's right.
 
 [00:30:27] Art Bell:  
-Okay. Yes.
+Okay.
+
+[00:30:27] Caller 4 (James):  
+That's right.
+
+[00:30:27] Art Bell:  
+Yes.
 
 [00:30:28] Caller 4 (James):  
 So what had happened was it was a trifold contract. It was training people, gathering intel, investigating a homicide and four arsons on an island called Pulau Padang.
@@ -1628,10 +1634,16 @@ Well, because of the fact that they were both, you know, they're both potheads, 
 Okay, so in other words, you thought their haunting was in their pot.
 
 [01:28:19] Caller 21 (Matt):  
-Exactly. Yes.
+Exactly.
 
 [01:28:20] Art Bell:  
-Okay. And so, what happened?
+Yes. Okay. And
+
+[01:28:20] Caller 21 (Matt):  
+Exactly.
+
+[01:28:21] Art Bell:  
+So, what happened?
 
 [01:28:22] Caller 21 (Matt):  
 Well, when I moved there, I was watching a DVD on their DVD player, and I was sitting there with a friend. I was laying on the love seat. He was sitting there in the recliner, and during that fact, it was the third season of The Office, and I heard something, and it actually really shocked me.

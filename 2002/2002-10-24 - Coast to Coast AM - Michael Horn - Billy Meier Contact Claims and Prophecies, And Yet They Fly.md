@@ -20,7 +20,7 @@ Well, the author of the book is a man named Guido Moosbrugger. He doesn't speak 
 Guido Moosbrugger, what's his name?
 
 [00:01:29] Michael Horn:  
-Moosbrugger. It's a tongue twister. M-O-S.
+Moosbrugger. It's a tongue twister. M-O-O-S.
 
 [00:01:33] George Noory:  
 Guido Moosbrugger.
@@ -245,7 +245,7 @@ Yes, yes, I've spoken.
 Could you get him with you on Coast to Coast one day?
 
 [00:17:05] Michael Horn:  
-He is well. We could ask again, but he declined.
+He is- well, we could ask again, but he declined.
 
 [00:17:07] George Noory:  
 Try, try.
@@ -707,7 +707,7 @@ Wait a minute. They gave him some kind of weapon?
 An antique handheld laser pistol. It's in the book. People can see it. I put my finger in this hole in this tree.
 
 [01:11:44] George Noory:  
-Did they take it away from me?
+Did they take it away from him? Does he still have it?
 
 [01:11:46] Michael Horn:  
 Yeah, they loaned it to him on two occasions. There's actually some video we have of that and photographs showing that he bore a perfectly clean hole right through his tree that was smooth as glass all the way through. Some people ran a string through the thing and as far back as they could walk with a string, everything was singed in the straight line. The investigators said that this was not done with a torch or a drill. You know, this was a handheld antique weapon. They loaned them. They said, you know, our weapons are very sophisticated, and if we are attacked, we not only have the right but the responsibility to, you know, to protect ourselves as you do. Once you launch preemptive aggression, you get the pendulum to swing back on you, and this is what I think a lot of this is trying to tell us. If we initiate these things under the guise of preemptive protection, we will launch a world war, and worse of all, from our own perspective, and you'll hear the language in this. The way it comes back on America is not good, and- okay, I mean I can continue with this. They even talk about under the ocean and in the-
@@ -899,10 +899,10 @@ I thought we were supposed to change these events.
 Yes, but we're supposed to change it not by trying to run to interfere with a particular swing of a pendulum at a place, but rather change the consciousness so all of these things, so all of these digressions don't hit us. Not just well, let's stop this particular thing because we don't want this particular thing to happen. We want a better outcome. I don't know if you're understanding the distinction as best I can.
 
 [01:31:33] George Noory:  
-I understand everything.
+I understand everything, Michael.
 
 [01:31:35] Michael Horn:  
-Okay, they have, for instance, a sign about the Third World War where they state that one of the warning signs would be that four heads of state would die within perhaps a couple weeks of each other. This would be one of the last signs. Another one would be the eruption of Vesuvius.
+Yeah, okay, they have, for instance, a sign about the Third World War where they state that one of the warning signs would be that four heads of state would die within perhaps a couple weeks of each other. This would be one of the last signs. Another one would be the eruption of Vesuvius.
 
 [01:31:51] George Noory:  
 Is this almost like the Book of Revelation?
@@ -1004,7 +1004,13 @@ Sure, go ahead.
 It's 800-345-6665. It's 800-345-6665. And people, if they go to Art's site, they can click on the links to the site. They can see the photos. They can start to look at some of this stuff for themselves. This is a wake-up call, if you will. This is what it's about. The Meier case has UFOs in it. Nice, wonderful technology, but you know what? It's not really about that for us at this time. It's about trying to, from an oblique angle, reach as many people in this world by the graces of people like yourself and Art that will host this, you know, quote unquote, out there info and give us a chance to contemplate a path that we maybe don't want to tread. And of course, there's plenty of terrestrials that say the same thing. This is just a different viewpoint, and we'll fill in some details and we'll see what it looks like.
 
 [01:50:52] George Noory:  
-All right, all right. Now, let me ask you this: There's a company on the West Coast. I'm not going to mention their name. They apparently were partners once with Billy Meier. They apparently are very upset. They broke away. They've threatened lawsuits. They say his films are hoaxes. You probably are aware of the company.
+All right, all right. Now, let me ask you this: There's a company on the West Coast. I'm not going to mention their name. They apparently were partners once with Billy Meier. They apparently are very upset. They broke away. They've threatened lawsuits. They say his films are hoaxes.
+
+[01:51:08] Michael Horn:  
+Mm-hmm.
+
+[01:51:08] George Noory:  
+You probably are aware of the company.
 
 [01:51:10] Michael Horn:  
 Yeah, I think so.

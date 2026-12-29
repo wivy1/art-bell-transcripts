@@ -406,7 +406,13 @@ And I just came back from doing ceremony with the Hopi a few weeks ago, and we a
 I'm ready. Hope from the Hopi.
 
 [00:45:10] Robert Ghost Wolf:  
-And I think that you could- You're going to see a lot more interaction between us and what I call the star beings. They come from many, many galaxies. The two probably most influential at this point in protecting us, if you will, have to do with the Syrians from Cygnus A and the Andromedans. There's a star that we just all watched over the last few weeks called the Blue Comet, and everybody was outside looking at it. Well. sort of goes back to last was it the summer of '94 when the comet hit Jupiter?
+And I think that you could- You're going to see a lot more interaction between us and what I call the star beings. They come from many, many galaxies. The two probably most influential at this point in protecting us, if you will, have to do with the Syrians from Cygnus A and the Andromedans. There's a star that we just all watched over the last few weeks called the Blue Comet.
+
+[00:45:42] Art Bell:  
+Yes.
+
+[00:45:42] Robert Ghost Wolf:  
+And everybody was outside looking at it. Well, it sort of goes back to last - was it the summer of '94 when the comet hit Jupiter?
 
 [00:45:51] Art Bell:  
 Yes.
@@ -480,7 +486,13 @@ I wish, yes, I do, but I couldn't write a book on how to do it because I don't k
 Where do you go? Can you tell us that?
 
 [00:53:13] Robert Ghost Wolf:  
-Sometimes I go back through time. Sometimes I go back to places where there were great, incredible cities here in America, and I've gone back to these locations when I haven't been in that state to see if everything I was experiencing was a vision or a hallucination. Right. And I have literally found Hebraic writing on petroglyphs in New Mexico. I have found Celtic writing, which tells many things. There's a particular place that I love down in Asotin, Idaho, called Buffalo Eddy, where the whole story of the Galactic Wars that we keep talking about in our mythology and ancient Bible stories is all recorded. The whole story is recorded, and sometimes I find that I go to a place where I talk to what would be referred to as the ascended masters. My word about the ascended masters is there's more than 14, and there's a lot more women than there are men, and they're also from many different cultures, many different cultures. And what they really are are are total brothers living in the next dimension that's parallel, right adjacent to this one, which is where we're going. We're going to a fifth dimensional reality.
+Sometimes I go back through time. Sometimes I go back to places where there were great, incredible cities here in America, and I've gone back to these locations when I haven't been in that state to see if everything I was experiencing was a vision or a hallucination.
+
+[00:53:30] Art Bell:  
+Right.
+
+[00:53:31] Robert Ghost Wolf:  
+And I have literally found Hebraic writing on petroglyphs in New Mexico. I have found Celtic writing, which tells many things. There's a particular place that I love down in Asotin, Idaho, called Buffalo Eddy, where the whole story of the Galactic Wars that we keep talking about in our mythology and ancient Bible stories is all recorded. The whole story is recorded, and sometimes I find that I go to a place where I talk to what would be referred to as the ascended masters. My word about the ascended masters is there's more than 14, and there's a lot more women than there are men, and they're also from many different cultures, many different cultures. And what they really are are are total brothers living in the next dimension that's parallel, right adjacent to this one, which is where we're going. We're going to a fifth dimensional reality.
 
 [00:54:36] Art Bell:  
 It has been suggested to me by many that what we're doing on this planet now is heading us in a certain direction that will have an effect on people in another dimension, and that one of the reasons we're seeing so many ships, so many craft, is because they want to affect the direction that we're going in for their own good. Anything to that?
@@ -1304,7 +1316,7 @@ All right. The Omac tribe. Let's take that first, Robert.
 I'm not that familiar to speak as a as an expert on the Omac tribe. I only know about them.
 
 [01:45:41] Art Bell:  
-All right. What about the time that you will be in St. Louis? I'm
+All right. What about the time that you will be in St. Louis?
 
 [01:45:44] Robert Ghost Wolf:  
 I'm going to be in St. Louis between May 16th and May 19th. There's a phone number for that, which is 618-258-1612. And then I'm going to be in Wichita, Kansas, between the 24th and the 26th, which is 316-459-6235. And we can go into a lot of detail on that. I even have different artifacts you can look at. That you can, you know, when you come from Missouri, you want to put your hand on it and see it, so that it's not just words.

@@ -287,18 +287,19 @@ Well, it's a major aspect that is confusing to people. The whole concept of time
 Exactly.
 
 [00:28:02] Michael Newton:  
-And so, you know, we are our biological clocks are set up for you know time. This is part we age and I age in front of my eyes every morning. I shave. I can't believe it. I from the previous day.
+And so, you know, we are our biological clocks are set up for you know time. This is part we age and I age in front of my eyes every morning. I shave. I can't believe it. I- from the previous day.
+
+[00:28:16] Art Bell:  
+Yes.
 
 [00:28:17] Michael Newton:  
-So
-
-You know we're geared to this, Art, but the truth is that when we are spirits and in the spirit world, time is used as a tool for lesson learning. Some of the more profound thinkers tell us that our reality is not reality at all. It is that spirit when we are in a spiritual state that is true reality, and I'm sure there have been people on your show who've talked about the Australian Aborigine who believe that a dream time is what is real,
+So, you know we're geared to this, Art, but the truth is that when we are spirits and in the spirit world, time is used as a tool for lesson learning. Some of the more profound thinkers tell us that our reality is not reality at all. It is that spirit when we are in a spiritual state that is true reality, and I'm sure there have been people on your show who've talked about the Australian Aborigine who believe that a dream time is what is real,
 
 [00:28:48] Art Bell:  
-And
+Yes.
 
-[00:28:49] Michael Newton:  
-Walking around time is what is not real. So there are a lot of scientific theories, which new theories, which can help us understand this, and one of them, and you may have had guests on your show talk about quantum mechanics.
+[00:28:48] Michael Newton:  
+And walking around time is what is not real. So there are a lot of scientific theories, which new theories, which can help us understand this, and one of them, and you may have had guests on your show talk about quantum mechanics.
 
 [00:29:04] Art Bell:  
 Oh yes.
@@ -322,10 +323,19 @@ Well, I, I really, I'm not sure because I like to put it this way, Art. I have m
 Fine, let let me then ask you specifically about your research in your regressive therapy with patients. Have you ever regressed anybody into what is apparently a non-human form?
 
 [00:31:51] Michael Newton:  
-Yes. Aha!
+Yes.
+
+[00:31:52] Art Bell:  
+Aha!
 
 [00:31:53] Michael Newton:  
-Let me explain how that comes about. First of all, my technique is to take everybody into the spirit world in a natural way. I want them to go through the doorway. We talk about friends who come to meet them. We talk about spirit guides, and we talk about a lot of things. And once I get them into the spirit world, I then take them to the place where they live. And we all have our own special place up there. A lot of it depends on our advancement. During the course of my session with a client, after we really get rolling and we're in the middle of it, then I'm going to ask them about their prior experiences. And one of those experiences that I ask about is, have you ever lived as a being in another dimension or on other planets in a physical form? And they, many of them, will say yes. And I will ask them to describe those experiences. So, yes, Art. In answer to your question, I do hear a lot about life on other worlds and in other dimensions.
+Let me explain
+
+[00:31:55] Art Bell:  
+All right.
+
+[00:31:55] Michael Newton:  
+how that comes about. First of all, my technique is to take everybody into the spirit world in a natural way. I want them to go through the doorway. We talk about friends who come to meet them. We talk about spirit guides, and we talk about a lot of things. And once I get them into the spirit world, I then take them to the place where they live. And we all have our own special place up there. A lot of it depends on our advancement. During the course of my session with a client, after we really get rolling and we're in the middle of it, then I'm going to ask them about their prior experiences. And one of those experiences that I ask about is, have you ever lived as a being in another dimension or on other planets in a physical form? And they, many of them, will say yes. And I will ask them to describe those experiences. So, yes, Art. In answer to your question, I do hear a lot about life on other worlds and in other dimensions.
 
 [00:32:54] Art Bell:  
 All right. Let Let us address the technique for a second. Hypnotic regression itself, it has been suggested - good word, I guess - that people are prone to flights of fantasy while under hypnosis.
@@ -597,8 +607,11 @@ My question is in several parts, and it's all regarding suicide.
 [00:55:34] Michael Newton:  
 Yes.
 
-[00:55:34] Caller 1:  
-Oh. The soul self would it ever choose suicide to learn something, or perhaps be predecided before it comes to this world in order to teach to someone else?
+[00:55:35] Art Bell:  
+Oh.
+
+[00:55:35] Caller 1:  
+The soul self would it ever choose suicide to learn something, or perhaps be predecided before it comes to this world in order to teach to someone else?
 
 [00:55:45] Michael Newton:  
 The idea of suicide is really not. Certainly, it's a part of what we may experience in our destiny. But usually, I find that souls who have committed suicide in past lives, the first thing they say is, "I can't use this expletive on the air," but it's you know, "Oh darn, what have I done?" Because they know that they're probably going to have to go back and relive the lesson all over again in another body, in another time and place. It's counterproductive. Aside from all the grief that you leave behind you when someone does commit suicide, in terms of loved ones who feel almost cheated because they wanted to work you know with an individual harder perhaps who who committed suicide and they weren't given that chance. There's this whole karmic concept, not punishment, mind you, but that they just have to come and do the lesson over.
@@ -829,7 +842,7 @@ Yeah, we've covered that question, and I've already answered answered it. I thin
 Doctor Newton stated, “The soul chooses a body with a personality compatible in some way with its own or its brain.” Since a soul exists without a body and a body has its own personality, can a body exist without a soul? I believe you answered that no. But they go on. If so, since animals, particularly cats, have personalities,
 
 [01:07:49] Michael Newton:  
-Particularly cats,
+Particularly cats. Very good, Art.
 
 [01:07:50] Art Bell:  
 A cat lover, I guess, would Dr. Newton care to speculate if animals have some sort of spirit form?
@@ -904,16 +917,16 @@ Yes.
 And I can tell you that when you are in the spirit world, working in your spirit groups on the kinds of lessons that you have gone through before, and those lessons which you will have in the future, you are your own most severe critic, and your desire to improve is paramount. And you're absolutely right, Art. And those of us that try in our lives while we're still alive to look back on our current lives and figure out where we went wrong and what we might do to redress this, and to try to improve ourselves when it comes to tolerance and working with other people and demonstrating kindness, we're the ones that are making progress. And I, you know, I think anyone who is a thinking, sensitive person realizes that they have hurt others in ways. Sometimes they were overt, and sometimes you didn't realize what you were doing, but those of us who see that and try to turn our lives around while we're still living, we're just going to have less work. That's all there is to it, because we've are you know we're going through our lessons while we're still incarnated in this body.
 
 [01:14:32] Art Bell:  
-I've got you west of the Rockies. You're on the air with Doctor Michael Newton.
+I've got you west of the Rockies. You're on the air with Doctor Michael Newton. Hi.
 
-[01:14:35] Caller 6:  
+[01:14:36] Caller 6:  
 Hi.
 
 [01:14:37] Art Bell:  
 Turn your radio off, please.
 
 [01:14:39] Caller 6:  
-Yes, sir. I have a question that that goes right along with what you were just saying.
+It's off. I have a question that that goes right along with what you were just saying.
 
 [01:14:44] Art Bell:  
 All right, where are you, dear?

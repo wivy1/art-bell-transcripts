@@ -245,10 +245,10 @@ If you ever decide to leave radio, Art, the heart wrenching anguish of millions,
 You're kidding. You're kidding. They did try it.
 
 [00:16:28] Richard C. Hoagland:  
-Yep. And what happened is as they're in orbit and they're doing the aerobraking, a few weeks after they started the procedure, you're right. Between one pass and the next, 24 hours. Remember the full orbit is 45, so half of that's about
+Yep. And what happened is as they're in orbit and they're doing the aerobraking, a few weeks after they started the procedure, you're right. Between one pass and the next, 24 hours. Remember the full orbit is 45, so half of that's about 24.
 
 [00:16:42] Art Bell:  
-24\. Right.
+Right.
 
 [00:16:43] Richard C. Hoagland:  
 The Mars atmosphere at the aerobraking altitude, 150 miles upstairs, doubled in a 24-hour period.
@@ -581,16 +581,28 @@ Now I have run the technical aspects of what I just read past several people who
 Well, I don't believe in coincidence at this level, Richard. Even I don't. I, when I knew about all this, of course, and I got, the more I thought about it, the more angry I became. I, you know, I understand that the scientists may feel there are more interesting areas of Mars to examine, but I don't, and a lot of the astronomers don't, and sure as hell the American people don't. So, the question is, what can this audience do, to apply some pressure at the right points?
 
 [00:35:45] Richard C. Hoagland:  
-Well, it's very curious you bring that up because this occasion, this question arose about a year ago when we were, in essence, kicked off the NASA press site back in November, December when the spacecraft left. Remember the huge fuss.
+Well, it's very curious you bring that up because this occasion, this question arose about a year ago when we were, in essence, kicked off the NASA press site back in November, December when the spacecraft left.
+
+[00:35:59] Art Bell:  
+Yeah.
+
+[00:35:59] Richard C. Hoagland:  
+Remember the huge fuss?
 
 [00:36:00] Art Bell:  
-Yes, yes, yes,
+Yes, yes, yes, yes.
 
 [00:36:01] Richard C. Hoagland:  
-Yes. You know the letters for putting up a poster of Cydonia as a stand-up backdrop, and all the lines around that.
+You know the letters for putting up a poster of Cydonia
 
-[00:36:07] Art Bell:  
-Yeah, we acted. I know.
+[00:36:04] Art Bell:  
+Yes.
+
+[00:36:04] Richard C. Hoagland:  
+As a stand-up backdrop, and all the lines around that?
+
+[00:36:06] Art Bell:  
+I, I remember. Yeah, we acted. I know. Oh, we-
 
 [00:36:08] Richard C. Hoagland:  
 At that time, you and I called for concerned Americans who gave a damn about this to send faxes to Dan Goldin, and we had it on excellent authority, basically because John Holliman also was receiver of many of these, that tens of thousands of Americans literally inundated NASA headquarters, Goldin's office fax line, which we're paying for, of course, so it's not his private home fax line. This is his public office fax number.
@@ -1145,13 +1157,22 @@ Well, think it's. Let me touch base on an item or two. The why would they do thi
 Yes, sir.
 
 [01:24:10] Ted Twietmeyer:  
-Well, what I was told the day it happened, or correction, the day after it happened, I was called by the customer who is a prime contractor to NASA at the time. One of the big
+Well, what I was told the day it happened, or correction, the day after it happened, I was called by the customer who is a prime contractor to NASA at the time. They're very heavy-
 
 [01:24:27] Richard C. Hoagland:  
-Aerospace companies.
+One of the big aerospace companies.
 
-[01:24:28] Ted Twietmeyer:  
-Yep. Well, no, no, no. This is a heavy telemetry company. Okay. Yeah, this is different than the aerospace company that oversees a facility.
+[01:24:28] Art Bell:  
+Yep.
+
+[01:24:29] Ted Twietmeyer:  
+Well, no, no, no. This is a heavy telemetry company.
+
+[01:24:31] Richard C. Hoagland:  
+Okay.
+
+[01:24:32] Ted Twietmeyer:  
+Yeah, this is different than the aerospace company that oversees a facility.
 
 [01:24:35] Art Bell:  
 And you must have asked him that question. Why did they do that?

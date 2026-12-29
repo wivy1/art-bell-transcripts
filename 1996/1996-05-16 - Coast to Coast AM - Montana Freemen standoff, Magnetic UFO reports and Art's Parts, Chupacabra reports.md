@@ -1601,7 +1601,13 @@ Yeah,
 It has to do with the fact that you're working for the Antichrist. It's in your hand and in your forehead, and people are thinking it's computer plastic bull. You know, it has to do with what you're doing with your life.
 
 [01:52:36] Art Bell:  
-All right. Well, I appreciate that clarification. Thank you. So, wildcard line, you're on the air. Hello. Hold a second. Hello.
+All right. Well, I appreciate that clarification. Thank you. So, wildcard line, you're on the air. Hello.
+
+[01:52:43] Caller 27 (Charlie Liberal):  
+Hold a second.
+
+[01:52:44] Art Bell:  
+Hello.
 
 [01:52:46] Caller 27 (Charlie Liberal):  
 Yeah, Charlie, liberal in California.

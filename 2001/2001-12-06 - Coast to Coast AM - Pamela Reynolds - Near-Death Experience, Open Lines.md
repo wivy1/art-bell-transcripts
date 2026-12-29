@@ -263,16 +263,28 @@ Well, I think it's kind of an interesting subject, and I can't contribute to it.
 Well, I have guests like Dr. Evelyn Paglini, and she'll tell you about curses. She'll sure tell you about curses. We'll have her on again. We've done shows with her on this subject. It's curses, same deal, curses.
 
 [00:24:50] Caller 5 (Ben):  
-Well, yes, I guess it is too. It's-
+Well, yes, I guess it is too.
 
 [00:24:52] Art Bell:  
-It's magic,
+It's-
+
+[00:24:52] Caller 5 (Ben):  
+Yeah.
+
+[00:24:52] Art Bell:  
+It's magic.
 
 [00:24:53] Caller 5 (Ben):  
-Yeah. But anyway, I thought it would contribute something toward this. But if you've had it on already, well,
+Yeah. But anyway, anyway, I thought it would contribute something toward this. But if you've had it on already, well,
 
 [00:24:58] Art Bell:  
-Oh no, it's a fine subject. It's just fine. It's called the evil eye. There, well, it's curse. Another way of putting a curse on you. But well, we also did something on just evil eyes. Remember that? And I had people submit evil eyes, and they submitted evil, glowing red eyes. And oh, we got some real doozies. Had them up on the website. Probably still there. If you go up there under search and put "evil eye," wait till you see what you see. Wildcard line, you're on the air. Hi.
+Oh no,
+
+[00:24:59] Caller 5 (Ben):  
+I'll be listening.
+
+[00:24:59] Art Bell:  
+it's a fine subject. It's just fine. It's called the evil eye. There, well, it's curse. Another way of putting a curse on you. But well, we also did something on just evil eyes. Remember that? And I had people submit evil eyes, and they submitted evil, glowing red eyes. And oh, we got some real doozies. Had them up on the website. Probably still there. If you go up there under search and put "evil eye," wait till you see what you see. Wildcard line, you're on the air. Hi.
 
 [00:25:37] Caller 6 (Brandi):  
 Good morning, Mister Bell.
@@ -1372,11 +1384,11 @@ So.
 [01:06:10] Art Bell:  
 So then, so in you go, and it looks pretty good, and I guess they're saying we're about to give you a little bit of this or that, and count backwards for us or the traditional, you know, whatever.
 
-[01:06:22] Pamela Reynolds:  
-Right.
+[01:06:21] Pamela Reynolds:  
+Right. Right.
 
 [01:06:23] Art Bell:  
-Right. And away you went, huh?
+And away you went, huh?
 
 [01:06:24] Pamela Reynolds:  
 Mm-hmm.

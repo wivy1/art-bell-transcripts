@@ -1213,7 +1213,13 @@ Hey, do you know there is an award that is given out for things like that called
 Oh, really?
 
 [01:13:44] Art Bell:  
-Oh yeah. Oh. Yeah. The last involved a guy who put a jetpack on on the back of his Impala, I believe it was, and impacted the side of a mountain doing several hundred miles an hour.
+Oh yeah.
+
+[01:13:45] Caller 15 (Ralph):  
+Uh-huh.
+
+[01:13:45] Art Bell:  
+Ah, yeah. The last involved a guy who put a jetpack on on the back of his Impala, I believe it was, and impacted the side of a mountain doing several hundred miles an hour.
 
 [01:13:56] Art Bell:  
 It's called the Darwin Award, and I think that you should be nominated for four teeth, huh?
@@ -2549,7 +2555,19 @@ That's right.
 Well, my contention is that maybe the message that they're trying to send-they might be smart enough that they know that they don't want the general public to know their message.
 
 [02:02:07] Art Bell:  
-Well, that's a cool idea. Maybe the government. Yeah. Maybe the government cryptologists have already decoded it.
+Well, oh, that's a cool idea.
+
+[02:02:07] Caller 31 (John):  
+And so therefore only people-
+
+[02:02:09] Art Bell:  
+Maybe the government-
+
+[02:02:09] Caller 31 (John):  
+Yeah.
+
+[02:02:10] Art Bell:  
+Maybe the government cryptologists have already decoded it.
 
 [02:02:13] Caller 31 (John):  
 Yeah.

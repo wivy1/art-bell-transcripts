@@ -98,10 +98,16 @@ Yeah. I see the mile double numbers. Coincidence in life, I guess. I guess it is
 So then you can only get to 77?
 
 [00:12:32] Caller 1:  
-Well, that's I'm pretty much on the clock type of thing. I see it. I'll strike me to look at my clock, and every time it's one of those times.
+Well, that's I'm pretty much on the clock type of thing. I see it. I'll strike me to look at my clock, and every time it's-
 
-[00:12:41] Art Bell:  
-Yeah, but you know what? What that is, sir, is it's called synchronicity.
+[00:12:40] Art Bell:  
+One of those times.
+
+[00:12:41] Caller 1:  
+Yeah, but-
+
+[00:12:42] Art Bell:  
+You know what? What that is, sir, is it's called synchronicity.
 
 [00:12:45] Caller 1:  
 Is that right?
@@ -1880,7 +1886,13 @@ James, there's no question about it. You're at the top of the heap of what you d
 To a degree, to a degree, and then I think those who are embedded with fear and really, really ignorance, if you will, and then I think those are the ones who kind of think, oh, they just shut it off too. Oh, it's something else. It's something fake. And those, and also there's another segment of the population who's you know so embedded in their paradigm, their way of thinking, that they want no one threatening that way of thinking. Their sense of reality is their sense of reality, and they're not going to budge. So for them, it's hard to believe this. But I think you know it's a really interesting, Art. The majority of people out there do recognize truth. They recognize who's genuine and who's not. I think they have a pretty good Geiger counter for that sort of thing. And yeah, I mean, I really do. I think, and you know, you see, you think you recognize truth, then you can recognize when people are coming from an honest point of view. I tell people I don't care if they believe this or not. I have no, I really don't care. They take it, they don't take it. Doesn't matter to me. I do what I do, and that's you know, I think it would be a sin to be given a gift like this or this ability and not use it. I think that would be the biggest sin.
 
 [01:58:18] Art Bell:  
-Well, you know, you are obviously famous and well known for the readings, the incredible readings that you give. Yeah. Of being able to talk to people on the other side. Now,
+Well, you know, you are obviously famous and well known for the readings, the incredible readings that you give.
+
+[01:58:26] James Van Praagh:  
+Yeah.
+
+[01:58:26] Art Bell:  
+Of being able to talk to people on the other side. Now,
 
 [01:58:28] James Van Praagh:  
 Right.

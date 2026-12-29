@@ -432,10 +432,10 @@ Not bad. Who am I speaking to?
 Who were you calling?
 
 [00:37:15] Caller 10:  
-Basically, I got a little story that I need to get on the air. If that's okay.
+Calling- Basically, I got a little story that I need to get on the air, if that's not a problem.
 
 [00:37:21] Art Bell:  
-Basically, turn your radio off.
+Okay. Basically, turn your radio off.
 
 [00:37:26] Caller 10:  
 Yeah. Yeah. Yeah. I got the radio on.
@@ -1190,8 +1190,14 @@ I am the first haunted toaster.
 [02:09:36] Art Bell:  
 And so the knobs turn by themselves without being plugged into the wall. It heats up and wants to toast toast.
 
+[02:09:43] Caller 22:  
+To toast.
+
+[02:09:44] Art Bell:  
+Yeah.
+
 [02:09:44] Caller 22:  
-Yeah, for something that's not there.
+For something that's not there.
 
 [02:09:47] Art Bell:  
 Well, actually, that's pretty interesting. If you, how frequently does it do this?
@@ -1209,7 +1215,7 @@ Yeah, so nobody else can be doing it but me.
 Yeah, but the part where it heats up without being plugged in.
 
 [02:10:10] Caller 22:  
-Oh, that's the odd part about it. Yeah, it has heated up without being plugged in. I know there is 45 years old this toaster.
+Oh, that's the odd part about it. Yeah, it has heated up without being plugged in. I know- It's 45 years old, this toaster.
 
 [02:10:18] Art Bell:  
 Boy, it must have been made in America, huh?
@@ -1507,10 +1513,10 @@ Well, it's really an honor to speak with you. I wanted to tell you a little bit 
 Right.
 
 [02:25:12] Caller 29:  
-And you have to accept it. So I thought, well, let me actually take that image that was in my mind and look it up, and the first picture that came up was not only your face, but it was the exact same image that was flashed in my mind.
+And you have to accept it. So I thought, well, let me actually take that image that was in my mind and look it up, and the first picture that came up was not only your face, but it was the exact same image that was flashed in my mind. The same picture.
 
 [02:25:26] Art Bell:  
-The same picture that is bizarre. I you know this kind of thing works. What can you say? Remote viewing really does work. It just doesn't work all the time, and that's the problem with all these things that we talk about on Coast. They work, or they really happen. Unfortunately, they don't happen in a scientific, repeatable, documentable way, and so scientists, of course, very much like the one we had on last weekend, simply reject the whole thing because they cannot prove it. Wildcard line, you're on the air. Hi.
+That is bizarre. I you know this kind of thing works. What can you say? Remote viewing really does work. It just doesn't work all the time, and that's the problem with all these things that we talk about on Coast. They work, or they really happen. Unfortunately, they don't happen in a scientific, repeatable, documentable way, and so scientists, of course, very much like the one we had on last weekend, simply reject the whole thing because they cannot prove it. Wildcard line, you're on the air. Hi.
 
 [02:26:03] Caller 30 (Susan):  
 Hi, Art. How are you? Good evening.
