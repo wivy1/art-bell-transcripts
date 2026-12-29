@@ -1152,7 +1152,13 @@ Okay, get good and close to the mic on your computer, please.
 Okay. The other thing. Now let me understand it. We landed on the moon, but what we saw on Earth was faked. Is that the premise?
 
 [01:57:25] Art Bell:  
-That's Jay's premise. Yes.
+That's Jay's premise.
+
+[01:57:26] Jay Weidner:  
+Yeah.
+
+[01:57:26] Art Bell:  
+Yes.
 
 [01:57:27] Caller 4:  
 Okay.
@@ -1618,13 +1624,13 @@ It is a good one.
 Why? Yeah, why haven't some of the other technologically advanced and advancing nations we have many of those right now landed somebody on the moon, or will they?
 
 [02:28:57] Jay Weidner:  
+Well, um-
+
+[02:28:58] Stanton Friedman:  
 Well, China expects to.
 
-[02:29:00] Jay Weidner:  
-I know.
-
 [02:29:00] Art Bell:  
-China's working at it.
+I know. China's working at it.
 
 [02:29:02] Jay Weidner:  
 It's difficult.

@@ -1063,7 +1063,19 @@ Yeah, it mirrors the society. Now, one would assume that it wouldn't because peo
 Although they would be every bit as physically able, physiologically able as we would.
 
 [01:52:18] David Jacobs:  
-They would, but they wouldn't necessarily get married to a you know an opposite sex.
+They would, but they wouldn't necessarily get married -
+
+[01:52:21] Art Bell:  
+Right.
+
+[01:52:21] David Jacobs:  
+to a -
+
+[01:52:22] Art Bell:  
+Right.
+
+[01:52:22] David Jacobs:  
+you know, an opposite sex.
 
 [01:52:23] Art Bell:  
 Obviously.

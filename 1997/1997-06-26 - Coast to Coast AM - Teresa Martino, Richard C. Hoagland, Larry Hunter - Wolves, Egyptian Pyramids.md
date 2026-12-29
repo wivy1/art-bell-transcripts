@@ -847,8 +847,8 @@ And people can feel this too. I mean, between two people, or between a group of 
 [00:54:03] Art Bell:  
 Oh yes, oh yes. Although modern city life has taken a lot of that away.
 
-[00:54:13] Teresa Martino:  
-Yes, it has. And going fast, you know, the animals-they live a slower, more pure existence.
+[00:54:10] Teresa Martino:  
+Yeah. Mm-hmm. Yes, it has. And going fast, you know, the animals-they live a slower, more pure existence.
 
 [00:54:21] Art Bell:  
 How big is your island?

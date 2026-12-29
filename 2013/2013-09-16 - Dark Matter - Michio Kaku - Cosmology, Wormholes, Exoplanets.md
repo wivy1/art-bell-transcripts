@@ -569,7 +569,7 @@ Mm-hmm.
 So, you actually think we're going to be able to create dark matter?
 
 [01:16:59] Michio Kaku:  
-Yes, we're not sure that the Large Hadron Collider is powerful enough because we are, in fact, you know, we're recreating Genesis. We're recreating the instant of the creation of the universe with this machine, and we're not clear that the Large Hadron Collider is large enough to do this, but you know we have our hopes, and we think that the next animal we want to bag beyond the Higgs boson is dark matter. And there's a whole shelf full of Nobel prizes waiting for the young physicists who can figure out what dark matter is. You know, every high school textbook is wrong when they say that the universe is mainly made out of atoms. We now know that's wrong. The universe, as far as matter is concerned, is mainly made out of dark matter.
+Yes, we're not sure that the Large Hadron Collider is powerful enough because we are, in fact, you know, we're recreating Genesis. We're recreating the instant of the creation of the universe with this machine, and we're not clear that the Large Hadron Collider is large enough to do this, but you know we have our hopes, and we think that the next animal we want to bag beyond the Higgs boson is dark matter. And there's a whole shelf full of Nobel prizes waiting for the young physicists who can figure out what dark matter is. You know, every high school textbook is wrong when they say that the universe is mainly made out of atoms. We now know that's wrong. The universe, as far as matter is concerned, is mainly made out of dark matter. Atoms only make up-
 
 [01:17:42] Art Bell:  
 Is it possible? I'm sorry. Is it possible, Professor, that dark matter would be a component of or part of the Higgs?
@@ -2129,10 +2129,16 @@ Hey, John, how you doing?
 How you doing, sir? I'm actually a first-time listener.
 
 [03:23:30] Art Bell:  
-Okay, that's okay because I'm almost like a first-time host. Not quite.
+Okay, that's okay because I'm almost like a first-time host. Not quite, but almost.
 
-[03:23:32] Caller 20 (John):  
-Now your reputation precedes you. You're well known. A little bit. I did have a question for the professor earlier because both the gentleman was speaking about the lull in solar activity.
+[03:23:34] Caller 20 (John):  
+No, your reputation precedes you. You're well known.
+
+[03:23:37] Art Bell:  
+A little bit.
+
+[03:23:38] Caller 20 (John):  
+I did have a question for the professor earlier because both the gentleman was speaking about the lull in solar activity.
 
 [03:23:48] Art Bell:  
 Oh, I was. Well, I was complaining about it. To be honest, a lull is putting it mildly. You know, we've almost got a spotless sun up there. It's not entirely true. There's maybe two little tiny spots, and I think the solar flux index is like ninety-five or six or something awful like that.

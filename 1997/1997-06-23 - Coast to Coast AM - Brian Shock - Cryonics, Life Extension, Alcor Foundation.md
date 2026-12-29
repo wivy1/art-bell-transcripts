@@ -182,10 +182,10 @@ So with $120,000, assuming even modest interest rates, you'd never have to reall
 That's exactly what we plan. So far, our investments seem to be working quite well. We invest very conservatively, of course, and we've managed to stay ahead of inflation.
 
 [00:29:59] Art Bell:  
-For your clients. That's correct.
+For your clients.
 
 [00:30:02] Brian Shock:  
-Yes.
+That's correct. Yes.
 
 [00:30:04] Art Bell:  
 Is that what you call them, your clients?
@@ -1676,7 +1676,13 @@ Well, let's give it a try. I mean, what do I have to lose?
 East of the Rockies, you're on the air with Brian Shock. Hi.
 
 [02:21:26] Caller 15:  
-Yeah, I got another spiritual aspect to all this. Okay. Okay. Okay. The theory of reincarnation.
+Yeah, I got another spiritual aspect to all this.
+
+[02:21:31] Art Bell:  
+Okay.
+
+[02:21:31] Caller 15:  
+Okay. Okay. The theory of reincarnation.
 
 [02:21:33] Art Bell:  
 Yes. Oh, yes.

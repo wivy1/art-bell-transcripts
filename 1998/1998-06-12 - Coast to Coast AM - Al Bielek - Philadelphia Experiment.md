@@ -1937,13 +1937,7 @@ His books are public, sir.
 Well, not really. The public is not really that much aware of them. Doesn't try to publicize his ideas.
 
 [01:52:13] Art Bell:  
-I see.
-
-[01:52:13] Caller 17 (Jerry):  
-Yeah, as far as I know, you see.
-
-[01:52:15] Art Bell:  
-Unfortunately for you, sir, he hasn't written a book. It was one of the key questions last night. Hey Ed, have you written or are you going to write a book? Answer, no. So you're reading, you may be reading some book or another, but it wasn't by Ed Dames. East of the Rockies, you're on the air. I look at it daily. West of the Rockies, you're on the air. Hi.
+I see. Yeah, as far as I know, you see, unfortunately for you, sir, he hasn't written a book. It was one of the key questions last night. Hey Ed, have you written or are you going to write a book? Answer, no. So you're reading, you may be reading some book or another, but it wasn't by Ed Dames. East of the Rockies, you're on the air. I look at it daily. West of the Rockies, you're on the air. Hi.
 
 [01:52:41] Caller 18 (Billy):  
 Hi, Art. This is Billy.

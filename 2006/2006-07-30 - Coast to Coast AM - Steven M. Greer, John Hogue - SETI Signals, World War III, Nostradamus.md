@@ -91,7 +91,7 @@ No, it absolutely can be done, and even signals being externally received with t
 Correct. That's right.
 
 [00:15:41] Art Bell:  
-So again, with regard to the nature of the communication. Do you happen to know if I mean they say it was intelligent. That's discerning one thing, but were they actually able to do you know decode or make sense of what was being sent?
+So again, with regard to the nature of the communication. Do you, do you happen to know if, if- I mean, they say it was intelligent. That's discerning one thing, but were they actually able to do you know decode or make sense of what was being sent?
 
 [00:16:00] Steven M. Greer:  
 That level of detail, I do not know, and all I do know is that it was confirmed as extraterrestrial, and that it was not just an isolated event, but they had a plethora of them, and that they were so numerous that that's when they began to have the external interference with the system that they were using.
@@ -979,7 +979,7 @@ Yeah.
 Not-
 
 [02:34:46] John Hogue:  
-That that I do see a draft coming, and I would say that the people right now that a lot of the people that are against it will actually send their sons and daughters in five years to do it because it'll be a question of if you want to have your civilization run or not. So we're being pulled into the situation. So that's why this war is going to be so long and protracted. This is a the fact that the United Nations is now being pulled is pulling European nations to put a
+That, that I, I do see a draft coming, and I would say that the people right now that a lot of the people that are against it will actually send their sons and daughters in five years to do it because it'll be a question of if you want to have your civilization run or not. So we're being pulled into the situation. So that's why this war is going to be so long and protracted. This is a the fact that the United Nations is now being pulled is pulling European nations to put a
 
 [02:35:19] Art Bell:  
 Yeah.

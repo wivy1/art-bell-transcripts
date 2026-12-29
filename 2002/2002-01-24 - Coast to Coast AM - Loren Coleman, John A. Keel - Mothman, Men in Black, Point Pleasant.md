@@ -1070,7 +1070,7 @@ I do. Oh, I do remember.
 Dugway.
 
 [01:32:05] Art Bell:  
-Yes.
+Yes. Uh-huh.
 
 [01:32:06] John A. Keel:  
 And that that was a government mistake.

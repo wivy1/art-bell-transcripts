@@ -128,7 +128,7 @@ And by the way, you're a security guard, you said. In every science fiction movi
 Well, I never walk into dark rooms, and I never wear headphones when I'm walking around.
 
 [00:25:55] Art Bell:  
-Is that right? Okay.
+Is that right? Okay. All right.
 
 [00:25:58] Caller 2 (Paul):  
 There's one other thing too. I'm also an amateur radio operator.

@@ -1797,7 +1797,13 @@ Oh,
 Would please? Dumping a cat in a blizzard. That's, that's - and I don't mean to be funny - it's really a cold thing to do.
 
 [02:37:07] Caller 24 (Chris):  
-Yes, it is. And she was smart enough to get up on the wood that my mom and dad have on the porch and look in their kitchen window, and she was like, "Take me." Yeah. And so we took her.
+Yes, it is. And she was smart enough to get up on the wood that my mom and dad have on the porch and look in their kitchen window, and she was like, "Take me."
+
+[02:37:16] Art Bell:  
+Yeah, of course.
+
+[02:37:16] Caller 24 (Chris):  
+And so we took her.
 
 [02:37:18] Art Bell:  
 Of course.
@@ -1941,10 +1947,10 @@ I'm aware of that,
 And considering that Vietnam, a constant enemy of China, is also disputing this, that China is now taken over Indonesia's oil fields. Yep. That they've said that they agreed to before in previous agreements, saying these oil fields are yours, no problem. Now they've decided that it's theirs. Now I really, I hate to sound all conspiracy-minded and doom and gloomy here.
 
 [03:03:19] Art Bell:  
-Hey, no problem. We do it all the time. Well,
+Hey, no problem. We do it all the time. Go ahead.
 
-[03:03:22] Caller 26:  
-That's why I'm calling your show. Hey. Anyway, but I really do feel that there is some collusion on the administration's part. American administrations in the past, of course, before with the Soviets backing India so much, but I feel that there's still a certain amount of collusion in that. Well, look.
+[03:03:21] Caller 26:  
+Well, that's why I'm calling your show. Hey. Anyway, but I really do feel that there is some collusion on the administration's part. American administrations in the past, of course, before with the Soviets backing India so much, but I feel that there's still a certain amount of collusion in that. Well, look.
 
 [03:03:45] Art Bell:  
 Okay, but look. You know, you could make the same kind of case with Taiwan, for example, and the way we've treated that. But you cannot ignore China, and if you do so, you do it at your own peril. And there are national security considerations that go beyond Taiwan, the Spratlys, or maybe even what they're selling to Pakistan. I don't know. It's an open question. It's not an easy decision.
@@ -2305,7 +2311,13 @@ Well, the key, the key to well, methadone, of course, becomes the addict. You kn
 Right.
 
 [03:20:18] Art Bell:  
-Now, you've got to be ready to stop yourself, or no pill, or no patch, or anything else is going to do it because you don't want to do it. You want to keep drinking and you want to keep getting the effects of the alcohol or the drug. So it's like a mental decision you've got to make.
+Now, you've got to be ready to stop yourself, or no pill, or no patch, or anything else is going to do it because you don't want to do it. You want to keep drinking and you want to keep getting the effects of the alcohol or the drug.
+
+[03:20:32] Caller 29 (Kurt):  
+Correct.
+
+[03:20:32] Art Bell:  
+So it's like a mental decision you've got to make.
 
 [03:20:35] Caller 29 (Kurt):  
 But this could be a really, you know, they were saying in Newsweek, this could be a breakthrough drug. They take heroin addicts and actually shoot them up with naltrexone in like Mexico and Spain. They shoot them up in 4 hours, are totally detoxed, and they give them the naltrexone or Revia, you know, a 3-month supply of it. They, you know, anesthesia. They bring them under to the point.

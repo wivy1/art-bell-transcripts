@@ -242,13 +242,13 @@ Well, I mean, what happened to Billy Meier? How was he contacted by people from 
 Yes, that occurred later, for 10 years after his Middle East ventures, he didn't have any contacts until 1975. Then his contact began, and about 1977, we began to hear about it from the people who had investigated the case the most.
 
 [00:23:46] Art Bell:  
-All right, but the Talmud of Jmmanuel came from the Middle East about 10 years prior to those, very now very famous.
+All right, but the Talmud of Jmmanuel came from the Middle East about 10 years prior to those, very- now very famous cases.
 
 [00:23:53] James W. Deardorff:  
 Well, it was discovered in 1963. Yeah.
 
 [00:23:54] Art Bell:  
-Right. All right. So you came upon this document written mostly in German.
+Right. Mm-hmm. All right. So you came upon this document written mostly in German.
 
 [00:24:01] James W. Deardorff:  
 Yeah, it's written in- it's been translated from the original Aramaic, with the help of this priest who learned and understood some Aramaic into Meier's language, which is German or Swiss German.

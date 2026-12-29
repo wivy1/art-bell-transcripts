@@ -1930,11 +1930,11 @@ Thank you, sir.
 [02:07:52] Art Bell:  
 All right. Thank you very much for the call. Take care. That was very interesting. Very interesting. So you're saying that it could be, and very well may be, false information that these people come back with who have NDEs.
 
-[02:08:07] Hal Lindsey:  
-Right.
+[02:08:05] Hal Lindsey:  
+Right. Right.
 
 [02:08:07] Art Bell:  
-Right. How do you?
+How do you-
 
 [02:08:08] Hal Lindsey:  
 Not in every case.

@@ -1586,7 +1586,13 @@ I'm doing okay.
 I'd like to tell you about how I'd like to agree with the person who spoke about how mental illness played a big part in what happened tonight.
 
 [02:10:04] Art Bell:  
-And how's that? How did it?
+Mm-hmm.
+
+[02:10:06] Caller 15 (Bill):  
+And-
+
+[02:10:07] Art Bell:  
+How's that? How did it?
 
 [02:10:09] Caller 15 (Bill):  
 Well, desperation. It takes a certain kind of person with a certain kind of disposition to do something like that.

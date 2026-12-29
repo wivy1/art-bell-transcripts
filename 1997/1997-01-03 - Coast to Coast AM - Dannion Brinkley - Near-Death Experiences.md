@@ -1101,7 +1101,13 @@ And I am a man full of the Holy Ghost, the Spirit of Living God, and that totall
 Well, then thank God.
 
 [01:48:16] Caller 3 (Sean):  
-And the Bible says no man can go to heaven without being washed in the blood of Jesus, without repenting of their sins and confessing of their sins. Now I know that to be true. I don't, you know, I'm not saying that I don't understand your vision or anything, but I would just like to tell you that's what the Bible says.
+And the Bible says no man can go to heaven without being washed in the blood of Jesus, without repenting of their sins and confessing of their sins.
+
+[01:48:24] Art Bell:  
+Mm-hmm.
+
+[01:48:25] Caller 3 (Sean):  
+Now I know that to be true. I don't, you know, I'm not saying that I don't understand your vision or anything, but I would just like to tell you that's what the Bible says.
 
 [01:48:34] Dannion Brinkley:  
 Right.

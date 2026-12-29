@@ -745,7 +745,13 @@ If we received a signal from, you know, a planet that far away, what did he say?
 He said a million light years.
 
 [00:55:00] Art Bell:  
-A million light years. That's much farther than we look. Overdoing it. Overdoing it. Say a thousand light years. That would mean that we were essentially looking a thousand light years into the past when they had radio, and so if they still exist now, in the now, now, they will have been that much more advanced. And to them, if they even paid attention to our puny little answer, assuming we sent one, we'd be to them as ants are to us.
+A million light years. That's kind of -
+
+[00:55:01] Seth Shostak:  
+Yeah. That's much farther than we look, by the way.
+
+[00:55:02] Art Bell:  
+- overdoing it. Overdoing it. Say a thousand light years. That would mean that we were essentially looking a thousand light years into the past when they had radio, and so if they still exist now, in the now, now, they will have been that much more advanced. And to them, if they even paid attention to our puny little answer, assuming we sent one, we'd be to them as ants are to us.
 
 [00:55:34] Seth Shostak:  
 Well, that's a lot. Yes, I mean that could be. It could be. Yes, a couple of things to begin with. In general, we're looking, you know, tens, hundreds of light years away. So, you know, the difference isn't that enormous. But the point is still valid. But so what? You know.

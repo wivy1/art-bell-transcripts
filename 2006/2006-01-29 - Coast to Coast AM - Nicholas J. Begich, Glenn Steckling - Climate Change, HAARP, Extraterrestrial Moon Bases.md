@@ -1824,7 +1824,13 @@ But isn't all of this really rather easily dealt with by those who aren't ready 
 If they don't want to give it to you, they won't give it to you. Or for instance, no.
 
 [02:27:22] Art Bell:  
-But I'm saying even if you get it from some country, it doesn't necessarily mean that it's the holy grail that suddenly everybody buys it all. We don't get anything that hard. We have countries that open up. France did some interesting things. South American countries are doing some interesting things. Mexico is. Yeah. Quite a few countries are opening up, but isn't that rather easily handled by those who don't want it believed?
+But I'm saying even if you get it from some country, it doesn't necessarily mean that it's the holy grail that suddenly everybody buys it all. We don't get anything that hard. We have countries that open up. France did some interesting things. South American countries are doing some interesting things. Mexico is.
+
+[02:27:42] Glenn Steckling:  
+Yeah.
+
+[02:27:42] Art Bell:  
+Quite a few countries are opening up, but isn't that rather easily handled by those who don't want it believed?
 
 [02:27:51] Glenn Steckling:  
 It can be, yes, because it's easily twisted. I give you a brief example here. There was a report that came out of Russia in 1989. In fact, my father sat with the scientists that were involved, and this had to do with one of these craft landing and the people. And I stress this in this circumstance, they were humanoid people like you and I that came out. And TASS released an article on it, and TASS was the official agency at that particular time. Everything was heavily screened and looked at.

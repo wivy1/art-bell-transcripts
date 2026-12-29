@@ -797,7 +797,19 @@ Well, I really had a dual career. I was in the laser business 15 years, making v
 Understood.
 
 [01:43:15] Russell Targ:  
-And then in '62, it's all very confusing. Now I came to in '72, Hal Puthoff and I started the SRI program. So for the next 14 years, I was involved in psychic stuff, learning about remote viewing, and then I went back to laser work for a dozen years. At Lockheed, they're putting lasers on airplanes to shoot down Scud missiles and measure wind velocity and detect air turbulence. So I went back into aerospace for a dozen years until I- lasers were sort of my roots. That I studied spectroscopy at Columbia University. So the ESP was a 14-year mid-course correction that stemmed out of my earlier interest in magic, stage magic, and I am again now doing research in extrasensory perception, investigating how the future affects the past.
+And then in '62, it's all very confusing. Now I came to in '72, Hal Puthoff and I started the SRI program. So for the next 14 years, I was involved in psychic stuff, learning about remote viewing, and then I went back to laser work for a dozen years at Lockheed.
+
+[01:43:40] Art Bell:  
+Mm.
+
+[01:43:40] Russell Targ:  
+They're putting lasers on airplanes to shoot down Scud missiles and
+
+[01:43:44] Art Bell:  
+Right.
+
+[01:43:44] Russell Targ:  
+measure wind velocity and detect air turbulence. So I went back into aerospace for a dozen years until I- lasers were sort of my roots. That I studied spectroscopy at Columbia University. So the ESP was a 14-year mid-course correction that stemmed out of my earlier interest in magic, stage magic, and I am again now doing research in extrasensory perception, investigating how the future affects the past.
 
 [01:44:21] Art Bell:  
 My laser question would be,

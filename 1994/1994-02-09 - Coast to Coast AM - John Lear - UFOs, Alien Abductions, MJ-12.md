@@ -579,7 +579,13 @@ All right, these are the kinds of things that start to get my palms sweaty and r
 
 Last night on UFO Report, and I really found that program enlightening, John. At one and I've never seen this before.
 
-At one point, they showed on camera quite a clear shot of an implant that was removed from a man's body. You saw that, didn't you? What what was that, John? It was I forget what they said that it was made of. Trace metals, I remember that, and the main makeup was what?
+At one point, they showed on camera quite a clear shot of an implant that was removed from a man's body. You saw that, didn't you?
+
+[00:58:30] John Lear:  
+Uh-huh.
+
+[00:58:31] Art Bell:  
+What, what was that, John? It was I forget what they said that it was made of. Trace metals, I remember that, and the main makeup was what?
 
 [00:58:42] John Lear:  
 Silica, sand.

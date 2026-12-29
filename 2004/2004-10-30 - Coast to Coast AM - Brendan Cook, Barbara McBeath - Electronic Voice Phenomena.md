@@ -36,7 +36,7 @@ Yes, sir.
 Yes.
 
 [00:14:56] Caller 1 (Aaron):  
-I have to get two updates from you. How's the Bob Lazar situation going? And also, do you remember David Cerrito was on?
+I have to get two updates from you. How's the Bob Lazar situation going? And also, do you remember David Cerrito was on your program?
 
 [00:15:05] Art Bell:  
 Well, okay, one thing at a time. Bob's fine. I talked to Bob, I think about two weeks ago, and all was well with him. I don't have any further update for you. I mean, Bob is somebody who tells the same story again and again and again. He doesn't vary. It doesn't get bigger. There's nothing really new to tell.
@@ -1513,7 +1513,13 @@ They just gave us the keys and we had they locked the place up with us in it and
 I mean, literally.
 
 [01:33:21] Art Bell:  
-Oh my God! I mean, that's how most horror movies start, you know? Let's go spend the night. Let's go spend the night in the house down the block that we all know about. Come on, right? And we all know what happens. You guys made it out alive, obviously. However, you guys never freak out when you're doing this kind of thing. I mean, in a prison closed up all yours all night long, where there are reportedly ghosts. No, no fear, huh?
+Oh my God! I mean, that's how most horror movies start, you know? Let's go spend the night. Let's go spend the night in the house down the block that we all know about. Come on, right? And we all know what happens. You guys made it out alive, obviously. However,
+
+[01:33:35] Barbara McBeath:  
+Oh, yes.
+
+[01:33:36] Art Bell:  
+You guys never freak out when you're doing this kind of thing. I mean, in a prison closed up all yours all night long, where there are reportedly ghosts. No, no fear, huh?
 
 [01:33:45] Brendan Cook:  
 Not so much fear, but there was definitely an atmosphere, and I think this has a lot to do with it being a prison, and you know, especially before we started this investigation, the prison had hired a- it was actually one of the ex-guards for the prison when it was actually active in the '60s, and he gave us a tour of the prison during the day. Yeah, during the day.
@@ -2475,8 +2481,8 @@ So you think it's possible that spirits just move around randomly on occasion?
 [02:28:18] Barbara McBeath:  
 I think some of them do. I do. I do think that they have the freedom within themselves to move about freely, go from one place to another, although most ghosts typically are experienced at one location, you know, in a certain location.
 
-[02:28:39] Art Bell:  
-Well, there's that old thing about sort of staying in the very area where you died. How about suicide? Do you recall getting any EVPs that confirmed that you were hearing the voice of somebody who committed suicide?
+[02:28:40] Art Bell:  
+Uh-huh. Well, there's that old thing about sort of staying in the very area where you died. How about suicide? Do you recall getting any EVPs that confirmed that you were hearing the voice of somebody who committed suicide?
 
 [02:29:00] Barbara McBeath:  
 Yes, me and my husband recorded EVP. He was a very good friend of ours that committed suicide, and the family started having activity after that in the house, and they asked us to come there and see if it was him.
@@ -2734,7 +2740,13 @@ That's really the only video I could think that somebody might call disturbing.
 Well, I mean, to a lot of people, seeing an apparition or hearing an apparition's voice is disturbing. I don't care what it says; they're just not used to it. I mean, you two are used to going after and hearing these sorts of things. Most people aren't. All right. Yes, number nineteen.
 
 [02:44:50] Brendan Cook:  
-All right. Now this one. This was at a business in Evanston, Wyoming, and the employees that were in this that were working in this business late at night, would hear people walking around the floor. That, that, you know, they'd go search for them and wouldn't find anybody. They actually one night heard somebody knocking all the merchandise off shelves, and they went to go see, you know, where this mess had come from and clean it up. And there was nothing out of place. But what you're going to hear in this clip is the one of the bosses of this business is saying, "Well, you don't really need me to stay, though, do you? Or do you want me to stay?" And he's asking us basically, "Do we want them to stay around while we do the investigation?" And it sounds like this kid says, "Please stay here." And it's very syllabic, and it almost reminds me of when you hear somebody who's deaf When they try and talk, that's what it sounds like.
+All right. Now this one. This was at a business in Evanston, Wyoming, and the employees that were in this that were working in this business late at night, would hear people walking around the floor. That, that, you know, they'd go search for them and wouldn't find anybody.
+
+[02:45:07] Art Bell:  
+Mm-hmm.
+
+[02:45:08] Brendan Cook:  
+They actually one night heard somebody knocking all the merchandise off shelves, and they went to go see, you know, where this mess had come from and clean it up. And there was nothing out of place. But what you're going to hear in this clip is the one of the bosses of this business is saying, "Well, you don't really need me to stay, though, do you? Or do you want me to stay?" And he's asking us basically, "Do we want them to stay around while we do the investigation?" And it sounds like this kid says, "Please stay here." And it's very syllabic, and it almost reminds me of when you hear somebody who's deaf When they try and talk, that's what it sounds like.
 
 [02:45:48] Art Bell:  
 All right, I think most people are familiar with that. Here you go.

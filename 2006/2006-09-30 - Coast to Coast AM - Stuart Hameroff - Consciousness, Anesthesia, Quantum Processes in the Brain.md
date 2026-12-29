@@ -370,10 +370,10 @@ Dare I say it's a gas?
 Well, you can. Yeah.
 
 [00:49:25] Stuart Hameroff:  
-I'm sorry. Gas?
+I'm sorry.
 
 [00:49:27] Art Bell:  
-No, it's all right.
+It's a gas. No, it's all right.
 
 [00:49:28] Stuart Hameroff:  
 It's no, it's a very serious business. It's very critical. You know, we see patients. We don't have long-term rapport with our patients like family doctors, primary care physicians. But we see them on a very acute, critical phase in their life, and you know they deserve our complete attention. And it's a very, very highly developed specialty. It's you know four years of college, four years of medical school, and then four more years of residency and internship, and then you're an anesthesiologist. So it's quite a serious deal because we have a lot of responsibility.

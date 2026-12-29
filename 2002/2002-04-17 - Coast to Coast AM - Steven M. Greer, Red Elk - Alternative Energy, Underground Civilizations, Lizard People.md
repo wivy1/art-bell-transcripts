@@ -1334,7 +1334,19 @@ Now it's all
 Audibly mean in my head?
 
 [02:18:00] Art Bell:  
-Ah, okay, that's what I was going to ask. In other words, is not just the sound of the rushing water forming a voice saying? Yeah, right. This is in your head. It actually appears.
+Ah, okay, that's what I was going to ask. In other words, is not just the sound of the rushing water forming a voice
+
+[02:18:07] Red Elk:  
+Mm-hmm.
+
+[02:18:07] Art Bell:  
+saying...
+
+[02:18:10] Red Elk:  
+Yeah, right.
+
+[02:18:11] Art Bell:  
+All right. This is in your head. It actually appears to you.
 
 [02:18:13] Red Elk:  
 But I guarantee you, you know, it's not your thoughts.
@@ -2321,10 +2333,10 @@ Okay, wildcard line, you're on the air with Red Elk. Good morning.
 Yeah, thank you, Art, for taking my call.
 
 [03:42:07] Art Bell:  
-Very welcome, Levi.
+Very welcome.
 
 [03:42:07] Caller 5 (Levi):  
-I'm on my way to Oklahoma City. Hello, Mr. Red Elk.
+This is Levi. I'm on my way to Oklahoma City. Hello, Mr. Red Elk.
 
 [03:42:12] Red Elk:  
 Hello, my friend.

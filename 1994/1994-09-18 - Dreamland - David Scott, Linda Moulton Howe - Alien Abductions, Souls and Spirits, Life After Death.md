@@ -591,7 +591,13 @@ Well, I don't know. At any rate, this doctor took a neon sign and put it up abov
 I saw the program that you're referring to. Good. I have no answer for you. On the one hand, you could say, well, maybe nothing happened. Maybe they didn't flow out of the bodies. On the other hand, maybe they did flow out of their bodies and came back in. It was such an interesting experience to them, or such a scary experience to them. They didn't want to say anything to anybody.
 
 [00:52:05] Art Bell:  
-Well, maybe. The other thing that was very important, I thought, in that program was a doctor who said, "Look, what these people see when they die is to be expected. If you look at the way the brain dies, it dies from the outside, moving inward. They see a bright light that gets brighter. That would be expected as the neurons in the brain stop firing, and they continue firing inside the bright center, the bright light, and all the rest of it. It's a normal physical reaction."
+Well, maybe. The other thing that was very important, I thought, in that program was a doctor who said, "Look, what these people see when they die is to be expected. If you look at the way the brain dies, it dies from the outside, moving inward."
+
+[00:52:23] David Scott:  
+Mm-hmm.
+
+[00:52:24] Art Bell:  
+"They see a bright light that gets brighter. That would be expected as the neurons in the brain stop firing, and they continue firing inside the bright center, the bright light, and all the rest of it. It's a normal physical reaction."
 
 [00:52:40] David Scott:  
 Right. And that's what some doctors say. They- on the other hand, in that same program, they interviewed doctors of the same field, psychiatrists, who have died themselves, who have experienced that near-death experience and refute that. They said that was the most real experience they've ever had in their entire lives. It is true. Could have been a hallucination of a dying brain.
@@ -673,13 +679,13 @@ Fairbanks, Alaska. All right.
 And I sort of believe the way he does, but I have a question that's bothered me for eons that I need to answer to, and that is, if this is true about we have afterlife, and that we come here to learn, how is it that today there is more people alive on Earth than there was 500 years ago?
 
 [00:59:00] Art Bell:  
-All right, that's a very good question.
+All right, that's a very good question. Thank you. It's one everybody asks, and I should have asked it myself. The population
 
-[00:59:02] Caller 2:  
-Thank you.
+[00:59:08] David Scott:  
+Mm-hmm.
 
-[00:59:02] Art Bell:  
-It's one everybody asks, and I should have asked it myself. The population continues to grow, David. The forecasts are that shortly after the turn of the century, the Earth's population will double.
+[00:59:09] Art Bell:  
+continues to grow, David. The forecasts are that shortly after the turn of the century, the Earth's population will double.
 
 [00:59:17] David Scott:  
 Right.
@@ -1409,7 +1415,13 @@ I think Paul mentioned Satan as the Prince of the Power of the Air in the Book o
 Mm-hmm.
 
 [01:43:15] Caller 15 (David):  
-and he talked about an incident that happened back in 1967 in the eastern part of the state where a fourth-grade boy announced to his family that a UFO was going to appear over the school the following day at a specific time, and when they asked him how he had found that out, it was through a Ouija board they had been playing with. So-
+and he talked about an incident that happened back in 1967 in the eastern part of the state where a fourth-grade boy announced to his family that a UFO was going to appear over the school the following day at a specific time, and when they asked him how he had found that out, it was through a Ouija board they had been playing with.
+
+[01:43:37] Art Bell:  
+Mm.
+
+[01:43:38] Caller 15 (David):  
+So-
 
 [01:43:39] Art Bell:  
 I'm curious, sir. Did it appear?

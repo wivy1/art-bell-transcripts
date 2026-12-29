@@ -3296,13 +3296,37 @@ Or are you going to take this incredible one-man vehicle, air vehicle into the h
 I may do a few fly arounds and then go for it. So and if I just get some aerial views of it, that's good. And it depends with the media that I have. And I want to say real quick, I'm getting thousands of emails from all over the world.
 
 [02:11:08] Art Bell:  
-It's very interesting, Dallas. Do you remember Mel's hole?
+It's very interesting, Dallas.
+
+[02:11:09] Dallas Thompson:  
+Yeah.
+
+[02:11:10] Art Bell:  
+Do you remember Mel's hole?
 
 [02:11:11] Dallas Thompson:  
-I do. As a matter of fact, I do, and I know.
+I do.
+
+[02:11:12] Art Bell:  
+Okay.
+
+[02:11:12] Dallas Thompson:  
+As a matter of fact, I do, and I know his story.
 
 [02:11:13] Art Bell:  
-Well, there were dimensional characteristics associated with Mel's hole as well. I mean, so that of course wouldn't surprise you.
+All right. Well, there were dimensional
+
+[02:11:14] Dallas Thompson:  
+I don't want
+
+[02:11:14] Art Bell:  
+there were dimensional characteristics associated with Mel's hole as well. I mean,
+
+[02:11:19] Dallas Thompson:  
+Exactly.
+
+[02:11:20] Art Bell:  
+so that of course wouldn't surprise you.
 
 [02:11:23] Dallas Thompson:  
 Not at all, and I'm not going to make the mistakes he made. I don't want to end up how that guy did. He basically, I'm willing to not red flag. I'm willing to work with the people involved.

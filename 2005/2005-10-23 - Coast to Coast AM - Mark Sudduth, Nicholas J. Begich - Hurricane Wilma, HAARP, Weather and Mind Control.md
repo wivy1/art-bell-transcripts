@@ -767,7 +767,19 @@ Well, Doctor, do you remember in many previous programs, HAARP was originally ki
 That's what they said. But remember, how many times have they taken up the invitation to come on and have a chat about it? You
 
 [01:20:55] Art Bell:  
-True. Now, since then, it has become far blacker. Far now, finally in DARPA's hands. Yeah, for goodness' sakes. Yeah. And what do you think the odds are now of getting any viable, real information out of them?
+True. Now, since then, it has become far blacker. Far now, finally in DARPA's hands.
+
+[01:21:04] Nicholas J. Begich:  
+Yeah.
+
+[01:21:04] Art Bell:  
+For goodness' sakes.
+
+[01:21:05] Nicholas J. Begich:  
+Yeah.
+
+[01:21:06] Art Bell:  
+And what do you think the odds are now of getting any viable, real information out of them?
 
 [01:21:13] Nicholas J. Begich:  
 Pretty, you know, pretty much

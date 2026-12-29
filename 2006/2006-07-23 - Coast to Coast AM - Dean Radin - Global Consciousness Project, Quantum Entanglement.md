@@ -520,10 +520,16 @@ That question ended in a way that I didn't think it was going to go.
 Mm-hmm.
 
 [01:11:12] Dean Radin:  
-I thought the question was going to ask whether it's conceivable that prophecies are genuine, given that what we know, what we can see in the laboratory now. In which case, the answer is yes. We don't know how far in the future a prophecy can go, because in the lab we've generally been limited to matters of seconds or minutes so far. Right.
+I thought the question was going to ask whether it's conceivable that prophecies are genuine, given that what we know, what we can see in the laboratory now. In which case, the answer is yes. We don't know how far in the future a prophecy can go, because in the lab we've generally been limited to matters of seconds or minutes so far.
+
+[01:11:34] Art Bell:  
+Right.
+
+[01:11:35] Dean Radin:  
+But-
 
 [01:11:35] Art Bell:  
-Right. But he noted that. I think, as a matter of faith, he assumes that the biblical prophecy is accurate.
+Right. He noted that. I think, as a matter of faith, he assumes that the biblical prophecy is accurate.
 
 [01:11:42] Dean Radin:  
 Mm-hmm.
@@ -808,10 +814,10 @@ In a sense, yes, yes. The we know how dangerous it is to take any shuttle or any
 Small odds, yeah, absolutely incredible. This whole thing is absolute - this whole field of study is absolutely incredible, and it's so exciting. I don't see how you can keep from just sort of getting overexcited about the whole thing. I'm sure you have your moments.
 
 [01:40:33] Dean Radin:  
-Occasionally, yeah. I mean it. It is my daily work, so I'm not going to say I'm blasé about it. But I find it certainly compelling enough to continue in the face of a lot of scientists who are not so happy with it. Oh -
+Occasionally, yeah. I mean it. It is my daily work, so I'm not going to say I'm blasé about it. But I find it certainly compelling enough to continue in the face of a lot of scientists who are not so happy with it. Uh-
 
 [01:40:51] Art Bell:  
-Oh! That alone is a very interesting question. You say a lot of scientists are not that happy about it.
+Oh! Oh, that- that alone is a very interesting question. You say a lot of scientists are not that happy about it.
 
 [01:40:57] Dean Radin:  
 Well, there's an element of strong conservatism in science, in which this topic is considered to be too close to religion to be, or maybe to spirituality to be comfortable.
@@ -1058,7 +1064,7 @@ Please do. I'm sure. I guess you're kind of cautious, the way I am with regard t
 I have a healthy respect for what we're dealing with. Yes.
 
 [02:03:33] Art Bell:  
-All right. Let's go to the phones and see what people have to say. Wildcard line, you're on the air with Dr. Dean Radin and Art Bell.
+Mm-hmm. All right. Let's go to the phones and see what people have to say. Wildcard line, you're on the air with Dr. Dean Radin and Art Bell.
 
 [02:03:39] Caller 6 (BD):  
 Hi. Hey, greetings from Las Vegas, Nevada. Art, it's BD from LV. Hey, you know, as far as Dean goes, man, it's like from what he's saying, you know, with this project fifty one hits, it seems like that we're transmitting something from our brains, which may potentially lead us to believe that the mind brain system can act as a transmitter receiver, a particular waveforms, and affect these random number generators. 

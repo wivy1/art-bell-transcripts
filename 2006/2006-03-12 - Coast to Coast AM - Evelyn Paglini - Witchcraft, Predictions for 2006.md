@@ -1376,7 +1376,13 @@ And the kind of things that have happened to these people are what?
 I have seen people's health completely ruined, their career completely ruined, marriages destroyed, companies and businesses failed.
 
 [01:18:52] Art Bell:  
-Yeah, these are the things these people write to me are complaining about, Evelyn. They're complaining about exactly that. Yeah. Now in America, I guess we might as well talk about America. How many people are practitioners of what you're doing?
+Yeah, these are the things these people write to me are complaining about, Evelyn. They're complaining about exactly that.
+
+[01:19:00] Evelyn Paglini:  
+Yeah.
+
+[01:19:00] Art Bell:  
+Now in America, I guess we might as well talk about America. How many people are practitioners of what you're doing?
 
 [01:19:08] Evelyn Paglini:  
 Tens of thousands, maybe hundreds of thousands.

@@ -1699,13 +1699,13 @@ That's one. Yes, that's one of the reasons that they would do that. They found t
 Took the edge off.
 
 [01:20:59] Neil Slade:  
-It took The person, possibly the reason for that is, is the when you lose the ability to reason, you don't see the connection. You don't see the connection between cause and effect. You're just faced with what is happening to you from moment to moment. So, you don't get mad at so and so because he did this to you. You're not adding those kinds of things up.
+It took The person, possibly the reason for that is, is the when you lose the ability to reason, you don't see the connection. You don't see the connection between cause and effect. You're just faced with what is happening to you from moment to moment. So, you don't get mad at so and so because he did this to you. You're not adding those kinds of things up. If, for what-
 
-[01:21:26] Art Bell:  
-If were frontal lobotomies, in your opinion, ethically, morally, appropriate to do?
+[01:21:27] Art Bell:  
+Were, were fron- uh, frontal lobotomies, in your opinion, ethically, morally, abhorrent to do?
 
 [01:21:35] Neil Slade:  
-I believe so. I mean, you know, I mean, frontal lobotomies were discontinued after a short number of years, primarily because, as it turns out, they were not entirely effective in reducing violent behavior.
+I believe, I believe so. I mean, you know, I mean, frontal lobotomies were discontinued after a short number of years, primarily because, as it turns out, they were not entirely effective in reducing violent behavior.
 
 [01:21:52] Art Bell:  
 And the answer for that might be that some of the violent behavior is still generated in the primal part of the brain, that first part of the brain you talked about, right?

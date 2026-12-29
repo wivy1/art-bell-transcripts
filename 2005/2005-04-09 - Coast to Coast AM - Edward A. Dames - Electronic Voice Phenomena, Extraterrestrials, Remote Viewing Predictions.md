@@ -1114,7 +1114,13 @@ I'm not sure. Our we have an initial reading of December, but I have to do more 
 Yes, I guess so. So then, once the events begin, I your reporting would be very rapid about what to expect next and how soon and all the rest of it. The timelines would tighten up.
 
 [01:42:39] Edward A. Dames:  
-Yes, they would tighten up indeed. Yeah. We're talking about the loss of a lot of people, a lot of people on this planet, for reasons that I've outlined on your show and in the Kill Shot video, those kinds of things. By the way, speaking of videos, the Suspect Zero DVD, the movie that I was in,
+Yes, they would tighten up indeed. Yeah.
+
+[01:42:42] Art Bell:  
+Huh.
+
+[01:42:43] Edward A. Dames:  
+We're talking about the loss of a lot of people, a lot of people on this planet, for reasons that I've outlined on your show and in the Kill Shot video, those kinds of things. By the way, speaking of videos, the Suspect Zero DVD, the movie that I was in,
 
 [01:42:56] Art Bell:  
 Yes.

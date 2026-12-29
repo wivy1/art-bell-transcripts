@@ -941,7 +941,13 @@ Yes.
 And they travel erratically, and there's no way we could stop them before they got to our fleet. I just wanted to ask about that.
 
 [02:04:12] Art Bell:  
-Yeah, well, you have done so, and yes, it was referred to, John. Go ahead, John.
+All right.
+
+[02:04:12] John Hogue:  
+Yeah, well, this-
+
+[02:04:13] Art Bell:  
+You have done so, and yes, it was referred to, John. Go ahead, John.
 
 [02:04:16] John Hogue:  
 Yeah, there there are the they're called the codenamed NATO names, the Sunburn and the Mosquito, and they're about 25 feet long, large missiles like cruise missile that were Iran started buying them around 2001. They also started buying a slightly smaller but faster carrier-oriented targeting missile called the Yakhont. It's so new it doesn't even have a NATO designation yet. And you know, in the case of the Mosquito, it can travel 200 miles in less than two minutes. And it does do its terminal velocity as a countermeasure to RAM rotating missile defense systems that have been the new system, along with the Sea Sparrow, that are kind of superseding the Gatling guns called the Phalanx series. That

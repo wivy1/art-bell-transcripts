@@ -2050,7 +2050,13 @@ Actually, what I think would happen is that men would soon be second-class citiz
 Yeah.
 
 [02:26:20] Art Bell:  
-Now that I sit here and think about it. West of the Rockies, you're on the air with Rosalie Osias. Hi.
+Now that I sit here and think about it.
+
+[02:26:21] Rosalie Osias:  
+Good for them.
+
+[02:26:22] Art Bell:  
+West of the Rockies, you're on the air with Rosalie Osias. Hi.
 
 [02:26:26] Caller 15:  
 Hello.

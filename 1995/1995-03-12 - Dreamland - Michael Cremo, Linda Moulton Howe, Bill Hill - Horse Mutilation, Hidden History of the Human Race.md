@@ -580,13 +580,13 @@ So, Virginia Steen-McIntyre, she decided she was going to stick with her dates. 
 So what did she do? Change it all?
 
 [00:52:55] Michael Cremo:  
-What did she do? No, she-
+What did she do? No, she still, uh-
 
-[00:52:58] Art Bell:  
-Still
+[00:52:59] Art Bell:  
+She still maintains.
 
-[00:52:58] Michael Cremo:  
-She still maintains- still, she is still sticking by her guns, and she and I were both actually on a show called Sightings a couple of weeks.
+[00:53:00] Michael Cremo:  
+Still, she is still sticking by her guns, and she and I were both actually on a show called Sightings a couple of weeks.
 
 [00:53:07] Art Bell:  
 I know Sightings, of course.

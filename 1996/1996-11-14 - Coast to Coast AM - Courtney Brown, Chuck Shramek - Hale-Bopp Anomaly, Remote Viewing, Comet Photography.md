@@ -1667,13 +1667,13 @@ Most importantly, more than anything else, is to understand the good news that's
 No, but it seems to say very much like what you're saying without the detail.
 
 [02:40:16] Courtney Brown:  
-Well, that's the whole point. There has to be data that you have to see. We put up everything on our website. People can draw their own conclusions about all of this stuff. I admit we've got backlogs-about 6 feet tall, a stack of paper of backlogs-is trying to get up. But the point is, everything as fast as we can, we put it up, and so if other people have things that they're doing, it's best that they speak for themselves. I understand.
+Well, that's the whole point. There has to be data that you have to see. We put up everything on our website. People can draw their own conclusions about all of this stuff. I admit we've got backlogs-about 6 feet tall, a stack of paper of backlogs-is trying to get up. But the point is, everything as fast as we can, we put it up, and so if other people have things that they're doing, it's best that they speak for themselves about it.
 
-[02:40:40] Art Bell:  
-No,
+[02:40:39] Art Bell:  
+I understand. No, I understand.
 
 [02:40:40] Courtney Brown:  
-I understand. But now, Art, I want to say one thing. This is fun, isn't it, to be able see how valuable remote viewing is. You are now able before any radar stuff comes back, before any interplanetary probes can go out there and see what's going on.
+But now, Art, I want to say one thing. This is fun, isn't it, to be able see how valuable remote viewing is. You are now able before any radar stuff comes back, before any interplanetary probes can go out there and see what's going on.
 
 [02:40:53] Art Bell:  
 Yes.

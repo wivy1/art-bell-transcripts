@@ -884,7 +884,7 @@ In terms of their criterion for deciding when to initiate contact.
 I don't know. You know, one could argue that that would be one part. That would certainly could certainly be a possibility. And I've heard it suggested, for instance, that our ability to contain nuclear arms, you know, is might be something that would be a definite sign of maturity in the eyes of another civilization.
 
 [01:29:08] Art Bell:  
-I interview a fascinating man, a professor at New York State, New York City University, Michio Kaku. Are you? Do you know of him?
+Mm-hmm. I interview a fascinating man, a professor at New York State, New York City University, Michio Kaku. Are you? Do you know of him?
 
 [01:29:21] Albert A. Harrison:  
 I know of him, sure.

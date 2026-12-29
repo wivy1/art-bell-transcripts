@@ -887,7 +887,13 @@ Wouldn't that be a good answer? In other words, the implant had come and was now
 Well, agreed. In other words, if you created the problem and now you're eliminating it, in the eyes of the abductee, you're his savior.
 
 [01:03:09] Art Bell:  
-Or did the anger begin with the implant? Thank you. I just want to be clear here.
+Or did the anger begin with the implant?
+
+[01:03:12] Derrel Sims:  
+Thank you.
+
+[01:03:12] Art Bell:  
+I just want to be clear here.
 
 [01:03:14] Derrel Sims:  
 Anger, in my opinion, would start before it did with me, and it has with many other abductees. As sometimes the abductees will focus their anger specifically on a parent, and the reason is simply because when you pin them down to this, when you finally isolate everything, in especially in a therapeutic setting, you'll find in many cases that the anger focused on the parent through the by the abductee boils down to one particular issue: you didn't protect me.

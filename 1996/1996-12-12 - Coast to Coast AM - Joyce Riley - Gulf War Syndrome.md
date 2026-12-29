@@ -1449,15 +1449,15 @@ What the hell are they doing? Going to war with us?
 Well, it's a different kind of war.
 
 [02:20:33] Art Bell:  
-You can't just shrug this off. What do you mean? Well, they're going to spray the American people with
+You can't just shrug this off. What do you mean, "well"? They're going to spray the American people with biological and chemical weapons?
 
-[02:20:38] Caller 20:  
-Bombs and weapons.
+[02:20:39] Caller 20:  
+No, I'm not shrugging it off.
 
-[02:20:39] Art Bell:  
-No, I'm not sure.
+[02:20:40] Art Bell:  
+They're out of their damn minds!
 
-[02:20:40] Caller 20:  
+[02:20:41] Caller 20:  
 I'm not shrugging it off at all. I'm horrified at this. But I'm saying, if somebody wanted to come in and take over the country, what better way of doing it? You get rid of the military, and then you get rid of half the populace.
 
 [02:20:52] Art Bell:  

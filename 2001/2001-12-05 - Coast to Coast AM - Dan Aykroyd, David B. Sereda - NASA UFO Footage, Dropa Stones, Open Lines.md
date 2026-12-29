@@ -1558,7 +1558,19 @@ That's exactly what I'm looking for. You're looking for a high-energy signal of 
 Well, I don't think there's a big argument. I think-
 
 [02:16:33] David B. Sereda:  
-Those- those were two to three hundred mile wide circles, and they were moving, and they showed up on radar, but we couldn't see them. That is exactly what we should be looking for in regards to considering Einstein's law that a solid craft can't do the speed of light, but if you turn into pure energy, you can. That's what we should be looking for.
+Those- those were two to three hundred mile wide circles, and they were-
+
+[02:16:37] Art Bell:  
+Yeah.
+
+[02:16:37] David B. Sereda:  
+Moving, and they showed up on radar-
+
+[02:16:39] Art Bell:  
+I know.
+
+[02:16:39] David B. Sereda:  
+But we couldn't see them. That is exactly what we should be looking for in regards to considering Einstein's law that a solid craft can't do the speed of light, but if you turn into pure energy, you can. That's what we should be looking for.
 
 [02:16:52] Dan Aykroyd:  
 How does that happen? How do we take mass and turn it into light? And how is it possible that from eight and a half light years away, these craft are able to make this journey in much less time than that?
@@ -1744,10 +1756,10 @@ That was a fantastic show because you had and you went with it because you playe
 Yes.
 
 [02:37:34] Dan Aykroyd:  
-Culminating with the guy climbing up in the water tower and seeing four of them go over his head. Incredible!
+Culminating with the guy climbing up in the water tower and seeing four of them go over his head. Incredible! Incredible!
 
 [02:37:39] Art Bell:  
-Incredible. Yeah, didn't need comment. We just laid it out on the air. You could hear it for yourself.
+It didn't need- yeah, didn't need comment. We just laid it out on the air. You could hear it for yourself.
 
 [02:37:44] Dan Aykroyd:  
 It was beautiful. It was just vivid and wonderful. And you know, it's that type. And as just a blanket sort of anybody who comes up to me and says, "Well, how can you believe in ghosts, in the supernatural, in the paranormal? What proof is there?" I say, "Well, go to Marfa, Texas."

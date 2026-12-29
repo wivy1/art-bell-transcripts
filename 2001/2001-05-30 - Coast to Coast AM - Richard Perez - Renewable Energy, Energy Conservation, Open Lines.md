@@ -2444,7 +2444,7 @@ All right, listen, I've got to run. Okay, I'll check into it. Thank you very muc
 I interviewed this man, Gordon Lightfoot, and he's really something. There's so much of his music that is so deep when you listen to the words, and I just had to interview him. And when I did, I found out that it was that almost everything he wrote about related to his personal life. Some of it's some pretty rough stuff, but then again, that's what seems to inspire artists, isn't it? Rough stuff. Some of them, many of them, at their best when their personal lives are at their worst. Something to ponder. Why do you suppose that is? Why are the creative juices the greatest at the moments of greatest crisis?
 
 [02:36:16] Art Bell:  
-Ha ha! I don't know who did this, but pretty cute. One of the scariest ghost photos I ever saw because I came upon it all at once, spontaneously on the air. I was going through ghost photos. We were doing a ghost show one night, and I was going through the recently submitted ghost photos, and I suddenly came upon this television set with a hand coming out of it. Oh my God! Look at that. Well, somebody has taken that photo and made a front page photo out of it. Now every time you go to my website, you're going to get a different front page photo. So you don't go rushing up there right now because you probably won't see it. They're in rotation. But this one took that ghost photo and then wrote on the television Coast to Coast AM with Art Bell, and a little caption coming out of the TV, along with a hand. It says, "Want to take a ride?" It's some of the really good art that has been provided to the website, and all the art you see up there, all those front page photos, are submitted by all of you. None of them are done by professional artists, unless it's for the love of doing it, because they send them to us in email. Feel free to, if you want to submit one, but all of those are done by all of you. Really good stuff. West of the Rockies, you're on the air. Hi.
+Ha ha! I don't know who did this, but pretty cute. One of the scariest ghost photos I ever saw because I came upon it all at once, spontaneously on the air. I was going through ghost photos. We were doing a ghost show one night, and I was going through the recently submitted ghost photos, and I suddenly came upon this television set with a hand coming out of it. I went, "Oh my God! Look at that." Well, somebody has taken that photo and made a front page photo out of it. Now every time you go to my website, you're going to get a different front page photo. So you don't go rushing up there right now because you probably won't see it. They're in rotation. But this one took that ghost photo and then wrote on the television Coast to Coast AM with Art Bell, and a little caption coming out of the TV, along with a hand. It says, "Want to take a ride?" It's some of the really good art that has been provided to the website, and all the art you see up there, all those front page photos, are submitted by all of you. None of them are done by professional artists, unless it's for the love of doing it, because they send them to us in email. Feel free to, if you want to submit one, but all of those are done by all of you. Really good stuff. West of the Rockies, you're on the air. Hi.
 
 [02:37:38] Caller 17 (Don):  
 Yes, Art. This is Don in Hillsboro, Oregon.
@@ -3293,13 +3293,19 @@ Well, you're a dreamer, sir. You're a good guy,
 which is my downfall.
 
 [03:13:22] Art Bell:  
-And you'll probably disappear in some sort of time mistake. Yeah. But you are a good guy. You're also on a cell phone, aren't you?
+And you'll probably disappear in some sort of time mistake. But-
+
+[03:13:26] Caller 33 (Mike):  
+Yeah.
+
+[03:13:27] Art Bell:  
+But you are a good guy. You're also on a cell phone, aren't you?
 
 [03:13:29] Caller 33 (Mike):  
-Afraid so.
+Afraid so. Afraid so.
 
 [03:13:30] Art Bell:  
-Appreciate the call, thank you. He's one of the world's good guys, but he's also the kind that will wisp right out when somebody screws up in time. Victim written right across his forehead. There, first-time caller line. You're on the air. Hello.
+Uh-huh. Appreciate the call, thank you. He's one of the world's good guys, but he's also the kind that will wisp right out when somebody screws up in time. Victim written right across his forehead. There, first-time caller line. You're on the air. Hello.
 
 [03:13:47] Caller 34 (Joe):  
 Hi, Mister Bell. Hi. This is Joe in Sacramento.

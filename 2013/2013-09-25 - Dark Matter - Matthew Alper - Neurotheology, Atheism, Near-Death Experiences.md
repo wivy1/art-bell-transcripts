@@ -62,7 +62,13 @@ I expected more Southern Baptist. Right?
 No, huh? Well, I've been doing a lot of speaking in tongues, so.
 
 [00:19:26] Art Bell:  
-Actually, Matthew is an atheist. Am I right?
+Actually, Matthew is an atheist.
+
+[00:19:32] Matthew Alper:  
+This is-
+
+[00:19:32] Art Bell:  
+Am I, am I right?
 
 [00:19:33] Matthew Alper:  
 This is correct.

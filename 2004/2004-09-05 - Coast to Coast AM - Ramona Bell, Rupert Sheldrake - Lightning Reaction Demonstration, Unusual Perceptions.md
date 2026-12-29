@@ -1594,7 +1594,19 @@ And we've had many, many situations like that. So this is fascinating tonight to
 All right, I very much appreciate the call, and Professor, yes, animals. I too believe have psychic ability, perhaps beyond that of human beings. And she was reporting animals that were in mourning for their owners in mourning. I mean, that seems such a human emotion to be in mourning, but it's not just human, is it?
 
 [02:48:02] Rupert Sheldrake:  
-Oh no, not at all. No, I mean, there's hundreds of stories of dogs that pine away after their owners have died and so on, even commit suicide. But the point I think she was making is one that sometimes animals know when their owner has had an accident or has died. And I have a huge database of cases of unexplained abilities of animals, and one of the categories we have is of animals that know when the owners had an accident or died at a distance. We have several hundred cases of this kind, well documented cases. A typical example would be here in England. There was a woman who went on holiday with her husband. They left their dog with a neighbour, and in the middle of the night one day, when they were away, the dog started howling, and they couldn't find any reason why the dog was howling. There was nothing wrong with it; they couldn't stop it. And the next morning, there was a call came from the woman saying that her husband had had a heart attack and died the night before in Ireland. And the dog started howling at the time he died, and of course, the person looking after the dog couldn't possibly have known that.
+Oh no, not at all. No, I mean, there's hundreds of stories of dogs that pine away after their owners have died
+
+[02:48:08] Art Bell:  
+Yes. Yes.
+
+[02:48:08] Rupert Sheldrake:  
+and so on, even commit suicide.
+
+[02:48:10] Art Bell:  
+Yes.
+
+[02:48:10] Rupert Sheldrake:  
+But the point I think she was making is one that sometimes animals know when their owner has had an accident or has died. And I have a huge database of cases of unexplained abilities of animals, and one of the categories we have is of animals that know when the owners had an accident or died at a distance. We have several hundred cases of this kind, well documented cases. A typical example would be here in England. There was a woman who went on holiday with her husband. They left their dog with a neighbour, and in the middle of the night one day, when they were away, the dog started howling, and they couldn't find any reason why the dog was howling. There was nothing wrong with it; they couldn't stop it. And the next morning, there was a call came from the woman saying that her husband had had a heart attack and died the night before in Ireland. And the dog started howling at the time he died, and of course, the person looking after the dog couldn't possibly have known that.
 
 [02:49:12] Art Bell:  
 No, of course not.

@@ -324,7 +324,13 @@ So when he hit up into the Bimini Island region, there were the clouds, the thun
 Right.
 
 [00:31:53] David Pares:  
-And as he went through this tunnel, which would have taken him literally minutes to go through, he said within like about a 20-second interval from entering to when he exited, the aircraft just went sped down this tunnel, and the clouds began to rotate within the tunnel and then start to touch the wingtips of the aircraft, which is about a 30-foot diameter, from tip to tip, and as he came out of it, everything kind of went like a grayish color, gray-white color, where ionization from the cloud adhered to the aircraft because it looks just like an antenna. It looks like an omnidirectional antenna, and this what he calls it electronic fog, but in reality this is just ionization from the intense electrical fields within the thunderstorm, and these things can reach out close to 25 to 30 miles away from clouds, ionization of the air, and so it adhered to his aircraft. He can't really see anything. His instruments have gone haywire.
+And as he went through this tunnel, which would have taken him literally minutes to go through, he said within like about a 20-second interval from entering to when he exited, the aircraft just went sped down this tunnel, and the clouds began to rotate within the tunnel and then start to touch the wingtips of the aircraft, which is about a 30-foot diameter,
+
+[00:32:17] Art Bell:  
+Wow.
+
+[00:32:18] David Pares:  
+from tip to tip, and as he came out of it, everything kind of went like a grayish color, gray-white color, where ionization from the cloud adhered to the aircraft because it looks just like an antenna. It looks like an omnidirectional antenna, and this what he calls it electronic fog, but in reality this is just ionization from the intense electrical fields within the thunderstorm, and these things can reach out close to 25 to 30 miles away from clouds, ionization of the air, and so it adhered to his aircraft. He can't really see anything. His instruments have gone haywire.
 
 [00:33:02] Art Bell:  
 That's what I was going to ask about the instruments.
@@ -567,7 +573,13 @@ It forms like a circle, and there's like kind of wave patterns into the light th
 Got it.
 
 [00:55:18] David Pares:  
-And there's actually you can see differences when the system is on, and when the system is off, and that's what we did. We took lots of measurements like that, and the result was we detected the fact that when the system was on, it compressed the laser beam into the screen. And when the system was off, you know, the laser was then unaffected. And then we also did another experiment where we just were outside our Faraday cage. We ran the laser through there, through the motor, right through the midpoint of the focus of the motor, and we got the same results. So we did a number of different experiments because we're probably the more the bigger skeptics than anybody else in the world.
+And there's actually you can see differences when the system is on, and when the system is off, and that's what we did. We took lots of measurements like that, and the result was we detected the fact that when the system was on, it compressed the laser beam into the screen. And when the system was off, you know, the laser was then unaffected. And then we also did another experiment where we just were outside our Faraday cage. We ran the laser through there, through the motor, right through the midpoint of the focus of the motor,
+
+[00:55:57] Art Bell:  
+Right.
+
+[00:55:58] David Pares:  
+and we got the same results. So we did a number of different experiments because we're probably the more the bigger skeptics than anybody else in the world.
 
 [00:56:05] Art Bell:  
 So you were bending light.

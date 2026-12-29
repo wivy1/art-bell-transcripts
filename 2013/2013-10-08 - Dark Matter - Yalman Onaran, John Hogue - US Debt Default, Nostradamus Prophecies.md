@@ -1554,7 +1554,13 @@ Yeah.
 Well, the Ring of Fire almost did it. Thank goodness it didn't. We're going to see a lot more mega fires. That's unfortunately that's also in the prophecies about great uncontrolled fires as well as floods, and that also seems to follow scientific climate theory that as the edges of the Earth's continents get more flooded, the interiors, as things get hotter, dry out. So that's one thing. So what was your other question?
 
 [02:53:42] Art Bell:  
-She's gone, and I don't recall either. So the central question was about Yellowstone, right?
+She's gone, and I don't recall either. So -
+
+[02:53:46] John Hogue:  
+Yeah.
+
+[02:53:46] Art Bell:  
+the central question was about Yellowstone, right?
 
 [02:53:51] John Hogue:  
 Yeah, Yosemite.

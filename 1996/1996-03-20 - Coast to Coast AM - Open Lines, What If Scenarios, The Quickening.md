@@ -2185,7 +2185,25 @@ All right, I'm, I'm going to read this to you.
 Okay.
 
 [02:28:36] Art Bell:  
-Art, I finally found the comet. Here is my explanation. In nearly a straight line with the two bottom stars of the Big Dipper's Dipper, about one quarter of the sky toward the horizon to the east is a very bright star. Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet. Okay, so the two bottom stars. Yep. And then one quarter of the sky toward the horizon to the east is a very bright star. Okay. Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet.
+Art, I finally found the comet. Here is my explanation. In nearly a straight line with the two bottom stars of the Big Dipper's Dipper, about one quarter of the sky toward the horizon to the east is a very bright star. Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet.
+
+[02:28:58] Caller 32 (Keith):  
+Okay, so the two bottom stars.
+
+[02:29:00] Art Bell:  
+Yep.
+
+[02:29:01] Caller 32 (Keith):  
+And then one quarter
+
+[02:29:03] Art Bell:  
+of the sky toward the horizon to the east is a very bright star.
+
+[02:29:08] Caller 32 (Keith):  
+Okay.
+
+[02:29:08] Art Bell:  
+Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet.
 
 [02:29:14] Caller 32 (Keith):  
 Okay.
@@ -2671,10 +2689,16 @@ Yes.
 Appears in the lower, right-hand corner.
 
 [02:46:10] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:46:10] Caller 38:  
-That's what I do. Oh. I put that amount there. Well, Lately, we have got tons of government savings bonds in.
+That's what I do.
+
+[02:46:12] Art Bell:  
+Huh.
+
+[02:46:12] Caller 38:  
+I put that amount there. Well, lately, we have got tons of government savings bonds in.
 
 [02:46:24] Art Bell:  
 Really.

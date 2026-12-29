@@ -71,7 +71,13 @@ Yeah. By the way, this black gook that I've been talking about also has required
 Yeah.
 
 [00:28:47] Art Bell:  
-You know, there's so much like this going on right now that I don't know if everybody sees it because they may not deal with information like I do. Yeah. But anybody who listens to this program on a regular basis and doesn't see the canary falling over on his little wing,
+You know, there's so much like this going on right now that I don't know if everybody sees it because they may not deal with information like I do.
+
+[00:28:56] Caller 1 (Wade):  
+Yeah.
+
+[00:28:56] Art Bell:  
+But anybody who listens to this program on a regular basis and doesn't see the canary falling over on his little wing,
 
 [00:29:03] Caller 1 (Wade):  
 Yeah,
@@ -620,10 +626,52 @@ Yeah. What I'm suggesting is it doesn't have to be now. Now in the book, the cha
 I'm curious about something maybe you can help me out here I did not hear the show you did with Ian because I was shivering, you know, in a rolled-up ball, so I didn't hear that. But I have heard Ian speak very carefully about extraterrestrials in the past, and when people ask him about it, he's very tolerant of the discussion. Engages the discussion full on. However, you can sort of tell that at the end of the day, he probably thinks that they are not extraterrestrials at all, but rather some sort of lower entity of the types that you were talking about a moment ago. That wouldn't be from another place at all. But well,
 
 [00:59:10] Michael Heiser:  
-That's where I'm at. I think they're interdimensional or extra-dimensional, whichever term is best, beings that can come, you know, in our presence, interact with us, and they and when they do that,
+That's where I'm at. I think they're interdimensional or extra-dimensional, whichever term is best, beings that can come, you know, in our presence, interact
+
+[00:59:22] Art Bell:  
+Yes.
+
+[00:59:22] Michael Heiser:  
+with us, and they, and they,
+
+[00:59:23] Art Bell:  
+Yes.
+
+[00:59:23] Michael Heiser:  
+and when they do that,
 
 [00:59:24] Art Bell:  
-But why? Why exclude? Sure, but why exclude the possibility of real extraterrestrials? I mean, if you just simply go out and gaze at the night sky, those are all suns you see, those little dots, more than you could possibly count. With we now know the likelihood of planets revolving around them, so the probability of life is rather high mathematically. That that is that it's out there somewhere. Yeah. Do you disagree with that?
+But why? Why exclude?
+
+[00:59:25] Michael Heiser:  
+They are very physical.
+
+[00:59:26] Art Bell:  
+Sure, but why exclude the possibility of real extraterrestrials? I mean, if you
+
+[00:59:32] Michael Heiser:  
+Right.
+
+[00:59:32] Art Bell:  
+just simply go out and gaze at the night sky, those are all suns you see, those little dots,
+
+[00:59:37] Michael Heiser:  
+Mm-hmm.
+
+[00:59:38] Art Bell:  
+more than you could possibly count. With we now know the likelihood of planets revolving around them,
+
+[00:59:45] Michael Heiser:  
+Mm-hmm.
+
+[00:59:45] Art Bell:  
+so the probability of life is rather high mathematically. That, that is, that it's out there somewhere.
+
+[00:59:53] Michael Heiser:  
+Mm-hmm. Yeah, I -
+
+[00:59:55] Art Bell:  
+Do you, do you disagree with that?
 
 [00:59:56] Michael Heiser:  
 No, no. I mean, I again, I think it would be the neatest thing if you know one of them landed on the White House lawn, and here we go. Or you know, we would have had a conference like Dr. Greer had yesterday, and something really stupendous, you know, would have come out of that. If again, here's my caveat, and the two of these can coexist. I think you're on the right track. We could have these bad guys, and we can actually have the good guys out there somewhere too. So I don't exclude that. I don't think it's a theological problem, but I can tell you from personal experience that there are many people of faith who just because of bad theology, just you know, really have a difficult time with this. And that was part of my motivation with The Facade to try to put this out here and try to reduce scholarship to very readable, just a great story. But get it into their heads that hey, you know, take a look at this. This is not something that should just make you go nuts.

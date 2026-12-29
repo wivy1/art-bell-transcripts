@@ -1094,7 +1094,19 @@ Actually, well, that's no. Well, after being in crop circle for 13 years, there 
 Yeah, these are the technicians.
 
 [01:59:59] Eltjo Haselhoff:  
-Well, if they don't talk to their bosses, they probably don't talk to me as well. So I, the only thing that I have encountered several times is that they saw strange things inside the inside human bodies, like a little perfectly cubic thing which is pitch black, which is definitely there, which is a few millimeters and it's right in the middle of his head.
+Well, if they don't talk to their bosses, they probably don't talk to me as well. So I, the only thing that I have encountered several times is that they saw strange things inside the inside human bodies, like a little perfectly cubic thing which is pitch black,
+
+[02:00:20] Art Bell:  
+That's right.
+
+[02:00:20] Eltjo Haselhoff:  
+which is definitely there, which is a few millimeters and it's
+
+[02:00:23] Art Bell:  
+Right.
+
+[02:00:23] Eltjo Haselhoff:  
+right in the middle of his head.
 
 [02:00:24] Art Bell:  
 That's right.

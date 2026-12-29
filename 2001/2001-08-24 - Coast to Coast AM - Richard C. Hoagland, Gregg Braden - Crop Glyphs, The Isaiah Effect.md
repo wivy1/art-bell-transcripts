@@ -38,7 +38,13 @@ All right, but yeah, let us back up. And I know a lot of people since it's the w
 All right, what they need to do is to go to the web and look under tonight's guest, which is moi. And Keith has done a thing up there where we have. Let me see how's he listed it. He's listed it as second evening, I believe, or second set of images.
 
 [00:04:42] Art Bell:  
-Well, under your name it says more crop glyphs images, and also yesterday's crop glyphs images. So I guess we ought to begin with yesterday's.
+Well, under your name it says more crop glyphs images,
+
+[00:04:45] Richard C. Hoagland:  
+That's it. That's it. Okay.
+
+[00:04:46] Art Bell:  
+and also yesterday's crop glyphs images. So I guess we ought to begin with yesterday's.
 
 [00:04:50] Richard C. Hoagland:  
 Well, I actually did a repeat a reprise on the number two, so they can go right to number two.
@@ -1061,7 +1067,13 @@ We put some images up there earlier today that I'll reference.
 I know, but please don't reference them yet.
 
 [00:52:34] Gregg Braden:  
-Well, I couldn't see them. So so what I'd like to say about the crop circles, I've been deeply involved with many researchers from many walks of life. Crop circles, the Shroud of Turin, researchers, Dead Sea Scrolls, Egyptology, Genesis, and we're going to bring all that to bear on the mystery of tonight. Many people have asked me whether or not I believe this crop circle phenomenon is authentic or if it... if it's a hoax. And what I can say is I was in the fields in 1993 and '94 studying the crop circles.
+Well, I couldn't see them.
+
+[00:52:36] Art Bell:  
+Yeah, that's right.
+
+[00:52:37] Gregg Braden:  
+So, so what I'd like to say about the crop circles, I've been deeply involved with many researchers from many walks of life. Crop circles, the Shroud of Turin, researchers, Dead Sea Scrolls, Egyptology, Genesis, and we're going to bring all that to bear on the mystery of tonight. Many people have asked me whether or not I believe this crop circle phenomenon is authentic or if it... if it's a hoax. And what I can say is I was in the fields in 1993 and '94 studying the crop circles.
 
 [00:53:08] Art Bell:  
 Yes,

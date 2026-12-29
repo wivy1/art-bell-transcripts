@@ -209,10 +209,16 @@ But the nature, then, the nature of the treatment is of a spiritual understandin
 That's right, it's a spiritual understanding, but it's also this, that there is no doubt in my mind at all as a priest. Now I've been priest since 1954, steadily. Before that, I was in training. There is no doubt about it. There is aid, help. There is aid, succor, in the shape of what is called in Christian theology the grace of God, the special supernatural help which does repair any damage that our faculties has suffered through living, and our faculties do suffer, unfortunately. The way we live and what is done to us, you know. If I'm weirded by, I say, a father who is a drug addict and a mother who's a lush, I'm going to be damaged.
 
 [00:20:27] Art Bell:  
-That's correct. Yes. So
+That's correct. Yes.
 
 [00:20:28] Malachi Martin:  
-I mean, anything like that can be repaired. But the chief factor doing that is a special help from God called grace. It's supernatural. It's not a dimension. It's not something you put in your pocket. It's not something you measure. But boy, is it powerful.
+So-
+
+[00:20:28] Art Bell:  
+I mean-
+
+[00:20:29] Malachi Martin:  
+Anything like that can be repaired. But the chief factor doing that is a special help from God called grace. It's supernatural. It's not a dimension. It's not something you put in your pocket. It's not something you measure. But boy, is it powerful.
 
 [00:20:45] Art Bell:  
 Of course. On to another question. On the last program, you said during the next three, three and a half years or so, keep your eye, your eyes to the sky.
@@ -1071,19 +1077,22 @@ That's lovely.
 All right, good. We will be back and we will do exactly that next. I'm Art Bell. Well, all right, back now to Dr. Malachi Martin and Major Ed Dames and Dr. Martin. Is remote viewing something that you would not participate in or as described? Is it something that you feel would have value and something you might even try yourself?
 
 [01:15:38] Malachi Martin:  
-Whatever about trying myself because I'm not a technician or haven't been trained in this, I don't regard it as essentially dangerous, and in fact, I think at this stage what we should do is sketch out where the discussion has arrived. Major Dames has outlined a very careful and tried and tested. I'm. I was going to use the word technique, but he will forgive me if it's not exactly that. And of course, that is not the exact word, but it's a method of exploring and remote viewing, especially with view to intelligence, military, and I suppose civilian, and also as regards human behaviour. Now, and he does. He has pointed out that they have learnt by bitter lessons that certain types of people, certain characters, are simply not fitted to be brought along this way because of the dire results that take place. And he didn't expand on that, and there's no need to. We can imagine what he means by it. The position of the exorcist, where we come in, is somebody who has gone off the rails, as it were, somebody who has not merely become frenetic, but does seem to be possessed, as the classical term has it. And in his terms, it is that the shadow has become completely all-powerful over a particular individual, and the simple technique we use is a technique of confrontation between the exorcist and the exorcise, the possessed person, the presumably possessed person, and that's the initial problem to find out is the person really possessed or is it something else? And the confrontation between the exorcist and the exorcise, and the exercise of authority over the shadow, and forcing the shadow by the authority of God of Christ to depart. That's roughly the area we have covered. And by the way, I must ask a simple, true question of spelling. I don't know how to spell PSI TECH. Is it C I T E X? Yes.
+Whatever about trying myself because I'm not a technician or haven't been trained in this, I don't regard it as essentially dangerous, and in fact, I think at this stage what we should do is sketch out where the discussion has arrived. Major Dames has outlined a very careful and tried and tested. I'm. I was going to use the word technique, but he will forgive me if it's not exactly that. And of course, that is not the exact word, but it's a method of exploring and remote viewing, especially with view to intelligence, military, and I suppose civilian, and also as regards human behaviour. Now, and he does. He has pointed out that they have learnt by bitter lessons that certain types of people, certain characters, are simply not fitted to be brought along this way because of the dire results that take place. And he didn't expand on that, and there's no need to. We can imagine what he means by it. The position of the exorcist, where we come in, is somebody who has gone off the rails, as it were, somebody who has not merely become frenetic, but does seem to be possessed, as the classical term has it. And in his terms, it is that the shadow has become completely all-powerful over a particular individual, and the simple technique we use is a technique of confrontation between the exorcist and the exorcise, the possessed person, the presumably possessed person, and that's the initial problem to find out is the person really possessed or is it something else? And the confrontation between the exorcist and the exorcise, and the exercise of authority over the shadow, and forcing the shadow by the authority of God of Christ to depart. That's roughly the area we have covered. And by the way, I must ask a simple, true question of spelling. I don't know how to spell PSI TECH. Is it C I T E X?
+
+[01:18:07] Art Bell:  
+Ed?
 
 [01:18:07] Edward A. Dames:  
-Father Martin, it's a transliteration of the Greek letter C P S I. Psi.
+Father Martin, it's a transliteration of the Greek letter psi, P S I. Psi.
 
 [01:18:15] Malachi Martin:  
 Oh, PSI TECH. And T E X is it?
 
 [01:18:19] Edward A. Dames:  
-T
+T I- T E C H.
 
-[01:18:20] Malachi Martin:  
-I T E C H. T C H. All right. And Ed, is is it D A M E S? Is the way you spell your name?
+[01:18:21] Malachi Martin:  
+T C H. All right. And Ed, is is it D A M E S? Is the way you spell your name?
 
 [01:18:26] Edward A. Dames:  
 That's correct.
@@ -2404,10 +2413,10 @@ Yeah.
 But there is no religious revival in Russia.
 
 [02:25:47] Art Bell:  
-Oh, you're so correct, caller. Thank you. Absolutely
+Oh, you're so correct, caller. Thank you. Ab-
 
-[02:25:50] Malachi Martin:  
-No religious revival.
+[02:25:49] Malachi Martin:  
+Absolutely no religious revival.
 
 [02:25:51] Art Bell:  
 Caller, I think you would be very surprised. I was in Russia last year.
@@ -2889,11 +2898,20 @@ Well, I presume so because he's got a lot of money, he's taken a lot of trips, a
 [02:39:06] Malachi Martin:  
 Well, I wouldn't check that, but I think Father Fitz will give you very good direction in the matter. He's a very good, just, holy priest. He really is.
 
-[02:39:13] Caller 10:  
-All right. Okay. And the name again is what?
+[02:39:13] Art Bell:  
+All right.
+
+[02:39:14] Caller 10:  
+Okay. And the name again is what?
 
 [02:39:16] Malachi Martin:  
-John Fitzgerald, a priest of Heaven Church. Yes.
+John Fitzgerald.
+
+[02:39:18] Caller 10:  
+John Fitzgerald.
+
+[02:39:18] Malachi Martin:  
+At the Queen of Heaven Church. Yes.
 
 [02:39:20] Art Bell:  
 All right. So there you go.

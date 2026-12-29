@@ -1523,7 +1523,7 @@ For instance, you take the footprints on the moon. We've all seen the pictures w
 Yes
 
 [01:32:02] Wayne Green:  
-Of the little buggy and so forth.
+Of the little buggy and so forth, right?
 
 [01:32:04] Art Bell:  
 The lunar lunar lander, yes.
@@ -1808,10 +1808,10 @@ And they said the power source was completely self contained in there, and and I
 Well, I don't know what that is, but I have heard about it from my good friend John Campbell. I don't know if you've ever, if you remember him in Analog magazine.
 
 [01:38:55] Caller 1:  
-Oh no, sir, have
+Oh no, sir, have no-
 
 [01:38:55] Wayne Green:  
-No. Well, he was the editor of Analog Science Fact and Fiction magazine for many, many years, and he would tell me about these amazing things that had been tested and proven, but which had not appeared on the market.
+Well, he was the editor of Analog Science Fact and Fiction magazine for many, many years, and he would tell me about these amazing things that had been tested and proven, but which had not appeared on the market.
 
 [01:39:14] Caller 1:  
 Absolutely, and if it was it was at a defense research facility, so that would probably explain keeping that idea under wraps.
@@ -2129,10 +2129,10 @@ Come on, Wayne.
 B-O-R-O.
 
 [01:49:34] Art Bell:  
-Well, I know, but how how are you supposed to spell it? Oh,
+Well, I know, but how how are you supposed to spell it?
 
 [01:49:37] Wayne Green:  
-Peter, like in Peter Rabbit.
+Oh, Peter, like in Peter Rabbit.
 
 [01:49:39] Art Bell:  
 Right.
@@ -3412,10 +3412,16 @@ One down here in Winchester, New Hamp. Pardon me, Massachusetts.
 Uh huh. Well, I'll tell you a little secret. I've already played with something that's far, far more overwhelming than cold fusion.
 
 [02:24:39] Art Bell:  
+What is it? What is that?
+
+[02:24:40] Caller 15:  
+Well, a friend of mine, an old timer, has already perfected it, and we're sitting on it.
+
+[02:24:45] Art Bell:  
 What is it?
 
-[02:24:39] Caller 15:  
-What is that? Well, a friend of mine, an old timer, has already perfected it, and we're sitting on it. What is it? Well, what it is, it's superconductivity at room temperature.
+[02:24:46] Caller 15:  
+Well, what it is, it's superconductivity at room temperature.
 
 [02:24:50] Art Bell:  
 Well, I think I've read that that has been achieved. What do you know about that, Wayne? Superconductivity. What is the state of the art?

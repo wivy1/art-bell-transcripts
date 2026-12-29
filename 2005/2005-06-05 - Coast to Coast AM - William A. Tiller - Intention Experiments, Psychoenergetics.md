@@ -2407,7 +2407,7 @@ Significance to the even numbers?
 There were really only- That was just happenstance.
 
 [02:23:52] Art Bell:  
-It was all couples and -
+It was all couples involved.
 
 [02:23:53] William A. Tiller:  
 There were two when the four initial ones which we published all that data in Conscious Acts of Creation, they - there were two couples, and then when we came here to Arizona and needed to imprint the lab, the other two people weren't available, so my wife and I did it alone, and it worked very well.

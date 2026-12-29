@@ -1624,7 +1624,13 @@ Okay. So I have a question for Grant, and I also have something that might be of
 Yes.
 
 [02:20:50] Caller 12 (Christoph):  
-Back in the '90s, I was camping at the Sandia Peak in New Mexico, and I experienced an abduction over there. So we used to lock our tent before going to sleep, the mountain lions that night were going crazy. And the day after, when we woke up, the locks were open and laying inside the tent next to the net. So we were. I was talking to my ex-girlfriend then, and I was asking her, like, "Hey, did you go to the bathroom or what happened?" She says, "No, I just stayed in." So it was a bit of a mystery. And when we walked outside, I was going to make some pancakes in the morning. She says, "What's this on your shoulder over there?" And it was like the red dots in the shape of a pyramid. So they were perfectly mathematically aligned. They stayed for about four days. And when you had your other caller on here about Buddhism in Thailand, it just struck me that whenever we go into a cab over here, the cab becomes blessed. So they have this these dots painted in the shape of a pyramid on the ceiling on the roof of the cab just for good luck. So first of all, I wanted to ask Grant over here: Have you ever heard this kind of story before that somebody has left these marks on their shoulder? And what do you think about that connection?
+Back in the '90s, I was camping at the Sandia Peak in New Mexico, and I experienced an abduction over there. So we used to lock our tent before going to sleep, the mountain lions that night were going crazy.
+
+[02:21:02] Art Bell:  
+Wow.
+
+[02:21:03] Caller 12 (Christoph):  
+And the day after, when we woke up, the locks were open and laying inside the tent next to the net. So we were. I was talking to my ex-girlfriend then, and I was asking her, like, "Hey, did you go to the bathroom or what happened?" She says, "No, I just stayed in." So it was a bit of a mystery. And when we walked outside, I was going to make some pancakes in the morning. She says, "What's this on your shoulder over there?" And it was like the red dots in the shape of a pyramid. So they were perfectly mathematically aligned. They stayed for about four days. And when you had your other caller on here about Buddhism in Thailand, it just struck me that whenever we go into a cab over here, the cab becomes blessed. So they have this these dots painted in the shape of a pyramid on the ceiling on the roof of the cab just for good luck. So first of all, I wanted to ask Grant over here: Have you ever heard this kind of story before that somebody has left these marks on their shoulder? And what do you think about that connection?
 
 [02:22:03] Grant Cameron:  
 It's absolutely very common. It's probably the most common mark that's left is this triangle mark, either sort of a triangle filled in or like the three dots that form the triangle. It's very, very common.
@@ -1832,6 +1838,9 @@ Again, it's all connected. You're interacting with this world that the experienc
 
 [02:31:50] Caller 17 (Jim):  
 Excellent. And one other quick point, if I might, and that is, isn't it probable, possible, if not probable, that many of the alien encounters that people experience are not with organic beings, but that if the aliens are so evolved that they can create what would be, you know, the ultimate robot that could withstand the physical rigors of space travel?
+
+[02:32:09] Art Bell:  
+Mm-hmm.
 
 [02:32:10] Grant Cameron:  
 I would say, if I were to guess, I would say that the majority, you even had our first guest when he was talking about the school kids, where people come in balls of light. I believe that I would not be surprised if all of this stuff is almost like spiritual type beings. That there really not going to really be any aliens.

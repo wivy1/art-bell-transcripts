@@ -176,7 +176,13 @@ Minutes.
 Minutes.
 
 [00:14:18] Art Bell:  
-Whitley, is there any? People should understand the basis of ice core science. And ice cores, I guess, kind of like a tree trunk, right? You can you look through the ice core, and as you do, you're literally looking back through time. Yes. Is there any way, for example, Whitley, that at the moment that those plants were frozen, flash frozen, and then stayed that way, for them to identify how long an event it was?
+Whitley, is there any? People should understand the basis of ice core science. And ice cores, I guess, kind of like a tree trunk, right? You can you look through the ice core, and as you do, you're literally looking back through time.
+
+[00:14:34] Whitley Strieber:  
+In time, yes.
+
+[00:14:35] Art Bell:  
+Is there any way, for example, Whitley, that at the moment that those plants were frozen, flash frozen, and then stayed that way, for them to identify how long an event it was?
 
 [00:14:51] Whitley Strieber:  
 Yes, actually, because of the fact that they were soft tissue plants, the event lasted. The event the freezing process took only minutes.

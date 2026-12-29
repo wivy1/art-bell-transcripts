@@ -910,10 +910,10 @@ We believe that it may be, but we're not sure. I mean, in terms of proximity and
 Okay, so here we are with this time problem. You're giving me right now the way a remote viewer would normally give it to me. Here's the thing you want to watch for that's going to happen just before the next thing happens, right? That's how you guys tell time.
 
 [01:18:20] Ed Dames:  
-That's we have to bracket it that way, the same way we used to do with targets on the ground, and that's changed. But-
+That's we have to bracket it that way, the same way we used to do with targets on the ground, and that's changed.
 
 [01:18:27] Art Bell:  
-But who's to say that the shuttle being forced down by a meteor shower might not happen next year or next week? Well, pull it back next week, and then maybe the kill shot doesn't happen for another 100 years.
+But, but who's to say that the shuttle being forced down by a meteor shower might not happen next year or next week? Well, pull it back next week, and then maybe the kill shot doesn't happen for another 100 years.
 
 [01:18:46] Ed Dames:  
 The nearest recognizable event in terms of our protocols are newsworthy types of events. The shuttles are grounded until at least late spring next year.
@@ -943,7 +943,7 @@ Why? Why not? I mean, it's probably like the number one question on the mind of 
 I've shifted my resources to another thing, which I would like to talk to you about tonight. I understand how important it is. I have not been called to assist. If I was called to assist on something like that, I may, but I have not been called, and I feel personally there's something more important.
 
 [01:21:00] Art Bell:  
-Does it? Well, yes, perhaps so.
+Does it? Well, yes, perhaps so. But-
 
 [01:21:02] Ed Dames:  
 That's the reason.
@@ -2215,10 +2215,10 @@ Art, The Coming Global Superstorm. You said it. Whitley said it, and you guys ar
 Well, actually, the weather-I saw the Weather Channel the other day, Ed, and they said it actually wasn't an F5. They said the final measurement showed it to be only- was it a 4? No, I'm sorry. Yeah, it was a 5. And oh, I remember, Ed. Yes, you're right. It's 5. They said somebody said it was a 6, or the rumor was out there that it had attained category 6, which is supposed to be impossible.
 
 [02:48:17] Ed Dames:  
-It was impossible, right? Well-
+Impossible, right? Well, so was an X45 solar flare.
 
 [02:48:18] Art Bell:  
-But it did get to the very upper part of the scale of F5, so it got damn close, but it wasn't F5.
+But it- but it did- it did get to the very upper part of the scale of F5, so it got damn close, but it wasn't F5.
 
 [02:48:28] Ed Dames:  
 Yeah, but we know that we see it happening too. So it doesn't. It no longer takes an over the horizon radar remote viewer to say, "Hey, this is what's coming." Now it's here. It's here. We've been doing this show for eight years. That over the horizon event is now on the horizon, so everybody can see it.

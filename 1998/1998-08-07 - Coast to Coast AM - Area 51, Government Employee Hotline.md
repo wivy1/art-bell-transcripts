@@ -1132,7 +1132,13 @@ Were you required when you left your employment there to sign?
 Oh yes, a debriefing statement.
 
 [00:44:49] Art Bell:  
-A debriefing statement, and were you to violate that?
+A debriefing statement.
+
+[00:44:50] Caller 7 (Fred):  
+Mm-hmm.
+
+[00:44:50] Art Bell:  
+And were you to violate that?
 
 [00:44:52] Caller 7 (Fred):  
 Would I or have I?

@@ -1247,19 +1247,19 @@ Yes, hi, Art and Peter. It's a pleasure always to speak to you, Art. You had don
 I doubt it seriously. Okay. I will ask. Listen, there is Peter, the Holy Grail, waiting out there, perhaps somewhere in some cave. I wonder if the cavers that you talk to do imagine that it's possible that one day they will come upon a cave that will lead very, very deep into the earth, deeper than man has ever gone.
 
 [02:31:25] Peter von Puttkamer:  
-I think you're. I don't know about it specifically, but you're referring, there's a place that's basically a bottomless pit, right? That
+I think you're. I don't know about it specifically, but you're referring, there's a place that's basically a bottomless pit, right? That people-
 
 [02:31:34] Art Bell:  
 He's referring to Mel's Hole, a story of yeah, basically bottomless pit. Yes.
 
 [02:31:38] Peter von Puttkamer:  
-Yeah, and well, I mean, I don't, I'm not quite sure how to answer that, but you know, cave.
+Yeah, and well, I mean, I don't, I'm not quite sure how to answer that, but you know, caves-
 
 [02:31:50] Art Bell:  
-That's why I kind of rephrased the question.
+That's why I kind of rephrased the question, in, in-
 
-[02:31:53] Peter von Puttkamer:  
-Are you know one of the reasons? I mean, we go, you know, we go into deep ocean. I mean, it's not that difficult to you know go into a submersible and go down you know 20,000 feet nowadays, right? But going into a cave is an extreme environment for humans, and it's very difficult. You can't rapidly travel into a cave. It's a slow process of you know figuring out. First of all, getting in on the surface level, and then figuring out how hostile it is as you go in, and if you're going to need breathing apparatus and this sort of thing. But all I'll tell you is, unlike the movies, caves aren't all lit up like in the Star Trek movies. It's darn black in there, and you better have two or three backup lights when you go in because once you.
+[02:31:52] Peter von Puttkamer:  
+Caves are, you know, one of the reasons- I mean, we go, you know, we go into deep ocean. I mean, it's not that difficult to you know go into a submersible and go down you know 20,000 feet nowadays, right? But going into a cave is an extreme environment for humans, and it's very difficult. You can't rapidly travel into a cave. It's a slow process of you know figuring out. First of all, getting in on the surface level, and then figuring out how hostile it is as you go in, and if you're going to need breathing apparatus and this sort of thing. But all I'll tell you is, unlike the movies, caves aren't all lit up like in the Star Trek movies. It's darn black in there, and you better have two or three backup lights when you go in because once you.
 
 [02:32:47] Art Bell:  
 It's very good point, Peter. And most of the motion pictures, they have this fortunate, lucky luminous substance on the walls that lights their way the whole way down. No, what I was asking, Peter, let me try again: is whether the cavers that you talked to think that there may be somewhere sort of the Holy Grail of caves, something that would go very, very deep into the earth, much deeper than man has been.

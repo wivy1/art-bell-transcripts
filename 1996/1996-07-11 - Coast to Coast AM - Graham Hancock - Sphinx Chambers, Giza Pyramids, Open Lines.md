@@ -269,7 +269,7 @@ Or with an energy source. Now, the other point that the person who sent the fax 
 And we are not to open that, are we?
 
 [00:48:40] Graham Hancock:  
-I would say not. No.
+I would say- I would say not. No.
 
 [00:48:43] Art Bell:  
 All right. Let's go to the phones. We promised we've got to do it. First-time caller line. You're on the air with Graham Hancock. Hi.
@@ -1078,13 +1078,25 @@ That's right.
 Yeah.
 
 [02:00:53] Caller 13:  
-Exercise that muscle.
+Exercise that muscle up there.
 
 [02:00:55] Graham Hancock:  
 Yeah.
 
 [02:00:56] Art Bell:  
-Exactly. Thank you, dear, and good luck to you.
+All right.
+
+[02:00:56] Graham Hancock:  
+Exactly.
+
+[02:00:57] Art Bell:  
+Thank you, dear, and-
+
+[02:00:58] Caller 13:  
+Okay.
+
+[02:00:58] Art Bell:  
+Good luck to you.
 
 [02:00:58] Caller 13:  
 Thank you.

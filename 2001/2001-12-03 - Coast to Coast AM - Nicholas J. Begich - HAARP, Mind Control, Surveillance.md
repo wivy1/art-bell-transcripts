@@ -571,10 +571,16 @@ You know, I really should dig that. I did like a five-hour interview with Travis
 That'd be wonderful.
 
 [00:39:33] Art Bell:  
-All right, take care. Yes, the story of Travis Walton is an amazing story. Amazing, actually, I did a couple of interviews with him. The first of which I think was better. I don't know. Well, I'll have to think about that. West of the Rockies, you're on the air. Good morning.
+All right, take care. Yes, the story of Travis Walton is an amazing story. Amazing, actually, I did a couple of interviews with him. The first of which I think was the better. I don't know, though, sec- well, I'll have to think about that. West of the Rockies, you're on the air. Good morning.
 
 [00:39:51] Caller 12 (Steve):  
-Hello, Art. Hi, it's Steve from Tacoma, Washington area.
+Hello, Art.
+
+[00:39:52] Art Bell:  
+Hi.
+
+[00:39:52] Caller 12 (Steve):  
+This is Steve from Tacoma, Washington area.
 
 [00:39:56] Art Bell:  
 Yes, Steve.

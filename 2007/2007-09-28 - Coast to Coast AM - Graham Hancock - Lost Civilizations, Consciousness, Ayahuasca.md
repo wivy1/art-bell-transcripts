@@ -985,7 +985,13 @@ I did some psychedelics 25 years ago in my life, but I really had no more intere
 Right. Good.
 
 [02:33:43] Caller 15 (Tobias):  
-Not. Yeah. Not reading anyone else's experiences just to have a clean experience of the whole thing. And so that was-I just wanted to confirm that as well. And then I wanted to ask you about a life review. Dannion Brinkley talks about life reviews.
+Not. Yeah. Not reading anyone else's experiences just to have a clean experience of the whole thing.
+
+[02:33:49] Graham Hancock:  
+Mm-hmm.
+
+[02:33:50] Caller 15 (Tobias):  
+And so that was-I just wanted to confirm that as well. And then I wanted to ask you about a life review. Dannion Brinkley talks about life reviews.
 
 [02:34:00] Graham Hancock:  
 Yes.

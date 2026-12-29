@@ -96,7 +96,13 @@ The mother, the father, two boys, two girls. Six. Six members of the DeFeo famil
 Right. So then, the first tenant in there was George.
 
 [00:12:11] Joel Martin:  
-Was George Lutz. That's right. George and Kathy Lutz and their kids, and George was not in good financial shape, frankly. And George got a great deal on the house. I mean, he really did.
+Was George Lutz.
+
+[00:12:12] Art Bell:  
+Okay.
+
+[00:12:12] Joel Martin:  
+That's right. George and Kathy Lutz and their kids, and George was not in good financial shape, frankly. And George got a great deal on the house. I mean, he really did.
 
 [00:12:24] Art Bell:  
 I bet he did.
@@ -548,7 +554,13 @@ Weber says, "We sat down over several bottles of alcohol, made it up, made the w
 You're talking. You're saying George Lutz made a settlement, or accepted a settlement. I don't know.
 
 [00:39:50] Joel Martin:  
-Whatever. Accepted a settlement. Yeah, that's right. You said it exactly right. And I'm looking at the transcript now. Now I've never listened to the program itself. I've read the transcript of the interview, but I never listened to it. And the reason I never listened to it, I'll tell you right now. And somebody's going to say, "Oh, you're making it up." If anybody wants to do that in my old neighborhood, meet me anywhere. You know, because I tell you, I have a lot of bad qualities. Lying is not one of them. I don't think the paranormal is something you fool around with, and I don't think that when you're talking to the public, you should, as you said at the opening, that you need to be unethical. If something is not genuine, you say so. That makes the things that are genuine all the more valid.
+Whatever. Accepted a settlement. Yeah, that's right. You said it exactly right. And I'm looking at the transcript now. Now I've never listened to the program itself. I've read the transcript of the interview, but I never listened to it. And the reason I never listened to it, I'll tell you right now. And somebody's going to say, "Oh, you're making it up." If anybody wants to do that in my old neighborhood, meet me anywhere. You know, because I tell you, I have a lot of bad qualities. Lying is not one of them. I don't think the paranormal is something you fool around with, and I don't think that when you're talking to the public, you should, as you said at the opening, that you need to be unethical. If something is not genuine, you say so.
+
+[00:40:27] Art Bell:  
+That's right.
+
+[00:40:27] Joel Martin:  
+That makes the things that are genuine all the more valid.
 
 [00:40:31] Art Bell:  
 That's right.
@@ -1214,7 +1226,13 @@ Weber also had a few different things when he said. When Weber said he came up w
 That's right.
 
 [01:42:23] Caller 3:  
-That was, I think, in your interview. Then later on in 1988, he said it was the slime came from spaghetti sauce that the DeFeos spilled against the wall.
+That was, I think, in your interview. Then-
+
+[01:42:25] Joel Martin:  
+That's right.
+
+[01:42:26] Caller 3:  
+Later on in 1988, he said it was the slime came from spaghetti sauce that the DeFeos spilled against the wall.
 
 [01:42:34] Joel Martin:  
 What's the difference?

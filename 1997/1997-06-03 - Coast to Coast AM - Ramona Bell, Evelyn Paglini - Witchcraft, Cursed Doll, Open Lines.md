@@ -839,12 +839,12 @@ Okay, I was so terrified that I closed my eyes and all I know is the next thing 
 Yeah.
 
 [01:23:27] Caller 7 (Mike):  
-And I said to her, "Babe, you know, last night I think I saw something in our room."
+And I said to her, "Babe, you know, last night I think I saw something in our room." Oh, I'm getting chicken skin right now. Oh.
 
-[01:23:33] Art Bell:  
-Oh, I'm getting chicken skin right now. Oh. I know.
+[01:23:37] Art Bell:  
+I know.
 
-[01:23:36] Caller 7 (Mike):  
+[01:23:37] Caller 7 (Mike):  
 And she said, I didn't want to tell you, but there was about a 7 foot tall Hawaiian pissed off that came in through our window, and stood at the end of our bed. And I'm like-
 
 [01:23:48] Art Bell:  

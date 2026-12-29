@@ -1315,7 +1315,13 @@ And you knew this guy was a really good mechanic,
 Right?
 
 [01:56:45] Caller 18:  
-But you knew that he went home and beat his wife. Would would you say I'm not going to go to that mechanic because even though he's the best mechanic, but he beats his wife at home?
+But you knew that he went home and beat his wife.
+
+[01:56:47] Art Bell:  
+Mm-hmm.
+
+[01:56:48] Caller 18:  
+Would would you say I'm not going to go to that mechanic because even though he's the best mechanic, but he beats his wife at home?
 
 [01:56:57] Art Bell:  
 Well, I still might take my car to him to be fixed. If you presuppose that he's a good mechanic, however, I do not presuppose that our president is a good mechanic.
@@ -2027,10 +2033,10 @@ Well, like I say, I don't think the people care. I think they think it's a part 
 No, wait a minute. Wait a minute. No, they were political operatives. Political operatives.
 
 [02:35:59] Caller 29 (Doctor Democrat):  
-Yeah, I understand that. Part of the Clinton administration,
+Yeah, I understand that.
 
-[02:36:02] Art Bell:  
-And where does the buck stop?
+[02:36:00] Art Bell:  
+Part of the Clinton administration. And where does the buck stop?
 
 [02:36:04] Caller 29 (Doctor Democrat):  
 Yeah, but you know, I think talk radio is helping Bill Clinton because all these extremists get on the air and they start saying Clinton is a murderer, Clinton is a dope dealer, Clinton is this, Clinton has done everything from A to Z. Well, I actually not one.

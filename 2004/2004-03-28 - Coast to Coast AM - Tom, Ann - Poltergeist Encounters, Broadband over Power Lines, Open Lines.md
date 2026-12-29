@@ -398,7 +398,13 @@ And Tom jumps up out of the chair, thinking, "Oh no, she fell, or something's go
 How do you feel about this? Do you have any idea, feelings at all, even about what Sarah might want?
 
 [00:16:37] Ann:  
-I don't know. I you know it's just been so much has happened, and we you know we it's like well you know why are you doing this? What do you want? Do you want to go home? What you know what's the deal? I don't know if it's we're so open minded now about all of this. Is that she's just finally able to communicate with somebody because she's been around for so long?
+I don't know. I you know it's just been so much has happened, and we you know we it's like well you know why are you doing this? What do you want? Do you want to go home? What, you know, what-
+
+[00:16:51] Art Bell:  
+Yes.
+
+[00:16:52] Ann:  
+What's the deal? I don't know if it's we're so open minded now about all of this. Is that she's just finally able to communicate with somebody because she's been around for so long?
 
 [00:17:04] Art Bell:  
 Are you religious, folks?
@@ -1124,7 +1130,13 @@ So after we tell each other about these weird things that happened to us when we
 What?
 
 [01:11:44] Caller 5:  
-The wall behind her cot, which is on the opposite side of the room from me, began to breathe with this male. Oh. You know how a man sounds when he's sleeping.
+The wall behind her cot, which is on the opposite side of the room from me, began to breathe with this male-
+
+[01:11:52] Art Bell:  
+Oh.
+
+[01:11:53] Caller 5:  
+Like, you know how a man sounds when he's sleeping.
 
 [01:11:56] Art Bell:  
 Yes, yes, yes. Breathing walls are not good.
@@ -1379,7 +1391,13 @@ Yes, I. Well, Young Guns I saw. Yes.
 Okay, well, in Young Guns II, it starts out in 1950, and this actually happened in 1950. This 92-year-old guy comes out of the desert, and he met an attorney. Drives up in a 1949 Chevrolet, and he's getting ready to die, and he wants to go before the New Mexico governor to get the pardon that Governor Wallace promised Billy the Kid in 1881, if he would turn state's evidence against the bad guys. You know, the Lincoln County War, and he had several older people that identified him, the real Billy the Kid, and but he was not given his pardon. So anyway, I guess they're trying to settle this once and for all. But I wish you, and I think there's a lot of your listeners out there would wish that you could get the sheriff of De Baca County as a guest on your show.
 
 [01:21:42] Art Bell:  
-All right, suggestion noted. Has anybody noticed that westerns are coming back? Have you noticed what, in fact, with a vengeance? All of a sudden, we're beginning to get westerns again. I think it's great. You seen the one on HBO yet? They kind of hope to follow up the Sopranos with their new hit. Oh gosh, what's the name of that? Ramona's going to come in, rushing in here any moment now, and tell me. At any rate, westerns are definitely. What was that? Yell it again. I get a yell six seconds later. You know. Yes. Deadwood. Deadwood. Thank you. That's the HBO hit, Deadwood, and it's I've yet to decide about it. There was a fair amount of gratuitous violence in it. However, there was a fair amount of gratuitous violence in Deadwood. We have a unique history in America, don't we? With our Old West, there is I suppose the samurai warrior in Japan might be a parallel of sorts. But I mean, it is certainly our American Wild West, and Deadwood was right in the middle of that. Does have a very, very unique history, and of course I'm in the Old West right here, in gold mining country, actually. East of the Rockies, you're on the air. Hi. Hello.
+All right, suggestion noted. Has anybody noticed that westerns are coming back? Have you noticed what, in fact, with a vengeance? All of a sudden, we're beginning to get westerns again. I think it's great. You seen the one on HBO yet? They kind of hope to follow up the Sopranos with their new hit. Oh gosh, what's the name of that? Ramona's going to come in, rushing in here any moment now, and tell me. At any rate, westerns are definitely. What was that? Yell it again. I get a yell six seconds later. You know. Yes?
+
+[01:22:25] Ramona:  
+Deadwood.
+
+[01:22:26] Art Bell:  
+Deadwood. Thank you. That's the HBO hit, Deadwood, and it's I've yet to decide about it. There was a fair amount of gratuitous violence in it. However, there was a fair amount of gratuitous violence in Deadwood. We have a unique history in America, don't we? With our Old West, there is I suppose the samurai warrior in Japan might be a parallel of sorts. But I mean, it is certainly our American Wild West, and Deadwood was right in the middle of that. Does have a very, very unique history, and of course I'm in the Old West right here, in gold mining country, actually. East of the Rockies, you're on the air. Hi. Hello.
 
 [01:23:08] Caller 9 (Wayne):  
 Hello. This is Wayne.

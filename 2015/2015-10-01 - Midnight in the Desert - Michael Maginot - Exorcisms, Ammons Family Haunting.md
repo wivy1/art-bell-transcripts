@@ -980,7 +980,7 @@ Yeah. Oh, yeah.
 I mean something's after-
 
 [01:57:45] Michael Maginot:  
-No, this was- this was- I was sweating bullets, and I know I can't stop it because if it knows I will stop at this point, it has the upper hand. You know, it knows what will get me to stop, and so I have to keep on plugging along.
+No, no, this was- this was- I was sweating bullets, and I know I can't stop it because if it knows I will stop at this point, it has the upper hand. You know, it knows what will get me to stop, and so I have to keep on plugging along.
 
 [01:58:01] Art Bell:  
 Yes,

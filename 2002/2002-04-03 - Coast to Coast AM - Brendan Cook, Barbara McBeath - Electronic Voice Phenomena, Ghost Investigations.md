@@ -350,10 +350,34 @@ No, I wouldn't eat that. I'd actually mount that one. I wouldn't eat.
 Yeah, mount it. That's right. There you go. Mount it. I suppose.
 
 [00:35:51] Caller 3 (Patrick):  
-I've been eating the fish out of the river for a number of years. You know, this far north, there's not a lot of pollution in the Mississippi River because St. Cloud's pretty much central Minnesota, north central. But there is a lot of what are they seeing is in the river nowadays. You know now ladies' birth control pills. These ladies, they you know they ingest them and they urinate or whatever, and those chemicals are going into the river and mutating the male fish.
+I've been eating the fish out of the river for a number of years. You know, this far north, there's not a lot of pollution in the Mississippi River because St. Cloud's pretty much central Minnesota.
+
+[00:36:00] Art Bell:  
+Uh-huh.
+
+[00:36:00] Caller 3 (Patrick):  
+North central. But there is a lot of what are they seeing is in the river nowadays?
+
+[00:36:06] Art Bell:  
+You know, now-
+
+[00:36:06] Caller 3 (Patrick):  
+Ladies' birth control pills. These ladies, they you know they ingest them and they urinate or whatever, and those chemicals are going into the river and mutating the male fish.
 
 [00:36:15] Art Bell:  
-You think that's what's happening? You know, looking at this fish, it's one head and it's two fish bodies, but it's got two fins. Now I wonder if a fish, you know, like a boat with two propellers, would be going faster.
+You think that's what's happening? You know, looking at this fish,
+
+[00:36:18] Caller 3 (Patrick):  
+Mm-hmm.
+
+[00:36:19] Art Bell:  
+It's one head and it's two fish bodies, but
+
+[00:36:22] Caller 3 (Patrick):  
+Yeah.
+
+[00:36:22] Art Bell:  
+It's got two fins. Now I wonder if a fish, you know, like a boat with two propellers, would be going faster.
 
 [00:36:31] Caller 3 (Patrick):  
 You know that's what I thought too. I mean, are both these bodies swimming in the same direction? You know that's what I was thinking.

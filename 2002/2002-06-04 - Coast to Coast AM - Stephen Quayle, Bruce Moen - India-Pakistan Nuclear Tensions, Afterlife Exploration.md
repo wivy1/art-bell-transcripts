@@ -446,10 +446,10 @@ Yeah, that was certainly my purpose in exploring it. As one of those critical mi
 Right. Well, I'm into a lot of that too. I mean, I'm I've been in electronics all my life since I was a child, and there are specific answers to specific questions and specific things that you can do, and everything follows, good solid scientific logic. And so, how does an engineer who practices the same sort of thing approach trying to prove the afterlife? How do you do that? How do you make that from an engineering point of view? I mean, you're into I do A and it and and B occurs, right?
 
 [00:39:31] Bruce Moen:  
-Right.
+Right. Um, I guess-
 
-[00:39:31] Art Bell:  
-So how do you? I'm sorry. So how do you go at it?
+[00:39:32] Art Bell:  
+So how do you- I'm sorry. So how do you go at it?
 
 [00:39:34] Bruce Moen:  
 Well, I guess I would say first of all that that being an engineer, in re in regarding to exploring our afterlife, as an engineer, I had to approach it from a critical thinking style, the style of an engineer that says, "I have to have hard physical evidence, or there's there's no way I can believe this."

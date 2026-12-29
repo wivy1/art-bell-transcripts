@@ -543,8 +543,8 @@ It wasn't clear thinking. It was just the process of elimination. And at that mo
 [00:51:23] Art Bell:  
 I completely understand. Yeah.
 
-[00:51:25] Jonathan Reed:  
-I've got this in my hand. I know how to use a camera. You know, I was a pretty good amateur photographer. Photography was kind of my hobby.
+[00:51:23] Jonathan Reed:  
+My thinking was, I've got this in my hand. I know how to use a camera. You know, I was a pretty good amateur photographer. Photography was kind of my hobby.
 
 [00:51:34] Art Bell:  
 Sure.
@@ -1705,7 +1705,13 @@ Okay. Well, the important thing to me is you saw Freddie.
 I saw Freddie. Yes.
 
 [02:16:08] Art Bell:  
-Oh, okay. And I will. You know, getting other voices to verify this is very, very important, Robert. So.
+Oh, okay.
+
+[02:16:08] Robert Raith:  
+And, and I will say-
+
+[02:16:09] Art Bell:  
+You know, getting other, other voices to verify this is very, very important, Robert. So.
 
 [02:16:14] Robert Raith:  
 I agree.

@@ -629,10 +629,16 @@ Well, ever since the FBI has been saying after 9/11, all these terrorists are co
 I don't know. Some people might contend that we've killed the vast majority of them. You know that in Afghanistan, for example, following 9/11, we pretty well bombed, strafed, and otherwise, took care of an awful lot of the people that had acted against us. How many of them? What percentage? How many are left? And what force capabilities they have? I don't know. You think it's being overestimated?
 
 [00:40:37] Caller 9:  
-Well, I think that the threat to our shores is overestimated, and I certainly hope that we go and kill all of them that need it. But I wish that the government would just kind of not try to overestimate and frighten us civilians, and especially frighten us with well, we're going to postpone the election and all this other stuff.
+Well, I think that the threat to our shores is overestimated, and I certainly hope that we go and kill all of them that need it. But I wish that the government would just kind of not try to overestimate and frighten us civilians, and especially frighten us with well, we're going to postpone the election and all this other stuff. That's-
 
-[00:40:58] Art Bell:  
-That- that is frightening. That's really frightening. Just to hear them talk about that is frightening, isn't it?
+[00:40:59] Art Bell:  
+That is frightening.
+
+[00:41:00] Caller 9:  
+Yeah.
+
+[00:41:00] Art Bell:  
+That's really frightening. Just to hear them talk about that is frightening, isn't it?
 
 [00:41:03] Caller 9:  
 That's certainly some sort of civil liberty there that they're trying to do away with. It seems like to me, you know. I mean, election voting is kind of our, you know, our right. Are we going to go and protest?

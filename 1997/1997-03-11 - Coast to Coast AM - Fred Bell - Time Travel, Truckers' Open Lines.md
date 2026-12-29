@@ -26,7 +26,7 @@ Verdun University in Pasadena.
 Okay, and your master's in physics?
 
 [00:03:35] Fred Bell:  
-Yeah, that's from the United States Arms Forces Institute, the Staffing Institute.
+Yeah, that's from the United States Armed Forces Institute, USAFI Institute.
 
 [00:03:41] Art Bell:  
 These are pretty touchy, strange subjects, both of them. I'm going to begin by asking you what you know about time travel. Is time travel possible?

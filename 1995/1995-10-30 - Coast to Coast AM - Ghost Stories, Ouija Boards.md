@@ -324,7 +324,13 @@ As we approach it, we can just make out a person standing right on the side of t
 A hitchhiker,
 
 [00:36:46] Caller 3 (Tony):  
-And he's got his thumb out. Naturally. Well, we're talking to each other, and I said, you know, why don't we just stop and pick the guy up? And they're like, no, man, don't do it, you know, because we've just been talking about picking a hitchhiker.
+And he's got his thumb out.
+
+[00:36:47] Art Bell:  
+Naturally.
+
+[00:36:48] Caller 3 (Tony):  
+Well, we're talking to each other, and I said, you know, why don't we just stop and pick the guy up? And they're like, no, man, don't do it, you know, because we've just been talking about picking a hitchhiker.
 
 [00:36:57] Art Bell:  
 That's right.
@@ -434,7 +440,13 @@ And going back now to a caller, my first caller, I might add, on WJR in Detroit.
 You can get in Detroit, Alabama.
 
 [00:42:29] Art Bell:  
-Listen, Detroit, as we all know, is the center of some pretty strange activity upon Halloween. Yeah. And I know there's a lot of volunteers out in your streets tonight trying to keep things quiet. I assume so far they are quiet.
+Listen, Detroit, as we all know, is the center of some pretty strange activity upon Halloween.
+
+[00:42:37] Caller 4 (Casey):  
+Yeah.
+
+[00:42:37] Art Bell:  
+And I know there's a lot of volunteers out in your streets tonight trying to keep things quiet. I assume so far they are quiet.
 
 [00:42:46] Caller 4 (Casey):  
 Well, they haven't been too bad. I just had to go outside. Just my wife said she heard somebody parking out front.
@@ -722,12 +734,24 @@ I'm the "let's get out of here" kind of person.
 [00:55:20] Caller 6 (Erin):  
 Yes, yes, and he looked in the mirror this time, and he looked in... As a matter of fact, he didn't look in the mirror. He looked over to his right side, where his little side mirror was, you know, to get a better picture, and you know, the worst thing possibly happened that he thought happened, and there was a white dress floating next to the car, and when he looked at the window, he said he saw a face of a skeleton with white straw hair looking at him with its mouth opened,
 
-and he was so frightened he could not believe it. He slammed his brakes on in the middle of the road. It was late at night in the middle of the road. Slammed his brakes on. God. You know, closed his eyes as tight as he could, said a prayer, and when he looked back, it was gone.
+and he was so frightened he could not believe it. He slammed his brakes on in the middle of the road. It was late at night in the middle of the road. Slammed his brakes on.
+
+[00:56:00] Art Bell:  
+God.
+
+[00:56:00] Caller 6 (Erin):  
+You know, closed his eyes as tight as he could, said a prayer, and when he looked back, it was gone.
 
 He turned around and went back to his mother's house, which was about so twenty miles the other way, and didn't go look back at all, and he went home and he told the story and told it to the whole family. And he, well, as far as I know, he never went down that road again if he could.
 
 [00:56:25] Art Bell:  
-These things change your life forever. Yes. You know, it's thank you very much for the call. It's one thing to tell them; it's another to really experience them. When you do, it changes your life forever and ever, because it does not matter what anybody else believes or chuckles about or laughs about. If you experience something like that, you're never ever going to be the same.
+These things change your life forever.
+
+[00:56:28] Caller 6 (Erin):  
+Yes.
+
+[00:56:28] Art Bell:  
+You know, it's- thank you very much for the call. It's one thing to tell them; it's another to really experience them. When you do, it changes your life forever and ever, because it does not matter what anybody else believes or chuckles about or laughs about. If you experience something like that, you're never ever going to be the same.
 
 West of the Rockies, you're on the air. Good morning.
 
@@ -1347,7 +1371,13 @@ Does it tell you there is an afterlife?
 Yes, it does.
 
 [01:35:23] Art Bell:  
-Yeah, yeah. I sure do appreciate your story and your call. Thank, thank you. I... You know, that is what it's all about, the search. Now, how are we to know there really is another side? Well, he knows. Other people who have experienced things like that, they know. And I may know something, but I don't want to talk about it. I'll let you do the talking.
+Yeah, yeah. I sure do appreciate your story and your call.
+
+[01:35:28] Caller 13:  
+Well, thank-
+
+[01:35:28] Art Bell:  
+Thank, thank you. I... You know, that is what it's all about, the search. Now, how are we to know there really is another side? Well, he knows. Other people who have experienced things like that, they know. And I may know something, but I don't want to talk about it. I'll let you do the talking.
 
 West of the Rockies, you're on the air. Good morning.
 
@@ -1556,7 +1586,13 @@ Austin, Texas.
 Austin, welcome.
 
 [01:48:04] Caller 16:  
-Yes, I'm calling about a story that, if my family finds out I'm telling this, I'm going to be in big trouble. But it occurred in Louisiana about 100 years ago, and it's still occurring to this day. Oh. It's a 100-year-old ghost story that occurred originally in Coushatta, Louisiana, and I had an aunt and uncle that lived 100 years ago, several generations removed, and they were recently married. And my aunt died shortly after the marriage, and the uncle was completely devastated.
+Yes, I'm calling about a story that, if my family finds out I'm telling this, I'm going to be in big trouble. But it occurred in Louisiana about 100 years ago, and it's still occurring to this day.
+
+[01:48:17] Art Bell:  
+Oh.
+
+[01:48:17] Caller 16:  
+It's a 100-year-old ghost story that occurred originally in Coushatta, Louisiana, and I had an aunt and uncle that lived 100 years ago, several generations removed, and they were recently married. And my aunt died shortly after the marriage, and the uncle was completely devastated.
 
 And when he was going to bury the his wife. She was in her twenties. They hadn't been married for a year. He had the coffin ordered from New Orleans. He wanted a special coffin. He wanted a glass coffin, and he wanted her buried in Metairie Cemetery in New Orleans.
 

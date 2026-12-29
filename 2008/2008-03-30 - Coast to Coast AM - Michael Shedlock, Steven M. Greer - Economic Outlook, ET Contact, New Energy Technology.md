@@ -56,10 +56,10 @@ The economy is slowing too fast. The people are too underwater. Frankly, it's no
 So you're telling me there's a law that says they can't be chased?
 
 [00:09:30] Michael Shedlock:  
-That's right. They can-
+That's right. They can no longer-
 
 [00:09:31] Art Bell:  
-No. Well, you know, maybe that's maybe there's a little karma there.
+Well, you know, maybe that's- maybe there's a little karma there.
 
 [00:09:33] Michael Shedlock:  
 Well, I think there is some karma there, and what's happening is people are turning these houses back to the lenders, and now you have Citigroup, Washington Mutual, Maryland, anybody that made these loans, they're jingle mail. The keys are being returned to the lender. They're stuck with these houses now, and these houses are on the books at inflated values, of course, and they're carrying these assets on the books as if they're worth full value when everyone knows they're not.

@@ -696,7 +696,13 @@ Yeah.
 So.
 
 [00:36:49] Art Bell:  
-Well, I frequently said, Bob, that if somebody suddenly came forward with a film of some guy on the grassy knoll with a rifle and showing the trigger being squeezed and then a slow-mo of the bullet leaving the gun and hitting President Kennedy from the grassy knoll, people wouldn't believe it. I mean, there are some things that have received- there's so much information out there that if somebody stood on a podium, short of the president, and said it is real, it's just one more piece of information.
+Well, I frequently said, Bob, that if somebody suddenly came forward with a film of some guy on the grassy knoll with a rifle and showing the trigger being squeezed and then a slow-mo of the bullet leaving the gun and hitting President Kennedy from the grassy knoll, people wouldn't believe it.
+
+[00:37:10] Bob Shell:  
+Mm-hmm.
+
+[00:37:11] Art Bell:  
+I mean, there are some things that have received- there's so much information out there that if somebody stood on a podium, short of the president, and said it is real, it's just one more piece of information.
 
 [00:37:23] Bob Shell:  
 Right. My big hope about this film is that it will bring out a lot more eyewitnesses before they all die off, because there's still a lot of people out there who have not come forward.
@@ -2466,10 +2472,10 @@ Yes.
 There's a clammy feeling out there. That, that kind of high humidity, a calmness with a wisp of a wind blowing through the downtown area. There's nobody down there. The windows are boarded up. The stores are boarded up. Many people have bought sandbags so that the water can't get into the stores and the homes. And of course, the stores have been absolutely cleaned out. The shelves have been cleaned out. Major stores have decided they are closed today. But I just got a notice here that some of the major stores will remain open until about twelve noon today for last-minute preparation.
 
 [02:28:28] Art Bell:  
-That's so
+That's remarkable.
 
 [02:28:28] Lee Carle:  
-You see, we, we learned our lessons.
+So you see, we, we learned our lessons.
 
 [02:28:31] Art Bell:  
 It would appear so, and it's good advice to those to the west of you, I suppose, who have yet to experience this. And if it continues on its present track, what, by the way, is the forecast? Is it forecast to continue moving generally west, or what do they say?

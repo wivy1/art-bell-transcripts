@@ -1034,7 +1034,7 @@ Well, some have been drafted, you know. But again, you know, no one takes them s
 I know.
 
 [01:41:24] Michio Kaku:  
-We used to always say that these are just exercises in futility. Now that you know billionaires are beginning to put up money, and you know NSF and the government is backing these billionaires with extra funds. Now, now it's serious. Now we're in the big leagues. We're no longer in the minor leagues now. Now we're in the big leagues with big equipment. The kind of equipment that they always dreamed about is now being built, and now the protocols I think are going to have to be revised. And I think it would be downright stupid to simply say that if we make contact, we'll put it on the internet and leave it at that. Right?
+We used to always say that these are just exercises in futility. Now that you know billionaires are beginning to put up money, and you know NSF and the government is backing these billionaires with extra funds. Now, now it's serious. Now we're in the big leagues. We're no longer in the minor leagues now. Now we're in the big leagues with big equipment. The kind of equipment that they always dreamed about is now being built, and now the protocols I think are going to have to be revised. And I think it would be downright stupid to simply say that if we make contact, we'll put it on the internet and leave it at that. Right? Because-
 
 [01:42:03] Art Bell:  
 So, how do you imagine? Well, first of all, I guess I should ask: Do you really know what the protocols are? And if you do, are you unable to discuss them?
@@ -1174,11 +1174,11 @@ Pretty stupid?
 [01:50:30] Michio Kaku:  
 I think it's a pretty stupid idea. However, they have a point, and that is, they only have so much money. There are a lot of frequencies to look at, and they don't have the money to scan all frequencies. So they look at what I call the watering hole frequencies that any civilization in outer space would know the hydrogen frequencies. But you know, it's like the Pony Express. Today, we don't think that the Pony Express is the most efficient way to communicate. Right? There are more efficient ways than the Pony Express. So we keep on assuming that they're as primitive as us. Okay, we assume that they have radio telescopes, that they are primitive just like us, that they're not that sophisticated. Which I think is kind of silly. That's why I think still, even with this massive influx of funds, it's still a few percent chance that we'll actually receive signals from outer space. But hey, a few percent is a lot better than 0.0001%.
 
-[01:51:25] Art Bell:  
-That's right. It's very exciting, actually.
+[01:51:24] Art Bell:  
+It's exciting. That's right. It's very exciting, actually. Yes.
 
-[01:51:28] Michio Kaku:  
-Yes. Yeah. So that's why you know it's something to write home about. You know, it's something that has changed the complexion, the terrain, the landscape. And like I said, Kepler is going to even focus the search even more. The needle in the haystack. We'll find the needles. We'll know where the needles are in the haystack.
+[01:51:27] Michio Kaku:  
+Yeah. Yeah. So that's why you know it's something to write home about. You know, it's something that has changed the complexion, the terrain, the landscape. And like I said, Kepler is going to even focus the search even more. The needle in the haystack. We'll find the needles. We'll know where the needles are in the haystack.
 
 [01:51:46] Art Bell:  
 Okay, let's say we find a needle or some needles, and then we essentially keep it secret. And what do we do? We of course try to understand what we're hearing, I suppose. But I mean, how would you progress? Let's say you were called in, and we had found an intelligent signal. How would you suggest proceeding from that point?

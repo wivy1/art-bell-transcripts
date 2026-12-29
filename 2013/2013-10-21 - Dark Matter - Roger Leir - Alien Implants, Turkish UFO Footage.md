@@ -195,7 +195,13 @@ Yeah, I was just going to say, I suggested to your program producer Paul that I 
 I know. You know who he reminds me of, Roger?
 
 [00:38:15] Roger Leir:  
-I know who you're going to say, probably Howard Hughes.
+I know who you're going to say.
+
+[00:38:20] Art Bell:  
+Do you?
+
+[00:38:20] Roger Leir:  
+Probably Howard Hughes.
 
 [00:38:22] Art Bell:  
 No, no, no, no. Although there's reason to make that comparison, but no, no. He reminds me of the billionaire in Contact, the one who's on the screen to Jodie Foster and leans down and looks into the camera and says, "Wanna take a ride?"

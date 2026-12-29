@@ -405,7 +405,13 @@ But it is rumored the worth of which is like $300 million or more.
 No, the worth is over $2.5 billion.
 
 [00:50:53] Art Bell:  
-My God. Yeah. Yeah. Wow. So there you were. Now let's, for a second, talk about the media itself. And I just before we went on the air, I've got the ABC News article, internet article that ran entitled "CEO Quits to Pursue UFOs." And if you look, I think the second headline, as you look down in the story, it says "Edged Out by Unsympathetic Board." This is some of the worst reporting I've seen in my entire life. If you just read the headline, it sounds like you were squeezed out by a bunch of very unhappy executives who were scared to death of what you were doing. But then, if you read in the story, there's not a word about that. In fact, exactly the opposite. It says that you left on your own, so that there would be no conflict of interest with regard to the image problems that might be created. That's the body of it. But the headline says, "You're squeezed out."
+My God.
+
+[00:50:54] Joe Firmage:  
+Yeah.
+
+[00:50:55] Art Bell:  
+Yeah. Wow. So there you were. Now let's, for a second, talk about the media itself. And I just before we went on the air, I've got the ABC News article, internet article that ran entitled "CEO Quits to Pursue UFOs." And if you look, I think the second headline, as you look down in the story, it says "Edged Out by Unsympathetic Board." This is some of the worst reporting I've seen in my entire life. If you just read the headline, it sounds like you were squeezed out by a bunch of very unhappy executives who were scared to death of what you were doing. But then, if you read in the story, there's not a word about that. In fact, exactly the opposite. It says that you left on your own, so that there would be no conflict of interest with regard to the image problems that might be created. That's the body of it. But the headline says, "You're squeezed out."
 
 [00:52:02] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
@@ -630,7 +636,7 @@ And however, that there began an undercurrent that came about only because of an
 Sure. Sure.
 
 [01:14:39] Joe Firmage:  
-It's a big difference. So I decided to stick around. It was convenient because my family lived there anyway, and I studied physics for the next 18 months, fairly aggressively, well beyond the sort of vanilla courses, because I supplemented all of my teaching with some of the best books out there by Feynman and others. And it was in a deep appreciation for physics that one in 1988 or 1989 is presented with fundamental anomalies that are still unexplained, fundamentally unexplained, at the leading edge of science. Science is a telescope into time.
+is a big difference. So I decided to stick around. It was convenient because my family lived there anyway, and I studied physics for the next 18 months, fairly aggressively, well beyond the sort of vanilla courses, because I supplemented all of my teaching with some of the best books out there by Feynman and others. And it was in a deep appreciation for physics that one in 1988 or 1989 is presented with fundamental anomalies that are still unexplained, fundamentally unexplained, at the leading edge of science. Science is a telescope into time.
 
 [01:15:23] Art Bell:  
 That's right.
@@ -1066,7 +1072,7 @@ True. Absolutely.
 I haven't heard that story.
 
 [02:02:16] Art Bell:  
-Yes, simply true. I mean, it's absolutely.
+Yes, simply true. I mean, it's absolutely true.
 
 [02:02:17] Joe Firmage:  
 I mean, I haven't heard you tell that story. I've heard a similar story many times, of course, but I didn't know that you were a first-hand witness.

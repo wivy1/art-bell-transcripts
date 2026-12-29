@@ -479,7 +479,19 @@ Yes.
 And you start at the top and scroll down. You can actually find the link to the NASA sites on Enterprise. And there is a press release that says very proudly that during the height of the Leonid storm Monday night, Hubble will still be on the job, photographing a little quasar. Little, I mean, come on, it's huge. It's 10 billion light-years out. It's been there for a while. It will be there in a day or two.
 
 [00:28:00] Art Bell:  
-What the hell are they doing? They're going to open up the Hubble telescope, leaving that large telescope open, and all it would take is one grain of sand. All right, coming at how many miles per hour?
+What the hell are they doing? They're going to open up the Hubble telescope, leaving that large telescope open,
+
+[00:28:06] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:28:07] Art Bell:  
+And all it would take is one grain of sand.
+
+[00:28:09] Richard C. Hoagland:  
+All right, now-
+
+[00:28:10] Art Bell:  
+Coming at how many miles per hour?
 
 [00:28:11] Richard C. Hoagland:  
 50 miles per second.

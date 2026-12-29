@@ -1003,13 +1003,31 @@ Correct. There's a one thing, but the paradox is, if we tell we would not have b
 Okay, so in other words, a paradox would not be allowed to occur.
 
 [01:44:31] Edward A. Dames:  
-Correct, as far as empirically, as far as we know. That's what we've learned in the business.
+Correct, as far as empirically, as far as we know.
+
+[01:44:37] Art Bell:  
+Hmm.
+
+[01:44:39] Edward A. Dames:  
+That's what we've learned.
+
+[01:44:39] Art Bell:  
+And then what do you - okay.
+
+[01:44:39] Edward A. Dames:  
+That's what we've learned in the business.
 
 [01:44:40] Art Bell:  
 Okay, all right then. What about free will?
 
 [01:44:45] Edward A. Dames:  
-I mean that certainly dovetails with what I'm saying here. Free will is free will. If you decide that you want to pull the trigger on somebody, you know, and that you actually will in time, then a remote viewer can spot that up ahead in the future if they're looking at you.
+I mean that certainly dovetails with what I'm saying here. Free will is free will. If you decide that you -
+
+[01:44:54] Art Bell:  
+But it's not.
+
+[01:44:54] Edward A. Dames:  
+- want to pull the trigger on somebody, you know, and that you actually will in time, then a remote viewer can spot that up ahead in the future if they're looking at you.
 
 [01:45:03] Art Bell:  
 That's something we never even talked about. There was, you remember that movie about pre-crime? You ever see that?
@@ -1693,7 +1711,13 @@ I personally feel that just because somebody has the ability to do something, yo
 Have you ever refused to teach a student knowing beforehand that, you know that their intent was bad?
 
 [02:34:41] Edward A. Dames:  
-No, I haven't done that, but I have I did turn away a group of Arabs because I didn't trust. I just turned away a group of very wealthy Arabs who wanted me to train their intelligence apparatus, and I said no. But that was, I guess that is along those lines.
+No, I haven't done that, but I have I did turn away a group of Arabs because I didn't trust. I just turned away a group of very wealthy Arabs who wanted me to train their -
+
+[02:34:55] Art Bell:  
+Wow.
+
+[02:34:55] Edward A. Dames:  
+their intelligence apparatus, and I said no. But that was, I guess that is along those lines.
 
 [02:35:02] Art Bell:  
 One quick one. It's Denise in Palm Springs. You're on with Major Ed Dames. Hi.

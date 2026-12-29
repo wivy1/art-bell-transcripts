@@ -306,7 +306,13 @@ Here's the cardinal rule for everybody out there listening. If you're talking to
 Okay. Can you hear me now?
 
 [00:36:22] Art Bell:  
-That's you see first. Yes. Oh yes.
+That's- you see, folks?
+
+[00:36:23] Caller 5:  
+Better?
+
+[00:36:23] Art Bell:  
+Yes. Oh yes.
 
 [00:36:24] Caller 5:  
 Okay. I've got two comments. It's about your program last night.
@@ -2775,8 +2781,8 @@ Yeah, I do.
 [03:08:34] Caller 28 (Dave):  
 What happens to a contrail when it after the plane gets by?
 
-[03:08:36] Art Bell:  
-I do, I do, I do.
+[03:08:35] Art Bell:  
+I do, I- I do. I do, I do, I do.
 
 [03:08:37] Caller 28 (Dave):  
 It dissipates.
@@ -2785,7 +2791,13 @@ It dissipates.
 That's right. Yes.
 
 [03:08:39] Caller 28 (Dave):  
-Okay, these don't dissipate. They spread out.
+Okay, these don't dissipate.
+
+[03:08:40] Art Bell:  
+I know.
+
+[03:08:41] Caller 28 (Dave):  
+They spread out.
 
 [03:08:41] Art Bell:  
 That's what I'm hearing.

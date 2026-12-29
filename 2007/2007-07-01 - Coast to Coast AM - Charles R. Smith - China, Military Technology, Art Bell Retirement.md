@@ -761,7 +761,7 @@ The gut reaction of the United States is to retaliate in a massive format that's
 Oh, it! But it would.
 
 [01:16:50] Charles R. Smith:  
-No, actually, all it would do would be kill several hundred million Chinese uselessly. But the Chinese government and their missiles would pretty much remain.
+No, actually, all it would do would be kill several hundred million Chinese uselessly. But the Chinese government and their missiles would pretty much remain. The reality is, the only thing -
 
 [01:17:00] Art Bell:  
 Well, no. Well, no. The targeting we would do would be military first.

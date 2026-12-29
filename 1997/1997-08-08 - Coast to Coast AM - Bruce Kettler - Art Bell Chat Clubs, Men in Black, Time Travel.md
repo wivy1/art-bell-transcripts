@@ -1910,16 +1910,22 @@ It's a new show. I've never heard of the program before in my life.
 Right, same here.
 
 [01:36:22] Caller 13:  
-Ed Begley Jr. was on there, and he basically went over the same things that Colonel Ed Dames did, but he was not an-
+Ed Begley Jr. was on there, and he basically went over the same things that Colonel Ed Dames did, but he was not an alarmist.
 
 [01:36:32] Art Bell:  
 No, it's Major Ed Dames.
 
 [01:36:34] Caller 13:  
-Major Ed Dames,
+Major Ed Dames, excuse me.
 
 [01:36:35] Art Bell:  
-Excuse me. Well, I had a doctor on last night. Did you hear him, Dr. Haaland?
+Yes.
+
+[01:36:36] Caller 13:  
+Mm-hmm.
+
+[01:36:37] Art Bell:  
+Well, I had a doctor on last night. Did you hear him, Dr. Haaland?
 
 [01:36:41] Caller 13:  
 Yes, I did.
@@ -3566,7 +3572,13 @@ Yeah, yeah. It's probably the best way to do it.
 Well, it's a way. It's my way. Thank you.
 
 [02:41:22] Caller 23:  
-Hey, hey, no problem. Your show rules, man. That's the only word for it. It rules.
+Hey, hey, no problem. Your show rules, man.
+
+[02:41:25] Art Bell:  
+Thanks.
+
+[02:41:25] Caller 23:  
+That's the only word for it. It rules.
 
 [02:41:27] Art Bell:  
 Thank you. Take care.
@@ -4283,13 +4295,31 @@ Because there's nothing you can do to change what's going to occur.
 Yeah.
 
 [03:10:51] Art Bell:  
-And I don't mean to be pessimistic. I'm just telling you it's happening. I'm not pessimistic, nor am I optimistic. I am an observer, somebody who chronicles what's going on, and I'm telling you that it's coming. So my advice to you is to prepare spiritually. Beyond that, if you have a family, have you know just do rational things. Have water on hand. Have some spare power. Have a radio that will work, like the you know like the one that C. Crane sells. Blah blah blah, and do those things, those minimal things. Don't go crazy. Don't go out and get fatigues and blah blah. But just prepare and prepare most of all in your own mind.
+And I don't mean to be pessimistic. I'm just telling you it's happening. I'm not pessimistic, nor am I optimistic. I am an observer,
+
+[03:11:02] Caller 33:  
+Mm-hmm.
+
+[03:11:03] Art Bell:  
+somebody who chronicles what's going on, and I'm telling you that it's coming. So my advice to you is to prepare spiritually. Beyond that, if you have a family, have you know just do rational things. Have water on hand. Have some spare power. Have a radio that will work, like the you know like the one that C. Crane sells. Blah blah blah, and do those things, those minimal things. Don't go crazy. Don't go out and get fatigues and blah blah. But just prepare and prepare most of all in your own mind.
 
 [03:11:40] Caller 33:  
 And what about this plant pathogen? Wouldn't that burn up in the Earth's atmosphere? He was talking about that the other night.
 
 [03:11:47] Art Bell:  
-Well, no. He has seen. Is like the man who saw the future. In other words, he has remote-viewed what is going to occur, and he said it is going to make it to land or disperse in the atmosphere over Africa. And it will begin in Africa. It's not what I'm saying. It's what Ed Dames has said, and will then spread to the rest of the world. I know.
+Well, no. He has seen. Is like the man who saw the future. In other words, he has remote-viewed what is going to occur, and he said it is going to make it to land or disperse in the atmosphere over Africa.
+
+[03:12:05] Caller 33:  
+Mm-hmm.
+
+[03:12:06] Art Bell:  
+And it will begin in Africa. It's not what I'm saying. It's what Ed Dames has said,
+
+[03:12:11] Caller 33:  
+Mm-hmm.
+
+[03:12:11] Art Bell:  
+and will then spread to the rest of the world. I know.
 
 [03:12:16] Caller 33:  
 Yeah, we had a friend of ours discover some crop circles up in Smithfield, and this was the day after the Fourth of July. And they were on Strange Universe the other night, and you know, to me was, I don't know, I have a hard time believing that it's not aliens. And I think all you know, I went to Cooper, Bill Cooper's seminar 5 years ago in '92 in San Diego, and that's when I really, really, really woke up. And I don't want to sound like I'm a goof because 5 years ago I told people about UFOs and they looked at me as if I was nuts. But now that the government has come out and they've lied about it and they've told the truth. I mean, it's just all these lies are accelerating so fast that the people can't they can't comprehend what's going on.
