@@ -772,7 +772,13 @@ On me in the street, there were two guys. They then pushed me into a car where t
 Well, were you at an ATM or were you doing banking as this occurred? You were just walking down the street.
 
 [01:14:49] Stanley Alpert:  
-I was just walking down the street, feeling all good. Just met somebody on the train, going home, going to have a cup of tea and read a book. I had a had this really interesting book on the Vietnam War, A Bright Shining Lie. Just going to sit home and read it. You know, just feeling great, and all of a sudden my life changed. So, you know, they grabbed me from behind. I didn't see it coming. I mean, people talk about having guns and that's going to help them. It might help people sometimes, but I got to tell you, if I'd had a gun on me, I probably would have been killed a lot quicker because they had the drop on me from behind. I couldn't have shot.
+I was just walking down the street, feeling all good. Just met somebody on the train, going home, going to have a cup of tea and read a book. I had a had this really interesting book on the Vietnam War, A Bright Shining Lie. Just going to sit home and read it. You know, just feeling great, and all of a sudden my life changed. So, you know, they grabbed me from behind. I didn't see it coming. I mean, people talk about having guns and that's going to help them. It might help people sometimes, but I got to tell you, if I'd had a gun on me, I probably would have been killed a lot quicker because they had the drop on me from behind.
+
+[01:15:22] Art Bell:  
+Sure.
+
+[01:15:22] Stanley Alpert:  
+I couldn't have shot.
 
 [01:15:24] Art Bell:  
 Sure. So they shove you into a car.

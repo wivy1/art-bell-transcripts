@@ -473,7 +473,13 @@ Any of them involving Bigfoot?
 Yes, a few. We had some. We've had things thrown at us. We've had strange sounds around the camp. Ron heard a morphing scream in the middle of the night, which we were unable to record. Oh yeah, there's a lot of activity up there.
 
 [00:44:54] Art Bell:  
-I have a very, very famous Bigfoot scream that Linda Moulton Howe recorded. I'm sure you guys have heard it, right? Is that a yes?
+I have a very,
+
+[00:44:55] Scott Nelson:  
+Absolutely.
+
+[00:44:55] Art Bell:  
+very famous Bigfoot scream that Linda Moulton Howe recorded. I'm sure you guys have heard it, right? Is that a yes?
 
 [00:45:04] Ron Morehead:  
 I know her. I've heard the scream. I've heard a lot of screams.
@@ -2009,7 +2015,13 @@ Oh hi, Art. It's Rob from Ottawa.
 Yes, sir.
 
 [02:28:06] Caller 11 (Rob):  
-Interesting show, Art. Oh yes. Thanks for coming on, Ron and Scott. You're right, Art. This is a special show because we put in the words "hybrid" into this equation and the words "paranormal." And frankly, I'm embarrassed for Art's audience with that last guy because
+Interesting show, Art.
+
+[02:28:08] Art Bell:  
+Oh yes.
+
+[02:28:09] Caller 11 (Rob):  
+Thanks for coming on, Ron and Scott. You're right, Art. This is a special show because we put in the words "hybrid" into this equation and the words "paranormal." And frankly, I'm embarrassed for Art's audience with that last guy because
 
 [02:28:26] Art Bell:  
 That's all right.

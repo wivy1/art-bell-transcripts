@@ -318,7 +318,13 @@ That's true.
 Yes,
 
 [00:42:08] Linda Moulton Howe:  
-And everybody keeps wanting more and bigger. And you know what I like about this, Lucy? It is back to the sixfold geometry, the sacred geometry, the sixes and the sevens of our most ancient and sacred knowledge, and that may be fundamental to whatever the intent is of this intelligence.
+And everybody keeps wanting more and bigger. And you know what I like about this, Lucy? It is back to the sixfold geometry,
+
+[00:42:17] Lucy Pringle:  
+Yes.
+
+[00:42:18] Linda Moulton Howe:  
+the sacred geometry, the sixes and the sevens of our most ancient and sacred knowledge, and that may be fundamental to whatever the intent is of this intelligence.
 
 [00:42:31] Art Bell:  
 Do the two of you think this is an environmental warning? That's about all we've got time for. Sort of a yes or no for both of you.
@@ -365,8 +371,8 @@ Professor, can you articulate the range of the change possible, both on the hope
 [00:50:48] John Gribbin:  
 Well, this is something I haven't looked at for a long time. It's an area that I worked in about 10 years ago, and what happened was that I didn't stop being interested in it. I stopped working in it when the evidence became compelling because I was interested in the scientific side, and once it was clear that there is a problem there, then it becomes a political issue. And I could have spent my life becoming a politician and doing things in that area, but for various reasons I chose not to. And so I haven't been closely involved in the subject for about 10 years or so. But I follow the figures that come out of people like the World Meteorological Organization and the International Climate people, and it does seem that we're talking about a possible range of increases in temperature during the present century of perhaps up to about five degrees Celsius, which would be a bad, the worst case scenario. And even if things go well, then temperatures will rise and weather patterns will change, but not so drastically.
 
-[00:51:51] John Gribbin:  
-If things don't go so well and we get a five degree Celsius change, people say, Wow, it's not much. So so.
+[00:51:52] Art Bell:  
+If things don't go so well and we get a five degree Celsius change, people say, "Wow, it's not much." So? So what?
 
 [00:52:00] John Gribbin:  
 No, it's not much if you compare you know summer to winter and even you know day to day. You can get changes that sort of size. But what you have to do is to look at this as a long-term change in that the average over the whole year, every year, and compare it with things like the changes that warmed the world out of an ice age about 10,000 years ago, and just I can't quite remember. I think the figure is about three degrees, the average rise in temperature worldwide that made the world change from an ice age to the conditions we live in now is certainly less than what we're talking about. So it's a very big change in terms of the world's natural processes, the ecology, the plants and animals, and so on.
@@ -483,7 +489,13 @@ I haven't seen that particular one. No, I try to keep an open mind on these thin
 Oh, sure.
 
 [01:07:11] John Gribbin:  
-But you know that maybe they aren't. That doesn't mean they all are. It doesn't mean they all aren't. And in fact, I've although it's not in my area, I've used crop circles in a novel that I've written with David Compton, but it's not yet published. We haven't found a publisher for it. Oh. Maybe this will stir up interest and we get somebody to buy the book.
+But you know that maybe they aren't. That doesn't mean they all are. It doesn't mean they all aren't. And in fact, I've although it's not in my area, I've used crop circles in a novel that I've written with David Compton, but it's not yet published. We haven't found a publisher for it. So-
+
+[01:07:25] Art Bell:  
+Oh.
+
+[01:07:26] John Gribbin:  
+Maybe this will stir up interest and we get somebody to buy the book.
 
 [01:07:28] Art Bell:  
 Well, it looks like most of your series is in search of something or another. Do you have a working title on the new book?
@@ -495,7 +507,13 @@ No, we want to get the word time in because it involves time travel as well. So 
 Is there, Professor, work going on that you are aware of now on time travel?
 
 [01:07:53] John Gribbin:  
-Well, there is in the sense that people sit down and work out with you know pencils and papers and computers how things might be done. I'm not aware of anybody who's trying to build a time machine to put it in the that sort of language. But there are people who work with changing time, if you like. You may have seen there have been some stories about slowing down light. That's right. And by passing it through various media and treating it with in different ways.
+Well, there is in the sense that people sit down and work out with you know pencils and papers and computers how things might be done. I'm not aware of anybody who's trying to build a time machine to put it in the that sort of language. But there are people who work with changing time, if you like. You may have seen there have been some stories about slowing down light.
+
+[01:08:15] Art Bell:  
+That's right.
+
+[01:08:16] John Gribbin:  
+And by passing it through various media and treating it with in different ways.
 
 [01:08:21] Art Bell:  
 Yeah, but I'm told actually, Professor, that is almost a parlor trick. That even though, on the one hand, you do in effect slow down light, you really don't.
@@ -978,7 +996,13 @@ Well, I mean, if it didn't look like anything more than a bug spot.
 Well, because the way that cameras use the auto focus is they use sort of either sonar or infrared.
 
 [02:00:35] Art Bell:  
-No, no, no, no, sir. No, sir. But no, what I'm saying is, if you didn't recognize it when you saw this video yourself as the object of interest versus the other ones, your mind must have said to you, "Gee, that looks..."
+No, no, no, no, sir. No, sir. But no, what I'm saying is,
+
+[02:00:38] Caller 3 (Judge Cal):  
+Mm-hmm.
+
+[02:00:38] Art Bell:  
+if you didn't recognize it when you saw this video yourself as the object of interest versus the other ones, your mind must have said to you, "Gee, that looks..."
 
 [02:00:48] Caller 3 (Judge Cal):  
 Oh, absolutely, yeah. It looks like looks freaky, But being with the professional background that I have, I immediately picked up that it was a fluctuation of the auto focus.
@@ -2808,10 +2832,22 @@ Okay.
 And what I guess the way I want to put this to you is, if I had an antenna that was omni-frequency and had limitless gain, would that be special?
 
 [03:22:38] Art Bell:  
-Ah, yes, it certainly would. If you mean it is resonant on all frequencies. Correct. That would indeed be revolutionary. Yes, of course.
+Ah, yes, it certainly would. If you mean it is resonant on all frequencies.
+
+[03:22:44] Caller 29:  
+Correct.
+
+[03:22:45] Art Bell:  
+That would indeed be revolutionary. Yes, of course.
 
 [03:22:48] Caller 29:  
-It would be. Would you care to talk to somebody who's invented such an antenna?
+It would be.
+
+[03:22:49] Art Bell:  
+Yeah.
+
+[03:22:49] Caller 29:  
+Would you care to talk to somebody who's invented such an antenna?
 
 [03:22:53] Art Bell:  
 Well, of course I would.

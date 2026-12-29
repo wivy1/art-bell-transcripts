@@ -1445,7 +1445,13 @@ True. Very good idea.
 The Mormon preparedness program and their community preparedness is just a great example. They helped in the California flooding. There's so many examples where their whole system is just sprung right into action and been a great salvation.
 
 [01:54:08] Art Bell:  
-All right, thank you. Thank you very much. Are you going to write another book? Is this your great work, or where do you go from here, John Philip?
+All right.
+
+[01:54:09] Caller 11:  
+Thank you.
+
+[01:54:09] Art Bell:  
+Thank you very much. Are you going to write another book? Is this your great work, or where do you go from here, John Philip?
 
 [01:54:19] Philip Hoag:  
 Well, actually, our next project, as soon as the ground thaws, we're going to do some video work. We actually want to build a shelter from scratch on video, totally for the layman. We want to dig the hole on video. We want to show them how to pour footings on video and have it a how-to in minute detail on video for the person that wants to build a shelter. So we take them from end to end to end, and a guy that knows nothing and can hardly drive a nail, he can do it himself.
@@ -2746,7 +2752,13 @@ You know, just because you're lazy to put the seat up to push, you know, to pee 
 All right, my friend. Thank you very much. It's true. But I think in the beginning, when they first came out with airbags, there were no warnings that I knew of about children. How about the rest of you? First-time caller line, you're on the air.
 
 [02:42:54] Caller 30 (Tony):  
-Hello. Hello. My name is Tony. I'm calling from Lebanon, Tennessee.
+Hello.
+
+[02:42:55] Art Bell:  
+Hello.
+
+[02:42:55] Caller 30 (Tony):  
+My name is Tony. I'm calling from Lebanon, Tennessee.
 
 [02:42:59] Art Bell:  
 Yes, sir.
@@ -2818,10 +2830,10 @@ Because everyone wants them, but what's so interesting about this new find is th
 Well, that's right. That's what the big argument is right now.
 
 [02:46:49] Caller 31 (Carol):  
-Yeah, now-
+Yeah, now isn't that something?
 
 [02:46:51] Art Bell:  
-Isn't that something?
+Mm-hmm.
 
 [02:46:52] Caller 31 (Carol):  
 Well, thank you for your program.
@@ -3093,16 +3105,16 @@ Not on the air.
 Okay. I just thought I'd inform you. I am enjoying your show very much.
 
 [02:56:34] Art Bell:  
-Thank you, my friend. Take care. West of the Rockies, you're on the air. Hi.
+Thank you, my friend. Take care. West of the Rockies, you're on the air. Hi. Hello.
 
 [02:56:42] Caller 35:  
-Hello, Art.
+Hi, Art.
 
 [02:56:42] Art Bell:  
 Yes.
 
 [02:56:43] Caller 35:  
-Hi. I'm sorry, feel like crap.
+Hi. I'm sorry you feel like crap.
 
 [02:56:46] Art Bell:  
 Yeah, that's the way. You know, sometimes. I mean.
@@ -3195,10 +3207,16 @@ Let me hear it.
 Radio show hosts have come and gone, but this one has his own true song. Speakers come from near and far. Some try to stop him and bar the information tried and true. We listen faithfully always to you. Bizarre and different, true and some sad. Honesty endeavored, we're always glad. Keep on sending all you can, informed, understood all over the land. No one can keep you away from us. Info we need is your and our plus. Positive, interesting, truthful news. Anyone who listens has to choose. It's free will, free choice to understand. Give out the word and we will stand. Voices echoing in the night. We thank you for making it right. Keep on going, don't ever stop. Truth will reign no matter what. We are out here listening only too well. We believe in you, Art. Keep giving them hell.
 
 [02:58:33] Art Bell:  
-That's fine. Thank you. Thank you very much. Not all of what you hear on this program is truth. Some of it may be total BS. I don't know. What I try to do is present an interesting program, all right? An interesting program, an entertaining program, sometimes an informative program, one that will make you think. But it's going to be all manner of things. I don't like being stuck on any single topic. I like variety. Mama said it was the spice of life. Wildcard line, you're on the air, huh?
+That's fine. Thank you. Thank you very much. Not all of what you hear on this program is truth. Some of it may be total BS. I don't know. What I try to do is present an interesting program, all right? An interesting program, an entertaining program, sometimes an informative program, one that will make you think. But it's going to be all manner of things. I don't like being stuck on any single topic. I like variety. Mama said it was the spice of life. Wildcard line, you're on the air. Hi.
 
 [02:59:19] Caller 36 (DJ):  
-Well, hello, Art. Hello, long time no talk to.
+Well, hello, Art.
+
+[02:59:20] Art Bell:  
+Hello.
+
+[02:59:21] Caller 36 (DJ):  
+Long time no talk to.
 
 [02:59:23] Art Bell:  
 Really?
@@ -3618,10 +3636,10 @@ Sir, are you? Answer the question. Are you familiar with the SS-18?
 Not in detail.
 
 [03:10:40] Art Bell:  
-Oh, that's too bad. Because if you were, you couldn't possibly make the kind of statement you're making. These are missiles with multiple reentry warheads designed to take our cities out, and they're still there. So don't feed me this. There's no threat, baloney. Wildcard line, you're on the air.
+Oh, that's too bad. Because if you were, you couldn't possibly make the kind of statement you're making. These are missiles with multiple reentry warheads designed to take our cities out, and they're still there. So don't feed me this. There's no threat, baloney. Wildcard line, you're on the air. Hi.
 
 [03:11:01] Caller 43:  
-Hi. Hi, Art. About your condition, you might possibly have strep throat. I don't think you've considered that, but a lot of people, including me in L.A., caught this.
+Hi, Art. About your condition, you might possibly have strep throat. I don't think you've considered that, but a lot of people, including me in L.A., caught this.
 
 [03:11:09] Art Bell:  
 Well, I might have strep throat.

@@ -59,7 +59,13 @@ Yes.
 Of the one you and your wife had, what did you see?
 
 [00:06:51] R. Leo Sprinkle:  
-In the 56 sighting, we were returning from Denver, looking over the valley of Boulder, Colorado, and the sun had set and the sky was beginning to darken. And we saw what we thought was an evening star, a planet, over the Flatirons, the Rocky Mountain foothills. But it began to move, and so I stopped the car. We watched. My wife, Marilyn, remembers it as moving back and forth like a pendulum. I remembered it more of a falling leaf kind of pattern. And as we watched, as we got out and looked at it, we saw that it now was below the Flatirons, not above, and so it wouldn't be a planet or a star. No. And yet it wasn't a helicopter. We couldn't hear any sound and no airplane, and so it was a strange object or light that hovered and then moved, hovered, moved. If it were over the town, as I imagined, to be about the size of a helicopter. If it were against the foothills, it'd be huge, like the university building. Whatever it was, puzzled and fascinated me, and I thought that people around-I could see car lights turning on down below. I could hear car horns. I thought there must be other people who were witnessing what we were seeing.
+In the 56 sighting, we were returning from Denver, looking over the valley of Boulder, Colorado, and the sun had set and the sky was beginning to darken. And we saw what we thought was an evening star, a planet, over the Flatirons, the Rocky Mountain foothills. But it began to move, and so I stopped the car. We watched. My wife, Marilyn, remembers it as moving back and forth like a pendulum. I remembered it more of a falling leaf kind of pattern. And as we watched, as we got out and looked at it, we saw that it now was below the Flatirons, not above, and so it wouldn't be a planet or a star.
+
+[00:07:38] Art Bell:  
+No.
+
+[00:07:39] R. Leo Sprinkle:  
+And yet it wasn't a helicopter. We couldn't hear any sound and no airplane, and so it was a strange object or light that hovered and then moved, hovered, moved. If it were over the town, as I imagined, to be about the size of a helicopter. If it were against the foothills, it'd be huge, like the university building. Whatever it was, puzzled and fascinated me, and I thought that people around-I could see car lights turning on down below. I could hear car horns. I thought there must be other people who were witnessing what we were seeing.
 
 [00:08:15] Art Bell:  
 Right?
@@ -212,7 +218,13 @@ The psychological evidence is overwhelming. The biological evidence is overwhelm
 I'm really, I really like the title of your book, "Soul Samples." Why do you decide to call it? Where did that come from? "Soul Samples."
 
 [00:26:07] R. Leo Sprinkle:  
-It came from an event that was interesting. A guy named Keith Thompson who wrote a book, "Angels and Aliens," or "Aliens and Angels," he was interviewing me about the theme of his book that those entities that we call aliens, those entities that we call angels, are sometimes the same. Yes. Depending upon which history and which culture.
+It came from an event that was interesting. A guy named Keith Thompson who wrote a book, "Angels and Aliens," or "Aliens and Angels," he was interviewing me about the theme of his book that those entities that we call aliens, those entities that we call angels, are sometimes the same.
+
+[00:26:30] Art Bell:  
+Yes.
+
+[00:26:31] R. Leo Sprinkle:  
+Depending upon which history and which culture.
 
 [00:26:33] Art Bell:  
 Yes.
@@ -434,10 +446,10 @@ That's right. It has a close relationship to UFOs because you just sort of don't
 Yes, I've had that experience many times when I started talking about my own UFO experiences with other researchers. Where they would say, "Oh, Leo, don't talk about that." So because you lose your credibility, and I think, well, which is more important, credibility or integrity? And I think that our whole society is going through that struggle now.
 
 [00:47:49] Art Bell:  
-Credibility or integrity? Yeah, I guess it really does. It really does come down to that, doesn't it? Yes,
+Credibility or integrity? Yeah, I guess it really does. It really does come down to that, doesn't it? Credibility-
 
 [00:47:57] R. Leo Sprinkle:  
-Allen Hynek had a nice statement in the 1979 conference in Brazil. He said that physicists are faced with the paradox that light is both particle and wave. And he said UFO researchers are faced with the paradox that flying saucers are both physical and psychical, so that the psychic phenomena is just as important as the physical phenomenon. And that, to me, was so instructive. And yet, some of his own followers have continued to emphasize the physical aspects of flying saucers and don't want to deal with the psychical aspects. But I think they're just as powerful and just as important.
+Yes, Allen Hynek had a nice statement in the 1979 conference in Brazil. He said that physicists are faced with the paradox that light is both particle and wave. And he said UFO researchers are faced with the paradox that flying saucers are both physical and psychical, so that the psychic phenomena is just as important as the physical phenomenon. And that, to me, was so instructive. And yet, some of his own followers have continued to emphasize the physical aspects of flying saucers and don't want to deal with the psychical aspects. But I think they're just as powerful and just as important.
 
 [00:48:39] Art Bell:  
 Well, we're probably never going to get Across the barrier until we begin looking in a different way toward the psychic aspect of this whole thing. I had always hoped in the early years that the physical would be the way. You know, hard science. We'd get a signal from another planet.
@@ -476,10 +488,10 @@ Yes. Well, that alluded, of course, at the end to the concept of a federation of
 And wasn't it marvelous that the scientist came back only with her experience, and she didn't have any physical evidence?
 
 [00:51:04] Art Bell:  
-That's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from getting a seat on the first trip.
+That's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from getting a seat on the first trip. That's incredible. Absolutely incredible.
 
-[00:51:18] R. Leo Sprinkle:  
-That's incredible. Absolutely. And this is what Carl Sagan would do, play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful.
+[00:51:17] R. Leo Sprinkle:  
+And this is, this is what Carl Sagan would do, play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful.
 
 [00:52:03] Art Bell:  
 Mm-hmm. I interviewed probably for more hours than anybody else in the media, Colonel Corso. You know, I sat down on the air for maybe a total of 12 to 15 hours on the air with him.
@@ -691,10 +703,16 @@ With the accounts of medical, yeah, medical experimentation, yeah, that kind of 
 Yes, but there are other experiences besides the greys and besides the negative ETs. There's a nice little book by Dr. Bill Baldwin called "CE6 Encounters with Alien Negative Aliens," and his work is releasing people from those kinds of experiences, those kind of relationships.
 
 [01:16:35] Art Bell:  
-So then, you don't disagree that there may be some races that are not necessarily that don't have our best interests in mind.
+So then, you don't disagree that there may be some races that are not necessarily-
+
+[01:16:41] R. Leo Sprinkle:  
+Oh yes.
+
+[01:16:41] Art Bell:  
+That don't have our best interests in mind, put it that way.
 
 [01:16:43] R. Leo Sprinkle:  
-Oh yes. That don't have our best interests in mind. Oh yeah, there are. But you see, if you look at it, just like going down the street, you can turn toward a policeman or you can turn toward a thug in the alley. And the question is, why are some people headed down the alley and why are some people walking down the street?
+Oh yeah, there are. But you see, if you look at it, just like going down the street, you can turn toward a policeman or you can turn toward a thug in the alley. And the question is, why are some people headed down the alley and why are some people walking down the street?
 
 [01:16:58] Art Bell:  
 We're at the top of this hour. Do you want to stick around, answer a few phone questions?
@@ -1398,7 +1416,13 @@ Yes, he was.
 And about God. Oh,
 
 [02:04:07] Art Bell:  
-By the way, tomorrow night you're going to want to be here because tomorrow night I'm going to have a very, very, very, very interesting lady on who worked with the late Father Malachi Martin. Oh. Oh yes, and she's Kathleen Keating, and she's written a book called A Final Warning, The Final Warning. And it's all about the kind of stuff that Malachi talked about. It should be a really interesting program.
+By the way, tomorrow night you're going to want to be here because tomorrow night I'm going to have a very, very, very, very interesting lady on who worked with the late Father Malachi Martin.
+
+[02:04:20] Caller 7 (Rob):  
+Oh.
+
+[02:04:21] Art Bell:  
+Oh yes, and she's Kathleen Keating, and she's written a book called A Final Warning, The Final Warning. And it's all about the kind of stuff that Malachi talked about. It should be a really interesting program.
 
 [02:04:36] Caller 7 (Rob):  
 Yeah, he's a wonderful man. He's done a lot.

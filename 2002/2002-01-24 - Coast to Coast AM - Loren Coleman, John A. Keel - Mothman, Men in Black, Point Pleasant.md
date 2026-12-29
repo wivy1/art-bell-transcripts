@@ -710,10 +710,10 @@ Do you think there's a relationship between those and the lights we talked about
 I think they're all interrelated.
 
 [01:09:43] Art Bell:  
-How
+Oh.
 
 [01:09:43] John A. Keel:  
-I don't know, but I sort of discarded the theory that they were from outer space because there's so many of them, and it goes back so far. The history goes back so far.
+How, I don't know, but I sort of discarded the theory that they were from outer space because there's so many of them, and it goes back so far. The history goes back so far.
 
 [01:09:57] Art Bell:  
 The one distinctive thing about Mothman seems to be the description of blood red eyes, right?
@@ -2096,10 +2096,10 @@ Go right ahead.
 Okay, me and my friends were hanging out in the woods. Like we went back there to party, because it was like the only woods in Norfolk, and it was really secluded and stuff. And I mean, a bunch of us, we were on like some drugs and stuff. So, and I was just
 
 [02:37:48] Art Bell:  
-You know right away that doesn't add.
+You know right away that doesn't add to your story.
 
 [02:37:50] Caller 7:  
-I know, but we were just hanging out, and I started to seclude myself from the rest of the group, and we were all hanging out like on this deck, and there was like six or seven of us, and I started to just stare off into blank empty space because like, that's just what I felt like doing because I was on drugs, and
+I know, I know, right. But we were just hanging out, and I started to seclude myself from the rest of the group, and we were all hanging out like on this deck, and there was like six or seven of us, and I started to just stare off into blank empty space because like, that's just what I felt like doing because I was on drugs, and
 
 [02:38:12] Art Bell:  
 May we ask which drugs?

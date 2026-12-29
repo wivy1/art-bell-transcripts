@@ -2612,7 +2612,13 @@ Yeah.
 And then when they arrived, they found him. He was yelling so loud that the neighbors called to complain, not knowing that he was calling the 911 people. So they called to complain about a noise disturbance, and that's how they found the guy.
 
 [01:34:38] Art Bell:  
-I could occasionally make out the word truck, and that was about it.
+I could occasionally make out the word truck, and that was
+
+[01:34:42] Leland Gregory:  
+Yes.
+
+[01:34:42] Art Bell:  
+And that was about it.
 
 [01:34:43] Leland Gregory:  
 Yeah, well, he was a very drunk Mexican.

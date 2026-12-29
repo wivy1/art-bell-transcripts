@@ -864,10 +864,10 @@ Well, the only thing that's going to help is if we, now realizing this danger, c
 Manipulate, you know, Mike in Utah says not all genetic mutations are bad. It seems like many could actually improve the viability of the Y chromosome. How do you take that into account?
 
 [01:32:34] Bryan Sykes:  
-Quite right. Not all mutations are bad, but and I you'll probably find that some mutations on Y chromosomes have helped to boost fertility, but most mutations are damaging, and it would and I think the number of bad mutations for the reasons you know that the Y chromosome is always contained, always restrained to the testes of germ line cells of men. Will eventually will overtake the occasional good mutation that results as a
+Quite right. Not all mutations are bad, but and I you'll probably find that some mutations on Y chromosomes have helped to boost fertility, but most mutations are damaging, and it would and I think the number of bad mutations for the reasons you know that the Y chromosome is always contained, always restrained to the testes of germ line cells of men. Will eventually will overtake the occasional good mutation that results as a- because of that.
 
-[01:33:14] Art Bell:  
-Because of that. So this battle is ongoing. The deterioration is ongoing, and you suggest it will be a linear deterioration until finally the end, out at 100,000, 125,000 years, whatever.
+[01:33:16] Art Bell:  
+Hmm. So this battle is ongoing. The deterioration is ongoing, and you suggest it will be a linear deterioration until finally the end, out at 100,000, 125,000 years, whatever.
 
 [01:33:31] Bryan Sykes:  
 Well, that's if the world lasts that long, of course.

@@ -499,11 +499,17 @@ All right, but look, I will say this in their defense: the nakedness seems to be
 [00:43:52] Cody Lundin:  
 Right? Let's talk about Naked and Afraid, Butte, Montana, in January.
 
-[00:43:58] Art Bell:  
-They're dead. Well, they're dead.
+[00:43:57] Art Bell:  
+Um.
 
-[00:44:01] Cody Lundin:  
-Yeah, right. So those shows and the show Survivor. There's a reason they're always filmed in temperate regions because the biggest causes of death are lack of thermoregulation, either hypothermia, the body core temperature drops below 98.6 degrees Fahrenheit, 37 degrees Celsius, or hyperthermia when it climbs up. So when you take away the two biggest causes of death in outdoor survival. You can just have all the time you want, sit under the coconut tree, arguing and bickering, and trying to catch the rat with your hair or whatever. Do you see what I'm getting at?
+[00:43:59] Cody Lundin:  
+They're dead.
+
+[00:43:59] Art Bell:  
+Well, they're dead, yeah.
+
+[00:44:00] Cody Lundin:  
+So the- Right. So those shows and the show Survivor. There's a reason they're always filmed in temperate regions because the biggest causes of death are lack of thermoregulation, either hypothermia, the body core temperature drops below 98.6 degrees Fahrenheit, 37 degrees Celsius, or hyperthermia when it climbs up. So when you take away the two biggest causes of death in outdoor survival. You can just have all the time you want, sit under the coconut tree, arguing and bickering, and trying to catch the rat with your hair or whatever. Do you see what I'm getting at?
 
 [00:44:36] Art Bell:  
 I do, but I mean it's still tough. I mean they are starving. A lot of them never do catch anything worth any protein at all in 21 days, and you know 35 pounds gone, boom.
@@ -1487,7 +1493,13 @@ We'll see what happens. But my whole thing is, is you know I know people that th
 The stew pot, okay. Well, I can't top that. I mean, if you're going to turn them into protein,
 
 [01:52:13] Cody Lundin:  
-Let me ask you something, Art. Push comes to shove. Would you eat someone? Be honest.
+Let me ask you something, Art. Push comes to shove. Would you eat someone?
+
+[01:52:18] Art Bell:  
+Um.
+
+[01:52:20] Cody Lundin:  
+Be honest.
 
 [01:52:22] Art Bell:  
 I- I-
@@ -1786,10 +1798,10 @@ Now, see, you got California to the west, LA. Well, you could imagine an earthqu
 Absolutely. Yeah, I get it.
 
 [02:11:38] Art Bell:  
-I mean, there is no more of a danger than other people, other
+I mean, there is no more of a danger than other people.
 
 [02:11:43] Cody Lundin:  
-Unprepared people.
+Other unprepared people.
 
 [02:11:44] Art Bell:  
 Yeah, yeah, yeah, exactly.

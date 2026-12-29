@@ -1568,7 +1568,7 @@ And I see the Bureau of Land Management running through the United States, perfe
 I would like to run this by you. I have a little pet theory that I talk about all the time in the show, as it relates to social, political, economic matters. I call it the quickening. It seems to me as though we have entered, and that's not a religious necessarily. A maybe it is. I don't know. It's just a pet phrase of mine. I've noticed doing this show now for what 11, 12 years that events are accelerating at an ever increasing pace. Now, your area is money, monetary matters, and so forth. Would you say that economically we are at the moment quickening?
 
 [02:15:10] Andrew Gause:  
-Various do, yeah, our, yes, the quickening. Mind if I use that?
+Very astute. Yep, our, our, yes, the quickening. Mind if I use that?
 
 [02:15:17] Art Bell:  
 No, I don't mind a bit. No,

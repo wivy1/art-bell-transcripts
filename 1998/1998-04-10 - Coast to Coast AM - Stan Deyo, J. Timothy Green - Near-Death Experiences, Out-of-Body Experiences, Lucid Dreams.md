@@ -665,10 +665,10 @@ Yeah. Actually, there's a wonderful study by two psychiatrists at the University
 So ecstasy, an interesting term for it. In other words, any time for whatever reason that you're out of your body, you're experiencing ecstasy.
 
 [01:13:28] J. Timothy Green:  
-You experience ecstasy as I'm defining it, which is the that is we usually when we think of ecstasy, we think of it in emotional terms, but the ancients used the word ecstasy as when they used it, they were thinking of the out-of-body experience. It's a very interesting thing because 95% of cultures believe in out-of-body experiences that they occur sometime, either during sleep or during trauma or something. You know, our culture up until the last couple of decades, we probably anybody who said they had an out-of-body experience was probably told they were crazy, and yet it is it happens very, very frequently. In fact, probably somewhere between 1 in 10 and 1 in 4 people during the course of their lifetime will have an out-of-body experience. 1 in 20 people will say that they can have out-of-body experiences at will, which is absolutely remarkable and it's remarkable, and it's
+You experience ecstasy as I'm defining it, which is the that is we usually when we think of ecstasy, we think of it in emotional terms, but the ancients used the word ecstasy as when they used it, they were thinking of the out-of-body experience. It's a very interesting thing because 95% of cultures believe in out-of-body experiences that they occur sometime, either during sleep or during trauma or something. You know, our culture up until the last couple of decades, we probably anybody who said they had an out-of-body experience was probably told they were crazy, and yet it is it happens very, very frequently. In fact, probably somewhere between 1 in 10 and 1 in 4 people during the course of their lifetime will have an out-of-body experience. 1 in 20 people will say that they can have out-of-body experiences at will, which is absolutely remar- and it's absolutely amazing thing.
 
 [01:14:30] Art Bell:  
-Absolutely amazing thing. Have you done it?
+Have you done it?
 
 [01:14:31] J. Timothy Green:  
 Well, what I did, I learned the art of lucid dreaming, which is you become conscious within the dream state. And now it took me three months of really of studying.
@@ -953,10 +953,10 @@ I think that that is what people
 Call the soul.
 
 [01:38:46] J. Timothy Green:  
-Throughout history, have described as your soul.
+Throughout history, have described as your soul, yes.
 
 [01:38:50] Art Bell:  
-Yes. Okay, then I'm going to hit you with a couple of hard questions here, and they are as follows. Here's somebody who's faxing: “Art, have to vote with you on the side of personal fear when faced with the aspect of loss of control. Plus, who are you going to run into out there? I think I could work through the control issues, but what about those boogeymen?” Now, now there are many many people who have moved into the realms that you have talked about, who have encountered non-human entities.
+Okay, then I'm going to hit you with a couple of hard questions here, and they are as follows. Here's somebody who's faxing: “Art, have to vote with you on the side of personal fear when faced with the aspect of loss of control. Plus, who are you going to run into out there? I think I could work through the control issues, but what about those boogeymen?” Now, now there are many many people who have moved into the realms that you have talked about, who have encountered non-human entities.
 
 [01:39:25] J. Timothy Green:  
 Well, I will say this. For instance, my teacher Michael Harner, who has had 40 years of experience in shamanism, says he has never found evil in these realms.

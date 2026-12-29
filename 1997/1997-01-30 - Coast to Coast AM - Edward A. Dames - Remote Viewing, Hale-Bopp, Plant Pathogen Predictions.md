@@ -332,7 +332,13 @@ Those are fun projects for us.
 Fun, huh? Well, so you're saying you've not said this before. The alien autopsy is a fake.
 
 [00:36:48] Ed Dames:  
-It's a total hoax. It's kind of a cheesy hoax. It's a sack nylon and polypropylene and some other things. Wow. And it's it has in it a pump and circulating water. It's kept inflated by water. So when you cut it, it leaks. And there's a hose that runs up the under the table and through the back. That's
+It's a total hoax. It's kind of a cheesy hoax. It's a sack nylon and polypropylene and some other things.
+
+[00:36:58] Art Bell:  
+Wow.
+
+[00:36:59] Ed Dames:  
+And it's it has in it a pump and circulating water. It's kept inflated by water. So when you cut it, it leaks. And there's a hose that runs up the under the table and through the back. That's
 
 [00:37:12] Art Bell:  
 When did when did you do this one?
@@ -1870,7 +1876,13 @@ Okay. Well, I just I didn't know if that would be a possibility, and the other w
 I know.
 
 [02:26:23] Caller 10:  
-Well, it talks about how there is a law to life, like there's a law to everything else, like aerodynamics. There's a law to everything. Yes. We've denied this law of life, and humans have made enemies with the earth.
+Well, it talks about how there is a law to life, like there's a law to everything else, like aerodynamics. There's a law to everything.
+
+[02:26:30] Art Bell:  
+Yes.
+
+[02:26:31] Caller 10:  
+We've denied this law of life, and humans have made enemies with the earth.
 
 [02:26:35] Art Bell:  
 Well, I think that's about what Ed is saying, is
@@ -1888,7 +1900,13 @@ All I can hark back upon is the idea of being anthropocentric. We fail to realiz
 Well, that sure does sound Native American. But I've always rather embraced it myself. West of the Rockies, you're on the air. Hello.
 
 [02:27:30] Caller 11 (Dale):  
-Good evening, Art. This is Dale from Billings. I have a couple questions. Sure. And unrelated. The first is, Mr. Dames talked about remote viewing. For Mr. Kramer, I was wondering if he locates his body. Is there any way he can locate his soul? And on the other hand, I'm a farmer too, and I'm curious as to after this virus or whatever it is plays itself out, will the seeds I still have in storage storage will they still be viable?
+Good evening, Art. This is Dale from Billings. I have a couple questions.
+
+[02:27:34] Art Bell:  
+Sure.
+
+[02:27:34] Caller 11 (Dale):  
+And unrelated. The first is, Mr. Dames talked about remote viewing. For Mr. Kramer, I was wondering if he locates his body. Is there any way he can locate his soul? And on the other hand, I'm a farmer too, and I'm curious as to after this virus or whatever it is plays itself out, will the seeds I still have in storage storage will they still be viable?
 
 [02:27:55] Art Bell:  
 Oh, that's a good question. Seeds in storage, Ed. We better roll over it one more time. There is an object attached, you say, to Hale-Bopp.
@@ -2632,7 +2650,13 @@ On the other hand, the Carlos Diaz plasma ship...
 Yeah.
 
 [03:08:31] Ed Dames:  
-Is not a ship at all. It is a projection from a very deep part of from a very distant part of our galaxy. It is a projection through space time. It's an opening through space time, a twisted, contorted opening that people call a vehicle, and yet it's as much a vehicle as a spotlight shining on the clouds. Is it alien induced? You bet. On the other side is a very strange set of creatures. So this is the kind of things you run into, and you have to put it into context. Each frame, each different event has its own contextual information.
+Is not a ship at all. It is a projection from a very deep part of from a very distant part of our galaxy. It is a projection through space time. It's an opening through space time, a twisted, contorted opening that people call a vehicle, and yet it's as much a vehicle as a spotlight shining on the clouds.
+
+[03:08:51] Caller 25:  
+Uh-huh.
+
+[03:08:52] Ed Dames:  
+Is it alien induced? You bet. On the other side is a very strange set of creatures. So this is the kind of things you run into, and you have to put it into context. Each frame, each different event has its own contextual information.
 
 [03:09:05] Caller 25:  
 Well, on the next time you're on Art's show, can you get up a artistic rendition of the inside of an alien that you've remotely viewed?

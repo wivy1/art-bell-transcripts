@@ -3659,7 +3659,7 @@ Yeah.
 That sounds like a classic near-death experience. Something happened to your physical body.
 
 [03:24:59] Art Bell:  
-Yeah, but but we're talking black tunnel here, not-
+Yeah, but no, but we're talking black tunnel here, not-
 
 [03:25:02] Albert Taylor:  
 Right.

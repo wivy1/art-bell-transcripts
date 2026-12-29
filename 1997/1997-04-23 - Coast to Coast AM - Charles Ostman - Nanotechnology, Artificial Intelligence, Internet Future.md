@@ -472,10 +472,10 @@ Well, only because now you have certain thermodynamic problems. You can only etc
 Okay, and they already actually have that thermal runaway with even 200 megahertz.
 
 [00:48:41] Charles Ostman:  
-Oh yeah, no, if you don't cool these chips, they don't work. And this is where superconductivity comes
+Oh yeah, no, if you don't cool these chips, they don't work. And this is where superconductivity comes in, by the way.
 
 [00:48:46] Art Bell:  
-Into play. That was my next question. In other words, could that be the next leap?
+That's- that was my next question. In other words, could that be the next leap?
 
 [00:48:50] Charles Ostman:  
 That is an intermediary step, and it's already being done now. And this is where nanotechnology comes in, by the way. But once again, we're getting ahead of ourselves. Forgive me. Now, I feel this is your show, and I don't want to do this. But I'm just trying to make sure that we haven't left a crucial rung in this ladder. Because just to get back to the net part, and I'm trying to explain the financial and sort of business strategy interest in why this is going to be done. We talked about entertainment and experiential conveyance as a sort of a new industry. We talked about the strategic applications of synthetic functions and engineering rendering as a process that I would pay money to have access to because it makes me a more powerful player in the new competitive business arena of the virtual terraform. You talked about a virtual asset-based commodity socio-economic system, where the things that have the highest valuation actually are the intangibles, if you will, the components of this virtual terraform. And then you asked me, you said, "Well, Charles, what about how fast or how smart of a box do I have at home?" This is where it gets interesting, because I submit to you, this is what I thought to say before the break came on, that the boundary between what you have at your home and the much larger intelligence out there that becomes ever more transparent. What you really end up with is, as I said earlier, an intelligent orifice, a local orifice as its local intelligence, that can handle very compelling delivery mechanisms. Right, so you have wonderful graphics and wonderful sound and very smart sensory systems, and all the kind of stuff that allows the interface between you and it much more compelling. But the reality is that you have this huge, and I mean, infinitely scalable functionality matrix out there, and all you really want is connection to it. And so the stuff that makes that connection process as what's being solved now. And the earlier point that I was trying to make earlier isn't so much how much pipe space we have, but it's how much fiber space there is. It's enormous amounts of fiber space. It's beyond ridiculous how much is unused even right now. It's the routers and the switchers. The telcos are panicking. I just went to a conference called the ACM 97 conference a few weeks ago, and in fact there I saw William Perry, Secretary of Defense, give this speech, followed by Brenda Laurel, which was pretty interesting combination. Followed by the name of Dr. Maurice, who is a very well-known educational specialist. Followed by the Commissioner of the SEC, all who gave very compelling but completely different perspective viewpoints of the same sort of agenda with multiple facets.
@@ -658,7 +658,7 @@ You paint on a solar collector?
 In a sense, yes. In other words, you buy the material, prefabricated. It comes in a roll, but it's a gel-like material that's simply applied to a surface, and it is in a sense a fluid before it's applied. Now he proved that a non-crystalline material could behave like a semiconductor. From that sort of first step, it was also theorized that perhaps there could be non-crystalline superconductors, and this is where Dr. Chu's work over here at Stanford came in. And now there's a whole class of rare earth doped ceramics that are non-crystalline substrates. They contain little nanocrystals, if you will, that are connected to each other, but it's still residing in a non-crystalline substrate, and yet they're very.
 
 [01:04:21] Art Bell:  
-We are so far out for me. I'm losing this. What is it you're saying? This is
+You are so far out for me. I'm losing this. Oh, what is it you're saying this is?
 
 [01:04:26] Charles Ostman:  
 What I'm saying is that using nanotechnology, one can invent a material to respond to an engineering requirement. And I'll give you an example. There is a new class of material called fullerenes. Fullerenes are cages of carbon. They look like little balls, little soccer balls. Although they come in tubes now and other configurations and so on. It was invented by Dr. Smalley at Rice University. But now there's a whole bunch of companies actually producing these as a commercial product. Why would you want to do this? Because once you have these little cages of carbon, you can then put elements and/or molecules and other materials inside the cages of carbon, and then you can bind these cages together and invent a new matrix, a material that would never form under natural conditions, or with traditional solutions.
@@ -1903,13 +1903,19 @@ Well, even now, I mean, everything from the Clipper chip to all kinds of nonsens
 Stuff. Yes, sir.
 
 [02:05:47] Charles Ostman:  
-Well, there's a lot more to fractal compression than compressing compressing an image. Converting something into a fractal set actually allows you to store a series of equations, which themselves can be examined for certain types of key points, without actually looking at the image itself, therefore it's a encrypting as well as a content addressable data streaming
+Well, there's a lot more to fractal compression than compressing compressing an image. Converting something into a fractal set actually allows you to store a series of equations, which themselves can be examined for certain types of key points, without actually looking at the image itself, therefore it's a encrypting as well as a content addressable
+
+[02:06:06] Art Bell:  
+Oh.
+
+[02:06:06] Charles Ostman:  
+data streaming process.
 
 [02:06:07] Art Bell:  
-Process. Absolutely, and it has
+Ab- absolutely.
 
 [02:06:09] Charles Ostman:  
-That very interesting properties. So the point being,
+And it has v- very interesting properties. So the point being,
 
 [02:06:12] Art Bell:  
 Anyway, they came to you and asked you.

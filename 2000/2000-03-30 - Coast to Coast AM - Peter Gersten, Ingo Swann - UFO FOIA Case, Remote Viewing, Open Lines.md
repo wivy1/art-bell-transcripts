@@ -785,7 +785,7 @@ Oh, I thought that was your radio.
 No, that's some other completely separate conversation going on. Are you hearing it as well?
 
 [00:56:26] Ingo Swann:  
-Yes. Weekly. It's best. It's best.
+Yes. Weakly. It's best. It's best.
 
 [00:56:33] Art Bell:  
 That's really weird.
@@ -1508,16 +1508,16 @@ Well, then let's make them earn their money. So, if you would like either one of
 But that's not true.
 
 [01:51:06] Art Bell:  
-Well, according to some people, it is.
+Well, according to some people, it is. And they-
 
 [01:51:09] Ingo Swann:  
-Well, I know. I mean, Freud and Jung noticed that this in the presence of teenage girls.
+Well, I know. I mean, Freud and Jung noticed that this in the presence of teenage girls, and-
 
-[01:51:19] Art Bell:  
-And are you hearing that, Ingo?
+[01:51:21] Art Bell:  
+Are you hearing that, Ingo?
 
 [01:51:22] Ingo Swann:  
-Yeah, yes, they're back.
+Yes, yes, they're back.
 
 [01:51:26] Art Bell:  
 Unbelievable.
@@ -1538,16 +1538,22 @@ I know.
 But parents who have a disturbed daughter or a teenager would likely take them to a shrink and say, you know, fix this, and that's why it's more visible there.
 
 [01:53:14] Art Bell:  
-So, sexual energy then is immediately transferable in a psychic manner, or can be detected very easily, easily psychically. Or,
+So, sexual energy then is immediately transferable in a psychic manner, or can be detected very easy- easily psychically, or-
 
 [01:53:32] Ingo Swann:  
 Well, haven't you ever detected somebody's vibes, sex vibes?
 
 [01:53:36] Art Bell:  
-Oh yes. Oh yes.
+Oh yes.
 
-[01:53:38] Ingo Swann:  
-I mean, this is the point I make. Here is here's the tip of an iceberg about psychoenergetics. You know, if there's one thing that can't be accounted for in materialistic terms, and that same thing can be picked up by just about everybody, it's sexual energies. And it's just this is the one common thing that everybody, most people share in common, but it's never been researched. In fact, researchers who've embarked upon it have usually been burned at the stake, so to speak.
+[01:53:37] Ingo Swann:  
+Oh yes. I mean, this is the point I make.
+
+[01:53:39] Art Bell:  
+Of course.
+
+[01:53:40] Ingo Swann:  
+Here is here's the tip of an iceberg about psychoenergetics. You know, if there's one thing that can't be accounted for in materialistic terms, and that same thing can be picked up by just about everybody, it's sexual energies. And it's just this is the one common thing that everybody, most people share in common, but it's never been researched. In fact, researchers who've embarked upon it have usually been burned at the stake, so to speak.
 
 [01:54:12] Art Bell:  
 Well, wouldn't most medical doctors say it's something that's given off? What do they call them? Hormones,

@@ -563,10 +563,10 @@ Any guesses about that?
 Waking me up. Waking me up.
 
 [01:07:59] Art Bell:  
-Waking you up. Now, what?
+Waking you up.
 
-[01:08:03] Brad Steiger:  
-And this, this again, I shall never forget. My wife remained asleep, but it was her mouth that moved, and a voice came from her, a kind of metallic voice that said, "Don't be afraid. We won't hurt you."
+[01:08:01] Brad Steiger:  
+Now, what- and this, this again, I shall never forget. My wife remained asleep, but it was her mouth that moved, and a voice came from her, a kind of metallic voice that said, "Don't be afraid. We won't hurt you."
 
 [01:08:26] Art Bell:  
 Yeah, yeah, yeah.
@@ -1331,10 +1331,7 @@ I call it technology, but you know, not technology as we know it.
 No, no. Or he tapped in, as we're just talking, to that great unconscious which has all secrets.
 
 [01:57:10] Art Bell:  
-Oh, yeah.
-
-[01:57:11] Art Bell:  
-That's right.
+Oh, yeah. That's right.
 
 [01:57:12] Brad Steiger:  
 But he did it.
@@ -1442,7 +1439,25 @@ And you'd probably end up getting beaten to death.
 Well, I wouldn't care for that.
 
 [02:00:45] Art Bell:  
-Right. Well, you know, in the coming hour, I'm sure we're going to get some calls on this, on the giants, on the subject of the giants, and perhaps also on these balls of light and energy and whatever in these openings that continually appear.
+Mm-hmm. All right. Well, you know, in the coming hour, I'm sure we're going to get some calls on this, on the giants, on the subject of the giants, and perhaps also on these balls of light and energy and-
+
+[02:00:59] Brad Steiger:  
+Mm-hmm.
+
+[02:01:00] Art Bell:  
+Whatever in-
+
+[02:01:00] Brad Steiger:  
+Mm-hmm.
+
+[02:01:01] Art Bell:  
+These openings-
+
+[02:01:01] Brad Steiger:  
+Mm-hmm.
+
+[02:01:01] Art Bell:  
+That continually appear.
 
 [02:01:02] Brad Steiger:  
 Right.
@@ -2423,7 +2438,7 @@ Well, yeah, I would say so.
 Oh, you do. So, as interview style or
 
 [02:44:45] Brad Steiger:  
-Yes.
+Yes, yes.
 
 [02:44:46] Art Bell:  
 Oh well, that makes it even more interesting.

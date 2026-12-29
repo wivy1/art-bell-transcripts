@@ -1456,13 +1456,7 @@ What would you do, caller?
 I have no idea, but I'm just thinking. You know, if they wanted him, they took it. You know, if they took him out, you know, in six months, this is all going to be forgotten. Whether the you know there's going to be nothing to prove one way or another.
 
 [01:18:28] Art Bell:  
-Well, that's why we thank you. That's why we've got a lot of stuff on the website right now. There's already a manuscript. I assume it's in hands other than mine.
-
-[01:18:37] Robert Raith:  
-It is
-
-[01:18:37] Art Bell:  
-Right.
+Well, that's why we thank you. That's why we've got a lot of stuff on the website right now. There's already a manuscript. I assume it's in hands other than mine. It is, right?
 
 [01:18:37] Jonathan Reed:  
 Correct.
@@ -1471,7 +1465,7 @@ Correct.
 Thank goodness.
 
 [01:18:39] Jonathan Reed:  
-There's one other point I'd like to make.
+And there's one other, one other point I'd like to make.
 
 [01:18:42] Art Bell:  
 Sure.

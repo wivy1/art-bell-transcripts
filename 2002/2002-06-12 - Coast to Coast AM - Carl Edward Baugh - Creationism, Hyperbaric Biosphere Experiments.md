@@ -698,7 +698,13 @@ Now, in biological nature, the only creatures other than marine creatures that h
 I can just see you coming through customs trying to explain that one.
 
 [01:00:59] Carl Edward Baugh:  
-Well, if you have the permit in advance, it shouldn't be a real problem. But a greater problem is dealing with the microbes in these ecological contexts. You know, we're dealing with a lot of bugs, and by bugs I mean microbes. Yes. That can be rather harmful and lethal. So we have to be very, very careful. This project may never be realized, but at least it's underway.
+Well, if you have the permit in advance, it shouldn't be a real problem. But a greater problem is dealing with the microbes in these ecological contexts. You know, we're dealing with a lot of bugs, and by bugs I mean microbes.
+
+[01:01:14] Art Bell:  
+Yes.
+
+[01:01:15] Carl Edward Baugh:  
+That can be rather harmful and lethal. So we have to be very, very careful. This project may never be realized, but at least it's underway.
 
 [01:01:27] Art Bell:  
 Again, you know, even with a permit these days, we live in pretty strange times. And if you talk about eggs of something prehistoric and little bugs and things that might be very dangerous for humans, you wouldn't want to say all that as you came through. You just want to hand them the permit and say, "Listen, try not to drop that egg, huh?"
@@ -946,7 +952,13 @@ And you don't know what variant parameter you used to produce that.
 Not even a clue. It was just you know one of the bunch.
 
 [01:19:49] Carl Edward Baugh:  
-Okay, now that's very interesting because a friend of mine used symphonic sound, which is one of the parameters of the pre flood world. You ask me what it was like. Yep. With the denser atmospheric conditions, sound would carry much better.
+Okay, now that's very interesting because a friend of mine used symphonic sound, which is one of the parameters of the pre flood world. You ask me what it was like.
+
+[01:20:00] Art Bell:  
+Yep.
+
+[01:20:01] Carl Edward Baugh:  
+With the denser atmospheric conditions, sound would carry much better.
 
 [01:20:08] Art Bell:  
 Sure.
@@ -1392,7 +1404,13 @@ But there never has been found one outside planet Earth.
 Well, not yet, but we're just now discovering planets around suns.
 
 [01:57:24] Carl Edward Baugh:  
-An inference of planets, a slight wobble. Yep. And of course, we could discuss that all night. But actually, what we're saying is, empirical data has not yet found any. I think it's a commendable scientific project to find out what's out there. In fact, some of the people involved in some of the advanced studies at NASA have talked to me about using our technology in deep space exploration.
+An inference of planets, a slight wobble.
+
+[01:57:29] Art Bell:  
+Yep.
+
+[01:57:30] Carl Edward Baugh:  
+And of course, we could discuss that all night. But actually, what we're saying is, empirical data has not yet found any. I think it's a commendable scientific project to find out what's out there. In fact, some of the people involved in some of the advanced studies at NASA have talked to me about using our technology in deep space exploration.
 
 [01:57:55] Art Bell:  
 Yes,

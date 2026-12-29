@@ -767,10 +767,10 @@ Well, we cert we extended that thirty-third no-fly zone. We're just down in the 
 South part of the country, Doc. Has nothing to do with the Kurds.
 
 [01:09:21] Caller 4 (Doc Democrat):  
-It's going to make it harder for him to go into Saudi Arabia or Kuwait again or Jordan. And the thing of it
+It's going to make it harder for him to go into Saudi Arabia or Kuwait again or Jordan. And the thing of it is-
 
 [01:09:28] Art Bell:  
-Is, now you're talking about something else. Now you're saying that we're doing it to protect adjacent Arab nations. Is that correct?
+Oh, now you're talking about something else. Now you're saying that we're doing it to protect adjacent Arab nations. Is that correct?
 
 [01:09:36] Caller 4 (Doc Democrat):  
 Well, of course, because oil is economy, Art, and
@@ -1574,10 +1574,10 @@ Right.
 And I don't know who that fellow is in the custody of, if anybody. So no, I have no follow on report, I'm afraid.
 
 [02:06:06] Caller 16 (Matt):  
-Well, he was firing a handgun or something, so he's probably
+Well, he was firing a handgun or something, so he's probably in deep doo-doo.
 
 [02:06:08] Art Bell:  
-In the custody of probably is, yeah.
+In the custody of the- probably is, yeah.
 
 [02:06:11] Caller 16 (Matt):  
 Yeah. So how was the vacation?
@@ -1928,10 +1928,10 @@ Well, hello. All right. Well, here I am again. God, I. You know what? For the fi
 How are you, Art?
 
 [02:22:19] Art Bell:  
-I'm okay. Well, I'm all right. I was better until I just realized I blew off the primary here in Nevada yesterday. That ticks me off. Isn't
+I'm okay. Well, I'm all right. I was better until I just realized I blew off the primary here in Nevada yesterday. That ticks me off.
 
 [02:22:27] Caller 20:  
-That the pit?
+Isn't that the pits?
 
 [02:22:28] Art Bell:  
 Yeah, it is.

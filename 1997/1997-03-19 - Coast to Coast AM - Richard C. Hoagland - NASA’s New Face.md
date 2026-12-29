@@ -2801,13 +2801,31 @@ Which means that if we're left with any actual physical traces of that before ti
 No question. Yes.
 
 [03:07:18] Richard C. Hoagland:  
-Okay. Now we fast forward the film. Remember Bill Cooper. Remember him saying it's Magic Twelve. Yep. Remember the origins of the U.S. Navy, all right. Remember John Paul Jones. Does the word Scottish Rite mean anything to you, Art?
+Okay. Now we fast forward the film. Remember Bill Cooper. Remember him saying it's Magic Twelve?
+
+[03:07:26] Art Bell:  
+Yep.
+
+[03:07:27] Richard C. Hoagland:  
+Remember the origins of the U.S. Navy, all right. Remember John Paul Jones. Does the word Scottish Rite mean anything to you, Art?
 
 [03:07:40] Art Bell:  
 Vaguely, yes.
 
 [03:07:42] Richard C. Hoagland:  
-Scottish Rite Mason. John Paul Jones was a Scottish Rite Mason. Right. The founder of the modern navy was part and parcel of an ancient tradition that we can trace back through ancient Egypt and who knows before, and it connects to this familial legend. The originators of the legend appear to have been ancient, ancient seafarers, the old navy of the time that went before.
+Scottish Rite Mason. John Paul Jones was
+
+[03:07:44] Art Bell:  
+Right.
+
+[03:07:44] Richard C. Hoagland:  
+a Scottish Rite Mason.
+
+[03:07:46] Art Bell:  
+Right.
+
+[03:07:47] Richard C. Hoagland:  
+The founder of the modern navy was part and parcel of an ancient tradition that we can trace back through ancient Egypt and who knows before, and it connects to this familial legend. The originators of the legend appear to have been ancient, ancient seafarers, the old navy of the time that went before.
 
 [03:08:10] Art Bell:  
 I can imagine that.

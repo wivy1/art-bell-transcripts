@@ -815,10 +815,10 @@ No, no, no. I think the old biblical scenario: two thirds of the fishes in the s
 Two thirds of the current population.
 
 [01:48:11] Edward A. Dames:  
-Humanity, seas, plants, trees.
+Humanity, seas, plants, trees. Yeah.
 
-[01:48:17] Art Bell:  
-Yeah. And this bird flu business, I've been very, very, very concerned about the bird flu myself. You're so you're suggesting to us that there is a there is an infection rate out there that we just have no idea about, and it's going to begin hitting all at once. Does this mean that the H5N1 virus is going to mutate in a way that makes it in a flu like manner communicable to humans?
+[01:48:16] Art Bell:  
+Hmm. And this bird flu business, I've been very, very, very concerned about the bird flu myself. You're so you're suggesting to us that there is a there is an infection rate out there that we just have no idea about, and it's going to begin hitting all at once. Does this mean that the H5N1 virus is going to mutate in a way that makes it in a flu like manner communicable to humans?
 
 [01:48:43] Edward A. Dames:  
 Well, already is, and to some respect, but that will get worse. In fact, one mistake I made, Dr. Walter Lee, my friend in Hong Kong, who I would like to introduce you to, he is the president of the Rotary Club. I said Chamber of Commerce. He is the owner of the largest private hospital in Asia. Incredibly beautiful, I hospital. I call it. It's like UCLA Medical Center with a soul. It's beautiful, and he will tell you all about in private how dangerous the bird flu is.

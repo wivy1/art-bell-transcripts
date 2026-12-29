@@ -1295,10 +1295,22 @@ You really do.
 Yes, absolutely. You pick your race. You pick your nationality. You pick the time of your birth.
 
 [01:24:35] Art Bell:  
-Well, yeah. If all of that is true, then why do some of us choose to be poor and downtrodden and druggies and junkies and you know who would choose to be that if we get to choose then
+Well-
+
+[01:24:36] Bryan Jameison:  
+Yeah.
+
+[01:24:38] Art Bell:  
+If all of that is true, then why do some of us choose to be poor and downtrodden and druggies and junkies and, you know-
+
+[01:24:52] Bryan Jameison:  
+Well-
+
+[01:24:53] Art Bell:  
+Who would choose to be that? If we get to choose, then-
 
 [01:24:57] Bryan Jameison:  
-Get what you earn. I hate to say this.
+You get what you earn. I hate to say this.
 
 [01:25:02] Art Bell:  
 Well, I know, but karma's running into free will here. Boom,

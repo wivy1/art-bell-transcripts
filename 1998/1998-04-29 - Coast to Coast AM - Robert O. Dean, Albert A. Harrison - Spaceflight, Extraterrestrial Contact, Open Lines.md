@@ -1130,7 +1130,25 @@ This is Hans in Seattle, Washington.
 All right.
 
 [01:57:37] Caller 10 (Hans):  
-And I've been listening to your program. I try and catch it as often as I can. Unfortunately, it doesn't happen as often as I'd like. But the professor, as I've been listening, sounds and I believe he said so as very much an optimist. And I would hope that he's correct, personally, because I'd hate to have to face down the barrel of a laser rifle at some point in time in the future. But I think, personally, to believe that everything is goodness and light out there is to set us up for disaster. Naive. Yes. Yeah. You know, you also said that the world as you know society is as it is now is you know getting towards a better an enlightened place. You know, not as many wars and so on and so forth. And I'm looking around and I you know I watch the news and I see the deforestation of the rainforest. I see Bosnia. I see all this. You know.
+And I've been listening to your program. I try and catch it as often as I can. Unfortunately, it doesn't happen as often as I'd like. But the professor, as I've been listening, sounds and I believe he said so as very much an optimist. And I would hope that he's correct, personally, because I'd hate to have to face down the barrel of a laser rifle at some point in time in the future. But I think, personally, to believe that everything is goodness and light out there is to set us up for disaster.
+
+[01:58:09] Art Bell:  
+Naive.
+
+[01:58:10] Caller 10 (Hans):  
+Yes.
+
+[01:58:11] Albert A. Harrison:  
+Yeah, but-
+
+[01:58:11] Caller 10 (Hans):  
+Um.
+
+[01:58:11] Albert A. Harrison:  
+Mm-hmm.
+
+[01:58:12] Caller 10 (Hans):  
+Um, you know, you also said that the world as you know society is as it is now is you know getting towards a better an enlightened place. You know, not as many wars and so on and so forth. And I'm looking around and I you know I watch the news and I see the deforestation of the rainforest. I see Bosnia. I see all this. You know.
 
 [01:58:36] Art Bell:  
 Well, we haven't even. You know what? You're right. I mean, we haven't really touched on the environmental business, but I would like to do that. Professor, how are you fixed for time?
@@ -1319,7 +1337,13 @@ That's when we'll be ready. Well, that certainly won't be our lifetimes. But Pro
 Yeah.
 
 [02:14:01] Art Bell:  
-You remember when Jodie Foster was in front of the committee trying to decide who was going to get the seat to ride? Yes. The ultimate question they asked her. I would ask you, and you can refuse to answer on the fifth or any other grounds you wish to refuse to answer, and that is, if we were going to have one candidate, one person, like they did in that movie, descend as a representative of the human species. Would it be a reasonable question to ask? Do you believe in God?
+You remember when Jodie Foster was in front of the committee trying to decide who was going to get the seat to ride?
+
+[02:14:09] Albert A. Harrison:  
+Mm-hmm.
+
+[02:14:11] Art Bell:  
+Yes. The ultimate question they asked her. I would ask you, and you can refuse to answer on the fifth or any other grounds you wish to refuse to answer, and that is, if we were going to have one candidate, one person, like they did in that movie, descend as a representative of the human species. Would it be a reasonable question to ask? Do you believe in God?
 
 [02:14:35] Albert A. Harrison:  
 Hey, now we're moving from science to personal belief.
@@ -1640,7 +1664,13 @@ Good evening, gentlemen. Professor Art, good evening or good morning. Good eveni
 Good evening.
 
 [02:35:43] Caller 17 (Levon):  
-I do have two quick comments and a question to the professor. Oh, by the way, number one in New York and L.A. That's fact. It should be in my eyes. You're number one internationally, anyway.
+I do have two quick comments and a question to the professor. Oh, by the way, you're number one in New York and L.A., huh, Art?
+
+[02:35:53] Art Bell:  
+That's fact.
+
+[02:35:55] Caller 17 (Levon):  
+It should be in my eyes. You're number one internationally, anyway.
 
 [02:35:57] Art Bell:  
 Well, thank you. We're taking it city by city. The latest number one came from San Diego. We're way out number one there.
@@ -2234,7 +2264,13 @@ Huh.
 I mean, I just couldn't resist. You're right. I mean, the jewels. My God, if they were to ever sell, I mean, chariots, jewel encrusted chariots and stuff. If they were to ever sell those jewels, they could feed their people.
 
 [03:11:29] Caller 25 (Kevin):  
-Had all those Fabergé eggs also? Oh my god! The ship made out of platinum.
+Had all those Fabergé eggs also?
+
+[03:11:31] Art Bell:  
+Oh my God!
+
+[03:11:32] Caller 25 (Kevin):  
+The ship made out of platinum.
 
 [03:11:33] Art Bell:  
 Oh, it was incredible. Yeah, I mean, but I guess they're not going to do that. So

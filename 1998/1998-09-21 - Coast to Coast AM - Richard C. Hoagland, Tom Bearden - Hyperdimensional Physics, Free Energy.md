@@ -1495,10 +1495,10 @@ I have the Levitron. Yes.
 The Levitron, bingo! Now that's crazy because the Earth's gravitational field is constant.
 
 [01:33:02] Art Bell:  
-Actually, you know, you're right about that. And they say in the instructions and the videotape by the inventor of Levitron that they don't exactly understand why this-
+Actually, you know, you're right about that. And they say in the instructions and the videotape by the inventor of Levitron that they don't exactly understand why this is.
 
 [01:33:14] Richard C. Hoagland:  
-Isn't that special?
+Oh, isn't that special?
 
 [01:33:16] Art Bell:  
 Yeah, yeah, it's true.
@@ -1507,7 +1507,7 @@ Yeah, yeah, it's true.
 Well, that's what it is. You got your toy.
 
 [01:33:24] Art Bell:  
-Well, no, you really don't. At least you're going to have to explain me how. In other words, eventually the friction of air will cause the Levitron to slow, as standard physics suggests.
+Well, no, you really don't. At least you're going to have to explain me how. In other words, eventually the friction of air will cause the Levitron to slow, as standard physics suggests it should.
 
 [01:33:38] Richard C. Hoagland:  
 Oh, sure, but no, no. What you have to do is, if you spin the thing at 9 o'clock in the morning, by 9:30 or 10 o'clock, you got to put on one of those little washers or take one of those little washers off because you can't make it spin the way it spun at nine.

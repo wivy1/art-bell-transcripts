@@ -1287,7 +1287,13 @@ That's right.
 So
 
 [02:17:48] Ken Gerhard:  
-Well, it also reminds me of something known as the Goat Man, and the Goat Man is a strange creature that's been reported around North America. It's kind of got a kind of similar to the mythological Greek satyr, you know, kind of like a human form with the lower half of a goat and kind of a demonic aspect to it.
+Well, it, it also reminds me of something known as the Goat Man.
+
+[02:17:52] Art Bell:  
+The Goat-
+
+[02:17:52] Ken Gerhard:  
+And the Goat Man is a strange creature that's been reported around North America. It's kind of got a kind of similar to the mythological Greek satyr, you know, kind of like a human form with the lower half of a goat and kind of a demonic aspect to it.
 
 [02:18:08] Art Bell:  
 Okay, let's go here on the phone. You're on the air.

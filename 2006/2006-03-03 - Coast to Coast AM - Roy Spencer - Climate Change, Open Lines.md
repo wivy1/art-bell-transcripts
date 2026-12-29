@@ -949,7 +949,13 @@ Well, I wish I could answer the question. There's so much that we don't know abo
 Well, I agree. I look. I don't disagree with you. I just I'm curious how strongly you feel that there's a profound change underway.
 
 [01:22:37] Caller 1:  
-Well, there, there. I'm not convinced that it's profound because a lot of the people that are in the in the that are climate scientists, including our own here in Oregon, are disagreeing with some of the assessments about how rapidly things are changing. There's still arguments about this. Yes. I can't I can't really say. Well, I know that things are going one way or the other in a absolute sort of way. I can say and will say that climate change is real. It does occur, and there were points in the Earth's past that showed that there were extremes that occurred even worse than we have now, and but but the main question is that all of us I think haven't answered is what really causes all of this, and I don't think we have the answer to that. Back if you go back several thousand years in the Earth's climate to the medieval period, for example, Greenland was completely free of ice at that time, and the Vikings migrated from Europe and were able to habitat on the on that part of the Earth for many years before the climate changed and they all froze to death.
+Well, there, there. I'm not convinced that it's profound because a lot of the people that are in the in the that are climate scientists, including our own here in Oregon, are disagreeing with some of the assessments about how rapidly things are changing. There's still arguments about this.
+
+[01:22:55] Art Bell:  
+Yes.
+
+[01:22:55] Caller 1:  
+So I can't I can't really say. Well, I know that things are going one way or the other in a absolute sort of way. I can say and will say that climate change is real. It does occur, and there were points in the Earth's past that showed that there were extremes that occurred even worse than we have now, and but but the main question is that all of us I think haven't answered is what really causes all of this, and I don't think we have the answer to that. Back if you go back several thousand years in the Earth's climate to the medieval period, for example, Greenland was completely free of ice at that time, and the Vikings migrated from Europe and were able to habitat on the on that part of the Earth for many years before the climate changed and they all froze to death.
 
 [01:23:46] Art Bell:  
 Right,
@@ -1573,7 +1579,13 @@ And you know, if there's one planet in the universe with life on it, which is Ea
 No argument from me.
 
 [01:56:20] Caller 13:  
-Well, when I was 14 years old, I was abducted with two other my friends in Portland, Oregon, in the woods, and I am now 28 years old, and I have seen a hypnotherapist a couple times. Yeah. And one of the I can't begin to describe what happened or what I experienced. But one of the things.
+Well, when I was 14 years old, I was abducted with two other my friends in Portland, Oregon, in the woods, and I am now 28 years old, and I have seen a hypnotherapist a couple times.
+
+[01:56:35] Art Bell:  
+Yes.
+
+[01:56:35] Caller 13:  
+And one of the I can't begin to describe what happened or what I experienced. But one of the things.
 
 [01:56:43] Art Bell:  
 Why not?

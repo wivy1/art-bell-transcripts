@@ -729,7 +729,19 @@ It does not fit the classical definition of addiction because there are no withd
 All right. So psychological addiction, perhaps to the degree that a guy's at work all days, had a stressful day, comes home, has a martini.
 
 [01:17:47] Chris Conrad:  
-Right. So where you might do it every day, just as a part of your normal life. Which in fact, when they talk about the psychological addiction, they say that if you do it every day, that that means you're psychologically addicted. Well, I brush my teeth every day. So what is that exactly saying? It's a kind of a nebulous thing. But for individuals, if they find it's interfering with their life, then definitely they should cut back. What I really find, Art, though, is that there are people who, if their life is out of control, it's very convenient to use marijuana as an excuse or a scapegoat. Sure. Like, oh, you know, my kid was doing good in school, and then he started smoking marijuana and started having problems. Well, chances are your kid was having problems, and then maybe they start smoking marijuana, or maybe there's nothing, no relationship at all. But it's not really fair to, particularly for your own self, to say, well, marijuana messed up my life. The people have to take responsibility for their own lives.
+Right. So where you might do it every day, just as a part of your normal life. Which in fact, when they talk about the psychological addiction, they say that if you do it every day, that that means you're psychologically addicted. Well, I brush my teeth every day. So what is that exactly saying? It's a kind of a nebulous thing. But for individuals, if they find it's interfering with their life, then definitely they should cut back. What I really find, Art, though, is that there are people who, if their life is out of control, it's very convenient to use marijuana as an excuse
+
+[01:18:17] Art Bell:  
+Sure.
+
+[01:18:17] Chris Conrad:  
+Or as a scapegoat.
+
+[01:18:18] Art Bell:  
+Sure.
+
+[01:18:18] Chris Conrad:  
+Like, oh, you know, my kid was doing good in school, and then he started smoking marijuana and started having problems. Well, chances are your kid was having problems, and then maybe they start smoking marijuana, or maybe there's nothing, no relationship at all. But it's not really fair to, particularly for your own self, to say, well, marijuana messed up my life. The people have to take responsibility for their own lives.
 
 [01:18:36] Art Bell:  
 In an ideal world, Chris, would you have marijuana laws similar to alcohol laws? In other words, not dispensed to underage.
@@ -756,7 +768,13 @@ Yes, sir.
 And Chris, real informative. I mean, it's real good to hear that there's so much information on the positive side. I wanted to ask, how, in your findings of you know what it does and everything, I'm sure that you've been out there in the streets a little bit. Probably a smoker yourself. I'm a 13-year smoker of marijuana for both social and medical reasons. And did you ever find any connection, maybe between the drugs coming into the country and maybe the police force, a little cahoots there, money wise?
 
 [01:22:28] Chris Conrad:  
-Well, if you want to get into that, you should probably read The Politics of Heroin in Southeast Asia to find out how the military was involved in transporting heroin into this country. And I think it's really ironic that you have somebody like Oliver North, who has been actually he's under indictment in Costa Rica. Wait, is it Costa Rica? Nicaragua? No, that's maybe it is Costa Rica. I have to look at my map here. But he's under indictment in Central America because of his involvement with smuggling tons of cocaine. Yes, it is Costa Rica. The Senate of Costa Rica had hearings, and they found that him and a number of other people involved in the Iran Contra affair actually were involved with cocaine smuggling into the United States, and he hasn't been brought up on any charges, and yet some guy on the street who's like giving marijuana to sick people is subject to going to prison for years and years.
+Well, if you want to get into that, you should probably read The Politics of Heroin in Southeast Asia to find out how the military was involved in transporting heroin into this country. And I think it's really ironic that you have somebody like Oliver North, who has been actually he's under indictment in Costa Rica. Wait, is it Costa Rica?
+
+[01:22:49] Art Bell:  
+Nicaragua?
+
+[01:22:50] Chris Conrad:  
+No, that's maybe it is Costa Rica. I have to look at my map here. But he's under indictment in Central America because of his involvement with smuggling tons of cocaine. Yes, it is Costa Rica. The Senate of Costa Rica had hearings, and they found that him and a number of other people involved in the Iran Contra affair actually were involved with cocaine smuggling into the United States, and he hasn't been brought up on any charges, and yet some guy on the street who's like giving marijuana to sick people is subject to going to prison for years and years.
 
 [01:23:23] Art Bell:  
 Well, I don't think though that it's restricted to one political side of the spectrum because look at all the questions surrounding Mena.

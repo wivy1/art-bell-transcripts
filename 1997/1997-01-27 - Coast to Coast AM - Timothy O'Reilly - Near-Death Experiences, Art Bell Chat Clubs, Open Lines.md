@@ -197,10 +197,10 @@ Now that is a universal statement these people seem to make.
 Right. But what happens when that happens? It seems like it opens you up to love. When you lose your fear of especially death, it just opens you up. Opens you up to this unconditional love, which they experience over there on the other side, and they do take back when they come back. So I think it's a message. Some researchers, scholars talk about the global NDE, 8 million people alone. There's a reason for it, I believe. I believe there's a reason for these people having this is to come back to us and to tell us, "Have no fear. Open yourselves up to love."
 
 [00:27:27] Art Bell:  
-You know, a lot of people
+You know, a lot of people believe-
 
 [00:27:28] Timothy O'Reilly:  
-Believe stop killing each other.
+Stop- stop killing each other.
 
 [00:27:30] Art Bell:  
 Yeah, a lot of people believe, Timothy, that religion in general, belief in the afterlife specifically, is something proffered just to basically keep people in line. In other words, if you believe there's judgment, there's something that comes after the present life.

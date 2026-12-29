@@ -939,7 +939,13 @@ Hi, hi, Doctor Coleman. It's nice to speak to you again, Doctor Coleman. In the 
 Right.
 
 [01:04:12] Caller 3:  
-During these tests, they would have their canine teeth removed because they had a tendency to bite. They were from the wild. Yeah. And they didn't particularly like the research work. The point that I'm getting to is that I go along with what you say about capturing, or if you're going to shoot one of these things, shoot it with a knockout dart, an immobilizing compound of some kind. But then once you've done that, you talk about monsters and scary things, and say this Bigfoot doesn't want to be domesticated.
+During these tests, they would have their canine teeth removed because they had a tendency to bite. They were from the wild.
+
+[01:04:21] Loren Coleman:  
+Yeah.
+
+[01:04:22] Caller 3:  
+And they didn't particularly like the research work. The point that I'm getting to is that I go along with what you say about capturing, or if you're going to shoot one of these things, shoot it with a knockout dart, an immobilizing compound of some kind. But then once you've done that, you talk about monsters and scary things, and say this Bigfoot doesn't want to be domesticated.
 
 [01:04:53] Loren Coleman:  
 I bet it doesn't.

@@ -347,10 +347,10 @@ I had a dream the other day that I was watching someone's house or something, an
 I, I, you know, this is the stuff for dream interpreters, and I don't even know if they know what the hell they're talking about. So I couldn't begin to tell you what that means. However, I guess if in real life you see this place, I would avoid it like crazy.
 
 [00:32:26] Caller 4 (James):  
-Yeah, it was nothing I really recognized, but like an old Victorian type thing. Seemed even modern time. There was electricity and the TV on or whatever, but it's
+Yeah, it was nothing I really recognized, but like an old Victorian type thing. Seemed even modern time. There was electricity and the TV on or whatever, but-
 
 [00:32:36] Art Bell:  
-Probably where you're going to die.
+It's probably where you're going to die.
 
 [00:32:38] Caller 4 (James):  
 I hope. Yeah, well, could be.
@@ -1451,13 +1451,19 @@ For humanity. It would be a gigantic event, whether there was a paranormal event
 Well, there could also be the possibility that the tablets might not be taken for what they are. That they still have to be analyzed and assessed to be the real thing. So would that happen? And would that be verifiable? Would they be alleged? Would they be adjudged to be veridical or not? So that has to go through that kind of process too.
 
 [01:53:09] Art Bell:  
-If you did more than put a big red X down and tell the world where it is, and you actually went to that location and found which I might
+If you did more than put a big red X down and tell the world where it is, and you actually went to that location and found-
 
-[01:53:16] Edward A. Dames:  
-Do,
+[01:53:15] Edward A. Dames:  
+Which I might do. Which I might do.
 
 [01:53:16] Art Bell:  
-Which I might do. My question is, would you open the Ark of the Covenant, or would you consider it and do a whole lot of TRV sessions first?
+Which you might do.
+
+[01:53:17] Edward A. Dames:  
+Yeah.
+
+[01:53:17] Art Bell:  
+My question is, would you open the Ark of the Covenant, or would you consider it and do a whole lot of TRV sessions first?
 
 [01:53:31] Edward A. Dames:  
 No, I don't think I would open it because I think it's just a matter of respect. I don't feel that I should be the one, that someone like me should be the one to open that kind of significant box. I I wouldn't do it,

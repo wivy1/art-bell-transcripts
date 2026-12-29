@@ -68,7 +68,13 @@ Right now, our president is busily trying his very best to make a case to go to 
 I believe that. I mean, that's the fact. That's not even debatable.
 
 [00:11:37] Art Bell:  
-Okay. So we've got to go fight the devil we created, exactly. What it comes down to.
+Okay. So we've got to go fight the devil we created is
+
+[00:11:42] Leonard Horowitz:  
+Exactly.
+
+[00:11:43] Art Bell:  
+What it comes down to.
 
 [00:11:44] Leonard Horowitz:  
 And I think one step beyond that, who's to say that the devil that we've created is not a partner in a global issue that we're facing, and that's what I'm looking at. I'm looking at virtually the Bush administration, Bush family having been invested in what amounts to genocide, and I define it-I don't use that term just superficially or sensationally. It is strictly defined out of Webster's dictionary as the mass killing of people for economic, political, and/or ideological reasons. And when you really,

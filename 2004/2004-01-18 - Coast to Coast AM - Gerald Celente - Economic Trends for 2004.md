@@ -1922,7 +1922,13 @@ We won the Cold War, I guess you can say, and now we're losing.
 See, I don't. We won the Cold War in some ways, but we lost it in others. You know, there's that famous quote from General Eisenhower. Surely no one would ever call the great general a pinko commie.
 
 [02:20:45] Art Bell:  
-The military-industrial complex. Yes.
+The military-industrial complex.
+
+[02:20:48] Gerald Celente:  
+Yes.
+
+[02:20:48] Art Bell:  
+Yeah. Mm-hmm.
 
 [02:20:51] Gerald Celente:  
 And the Cold War bankrupted this country and has allowed countries like China, Japan, and all the countries in Europe to move ahead of us in many ways.

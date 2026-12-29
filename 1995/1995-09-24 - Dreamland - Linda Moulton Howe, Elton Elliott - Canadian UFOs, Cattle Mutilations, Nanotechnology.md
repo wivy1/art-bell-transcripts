@@ -677,10 +677,10 @@ All right, thank you. AIDS, you mentioned AIDS. We talked about AIDS. Absolutely
 With regard to AIDS, absolutely, I would think that should be one of the major areas of research once once we come up with an effective molecular assembly breakthrough. Would would would be simple. Would be simply to go through and to determine where that virus is in the body, what the damaging effects it's doing on the cells, and simply stop that process. Now this is one of the areas where the Human Genome Project is going to help because it's going to get us give us a genetic blueprint of the body.
 
 [00:50:15] Art Bell:  
-I understand the AIDS virus manages to attach itself almost in a incredibly perfect manner to the cells that it destroys. It's
+I understand the AIDS virus manages to attach itself almost in a incredibly perfect manner to the cells that it destroys.
 
 [00:50:29] Elton Elliott:  
-Really suspicious, isn't it?
+It's really suspicious, isn't it?
 
 [00:50:31] Art Bell:  
 Yeah, well, it is. And nanotechnology, one could imagine, could step right into the middle of that process.
@@ -976,13 +976,19 @@ Have you seen it?
 Zardoz was a movie starring Sean Connery back in the early '70s, and I've seen parts of it.
 
 [01:10:22] Caller 11:  
-Well, anyway, the people wanted to die because they were so bored. Now I'm going to give you a best scenario and a worst scenario. If it was totally beneficial, just think of things like silicone breast implants and what penicillin is done to create the super viruses. In terms of foresight, that's the most beneficent government. In terms of the worst, which we see going on today, look at how they support things like abortion, such like that. And they're not going to be trying to increase populations. What they'd be trying to do is decrease populations because all you see in terms of the media is trying to cause strife.
+Well, anyway, the people wanted to die because they were so bored. Now I'm going to give you a best scenario and a worst scenario. If it was totally beneficial, just think of things like silicone breast implants and what penicillin is done to create the super viruses. In terms of foresight, that's the most beneficent government. In terms of the worst, which we see going on today, look at how they support things like abortion, such like that. And they're not going to be trying to increase populations. What they'd be trying to do is decrease populations -
+
+[01:10:54] Art Bell:  
+All right, well -
+
+[01:10:54] Caller 11:  
+because all you see in terms of the media is trying to cause strife.
 
 [01:10:57] Art Bell:  
-All right, sir. Thank you. All
+All right, sir. Thank you.
 
 [01:10:58] Elton Elliott:  
-This. This is part of the. Let's look at it in a theoretical basis. This is part of the culture of death, which which which we have which we have in our society. Nanotechnology will directly, radically confront that. But on the other hand, if you want to talk about about about implants and physical changes and whatever. What do you think the fashion-minded will do? I mean, today they're piercing themselves all over the place. They're putting tattoos everywhere, scarifying themselves. What will they do with nanotechnology?
+Well, this, this is part of the - Let's look at it in a theoretical basis. This is part of the culture of death, which which which we have which we have in our society. Nanotechnology will directly, radically confront that. But on the other hand, if you want to talk about about about implants and physical changes and whatever. What do you think the fashion-minded will do? I mean, today they're piercing themselves all over the place. They're putting tattoos everywhere, scarifying themselves. What will they do with nanotechnology?
 
 [01:11:28] Art Bell:  
 Well, today's weapon is still penicillin or some variant of penicillin. Is it not possible? We're always in a fight with viruses. New viruses. It seems like newer ones are coming along. They're penicillin-resistant, badder and badder and badder. Nanotechnology might be the eventual ultimate tool with regard to fighting them. Mightn't it?

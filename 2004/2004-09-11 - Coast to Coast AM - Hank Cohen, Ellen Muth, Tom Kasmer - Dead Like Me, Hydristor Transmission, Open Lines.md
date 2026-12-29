@@ -275,7 +275,13 @@ Yeah, that was funny.
 Do you ever have any input, Ellen, into how your character plays out her role? I mean, do you ever like sort of, I don't know, in the middle of the set, say, "Hey, what? I wouldn't do that, or I would do that, or let's do this."
 
 [00:16:40] Ellen Muth:  
-I really have no limits as far as you know, like what happens to George, because it's not as though she's alive and she has control over what happens. You know, a lot happens that she has no control over because either her boss controls her, or which would be Mandy Patinkin, or the gravelings control her, or Delores Herbig. Brown eyes. Yeah. So, yeah, that's basically how I feel about you know what goes on around her? She really has no control over. But that's true in everyday life as well.
+I really have no limits as far as you know, like what happens to George, because it's not as though she's alive and she has control over what happens. You know, a lot happens that she has no control over because either her boss controls her, or which would be Mandy Patinkin, or the gravelings control her, or Delores Herbig.
+
+[00:17:05] Art Bell:  
+Brown eyes. Yeah.
+
+[00:17:06] Ellen Muth:  
+So, yeah, that's basically how I feel about you know what goes on around her? She really has no control over. But that's true in everyday life as well.
 
 [00:17:19] Art Bell:  
 Are you a religious person or spiritual? I mean, you had quite a bit to say about near death, so this is obviously something you thought about a little bit, Ellen.
@@ -1891,13 +1897,19 @@ Yeah.
 Yeah.
 
 [01:46:04] Art Bell:  
-Into the Devil's Club, or no?
+Into the Devil's Club, or-
 
 [01:46:08] Caller 9:  
-Into the Catholic Church.
+No, into the Catholic Church.
 
 [01:46:10] Art Bell:  
-Into the what? No. So then you think that the Devil's in the church?
+Into the what?
+
+[01:46:11] Caller 9:  
+Yeah.
+
+[01:46:15] Art Bell:  
+So then you think that the Devil's in the church?
 
 [01:46:19] Caller 9:  
 Well, maybe not. But I intend to bring him in. Matter of fact,
@@ -2937,10 +2949,13 @@ What was it about?
 It was about I forget the name of this drug they was talking about that.
 
 [02:39:09] Art Bell:  
-Oh, DMT. DMT. DMT.
+Oh, DMT.
+
+[02:39:10] Caller 26 (Joseph):  
+DMT, yes.
 
 [02:39:11] Art Bell:  
-Oh, yeah. I've done a number of shows on it too. Sure. It's a legitimate question, I think. How many of the people who have seen these creatures, these entities, these-if you want to call them shadow people-that's fine, whatever. But how many people? And then beyond that, if the majority of the answers were yes, I used something, then would you conclude that it's a door that it opens a door to that sort of phenomena, or that it explains the phenomena itself, that they were taking some sort of hallucinatory drug, many would say, "Well, okay, then, fine." That simply explains the whole thing, but maybe not. Maybe what it really does is just open the door. East of the Rockies, you're on the air. Hi.
+DMT. Oh, yeah. I've done a number of shows on it too. Sure. It's a legitimate question, I think. How many of the people who have seen these creatures, these entities, these-if you want to call them shadow people-that's fine, whatever. But how many people? And then beyond that, if the majority of the answers were yes, I used something, then would you conclude that it's a door that it opens a door to that sort of phenomena, or that it explains the phenomena itself, that they were taking some sort of hallucinatory drug, many would say, "Well, okay, then, fine." That simply explains the whole thing, but maybe not. Maybe what it really does is just open the door. East of the Rockies, you're on the air. Hi.
 
 [02:39:59] Caller 27:  
 Hello.

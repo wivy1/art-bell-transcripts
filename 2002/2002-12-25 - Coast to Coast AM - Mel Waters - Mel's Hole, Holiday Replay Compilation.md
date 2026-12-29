@@ -578,7 +578,13 @@ The majority of it, but right after that, then I tried to access my money. My mo
 Oh my god!
 
 [00:25:24] Mel Waters:  
-Everyone was given a severance check because I had various students and various people working for me there because you know I'm not a veterinarian or anything like that. So again, you can go through money quite a bit of money there. Oh yes. I was glad to do it. I was glad to do it. So there I am, you know, lying in basically lying in the gutter, no teeth. My, you know, I could still see the tape on my arms where they had taped down an IV or some sort of thing to it. So I was out of it for the longest time, and I contacted my nephew and he managed to get me a bus ticket back north.
+Everyone was given a severance check because I had various students and various people working for me there because you know I'm not a veterinarian or anything like that. So again, you can go through money quite a bit of money there.
+
+[00:25:37] Art Bell:  
+Oh yes.
+
+[00:25:38] Mel Waters:  
+I was glad to do it. I was glad to do it. So there I am, you know, lying in basically lying in the gutter, no teeth. My, you know, I could still see the tape on my arms where they had taped down an IV or some sort of thing to it. So I was out of it for the longest time, and I contacted my nephew and he managed to get me a bus ticket back north.
 
 [00:26:04] Art Bell:  
 Brother, talk about going from being a hole baron to-
@@ -1358,7 +1364,13 @@ But you're telling me this hole is in my state.
 In the state of Nevada.
 
 [00:53:06] Art Bell:  
-In the state of- oh my God. Okay.
+In the state of- oh my God.
+
+[00:53:07] Mel Waters:  
+Mm-hmm.
+
+[00:53:08] Art Bell:  
+Okay.
 
 [00:53:09] Mel Waters:  
 And if you looked at the picture of where the Manastash is in Washington,

@@ -3835,7 +3835,13 @@ In a sexual manner.
 Yes.
 
 [04:28:32] Caller 21 (Scott):  
-There is one for men and then one for women. What are those names, please?
+There is one for men and then one for women.
+
+[04:28:35] Malachi Martin:  
+Yes.
+
+[04:28:35] Caller 21 (Scott):  
+What are those names, please?
 
 [04:28:37] Malachi Martin:  
 I don't know. I don't know. There is- I only know the name of two demons. One is Lucifer, the other is Satan. They are distinct demons.

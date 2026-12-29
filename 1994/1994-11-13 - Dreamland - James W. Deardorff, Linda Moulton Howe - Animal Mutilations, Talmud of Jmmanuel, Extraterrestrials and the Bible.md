@@ -1170,13 +1170,13 @@ Okay, that's `deardorj@UCS.orst.edu`.
 Yes.
 
 [01:24:42] Art Bell:  
-And that is your internet. That's
+And that is your internet-
 
 [01:24:44] James W. Deardorff:  
-Internet.
+That's internet.
 
 [01:24:45] Art Bell:  
-Address. Okay. Well, that that will help some. I would not advise you to give you give out a telephone number on the air. You would live to regret that one, Professor.
+Internet address. Okay. Well, that that will help some. I would not advise you to give you give out a telephone number on the air. You would live to regret that one, Professor.
 
 [01:24:56] James W. Deardorff:  
 Okay.

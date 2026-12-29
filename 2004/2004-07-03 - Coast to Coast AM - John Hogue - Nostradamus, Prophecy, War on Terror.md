@@ -1714,10 +1714,13 @@ Yes.
 Yeah. Anyway, I don't know if Nostradamus had anything to say about the role of big business in the affairs of nations, but I think we should all be paying a lot more attention to the role of big business interests in the crap that's going on in the world. As a perfect example, you were talking about how we all came together, you know, to fight World War II and defeat Hitler and Japanese fascism. One thing we overlooked, though, was the role of big corporations like IBM, for instance, who actually designed and ran the punch card system that kept track of the status and the fate of hundreds of thousands of concentration and slave labor camp inmates.
 
 [02:43:19] Art Bell:  
-That may it might be so,
+That may- it might be so, but-
+
+[02:43:21] John Hogue:  
+Well, the thing is-
 
 [02:43:21] Caller 10:  
-But no, it's a documented fact actually.
+No, it's a documented fact actually.
 
 [02:43:24] Art Bell:  
 But-

@@ -119,7 +119,19 @@ Arthur wrote this prophetic piece, nonfiction, projecting that someday huge, sup
 Meaning that they would be, relative to Earth, stationary.
 
 [00:10:47] Richard C. Hoagland:  
-Stationary. That's right. And three such satellites, he envisioned space stations like a von Braun space station, not little electronic you know doodads that are up there now. Yes. But three could cover the globe.
+Stationary. That's right. And three such satellites, he envisioned space stations like a von Braun space station, not little electronic you know doodads
+
+[00:10:54] Art Bell:  
+Yes.
+
+[00:10:54] Richard C. Hoagland:  
+That are up there now.
+
+[00:10:55] Art Bell:  
+Yes.
+
+[00:10:56] Richard C. Hoagland:  
+But three could cover the globe.
 
 [00:10:58] Art Bell:  
 That's right.
@@ -1198,7 +1210,13 @@ It isn't. On that scenario, I mean, that's basically what I started talking abou
 Yes. Oh yes.
 
 [01:04:21] Richard C. Hoagland:  
-Where I looked into the camera and said, "We are the Martians"? Yes. Based on the 20-some years I've been at this, God, it seems that long. Gosh, that's my conclusion, that the reason there's a Face on Mars is because we built it in memorialization of us, and that we, you know, when I say we are the Martians, our great, great, great, great, great, great, great, multiply that by however many you want, grandfathers and grandmothers had to come here, because, as you said, it went to hell in a handbasket.
+Where I looked into the camera and said, "We are the Martians"?
+
+[01:04:23] Art Bell:  
+Yes.
+
+[01:04:23] Richard C. Hoagland:  
+I- based on the 20-some years I've been at this, God, it seems that long. Gosh, that's my conclusion, that the reason there's a Face on Mars is because we built it in memorialization of us, and that we, you know, when I say we are the Martians, our great, great, great, great, great, great, great, multiply that by however many you want, grandfathers and grandmothers had to come here, because, as you said, it went to hell in a handbasket.
 
 [01:04:50] Art Bell:  
 Yes.

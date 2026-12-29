@@ -131,7 +131,7 @@ Right?
 So I mean, so kind of like overtook my life for a little bit, and then I met this other kid in high school that knew about all the things I could do with the phone, and I was also in amateur radio at the time. So when I was like 13 years old, I passed my general test, and I was always fascinated with the ability to use a thing called an auto patch. And I know you know what that
 
 [00:16:06] Art Bell:  
-I do, and we'll tell the audience. But Kevin, let me I forgot to announce in my opening. This will be news for you, and pretty warm news. You're are you still have? Oh no, they took your ticket, huh?
+I do, and we'll tell the audience. But Kevin, let me I forgot to announce in my opening. This will be news for you, and pretty warm news. You're- are you still a ham? Oh no, they took your ticket, huh?
 
 [00:16:17] Kevin Mitnick:  
 No, no, I they went to take my ticket because of my hacking stuff.
@@ -161,7 +161,13 @@ All right. Well, guess what? It was announced today that the Heathkit company is
 No way.
 
 [00:16:53] Art Bell:  
-Your way. Serious? Yeah, I'm serious. Heathkit folks, they built kid, you know, kits for ham operators, kids, everybody, so you could learn about electronics. And many of us have been mourning the passing of Heathkit now for a long, long time. Heathkit is back in business. So if you want to get your kid a kit and start them down the road toward electronics, and then of course illicit hacking like Kevin has done. Not really, getting them into electronics. Get a Heathkit, really seriously. Free advertising for Heathkit, but there you go. They announced it today.
+Y- way.
+
+[00:16:54] Kevin Mitnick:  
+Serious?
+
+[00:16:54] Art Bell:  
+Yeah, I'm serious. Heathkit folks, they built kid, you know, kits for ham operators, kids, everybody, so you could learn about electronics. And many of us have been mourning the passing of Heathkit now for a long, long time. Heathkit is back in business. So if you want to get your kid a kit and start them down the road toward electronics, and then of course illicit hacking like Kevin has done. Not really, getting them into electronics. Get a Heathkit, really seriously. Free advertising for Heathkit, but there you go. They announced it today.
 
 [00:17:32] Kevin Mitnick:  
 Hey, you know, Art, I built my first two-meter handheld, two-meter radio handheld. It was a Heathkit.
@@ -350,10 +356,22 @@ That was really the initial goal back in those days.
 All right. A couple of myths, possibly about you or not myths, you can clear them up. The whistling you've already covered. But was there something about nuclear weapons? Really?
 
 [00:32:14] Kevin Mitnick:  
-Oh well. Oh yeah. So so if you fast forward, you know, back in you know back to like 1989, I was arrested by the FBI. And oh well,
+Oh well. Oh yeah. So so if you fast forward,
+
+[00:32:16] Art Bell:  
+Oh yeah.
+
+[00:32:17] Kevin Mitnick:  
+You know, back in you know back to like 1989, I was arrested by the FBI. And-
 
 [00:32:24] Art Bell:  
-Let's stop here. How did the f How did the FBI get on to you?
+Oh, well, let's stop here. How did the F-
+
+[00:32:26] Kevin Mitnick:  
+Okay.
+
+[00:32:27] Art Bell:  
+How did the FBI get on to you?
 
 [00:32:30] Kevin Mitnick:  
 Well, one of the guys that was kind of hacking with me got upset with me, and he basically called the FBI and told them what I was doing. So it was basically
@@ -434,7 +452,13 @@ Yeah, first, first brush, right?
 Okay, all right.
 
 [00:34:31] Kevin Mitnick:  
-So, so I ended up in court in federal court, and I you know I was you know arrested like on a Friday, and I end up in I was in custody at Terminal Island Federal Prison for the weekend, which wasn't fun at all. And I end up in court, and I'm positive I'm going to get bailed out. It just matters how much is the bail going to be. So I end up in federal court, and I walk in, and this attorney walks in that you know that's going to immediately represent me a federal public defender. He goes, "Have you ever been outside the country?" I go, "No." Have you ever had a passport? No. And we go into court, and the federal prosecutor starts telling this judge, "Not only do we have to hold Mister Mitnick without a without bond because he's such a danger to the community, we have to make sure he can't get access to a telephone." And then he goes on to say, if Mister Mitnick gets access to a telephone, even a payphone in custody, he could dial up to the modem at NORAD, and he could whistle into the modem and communicate with the modem and instruct it to pass the launch codes to the ICBMs and start a nuclear war.
+So, so I ended up in court in federal court, and I you know I was you know arrested like on a Friday, and I end up in I was in custody at Terminal Island Federal Prison for the weekend, which wasn't fun at all. And I end up in court, and I'm positive I'm going to get bailed out. It just matters how much is the bail going to be. So I end up in federal court, and I walk in, and this attorney walks in that you know that's going to immediately represent me a federal public defender.
+
+[00:35:00] Art Bell:  
+Right.
+
+[00:35:00] Kevin Mitnick:  
+He goes, "Have you ever been outside the country?" I go, "No." "Have you ever had a passport?" "No." And we go into court, and the federal prosecutor starts telling this judge, "Not only do we have to hold Mister Mitnick without a without bond because he's such a danger to the community, we have to make sure he can't get access to a telephone." And then he goes on to say, if Mister Mitnick gets access to a telephone, even a payphone in custody, he could dial up to the modem at NORAD, and he could whistle into the modem and communicate with the modem and instruct it to pass the launch codes to the ICBMs and start a nuclear war.
 
 [00:35:38] Art Bell:  
 And you're telling me this judge?
@@ -809,10 +833,10 @@ Right?
 And that was the violation charge.
 
 [00:57:50] Art Bell:  
-Yeah, that sounds like a definite violation of your. Yeah, definitely.
+Yeah, that sounds like a definite violation of your parole.
 
-[00:57:53] Kevin Mitnick:  
-But you know the coincidence is this guy David Simon. So you know, much later, I'm commissioned to write my first book on social engineering, and it's called The Art of Deception. So my agent finds me this co-author, and his name's Bill Simon. And we're sitting around talking about all these stories, you know about my past. And the funny thing is, this guy David Simon, who I was monitoring for Teltek investigations, is his twin brother. Small brother, small world.
+[00:57:52] Kevin Mitnick:  
+Yeah, definitely. But you know the coincidence is this guy David Simon. So you know, much later, I'm commissioned to write my first book on social engineering, and it's called The Art of Deception. So my agent finds me this co-author, and his name's Bill Simon. And we're sitting around talking about all these stories, you know about my past. And the funny thing is, this guy David Simon, who I was monitoring for Teltek investigations, is his twin brother. Small brother, small world.
 
 [00:58:21] Art Bell:  
 Okay, so, you found out they were after you again.
@@ -1202,7 +1226,13 @@ If people don't do this, they're not going to get infected.
 Yeah, I get all that. My question was, if you are infected with this and they want money, is there a way to get around it and get your system back, or do you have to pay?
 
 [01:21:27] Kevin Mitnick:  
-Well, I actually had a client call me that was infected with malware and infected with this ransomware. Yes. And what the ransom was 500 bucks. So I told the client, I said it's much cheaper just to pay the ransom, and that's exactly what they did. They got all their files back. Wow. You know, in some cases, it depends on how much the ransom is, and what people really need to do is start backing up their data. I mean, if they back it up and you know secure that backup, then even if they get infected with ransomware, they could just restore the files and be done with it.
+Well, I actually had a client call me that was infected with malware and infected with this ransomware.
+
+[01:21:32] Art Bell:  
+Yes.
+
+[01:21:32] Kevin Mitnick:  
+And what the ransom was was 500 bucks. So I told the client, I said it's much cheaper just to pay the ransom, and that's exactly what they did. They got all their files back. Wow. You know, in some cases, it depends on how much the ransom is, and what people really need to do is start backing up their data. I mean, if they back it up and you know secure that backup, then even if they get infected with ransomware, they could just restore the files and be done with it.
 
 [01:22:00] Art Bell:  
 Okay, so there might be a way around it, but it might be too expensive depending on how much.
@@ -1454,7 +1484,19 @@ You know, you go into you have to actually think about every step of the way. Do
 All right, very quickly. Your favorite operating system? Would you prefer Mac, Linux, or Windows?
 
 [01:39:39] Kevin Mitnick:  
-VMS. Really? VMS is an operating system made by DEC that I actually got the source code for, but that used to be my favorite. I like Linux based operating systems. I like Ubuntu. I like Gentoo. I like OS X. I like Macs. Okay, you know, but I use them all.
+VMS.
+
+[01:39:41] Art Bell:  
+Really?
+
+[01:39:41] Kevin Mitnick:  
+VMS is an operating system made by DEC
+
+[01:39:44] Art Bell:  
+Okay.
+
+[01:39:44] Kevin Mitnick:  
+that I actually got the source code for, but that used to be my favorite. I like Linux based operating systems. I like Ubuntu. I like Gentoo. I like OS X. I like Macs. Okay, you know, but I use them all.
 
 [01:39:58] Art Bell:  
 All right. Phones: Android, iOS, or Windows Phone?

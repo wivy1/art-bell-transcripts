@@ -1133,7 +1133,13 @@ And can you hear what's happening around you? I mean, can you hear?
 And can you, like, could you go into the ocean and see what's down in the ocean? I mean, could you have a spotlight on? Could you see lighter?
 
 [01:28:51] Albert Taylor:  
-Well, okay. Now we're not talking about an optic nerve here. We're talking about sensory, let's say, senses that we don't have available to us in the physical body. That's right. Anywhere you can focus your thoughts on, you can go. Anywhere, underwater, outer space, the moon-anywhere you can focus your thoughts on, you can go.
+Well, okay. Now we're not talking about an optic nerve here. We're talking about sensory, let's say, senses that we don't have available to us in the physical body.
+
+[01:29:01] Art Bell:  
+That's right.
+
+[01:29:01] Albert Taylor:  
+But anywhere you can focus your thoughts on, you can go. Anywhere, underwater, outer space, the moon-anywhere you can focus your thoughts on, you can go.
 
 [01:29:12] Caller 13:  
 And there's one more. Can I go to places? Can I go to people that I don't know?
@@ -1370,7 +1376,13 @@ Right.
 But I had the perception that it was short. Now, could that be inaccurate? In other words, was it? Could it just have been my?
 
 [01:41:30] Albert Taylor:  
-It could have very well been. Yes. What we experience, what we conceive to be short or long on the other side, is totally, totally irrelevant when it comes to measuring time on our clocks in the physical world.
+It could have very well been. Yes.
+
+[01:41:32] Art Bell:  
+Yeah, my-
+
+[01:41:33] Albert Taylor:  
+What we experience, what we conceive to be short or long on the other side, is totally, totally irrelevant when it comes to measuring time on our clocks in the physical world.
 
 [01:41:42] Art Bell:  
 Gotcha.
@@ -2063,7 +2075,13 @@ And there's been a lot of interesting stuff going on, and of course. It's. Oh,
 You mean it is an area of anomalous activity?
 
 [02:27:52] Caller 26:  
-Yeah, I think so. I think so. And there's been a excuse me, there's been a lot of political activity since. What was his name, Bono?
+Yeah, I think so.
+
+[02:27:53] Art Bell:  
+Ah.
+
+[02:27:53] Caller 26:  
+I think so. And there's been a excuse me, there's been a lot of political activity since. What was his name, Bono?
 
 [02:28:07] Art Bell:  
 Sonny Bono.
@@ -3140,7 +3158,19 @@ Well, that's true.
 That's true.
 
 [03:07:06] Caller 41 (Leonard):  
-But I'd like to talk to you about this on another program. But about a week or so ago, you had a gentleman on there talking about the military of the old Soviet Union being Russian now, and how their military establishment is still going strong. And now the thing that the thing with these huge mirrors that they are using to create daylight in dark areas. Yeah. And what are the things you use mirrors for? That you can use. Remember the movie?
+But I'd like to talk to you about this on another program. But about a week or so ago, you had a gentleman on there talking about the military of the old Soviet Union being Russian now, and how their military establishment is still going strong. And now the thing that the thing with these huge mirrors that they are using to create daylight
+
+[03:07:34] Art Bell:  
+Yes.
+
+[03:07:34] Caller 41 (Leonard):  
+In dark areas.
+
+[03:07:35] Art Bell:  
+Yeah.
+
+[03:07:36] Caller 41 (Leonard):  
+And what other things you use mirrors for? That you can use. Remember the movie?
 
 [03:07:41] Art Bell:  
 Well, I. You know what I think. I think that we could use some of our Star Wars technology that I know damn well we have developed and break them and give the Russians seven years of bad luck for each one we knock down.

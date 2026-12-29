@@ -997,7 +997,13 @@ Pardon me.
 Nothing.
 
 [01:07:29] Caller 12 (Al):  
-Anyway, what I have in my possession are stone weapons and tools and heads that are carved in the likeness of half half man and half ape, and some are baboon and some are very gorilla and ape in shape in form that is. Yeah. Like example on one stone, there's a effigy a very thick browed person, which is a male, and its little nose and its large lips.
+Anyway, what I have in my possession are stone weapons and tools and heads that are carved in the likeness of half half man and half ape, and some are baboon and some are very gorilla and ape in shape, in form, that is.
+
+[01:07:52] Art Bell:  
+Really? Really?
+
+[01:07:54] Caller 12 (Al):  
+Like example on one stone, there's a effigy a very thick browed person, which is a male, and its little nose and its large lips.
 
 [01:08:03] Art Bell:  
 Don't people when they come into your house and they see these things? I mean, how do you have them displayed? Are they in a glass case?
@@ -1329,7 +1335,7 @@ I thought you said it was the '60s.
 Well, this is late '60s, early '70s.
 
 [01:16:54] Art Bell:  
-All right. Well, thank you. But I don't think she's a political prisoner, and I'm sorry, but you can hear stories dime a dozen like yours in the jailhouse. You know, everybody's innocent. They planted. They framed me. They framed me. Well, maybe they did, but for some nefarious reason. Mm. not saying that it doesn't happen. People do get framed, but not as frequently as you would imagine. Wildcard line, you're on the air. Hello.
+All right. Well, thank you. But I don't think she's a political prisoner, and I'm sorry, but you can hear stories dime a dozen like yours in the jailhouse. You know, everybody's innocent. They planted. They framed me. They framed me. Well, maybe they did, but for some nefarious reason. Mm-mm. I'm not saying that it doesn't happen. People do get framed, but not as frequently as you would imagine. Wildcard line, you're on the air. Hello.
 
 [01:17:25] Caller 16:  
 Hello.
@@ -1362,7 +1368,13 @@ Yes, it has. It's a tall pillar. They had ceremonies and festivals for raising t
 What is it?
 
 [01:18:14] Caller 16:  
-It's a tall pillar. It's hollow, and it comes down to a horn on the bottom, and it has four like capacitive plates on the top. Yeah. And evidently, they use these in groups of two and four and more.
+It's a tall pillar. It's hollow, and it comes down to a horn on the bottom, and it has four like capacitive plates on the top.
+
+[01:18:24] Art Bell:  
+Yeah.
+
+[01:18:24] Caller 16:  
+And evidently, they use these in groups of two and four and more.
 
 [01:18:29] Art Bell:  
 For what?

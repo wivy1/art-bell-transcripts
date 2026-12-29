@@ -1652,13 +1652,19 @@ No, I didn't. I was. I'm probably about 20 miles from where it happened.
 Huh.
 
 [01:52:14] Caller 13:  
-And of course, something woke me up. I work nights, and I'm usually dead asleep at 6 o'clock in the morning. I don't get off at four, which is just pretty
+And of course, something woke me up. I work nights, and I'm usually dead asleep at 6 o'clock in the morning. I don't get off at four, which is just about now.
 
 [01:52:23] Art Bell:  
-Big wake-up call for people in South Carolina. You don't have a lot of earthquakes there, do you?
+Pretty big wake-up call for people in South Carolina. You don't have a lot of earthquakes there, do you?
 
 [01:52:27] Caller 13:  
-No, but I know about two years ago I was reading that the Charleston area was ripe for a big one there. Yep, they had. Head, I forget when it was.
+No, but I know about two years ago I was reading that the Charleston area was ripe for a big one there.
+
+[01:52:37] Art Bell:  
+Yep.
+
+[01:52:37] Caller 13:  
+They had- I forget when it was.
 
 [01:52:39] Art Bell:  
 No, you're exactly right. Do you have a question for my guest?
@@ -2381,10 +2387,10 @@ Well, how do you know that?
 89 light years.
 
 [02:23:36] Art Bell:  
-89 light years
+89 light years is right.
 
 [02:23:38] Caller 21:  
-is right, and that's a hypersphere. So 89. If you take the
+And that's a hypersphere. So 89. If you take the
 
 [02:23:44] Art Bell:  
 Well, here's a question for you, though. You say we've been transmitting for 89 years, and so it's out 89 light years. That I understand.
@@ -2735,10 +2741,10 @@ I'm glad you enjoyed it.
 The whole country, I'm serious.
 
 [02:37:50] Art Bell:  
-He was
+He was very good, yes.
 
 [02:37:51] Caller 24:  
-very good. Everybody has those lucid dreams. I'm sure I had many, but that stuff you're talking about, MK Ultra.
+Everybody has those lucid dreams. I'm sure I had many, but that stuff you're talking about, MK Ultra.
 
 [02:37:58] Art Bell:  
 Yes.

@@ -1682,10 +1682,10 @@ Oh, very, absolutely. I mean, how could one not be?
 Yeah. North Korea, it is said now, may have as many as three bombs or more, and be producing more.
 
 [02:25:53] Charles Till:  
-Conceivable.
+Conceivable. Sure.
 
 [02:25:54] Art Bell:  
-Yes. East of the Rockies, you're on the air with Dr. Till. Good morning.
+Yes, uh-huh. East of the Rockies, you're on the air with Dr. Till. Good morning.
 
 [02:25:58] Caller 5:  
 Hello.
@@ -2099,7 +2099,31 @@ Within the last four years.
 Oh, okay. Well, I'm unfamiliar with it, but let me answer the part of the question to do with the long-lived activity. In order for there to be really long-lived activity, you have to be have contaminated with americium, curium, neptunium, plutonium-basically those four elements. And the only way that I could see that at the Hanford site that that could have been so is if they, if the source of the contamination was the waste tanks there.
 
 [02:47:39] Caller 10:  
-Yeah, in fact, I think that's what it was with some of the waste tanks, and being close to the river and the fish and the fishing community. Yeah. So anyway, that's you know, Art was bringing up the question about the fear factor. I guess you might say. And you know, when I hear things like that, and you hear the conversation, what the news media was saying to the public, and as I went to work and would listen to these conversations at the office by professional people that were, you know, talking, you know, behind closed doors, I just my you know my attitude about is I don't have any trust in this process.
+Yeah, in fact, I think that's what it was with
+
+[02:47:41] Charles Till:  
+Yeah.
+
+[02:47:41] Caller 10:  
+some of the waste tanks, and being close to the river and the fish and the
+
+[02:47:44] Charles Till:  
+Indeed.
+
+[02:47:45] Caller 10:  
+fishing community.
+
+[02:47:45] Charles Till:  
+Yes, indeed.
+
+[02:47:47] Caller 10:  
+Yeah. So anyway, that's you know, Art was bringing up the question about the fear factor, I guess you might say.
+
+[02:47:52] Charles Till:  
+Mm-hmm.
+
+[02:47:53] Caller 10:  
+And you know, when I hear things like that, and you hear the conversation, what the news media was saying to the public, and as I went to work and would listen to these conversations at the office by professional people that were, you know, talking, you know, behind closed doors, I just my you know my attitude about is I don't have any trust in this process.
 
 [02:48:17] Art Bell:  
 Well, see, there you are, there you are, Doctor. That's exactly what I was talking about.

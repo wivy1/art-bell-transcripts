@@ -843,22 +843,22 @@ Oh yeah, I know that. Yeah.
 I would imagine that would lead to a number of interesting discussions with other people in science that your colleagues.
 
 [01:13:18] Guillermo Gonzalez:  
-Oh yeah, there are a few, you know, very famous scientists who are religious. You know, but it's generally not
+Oh yeah, there are a few, you know, very famous scientists who are religious. You know, but it's generally not, not -
 
 [01:13:30] Art Bell:  
-Many
+Not many.
 
 [01:13:30] Guillermo Gonzalez:  
 Tolerated very much in the scientific community for a scientist to
 
 [01:13:36] Art Bell:  
-To be religious
+To be religious.
 
-[01:13:37] Guillermo Gonzalez:  
-To believe in God.
+[01:13:36] Guillermo Gonzalez:  
+To express religious views.
 
-[01:13:38] Art Bell:  
-Yes, even though, as you pointed out at some pains earlier, we can't really explain how life got here.
+[01:13:37] Art Bell:  
+To believe in God. Yes, even though, as you pointed out at some pains earlier, we can't really explain how life got here.
 
 [01:13:46] Guillermo Gonzalez:  
 That's right.

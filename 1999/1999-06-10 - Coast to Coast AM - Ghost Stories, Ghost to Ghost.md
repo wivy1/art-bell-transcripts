@@ -1707,7 +1707,7 @@ But I'm a commercial pilot, and in January of 1998, I was working on building ho
 Right.
 
 [01:46:07] Caller 13 (Bob):  
-And so I-
+And so I flew up-
 
 [01:46:08] Art Bell:  
 You fly? Do you fly big jets?
@@ -2628,10 +2628,22 @@ You'll get to them. All right, my friend. Thank you so very much. My books, The 
 I was just going to say, may the Force be with you. You're going to get mad at me because I called on the wild card line, and I'm Kathy from Woodbridge, New Jersey.
 
 [02:36:04] Art Bell:  
-Well, that's all right. You're pretty wild.
+Well, that's all right.
 
 [02:36:06] Caller 23 (Kathy):  
-I did really call from- Yeah. How do you know I'm wild, Art?
+That's okay?
+
+[02:36:06] Art Bell:  
+You're pretty wild, so-
+
+[02:36:07] Caller 23 (Kathy):  
+I should really call from-
+
+[02:36:09] Art Bell:  
+No, you're allowed.
+
+[02:36:09] Caller 23 (Kathy):  
+Yeah. How do you know I'm wild, Art?
 
 [02:36:10] Art Bell:  
 Well, I don't know. There's just something in your voice.
@@ -3210,10 +3222,7 @@ How long did you have to put up with this?
 Oh my gosh! Well, till they moved me to Wisconsin. They sent me to go live with my uncle in Wisconsin. So I was oh man, it was let's see, we moved there July of '83, and I left. Let me see. August, September of '84. So a little over a year.
 
 [03:08:19] Art Bell:  
-I got you. All right. Well, that's horrible. That's horrible, horrible. The only thing that could be worse would be the special effects you see in horror movies, where a wood door bows inward. But I mean to sit there shaking with the knob going back and forth, and then to grab it and open it and have nothing be there. I couldn't go through that. Well, once again, you as an audience have outdone yourself, and we have selected nine brand new ghost photographs sent tonight, this very night, to Keith Rowland, my webmaster, and they're on the website right now. Not one, not two, not five, but nine brand new ghost photographs of varying scary intensity. So you're welcome to go look. They're on the website right now: `www.artbell.com`. If you don't get in tonight, then get in tomorrow. Wildcard line, you're on Ghost to Ghost AM with Art Bell.
-
-[03:09:24] Art Bell:  
-Hi.
+I got you. All right. Well, that's horrible. That's horrible, horrible. The only thing that could be worse would be the special effects you see in horror movies, where a wood door bows inward. But I mean to sit there shaking with the knob going back and forth, and then to grab it and open it and have nothing be there. I couldn't go through that. Well, once again, you as an audience have outdone yourself, and we have selected nine brand new ghost photographs sent tonight, this very night, to Keith Rowland, my webmaster, and they're on the website right now. Not one, not two, not five, but nine brand new ghost photographs of varying scary intensity. So you're welcome to go look. They're on the website right now: `www.artbell.com`. If you don't get in tonight, then get in tomorrow. Wildcard line, you're on Ghost to Ghost AM with Art Bell. Hi.
 
 [03:09:24] Caller 27 (Craig):  
 Good morning, Art. This is Craig from Northern California, listening to you on KSRO 1350.

@@ -438,13 +438,13 @@ I believe that the nature of the soul is the divine spark of life, perhaps great
 Still doing it today.
 
 [00:51:02] Robert Ghost Wolf:  
-They're still doing it today, and we now have so many of these artificial time space continuums existing that people seem to be appearing out of nowhere, disappearing, or they're having strange experiences in the desert where suddenly a ship appears in the middle of
+They're still doing it today, and we now have so many of these artificial time space continuums existing that people seem to be appearing out of nowhere, disappearing, or they're having strange experiences in the desert where suddenly a ship appears in the middle of Lake Havasu.
 
 [00:51:20] Art Bell:  
-Lake Havasu.
+Yes.
 
 [00:51:20] Robert Ghost Wolf:  
-Yes, and they're questioning their own sanity about it, and it's that everything here. If we go back to the indigenous understanding, let's call it the indigenous understanding, because native people that I speak about and indigenous people that I speak about are not just what we stereotype as the Indian. It's not necessarily dancers with wolves in that image. What we're dealing with is the indigenous people of the globe who still hold the original teachings, the memory of the original teachings that they have perpetuated well over 10,000 years. Well over 10,000 years.
+And- and they're- they're questioning their own sanity about it, and it's that everything here. If we go back to the indigenous understanding, let's call it the indigenous understanding, because native people that I speak about and indigenous people that I speak about are not just what we stereotype as the Indian. It's not necessarily dancers with wolves in that image. What we're dealing with is the indigenous people of the globe who still hold the original teachings, the memory of the original teachings that they have perpetuated well over 10,000 years. Well over 10,000 years.
 
 [00:51:53] Art Bell:  
 Well, it doesn't surprise me that, as you suggest, that technology is still being experimented with. If the original story was true, and I believe the photo of the experiment did indeed occur, I've always felt that nobody would just file that technology away and stop playing with it. So, you think that things are literally almost sort of blinking in and out?

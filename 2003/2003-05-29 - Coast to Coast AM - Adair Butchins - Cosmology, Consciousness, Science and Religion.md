@@ -981,7 +981,13 @@ Really.
 Yes, I consider there to be a parallel universe which has a boundary or an intersection with our universe. Now, the physical universe, with its atoms and its protons and its various and its stars and all the laws of physics, is intersected by a parallel universe which has ethics and mathematics and aesthetics, and it's intersected through consciousness throughout the universe. This is what I think.
 
 [01:38:04] Art Bell:  
-That there is a universal consciousness. You think there is a consciousness beyond the individual self-awareness. You think there is a greater collective consciousness.
+That there is a universal consciousness.
+
+[01:38:06] Adair Butchins:  
+There is a univer-
+
+[01:38:07] Art Bell:  
+You think there is a consciousness beyond the individual self-awareness. You think there is a greater collective consciousness.
 
 [01:38:15] Adair Butchins:  
 Well, I think that there certainly could be, and I think that the-

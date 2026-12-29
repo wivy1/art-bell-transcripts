@@ -787,7 +787,13 @@ Wonderful.
 And he did a whole act where he would light a cigarette and talk and throw the matches in his mouth and eat those and then take the cigarette and eat that. And he had a big little pot of a little vase of water, a clay pot, and he would drink some water and then say, "Well, I'm still hungry." And he would go on, and he would take razor blades, the old metal razor blades. You probably remember these, the steel razor blades. He would chew those up too because they were very brittle. Now, when they went to aluminum, they became much more flexible. But the old pot metal steel razor blades were very brittle, and he could break those in his teeth and chew them up like I'm doing with glass. And then he would take a light bulb and he'd break it and he'd eat the glass. I started doing the technique of biting into it and spitting out the metal part and chewing it back about 20 years ago, and that's basically how I do it these days.
 
 [01:07:29] Art Bell:  
-Will there come a time in your life when you will say, "At my age, whatever that is, I must stop eating light bulbs?"
+Will there come a time in your life when you will say, "At my age, whatever that is, I must
+
+[01:07:37] Todd Robbins:  
+Yeah.
+
+[01:07:37] Art Bell:  
+stop eating light bulbs?"
 
 [01:07:39] Todd Robbins:  
 You know, when they stop paying me, and if people no longer find it amazing, I will stop. And if you know, who knows? As I get older, if I start developing health problems that often come with
@@ -1106,7 +1112,7 @@ Oh yeah, oh yeah,
 Really?
 
 [01:34:02] Todd Robbins:  
-Yeah, the IRS.
+Yeah, the IRS. You know,
 
 [01:34:06] Art Bell:  
 Yeah, that's pretty scary.

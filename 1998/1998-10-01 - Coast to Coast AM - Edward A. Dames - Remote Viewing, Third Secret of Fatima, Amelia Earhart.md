@@ -409,8 +409,8 @@ Oh, no, no. And there's a lot of private sector applications. No question about 
 [00:21:11] Edward A. Dames:  
 That's a little surprise.
 
-[00:21:15] Art Bell:  
-Well, that's amazing. Amazing- Jumping from remote viewing is an obvious extension of remote viewing. An obvious extension.
+[00:21:13] Art Bell:  
+Uh-huh. Well, that's amazing. Amazing- Jumping from remote viewing is an obvious extension of remote viewing. An obvious extension.
 
 [00:21:31] Edward A. Dames:  
 We need it. It's our sister science, and we felt remiss in not investigating our sister science. It's the active side of the psi phenomena. Psi phenomena can be split generally down the middle: a passive side, although that in terms of quantum theory, that's not exactly true anymore. That's remote viewing, being able to discern things at a target at a distance, and that's passive.

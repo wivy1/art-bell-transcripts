@@ -38,10 +38,16 @@ I saw Mr. Dilettoso on CNN. They're running that story every hour.
 Uh huh. And in fact, we're finding out some very new, interesting information about these sightings, about the path of these objects. That one of these objects, which I believe was a large black triangle, reversed its path somewhere around Tucson. It was seen by some truck drivers driving north on Interstate 10, and their trajectory for that particular object would bring it right across our line of sight that particular night.
 
 [00:10:05] Art Bell:  
-All right, CNN also has witnesses saying it was not just lights that they were able to discern. Indeed, a solid object, as you are describing, there. That's all over CNN right now.
+All right, CNN also has witnesses saying it was not just lights that they were able to discern. Indeed, a solid object, as you are describing, there.
+
+[00:10:16] Bill Hamilton:  
+Yeah.
+
+[00:10:16] Art Bell:  
+That's all over CNN right now.
 
 [00:10:18] Bill Hamilton:  
-Yes, that is that. That is correct. There were some of the witnesses could discern a solid object, especially the triangular object. But there was also an object that resembled, like one witness said, a carpenter's square, a boomerang type shaped object.
+Yeah, that is, that, that is correct. There were some of the witnesses could discern a solid object, especially the triangular object. But there was also an object that resembled, like one witness said, a carpenter's square, a boomerang type shaped object.
 
 [00:10:38] Art Bell:  
 Boomerang, yes. And all right, so you got the footage. Is that footage that you got generally what is being nationally run all over the place now?
@@ -773,7 +779,13 @@ One at a time. The guy murdered is a computer scientist
 At NASA Ames, which is part of the targeting and control instructions for the Pathfinder.
 
 [01:18:41] Art Bell:  
-So in other words, he would have been part of the team that sent the instructions to Pathfinder, the final instructions. Exactly. Okay, we'll leave that alone now. I think the audience understands the implication there.
+So in other words, he would have been part of the team that sent the instructions to Pathfinder, the final instructions. Correct?
+
+[01:18:48] Richard C. Hoagland:  
+Exactly.
+
+[01:18:49] Art Bell:  
+Okay, we'll leave that alone now. I think the audience understands the implication there.
 
 [01:18:54] Richard C. Hoagland:  
 Now, the gentleman-

@@ -134,19 +134,19 @@ Yes.
 Oh, I was flying. Imagine this at I think 33,000 feet yesterday. So I must be totally annihilated.
 
 [00:28:10] Caller 1:  
-Well,
-
-[00:28:13] Art Bell:  
-Ask
-
-[00:28:15] Caller 1:  
-Your callers.
+Well, ask your callers.
 
 [00:28:15] Art Bell:  
 Thanks a lot. So, in other words, you're saying people can actually feel the heat of the annihilations.
 
 [00:28:21] Caller 1:  
-It's not everybody that can feel it. You have to have silicon deposits in your body to feel the heat. What kind of silicon deposits. Well, silica from glass. Some of it leaches out into your body.
+It's not everybody that can feel it. You have to have silicon deposits in your body to feel the heat.
+
+[00:28:28] Art Bell:  
+What kind of silicon deposits?
+
+[00:28:30] Caller 1:  
+Well, silica from glass. Some of it leaches out into your body.
 
 [00:28:37] Art Bell:  
 Well, I don't eat glass that frequently, so.

@@ -710,10 +710,10 @@ Jehovah's Witness. Okay. Boy, do they really that the that you remain by your bo
 Yeah, I really.
 
 [01:00:43] Art Bell:  
-I'm sure Jehovah's Witness will call and tell us. Yeah, hopefully they do. I just don't want to be in a position where I'm by my physical body, or even the ashes. I want to be gone into the great hereafter. But what you do would seem to argue with that to some fair degree. In other words, maybe you're proving what the Jehovah's Witnesses are saying. If
+I'm sure Jehovah's Witness will call and tell us. Yeah, hopefully they do. I just don't want to be in a position where I'm by my physical body, or even the ashes. I want to be gone into the great hereafter. But what you do would seem to argue with that to some fair degree. In other words, maybe you're proving what the Jehovah's Witnesses are saying. If that's what they say.
 
 [01:01:10] Barbara McBeath:  
-That's another point too that's been brought up to us is be this area of land where we get these voices. It might not have anything to do with the cemetery, although I personally don't believe that. But it could have been something that took place 100 or 200 years ago on that property, could have been,
+There's another point too that's been brought up to us is be this area of land where we get these voices. It might not have anything to do with the cemetery, although I personally don't believe that. But it could have been something that took place 100 or 200 years ago on that property, could have been,
 
 [01:01:31] Art Bell:  
 But you just said it yourself. You don't believe that.

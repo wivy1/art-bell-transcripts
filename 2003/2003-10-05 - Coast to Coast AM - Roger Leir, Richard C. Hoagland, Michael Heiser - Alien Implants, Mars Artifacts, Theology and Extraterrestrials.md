@@ -1388,10 +1388,16 @@ Could we do a mission to Mars? Could we?
 We? You mean you and me?
 
 [01:15:24] Art Bell:  
-Well, no, no, no. I don't mean that. I mean we collectively, the world.
+Well, no, no.
+
+[01:15:25] Richard C. Hoagland:  
+Have a few more bucks than I do.
+
+[01:15:26] Art Bell:  
+No, I don't mean that. I mean we collectively, the world.
 
 [01:15:31] Richard C. Hoagland:  
-Yes, of course. Right now we can. The technology.
+Yes, of course. Right now we can. The technology is in hand.
 
 [01:15:35] Art Bell:  
 We in what?

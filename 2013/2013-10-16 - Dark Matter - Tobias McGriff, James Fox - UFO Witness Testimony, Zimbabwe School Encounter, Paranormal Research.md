@@ -135,7 +135,19 @@ It's `artbellgoodstuff.com`.
 `artbellgoodstuff.com`. All right, and on this, as promised, thank you, buddy. All right, so when they go to the site, what should they expect?
 
 [00:26:54] Tobias McGriff:  
-Well, the first is just a post by me, which they can just skip right on past that if they want to. But the exciting things that are on here, we have the Art Bell exclusive Lights Over Leary sizzle reel, and what the folks will have a chance to see is never before released footage. We haven't put it out there. This has been the stuff that floats around for possible investors, people that we may, you know, just give an idea of what the film is about. The narrator that we're shopping for the film, we sent him a copy. Yeah. So this is stuff that only people that are this is not even the trailer. This is the stuff that people might be involved in the film would get a chance to see. So it's really more of a sizzle reel.
+Well, the first is just a post by me, which they can just skip right on past that if they want to. But the exciting things that are on here, we have the Art Bell exclusive Lights Over Leary sizzle reel, and what the folks will have a chance to see is never before released footage. We haven't put it out there. This has been the stuff that floats around for possible investors, people that we may, you know, just give an idea of what the film is about. The narrator
+
+[00:27:21] Art Bell:  
+Oh!
+
+[00:27:22] Tobias McGriff:  
+that we're shopping for the film, we sent him a copy.
+
+[00:27:24] Art Bell:  
+Oh!
+
+[00:27:25] Tobias McGriff:  
+Yeah. So this is stuff that only people that are this is not even the trailer. This is the stuff that people might be involved in the film would get a chance to see. So it's really more of a sizzle reel.
 
 [00:27:34] Art Bell:  
 All right. So we call shock. Why don't we call shock and awe because it is kind of shock and awe, really. I've already watched it, of course.

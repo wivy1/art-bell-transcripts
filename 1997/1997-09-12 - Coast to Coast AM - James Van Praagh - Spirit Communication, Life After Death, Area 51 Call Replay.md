@@ -218,7 +218,13 @@ I certainly hope you're correct.
 I hope so too. I also do. But that was my feeling that I had.
 
 [00:17:38] Art Bell:  
-The one difficult thing we have right now is this horrid El Nino, and ocean temperatures are 10 to 12 degrees more than they ought to be in that area. That might sustain a storm that otherwise would die in the northern waters. We'll have to wait and see. But they are now issuing some warnings.
+The one difficult thing we have right now is this horrid El Nino.
+
+[00:17:41] James Van Praagh:  
+Yeah.
+
+[00:17:41] Art Bell:  
+And ocean temperatures are 10 to 12 degrees more than they ought to be in that area. That might sustain a storm that otherwise would die in the northern waters. We'll have to wait and see. But they are now issuing some warnings.
 
 [00:17:55] James Van Praagh:  
 Amazing.
@@ -437,7 +443,13 @@ It's very much like you know, we work, we go for a job, and we stay in that job,
 Kind of like party till you drop.
 
 [00:31:34] James Van Praagh:  
-Exactly. And you realize it doesn't do anything for you anymore. You don't need it anymore, and you move on. And many of these spirits, these souls, people that pass over, they need the physicality. Number one, feel comfortable about the transition.
+Exactly.
+
+[00:31:35] Art Bell:  
+Uh-huh.
+
+[00:31:35] James Van Praagh:  
+And you realize it doesn't- it doesn't do anything for you anymore. You don't need it anymore, and you move on. And many of these spirits, these souls, people that pass over, they need the physicality. Number one, feel comfortable about the transition.
 
 [00:31:46] Art Bell:  
 Sure.

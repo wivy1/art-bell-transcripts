@@ -2400,7 +2400,13 @@ Of course.
 I just think that they're going to find out that it's kind of a hoax.
 
 [03:09:22] Art Bell:  
-Well, they might. Or they might never find out, which will leave leave it as a great urban or is it suburban myth? Yeah. Who knows? But I'll tell you one thing that is true. The people at Strange Universe called me. People from that part of the state have called me, and they said, "Well, we don't know exactly about Mel's Hole, but you know there are a lot of holes up here and strange occurrences." and apparently there are a lot of holes up in that area. So, if Mel hoaxed us, he picked the right area.
+Well, they might. Or they might never find out, which will leave leave it as a great urban or is it suburban myth?
+
+[03:09:30] Caller 19:  
+Yeah.
+
+[03:09:31] Art Bell:  
+Who knows? But I'll tell you one thing that is true. The people at Strange Universe called me. People from that part of the state have called me, and they said, "Well, we don't know exactly about Mel's Hole, but you know there are a lot of holes up here and strange occurrences." and apparently there are a lot of holes up in that area. So, if Mel hoaxed us, he picked the right area.
 
 [03:09:55] Caller 19:  
 Well, he's got a. The people that are selling that shirt have really got a market going because that's really cute on that shirt.
@@ -2562,7 +2568,13 @@ I think you are. Actually, I'm advertising as much as I can. Listen, first of al
 Yes.
 
 [03:15:53] Caller 22 (Rog):  
-Okay. Get a hold of your AT&T operator. Yep. And tell them the number is 800-893-0903. Actually, from Canada, I've been trying to do this, and I try and go through my operator to get a hold of the AT&T operator, and my system here says that you can't do that, and I can't do that, and I can't get a hold of them. And they put me through to their supervisor, and she said she couldn't do it either. So off of your web page, I found the toll-free number 1-800-575-2222, which puts me through to the AT&T operator. Anyway, the reason I'm calling.
+Okay. Get a hold of your AT&T operator.
+
+[03:15:56] Art Bell:  
+Yep.
+
+[03:15:57] Caller 22 (Rog):  
+And tell them the number is 800-893-0903. Actually, from Canada, I've been trying to do this, and I try and go through my operator to get a hold of the AT&T operator, and my system here says that you can't do that, and I can't do that, and I can't get a hold of them. And they put me through to their supervisor, and she said she couldn't do it either. So off of your web page, I found the toll-free number 1-800-575-2222, which puts me through to the AT&T operator. Anyway, the reason I'm calling.
 
 [03:16:31] Art Bell:  
 Well, no, no. Now you're really confusing me. Okay. You got the AT&T operator who said you couldn't do it, but then you got another number putting you through to another AT&T operator who could do it. Is that right?

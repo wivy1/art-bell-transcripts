@@ -1585,7 +1585,13 @@ A metaphorical-
 Cold crystalline beauty that can suck the soul right out of you.
 
 [01:46:39] Art Bell:  
-Fine. Well, then it's a metaphorical dark. Anything that can suck the soul out of you is dark. Definitely dark.
+Fine. Well, then it's a metaphorical dark.
+
+[01:46:43] Edward A. Dames:  
+Yeah.
+
+[01:46:43] Art Bell:  
+Anything that can suck the soul out of you is dark. Definitely dark.
 
 [01:46:49] Edward A. Dames:  
 But it was beautiful.

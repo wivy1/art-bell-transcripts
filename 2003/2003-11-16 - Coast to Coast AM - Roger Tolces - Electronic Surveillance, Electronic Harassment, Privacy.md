@@ -1716,10 +1716,16 @@ And how far along in that process do you think we are now?
 Very. We're getting very close with computer surveillance. I got to tell you, what else happened at this PI show? There was a company there selling database information, and the lady that was there representing the company had a PC there, and she was running information for people just to show how great it worked. I sat down with. I said, "Run the name of my company." So she ran the name of my company, and as she went through the database stages, she came up with my personal home address, my social security number. But get this, she came up with the tenants in my office building that were not me, just by running my office building. And she came up with their social security numbers as well. People unrelated to my business, but just occupied the same office building, was in this database. I called the guy up. I said, "Is this your social security number?" He said, "Yeah." Where'd you get it? I said, "I just got it off a database thing here, where it would have been a twenty- It would have been a 25-cent cost. In other words, they do each search for a quarter.
 
 [02:05:12] Art Bell:  
-I.
+Ay yi yi.
 
 [02:05:13] Roger Tolces:  
-Yeah. Yeah. Yeah. Yeah. No kidding. I can go on tonight and give you your sosh with a connection like this, and all I had to run is was the name of your company. Well, the databases are frightening.
+Yeah. No kidding. I can go on tonight and give you your sosh with a connection like this, and all I had to run is was the name of your company.
+
+[02:05:22] Art Bell:  
+Well, can-
+
+[02:05:22] Roger Tolces:  
+The databases are frightening.
 
 [02:05:24] Art Bell:  
 Well, they are, and when you look at TV commercials now, there's one about identity theft that's kind of cute, where this old lady's laughing about this wonderful car she got because she stole somebody's identity. And I mean, once you've got a person's social security number, and maybe then you get their credit card number, their date of birth. I mean, how much do you need before you can steal a person's life?
@@ -2289,7 +2295,13 @@ All right. Well, that's a lot. Hold on. All right. Well, with regard to people r
 I see about five people a month that want to be checked for that.
 
 [02:38:59] Art Bell:  
-Really. Five people a month. Oh my. And how much would you charge if somebody like that man came to you and said, "Look, I really do want to know if something in my body is radiating any signal at all."
+Really.
+
+[02:38:59] Roger Tolces:  
+Mm-hmm. Yeah.
+
+[02:39:02] Art Bell:  
+Five people a month. Oh my. And how much would you charge if somebody like that man came to you and said, "Look, I really do want to know if something in my body is radiating any signal at all."
 
 [02:39:15] Roger Tolces:  
 Yeah. If they come to us, we charge them about 500, and it takes us about five to six hours to go through the whole thing because generally they want to sit and talk for an extended period of time about the situation that surrounds they're receiving the implant, and then of course we have information that, if you were to stack it up, would be about four foot high that they can look at, and then we sit there and try to after making measurements and things, if they do have one, there's quite a bit to talk about.

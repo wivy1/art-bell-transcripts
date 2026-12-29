@@ -854,10 +854,10 @@ Yes, sir. The whole magilla.
 First year, probably twenty-five, thirty thousand dollars. Second year, $10,000 or less.
 
 [01:18:38] Art Bell:  
-Now,
+Mm-hmm.
 
-[01:18:40] Ronald Klatz:  
-If you took out the plastic surgery and the expensive hormones. You could do a program for as low as $2,000 a year.
+[01:18:39] Ronald Klatz:  
+Now, if you took out the plastic surgery and the expensive hormones. You could do a program for as low as $2,000 a year.
 
 [01:18:49] Art Bell:  
 No, but I wanted the whole works.

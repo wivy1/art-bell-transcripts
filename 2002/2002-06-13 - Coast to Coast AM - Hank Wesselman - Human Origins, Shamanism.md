@@ -1789,7 +1789,19 @@ I lean toward the former. You know, genocide is an old custom.
 Yes, it is. Well, actually, practiced very recently over on another continent.
 
 [01:45:26] Hank Wesselman:  
-Yeah. Well, you know, we have evidence in the archaeological and fossil record for human remains with cut marks on them made by stone tools. One of the most dramatic is a skull from about 600,000 years ago from Ethiopia, from a site called Bodo, which has cut marks all over it. I mean, it was intentionally defleshed.
+Yeah. Well, you know, we have evidence in the archaeological and fossil record for human remains with cut marks on them made by stone tools.
+
+[01:45:36] Art Bell:  
+Yeah.
+
+[01:45:36] Hank Wesselman:  
+One of the most dramatic is a skull from about 600,000 years ago from Ethiopia,
+
+[01:45:41] Art Bell:  
+Yeah.
+
+[01:45:41] Hank Wesselman:  
+from a site called Bodo, which has cut marks all over it. I mean, it was intentionally defleshed.
 
 [01:45:46] Art Bell:  
 Yeah. Well, we still do that today. I mean, we take swords and machetes and lop off heads and do all kinds of stuff.

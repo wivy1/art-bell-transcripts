@@ -696,7 +696,13 @@ Awareness, enlightenment, transformed the personality.
 In a sense, didn't he have an experience different but similar?
 
 [01:32:59] Brad Steiger:  
-Oh, me again. The steps that were followed, the terrible choices, the possible choices. Yes, and then your choice to become a transformed person and change your future. You have the choice. We each have the choice to do that.
+Oh, to me, again, the steps that were followed, the terrible choices, the possible choices.
+
+[01:33:09] Art Bell:  
+Yes.
+
+[01:33:10] Brad Steiger:  
+And then your choice to become a transformed person and change your future. You have the choice. We each have the choice to do that.
 
 [01:33:21] Art Bell:  
 Well, then, here's my puzzlement. You've had a near-death experience. Sarah had one. Dan's had one. Dannion. I've never had one.

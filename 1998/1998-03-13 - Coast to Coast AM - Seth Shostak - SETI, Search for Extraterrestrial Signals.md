@@ -29,7 +29,13 @@ I wish I had, actually.
 In spirit. In spirit, yes. Perhaps the best way to begin would be to give a history of SETI as you know it. What SETI is?
 
 [00:04:33] Seth Shostak:  
-Well, modern day SETI, of course. You know the idea of looking for cosmic company is a pretty old endeavor. Sure. And there were efforts made, certainly in the last century, or at least proposed. I mean, you may have read of Carl Friedrich Gauss, he's a famous mathematician's and mathematician. And in the middle of the last century, he suggested that what we ought to do is plant a triangle of wheat field triangle in Siberia and border it with trees in the shape of rectangles to signal our friends on the moon that we were intelligent and trying to get in touch and knew the Pythagorean theorem and obviously worth talking to. There was another scheme actually in the last century too to dig long straight canals in the Sahara, fill them with oil at night, and you know set them on fire to signal our buddies on Mars. I got to say that that scheme was also never carried out. Although I guess you could say Saddam Hussein has tried it in Kuwait, but as far as I know, the Martians haven't responded to that.
+Well, modern day SETI, of course. You know the idea of looking for cosmic company is a pretty old endeavor.
+
+[00:04:39] Art Bell:  
+Sure.
+
+[00:04:39] Seth Shostak:  
+And there were efforts made, certainly in the last century, or at least proposed. I mean, you may have read of Carl Friedrich Gauss, he's a famous mathematician's and mathematician. And in the middle of the last century, he suggested that what we ought to do is plant a triangle of wheat field triangle in Siberia and border it with trees in the shape of rectangles to signal our friends on the moon that we were intelligent and trying to get in touch and knew the Pythagorean theorem and obviously worth talking to. There was another scheme actually in the last century too to dig long straight canals in the Sahara, fill them with oil at night, and you know set them on fire to signal our buddies on Mars. I got to say that that scheme was also never carried out. Although I guess you could say Saddam Hussein has tried it in Kuwait, but as far as I know, the Martians haven't responded to that.
 
 [00:05:30] Art Bell:  
 Well, the pattern was too difficult to decipher.
@@ -47,7 +53,13 @@ Well, that's certainly true. Unfortunately, AM radio, for example, it's good for
 That's right. I've got a lot of 50,000-watters. Believe me, that do a great job of getting us all around the country. But they do; they are reflected back to Earth. Thankfully, that of course, is for example, is not the case with a shorter wave. For example, in the FM band.
 
 [00:07:16] Seth Shostak:  
-That's absolutely right. So television, which of course is in the FM, does just go straight out into space. That's why you don't get the TV programs from the next town over if it's 100 miles away. Sure. Because those signals are going out into space, and what that means is, of course, that you know the early episodes of I Love Lucy have gone out 40 or 50 light years. So that means they've reached on the order of 1,000 nearby stars.
+That's absolutely right. So television, which of course is in the FM, does just go straight out into space. That's why you don't get the TV programs from the next town over if it's 100 miles away.
+
+[00:07:28] Art Bell:  
+Sure.
+
+[00:07:29] Seth Shostak:  
+Because those signals are going out into space, and what that means is, of course, that you know the early episodes of I Love Lucy have gone out 40 or 50 light years. So that means they've reached on the order of 1,000 nearby stars.
 
 [00:07:42] Art Bell:  
 Have they done it fairly efficiently? In other words, would you need more than a pair of rabbit ears on Mars or Jupiter, or as we go on out? By the time you get to Pluto, would you need a real array? How far out could you legibly discern our TV signals?
@@ -713,7 +725,13 @@ And you're getting this signal. So you say, well, now if that's ET, then I can p
 Exactly what Jodie Foster did.
 
 [00:50:33] Seth Shostak:  
-Right. Right. Well, and that's not coincidence, of course, because you know Warner Brothers spent a lot of time talking to us. Ah. Then you would move the antenna back onto the star system you're scrutinizing.
+Right. Right. Well, and that's not coincidence, of course, because you know Warner Brothers spent a lot of time talking to us, but-
+
+[00:50:39] Art Bell:  
+Ah.
+
+[00:50:40] Seth Shostak:  
+Then you would move the antenna back onto the star system you're scrutinizing.
 
 [00:50:45] Art Bell:  
 You're trying to reacquire the signal.
@@ -899,7 +917,19 @@ But in this case, he said, "Look, you know the Australians are reporting somethi
 I understand. In fact, if I didn't have the job I have now, I would like to have yours. What a great job you've got! I love it. Anyway, so you were that excited?
 
 [01:02:35] Seth Shostak:  
-I was, and it turned out that what happened is that the star they were looking at some point set, you know, just went below the horizon. Sure. As a lot of stars do in the evening. Yes. At some point, and although the star set, the signal was still there. So that told them that. Well, this.
+I was, and it turned out that what happened is that the star they were looking at, at some point set, you know, just went below the horizon.
+
+[01:02:43] Art Bell:  
+Sure.
+
+[01:02:43] Seth Shostak:  
+As a lot of stars do in the evening.
+
+[01:02:45] Art Bell:  
+Yes.
+
+[01:02:45] Seth Shostak:  
+At some point, and although the star set, the signal was still there. So that told them that. Well, this.
 
 [01:02:50] Art Bell:  
 Oh.
@@ -1079,7 +1109,13 @@ Yeah.
 Do you think that was a wise idea?
 
 [01:18:01] Seth Shostak:  
-Well, I think it was a very interesting thing to do, and you know it didn't cost much money or anything. The Pioneer 10 and 11 plaques were the first to go out, and they had these you know these sort of license plates glued onto the side, sort of a greeting card. Yes. To any aliens, you know, hey, look, this is what we look like. There's a picture of a couple of nudie cuties on there, and so forth. But
+Well, I think it was a very interesting thing to do, and you know it didn't cost much money or anything. The Pioneer 10 and 11 plaques were the first to go out, and they had these you know these sort of license plates glued onto the side, sort of a greeting card.
+
+[01:18:15] Art Bell:  
+Yes.
+
+[01:18:16] Seth Shostak:  
+To any aliens, you know, hey, look, this is what we look like. There's a picture of a couple of nudie cuties on there, and so forth. But
 
 [01:18:21] Art Bell:  
 Wouldn't it, in effect, I guess we have to back up a little bit. In the movie Contact, you may recall that there was a debate raging about whether anybody with technology sufficiently advanced to make us look like we're an ant hill would be, by definition, a friend or foe? Is it fair to conclude that with scientific advancement far beyond ours, there would be social advancement in what we would consider a positive direction? Is that reasonable to conclude, or is that unsafe to conclude?
@@ -1355,7 +1391,19 @@ Yes. So by finding a signal to them, a signal to them, you know. But my question
 Correct.
 
 [01:35:37] Caller 2:  
-Other than some deep space probes and so on. Now, if you're looking, you'd be looking at other planets, and they would be having to direct their signal on, you know, on that frequency to us. Which means they would be looking to contact us. Right. Wouldn't some lower frequencies be better? Yeah, I think you're not too low. You get into a lot of you know junk and noise and everything else.
+Other than some deep space probes and so on. Now, if you're looking, you'd be looking at other planets, and they would be having to direct their signal on, you know, on that frequency to us. Which means they would be looking to contact us.
+
+[01:35:54] Seth Shostak:  
+Right.
+
+[01:35:54] Caller 2:  
+Wouldn't some lower frequencies be better?
+
+[01:35:57] Seth Shostak:  
+Yeah, I think your point is that-
+
+[01:35:58] Caller 2:  
+And you're not too, too low. You get into a lot of you know junk and noise and everything else.
 
 [01:36:01] Art Bell:  
 You're talking about UHF frequencies.
@@ -1367,7 +1415,22 @@ Yeah, more in the UHF, at least below 1,000 meg.
 All right, Seth.
 
 [01:36:08] Seth Shostak:  
-Well, there may be something to that. I think the caller's point is that doggone it, at these frequencies, you know, it's really a very tightly beamed transmission, and you just might not luck out and be an ET's beam. Right. And why not go to lower frequencies where there's less of the beaming effect, where the broadcast kind of spreads out a little bit, more on the directional side. Sure. Right. Exactly. Well, there may be something to that. It's just that at the microwave frequencies, there are these natural markers, these natural emissions that nature has made that sort of draw everybody's attention, and you can imagine ET could beat the beaming rap by either having a really powerful transmitter, you know, pumping out the kilowatts there, and thereby being able to spread it over a big chunk of space. Or he might have a rotating beacon, for example, that just sort of sweeps along the Milky Way, and you know, sweeps out tens of millions of stars every.
+Well, there may be something to that. I think the caller's point is that doggone it, at these frequencies, you know, it's really a very tightly beamed transmission, and you just might not luck out and be in ET's beam.
+
+[01:36:24] Art Bell:  
+Right.
+
+[01:36:24] Seth Shostak:  
+And why not go to lower frequencies where there's less of the beaming effect, where the broadcast kind of spreads out a little bit?
+
+[01:36:29] Caller 2:  
+Yeah, more omnidirectional signal.
+
+[01:36:31] Art Bell:  
+Sure.
+
+[01:36:32] Seth Shostak:  
+Right. Exactly. Well, there may be something to that. It's just that at the microwave frequencies, there are these natural markers, these natural emissions that nature has made that sort of draw everybody's attention, and you can imagine ET could beat the beaming rap by either having a really powerful transmitter, you know, pumping out the kilowatts there, and thereby being able to spread it over a big chunk of space. Or he might have a rotating beacon, for example, that just sort of sweeps along the Milky Way, and you know, sweeps out tens of millions of stars every.
 
 [01:37:07] Art Bell:  
 Kind of like a radar sweep.
@@ -1469,7 +1532,13 @@ Yeah, stars.
 And we now believe that planets are a common rather than uncommon thing. Is that correct?
 
 [01:42:05] Seth Shostak:  
-Yeah, that's right. You know, common, of course, a relative term. But even in the limited searches that have been conducted so far, 3% or so of the stars looked at have planets. So if you say, well, maybe the real number is 10% or something like that, that's still what is that? That's a thousand billion billion planetary systems in the universe. Wow. Just enough.
+Yeah, that's right. You know, common, of course, a relative term. But even in the limited searches that have been conducted so far, 3% or so of the stars looked at have planets. So if you say, well, maybe the real number is 10% or something like that, that's still what is that? That's a thousand billion billion planetary systems in the universe.
+
+[01:42:28] Art Bell:  
+Wow.
+
+[01:42:29] Seth Shostak:  
+Just enough.
 
 [01:42:29] Art Bell:  
 Yeah. Okay. Very quickly, first-time caller line. You're on the air with Seth and Art. Hello.
@@ -1700,7 +1769,7 @@ And it bounces around the Earth a couple of times, and it can be delayed by you 
 Pretty unusual conditions in the 3.8 megahertz range.
 
 [01:57:41] Seth Shostak:  
-That is, yeah, 3.8 megahertz. That's right. That's unusual, but that's you know what comes to the top of my head. I there are such things as moon bounce and stuff like that. You know, goes the moon comes back. That's three seconds.
+That is, yeah, 3.8 megahertz. That's right. That's pretty unusual, but that's you know what comes to the top of my head. I there are such things as moon bounce and stuff like that. You know, goes the moon comes back. That's three seconds.
 
 [01:57:53] Art Bell:  
 But I mean, we're talking here, Seth. We're talking here about a signal that would be delayed. I would guess the totality of it would be at least a half second after I unkey that I hear the last of the echo at ten or twenty over nine. Now that's not something that's gone around the world on that frequency. I don't think so. Anyway, yeah.
@@ -2078,7 +2147,13 @@ Good morning, Art. Thank you very much for having the good doctor on. And Seth, 
 Oh yes, I can tell you it is, Seth.
 
 [02:24:45] Seth Shostak:  
-Yeah, yeah, QRM from satellites. That's right. Interference. Well, actually, I'm sorry, I didn't get your name, caller, but it's not such a problem because in fact the satellites might indeed block out at least for a few minutes a channel or two or even three or four. But remember, we're listening to 28 million channels, so the chances that that signal happens to block out ET for those few minutes are pretty small. When you only lose a couple of channels out of 28 million, you're not really losing very much.
+Yeah, yeah, QRM from satellites.
+
+[02:24:49] Art Bell:  
+That's right.
+
+[02:24:49] Seth Shostak:  
+Interference. Well, actually, I'm sorry, I didn't get your name, caller, but it's not such a problem because in fact the satellites might indeed block out at least for a few minutes a channel or two or even three or four. But remember, we're listening to 28 million channels, so the chances that that signal happens to block out ET for those few minutes are pretty small. When you only lose a couple of channels out of 28 million, you're not really losing very much.
 
 [02:25:18] Art Bell:  
 All right, we'll be right back.

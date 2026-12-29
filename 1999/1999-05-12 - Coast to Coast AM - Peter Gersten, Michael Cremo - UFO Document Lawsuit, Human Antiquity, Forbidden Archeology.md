@@ -1135,7 +1135,13 @@ Right, it's right there, and it's still considered an economically viable area, 
 And they're finding human skeletons. Now, the only argument I could see that anybody could make was that somebody at some time dug some really deep graves in relatively modern times.
 
 [01:23:18] Michael Cremo:  
-Right. Well, here's the problem with that. Here's the problem with that. The gold deposits were in gravels that were laid down by east-west running rivers. Well, north- no, north-south running rivers.
+Right. Well, here's the problem with that. Here's the problem with that. The gold deposits were in gravels that were laid down by east-west running rivers.
+
+[01:23:35] Art Bell:  
+Hmm.
+
+[01:23:35] Michael Cremo:  
+Well, north- no, north-south running rivers.
 
 [01:23:38] Art Bell:  
 Okay.
@@ -1981,7 +1987,13 @@ But the evidence, and it only takes five minutes to read the first two chapters.
 You're absolutely right, caller. Michael, have you considered that?
 
 [02:26:12] Michael Cremo:  
-Well, yes. There's a, I mean, there's a whole pre-Adamite school of Christianity which talks about generations of humans before Adam. And then in some theological works I've been reading recently,
+Well, yes. There's a, I mean, there's a whole pre-Adamite school of Christianity which talks about generations of humans before Adam.
+
+[02:26:24] Art Bell:  
+Hmm.
+
+[02:26:24] Michael Cremo:  
+And then in some theological works I've been reading recently,
 
 [02:26:29] Art Bell:  
 Do they have civil discourses about that?

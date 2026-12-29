@@ -436,8 +436,8 @@ I want to read you a story, and I'll get to that in a moment. You've been, then,
 [00:50:58] Jon Beckwith:  
 Pretty much, though. Yes.
 
-[00:51:03] Art Bell:  
-What do you consider to be the implications of the unraveling of the human genome? I mean, they got done ahead of schedule, did they not? And why?
+[00:51:00] Art Bell:  
+Mm-hmm. What do you consider to be the implications of the unraveling of the human genome? I mean, they got done ahead of schedule, did they not? And why?
 
 [00:51:15] Jon Beckwith:  
 Why did they get done ahead of schedule?

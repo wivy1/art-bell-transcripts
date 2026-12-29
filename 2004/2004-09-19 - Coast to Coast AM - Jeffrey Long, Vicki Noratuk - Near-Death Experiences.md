@@ -1577,10 +1577,10 @@ And was there anything associated? I mean, you had motion; you were in a tunnel 
 Yes, it was like rushing wind.
 
 [01:57:23] Art Bell:  
-Huh, like rushing wind, and only
+Huh, like rushing wind, and I-
 
-[01:57:26] Vicki Noratuk:  
-The other way.
+[01:57:25] Vicki Noratuk:  
+Only the other way.
 
 [01:57:27] Art Bell:  
 Right, and did you then awaken in a sense in your own body, or what? What is the next thing you remember?

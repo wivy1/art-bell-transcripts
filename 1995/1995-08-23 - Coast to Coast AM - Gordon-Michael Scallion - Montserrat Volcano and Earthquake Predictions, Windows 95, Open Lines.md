@@ -690,7 +690,13 @@ Yes.
 And you were asking if perhaps no, Lisa, turn that down. You were asking if perhaps if it was God or something interior, not exterior. Well, I believe God made man, and He made man's mind, and God gave us the clues to how to use that mind, and He said if we had faith, that we would be healed.
 
 [01:17:38] Art Bell:  
-You know, I think I share your view precisely. Now, I didn't want to say it, but I'm saying it. It's kind of - it kind of goes together with my theory of creation and evolution, and I believe that they go together. And I believe that as you pointed out, God, as our creator, created our mind, and we don't even begin to understand, or you know, maybe we could say we've scratched the surface of our understanding of the brain. Exactly. And so the two easily go together.
+You know, I think I share your view precisely. Now, I didn't want to say it, but I'm saying it. It's kind of - it kind of goes together with my theory of creation and evolution, and I believe that they go together. And I believe that as you pointed out, God, as our creator, created our mind, and we don't even begin to understand, or you know, maybe we could say we've scratched the surface of our understanding of the brain.
+
+[01:18:05] Caller 12 (Bob):  
+Exactly.
+
+[01:18:05] Art Bell:  
+And so the two easily go together.
 
 [01:18:07] Caller 12 (Bob):  
 Right, and we cannot fully comprehend God either, and as the creator of our mind, you know, etc., etc. And I had one more comment, but I'm nervous. I'm on radio, so I can't remember it.
@@ -1033,7 +1039,19 @@ Well, let's see. Where are you?
 I'm in Seattle.
 
 [01:43:17] Art Bell:  
-In Seattle. Seattle, Washington. Listening to KOMO. Yes. And you had a comment about something that you have now forgotten.
+In Seattle.
+
+[01:43:18] Caller 18:  
+Seattle, Washington.
+
+[01:43:19] Art Bell:  
+Listening to KOMO.
+
+[01:43:20] Caller 18:  
+Yes.
+
+[01:43:20] Art Bell:  
+And you had a comment about something that you have now forgotten.
 
 [01:43:25] Caller 18:  
 No, I remember. Well, it's really interesting because I'm a liberal black guy. I always listen to your station. I always listen to your show, and I just wanted to make a comment about Louis Farrakhan and also.
@@ -2934,10 +2952,16 @@ Yes, that's going to go bye-bye because of the fact that we use a different file
 Yeah.
 
 [03:12:38] Caller 45 (Douglas):  
-It it and most of the manufacturers are ready or will be ready shortly for those.
+It it and most of the manufacturers are ready or will be ready shortly for those. And there's also-
 
 [03:12:45] Art Bell:  
-Ah, but hold it, hold it now, pause. Sure. Doesn't that make a case for prudence? In other words, for sitting back and saying, "Look, 3.11 is running great. All my applications are running great. Why am I not smarter to wait until the bugs are out, the applications are rewritten, many of them for Windows 95. Why is it not smarter to do that?"
+Ah, but hold it, hold it now, pause.
+
+[03:12:47] Caller 45 (Douglas):  
+Sure.
+
+[03:12:47] Art Bell:  
+Doesn't that make a case for prudence? In other words, for sitting back and saying, "Look, 3.11 is running great. All my applications are running great. Why am I not smarter to wait until the bugs are out, the applications are rewritten, many of them for Windows 95. Why is it not smarter to do that?"
 
 [03:13:13] Caller 45 (Douglas):  
 Well, one, Art. By the way, my name is Douglas. The one thing which you got here is we already have inside the product a disk defragmenter. We have we have we have a disk scanner for bad sectors and stuff already in the product. So you do have some basic disk tools with you today.

@@ -881,7 +881,13 @@ And that's the Bible code came up with that.
 It did.
 
 [00:52:34] Kathleen Keating:  
-It did, and my heart stopped, and it was like, "Oh, that'll shut us down. That will completely change our financial situation."
+It did, and my heart stopped, and it was like, "Oh, that'll shut us down. That will completely change
+
+[00:52:39] Art Bell:  
+Boy.
+
+[00:52:40] Kathleen Keating:  
+our financial situation."
 
 [00:52:46] Art Bell:  
 Well, this is really scary stuff, and you think short of mass prayer to turn it around, it's bound to happen. It's going to happen.

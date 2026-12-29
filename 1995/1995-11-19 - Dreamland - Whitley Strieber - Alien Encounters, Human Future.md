@@ -630,7 +630,13 @@ Yes, The 12th Planet or
 Genesis Revised. Oh, Revisited. Yes, I had him on the air. Zecharia on the air. As a matter of fact, Whitley last week.
 
 [00:51:37] Whitley Strieber:  
-Well, I met him a few weeks ago, and he turns out to be really brilliant. Oh man. Oh yes, yes indeed. And I read his books, yes, and my thought is that Sitchin is onto something for a very simple and straightforward reason. He's onto something because if you look at the historical record, you will find all of the greatest works in stone of mankind date from the beginning of civilization, when we supposedly could hardly even make a pot. What is that about? We it just doesn't make sense that the Baalbek platform has got stones in it that are so large that we still could not move them.
+Well, I met him a few weeks ago, and he turns out to be really brilliant. Oh man.
+
+[00:51:42] Art Bell:  
+Oh yes, yes indeed.
+
+[00:51:43] Whitley Strieber:  
+And I read his books, yes, and my thought is that Sitchin is onto something for a very simple and straightforward reason. He's onto something because if you look at the historical record, you will find all of the greatest works in stone of mankind date from the beginning of civilization, when we supposedly could hardly even make a pot. What is that about? We it just doesn't make sense that the Baalbek platform has got stones in it that are so large that we still could not move them.
 
 [00:52:28] Art Bell:  
 That's right.
@@ -1014,7 +1020,11 @@ Hi, Dorothy.
 [01:20:26] Caller 5 (Dorothy):  
 Yes. Oh, what an interesting guest, Mr. Strieber. You mentioned one time about the three knocks.
 
-Yes. I've been experiencing this now very frequently. Three, there's three knocks on the door, three knocks on the wall, or the phone ringing three times. Nobody's there. Also, in one of my encounters, they were explaining to me how we are all asleep, and our future is really our past. And then we would come awake that we're reliving our past at this time or that time at the time it happened. By the way, I have also been given something from them. It is three blue rocks that vibrate.
+[01:20:32] Whitley Strieber:  
+Yes.
+
+[01:20:32] Caller 5 (Dorothy):  
+I've been experiencing this now very frequently. Three, there's three knocks on the door, three knocks on the wall, or the phone ringing three times. Nobody's there. Also, in one of my encounters, they were explaining to me how we are all asleep, and our future is really our past. And then we would come awake that we're reliving our past at this time or that time at the time it happened. By the way, I have also been given something from them. It is three blue rocks that vibrate.
 
 [01:21:05] Whitley Strieber:  
 Oh, really?

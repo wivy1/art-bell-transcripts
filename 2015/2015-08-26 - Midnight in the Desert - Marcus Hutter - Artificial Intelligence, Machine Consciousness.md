@@ -517,13 +517,13 @@ For AI taking over, and in the end, I mean, that was a good outcome. Yes, we los
 Would you now be comfortable with whatever level of AI we now have, with putting the best AI we have in charge of our national defense?
 
 [00:55:44] Marcus Hutter:  
-Now, currently, not. I mean, the AI systems are way too limited to make intelligent decisions.
+Now, currently, not. I mean, the AI systems are way too limited to make intelligent decisions. I think-
 
 [00:55:49] Art Bell:  
 Well, on something like global thermonuclear warfare.
 
 [00:55:56] Marcus Hutter:  
-I mean, the only smart decision is not to start.
+I mean, the only smart decision is not to start a thermonuclear war, right?
 
 [00:56:05] Art Bell:  
 Well, yeah, of course, that's right.

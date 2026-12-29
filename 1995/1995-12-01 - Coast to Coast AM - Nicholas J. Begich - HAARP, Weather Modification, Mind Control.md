@@ -29,7 +29,7 @@ Where are you in Alaska, by the way?
 I'm in Anchorage.
 
 [00:12:26] Art Bell:  
-Anchorage, right? We had you on one time, in the sense that Linda did an interview with you, Linda Moulton Howe.
+Anchorage, all right. We had you on one time, or in the sense that Linda did an interview with you, Linda Howe.
 
 [00:12:37] Nicholas J. Begich:  
 Right.

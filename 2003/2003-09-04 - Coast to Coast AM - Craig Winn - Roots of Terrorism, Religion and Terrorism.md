@@ -709,11 +709,11 @@ All right, and then with respect to Al Qaeda, why do they want us dead? It's rel
 [01:13:22] Craig Winn:  
 It is. It is religiously based. What they did when I asked them why they wanted us dead, they 100% of the time they quoted the prophet's words out of what's called the Hadith or the Sunnah. There are four books that were written within 200 years, 250 years of the prophet's death. Only four that have his words and deeds in them, and they quoted from those books, and they quoted from the Quran, which the same prophet says are the words of a god named Allah.
 
-[01:13:51] Art Bell:  
-And
+[01:13:50] Art Bell:  
+Mm-hmm.
 
-[01:13:52] Craig Winn:  
-And those words were, we have been ordered to wipe the infidels out to the last. We have been ordered to fight the disbelievers until the only religion is Islam. And
+[01:13:51] Craig Winn:  
+And- and those words were, we have been ordered to wipe the infidels out to the last. We have been ordered to fight the disbelievers until the only religion is Islam. And as they-
 
 [01:14:08] Art Bell:  
 So, in other words, from their point of view, believe or die.

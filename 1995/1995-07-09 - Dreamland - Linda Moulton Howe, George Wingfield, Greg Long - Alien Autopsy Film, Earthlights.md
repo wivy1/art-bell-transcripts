@@ -730,8 +730,12 @@ Well, I just kept watching it. Suddenly, just it moved a little to the left, did
 Took off. All right. Thank you. See, that that sounds like a craft to me. That that sounds much more like something capable of its own movement.
 
 [01:17:40] Greg Long:  
-Yeah, that's true. Again, that's why it's important to look at all these reports in the finer details because some of these balls of light that are simply hovering in one place and going out again they suggest an energy being depleted, and now with the energy gone, the light form is going to vanish. Yeah.
+Yeah, that's true. Again, that's why it's important to look at all these reports in the finer details because some of these balls of light that are simply hovering in one place and going out again they suggest an energy being depleted, and now with the energy gone, the light form is going to vanish.
 
+[01:17:57] Art Bell:  
+Yes.
+
+[01:17:57] Greg Long:  
 But objects that are hovering and then shooting off at high speed or in some direction and angle. Now, into the atmosphere, I don't think that can be accounted for by an electromagnetic beam or a column or something like that.
 
 [01:18:08] Art Bell:  
@@ -957,7 +961,13 @@ Well, welcome.
 Hello. You're talking about ball lightning. Well, maybe. Okay. When I was 12, I stepped out on the porch of my uncle's house. It was about 10 a.m. in the morning, and about 2 feet in front of me, this ball about the size of a basketball, made of what appeared to be some sort of electrical charge, just passed in front of me, scared the life out of me, and I ran in the house, came back out, and was gone.
 
 [01:41:37] Art Bell:  
-Well, you know that. There you go. See, that would be my reaction. Ball of energy right in front of me. Goodbye. Exactly. I'm out of here. And and so you did that. And when you came back, it was gone.
+Well, you know that. There you go. See, that would be my reaction. Ball of energy right in front of me. Goodbye.
+
+[01:41:44] Caller 8:  
+Exactly.
+
+[01:41:45] Art Bell:  
+I'm out of here. And and so you did that. And when you came back, it was gone.
 
 [01:41:49] Caller 8:  
 It was absolutely silent, no noise. I never saw anything like it before or since.

@@ -388,7 +388,7 @@ So, will it affect just the North Pole or North and South?
 Ah, just the North Pole.
 
 [00:25:27] Caller 5 (Tim):  
-Just
+Just the North Pole.
 
 [00:25:27] Art Bell:  
 We're talking about all of Europe here.

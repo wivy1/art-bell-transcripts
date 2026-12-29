@@ -137,7 +137,13 @@ Not really. I am still convinced that this was the right verdict, and that OJ tr
 How close did the defense team come to putting O.J. Simpson on the stand?
 
 [00:19:23] Gerald Uelmen:  
-Well, if you listened carefully to Johnnie Cochran's opening statement, you would have bet money that O.J. was going to testify. That's right, and that was certainly our intention at the time. As the case developed, we realized we were succeeding in focusing the jury's attention on June 11th or June 12th, and away from all of the 17-year prior relationship. And that's where the prosecution wanted to focus the jury's attention. I mean, they started out and they never let up on the attempt to kind of demonize Simpson as a wife batterer and to kind of keep the case in that posture.
+Well, if you listened carefully to Johnnie Cochran's opening statement, you would have bet money that O.J. was going to testify.
+
+[00:19:33] Art Bell:  
+That's right.
+
+[00:19:33] Gerald Uelmen:  
+And that was certainly our intention at the time. As the case developed, we realized we were succeeding in focusing the jury's attention on June 11th or June 12th, and away from all of the 17-year prior relationship. And that's where the prosecution wanted to focus the jury's attention. I mean, they started out and they never let up on the attempt to kind of demonize Simpson as a wife batterer and to kind of keep the case in that posture.
 
 [00:20:12] Art Bell:  
 Mistake and strategy, I take
@@ -1332,7 +1338,13 @@ Well, listen, I'm going to have the best dream interpreter I ever have talked to
 All right, that that'd be fine.
 
 [01:57:09] Art Bell:  
-I mean, she really is quite good. Oh, really? So we'll talk to you then.
+I mean, she really is quite good.
+
+[01:57:10] Caller 19 (Mike):  
+Oh, really?
+
+[01:57:11] Art Bell:  
+So we'll talk to you then.
 
 [01:57:12] Caller 19 (Mike):  
 All right, thanks a lot.
@@ -2351,7 +2363,25 @@ But they also had one on the SR-71 Blackbird.
 Right.
 
 [02:40:07] Caller 34 (Mark):  
-And they also had one about how the CIA had done remote viewing. Yes. Experiments and stuff, and they had Major Dames and another guy named Ingo Swann on there.
+And they also had one about how the CIA had done remote viewing
+
+[02:40:18] Art Bell:  
+Yes.
+
+[02:40:18] Caller 34 (Mark):  
+Experiments and stuff, and they had
+
+[02:40:19] Art Bell:  
+Oh, yes.
+
+[02:40:20] Caller 34 (Mark):  
+Major Dames
+
+[02:40:21] Art Bell:  
+Right.
+
+[02:40:21] Caller 34 (Mark):  
+And another guy named Ingo Swann on there.
 
 [02:40:24] Art Bell:  
 That's right. Okay,

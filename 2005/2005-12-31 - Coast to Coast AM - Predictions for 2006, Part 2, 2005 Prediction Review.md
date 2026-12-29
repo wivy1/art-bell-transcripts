@@ -1479,7 +1479,13 @@ Okay. I'm probably the most nervous caller you've ever had.
 Oh, you sound like you're doing okay.
 
 [01:03:54] Caller 25 (Elizabeth):  
-Well, thank you. But what I was calling about are the two British princes. Yes. And I feel that the younger one will be king.
+Well, thank you. But what I was calling about are the two British princes.
+
+[01:04:00] Art Bell:  
+Yes.
+
+[01:04:00] Caller 25 (Elizabeth):  
+And I feel that the younger one will be king.
 
 [01:04:04] Art Bell:  
 The younger one will what?
@@ -3381,8 +3387,8 @@ Are you? Is your prediction concerning the bird flu, for example, specifically, 
 [02:19:46] Caller 63 (Dan):  
 It's something bad's happening with everybody, and I'm blocking this road so nobody else can get through.
 
-[02:19:53] Art Bell:  
-Keep people out. Yeah.
+[02:19:52] Art Bell:  
+Keep people out. To keep people out, yeah.
 
 [02:19:54] Caller 63 (Dan):  
 To keep people out. Yeah. And I've been waking up with the like I've been having the same dream. I'm on this dirt road with my chainsaw. I'm I don't know who I'm with. I'm with some people, but I'm dropping trees so they can't come, so we're safe.

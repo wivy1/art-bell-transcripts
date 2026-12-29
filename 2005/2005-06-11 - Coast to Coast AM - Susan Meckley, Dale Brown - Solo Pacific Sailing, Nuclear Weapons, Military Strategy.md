@@ -56,7 +56,13 @@ That's exactly right. Because I've done more in my life than most people ever th
 Another -
 
 [00:04:30] Susan Meckley:  
-last 24 hours. Can I please have another 24 hours?"
+last 24 -
+
+[00:04:31] Art Bell:  
+Yeah.
+
+[00:04:32] Susan Meckley:  
+Can I please have another 24 hours?"
 
 [00:04:34] Art Bell:  
 Well, it varied in conditions, I'm sure, from absolutely beautiful with nice lazy afternoons in the sun, to probably the worst was what?

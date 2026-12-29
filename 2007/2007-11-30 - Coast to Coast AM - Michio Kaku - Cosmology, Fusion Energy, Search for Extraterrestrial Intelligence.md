@@ -1364,7 +1364,7 @@ Yeah, annihilated with matter, and we're the leftovers of that titanic collision
 But it can't really disappear, can it? So it's
 
 [02:12:43] Michio Kaku:  
-It turned to energy. You read Dan Brown's book about the Vatican, he postulates that this secret society of anti-Catholics created an antimatter bomb to blow up the Vatican.
+It turned to energy. If you read Dan Brown's book about the Vatican, he postulates that this secret society of anti-Catholics created an antimatter bomb to blow up the Vatican.
 
 [02:12:58] Art Bell:  
 Well,

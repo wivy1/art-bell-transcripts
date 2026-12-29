@@ -284,7 +284,13 @@ Well, back in the 1700s, they used to pay their taxes with hemp because it was m
 Oh, that's right.
 
 [00:26:26] Caller 5 (JD):  
-As back as far as 1700s go. Yeah. Where is this big hemp victory for in WWII that we had at one time? Hemp victory.
+As back as far as 1700s go.
+
+[00:26:28] Art Bell:  
+Yeah.
+
+[00:26:29] Caller 5 (JD):  
+Where is this big hemp victory for in WWII that we had at one time? Hemp victory.
 
 [00:26:36] Art Bell:  
 Hemp for- Hemp for Victory is what it was actually. Yes. Look, it's time we took off the idiot blinders. Marijuana is not nearly so harmful as is alcohol. That's fact. The cost of alcohol to our national economy is about $100 billion or better per year. Very damaging. The cost of marijuana in that regard would probably be just a tiny fraction of 1% of alcohol. So there you are, Wildcard line. You're on the air. Hello.
@@ -1532,7 +1538,13 @@ Why not?
 Because there are no boundaries in terms of frequencies that we know of. I mean, there is zero and there is infinity, but there, you don't have distance limitations. And so, if I say I think the proper reference frame for viewing nature is a duplex space of this nature, of these two reciprocal subspaces, and that they, and somehow what our intention put into a device does-that conditions a space. That conditioning of the space, and all the equipment in it, by the way, somehow acts to couple these two aspects of physical reality together.
 
 [01:33:18] Art Bell:  
-But it does so with the speed of communication that can't be measured because it's probably it's not measurable. Well, it's instant, right?
+But it does so with the speed of communication that can't be measured because it's probably it's not measurable.
+
+[01:33:28] William A. Tiller:  
+Well-
+
+[01:33:28] Art Bell:  
+It's instant, right?
 
 [01:33:30] William A. Tiller:  
 I don't think - no. I don't like infinities, and I don't like instant.

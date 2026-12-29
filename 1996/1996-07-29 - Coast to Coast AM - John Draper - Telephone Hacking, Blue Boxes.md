@@ -749,10 +749,16 @@ Name.
 Yeah. And the article came out in Esquire magazine, and when it did, I mean, it hit the phone companies like a bomb. I mean, their secret was literally out. It didn't take long before Steve Wozniak, co-founder of Apple Computer, was pawing through the technical Bell journals at his local college and discovered a certain Bell technical journal that gave the frequencies of the little blue box.
 
 [00:46:33] Art Bell:  
-He
+Hmm.
 
 [00:46:34] John Draper:  
-Discovered that the frequencies of the little blue box were quite different from the frequencies published in the Esquire magazine, which was deliberately given out directly to prevent people from doing it.
+He discovered that the frequencies of the little blue box were quite different from the frequencies that were published in Esquire magazine, which were deliberately given incorrectly
+
+[00:46:43] Art Bell:  
+Oh, oh.
+
+[00:46:44] John Draper:  
+To prevent people from doing it.
 
 [00:46:46] Art Bell:  
 Very good. However,
@@ -2209,10 +2215,10 @@ Never heard of that. Well, I've heard a lot of strange stuff in my life.
 In other words, Captain, it's still going on.
 
 [01:35:15] John Draper:  
-Oh, there's no doubt that it's going on. I mean, look at the publicity that Kevin Mitnick got with his antics with the
+Oh, there's no doubt that it's going on. I mean, look at the publicity that Kevin Mitnick got with his antics with the phones.
 
-[01:35:25] Art Bell:  
-Phones. Will it be true? Do you think, Captain, with PGP and the advances, all the advances, are the hackers always going to manage to keep up, or either be a step of or one step behind those people trying to keep people like you used to be used to be out?
+[01:35:26] Art Bell:  
+Will it be true, do you think, Captain, with PGP and the advances, all the advances, are the hackers always going to manage to keep up, or either be a step of or one step behind those people trying to keep people like you used to be used to be out?
 
 [01:35:44] John Draper:  
 Yeah, it's always going to be that way. There's always going to be one group going to go out and figure something else out, and then they're going to come back and counter it with something else.
@@ -3938,13 +3944,13 @@ And I don't know what that issue was, but I was basically heard about a lot of p
 Ah, okay. Well, you're on. So, what did you say on that TV show?
 
 [02:24:36] Caller 22 (Seven):  
-Ah, the television show was produced by Anthony Moore to basically try and give a fair shake to the hacker hysteria that's been covering the press the past couple years. right, and he basically wanted to talk to which people that are on the inside track with the underground, people that've been around a while and stuff and
+Ah, the television show was produced by Anthony Moore to basically try and give a fair shake to the hacker hysteria that's been covering the press the past couple years.
 
-[02:24:51] Art Bell:  
-Things,
+[02:24:45] Art Bell:  
+Right.
 
-[02:24:51] Caller 22 (Seven):  
-To see if that perception by the public is actually reality, or if it's a bad deal, a bad shake.
+[02:24:46] Caller 22 (Seven):  
+And he basically wanted to talk to a bunch of people that are on the inside track with the underground, people that've been around a while and stuff and things, to see if that perception by the public is actually reality, or if it's a bad deal, a bad shake.
 
 [02:24:59] Art Bell:  
 Yeah.
@@ -4997,13 +5003,16 @@ Reliability. As far as the hacker community is concerned, encryption does not ex
 Well, in all probability, yeah. That we talk about that really. In other words, the newer encryption methods, for all we know, there are little doors specifically that were designed with the help of intelligence people. That kind of thing, right?
 
 [02:54:30] Caller 34 (Doctor Kat):  
-Well, actually, when Phil Zimmermann released PGP, he released it and in source code, which meant that anybody could go into PGP and verify that it was written correctly, did
+Well, actually, when Phil Zimmermann released PGP, he released it and in source code, which meant that anybody could go into PGP and verify that it was written correctly,
 
 [02:54:42] Art Bell:  
-Not
+Ah.
 
-[02:54:43] Caller 34 (Doctor Kat):  
-Have any backdoors.
+[02:54:42] Caller 34 (Doctor Kat):  
+Did not have any backdoors.
+
+[02:54:44] Art Bell:  
+Uh-huh.
 
 [02:54:45] Caller 34 (Doctor Kat):  
 So the source code of PGP is available.
@@ -5230,13 +5239,28 @@ Hi, I just have a few questions.
 Hi, where are you?
 
 [03:04:07] Caller 38:  
-I'm in well, 805 to 6.7, but I'm small time, so probably a new recognizer. I just have a few questions. Have you ever heard of the Maus pop? For what pop, Maus? Spell that. M a u v e. Oh, Maus pop. No, I haven't. What
+I'm in well, 805 to 6.7, but I'm small time, so probably a new recognizer. I just have a few questions. Have you ever heard of the mauve box?
+
+[03:04:18] John Draper:  
+Heard of what box?
+
+[03:04:19] Caller 38:  
+Mauve.
+
+[03:04:21] John Draper:  
+Spell that.
+
+[03:04:22] Caller 38:  
+M-A-U-V-E.
+
+[03:04:24] John Draper:  
+Oh, mauve box. No, I haven't.
 
 [03:04:26] Art Bell:  
-Is
+What is it?
 
-[03:04:26] Caller 38:  
-It? Well, it basically says here that it's kind of like a tap without leaving fingerprints. It's kind of like you when you put soap in water and it repels things. Oh. It let's see it lets your phone transmit to another phone basically and it accomplishes the tap. That's all it says.
+[03:04:27] Caller 38:  
+Well, it basically says here that it's kind of like a tap without leaving fingerprints. It's kind of like you when you put soap in water and it repels things. Oh. It let's see it lets your phone transmit to another phone basically and it accomplishes the tap. That's all it says.
 
 [03:04:53] John Draper:  
 Oh, okay.

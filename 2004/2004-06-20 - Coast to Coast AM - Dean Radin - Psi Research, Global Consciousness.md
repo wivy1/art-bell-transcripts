@@ -1881,8 +1881,8 @@ Well, you mentioned yourself. People don't like negative information, scary, cre
 [02:03:46] Dean Radin:  
 But they also don't want
 
-[02:03:48] Art Bell:  
-The brain protects itself against that, right?
+[02:03:47] Art Bell:  
+And so the brain protects itself against that, right?
 
 [02:03:50] Dean Radin:  
 Right, but they also don't want ideas that challenge our deeply held beliefs.
