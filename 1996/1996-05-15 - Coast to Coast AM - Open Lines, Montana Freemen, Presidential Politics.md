@@ -415,7 +415,13 @@ Really?
 And they do more stand up fighting.
 
 [00:40:21] Art Bell:  
-Really? That's what I like. I mean, they get locked down on the ground and it turns into a wrestling match, and I yeah, I get bored.
+Really? That's what I like. I mean, they get locked down on the ground and it turns into a wrestling match, and I-
+
+[00:40:26] Caller 8 (Brian):  
+Yeah.
+
+[00:40:27] Art Bell:  
+I get bored.
 
 [00:40:28] Caller 8 (Brian):  
 More grappling is you know
@@ -565,10 +571,22 @@ I know.
 No. No. No matter how it might come out in court later, I would say these guys ought to walk out of there now.
 
 [00:50:21] Caller 10 (Kate):  
-Oh, I think so too. To save their lives, I think they should too.
+Oh, I think so too.
+
+[00:50:21] Art Bell:  
+You know.
+
+[00:50:21] Caller 10 (Kate):  
+To save their lives, I think they should too.
 
 [00:50:23] Art Bell:  
-I really do. Thank you very much for the call, and that would be my advice to them. Even though I don't agree with their cause, I would say at this point, you really ought to come out, and at the very least, you certainly ought to get the women and children the hell out of there. And that's what real men would do, knowing what is probable. You know, if you're going to find it out, if that is what you decide to do, then that's, I guess, your choice. I'm talking to them now. It really is your choice, you know, and I know that maybe that's what you want to do. But I wouldn't take the women and children with me. If you're going to have bullets end this, then get them out of there. East of the Rockies, you're on the air. Hello.
+I really do.
+
+[00:50:24] Caller 10 (Kate):  
+Yeah.
+
+[00:50:25] Art Bell:  
+Thank you very much for the call, and that would be my advice to them. Even though I don't agree with their cause, I would say at this point, you really ought to come out, and at the very least, you certainly ought to get the women and children the hell out of there. And that's what real men would do, knowing what is probable. You know, if you're going to find it out, if that is what you decide to do, then that's, I guess, your choice. I'm talking to them now. It really is your choice, you know, and I know that maybe that's what you want to do. But I wouldn't take the women and children with me. If you're going to have bullets end this, then get them out of there. East of the Rockies, you're on the air. Hello.
 
 [00:51:13] Caller 11:  
 Hi, Art. Hi. Hi, great. I love your show. Okay, I have a question and I have a comment.

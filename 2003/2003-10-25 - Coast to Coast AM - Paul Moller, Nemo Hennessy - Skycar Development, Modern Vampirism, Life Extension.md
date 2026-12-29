@@ -922,8 +922,11 @@ That's correct.
 [01:28:50] Art Bell:  
 All right.
 
+[01:28:51] Caller 1 (Ty):  
+I just-
+
 [01:28:51] Paul Moller:  
-My home base. That's where I was born. Was British Columbia.
+My old home base. That's where I was born. Was British Columbia.
 
 [01:28:55] Caller 1 (Ty):  
 Really? Oh, fantastic! I spoke to you back in '95 about an idea, and you actually went ahead with it, and that was fantastic. While I was working at a country club in Central Missouri, solar car racing with Stanford, Berkeley, and the University of Waterloo, I just happened to pick up an Equinox magazine off the shelf from May/June '89. That's a magazine of Canadian discovery, kind of Canada's National Geographic. And I just happened to notice under the Nexus section, up up and away, an article with the 300 model. And I just thought I'd briefly mention some of the things here. It says here, "Canadian Paul Moller first studied hovercraft technology when, at the age of five, he watched hummingbirds in flight. He was obviously impressed. For today, with a doctorate from Montreal's McGill University and 15 years teaching experience, aeronautical engineering at University of California Davis, he has created a hummingbird for humans. Working with a staff of 25 specialists, Moller has invented the Moller 300 Aerobot, a 19-foot, six-meter, three-passenger, one-ton, 900-kilogram vertical takeoff landing VTOL vehicle that he believes could be the solution for the world's congested roadways."
@@ -2660,7 +2663,13 @@ So how about that?
 All right. First of all, I am a member, also of the Church of Satan, which I became familiar with about oh, I guess that was about 15 years ago.
 
 [03:11:21] Art Bell:  
-You are? You didn't tell me that.
+You are?
+
+[03:11:21] Nemo Hennessy:  
+I have-
+
+[03:11:21] Art Bell:  
+You didn't tell me that.
 
 [03:11:22] Nemo Hennessy:  
 Oh well, it's not a problem.
@@ -2672,7 +2681,7 @@ Well, I
 And I will add that I have joined many organizations.
 
 [03:11:27] Art Bell:  
-Could have put it in your resume.
+Could have put it in your resume here.
 
 [03:11:29] Nemo Hennessy:  
 Oh, I didn't realize that would be very critical.

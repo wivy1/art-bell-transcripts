@@ -1715,7 +1715,7 @@ Mm-hmm. Everywhere, all around me, and it struck me as really strange, and it st
 Had you led, you know, I don't know how to ask this question. Had you led a good life? I mean, had you been basically a good person?
 
 [01:16:46] Pamela Reynolds:  
-Oh, that's a fabulous question. Because when I first got there, my first thought was, I hope I'm in the right place. Because I have not lived a perfect life. I've always been a loving person, but you know, I was taught in a very stringent Christian environment that if you screw up, that's where you go.
+Oh, that's a fabulous question. Because when I first got there, my first thought was, I hope I'm in the right place. Because I have not lived a perfect life. I've always been a loving person, but you know, I was taught in a very stringent Christian environment that if you screw up, guess where you go?
 
 [01:17:09] Art Bell:  
 Yeah, that's right.
@@ -3332,7 +3332,13 @@ Oh my gosh, folks! If you want to see this, this is astounding to see. Go to my 
 Well, that was no vessel. That was an artery.
 
 [02:29:17] Art Bell:  
-I know, but its relative size in the angiogram is clear compared to the balloon size.
+I know, but its relative size in the angiogram is clear
+
+[02:29:21] Pamela Reynolds:  
+Absolutely.
+
+[02:29:22] Art Bell:  
+compared to the balloon size.
 
 [02:29:24] Pamela Reynolds:  
 Absolutely. Yes, it's a wonder that I survived long enough to be a beneficiary of this remarkable surgery.

@@ -292,7 +292,7 @@ Yes, I think this technology, and it's not just me, Art. I just happen to be luc
 Have you sent a human into the past?
 
 [01:09:44] David Lewis Anderson:  
-We have. We have experience. We have, and I don't think we're the only one who's done it, and I know this will create a lot of stir because I don't want it to be the focus of this show. I really don't want it to be because transparency and the need for support from your listeners is so important. The short answer is yes. We have exposed humans to accelerated and retarded rates of time. Absolutely, yes.
+We have. We have exper- We have, and I don't think we're the only one who's done it, and I know this will create a lot of stir because I don't want it to be the focus of this show. I really don't want it to be because transparency and the need for support from your listeners is so important. The short answer is yes. We have exposed humans to accelerated and retarded rates of time. Absolutely, yes.
 
 [01:10:11] Art Bell:  
 All right, so in the spirit of time travel movies, is it the kind of deal where you sit in a chamber or a chair or something that where you're exposed to this field and then the change begins when you turn all this on?

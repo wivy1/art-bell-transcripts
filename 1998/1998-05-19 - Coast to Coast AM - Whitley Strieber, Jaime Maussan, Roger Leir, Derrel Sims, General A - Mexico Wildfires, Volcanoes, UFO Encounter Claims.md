@@ -789,7 +789,7 @@ Yes, I know.
 And I'm sure I've heard so many wonderful things about yourself, and obviously you are aware of what's happening. So they try to discredit people by laughing at people making jest of that which is going on. The things that I have seen are normal to me, and if I just speak to anyone like Whitley or Derrel, they understand. But to the normal public, the so-called international military complex, which controls all of this, as I'm sure you're aware, your listeners are aware of, they say one thing: they cannot handle it, and when you can't handle something, laugh.
 
 [01:30:50] Art Bell:  
-Yes, you're exactly right, General. Here's somebody who's a skeptic and says, "Aren't if General A is truly a general, and is frightened enough that he is coming on anonymously, why would he give enough information about his personal encounter that could easily be traced back to him by others at the scene?"
+Yes, you're exactly right, General. Here's somebody who's a skeptic and says, "Art, if General A is truly a general, and is frightened enough that he is coming on anonymously, why would he give enough information about his personal encounter that could easily be traced back to him by others at the scene?"
 
 [01:31:14] Roger Leir:  
 I want to jump in and answer that, and then General can make further comments.

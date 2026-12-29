@@ -377,7 +377,13 @@ Yes. Yeah, because he gave out absolutely inaccurate information about me. But a
 Well, after you threatened a lawsuit,
 
 [00:28:32] Art Bell:  
-Of course I threatened a lawsuit. He said things that were damaging. I mean, he said that I was tampering with my affiliates and threatening my affiliates if they would let him on the air and that kind of thing. That was garbage, total garbage. Of course.
+Of course I threatened a lawsuit. He said things that were damaging. I mean, he said that I was tampering with my affiliates and threatening my affiliates if they would let him on the air and that kind of thing. That was-
+
+[00:28:46] Caller 3 (Bert):  
+Well-
+
+[00:28:46] Art Bell:  
+Garbage, total garbage. Of course.
 
 [00:28:47] Caller 3 (Bert):  
 So where is his credibility? He wrote, you know, Stanton Friedman, very credible researcher who wrote the book on Roswell and lots of other stuff. And Korff wrote a book debunking Roswell.
@@ -1696,10 +1702,22 @@ Right.
 And so yeah, sure, the hoax was a hoax. I think we all know that.
 
 [02:20:43] Michael Theroux:  
-Well, if you're looking at the other radar anomalies, I don't think they looked anything like what was presented by NEXRAD over Turret Peak for those days. You didn't see the giant rings that you saw like around Amarillo or Brownsville, Texas.
+Well, if you're looking at the other radar anomalies, I don't think they looked anything like what was presented by NEXRAD over Turret Peak for those days. You didn't see the giant rings that you saw like around Amarillo or-
+
+[02:20:57] Art Bell:  
+Right.
+
+[02:20:57] Michael Theroux:  
+Brownsville, Texas.
 
 [02:20:58] Art Bell:  
-Right. Exactly. Oh, the one around Brownsville is really incredible. Yeah, incredible. All right. Well, listen, let's take some calls. First-time caller line, you're on the air with Michael Theroux. Hi.
+Right. Exactly. Oh, the one around Brownsville is really incredible.
+
+[02:21:03] Michael Theroux:  
+Yeah.
+
+[02:21:03] Art Bell:  
+Incredible. All right. Well, listen, let's take some calls. First-time caller line, you're on the air with Michael Theroux. Hi.
 
 [02:21:09] Caller 7 (Cosmo):  
 Yeah, hi. This is Cosmo calling from Houston, Texas.

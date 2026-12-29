@@ -632,7 +632,13 @@ Avian - birds - magnetoreception is they're detecting the magnetic field lines o
 Got it.
 
 [01:26:02] Dean Radin:  
-So it turns out that the reason that birds are able to do that is due to a quantum coherence effect. So this is now taking these very elementary, strange quantum connections and having it emerge all the way up into a level of a living system, and previously physicists thought, well, this is impossible because you need special states of quantum coherence, which require states that are exotic, like extremely small and extremely cold, and so on. But this is no longer the case. We now know that it also exists for long periods of time in hot, wet systems like biology. So the next step is going to be finding it in the brain, and the step from there to something like a psi phenomena, I think, is a small step. And this area of research is moving so quickly that I don't think we're going to need to wait 20 years to find this. We might be within a matter of two to five years before someone makes this discovery, and at that point, as I had predicted in my book, at that point suddenly, the past century of psi data will no longer look quite so anomalous as it did before, and people will start predicting, well, you know, maybe there should be something like telepathy, and then it'll change how the mainstream views this large body of data and of course the countless anecdotes that people have about these things.
+So it turns out
+
+[01:26:03] Art Bell:  
+Right.
+
+[01:26:03] Dean Radin:  
+That the reason that birds are able to do that is due to a quantum coherence effect. So this is now taking these very elementary, strange quantum connections and having it emerge all the way up into a level of a living system, and previously physicists thought, well, this is impossible because you need special states of quantum coherence, which require states that are exotic, like extremely small and extremely cold, and so on. But this is no longer the case. We now know that it also exists for long periods of time in hot, wet systems like biology. So the next step is going to be finding it in the brain, and the step from there to something like a psi phenomena, I think, is a small step. And this area of research is moving so quickly that I don't think we're going to need to wait 20 years to find this. We might be within a matter of two to five years before someone makes this discovery, and at that point, as I had predicted in my book, at that point suddenly, the past century of psi data will no longer look quite so anomalous as it did before, and people will start predicting, well, you know, maybe there should be something like telepathy, and then it'll change how the mainstream views this large body of data and of course the countless anecdotes that people have about these things.
 
 [01:27:30] Art Bell:  
 Well, you speak of a different model of reality in order to even begin to understand all of this, and that's a tough row to hoe for a lot of people. A different model of reality.
@@ -1041,10 +1047,16 @@ There's a medium somewhere. I'm convinced, or maybe it's just that I need to com
 Laurie in Salem, Oregon, you're on with Dean Radin. Hi,
 
 [02:25:19] Caller 11 (Laurie):  
-Hi, Art. Hi, many blessings. Thank you, Dean.
+Hi, Art. Hi, many blessings.
+
+[02:25:22] Art Bell:  
+Thank you.
+
+[02:25:22] Caller 11 (Laurie):  
+Dean?
 
 [02:25:23] Dean Radin:  
-Yes,
+Yes.
 
 [02:25:23] Caller 11 (Laurie):  
 I have been trying to find the answer to this question. I had full intent, consciously sat on my couch to go into my room and go to sleep and go be with my dog Sadie. She passed away four years ago this July, and I went in with, like I said, full intentions, fully conscious, aware of what I wanted to do. Went in my bed, went to sleep, right away went with her. But in real life, I could hear the phone ringing, and I did not want to leave my dream, so I ignored it and kept continuing my journey with my dog. The phone's ringing and ringing. Finally, I was able to shut it out, and when I woke up, I remembered the phone ringing, and I kind of got perturbed and walked over to the phone, and who was calling? Pushed the button, and it was my voice saying "Hello, Sadie."

@@ -2480,9 +2480,15 @@ And there is an umbilical cord which fits into the side of the missile.
 Right.
 
 [02:37:52] Caller 10 (William):  
-Right. These things were still in place, but there was no missile. Now, when my friend, the gunner's mate, had put this missile on board, his maintenance records, the first thing that they do is attach the external umbilical cord to the internal coupling.
+Right. These things were still in place, but there was no missile. Now, when my friend, the gunner's mate, had put this missile on board, his maintenance records, the first thing that they do is attach the external umbilical cord
 
-[02:38:08] Art Bell:  
+[02:38:06] Art Bell:  
+Sure.
+
+[02:38:06] Caller 10 (William):  
+to the internal coupling.
+
+[02:38:07] Art Bell:  
 Sure. Of course.
 
 [02:38:09] Caller 10 (William):  
@@ -2789,7 +2795,13 @@ I've got you.
 Okay.
 
 [02:56:54] Art Bell:  
-Yes, I know the Germans are sensitive about a lot of things, low flying aircraft, a lot of other stuff. Yeah.
+Yes, I know the Germans are sensitive about a lot of things,
+
+[02:56:57] Caller 12 (Brad):  
+Yeah.
+
+[02:56:57] Art Bell:  
+low flying aircraft, a lot of other stuff. Yeah.
 
 [02:57:01] Caller 12 (Brad):  
 One of the things that occurred was that while the man was on the radio, he started to become extremely excited and called us around to the back of the track where he was relaying information. He spoke Czechoslovakian. His grandparents were in Czechoslovakia, and he'd even gotten permission to visit them. But what the report was going on was he was claiming that he was overhearing one of the Czech pilots chasing an object that had invaded their space.

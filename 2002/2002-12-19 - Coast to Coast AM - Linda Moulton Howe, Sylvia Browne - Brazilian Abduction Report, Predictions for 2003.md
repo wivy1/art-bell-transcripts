@@ -503,13 +503,19 @@ He started the Atheistic Society.
 Yes.
 
 [00:48:54] Art Bell:  
-Has he really? I'll be doggone. Amazing.
+Has he really?
+
+[00:48:55] Sylvia Browne:  
+Yeah.
+
+[00:48:56] Art Bell:  
+I'll be doggone. Amazing.
 
 [00:48:59] Sylvia Browne:  
-Yeah, he's amazing.
+Yeah, he is amazing.
 
-[00:49:01] Art Bell:  
-Yeah. All right. Well, one of the things that we've already faced, the buildings in New York came down, the Pentagon. We're facing terrorism, and I think almost everybody would like to know what you know, if anything, about what this country or the world, for that matter, faces ahead with terrorism.
+[00:49:00] Art Bell:  
+Randi. Yeah. All right. Well, one of the things that we've already faced, the buildings in New York came down, the Pentagon. We're facing terrorism, and I think almost everybody would like to know what you know, if anything, about what this country or the world, for that matter, faces ahead with terrorism.
 
 [00:49:20] Sylvia Browne:  
 You know what I'm the most concerned about? Not you know everybody's worried about airplanes. What I'm the most concerned about is our transportation. I'm worried about our trucks, our trains. What better way to cripple us? Our than to cripple us with our food products coming in and out.
@@ -1406,7 +1412,13 @@ Absolutely said that to me in his office.
 You were in Egypt then.
 
 [01:54:21] Sylvia Browne:  
-Oh, yeah. Zahi's a great friend of mine. He said, but he said I can't, you know, say that, you know, because he said I'd look stupid. But he said, you know, you can say it. I mean, I would never divulge it, you know. But I mean, over there he has to because he's a director of, you know,
+Oh, yeah.
+
+[01:54:21] Art Bell:  
+You were in his office.
+
+[01:54:22] Sylvia Browne:  
+Zahi's a great friend of mine. He said, but he said I can't, you know, say that, you know, because he said I'd look stupid. But he said, you know, you can say it. I mean, I would never divulge it, you know. But I mean, over there he has to because he's a director of, you know,
 
 [01:54:36] Art Bell:  
 Antiquities. Yes.

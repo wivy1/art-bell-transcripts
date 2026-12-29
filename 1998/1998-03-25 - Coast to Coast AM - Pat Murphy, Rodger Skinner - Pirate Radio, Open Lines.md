@@ -694,13 +694,13 @@ So it was probably radiating all. I never did check to see, you know, how great 
 Drives the phone company nuts.
 
 [00:32:15] Caller 4 (John):  
-It. I am assuming it did. You know. Tonight you're talking about Lafayette Radio. You're talking Heathkit. I worked for both of them. You remember? You remember the Lafayette that he was talking about? Phonographs.
+It. I am assuming it did. You know. Tonight you're talking about Lafayette Radio. You're talking Heathkit. I worked for both of them. You remember? You remember the Lafayette that he was talking about? Phonographs. Yeah.
 
 [00:32:26] Art Bell:  
-Yeah. Yeah. Yeah.
+Yeah.
 
 [00:32:26] Caller 4 (John):  
-I used to work for him as a technician.
+Yeah. I used to work for him as a technician.
 
 [00:32:28] Art Bell:  
 Did you really?

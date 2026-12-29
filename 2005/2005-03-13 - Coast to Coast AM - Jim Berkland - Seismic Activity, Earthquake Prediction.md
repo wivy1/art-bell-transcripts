@@ -937,10 +937,16 @@ Well, here down in Owen in Mammoth Lakes, within a week there were three quakes 
 Right.
 
 [01:02:04] Jim Berkland:  
-There was a rash of quakes at Mammoth Lakes and up at Lassen and up at Yellowstone, small ones, but there was a 5.5 in western Utah and another 5.5 down your way. We're down by the deposit nuclear repository site, where there wasn't supposed to be any five magnitude quakes.
+There was a rash of quakes at Mammoth Lakes and up at Lassen and up at Yellowstone, small ones, but there was a 5.5 in western Utah and another 5.5 down your way. We're down by the deposit nuclear depository site, where there wasn't supposed to be any five magnitude quakes.
 
 [01:02:25] Art Bell:  
-Yes. Have they? By the way, have they noticed that?
+Yes. Have they -
+
+[01:02:25] Jim Berkland:  
+Yucca Mountain.
+
+[01:02:26] Art Bell:  
+By the way, have they noticed that?
 
 [01:02:31] Jim Berkland:  
 Have they noticed it?

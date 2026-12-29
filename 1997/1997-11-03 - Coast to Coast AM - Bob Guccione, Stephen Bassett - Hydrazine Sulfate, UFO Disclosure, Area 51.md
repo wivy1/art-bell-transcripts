@@ -412,13 +412,19 @@ Well, they even posed in the video a theory, which they aired. In other words, t
 Sure.
 
 [00:56:50] Stephen Bassett:  
-There's things that'll run on that. It will not run on Discovery, which is trying to maintain a certain how would you say level of acceptance and credentials
+There's things that'll run on that. It will not run on Discovery, which is trying to maintain a certain how would you say level of acceptance and
+
+[00:56:59] Art Bell:  
+Yes.
+
+[00:56:59] Stephen Bassett:  
+Credentials and so forth.
 
 [00:57:00] Art Bell:  
-And so forth.
+Yes.
 
-[00:57:00] Stephen Bassett:  
-Yes. Yes. It's on the Learning Channel that has become the all alien cable channel. All aliens all the time. They are running a series of documentaries over and over and over again, which is highly significant. But they don't run on Discovery. This Phoenix show was run on Discovery itself, and for them to run a show that clearly raises the UFO issue, does not resolve it, points pokes holes in the standard government responses, which we are so used to, we know them all by heart, is an indication that that very significant station is moving its editorial policy slowly around, and that is indicative we're going to see higher level expositions of this material may be at higher level channels and higher level media.
+[00:57:01] Stephen Bassett:  
+It's on the Learning Channel that has become the all alien cable channel. All aliens all the time. They are running a series of documentaries over and over and over again, which is highly significant. But they don't run on Discovery. This Phoenix show was run on Discovery itself, and for them to run a show that clearly raises the UFO issue, does not resolve it, points pokes holes in the standard government responses, which we are so used to, we know them all by heart, is an indication that that very significant station is moving its editorial policy slowly around, and that is indicative we're going to see higher level expositions of this material may be at higher level channels and higher level media.
 
 [00:57:50] Art Bell:  
 All right, obviously, obviously, Steve, it got good ratings because I have information here showing that Discovery is going to re-air that program on November 9th.
@@ -818,17 +824,23 @@ Yeah, sure.
 [01:31:25] Stephen Bassett:  
 Corso publishes this book, and nothing has happened really within the UFO community. Plenty has happened, but in the main world, nothing has happened. Why? Very simple reason. Remember those two postures about the media?
 
-[01:31:38] Art Bell:  
-Yes. Oh yes.
+[01:31:39] Art Bell:  
+Yes.
 
 [01:31:39] Stephen Bassett:  
+All right?
+
+[01:31:39] Art Bell:  
+Oh yes.
+
+[01:31:40] Stephen Bassett:  
 No straight UFO stories.
 
-[01:31:40] Art Bell:  
-Sure. Well,
+[01:31:41] Art Bell:  
+Sure.
 
-[01:31:41] Stephen Bassett:  
-Colonel Corso's book is a UFO story, and they don't do UFO stories. All right. Now, the government is in an interesting position with respect to Corso, isn't it? It only has three options. Option number one: come forward with clear evidence that Colonel Corso, due to advancing age and other illnesses, has become essentially delusional, senile, and has acted inappropriately. It's very unfortunate. They hope that he gets care. They're willing to help him, et cetera, et cetera, and everything in the book is nonsense.
+[01:31:42] Stephen Bassett:  
+Well, Colonel Corso's book is a UFO story, and they don't do UFO stories. All right. Now, the government is in an interesting position with respect to Corso, isn't it? It only has three options. Option number one: come forward with clear evidence that Colonel Corso, due to advancing age and other illnesses, has become essentially delusional, senile, and has acted inappropriately. It's very unfortunate. They hope that he gets care. They're willing to help him, et cetera, et cetera, and everything in the book is nonsense.
 
 [01:32:11] Art Bell:  
 Don't think they can make that case.

@@ -437,7 +437,7 @@ So you're telling me you are?
 I submit to you and to the world for your examination and critiquing the fact that yes, the timewave, with its end point in December 21st, 2012, describes with as great an accuracy as I am able to discern the actual vicissitudes of novelty and habit in history and natural history. That's the claim. That's right.
 
 [00:49:36] Art Bell:  
-Terence, have you submitted this? I mean, this is serious science that you're discussing. Have you submitted this because of its repeatability? That's science. Now, have you submitted this to peer review?
+Terence, have you submitted this? I mean, this is serious science that you're discussing. Have you submitted th- because of its repeatability? That's science. Now, have you submitted this to peer review?
 
 [00:49:48] Terence McKenna:  
 Well, among mathematicians, yes, and there's a lively debate raging on the internet about that. Let me say something though here about science and why the acceptance of the timewave can't really occur under the tent of ordinary science. You have mentioned repeatability. Repeatability is the idea at the very basis of the scientific method, at the very basis of experiment.

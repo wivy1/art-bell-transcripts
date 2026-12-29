@@ -1898,7 +1898,7 @@ Well, what pushed you to go public?
 What pushed me to go public essentially was fear.
 
 [03:01:11] Art Bell:  
-Fear of what? Fear of death? Fear of prosecution? Fear of?
+Fear of what? Fear of death? Fear of prosecution? Fear of persecution?
 
 [03:01:15] Bob Lazar:  
 Well, just fear in general. I imagine you can add them all together, and that was essentially what I was feeling at the time. You know, at that time, I had nothing other than what I had said to anybody, for the most part, if I suddenly disappeared off the face of the earth-

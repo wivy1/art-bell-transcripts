@@ -877,7 +877,13 @@ That's been the holy grail.
 The holy grail of a lot of technology because you can imagine that you could produce generators the size of, I'm going to be exaggerating here, thimbles that would produce enough power for an entire city.
 
 [00:59:23] Art Bell:  
-Well, you could produce certainly generators that would be far more efficient. Line losses in transmission lines would disappear. It would be a revolution, yes.
+Well, you could produce certainly generators that would be far more efficient. Line losses in transmission lines
+
+[00:59:31] Richard C. Hoagland:  
+That's right.
+
+[00:59:31] Art Bell:  
+would disappear. It would be a revolution, yes.
 
 [00:59:35] Richard C. Hoagland:  
 At all different levels, and in the 1980s, under the Reagan administration, when Dr. Chu at the University of Houston, I think, produced something kind of close to room temperature. You only had to cool it with liquid nitrogen,
@@ -886,10 +892,16 @@ At all different levels, and in the 1980s, under the Reagan administration, when
 Right?
 
 [00:59:50] Richard C. Hoagland:  
-Which is a lot cheaper than liquid helium, which they've had to cool previous superconductors. It looked like we'd have maglev trains and all kinds of other things, and they were announcing the Holy Grail had been achieved, the new millennium. Nothing ever happened, did it? There still is no. No, it went.
+Which is a lot cheaper than liquid helium, which they've had to cool previous superconductors. It looked like we'd have maglev trains and all kinds of other things,
 
-[01:00:09] Art Bell:  
-It went quiet.
+[01:00:00] Art Bell:  
+Sure.
+
+[01:00:00] Richard C. Hoagland:  
+and they were announcing the Holy Grail had been achieved, the new millennium. Nothing ever happened, did it? There still is no-
+
+[01:00:08] Art Bell:  
+No, it went, it went quiet.
 
 [01:00:10] Richard C. Hoagland:  
 It went very quiet. Well, that's kind of that's a whole other show, all right. The point is that I got very intrigued as we got into the hyperdimensional models. Why does superconductivity exist at all? And it turns out, all right, it turns out that it's because of hyperdimensional physics.
@@ -1099,7 +1111,13 @@ And the history of Arizona politics, interesting.
 Oh, it's fascinating.
 
 [01:09:33] Richard C. Hoagland:  
-More governors come and go, leaving unceremoniously.
+More governors have wound up
+
+[01:09:34] Art Bell:  
+Come and go. I know.
+
+[01:09:35] Richard C. Hoagland:  
+Leaving unceremoniously.
 
 [01:09:38] Art Bell:  
 I know.
@@ -1159,7 +1177,13 @@ They go down like a streamlined anvil.
 Yeah, and that's something really new.
 
 [01:11:28] Richard C. Hoagland:  
-It's really new because people are beginning to get it that money does not translate to integrity or honesty or service or anything. Now, there's one more very important point. There are two data points coming up on this very highly contested election. The next data point for Frances is the primary, which is September 8th, I believe. Okay, let me check my data here. We have 57 days to the primary. Arizona is a structured primary, meaning that only Republicans can vote for Republicans, and only Democrats can vote for Democrats. Which means that if people want to see Frances elected, they have to get her on the ballot. They have to actually she has to win the primary against her Republican opponent. Which means that people need to turn out in droves and register Republican, so they can vote her into the actual race on September 8. Then, if they want, they can switch back to whatever party that they actually want to belong to. But it's the way the game is played, and at some level, politics, Art, unfortunately has become a game.
+It's really new because people are beginning to get it that money does not translate to integrity or honesty or service or anything. Now, there's one more very important point. There are two data points coming up on this very highly contested election. The next data point for Frances is the primary, which is September 8th, I believe. Okay, let me check my data here. We have 57 days to the primary. Arizona is a structured primary, meaning that only Republicans can vote for Republicans, and only Democrats can vote for Democrats. Which means that if people want to see Frances elected, they have to get her on the ballot. They have to actually she has to win the primary against her Republican opponent.
+
+[01:12:08] Art Bell:  
+Mm-hmm.
+
+[01:12:08] Richard C. Hoagland:  
+Which means that people need to turn out in droves and register Republican, so they can vote her into the actual race on September 8. Then, if they want, they can switch back to whatever party that they actually want to belong to. But it's the way the game is played, and at some level, politics, Art, unfortunately has become a game.
 
 [01:12:29] Art Bell:  
 Well, it's a small ray of hope. You remember The Who had a song called Won't Get Fooled Again? Remember that? At the very end of the song, they said, "New boss, same as the old boss." Well, Americans, I think, are starting to figure out that whichever boss from whichever party they elect, that's the way it turns out. New boss, same as the old boss.
@@ -1499,7 +1523,13 @@ Yep.
 Okay.
 
 [01:32:06] Richard C. Hoagland:  
-Now they can send you know email to. Well, we're actually going to change this very shortly because it has gotten to where we want technical input and people do rely on email. But I have not been able to handle the logistical problem of thousands of emails per week. I mean, we're not keeping up with what we're trying to do now because we do not have paid staff. I mean, this is a very small research political effort to try to change a very big problem, and we do not have the bucks to do that.
+Now they can send you know email to. Well, we're actually going to change this very shortly because it has gotten to where we want technical input and people do rely on email. But I have not been able to handle the logistical problem of thousands of emails per week. I mean, we're not keeping up with what we're trying to do now because we do not have paid staff. I mean, this is a very small research political effort to try to change a very big problem,
+
+[01:32:33] Art Bell:  
+Mm-hmm.
+
+[01:32:34] Richard C. Hoagland:  
+and we do not have the bucks to do that.
 
 [01:32:37] Art Bell:  
 Okay, very good. Look, I would like to begin taking calls.
@@ -1687,7 +1717,13 @@ Yes, it's Enterprise Mission.
 Enterprise Mission.
 
 [01:39:00] Richard C. Hoagland:  
-P.O. Box 1130, Placitas, P-L-A-C-I-T-A-S, which in Spanish means little plaza. Placitas, New Mexico, 87043.
+P.O. Box
+
+[01:39:01] Caller 1 (Jeannie):  
+Mm-hmm.
+
+[01:39:02] Richard C. Hoagland:  
+1130, Placitas, P-L-A-C-I-T-A-S, which in Spanish means little plaza. Placitas, New Mexico, 87043.
 
 [01:39:17] Caller 1 (Jeannie):  
 Okay, what's the name of the town again?
@@ -2217,7 +2253,13 @@ Well, all right, that's the ultimate negative. Let me try to ameliorate that jus
 Okay.
 
 [02:04:48] Richard C. Hoagland:  
-If things were going on the way they are, I would agree with you. But what's going to happen? And this is going to be my one and last prediction tonight, Art. We're going to see a couple of very interesting major events, and a lot of people are going to unfortunately get hurt. Those events are then going to sensitize a lot of other people that, oh my God, it's not linear. Things are happening that we can't control, and that means that the bulk of the mainstream will begin to pay attention to where they're not even on the paper at the moment. All right. At that point, the neat thing is this is the important thing everybody should take away from this conversation this evening. Nothing I'm discussing has to be invented. It already exists. It exists in the black world of national security, of physics, of the Cold War, of the development of extraordinary toys. You know that old joke about what's the difference between boys and men? It's just the expense of their toys.
+If things were going on the way they are, I would agree with you. But what's going to happen? And this is going to be my one and last prediction tonight, Art.
+
+[02:04:58] Art Bell:  
+All right.
+
+[02:04:58] Richard C. Hoagland:  
+We're going to see a couple of very interesting major events, and a lot of people are going to unfortunately get hurt. Those events are then going to sensitize a lot of other people that, oh my God, it's not linear. Things are happening that we can't control, and that means that the bulk of the mainstream will begin to pay attention to where they're not even on the paper at the moment. All right. At that point, the neat thing is this is the important thing everybody should take away from this conversation this evening. Nothing I'm discussing has to be invented. It already exists. It exists in the black world of national security, of physics, of the Cold War, of the development of extraordinary toys. You know that old joke about what's the difference between boys and men? It's just the expense of their toys.
 
 [02:05:51] Art Bell:  
 Right.

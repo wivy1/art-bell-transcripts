@@ -317,7 +317,13 @@ Excuse me, Art. I'm trying not to interrupt him, and I can't really hear him whe
 Okay.
 
 [00:30:06] Kal Korff:  
-So all I'm saying is, is that if you take the very first photo, you don't need a computer to look at that. Your eyeballs tell you by looking at the photo. Is that? I'm not even sure you know which one I'm referring to, Jim.
+So all I'm saying is, is that if you take the very first photo, you don't need a computer to look at that. Your eyeballs tell you by looking at the photo.
+
+[00:30:14] Jim Dilettoso:  
+Is that scientific?
+
+[00:30:14] Kal Korff:  
+And I'm not even sure you know which one I'm referring to, Jim.
 
 [00:30:17] Art Bell:  
 Yeah, let's nail that down. What are we referring to? Which photograph?
@@ -515,7 +521,13 @@ They are stills from a B movie.
 Do we know the producer, the director, and the distributor?
 
 [00:44:24] Kal Korff:  
-Rent the movie King Dinosaur, Jim. Again, get the book and look at it. If you can disprove it, go ahead. I will, as Art knows, go on and apologize and admit errors. I admit when I'm wrong. Okay, and nobody has come through here and has shown it, Jim. You haven't even looked at the book. At least I've read all the other 14 Meier books.
+Rent the movie King Dinosaur, Jim. Again, get the book and look at it. If you can disprove it, go ahead. I will, as Art knows, go on and apologize and admit errors. I admit when I'm wrong. Okay?
+
+[00:44:36] Jim Dilettoso:  
+Okay. That's, that's very fair.
+
+[00:44:36] Kal Korff:  
+And nobody has come through here and has shown it, Jim. You haven't even looked at the book. At least I've read all the other 14 Meier books.
 
 [00:44:44] Jim Dilettoso:  
 I just, I am a very busy person. I have many things to do, and when I investigate your contentions, Kal, and I just don't find any merit in the methodologies. I excuse you from my agenda, and I continue on.
@@ -716,7 +728,13 @@ Well, I don't know what Kal Korff's contention is, other than he claimed that he
 There are many, many, many people who would agree with Jim Dilettoso with regard to the Phoenix Lights situation. Kal, what are your criticisms of Jim's work in this area?
 
 [01:00:13] Kal Korff:  
-Well, before I address that, I need to make one thing very clear. I think that what happened that night, and I got very interested in it because it happened to be my birthday, so my birthday got interrupted. Oh, cool. It was one of those things. It happens. I think there was a hodgepodge of events that night, and I am very honest in saying that I do not have an explanation for the earlier reports, the reports of this V-shaped object. I don't know what to make of that. The only bones of contention I have had are with the fact that the squadron commander that did drop flares at the precise location of the ten o'clock event, I think those were flares. But I think people saw a lot of things that night, and a lot of those reports remain unexplained. And unfortunately, our government's attitude towards the UFO subject and the American people is one of apathy. They don't care. They didn't come out and say, "Hey, here's what happened." People had to go digging for it, and that is unex that's inexcusable.
+Well, before I address that, I need to make one thing very clear. I think that what happened that night, and I got very interested in it because it happened to be my birthday, so my birthday got interrupted.
+
+[01:00:25] Jim Dilettoso:  
+Oh, cool.
+
+[01:00:25] Kal Korff:  
+It was one of those things. It happens. I think there was a hodgepodge of events that night, and I am very honest in saying that I do not have an explanation for the earlier reports, the reports of this V-shaped object. I don't know what to make of that. The only bones of contention I have had are with the fact that the squadron commander that did drop flares at the precise location of the ten o'clock event, I think those were flares. But I think people saw a lot of things that night, and a lot of those reports remain unexplained. And unfortunately, our government's attitude towards the UFO subject and the American people is one of apathy. They don't care. They didn't come out and say, "Hey, here's what happened." People had to go digging for it, and that is unex that's inexcusable.
 
 [01:01:18] Jim Dilettoso:  
 Kal, do you remember the name of the squadron commander who dropped the flares?
@@ -1232,7 +1250,13 @@ Well, we are gentlemen and excerpts. Gentlemen on the radio, we are not going to
 Thank you very much, Art.
 
 [01:37:28] Art Bell:  
-All right, take care. That's Peter Davenport. Now, you mentioned I wasn't going to mention it, Kal, but you mentioned it. There was between you and I, Kal, a very severe incident. Yes. You in fact wrote that I had been putting pressure on my radio affiliates to censor you, to keep you off the air. In fact, you went so far as to say that I had threatened to cancel my affiliation with, for example, KFYI and another station in the Northwest if you were allowed on the air. Is that correct?
+All right, take care. That's Peter Davenport. Now, you mentioned I wasn't going to mention it, Kal, but you mentioned it. There was between you and I, Kal, a very severe incident.
+
+[01:37:39] Kal Korff:  
+Yes.
+
+[01:37:39] Art Bell:  
+You in fact wrote that I had been putting pressure on my radio affiliates to censor you, to keep you off the air. In fact, you went so far as to say that I had threatened to cancel my affiliation with, for example, KFYI and another station in the Northwest if you were allowed on the air. Is that correct?
 
 [01:38:04] Kal Korff:  
 Yes, Art, and I think we've been over this.
@@ -2330,7 +2354,19 @@ First off, what year did you quit working for NASA?
 In the late '80s.
 
 [02:32:22] Kal Korff:  
-Okay. Well, this report is dated October 19, 1991, written by you on NASA letterhead. It is a not a NASA document. Yeah. Yet you use NASA.
+Okay. Well, this report is dated October 19, 1991,
+
+[02:32:25] Jim Dilettoso:  
+Yeah.
+
+[02:32:25] Kal Korff:  
+Written by you on NASA letterhead.
+
+[02:32:27] Jim Dilettoso:  
+Mm-hmm.
+
+[02:32:28] Kal Korff:  
+It is a, not a NASA document. Yet you use NASA.
 
 [02:32:33] Jim Dilettoso:  
 What's the first thing I say?
@@ -2564,7 +2600,13 @@ Well, we're arguing over words that we ought not be arguing over. It's a terribl
 Yes, sir. I will admit to that. But okay, and, Art, you know I've got to count probably the sum total of my actions that were apologetic.
 
 [02:42:20] Kal Korff:  
-Okay, Art. Yes. Yeah, I hate to sound like a broken record, but this is just the tip of the iceberg. There's another one, March 11th, where Jim says he was on Fox TV. They claimed he was a special effects designer who worked on the film Titanic.
+Okay, Art?
+
+[02:42:21] Art Bell:  
+Yes.
+
+[02:42:21] Kal Korff:  
+Yeah, I hate to sound like a broken record, but this is just the tip of the iceberg. There's another one, March 11th, where Jim says he was on Fox TV. They claimed he was a special effects designer who worked on the film Titanic.
 
 [02:42:35] Jim Dilettoso:  
 Yeah.

@@ -1456,7 +1456,13 @@ If let's say it were true that the message were true, and that would mean that w
 Yeah.
 
 [01:56:08] Ed Dames:  
-I call that a higher intelligence, at any rate. Yeah. You know, since I hire them and I fire them, I decided to use this as a case study. I wanted to know much more about the agency, the intelligent agency. And folks, listen to me carefully. I did not say intelligence agency. I said the intelligent agency behind that incident. When expert remote viewers attack that problem, when we look at what went down, and I'll use just the vernacular now rather than to get into technical terms, there's nothing there. There was nothing with at the children except some type of an energy source. That's all. So everything that the children said they saw were props. It was played into their mind like it was think of an implant instead of a physical implant. You have an idea that's projected into your mind that makes you see these things.
+I call that a higher intelligence, at any rate.
+
+[01:56:11] Art Bell:  
+Yeah.
+
+[01:56:11] Ed Dames:  
+You know, since I hire them and I fire them, I decided to use this as a case study. I wanted to know much more about the agency, the intelligent agency. And folks, listen to me carefully. I did not say intelligence agency. I said the intelligent agency behind that incident. When expert remote viewers attack that problem, when we look at what went down, and I'll use just the vernacular now rather than to get into technical terms, there's nothing there. There was nothing with at the children except some type of an energy source. That's all. So everything that the children said they saw were props. It was played into their mind like it was think of an implant instead of a physical implant. You have an idea that's projected into your mind that makes you see these things.
 
 [01:57:07] Art Bell:  
 Yes.

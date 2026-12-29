@@ -1049,10 +1049,16 @@ Long way down.
 Yeah, I guess so. Is television then a reflection of the state of society, or what?
 
 [01:14:14] Gerald Celente:  
-It is,
+It is.
 
 [01:14:15] Art Bell:  
-It is. So, so when we watch TV, then we can conclude certain things about ourselves, right?
+It is.
+
+[01:14:16] Gerald Celente:  
+It is.
+
+[01:14:16] Art Bell:  
+So, so when we watch TV, then we can conclude certain things about ourselves, right?
 
 [01:14:21] Gerald Celente:  
 We are them.

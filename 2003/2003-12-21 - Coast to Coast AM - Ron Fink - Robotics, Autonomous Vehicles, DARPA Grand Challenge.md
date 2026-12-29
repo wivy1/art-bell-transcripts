@@ -3705,7 +3705,25 @@ And the other one is `irrf.org`.
 Well, you know, you're the kind of guy who's going to be fun to have back on again because I guess this field is really moving fast, right? In more ways than one, and this race that's coming up is going to be at. In other words, it's going to be for these robot vehicles to get from point A to point B, a long distance through oh, just open land.
 
 [02:48:12] Ron Fink:  
-They're going to have to run the what do you call it? The word just slipped my brain. They're going to gauntlet. Gauntlet. Yeah. They are going to have to run the gauntlet. It will be a challenge.
+They're going to have to run the what do you call it? The word just slipped my brain. They are going to have-
+
+[02:48:18] Art Bell:  
+Gauntlet?
+
+[02:48:19] Ron Fink:  
+Gauntlet, yeah.
+
+[02:48:19] Art Bell:  
+Gauntlet.
+
+[02:48:20] Ron Fink:  
+They are going to have to run the gauntlet.
+
+[02:48:23] Art Bell:  
+Huh.
+
+[02:48:23] Ron Fink:  
+It will be a challenge.
 
 [02:48:25] Art Bell:  
 And it'll probably be videoed. It'll probably be on the Discovery. Any idea when the Discovery Channel might run such a thing?

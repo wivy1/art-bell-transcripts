@@ -302,7 +302,7 @@ Oh, I'm sorry. I'm sorry. Anyway, I'm in Tulsa, Oklahoma, on KFAQ 1170. It's a c
 It is abstract. But I do understand what you're saying, and it's the great thing to ponder, isn't it? I vacillate in my own beliefs, and you've got to imagine one possibility. Despite all we've done here on the airwaves and all the people we've interviewed with regard to near-death experiences, there's one thing you've got to remember, and that's that that's all we've done. We've interviewed people who have been near death or have experienced what the doctors determined to be clinical death. I've interviewed a lot of people like that, but I haven't yet short of EVPs, interviewed anybody after death, and so one possibility hanging out there that nobody wants to consider, but really you have to, is that there is nothing, that as prior to our birth, so it is following our death, that there is absolutely nothing, no awareness, no existence, no continuing soul, and all the rest of it. I don't consider that as a high probability, but I do consider it as a probability, with no proof otherwise. West of the Rockies, you're on the air. Hello.
 
 [00:34:32] Caller 6 (Travis):  
-Yes, this is Travis. I'm in San Diego, listening to you on KOGO.
+Yes, this is Travis. I'm in San Diego, listening to you off KOGO.
 
 [00:34:36] Art Bell:  
 Of course, the mighty KOGO. Welcome.

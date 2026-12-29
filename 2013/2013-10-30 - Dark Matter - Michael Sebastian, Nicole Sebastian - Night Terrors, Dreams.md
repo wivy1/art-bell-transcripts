@@ -751,10 +751,16 @@ All right, well, I've got one for you guys. Absolute, I'm holding my hand up. I 
 That's where the maxim "just sleep on it" comes from, because we literally problem solve, get answers, get guidance, get solutions while we're sleeping. And there's proof your own experience with it, and it's so cool. I mean, and that's why we just you know we totally dig dreams because we there's such benefit, such benefit.
 
 [01:24:50] Michael Sebastian:  
-And I actually met Nicole many, many years ago. I met Nicole in a dream five full years before I ever laid eyes on her or met her in my daily reality in my physical life. I had a dream, had a dream, and I was teaching at a college in Texas at the time. Had a dream that was one of those lucid dreams, real clear. Woke up completely remembering the dream, and the girl in the dream was named Nicole. She was a stranger, and I jotted down the way she looked, her name, and we were in chemistry class together, which you know indicates there's going to be chemistry. Fast forward five years, five years, and who walks into my class? I'm teaching sociology. Who walks into my class but the dream girl, Nicole? And it changed my life. I mean, that's when I knew the validity of dreams. Yeah.
+And I actually met Nicole many, many years ago. I met Nicole in a dream five full years before I ever laid eyes on her or met her in my daily reality in my physical life. I had a dream, had a dream, and I was teaching at a college in Texas at the time. Had a dream that was one of those lucid dreams, real clear. Woke up completely remembering the dream, and the girl in the dream was named Nicole. She was a stranger, and I jotted down the way she looked, her name, and we were in chemistry class together, which you know indicates there's going to be chemistry. Fast forward five years, five years, and who walks into my class? I'm teaching sociology. Who walks into my class but the dream girl, Nicole? And it changed my life. I mean, that's
 
-[01:25:43] Art Bell:  
-All right. Here's another one for you, dream related. I want the answer to this. I have for a long time. If we have a even a very striking dream, unless we write it down, unless we make note of it in some way that you know we can hold on to it, our dreams slip away really, really quickly. And while it was a very impactful dream, whatever it was, it can be gone in 10 minutes of getting up to get your coffee or whatever it is you're doing, it's gone, and all you can remember is, my God, I had this incredible dream last night, but I can't remember it.
+[01:25:39] Art Bell:  
+Amazing.
+
+[01:25:39] Michael Sebastian:  
+when I knew the validity of dreams. Yeah.
+
+[01:25:42] Art Bell:  
+Mm-hmm. All right. Here's another one for you, dream related. I want the answer to this. I have for a long time. If we have a even a very striking dream, unless we write it down, unless we make note of it in some way that you know we can hold on to it, our dreams slip away really, really quickly. And while it was a very impactful dream, whatever it was, it can be gone in 10 minutes of getting up to get your coffee or whatever it is you're doing, it's gone, and all you can remember is, my God, I had this incredible dream last night, but I can't remember it.
 
 [01:26:26] Nicole Sebastian:  
 You got it, and it's because it occurred in a different state of consciousness. So when we wake up, now we're in the physical state of consciousness, and the whole key is to download the dream. And a really good technique is when you wake up, you lay still, lie still in bed, and you keep your eyes closed, so you're still connected to that other state. You let the dream filter down to this state, then you grab hold of it, jot it down, then you go about your day. Otherwise, it's like smoke, Art. You're absolutely right. It's gone, and it's really gone. Good luck getting it back.
@@ -2194,10 +2200,10 @@ I was working with an 11-year-old today, and that's exactly what he said.
 Really?
 
 [03:22:26] Nicole Sebastian:  
-Yep. That's-
+Yep.
 
-[03:22:28] Art Bell:  
-That's amazing. Really amazing. I don't like the bad ones. I'll pass on those. Okay. Let. Boy, it's been a long time, Kansas. Thank you for waiting, Bob. Rob.
+[03:22:27] Art Bell:  
+That's- that's amazing. Really amazing. I don't like the bad ones. I'll pass on those. Okay. Let. Boy, it's been a long time, Kansas. Thank you for waiting, Bob. Rob.
 
 [03:22:40] Caller 20 (Rob):  
 Oh yeah, I'm here.

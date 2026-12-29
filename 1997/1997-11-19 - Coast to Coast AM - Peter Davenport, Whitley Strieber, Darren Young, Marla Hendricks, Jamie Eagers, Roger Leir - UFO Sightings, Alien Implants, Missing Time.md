@@ -170,10 +170,16 @@ Exactly. Well, but then maybe it does. I mean, there are only one of two possibi
 Yes.
 
 [00:17:01] Art Bell:  
-Or they're not competent to know what it was, and I'd much rather believe the first. Yes.
+Or they're not competent to know what it was, and I'd much rather believe the first.
 
-[00:17:08] Peter Davenport:  
-Yes. We know that the Air Force is capable of concealing facts. This happened over Arizona or down at Luke Air Force Base specifically on the 13th or 14th of March this year. Yes, they did not square with the American people.
+[00:17:07] Peter Davenport:  
+Yes. Yes. We know that the Air Force is capable of concealing facts. This happened over Arizona or down at Luke Air Force Base specifically on the 13th or 14th of March this year.
+
+[00:17:19] Art Bell:  
+Yes.
+
+[00:17:20] Peter Davenport:  
+They did not square with the American people.
 
 [00:17:23] Art Bell:  
 Is that the way the incident above Seattle and Vancouver and points east is now beginning to shape up? Is it beginning to look like another Phoenix?
@@ -293,10 +299,16 @@ Gathered. Who gathered it?
 Well, that's another question. Do we have space debris gatherers now? I don't know who got it. But it was asserted to us that a TV station in Vancouver, BC, was going to carry the footage Sunday afternoon. Maybe they did. Maybe they didn't. But that's the type of footage. It seems to me, if it was really available, would spread pretty quickly. We would have seen it down in Seattle. I haven't seen it yet, but that's.
 
 [00:32:59] Art Bell:  
-Well. I must tell you, CNN. The next day, the following day on Saturday, finally in the afternoon, Peter began to cover the story. And you know what they said? They said space junk provided an entertaining light show over the northwest. Yeah, entertaining light show. Yeah.
+Well. I must tell you, CNN. The next day, the following day on Saturday, finally in the afternoon, Peter began to cover the story. And you know what they said? They said space junk provided an entertaining light show over the northwest.
+
+[00:33:16] Peter Davenport:  
+Yeah.
+
+[00:33:17] Art Bell:  
+Entertaining light show.
 
 [00:33:19] Peter Davenport:  
-This happened to me back in March over the Arizona sightings too. I tried to give those people the date. I tried to wake them up and alert them. I'm afraid that the American press, and I use this term with some reservation, but I'm going to do it anyway. They've turned into sort of milquetoast, toothless lapdogs. They trundle themselves off to the official government announcements. They jot down what the government bureaucrat tells them, and then they go put it in their reports. This is not the traditional American press.
+Yeah. This happened to me back in March over the Arizona sightings too. I tried to give those people the date. I tried to wake them up and alert them. I'm afraid that the American press, and I use this term with some reservation, but I'm going to do it anyway. They've turned into sort of milquetoast, toothless lapdogs. They trundle themselves off to the official government announcements. They jot down what the government bureaucrat tells them, and then they go put it in their reports. This is not the traditional American press.
 
 [00:33:52] Art Bell:  
 It really is, or maybe it is now. And I want to be careful here because of course I'm on the air in Atlanta and CNN, and I love CNN. I really love CNN.
@@ -692,7 +704,13 @@ Yes, I did.
 Why don't you describe that experience for us?
 
 [01:11:29] Jamie Eagers:  
-Well, the experience started quite a few years before that. We lived on a ranch about 60 miles north, and it was the same place that you talked about the elderly couple seeing the UFO. And we seemed to see a lot of lights in the sky quite often. And so then, when I moved to town and this happened, I thought it was totally happening to me. I didn't have any idea that it was the whole town until I opened the paper up the next Thursday. We get the paper once a week. Yeah. And I was just shocked to see that it happened to you know, several, several people in town.
+Well, the experience started quite a few years before that. We lived on a ranch about 60 miles north, and it was the same place that you talked about the elderly couple seeing the UFO. And we seemed to see a lot of lights in the sky quite often. And so then, when I moved to town and this happened, I thought it was totally happening to me. I didn't have any idea that it was the whole town until I opened the paper up the next Thursday. We get the paper once a week.
+
+[01:11:55] Whitley Strieber:  
+Yes.
+
+[01:11:55] Jamie Eagers:  
+And I was just shocked to see that it happened to you know, several, several people in town.
 
 [01:11:59] Whitley Strieber:  
 And what did happen that night?
@@ -1325,7 +1343,7 @@ Is what kind?
 Foot surgery.
 
 [02:04:23] Art Bell:  
-Surgery of the foot. Oh, the foot. I'm okay. Doctor, how did you involved in the whole area of implants?
+Surgery of the foot. Oh, the foot. I'm okay. Doctor, how did you get involved in the whole area of implants?
 
 [02:04:35] Dr. Roger Leir:  
 Well, my history probably goes way back to that famous day of July the 4th, 1947. I lived in Northern California, and I have just a very vivid recollection of my father coming into our kitchen and setting down the newspaper with the headline and a very famous headline about the Roswell craft. U.S. Army Air Force captures flying disc, and he made a big to do about it to my mother, and I, for whatever the reason, was just overwhelmed by but he went on with a long discussion of how he was telling everybody that we were not alone in the universe and how anybody could think we were was impossible to believe and so on.
@@ -1799,7 +1817,13 @@ Indeed. All right. Oh, let's switch gears a little bit. I wanted, and it looks l
 Yes.
 
 [03:03:05] Art Bell:  
-Now for years, literally, I think years, that is anyone is just almost indisputable. There have been so many UFOs, so many anomalous objects in Mexico. We have reports from reliable sources that airliners have collided with the damn things. That's right. There has been damage documented to airliners. The pilots down there don't have the same fear apparently that our pilots do here, nor do the air controllers there. And the reports coming from Mexico are just unbelievable. And I know you've done something on this. What do you know?
+Now for years, literally, I think years, that is anyone is just almost indisputable. There have been so many UFOs, so many anomalous objects in Mexico. We have reports from reliable sources that airliners have collided with the damn things.
+
+[03:03:24] Whitley Strieber:  
+That's right.
+
+[03:03:25] Art Bell:  
+There has been damage documented to airliners. The pilots down there don't have the same fear apparently that our pilots do here, nor do the air controllers there. And the reports coming from Mexico are just unbelievable. And I know you've done something on this. What do you know?
 
 [03:03:43] Whitley Strieber:  
 Yes. Well, I've been working on this for a few years since I met Jaime Maussan, who is the Mexican newscaster who first became involved in this back in 1991 when some they had an eclipse there and there were some very unusual objects videotaped during the eclipse by people who were watching the eclipse in the U.S. These were said to be images of the planet Venus. It turned out, however, that Venus was not in the same area of the sky as the sun, and one researcher, one or two researchers, even went so far as to say that you could make video of Venus that looked just like the objects that they had videoed down there. So I went out to do this because I was eager to disprove this video if I could, as I am with every piece of evidence I get. And it turned out that the images of Venus that you take with a video camera are nothing like the objects that were filmed down there. That was just the 1991 episode.

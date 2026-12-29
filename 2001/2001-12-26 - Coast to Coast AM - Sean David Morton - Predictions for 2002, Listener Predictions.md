@@ -1799,7 +1799,13 @@ Yes.
 I don't hear very much about where I live, California. The closest neighbor, Mexico. Does he have any idea about our things are going to improve?
 
 [02:16:17] Art Bell:  
-All right, all right, all right. For North America, as the euro dollar is being, gee, I saw him spitting out the euros the other day on TV. Yeah. So as everything you talked about comes to pass. What will happen in North America? What about Mexico and our neighbors? Will we solidify?
+All right, all right, all right. For North America, as the euro dollar is being, gee, I saw him spitting out the euros the other day on TV.
+
+[02:16:27] Sean David Morton:  
+Yeah.
+
+[02:16:27] Art Bell:  
+So as everything you talked about comes to pass. What will happen in North America? What about Mexico and our neighbors? Will we solidify?
 
 [02:16:37] Sean David Morton:  
 Well, it's eventually, and as I said, I hate this happening with all my being, but it eventually becomes. I think that the United States eventually becomes a 13 nation state section called the NAU, the North American Union, which is which consists of a 10 nation confederation directly within the United States, Mexico, and then the western section of Canada. One of the biggest natural catastrophes that I see happening within about the next 10 years is the destruction of Mexico City. I just do not see any way, shape, or form. I can't tell you right now when it's going to happen, outside of maybe about between about 2005 to 2007, the rotation of Cocos plate right now with the eruption of Mount Popo, that is a direct precursor to I think massive catastrophes in Mexico,

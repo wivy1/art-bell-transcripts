@@ -801,9 +801,18 @@ The best book of its kind that I've ever written. Ha ha ha! I've written four, b
 Well, before I give you the number, let me just let you know. I'm sure you already know this: that before you are even launched, your obituary has already been written by all the news agencies. So that it must be a really bad feeling to be strapped in on the launch pad, waiting to lift off, knowing that your obituary is just-it just takes a click of a keystroke, and there goes your obituary to all the newspapers.
 
 [01:08:41] Art Bell:  
-Yeah, they've already got the standard video of the seven astronauts walking out.
+Yeah, they've already got the standard video of the-
 
-[01:08:46] Tess Gerritsen:  
+[01:08:43] Tess Gerritsen:  
+Right.
+
+[01:08:43] Art Bell:  
+Seven astronauts walking out.
+
+[01:08:45] Tess Gerritsen:  
+Walking in.
+
+[01:08:46] Art Bell:  
 Yeah, that's right, and that's what they would show.
 
 [01:08:48] Tess Gerritsen:  

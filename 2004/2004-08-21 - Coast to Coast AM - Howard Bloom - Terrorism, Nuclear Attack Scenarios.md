@@ -812,7 +812,19 @@ Super?
 Where is all of this information available?
 
 [01:23:42] Howard Bloom:  
-The information is all over the place. All you have to do is enter Agosta 90B, A-G-O-S-T-A 90B, into Google, and you'll find it all over the place. You'll find it everywhere, but in our newspapers. You'll find it everywhere, but on our radio and television.
+The information is all over the place. All you have to do is enter Agosta 90B, A-G-O-S-T-A
+
+[01:23:49] Art Bell:  
+All right.
+
+[01:23:49] Howard Bloom:  
+90B,
+
+[01:23:50] Art Bell:  
+All right.
+
+[01:23:50] Howard Bloom:  
+into Google, and you'll find it all over the place. You'll find it everywhere, but in our newspapers. You'll find it everywhere, but on our radio and television.
 
 [01:23:58] Art Bell:  
 I've never heard. You're right about that because you're telling me something new here. I've never heard this, Howard.

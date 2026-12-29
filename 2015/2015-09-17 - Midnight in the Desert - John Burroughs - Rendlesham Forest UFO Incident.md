@@ -370,7 +370,7 @@ Yeah, okay.
 The whole thing was recorded.
 
 [00:36:04] Art Bell:  
-Right.
+All right.
 
 [00:36:05] John Burroughs:  
 Okay. So, I reluctantly agreed to it. Find out later on, Bob Emenegger was behind this, and that whole group of that, and actually ended up getting shopped around to intelligence agencies to include some other people in SRI. But ultimately, I go under hypnosis, and I remember going into it, that it was actually the life form itself

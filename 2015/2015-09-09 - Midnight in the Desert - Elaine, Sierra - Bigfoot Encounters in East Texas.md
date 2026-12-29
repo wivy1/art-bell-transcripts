@@ -349,8 +349,8 @@ How does that feel? I guess it makes you want to move, of course.
 [00:27:17] Elaine:  
 Yeah, it does. But until the time comes for us to move, we're stuck here.
 
-[00:27:23] Art Bell:  
-And you haven't written any books. You haven't really gone on any other shows. So you're just
+[00:27:21] Art Bell:  
+Uh-huh. And you haven't written any books. You haven't really gone on any other shows. So you're just
 
 [00:27:29] Elaine:  
 I better have stuff to write a book, but I'm just trying to compile it all because it's very interesting. I've got many stories.
@@ -874,7 +874,13 @@ You know how we interact now?
 What?
 
 [01:07:12] Elaine:  
-We interact by, he'll leave his scat, and I'll I have a plastic planter, and I'll go out there and I'll put the planter next to his scat, and I will put whatever I've got to feed him. Sometimes it's a peanut butter and jelly sandwich. Sometimes it's a ham sandwich, but I give him sandwiches because he won't eat loose food like macaroni and cheese or something like that. And that's how we communicate. And it's no guarantee that he'll take it every night. Like he took it the first night that there was a scat there, and it looked pretty, pretty bad. It had you know little pieces of tree bark and you know seeds and grass and stuff like that in it. And I knew he was hungry because none of my trees have flourished this year. There's no fruit out there. There's no pears. There's no peaches. There's nothing. So I fed him. You know, I fed him. I've been offering him stuff for nine years now, and so you know.
+We interact by, he'll leave his scat, and I'll I have a plastic planter, and I'll go out there and I'll put the planter next to his scat, and I will put whatever I've got to feed him. Sometimes it's a peanut butter and jelly sandwich. Sometimes it's a ham sandwich, but I give him sandwiches because he won't eat loose food like macaroni and cheese or something like that. And that's how we communicate. And it's no guarantee that he'll take it every night. Like he took it the first night that there was a scat there, and it looked pretty, pretty bad. It had you know little pieces of tree bark and you know seeds
+
+[01:07:57] Art Bell:  
+Yes, ma'am.
+
+[01:07:57] Elaine:  
+and grass and stuff like that in it. And I knew he was hungry because none of my trees have flourished this year. There's no fruit out there. There's no pears. There's no peaches. There's nothing. So I fed him. You know, I fed him. I've been offering him stuff for nine years now, and so you know.
 
 [01:08:16] Art Bell:  
 What do you say to people who say she's just making all this up?

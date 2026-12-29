@@ -1229,7 +1229,25 @@ Yes.
 You ever heard about Ronald Reagan?
 
 [01:16:12] Art Bell:  
-Yes. You know, Ronald Wilson Reagan. Yeah, all right, you're on the ball, man. And wait a minute, hold it. Yeah. I'm not done.
+Yes.
+
+[01:16:14] Caller 12:  
+You know-
+
+[01:16:15] Art Bell:  
+Ronald Wilson Reagan. Six, six, six.
+
+[01:16:17] Caller 12:  
+Hey, all right, you're on the ball, man.
+
+[01:16:19] Art Bell:  
+And I- wait a minute, wait a minute, hold it, hold it, hold it.
+
+[01:16:21] Caller 12:  
+Yeah.
+
+[01:16:21] Art Bell:  
+I'm not done.
 
 [01:16:22] Caller 12:  
 Oh, I'm sorry.
@@ -1355,7 +1373,13 @@ That was the one thing that made Spock heroic was his human side.
 Mm-hmm. And he wasn't out to destroy the human race. He was only out to point out, you know, how we could do things better. You know, Captain Kirk had this great thing. He says, "Spock, I believe more in your guesses than in our facts."
 
 [01:22:12] Art Bell:  
-Uh-huh. I recall that. I recall that. Yeah. As a matter of fact.
+Uh-huh. I recall that. I recall that-
+
+[01:22:13] Caller 13 (Cyrus):  
+Yeah.
+
+[01:22:14] Art Bell:  
+Line, as a matter of fact, yeah.
 
 [01:22:14] Caller 13 (Cyrus):  
 And I think it would be a similar situation. I really think that if we did create the artificial intelligence, I don't think it would be an evil thing. It could go either way, and it's just like human consciousness. It's just like human will. We have such capacity for incredible dreams, like it says in the Contact movie, and we have such capacity for terrifying nightmares. It just depends on which way we go.
@@ -2537,7 +2561,13 @@ Ah, he said gay. But he could have said day.
 Yeah, I'm not now. I'm not sure. I almost have to go back and listen to the tape. I'm going to give him the benefit of the doubt and say day.
 
 [02:43:47] Caller 20:  
-Yeah, no kidding. Anyway, Art, one thing I wanted to talk to you about. I'm actually calling up here from Canada with the Phoenix sightings. We had a little thing going up in Canada. You might want to try to get a hold of one of the TV stations here. Oh. About a month ago, we had not a series, but we had two lights that were reported flying in actually quite a weird direction. I never seen them myself, but they flew over northern Alberta, passed directly over the city of Edmonton.
+Yeah, no kidding. Anyway, Art, one thing I wanted to talk to you about. I'm actually calling up here from Canada with the Phoenix sightings. We had a little thing going up in Canada. You might want to try to get a hold of one of the TV stations here.
+
+[02:44:00] Art Bell:  
+Oh.
+
+[02:44:00] Caller 20:  
+About a month ago, we had not a series, but we had two lights that were reported flying in actually quite a weird direction. I never seen them myself, but they flew over northern Alberta, passed directly over the city of Edmonton.
 
 [02:44:14] Art Bell:  
 Really.

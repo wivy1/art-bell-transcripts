@@ -355,7 +355,7 @@ So in other words, you think it might be a promo for the movie?
 Yeah, but we're pretty sure that's what it is.
 
 [00:32:20] Art Bell:  
-I bet that's what it is too, because we have no way to get into the subconscious of another person yet and experience it. When we do, all life will change. Can you imagine that? Being able to live somebody else's inner being? I don't think so.
+I bet that's what it is too, because we have no way to get into the subconscious of another person yet and experience it. When we do, all life will ch- Can you imagine that? Being able to live somebody else's inner being? I don't think so.
 
 [00:32:35] Caller 3 (James):  
 You'd want to choose the person, I think.
@@ -1945,7 +1945,7 @@ It's connectivity, and eventually, everything's going to be fiber optics. You're
 Yeah, I just got 200 new stations a few weeks ago.
 
 [02:47:02] Art Bell:  
-Yeah, yeah.
+Yeah, yeah. That's what I-
 
 [02:47:02] John Hogue:  
 I can't believe it. I mean, there's so much to look at now that, you know, the overwhelm is a major issue in the 21st century. I mean, we talk about the battles in the 20th century between union and management that were sometimes triggered revolutions in the early part of this century that's ending.

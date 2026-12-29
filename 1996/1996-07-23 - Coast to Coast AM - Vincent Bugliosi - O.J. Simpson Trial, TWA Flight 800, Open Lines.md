@@ -325,7 +325,7 @@ And and Darden should have pointed this out to this jury. It would have been an 
 All right. Look, we're near the top of the hour, but I want to ask you very quickly. Once the trial got underway, was there juror targeting?
 
 [00:42:09] Vincent Bugliosi:  
-That I can't tell you. I mean, I don't know that. No, no. When you say juror targeting-
+That I can't tell you. I mean, I can tell you right now, I, I don't know that. No, no. When you say juror, juror targeting-
 
 [00:42:13] Art Bell:  
 Targeting, I mean, targeting by both sides. Were they both were they both playing games and pulling jurors off they didn't think were favorable to their side?
@@ -3281,16 +3281,34 @@ So
 So if the government and then it descrambles when it goes through the phone line.
 
 [03:23:16] Art Bell:  
-Well, yes, that's right. In other words, by the time it reaches your base unit, it's back into analog, and goes into the presumably, hopefully secure phone line. Ha ha ha! And there they once it's there, they could get it. The only thing the VTech assures you of is that your neighbor's not listening, somebody parked outside isn't listening, somebody on a baby monitor or even a television set is not listening. Gotcha. Okay. Gotcha.
+Well, yes, that's right. In other words, by the time it reaches your base unit, it's back into analog, and goes into the presumably, hopefully secure phone line. Ha ha ha! And there they once it's there, they could get it. The only thing the VTech assures you of is that your neighbor's not listening, somebody parked outside isn't listening, somebody on a baby monitor or even a television set is not listening.
+
+[03:23:44] Caller 39:  
+Gotcha.
+
+[03:23:45] Art Bell:  
+Okay?
 
 [03:23:45] Caller 39:  
+Gotcha.
+
+[03:23:46] Art Bell:  
+So you're-
+
+[03:23:46] Caller 39:  
 It's a great phone anyway.
 
-[03:23:48] Art Bell:  
-Oh, I love it. Look,
+[03:23:47] Art Bell:  
+Oh-
 
-[03:23:49] Caller 39:  
-There's nothing like it. There isn't. And the way I got through was by the redial. It has the greatest redial in the world.
+[03:23:48] Caller 39:  
+I love it.
+
+[03:23:49] Art Bell:  
+Look, there's nothing like it.
+
+[03:23:51] Caller 39:  
+There isn't. And the way I got through was by the redial. It has the greatest redial in the world.
 
 [03:23:58] Art Bell:  
 It does indeed. You push it does. Thank you, sir.
@@ -3380,7 +3398,13 @@ Anchorage, Alaska. Yes, sir.
 Okay. Hey, Art. I want to ask you a favor. I have this problem. I work in broadcasting, and my boss is kind of a jerk, and everybody I work with seems to be pretty rude and cruel. I want to stay in the business, though. I don't know. I just feel like I should move on.
 
 [03:27:21] Art Bell:  
-Well, there's a lot of that in broadcasting. Yeah. So, what advice are you seeking? I mean, how can I help you?
+Well, there's a lot of that in broadcasting.
+
+[03:27:25] Caller 41:  
+Yeah.
+
+[03:27:25] Art Bell:  
+So, what advice are you seeking? I mean, how can I help you?
 
 [03:27:30] Caller 41:  
 Well, you mentioned earlier that you wanted to talk about people that leave their jobs for no reason, or you know, they just not no reason.

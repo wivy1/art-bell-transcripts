@@ -35,7 +35,7 @@ And probably one of the more exciting programs that I've ever had. Gene says tha
 External tank.
 
 [00:07:02] Art Bell:  
-External tank, thank you. Use on the shuttle, basically, and take it into space instead of letting it crash back to Earth, and put them together, and literally create a tourist haven in space that would carry at any given time 300 tourists, and that the shuttles could be built at just a fraction of the current cost to take them back and forth, and to help construct more of these Disneylands in space, and I spent hours talking to him about the concept. And so, because of your background, first thing I want to ask you about is: Is it really possible?
+External tank, thank you. Used on the shuttle, basically, and take it into space instead of letting it crash back to Earth, and put them together, and literally create a tourist haven in space that would carry at any given time 300 tourists, and that the shuttles could be built at just a fraction of the current cost to take them back and forth, and to help construct more of these Disneylands in space, and I spent hours talking to him about the concept. And so, because of your background, first thing I want to ask you about is: Is it really possible?
 
 [00:07:45] David Adair:  
 Oh, absolutely. It's an idea that's over 20 years old. First, I came out with Martin Marietta, the contractor that is building the external tanks, and they showed that on a technological level, it's extremely doable. That thing, that tank, is a good name for it. It's built like an army tank. It is so strong. It holds 500,000 gallons of liquid hydrogen, liquid oxygen, and you can imagine at six pounds per gallon how much weight that thing can hold. So therefore, it's extremely strong structure.
@@ -335,7 +335,13 @@ Now, I've seen a lot of pictures. By the way, Alien Force coming out. You know, 
 Right,
 
 [00:25:38] Art Bell:  
-And he held his nose, somehow got an airlock open, and went through some space,
+And he held his nose, somehow got an airlock open,
+
+[00:25:43] David Adair:  
+Mm-hmm.
+
+[00:25:43] Art Bell:  
+and went through some space,
 
 [00:25:46] David Adair:  
 Right,
@@ -815,13 +821,19 @@ Oh yeah, how'd you build that? Because as I think I told you in the last program
 Oh yeah.
 
 [00:55:12] Art Bell:  
-You know the end of those things. They burn
+You know the end of those things, um-
 
-[00:55:15] David Adair:  
-Too fast, aren't they?
+[00:55:14] David Adair:  
+They burn too fast, Art.
 
 [00:55:16] Art Bell:  
-Well, no. The main problem with them is that, of course, you can strike them on anything rough.
+Well, um-
+
+[00:55:17] David Adair:  
+For me.
+
+[00:55:18] Art Bell:  
+No. The main problem with them is that, of course, you can strike them on anything rough.
 
 [00:55:23] David Adair:  
 Right.
@@ -1439,10 +1451,10 @@ All right. Well, so this thing took off.
 It ripped out of it.
 
 [01:31:25] Art Bell:  
-Or more accurately, just about disappeared, and you must have been left with your mouth hanging open and ask them.
+Or more accurately, just about disappeared, and you must have been left with your mouth hanging open and ask them, "Well?"
 
-[01:31:34] David Adair:  
-Well, we all sitting there, and at first they wouldn't thought it exploded because also the thing is that the exhaust on it is not like your standard orange or blue flames. There, it's like a welder's arc. It's like it's bright as the sun. So just imagine a streak of lightning just gone into space. That's what we saw, like a streak of lightning.
+[01:31:35] David Adair:  
+We all sitting there, and at first everyone thought it exploded because also the thing is that the exhaust on it is not like your standard orange or blue flames. There, it's like a welder's arc. It's like it's bright as the sun. So just imagine a streak of lightning just gone into space. That's what we saw, like a streak of lightning.
 
 [01:31:55] Art Bell:  
 Wow.

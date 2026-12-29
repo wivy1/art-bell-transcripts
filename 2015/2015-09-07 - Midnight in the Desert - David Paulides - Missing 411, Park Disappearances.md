@@ -869,7 +869,7 @@ Exactly.
 Pretty weird, pretty weird stuff. Nathan, you're on the air with David. Hi, Nathan on Skype. Going once, going twice, gone. Michael, Michael on Skype. We'll give you a try.
 
 [01:30:31] Caller 3 (Michael):  
-Roswell, Art. It's Michael from Virginia.
+Roswell, sir. It's Michael from Virginia.
 
 [01:30:33] Art Bell:  
 Hi there,

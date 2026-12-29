@@ -341,7 +341,13 @@ And I looked up in the sky, and I seen this star. I thought was kind of early fo
 Yes.
 
 [00:30:27] Caller 5:  
-And right there, boom, like is a triangle craft. It was 20 feet wide by 30 feet long by about 10 feet high. And it was just gliding right over the treetops. Not a sound. It was incredible.
+And right there, boom, like is a triangle craft.
+
+[00:30:31] Art Bell:  
+Huh.
+
+[00:30:32] Caller 5:  
+It was 20 feet wide by 30 feet long by about 10 feet high. And it was just gliding right over the treetops. Not a sound. It was incredible.
 
 [00:30:45] Art Bell:  
 What do you think you saw? Something from this world or another?
@@ -623,7 +629,13 @@ I'm good. I just like to say thanks to you and George. You guys have kept me awa
 Sounds like you might be in a truck out there somewhere.
 
 [00:40:14] Caller 9:  
-Yeah, I am. Hey, I got a thing that's been happening at the house.  Nobody there.
+Yeah, I am.
+
+[00:40:15] Art Bell:  
+Uh-huh.
+
+[00:40:16] Caller 9:  
+Hey, I got a thing that's been happening at the house.  Nobody there.
 
 [00:40:28] Art Bell:  
 You wait a minute. You said you feel somebody sit on the bed.
@@ -1120,8 +1132,8 @@ Yes, and what became of it?
 [01:09:16] George Green:  
 Nothing at this point. I don't know what Doctor Helen, you know, what Doctor Hynek did with the material. Like I say, we published in the book. Other people can look at it, and I didn't put it up on a website. I didn't do anything. I was more concerned about the other information that was going on around the planet.
 
-[01:09:35] Art Bell:  
-So all the information you've gleaned was from Billy Meier, or from the extraterrestrials, or your visit when you were there, and then of course the blast to your brain.
+[01:09:32] Art Bell:  
+Mm-hmm. So all the information you've gleaned was from Billy Meier, or from the extraterrestrials, or your visit when you were there, and then of course the blast to your brain.
 
 [01:09:46] George Green:  
 Well, the information that I got when I was here in the United States, which began about four and a half years ago,
@@ -1460,7 +1472,13 @@ Just so you know.
 Yes.
 
 [01:23:08] George Green:  
-Regardless, it so upset me. I then went over and talked, like I said, to Pierre Trudeau and his wife, who were also in the room, and to just get my head settled, and I start looking around at other things that occurred in the room, and there was the white powder, if you want to call it.
+Regardless, it so upset me. I then went over and talked, like I said, to Pierre Trudeau and his wife, who were also in the room,
+
+[01:23:16] Art Bell:  
+Uh-huh.
+
+[01:23:17] George Green:  
+and to just get my head settled, and I start looking around at other things that occurred in the room, and there was the white powder, if you want to call it.
 
 [01:23:25] Art Bell:  
 Uh-huh.
@@ -1901,10 +1919,22 @@ I was also having read the Vancouver Sun. I read the stuff that Margaret Trudeau
 Ah.
 
 [01:44:00] Caller 16 (Tremaine):  
-I would not be surprised. Well, that was the '70s, and people were into all that stuff. You know.
+I would not be surprised.
+
+[01:44:02] Art Bell:  
+Well, I know, but-
+
+[01:44:02] Caller 16 (Tremaine):  
+That was the '70s, and people were into all that stuff. You know.
 
 [01:44:05] Art Bell:  
-Still and all, you know, I just the way the man's story unraveled unnerved me completely. I just I didn't see coherency in the way it was coming across. That's the thing,
+Still and all,
+
+[01:44:06] Caller 16 (Tremaine):  
+Yeah.
+
+[01:44:07] Art Bell:  
+You know, I just the way the man's story unraveled unnerved me completely. I just I didn't see coherency in the way it was coming across. That's the thing,
 
 [01:44:18] Caller 16 (Tremaine):  
 Because I guess he wasn't as cogent about it as that last scientist you had. Was it Sir Charles from Britain?
@@ -2135,7 +2165,19 @@ It made no sense. I'm glad you took him off. I commend you for that.
 Well, I mean, you've got to give anybody a reasonable amount of time to lay out their case, and we were going from A to Z to W to K to-
 
 [01:56:34] Caller 20 (Richard):  
-Yeah, like a ride through Griffith Park. The kind of yeah, but I really wanted to call more. Actually, in terms of that, the caller before the he started, who said that he was a member of the Bohemian community there, that really worries me if that's true. But I call because I've listened to you for quite a long time, and I think one of your great moments in terms of what the other lady was saying was the night when the rollover came of the millennium, and you just like stood there, sat there for a second or two, waiting to see if anything was going to happen.
+Yeah, like a ride through Griffith Park. The kind of yeah, but I really wanted to call more. Actually, in terms of that, the caller before the he started, who said that he was a member of the Bohemian community there,
+
+[01:56:51] Art Bell:  
+Yeah.
+
+[01:56:51] Caller 20 (Richard):  
+that really worries me
+
+[01:56:52] Art Bell:  
+Uh-huh.
+
+[01:56:52] Caller 20 (Richard):  
+if that's true. But I call because I've listened to you for quite a long time, and I think one of your great moments in terms of what the other lady was saying was the night when the rollover came of the millennium, and you just like stood there, sat there for a second or two, waiting to see if anything was going to happen.
 
 [01:57:16] Art Bell:  
 Well, that's right.
@@ -2990,7 +3032,19 @@ Hey, small world. I've actually sat and talked to Mr. Green.
 Small world indeed. Yes.
 
 [02:43:43] Caller 36:  
-And yeah, I always walked away. The call about was well the Grand Crossing, the Galactic Plane Crossing. I was wondering if you opened my email.
+And yeah, I always walked away. The call about was-
+
+[02:43:53] Art Bell:  
+Well.
+
+[02:43:54] Caller 36:  
+The Grand Crossing, the Galactic Plane Crossing.
+
+[02:43:57] Art Bell:  
+Yes, sir.
+
+[02:43:57] Caller 36:  
+I'm wondering if you opened my email.
 
 [02:44:00] Art Bell:  
 I don't know. I get thousands, sir.

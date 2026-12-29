@@ -700,16 +700,22 @@ Right,
 [00:59:32] Peter Robbins:  
 The area is studied very carefully. The next day, the second night, one of the main things that happens is one of the few female personnel, a sergeant named Bonnie Tamplin. It's temperate night, even though it's December. Window rolled down in a military vehicle, and I guess a variation on what we would call an orb flies into the cab. And she has a big problem with it. It is it shakes her up tremendously. She's taken off active duty. Lights are seen in the sky, but moving into the third night, we have I guess depending on your point of view, the two main events. Earlier on the third night, remember this is between Christmas and New Year's, there are parties going on off base, especially for the officers, and a sergeant. I'm sorry, a captain Bruce England, who is associated with the deputy base commander, Lieutenant Colonel Charles I. Halt approaches Mr. Halt at a party, and he says they're back. Halt, who had been skeptical but open to Penniston and Burroughs' account, decides to leave the party. Gets into his field clothes, pulls together a contingent of, I believe, six individuals. They head out into the forest with night scope and other equipment. And at a certain point, and Mr. Halt, Colonel Halt at the time, has a microcassette recorder, which of course, in '80, was like state of the art. And if anything's going to happen, he wants to record it. And indeed, it's now probably one of the best-known audio clips in the realm of you know texture for UFO documentaries, radio show openings and closings, and what happens is he and his men observe an unknown coming in directly over them.
 
-It was first played in early 1985 in then the fledgling 24-hour news station CNN's very first three special reports. They've now done who knows how many hundreds. But Ted Turner, who of course owned it, he authorized Chuck DeCaro, a great tech and military reporter, who you may be aware had quite a brush with death earlier this year. He and his wife were accosted, and he had to kill the guy who was attacking him? Chuck is one of the best newsmen I've ever met, and he is recovering. But he was badly injured as well. So anyway, he was dispatched.
+It was first played in early 1985 in then the fledgling 24-hour news station CNN's very first three special reports. They've now done who knows how many hundreds. But Ted Turner, who of course owned it, he authorized Chuck DeCaro, a great tech and military reporter, who you may be aware had quite a brush with death earlier this year. He and his wife were accosted, and he had to kill the guy who was attacking him? Chuck is one of the best newsmen I've ever met, and he is recovering. But he was badly injured as well.
+
+[01:02:21] Art Bell:  
+So anyway, he was dispatched?
+
+[01:02:24] Peter Robbins:  
+Hmm?
 
 [01:02:24] Art Bell:  
-He was dispatched.
+He was dispatched, the Rendlesham-
 
-[01:02:25] Peter Robbins:  
-The Rendlesham.
+[01:02:26] Peter Robbins:  
+The bad guy was.
 
 [01:02:26] Art Bell:  
-The bad guy was.
+No.
 
 [01:02:27] Peter Robbins:  
 Oh no, he was- Chuck was authorized-
@@ -872,7 +878,13 @@ Sure,
 The history of mind control, brainwashing, or just implanting subtle thoughts. So for me, part of what happened to these guys is certain things were put into their heads to obfuscate, confuse their actual memories, so that when they started to talk about them, they would be perceived as a crackpot, somebody who was a bit unhinged, somebody with mental problems. And part of that has really helped cast doubt on otherwise extraordinarily well-documented military testimony of so many of these guys.
 
 [01:18:24] Art Bell:  
-That's right. No, no, it's a very well-documented story. It's a very well-documented story. Yeah. So I think it's every bit as big as Roswell, and I think that some of what you have brought us tonight is very important. Some people are going to love these photographs. My goodness.
+That's right. No, no, it's a very well-documented story. It's a very well-documented story.
+
+[01:18:29] Peter Robbins:  
+Yeah.
+
+[01:18:30] Art Bell:  
+So I think it's every bit as big as Roswell, and I think that some of what you have brought us tonight is very important. Some people are going to love these photographs. My goodness.
 
 [01:18:42] Peter Robbins:  
 Well, you have to thank Larry Warren for that, and our friends in England, Mick Sayer and Robert Martins for Mick for discovering it and Robert for laying it out schematically for us. But it's a wonderful thing to remember about evidence. In certain areas, it's frozen in time. If you can unearth it, it's as fresh, important, and supportive of your case as anything you can find at the moment that the thing happens.
@@ -1671,14 +1683,23 @@ I'm sorry.
 [02:10:46] Art Bell:  
 If these are really important facts, then Pope should be here. Halt should be here.
 
-[02:10:53] Peter Robbins:  
-I agree. Yeah.
+[02:10:51] Peter Robbins:  
+Yeah.
+
+[02:10:52] Art Bell:  
+We should-
+
+[02:10:52] Peter Robbins:  
+I agree.
 
 [02:10:53] Art Bell:  
-Otherwise, it's just a smear fest.
+Yeah. Otherwise, it's just a smear fest.
 
 [02:10:57] Peter Robbins:  
-Well, that's what I'm responding to a smear fest.
+Well, that's what I'm responding to, a smear fest.
+
+[02:10:59] Art Bell:  
+Yeah.
 
 [02:11:00] Art Bell:  
 I understand. It happened. Everybody thinks that they're being smeared or misquoted or lied about or whatever. Everybody feels that way, and they've got their own version of the facts.

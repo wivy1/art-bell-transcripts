@@ -550,7 +550,13 @@ All right, then so we're on our own.
 Yeah, we're going to have each person, each family needs to take themselves out of the loop to the point that they can take care of themselves for a few weeks. Think of the relief this will be to our infrastructure as it tries to bring itself back together.
 
 [00:34:22] Art Bell:  
-All right, what about this, Lia? Yes, the more people that are prepared, the better off we're going to be. But what about again, if you're in the city and you go into the can and do what you're going to do. You flush and it's gone. Well, what if you flush and it isn't gone?
+All right, what about this, Lia? Yes, the more people that are prepared, the better off we're going to be. But what about again, if you're in the city
+
+[00:34:29] Lia Marie Danks:  
+Mm-hmm.
+
+[00:34:29] Art Bell:  
+And you go into the can and do what you're going to do. You flush and it's gone. Well, what if you flush and it isn't gone?
 
 [00:34:37] Lia Marie Danks:  
 Now, well, I've also got something in my book about that. It's waste disposal is the you know the subject nobody wants to talk about.
@@ -1567,7 +1573,13 @@ Do you cover the subject of weapons in your?
 Actually, I chickened out on that one.
 
 [01:23:50] Art Bell:  
-Did you? I don't blame you. I really don't blame you.
+Did you?
+
+[01:23:51] Lia Marie Danks:  
+I did.
+
+[01:23:51] Art Bell:  
+I don't blame you. I really don't blame you.
 
 [01:23:53] Lia Marie Danks:  
 Yeah, I covers personal safety for people who want to, you know, do the nonviolent attitude aspect, but I did not go into weapons because I figured that people who are going to do weapons already know pretty much about them.
@@ -1887,7 +1899,7 @@ Now I have another scenario. If they have to take down the nuclear plant, and th
 You know, of course, that there was a false certification of compliance.
 
 [01:40:46] Lia Marie Danks:  
-Yeah.
+Yeah. Yeah.
 
 [01:40:48] Art Bell:  
 I mean, somebody actually - can you imagine that they falsified compliance?

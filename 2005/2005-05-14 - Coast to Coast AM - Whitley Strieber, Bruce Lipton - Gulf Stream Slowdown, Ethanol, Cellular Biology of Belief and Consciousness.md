@@ -1104,8 +1104,8 @@ And immediately play that, and you got to get back to that. And this is the crit
 [02:21:20] Art Bell:  
 Okay, here's one for you, doctor. Here's one for you. I lived for 10 years on the island of Okinawa in the Far East, now Japan, and I remember the instant that I got off the airplane, touched ground at Kadena Air Base on Okinawa. I walked out of the plane and suddenly, of course, here I am on another continent, halfway around the world, and or an island in this case, and I walked off the airplane, and a certain smell hit me. Not a negative smell, as people might be chuckling or something, but a very like a whole different world smell. And I can still recall that, just like yesterday. And when I recall that smell, I recall the years, the very pleasurable years. I loved my time in the Japanese culture, and that smell is the key for me.
 
-[02:22:16] Bruce Lipton:  
-And these are because, as I said, every memory is really a is like a holographic snapshot that all your senses are recorded at that moment.
+[02:22:15] Bruce Lipton:  
+Mm-hmm. And these are because, as I said, every memory is really a is like a holographic snapshot that all your senses are recorded at that moment.
 
 [02:22:25] Art Bell:  
 Yes.
@@ -1186,7 +1186,13 @@ So your wish for the concentration of millions of minds would be?
 To open up consciousness so that people will realize that they are creating their world, and as a result, there's a responsibility to make that creation in such a way as to provide for the survival of the planet and ourselves, so it's like owning responsibility because we are that powerful, as you've demonstrated by collecting that power.
 
 [02:31:38] Art Bell:  
-So you simply want it understood. Your wish would be for it to be understood universally.
+So you simply want it understood.
+
+[02:31:40] Bruce Lipton:  
+Absolutely, because-
+
+[02:31:40] Art Bell:  
+Your wish would be for it to be understood universally.
 
 [02:31:43] Bruce Lipton:  
 Absolutely, because the evolution is just an evolution of awareness, and that's basically what it is. When we stop long enough one day to recognize, I am not a victim. I am powerful. I just have to stop buying the victim mentality and separate myself from the images. I mean, for example, one of the important ways that I find of surviving and doing very well on this planet is not to participate in everybody else's view of the horror that it is. It's not horrible, except that if you get enough people to believe it is, then that manifestation is real. I'm looking for this evolution. It's going to happen. It could happen easier, but I have a feeling we're going to have to hurt a little bit in the process of learning it.

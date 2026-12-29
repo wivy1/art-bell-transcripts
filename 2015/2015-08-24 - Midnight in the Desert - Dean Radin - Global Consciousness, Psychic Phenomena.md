@@ -1218,7 +1218,13 @@ Yes, I did.
 Welcome to the program, and thank you.
 
 [01:37:05] Caller 4:  
-You are more than welcome, and it's an extreme pleasure to talk to the both of you. Thank you. And rather than give you all my experiences with ESP and everything and UFOs and
+You are more than welcome, and it's an extreme pleasure to talk to the both of you.
+
+[01:37:11] Art Bell:  
+Thank you.
+
+[01:37:12] Caller 4:  
+And rather than give you all my experiences with ESP and everything and UFOs and
 
 [01:37:17] Art Bell:  
 That's all right,

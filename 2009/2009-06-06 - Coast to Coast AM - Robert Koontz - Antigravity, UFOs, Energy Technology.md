@@ -802,7 +802,7 @@ Then I would have, well, you know, I would have proof for free energy.
 Would you, in fact, have at that point free energy?
 
 [01:56:11] Robert Koontz:  
-You would be producing free energy. You produce it, and you know. Listen, people. Some physicists will say, "Oh, this is all nonsense." Okay, listen. This is a serious subject. We've got gravely serious problems in this country with Eric.
+You would be producing free energy. You produce it, and you know. Listen, people. Some physicists will say, "Oh, this is all nonsense." Okay, listen. This is a serious subject. We've got gravely serious problems in this country with our economy.
 
 [01:56:25] Art Bell:  
 No disagreement from me.
@@ -1138,10 +1138,10 @@ Okay. If that were the case, and I, believe me, I considered it. The towers, of 
 Not only that, Art. Static charges tend to not allow for much current flow. It sounds like you were getting pretty good spark there.
 
 [02:28:36] Art Bell:  
-We certainly were.
+Mm-hmm. We certainly were.
 
 [02:28:38] Robert Koontz:  
-Yeah. Well, you know, I'll tell you something. That's a fascinating thing. That antenna. You could, you should repeat what Tesla did and run a machine off of it.
+Yeah. Yeah. Well, you know, I'll tell you something. That's a fascinating thing. That antenna. You could, you should repeat what Tesla did and run a machine off of it.
 
 [02:28:48] Art Bell:  
 It's tempting. It's very, very tempting. All right, Syracuse, New York. Well, wait a minute. We just did that, didn't we? Let's go here to Florida, and you're on with Doctor Koontz. Good morning.

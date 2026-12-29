@@ -199,7 +199,13 @@ So what did you do? You just went out there and bought a mobile home and settled
 [00:21:02] Glenn Campbell:  
 I rented a mobile home and I settled in to pursue the mystery as I thought it should be pursued. I do not. I did not spend all of my time looking in the sky for things in the sky because, quite frankly, I think that's not the most productive way to approach this.
 
-The question is, if you see a light in the sky and it's maybe not earthly, where do you go with that information and how do you pursue it further? It's kind of a dead end. The most you can do is is write it down and perhaps report it to others.
+The question is, if you see a light in the sky and it's maybe not earthly, where do you go with that information and how do you pursue it further? It's kind of a dead end.
+
+[00:21:29] Art Bell:  
+Yes.
+
+[00:21:29] Glenn Campbell:  
+The most you can do is is write it down and perhaps report it to others.
 
 [00:21:33] Art Bell:  
 I agree.
@@ -520,7 +526,13 @@ Oh yes, well there are a lot of different earthly projects going on at Area 51, 
 There is another. I'm trying to give them the practical now. There is a place you can go for those who don't feel they can afford the $600. Called Tikaboo Peak. Is that correct?
 
 [00:46:28] Glenn Campbell:  
-There remain number of distant mountains that you can climb to again see the base, but from a much greater distance. This would be 25 miles, which across the desert you can still see the base, but you're going to need a pretty good telescope to see very much. Being Tikaboo Peak, for example, is an 8,000-foot peak. It takes it's a it's a strenuous two-hour hike to get to it. You can't get there in the winter when it's snowed in.
+There remain number of distant mountains that you can climb to again see the base, but from a much greater distance. This would be 25 miles, which across the desert you can still see the base, but you're going to need a pretty good telescope to see very much. Being Tikaboo Peak, for example, is an 8,000-foot peak. It takes it's a it's a strenuous two-hour hike to get to it.
+
+[00:46:54] Art Bell:  
+Mm.
+
+[00:46:54] Glenn Campbell:  
+You can't get there in the winter when it's snowed in.
 
 But if you're willing to take this hike, you can see the base, and it might be a better viewpoint in some ways than the Freedom Ridge viewpoint because whenever anyone was in Freedom Ridge, the guards would report right back that someone's there, and as they say, watch dog goes into effect, meaning that they will call off secret aircraft and suppress operations while you're there.
 

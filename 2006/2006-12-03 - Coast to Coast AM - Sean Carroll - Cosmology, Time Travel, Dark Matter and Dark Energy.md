@@ -509,11 +509,17 @@ Ever,
 [01:05:09] Sean Carroll:  
 You can prove a theorem. Actually, yes. All of this spookiness is. Einstein wrote a paper about this, a famous paper, Einstein-Podolsky-Rosen, and the point of his paper was, look, here is the prediction of quantum mechanics according to its rules, and I don't like it; it makes me nervous. Therefore, there must be something missing. So we've moved a little bit beyond that now, and we've looked at this a lot, and we've thought about it. We've done the experiment, and it's true, and we realize, you know, here is the prediction of quantum mechanics, and it's true, and we have to learn to deal with it because that's what nature is like. And nevertheless, one of the rules that it is obeying says that we can't send information faster than the speed of light. It's perfectly consistent with that rule.
 
-[01:06:00] Art Bell:  
-I don't understand that. The two particles have to be communicating to, in other words, a movement of one sort. They can actually manipulate these particles. Is that correct?
+[01:05:57] Art Bell:  
+Mm-hmm. I don't understand that. The two particles have to be communicating to, in other words, a movement of one sort. They can actually manipulate these particles. Is that correct?
 
 [01:06:16] Sean Carroll:  
-Well, yeah, that's right. I mean, like I said, they've done the experiment. But you need to tell me how I can possibly make use of the fact that if my particle is going clockwise, yours is going counterclockwise.
+Well, yeah, that's right. I mean,
+
+[01:06:17] Art Bell:  
+Okay.
+
+[01:06:17] Sean Carroll:  
+Like I said, they've done the experiment. But you need to tell me how I can possibly make use of the fact that if my particle is going clockwise, yours is going counterclockwise.
 
 [01:06:27] Art Bell:  
 I can't. I'm not the guest.

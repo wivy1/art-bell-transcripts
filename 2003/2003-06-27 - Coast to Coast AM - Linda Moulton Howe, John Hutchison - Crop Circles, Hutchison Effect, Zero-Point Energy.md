@@ -2050,7 +2050,13 @@ Yeah.
 So you recreated and you hit it on the head. And what about the possibility of unleashing something that?
 
 [02:03:13] John Hutchison:  
-Well, Art, you know, it's it's. I believe a lot in the human mind too, and what they can conceive up. Like we're talking about either Zarg or the monsters from the Id. I think that's highly probable. Yeah. In PSI research and that, I've seen a lot of documentation. I have unclassified documents on PSI research done by Lieutenant Colonel Tom Bearden. And I would respect this thing very highly in doing it. But a lot of people advise me not to do it because of the political implications it might have.
+Well, Art, you know, it's it's. I believe a lot in the human mind too, and what they can conceive up. Like we're talking about either Zarg or the monsters from the Id. I think that's highly probable.
+
+[02:03:27] Art Bell:  
+Yeah.
+
+[02:03:27] John Hutchison:  
+In PSI research and that, I've seen a lot of documentation. I have unclassified documents on PSI research done by Lieutenant Colonel Tom Bearden. And I would respect this thing very highly in doing it. But a lot of people advise me not to do it because of the political implications it might have.
 
 [02:03:47] Art Bell:  
 There'd be plenty of those.

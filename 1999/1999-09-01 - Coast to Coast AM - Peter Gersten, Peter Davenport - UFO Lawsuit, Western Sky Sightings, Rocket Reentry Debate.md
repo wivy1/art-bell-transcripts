@@ -155,7 +155,13 @@ Well, that makes a lot of sense. That's why what happened in Roswell is easier t
 You know, it's interesting, Peter. I saw the shuttle re-enter, which is a controlled re-entry, and it was a spectacular thing to see. And it began as a fireball in the west, and then streaked across the sky, all in a matter of about 30 seconds or less. And that was a shuttle re-entry. Now I have no idea what could take a minute or two minutes to literally float across our skies as we're getting reports tonight. I mean, what the hell could that be? Nothing we have that I know of.
 
 [00:11:28] Peter Gersten:  
-Well, a meteor? I don't think so. Tomorrow morning we can either get an explanation which we will accept, or we will not. The bottom line is, no matter what that is, whether it's a natural phenomenon, whether it's something that we should be aware of, we should be outside watching it. So if it turns out to be a natural phenomenon, so what? So the next time we go watch something out because we can't rely on the government, we can't rely on the people in authority to tell us what's flying in our own skies.
+Well, tomorrow mo-
+
+[00:11:28] Art Bell:  
+A meteor? I don't think so.
+
+[00:11:31] Peter Gersten:  
+Tomorrow morning we can either get an explanation which we will accept, or we will not. The bottom line is, no matter what that is, whether it's a natural phenomenon, whether it's something that we should be aware of, we should be outside watching it. So if it turns out to be a natural phenomenon, so what? So the next time we go watch something out because we can't rely on the government, we can't rely on the people in authority to tell us what's flying in our own skies.
 
 [00:11:54] Art Bell:  
 Indeed.

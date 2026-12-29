@@ -82,7 +82,7 @@ Well, space is huge, and we're very tiny, and this has happened before. It's jus
 Sure.
 
 [00:07:29] Richard C. Hoagland:  
-So there's been a lot of hype around this for obvious reasons. I mean, if it really had hit its broadside, the electrical effects that we described last night could be very serious. There have been satellites that have gone down the drain before because of these events. Our hyperdimensional model is predicting that even though we can breathe a sigh of relief perhaps tonight, the future does not bode well because we're going to have more of these. This is going to be increasingly the activity of the sun because the physics is rising. And I do want to give a plug to your book, The Quickening Art, is really the physics in disguise.
+So there's been a lot of hype around this for obvious reasons. I mean, if it really had hit us broadside, the electrical effects that we described last night could be very serious. There have been satellites that have gone down the drain before because of these events. Our hyperdimensional model is predicting that even though we can breathe a sigh of relief perhaps tonight, the future does not bode well because we're going to have more of these. This is going to be increasingly the activity of the sun because the physics is rising. And I do want to give a plug to your book, The Quickening Art, is really the physics in disguise.
 
 [00:08:05] Art Bell:  
 Oh, thank you.
@@ -94,7 +94,7 @@ And it is what's fueling all of this the social, the consciousness, the change i
 All right, Richard. One last question: Is it possible that while they predicted it would hit us, and now they're saying it's going to miss us or is missing us? You know, it's a 24-hour event. So, could they still be wrong? Could there still be effects that we will feel in the next 24 hours?
 
 [00:09:02] Richard C. Hoagland:  
-Oh, sure. I mean, this is not a point in space. This is a huge, massive electrified material. It's called a plasma. It's protons and electrons primarily. You know, they had some incredible time lapse video on CNN this afternoon, which I'm hoping to get up on our website, and I'm sure that Keith will put it on yours, showing this thing being ejected from the sun, and it caused people, U.S. Naval Observatory and NRL and other places to go, wow, and incredible, and we've never seen anything like this. So there was a reasonable anticipation there be some be some pretty interesting things occurring. It looks like we're not going to get clobbered, but there should be some effects. And as I said, it is a harbinger of things to come. It's like the reason hurricanes are getting more and more severe. The physics is rising. There is a quickening in the reality surrounding us all.
+Oh, sure. I mean, this is not a point in space. This is a huge mass of electrified material. It's called a plasma. It's protons and electrons primarily. You know, they had some incredible time lapse video on CNN this afternoon, which I'm hoping to get up on our website, and I'm sure that Keith will put it on yours, showing this thing being ejected from the sun, and it caused people, U.S. Naval Observatory and NRL and other places to go, wow, and incredible, and we've never seen anything like this. So there was a reasonable anticipation there be some be some pretty interesting things occurring. It looks like we're not going to get clobbered, but there should be some effects. And as I said, it is a harbinger of things to come. It's like the reason hurricanes are getting more and more severe. The physics is rising. There is a quickening in the reality surrounding us all.
 
 [00:09:54] Art Bell:  
 Richard, long show, five-hour type next week. We'll get into all of this. All right.
@@ -616,7 +616,13 @@ Okay, so you've got some pretty serious evidence. I understand why Dr. Greer wou
 I was scheduled to leave San Diego at 6:30 in the morning on Tuesday.
 
 [00:39:17] Art Bell:  
-On Tuesday. However,
+On Tuesday.
+
+[00:39:17] Guy Kirkwood:  
+Mm-hmm.
+
+[00:39:18] Art Bell:  
+However,
 
 [00:39:19] Guy Kirkwood:  
 On Sunday, preceding two days before that, at roughly 10:30 at night, the phone rang and I answered the phone. The individual did not ask for me or ask if it was me. Apparently, recognized my voice. It just made a very simple statement that if I went to Washington and testified before the congressional hearing, that I expect to receive the same treatment as David Oates.

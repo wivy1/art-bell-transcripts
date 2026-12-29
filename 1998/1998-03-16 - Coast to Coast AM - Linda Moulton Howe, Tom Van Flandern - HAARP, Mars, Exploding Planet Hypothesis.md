@@ -287,7 +287,7 @@ Really? It's worth asking what, Doctor, could strip away an atmosphere as dense 
 Well, there's a package of evidence about Mars that fits right in with a completely different line of evidence that there have has been one or more planets in our solar system in the past that are no longer present today, and what we seem to have left behind in their place is streams of asteroids that orbit the sun.
 
 [00:48:36] Art Bell:  
-I believe your contention is that these planets, one or more, blew actually blew up.
+Mm-hmm. I believe your contention is that these planets, one or more, blew actually blew up.
 
 [00:48:45] Tom Van Flandern:  
 That's right.
@@ -1223,13 +1223,19 @@ Doctor, excuse me. You've said it again, and I still don't understand it. And I'
 Well, what you're talking about it seems to be what's popularly called Dyson spheres, which basically are ways to capture the energy emitted by a star by building a structure all around it and getting all the energy. And that we might be able to detect such things if there were other civilizations by looking for infrared radiation leaking out of such things.
 
 [02:20:28] Art Bell:  
-In other words, if I've got this straight, boil all that down. He's saying a civilization that would have learned to harness the power of a star. Is that yes?
+In other words, if I've got this straight, boil all that down. He's saying a civilization that would have learned to harness the power of a star.
 
-[02:20:37] Tom Van Flandern:  
-That's right. That is right.
+[02:20:39] Tom Van Flandern:  
+Mm-hmm.
 
 [02:20:40] Art Bell:  
-That then is roughly Dr. Kaku's a description of a civilization that would be a civilization to harness the, uh, the power of a star. Doctor, have we seen any such evidence?
+Is that-
+
+[02:20:41] Tom Van Flandern:  
+Yes, that's right.
+
+[02:20:42] Art Bell:  
+That is right. That then is roughly Dr. Kaku's description of a civilization that would be a Type Two, a civilization that would have learned to harness the, uh, the power of a star. Doctor, have we seen any such evidence?
 
 [02:21:02] Tom Van Flandern:  
 Ah, well, I think the short answer is no. Nothing that we would credit as being likely to be Dyson spheres. So these things, if they exist, either don't leak much or they're not very abundant in the galaxy around us.

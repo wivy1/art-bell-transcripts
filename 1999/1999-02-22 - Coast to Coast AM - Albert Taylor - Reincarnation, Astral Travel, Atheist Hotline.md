@@ -460,7 +460,13 @@ Actually, voted to pull reincarnation out of the teachings.
 Right. Right of the Bible.
 
 [00:24:17] Art Bell:  
-Yeah, of the Bible. Now, how can man? You know, I always thought the Bible was the absolute word of God, the unretouched, unedited, unabridged word of God.
+Yeah, of the Bible.
+
+[00:24:18] Albert Taylor:  
+Right.
+
+[00:24:19] Art Bell:  
+Now, how can man? You know, I always thought the Bible was the absolute word of God, the unretouched, unedited, unabridged word of God.
 
 [00:24:35] Albert Taylor:  
 Mm-hmm.
@@ -1738,10 +1744,10 @@ She got hit from the rear, thrown 60 feet into the air, broke just about, destro
 Mm-hmm.
 
 [01:20:44] Art Bell:  
-Was as dead can be, and she went straight to hell.
+Was as dead as dead can be, and she went straight to hell.
 
-[01:20:52] Albert Taylor:  
-Well, okay. Let me say this.
+[01:20:49] Albert Taylor:  
+Hmm. Hmm. Well, okay. Let me say this.
 
 [01:20:55] Art Bell:  
 Fine.

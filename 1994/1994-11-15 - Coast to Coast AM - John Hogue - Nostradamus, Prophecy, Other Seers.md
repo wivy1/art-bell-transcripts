@@ -240,7 +240,13 @@ John, I hit one that I've got to tell you about, and my audience will back me up
 You mean the one last year in off of Hokkaido?
 
 [00:25:58] Art Bell:  
-Yeah, it was just a couple of months ago, or a month ago.
+Yeah, it was just a couple of months ago,
+
+[00:25:59] John Hogue:  
+Oh.
+
+[00:25:59] Art Bell:  
+Or a month ago.
 
 [00:26:00] John Hogue:  
 Yes, that was the one off the Kuril Islands. Yes.
@@ -1414,7 +1420,19 @@ No, I would say that the Antichrist could be- one interpretation is that the Ant
 Well, you're really burning down all the buildings this morning, aren't you?
 
 [02:10:56] John Hogue:  
-Well, I'm trying to- I hit everybody, so I try to be fair. I even hit the Indian shamans in my book, so-
+Well, I'm trying to-
+
+[02:10:58] Art Bell:  
+Aha.
+
+[02:10:58] John Hogue:  
+I hit everybody, so
+
+[02:11:00] Art Bell:  
+Yeah. Yeah, that's right.
+
+[02:11:00] John Hogue:  
+I try to be fair. I even hit the Indian shamans in my book, so-
 
 [02:11:03] Art Bell:  
 I see. All right. That's incredible. Let's keep moving. On the toll-free line, you are on the air with John Hogue. Good morning.

@@ -25,7 +25,7 @@ Many of changes, almost Earth changes, have occurred in Mexico, and I guess most
 Gordon-Michael Scallion, to the telephones. Mr. Scallion, welcome.
 
 [00:03:36] Gordon-Michael Scallion:  
-Good evening.
+Good aft- Good evening.
 
 [00:03:37] Art Bell:  
 Good evening. I guess it is. What should we call you?

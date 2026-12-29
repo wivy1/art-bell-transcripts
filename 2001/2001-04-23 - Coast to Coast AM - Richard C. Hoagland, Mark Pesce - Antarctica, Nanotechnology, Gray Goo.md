@@ -2738,10 +2738,10 @@ So, you know the premise of some kind of foreign agent being created and getting
 No.
 
 [03:18:55] Caller 12:  
-So I don't think with that history, and I'm sure it goes back further. I just haven't read one that's older than that. That's still going to be kept on men's minds. So I think there's always going to be somebody that's going to be looking and watching out for that kind of stuff. Although you know, there's no guarantees.
+So I don't think with that history, and I'm sure it goes back further. I just haven't read one that's older than that. That's still going to be kept on men's minds. So I think there's always going to be somebody that's going to be looking and watching out for that kind of stuff. Although you know, there's no guarantees. The-
 
 [03:19:16] Art Bell:  
-You're an optimist too, huh?
+You're an optimist too, aren't you?
 
 [03:19:18] Caller 12:  
 An optimistic realist.

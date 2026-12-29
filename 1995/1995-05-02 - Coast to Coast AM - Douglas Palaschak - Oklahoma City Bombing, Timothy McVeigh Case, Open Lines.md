@@ -1873,7 +1873,10 @@ Yes.
 Yes. I want to talk to Doctor to Douglas. Yeah.
 
 [01:39:48] Douglas Palaschak:  
-Yes, I'm here. Hi. Who's this?
+Yes, I'm here. Hi.
+
+[01:39:50] Caller 30:  
+Who's this?
 
 [01:39:50] Art Bell:  
 Turn your radio off, sir.

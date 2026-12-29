@@ -1512,10 +1512,10 @@ Think about that. Discarded thousands of these fetuses sitting in fertility labs
 Bone, conceivably, any human part.
 
 [02:20:34] Michio Kaku:  
-That's right. There are 200 different kinds of tissue in the human body. All 200 perhaps can be grown in the laboratory to extend the lifespan and eliminate human suffering. Why should people suffer? That's the bottom line.
+That's right. There are 200 different kinds of tissue in the human body. All 200 perhaps can be grown in the laboratory to extend the lifespan and eliminate human suffering. Why should people suffer? That's the bottom line, I think.
 
 [02:20:45] Art Bell:  
-I think that eclipses all in your mind, and I mean all. We should just proceed ahead. There should be no control over this at all?
+That eclipses all in your mind, and I mean all. We should just proceed ahead. There should be no control over this at all?
 
 [02:21:00] Michio Kaku:  
 Well, I think there should be oversight, okay? Because of course, some individuals will be tempted to bring one of these clones to maturity. In which case, you have all the ethical problems of human cloning, and you have all the ethical debates with regard to whether or not somebody will steal a piece of your skin and clone another individual that looks just like you without your permission. So you know, two Art Bells. Somebody stole some of your hair follicles.

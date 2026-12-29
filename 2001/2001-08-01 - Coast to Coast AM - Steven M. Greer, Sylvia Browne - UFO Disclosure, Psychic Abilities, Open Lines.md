@@ -602,7 +602,7 @@ Yeah, that's kind of thing they do.
 Yeah.
 
 [00:57:44] Art Bell:  
-I know. I've had.
+I know. I've had nine hundred-
 
 [00:57:44] Sylvia Browne:  
 Here you've gone from darkness into light. You know, you have a weeping spirit over your shoulder. I mean, come on, who doesn't or who can't?
@@ -1135,10 +1135,16 @@ So we are the absolute bottom rung on the ladder.
 Absolutely, but I think there's a reason for that because if there was a negativity,
 
 [01:36:52] Art Bell:  
-Oh no, I think that's a very hopeful thing. I mean, we're here.
+Oh no, I think that's a very hopeful thing.
 
 [01:36:55] Sylvia Browne:  
-What can we do about? Yeah, how would we know how to bounce off of that? You know, I mean, there has to be a negative side for us to say. But for the grace of God, there go I.
+Yeah.
+
+[01:36:55] Art Bell:  
+I mean, we're here. What can we do about it?
+
+[01:36:56] Sylvia Browne:  
+Yeah, how would we know how to bounce off of that? You know, I mean, there has to be a negative side for us to say. But for the grace of God, there go I.
 
 [01:37:07] Art Bell:  
 And maybe in the next life, there you go.

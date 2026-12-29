@@ -2790,10 +2790,16 @@ Yes, sir.
 I think they're probably done by multi-dimensional beings.
 
 [03:20:30] Art Bell:  
-And do you think that that face represents the way these multi-dimensional beings probably?
+And do you think that that face represents the way these multi-dimensional beings probably look?
 
 [03:20:35] Caller 28 (John):  
-Well, I haven't got to see it yet. Oh, I'm on guard duty right now, and I haven't don't have a computer with me.
+Well, I haven't got to see it yet.
+
+[03:20:37] Art Bell:  
+Oh.
+
+[03:20:37] Caller 28 (John):  
+I'm on, uh- I'm on guard duty right now, and, uh, um, I haven't- don't have a computer with me.
 
 [03:20:43] Art Bell:  
 That's why you sound so calm. If you'd already seen this, believe me, you'd be freaked out. High magnitude, no matter where you stand, close or even farther away. Farther away, it gets worse. Wait, wait till you see it.

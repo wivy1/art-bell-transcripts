@@ -853,7 +853,19 @@ Right.
 And without being prompted. And in class, we run tapes back live, and after about six months or so, many of the students will hear the same reversal at the same time.
 
 [00:56:38] Art Bell:  
-I would like to ask you a question. You teach. You have students. You have classes. You have sessions. Yeah. When your students graduate, David, what use do most of them generally go and make of this new acquire newly acquired skill?
+I would like to ask you a question. You teach. You have students.
+
+[00:56:43] David John Oates:  
+Yeah.
+
+[00:56:43] Art Bell:  
+You have classes. You have sessions.
+
+[00:56:45] David John Oates:  
+Yeah.
+
+[00:56:46] Art Bell:  
+When your students graduate, David, what use do most of them generally go and make of this new acquire newly acquired skill?
 
 [00:56:57] David John Oates:  
 Okay. Well, I've got two analysts in San Diego now who have set up, who have set themselves up in full-time practice in therapy, which is the majority of my work. They're doing exceptionally well. I've got another one of my students who's actually gone over to Germany to start reverse speech over there, and she's lecturing and doing seminars and workshops, doing amazingly well. I've got one of my-
@@ -1141,7 +1153,25 @@ Yeah, and this is a theme. You know, I've done you know half a dozen of these an
 Well, we have veterinarians, and that's a logical place to keep some of this, sure.
 
 [01:19:14] David John Oates:  
-And this reversal says, say they must speak. It's helpful, and I think it's a slightly frustration that he has because they don't speak, and that's something that the Victor commented on as well, was that the aliens don't speak, and I think this is him wanting them to speak because it would be helpful. They say they must speak. It's helpful. So they must speak. So they must speak. Okay. Yep. Okay. And this next one is extremely straightforward. I mean, what you see with the Colonel Corso is essentially exactly what you get. He's talking about the intelligence reports, etc.
+And this reversal says, say they must speak. It's helpful, and I think it's a slightly frustration that he has because they don't speak, and that's something that the Victor commented on as well, was that the aliens don't speak, and I think this is him wanting them to speak because it would be helpful. They say they must speak. It's helpful.
+
+[01:19:35] Philip J. Corso (reversed recording):  
+So they must speak.
+
+[01:19:37] Philip J. Corso (reversed recording):  
+So they must speak.
+
+[01:19:39] David John Oates:  
+Okay?
+
+[01:19:40] Art Bell:  
+Yep.
+
+[01:19:40] Philip J. Corso (reversed recording):  
+So they must speak.
+
+[01:19:42] David John Oates:  
+Okay. And this next one is extremely straightforward. I mean, what you see with the Colonel Corso is essentially exactly what you get. He's talking about the intelligence reports, etc.
 
 [01:19:56] Philip J. Corso (recording):  
 Because the intelligence process is collect, evaluate, cooperate, and then come forward with your report.
@@ -1354,7 +1384,7 @@ And once more, play that in reverse at regular speed and lie to me.
 Okay. Yeah. Trudeau had a cup of coffee. I can't do it. I'm sorry. Okay, let me get for something simple. Neumann, Neumann killed it all. I mean, you can't hear it.
 
 [01:26:29] Art Bell:  
-Ah, there you go, folks. All right, thank you very much, David. Relax. You've done a wonderful job. We will continue with Colonel Corso. Oh my! Ah, that was quite congruous. And when he tries to lie to you don't hear what he tells you to hear, do you? But when he tells you what's really there, you hear it, don't you? Any comments?
+Ah, there you go, folks. All right, thank you very much, David. Relax. You've done a wonderful job. We will continue with Colonel Corso. Oh my! Ah, that was quite congruous. And when he tries to lie to you, you don't hear what he tells you to hear, do you? But when he tells you what's really there, you hear it, don't you? Any comments?
 
 [01:28:42] Art Bell:  
 We've got David John Oates, Mister Reverse Speech, with us, the founding father of reverse speech. And what are we doing right now? We're doing reversals on Colonel Philip J. Corso. And what are we getting? Nothing but the absolute truth. Congruent all the way down the line. They are absolutely remarkable. As you heard when he was here live, he sounded like he was telling the truth. Well, guess what? He was. Now, what does that mean? Well, considering the content of what he said, I would say it means quite a bit, wouldn't you? You bet. Anyway, good morning. There is a new UFO picture on the website for you to look at. I don't, you know, I don't send up just any UFO photos. I send up the really good ones, and generally, I send up ones that I have scanned myself. In other words, what I'm telling you is I have the original photograph. This one appeared over Ringgold, Georgia, wherever that is, and some might suggest it would look like a kite, and that would be the only possible explanation. But I believe, with regard to the distance, it obviously is from the photographer, and there is plenty of reference foliage to establish that this object is much too big to be a kite. And I don't think it is easily explained. One other thing about this object: there is substance to the forefront of it. If you look carefully, now some of you no doubt will go down to the pixel level and try and figure this out. But it's a damn good picture, and it's up on the website right now. A sad event in my life is shadowing everything that's happening this morning, and that, of course, is the death of my favorite fax machine in all the world, my Hewlett-Packard 950, resting its dead carcass on my rug in the living room at the moment. It was so sad, and so many of you now have since. Well, for example, Art, your loyal listeners feel deeply for you at this time of need. I think, however, the healing process should begin with your telling us about the new machine. I can't do that yet. Take it slowly, he says. Dan in New Orleans, don't rush into it. Just take a deep breath and let it go. Come on, Art. It's important to take this first step. We're all behind you. Good luck, Dan in New Orleans. Then I have an official. I'll hold this one up when I get a chance. Certificate of non-operation. This is to certify that on the first of August in the year 1997, the HP fax machine who owned the human known as Art Bell passed away and went to electronic appliance heaven. It is signed by Janet Reno and Billy Boy, and there is an official seal here, courtesy of Pastor Bradley. And then let's see a new fax. Also from Ken in Colorado says, "Hey Art, Monday, August 4, 1997 is the deadline for station program directors and general managers to submit their votes for the Marconi Award. Good luck and Godspeed." I suppose I should make a campaign promise for all those station PDs and GMs who vote for me. I promise us a special station promo for you all. And I'll have to review what else I can do as time goes on. Anyway, David will be back in a moment, and we will continue with Colonel Corso.
@@ -1531,7 +1561,7 @@ I was a little bit of Linda Moulton Howe there, actually.
 Oh, okay. You want to play? I don't have reverse.
 
 [01:44:46] Art Bell:  
-No, no, no. I'm just.
+No, no, no. I'm just saying.
 
 [01:44:46] Linda Moulton Howe (recording):  
 I realized that the light beam cutting torch I thought was in the Roswell file was actually a surgical implement, just like a scalpel that was being used by the aliens in medical experiments on our livestock. Unquote. I would like now to turn the phone back to Colonel Corso to describe his first handling of this device.
@@ -2137,7 +2167,13 @@ You say driven by a little old lady, right? You know that kind of story. Oh, abs
 The one last night is perfect.
 
 [02:20:30] Art Bell:  
-Ah, is would be just spiffy. And reverse me.
+Ah, is would be just spiffy.
+
+[02:20:32] David John Oates:  
+Yeah.
+
+[02:20:32] Art Bell:  
+And reverse me.
 
 [02:20:34] David John Oates:  
 I will go and do that. I will. Let me just add one interesting thing to the used car lot. Let some people contemplate this one. I've got a client who comes to me with her the reversals on her stockbroker, and she has invested her money based on the stockbroker's reversals, and she hasn't missed.
@@ -2511,7 +2547,10 @@ Yes, you are.
 [02:37:16] David John Oates:  
 Yeah. Okay. All right. The one we had to check with you off air is actually a very significant reversal. One of the things I've discovered in my work with reverse speech therapy is that if there is not unconscious consent for change, no matter therapeutic work will do much good. And by unconscious consent, the client can come to you and want to change their problem, but if their unconscious mind is rigidly hanging on to it, you've got to deal with that issue before you can even begin to change.
 
-And so this one here is actually from my sister, and I've got permission to use this. And she actually came out to me in America to do session work, and so I'm asking her, you know, you're my sister. Are we going to have problems doing this? I have some concerns, Annie, with you being my sister.
+And so this one here is actually from my sister, and I've got permission to use this. And she actually came out to me in America to do session work, and so I'm asking her, you know, you're my sister. Are we going to have problems doing this?
+
+[02:38:04] David John Oates (recording):  
+I have some concerns, Annie, with you being my sister.
 
 [02:38:06] Annie (recording):  
 Yes.

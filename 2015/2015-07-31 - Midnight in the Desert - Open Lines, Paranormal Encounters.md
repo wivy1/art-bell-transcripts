@@ -454,7 +454,13 @@ And I kept insisting that this happened.
 Right.
 
 [00:34:57] Caller 3:  
-And there was, she pointed out that in my headlights there were no footprints at all in the snow. And so we kind of looked in the ditch a little bit, and she refused. My girlfriend refused to call anybody. She thought I was joking.
+And there was, she pointed out that in my headlights there were no footprints at all in the snow.
+
+[00:35:02] Art Bell:  
+Hmm.
+
+[00:35:03] Caller 3:  
+And so we kind of looked in the ditch a little bit, and she refused. My girlfriend refused to call anybody. She thought I was joking.
 
 [00:35:09] Art Bell:  
 So you probably said, "Honey, with something this scary out here, I've really got to stay with you tonight."
@@ -723,7 +729,7 @@ Well, did you hear Leo Ashcraft's newscast a little while ago?
 Something. No, I didn't. I apologize.
 
 [00:45:08] Art Bell:  
-Oh.
+Oh, too bad.
 
 [00:45:08] Caller 6 (Jack):  
 I wish I had. Why? Could you bring me up to date on that?

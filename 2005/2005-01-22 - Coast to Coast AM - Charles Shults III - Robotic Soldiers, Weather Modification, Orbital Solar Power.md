@@ -1235,7 +1235,13 @@ Oh yes.
 It has also been shown -
 
 [01:25:34] Art Bell:  
-For those who - wait a minute, Sir Charles, there are some who are new tonight. So please explain to them the concept.
+For those who are - wait a minute,
+
+[01:25:35] Charles Shults III:  
+Okay.
+
+[01:25:35] Art Bell:  
+Sir Charles, there are some who are new tonight. So please explain to them the concept.
 
 [01:25:42] Charles Shults III:  
 Certainly. Basically, we would put a solar collector in high Earth orbit that would gather sunlight, focus it on a generator of some sort, and convert it to electrical or microwave power and beam it to the Earth for our use. So we would have a system that would gather sunlight in space

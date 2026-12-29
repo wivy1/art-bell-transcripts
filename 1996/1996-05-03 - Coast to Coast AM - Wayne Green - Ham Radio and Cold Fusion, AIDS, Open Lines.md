@@ -353,7 +353,13 @@ Well, we're trying. I'm still trying, as I did back when I started the magazine 
 So people can still do that. I thought that day was almost over. I mean, you open up modern equipment and look at it these days, and number one, you need a magnifying glass to see the parts.
 
 [00:33:16] Wayne Green:  
-Well, we don't build major transceivers much anymore. No, not at all anymore. But we do build an awful lot of small gadgets that take maybe a night or a weekend to build, and it's an awful lot of fun to have a little, let's say, a little low-powered transceiver that you built yourself over the weekend, and you get on the air and you make contacts all around the world with it, with 10 watts or 5 watts, And this little tiny box that you can put in your backpack and take with you on a trip and throw a wire up into a tree and be in contact, and that's a lot of fun. And there's a number of those little kits on the market, and they're very reasonably priced.
+Well, we don't build major transceivers much anymore. No, not at all anymore. But we do build an awful lot of small gadgets that take maybe a night or a weekend to build, and it's an awful lot of fun to have a little, let's say, a little low-powered transceiver that you built yourself over the weekend,
+
+[00:33:38] Art Bell:  
+Sure.
+
+[00:33:38] Wayne Green:  
+and you get on the air and you make contacts all around the world with it, with 10 watts or 5 watts, And this little tiny box that you can put in your backpack and take with you on a trip and throw a wire up into a tree and be in contact, and that's a lot of fun. And there's a number of those little kits on the market, and they're very reasonably priced.
 
 [00:33:58] Art Bell:  
 All right, let's talk a little bit about propagation, Wayne. My AM radio stations depend on propagation, and people living away from a big fifty thousand watt er know that it goes in and out, and in and out, and fades, and so forth. And these are conditions similar to those conditions on short wave. And all of this is affected by an 11-year sunspot cycle activity on the sun, is it not?
@@ -1088,7 +1094,13 @@ All right, Dr. Dozing does not think that AIDS is a virus.
 Right.
 
 [01:07:33] Art Bell:  
-He believes that there are many things that will cause it: toxins, recreational drug use, particularly a lot of other things. But the immune suppression is not, he says, from a virus. And you can't show me there's enough of that virus, if in fact it is a virus, to ever cause anything. So that's what he believes, and he says that when you give somebody AZT, and I'm not an expert on this, but that the immune system spikes. In other words, it does come up; T cell count goes up because you are, in effect, challenging the immune system, if not on the way to destroying it with AZT, so quickly it goes up, then quickly it takes a big dive.
+He believes that there are many things that will cause it: toxins, recreational drug use, particularly a lot of other things. But the immune suppression is not, he says, from a virus. And you can't show me there's enough of that virus, if in fact it is a virus, to ever cause anything. So that's what he believes, and he says that when you give somebody AZT, and I'm not an expert on this, but that the immune system spikes. In other words, it does come up; T cell count goes up because you are, in effect, challenging the immune system, if not on the way to destroying it with AZT.
+
+[01:08:17] Wayne Green:  
+Mm-hmm.
+
+[01:08:18] Art Bell:  
+So quickly it goes up, then quickly it takes a big dive.
 
 [01:08:23] Wayne Green:  
 Okay, let me talk a little bit about this whole thing.

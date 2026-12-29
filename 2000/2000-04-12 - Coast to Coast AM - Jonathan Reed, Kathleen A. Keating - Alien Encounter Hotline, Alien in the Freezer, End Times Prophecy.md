@@ -2741,7 +2741,7 @@ Mm-hmm.
 On August the 9th. Kathleen, do you see any special significance to that? What is your take on that? What- Yeah.
 
 [02:35:05] Kathleen Keating:  
-Well, Pope John Paul II was born under an eclipse, and some people have said that he would die under that eclipse. But I think that that is the eclipse itself. Obviously, the Pope is still with us. I think it signifies because it darkened the Vatican. I think we're going to see the rise of the antipope very soon, and I think it was a significant part of the eclipse itself.
+Pope- Well, Pope John Paul II was born under an eclipse, and some people have said that he would die under that eclipse. But I think that that is the eclipse itself. Obviously, the Pope is still with us. I think it signifies because it darkened the Vatican. I think we're going to see the rise of the antipope very soon, and I think it was a significant part of the eclipse itself.
 
 [02:35:30] Art Bell:  
 Mm-hmm. All right, east of the Rockies, you're on the air with Kathleen Keating. Good morning.

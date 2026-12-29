@@ -534,7 +534,19 @@ And now those people who heeded my warning, thank God, they got out. They got in
 So it's going to get worse.
 
 [00:48:19] Evelyn Paglini:  
-It's going to be much worse, and people are going to see their mortgages adjusting anywhere between $500 and $700 more a month, and that is going to cause them to go into foreclosure. And with that, I mentioned. Remember the word I said recession last year?
+It's going to be much worse, and people are going to see their mortgages adjusting anywhere between $500 and $700 more a month, and that is going to cause them to go into foreclosure.
+
+[00:48:30] Art Bell:  
+A lot -
+
+[00:48:30] Evelyn Paglini:  
+And with that -
+
+[00:48:32] Art Bell:  
+A lot of -
+
+[00:48:32] Evelyn Paglini:  
+I mentioned. Remember the word I said recession last year?
 
 [00:48:36] Art Bell:  
 Yes, I do.

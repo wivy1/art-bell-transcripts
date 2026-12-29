@@ -321,7 +321,25 @@ Well, because, like you say, the sun is actually nuclear fission, and all that w
 Well, that was my last caller, Ron. The real problem with that idea is that, of course, one in X number of launches blows up, and if you had this very poisonous plutonium that you were launching, and it blew up, there would probably be well a problem when it blew up.
 
 [00:53:44] Caller 2 (Ron):  
-Well, they have this epoxy where they can actually encase it to where, if it was the drop, it wouldn't break. It's like how can I explain? I don't know the term of it, but they can encapsulate to where it can't be damaged, but instead of dumping it in Yucca Mountain out in Washington,
+Well, they have this epoxy where they can actually encase it to where, if it was the drop, it wouldn't break. It's like how can I explain?
+
+[00:53:54] Art Bell:  
+Yes.
+
+[00:53:54] Caller 2 (Ron):  
+I don't know the term of it, but they can encapsulate
+
+[00:53:58] Art Bell:  
+Yes.
+
+[00:53:58] Caller 2 (Ron):  
+to where it can't be damaged.
+
+[00:54:01] Art Bell:  
+Mm-hmm.
+
+[00:54:01] Caller 2 (Ron):  
+But instead of dumping it in Yucca Mountain out in Washington,
 
 [00:54:09] Art Bell:  
 No, that's Nevada.

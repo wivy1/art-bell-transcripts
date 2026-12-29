@@ -2615,12 +2615,15 @@ Is there a way, if I can break in, is there a way to computer project what it mi
 If you recall, on our documentary, Art, we had a section where we had the he's not anymore, but he was at the time the head detective of the forensic department of the New York Police Department.
 
 [02:26:56] Art Bell:  
-Yes. Oh, yeah.
+Yes.
 
-[02:26:56] Caroline Davies:  
+[02:26:56] Caller 32 (Paul):  
+Oh, yeah.
+
+[02:26:57] Caroline Davies:  
 And we had him restructure the face from what is left now, and it's certainly not the same face that has been attributed to the building of the Sphinx, which is the Pharaoh Chephren.
 
-[02:27:09] Caroline Davies:  
+[02:27:09] Caller 32 (Paul):  
 Right.
 
 [02:27:10] Caroline Davies:  
@@ -4049,10 +4052,10 @@ Well, that's cool.
 Yeah, so I mean, I you know, I don't really buy any of this out-of-body experience stuff. I would like you know a different opinion. You're going to have one. I would hope you would have the other.
 
 [03:17:39] Art Bell:  
-Well, am I not? I'm not bound to do the show.
+Well, am I not? I'm not bound to do that.
 
 [03:17:41] Caller 57 (Dan):  
-I'm just...
+Well, it's your show. I'm just, you know...
 
 [03:17:42] Art Bell:  
 That's right. I'm not bound to do that. But look, I know what the medical opinion is. I can tell you right now. Doctors feel it's either a grand or a little mal seizure.

@@ -469,7 +469,13 @@ Andrew Jackson did not live that far away. It was 34, 30 or 40 miles away, and A
 Okay.
 
 [00:56:57] Neal Sibley:  
-So they were, you he was a General Jackson was friends with the family, so he did eventually come to the farm and he stayed one night. Now it did treat him with respect, but it attacked several of the men that came with him, and so you know they didn't.
+So they were, you know, he was a- General Jackson was friends with the family, so
+
+[00:57:04] Art Bell:  
+Wow.
+
+[00:57:05] Neal Sibley:  
+he did eventually come to the farm and he stayed one night. Now it did treat him with respect, but it attacked several of the men that came with him, and so you know they didn't.
 
 [00:57:17] Art Bell:  
 All of that's historically recorded?
@@ -1379,7 +1385,13 @@ So then I go back to Tennessee to do my research. So I go to a little bookstore.
 Right?
 
 [01:47:56] Neal Sibley:  
-And then he added recent accounts from people that live in the area. It was a really interesting little book, but anyhow, it was it was a you know it was right there behind me on a display shelf, you know, like they have in the little in the bookstores or whatever. You know, they have multiple books.
+And then he added recent accounts from people that live in the area.
+
+[01:48:02] Art Bell:  
+Uh-huh.
+
+[01:48:02] Neal Sibley:  
+It was a really interesting little book, but anyhow, it was it was a you know it was right there behind me on a display shelf, you know, like they have in the little in the bookstores or whatever. You know, they have multiple books.
 
 [01:48:14] Art Bell:  
 There it was on display right behind me.
@@ -1387,8 +1399,11 @@ There it was on display right behind me.
 [01:48:15] Neal Sibley:  
 And I literally just turned around and took it. I didn't even have to take a step, and then put it on the counter.
 
+[01:48:21] Art Bell:  
+Uh-huh.
+
 [01:48:22] Neal Sibley:  
-Huh. So and then told me what I need to get. I, you know, went across the street to the little branch library, and I really the lady thought, well, you won't. She told me that you'll have to go to the main library, go to Nashville, whatever to get this.
+So and then told me what I need to get. I, you know, went across the street to the little branch library, and I really the lady thought, well, you won't. She told me that you'll have to go to the main library, go to Nashville, whatever to get this.
 
 [01:48:34] Art Bell:  
 What town were you in?

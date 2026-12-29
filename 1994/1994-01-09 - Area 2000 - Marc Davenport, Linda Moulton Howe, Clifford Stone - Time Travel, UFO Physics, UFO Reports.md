@@ -342,7 +342,13 @@ They call it Bubba.
 Bubba? Oh no, Bubba.
 
 [00:29:57] Marc Davenport:  
-And I've just I gave a lecture here for the local MUFON group today, and some of the people who attended the lecture have had as many as 180 sightings of a craft.
+And I've just I gave a lecture here for the local MUFON group
+
+[00:30:01] Art Bell:  
+Uh-huh.
+
+[00:30:02] Marc Davenport:  
+Today, and some of the people who attended the lecture have had as many as 180 sightings of a craft.
 
 [00:30:09] Art Bell:  
 That's a lot of sightings. Did you have the opportunity, Marc, to see any photographs?

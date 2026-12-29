@@ -1319,7 +1319,7 @@ Oh no, they didn't tell me. I just heard about it. They don't tell you that stuf
 You were gone.
 
 [02:36:11] Dannion Brinkley:  
-Yeah, but you know that was okay with me, Art. After being going through this twice and watching how it works, I realized that we choose to come here. We're chosen to come here, and for the sheer pleasure of living in the infinite possibilities of the reality of the other side, we all come and do our duty. We come to help make a better world. We come to co-create. We come to find a place where we can co-create. You know, I try. I teach a course now after so many years. I teach a course about it, and I, try to tours about it, and I try to find a way to create conscious awareness for everybody in the things that I've come encountered with in my life. Not, I'm not just a person that has near-death experiences. I'm somebody who's lived 47 years also.
+Yeah, but you know that was okay with me, Art. After being going through this twice and watching how it works, I realized that we choose to come here. We're chosen to come here, and for the sheer pleasure of living in the infinite possibilities of the reality of the other side, we all come and do our duty. We come to help make a better world. We come to co-create. We come to find a place where we can co-create. You know, I try. I teach a course now after so many years. I teach a course about it, and I, try to tours about it, and I try to find a way to create conscious awareness for everybody in the things that I've come encountered with in my life. Not- I'm- I'm not just a person that has near-death experiences. I'm somebody who's lived 47 years also.
 
 [02:36:59] Art Bell:  
 Can you answer this? Do you have any idea why you were chosen twice not to die?

@@ -1859,16 +1859,28 @@ Because.
 But I'm trying here to stick with what we know.
 
 [01:20:46] Richard C. Hoagland:  
-Well, no, this SNAP reactor would be small enough and portable enough to put in a Hercules aircraft and fly to the Antarctic to basically put together as a nuclear subterrene to melt through the ice to get at something underneath. You put all these dots together. We've got the NPR story on the UFO rumor in December. We've now got my sources, you know, information that intel people are telling her that we've got guys going in under the cover of the "take out the doctor" story to look at a UFO. Basically, we've got radiation, possible poison, people being airlifted in an emergency evac situation to Christchurch, where they have been lost in a hospital, which is not that big.
+Well, no, this SNAP reactor would be small enough and portable enough to put in a Hercules aircraft and fly to the Antarctic to basically put together as a nuclear subterrene to melt through the ice to get at something underneath. You put all these dots together. We've got the NPR story on the UFO rumor in December. We've now got my sources, you know, information that intel people are telling her that we've got guys going in under the cover of the "take out the doctor" story to look at a UFO. Basically, we've got radiation, possible poison, people being airlifted in an emergency evac situation
 
-[01:21:33] Art Bell:  
-No, impossible.
+[01:21:28] Art Bell:  
+Right.
+
+[01:21:28] Richard C. Hoagland:  
+to Christchurch,
+
+[01:21:29] Art Bell:  
+Right.
+
+[01:21:29] Richard C. Hoagland:  
+where they have been lost in a hospital, which is not that damn big.
+
+[01:21:31] Art Bell:  
+That- that's impossible. No, impossible.
 
 [01:21:34] Richard C. Hoagland:  
-And finally,
+And finally, let me-
 
 [01:21:35] Art Bell:  
-And no statement on their conditions.
+And no- and no statement on their conditions. Not-
 
 [01:21:37] Richard C. Hoagland:  
 And no statement on where they are.

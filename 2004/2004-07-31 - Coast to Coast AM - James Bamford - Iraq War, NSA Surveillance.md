@@ -299,7 +299,13 @@ Ah, I'm in currently Road Forks, New Mexico, on my way back eastbound.
 Ah, in an 18-wheeler.
 
 [00:27:29] Caller 4:  
-Yes, sir. Absolutely. All right. Anyway, that woman kind of talking about the thing in the sky that grabbed my attention because I've noticed that this morning when we was coming out of California, running 58 there.
+Yes, sir. Absolutely.
+
+[00:27:31] Art Bell:  
+All right. Yes.
+
+[00:27:33] Caller 4:  
+Anyway, that woman kind of talking about the thing in the sky that grabbed my attention because I've noticed that this morning when we was coming out of California, running 58 there.
 
 [00:27:43] Art Bell:  
 Yes, sir.
@@ -893,7 +899,13 @@ Well, the second plane hit shortly after 9 o'clock, which is around the time he 
 Got you. But again, that that begs the question of why they would attempt to deceive us about how we found out.
 
 [01:10:45] James Bamford:  
-I have no idea. No idea. That's the question that somebody should ask the president. I certainly know everything that happened that morning from my own perspective, and I know most people that remember that morning just like they remember the morning that or the afternoon that John F. Kennedy was killed.
+I have no idea.
+
+[01:10:47] Art Bell:  
+No idea.
+
+[01:10:47] James Bamford:  
+That's the question that somebody should ask the president. I certainly know everything that happened that morning from my own perspective, and I know most people that remember that morning just like they remember the morning that or the afternoon that John F. Kennedy was killed.
 
 [01:11:06] Art Bell:  
 Actually, that's exactly how I recall it. I'm sure most others,
