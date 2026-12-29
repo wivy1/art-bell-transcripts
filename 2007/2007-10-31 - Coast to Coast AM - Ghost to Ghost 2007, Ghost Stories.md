@@ -277,10 +277,10 @@ And it was beautiful yet eerie, and I kept coloring, and I thought, well, it's g
 Did you get into the room?
 
 [00:26:57] Caller 6 (Candy):  
-I got so close to the doorway, that the music was blasting my ears, and what happened was, I didn't know what to do, and I didn't want to go back and get Grandpa because I thought I could handle this by myself. Then I
+I got so close to the doorway, that the music was blasting my ears, and what happened was, I didn't know what to do, and I didn't want to go back and get Grandpa because I thought I could handle this by myself. Then I- I-
 
 [00:27:23] Art Bell:  
-Can I can hear you. I can actually hear the fear in your voice as you're telling this.
+I can, I can hear you. I can actually hear the fear in your voice as you're telling this.
 
 [00:27:27] Caller 6 (Candy):  
 I've been listening since 1998 to you and George Noory, and this is the first time that I've ever been able to get onto the radio to tell my experience.

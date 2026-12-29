@@ -944,7 +944,13 @@ Why does it not leave monuments? What's the difference between a human being and
 On what basis do you? I just don't understand how you revere Lucifer as our creator. How you?
 
 [01:14:17] Aaron C. Donahue:  
-This was remote viewed, and this was. I grew up as as an occult. As someone who's been in the occult all his life, and so I understand a bit more about this entity through visions as a child. For example, on my website at ummo.cc, you can click on the brown world being.
+This was remote viewed, and this was. I grew up as as an occult. As someone who's been in the occult all his life,
+
+[01:14:25] Art Bell:  
+Mm-hmm.
+
+[01:14:26] Aaron C. Donahue:  
+And so I understand a bit more about this entity through visions as a child. For example, on my website at ummo.cc, you can click on the brown world being.
 
 [01:14:41] Art Bell:  
 You had a very difficult childhood, didn't you?

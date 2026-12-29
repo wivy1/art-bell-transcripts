@@ -594,10 +594,13 @@ Well, they say by really emptying the toilets big time, the project will generat
 Well, they do it in outer space, so why not at home?
 
 [01:59:02] Art Bell:  
-I don't know. It's just the thought of it, I guess. A lot of people not too happy about it, frankly. Let's see, Lori Dinkin, president of the Valley Village Homeowners Association, said, "This is human waste. I'm very uneasy about that." Anyway, back to the lines. First-time caller line, you're on the air with Linda Moulton Howe.
+I don't know. It's just the thought of it, I guess. A lot of people not too happy about it, frankly. Let's see, Lori Dinkin, president of the Valley Village Homeowners Association, said, "This is human waste. I'm very uneasy about that." Anyway, back to the lines. First-time caller line, you're on the air with Linda Moulton Howe. Hello.
 
 [01:59:25] Caller 4:  
-Hello. Hello. Hello.
+Hello?
+
+[01:59:26] Art Bell:  
+Hello.
 
 [01:59:26] Linda Moulton Howe:  
 Hi.
@@ -816,12 +819,12 @@ Well, the only absolute constant in life is change. But as you point out, hopefu
 Yeah.
 
 [02:27:30] Art Bell:  
-That's what counts for me. It means a lot to me. First-time caller line, you're on the air with Linda Moulton Howe.
+That's what counts for me. It means a lot to me. First-time caller line, you're on the air with Linda Moulton Howe. Hi.
 
 [02:27:35] Caller 8 (Mark):  
-Hi. Hey, Linda, hi, Art.
+Hey, Linda, hi, Art.
 
-[02:27:36] Linda Moulton Howe:  
+[02:27:36] Art Bell:  
 Hi.
 
 [02:27:37] Caller 8 (Mark):  
@@ -942,10 +945,10 @@ Ah, and what's going on in a lot of places. I mean, there is a lot of you know y
 They would support the publication of this journal.
 
 [02:36:57] Art Bell:  
-Precisely. All right, let's move. First-time caller line. You're on the air with Linda Moulton Howe.
+Precisely. All right, let's move. First-time caller line. You're on the air with Linda Moulton Howe. Hi.
 
 [02:37:02] Caller 10 (Roberta):  
-Hi. Hi, it's Roberta. I live in Twain Harte, California.
+Hi, it's Roberta. I live in Twain Harte, California.
 
 [02:37:05] Art Bell:  
 Yes.

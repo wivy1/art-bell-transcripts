@@ -718,7 +718,7 @@ All right, I appreciate the call.
 Yeah, you mentioned several weeks ago this thing about the what was it, a tenth planet or a brown star intersecting Earth's orbit?
 
 [01:00:54] Art Bell:  
-Oh, well, that was Mark Hazlewood. And you know, for those who are in doubt about that, you're welcome to be in doubt about it if you want to. Fact of the matter is, though, that there's an ABC News story indicating that that may be out there. That planet, that whatever it is, may be out there. That's `abcnews.com` if you want to read about it. And they're speculating it's either a tenth planet, which they are now declining, yet according to ABC, to name. Or it may be a sun. Astronomers may have found hints of listen to this, a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star. My God, doesn't that sound familiar? That appears to be churning comets toward the inner solar system from an orbit 3 trillion miles away. Two teams of scientists, one in England, one at University of Louisiana at Lafayette, independently report this conclusion, based on the highly elliptical orbits of so-called long-period comets that originate from an icy cloud of debris far, far beyond Pluto. The University of Louisiana physicist Daniel Whitmire said we were driven to this by rejecting everything else we could think of. So before you reject the idea of a tenth planet, a as yet unidentified planet, or perhaps a sun that's dead, which is exactly what they were saying. You might want to check in with `abcnews.com`. West of the Rockies, you're on the air. Hello,
+Oh, well, that was Mark Hazlewood. And you know, for those who are in doubt about that, you're welcome to be in doubt about it if you want to. Fact of the matter is, though, that there's an ABC News story indicating that that may be out there. That planet, that whatever it is, may be out there. That's `abcnews.com` if you want to read about it. And they're speculating it's either a tenth planet, which they are now declining, yet according to ABC, to name. Or it may be a sun. Astronomers may have found hints of listen to this, a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star. My God, doesn't that sound familiar? That appears to be shoving comets toward the inner solar system from an orbit 3 trillion miles away. Two teams of scientists, one in England, one at University of Louisiana at Lafayette, independently report this conclusion, based on the highly elliptical orbits of so-called long-period comets that originate from an icy cloud of debris far, far beyond Pluto. The University of Louisiana physicist Daniel Whitmire said we were driven to this by rejecting everything else we could think of. So before you reject the idea of a tenth planet, a as yet unidentified planet, or perhaps a sun that's dead, which is exactly what they were saying. You might want to check in with `abcnews.com`. West of the Rockies, you're on the air. Hello,
 
 [01:02:53] Caller 11 (J.C.):  
 Baloney Bell. Baloney about your big big star out there on the other side of the galaxy. How can you? How do you?
@@ -2305,13 +2305,13 @@ So, I feel this thing pressed down on top of me, and my instinct, yeah, as I rem
 You probably cuddled the shadow person, is what you're saying, yeah.
 
 [01:59:56] Caller 24:  
-Anyways, what happened on both occasions? This thing, it just sort of cuddled back.
+Anyways, what happened on both occasions, this thing, it just sort of-
 
-[02:00:03] Art Bell:  
-Did it cuddle back?
+[02:00:02] Art Bell:  
+Cuddled back? Did it cuddle back?
 
 [02:00:04] Caller 24:  
-It didn't really cuddle back. I gotta say that it had question marks over its head or something.
+Well, it didn't really cuddle back. I got a sense that it had question marks over its head or something.
 
 [02:00:09] Art Bell:  
 I'm sure it did.

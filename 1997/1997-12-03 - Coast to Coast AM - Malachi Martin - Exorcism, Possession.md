@@ -418,7 +418,7 @@ That's exactly it. You've got it. That's exactly it. You can be outwitted by a c
 That's really quite remarkable to consider, because I suppose the purist would suggest that an absolute rock solid faith would be sufficient, or should be sufficient, with God's power behind you. But actually, there's an there are other aspects, including wit. In other words, that you not be fooled by somebody brighter than yourself.
 
 [00:24:26] Malachi Martin:  
-That's right, intelligence, intelligence. There's nothing can beat intelligence when it comes down to brass tacks. A fight like this, because it's a real struggle. And they see we humans as such, we are inclined to not try exactly, but we inclined to be very fascinated by some intellectual problem, and we can be lured into accepting a situation where we become we fall under the influence of a superior intellect because usually, not always, but usually, the demon has a superior mind compared to ours. Usually, usually.
+That's right, intelligence, intelligence. There's nothing can beat intelligence when it comes down to brass tacks. A fight like this, because it's a real struggle. And you see, we humans as such, we are inclined to not try exactly, but we inclined to be very fascinated by some intellectual problem, and we can be lured into accepting a situation where we become we fall under the influence of a superior intellect because usually, not always, but usually, the demon has a superior mind compared to ours. Usually, usually.
 
 [00:25:18] Art Bell:  
 Well, that really must make you think several times as you go into an exorcism.
@@ -1324,7 +1324,31 @@ She was from County Cork.
 Oh, God bless her.
 
 [01:22:58] Caller 1:  
-Yes, I know. She used to have me on her knee, and with a twinkle in her eyes, she would ask, tell me stories about the little people. And as a kid, I loved those stories. I carried them, but you know, I would like your take on that. The little people. The little people, and the other question is, Father Martin, you mentioned Vancouver as a source of the black arts. I think Victoria is even more so.
+Yes, I know. She used to have me on her knee, and with a twinkle in her eyes, she would ask, tell me stories about the little people.
+
+[01:23:06] Malachi Martin:  
+Uh-huh.
+
+[01:23:06] Caller 1:  
+And as a kid, I loved those stories.
+
+[01:23:08] Malachi Martin:  
+Uh-huh.
+
+[01:23:08] Caller 1:  
+I cherish them, but you know, I would like your take on that.
+
+[01:23:13] Art Bell:  
+The little people?
+
+[01:23:14] Caller 1:  
+The little people, and the other question is, Father Martin, you mentioned Vancouver as a source of the black arts. I think it's-
+
+[01:23:21] Malachi Martin:  
+Yes.
+
+[01:23:21] Caller 1:  
+Victoria is even more so.
 
 [01:23:25] Malachi Martin:  
 Yes, it is.
@@ -1555,7 +1579,13 @@ Yeah yeah was there any trouble? There any trouble? And have you got the picture
 I have got the picture. I don't even show it to people because it just makes my hair stand on end.
 
 [01:34:41] Malachi Martin:  
-Don't, don't, don't. Put it in an envelope and write the. Are you Catholic at all?
+Don't, don't, don't. Put it in an envelope.
+
+[01:34:44] Caller 3:  
+Mm-hmm.
+
+[01:34:45] Malachi Martin:  
+And write the- Are you Catholic at all?
 
 [01:34:48] Caller 3:  
 I'm. I'm not Catholic. I'm.
@@ -2086,7 +2116,25 @@ First, before I ask you anything, I want to thank God that we have priests like 
 I'm sorry to hear that.
 
 [01:52:32] Caller 7:  
-Well, we, for the information that we're starving for our group. So because you speak the truth, and this is what we very seldom hear nowadays. Okay, my question, or and I have even written this to Cardinal O'Connor, New York. Could the tampering of the Latin traditional mass of the saints and the martyrs let all hell break loose? Now the reason I'm saying that's my first question, and the reason I'm putting that together with I read the Leo the Thirteenth when he had the heard the devil come from the tabernacle. Yes. And now I don't. I'm not trying to figure out God's time, but that was in 1887. It was, right, Father?
+Well, we, for the information that we're starving for our group. So because you speak the truth, and this is what we very seldom hear nowadays. Okay, my question, or and I have even written this to Cardinal O'Connor, New York. Could the tampering of the Latin traditional mass of the saints and the martyrs let all hell break loose? Now the reason I'm saying that's my first question.
+
+[01:53:01] Malachi Martin:  
+Yeah.
+
+[01:53:01] Caller 7:  
+And the reason I'm putting that together with I read the Leo the Thirteenth when he had the heard the devil come from the tabernacle.
+
+[01:53:11] Malachi Martin:  
+Yes. Yes. Yes.
+
+[01:53:13] Caller 7:  
+And now I don't. I'm not trying to figure out God's time, but that was in 1887.
+
+[01:53:19] Malachi Martin:  
+It was.
+
+[01:53:20] Caller 7:  
+Right, Father?
 
 [01:53:21] Malachi Martin:  
 It was.
@@ -2407,7 +2455,7 @@ Yep.
 And then went ahead and did it. It was it's as I said earlier, indecipherable. So you believe that there is possibly, very possibly, real evil involved?
 
 [02:02:42] Malachi Martin:  
-Yes, and the difficulty we the normal public have is this: that princes in New York, when something takes place, something horrid, something bloody, something murderous, and Satanism, as they call it, as the general term, involved, the police will not tell that to the public. They have a rule. They have a rule.
+Yes, and the difficulty we the normal public have is this: that, for instance, in New York, when something takes place, something horrid, something bloody, something murderous, and Satanism, as they call it, as the general term, involved, the police will not tell that to the public. They have a rule. They have a rule.
 
 [02:03:05] Art Bell:  
 Then I must ask you this, Father. This in the Paducah case, of course, was a 14-year-old child, and this child will be no doubt charged as a juvenile at 14. But if this was an older person, then how many people do you suppose, Father, go to the electric chair or are ultimately punished, receive capital punishment for something that is of demonic origin rather than human origin?

@@ -1019,13 +1019,10 @@ Yes.
 Hey, nice to meet you. I'm a long-time listener from back when you were on the AM radio. I'm a truck driver. Glad to have you back on.
 
 [02:43:07] Art Bell:  
-Yes, sir.
-
-[02:43:07] Caller 7:  
-Thank you.
+Yes, sir. Thank you.
 
 [02:43:08] Caller 7:  
-You came on at a good time too because my Giants are 4-0, 0-4. So I couldn't listen to SportsCenter anymore. So great timing. I got a quick question for Mister Taylor.
+Yeah, you came on at a good time too because my Giants are 4-0, 0-4. So I couldn't listen to SportsCenter anymore. So great timing. I got a quick question for Mister Taylor.
 
 [02:43:22] Art Bell:  
 Okay, it's going to have to be because we don't have a very good connection here. You're kind of cutting out, but go ahead.
@@ -1508,7 +1505,13 @@ Well, I don't know that for sure. If that is something that is a fact, then I wi
 Well, the robot though is a superb idea. You're not going to know until you know. But anything that can stand watch without moving, and then take pictures 360 degrees instantly has got a pretty good shot of finding something better than a person out in the middle of the woods with a camera.
 
 [03:23:26] Albert Taylor:  
-Well, we use it to explore the universe. I don't see why, and we use it to explore the ocean. It just makes perfectly good sense that we'll use it to explore the forest and also even possibly look for Nessie. So it just makes sense to me.
+Well, we use it to explore the universe. I don't see why, and we use it to explore the ocean.
+
+[03:23:33] Art Bell:  
+I'm with you all the way.
+
+[03:23:33] Albert Taylor:  
+It just make- makes perfectly good sense that we'll use it to explore the forest and also even possibly look for Nessie. So it just makes sense to me.
 
 [03:23:44] Art Bell:  
 No, I'm so totally with you. It's a great, great, great idea. Let's go here. You're on the air with Dr. Taylor. Hi.

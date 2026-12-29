@@ -98,7 +98,13 @@ Hi, Art.
 Hi.
 
 [00:27:13] Caller 3:  
-I may not have an explanation for that delay with the radio, but the way you said, you know, how far it's traveled, it's like when you get a thunderstorm and you got a well-grounded antenna, you get that kind of blue orb over it.
+I may not have an explanation for that delay with the radio,
+
+[00:27:18] Art Bell:  
+Mm-hmm.
+
+[00:27:19] Caller 3:  
+but the way you said, you know, how far it's traveled, it's like when you get a thunderstorm and you got a well-grounded antenna, you get that kind of blue orb over it.
 
 [00:27:31] Art Bell:  
 Yes.
@@ -785,10 +791,16 @@ Okay,
 You haven't heard the rest yet. You got to put them together.
 
 [01:03:01] Art Bell:  
-Well, right. That's the problem.
+Well, right. Okay.
 
-[01:03:05] Roger Leir:  
-Okay. Now the other thing is, you know, because I've been in this a while, and Whitley will attest to this too, because he was responsible for getting me into these places. A couple of these places were black budget laboratories. I mean, that's what they do. They do the secret stuff. And here we have a number of guys who are crowded into the room, looking at my material, with the lab director standing out in the hall, wringing his hands. You know, not a happy scene, and they're not happy with me or the scientists that got my material in there. And I was able to find things out that the black budget guys don't understand some of the stuff we're looking at.
+[01:03:01] Roger Leir:  
+That's the problem.
+
+[01:03:03] Art Bell:  
+Okay.
+
+[01:03:04] Roger Leir:  
+Now the other thing is, you know, because I've been in this a while, and Whitley will attest to this too, because he was responsible for getting me into these places. A couple of these places were black budget laboratories. I mean, that's what they do. They do the secret stuff. And here we have a number of guys who are crowded into the room, looking at my material, with the lab director standing out in the hall, wringing his hands. You know, not a happy scene, and they're not happy with me or the scientists that got my material in there. And I was able to find things out that the black budget guys don't understand some of the stuff we're looking at.
 
 [01:03:48] Art Bell:  
 All right, hold it right there. Well, hey, no doubt. But then maybe there's other things they do know about, can't talk about. I'm Art Bell. This is Coast to Coast AM. My guest is Dr. Roger Leir, and we're talking implants. Do you have one?
@@ -1526,7 +1538,25 @@ Exactly. Yeah.
 All right.
 
 [01:57:56] Roger Leir:  
-When we got there and the meeting took place, a disclaimer was the first thing out of his lips. This didn't happen to me. These were rumors. These were things that I don't. I heard about. I have no relationship at all, et cetera. If you want to hear this, I'm willing to tell you about it. Oh, absolutely. So we sat down and we started the questions rolling, and of course I, the information I got was through, like you mentioned earlier, through interpretation. However, when it came to the medical terminology and the medical lingo, we were one to one. It didn't make any difference whether he was speaking Portuguese and I was speaking English.
+When we got there and the meeting took place, a disclaimer was the first thing out of his lips. This didn't happen to me. These were rumors. These were things that I don't. I heard about. I have no relationship at all, et cetera. If you want to hear this, I'm willing to tell you about it. Oh, absolutely. So we sat down and we started the questions rolling, and of course I, the information I got was through, like you mentioned earlier, through interpretation.
+
+[01:58:29] Art Bell:  
+Uh-huh.
+
+[01:58:29] Roger Leir:  
+However, when it came to the medical terminology
+
+[01:58:33] Art Bell:  
+Yes.
+
+[01:58:33] Roger Leir:  
+and the medical lingo,
+
+[01:58:35] Art Bell:  
+Yes.
+
+[01:58:35] Roger Leir:  
+we were one to one. It didn't make any difference whether he was speaking Portuguese and I was speaking English.
 
 [01:58:42] Art Bell:  
 Yeah, it makes sense.
@@ -1760,7 +1790,13 @@ I asked the doctor. I said, "What happened?" And he said, "The being, after 24 h
 Alive and well?
 
 [02:16:33] Roger Leir:  
-Alive and well." And I said, "What condition was he in?" And he said, "He was in satisfactory medical condition." Now, what does that mean? Well, we have categories that we classify patients in. If some you know movie star is injured and in a hospital, they'll say, "How is he?" Oh, he's critical.
+Alive and well." And I said, "What condition was he in?"
+
+[02:16:37] Art Bell:  
+Right.
+
+[02:16:38] Roger Leir:  
+And he said, "He was in satisfactory medical condition." Now, what does that mean? Well, we have categories that we classify patients in. If some you know movie star is injured and in a hospital, they'll say, "How is he?" Oh, he's critical.
 
 [02:16:55] Art Bell:  
 Yeah,

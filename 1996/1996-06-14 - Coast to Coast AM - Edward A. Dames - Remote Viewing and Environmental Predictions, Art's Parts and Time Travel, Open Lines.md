@@ -396,10 +396,10 @@ Scrap electronic parts or something like that.
 Mm-hmm.
 
 [00:45:35] Edward A. Dames:  
-As project manager, I had many scientists working for me, university professors and industrialists, and they would be making things that I needed on the battlefield in space or somewhere else. And I'd bring pieces of those back to my office. All of us who were in positions similar to I had things like this, gugas and doodads, on our office. Sometimes we'd even bring them home, unless they were radioactive. And many times these projects failed. If a corporation, say the Alcoa Corporation, had a classified contract with the government to build something, to make some new sheet metal, and that didn't work out right because it was penetrated by a tungsten bullet or something like that, then this metal became scrap. I felt that that's what you were dealing with. Another case, something that's interesting to point out: the Russians, the former Soviets, their metallurgy was sometimes far superior to metallurgy,
+As project manager, I had many scientists working for me, university professors and industrialists, and they would be making things that I needed on the battlefield in space or somewhere else. And I'd bring pieces of those back to my office. All of us who were in positions similar to I had things like this, gugas and doodads, on our office. Sometimes we'd even bring them home, unless they were radioactive. And many times these projects failed. If a corporation, say the Alcoa Corporation, had a classified contract with the government to build something, to make some new sheet metal, and that didn't work out right because it was penetrated by a tungsten bullet or something like that, then this metal became scrap. I felt that that's what you were dealing with. Another case, something that's interesting to point out: the Russians, the former Soviets, their metallurgy was sometimes far superior to U.S. metallurgy.
 
-[00:46:30] Edward A. Dames:  
-Right?
+[00:46:30] Art Bell:  
+Right.
 
 [00:46:31] Edward A. Dames:  
 Don't forget they were making titanium submarines, behemoths that we could not produce. So keep that in mind as we talk about this. I did, as the results started to come in, and these are initial results. But I do, I do want to talk about them.

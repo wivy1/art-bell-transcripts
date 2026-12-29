@@ -143,10 +143,7 @@ You've got to go see my alien in a jar. It's really cool.
 Okay, I'll do that.
 
 [00:25:53] Art Bell:  
-All right, thank you. It arrived in the mail. It's obviously some kind of toy. But it's cool. It does look like a baby alien fetus, and it is pretty gross. And when it arrived in the mail earlier in the day, Ramona, who generally opens the mail, brought it into me and said here, and handed me this jar. And I took a photograph of it, and I think Keith has saved that, and you can also view that up there along with everything else. What did Sarah McClendon say? West of the Rockies, you're on the air.
-
-[00:26:33] Art Bell:  
-Hello.
+All right, thank you. It arrived in the mail. It's obviously some kind of toy. But it's cool. It does look like a baby alien fetus, and it is pretty gross. And when it arrived in the mail earlier in the day, Ramona, who generally opens the mail, brought it into me and said here, and handed me this jar. And I took a photograph of it, and I think Keith has saved that, and you can also view that up there along with everything else. What did Sarah McClendon say? West of the Rockies, you're on the air. Hello.
 
 [00:26:33] Caller 3 (Fritz):  
 Hello there, it's just me, Fritz from Phoenix.
@@ -221,7 +218,13 @@ When was this?
 No kidding.
 
 [00:33:05] Caller 4:  
-And the officer walked up to him. He turned off the lights of the car and sped off. And that's kind of like say rural area. The streets weren't lit, and when he got to the end of the road, he didn't know which way to turn, so he kind of so they so he lost him. Yeah, they have a dragnet around. I mean, every agency in the state is looking for him, but it's like he got away for now.
+And the officer walked up to him. He turned off the lights of the car and sped off. And that's kind of like say rural area. The streets weren't lit, and when he got to the end of the road, he didn't know which way to turn, so he kind of-
+
+[00:33:18] Art Bell:  
+So they- so he lost him.
+
+[00:33:20] Caller 4:  
+Yeah, they have a dragnet around. I mean, every agency in the state is looking for him, but it's like he got away for now.
 
 [00:33:28] Art Bell:  
 Well, too bad.
@@ -343,8 +346,14 @@ Yes, sir.
 [00:38:23] Art Bell:  
 Take care and grow up. East of the Rockies, you're on the air.
 
-[00:38:29] Caller 8:  
-Oh, hello. Hi. I was beginning to think this program was in delay because I've gotten to like six different times.
+[00:38:28] Caller 8:  
+Oh, hello.
+
+[00:38:29] Art Bell:  
+Hi.
+
+[00:38:32] Caller 8:  
+I was beginning to think this program was in delay because I've gotten to like six different times.
 
 [00:38:37] Art Bell:  
 Well, if you would turn your radio off, we'd proceed. We are delayed ever so slightly. What's on your mind?

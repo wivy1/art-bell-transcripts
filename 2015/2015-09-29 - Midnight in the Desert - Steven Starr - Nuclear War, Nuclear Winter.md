@@ -992,16 +992,16 @@ There's that's part of the reason when they talk about moving nuclear weapons to
 Okay.
 
 [01:52:14] Steven Starr:  
-And let me try.
+And-
 
-[01:52:16] Art Bell:  
-There's not a
+[01:52:15] Art Bell:  
+Let me try this.
 
-[01:52:16] Steven Starr:  
-Need to put weapons in
+[01:52:15] Steven Starr:  
+So there's not, there's not a need to put weapons in space.
 
 [01:52:17] Art Bell:  
-Space. Let me try. Nevertheless, let me try this. If the Russians had a nuclear weapon in space, would we know that?
+Right. Let me try. Nevertheless, let me try this. If the Russians had a nuclear weapon in space, would we know that?
 
 [01:52:29] Steven Starr:  
 I don't know. I mean, I'm not sure what our national technical capability is, but I'm sure they monitor. You know, each side always monitors their launches and stuff. The Russians in the 1990s, you know, they had a it was a mess over there, and they at this point they have lost almost most of their early warning system capability from satellites,
@@ -1289,7 +1289,13 @@ Everything.
 Then, you know, then that's a criminal act that would be called willful blindness, and people have to be able to willing to call that out. You know, there's some point in your life where you have to decide if you're going to do something. You know, you can say, well, geez, that that really was a terrible show I heard, and I'd like to do something about it. If you just forget about it, then that's not a solution. You got to be willing to go beyond that. But it does, you know. We've got now we've got we have Twitter, we have the internet, and things can go viral. You know, people can get information across at lightning like speed around the world. So there's a capacity to educate and learn that that never existed before.
 
 [02:14:43] Art Bell:  
-Okay. Well, again, I just consider it a little bit dated, Professor. In other words, unfortunately, your solution depends on rational people, and we seem to have moved into a. All right. Let me try another approach. I frequently talk about interesting things like aliens or life on other planets or something, and you know, to date, we've actually not detected the presence of any other intelligent life anywhere, despite listening really hard. Is it isn't it possible that life eventually is absolutely self-destructive? It would certainly account for a lack of any signals so far.
+Okay. Well, again, I just consider it a little bit dated, Professor. In other words, unfortunately, your solution depends on rational people.
+
+[02:14:55] Steven Starr:  
+Mm-hmm.
+
+[02:14:55] Art Bell:  
+And we seem to have moved into a- All right. Let me try another approach. I frequently talk about interesting things like aliens or life on other planets or something, and you know, to date, we've actually not detected the presence of any other intelligent life anywhere, despite listening really hard. Is it isn't it possible that life eventually is absolutely self-destructive? It would certainly account for a lack of any signals so far.
 
 [02:15:26] Steven Starr:  
 Well, I believe Carl Sagan talked about that one time, and he said that he had a theory that once a civilization became intelligent enough to create, you know, nuclear power, that it was more likely to self-destruct, and that's the reason why we didn't, you know, wind up communicating with many others. But you know, I'm not I listened to a National Press Club conference not too long ago where there were quite a few like hard bitten military guys and Air Force pilots and they came forward with a lot of data showing their interactions with UFOs and you know I mean I don't I'm not going to rule out a lot of possibilities that are out there I think but whatever it takes for us to consider ourselves a species you know if it takes a disease you know that threatens to wipe out humanity or if it takes a spaceship to land and we realize we're not the only life force well whatever it takes it's okay with me if we can come to the grips with the fact that the nuclear weapons that we have amount to a self-destruct mechanism for the human race.

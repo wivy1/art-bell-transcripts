@@ -20,7 +20,13 @@ Well, it's I'd like to know myself. We have a death of a high government officia
 And then backs it up further by suggesting there is some kind of X-ray evidence showing fragments in the brain. I'm quoting here consistent with a bullet breaking up.
 
 [00:08:15] Christopher Ruddy:  
-Sure. Well, I mean, let's go through the layers of evidence. First of all, it's perfectly circular, and Cogswell's been in over 100 plane crashes. You don't get holes. Things do fly through the craft as it's breaking up, but to get something perfectly circular is very unusual, and it's very typical of a bullet because a bullet's going at immense speeds. This plane was crashing at a speed of about 150 miles an hour. If a rod or a bolt had poked into the head, which is possible, it would have left jagged edges on the circle. It wouldn't have been neat. And this case, it was perfectly circular, as your picture will depict. I'm sure in the on the internet.
+Sure. Well, I mean, let - let's go -
+
+[00:08:17] Art Bell:  
+Good Lord.
+
+[00:08:17] Christopher Ruddy:  
+Let's go through the layers of evidence. First of all, it's perfectly circular, and Cogswell's been in over 100 plane crashes. You don't get holes. Things do fly through the craft as it's breaking up, but to get something perfectly circular is very unusual, and it's very typical of a bullet because a bullet's going at immense speeds. This plane was crashing at a speed of about 150 miles an hour. If a rod or a bolt had poked into the head, which is possible, it would have left jagged edges on the circle. It wouldn't have been neat. And this case, it was perfectly circular, as your picture will depict. I'm sure in the on the internet.
 
 [00:08:59] Art Bell:  
 Yes.
@@ -814,7 +820,19 @@ Okay, it's interesting that you phrased your response in that way because there 
 Well, I happen to believe there is a slow, but sure effort to desensitize the American people to that sort of news. It's a shock.
 
 [01:35:27] Richard C. Hoagland:  
-Yep, yep. And to begin to bring us into the fold, to acculturate the entire culture to accept the concept of aliens or previous history or all of these possibilities. Yes, sir. If that's true, then that would explain, in one fell swoop, why we are getting deliberate, specific, stunning leaks of artifactual imagery out of the Pathfinder team without a press conference.
+Yep, yep. And to begin to bring us into the fold, to acculturate the entire culture to accept the concept of aliens or previous history
+
+[01:35:36] Art Bell:  
+Yes, sir.
+
+[01:35:36] Richard C. Hoagland:  
+or all of these possibilities.
+
+[01:35:38] Art Bell:  
+Yes, sir.
+
+[01:35:39] Richard C. Hoagland:  
+If that's true, then that would explain, in one fell swoop, why we are getting deliberate, specific, stunning leaks of artifactual imagery out of the Pathfinder team without a press conference.
 
 [01:35:50] Art Bell:  
 And has it occurred to you that you may be a key component in that slow warming of the water around us?

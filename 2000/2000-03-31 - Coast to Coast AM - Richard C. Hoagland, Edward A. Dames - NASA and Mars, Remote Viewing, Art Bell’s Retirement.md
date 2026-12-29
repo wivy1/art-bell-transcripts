@@ -489,8 +489,17 @@ And up, a very good ride it has been. Good morning, everybody. Around the corner
 [00:56:36] Ed Dames:  
 I'm skating away on the thin ice of a new day.
 
-[00:56:40] Art Bell:  
-Along with you, aren't we all? Yes, gentle folk. Yes, yes. Did you hear the interview last night with Ingo?
+[00:56:40] Ed Dames:  
+Along with you.
+
+[00:56:41] Art Bell:  
+Aren't we all? Yes.
+
+[00:56:42] Ed Dames:  
+And Jethro Tull.
+
+[00:56:43] Art Bell:  
+Yes, yes. Did you hear the interview last night with Ingo?
 
 [00:56:48] Ed Dames:  
 I heard most of it. Yes.

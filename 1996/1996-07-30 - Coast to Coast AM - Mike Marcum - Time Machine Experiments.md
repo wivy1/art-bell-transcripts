@@ -872,7 +872,13 @@ Well, that's another thing too. My electrodes are a little bit different. Basica
 Okay.
 
 [00:28:50] Mike Marcum:  
-One, basically, one of the electrodes is just like a straight piece, like a rod down the middle, and the other one is like a like a basically a screen mesh with a that's in a tube and it's around that with basically the electromagnets around that.
+One, basically, one of the electrodes is just like a straight piece, like a rod down the middle,
+
+[00:28:58] Art Bell:  
+Yeah.
+
+[00:28:58] Mike Marcum:  
+And the other one is like a like a basically a screen mesh with a that's in a tube and it's around that with basically the electromagnets around that.
 
 [00:29:10] Art Bell:  
 Uh huh. And then you're going to apply 3 million volts to that.
@@ -1617,7 +1623,13 @@ All right, good question. Go ahead, Mike.
 Well, if I ever jump like jump through it, but but no laser there. All I have to do is worry about the electric spark end. And another thing, a magnetic field is I found out is a lot more efficient.
 
 [00:56:18] Art Bell:  
-And this was on advice from a physicist, right? I think that he's on the right track. I think you were originally too, but you have made a quantum leap certainly going to this rotating magnetic field. I think you're really onto something. East of the Rockies, you're on the air with Mike Marcum.
+And this was on advice from a physicist, right?
+
+[00:56:21] Mike Marcum:  
+Yeah.
+
+[00:56:22] Art Bell:  
+I think that he's on the right track. I think you were originally too, but you have made a quantum leap certainly going to this rotating magnetic field. I think you're really onto something. East of the Rockies, you're on the air with Mike Marcum.
 
 [00:56:36] Caller 2 (Rick):  
 Hello, this is Rick in Ocean Springs, Mississippi.
@@ -1893,7 +1905,13 @@ Yeah. something like. Well, she hasn't really increased in the past couple month
 Maybe she figures that's as much as chemicals can do. Wildcard line, you're on the air with Madman Marcum.
 
 [01:06:13] Caller 3 (Dr. Joe):  
-Yes, this is Doctor Joe, and I have done oh a lot of science fair stuff in my youth, and continue a hobby of physics, the amateur, and I'm rather impressed with Madman's recent research. I had a couple of suggestions.
+Yes, this is Doctor Joe.
+
+[01:06:14] Art Bell:  
+Okay.
+
+[01:06:14] Caller 3 (Dr. Joe):  
+And I have done oh a lot of science fair stuff in my youth, and continue a hobby of physics, the amateur, and I'm rather impressed with Madman's recent research. I had a couple of suggestions.
 
 [01:06:33] Art Bell:  
 Let me ask you this, sir. Based on what you know, you heard him describe what he's building, right?
@@ -2001,11 +2019,15 @@ Yes. Hi. Hi, you two. I have a question for both of you.
 All right. Where are you?
 
 [01:10:46] Caller 5:  
-Both of you.
+Each of you.
 
 [01:10:47] Art Bell:  
 Where?
 
+[01:10:47] Caller 5:  
+Pardon me?
+
+[01:10:47] Art Bell:  
 Where are you, dear?
 
 [01:10:48] Caller 5:  
@@ -2252,7 +2274,10 @@ So what we've got to do is have you perform the initial experiments, Madman, and
 When I jump in.
 
 [01:16:46] Art Bell:  
-Yeah, yeah, yeah. Definitely call me before that. West of the Rockies, you're on the air with Madman Marcum. Hello. Going once, going twice, gone with the wind. First-time caller line, you're on the air with Madman Marcum. Hello.
+Yeah, yeah, yeah. Definitely call me before that. West of the Rockies, you're on the air with Madman Marcum. Hello. Going once, going twice, gone with the wind. First-time caller line, you're on the air with Madman Marcum.
+
+[01:17:02] Caller 10 (Tim):  
+Hello?
 
 [01:17:03] Art Bell:  
 Hello.

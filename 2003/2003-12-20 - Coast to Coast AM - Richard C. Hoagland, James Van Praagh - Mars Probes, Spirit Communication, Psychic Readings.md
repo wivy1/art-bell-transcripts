@@ -1616,7 +1616,7 @@ You know, I don't know. Maybe there were some psychics that did know these thing
 Did you know the city that was involved?
 
 [01:38:08] James Van Praagh:  
-I had a feeling it was New York and Philadelphia and Washington. The only reason why was because I saw my family in there in New York, and I thought my family was going to have to be careful. That was the only reference I had to New York.
+I had a feeling it was New York and Philadelphia and Washington. The only reason why was because I saw my family in there in New York, and I thought my family was going to have to be careful. That was the only reference they had to New York.
 
 [01:38:22] Art Bell:  
 All right. Do you have any current high magnitude alerts for us?

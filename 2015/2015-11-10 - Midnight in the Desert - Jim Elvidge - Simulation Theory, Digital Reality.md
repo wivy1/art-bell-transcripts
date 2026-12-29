@@ -1068,7 +1068,13 @@ Thanks, Art.
 Take care. Very quickly, Goldendale, I think Washington. Hello.
 
 [02:00:07] Caller 11 (John):  
-Hello. Hello. This is John.
+Hello.
+
+[02:00:08] Art Bell:  
+Hello.
+
+[02:00:09] Caller 11 (John):  
+This is John.
 
 [02:00:11] Art Bell:  
 Hey, John.

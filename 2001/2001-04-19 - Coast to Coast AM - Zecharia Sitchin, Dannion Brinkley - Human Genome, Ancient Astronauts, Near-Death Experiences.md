@@ -1619,10 +1619,10 @@ Yeah, but when I've been to- I did a tour of Europe, and I went into all the cat
 Yes, I've been in many of them. I mean, they're- when you go into them, you have- you feel-
 
 [01:49:02] Dannion Brinkley:  
-It will make you reverent.
+It will make you reverent. I don't care who you are.
 
 [01:49:03] Art Bell:  
-I don't care who you are. That's right. Okay, and cathedral, huh?
+Yeah, of course. That's right. Okay, so cathedral, huh?
 
 [01:49:06] Dannion Brinkley:  
 Yeah, I mean they will make you in awe of the human consciousness, and they built them and designed them in sacred art and forms that came from over there. I've seen the original model now, Art, of where those cathedrals came from. The original model's over there in the spirit world, and it's where you come from, and it's a place that you are part of that you go to after you have this near-death experience, or this death and the panoramic life review. You go to this place and it's where you reunite with your grouping. You know, we come from different levels and different places, and some of us are more advanced than others, and some of us, like me, are lesser advanced. Then we have medium-range people, and teams come. I mean, this is what I believe because I've watched it through three, and I've been, you know, I've been talking about it.

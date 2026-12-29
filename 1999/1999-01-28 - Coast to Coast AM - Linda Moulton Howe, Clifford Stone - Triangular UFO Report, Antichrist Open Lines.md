@@ -1444,7 +1444,13 @@ Yes, sir, Mister Bell.
 That would be me.
 
 [01:34:58] Caller 10:  
-Yeah, I've tried to get through to you quite a few times, but never. First time ever got actually got through. I've heard you have people. Well, like tonight you have your Antichrist line, and you've had on people who are Wiccans and things like that. Have you ever considered putting on anybody that follows the Norse gods?
+Yeah, I've tried to get through to you quite a few times, but never. First time ever got actually got through. I've heard you have people. Well, like tonight you have your Antichrist line,
+
+[01:35:08] Art Bell:  
+Yeah.
+
+[01:35:08] Caller 10:  
+and you've had on people who are Wiccans and things like that. Have you ever considered putting on anybody that follows the Norse gods?
 
 [01:35:19] Art Bell:  
 Is that you?

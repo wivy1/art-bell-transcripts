@@ -2350,11 +2350,14 @@ Hello,
 [02:54:44] Art Bell:  
 Hello.
 
-[02:54:45] Art Bell:  
-This is Art Bell.
+[02:54:45] Caller 28:  
+Is this Art Bell?
+
+[02:54:46] Art Bell:  
+Yes.
 
 [02:54:46] Caller 28:  
-Yes. Hi. Let me turn my radio down.
+Hi. Let me turn my radio down.
 
 [02:54:48] Art Bell:  
 All right, turn it down quick because we only have seconds. In fact, very few seconds. He's going to turn out.

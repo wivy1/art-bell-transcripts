@@ -1275,7 +1275,13 @@ What is déjà vu? I think déjà vu is a similar thing. You have the experience
 And that's not easy. Mike in Green Bay, Wisconsin, you're on with Paul Eno.
 
 [02:24:20] Caller 5 (Mike):  
-Oh, hello. Hi. How's it going? Long-time listener, first-time caller. I was actually had a question for you, Paul.
+Oh, hello.
+
+[02:24:21] Art Bell:  
+Hi.
+
+[02:24:22] Caller 5 (Mike):  
+How's it going? Long-time listener, first-time caller. I was actually had a question for you, Paul.
 
 [02:24:30] Paul F. Eno:  
 Shoot.

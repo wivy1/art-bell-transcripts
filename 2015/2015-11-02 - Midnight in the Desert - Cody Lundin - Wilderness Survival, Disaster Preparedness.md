@@ -545,7 +545,13 @@ And I- right, and I enjoyed this conversation so much. Usually, I have an employ
 Sure.
 
 [00:46:24] Cody Lundin:  
-And I asked her three times, "What is your outdoor survival skills experience, ma'am?" And she finally said, "Well, I do nature hikes." In other words, none.
+And I asked her three times, "What is your outdoor survival skills experience, ma'am?" And she finally said, "Well, I do nature hikes."
+
+[00:46:34] Art Bell:  
+Oh boy.
+
+[00:46:34] Cody Lundin:  
+In other words, none.
 
 [00:46:36] Art Bell:  
 Yeah.
@@ -557,7 +563,13 @@ So the producer's word, the key word here is brush up. Brush up means go learn i
 Team and the network. Okay, well, a lot to talk about there. I wonder how she made out. I wonder which episode that was. Well, all right, we're going to take a break here. Cody Lundin is my guest. He was on Dual Survival on the Discovery Channel. That represents our beginnings. It is somewhat radio now, and proudly so. Hello there, KABC in Los Angeles, right? And so many more. So Cody Lundin is here tonight, and he's obviously a really very cool guy to interview. And we were talking for a minute anyway about this series, Naked and Afraid. Not his series. Both are very controversial in a lot of ways. Actually, Naked and Afraid and Dual Survival, which was his, and we'll get to all that. But with respect to Naked and Afraid, I can't help but ask, and everybody wants me to ask, what do you think is fake, and what do you think is real? For I'll give you an example, and you can knock it down. They've been starving for 20 days, I believe, and tomorrow is extraction day. But they're sitting there, starved half to death on the ground, and suddenly a deadfall goes off, and they get lucky, and a rabbit just made it, or some bird or whatever just made it in and tripped the deadfall, and they get the protein they need on day 20 to make it out alive. Now, they wouldn't go that far, would they, as to put a bird in a trap?
 
 [00:48:51] Cody Lundin:  
-Of course, they would. All TV's produced. That's why you have television producers, right? So if you could film something verbatim and actually film something completely accurate in the field or the city or wherever, and then you'd still have this thing called an edit bay with an editor that's going to go take that footage and tweak it to whatever the network wants. The network has something called a big fat wallet that pays everyone, and they're dictating what goes on behind the scenes. They're the ultimate authority, or no one gets paid.
+Of course, they would. All TV's produced. That's why you have television producers, right?
+
+[00:49:01] Art Bell:  
+Yes.
+
+[00:49:01] Cody Lundin:  
+So if you could film something verbatim and actually film something completely accurate in the field or the city or wherever, and then you'd still have this thing called an edit bay with an editor that's going to go take that footage and tweak it to whatever the network wants. The network has something called a big fat wallet that pays everyone, and they're dictating what goes on behind the scenes. They're the ultimate authority, or no one gets paid.
 
 [00:49:32] Art Bell:  
 Wow.
@@ -656,7 +668,13 @@ Yes, yes.
 And she said, "Oh yeah, that makes sense, Cody." And yes, hell yes, it makes sense. But that's not what they're after about making sense. Why have competent people when you can get incompetent people that cause more drama? Because that's good for ratings. This isn't about education. This is about exploitation. And I've got a problem with that because it deals with people's lives. Imagine if we had a bunch of shows about doctors, and that was the big craze-shows about doctors, except they weren't really doctors on the TV show, and they were teaching your family how to do surgery. You walk in the garage and see your son cutting open your, you know, your daughter or whatever. You know, do you think the AMA would have a problem with that? Probably.
 
 [00:55:36] Art Bell:  
-God, listen. You mentioned exploitation, right? To be fair, it is exploitation on both sides. In other words, maybe you've got some lady who wants her face on TV. Maybe you've got some lady who just wants to do it for the adventure. Plus, she's probably getting paid pretty decently. I have no idea how well they're paid, but probably money could be an issue. So, for you, for example, I mean, Cody, when you were on the TV show, even though I understand the ethical bar was higher, you were exploiting them for travel, for some whatever fun you had, and certainly for money. So it was a joint exploitation in a way, right?
+God, listen. You mentioned exploitation, right?
+
+[00:55:41] Cody Lundin:  
+Yes.
+
+[00:55:41] Art Bell:  
+To be fair, it is exploitation on both sides. In other words, maybe you've got some lady who wants her face on TV. Maybe you've got some lady who just wants to do it for the adventure. Plus, she's probably getting paid pretty decently. I have no idea how well they're paid, but probably money could be an issue. So, for you, for example, I mean, Cody, when you were on the TV show, even though I understand the ethical bar was higher, you were exploiting them for travel, for some whatever fun you had, and certainly for money. So it was a joint exploitation in a way, right?
 
 [00:56:21] Cody Lundin:  
 No, I don't agree with that at all. I was an employee. I was doing my job that I was hired to do. Are you exploiting your producer because she produces for you?
@@ -878,7 +896,13 @@ No.
 Don't.
 
 [01:07:06] Art Bell:  
-No, that was enough for me. Trust me, I ran. I got behind a tree. I got lucky. None of us got killed. So anyway, there's some rough spots on Earth, but you would say deserts as a rule, or the ocean, and in both cases, Cody, the one first thing you gotta have is water, right?
+No, that was enough for me. Trust me, I ran. I got behind a tree. I got lucky. None of us got killed.
+
+[01:07:12] Cody Lundin:  
+Yeah.
+
+[01:07:12] Art Bell:  
+So anyway, there's some rough spots on Earth, but you would say deserts as a rule, or the ocean, and in both cases, Cody, the one first thing you gotta have is water, right?
 
 [01:07:28] Cody Lundin:  
 Yeah. Well, the one first thing we got to have is oxygen. That's why I put the ocean up there, right? Because drowning sucks.
@@ -1715,7 +1739,13 @@ It is.
 The human body cannot go long without water. How long, roughly?
 
 [02:05:50] Cody Lundin:  
-Well, here I am with the variables again. It depends on last oral intake of food. It depends on medications on board. It depends on if someone's pregnant. It depends on wind speed. It depends on outdoor ambient temperature. It depends on exertion. It depends on the time of year, humidity, etc. So you can see why people hate me, right? Because I need to know more detail, but in general, so your listeners can get their hydration pee the next time they pee. If a body's completely hydrated, the urine will be clear.
+Well, here I am with the variables again.
+
+[02:05:52] Art Bell:  
+Sure.
+
+[02:05:52] Cody Lundin:  
+It depends on last oral intake of food. It depends on medications on board. It depends on if someone's pregnant. It depends on wind speed. It depends on outdoor ambient temperature. It depends on exertion. It depends on the time of year, humidity, etc. So you can see why people hate me, right? Because I need to know more detail, but in general, so your listeners can get their hydration pee the next time they pee. If a body's completely hydrated, the urine will be clear.
 
 [02:06:22] Art Bell:  
 Yes.

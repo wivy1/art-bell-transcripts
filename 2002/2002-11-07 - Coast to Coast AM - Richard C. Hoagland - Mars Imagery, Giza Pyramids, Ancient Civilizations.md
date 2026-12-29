@@ -329,7 +329,16 @@ Sir, I was in the army and this over 20 years ago. I had to guard political pris
 Oh.
 
 [00:29:45] Caller 6:  
-And these guys are not on vacation. These guys are prisoners. They're very dangerous, and they need to be restrained.
+And these guys are not on vacation. These guys are prisoners. They're very dangerous,
+
+[00:29:51] Art Bell:  
+Absolutely.
+
+[00:29:52] Art Bell:  
+Yep.
+
+[00:29:52] Caller 6:  
+and they need to be restrained.
 
 [00:29:54] Art Bell:  
 And so they certainly are.

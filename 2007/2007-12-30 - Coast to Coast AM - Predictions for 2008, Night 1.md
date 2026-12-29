@@ -235,7 +235,13 @@ Yes.
 Okay. All right. Well, I'll take that and I'll put it down as number 4. But I am suspicious of that as being both a promo and a political wish. I kind of wish we would keep political wishes, be they for good or evil, out of this. And if I see one more, you know, if I see one coming my way that's even more clearly so than that one, I will strike it. Because I don't want political. I don't want you to use your phone call and your prediction ability to, how I don't know, make a political statement or a political wish or something like that. I want these really to be psychic centered predictions. First-time caller line, you're on the air.
 
 [00:18:44] Caller 5 (Chris):  
-Hello. Hi. How are you? I have a prediction that... This is Chris from New York City.
+Hello, Art.
+
+[00:18:45] Art Bell:  
+Hi.
+
+[00:18:46] Caller 5 (Chris):  
+How are you? I have a prediction that... This is Chris from New York City.
 
 [00:18:51] Art Bell:  
 Yes, Chris.
@@ -751,10 +757,10 @@ John, if you were an alien and you had I don't know, millennia, thousands of yea
 Well, we don't know how to take care of the planet, first of all, and we don't know what you know the UFOs. How did they really originate? Did they start civilization on in this you know on Earth? We don't know. Maybe they're checking progress. We don't know certain things. You just can't answer. We don't know what's really going on. But like to answer your question, the world's going to hell here. It's getting worse and worse. The ozone. You can go over a million things.
 
 [00:45:13] Art Bell:  
-So it does seem so, John. All right. So this time he says quadruples. He's right. You know, he did call in February when we had a real spate of UFO sightings, and I said already it's a ding. But the rest of the year, so the year taken as a whole, wouldn't be triple the previous year anyway. He predicts for 2008. Oh hell! I'll give him a ding. Let's make number 5 instead of a bonk. We'll make it a ding. Because I really did say that. February was going crazy then. You remember? East of the Rockies, you're on the air.
+So it does seem so, John. All right. So this time he says quadruples. He's right. You know, he did call in February when we had a real spate of UFO sightings, and I said already it's a ding. But the rest of the year, so the year taken as a whole, wouldn't be triple the previous year anyway. He predicts for 2008. Oh hell! I'll give him a ding. Let's make number 5 instead of a bonk. We'll make it a ding. Because I really did say that. February was going crazy then. You remember? East of the Rockies, you're on the air. Hi.
 
-[00:45:47] Caller 13 (Andrew):  
-Hi. Hello.
+[00:45:49] Caller 13 (Andrew):  
+Hello?
 
 [00:45:49] Art Bell:  
 Hello.
@@ -1553,8 +1559,14 @@ Okay, something really catastrophe. I don't know. I just don't know. That's my r
 [01:31:51] Art Bell:  
 Good enough. No, that's good enough. I'll put that transit to South America is simply impossible, for whatever reason. So yes, if you particularly if it's a repetitive dream, as he just suggested, again and again and again. He said every afternoon and evening, if you're having the same dream, it is certainly worth knowing about. As you know, there is a dream registry, and I think that's a very good idea-a place where you can actually go and register your dreams on the internet, if you would like to do so. And that's a very worthy endeavor. Wildcard line, you're on the air. Hi.
 
-[01:32:28] Caller 31 (Kurt):  
-Hello. Hello. Hi, Art.
+[01:32:29] Caller 31 (Kurt):  
+Hello?
+
+[01:32:30] Art Bell:  
+Hello.
+
+[01:32:31] Caller 31 (Kurt):  
+Hi, Art.
 
 [01:32:32] Art Bell:  
 Hi, sir. Where are you?
@@ -2005,10 +2017,10 @@ Some comet in the skies, some crash into Earth, that kind of thing.
 I don't know, but I think it'll be something as magical as stars lining up, or yeah, I would say let's go with the meteorite or a large object heading towards the Earth that could endanger all the human species, unless we put all of our heads together and all the sophisticated countries are able to get up there and try to move it.
 
 [01:52:03] Art Bell:  
-Okay, all right, got it down. Mayan calendar ends early, and some major event comes along with it. He thinks it's about to tick to an end. I always thought maybe just you know the Mayans just got sick of making calendars. You know, maybe something else came along and they just stopped. And they, you know, like many others, they thought, well, what the heck? We've gone far enough here. We're never going to live to see any of this anyway. Wildcard line, you're on the air.
+Okay, all right, got it down. Mayan calendar ends early, and some major event comes along with it. He thinks it's about to tick to an end. I always thought maybe just you know the Mayans just got sick of making calendars. You know, maybe something else came along and they just stopped. And they, you know, like many others, they thought, well, what the heck? We've gone far enough here. We're never going to live to see any of this anyway. Wildcard line, you're on the air. Hello?
 
-[01:52:32] Caller 39:  
-Hello? Hello?
+[01:52:33] Caller 39:  
+Hello?
 
 [01:52:34] Art Bell:  
 Yes, sir.

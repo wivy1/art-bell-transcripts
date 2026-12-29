@@ -452,7 +452,13 @@ One portion of the store was devoted to some kind of an altar, with some sort of
 No, that sounds, and I'm just taking a stab in the dark. That sounds like a very benign Santeria altar.
 
 [00:39:25] Art Bell:  
-Santeria, huh? Yes. Well, what was in the center of this altar did not look benign.
+Santeria, huh?
+
+[00:39:27] Scott Corrales:  
+Yes.
+
+[00:39:28] Art Bell:  
+Well, what was in the center of this altar did not look benign.
 
 [00:39:33] Scott Corrales:  
 That I wouldn't know. I wouldn't speculate. But yes, there are darker manifestations of Santeria, and they are practiced in the Caribbean, and certainly Puerto Rico is no exception.
@@ -641,7 +647,13 @@ The Chupacabras has left a considerable radiation signature in Puerto Rico and i
 Now, the first time I've heard this.
 
 [00:57:27] Scott Corrales:  
-Well, this is, I guess, some information that I just acquired in the in recent months. Apparently, back in '95, during the Orocovis stage of Chupacabras activity, civil defense workers were finding readings in excess of background radiation, which I believe is 10 rads or 10 millirads. I'm not exactly sure of the measurement, and it was enough to prompt civil defense workers to say, "Let's get out of here. The situation is getting ugly." Really. However, they were quite remiss in not telling the farmers, "You know, do not approach this animal that's radioactive, or it has been irradiated in some way, shape, or form." Now, Dr. Oscar Padilla in Guatemala, his research also turned up this radiation signature as left behind by this creature. And if we want to invoke, I guess, paranormal again, or the interdimensional theory, rather, you have a theory posited by John Keel in 1978 in his book The Eighth Tower, in which he says that these manifestations perhaps require a heavier element when they manifest in our dimension, and they choose a radioactive, a dense radioactive material, probably plutonium. And as they break down from being in our own reality, they disintegrate and eventually do disappear, but they leave a considerable amount of radiation as they move along. Certainly, one of the main complaints voiced by stateside researchers was a lack of strong scientific information. Let's say radiation readings, soil samples, blood samples, hair samples, and now we're getting that yes, indeed there were Geiger counter readings. Yes, indeed there were soil samples. Yes, they had people in Central America also conducting these things. But due to the fact that Latin America has gotten this terrible rap as the place where people have heads growing out from under their arms over the years, anything coming from south of the border seems to be cast aside, ridiculed, or just plain ignored.
+Well, this is, I guess, some information that I just acquired in the in recent months. Apparently, back in '95, during the Orocovis stage of Chupacabras activity, civil defense workers were finding readings in excess of background radiation, which I believe is 10 rads or 10 millirads. I'm not exactly sure of the measurement, and it was enough to prompt civil defense workers to say, "Let's get out of here. The situation is getting ugly." Really. However, they were quite remiss in not telling the farmers, "You know, do not approach this animal that's radioactive, or it has been irradiated in some way, shape, or form." Now, Dr. Oscar Padilla in Guatemala, his research also turned up this radiation signature as left behind by this creature. And if we want to invoke, I guess, paranormal again, or the interdimensional theory, rather, you have a theory posited by John Keel in 1978 in his book The Eighth Tower, in which he says that these manifestations perhaps require a heavier element when they manifest in our dimension, and they choose a radioactive, a dense radioactive material, probably plutonium. And as they break down from being in our own reality, they disintegrate and eventually do disappear, but they leave a considerable amount of radiation as they move along. Certainly, one of the main complaints voiced by stateside researchers was a lack of strong scientific information. Let's say radiation readings, soil samples, blood samples, hair samples, and now we're getting information that yes, indeed there were Geiger counter readings. Yes, indeed there were soil samples.
+
+[00:59:20] Art Bell:  
+Mm-hmm.
+
+[00:59:20] Scott Corrales:  
+Yes, they had people in Central America also conducting these things. But due to the fact that Latin America has gotten this terrible rap as the place where people have heads growing out from under their arms over the years, anything coming from south of the border seems to be cast aside, ridiculed, or just plain ignored.
 
 [00:59:42] Art Bell:  
 There was a period of time, though, when people here stopped laughing, at least in the Southwest, because we began to experience mutilations that, in fact, had sightings of the chupacabra ourselves. Some in California, New Mexico, Arizona. These areas, and so the laughter quieted down for quite a while. People didn't know what to make of it, but then that abated.
@@ -1559,7 +1571,13 @@ Maybe it came and collected whatever it was, Doctor. Thank you very much.
 Thank you.
 
 [02:09:13] Art Bell:  
-Take care. There you are, Scott. That's a fascinating story. I'd never heard of that account. Well, you know what I found is Scott. When you don't laugh at people, when you simply listen to them, they don't mind telling their story. But just about everybody minds being ridiculed, and they don't like it. And if you ridicule them, then they're just not ever going to tell you their story. Anyway, listen, Scott. Your book, Chupacabras and Other Mysteries, is not yet available. So what can they do? Take pre-orders at this point. The expected release date at the time is July fourth. July fourth, a great day to release a book, indeed. All right, my friend, I want to thank you for being here, and we will do it again sometime.
+Take care. There you are, Scott. That's a fascinating story. I'd never heard of that account. Well, you know what I found is Scott. When you don't laugh at people, when you simply listen to them, they don't mind telling their story. But just about everybody minds being ridiculed, and they don't like it. And if you ridicule them, then they're just not ever going to tell you their story. Anyway, listen, Scott. Your book, Chupacabras and Other Mysteries, is not yet available. So what can they do? Take pre-orders at this point?
+
+[02:09:46] Scott Corrales:  
+The expected release date at the time is July fourth.
+
+[02:09:50] Art Bell:  
+July fourth, a great day to release a book, indeed. All right, my friend, I want to thank you for being here, and we will do it again sometime.
 
 [02:09:59] Scott Corrales:  
 Thank you very much. It's been my pleasure.

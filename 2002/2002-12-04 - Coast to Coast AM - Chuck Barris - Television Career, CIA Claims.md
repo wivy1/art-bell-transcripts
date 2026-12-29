@@ -1865,10 +1865,10 @@ Even death.
 In my opinion, yes.
 
 [01:52:18] Art Bell:  
-I want a few people to get a few people in here and let them ask you questions. First-time caller line, you're on the air with Chuck Barris in New York.
+I want a few people to get a few people in here and let them ask you questions. First-time caller line, you're on the air with Chuck Barris in New York. Hello.
 
 [01:52:25] Caller 4:  
-Hello. Hey, how's it going?
+Hey, how's it going?
 
 [01:52:27] Art Bell:  
 I'm pretty good. Where are you?
@@ -2117,10 +2117,10 @@ Oh, excellent. Okay.
 The go to the movie. I just want to clarify. You know, when I said you know odd and I meant in a good way that these people were just I would see a Gong Show fan I'd say that's somebody like after my own heart. They were just a little different than your normal viewer.
 
 [02:06:04] Art Bell:  
-Oh, I'm totally weird. I'm completely weird. I maybe it's the only way you can do this kind of thing. I don't know. Wildcard line, you're on the air with Chuck Barris.
+Oh, I'm totally weird. I'm completely weird. I maybe it's the only way you can do this kind of thing. I don't know. Wildcard line, you're on the air with Chuck Barris. Hi.
 
-[02:06:13] Caller 8:  
-Hi. Hey, good evening. It's a pleasure.
+[02:06:14] Caller 8:  
+Hey, good evening. It's a pleasure.
 
 [02:06:16] Art Bell:  
 Where are you, sir?

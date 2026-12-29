@@ -361,7 +361,13 @@ Like in her prime.
 Yes, and I said to her, "Oh, mom," I says, "I really wish you'd come back. We miss you so." And she said, "Nothing would make me ever come back to this planet." And I said, "Have you seen God? Have you seen Jesus?" She said, "Yes." Yes. And I said, "Mom, the house insurance-we don't know who the house insurance is from." And she told me the name. She said, "You better pay it. It's due Halloween." I called the insurance agent. She said, "Yes, it's due Halloween."
 
 [00:37:03] Art Bell:  
-Dear, I've got to go. Okay. That was a real beaut. Thank you.
+Dear, I've got to go.
+
+[00:37:04] Caller 2 (Mary Ann):  
+Okay.
+
+[00:37:05] Art Bell:  
+That, that was a real beaut. Thank you.
 
 [00:37:06] Caller 2 (Mary Ann):  
 Thank you.

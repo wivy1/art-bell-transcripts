@@ -628,7 +628,7 @@ Have you watched? Did you watch the first two months of the evolution of this co
 I most surely did.
 
 [00:51:17] Howard Bloom:  
-It was quite amazing because they were looking for someone to blame, and they were looking so hard for someone to blame it was ridiculous. But they were looking in all the wrong places. They absolutely refused to believe that any culture outside of their own has any power greater than that of a soporific pigmy, a pigmy fast asleep. And as a consequence, they had to somehow find a way to blame it on the CIA. They had to find a way to blame it on us. They had to find, and if it wasn't us, then it was going to have to be the Jews, for God's sake.
+It was quite amazing because they were looking for someone to blame, and they were looking so hard for someone to blame it was ridiculous. But they were looking in all the wrong places. They absolutely refused to believe that any culture outside of our own has any power greater than that of a soporific pigmy, a pigmy fast asleep. And as a consequence, they had to somehow find a way to blame it on the CIA. They had to find a way to blame it on us. They had to find, and if it wasn't us, then it was going to have to be the Jews, for God's sake.
 
 [00:51:50] Art Bell:  
 I know they quite literally think that George Bush ordered 9/11.
@@ -640,7 +640,13 @@ Yeah, and it's an astonishing. First of all, they do. You know this better than 
 Yes.
 
 [00:52:24] Howard Bloom:  
-And then they ended up dividing as thoroughly as Democrats and Republicans, and ended up fighting each other in the streets. So when they were being threatened by utter annihilation by the Muslims, they were too busy blaming each other to pay attention to the fact that they were about to be destroyed as a civilization utterly. And of course, today they're gone. They are gone.
+And then they ended up dividing as thoroughly as Democrats and Republicans, and ended up fighting each other in the streets.
+
+[00:52:29] Art Bell:  
+Mm-hmm.
+
+[00:52:30] Howard Bloom:  
+So when they were being threatened by utter annihilation by the Muslims, they were too busy blaming each other to pay attention to the fact that they were about to be destroyed as a civilization utterly. And of course, today they're gone. They are gone.
 
 [00:52:44] Art Bell:  
 Yes, of course. And I wonder if we're headed down the same path.

@@ -754,7 +754,19 @@ Have you shared these with colleagues?
 Yeah, yeah. It was really impressive. They were they dropped from their seats actually. We did in the sampling we use what is called gel electrophoresis, and it's a technique that we use for sampling genetic material and chromosomes. They have the genetic material, and at this time, at this time, the only thing that we could find that it was closely closely resembling those nine chromosomes were dolphins only. Dolphins.
 
 [01:14:08] Art Bell:  
-Doctor, doctor, I'm just a layman, so I'm going to ask a layman like question in behalf of the audience. As you well know, people can tamper with photographs on computers and fake them. Is there any way that you can see that anybody easily could have tampered with something at the molecular chromosome level to have produced this as a hoax?
+Doctor, doctor, I'm just a layman, so I'm going to ask a layman like question in behalf of the audience. As you well know, people can tamper with photographs on computers
+
+[01:14:19] Harold Chacon:  
+Yes.
+
+[01:14:19] Art Bell:  
+and fake them.
+
+[01:14:21] Harold Chacon:  
+Yes.
+
+[01:14:22] Art Bell:  
+Is there any way that you can see that anybody easily could have tampered with something at the molecular chromosome level to have produced this as a hoax?
 
 [01:14:35] Harold Chacon:  
 Okay. In terms of the technology that humanity has right now,
@@ -1507,7 +1519,13 @@ Essentially, otherwise that is accurate.
 Yes.
 
 [02:01:33] Art Bell:  
-All right. People have been clamoring for that information. So, what I think that we need to do now is to back up, because obviously some in the audience have not heard this story. Others in the audience would no doubt like to hear it from your lips again, Doctor. So, if we can do it, let's do an abbreviated form of the of what happened to you.
+All right. People have been clamoring for that information. So, what I think that we need to do now is to back up, because obviously some in the audience have not heard this story. Others in the audience would no doubt like to hear it from your lips again, Doctor.
+
+[02:01:52] Jonathan Reed:  
+Okay.
+
+[02:01:52] Art Bell:  
+So, if we can do it, let's do an abbreviated form of the of what happened to you.
 
 [02:01:59] Jonathan Reed:  
 Well, we'll do a quickie.
@@ -2470,13 +2488,19 @@ So I went home from San Diego.
 We don't have a lot of time here,
 
 [02:51:44] Jonathan Reed:  
-So. Okay, and I when I went back to where I was staying at the time, which was in Canada, I went to sleep. I got up the next day. I went out. I had breakfast. I got a newspaper, and as I was coming back to my car, a man forced me against the side of my car at gunpoint with a gun in my chest. A man in his early 30s, dressed in a jogging suit. He said nothing. He pushed me back. As he pushed me back, I grabbed the gun and I forced it away from the center of my chest, up and to my left, and it went off. Probably because I grabbed it, but it was a reaction. It was not conscious. Okay. And
+So. Okay, and I when I went back to where I was staying at the time, which was in Canada, I went to sleep. I got up the next day. I went out. I had breakfast. I got a newspaper, and as I was coming back to my car, a man forced me against the side of my car at gunpoint with a gun in my chest. A man in his early 30s, dressed in a jogging suit. He said nothing. He pushed me back. As he pushed me back, I grabbed the gun and I forced it away from the center of my chest, up and to my left, and it went off. Probably because I grabbed it, but it was a reaction. It was not conscious. Okay.
 
 [02:52:31] Art Bell:  
-And then what?
+And, and then what?
 
 [02:52:32] Jonathan Reed:  
-And it fired. And it fired through my shoulder.
+And it fired.
+
+[02:52:33] Art Bell:  
+And it fired. So you got shot.
+
+[02:52:34] Jonathan Reed:  
+Fired right through my shoulder.
 
 [02:52:35] Art Bell:  
 You went to the hospital, obviously.

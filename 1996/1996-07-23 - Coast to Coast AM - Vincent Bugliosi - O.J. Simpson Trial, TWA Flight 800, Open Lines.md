@@ -765,7 +765,7 @@ Remember the name Kim Carnes. You know she actually performed this for Bette Dav
 Good to be with you. God, I love this thing. All right, we're talking about TWA Flight 800 once again for a lot of good reasons, and I've got another good response. I'm going to read it to you. It's from John. you make up your own mind, dear Art. In answer to your question, the reason that there's been no claim of responsibility by a group, nation, or organization is because they got the wrong plane. The answer to your other two questions are yes to the first, no to the second. I believe that Flight 800 was mistaken for an Israeli flight and shot out of the sky with a high explosive surface-to-air missile. You'll notice that the CIA was brought into the case early on. I believe that not only do the FBI and CIA know how the 747 was taken down, but who did it, and that the Clinton administration doesn't want you to know that they know. The reason they don't want you to know is because they know the public will demand retaliation, and that and that is something that this president cannot do. Bill Clinton has very serious character flaws. His modus operandi is to stall until the heat dies, so he'll not be forced to take any overt action. When the story is finally revealed, Bill Clinton will order sanctions. Now, to be about the extent of the reprisal, Bill Clinton is the consummate pacifist. That is his nature. When asked to serve in Vietnam, he pleaded not to go. In fact, he fled the country to keep from going. Partially true. Would Bill Clinton order a retaliatory attack against a nation or group outside of the U.S. If it were proven, who shot down this plane? The answer is obvious. Bill Clinton is incapable of any overt military action. So this person says they got the wrong plane. Maybe. I think the evidence is mounting that it was or might have been a missile. The very first night this occurred, I said on the air, and I'll say it again right now, that in my opinion, it could easily have been a missile, not from land but from offshore, fired from a boat. The FBI is crawling all over the eastern shore of Long Island, talking to people, rent boats, that kind of thing. They're all over the place. So obviously, they think it possible too. ABC last night had testimony of two pilots, military pilots, military pilots, who were on a commercial flight and watched the missile rise. They said it, without equivocation, it was a missile. We are getting confusion from the highest places. Leon Panetta first says one thing, then another. It, it, it's the black boxes are radiating. Then they're not. They picked one up. Then they haven't. They've detected explosives. Then they haven't. The whole thing is turning into a zoo. Could it be they were actually after an Israeli plane? Then a lady called before this last hour and jumped one on us too. Here's a little more speculation for you. She called and said virtually, suppose somebody had given a warning to some intelligence agency in our government about what was about to occur, and simply said next time it could be Air Force One, and it sure as hell could have been. Air Force One is also a 747. If they can take down a 747 at eight, well, there's another thing: 13,000 feet or 8,000 feet, we don't know. But if they can take it down, they can take down Air Force One. So something's rotten off the shore of Long Island, and I don't know what. Wildcard line, you're on the air. Hi.
 
 [01:33:14] Caller 5:  
-I don't. I got turned down channel nine while watching Rush. Turn off the radio while I'm listening to you at the same time.
+How you doing, Art? I got turned down channel nine while watching Rush. Turn off the radio while I'm listening to you at the same time.
 
 [01:33:20] Art Bell:  
 All right. Yes, sir.
@@ -831,7 +831,13 @@ No, I mean not all right, not not so much racist, but ultra right wing cells, yo
 Yeah, all I can say is if that's true, if that speculation turns out to be true, and God help us, I really mean it. God help us. If it's turned out that we are going to blow up federal buildings in Oklahoma, we're going to blow up airplanes and blow innocent people out of the sky because we're dissatisfied with the processes of our own federal government. And just God help us, we're done. Stick a fork in us, we're done. You know, we've got this thing called the Constitution, Bill of Rights, and all that, and if people have given up on it, and they have come to embrace the Maoism that the only power worth a damn flows from the end of a barrel of a gun or a Stinger missile, if that's what America has become, then we don't have America anymore. We have quickened. East of the Rockies, you're on the air. Hello.
 
 [01:39:32] Caller 7:  
-Hi. How you doing? I'm doing. I'm calling from South Florida.
+Hi. How you doing?
+
+[01:39:33] Art Bell:  
+I'm doing.
+
+[01:39:34] Caller 7:  
+I'm calling from South Florida.
 
 [01:39:35] Art Bell:  
 Yes, sir.
@@ -1049,10 +1055,10 @@ Well, that's what I was thinking.
 Maybe it could have been a submarine. All right. Well, look. At this point, it could have been anything, but I think that they think that it was a stinger. That's why they're swarming over the whole place right now. There also, by the way, was a report that there were two men who rented a boat that same night flight 800 went down, and surprise, surprise, the boat was returned. But the two men didn't even bother to retain to get their $66 deposit back. If they wouldn't have gone back to get their deposit, sure would, wouldn't you? If you'd rented a boat, wouldn't you go back to get your deposit back? You bet I would. Anyway, we'll be right back.
 
 [01:47:00] Art Bell:  
-Okay, back to it. We go west of the Rockies. You're on the air.
+Okay, back to it. We go west of the Rockies. You're on the air. Hi.
 
-[01:47:06] Caller 12 (Lisa):  
-Hi. Hi, Art.
+[01:47:07] Caller 12 (Lisa):  
+Hi, Art?
 
 [01:47:09] Art Bell:  
 Hello.

@@ -2561,10 +2561,19 @@ I was in Hawaii.
 Yes.
 
 [02:33:51] Caller 25:  
-And my husband was watching my friend and I play the Ouija board,
+And my husband was watching my friend and I play the Ouija board.
+
+[02:33:56] Art Bell:  
+Uh.
 
 [02:33:56] Caller 25:  
-And he decided to blindfold us. Oh, the interesting one.
+And he decided to blindfold us.
+
+[02:33:59] Art Bell:  
+Oh, the interesting move.
+
+[02:33:59] Caller 25:  
+And we said fine.
 
 [02:34:01] Art Bell:  
 Yeah, okay.
@@ -2576,7 +2585,25 @@ You know, because we were working it, we were really working it.
 I understand.
 
 [02:34:04] Caller 25:  
-And we're blindfolded, and suddenly the little planchette - that's what you call the little triangle thing you put your fingers on - flew out. And I pulled the blindfold out. I said, "What'd you do, Bruce? You know, knock the thing?" He said, "No, I held a crucifix over it."
+And we're blindfolded, and suddenly the little planchette - that's what you call the little
+
+[02:34:09] Art Bell:  
+Yes.
+
+[02:34:09] Caller 25:  
+Triangle
+
+[02:34:09] Art Bell:  
+Yes.
+
+[02:34:10] Caller 25:  
+Thing you put your fingers on -
+
+[02:34:11] Art Bell:  
+Yes.
+
+[02:34:11] Caller 25:  
+Flew out. And I pulled the blindfold out. I said, "What'd you do, Bruce? You know, knock the thing?" He said, "No, I held a crucifix over it."
 
 [02:34:20] Caller 25:  
 You remember that story now?

@@ -1271,10 +1271,10 @@ Pardon?
 I said, "Hey, I didn't do that." I remember that. There were three of us. I had two sisters. It was always, "Who did it?" "Well, I didn't do it."
 
 [00:47:36] Caller 19:  
-Well, I didn't do it.
+Well-
 
 [00:47:37] Art Bell:  
-All right, we'll have to punish you all.
+"I didn't do it." "All right, we'll have to punish you all until you own up."
 
 [00:47:39] Caller 19:  
 We were talking about this just a, I don't know, about a week ago, and she said that the thing that really got her attention was that we all said we didn't do it. There had been strange things going on in the house, you know, things disappearing, the coffee pot being plugged in in the middle of the night, and noises, doors opening, stuff. But we all figured, "Hey, it's an old house." And then one evening, we're sitting there in the living room talking, and we see it. It came out from the front porch area. It was a white mist, about four, four and a half feet tall, kind of chubby. It was the first time we'd seen the thing.

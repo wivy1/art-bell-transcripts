@@ -535,7 +535,13 @@ We put reasonably discreet ads in some of the better adult magazines, and also o
 How's the market? I mean, are sales brisk?
 
 [00:47:42] Caller 5:  
-They're very consistent. I would say that each week we sell between 15 and 25 units, and we're so confident about the quality of the product,
+They're very consistent. I would say that each week we sell between 15 and 25 units,
+
+[00:47:50] Art Bell:  
+Wow.
+
+[00:47:50] Caller 5:  
+And we're so confident about the quality of the product,
 
 [00:47:55] Art Bell:  
 Yes,

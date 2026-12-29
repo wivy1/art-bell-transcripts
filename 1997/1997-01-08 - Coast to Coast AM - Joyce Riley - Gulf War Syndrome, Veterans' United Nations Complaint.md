@@ -1743,7 +1743,13 @@ Well, if you can spoil a child by giving them too many material things, but I do
 That I agree with. But sometimes love has got to be tempered with inculcating responsibility and those kinds of ideas as well, and that's part of love, isn't it?
 
 [02:17:22] Caller 24:  
-Well, I think if you parents are models for their children, and if they really have unconditional love, and they have trust, and they have respect, this will be modeled for the children, and they will learn this growing up. But now, if they're false, like for instance, somebody calls up and and the child says, "Hey, mom, so and so is on the phone," and she says, "Tell him I'm not here." We teach our children to lie. We teach them not to respect.
+Well, I think if you parents are models for their children, and if they really have unconditional love, and they have trust, and they have respect, this will be modeled for the children, and they will learn this growing up. But now, if they're false, like for instance, somebody calls up and and the child says, "Hey, mom, so and so is on the phone,"
+
+[02:17:51] Art Bell:  
+Mm-hmm.
+
+[02:17:51] Caller 24:  
+And she says, "Tell him I'm not here." We teach our children to lie. We teach them not to respect.
 
 [02:17:56] Art Bell:  
 Well, that's true. That really is true. Unfortunately, we do teach our children how to lie. We serve as an example.

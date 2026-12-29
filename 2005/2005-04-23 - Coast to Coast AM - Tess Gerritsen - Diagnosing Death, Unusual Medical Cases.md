@@ -69,7 +69,7 @@ I'm wondering on your favorite subject, daylight savings. If you saw the news, w
 No, I have no. I haven't seen this. They want to extend the time that we have daylight savings?
 
 [00:24:55] Caller 2 (Jim):  
-Yes, they.
+Yes, they want-
 
 [00:24:56] Art Bell:  
 Only by one month?
@@ -2054,7 +2054,13 @@ I'll be damned!
 Yeah, but it started in Kansas, and we're not really sure why. It may have been Kansas has a lot of pig farms. I assume it could have been incubating there.
 
 [02:21:01] Art Bell:  
-Well, boy, did I just learn something, or what? Yeah, well, wonderful.
+Well, boy, did I just learn something, or what?
+
+[02:21:05] Tess Gerritsen:  
+Yeah. Well, wonder-
+
+[02:21:06] Art Bell:  
+That's amazing.
 
 [02:21:07] Tess Gerritsen:  
 Don't keep information from the public. It's a very important thing.

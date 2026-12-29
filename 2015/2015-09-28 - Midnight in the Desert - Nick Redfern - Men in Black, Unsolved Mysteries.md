@@ -1065,10 +1065,16 @@ Thank you so much.
 You're very welcome, and thank you for the first-time call too. Take care, and very quickly, Bob on Skype. You've got about a minute.
 
 [02:26:48] Caller 20 (Bob):  
-All right, I very much enjoyed the Dr. David Jacobs show. Anybody who perpetuates the black eyed children is purely an urban myth, and anybody who perpetuates that is losing credibility.
+All right, I very much enjoyed the Dr. David Jacobs show. Anybody who perpetuates the black eyed children is purely an urban myth, and anybody who perpetuates that is losing credibility, in my opinion.
 
 [02:27:04] Art Bell:  
-Why do you think? Well, why do you? Yeah, good night. You hear that?
+Why do you think? Well, why do you-
+
+[02:27:06] Caller 20 (Bob):  
+Good night.
+
+[02:27:07] Art Bell:  
+Yeah, good night. You hear that?
 
 [02:27:10] Nick Redfern:  
 Yeah. Well, I mean, the reason I wouldn't say it's a case of perpetuating it. What it is, it's a case of the fact that people speaking on the record come to us and tell us their experiences.

@@ -277,7 +277,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 He heads up the 2020 Group. His name is Michael Lindemann, and we're talking about, at the moment, things military, our defense budget, and he brings up an awfully good point. If the threat is largely - underlining that word - gone, then what are we doing spending billions and billions - so, tip of the hat to Mister Sagan - of dollars on new weapons systems? We were discussing the Aurora. Michael, you're back on the air.
 
 [00:27:09] Michael Lindemann:  
-Okay, Art. Just complete that thought real quick. Yes, but the bottom line is the CIA director says categorically it doesn't exist. Everybody else who knows anything says categorically that it does exist. And that is to say, in the civilian sector. The military says flatly it doesn't exist. So we've got this divide here where they say it doesn't exist.
+Okay, Art. Just complete that thought real quick. Yes, but the bottom line is the CIA director says categorically it doesn't exist. Everybody else who knows anything says categorically that it does exist. And that is to say, in the civilian sector. The military says flatly it doesn't exist. So you've got this divide here where they say it doesn't exist.
 
 Now, just as a point of reference, we might note that in last week's New York Times, in the Sunday New York Times Magazine, there was an article about Dreamland, dear to your heart, I'm sure, right up there at Area 51.
 

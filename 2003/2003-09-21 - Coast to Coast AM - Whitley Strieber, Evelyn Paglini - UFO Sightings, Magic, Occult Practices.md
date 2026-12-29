@@ -1407,7 +1407,13 @@ A lot.
 A lot. I mean, people imagine that, and we hear about conspiratorial groups and secret societies that pull strings and get things done. And you're saying, yes, they really are out there, and
 
 [01:44:57] Evelyn Paglini:  
-And they really do exist, and they do have their rituals, and they do have their meetings, and there are times, depending on who is sponsoring you, you may be privy to the fringe of it.
+And they really do exist, and they do have their rituals, and they do have their meetings, and there are times,
+
+[01:45:05] Art Bell:  
+Well, that's true.
+
+[01:45:05] Evelyn Paglini:  
+Depending on who is sponsoring you, you may be privy to the fringe of it.
 
 [01:45:12] Art Bell:  
 You're right about that. These societies are well known for having-I mean, just sort of being built on ritual, aren't they?
@@ -2601,8 +2607,12 @@ I do.
 And you had people who called in who had been abused and had given birth.
 
 [02:45:28] Art Bell:  
-I know. I know. I remember. It seems beyond the pale, beyond all reason, Evelyn. It's very difficult to wrap your mind around that kind of horror.
+I know. I know. I remember. It seems beyond the pale, beyond all reason, Evelyn. It really does.
 
+[02:45:37] Evelyn Paglini:  
+It's very difficult to wrap your mind around that kind of horror, but it does-
+
+[02:45:41] Art Bell:  
 But then you hear from these people, and I don't know what else you're going to believe. They backed it up all the way, so yes. Let's see if we can take one more. First-time caller line, hello. You're on the air with Dr. Evelyn Paglini.
 
 [02:45:56] Caller 12:  

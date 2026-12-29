@@ -735,7 +735,19 @@ Well, it measures a number of different parameters that are associated with agin
 Yes.
 
 [01:14:14] Terry Grossman:  
-So one of the tests that this-it's a computerized device-and one of the tests that the computerized device does is it measures high-frequency hearing or hearing loss. Another thing that changes with age is memory. So the device it plays a game with the patient, like Othello, where you have to follow the buttons and remember two, three, four, five, six, and it keeps going, becoming more and more complex. So it also measures memory.
+So one of the tests that this-it's a computerized device-and one of the tests that the computerized device does is it measures high-frequency hearing
+
+[01:14:22] Art Bell:  
+Mm-hmm.
+
+[01:14:22] Terry Grossman:  
+or hearing loss.
+
+[01:14:23] Art Bell:  
+Okay.
+
+[01:14:24] Terry Grossman:  
+Another thing that changes with age is memory. So the device it plays a game with the patient, like Othello, where you have to follow the buttons and remember two, three, four, five, six, and it keeps going, becoming more and more complex. So it also measures memory.
 
 [01:14:40] Art Bell:  
 I think I've got the idea.

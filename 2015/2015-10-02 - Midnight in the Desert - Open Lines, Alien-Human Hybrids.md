@@ -441,7 +441,13 @@ And I just thought you were so much better than I guess the older show as you pu
 Before you do, would you like to express any, I don't know, sympathy, compassion for the last caller? I'm broken up about that.
 
 [00:33:10] Caller 8 (Cody):  
-Not much. I really have trouble saying that kind of thing.
+Not much.
+
+[00:33:11] Art Bell:  
+Not much. Okay.
+
+[00:33:11] Caller 8 (Cody):  
+I really have trouble saying that kind of thing.
 
 [00:33:13] Art Bell:  
 All right. Anyway,

@@ -496,13 +496,25 @@ You could look at the carrier as it's like a whistle. It's a single tone.
 Yes.
 
 [00:43:10] Seth Shostak:  
-Like that, and they could turn that on and off.
+Like that.
+
+[00:43:11] Art Bell:  
+Right.
+
+[00:43:11] Seth Shostak:  
+And they could turn that on and off.
 
 [00:43:14] Art Bell:  
 That would be some kind of modulation.
 
 [00:43:16] Seth Shostak:  
-Right. You know, interstellar Morse code. Right. If they had a slow fist, if these guys were really slow in sending their Morse code, you know, maybe you could pick that up. If they're only sending a few words per minute, but they're not going to do that. If they're going to the trouble of building a transmitter that's, you know, sending information into space, they're going to send a lot of information. You're not going to waste time, you know, sending a few words per minute any more than you want to dial up modem anymore. So, you know.
+Right. You know, interstellar Morse code.
+
+[00:43:18] Art Bell:  
+Right.
+
+[00:43:18] Seth Shostak:  
+If they had a slow fist, if these guys were really slow in sending their Morse code, you know, maybe you could pick that up. If they're only sending a few words per minute, but they're not going to do that. If they're going to the trouble of building a transmitter that's, you know, sending information into space, they're going to send a lot of information. You're not going to waste time, you know, sending a few words per minute any more than you want to dial up modem anymore. So, you know.
 
 [00:43:40] Art Bell:  
 Well, when we transmitted from Arecibo in that very controversial transmission, we sent information.

@@ -1063,7 +1063,13 @@ Seen that before in similar samples of the goo. Again, this causes very bad- can
 What is it?
 
 [02:24:47] William Thomas:  
-Well, you make streptomycin. You make a vaccine with this particular fungus. You make vaccine in a laboratory. Now this wasn't the vaccine. This was the progenitor, if you like. We don't understand what it was doing in a sample with pathogens, but we also were interested in the lab report that found a bacillus, another one of these names that - a very long name. Let's just say, and this is very, very telling - this particular bacillus contains a restriction enzyme. What's that? Well, it's an enzyme that can be used for manipulating DNA. It would be used in a research lab. It would never ever be found in the natural environment. In fact, Art, it is on the U.S. government's REBASE list of restricted enzymes.
+Well, you make streptomycin. You make a vaccine with this particular fungus. You make vaccine in a laboratory. Now this wasn't the vaccine. This was the progenitor, if you like. We don't understand what it was doing in a sample with pathogens, but we also were interested in the lab report that found a bacillus, another one of these names that - a very long name. Let's just say, and this is very, very telling - this particular bacillus contains a restriction enzyme. What's that? Well,
+
+[02:25:27] Art Bell:  
+Yeah.
+
+[02:25:27] William Thomas:  
+it's an enzyme that can be used for manipulating DNA. It would be used in a research lab. It would never ever be found in the natural environment. In fact, Art, it is on the U.S. government's REBASE list of restricted enzymes.
 
 [02:25:43] Art Bell:  
 What?

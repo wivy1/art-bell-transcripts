@@ -1065,11 +1065,17 @@ All right. I suppose we had to touch on this. I just wrote a book, Kevin. I'm su
 [01:33:50] Kevin Randle:  
 That seems to be a the idea that they're going to come and save us from the sky seems to be kind of a religious icon, if you will. Just about. That's what people have talked about for literally millennia, and now instead of gods coming down to save us, it's going to be space aliens.
 
+[01:34:10] Art Bell:  
+Mm.
+
 [01:34:10] Kevin Randle:  
 I think we're capable of saving ourselves.
 
 [01:34:13] Art Bell:  
-Well, which is not to say events aren't quickening.
+Well, we'd better be.
+
+[01:34:13] Kevin Randle:  
+Which is not to say events aren't quickening.
 
 [01:34:16] Art Bell:  
 Oh, that's correct. I believe they are, and I also believe that there is no firm evidence that anybody's going to save our butts but ourselves. And I'm beginning to wonder about us. First-time caller line, you're on the air with Kevin Randle. Hi.

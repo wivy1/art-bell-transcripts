@@ -1979,10 +1979,10 @@ Listen, while I was listening to your program, and a fellow called in. He was as
 Yes, sir.
 
 [02:27:54] Caller 13 (Gene):  
-And I remember at the time they made a big to-do about that—the fact that it was on an extended arm—and
+And I remember at the time they made a big to-do about that—the fact that it was on an extended arm.
 
 [02:28:00] Art Bell:  
-they pulled some kind of rope or something.
+And they pulled some kind of rope or something?
 
 [02:28:02] Caller 13 (Gene):  
 I don't remember exactly what they did, but I remember, like I say, it's been a long time ago. But I did have a question, I guess, for you or your viewers or you know, listeners.
@@ -2920,7 +2920,7 @@ And
 Jimbo really loves my butt, you know.
 
 [03:08:29] Caller 27 (Floyd):  
-I gather that from talking to you. I listen that much, so I haven't heard any of his remarks. But I wish we could get your entire program. Now you do broadcast 5 hours a night. Is that right?
+I gather that from talking to you. I don't listen to him that much, so I haven't heard any of his remarks. But I wish we could get your entire program. Now you do broadcast 5 hours a night. Is that right?
 
 [03:08:42] Art Bell:  
 That's correct. Yes.

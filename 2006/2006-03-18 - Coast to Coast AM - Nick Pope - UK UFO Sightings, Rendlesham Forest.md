@@ -310,10 +310,10 @@ Think so?
 Yeah, because right now I'm not old enough to remember. I wasn't even born during the Cuban Missile Crisis.
 
 [00:19:40] Art Bell:  
-How about Korea? I know we're not happy with Korea. We're having a lot of earthquakes on the moon now. Wait a minute, earthquakes on the moon. Earthquakes on the moon. There's four kinds of them. Actually, deep moonquakes, 700 kilometers below the surface, vibrations from the impact of meteorites. Well, that figures, right? A thermal quakes caused by the expansion of the frigid crust, where first illuminated by the morning sun after two weeks of deep freeze night. Okay, well that makes sense. Shallow moonquakes, only twenty or thirty kilometers below surface. Okay, well, the one that doesn't make sense is that it's seismically active at 700 kilometers below the surface. Now that means there's a whole lot more going on the moon, in the moon, than we suspected, by a long shot. Once again, don't forget tomorrow, you're going to hear from the NASA scientist on 60 Minutes who tried to warn Americans about global warming. He says the White House won't let him. And correspondent Scott Pelley has obtained documents that show just how much editing White House officials are doing that lessens and sometimes changes the very findings the scientists reported. The very findings. So, in other words, they're saying the White House is actually altering the results of what NASA is saying to them, so that you won't have to be bothered by hearing that kind of thing. You remember the RFID that everybody was so freaked out about? RFID, oh, Big Brother. Researchers have discovered a way to infect RFID tags. That's radio frequency identification tags with a computer worm, raising the disturbing prospect that products, ID cards, even pets could be used to spread malicious code. So your little ankle-biting dog could be a virus spreader, and it would spread from one RFID tag to another like the plague. I shouldn't laugh, but you know they come out inevitably. Man comes up with some sort of absolutely unsinkable. That's a great word, unsinkable, right? They don't say that about any ship anymore. They used to. They did tried that unsinkable. Of course, it sank. And so you know, with regard to code and RFID tags and all the rest of it, can cannot be broken, cannot be tampered with, absolutely safe. And then here we go. So, it's a never-ending battle, you know. But it's to be like a Navy One, Pirate Zero. First-time caller line, you're on the air.
+How about Korea? I know we're not happy with Korea. We're having a lot of earthquakes on the moon now. Wait a minute, earthquakes on the moon. Earthquakes on the moon. There's four kinds of them. Actually, deep moonquakes, 700 kilometers below the surface, vibrations from the impact of meteorites. Well, that figures, right? A thermal quakes caused by the expansion of the frigid crust, where first illuminated by the morning sun after two weeks of deep freeze night. Okay, well that makes sense. Shallow moonquakes, only twenty or thirty kilometers below surface. Okay, well, the one that doesn't make sense is that it's seismically active at 700 kilometers below the surface. Now that means there's a whole lot more going on the moon, in the moon, than we suspected, by a long shot. Once again, don't forget tomorrow, you're going to hear from the NASA scientist on 60 Minutes who tried to warn Americans about global warming. He says the White House won't let him. And correspondent Scott Pelley has obtained documents that show just how much editing White House officials are doing that lessens and sometimes changes the very findings the scientists reported. The very findings. So, in other words, they're saying the White House is actually altering the results of what NASA is saying to them, so that you won't have to be bothered by hearing that kind of thing. You remember the RFID that everybody was so freaked out about? RFID, oh, Big Brother. Researchers have discovered a way to infect RFID tags. That's radio frequency identification tags with a computer worm, raising the disturbing prospect that products, ID cards, even pets could be used to spread malicious code. So your little ankle-biting dog could be a virus spreader, and it would spread from one RFID tag to another like the plague. I shouldn't laugh, but you know they come out inevitably. Man comes up with some sort of absolutely unsinkable. That's a great word, unsinkable, right? They don't say that about any ship anymore. They used to. They did tried that unsinkable. Of course, it sank. And so you know, with regard to code and RFID tags and all the rest of it, can cannot be broken, cannot be tampered with, absolutely safe. And then here we go. So, it's a never-ending battle, you know. But it's to be like a Navy One, Pirate Zero. First-time caller line, you're on the air. Hi.
 
 [00:22:46] Caller 4:  
-Hi. Hi there. How are you doing, Mister Bell?
+Hi there. How are you doing, Mister Bell?
 
 [00:22:48] Art Bell:  
 I'm okay.
@@ -1960,10 +1960,10 @@ Yeah. There have been all these reports, Nick, that we've sort of heard rumors a
 Well, certainly we've had all sorts of uncorrelated targets on the radar, and I was saying earlier about the mindset. Sometimes is that whether you're looking at a conventional air traffic control radar, whether you're looking at a military radar, or even if you're using, say, the ballistic missile early warning center space tracking radar, all sorts of strange things, as you say, do turn up. But if the mindset is that anything that moves incredibly fast must be a fireball, then then it's the mindset that that you really need to challenge. Yes, we do get these things, but until the training manuals say, "Don't assume," please don't assume that just because it goes that fast, it's a meteor or a fireball. Until that change is made, we won't get any answers.
 
 [01:55:19] Art Bell:  
-All right, let's go to the phones. First-time caller line, you're on the air with Nick Pope.
+All right, let's go to the phones. First-time caller line, you're on the air with Nick Pope. Hi.
 
 [01:55:23] Caller 9 (Carmen):  
-Hi. Good evening, gentlemen. This is Carmen near Cleveland in the great state of Ohio.
+Good evening, gentlemen. This is Carmen near Cleveland in the great state of Ohio.
 
 [01:55:26] Art Bell:  
 Yes, sir.
@@ -2092,10 +2092,10 @@ Yes,
 I don't know why we'd be doing space shuttles and rockets anymore at all.
 
 [02:04:01] Art Bell:  
-Nor do I. East of the Rockies, you're on the air with Nick Pope in Great Britain.
+Nor do I. East of the Rockies, you're on the air with Nick Pope in Great Britain. Hello.
 
 [02:04:06] Caller 11:  
-Hello. Hello.
+Hello.
 
 [02:04:06] Art Bell:  
 Yes.

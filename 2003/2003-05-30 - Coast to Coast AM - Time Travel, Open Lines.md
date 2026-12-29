@@ -222,8 +222,17 @@ Hey, Mike.
 [00:30:47] Caller 2 (Mike):  
 How you doing? Yeah, that was an interesting call, by the way.
 
+[00:30:51] Art Bell:  
+Mm-hmm.
+
 [00:30:52] Caller 2 (Mike):  
-Very weird. But I wanted to bring up last night's guest. I heard most of the conversation last night.
+Very weird.
+
+[00:30:53] Art Bell:  
+Mm-hmm.
+
+[00:30:53] Caller 2 (Mike):  
+But I wanted to bring up last night's guest. I heard most of the conversation last night.
 
 [00:30:59] Art Bell:  
 Ah, yes.
@@ -327,10 +336,22 @@ Way up in Burlington, Vermont.
 [00:34:14] Caller 3 (Dave):  
 Yeah, Dave.
 
-Listen now, in that in response to the last caller. Ah, my God.
+Listen now, in that in response to the last caller.
+
+[00:34:19] Art Bell:  
+Hmm.
+
+[00:34:20] Caller 3 (Dave):  
+Ah, my God.
+
+[00:34:21] Art Bell:  
+Hmm.
 
 [00:34:22] Caller 3 (Dave):  
 There's two laws: one supernatural and one natural.
+
+[00:34:26] Art Bell:  
+Hmm.
 
 [00:34:27] Caller 3 (Dave):  
 And when you violate either one, there's going to be consequences.
@@ -795,10 +816,10 @@ Yes. Yes. And I thank you very much. I wish to address that, please. I would lik
 About 17,000.
 
 [00:53:26] Art Bell:  
-17,000 bumper stickers. Thank you. 17,000 bumper stickers, and they really are cool. And unfortunately, they've become an item. And yes, this person is right. They are on eBay. Now, listen to me. You have no right to sell our bumper stickers on eBay. We don't want. It's not the idea. We didn't want these to become some sort of thing that people everywhere want. These were. You have to understand for the listeners of KNYE Radio. But unfortunately, it's totally, utterly out of control. People are sending bumper stickers all over the world. They're on eBay. Oh God, what are we going to do? I have no idea. They are cool, but please, folks, understand. This is just a radio station bumper sticker. It's very cool, but it's meant for the people here in Pahrump. They should not be sold on eBay. They should not be. It's out of control. Totally out of control. East of the Rockies, you're on the air.
+17,000 bumper stickers. Thank you. 17,000 bumper stickers, and they really are cool. And unfortunately, they've become an item. And yes, this person is right. They are on eBay. Now, listen to me. You have no right to sell our bumper stickers on eBay. We don't want. It's not the idea. We didn't want these to become some sort of thing that people everywhere want. These were. You have to understand for the listeners of KNYE Radio. But unfortunately, it's totally, utterly out of control. People are sending bumper stickers all over the world. They're on eBay. Oh God, what are we going to do? I have no idea. They are cool, but please, folks, understand. This is just a radio station bumper sticker. It's very cool, but it's meant for the people here in Pahrump. They should not be sold on eBay. They should not be. It's out of control. Totally out of control. East of the Rockies, you're on the air. Hello.
 
 [00:54:41] Caller 8 (Michael):  
-Hello. Hello, Art. Michael in Norfolk, Virginia.
+Hello, Art. Michael in Norfolk, Virginia.
 
 [00:54:44] Art Bell:  
 Yo, Michael.

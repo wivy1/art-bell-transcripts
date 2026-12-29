@@ -673,10 +673,7 @@ The cycle, the cycle ending or at least coming by the end of the year, he predic
 Yes, so I'm interested to see that now that June is over to look towards December and one last question. You had said something, no, or I had heard something. By this, this was from a militia group in Montana, which was talking about weather modification, and had even alluded to the fact that the UN had, they had actually had some conferences in the mid-'70s to this fact, and that they have the actual patents. Have you heard anything like this?
 
 [01:09:41] Art Bell:  
-Yes, the Boudreux Boudreux weather machine. Sure, sir. Everybody knows about that. The Boudreux Boudreux by golly weather machine. That's old news. East of the Rockies, you're on the air.
-
-[01:09:58] Art Bell:  
-Hi.
+Yes, the Boudreux Boudreux weather machine. Sure, sir. Everybody knows about that. The Boudreux Boudreux by golly weather machine. That's old news. East of the Rockies, you're on the air. Hi.
 
 [01:10:00] Caller 11 (John):  
 Hi, this is John from Houston.
@@ -1607,7 +1604,7 @@ Well, I never heard it, but I know that I personally and none of my liberal frie
 You never said a disparaging word about Ronald Reagan?
 
 [02:14:12] Caller 23 (Mickey):  
-You can criticize a person's actions without disrespecting the author.
+You can criticize a person's actions without disrespecting the office.
 
 [02:14:19] Art Bell:  
 You never heard the phrase the Teflon President, huh?
@@ -1636,10 +1633,10 @@ I'll see you later.
 [02:15:09] Art Bell:  
 Yes, the Teflon President. Why? That's just referring to an artful man. Finally, a phrase that she had at least heard. So then, Bill is no doubt particularly artful, isn't he? Slick Willie, Slick Willie, it's just a way of playing, paying the man a compliment, saying how adept he is at the world of political intrigue and dodging, and the ability to answer any question put to him with no sort of answer at all. That's slick, artful.
 
-East of the Rockies, you're on the air.
+East of the Rockies, you're on the air. Hi.
 
-[02:15:46] Caller 24 (Jim):  
-Hi. Hey, Art.
+[02:15:47] Caller 24 (Jim):  
+Hey, Art.
 
 [02:15:48] Art Bell:  
 Hello.
@@ -2462,10 +2459,7 @@ This does not make sense in view of the very healthy subsidies benefiting privat
 
 I agree, and I don't care what people think of me. Even having achieved some degree of success now, I feel no burning need to take my, by the way, paid for Geo Metro, paid for, I said, and just sort of turn it away and and put some gas guzzling, large, heavy metallic machine out there that I won't drive anyway. Nah, not me. So take me to task if you want. Who cares?
 
-West of the Rockies, you're on the air.
-
-[02:53:07] Art Bell:  
-Hi.
+West of the Rockies, you're on the air. Hi.
 
 [02:53:08] Caller 35 (Bonnie):  
 Hi. Art, this is Bonnie, Foster City, California. How are you doing tonight?

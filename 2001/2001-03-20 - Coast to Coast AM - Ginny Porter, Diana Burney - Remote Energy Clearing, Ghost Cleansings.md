@@ -185,7 +185,25 @@ Oh man. Anyway,
 I but I wanted to say, didn't Bush the first one of the first things he did at the White House was take down the solar panels Jimmy Carter put up?
 
 [00:19:17] Art Bell:  
-Oh no, I heard that. That was Reagan. That's you mean Reagan? Yeah, he did. Okay. He did. What a great gesture, huh?
+Oh no, it was Rea-
+
+[00:19:17] Caller 3:  
+Thought I heard that.
+
+[00:19:18] Art Bell:  
+That was, that was Reagan.
+
+[00:19:19] Caller 3:  
+That's Reagan.
+
+[00:19:20] Art Bell:  
+You mean Reagan. Yeah, he did.
+
+[00:19:22] Caller 3:  
+Okay.
+
+[00:19:22] Art Bell:  
+He did. What a great gesture, huh?
 
 [00:19:24] Caller 3:  
 Not his.
@@ -716,7 +734,13 @@ Yes, we're talking about that. We're talking about demonic energies. We're talki
 Well, wait a minute, slow up! You're getting ahead of me. What are fragmented souls? That's the first time I heard that one.
 
 [00:47:04] Diana Burney:  
-Oh, well, fragmented souls are when part of an entity leaves, but the other part is attached to someone they love, to possess, to a revenge, to an ideal, and so it doesn't all completely leave.
+Oh, well, fragmented souls are when part of an entity leaves, but the other part is attached-
+
+[00:47:12] Art Bell:  
+Oh.
+
+[00:47:12] Diana Burney:  
+To someone they love, to a possessio- to a revenge, to an ideal, and so it doesn't all completely leave.
 
 [00:47:23] Art Bell:  
 So you're suggesting that part of a when you die, part of a person's soul could, for some reason, just a part of it though, remain earthbound.

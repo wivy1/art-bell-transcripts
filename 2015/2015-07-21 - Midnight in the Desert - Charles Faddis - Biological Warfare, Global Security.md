@@ -914,7 +914,13 @@ Well, look. By this point, I've been talking on the radio and on television and 
 All right, ladies and gentlemen, the phone lines are open, and that includes Skype. That includes Skype worldwide. MITD 55, Skype North America. MITD 51, and I would only ask that you keep your questions relevant. We have on our hands somebody who was in the CIA, so if it's you know in that area, well, or in world affairs, feel free. Here we go. Let's go to I think Seattle, Washington. You're on midnight.
 
 [01:51:42] Caller 6 (Leo):  
-Hi. Yes, this is Leo from Seattle. I'm really glad that you're back. I wanted to ask your guest if he thinks that this Iran deal might actually be some misguided attempt to hurt Russia, because with all the tension over Russia in the Ukraine, and you know they might be thinking that this deal, even though it'll allow Iran to strengthen itself, all this Iranian oil hitting the market is going to cause the price of gas to plummet even further and hurt the Russian economy even worse.
+Hi. Yes, this is Leo from Seattle. I'm really glad that you're back.
+
+[01:51:48] Art Bell:  
+Thank you.
+
+[01:51:48] Caller 6 (Leo):  
+I wanted to ask your guest if he thinks that this Iran deal might actually be some misguided attempt to hurt Russia, because with all the tension over Russia in the Ukraine, and you know they might be thinking that this deal, even though it'll allow Iran to strengthen itself, all this Iranian oil hitting the market is going to cause the price of gas to plummet even further and hurt the Russian economy even worse.
 
 [01:52:21] Charles Faddis:  
 I don't think that there that's the strategy. I mean I think it is driven unfortunately by what I will charitably call naivete about the Iranians, and I should add, by the way, you know, when I say that, I'm not really talking about the Iranian people. We're talking about the regime in Tehran.

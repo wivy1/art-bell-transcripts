@@ -842,7 +842,13 @@ Okay, so with Hawking's help there, now I've got somewhat of a field stabilizati
 Right?
 
 [01:04:55] David Adair:  
-And so his math and mine were like parallel. They were kind of like a road going down the road, where we're two separate lanes, but we're heading in the same direction. But we have different functions. He was trying to get all the theorems necessary to regulate singularities in the event horizon of a black hole. I'm trying to make it more simple, but it's he was trying to prove how the black holes function. I was just wanting to replicate a black hole type field because see when a black hole's in space, there's only one thing we know that can swallow the sun. It's gone. We never see it again. What is it? Black hole. A black hole. So therefore, if you want to contain the field, I could contain a hydrogen fusion detonation. What is it? What is it going to be? A black hole.
+And so his math and mine were like parallel. They were kind of like a road going down the road, where we're two separate lanes, but we're heading in the same direction.
+
+[01:05:06] Art Bell:  
+Mm-hmm.
+
+[01:05:06] David Adair:  
+But we have different functions. He was trying to get all the theorems necessary to regulate singularities in the event horizon of a black hole. I'm trying to make it more simple, but it's he was trying to prove how the black holes function. I was just wanting to replicate a black hole type field because see when a black hole's in space, there's only one thing we know that can swallow the sun. It's gone. We never see it again. What is it? Black hole. A black hole. So therefore, if you want to contain the field, I could contain a hydrogen fusion detonation. What is it? What is it going to be? A black hole.
 
 [01:05:48] Art Bell:  
 Oh.

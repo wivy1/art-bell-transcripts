@@ -1162,7 +1162,7 @@ That's what we're getting. So at any rate, that is unfortunate, but that reflect
 It's true.
 
 [01:16:21] Wayne Green:  
-So and again, as you read more, you'll find that vaccinations apparently have a lot to do with this, does our educ-pardon me-our school system, which makes it so that people are not inquisitive, not creative, and not adventurous. And our school system is designed to discourage that.
+So and again, as you read more, you'll find that vaccinations apparently have a lot to do with this, as does our educ-pardon me-our school system, which makes it so that people are not inquisitive, not creative, and not adventurous. And our school system is designed to discourage that.
 
 [01:16:46] Art Bell:  
 Well, you said you said Wayne, and this gets a little deep. There's something I call the quickening. Events seem to be accelerating, and political, social, economic-every arena you look at, events are accelerating at a very fast pace, and we're not going in a very good direction. You were in aviation. My analogy is: the old days. I love this one. I've been using it for about a week now. Remember, in The High and the Mighty, they'd get halfway across the Pacific, and a little red light will come on and say "point of no return." In other words, you'd use up all the fuel. You could only go forward. You couldn't go back to your takeoff point. And I think that, in a lot of ways, humanity's little red light came on here not so long ago.

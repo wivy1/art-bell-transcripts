@@ -2144,7 +2144,7 @@ I got two quick points to mention.
 All right.
 
 [02:14:12] Caller 36:  
-One,
+One, you know that-
 
 [02:14:16] Art Bell:  
 First of all, turn your radio off.

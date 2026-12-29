@@ -680,7 +680,13 @@ If Yellowstone should go off, I would say that we would be in an ice age in a ma
 Weeks. Explain if the caldera there let go. What would happen if Yellowstone let go? What would happen?
 
 [01:18:17] Robert Felix:  
-Oh well, for one thing, Yellowstone. The last major eruption was like 640,000 years ago, and at a magnetic reversal, by the way. But during that, when that happened, they the volcanic ash in eastern Nebraska ended up being 7 feet deep. I mean, scientists now that have done excavations, it was 7 feet deep, and there would have a volcanic eruption that size. There would be 12 to 14 inches of volcanic ash on the Gulf Coast.
+Oh well, for one thing, Yellowstone. The last major eruption was like 640,000 years ago,
+
+[01:18:25] Art Bell:  
+Mm-hmm.
+
+[01:18:25] Robert Felix:  
+and at a magnetic reversal, by the way. But during that, when that happened, they the volcanic ash in eastern Nebraska ended up being 7 feet deep. I mean, scientists now that have done excavations, it was 7 feet deep, and there would have a volcanic eruption that size. There would be 12 to 14 inches of volcanic ash on the Gulf Coast.
 
 [01:18:54] Art Bell:  
 Sounds like Vesuvius.
@@ -692,7 +698,13 @@ Oh, it would be the worst volcanic eruption since Toba of 75,000 years ago. Now,
 What are the indications now at Yellowstone? What are we seeing? What are the warning signs right now?
 
 [01:19:53] Robert Felix:  
-Well, one of the big ones is that the land in around Yellowstone since 1923 has risen 29 inches, and that is as that has risen as much as most active volcanoes. So you know when Mount St. Helens exploded, there was the bulge that happened first.
+Well, one of the big ones is that the land in around Yellowstone since 1923 has risen 29 inches,
+
+[01:20:02] Art Bell:  
+Huh.
+
+[01:20:03] Robert Felix:  
+and that is as that has risen as much as most active volcanoes. So you know when Mount St. Helens exploded, there was the bulge that happened first.
 
 [01:20:13] Art Bell:  
 Yes,
@@ -1094,7 +1106,13 @@ Okay, and if you could, if you ever watched a top as it spins, you've noticed th
 Right.
 
 [01:43:38] Robert Felix:  
-If you could look at the Earth from space, you'd see that just like a spinning top, the Earth's axis of rotation tilts, and the Earth's axis of rotation constantly moves in a circle, just like that top does. And that circular movement, that's what's called precession, and it takes about 23,000 years to make that full circle. So, if you could stick a put a long stick through our axis of rotation, long enough to reach into the heavens, you'd see that stick right now would point towards the star Polaris, and that's why it's called a pole star because the North Pole points toward it. But 12,000 years from now, it'll point toward a different star. It'll point toward Vega, and 23,000 years from now, it'll point toward Polaris again. Well, that's precession, and that ice ages match that cycle. Increases in volcanic activity match that cycle. Increases in flood activity match that cycle, and I that is that precession is what I believe is causing these earthly changes, and that's why we're seeing the increase in volcanic activity.
+If you could look at the Earth from space, you'd see that just like a spinning top, the Earth's axis of rotation tilts, and the Earth's axis of rotation constantly moves in a circle, just like that top does. And that circular movement, that's what's called precession, and it takes about 23,000 years to make that full circle. So, if you could stick a put a long stick through our axis of rotation, long enough to reach into the heavens, you'd see that stick right now would point towards the star Polaris, and that's why it's called a pole star because the North Pole points toward it. But
+
+[01:44:17] Art Bell:  
+Right.
+
+[01:44:18] Robert Felix:  
+12,000 years from now, it'll point toward a different star. It'll point toward Vega, and 23,000 years from now, it'll point toward Polaris again. Well, that's precession, and that ice ages match that cycle. Increases in volcanic activity match that cycle. Increases in flood activity match that cycle, and I that is that precession is what I believe is causing these earthly changes, and that's why we're seeing the increase in volcanic activity.
 
 [01:44:53] Art Bell:  
 That's fascinating. So the precession in the amount of tilt there is in the Earth. That's what we're saying, right?
@@ -2165,7 +2183,13 @@ I was just going to say that in my short lifetime of thirty one, I've seen both 
 I know, I know, it's been incredible.
 
 [02:45:39] Caller 17:  
-So I've seen both extremes, and I kind of think that we live in an area south of the north of the equator, where we get you know equal like when you put the balance right between left and right of the cold and hot, and yet these are extremes for us. The big weather we had in '94, we had a terrible big winter storm.
+So I've seen both extremes, and I kind of think that we live in an area south of the north of the equator, where we get you know equal like when you put the balance right between left and right of the cold and hot, and yet these are extremes for us.
+
+[02:46:00] Art Bell:  
+Mm-hmm.
+
+[02:46:01] Caller 17:  
+The big weather we had in '94, we had a terrible big winter storm.
 
 [02:46:07] Art Bell:  
 Man, we can just go on and on describing the record weather, no joke and no joke. What's going on across the whole middle part of the country so far this year has been incredibly violent, incredibly violent. In fact, earlier tonight I switched the radio on and there was so much static on the radio that it was just like a lost cause. I mean, lightning strikes by the gazillions, and I looked at the lightning map, and the whole north central part of the United States is on fire with large cell thunderstorms-really serious weather. But you know something, Robert? We're not supposed to, as mortals, we're not supposed to really notice any weather cycles at all. The traditional teaching is in America and around the world that these events take place over much larger spans than we would ever notice anything occurring at all. It's ridiculous-thousands and thousands of years. That's the traditional teaching, right, Robert?

@@ -180,7 +180,7 @@ That's right. And we put three together, but then on the other side of the coin,
 Yeah, yeah, really. It's like they need three at a time up there or somewhere down.
 
 [00:26:56] Art Bell:  
-But they are doing research now about men and women who are married, who love each other dearly, and they seem to die within very short periods of time.
+But they are doing research now about men and women who are married, who love each other dearly, and they seem to die within very short periods of time. They're doing s-
 
 [00:27:06] Caller 2 (John):  
 Now that's whether they're old or young?

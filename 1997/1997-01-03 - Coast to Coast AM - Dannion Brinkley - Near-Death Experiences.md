@@ -2814,10 +2814,10 @@ Thank you.
 Thanks for listening to Art, and thanks for calling.
 
 [03:47:11] Art Bell:  
-All right. East of the Rockies, you're on the air with Dannion Brinkley.
+All right. East of the Rockies, you're on the air with Dannion Brinkley. Hi.
 
 [03:47:13] Caller 19:  
-Hi. Hi. Please don't cut me off. Why not life after life, Dr. Brinkley, instead of-
+Yes, hi. Please don't cut me off. Why not life after life, Dr. Brinkley, instead of-
 
 [03:47:18] Dannion Brinkley:  
 No, Dannion Brinkley.

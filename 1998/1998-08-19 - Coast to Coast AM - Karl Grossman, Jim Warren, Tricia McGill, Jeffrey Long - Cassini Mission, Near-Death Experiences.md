@@ -2219,10 +2219,16 @@ And actually, she had two experiences. If you have time to hear them.
 Well, that can be a long. What is the point of the question?
 
 [02:33:19] Caller 1 (Judy):  
-Well, I just wanted to ask them between the two experiences the difference because one experience she had, she was in the hospital and she had shingles, and we were in protective environment, and she told me that she had floated up above her body and she could look down and she could see me and she could see her body lying on the bed, but she was just like up on the ceiling.
+Well, I just wanted to ask them between the two experiences the difference because one experience she had, she was in the hospital and she had shingles, and we were in protective environment, and she told me that she had floated up above her body and she could look down and she could see me and she could see her body lying on the bed, but
+
+[02:33:44] Art Bell:  
+Okay.
+
+[02:33:44] Caller 1 (Judy):  
+she was just like up on the ceiling.
 
 [02:33:45] Art Bell:  
-Yes,
+Yes, and?
 
 [02:33:47] Caller 1 (Judy):  
 And the next experience she had, she was in the hospital toward the latter part of her life. It was the last, well, within the last three months of her death, prior to her death.
@@ -2273,7 +2279,19 @@ Yes, exactly correct. I would agree.
 But she didn't really suggest, other than the scream and the physical, whatever happened, that there was negative spiritual event either time.
 
 [02:35:22] Tricia McGill:  
-What it sounded like to me is the OBE occurred in the first event because she was not in any real what I would call severe threat of bodily death, or at least she did not perceive herself to be in that threat. So that's an OBE. The second one sounds more like she had a full-blown NDE. She got to the part where she was talking to the being of light. Yes. So that is an NDE. I hope that clarifies that. Jeff, can you add anything?
+What it sounded like to me is the OBE occurred in the first event because she was not in any real what I would call severe threat of bodily death, or at least she did not perceive herself to be in that threat. So that's an OBE. The second one sounds more like she had a full-blown NDE.
+
+[02:35:45] Art Bell:  
+Yeah.
+
+[02:35:45] Tricia McGill:  
+If she got to the part where she was talking to the being of light,
+
+[02:35:50] Art Bell:  
+Yes.
+
+[02:35:50] Tricia McGill:  
+so that is an NDE. I hope that clarifies that. Jeff, can you add anything?
 
 [02:35:53] Jeffrey Long:  
 No, I agree. That's I agree with that. Although you know, if by our definition of NDE, it's a lucid experience associated with consciousness apart from the body, with associated with actual or threatened imminent death, and you'd have to know more about that first experience to know if that met our definition.

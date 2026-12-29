@@ -319,7 +319,13 @@ Murders, yeah, murders. What a and I agree with you. I totally agree with you. A
 Maybe they're looking for God in places that He is not.
 
 [00:32:32] Caller 3:  
-Right, and they just that's where they proceed it from, and their ideas, and so I just ignore them. They don't bother me at all. But you know, I to him a reader, a writer. Yes, I wrote you a letter. Probably the only one who ever wrote you a letter. But anyway, I something just doesn't make sense to me. This madman, who is arrogant and probably too smart for his own good.
+Right, and they just that's where they perceive it from, and their ideas, and so I just ignore them. They don't bother me at all. But you know, I too am a reader and a writer.
+
+[00:32:44] Art Bell:  
+Yes.
+
+[00:32:44] Caller 3:  
+Yes, I wrote you a letter. Probably the only one who ever wrote you a letter. But anyway, I something just doesn't make sense to me. This madman, who is arrogant and probably too smart for his own good.
 
 [00:32:57] Art Bell:  
 Okay, I wonder if he is a madman. That's a good question for me.
@@ -1880,7 +1886,7 @@ You should try In the Wet. It's about Australian outback. There are two seasons.
 I'll give it a shot. Wildcard line. You're on the air with David Hagberg. Hi.
 
 [02:44:49] Caller 16 (John):  
-Yes, Art and David. This is John from Goodwin, Minnesota. I agree with everyone, Art, that's called in so far, both the peaceniks and the warriors actually, but none of them have really been, I think, balanced or comprehensive. The terrorists are like a crazy man in a public square with a gun. You know, it's already killed somebody. Put it down, or you know, we've got a shootout. I think we should also go after, besides Osama, Saddam Hussein, his palaces, his military, and then give Sudan an ultimatum. You know, let us in to take apart your biological and chemical weapons factories or you're dead meat as well. On the other hand, I mean, Strieber's the key, and John Hogue's the interpreter of Nostradamus. I think are right. I think we have to do a better job of sharing the wealth and spilling the secrets on the extraterrestrials, or we're going to eventually lose this war.
+Yes, Art and David. This is John from Goodwin, Minnesota. I agree with everyone, Art, that's called in so far, both the peaceniks and the warriors actually, but none of them have really been, I think, balanced or comprehensive. The terrorists are like a crazy man in a public square with a gun. You know, it's already killed somebody. Put it down, or you know, we've got to shoot you. I think we should also go after, besides Osama, Saddam Hussein, his palaces, his military, and then give Sudan an ultimatum. You know, let us in to take apart your biological and chemical weapons factories or you're dead meat as well. On the other hand, I mean, Strieber's the key, and John Hogue's the interpreter of Nostradamus. I think are right. I think we have to do a better job of sharing the wealth and spilling the secrets on the extraterrestrials, or we're going to eventually lose this war.
 
 [02:45:35] Art Bell:  
 All right.

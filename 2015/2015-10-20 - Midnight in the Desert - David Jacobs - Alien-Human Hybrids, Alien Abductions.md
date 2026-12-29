@@ -1093,10 +1093,16 @@ Hello, sir.
 I've got a great insight here.
 
 [02:00:53] Art Bell:  
-Yeah, you're not connecting well, so stay close to the mic.
+Okay, you're not-
+
+[02:00:54] Caller 9 (Mike):  
+Uh-
+
+[02:00:54] Art Bell:  
+Connecting well, so stay close to the mic.
 
 [02:00:57] Caller 9 (Mike):  
-Okay. My, your mind forgets when you sleep.
+Okay. My, um, your mind forgets when you sleep. Things-
 
 [02:01:02] Art Bell:  
 I'm sorry, Mike. I'm not going to be able to hold the call. I appreciate the effort, but you're just not making it.

@@ -690,13 +690,13 @@ And then that we have- You hear that? There's the first beep.
 Yeah.
 
 [00:37:37] Peter Gersten:  
-You can't- How can somebody call me while I'm talking to you? I don't understand the mentality of some people. Don't they realize I'm talking to you on the phone?
+You can't- How can somebody call me while I'm talking to you? I don't understand the mentality of some people. Don't they realize I'm talking to you on the phone? It's wild, huh?
 
-[00:37:45] Art Bell:  
-It's wild, huh? Yeah. Well, it's the world.
+[00:37:46] Art Bell:  
+Yeah. Well, it's the world.
 
 [00:37:48] Peter Gersten:  
-So you can subscribe to the newsletter "CAUS and Effect" by once again either calling me, going to the website, writing. It's $15 a year, not a month, not a day, but a year, $15. It's well worth it. It's going to be the highlights of the CAUS updates, the monthly highlight CAUS updates.
+Right. So you can subscribe to the newsletter "CAUS and Effect" by once again either calling me, going to the website, writing. It's $15 a year, not a month, not a day, but a year, $15. It's well worth it. It's going to be the highlights of the CAUS updates, the monthly highlight CAUS updates.
 
 [00:38:07] Art Bell:  
 Yeah, it's like a dollar something a month.
@@ -1827,7 +1827,13 @@ Hello, Mike. Next to me in Amargosa.
 Yep. Studying the source of consciousness has been my primary interest for the past 24 years. And prior to moving here, I was studying with some sages in Santa Cruz. And prior to that, I was studying with a sage in India. And when I leave here, that's what I'll be doing: studying with sages. And I wanted to say something about using one's mind to discriminate between that which can actually heal humans and spiritual entertainment, which cannot heal humans.
 
 [02:22:08] Art Bell:  
-All right. Oh, that's such a good point. I've got a break coming up. Can you hold through the break? All right, we'll get directly back to you following the break. So sorry to hear about Terence. This is Coast to Coast AM.
+All right. Oh, that's such a good point. I've got a break coming up. Can you hold through the break?
+
+[02:22:13] Caller 5 (Mike):  
+Sure.
+
+[02:22:14] Art Bell:  
+All right, we'll get directly back to you following the break. So sorry to hear about Terence. This is Coast to Coast AM.
 
 [02:24:07] Art Bell:  
 Doctor Jeffrey Mishlove is my guest this morning. Good morning, everybody. Kind of a shadow over everything on the news of Terence McKenna. We'll get back to Doctor Mishlove and a fascinating question for him from the caller we've still got on the line in just a moment. And back now to Doctor Mishlove and our guest. Doctor, are you there?

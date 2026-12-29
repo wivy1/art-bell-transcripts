@@ -265,10 +265,10 @@ Absolutely.
 Art, intuitively, you knew the truth. It's always trust yourself. You are right on the money, and yes, we radically differ in that area. But by using the HU technique, because it's such a high vibration at a physics level, as well as a sacred name for God, by using the HU, it provides automatic protection and invocation of your own spiritual guides. So you're automatically protected.
 
 [00:36:27] Michael Sebastian:  
-But can you get into trouble when you are out of the body and traveling in other dimensions? Absolutely, there are things out there that can freeze the soul, literally, that are so dark. Just like
+But can you get into trouble when you are out of the body and traveling in other dimensions? Absolutely, there are things out there that can freeze the soul, literally, that are so dark. Just like here-
 
 [00:36:39] Art Bell:  
-Freeze. Wait wait a minute. Let's stop at that phrase right there. Freeze the soul.
+Excuse me? Freeze- Wait wait a minute. Let's stop at that phrase right there. Freeze the soul.
 
 [00:36:44] Michael Sebastian:  
 Freeze the soul.

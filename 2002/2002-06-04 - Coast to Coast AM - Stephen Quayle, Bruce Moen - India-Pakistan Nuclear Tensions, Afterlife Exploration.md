@@ -761,9 +761,9 @@ If they deal with the standard psychiatric methods of treating it, that unfortun
 I see. So proceed with caution. Is that a fair statement?
 
 [01:01:08] Bruce Moen:  
-Yes. And and suppose I
+Yes. And-
 
-[01:01:11] Art Bell:  
+[01:01:10] Art Bell:  
 Suppose I were to tell you, I think that I believe you, that this can be done, but that I don't particularly want to talk to the dead. I have enough trouble with the living, frankly, and I'm not so sure that I actually want to talk to the dead, although I have a, I'm driven to try and understand if it's real or not, like everybody is, and so that might drive me to it, but I'm not compelled to talk to the dead.
 
 [01:01:45] Bruce Moen:  
@@ -1025,10 +1025,10 @@ Because you're then sitting in your own home waiting for this fellow to come in,
 Well, but how do you kill someone who's already dead?
 
 [01:18:43] Bruce Moen:  
-Well. it to say, it happens. Of course, they pop right back up again. But a little more with the story, because I do want to
+Well, suffice it to say, it happens. Of course, they pop right back up again. But a little more with this story, because I do want to-
 
-[01:18:53] Art Bell:  
-Go right ahead.
+[01:18:52] Art Bell:  
+Yeah, go right ahead.
 
 [01:18:55] Bruce Moen:  
 So he decided to run counter, innocent sucker. And as the when the day came that he knew he was going to have to go through with it, he again realized the futility of this, of where he was living and what he was doing, and decided he wasn't going to go through with it. He sat in his home, waiting for the person to come in. And when the person broke into the house, he snapped on the lights and revealed that he knew that he was playing innocent sucker. And he said, "Look, there's my most precious thing. Just take it and get out." And he said the next thing that happened was like somebody sort of spit him out of somewhere, and he found himself floating in complete blackness.

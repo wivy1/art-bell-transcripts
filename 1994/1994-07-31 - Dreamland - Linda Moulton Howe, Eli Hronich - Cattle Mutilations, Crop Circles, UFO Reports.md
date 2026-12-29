@@ -1256,10 +1256,10 @@ Yeah, I- would you do me a favor and repeat that quote by Neil Armstrong and the
 Well, it was about two weeks ago, Danny, at the White House while they were celebrating the 25th anniversary of Apollo.
 
 [01:55:54] Caller 17 (Danny):  
-I see. Could you repeat that? I'm - I want to try to write it down.
+I see. Could you repeat that? I'm - I want to try to write it down. And I've got about three-quarters of it.
 
-[01:56:01] Art Bell:  
-All right. About three-quarters of it. All right. It is very short. Quote, “There are great ideas undiscovered, breakthroughs available to those who can remove one of truth's protective layers. There are places to go beyond belief.” Neil Armstrong, just about two weeks ago.
+[01:56:00] Art Bell:  
+All right. All right. It is very short. Quote, “There are great ideas undiscovered, breakthroughs available to those who can remove one of truth's protective layers. There are places to go beyond belief.” Neil Armstrong, just about two weeks ago.
 
 On the wild card, or on the toll-free line, you're on the air with Linda Moulton Howe. Hello.
 

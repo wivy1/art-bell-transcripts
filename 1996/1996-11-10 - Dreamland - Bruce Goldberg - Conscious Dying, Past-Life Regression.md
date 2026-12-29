@@ -1175,16 +1175,16 @@ Well, my point was, though, a lot of people have passed on in their sleep, somet
 Right?
 
 [01:04:02] Art Bell:  
-And along came this horrible thing, and I detached from my body, and I went to this place, and I wasn't going to die, but I was traveling out of body, and somebody snapped my ethereal cord,
+And along came this horrible thing, and I detached from my body, and I went to this place, and I wasn't going to die, but I was traveling out of body, and somebody snapped my, my ethereal cord,
 
 [01:04:14] Bruce Goldberg:  
 Okay,
 
 [01:04:14] Art Bell:  
-And away I went like a balloon. Right,
+And away I went like a, a balloon set loose.
 
 [01:04:16] Bruce Goldberg:  
-Lucy, but I have spoken to thousands of them whose superconscious minds have subconscious out-of-body experiences, and so have my patients. And now no one has ever described that, even in crib death. I had a woman whose baby died of crib death, which you know what that is-unknown cause. The baby just dies.
+Right. You see, but Art, I have spoken to thousands of them whose superconscious minds have subconscious out-of-body experiences, and so have my patients. And now no one has ever described that, even in crib death. I had a woman whose baby died of crib death, which you know what that is-unknown cause. The baby just dies.
 
 [01:04:30] Art Bell:  
 Sure. Sure.

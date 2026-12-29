@@ -913,10 +913,16 @@ And they're entangled, and they're also tuned into the same broadcast, and that'
 That's right.
 
 [01:56:13] Bruce Lipton:  
-And basically, it says why the cells and the individual at distances respond to each other because both the cell and that individual are using the same coded antennas, receiving essentially the same broadcast. And the broadcast is not localized; it's throughout the globe. So that wherever the cells are, they're going to instantaneously download what the other cells are experiencing in their environment.
+And basically, it says why the cells and the individual at distances respond to each other because both the cell and that individual are using the same coded antennas, receiving essentially the same broadcast. And the broadcast is not localized; it's throughout the globe. So that wherever the cells are, they're going to instantaneously download what the other cells are experiencing in their environment, no matter how far away.
 
 [01:56:38] Art Bell:  
-Throughout the globe and maybe, what, well beyond, maybe anywhere. Maybe time and space is simply not a barrier to this communication. But it's so far beyond my understanding.
+Throughout the globe and maybe, what, well beyond, maybe anywhere.
+
+[01:56:42] Bruce Lipton:  
+Absolutely.
+
+[01:56:42] Art Bell:  
+Maybe time and space is simply not a barrier to this communication. But it's so far beyond my understanding.
 
 [01:56:48] Bruce Lipton:  
 It's interesting because there's a great analogy that, to try to understand the relationship of a human on this planet and that energy that comes into it. The analogy is the Mariner. The Mariner we send that to Mars because we can't go to Mars, and we want to know what Mars, the experience of Mars would be. So we send up a device, and it doesn't even look like a human, right? But the reality is it is completely set up with all kinds of human detection systems, cameras to see what's going on, temperature receptors to read the temperature, taste receptors to read the composition of what's going on. All these things are ways that like a human would experience, and that information is gathered by the Mariner and sent back to an by an antenna to the guy at NASA. Now the guy at NASA is driving the vehicle, so he sends information to that vehicle via the antenna,
@@ -1315,13 +1321,13 @@ Okay, and it's exactly the issues that we were talking about. These beliefs are 
 Yeah.
 
 [02:44:53] Bruce Lipton:  
-So every one of those is a manifestation, which says the original program that you got during this abuse is running.
+So every one of those is a manifestation, which says the original program that you got during this abuse is running all the time.
 
 [02:44:59] Art Bell:  
 Yeah, that's clear, doctor. How does she stop it?
 
 [02:45:02] Bruce Lipton:  
-Well, there's a way of doing it. It's through energy psychology. There's a link on my website to a process called PSYCH-K. That's one of the number of them. So basically, what it is is a process where you identify the belief. You don't have to go back and experience it. You just have to say, "what is keeping me from going forward?" And then you check your system to see does it offer you a belief that you can get out of this or not? I mean, is you have to find what's your belief. What we already know where yours is in this point, it's still at this other level, this destructive belief. So then, in the energy psychology process, like part of like the PSYCH-K, is you get into a brain balanced state, which is it's a physical posture, it's a part of Brain Gym, NLP stuff. When you get into that, you get a balance of your right and left hemispheres, and because on our day-to-day lives we're either in our right or our left, it sort of goes back and forth during the day.
+Okay. Well, there's a way of doing it. It's through energy psychology. There's a link on my website to a process called PSYCH-K. That's one of the number of them. So basically, what it is is a process where you identify the belief. You don't have to go back and experience it. You just have to say, "what is keeping me from going forward?" And then you check your system to see does it offer you a belief that you can get out of this or not? I mean, is you have to find what's your belief. What we already know where yours is in this point, it's still at this other level, this destructive belief. So then, in the energy psychology process, like part of like the PSYCH-K, is you get into a brain balanced state, which is it's a physical posture, it's a part of Brain Gym, NLP stuff. When you get into that, you get a balance of your right and left hemispheres, and because on our day-to-day lives we're either in our right or our left, it sort of goes back and forth during the day.
 
 [02:45:54] Art Bell:  
 But I'm not clear on this: how this is achieved? Is it a process of - are you talking about a process of meditation of some kind?

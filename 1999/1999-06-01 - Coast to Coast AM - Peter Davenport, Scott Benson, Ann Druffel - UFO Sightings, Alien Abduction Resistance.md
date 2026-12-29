@@ -252,7 +252,7 @@ Yeah, yeah.
 How do you feel about it now? I had my own sighting, and when I had it, I was in shock, kind of a shock for a while, and then I began to think about it and talk about it with my wife. How did it register on your psyche?
 
 [00:17:08] Scott Benson:  
-Kind of. There was like this. Well, finally, I've seen you know something that I really can't identify, and it's- I don't know what it is, but it definitely fits the definition of UFO. It's unidentifiable in terms of my experience.
+Kind of. There was like this. Well, finally, I've seen you know something that I really can't identify, and it's- I don't know what it is, but it definitely fits the definition of UFO. It's unidentified in terms of my experience.
 
 [00:17:24] Art Bell:  
 After my experience, I said it's one of two things: it's either from out there,

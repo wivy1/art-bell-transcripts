@@ -4306,11 +4306,9 @@ All right. Thanks.
 All right. Take care, man.
 
 [03:12:32] Art Bell:  
-Yeah. I'll see you later. Curtis has really been going berserk lately, but only the people in New York and surrounding areas under- you know that. We had this thing going about an hour of air time, and I thought he was going to go to mornings. That's the last thing I heard, and I was going to go after his 5 a.m. hour. I thought, cool, here's a chance to get the final hour on the air. Yeah, well, east of the Rockies, you're on the air.
+Yeah. I'll see you later. Curtis has really been going berserk lately, but only the people in New York and surrounding areas under- you know that. We had this thing going about an hour of air time, and I thought he was going to go to mornings. That's the last thing I heard, and I was going to go after his 5 a.m. hour. I thought, cool, here's a chance to get the final hour on the air. Yeah, well, east of the Rockies, you're on the air. Hello.
 
 [03:13:04] Caller 46 (Cindy Lou):  
-Hello.
-
 Hello. Good morning, Art.
 
 [03:13:06] Art Bell:  

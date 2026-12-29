@@ -89,7 +89,13 @@ But I had carried that child, and it had lived within me, and I knew the child w
 Right.
 
 [00:27:45] Caller 3 (Bonnie):  
-I was blessed to have a physician who was kind enough to give my husband and I some time with the baby. And I had the experience that the doctors were trying to describe to this mother, you know, where there's certain movement and what have you. In our case, my son did not. But about 10 or 15 minutes, as we were holding him, and I looked at my husband and said, "Would you like to hold him?" And he shook his head. He was in such pain as we both were. And for one moment, that little baby opened his eyes and he looked at me.
+I was blessed to have a physician who was kind enough to give my husband and I some time with the baby. And I had the experience that the doctors were trying to describe to this mother, you know, where there's certain movement and what have you.
+
+[00:28:07] Art Bell:  
+Yes.
+
+[00:28:07] Caller 3 (Bonnie):  
+In our case, my son did not. But about 10 or 15 minutes, as we were holding him, and I looked at my husband and said, "Would you like to hold him?" And he shook his head. He was in such pain as we both were. And for one moment, that little baby opened his eyes and he looked at me.
 
 [00:28:33] Art Bell:  
 Oh my God!
@@ -602,7 +608,13 @@ Let's talk about magic for a moment. A lot of listeners are quite Christian, of 
 Well, magic has always been; it's on in every culture, across every continent, throughout the ages. And yes, it's real, and every person has the ability to tap into nature and the elements and to use its vibration and its forces to influence, to manipulate, and sometimes to change or to bring into the physical plane of existence a desired goal.
 
 [01:14:28] Art Bell:  
-What is the source of magic, Evelyn? I mean, is it God? It's God?
+What is the source of magic, Evelyn? I mean, is it-
+
+[01:14:33] Evelyn Paglini:  
+God.
+
+[01:14:34] Art Bell:  
+It's God?
 
 [01:14:34] Evelyn Paglini:  
 Yeah, God is the one that has provided us with nature and the elements, and
@@ -611,7 +623,13 @@ Yeah, God is the one that has provided us with nature and the elements, and
 So it's nature through God. God's at the one end, but it's nature because I know that in witchcraft you call on-
 
 [01:14:51] Evelyn Paglini:  
-I call on the elements like earth, air, wind, and fire, and I will call on the vibrations and the forces of natural plants and essential oils. Things. The I will use the psychology of color. I will color.
+I call on the elements like earth, air, wind, and fire,
+
+[01:14:55] Art Bell:  
+Mm-hmm.
+
+[01:14:56] Evelyn Paglini:  
+And I will call on the vibrations and the forces of natural plants and essential oils. Things. The I will use the psychology of color. I will color.
 
 [01:15:12] Art Bell:  
 Color has power.
@@ -641,7 +659,13 @@ And if you wanted to increase passion, you would use the color of red. If you wa
 What do you say to people who say, "Look, I'm a Christian. This is nonsense," you know. If you want change, pray to God. Don't light candles.
 
 [01:16:36] Evelyn Paglini:  
-Well, you are, and God has also provided all of nature, the herbs, and the essential oils that you use for protection or for attraction are given to us by whom? And so, why can we not tap into the repellent or the attraction of it and use it for ourselves, for our homes, for our-
+Well, you are, and God has also provided all of nature, the herbs, and the essential oils that you use for protection or for attraction are given to us by whom?
+
+[01:16:54] Art Bell:  
+Mm-hmm.
+
+[01:16:55] Evelyn Paglini:  
+And so, why can we not tap into the repellent or the attraction of it and use it for ourselves, for our homes, for our-
 
 [01:17:07] Art Bell:  
 Let's take love as an example. I've seen a number of movies about witchcraft where you know a spell is used to cause somebody to fall in love with somebody else, and it always seems to go wrong. In other words, they seem to they almost become a stalker of that person. They get so hooked on that person, they think they're so in love with that person that they can't stop. And we're on a break. We see. I don't watch the clock, Evelyn. When I get involved in something like this, it gets so wild. So we'll ask about this when we get back. But everybody's seen the movies where you know, Love Potion Number Nine or whatever is used, and then I suppose abused. Be right back.
@@ -1043,13 +1067,19 @@ Yes, it is, and it can definitely be used.
 I've seen a lot of studies, Evelyn. Not to get really off track here, but it does seem significantly less harmful than alcohol.
 
 [01:47:16] Evelyn Paglini:  
-Well, it's supposed to be extremely good for health. It's supposed to be good for individuals who have cancer, who have pain, who have nauseousness. And so
+Well, it's supposed to be extremely good for health. It's supposed to be good for individuals who have cancer, who have pain, who have nauseousness.
+
+[01:47:24] Art Bell:  
+Mm-hmm.
+
+[01:47:25] Evelyn Paglini:  
+And so
 
 [01:47:26] Art Bell:  
 Cataracts in the eyes, all kinds of uses. That's true.
 
 [01:47:29] Evelyn Paglini:  
-Glaucoma, absolutely.
+For glaucoma, absolutely.
 
 [01:47:31] Art Bell:  
 Right. Glaucoma, yes. So you know, there it is. And just in these difficult financial times, I was told that if it were legalized, it would provide about $500 billion. That was some years ago. Probably more now.
@@ -1570,7 +1600,13 @@ Any information you can give on that? Because I've been using that recently, and
 Unfortunately, I cannot, no, sir.
 
 [02:28:08] Art Bell:  
-Okay, Evelyn, is there any? You know, I've done shows over the years on out of body OBEs. Is there any danger in out-of-body experiences?
+Okay, Evelyn, is there any? You know, I've done shows over the years on out of body OBEs.
+
+[02:28:15] Evelyn Paglini:  
+Mm-hmm.
+
+[02:28:16] Art Bell:  
+Is there any danger in out-of-body experiences?
 
 [02:28:20] Evelyn Paglini:  
 Well, most of the time, people are going to be traveling to a specific destination. Sometimes they will go way out, but there is no real danger. You're always going to come back.
@@ -1600,7 +1636,13 @@ And so, therefore, you have already climbed the steps to make the next round bet
 Oh,
 
 [02:29:50] Evelyn Paglini:  
-You already know the answer. You just needed me to confirm it, Mary.
+You already know the answer.
+
+[02:29:52] Caller 18 (Mary):  
+Wow.
+
+[02:29:53] Evelyn Paglini:  
+You just needed me to confirm it, Mary.
 
 [02:29:55] Caller 18 (Mary):  
 I think you're right.

@@ -1261,7 +1261,13 @@ Okay. Here's the weird part. I went to the library. I got a textbook about geome
 Yes.
 
 [03:19:23] Caller 6 (John):  
-And on page 21, it's lesson four definitions. Decide which of the following statements are good definitions of the italicized words by determining whether or not their converses are true. If it's New Year's Day, then it's January one. That's an example, and then the answer is a good definition because if it's January first, first it's New Year's Day. And then right next to it, the following statement is a definition of extraterrestrial creature. An extraterrestrial creature is a being from a place other than the Earth. Then they have like the converse, inverse, and contrapositive of the statement. Okay. Well, the question is, you know, in the dream, the whatever they were beings were standing next to, I think what's this? What could be described as the symbol of New Year's Eve, which is you know where the ball drops on New Year's Eve. They were standing right next to that. Then in this book, these two references are side by side: New Year's Day and extraterrestrial creature.
+And on page 21, it's lesson four definitions. Decide which of the following statements are good definitions of the italicized words by determining whether or not their converses are true. If it's New Year's Day, then it's January one. That's an example, and then the answer is a good definition because if it's January first, first it's New Year's Day. And then right next to it, the following statement is a definition of extraterrestrial creature. An extraterrestrial creature is a being from a place other than the Earth. Then they have like the converse, inverse, and contrapositive of the statement.
+
+[03:20:09] Art Bell:  
+Mm-hmm.
+
+[03:20:10] Caller 6 (John):  
+Okay. Well, the question is, you know, in the dream, the whatever they were beings were standing next to, I think what's this? What could be described as the symbol of New Year's Eve, which is you know where the ball drops on New Year's Eve. They were standing right next to that. Then in this book, these two references are side by side: New Year's Day and extraterrestrial creature.
 
 [03:20:42] Art Bell:  
 Huh?

@@ -630,7 +630,25 @@ As Paul would call them.
 What did Saint Paul said that Lucifer can transform himself into an angel of light in order to deceive the believer?
 
 [00:48:43] Edward A. Dames:  
-I see, and with the angel of light. In fact, when in the early days when I researched many ways that we could use occult, formerly here for the Appalachian was the occult, occult techniques as intelligence collection tools. When I looked directly into the eyes of someone who was channeling something, you could see certain things, and I could see that I was being lied to. I could see that I was being told everything I wanted to be told. And in subsequent years, it was so accurate. Yes, and in subsequent years, after learning these techniques, I was able to really gain a complete appreciation for what these attachments were, the nature of them, and that became quite fascinating, and they are desperate to maintain that attachment, as you already know. Absolutely, absolutely. I found that out as attempting to research them, research these phenomena, various occult phenomena, as intelligence collection tools of all things.
+I see, and with the angel of light. In fact, when in the early days when I researched many ways that we could use occult, formerly here for the Appalachian was the occult, occult techniques as intelligence collection tools. When I looked directly into the eyes of someone who was channeling something, you could see certain things, and I could see that I was being lied to. I could see that I was being told everything I wanted to be told.
+
+[00:49:13] Malachi Martin:  
+I know.
+
+[00:49:13] Edward A. Dames:  
+And in subsequent years -
+
+[00:49:14] Malachi Martin:  
+I'm laughing because it's so accurate.
+
+[00:49:16] Edward A. Dames:  
+Yes. And in subsequent years, after learning these techniques, I was able to really gain a complete appreciation for what these attachments were, the nature of them, and that became quite fascinating, and they are desperate to maintain that attachment, as you already know.
+
+[00:49:36] Malachi Martin:  
+Absolutely, absolutely.
+
+[00:49:37] Edward A. Dames:  
+I found that out as attempting to research them, research these phenomena, various occult phenomena, as intelligence collection tools of all things.
 
 [00:49:49] Malachi Martin:  
 No, no, no. The connection is an obvious one to make. I can see it immediately. It's useful in the field of intelligence.
@@ -1452,7 +1470,13 @@ Never ceases.
 Okay, with respect then to marriage for priests as an option.
 
 [01:46:26] Malachi Martin:  
-Well, I'll tell you, if life goes on as it's going at the present moment. I do not see. Well, let me explain that. If the pressures continue to mount on this matter, and they are mounting every year, especially in America and Canada, if they continue to mount, I cannot see the authorities escaping the necessity of allowing the option of marriage. Why do I say that? Because if I took a poll tomorrow of the 280 bishops in the U.S. in the United States of America, and of the I don't know how many bishops there are in Canada. I suppose there are about 20 or 30 or 40. A majority would say, make it optional today, and they have said so. They have said so.
+Well, I'll tell you, if life goes on as it's going at the present moment. I do not see. Well, let me explain that. If the pressures continue to mount on this matter, and they are mounting every year, especially in America
+
+[01:46:42] Art Bell:  
+Yes.
+
+[01:46:43] Malachi Martin:  
+and Canada, if they continue to mount, I cannot see the authorities escaping the necessity of allowing the option of marriage. Why do I say that? Because if I took a poll tomorrow of the 280 bishops in the U.S. in the United States of America, and of the I don't know how many bishops there are in Canada. I suppose there are about 20 or 30 or 40. A majority would say, make it optional today, and they have said so. They have said so.
 
 [01:47:15] Art Bell:  
 Rome doesn't take a lot of polls, does it?
@@ -3274,7 +3298,25 @@ But the implication is that these Catholic times are coming to an end.
 Yeah.
 
 [02:48:15] Malachi Martin:  
-And Catholic times meant a period of time, roughly since the year 400 A.D. 325 to be exact, but 400 A.D. when Catholicism grew to be very important and integral to Western civilization. In fact, it created a Western civilization. That period is coming to an end because this civilization is no longer Christian, and is the Church itself is being marginalized, and sent into a new form of the catacombs. Now, the Pope was always first among equals, but he always had that little extra thing called the Petrine privilege, and that that I think is going to stay.
+And Catholic times meant a period of time, roughly since the year 400 A.D. 325 to be exact, but 400 A.D. when Catholicism grew to be very important and integral to Western civilization. In fact, it created a Western civilization.
+
+[02:48:32] Caller 14 (Joan):  
+Mm-hmm.
+
+[02:48:33] Malachi Martin:  
+That period is coming to an end because
+
+[02:48:34] Caller 14 (Joan):  
+Yeah.
+
+[02:48:34] Malachi Martin:  
+this civilization is no longer Christian, and is the Church itself is being marginalized,
+
+[02:48:40] Caller 14 (Joan):  
+Yeah.
+
+[02:48:40] Malachi Martin:  
+and sent into a new form of the catacombs. Now, the Pope was always first among equals, but he always had that little extra thing called the Petrine privilege, and that that I think is going to stay.
 
 [02:48:56] Caller 14 (Joan):  
 Yes.

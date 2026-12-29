@@ -1920,13 +1920,31 @@ Yeah. I. Your doctor, the physicist astronomer, made a statement about the Dr. B
 Yes.
 
 [01:31:41] Caller 25 (Phil):  
-He made a statement that before the Big Bang, there was there wasn't anything. There wasn't even light. No time. There wasn't any darkness because that would imply. Well, what
+He made a statement that before the Big Bang, there was there wasn't anything. There wasn't even light.
+
+[01:31:49] Art Bell:  
+No time.
+
+[01:31:49] Caller 25 (Phil):  
+Well, there wasn't any darkness because that would imply-
 
 [01:31:51] Art Bell:  
-He said was there was no time, literally.
+Well, what he said was there was no time, literally.
 
 [01:31:54] Caller 25 (Phil):  
-Okay, so there wasn't anything. That's Okay, so therefore that would be a contradiction of the laws of conservation of matter, which states matter cannot be created nor destroyed, but transformed into to another form. So which would imply that a supernatural force would be responsible for the bang to begin with.
+Okay, so there wasn't anything.
+
+[01:31:57] Art Bell:  
+That's right.
+
+[01:31:58] Caller 25 (Phil):  
+Right. Okay,
+
+[01:31:58] Art Bell:  
+Yes.
+
+[01:31:59] Caller 25 (Phil):  
+so therefore that would be a contradiction of the laws of conservation of matter, which states matter cannot be created nor destroyed, but transformed into to another form. So which would imply that a supernatural force would be responsible for the bang to begin with.
 
 [01:32:16] Art Bell:  
 Well, he seemed to have no problem with that.

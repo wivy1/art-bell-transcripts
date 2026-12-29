@@ -266,7 +266,13 @@ And there have been a million reports of cattle mutilations, 'ductions.
 Mm-hmm.
 
 [00:22:33] Art Bell:  
-And in almost every case, I mean, there have literally been hundreds of witnesses to cows going up in beams of light. So, maybe whether it's a person or a cow or whatever else they want, those reports seem fairly consistent. You know, the beam of light for transportation,
+And in almost every case, I mean, there have literally been hundreds of witnesses to cows going up in beams of light.
+
+[00:22:42] Michelle LaVigne:  
+Mm-hmm.
+
+[00:22:42] Art Bell:  
+So, maybe whether it's a person or a cow or whatever else they want, those reports seem fairly consistent. You know, the beam of light for transportation,
 
 [00:22:53] Michelle LaVigne:  
 Right?
@@ -314,7 +320,13 @@ Yeah, I have seen them.
 Those kinds of symbols?
 
 [00:24:34] Michelle LaVigne:  
-Not exactly. Those symbols are much more simple. The symbols on the beam are much more simple than the symbols that I'm that I've seen.
+Not exactly.
+
+[00:24:36] Art Bell:  
+Okay.
+
+[00:24:36] Michelle LaVigne:  
+Those symbols are much more simple. The symbols on the beam are much more simple than the symbols that I'm that I've seen.
 
 [00:24:44] Art Bell:  
 All right. Have you seen what are called? Well, you've seen Chinese characters,
@@ -1345,7 +1357,13 @@ No, no. As a matter of fact, they're very well formed naked women. That wasn't w
 Huh. Is impregnation always? Do you think an antiseptic sort of medical procedure, or is there ever sex involved?
 
 [01:25:44] Michelle LaVigne:  
-Well, first off, I'd like to separate the nakedness from the sex, okay? Because there is sex involved in some of the procedures. Often, abductees have their clothes removed, but it's not like orgy time, okay? It doesn't really connect. I mean, if you're naked and scared, you're not going to be
+Well, first off, I'd like to separate the nakedness from the sex, okay? Because there is sex involved in some of the procedures.
+
+[01:25:52] Art Bell:  
+Ah.
+
+[01:25:53] Michelle LaVigne:  
+Often, abductees have their clothes removed, but it's not like orgy time, okay? It doesn't really connect. I mean, if you're naked and scared, you're not going to be
 
 [01:26:03] Art Bell:  
 Naked and sensual.

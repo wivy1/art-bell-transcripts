@@ -209,10 +209,10 @@ Okay.
 That then makes it a ring current again, so it expands again.
 
 [00:18:47] Art Bell:  
-So it expands again,
+So it expands again.
 
-[00:18:48] Charles Cagle:  
-Back and forth between these two modes.
+[00:18:47] Charles Cagle:  
+So it oscillates back and forth between these two modes.
 
 [00:18:49] Art Bell:  
 An oscillation.

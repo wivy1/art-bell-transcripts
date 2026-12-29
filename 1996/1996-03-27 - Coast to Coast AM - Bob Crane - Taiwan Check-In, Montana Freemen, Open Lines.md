@@ -741,10 +741,10 @@ I would like to invite him to move to China because if he don't want to play by 
 Well, I can imagine that the people in this area, from what I've heard, and I'm trying to be objective about this, but from what I've heard, it's almost been like a sort of a reign of terror going on in this area.
 
 [01:02:12] Caller 4 (Barb):  
-And I haven't been you know around the Jordan area much at all, but that's what it sounds like, and it may not be a compound that these guys have going, but it you know looks can be deceiving. They could have a complete arsenal.
+And I haven't been you know around the Jordan area much at all, but that's what it sounds like, and it may not be a compound that these guys have going, but it you know looks can be deceiving. They could have a complete arsenal set up.
 
-[01:02:27] Art Bell:  
-Well, every report I've heard, Barb, says they're very well armed, armed to the teeth, that kind of thing, and I would believe it.
+[01:02:25] Art Bell:  
+Yeah, they can. Well, every report I've heard, Barb, says they're very well armed, armed to the teeth, that kind of thing, and I would believe it.
 
 [01:02:34] Caller 4 (Barb):  
 Oh, I believe it too, and I saw the primetime thing tonight, and frankly, what I saw the videotape, if it was actual footage, is frightening. It's frightening to think that people with this mentality actually live in this state.

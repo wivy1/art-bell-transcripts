@@ -629,7 +629,7 @@ That is about all I can say on the Gulf Breeze issue. I know there are other ver
 All right, and you're not looking back so much as you're looking at the present. In other words, getting reports from people and trying to figure out what's going on right now.
 
 [00:45:07] Peter Davenport:  
-That is correct. And while on that point, one thing I would say: we are one telephone line at present. We're in the process of expanding, and will hopefully have somewhere between 4 and 10 lines in the very near future, resource permitting. But the one policy we have to enforce, regretfully, is the telephone line is reserved for current sightings or sightings that are perhaps a day or two old.
+That is correct. And while on that point, one thing I would say: we are one telephone line at present. We're in the process of expanding, and will hopefully have somewhere between 4 and 10 lines in the very near future, resource permitting. But the one policy we have to enforce, regrettably, is the telephone line is reserved for current sightings or sightings that are perhaps a day or two old.
 
 [00:45:35] Art Bell:  
 Right.

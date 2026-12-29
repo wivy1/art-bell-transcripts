@@ -1265,7 +1265,7 @@ It is indeed yes. What if this process, whatever it would be, sucked the - I don
 I know.
 
 [01:08:26] Art Bell:  
-A galvanic skin response meter hooked up to talk out a patient's hot button, and then they hone in and grind off that button by harping on it until in quotes, "clear." And that was the word you used. So it's very much like that, isn't it?
+A galvanic skin response meter hooked up to talk out a patient's hot button, and then they home in and grind off that button by harping on it until in quotes, "clear." And that was the word you used. So it's very much like that, isn't it?
 
 [01:08:46] James V. Hardt:  
 Well, you could say that both a tricycle and a Ferrari are both transportation vehicles. In that sense, they're similar, but they're very, very different. In Scientology, the auditor receives the feedback and basically withholds it from the person. It's sort of a middleman.
@@ -1553,7 +1553,25 @@ I mean, there are scientists who claim, look, we can make people have NDEs. We c
 Well, no. It's a good question. But what I'm pleased to say is that it takes away some of the heat in the discussions between science and religion, and replaces it with understanding, and with love, and with data.
 
 [01:21:33] Art Bell:  
-I'm not sure it resolves the big question at all. You know, does it? The big question is: Is there really something after death? Are angels really an entity, or is all of this the product of a living, or nearly living human brain? And to what, how would you answer that?
+I'm not sure it resolves the big question at all.
+
+[01:21:37] James V. Hardt:  
+No.
+
+[01:21:38] Art Bell:  
+You know, does it? The big question is: Is there really something after death?
+
+[01:21:46] James V. Hardt:  
+Right.
+
+[01:21:46] Art Bell:  
+Are angels really an entity, or is all of this the product of a living, or nearly living human brain?
+
+[01:21:55] James V. Hardt:  
+Mm-hmm.
+
+[01:21:56] Art Bell:  
+And to what, how would you answer that?
 
 [01:22:00] James V. Hardt:  
 Well, I'd say one of the best ways is to do some exploration. Whether you do that through prayer or meditation, personal experience is the way in, in my view. And it's great to read and to you know hear stories about other people having profound spiritual or religious experiences. But I think the most important thing is for you to have the experiences yourself, because that way you go from believing into knowing, having a direct personal experience of the divine, which is the kind of thing that saints in both Christianity and yogis and Zen will speak about.
@@ -1616,7 +1634,13 @@ Well, that's an important thing, and I'm glad you returned to it.
 Okay.
 
 [01:25:18] James V. Hardt:  
-Because our experience has been that businessmen and women typically say that in the year after their training, they've had the most successful year of their life in their business and in their personal relationships. In fact, you can go to the website `biocybernaut.com` and there are testimonials there from businessmen and businesswomen saying exactly this thing.
+Because our experience has been that businessmen and women typically say that in the year after their training, they've had the most successful year of their life in their business and in their personal relationships.
+
+[01:25:31] Art Bell:  
+Mm-hmm.
+
+[01:25:31] James V. Hardt:  
+In fact, you can go to the website `biocybernaut.com` and there are testimonials there from businessmen and businesswomen saying exactly this thing.
 
 [01:25:39] Art Bell:  
 Well, if the success of your business, Doctor, depends on the ruthlessness with which you conduct your business -
@@ -2066,7 +2090,13 @@ Several times.
 Uh huh. And what exactly did you figure out from that? And how did you apply that then to what you're doing now?
 
 [01:52:23] James V. Hardt:  
-Well, I found out that there are major differences in the superconscious state of yogis than the superconscious state of Zen monks. In India, it's called samadhi, and in Japan, in the Zen tradition, it's called satori. Both are characterized by very high alpha, but with significant differences. A yogi in samadhi is gone to this world. You can bang cymbals in his ear, touch him with a branding iron, put his bucket in a- put his arm in a bucket of water for a half hour filled with ice. And his alpha just keeps going. It's like he's not there, and this goes along with the philosophy of yoga that all of four-dimensional space-time is an illusion, and there is a higher reality that you can get to with meditation.
+Well, I found out that there are major differences in the superconscious state of yogis than the superconscious state of Zen monks. In India, it's called samadhi,
+
+[01:52:34] Art Bell:  
+Uh-huh.
+
+[01:52:34] James V. Hardt:  
+and in Japan, in the Zen tradition, it's called satori. Both are characterized by very high alpha, but with significant differences. A yogi in samadhi is gone to this world. You can bang cymbals in his ear, touch him with a branding iron, put his bucket in a- put his arm in a bucket of water for a half hour filled with ice. And his alpha just keeps going. It's like he's not there, and this goes along with the philosophy of yoga that all of four-dimensional space-time is an illusion, and there is a higher reality that you can get to with meditation.
 
 [01:53:09] Art Bell:  
 When he's not there, doctor, where is he?
@@ -2399,7 +2429,13 @@ I'd recommend you know more like 9 or 10 hours of sleep. But if you have to, you
 Aren't you depleting your natural reserves and tempting fate to do such a thing?
 
 [02:05:58] James V. Hardt:  
-You know, if you are living in a high stress state and staying awake, it's different than if you're in a bliss state, staying awake. In terms of what it does to the body, I have on occasion gone into the chamber myself, having had like very little sleep, and connected with the alpha. And in half an hour, 40 minutes, it's like I had a whole night of sleep, and the energy is sustained.
+You know, if you are living in a high stress state
+
+[02:06:02] Art Bell:  
+Yeah.
+
+[02:06:03] James V. Hardt:  
+and staying awake, it's different than if you're in a bliss state, staying awake. In terms of what it does to the body, I have on occasion gone into the chamber myself, having had like very little sleep, and connected with the alpha. And in half an hour, 40 minutes, it's like I had a whole night of sleep, and the energy is sustained.
 
 [02:06:25] Art Bell:  
 Describe the chamber to me.

@@ -161,10 +161,10 @@ Well, the thing that bothers me. Let's look at it from a scientific standpoint. 
 Oh, you mean a single leg?
 
 [00:17:45] Ted Randall:  
-Well, no, just the bird sitting on the line. In other words, the bird is on the line. A little bit of capacitance,
+Well, no, just the bird sitting on the line. In other words, the bird is on the line.
 
-[00:17:50] Art Bell:  
-Yeah.
+[00:17:49] Art Bell:  
+A little bit of capacity, yeah.
 
 [00:17:50] Ted Randall:  
 Right. Okay. So let's suppose lightning hit the power line. Although we didn't, we had no cloud in the sky.

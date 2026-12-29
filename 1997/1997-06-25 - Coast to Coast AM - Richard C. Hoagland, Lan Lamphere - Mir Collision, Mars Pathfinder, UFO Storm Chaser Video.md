@@ -1253,13 +1253,13 @@ So I was very interesting. I can't wait to see what happens.
 Yes.
 
 [02:03:50] Caller 9:  
-All right.
+All right. Good morning.
 
 [02:03:51] Art Bell:  
-Good morning. Good. Good morning. Thank you very much. West of the Rockies, you're on the air.
+Good. Good morning. Thank you very much. West of the Rockies, you're on the air. Hi.
 
 [02:03:55] Caller 10 (Paula):  
-Hi. Hi, Art. This is Paula calling from KFRE territory.
+Hi, Art. This is Paula calling from KFRE territory.
 
 [02:03:59] Art Bell:  
 KFRE in Fresno.

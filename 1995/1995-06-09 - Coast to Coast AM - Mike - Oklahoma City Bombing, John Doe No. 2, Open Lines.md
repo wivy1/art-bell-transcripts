@@ -884,10 +884,10 @@ Craig, I'd rather not even comment on that. It's okay. It's a completely differe
 Okay, well, good work up there. Keep it up.
 
 [01:04:19] Art Bell:  
-All right, thank you very much. And we may have time for one more before the bottom of the hour. On the Wild Card line, you're on the air with Mike.
+All right, thank you very much. And we may have time for one more before the bottom of the hour. On the Wild Card line, you're on the air with Mike. Hi.
 
-[01:04:27] Caller 3:  
-Hi. Hi. My question is, does he know if there is a big American connection? In other words, was it an American and a foreign agent?
+[01:04:28] Caller 3:  
+Hi. My question is, does he know if there is a big American connection? In other words, was it an American and a foreign agent?
 
 [01:04:40] Art Bell:  
 All right. Yeah, that's good. Well, I guess the question's answered in a way. We already, or the FBI, I'm sure, already thinks they know about the American connection portion of it. What you're contending is that this individual, if he is John Doe number, would mean an international connection. So would that mean, Mike? Would you be willing to extend that and say that means it's some kind of joint operation?
@@ -2280,10 +2280,10 @@ So, as a talk show host, you make judgments. You're making judgments all the tim
 I am a gray, Art Bell.
 
 [02:37:14] Art Bell:  
-Beep. Well, you're you're gray, sir. You're gray, all right. Actually, sir, you're downright fuzzy. First-time caller line, you're on the air.
+Beep. Well, you're you're gray, sir. You're gray, all right. Actually, sir, you're downright fuzzy. First-time caller line, you're on the air. Hi.
 
-[02:37:25] Caller 26 (Charles):  
-Hi. Hi, Art Bell. This is Charles. I'm in Honolulu.
+[02:37:26] Caller 26 (Charles):  
+Hi, Art Bell. This is Charles. I'm in Honolulu.
 
 [02:37:28] Art Bell:  
 Hello, Charles.

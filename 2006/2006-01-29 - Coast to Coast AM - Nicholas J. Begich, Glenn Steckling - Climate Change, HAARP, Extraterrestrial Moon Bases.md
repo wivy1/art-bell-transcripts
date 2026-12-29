@@ -392,7 +392,25 @@ Yes.
 And it lists going back as far as 1870 lunar volcanoes, purple haze, part of the Plato crater of Plato glowing with light, small red glowing objects moving around the moon, luminescent areas around the crater Tycho, and it goes on for pages and pages and pages. So there clearly is some type of activity going on up there, and we talk about water on the moon. Already here in 1971, the news released that moon water was detected, and there seems to be a familiar reoccurring theme: that information comes out, it kind of fades away for 20, 30 years, and then the same information comes out as well, the same as regarding Mars. I have these articles as well.
 
 [00:44:30] Art Bell:  
-What about our own space program, Glenn? We sent men to the moon and men to the moon. Now, walk me through it a little bit. How do human beings go to the moon? Some of them remaining in orbit, circling the moon really closely, with a view like nobody's ever had. I mean, just a really good view. And then we had people walking on the moon itself. Now, granted, they might have only seen a tiny slice of what's up there, but surely, with the massive size of the things that you're talking about and others have talked about, they had to have seen them.
+What about our own space program, Glenn? We sent men to the moon
+
+[00:44:50] Glenn Steckling:  
+Mm-hmm.
+
+[00:44:50] Art Bell:  
+and men to the moon.
+
+[00:44:52] Glenn Steckling:  
+Mm-hmm.
+
+[00:44:53] Art Bell:  
+Now, walk me through it a little bit. How do human beings go to the moon? Some of them remaining in orbit, circling the moon really closely,
+
+[00:45:07] Glenn Steckling:  
+Mm-hmm.
+
+[00:45:08] Art Bell:  
+with a view like nobody's ever had. I mean, just a really good view. And then we had people walking on the moon itself. Now, granted, they might have only seen a tiny slice of what's up there, but surely, with the massive size of the things that you're talking about and others have talked about, they had to have seen them.
 
 [00:45:15] Glenn Steckling:  
 Well, let's look at some of the quotes here. You may be familiar with the astronaut and physicist Brian O'Leary.
@@ -485,7 +503,13 @@ The big question is by whom.
 Or rather, the fact that you think that I guess that they're relatively benign, and that you dismiss stories of people who have been taken against their will and had things done that they were not happy with. There are an awful lot of those stories for you to be in doubt of them.
 
 [00:55:05] Glenn Steckling:  
-Well, there's a great deal of those stories as well, and I also look at it from somewhat of the eye of Carl Sagan, whose name we all recognize, and you know, his quote was that if we take the percentages upon which this is being reported without some type of a critical eye, then hundreds of millions of people are taken, including your neighbors, and we're not noticing that happening. So we have a great deal of looking into that particular side. I'm not saying that everything is benign. I'm just saying that when you look at what is questioned officially and how information is disseminated and how it is collected, there is definitely a two tier level to this particular subject.
+Well, there's a great deal of those stories as well, and I also look at it from somewhat of the eye of Carl Sagan, whose name we all recognize, and he-
+
+[00:55:29] Art Bell:  
+Sure.
+
+[00:55:30] Glenn Steckling:  
+And you know, his quote was that if we take the percentages upon which this is being reported without some type of a critical eye, then hundreds of millions of people are taken, including your neighbors, and we're not noticing that happening. So we have a great deal of looking into that particular side. I'm not saying that everything is benign. I'm just saying that when you look at what is questioned officially and how information is disseminated and how it is collected, there is definitely a two tier level to this particular subject.
 
 [00:56:00] Art Bell:  
 Do you believe that these visitors, Glenn, are watching a genetic experiment that they began?
@@ -1710,10 +1734,7 @@ That's you.
 Yeah, I got - I'm the same person I called earlier. I guess.
 
 [02:23:53] Art Bell:  
-Oh no, no, no, no! You're only allowed to call once. That's a hard and fast rule. East of the Rockies, you're on the air with Glenn Steckling.
-
-[02:24:00] Art Bell:  
-Hi.
+Oh no, no, no, no! You're only allowed to call once. That's a hard and fast rule. East of the Rockies, you're on the air with Glenn Steckling. Hi.
 
 [02:24:01] Caller 11 (Ed):  
 Hello?
@@ -1797,10 +1818,7 @@ Well, there you have it. You've exactly answered my question. Isn't it easily ha
 That's how easily it's handled.
 
 [02:28:51] Art Bell:  
-All right, east of the Rockies, you're on the air with Glenn Steckling.
-
-[02:28:54] Art Bell:  
-Hello.
+All right, east of the Rockies, you're on the air with Glenn Steckling. Hello.
 
 [02:28:55] Caller 13:  
 Good morning, gentlemen.

@@ -670,7 +670,13 @@ It's a far forward technology. For example, I mean, if we're really really reall
 Yes.
 
 [00:59:53] Ronald Klatz:  
-Okay, we might be able to find some combination of nanotechnology and stem cells and DNA repair technology that would actually reset the cells of our body, that would eliminate disease cells and aberrant DNA as it's occurring, and keep our cells at a constant state of perpetual youth. Well, that's far forward technology, but you know, far forward technology today ain't 500 years. It ain't even 50 years. It's maybe 30, 35 years. Because-
+Okay, we might be able to find some combination of nanotechnology and stem cells and DNA repair technology
+
+[01:00:02] Art Bell:  
+Right.
+
+[01:00:02] Ronald Klatz:  
+That would actually reset the cells of our body, that would eliminate disease cells and aberrant DNA as it's occurring, and keep our cells at a constant state of perpetual youth. Well, that's far forward technology, but you know, far forward technology today ain't 500 years. It ain't even 50 years. It's maybe 30, 35 years. Because-
 
 [01:00:31] Art Bell:  
 And-
@@ -802,7 +808,13 @@ It's a guided missile with DNA in it,
 And it's fired right at the egg.
 
 [01:11:30] Ronald Klatz:  
-Yes. Yes. And you know, millions of them, you know, go, and only one, one lucky little sperm finds his way to the right place, and gets in there and deposits, you know, his DNA.
+Yes. Yes. And you know, millions of them, you know, go, and only one, one lucky little sperm finds his way to the right place,
+
+[01:11:40] Art Bell:  
+Uh-huh.
+
+[01:11:40] Ronald Klatz:  
+And gets in there and deposits, you know, his DNA.
 
 [01:11:45] Art Bell:  
 Yes.
@@ -868,7 +880,13 @@ Has a scarred heart.
 Yes.
 
 [01:14:34] Ronald Klatz:  
-And you know they had a clogged blood vessel, and they survived the heart attack, but now they have a diseased heart where part of their heart is now flaccid. It's not active, living muscle anymore.
+And you know they had a clogged blood vessel, and they survived the heart attack, but now they have a diseased heart where
+
+[01:14:42] Art Bell:  
+Sure.
+
+[01:14:42] Ronald Klatz:  
+Part of their heart is now flaccid. It's not active, living muscle anymore.
 
 [01:14:48] Art Bell:  
 Gotcha.
@@ -988,7 +1006,13 @@ Okay. Well, there are literally okay. How can I say this? There are three basic 
 All right.
 
 [01:19:44] Ronald Klatz:  
-But there, you know, the endoderm is the internal layer of our bodies. You know, our bodies are tubes within tubes. You know, when you think about it, you know your lungs are you know a set of tubes. Your gastrointestinal tract is a set of tubes. You know, your stomach is a tube.
+But there, you know, the endoderm is the internal layer of our bodies. You know, our bodies are tubes within tubes.
+
+[01:19:51] Art Bell:  
+Huh.
+
+[01:19:52] Ronald Klatz:  
+You know, when you think about it, you know your lungs are you know a set of tubes. Your gastrointestinal tract is a set of tubes. You know, your stomach is a tube.
 
 [01:20:02] Art Bell:  
 Yes.
@@ -1084,7 +1108,13 @@ They're growing fetuses all day long in glassware.
 Well, then what the hell's the problem?
 
 [01:24:14] Ronald Klatz:  
-Well, the problem is is that there are some people in positions of power who don't want to see this technology come to be
+Well, the problem is is that there are some people in positions of power
+
+[01:24:20] Art Bell:  
+Yes.
+
+[01:24:21] Ronald Klatz:  
+Who don't want to see this technology come to be
 
 [01:24:25] Art Bell:  
 Based on what and why? What with what motivation? Just lay it out.

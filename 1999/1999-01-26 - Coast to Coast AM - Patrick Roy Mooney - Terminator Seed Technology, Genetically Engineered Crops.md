@@ -735,7 +735,19 @@ Yeah, yeah. Well, they've only worked on insects, I think, so far. But their pat
 What? Wait a minute. Now to do what? I mean, supposing it worked on mammals, to accomplish what, Pat?
 
 [01:12:15] Patrick Roy Mooney:  
-Well, I mean, for medical purposes, there could be reasons to do it. In the case of insects, which is their primary target at this stage, it is to infect the larvae of a pest insect of some kind, boll weevils, for example, in cotton or something, and knowing that as the weevils mature and multiply, a certain virus would be spread to all of the other insects. Then they could then later spray their fields and with almost anything, and that whatever they've chosen to be the sort of the target spray, and the insects would die. And so, as an instance, that's kind of useful. It could be seen to be beneficial for the farmers to be able to use a relatively benign crop spray of some kind that would kill off an insect pest. What worries us is what, again, what happens if that spreads to other species?
+Well, I mean, for medical purposes, there could be reasons to do it. In the case of insects, which is their primary target at this stage, it is to infect the larvae of a pest insect of some kind, boll weevils, for example, in cotton or something, and knowing that as the weevils mature and multiply, a certain virus would be spread to all of the other insects.
+
+[01:12:38] Art Bell:  
+Mm-hmm.
+
+[01:12:39] Patrick Roy Mooney:  
+Then they could then later spray their fields and with almost anything, and that whatever they've chosen to be the sort of the target spray, and the insects would die.
+
+[01:12:50] Art Bell:  
+Mm-hmm.
+
+[01:12:51] Patrick Roy Mooney:  
+And so, in a sense, that's kind of useful. It could be seen to be beneficial for the farmers to be able to use a relatively benign crop spray of some kind that would kill off an insect pest. What worries us is what, again, what happens if that spreads to other species?
 
 [01:13:05] Art Bell:  
 Or goes wrong?
@@ -1134,7 +1146,7 @@ Well, yeah, biological warfare exactly is that that can happen with or without t
 Right?
 
 [01:38:18] Patrick Roy Mooney:  
-You know, have the farmers sort of carry in the field by spraying the seed with herbicides and causing a suicide sequence.
+Be able to have the farmers sort of commit hara-kiri in the field by spraying the seed with herbicides and causing a suicide sequence.
 
 [01:38:27] Art Bell:  
 One very- suicide sequence. God, that's a great phrase. Now, one dumb talk show host question: Are they sure the suicide sequence, as you call it, will be initiated the same way? Have they tested it against every known thing that might be dropped on it?
@@ -1845,10 +1857,19 @@ And I have some additional information on problems they're having with genetical
 Yes,
 
 [02:22:05] Caller 19 (Arnie):  
-And these are problems that they're having right now. For example, they brought out a seed several years ago that a farmer plants in his field, and then when it grows, the weeds, of course, grow with it. And they genetically engineered this plant so that the farmer could spray the field, and the spray would kill all the weeds but leave the crop. Now that sounds like a good thing to have happen. And now they're having problems. And I'll take you through a brief farming sequence so you understand. Now, when the farmer harvests this crop, the threshing machine, the combine, will always throw a small percentage of the seed back out in the straw and that sort of thing. It's just bound to happen. Now, what happens the next year? The farmer grows, plants a different type of crop in his crop rotation. But you know what grows up on a volunteer basis is this seed that grows in his new crop. Now, when he sprays that crop, he can't kill it because it's been genetically altered to resist the spraying. So you see, they're already having problems with that genetically altered seed. Now, one of their solutions that scares me is that they want to bring this suicide seed, this terminator seed, in, so that the seed does not grow again the next year on a volunteer basis.
+And these are problems that they're having right now. For example, they brought out a seed several years ago that a farmer plants in his field, and then when it grows, the weeds, of course, grow with it. And they genetically engineered this plant so that the farmer could spray the field, and the spray would kill all the weeds but leave the crop. Now that sounds like a good thing to have happen. And now they're having problems. And I'll take you through a brief farming sequence so you understand. Now, when the farmer harvests this crop, the threshing machine, the combine, will always throw a small percentage of the seed back out in the straw and that sort of thing. It's just bound to happen. Now, what happens the next year? The farmer grows, plants a different type of crop in his crop rotation. But you know what grows up on a volunteer basis is this seed that grows in his new crop. Now, when he sprays that crop, he can't kill it
 
 [02:23:10] Art Bell:  
-Mm. Mm-hmm.
+Mm.
+
+[02:23:10] Caller 19 (Arnie):  
+because it's been genetically altered to resist the spraying.
+
+[02:23:14] Art Bell:  
+Mm-hmm.
+
+[02:23:15] Caller 19 (Arnie):  
+So you see, they're already having problems with that genetically altered seed. Now, one of their solutions that scares me is that they want to bring this suicide seed, this terminator seed, in, so that the seed does not grow again the next year on a volunteer basis.
 
 [02:23:30] Art Bell:  
 That's correct, yeah.
@@ -3076,7 +3097,7 @@ Called This Hour Has 22 Minutes.
 Yes,
 
 [03:25:37] Caller 33 (Jonathan):  
-And they
+And they have a-
 
 [03:25:38] Art Bell:  
 Are they making fun of me?

@@ -496,7 +496,7 @@ And I wondered what the heck was going on there. So I observed that there was a 
 Let me understand. Since you didn't know you were about to be levitating things, what were you trying to do with the experiment you were running that ended up doing this? I mean, what were you trying to accomplish?
 
 [00:54:44] John Hutchison:  
-I was basically having fun, basically observing the lighting effects of Tesla machinery. I was trying to get that famous cubic yard of lit up material that Tesla did with his disruptive discharge.
+I was basically having fun. Basically obser- Yes, Art, I know. Observing the lighting effects of Tesla machinery. I was trying to get that famous cubic yard of lit up material that Tesla did with his disruptive discharge.
 
 [00:55:02] Art Bell:  
 Okay, this I can understand. You know, like trying to have fun. Watch what I can do, Mom.

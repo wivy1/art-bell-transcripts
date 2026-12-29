@@ -86,7 +86,7 @@ But I'm not absconding.
 Further proving my point.
 
 [00:13:19] Kevin Mitnick:  
-So so anyway, so Woz was the technical guy behind this, and he actually you know learned from Draper. Actually, Draper and Woz met, and he was able to actually build one of the boxes. I was actually showed it to me in 2000 when we did a documentary together called "The History of Hacking." And then Jobs had the idea. Well, how can you know?
+So so anyway, so Woz was the technical guy behind this, and he actually you know learned from Draper. Actually, Draper and Woz met, and he was able to actually build one of the boxes. Woz actually showed it to me in 2000 when we did a documentary together called "The History of Hacking." And then Jobs had the idea. Well, how can you know?
 
 [00:13:40] Art Bell:  
 I should notify you, buddy. I'm sorry to interrupt, but you're dropping a packet every now and then.
@@ -428,7 +428,7 @@ Story. So I was arrested.
 All right. So this was your first brush with the FBI.
 
 [00:34:30] Kevin Mitnick:  
-First brush.
+Yeah, first, first brush, right?
 
 [00:34:31] Art Bell:  
 Okay, all right.
@@ -1040,13 +1040,19 @@ I don't know. I really don't know. You know. Again, I'm skeptical because I know
 Right.
 
 [01:10:59] Kevin Mitnick:  
-There were some documents in there that that showed that Sony's internal security wasn't really up to par. And mind you, the CEO Michael Lynton of Sony Pictures, his domain password to get his email like remotely, like
+There were some documents in there that that showed that Sony's internal security wasn't really up to par. And mind you, the CEO Michael Lynton of Sony Pictures, his domain password to get his email like remotely, like, like-
 
 [01:11:19] Art Bell:  
-Don't give it out. Yeah,
+Don't give it out.
+
+[01:11:19] Kevin Mitnick:  
+And the login-
+
+[01:11:20] Art Bell:  
+You know, don't give it-
 
 [01:11:21] Kevin Mitnick:  
-Don't. I can give it to you. It's changed. It was Sony S O N Y M L, which is his initials followed by a three.
+Well, I can give it to you. It's changed. It was Sony S O N Y M L, which is his initials followed by a three.
 
 [01:11:29] Art Bell:  
 Oh no!

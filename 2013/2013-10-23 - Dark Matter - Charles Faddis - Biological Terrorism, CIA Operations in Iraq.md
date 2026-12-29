@@ -1169,7 +1169,7 @@ A guy with a button.
 There'll be a guy with a button and whatever he needs to eat and drink in a bucket to relieve himself, and he'll ride with the thing, and then he'll press the plunger, and boom, and you know, it'll go off on the docks in Long Beach, or go off on the docks in Jersey, or go off in New York Harbor, and just imagine the event. I mean, no matter what the casualties are, catastrophic.
 
 [03:11:19] Art Bell:  
-I'm afraid I can't imagine, and it might occur before anything was even checked. Not that they get to check that many containers, but why wait for that?
+I'm afraid I can imagine, and it might occur before anything was even checked. Not that they get to check that many containers, but why wait for that?
 
 [03:11:30] Charles Faddis:  
 Yeah,

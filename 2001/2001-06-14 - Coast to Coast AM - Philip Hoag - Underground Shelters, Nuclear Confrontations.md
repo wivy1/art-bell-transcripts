@@ -1766,7 +1766,7 @@ Yeah, Whiskey Six Oscar Bravo Bravo.
 That's me. Yes, good evening. What can I do for you, sir?
 
 [02:13:32] Caller 11:  
-What have you heard any more about them developing abilities to detect their stealth aircraft? I've heard a whole bunch of shouting in the past about that.
+What have you heard any more about them developing abilities to detect our stealth aircraft? I've heard a whole bunch of shouting in the past about that.
 
 [02:13:46] Art Bell:  
 Well, I don't know. By them, I take it you mean the Russians, the Chinese, or a, quote, enemy. I don't know. I heard that the B-2 bomber is not stealthy at all. It's supposed to be, but it didn't work out that way. Somehow, it's quite well seen on radar. The F-117, no. I would imagine, you know, the F-117 has been around for a while. I would imagine the Russians and the Chinese have probably figured out a way to detect that aircraft, but I don't know that for sure. I know that other countries like Iraq have not, and so they should really think hard before they do things because they can't see us coming. West of the Rockies, you're on the air.

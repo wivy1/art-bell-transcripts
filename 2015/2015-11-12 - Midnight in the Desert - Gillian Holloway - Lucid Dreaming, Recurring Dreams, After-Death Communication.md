@@ -181,7 +181,13 @@ Oh, you are. You're asleep. Yeah.
 Okay. You're asleep. You start having a dream, but somehow you manage to come to full current awareness, contemporary awareness of everything. Could you open your eyes if you wanted to during this dream?
 
 [00:18:46] Gillian Holloway:  
-Well, that's not typical. But they have had people in the sleep laboratories that can give a signal to the researchers, and they're having that rapid eye movement like your cat does when she's dreaming.
+Well, that's not typical.
+
+[00:18:49] Art Bell:  
+Okay.
+
+[00:18:49] Gillian Holloway:  
+But they have had people in the sleep laboratories that can give a signal to the researchers, and they're having that rapid eye movement like your cat does when she's dreaming.
 
 [00:19:01] Art Bell:  
 Oh yes,
@@ -615,7 +621,13 @@ Well, not the technology, not the electronic devices so much. That's. I mean, I'
 Got it. All right. Well, you've got the important part covered.
 
 [00:45:35] Art Bell:  
-My guest is Dr. Gillian Holloway. She is a dream interpreter. She is an expert on a lot of aspects of dreaming, lucid dreaming, OBEs, all kinds of things. So we're just into all kinds of really neat discussions about dreams. And there's about 15 people on my lines right now. Honestly, folks, hold tight. We'll probably get to you around the bottom of the hour, or maybe a little before. But I have questions, and I have Gillian. So, Doctor, here's another question for you. You mentioned falling dreams, right? And that we always wake up before we hit the ground, right?
+My guest is Dr. Gillian Holloway. She is a dream interpreter. She is an expert on a lot of aspects of dreaming, lucid dreaming, OBEs, all kinds of things. So we're just into all kinds of really neat discussions about dreams. And there's about 15 people on my lines right now. Honestly, folks, hold tight. We'll probably get to you around the bottom of the hour, or maybe a little before. But I have questions, and I have Gillian. So, Doctor, here's another question for you. You mentioned falling dreams, right?
+
+[00:46:18] Gillian Holloway:  
+Mm-hmm.
+
+[00:46:18] Art Bell:  
+And that we always wake up before we hit the ground, right?
 
 [00:46:21] Gillian Holloway:  
 Well, more commonly than not, yeah.
@@ -1157,7 +1169,19 @@ Jazmunda, proceed.
 Okay. So I have never had a lucid dream. That every time I do, every time I'm aware that I'm dreaming, I suddenly wake up. And I was telling Art that the craziest and most wildest and intense dreams I've ever had were when I was using a nicotine patch. And so I said that obviously this is there's some chemical way to achieve this state. These nicotine patch induced dreams are quite wild and quite intense and feel like they go on forever. So, is there anything to that? Is there some chemical aspect of this that will cause that?
 
 [01:25:34] Gillian Holloway:  
-Oh yeah, absolutely, absolutely. I hear a lot of stories about nicotine patches and also the nicotine, the pills that people take to get off smoking. The stop smoking medications are great producers of wild dreams. Yes. Yeah.
+Oh yeah, absolutely, absolutely. I hear a lot of stories about nicotine patches and also the nicotine, the pills that people take to get off smoking.
+
+[01:25:44] Art Bell:  
+Mm-hmm.
+
+[01:25:44] Gillian Holloway:  
+The stop smoking medications are great producers of wild dreams.
+
+[01:25:51] Art Bell:  
+Oh, yes.
+
+[01:25:52] Gillian Holloway:  
+Yeah.
 
 [01:25:53] Art Bell:  
 Yes, they are. And I tried it for a while, and boy, oh boy, do you dream! Holy mackerel! In fact, that's in their ad, you know, for the product that you will have some pretty wild dreams. So, Jaz is right. Is there anything that you recommend pharmaceutically that will enhance your dreams, other than nicotine patches and stop smoking stuff?
@@ -1873,7 +1897,13 @@ Why does it have anything to do with it?
 We are not sure.
 
 [02:08:39] Art Bell:  
-We don't know so much about the brain. I guess we don't know. Out of the country again with Alex somewhere. Hello, Alex. Hello, Alex. Going once.
+We don't know so much about the brain.
+
+[02:08:41] Gillian Holloway:  
+Yeah.
+
+[02:08:41] Art Bell:  
+I guess we don't know. Out of the country again with Alex somewhere. Hello, Alex. Hello, Alex. Going once.
 
 [02:08:51] Gillian Holloway:  
 Whoops.

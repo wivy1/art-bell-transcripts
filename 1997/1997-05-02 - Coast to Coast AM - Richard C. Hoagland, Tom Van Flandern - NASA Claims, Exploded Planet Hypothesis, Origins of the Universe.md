@@ -176,13 +176,16 @@ It is important that we know that planets can blow up.
 Well, the obvious question then is, how the hell do they blow up?
 
 [00:15:21] Art Bell:  
+Right.
+
+[00:15:21] Richard C. Hoagland:  
 What makes them blow up?
 
 [00:15:23] Art Bell:  
-Yes, very good question. And
+Yes, very good question.
 
 [00:15:25] Richard C. Hoagland:  
-The one of the main drawbacks, one of the main arguments against Van Flandern, since he's been putting this forward in the scientific literature, has been at many conferences. People will come up and they'll say, "you know, Tom, you really got a nice idea, but come on, there's no energy source. We don't know of any way to blow a planet up."
+And the ma- one of the main drawbacks, one of the main arguments against Van Flandern, since he's been putting this forward in the scientific literature, has been at many conferences. People will come up and they'll say, "you know, Tom, you really got a nice idea, but come on, there's no energy source. We don't know of any way to blow a planet up."
 
 [00:15:43] Art Bell:  
 Right,
@@ -1004,10 +1007,10 @@ No, it doesn't, Tom. All it requires is somebody at the top saying no to this pr
 Okay, that's what they said last night. They offered that up. They said, "Look, anything that big, that exciting, could no more be contained than the man in the moon." Well,
 
 [01:27:39] Richard C. Hoagland:  
-See, this is where it's very important to look at this STS-80 video, because if in fact it's not ice crystals but spaceships that we're
+See, this is where it's very important to look at this STS-80 video, because if in fact it's not ice crystals but spaceships that we're seeing,
 
 [01:27:48] Art Bell:  
-Seeing, yes,
+Yes.
 
 [01:27:48] Richard C. Hoagland:  
 And somebody in December wanted us to see the secret space program, and it's our stuff. It's not aliens. It's not ETs.
@@ -1546,8 +1549,18 @@ Well, that's not where I was going.
 Well, I know it isn't. What I was going to say is, but this is where I'm going. I want to ask Tom, Richard. Hold on a second. I want to ask Tom if he agrees that there is enough scientific validity to the geometry that you have explained, Richard, to make a compelling argument for high-resolution imaging or any other project to go there, do you agree with that, Tom?
 
 [02:03:57] Tom Van Flandern:  
-Yes, I do. I think that the case was available almost from the first time the face was noticed that we should take a look at that region in high resolution at the very next opportunity. But interestingly, although my opinion was the truth of the matter could go either way, artificial or natural, up through very recent months, your show and my last appearance as a guest of yours has influenced this matter considerably. We talked then about comet Hale-Bopp and the exploded planet hypothesis as the origin of comets. Right. And I mentioned that Mars was probably a satellite or moon of the planet that exploded 65 million years ago. And one of the evidences that that was the case, there are quite a few, was the evidence that the pole of Mars has undergone a rather extreme and sudden shift in the geological past, and that would have happened if a planet had exploded in its face, tipped the pole of Mars. Uh huh. 
+Yes, I do. I think that the case was available almost from the first time the face was noticed that we should take a look at that region in high resolution at the very next opportunity. But interestingly, although my opinion was the truth of the matter could go either way, artificial or natural, up through very recent months, your show and my last appearance as a guest of yours has influenced this matter considerably. We talked then about comet Hale-Bopp and the exploded planet hypothesis as the origin of comets. Right. And I mentioned that Mars was probably a satellite or moon of the planet that exploded 65 million years ago. And one of the evidences that that was the case, there are quite a few, was the evidence that the pole of Mars has undergone a rather extreme and sudden shift in the geological past, and that would have happened if a planet had exploded in its face,
 
+[02:05:05] Art Bell:  
+Uh-huh.
+
+[02:05:05] Tom Van Flandern:  
+Tipped the pole of Mars.
+
+[02:05:07] Art Bell:  
+Uh-huh.
+
+[02:05:07] Tom Van Flandern:  
 Well, one of your listeners wrote to me through the website and said, "Gee, what about Cydonia on Mars, the face, and so on?" He said, "If those things are artificial, then a civilization built them. If a civilization built them, maybe the explosion is what ended that civilization." He said, "With that line of thinking, he asked a very innocent question: Where was the face on Mars before the pole shifted?"
 
 [02:05:36] Art Bell:  
@@ -1590,10 +1603,10 @@ Yes.
 And another reason for a getting new pictures of Cydonia, and b getting better data on comets like Hale-Bopp.
 
 [02:07:45] Art Bell:  
-Well, what is more interesting on Mars than Cydonia from a scientific point of view right now? Anything? Not
+Well, what is more interesting on Mars than Cydonia from a scientific point of view right now? Anything?
 
 [02:07:53] Tom Van Flandern:  
-To I think the two of us.
+Not to, I think, the two of us. I think-
 
 [02:07:55] Richard C. Hoagland:  
 This is where it comes back to the politics, because what we're seeing happen with NASA is they're treating Europa now like a younger version of Cydonia.
@@ -1898,13 +1911,19 @@ No.
 It means they just have been told and they're part of the military. They're told you don't really want to know. There's a need to know. We have been living, boys and girls, in the national security state since 1947.
 
 [02:23:23] Art Bell:  
-Well, I
+Well, I don't-
 
-[02:23:23] Richard C. Hoagland:  
-Don't. You know, I
+[02:23:24] Richard C. Hoagland:  
+Didn't used to be that way.
 
-[02:23:25] Art Bell:  
-Don't. I don't argue with that. I know we are, and I know they keep secrets. They ought not.
+[02:23:24] Art Bell:  
+You know, I don't, I don't argue with that. I know we are,
+
+[02:23:26] Richard C. Hoagland:  
+So this is my point.
+
+[02:23:26] Art Bell:  
+And I know they keep secrets they ought not to keep.
 
 [02:23:29] Richard C. Hoagland:  
 This is my point. If we got the administrator, if Dan Goldin would actually, you know, want to come on and have an interesting, wide-open discussion, the last thing I'm going to accuse him of is knowing things that he doesn't know, because there's no reason that he would know.
@@ -2538,7 +2557,19 @@ In other words, would Dan Goldin find that to be a compelling question scientifi
 I mean, detail, please. Well, I'll tell you who found it to be a stunning anomaly that needed answers, and that was Gerry Soffen many years ago. After I, while I was writing monuments, we were doing the research. David Webb, member of the President's Space Commission, President Reagan's Space Commission, and Tom Van Flandern, who was at that time chair of the small group at the University of California in Berkeley, that was looking into doing the second phase of the investigation, and I had occasion to meet with the Viking project scientist Gerry Soffen in a hotel room in downtown Washington. And among other things, I showed him exactly that relationship, right? And he walked right up to the screen, and he was so profoundly intrigued and realized this was incredibly interesting and anomalous. And then he turned around and he invited me to give an invited presentation at the tenth anniversary Viking dinner in 1986.
 
 [03:02:11] Art Bell:  
-Well, they were going to hold. All right, so then this would a compelling presentation to make to the school. You would think. On the merits, on the science. On the merits, on the science. Yes, west of the Rockies, you're on the air with Richard C. Hoagland.
+Well, they were going to hold. All right, so then this would be a compelling presentation to make to the school.
+
+[03:02:17] Richard C. Hoagland:  
+You would think.
+
+[03:02:19] Art Bell:  
+You-
+
+[03:02:20] Richard C. Hoagland:  
+On the merits, on the science.
+
+[03:02:21] Art Bell:  
+On the merits, on the science. Yes, west of the Rockies, you're on the air with Richard C. Hoagland.
 
 [03:02:25] Caller 10 (Joseph):  
 Hi. Hi, this is Joseph from Honolulu.

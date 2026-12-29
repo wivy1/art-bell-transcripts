@@ -1589,7 +1589,7 @@ Absolutely.
 All right.
 
 [02:13:16] Michael Horn:  
-I'm trying to find. I had an email with their entire unedited correspondence. See to see their pictures. Do you want the link? I can tell it to you.
+I'm trying to find. I had an email with their entire unedited correspondence. Let's see, the- to see their pictures. Do you want the link? I can tell it to you.
 
 [02:13:27] Art Bell:  
 Well, it `iigwest.org` doesn't seem to be anything.

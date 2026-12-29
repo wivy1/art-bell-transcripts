@@ -265,7 +265,7 @@ Oh, I definitely will.
 All right.
 
 [00:31:03] Caller 3:  
-You're open.
+Keep an ear open.
 
 [00:31:04] Art Bell:  
 Thank you very much for the call. There are a lot of people doing this kind of thing out there, or claim to be. Scallion is one of the few, the very few, that I regard as the real McCoy, if there is such a thing. This is no doubt going to bring a million faxes to saying there is no real McCoy. Except the way the Bible says. Well, maybe that's right. But I find it difficult to ignore a hit rate of 87-point-something percent. And I've been watching now since we interviewed him about a year ago. Was it a year ago? More. About a year ago, I would guess very carefully, and I'm sorry, but I'm chilled every time I get the next report that underscores something he said. And the latest good chill came with Etna and Vesuvius, and he mentioned both of them. So, you know, as I said, take it for what- whatever you want, and/or disregard it. East of the Rockies, you're on the air. Hello.
@@ -969,7 +969,13 @@ Now I did say I would have put your photograph in it had you sent it. And you sa
 No, no, I didn't say that. I said I wouldn't want my picture in it.
 
 [00:58:08] Art Bell:  
-Oh, I wouldn't mind- you wouldn't. You wouldn't want to be in the lineup with the Conservative Nightmare and Charlie and Doc. They're in there.
+Oh!
+
+[00:58:10] Caller 11:  
+I wouldn't mind you quoting me in it.
+
+[00:58:10] Art Bell:  
+You mean you wouldn't want- you wouldn't want to be in the lineup with the Conservative Nightmare and Charlie and Doc. They're in there.
 
 [00:58:18] Caller 11:  
 There's too many right-wing nuts in this country. Somebody'd bump me off for the things I've said.
@@ -2034,7 +2040,13 @@ Well, let's see. I would say you're doing the right thing right now. I mean, oka
 Right.
 
 [01:50:28] Art Bell:  
-And then you get your first job, and then you sort of find out where your niche is and head in that direction. That's what I did. I was focused very, very, very early on. Got my ham license when I was 12. Mm-hmm. Moved from the technical area of radio into the talent side of radio. Pretty unusual thing to do, and that's where I've remained. And I was in music for a lot of years.
+And then you get your first job, and then you sort of find out where your niche is and head in that direction. That's what I did. I was focused very, very, very early on. Got my ham license when I was 12.
+
+[01:50:41] Caller 23:  
+Mm-hmm.
+
+[01:50:41] Art Bell:  
+Moved from the technical area of radio into the talent side of radio. Pretty unusual thing to do, and that's where I've remained. And I was in music for a lot of years.
 
 [01:50:54] Caller 23:  
 Mm-hmm.

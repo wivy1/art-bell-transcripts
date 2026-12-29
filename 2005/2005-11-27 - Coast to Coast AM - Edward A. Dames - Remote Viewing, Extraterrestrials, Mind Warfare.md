@@ -22,7 +22,13 @@ From the New Scientist, speaking of the little things, the New Scientist, a resp
 I think the big story is from Canada. My God, this is a monster story. Virtually, on the one hand, they're saying they are here, and we need to deal with them. And they are ethical, and they are moral, and they're good guys. That's one hell of an assumption, and that's one hell of a story. I mean, how could we not talk about this? How could we not? So, do you believe they're here? Should our military prepare to deal with them by putting weapons in space? Should weapons in space be just banned completely, or you know, I mean, what are the odds? This is really the key question. The last question is really the key question before we can answer the others. I think, what are the odds that they're our friends? Well, you know, this whole thing operates on the premise that they are, that they're ethical, advanced, and ethical, and maybe they are. But what if they're not? So until you can answer that question, I don't know how you can decide that our military should not have something up there with which to defend us. Normally, I mean, in most times, I would just be going with horror weapons in space. Good God! Of course not. But really, you know, you really have to consider the possibility that though the story may have accuracy in it, I'm not fully aware that we've determined that they're. Yeah, I know. Look, they're advanced, right? Thousands, if not millions, of years ahead of us, and so the natural inclination of people is to consider that these brutish acts that we conduct here on Earth and always have, you know, from Hitler and far far before Hitler and far after Hitler, is just the way of the world. We're a warrior kind of people. So I guess it's a natural assumption to think they're good little guys and wish us nothing but well. But what if that's not the case? First-time caller line, you are on the air.
 
 [00:22:00] Caller 1:  
-Hi. Good evening.
+Hi.
+
+[00:22:00] Art Bell:  
+Hi.
+
+[00:22:00] Caller 1:  
+Good evening.
 
 [00:22:01] Art Bell:  
 Good evening. Where are you?
@@ -451,10 +457,10 @@ So, hundreds of people may be dying in China of a disease that could kill every 
 Yeah, that's a nice distraction.
 
 [00:36:13] Art Bell:  
-It's a distraction. Okay, thanks for the call. It's a distraction. It's a distraction. Bad as it may be, one name given, and it is bad. I don't deny that. I'm just saying, keep it in perspective with the amount of press that it's received. My God, wildcard line, you're on the air.
+It's a distraction. Okay, thanks for the call. It's a distraction. It's a distraction. Bad as it may be, one name given, and it is bad. I don't deny that. I'm just saying, keep it in perspective with the amount of press that it's received. My God, wildcard line, you're on the air. Hi.
 
 [00:36:32] Caller 4 (Jeff):  
-Hi. Hello. This is Jeff from St. Louis, Missouri, KTRS.
+Hello. This is Jeff from St. Louis, Missouri, KTRS.
 
 [00:36:35] Art Bell:  
 Yo, Jeff.

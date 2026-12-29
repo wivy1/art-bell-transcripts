@@ -893,7 +893,13 @@ And she said, "Yeah." So she smelled them too.
 Right,
 
 [01:47:15] Caller 10 (Judy):  
-And I don't know if anyone's familiar with Highway 99, but there's in the center divider there's oleander bushes for quite a long ways. We were about an hour and a half south of Sacramento, and our first thought was that it was the oleander bushes that, for some reason, you know, we were able to smell them though we'd never been able to smell them before. So we rolled down the windows, thinking that you know, such an overpowering smell of flowers in the car, it would have to be amazing outside. So we rolled down the windows, and there was no smell coming from outside.
+And I don't know if anyone's familiar with Highway 99, but there's in the center divider there's oleander bushes for quite a long ways. We were about an hour and a half south of Sacramento, and our first thought was that it was the oleander bushes that, for some reason, you know, we were able to smell them though we'd never been able to smell them before.
+
+[01:47:39] Art Bell:  
+Mm-hmm.
+
+[01:47:41] Caller 10 (Judy):  
+So we rolled down the windows, thinking that you know, such an overpowering smell of flowers in the car, it would have to be amazing outside. So we rolled down the windows, and there was no smell coming from outside.
 
 [01:47:54] Art Bell:  
 What do you imagine you smelled?
@@ -1271,7 +1277,13 @@ Mm-hmm. That was yeah. That was rather disturbing.
 I'm not going to get over that for a while. At any rate, go right ahead, sir.
 
 [02:19:18] Caller 14 (Jeff):  
-Okay. Well, my ghost story. There was one night when I was laying in bed and it was dark, and I looked up and opened my eyes, and I saw this sort of green blob. Like it looked like sort of a gaseous cloud. That it had sort of the feel of as a presence, and it looked as though it was observing me. Even though I didn't have any eyes or anything, and just sort of had the feel of it was observing me. And probably one of the weirdest parts about it was it looked as though it was floating about 30 feet high, even though my ceiling was probably only about 12 feet high.
+Okay. Well, my ghost story. There was one night when I was laying in bed and it was dark, and I looked up and opened my eyes, and I saw this sort of green blob. Like it looked like sort of a gaseous cloud that it had sort of the feel of a, as a, a presence,
+
+[02:19:42] Art Bell:  
+Mm-hmm.
+
+[02:19:43] Caller 14 (Jeff):  
+and it looked as though it was observing me. Even though I didn't have any eyes or anything, and just sort of had the feel of it was observing me. And probably one of the weirdest parts about it was it looked as though it was floating about 30 feet high, even though my ceiling was probably only about 12 feet high.
 
 [02:20:06] Art Bell:  
 Not good.

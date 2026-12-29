@@ -1165,7 +1165,7 @@ Well, I recommend you go back and watch it. It's about a doctor seeking answers 
 Let's go to the phone. You're on the air. Hello.
 
 [01:38:49] Caller 10:  
-Hi, this is Colorado Springs. Just wanted to wish a happy Rosh Hashanah to all my Jewish friends, and I wanted to ask if maybe we could get some updates from Ronald while he goes underground.
+Hi, Art, this is Colorado Springs. Just wanted to wish a happy Rosh Hashanah to all my Jewish friends, and I wanted to ask if maybe we could get some updates from Ronald while he goes underground.
 
 [01:39:03] Art Bell:  
 You mean that he would call in as he's underground, waiting for the big one?
@@ -1219,7 +1219,7 @@ They're called numbers stations. Yes.
 What were those? Did they ever find out?
 
 [01:41:21] Art Bell:  
-Oh no. They are ways to communicate with agents in the field. You know, like CIA agents and other nations' agents; those numbered stations are there, and it all you hear is a girl going thirty-seven, sixty-four.
+Oh no. They are ways to communicate with agents in the field. You know, like CIA agents and other nations' agents; those numbered stations are there, and it all you hear is a girl going thirty-seven, sixty-four, seventeen.
 
 [01:41:42] Caller 11 (Steve):  
 Right, I remember hearing those.

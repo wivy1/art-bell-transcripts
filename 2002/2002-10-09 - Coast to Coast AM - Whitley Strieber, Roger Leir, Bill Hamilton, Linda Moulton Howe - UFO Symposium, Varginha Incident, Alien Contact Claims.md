@@ -1760,7 +1760,13 @@ Well, when I first got Linda on the phone here in the last segment, Whitley, I'v
 Yeah, no. I have talked with them both, but there is something that is different, even for someone like myself who spends so much time talking at great depth with people like Bill and with Dr. Leir. But when you realize that what you're listening to is going out to North America in a radio program, and that it is, can you imagine this show 10 years ago? I don't think it would have occurred, and would not have. Yeah, there is something about what happened tonight and what seems to keep unfolding, as if whether or not the government is ever going to be in a position to stand in front of microphones and say Yes, this is. We're not the only game in town here. It's happening, whether the government is stepping up to the plate or not. It is happening. It is unfolding, and it is unfolding through programs also like Coast to Coast and Dreamland.
 
 [02:41:31] Whitley Strieber:  
-And I saw the three parts of the message, and I realized because of the fact that the three people had never gotten together to build the message, and yet it was coherent. That it had to be real. In my opinion, this is the first time, right now on this radio program, that anyone has consciously communicated a message from another world, and I think that's what we did tonight.
+And I saw the three parts of the message, and I realized because of the fact that the three people had never gotten together to build the message,
+
+[02:41:44] Art Bell:  
+Right.
+
+[02:41:45] Whitley Strieber:  
+And yet it was coherent. That it had to be real. In my opinion, this is the first time, right now on this radio program, that anyone has consciously communicated a message from another world, and I think that's what we did tonight.
 
 [02:42:04] Linda Moulton Howe:  
 Well, you know, if I may add one footnote, kind of circling back right at the beginning of the program when you all were bringing up the Winchester Code, the-

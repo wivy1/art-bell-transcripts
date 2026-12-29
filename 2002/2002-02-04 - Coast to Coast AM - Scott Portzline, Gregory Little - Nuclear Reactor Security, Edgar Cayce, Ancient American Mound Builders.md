@@ -511,7 +511,19 @@ Yes,
 And rub them under there, and it will light up your entire bathroom as long as you are rubbing those crystals. It be, I don't know exactly what it is. It's refraction in the water or something, but it's phenomenal. The effect is just phenomenal.
 
 [00:34:23] Art Bell:  
-Well, again, there are in my mind, I saw two effects. I saw all kinds of sparks. I mean, not just a spark, but a lot of sparks. Number one, number ten, because I had a lot of rough edges. You know, these are raw crystals. Number two, though, I saw another light that I'm not. I cannot so easily define that went with it. Now, it could have been because of the nature of crystal, a reflection within the crystal. I'm not sure.
+Well, again, there are in my mind, I saw two effects. I saw all kinds of sparks. I mean, not just a spark, but a lot of sparks. Number one, number ten, because I had a lot of rough edges. You know,
+
+[00:34:34] Gregory Little:  
+Right.
+
+[00:34:34] Art Bell:  
+These are raw crystals.
+
+[00:34:35] Gregory Little:  
+Right.
+
+[00:34:36] Art Bell:  
+Number two, though, I saw another light that I'm not. I cannot so easily define that went with it. Now, it could have been because of the nature of crystal, a reflection within the crystal. I'm not sure.
 
 [00:34:50] Gregory Little:  
 I understand what you're saying. Actually, technically, those are not sparks. You, the reason you think they're sparks is because you can smell some of the crystal fracturing, and you can see little pieces of it. But those are actually just electrons pinging off, and when the crystal fractures, when itty bitty little microscopic fractures occur, electrons pop out, and there are little balls of light that are literally plasmas, which is the a it's air that takes on the electromagnetic force of the electrons. It doesn't last very long with a small crystal, but those are actually little tiny plasmas, electrically charged balls of air.

@@ -1024,14 +1024,14 @@ Happens to a lot of us, honey. It took
 [01:41:23] Dannion Brinkley:  
 180,000 volts to get me there.
 
-[01:41:28] Caller 3 (Barbara):  
-Mine wasn't as drastic as yours.
+[01:41:26] Caller 3 (Barbara):  
+Oh, yeah. Mine wasn't as drastic as yours.
 
 [01:41:30] Dannion Brinkley:  
-Yeah, thank God. Shows you're a lot smarter than me. Well,
+Yeah, thank God. Shows you're a lot smarter than me.
 
 [01:41:33] Caller 3 (Barbara):  
-It moved me around a little bit, but my question has to do with my kids. What is? I don't know what to tell. I don't know how to prepare my kids.
+Well, it moved me around a little bit, but my question has to do with my kids. What is? I don't know what to tell. I don't know how to prepare my kids.
 
 [01:41:42] Dannion Brinkley:  
 You let them be *Saved by the Light*. It's a good question. And you sit down and get your children involved. Say, "Hey, look, guys, there's a little moral decay going on around here, but it's the opening voice before a great spiritual awakening." The more information in one and two page paragraphs that a parent takes out and lays around the house. You know, look at Celestine Prophecy. Look at books and information that you put around the house that's just opening up their conscious. Put a couple of tabloids around. Get something that's short that they can read and look to touch a spiritual nature. Because the moment that those are ancient and powerful spiritual beings as surely as they are your children, and your job is to give them as much open access to what is spiritual. So in other words, that experience. No, don't underestimate their ability to. Absolutely not. They rolled in. They're here for the same reason you're here, sister. They're here because they come to prepare for series of events that will occur after 2004 to 2014, I don't really know what's going to be all of that, Barbara. See, I don't know, but I know up to 2004 what's going to be happening. But by the year 2009, '10, or '11, we will be in a spiritual position so unique and so unfathomable by us at this point that it's useless to think about it. It's dealing with every day. The more information that these kids have about spirituality, not morality, because they live in a world where all that's kind of been pushed aside.

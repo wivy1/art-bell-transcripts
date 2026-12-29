@@ -251,10 +251,16 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Well, Art, we'll be back in a few moments. Hello, I'm Ramona Bell, bringing you a short report from our friends over at the Alamo Ranch, who wanted to let us know that one of the ham operators here in town, near Charleston Park and Warren, lost half of their ham tower and also has a weather station that clocked a wind speed of 98 miles an hour. Now that is the scariest drive that I ever took leaving the house this afternoon, pretty close to noon, driving hard over to the station and having to stop twice on our way over there because the sand and dust was so bad that it literally just blacked out the road around us. And the scary part was not the stopping. The scary part is the oncoming traffic that did not stop and decided that they were going to outrace the wind. So that's my small pet peeve right now. There were loose horses out and about. There, and thank you very much, people who were out there trying to round them up for folks who might not have been home at the time or may not have been physically able to go on out and to round their animals up. So, you know, small bone to pick with you folks out there who want to out race this storm. Next time you might not be so lucky.
 
 [00:33:00] Art Bell:  
-Now, perfect, just what we want to hear tonight. The crack thunder. Actually, there was none. These were straight line winds, folks. 80, 90, maybe even as much as 98 miles an hour. They measured. That was an interesting report. On the local line, you're on the air.
+Now, perfect, just what we want to hear tonight. The crack thunder. Actually, there was none. These were straight line winds, folks. 80, 90, maybe even as much as 98 miles an hour. They measured. That was an interesting report. On the local line, you're on the air. Hi.
 
 [00:33:20] Caller 5:  
-Hi. Hi. I live on Lexus, just before you get to South Blagg.
+Hello?
+
+[00:33:20] Art Bell:  
+Hi.
+
+[00:33:21] Caller 5:  
+I live on Lexus, just before you get to South Blagg.
 
 [00:33:26] Art Bell:  
 Here in Pahrump, you mean?
@@ -395,7 +401,13 @@ In Utah? Oh well, yeah, I guess it would have passed through Utah, sir. But we'r
 Hi. Good morning.
 
 [00:36:47] Art Bell:  
-Yes, sir. Turn your radio off, please. In the background, if you would. Okay. We have a delay system here; it'd be confusing. Where are you located?
+Yes, sir. Turn your radio off, please. In the background, if you would.
+
+[00:36:52] Caller 7:  
+Okay.
+
+[00:36:52] Art Bell:  
+We have a delay system here; it'd be confusing. Where are you located?
 
 [00:36:56] Caller 7:  
 I'm at Pahrump Valley and-

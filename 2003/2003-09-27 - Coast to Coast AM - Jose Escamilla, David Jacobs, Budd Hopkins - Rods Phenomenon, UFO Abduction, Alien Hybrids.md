@@ -125,7 +125,7 @@ And I said, oh, that's a bug. That's a bird. That's a bug. That's a bird. I was 
 Yes, exactly, the same artifact became present.
 
 [00:15:22] Jose Escamilla:  
-It became present, but it wasn't an insect. It wasn't a bird. It was something else. So okay, maybe we did overstep something. But this, we've done tests. Believe me, Art, I've got stuff, and I'm, you know, I hurriedly put up a page right now. You can go on the website, and it says the insect theories. I've got footage up there that's pretty damning itself. I mean, it explains.
+It became present, but it wasn't an insect. It wasn't a bird. It was something else. So okay, maybe we did overstep something. But this, we've done tests. Believe me, Art, I've got stuff, and I'm, you know, I hurriedly put up a page right now. You can go on the website, and it says the insect theories. I've got footage up there that's pretty damning itself. I mean, it explains, okay-
 
 [00:15:44] Art Bell:  
 In what sense?
@@ -1549,7 +1549,7 @@ No, not that I recall. None of that. I don't even have any children in the real 
 I see. Do you think you have children elsewhere?
 
 [02:37:11] Caller 1 (Peggy):  
-I hope not.
+I hope not. I don't think so.
 
 [02:37:14] Art Bell:  
 When you hear people like Dr. David Jacobs and talk about what happens during these abductions, surely you must that must give you a case of the heebie-jeebies, because.
@@ -1822,13 +1822,25 @@ Yes.
 We look for experience.
 
 [02:47:09] Art Bell:  
-So that's what you do with your experience. You right. Oh my.
+So that's what you do with your experience. You sort of-
+
+[02:47:11] Caller 2 (Mary):  
+Right.
+
+[02:47:12] Art Bell:  
+Oh my.
 
 [02:47:13] Caller 2 (Mary):  
-And we we go to scripture. we
+And we go to scripture. We go to scripture.
 
 [02:47:15] Art Bell:  
-Got to go to scripture. We clearly understand that you do. That's
+Yes, yes, I clearly understand that you do.
+
+[02:47:17] Caller 2 (Mary):  
+Uh-huh.
+
+[02:47:18] Art Bell:  
+That's
 
 [02:47:19] Caller 2 (Mary):  
 That's, and we look we look for what the saints in the past have brought forth on how to deal with certain situations. And one of the ways that you do is you come to the tradition is is to do a lot of research on this.

@@ -551,7 +551,7 @@ Yes, and one would hope is I'm trying to set together in this book, Nostradamus:
 I think you believe that not only are those you're speaking of in the Middle East into self fulfillment, you also believe that the Israeli leaders and our leaders here in the U.S. are also into self fulfillment.
 
 [01:08:01] John Hogue:  
-It all yes, and the strange irony about this situation with Iran is that a circle is being coming back to full circle, the place where apocalyptic end time Armageddon battles were first conceived in religious thought. It was not in Judaism, but in ancient Zoroastrianism in the lands of Persia. And there are many Jewish scholars that I've been in contact with that that have made me aware of it since 1986 with my first book. That many of the things that are considered Jewish mysticism are actually dispensed from the Persians who liberated the Jews from Babylonia to go back after the captivity to rebuild Jerusalem and rebuild their kingdom. Many, many things were dispensed from the Persians that became amalgamated with Jewish mysticism. One of the key points was the idea of a final battle between good and evil, which is a Persian idea, and in a strange way, just as we see in industry, that America was often the inventor of great ideas in industry that other countries in the East actually adapt better into higher forms. Just like it's often been said, America invented it, the Japanese perfected it. In the same way, the Persians created the concept of apocalypse and a final battle. Judaism, which is the mother religion of Christianity and Islam, perfected the concept, and now we're seeing a closing of the circle back to the source, where Israel and Iran are at a hair's breadth from going to war. Israeli jets have been practicing flights from Tel Aviv or the region of Tel Aviv all the way to Gibraltar and back. It's about around a 2,000-mile journey, and they've been training their pilots for a long-distance attack, which may that's the same distance it would take to go through the Gulf of Aqaba, down the Red Sea, make a circuit towards the east around the Arabian Peninsula, in through the Strait of Hormuz to bomb Arak, Natanz, and Isfahan, the three major centers of the Iranian nuclear program.
+It all yes, and the strange irony about this situation with Iran is that a circle is being coming back to full circle, the place where apocalyptic end time Armageddon battles were first conceived in religious thought. It was not in Judaism, but in ancient Zoroastrianism in the lands of Persia. And there are many Jewish scholars that I've been in contact with that that have made me aware of it since 1986 with my first book. That many of the things that are considered Jewish mysticism are actually dispensed from the Persians who liberated the Jews from Babylonia to go back after the captivity to rebuild Jerusalem and rebuild their kingdom. Many, many things were dispensed from the Persians that became amalgamated with Jewish mysticism. One of the key points was the idea of a final battle between good and evil, which is a Persian idea, and in a strange way, just as we see in industry, that America was often the inventor of great ideas in industry that other countries in the East actually adapt better into higher forms. Just like it's often been said, America invented it, the Japanese perfected it. In the same way, the Persians created the concept of apocalypse and a final battle. Judaism, which is the mother religion of Christianity and Islam, perfected the concept, and now we're seeing a closing of the circle back to the source, where Israel and Iran are at a hair's breadth from going to war. Israel has been- Israeli jets have been practicing flights from Tel Aviv or the region of Tel Aviv all the way to Gibraltar and back. It's about around a 2,000-mile journey, and they've been training their pilots for a long-distance attack, which may that's the same distance it would take to go through the Gulf of Aqaba, down the Red Sea, make a circuit towards the east around the Arabian Peninsula, in through the Strait of Hormuz to bomb Arak, Natanz, and Isfahan, the three major centers of the Iranian nuclear program.
 
 [01:10:40] Art Bell:  
 Well, it wouldn't surprise me.
@@ -908,13 +908,13 @@ Okay.
 I hope he's wrong about the Hillary prediction.
 
 [02:03:41] Art Bell:  
-I
+I told you they'd win more.
 
 [02:03:42] Caller 9 (Treetop):  
-Told you they'd win more. Well.
+Anyway-
 
 [02:03:43] John Hogue:  
-Vote for Greenberg for me.
+Well, vote for Greenberg for me.
 
 [02:03:46] Art Bell:  
 Anyway, go ahead.

@@ -346,7 +346,7 @@ Well, it is a it's the question of the cart or the horse. Although the Book of R
 John, do you believe the Antichrist lives now?
 
 [00:46:01] John Hogue:  
-The Antichrist is, I see it is, is that which chooses not to grow, and I see the Messiah as the collective consciousness, the will to become human beings. I don't see it as personifications. I think that's where a lot of people may miss what's coming because. Jesus, who even quoted verbatim some of Buddha's ideas like doing to others what you haven't done to you, comes. It was totally not in the mainstream's agenda. And now what we have is people, collectively in the mainstream, expecting a Jesus Christ from 2,000 years ago to basically come again. And as all too predictable, the vast majority of people will miss the actual event because of their prejudice.
+The Antichrist, as I see it, is, is that which chooses not to grow, and I see the Messiah as the collective consciousness, the will to become human beings. I don't see it as personifications. I think that's where a lot of people may miss what's coming because. Jesus, who even quoted verbatim some of Buddha's ideas like doing to others what you haven't done to you, comes. It was totally not in the mainstream's agenda. And now what we have is people, collectively in the mainstream, expecting a Jesus Christ from 2,000 years ago to basically come again. And as all too predictable, the vast majority of people will miss the actual event because of their prejudice.
 
 [00:47:00] Art Bell:  
 East of the Rockies, you're on the air with John Hogue. Good evening.
@@ -722,10 +722,16 @@ Oh darn! All right, a missed opportunity, no doubt. All right, thank you very mu
 Yeah, it's Terry from Calgary. Just curious, Earlier, your guest mentioning some of the modern day prophets.
 
 [01:14:18] Art Bell:  
-Yes, you're Calgary, Alberta.
+Yes, you're Calgary, Alberta?
 
 [01:14:20] Caller 8 (Terry):  
-Yeah. Uh huh. Yeah, and I was just curious as to notice the avoidance of people that you've had in your show, like Gordon-Michael Scallion, Robert Ghost Wolf. Will folks hang up and listen to his comments most individually?
+Yeah.
+
+[01:14:21] Art Bell:  
+Uh-huh.
+
+[01:14:22] Caller 8 (Terry):  
+Yeah, and I was just curious as to notice the avoidance of people that you've had in your show, like Gordon-Michael Scallion, Robert Ghost Wolf. I'll just hang up and listen and see if there's any comments on those individuals. Thanks.
 
 [01:14:34] Art Bell:  
 All right, Gordon-Michael Scallion, Native American prophecy, that sort of thing. Do you look at that, John, along with everything else?

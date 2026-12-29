@@ -323,10 +323,10 @@ Yes.
 Did you say you did say KGB?
 
 [00:37:21] Frances Barwood:  
-Right.
+Right. And-
 
 [00:37:22] Art Bell:  
-And what would the KGB be doing here?
+What, what would the KGB be doing here?
 
 [00:37:24] Frances Barwood:  
 I have not a clue, and that I had to ask Bill Hamilton that and apparently going on right now in Denver is the Big Eight meeting. And tonight, Yeltsin came in. Okay, but that's in Denver. That's not here.

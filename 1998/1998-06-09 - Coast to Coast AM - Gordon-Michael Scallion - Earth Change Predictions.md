@@ -140,7 +140,7 @@ And so you know, a few hours later, I'm out and down the hall, and you know, my 
 Sure.
 
 [00:11:40] Gordon-Michael Scallion:  
-I did go, however, mostly because I had no other rational brains, and I really thought that I should tell him about this experience that I had in the hospital. And within 15 minutes of talking with him about my mother, my father, my sister, You know, my whole life, not once had he asked me, you know, where did this happen, what we, you know, there was no background about that. I mean, he immediately went back to my first conscious thought in life.
+I did go, however, mostly because I had no other rational experience, and I really thought that I should tell him about this experience that I had in the hospital. And within 15 minutes of talking with him about my mother, my father, my sister, You know, my whole life, not once had he asked me, you know, where did this happen, what we, you know, there was no background about that. I mean, he immediately went back to my first conscious thought in life.
 
 [00:12:15] Art Bell:  
 Presumption that something earlier in life caused this.
@@ -805,7 +805,7 @@ Yeah, it's area code 603.
 Okay, area code 603-256-6759. Is that number also good? You of course have a newsletter, which if
 
 [01:55:28] Gordon-Michael Scallion:  
-That's good for the for anything, the only thing that we ask is that our staff is so overburdened that we cannot answer a lot of questions, which is why we put it on the website. And we do have a catalog that we can send out that expounds everything, but we can't handle personal questions about you know safe places to live. And I wish I could, but last time I was on your show, which I think you said was about half of those stations as you have now.
+That's good for the for anything, the only thing that we ask is that our staff is so overburdened that we cannot answer a lot of questions, which is why we put it on the website. And we do have a catalog that we can send out that describes everything, but we can't handle personal questions about you know safe places to live. And I wish I could, but last time I was on your show, which I think you said was about half of those stations as you have now.
 
 [01:55:55] Art Bell:  
 That's right.

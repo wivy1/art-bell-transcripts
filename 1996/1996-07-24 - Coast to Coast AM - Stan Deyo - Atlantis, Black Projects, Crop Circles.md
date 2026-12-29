@@ -2286,13 +2286,19 @@ The network is up there, but if you want to write to me directly, write to you. 
 Just one minute.
 
 [02:16:23] Art Bell:  
-All right. Get that pen. Get that pencil. Get that paper.
+All right. Get that pen. Get that pencil. Get that paper. Get it in position.
 
 [02:16:27] Caller 33:  
-Gotcha.
+Gotcha. Go ahead.
 
-[02:16:27] Art Bell:  
-Go ahead. All right. Here we go. It's Art Bell, of course. Post Office Box,
+[02:16:28] Art Bell:  
+All right. Here we go. It's Art Bell, of course.
+
+[02:16:30] Caller 33:  
+Uh-huh.
+
+[02:16:31] Art Bell:  
+Post Office Box,
 
 [02:16:33] Caller 33:  
 Okay,
@@ -3339,16 +3345,16 @@ Oh, hi. All right. Yeah. With this crash, I think you know since it's in Atlanta
 The sir, sir, the crash was not in Atlanta.
 
 [02:52:43] Caller 48:  
-No, no, no, no. I mean
+No, no, no, no. I mean the Olympics are in Atlanta.
 
 [02:52:44] Art Bell:  
-The Olympics. Olympics are in Atlanta.
+The Olympics are in Atlanta.
 
 [02:52:46] Caller 48:  
-Yeah. So Ted Turner stands to lose a lot of money with his CNN, and then probably Ted Turner's you know filtering the news to the benefit of all his investments in the Olympics. Well, yeah,
+Yeah. So Ted Turner stands to lose a lot of money with his CNN, and then probably Ted Turner's you know filtering the news to the benefit of all his investments in the Olympics.
 
-[02:52:57] Art Bell:  
-But what about NBC and ABC and CBS?
+[02:52:56] Art Bell:  
+Well, yeah, but what about NBC and ABC and CBS?
 
 [02:53:01] Caller 48:  
 Well, like there's also probably ex President Carter and Andrew Young have tremendous pull too. Yeah.
@@ -4035,10 +4041,10 @@ It is! If you look at-
 The hell it is. Slavery is when they used to have chains around your feet.
 
 [03:12:28] Caller 55:  
-Okay, but I can't believe that you're not looking at this whole picture like this. You're just looking at yourself and saying that if I could do it, then anybody can do it. It
+Okay, but I can't believe that you're not looking at this whole picture like this. You're just looking at yourself and saying that if I could do it, then anybody can do it. It doesn't work that-
 
 [03:12:35] Art Bell:  
-Doesn't. I was trying to say you could do it.
+I was trying to say you could do it.
 
 [03:12:37] Caller 55:  
 I'm sorry.
@@ -4046,8 +4052,8 @@ I'm sorry.
 [03:12:38] Art Bell:  
 I was trying to say you could do it. I shifted the argument from me to you. You could do it.
 
-[03:12:43] Caller 55:  
-If we get to talk talk about our personal lives. I don't think we're going to see the whole picture of what's going on in the country.
+[03:12:42] Caller 55:  
+Okay, but I- If we get stuck- talk about our personal lives, I don't think we're going to see the whole picture of what's going on in the country.
 
 [03:12:49] Art Bell:  
 Okay. Well, you're right about that. I mean, I don't want to get stuck talking about just you or just me. So, look, hold on a minute now. Hello there. Are you on? You're on the air. Are you there?

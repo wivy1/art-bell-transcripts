@@ -1059,7 +1059,7 @@ What?
 That comes up in the course of it. The environmental impact statement, the actual summation of it is just a very short document. There's a very long document showing the testimony that was given in hearings in the very, very early stages. Yeah, those are concerns that were raised. They're certainly within that document. I think we cite part of that at least within the book. I don't believe we cite the portion with the flares. I think we cited the heating of the body temperature because we draw a lot of material from military records dealing with using radio frequency energy for doing that, deliberately doing that.
 
 [02:00:46] Caller 9:  
-Also, is wearing. In your book, do you also tell like where to find a copy of that? The one you were talking about, internal conflict, or.
+Also, I was wondering, in your book, do you also tell like where to find a copy of that? The one you were talking about, internal conflict, or.
 
 [02:00:53] Nicholas J. Begich:  
 Yeah, we footnote everything. There's 350 footnoted sources, so most of those are in the public domain, where you can go to libraries and get them the same way we did through interlibrary loan or through government libraries. So they're all well footnoted, so you can find any source that I've mentioned tonight that we've been talking about this issue.

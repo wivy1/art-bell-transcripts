@@ -3375,7 +3375,13 @@ If you like, I'll give you the office number and give it to you over the air. Th
 Well, don't do that. Fax it to me or send it to me.
 
 [02:43:21] Caller 41:  
-I don't have the fax. Don't have access to a fax. I'm not like a government employee who's calling on government time.
+I don't have the fax. Don't have access to a fax.
+
+[02:43:24] Art Bell:  
+Well-
+
+[02:43:24] Caller 41:  
+I'm not like a government employee who's calling on government time.
 
 [02:43:28] Art Bell:  
 All right, I'm going to bow out. We'll get it. Don't worry. I've got it. Go ahead, you two. Subject: Guns.

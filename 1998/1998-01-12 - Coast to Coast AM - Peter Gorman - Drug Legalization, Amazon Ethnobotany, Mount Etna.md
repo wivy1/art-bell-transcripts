@@ -1094,10 +1094,10 @@ Well, I was living in Alaska, Peter. Actually, broadcasting on KENI my affiliate
 Right.
 
 [01:43:05] Art Bell:  
-But for quite a period of time, marijuana was quite legal to grow and to use, and very few people that I know of, in fact none, died, nor went crazy, nor raped, or pillaged, nor plundered. So it was a pretty good experiment while it lasted. East of the Rockies, you're on the air with Peter Gorman.
+But for quite a period of time, marijuana was quite legal to grow and to use, and very few people that I know of, in fact none, died, nor went crazy, nor raped, or pillaged, nor plundered. So it was a pretty good experiment while it lasted. East of the Rockies, you're on the air with Peter Gorman. Hi.
 
-[01:43:25] Caller 8 (Alon):  
-Hi. Hey, Peter. This is Alon in Houston.
+[01:43:26] Caller 8 (Alon):  
+Hey, Art and Peter. This is Alon in Houston.
 
 [01:43:30] Art Bell:  
 Houston, all right.
@@ -1955,10 +1955,10 @@ You know,
 Flares. There was a crash retrieval case too. There was also residents that I've even had people who are in logging companies now, who were loggers back then and executives now, who claim to have almost gotten into fistfights with soldiers on the logging roads, not because they cared one bit about UFOs, but they wanted to go into the area to work and they were denied access.
 
 [02:43:29] Art Bell:  
-Uh-huh. I sincerely appreciate your report and believe every word of it. Thank you very much. Really typical. I get so much information from law officers regarding this topic. As a matter of fact, I've got a couple. I've just been biding my time to read you, and I will the next day or so. But tomorrow night, in the first hour of the program, Frances Emma Barwood is going to be on. You're not going to want to miss that. She's running for office, and I'm not going to steal her thunder tonight until you will let her sort of announce it for you tomorrow. So Frances Emma Barwood from Arizona tomorrow night, followed by Gerald Celente. Gerald Celente is a very, very interesting fellow. We had he's from the Trends Research Institute, and a couple of weeks ago, Linda Moulton Howe interviewed him on environmental questions. And he is, without question, an environmentalist and one who watches trends, real trends. As a matter of fact, has a book called Trends 2000. So we're going to be interviewing Gerald Celente tomorrow in the second hour of the program, following Frances Emma Barwood, it's going to be a very very interesting program tomorrow night. Do not miss it. On the first-time caller line, you're on the air.
+Uh-huh. I sincerely appreciate your report and believe every word of it. Thank you very much. Really typical. I get so much information from law officers regarding this topic. As a matter of fact, I've got a couple. I've just been biding my time to read you, and I will the next day or so. But tomorrow night, in the first hour of the program, Frances Emma Barwood is going to be on. You're not going to want to miss that. She's running for office, and I'm not going to steal her thunder tonight until you will let her sort of announce it for you tomorrow. So Frances Emma Barwood from Arizona tomorrow night, followed by Gerald Celente. Gerald Celente is a very, very interesting fellow. We had he's from the Trends Research Institute, and a couple of weeks ago, Linda Moulton Howe interviewed him on environmental questions. And he is, without question, an environmentalist and one who watches trends, real trends. As a matter of fact, has a book called Trends 2000. So we're going to be interviewing Gerald Celente tomorrow in the second hour of the program, following Frances Emma Barwood, it's going to be a very very interesting program tomorrow night. Do not miss it. On the first-time caller line, you're on the air. Hi.
 
-[02:45:12] Caller 27 (Paul):  
-Hi. Hi, Art. This is Paul from St. Pete, Florida.
+[02:45:13] Caller 27 (Paul):  
+Hi, Art. This is Paul from St. Pete, Florida.
 
 [02:45:16] Art Bell:  
 Hi, Paul.

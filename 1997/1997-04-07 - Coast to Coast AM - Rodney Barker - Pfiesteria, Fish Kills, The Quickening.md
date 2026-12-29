@@ -71,7 +71,13 @@ I do remember the scandal you talked about, and I remember the networks showing 
 I believe her name was Violetta, and you know, I got to learn about Violetta and her background and what it was like to grow up in that society. I became very close with her mother and sister, she was very guarded and wary, and she had what they look for when they are looking to recruit people to work for the security services over there, and it was described interestingly enough as Judas properties.
 
 [00:11:27] Art Bell:  
-Judas properties. That's appropriate, I guess. All right. So anyway.
+Judas properties. That's appropriate, I guess.
+
+[00:11:31] Rodney Barker:  
+Mm-hmm.
+
+[00:11:32] Art Bell:  
+All right. So anyway.
 
 [00:11:33] Rodney Barker:  
 So anyway, how that leads to this book is is that there was a retired intelligence officer who was involved in that investigation, who said to me, "Listen, when this book is done, I'd like you to come down and visit with me in North Carolina and go fishing." And he had a boat, and this was in the fall of 1995, in October, and I went down to North Carolina to go fishing, fully expecting to have an enjoyable fishing trip, and we canceled that because I was the end of a season of fish kills in which they say some 40 million fish were dying in the estuaries of North Carolina. What

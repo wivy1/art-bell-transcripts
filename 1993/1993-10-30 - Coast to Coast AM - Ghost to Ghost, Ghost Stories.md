@@ -2038,7 +2038,13 @@ That building was not a pleasant place.
 I've got you, sir. Thank you very much for the call. I've sure got you. I'll tell you that really does seem to go on. It does seem to stay within buildings, structures where things have occurred. Though on other occasions, spirits, ghosts, if you want, have followed people. Not let them go when they're part of it. They seem to get followed. Line one, you're on the air.
 
 [02:28:21] Caller 34:  
-Hello. Hello. Hi, Art. I got a strange story. I used to live in Taiwan.
+Hello.
+
+[02:28:22] Art Bell:  
+Hello.
+
+[02:28:22] Caller 34:  
+Hi, Art. I got a strange story. I used to live in Taiwan.
 
 [02:28:27] Art Bell:  
 Oh yes.

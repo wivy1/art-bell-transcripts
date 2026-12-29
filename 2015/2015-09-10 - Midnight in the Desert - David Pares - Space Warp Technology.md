@@ -495,10 +495,10 @@ So, after a lot of these TV programs, I always brought a lot of instrumentation 
 Sure.
 
 [00:53:12] David Pares:  
-And so what I did was I selected a frequency that represented the freezing level, and I built a set of basic antennas, which were two dipoles. One at
+And so what I did was I selected a frequency that represented the freezing level, and I built a set of basic antennas, which were two dipoles. One-
 
 [00:53:28] Art Bell:  
-About what frequency you said at the freezing level, which is represented by what frequency roughly?
+At about what frequency? You said at the freezing level, which is represented by what frequency roughly?
 
 [00:53:33] David Pares:  
 Well, I don't discuss that.
@@ -1416,7 +1416,7 @@ I thought that might be your answer.
 All right, hello there, you're on the air.
 
 [02:17:10] Caller 5 (Torch):  
-Hey, Art, how you doing, Professor? This is Torch. Have you been? Did you get my email today? I got a few questions.
+Hey, Art, how you doing, Professor? This is Torch. How you been? Did you get my email today? I got a few questions.
 
 [02:17:17] Art Bell:  
 I don't know who who are you talking to.

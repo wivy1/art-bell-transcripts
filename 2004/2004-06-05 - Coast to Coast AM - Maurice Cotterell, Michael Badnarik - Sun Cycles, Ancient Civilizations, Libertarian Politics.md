@@ -313,7 +313,13 @@ It's Maurice Cotterell.
 Cotterell. Okay. Cotterell. Okay. We'll do it that way. Before we launch into any of the other questions, all of this seems to spring from calculating the duration of long-term magnetic reversals on the sun. So, what can you tell me about those? They must-they're the basis of everything, right?
 
 [00:47:20] Maurice Cotterell:  
-Absolutely, yes. And it's an inquiry I began many years ago in my first career. I was a radio officer in the merchant navy, and I used to have to communicate with the UK from far, far away places like South Africa and so on.
+Absolutely, yes. And it's an inquiry I began many years ago in my first career. I was a radio officer in the merchant navy,
+
+[00:47:28] Art Bell:  
+Uh-huh.
+
+[00:47:29] Maurice Cotterell:  
+And I used to have to communicate with the UK from far, far away places like South Africa and so on.
 
 [00:47:35] Art Bell:  
 Yes.
@@ -381,7 +387,13 @@ It's a question. It's a question of having the technology to identify which muta
 Sure.
 
 [00:58:00] Maurice Cotterell:  
-Now, when planets, for example, the inner planets Venus and Mercury, come in the way of the beam, then the magnetic fields and the gravitational fields of those planets distort the beams disproportionately. Just as the intermediary guns in a cathode ray tube will swing the beam across the screen for a very, very tiny change in voltage, it has a tremendous effect, so we get a degree of variance introduced because of the planets. Also, the outer planets, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, they have the ability to accelerate electrons from the sun when they're in line with the sun. So they can, as the electrons impinge upon the Earth's Van Allen belts, they have more of a magnetic impact. And again, when those planets are on the opposite side of the sun, it's like a neap tide as against the spring tide. Well, if we compare it to water, then the electrons will be reduced, and their energy, as they collide with the Earth, will be reduced.
+Now, when planets, for example, the inner planets Venus and Mercury, come in the way of the beam, then the magnetic fields and the gravitational fields of those planets distort the beams disproportionately. Just as the intermediary guns in a cathode ray tube will swing the beam across the screen for a very, very tiny change in voltage,
+
+[00:58:29] Art Bell:  
+Right.
+
+[00:58:29] Maurice Cotterell:  
+It has a tremendous effect, so we get a degree of variance introduced because of the planets. Also, the outer planets, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, they have the ability to accelerate electrons from the sun when they're in line with the sun. So they can, as the electrons impinge upon the Earth's Van Allen belts, they have more of a magnetic impact. And again, when those planets are on the opposite side of the sun, it's like a neap tide as against the spring tide. Well, if we compare it to water, then the electrons will be reduced, and their energy, as they collide with the Earth, will be reduced.
 
 [00:59:15] Art Bell:  
 Wouldn't a conventional scientific theory here, Maurice, suggest and argue with what you've just said that, in fact, the you know the magnetic influence or change would be so minute? I'm sure they would agree there would be one, but it would be so minute that to have any effect, to imagine any large effect is ludicrous.

@@ -729,7 +729,7 @@ Number one, take responsibility for my own health. If I don't, nobody else is go
 
 Number two, eat foods in their most natural state. That is, right as God made them. Go to the health food store and get organic vegetables. There is organic meat now produced by a leading company in Colorado, guaranteed never having any hormones, never given a shot of any kind of antibiotic. You can buy those in good health food stores where you are. Eat them; they're cheaper than the doctor.
 
-Number three, exercise. It has been known for years that disease cannot live in an oxygen environment. So get oxygen into that body. Even if you have to drive 10 miles outside of the city's fog in order to breathe in good air while you're jogging, get that exercise.
+Number three, exercise. It has been known for years that disease cannot live in an oxygen environment. So get oxygen into that body. Even if you have to drive 10 miles outside of the city smog in order to breathe in good air while you're jogging, get that exercise.
 
 Number four, learn the facts. There's no way a person's going to protect themselves unless they listen to a program like yours, Art, where you allow somebody to tell the facts and be honest with people. Ye shall know the truth, and the truth, the Bible says, ye shall know that the truth, and the truth shall keep you awake at night. To the contrary, ye shall know the truth, and the truth will scare you to death. No, that's not right either. Ye shall know the truth, and the truth shall make you free. Someone said to me the other day, "Doesn't it scare you to death to know what you know?"
 
@@ -1549,7 +1549,7 @@ To my knowledge, none of the material that I've read stated how long it could li
 
 Now, when it popped up, we're really learning. The Center for Disease Control and the medical profession that's gone in there-they're learning for the first time, really, what this is going to do. They don't have these answers yet.
 
-It's like the Four Corners mystery illness. They didn't even have a name for it and call it the hantavirus until months later. They couldn't grow a culture on it. Now they're dealing with this Ebola. It's the same thing.
+It's like the Four Corners mystery illness. They didn't even have a name for it and call it the hantavirus until months later. They couldn't grow a culture on it. Now they're dealing with this Ebola. It's the same thing. A whole new world.
 
 [02:33:37] Art Bell:  
 True, truth is, Lindsey, we don't even know whether or not we're dealing with a new strain. We can only suspect it's new because they've not named it yet.

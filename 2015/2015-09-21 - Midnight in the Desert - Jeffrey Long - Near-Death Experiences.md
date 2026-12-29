@@ -544,7 +544,13 @@ Oh, really? You know, it just shows how you know. Wow, that so thanks for sharin
 It is. Thank you. All right, Katerina. Hello, you're on the air with Dr. Long.
 
 [01:24:37] Caller 2 (Katerina):  
-Hi, Art. Can you hear me very well?
+Hi, Art.
+
+[01:24:38] Art Bell:  
+Hi.
+
+[01:24:38] Caller 2 (Katerina):  
+Can you hear me very well?
 
 [01:24:39] Art Bell:  
 I hear you. Get good and close to the microphone on your computer.

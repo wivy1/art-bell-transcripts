@@ -461,7 +461,13 @@ The North Pole is melting too. Yep. Our Navy now has a plan for navigation of th
 Yeah. Yeah.
 
 [00:36:44] Art Bell:  
-These are big changes. They are. If the North Pole melts and the South Pole's sliding away, and you're talking about any even fraction of 200 feet, that's all of the coastline, Stan.
+These are big changes, Stan.
+
+[00:36:46] Stan Deyo:  
+They are.
+
+[00:36:47] Art Bell:  
+If the North Pole melts and the South Pole's sliding away, and you're talking about any even fraction of 200 feet, that's all of the coastline, Stan.
 
 [00:37:01] Stan Deyo:  
 Well, look, even a few feet, even 2 or 3 feet, if you know run that up and then right angles, draw a line back to where it cuts off your coastline.

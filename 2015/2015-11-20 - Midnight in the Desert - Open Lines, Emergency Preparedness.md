@@ -394,10 +394,16 @@ PC mics used to be horrible. I got until they came out with some really good the
 Yes,
 
 [00:35:22] Caller 5 (Glenn):  
-But anyway, on the prepping front, one of my oldest prepping items is your original C. Crane crank radio. Literally still in the original box. I'm sure you've heard this before. No joke,
+But anyway, on the prepping front, one of my oldest prepping items is your original C. Crane crank radio that I still have
 
-[00:35:38] Art Bell:  
-Right? Sure, I've heard it. I've got them, and you're right. That's a big item.
+[00:35:34] Art Bell:  
+Oh, yes.
+
+[00:35:35] Caller 5 (Glenn):  
+In the original box. I'm sure you've heard this before.
+
+[00:35:37] Art Bell:  
+No joke. Right. Sure, I've heard it. I've got them, and you're right. That's a big item.
 
 [00:35:43] Caller 5 (Glenn):  
 Yeah, the you know the one with the fold-out crank. Oh yeah, I even got the one with the light upgrade with a special socket drilled in it and a little red light, the red plastic you know housing light with a cord on it and everything. Yeah, man. So that's been there for a long time.
@@ -1093,7 +1099,13 @@ What to do out there.
 They don't travel well, anyway.
 
 [01:18:36] Caller 14 (Barbara):  
-Yeah, they don't. Well, anyway, this is about residual hauntings, for which I've heard, you know, for years about residual hauntings, and they've always been kind of disappointing to me because they basically mean that there's nothing happening; it's just a loop, right?
+Yeah, they don't. Well, anyway, this is about residual hauntings,
+
+[01:18:44] Art Bell:  
+Oh.
+
+[01:18:44] Caller 14 (Barbara):  
+For which I've heard, you know, for years about residual hauntings, and they've always been kind of disappointing to me because they basically mean that there's nothing happening; it's just a loop, right?
 
 [01:18:58] Art Bell:  
 Yes, a continuing vibration. Maybe actually, to me, I think well, good. I mean, if it's not really a soul trapped in a repetitive thing forever, then yay, because that that sounds a little horrific to me.
@@ -1123,7 +1135,13 @@ Yes, in the hall across from her bedroom.
 Yes.
 
 [01:19:46] Caller 14 (Barbara):  
-And it goes down the hall a few steps and then into the closet. So that's very much like a residual haunting. This has been going on for like a year or something, a couple of years. So, the other night, for whatever reason, she thought you know her husband had passed away a few years ago. So for some reason or other, I guess she got into her head. Maybe it's my husband. So she went out there. She's terrified of this thing, but she called out her husband's name, Dan, and the smoky mass where the head would be turned to her.
+And it goes down the hall a few steps and then into the closet. So that's very much like a residual haunting. This has been going on for like a year or something, a couple of years. So, the other night, for whatever reason, she thought you know her husband had passed away a few years ago.
+
+[01:20:07] Art Bell:  
+Mm-hmm.
+
+[01:20:08] Caller 14 (Barbara):  
+So for some reason or other, I guess she got it into her head, maybe it's my husband. So she went out there. She's terrified of this thing, but she called out her husband's name, Dan, and the smoky mass where the head would be turned to her.
 
 [01:20:26] Art Bell:  
 Yes,
@@ -1798,7 +1816,19 @@ Hi. How are you?
 Quite well, thank you.
 
 [01:51:31] Caller 22:  
-It's an amazing show you have tonight. It is a lot of crazy things going on, eh? The guy runs through a car into another person, and well, you know, it kind of throws back to your other show you had the other night with Matrix, whole thing.
+It's an amazing show you have tonight.
+
+[01:51:34] Art Bell:  
+It is.
+
+[01:51:34] Caller 22:  
+A lot of crazy things going on, eh?
+
+[01:51:37] Art Bell:  
+Mm-hmm.
+
+[01:51:37] Caller 22:  
+The guy runs through a car into another person, and well, you know, it kind of throws back to your other show you had the other night with Matrix, whole thing.
 
 [01:51:50] Art Bell:  
 Well, I'm not sure that's Matrix, but it might be.
@@ -1996,7 +2026,13 @@ In Iraq, in the front lines, and it's funny that you mentioned the zombie show. 
 Walking Dead.
 
 [02:02:14] Caller 25 (Jerry):  
-The Walking Dead. Because when I was over there, and we're talking when there's no government, no police officers, the civilization is completely gone. The infrastructure, then everybody becomes like a zombie. What I mean is, you have your neighbors; they want what you have.
+The Walking Dead.
+
+[02:02:15] Art Bell:  
+Yeah.
+
+[02:02:16] Caller 25 (Jerry):  
+Because when I was over there, and we're talking when there's no government, no police officers, the civilization is completely gone. The infrastructure, then everybody becomes like a zombie. What I mean is, you have your neighbors; they want what you have.
 
 [02:02:35] Art Bell:  
 Yeah,

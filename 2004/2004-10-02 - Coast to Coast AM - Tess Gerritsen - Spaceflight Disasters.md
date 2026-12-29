@@ -405,10 +405,16 @@ That might have been him.
 Yes.
 
 [00:40:22] Caller 7:  
-But he was talking about you know all the weather that's been going on and the, you know, the politics and the war and you know all that stuff and he said that he felt what was beginning would be the tribulation. You know, do I still have you?
+But he was talking about you know all the weather that's been going on and the, you know, the politics and the war and you know all that stuff and he said that he felt what was beginning would be the tribulation. You know, do I still have you, or did I lose you?
 
 [00:40:42] Art Bell:  
-No, you still have me in most ways. Yes.
+No, you still have me in most ways.
+
+[00:40:43] Caller 7:  
+Okay.
+
+[00:40:44] Art Bell:  
+Yes.
 
 [00:40:45] Caller 7:  
 Yeah, and what's funny is now, now I'm no big time you know perfect saint Christian. All right, I'm probably one of the worst examples, right? But I tell you, over the past number of weeks, I've been just getting this awful like prodding like this feeling when he called it a quickening. That was the word I needed.
@@ -1994,7 +2000,7 @@ Hi.
 Pleasure to talk to you. You sound like a very bright and smart person. Perfect candidate for that immortality juice, huh?
 
 [02:18:45] Tess Gerritsen:  
-I didn't have to leave my loved ones behind.
+As long as I didn't have to leave my loved ones behind.
 
 [02:18:49] Caller 8 (Dave):  
 Right, right. And by the way, I enjoyed the Surgeon and Gravity both. My wife picked them up first, and she got me hooked on them. But my question to you is, do you like to curl up with a good book? And if so, what authors and genre of books do you like?
@@ -2204,7 +2210,13 @@ I think it's probable. I think if it's happened here, it's probably happened som
 To you, then perhaps the possibility of life, extraterrestrial life, is greater than the possibility of a maker in heaven, and you know all the stuff that we're taught.
 
 [02:29:05] Tess Gerritsen:  
-Oh, you're getting back to religion again, aren't you? Well, I've always already admitted that I am agnostic, and you know what? If you can, if again, it's the faith against the proof issue. For those of us who are scientists, faith is belief without proof, and that's hard for us to accept.
+Oh, you're getting back to religion again, aren't you? Well, I've always already admitted that I am agnostic.
+
+[02:29:11] Art Bell:  
+Oh yes. Yes.
+
+[02:29:12] Tess Gerritsen:  
+And you know what? If you can, if again, it's the faith against the proof issue. For those of us who are scientists, faith is belief without proof, and that's hard for us to accept.
 
 [02:29:26] Art Bell:  
 It is, and I seem to recall an answer that was given going back to Contact, and somebody said, I think it was one of the candidates said, "Well, you love your mother, right?" The guy, of course, said, "Oh, of course." She said, "Prove it." That's
@@ -2405,10 +2417,10 @@ Have a question for your caller, for your guest. Earlier, when you were discussi
 Well, I never, I never thought about that. I guess they would have the capability of doing it if they wanted to. A good point. I hadn't thought about that, but that was all - all I remember is that was what the PAO told me was that their worst nightmare was having one up there for four to five months.
 
 [02:44:42] Art Bell:  
-If you were working for the government, doctor, and the government told you that a terrorist had loosed in some small or mid-sized town airborne Ebola, you had to make a decision. I remember there was a movie about this. You remember that? Yes, with
+If you were working for the government, doctor, and the government told you that a terrorist had loosed in some small or mid-sized town airborne Ebola, you had to make a decision. I remember there was a movie about this. You remember that?
 
-[02:45:07] Tess Gerritsen:  
-Dustin Hoffman.
+[02:45:06] Tess Gerritsen:  
+Yes, with Dustin Hoffman.
 
 [02:45:08] Art Bell:  
 Yes, and what kind of - could you make a medically based decision like that?

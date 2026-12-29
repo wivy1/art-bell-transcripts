@@ -1502,7 +1502,13 @@ You know, it's interesting. The marital-I'm not sure-the marital difficulties ac
 Yes,
 
 [01:30:06] Robert Zimmerman:  
-Is the challenge of trying to survive in a spaceship for a very long time in orbit, especially if the spaceship is small and doesn't have a lot of adequate facilities. It's not easy.
+Is the challenge of trying to survive in a spaceship for a very long time in orbit,
+
+[01:30:14] Art Bell:  
+Right.
+
+[01:30:14] Robert Zimmerman:  
+especially if the spaceship is small and doesn't have a lot of adequate facilities. It's not easy.
 
 [01:30:18] Art Bell:  
 Well, yeah, you heard me in the beginning. We're not meant to go to space.

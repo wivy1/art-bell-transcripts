@@ -77,10 +77,28 @@ Yeah, because immediately after they've like started getting prepared. You know,
 Here, ladies and gentlemen, is a man named Al Bielek. He's 71 years old. He is a survivor of the Philadelphia Experiment. Actually, he was part of the experiment itself. So he is uniquely in history qualified to comment on what this thing really was all about. From Atlanta, Georgia, here is Al Bielek. Al, welcome to the program.
 
 [00:07:03] Al Bielek:  
-Thank you. I'm glad I finally got through to you. I was sitting here waiting, and as you say, there was a mix-up on the phone number. Yeah. Gee, you got me. And I had to get the right number from somebody in Montreal. I know. He called me and says, "Hey, you're supposed to be on our show." I says, "Yeah, I know. I'm waiting here for the call, and there hasn't been one."
+Thank you. I'm glad I finally got through to you. I was sitting here waiting, and as you say, there was a mix-up on the phone number.
+
+[00:07:09] Art Bell:  
+Yeah. Gee-
+
+[00:07:10] Al Bielek:  
+You got me.
+
+[00:07:11] Art Bell:  
+And I had to get the right number from somebody in Montreal.
+
+[00:07:16] Al Bielek:  
+I know. He called me and says, "Hey, you're supposed to be on our show." I says, "Yeah, I know. I'm waiting here for the call, and there hasn't been one."
 
 [00:07:23] Art Bell:  
-All right. Well, anyway, thank goodness here you are. Right. You are in the middle of doing some kind of conference or something there in Atlanta.
+All right. Well, anyway, thank goodness here you are.
+
+[00:07:25] Al Bielek:  
+Right.
+
+[00:07:26] Art Bell:  
+You are in the middle of doing some kind of conference or something there in Atlanta.
 
 [00:07:29] Al Bielek:  
 Yes, the preparedness show, put on by Dan Chittock out of Salt Lake City. It's here this weekend, Friday, Saturday, and Sunday, at the Cobb Galleria in Atlanta, the North Side.
@@ -1343,7 +1361,13 @@ Yeah. Let's see. Oh, when you time travel, is it like a near-death experience or
 This was not out of body. This was in body.
 
 [01:30:55] Caller 7:  
-In body. Yeah. Did you have any experiences like these near-death experiences where they see a white light or go through a tunnel?
+In body.
+
+[01:30:56] Art Bell:  
+Yeah. In other words-
+
+[01:30:57] Caller 7:  
+Did you have any experiences like these near-death experiences where they see a white light or go through a tunnel?
 
 [01:31:05] Al Bielek:  
 I have not had any near-death experiences. No. The business of the tunnel, however, has come up at least once. I have not achieved any good answers to what that was in relation to.
@@ -1565,13 +1589,19 @@ Go ahead.
 I said. I was kind of wondering, did you know that the Philadelphia Experiment was put on CNN tonight?
 
 [01:41:21] Art Bell:  
-Oh no, I didn't. Are you sure it was the original? No, or was it the Philadelphia Experiment II?
+Oh no, I didn't. Are you sure it was the original?
+
+[01:41:25] Caller 11:  
+Yeah.
+
+[01:41:25] Art Bell:  
+Or was it the Philadelphia Experiment II?
 
 [01:41:30] Caller 11:  
-I'm not sure on that. I just saw the ad, I just saw the advertisement for it there. Yeah, yeah, it's been on lately, sir.
+I'm not sure on that. I just saw the ad, I just saw the advertisement for it there.
 
-[01:41:36] Art Bell:  
-Yes, I'm aware of it. Thank you. And what they are running, I commented on this earlier, is the Philadelphia Experiment II. And I think, compared to the original movie, it's horse poop. And frankly, Al Bielek, with one exception, agrees with that assessment. The original movie was dynamite and very close to what actually happened. Don't be fooled. The Philadelphia Experiment II is now running on the movie channels, and it's a story. East of the Rockies, you're on air.
+[01:41:34] Art Bell:  
+Yeah, yeah, it's been on lately, sir. Yes, I'm aware of it. Thank you. And what they are running, I commented on this earlier, is the Philadelphia Experiment II. And I think, compared to the original movie, it's horse poop. And frankly, Al Bielek, with one exception, agrees with that assessment. The original movie was dynamite and very close to what actually happened. Don't be fooled. The Philadelphia Experiment II is now running on the movie channels, and it's a story. East of the Rockies, you're on air.
 
 [01:42:14] Caller 12:  
 Well, how are you doing tonight, Art?

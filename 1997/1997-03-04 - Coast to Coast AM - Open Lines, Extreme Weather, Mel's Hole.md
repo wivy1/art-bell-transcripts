@@ -90,10 +90,10 @@ Yeah. Well, now Hale-Bopp, at its closest moment, I think around March 22nd, som
 Yeah, that's a long way. I don't have any explanation for it, and it may be, maybe into a lot, maybe not late spring, but maybe even early summer, or middle of the summer.
 
 [00:14:55] Art Bell:  
-Well, maybe somebody up there is mixing a giant cosmic martini on the rocks. Right on, you know. All right, thank you very much for the call. I mean, how does somebody predict something like that? Where does that come from? House-sized pieces of rock to fall, perhaps on or near Farmington. Wildcard line, you're on the air.
+Well, maybe somebody up there is mixing a giant cosmic martini on the rocks. Right on, you know. All right, thank you very much for the call. I mean, how does somebody predict something like that? Where does that come from? House-sized pieces of rock to fall, perhaps on or near Farmington. Wildcard line, you're on the air. Hi.
 
 [00:15:20] Caller 2:  
-Hi. hello, Art.
+Hello, Art.
 
 [00:15:21] Art Bell:  
 Hello.
@@ -120,16 +120,16 @@ No, yeah, boom. In other words, in this same space continuum, time continuum, th
 Right, and and we could each have one, and eventually we will. It's just like the caveman. There was no way in hell he would believe he could.
 
 [00:16:07] Art Bell:  
-And then, even another sun. Let there be light. A simple statement like that, and away you go. You got a sun. If that's what you believe. West of the Rockies, you're on the air.
+And then, even another sun. Let there be light. A simple statement like that, and away you go. You got a sun. If that's what you believe. West of the Rockies, you're on the air. Hi.
 
 [00:16:19] Caller 3:  
-Hi. Hey, Art. How's it going?
+Hey, Art. How's it going?
 
 [00:16:20] Art Bell:  
-Okay. Hey,
+Okay.
 
 [00:16:21] Caller 3:  
-I was thinking. I think there's a meteorite or an asteroid or whatever you call it in my pool.
+Hey, I was thinking. I think there's a meteorite or an asteroid or whatever you call it in my pool.
 
 [00:16:28] Art Bell:  
 In your pool.
@@ -396,10 +396,10 @@ Pretty close. I mean, did you hear the guy with the? He was doing so well. The m
 Yeah, I think he's been watching too much TV.
 
 [00:24:45] Art Bell:  
-Yeah, me too. Thank you very much. East of the Rockies, you're on the air.
+Yeah, me too. Thank you very much. East of the Rockies, you're on the air. Hi.
 
 [00:24:51] Caller 6 (Michael):  
-Hi. Hey, good morning, Art. Long time no talk to you, buddy.
+Hey, good morning, Art. Long time no talk to you, buddy.
 
 [00:24:53] Art Bell:  
 All right, where are you?
@@ -1391,11 +1391,14 @@ That's what I heard. I really want to get into six meters because I heard it's i
 [01:11:37] Art Bell:  
 It is. It's fun, but you know you've got to be a patient person. It's like it's like it's like cutting a hole in the ice and waiting for a fish to jump through it.
 
-[01:11:47] Art Bell:  
-Yeah,
-
 [01:11:49] Caller 20:  
-That's. I mean, I heard really good stories about when it opens up, but and I've got one more question for you. Sure. Of all these calls that you can get, like the call for amateurs are dead, you can get their calls.
+Yeah, that's- I mean, I heard really good stories about when it opens up, but- and I've got one more question for you.
+
+[01:11:54] Art Bell:  
+Sure.
+
+[01:11:54] Caller 20:  
+About these calls that you can get, like the calls where amateurs are dead and you can get their calls.
 
 [01:12:00] Art Bell:  
 Yes.
@@ -1446,13 +1449,19 @@ I'm afraid you have to.
 That's the way life is, isn't it?
 
 [01:16:59] Art Bell:  
-Yes, it is. Thank you. In other words, it's just not a matter of changing those few little switches, you know, to create an opposite sex version of yourself, which is kind of disgusting anyway to think about. West of the Rockies, you're on the air.
+Yes, it is. Thank you. In other words, it's just not a matter of changing those few little switches, you know, to create an opposite sex version of yourself, which is kind of disgusting anyway to think about. West of the Rockies, you're on the air. Hi.
 
 [01:17:15] Caller 22 (Tim):  
-Hi. Hi, Art.
+Hi, Art.
 
 [01:17:16] Art Bell:  
-Hello, Tim in Denver. Hi, Tim.
+Hello.
+
+[01:17:17] Caller 22 (Tim):  
+Tim in Denver.
+
+[01:17:17] Art Bell:  
+Hi, Tim.
 
 [01:17:18] Caller 22 (Tim):  
 I've got an amusing little story for you.
@@ -3060,7 +3069,10 @@ The pistol packing pagan.
 Yeah, almost before, after three thirty, he called up and he's a gun instructor.
 
 [02:14:33] Art Bell:  
-Oh yeah, I remember that. I like that.
+Oh yeah, I remember that. Yes.
+
+[02:14:34] Caller 44 (Ten):  
+I like that.
 
 [02:14:36] Art Bell:  
 Really?
@@ -3327,11 +3339,9 @@ Who cares? I appreciate it. Thank you.
 All right.
 
 [02:22:11] Art Bell:  
-See you later. Yeah, sure. There's a lot of talk show hosts squawking about me, and that's all right. Who cares? It's like they must not have much better to do, and the answer is really they don't. After they finish finish their hours of bashing the president or praising the president, they run out of things to talk about. about. So, they talk about me, and that's all right too. I have sort of learned not to let it bother me, and for some time now, it has not. First-time caller line, you're on the air.
+See you later. Yeah, sure. There's a lot of talk show hosts squawking about me, and that's all right. Who cares? It's like they must not have much better to do, and the answer is really they don't. After they finish finish their hours of bashing the president or praising the president, they run out of things to talk about. about. So, they talk about me, and that's all right too. I have sort of learned not to let it bother me, and for some time now, it has not. First-time caller line, you're on the air. Hi.
 
 [02:22:43] Caller 47:  
-Hi.
-
 Hey, Art. How's it going?
 
 [02:22:44] Art Bell:  
@@ -4041,14 +4051,11 @@ So it's not worth. It's not a knowledge worth your having. So anyway, go ahead. 
 [02:44:58] Caller 58:  
 Well, I just want to tell you that it, you know, for a dead guy, you actually sound pretty good, and I still enjoy your show.
 
-[02:45:07] Caller 58:  
-Thank you.
-
-[02:45:09] Art Bell:  
-Thank you.
+[02:45:07] Art Bell:  
+Thank you. Thank you.
 
 [02:45:10] Caller 58:  
-Yes.
+Yeah.
 
 [02:45:10] Art Bell:  
 See you later. Yeah, for a dead guy. Now that was part of it. That's something Vixman has no idea about. The whole thing that Art was dead-that was part of it. Part of it. I really can't discuss the details, but it all winds together. West of the Rockies, you're on the air. Hello.
@@ -4852,6 +4859,7 @@ I'll accept that.
 [03:05:26] Caller 67:  
 Okay.
 
+[03:05:27] Art Bell:  
 All right.
 
 [03:05:27] Caller 67:  

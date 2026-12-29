@@ -1931,8 +1931,8 @@ True, true.
 [02:52:52] Robert Ghost Wolf:  
 So spirit is a matter of interpretation. Does it matter if you're Indian or Hindu or Tibetan or Catholic? No, spirit.
 
-[02:53:05] Caller 20:  
-We're all brothers
+[02:53:04] Caller 20:  
+No, and we're all brothers
 
 [02:53:05] Robert Ghost Wolf:  
 Spirit.

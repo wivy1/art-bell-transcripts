@@ -808,8 +808,14 @@ Good morning.
 [00:58:29] Art Bell:  
 Hi there.
 
-[00:58:31] Caller 1 (Gwen):  
-Hi, I'm Gwen. Gwen, calling from Atlanta.
+[00:58:30] Caller 1 (Gwen):  
+Hi. I'm Gwen.
+
+[00:58:32] Art Bell:  
+Gwen?
+
+[00:58:33] Caller 1 (Gwen):  
+Calling from Atlanta.
 
 [00:58:34] Art Bell:  
 Atlanta, Georgia. Hi, Gwen.

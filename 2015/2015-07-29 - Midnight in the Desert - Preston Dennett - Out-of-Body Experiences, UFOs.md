@@ -754,7 +754,13 @@ Sort of blackness or the lower realms. And I've visited these as well to a certa
 Have you ever intentionally gone to those darker places?
 
 [00:51:21] Preston Dennett:  
-Yeah, and it was not nice. You know, people were pushing and shoving, and they you try and pull them out of this place, and they can't hear you, and it's very uncomfortable to say the least. But once I was flying out, you know, I felt some weird little creature grab my ankle.
+Yeah, and it was not nice. You know, people were pushing and shoving, and they you try and pull them out of this place, and they can't hear you.
+
+[00:51:28] Art Bell:  
+Really?
+
+[00:51:28] Preston Dennett:  
+And it's very uncomfortable to say the least. But once I was flying out, you know, I felt some weird little creature grab my ankle.
 
 [00:51:39] Art Bell:  
 Oh,

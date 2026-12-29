@@ -141,13 +141,16 @@ I'm doing just great, Art.
 How is it living with that name, by the way?
 
 [00:19:21] Glenn Campbell:  
-Oh, it's difficult, but I've learned to live with it.
+Oh, it- it's difficult, but I've learned to live with it.
+
+[00:19:25] Art Bell:  
+Mm-hmm.
 
 [00:19:25] Glenn Campbell:  
-Now the interesting thing is I'm giving him some hell because he has to answer all those UFO questions.
+Now the, the interesting thing is I'm giving him some hell because he has to answer all those UFO questions now.
 
-[00:19:31] Art Bell:  
-Now, do you think occasionally they say, "What about Area 51?"
+[00:19:32] Art Bell:  
+Do you think occasionally they say, "What about Area 51?"
 
 [00:19:36] Glenn Campbell:  
 Yes, I know he's been asked that.

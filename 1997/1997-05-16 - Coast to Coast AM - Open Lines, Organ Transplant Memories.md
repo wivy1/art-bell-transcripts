@@ -2921,7 +2921,13 @@ Yep. So there's one time when.
 So karma will get me, I'm sure.
 
 [02:39:45] Caller 31 (Margie):  
-To give an example, there's one time that some money was stolen out of my purse. This other person laughed about it. They lost 10 times as much out of their wallet at a swap meet.
+To give an example, there's one time that some money was stolen out of my purse.
+
+[02:39:51] Art Bell:  
+Mm-hmm.
+
+[02:39:51] Caller 31 (Margie):  
+This other person laughed about it. They lost 10 times as much out of their wallet at a swap meet.
 
 [02:40:00] Art Bell:  
 Times three.
