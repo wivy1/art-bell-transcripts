@@ -1163,7 +1163,19 @@ How you doing?
 Very well.
 
 [01:15:25] Caller 14 (Jeff):  
-Yeah, listen. I one of the things that was really interesting was that I happened to pick up your show just last Friday night, and it was unbelievable when I heard with your conversation with Richard C. Hoagland, and then following through then on with last night's show with Stan Deyo down in Australia.
+Yeah, listen. I one of the things that was really interesting was that I happened to pick up your show just last Friday night, and it was unbelievable when I heard with your conversation with Richard C. Hoagland,
+
+[01:15:39] Art Bell:  
+Oh, yes.
+
+[01:15:39] Caller 14 (Jeff):  
+And then following through then on with last night's show with
+
+[01:15:45] Art Bell:  
+Stan Deyo.
+
+[01:15:45] Caller 14 (Jeff):  
+Stan Deyo down in Australia.
 
 [01:15:46] Art Bell:  
 Yes, last night's show with Stan Deyo was awesome. Anyway, go ahead, sir.
@@ -1645,7 +1657,19 @@ You know what? I wouldn't blame you because I had a TS-930 with automatic antenn
 Yeah.
 
 [01:50:39] Caller 17:  
-And I couldn't keep it running. And a buddy of mine had an old Yaesu 101, and the receive used to make mine look deaf. Well, I think that my next radio is going to glow in the dark.
+And I couldn't keep it running. And a buddy of mine had an old Yaesu 101.
+
+[01:50:44] Art Bell:  
+Yep.
+
+[01:50:45] Caller 17:  
+And the receive used to make mine look deaf.
+
+[01:50:48] Art Bell:  
+Well-
+
+[01:50:48] Caller 17:  
+And I think that my next radio is going to glow in the dark.
 
 [01:50:51] Art Bell:  
 Yeah, well, good for you. And you know what else it'll do?
@@ -1741,7 +1765,19 @@ Even, even the ones that got them twice.
 Oh, yes, sir, you're absolutely correct. They are very impressive indeed, aren't they?
 
 [01:52:35] Caller 18:  
-Yes, they are. Anyway, Art, I love Dreamland and I try to tune you in every time I can get you. I just wish that KVEG aired... would air it live. Yeah.
+Yes, they are. Anyway, Art, I love Dreamland,
+
+[01:52:38] Art Bell:  
+Thank you.
+
+[01:52:38] Caller 18:  
+And I try to tune you in every time I can get you. I just wish that KVEG aired... would-
+
+[01:52:44] Art Bell:  
+Air it live?
+
+[01:52:45] Caller 18:  
+Yeah.
 
 [01:52:45] Art Bell:  
 Well, the thing is, at least they're airing it, sir. And ten o'clock is not a bad hour to start Dreamland. So
@@ -1753,7 +1789,19 @@ That's true.
 I'm very glad and I'm very grateful to KVEG not only for that but for getting our entire program on, you know,
 
 [01:52:59] Caller 18:  
-Me too, and I'll be sure to let them know About Hubble. You know, if they can pick up things from 7,000 light years away, yes, I wonder what they can pick up in our solar system that they're not telling us about.
+Me too, and I'll be sure to let them know.
+
+[01:53:02] Art Bell:  
+Thank you.
+
+[01:53:02] Caller 18:  
+About Hubble. You know, if they can pick up things from 7,000 light years away,
+
+[01:53:07] Art Bell:  
+Yes.
+
+[01:53:08] Caller 18:  
+I wonder what they can pick up in our solar system that they're not telling us about.
 
 [01:53:12] Art Bell:  
 Well, those are the pictures they don't release. I mean, you, you would think you're. I mean, you're really right about that. They might pick up little guys walking around on the surface of Mars. You know, popping out of the red stuff every now and then, crawling around for a while, diving back in. I, I got to run. Thanks for the call. Okay, bye bye. Take care. KVEG. Las Vegas.
@@ -2020,16 +2068,22 @@ And people take everything you say very seriously, very seriously.
 Well, look, I would take the internet about as seriously as my show. In other words, Jeremiah the Bullfrog, or anybody else who comes on here and says something on the radio, you're just saying something on the radio, right? And it's the same deal on the internet. If you write a message in a news group or something, or whatever, wherever on the internet, it's just somebody saying something, and you can't attach any more value to it than you would a phone call you hear on my show here.
 
 [01:59:59] Caller 21 (Jeremiah):  
-Well, my favorite flame on me was Forrest Gump on acid.
+Mm-hmm. Well, my favorite flame on me was Forrest Gump on acid.
 
 [02:00:04] Art Bell:  
-Forrest Gump on acid. They called you Forrest Gump on acid. Not bad actually.
+Forrest Gump on acid? They called you Forrest Gump on acid?
+
+[02:00:07] Caller 21 (Jeremiah):  
+Mm-hmm.
+
+[02:00:08] Art Bell:  
+Not bad actually.
 
 [02:00:11] Caller 21 (Jeremiah):  
-Thoughts are things, and things have wings.
+Thoughts are things, and things have wings. Later.
 
-[02:00:13] Art Bell:  
-Later. Okay, later. I've been flamed. Flaming means when you go after somebody. It's the internet. The internet expression for going after somebody, and lots of people go after me. I learned long ago not to let it bother me, and it actually moved from that to, it invigorates me. I actually enjoy it. I suppose I ought not tell those who do it that I do, but I do really enjoy it. It's kind of like getting faxes from people who go after me. You know, I like reading them.
+[02:00:14] Art Bell:  
+Okay, later. I've been flamed. Flaming means when you go after somebody. It's the internet. The internet expression for going after somebody, and lots of people go after me. I learned long ago not to let it bother me, and it actually moved from that to, it invigorates me. I actually enjoy it. I suppose I ought not tell those who do it that I do, but I do really enjoy it. It's kind of like getting faxes from people who go after me. You know, I like reading them.
 
 [02:00:47] Art Bell:  
 It's funny. I learned not to be offended long ago, and actually, if you any talk show host who does not monitor their mail and their email, if they have it and everything else, for a certain amount of hate, if you're not getting that, you better be worried because it probably means you're not doing very much anything at all. Wildcard line, you're on the air. Hello.
@@ -3021,7 +3075,7 @@ Okay, well I, I will say that. If she's calling for the overthrow of the governm
 She did that. You know, do you know that she did that on this program, and I actually went live for an extra hour. I couldn't believe she was saying it. I wanted to give her a chance to take it back, or squirm out of it, or whatever. And she just dug a deeper hole. And that show ended, and I never had her back, and I never will.
 
 [03:06:29] Caller 32:  
-Right. Well, I don't. I don't disagree with you there. My point is simply that the second video that she made is just chock full of not only video pictures, but also documentation of different things that that clearly show that.
+Right. Well, I don't. I don't disagree with you there. I just- my point is simply that the second video that she made is just chock full of not only video pictures, but also documentation of different things that that clearly show that.
 
 [03:06:46] Art Bell:  
 Yeah, not all her work was bad. Look, sir, we all know there's a hell of a lot that was wrong with what occurred at Waco and Ruby Ridge, but these things are being investigated. Still, we just got done with more Waco hearings. Ruby Ridge yet will produce, I feel, indictments. But the Vince... still not going after the stuff that we... But the Vince Foster case, sir, that one is like all but signed, sealed, and delivered as being a suicide.

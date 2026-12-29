@@ -1220,7 +1220,19 @@ Well, you were producing a flicker rate, you see. Yeah. You were actually were. 
 Yeah, I was. But the thing is that afterwards, I have tried to do this again, and it has not worked.
 
 [01:13:13] Art Bell:  
-It hasn't worked. How? At the time that it did occur, how real did everything seem? How affected were you? I mean, were you totally immersed in this time? Were you? Were you actually there? Were you catching little flickers and flashes of it, or were you there? How far to go?
+It hasn't worked. How-
+
+[01:13:14] Caller 11:  
+And-
+
+[01:13:14] Art Bell:  
+At the time that it did occur, how real did everything seem? How affected were you? I mean, were you totally immersed in this time? Were you? Were you actually there? Were you catching little flickers and flashes of it, or were you there?
+
+[01:13:31] Caller 11:  
+No.
+
+[01:13:31] Art Bell:  
+How far to go?
 
 [01:13:32] Caller 11:  
 No, I felt that I was visiting. It was like I was visiting another city, but I was visiting another time.

@@ -555,13 +555,43 @@ Oh, really?
 Yes.
 
 [00:34:14] Art Bell:  
-All right. Well, see, it really is an exact parallel. People, I tell you, Albert, when we first started talking about this being paralyzed stuff, I would get letters from people who were in tears. They were in tears because they thought it only happened to them. They thought they were the only ones, and they were terrified of it. Talking about it, they didn't talk to people about it. They thought something might have been chronically or fatally, you know, wrong with them or whatever. And they were in tears when they would hear that it was a very common thing. This doggone shadow people thing is exactly the same way. There are people in tears out there who are writing to me saying, "My God, Art, I've been seeing them all my life. I'm afraid to talk to anybody about them." Right. A lot of people were told by parents or grandparents, just like you were,
+All right. Well, see, it really is an exact parallel. People, I tell you, Albert, when we first started talking about this being paralyzed stuff, I would get letters from people who were in tears. They were in tears because they thought it only happened to them. They thought they were the only ones, and they were terrified of it. Talking about it, they didn't talk to people about it. They thought something might have been chronically or fatally, you know, wrong with them or whatever. And they were in tears when they would hear that it was a very common thing.
+
+[00:34:45] Albert Taylor:  
+Mm-hmm.
+
+[00:34:46] Art Bell:  
+This doggone shadow people thing is exactly the same way. There are people in tears out there
+
+[00:34:53] Albert Taylor:  
+Right.
+
+[00:34:54] Art Bell:  
+Who are writing to me saying, "My God, Art, I've been seeing them all my life. I'm afraid to talk to anybody about them."
+
+[00:34:59] Albert Taylor:  
+Right.
+
+[00:35:00] Art Bell:  
+A lot of people were told by parents or grandparents, just like you were,
 
 [00:35:03] Albert Taylor:  
 Right, that something negative.
 
 [00:35:05] Art Bell:  
-Yeah, something negative. That's right. Kneel down and pray. Right. That sort of thing. And I've just I've got these thousands of emails stacked up, and I don't know what to do with it or the subject, Albert.
+Yeah, something negative. That's right. Kneel down and pray.
+
+[00:35:07] Albert Taylor:  
+Right.
+
+[00:35:08] Art Bell:  
+That sort of thing. And-
+
+[00:35:10] Albert Taylor:  
+That's too bad.
+
+[00:35:10] Art Bell:  
+I've just- I've got these thousands of emails stacked up, and I don't know what to do with it or the subject, Albert.
 
 [00:35:16] Albert Taylor:  
 Well, I have some interesting stories that might help you a little bit.
@@ -1332,7 +1362,13 @@ The mind is so incredibly powerful; it takes a lot of practice to control. But i
 Would you say that the average person who has had their first OBE is coming back a happy camper or a scared camper?
 
 [01:21:33] Albert Taylor:  
-Probability wise, 70 to 80% it would be a happy camper. The negative experiences are really in the minority, and they and the more experiences you have, it drops off from there.
+Probability wise, 70 to 80% it would be a happy camper.
+
+[01:21:40] Art Bell:  
+Huh.
+
+[01:21:41] Albert Taylor:  
+The negative experiences are really in the minority, and they and the more experiences you have, it drops off from there.
 
 [01:21:49] Art Bell:  
 All right, you can travel anywhere, which means you could travel to a neighbor's house, right?

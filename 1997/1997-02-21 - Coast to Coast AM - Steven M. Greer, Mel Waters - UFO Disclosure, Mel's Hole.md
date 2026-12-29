@@ -923,7 +923,13 @@ Thank you.
 And I'm sorry about your lip incident there.
 
 [01:50:03] Art Bell:  
-Well, you know what happened? It flowed all over my fingers, and I thought that was you know it almost dries instantly, but it wasn't dry, and so I put it up to start to pick it off, you know the way you do, and instead it flowed right over my lip, and then I closed my lip and the rest you can imagine.
+Well, you know what happened? It flowed all over my fingers, and I thought that was you know it almost dries instantly, but it wasn't dry, and so I put it up to start to pick it off, you know the way you do?
+
+[01:50:13] Caller 7 (Smoker Dave):  
+Uh-huh.
+
+[01:50:14] Art Bell:  
+And instead it flowed right over my lip, and then I closed my lip and the rest you can imagine.
 
 [01:50:20] Caller 7 (Smoker Dave):  
 Neat trick for talk show host.
@@ -1040,7 +1046,19 @@ That's right. The other one that I have is a very, very serious Yeti yell, and I
 Okay.
 
 [01:53:45] Art Bell:  
-Experts on the Yeti who have heard this and say, "Yes, oh yes, that is genuine." Okay. You know, a number of people have studied it. So here comes the genuine Yeti yell, and nobody would ever want to hear this in the dead dark night in the middle of a forest. Here it is. Well, there it is. What does that say to you?
+Experts on the Yeti who have heard this and say, "Yes, oh yes, that is genuine."
+
+[01:53:50] Caller 8 (Mike):  
+Okay.
+
+[01:53:51] Art Bell:  
+You know, a number of people have studied it.
+
+[01:53:52] Caller 8 (Mike):  
+All right.
+
+[01:53:52] Art Bell:  
+So here comes the genuine Yeti yell, and nobody would ever want to hear this in the dead dark night in the middle of a forest. Here it is. Well, there it is. What does that say to you?
 
 [01:54:29] Caller 8 (Mike):  
 Well, I was wondering. I'm recording this right now.
@@ -1049,7 +1067,13 @@ Well, I was wondering. I'm recording this right now.
 Well, what does that say to you? When you hear that, what does that say to you?
 
 [01:54:36] Caller 8 (Mike):  
-"Don't come any closer and go as far away as possible."
+"Don't come any closer-"
+
+[01:54:37] Art Bell:  
+Yeah.
+
+[01:54:37] Caller 8 (Mike):  
+"-and go as far away as possible."
 
 [01:54:39] Art Bell:  
 At least that, huh?
@@ -1867,7 +1891,13 @@ How you doing? My name is Lou from Arkansas.
 Well, hi, Lou.
 
 [02:19:33] Caller 18 (Lou):  
-I'd like to tell you about a little dream that I had a couple years ago. It was a, I believe it's a prophetic dream. It might happen later on down the road, but I was in this like a restaurant, and I thought I was having the meal of my life. I could just like everybody was waiting on me, hand and foot. I could do they do anything they they want. They they.
+I'd like to tell you about a little dream that I had a couple years ago. It was a-
+
+[02:19:38] Art Bell:  
+Mm-hmm.
+
+[02:19:39] Caller 18 (Lou):  
+I believe it's a prophetic dream. It might happen later on down the road, but I was in this like a restaurant, and I thought I was having the meal of my life. I could just like everybody was waiting on me, hand and foot. I could do they do anything they they want. They they.
 
 [02:19:54] Art Bell:  
 Like you were a king.
@@ -2748,10 +2778,19 @@ I would.
 You would? Just based on the dog story?
 
 [02:57:19] Mel Waters:  
-It is in my will that I meet my demise.
+It is in my will,
+
+[02:57:21] Art Bell:  
+What?
+
+[02:57:21] Mel Waters:  
+Should I meet my demise, that-
 
 [02:57:23] Art Bell:  
-That you would be thrown in the hole, disposed of into the well.
+That you would be thrown in the hole.
+
+[02:57:24] Mel Waters:  
+Disposed of into the well.
 
 [02:57:26] Art Bell:  
 I'm not sure the health department would allow that.
@@ -3572,8 +3611,8 @@ Yeah, I was wondering what elements were- was that weight or is that weight comp
 [03:18:58] Mel Waters:  
 It's a standard lead fishing weight.
 
-[03:19:04] Caller 36:  
-You know, you were talking earlier. Art was talking earlier about the heat when you get deep into-
+[03:19:01] Caller 36:  
+Mm-hmm. You know, you were talking earlier. Art was talking earlier about the heat when you get deep into-
 
 [03:19:12] Art Bell:  
 Well, I was speculating. You know, I saw the movie with Pat Boone about the Journey to the Center of the Earth. It's supposed to get hot when you go down, right?

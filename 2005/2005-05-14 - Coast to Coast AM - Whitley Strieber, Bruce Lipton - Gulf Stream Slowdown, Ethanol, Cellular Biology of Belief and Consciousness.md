@@ -841,10 +841,10 @@ What if we put magnetic fields back in?
 Yes.
 
 [01:41:02] Bruce Lipton:  
-And as soon as they did that, people started to get hallucinations and senses that I mean, it just was like it so profoundly changed their perception of reality. I think that-
+And as soon as they did that, people started to get hallucinations and senses that I mean, it just was like it so profoundly changed their perception of reality.
 
 [01:41:12] Art Bell:  
-Actually isn't that the process that produced what's known as a near-death experience?
+I think that actually, isn't that the process that produced what's known as a near-death experience?
 
 [01:41:20] Bruce Lipton:  
 Well, this has been part of it again, and it's part of it says that some way you can let go of the control that you actually are playing through these antennas, and that you can pull out of it. You can be out of your body, and your intention be in the field, and or you can be in your body.

@@ -400,10 +400,16 @@ And you too. Where are you?
 I'm in Overland Park, Kansas.
 
 [00:29:23] Art Bell:  
-Kansas. Let's see. It's the new year. Almost. No, no, it is. Forty-seven.
+Kansas. Let's see. It's the new year. Almost. No, no, it is.
 
 [00:29:29] Caller 6:  
-Yeah. Yeah. Yeah. We saw it on TV. Pretty good. The ball coming down.
+Twelve forty-seven.
+
+[00:29:30] Art Bell:  
+Yeah.
+
+[00:29:31] Caller 6:  
+Yeah. Yeah. We saw it on TV. Pretty good. The ball coming down.
 
 [00:29:35] Art Bell:  
 Yeah.

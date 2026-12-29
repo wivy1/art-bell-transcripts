@@ -494,7 +494,7 @@ Yes.
 [Speaking Hopi]
 
 [00:56:51] Art Bell:  
-Grandfather. We must take a break now. When we come back, we will look for the answer to that question. All right? Okay. All right. Everybody, stay right there. Thank you very much. You are listening to what I believe to be a first on radio. You're listening to two Hopi elders, and we are discussing Hopi prophecy, something that has not been done in public until now. I hope you're listening carefully. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
+All right. I must break in here, Grandfather. We must take a break now. When we come back, we will look for the answer to that question. All right? Okay. All right. Everybody, stay right there. Thank you very much. You are listening to what I believe to be a first on radio. You're listening to two Hopi elders, and we are discussing Hopi prophecy, something that has not been done in public until now. I hope you're listening carefully. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [00:58:26] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.

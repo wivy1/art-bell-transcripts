@@ -697,7 +697,7 @@ I have no idea what you're talking about. What do you... what do you...
 Well, I wanted to tell you when after 1,000 years, all the accumulated forces of the rocket launchings would make the Earth slow. Oh, we don't know by a millisecond or what.
 
 [00:56:44] Art Bell:  
-I've got you. All right, thank you. I see what he's saying now. He's saying that rockets launching themselves from the Earth's surface on a consistent basis, attaining escape velocity, will act sort of like retro rockets for the Earth, slowing the Earth itself. Finally, I grasped what he was trying to tell me there. I, I'm, I'm unsure exactly, frankly, how to respond. That. Interesting. Very interesting. I suppose it could be. Anything could be, right? We'll be back in just one. Yeah, I don't know whether we're slowing up the Earth or not. That sort of-will you know, Art? If man had been meant to go out into space, God would have strapped rockets to his butt, or something. So I don't know. They've measured any slowing of the Earth as a result of all the rockets we fired. Be interesting to know. West of the Rockies, you're on the air. Hi.
+I've got you. All right, thank you. I see what he's saying now. He's saying that rockets launching themselves from the Earth's surface on a consistent basis, attaining escape velocity, will act sort of like retro rockets for the Earth, slowing the Earth itself. Finally, I grasped what he was trying to tell me there. I, I'm, I'm unsure exactly, frankly, how to respond to that. Interesting. Very interesting. I suppose it could be. Anything could be, right? We'll be back in just one. Yeah, I don't know whether we're slowing up the Earth or not. That sort of-will you know, Art? If man had been meant to go out into space, God would have strapped rockets to his butt, or something. So I don't know. They've measured any slowing of the Earth as a result of all the rockets we fired. Be interesting to know. West of the Rockies, you're on the air. Hi.
 
 [00:58:05] Caller 10 (Andy):  
 Hey, Art.
@@ -955,7 +955,13 @@ Yeah, 20 minutes. That's one thing, but three and a quarter hours.
 Mm-hmm.
 
 [01:09:32] Art Bell:  
-That's really thoroughly, completely, utterly dead. Oh, it is. And that is a reanimation of a body.
+That's really thoroughly, completely, utterly dead.
+
+[01:09:38] Caller 12 (Leslie):  
+Oh, it is.
+
+[01:09:38] Art Bell:  
+And, um, and that is a reanimation of a body.
 
 [01:09:41] Caller 12 (Leslie):  
 Mm-hmm.
@@ -2986,7 +2992,13 @@ I'm not going to do it.
 I had sent you a fax. I didn't know if you had gotten it.
 
 [02:38:13] Art Bell:  
-You know, I get all kinds of. I did, yes, thank you. I get all kinds of invitations of that kind, or to go out on the road and do a show here or there. And you know, I don't do it. The reason I don't do it is because when I get out of my element, I don't do the same kind of program.
+You know, I get all kinds of. I did, yes, thank you. I get all kinds of invitations of that kind,
+
+[02:38:20] Caller 36 (Chris):  
+Yeah.
+
+[02:38:20] Art Bell:  
+Or to go out on the road and do a show here or there. And you know, I don't do it. The reason I don't do it is because when I get out of my element, I don't do the same kind of program.
 
 [02:38:33] Caller 36 (Chris):  
 That's too bad. They couldn't do something where they didn't actually want to come into your studio.
@@ -3073,7 +3085,13 @@ Hi, WKXY, Sarasota.
 Sarasota.
 
 [02:44:42] Caller 38:  
-You know the death clinics. Yeah. I think it's kind of a hopelessness when people give the welfare or responsibility of their living over to the government. They're too willing to turn the responsibility of their dying over.
+You know the death clinics?
+
+[02:44:44] Art Bell:  
+Yeah.
+
+[02:44:44] Caller 38:  
+I think it's kind of a hopelessness when people give the welfare or responsibility of their living over to the government. They're too willing to turn the responsibility of their dying over.
 
 [02:44:55] Art Bell:  
 Yep.

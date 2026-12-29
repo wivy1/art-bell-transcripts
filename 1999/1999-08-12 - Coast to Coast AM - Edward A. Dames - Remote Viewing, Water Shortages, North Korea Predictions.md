@@ -1670,7 +1670,7 @@ Yes, I could do that. I could do that effectively, but I would not want to do it
 Yes.
 
 [01:56:23] Edward A. Dames:  
-There may be pain involved. That in the end is a blessing in disguise, because it's character building in nature. So I don't - who wants to know everything? Takes all the fun out of life anyway.
+There may be pain involved. That in the end is a blessing in disguise, because it's character building in nature. So I know - who wants to know everything? Takes all the fun out of life anyway.
 
 [01:56:33] Art Bell:  
 To hear Ed Dames say that is quite a surprise. This is from Paula Murray in Kansas City, and she's dead right. She says, "Art, the reason Nostradamus experts say July through September is because the actual origin of the words of the famous quatrain are Sept Mois, which can be interpreted as the seventh month, or month of September, or because Nostradamus wrote sort of in riddles, it could be a clever way of indicating the time period of July through September." You agree with that, Ed?

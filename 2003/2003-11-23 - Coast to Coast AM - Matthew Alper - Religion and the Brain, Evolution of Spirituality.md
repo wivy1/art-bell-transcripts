@@ -206,7 +206,7 @@ Now basically from that story, I went on and I looked at a number of different c
 I have, yes.
 
 [00:34:43] Caller 3 (Sean):  
-It's a very large bat. It's like a Chihuahua in a hang glider. It's big. Now the body of that bat is about 9 to 14 inches long. These were about 2 feet long and white. And there were two of them. And they popped out of this hole and scampered around the tree and ran up. And I tried to get another sight of them. And I was living in the country in Florida and have an interest in wildlife science. And so was just trying to get a sight of them, and I went into my wife at the time, and I said, "My gosh, I've just seen something that looked like an albino fruit bat or something. Let's look on the internet see if there's any description of this kind of being or creature." I don't want to sound too spooky here. Out there, we couldn't find anything, and it's really only now, years later. I don't live in Florida. Not even married anymore.
+It's a very large bat. It's like a Chihuahua in a hang glider. It's big. Now the body of that bat is about 9 to 14 inches long. These were about 2 feet long and white. And there were two of them. And they popped out of this hole and scampered around the tree and ran up. And I tried to get another sight of them. And I was living in the country in Florida and have an interest in wildlife science. And so was just trying to get a sight of them, and I went into my wife at the time, and I said, "My gosh, I've just seen something that looked like an albino fruit bat or something. Let's look on the internet see if there's any description of this kind of being or creature." I don't want to sound too spooky here. Out there, we couldn't find anything, and it's really only now, years later. I don't live in Florida. Not even married anymore. And-
 
 [00:35:41] Art Bell:  
 You think you might have seen a chupa? Okay, well, listen. Go to the website `coasttocoastam.com`. As you were speaking to me, I uploaded the only photograph that I think it may be an accurate picture. I can't say that. I don't know it to be an accurate photograph of a chupacabra. Anyway, it's scary as hell, and it's the only one that has ever been, let's say, passed on to me as being a chupacabra and something that I utterly don't recognize. Otherwise, there may be somebody out there that does, but it's pretty creepy. On my webcam right now. If you go to `coasttocoastam.com`. West of the Rockies, you're on the air.
@@ -434,16 +434,16 @@ Oh, hold on. You know what? Maybe I'm in a bad spot.
 Are you on a cell phone?
 
 [00:40:44] Caller 6 (James):  
-I'm on a cordless.
+I'm on a cordless. Might be-
 
 [00:40:44] Art Bell:  
 On a cordless phone. Yes.
 
 [00:40:47] Caller 6 (James):  
-How's that?
+How's that? Sorry.
 
 [00:40:49] Art Bell:  
-Sorry. Okay, we'll try it again.
+Okay, we'll try it again.
 
 [00:40:50] Caller 6 (James):  
 Okay, I borrowed my mother's car one night, right?
@@ -1150,10 +1150,10 @@ And it decides our laws. It decides what's just, what's unjust.
 Then in your new brave new world, science would write the rules.
 
 [01:42:18] Matthew Alper:  
-Right.
+Right. Right.
 
 [01:42:20] Art Bell:  
-Right. Science would write the rules.
+Science would write the rules.
 
 [01:42:22] Matthew Alper:  
 Right. So I believe. I believe, for instance, that the United States Constitution is probably one of the closest documents to based purely in social science.

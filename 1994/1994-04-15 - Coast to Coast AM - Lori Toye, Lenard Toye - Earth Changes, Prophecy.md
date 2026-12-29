@@ -2116,7 +2116,13 @@ Typical.
 Very typical, Art. Very typical. What's happening is that people's buttons get pushed.
 
 [02:01:44] Art Bell:  
-Oh yes. Twisted and pulled and tweaked.
+Oh yes.
+
+[02:01:45] Lenard Toye:  
+And, and, and-
+
+[02:01:45] Art Bell:  
+Twisted and pulled and tweaked.
 
 [02:01:47] Lenard Toye:  
 And there really is nothing wrong with that at all. That is part of who we are as a culture, as a world, and it's not that critical.

@@ -485,7 +485,19 @@ That's right.
 And then you scare the hell out of people about that. I mean, that's good science fiction to me. My kind of science fiction. I don't like the fantasy science fiction. I like something that's based on well, like Contact, for example. I thought it was superb. There's a lot of movies I really love, but most of them are based on possible, at least possible reality, and maybe we got a little close with this.
 
 [00:50:19] Michio Kaku:  
-That's right. There's a difference between Lord of the Rings and Jurassic Park. Indeed. Lord of the Rings is just pure fantasy. No one thinks there's a kernel of truth in Lord of the Rings. Right. But the Jurassic Park, I mean, there's a kernel of truth there, you know. So it's something that you know you really have to think twice about when you see the movie Jurassic Park. And I think in situations like this, it's another situation where you really have to think twice. You know, is there a tipping point for the North Atlantic Gulf Stream? You know, and we have one big science experiment. The planet Earth, basically, we're tinkering with.
+That's right. There's a difference between Lord of the Rings and Jurassic Park.
+
+[00:50:24] Art Bell:  
+Indeed.
+
+[00:50:24] Michio Kaku:  
+Lord of the Rings is just pure fantasy. No one thinks there's a kernel of truth in Lord of the Rings.
+
+[00:50:29] Art Bell:  
+Right.
+
+[00:50:29] Michio Kaku:  
+But the Jurassic Park, I mean, there's a kernel of truth there, you know. So it's something that you know you really have to think twice about when you see the movie Jurassic Park. And I think in situations like this, it's another situation where you really have to think twice. You know, is there a tipping point for the North Atlantic Gulf Stream? You know, and we have one big science experiment. The planet Earth, basically, we're tinkering with.
 
 [00:50:58] Art Bell:  
 All right, let's move away from that. Enough plugging into the movie, even though it is fascinating and the debate's fascinating going on over it. I've got somebody asked me a few weeks ago a question that I haven't been able to yet answer. What is the speed of gravity?

@@ -948,7 +948,10 @@ Okay.
 [01:16:03] Caller 6:  
 Okay. Thank you.
 
-[01:16:04] Art Bell:  
+[01:16:05] Michael Newton:  
+Sure.
+
+[01:16:05] Art Bell:  
 Thank you. East of the Rockies, you're on the air with Dr. Michael Newton. Hi. Hello there. No, you're not. First-time caller line. You're on the air with Michael Newton, Dr. Michael Newton. Hi.
 
 [01:16:15] Caller 7 (Ron):  

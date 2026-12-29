@@ -992,10 +992,16 @@ Boy.
 But the incident on the Korean Peninsula is very strongly apparent to us, and the use of a missile to deliver the weapon is apparent also.
 
 [01:41:07] Art Bell:  
-Ah, all right. I can only imagine. I'm afraid I can imagine where it would go from there, and I would appreciate it if you get any updates. And again, you have no timeline for.
+Ah, all right. I can only imagine. I'm afraid I can imagine where it would go from there, and I would appreciate it if you get any updates. And again, you have no timeline for this.
 
 [01:41:19] Edward A. Dames:  
-No, we have to work timelines next. Next just means next, and you know I'd be guessing, but.
+No, we have to work timelines next.
+
+[01:41:21] Art Bell:  
+Mm-hmm.
+
+[01:41:22] Edward A. Dames:  
+Next just means next, and you know I'd be guessing, but.
 
 [01:41:26] Art Bell:  
 All right. What else have you been working on? You said there is some pretty dire information. Did we already cover that when we covered the pathogen?
@@ -1670,7 +1676,7 @@ Higher-level search terms.
 So when you go in and you look at the devil or pure evil, it's something you would not recommend people do. Now you've got a lot of tapes out there, and a lot of people are going to be able to remote view. You wouldn't recommend that as one of the early targets?
 
 [02:26:54] Edward A. Dames:  
-No, I certainly would not. No.
+No, I certainly would not. Nope.
 
 [02:26:56] Art Bell:  
 Is there danger for a person? Now, we've talked about this before. You've generally said there is not danger in remote viewing.
@@ -1799,7 +1805,13 @@ Well, my stepdaughter is 15. My son is 15. My youngest son is 13. My youngest so
 What about advice to parents of these children? Any words of advice for them?
 
 [02:35:43] Edward A. Dames:  
-It's a personal decision, aren't they? You know, I've talked to parents about who are remote viewers, and they know that this works. And again, it's a personal decision. What do you do with the information? Do you could stick your head in the sand, or you know, pull your neck in and pretend like nothing's happening. But if you don't do that, and you're aware that something is happening, for instance, here's a 26-year-old man who's buried food in the ground, C rations or K rations or something like that. Something told him to do that. Maybe it was an insurance policy. But there's something out there. People smell this coming. You can either choose to ignore it or choose to pay attention to it. One way or another, it's very troublesome.
+It's a personal decision, aren't they? You know, I've talked to parents about who are remote viewers, and they know that this works. And again, it's a personal decision. What do you do with the information? Do you could stick your head in the sand, or you know, pull your neck in and pretend like nothing's happening. But if you don't do that, and you're aware that something is happening, for instance, here's a 26-year-old man who's buried food in the ground, C rations or K rations or something like that. Something told him to do that. Maybe it was an insurance policy. But there's something out there. People smell this coming. You can either choose to ignore it or choose to pay attention to it.
+
+[02:36:25] Art Bell:  
+Uh-huh.
+
+[02:36:26] Edward A. Dames:  
+One way or another, it's, it's very troublesome.
 
 [02:36:28] Art Bell:  
 You know, Ed. Certainly, it's going to be true that there are some people who are better off not knowing, aren't there?
@@ -2057,7 +2069,13 @@ I'm in Mobile, Alabama.
 All right.
 
 [02:51:08] Caller 19:  
-And I have two questions, if I may. The first question is for both of you, okay? Because if you have heard of this man, or even if you haven't, I'd like if perhaps you could get him on as a guest, maybe in sometime in the near future. Have either of you heard of Dr. Carl Baugh? B-A-U-G-H. He is the director of Creation Evidences Museum in Glen Rose, Texas. And
+And I have two questions, if I may. The first question is for both of you.
+
+[02:51:12] Art Bell:  
+Okay.
+
+[02:51:13] Caller 19:  
+Um, because if you have heard of this man, or even if you haven't, I'd like if perhaps you could get him on as a guest, maybe in sometime in the near future. Have either of you heard of Dr. Carl Baugh? B-A-U-G-H. He is the director of Creation Evidences Museum in Glen Rose, Texas. And
 
 [02:51:33] Art Bell:  
 I'm familiar with his organization.
@@ -2330,7 +2348,7 @@ All right.
 My specific question is: Am I better off owning everything free and clear, or should I mortgage to the max?
 
 [03:01:38] Art Bell:  
-That is an interesting question. Economic collapse, the market is roaring along, up and down, up and down. But basically, the economy is. I saw. I think I saw USA Today. The headline yesterday was sizzling. How long will this sizzling continue?
+All right. Uh, that is an interesting question. Economic collapse, the market is roaring along, up and down, up and down. But basically, the economy is. I saw. I think I saw USA Today. The headline yesterday was sizzling. How long will this sizzling continue?
 
 [03:01:56] Edward A. Dames:  
 Until a confluence of events occurs early next year, late spring, actually. Until you have a war, in conjunction with no food, in conjunction with disease, disease to the point where many people do not show up for work. When those three things begin to occur and occur concurrently, that's the beginning of the collapse.

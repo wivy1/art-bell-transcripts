@@ -1730,10 +1730,10 @@ You can't get it. See, I advise gold coins in this time of real instability. I'm
 It was strange. Yeah, it really was strange.
 
 [02:04:03] Gerald Celente:  
-And so I say to myself, I'm going to mess with these guys. These guys are for real. I mean, they-they whacked the Pentagon, General Headquarters. Yes.
+And so I say to myself, I'm going to mess with these guys. These guys are for real. I mean, they-they whacked the Pentagon, General Headquarters.
 
-[02:04:14] Art Bell:  
-Yep. Yep.
+[02:04:13] Art Bell:  
+Yep. Yep. Yep.
 
 [02:04:15] Gerald Celente:  
 So anyway, that's how I look at things, and that's why when I say I'm a political atheist, you know, things happen. Okay, what do I do next?
@@ -1822,11 +1822,11 @@ Well, the current Pope is very conservative. What could the Catholic Church do? 
 [02:12:42] Gerald Celente:  
 Not necessarily, because people see trends come and go, and they don't act on them because they're so blinded by an ideology or a belief.
 
-[02:12:50] Art Bell:  
-That's true.
+[02:12:49] Art Bell:  
+That's true. That's true.
 
 [02:12:50] Gerald Celente:  
-That's true. And what they need to do is to bring back people into it is probably getting closer to the kind of things that Christ talked about, like helping the needy, the lonely, the elderly. You know those little kinds of things.
+And, and what they, what they need to do is to bring back people into it is probably getting closer to the kind of things that Christ talked about, like helping the needy, the lonely, the elderly. You know those little kinds of things.
 
 [02:13:06] Art Bell:  
 Yeah.
@@ -2225,7 +2225,7 @@ Oh, I'm sorry.
 Yeah, caller, caller. I didn't know. Caller.
 
 [02:33:25] Caller 11:  
-Yeah, I guess one of the other things I was just looking something up, and some of the things I have here with me, I actually have my laptop up and running, and I'm looking at one of the things that might disprove your guest.
+Yeah, I guess one of the other things I was just looking something up, and some of the things I have here with me, I actually have my laptop up and running, and I'm looking at one of the things that might disprove your guest's theory.
 
 [02:33:41] Art Bell:  
 What would that be? Yeah, what is that?

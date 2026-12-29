@@ -359,7 +359,13 @@ Okay, let me try this angle. I guess maybe the reason I say I don't want an expe
 I totally relate to what you're saying because I'm the same way. And when I became aware that this happening, I was truly... I went through a period of absolute devastation and shattered, and I felt literally like a moth being drawn into a flame. And I was, I went through a period of anger and resentment. And but while that was occurring, I was also experiencing the joy in absolutely profound, phenomenal experience. I mean, in the orgasms, excuse me, but I mean, I don't.
 
 [00:23:41] Art Bell:  
-As long as we're on the subject, isn't it a little like rape?
+As long as we're on the subject,
+
+[00:23:42] Joy Gilbert:  
+Yeah.
+
+[00:23:44] Art Bell:  
+isn't it a little like rape?
 
 [00:23:48] Joy Gilbert:  
 Great. I'll tell you, those were some of the feelings that I had. And but the reality is, Art, is that we live in a culture where we perceive that we are alone and that we are intelligent and that we are the masters of ourselves and you know we are the individual, all-powerful, all-knowing and the reality is is we are only an aspect of creation. I mean, particularly Westerners have this perception that you know we create our own destiny and that everything that happens to us you know we're responsible for and we can change it and it's true. I mean, in reality, a part of that is also true, but we are also a part of a vast creation which we are integrated into. We are an integral part of that, and the will of creation is going to be sustained over what you want.

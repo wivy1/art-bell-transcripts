@@ -554,10 +554,10 @@ Right.
 It seems to well not maybe attract, but that doesn't seem to harm the presence of these parasites that I mentioned before.
 
 [01:03:32] Art Bell:  
-Well, I certainly agree with you that dwelling on things spiritual invites them in. It opens the negative way,
+Well, I certainly agree with you that dwelling on things spiritual invites them in. It opens the-
 
 [01:03:40] Paul F. Eno:  
-Yeah.
+In a negative way, yeah.
 
 [01:03:41] Art Bell:  
 Yeah. It opens the first door that allows them in.

@@ -296,7 +296,7 @@ Yeah, certainly as good as that.
 Yeah. And Cayce predicted it. You say it is there.
 
 [00:36:21] John Anthony West:  
-Oh, I mean, there's no. Again, you know, the seismographs don't channel. Don't argue with the seismographs.
+Oh, I mean, there's no. Again, you know, the seismographs don't channel. Go argue with the seismographs.
 
 [00:36:28] Art Bell:  
 I hear you. All right. If we should find now, this is all way into speculation, but suppose we found the Library of Atlantis, what would you imagine it might contain?

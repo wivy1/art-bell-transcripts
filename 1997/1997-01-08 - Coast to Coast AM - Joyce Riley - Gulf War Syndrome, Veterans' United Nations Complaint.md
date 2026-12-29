@@ -436,10 +436,10 @@ Back now to Joyce Riley in Houston, Texas. Joyce, just a little bit of speculati
 Well, we already know that they have experimented with different types of viruses and bacteria. That's pretty well documented. That information has been put into some actual government documents that we've been able to obtain. And the concern is, is why are they doing this?
 
 [01:05:12] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [01:05:13] Joyce Riley:  
-Yeah. If they want to see how a disease affects a certain population. You know, one of them was done at an airport to see how far it would transfer. I mean, the kinds of you know within the people within the airport. These kinds of experiments, I think, are violation of our human rights.
+If they want to see how a disease affects a certain population. You know, one of them was done at an airport to see how far it would transfer. I mean, the kinds of you know within the people within the airport. These kinds of experiments, I think, are violation of our human rights.
 
 [01:05:30] Art Bell:  
 I should say.

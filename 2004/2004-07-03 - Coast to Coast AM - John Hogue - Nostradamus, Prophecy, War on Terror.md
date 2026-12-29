@@ -131,10 +131,10 @@ Beats the hell out of me, and I've really thought about it too. I was very much 
 I just feel that the bombing that's going on it's starting to wake these people up a little bit.
 
 [00:25:56] Art Bell:  
-Well, understand
+Well, l-
 
-[00:25:57] Caller 2 (Barry):  
-Why we didn't go in there from the beginning.
+[00:25:56] Caller 2 (Barry):  
+I don't understand why we didn't go in there from the beginning and just bomb-
 
 [00:25:58] Art Bell:  
 Yeah, but look, sir, look, look, the Israelis do that, don't they? They blow up Palestinians homes and stuff like that. And what does it get them?

@@ -671,10 +671,22 @@ Absolutely, and that's a shame. And you know, everybody is. But see, that's up r
 Have you done a lot of world travel?
 
 [01:02:30] James Redfield:  
-Not a lot, but some.
+Not a lot, but-
+
+[01:02:33] Art Bell:  
+Some?
+
+[01:02:33] James Redfield:  
+Some.
 
 [01:02:34] Art Bell:  
-Well, this is a very rich, fortunate, blessed, materialistically anyway country at the moment. And when you travel a lot in the rest of the world, particularly in the third world, they're working as hard as they can, including in China and elsewhere, to have what we have.
+Well, this is a very rich, fortunate, blessed, materialistically anyway country
+
+[01:02:41] James Redfield:  
+Yeah.
+
+[01:02:41] Art Bell:  
+at the moment. And when you travel a lot in the rest of the world, particularly in the third world, they're working as hard as they can, including in China and elsewhere, to have what we have.
 
 [01:02:53] James Redfield:  
 Yeah.

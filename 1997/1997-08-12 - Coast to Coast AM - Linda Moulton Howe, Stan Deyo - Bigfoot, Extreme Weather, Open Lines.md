@@ -569,13 +569,25 @@ Okay, first off, I got a scanner and I listen to the mirror frequency.
 Yes.
 
 [00:56:51] Caller 6 (Nick):  
-Now I hear them. I guess it's called packet.
+Now I hear them. I guess it's called packet, where-
 
 [00:56:55] Art Bell:  
-Where? Yes, packet sounds like when you call the internet and it's the modem picking up.
+Yes, packet.
 
-[00:57:01] Caller 6 (Nick):  
-Yes. Now, is there a way I can see what it actually is?
+[00:56:56] Caller 6 (Nick):  
+It sounds like-
+
+[00:56:57] Art Bell:  
+Mm-hmm.
+
+[00:56:57] Caller 6 (Nick):  
+When you call the internet and it's the modem picking up.
+
+[00:57:01] Art Bell:  
+Yes.
+
+[00:57:02] Caller 6 (Nick):  
+Now, is there a way I can see what it actually is?
 
 [00:57:06] Art Bell:  
 Oh, absolutely. Absolutely, yes. Go to an amateur radio supply store. Any of them, and they will supply you with a packet decoder.
@@ -1463,7 +1475,7 @@ Hey, Art Bell?
 That's me.
 
 [01:44:17] Caller 15:  
-How you doing, sir? I'm a tugboat captain in Louisiana, and I've been entertained by you for several years since you've been down here on this and then between the New Orleans and Baton Rouge Harbor.
+How you doing, sir? This is- I'm a tugboat captain in Louisiana, and I've been entertained by you for several years since you've been down here on this and then between the New Orleans and Baton Rouge Harbor.
 
 [01:44:27] Art Bell:  
 Are you on a tugboat right now?
@@ -2009,7 +2021,13 @@ Well, hey. That's my old alma mater, you know.
 Yeah.
 
 [02:19:54] Caller 19 (Ice Man):  
-I call them up and give them hell regularly because I miss your first half an hour to hour because they're playing Channel Two News. But then they rerun you at two o'clock in the morning. I get the first hour.
+I call them up and give them hell regularly because I miss your first half an hour to hour because they're playing Channel Two News. But then they re- rerun you at two o'clock in the morning.
+
+[02:20:07] Art Bell:  
+I see.
+
+[02:20:07] Caller 19 (Ice Man):  
+I get the first hour.
 
 [02:20:08] Art Bell:  
 I see. Well, I'm going to be there, and I'm looking forward to see. I wonder if Anchorage will seem really different to me. I kind of doubt it.
@@ -3134,10 +3152,10 @@ I know, but he's dead.
 He's dead, exactly.
 
 [02:47:43] Art Bell:  
-And his music lives on, and I like a lot of Elvis music. Exactly.
+And his music lives on, and I like a lot of Elvis music, but-
 
 [02:47:46] Caller 26:  
-As an Elvis fan, I think that even if he's not dead, I think as Elvis fans, we should respect his wishes. If he chooses to fake his death, then we, as Elvis fans, need to say, "Okay, he had his reasons. Accept it. Don't try to search for him. He's, you know, if he's dead, so be it. If he chooses to be alive and fake his death, so be it."
+Exactly. As an Elvis fan, I think that even if he's not dead, I think as Elvis fans, we should respect his wishes. If he chooses to fake his death, then we, as Elvis fans, need to say, "Okay, he had his reasons. Accept it. Don't try to search for him. He's, you know, if he's dead, so be it. If he chooses to be alive and fake his death, so be it."
 
 [02:48:08] Art Bell:  
 See, you do, you do, you do think he's alive, don't you?
@@ -3155,10 +3173,10 @@ Nah, I think he died. I think he died.
 Well, then.
 
 [02:48:17] Caller 26:  
-And if he's not dead, so what? I don't care. I don't care. His music lives on.
+And if he's not dead, so what? I don't care. I don't care. His mu- his music lives on. Period.
 
 [02:48:22] Art Bell:  
-All right, let's just imagine for a second he's not dead.
+All right, let's, let's just imagine for a second he's not dead.
 
 [02:48:26] Caller 26:  
 Okay.
@@ -3455,7 +3473,13 @@ Oh, I love it.
 Same here.
 
 [03:10:56] Caller 29:  
-I love it. I absolutely love it, and when you played it, you know there is there has been so many things that I have wanted to call you about. But this is the one. And I've sat here in you know, punch readout so many times at night.
+I love it. I absolutely love it, and when you played it, you know there is there has been so many things that I have wanted to call you about.
+
+[03:11:07] Art Bell:  
+But this is the one.
+
+[03:11:08] Caller 29:  
+And I've sat- I've sat here and, you know, punched redial so many times at night.
 
 [03:11:13] Art Bell:  
 Listen, can you hold on? I'm here at the bottom of the hour, and I got a break. All right.
@@ -3800,13 +3824,19 @@ Yes.
 Who?
 
 [03:24:17] Art Bell:  
-Boy, where have you been? I did a whole Men in Black thing last Friday night, Saturday morning.
+Boy, where have you been? I did a whole Men in Black thing last Friday night, Saturday morning. And we, we-
 
 [03:24:23] Caller 31 (Nathaniel):  
-I heard, I read that, but did any Men in Black phone in?
+I, I heard, I read that, but did any Men in Black phone in?
 
 [03:24:26] Art Bell:  
-Many. We'll do it again. No, I'll do something else. I mean, we had one man in black after another. It's like they were in line.
+Many.
+
+[03:24:27] Caller 31 (Nathaniel):  
+Well, do it again.
+
+[03:24:28] Art Bell:  
+No, I'll do something else. I mean, we had one man in black after another. It's like they were in line.
 
 [03:24:36] Caller 31 (Nathaniel):  
 What were they saying?

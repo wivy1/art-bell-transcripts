@@ -467,7 +467,13 @@ Yeah, they're saying if the shelves go, but if the whole ice content around the 
 Well, you know, they're already warning people in Australia and down some of the islands in the south, the southwest Pacific. They're not going to be here in 10 to 20 years. The water level is climbing, and don't buy you know beach shore property in Queensland on the you know the North.
 
 [00:36:24] Art Bell:  
-The North Pole is melting too. Yep. Our Navy now has a plan for navigation of the North Pole Sea. What they say is going to be a sea. No more hiding under the ice for our nuclear submarines or anything like that. They're projecting it'll be a sea, and it'll have to be patrolled.
+The North Pole is melting too.
+
+[00:36:26] Stan Deyo:  
+Yep.
+
+[00:36:26] Art Bell:  
+Our Navy now has a plan for navigation of the North Pole Sea. What they say is going to be a sea. No more hiding under the ice for our nuclear submarines or anything like that. They're projecting it'll be a sea, and it'll have to be patrolled.
 
 [00:36:43] Stan Deyo:  
 Yeah. Yeah.
@@ -1586,10 +1592,10 @@ Yes, yes, that stuff is moving at us rather than away from us. So that that has 
 With regard to the blue shifted galaxies, would-
 
 [02:24:41] Paul J. Steinhardt:  
-It's only our neighbors?
+It's only our neighbors. I mean-
 
 [02:24:41] Art Bell:  
-I mean, I understand, but would we would you say it's possible there would be a collision, or it's an inevitability in your model there would be one?
+Our ne- I, I understand, but, but would we- would you say it's possible there would be a collision, or it's an inevitability in your model there would be one?
 
 [02:24:51] Paul J. Steinhardt:  
 This has nothing to do with my model. Again, this is local neighborhood, but on the scales that I'm talking about-

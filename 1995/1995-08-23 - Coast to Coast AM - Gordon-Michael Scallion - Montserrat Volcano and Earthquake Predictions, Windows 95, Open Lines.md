@@ -555,7 +555,13 @@ All right. How are you managing to hear us? We're not on yet in Las Vegas. Pardo
 I was wondering how you're managing to hear us. We're not on yet in Las Vegas.
 
 [01:11:13] Caller 9 (Terry):  
-Well, I borrowed this radio from my friend that is getting the signal. I don't know how he's getting it, but we're getting it. Good. He was originally from the Phoenix area.
+Well, I borrowed this radio from my friend that is getting the signal. I don't know how he's getting it, but we're getting it.
+
+[01:11:21] Art Bell:  
+Good.
+
+[01:11:21] Caller 9 (Terry):  
+He, he was originally from the Phoenix area.
 
 [01:11:24] Art Bell:  
 I see.
@@ -768,13 +774,25 @@ Well,
 That part of it's indisputable. Now you can say he's full of bunk, and I have no problem with that. But on the other hand, you ought to look into his percentage of success.
 
 [01:20:34] Caller 13:  
-Well, once again, I would like to have the scientific. Maybe you should challenge the scientific community to come up with explanations on what's going on. I do. I don't hear their voices.
+Well, once again, I would like to have the scientific. Maybe you should challenge the scientific community to come up with explanations on-
+
+[01:20:43] Art Bell:  
+I do.
+
+[01:20:44] Caller 13:  
+what's going on.
+
+[01:20:45] Art Bell:  
+I do.
+
+[01:20:45] Caller 13:  
+And I don't hear their voices.
 
 [01:20:46] Art Bell:  
-I do. I absolutely do, and I hereby do so. Okay.
+I do. I absolutely do, and I hereby do so.
 
 [01:20:50] Caller 13:  
-Well, I appreciate that, but I haven't heard that on your show.
+Okay. Well, I appreciate that, but I haven't heard that on your show.
 
 [01:20:53] Art Bell:  
 All right. Well, then hear it now. I hereby absolutely, absolutely challenge anybody out there to dispute his record thus far, or to match it using some sort of scientific basis. Now, I have no idea, and I'll say it again: whether to say Gordon-Michael Scallion is the real thing. I'm only giving you my opinion. I've had very extensive private conversations with Scallion, and his concerns, his interests, his intensity, in person, in private, is no different than you just heard in that interview. No different. When he gets me on the line privately, and we've talked for hours, we don't talk about selling his newsletter or any of the rest of it. His center, his interest, his focus, are his visions, and that's it. That's it. And as a matter of fact, I talked to the institute the other day, and he is presently tuckered out big time, totally tired, psychically wasted, and it's from what's coming, what he's seen, and all the rest of it. So, you heard what he had to say, and as I said at the termination of that interview, you may and are welcome to conclude whatever you wish from it. Take the good parts, reject the bad parts, put your head in the sand, say he's a fool, say whatever you want. I simply presented it for your edification based on recent events. Wildcard line, you're on the air.
@@ -1999,7 +2017,19 @@ Mm-hmm.
 And I absolu… you know, I'm no, uh, 100% Caribbean expert either, but I don't…
 
 [02:34:59] Art Bell:  
-Well, he mentioned. He mentioned. Excuse me. He mentioned the adjacency to Martinique, and I know exactly where Martinique is. I was there three years ago, so I promise you that's in the Caribbean.
+Well, he mentioned. He mentioned. Excuse me. He mentioned the adjacency to Martinique, and I know exactly where Martinique is.
+
+[02:35:09] Caller 30 (Dan):  
+Right.
+
+[02:35:09] Art Bell:  
+I was there three years ago, so-
+
+[02:35:11] Caller 30 (Dan):  
+Yeah.
+
+[02:35:11] Art Bell:  
+I, I promise you that's in the Caribbean.
 
 [02:35:14] Caller 30 (Dan):  
 Well, I'll do a little more checking on it. Pull out my localized maps and see what I can find out.
@@ -3117,7 +3147,7 @@ Yeah yeah
 it back to normal.
 
 [03:17:42] Art Bell:  
-No, you're absolutely right. Well, I, oh, you know what's funny? We were talking about the Space Needle and the company, the company that did this, put Wheel of Fortune on the Space Needle. They sent me a fax, and they said, "Yes, we did it, and it'll be undone here in a day or two, and then done into something else." So occasionally, I guess they just, you know, they do that with the Space Needle up there. They just sort of decorated one way or the other. And I don't know. I sort of thought of it as Space Needle sacrilege, but you know, it's Seattle, so I guess as long as it doesn't bother the people of Seattle, it should not bother me. It just, I don't know. I don't. They had everything but Vanna twirling on top. East of the Rockies, you're on the air. Hello.
+Primer paint, yeah. No, you're absolutely right. Well, I, oh, you know what's funny? We were talking about the Space Needle and the company, the company that did this, put Wheel of Fortune on the Space Needle. They sent me a fax, and they said, "Yes, we did it, and it'll be undone here in a day or two, and then done into something else." So occasionally, I guess they just, you know, they do that with the Space Needle up there. They just sort of decorated one way or the other. And I don't know. I sort of thought of it as Space Needle sacrilege, but you know, it's Seattle, so I guess as long as it doesn't bother the people of Seattle, it should not bother me. It just, I don't know. I don't. They had everything but Vanna twirling on top. East of the Rockies, you're on the air. Hello.
 
 [03:18:38] Caller 48 (Robert):  
 Hey, Art. This is Robert, murder capital of the world, New Orleans.

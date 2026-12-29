@@ -82,7 +82,13 @@ And you're out, and you're really in the desert, aren't you? I mean, you're dead
 About 20 miles from Death Valley. That's pretty serious desert.
 
 [00:16:23] Caller 1:  
-That's pretty desert-like. I bet you get a lot of critters coming in and out.
+That's pretty desert-like.
+
+[00:16:24] Art Bell:  
+Yes.
+
+[00:16:24] Caller 1:  
+I bet you get a lot of critters coming in and out.
 
 [00:16:26] Art Bell:  
 We have critters, yes.
@@ -250,7 +256,13 @@ Yep, I'm waiting for him to come on. I have been following physics in an amateur
 Which makes it exactly no different than any other gigantic discovery, like the splitting of the atom. The best and the worst, you get it all.
 
 [00:29:32] Caller 6 (Steve):  
-And you're going right in the direction that I'm going. I wonder if nanotechnology is going to be used to break atoms. I know currently to break atoms, you smash them together. It takes a lot of energy, and therefore releases a lot of energy when they smash. What happens if these guys take nanotechnology and they create nano needles that they can drive right into the side of an atom and very easily break open the atom, therefore releasing a lot of energy?
+And you're going right in the direction that I'm going.
+
+[00:29:34] Art Bell:  
+Mm-hmm.
+
+[00:29:35] Caller 6 (Steve):  
+I wonder if nanotechnology is going to be used to break atoms. I know currently to break atoms, you smash them together. It takes a lot of energy, and therefore releases a lot of energy when they smash. What happens if these guys take nanotechnology and they create nano needles that they can drive right into the side of an atom and very easily break open the atom, therefore releasing a lot of energy?
 
 [00:29:59] Art Bell:  
 Nano needles,
@@ -1469,19 +1481,19 @@ What is define it first of all?
 Well, the classic thing, and by the way, I got an email from one of your listeners about this. You know, hungry little bugs, Michael Crichton, Prey scared me. What can I do? Well, here's the thing. Gray goo was coined by Eric Drexler, who was known as the father of nanotechnology, and it basically was little self-replicating machines eating every carbon-based thing in existence for energy and replicating forever and ever. That's bottom line.
 
 [02:00:47] Art Bell:  
-Eat to replicate. Eat to replicate
+Eat to replicate. Eat to replicate.
 
 [02:00:48] Douglas Mulhall:  
-And get energy.
+Yeah, eat to replicate and get energy.
 
 [02:00:49] Art Bell:  
 That's right.
 
 [02:00:50] Douglas Mulhall:  
-Okay.
+Okay, well, then, of course-
 
 [02:00:50] Art Bell:  
-Well, and so gray goo would do what?
+And so gray goo would do what?
 
 [02:00:53] Douglas Mulhall:  
 Well, gray goo. What would happen is gray goo would be the result of that process because we would all be consumed by these little robots that were turning everything into you know gray matter.

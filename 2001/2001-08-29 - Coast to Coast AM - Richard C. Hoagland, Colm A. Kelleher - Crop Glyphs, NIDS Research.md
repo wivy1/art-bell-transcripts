@@ -194,10 +194,10 @@ By us or by somebody.
 Yes, but the idea of a bunch of students kind of randomly putting the this Arecibo message together and doing it on the ground seems to me to be pretty ludicrous.
 
 [00:16:43] Art Bell:  
-Ludicrous. It's-
+Ludicrous.
 
-[00:16:46] Colm Kelleher:  
-As you mentioned, it required a lot of thought and a lot of planning, and also a fairly good level of biochemistry, probably graduate level biochemistry.
+[00:16:44] Colm Kelleher:  
+It's- As you mentioned, it required a lot of thought and a lot of planning, and also a fairly good level of biochemistry, probably graduate level biochemistry.
 
 [00:16:57] Art Bell:  
 Not to mention the fact, by the way, Colm, that no human footprints nor signs of human activity were found around either one of these, nor the 409 circles for that matter. And that's always looked at very carefully at the very beginning before people are moving around.

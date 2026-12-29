@@ -1238,13 +1238,19 @@ Oh, God.
 That's a riot, geez. That's an absolute riot. I, growing in his mouth. Do you ever, Leland, get follow-ups to any of these to know what was growing in this guy's mouth?
 
 [00:47:14] Leland Gregory:  
-No, I think that one is- he probably took a little tiny square of paper that had certain chemicals on it, and ate it earlier.
+No, I think that one is- he probably took a little tiny square of paper that had certain chemicals on it,
+
+[00:47:22] Art Bell:  
+Oh.
+
+[00:47:22] Leland Gregory:  
+And ate it earlier.
 
 [00:47:24] Art Bell:  
-I see.
+I see. Like trees or limbs?
 
-[00:47:25] Leland Gregory:  
-Like trees or limbs- that's what when the cop does that, "Do they feel like limbs?" Limbs or trees?
+[00:47:29] Leland Gregory:  
+Yeah, that's my- when the cop does that, "Did they feel like limbs? Limbs or trees?"
 
 [00:47:35] Art Bell:  
 Now you can tell I was somewhere in the south.

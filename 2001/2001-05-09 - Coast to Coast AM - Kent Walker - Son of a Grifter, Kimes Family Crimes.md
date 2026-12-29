@@ -1796,7 +1796,7 @@ That'd be the Elizabeth Taylor image.
 That's what it was, and she loved to be the center of attention. And in Las Vegas, got a little bit of flash and flash a couple bucks. It's not too hard to do.
 
 [02:06:06] Art Bell:  
-Do you? How's this book being greeted?
+How do you- How's this book being greeted?
 
 [02:06:14] Kent Walker:  
 Very well. You know, you're talking to a guy who did everything he could to avoid the press three years ago, and I was nervous about this, but it is being very well received. The reviews have all been awesome. They think it's well written. They're surprised by the content. I've heard terms like haunting and surprising and stuff like that.

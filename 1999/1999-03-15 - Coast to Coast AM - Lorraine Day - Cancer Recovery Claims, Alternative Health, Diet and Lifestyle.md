@@ -731,10 +731,10 @@ Well, even in the bad old days, surgeons were occasionally able to remove a canc
 Well, certainly there are people who have had their cancers removed, and you know, for any, maybe even 20 years, they have not returned. Most of those people, not all, but many of those people have had chemotherapy and radiation. Now, I know of people who have had their tumors return, you know, 8, 9, 10 years after that.
 
 [00:57:44] Art Bell:  
-Sure.
+Sure. Sure.
 
 [00:57:44] Lorraine Day:  
-Sure. You don't ever really get all the cancer cells because the tumor always comes back.
+Because you don't ever really get all the cancer cells because the tumor always comes back.
 
 [00:57:51] Art Bell:  
 Yep.

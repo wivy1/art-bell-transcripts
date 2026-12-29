@@ -767,7 +767,13 @@ I dug it like it's 2.5 feet around by 3 feet
 That's a big hole.
 
 [00:42:01] Ken:  
-Yeah, and it's filled back in. And so I called. She called me on her lunch break, and I asked her if she filled the hole in, and she said no. And I talked to Wendy, and Wendy said no. And it's like, okay, nobody filled the hole in. How did it get filled in? So, then I had that was like a Thursday night. Yeah. Harry was going to come over on Friday, couldn't make it until the following day on Saturday, so he came over with his dog, which the dog did an alert out by the tree, but it was a real mild one, but it wasn't in the same spot. It was about 3 feet away.
+Yeah, and it's filled back in. And so I called. She called me on her lunch break, and I asked her if she filled the hole in, and she said no. And I talked to Wendy, and Wendy said no. And it's like, okay, nobody filled the hole in. How did it get filled in? So, then I had- that was like a Thursday night.
+
+[00:42:24] Art Bell:  
+Yeah.
+
+[00:42:24] Ken:  
+Right. Harry was going to come over on Friday, couldn't make it until the following day on Saturday, so he came over with his dog, which the dog did an alert out by the tree, but it was a real mild one, but it wasn't in the same spot. It was about 3 feet away.
 
 [00:42:36] Art Bell:  
 From where you had to. Right
@@ -2555,7 +2561,13 @@ Yes.
 I've been listening to talk shows for many, many years, but I got turned on to you. I was channel searching a couple of weeks back, and you played "Some Velvet Morning". It knocked me out.
 
 [02:14:55] Art Bell:  
-Oh, that song has knocked me out since I've heard it again. Yes. By the way, be sure your radio's off all the way, please.
+Oh, that song has knocked me out
+
+[02:14:56] Caller 12 (Dave):  
+Awesome.
+
+[02:14:57] Art Bell:  
+since I've heard it again. Yes. By the way, be sure your radio's off all the way, please.
 
 [02:15:01] Caller 12 (Dave):  
 Okay, it's about thirty feet away. Is it?

@@ -62,20 +62,18 @@ Well, that's right. You can tell us how old.
 No, I can't.
 
 [00:05:25] Art Bell:  
-Oh, really?
+Oh, really? You mean-
 
 [00:05:28] Beverly Jaegers:  
-You mean we don't want to tell anybody how old I am, and they think that that oh heavens! I mean, this person couldn't know anything-they're over thirty.
+Oh, we don't want to tell anybody how old I am, and they think that that oh heavens! I mean, this person couldn't know anything-they're over thirty.
 
 [00:05:38] Art Bell:  
-Oh, come on now. So you're eighty.
+Oh, come on now. So you're-
 
-[00:05:44] Beverly Jaegers:  
-Eighty.
+[00:05:43] Beverly Jaegers:  
+Shady. Shady. Shady side, yes.
 
-Eighty-five. Yes.
-
-[00:05:46] Art Bell:  
+[00:05:51] Art Bell:  
 What is it with women and their age, anyway?
 
 [00:05:54] Beverly Jaegers:  

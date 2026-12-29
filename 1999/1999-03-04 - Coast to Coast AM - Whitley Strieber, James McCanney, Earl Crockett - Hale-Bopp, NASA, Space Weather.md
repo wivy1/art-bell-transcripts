@@ -1085,10 +1085,16 @@ Okay. He posted that. So?
 Right. Then he was contacted by Hainaut.
 
 [00:51:28] Art Bell:  
-Dr. Hainaut. Yes.
+Dr. Hainaut.
 
 [00:51:29] Earl Crockett:  
-Yes. And he told Neff that it was a fake. And the story generated from that website, to the best of my knowledge, and went immediately to all the major.
+Yes.
+
+[00:51:30] Art Bell:  
+Yes.
+
+[00:51:30] Earl Crockett:  
+And he told Neff that it was a fake. And the story generated from that website, to the best of my knowledge, and went immediately to all the major.
 
 [00:51:41] Art Bell:  
 No, that's incorrect, Dr. Hainaut. It appeared in no publication until Dr. Hainaut called me, and I picked up the phone and called Whitley, right, Whitley?
@@ -1202,7 +1208,7 @@ So what you are alleging here is that Dr. Hainaut, not Courtney Brown, faked a p
 We don't know who, or whatever. We actually have another name.
 
 [00:55:34] Art Bell:  
-Oh well, now just because Dr. Hainaut called me
+Oh well, now just a minute. Dr. Hainaut called me!
 
 [00:55:37] Whitley Strieber:  
 Because it I mean it does point in a very weird way to the University of Hawaii.

@@ -1780,7 +1780,7 @@ Always. Always.
 Always. And I told myself that, and then like this is probably the dumbest thing I've ever done. So kind of rattled around and found her, came back down the stairs, and we saw stairs going down. So we proceeded, and we ended up in the dungeon. And all this time, from the time that we came in with the wedding party, this white cat was following us around, and kind of rubbing against our legs. And we'd pick it up and pet it, and it purrs and just it followed us up the stairs and in the grand hallway, and then down into the dungeon. So we get down into the dungeon, and now we know we're really kind of in an area we shouldn't be. So our senses are really heightened because we're sure we're going to get caught, and there's really not much apologizing you can do other than just face the consequence.
 
 [01:36:28] Art Bell:  
-Now, by the time you're in the dungeon,
+Not by the time you're in the dungeon.
 
 [01:36:30] Caller 18 (Mike):  
 Yep, there's no way out now. And so we're down there, and we start hearing the construction noises and the remodeling noises, and saws, you know, being placed down, and sawhorses being moved around, and tools dropped, and people walking. So we're really trying to avoid that, and we hear it ahead of us, and so we go a little bit further, and then we kind of back up. And down in this dungeon in Charleville, it's a long, narrow hallway with alcoves shooting off to the left and to the right, like little black tunnels, which is kind of creepy as you're walking by them.

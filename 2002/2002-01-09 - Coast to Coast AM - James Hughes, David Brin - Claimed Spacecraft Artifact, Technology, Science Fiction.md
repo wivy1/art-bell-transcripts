@@ -110,7 +110,13 @@ Well, sure sounds like they were dumping.
 Yeah. Oh yes, something was not working, or.
 
 [00:10:09] Art Bell:  
-Or. I mean, we got it. Who knows? So some stuff came out. Your friend, obviously on the motorcycle, by now is probably freaked out. But nevertheless, the cigar shape, I take it, after dumping, moves on, and your friend moves toward whatever fell.
+Or.
+
+[00:10:10] James Hughes:  
+I mean, we got it.
+
+[00:10:11] Art Bell:  
+Who knows? So some stuff came out. Your friend, obviously on the motorcycle, by now is probably freaked out. But nevertheless, the cigar shape, I take it, after dumping, moves on, and your friend moves toward whatever fell.
 
 [00:10:27] James Hughes:  
 Well, he went down and rode his cycle down and picked up some pieces. We're not sure now if he picked up more than one piece. And he later said that he was giving that the piece that I have. He said he said I'm giving this piece to you because you can do do more with it since you have a degree in physics.
@@ -200,7 +206,13 @@ And how were you able to determine that? Did you take out a microscope and look 
 You could just look at it. See, with the layers about half an inch thick, half a millimeter thick, it's easy to see them.
 
 [00:14:33] Art Bell:  
-So, wow! First time you noticed. Oh. Yes, it is, and. And because of your theory, you think that this layered structure may represent part of some sort of drive mechanism to.
+So, wow! First time you noticed. Oh.
+
+[00:14:36] James Hughes:  
+Yes, it is, and-
+
+[00:14:37] Art Bell:  
+And because of your theory, you think that this layered structure may represent part of some sort of drive mechanism to.
 
 [00:14:47] James Hughes:  
 Yeah, I think it does. I used to before observing the layers myself. I suspected strongly that was part of the drive mechanism. My part of some part of the drive to the drive mechanism. It could have been auxiliary to the drive mechanism. But after I saw the layered structure, now I have a great deal of confidence in the idea that this does contain the secret of anti-gravity.
@@ -406,7 +418,13 @@ But boy, I tell you, life will give you ups and downs, huh?
 Yes.
 
 [00:24:19] Art Bell:  
-Well, so you obviously then would have cut the deal for that 7.5 million. Right. Sure. Can I ask you? Can I ask you what is your real rock bottom price? I mean, if you were like one of those car dealerships that you go in where you don't they don't have any bargaining and it's just like you get the lowest price and they don't even there's no bargaining that goes on. They started doing that with car dealerships. I mean, you do you have a price like that?
+Well, so you obviously then would have cut the deal for that 7.5 million. Right.
+
+[00:24:26] James Hughes:  
+Sure.
+
+[00:24:27] Art Bell:  
+Can I ask you? Can I ask you what is your real rock bottom price? I mean, if you were like one of those car dealerships that you go in where you don't they don't have any bargaining and it's just like you get the lowest price and they don't even there's no bargaining that goes on. They started doing that with car dealerships. I mean, you do you have a price like that?
 
 [00:24:47] James Hughes:  
 Yes, I would say $1 million.
@@ -916,7 +934,13 @@ We can now do that, at least on the Earth.
 Sure.
 
 [00:46:34] David Brin:  
-They dreamed of knowing a lot, and now you can get on the internet and get access to whatever information you want. Amazing. We've made dreams come true. Well, this is another dream. How many times have you wished to yourself, "I wish I could be in two places at once"? I got stuff to do in lots of different places. Well, in this future, people have solved the notion of the home copier, and it's not just copying a document. You lay your head on the copier in the morning.
+They dreamed of knowing a lot, and now you can get on the internet and get access to whatever information you want.
+
+[00:46:41] Art Bell:  
+It's amazing.
+
+[00:46:42] David Brin:  
+We've made dreams come true. Well, this is another dream. How many times have you wished to yourself, "I wish I could be in two places at once"? I got stuff to do in lots of different places. Well, in this future, people have solved the notion of the home copier, and it's not just copying a document. You lay your head on the copier in the morning.
 
 [00:47:01] Art Bell:  
 Yes.
@@ -1276,10 +1300,10 @@ With all the rights of a person.
 But but let's back up from that. Let's just say a rich person wants a clone of himself or herself. Do you have any problem with somebody being able to order such, you know, and pay for it?
 
 [01:09:12] David Brin:  
-Well, it all depends. I am in favor of any child who's born being born into a loving family, and I'm not in favor of manipulative people treating a child like chattel property. Now, if a person, if a husband and a wife want to give birth to a to the husband's twin, which is in effect what's going on. Yeah,
+Well, it all depends. I am in favor of any child who's born being born into a loving family, and I'm not in favor of manipulative people treating a child like chattel property. Now, if a person, if a husband and a wife want to give birth to the husband's twin, which is in effect what's going on.
 
-[01:09:41] Art Bell:  
-That's right.
+[01:09:40] Art Bell:  
+Yeah, that's right.
 
 [01:09:41] David Brin:  
 Well, it sounds a little weird. It sounds a little kinky. We certainly should go into discussions about it. I don't particularly like it, but you know what?
@@ -2661,7 +2685,13 @@ Maybe we'll just uplift the Pentium thirty fourth chip.
 There you go. Because we hunger for the alien.
 
 [02:40:49] Art Bell:  
-Listen, you know what? We're out of time. Oh. I mean, like the show's over. So what a pleasure it has been to interview you. You're a lot of fun, David, and I would like to have you back sometime.
+Listen, you know what? We're out of time.
+
+[02:40:51] David Brin:  
+Oh.
+
+[02:40:51] Art Bell:  
+I mean, like the show's over. So what a pleasure it has been to interview you. You're a lot of fun, David, and I would like to have you back sometime.
 
 [02:40:59] David Brin:  
 Art, you're a treasure, and people can look up any of these things that they want at davidbrin.com.

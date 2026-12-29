@@ -319,7 +319,13 @@ Yes.
 And the ghost could be coming through.
 
 [00:35:19] Art Bell:  
-Yes. Well, that may be. Yeah. But but but when something gets into bed with you and the bed depresses and it cozies up.
+Yes. Well, that may be.
+
+[00:35:21] Caller 2 (Mary Ann):  
+Yeah.
+
+[00:35:21] Art Bell:  
+But but but when something gets into bed with you and the bed depresses and it cozies up.
 
 [00:35:27] Caller 2 (Mary Ann):  
 Mm-hmm.
@@ -466,10 +472,10 @@ Yeah.
 Thank you.
 
 [00:44:17] Caller 3 (Corey):  
-Yeah.
+Yeah. Thank you.
 
 [00:44:18] Art Bell:  
-Thank you. Take care. Yeah. Oh boy. Boots disconnected from bodies, not good. Evil entities between debating presidential candidates, definitely not good. I'm not going to get over this one for quite a while. I mean, nowhere in the news, nobody had seen it. I get a call from a guy last night because he knows I'm doing a go show tonight, and I'll be damned if it's not real. And it is real. Now, the only thing you can argue with respect to this image is that it's some kind of trick of light and shadow, you know the NASA story. That's all you can argue. That's it. Otherwise, it was seen live. It can be seen on the videotape, and on all the pictures circulating on the net since the call last night. It's just a total blowaway. West of the Rockies, you're on the air. Hello.
+Take care. Yeah. Oh boy. Boots disconnected from bodies, not good. Evil entities between debating presidential candidates, definitely not good. I'm not going to get over this one for quite a while. I mean, nowhere in the news, nobody had seen it. I get a call from a guy last night because he knows I'm doing a go show tonight, and I'll be damned if it's not real. And it is real. Now, the only thing you can argue with respect to this image is that it's some kind of trick of light and shadow, you know the NASA story. That's all you can argue. That's it. Otherwise, it was seen live. It can be seen on the videotape, and on all the pictures circulating on the net since the call last night. It's just a total blowaway. West of the Rockies, you're on the air. Hello.
 
 [00:45:22] Caller 4 (Letty):  
 Hello, Art.
@@ -1550,7 +1556,7 @@ Hungry.
 Yeah.
 
 [01:26:00] Art Bell:  
-Great. All right. I appreciate the story. Thank you. The part about the wood burning stove glass bursting outward when asking for a sign. I know. Sometimes, maybe it's better not to ask. Be careful what you ask for. They say, right? What you're listening to tonight is Ghost to Ghost AM. I'm Art Bell.
+Great. All right. I appreciate the story. Thank you. The part about the wood burning stove glass bursting outward when asking for a sign. I don't know. Sometimes, maybe it's better not to ask. Be careful what you ask for. They say, right? What you're listening to tonight is Ghost to Ghost AM. I'm Art Bell.
 
 [01:26:54] Caller 12:  
 It kept going over. I don't remember. It was a six, seven, eight letter pattern over and over again, doing the same set of letters over and over again that were nonsense. It didn't mean anything, and there were about fifteen twenty people in here. There was about a three or four room apartment, and there were people in other rooms and so on. But
@@ -1960,13 +1966,25 @@ Yeah, he had a lot of horses.
 Okay, you're picking up some hay.
 
 [01:43:07] Caller 15:  
-So we drove all about 15 miles away. We're getting some hay, and we're just talking, and he'd tell me about these stories every so often. And you know, I just think that you know he was you know just off a little. Yeah. Well, or we're
+So we drove all about 15 miles away. We're getting some hay, and we're just talking, and he'd tell me about these stories every so often. And you know, I just think that you know he was you know, just-
+
+[01:43:19] Art Bell:  
+Off a little.
+
+[01:43:20] Caller 15:  
+Yeah. Well-
 
 [01:43:21] Art Bell:  
-So short on time, so you've got to get to it real quick.
+Or we're so short on time, so you've got to-
+
+[01:43:22] Caller 15:  
+Okay.
+
+[01:43:23] Art Bell:  
+You've got to get to it real quick.
 
 [01:43:24] Caller 15:  
-Okay. Anyway, some he would tell me about the demon, and so we're going up the back, back end to unload the hay, and I happen to look in the mirror of the truck.
+Okay. Anyways, um, he would tell me about the demon, and so we're going up the back, back end to unload the hay, and I happen to look in the mirror of the truck.
 
 [01:43:37] Art Bell:  
 Yeah.
@@ -2176,7 +2194,13 @@ And there's two incidents. One that happened before he passed away, and another 
 Okay.
 
 [01:50:34] Caller 17 (Valerie):  
-The one Brian was eight years old when he died of leukemia last February. Oh. He was diagnosed when he was three, and so of course he spent lots of his life in the hospital.
+The one Brian was eight years old when he died of leukemia last February.
+
+[01:50:38] Art Bell:  
+Oh.
+
+[01:50:39] Caller 17 (Valerie):  
+He was diagnosed when he was three, and so of course he spent lots of his life in the hospital.
 
 [01:50:43] Art Bell:  
 Sure.

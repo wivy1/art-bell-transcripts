@@ -281,7 +281,16 @@ Well, certainly, I wouldn't have written a whole book if I didn't think that the
 All right, well, all right.
 
 [00:16:51] Chris Ruddy:  
-But at the end of the day, why isn't the authorities spend $30 million? Most suicide cases should be open and shut in a week.
+But at the end of the day, why is it the authorities spend $30 million?
+
+[00:16:57] Art Bell:  
+Okay.
+
+[00:16:57] Chris Ruddy:  
+Suicide cases should be open and shut in a week.
+
+[00:16:59] Art Bell:  
+Yep.
 
 [00:17:00] Art Bell:  
 All right, you think all of this is connected, and I'm even going to bring it on up to the Monica Lewinsky business now. You told me something earlier today that I think is relevant when you consider McDougal's untimely passing, and that would be that Linda Tripp, who has the tapes allegedly of Monica Lewinsky, is under guard. Linda Tripp's under guard.

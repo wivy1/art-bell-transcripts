@@ -569,7 +569,7 @@ Well, it certainly has been here, and I guess as you mentioned, your Freedom of 
 Good morning, everybody. We're talking to a very interesting individual, Nick Pope. He actually ran the British government's UFO project at the Ministry of Defence until recently. He just retired, and if you're listening carefully to Nick's voice, as I am, it's obvious there are many things that he would like to talk about, but cannot yet. I wonder if the day will come when all can be talked about. I rather doubt it. Actually, we'll ask that question and talk about some specific incidents in a moment. All right, Nick. Jim in Susanville, California says, "Dear Art, I hope that Mr. Pope will give us his latest conclusions on the Rendlesham incident."
 
 [01:21:26] Nick Pope:  
-Yes, indeed. Well, this is still Britain's most famous UFO incident. It's sometimes called Britain's Roswell. The latest. Do you want me to sort of start with an overview, or are your listeners-
+Yes, indeed. Well, this is still Britain's most famous UFO incident. It's sometimes called Britain's Roswell. The latest. Do you want me to sort of start with an overview, or are your listeners so familiar with it?
 
 [01:21:43] Art Bell:  
 No, no, no. By all means, you know, go ahead, do that.

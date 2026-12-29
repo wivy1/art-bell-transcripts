@@ -140,10 +140,22 @@ It's true. That's true, and because there's been so much activity, why does it c
 Well, we were coming home across the Bay Bridge, and I noticed we were traveling south, and I noticed off to the left a big white ball of light. It seemed to be coming toward us, which in fact it was. I watched it. Don saw it too.
 
 [00:13:55] Don Rash:  
-Well, I would say several seconds. Once again, now we're traveling south on the bridge, going the bridge speed limit at rush hour, so you're talking maybe 30 miles per hour. Right.
+Well, I would say several seconds. Once again, now we're traveling south on the bridge, going the bridge speed limit at rush hour, so you're talking maybe 30 miles per hour.
 
 [00:14:05] Cindy Rash:  
-So we were on the bridge a few minutes, a good few minutes, and you could see this that whole time until what it blinked out. Right. I was watching it, and all of a sudden, just right before my eyes, it blinked out. And I kept my eyes on the same area, and all of a sudden, I started seeing a twinkling. And it got clearer because it was getting much closer to us. And finally, as we're traveling along and it's traveling toward us, it was oh, about eleven o'clock high, if you can imagine, like a clock.
+Right.
+
+[00:14:05] Art Bell:  
+Right.
+
+[00:14:05] Cindy Rash:  
+So we were on the bridge a few minutes, a good few minutes.
+
+[00:14:10] Linda Moulton Howe:  
+And you could see this that whole time until what, it blinked out?
+
+[00:14:12] Cindy Rash:  
+Right. I was watching it, and all of a sudden, just right before my eyes, it blinked out. And I kept my eyes on the same area, and all of a sudden, I started seeing a twinkling. And it got clearer because it was getting much closer to us. And finally, as we're traveling along and it's traveling toward us, it was oh, about eleven o'clock high, if you can imagine, like a clock.
 
 [00:14:42] Art Bell:  
 Sure.
@@ -863,10 +875,22 @@ So we're not trying to do anything fancy right now. We're not trying to diagnose
 Right. You're not even trying to see color now. 60% of you will see color, but if you're home alone and don't have anybody to look at, check it out in the mirror. If you've got a white background behind you or clear wall behind you, as you look in the mirror, stand about 18 inches in front of that mirror and make sure that whatever's behind you is at least two feet behind you. And again, don't look at yourself, and that's tough to do when you're looking in the mirror because everybody's used to checking themselves out as they comb their hair, put on their makeup, or shave, or whatever.
 
 [01:19:33] Art Bell:  
-You're sort of trying to defocus a little bit and lock out the actual subject in order to see what's around that subject. Correct.
+You're sort of trying to defocus a little bit.
 
-[01:19:44] Mark Smith:  
-And by focusing past the person, you change your focal length far enough that you'll notice that there is this fuzzy silver or whitish envelope that surrounds the body. And if you look past the head and shoulders, almost like a bust, if you just look from the top of the shoulders and the head area, you'll see it.
+[01:19:37] Mark Smith:  
+Correct.
+
+[01:19:37] Art Bell:  
+And lock out the actual subject in order to see what's around that subject.
+
+[01:19:43] Mark Smith:  
+Correct. And by focusing past the person, you change your focal length far enough
+
+[01:19:48] Art Bell:  
+Sure.
+
+[01:19:48] Mark Smith:  
+That you'll notice that there is this fuzzy silver or whitish envelope that surrounds the body. And if you look past the head and shoulders, almost like a bust, if you just look from the top of the shoulders and the head area, you'll see it.
 
 [01:20:03] Art Bell:  
 All right, hold on, Mark. It is the top of the hour. So what I would suggest to the doubting Thomases and Thomasinas out there is to give it a try. Get somebody in your family, and they may think you're totally whacked out, but give it a try and see if it works. This is something you don't have to wait for. You can actually try right now and report to us shortly. So we'll take a break so that as many of you as would like can give it a shot and report to us in the next hour. As we continue with my guest. Mark will be right back. So will I. I'm Art Bell from an area near Dreamland. This is Dreamland.

@@ -843,7 +843,19 @@ It worked. I'm the kind of person who likes to try to try things out.
 So what are you able to do?
 
 [01:00:31] Caller 13:  
-Well, I'll tell you, it's different than I think what most people imagine it to be. Okay. You don't go into a trance, nothing like that. In fact, you can be sitting there talking with people. You get up and take breaks and things. You're basically sitting there with a pen and paper, writing down the impressions that you get, and we just practice with targets that are placed into Manila envelopes. You know, they're just photographs. I guess they're cut out of magazines.
+Well, I'll tell you, it's different than I think what most people imagine it to be.
+
+[01:00:35] Art Bell:  
+Okay.
+
+[01:00:36] Caller 13:  
+You don't go into a trance.
+
+[01:00:38] Art Bell:  
+All right.
+
+[01:00:38] Caller 13:  
+Nothing like that. In fact, you can be sitting there talking with people. You get up and take breaks and things. You're basically sitting there with a pen and paper, writing down the impressions that you get, and we just practice with targets that are placed into Manila envelopes. You know, they're just photographs. I guess they're cut out of magazines.
 
 [01:00:59] Art Bell:  
 At the far end of this, do you believe it possible for people to affect the minds or the thinking of others at distance?

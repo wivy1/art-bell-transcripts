@@ -340,7 +340,13 @@ Yeah, in fact, I mentioned that in my book. My latest book is called "The Future
 On the table. In other words, virtually already done, and now they're moving up the chain. My goodness.
 
 [00:42:21] Michio Kaku:  
-That's right. In fact, even the United States military just recently announced-I think it was a $50 million grant to perfect a memory chip for wounded warriors from Iraq and Afghanistan. The Pentagon is dumping millions of dollars to service our GIs. Many of them paralyzed. The Pentagon is creating exoskeletons for them, like in Iron Man. And at the soccer games this past summer, the man who kicked the soccer ball was totally paralyzed. He was a quadriplegic. At Duke University, they put a chip in his brain, connected the chip to a mechanical arm and leg, and he was able to kick the football, initiating the World Cup games.
+That's right. Even- in fact, even the United States military just recently announced-I think it was a $50 million grant to perfect a memory chip-
+
+[00:42:29] Art Bell:  
+Of course.
+
+[00:42:29] Michio Kaku:  
+For wounded warriors from Iraq and Afghanistan. The Pentagon is dumping millions of dollars to service our GIs. Many of them paralyzed. The Pentagon is creating exoskeletons for them, like in Iron Man. And at the soccer games this past summer, the man who kicked the soccer ball was totally paralyzed. He was a quadriplegic. At Duke University, they put a chip in his brain, connected the chip to a mechanical arm and leg, and he was able to kick the football, initiating the World Cup games.
 
 [00:43:03] Art Bell:  
 While this is tremendous PR for the work being done, I somehow imagine, Professor, that the Pentagon may have other interests in the development of this technology.
@@ -574,7 +580,13 @@ Right.
 Well, that balloon is a ball of gas containing hydrogen. Magnetism squeezes it, but it bulges out in another direction. To try to stabilize that, to uniformly squeeze hydrogen gas is the $64,000 question. That's why the large - the ITER is our best chance, our best chance to squeeze the balloon without having it bulge out in other directions, and that's why we think that it could hit breakeven perhaps by 2020. However, I caution you: every 20 years, we physicists say that fusion is 20 years from now. 20 years later, we say, "Oops, we made a mistake." Fusion is another 20 years from now, so we don't know for sure. We've cried wolf many times, but this could be it. The Europeans are betting the store on this. Russia, the United States, Korea-we're all part of the project, but it's basically a European Union project, and we hope to, you know, demonstrate that thermonuclear fusion could create energy without destabilizing the atmosphere-that could be a game changer. We're crossing our fingers, anyway.
 
 [01:08:00] Art Bell:  
-Certainly would be. Anything that would not continue to heat our atmosphere would be a game changer if it supplied us with energy. Any dangers to look for in fusion, or once put together? Go ahead.
+Certainly would be. Anything that would not continue to heat our atmosphere would be a game changer if it supplied us with energy. Any dangers to look for in fusion, or once put together?
+
+[01:08:13] Michio Kaku:  
+Well-
+
+[01:08:13] Art Bell:  
+Go ahead.
 
 [01:08:14] Michio Kaku:  
 On the table, it looks pretty good. On the table, if a fusion reactor goes out of control, it simply shuts itself off. Now, why doesn't a uranium reactor shut itself off? How come it creates a meltdown? It creates a meltdown because of all the nuclear waste that you get by splitting the uranium atom. Even if you shut off a uranium reactor, the heat is enough to just keep on going to melt the whole reactor, and that's what happened at Fukushima. That's what happened at Three Mile Island. That's what happened at Chernobyl. In a fusion plant, if it goes out of control, it simply stops. The fusion process cannot sustain itself, and it simply stops. There's an automatic failsafe. It shuts itself off automatically. Well, nuclear waste just keeps on going for millions of years. Okay, so that's a plus. And the waste is basically helium gas after you fuse hydrogen. The steel of the plant does get slightly radioactive, but that's easy to deal with because we're not talking about 30 tons of nuclear waste per year per reactor, which is what a fission plant generates. And so on the table, it looks very good. The only problem is we have to demonstrate by squeezing the balloon whether or not we can contain hydrogen gas long enough to sustain fusion. That's the killer. We haven't done that yet.

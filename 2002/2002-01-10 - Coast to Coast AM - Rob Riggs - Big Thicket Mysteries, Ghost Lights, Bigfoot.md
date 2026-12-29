@@ -1259,7 +1259,7 @@ Oh, I've heard so much about these orbs that we've had to take an entire portion
 The orbs show up on Bragg Road, and they show up in areas where there are Bigfoot sightings.
 
 [01:13:29] Art Bell:  
-What is your best guess about what these orbs are?
+Yeah. What is your best guess about what these orbs are?
 
 [01:13:35] Rob Riggs:  
 Well, you know we were talking earlier about the different dimensions.
@@ -1739,13 +1739,19 @@ Did you look in the trees?
 We checked everything. There were no claw marks. There were no broken twigs on any of the trees nearby. Nothing.
 
 [01:36:29] Art Bell:  
-Well,
+Huh.
 
 [01:36:30] Rob Riggs:  
-That's typical, also.
+Well, that's typical, also.
 
 [01:36:31] Art Bell:  
-Well, there's your dimension shift. See, it just flat physically disappeared.
+Well, so-
+
+[01:36:32] Rob Riggs:  
+There's your dimension shift, see?
+
+[01:36:35] Art Bell:  
+It just flat physically disappeared.
 
 [01:36:39] Rob Riggs:  
 Right.

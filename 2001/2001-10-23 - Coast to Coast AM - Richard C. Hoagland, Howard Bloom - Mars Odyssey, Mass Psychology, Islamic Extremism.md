@@ -1552,7 +1552,7 @@ And I seem like the half full, half empty rather glass. But I don't know where t
 Got to come, Art, has got to come from you and me. Who else is going to do it? Once upon a time,
 
 [02:07:45] Art Bell:  
-Lay this on us. I, you know, I don't think that you can. We are what we are, and frankly, we're really compared to the people over there living in poverty and the harsh conditions they're in. We're soft. I mean, compared to them, we're soft.
+Don't lay this on us. I, you know, I don't - I don't think that you can. We are what we are, and frankly, we're really compared to the people over there living in poverty and the harsh conditions they're in. We're soft. I mean, compared to them, we're soft.
 
 [02:07:59] Howard Bloom:  
 Right. Let's redefine the situation. Let's define the resource that we measure wealth by as conviction. We are poor, and they are rich. They are rich in conviction, and we have to become rich in conviction as well.

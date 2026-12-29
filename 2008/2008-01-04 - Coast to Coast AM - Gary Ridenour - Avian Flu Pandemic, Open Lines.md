@@ -53,7 +53,7 @@ It isn't right. He's got a lot more money than a lot of them now.
 Oh yeah,
 
 [00:13:59] Art Bell:  
-And he's got higher percentage points. I mean, he whooped Giuliani.
+And he's got higher percentage points. I mean, he whomped Giuliani.
 
 [00:14:05] Caller 1 (James):  
 Yeah, I know.

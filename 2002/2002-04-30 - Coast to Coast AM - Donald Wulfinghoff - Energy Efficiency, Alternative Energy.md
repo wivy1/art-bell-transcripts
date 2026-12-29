@@ -392,7 +392,13 @@ Well, let's make a clear distinction between two things that are generally confu
 That's right.
 
 [00:46:08] Donald Wulfinghoff:  
-Energy efficiency or energy conservation is very economical. Alternative energy sources, by and large, are not economical for individuals, but they are best applied at large scale. I think that we still tend to think of windmills and solar and that sort of thing as being something you would put on the roof of your house. We've been doing it long enough that we know that really, unless your house is in a very isolated location, that's not the place for a wind generator. These things have terrific economies of scale, which means that the cost of the energy they produce falls dramatically the bigger the machine is. So the best place for wind energy is in big machines, meaning a couple of hundred kilowatts each, and large wind farms where you have hundreds of them.
+Energy efficiency or energy conservation is very economical. Alternative energy sources, by and large, are not economical for individuals,
+
+[00:46:17] Art Bell:  
+Right.
+
+[00:46:18] Donald Wulfinghoff:  
+But they are best applied at large scale. I think that we still tend to think of windmills and solar and that sort of thing as being something you would put on the roof of your house. We've been doing it long enough that we know that really, unless your house is in a very isolated location, that's not the place for a wind generator. These things have terrific economies of scale, which means that the cost of the energy they produce falls dramatically the bigger the machine is. So the best place for wind energy is in big machines, meaning a couple of hundred kilowatts each, and large wind farms where you have hundreds of them.
 
 [00:46:59] Art Bell:  
 All right. Well, let's back up a little bit. The world is quickly digging up, pumping up the oil from the ground, and there is going to come a day. I don't know when that day is. Maybe you do. I ask everybody like yourself who comes on when conventional energy sources will either run out or become too expensive, I guess one will occur before the other. What do you know about that? When will we essentially use up what's economically viable?
@@ -644,7 +650,13 @@ The second biggest things, although a distant second, is refrigeration and water
 Yeah,
 
 [01:05:14] Donald Wulfinghoff:  
-Has a heck of an electric draw. However, that's for a relatively short period of time. That's for the length of time that she's washing your laundry, which is you know a couple of minutes every week. Whereas cooling and heating goes on forever.
+Has a heck of an electric draw.
+
+[01:05:16] Art Bell:  
+Oh yeah.
+
+[01:05:16] Donald Wulfinghoff:  
+However, that's for a relatively short period of time. That's for the length of time that she's washing your laundry, which is you know a couple of minutes every week. Whereas cooling and heating goes on forever.
 
 [01:05:28] Art Bell:  
 All right, we'll try and try this out for size. We're near Death Valley. Summer time temperatures. Summer excuse me. Summer time temperatures go to sometimes, hundred and seventeen, eighteen degrees during the worst part of the high summer here.

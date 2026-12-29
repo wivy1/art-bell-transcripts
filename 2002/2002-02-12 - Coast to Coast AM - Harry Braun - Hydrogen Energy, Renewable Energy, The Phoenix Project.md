@@ -552,7 +552,7 @@ They do exist right now, as we know. My close family member of mine is a compute
 And what did he say?
 
 [00:36:29] Caller 9:  
-Well, the scientists seem to believe that quantum computers can time travel, and that's how they obtain the information so fast that the present computers can't. On.
+Well, the scientists seem to believe that quantum computers can time travel, and that's how they obtain the information so fast that the present computers cannot.
 
 [00:36:41] Art Bell:  
 Well, what I've heard, you know, those experts that I have talked to is that a quantum computer might be able to discern information from the next dimension and the dimension preceding ours that it might actually access some sort of greater records. Yes, I've heard that.

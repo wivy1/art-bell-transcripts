@@ -733,7 +733,19 @@ Okay, you're racing past this. I want to back you up. I mean, suddenly you're on
 Yes, sir.
 
 [00:59:07] Art Bell:  
-Describe for those of us who have not been on ships that we know of yet. What, I mean, when you opened your eyes or you first had sight, what? What were your physical surroundings, other than a table? Are you in a room without windows? Are you in a curved room? Are you in a standard room with four walls? What are you in?
+Describe for those of us who have not been on ships that we know of yet. What, I mean, when you opened your eyes or you first had sight, what? What were your physical surroundings, other than-
+
+[00:59:22] Alex Collier:  
+Mm-hmm.
+
+[00:59:22] Art Bell:  
+Other than a table?
+
+[00:59:24] Alex Collier:  
+Uh-huh.
+
+[00:59:24] Art Bell:  
+Are you in a room without windows? Are you in a curved room? Are you in a standard room with four walls? What are you in?
 
 [00:59:29] Alex Collier:  
 Okay, the room was circular, and I was on a table. I didn't know what the table looked like, you know, of course at first. And I remember looking at these two beings, and they were they started telepathically talking to me, and I had instant recognition. The next thing Morenae did was he took what looked like a yarmulke, except the middle of it was hollowed out, and he placed it on my head, and he helped me sit up on this table. And, Art, the walls, the room was lit. I never knew where the light source was coming from. It's just a frequency that the craft itself puts out, creates light, and you know hopefully we'll give it a little bit of technology.

@@ -1006,7 +1006,13 @@ I note that you class your impossibilities as one, two, and three. And I remembe
 Civilizations.
 
 [01:23:30] Art Bell:  
-Civilizations, yes. Three types of civilizations. Is it kind of like that?
+Civilizations, yes. Three types of civilizations.
+
+[01:23:33] Michio Kaku:  
+Mm-hmm.
+
+[01:23:34] Art Bell:  
+Is it kind of like that?
 
 [01:23:35] Michio Kaku:  
 Sort of. Class I impossibilities are impossibilities that will be possible within 10 years to 50 to 100 years. And most of what you see in science fiction, like telepathy and artificial intelligence and invisibility, most of that are Class I impossibilities. Class II impossibilities may take centuries to millennia, and that includes time travel. We think that it's an engineering problem, a huge engineering problem, but one that can be surmounted by an advanced civilization. Time travel, we think, is for maybe a Type II or Type III civilization.

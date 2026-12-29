@@ -34,10 +34,16 @@ Is in fact time our invention?
 Well, that's what many people have been recently discovering that we may, in fact, in the broader view of things, before our lives and after our lives, be a species that, in fact, helped design our current situation and isn't, in fact, an invention. But I think I perhaps should touch upon that a little later on in the show and get a little more background into it. But the reality is, time with remote viewing is not a hindrance at all. We can see anything past, present, or future. Scientific remote viewing is the version of remote viewing that I'll be talking about tonight. It refers to sometimes it's called SRV, scientific remote viewing. It refers to a set of protocols that are a modernized version of the original technique that were used and developed by the U.S. military in the 1980s and '90s, totally for espionage purposes.
 
 [00:09:15] Art Bell:  
-All right, I'll stop you there. And those who don't know, Nightline, ABC's Nightline, did a full show on the military's revelations that they had been using remote viewers, remote viewing, doing remote viewing in an ongoing project for what, Doctor? 20 years? Something like that. Well,
+All right, I'll stop you there. And those who don't know, Nightline, ABC's Nightline, did a full show on the military's revelations that they had been using remote viewers, remote viewing, doing remote viewing in an ongoing project for what, Doctor? 20 years? Something like that?
 
 [00:09:34] Courtney Brown:  
-Actually, they had been using it operationally during that time period. The '80s was really when it was in its highest point. But the remote viewing studies, the scientific studies funded by the military, had been going on for as long as 30 years. The military had been deeply involved in this for a long time for very, very good reasons. First of all, it did just recently come out that the military was involved in all of this, but it was one of the most highly classified secrets held by our government, basically since the Manhattan Project. And
+Well, actually, they'd been using it operationally during that time period.
+
+[00:09:38] Art Bell:  
+Twenty years.
+
+[00:09:39] Courtney Brown:  
+The '80s was really when it was in its highest point. But the remote viewing studies, the scientific studies funded by the military, had been going on for as long as 30 years. The military had been deeply involved in this for a long time for very, very good reasons. First of all, it did just recently come out that the military was involved in all of this, but it was one of the most highly classified secrets held by our government, basically since the Manhattan Project. And
 
 [00:10:05] Art Bell:  
 I take it no doubt the Russians were involved as well.
@@ -870,10 +876,10 @@ And it's all broken out,
 And it's everywhere. And
 
 [01:38:15] Art Bell:  
-All right, but still, Doctor, I can't believe they'd stop it. Look, our CIA, bless their hearts, they've got the morals of an alley cat. And if they could get information about what's going on in Russia or China or wherever, I'm just absolutely certain they've still got a program going on. Maybe not the military one that that you know accounts for your beginnings,
+All right, but still, Doctor, I can't believe they'd stop it. Look, our CIA, bless their hearts, they've got the morals of an alley cat. And if they could get information about what's going on in Russia or China or wherever, I'm just absolutely certain they've still got a program going on. Maybe not the military one that that you know accounts for your beginnings, but-
 
 [01:38:39] Courtney Brown:  
-But there is no training program going on. I know that. the only there is no training program going on right now within the military. Really, they're trying to distance themselves from what has occurred. As the former now retired remote viewers, are a number of them, not all of them. There were, you know, 19 people that were trained by Ingo Swann, the original military group, and there, you know, the military right now is trying to backpedal as fast as it can from some of the people that were in the unit that are now coming out publicly talking about it. Basically, we're talking about breaking security oaths. We're talking about coming out publicly, writing books, trying to make movies, things like that, on something that was one of the most highly classified projects ever.
+There is, there is no training program going on. I know that. The only- there is no training program going on right now within the military. Really, they're trying to distance themselves from what has occurred. As the former now retired remote viewers, are a number of them, not all of them. There were, you know, 19 people that were trained by Ingo Swann, the original military group, and there, you know, the military right now is trying to backpedal as fast as it can from some of the people that were in the unit that are now coming out publicly talking about it. Basically, we're talking about breaking security oaths. We're talking about coming out publicly, writing books, trying to make movies, things like that, on something that was one of the most highly classified projects ever.
 
 [01:39:37] Art Bell:  
 Right.

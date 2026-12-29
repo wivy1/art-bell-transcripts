@@ -1012,7 +1012,13 @@ Mm-hmm.
 My wife and I bought our first house last August. It's a nice, I guess, 70-year-old house, still in good shape, and things like that. Well, one night, about September 8th or so, I come home from work, and now my wife, she's a paramedic, she works 24-hour shifts, and on that night, she was working, so there shouldn't have been anybody home.
 
 [00:48:00] Art Bell:  
-Be back in what we call September 8th, back in the normal times. Yes. The last of the normal times.
+That would be back in what we call September 8th, back in the normal times, huh?
+
+[00:48:03] Caller 10 (Paul):  
+Yes.
+
+[00:48:04] Art Bell:  
+The last of the normal times.
 
 [00:48:05] Caller 10 (Paul):  
 Right. That's what makes it easy to remember.
