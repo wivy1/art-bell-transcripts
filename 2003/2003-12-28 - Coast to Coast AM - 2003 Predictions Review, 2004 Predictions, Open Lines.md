@@ -169,7 +169,7 @@ Scranton, Pennsylvania.
 No, no, no. I got that. Yours.
 
 [00:12:40] Caller 3 (Dave):  
-Oh, Dave. I'm
+Oh, Dave. I'm sorry.
 
 [00:12:41] Art Bell:  
 Dave. All right, Dave.
@@ -390,6 +390,9 @@ And that is very abnormal for this part of the country.
 [00:18:53] Art Bell:  
 What is that Fahrenheit, roughly?
 
+[00:18:56] Caller 5 (Scott):  
+Uh-
+
 [00:18:57] Art Bell:  
 Do you know?
 
@@ -397,10 +400,22 @@ Do you know?
 I don't know the translation.
 
 [00:18:59] Art Bell:  
-Is it below three? It's below freezing, right?
+Is it below free-
+
+[00:19:00] Caller 5 (Scott):  
+Sorry.
+
+[00:19:00] Art Bell:  
+It's below freezing, right?
 
 [00:19:02] Caller 5 (Scott):  
-No, no, it's 8 degrees above zero.
+No, no, it's-
+
+[00:19:04] Art Bell:  
+It's a-
+
+[00:19:04] Caller 5 (Scott):  
+8 degrees above zero.
 
 [00:19:05] Art Bell:  
 Above zero and zero equals 32. Yeah, that's right. Zero is 32, I believe. So okay, that is amazing. Well, it's below freezing here in the southwestern U.S. desert and above freezing there. Hey, that makes sense. Do you have a prediction?
@@ -1201,7 +1216,7 @@ Well, I believe that we're going to find that these belches from the sun are fro
 Well,
 
 [00:54:54] Caller 14 (James):  
-Causing it drain.
+Causing a drain.
 
 [00:54:55] Art Bell:  
 Well, right now HAARP is not taking energy from the ionosphere. It's actually blasting energy at the ionosphere.
@@ -2518,7 +2533,13 @@ All right, thank you.
 All right, take care. That's what we're here for. And if you add some fish to the streets, it enhances it a little bit. It means you really had a vision. Can you imagine that fish flopping on the streets? Tsunami is always a possibility. East of the Rockies, you're on the air. Hello.
 
 [01:52:19] Caller 31 (Dave):  
-Hey, Art. Hey. This is Dave from Columbus, Ohio, at 610 WTVN.
+Hey, Art.
+
+[01:52:20] Art Bell:  
+Hey.
+
+[01:52:21] Caller 31 (Dave):  
+This is Dave from Columbus, Ohio, at 610 WTVN.
 
 [01:52:25] Art Bell:  
 Way to do it, Dave.
@@ -3079,10 +3100,10 @@ And yeah, you're right. It's implanted. So you know, I mean, you really you thin
 Yes, I do.
 
 [02:15:27] Art Bell:  
-And
+And that chip-
 
-[02:15:27] Caller 38 (Matt):  
-That. But I don't believe that it's being it's going to come full force this year. Like everybody's going to have to take it. I don't believe that. I believe it'll start slowly. It'll be like a ripple in a pond. It'll start slowly and then eventually, because it has to start that way for people to accept it.
+[02:15:28] Caller 38 (Matt):  
+But I don't believe that it's being- it's going to come full force this year. Like everybody's going to have to take it. I don't believe that. I believe it'll start slowly. It'll be like a ripple in a pond. It'll start slowly and then eventually, because it has to start that way for people to accept it.
 
 [02:15:43] Art Bell:  
 But it also would have get to the point where there would be no choice, where ultimately everybody would either have the mark or the chip in this case, or they would not be able to function, couldn't go to 7-Eleven, couldn't go to the grocery store, couldn't live without the mark.
@@ -3208,10 +3229,16 @@ City of Love, Lights, and Liberty.
 Really.
 
 [02:20:54] Caller 40 (Douglas):  
-Paris, France.
+Paris, France. And, um-
 
-[02:20:56] Art Bell:  
-And why the French, for heaven's sake? I mean, the French. I don't know if anything, they've been obstructionist,
+[02:20:57] Art Bell:  
+Why the French, for heaven's sakes? I mean, the French-
+
+[02:20:59] Caller 40 (Douglas):  
+I don't know if it-
+
+[02:21:00] Art Bell:  
+If anything, they've been obstructionist,
 
 [02:21:03] Caller 40 (Douglas):  
 Right?
@@ -3871,10 +3898,10 @@ No.
 Week by week.
 
 [02:50:41] Art Bell:  
-Well, no,
+Well, no, but-
 
 [02:50:42] Caller 48 (Ted):  
-But which is a lot.
+Which is a lot. I mean-
 
 [02:50:43] Art Bell:  
 Well, yeah, but it's not doubling, and doubling would. I'm telling you, you're talking revolution or something.
