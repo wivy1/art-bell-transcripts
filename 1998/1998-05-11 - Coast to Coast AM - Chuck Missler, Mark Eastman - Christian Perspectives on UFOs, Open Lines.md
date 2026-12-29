@@ -344,13 +344,19 @@ Listen. We love you, Art.
 Do me a favor. Absolutely, mail that to me.
 
 [00:28:20] Caller 4 (Kathy):  
-Oh, you bet. I'll get a brand new Sony tape, set it up good for you, so it's right in the middle. Art, we dig you. All together. You are the guy to talk in the meteors.
+Oh, you bet. I'll get a brand new Sony tape, set it up good for you, so it's right in the middle. Art, we dig you.
+
+[00:28:26] Art Bell:  
+Oh, man. Altogether too cool.
+
+[00:28:28] Caller 4 (Kathy):  
+You are the guy to talk in the meteors.
 
 [00:28:29] Art Bell:  
 All right, thank you.
 
 [00:28:30] Caller 4 (Kathy):  
-Okay.
+Okay, bye-bye.
 
 [00:28:30] Art Bell:  
 See you later. Oh, that is really neat. I have such a sentimental attachment to WABC in New York. I grew up with it, you know. It's one of those things. You grew up, and when you were somebody like me in radio, that's your ultimate ultimate ultimate wish, you know, to be on the biggest station in the Big Apple in New York, and there it is. That was really cool. I've of course never heard that until just now. West of the Rockies, you're on the air. Hi.
@@ -602,7 +608,19 @@ While I stay here and do my air work. In fact, they're probably listening to me.
 That's great.
 
 [00:34:23] Art Bell:  
-Hey, you guys, come on, send me an expensive fax. Pardon me. They did. Yeah, somebody sent me a fax earlier. They can send a fax actually from the ship. It's just really expensive to make phone calls or fax from the ship. Oh boy!
+Hey, you guys, come on, send me an expensive fax.
+
+[00:34:26] Caller 7 (Eleanor):  
+Pardon me? They did?
+
+[00:34:28] Art Bell:  
+Yeah, somebody sent me a fax earlier. They can send a fax actually from the ship.
+
+[00:34:32] Caller 7 (Eleanor):  
+Mm-hmm.
+
+[00:34:33] Art Bell:  
+It's just really expensive to make phone calls or fax from the ship. Oh boy!
 
 [00:34:37] Caller 7 (Eleanor):  
 Did you ever get any more questions or answers on the picture of the woman that you had on that magazine, in your magazine?

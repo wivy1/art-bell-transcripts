@@ -1555,10 +1555,22 @@ Yeah, Thomas from Tulsa. Every time I hear about a country and mass murders or g
 Well, the problem is that they did, and the Albanian Kosovars were gunning down Serbian police officers.
 
 [01:51:39] Caller 16 (Thomas):  
-I'm talking about individuals having their own weapons.
+I'm talking about individuals-
+
+[01:51:41] Art Bell:  
+Yeah.
+
+[01:51:41] Caller 16 (Thomas):  
+Having their own weapons.
+
+[01:51:42] Jeffrey Nyquist:  
+Yeah, I-
+
+[01:51:43] Art Bell:  
+Yes.
 
 [01:51:43] Jeffrey Nyquist:  
-Yeah, every- yeah. I'm afraid that the fighting has been a two-way street there. You know, it's funny. I don't know. You know, how can you know what the truth is about things like this? I don't. If you look at the Rockford Institute, they have a website for their Chronicles magazine, and they have run some stories about these massacres, both in the Bosnian War and here in Kosovo. And there's evidence that some of these massacres have been- are fabrications.
+Every- yeah. I'm afraid that the fighting has been a two-way street there. You know, it's funny. I don't know. You know, how can you know what the truth is about things like this? I don't. If you look at the Rockford Institute, they have a website for their Chronicles magazine, and they have run some stories about these massacres, both in the Bosnian War and here in Kosovo. And there's evidence that some of these massacres have been- are fabrications.
 
 [01:52:14] Art Bell:  
 Jeffrey, that we certainly know there were fabrications of massacres and babies tossed out of, you know, tossed onto the floor in Iraq and all the rest of that. All turned out to be baloney.

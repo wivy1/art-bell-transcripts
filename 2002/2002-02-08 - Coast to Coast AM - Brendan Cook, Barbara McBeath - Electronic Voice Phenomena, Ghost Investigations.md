@@ -1753,7 +1753,13 @@ I really have no idea.
 No idea. Are you? Are you two? In fact, is GIS going to continue actively doing this?
 
 [02:05:44] Barbara McBeath:  
-Oh yeah. Oh yes. Yes, I. It's I. This is my favorite thing of ghost investigating is when they talk to us.
+Oh yeah.
+
+[02:05:44] Brendan Cook:  
+Oh yes.
+
+[02:05:45] Barbara McBeath:  
+Yes, I. It's I. This is my favorite thing of ghost investigating is when they talk to us.
 
 [02:05:55] Art Bell:  
 All right, hold on. Stay right there.

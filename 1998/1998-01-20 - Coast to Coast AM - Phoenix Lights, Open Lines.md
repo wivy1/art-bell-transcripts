@@ -299,7 +299,13 @@ Yes.
 And just kind of wondering what was happening on that, and also many months ago.
 
 [00:22:04] Art Bell:  
-Okay, and answer the question one at a time. Okay. All right. There are there were experiments that went on in Japan and were given up. I understand. In Europe, they are ongoing, and they believe that they have cold fusion well underway. But the American scientists who invented it had to flee to Europe. So the amount of news we get on the progress of cold fusion slim and none. I don't have much information for you. I'm sorry. Okay. You know what's going on over there, not here.
+Okay, and answer the question one at a time.
+
+[00:22:06] Caller 3:  
+Okay. All right.
+
+[00:22:08] Art Bell:  
+There are there were experiments that went on in Japan and were given up. I understand. In Europe, they are ongoing, and they believe that they have cold fusion well underway. But the American scientists who invented it had to flee to Europe. So the amount of news we get on the progress of cold fusion slim and none. I don't have much information for you. I'm sorry. Okay. You know what's going on over there, not here.
 
 [00:22:37] Caller 3:  
 Yeah. Okay. The other one was many months ago. Somebody had called in a few times over a hole that they had in Washington.
@@ -803,7 +809,13 @@ What about them? What has the UN taken?
 Oh my goodness gracious! My daughter went into the website today and called me back and said, "Mom, you won't believe it. Millions of acres. A woman in Montana, her land was taken. She has relocated in Maine. Her land was taken, and they made it a no-noise area."
 
 [00:34:09] Art Bell:  
-I understood that didn't happen. Ah. So we'll check into it. But this big scare about the UN taking land-I understand that it really didn't happen. It was the U.S. government would never allow that. International line, you're on the air. Hello.
+I understood that didn't happen.
+
+[00:34:12] Caller 8:  
+Ah.
+
+[00:34:14] Art Bell:  
+So we'll check into it. But this big scare about the UN taking land-I understand that it really didn't happen. It was the U.S. government would never allow that. International line, you're on the air. Hello.
 
 [00:34:29] Caller 9 (Aileen):  
 Art?

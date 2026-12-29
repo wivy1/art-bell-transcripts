@@ -104,10 +104,10 @@ To do that, they need the original firearm. I just - that science has been debun
 I hear you. Yeah, I'm not an- I'm far from an expert on that, and I think long after you and I are long gone, sir, they're going to still be debating that assassination.
 
 [00:17:46] Caller 2 (Mike):  
-Mm-hmm. I agree.
+Mm-hmm. I agree. Thank you.
 
 [00:17:49] Art Bell:  
-Thank you. I certainly appreciate the call, though. Anything else?
+I certainly appreciate the call, though. Anything else?
 
 [00:17:52] Caller 2 (Mike):  
 That's all I had to add.
@@ -628,7 +628,13 @@ Ahriman.
 Yes.
 
 [00:40:59] Art Bell:  
-Okay, Ahriman Gate. Okay, got it. Ahriman. That's A H R I M A N. Right.
+Okay, Ahriman Gate.
+
+[00:41:00] Tom Horn:  
+Mm-hmm.
+
+[00:41:02] Art Bell:  
+Okay, got it. Ahriman. That's A H R I M A N, right?
 
 [00:41:08] Tom Horn:  
 That's right.

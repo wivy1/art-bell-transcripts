@@ -557,7 +557,13 @@ Show me to a square cloud.
 Let's go to the best squares. There's a web. We've got the navigation on the left.
 
 [00:53:42] Art Bell:  
-I see it. The best squares. All right, the best squares. I just clicked on that, and here we are.
+I see it. The best squares. All right, the best squares. I just clicked on that,
+
+[00:53:46] Scott Stevens:  
+All right.
+
+[00:53:46] Art Bell:  
+and here we are.
 
 [00:53:49] Scott Stevens:  
 What the first picture we got up?
@@ -1715,10 +1721,16 @@ Yes, and for the most part, it doesn't make news here. Occasionally, but for the
 No, it doesn't. I mean, if we had even three minutes nightly dedicated to our environment, we would have much greater awareness of what is happening in other lands on the on this planet.
 
 [01:56:46] Art Bell:  
-Now, Scott, where does all this fit in? With perhaps fit in or not with global warming?
+Now, Scott, where does all this fit in? With perhaps fit in or not with global warming? That-
 
 [01:56:54] Scott Stevens:  
-That's a big question, and I think that's one that needs some serious attention, and it needs to happen very quickly. Because of this happening, of this weather modification happening.
+Oof. That's a big question.
+
+[01:56:56] Art Bell:  
+Uh-huh.
+
+[01:56:56] Scott Stevens:  
+And I think that's one that needs some serious attention, and it needs to happen very quickly. Because of this happening, of this weather modification happening.
 
 [01:57:05] Art Bell:  
 Yes.

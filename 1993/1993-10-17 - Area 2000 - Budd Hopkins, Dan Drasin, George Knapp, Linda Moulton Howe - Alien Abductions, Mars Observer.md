@@ -432,7 +432,13 @@ But one wonderful case. Well, I'm working on two right now. We're trying to loca
 Wow!
 
 [00:42:05] Budd Hopkins:  
-Woman in Boston then remembered the old lady's name and her hometown. And although this was an event that had happened seven years earlier, the town was a very small town in one of the Dakotas, as I remember. It the town clerk was contacted. In fact, such a woman had lived there and had died. Oh. The unfortunately was not available, but there were some very interesting stories about the from her surviving sister about a very strange adventure that her sister had had, which was very terrifying to her. But the very fact that the woman in Boston was able to describe, get the name right, get the town right, and get the particular description, even of the kinds of clothes she wore, and the fact that she was an artist, because she had been able to tell the Boston woman that's in the craft. I think it goes a long way to establishing the reality.
+Woman in Boston then remembered the old lady's name and her hometown. And although this was an event that had happened seven years earlier, the town was a very small town in one of the Dakotas, as I remember. It the town clerk was contacted. In fact, such a woman had lived there and had died.
+
+[00:42:27] Art Bell:  
+Ah.
+
+[00:42:27] Budd Hopkins:  
+The unfortunately was not available, but there were some very interesting stories about the from her surviving sister about a very strange adventure that her sister had had, which was very terrifying to her. But the very fact that the woman in Boston was able to describe, get the name right, get the town right, and get the particular description, even of the kinds of clothes she wore, and the fact that she was an artist, because she had been able to tell the Boston woman that's in the craft. I think it goes a long way to establishing the reality.
 
 [00:43:00] Art Bell:  
 It does, Budd. And if you ever got two credible people in separate locations, both still alive, you would have something that just might be the key that opens up the whole business.

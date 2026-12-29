@@ -1235,12 +1235,16 @@ Yeah, but how does a steel cable stretch to decelerate?
 It doesn't. There was a cam setup. It was built into the this device that where the brake would start coming on easily, but there's a whole big story behind that. You know what really happened there and how we finally pulled it off.
 
 [01:18:54] Art Bell:  
-Well, just give me the capsule version. I mean, it says here the wind broke the cable like a minute after he hit.
+Well, just give me the capsule version. I mean, it says here the wind broke the cable like a minute after he hit, well, landed.
 
 [01:19:02] Ky Michaelson:  
-Yeah, that's true. That's true. It did happen. The wind.
+Yeah, that's true. That's true. It did happen. And, um-
 
-The wind. The wind itself. You got to realize at that point where was that was about seventeen hundred feet of cable out.
+[01:19:05] Art Bell:  
+The wind? The wind?
+
+[01:19:07] Ky Michaelson:  
+The wind itself. You got to realize at that point where was that was about seventeen hundred feet of cable out.
 
 [01:19:12] Art Bell:  
 Yeah.
@@ -2110,7 +2114,13 @@ Well, I mean, we have right now on the drawing board to do that, but whether the
 I mean, obviously they would be concerned that you would collide with some communication satellite or some very expensive something orbiting up there, right?
 
 [02:07:18] Ky Michaelson:  
-Yeah, but isn't it interesting? Is who owns space? Let me tell you. Who does it? That's a good question. How high above your house do you own? One inch, one mile, 10 miles, you know who owns space?
+Yeah, but isn't it interesting? Is who owns space? Let me tell you.
+
+[02:07:22] Art Bell:  
+Who does- That's a good question.
+
+[02:07:22] Ky Michaelson:  
+Let me ask you this. How- How high above your house do you own? One inch, one mile, 10 miles, you know who owns space?
 
 [02:07:32] Art Bell:  
 Well, I'm here to say I own whatever's up there.
@@ -3139,7 +3149,13 @@ Yes, I.
 Our flight is a minute and a half in the space, when you push the button. So that says that's 62 miles.
 
 [02:52:06] Art Bell:  
-That's incredible. A minute and a half. Yep. Zero to 60 in about.
+That's incredible. A minute and a half.
+
+[02:52:08] Ky Michaelson:  
+Yep.
+
+[02:52:10] Art Bell:  
+Zero to 60 in about-
 
 [02:52:12] Ky Michaelson:  
 Well, zero to 500 in under a second.

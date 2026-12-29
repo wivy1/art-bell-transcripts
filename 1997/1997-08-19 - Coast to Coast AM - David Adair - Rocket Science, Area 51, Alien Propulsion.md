@@ -1703,10 +1703,25 @@ I'm fine.
 This is Wendell. I'm calling from Des Plaines, right outside of Chicago.
 
 [02:12:31] Art Bell:  
-Windy City. Yes.
+Windy City.
 
 [02:12:32] Caller 3 (Wendell):  
-I wonder, with the coming weather, how much windier it's going to get. It was pretty windy over the weekend, and we battened down the hatches. Believe me. Oh man. Had several questions actually for your guest, David. How are you?
+Yes.
+
+[02:12:32] Art Bell:  
+I wonder, with the coming weather, how much windier it's going to get.
+
+[02:12:35] Caller 3 (Wendell):  
+It was pretty windy over the weekend, and we battened down the hatches. Believe me.
+
+[02:12:39] David Adair:  
+Oh man.
+
+[02:12:39] Art Bell:  
+Yep.
+
+[02:12:40] Caller 3 (Wendell):  
+Had several questions actually for your guest, David. How are you?
 
 [02:12:43] David Adair:  
 Fine. How you doing?

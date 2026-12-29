@@ -461,7 +461,13 @@ Yeah, I have had these my whole life, and I remember having these as a small chi
 What do you think they are?
 
 [00:34:15] Caller 6:  
-You know what? If I had the money, I would really do the hypnosis regression therapy. Yep. I really do. I just read a book about Taylor Caldwell, and she didn't believe in any of it, and she went through regression therapy, and they found all these wonderful, rich lives that she lived, and they helped explain how she got some of the details for her books.
+You know what? If I had the money, I would really do the hypnosis regression therapy.
+
+[00:34:21] Art Bell:  
+Yep.
+
+[00:34:22] Caller 6:  
+I really do. I just read a book about Taylor Caldwell, and she didn't believe in any of it, and she went through regression therapy, and they found all these wonderful, rich lives that she lived, and they helped explain how she got some of the details for her books.
 
 [00:34:37] Art Bell:  
 Some of my lives weren't so rich; they were a bitch, actually. I'm serious. Some of them were very troubled and not fun at all.
@@ -745,10 +751,28 @@ Well, I am. I think there was one thing that that did change, and that was if yo
 Last last program we talked about remote viewing, the Ark of the Covenant, and some of what I'm about to say is a result of that work. I think that the supreme act of love in the distant past was that the Creator gave man the keys to the kingdom. It's like a good analogy would be a father and a son. When a teenage son asks a loving father for the keys to the car, and the father, with a little bit of worry but a lot of love, says, "Okay," crosses the fingers. That kind of faith in the son is what we're talking about here. And yet, if the son were to go out and commit mayhem with the vehicle, then the keys to the kingdom should be taken away. In our case, I think that we have to ask. We have to have the moral turpitude to turn around back to the Father, to the Creator, and say, "Take the keys back." We have to ask for the keys to be taken back because we've we have created this tremendous amount of suffering. And man, by virtue of having received this tremendous gift, the keys to the kingdom, we need to give the keys back. So what I'm thinking is about intervention by invitation.
 
 [00:56:43] Art Bell:  
-Yeah, is it? Oh, that's very interesting. That's very interesting. In other words, we need to give back some aspects of freedom. Read free will. Read right.
+Yeah, is it? Oh, that's very interesting. That's very interesting. In other words, we need to give back some aspects of freedom. Read free will. Read -
+
+[00:56:57] Edward A. Dames:  
+Yes.
+
+[00:56:57] Art Bell:  
+Right? Is that cor-
 
 [00:56:58] Edward A. Dames:  
-Absolutely. That is what I'm suggesting to you. And when you think in terms of intervention, when you remote view intervention, it is I had my own ideas about what intervention may be like. For instance, to render all nuclear weapons inert. But when you remote view it, people who are trained in technical remote viewing, they look at the next intervention.
+Absolutely. That is -
+
+[00:57:00] Art Bell:  
+Wow.
+
+[00:57:00] Edward A. Dames:  
+What I'm suggesting to you. And when you think -
+
+[00:57:02] Art Bell:  
+Wow.
+
+[00:57:02] Edward A. Dames:  
+In terms of intervention, when you remote view intervention, it is I had my own ideas about what intervention may be like. For instance, to render all nuclear weapons inert. But when you remote view it, people who are trained in technical remote viewing, they look at the next intervention.
 
 [00:57:22] Art Bell:  
 Yes,

@@ -1488,7 +1488,13 @@ Well, if reincarnation occurs, it's a way of getting away from this paradox of e
 Yeah. One more question: Has the other side ever communicated to you through lights, or have you ever seen the all-seeing eye, like the- From the Egyptian times?
 
 [02:39:32] Terence McKenna:  
-I think that these entities communicate with sound and light. Yeah. Sound, which you can see, and they seem to have some kind of a language which is like has more dimensions than acoustical language. It's not telepathy, but it's something that you- Is sculptural. You experience it as a visual medium.
+I think that these entities communicate with sound and light.
+
+[02:39:40] Caller 13 (Eric):  
+Yeah.
+
+[02:39:40] Terence McKenna:  
+Sound, which you can see, and they seem to have some kind of a language which is like has more dimensions than acoustical language. It's not telepathy, but it's something that you- Is sculptural. You experience it as a visual medium.
 
 [02:39:57] Caller 13 (Eric):  
 A mosaic.
@@ -1590,10 +1596,10 @@ Yeah, well, the Sierra Mazateca behind Palenque is some of the most rugged count
 Did you find any problems down there when you were there in January?
 
 [02:45:27] Terence McKenna:  
-Not at the ruin, but in the mountains, which begin immediately behind the ruin.
+Not at the ruin, but in the mountains, which begin immediately behind the ruin, all bets are off.
 
-[02:45:34] Caller 14:  
-All bets are off, huh? I gotcha. I just want to also thank you very much for the electronic music culture that's going on, for the work that you've done, and the I guess the spoken word that you've done with them. Want to thank you very much for that.
+[02:45:35] Caller 14:  
+Huh. I gotcha. I just want to also thank you very much for the electronic music culture that's going on, for the work that you've done, and the I guess the spoken word that you've done with them. Want to thank you very much for that.
 
 [02:45:48] Terence McKenna:  
 Thanks very much.

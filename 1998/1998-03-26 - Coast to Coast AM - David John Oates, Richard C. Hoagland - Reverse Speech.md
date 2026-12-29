@@ -1809,6 +1809,9 @@ Okay.
 [01:36:57] David John Oates:  
 I am not. I do not know what satellite seven means completely. I do believe that going to meet your new father in the light. Another reverse I'm going to play now is referring to a spiritual mission. I clearly whatever satellite seven is, there is a lie. The key word is lie and deception.
 
+[01:37:16] Art Bell:  
+All right.
+
 [01:37:16] Richard C. Hoagland:  
 Well, Art, it is interestingly coincidental that the seventh mission to Mars was Mars Observer, the one where I had four JPL engineers call me after our press conference and tell me it was not dead, it was alive and well, and NASA had taken it stealth. So now, in 1998, Malin says backwards, "Here's the lie with Satellite Seven," which segues into the next reversal, which is remarkable in what it tells us the real agenda is.
 
@@ -2428,7 +2431,19 @@ Rosie is the big fund making it up.
 And that was a concerning reversal to me. I do not know what that refers to. Okay. And maybe he does. And now this next reversal is obviously some military involvement. He's theorizing that if I you know what?
 
 [02:02:10] Art Bell:  
-All right, let me stop here for a second. Making it received the big fund, making it up. That could refer to two things. That could either be, he's receiving money for the videotapes he's selling, and he's making them up, or it could be, receive the money and I'm making the whole thing up, or you know, faking the whole thing, or whatever. However you want to attach.
+All right, let me stop here for a second. Making it received the big fund, making it up. That could refer to two things. That could either be, he's receiving money for the videotapes he's selling,
+
+[02:02:20] David John Oates:  
+That's true.
+
+[02:02:20] Art Bell:  
+And he's making them up,
+
+[02:02:22] David John Oates:  
+That's true.
+
+[02:02:22] Art Bell:  
+Or it could be, receive the money and I'm making the whole thing up, or you know, faking the whole thing, or whatever. However you want to attach.
 
 [02:02:29] David John Oates:  
 That is true.

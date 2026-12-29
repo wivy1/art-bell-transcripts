@@ -1978,7 +1978,13 @@ Definitely want to be on the good side, and even not at that, they're going to l
 Is there any activity in your skies at night? Do you ever see anything?
 
 [01:43:55] Art Bell:  
-Well, most of my nights, you understand, are spent sitting right here, so I don't see a lot here. Yeah. But I have seen more in our skies in Pahrump, Nevada. One night, I'll do it again. I'll open the lines for Pahrump, and you'll see what I mean. There, there's nobody that lives where I live who doesn't see things that most times you just wouldn't want to talk about, sir.
+Well, most of my nights, you understand, are spent sitting right here, so I don't see a lot here.
+
+[01:44:01] Caller 21 (Michael):  
+Yeah.
+
+[01:44:01] Art Bell:  
+But I have seen more in our skies in Pahrump, Nevada. One night, I'll do it again. I'll open the lines for Pahrump, and you'll see what I mean. There, there's nobody that lives where I live who doesn't see things that most times you just wouldn't want to talk about, sir.
 
 [01:44:18] Caller 21 (Michael):  
 So it'd be worth a try, going up there for the weekend. Sounds good.
@@ -2143,7 +2149,19 @@ And I felt that there was someone there, a presence there, and I turned quickly 
 Fully materialized, regular, normal people.
 
 [01:48:20] Caller 22:  
-Just about. They were sort of opaque. Oh. I couldn't really see all the way through them, but they were not fully like a
+Just about. They were sort of opaque.
+
+[01:48:23] Art Bell:  
+Oh.
+
+[01:48:23] Caller 22:  
+I couldn't really see all the way through them, but they were not
+
+[01:48:26] Art Bell:  
+Fully.
+
+[01:48:27] Caller 22:  
+Fully like a
 
 [01:48:28] Art Bell:  
 Fully materialized. I've got to know.
@@ -2383,7 +2401,13 @@ Yes. Yeah, I heard a couple of your callers earlier and how they defended themse
 Exactly.
 
 [01:57:44] Caller 24:  
-Yeah. I may have gone one better. I at least had a different technique. Now, in my experience, I had the a couple of attacks on two consecutive nights. And honestly, to tell you the truth, at the time, I really didn't perceive them as attacks because of the way I accidentally defended myself. I just sort of remembered them as sort of half remembered, hazy dreams with that really unique feel to them. Yeah. Anyway, it started out with how some of the other story, other stories you've heard started. Basically, a weight started pressing down upon me.
+Yeah. I may have gone one better. I at least had a different technique. Now, in my experience, I had the a couple of attacks on two consecutive nights. And honestly, to tell you the truth, at the time, I really didn't perceive them as attacks because of the way I accidentally defended myself. I just sort of remembered them as sort of half remembered, hazy dreams with that really unique feel to them.
+
+[01:58:13] Art Bell:  
+Yeah.
+
+[01:58:15] Caller 24:  
+Anyways, it started out with how some of the other story, other stories you've heard started. Basically, a weight started pressing down upon me.
 
 [01:58:26] Art Bell:  
 Right.

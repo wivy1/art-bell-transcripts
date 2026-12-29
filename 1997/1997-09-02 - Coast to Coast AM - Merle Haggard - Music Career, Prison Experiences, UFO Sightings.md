@@ -554,13 +554,25 @@ Oh my God! Put this country back to work. We could grow our own fuel. It makes m
 Well, I always thought, Merle, that the first time a Democrat achieved office, whoever it was, you know, after the Reagan years and so forth and so on, Bush, when a Democrat finally got to office, they'd probably legalize pot or at least decriminalize it. But here came this President Clinton who got himself in a political jam over you know well I took a mouthful or a pot or something and never inhaled. Somehow got himself in trouble over that to the point where he couldn't do anything.
 
 [00:53:12] Merle Haggard:  
-You know, sometimes I wonder, in reality, just how much authority a president has now. And does he, the first day in office, do they take him in a little room and set him down? And then I look. This is what's going to happen. Here's the real rules of the road. Here's the real world. Here's how nature actually works.
+You know, sometimes I wonder, in reality, just how much authority a president has now. And does he, the first day in office, do they take him in a little room and set him down and say, "Now look."
 
-[00:53:40] Art Bell:  
-Yeah, and I've wondered about same thing myself because they promise one thing, of course, they always do another. They said, you know, like President Carter.
+[00:53:29] Art Bell:  
+Yeah.
 
-[00:53:49] Merle Haggard:  
-I think I heard this on your show. Said that if he was elected president, one of the things he would level with the public about would be UFOs.
+[00:53:31] Merle Haggard:  
+"This is what's going to happen."
+
+[00:53:33] Art Bell:  
+Here's the real rules of the road.
+
+[00:53:35] Merle Haggard:  
+Here's the real world.
+
+[00:53:37] Art Bell:  
+Here's how nature actually works. Yeah, and I've wondered about same thing myself because they promise one thing, of course, and they always do another.
+
+[00:53:44] Merle Haggard:  
+They said, you know, like President Carter. I think I heard this on your show. Said that if he was elected president, one of the things he would level with the public about would be UFOs.
 
 [00:54:00] Art Bell:  
 The UFOs.

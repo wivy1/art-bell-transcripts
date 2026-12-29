@@ -199,11 +199,11 @@ Oh yes, definitely.
 [00:08:30] Art Bell:  
 All right. Well, when he talks to these various abductees, does he find this is really a serious question? Does he find a common thread in the descriptions of technical devices or not?
 
-[00:08:44] Cynthia L. Turnage:  
-Yes.
+[00:08:43] Cynthia L. Turnage:  
+Yes. Yes.
 
-[00:08:44] Art Bell:  
-Yes. It's a yes.
+[00:08:45] Art Bell:  
+It's a yes.
 
 [00:08:46] Cynthia L. Turnage:  
 Usually, it has to do with the nested tetrahedrons and the hyperdimensional physics, which explains how the ships can be in one place one minute and then just disappear and be gone.
@@ -2135,10 +2135,10 @@ It's not just theory.
 Well, yes. It. Well. All right. Prove it.
 
 [01:43:47] Caller 17:  
-Okay. One side of the moon is magnetic. That's why it's facing Earth all the time.
+Okay. One side of the moon is magnetic. That's why it's facing Earth all the time. Right?
 
-[01:43:54] Art Bell:  
-Right? No, don't get me to say right.
+[01:43:55] Art Bell:  
+No, don't get me to say right.
 
 [01:43:57] Caller 17:  
 Okay.
@@ -2633,7 +2633,7 @@ Please do, because it's well documented.
 Yeah, I agree, but it's nothing unusual. It never means. Well, anyway, as far as clouds go, oh, light on the back. Of course, there's light on the back. There's a far side of the moon. There's no dark side of the moon.
 
 [02:03:50] Cynthia L. Turnage:  
-What was that? I'm sorry. I'm half asleep.
+What? What? What was that? I'm sorry. I'm half asleep.
 
 [02:03:52] Caller 24:  
 There is a far side of the moon. There's one side faces us, but the phase changes all the time. So half the time the other side's lit.

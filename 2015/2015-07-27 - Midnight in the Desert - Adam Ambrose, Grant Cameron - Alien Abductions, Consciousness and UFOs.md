@@ -1038,7 +1038,13 @@ No, I don't know what you're talking about. I have no idea.
 Okay, all right. I'll explain. There was a, I believe it was a Twilight Zone episode, in which the aliens came down, and they made a great speech and a great deal out of how they were going to serve man. And then at the very end, Grant, it turned out that "To Serve Man" was actually a cookbook.
 
 [01:36:35] Grant Cameron:  
-Yeah. You're going to be served up on a McDonald's on the far side of the moon, human McNuggets. Yeah. You guys. If it happens, I'll believe it. I don't see any indication that there is this evil empire.
+Yeah. You're going to be served up on a McDonald's on the far side of the moon, human McNuggets. Yeah.
+
+[01:36:42] Art Bell:  
+You got it.
+
+[01:36:43] Grant Cameron:  
+If it happens, I'll believe it. I don't see any indication that there is this evil empire.
 
 [01:36:50] Art Bell:  
 Okay, I'm not saying there is, Grant. I'm just saying that you seem to believe wholeheartedly that they are well-intentioned, trying to help us, trying to prevent nuclear warfare, trying to help us with the planet, whatever. And I hope, Grant, I hope it's true. But I'm just saying, don't you have a little bit of you that says, but, well, who was it? Ronald Reagan said something about trust but verify.
@@ -1390,7 +1396,13 @@ I have a quick question for Grant.
 Go ahead.
 
 [02:04:22] Caller 7:  
-I ask you if you agree with my observation that very much of the information about one kind of alien, if there are more than one, but one kind, is that they are talking just like a Buddhist, just like a Tibetan Buddhist. Yeah. Tibetan Buddhists are not worried about what happens to the world. They will not intervene into people's lives or major catastrophes that are oncoming. They just stand back and meditate. There are many, many factors that Buddhism has talked about for 2,000 years that theoretical physics, quantum physics, is now finally creeping up on. So my question is, how do you see and could you possibly direct more people toward the study of Buddhism to connect with the physics and with the alien discussions?
+I ask you if you agree with my observation that very much of the information about one kind of alien, if there are more than one, but one kind, is that they are talking just like a Buddhist, just like a Tibetan Buddhist.
+
+[02:04:40] Art Bell:  
+Yeah.
+
+[02:04:41] Caller 7:  
+Tibetan Buddhists are not worried about what happens to the world. They will not intervene into people's lives or major catastrophes that are oncoming. They just stand back and meditate. There are many, many factors that Buddhism has talked about for 2,000 years that theoretical physics, quantum physics, is now finally creeping up on. So my question is, how do you see and could you possibly direct more people toward the study of Buddhism to connect with the physics and with the alien discussions?
 
 [02:05:21] Art Bell:  
 All right, Grant.

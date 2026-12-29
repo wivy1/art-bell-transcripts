@@ -970,10 +970,22 @@ Oh my god!
 He's dead for about an hour. He comes back, and anyway, we find out later this girl had come to the house to visit, and she brought a friend of hers with her. And she happened to be the chaircatcher. Anyway, she was psychic, and she said, "There's somebody in this house. There's a spirit in this house." And so she goes to start telling me, said, "There was an accident not too long ago." And I said, "Yeah." She said,
 
 [00:51:57] Art Bell:  
-Wait a minute, slow up. You don't die.
+Wait a minute, slow up. You don't die-
 
-[00:52:00] Caller 9 (Sharon):  
-Yeah, for an hour he was dead for an hour, and he came back. He was sent back. No, you don't. Yeah, he was. They verified. I mean, I heard on the radio as they were lifting off the. I was in the office there at Mercy, and
+[00:52:01] Caller 9 (Sharon):  
+Yeah, he-
+
+[00:52:01] Art Bell:  
+For an hour.
+
+[00:52:02] Caller 9 (Sharon):  
+He was dead for an hour, and he- and he came back. He was sent back. And-
+
+[00:52:07] Art Bell:  
+No, you- you don't.
+
+[00:52:08] Caller 9 (Sharon):  
+Yeah, he was. They verified. I mean, I heard on the radio as they were lifting off the. I was in the office there at Mercy, and
 
 [00:52:14] Art Bell:  
 Are you saying that he was declared dead?

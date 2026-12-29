@@ -2755,7 +2755,7 @@ Yes.
 Where are you?
 
 [01:59:50] Caller 31:  
-I'm calling from my room.
+I'm calling from Oregon.
 
 [01:59:51] Art Bell:  
 Now I can't hear you.
@@ -2764,7 +2764,19 @@ Now I can't hear you.
 Can you hear me now?
 
 [01:59:53] Art Bell:  
-No, where did you- What happened? What's going on? You're gone. You're history. No. What have you done to your phone?
+No, where did you- What happened? What's going on?
+
+[01:59:56] Caller 31:  
+Art? Can you hear me?
+
+[01:59:57] Art Bell:  
+You're gone. You're history.
+
+[02:00:00] Caller 31:  
+Can you hear me now?
+
+[02:00:01] Art Bell:  
+No. What have you done to your phone?
 
 [02:00:08] Caller 31:  
 Hello.

@@ -1122,7 +1122,13 @@ It isn't.
 I've as a true skeptic, I have no rational explanation for where these voices are coming from. I understand what pareidolia is, you know, pattern recognition, where you will you'll make out, you know, backmasking on old rock albums. You would hear what you want to hear in amongst the noise. I think some of these responses come back qualify as not pareidolia. We clearly have human voices, vocalizations that are going on in some of these recordings.
 
 [01:19:39] Art Bell:  
-Well, you know, to be fair, we are telling people what they're going to hear, but what we're doing is saving you a lot of time. Again, with the other EVP group, they sit around sometimes for hours arguing about what was said before they decide on what was said. So, you know, we're doing a radio show here. We're trying to save you all a little bit of time.
+Well, you know, to be fair, we are telling people what they're going to hear,
+
+[01:19:43] Patrick Burns:  
+Absolutely. Absolutely.
+
+[01:19:43] Art Bell:  
+but what we're doing is saving you a lot of time. Again, with the other EVP group, they sit around sometimes for hours arguing about what was said before they decide on what was said. So, you know, we're doing a radio show here. We're trying to save you all a little bit of time.
 
 [01:20:01] Patrick Burns:  
 Yeah, and I have said that many times in the past, Art. EVP many times is in the ear of the beholder.
@@ -1131,7 +1137,13 @@ Yeah, and I have said that many times in the past, Art. EVP many times is in the
 Sure,
 
 [01:20:08] Patrick Burns:  
-It's really funny, as you know, one person will hear one thing, and then some somebody else hears something. And I was actually in a room of skeptics on a panel at DragonCon convention in Atlanta several years ago, and people were going back and forth. I was full of a room of skeptics, and nobody could agree upon what my EVPs were saying. I hear this, I hear that, I hear that. Okay, and I said, aha! But you all agree that it sounds like a human voice, and everybody sort of looked around the room at one another and had to nod.
+It's really funny, as you know, one person will hear one thing, and then some somebody else hears something.
+
+[01:20:13] Art Bell:  
+That's right.
+
+[01:20:13] Patrick Burns:  
+And I was actually in a room of skeptics on a panel at DragonCon convention in Atlanta several years ago, and people were going back and forth. I was full of a room of skeptics, and nobody could agree upon what my EVPs were saying. I hear this, I hear that, I hear that. Okay, and I said, aha! But you all agree that it sounds like a human voice, and everybody sort of looked around the room at one another and had to nod.
 
 [01:20:38] Art Bell:  
 That's right.

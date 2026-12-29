@@ -272,7 +272,7 @@ Wait a minute, it was a love letter to Jennifer Lopez.
 Well, this is what they're reporting.
 
 [00:46:38] Art Bell:  
-Why would they be sending that to? You know, to whom it was addressed, or-
+Why would they be sending that to- Do you know to whom it was addressed, or-
 
 [00:46:44] Christopher Ruddy:  
 They haven't revealed that information. But what's interesting, Art, is that of course, you know, this is the Enquirer; they deal in celebrities. So I guess if they wanted people in the building to pay attention to something, they would suggest that, or it would be linked to something involving a celebrity. Now we don't know exactly what was in the letter that made people interested in it, and the reason it was passed around. Now there must have been something in there that that caused people some interest in the office that they would pass it around.
@@ -1301,13 +1301,13 @@ That's correct.
 What better way to disperse anthrax but through magazines that are in every grocery store, every bookstore in the country?
 
 [02:14:42] Art Bell:  
-Well, I think you're jumping a little bit here because, well-
+Well, I think you're jumping a little bit here because-
 
 [02:14:45] Caller 11:  
-We didn't-
+Well, we didn't expect-
 
-[02:14:46] Art Bell:  
-It was received in the mailroom from what we can gather.
+[02:14:45] Art Bell:  
+Apparently it was received in the mailroom from what we can gather.
 
 [02:14:48] Caller 11:  
 We didn't expect two airplanes to go into the World Trade Towers either.
@@ -1409,7 +1409,13 @@ Yeah, obviously.
 A lot of people that have called you-you can tell that. Anyway, I'm calling because I'm really scared about what's going on. I don't want to panic, but I'm not going to go out and buy a gas mask or anything. But I don't know whether I should stock up on water or, you know, buy canned goods, put a package together, or what I should do.
 
 [02:18:17] Art Bell:  
-I think that's a good idea. Yeah, I would put a package together, and I'd include a good first aid, a comprehensive first aid kit, a way to purify water. You know, if you can get your hands on it, some sort of antibiotics goes against what the government's saying right now. But I mean, these things just seem like plain old common sense to me. Some kind of emergency power, information, radio, flashlights, blah blah. You know, the normal stuff.
+I think that's a good idea. Yeah, I would put a package together, and I'd include a good first aid, a comprehensive first aid kit,
+
+[02:18:24] Caller 13 (Denise):  
+Mm-hmm.
+
+[02:18:26] Art Bell:  
+a way to purify water. You know, if you can get your hands on it, some sort of antibiotics goes against what the government's saying right now. But I mean, these things just seem like plain old common sense to me. Some kind of emergency power, information, radio, flashlights, blah blah. You know, the normal stuff.
 
 [02:18:43] Caller 13 (Denise):  
 Right. Get out my Y2K package again.

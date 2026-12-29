@@ -1536,10 +1536,10 @@ Hi, is this the Dreamscape?
 Dreamscape? No, this is Dreamland.
 
 [01:40:13] Caller 12 (Tony Kinney):  
-Oh yeah. Oh yeah.
+Oh yeah.
 
-[01:40:15] Art Bell:  
-Where are you?
+[01:40:14] Art Bell:  
+Oh yeah. Where are you?
 
 [01:40:15] Caller 12 (Tony Kinney):  
 I'm in I'm Tony Kinney. I'm in Maplewood, Minnesota.

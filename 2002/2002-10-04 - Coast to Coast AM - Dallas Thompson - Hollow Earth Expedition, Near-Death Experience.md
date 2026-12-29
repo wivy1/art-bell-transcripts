@@ -2339,10 +2339,16 @@ No.
 Why not?
 
 [01:41:48] Dallas Thompson:  
-I just briefly touched on the story and filled them in.
+I just briefly touched on the story.
+
+[01:41:50] Art Bell:  
+Uh-huh.
+
+[01:41:50] Dallas Thompson:  
+And filled them in. And, um-
 
 [01:41:51] Art Bell:  
-And what were they mostly interested in, Dallas?
+What were they mostly interested in, Dallas?
 
 [01:41:56] Dallas Thompson:  
 They wanted to know basically what I know.

@@ -1283,7 +1283,7 @@ Well, I mean, one, I think a little bit of my perspiration was there, and of cou
 You bet. How are your lungs now, Jim?
 
 [03:24:16] Jim Sparks:  
-Well, actually, they're in pretty good shape. I can't complain.
+Well, actually, they're in pretty good shape. I can't complain. So I'm very happy.
 
 [03:24:21] Art Bell:  
 So I take it that you grasped the opportunity with clean lungs to cast away the cancer sticks.

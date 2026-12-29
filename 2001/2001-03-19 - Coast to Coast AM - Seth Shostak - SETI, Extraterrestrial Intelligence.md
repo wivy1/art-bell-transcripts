@@ -1804,7 +1804,13 @@ Now, how are they going to do that? Let's just take that on for a moment.
 Well, of course, by attempting to decipher the meaning of the signal,
 
 [01:45:19] Seth Shostak:  
-Right? But something that you got to keep in mind is that the kind of experiment you can do at Arecibo and any other radio telescope that's doing SETI is the kind that kind of destroys the signal, in the sense that again we smear out the incoming information over seconds or minutes of time. And you know that if you take a radio or TV signal or any other kind of reasonable signal, even a ham sending Morse code, you know, at 14 words per minute, and you just average that signal for you know 10 seconds or a minute or whatever it is, the information is gone. So the only way you can get that information is by building a different kind of instrument, which of course they could do, but they're going to need a very much bigger antenna. So now these guys have got the problem that well now we got to build an instrument that might be 100 times bigger than Arecibo just to get the message.
+Right? But something that you got to keep in mind is that the kind of experiment you can do at Arecibo and any other radio telescope that's doing SETI is the kind that kind of destroys the signal, in the sense that again we smear out the incoming information over seconds or minutes of time.
+
+[01:45:39] Art Bell:  
+Mm-hmm.
+
+[01:45:39] Seth Shostak:  
+And you know that if you take a radio or TV signal or any other kind of reasonable signal, even a ham sending Morse code, you know, at 14 words per minute, and you just average that signal for you know 10 seconds or a minute or whatever it is, the information is gone. So the only way you can get that information is by building a different kind of instrument, which of course they could do, but they're going to need a very much bigger antenna. So now these guys have got the problem that well now we got to build an instrument that might be 100 times bigger than Arecibo just to get the message.
 
 [01:46:16] Art Bell:  
 Well, now you're throwing up roadblocks. Don't necessarily need to be here. Let's say it was a really strong Jodie Foster kind of signal, and that telescopes if they knew where to point the larger telescopes, the ones that move, could easily track it.
@@ -1921,7 +1927,13 @@ That's right.
 But they were already alerted to the fact that we had found an interesting signal, and all it would take is that one other person somewhere else to say you know this was the real thing and they're not talking that I think that there would be some sort of investigation of that by the media.
 
 [01:50:26] Art Bell:  
-Suppose the opposite happens. Suppose, unlikely as it might be, one of the other observatories were to call you and say, or to tell Arecibo to drop what it's doing and take a look at something. How exciting would that be?
+Suppose the opposite happens. Suppose, unlikely as it might be, one of the other observatories were to call you and say, or to tell Arecibo to drop what it's doing
+
+[01:50:38] Seth Shostak:  
+Yeah.
+
+[01:50:38] Art Bell:  
+and take a look at something. How exciting would that be?
 
 [01:50:40] Seth Shostak:  
 Well, that'd be very exciting. I mean, you know, it's exciting. You know, you're on the Niña, Pinta and Santa Maria, and you get there and you find some other Spanish ship tied up at the shore. But you know, it's a little perhaps a little less exciting than finding it yourself. But it's still the discovery, and you know I don't have any doubt that if, for example, the Australians who are doing a very good SETI experiment, by the way, if the Australians were to call the Arecibo Observatory and say, "Look, check it out," I'm sure they'd do it. They would do it. They would do it because, you know, astronomy is a fairly collegial, sort of an academic environment. Everybody, sure, you know, sort of knows other people in the field, and they would do it.
@@ -2097,7 +2109,13 @@ Well, I mean, you know, I use that as an example. Yes, an actual GPS transmitter
 Yeah, if it's intended for contact, then it's probably going to have some instruction that would deal with the 2,000-year problem.
 
 [02:03:53] Seth Shostak:  
-It might. If there's a way to deal with that, it might indeed. And it might say, by the way, here's a map of all the civilizations in your neck of the woods, and you might want to try talking to somebody a little closer than we are. Might have something like that.
+It might. If there's a way to deal with that, it might indeed. And it might say, by the way, here's a map of all the civilizations in your neck of the woods, and you might want to try talking to somebody a little closer than we are.
+
+[02:04:06] Art Bell:  
+Mm-hmm.
+
+[02:04:06] Seth Shostak:  
+Might, might, might have something like that.
 
 [02:04:08] Art Bell:  
 I bet you guys sit around and imagine this kind of stuff all the time, don't you? Well, what the nature of the signal might be.

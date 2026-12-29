@@ -197,7 +197,19 @@ Yeah. You also have to melt the comet before you go past Earth. Otherwise, it's 
 Well, has to be a little true. But if you melt the comet, then you negate the effect.
 
 [00:29:37] Caller 3 (Dan):  
-No, don't you? You don't get rid of the gravity. The gravity of the first one, the 2,642-mile comet, no, is one forty-ninth of Earth.
+No.
+
+[00:29:38] Art Bell:  
+Don't you?
+
+[00:29:38] Caller 3 (Dan):  
+You don't get rid of the gravity. The gravity of the first one, the 2,642-mile comet,
+
+[00:29:45] Art Bell:  
+No.
+
+[00:29:46] Caller 3 (Dan):  
+is one forty-ninth of Earth.
 
 [00:29:49] Art Bell:  
 Do you really think this is a good idea?
@@ -908,7 +920,7 @@ So it knows which ones are empty. So when we fire the retaliation, all right, be
 Well, we have a lot of bullets.
 
 [00:56:12] Philip Hoag:  
-Right, but now if we're going to absorb the first strike. What they're targeting on a first strike is our hardened silos.
+Right, but now if we're going to absorb the first strike. What they're targeting on a first strike is our hardened silos. Right?
 
 [00:56:23] Art Bell:  
 Well, I don't think for one second that if they ran in and said, "President Bush, oh my God, they've launched," but we see it massively coming from over the poles. And do you honestly think he's going to say, "Well, my predecessor, as you know, has established a policy of absorbing a first hit before we retaliate"? Everybody, wait.

@@ -448,7 +448,13 @@ WLAC, fif-
 Yes, sir. 50, 50,000 watts, all over, everywhere.
 
 [00:40:40] Caller 8 (Mike):  
-Right. Hey, Art, I wanted to ask you something on this channel sometimes, and I don't know if it's coming from your end or our end, but and maybe some of the other people that are listening can call in and see if they do it. But there's an awful hum that comes in over the broadcast. It's not doing it right at this time. But last night I was listening. I've been listening to you for 10 years.
+Right. Hey, Art, I wanted to ask you something on this channel sometimes, and I don't know if it's coming from your end or our end, but and maybe some of the other people that are listening can call in and see if they do it. But there's an awful hum that comes in over the broadcast.
+
+[00:40:56] Art Bell:  
+Yes.
+
+[00:40:56] Caller 8 (Mike):  
+It's not doing it right at this time. But last night I was listening. I've been listening to you for 10 years.
 
 [00:41:03] Art Bell:  
 Okay. Well, let me pass this on to you. Usually, it's on your end. Usually, a hum, not always, but 90% of the time at least, it's something local. It's some sort of AC hum being picked up by your radio by some device operating somewhere there.
@@ -1338,13 +1344,25 @@ Sure, but there's some. If it is there,
 Yes.
 
 [01:53:50] Carl Edward Baugh:  
-If microbial life is there, yes. There's an explanation for that.
+If microbial life is there,
+
+[01:53:53] Art Bell:  
+Yes.
+
+[01:53:53] Carl Edward Baugh:  
+there's an explanation for that.
 
 [01:53:55] Art Bell:  
 There is.
 
 [01:53:56] Carl Edward Baugh:  
-Yes. A biblical explanation.
+Yes.
+
+[01:53:59] Art Bell:  
+Well-
+
+[01:53:59] Carl Edward Baugh:  
+A biblical explanation.
 
 [01:54:00] Art Bell:  
 Let's hear it.

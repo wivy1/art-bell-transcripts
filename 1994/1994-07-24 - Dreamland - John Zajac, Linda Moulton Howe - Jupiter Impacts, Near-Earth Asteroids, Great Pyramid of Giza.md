@@ -448,7 +448,13 @@ Might, might indeed.
 Might?
 
 [00:40:22] John Zajac:  
-Might. Yeah. Might not. Because - not because Washington would make the decision, but rather because scientific community and people looking at looking for comets and asteroids, which by the way almost all of them are found by amateurs.
+Might. Yeah.
+
+[00:40:24] Art Bell:  
+Might not, then.
+
+[00:40:24] John Zajac:  
+Not because - not because Washington would make the decision, but rather because scientific community and people looking at looking for comets and asteroids, which by the way almost all of them are found by amateurs.
 
 All of the big telescopes have a you know very busy schedule, and they're all busy looking at new formations in the sky and distant galaxies and looking for planets around stars and so forth. They're not looking close by, and they don't have time to just sit there looking for something they may not find. They have a real agenda.
 
@@ -673,7 +679,13 @@ Oh.
 But I also -
 
 [00:58:06] Art Bell:  
-Oh. Oh. Oh. Really? Now this kind of goes against what I thought your position was going to be, and that is that, that it was, in essence, designed and built by Earthlings for Earthlings, and now you're suggesting to me that is not necessarily the case. You think the designer?
+Oh.
+
+[00:58:07] John Zajac:  
+Yeah.
+
+[00:58:07] Art Bell:  
+Oh. Oh. Really? Now this kind of goes against what I thought your position was going to be, and that is that, that it was, in essence, designed and built by Earthlings for Earthlings, and now you're suggesting to me that is not necessarily the case. You think the designer?
 
 [00:58:23] John Zajac:  
 I'm not guessing. I'm making an absolute statement. The horsepower was probably supplied by humans, but the design concept was definitely not.

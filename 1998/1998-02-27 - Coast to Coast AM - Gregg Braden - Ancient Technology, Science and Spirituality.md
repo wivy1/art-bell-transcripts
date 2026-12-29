@@ -982,7 +982,13 @@ I am very well aware that there are, for example, in Africa, there are prostitut
 Right.
 
 [01:06:05] Art Bell:  
-But I've seen no writing suggesting that this immunity was acquired through a mutated genetic structure. Where is that? In other words, why? How? How can we know that it's actually mutated in the time we've been watching, or even a generation or two, versus just the fact that we've got some people with a slightly different genetic structure in just the right place?
+But I've seen no writing suggesting that this immunity was acquired through a mutated genetic structure. Where is that?
+
+[01:06:17] Gregg Braden:  
+That, that's why-
+
+[01:06:17] Art Bell:  
+In other words, why? How? How can we know that it's actually mutated in the time we've been watching, or even a generation or two, versus just the fact that we've got some people with a slightly different genetic structure in just the right place?
 
 [01:06:33] Gregg Braden:  
 Art, I couldn't have done it better. Your question is leading us right to where we're going. That's why this study is different. Okay. Because in this study, they noted two things. First of all, they noted how unusual it is for this to happen within the same generation, where the challenge in this case the HIV virus has been the problem. In other words, they would expect to see it maybe in the offspring of these people. What they noted in this study, and there was a researcher named Nathaniel Landau who backed this up, and then there was further research done at the University of Alabama in Birmingham, and I'll get into that in just a minute. They said that this is an example of what they were calling spontaneous genetic mutation. It was of recent evolutionary origin, and that's a direct quote from them. It appeared to have happened within the lifetime of the individual, rather than at birth, in response to something that was it was introduced into their lives. The study at University of Alabama at Birmingham actually has documented now five gene sets that appear to be dormant in some people and turned on during the lifetime of others in response. And again, this is for HIV. They're looking at the HIV virus.

@@ -1376,7 +1376,7 @@ Definitely.
 And, and, and what kind of mental adjustment did you make to go for number two?
 
 [02:03:44] Daniel Pinchbeck:  
-Well, I just had to go back and you know see what was going on again.
+Well, I just had to go back and you know see what was going on again. Curiosity.
 
 [02:03:52] Art Bell:  
 Curiosity, huh?

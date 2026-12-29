@@ -215,7 +215,13 @@ So, in other words, we have about enough time to look up and go, "Oh crap."
 Yeah.
 
 [00:29:13] Art Bell:  
-Or maybe just crap. Well, listen. I appreciate it. I certainly do. Keep me informed on what you're telling our government to do, please. First-time caller line. You're on the air. Hello.
+Or maybe just crap.
+
+[00:29:15] Caller 2 (Dan):  
+Yeah, that's about right.
+
+[00:29:15] Art Bell:  
+Well, listen. I appreciate it. I certainly do. Keep me informed on what you're telling our government to do, please. First-time caller line. You're on the air. Hello.
 
 [00:29:28] Caller 3 (Dan):  
 Hello.
@@ -1943,7 +1949,13 @@ It certainly it may have. It may have.
 I tell you how powerful this was. We used to go from into the south gate of Randolph Air Force Base to go to these classes when I was a little boy in a station wagon, a group of us kids. And I had not been out that way in a long, long time. I had really just not wanted to go out there, even though we'd been living in San Antonio for about five years. I happened to go out to some kind of an exhibit that my brother wanted us to go to. That was in the same general area as Randolph Air Force Base. There's a big interstate. You go back to our neighborhood on from that area on Interstate 35. We were driving along Interstate 35. Anne was with me, and all of a sudden, we were on a country road. I didn't notice going off the interstate, and neither did she. And we went over. I didn't even know where we were, and I was stunned because I put on like an eight-lane highway, and then suddenly I'm on a two-lane country road, and with my wife wide awake in the car right beside me. And I turned to her. I said, "Where are we?" At that moment, we come up over a little rise, and ahead is Southgate. I had somehow returned to Southgate, where I had been going when I was a little boy in that station.
 
 [02:17:22] Art Bell:  
-Boy, there's a lot happening in your life. Oh yeah, you know, and, of course, one of the big things that happened to you is, and you didn't want to talk about it much tonight. We won't, but of course you have an implant.
+Boy, there's a lot happening in your life.
+
+[02:17:27] Whitley Strieber:  
+Oh yeah.
+
+[02:17:27] Art Bell:  
+You know, and, of course, one of the big things that happened to you is, and you didn't want to talk about it much tonight. We won't, but of course you have an implant.
 
 [02:17:37] Whitley Strieber:  
 Yes, I do.

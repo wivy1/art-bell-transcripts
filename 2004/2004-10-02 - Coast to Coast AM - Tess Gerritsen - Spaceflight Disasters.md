@@ -1507,7 +1507,7 @@ In the victim spot.
 That's right.
 
 [01:47:10] Tess Gerritsen:  
-That's right. I think they do, but it's a safe way to be frightened. But you know what? It's the men. All there are men also who have weird fantasies.
+That's right. I think they do, but it's a safe way to be frightened. But you know what? It's the men al- there are men also who have weird fantasies.
 
 [01:47:18] Art Bell:  
 Well, well, sure. Doctor, hold on. We'll be right back. Doctor Tess Gerritsen is my guest. I'm Art Bell.
@@ -2285,10 +2285,10 @@ Oh yes. Yes.
 And you know what? If you can, if again, it's the faith against the proof issue. For those of us who are scientists, faith is belief without proof, and that's hard for us to accept.
 
 [02:29:26] Art Bell:  
-It is, and I seem to recall an answer that was given going back to Contact, and somebody said, I think it was one of the candidates said, "Well, you love your mother, right?" The guy, of course, said, "Oh, of course." She said, "Prove it." That's
+It is, and I seem to recall an answer that was given going back to Contact, and somebody said, I think it was one of the candidates said, "Well, you love your mother, right?" The guy, of course, said, "Oh, of course." She said, "Prove it."
 
 [02:29:44] Tess Gerritsen:  
-Right.
+That's right.
 
 [02:29:44] Art Bell:  
 How do you prove that? Well, you can't.

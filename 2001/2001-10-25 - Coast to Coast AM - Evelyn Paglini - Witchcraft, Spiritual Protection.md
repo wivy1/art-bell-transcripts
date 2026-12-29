@@ -2738,7 +2738,13 @@ No.
 No. Okay. Well, anyway, I was having that experience while I was wide awake. I was having just flashes of an airplane in the air, just doing a kind of turn and crashing into a tall building. And I was wondering, I was looking at it, thinking, "Well, that looks like L.A." And I was going, "Well, maybe New York." And for a period there, it kept on going, probably about.
 
 [02:23:31] Art Bell:  
-You of course realize all of this would have been so much, very much more impressive. I know. Had you told us then?
+You of course realize all of this would have been so much, very much more impressive
+
+[02:23:35] Caller 27:  
+I know.
+
+[02:23:35] Art Bell:  
+Had you told us then.
 
 [02:23:37] Caller 27:  
 I know. I know.
@@ -2747,10 +2753,28 @@ I know. I know.
 We'd all be going, "Oh my God!"
 
 [02:23:40] Caller 27:  
-I know. But I'm going. Art, I'm going. Oh my God! You know. And she was mentioning that you know many people had
+I know.
+
+[02:23:40] Art Bell:  
+Remember when you said -
+
+[02:23:40] Caller 27:  
+But I'm going. Art, I'm going, "Oh my God!"
+
+[02:23:42] Art Bell:  
+Yeah.
+
+[02:23:43] Caller 27:  
+You know. And she was mentioning that, you know -
+
+[02:23:45] Evelyn Paglini:  
+Many people had
+
+[02:23:46] Caller 27:  
+Right.
 
 [02:23:46] Evelyn Paglini:  
-Right, prophetic dreams and visions and like I said, stress, depression, anxiety.
+Prophetic dreams and visions and like I said, stress, depression, anxiety.
 
 [02:23:51] Caller 27:  
 Yeah.

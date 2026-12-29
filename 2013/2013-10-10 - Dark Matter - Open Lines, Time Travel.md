@@ -1200,7 +1200,19 @@ Sorry.
 That's all right. I don't know. I think he is probably the strongest case that we've had yet. You know, in terms of one who's been talking to us about this, I think he's strongest.
 
 [01:15:28] Caller 21:  
-No, his thing was different timelines. Every time he traveled back and forth, so maybe his things didn't come through or maybe didn't come true. But he kind of reminds me of Phil Hendrie from 2036.
+No, his thing was different timelines. Every time he traveled back and forth,
+
+[01:15:34] Art Bell:  
+Right.
+
+[01:15:35] Caller 21:  
+So
+
+[01:15:35] Art Bell:  
+That's right.
+
+[01:15:35] Caller 21:  
+maybe his things didn't come through or maybe didn't come true. But he kind of reminds me of Phil Hendrie from 2036.
 
 [01:15:44] Art Bell:  
 Really? Okay.
@@ -1463,8 +1475,8 @@ I see.
 [01:35:50] Caller 27 (Lloyd):  
 I called him hundreds of times, and it was always a line busy, and then I finally gave up.
 
-[01:35:55] Art Bell:  
-I see.
+[01:35:54] Art Bell:  
+Uh-huh. I see.
 
 [01:35:56] Caller 27 (Lloyd):  
 Okay, and other good questions. Who could have built this thing, and where would it have been built? And is that the only one that has been built? Well, anyway,

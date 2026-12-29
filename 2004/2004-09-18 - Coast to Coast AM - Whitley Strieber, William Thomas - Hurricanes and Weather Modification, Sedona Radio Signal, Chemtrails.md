@@ -487,7 +487,13 @@ Oh, yes, that's excellent. I've heard, I've been hearing that for many years, an
 Well, Will, the first time or the second time? And I think they were close together when we had you on when the whole contrail thing blew up like a terrorist bomb, and it really did blow up shortly after having you on. I live here in the desert. You know where I am. I'm not far from Death Valley. It's really dry here, despite the fact that a hurricane's coming at us right now. Ha! Unheard of, or more or less toward us. It probably will dissipate by the time it gets here. But if you could see the track, it'd blow your mind out across the Arizona desert. Anyway, it's dry here, is my point. Single-digit dry, really dry, William. And shortly after the first show, my wife and I observed aircraft in our area. Yes, leaving what appeared to be, at first glance, contrails. But the fact is, they turned into, they kind of became a darker, murkier color, and then they expanded. And by the time the day was over, here in the dry, digit, single-digit dry desert, we had a kind of a weird overcast. And I thought, well, what would be the point in any weather modification where I live? But then I thought, you know, it's interesting. The weather here today is the weather in the Midwest about two days later, or two or three days later. It moves most weather from west to east, and so I guess if you were going to try the genesis of something, you might do it well above me, for example. What do you think?
 
 [01:00:13] William Thomas:  
-I think so, and I think that your extremely dry air there makes a compelling case for chemtrails, chemical trails, rather than water vapor, frozen water vapor at altitude. Your critic that you read out over the air also mentioned. I hear this often. Increased airline flights-that's true-would give us increased contrails that people are mistakenly reported as chemtrails. Two quick points here: one, how what airline in the world flies 8, 10, 20 jets crisscrossing back and forth, violating all kinds of flight rules? By the way, over areas that don't see this kind of traffic, away from navigation beacons, and then vanish for weeks, and then they come back and repeat this. That's not any kind of schedule I would adhere to in an airline.
+I think so, and I think that your extremely dry air there makes a compelling case for chemtrails, chemical trails, rather than water vapor, frozen water vapor at altitude. Your critic that you read out over the air also mentioned. I hear this often. Increased airline flights-that's true-would give us increased contrails that people are mistakenly reported as chemtrails.
+
+[01:00:41] Art Bell:  
+Yes.
+
+[01:00:41] William Thomas:  
+Two quick points here: one, how what airline in the world flies 8, 10, 20 jets crisscrossing back and forth, violating all kinds of flight rules? By the way, over areas that don't see this kind of traffic, away from navigation beacons, and then vanish for weeks, and then they come back and repeat this. That's not any kind of schedule I would adhere to in an airline.
 
 [01:01:06] Art Bell:  
 William, there are more flights. Did you? We? I posted on the website just I don't know two, three weeks ago a very now I think quite famous picture of the American Southeast taken by satellite,
@@ -1105,7 +1111,13 @@ Next thought was please make it stop.
 Okay, all right, all right. Now I also had endless numbers of fast blasts when I played those recordings, and it was everything from you know that's really relaxing. Would you do it again, please? To hey Art, that made my back hurt. It actually caused spasms in my back, and so I got everything you can imagine when I played that, which also is worth in itself some discussion now. I'm not saying there wouldn't be an effect on people. Who knows? There might be, but I don't think so. The way I played it here now, but that's what people think, and you know. So what people think is really important. I mean, what do they say about sugar pills? 30, 40% of the time they cure people. Maybe the occasional sour pill, 30 or 40% of the time, or even greater, makes people think that something's going on. William,
 
 [02:05:45] William Thomas:  
-I can speak somewhat to that, Art, because when I interviewed Mr. Eastlund, it was for a major article on HAARP, and I did look into this and with Dr. Nick Begich, who you know very well up there in Alaska.
+I can speak somewhat to that, Art, because
+
+[02:05:47] Art Bell:  
+I bet.
+
+[02:05:48] William Thomas:  
+when I interviewed Mr. Eastlund, it was for a major article on HAARP, and I did look into this and with Dr. Nick Begich, who you know very well up there in Alaska.
 
 [02:05:58] Art Bell:  
 Sure, sure.

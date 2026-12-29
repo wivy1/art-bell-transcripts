@@ -1869,13 +1869,19 @@ And basically, haven't we been told that the period that that would happen is no
 Well, there's great debate about that. You know, the religious community would say we are in the final days. The signs are all there.
 
 [02:04:13] Peter Gersten:  
-Native Americans. Astrologically,
+Native Americans?
+
+[02:04:15] Art Bell:  
+Yes.
+
+[02:04:15] Peter Gersten:  
+Astrologically?
 
 [02:04:16] Art Bell:  
-I interview those. I interview prophets. I interview just about every discipline you can imagine. I interview Catholic priests. I interview anybody I can lay my hands on, and it's a consistent thread throughout all the interviews that something is coming, and
+I interview those. I interview prophets. I interview just about every discipline you can imagine. I interview Catholic priests. I interview anybody I can lay my hands on, and it's a consistent thread throughout all the interviews that something is coming.
 
 [02:04:34] Peter Gersten:  
-We can get an idea of what it is, you know, by reading, by looking to biblical scholars, to looking to mythology.
+And we can get an idea of what it is, you know, by reading, by looking to biblical scholars, to looking to mythology.
 
 [02:04:45] Art Bell:  
 But even you are unwilling to state definitively what you believe is coming.

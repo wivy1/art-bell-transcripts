@@ -75,7 +75,13 @@ Yeah, I guess it is like country actually.
 Yes.
 
 [00:08:24] Art Bell:  
-But Bonanza was certainly not. it was not anywhere near the black culture. It depicted a very, almost perfect, as you pointed out, value laden picture of a rather well to do white early Western family. Yes. In very close time.
+But Bonanza was certainly not. it was not anywhere near the black culture. It depicted a very, almost perfect, as you pointed out, value laden picture of a rather well to do white early Western family.
+
+[00:08:45] Emmanuel McLittle:  
+Yes.
+
+[00:08:46] Art Bell:  
+With very close ties.
 
 [00:08:46] Emmanuel McLittle:  
 And at that particular age, I didn't see color, nor did I see economic status. What I saw was a dad and sons who talked about life, who had something to say to each other that was frequently not argumentative, who put their lives on the line for each other in terms of defending each other's ideals and principles. There was a freedom there that I did not experience as a child, and I'm suggesting to you and your audience that as I grew and finally become age educated about what it means for whole happy development in a child, I can now suggest that all children have a sense of knowing about what is peaceful and what is happy and what is proper, and they don't know they have it.
@@ -575,7 +581,13 @@ Well, he may also be capable of telling you when it's noon on a particular day, 
 That's right.
 
 [00:53:34] Emmanuel McLittle:  
-There are many, many intelligent people who see quite clearly that it is healthy for black children to have parents who look like them. There is something wrong when men and women of the same race take years to sort through some of the physical things that impede men from loving women's soul. It is compounded when the races are also different. Because I tell you quite honestly, from having sat in the room with hundreds of couples, mixed couples generally are extremely more sexual, and there is a lot of psychological sex embodied in the decision in the decision to interracially marry. And sex is already a problem between men and women, because as fast as he can, a man has to learn for himself, for his wife, and for his children to learn to love his wife's soul and not her body. And any honest woman, I agree, will tell you that.
+There are many, many intelligent people who see quite clearly that it is healthy for black children to have parents who look like them. There is something wrong when men and women of the same race take years to sort through some of the physical things that impede men from loving women's soul. It is compounded when the races are also different. Because I tell you quite honestly, from having sat in the room with hundreds of couples, mixed couples generally are extremely more sexual, and there is a lot of psychological sex embodied in the decision in the decision to interracially marry. And sex is already a problem between men and women, because as fast as he can, a man has to learn for himself, for his wife, and for his children to learn to love his wife's soul and not her body. And any honest woman,
+
+[00:54:39] Art Bell:  
+I agree.
+
+[00:54:40] Emmanuel McLittle:  
+will tell you that.
 
 [00:54:41] Art Bell:  
 No, I agree with you. I'm just saying, and I'll repeat what I said last hour, and then we'll get to phones because a lot of people want to talk to you. But we both realize that most marriages begin with a mainly sexual or passionate attraction. Then, after months or years pass, one of two things happens: either they find their differences are irreconcilable, and the original sexual attraction is gone, or they fall in a deeper, more mature love and understanding of each other. That, you know-
@@ -1003,7 +1015,13 @@ Yeah.
 Okay, so now Destiny Magazine. I take it, and I did ask you this earlier. Is it not a way? Don't you recall my asking? Is Destiny not your way of reaching out to talk to the people are in the situation you were in, and in effect, tell them how you did it.
 
 [01:16:36] Emmanuel McLittle:  
-No, it's basically an alternative to what exists in the black press. It is it points to direction to a reality that is not prevalently spoken about, talked about, sung about in our community. Yeah. It is a different. It is a different way of looking at the issues.
+No, it's basically an alternative to what exists in the black press. It is it points to direction to a reality that is not prevalently spoken about, talked about, sung about in our community.
+
+[01:16:48] Art Bell:  
+Yeah.
+
+[01:16:48] Emmanuel McLittle:  
+It is a different- It is a different way of looking at the issues.
 
 [01:16:52] Art Bell:  
 Emmanuel's way.

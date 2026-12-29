@@ -1253,10 +1253,10 @@ Souls, when do you believe? I mean, there's conception, and then there's nine mo
 You really want to see me tied to a stake, don't you?
 
 [01:21:10] Art Bell:  
-Well, I don't know. You had me shot a while ago. You tied to a stake wouldn't be all that bad.
+Well, I don't know. You had me shot a while ago. You tied to a stake wouldn't be all that bad. So-
 
 [01:21:16] Bryan Jameison:  
-So, the question is, when does the soul incarnate?
+The question is, when does the soul incarnate?
 
 [01:21:19] Art Bell:  
 Sure.

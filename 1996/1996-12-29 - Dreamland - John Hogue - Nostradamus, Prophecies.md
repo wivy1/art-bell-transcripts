@@ -830,7 +830,7 @@ Oh, you saw it?
 Yeah, just a few days ago. Yeah.
 
 [01:20:29] Art Bell:  
-The first thing destroyed is my little town, John Pahrump, Nevada, of all places. I don't suppose Nostradamus or any other prophet, old or modern, has Pahrump being destroyed.
+The first thing destroyed is my little town, John, Pahrump, Nevada, of all places. I don't suppose Nostradamus or any other prophet, old or modern, has Pahrump being destroyed.
 
 [01:20:42] John Hogue:  
 No, I can't even find it in anagram.

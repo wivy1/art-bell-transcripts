@@ -404,10 +404,16 @@ You do?
 Yeah. Sure.
 
 [00:40:22] Caller 8:  
-Wow. So I was just wondering if I just called to let you know that. And they had police that closed off the area. There was
+Wow. So I was just wondering if I just called to let you know that. And they had police that closed off the area. There was a train station with-
 
 [00:40:31] Art Bell:  
-Well, I don't think the whole town was not missing. If I recall correctly, all the people were gone, mysteriously gone. Right?
+Well, I don't think- Yeah, the whole town was not missing. If I recall correctly, all the people were gone, mysteriously-
+
+[00:40:37] Caller 8:  
+Yeah, that's right, yeah.
+
+[00:40:38] Art Bell:  
+Mysteriously gone, right?
 
 [00:40:41] Caller 8:  
 Yeah, and there was a park with you know children's bicycles laying down on the curb.
@@ -1562,19 +1568,19 @@ So a meeting was arranged. Nothing was allowed to be taped. There was no video, 
 Why this provision of no recording equipment?
 
 [01:57:24] Roger Leir:  
-This man was frightened to death. This, for him, was a catharsis. He had not spoken to anyone in six years. He was threatened not only with the loss of a job and his license, but he was threatened with a little more serious.
+This man was frightened to death. This, for him, was a catharsis. He had not spoken to anyone in six years. He was threatened not only with the loss of a job and his license, but he was threatened with a little more serious consequences.
 
 [01:57:44] Art Bell:  
 That would all do it. That would do it. All right. So obviously no recording equipment. He'd been, you know, really apparently had his neck wrung out by the military down there.
 
 [01:57:54] Roger Leir:  
-Exactly. Yeah.
+Exactly.
 
 [01:57:55] Art Bell:  
-All right.
+Yeah. All right.
 
 [01:57:56] Roger Leir:  
-When we got there and the meeting took place, a disclaimer was the first thing out of his lips. This didn't happen to me. These were rumors. These were things that I don't. I heard about. I have no relationship at all, et cetera. If you want to hear this, I'm willing to tell you about it. Oh, absolutely. So we sat down and we started the questions rolling, and of course I, the information I got was through, like you mentioned earlier, through interpretation.
+And when we got there and the meeting took place, a disclaimer was the first thing out of his lips. This didn't happen to me. These were rumors. These were things that I don't. I heard about. I have no relationship at all, et cetera. If you want to hear this, I'm willing to tell you about it. Oh, absolutely. So we sat down and we started the questions rolling, and of course I, the information I got was through, like you mentioned earlier, through interpretation.
 
 [01:58:29] Art Bell:  
 Uh-huh.

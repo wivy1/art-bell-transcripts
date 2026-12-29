@@ -1334,7 +1334,13 @@ Yes.
 Did you speak with him about it?
 
 [01:28:41] Brad Steiger:  
-Oh yeah, yeah. I mean, this was. What had his? This was during WW2. So when he went into the Navy, he had surgically removed.
+Oh yeah, yeah. I mean, this was-
+
+[01:28:45] Art Bell:  
+What had his-
+
+[01:28:46] Brad Steiger:  
+This was during WW2. So when he went into the Navy, he had surgically removed.
 
 [01:28:51] Art Bell:  
 I see. So what had his doctors told him about it? Do you recall?
@@ -2127,7 +2133,13 @@ Already. Under What's New, the first item is magnetic wheel at Coral Castle. It'
 I'm not sure, but I will check it as soon as I can.
 
 [01:57:06] Art Bell:  
-Okay. Please, we're not going to have another break, unfortunately. Oh. So you can't reach over to a computer, can you?
+Okay. Please, we're not going to have another break, unfortunately.
+
+[01:57:11] Brad Steiger:  
+Oh.
+
+[01:57:12] Art Bell:  
+So you can't reach over to a computer, can you?
 
 [01:57:13] Brad Steiger:  
 No, I can't.

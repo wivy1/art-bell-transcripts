@@ -665,10 +665,16 @@ Well, okay, then you are surmising that that's not an implant quote. That's you,
 Yes.
 
 [00:40:56] Art Bell:  
-Yeah. Okay. All right. I just I wanted to get that straight. That's you, not the implant.
+Yeah. Okay. All right. I just-
+
+[00:40:57] Caller 6:  
+Okay.
+
+[00:40:58] Art Bell:  
+I wanted to get that straight. That's you, not the implant.
 
 [00:41:00] Caller 6:  
-That you know that is Jerusalem is central to all.
+'Cause that's, that, you know, that is, Jerusalem is central to all religions.
 
 [00:41:04] Art Bell:  
 Yeah, I got that. I got that. I mean, everybody thinks Jerusalem is theirs. Do you notice the hesitation there when I asked him that? So that's not really the implant speaking, right? That was you, and this giant. In fact, I thought he almost hung up there. All right, you just don't know what's coming this night, nor do I. This is Coast to Coast AM Friday night, Saturday morning.
@@ -1079,10 +1085,10 @@ Which you apparently.
 I put my hand on a stack of Bibles and swear to this,
 
 [00:56:54] Art Bell:  
-Which you apparently are not.
+Which you apparently are not. Is that right?
 
 [00:56:56] Caller 9 (Chuck):  
-Is that right? I'm not, but it's still the truth, you know. Whether or not, you know, I wish to be stricken down by an angry God if I lie.
+Which I'm not, but it's still the truth, you know. Whether or not, you know, I wish to be stricken down by an angry God if I lie.
 
 [00:57:06] Art Bell:  
 All right, fine. I mean, I'll accept that. All right. I mean, you've got to admit, even though you may not be a believer, it could all be true, and you'd be taking a terrible chance swearing on a stack of Bibles if it weren't.
@@ -2831,16 +2837,16 @@ Okay. I was gonna just I have I want to talk a little bit about mirrors, but bef
 That would be the effect, actually. Yes.
 
 [02:11:35] Caller 24 (Jack):  
-Yeah, that was what happened. So this one caller, yours, he wasn't stopping time. What he was doing, he was moving ahead in time.
+Yeah, that was what happened. So this one caller of yours, he wasn't stopping time. What he was doing, he was moving ahead in time.
 
 [02:11:43] Art Bell:  
-Well, maybe his metabolic rate
+Well, maybe his metabolic rate really was-
 
-[02:11:44] Caller 24 (Jack):  
-Really was.
+[02:11:45] Caller 24 (Jack):  
+Yeah, anyway-
 
-[02:11:45] Art Bell:  
-Yeah. Anyway, what do you know about mirrors?
+[02:11:46] Art Bell:  
+Anyway, what do you know about mirrors?
 
 [02:11:47] Caller 24 (Jack):  
 Okay. Well, what I used I've been in metaphysics probably for about fifty six well now fifty six since fifty six I guess. But anyway, what I will discuss with you is the lady of the house and myself, we moved into this house, we purchased this house about 10 years ago, 1992.

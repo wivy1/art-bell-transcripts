@@ -116,7 +116,13 @@ It's- yeah, it's pretty difficult. We've gotten a few email responses, but they'
 But perhaps since I have you on the air here, and no doubt they can hear the fact that I'm asking you to ask a simple question.
 
 [00:15:56] Nicholas J. Begich:  
-Sure, I'd be happy to. At least try.
+Sure, I'd be happy to.
+
+[00:15:57] Art Bell:  
+See, I'm-
+
+[00:15:57] Nicholas J. Begich:  
+Or at least try.
 
 [00:15:58] Art Bell:  
 If I were to tell you that the HAARP antennas are producing a totally unknown antenna pattern or one that is incorrect, would that worry you?
@@ -125,7 +131,13 @@ If I were to tell you that the HAARP antennas are producing a totally unknown an
 Say that again.
 
 [00:16:15] Art Bell:  
-Well, if I were to tell you that the antenna farm they have is producing a beam width that and a pattern that they didn't expect.
+Well, if I were to tell you that the antenna farm they have
+
+[00:16:19] Nicholas J. Begich:  
+Yeah.
+
+[00:16:20] Art Bell:  
+is producing a beam width that and a pattern that they didn't expect.
 
 [00:16:26] Nicholas J. Begich:  
 Oh.
@@ -170,13 +182,19 @@ Yeah, it's goodbye job.
 The people at HAARP have been approaching them desperately, seeking to get high-altitude launches of, I forget what he said, barium or some cocktail mixture, something that will
 
 [00:17:46] Nicholas J. Begich:  
-Barium laden, so they can map the magnetic lines.
+Yeah, barium laden.
+
+[00:17:48] Art Bell:  
+Barium, yeah.
+
+[00:17:48] Nicholas J. Begich:  
+So they can map the magnetic lines.
 
 [00:17:49] Art Bell:  
 So they can actually map the signal as being produced by that antenna farm.
 
-[00:17:57] Nicholas J. Begich:  
-Yeah, that's absolutely correct. They could do that.
+[00:17:56] Nicholas J. Begich:  
+Yeah. Yeah, that's absolutely correct. They could do that.
 
 [00:17:59] Art Bell:  
 Yeah, and the reason they want to do that is because they don't know what the pattern is, and apparently what they calculated to be is not what it is. So, I was thinking a lot about that, and if it's not what they expected, then when they blast at the ionosphere, it's really likely that they're going to get the results they don't expect.
@@ -1322,13 +1340,13 @@ Correct. Yeah, that's a big, big factor. But wisdom teeth typically have to be r
 That's why modern man has to take out his wisdom teeth. He gets to a certain age, got to take them out.
 
 [01:25:09] Kent Hovind:  
-We're just- we're genetically smaller than they were originally in the creation.
+We're just- we're genetically smaller than they were originally in the creation. Right.
 
 [01:25:13] Art Bell:  
 So then there is de-evolution going on.
 
 [01:25:15] Kent Hovind:  
-Yeah, that's degeneration, not improving.
+Yeah, that's degeneration, not improving. So that-
 
 [01:25:20] Art Bell:  
 So we're slowly sinking into the muck, then.
@@ -1493,7 +1511,7 @@ Well, is there any evolutionary group that claim that you're aware of that claim
 Every university is tax exempt.
 
 [01:28:36] Art Bell:  
-No, no, I know, but I mean, is there?
+No, no, I know, but I mean, is there any-
 
 [01:28:40] Kent Hovind:  
 No, no, they would not claim it for religious purposes.

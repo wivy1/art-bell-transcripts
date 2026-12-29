@@ -1156,6 +1156,9 @@ Maybe there's something a lot more subtle than a wormhole that allows informatio
 [02:06:10] Caller 8 (Jim):  
 Charles, Art, good evening.
 
+[02:06:12] Art Bell:  
+Hi.
+
 [02:06:12] Charles Seife:  
 Good evening.
 

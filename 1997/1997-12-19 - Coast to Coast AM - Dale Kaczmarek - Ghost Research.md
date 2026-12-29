@@ -83,13 +83,25 @@ Yeah, I know.
 Everything in front of your headset is just generally white, and there is some actually coming off the actual forehead into you know space here. Yeah. I have seen only maybe a handful of similar photographs. This could be a lot of different things. At first glance, it looks to me like some form of energy, maybe some form of ectoplasm, some sort of living energy.
 
 [00:26:28] Art Bell:  
-Okay, let me stop you right there. What in the heck is ectoplasm? Someone said that in a fax. Ectoplasm. What is it?
+Okay, let me stop you right there.
+
+[00:26:29] Dale Kaczmarek:  
+Sure.
+
+[00:26:30] Art Bell:  
+What in the heck is ectoplasm? Someone said that in a fax. Ectoplasm. What is it?
 
 [00:26:36] Dale Kaczmarek:  
 Well, ectoplasm is very often encountered in seances where a psychic or a medium is giving a seance, and sometimes this substance, whether it be cloud-like material, seems to exude from the fingertips, sometimes from the head, sometimes for other extremities. The thought behind what ectoplasm it really is is living organic material. In other words, externalization of thought.
 
 [00:27:14] Art Bell:  
-Externalization of thought. As in my thought.
+Externalization of thought.
+
+[00:27:16] Dale Kaczmarek:  
+Mm-hmm.
+
+[00:27:17] Art Bell:  
+As in my thought?
 
 [00:27:20] Dale Kaczmarek:  
 As of anybody's thoughts. That's you know one theory of what it could be. The other theory is maybe a little bit more far fetched that perhaps there was something in the studio that time and it was just happen to be captured on that one single frame and nothing else, meaning an entity of some kind.

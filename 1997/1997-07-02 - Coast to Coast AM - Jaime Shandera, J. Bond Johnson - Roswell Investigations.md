@@ -1472,10 +1472,16 @@ He says that he was in the photolab and the night shift when the MPs came in and
 What does he say was on the film?
 
 [02:19:55] Jaime Shandera:  
-He won't say. That's how scared he is. He says it's about that stuff out in the desert in forty-seven, isn't it? When somebody came knocking on his door and they held a gun to his head.
+He won't say. That's how scared he is. He says it's about that stuff out in the desert in forty-seven, isn't it? When somebody came knocking on his door.
 
-[02:20:10] Art Bell:  
-Held a gun to his head. Are you still in contact with this man?
+[02:20:09] Art Bell:  
+And they held a gun to his head.
+
+[02:20:11] Jaime Shandera:  
+Held a gun to his head.
+
+[02:20:15] Art Bell:  
+Are you still in contact with this man?
 
 [02:20:18] Jaime Shandera:  
 He could probably be found, but he was so frightened. It was unbelievably frightened. But there's some additional details in there which I don't want to give out on the air at this point because they go into part of a manuscript that's going together. We have a some things we're you know we're working on in that regard. But those details that I'm leaving out at this moment track back precisely to the aspect of the aerial reconnaissance and everything else. And it gets right down to the nitty details that you have to find to validate the process.

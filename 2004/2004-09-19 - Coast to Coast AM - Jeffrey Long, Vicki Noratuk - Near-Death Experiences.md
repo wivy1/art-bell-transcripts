@@ -1484,7 +1484,13 @@ Yeah, I guess I can understand that. When you'd had nothing to have, all of that
 Yeah, plus the emotional stuff.
 
 [01:45:45] Art Bell:  
-Yeah, the emotional stuff would have overwhelmed everything else. It seems to me. I mean, that would occupy your mind totally. Yeah. To descend into a person who'd been psychotic and suddenly understand that psychotic nature, boy, would be, I guess, the only way you could forgive. But I mean, you were given these incredible opportunities that most people aren't. The majority of people don't have NDEs and are never given this depth of understanding.
+Yeah, the emotional stuff would have overwhelmed everything else. It seems to me. I mean, that would occupy your mind totally.
+
+[01:45:54] Vicki Noratuk:  
+Yeah.
+
+[01:45:54] Art Bell:  
+To descend into a person who'd been psychotic and suddenly understand that psychotic nature, boy, would be, I guess, the only way you could forgive. But I mean, you were given these incredible opportunities that most people aren't. The majority of people don't have NDEs and are never given this depth of understanding.
 
 [01:46:20] Vicki Noratuk:  
 Yes, and that's why I was commanded. I feel that this, what I'm doing right now, is a part of answering that command. But he told me, he said, "Tell people what has happened to you, and tell them that I am." are the exact words that he used to me.
@@ -1973,7 +1979,19 @@ Well, this must touch many emergency room workers. It must touch not just you, b
 You know, Art, that's really interesting since near-death experience has become much more known. When they're resuscitating people, doctors that are astute to this, and most of the people that working with critical care do run into this periodically, they're actually much more polite. That you know they won't say anything disparaging about whoever they're trying to resuscitate, because if you've ever been a doctor and made any disparaging remarks, and had the patient come back and confront you with that, and that has happened, that's embarrassing for the doctor. So, just a little bit more sensitivity working with people that are being resuscitated or dying actively, and a little more compassion, I think, has been the result of these kind of accounts.
 
 [02:21:37] Art Bell:  
-Well, let's say take the average emergency room doctor who's been working there, you know, on the front lines for five or six or seven years, I understand they don't last real long working in those environments. Period. That takes the young and the brave, I guess. Yeah. But for those that have been working that period of time, could they would? Would there ever be an instance where they would say, "Oh, balderdash," you know, this is such baloney, or would they all be convinced?
+Well, let's say take the average emergency room doctor who's been working there, you know, on the front lines for five or six or seven years, I understand they don't last real long
+
+[02:21:50] Jeffrey Long:  
+Yeah.
+
+[02:21:50] Art Bell:  
+working in those environments. Period. That takes the young and the brave, I guess.
+
+[02:21:54] Jeffrey Long:  
+Yeah.
+
+[02:21:54] Art Bell:  
+But for those that have been working that period of time, could they would? Would there ever be an instance where they would say, "Oh, balderdash," you know, this is such baloney, or would they all be convinced?
 
 [02:22:06] Jeffrey Long:  
 Well, first of all, they almost certainly, if they've been working that long, are going to encounter people that had near-death experiences. Art, you said earlier you worked as an emergency medical technician a while,

@@ -2596,7 +2596,13 @@ Hey, Art. Hi, this is Jamie from the Coachella Valley. Beautiful Coachella Valle
 Yes, sir.
 
 [02:16:53] Caller 28 (Jamie):  
-And I wanted to talk to you about a couple things first before I make my prediction. Okay. And it's have you ever seen a sunburst? I was watching the NASA television TV, and they showed a little thing saying a sunburst in a picture. You know how it, I guess, looks from space, and I started looking at it, and I see the sun coming up from the horizon of Earth, and what looked like a bunch of octagon rays, I would say, coming down towards you know Earth, and then followed what looked like an explosion, no, a bright glare, and bright glare of light.
+And I wanted to talk to you about a couple things first before I make my prediction.
+
+[02:16:58] Art Bell:  
+Okay.
+
+[02:16:58] Caller 28 (Jamie):  
+And it's- have you ever seen a sunburst? I was watching the NASA television TV, and they showed a little thing saying a sunburst in a picture. You know how it, I guess, looks from space, and I started looking at it, and I see the sun coming up from the horizon of Earth, and what looked like a bunch of octagon rays, I would say, coming down towards you know Earth, and then followed what looked like an explosion, no, a bright glare, and bright glare of light.
 
 [02:17:39] Art Bell:  
 Maybe you're seeing a sunspot explode.

@@ -641,10 +641,22 @@ Well,
 The well was sort of like a local community system.
 
 [00:43:17] Art Bell:  
-Is it is it like is it kind of like what came before the web?
+Is it, is it-
+
+[00:43:17] John Draper:  
+Conferencing system.
+
+[00:43:18] Art Bell:  
+Is it like, is it kind of like what came before the web?
 
 [00:43:22] John Draper:  
-Oh, much before the web. Okay. Yeah.
+Oh, much before the web.
+
+[00:43:24] Art Bell:  
+Okay.
+
+[00:43:24] John Draper:  
+Yeah.
 
 [00:43:25] Art Bell:  
 All right. Well, look, let us back up a little bit to the telephone company troubles all those years ago, the FBI finally got onto you, right, Captain? How did they do it?
@@ -3848,7 +3860,19 @@ And I've been thinking about that during the break, and a couple comments I'd li
 That. All right, go.
 
 [02:20:02] John Draper:  
-When you connect your machine to the net and use Netscape to go browse the web, right? You instigate what is called an IP socket to the internet itself. Now the browser, like Netscape or Microsoft's version of it, is has code that certainly knows how to go out there and read hard disks and get directories off of hard disks. Yikes! Okay, so it's in answer to your question, it is certainly absolutely possible to do that. Yikes! A person writing the browser would have to, of course, have integrity to do that, have integrity not to do that,
+When you connect your machine to the net and use Netscape to go browse the web, right? You instigate what is called an IP socket to the internet itself. Now the browser, like Netscape or Microsoft's version of it, is has code that certainly knows how to go out there and read hard disks and get directories off of hard disks.
+
+[02:20:29] Art Bell:  
+Yikes!
+
+[02:20:30] John Draper:  
+Okay, so it's in answer to your question, it is certainly absolutely possible to do that.
+
+[02:20:35] Art Bell:  
+Yikes!
+
+[02:20:35] John Draper:  
+A person writing the browser would have to, of course, have integrity to do that, have integrity not to do that,
 
 [02:20:42] Art Bell:  
 Not not to do it.
@@ -4496,7 +4520,13 @@ Yeah. Okay.
 And so, yeah, I got myself listed in about 15 or 20 different databases.
 
 [02:39:17] Caller 28 (Commander Keyboard):  
-Yeah. So you're the crunch man. Yeah. Right on.
+Yeah. So you're the crunch man.
+
+[02:39:18] John Draper:  
+Yeah.
+
+[02:39:18] Caller 28 (Commander Keyboard):  
+Right on.
 
 [02:39:19] Art Bell:  
 Yeah, the crunch man.
@@ -5144,7 +5174,19 @@ And I used to whistle the 2600 cycle tone, and I used to listen to the other ton
 Yep.
 
 [02:59:42] Caller 36:  
-And unfortunately, or fortunately, whichever way you want to look at it, I never got tied up with a group of people that knew what they were doing with all this stuff. And I accidentally got into a few places and made a couple of phone calls, and also had worked a little bit with the boxes that would trip the ringer before the billing cycle knew that that happened. Yeah, that kind of thing. Yep. But the main question that I had today is, do you know enough to talk a little bit about how they work the billing cycles these days and the time increments that they bill you for?
+And unfortunately, or fortunately, whichever way you want to look at it, I never got tied up with a group of people that knew what they were doing with all this stuff. And I accidentally got into a few places and made a couple of phone calls, and also had worked a little bit with the boxes that would trip the ringer before the billing cycle knew that that happened, you know,
+
+[03:00:05] Art Bell:  
+Yep.
+
+[03:00:06] Caller 36:  
+That kind of thing.
+
+[03:00:07] Art Bell:  
+Yep.
+
+[03:00:08] Caller 36:  
+But the main question that I had today is, do you know enough to talk a little bit about how they work the billing cycles these days and the time increments that they bill you for?
 
 [03:00:26] Art Bell:  
 All right, that that is a fair question. I don't want to get into any freaking modern details because we'll get into freaking trouble. So, imagine the phone companies do bill differently, don't they? In other words, I see a lot of advertisements. Some guys bill you for seconds, minutes, rounded off to the nearest minute, that kind of thing.
@@ -5671,10 +5713,10 @@ And recognizes the voice.
 Yeah, because when you, it will come on with a recorded announcement saying, we have a collect call from, and then the name of the person gets announced, you know, because it records the name of the person.
 
 [03:14:29] Art Bell:  
-Right. Do
+Right.
 
 [03:14:29] John Draper:  
-You accept the call? Okay. And the person at the other end can sometimes persuade the machine at this end, you know, the called end, to say yes.
+Do you accept the call? Okay. And the person at the other end can sometimes persuade the machine at this end, you know, the called end, to say yes.
 
 [03:14:45] Art Bell:  
 So how does he approach the phone company and get rid of this bill?
@@ -5718,11 +5760,11 @@ Yes.
 [03:15:21] Caller 45:  
 Anyways, Captain Crunch, I have a question for you.
 
-[03:15:25] John Draper:  
-Yeah. Yes.
+[03:15:24] John Draper:  
+Yeah.
 
 [03:15:25] Caller 45:  
-How do you feel about the legislation pending about computer or internet information flow?
+Yes. How do you feel about the legislation pending about computer or internet information flow?
 
 [03:15:35] Art Bell:  
 Information flow. Oh yeah. In other words, the internet. Remember the they were threatening to, in effect, censor the internet.

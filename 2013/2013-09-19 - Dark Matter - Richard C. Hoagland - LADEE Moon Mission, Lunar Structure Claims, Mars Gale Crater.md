@@ -1230,7 +1230,13 @@ They have not. We think there are cameras on board that they're sneaking to the 
 Oh my!
 
 [01:06:38] Richard C. Hoagland:  
-And I documented this, and let me go through the story, and then you can pick it apart if you want. This spacecraft, when you go to the official websites, either the European Space Agency or the NASA Space Agency websites, and you type in Google LADEE, L A D E E, mission, you'll get a whole bunch of links. When you look through the instruments, there's only three instruments on this 800-pound spacecraft.
+And I documented this, and let me go through the story, and then you can pick it apart if you want.
+
+[01:06:44] Art Bell:  
+All right.
+
+[01:06:44] Richard C. Hoagland:  
+This spacecraft, when you go to the official websites, either the European Space Agency or the NASA Space Agency websites, and you type in Google LADEE, L A D E E, mission, you'll get a whole bunch of links. When you look through the instruments, there's only three instruments on this 800-pound spacecraft.
 
 [01:07:05] Art Bell:  
 And they are what?
@@ -1380,7 +1386,13 @@ Science is not a popularity contest. That's why I'm so upset when people say, "O
 Yeah, I know. I'm not. I'm not turning it into that. I'm just saying, Richard, there are people that have looked at these images, you know, back from the Face on Mars to the present, and they are seeing what you see. And Cydonia is a absolutely fascinating place. And I can imagine that you know NASA thought, yeah, well, maybe, and so they went back and took more photographs.
 
 [01:19:17] Richard C. Hoagland:  
-Well, you can go to the archive. I mean, this is just engineering data, and you can look at the missions and the amount of time they've spent taking pictures, high-resolution pictures at trigonometry, different sun angles, even in color, of this one little region. And remember, Mars is a geologically interesting place. It has as much land area as all of Earth's continents combined. Even though Mars is half the size of Earth, because there are no current oceans.
+Well, you can go to the archive. I mean, this is just engineering data, and you can look at the missions and the amount of time they've spent taking pictures,
+
+[01:19:27] Art Bell:  
+Sure.
+
+[01:19:27] Richard C. Hoagland:  
+high-resolution pictures at trigonometry, different sun angles, even in color, of this one little region. And remember, Mars is a geologically interesting place. It has as much land area as all of Earth's continents combined. Even though Mars is half the size of Earth, because there are no current oceans.
 
 [01:19:47] Art Bell:  
 I'm giving you this, Richard. I'm saying.
@@ -2208,13 +2220,25 @@ They had a block of period called checkout, and an academic, Stan McDaniel at So
 Maybe I hope you're right. Ms. Mag says on the frog, Richard, it's just a giant leap for frog kind. Sorry, couldn't resist. It is a hell of a picture, though. I'll give you that. And are we almost through the pictures? Because I want to get phones going here.
 
 [02:15:57] Richard C. Hoagland:  
-Well, I want to go to number seven, and then we can go through these quickly because there is going to be zero controversy. I hope. You know, when one is talking to Art, one never knows, but there should be zero controversy. Go to seven.
+Well, I want to go to number seven,
+
+[02:16:00] Art Bell:  
+All right.
+
+[02:16:00] Richard C. Hoagland:  
+and then we can go through these quickly because there is going to be zero controversy. I hope. You know, when one is talking to Art, one never knows, but there should be zero controversy. Go to seven.
 
 [02:16:10] Art Bell:  
 I'm there.
 
 [02:16:11] Richard C. Hoagland:  
-All right. This is a beautiful mosaic shot with the onboard camera of our little Curiosity, one-ton nuclear-powered rover, loaded for bear.
+All right. This is a beautiful mosaic
+
+[02:16:13] Art Bell:  
+Really is.
+
+[02:16:14] Richard C. Hoagland:  
+shot with the onboard camera of our little Curiosity, one-ton nuclear-powered rover, loaded for bear.
 
 [02:16:22] Art Bell:  
 It is gorgeous,

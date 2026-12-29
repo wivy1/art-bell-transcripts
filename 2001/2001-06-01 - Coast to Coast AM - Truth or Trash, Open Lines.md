@@ -3289,10 +3289,16 @@ You swallowed a silver dollar?
 Yeah.
 
 [02:03:39] Art Bell:  
-Good God. Anyway, Vic. I mean, I can. I can.
+Good God.
+
+[02:03:45] Caller 70 (Vic):  
+Oh wow.
+
+[02:03:45] Art Bell:  
+Anyway, Vic. I mean, I can. I can.
 
 [02:03:47] Caller 70 (Vic):  
-The rest of my story is-
+Anyway, the rest of my story is here.
 
 [02:03:48] Art Bell:  
 I can submit it to a jury right now, Vic.
@@ -5056,7 +5062,13 @@ That's trash because there was no fire that they used that method on that was th
 Between two and three years.
 
 [03:05:25] Caller 93:  
-That's trash. I was there.
+That's trash.
+
+[03:05:26] Art Bell:  
+Okay.
+
+[03:05:26] Caller 93:  
+I was there.
 
 [03:05:27] Art Bell:  
 All right, all right. Oh no, are you still there?
@@ -5065,7 +5077,7 @@ All right, all right. Oh no, are you still there?
 Still here.
 
 [03:05:31] Art Bell:  
-Go to. Okay, hold on. Let's finish up here. That's one truth, one trash. East of the Rockies, you're on the air. Good morning. What do you think, truth or trash?
+Good. Okay, hold on. Let's finish up here. That's one truth, one trash. East of the Rockies, you're on the air. Good morning. What do you think, truth or trash?
 
 [03:05:41] Caller 94:  
 Total trash, internet folklore.

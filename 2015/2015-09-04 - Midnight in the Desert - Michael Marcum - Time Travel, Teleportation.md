@@ -2004,7 +2004,13 @@ So well, maybe you will. And again, what are you going to do with it? I mean, so
 Oh, of course, of course not.
 
 [02:05:24] Art Bell:  
-So you're gonna build, aren't you?
+So you're gonna-
+
+[02:05:25] Michael Marcum:  
+So,
+
+[02:05:25] Art Bell:  
+You're gonna build, aren't you?
 
 [02:05:27] Michael Marcum:  
 Yeah, well, if I yeah, if I can, if I can, I will.
@@ -2244,13 +2250,16 @@ No call screening, no waiting on hold, no requirement to kiss Art's ring. Just g
 Actually, this is a remarkable interview taking place 18 to 20 years respectively after the first interviews with Mike Madman Marcum, and it is an incredible, incredible story. No question about it. I think it definitely deserves to be in a book with lots and lots of details. And is there anything left, Mike? Are there photographs, any pictures at all of the big equipment that you had set up? Anything?
 
 [02:21:06] Michael Marcum:  
-No, unfortunately. I mean, drawings, but basically those are redrawn from memory.
+No, unfortunately. I mean,
+
+[02:21:09] Art Bell:  
+Ah.
+
+[02:21:10] Michael Marcum:  
+Drawings, but basically those are redrawn from memory. So,
 
 [02:21:13] Art Bell:  
-Right.
-
-[02:21:14] Art Bell:  
-Right. Oh, that is so sad. So sad, and it seems to be something that happens in time travel stories that we get even from others. It's God, sad. Jack on Skype. You're on the air with Madman.
+Right. Right. Oh, that is so sad. So sad, and it seems to be something that happens in time travel stories that we get even from others. It's God, sad. Jack on Skype. You're on the air with Madman.
 
 [02:21:31] Caller 10 (Jack):  
 Good evening, Art. Evening, Mr. Marcum. I have a suggestion for you, sir. If you set yourself up a Patreon account and then link that with a YouTube account and start making a weekly video. I can pretty much guarantee that everyone listening tonight and that's been listening to this kind of broadcast for the last 20 or 30 years will subscribe to your YouTube channel. YouTube will start paying you, and then Patreon will start paying you, and that will fund your research. The only thing you got to promise us, though, guy, is that you're going to keep us updated on your progress.

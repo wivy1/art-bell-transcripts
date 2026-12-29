@@ -573,7 +573,7 @@ Don McAlvany is my guest, author of the McAlvany Intelligence Advisor. There's a
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [01:05:50] Art Bell:  
-Here again he is, and ‘continue’ is kind of a lie. We haven't done that yet. We're going to get your calls. I, I promise. I've already talked on into another hour, cool out there. Lines are all jammed; have been since we began the program tonight. You will get your chance. And here's our expert of the night, Don McAlvany. Hi, Don. Let's finish up on self-sufficiency or getting ready for whatever's coming down.
+Here again he is, and ‘continue’ is kind of a lie. We haven't done that yet. We're going to get your calls. I, I promise. I've already talked Don into another hour, so keep cool out there. Lines are all jammed; have been since we began the program tonight. You will get your chance. And here's our expert of the night, Don McAlvany. Hi, Don. Let's finish up on self-sufficiency or getting ready for whatever's coming down.
 
 [01:06:26] Don McAlvany:  
 Okay, one of the areas of self-sufficiency that ties in with what you were saying about Bob Crane and the fax is communication self-sufficiency. I think everyone ought to have some kind of a shortwave radio receiver. If we have a state of national emergency, God forbid, if we ever had a Red Dawn scenario, and which I think is not as far-fetched as some people think, you need to have a way of knowing what's going on in the world. And traditional communications could be shut down; they could be shut down by the government or in other ways. Bob Crane has a great company, C. Crane Company. You gave their number.

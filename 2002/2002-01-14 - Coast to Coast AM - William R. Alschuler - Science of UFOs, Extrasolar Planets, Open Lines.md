@@ -657,7 +657,19 @@ And that caught my attention and imagination. And by the time I graduated from e
 All right, all right, got me. Yeah, very interesting. It seems as though those who succeed in any area of professional endeavor, almost always-not always, but almost always-know where they're headed at a very early age and almost are consumed by it. And those seem to be the people that succeed in their various areas of endeavor. I have noticed.
 
 [00:44:09] William R. Alschuler:  
-I agree with you, Jim. So anyway, there are interesting exceptions.
+I agree with you
+
+[00:44:11] Art Bell:  
+Yeah.
+
+[00:44:11] William R. Alschuler:  
+generally.
+
+[00:44:12] Art Bell:  
+So anyway,
+
+[00:44:13] William R. Alschuler:  
+There are interesting exceptions, but-
 
 [00:44:15] Art Bell:  
 No, there are, but they are the exception. The rule seems to be that people they're just consumed suddenly by it at a very young age, and it never stops.

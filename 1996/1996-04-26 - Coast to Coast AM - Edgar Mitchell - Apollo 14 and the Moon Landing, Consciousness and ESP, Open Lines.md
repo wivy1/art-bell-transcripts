@@ -269,7 +269,19 @@ I've got your P.O. box, and I'm going to do it.
 Thank you, Art Bell.
 
 [00:30:50] Art Bell:  
-All right. I'll look forward to it. Take care. Thank you. West of the Rockies, you're on the air. Hi. Hello, hello. Going once, twice, three times. Go on. East of the Rockies, you're on the air. Good morning. Eddie. Do the wild thing. It's 702-727-1295. First of all, we can't take your last name. Oh. Sorry about that. First names only, and tell us where you're calling from. Salt Lake City. Salt Lake City. Okay.
+All right. I'll look forward to it. Take care. Thank you. West of the Rockies, you're on the air. Hi. Hello, hello. Going once, twice, three times, gone. East of the Rockies, you're on the air. Good morning. Eddie. Do the wild thing. It's 702-727-1295. First of all, we can't take your last name.
+
+[00:31:12] Caller 6:  
+Oh.
+
+[00:31:12] Art Bell:  
+Sorry about that. First names only, and tell us where you're calling from.
+
+[00:31:17] Caller 6:  
+Salt Lake City.
+
+[00:31:18] Art Bell:  
+Salt Lake City. Okay.
 
 [00:31:19] Caller 6:  
 Yeah. I was wondering, got anything back about your?
@@ -1175,6 +1187,10 @@ You guess?
 [01:17:09] Caller 23:  
 Well, well, that's one of the things that I work on, among many other electronic type things.
 
+[01:17:15] Art Bell:  
+Mm-hmm.
+
+[01:17:15] Caller 23:  
 Anyway, I have this film, and I'm kind of like worried about how to get it analyzed. It like some kind of a professional team to look at this. I acquired the film. I did not take the film.
 
 [01:17:27] Art Bell:  
@@ -1220,13 +1236,19 @@ Turn your radio off.
 Okay, fine. Yeah, a couple quick comments here. The matter you mentioned about the telephone, well, the ringing, the ringing only for so long is that I called the phone company about that, and they claimed that was the, that that was a policy of the one eight hundred, the radio station. You know that was your, or well, y'all's doing, so to speak.
 
 [01:19:04] Art Bell:  
-No, that is inaccurate.
+No.
+
+[01:19:04] Caller 24:  
+Is it?
+
+[01:19:04] Art Bell:  
+That is inaccurate.
 
 [01:19:06] Caller 24:  
-Well, okay, good.
+Well, okay, good. I'm glad-
 
 [01:19:07] Art Bell:  
-I'm totally, absolutely, utterly inaccurate. We have been as high in the phone company as you can get, trying to get it changed.
+Totally, absolutely, utterly inaccurate. We have been as high in the phone company as you can get, trying to get it changed.
 
 [01:19:15] Caller 24:  
 Yeah, because, see, that happened to me two two times just tonight.
@@ -1929,7 +1951,13 @@ All right. Well, you have had the ultimate physical experience, the science expe
 Science has to modify itself, and it's all centered around one concept. It's the first person experience. Each one of us lives in our skin. Each one of us has an inner experience. That's the only experience we have. Science is concerned with describing that from the third person or objective point of view, and unfortunately, you cannot describe all first person point of view from the third person point of view. That is where science breaks down, and the religious, our cultural, our subjective experience is all that each of us really has. That is the basis of our existence, and bringing science into understanding how to better deal with the personal, subjective inner experience is what my studies have all been about, and that is really where the dividing line is here.
 
 [02:24:43] Art Bell:  
-All right, here's something that I would like to ask you about. Maybe you can answer it in a way I haven't been able to. But those of religious faith, deep religious faith, many of them view discussion of UFOs, discussion of people or others that may be out there, as of the devil. How do you react to that?
+All right, here's something that I would like to ask you about. Maybe you can answer it in a way I haven't been able to. But those of religious faith, deep religious faith, many of them view discussion of UFOs, discussion of people or others that may be out there, as of the devil.
+
+[02:25:01] Edgar Mitchell:  
+Mm-hmm.
+
+[02:25:02] Art Bell:  
+How do you react to that?
 
 [02:25:03] Edgar Mitchell:  
 Well, this was-I grew up in a fundamentalist tradition. I tell the story in my book about my mother, who was healed amazingly in one of these powerful things, healing moments, very much the way Jesus is supposed to have healed people. Only the interesting part was this fellow was a Buddhist shaman, and he did a pretty marvelous job of healing my mother. And she subsequently started thinking about it. What did she write this in the book, by the way?
@@ -1938,7 +1966,13 @@ Well, this was-I grew up in a fundamentalist tradition. I tell the story in my b
 What did she suffer?
 
 [02:25:39] Edgar Mitchell:  
-She had glaucoma and was very surely going blind. She wore thick. By the time this happened, she wore very thick coke bottle glasses, and was legally blind without them. And she was healed and could see. broke. Interesting story. Dropped her glasses on the floor, ground them under her shoe, and said, "Son, praise the Lord, I can see." drove home without her glasses, 300 miles by herself.
+She had glaucoma and was very surely going blind. She wore thick. By the time this happened, she wore very thick coke bottle glasses, and was legally blind without them. And she was healed and could see. broke. Interesting story. Dropped her glasses on the floor, ground them under her shoe, and said, "Son, praise the Lord, I can see."
+
+[02:25:59] Art Bell:  
+Wow.
+
+[02:25:59] Edgar Mitchell:  
+Drove home without her glasses, 300 miles by herself.
 
 [02:26:03] Art Bell:  
 And if I were to say the devil did that,
@@ -2071,6 +2105,10 @@ All right, fascinating. Do you think, given the direction that you see and I see
 [02:34:57] Edgar Mitchell:  
 Well, without change, it can be very catastrophic. But that is precisely the point. With change, with human awareness, with human willingness to take responsibility for some of these actions, then the outcome can be very, very beneficial. What the futurist is looking for is sustainable processes, and right now we're creating processes that are not sustainable.
 
+[02:35:22] Art Bell:  
+All right.
+
+[02:35:22] Edgar Mitchell:  
 A lot of my writing right now is on sustainability.
 
 [02:35:25] Art Bell:  
@@ -2167,7 +2205,19 @@ Kansas City.
 Kansas City. All right,
 
 [02:46:04] Caller 27:  
-Dr. Mitchell, honored to speak with you. The question I have for you is: You speak a lot about spirituality, and you speak about that people will not be so paranoid in the future with what they find out from what you believe we will find out. Do you see? Are you? Do you have a religious feeling? I mean, do you believe that there is a higher being controlling us?
+Dr. Mitchell, honored to speak with you.
+
+[02:46:04] Edgar Mitchell:  
+Yep.
+
+[02:46:06] Caller 27:  
+The question I have for you is-
+
+[02:46:06] Edgar Mitchell:  
+I'm sorry?
+
+[02:46:09] Caller 27:  
+You speak a lot about spirituality, and you speak about that people will not be so paranoid in the future with what they find out from what you believe we will find out. Do you see? Are you? Do you have a religious feeling? I mean, do you believe that there is a higher being controlling us?
 
 [02:46:30] Edgar Mitchell:  
 I don't use the word "being." I interpret it quite differently than that. I work with the idea of the God within, rather than the God without, in other words, I consider the whole universe as divine intelligence. That we must, as I write in my book, that we scientists must rethink the problem that that the gods do exist there throughout the universe. And I say to the theologian, your gods are too small. That the whole universe is in the divine experience, and we just merely need to change the way, subtle way, we think about it a little bit, and it all fits as far as I'm concerned.
@@ -2346,7 +2396,13 @@ Thank you.
 And I had a question. What was the most unexpected event that occurred during the Apollo 14 mission?
 
 [03:05:17] Edgar Mitchell:  
-Well, two two things on the lunar surface. It was the difficulty of our navigation on a presumably relatively flat surface, finding out it wasn't so flat after all, and in general, it was this perception of Earth from space which was overwhelming to many of us of seeing this awesome planet we call Earth and getting this new perspective that we're talking about the epiphany, the insight, the wow, the aha. That that to me was the unexpected overwhelming.
+Well, two two things on the lunar surface. It was the difficulty of our navigation on a presumably relatively flat surface, finding out it wasn't so flat after all, and in general, it was this perception of Earth from space which was overwhelming to many of us of seeing this awesome planet we call Earth and getting this new perspective that we're talking about the epiphany, the insight, the wow, the aha.
+
+[03:05:53] Art Bell:  
+Mm-hmm.
+
+[03:05:54] Edgar Mitchell:  
+That to me was the unexpected overwhelming.
 
 [03:05:58] Caller 29:  
 Did it seem surrealistic to you? Like, am I really here?
@@ -2927,8 +2983,14 @@ It's been a pleasure being with you, Art.
 [03:46:24] Art Bell:  
 Thank you. And Doctor Mitchell, I'm going to give you the honors. The honors here are just say good night, America.
 
-[03:46:31] Edgar Mitchell:  
-Good night, America.
+[03:46:32] Edgar Mitchell:  
+Good night, America. Thank you.
 
-[03:46:32] Art Bell:  
-Thank you. Take care, Doctor Mitchell. Bye bye. All right. That's Doctor Edgar Mitchell and Apollo 14 astronaut Doctor Edgar Mitchell. Thank you all. It has been a glorious night, as always, Dreamland Sunday. Back with the syndicated program Monday night, Tuesday morning. Thank you all from the high desert. Good night, America.
+[03:46:34] Art Bell:  
+Take care, Doctor Mitchell.
+
+[03:46:35] Edgar Mitchell:  
+Mm-hmm. Bye-bye now.
+
+[03:46:36] Art Bell:  
+All right. That's Doctor Edgar Mitchell and Apollo 14 astronaut Doctor Edgar Mitchell. Thank you all. It has been a glorious night, as always, Dreamland Sunday. Back with the syndicated program Monday night, Tuesday morning. Thank you all from the high desert. Good night, America.

@@ -1307,7 +1307,13 @@ One, "Hey Art, I don't suppose you could open a cute, cuddly cat lover's line af
 Oh, interesting. And as I light a cigarette and take a drink of my vinegar, most unholy drink that I have just made, very interesting. You know, believing in God, I think I made that point clear. I do believe in the existence of God. I just oppose him.
 
 [02:03:39] Art Bell:  
-Did you ever? Oh. Did you ever worship God?
+Did you ever, um-
+
+[02:03:41] Harlot the Witch:  
+Oh!
+
+[02:03:42] Art Bell:  
+Did you ever worship God?
 
 [02:03:44] Harlot the Witch:  
 There was a time in my life that, as we all have a free agency and a freedom of choice,

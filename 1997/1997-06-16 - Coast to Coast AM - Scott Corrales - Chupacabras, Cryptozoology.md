@@ -1265,10 +1265,10 @@ Yes.
 You have.
 
 [01:43:10] Caller 8 (Carolyn):  
-Yes, the triangles are very, very clear and specific. The squares are very, very clear. The circles are very clear for about a month, and then they start fading away. I know.
+Yes, the triangles are very, very clear and specific. The squares are very, very clear. The circles are very clear for about a month, and then they start fading away.
 
 [01:43:20] Art Bell:  
-I think I've got the picture. What I'm asking is, don't send me originals, but could you send some photographs?
+All right. No, I think I've got the picture. What I'm asking is, don't send me originals, but could you send some photographs?
 
 [01:43:27] Caller 8 (Carolyn):  
 I could. Yes, I could. The thing that I've gotten I haven't even paid very much attention. I've got one now that faded about three weeks ago, lasted about three to four months, and as they fade, they break up into patterns of circles. But you know, even after they fade, I still have numbness there all over my back. I have numb places.
@@ -1782,7 +1782,13 @@ So, I, you know, I'm not sure what he's doing back there. I guess he wants somet
 I don't know. If he, being that my wife is black, if he wants to do anything, give us the equivalent of the forty acres and a mule that was promised. I guess.
 
 [02:25:57] Art Bell:  
-Well, this is kind of stupid. Then you'd have something real to argue about, at least.
+Well-
+
+[02:25:57] Caller 18:  
+I don't know. This is kind of stupid, if you-
+
+[02:25:58] Art Bell:  
+Then you'd have something real to argue about, at least.
 
 [02:26:01] Caller 18:  
 Right. Exactly.

@@ -65,10 +65,10 @@ Anyway, what I'd like to say is, I remember that great experiment you did with a
 Yes.
 
 [00:17:05] Caller 1 (Kenny):  
-Unite for that. And I don't know if I haven't heard every show. I mean, I listen to a lot of shows, but I don't know if I missed anything. But I'd like to propose to all the Art Bell listeners and yourself to unite and do another major experiment in the sense of putting out some kind of, I guess, the same type of mind power to basically destroy all these terrorists in our country that are sending out these anthrax letters. Yes.
+Unite for that. And I don't know if I haven't heard every show. I mean, I listen to a lot of shows, but I don't know if I missed anything. But I'd like to propose to all the Art Bell listeners and yourself to unite and do another major experiment in the sense of putting out some kind of, I guess, the same type of mind power to basically destroy all these terrorists in our country that are sending out these anthrax letters.
 
-[00:17:37] Art Bell:  
-All right. Well, look. I'm getting a million emails like that. I understand how you feel about that, but I, this whole thing is so profound, and the consequences are so unknown that I am not about to begin to have any sort of mass concentration for anybody's death, even one of our enemies, because I look, we look, listen to me. We don't understand enough of this, and so I'm just going on pause with regard to what I'm going to do. I'm going on the great pause. Hit the pause button and wait, and think, and contemplate the consequence, possible consequences of further action. I hope you understand. I'm getting a million suggestions like this, and I have discussed, you know, with a number of people the idea of doing something like that. But I am a thousand miles away from endeavoring to do something as possibly irresponsible as that. A wild card line. You're on the air. Hello.
+[00:17:36] Art Bell:  
+Yes. All right. Well, look. I'm getting a million emails like that. I understand how you feel about that, but I, this whole thing is so profound, and the consequences are so unknown that I am not about to begin to have any sort of mass concentration for anybody's death, even one of our enemies, because I look, we look, listen to me. We don't understand enough of this, and so I'm just going on pause with regard to what I'm going to do. I'm going on the great pause. Hit the pause button and wait, and think, and contemplate the consequence, possible consequences of further action. I hope you understand. I'm getting a million suggestions like this, and I have discussed, you know, with a number of people the idea of doing something like that. But I am a thousand miles away from endeavoring to do something as possibly irresponsible as that. A wild card line. You're on the air. Hello.
 
 [00:18:44] Caller 2:  
 Hi, Art. Good evening. Hello from KSFO 560 in San Francisco. That's a way to do it from home. Mickey and Jack.
@@ -1580,10 +1580,10 @@ Well, we've well, we've got what is it? Halloween, and I think they even look at
 Halloween. There was an email going around. It was a hoax.
 
 [02:37:40] Caller 17:  
-It was?
+It was a hoax?
 
 [02:37:40] Art Bell:  
-A- with regard to Halloween. Yes.
+With regard to Halloween. Yes.
 
 [02:37:41] Caller 17:  
 Yeah. But do you think that you know these sick people like that could actually do something like that though?

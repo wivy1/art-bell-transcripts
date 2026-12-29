@@ -368,13 +368,19 @@ Oh, it's more than a story. It's on the cover of Time magazine, Stan.
 Haven't seen the new one.
 
 [00:35:09] Art Bell:  
-Monday's cover, and oh yes, a ten kiloton. I mean, remember they were issuing non-specific warnings.
+Monday's cover, and oh yes, a ten kiloton. I mean, remember they were issuing non-specific
+
+[00:35:16] Stanton T. Friedman:  
+Yeah.
+
+[00:35:16] Art Bell:  
+warnings.
 
 [00:35:17] Stanton T. Friedman:  
 Yeah.
 
-[00:35:17] Art Bell:  
-Yeah. Well, now all of a sudden it seems Drudge broke it, and it's in Time. And the story is, let's see, ten kiloton warhead possibly in the U.S. developing. Let's see, October bulletin said Al Qaeda terrorists thought to have ten kiloton nuclear weapon to be smuggled into New York City, and it goes on and on and on. That they got it from a Russian arsenal. Blah blah blah blah. Well, I wonder if this was the source of one of the non-specific warnings. This was back in October.
+[00:35:18] Art Bell:  
+Well, now all of a sudden it seems Drudge broke it, and it's in Time. And the story is, let's see, ten kiloton warhead possibly in the U.S. developing. Let's see, October bulletin said Al Qaeda terrorists thought to have ten kiloton nuclear weapon to be smuggled into New York City, and it goes on and on and on. That they got it from a Russian arsenal. Blah blah blah blah. Well, I wonder if this was the source of one of the non-specific warnings. This was back in October.
 
 [00:35:50] Stanton T. Friedman:  
 Sounds reasonable to me.
@@ -1715,13 +1721,19 @@ I'm in Minneapolis. My name's Sam.
 Yes, Sam. What's up?
 
 [02:08:17] Caller 2 (Sam):  
-Well, I've talked to you, Stan, a number of times before regarding my grandfather, who was a major general in the Air Force.
+Well, I've talked to you, Stan, a number of times before regarding my grandfather, who was a major
+
+[02:08:22] Stanton T. Friedman:  
+Oh, yeah.
+
+[02:08:22] Caller 2 (Sam):  
+general in the Air Force.
 
 [02:08:24] Stanton T. Friedman:  
 Yeah.
 
 [02:08:24] Caller 2 (Sam):  
-Yeah. Well, he recently passed away, but that's not the reason I'm calling. I just had a quick question and then a gem of a quote about SETI, if I might share that with you.
+Well, he recently passed away, but that's not the reason I'm calling. I just had a quick question and then a gem of a quote about SETI, if I might share that with you.
 
 [02:08:35] Art Bell:  
 Sure. Go ahead.

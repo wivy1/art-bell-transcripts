@@ -827,7 +827,13 @@ Yeah. And I didn't think it was funny.
 No.
 
 [01:38:07] Caller 3 (Andy):  
-No. I mean, maybe it's because I'm like, I really buy into a lot of that. I mean, I know they were making fun and poking fun, and Will Smith, of course, is funny. I mean, he's a you know he makes a couple political jokes, but most of the humor was political in nature. You know, speculating that Bill Clinton might be an alien, et cetera.
+No. I mean, maybe it's because I'm like, I really buy into a lot of that. I mean, I know they were making fun and poking fun, and Will Smith, of course, is funny. I mean, he's a you know he makes a couple political jokes, but most of the humor was political in nature.
+
+[01:38:25] Art Bell:  
+Mm-hmm.
+
+[01:38:26] Caller 3 (Andy):  
+You know, speculating that Bill Clinton might be an alien, et cetera, et cetera.
 
 [01:38:31] Art Bell:  
 Well, I've always thought that possible myself.
@@ -1508,7 +1514,13 @@ A big news conference.
 Does anybody know what for?
 
 [02:16:28] Art Bell:  
-Ah yes, they are going to announce. It is said in the press release that they have, without question, unambiguous material manufactured that is not of Earth, that came from the crash.
+Ah yes, they are going to announce. It is said in the press release that they have, without question, unambiguous material manufactured that is not of Earth,
+
+[02:16:40] Caller 15:  
+Aha.
+
+[02:16:40] Art Bell:  
+that came from the crash.
 
 [02:16:42] Caller 15:  
 I was wondering. I caught a brief glimpse of something about Roswell on the news today, and I just turned on the radio and heard you talking something about it, and I was real curious. That's really interesting.
@@ -2119,7 +2131,13 @@ Why?
 Well, because it's like cheaper than regular travel. It's good for the earth.
 
 [02:44:20] Art Bell:  
-I travel enough as it is. I'm going to be going to Alaska and then Egypt and everything. So
+I travel enough as it is. I'm going to be going to Alaska and then Egypt
+
+[02:44:23] Caller 24 (Ten):  
+Mm-hmm.
+
+[02:44:23] Art Bell:  
+and everything. So
 
 [02:44:24] Caller 24 (Ten):  
 I know. You think?
@@ -2293,7 +2311,13 @@ I believe so.
 All right, and these are probably the people doing the secret dig.
 
 [02:53:12] Art Bell:  
-Well, the answer- the answer is, though, that there was a room which apparently they put- could have been accessed, but they put metal bars up, and there was no way that Zahi or anybody else could get to it. And the only way to get to it was to come to it from above. So that's what I've heard. I mean, that's you know that's what Richard Hoagland had on the air, and we've got photographs indicating that's true. Do you have access to the web?
+Well, the answer- the answer is, though, that there was a room which apparently they put- could have been accessed, but they put metal bars up, and there was no way that Zahi or anybody else could get to it. And the only way to get to it was to come to it from above.
+
+[02:53:29] Caller 26 (Brian):  
+I see.
+
+[02:53:30] Art Bell:  
+So, that's- that's what I've heard. I mean, that's you know that's what Richard Hoagland had on the air, and we've got photographs indicating that's true. Do you have access to the web?
 
 [02:53:40] Caller 26 (Brian):  
 Yeah, I'm on it now. By the way, you it's a very nice shirt you got on.

@@ -278,7 +278,19 @@ Oh yes, I mean there's a lot of environmental and health problems that are assoc
 Mad cow disease. I'm sure you could point to a number of things in the meat industry that are beginning to go wrong. And do you think that's kind of Mother Nature striking back at man for doing something man ought not be doing on this scale?
 
 [00:28:00] Noam Mohr:  
-Well, yes. I mean, Mother Nature doesn't think about this. Obviously, it's something that happens naturally. But the way that modern animal agriculture has become is a perversion of what most people imagine when they think of a farmer on his little farm with the pigs scratching in the mud. I mean, these are factories where they stuff thousands or hundreds of thousands of animals in a shed where they're just living in their own filth and they can't move and they're often subjected to mutilations or starvations or they're treated as objects not as animals and that has brought a lot of concern from animal welfare groups. But one of the downsides is that these conditions are extremely unhealthy for the animals and it's no surprise that diseases like bird flu explode in conditions like these or that these mad cow disease, Johne's disease, and all sorts of other problems are arising as a result.
+Well, yes. I mean, Mother Nature doesn't think about this. Obviously, it's something that happens naturally. But
+
+[00:28:05] Art Bell:  
+Right.
+
+[00:28:05] Noam Mohr:  
+The way that modern animal agriculture has become is a perversion of what most people imagine when they think of a farmer on his little farm with the pigs scratching in the mud. I mean, these are factories where they stuff thousands or hundreds of thousands of animals in a shed
+
+[00:28:26] Art Bell:  
+That's right.
+
+[00:28:26] Noam Mohr:  
+Where they're just living in their own filth and they can't move and they're often subjected to mutilations or starvations or they're treated as objects not as animals and that has brought a lot of concern from animal welfare groups. But one of the downsides is that these conditions are extremely unhealthy for the animals and it's no surprise that diseases like bird flu explode in conditions like these or that these mad cow disease, Johne's disease, and all sorts of other problems are arising as a result.
 
 [00:28:59] Art Bell:  
 I didn't intend to ascribe any motive to Mother Nature. Mother Nature doesn't get angry; she gets even. And so, in other words, when a problem is of disproportionate size, I guess the environment tries to act in some way to correct that. Would that be fair?
@@ -1766,7 +1778,13 @@ Well, you know, the branes. There's many different types of branes that are poss
 All right, wildcard line. You're on the air with Dr. Randall. Hi.
 
 [02:15:15] Caller 8 (Bill):  
-Hi, Art. This is Bill in Las Vegas, next door to you, calling and listening to you on AM 840 KXNT.
+Hi, Art. This is Bill in Las Vegas, next door to you,
+
+[02:15:18] Art Bell:  
+Hey, Bill.
+
+[02:15:18] Caller 8 (Bill):  
+Calling and listening to you on AM 840 KXNT.
 
 [02:15:23] Art Bell:  
 Yes, indeed.

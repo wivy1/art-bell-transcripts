@@ -2418,7 +2418,13 @@ Some of the experiences can be yes, but I don't consider my life a complete hell
 Well, that may be because you made a good deal. But go ahead, caller.
 
 [02:19:16] Caller 5:  
-I just want to make sure I get to make my observation after my question. Yep. Continuing on, you know, if that's the case, then why do you bother to come back into your physical form? Why are you so scared to leave it permanently?
+I just want to make sure I get to make my observation after my question.
+
+[02:19:21] Art Bell:  
+Yep.
+
+[02:19:23] Caller 5:  
+Continuing on, you know, if that's the case, then why do you bother to come back into your physical form? Why are you so scared to leave it permanently?
 
 [02:19:32] Albert Taylor:  
 Well, like I said, if that's the impression I gave you, my life is not a hell, and I don't think every anyone's whole life is a hell. I think there's hellish experiences and negative experiences, but because that will pass, that doesn't mean that you should cash in your chips at all.
@@ -2550,7 +2556,13 @@ I know, but boy, when you get it in Amazon, they give you a 30% off.
 That's true, and you know, Art. The thing about it, and I really like to add this, is it's not about book sales to me because my book is also in the New York Library, the LA Library. So you don't have to buy my book; you can go check it out for free. I'm really interested about getting this information out there for people to use it.
 
 [02:30:57] Art Bell:  
-I recommend. How you get it's up to you. I know. I know you sincerely are. I know you are, and I know this is real. I just have those nagging concerns. Leaving your body is such a serious thing to do.
+I recognize that fact.
+
+[02:30:58] Albert Taylor:  
+How you get it's up to you.
+
+[02:30:58] Art Bell:  
+I know. I know you sincerely are. I know you are, and I know this is real. I just have those nagging concerns. Leaving your body is such a serious thing to do.
 
 [02:31:12] Albert Taylor:  
 Well, caution is. Is I think that's something that is a smart and to be skeptical even is something that I did. So I wouldn't imagine anyone should just dive wholeheartedly into this because there are some people who would steer you wrong. There were some people who would take your money and promising to teach you how to do it. So there's a lot of things that you should exercise caution and learn as much as you can about it. And then as you explore it, it's kind of like riding a bicycle. You become comfortable, then you can take off the training wheel.
@@ -2951,7 +2963,19 @@ Right. No, that didn't convince me at all. Nothing more. Leaving the body and mo
 But what did apparently do it was the meeting with this entity.
 
 [02:45:35] Albert Taylor:  
-Well, that plus on, like I said, July in July of 1993, I had that, and some people call it the Kundalini experience. I didn't know what it was. All I knew is, all of a sudden, my limited awareness that I thought was really broad was expanded so much and affected me so. I'm so profoundly. I had this. I really, and this is the best way I can describe it. Art. I knew beyond a shadow of a doubt I was home. I knew it, and I still do. That's what really did it for me. I knew that's where I originally came from. And to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very, very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has really affected me regarding something beyond just me.
+Well, that plus on, like I said, July in July of 1993, I had that, and some people call it the Kundalini experience. I didn't know what it was. All I knew is, all of a sudden, my limited awareness that I thought was really broad was expanded so much and affected me so. I'm so profoundly. I had this. I really, and this is the best way I can describe it, Art. I knew beyond a shadow of a doubt I was home.
+
+[02:46:03] Art Bell:  
+Yeah.
+
+[02:46:03] Albert Taylor:  
+I knew it, and I still do.
+
+[02:46:04] Art Bell:  
+Yep, yep, yep.
+
+[02:46:05] Albert Taylor:  
+That's what really did it for me. I knew that's where I originally came from. And to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very, very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has really affected me regarding something beyond just me.
 
 [02:46:47] Art Bell:  
 All right, I've got one more hour of show ahead of me, and you're welcome to stay on if you're awakened.
@@ -3566,10 +3590,28 @@ No. Not that I can remember. And for the musical suggestion, or when you get a d
 No, Eve of Destruction. I've got it here.
 
 [03:19:48] Caller 16 (Steve):  
-You do have it. Great. You should use use that once in a while.
+You do have it. Great.
 
 [03:19:50] Art Bell:  
-It's Barry. What was his last name? Sanders. No, not quite. You're close. You know, it'll come to me anyway. All right, sir.
+Yeah, I got it.
+
+[03:19:50] Caller 16 (Steve):  
+You should use that once in a while.
+
+[03:19:50] Art Bell:  
+It's Barry. What was his last name?
+
+[03:19:57] Caller 16 (Steve):  
+Either Sandler, Standler, or-
+
+[03:19:58] Art Bell:  
+No, not quite. You're close.
+
+[03:20:00] Caller 16 (Steve):  
+You know-
+
+[03:20:01] Art Bell:  
+It'll come to me anyway. All right, sir.
 
 [03:20:01] Albert Taylor:  
 I got to comment a little bit on this.

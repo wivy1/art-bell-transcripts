@@ -349,13 +349,13 @@ Okay, I know my people. We're pretty we believe too much sometimes in these kind
 And slowly coming up through holes and getting people, huh? Mr. Bell, I first heard of the chupacabra about two weeks ago. I'm a truck driver. I had returned home when my wife said that some goats had been attacked a couple of miles from our home. This was televised locally in San Antonio. At first, I thought the animal chupacabra was a wolf. An animal was surprised to find out otherwise, mainly because I had seen something that may have been this animal. I was leaving Wichita Falls, Texas, headed south on U.S. 287. It was night. I'd barely left the city when I saw something descending into the light above the streetlights. I was scared at first because I thought it was a crop duster making a crash landing. Then I thought it was a hang glider. When it had descended into the light, I could see it was a bird. Let me tell you, it was huge, fifteen to twenty foot wingspan. Looked kind of like an owl to me, but because I was trying to dodge the thing, I can't tell you for sure what the thing was. You might see if they had any goat sucking in that area in the last couple of months. That's from Harold. Harold, who saw a chupacabra, he believes. The reports continue to come in. Over the weekend, front page in the L.A. Times. East of the Rockies, you're on the air.
 
 [00:38:23] Caller 7 (John):  
-All right, Bill.
+Yeah, Art Bell?
 
 [00:38:24] Art Bell:  
 Yes.
 
 [00:38:24] Caller 7 (John):  
-John from Yankton. I called you last week. I spent 16 days last year in Russia with a Russian family, and I covered 1,800 miles by train. What do you want to know?
+John from Youngstown. I called you last week. I spent 16 days last year in Russia with a Russian family, and I covered 1,800 miles by train. What do you want to know?
 
 [00:38:36] Art Bell:  
 Well, what do you want to tell us?
@@ -1057,7 +1057,7 @@ Yeah, I had a few things to talk about. Talk. One of them was the chupacabra.
 Yes.
 
 [01:14:05] Caller 19 (Reuben):  
-Yeah, I was with that guy they called last week. He was talking about. It might be from Brazil, you know, burning down the rainforest. Something they let go.
+Yeah, I was with that guy that called last week. He was talking about, it might be from Brazil, you know, burning down the rainforest. Something they let go.
 
 [01:14:13] Art Bell:  
 Something that came out of the rainforest, yes.

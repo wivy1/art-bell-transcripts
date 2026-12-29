@@ -740,7 +740,19 @@ So somebody from the outside, supposing they were wanting to create a bit of hav
 You're so correct. You're so correct. And I must tell you, I have people prepared to come on the air, purporting to be from government agencies, willing to talk about this November story, but I don't buy it yet. And I it would be irresponsible to go on the air with it yet. But I am following it, and you know I feel some responsibility to tell the audience that something is going on.
 
 [01:11:59] Stan Deyo:  
-Yeah. Ask yourself this. Sorry, you still there?
+Yeah.
+
+[01:12:00] Art Bell:  
+Maybe.
+
+[01:12:00] Stan Deyo:  
+Yeah.
+
+[01:12:01] Art Bell:  
+Maybe.
+
+[01:12:01] Stan Deyo:  
+Ask yourself this. Sorry, you still there?
 
 [01:12:05] Art Bell:  
 Yeah, sure.

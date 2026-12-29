@@ -355,10 +355,28 @@ Well, they showed up on certain television stations.
 Yeah, a little bit of the footage, but about a dozen people got it on videotape that night.
 
 [00:20:53] Art Bell:  
-Bill Hamilton was one of those, and we interviewed him. Yep. But not widely available just yet.
+Bill Hamilton was one of those,
+
+[00:20:56] Peter Davenport:  
+Yep.
+
+[00:20:56] Art Bell:  
+And we interviewed him.
+
+[00:20:57] Peter Davenport:  
+Yep.
+
+[00:20:58] Art Bell:  
+But not widely available just yet.
 
 [00:20:59] Peter Davenport:  
-Yeah, not yet, but there are promises that it will be a huge object.
+Yeah, not yet, but there are promises that it will be.
+
+[00:21:02] Art Bell:  
+All right.
+
+[00:21:02] Peter Davenport:  
+It's a huge object.
 
 [00:21:02] Art Bell:  
 Yeah, huge indeed. All right, Peter, thank you.
@@ -2413,7 +2431,13 @@ Fort Wayne.
 Yep.
 
 [02:06:36] Art Bell:  
-You have your radio on. Hang on. For one thing, and for another thing, you're not probably not listening to Philadelphia, which is what I'm holding this line open for.
+You have your radio on.
+
+[02:06:37] Caller 39:  
+Yeah, hang on.
+
+[02:06:38] Art Bell:  
+For one thing, and for another thing, you're not probably not listening to Philadelphia, which is what I'm holding this line open for.
 
 [02:06:46] Caller 39:  
 Oh no, I wasn't listening. So hey, wait, wait, wait, wait. Hey, earlier you were reading the ratings book thing.
@@ -2697,7 +2721,7 @@ Well, hi, Adam. How you doing?
 Hanging in there. Can't believe I finally got through to you.
 
 [02:20:26] Art Bell:  
-You did finally because I actually held it open for Philadelphia proper. proper. I just I felt I had to hear from somebody in Philadelphia. My God! I opened the lines for WPHT. I'm sure you've heard it.
+You did finally because I actually held it open for Philadelphia proper. I just I felt I had to hear from somebody in Philadelphia. My God! I opened the lines for WPHT. I'm sure you've heard it.
 
 [02:20:36] Caller 42 (Adam):  
 Yes, definitely.
@@ -2766,7 +2790,13 @@ Yeah, and you're gonna be coming up here soon, huh?
 That's right.
 
 [02:21:55] Caller 43 (Lady of Knik):  
-Yeah, I keep hearing you talking about it. Well, the last time I talked to you, I was so nervous I was shaking like I was holding on a jackhammer, and I hate that. You know, you sit there and listen to you for years, and then you finally get a telephone. I go to call you. I was so upset with myself when I got done because I couldn't even talk to you. You know. Ah. Yeah. Well, anyway, before there was Anchorage and before there was Palmer, there was Knik, and I know you lived up here, so you know what I'm talking about. And you talk about this quickening stuff.
+Yeah, I keep hearing you talking about it. Well, the last time I talked to you, I was so nervous I was shaking like I was holding on a jackhammer, and I hate that. You know, you sit there and listen to you for years, and then you finally get a telephone. I go to call you. I was so upset with myself when I got done because I couldn't even talk to you. You know.
+
+[02:22:16] Art Bell:  
+Ah.
+
+[02:22:17] Caller 43 (Lady of Knik):  
+Yeah. Well, anyway, before there was Anchorage and before there was Palmer, there was Knik, and I know you lived up here, so you know what I'm talking about. And you talk about this quickening stuff.
 
 [02:22:31] Art Bell:  
 Yes.
@@ -3945,10 +3975,16 @@ Yes. Well, I was stationed in Philadelphia for two years, and we were the last s
 Ah.
 
 [02:59:11] Caller 61:  
-And I was just curious if there's anybody listening now, or if you have any idea what's happened to it since then. They had had plans at one point to possibly sell it to Disney for some type of theme park or. Yeah,
+And I was just curious if there's anybody listening now, or if you have any idea what's happened to it since then. They had had plans at one point to possibly sell it to Disney for some type of theme park or privatize it.
 
 [02:59:27] Art Bell:  
-See, you should have called a little bit earlier because we went off the air at 6 a.m. Philadelphia time. That was about 20 minutes ago. Ah. So what you want to do is call back tomorrow at an earlier hour.
+Yeah, you see, you should have called a little bit earlier because we went off the air at 6 a.m. Philadelphia time. That was about 20 minutes ago.
+
+[02:59:35] Caller 61:  
+Ah, um.
+
+[02:59:36] Art Bell:  
+So what you want to do is call back tomorrow at an earlier hour.
 
 [02:59:39] Caller 61:  
 Okay, I'm sorry to bother you.

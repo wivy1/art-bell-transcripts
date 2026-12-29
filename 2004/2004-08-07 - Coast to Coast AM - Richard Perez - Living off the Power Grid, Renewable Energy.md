@@ -343,7 +343,19 @@ Something like that.
 Uh-huh.
 
 [00:29:08] Caller 6 (John):  
-I'm educated in electronics. I have a 2-year electrical engineering degree, and just completed a bachelor's in computers, but anyway, I was always led to believe that static electricity was, you know, such as it is a byproduct of your foot across the carpet, you know, it shocked the cat nose or whatever.
+I'm educated in electronics. I have a 2-year electrical engineering degree, and just completed a bachelor's in computers, but anyway, I was always led to believe that static electricity was, you know, such as it is a byproduct of your foot across the carpet,
+
+[00:29:31] Art Bell:  
+Yes, it's-
+
+[00:29:31] Caller 6 (John):  
+You know, shock the cat-
+
+[00:29:33] Art Bell:  
+That's right.
+
+[00:29:33] Caller 6 (John):  
+Nose or whatever.
 
 [00:29:34] Art Bell:  
 That's right. Yes.
@@ -544,7 +556,13 @@ Your fellow listener doesn't want to live in a concrete bunker. I live in one.
 You're not going to dig a hole. Oh, you already live in one.
 
 [00:36:41] Caller 10:  
-Walls are 4 feet thick, and I have a steel ceiling, heavy gauge steel ceiling.
+Walls are 4 feet thick, and I have a steel ceiling,
+
+[00:36:48] Art Bell:  
+Yikes.
+
+[00:36:48] Caller 10:  
+Heavy gauge steel ceiling.
 
 [00:36:50] Art Bell:  
 What is it? Why have you done this? What-
@@ -1992,10 +2010,10 @@ And what would be the motivation of lulling us in this manner? Why?
 Because the powers that be are closely business-linked, linked with the oil and energy industries. In other words, government and industry hand in hand picking our pockets.
 
 [02:07:39] Art Bell:  
-Uh-huh. Well, even that group, though, Richard, would have to foresee peak oil and then a declining availability and a sharply rising price, and what that would do. Even the people you just talked about have got to see that, and it would affect their pocketbooks as well. So there's going to come a time when they have to make the moves, don't they? And by they I mean our government, our leadership. When-
+Uh-huh. Well, even that group, though, Richard, would have to foresee peak oil and then a declining availability and a sharply rising price, and what that would do. Even the people you just talked about have got to see that, and it would affect their pocketbooks as well. So there's going to come a time when they have to make the moves, don't they? And by they I mean our government, our leadership.
 
 [02:08:07] Richard Perez:  
-When the gas pumps run dry, then our leadership will start thinking about doing something else.
+When, when the gas pumps run dry, then our leadership will start thinking about doing something else.
 
 [02:08:13] Art Bell:  
 But it's going to be a little late by then, isn't it?

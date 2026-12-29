@@ -554,7 +554,13 @@ Library records?
 Sure.
 
 [01:05:02] Roger Tolces:  
-Art. What's left? If we have, if you have given permission on this list so far, what of your privacy is left?
+Art. What's left? If we have, if you have given permission on this list so far,
+
+[01:05:09] Art Bell:  
+Mm-hmm.
+
+[01:05:10] Roger Tolces:  
+What of your privacy is left?
 
 [01:05:14] Art Bell:  
 Not a whole lot, but Roger, you know what? None of those things that you mentioned am I afraid for people to see? I mean, I'm not hiding anything, so it's pretty damn boring stuff.

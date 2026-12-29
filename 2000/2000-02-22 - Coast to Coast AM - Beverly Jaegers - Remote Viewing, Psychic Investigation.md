@@ -1348,7 +1348,13 @@ Mm-hmm.
 And we kind of worked for the same clients at a time, they weren't really sure who I was or where I was getting on the train, so to speak.
 
 [01:16:39] Art Bell:  
-I understand fully. They'd be suspicious, even. Yes. Beverly, hold on. We're at the top of the hour. When we come back, we will open the lines and allow you to ask questions, if you wish. I'm Art Bell.
+I understand fully. They'd be suspicious, even.
+
+[01:16:43] Beverly Jaegers:  
+Yes.
+
+[01:16:43] Art Bell:  
+Beverly, hold on. We're at the top of the hour. When we come back, we will open the lines and allow you to ask questions, if you wish. I'm Art Bell.
 
 [01:18:00] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1678,10 +1684,16 @@ looking at an overall implication in the whole economy, and
 I agree with you.
 
 [01:31:21] Caller 2:  
-It kind of ties in with kind of ties in with the cataclysmic effects. You know, this the
+It kind of ties in with kind of ties in with the cataclysmic effects. You know, this-
 
 [01:31:29] Art Bell:  
-No, I couldn't agree more, sir. I agree. Thank you. He's a truck driver. Right now, they're demonstrating in Washington and everywhere else, lining their trucks up. Our nation's economy is dependent on trucking. Flat statement. That's all there is to it. And the price right now of oil is actually putting the trucks out of service.
+No, I couldn't agree more, sir.
+
+[01:31:30] Caller 2:  
+The Y2K.
+
+[01:31:31] Art Bell:  
+I agree. Thank you. He's a truck driver. Right now, they're demonstrating in Washington and everywhere else, lining their trucks up. Our nation's economy is dependent on trucking. Flat statement. That's all there is to it. And the price right now of oil is actually putting the trucks out of service.
 
 [01:31:49] Beverly Jaegers:  
 Mm-hmm.
