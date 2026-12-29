@@ -3016,8 +3016,8 @@ Mm-hmm.
 [02:53:24] Hal Lindsey:  
 But I believe the phenomena is real. The source is what I'm questioning.
 
-[02:53:34] Art Bell:  
-You think it could obviously you lean toward the possibility of it being demonic,
+[02:53:32] Art Bell:  
+Mm-hmm. You think it could- obviously you, you lean toward the possibility of it being demonic.
 
 [02:53:38] Hal Lindsey:  
 Right. Because they certainly have the power to materialize things.

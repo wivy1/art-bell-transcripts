@@ -1243,7 +1243,13 @@ Sure.
 And brought people in with hard dollars. So crime is much lower than it is in our major cities in the United States.
 
 [01:21:53] Art Bell:  
-Isn't that something? And the lifestyle that you could lead there, on let's say you went down there and you were you had $500,000, expectations could you have for a lifestyle?
+Isn't that something? And the lifestyle that you could lead there, on let's say you went down there and you were- you had a half million dollars.
+
+[01:22:03] Edmund Pankau:  
+Mm-hmm.
+
+[01:22:04] Art Bell:  
+Expectations could you have for a lifestyle?
 
 [01:22:07] Edmund Pankau:  
 Well, if you went down there with $500,000, you could live like a king because while your money would only get 3.5 or 4% in a bank here,
@@ -1840,7 +1846,7 @@ Thank you.
 I have two questions. One of them is concerning personal, a little selfish, and the second one is about Y2K. First question. I'm 47 years old. I was married, got into divorce, literally lost everything. We both lost. I was penniless. I'm starting.
 
 [02:03:54] Edmund Pankau:  
-Lawyers make money, yes.
+The lawyers make money, yes.
 
 [02:03:55] Caller 6:  
 Yeah, you know it, Art. I am now in my second career in real estate. I know I'm going to be doing well because that's what I was. Sales was what I was doing before. Ed, how? First question is how do I hide a half of my income or one third of my income so that it's non-traceable, someplace where if something happens again, I can rely on that money? First question. The second question.
@@ -2263,7 +2269,7 @@ Wildcard line, you're on the air with Ed Pankau. Hello.
 Oh hello, this is Maria from British Columbia, Canada.
 
 [02:30:24] Art Bell:  
-Hi, Maria, you're going to have to yell, yell at us. You're not too loud.
+Hi, Maria, you're going to have to yell, yell at us. You're not too loud here.
 
 [02:30:27] Caller 13 (Maria):  
 Okay, I'll yell.
@@ -2272,7 +2278,7 @@ Okay, I'll yell.
 Thank you.
 
 [02:30:29] Caller 13 (Maria):  
-I listen to you every night up here. You've got lot of listeners here, Art.
+I listen to you every night up here. You've got a lot of listeners here, Art.
 
 [02:30:32] Art Bell:  
 Thank you.

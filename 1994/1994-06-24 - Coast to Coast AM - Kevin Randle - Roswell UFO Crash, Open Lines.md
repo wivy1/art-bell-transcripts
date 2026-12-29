@@ -266,7 +266,13 @@ We're going to research.
 There's another case from Ubatuba, Brazil, in 1957 where bits of metal were picked up and analyzed by the Brazilian government, who said it was magnesium of a purity unobtainable at Earth at the time. Those, that metal was analyzed again by Condon, who said, "Well, the sample we looked at wasn't that pure. Therefore, the whole, all the samples were not that pure," which is a conclusion that scientifically they couldn't draw.
 
 [00:21:40] Art Bell:  
-All right, so all right, we're at the bottom of the hour, Kevin. We've got to pause here. So, in conclusion for this half hour, Roswell is definitely the best documented case, yes?
+All right, so all right, we're at the bottom of the hour, Kevin.
+
+[00:21:44] Kevin Randle:  
+Yeah.
+
+[00:21:44] Art Bell:  
+We got to pause here. So, in conclusion for this half hour, Roswell is definitely the best documented case, yes?
 
 [00:21:48] Kevin Randle:  
 Absolutely. Yes.
@@ -519,8 +525,8 @@ Which one?
 [00:45:33] Art Bell:  
 Well, the one, the one you just gave: The fact that no disease spread itself quickly across the planet, wiping out mankind, proves they didn't come here. That's, that's-
 
-[00:45:42] Kevin Randle:  
-I agree.
+[00:45:43] Kevin Randle:  
+I, I agree. I agree.
 
 [00:45:43] Art Bell:  
 Ridiculous.
@@ -2891,10 +2897,22 @@ Yes.
 Say, isn't this fairness doctrine the censorship part?
 
 [02:58:59] Art Bell:  
-It would depend how it's applied. It could turn out to be that. Yes.
+It would depend how it's applied.
+
+[02:59:03] Caller 39:  
+Right.
+
+[02:59:03] Art Bell:  
+It could turn out to be that. Yes.
 
 [02:59:06] Caller 39:  
-You know, aren't these the same folks on the left that decry cens- you know, the mention of censorship? You know, they're you know they're appalled at the thought.
+You know, aren't these the same folks on the left that decry cens- you know, you know, the mention of censorship?
+
+[02:59:12] Art Bell:  
+That's right.
+
+[02:59:12] Caller 39:  
+You know, they're you know they're appalled at the thought.
 
 [02:59:15] Art Bell:  
 Well, by God, they want their right to burn an American flag. You know, that's a- that's your right. Take our flag and burn that sucker, and that's, that's a freedom, that's a freedom of expression of speech.

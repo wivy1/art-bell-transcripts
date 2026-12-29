@@ -1852,7 +1852,13 @@ Wait a minute. Wait a minute. Two thirds of the population.
 I think I don't know if I. That's what I. I'm getting. I. I don't think it's going to be that much, but that's what I'm getting.
 
 [01:51:29] Art Bell:  
-That would be incredible. I mean, they even the biggest estimates think only about 15%. I believe, right?
+That would be incredible. I mean, they-
+
+[01:51:31] Caller 37 (Melanie):  
+Yeah.
+
+[01:51:31] Art Bell:  
+Even the biggest estimates think only about 15%. I believe, right?
 
 [01:51:35] Caller 37 (Melanie):  
 Yeah. That. Yeah. That's what I thought. I don't know. But I don't know how viable that is. But what I do think is that like, however many people start coming out, it'll be a big deal, and because of this, there's going to be a lot, like a huge resurgence in violence towards homosexuals.
@@ -2183,13 +2189,16 @@ I think it's going to crash. I think they're printing too much of it, and I thin
 Well, I share your concern for the dollar. You know, they've printed so much money that nothing good can come of it that I can see. But you know, if I had been in their place, I don't know what else they could have done. I think if they hadn't done it, if they hadn't gone ahead and printed all this currency and done all this bailing, or at least a lot of the bailing, that we would have had a severe depression.
 
 [02:06:55] Caller 43:  
-Yeah, I agree.
+Yeah, I agree. I think that's-
 
-[02:06:56] Art Bell:  
-I think that's so.
+[02:06:57] Art Bell:  
+So-
+
+[02:06:58] Caller 43:  
+Yeah.
 
 [02:06:58] Art Bell:  
-Yeah, I kind of think all they did was buy time, though. So I'm on the same page with you. Thank you very much for the call, number 41. That is what I think that the powers that be really had no choice. They had to do these bailouts, obnoxious as it was, and they had to do. But all they did was buy time. They bought time, and that will make some of you nervous, and you should be. I think that there is another financial problem coming as a result of what's been printed. I don't know how deep, and how big it'll be. Whether it'll be as she imagines, in prediction number 41. But I do think there are big problems ahead in that area. West of the Rockies, you're on the air. Good morning.
+I kind of think all they did was buy time, though. So I'm on the same page with you. Thank you very much for the call, number 41. That is what I think that the powers that be really had no choice. They had to do these bailouts, obnoxious as it was, and they had to do. But all they did was buy time. They bought time, and that will make some of you nervous, and you should be. I think that there is another financial problem coming as a result of what's been printed. I don't know how deep, and how big it'll be. Whether it'll be as she imagines, in prediction number 41. But I do think there are big problems ahead in that area. West of the Rockies, you're on the air. Good morning.
 
 [02:07:51] Caller 44 (Phil):  
 Art, how you doing?

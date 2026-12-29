@@ -344,7 +344,7 @@ Well, I'm just saying though that as you consider all these things, they do have
 How do we know they haven't? That's the first question.
 
 [00:34:43] Art Bell:  
-Well, of course we don't. That's a good point. I mean, we don't know, and it's not like our government tells us everything. We're just-
+Well, of course we don't. Yeah, that's a good point. I mean, we don't know, and it's not like our government tells us everything. We're just-
 
 [00:34:49] Stanton T. Friedman:  
 Gee, Art, you mean they might hide stuff?
@@ -968,10 +968,16 @@ Yeah, your point is well taken.
 So, you know, I'm not opposed to any way to find out about the universe. Radio telescopes are a great technique, you know. But to suggest that if you want to find out about extraterrestrial intelligence, what you've got to do is listen with a radio telescope or something to pick up the laser signals. They're using the Lick Observatory.
 
 [01:10:28] Art Bell:  
-But look, groups like SETI are self-protective. I mean, obviously. Yeah. I mean, obviously, the only way they justify their existence, if they were already here, their existence would simply not be justified at all. You're right.
+But look, groups like SETI are self-protective. I mean, obviously the-
+
+[01:10:32] Stanton T. Friedman:  
+Yeah, yeah.
+
+[01:10:33] Art Bell:  
+I mean, obviously, the only way they justify their existence, if they were already here, their existence would simply not be justified at all. Obviously.
 
 [01:10:43] Stanton T. Friedman:  
-They should learn sign language.
+You're right. They should learn sign language.
 
 [01:10:45] Art Bell:  
 All right, hold on. Stan Friedman is my guest. He's a nuclear physicist. We're discussing alien life and whether it's here or not. Right now, should I get him together with Seth Shostak? That might be an interesting program.

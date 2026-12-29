@@ -1018,7 +1018,13 @@ Well, I tell you what. I work in that field. I'm one of the professionals who wo
 Are you? Are you? Are you really?
 
 [01:14:26] Caller 17 (Joe):  
-Yeah, here in the Arizona desert, right, using two telescopes on a high mountain here. Okay. Anyway,
+Yeah, here in the Arizona desert, right, using two telescopes on a high mountain here.
+
+[01:14:31] Art Bell:  
+Okay.
+
+[01:14:33] Caller 17 (Joe):  
+Anyway,
 
 [01:14:33] Art Bell:  
 No, no, no, no, no. Wait, wait.
@@ -1162,9 +1168,15 @@ Well, I tell you what, the Minor Planet Center will probably be the very first, 
 You got it.
 
 [01:19:48] Caller 17 (Joe):  
-I think you're doing great work, Art. Thank you. Take care.
+I think you're doing great work, Art.
 
 [01:19:49] Art Bell:  
+Thank you.
+
+[01:19:49] Caller 17 (Joe):  
+You take care.
+
+[01:19:50] Art Bell:  
 Take care. How interesting. How very interesting. He's part of the team that's out there looking for one of those rocks that might be headed our way. Now, even after making that request and getting that gracious answer, I'm not sure that I believe it. But he is certainly right about the false alarms. They have been getting out, but they've all been downstream. You know, in 30 years, this might happen. In 100 years, that might happen. Nobody has yet said, "Oh my God, look, six months-that's the one you've got to really worry about." So I wonder if he'd really call me. I can hope. West of the Rockies, you are on the air. Hello.
 
 [01:20:32] Caller 18 (Diane):  
@@ -1642,7 +1654,19 @@ Yeah, I saw it the first time in November.
 Amazing, huh?
 
 [01:41:31] Caller 23 (Sarah Jane Lee):  
-Yes. And look forward to that. My projection is that there'll be increasing international cooperation between the United States and Russia. Okay. And will help to mitigate the situation between Pakistan and India.
+Yes. And look forward to that. My projection
+
+[01:41:38] Art Bell:  
+Is?
+
+[01:41:39] Caller 23 (Sarah Jane Lee):  
+Is that there'll be increasing international cooperation between the United States and Russia.
+
+[01:41:46] Art Bell:  
+Okay.
+
+[01:41:46] Caller 23 (Sarah Jane Lee):  
+And, and will help to mitigate the situation between Pakistan and India.
 
 [01:41:52] Art Bell:  
 Do you think that Russia and the U.S. have the power to virtually tell them they will not go to war?
@@ -2083,9 +2107,15 @@ You take care, sir. I'm Art Bell. Could he be right?
 You know, sometimes you're just kind of in a Layla mood. It's a whole thing, it's a Layla mood thing. This is such a great version of this, isn't it? Good morning, everybody. We're doing predictions.
 
 [02:10:41] Art Bell:  
-First-time caller line, you're on the air. Hello. Hello. Hello.
+First-time caller line, you're on the air. Hello.
 
-[02:10:44] Caller 30:  
+[02:10:43] Caller 30:  
+Hello.
+
+[02:10:44] Art Bell:  
+Hello.
+
+[02:10:45] Caller 30:  
 No, I currently have one of the worst jobs in the world at this point. I'm a customer service manager for a major airline.
 
 [02:10:51] Art Bell:  
@@ -2245,16 +2275,22 @@ Well, they are unabashedly doing profiling now. In other words, if you look, you
 On the front lines, I really couldn't tell you. I really, really couldn't tell you because where I work is in reservations.
 
 [02:15:31] Art Bell:  
-All right. Well, you've told me, and what did you say? I asked you how your job was, and you seven
+All right. Well, you've told me, and what did you say? I asked you how your job was, and you said-
 
 [02:15:37] Caller 30:  
-Free no foul.
+Seventh ring of hell?
 
-[02:15:39] Art Bell:  
+[02:15:38] Art Bell:  
+The sev-
+
+[02:15:39] Caller 30:  
 Yeah, yeah.
 
-[02:15:41] Caller 30:  
-I deal the passengers I get to deal with are a lot more aggressive because they're on the phone, you know, and being in radio, I'm sure you understand. You get those people that kind of disassociate just a bit because they don't feel they're actually communicating with a person.
+[02:15:40] Art Bell:  
+Yeah.
+
+[02:15:40] Caller 30:  
+That's- I deal- the passengers I get to deal with are a lot more aggressive because they're on the phone, you know, and being in radio, I'm sure you understand. You get those people that kind of disassociate just a bit because they don't feel they're actually communicating with a person.
 
 [02:15:54] Art Bell:  
 Well, yeah, the other thing is, of course, that you know, when you fly now, it's very stressful, and so you're going to get some pretty wild people. I'm sure that's absolutely true. Airline travel could get very interesting. I mean, we could get down to the togas, and maybe the airlines, in order to make it an attractive deal for people, could let you keep the toga. So you know, you when you're done with the flight, you'd have like an American Airlines or United Airlines toga that you could take home with you. Now, people might go for that, or not? Wildcard line, you're on the air. Hello. Hello. Hello.

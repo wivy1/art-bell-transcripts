@@ -65,10 +65,10 @@ My, my.
 Researchers this summer were also alerted to mass deaths of frogs in some Minnesota lakes. Viruses and fungus have been traced in some, but many scientists argue that the germs and the fungus would not normally kill the amphibians in such numbers. So something in the environment might be weakening their immune systems. Amphibians are especially susceptible to water and air pollution because they breathe through their skin. But another culprit in the decline and extinctions of amphibians could be increased ultraviolet B radiation from the sun. I've interviewed zoologist Andrew Blaustein from Oregon State University several times on Dreamland about his research that shows natural sunlight on the Cascade Lakes now literally kills amphibian eggs. He thinks the cause is increased UVB radiation produced when the protective ozone layer that surrounds our planet is destroyed by industrial chemical emissions. Increased UVB radiation has also been shown to weaken immune systems, and that might explain why some amphibians are now dying from viruses and fungi that normally would not be lethal. On top of ozone thinning, there is also the huge problem of water pollution. This past week, the Philadelphia Inquirer newspaper summarized a June 1998 report produced by the U.S. Geological Survey, which states that unsafe levels of radium, which can cause cancer, were found in one third of 170 wells tested in southern New Jersey. Worse, in more heavily populated areas, 65% of the tested wells contain water that exceeded federal standards for radium. The Philadelphia Inquirer pointed out that radium is a known cause of bone and nasal cancers. It is especially dangerous to children who have developed bone tissue or have developing bone tissue. When a person ingests radium, the body interprets the radioactive element as calcium and deposits radium in bones. One area in New Jersey where children have cancers at a much higher rate than in other New Jersey cities is Toms River. And last year, health officials found unsafe levels of radium in Toms River drinking water. Further, the USGS report specifically linked how fertilizers and lime used on residential and agricultural land can increase radium in underground water. In fact, southern and central New Jersey's largest aquifer was documented in the USGS report as having widespread radium contamination throughout the aquifer. The USGS has also found unsafe levels of mercury in the aquifer. But incredibly, health officials throughout southern New Jersey say they were not told about this most recent USGS report about well water contamination and learned about it from the Philadelphia Inquirer newspaper story. Yeah, when hundreds of furious New Jersey residents and health officials started calling last week to find out why they had not been informed, the USGS sent copies of its report to New Jersey's Ocean County Health Department with a cover letter that the Philadelphia Inquirer reprinted, and part of it states, "Inadvertently, county health departments were not included in a previous mailing of this fact sheet. As you may know, articles that discuss some of the USGS findings have been published in a local newspaper, meaning the Philadelphia Inquirer. We apologize for any inconvenience this may have caused you." Unquote. The cover letter was signed by the chief of the Geohydrologic Studies Program of the USGS. And, Art, this reminds me of North Carolina's dismissal of Pfiesteria as a real problem in estuary waters, until media and public pressure forced federal and state officials to start dealing with the problem.
 
 [00:15:55] Art Bell:  
-I'm sure this is overstating it, but geez, Linda, that sounds like a toxic cocktail, and they overlooked reporting it to the public. Well, it's
+I'm sure this is overstating it, but geez, Linda, that sounds like a toxic cocktail, and they overlooked reporting it to the public.
 
-[00:16:04] Linda Moulton Howe:  
-It's almost like if we don't report it, it'll go away. Of course, we know that's not true, and people and children and babies are drinking this water or were until this report. How do we make government officials accountable when everyone seems to be afraid of full and open disclosures about increasing environmental deterioration?
+[00:16:03] Linda Moulton Howe:  
+Well, it's almost like if we don't report it, it'll go away. Of course, we know that's not true, and people and children and babies are drinking this water or were until this report. How do we make government officials accountable when everyone seems to be afraid of full and open disclosures about increasing environmental deterioration?
 
 [00:16:25] Art Bell:  
 Linda, when I was a child, I lived for quite a while in New Jersey. Is there any way of knowing how long this has been going on?
@@ -935,7 +935,25 @@ All right, that's a really good question. So many years, so many cases. Where is
 Well, that's an excellent question, and there is a multi-faceted answer. One is the phenomenon itself is transient, it's and it's extremely evasive. So that means you have to be in the right place at the right time with your instrumentation to in the attempt to document it. And then, of course, whatever it is must in some way cooperate or be responsive to your attempts. Secondly, up until recently, we didn't have the technology in mass as we do today to document this. So it'd be like the equivalent analogy or a good analogy would be that you know go to an airport, planes crash. How often have we recorded the actual crash?
 
 [01:39:49] Art Bell:  
-Oh, that's right. Almost never. Right. Very occasionally, maybe at an air show where everybody's got a camcorder focused on the- And that's about it. Otherwise, no.
+Oh, that's right. Almost never.
+
+[01:39:52] Barry Taff:  
+Right.
+
+[01:39:53] Art Bell:  
+Very occasionally, maybe at an air show where everybody's got a
+
+[01:39:55] Barry Taff:  
+Right.
+
+[01:39:56] Art Bell:  
+Camcorder
+
+[01:39:56] Barry Taff:  
+Right.
+
+[01:39:57] Art Bell:  
+Focused on the- That's about it. Otherwise, no.
 
 [01:39:59] Barry Taff:  
 And today, with more people having camcorders, you know, video cameras, you're getting more UFO activity, whatever. But also, it should be understood that this phenomena, the lights and the images displayed by this, the apparitions, for lack of a better term, are very-
@@ -1358,7 +1376,7 @@ Right. Almost, but again, with current technology and our greater understanding 
 I was talking with one of my. I can't recall which guest now, and I related this recent out-of-body experience I had in Paris, and the guest told me, "Guess what? That's as dead as you're ever going to be." Now, do you buy into that?
 
 [02:19:32] Barry Taff:  
-Well, I don't. Does he mean dead in terms of that's when you die? That's it. And this is like more like an illusion, or I don't put it.
+Well, I don't. Does he mean dead in terms of that's when you die? That's it. And this is like more like an illusion, or I don't quite understand.
 
 [02:19:39] Art Bell:  
 No, but when he said that's as dead as you're ever going to be, the ecstasy that I felt that I still can't properly describe in words, honestly, this incredible, wonderful feeling that I felt is as dead as I'm ever going to be. In other words, death will mimic or go beyond even that.
@@ -1517,7 +1535,13 @@ Or and this goes back to the comments earlier. I think our religious institution
 No, no, it sure wouldn't.
 
 [02:41:48] Barry Taff:  
-And I get into this in the book and do you in depth in the chapter in chapter 10 I go into this. It's called UFOs: The Bottom Line. I get into this in depth about what's going on. And basically, if you knew that the information you were going to disseminate to the people would devastate them and leave them self-negated and
+And I get into this in the book and-
+
+[02:41:51] Art Bell:  
+Do you?
+
+[02:41:51] Barry Taff:  
+In depth, in the chapter, in chapter 10 I go into this. It's called UFOs: The Bottom Line. I get into this in depth about what's going on. And basically, if you knew that the information you were going to disseminate to the people would devastate them and leave them self-negated and
 
 [02:42:11] Art Bell:  
 Right,

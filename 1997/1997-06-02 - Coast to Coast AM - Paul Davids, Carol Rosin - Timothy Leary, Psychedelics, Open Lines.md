@@ -758,10 +758,34 @@ He didn't think it was necessary to preserve the whole body. He felt it was irre
 All right, you can't contradict what his relatives have said.
 
 [01:11:20] Paul Davids:  
-I won't. I won't cut. Won't contradict. Tim asked me not to. Not to. But I invite my audience to draw their own conclusions and to see the film, and draw their own conclusions about this film. By the way, who turned in? I want to say it opens this Friday in Los Angeles and New York. Timothy Leary's Dead.
+I won't. I won't cut. Won't contradict. Tim asked me not to. Not to. But I invite my audience to draw their own conclusions and to see the film, and draw their own conclusions about. This film, by the way,
+
+[01:11:36] Art Bell:  
+May I ask- may I-
+
+[01:11:36] Paul Davids:  
+For those who tuned in, I want to say it opens this Friday
+
+[01:11:38] Art Bell:  
+Yep.
+
+[01:11:38] Paul Davids:  
+In Los Angeles and New York.
 
 [01:11:40] Art Bell:  
-I understand. Okay, I want you to give us an opportunity to read between your words.
+Yep, yep, yep.
+
+[01:11:40] Paul Davids:  
+Timothy Leary's Dead.
+
+[01:11:40] Art Bell:  
+I understand.
+
+[01:11:41] Paul Davids:  
+Yep.
+
+[01:11:41] Art Bell:  
+Okay, I want you to give us an opportunity to read between your words.
 
 [01:11:49] Paul Davids:  
 Yep.

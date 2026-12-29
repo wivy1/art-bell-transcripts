@@ -154,7 +154,22 @@ I'm in Carson, California.
 Carson.
 
 [00:27:40] Caller 2:  
-I was ringing the phone for my girlfriend. She wants to talk to you, Rima. Yeah, Rima, come on. I got him. You're the star here, Rima. I guess so. On the phone with you, Rima. Come here. Come on, Rima.
+I was ringing the phone for my girlfriend. She wants to talk to you. Rima!
+
+[00:27:44] Art Bell:  
+Yeah, Rima, come on.
+
+[00:27:45] Caller 2:  
+I got him!
+
+[00:27:46] Art Bell:  
+You're the star here, Rima, I guess, so on the phone with you.
+
+[00:27:49] Caller 2:  
+Rima, come here.
+
+[00:27:50] Art Bell:  
+Come on, Rima.
 
 [00:27:52] Caller 3 (Rima):  
 Hello.

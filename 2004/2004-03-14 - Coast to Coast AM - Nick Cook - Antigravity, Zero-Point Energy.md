@@ -571,7 +571,13 @@ You are. All right,
 Driving across Ohio.
 
 [00:42:21] Art Bell:  
-Ohio. All right. Well, listen, the hour's blown. We gotta go. But thanks for the call.
+Ohio. All right.
+
+[00:42:22] Caller 8:  
+Yep.
+
+[00:42:22] Art Bell:  
+Well, listen, the hour's blown. We gotta go. But thanks for the call.
 
 [00:42:26] Caller 8:  
 Okay. Thanks a lot.

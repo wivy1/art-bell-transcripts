@@ -885,13 +885,16 @@ What do you mean by secure?
 And I was thinking maybe taking a scan of maybe the bottom part of your palm.
 
 [02:04:13] Lauren Weinstein:  
-Oh, so you're talking about a biometric identification system of some sort, correct?
+Oh, so you're talking about a biometric identification system of some sort.
+
+[02:04:18] Caller 7:  
+Correct.
 
 [02:04:19] Art Bell:  
-Oh.
+Oh, okay, all right.
 
 [02:04:20] Lauren Weinstein:  
-Okay. Actually, there have been a. It's kind of interesting, of course. I'm seeing ads now on, I guess, for Best Buy or Circuit City or one of them where they're promoting fingerprint identification for new laptops for students to buy to go back to school.
+Yeah. Actually, there have been a - It's kind of interesting, of course. I'm seeing ads now on, I guess, for Best Buy or Circuit City or one of them where they're promoting fingerprint identification for new laptops for students to buy to go back to school.
 
 [02:04:35] Art Bell:  
 Lauren, I've got it right on the VAIO in front of me has a little fingerprint scan. I have not activated it yet. I'm afraid of it.
@@ -990,7 +993,13 @@ Yeah, the idea is basically to say that instead of just having one person that y
 Wow.
 
 [02:10:10] Lauren Weinstein:  
-and then those preferences, you know, from top to bottom, essentially, are then used to determine who the winner is. But it is difficult to explain, and for that reason, I think it may have considerable problems being widely adopted in general type elections in this country. But time will tell. I guess. That's not really a technology issue; it's just an issue of how you define winning.
+and then those preferences, you know, from top to bottom, essentially, are then used to determine who the winner is. But it is difficult to explain, and for that reason, I think it may have considerable problems being widely adopted in general type elections in this country. But time will tell, I guess.
+
+[02:10:30] Art Bell:  
+Okay.
+
+[02:10:30] Lauren Weinstein:  
+That's not really a technology issue; it's just an issue of how you define winning.
 
 [02:10:35] Art Bell:  
 Sure. First-time caller line. You're on the air with Lauren Weinstein and Art Bell. Hi.
@@ -1290,7 +1299,13 @@ Yes, Ron.
 And I wanted to mention to Lauren, is he aware of the Senator Barbara Boxer's bill, 450 Count Every Vote Act, which was introduced last year, that's supposed to get a paper trail?
 
 [02:34:39] Lauren Weinstein:  
-Yeah, these do exist. These bills do exist. Right. The problem is that it is difficult to get it at the federal level. I mean, individual states are moving much faster on this than the feds are.
+Yeah, these do exist. These bills do exist.
+
+[02:34:44] Caller 12 (Ron):  
+Right.
+
+[02:34:45] Lauren Weinstein:  
+The problem is that it is difficult to get it at the federal level. I mean, individual states are moving much faster on this than the feds are.
 
 [02:34:54] Caller 12 (Ron):  
 See, I understand that it's stuck in committee. That Trent Lott and Christopher Dodd, it can't seem to get it out of committee.
@@ -1314,7 +1329,13 @@ I'm fine. Where are you, sir?
 I'm actually in Buffalo, New York. Great state of New York. I got a couple of questions for you there, Lauren. I'm really new to this whole computer thing. I mainly surf the internet and play games. I'm into online gaming and whatnot. But there are one thing I haven't heard you guys talk about tonight are the spybot and adware programs that actually steal your bandwidth.
 
 [02:35:52] Art Bell:  
-Well, all right. That's actually you're absolutely right. Yeah. Yeah. We haven't touched on that, but he's right. They do steal bandwidth. There's absolutely no question about it. They slow your computer down. They screw you up, Lauren.
+Well, all right. That's actually -
+
+[02:35:52] Caller 13:  
+They can steal, they can steal more than that, yeah.
+
+[02:35:53] Art Bell:  
+You're absolutely right. Yeah. We haven't touched on that, but he's right. They do steal bandwidth. There's absolutely no question about it. They slow your computer down. They screw you up, Lauren.
 
 [02:36:04] Lauren Weinstein:  
 Yeah, they're a real problem. And again, we've had problems getting even getting reasonable laws passed to make many of those activities illegal. Interestingly enough, I don't know, Art, if you heard about this, but Microsoft was embroiled in something of a PR disaster recently when it turned out that they had been deploying to people's PCs as part of their anti piracy software a little program that actually made a connection to Microsoft every time the system was booted, and it turned out once a day after also that hadn't been disclosed. And

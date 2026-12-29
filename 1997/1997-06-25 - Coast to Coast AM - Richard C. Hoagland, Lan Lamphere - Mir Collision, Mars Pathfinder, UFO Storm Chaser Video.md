@@ -443,7 +443,25 @@ No, no. I just received a fax from an OU student, Oklahoma University student he
 That's fine. What does he conclude?
 
 [01:01:02] Lan Lamphere:  
-He concludes that this object during the 49 frames of this object exists. Okay, then let me back up here. When I say 49 frames, there are 30 frames per second. Right in video. Correct. They run left to right. Okay. Now there are 49 frames. That puts it just over a minute. I mean a second. Second. A second and a half.
+He concludes that this object during the 49 frames of this object exists. Okay, then let me back up here. When I say 49 frames, there are 30 frames per second.
+
+[01:01:12] Art Bell:  
+Right.
+
+[01:01:13] Lan Lamphere:  
+In video.
+
+[01:01:14] Art Bell:  
+Correct.
+
+[01:01:14] Lan Lamphere:  
+They run left to right. Okay. Now there are 49 frames. That puts it just over a minute. I mean a second.
+
+[01:01:19] Art Bell:  
+Second.
+
+[01:01:20] Lan Lamphere:  
+A second and a half.
 
 [01:01:22] Art Bell:  
 Right.
@@ -455,10 +473,70 @@ By two frames.
 Right.
 
 [01:01:24] Lan Lamphere:  
-Okay. This object travels right to left over a distance of a 75-degree angle, wide angle lens, in a second and a half, which would mean an estimated speed of 18,900 miles an hour. My, Mach 25. Mach 25. My 25. Yes, it's very impressive. I mean, I had a meteorologist with KOCO tonight. I don't have a beef with him, but I really have to disagree with him. That this, he made the statement earlier that this was possibly a piece of space ice, which is the most ignorant piece of crap I've ever heard in my life. Space ice. Space ice. I can see. I he called it cosmic ice. To quote him correctly, cosmic ice. Can you imagine a piece of ice entering our atmosphere with all the tiles that the shuttle has on it, okay, to protect it from heat and protect it from all the velocity stresses that's placed on the object. I mean, the space shuttle itself. It would have dissolved before you could have ever way long before we saw it. Listen, 500 feet above the ground.
+Okay. This object travels right to left over a distance of a 75-degree angle, wide angle lens, in a second and a half.
+
+[01:01:33] Art Bell:  
+Which would mean an estimated speed of?
+
+[01:01:35] Lan Lamphere:  
+18,900 miles an hour.
+
+[01:01:38] Art Bell:  
+My, my.
+
+[01:01:39] Lan Lamphere:  
+Mach 25.
+
+[01:01:41] Art Bell:  
+Mach 25.
+
+[01:01:42] Lan Lamphere:  
+Mach 25. Yes, it's very impressive.
+
+[01:01:46] Art Bell:  
+All right, I-
+
+[01:01:46] Lan Lamphere:  
+And I had a meteorologist with KOCO tonight. I don't have a beef with him, but I really have to disagree with him. That this, he made the statement earlier that this was possibly a piece of space ice,
+
+[01:02:02] Art Bell:  
+Space ice.
+
+[01:02:02] Lan Lamphere:  
+Which is the most ignorant piece of crap I've ever heard in my life.
+
+[01:02:05] Art Bell:  
+Space ice.
+
+[01:02:06] Lan Lamphere:  
+Space ice. I can see- He called it cosmic ice, to quote him correctly.
+
+[01:02:11] Art Bell:  
+Cosmic ice.
+
+[01:02:12] Lan Lamphere:  
+Now, can you imagine a piece of ice entering our atmosphere with all the tiles that the shuttle has on it, okay, to protect it from heat and protect it from all the velocity stresses that's placed on the object. I mean, the space shuttle itself.
+
+[01:02:28] Art Bell:  
+It would have dissolved before you could have ever-
+
+[01:02:29] Lan Lamphere:  
+Way
+
+[01:02:30] Art Bell:  
+Yeah.
+
+[01:02:30] Lan Lamphere:  
+Long before we saw it
+
+[01:02:32] Art Bell:  
+Listen,
+
+[01:02:32] Lan Lamphere:  
+500 feet above the ground.
 
 [01:02:34] Art Bell:  
-We're coming to the bottom of the air. I want to be sure of something. Is there a still photograph at `www.windchaser.com`?
+We're coming to the bottom of the hour. I want to be sure of something. Is there a still photograph at `www.windchaser.com`?
 
 [01:02:38] Lan Lamphere:  
 Sure is. There is actually two photographs, and if you click on the photographs, it will give you an enlargement and a detailed display of what happens in the video, which is not released at this time. The reason it's not released, and I'll hurry this.
@@ -1013,10 +1091,16 @@ And who's to say? Now here's the crazy part: the cloning.
 Yes.
 
 [01:43:50] Caller 5:  
-Say that maybe they're not cloning pilots, training pilots.
+Who's to say that maybe they're not cloning pilots, training pilots?
 
 [01:43:54] Art Bell:  
-Oh look! I think human cloning is going on. As a matter of fact, there was a story on the news this last hour about the same company that cloned Dolly, already being asked to clone.
+Oh look! I think human cloning is going on.
+
+[01:43:57] Caller 5:  
+Oh yeah.
+
+[01:43:57] Art Bell:  
+As a matter of fact, there was a story on the news this last hour about the same company that cloned Dolly, already being asked to clone.
 
 [01:44:05] Caller 5:  
 Yeah, I heard that one too.

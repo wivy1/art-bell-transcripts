@@ -323,13 +323,16 @@ Well, I have noticed something very different about Midnight in the Desert.
 Yes,
 
 [00:22:23] Art Bell:  
-And that is that over the period of time we've been on now, what is it, seven weeks? That's like a record, yeah. And I've noticed that the oh, there's Debbie calling. Okay. Let me answer that, Debbie. Are you there?
+And that is that over the period of time we've been on now, what is it, seven weeks? That's like a record, yeah. And I've noticed that the oh, there's Debbie calling.
+
+[00:22:34] Caller 1 (Sharon):  
+Okay.
+
+[00:22:34] Art Bell:  
+Let me answer that. Debbie, are you there?
 
 [00:22:37] Debbie Anderson:  
-I'm here.
-
-[00:22:38] Debbie Anderson:  
-Yes.
+I'm here, yes.
 
 [00:22:38] Art Bell:  
 That's cool. All right. I've got this nice young lady named Sharon on the phone. I want to finish up with her, and then I'll we'll take a break, and I'll come right back to you. Is that okay?
@@ -500,7 +503,19 @@ Gerald Gardner was a member of Le Droit Humain. He was initiated into Freemasonr
 Yes, you don't get to third degree as you have easily at all, do you?
 
 [00:33:56] Debbie Anderson:  
-Well, as a witch, it's a lot of work. Right. Third degree, actually, in Freemasonry, I am a Master Mason, but there is a very long path ahead of me. There.
+Well, as a witch, it's-
+
+[00:33:57] Art Bell:  
+Right.
+
+[00:33:57] Debbie Anderson:  
+It's a lot of work.
+
+[00:33:59] Art Bell:  
+Right.
+
+[00:33:59] Debbie Anderson:  
+Third degree, actually, in Freemasonry, I am a Master Mason, but there is a very long path ahead of me. There.
 
 [00:34:09] Art Bell:  
 Really, I mean, the long path behind you.
@@ -1653,8 +1668,17 @@ Yes,
 [01:33:18] Caller 9:  
 I read a book called Hypnosis a long time ago that separates the conscious from the subconscious.
 
+[01:33:22] Art Bell:  
+Uh-huh.
+
 [01:33:23] Caller 9:  
-Huh. And we're not actually physical beings; we're actually ghosts to other dimensions. So the question is, what does she believe that really everything, including religion and witchcraft, is self hypnosis?
+And we're not actually physical beings; we're actually ghosts to other dimensions.
+
+[01:33:26] Art Bell:  
+So the question is what?
+
+[01:33:29] Caller 9:  
+Does she believe that really everything, including religion and witchcraft, is self hypnosis?
 
 [01:33:34] Art Bell:  
 All right, we'll have to accept that, and we'll tackle it when we get back. We're at a break. This is Midnight in the Desert.
@@ -1822,10 +1846,19 @@ But let me ask this: Do you worship the horned god?
 Yes, we. The horned god is a wonderful symbol of regenerative energy and masculine strength, and I love him.
 
 [01:42:13] Caller 11 (Matthew):  
-You worship the horned god, and who insinuates himself into the Wiccan religion? But it is the devil. You worship the horned god and the triple goddess Hecate. You sell satanic jewelry to call the working man out of his dollar. Yeah.
+You worship the horned god, and who insinuates himself into the Wiccan religion? But it is the devil. You worship the horned god and the triple goddess Hecate. You sell satanic jewelry to con the working man out of his dollar.
+
+[01:42:31] Art Bell:  
+Yeah.
 
 [01:42:32] Debbie Anderson:  
-Oh dear goddess. Dear goddess. I think I'm probably not quite that bad, Matthew. That's all I can really say.
+Oh dear goddess.
+
+[01:42:35] Art Bell:  
+Dear goddess.
+
+[01:42:39] Debbie Anderson:  
+I think I'm probably not quite that bad, Matthew. That's all I can really say.
 
 [01:42:44] Caller 11 (Matthew):  
 Well, I sort of like you, but I wished you would come to the truth. Come to the Lord; it is not too late.
@@ -2077,7 +2110,19 @@ When I was in law school and away from my husband and my family, I would invoke 
 Okay, I think that's actually what the caller was asking. It may not be the answer he wanted, but I think-
 
 [01:53:32] Caller 13 (Sushi Dog):  
-Well, no, you're spot on, Art. See, I'm still. She's now that that situation she just described. Debbie just described. She was putting her head on a real life cat. I'm having a problem with this real life cat. Why? I know she described her cats at home. Why? And and this mystical cat, this goddess cat.
+Well, no, you're spot on, Art. See, I'm still. She's now that that situation she just described. Debbie just described. She was putting her head on a real life cat. I'm having a problem with this real life cat.
+
+[01:53:49] Art Bell:  
+Why?
+
+[01:53:49] Caller 13 (Sushi Dog):  
+And I know she described her cats at home.
+
+[01:53:51] Art Bell:  
+Why?
+
+[01:53:52] Caller 13 (Sushi Dog):  
+And and this mystical cat, this goddess cat.
 
 [01:53:57] Art Bell:  
 Why are you having this problem? It's what she believes.
@@ -2587,7 +2632,16 @@ Okay,
 It was it was a joke. It fell flat. I'm sorry.
 
 [02:16:39] Caller 20 (Marlene):  
-I don't think I got that one, but yeah, that's right. Debbie, I have a question for you. You had brought up exactly what I was calling about. Is there something that I can do as far as lighting up a white candle, or how can I work with? I feel good about you. I didn't like Blanche when she was on the show. You know, yeah. I feel good, and I feel evil, and I feel good with you, Debbie.
+I don't think I got that one, but yeah, that's right. Debbie, I have a question for you. You had brought up exactly what I was calling about. Is there something that I can do as far as lighting up a white candle, or how can I work with? I feel good about you. I didn't like Blanche when she was on the show, Art. You know?
+
+[02:17:03] Art Bell:  
+Yeah.
+
+[02:17:03] Debbie Anderson:  
+Well, thank-
+
+[02:17:04] Caller 20 (Marlene):  
+I feel good, and I feel evil, and I feel good with you, Debbie.
 
 [02:17:11] Debbie Anderson:  
 Thank you.

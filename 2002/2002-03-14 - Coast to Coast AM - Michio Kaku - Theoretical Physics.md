@@ -161,7 +161,10 @@ Well, I began to realize that you know science is a double-edged sword. You know
 Sure, surely though, Doctor Doctor Teller must have made some kind of moral argument to you to try and convince you.
 
 [00:13:59] Michio Kaku:  
-Well, you see, I'm a physicist, and we physicists are challenged by puzzles. And a hydrogen bomb, believe it or not, it's built like a watch. And
+Well, you see, I'm a physicist, and we physicists are challenged by puzzles. And a hydrogen bomb, believe it or not, it's built like a watch.
+
+[00:14:07] Art Bell:  
+Hmm.
 
 [00:14:08] Michio Kaku:  
 And the explosion takes place in stages, a microsecond by microsecond.

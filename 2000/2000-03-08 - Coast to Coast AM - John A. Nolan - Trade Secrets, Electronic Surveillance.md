@@ -841,9 +841,25 @@ Personally, I abhor it.
 Sort of. But but you are. Yeah, but you're arguing the case for it, though.
 
 [00:53:22] John A. Nolan:  
-Yeah, if I were to want to trade my family's well-being, and ultimately comes down to trust, is my family going to be disadvantaged by the government, or would the government, for its basic purpose, and that is protecting its citizens from internal and external threats, then if it's doing that, then at some point you just got to say, ladies and gentlemen, I trust them, or I don't trust them. Okay, but an individual purpose-that's an individual decision that people got to make. But well, I go back to your earlier statement: the freedom that we believe we enjoy and the privacy is in fact an illusion.
+Yeah, if I were to want to trade my family's well-being, and ultimately comes down to trust, is my family going to be disadvantaged by the government, or would the government, for its basic purpose, and that is protecting its citizens from internal and external threats, then if it's doing that, then at some point you just got to say, ladies and gentlemen, I trust them, or I don't trust them.
 
-Oh, yeah, I think so.
+[00:53:54] Art Bell:  
+Okay, but-
+
+[00:53:54] John A. Nolan:  
+An individual purpose-that's an individual decision that people got to make.
+
+[00:53:57] Art Bell:  
+But, well, I go back to your earlier statement: the freedom that we believe we enjoy and the privacy-
+
+[00:54:02] John A. Nolan:  
+Right.
+
+[00:54:03] Art Bell:  
+-is in fact an illusion.
+
+[00:54:04] John A. Nolan:  
+Huh? Yeah, I think so.
 
 [00:54:06] Art Bell:  
 I mean, that's no small statement. It's an illusion. Things are no different here than they are in Britain. We are monitored as much as the British are monitored. It's just that we trade information back and forth because otherwise, for our agency to do it would be illegal for the British. I don't know about the British. They're probably spying on their own people.

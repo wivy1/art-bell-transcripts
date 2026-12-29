@@ -140,10 +140,22 @@ Oh yes.
 And he is a disciple of a master who, in his in Creme's particular task right now, is to spread the news of.
 
 [00:25:02] Art Bell:  
-Yes, it's Maitreya channeling, right?
+Yes, it's-
+
+[00:25:03] Caller 3 (Gene):  
+Maitreya.
+
+[00:25:04] Art Bell:  
+Channeling, right?
 
 [00:25:05] Caller 3 (Gene):  
-No, it is not channeled information. No, it's not. He's he has a telepathic connection with his master, but he does not channel his master per se.
+No.
+
+[00:25:06] Art Bell:  
+It is not channeled information?
+
+[00:25:08] Caller 3 (Gene):  
+No, it's not. He's he has a telepathic connection with his master, but he does not channel his master per se.
 
 [00:25:14] Art Bell:  
 Sounds like channeling.

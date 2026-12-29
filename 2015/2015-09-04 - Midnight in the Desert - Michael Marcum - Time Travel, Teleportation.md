@@ -1649,6 +1649,9 @@ Well, that's the advantage of. I mean, everybody. It's already been scientifical
 [01:44:51] Art Bell:  
 Right.
 
+[01:44:51] Michael Marcum:  
+So-
+
 [01:44:51] Art Bell:  
 Right.
 
@@ -2535,10 +2538,16 @@ No, there was actually a new tenant there. So
 Yeah, that's what I meant. Yeah, I knew it.
 
 [02:29:49] Michael Marcum:  
-I mean, if there was anything, basically, with the well, where my the main contraption was, I guess you could call it the main vortex generator, or whatever you want to call it, where that was, there was a bunch of pallets stuck there, just like stacked there. So a bunch of was dragging. If there was skid marks or whatever, they were covered up.
+I mean, if there was anything, basically, with the well, where my the main contraption was, I guess you could call it the main vortex generator, or whatever you want to call it, where that was, there was a bunch of pallets stuck there, just like stacked there. So.
 
-[02:30:14] Art Bell:  
-So another tenant. Very quickly, you're on the air with Madman Marcum coming up in a break. Hi.
+[02:30:09] Art Bell:  
+A bunch of-
+
+[02:30:10] Michael Marcum:  
+Was dragging- if there was skid marks or whatever, they were covered up. So.
+
+[02:30:17] Art Bell:  
+Another tenant. Very quickly, you're on the air with Madman Marcum coming up in a break. Hi.
 
 [02:30:25] Caller 15 (Ryan):  
 Hello, Art. Welcome back to the airwaves. This is Ryan out in the middle of the Sonoran Desert in Buckeye, Arizona.
@@ -2832,7 +2841,7 @@ Hello.
 Yes. Hi.
 
 [02:50:17] Caller 19:  
-Hey. Yeah. I'm here, and it's like it's. I'm here looking on the internet, and it says that. So that his stuff melted down.
+Hey. Yeah. I'm here, and it's like it's. I'm here looking on the internet, and it says that, uh, says that his stuff melted down.
 
 [02:50:26] Art Bell:  
 Oh. Now, where did you? If I can ask, where did you read that?
@@ -2952,7 +2961,13 @@ Hi, Art. This is Ness from South Carolina.
 You're kind of hard to hear, so get close to the phone or something.
 
 [02:54:08] Caller 20 (Ness):  
-Oh, hi, Art. This is Ness from South Carolina. Much better. Yes, taking the call.
+Oh, hi, Art. This is Ness from South Carolina.
+
+[02:54:10] Art Bell:  
+Much better. Yes.
+
+[02:54:10] Caller 20 (Ness):  
+...taking the call.
 
 [02:54:11] Art Bell:  
 Yes.

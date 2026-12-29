@@ -167,10 +167,10 @@ No, no, antibiotics, and they are developing resistance to certain chicken disea
 Well, I think that's a government statement, but I do know for a fact that the women with their houseplants, they were just, and they started doing it in Colombia and in Peru. You know, the word gets out. Who's got the best houseplants?
 
 [00:26:14] Art Bell:  
-Well, if it takes birth control pills, it takes birth control pills. It's kind of tempting to try that. I wonder if you ground it up, or you just sort of stuff a pill down into the dirt. That's tempting to try. I don't know. Everything we do has consequences. Give birth control pills to plants and you get rats, 2-foot-long rats. Wildcard line, you're on the air,
+Well, if it takes birth control pills, it takes birth control pills. It's kind of tempting to try that. I wonder if you ground it up, or you just sort of stuff a pill down into the dirt. That's tempting to try. I don't know. Everything we do has consequences. Give birth control pills to plants and you get rats, 2-foot-long rats. Wildcard line, you're on the air. Hi.
 
 [00:26:41] Caller 3 (Tony):  
-Hi. How you doing, Art?
+How you doing, Art?
 
 [00:26:42] Art Bell:  
 Well, I'm okay.
@@ -770,13 +770,13 @@ I hear from his minions or lackeys on the email, and frankly, amazing Randi can 
 Well, I thought it reasonable that he would come on the program, not for some spectacular deal, but just simply publicly set up the conditions of the test. You know, I didn't like the idea that he was going to put the numbers in his safe. It ought to be in somebody's- it ought to be very controlled, in a third-party location, it seems to me.
 
 [01:00:00] Edward A. Dames:  
-Of course. So,
+Of course.
 
-[01:00:02] Art Bell:  
-That deal can.
+[01:00:01] Art Bell:  
+So, um, that deal continues to stand.
 
-[01:00:04] Edward A. Dames:  
-What we suggested was a good way to do that is to have a disinterested party, actually a neutral party, simply write the name of a target on a piece of paper and place that piece of paper in a safe somewhere. That's all that we require.
+[01:00:03] Edward A. Dames:  
+And what we suggested, what we suggested was a good way to do that is to have a disinterested party, actually a neutral party, simply write the name of a target on a piece of paper and place that piece of paper in a safe somewhere. That's all that we require.
 
 [01:00:21] Art Bell:  
 Sure.
@@ -1214,16 +1214,28 @@ But I told you that 1998 might be a hellraiser, and it's going to be.
 Well, there was. You and I have talked many times about this sort of brick wall that remote viewers that that you and others have run into-a point that you couldn't read, and that you couldn't understand, and that you called it a discontinuity, lack of a better word, you at one time said it might be some sort of spiritual or religious event. That it could be some sort of catastrophic event, but whatever it was, when you tried to look at it, what did you see?
 
 [01:32:30] Edward A. Dames:  
-Simply nothing. When we, as viewers, attempted to discern this point in time, what was happening? We were on this. We all we could produce in terms of data were that the surroundings, the surface of the Earth, was very, very barren. And whatever this was, it happened to the entire Earth at once, and to all people. But what it was, we couldn't discern. And now we understand why, because whatever it is, it kills you, and in a fashion that we did not understand. We thought our perceptions, the moment that this event occurs, and we're remote viewing through time to this point. I'll tell you timelines later. We're picking up the idea that if our physical selves were standing on the surface of the earth and this event occurred, something would happen to us that we had no experience in whatsoever. I've talked about this before. I could not discern what would be happening to my body if I were at that point in time and in space. I postulated the possibility of a geophysical event, which we finally decided upon. For a while there, we thought it was esoteric or spiritual. We thought we were lifted up to another dimension or something like that. In fact, we are. We're dead.
+Simply nothing. When we, as viewers, attempted to discern this point in time, what was happening? We were on this. We all we could produce in terms of data were that the surroundings, the surface of the Earth, was very, very barren. And whatever this was, it happened to the entire Earth at once, and to all people. But what it was, we couldn't discern. And now we understand why, because whatever it is, it kills you, and in a fashion that we did not understand. We thought our perceptions, the moment that this event occurs, and we're remote viewing through time to this point. I'll tell you timelines later. We're picking up the idea that if our physical selves were standing on the surface of the earth and this event occurred, something would happen to us that we had no experience in whatsoever. I've talked about this before. I could not discern what would be happening to my body if I were at that point in time and in space. I postulated the possibility of a geophysical event, which we finally decided upon. For a while there, we thought it was esoteric or spiritual. We thought we were lifted up to another dimension or something like that.
+
+[01:33:55] Art Bell:  
+Sure.
+
+[01:33:55] Edward A. Dames:  
+In fact, we are. We're dead.
 
 [01:33:58] Art Bell:  
-Well,
+Well, that's-
 
 [01:33:58] Edward A. Dames:  
-That is a doornail.
+Dead as a doornail.
 
-[01:33:58] Art Bell:  
-That is ascension. It is. At least we hope.
+[01:33:59] Art Bell:  
+That is ascension.
+
+[01:34:01] Edward A. Dames:  
+Yes, it is.
+
+[01:34:01] Art Bell:  
+At least we hope.
 
 [01:34:03] Edward A. Dames:  
 And then further work. It was disturbing because the timelines indicated that it was very close indeed. And I thought it would be nice if it weren't on my watch. If it were way out there in the future.
@@ -1352,7 +1364,7 @@ It's going to produce radiation, X-ray and gamma, and I don't know about protons
 Oh my God!
 
 [01:48:24] Edward A. Dames:  
-And there's more. It's it is right around the corner, aren't? That's why I'm saying this. You know, I'm going to have to dig in soon, and I'll tell you what that means.
+And there's more. It's- it is right around the corner, Art. That's why I'm saying this. You know, I'm going to have to dig in soon, and I'll tell you what that means.
 
 [01:48:35] Art Bell:  
 I really, really, really don't like it when my own program scares me. It's been doing that lately because we have had a number of guests who have said roughly thing that that we are now, and this is true, of course. We are entering solar cycle 23, and we are in scientists now believe what's called the rapid ascension phase of solar cycle 23. We have already had a number of ejecta. We've had a number of X-class flares, which are the largest there are. And no matter what a caller argued with me yesterday, I've got several articles here from scientists that believe this is going to be the largest solar active solar cycle in recorded history. I mean, this is mainstream science that's beginning to say this, Ed.
@@ -2144,10 +2156,10 @@ We haven't picked up anything like that, although I'm not writing off the possib
 Why not throw in an asteroid?
 
 [02:54:27] Caller 18 (Dan):  
-Yeah, we got everything you'll happen. I mean,
+Yeah, we got everything else happening.
 
-[02:54:30] Edward A. Dames:  
-You've got to direct that event somehow. And if it is just the grand mind in the universe, the mind of God, if you will, saying do this now, that's one thing. But if it has to be a mechanical, physical event, then you're going to have to do something to induce that kind of a flare and induce it correctly. So I would my postulate would be throwing a big rock at a certain spot and causing a splash that goes in a certain direction towards us.
+[02:54:29] Edward A. Dames:  
+I mean, you've got to, you've got to direct that event somehow. And if it is just the grand mind in the universe, the mind of God, if you will, saying do this now, that's one thing. But if it has to be a mechanical, physical event, then you're going to have to do something to induce that kind of a flare and induce it correctly. So I would my postulate would be throwing a big rock at a certain spot and causing a splash that goes in a certain direction towards us.
 
 [02:55:00] Caller 18 (Dan):  
 All right. The next point I wanted to ask you about, or there's actually two. They're interrelated. The crop circles. Maybe tie it in the crop circles with any of the remote viewing or remote viewed the crop circles to give sort of some backup with that. And then of course, I assume in your remote viewing experience that you made some contact with the ETs, and that's why you started Project Stargate.
@@ -2462,13 +2474,13 @@ Could can we? You know a lot about radio and noise and things like that. You kno
 Sure.
 
 [03:14:22] Caller 24:  
-Okay. Can it's called voice or noise cancellation?
+Okay, can, can-
 
-[03:14:24] Art Bell:  
-Or exactly.
+[03:14:23] Art Bell:  
+It's called voice or noise cancellation.
 
-[03:14:26] Caller 24:  
-Well, can we sort of use that technology to beam some stuff up into HAARP?
+[03:14:25] Caller 24:  
+Or, exactly. Well, can we sort of use that technology to beam some stuff up into HAARP?
 
 [03:14:33] Art Bell:  
 Yeah, it's a it's an interesting question, Ed. Nobody really knows for certain what they're doing with HAARP. We know what their stated goals are, but we don't really know what they're doing with HAARP. And one might imagine they feel they can excite the ionosphere, and actually cause a tremendous effect from a relatively small signal. It's a billion watts. It's actually very big, but compared to the world, it's small. Compared to the ionosphere, it's small, and they could actually start vibratory effect that would affect all of the ionosphere. And you've got to wonder if they're not looking towards some sort of event or protecting from or.
@@ -2552,10 +2564,10 @@ Ah, yes, I've heard of DMSO.
 Okay, what most people don't know about it is it has radio protective properties. And say, for example, if there was a nuclear blast, if you're at the epicenter, you're toast.
 
 [03:19:07] Art Bell:  
-Yeah,
+Yeah, no.
 
 [03:19:07] Caller 26 (David):  
-No. If you're in the fallout area, you would be. You could take a tablespoon of this stuff a day and protect all your cells from radiation poisoning.
+But if you're in the fallout area, you would be. You could take a tablespoon of this stuff a day and protect all your cells from radiation poisoning.
 
 [03:19:16] Art Bell:  
 That really, really is a good point, Ed. In fact, now that I recall, back to the days of nuclear war when we thought it was possible-not that it isn't now-there were things that you could take ahead of exposure to radiation that would help a great deal.

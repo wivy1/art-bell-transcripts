@@ -395,9 +395,21 @@ Yeah, that's what he told my friend Pamela anyway, and Pamela also told me that 
 God, you mentioned that somebody saw the Pope.
 
 [00:57:33] Timothy Good:  
-That George Adamski on Seventh Day, yes.
+That's George Adamski, yes.
+
+[00:57:34] Art Bell:  
+Had an audi- audience with-
+
+[00:57:35] Timothy Good:  
+On several- he had- on several occasions
 
 [00:57:37] Art Bell:  
+Adamski, yes.
+
+[00:57:37] Timothy Good:  
+With-
+
+[00:57:38] Art Bell:  
 Okay, my question, my question, Timothy, is: Did he have a conversation with the Pope about this subject, and if so, what did the Pope say? Do you know offhand?
 
 [00:57:50] Timothy Good:  

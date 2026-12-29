@@ -1304,7 +1304,19 @@ Brad Steiger. Hi, Brad.
 Hi.
 
 [01:27:28] Art Bell:  
-Your latest book is called The Awful Thing in the Attic. God, what a great title. Yeah. It is a compilation, you say, of some of the best of the best.
+Your latest book is called The Awful Thing in the Attic. God, what a great title.
+
+[01:27:33] Brad Steiger:  
+Yeah.
+
+[01:27:34] Art Bell:  
+It is a compilation, you say, of
+
+[01:27:36] Brad Steiger:  
+Yes.
+
+[01:27:36] Art Bell:  
+some of the best of the best.
 
 [01:27:38] Brad Steiger:  
 Yeah, some of the things we've been talking about tonight.

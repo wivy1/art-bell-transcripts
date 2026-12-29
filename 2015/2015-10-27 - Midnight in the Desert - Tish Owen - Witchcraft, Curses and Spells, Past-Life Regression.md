@@ -1733,13 +1733,19 @@ And my husband was the original editor. He actually did it on mimeograph back in
 The Green Egg. What is that anyway? It's a publication, right?
 
 [01:32:37] Tish Owen:  
-It's a publication. It was a magazine. It's the oldest one.
+It's a, it's a publication. It's a pagan magazine. It's the oldest one.
 
 [01:32:41] Caller 4 (Joy):  
 The oldest one that ever existed.
 
 [01:32:43] Tish Owen:  
-That ever existed.
+That ever-
+
+[01:32:43] Art Bell:  
+Really?
+
+[01:32:43] Tish Owen:  
+Existed.
 
 [01:32:44] Art Bell:  
 Really?
@@ -2847,10 +2853,16 @@ Kind of fun.
 I said it kind of flip, but I didn't mean it that way. But it's kind of it's cool.
 
 [02:20:32] Art Bell:  
-All right, we're so out of time. One quick question from Portland, Oregon. I'm sorry, all the people waiting that don't-
+All right, we're so out of time. One quick question from Portland, Oregon. I'm sorry, all the people waiting that aren't gonna make it.
 
-[02:20:38] Caller 17:  
-Yes. Yes. I have a neighbor who I've lived where I live for six years. This woman has been obsessed. She lives right below me.
+[02:20:37] Caller 17:  
+Yes.
+
+[02:20:38] Art Bell:  
+Yes.
+
+[02:20:39] Caller 17:  
+I have a neighbor who- I've lived where I live for six years. This woman has been obsessed. She lives right below me.
 
 [02:20:48] Art Bell:  
 Yes,

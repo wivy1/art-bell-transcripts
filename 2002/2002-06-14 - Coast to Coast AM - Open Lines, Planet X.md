@@ -29,7 +29,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 Do we live in an upside down world or what? I mean, it's just not a safe place these days, is it? I mean, here we have ah certain people trying to kill us, you know, with atomic energy, radiation. Right? They're trying to kill us. They're going to explode a dirty bomb or a real atomic bomb or a suitcase bomb, or you know, it's going to be Captain Trips or who? Who the hell knows? These days we're threatened with everything, right? We really are, and then we might kill ourselves with our own radiation, we're having earthquakes in the geologically safe place. They say they're going to store this stuff for tens of thousands of years, and then, of course, can transport across the whole U.S. And then Planet X. Now, of course, this this could certainly render relatively moot the entire nuclear question. Only good thing about Planet X: everybody'd suck it up for a while. If they came to believe that this planet was about to kill 9 out of 10 people on Earth, they'd all suck it up pretty quickly, I suppose. And they'd have something to worry about more than America. We'd have plenty to worry about. And you know, that's my question again. I'm saying this again. I don't necessarily believe any of this is true, but I've had very interesting guests who think it certainly is true and is coming in 2003. That's soon. How would you spend if you knew it for sure your last three months? How would you spend that time? What would you do? And I'm trying to elicit. I want a really honest answer, if possible. Most people probably say, "Well, you know, I'd be with my family." Well, I would, and I'd probably be here too, talking that baby in. Do you believe this? All this Planet X stuff? Do you believe it? I don't know. You know, I get really articulate guests like Nancy Lieder, and on those nights I worry when I read emails like I just read you. I worry, and so if it were true, I think it's. I just don't think they'd tell us. Number one, not until we found out on our own, they wouldn't tell us. Look what it would do. No, they wouldn't tell us. I mean, they barely tell us about nuclear accidents. They wouldn't tell us about something of this magnitude. So, you know, you never know. Let me give you a couple of computer responses, okay? Victor in Memphis, Tennessee, says, "I think the whole Planet X stuff is a bunch of hooey." Maybe. That's one. Let's see. I William and oh Sean in Michigan says, "I would rape and pillage." Look out for Sean. Then there's William in Portland who says, "I think that our glorious leaders will deny Planet X right up to where they wave goodbye from the closing bunker doors to the underground bunkers that we paid for with our tax dollars." Clayton in Galena Park, Texas. Art, could Planet X be what the Catholic Church is keeping from us? Well, they do have an observatory. You know, they plowed through some environmental regulations to get one down in Arizona. They're in a hurry to look for something or another. And so we begin. First-time caller line, you're on the air. Good evening or morning or something.
 
 [00:25:33] Caller 1 (Sean):  
-Good morning, Hugh. How are you today?
+Good morning to you. How are you today?
 
 [00:25:35] Art Bell:  
 Just fine, sir. Where are you?
@@ -67,8 +67,11 @@ Okay, so would you regard this that way? About
 [00:26:34] Caller 1 (Sean):  
 Well, now seeing something gradually approaching over a period of three months, that can change one's mind very quickly.
 
+[00:26:43] Art Bell:  
+Uh-huh.
+
 [00:26:44] Caller 1 (Sean):  
-Huh. So I would think that I would probably make the attempt for me and my children to try and survive. I don't know what our chances would be. I don't even know if they exist. But I would probably make the attempt.
+So I would think that I would probably make the attempt for me and my children to try and survive. I don't know what our chances would be. I don't even know if they exist. But I would probably make the attempt.
 
 [00:26:58] Art Bell:  
 You know, I think I would too. I think I'd probably be here every night, talking this baby in. But I'd also have my contractor out there with a backhoe digging a big hole.
@@ -353,7 +356,7 @@ So what? They can spend it after the end of the world.
 Well, you know they've got the bunkers. We're going to be talking about survival afterwards.
 
 [00:37:55] Art Bell:  
-Yeah, well, I suppose. But I do you think paper money would be the thing that would get you stuff after something like that, or do you think generators and O.G. Let's think. What would be valuable after an event of that sort? Generators would be a big item. Generators, exactly. You know, other things, but paper money. I don't know.
+Yeah, well, I suppose. But I do you think paper money would be the thing that would get you stuff after something like that, or do you think generators and, oh gee, let's think. What would be valuable after an event of that sort? Generators would be a big item. Generators, exactly. You know, other things, but paper money. I don't know.
 
 [00:38:18] Caller 5:  
 They're going to have time to convert that to whatever they need to survive.
@@ -592,8 +595,11 @@ Well, certainly with respect to what he said, that does not fit what the church 
 [00:53:42] Caller 9 (Cheryl):  
 And his level of integrity was such that I would come far closer to believing him than the release that was given out by the general general announcement.
 
-[00:53:50] Caller 9 (Cheryl):  
-Well, thanks, Art.
+[00:53:51] Art Bell:  
+Well-
+
+[00:53:51] Caller 9 (Cheryl):  
+Thank- thanks, Art.
 
 [00:53:52] Art Bell:  
 You're very welcome, and take care. So you know properly. I I think properly. She says she'd volunteer to be one of the loose women. Well, okay, if that'd get you in the bunker and get you to the other side, then I suppose why not, eh? But the other response I got, I thought perhaps was better that there are plenty of loose women with big brains as well. What an interesting group of responses so far. West of the Rockies, you're on the air. Hello.
@@ -1724,9 +1730,12 @@ Yeah.
 Which means they're going to have to nuke any population center over 50,000 in order to maintain control of the bunkers.
 
 [01:32:38] Art Bell:  
-Do you think that they would honestly go that far? In other words, yeah, I understand. In other words, the bunkers would be under siege at the end, right? And you think both military and civilian?
+Do you think that they would honestly go that far? In other words, yeah, I understand. In other words, the bunkers would be under siege at the end, right? And you think-
 
-[01:32:50] Caller 22 (Steve):  
+[01:32:48] Caller 22 (Steve):  
+By both military and civilian.
+
+[01:32:50] Art Bell:  
 No doubt about it. And so they would have to be. They'd have to have the bigger guns.
 
 [01:32:54] Caller 22 (Steve):  
@@ -3308,14 +3317,11 @@ Maybe put a big boulder in front of their door or something?
 [02:37:45] Caller 38 (Kathy):  
 Yeah, that would probably work. I'd try to convince my family first of all that it was real. If I became convinced, give them the option to join my husband and myself out on the 10 acres we own on pretty high ground in Missouri to try to survive the situation. Probably the next thing I do is try to find David in Bullhead City and take him out. And
 
-[02:38:09] Art Bell:  
-Before David
-
 [02:38:11] Caller 38 (Kathy):  
-And
+And, um, the other thing-
 
-[02:38:14] Art Bell:  
-David and Bullhead found you,
+[02:38:12] Art Bell:  
+Before, be- before David in Bullhead found you.
 
 [02:38:17] Caller 38 (Kathy):  
 Yeah, and the other thing I really liked what you said about the comparison, the Captain Trips to Stephen King's The Stand.
