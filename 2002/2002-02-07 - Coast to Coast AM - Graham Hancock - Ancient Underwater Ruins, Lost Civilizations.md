@@ -1955,10 +1955,22 @@ Yeah, and I was wondering how that might relate to your the overall scheme of yo
 It relates very closely to it. When you talk about rising sea levels, obviously they have to rise because water is pouring into the sea. And the reason, what happened when the ice caps at the end of the ice age melted? First off, let's take a step back. When we talk about these ice caps that covered North America and Northern Europe. These things were 2 miles thick, and they covered millions of square miles. Now you're looking at just an enormous amount of ice. All that ice was formed by water that had come out of the sea. So when the ice melted, it all had to go back into the sea. And what happened was, this did not happen gradually. The ice would melt at a regular rate, but it would form huge lakes on the ice cap itself, enormous lakes, which gradually filled up with meltwater and were sealed off from the sea by a plug of ice. When that plug of ice, when that wall of ice broke, as it inevitably and eventually would, then all the water that had been stored up for maybe two or three thousand years before in a glacial lake, all of it would flush out into the ocean like a toilet flushing in one huge event, and the flooding from Glacial Lake Missoula, which happened more than once, is exactly an example of that. You're looking at massive waves of water. Some of the calculations show waves 1,000 feet high, tearing down the ice caps. So you're looking not only at the sea level rising and immersing coastlines, but also terrifying events on land itself as these ice caps broke down.
 
 [02:58:13] Art Bell:  
-Thousand foot wave. Yeah. Yes. That's something to think about, isn't it?
+Thousand foot wave. Now-
+
+[02:58:14] Graham Hancock:  
+Yes.
+
+[02:58:15] Art Bell:  
+That's something to think about, isn't it?
 
 [02:58:17] Graham Hancock:  
-Mm-hmm. It's something to think about, and it should remind us that these floods were coming off the land into the sea as well as from the sea onto the land.
+Mm-hmm.
+
+[02:58:18] Art Bell:  
+And-
+
+[02:58:18] Graham Hancock:  
+It's something to think about, and it should remind us that these floods were coming off the land into the sea as well as from the sea onto the land.
 
 [02:58:25] Art Bell:  
 Hey, hey, hey! First-time caller line. You're on the air with Graham Hancock. Hello.

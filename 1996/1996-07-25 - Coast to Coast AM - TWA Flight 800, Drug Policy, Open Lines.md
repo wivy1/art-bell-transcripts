@@ -504,10 +504,16 @@ Bill Clinton's case, it was. I mean, come on. I didn't inhale. You know, I took 
 All he was saying is that he didn't. All Clinton was saying is that he didn't know how to smoke marijuana, which is absolutely which is absolutely accurate. A lot of people, when they when I know when I tried to smoke a cigarette for the first time, I don't smoke now, but when I tried to smoke a cigarette, I couldn't do it. I was choking; it's coming out my nose and everything. So, you know,
 
 [00:36:40] Art Bell:  
-That is absolutely no surprise. Wait a minute now. This is the Bill Clinton that must wander out outside the White House to smoke his occasional Stogies. Same Bill Clinton,
+That is absolutely no surprise. Wait a minute now. This is the Bill Clinton that must wander out outside the White House to smoke his occasional Stogies. Same Bill Clinton, right?
 
 [00:36:51] Caller 5 (Charlie Liberal):  
-Right? Well, it's just a bunch of personal lies that the Republicans are doing to dissuade us from the fact that they simply have are not doing anything for the American people. I say one thing lastly on welfare. Yeah, Bill Clinton's going to sign this cold-hearted attack on kids.
+Well, it's just a bunch of personal lies
+
+[00:36:53] Art Bell:  
+Doesn't know how to smoke, huh?
+
+[00:36:55] Caller 5 (Charlie Liberal):  
+that the Republicans are doing to dissuade us from the fact that they simply have are not doing anything for the American people. I say one thing lastly on welfare. Yeah, Bill Clinton's going to sign this cold-hearted attack on kids.
 
 [00:37:09] Art Bell:  
 He is.
@@ -3512,10 +3518,16 @@ For heaven's sakes. For heaven's sakes. Well, I called to talk about the Washing
 Ah, the Washington Dog and Pony Show. What fun! All right, let's hear it.
 
 [02:32:19] Caller 40:  
-Do you think it really makes much difference who gets elected, either party, anymore? Not, not a great deal. Well, I really don't either.
+Do you think it really makes much difference who gets elected, either party, anymore?
+
+[02:32:23] Art Bell:  
+Not a, not a great deal.
+
+[02:32:26] Caller 40:  
+Well, I really don't either.
 
 [02:32:27] Art Bell:  
-Now, wait. Let me rephrase that. At the presidential level, with the two candidates' main ones way of running, not a great deal.
+Now, wait. Let me rephrase that. At the presidential level, with the two candidates, main ones we have running, not a great deal.
 
 [02:32:34] Caller 40:  
 No, I don't think so either. It should have been a clue to everybody in the country when Mary Magdalene married James Carville after you know the last election that somebody was getting in whatever.
@@ -4214,7 +4226,13 @@ Thank. Pardon me. About the death penalty.
 Yes.
 
 [02:57:27] Caller 47:  
-It just doesn't seem right. To to what? To to force people to make a decision about. You know, it's like two wrongs do not make a right. It just is unfathomable to me that we can, you know.
+It just doesn't seem right.
+
+[02:57:30] Art Bell:  
+To, to, to what?
+
+[02:57:31] Caller 47:  
+I just, you know, to, to force people to make a decision about. You know, it's like two wrongs do not make a right. It just is unfathomable to me that we can, you know.
 
 [02:57:47] Art Bell:  
 Oh, you're against the death penalty.
@@ -4250,13 +4268,13 @@ Definitely.
 Yes.
 
 [02:58:52] Caller 47:  
-And what about the different degrees of? Well,
+And what about the different degrees of, of-
 
 [02:58:58] Art Bell:  
-That's why we have different degrees. If you take
+Well, that's why we have different degrees. If you take life-
 
 [02:59:00] Caller 47:  
-Life accidental, like
+Accidental, like
 
 [02:59:02] Art Bell:  
 Yeah, yeah, then it's man. It's called manslaughter.

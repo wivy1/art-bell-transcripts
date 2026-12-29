@@ -1715,10 +1715,10 @@ That's right. Yeah, but nevertheless, the all of the clinical studies to date th
 Why does it work?
 
 [01:57:14] Dean Radin:  
-Well, it's the issue of mechanism, and that's one of the reasons why the National Institutes of Health is now funding some of these studies to specifically look at both the clinical efficacy, does it work, and the second question, why does it work?
+Well, it's the issue of mechanism, and that's one of the reasons why the National Institutes of Health is now funding some of these studies to specifically look at both the clinical efficacy, does it work, and the second question, why does it work? So-
 
 [01:57:29] Art Bell:  
-So, presumably, if we follow our earlier discussion, if you can heal somebody or contribute to the healing of somebody, conversely, why couldn't you make somebody sick?
+Then, presumably, if we follow our earlier discussion, if you can heal somebody or contribute to the healing of somebody, conversely, why couldn't you make somebody sick?
 
 [01:57:44] Dean Radin:  
 Well, why not? Indeed, there doesn't seem to be any clear reason at this point why you couldn't push somebody's physiology in one direction or the other.
@@ -1745,7 +1745,13 @@ Well, obviously, if I had been approached, I couldn't talk about it. The fact is
 Oh,
 
 [02:00:31] Dean Radin:  
-But it's you have another difficult paradox to deal with. If there was interest, and there ought to be, because remote viewing is useful to a limited extent, but nevertheless useful for counterterrorism and other things.
+But it's you have another difficult paradox to deal with. If there was interest, and there ought to be, because remote viewing is useful to a limited extent, but nevertheless useful
+
+[02:00:46] Art Bell:  
+Mm-hmm.
+
+[02:00:47] Dean Radin:  
+for counterterrorism and other things.
 
 [02:00:49] Art Bell:  
 Yes.

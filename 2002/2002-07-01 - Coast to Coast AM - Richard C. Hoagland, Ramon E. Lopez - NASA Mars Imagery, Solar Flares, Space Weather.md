@@ -998,7 +998,13 @@ That's correct.
 All right now, all right, a few things there. Our magnetic field has been doing some interesting wandering lately. I mean, serious wandering. In fact, I saw a story that said, if it continues to wander as it is now, it's going to be well into Russia in the next fifty or hundred years or something.
 
 [01:11:28] Ramon E. Lopez:  
-That could very well be. I haven't kept track of exactly where the North Magnetic Pole is these days, but it's moving. I do know that it is wandering, and the Earth's field is also weakening.
+That could very well be. I haven't kept track of exactly where the North Magnetic Pole is these days, but-
+
+[01:11:33] Art Bell:  
+It's moving.
+
+[01:11:34] Ramon E. Lopez:  
+I do know that it is wandering, and the Earth's field is also weakening.
 
 [01:11:37] Art Bell:  
 Yeah, that's right. So, there are even scientists who say it's possible that we could go through a pole reversal, or we could go into a period where there would be no magnetic field prior to some sort of reversal or change. That's possible?
@@ -1516,14 +1522,17 @@ Well, we don't have kings, but we had Ronald Reagan, and he and his wife used to
 [01:55:36] Ramon E. Lopez:  
 Yes, I'm aware of that.
 
-[01:55:37] Ramon E. Lopez:  
+[01:55:37] Art Bell:  
 Uh huh.
 
+[01:55:38] Ramon E. Lopez:  
+Yeah.
+
 [01:55:38] Art Bell:  
-So, you know, maybe maybe it's all bunk, maybe it's all baloney, but maybe also.
+So, you know, maybe maybe it's all bunk, maybe it's all baloney, but maybe there's also s-
 
 [01:55:44] Ramon E. Lopez:  
-I would say that there is no scientific basis in astrology. The motion of these heavenly bodies do not influence us in the way that astrology would argue. I would say that yes, there's a lot of cultural and psychological impact of things all around us in our environment, but cause and effect-that's a different story.
+Yeah, I would say that there is no scientific basis in astrology. The motion of these heavenly bodies do not influence us in the way that astrology would argue. I would say that yes, there's a lot of cultural and psychological impact of things all around us in our environment, but cause and effect-that's a different story.
 
 [01:56:08] Art Bell:  
 Well, then, then okay, fine. Let's move on to the moon then, because there's something a little closer we can talk about now. I've been in talk radio all my adult life, 30, 40 years. What I don't even want to think about it right now. 35 years, God, long time. I can tell you that when there's a full moon, there's no question. I can plan on it, Doctor. I can plan on it if I want to do a wild, outrageous, open line show. All I've got to do is plan it around a full moon, and I do, and it works. And emergency rooms can tell you, and police forces, police, cops on the beat can tell you, dispatchers. I was one of those for a while. Can tell you. Anybody who deals with the public, in fact, can tell you when there's a full moon, people act differently. Now you're going to say there's no scientific basis for something like that, right?
@@ -1541,7 +1550,13 @@ Remember that certain cycles, such as the lunar cycle and the diurnal cycle (day
 So then you don't dispute things like when people say there are more babies born at full moons. You don't dispute that sort of thing.
 
 [01:57:54] Ramon E. Lopez:  
-I do not know of any clear statistical evidence that that is the case. I would not dismiss that out of hand, however, without evidence to the contrary.
+I do not know of any clear statistical evidence that that is the case.
+
+[01:57:59] Art Bell:  
+Ah.
+
+[01:57:59] Ramon E. Lopez:  
+I would not dismiss that out of hand, however, without evidence to the contrary.
 
 [01:58:06] Art Bell:  
 Well, then, then with respect to what the police would tell you, the cop on the beat would tell you, you say there probably is something to that.
@@ -1906,41 +1921,47 @@ Or changing electric fields in space and time, and that is independent of the si
 [02:25:31] Art Bell:  
 Okay. East of the Rockies, you're on the air with Dr. Lopez. Hello.
 
-[02:25:35] Caller 3:  
+[02:25:35] Caller 3 (Tim):  
 Hi, Art.
 
-[02:25:36] Ramon E. Lopez:  
+[02:25:36] Art Bell:  
 Hello.
 
-[02:25:37] Caller 3:  
+[02:25:37] Caller 3 (Tim):  
 How are you?
 
 [02:25:37] Art Bell:  
 Okay. Go right ahead, sir.
 
-[02:25:39] Caller 3:  
-I'm in St. Louis.
+[02:25:39] Caller 3 (Tim):  
+Tim in St. Louis.
 
 [02:25:40] Art Bell:  
 Yes.
 
-[02:25:40] Caller 3:  
-Hi, Dr. Lopez. I wondered if it's true that it takes 1 million years for energy to go from the core before it leaves the surface of the sun. And I had another question.
+[02:25:40] Caller 3 (Tim):  
+Hi, Dr. Lopez.
+
+[02:25:42] Ramon E. Lopez:  
+Hi.
+
+[02:25:42] Caller 3 (Tim):  
+I wondered if it's true that it takes 1 million years for energy to go from the core before it leaves the surface of the sun. And I had another question.
 
 [02:25:54] Ramon E. Lopez:  
 Yeah, the million-year number is probably the most widely accepted number. There was a paper a few years ago that argued that it was much shorter, like maybe fifty or hundred thousand years. But I think that most solar scientists are sticking with the million-year number at this point.
 
-[02:26:10] Caller 3:  
+[02:26:10] Caller 3 (Tim):  
 That's kind of amazing.
 
 [02:26:11] Art Bell:  
 It is. Your other question?
 
-[02:26:15] Caller 3:  
-They know why, if the surface is only 8,000 degrees, why the corona is 1 million degrees or whatever it is?
+[02:26:15] Caller 3 (Tim):  
+If they know why, if the surface is only 8,000 degrees, why the corona is 1 million degrees or whatever it is?
 
 [02:26:23] Art Bell:  
-Good. If you hadn't asked that, I would have called her. Thank you. Yes, I've been. That just puzzles the heck out of me too, doctor.
+Good. If you hadn't asked that, I would have, caller. Thank you. Yes, I've been. That just puzzles the heck out of me too, doctor.
 
 [02:26:29] Ramon E. Lopez:  
 Oh, it puzzled scientists for a long time. In fact, when the first coronal observations were made, suggesting that the corona was really that hot, people didn't believe it because how can you start, you know, get get the atmosphere to 1 million degrees when the surface is only 6,000 degrees? And this is all in Kelvin.

@@ -2486,13 +2486,28 @@ You're in Utah. Have you ever tried going into California, into the gold camp co
 We have so many places that we want to go.
 
 [02:45:56] Caller 11:  
-I would think that if you're in Utah, that would be a place that would be fairly accessible. Not too far away from you. In the foothills of California, where a lot of the gold camps were, there were a lot of tragedies.
+I would think that if you're in Utah, that would be a place that would be fairly accessible. Not too far away from you.
+
+[02:46:02] Barbara McBeath:  
+Yeah.
+
+[02:46:02] Caller 11:  
+In the foothills of California, where a lot of the gold camps were, there were a lot of tragedies, and
 
 [02:46:06] Barbara McBeath:  
-Oh, I know. A lot of the cemeteries there are quite old.
+Oh, I know.
+
+[02:46:07] Caller 11:  
+A lot of the cemeteries there are quite old.
 
 [02:46:09] Barbara McBeath:  
-Yes, we have areas like that around here where we're at also, but there are so many locations that we would love to get to.
+Yes, we have areas like that around here where we're at also,
+
+[02:46:14] Caller 11:  
+Yeah.
+
+[02:46:14] Barbara McBeath:  
+But there are so many locations that we would love to get to.
 
 [02:46:18] Caller 11:  
 Do you try mostly to go to older cemeteries?
@@ -2621,7 +2636,7 @@ Oh, just great way to drive through the barren Georgia countryside.
 Oh yeah.
 
 [02:49:50] Art Bell:  
-Middle of the
+Middle of the night.
 
 [02:49:50] Caller 13:  
 Anyway, I've got plans on getting me a tape recorder and actually trying this myself. But I was curious. In one of the earlier playbacks, you had they your guest. One of the comments was that this is a point where Roger got grabbed. Have they actually had physical encounters with spirits while they were doing things like this, or entities?
@@ -2642,13 +2657,19 @@ Yeah.
 And as I've mentioned before, I've been I was slapped in that same cemetery. Just kind of slapped on my wrist.
 
 [02:50:41] Barbara McBeath:  
-I've also stood there, Jenny, our other member. She has beautiful long black hair, and she I watched her hair get lifted up right in the middle of her head in the back. It lifted up like somebody would lift her hair up.
+I've also stood there, Jenny, our other member. She has beautiful long black hair, and she I watched her hair get lifted up right in the middle of her head in the back.
+
+[02:50:55] Caller 13:  
+Yeah.
+
+[02:50:55] Barbara McBeath:  
+It lifted up like somebody would lift her hair up.
 
 [02:50:59] Caller 13:  
-Golly.
+Golly. That's just unreal.
 
 [02:51:00] Barbara McBeath:  
-That's just unreal. We've had many, many encounters with them, physical encounters.
+We've had many, many encounters with them, physical encounters.
 
 [02:51:06] Art Bell:  
 Pay attention, pay attention to the road, sir.

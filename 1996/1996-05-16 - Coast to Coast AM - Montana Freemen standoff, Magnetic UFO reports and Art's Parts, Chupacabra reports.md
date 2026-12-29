@@ -2836,7 +2836,19 @@ Wonderful, Art. Ah, this is David in Port Townsend, Washington.
 Well, all right.
 
 [03:11:53] Caller 48 (David):  
-All these people talking about the government this, government that. What about the marijuana prohibition? What about it? Well, what is it? Half the people. Well, is what is it? 1 million people in jail.
+All these people talking about the government this, government that. What about the marijuana prohibition?
+
+[03:11:59] Art Bell:  
+What-
+
+[03:11:59] Caller 48 (David):  
+They've-
+
+[03:12:00] Art Bell:  
+What about it?
+
+[03:12:01] Caller 48 (David):  
+Well, what is it? Half the people. Well, is what is it? 1 million people in jail.
 
 [03:12:07] Art Bell:  
 Listen, they're not all in jail for marijuana. Oh, no time left. The show is over. Say good night, America.

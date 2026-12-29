@@ -900,7 +900,7 @@ And it's so obvious. Every person I've shown this really good quality copy I hav
 Yes, it is.
 
 [01:12:49] David B. Sereda:  
-And it's an argument. It's an enormous argument.
+And it's an argument. It's an enormous argument. When -
 
 [01:12:55] Art Bell:  
 All right, well, when you go to NASA, for example, Oberg, he's not here yet to be chirping away at you. But if you were to ask Oberg, what these were, what these are that you've got, the photographs you've got, what would he say, do you think?
@@ -1139,7 +1139,13 @@ Unbelievable what we're doing. All right, well,
 I think these extraterrestrials are showing many benevolent signs, including what I believe is a signal pointing towards zero point energy.
 
 [01:37:44] Art Bell:  
-Which, to some degree, was what the tether experiment was all about. I'm curious, David, with the incredible results they had of that tether experiment. The unusual results. They should have been so puzzled that we would have by now done some another experiment, done something else. Why did that not propel NASA into almost immediately trying something else?
+Which, to some degree, was what the tether experiment was all about.
+
+[01:37:48] David B. Sereda:  
+Yeah.
+
+[01:37:48] Art Bell:  
+I'm curious, David, with the incredible results they had of that tether experiment. The unusual results. They should have been so puzzled that we would have by now done some another experiment, done something else. Why did that not propel NASA into almost immediately trying something else?
 
 [01:38:08] David B. Sereda:  
 Well, they did. In 1996, NASA opened up the Breakthrough Propulsion Physics Program in Ohio, with a with the whole goal of literally finding beyond light speed propulsion systems, zero point energy research, all headed by a 39-year-old physicist named Marc Millis. And was that a coincidence? Franklin Chang-Diaz, a physicist who was aboard STS-75, he became. This was in Popular Science, November 1989… 1999. Franklin Chang-Diaz, who is a physicist, Costa Rican born American physicist, suddenly develops a new pulsed plasma magnetic rocket called VASIMR for NASA. He becomes the head of the Advanced Space Propulsion Laboratory in Houston.

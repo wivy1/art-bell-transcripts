@@ -80,7 +80,13 @@ Right.
 All right. So out of was were there other cars on the road?
 
 [00:02:53] Caller 1 (Rob):  
-No, there was nobody else on the road. That's normal for up there because there's hardly any people up there. It's not very populated, you know.
+No.
+
+[00:02:54] Art Bell:  
+No.
+
+[00:02:54] Caller 1 (Rob):  
+There was nobody else on the road. That's normal for up there because there's hardly any people up there. It's not very populated, you know.
 
 [00:03:03] Art Bell:  
 Okay, who was driving, Will?
@@ -763,8 +769,8 @@ Hi, Art.
 [00:27:55] Art Bell:  
 Hi. Turn your radio off for me, please.
 
-[00:27:58] Caller 2 (Frances):  
-Frances and Trekkie.
+[00:27:57] Caller 2 (Frances):  
+There. Frances in Truckee.
 
 [00:27:59] Art Bell:  
 Hello, Frances.
@@ -1196,13 +1202,13 @@ Okay, and what? And then one more thing.
 I'm going. I'm going to go and watch the launch.
 
 [00:40:15] Caller 7:  
-Or are you?
+Oh, are you?
 
 [00:40:16] Art Bell:  
-Or the detonation, whichever. It turns out. Okay,
+Or the detonation, whichever it turns out to be.
 
 [00:40:19] Caller 7:  
-What about the guy that with the time machine?
+Okay, what about the guy that with the time machine?
 
 [00:40:23] Art Bell:  
 Oh, which guy? I've had a lot of guys with time machine.
@@ -2090,10 +2096,16 @@ And it'll show footage of a one trial experiment we did between Deepak as the se
 Oh, really?
 
 [01:38:54] Marilyn Schlitz:  
-And we got significant results. We got an independently significant trial, which is unusual. So it's fun. So stay tuned. ABC is interested. Okay.
+And we got significant results. We got an independently significant trial, which is unusual. So it was fun. So stay tuned. ABC is interested.
 
 [01:39:04] Art Bell:  
-Well, that's great. That's can you should receive, I guess. How do you think it will affect the psyche of the average American if they really begin to understand that there really is something to all of this? I mean, it would have an effect, social effect, wouldn't it?
+Okay. Well, that's great.
+
+[01:39:05] Marilyn Schlitz:  
+So-
+
+[01:39:06] Art Bell:  
+Ask and ye shall receive, I guess. How do you think it will affect the psyche of the average American if they really begin to understand that there really is something to all of this? I mean, it would have an effect, social effect, wouldn't it?
 
 [01:39:21] Marilyn Schlitz:  
 Yeah, that's a really good question. Sure, you have thoughts about that too. I think that it has both good and bad potentials. But if I think about what the implications of it are, this issue of objectivity, I think, is central. We assume separation. We assume that we are somehow not part of. But if our consciousness is really part of the physical world, then this suggests that we aren't isolated beings, but that we're all part of a big web of life. And to participate in that more consciously seems to me to be a way in which to get around a lot of the environmental problems. And I would say every social problem that we have is due to the fact that we are disconnected.
@@ -2339,10 +2351,22 @@ And I'm listening through headphones to a person in another room who's describin
 And.
 
 [01:59:36] Marilyn Schlitz:  
-And it happened to be one of the drama students, and he said, "Red, red, red. I see red." And then he said he saw a sun, and he saw smoke, and then just at the moment when I was watching the video clip of the lizard, this guy said, "I see a lizard opening and closing its mouth."
+And it happened to be one of the drama students, and he said, "Red, red, red. I see red." And then he said he saw a sun, and he saw smoke, and then just at the moment when I was watching the video clip of the lizard,
 
-[01:59:55] Marilyn Schlitz:  
+[01:59:51] Art Bell:  
+Uh-huh.
+
+[01:59:51] Marilyn Schlitz:  
+This guy said, "I see a lizard opening and closing its mouth."
+
+[01:59:55] Art Bell:  
+Oh, ho, ho!
+
+[01:59:56] Marilyn Schlitz:  
 Talk about goosebumps up the back of the neck.
+
+[01:59:57] Art Bell:  
+Oh, brother.
 
 [01:59:59] Marilyn Schlitz:  
 And we saw that happen to a statistically significant extent. You would expect a quarter of the time things to be right. 50% of the time, we got direct hits in that experiment.
@@ -2935,8 +2959,11 @@ You're sweet. Wildcard line, you're on the air with Dr. Schlitz. Good morning.
 [02:38:05] Caller 14:  
 Hi. Good morning. Is it Art and Marilyn?
 
+[02:38:07] Art Bell:  
+Yes.
+
 [02:38:07] Marilyn Schlitz:  
-Yes. Is a woman out there?
+Ah, there's a woman out there!
 
 [02:38:09] Caller 14:  
 Oh, hi. Yes, there is. Hi. I was listening to you, and I was interested because in my background, my mother and I, my family used to talk about ESP, and we didn't consider it anything that was terribly abnormal. We sort of, it was sort of just part of our life. She talked about things that had happened in her family, and but anyway, as an experiment, my mom, even though they were poor, our family was poor. Things would come to them if they needed it, almost magically. So I remember, as a young girl, my mother would, she'd say, "Let's do an experiment." And for instance, my little brother really wanted a rocking horse, so my mother said, "Concentrate, let's concentrate everybody on a rocking horse." And to make a long story short, we got a call from a distant aunt that said, you know, somebody was going to be throwing out a rocking horse, and did we have any use for it? And that was sort of the thing that would happen when I was younger. So I grew up with it. Then I had my own children, and I would sometimes, when they were younger, I would lie in bed with them, and I would say, "I'm thinking of something," and I would ask them if they could see what I was thinking of, and often they would get it right on target. And with my son, we were listening to music, and I said, you know, listen to the music, and then I gave him a pencil, and I said, "Draw what you're thinking, you know, just draw whatever you think of when you hear this music." And by gum, he and I both drew. It was a staircase with a stick figure on it. It was almost identical, and I, you know, I kept the paper, and so things like that have just always happened to me. And I've always felt, am I rambling too much?

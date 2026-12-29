@@ -642,7 +642,13 @@ That was the trip. That her subconscious mind taking that literally.
 Got you.
 
 [00:53:53] Brian L. Weiss:  
-That's when it went back 4,000 years, because one of her symptoms was a fear of gagging or choking, and also a fear of water, and that's what her mind chose to focus upon. So when she drowned in that ancient lifetime, that caused the fear of gagging or choking because it disappeared after she had the memory, and so that was the key. That instruction.
+That's when it went back 4,000 years, because one of her symptoms was a fear of gagging or choking, and also a fear of water, and that's what her mind chose to focus upon. So when she drowned in that ancient lifetime, that caused the fear of gagging or choking because it disappeared after she had the memory, and so that was the key.
+
+[00:54:16] Art Bell:  
+Huh.
+
+[00:54:17] Brian L. Weiss:  
+That instruction.
 
 [00:54:17] Art Bell:  
 So she just - yeah, she just followed the instruction, and since the primary cause of her current problem wasn't in this lifetime, away she went.

@@ -3432,10 +3432,10 @@ Hi, Dana.
 Hey, it's a comment and a question. The comment was, I'm real jealous that you've gotten to see a UFO up close. I've seen several things over the years, but they were way up high, and I've always wanted to see one up close, so I'm jealous. And the question is, do you plan on having David John Oates on any time in the near future? I love it when you interview him.
 
 [02:11:08] Art Bell:  
-Do you? Fascinating.
+Do you?
 
-[02:11:09] Caller 48 (Dana):  
-Oh yeah.
+[02:11:08] Caller 48 (Dana):  
+Fascina- Oh yeah.
 
 [02:11:09] Art Bell:  
 Reverse speech.
@@ -3443,8 +3443,11 @@ Reverse speech.
 [02:11:11] Caller 48 (Dana):  
 Oh man, I think it's great stuff.
 
+[02:11:13] Art Bell:  
+Well-
+
 [02:11:13] Caller 48 (Dana):  
-Well, I can't wait to get my money together to get one of his machines.
+I can't wait to get my money together to get one of his machines.
 
 [02:11:15] Art Bell:  
 What I do is I give him enough time to get lots of new material. My guess would be that he's doing reversals as we speak on Courtney.
@@ -3912,12 +3915,9 @@ And only on two occasions did I see someone who was in army uniform in the house
 Well, I don't know what to tell you. That's one of those great stories that we'll just have to hang. And we have a lot of guests that respond to that sort of thing. So next time we have one, by all means, call. In the meantime, weird. East of the Rockies, you're on the air. Hi.
 
 [02:31:28] Caller 55 (Will):  
-Good morning. Will, Madison, Wisconsin. Listening to WLS.
+Good morning. Will, Madison, Wisconsin. Listening to WLS. How are you this morning?
 
-[02:31:33] Art Bell:  
-How are you this morning?
-
-[02:31:34] Caller 55 (Will):  
+[02:31:34] Art Bell:  
 Yes, sir. I'm just fine.
 
 [02:31:36] Caller 55 (Will):  
@@ -4696,6 +4696,9 @@ Yes, otherwise, I believe, known as zero-point energy.
 [02:59:07] Caller 63 (Rick):  
 Yes, but this is a little different, and they're extending it into many other fields.
 
+[02:59:13] Art Bell:  
+I-
+
 [02:59:13] Caller 63 (Rick):  
 I can send this to you.
 
@@ -5125,6 +5128,9 @@ No, no ramp at all.
 [03:12:02] Art Bell:  
 No ramp.
 
+[03:12:04] Caller 68 (Todd):  
+No.
+
 [03:12:04] Art Bell:  
 Did they jump down then?
 
@@ -5189,7 +5195,7 @@ Zero tolerance. Very angry about that.
 You know what I thought when you first told me all this? Well, you hung up. I thought they were upset about your drums. You know, kind of like when somebody pulls up alongside your car with a loud a beat, as another caller said earlier. I thought they were kind of upset with your drum beating, but they were obviously beating the drums for something else. Wildcard line, you're on the air.
 
 [03:13:41] Caller 69 (Tom):  
-Good morning, Eric.
+Good morning, Art.
 
 [03:13:42] Art Bell:  
 Good morning.

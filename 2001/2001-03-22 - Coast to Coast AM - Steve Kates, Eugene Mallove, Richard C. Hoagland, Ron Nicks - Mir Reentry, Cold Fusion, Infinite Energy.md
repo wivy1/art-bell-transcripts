@@ -319,7 +319,7 @@ The Russians are not happy campers under the NASA umbrella. There's a private ge
 [00:50:01] Eugene Mallove:  
 Tito.
 
-[00:50:02] Art Bell:  
+[00:50:02] Richard C. Hoagland:  
 Tito.
 
 [00:50:03] Eugene Mallove:  
@@ -1225,8 +1225,14 @@ From ether. Ether, from the ether. Let's put it that. Okay, and these experiment
 [01:53:22] Art Bell:  
 That sounds Tesla-like.
 
-[01:53:23] Eugene Mallove:  
-It's very Tesla-like. It is. Well, let us venture. It's a complex story. I can tell you that the experiments are simple. They're bulletproof. They haven't been properly done in the past. It will be seen shortly. I don't want to make people wait too long. That's why we're going to be publishing this material in May, mid to late May.
+[01:53:24] Richard C. Hoagland:  
+It's very Tesla-like.
+
+[01:53:25] Art Bell:  
+It is.
+
+[01:53:26] Eugene Mallove:  
+Well, let us, let us venture. It's a complex story, I can tell you that. The experiments are simple. They're bulletproof. They haven't been properly done in the past. It will be seen shortly. I don't want to make people wait too long. That's why we're going to be publishing this material in May, mid to late May.
 
 [01:53:50] Art Bell:  
 In your magazine.
@@ -1565,10 +1571,16 @@ You mean NASA, right?
 Richard knows who they are.
 
 [02:17:57] Art Bell:  
-You mean you NASA, right?
+You mean, you mean NASA, right?
 
 [02:17:58] Eugene Mallove:  
-Yes. And affiliates of NASA, and people who are on the take with money from various other unnamed sources, shall we say. These people...
+Yes.
+
+[02:17:59] Art Bell:  
+Mm-hmm.
+
+[02:18:00] Eugene Mallove:  
+And, and, and affiliates of NASA, and people who are on the take with money from various other unnamed sources, shall we say. These people...
 
 [02:18:10] Art Bell:  
 On the take might be a little strong. You mean...

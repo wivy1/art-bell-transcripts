@@ -1574,7 +1574,19 @@ Well, you wouldn't be able even that. You wouldn't be able to do it.
 Right.
 
 [02:21:32] Lawrence M. Krauss:  
-You wouldn't because you are exploiting at that scale phenomena that we can't experience at human scales.
+You wouldn't because you
+
+[02:21:33] Art Bell:  
+Right.
+
+[02:21:33] Lawrence M. Krauss:  
+are exploiting at that scale
+
+[02:21:35] Art Bell:  
+Right.
+
+[02:21:35] Lawrence M. Krauss:  
+phenomena that we can't experience at human scales.
 
 [02:21:37] Art Bell:  
 Indeed, so. But my question is, is that not perhaps the first step that will result one day, long from now, perhaps, though in teleportation for real?

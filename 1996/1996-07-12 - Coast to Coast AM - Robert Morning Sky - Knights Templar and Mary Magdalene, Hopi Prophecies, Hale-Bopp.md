@@ -113,7 +113,13 @@ And I thought, well, that's interesting. You know, it's going to be. Let's see w
 I got a lot of calls about six six six on that day. So you're right. For you, anyway, it certainly was a very momentous day. And so after this occurred, or immediately afterward, you couldn't have known. I mean, you must have assumed the at least the possibility that somebody was trying to kill you. So, what did you do? Did you gather your family and get the hell out of Dodge? Did you go to the hospital? Did you lay low for a while? What's the deal?
 
 [00:10:13] Robert Morning Sky:  
-I did exactly, you know, as you started out. I got my family and I said, okay, well, you know, we just can't take a chance here. So, where I used to live, where I used to reside, I'm no longer there. And we called a private physician, someone that I've known for years, and I said, "Look, I'm pretty sure I can get through the night." We moved the family essentially to safety, and I went to go see him in the morning. He encouraged me, of course, to file a police report, but it's like, you know, what what's the point? What am I going to do here? I was much more concerned with staying out of the pictures, keeping my family together, and if in fact, you know, it happened as I think it happened, that it was a deliberate warning. I'd like to look at it that way, as opposed to a deliberate attempt to take me out. I'd let's just look at it as a warning, and we need to think about what we're going to do next. And
+I did exactly, you know, as you started out. I got my family and I said, okay, well, you know, we just can't take a chance here. So, where I used to live, where I used to reside, I'm no longer there. And we called a private physician, someone that I've known for years, and I said, "Look, I'm pretty sure I can get through the night." We moved the family essentially to safety, and I went to go see him in the morning. He encouraged me, of course, to file a police report, but it's like, you know, what what's the point? What am I going to do here? I was much more concerned with staying out of the picture, keeping my family
+
+[00:10:54] Art Bell:  
+Mm-hmm.
+
+[00:10:55] Robert Morning Sky:  
+together, and if in fact, you know, it happened as I think it happened, that it was a deliberate warning. I'd like to look at it that way, as opposed to a deliberate attempt to take me out. I'd let's just look at it as a warning, and we need to think about what we're going to do next. And
 
 [00:11:12] Art Bell:  
 So, would you interpret the warning to be Okay, this is a warning. This is serious. You continue down the path you're going, and next time, we won't miss.
@@ -236,13 +242,25 @@ And through the reading and the interpretation of them, you have come to believe
 Yes, sir. I have at least three sources, and again, probably a half a dozen authors in Europe. The documentation is there, and once the head is looked at as a symbolic head of Mary, suddenly not only the name, but several connections with the temples of Isis, the Delphi Oracle, several things occurred that all brought it to life.
 
 [00:25:43] Art Bell:  
-Okay, well then it's not understand. It's not really hard for me to understand why somebody tried to knock you off or warn you or whatever. Well, it's obvious why. And you know, if I open the phone lines now, they would oratorically try and behead you. Believe me. No,
+Okay, well then it's not understand. It's not really hard for me to understand why somebody tried to knock you off or warn you or whatever. Well, it's obvious why. And you know, if I open the phone lines now, they would oratorically try and behead you. Believe me.
 
 [00:25:59] Robert Morning Sky:  
-I have no doubt.
+No, I have no doubt.
 
 [00:26:00] Art Bell:  
-Yeah. All right. So now you've got these papers. You have come to believe this. I wonder how and if you are able to integrate what you believe to be true now, this new knowledge you have, with what we have talked about so many times before, Robert, you know, prophecy, right? Native American prophecy. Does it? Do you find ties, or are you? Is your belief system beginning to shift?
+Yeah. All right. So now you've got these papers. You have come to believe this. I wonder how and if you are able to integrate what you believe to be true now, this new knowledge you have, with what we have talked about so many times before, Robert, you know, prophecy.
+
+[00:26:25] Robert Morning Sky:  
+Correct.
+
+[00:26:26] Art Bell:  
+Native American prophecy.
+
+[00:26:27] Robert Morning Sky:  
+Mm-hmm.
+
+[00:26:28] Art Bell:  
+Does it? Do you find ties, or are you? Is your belief system beginning to shift?
 
 [00:26:35] Robert Morning Sky:  
 Oh no, not not at all. Quite the contrary. What has occurred is, you know, as we have spoken in the past, I have in the last year and a half been a great deal of time taking the prophecies from cultures all over the world, that you know, contemporary cultures as well as ancient cultures, my own people, et cetera, and the prophecies all suggest that something is occurring. The Hale-Bopp comet is most certainly one of most significant factors in the prophecies coming to fruition. But one of the things that occurred in the research of the Templar Knights and the existence of the lineage of Jesus, who you know is obviously called the Christ. What had happened was that we discovered that there was in fact a family, not descended from Jesus, but whom Jesus was descended from. In other words, he was a member of this family, and this family could be traced back into ancient Egypt and forwards into contemporary times. And this family married into the more powerful houses in Europe. They have established essentially Montreal in Canada, and that not only were was this family still alive and well, it was still manipulating events to the point.
@@ -856,7 +874,13 @@ The hidden history of the Templars fits right in with the hidden history of plan
 All right. Well, I've been giving you some hard stuff. Here's an easy one from Joanne KSD St. Louis. Does Robert Morning Sky have any books, tapes, or info that we can receive? If so, How about a contact number?
 
 [01:15:03] Robert Morning Sky:  
-I would love to be able to if I can. Yes, certainly. Yes, you can. We have some people in an office who will be taking care of the calls. We do have a new number. A lot of people who have reached us in the past have the old number, but our new number, which is the phone and fax, there's an automatic switch to accept either. It's area code 602-404-8050.
+I would love to be able to if I can. Yes, certainly.
+
+[01:15:06] Art Bell:  
+Yes, you can.
+
+[01:15:07] Robert Morning Sky:  
+We have some people in an office who will be taking care of the calls. We do have a new number. A lot of people who have reached us in the past have the old number, but our new number, which is the phone and fax, there's an automatic switch to accept either. It's area code 602-404-8050.
 
 [01:15:26] Art Bell:  
 Give it again. 602.

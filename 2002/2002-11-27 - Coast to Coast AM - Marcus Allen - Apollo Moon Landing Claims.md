@@ -1262,7 +1262,13 @@ Good night. All right. Got it. So going through the radiation belt, spending two
 Probably, one would expect to collect around 15 to 20 rem.
 
 [01:19:45] Art Bell:  
-15 to 20. Well, each way.
+15 to 20.
+
+[01:19:45] Marcus Allen:  
+Each way.
+
+[01:19:47] Art Bell:  
+Well, each way. Hmm.
 
 [01:19:50] Marcus Allen:  
 Now, depending on the levels of radiation that are in the radiation belts.

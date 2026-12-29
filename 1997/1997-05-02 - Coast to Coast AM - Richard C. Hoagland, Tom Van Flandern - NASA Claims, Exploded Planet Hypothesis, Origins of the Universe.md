@@ -584,7 +584,13 @@ CBC, Chancellor Broadcasting Company. For the strange and unusual, it's Dreamlan
 Art Bell. Or two.
 
 [00:57:31] Tom Van Flandern:  
-I have to say, this is one of the areas where Richard and I have come to different diagnoses. All right. Do science? Compare the opinions of any two scientists, I think they're going to disagree in several key areas, just because you judge data differently. But to me, the explanation advanced by NASA for what was going on-the light beneath the firing of thrusters and then the turning of the spacecraft, causing the reversing of direction of particles that either were in the shadow of the vehicle or outside of it-that seemed to account for what I was seeing in those pictures. Not just account for it in some stretched way, but it seemed to be a plausible explanation to me. Well,
+I have to say, this is one of the areas where Richard and I have come to different diagnoses.
+
+[00:57:59] Art Bell:  
+All right.
+
+[00:58:00] Tom Van Flandern:  
+Do science? Compare the opinions of any two scientists, I think they're going to disagree in several key areas, just because you judge data differently. But to me, the explanation advanced by NASA for what was going on-the light beneath the firing of thrusters and then the turning of the spacecraft, causing the reversing of direction of particles that either were in the shadow of the vehicle or outside of it-that seemed to account for what I was seeing in those pictures. Not just account for it in some stretched way, but it seemed to be a plausible explanation to me. Well,
 
 [00:58:20] Richard C. Hoagland:  
 I respect Tom's opinion, and I would say in the defense of the data that he has not had the time to look at the second generation video we got out of Houston. We finally got a much better version of that sequence shot from the shuttle in September of 1991. Then has been on television, has been pervaded around the UFO community, has been actually even available on our UN tape. And Tom has not seen this much higher quality version, where there is a lot more interesting things going on, as apparent at casual inspection of the version which has been out there. 
@@ -916,9 +922,12 @@ Yes.
 And before they were off, it was up, and he did a neat, brilliant job of highlighting things in color and you know putting all the URLs in and connecting the links to the NASA data. I'm sorry that those folks last night didn't exactly know what they were talking about.
 
 [01:17:47] Art Bell:  
-There is nobody like Keith Rowland. There's that's just a fact. Yep.
+There is nobody like Keith Rowland. There's that's just a fact.
 
-[01:17:50] Art Bell:  
+[01:17:51] Richard C. Hoagland:  
+Yep.
+
+[01:17:51] Art Bell:  
 All right, look Europa. One of the things discussed last night. Now their comment was that the Europa proposals, after all, they on Nightline, NASA did. Everybody's saying, "Oh my God, there's going to be life there. There's oceans. There's probably volcanic venting. All the things you said 17 years ago. It's the most interesting place to go to, along with Cydonia. We've got to go to Europa." And somehow the two proposals to go to Europa, in their words, didn't make the cut. Now that drove a lot of people in the audience crazy, absolutely crazy. I got a lot of angry faxes about that. How could it not make the cut? Now they gave their explanation. Did you buy it?
 
 [01:18:39] Richard C. Hoagland:  
@@ -1103,13 +1112,10 @@ That Tom and I have not gotten into this, but in fact, this is a pretty astonish
 All right, Tom.
 
 [01:35:15] Tom Van Flandern:  
-Okay. Well, the key point that your listener was making
-
-[01:35:22] Tom Van Flandern:  
-Was that the pictures only show the one solid nucleus. That's
+Okay. Well, the key point that your listener was making was that the pictures only show the one solid nucleus.
 
 [01:35:26] Art Bell:  
-Right.
+That's right.
 
 [01:35:27] Tom Van Flandern:  
 And not other large satellites in orbit.
@@ -2923,17 +2929,14 @@ Right, that would be my first bet. Is that you're looking at something spinning,
 [03:11:39] Art Bell:  
 They're probably moving erratically.
 
-[03:11:40] Art Bell:  
-Well, they won't be moving, but
-
-[03:11:42] Richard C. Hoagland:  
-They could be tumbling,
+[03:11:40] Richard C. Hoagland:  
+Well, they won't be moving, but they could be tumbling.
 
 [03:11:43] Art Bell:  
-Spinning, tumbling.
+Spinning, tumbling. Yeah, that's what it is.
 
 [03:11:43] Caller 14:  
-Yeah, that's what it is. Would it stay stationary in back of Hale-Bopp?
+Would it stay stationary in back of Hale-Bopp?
 
 [03:11:47] Richard C. Hoagland:  
 Well, it would only appear stationary for a few moments, but as remember, they're moving at six thousand miles an hour, twenty-two thousand three hundred. So
