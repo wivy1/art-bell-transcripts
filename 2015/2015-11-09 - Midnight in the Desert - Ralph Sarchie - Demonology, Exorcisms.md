@@ -89,7 +89,19 @@ I don't know of any other levels, Art. You know, I'm still on the journey myself
 Is that the way you did your job as a cop?
 
 [00:12:11] Ralph Sarchie:  
-No, no, that was the total opposite of the spectrum. You know, I worked in the 46th Precinct, then I also worked in East New York, Brooklyn, which was what we called a police service area number two. It was the New York City Housing Police at the time, and I spent 10 years in East New York, Brooklyn, and it was just as violent and just as bad as the Bronx is. Wow. And you know, unfortunately, I had to do things sometimes that wasn't nice. I didn't take pleasure in it.
+No, no, that was the total opposite of the spectrum. You know, I worked in the 46th Precinct, then I also worked in East New York, Brooklyn, which was what we called a police service area number two. It was the New York City Housing Police at the time, and I spent 10 years in East New York, Brooklyn, and it was just as violent and just as bad as the Bronx is.
+
+[00:12:41] Art Bell:  
+Wow.
+
+[00:12:42] Ralph Sarchie:  
+And you know, unfortunately, I had to do things sometimes that wasn't nice.
+
+[00:12:50] Art Bell:  
+Mm-hmm.
+
+[00:12:52] Ralph Sarchie:  
+I didn't take pleasure in it.
 
 [00:12:54] Art Bell:  
 I completely understand. I you know, I did a lot of ride-alongs. I was a police dispatcher in Monterey, California. So all my friends were cops. All my other friends stopped being my friends. And so I know of what you speak. And I don't know, you know, if you had the right intentions, no matter what you had to do, probably you'll make the level you want.
@@ -362,7 +374,19 @@ I would have to say that. Okay, so if you're martyred for God, and you receive t
 Figures.
 
 [00:45:21] Ralph Sarchie:  
-Is in that area because the sins that are connected with you know sins of the flesh, the passions of our Lord Jesus Christ was the scourging of his flesh, and I'm sure that Father Martin spoke to you about the Roman flagrum, you know how they went about their torturous deeds of scourging a human being. Yes. Well, you know, get yourself a little twig or a rope and try to hit yourself on the back. See how painful that is.
+Is in that area because the sins that are connected with you know sins of the flesh, the passions of our Lord Jesus Christ was the scourging of his flesh, and I'm sure that Father Martin spoke to you about the Roman flagrum, you know how they went about their torturous deeds of scourging
+
+[00:45:44] Art Bell:  
+He did.
+
+[00:45:44] Ralph Sarchie:  
+a human being.
+
+[00:45:45] Art Bell:  
+Yes.
+
+[00:45:46] Ralph Sarchie:  
+Well, you know, get yourself a little twig or a rope and try to hit yourself on the back. See how painful that is.
 
 [00:45:57] Art Bell:  
 All right, Ralph, hold on. It's going to be rough stuff, folks. So a little warning to you. If this sort of thing scares you, you might want to tune out. I get these messages from the wormhole as we go along with a guest, and here's a kind of a negative one. Patricia of Oakland says, "Your guest's understanding of good and evil is that of a child." No, not of a child. Of a, I would guess, conservative Catholic, much as Father Malachi Martin was not a child's version of good and evil, but I get it. I so totally get it. So we were talking about the two levels of a good and evil, and of evil, taking of life would be at the top of the list. Now, just to clarify for me, Ralph, if let's suppose that incident with the gun, the guy who shot you had turned out differently, and you to protect your own life-I mean, if he, you know, you'd somehow got the gun back and he'd yanked out a knife and he was charging you and you shot him-that would be, of course, the taking of a life. So So does that still get you to the same level, or is there some consideration for self-defense?
@@ -440,7 +464,19 @@ I see.
 To continue your work.
 
 [00:51:30] Ralph Sarchie:  
-I gotcha. Right. You know what? I don't have that that ability. You know, he was something different. He was something very special. Yes. You know, not many people are called to do things the way he did them. I'll say there was a lot more to him than just exercising demons, you know. And that'll be brought out when this documentary comes out because there was so many much so many levels and dimensions to that man.
+I gotcha. Right. You know what? I don't have that that ability. You know, he was something different. He was something very special.
+
+[00:51:40] Art Bell:  
+Yes.
+
+[00:51:41] Ralph Sarchie:  
+You know, not many people are called to do things the way he did them.
+
+[00:51:48] Art Bell:  
+I'll say.
+
+[00:51:48] Ralph Sarchie:  
+There was a lot more to him than just exorcising demons, you know. And that'll be brought out when this documentary comes out because there was so many much so many levels and dimensions to that man.
 
 [00:52:06] Art Bell:  
 I know people say there is no Father Martin, another one out there, and they're right about that because trust me, we've looked and we have never found anybody anything like Father Martin, not even close.
@@ -512,7 +548,13 @@ No, it does not. It could be invited by somebody else, which is very much the ca
 Let's take the case of a Ouija board. I they really scare me. I had a very bad experience that I never ever am going to discuss. But you know, it's just a hunk of cardboard and a little wood thing you move around, and it really is nothing. So here we come back to this word intent. If it is the intent of the person to speak to a spirit, to speak to a dead person, or to speak to actually, frankly, they don't most times have even a clue who they're going to speak to or who they are speaking to when they use it. So it's the intent of the person using it, of course, right? They could just as easily, I suppose, sit in a chair and simply wish to speak or to have somebody who has passed on come to them and have a discourse.
 
 [00:57:09] Ralph Sarchie:  
-That's as simple as it can get. You do the same. You know, we do the same thing when we pray. We sit and we pray and we make a connection. That's right. To who we're praying, we can sit in a chair and we can think about a person and make a connection to that person. How many times did you ever think about somebody and within the next three, two or three days they call you? It's happened to me numerous times.
+That's as simple as it can get. You do the same. You know, we do the same thing when we pray. We sit and we pray and we make a connection
+
+[00:57:16] Art Bell:  
+That's right.
+
+[00:57:17] Ralph Sarchie:  
+to who we're praying. We can sit in a chair and we can think about a person and make a connection to that person. How many times did you ever think about somebody and within the next three, two or three days they call you? It's happened to me numerous times.
 
 [00:57:32] Art Bell:  
 Many, many.
@@ -542,7 +584,19 @@ Well, yeah, there's a whole array of you know of things. When you get to the poi
 Well, people are weak, right? And at times people are strong. At other times people are weak, and it takes but one moment of weakness, huh?
 
 [01:00:44] Ralph Sarchie:  
-Well, we all have that. Like you say, we're all weak beings for the most part. I know I am. I struggle with a lot of things in this life. You know, but I recognize the struggle, and I keep moving towards that goal of getting closer to God and becoming a better person. You know, like not using the profanity, not getting angry, and things like that. But you know, these are all human traits, and some of those things can be used for good. You know, I know my priest yell at me and say you're trying to turn anger into a virtue, but I don't know of any warrior, and that includes the warriors for God, who went into battle who were not angry at the person that they were fighting. That's right. You can't kill a man unless you're mad at him. That's right. So there is an element of anger in pretty much everything. It's the journey of trying to control it and trying to get it under control for one reason, because God wants us to do it, and it benefits our fellow human being, which is what Jesus tells us to do: is to love God and love one another, and that's all we would really need. Art, we wouldn't hurt each other, and I don't want to see people getting hurt. I don't like suffering.
+Well, we all have that. Like you say, we're all weak beings for the most part. I know I am. I struggle with a lot of things in this life. You know, but I recognize the struggle, and I keep moving towards that goal of getting closer to God and becoming a better person. You know, like not using the profanity, not getting angry, and things like that. But you know, these are all human traits, and some of those things can be used for good. You know, I know my priest yell at me and say you're trying to turn anger into a virtue, but I don't know of any warrior, and that includes the warriors for God, who went into battle who were not angry at the person that they were fighting.
+
+[01:01:30] Art Bell:  
+That's right.
+
+[01:01:30] Ralph Sarchie:  
+You can't kill a man unless you're mad at him.
+
+[01:01:33] Art Bell:  
+That's right.
+
+[01:01:34] Ralph Sarchie:  
+So there is an element of anger in pretty much everything. It's the journey of trying to control it and trying to get it under control for one reason, because God wants us to do it, and it benefits our fellow human being, which is what Jesus tells us to do: is to love God and love one another, and that's all we would really need. Art, we wouldn't hurt each other, and I don't want to see people getting hurt. I don't like suffering.
 
 [01:02:07] Art Bell:  
 Can somebody become possessed, Ralph? Even if they don't believe?
@@ -596,7 +650,13 @@ Well, yeah, yeah, we were in it together.
 All right. So here's a big question for you, and that is: people like yourself, whether talking to somebody on the phone who's possessed or in the presence of somebody who's possessed, what level of danger is there for you?
 
 [01:06:20] Ralph Sarchie:  
-Well, first off, if I have a case of suspected demonic possession, I will always do an interview in person. It can't be done on the phone. I need to sit down with that person and speak to them. That's the first thing. But the dangers at that point, well, I don't. You know, it's up to God what these demons are allowed to know. So. If God obscures from this demon, this person is reaching out for help. The demon won't know it, but in most cases, the demon is going to know that this person is reaching out for help, and most likely it's going to try to stop that person from doing that. A lot of times, I would have activity happen in my house, and I wasn't quite sure if it was a case that I dealt with or one that I was going to get or one that I'm dealing with at the moment. So, but usually, if I would have some phenomenon happen within the next few days, I would wind up getting a case of genuine possession. Wow. That I know that everybody that's in this work that's doing it from the right point of view. Has experienced that, so you know they will know.
+Well, first off, if I have a case of suspected demonic possession, I will always do an interview in person. It can't be done on the phone. I need to sit down with that person and speak to them. That's the first thing. But the dangers at that point, well, I don't. You know, it's up to God what these demons are allowed to know. So. If God obscures from this demon, this person is reaching out for help. The demon won't know it, but in most cases, the demon is going to know that this person is reaching out for help, and most likely it's going to try to stop that person from doing that. A lot of times, I would have activity happen in my house, and I wasn't quite sure if it was a case that I dealt with or one that I was going to get or one that I'm dealing with at the moment. So, but usually, if I would have some phenomenon happen within the next few days, I would wind up getting a case of genuine possession.
+
+[01:07:24] Art Bell:  
+Wow.
+
+[01:07:25] Ralph Sarchie:  
+That I know that everybody that's in this work that's doing it from the right point of view has experienced that, so you know they will know.
 
 [01:07:37] Art Bell:  
 Are you married with children? I really don't know, Ralph, what you're-
@@ -824,7 +884,13 @@ Oh, there's a lot of different ways. Facebook is one. Sometimes I get a letter. 
 You're that busy, huh?
 
 [01:28:01] Ralph Sarchie:  
-Unfortunately, I am. You know, and you know, not only people who are suffering from demonic activity, I get a lot of people who are mentally ill. Yes. So that that takes a lot of time to figure whether it's a mental illness or if it is actually demonic activity or if it's both. Who says that people who are mentally ill cannot suffer from diabolical activity? So it's really tough sometimes. It takes me months and months. Sometimes to really get to the heart of the situation, so it does take a lot of time. And you know,
+Unfortunately, I am. You know, and you know, not only people who are suffering from demonic activity, I get a lot of people who are mentally ill.
+
+[01:28:12] Art Bell:  
+Yes.
+
+[01:28:12] Ralph Sarchie:  
+So that that takes a lot of time to figure whether it's a mental illness or if it is actually demonic activity or if it's both. Who says that people who are mentally ill cannot suffer from diabolical activity? So it's really tough sometimes. It takes me months and months. Sometimes to really get to the heart of the situation, so it does take a lot of time. And you know,
 
 [01:28:39] Art Bell:  
 I guess mental illness can look a whole lot like demonic activity. Is that right?
@@ -1645,8 +1711,11 @@ We don't know, right? All right.
 [02:21:20] Caller 18 (Bill):  
 But anyway, I just wanted to do that. I know we're coming to the end of the show. Thank you, Art. Roswells, and I'm receiving you very warmly, even though, like I said, I'm an atheist.
 
-[02:21:29] Ralph Sarchie:  
-Well,
+[02:21:29] Art Bell:  
+Okay.
+
+[02:21:30] Ralph Sarchie:  
+Well, thank you very much.
 
 [02:21:30] Caller 18 (Bill):  
 Thank you very much for the show, and I do respect you.
@@ -1654,7 +1723,7 @@ Thank you very much for the show, and I do respect you.
 [02:21:33] Art Bell:  
 All right.
 
-[02:21:33] Caller 18 (Bill):  
+[02:21:33] Ralph Sarchie:  
 God bless you.
 
 [02:21:34] Art Bell:  

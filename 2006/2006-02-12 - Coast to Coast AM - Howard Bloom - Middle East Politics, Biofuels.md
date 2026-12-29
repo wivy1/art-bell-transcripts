@@ -753,7 +753,19 @@ Well, do you know what a kafir is?
 No.
 
 [00:54:25] Howard Bloom:  
-A kafir is an unbeliever, and in the words of the Ayatollah Khomeini, who was the most important interpreter of the Quran of the 20th century, a kafir, an unbeliever, is as impure as urine or feces or even dog feces. That includes you and it includes me. We're kafirs.
+A kafir is an unbeliever, and in the words of the Ayatollah Khomeini, who was the most important interpreter of the Quran of the 20th century, a kafir, an unbeliever, is as impure as urine or feces.
+
+[00:54:40] Art Bell:  
+Mm-hmm.
+
+[00:54:41] Howard Bloom:  
+Or even dog feces.
+
+[00:54:42] Art Bell:  
+Hmm.
+
+[00:54:43] Howard Bloom:  
+That includes you and it includes me. We're kafirs.
 
 [00:54:45] Art Bell:  
 I understand.

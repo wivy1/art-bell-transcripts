@@ -612,13 +612,19 @@ About every six months,
 And each one would pick up where the other one had left off.
 
 [01:08:08] Art Bell:  
-Right, and you founded two towns in Texas, Adelphi, Texas, and then was
+Right, and you founded two towns in Texas, Adelphi, Texas, and then—
 
 [01:08:17] Richard Kieninger:  
-In Illinois, Stelle
+The other was in Illinois. Stelle, Illinois.
 
 [01:08:19] Art Bell:  
-Illinois, Stelle, Illinois. Why would you found two towns? Why did you do that?
+Stelle, Illinois.
+
+[01:08:20] Richard Kieninger:  
+Mm-hmm.
+
+[01:08:21] Art Bell:  
+Why would you found two towns? Why did you do that?
 
 [01:08:24] Richard Kieninger:  
 Well, so people would have a place to practice the philosophy, pretty much untrammeled by society at large, and mostly to develop an educational system for children, which would, let's say, tweak their brains at the time that the actual neurological development was occurring. We were talking about very young children, you know, under the age of one

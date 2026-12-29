@@ -1589,7 +1589,13 @@ Well, the basis of it had to do with a simple term, spectrum analysis, and it mu
 All right, maybe I should ask then with your current understanding of the data, what is it that you've documented?
 
 [01:42:51] Jim Dilettoso:  
-Well, I have a database of knowns that I've collected since the late '70s. Special effects mistakes in film, airplane lights, flares, etc. Sure. Like doing fingerprint analysis or blood work, you have a database of knowns. You extract the data out of the unknown, compare it, so you can get a match or not. If we don't get a match, it's an unknown, and then we can compare all the unknowns later. Well, these lights, under all conditions, Fourier transforms and spectrum analysis, for those of you interested, and computer testing for those of you that are just wanting to know what we did, cannot possibly be flares. There are logistical reasons why we don't believe it's flares, but scientifically, if you go through the steps and measure it, and it's repeatable by anyone that wants to do it, can't possibly be flares. So we know what it isn't. I'm not sure I'm in a position to say I know what it is, but I know it isn't flares, airplane lights, Hale-Bopp. Can't be those,
+Well, I have a database of knowns that I've collected since the late '70s. Special effects mistakes in film, airplane lights, flares, etc.
+
+[01:43:00] Art Bell:  
+Sure.
+
+[01:43:01] Jim Dilettoso:  
+Like doing fingerprint analysis or blood work, you have a database of knowns. You extract the data out of the unknown, compare it, so you can get a match or not. If we don't get a match, it's an unknown, and then we can compare all the unknowns later. Well, these lights, under all conditions, Fourier transforms and spectrum analysis, for those of you interested, and computer testing for those of you that are just wanting to know what we did, cannot possibly be flares. There are logistical reasons why we don't believe it's flares, but scientifically, if you go through the steps and measure it, and it's repeatable by anyone that wants to do it, can't possibly be flares. So we know what it isn't. I'm not sure I'm in a position to say I know what it is, but I know it isn't flares, airplane lights, Hale-Bopp. Can't be those,
 
 [01:43:55] Art Bell:  
 Right? In any of the examinations you did, Jim, were you able to determine form and substance beyond lights? I know that's very difficult in photography, but I'm sure you were trying.
@@ -1895,7 +1901,13 @@ Is there any indication we fired on these craft?
 No. By all accounts, this was it was as if there was a war games going on with no shots fired. It was it was if there was cooperation on both sides, but if we can believe the ground crewmen, there certainly was not cooperation. So much from the military side is that they were just withheld from really doing anything. There was no reason to fire, but only to intercept and investigate. But as the Crown King event was affirmed by an early event over Lake Mead earlier in that day, and two weeks later near the Kennedy Airport, these craft went into a really strange routine of rolling and tumbling and going into a ball and disappearing. After over Crown King, three of these giant Carpenter squares to describe to give the description. One witness in central Phoenix of the shape of these craft. A fourth object appeared next to them as they were hovering. As first a bright amber light that morphed, if you will, into a triangle or a square.
 
 [02:05:22] Michael Tanner:  
-Witnesses quite couldn't quite tell if they're three corners or four. But as the four objects were observed, then going into vertical formation, they began to compress upon each other, rolling into a ball as they described. Disappeared within a second or two. Two jets were seen coming from the south, apparently trying to intercept something that was not there any longer. The Lake Mead event involved eight of these objects in formation that went into a similar routine when a apparently commercial airliner got close enough to prompt it, and the Kennedy Airport area incident involved two craft that merged and became one, which speaks to witnesses describing the Phoenix Lights event and area of a triangle going away in the direction of Tucson, splitting into two craft, and then we have halfway between Phoenix and Tucson at the area called Picacho Peak, two craft coming together as if there were 747s about to collide and they merge and become one. Wow. So.
+Witnesses quite couldn't quite tell if they're three corners or four. But as the four objects were observed, then going into vertical formation, they began to compress upon each other, rolling into a ball as they described. Disappeared within a second or two. Two jets were seen coming from the south, apparently trying to intercept something that was not there any longer. The Lake Mead event involved eight of these objects in formation that went into a similar routine when a apparently commercial airliner got close enough to prompt it, and the Kennedy Airport area incident involved two craft that merged and became one, which speaks to witnesses describing the Phoenix Lights event and area of a triangle going away in the direction of Tucson, splitting into two craft, and then we have halfway between Phoenix and Tucson at the area called Picacho Peak, two craft coming together as if there were 747s about to collide and they merge and become one.
+
+[02:06:31] Art Bell:  
+Wow.
+
+[02:06:32] Michael Tanner:  
+So.
 
 [02:06:33] Art Bell:  
 Boy, looking back on this now and hearing what you're saying, having interviewed all those witnesses, is just mind blowing, absolutely mind blowing. And it seems like all of this ought to be put together somehow in one large documentary, and simply presented to the American people as a major incident over a major American city.
@@ -2242,7 +2254,19 @@ The basements have always been my favorite room in any house I've ever lived in.
 So your secret dream then was to own a missile silo.
 
 [02:30:44] Peter Davenport:  
-Yeah, that's what I got, and I'm going to move out there. It's got its own water supply, two wells. Yes. Pump up to 500,000 gallons a day. Huh. Hope to have my own power system. Frankly, it is a vote on my part, a vote of the level of confidence I have in our public officials to keep this country on track.
+Yeah, that's what I got, and I'm going to move out there. It's got its own water supply, two wells.
+
+[02:30:52] Art Bell:  
+Yes.
+
+[02:30:53] Peter Davenport:  
+Pump up to 500,000 gallons a day.
+
+[02:30:56] Art Bell:  
+Uh-huh.
+
+[02:30:57] Peter Davenport:  
+Hope to have my own power system. Frankly, it is a vote on my part, a vote of the level of confidence I have in our public officials to keep this country on track.
 
 [02:31:10] Art Bell:  
 Well, let me tell you, brother, when you own a missile silo, your neighbors don't screw with you.

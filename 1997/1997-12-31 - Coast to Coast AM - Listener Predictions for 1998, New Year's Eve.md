@@ -247,10 +247,10 @@ Yeah, my prediction, though, I might get it out. Probably seismic activity.
 All right, what is your prediction? It'll be number eight.
 
 [00:24:14] Caller 3:  
-There's a lot of chemical testing that's going down here, and there's some the cows and the pastures they've been receiving this chemical, and so it's really messing with the environment here, and so the increase seepage into the ground is loosening up the tectonics, and it's making for a very
+There's a lot of chemical testing that's going down here, and there's some the cows and the pastures they've been receiving this chemical, and so it's really messing with the environment here, and so the increase seepage into the ground is loosening up the tectonics, and it's making for a very... It's a very...
 
 [00:24:38] Art Bell:  
-It's a very obviously scary situation for you. I'm sorry to hear about that. Locked himself in his basement. I don't think that's a really good idea. If you're actually worried about an earthquake, while a bathroom might be an okay place to be, I wouldn't lock yourself up at all. So anyway, good luck to you. I don't know what to say. On my international line, you're on the air. Good morning.
+Oh, obviously scary situation for you. I'm sorry to hear about that. Locked himself in his basement. I don't think that's a really good idea. If you're actually worried about an earthquake, while a bathroom might be an okay place to be, I wouldn't lock yourself up at all. So anyway, good luck to you. I don't know what to say. On my international line, you're on the air. Good morning.
 
 [00:25:02] Caller 4:  
 Hi, Art Bell.

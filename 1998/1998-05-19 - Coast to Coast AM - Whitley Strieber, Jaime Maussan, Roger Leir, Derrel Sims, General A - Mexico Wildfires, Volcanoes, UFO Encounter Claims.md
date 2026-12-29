@@ -1224,7 +1224,7 @@ He still should have his ID card, even if he's a reserve, as 24 hours a day.
 No, the other thing is
 
 [02:07:50] Caller 2 (Ken):  
-That's military regulations. Throughout the military are
+That's military regulations throughout the military, Art.
 
 [02:07:53] Art Bell:  
 The other thing is, sir, that Michael Lindemann, who is a very careful, very careful researcher, also vouches for this general's credentials. Now, if you want to ignore all of that, including a doctor who's been treating this general as patient for 30 years, fine.

@@ -190,10 +190,10 @@ That's correct. Yes, of course.
 So what you're going to see is you're going to see light scattering off the surface of the glass from the sun, and then you'll see light transmitted through the glass from an object illuminated behind it by the sun. The effect on the right-hand picture, Castle Number Two, the Cook 4822, is what this photograph exhibits.
 
 [00:17:50] Art Bell:  
-Well, this and this is
+Well, this sounds...
 
-[00:17:51] Richard C. Hoagland:  
-Only the tip of the proverbial iceberg. We have enough. We have enough ice here to sink the Titanic.
+[00:17:50] Richard C. Hoagland:  
+And this is only the tip of the proverbial iceberg. We have enough. We have enough ice here to sink the Titanic.
 
 [00:17:57] Art Bell:  
 How did you get these Russian photographs?
@@ -1023,7 +1023,13 @@ The American people.
 Correct.
 
 [01:15:13] Richard C. Hoagland:  
-There was one section of this Space Act which I've got, which lists one exception. One. That is
+There was one section of this Space Act which I've got, which lists one exception.
+
+[01:15:20] Art Bell:  
+One...
+
+[01:15:20] Richard C. Hoagland:  
+That is...
 
 [01:15:21] Art Bell:  
 One little loophole.

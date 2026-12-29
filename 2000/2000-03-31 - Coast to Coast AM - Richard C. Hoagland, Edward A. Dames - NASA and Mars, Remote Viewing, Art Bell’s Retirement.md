@@ -226,10 +226,16 @@ Well, but they're not the majority of the 200 million Americans.
 Well, but listen to me, Richard. I think a lot of them are kind of like I have been, and that is naive and a little boy scoutish when it comes to their beliefs about NASA.
 
 [00:17:54] Richard C. Hoagland:  
-Yeah, and the question is, if this was really true, Dick, how could it be kept so secret? Everybody would know, which is the biggest ruse in the world because there are all kinds of major things that have been kept secret for decades, centuries, generations.
+Yeah, and the question is, if this was really true, Dick, how could it be kept so secret? Everybody would know, which is the biggest ruse in the world because there are all kinds of major things that have been kept secret for decades, centuries,
 
 [00:18:07] Art Bell:  
-True. True.
+It's true.
+
+[00:18:07] Richard C. Hoagland:  
+Generations.
+
+[00:18:08] Art Bell:  
+True.
 
 [00:18:08] Richard C. Hoagland:  
 Okay, so then you've got other stuff that we found on the moon. You know, you talked with Ingo last night. You got stuff on the moons of Jupiter. The whole damn solar system has got stuff.
@@ -1138,10 +1144,16 @@ Major Ames. I mean Dames. I'd like to ask you a question. On your, oh, what you 
 You mean his website?
 
 [02:17:15] Caller 4:  
-Yeah. Is there information on how to get books on distant viewing, remote viewing?
+Yeah. Is there information on how to get books on distant viewing?
 
 [02:17:21] Art Bell:  
-Yeah. All right. So, in other words, are there literary references, Ed?
+Remote viewing.
+
+[02:17:22] Caller 4:  
+Yeah.
+
+[02:17:22] Art Bell:  
+All right. So, in other words, are there literary references, Ed?
 
 [02:17:29] Ed Dames:  
 Ah, there aren't any references to books. We specialize. The company is specialized in teaching this, and so we have our teaching videotapes, and there aren't any books.

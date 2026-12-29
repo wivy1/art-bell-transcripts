@@ -262,7 +262,13 @@ Well, that explains it.
 You know, it just
 
 [00:31:00] Art Bell:  
-He was more. You know, he struck me as more of a humanist than a Satanist. He didn't really. He doesn't believe that there is such thing as the entity Satan any more than he believes there is an entity God.
+He was more. You know, he struck me as more of a humanist
+
+[00:31:04] Caller 3:  
+I agree.
+
+[00:31:04] Art Bell:  
+than a Satanist. He didn't really. He doesn't believe that there is such thing as the entity Satan any more than he believes there is an entity God.
 
 [00:31:14] Caller 3:  
 Yeah, that's why I didn't understand. I heard his reasoning. No matter what he said, they would still call him a Satanist. But still, why use the label?

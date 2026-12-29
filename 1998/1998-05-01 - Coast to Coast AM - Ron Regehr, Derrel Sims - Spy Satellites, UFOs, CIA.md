@@ -763,10 +763,16 @@ And they had a dog to sniff out the pets, and then they told the owners that the
 Well, now, no, no, no, no. Put to sleep. Let us ask a question: Was one of the conditions on their living there that they not have pets?
 
 [00:35:19] Caller 8 (Tina):  
-No. See, that's the thing that they didn't make clear in the story, and I'm not sure if in the housing you can't have the pets. I'm not sure about
+No. See, that's the thing that they didn't make clear in the story, and I'm not sure if in the housing you can't have the pets. Now I'm not sure about that.
 
 [00:35:25] Art Bell:  
-would be my guess. Otherwise, their action would be really, really unconstitutional, and it's on the line anyway.
+That would be my guess.
+
+[00:35:26] Caller 8 (Tina):  
+Okay.
+
+[00:35:26] Art Bell:  
+Otherwise, their action would be really, really unconstitutional, and it's on the line anyway.
 
 [00:35:32] Caller 8 (Tina):  
 Yeah, that is out of line, and I just thought I, you know, share that with you because I was, you know, I have a cat myself, and I'm an animal lover too, and I just, I know you have pets.
@@ -1240,7 +1246,13 @@ Well, no, you don't know.
 All right.
 
 [00:56:54] Art Bell:  
-I don't know. That's just it. You don't know.
+See, you...
+
+[00:56:54] Caller 14:  
+I don't know.
+
+[00:56:54] Art Bell:  
+That's just it. You don't know.
 
 [00:56:56] Caller 14:  
 But if
@@ -2088,7 +2100,7 @@ Uh-huh.
 And then after that story was relayed, they the interrogators looked at them and said, "No, you didn't.
 
 [01:59:00] Art Bell:  
-You didn't see what
+You didn't see what you just...
 
 [01:59:01] Derrel Sims:  
 You didn't see anything like that, and you won't see anything like that. And if you do, punitive action will be taken against you, and so on and so on. Well, long story short, these fellows gave up their commission, and the Air Force.

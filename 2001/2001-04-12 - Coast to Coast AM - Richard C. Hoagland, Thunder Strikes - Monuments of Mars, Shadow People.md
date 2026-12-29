@@ -1226,7 +1226,13 @@ First-time callers, area code 775-727-1222.
 Negativity.
 
 [01:32:53] Art Bell:  
-Well, let's rephrase that and let's just say not to be such a butthead. Okay.
+Well, let's rephrase that and let's just say not to be such a butthead.
+
+[01:33:00] Thunder Strikes:  
+Mm-hmm.
+
+[01:33:01] Art Bell:  
+Okay?
 
 [01:33:02] Thunder Strikes:  
 Yeah, I apologize for that.

@@ -23,7 +23,13 @@ It's echoing across the solar system tonight.
 Yeah. The images now we've got new images and we're going to delve into them. So I think what I'd like to do is begin by talking about what occurred with the face, and in fact was absolute crapola. Yep. But we now know a lot more, don't we?
 
 [00:05:32] Richard C. Hoagland:  
-Assessment because Tom and I are old friends. He's been on the cutting edge, you know, hanging it out, you know, ten over the edge of the board for almost as long as I have. Sure. And he has come to some very independent and very important conclusions based particularly on Dr. Mark Carlotto's independent imaging analysis and enhancements of what's on the website. And for everyone who has a computer, you have to go to Art Bell or the Enterprise Mission website and look at what we have up there because we are linked directly through the image that Dr. Carlotto prepared, the orthographically rectified, from the ground up enhanced version of the face on Mars from the MGS first Cydonia image taken last Sunday morning.
+Assessment because Tom and I are old friends. He's been on the cutting edge, you know, hanging it out, you know, ten over the edge of the board for almost as long as I have.
+
+[00:05:39] Art Bell:  
+Sure.
+
+[00:05:40] Richard C. Hoagland:  
+And he has come to some very independent and very important conclusions based particularly on Dr. Mark Carlotto's independent imaging analysis and enhancements of what's on the website. And for everyone who has a computer, you have to go to Art Bell or the Enterprise Mission website and look at what we have up there because we are linked directly through the image that Dr. Carlotto prepared, the orthographically rectified, from the ground up enhanced version of the face on Mars from the MGS first Cydonia image taken last Sunday morning.
 
 [00:06:17] Art Bell:  
 How new is the Carlotto imaging, Richard?
@@ -41,7 +47,13 @@ Well, I have in front of me a squib from Newsweek. As you know, I was inundated 
 All right.
 
 [00:09:25] Tom Van Flandern:  
-The first realization after looking at the raw images was that something had to be wrong because all you could see, even old ice, consisting of a couple of rocks placed on the lidra that looked like a comic or mock face, and anyone looking at that must wonder, was that what all the fuss was about? But this wasn't what we had seen in the Viking photos from 20 years ago. So the first task was to figure out where were the features in the Viking photo, and how had we been fooled? Right. Well, it didn't take too much work to begin to match up one for one, and then we came to realize that contrary to what we've realized that in this new image that we were looking from far, that once we got the perspective right, we saw that we could not see significantly over the nose bridge at all. We were only looking at the west side, more or less in profile of what was the face that was visible in the original images. Aha! More than that, in the original images, the sun was also, and only the east side, the side we couldn't see, was in bright sunlight. The side we could see was entirely. Been before, and certainly eliminated the trick of light and shadow effect. If everything significant that we can see is in shadow, so we had to, and we had to allow for the fact that there was considerable projection distortion this time that wasn't there before, just because of our low viewing angle.
+The first realization after looking at the raw images was that something had to be wrong because all you could see, even old ice, consisting of a couple of rocks placed on the lidra that looked like a comic or mock face, and anyone looking at that must wonder, was that what all the fuss was about? But this wasn't what we had seen in the Viking photos from 20 years ago. So the first task was to figure out where were the features in the Viking photo, and how had we been fooled?
+
+[00:10:07] Art Bell:  
+Right.
+
+[00:10:09] Tom Van Flandern:  
+Well, it didn't take too much work to begin to match up one for one, and then we came to realize that contrary to what we've realized that in this new image that we were looking from far, that once we got the perspective right, we saw that we could not see significantly over the nose bridge at all. We were only looking at the west side, more or less in profile of what was the face that was visible in the original images. Aha! More than that, in the original images, the sun was also, and only the east side, the side we couldn't see, was in bright sunlight. The side we could see was entirely. Been before, and certainly eliminated the trick of light and shadow effect. If everything significant that we can see is in shadow, so we had to, and we had to allow for the fact that there was considerable projection distortion this time that wasn't there before, just because of our low viewing angle.
 
 [00:11:22] Art Bell:  
 Well, additionally, I believe that Dr. Malin, the cloudy conditions at the moment of the photograph, he admitted to that somewhere down line. Is that correct, Doctor?
@@ -380,7 +392,13 @@ Thank you very much, Art, and have a good evening.
 Good evening, Doctor, and incredible words from Doctor Tom Van Flandern. You may conclude what you wish from them. In a moment, we are going to be joined by geologist, Ron Nicks. In a moment, we are going to be talking about the new photographs, the photographs that have just been literally taken during the evening hours and are just now beginning to get to us. So stand by for that. Well, all right. Now, for a moment, back to Richard C. Hoagland. In a very short while, we'll be joined, and I have him on the line now by Ron Nicks, who is a geologist. We are now going to discuss the new images, the ones that NASA took during the day yesterday, and we are just now beginning to get. Richard, you're back on the air again.
 
 [01:07:37] Richard C. Hoagland:  
-Let me say a couple things before we go to Ron. Sure. There's a lot more in that first image that Tom and I have discussed, and that Dr. Carlotto is now looking at, and that we have been examining, including a discovery I made a couple days ago, which I'd hoped to have ready to put up on the web tonight. And because of the new images and how astonishingly good the raw data was compared to last week, I decided to forego that and focus on the new stuff. But we have discovered, I've discovered a ruined tetrahedral pyramid between the face on Mars and the D&M pyramid at the bottom of that strip, and in the next day or so, I will put up a really extraordinarily good enhanced version of that, as well as the geometry, because it is literally exactly at 19.5 degrees.
+Let me say a couple things before we go to Ron.
+
+[01:07:40] Art Bell:  
+Sure.
+
+[01:07:40] Richard C. Hoagland:  
+There's a lot more in that first image that Tom and I have discussed, and that Dr. Carlotto is now looking at, and that we have been examining, including a discovery I made a couple days ago, which I'd hoped to have ready to put up on the web tonight. And because of the new images and how astonishingly good the raw data was compared to last week, I decided to forego that and focus on the new stuff. But we have discovered, I've discovered a ruined tetrahedral pyramid between the face on Mars and the D&M pyramid at the bottom of that strip, and in the next day or so, I will put up a really extraordinarily good enhanced version of that, as well as the geometry, because it is literally exactly at 19.5 degrees.
 
 [01:08:30] Art Bell:  
 All right.
@@ -812,7 +830,13 @@ They are.
 Richard, based on the first portion of the program, do you feel vindicated?
 
 [01:44:12] Richard C. Hoagland:  
-I think we're on the way to vindication. I certainly think it's astonishing that I could make predictions about artificial structures on a face on Mars 10 years ago, and have Tom Van Flandern tonight quote billion to one odds that what we're looking at can be anything but artificial structures making a face on Mars. And you know that is vindication. But to me, the real vindication is going to be when we actually get a commitment from the president to go and find out what's down there. I mean, you heard Tom very artfully describing his model for what might have happened 3 million years ago in terms of the exploded planet hypothesis. Sure. I have tried to restrain myself from laying out what I call the soap opera, because there's too many things that we don't know yet that would not allow us to make a really scientific estimate as to what really happened and who was really down there and who really left all this stuff. The neat part is, we don't have to speculate. We can go. Remember when McDaniel was on your show maybe a week and a half ago, two weeks ago?
+I think we're on the way to vindication. I certainly think it's astonishing that I could make predictions about artificial structures on a face on Mars 10 years ago, and have Tom Van Flandern tonight quote billion to one odds that what we're looking at can be anything but artificial structures making a face on Mars. And you know that is vindication. But to me, the real vindication is going to be when we actually get a commitment from the president to go and find out what's down there. I mean, you heard Tom very artfully describing his model for what might have happened 3 million years ago in terms of the exploded planet hypothesis.
+
+[01:44:50] Art Bell:  
+Sure.
+
+[01:44:51] Richard C. Hoagland:  
+I have tried to restrain myself from laying out what I call the soap opera, because there's too many things that we don't know yet that would not allow us to make a really scientific estimate as to what really happened and who was really down there and who really left all this stuff. The neat part is, we don't have to speculate. We can go. Remember when McDaniel was on your show maybe a week and a half ago, two weeks ago?
 
 [01:45:20] Art Bell:  
 Sure.

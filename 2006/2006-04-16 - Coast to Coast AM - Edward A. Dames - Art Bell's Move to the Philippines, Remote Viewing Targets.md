@@ -1613,13 +1613,13 @@ Well, Ed, do you? I want to talk to him about the Holloway case.
 I see. Well, my advice would be to email him. Yeah. And Ed, toward that end, why don't you give out? You want to give out an email address directly? Why not?
 
 [01:50:34] Edward A. Dames:  
-Yeah. If you go to my RV forum and you look at my profile, the email is there, or you can directly just
+Yeah. If you go to my RV forum and you look at my profile, the email is there, or you can directly-
 
 [01:50:40] Art Bell:  
-Tell us what it is.
+Just tell us what it is.
 
 [01:50:41] Edward A. Dames:  
-`eddames@psispymaster.com`.
+Yeah. `eddames@psispymaster.com`.
 
 [01:50:44] Art Bell:  
 Wait a minute. Ed Dames at psi, P-S-I?

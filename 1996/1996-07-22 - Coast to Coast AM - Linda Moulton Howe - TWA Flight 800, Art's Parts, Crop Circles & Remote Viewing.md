@@ -179,7 +179,13 @@ Don't
 Leave me in the dark, sir.
 
 [00:24:02] Caller 2 (Jim):  
-Over 50 days, it was on the television. What? What? What? What? The Freemen.
+Over 50 days, it was on the television.
+
+[00:24:04] Art Bell:  
+What? What? What? What?
+
+[00:24:05] Caller 2 (Jim):  
+The Freemen.
 
 [00:24:06] Art Bell:  
 Well, the Freemen.
@@ -598,10 +604,10 @@ Is that one ugly sucker? That is
 One ugly sucker. I also saw the crop circles on the internet.
 
 [00:37:42] Art Bell:  
-Oh,
+Oh, you have.
 
 [00:37:43] Caller 7 (Tim):  
-You have. I faxed you last week about them. Everybody, it's strange. The result, the response I'm getting from people, they look at it. This is real incredible, but it's also familiar. They seem to have seen it somewhere, or it. It's like in the movie The Third Kind.
+And I faxed you last week about them. Everybody, it's strange. The result, the response I'm getting from people, they look at it. This is real incredible, but it's also familiar. They seem to have seen it somewhere, or it. It's like in the movie The Third Kind.
 
 [00:38:07] Art Bell:  
 Close Encounters.
@@ -1533,10 +1539,10 @@ Yeah, all right. Thank you. People are so cruel these days. So cruel. If aliens 
 Good morning, Art Bell.
 
 [01:28:55] Art Bell:  
-Good morning to you. Turn your radio off. That is. Just
+Good morning to you. Turn your radio off. That is...
 
-[01:28:58] Caller 20 (Denny):  
-Did it.
+[01:28:57] Caller 20 (Denny):  
+Just did it.
 
 [01:28:58] Art Bell:  
 Okay, good. Where are you?

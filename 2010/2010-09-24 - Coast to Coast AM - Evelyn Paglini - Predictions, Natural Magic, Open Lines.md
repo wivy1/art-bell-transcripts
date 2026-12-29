@@ -1240,10 +1240,16 @@ Oh, yeah, I that feels better than what the church people told me. They told me 
 Well, that I told you, you have two things going on: a negative energy that has been sent to you and has been accumulated. I said that already.
 
 [02:05:18] Art Bell:  
-Could
+Could-
+
+[02:05:18] Evelyn Paglini:  
+But-
+
+[02:05:19] Art Bell:  
+Evelyn-
 
 [02:05:19] Evelyn Paglini:  
-Two separate things going on here, honey?
+Two separate things going on here, honey.
 
 [02:05:22] Art Bell:  
 Yeah. Could a mother could her mother have you know without being a practitioner as you are? You know, I mean, she sounded like she put a curse on her daughter.
@@ -1507,7 +1513,7 @@ Boy, he's got such a- he had such a very good point, though.
 Oh, he does. And something was announced.
 
 [02:23:11] Art Bell:  
-Yeah, if something is announced, then he's right. I mean, everybody said, "Oh my God, I hope that doesn't happen." And that
+Yeah, if something is announced, then he's right. I mean, everybody said, "Oh my God, I hope that doesn't happen." And that's-
 
 [02:23:17] Evelyn Paglini:  
 Started it out a long time ago with focusing your audience's mind and the power.

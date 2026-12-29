@@ -152,7 +152,7 @@ Yeah.
 But it still, I appreciate it, but it does not answer the question. I accept your first as one possibility, but I mean, you take somebody who had a very, very bad life, was an abysmal little bastard, and he goes to Crystal Cities and sees people with beards and white gowns, and is given a look at the future. And you take somebody who's been very, very good, was bicycling her way home after doing volunteer work at the church, gets hit, knocks 60 feet, and goes straight to hell without passing go. If you ever get a chance to listen to Sarah's NDE, it's really worth listening to, and it's still up on my website. Check it out. It'll give you. I'm very somehow enamored of this word phrase lately. Chicken skin. It definitely will give you that. First-time caller line. You're on the air. Hi.
 
 [00:26:01] Caller 3:  
-I guess. I mean. All right. I'm sorry. How are you this evening?
+I guess, uh, Ed, I mean, uh, Art, I'm sorry. How are you this evening?
 
 [00:26:04] Art Bell:  
 Fine. Extinguish your radio.
@@ -236,10 +236,16 @@ Hi, Art. What's going on?
 You at the moment?
 
 [00:29:37] Caller 5:  
-Yeah, great. Just had a little guess that maybe at Dannion Brinkley and us at Sarah that those two stories.
+Yeah, great. Just had a little guess that maybe at Dannion Brinkley and, uh, at Sarah, that
 
 [00:29:43] Art Bell:  
-Yes. Yes.
+Yes.
+
+[00:29:43] Caller 5:  
+those two stories.
+
+[00:29:44] Art Bell:  
+Yes.
 
 [00:29:44] Caller 5:  
 Maybe what they see, what they saw, was what they avoided or what they're missing out on. You know, Dannion living the way he lived, miss out on all that good. And
@@ -629,10 +635,16 @@ Sure, pharmaceutical company.
 Yeah, but other than that, it has very little.
 
 [00:51:41] Art Bell:  
-On the other hand, the other day, doctor, I read a story that now one in eight Africans are infected with HIV. That's one in eight.
+On the other hand, the other day, doctor, I read a story that now one in eight Africans are infected
+
+[00:51:48] Lorraine Day:  
+Right.
+
+[00:51:48] Art Bell:  
+with HIV. That's one in eight.
 
 [00:51:50] Lorraine Day:  
-Right. Right.
+Right.
 
 [00:51:51] Art Bell:  
 So, from the '80s when you and I talked to today, where have we come with AIDS, and where are we going?

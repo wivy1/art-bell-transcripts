@@ -1238,7 +1238,7 @@ Just not something that the average person would have or want. And I wish I knew
 Well, not really. I can tell you some of the things we're not doing with it. We had
 
 [01:25:08] Art Bell:  
-Not launching missiles.
+Not launching missiles, we hope.
 
 [01:25:10] Bob Lazar:  
 Yeah, unfortunately, I couldn't find a reload kit for the place, but I would certainly have bought one if I could.
@@ -1408,8 +1408,8 @@ Now we got to totally just
 [01:36:14] Art Bell:  
 Not talk about that, huh?
 
-[01:36:16] Bob Lazar:  
-Yeah.
+[01:36:15] Bob Lazar:  
+Let that go. Yeah.
 
 [01:36:17] Art Bell:  
 Okay. At any rate, now that you're back or you're in New Mexico, you feel like you're doing good work in your area once again.
@@ -1451,10 +1451,10 @@ No, not really.
 Well, then lay it on me. Not really. How?
 
 [01:40:00] Bob Lazar:  
-Well, first of all, there's two trains of thought here. The automotive industry, the president, and his advisers are all going down the fuel cell path. And for those that don't know, a fuel cell is a device that takes gaseous hydrogen and oxygen, combines them, and makes electricity. And little fuel cell water dribbles out of it because when the hydrogen and oxygen combine, that's
+Well, first of all, there's two trains of thought here. The automotive industry, the president, and his advisers are all going down the fuel cell path. And for those that don't know, a fuel cell is a device that takes gaseous hydrogen and oxygen, combines them, and makes electricity. And little fuel cell water dribbles out of it because when the hydrogen and oxygen combine,
 
 [01:40:25] Art Bell:  
-The only byproduct is water.
+That's the only byproduct is water.
 
 [01:40:27] Bob Lazar:  
 Right.
@@ -1931,7 +1931,13 @@ Yeah. So maybe your original point is actually the reason.
 It could be
 
 [02:07:21] Art Bell:  
-That they wouldn't want to risk losing the one model they've got. Then you figure they're still working on trying desperately to back engineer this, or do you think by now they've done it?
+That they wouldn't want to risk losing the one model they've got.
+
+[02:07:26] Bob Lazar:  
+Yeah, that's true.
+
+[02:07:27] Art Bell:  
+Then you figure they're still working on trying desperately to back engineer this, or do you think by now they've done it?
 
 [02:07:34] Bob Lazar:  
 It's been a long time. It sure has. I would hope they have made some substantial progress in 10 years. But you know, if you don't have access to exotic materials, then what are you going to do?
@@ -2459,7 +2465,7 @@ I'm sure that that is true. You know, to be so bold to say that, boy, we have sc
 There's going to be a place
 
 [02:42:13] Bob Lazar:  
-To keep an open mind.
+It's important to keep an open mind.
 
 [02:42:13] Art Bell:  
 There's going to be a place, Bob, where the metaphysical or something in the metaphysical square on meets science, and science suddenly will say, "Oh my God, there is another side," or "Oh my God, we really now suddenly have proof to some degree of a soul, some way to prove something in the metaphysical." Who knows what it might turn out to be? But somewhere, science and metaphysical will suddenly meet. I predict it. First-time caller line, you're on the air with Bob Lazar. Hello.

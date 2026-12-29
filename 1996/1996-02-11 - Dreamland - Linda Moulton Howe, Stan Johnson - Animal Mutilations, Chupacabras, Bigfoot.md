@@ -593,10 +593,10 @@ You can't take them in. Why not?
 I haven't got that much authority, not much power to do it. Because if I do that, and I would, I lose all the all that I've learned and I've got. I'm afraid I'd lose the power that I've got to travel. I can teleport, or I can astral. I've been traveling out of my body for years. But so that's the reason I've been asked why I didn't turn them in. Trick one up and turn them in for the money that's offered us. That's a good question. Yeah,
 
 [00:26:46] Art Bell:  
-That's a good question. If you could
+That's a good question. If you could make-
 
 [00:26:48] Stan Johnson:  
-Make, because they're friends of mine, they're just like family.
+Because they're friends of mine, they're just like family.
 
 [00:26:51] Art Bell:  
 I know, but $1 million is a lot of money, Stan.

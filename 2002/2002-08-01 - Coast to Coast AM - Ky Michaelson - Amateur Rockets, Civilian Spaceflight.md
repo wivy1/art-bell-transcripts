@@ -85,7 +85,19 @@ This gentleman was about. What he looked like, he was about 40 years of age.
 40 years of age, and you had to go show him how to pump gas.
 
 [00:25:53] Caller 1 (Teresa):  
-I had to show him how to do it. Obviously. First, I went on the intercom, told him how to do it, lift the red lever, push the button, blah blah blah. He did not know how to do it. I had to go out. I was getting frustrated. It's like, haven't you ever pumped gas before? He said, no, no big deal. So he pumped his gas. Came into the gas station. He took out, and you got to understand something here. I've got this all on tape. Okay?
+I had to show him how to do it.
+
+[00:25:55] Art Bell:  
+Obviously, he's-
+
+[00:25:56] Caller 1 (Teresa):  
+First, I went on the intercom,
+
+[00:25:58] Art Bell:  
+Not-
+
+[00:25:58] Caller 1 (Teresa):  
+Told him how to do it, lift the red lever, push the button, blah blah blah. He did not know how to do it. I had to go out. I was getting frustrated. It's like, haven't you ever pumped gas before? He said, no, no big deal. So he pumped his gas. Came into the gas station. He took out, and you got to understand something here. I've got this all on tape. Okay?
 
 [00:26:14] Art Bell:  
 Okay. Proceed.
@@ -1333,7 +1345,13 @@ Yeah, they got this new show with something called Gear Girl. I don't know if yo
 No, I haven't seen that.
 
 [01:25:24] Art Bell:  
-Gear Girl jumps off this building into a. You know, she's saying, "Well, you're on a burning building, you know, and your your life is at risk." And Gear Girl jumps off into a trash dumpster, which it looks to me like it's loaded with packing peanuts and stuff like that. Sure. So you're not going to likely find one with packing peanuts in it. But could you really save your life jumping off six or eight stories into a trash dumpster?
+Gear Girl jumps off this building into a. You know, she's saying, "Well, you're on a burning building, you know, and your your life is at risk." And Gear Girl jumps off into a trash dumpster, which it looks to me like it's loaded with packing peanuts and stuff like that.
+
+[01:25:39] Ky Michaelson:  
+Sure.
+
+[01:25:40] Art Bell:  
+So you're not going to likely find one with packing peanuts in it. But could you really save your life jumping off six or eight stories into a trash dumpster?
 
 [01:25:48] Ky Michaelson:  
 Well, you can in the cardboard boxes. That was what I mean. That's what they used to do. They used to stack cardboard boxes, and I mean, guys have jumped 60 feet in the cardboard boxes.
@@ -2302,7 +2320,13 @@ Interesting show. Thank you. I have a theory, a question about a theory that I h
 One, but you know, I mean, I'm here to protect our hobby and our sport. And if somebody from another country was to say something to me, I definitely would. I mean, I would turn that over to the proper authorities because I mean, we want to protect what we've done. But who knows what's out there? I mean, you know, this day and age, anything is possible.
 
 [02:20:33] Caller 7:  
-Now about the payload. When you plan on launching something into orbit, I guess in a future mission. Yes. Is that going to be a stationary or geosynchronous orbit?
+Now about the payload. When you plan on launching something into orbit, I guess in a future mission?
+
+[02:20:40] Ky Michaelson:  
+Yes.
+
+[02:20:41] Caller 7:  
+Is that going to be a stationary or geosynchronous orbit?
 
 [02:20:45] Ky Michaelson:  
 No, we we want to. We what we want to do is reenact the Sputnik. That's what we basically want to do. We're just going to go beep beep beep.
@@ -2743,7 +2767,13 @@ Hello, my name is Mike. I'm calling from the Big One, KOGO, here in San Diego, C
 Yes, sir.
 
 [02:43:17] Caller 16 (Mike):  
-And I'm calling about the rocket man. Yes. Now, if he could actually put the camera on the rocket so that we could see maybe the UFOs and the other stuff, and I'll listen off the air.
+And I'm calling about the rocket man.
+
+[02:43:20] Art Bell:  
+Yes.
+
+[02:43:20] Caller 16 (Mike):  
+Now, if he could actually put the camera on the rocket so that we could see maybe the UFOs and the other stuff, and I'll listen off the air.
 
 [02:43:32] Art Bell:  
 All right about the camera. Well,

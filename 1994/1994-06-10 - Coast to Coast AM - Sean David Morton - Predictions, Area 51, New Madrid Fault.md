@@ -990,13 +990,13 @@ I mean that that they're primed and ready for a pretty substantial earthquake ev
 Oh boy!
 
 [01:32:52] Sean David Morton:  
-And I'm seeing the whole Pacific Northwest building in this. Now, Southern California again after the Northridge earthquake, the energy that was building up around Southern California has very much dissipated. It's been it's been how can I say it's just gone. I mean it it seems very
+And I'm seeing the whole Pacific Northwest building in this. Now, Southern California again after the Northridge earthquake, the energy that was building up around Southern California has very much dissipated. It's been it's been how can I say it's just gone. I mean it it seems very, very quiet.
 
 [01:33:10] Art Bell:  
-Quiet,
+Exhausted. Exhausted.
 
 [01:33:11] Sean David Morton:  
-Exhausted. Yes.
+Yes.
 
 [01:33:12] Art Bell:  
 All right. Do you want to give us aside from what you've just said any other predictions that you have?
@@ -1623,10 +1623,13 @@ On the 27th of December, yeah?
 [02:05:07] Caller 10 (Matt):  
 Right, and he said he was going to go up with you to Area 51.
 
+[02:05:10] Sean David Morton:  
+He swore to God.
+
 [02:05:11] Caller 10 (Matt):  
 Whatever happened with that?
 
-[02:05:11] Sean David Morton:  
+[02:05:12] Sean David Morton:  
 He swore in front of a national audience that he would go with me to Area 51. He said, "Sean, it's my 500th episode of the Montel Williams Show. I swear that I will go out to Area 51 with you. This is my bodyguard, Big Joe. We're going to go with you."
 
 We tried to put the trip together three times. He canceled all three times. The last time was the 5th of May. I put off a talk I was doing in Las Vegas. I was walking out the door with my airplane ticket in my hand, and his producer called and said, "Look, this has never happened before, but Montel has called. He's canceled. I didn't even get the call from him. This is what the producer was saying. It came from his assistant, and I said, 'I don't know, Alex. It sounds to me like he's being got to.' And he says, 'All I can tell you is just I've never seen this happen before.'

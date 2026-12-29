@@ -201,7 +201,13 @@ Uh-huh.
 You know it's there. You can buy it or not.
 
 [00:17:58] Caller 2 (John):  
-Yeah, that's it. Yeah, that's about it.
+Yeah, that's it.
+
+[00:18:00] Art Bell:  
+Yep. Is that it?
+
+[00:18:03] Caller 2 (John):  
+Yeah, that's about it.
 
 [00:18:04] Art Bell:  
 All right. See you later. East of the Rockies, you're on the air. Hello.
@@ -680,7 +686,13 @@ Okay. The name of the song that you played when Dannion Brinkley was sick.
 Ready for the times to get better.
 
 [00:38:19] Caller 10:  
-Ready for the times to get better. Okay, thank you.
+Ready for the times to get better.
+
+[00:38:21] Art Bell:  
+Yep.
+
+[00:38:22] Caller 10:  
+Okay, thank you.
 
 [00:38:24] Art Bell:  
 You're welcome.
@@ -689,7 +701,13 @@ You're welcome.
 That was a great song. Can you play it again sometime?
 
 [00:38:28] Art Bell:  
-Sure. Ready for the times. You know, yeah, it really is. It's from the soul, huh?
+Sure.
+
+[00:38:29] Caller 10:  
+Ready for the times to get better.
+
+[00:38:29] Art Bell:  
+You know, yeah, it really is. It's from the soul, huh?
 
 [00:38:32] Caller 10:  
 It certainly is. She has a beautiful voice. I didn't realize how good until that Ready for the Times.

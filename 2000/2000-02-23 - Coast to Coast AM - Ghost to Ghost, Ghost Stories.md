@@ -1056,7 +1056,13 @@ Well, I thank you for the story, and I wish you your daughter well. And if you e
 Okay, I will.
 
 [01:06:08] Art Bell:  
-All right. All right. Thank you very much, and take care. How many of you by now have seen Sixth Sense? It is a movie, I guarantee that will leave your chin on your chest. That's really all I'll say about it. Really awesome. First-time caller line, you're on the air. Good morning.
+All right.
+
+[01:06:09] Caller 7 (Ken):  
+All right.
+
+[01:06:09] Art Bell:  
+Thank you very much, and take care. How many of you by now have seen Sixth Sense? It is a movie, I guarantee that will leave your chin on your chest. That's really all I'll say about it. Really awesome. First-time caller line, you're on the air. Good morning.
 
 [01:06:36] Caller 8:  
 Yes.
@@ -1140,7 +1146,13 @@ We had just left the house. Nobody could have gone in behind it. We were maybe 2
 Well, my response would be that the seances brought something through.
 
 [01:09:30] Caller 8:  
-Yeah. Well, there was this was this place had history. There was it was it had been like a roadhouse, a bar, and there were people. Yeah. Where there, I believe art that you know I'm a Christian. I believe that I don't know what they are. I know they're there. There's other dimensions.
+Yeah. Well, there was this was this place had history. There was it was it had been like a roadhouse, a bar, and there were people.
+
+[01:09:38] Art Bell:  
+Oh yeah.
+
+[01:09:39] Caller 8:  
+Were there- I believe, Art, that, you know, I'm a Christian. I believe that I don't know what they are. I know they're there. There's other dimensions.
 
 [01:09:47] Art Bell:  
 Oh, it's real, sir.
@@ -1972,7 +1984,13 @@ Or the face of a demon, this demon he's been talking about, and I just kept star
 Yeah.
 
 [01:43:49] Caller 15:  
-And it had the, it was basically a goat's face, kind of like human eyes, but they're slanted. Yeah. And like a three-piece sewn leather cap and little short, you know, rounded horns.
+And it had the, it was basically a goat's face, kind of like human eyes, but they're slanted.
+
+[01:43:55] Art Bell:  
+Yeah.
+
+[01:43:56] Caller 15:  
+And like a three-piece sewn leather cap and little short, you know, rounded horns.
 
 [01:44:01] Art Bell:  
 Hey, that'd do it for me. Do me a favor, will you?
@@ -2061,8 +2079,14 @@ Yeah, I'm. The same reason I listen to your show every night about art is. just 
 [01:47:28] Art Bell:  
 Obviously, and so is there an end to the story, or is it still going on?
 
-[01:47:34] Caller 16:  
-Far worse. It got worse. Oh yeah, it became to the point where it started referring and talking to me, and gave me a kind of I don't know code word or pet name. Used to call me the peaceful warrior, and it would start responses by saying hello, and would end them by saying goodbye. There's a lot of peculiarities to its responses, but after a while, it began to manifest in other ways, like when my computer broke and just went down, and all the electricity in my house started going haywire. My light bulbs wouldn't work, and everything else. All of a sudden, things would start flying, like Visine bottles flew 2 inches from my nose from empty rooms upstairs. I have a loft that looks over my living room.
+[01:47:33] Caller 16:  
+Oh, it got far worse.
+
+[01:47:35] Art Bell:  
+It got worse.
+
+[01:47:36] Caller 16:  
+Oh yeah, it became to the point where it started referring and talking to me, and gave me a kind of I don't know code word or pet name. Used to call me the peaceful warrior, and it would start responses by saying hello, and would end them by saying goodbye. There's a lot of peculiarities to its responses, but after a while, it began to manifest in other ways, like when my computer broke and just went down, and all the electricity in my house started going haywire. My light bulbs wouldn't work, and everything else. All of a sudden, things would start flying, like Visine bottles flew 2 inches from my nose from empty rooms upstairs. I have a loft that looks over my living room.
 
 [01:48:23] Art Bell:  
 You're not, you're not pulling our legs here.

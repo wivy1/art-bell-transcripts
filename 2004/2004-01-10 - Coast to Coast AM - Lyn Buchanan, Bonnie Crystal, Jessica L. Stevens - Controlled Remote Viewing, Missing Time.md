@@ -1505,7 +1505,13 @@ Is it possible to thought control a person anyplace on the face of the earth? Is
 The possibility is there. You have to be so good and so well trained and so experienced that all of these people who say they can do it, they can't. And remote influencing is just that: it's influencing. You know, it's probably even more subtle than putting a red label on your product in order to influence people to buy it.
 
 [01:37:34] Art Bell:  
-Could you, for example, let's probe a little. Could you, for example, influence the president of the United States to want to renew the U.S. space program? Is that the kind of influence you could apply?
+Could you, for example, let's probe a little. Could you, for example, influence the president of the United States to want to renew the U.S. space program?
+
+[01:37:44] Lyn Buchanan:  
+Sure.
+
+[01:37:44] Art Bell:  
+Is that the kind of influence you could apply?
 
 [01:37:47] Lyn Buchanan:  
 Sure, you could do that. Yeah, the possibility is there. The possibility for misuse is also extremely great. I find personally, I find the whole remote influencing question to be sort of distasteful, and
@@ -1520,7 +1526,13 @@ I mean, I know how to do it. I developed the protocols for it.
 Distasteful and irresistible.
 
 [01:38:18] Lyn Buchanan:  
-No, not irresistible at all. I found out the hard way that what goes around tends to come around, and no, it's not irresistible at all.
+No, not irresistible at all.
+
+[01:38:20] Art Bell:  
+Oh, I know.
+
+[01:38:21] Lyn Buchanan:  
+I found out the hard way that what goes around tends to come around, and no, it's not irresistible at all.
 
 [01:38:29] Art Bell:  
 Well, you say what goes around comes around. Are you suggesting to me that there's some kind of cosmic law? I mean, after all, people into witchcraft, into the craft, certainly believe that what you do can come back to you times whatever. Is there really something like that?
@@ -1919,7 +1931,13 @@ Oh, I think when you get to the depth of his delusion, it becomes the real McCoy
 How would you tell the difference?
 
 [02:12:26] Lyn Buchanan:  
-How would you tell that God doesn't want him to run the world? Well, no, that wouldn't be gained in remote viewing. That would be gained by just observing what goes on.
+How would you tell that God doesn't want him to run the world?
+
+[02:12:32] Art Bell:  
+Well, no, how- no, I-
+
+[02:12:33] Lyn Buchanan:  
+That wouldn't be gained in remote viewing. That would be gained by just observing what goes on.
 
 [02:12:38] Art Bell:  
 But when you're dealing with having met the mind of Christ...

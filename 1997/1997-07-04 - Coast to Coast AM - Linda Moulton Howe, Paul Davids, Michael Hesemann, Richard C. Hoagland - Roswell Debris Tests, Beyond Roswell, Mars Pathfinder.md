@@ -1160,13 +1160,25 @@ And this is where you would postulate they would be doing the photography and fe
 The specifics are very shrouded because obviously the people who are talking to us and sending us faxes are not you know, representing their names and their associations and all that. They are extremely concerned for their well-being. Now, as you know, last night in the pre-dawn hours, another NASA person died.
 
 [02:04:01] Art Bell:  
-Yes, person in Texas. It's true. There was another murder. Who was it, Richard? What do we know?
+Yes.
+
+[02:04:01] Richard C. Hoagland:  
+This person in Texas.
+
+[02:04:03] Art Bell:  
+It's true. There was another murder. Who was it, Richard? What do we know?
 
 [02:04:08] Richard C. Hoagland:  
 It was a high-ranking shuttle chief from Houston, involved with the shuttle program. His name is Brewster Shaw.
 
 [02:04:19] Art Bell:  
-Yes, murdered. Murdered. I think they found him where?
+Yes, murdered.
+
+[02:04:20] Richard C. Hoagland:  
+Right.
+
+[02:04:20] Art Bell:  
+Murdered. I think they found him where?
 
 [02:04:22] Richard C. Hoagland:  
 Well, they found him in the trunk of his car, which had been run into the lake and was fished out of the bottom of the lake, somewhere near Austin, Texas, last night.

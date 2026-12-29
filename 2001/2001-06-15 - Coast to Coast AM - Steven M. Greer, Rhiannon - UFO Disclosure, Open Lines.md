@@ -2774,10 +2774,10 @@ Hi, Art. It's Margaret in Littleton.
 Hello, Margaret.
 
 [03:14:07] Caller 30 (Margaret):  
-You wanted to know what could be so important that the government should want to not tell us about the
+You wanted to know what could be so important that the government should want to not tell us about the technology.
 
 [03:14:15] Art Bell:  
-Profound, something profound enough so you would go, oh, of course they're not telling us.
+So profound, something profound enough so you would go, oh, of course they're not telling us.
 
 [03:14:21] Caller 30 (Margaret):  
 Okay, well, number one, I've never suspected the government of being intelligent, so I don't think that's what's going on.

@@ -1980,10 +1980,16 @@ Oh, I see.
 Of ghosts, it just sounds like a stereotype ghost moaning and groaning, like it's something trying to scare us. And at the very end, I don't know if you can hear it over the radio, but you can barely hear Jenny say, "Hear that?"
 
 [02:16:26] Art Bell:  
-All right, here we go. Oh, that's the worst one I've ever heard. Isn't that horrible? Yeah, so that's horrible. In other words, not not not. I don't react quite in the same way you do. I didn't get cheesy out of it. I just got. Oh, that's not good. Whatever it is,
+All right, here we go. Oh, that's the worst one I've ever heard.
+
+[02:16:58] Barbara McBeath:  
+Isn't that horrible?
+
+[02:16:59] Art Bell:  
+Yeah, so that's horrible. In other words, not not not. I don't react quite in the same way you do. I didn't get cheesy out of it. I just got. Oh, that's not good. Whatever it is,
 
 [02:17:13] Barbara McBeath:  
-It sounds cheesy.
+I think it sounds cheesy.
 
 [02:17:13] Art Bell:  
 Whatever it is, it's not good. Oh, not good at all. Yeah, that's a moan, all right. That's more of a that's like a death moan. I mean, that's like a you're gonna die moan. Yeah.

@@ -2342,7 +2342,13 @@ And there are molecular changes that cannot be produced with men with boards and
 I believe that, Art, and that's what makes this very, very interesting because again, you know, sort of watching this objectively, is it not possible that one of the messages? Obviously, a lot of people are interpreting these a lot of different ways, and everybody's probably got a piece of the pie. Is it possible that one of the things that these circles or glyphs are teaching us is that in this particular period of time of our history, when we're in a revolution, we're growing up, we're awakening, we're in the quickening? I've heard that term used as well. That it's also to show us that we have abilities beyond what we realize. You know, the power of the mind is extraordinary.
 
 [02:15:38] Art Bell:  
-What you are suggesting is that they may come from us.
+What you are suggesting
+
+[02:15:39] Caroline Davies:  
+Mm.
+
+[02:15:39] Art Bell:  
+is that they may come from us.
 
 [02:15:49] Caroline Davies:  
 They may come from us.
@@ -2495,7 +2501,13 @@ Well, it is. And are you? Do you agree with Graham? Graham is just terribly conc
 Yeah.
 
 [02:21:38] Art Bell:  
-About the way they are proceeding to be shortly opening all of this. Do you share that?
+About the way they are proceeding to be shortly opening all of this.
+
+[02:21:44] Caroline Davies:  
+Mm.
+
+[02:21:45] Art Bell:  
+Do you share that?
 
 [02:21:45] Caroline Davies:  
 Not with the passion and intensity that he does. Again, you know, things happen in this world that sometimes we don't fully comprehend or fully understand, and that's just a personal belief of mine that steps me sort of sometimes or keeps me sometimes out of impassioned points of view. You know, it's a really it goes. There's so much to this particular argument that we probably you know can't get into right now.

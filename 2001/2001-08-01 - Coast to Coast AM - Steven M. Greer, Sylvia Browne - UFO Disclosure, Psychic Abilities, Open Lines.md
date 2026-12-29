@@ -794,16 +794,28 @@ Huh? Does that mean personally? Does that mean as a?
 I think it's personally and universally
 
 [01:11:30] Art Bell:  
-And universally and it's all circles.
+And universally.
+
+[01:11:31] Sylvia Browne:  
+And planetarily and -
+
+[01:11:32] Art Bell:  
+It's all circles.
 
 [01:11:33] Sylvia Browne:  
 Absolutely.
 
 [01:11:35] Art Bell:  
-Oh, that's fascinating. All right, then. In effect, would you not be afraid to say that what you're doing is really, in effect, remote viewing? Oh, are they interchangeable?
+Oh, that's fascinating. All right, then. In effect, would you not be afraid to say that what you're doing is really, in effect, remote viewing?
 
-[01:11:51] Sylvia Browne:  
-Absolutely. I think that that yes, and I think it's remote viewing of your chart. Even see, would it matter if remote viewing were that you're at a fountain now and I'm on a hill, but I know that you're at the fountain? Or would I then take it further and say he's going to come down off the mountain and go into the chalet. It is a remote viewing.
+[01:11:49] Sylvia Browne:  
+Oh.
+
+[01:11:49] Art Bell:  
+Are they interchangeable?
+
+[01:11:50] Sylvia Browne:  
+I think absolutely. I think that that yes, and I think it's remote viewing of your chart. Even see, would it matter if remote viewing were that you're at a fountain now and I'm on a hill, but I know that you're at the fountain? Or would I then take it further and say he's going to come down off the mountain and go into the chalet. It is a remote viewing.
 
 [01:12:15] Art Bell:  
 Well, then is all knowledge, Sylvia…

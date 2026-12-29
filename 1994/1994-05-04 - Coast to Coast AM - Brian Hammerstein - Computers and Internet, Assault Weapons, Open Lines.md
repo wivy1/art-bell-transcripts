@@ -1883,7 +1883,7 @@ What if it doesn't come out the way you want it to come out, though?
 Well, then we might as well burn the Constitution. I mean, that's the end of the line because once that Constitution is, you know,
 
 [01:44:51] Art Bell:  
-Well, I'll tell you, sir. I interviewed. Thank you very much for the call. I interviewed Judge Bork, somebody I respect, very conservative jurist. It was his view the Second Amendment is a states' rights issue. Now you think about that a little bit. A states' rights issue. In other words, states could say, Uh huh, no guns, not here.
+Well, I'll tell you, sir. I interviewed. Thank you very much for the call. I interviewed Judge Bork, somebody I respect, very conservative jurist. It was his view the Second Amendment is a states' rights issue. Now you think about that a little bit. A states' rights issue. In other words, states could say, "Uh-uh, no guns, not here."
 
 [01:45:40] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -2744,7 +2744,19 @@ Yeah, yeah, it's in the stack. I understand. The guy you had the other night on 
 Mark McCandlish.
 
 [02:19:13] Caller 34 (James):  
-Incredible. What needs absolutely incredible? Yeah, yeah. I was mesmerized. I was just absolutely mesmerized.
+Incredible.
+
+[02:19:15] Art Bell:  
+Wasn't he something?
+
+[02:19:15] Caller 34 (James):  
+Absolutely incredible.
+
+[02:19:17] Art Bell:  
+Yeah, yeah. It was great.
+
+[02:19:17] Caller 34 (James):  
+I was mesmerized. I was just absolutely mesmerized.
 
 The reason I called, I was trying to get through for that debate. I boy, you know, I the thing that kind of bugged me about the argument is all they were arguing about is well, you shouldn't ban them because the clips. You shouldn't ban them because of this. Well, what about the reasons? I think what's more important is the reasons why we need these guns. And everybody keeps saying you don't need them, you don't need them.
 

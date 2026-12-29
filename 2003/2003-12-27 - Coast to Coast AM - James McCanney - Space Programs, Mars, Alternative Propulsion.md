@@ -788,10 +788,10 @@ Oh, there's no question in my mind, and there never has been a question that the
 Well, let's clarify that sabotage in outer space or sabotage for outer space missions done here on Earth. Which,
 
 [00:59:42] James McCanney:  
-Well, the my read on it is the United States security does not want the Japanese, the Europeans, or other people looking around Mars.
+Well, the my read on it is the United States security does not want the Japanese, the Europeans, or other people looking around Mars. And-
 
 [00:59:57] Art Bell:  
-And why not?
+Why not?
 
 [00:59:59] James McCanney:  
 My read on it is that they have, in fact, discovered the remnants of ancient civilizations there.

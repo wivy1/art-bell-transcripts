@@ -33,7 +33,13 @@ Forever, mostly forever. So here he is, Richard C. Hoagland, and this is what's 
 Which is Friday.
 
 [00:05:25] Art Bell:  
-Which is Friday. But man, is there a bunch of stuff going on about this movie? Un-blanking-believable is all I can say. Now, the movie was produced by Richard.
+Which is Friday.
+
+[00:05:27] Richard C. Hoagland:  
+Three days to go.
+
+[00:05:27] Art Bell:  
+But man, is there a bunch of stuff going on about this movie? Un-blanking-believable is all I can say. Now, the movie was produced by, Richard?
 
 [00:05:39] Richard C. Hoagland:  
 Well, Disney and Touchstone.
@@ -63,7 +69,7 @@ All right. Huh. So here comes Mission to Mars and the man behind it, De Palma.
 Brian De Palma. Brian De Palma. Eminent director, you know, who's done all kinds of extraordinary, award winning, great films of our time, a giant in the field, as they say, but has never done a quote science fiction film, and maybe he hasn't done one now.
 
 [00:06:28] Art Bell:  
-Well, but Mr. De Palma is now and has been refusing all interviews with regard to the movie, right?
+Well put. Mr. De Palma is now and has been refusing all interviews with regard to the movie, right?
 
 [00:06:38] Richard C. Hoagland:  
 Well, this started Sunday night. The source that we're going to be quoting, which I do not want to name until Thursday night because he's still digging for information, and I think that they will talk more freely if they don't hear his name bandied about on the Art Bell show, has been providing us information based on a series of interviews that were conducted Sunday and Monday at the press junket where Disney Touchstone flies press from all over the country, television, international print press to Hollywood for special screenings of the film.
@@ -2550,7 +2556,7 @@ I will be going back with possibly within two weeks. Within side of two weeks, y
 Aren't you worried that, like some maybe some forest rangers or something, will come by and talk to you for a while, and you'll tell them what they're doing, and they will take you in for a real quick examination?
 
 [02:21:04] Chad Martin:  
-Anytime I see a uniform, I panic.
+Art, anytime I see a uniform, I panic.
 
 [02:21:09] Art Bell:  
 Well, I mean, they're going to say typical cop of any kind is going to say, "Hi there, what are you doing? What you doing out here?" And you're going to say, "Well, I come out here and camp to answer this phone when it rings." See, at that point, they're going to start thinking psychiatric evaluation.

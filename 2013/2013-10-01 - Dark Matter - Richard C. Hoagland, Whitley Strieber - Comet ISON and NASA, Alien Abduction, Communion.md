@@ -512,7 +512,13 @@ Let me save that until we get because it's two images down. Okay. So if you like
 Okay, takes me a second. Numbers is all on `artbell.com`. If you're just joining the show, go to `artbell.com`. Richard C. Hoagland images. He's got a bunch of them. Number six looks like
 
 [00:41:49] Richard C. Hoagland:  
-This is the view, simulated view of what ISON should look like if Curiosity was able to send us images. But because of the comet of the comet of the government shutdown, which coincidentally happened the night ISON flies by Mars, we're not going to see anything for we don't know how long. Now I am praying that the JPL folks actually pre-programmed Curiosity.
+This is the view, simulated view of what ISON should look like if Curiosity was able to send us images.
+
+[00:41:56] Art Bell:  
+Hmm.
+
+[00:41:57] Richard C. Hoagland:  
+But because of the comet of the comet of the government shutdown, which coincidentally happened the night ISON flies by Mars, we're not going to see anything for we don't know how long. Now I am praying that the JPL folks actually pre-programmed Curiosity.
 
 [00:42:14] Art Bell:  
 Jim McCanney sent me a bunch of information, Richard. He thinks they're hiding data on purpose, and he thinks they're doing it because there's an electrical connection forming to Mars that they don't want everybody to know about.
@@ -918,7 +924,7 @@ So here is what happened. Finally, I finally tracked him down and found out he'd
 Oh brother!
 
 [01:23:49] Whitley Strieber:  
-And I thought to myself, "Oh boy, you are going insane. You have lost it." And that's when
+And I thought to myself, "Oh boy, you are going insane. You have lost it." And that's when I-
 
 [01:23:58] Art Bell:  
 I want to be clear. I'm sorry, Whitley. You're saying he had been dead since the incident.
@@ -1554,7 +1560,7 @@ Well, thank you, thank you, and I certainly know where you're coming from with a
 Especially is you know think really really hard before you do it.
 
 [02:41:21] Whitley Strieber:  
-Yeah,
+Yeah, especially like around-
 
 [02:41:21] Art Bell:  
 Because there's a lot coming
@@ -1884,10 +1890,10 @@ Yes, and don't you think that if you had decided that you would be willing to go
 I decided. I well, I'll tell you exactly what happened. I had made a plan with them, and it wasn't like sitting across a table and talking to someone. It happened in your head, and it felt like your imagination. But at the same time, then it would come become real. And I had gotten to the point where I was used to that. I was handling that pretty well, and the plan was that they would call me, and I even built a bench in a certain place in the woods where we would. I would go sit, and one of them would come sit beside me, and we would talk. That was the idea. And the call came just at dawn one February morning in the cold, in the form of a sound like a trumpet echoing across the woods and waking me up in the cabin. I knew what it was immediately. Was I mean, there was nothing else was going to make that noise like that, and I'd never heard it before. But it was just so otherworldly. It was obviously something to do with them. So I threw on my slippers. I had a pair of good thick slippers and a big robe, and I went out into the woods, and I to do that you had to go over a deck and then cross a yard and then up a little rise and then below the beyond the rise was a woods and then beyond that the clearing where the first experience had taken place. I was pretty sure. So I go up on the little rise and I can see through the naked winter woods an object, a big dark object in that clearing, and I can see a couple of figures standing near it. And I can hear it; it's making a clanking noise, and that clanking noise was very familiar because when these things slow down, I mean people think of flying saucer. Oh, it must make a you know very otherworldly whirring noise. Believe me, it's all much more down to earth when you're close to it than you would think. In any case, it was there, and I thought, oh my, they are here. It's going to happen, and I started to walk down into the woods. And I stopped for a second, and I heard this voice. And it was these blue guys again, the tough ones, going, "Come on, come on," and I thought to myself, if I walk down there and I never come back, what happens to my family, my son, and my wife's lying there in the bed, and what she's going through, and she goes through every night when I go out, and she won't talk about, but she won't stop me, but I know she lives in a kind of hell because of this.
 
 [03:06:02] Art Bell:  
-Maybe you were supposed to be considering that, Whitley. Maybe
+Maybe you were supposed to be considering that, Whitley. Maybe that was it.
 
 [03:06:05] Whitley Strieber:  
-That was it.
+Well, exactly.
 
 [03:06:06] Art Bell:  
 Yeah.
@@ -2046,7 +2052,7 @@ Well, I know that, but there is no other spin, as far as I was concerned. That w
 Okay, thank goodness. That's that has haunted me literally ever since it was said to me. It, in fact, the way it was said to me was, "Art, don't go to the light; go to the darkness. The light is a trick."
 
 [03:14:34] Whitley Strieber:  
-I
+I thought that-
 
 [03:14:35] Art Bell:  
 Now can you understand why it bothered me?

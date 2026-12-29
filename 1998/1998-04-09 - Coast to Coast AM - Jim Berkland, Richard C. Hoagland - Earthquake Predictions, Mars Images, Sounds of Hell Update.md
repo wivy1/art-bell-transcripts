@@ -1037,7 +1037,7 @@ Yeah.
 What do you think, Jim? The animals are
 
 [01:09:51] Jim Berkland:  
-Like some magnetic anomaly. We know that homing pigeons can't find their way home before earthquakes.
+Electromagnetic anomaly. We know that homing pigeons can't find their way home before earthquakes.
 
 [01:09:58] Art Bell:  
 Yes, sir.

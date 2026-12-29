@@ -539,13 +539,25 @@ What? What was that?
 File off a shiny spot somewhere.
 
 [00:33:41] Art Bell:  
-File off a shiny spot. Right. On the rusty iron. Yes. And then take your meter, multimeter, yes.
+File off a shiny spot.
+
+[00:33:43] Caller 7:  
+Right.
+
+[00:33:43] Art Bell:  
+On the rusty iron. Yes.
+
+[00:33:45] Caller 7:  
+And then take your meter, multimeter.
+
+[00:33:47] Art Bell:  
+Yes.
 
 [00:33:47] Caller 7:  
-Hook one side to the shiny spot and one side the rusty.
+Hook one side to the shiny spot.
 
-[00:33:50] Art Bell:  
-Ah, that's dissimilar metals, yes.
+[00:33:49] Art Bell:  
+And one side the rusty. Ah, that's dissimilar metals, yes.
 
 [00:33:54] Caller 7:  
 Yes, essentially there is from dissimilar metals, there's a voltage developed.
@@ -1742,7 +1754,13 @@ They are built with a low price tag in mind, and spending an additional four, fi
 So from their point of view, as home builders, the extra insulation only makes the home, from their point of view, less attractive to the people because it costs more. If they spend a lot of money on insulation, the home costs more, and they're not competitive.
 
 [01:55:40] Richard Perez:  
-Well, it costs slightly more, and the builders are putting the money into oh let's put some fancy cabinets in the kitchen. Yep. And for the money that you put into those fancy cabinets, you could better insulate the building.
+Well, it costs slightly more, and the builders are putting the money into oh let's put some fancy cabinets in the kitchen.
+
+[01:55:47] Art Bell:  
+Yep.
+
+[01:55:48] Richard Perez:  
+And for the money that you put into those fancy cabinets, you could better insulate the building.
 
 [01:55:53] Art Bell:  
 So in other words, if you're going to build a house, you're probably going to have to have an argument beforehand about the whole thing, and you're going to have to dictate to them exactly how you want it insulated. If you're smart, right?
@@ -1760,7 +1778,13 @@ And it's R60, and it has no heat source other than the sun, and it has never fro
 Well, that's when you buy it. I mean, these are upgrades you can make, but it's very expensive. When you buy it, it's not so expensive to do. So have an argument with them early on about that, and tell them exactly what you want. Learn what you want, and then tell them what you want. That's what you've got to do. East of the Rockies, you're on the air with Richard Perez. Hello. Hello. East of the Rockies, going on?
 
 [01:57:26] Caller 11 (Jerry):  
-Yes, I'm Jerry. Calling from Jacksonville, Florida. Yes. Put in a solar hot water heater in New York City, in New York State, and the federal government had a back-to-back subsidy deal. I think it was '79. It might have been '89.
+Yes, I'm Jerry. Calling from Jacksonville, Florida.
+
+[01:57:30] Art Bell:  
+Yes.
+
+[01:57:32] Caller 11 (Jerry):  
+Put in a solar hot water heater in New York City, in New York State, and the federal government had a back-to-back subsidy deal. I think it was '79. It might have been '89.
 
 [01:57:45] Art Bell:  
 Okay.
@@ -2330,7 +2354,19 @@ But I we never and the it gets pretty high humid humidity here about 47%.
 Oh, that's a lot more than here.
 
 [02:29:25] Caller 16 (Nancy):  
-Oh, it's way more. We used to get 7% in the desert down in Yucca Valley. That's right. And up here, it gets close to 50%, and it's been running about 102, 103 here.
+Oh, it's way more. We used to get 7% in the desert down in Yucca Valley.
+
+[02:29:30] Art Bell:  
+That's right.
+
+[02:29:31] Caller 16 (Nancy):  
+And up here, it gets close to 50%, and it's-
+
+[02:29:33] Art Bell:  
+It's still worse.
+
+[02:29:33] Caller 16 (Nancy):  
+It's been running about 102, 103 here.
 
 [02:29:36] Art Bell:  
 And what does your inside temperature stay?
@@ -2435,7 +2471,13 @@ Conifer pollen.
 But when I took it to the man, to the horticulturist, he said it looked like it hadn't looked like pollen, any kind of pollen he'd seen before. But then when it came back from OSU, they said it. It took me three days to get a hold of him. He called me back about three weeks after I'd sent it in, and he said it. They said it was pollen.
 
 [02:38:24] Art Bell:  
-Well, you know, interestingly, at the time that you called, or shortly after the time you called, we began to have this weird, incredible dust storm from China, that was carried over courtesy of the jet stream. Right. And all throughout the West, I was inundated with people saying they had stuff gathering also on their windshields. Well, guess what? It was part of China gathering on your windshield.
+Well, you know, interestingly, at the time that you called, or shortly after the time you called, we began to have this weird, incredible dust storm from China, that was carried over courtesy of the jet stream.
+
+[02:38:39] Caller 17 (Don):  
+Right.
+
+[02:38:40] Art Bell:  
+And all throughout the West, I was inundated with people saying they had stuff gathering also on their windshields. Well, guess what? It was part of China gathering on your windshield.
 
 [02:38:48] Caller 17 (Don):  
 Was it really?
@@ -2492,7 +2534,13 @@ I was just wondering, the gentleman that you had on there had some very interest
 Ah, yes. Yes.
 
 [02:40:22] Caller 18:  
-And I worked with Dr. Malcolm Lillywhite up in Colorado back in '73 on various alternate energy problems up there. You know, when we were first getting started in all of this. Yes. And my biggest question was: Did he see any future in balancing nuclear energy as a base load against
+And I worked with Dr. Malcolm Lillywhite up in Colorado back in '73 on various alternate energy problems up there. You know, when we were first getting started in all of this.
+
+[02:40:35] Art Bell:  
+Yes.
+
+[02:40:37] Caller 18:  
+And my biggest question was: Did he see any future in balancing nuclear energy as a base load against
 
 [02:40:53] Art Bell:  
 Well, all right, against yeah, I understand exactly what you're saying. How did he feel about nuclear power? Well, I guess we could have asked him, but that really is not. It would have been a almost a political view, which would have been fine, you know, if I'd thought to ask him that. But I think it's irrelevant to really everything that he was saying. What he really was saying is that we have more than adequate power supplies right now, if we just do a few basic things. I think that was the central tenet of his argument. Otherwise, on nuclear power, I couldn't and would not answer for him. West of the Rockies, you're on the air. Hello.

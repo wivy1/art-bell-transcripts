@@ -1580,10 +1580,10 @@ Well,
 Because Russia is in a very sad state economically speaking.
 
 [02:01:39] Art Bell:  
-Their economy
+Certainly.
 
 [02:01:40] Michio Kaku:  
-Is in free fall.
+Their economy is in free fall.
 
 [02:01:41] Art Bell:  
 Absolutely,
@@ -1682,10 +1682,10 @@ That's a damn powerful. It's a damn powerful argument, and it would take quite a
 And it took Eisenhower. Eisenhower looked at the results of Solarium, and he canceled. He canceled all these recommendations from the Joint Chiefs of Staff. And I think it was the wisdom of Eisenhower, believe it or not, who quietly shelved these plans. There was no Star Wars. There was no way to shoot down the Bison and Bear bomber.
 
 [02:05:53] Art Bell:  
-So, in spite of
+So in the end-
 
 [02:05:54] Michio Kaku:  
-Where some people still want to create Star Wars, so they can shoot down the-
+That's why, of course, some people still want to create Star Wars, so they can shoot down the-
 
 [02:05:58] Art Bell:  
 Yeah. So, but in the end, the only thing that kept us from nuclear war was self-interest. That's it.

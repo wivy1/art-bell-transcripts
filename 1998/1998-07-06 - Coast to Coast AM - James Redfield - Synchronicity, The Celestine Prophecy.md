@@ -2063,10 +2063,10 @@ Okay.
 I just woke up, and you said something about the great some activity in Mount was it Sicily or whatever it is over there in Italy.
 
 [02:39:15] Art Bell:  
-Ah yes. Well, you
+Ah yes.
 
 [02:39:17] Caller 22 (Mike):  
-Also mentioned Vesuvius and Pelee.
+Well, you also mentioned Vesuvius and Pelee.
 
 [02:39:19] Art Bell:  
 That's right.

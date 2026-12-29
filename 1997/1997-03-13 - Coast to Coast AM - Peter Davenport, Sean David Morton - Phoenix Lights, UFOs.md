@@ -474,13 +474,13 @@ Okay. Well, look. These incredible photographs, two of them. Now there is a thir
 Yes.
 
 [00:42:59] Sean David Morton:  
-Fascinating case. I met Carlos Diaz about six months ago, and Carlos, gosh, as far as the scientific community is concerned in Mexico, Carlos Diaz is presenting some of the finest physical evidence that we've ever seen. Well,
+Fascinating case. I met Carlos Diaz about six months ago, and Carlos, gosh, as far as the scientific community is concerned in Mexico, Carlos Diaz is presenting some of the finest physical evidence that we've ever seen. For example -
 
 [00:43:17] Art Bell:  
-We all know how many sightings there have been in Mexico. Right.
+Well, we all know how many sightings there have been in Mexico.
 
-[00:43:21] Sean David Morton:  
-So much so that people are actually taking entire tours down to Tepoztlán, which is the town about 60 miles south of Mexico City where Carlos lives.
+[00:43:20] Sean David Morton:  
+Right. So much so that people are actually taking entire tours down to Tepoztlán, which is the town about 60 miles south of Mexico City where Carlos lives.
 
 [00:43:29] Art Bell:  
 Right.

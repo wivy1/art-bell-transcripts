@@ -889,7 +889,19 @@ Why?
 Because of a few things that have happened at the exact instant that the earthquake occurred. Every magma body in the west coast, minimally, and there's evidence spreading further out. But every magma body along all the entire Cascade Range in the Sierras, every known magma body shook at the exact instant of the earthquake, not later, not as normal scenarios would have it, which is with the force leaving the point that it's released and propagating out and then reaching an area in which a magma body exists.
 
 [01:00:43] Art Bell:  
-Okay, what is it? I've got you. So that is different than a normal earthquake. In other words, it was some collective event. Otherwise, all of these areas could not have shaken at the same moment. What does that mean to you?
+Okay, what is it?
+
+[01:00:43] Dorian Weisel:  
+Then-
+
+[01:00:44] Art Bell:  
+I've got you.
+
+[01:00:45] Dorian Weisel:  
+Okay.
+
+[01:00:46] Art Bell:  
+So that is different than a normal earthquake. In other words, it was some collective event. Otherwise, all of these areas could not have shaken at the same moment. What does that mean to you?
 
 [01:00:57] Dorian Weisel:  
 Well, let me give you another component of its unusual behavior. Landers is located essentially at the east, the southeast corner of the San Andreas Fault, and where it comes up from the Baja and then turns and goes west into the L.A. area, and then once again turns north. Landers is in the area where it comes from the south and then turns going west.
@@ -1264,7 +1276,13 @@ Hi. We've been hearing a lot about seismic activity on the west coast, and recen
 All right, Dorian, he is right. I've had a lot of callers from South Dakota, a lot of listeners up in Sioux Falls in that area, suddenly phoned in and said, "My God, we're beginning to have earthquakes." And normally, the Dakotas and Wisconsin; these are not earthquake-prone areas.
 
 [01:36:08] Dorian Weisel:  
-No, they actually, I believe, they are. It's just that we're talking about time scale, and that in the longer range picture, that there's a massive amount of earthquakes that we know about having have occurred over time back there, and it's just a matter of what's the mechanism involved in that. Because they aren't as frequent, the amount of study, I believe, hasn't been the same as we see in California. Going back to if the core of the Earth shifts, everything has to be has to reflect that change. One of another clues that I would suggest everyone be attentive to is that for the last couple months, Yellowstone National Park has shown signs of potential renewed volcanic activity. That's right, and that's another key of something further east. I really don't have a larger view of that whole part of the world. It's just that these are unusual events in themselves, and they fall in line as pieces of the puzzle, if you will.
+No, they actually, I believe, they are. It's just that we're talking about time scale, and that in the longer range picture, that there's a massive amount of earthquakes that we know about having have occurred over time back there, and it's just a matter of what's the mechanism involved in that. Because they aren't as frequent, the amount of study, I believe, hasn't been the same as we see in California. Going back to if the core of the Earth shifts, everything has to be has to reflect that change. One of another clues that I would suggest everyone be attentive to is that for the last couple months, Yellowstone National Park has shown signs of potential renewed volcanic activity.
+
+[01:37:00] Art Bell:  
+That's right.
+
+[01:37:00] Dorian Weisel:  
+And that's another key of something further east. I really don't have a larger view of that whole part of the world. It's just that these are unusual events in themselves, and they fall in line as pieces of the puzzle, if you will.
 
 [01:37:18] Art Bell:  
 Well, again, I know that you feel safe where you are, a quarter mile from the crater. Yeah, but if there was this giant shift of the core and magma shift along with it. Is it not likely that Kilauea would, when this all begins, Kilauea would react as well?
@@ -1420,7 +1438,13 @@ Hi, Greg.
 I'd like to ask actually several different things, but they relate to a seven-planet conjunction that begins on November 22nd and would actually run through Thanksgiving Day as well. Are seismologists looking at this as possibly a key trigger?
 
 [01:46:26] Dorian Weisel:  
-I don't know of any that are. No. I don't know of any that that cross over in such a dramatic way in the disciplines that they study.
+I don't know of any that are.
+
+[01:46:28] Art Bell:  
+No.
+
+[01:46:28] Dorian Weisel:  
+I don't know of any that that cross over in such a dramatic way in the disciplines that they study.
 
 [01:46:36] Art Bell:  
 Then don't forget the twelve planet conjunction coming up after 2000. So no, they generally don't, sir. What is your next question?

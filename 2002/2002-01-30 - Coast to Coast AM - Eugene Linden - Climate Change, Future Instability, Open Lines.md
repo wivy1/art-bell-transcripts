@@ -122,7 +122,19 @@ And they burn it, but with the linen, it burns. It burns kind of slow, so it doe
 These are the kinds of things that I imagined we were doing to the Afghanis to get information.
 
 [00:23:47] Caller 1 (Brandy):  
-No, no, the girl said that it felt like it felt warm, but it didn't feel uncomfortably warm. And while the candle was burning, she was getting like a little neck and shoulder massage. Yes. So she was a happy camper.
+No, no, the girl said that it felt like it felt warm, but it didn't feel uncomfortably warm. And while the candle was burning,
+
+[00:23:55] Art Bell:  
+Yes.
+
+[00:23:56] Caller 1 (Brandy):  
+She was getting like a little neck and shoulder massage.
+
+[00:23:58] Art Bell:  
+Yes.
+
+[00:23:59] Caller 1 (Brandy):  
+So she was a happy camper.
 
 [00:24:00] Art Bell:  
 Well, did blobs of gooey?
@@ -323,7 +335,13 @@ He really sounds like it.
 But he is not a born storyteller. I mean, that's all there is to it. Mel, you listen to him for a number of hours. You get anybody on here for three hours on the radio, and you start to get a read on them. And the read on Mel is whatever you think of that story, no way did he make it up. No way did someone make it up for him, and then he was sort of acting in it. No way.
 
 [00:29:13] Caller 3 (Bruce):  
-That's right. Well, how long would he have to take? I mean, he looks like Willie Nelson. You know, the truckers love him. I know it was incredible. Oh yeah. Anyway, I just had to make a comment. I haven't talked to you for a long time, but I just absolutely love your show, Art.
+That's right. Well, how long would he have to take? I mean, he looks like Willie Nelson. You know, the truckers love him. You know?
+
+[00:29:20] Art Bell:  
+I know, it was incredible.
+
+[00:29:21] Caller 3 (Bruce):  
+Oh yeah. Anyway, I just had to make a comment. I haven't talked to you for a long time, but I just absolutely love your show, Art.
 
 [00:29:27] Art Bell:  
 Thank you, and you take care.
@@ -838,7 +856,13 @@ It becomes more dangerous to have meetings. And so I hypothesized that buildings
 Are they really in New York now doing that?
 
 [01:02:51] Eugene Linden:  
-Yeah, there was a lot of discussion of that. Wow. You know, that positive air pressure building is simply a building that where when you open the door, air rushes out rather than in,
+Yeah, there was a lot of discussion of that.
+
+[01:02:54] Art Bell:  
+Wow.
+
+[01:02:55] Eugene Linden:  
+You know, that positive air pressure building is simply a building that where when you open the door, air rushes out rather than in,
 
 [01:03:01] Art Bell:  
 Right?
@@ -1126,7 +1150,7 @@ That's right.
 Earlier in the year, and it was I remember being at a meeting with a bunch of guys from the UN, and I was outraged when they did this, and I was outraged that nobody did anything to stop it.
 
 [01:26:00] Art Bell:  
-So was I, and I thought, "What's happened to them? Is karma?"
+So was I, and I thought, "What's happened to them is karma."
 
 [01:26:04] Eugene Linden:  
 Well, that's right, but they left a signal about what they were going to do and the type of regime they were in doing that. And I remember buttonholing guys and a bunch of officials at the UN who dealt with cultural artifacts, and I said, "Do any of you think that the Taliban will be in power in five years?" Not a single one did, and yet no one, because of this notion of sovereignty, was willing to even imagine a way in which of trying to stop them from destroying probably one of the wonders of the world, one of the great Buddhist artifacts, 1,500 years old, and that was a signal of the degree of rashness and radicalism of that regime, and which we you know and which we encountered a few months later, not that much later, because they provided a bed and a safe house for Osama bin Laden. I also remember I mentioned earlier I gave a couple of talks to the intelligence community, and at the end of one of these talks, they said, "Do you have any questions for us?" And I said- well, this is about a year and a half ago, and I had predicted in the book that something like this would happen. It's in the scenario on finance later in the book, but I said, you know, in the book I say I think there's about a 100% chance that there is going to be an attack on the U.S., a massive destructive attack.

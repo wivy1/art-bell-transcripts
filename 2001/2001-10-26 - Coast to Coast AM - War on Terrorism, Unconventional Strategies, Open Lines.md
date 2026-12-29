@@ -184,7 +184,13 @@ Well, they got aircraft carriers out there, don't they?
 No, we have aircraft carriers.
 
 [00:18:14] Caller 3 (Tom):  
-Well, yeah, that's what I mean, us. Yes. Well, load the aircraft carriers with cropduster planes and have them with mixtures of rendered pork fat and pork feces.
+Well, yeah, that's what I mean, us.
+
+[00:18:16] Art Bell:  
+Yes.
+
+[00:18:17] Caller 3 (Tom):  
+Well, load the aircraft carriers with cropduster planes and have them with mixtures of rendered pork fat and pork feces.
 
 [00:18:28] Art Bell:  
 Another dung drop.
@@ -2122,7 +2128,13 @@ Well, we could train dogs to you know sniff out explosives and gunpowder, and th
 So you're not going for bow wow boom, but bow wow sniffing for explosives. Is it you like that?
 
 [01:42:16] Caller 29 (Mark):  
-Sniff like how police dogs and airport security dogs do nowadays. Sure. I don't see why.
+Sniff like how police dogs and airport security dogs do nowadays.
+
+[01:42:21] Art Bell:  
+Sure.
+
+[01:42:22] Caller 29 (Mark):  
+I don't see why.
 
 [01:42:23] Art Bell:  
 But you've been to an airport where you've had a dog search your luggage, right?
@@ -3628,7 +3640,13 @@ Step one, we blast them with window-rattling, skull-splitting levels of Slim Whi
 Yeah, it softens them up.
 
 [02:46:44] Caller 51 (Brandi):  
-Okay, and then about a week, two later, everything people don't realize everything that we need to do this. Yes. We have in our National Football League. We send over the National Football League with the cheerleaders, and first we drop in the cheerleaders in their uniforms, and they dance and they cheer, and this is going to pull all these guys out, so we don't have to go in after them. And then while they're standing there, you know, jaws agape, then we send in the big linebackers and pull out Kevlar, and they take them all down. We just get them all, and then we sort them out later: the good guys and the bad guys.
+Okay, and then about a week, two later, everything people don't realize everything that we need to do this.
+
+[02:46:55] Art Bell:  
+Yes.
+
+[02:46:55] Caller 51 (Brandi):  
+We have in our National Football League. We send over the National Football League with the cheerleaders, and first we drop in the cheerleaders in their uniforms, and they dance and they cheer, and this is going to pull all these guys out, so we don't have to go in after them. And then while they're standing there, you know, jaws agape, then we send in the big linebackers and pull out Kevlar, and they take them all down. We just get them all, and then we sort them out later: the good guys and the bad guys.
 
 [02:47:23] Art Bell:  
 So the NFL could do it all by itself.
@@ -3742,7 +3760,13 @@ Oh, hi. Okay. Out of the box.
 Yes. Yes, indeed.
 
 [02:49:48] Caller 53 (Carolyn):  
-I suggest that we take our most violent and perverted criminals. Mm. They've lost their rights here by what they've done. Take them over there and leave them to fend for themselves.
+I suggest that we take our most violent and perverted criminals.
+
+[02:49:53] Art Bell:  
+Mm.
+
+[02:49:54] Caller 53 (Carolyn):  
+They've lost their rights here by what they've done. Take them over there and leave them to fend for themselves.
 
 [02:50:03] Art Bell:  
 Well, I mean, but prisoners who are just even those in prison for life have not lost their right to life. Now, you could suggest those on death row, maybe.

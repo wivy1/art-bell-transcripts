@@ -1566,7 +1566,13 @@ Boy, I listened to you a long time, and you really made some life changes for me
 That I have.
 
 [01:30:27] Caller 30 (Mike):  
-On the people you've had on your show. And I have a reoccurring dream every night and every afternoon, and it's me and another guy driving down through Texas, down through Mexico, but we can't get to South America. For some reason, all we see is a bunch of rocks and oceans. Like something happened.
+On the people you've had on your show.
+
+[01:30:31] Art Bell:  
+Mm-hmm.
+
+[01:30:32] Caller 30 (Mike):  
+And I have a reoccurring dream every night and every afternoon, and it's me and another guy driving down through Texas, down through Mexico, but we can't get to South America. For some reason, all we see is a bunch of rocks and oceans. Like something happened.
 
 [01:31:03] Art Bell:  
 You're gonna have to give me something to write down. What? What? What? You can't-

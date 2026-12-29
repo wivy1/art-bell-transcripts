@@ -1592,10 +1592,10 @@ No, not until later. Even though it became pretty obvious that's what was going 
 Of course,
 
 [01:22:05] Bob Lazar:  
-And this is just a joke or what? So it was like it was
+And this is just a joke or what?
 
-[01:22:10] Art Bell:  
-Like reading science fiction.
+[01:22:09] Art Bell:  
+So it was like it was like reading science fiction?
 
 [01:22:11] Bob Lazar:  
 Initially, it was, and it wasn't until the next time that I came down that I discovered it wasn't. The following time I came down, which was the only my second time to work, one of the hangar doors was open. Now I believe it was open intentionally.
@@ -1904,7 +1904,13 @@ Or the propulsion system. Anyway, the way it was configured was supplying the ba
 Three
 
 [01:39:01] Bob Lazar:  
-In a triad pattern. And what I found interesting is, you know, after being involved with the project, that kind of made me start looking into UFO stories to see what's true and what's not.
+In a triad pattern.
+
+[01:39:03] Art Bell:  
+Uh-huh.
+
+[01:39:04] Bob Lazar:  
+And what I found interesting is, you know, after being involved with the project, that kind of made me start looking into UFO stories to see what's true and what's not.
 
 [01:39:13] Art Bell:  
 Yes, sure.
@@ -2300,7 +2306,13 @@ Yeah. So I found out from them
 At that moment.
 
 [01:59:03] Bob Lazar:  
-Yeah, at that moment. Wonderful. This was something they had to slap in my face.
+Yeah, at that moment.
+
+[01:59:05] Art Bell:  
+Wonderful.
+
+[01:59:05] Bob Lazar:  
+This was something they had to slap in my face.
 
 [01:59:06] Art Bell:  
 Gee whiz, I wonder why they picked that moment to tell you.

@@ -1781,10 +1781,10 @@ Are they very much more aware of us than we are of them?
 You betcha. Yes, they are, and they see us not as solid figures. Because you have to remember that the level of vibration that they are on now is a much faster rate of vibration than we are on the physical world. The physical world, the molecules vibrate or move very, very slowly. It's a very dense, heavy place here. The spiritual dimension seems to be much faster, much quicker.
 
 [01:49:48] Art Bell:  
-So to them we would be
+So to them we would be moving very slowly.
 
-[01:49:50] James Van Praagh:  
-Moving very slowly. And can you imagine them coming back on this heavy, heavy atmospheric vibration? It's like, oh my God, it's so heavy. It's like walking through mud, you know. But what happens is when they look at us, they see us as an energy form. They don't see us as solid per se, because their world is solid where they are at, their natural world now. So they can walk through walls here. They can just go right through us. Many times people feel chills when they're around them.
+[01:49:51] James Van Praagh:  
+Exactly. And can you imagine them coming back on this heavy, heavy atmospheric vibration? It's like, oh my God, it's so heavy. It's like walking through mud, you know. But what happens is when they look at us, they see us as an energy form. They don't see us as solid per se, because their world is solid where they are at, their natural world now. So they can walk through walls here. They can just go right through us. Many times people feel chills when they're around them.
 
 [01:50:17] Art Bell:  
 That's right.

@@ -786,7 +786,13 @@ Well, point made. None of us have all the answers.
 Well, some people think they do.
 
 [01:13:22] Art Bell:  
-Yeah, I know, but I, you know, I disregard those people. Right. Have you looked into NDEs? I guess fairly carefully behind Doctor Moody, yes.
+Yeah, I know, but I, you know, I disregard those people.
+
+[01:13:25] T. Lee Baumann:  
+Right.
+
+[01:13:27] Art Bell:  
+Have you looked into NDEs, I guess fairly carefully behind Doctor Moody, yes?
 
 [01:13:36] T. Lee Baumann:  
 Yes, absolutely.

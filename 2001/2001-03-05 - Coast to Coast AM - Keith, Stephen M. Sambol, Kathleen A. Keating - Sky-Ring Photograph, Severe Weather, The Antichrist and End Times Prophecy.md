@@ -41,10 +41,16 @@ Yeah, you well, you did say something seemed to flash across the upper part of m
 And you know there again, Art, it could have just been a plane. I don't know. I mean, I'm not making any assumptions about what may have been there because I didn't get a picture of that, and I just saw it in peripheral vision.
 
 [00:03:55] Art Bell:  
-Oh, fair enough. But something apparently did move. That's right. Very interesting. And-
+Oh, fair enough. But something apparently did move.
+
+[00:03:59] Keith:  
+Right.
+
+[00:03:59] Art Bell:  
+That sounds very interesting. All right.
 
 [00:04:00] Keith:  
-As I said, there's you know there's three pretty active airports around my area, so that could not you know that could be anything. But when I saw that ring in the sky, that was just totally amazing to me. I've never seen anything like that. I can't imagine what would have caused that. And luckily, I had a camera with me.
+And as I said, there's you know there's three pretty active airports around my area, so that could not you know that could be anything. But when I saw that ring in the sky, that was just totally amazing to me. I've never seen anything like that. I can't imagine what would have caused that. And luckily, I had a camera with me.
 
 [00:04:22] Art Bell:  
 So what did you do? Just pull over?
@@ -341,7 +347,13 @@ Take care. If you want to see the photographs we're talking about, they're on my
 Yes.
 
 [00:13:32] Art Bell:  
-Okay, Steven. Welcome. You're in Santa Maria, California. Now I take it. Correct. Okay. Tell me a little bit about your career as a meteorologist.
+Okay, Steven. Welcome. You're in Santa Maria, California now, I take it?
+
+[00:13:35] Steven M. Sambol:  
+Correct.
+
+[00:13:36] Art Bell:  
+Okay. Tell me a little bit about your career as a meteorologist.
 
 [00:13:41] Steven M. Sambol:  
 Well, I started out by working for a local air pollution outfit. Did all kinds of things had to do with getting permits for power plants.
@@ -809,7 +821,13 @@ Well, we know that's true.
 And I think that greatly contributes to the issue that we're having to deal with right now with kids being killed or even just hurt by other students. Or,
 
 [00:39:41] Art Bell:  
-But no matter how you're raised, you're inculcated in you is still a sense of right and wrong. As you grow up with other children and play with them, you begin to understand it's wrong to hit somebody or it's wrong to take something and clobber somebody with it. Sure. You have those basics inculcated in you, even if you're in daycare.
+But no matter how you're raised, you're inculcated in you is still a sense of right and wrong. As you grow up with other children and play with them, you begin to understand it's wrong to hit somebody or it's wrong to take something and clobber somebody with it.
+
+[00:39:56] Caller 3:  
+Sure.
+
+[00:39:57] Art Bell:  
+You have those basics inculcated in you, even if you're in daycare.
 
 [00:40:01] Caller 3:  
 I agree. It's just that you don't necessarily have the loving attention of a parent who's really trying to instill in them the sense of goodness that they were raised with.
@@ -2414,7 +2432,13 @@ Yeah. Anyway, my question is: is the Antichrist obviously is out for Christians 
 Well, we're they're all looking for Jesus' second coming, and I guess by having this person show up, coming out of thin air at church meetings and religious or groups and stuff, healing the sick and doing all sorts of wonderful miracles. People might tend to believe he is the Messiah. He certainly has the capability of doing that. He's already healed thousands of people.
 
 [02:12:14] Caller 6 (Marble):  
-Well, because see, my belief that from reading the Bible is that if they say that Jesus is here or Jesus is there, you're not to believe it. That when Jesus comes again, all will see him. That's right, but most people forget that. And if we pay close attention to the Bible and read it more often, we would know who the real Messiah was.
+Well, because see, my belief that from reading the Bible-
+
+[02:12:18] Kathleen A. Keating:  
+Mm-hmm.
+
+[02:12:19] Caller 6 (Marble):  
+-is that if they say that Jesus is here or Jesus is there, you're not to believe it. That when Jesus comes again, all will see him. That's right, but most people forget that. And if we pay close attention to the Bible and read it more often, we would know who the real Messiah was.
 
 [02:12:36] Kathleen A. Keating:  
 I agree with you.

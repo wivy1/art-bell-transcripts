@@ -902,7 +902,13 @@ Well, okay, we call that just contrary. It that extra one is.
 You got a contrary nature, huh?
 
 [01:45:18] Red Elk:  
-Oh Lord, yes. Huh. Yeah, but anyway, I'm doing this on orders, and I don't obey any man. I don't obey any man.
+Oh Lord, yes.
+
+[01:45:19] Art Bell:  
+Uh-huh.
+
+[01:45:21] Red Elk:  
+Yeah, but anyway, I'm doing this on orders, and I don't obey any man. I don't obey any man.
 
 [01:45:28] Art Bell:  
 I mean, you're doing this on whose orders?

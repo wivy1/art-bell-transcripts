@@ -2490,7 +2490,7 @@ My name's Kevin in Lancaster, Pennsylvania, and we have a lot of Amish around he
 Well, you will be.
 
 [02:07:19] Caller 10 (Kevin):  
-Safe and economical for me to buy?
+What's safe and economical for me to buy?
 
 [02:07:20] Lia Marie Danks:  
 Yeah,

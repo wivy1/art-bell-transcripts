@@ -347,7 +347,19 @@ All the way through it, yes.
 Didn't you? Didn't you try to? Then we tried to bust Saddam Hussein. The-
 
 [00:39:56] Art Bell:  
-No, no, I understand. To break a vein in his head? Yeah. No, we did not, sir. We discussed the possibility, and everybody said it would be wrong. So we didn't do it. That's the way that worked out. There was a suggestion during that war that he's such a bad guy that why don't we all concentrate on, you know, just one little vein going, and that would be it, right? But it was decided against. East of the Rockies, you don't have a lot of time, but you're on the air. Hello.
+No, no, I understand. To break a vein in his head?
+
+[00:40:02] Caller 5 (John):  
+Yeah.
+
+[00:40:03] Art Bell:  
+No, we did not, sir. We discussed the possibility,
+
+[00:40:06] Caller 5 (John):  
+Ah.
+
+[00:40:06] Art Bell:  
+And everybody said it would be wrong. So we didn't do it. That's the way that worked out. There was a suggestion during that war that he's such a bad guy that why don't we all concentrate on, you know, just one little vein going, and that would be it, right? But it was decided against. East of the Rockies, you don't have a lot of time, but you're on the air. Hello.
 
 [00:40:34] Caller 6:  
 Well, a pleasant, good evening from Oklahoma.
@@ -737,7 +749,19 @@ Right, I mentioned that to a-
 Could quite conceivably completely reset the magnetites of the human brain. We'd all be having a very blond Southern California day.
 
 [01:14:26] Art Bell:  
-You mean like hitting a reset button on a computer? The human brain. Cool. Well, then satellite TV wouldn't matter, would it? Oh man! So it would go to the equator, or roughly, or near it.
+You mean like hitting a reset button on a computer?
+
+[01:14:29] Sean David Morton:  
+Exactly.
+
+[01:14:30] Art Bell:  
+The human brain. Cool.
+
+[01:14:31] Sean David Morton:  
+Yeah.
+
+[01:14:31] Art Bell:  
+Well, then satellite TV wouldn't matter, would it? Oh man! So it would go to the equator, or roughly, or near it.
 
 [01:14:40] Sean David Morton:  
 Yes.

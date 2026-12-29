@@ -185,7 +185,13 @@ No cars out in the woods. I'm wondering if...
 Well, what do these lights look like? Do they look like a lantern would look?
 
 [00:38:21] Caller 3 (Hannah):  
-They do look like a lantern would look. They kind of bob through the air. They move through the woods and they kind of just dissipate after a while. And I've
+They do look like a lantern would look. They kind of bob through the air. They move through the woods and they kind of just dissipate after a while.
+
+[00:38:31] Art Bell:  
+Hmm.
+
+[00:38:32] Caller 3 (Hannah):  
+And I've seen them.
 
 [00:38:32] Art Bell:  
 Have you actually have you seen these yourself?

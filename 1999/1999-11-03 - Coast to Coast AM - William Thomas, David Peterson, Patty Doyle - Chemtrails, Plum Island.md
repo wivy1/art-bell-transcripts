@@ -1621,13 +1621,19 @@ All right. Well, I'll just take it at face value. I know it has. East of the Roc
 Yes, Art. To put this whole encephalitis situation into context, I live in Westchester County. We were sprayed recently. Right. People should be aware of the fact that encephalitis outbreaks have occurred in the northeastern United States for as long as there's been, you know, Europeans here. Not this stuff, though. Well, you know, Art, diseases do mutate over time. The movie Awakenings, I believe it was called, with Robert De Niro and Robin Williams, was based on a real life story about the encephalitis outbreak in New York back, I believe, in the 1930s. Right. So it, you know, yellow fever, malaria have occurred even in the Northeast. So, you know, we should just place this all, I think, in a historical context.
 
 [02:13:40] Art Bell:  
-Yes, but I have heard the scientists, you know, really well qualified scientists who are working on this say that they have no idea how West Nile could have showed up in this mutated form in North America. No idea at all. I mean, they're genuinely puzzled about this. It
+Yes, but I have heard the scientists, you know, really well qualified scientists who are working on this say that they have no idea how West Nile could have showed up in this mutated form in North America. No idea at all. I mean, they're genuinely puzzled about this. It doesn't seem logical.
 
-[02:13:57] Caller 15:  
-Doesn't seem logical. Well, there was even a lot of problems of identifying it. Some some people said West Nile. Some people said St. Louis. Yep. There's a lot of gray area. Yeah, and that's
+[02:14:00] Caller 15:  
+Oh, there was even a lot of problems of identifying it. Some some people said West Nile. Some people said St. Louis.
+
+[02:14:06] Art Bell:  
+Yep.
+
+[02:14:07] Caller 15:  
+There's a lot of gray area.
 
 [02:14:09] Art Bell:  
-Because it has mutated, either naturally or by the hand of man, we don't know. Something's going on, William. We have come to the end of the program. Well, all I can say is thank you, and of course you'll be back again. And as the story develops, William, my door is open. You know that.
+Yeah, and that's because it has mutated, either naturally or by the hand of man, we don't know. Something's going on, William. We have come to the end of the program. Well, all I can say is thank you, and of course you'll be back again. And as the story develops, William, my door is open. You know that.
 
 [02:14:31] William Thomas:  
 Art, thank you very much for this opportunity, and I want to thank the many people who have supported my work and my research. I spoke for many of you tonight, and in some of your voices. Thank you all very much.

@@ -1007,7 +1007,19 @@ I agree,
 And that we might be someone else's guinea pigs, and we may have been that for thousands of years. And there may be very high factions in, let's say, governments that might know this. And the last thing they want to do is tell the people they govern, "Oh, guess what? We're being manipulated by higher intelligences. There's nothing we can do about it, but continue to vote and continue to pay your taxes." And they can, oh, by the way, they can also violate our airspace at their discretion, and there's not a darn thing we can do about it.
 
 [01:43:54] Art Bell:  
-Well, I think we're getting closer. And somebody with the resources of Robert Bigelow is perhaps just what I've been looking for, and just what all science in this area has been looking for. It's just absolutely riveting. In other words, there is something absolutely real here. And here was the second part of our discussion. I suggested to him. You recall the Brookings report, oh yes, study done for the government that said things would fall apart if such a revelation were made. It's been 30 years since that Brookings report, and one of the things I suggested to him is that we commission another 30 years of movies about aliens and people like yourself telling us what's occurred in the paranormal world. 30 years since then. Let me ask you: If such a study was done today, what do you think the answer would be? If the question was, "How would the American public react?"
+Well, I think we're getting closer. And somebody with the resources of Robert Bigelow is perhaps just what I've been looking for, and just what all science in this area has been looking for. It's just absolutely riveting. In other words, there is something absolutely real here. And here was the second part of our discussion. I suggested to him. You recall the Brookings report?
+
+[01:44:26] Barry Taff:  
+Oh yes.
+
+[01:44:27] Art Bell:  
+Study done for the government that said things would fall apart
+
+[01:44:30] Barry Taff:  
+Mm-hmm.
+
+[01:44:30] Art Bell:  
+if such a revelation were made. It's been 30 years since that Brookings report, and one of the things I suggested to him is that we commission another 30 years of movies about aliens and people like yourself telling us what's occurred in the paranormal world. 30 years since then. Let me ask you: If such a study was done today, what do you think the answer would be? If the question was, "How would the American public react?"
 
 [01:45:05] Barry Taff:  
 That's a hard question to answer, Art, because the problem, the reason it's hard, because it's a very subjective response, and that it's so subjective because, see, unless these things affect your daily life and alter what you feel about yourself and the world around you, people don't care. It's cocktail hour talk. It's, you know, movie of the week stuff. It's going up to see the new the biggest feature film blockbuster feature film about it. But when it affects your life, what you believe about where you come from, where you're going, what your family does, if you should pay taxes, if you should believe and trust your government, That's when it. And also, the biggest thing, if it shatters your belief in your godhead, in religion, and that's a real big thing for Western society.
@@ -1619,7 +1631,13 @@ Used to be serviced out of, I think American out here. We actually got wind of i
 I'm sure they wouldn't. And actually, it's still going on.
 
 [02:34:05] Barry Taff:  
-And there was a TV movie made about it. Yep. With Ernest Borgnine.
+And there was a TV movie made about it.
+
+[02:34:07] Art Bell:  
+Yep.
+
+[02:34:07] Barry Taff:  
+With Ernest Borgnine.
 
 [02:34:08] Art Bell:  
 That's a fact, Doctor. Hold on, we'll be right back to you. It is bottom of the hour. I'm Art Bell, and this is Coast to Coast. Or is that Ghost to Ghost AM?

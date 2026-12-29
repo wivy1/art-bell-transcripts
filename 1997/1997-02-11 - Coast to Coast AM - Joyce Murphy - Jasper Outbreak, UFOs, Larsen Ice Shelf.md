@@ -1398,16 +1398,31 @@ West of the Rockies, you're on the air with Joyce Murphy and Art Bell. Hi.
 Good morning, Art.
 
 [01:15:01] Art Bell:  
-Good morning. Good
+Good morning.
 
 [01:15:01] Caller 10:  
-Back.
+Welcome back.
 
 [01:15:02] Art Bell:  
 Thank you.
 
 [01:15:02] Caller 10:  
-And good morning, Joyce. I'm sorry I didn't get your last name. Murphy. Murphy. Murphy. I wanted to mention a couple of things that have been going on in Southern California, and I'm not sure if Joyce is familiar with them or not. One is the bacteria that's affecting the children. Has affected several children down here too. Have died.
+And good morning, Joyce. I'm sorry I didn't get your last name.
+
+[01:15:05] Art Bell:  
+Murphy. Murphy.
+
+[01:15:05] Joyce Murphy:  
+Oh, good morning.
+
+[01:15:06] Caller 10:  
+Murphy.
+
+[01:15:07] Joyce Murphy:  
+Murphy.
+
+[01:15:07] Caller 10:  
+I wanted to mention a couple of things that have been going on in Southern California, and I'm not sure if Joyce is familiar with them or not. One is the bacteria that's affecting the children. Has affected several children down here too. Have died.
 
 [01:15:24] Art Bell:  
 What?

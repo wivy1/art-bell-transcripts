@@ -1392,10 +1392,10 @@ Oh, I do too. I'm with you.
 Then I think then Pat Buchanan has no chance because they are going to show other associations.
 
 [02:09:30] Caller 13 (Mark):  
-All right, but let me put this plug in for Pat though. On that note, the fact that that Pratt came to Buchanan and asked for relief from his position only for a period of time so he could straighten this out and then come back. I heard other people say, "Hey, Pat should have just fired the guy out of hand right now. Get rid of him. It's over with. Let's move on." But see, this is one thing about Pat. I think that I think one of the strongest things he has going for him is that he is an honest guy. And he said tonight, or he said it
+All right, but let me put this plug in for Pat though. On that note, the fact that that Pratt came to Buchanan and asked for relief from his position only for a period of time so he could straighten this out and then come back. I heard other people say, "Hey, Pat should have just fired the guy out of hand right now. Get rid of him. It's over with. Let's move on." But see, this is one thing about Pat. I think that I think one of the strongest things he has going for him is that he is an honest guy. And he said tonight, or he said in the debate—
 
 [02:10:00] Art Bell:  
-Was, sir. He said it was lies. Pat said
+He said it was, sir. He said it was lies. Pat said
 
 [02:10:05] Caller 13 (Mark):  
 Yeah.
@@ -1730,7 +1730,13 @@ Yeah, they're crawling all over everybody that's have anybody that had anything 
 Well, second major one that's caught the press is
 
 [02:25:21] Caller 19 (Dave):  
-In the last two weeks, right? And this it has been confirmed that they're just trying to figure out the reasons why. Now they're trying to track it down to maybe someone that worked with the railroad, or maybe someone that had a vengeance against one of the employees, or someone in higher up in the management. That's what they're trying to lean towards right now. That's what they're trying to ask everybody. And of course, everybody doesn't have a whole lot of whole lot to say, but it hit hit hit everybody's devices. That's a surprise.
+In the last two weeks.
+
+[02:25:23] Art Bell:  
+Yeah.
+
+[02:25:23] Caller 19 (Dave):  
+Right. And this it has been confirmed that they're just trying to figure out the reasons why. Now they're trying to track it down to maybe someone that worked with the railroad, or maybe someone that had a vengeance against one of the employees, or someone in higher up in the management. That's what they're trying to lean towards right now. That's what they're trying to ask everybody. And of course, everybody doesn't have a whole lot of whole lot to say, but it hit hit hit everybody's devices. That's a surprise.
 
 [02:25:59] Art Bell:  
 Sure.

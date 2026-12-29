@@ -1973,7 +1973,13 @@ Yes.
 If somebody produces this particular brainwave pattern that we saw in the Zen master, you would say any scientist, electrical engineer would be able to say over his head there would be a torus in phase space. It's a mathematical abstraction, but I make a leap of sort of intuition, maybe a leap of faith, by saying that's probably what people who describe halos are seeing. In fact, the traditional place to wear a yarmulke is exactly over the place of the brain where the halo is most likely to appear.
 
 [01:45:06] Art Bell:  
-That's true. I guess. I guess that's true. That's going to take a little digesting on my part. Yes. So.
+That's true. I guess. I guess that's true. That's going to take a little
+
+[01:45:14] James V. Hardt:  
+Yes.
+
+[01:45:14] Art Bell:  
+digesting on my part. Yes. So.
 
 [01:45:18] James V. Hardt:  
 Well, let me say this: we discovered this, you know, through a process of looking at when we found the pattern in the Zen master.

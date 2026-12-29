@@ -290,10 +290,16 @@ Oh, so that's a new one. So you think that we might have essentially done both, 
 That we took them out to the desert, we filmed a practice, told them, "Okay, this is what you're gonna do when you get up here." Right. And when we actually set them up, we ran into a problem that nobody thought would ever happen. And that was the broadcast. What about the book in 1969? What was our broadcast capability? Could we actually send an audio and video signal all the way from the moon back to Earth?
 
 [00:35:10] Art Bell:  
-Yeah, we could uninterrupted. Yeah, we could
+Yeah, we could.
+
+[00:35:11] Caller 4:  
+Uninterrupted.
+
+[00:35:12] Art Bell:  
+Yeah, we could.
 
 [00:35:13] Caller 4:  
-Look at today's technology. We could barely get a signal around the country sometimes.
+Well, look at today's technology. We could barely get a signal around the country sometimes.
 
 [00:35:19] Art Bell:  
 Well, yeah, but see, the moon has this really good line of sight to the Earth.

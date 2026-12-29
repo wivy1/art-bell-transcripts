@@ -338,7 +338,19 @@ According to your standard accounts, you wouldn't have- You would just have some
 Oh, I was going to get to that. Well, are you believing then that some sort of extraterrestrial source is responsible for our creation, our placement here, and is still to this day watching over us? Is that-
 
 [00:28:05] Michael Cremo:  
-Well, I'll tell you what we're looking at. Right at the present moment, you've got three main theories of human origins. You've got number one, the Darwinian idea that we evolved from some simple one-celled creature. Yes. Yes. You could call that descent with modification, but starting with the simple things, and then gradually all the other plants and animals, and finally the human beings come. Yes. Then you have the standard creationist idea, which is that God pops it all into being somehow right in the beginning.
+Well, I'll tell you what we're looking at. Right at the present moment, you've got three main theories of human origins. You've got number one, the Darwinian idea that we evolved from some simple one-celled creature.
+
+[00:28:24] Art Bell:  
+Yes. Yes.
+
+[00:28:25] Michael Cremo:  
+You could call that descent with modification, but starting with the simple things, and then gradually all the other plants and animals, and finally the human beings come.
+
+[00:28:37] Art Bell:  
+Yes.
+
+[00:28:38] Michael Cremo:  
+Then you have the standard creationist idea, which is that God pops it all into being somehow right in the beginning.
 
 [00:28:46] Art Bell:  
 Right.

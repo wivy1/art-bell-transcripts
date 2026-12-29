@@ -53,13 +53,19 @@ It is absolutely real. I'm basing everything. I, it is real because if anyone ch
 All right. Well, the big one's coming up next week. Thanks. Next week, you will have all kinds of entertaining reversals. Yes, of course. On the incredible phone call, it's already gone to work on that, and I'm not going to give you any hint of what it is, even though I sort of know. A Mark Fuhrman has been reversed. That should be very interesting, and a number of others. So it's going to be a very interesting show next week. I have other interesting things working on tap for next week that I don't want to talk about just yet. One of the shows is going to be on Egypt that will blow your socks off. Somebody who is ready to talk, as it were. East of the Rockies, you're on the air. Good morning.
 
 [00:25:02] Caller 2 (Kirk):  
-All right.
+Art?
 
 [00:25:03] Art Bell:  
 Yes.
 
 [00:25:04] Caller 2 (Kirk):  
-Ah, this is Kirk in Alvin, Texas. Yes, sir. I'm glad to get through finally. I just wanted to make a comment about Dame Dames.
+Ah, this is Kirk in Alvin, Texas.
+
+[00:25:06] Art Bell:  
+Yes, sir.
+
+[00:25:07] Caller 2 (Kirk):  
+I'm glad to get through finally. I just wanted to make a comment about Dame Dames.
 
 [00:25:12] Art Bell:  
 Sure.
@@ -764,10 +770,10 @@ Well, Frances Barwood, a Phoenix City Councilwoman simply requested that there b
 I absolutely agree with you on that point.
 
 [01:14:46] Art Bell:  
-I mean, if something appeared over my city, I damn well want to know what it was. And
+I mean, if something appeared over my city, I damn well want to know what it was.
 
 [01:14:50] Edward A. Dames:  
-I would do the same thing.
+And I would do the same thing.
 
 [01:14:51] Art Bell:  
 Sure. All right. Anyway, here's before we get into tough stuff after the top of the hour. Ed, I purchased a TRV module one, not because I wanted to learn remote viewing, but because I desperately wanted to understand the TRV process. Now that I've seen the process explained and demonstrated, I've got a question that relates to a comment you made on our previous Coast program. You said angels can interfere with a TRV session. Since TRV appears to be a cut and dry, follow the algorithm and checklist procedure, I'd like to know how you determine whether or not you are experiencing angelic interference. How are these entities able to disrupt a session when the process is so structured?
@@ -1781,7 +1787,13 @@ I believe so. Yes.
 Not everybody's a fighter. Not everybody's going to eat chlorella and worms and do whatever it takes to stay alive. Nor are they going to want to. And they're just better off. Some of them not knowing. I agree with that. That's a hard harsh statement, but I believe it's true, personally. West of the Rockies, you're on the air with Major Ed Dames. Hi,
 
 [02:37:01] Caller 15 (Lynn):  
-Hello. This is Lynn. I'm speaking to you from Kennewick, Tri-Cities, Washington. Yes, and I'm very pleased to have gotten in touch with you. I've got both your books, and my name is spelled like Lynn Whitely. Spelled his first name. All right. But any rate, my question is: Is there any way for us to see this object, this cylindrical object coming toward us, and is there a way to extrapolate the direction from where it come from? If it's with respect to that.
+Hello. This is Lynn. I'm speaking to you from Kennewick, Tri-Cities, Washington.
+
+[02:37:04] Art Bell:  
+Hi there. Yes.
+
+[02:37:06] Caller 15 (Lynn):  
+And I'm very pleased to have gotten in touch with you. I've got both your books, and my name is spelled like Lynn Whitely. Spelled his first name. All right. But any rate, my question is: Is there any way for us to see this object, this cylindrical object coming toward us, and is there a way to extrapolate the direction from where it come from? If it's with respect to that.
 
 [02:37:27] Art Bell:  
 Or why? Or why not extrapolate and ask if there's any way to stop it?
@@ -2093,15 +2105,27 @@ First thing I'd like to ask is, where's the nearest place to me that might be su
 Huh?
 
 [02:53:48] Edward A. Dames:  
-Depends on the individuals we find. We hit the search term sanctuary. We get as a technogroup, remote viewing search terms, going up into the collective unconscious, and there is a number of different places on the planet that appear to be fit those criteria. One is a Western, actually Eastern British Columbia. There are a couple places in the Rockies, Switzerland, a few places in Polynesia, and we haven't explored the topic thoroughly. But all these places have one thing in common: they have caves, caves, caves.
+Depends on the individuals we find. We hit the search term sanctuary. We get as a technogroup, remote viewing search terms, going up into the collective unconscious, and there is a number of different places on the planet that appear to be fit those criteria. One is a Western, actually Eastern British Columbia. There are a couple places in the Rockies, Switzerland, a few places in Polynesia, and we haven't explored the topic thoroughly. But all these places have one thing in common: they have caves.
+
+[02:54:28] Caller 20:  
+Caves.
+
+[02:54:29] Edward A. Dames:  
+Caves. Mm-hmm.
 
 [02:54:31] Art Bell:  
-Remember, caves or lava tubes. Remember keyword underground.
+Remember
+
+[02:54:32] Edward A. Dames:  
+Caves or lava tubes.
+
+[02:54:33] Art Bell:  
+Remember keyword underground.
 
 [02:54:35] Caller 20:  
 Yes. Well, I don't think we have anything like that here in South Carolina.
 
-[02:54:40] Art Bell:  
+[02:54:40] Edward A. Dames:  
 Then you need to dig.
 
 [02:54:41] Caller 20:  

@@ -729,14 +729,12 @@ What bothers me is that of what you speak, all the first signs are already there
 Well, we're looking at first economic catastrophe here. You know, we let's face it, we're not going to have the money to be able to repair the kinds of damages that any more of these vicious storms will cause. So our economy will be shot first before our infrastructure, the rest of our infrastructure. It's going to get grim, particularly in the next four and a half to six years. We're looking at very, very serious conditions environmentally.
 
 [01:20:34] Art Bell:  
-I saw somebody ask you on one of the programs that was on the videotape. I think
+I saw somebody ask you on one of the programs that was on the videotape.
 
 [01:20:39] Edward A. Dames:  
-That might have been on the Discovery Channel, The Real X Files, The True Story of America's Psychic
+I think that might have been on the Discovery Channel, The Real X Files, The True Story of America's Psychic Spies.
 
 [01:20:44] Art Bell:  
-Spies.
-
 That's what they called it, The Real X Files. They said that, or they asked you, well, okay, then why haven't you predicted the stock market? Why haven't you predicted lottery numbers? And your answer was that those are very small spikes in the future, and that they're much harder to read, and that you see the larger events much more clearly. Is that true?
 
 [01:21:06] Edward A. Dames:  
@@ -797,10 +795,10 @@ Mm-hmm.
 What to do? What to do? If we see somebody allegedly gearing up to launch one, do we launch a first strike or preempt it? If someone is getting ready to launch a potential adversary is getting ready to launch a preemptive strike against the United States, and all indications to our intelligence community, our indications and warning communities say that that's going to happen, what do we do? Well, the answer is we we wait. We wait until we see the missile take off. Now, that means we have to have an effective anti missile, anti-ballistic missile defense for the United States, or we have to do something else, and that something else is what goes on in Area 51. There is another way to defend or attempt to defend, which is almost impossible against ballistic missiles once they go ballistic and once they enter the Earth's atmosphere over North America, we really can't defend effectively against them. But there's something else that we can do if we can get to a missile launch site fast enough before an ICBM gets into the upper levels of the Earth's atmosphere. We can kill it there in the enemy's own country, in a potential adversary's own land. Now you have to move really fast to do that, and you run into all kinds of problems. But when people like Ben Rich and the Skunk Works back years ago got together to build some really esoteric devices, satellites and SR-71s and all kinds of wonderful things. They pulled together a group of very eclectic thinkers, brilliant engineers, who really didn't work well as a group. But if you really babysit these individuals and you're a good project manager, individuals, very brilliant engineers working together can come up with objects that, for all intents and purposes, appear to be alien. And that is in fact what's happening at Area 51. You're seeing the limits of our technical technological base being pushed, because people, these engineers, theoretically, can develop all kinds of things that can exceed most of our wildest dreams. But we're limited by our material sciences Predominantly, to what we can build, but still, when you build something that flies like a bat out of hell and it's coated with diamond-coated surfaces, very expensive, can move at levels of Mach 18, something very fast. You can take it off from the United States, where U.S. held territory, beyond the ground and in the area in the neighborhood of an ICBM that has just taken off, kill it, disable it, and come back home. That's what's going on there. This is the nation.
 
 [01:28:15] Art Bell:  
-I believe it. I believe it. This is
+I believe it. I believe it, man.
 
 [01:28:17] Edward A. Dames:  
-Our nation's Sunday punch.
+This is our nation's Sunday punch.
 
 [01:28:19] Art Bell:  
 Oh, we've been talking for I don't know how long and getting rumors and more than rumors of craft that are flying in from the Pacific at incredible speeds.
@@ -1797,10 +1795,10 @@ Consideration of such things. What do you think after listening to that program 
 Well, you know the latter. I just I don't know, but I mean the whole thing, from different points of view, you know, is just you know fascinating.
 
 [02:27:55] Art Bell:  
-You're right. I appreciate your call, sir. So one
+You're right. I appreciate your call, sir.
 
 [02:27:56] Caller 5:  
-More thing.
+So one more thing.
 
 [02:27:57] Art Bell:  
 Oh yes.

@@ -509,7 +509,13 @@ Wow, how about that, huh? That is well. He just obviously is, you know, somebody
 Yes,
 
 [00:48:26] Caller 8:  
-That's really the reason I was calling, Art. I'm a little nervous. I've never done this before. I listened to the show last night with that fellow on, and of course you know the market recovered today and everything. But you know, I've heard people that are similar to him. Actually, my dad reads all these screwy newsletters and whatnot. And the one thing I was going to mention, you know, to get a kind of a full a balanced perspective on it. Yes. What you may want to do is check out some of Warren Buffett's books, and I and Louis Rukeyser's newsletter because they have a totally different take than this world is coming to an end type deal.
+That's really the reason I was calling, Art. I'm a little nervous. I've never done this before. I listened to the show last night with that fellow on, and of course you know the market recovered today and everything. But you know, I've heard people that are similar to him. Actually, my dad reads all these screwy newsletters and whatnot. And the one thing I was going to mention, you know, to get a kind of a full a balanced perspective on it.
+
+[00:48:57] Art Bell:  
+Yes.
+
+[00:48:58] Caller 8:  
+What you may want to do is check out some of Warren Buffett's books, and I and Louis Rukeyser's newsletter because they have a totally different take than this world is coming to an end type deal.
 
 [00:49:12] Art Bell:  
 What is their take?
@@ -2354,16 +2360,28 @@ And we talked some data, talked shop, and had a great time in that stratospheric
 Excellent.
 
 [03:04:01] Caller 34 (Steve):  
-And I met Keith Rowland. Oh you did. Down there yeah.
+And I met Keith Rowland.
+
+[03:04:03] Art Bell:  
+Oh, you did.
+
+[03:04:04] Caller 34 (Steve):  
+Down there yeah.
 
 [03:04:05] Art Bell:  
 That's right.
 
 [03:04:05] Caller 34 (Steve):  
-And Keith if you're out there hi. He's out there. Yeah. You guys did one heck of a job with that split screen technology. Wasn't that something?
+And Keith if you're out there hi.
 
-[03:04:14] Art Bell:  
-That was amazing.
+[03:04:07] Art Bell:  
+He's out there.
+
+[03:04:08] Caller 34 (Steve):  
+Yeah. You guys did one heck of a job with that split screen technology, I must say.
+
+[03:04:13] Art Bell:  
+Wasn't that something? That was amazing, huh?
 
 [03:04:15] Caller 34 (Steve):  
 That was really, really something. But I had to call and say hi and you know welcome back from your vacation.
@@ -2519,10 +2537,10 @@ Yes, sir.
 Oh, that's extremely disturbing.
 
 [03:14:02] Art Bell:  
-It is. It is because I'm afraid I'll meet him somewhere in a dark alley or something. Well, I mean,
+It is. It is because I'm afraid I'll meet him somewhere in a dark alley or something.
 
-[03:14:12] Caller 36 (NX601):  
-I suppose it's the height of paranoia on his part. Not only the Canadian conspiracy, but your his brake lines being cut by you.
+[03:14:10] Caller 36 (NX601):  
+Well, I mean, I suppose it's the height of paranoia on his part. Not only the Canadian conspiracy, but your his brake lines being cut by you.
 
 [03:14:18] Art Bell:  
 Yeah, I cut his brake lines. Like I even know where he is.

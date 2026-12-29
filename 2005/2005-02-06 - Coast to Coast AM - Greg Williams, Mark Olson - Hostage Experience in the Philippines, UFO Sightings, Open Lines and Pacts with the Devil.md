@@ -1818,7 +1818,7 @@ That deep?
 And we would get big things like trunks and trees, and just anything we could carry, and -
 
 [02:01:11] Art Bell:  
-Throw them in.
+And throw them in.
 
 [02:01:12] Caller 9 (Kimberly):  
 The funny, well, there was a lot of funny things about plus the stories, but as I was telling you earlier, that about within maybe 50 yards of the hole, a circumference there was, it was all bush, but it was quiet. You couldn't hear any birds. You couldn't hear any squirrels.

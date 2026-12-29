@@ -592,7 +592,13 @@ Good morning, Art. How are you?
 I'm fine. Where are you?
 
 [00:50:57] Caller 10 (Greg):  
-This is Greg calling from Anchorage. Yes. It's been a long time.
+This is Greg calling from Anchorage.
+
+[00:50:59] Art Bell:  
+Yes.
+
+[00:50:59] Caller 10 (Greg):  
+It's been a long time.
 
 [00:51:01] Art Bell:  
 Oh, it certainly has. KENI Anchorage, of course.
@@ -1186,7 +1192,10 @@ Hi, Art. Steve from South Dakota.
 Hello, Steve.
 
 [01:20:02] Caller 18 (Steve):  
-I think you should go to Egypt.
+I think you should go.
+
+[01:20:05] Art Bell:  
+To Egypt?
 
 [01:20:06] Caller 18 (Steve):  
 Yes.
@@ -2575,7 +2584,13 @@ So if people wish to, there's actually an organisation in England that actually 
 All right. Why don't you go ahead and give me the internet site? Go ahead and read it out.
 
 [02:28:02] Caller 35:  
-It's www. Right. Dot moose. That's m w o s e.
+It's www.
+
+[02:28:04] Art Bell:  
+Right.
+
+[02:28:05] Caller 35:  
+Dot moose. That's M double O S E.
 
 [02:28:08] Art Bell:  
 Moose.
@@ -2701,13 +2716,25 @@ Okay.
 See you later. Geez, what an internet address. That's one thing they have got to do. They've got to fix on the internet some of these addresses. Holy mackerel! I'm not even sure that would fit in the area where you've got to put the address. I suppose it would, but complicated. Well, that's our international line. If you want to call us from any other country in the world, get the AT&T operator. That's the AT&T operator, or the country code, the AT&T USA direct country code for your country, and then call 800-893-0903. That's 800-893-0903, and it'll be toll-free. West of the West of the Rockies, you're on the air. Good morning.
 
 [02:30:47] Caller 36:  
-Hello. Hello.
+Hello.
 
-[02:30:49] Art Bell:  
-Where are you?
+[02:30:48] Art Bell:  
+Hello. Where are you?
 
 [02:30:51] Caller 36:  
-I'm in L.A. L.A. Right. I want to comment about that guest you had the other week ago on sleep therapy analysis. Sleep paralysis. Right. Well, you know, it says to let go when when you feel that. To me, I think it's a spirit because it happened to me about a year ago. And man, let me run you down on that. About three thirty in the morning. Yep. I'm sleeping. Right. I have the blanket over my neck. All of a sudden, they go over my head. I feel someone jump on me. I'm paralyzed. Can't move. Oh, bad, bad, bad. And then I feel a hand coming up to my neck.
+I'm in L.A.
+
+[02:30:51] Art Bell:  
+L.A. Right.
+
+[02:30:52] Caller 36:  
+I want to comment about that guest you had the other week ago on sleep therapy analysis.
+
+[02:30:57] Art Bell:  
+Sleep paralysis.
+
+[02:30:59] Caller 36:  
+Right. Well, you know, it says to let go when when you feel that. To me, I think it's a spirit because it happened to me about a year ago. And man, let me run you down on that. About three thirty in the morning. Yep. I'm sleeping. Right. I have the blanket over my neck. All of a sudden, they go over my head. I feel someone jump on me. I'm paralyzed. Can't move. Oh, bad, bad, bad. And then I feel a hand coming up to my neck.
 
 [02:31:24] Art Bell:  
 That's an attack.
@@ -2845,10 +2872,16 @@ No. All right. Stand by. Here it comes. Now we'll see. I've got two of them. I d
 Well, if that don't get you out of the woods in a hurry.
 
 [02:36:35] Art Bell:  
-Yeah, that's right. Nothing will. That's right. Okay.
+Yeah, that's right. Nothing will. That's right.
 
 [02:36:37] Caller 38 (Rusty):  
-The second point was, if you elect me as president, I promise shuttle rides for everybody, and the space shuttle.
+Okay. The second point was, if you elect Rusty as president,
+
+[02:36:43] Art Bell:  
+Yes.
+
+[02:36:43] Caller 38 (Rusty):  
+I promise shuttle rides for everybody in the space shuttle.
 
 [02:36:47] Art Bell:  
 Oh, now you're cooking! Now you're cooking! A big master list, at the very least, right?

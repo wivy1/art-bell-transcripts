@@ -517,7 +517,7 @@ Well, right. How's your batting average?
 Oh, that's a very funny and tricky question. A thousand, I'd have to say.
 
 [00:55:57] Art Bell:  
-In other words, I take it you do consults for people. You get together with the people in their animals, right?
+In other words, I take it you do consults for people. You get together with the people and their animals, right?
 
 [00:56:03] Amelia Kinkade:  
 I teach now.

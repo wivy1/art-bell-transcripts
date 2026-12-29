@@ -587,7 +587,13 @@ Ray Davis.
 Ray Davis. So you called Ray.
 
 [00:32:48] Mark Schwab:  
-I called Ray at home, and I'm like, Ray, You know me to be a pretty sane guy. He's like, yeah. So I told him everything, and he couldn't believe it. He kind of, I mean, he was laughing, but he believed me. Like you gotta understand, this stuff sounds kind of funny back in the barn. I'm like, yeah, I can imagine. So he knows this girl who was a paranormal expert who apparently has been on our station before and done stuff with our station before. Her name was Mary Ann. So he called Mary Ann, and he said, you know, she can find out just being on the phone with you whether or not they're in there or if you're just crazy. I'm like, all right, great. Hopefully she'll tell me I'm crazy and I can just go on with life. And so he arranges it that at 3:10 that afternoon on our afternoon drive show, I'll be on with Mike, who was our show host, and Mary Ann will be on the phone too. So 3:10 rolls around, I go back to the house, not knowing what to expect. Everything was cool. Nobody. I mean, you know, I walked in. I didn't have anything throwing stuff at me. I guess. Yeah. So I get on the phone. I recount my story to Mike and everyone who's listening. He thinks I'm half nuts, and then she starts to tell me what's up. She's like, "Well, I'll tell you this. Where's your- where's the room with the twin beds?" I'm like, "I never told you I had twin beds." So.
+I called Ray at home, and I'm like, Ray, You know me to be a pretty sane guy. He's like, yeah. So I told him everything, and he couldn't believe it. He kind of, I mean, he was laughing, but he believed me. Like you gotta understand, this stuff sounds kind of funny back in the barn. I'm like, yeah, I can imagine. So he knows this girl who was a paranormal expert who apparently has been on our station before and done stuff with our station before. Her name was Mary Ann. So he called Mary Ann, and he said, you know, she can find out just being on the phone with you whether or not they're in there or if you're just crazy. I'm like, all right, great. Hopefully she'll tell me I'm crazy and I can just go on with life. And so he arranges it that at 3:10 that afternoon on our afternoon drive show, I'll be on with Mike, who was our show host, and Mary Ann will be on the phone too. So 3:10 rolls around, I go back to the house, not knowing what to expect. Everything was cool. Nobody. I mean, you know, I walked in. I didn't have anything throwing stuff at me. I guess.
+
+[00:33:56] Art Bell:  
+Yeah.
+
+[00:33:56] Mark Schwab:  
+So I get on the phone. I recount my story to Mike and everyone who's listening. He thinks I'm half nuts, and then she starts to tell me what's up. She's like, "Well, I'll tell you this. Where's your- where's the room with the twin beds?" I'm like, "I never told you I had twin beds." So.
 
 [00:34:14] Art Bell:  
 Did you tell anybody?
@@ -1122,7 +1128,13 @@ But yeah, so it was pretty weird. Yeah, I actually do have a lot of better ghost
 Oh.
 
 [01:22:43] Caller 4 (Josh):  
-And I'd like to try to play that for you if I can. Oh. Yeah, this was over a year ago on the Halloween before last.
+And I'd like to try to play that for you if I can.
+
+[01:22:45] Art Bell:  
+Oh.
+
+[01:22:46] Caller 4 (Josh):  
+Yeah, this was over a year ago on the Halloween before last.
 
 [01:22:50] Art Bell:  
 Yes.
@@ -1425,7 +1437,13 @@ And when I had come back again once from doing something where I didn't want the
 Right.
 
 [01:35:33] Caller 5 (Bob):  
-They were looking just below the ceiling, which is very high, probably about 8 feet off the floor, is where they were looking, and I couldn't see anything. So I went over and I opened up on the of the three windows. This be the window left. I opened the shades on the window right. I opened the curtains, and out of the corner of my eye, not my central vision, yes, but my peripheral vision, I could see a darkness, and it looked sort of like what you would expect a gingerbread man to look like. That is to say, no definite limbs, but yes, there were what looked like legs, arms, and a head and a torso, but no, no real definition. No, you could not see, you know, a finger, fingernail. You could not see. Oh, brother. And here's this thing, and I cannot hear it. I cannot see it.
+They were looking just below the ceiling, which is very high, probably about 8 feet off the floor, is where they were looking, and I couldn't see anything. So I went over and I opened up on the of the three windows. This be the window left. I opened the shades on the window right. I opened the curtains, and out of the corner of my eye, not my central vision, yes, but my peripheral vision, I could see a darkness, and it looked sort of like what you would expect a gingerbread man to look like. That is to say, no definite limbs, but yes, there were what looked like legs, arms, and a head and a torso, but no, no real definition. No, you could not see, you know, a finger, fingernail. You could not see.
+
+[01:36:22] Art Bell:  
+Oh, brother.
+
+[01:36:23] Caller 5 (Bob):  
+And here's this thing, and I cannot hear it. I cannot see it.
 
 [01:36:27] Art Bell:  
 All right, listen, we're way out of time here.
@@ -1731,13 +1749,25 @@ I don't think it was. It didn't appear that way. But as I'm trying to, as I see 
 A face.
 
 [01:55:47] Caller 9:  
-It comes toward me. Doesn't say anything, or at least I'm not hearing anything. Yes. And it comes toward me, and then fades back.
+It comes toward me. Doesn't say anything, or at least I'm not hearing anything.
+
+[01:55:51] Art Bell:  
+Yes.
+
+[01:55:52] Caller 9:  
+And it comes toward me, and then fades back.
 
 [01:55:53] Art Bell:  
 Can you make out any detail?
 
 [01:55:55] Caller 9:  
-Well, not at that time, but I relate the story to the guys I work with the next day, and I'm saying, well, maybe it was my sister, or I thought, well, maybe the room's haunted or something, or maybe it was the maid or something, or I was dreaming or something. Yes. Anyway, that was Thursday. That was late. That was a late Wednesday night. The next day, I relate the story. Friday morning, I get a call from my wife saying I have some bad news. That my niece has died. She committed suicide. Well, I find out, and I didn't connect it at the time. But I'm thinking, and I tell the guys this. Well, maybe that was my niece that came to the room. So I go back to Montana for the funeral. I'm the one of the last persons to view my niece before the funeral, and it was that face that I saw. I didn't recognize it at first. I thought maybe it was my sister. But then, as I see my niece at the viewing, it was her face, and that's what I saw. She had come to the room when I was in Oklahoma City.
+Well, not at that time, but I relate the story to the guys I work with the next day, and I'm saying, well, maybe it was my sister, or I thought, well, maybe the room's haunted or something, or maybe it was the maid or something, or I was dreaming or something.
+
+[01:56:08] Art Bell:  
+Yes.
+
+[01:56:09] Caller 9:  
+Anyway, that was Thursday. That was late. That was a late Wednesday night. The next day, I relate the story. Friday morning, I get a call from my wife saying I have some bad news. That my niece has died. She committed suicide. Well, I find out, and I didn't connect it at the time. But I'm thinking, and I tell the guys this. Well, maybe that was my niece that came to the room. So I go back to Montana for the funeral. I'm the one of the last persons to view my niece before the funeral, and it was that face that I saw. I didn't recognize it at first. I thought maybe it was my sister. But then, as I see my niece at the viewing, it was her face, and that's what I saw. She had come to the room when I was in Oklahoma City.
 
 [01:56:55] Art Bell:  
 Well, you had quite an encounter, didn't you?
@@ -2541,7 +2571,13 @@ Yeah. Really, that's why we probably won't, you know, call on that thing this su
 Right.
 
 [02:40:04] Caller 19 (Deb):  
-That's how cold I felt, so deep inside my soul. I didn't realize that I was really that thick. It was so deep. Well, after that, I thought, forget this noise. So I took all those books. I took them to the patio, put them in our hibachi, and I torched the things. Wow. I have never had anything happen like that since. Not like we've had things happen, but not like that. Not evil.
+That's how cold I felt, so deep inside my soul. I didn't realize that I was really that thick. It was so deep. Well, after that, I thought, forget this noise. So I took all those books. I took them to the patio, put them in our hibachi, and I torched the things.
+
+[02:40:23] Art Bell:  
+Wow.
+
+[02:40:23] Caller 19 (Deb):  
+I have never had anything happen like that since. Not like we've had things happen, but not like that. Not evil.
 
 [02:40:30] Art Bell:  
 Well, that sure is some story, ma'am.

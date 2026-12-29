@@ -969,10 +969,16 @@ What about forward? What if you wanted to increase the speed and actually go for
 Well, that's easy. That's one of the fun things about time is that it is just a technology problem, as we put it before, to go into the future faster than you normally do. Einstein taught us how to do this. I mean, there's the sort of cheap and easy way to do it, which is to go into suspended animation, but that doesn't quite count. The more interesting way to do it is to move near the speed of light. If you move around, even just around in circles, at a speed close to the speed of light, then when you're done and you stop and you talk to your friends, you will have experienced less time to have passed than they will. The problem is you can't go back. So if you move at the speed of light for what feels to you like a week, and you do it so effectively that you come back and everyone else has seen 100 years go by,
 
 [01:44:54] Art Bell:  
-You're permanently ahead.
+Uh-huh. You're permanently ahead.
 
 [01:44:55] Sean Carroll:  
-You're there. You're stuck. You can't come back. That's right. As far as we know, this is what the laws of physics, as we currently understand them, say. This is something where we have to admit the boundaries of what we understand and what we don't. We don't understand the laws of physics well enough to say that there aren't loopholes in that. So that's another thing that we're still thinking about: is it possible to warp space and time so dramatically that you could go back and report from what you discovered in the future?
+You're there. You're stuck. You can't come back. That's right.
+
+[01:44:58] Art Bell:  
+Huh.
+
+[01:44:59] Sean Carroll:  
+As far as we know, this is what the laws of physics, as we currently understand them, say. This is something where we have to admit the boundaries of what we understand and what we don't. We don't understand the laws of physics well enough to say that there aren't loopholes in that. So that's another thing that we're still thinking about: is it possible to warp space and time so dramatically that you could go back and report from what you discovered in the future?
 
 [01:45:26] Art Bell:  
 Doctor, when I was a child, I was told with some confidence that the universe was expanding. However, not at a faster rate. Moreover, at some point, like a rubber band, it would get out there as far as it could go and would snap back, and there would be a collapse. Now, is that whole idea collapsing?

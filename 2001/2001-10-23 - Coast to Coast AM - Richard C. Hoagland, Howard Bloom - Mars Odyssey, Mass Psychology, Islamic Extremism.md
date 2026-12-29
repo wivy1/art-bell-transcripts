@@ -527,7 +527,13 @@ So if you're going after this incredible symbolic foundations of the republic, w
 Yeah, they probably concluded that themselves.
 
 [00:40:04] Richard C. Hoagland:  
-You have got to top yourself. Hence the reason. A few sick people, even if they're dying quietly in ones and twos, is not going to terrify the United States of America. Blowing away Washington with a small nuclear device would. Yes. It would completely change the structure of our society, our government, homeland security. You know, we would be in a condition of martial law if that were to take place. So the name of the game is to stop it. So if you know it's Washington, you've narrowed it down now to that 10 square mile area. But where in Washington? Well, I told one of my sources tonight that I think that I have a basic clue. If I were trying to do this, I would have hidden one of those nukes in the top of the Washington Monument when it was being renovated in the last couple three years. Remember, it stood there with scaffolding around it.
+You have got to top yourself. Hence the reason. A few sick people, even if they're dying quietly in ones and twos, is not going to terrify the United States of America. Blowing away Washington with a small nuclear device would.
+
+[00:40:20] Art Bell:  
+Yes, it would.
+
+[00:40:20] Richard C. Hoagland:  
+It would completely change the structure of our society, our government, homeland security. You know, we would be in a condition of martial law if that were to take place. So the name of the game is to stop it. So if you know it's Washington, you've narrowed it down now to that 10 square mile area. But where in Washington? Well, I told one of my sources tonight that I think that I have a basic clue. If I were trying to do this, I would have hidden one of those nukes in the top of the Washington Monument when it was being renovated in the last couple three years. Remember, it stood there with scaffolding around it.
 
 [00:40:57] Art Bell:  
 Yes.
@@ -929,7 +935,19 @@ You know exactly what it will do. It will make Osama a martyr, and Islam is driv
 It's true.
 
 [01:19:12] Howard Bloom:  
-And we are galvanized. Now, I've been raising the question ever since Princess Diana died, within the context of the International Paleopsychology Project, of why this is true. And evolutionarily, none of us have really come up with a good explanation. But it is a simple fact of life. You can galvanize a society by having a martyr. On the other hand, Osama bin Laden and his right-hand man, who is an obstetrician from Egypt, are very clever people. Look what they've done. They have reinvented part of our infrastructure and turned it into a bomb. They have turned our airplanes into bombs. Yes. They have begun to. They have begun to saw away at the links that coordinate and bond our society. Right now, our postal service is in disarray. Our Congress is in disarray. Yes, been evicted from its own building.
+And we are galvanized. Now, I've been raising the question ever since Princess Diana died, within the context of the International Paleopsychology Project, of why this is true. And evolutionarily, none of us have really come up with a good explanation. But it is a simple fact of life. You can galvanize a society by having a martyr. On the other hand, Osama bin Laden and his right-hand man, who is an obstetrician from Egypt, are very clever people. Look what they've done. They have reinvented part of our infrastructure and turned it into a bomb. They have turned our airplanes into bombs.
+
+[01:19:53] Art Bell:  
+Yes.
+
+[01:19:53] Howard Bloom:  
+They have begun to. They have begun to saw away at the links that coordinate and bond our society. Right now, our postal service is in disarray. Our Congress is in disarray.
+
+[01:20:08] Art Bell:  
+Yes.
+
+[01:20:08] Howard Bloom:  
+Been evicted from its own building.
 
 [01:20:08] Art Bell:  
 The nation is shocked. The economy is shocked and weakening. Look, all of these things are true.
@@ -1079,7 +1097,13 @@ They're victims of war, and every day that you go to work, I'm trying to tell pe
 You know, before we move on, victim, we say they're victims of war, right? But we don't know for sure yet who actually is doing this? And there are those who suggest it might not be Al Qaeda or something like it. May be, it may even be domestic. Some suggest I don't buy into that. But how do we know? In your studies, do you deem it possible that it might not be Osama with the anthrax?
 
 [01:31:06] Howard Bloom:  
-It might not be Osama with the anthrax. Absolutely, militant groups in the United States. We have, you know, we have our Christian militia groups, and people talked about them during the '90s a great deal. People aren't talking about them very much these days. That's right. But let's rephrase what this war is all about.
+It might not be Osama with the anthrax. Absolutely, militant groups in the United States. We have, you know, we have our Christian militia groups, and people talked about them during the '90s a great deal. People aren't talking about them very much these days.
+
+[01:31:20] Art Bell:  
+That's right.
+
+[01:31:21] Howard Bloom:  
+But let's rephrase what this war is all about.
 
 [01:31:22] Art Bell:  
 They are still there, though.
@@ -1327,10 +1351,16 @@ Well, one of the tricky things this is also in Global Brain. One of the tricky t
 Well, you can imagine that as you can the actual militia groups or yeah any sure any extreme group could conceivably be behind this.
 
 [01:54:49] Howard Bloom:  
-Yes, right, exactly. But we know who's behind the bombing of the World Trade Center. Now, if you want to know more about what's being said in the Islamic world, first of all, I agree totally with you. In the fact, or maybe I disagree. I feel that we must do what was done in World War One. Woodrow Wilson summoned the moguls of Hollywood, and he summoned the moguls of the publishing industry, and he summoned all the superstars of his time, and he said to them, "We need every avenue of expression available in our popular culture and in our high class culture, and we need it to resonate with a single message that we are fighting for democracy, that we are fighting for the very life of democracy, and that we must fight with everything we've got-it's the Churchillian message-and it's going to be a fight to the death.
+Yes, right, exactly. But we know who's behind the bombing of the World Trade Center. Now, if you want to know more about what's being said in the Islamic world, first of all, I agree totally with you. In the fact, or maybe I disagree. I feel that we must do what was done in World War One. Woodrow Wilson summoned the moguls of Hollywood, and he summoned the moguls of the publishing industry, and he summoned all the superstars of his time, and he said to them, "We need every avenue of expression available in our popular culture and in our high class culture, and we need it to resonate with a single message that we are fighting for democracy, that we are fighting for the very life of democracy, and that we must fight with everything we've got-it's the Churchillian message.
 
-[01:55:41] Art Bell:  
-I wonder. Yes. I wonder how many people really, really, really actually understand that.
+[01:55:40] Art Bell:  
+And it's going to be a fight to the death. I wonder.
+
+[01:55:42] Howard Bloom:  
+Yes.
+
+[01:55:43] Art Bell:  
+I wonder how many people really, really, really actually understand that.
 
 [01:55:46] Howard Bloom:  
 Too few. Nobody. Almost nobody understands that.
@@ -2073,12 +2103,24 @@ Yes, they do.
 So when we represent a heaven and a hell, we're trying to represent an internal experience. But back to what Sharon was saying, yes, we need a powerful sense of the goals toward which we are reaching because without a sense of those goals, we do not have the inspiration. We just don't have the psychic fire. That it.
 
 [02:54:30] Art Bell:  
-By the way, close to topic here, I had a detailed, serious message from a woman the other day, who said and talk about out of the box, Howard. She said, "What you do is you recruit thousands or hundreds of thousands, if necessary, of PMS women. Oh no! Oh, oh yeah. Who then you then equip with the proper weapons? Right. Which she claimed they barely needed anyway with their attitudes.
+By the way, close to topic here, I had a detailed, serious message from a woman the other day, who said and talk about out of the box, Howard. She said, "What you do is you recruit thousands or hundreds of thousands, if necessary, of PMS women."
 
-[02:55:01] Howard Bloom:  
+[02:54:53] Howard Bloom:  
+Oh no!
+
+[02:54:54] Art Bell:  
+Oh, oh yeah. Who then you then equip with the proper weapons.
+
+[02:54:59] Howard Bloom:  
 Right.
 
-[02:55:01] Art Bell:  
+[02:55:00] Art Bell:  
+Which she claimed they barely needed anyway with their attitudes.
+
+[02:55:05] Howard Bloom:  
+Right.
+
+[02:55:06] Art Bell:  
 They would just clean up over there, parachute them in. This was a serious suggestion. She wasn't kidding. It wasn't a joke. She really meant it.
 
 [02:55:10] Howard Bloom:  

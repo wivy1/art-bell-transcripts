@@ -259,8 +259,14 @@ John, is the president aware that he does not hold the top security clearance?
 [00:27:26] John Lear:  
 No. Everybody that has a clearance thinks the one he has is the top.
 
+[00:27:31] Art Bell:  
+Is the top.
+
+[00:27:32] John Lear:  
+Right.
+
 [00:27:32] Art Bell:  
-Is the top? Yeah. That would absolutely make sense to me. And so to have knowledge of this that mankind is an experiment, you would have to be at that top ten level.
+Is the top. Yeah. That would absolutely make sense to me. And so to have knowledge of this that mankind is an experiment, you would have to be at that top ten level.
 
 [00:27:44] John Lear:  
 Majestic.
@@ -356,7 +362,7 @@ Frequency's not low enough, John. We can talk to subs if you get frequency low. 
 Well, it could be. I think it's all part of that cube on top of the tripod that sits on top of the tripod that receives and transmits the souls. Whether they're processed, you know, I don't know. I know this is that we cannot take advantage of lessons we've learned in a previous lifetime because that information is short-circuited. Now, some people can access that, but it's extremely rare. For some reason, we're not allowed to profit by the mistakes that our soul made in a previous lifetime.
 
 [00:34:05] Art Bell:  
-Yes, it seems so unfair, but we don't understand the structure of it all. But yes, I've always thought of that as so unfair. And if what you're saying is true, then that will explain some other things we're going to talk about. But do you? So you know nothing beyond? I don't even know where to go here. Richard C. Hoagland, of course, pointed out a number of very large, very large structures on the moon. By the way, Richard's taken a lot of really big heat lately. I guess you're aware of that, huh?
+Yes, it seems so unfair, but we don't understand the structure of it all. But yes, I've always thought of that as so unfair. And if what you're saying is true, then that will explain some other things we're going to talk about. But do you? So you know nothing beyond? I don't even know where to go here. Richard Hoagland, of course, pointed out a number of very large, very large structures on the moon. By the way, Richard's taken a lot of really big heat lately. I guess you're aware of that, huh?
 
 [00:34:34] John Lear:  
 Yeah, you know, there's no single person has done more to expose the NASA cover-up than Richard C. Hoagland, and you know they have various government guys out there that are really gunning for him. We have one on the Fantastic Forum. We call him Yankee Yo-Yo because all he does is badmouth Richard C. Hoagland, and Richard C. Hoagland's the good guy.
@@ -914,7 +920,19 @@ That's a fascinating concept. Gravity is instantaneous. Yes. We know the speed o
 We'd have no way to measure that. That's why we don't know how fast gravity goes propagates.
 
 [01:20:33] Art Bell:  
-There wouldn't be a way to measure that, would there? No. The more I think about it. That we have. Right. So the speed of gravity, that you can't even say it has a speed. It's instantaneous. That's fascinating. I've never. I don't think I've ever heard anybody say that before, nor even speak of the speed of gravity, since we don't understand it. But what a concept that it's instantaneous, as in it always is, always was, and always will be. So it's always there. But there is a speed to it. You're suggesting some sort of speed,
+There wouldn't be a way to measure that, would there?
+
+[01:20:36] John Lear:  
+No.
+
+[01:20:37] Art Bell:  
+The more I think about it.
+
+[01:20:38] John Lear:  
+Not that we have.
+
+[01:20:39] Art Bell:  
+Right. So the speed of gravity, that you can't even say it has a speed. It's instantaneous. That's fascinating. I've never. I don't think I've ever heard anybody say that before, nor even speak of the speed of gravity, since we don't understand it. But what a concept that it's instantaneous, as in it always is, always was, and always will be. So it's always there. But there is a speed to it. You're suggesting some sort of speed,
 
 [01:21:12] John Lear:  
 No, instantaneous.
@@ -1337,7 +1355,13 @@ Hi, am I in the air?
 Oh, you are.
 
 [01:55:54] Caller 2:  
-Okay, hi. I just have a quick question for John Lear. It's great to finally speak with you. Back when I was five, six, seven years old, I always had a feeling that you know these so-called aliens had something directly to do with the beings that people experience when they have a near-death experience or you know life after death. Because you know, people basically explain the same type of beings. They either describe greys or beings of light, and even military personnel have described seeing beings of light, you know, along with Greys. Yes. And I was taking a hard what you said about what's going on on the side of the moon. I think they do have something to do with the recycling of our souls. I think that on a level that we cannot comprehend with the human mind, and I think that our government knows that there's something about this, but they don't want to admit it because they don't want to give up the control that they have over people. And I wanted to get your thoughts on that, John.
+Okay, hi. I just have a quick question for John Lear. It's great to finally speak with you. Back when I was five, six, seven years old, I always had a feeling that you know these so-called aliens had something directly to do with the beings that people experience when they have a near-death experience or you know life after death. Because you know, people basically explain the same type of beings. They either describe greys or beings of light, and even military personnel have described seeing beings of light, you know, along with Greys.
+
+[01:56:27] Art Bell:  
+Yes.
+
+[01:56:27] Caller 2:  
+And I was taking to heart what you said about what's going on on the side of the moon. I think they do have something to do with the recycling of our souls. I think that on a level that we cannot comprehend with the human mind, and I think that our government knows that there's something about this, but they don't want to admit it because they don't want to give up the control that they have over people. And I wanted to get your thoughts on that, John.
 
 [01:56:55] John Lear:  
 I don't understand the question.
@@ -1973,7 +1997,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It's funny. Years ago, when I first interviewed John, we then tended to talk about an awful lot of hardware. You know, the hardware aspect of all of this, the gravity amplifiers, the manner of space travel, just UFO sightings, that sort of thing. And toward the end of that series of interviews that I did with John, he began to talk about human beings as containers, and that's kind of where we left it. He said, "You know, I do you know more? Yes. Well, I'm not going to tell you about that because you wouldn't believe it, or it's too crazy, or whatever." Well, tonight the rest of the story has sort of unwound, and to me it does add up to a belief system, a kind of a belief system. It replaces for John obviously what many Christians believe to be the reason that we're here, and all the rest of it. And I wonder if John finds it to be a satisfactory belief system. If he's satisfied, comforted by the knowledge that. Well, he obviously believes this. I wonder if it is satisfying. It is interesting. All those years ago, that's kind of where we left off, and I just sort of understood tonight that I'm hearing the rest of the story, the whole rest of the story, and it does amount to a belief system, as Christians believe what is said in the Bible. You, John, obviously, from all the reading and research you've done, you believe this. So, I guess the question is: Are you? Do you find what you believe to be true about our nature, and all you've said tonight. Do you find that a satisfying?
 
 [02:35:32] John Lear:  
-It works for me. I'm certainly not, you know, trying to sell it to anybody else. I don't have any videotapes to sell. I don't have a website. I know. Not selling a book. I don't intend to write a book. However, if I did write a book, the name of it would be "The First Hundred Dumbest Things I Ever Did in an Airplane." But I'm not going to be writing that for a while.
+It works for me. I'm certainly not, you know, trying to sell it to anybody else. I don't have any videotapes to sell. I don't have a website.
+
+[02:35:40] Art Bell:  
+I know.
+
+[02:35:40] John Lear:  
+You know, I'm not selling a book. I don't intend to write a book. However, if I did write a book, the name of it would be "The First Hundred Dumbest Things I Ever Did in an Airplane." But I'm not going to be writing that for a while.
 
 [02:35:54] Art Bell:  
 Yeah, Jim Fast Blasted me the following from L.A.: "Art, if what John is saying is true, why love? Why live? Why should we strive for something that's merely a facade or distraction? So we wouldn't find out that we're merely containers for some alien race. Why not just die and end the experiment?"

@@ -1663,7 +1663,31 @@ You realize that seems terribly unfair.
 No, I think that's completely fair.
 
 [02:18:25] Art Bell:  
-Well, no, how is that fair? Now, now, Peter, listen to me. If it's a conscious part of the mind that reincarnates with absolutely no memories of prior behavior, right? Then it's getting karma that is punishing it like a little black cloud following it around, punishing it for something it has no memory of. Now, where's the fairness in that?
+Well, no, how is that fair? Now, now, Peter, listen to me. If it's a conscious part of the mind that reincarnates -
+
+[02:18:32] Peter Novak:  
+Mm-hmm.
+
+[02:18:32] Art Bell:  
+With absolutely no memories -
+
+[02:18:34] Peter Novak:  
+No memory.
+
+[02:18:34] Art Bell:  
+Of prior behavior.
+
+[02:18:36] Peter Novak:  
+Right.
+
+[02:18:37] Art Bell:  
+Then it's getting karma that is punishing it like a little black cloud following it around -
+
+[02:18:44] Peter Novak:  
+Right.
+
+[02:18:44] Art Bell:  
+Punishing it for something it has no memory of. Now, where's the fairness in that?
 
 [02:18:49] Peter Novak:  
 Okay, well,
