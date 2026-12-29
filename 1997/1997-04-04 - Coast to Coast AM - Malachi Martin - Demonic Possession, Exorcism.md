@@ -1480,7 +1480,7 @@ Yes.
 [02:14:25] Caller 1 (Suzanne):  
 This is Suzanne calling you. I was really interested. I talked to my or tried to talk to the priest in my parish about this, and I was interested in your thoughts and your teachings about the scriptures' warnings of false prophets.
 
-[02:14:39] Unknown Speaker 3:  
+[02:14:39] Malachi Martin:  
 Yes.
 
 [02:14:40] Caller 1 (Suzanne):  
@@ -1894,14 +1894,20 @@ No.
 [02:34:58] Caller 5:  
 The secret that that was supposed to be revealed and
 
-[02:35:00] Unknown Speaker 4:  
-Oh,
+[02:35:00] Malachi Martin:  
+Oh, oh, oh,
 
 [02:35:01] Caller 5:  
-Oh,
+so far never been revealed.
 
-[02:35:01] Malachi Martin:  
-Oh, the Fatima secret. Yes, yes, the Fatima secret is something that was written down by the person who received the secret information back in the 1930s, And the '20s, and the person who wrote it down is still alive. Her name is Lucia, and she's a nun in Spain, in Coimbra. She's a Carmelite nun, and it's called the Third Secret. And it was sent over to the Pope, and according to the instructions that Lucia got, Sister Lucia got from the Blessed Virgin Mary, she says and claims, and we all accept it. It was the Pope of 1960 who was supposed to reveal the secret and do and follow out the instructions, do what it said. The Pope of 1960 was the Good Pope John, the 23rd. He refused to do that. He refused to obey Our Lady. He refused the mandate of heaven. He refused to publish the secrets, and he refused to do what it said. And consequently, consequently, we're in trouble. That's roughly the third secret. Now, what's the third secret? It's rather a dire document, ma'am. It's not pleasant reading at all. I'm under oath not to reveal the actual details of it because I read it.
+[02:35:02] Malachi Martin:  
+the Fatima secret.
+
+[02:35:03] Art Bell:  
+Yes.
+
+[02:35:04] Malachi Martin:  
+Yes, the Fatima secret is something that was written down by the person who received the secret information back in the 1930s, And the '20s, and the person who wrote it down is still alive. Her name is Lucia, and she's a nun in Spain, in Coimbra. She's a Carmelite nun, and it's called the Third Secret. And it was sent over to the Pope, and according to the instructions that Lucia got, Sister Lucia got from the Blessed Virgin Mary, she says and claims, and we all accept it. It was the Pope of 1960 who was supposed to reveal the secret and do and follow out the instructions, do what it said. The Pope of 1960 was the Good Pope John, the 23rd. He refused to do that. He refused to obey Our Lady. He refused the mandate of heaven. He refused to publish the secrets, and he refused to do what it said. And consequently, consequently, we're in trouble. That's roughly the third secret. Now, what's the third secret? It's rather a dire document, ma'am. It's not pleasant reading at all. I'm under oath not to reveal the actual details of it because I read it.
 
 [02:36:30] Art Bell:  
 You read it.
@@ -2110,8 +2116,8 @@ Yes.
 [02:43:55] Caller 7 (Jack):  
 coming being just around the corner.
 
-[02:43:57] Unknown Speaker 5:  
-Yeah.
+[02:43:57] Malachi Martin:  
+Yes, yes.
 
 [02:43:57] Caller 7 (Jack):  
 And I find I have a really hard time preparing for the future when I think about things like
@@ -2272,7 +2278,7 @@ Yeah.
 [02:50:29] Malachi Martin:  
 I mean, the best spy is somebody you don't know is a spy. The best enemy in this society is the one you don't know is the enemy.
 
-[02:50:37] Unknown Speaker 6:  
+[02:50:37] Caller 8 (Jason):  
 Right.
 
 [02:50:38] Malachi Martin:  
@@ -2650,7 +2656,7 @@ I assume it exists. But there's intelligent life in the cosmos, and there is. Th
 [03:02:57] Malachi Martin:  
 I can't assume that.
 
-[03:02:57] Unknown Speaker 7:  
+[03:02:57] Art Bell:  
 All right.
 
 [03:02:57] Malachi Martin:  

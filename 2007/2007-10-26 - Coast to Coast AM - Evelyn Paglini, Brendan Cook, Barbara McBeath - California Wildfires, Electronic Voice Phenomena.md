@@ -2250,11 +2250,8 @@ Yes.
 [02:05:02] Art Bell:  
 Yeah.
 
-[02:05:06] Unknown Speaker 14:  
-Boy,
-
 [02:05:08] Art Bell:  
-I'll tell you, there is a lot of suggestion involved in these things, isn't there? In other words, when you said that, all of a sudden I hear I'll catch you.
+Boy, I'll tell you, there is a lot of suggestion involved in these things, isn't there? In other words, when you said that, all of a sudden I hear I'll catch you.
 
 [02:05:17] Brendan Cook:  
 That is, and unfortunately, that really is the nature with a lot of these voices. They're very subjective. It's we say well this is what you're going to hear, and most people are going to go well that's what I hear.
@@ -2316,7 +2313,7 @@ On this one, this is at a different location. We went on an investigation. We ar
 [02:08:07] Art Bell:  
 Here we go.
 
-[02:08:09] Unknown Speaker 15 (recording):  
+[02:08:09] Unknown Speaker 14 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:08:23] Art Bell:  
@@ -2340,7 +2337,7 @@ Yeah, it could be.
 [02:09:15] Art Bell:  
 Could be. All right, here it is again.
 
-[02:09:17] Unknown Speaker 15 (recording):  
+[02:09:17] Unknown Speaker 14 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:09:32] Art Bell:  
@@ -2591,7 +2588,7 @@ Yes, we would, but it's never been offered yet. So.
 [02:19:44] Art Bell:  
 Well, I guess it's as easy for the person to get out a recorder, listen to the program, learn how to do it, and do it themselves, right?
 
-[02:19:51] Unknown Speaker 16:  
+[02:19:51] Unknown Speaker 15:  
 Yep.
 
 [02:19:53] Art Bell:  
@@ -2600,7 +2597,7 @@ Okay. To Weatherford, Texas, and Devon, you're on with the GIS.
 [02:19:57] Caller 12 (Devon):  
 Hi. Well, I guess I'd like to start by saying I can sympathize with the other driver. I drive all night long delivering newspapers, so I kind of know what he's feeling. The recording with the woman with the broken neck. When I was listening to it, it sounded like she was asking, like, who broke her neck, as opposed to accusing.
 
-[02:20:17] Unknown Speaker 17:  
+[02:20:17] Unknown Speaker 16:  
 Oh.
 
 [02:20:21] Art Bell:  
@@ -2798,7 +2795,7 @@ You'll kind of hear me burp a little bit, and then you'll hear this crash and me
 [02:28:30] Art Bell:  
 Go ahead. Let's try.
 
-[02:28:38] Unknown Speaker 18 (recording):  
+[02:28:38] Unknown Speaker 17 (recording):  
 *Noisy playback, words unclear.*
 
 [02:28:40] Caller 16 (Tanya):  
