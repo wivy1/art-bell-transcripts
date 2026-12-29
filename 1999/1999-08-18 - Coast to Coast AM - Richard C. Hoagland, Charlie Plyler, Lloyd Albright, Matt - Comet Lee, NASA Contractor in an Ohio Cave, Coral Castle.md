@@ -400,10 +400,16 @@ Yes. Yes. Yes.
 Well, what happened to Comet Lee, etcetera, etcetera?
 
 [00:30:42] Art Bell:  
-King of Terror, they call him. King of Terror. Yeah.
+The King of Terror, they call him.
+
+[00:30:44] Richard C. Hoagland:  
+King of Terror, yeah.
+
+[00:30:44] Art Bell:  
+That's right.
 
 [00:30:45] Richard C. Hoagland:  
-Obviously there were some people looking, and the Millennium Group was looking along with the rest of us. And what they did was to download, apparently, the QuickTime movie that the NASA feed from the ship just north of Ankara, Turkey, in the Baltic, was feeding. Or no, no, that was a land site. That was actually in Ankara, and there was a basically television camera digitized feeding to the web the eclipse as it happened. It was a live event. What was very curious, and everybody who you know watched this live would have seen this. The cameraman, as the eclipse is about to become total, as the moon is sliding over the sun, you know, just covering it, and you get what's called the diamond ring effect, which is that last bright speck of the photosphere that disappears behind the edge of the moon, notices something at about the two o'clock position. Reason he does is, but you're looking through the kind of little monitor that attaches TV cameras.
+So, Obviously there were some people looking, and the Millennium Group was looking along with the rest of us. And what they did was to download, apparently, the QuickTime movie that the NASA feed from the ship just north of Ankara, Turkey, in the Baltic, was feeding. Or no, no, that was a land site. That was actually in Ankara, and there was a basically television camera digitized feeding to the web the eclipse as it happened. It was a live event. What was very curious, and everybody who you know watched this live would have seen this. The cameraman, as the eclipse is about to become total, as the moon is sliding over the sun, you know, just covering it, and you get what's called the diamond ring effect, which is that last bright speck of the photosphere that disappears behind the edge of the moon, notices something at about the two o'clock position. Reason he does is, but you're looking through the kind of little monitor that attaches TV cameras.
 
 [00:31:47] Art Bell:  
 Right,

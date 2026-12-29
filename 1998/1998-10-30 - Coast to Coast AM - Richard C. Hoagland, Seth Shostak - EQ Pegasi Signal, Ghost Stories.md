@@ -825,13 +825,7 @@ Always possible. Can't deny that. That's possible. But the point was that we, yo
 Right.
 
 [01:12:12] Seth Shostak:  
-Right, and he goes up the mountain. He marks it on his map: "This is it." But then, you know, he gets out his magnifying glass or his equipment, whatever, and he looks it over, and it turns out it's all pyrite. It's all fool's gold.
-
-[01:12:22] Art Bell:  
-It's gold.
-
-[01:12:23] Seth Shostak:  
-It's not worth anything. Okay, four weeks later, some other miner says, "I found the mother lode," and guess what? It's right on that mountain, right where that guy claimed to find all the pyrite.
+Right, and he goes up the mountain. He marks it on his map: "This is it." But then, you know, he gets out his magnifying glass or his equipment, whatever, and he looks it over, and it turns out it's all pyrite. It's all fool's gold. It's gold. It's not worth anything. Okay, four weeks later, some other miner says, "I found the mother lode," and guess what? It's right on that mountain, right where that guy claimed to find all the pyrite.
 
 [01:12:35] Art Bell:  
 That's right.

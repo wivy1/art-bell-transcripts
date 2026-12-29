@@ -2920,7 +2920,13 @@ Mel.
 Yes.
 
 [01:49:55] Caller 29:  
-Now, with this hole and these people who are on your land, you have to understand they are listening to this radio program right now. I'm sure. I'm absolutely certain. And you also have to understand these are military spooks. They are doing whatever they're doing right now, and anything that you do through the standard channels, like you know, getting a lawyer or anything along those lines, is going to serve only as a delay tactic. I would suggest to you that you do some research. If it was a plane crash, there has there is radar coverage of that area. I'm certain.
+Now, with this hole and these people who are on your land, you have to understand they are listening to this radio program right now.
+
+[01:50:04] Art Bell:  
+I'm sure.
+
+[01:50:05] Caller 29:  
+I'm absolutely certain. And you also have to understand these are military spooks. They are doing whatever they're doing right now, and anything that you do through the standard channels, like you know, getting a lawyer or anything along those lines, is going to serve only as a delay tactic. I would suggest to you that you do some research. If it was a plane crash, there has there is radar coverage of that area. I'm certain.
 
 [01:50:35] Art Bell:  
 Oh yeah, yeah, yeah.
@@ -4254,7 +4260,13 @@ Nothing.
 I had nothing. You know, I mean that was it. I had no. You know, he gets me on the bus. I take the bus back. You know, and you know, he told me he was just absolutely frantic. You know, because I'd, you know, I'd called him collect from down there.
 
 [02:42:59] Art Bell:  
-I was frantic too. I couldn't figure out what happened to you.
+I was frantic too. I-
+
+[02:43:00] Mel Waters:  
+Yeah.
+
+[02:43:00] Art Bell:  
+I couldn't figure out what happened to you.
 
 [02:43:02] Mel Waters:  
 So, what happened is there. I am. You know, look, looked like something had occurred to me. There, I had had no teeth. There, I have no idea why I have no teeth in the back. I have front teeth.
@@ -4338,7 +4350,13 @@ You had said it was her property.
 It was her property, and it was basically she had leased it to me in perpetuity as part of our divorce settlement. I had helped her go through school.
 
 [02:45:38] Art Bell:  
-All right, Mel, Mel, Mel. Yeah. Hold on. We're at the bottom of the hour. Oh, it just gets worse and worse. Hope she didn't do that to him. Oh man, we'll be right back.
+All right, Mel, Mel, Mel.
+
+[02:45:41] Mel Waters:  
+Yeah.
+
+[02:45:41] Art Bell:  
+Hold on. We're at the bottom of the hour. Oh, it just gets worse and worse. Hope she didn't do that to him. Oh man, we'll be right back.
 
 [02:45:58] Mel Waters:  
 I was without my belt buckle, and that really, you know,

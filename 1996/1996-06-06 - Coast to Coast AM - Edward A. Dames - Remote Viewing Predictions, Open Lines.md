@@ -341,13 +341,19 @@ Your show seems very well choreographed. Do you produce it all yourself, or do y
 No, I just. Well, my dear wife, of course, helps with many aspects of life. Otherwise, I couldn't be here. But otherwise, in terms of production, when I'm on the air, no, it's just me.
 
 [00:30:33] Caller 4 (Dave):  
-That's cool. I forgot to say this is Dave in Columbia, California, too. No, sorry about that.
+That's cool. I forgot to say this is Dave in Columbia, California, too.
+
+[00:30:37] Art Bell:  
+Ah!
+
+[00:30:37] Caller 4 (Dave):  
+Sorry about that.
 
 [00:30:37] Art Bell:  
 All right, Dave. Thank you.
 
 [00:30:39] Caller 4 (Dave):  
-Nice talking to you.
+Nice talking to you, Art.
 
 [00:30:39] Art Bell:  
 Take care. Produced. I don't know about produced. I have help from an engineer in Oregon as well, Roger. And but you know I sit here alone, and do what I do. That is fairly unusual in radio, but you know the reason it is is because it's the way I've always done it. It's just the way I've always done it. You know it's been open lines. I don't screen calls, so I don't need somebody answering my calls, right? Or why? And I'm used to working alone. I've been doing it for the better part of 12 years now, and I don't know. I kind of I guess I like, I very much like the late-night hour. The fact nobody else is around and there are no other distractions, and so it's just kind of like the two of us. I think of it that way, anyway. If I think of all the people out there, it makes me nervous. You know, I get nervous, so I don't think about that, and I think about talking to one person at a time. You can only do that, anyway, right? So that's just sort of a more than decade long habit now, and it's the way I prefer it. Actually, prefer it. If somebody else was here, that too would make me nervous. I just don't think about all the people. I think about one at a time, like here, west of the Rockies. You're on the air. Hello.
@@ -920,7 +926,7 @@ Right?
 Because you know, but you can see this just.
 
 [01:12:34] Art Bell:  
-What is the longest day? The twenty first, I believe it.
+What is the longest day? The twenty-first, I believe, isn't it?
 
 [01:12:36] Caller 10 (Jeff):  
 Approximately, it's around 19 hours of daylight that we have.
@@ -1658,10 +1664,10 @@ Yes, sir.
 This is a blood pressure builder. And if you just sort of lay back and get into it, you'll find it absolutely works. Listen. If this doesn't get you going, you cannot be jump started. The Pointer Sisters, you know what? They're not going to sing anymore. That's what they say. I just can't. I can't believe it. They're saying they may not sing anymore. Yikes! You believe it? All the daughters of a preacher man used to sing gospel. But then again, that kind of figures, because who else could belt it out like somebody who did the gospel? Every now and then, I just get stuck up in this. It is-it's really hot stuff. If you get a chance, pick up the Pointer Sisters. Anyway, I've got to leave it, or I just won't let go. West of the Rockies, you're on the air. Hello.
 
 [01:42:56] Caller 21 (Igor):  
-Boy, that was man. Hello.
+Boy, that was- Man, you- Hello?
 
 [01:42:59] Art Bell:  
-Yes, sir. Turn your radio off.
+Yes, hello. Turn your radio off.
 
 [01:43:01] Caller 21 (Igor):  
 Yes, sir.
@@ -2546,7 +2552,7 @@ So there's no hope.
 Well, in this regard, you've got the patience of Job. I'll tell you that, Art.
 
 [02:16:51] Art Bell:  
-No, I don't. I'm very short-tempered, man.
+No, I don't. I'm very short-tempered many times.
 
 [02:16:53] Caller 33 (Mitch):  
 I know. Well, getting on to my topic, have you ever heard Ed Dames before? Well, it was tonight. Tonight was the first time I heard it. The replay. I missed it.

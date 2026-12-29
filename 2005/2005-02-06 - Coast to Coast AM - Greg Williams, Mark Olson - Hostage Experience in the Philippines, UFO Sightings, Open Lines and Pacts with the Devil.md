@@ -1785,7 +1785,7 @@ You could - you can't do that with this. In fact, like the rock would like break
 That's what a kid would do. Yeah.
 
 [01:59:46] Caller 9 (Kimberly):  
-Yeah, but Manitoba, you do get rocks aren't like cream colors.
+Yeah, but Manitoba, you do get - rocks aren't like cream colors. So we would dig down.
 
 [01:59:52] Art Bell:  
 I understand. So how far back did you go? Did you get?
@@ -1911,13 +1911,13 @@ A lot of it was I had a lot of cousins, and a lot of it you did things on a dare
 I wouldn't even be lasting a half an hour.
 
 [02:04:38] Caller 9 (Kimberly):  
-No, and of course I was younger sister, and I could do anything my brother could do. I do remember laying awake shaking. You know, like just everybody.
+No, and of course I was younger sister, and I could do anything my brother could do. I do remember laying awake shaking. You know, like just, just shivering, but never -
 
 [02:04:48] Art Bell:  
 That sounds more like it. Yes.
 
 [02:04:50] Caller 9 (Kimberly):  
-Like never seen. I was.
+Yeah, like never saying I was.
 
 [02:04:52] Art Bell:  
 Well, I've been always fascinated by holes, and you have an absolutely fascinating one. And you say you can get to it. If I were to come to you privately, I have your information here, and wish to take a trip to this hole.

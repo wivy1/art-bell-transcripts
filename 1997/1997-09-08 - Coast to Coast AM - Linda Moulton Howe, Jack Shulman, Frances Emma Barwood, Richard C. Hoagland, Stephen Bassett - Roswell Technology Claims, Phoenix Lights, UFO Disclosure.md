@@ -281,10 +281,10 @@ Okay, this is 1961. Where exactly were you geographically?
 In a place that they now call Area 51.
 
 [00:42:27] Linda Moulton Howe (recording):  
-Okay, so that's in Nevada. And did was this something that had landed there, crashed there, been brought there? What was the city?
+Okay, so that's in Nevada. And did was this something that had landed there, crashed there, been brought there? What was the situ-
 
 [00:42:37] Devin Ryan (recording):  
-Been brought there.
+It's been brought there.
 
 [00:42:39] Art Bell:  
 Had been brought there. All right, we're going to have to hold it right there. From the high desert, you're listening to Coast AM, I'm Art Bell.
@@ -779,7 +779,13 @@ I don't think I agree with you, Stephen. This is not going to be boring because 
 I agree. I was being hyperbolic there, but I was trying to say that it's not going to always be extraordinary, but rather we will inculcate it like we have inculcated paradigms in the past.
 
 [01:43:15] Art Bell:  
-Well, let's look again at the case of the Phoenix Light and what lights and what Frances did. Here we had lights over Phoenix or a craft, depending on who you listen to, for 106 minutes. Now we know they weren't flares. That leaves two realistic possibilities. One is that the government has some sort of craft that is monstrous and that we have no explanation for. That would be generations ahead of anything that we've got, or it's an extraterrestrial craft. One of those two things. Either one of them would be critically important when it appears over a city. I mean, this is a matter of not. Well, it ought to be a matter of national security, frankly, but certainly it's a matter for the security of the people of Phoenix. So whether it's military or whether it's something from way out there, what's the difference? It's reasonable to ask a question. It's responsible to ask for an investigation, and to be destroyed politically because you do ask a question. I don't know. That's if she's destroyed because she hasn't lost yet. No, but they're trying.
+Well, let's look again at the case of the Phoenix Light and what lights and what Frances did. Here we had lights over Phoenix or a craft, depending on who you listen to, for 106 minutes. Now we know they weren't flares. That leaves two realistic possibilities. One is that the government has some sort of craft that is monstrous and that we have no explanation for. That would be generations ahead of anything that we've got, or it's an extraterrestrial craft. One of those two things. Either one of them would be critically important when it appears over a city. I mean, this is a matter of not. Well, it ought to be a matter of national security, frankly, but certainly it's a matter for the security of the people of Phoenix. So whether it's military or whether it's something from way out there, what's the difference? It's reasonable to ask a question. It's responsible to ask for an investigation, and to be destroyed politically because you do ask a question. I don't know. That's, uh-
+
+[01:44:27] Stephen Bassett:  
+If she's destroyed, because she hasn't lost yet.
+
+[01:44:30] Art Bell:  
+No, but they're trying.
 
 [01:44:32] Frances Emma Barwood:  
 I'm not dead yet. Well, you know what's interesting is if something curious happens and nobody wants to check it out, it kind of seems either one they're afraid or two they already know what it is.
@@ -830,7 +836,13 @@ That's an interesting idea.
 And you label the chairs, and they'll all be sitting up there, either filled or embarrassingly empty.
 
 [01:51:11] Richard C. Hoagland:  
-Now you know, of course, we have geologists. We have Ron Nicks who's going to participate. Sure, I know. In our effort, and David John Oates. Now David called me. Was it this morning or yesterday?
+Now you know, of course, we have geologists. We have Ron Nicks who's going to participate
+
+[01:51:15] Art Bell:  
+Sure, I know.
+
+[01:51:15] Richard C. Hoagland:  
+in our, in our effort, and David John Oates. Now David called me. Was it this morning or yesterday?
 
 [01:51:21] Art Bell:  
 No, this morning. It was this morning.
@@ -1025,13 +1037,16 @@ And we'll know by this time tomorrow night, and we'll of course get it on the ai
 I was going to say cry at the beer.
 
 [02:06:32] Art Bell:  
-Yeah, that's right. All right, then I'm going to thank Frances, and I'm going to thank Richard, and we're going to hold on to Steve. So Frances, Richard, thank you. Say
-
-[02:06:44] Frances Emma Barwood:  
-Good night, everybody.
+Yeah, that's right. All right, then I'm going to thank Frances, and I'm going to thank Richard, and we're going to hold on to Steve. So Frances, Richard, thank you.
 
 [02:06:44] Richard C. Hoagland:  
-Good night, Frances.
+Say good night.
+
+[02:06:44] Frances Emma Barwood:  
+Good night, everybody. Thank you, Art.
+
+[02:06:45] Stephen Bassett:  
+Good night, Frances. Good luck.
 
 [02:06:46] Richard C. Hoagland:  
 Thanks, Art.

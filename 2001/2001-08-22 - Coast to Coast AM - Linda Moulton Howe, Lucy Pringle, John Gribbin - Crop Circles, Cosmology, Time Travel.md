@@ -24,8 +24,8 @@ Okay.
 [00:08:38] Linda Moulton Howe:  
 And she is author of an excellent book called Crop Circles: The Greatest Mystery of Modern Times. It is featured in the bookstore at my website, `www.earthfiles.com`. It is a beautiful book, and also her beautiful new 2002 crop circle calendar is now available, and for more information about that, you can visit `earthfiles.com`. And the top story in my Real X Files section is about this Milk Hill formation, and my interviews with Lucy Pringle, with a German surveyor, and with a United States land surveyor who will make some comments from his professional point of view about this amazing formation in the second half of the program.
 
-[00:09:32] Art Bell:  
-It was like last Tuesday, right? That it formed.
+[00:09:31] Art Bell:  
+All right, it was last- It was like last Tuesday, right? That it formed.
 
 [00:09:34] Linda Moulton Howe:  
 It was found on the morning of Sunday, the 12th of August.
@@ -684,7 +684,7 @@ Coming to us all the way from Great Britain is Professor John Gribbin, and one o
 Well, we don't know in the sense that we have a definite answer to exactly what happened. But the it's one of those examples of progress being made. When I was a student in the '60s, you know, we were told you shouldn't even try to think about this kind of thing because it's beyond science. And now, what, nearly 40 years later, you know, it's part of science in that people do try to think about it and they come up with ideas and models and theories about what could have caused that beginning of our universe.
 
 [01:30:09] Art Bell:  
-Really? Okay. Well, I'd just love to hear some of the leading contenders.
+Really? Really? Okay. Well, I'd just love to hear some of the leading contenders.
 
 [01:30:13] John Gribbin:  
 Okay. Well, the one is that it literally is something from nothing at all, and that you had this nothing in a very complete sense, in which a little pinprick of energy containing all the mass and energy of the universe appeared, and that's possible because there's a very strange feature about gravity, which is that gravity actually has negative energy in the proper scientific sense. So if you add up all the gravity in the universe of all the things pulling on each other, that gives you a negative energy which exactly balances out the mass energy, the E = mc² that Einstein taught us about, of all the particles and stars and planets and people and so on, so it is possible. I mean, virtually certain that the total energy of the universe is zero. So it's not a question of getting something from nothing. It's getting nothing from nothing.
@@ -948,7 +948,13 @@ Windshield.
 Windshield, right? They come into focus too, and it stays in the exact same place in relationship to those dots as it moves across the road.
 
 [01:57:13] Art Bell:  
-Uh huh. Yes, I've heard that from others, but it sure does look like a sort of pseudo-human figure, doesn't it?
+Uh huh. Yes, I've heard that from others.
+
+[01:57:16] Caller 2:  
+Uh-huh.
+
+[01:57:16] Art Bell:  
+But it sure does look like a sort of pseudo-human figure, doesn't it?
 
 [01:57:20] Caller 2:  
 True.

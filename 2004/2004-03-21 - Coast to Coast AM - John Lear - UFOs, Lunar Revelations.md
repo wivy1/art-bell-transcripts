@@ -2243,7 +2243,13 @@ The thing that you know, I drift around with regard to what I believe, but I do 
 Absolutely.
 
 [02:46:11] Art Bell:  
-There's something about gold, and I wonder if that's old and ingrained and genetic. Could be. That's my little offering. East of the Rockies, you're on the air with John Lear. Hi.
+There's something about gold, and I wonder if that's old and ingrained and genetic. Anyway-
+
+[02:46:19] John Lear:  
+Could be.
+
+[02:46:20] Art Bell:  
+That's my little offering. East of the Rockies, you're on the air with John Lear. Hi.
 
 [02:46:24] Caller 16 (Ken):  
 Hi. This is Ken from Nashville.

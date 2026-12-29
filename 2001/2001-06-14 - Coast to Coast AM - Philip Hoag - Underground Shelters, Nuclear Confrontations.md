@@ -80,7 +80,13 @@ Well, well, yes. Now, of course, when the sun eventually gets hot, it might be s
 Yeah.
 
 [00:26:36] Art Bell:  
-Yeah. That's not too bad. Appreciate your call, man.
+Yeah. I-
+
+[00:26:36] Caller 1 (Laura):  
+That's not too bad.
+
+[00:26:37] Art Bell:  
+Appreciate your call, man.
 
 [00:26:38] Caller 1 (Laura):  
 Oh, thank you.

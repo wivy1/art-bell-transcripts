@@ -374,13 +374,19 @@ Yeah, that is evil because I have a cat and a dog, and I would never do anything
 They're innocent animals, and in some ways, in some ways—and I know people really go berserk when someone says this, but I'll tell you something. If somebody did that to one of my animals, I think I'd kill them.
 
 [00:30:32] Caller 5:  
-Oh yeah, I would be very angry. Yeah.
+Oh yeah, I would be very angry.
 
 [00:30:35] Art Bell:  
-I'd call that very angry, you know, and I'd go to jail because of it. Obviously.
+Yeah, that- I'd call that very angry, you know, and I'd go to jail because of it. Obviously.
 
 [00:30:39] Caller 5:  
-Well, there is animal cruelty charges, but you know that doesn't replace your. He's part of your family. He or she. I know you have about three cats. Four, four cats.
+Well, there is animal cruelty charges, but you know that doesn't replace your. He's part of your family. He or she. I know you have about three cats. I have-
+
+[00:30:49] Art Bell:  
+Four.
+
+[00:30:50] Caller 5:  
+Four cats.
 
 [00:30:50] Art Bell:  
 I have four cats. Yes, yes.
@@ -2591,7 +2597,7 @@ And apparently, it was some sort of plasma effect. And I don't know what was ori
 That's right.
 
 [02:47:53] Charles Shults III:  
-And whistlers, I know that you're familiar with listeners - whistlers, you hear on shortwave radio.
+And whistlers, I know that you're familiar with listeners you hear- whistlers you hear on shortwave radio.
 
 [02:47:58] Art Bell:  
 Certainly so. Yes.

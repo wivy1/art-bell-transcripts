@@ -868,10 +868,16 @@ The same coast we've seen the gel washing up repeatedly. Silence ensued.
 Huh. Is this all then? At this point, you're convinced that answer was straightforward. It's private money doing this.
 
 [01:41:33] William Thomas:  
-I'm not sure of your question. I think it would take the U.S. Air Force. NOAA, by the way, ran these computer simulations. He sent them a jar of his product. They got excited.
+I'm not sure of your question. I think it would take the U.S. Air Force. NOAA, by the way, ran these computer simulations. He sent them a jar of his product. They got excited. They checked it out.
 
 [01:41:42] Art Bell:  
-Right. No doubt. Let me clarify my question. You're convinced that it's private money at this point, or you're convinced that it's military money?
+Right. No doubt. Let me clarify my question. You're-
+
+[01:41:45] William Thomas:  
+Please.
+
+[01:41:45] Art Bell:  
+You're convinced that it's private money at this point, or you're convinced that it's military money?
 
 [01:41:50] William Thomas:  
 I'm open. I don't have evidence, but I'm convinced that the military has been. I can document their interest going back to 1947. I can document in my book Chemtrails Confirmed their continuing and intensified interest in weather and storm modification in the years 2000 to date. It seems to me, as you've been saying tonight, almost silly to suggest that they would not be interested.
@@ -1489,7 +1495,7 @@ I'd sure love to interview Mr. Eastlund. I wonder if his people would allow it. 
 He has his own company now, Art. So he could probably make that decision himself.
 
 [02:24:45] Art Bell:  
-Think so?
+You think so?
 
 [02:24:46] William Thomas:  
 I do. He's very proud of his accomplishments. It would be a fascinating show.

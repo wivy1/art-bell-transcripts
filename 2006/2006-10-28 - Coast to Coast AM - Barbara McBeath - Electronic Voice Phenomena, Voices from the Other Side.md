@@ -352,7 +352,13 @@ Anywhere from private residences to cemeteries to prisons to morticians' homes. 
 Well, we go to locations that we that have reported haunting or ghost activity, and those are the places that we seek out to go and record. You and you can record any time of the day. It can be daylight and get phenomenal voices.
 
 [00:43:11] Art Bell:  
-Right. Another thing that I'd like to urge the audience to do is try it yourself. Whether it's digital or whether it's tape, it doesn't matter. Give this a try yourself. So many people in the audience over the years have taken my challenge up or your challenge and have gone out themselves, and I get these emails back. Oh my God! I tried it and I got it. I really got something. So I guess you too would urge people to give it a shot, right?
+Right. Another thing that I'd like to urge the audience to do is try it yourself. Whether it's digital or whether it's tape, it doesn't matter. Give this a try yourself. So many people in the audience over the years have taken my challenge up or your challenge and have gone out themselves, and I get these emails back. Oh my God! I tried it and I got it. I really got something. So-
+
+[00:43:36] Barbara McBeath:  
+Yeah, it-
+
+[00:43:36] Art Bell:  
+I guess you too would urge people to give it a shot, right?
 
 [00:43:38] Barbara McBeath:  
 Yes, and especially if they suspect that there's activity where they live or in their workplace, try it. You know, at that location and see if you can get a response. Most times they don't respond to direct questions. Some, you know, there have been occasions where we have recorded a voice coming back and answering a question that we have asked. But many times they'll just drop in on our conversation that when we're talking between ourselves. But the whole investigation, we are constantly inviting them to come and talk with us and to be with us.
@@ -1662,7 +1668,7 @@ Oh, so great to get through, especially with Barbara McBeath on as well. Thank y
 Yes, sir.
 
 [02:13:19] Caller 9:  
-I'm born and raised New Orleans. I also, as your previous caller, survived both Katrina and Rita in the cities, and that makes me an evacuee. Wee. You. Thank you. Now I'm wondering. I'm born and raised New Orleans. I'm wondering, ma'am, if you and your team have gotten into New Orleans to discover this genre, and if not, when? And if so, I want to hear it.
+I'm born and raised New Orleans. I also, as your previous caller, survived both Katrina and Rita in the cities, and that makes me an evacuee. Wee. Thank you. Thank you. Now I'm wondering. I'm born and raised New Orleans. I'm wondering, ma'am, if you and your team have gotten into New Orleans to discover this genre, and if not, when? And if so, I want to hear it.
 
 [02:13:46] Barbara McBeath:  
 You are in my family's home area. My family is from Gonzales, Louisiana, which is between New Orleans and Baton Rouge, and I have been down in Louisiana many times throughout my life, but we have never conducted an investigation there. That is one of my goals: is to get down there, and because I'm aware of a lot of places I would like to go and investigate, but I've never done an investigation there.

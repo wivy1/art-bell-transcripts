@@ -908,10 +908,16 @@ Hi, Art. Mike. Mike, I kind of agree with you on the oil deal that oil's not run
 All right, that's a faith-based statement, Micheal. Does any of your belief regarding oil come from religious conviction?
 
 [01:52:23] Micheal Sunanda:  
-No, I'm looking at people's behavior and using it unconsciously. Most of these consumption waste patterns are unconscious, and people aren't conscious of the sources and the results of what they're doing.
+No, I'm looking at people's behavior and using it unconsciously. Most of these consumption waste patterns are unconscious, and people aren't conscious of the sources and the results
+
+[01:52:34] Art Bell:  
+That's true.
+
+[01:52:35] Micheal Sunanda:  
+of what they're doing.
 
 [01:52:36] Art Bell:  
-That's certainly true. Wildcard line, you're on the air with Micheal Sunanda. Hi.
+Mm-hmm. That's certainly true. Wildcard line, you're on the air with Micheal Sunanda. Hi.
 
 [01:52:42] Caller 13 (Kathleen):  
 Yes, this is Kathleen.
@@ -1037,6 +1043,9 @@ Yeah, because I saw news reports on all those three people that I told you about
 [02:04:18] Art Bell:  
 No, I know. I know it.
 
+[02:04:19] Caller 15 (Will):  
+It's very bizarre.
+
 [02:04:21] Art Bell:  
 It's very bizarre. Thank you. I - listen. I don't have an explanation beyond what I just tried to articulate, and that is that. I do believe that occasionally, history, or time, if you will, is in some way manipulated, and we all, or many of us, think that we know one thing, and then something else turns out to be the case, and we all sort of go, "Oh, gee, I thought I remember the following happened." Well, it didn't happen, or at least current history says it did not happen. But many, many people believe the same thing. Now, what does that come from? I have no idea. Apparently, it comes from some, and it's only my guess, or as Micheal would have said, his intuitive feeling that something happened to change what was. West of the Rockies, you're on the air. Good morning.
 
@@ -1101,7 +1110,19 @@ Hi, Art. How are you?
 I'm just spiffy.
 
 [02:09:58] Caller 18:  
-Hey, I wanted to talk to you about the current fuel prices and who has purchased our gas stations in the last 10 or 15 years. Okay. I was kind of wondering what was going on with the transition. And after 9/11, a friend of mine owned a station, and he was kind of miffed by the prices raised in town when he didn't raise his prices because he said they raised the price off of supply and what it costs to replace what's in the tank. Right. And who's changing the prices on the signs? The people that bought the gas stations over the last 10 or 15 years. I wonder if it's time to get our stations back.
+Hey, I wanted to talk to you about the current fuel prices and who has purchased our gas stations in the last 10 or 15 years.
+
+[02:10:06] Art Bell:  
+Okay.
+
+[02:10:06] Caller 18:  
+I was kind of wondering what was going on with the transition. And after 9/11, a friend of mine owned a station, and he was kind of miffed by the prices raised in town when he didn't raise his prices because he said they raised the price off of supply and what it costs to replace what's in the tank.
+
+[02:10:23] Art Bell:  
+Right.
+
+[02:10:23] Caller 18:  
+And who's changing the prices on the signs? The people that bought the gas stations over the last 10 or 15 years. I wonder if it's time to get our stations back.
 
 [02:10:34] Art Bell:  
 I that might be a very good question. I always also thought that the prices were raised per tank. What you know, whatever a tank of gas in the ground cost them, and then would
@@ -1313,10 +1334,16 @@ Well, that sounds great. I doubt if I'll ever be able to talk to you again becau
 Oh, sure. If you're here, I'm sure you will.
 
 [02:25:16] Caller 23:  
-Well, what is the difference there? Now it's like almost a huge number.
+Well, what is the difference there? Now it's, it's like almost five a.m. here.
 
 [02:25:22] Art Bell:  
-Okay, I'll give you an idea. It's about 17 minutes before five o'clock in the afternoon here on Sunday, on Sunday.
+Okay, I'll give you an idea. It's about 17 minutes before five o'clock in the afternoon here
+
+[02:25:30] Caller 23:  
+Okay.
+
+[02:25:30] Art Bell:  
+on Sunday, on Sunday.
 
 [02:25:32] Caller 23:  
 All right, and you usually hang out on twenty meters, right?

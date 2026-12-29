@@ -650,13 +650,19 @@ I released. Yes, I'm going to answer. I released the. Sorry to cut you off.
 That's all right.
 
 [00:52:21] Aaron C. Donahue:  
-And not good art.
+And not good, Art.
 
 [00:52:22] Art Bell:  
-That's all right.
+That's all right. Don't worry about it.
 
 [00:52:23] Aaron C. Donahue:  
-I released. I released the actual formula to debug this to decode it. Okay. The formula is one formula, not two. And when you plug it in, you realize, whoa, this guy really did do it for 11 days in a row.
+I released. I released the actual formula to debug this to decode it.
+
+[00:52:31] Art Bell:  
+Okay.
+
+[00:52:32] Aaron C. Donahue:  
+The formula is one formula, not two. And when you plug it in, you realize, whoa, this guy really did do it for 11 days in a row.
 
 [00:52:40] Art Bell:  
 So you hit. You're claiming you hit a lottery or lotteries 11 days in a row.
@@ -920,7 +926,7 @@ All right. And so the third secret.
 Third secret is about contact with the human progenitor. And the third secret, the reason why people were so horrified by this is because when they learned that this entity was the one we all feared, the father of the human race, was actually the one we thought was evil. We thought that the father of the human race was something light and beautiful and angelic.
 
 [01:09:54] Art Bell:  
-My God, you're telling me that
+My God, you're telling me the third
 
 [01:09:55] Aaron C. Donahue:  
 Lucifer!
@@ -1943,7 +1949,31 @@ Dot C C. Okay. and and so for 10 bucks or whatever it is,
 How is the one of the? I mean, how do you become one of the lucky seven? What's the criterion for
 
 [02:13:12] Aaron C. Donahue:  
-Talent, attitude. Such as the poor fellow that I still think I said crustacean, didn't I? Anyway, the talent. I think he was just being the wrong end of a human being. The part where we eliminate certain toxins. That's what he was.
+Talent, attitude. Such as the poor fellow that I still think I said crustacean, didn't I? Anyway,
+
+[02:13:20] Art Bell:  
+Yes, you did.
+
+[02:13:21] Aaron C. Donahue:  
+The talent. I think he was just being the wrong end of a human being. The part where we
+
+[02:13:27] Art Bell:  
+Yes.
+
+[02:13:27] Aaron C. Donahue:  
+Eliminate
+
+[02:13:28] Art Bell:  
+Yes.
+
+[02:13:28] Aaron C. Donahue:  
+Certain toxins.
+
+[02:13:29] Art Bell:  
+Yes.
+
+[02:13:29] Aaron C. Donahue:  
+That's what he was.
 
 [02:13:29] Art Bell:  
 I see.

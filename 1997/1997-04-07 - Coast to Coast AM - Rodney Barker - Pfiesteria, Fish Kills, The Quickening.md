@@ -335,7 +335,13 @@ Well, they came. They came on and said that I was exaggerating the fear and that
 When I saw this letter and I went through the page after page of signatures, I was reminded of the first time I stood in front of the wall, the Vietnam Memorial. Look at all those names.
 
 [00:30:47] Art Bell:  
-Oh my God! I Well, Good Morning America is pretty good. CNN is pretty good. But you know, until then, rather Tom Brokaw and companies say it on the evening news with a big in-depth story, it doesn't sink in.
+Oh my God! I Well, Good Morning America is pretty good. CNN is pretty good. But you know, until Dan Rather, Tom Brokaw -
+
+[00:30:58] Rodney Barker:  
+Mm-hmm.
+
+[00:30:59] Art Bell:  
+- and company say it on the evening news with a big in-depth story, it doesn't sink in.
 
 [00:31:04] Rodney Barker:  
 I know. Well, that's why I'm so glad to be on your show because even the New York Times science section two weeks ago had an article about it. But this is getting out in a fragmentary way, and the opportunity to appear on shows like yours and reach a whole other audience is important.
@@ -785,10 +791,16 @@ And I'm I read you know the USA Today every day. I read our local paper here, an
 All right.
 
 [01:03:08] Caller 3 (Alex):  
-And I guess my question is: Well, I guess first of all, I've heard the ABC report too about the girls maturing at eight. Right.
+And I guess my question is: Well, I guess first of all, I've heard the ABC report too about the girls -
+
+[01:03:15] Art Bell:  
+Right.
+
+[01:03:16] Caller 3 (Alex):  
+maturing at eight, and -
 
 [01:03:17] Art Bell:  
-That that may or may not have any relationship.
+Right. That that may or may not have any relationship.
 
 [01:03:19] Caller 3 (Alex):  
 Well, that's what I was saying. I didn't hear them say North Carolina in particular. They didn't mention that in the ABC News report that I heard. But in any way, my question with the hepatitis outbreak that you know that everybody's hearing about with the strawberries and that kind of deal, you know, that came from Mexico, right?

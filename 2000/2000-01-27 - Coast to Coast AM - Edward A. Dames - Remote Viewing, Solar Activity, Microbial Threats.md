@@ -875,12 +875,21 @@ That's right. So feel free, because there's nothing you can do to stop stop this
 Do you think what we are experiencing now on Earth with all of the changes and they're real, and all of the bad weather, and it's as real as can be, and the worsening storms. Is that coming from that war room, Ed?
 
 [01:06:58] Edward A. Dames:  
-No, no, it's not. It's coming from outside, from a control system beyond this planet. One would think it is a natural, cyclic event, just a cyclic event, but it appears to be a modulated, orchestrated event from the control system.
+No, no, it's not. It's coming from outside, from a control system beyond this planet. One would think it is a natural, cyclic event, just a cyclic event,
+
+[01:07:11] Art Bell:  
+Mm.
+
+[01:07:11] Edward A. Dames:  
+But it appears to be a modulated, orchestrated event from the control system.
 
 [01:07:16] Art Bell:  
 It's a good word for it, modulated.
 
-[01:07:18] Art Bell:  
+[01:07:17] Edward A. Dames:  
+Mm-hmm.
+
+[01:07:19] Art Bell:  
 A control system with any sort of source that you can describe, or not?
 
 [01:07:27] Edward A. Dames:  
@@ -1030,7 +1039,13 @@ It will be Hawaii, Los Angeles, and New York initially.
 Holy smokes, Ed! That's quite an announcement. So you'll have. I know you have an office in Los Angeles area, and are you going to get one in New York as well?
 
 [01:19:04] Edward A. Dames:  
-Yes, that's correct. So I won't be there all the time, just training, as until I have a cadre that can train, and that is why I'm putting together a master's program. But these will be engineers, scientists, and physicians, and I will be training in the areas where technical remote viewing has proved most successful, and we will be eschewing the areas where it has either failed to produce or is weak.
+Yes, that's correct.
+
+[01:19:05] Art Bell:  
+So
+
+[01:19:05] Edward A. Dames:  
+I won't be there all the time, just training, as until I have a cadre that can train, and that is why I'm putting together a master's program. But these will be engineers, scientists, and physicians, and I will be training in the areas where technical remote viewing has proved most successful, and we will be eschewing the areas where it has either failed to produce or is weak.
 
 [01:19:34] Art Bell:  
 Well, this sounds like quite an opportunity for a lot of people, and that's quite a change for you. All right, stay right where you are, Ed, and we'll be right back. Never fails. Ed's always got lots and lots of surprises, and this certainly is a new one. Back to the classroom and an opportunity that I thought was lost for university level scientists, those kinds of people, to learn what Ed knows. I'm Art Bell.

@@ -596,10 +596,10 @@ Well, considering the difference between the cost of alcohol and gasoline, I don
 No, perhaps then it was economically feasible to do that. I don't know, or the farmer probably had a lot of leftovers that wasn't good for anything else.
 
 [00:49:53] Caller 10:  
-So, but I've had unfavorable experiences from oil companies, and more than that, I know people that have had bad experiences with oil companies and converting to other fuels and gas-saving devices. Especially, I've got a lot of flack from government and so on. It's not rumors. Oh yeah.
+So, but I've had unfavorable experiences from oil companies, and more than that, I know people that have had bad experiences with oil companies and converting to other fuels and gas-saving devices. Especially, I've got a lot of flack from government and so on. It's not rumors. I've run across it.
 
-[00:50:15] Art Bell:  
-You did you did you know that I had a crushed right toe?
+[00:50:14] Art Bell:  
+Oh yeah. Did you know that I had a crushed right toe?
 
 [00:50:18] Caller 10:  
 No.
@@ -1067,7 +1067,13 @@ What are you doing at this hour? You're supposed to be in school tomorrow, right
 No.
 
 [01:09:00] Art Bell:  
-No. Oh, you're sick.
+No?
+
+[01:09:00] Caller 17 (Mark):  
+Sick.
+
+[01:09:01] Art Bell:  
+Oh, you're sick?
 
 [01:09:02] Caller 17 (Mark):  
 Yeah.
@@ -3458,10 +3464,13 @@ Well, I'm glad you made it.
 Yeah. Get that operator interrupter all the time, you know.
 
 [02:55:32] Art Bell:  
-Operator interruptus, yes. Yeah.
+Operator interruptus, yes.
 
-[02:55:35] Caller 47 (John):  
-It seems like your show would have more on reincarnation.
+[02:55:33] Caller 47 (John):  
+Yeah. It seems like your show would have more on reincarnation.
+
+[02:55:39] Art Bell:  
+Well, we-
 
 [02:55:39] Caller 47 (John):  
 Do you ever have anybody that really gets into it?
@@ -3881,9 +3890,15 @@ Oh man!
 Those laser sights that you put on your rifles are neat too.
 
 [03:11:03] Art Bell:  
-Yeah, that's right. Well, this is. I'll tell you, I have com. I've got a laser sight for a Glock I've got, and this is every bit as powerful as the Glock sight.
+Yeah, that's right. Well, this is- I'll tell you, I have comp- I've got a laser sight for a Glock I've got.
 
-[03:11:13] Caller 53 (Dan):  
+[03:11:09] Caller 53 (Dan):  
+Mm-hmm.
+
+[03:11:09] Art Bell:  
+And this is every bit as powerful as the Glock sight.
+
+[03:11:12] Caller 53 (Dan):  
 Yeah. Yeah.
 
 [03:11:13] Art Bell:  

@@ -328,13 +328,13 @@ Yes.
 What you'll see, the first you'll see mutated life forms coming up out of the nuclear waste. You'll see bacteria growing on the nuclear waste.
 
 [00:44:31] Art Bell:  
-Let me tell you, my friend, you're exactly right. I talked to a Newsweek reporter on the QT earlier today, who said that they are observing some really horrid little things that are occurring, and I'm going to be reporting on this at a certain place where nuclear waste is being simply dumped into water supplies.
+Let me tell you, my friend, you're exactly right. I talked to a Newsweek reporter on the QT earlier today, who said that they are observing some really horrid little things that are occurring, and I'm going to be reporting on this at a certain place where nuclear waste is being simply dumped into water supplies. Unbelievable.
 
-[00:44:52] Robert Ghost Wolf:  
-Unbelievable. Yeah.
+[00:44:53] Robert Ghost Wolf:  
+Yeah, it's pretty scary.
 
-[00:44:53] Art Bell:  
-It's hilarious. It's unbelievable, and the contamination that's going on. And I know this makes us sound like radical environmentalists, but I think that there is nothing radical about simply observing what's going on. Now you can put a spin on it, or you can report on it honestly. And I have been trying to report on it honestly. And what I see is profound and awful. And it seems to me that there is a tremendous event just down line a little bit, and maybe that's kind of what Ghost Dance is all about. Maybe it's this coming change.
+[00:44:55] Art Bell:  
+It's unbelievable, and the contamination that's going on. And I know this makes us sound like radical environmentalists, but I think that there is nothing radical about simply observing what's going on. Now you can put a spin on it, or you can report on it honestly. And I have been trying to report on it honestly. And what I see is profound and awful. And it seems to me that there is a tremendous event just down line a little bit, and maybe that's kind of what Ghost Dance is all about. Maybe it's this coming change.
 
 [00:45:37] Robert Ghost Wolf:  
 Well, it's like we're we are a life form. You and I and we're a life form, and when the environment becomes such that that life form can no longer exist, then what's going to happen is that that life form is going to take a hollow leap. It's going to take a jump. It's going to mutate. And that's what's happening. And what we're going through is the experiencing of it happening on so many different levels at once.
@@ -457,7 +457,7 @@ That's correct. Yes.
 And it's just like, Art. It's like ten, twelve a week.
 
 [01:16:10] Art Bell:  
-Yeah.
+I know.
 
 [01:16:10] Robert Ghost Wolf:  
 When I was coming up a few weeks ago from the second crash at Roswell, which was that was quite a story. Roswell was funny, but when I was coming up, I was driving through Logan, Utah, and within a period of six days, they had five of them appear.
@@ -2211,9 +2211,15 @@ You live in the Pacific Northwest, is that correct?
 Yes. Sometimes. Sometimes I'm in Arizona.
 
 [04:48:56] Caller 21:  
-Yeah, the prairies of the state park just north of my hometown of Luverne, Minnesota, is really nice. There's a rare prairie orchid that still grows there, and it's something like I think 1,200 acres of pure untouched prairie. Yeah.
+Yeah, the prairies of the state park just north of my hometown of Luverne, Minnesota, is really nice. There's a rare prairie orchid that still grows there, and it's something like I think 1,200 acres of pure untouched prairie.
 
 [04:49:16] Robert Ghost Wolf:  
+Yeah.
+
+[04:49:16] Caller 21:  
+And it's-
+
+[04:49:18] Robert Ghost Wolf:  
 Something you might be interested in looking up, because it might ring a lot of bells. There is, if you look under geological formations, you'll find out that that area, especially as you go toward the Black Hills, glacial is is literally no, it's literally the oldest land here. Like going back when all the continents were together.
 
 [04:49:35] Caller 21:  

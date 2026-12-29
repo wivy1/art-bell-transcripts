@@ -172,7 +172,7 @@ No, no. Believe me, there's no way you run from some of the crowds if they want 
 My God, we have all of the all of this going on right under our noses. In fact, under our earth is what you're saying.
 
 [00:27:37] Stan Deyo:  
-A great deal of it, yes. It has. They have broadened the horizon since then and moved ground, but in those days, yeah.
+A great deal of it, yes. It has. They have broadened the horizon since then and moved above the ground, but in those days, yeah.
 
 [00:27:47] Art Bell:  
 All right. What was, Stan, the latest craft that you had anything to do with? What were its capabilities? What could it do?
@@ -928,13 +928,13 @@ You do?
 Absolutely.
 
 [01:27:23] Art Bell:  
-Do you believe them when they say the size of the measured size of the hole above the Antarctic is the size of Europe bigger than ever previously been measured? And
+Do you believe them when they say the size of the measured size of the hole above the Antarctic is the size of Europe bigger than ever previously been measured?
 
 [01:27:35] Pat:  
-Without a doubt, it's only going to get bigger.
+And without a doubt, and it's only going to get bigger.
 
 [01:27:40] Art Bell:  
-What is the best evidence that would suggest that you've learned that CFCs are CFCs are the culprit?
+What is the best evidence that would suggest that you've learned that CFCs are the culprit?
 
 [01:27:48] Pat:  
 Well, the way they do it is it takes 10 to 15 years for them to get up there. That's even the scariest part because we don't even know what's going to happen in 10 to 15 years from what's already been vented before. We had to not do it at all, although there are people doing it. But anyway, the carbon atoms once they reach ultraviolet rays are broken away from the freon, from the chlorofluoromethane, and they become singular. And what they do is steal an oxygen atom away from ozone, which is O3, turning it into oxygen. And then they let that oxygen atom go, and they grab another, and then another, and one atom can destroy millions of ozone atoms.

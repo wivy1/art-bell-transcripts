@@ -478,7 +478,19 @@ Well, I'll tell you, when you've seen something like this, it changed. It just, 
 I don't have a date for that, but my guess would be close to 10 years ago.
 
 [01:07:46] Art Bell:  
-Yeah. So I think this incident occurred about a decade ago. I really think it's pretty much accurate. So yeah. And anyway, so then you're contending that you believe some are legitimate, anyway, military experimental craft and others not. Is that the bottom line?
+Yeah. So I think this incident occurred about
+
+[01:07:49] Colm Kelleher:  
+'94.
+
+[01:07:49] Art Bell:  
+A decade ago. I really think it's pretty much accurate. So-
+
+[01:07:54] Colm Kelleher:  
+Yeah.
+
+[01:07:55] Art Bell:  
+And anyway, so then you're contending that you believe some are legitimate, anyway, military experimental craft and others not. Is that the bottom line?
 
 [01:08:09] Colm Kelleher:  
 Yes, I think there's both. I think there is an unacknowledged aircraft, because you know as I mentioned on the tarmac at Groom Lake is pretty in your face.

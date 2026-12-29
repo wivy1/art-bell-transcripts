@@ -1513,10 +1513,10 @@ Last night. Last night, sir, was Thursday.
 Last night really fascinated me because that's when the guy called you back from the phone booth.
 
 [01:09:43] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [01:09:44] Caller 15 (Bill):  
-Yeah. Okay, but the night a couple nights before, I think it was Tuesday.
+Okay, but the night a couple nights before, I think it was Tuesday.
 
 [01:09:48] Art Bell:  
 Yes.

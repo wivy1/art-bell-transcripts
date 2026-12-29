@@ -1634,7 +1634,13 @@ Yeah, that's pretty close to it. So it might not be emotionally up and down. We'
 Yeah, yeah. All right, I'm having a drink for you, Art.
 
 [02:20:43] Art Bell:  
-All right, thank you very much. Thank you. And I don't really think we have time for another call, but we have time to do this, Doctor Larson. Obviously, you know I've got every line I've got going, and Skypes thousands of them trying to get in. A lot of people want to talk to you. A lot of people want to talk about this. Now you were cut short by an hour because of continuing breaking news, and so I guess what I want to ask is, would you be willing to come back and do another full show? And if so, I will simply instruct right now my producer to get hold of you and book you for another entire full show somewhere down the line. Can you do that?
+All right, thank you very much.
+
+[02:20:45] Caller 13:  
+Thank you.
+
+[02:20:46] Art Bell:  
+And I don't really think we have time for another call, but we have time to do this, Doctor Larson. Obviously, you know I've got every line I've got going, and Skypes thousands of them trying to get in. A lot of people want to talk to you. A lot of people want to talk about this. Now you were cut short by an hour because of continuing breaking news, and so I guess what I want to ask is, would you be willing to come back and do another full show? And if so, I will simply instruct right now my producer to get hold of you and book you for another entire full show somewhere down the line. Can you do that?
 
 [02:21:34] Cynthia Sue Larson:  
 Absolutely. I would. It would be my honor and my pleasure. I'm just so glad you're back on the air. As so many people are saying tonight.

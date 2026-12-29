@@ -809,7 +809,25 @@ Okay.
 And the rate of rotation. Now this is not to be confused with centrifugal force and stuff like that.
 
 [00:50:53] Art Bell:  
-No, but you better be careful because it's beginning to get confusing. Okay. In other words, it will measure differently at different points on the planet, right? Okay.
+No, but you better be careful because it's beginning to get confusing.
+
+[00:50:56] Richard C. Hoagland:  
+Okay.
+
+[00:50:56] Art Bell:  
+It -
+
+[00:50:56] Richard C. Hoagland:  
+The laboratory -
+
+[00:50:57] Art Bell:  
+In other words, it will measure differently at different points on the planet, right?
+
+[00:50:59] Richard C. Hoagland:  
+That's right.
+
+[00:50:59] Art Bell:  
+Okay.
 
 [00:51:00] Richard C. Hoagland:  
 And the most interesting deviation was the one of the Michaelis group. And let me see where they were. They were in New Zealand, I believe. No, I'm sorry. They were in Braunschweig, Germany. All right. That's the 0.6% deviation. So you have from New Zealand in the south to Braunschweig, Germany in the northern hemisphere, and you have a major difference between two very careful, very well known groups of physicists who have world-class distinction and have published papers, and their colleagues kind of know they know what they're doing.

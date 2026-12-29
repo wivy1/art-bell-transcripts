@@ -835,7 +835,13 @@ So I suppose when you finally do die, it's going to be the blue screen of death,
 I don't think so. Actually, I'm being very serious. I'm trying.
 
 [00:50:32] Art Bell:  
-I know you are. I'm trying to give you trouble. I'm sorry. Go right ahead. You have a computer in your brain.
+I know you are, and I'm-
+
+[00:50:33] Caller 6:  
+Trying to connect-
+
+[00:50:33] Art Bell:  
+Giving you trouble. I'm sorry. Go right ahead. You have a computer in your brain.
 
 [00:50:37] Caller 6:  
 Yes, I am in contact with the future right now. They communicate with me through this computer, telepathically and psychically.
@@ -901,13 +907,31 @@ Yeah,
 I mean, just look at this tiny little speck that we call Earth that we're on.
 
 [00:53:21] Art Bell:  
-No, but I think the most important thing you said is that aliens are already here. They're in every one of us. That's correct. So, in effect, we are the aliens.
+No, but I think the most important thing you said is that aliens are already here. They're in every one of us. So we-
+
+[00:53:27] Caller 6:  
+That's correct.
+
+[00:53:27] Art Bell:  
+So, in effect, we are the aliens.
 
 [00:53:31] Caller 6:  
 Yes.
 
 [00:53:32] Art Bell:  
-The entire world has been possessed. Yeah. Okay. Here's the part I don't get. The world right now is really, really screwed up. So, if the aliens are in all of us, they're really misbehaving, and they began about 30 years ago. So, none of this is our fault. It's their fault.
+The entire world has been possessed.
+
+[00:53:34] Caller 6:  
+Yeah, they-
+
+[00:53:35] Art Bell:  
+Well, if- Okay. Here's the part I don't get. The world right now is really, really screwed up. So, if the aliens are in all of us, they're really misbehaving, and they began about thir-
+
+[00:53:48] Caller 6:  
+They are.
+
+[00:53:48] Art Bell:  
+They began about 30 years ago. So, none of this is our fault. It's their fault.
 
 [00:53:54] Caller 6:  
 They are.
@@ -1576,10 +1600,16 @@ The interesting thing is, is we all expect that a good 90% of the population won
 Well, hey, listen, thanks for the really jolly news from Europe from 2008. Obviously, you made it, so there's a little bit of hope. Might have to be like winning the lottery, but somebody got through.
 
 [01:17:36] Caller 10 (Jason):  
-Great,
+Great.
 
 [01:17:37] Art Bell:  
-Ta-ta there, Jason. All right, thanks. Yeah. Hey, that was a cheery call. This mad cow thing, this hoof and mouth thing, that's all it is now. Hoof and mouth spreading at unbelievable rates in Europe, and mad cow like it's charging our shores, if not already here. I still want to know how we went from, you know, kind of genuinely happy people. Just a few months ago, don't you remember? Stock market was way up there, troubles were few. The biggest fight we had was how we were going to spend our extra money. Then away goes the market, and well, I don't have to detail it for you. Straight downhill, how quickly they fall, huh? East of the Rockies, you're on the air. Hi.
+Ta-ta there, Jason.
+
+[01:17:39] Caller 10 (Jason):  
+All right, thanks.
+
+[01:17:40] Art Bell:  
+Yeah. Hey, that was a cheery call. This mad cow thing, this hoof and mouth thing, that's all it is now. Hoof and mouth spreading at unbelievable rates in Europe, and mad cow like it's charging our shores, if not already here. I still want to know how we went from, you know, kind of genuinely happy people. Just a few months ago, don't you remember? Stock market was way up there, troubles were few. The biggest fight we had was how we were going to spend our extra money. Then away goes the market, and well, I don't have to detail it for you. Straight downhill, how quickly they fall, huh? East of the Rockies, you're on the air. Hi.
 
 [01:18:32] Caller 11:  
 Hi. I have to turn off my radio.

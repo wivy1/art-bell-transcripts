@@ -1865,7 +1865,13 @@ Hello.
 Oh yeah, I got a question about the robo rat. I've got a pet rat. He's right here actually, and I'm wondering, you know, how invasive are most of these scanning and control things? Do you have to do surgery on the subjects or anything like that?
 
 [01:54:30] Charles Shults III:  
-Yes, in fact, they do. They do. They surgically implant the electrodes in the rat, and then from that point on, they can control the rat as they wish. But of course, they have to have downtime, and they have to allow them to eat and do what any biological organism will.
+Yes, in fact, they do. They do. They surgically implant the electrodes in the rat, and then from that point on, they can control the rat as they wish. But of course, they have to have downtime, and they have to-
+
+[01:54:40] Caller 1:  
+Right.
+
+[01:54:40] Charles Shults III:  
+Allow them to eat and do what any biological organism will.
 
 [01:54:45] Caller 1:  
 And I just wanted to say that you were talking about someone being divorced because of an affair with a computer program. Well, I've seen quite a few friends of mine be have nasty breakups and problems with their relationships due to playing too many video games and spending too much time in online RPGs. So we may have already made that point.

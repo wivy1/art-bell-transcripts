@@ -722,7 +722,25 @@ But then, when you finally get down to asking Dr. Hawass exactly how they got al
 Yeah.
 
 [01:09:23] Art Bell:  
-Tons and tons and tons of stones onto the pyramid, his face goes blank, and he says, "Ah, but that is the mystery, isn't it? It's an impossible thing. It could not have been done with technology we have today, much less that which we had."
+Tons and tons and tons of stones
+
+[01:09:26] Sylvia Browne:  
+Mm-hmm.
+
+[01:09:27] Art Bell:  
+Onto the pyramid, his face goes blank, and he says, "Ah, but that is the mystery, isn't it? It's an impossible thing. It could not have been done
+
+[01:09:39] Sylvia Browne:  
+Mm-mm.
+
+[01:09:40] Art Bell:  
+With technology we have today,
+
+[01:09:41] Sylvia Browne:  
+No.
+
+[01:09:42] Art Bell:  
+Much less that which we had."
 
 [01:09:44] Sylvia Browne:  
 No, they've tried to duplicate it, as you know. They've tried to duplicate it time and time again. They can't even get the rock down-

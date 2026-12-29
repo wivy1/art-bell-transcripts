@@ -1393,13 +1393,16 @@ No, it is. It is not June 9th. There.
 No, it's actually.
 
 [00:56:11] Caller 3:  
-Oh well, it's it isn't it the night after midnight?
+Oh well, it's it isn't it the ninth after midnight?
 
 [00:56:16] Art Bell:  
 No. Well, actually, yes. It is now the 9th. That's right.
 
 [00:56:21] Vance Davis:  
 It happened before that.
+
+[00:56:22] Art Bell:  
+It is the ninth.
 
 [00:56:22] Caller 3:  
 And South America is east of Eastern Standard Time. Six and a half hours ago, I don't know. It might have been.
@@ -2494,7 +2497,7 @@ I received a letter a couple days ago, and
 Wait a minute. Have you called before? You have. You're not allowed to call again on this line.
 
 [01:38:59] Caller 15:  
-I've never called before.
+I've never called before, Art.
 
 [01:39:00] Art Bell:  
 Oh, you've never called before?

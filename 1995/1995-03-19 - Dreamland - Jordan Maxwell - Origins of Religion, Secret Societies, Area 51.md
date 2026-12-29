@@ -1102,7 +1102,19 @@ I want to also say I'm not attacking any particular organization. I- the whole-
 That, that much does seem clear to me. I've come to the view now that you're after all of them.
 
 [01:22:55] Jordan Maxwell:  
-I'm after all of them. Yes, it's a special interest. Period. My-
+I'm after all of them.
+
+[01:22:56] Art Bell:  
+Yes. Uh huh. Uh huh.
+
+[01:22:56] Jordan Maxwell:  
+Uh huh. It's a special interest. Period.
+
+[01:22:59] Art Bell:  
+Mm-hmm.
+
+[01:22:59] Jordan Maxwell:  
+My-
 
 [01:22:59] Jordan Maxwell:  
 My address, if you just write to Jordan Maxwell, P.O. Box 7442, Burbank, California. 7442, Burbank, California, 91510. That's 91510. And I have a phone also. If anyone is interested, 818-769-1071.

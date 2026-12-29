@@ -160,7 +160,13 @@ I don't think they're going to muster 1 million people, but there is going to be
 June 6th.
 
 [00:19:51] Art Bell:  
-Yep. Wow. Okay. Now I don't know what they're protesting, and I don't know what they expect to accomplish. Frankly, because that's a secret installation,
+Yep.
+
+[00:19:51] Caller 2 (Jack):  
+Wow. Okay.
+
+[00:19:53] Art Bell:  
+Now I don't know what they're protesting, and I don't know what they expect to accomplish. Frankly, because that's a secret installation,
 
 [00:20:05] Caller 2 (Jack):  
 right?
@@ -2646,7 +2652,13 @@ I actually could do that. I still have.
 Would you be willing to send all three of us a copy?
 
 [02:37:19] Caller 17 (Tim):  
-Well, I've got Art Bell's website. That'd be great. A computer.
+Well, I've got Art Bell's website.
+
+[02:37:21] Derrel Sims:  
+That'd be great.
+
+[02:37:21] Caller 17 (Tim):  
+to a computer.
 
 [02:37:22] Art Bell:  
 All right.
@@ -3401,14 +3413,11 @@ Was it armed?
 [03:18:21] Ron Regehr:  
 As far as I know, it had. I think was two 500-pound bombs.
 
-[03:18:25] Derrel Sims:  
+[03:18:25] Art Bell:  
 That's right.
 
-[03:18:26] Ron Regehr:  
-Okay.
-
 [03:18:26] Derrel Sims:  
-That therefore is my question. My. I'm going to break my code of silence and confess all. If this thing had two 500-pound bombs and was armed to the teeth and heading somewhere, and in my opinion was on a direct course to somewhere, and probably just in my thinking, it was well watched and people did know where it was, and I don't know that your particular group had any knowledge of that. Probably didn't, but somebody did, and somebody was loose flying around with these things. And the question is, why was he doing this? Why did he go out there, and why did it take him forever to do this?
+Okay. That, that therefore is my question. My, my, I'm going to break my code of silence and confess all. If this thing had two 500-pound bombs and was armed to the teeth and heading somewhere, and in my opinion was on a direct course to somewhere, and probably just in my thinking, it was well watched and people did know where it was, and I don't know that your particular group had any knowledge of that. Probably didn't, but somebody did, and somebody was loose flying around with these things. And the question is, why was he doing this? Why did he go out there, and why did it take him forever to do this?
 
 [03:19:13] Art Bell:  
 Okay, let me add to that. At the point that he broke away from the group that he was flying with, without permission. Surely that group reported that fact. That would have turned the spotlight on this aircraft, and they would have diverted whatever assets they had to begin looking at where it was going. Isn't that logical?

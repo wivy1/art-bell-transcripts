@@ -1708,10 +1708,10 @@ Yeah, I know.
 Around this volcano,
 
 [02:05:02] Art Bell:  
-I know.
+I know. I don't want to-
 
 [02:05:03] Caller 15:  
-I don't want to add that. And one more thing.
+I just wanted to add that. And one more thing?
 
 [02:05:05] Art Bell:  
 Yes.
@@ -1720,7 +1720,10 @@ Yes.
 We shouldn't pay the USGS if they're not going to tell us. Thank you.
 
 [02:05:08] Art Bell:  
-All right. You're welcome. Well, those angelic people at USGS. I love it.
+All right. You're welcome. Well, those angelic people at USGS.
+
+[02:05:14] Dorian Weisel:  
+I love it.
 
 [02:05:15] Art Bell:  
 I don't know. How do you feel about that? In other words, they're doing a job. They are being paid by the taxpayers. If they know something, in fact, they're being paid to keep it secret.

@@ -141,14 +141,20 @@ Okay.
 [00:13:53] David Paulides:  
 And so, from that point, I said, "Okay, well, then tell me how much money it's going to cost me to get the list from Yosemite and from your entire system." She goes, "Okay, I'll get back to you." Another four or five weeks come by, she calls me back and she says, "Dave, well, the list from Yosemite is going to cost you $34,000."
 
-[00:14:13] Art Bell:  
-What?
+[00:14:11] Art Bell:  
+What? What?
 
 [00:14:13] David Paulides:  
 And the list from the entire system is going to be $1.4 million.
 
 [00:14:18] Art Bell:  
-What? What are they faxing it in gold? No, I already don't get this. Okay. And I'm sure you said, "Excuse me, how much and why?"
+What? What are they faxing it in gold? No, I already don't get this. Okay.
+
+[00:14:30] David Paulides:  
+So-
+
+[00:14:30] Art Bell:  
+And I'm sure you said, "Excuse me, how much and why?"
 
 [00:14:36] David Paulides:  
 I didn't write a check. That's for sure.
@@ -833,10 +839,22 @@ Now, one thing, Art, he did touch on these small kids that are missing for a cou
 Right?
 
 [01:27:07] David Paulides:  
-I have more than probably two or three dozen cases of two-year-old, three-year-old, four-year-old kids that disappeared and were found thousands of feet uphill from where they disappeared from, or many, many miles from the location they disappeared from. So, the idea that these kids got from A to B on their own-yeah-once you read the facts, it's impossible.
+I have more than probably two or three dozen cases of two-year-old, three-year-old, four-year-old kids that disappeared and were found thousands of feet uphill from where they disappeared from, or many, many miles from the location they disappeared from. So, the idea that these kids got from A to B on their own-
 
-[01:27:31] Art Bell:  
-Impossible is a word, and that's what keeps drawing people back. I think too, including me, to the paranormal aspect of this because there's no rational explanation. Otherwise, none. I mean, there simply isn't. These kids can't do that.
+[01:27:29] Art Bell:  
+Yeah.
+
+[01:27:30] David Paulides:  
+Once you read the facts,
+
+[01:27:32] Art Bell:  
+Yep.
+
+[01:27:32] David Paulides:  
+It's impossible.
+
+[01:27:32] Art Bell:  
+Impossible. Impossible is a word, and that's what keeps drawing people back. I think too, including me, to the paranormal aspect of this because there's no rational explanation. Otherwise, none. I mean, there simply isn't. These kids can't do that.
 
 [01:27:52] David Paulides:  
 Well, there's a Survivorman, Les Stroud. He's read the books. We actually interviewed him for the trailer for our movie.

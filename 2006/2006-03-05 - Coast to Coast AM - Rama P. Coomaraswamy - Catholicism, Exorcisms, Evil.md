@@ -323,10 +323,10 @@ What a delight to speak with you again. I spoke with you a whole bunch of years 
 Uh-huh.
 
 [00:24:39] Caller 6:  
-And so many things, but I do believe that there is a way that we can manifest a peace-oriented world. I really do. I think that we are we are we're going to be going through whatever challenges. I mean, we're in the midst of all of these challenges. We're going to go through them no matter what. But there is there are ways, and one is it's a multifaceted thing. The first part is to first recognize and acknowledge that 500 years ago there was an invasion on this part of the earth, and I think it was not necessarily only from only across the seas.
+And so many things, but I do believe that there is a way that we can manifest a peace-oriented world. I really do. I think that we are we are we're going to be going through whatever challenges. I mean, we're in the midst of all of these challenges. We're going to go through them no matter what. But there is there are ways, and one is it's a multifaceted thing. The first part is to first recognize and acknowledge that 500 years ago there was an invasion on this part of the earth, and I think it was not necessarily only from only across the seas. I think-
 
 [00:25:21] Art Bell:  
-I think an invasion?
+An invasion?
 
 [00:25:23] Caller 6:  
 An invasion.
@@ -338,10 +338,10 @@ Yeah. Are you talking about an alien invasion?
 Yeah.
 
 [00:25:26] Art Bell:  
-Yeah.
+Hmm.
 
 [00:25:26] Caller 6:  
-I.
+Yeah. I think-
 
 [00:25:27] Art Bell:  
 500 years ago.
@@ -2240,10 +2240,10 @@ In what way? And in what way did you know this to be true?
 Well, after I read the book review that was in the Minneapolis paper about Father Malachi's book, you know, Hostage to the Devil.
 
 [02:08:04] Art Bell:  
-Yes.
+Yes. Yes.
 
 [02:08:05] Caller 22:  
-Yes. He. It was listed in there. You know, someone that you know could be possessed by evil spirits, and you might not be aware of it. And then it went on to tell. you know, and I'm going. Oh my God, you know, because all these years it was 24 years I'd been married to him, and I mean, I thought I was pretty intelligent. I knew there's something wrong with my marriage, but I didn't know what. And anyways, so what happened is that I asked him when he came home, you know, and he just looked at me. I said, "Are you?" I said, "I think I found out what's the matter with our marriage." I said, "I think," and I said it very calmly. I think you're possessed by evil spirits.
+He- it was listed in there. You know, someone that you know could be possessed by evil spirits, and you might not be aware of it. And then it went on to tell. you know, and I'm going. Oh my God, you know, because all these years it was 24 years I'd been married to him, and I mean, I thought I was pretty intelligent. I knew there's something wrong with my marriage, but I didn't know what. And anyways, so what happened is that I asked him when he came home, you know, and he just looked at me. I said, "Are you?" I said, "I think I found out what's the matter with our marriage." I said, "I think," and I said it very calmly. I think you're possessed by evil spirits.
 
 [02:08:46] Caller 22:  
 And he just looked at me and he went back to reading his paper. Well, that I thought I was going to get some. You know, when you do that to a man that's not even religious, you know, I figured I was going to really get it, and I didn't. And

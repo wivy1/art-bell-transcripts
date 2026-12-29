@@ -1980,15 +1980,18 @@ Alternative
 Yes,
 
 [01:43:24] Caller 6 (Tina):  
-If people, some people like we have, we've gotten a few herbal remedy type books, and plantain is a very good infection fighter for topical.
+If people, some people like we have, we've gotten a few herbal medical remedy type books, and plantain is a very good infection fighter for topical.
 
 [01:43:38] Art Bell:  
 There are such remedies, and that's a good idea.
 
+[01:43:39] Caller 6 (Tina):  
+Yeah.
+
 [01:43:40] Lia Marie Danks:  
 Yeah, I do advocate in my book that everyone have alternative references and become skillful in using tinctures and herbal preparations. They've worked for centuries. They're just not terribly effective at a quick pace for violent infections.
 
-[01:43:57] Art Bell:  
+[01:43:57] Caller 6 (Tina):  
 Right.
 
 [01:43:58] Lia Marie Danks:  

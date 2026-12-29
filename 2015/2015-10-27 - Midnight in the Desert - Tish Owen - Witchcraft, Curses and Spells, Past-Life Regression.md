@@ -1358,13 +1358,19 @@ I don't know the answer. I don't know the answer. There are people that say yes,
 Okay, let me tell you this. As a talk show host, I have listened to thousands of people, and I have learned over the years to very carefully listen between the lines. And I think that there's a lot that you know that you wouldn't talk about on the air.
 
 [01:20:00] Tish Owen:  
-Okay,
+Okay, so
 
 [01:20:01] Art Bell:  
-So would that be right?
+Would that be right?
 
 [01:20:02] Tish Owen:  
-Well, yeah, maybe. Although I'm a pretty honest person, but here's what I think. I think that if you think that killing a chicken gives power to your ritual, then it does.
+Well, yeah, maybe.
+
+[01:20:04] Art Bell:  
+Yeah, that's what I thought. Yeah.
+
+[01:20:05] Tish Owen:  
+Although I'm a pretty honest person, but here's what I think. I think that if you think that killing a chicken gives power to your ritual, then it does.
 
 [01:20:16] Art Bell:  
 Cool answer.
@@ -2372,13 +2378,13 @@ Yeah. See. Okay. Very good. You get points for being honest. Thank you.
 Yeah. All right.
 
 [01:58:56] Art Bell:  
-Right. Thank you. That's how strong love is. I mean, let's face it, Tish. People fall in love. They get so enamored, so out of their mind, crazy over somebody that they would say, "Sure, I. I don't care if it's a spell. I'll make him love me eventually, or her, whatever."
+Right. Thank you. That's how strong love is. I mean, let's face it, Tish. People fall in love. They get so enamored, so out of their mind, crazy over somebody that they would say, "Sure, I. I don't care if it's a spell. I'll make him love me eventually, or her, whatever." Right? And
 
-[01:59:18] Tish Owen:  
-Right, and
+[01:59:19] Tish Owen:  
+Right, right.
 
-[01:59:19] Art Bell:  
-Right, right. And I understand that draw, that pull. It's very, very strong. One of the strongest emotions a human being can have.
+[01:59:21] Art Bell:  
+And I understand that draw, that pull. It's very, very strong. One of the strongest emotions a human being can have.
 
 [01:59:31] Tish Owen:  
 Absolutely. And so, can I? Can I put another little codicil here?

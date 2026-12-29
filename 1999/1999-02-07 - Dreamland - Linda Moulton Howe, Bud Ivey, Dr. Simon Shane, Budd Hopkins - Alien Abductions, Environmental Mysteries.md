@@ -604,7 +604,7 @@ Okay, but I remember you using words like slanderous.
 No, I thought it was. Absolutely.
 
 [01:08:41] Art Bell:  
-Now there is that's not NBC, CBS, ABC, even Fox. That's NOVA.
+Now, now there is- that's not NBC, CBS, ABC, even Fox. That's NOVA.
 
 [01:08:48] Budd Hopkins:  
 PBS.
@@ -688,7 +688,7 @@ That's right.
 Therefore, they have to take because of their theology-
 
 [01:14:22] Art Bell:  
-We will absolutely have you, Budd Hopkins, and Budd. This has been a very serious-minded discussion this morning, and I guess I want to stay there in a way. I want to talk about whether what we're experiencing. Many, many people feel that, for example, Michio Kaku, Dr. Kaku, in New York City, there with you in New York City. I interview him frequently. He now rather thinks he's a theoretical physicist that there are as many as 10 or even 12 or more dimensions, and we have to imagine the possibility that these craft, particularly with some of the abilities they seem to exhibit, may not be from somewhere else, but maybe that from another dimension, or if you can imagine an Earth, a parallel Earth, or many of them, that they could be from these places as easily as out there in space.
+We will absolutely have you- Budd Hopkins. And Budd, this has been a very serious-minded discussion this morning, and I guess I want to stay there in a way. I want to talk about whether what we're experiencing. Many, many people feel that, for example, Michio Kaku, Dr. Kaku, in New York City, there with you in New York City. I interview him frequently. He now rather thinks he's a theoretical physicist that there are as many as 10 or even 12 or more dimensions, and we have to imagine the possibility that these craft, particularly with some of the abilities they seem to exhibit, may not be from somewhere else, but maybe that from another dimension, or if you can imagine an Earth, a parallel Earth, or many of them, that they could be from these places as easily as out there in space.
 
 [01:15:27] Budd Hopkins:  
 Well, it's certainly an intriguing theory. We've had many, many theories over the years. The time travelers' idea, the idea that they are somehow interdimensional, as you just explained, there are all kinds of possibilities, and I really don't know much what to say. I have a funny remark to report of a friend of mine, Ted Bloecher, who had been in theater for years. And somebody asked him once, "When the UFOs are seen and then they leave, they disappear. Where do they go?" And he said, "I don't know. Maybe they go behind the scenery, which is a sort of the." I suppose that's a metaphor for moving into another dimension. But one thing I'd like to bring up, Art, just on exactly on this point, which I find extremely interesting, and that is, we have many, many reasons to believe, and many case reports that suggest when a person is abducted, that the UFO occupants, the craft, and the abductee, or plural, in some cases, are somehow rendered invisible. No one can see them.

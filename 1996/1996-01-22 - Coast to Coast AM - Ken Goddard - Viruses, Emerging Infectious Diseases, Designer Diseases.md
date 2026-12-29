@@ -391,10 +391,10 @@ Or do we want to-
 Right.
 
 [00:14:54] Ken Goddard:  
-To open that kind of Pandora's box at all? Looking at the way things are progressing, you know, something in the neighborhood of 10 to 15 years is probably realistic. Is it
+To open that kind of Pandora's box at all? Looking at the way things are progressing, you know, something in the neighborhood of 10 to 15 years is probably realistic.
 
 [00:15:06] Art Bell:  
-Really?
+Is it really?
 
 [00:15:07] Ken Goddard:  
 Yeah, I'm not sure that we want to do that.
@@ -421,7 +421,7 @@ Mm-hmm.
 They said it raises some horrendous questions about whether people even ought to take the test. We like that -
 
 [00:16:11] Ken Goddard:  
-We have - we haven't got the cure yet.
+Yeah, we have - we haven't got the cure yet.
 
 [00:16:13] Art Bell:  
 Well, so there's that. Now, being forewarned is forearmed, I suppose, and you could have breasts and ovaries removed.

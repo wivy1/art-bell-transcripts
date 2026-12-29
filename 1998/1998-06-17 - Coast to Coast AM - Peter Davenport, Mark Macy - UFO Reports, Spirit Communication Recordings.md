@@ -2351,7 +2351,13 @@ I suppose he could. He is over there working, but he sent a picture to us from t
 He did?
 
 [03:23:38] Mark Macy:  
-Yeah, of himself. Thomas Edison. Yes.
+Yeah, of himself.
+
+[03:23:39] Art Bell:  
+Thomas Edison?
+
+[03:23:40] Mark Macy:  
+Yes.
 
 [03:23:41] Art Bell:  
 Now, now, whoa! In what manner did this photograph arrive?
@@ -3044,13 +3050,13 @@ Art, two things. One, I thought when you initially, in the beginning of the inte
 Oh, I mean, we are talking about talking to the dead here.
 
 [04:05:21] Caller 25 (Neil):  
-I know. Well, I kind of buy into that stuff, but you know, to begin with, telephone calls. I don't know about that. But anyway, is my question to you?
+I know. Well, I kind of buy into that stuff, but you know, to begin with, telephone calls. I don't know about that. But anyways, my question to you was-
 
 [04:05:30] Art Bell:  
-Is look, I've got an article here showing Thomas Edison was deeply into this research.
+Look, I've got an article here showing Thomas Edison was deeply into this research.
 
 [04:05:34] Caller 25 (Neil):  
-Oh, I know. Hey, see, Art, I don't know if it was in the beginning of the week or late last week. It was in the news that the state of Illinois was actually contemplating suing gun manufacturers to recoup costs that that have been incurred by the state, like due to gun homicides and stuff like that.
+Oh, I know. I know, I know. Hey, say, Art, I don't know if it was in the beginning of the week or late last week. It was in the news that the state of Illinois was actually contemplating suing gun manufacturers to recoup costs that that have been incurred by the state, like due to gun homicides and stuff like that.
 
 [04:05:53] Art Bell:  
 Yeah, right.

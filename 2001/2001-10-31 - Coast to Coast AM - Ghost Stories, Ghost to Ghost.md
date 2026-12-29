@@ -784,7 +784,13 @@ Well, during a 15-minute period, she had to catch her breath there too.
 Oh yeah.
 
 [00:36:08] Art Bell:  
-Yeah. Anyway, so she was more or less fine after about that period. Yeah.
+Yeah. Anyway, so she was more or less fine after about that period.
+
+[00:36:12] Caller 8 (Anisha):  
+Yes.
+
+[00:36:12] Art Bell:  
+Yeah.
 
 [00:36:13] Caller 8 (Anisha):  
 And then her mother, my great grandmother, and the minister came and told her that her father had died. And-
@@ -2074,10 +2080,10 @@ It was really, really scary. And anyway, I the door opened by itself.
 You saw the door with your own eyes open by itself?
 
 [01:38:08] Caller 21 (Mark):  
-Oh yeah, oh yeah, no doubt about it.
+Oh yeah, oh yeah, no doubt about it. So-
 
 [01:38:10] Art Bell:  
-So like, come on in, bud. Right.
+Like, come on in, bud, right?
 
 [01:38:13] Caller 21 (Mark):  
 Yeah, and it was.

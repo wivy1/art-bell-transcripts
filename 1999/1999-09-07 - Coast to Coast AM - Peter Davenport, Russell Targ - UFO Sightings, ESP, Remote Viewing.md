@@ -111,6 +111,9 @@ Yeah. So you're reporting on the seventh of September that the news just reporte
 [00:18:18] Unknown Speaker 1 (recording):  
 That was the official government explanation offered to all the people that reported seeing this. Yes.
 
+[00:18:23] Art Bell:  
+Huh.
+
 [00:18:23] Peter Davenport:  
 Mm-hmm.
 
@@ -1453,7 +1456,13 @@ All you find on the material plane is material.
 Yep. What do you think a lot of your former colleagues would say to the last paragraphs you just laid upon us here?
 
 [02:39:22] Russell Targ:  
-Well, I saw a lot of stuff. I worked at Lockheed for a dozen years, which is pretty straight up.
+Well, I saw a lot of stuff. I worked at Lockheed for a dozen years,
+
+[02:39:25] Art Bell:  
+Right.
+
+[02:39:25] Russell Targ:  
+which is pretty straight up.
 
 [02:39:28] Art Bell:  
 You bet.
@@ -1602,7 +1611,7 @@ So then, a meditator would likely remain sane, while the possibility of somebody
 [02:53:34] Caller 4 (Jessica):  
 Oh, hello.
 
-[02:53:35] Russell Targ:  
+[02:53:35] Art Bell:  
 Hello.
 
 [02:53:36] Caller 4 (Jessica):  
@@ -1774,7 +1783,13 @@ Where are you, dear?
 Well, I'm in Atlanta.
 
 [03:10:51] Art Bell:  
-Atlanta, Georgia. Yes. All right.
+Atlanta, Georgia.
+
+[03:10:51] Caller 5:  
+Yes.
+
+[03:10:51] Art Bell:  
+Okay. All right.
 
 [03:10:53] Caller 5:  
 Okay. My question is concerning natural psychics. They have the ability to help solve crimes and locate people.
