@@ -702,7 +702,7 @@ People have said, "Look, what about analysis of these things?" You and I have ta
 That's right.
 
 [00:58:28] Art Bell:  
-So we do. We have any altitude samples yet?
+So we- do we have any altitude samples yet?
 
 [00:58:33] William Thomas:  
 No, we don't. And you and I have put out public appeals repeatedly on this show asking for someone with a Learjet, please, because we need a Learjet or a pressurized twin-engine executive-type aircraft to get up. Again, we're talking 30,000 feet. Now, I've chased these things in a Cessna, loaded down with sampling equipment, and we just sat underneath them holding our sampling containers out like a bucket, hoping something would fall in. But that's not scientific. That's not the way to proceed. So far, Art, we don't have the aircraft and the technology. Now, there is such an aircraft at a university in the United States that does atmospheric sampling. And anyone listening tonight who would like to come up with $20,000, that will buy us a one-day's flight in this aircraft, with of course no guarantee that we're going to catch these things. But probably, because these people are experts, we'll have a good shot at it.

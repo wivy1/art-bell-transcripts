@@ -218,10 +218,16 @@ Could I bring up a point?
 Yes, sir.
 
 [00:35:05] Art Bell:  
-In I don't know how many states now, you can go down to your local police department. I now live in one of them, and you can get a concealed permit. You know, after you take a little course, and learn a little bit, and pay a little money. You get a concealed permit. Now, let's talk about the word "concealed." If you have a permit for a concealed weapon, what do you want to do with it? You want to hide it, right? Correct
+In I don't know how many states now, you can go down to your local police department. I now live in one of them, and you can get a concealed permit. You know, after you take a little course, and learn a little bit, and pay a little money. You get a concealed permit. Now, let's talk about the word "concealed." If you have a permit for a concealed weapon, what do you want to do with it? You want to hide it, right? Correct?
 
 [00:35:37] Caller 4:  
-Course. That was one of the beautiful points of the law. You see, just because you couldn't import the gun doesn't mean you couldn't import the parts and then assemble it here.
+Of course. That's-
+
+[00:35:38] Art Bell:  
+Yeah, of course-
+
+[00:35:38] Caller 4:  
+That- that- that was one of the beautiful points of the law. You see, just because you couldn't import the gun doesn't mean you couldn't import the parts and then assemble it here.
 
 [00:35:46] Art Bell:  
 I see.
@@ -588,10 +594,10 @@ You know, we've got we've we've got the principles. Yes, they're concentrated in
 I understand. Did they come to you, or did you go to them?
 
 [01:04:15] Edward A. Dames:  
-The Unabomber or the federal? No,
+The Unabomber or the federal- the agencies?
 
 [01:04:16] Art Bell:  
-No, no, no. The agencies.
+No, no, no, no. You're- you're- the agencies.
 
 [01:04:19] Edward A. Dames:  
 It was a mutual agreement.

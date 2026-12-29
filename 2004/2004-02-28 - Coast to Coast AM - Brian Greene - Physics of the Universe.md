@@ -549,7 +549,7 @@ I personally don't care.
 I see.
 
 [00:42:10] Caller 9:  
-You know. I mean. Well, I mean, I do care. I mean, you know, if it's a relationship, you know, if two people of the same sex wants to get together, hey, that's fine with me, and I'm sure it's fine with a bunch of other people. But I mean, marriage is, you know, this totally different. I mean, you want to? I don't know. I suppose I pretty much had my point on that. I mean, I can debate about a lot of things. Extraterrestrial life, all that other stuff.
+You know. I mean. Well, I mean, I do care. I mean, you know, if it's a relationship, you know, if two people of the same sex wants to get together, hey, that's fine with me, and I'm sure it's fine with a bunch of other people. But I mean, marriage is, you know, this totally different. I mean, you want to? I don't know. I suppose I pretty much said my point on that. I mean, I can debate about a lot of things. Extraterrestrial life, all that other stuff.
 
 [00:42:45] Art Bell:  
 Easier than this, huh? That's easier. That's easier. Extraterrestrial life is easier to talk about than gay marriage, right?
@@ -1615,7 +1615,13 @@ Okay, fine. Then how how is the how's that occurring then?
 [02:01:44] Brian Greene:  
 Well, let me give you a cheap example, and then I'll tell you why it's cheap. But let me just give you the flavor of it.
 
-Let's say I have a pair of gloves. I have a right-handed glove and I have a left-handed glove, and I put each one in a box. I don't tell you which is which. I give you one box. You go to New York. I give your friend another box. He goes to California. You open up your box and you see a right-handed glove. Immediately, you know that your friend is going to find a left-handed glove. Has any information been transmitted from New York to California? No. You've just made use of the knowledge that if the right-handed glove is in one box, there's a left-handed glove in the other. So the outcomes are correlated, but no information has gone faster than the speed of light. Nothing mysterious here whatsoever. Quantum mechanics takes that idea and definitely makes it a touch more mysterious, because the glove that you measure in New York could actually be both left or right, and when you measure it, it snaps to attention and picks one or the other, and similarly for the guy in California. But still, as an example, as I initially described it, no information has gone from New York to California or vice versa, and therefore nothing has exceeded light speed in the sense of no information has exceeded light speed.
+Let's say I have a pair of gloves. I have a right-handed glove and I have a left-handed glove, and I put each one in a box. I don't tell you which is which. I give you one box. You go to New York. I give your friend another box. He goes to California. You open up your box and you see a right-handed glove. Immediately, you know that your friend is going to find a left-handed glove.
+
+[02:02:07] Art Bell:  
+Mm-hmm.
+
+[02:02:08] Brian Greene:  
+Has any information been transmitted from New York to California? No. You've just made use of the knowledge that if the right-handed glove is in one box, there's a left-handed glove in the other. So the outcomes are correlated, but no information has gone faster than the speed of light. Nothing mysterious here whatsoever. Quantum mechanics takes that idea and definitely makes it a touch more mysterious, because the glove that you measure in New York could actually be both left or right, and when you measure it, it snaps to attention and picks one or the other, and similarly for the guy in California. But still, as an example, as I initially described it, no information has gone from New York to California or vice versa, and therefore nothing has exceeded light speed in the sense of no information has exceeded light speed.
 
 [02:02:53] Art Bell:  
 Okay, but
@@ -1687,10 +1693,16 @@ Sure, that's a good question.
 Oh, Jesus!
 
 [02:04:53] Brian Greene:  
-And all I will say is that there are no examples that I am aware of reproducible under controlled circumstances, remote sensing, or telekinesis, or any of the things that sometimes are described. But are you asking me? Do I rule it out? No, I have an open mind. I have an open mind. Well, but nor do I have the time to actually investigate it myself, which is just the mere fact that time and life are limited, and you have to look at things that you find most interesting.
+And all I will say is that there are no examples that I am aware of reproducible under controlled circumstances, remote sensing, or telekinesis, or any of the things that sometimes are described. But are you asking me? Do I rule it out? No, I have an open mind. I have an open mind.
 
-[02:05:27] Art Bell:  
-Well, yes, certainly. But if one of these things would happen to be true, then it might perhaps be an avenue. I mean, you've got to imagine it could be an avenue for finding a door to one of these other realms that we speculate about, right?
+[02:05:16] Art Bell:  
+Well-
+
+[02:05:17] Brian Greene:  
+But nor do I have the time to actually investigate it myself, which is just the mere fact that time and life are limited, and you have to look at things that you find most interesting.
+
+[02:05:25] Art Bell:  
+Yes. Well, yes, certainly. But if one of these things would happen to be true, then it might perhaps be an avenue. I mean, you've got to imagine it could be an avenue for finding a door to one of these other realms that we speculate about, right?
 
 [02:05:42] Brian Greene:  
 Sure, were it true, and I mean, let me just ask you, just out of curiosity, have you witnessed a convincing demonstration of any of the things that you were describing?
@@ -1944,8 +1956,8 @@ Well, we could not exist, could we? Theoretically, in a place where time does no
 [02:26:51] Brian Greene:  
 That's right. We need. That's right. Life as we know it needs both space and time to exist.
 
-[02:26:54] Art Bell:  
-Yes.
+[02:26:53] Art Bell:  
+Uh-huh. Yes.
 
 [02:26:55] Brian Greene:  
 Now let me just emphasize that I don't know that what I just said is the answer. It's a possibility. It may be that there is a before the Big Bang. Perhaps the Big Bang was an event that exists that took place in a pre-existing universe. There's no evidence for that, but it's not ruled out either. So I just want to be honest and state both points of view.

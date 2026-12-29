@@ -227,10 +227,10 @@ No.
 Well, not not not according to my screen.
 
 [00:28:03] Caller 2 (Jack):  
-Well, that's supposed to be just
+Well, that's supposed to be just between us.
 
 [00:28:06] Art Bell:  
-this newer model. The identifier two thousand will even tell me which room of the house you're in. Is that cool or what?
+This newer model. The identifier two thousand will even tell me which room of the house you're in. Is that cool or what?
 
 [00:28:14] Caller 2 (Jack):  
 Anyway.
@@ -2426,13 +2426,13 @@ No, this is what he said. I don't know. I mean, I know back in 1965, the year I 
 There are more. There are more tornadoes because there are more people.
 
 [02:37:13] Caller 24 (Hans):  
-No, no, no, no, not because there are more people, but they're
+No, no, no, no, not because there are more people, but they're being noticed
 
-[02:37:15] Art Bell:  
-Being noticed
+[02:37:16] Art Bell:  
+That's what you said.
 
-[02:37:16] Caller 24 (Hans):  
-Because there are more people.
+[02:37:17] Caller 24 (Hans):  
+because there are more people.
 
 [02:37:17] Art Bell:  
 Oh, I see.

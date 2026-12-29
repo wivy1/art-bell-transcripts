@@ -2090,10 +2090,10 @@ No, not in any formal experiments.
 Not in any formal experiments.
 
 [01:43:45] Marilyn Schlitz:  
-Yeah. No. Yeah,
+Yeah. No. Mm-mm.
 
 [01:43:49] Art Bell:  
-But that that leaves a bit of a door open. Informally.
+Yeah, but that leaves a bit of a door open. Informally?
 
 [01:43:56] Marilyn Schlitz:  
 One time I was walking through a cemetery. So since it's late at night and we're in the middle of the night, we can tell ghost stories.

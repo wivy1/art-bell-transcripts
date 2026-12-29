@@ -1400,10 +1400,10 @@ Not really. I know other people who are doing the work in it. I don't. I haven't
 Do you collect sounds from other people, or do you only trust that which you have collected yourself?
 
 [02:34:05] Barry Taff:  
-Generally speaking, in terms of all data, I prefer to go with what I myself have recorded because when, especially when it comes to auditory things, there's so many variables and there's so many you know ways to misconstrue and misinterpret information. I like it if it's my recorder, my instrument, my microphone, my tape. Why
+Generally speaking, in terms of all data, I prefer to go with what I myself have recorded because when, especially when it comes to auditory things, there's so many variables and there's so many you know ways to misconstrue and misinterpret information. I like it if it's my recorder, my instrument, my microphone, my tape.
 
 [02:34:26] Art Bell:  
-Do I understand that?
+Boy, do I understand that!
 
 [02:34:27] Barry Taff:  
 Someone else, because you never know, and you know there's all sorts of extraneous variables that can play havoc with what you're doing if you're not really careful.

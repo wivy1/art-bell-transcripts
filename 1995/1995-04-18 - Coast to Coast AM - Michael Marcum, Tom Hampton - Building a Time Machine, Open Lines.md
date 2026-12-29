@@ -567,7 +567,13 @@ Yeah.
 Roughly four feet.
 
 [00:24:40] Art Bell:  
-Oh, that would have made a big spark. Yep. Big spark. And so you had the rods, and you needed the transformers desperately.
+Oh, that would have made a big spark.
+
+[00:24:42] Michael Marcum:  
+Yep.
+
+[00:24:43] Art Bell:  
+Big spark. And so you had the rods, and you needed the transformers desperately.
 
 [00:24:49] Michael Marcum:  
 Yeah.
@@ -857,7 +863,13 @@ Ah, well, it's like a- I don't know if this is like- I don't know if this is jus
 Like normally it's between 110 and 120 volt outlet, and well, it's like a they were estimating- this is just what I've heard. I don't know if it's a fact or not, but they were estimating- I was like bringing it down to like 80 volts, 89 volts.
 
 [00:32:01] Art Bell:  
-That is damaging to electronic gear. Yeah. Mm-hmm. So a lot of people in town with appliances that now are doorstops are probably not happy with you.
+That is damaging to electronic gear.
+
+[00:32:03] Michael Marcum:  
+Yeah.
+
+[00:32:04] Art Bell:  
+Mm-hmm. So a lot of people in town with appliances that now are doorstops are probably not happy with you.
 
 [00:32:12] Michael Marcum:  
 Yeah, pretty much. Most of it, it's just like lights would flicker, like dim real bad and stuff like that. But evidently, it's people that were just having to be watching TV when I operated it. They operated that thing at night too. So,
@@ -1415,10 +1427,10 @@ Thank you, sir.
 [00:54:18] Art Bell:  
 We appreciate you calling. The arresting officer in the case. Wow.
 
-All right, Michael. What about your cigarette lighter? What's this? Oh.
+All right, Michael. What about your cigarette lighter? What's this?
 
-[00:54:27] Michael Marcum:  
-Heck, I got- I still got it now. But basically, I turned my microwave- it's still a microwave, but I made a cigarette lighter out of it, too.
+[00:54:25] Michael Marcum:  
+Oh, heck, I got- I still got it now. But basically, I turned my microwave- it's still a microwave, but I made a cigarette lighter out of it, too.
 
 [00:54:34] Art Bell:  
 Out of what?

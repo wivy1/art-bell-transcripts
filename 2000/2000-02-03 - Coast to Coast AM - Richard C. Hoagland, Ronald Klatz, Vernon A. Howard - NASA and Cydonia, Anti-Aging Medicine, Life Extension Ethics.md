@@ -128,7 +128,13 @@ One of these two, three million dollar a minute commercials.
 Yes.
 
 [00:09:22] Richard C. Hoagland:  
-It is a promo for Mission to Mars, the Touchstone movie.
+It is a promo for Mission to Mars, the
+
+[00:09:24] Art Bell:  
+Right.
+
+[00:09:25] Richard C. Hoagland:  
+Touchstone movie.
 
 [00:09:25] Art Bell:  
 Right.
@@ -1669,10 +1675,10 @@ The future of mankind.
 Yes, and I think that you know we have the technology. If it bothers you that you know that you know that the birth control pill and these other things may prevent an implantation or two, you know there are technologies that can prevent that as well, and so it's a question of as these technologies develop, they'll become less and less and less of these issues become less and less of an issue.
 
 [02:13:49] Art Bell:  
-Caller is
+Caller, is that-
 
 [02:13:50] Ronald Klatz:  
-we have better control over our reproductive.
+But we have better control over our reproductive-
 
 [02:13:52] Art Bell:  
 Right, is that what you're saying, caller? That you object to these methods of controlling birth?

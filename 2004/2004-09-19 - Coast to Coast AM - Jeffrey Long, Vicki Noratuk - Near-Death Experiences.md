@@ -1616,10 +1616,28 @@ No. That was taken away from me when I was sent back.
 Really? So the memories are not enough to. I would think if you could remember it, that it would be imprinted to the point where dreams would begin, Doctor.
 
 [01:59:12] Jeffrey Long:  
-Yeah, you know, there's very few folks that are blind from birth that have been reported, but that's a good question. I think a lot of what Vicki is describing as vision, you know, certainly involves seeing things and seeing objects, recognizing them. But during near-death experiences, and I've actually studied the vision that people have during near-death experiences. I don't think it's exactly the type of vision that we have here on Earth. It's more of a sense of a knowing or an understanding that seems to be a part of the visual mechanism we don't really have on Earth. And Vicki, you might explain a little more about that.
+Yeah, you know, there's very few folks that are blind from birth that have been reported, but that's a good question. I think a lot of what Vicki is describing as vision, you know, certainly involves seeing things and seeing objects, recognizing them. But during near-death experiences, and I've actually studied the vision that people have during near-death experiences. I don't think it's exactly the type of vision that we have here on Earth. It's more of a sense of a knowing or an understanding that seems to be a part of the visual mechanism
+
+[01:59:43] Vicki Noratuk:  
+Yes.
+
+[01:59:43] Jeffrey Long:  
+we don't really have on Earth. And Vicki, you might explain
+
+[01:59:45] Vicki Noratuk:  
+Yes.
+
+[01:59:45] Jeffrey Long:  
+a little more about that.
 
 [01:59:46] Vicki Noratuk:  
-Oh yes, that hits it right on the head, as the expression goes. That's exactly what it feels like. It's more intuitive, and it's like it becomes a part of you. It's not so physical.
+Oh yes, that hits it right on the head, as the expression goes. That's exactly what it feels like. It's more intuitive, and it's like it becomes a part of you.
+
+[02:00:01] Art Bell:  
+Hmm.
+
+[02:00:02] Vicki Noratuk:  
+It's not so physical.
 
 [02:00:06] Art Bell:  
 Okay.

@@ -2828,10 +2828,16 @@ Well, I haven't been able to. I mean, I don't know what you possibly could do. T
 That's right. What I'm getting at is that having listened to Art Bell's show before, there are evil spirits out there, according to his show, and if you're out there on the same playing field as them, don't you think you're kind of leaving yourself without protection at kind of a vulnerable position to sort of play astro chess with someone who may not be out there? I mean, aren't you leaving yourself in a kind of a dangerous position? And you talked about somebody punching you in the face, an image that you created, but I mean, what do you know about the possibilities of dangerous activities going on with a spiritual body that's not so kind?
 
 [02:35:25] Albert Taylor:  
-I have no information on evil entities. I mean, if there was, I would report it, but I don't. And I still, I travel at least once a week. I've been doing it since I was five for 40 years, and I don't have these experiences. Earlier, talked existed.
+I have no information on evil entities. I mean, if there was, I would report it, but I don't. And I still, I travel at least once a week. I've been doing it since I was five for 40 years, and I don't have these experiences.
+
+[02:35:40] Caller 20 (Harlan):  
+Earlier you talked-
+
+[02:35:40] Albert Taylor:  
+If they were there, if they existed, I would tell you.
 
 [02:35:41] Caller 20 (Harlan):  
-I was earlier. Art even said something to the effect of it sounds like only like Boy Scouts and-
+Art even said- Earlier Art even said something to the effect of it sounds like only like Boy Scouts and-
 
 [02:35:48] Art Bell:  
 Girl Scouts.

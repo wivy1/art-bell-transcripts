@@ -380,7 +380,13 @@ How much time we got till the end of the hour?
 Been enough time.
 
 [00:25:42] Richard C. Hoagland:  
-Okay, because I have to one. Remember, I'm not forgetting Bruce DePalma and his grass sitting in his little trays. Yes. Anyway, so Bruce was experimenting with NASA's spinning system, and he found that gravity did not appear to be what it was cracked up to be. It was more interesting, and he tried to get Land and he tried to get Edgerton and some other people like Wheeler to pay attention. And the two former gentlemen said, Bruce, you really would rather be growing begonias than looking at that. Which should have been a dead giveaway to him, but he was dumb and persistent, and I guess he was a Taurus, and he just persisted with the experiments.
+Okay, because I have to one. Remember, I'm not forgetting Bruce DePalma and his grass sitting in his little trays.
+
+[00:25:47] Art Bell:  
+Yes.
+
+[00:25:48] Richard C. Hoagland:  
+Anyway, so Bruce was experimenting with NASA's spinning system, and he found that gravity did not appear to be what it was cracked up to be. It was more interesting, and he tried to get Land and he tried to get Edgerton and some other people like Wheeler to pay attention. And the two former gentlemen said, Bruce, you really would rather be growing begonias than looking at that. Which should have been a dead giveaway to him, but he was dumb and persistent, and I guess he was a Taurus, and he just persisted with the experiments.
 
 He got to the point where he started thinking the unthinkable, which is, well, let's say, if gravity is not operating the way I've been told, a la all the textbooks from Newton on,
 

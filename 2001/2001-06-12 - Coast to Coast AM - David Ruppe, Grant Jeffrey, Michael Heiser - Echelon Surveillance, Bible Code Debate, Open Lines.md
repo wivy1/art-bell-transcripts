@@ -1413,10 +1413,10 @@ Well, if you could eliminate the two and three letter words from this, this is 2
 You came up with the same meanings in two different translations, two different languages.
 
 [02:18:16] Michael Heiser:  
-All the words in this sequence, and you can look at this if you go to my website. All of the words, there's seven words. All of them have at least two of the most common Hebrew letters in them, except for "az." That's only a two-letter. So there
+All the words in this sequence, and you can look at this if you go to my website. All of the words, there's seven words. All of them have at least two of the most common Hebrew letters in them, except for "az." That's only a two-letter word.
 
 [02:18:31] Art Bell:  
-Is there is then the commonality.
+So there is, there is then the commonality.
 
 [02:18:33] Michael Heiser:  
 Right.

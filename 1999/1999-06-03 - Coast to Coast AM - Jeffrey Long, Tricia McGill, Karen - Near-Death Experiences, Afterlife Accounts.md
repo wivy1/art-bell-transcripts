@@ -20,7 +20,7 @@ All right. It's good. One's female, one's male. No trouble telling the differenc
 I don't know, Art. I'm not a mind reader. Go ahead, shoot.
 
 [00:02:40] Art Bell:  
-All right.
+All right. All right.
 
 [00:02:41] Tricia McGill:  
 I can take any kind of squirmy thing you throw my way.
@@ -47,7 +47,7 @@ Now I know what's coming.
 And apparently, in Scandinavia or in France, I'm not sure where, You were invited to participate in an experiment, basically a Flatliners experiment, a real one in which prisoners would be used, presumably volunteers, to let them go flatline. In other words, actually stop all their processes. I don't know by what means, and have a real NDE, and then bring them back to life if you could.
 
 [00:03:30] Tricia McGill:  
-And the ones that didn't-
+And the ones that you didn't-
 
 [00:03:31] Art Bell:  
 And see- well, no, we'll get separate and then see if the near-death experience with its reported full life review would change their criminal behavior. Isn't that about right?
@@ -449,7 +449,7 @@ So the physical damage is still-
 Severe.
 
 [00:22:04] Art Bell:  
-Yeah.
+Yeah. Severe.
 
 [00:22:04] Tricia McGill:  
 Yeah. She still has constant pain. She's on medication every day, every day. Anyway, after this NDE and it was such an unusual NDE that you know we brought her on your show. And, gosh, before we even got off the air, we had maybe a dozen emails from people saying this sounds exactly like a Tibetan Buddhist, you know what they describe in the Tibetan Book of the Dead.
@@ -1147,11 +1147,17 @@ I would say within reason that I you know, try to be-
 [00:59:18] Art Bell:  
 Been a fairly decent person.
 
-[00:59:21] Karen:  
+[00:59:19] Karen:  
 Considerate and compassionate.
 
 [00:59:21] Art Bell:  
-No mass murders? No mass murders on your hands or anything like that?
+Mm-hmm. No mass murders?
+
+[00:59:21] Karen:  
+And empathetic.
+
+[00:59:22] Art Bell:  
+No mass murders on your hands or anything like that?
 
 [00:59:24] Karen:  
 No, not on my hands.

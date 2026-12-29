@@ -3293,7 +3293,13 @@ I understand.
 What are they going to do to us now? It's like na na na na. Come up and find me, you know.
 
 [02:48:35] Art Bell:  
-Well, and well, I would never say na na na na to not the government, but I mean you may be right. I mean, look, 20 years has passed, but still in all, you're telling us that we've had contact, albeit with dead aliens, or maybe dead. For all you know, maybe they weren't dead.
+Well-
+
+[02:48:35] Caller 33 (Deek Richards):  
+And, uh-
+
+[02:48:36] Art Bell:  
+Well, I would never say na na na na to not the government, but I mean you may be right. I mean, look, 20 years has passed, but still in all, you're telling us that we've had contact, albeit with dead aliens, or maybe dead. For all you know, maybe they weren't dead.
 
 [02:48:54] Caller 33 (Deek Richards):  
 Or try this one on for size, Art. After this had taken place, they had to stick me in a psych ward for four weeks because I was having nightmares about this.

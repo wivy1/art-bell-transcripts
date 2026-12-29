@@ -1058,7 +1058,7 @@ That's correct. But now let's take it another line of premise that if I'm gettin
 Yeah.
 
 [01:16:42] Thunder Strikes:  
-You realize that you could put a maggot inside- someone's ear that's got a huge abscess. It will eat away all the rotten flesh and not touch the actual living vital tissue of the eardrum. You take them out and they're Grandmother's little surgeons. So are they dark? Yes, because they feed off of that energy. Are they necessarily a part of evil? Mmm. It takes a wide stretch of the imagination and a tremendous amount of fear to see them that way. You can learn.
+You realize that you could put a maggot inside- someone's ear that's got a huge abscess. It will eat away all the rotten flesh and not touch the actual living vital tissue of the eardrum. You take them out and they're Grandmother Earth's little surgeons. So are they dark? Yes, because they feed off of that energy. Are they necessarily a part of evil? Mmm. It takes a wide stretch of the imagination and a tremendous amount of fear to see them that way. You can learn.
 
 [01:17:13] Art Bell:  
 I can muster up that much fear, no problem.
@@ -1649,7 +1649,13 @@ By showing them in their developmental stage, their cocoon stage. That would be 
 No kidding. So in other words, then the one on the bottom would be the cocoon stage. The one just above it would be evolved from-
 
 [01:51:55] Thunder Strikes:  
-And that's what they look like. Oh my! And they're extremely quick. What I like about this kid, if I can say his name, Kenny, that put it on there. Boy, he did that well. It's-
+And that's what they look like.
+
+[01:51:57] Art Bell:  
+Oh my!
+
+[01:51:57] Thunder Strikes:  
+And they're extremely quick. What I like about this kid, if I can say his name, Kenny, that put it on there. Boy, he did that well. It's-
 
 [01:52:08] Art Bell:  
 Kenny Young.

@@ -705,7 +705,7 @@ All right, so
 Because for instance, you know that new movie that's come out, which I really think is going to be exciting, is the U-2 being shot down over Russia. Well, since I was on the U-2s when I was in the Air Force, I was a crew chief on the R model. They're using an R model, and Francis Gary Powers was shot down in an A model. So, but that's me, you know, that's me.
 
 [01:04:29] Art Bell:  
-Well, to ruin another one for us.
+Well, so ruin another one for us, why d-
 
 [01:04:31] Albert Taylor:  
 I'm sorry. I'm sorry. That's me.

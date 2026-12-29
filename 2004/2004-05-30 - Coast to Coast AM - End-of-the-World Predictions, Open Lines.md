@@ -55,10 +55,22 @@ Oh, I have been in several tornadoes.
 Can you imagine, though? I mean, a day or two with 100 tornadoes, and I can assure you, looking at the map, you know what you had last night has now moved east, and those people are under some pretty terrifying weather.
 
 [00:13:21] Caller 1:  
-Yes, I know. I am not a native Oklahoman. I'm originally from Western New York, and I never knew what a tornado was until I married my husband and lived here. Well, and I've gotten to the point where I know they are dangerous, but I'll tell you what-I don't get as excited now as I used to. It's beginning to be old hat.
+Yes, I know. I am not a native Oklahoman. I'm originally from Western New York, and I never knew what a tornado was until I married my husband and lived here. Well, and I've gotten to the point where I know they are dangerous, but I'll tell you what-I don't get as excited now as I used to.
+
+[00:13:44] Art Bell:  
+Well-
+
+[00:13:44] Caller 1:  
+It's beginning to be old hat.
 
 [00:13:46] Art Bell:  
-Old hat, huh? I'm not sure, thank you, that I would ever consider a tornado to be old hat. Perhaps as you discuss them while having a drink at a bar somewhere, or you know, yucking it up with a buddy. Oh, nothing to it. Well, there's a lot to it, and really, they never do get to be old hat. Not if one gets close to you. I, like an idiot, used to chase them in a Volkswagen with a good buddy of mine, Lyn Whitlake, who's now a weatherman. He went on to be a weatherman. We were buddies in the Air Force at Amarillo Air Force Base in Texas. That's Tornado Alley, and we used to chase those cells all the way up into Oklahoma, and take a film of them and then peddle it to the local TV stations. But we did it just for fun in a Volkswagen. Pretty dumb, huh? Wildcard line, you are on the air. Good evening.
+Old hat, huh?
+
+[00:13:47] Caller 1:  
+Mm-hmm.
+
+[00:13:47] Art Bell:  
+Um, I-I'm not sure, thank you, that I would ever consider a tornado to be old hat. Perhaps as you discuss them while having a drink at a bar somewhere, or you know, yucking it up with a buddy. Oh, nothing to it. Well, there's a lot to it, and really, they never do get to be old hat. Not if one gets close to you. I, like an idiot, used to chase them in a Volkswagen with a good buddy of mine, Lyn Whitlake, who's now a weatherman. He went on to be a weatherman. We were buddies in the Air Force at Amarillo Air Force Base in Texas. That's Tornado Alley, and we used to chase those cells all the way up into Oklahoma, and take a film of them and then peddle it to the local TV stations. But we did it just for fun in a Volkswagen. Pretty dumb, huh? Wildcard line, you are on the air. Good evening.
 
 [00:14:42] Caller 2 (Stephen):  
 How you doing, Art? This is Stephen calling you from WDAK News Sports Talk 540 in Columbus, Georgia.
@@ -3748,13 +3760,19 @@ There's so many birds. Why do they have so many birds all over the place?
 Well, again, why does everything like this come out of China? I mean, is it sufficient to say they have so many people packed so close together, and that's why this happens? I'm not so comfortable with that.
 
 [02:48:33] Caller 50 (Joe):  
-Don't you remember last year the SARS when it hit Canada?
+Art, you remember last year the SARS when it hit Canada?
 
 [02:48:37] Art Bell:  
 Yes, I remember.
 
 [02:48:38] Caller 50 (Joe):  
-It was the strangest thing. It got to Toronto, but it somehow didn't cross the Niagara Falls to Buffalo.
+It was the strangest thing.
+
+[02:48:39] Art Bell:  
+Sure.
+
+[02:48:39] Caller 50 (Joe):  
+It got to Toronto, but it somehow didn't cross the Niagara Falls to Buffalo.
 
 [02:48:43] Art Bell:  
 You're right.

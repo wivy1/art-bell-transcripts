@@ -92,7 +92,13 @@ Okay, that is the borderland. We call that the borderland astral. It's not all t
 All right. Then, Atlantis, did Atlantis exist beyond the third dimension? I mean, is there something? Was Atlantis actually physically here?
 
 [00:11:29] Wendy Lockwood:  
-Yes, yes. Yes, Atlantis still exists, but it is submerged beneath the Atlantic Ocean at the present. However, it is on its way up now. It's beginning to rise.
+Yes, yes.
+
+[00:11:30] Art Bell:  
+Yes.
+
+[00:11:30] Wendy Lockwood:  
+Atlantis still exists, but it is submerged beneath the Atlantic Ocean at the present. However, it is on its way up now. It's beginning to rise.
 
 [00:11:44] Art Bell:  
 And it is your contention, isn't it, that the eruption going on, the continuous eruption actually right now of Montserrat, is part of the beginning of the rising of Atlantis?
@@ -383,10 +389,10 @@ The face on the Sphinx is Thoth face. T-H-O-T-H.
 Okay.
 
 [00:25:55] Wendy Lockwood:  
-Yes, Thoth. Thoth was Hermes, and he was also Mercury. Okay,
+Yes, Thoth. Thoth was Hermes, and he was also Mercury.
 
-[00:26:07] Art Bell:  
-I don't. I don't know what that means.
+[00:26:08] Art Bell:  
+Okay, I don't. I don't know what that means.
 
 [00:26:09] Wendy Lockwood:  
 Mythology, Hermes, in Greek mythology.

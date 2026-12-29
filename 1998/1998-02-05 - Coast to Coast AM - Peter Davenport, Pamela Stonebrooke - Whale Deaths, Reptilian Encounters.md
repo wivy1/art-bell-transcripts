@@ -1367,7 +1367,7 @@ Well, you know, it's just I realize, and I'm not having a hard time with it. I d
 Most guys could accept a woman with a history, no problem. A human history, but.
 
 [01:36:49] Pamela Stonebrooke:  
-Well, I'm going to need a pretty incredible man. That's okay.
+Well, I'm going to need a pretty incredible man. That's okay. I'll wait.
 
 [01:36:52] Art Bell:  
 Have you yet met an Earth man comfortable with this?

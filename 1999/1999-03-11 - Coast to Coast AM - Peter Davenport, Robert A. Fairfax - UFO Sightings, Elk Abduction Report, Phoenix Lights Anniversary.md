@@ -652,7 +652,13 @@ But it was coming from people with whom we've met now, and they're as sober-mind
 Well, let's talk about who they are, Bob. Who are these witnesses? 14 people seeing this-that's pretty impressive. Now, what kind of witnesses are we talking about here?
 
 [00:49:08] Robert A. Fairfax:  
-Well, we're talking about people that were scared, scared by this event as much as the elk herd was scared. Apparently, they were both huddling after the event, not together, but in separate groups. The impression I got was that they didn't want to jeopardize their jobs by talking about it. They
+Well, we're talking about people that were scared, scared by this event as much as the elk herd was scared. Apparently, they were both huddling after the event, not together, but in separate groups. The impression I got was that they didn't want to jeopardize
+
+[00:49:29] Art Bell:  
+Their jobs.
+
+[00:49:29] Robert A. Fairfax:  
+Their jobs by talking about it. They
 
 [00:49:34] Art Bell:  
 Then how did you get them to talk?
@@ -2211,7 +2217,7 @@ Women to bring you beer, right?
 You got it.
 
 [02:26:59] Art Bell:  
-All right. Thanks for the calls. You know, her little car, west of the Rockies. You're on the air. Hello.
+All right. Thanks for the call, sir. You know, her little car, west of the Rockies. You're on the air. Hello.
 
 [02:27:09] Caller 13:  
 Hey, how's it going, Art?
@@ -2639,10 +2645,10 @@ Well, Now tell me, sir, when you die, when you go to the big truck stop above, w
 Well,
 
 [02:48:40] Art Bell:  
-Answer honestly. I mean, do you want
+Answer honestly. I mean, do you want to, do you-
 
 [02:48:43] Caller 19:  
-A lot of things I'd like to take with me. Actually, Art, I don't want to die. I'm having a great time down here.
+Well, there's a lot of things I'd like to take with me. Actually, Art, I don't want to die. I'm having a great time down here.
 
 [02:48:48] Art Bell:  
 No, no, no. I understand, but it that and taxes do appear presently inevitable. It's just that you have to leave it all behind.
@@ -2972,13 +2978,13 @@ Okay.
 Basically, what happened is I left the bike there to mark the spot because I noticed that if you walked a couple of feet forward or a couple of feet backwards, you couldn't see the light anymore. It was actually like a split down the middle of a red light and a blue light. It was large. It couldn't. It probably would have been. It's hard to you know guesstimate when you're about 14 years old.
 
 [03:00:42] Art Bell:  
-Well, how large?
+Well, you-
 
 [03:00:43] Caller 22:  
-I think
+And how large something is.
 
-[03:00:44] Art Bell:  
-You left the bike there because otherwise the spot would have been marked by your incontinent self.
+[03:00:43] Art Bell:  
+I think you left the bike there because otherwise the spot would have been marked by your incontinent self.
 
 [03:00:52] Caller 22:  
 Well, I ran up. I knocked on a neighboring farmhouse door, and got the people that lived there to go down to where my bike was and look, and they saw it as well. But the thing that was is it was a heavily forested area with an opening in the middle from remnants of an early sawmill. So it was just some place that there was no access roads or anything like that. So lights didn't belong there. But

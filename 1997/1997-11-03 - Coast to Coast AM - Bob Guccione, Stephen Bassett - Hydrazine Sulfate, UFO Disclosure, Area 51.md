@@ -492,10 +492,10 @@ So you think before April of '99, the government is going to be forced to make s
 Yes. Now there are a lot of reasons for this.
 
 [01:04:31] Art Bell:  
-Yeah, there's. I was about to say there's got to be a lot of. Yeah, and we got.
+Yeah, there's got- I was about to say there's got to be a lot of-
 
-[01:04:34] Stephen Bassett:  
-And we do. We need to talk about those reasons.
+[01:04:33] Stephen Bassett:  
+Yeah, and we got to- and we do. We need to talk about those reasons.
 
 [01:04:36] Art Bell:  
 Very heavy forces moving.
@@ -561,7 +561,13 @@ I represent these each group. I represent. They're not in a consortium with each
 Right.
 
 [01:07:14] Stephen Bassett:  
-But they represent essentially. They have some common interests, obviously. Yes. I'm talking with a couple of other groups. Very likely will represent shortly. Now, what this means is it makes it a little easier to get the line some vectors up and to focus some of the efforts and some of the interests that people have into political action, clearly this has some value. Most of the people in this field generally are looking for the same things. Lord knows there's plenty of controversy, but when you get down to the core, the people really are looking for primarily the same things. And to the extent that people are operating totally independently, this is a diffusion of energy. So to the extent that I can get as many groups, I can go in representing as many groups as possible. It provides a little bit more impact and maybe a little more attention, both from political operatives as well as the media. Along those lines, if I may, just for a moment, if there are any organizations, UFO researchers, or activist groups out there that feel they would benefit from pro bono representation in Washington D.C. of that type, they may contact me along those lines at my email, which is paradigmrg at aol dot com. That's all one word: paradigmrg at aol dot com, and I'll be happy to talk to them.
+But they represent essentially. They have some common interests, obviously.
+
+[01:07:19] Art Bell:  
+Yes.
+
+[01:07:19] Stephen Bassett:  
+And I'm talking with a couple of other groups. Very likely will represent shortly. Now, what this means is it makes it a little easier to get the line some vectors up and to focus some of the efforts and some of the interests that people have into political action, clearly this has some value. Most of the people in this field generally are looking for the same things. Lord knows there's plenty of controversy, but when you get down to the core, the people really are looking for primarily the same things. And to the extent that people are operating totally independently, this is a diffusion of energy. So to the extent that I can get as many groups, I can go in representing as many groups as possible. It provides a little bit more impact and maybe a little more attention, both from political operatives as well as the media. Along those lines, if I may, just for a moment, if there are any organizations, UFO researchers, or activist groups out there that feel they would benefit from pro bono representation in Washington D.C. of that type, they may contact me along those lines at my email, which is paradigmrg at aol dot com. That's all one word: paradigmrg at aol dot com, and I'll be happy to talk to them.
 
 [01:08:40] Art Bell:  
 No, do it again: paradigm O-R-G?
@@ -756,7 +762,13 @@ It's easy to forget and to step back and take a look at some of these things and
 I know.
 
 [01:28:45] Stephen Bassett:  
-And so, this thing gets public. Well, guess what? When that book was published, really that was a shoe dropping. The other shoe hasn't dropped yet. A lot of people, I don't think, are paying attention to this. Let's make an analogy. If Colonel Corso, with all the credentials that he has, had published a book this year, basically stating that while he was on President Eisenhower's staff, he came into information which clearly indicated that several of Eisenhower's cabinet members were feeding secrets directly to the Soviet government, and then later on, while he was in military intelligence, he learned of several generals that were doing the same thing and were part of a secret cabal of Soviet spies within the government during the '50s and '60s. And then put that book out and published it. Let me tell you, very, very quickly, not only would the media be all over it, but the government would be doing some major investigations and the fur would fly. You bet. The carpet would hit the fan.
+And so, this thing gets public. Well, guess what? When that book was published, really that was a shoe dropping. The other shoe hasn't dropped yet. A lot of people, I don't think, are paying attention to this. Let's make an analogy. If Colonel Corso, with all the credentials that he has, had published a book this year, basically stating that while he was on President Eisenhower's staff, he came into information which clearly indicated that several of Eisenhower's cabinet members were feeding secrets directly to the Soviet government, and then later on, while he was in military intelligence, he learned of several generals that were doing the same thing and were part of a secret cabal of Soviet spies within the government during the '50s and '60s. And then put that book out and published it. Let me tell you, very, very quickly, not only would the media be all over it, but the government would be doing some major investigations and the fur would fly.
+
+[01:29:41] Art Bell:  
+You betcha.
+
+[01:29:41] Stephen Bassett:  
+And the caca would hit the fan.
 
 [01:29:42] Art Bell:  
 You bet.
@@ -876,10 +888,16 @@ It's a major daily, so everybody's going to recognize a major daily. Now I canno
 Okay.
 
 [01:34:43] Stephen Bassett:  
-You, but that will become apparent soon enough if they choose to act. If they choose not to, that's another story. Now the implications of this are enormous because remember that second tenet. There are people out there in the conspiracy world that feel comfortable. It makes them feel more comfortable if they believe that all the newspapers and all the media in this world are in a giant cabal run by a greater power, and it's all orchestrated. Well, this is just too simple and too easy. It's not the case. The media in this country has brought down presidents. It has gone after every sacred cow you can point at. Has brought down governments. Believe me, when it gets motivated, nothing gets in its way. And if a major daily goes into this issue, not you know trying to prove Roswell per se, but going into the testimony issue and who wants to testify and what was Corso talking about, the moment they start that series, most of the rest of the papers are simply not going to sit by and read the greatest story of all time.
+You, but that will become apparent soon enough if they choose to act. If they choose not to, that's another story. Now the implications of this are enormous because remember that second tenet. There are people out there in the conspiracy world that feel comfortable. It makes them feel more comfortable if they believe that all the newspapers and all the media in this world are in a giant cabal run by a greater power, and it's all orchestrated. Well, this is just too simple and too easy. It's not the case. The media in this country has brought down presidents. It has gone after every sacred cow you can point at. Has brought down governments. Believe me, when it gets motivated, nothing gets in its way. And if a major daily goes into this issue, not you know trying to prove Roswell per se, but going into the testimony issue and who wants to testify and what was Corso talking about, the moment they start that series, most of the rest of the papers are simply not going to sit by and read the greatest story of all time in somebody else's paper.
 
 [01:35:44] Art Bell:  
-Oh, of course, and let it go. That's right, and let it go. That's right. Okay, now suppose I'm that major daily, unnamed daily newspaper, and you're coming to me trying to make a case that I should expend my resources in this area. What do you tell me that is strong enough, powerful enough to make me want to devote my resources to going after this?
+Of course, and let it go. That's right, and let it go. That's right. Okay, now-
+
+[01:35:48] Stephen Bassett:  
+Bingo.
+
+[01:35:48] Art Bell:  
+Suppose I'm that major daily, unnamed daily newspaper, and you're coming to me trying to make a case that I should expend my resources in this area. What do you tell me that is strong enough, powerful enough to make me want to devote my resources to going after this?
 
 [01:36:06] Stephen Bassett:  
 I'm a little limited here. Without getting into too much specifics, let's just say that what I think there's a relatively strong awareness in the public domain about the gathering witness pool, which brings us back to let's go back to that circle. Remember the government posture in the middle of an encroaching circle.
@@ -1089,7 +1107,13 @@ I would actually the question I would ask would be actually more related to the 
 Right.
 
 [01:57:38] Stephen Bassett:  
-I'll say, in the 50 years since the end of the war, we wrote the government a blank check. Basically, said, look, prosecute this Cold War, keep these nukes off of our back. Do whatever you got to do. Spare us the details. And the government did. It spent trillions of dollars, built huge infrastructures, intelligence agencies, vast covert operations, secret activities, black budgets, the whole nine yards. Yes. Built up this huge edifice.
+I'll say, in the 50 years since the end of the war, we wrote the government a blank check. Basically, said, look, prosecute this Cold War, keep these nukes off of our back. Do whatever you got to do. Spare us the details. And the government did. It spent trillions of dollars, built huge infrastructures, intelligence agencies, vast covert operations, secret activities, black budgets, the whole nine yards.
+
+[01:58:04] Art Bell:  
+Yes.
+
+[01:58:04] Stephen Bassett:  
+Built up this huge edifice.
 
 [01:58:05] Art Bell:  
 All right.

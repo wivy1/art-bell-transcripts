@@ -31,10 +31,10 @@ Where do you think this magic bullet came from?
 I think it was obviously planted. It was so perfect, and who could have planted it? The ones who killed Kennedy, and who killed Kennedy? The only ones who could have pulled it off and covered it up as well as they have. Though, as you know, the information seems to be coming out. It has to be elements of our government. That's right. Combine
 
 [00:16:30] Art Bell:  
-Our own government, huh?
+Our own, of our own government, huh?
 
 [00:16:32] Caller 1:  
-Service all of it.
+CIA, Secret Service, all of it.
 
 [00:16:33] Art Bell:  
 Well, one never knows. The magic bullet, huh? I've not seen that special, so I haven't had an opportunity to see this. I guess the Kennedy assassination. We were talking about conspiracies last week. The Kennedy assassination would. It used to be clearly number one, but I think it's probably slipped behind 9/11, and some others to possibly number three or number four. I'm going to actually make a list. First time, no, yes. First-time caller line, you're on the air.

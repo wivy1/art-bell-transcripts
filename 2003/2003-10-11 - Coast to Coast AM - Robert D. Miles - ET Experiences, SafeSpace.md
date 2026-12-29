@@ -657,7 +657,7 @@ Rationally. Logically, so how how can this be happening? And we're friends, she 
 That's right, and I think that everything we'll talk about tonight is not going to be about a frightening experience or about despair, but rather about hope and opportunity, because that's entirely what the safe space experience was and is.
 
 [00:59:15] Art Bell:  
-Okay. Well, so she's a friend. Then what?
+Mm-hmm. Okay. Well, so she's a friend. Then what?
 
 [00:59:22] Robert D. Miles:  
 She, so she said to me that. She wanted me to go to a briefing.
@@ -1410,10 +1410,16 @@ They appeared to be humanoid. I didn't see any of the kind of stuff that you saw
 Okay. All right. So, the briefing. What the heck happens?
 
 [01:35:42] Robert D. Miles:  
-Well, first of all, it was a briefing of hope. It was a briefing that was directed at hopefully changing the conditions on planet Earth. And although it wasn't all positive, in the sense that-
+Well, first of all, it was a briefing of hope. It was a briefing that was directed at hopefully changing the conditions on planet Earth. And although it wasn't all positive, in the sense that everything I-
 
 [01:36:05] Art Bell:  
-Well, I need a lot more detail than this. I understand it was hope, but exactly what? How did the briefing manifest itself? Did someone walk on and talk to you? Were you given visions, seeing things? What?
+Well, I need a lot more detail than this.
+
+[01:36:08] Robert D. Miles:  
+Okay, I-
+
+[01:36:08] Art Bell:  
+I understand it was hope, but exactly what? How did the briefing manifest itself? Did someone walk on and talk to you? Were you given visions, seeing things? What?
 
 [01:36:19] Robert D. Miles:  
 It was a combination of those things. There were two individuals.

@@ -406,7 +406,13 @@ Yeah. I just wanted to call and mention, I-I-there was some interesting article 
 Oh no! It's a woolly mammoth, and they plan on cloning it.
 
 [00:34:11] Caller 2 (Eric):  
-No, I meant a huge rhinoceros dating back 45 million years, but in the high Arctic. Oh, 40. And they also found it's also on the same island in which they found these fossilized forests, the tree stumps dating back 60,000, 40 or 60,000 years ago, and something like cypress trees, trees that are normally found in swampland. Even found fossilized remains of alligators and so on. So, oh yeah, it shows that, and this is topping the high Arctic we're talking about, right? And if they found those sorts of, and these trees are like only 40, 60 thousand years old, they're frozen in the ground, just the tree stumps and the root system, right? Remain, and that sort of indicates that there was some kind of a swampland atmosphere there, a very warm climate at one time, and it was quite interesting. And I don't know whether you've ever heard about that or not.
+No, I meant a huge rhinoceros dating back 45 million years, but in the high Arctic. Oh, 40. And they also found it's also on the same island in which they found these fossilized forests, the tree stumps dating back 60,000, 40 or 60,000 years ago, and something like cypress trees, trees that are normally found in swampland. Even found fossilized remains of alligators and so on. So-
+
+[00:34:34] Art Bell:  
+Oh, really?
+
+[00:34:35] Caller 2 (Eric):  
+Oh yeah, it shows that, and this is topping the high Arctic we're talking about, right? And if they found those sorts of, and these trees are like only 40, 60 thousand years old, they're frozen in the ground, just the tree stumps and the root system, right? Remain, and that sort of indicates that there was some kind of a swampland atmosphere there, a very warm climate at one time, and it was quite interesting. And I don't know whether you've ever heard about that or not.
 
 [00:34:55] Art Bell:  
 No, this is the first I knew about the woolly mammoth, which is in apparently fairly pristine condition. But no, 40 or 50 million year old fossils. No,
@@ -418,13 +424,19 @@ The tree is only 40 or 60 thousand years old. Oh, 40 or 60 thousand years old. S
 Oh, it is. I thought you said million. I'm sorry.
 
 [00:35:15] Caller 2 (Eric):  
-Well, the dinosaurs, the rhinoceros fossils were 45 million years old, and that of the alligators and some other type of creatures that are normally found in swampland. They're 45 million years old. Gotcha. But the but the trees are much more recent in relative terms, so they must have been clipped off
+Well, the dinosaurs, the rhinoceros fossils were 45 million years old, and that of the alligators and some other type of creatures that are normally found in swampland. They're 45 million years old.
 
-[00:35:34] Art Bell:  
-By icebergs or something, glaciers, and just the stumps were left behind. So when a big shift occurs, I wonder who is going to be the new Arctic? I have
+[00:35:26] Art Bell:  
+Gotcha.
+
+[00:35:27] Caller 2 (Eric):  
+But the but the trees are much more recent in relative terms, so they must have been clipped off by icebergs or something, glaciers, and just the stumps were left behind.
+
+[00:35:35] Art Bell:  
+So when a big shift occurs, I wonder who is going to be the new Arctic?
 
 [00:35:41] Caller 2 (Eric):  
-No idea. Should be interesting to find out.
+I have no idea. Should be interesting to find out.
 
 [00:35:42] Art Bell:  
 Probably Pahrump, Nevada. He's gone. So do you? That obviously obviously means that some past point there was a gigantic shift in the earth.

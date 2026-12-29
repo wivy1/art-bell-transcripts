@@ -302,7 +302,19 @@ Which is probably exactly what you would do if you were not caught up in the cul
 If you were a feral, wild human being.
 
 [00:18:27] Art Bell:  
-Absolutely, the intuitive side would be raging in you. Right. In all probability, yeah, I can imagine that. Sure.
+Absolutely.
+
+[00:18:28] Rob Riggs:  
+Yes.
+
+[00:18:28] Art Bell:  
+The-the intuitive side would-would be raging in you.
+
+[00:18:32] Rob Riggs:  
+Right.
+
+[00:18:32] Art Bell:  
+In all probability, yeah, I can imagine that. Sure.
 
 [00:18:35] Rob Riggs:  
 There are. If you go, if you if it, you know, there aren't many of them left. But if you go to some of the so-called primitive, traditional shamanic cultures, and you know, in the third world, where there is any surviving that actually have maintain a shamanic traditions.

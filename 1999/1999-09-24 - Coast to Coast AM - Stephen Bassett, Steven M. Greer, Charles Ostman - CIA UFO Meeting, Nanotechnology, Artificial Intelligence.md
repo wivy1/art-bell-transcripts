@@ -2220,10 +2220,22 @@ Well, you know, to identify myself with a person who makes a thousand times more
 Did you know that
 
 [03:15:20] Caller 12:  
-millions of people have been killed, and then we'll claim somehow that they are the barbarians. They have no respect for life because they allow us to kill them.
+millions of people have been killed, and then we'll claim somehow that they are the barbarians.
 
-[03:15:27] Art Bell:  
-Sir, sir, did you know that Warren Buffett was my first cousin?
+[03:15:24] Art Bell:  
+Did you-
+
+[03:15:25] Caller 12:  
+They have no respect for life because they allow us to kill them.
+
+[03:15:25] Art Bell:  
+Sir, sir, sir, sir?
+
+[03:15:28] Caller 12:  
+Go ahead.
+
+[03:15:29] Art Bell:  
+Did you know that Warren Buffett was my first cousin?
 
 [03:15:33] Caller 12:  
 Well, I won't take a cheap shot. That may explain some of your sympathy with that.

@@ -220,10 +220,10 @@ Oh, very true. Yes, that is a bit of a problem.
 Why in the world would you... A bit of a problem? Wow, I had no idea you were going on the internet. Oh my God!
 
 [00:17:19] Kevin Warwick:  
-Well, it adds the element of distance and
+Well, it adds the element of distance
 
 [00:17:22] Art Bell:  
-Surprise.
+And surprise.
 
 [00:17:24] Kevin Warwick:  
 Yeah, well, but distance communication, I think, is important.

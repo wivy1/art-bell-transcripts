@@ -1317,7 +1317,13 @@ You're kidding.
 No, no. The solar electric system that we have that powers our house is larger than normal.
 
 [01:22:53] Art Bell:  
-How good a used car? In other words, what might somebody spend to actually be independent of the grid? Let's nitty gritty time.
+How good a used car?
+
+[01:22:55] Richard Perez:  
+Well -
+
+[01:22:55] Art Bell:  
+In other words, what might somebody spend to actually be independent of the grid? Let's nitty gritty time here.
 
 [01:23:02] Richard Perez:  
 $15,000 to $20,000.
@@ -1500,13 +1506,19 @@ Why? What? What changed to bring them around?
 Well, what changed is the advantages of solar electricity. Number one, here is a power generating source that the utility gets to use the energy from, and it did not invest one red cent of its operating capital, and this-you invested the money in it.
 
 [01:33:03] Art Bell:  
-They didn't.
+Mm-hmm.
 
 [01:33:04] Richard Perez:  
-So here we have free electricity for them. In a-
+They didn't. So here we have free electricity for them. In a- in the word of -
 
 [01:33:10] Art Bell:  
-Let's think about this for a second. If they're forced to buy at the same rate that you pay, in other words, retail, they're actually-I mean-that's got to be a losing proposition for them because, like every other business, they buy electricity at a certain rate and then resell it at an inflated rate. Hence, that's how they make their money, their profit. That's where their profit comes from. So, I just can't see how you would convince them that for them it would be a good deal.
+But let's think about this for a second. If they're forced to buy at the same rate that you pay, in other words, retail -
+
+[01:33:17] Richard Perez:  
+Mm-hmm.
+
+[01:33:18] Art Bell:  
+They're actually-I mean-that's got to be a losing proposition for them because, like every other business, they buy electricity at a certain rate and then resell it at an inflated rate. Hence, that's how they make their money, their profit. That's where their profit comes from. So, I just can't see how you would convince them that for them it would be a good deal.
 
 [01:33:41] Richard Perez:  
 Well, it's going to require a change in the utilities mentality. All right, you know, utilities 100 years from now are not going to be power producers. They're going to be power brokers. In fact, they are this already.

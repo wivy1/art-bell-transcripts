@@ -986,7 +986,7 @@ It carries four passengers, as I said. It has a bubble canopy. It has four lifti
 Our military has a version of a vertical takeoff plane that I think we fly. It's a British thing, isn't it? The what's it called? The-
 
 [01:40:45] Paul Moller:  
-Hawker Harrier Jump Jet.
+Yes, the Hawker Harrier Jump Jet.
 
 [01:40:46] Art Bell:  
 Yeah, the Harrier Jump Jet. Now they've had some, you know, pretty recent terrible disasters with the Harrier, and I wonder if you could reflect for me on what you know about that and why you think they're having trouble with the Harrier.

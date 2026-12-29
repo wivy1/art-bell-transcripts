@@ -385,7 +385,13 @@ Typical gibberish, right?
 Correct. And backwards it says, "What's that?" And that's quite clear.
 
 [00:31:15] Art Bell:  
-Quite clear. What's that? And that is exactly how a child would say it.
+Quite clear.
+
+[00:31:16] David John Oates:  
+Quite clear.
+
+[00:31:16] Art Bell:  
+What's that? And that is exactly how a child would say it. Exactly.
 
 [00:31:21] David John Oates:  
 Oh, sure. It has the typical baby sound to it. Now let me move on and play another one on kids. This is at 13 months of age, and let me set this scene up a little bit. My daughter was in the bath, and she was trying to pick up a cup, and she's pushing the cup along, and she couldn't pick it up, and then she looks up to me, reaches out her hands, and says forwards, "Daddy," okay?
@@ -682,13 +688,19 @@ Correct.
 But I also know that you've been taping Bill Clinton for some time now.
 
 [00:48:30] David John Oates:  
-Ah, I've been taping Bill Clinton for quite some time. He's a fascinating character.
+Ah, I've been taping Bill Clinton for quite some time. He's a fascinating character. He really is.
 
-[00:48:36] Art Bell:  
-He really is.
+[00:48:35] Art Bell:  
+Mmm.
 
 [00:48:36] David John Oates:  
-Let me move on to one I found this week. Okay. Sure. This is top news. So he's talking about the Middle East crisis.
+Let me move on to one I found this week. Okay?
+
+[00:48:40] Art Bell:  
+Sure.
+
+[00:48:41] David John Oates:  
+This is top news. So he's talking about the Middle East crisis.
 
 [00:48:47] Art Bell:  
 Ah, yes.
@@ -1897,7 +1909,13 @@ Yeah.
 No, that was very clear.
 
 [01:30:14] David John Oates:  
-Okay. And and here's you commenting on OJ. Here's the next forward track on you. Well, he's busy now. He's going back to court again. Yeah. And when you say he's going back to court again, you say backwards may get off.
+Okay. And and here's you commenting on OJ. Here's the next forward track on you.
+
+[01:30:20] Art Bell (recording):  
+Well, he's busy now. He's going back to court again.
+
+[01:30:22] David John Oates:  
+Yeah. And when you say he's going back to court again, you say backwards may get off.
 
 [01:30:28] Art Bell (reversed recording):  
 May get off. May get off. May get off.
@@ -1987,7 +2005,13 @@ And that's quite. I think that's quite a stunning example.
 It certainly is.
 
 [01:33:35] David John Oates:  
-It explains the whole communication aspect of reverse speech. Here's another one of a very simple nature. I just like to lead into these slowly. I mean, this is such a complex technology. You can't even begin to imagine how far this goes. It explains so many aspects of human intuition, ESP, extrasensory perception. On its deepest levels, it actually describes how ESP occurs over long periods, where someone in England can hear what someone is thinking in the United States. Because reverse speech contains the totality of the collective unconscious. All secrets, all human talents, all human abilities are buried down in the deep unconscious mind. And reverse speech explains all of these functions, how they all work. it it will literally it the implications on society are just vast. I know. But let's go to a simple one. We'll start slowly. This is this is another one like like how old. This is an interview on Australian television, and it's a man who is suspected of sending his wife a threatening letter. Here we go forward.
+It explains the whole communication aspect of reverse speech. Here's another one of a very simple nature. I just like to lead into these slowly. I mean, this is such a complex technology. You can't even begin to imagine how far this goes. It explains so many aspects of human intuition, ESP, extrasensory perception. On its deepest levels, it actually describes how ESP occurs over long periods, where someone in England can hear what someone is thinking in the United States. Because reverse speech contains the totality of the collective unconscious. All secrets, all human talents, all human abilities are buried down in the deep unconscious mind. And reverse speech explains all of these functions, how they all work. it it will literally it the implications on society are just vast.
+
+[01:34:34] Art Bell:  
+I know.
+
+[01:34:35] David John Oates:  
+But let's go to a simple one. We'll start slowly. This is this is another one like like how old. This is an interview on Australian television, and it's a man who is suspected of sending his wife a threatening letter. Here we go forward.
 
 [01:34:53] Unknown Speaker 6 (recording):  
 Well, she says it was in your handwriting.
@@ -2094,7 +2118,13 @@ Oh, totally, completely.
 Employers recording employees.
 
 [01:41:25] David John Oates:  
-The ethical problems are vast. I don't pretend to have the answer to that. I mean, I really don't. I can see Congress and law courts going berserk. Absolutely. It's the ethical problems are just endless. I am, you know, I have a fairly strict code of ethics in my training class for my students.
+The ethical problems are vast. I don't pretend to have the answer to that. I mean, I really don't. I can see Congress and law courts going berserk over this.
+
+[01:41:36] Art Bell:  
+Absolutely.
+
+[01:41:37] David John Oates:  
+It's the ethical problems are just endless. I am, you know, I have a fairly strict code of ethics in my training class for my students.
 
 [01:41:45] Art Bell:  
 Attorneys using it to break down witnesses on the stand, as you talked about earlier.

@@ -86,7 +86,13 @@ But God knows what we might have picked up out of the sugar.
 That's a very good point. God knows why we would even do such a thing. I mean, I can understand. You know, I suppose what the military would say about this. Well, well, how else we gonna test it? We can do computer projections, but we don't know if we believe those. You know, they would show us one thing, but we've got to really know. So, we're going to try and spread this so-called benign substance in Hawaii or Florida or wherever, all Alaska. Places I think where they can look at a fairly controlled population. You know, Alaska is pretty isolated, right? So it'd be another candidate like that. That's the reason I could think they would use Alaska and Hawaii in places such as, but I mean, this caller is saying, "Well, they do it, you know, basically all over the place." Wildcard line, you're on the air. Hi.
 
 [00:27:15] Caller 2:  
-Hi, Art. You know, as far as this DC sniper goes, we have the technology right now to catch this guy. Oh. And when I called the FBI about it, the agent I spoke to just sort of yawned at me and said, "Yeah, whatever," like I was interrupting his web surfing. You know, here in South Central LA in California.
+Hi, Art. You know, as far as this DC sniper goes, we have the technology right now to catch this guy.
+
+[00:27:22] Art Bell:  
+Oh.
+
+[00:27:22] Caller 2:  
+And when I called the FBI about it, the agent I spoke to just sort of yawned at me and said, "Yeah, whatever," like I was interrupting his web surfing. You know, here in South Central LA in California.
 
 [00:27:34] Art Bell:  
 Is that where you are?
@@ -1085,13 +1091,19 @@ So therefore, an opposing thumb wouldn't be necessary. The foot was kind of inte
 Wow!
 
 [01:30:28] Roger Leir:  
-And when the-
+And when the being walked-
 
 [01:30:29] Whitley Strieber:  
 This has a particular interest for Roger.
 
 [01:30:32] Roger Leir:  
-Yeah, definitely. Yeah. When it walked, that it would bring this prehensile digit up parallel to the rest of the foot. Of course, it could walk that way.
+Yeah, definitely.
+
+[01:30:33] Whitley Strieber:  
+Yeah.
+
+[01:30:34] Roger Leir:  
+When it walked, that it would bring this prehensile digit up parallel to the rest of the foot. Of course, it could walk that way.
 
 [01:30:41] Art Bell:  
 Well, doctor, since that's the area of the body that you work on, did that description make anatomical sense to you for an alien? In other words, could you understand the functionality?

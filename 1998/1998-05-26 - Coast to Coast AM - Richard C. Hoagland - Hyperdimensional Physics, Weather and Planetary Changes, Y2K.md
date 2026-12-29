@@ -1847,10 +1847,10 @@ Maybe
 With a major outlay of resources
 
 [01:56:22] Art Bell:  
-To try this
+To try this exact thing.
 
 [01:56:23] Richard C. Hoagland:  
-Exact to try exactly what we're talking about.
+To try exactly what we're talking about.
 
 [01:56:25] Art Bell:  
 All right. Well, whatever it is,

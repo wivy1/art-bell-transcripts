@@ -947,10 +947,28 @@ They are keeping my cancer under control.
 Huh.
 
 [00:38:08] Kathy Keeton:  
-Not going to come back again, which is what happens with all cancers that get to the stage that I was in. So they all they have chemotherapy, they have radiation, and the thing comes right back and kills them. Yep. And it's worse the second time.
+Not going to come back again, which is what happens with all cancers that get to the stage that I was in.
+
+[00:38:15] Caller 8 (Dennis):  
+So-
+
+[00:38:15] Kathy Keeton:  
+They all- they have chemotherapy, they have radiation, and the thing comes right back and kills them.
+
+[00:38:20] Art Bell:  
+Yeah.
+
+[00:38:20] Kathy Keeton:  
+And it's worse the second time.
 
 [00:38:21] Caller 8 (Dennis):  
-So at this point in time, the hydrazine will never let it come back. So you're going to just probably continue to take it the remainder of your life.
+So at this point in time-
+
+[00:38:23] Kathy Keeton:  
+The hydrazine will never let it come back.
+
+[00:38:25] Caller 8 (Dennis):  
+So you're going to just probably continue to take it the remainder of your life.
 
 [00:38:29] Kathy Keeton:  
 Yes, off and on.
@@ -3034,7 +3052,13 @@ Yes.
 And generally, what is the interaction between two vampires? Are you wary of each other, respectful of each other, or what?
 
 [02:26:42] Caller 26 (Benito):  
-If you are not known to each other, you will be wary, because you don't know what type of lifestyle that vampire lives. Yeah. But it is not a gruesome life. I've just fed on my partner. I plan on feeding on her again in next few minutes.
+If you are not known to each other, you will be wary, because you don't know what type of lifestyle that vampire lives.
+
+[02:26:48] Art Bell:  
+Yeah. Huh.
+
+[02:26:51] Caller 26 (Benito):  
+But it is not a gruesome life. I've just fed on my partner. I plan on feeding on her again in next few minutes.
 
 [02:26:57] Art Bell:  
 And you know, doesn't she ever object?
@@ -3732,14 +3756,26 @@ One of our greatest features, Art, is purity of heart. Because we have to be. Be
 [02:46:24] Art Bell:  
 He laughed at that.
 
-[02:46:25] Caller 31:  
-Of course, I wear a cross when I go out at night. I'm not intimidated by God at all.
+[02:46:25] Caller 29:  
+Of course he did.
+
+[02:46:26] Caller 31:  
+I wear a cross when I go out at night. I'm not intimidated by God at all.
 
 [02:46:28] Caller 29:  
-Religion isn't a stopper. I know. Can't throw a cross up at a vampire.
+Religion isn't a stopper.
+
+[02:46:31] Caller 31:  
+I know.
+
+[02:46:31] Caller 29:  
+Can't throw a cross up at a vampire and stop him.
+
+[02:46:33] Art Bell:  
+No, but-
 
 [02:46:33] Caller 31:  
-No, but it doesn't bother me. Crosses don't bother me at all.
+It doesn't bother me. Crosses don't bother me at all.
 
 [02:46:36] Caller 29:  
 The belief.
@@ -4450,7 +4486,7 @@ And probably not deserving of it.
 All right. Well, I appreciate the call. Thank you. I mean, what do you think about this? People claim to be vampires. Some of them sound unnervingly convincing. Modern America, 1997, coming up on the millennium. Vampires. Phew. On my international line, you're on the air.
 
 [03:09:16] Caller 38 (Darren):  
-Hang on a second, I'll come on the radio.
+Hang on a sec, Art, I'll kill my radio.
 
 [03:09:17] Art Bell:  
 Okay. By all means, turn that radio off. Where are you? Oh, he's having to go someplace to turn it down.

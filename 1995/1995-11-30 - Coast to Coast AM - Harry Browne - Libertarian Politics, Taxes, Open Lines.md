@@ -1022,7 +1022,13 @@ It isn't going to take any time at all because we're going to repeal the income 
 All right, Harry. My wife is presently filing for a license for an FM radio station. This is something I understand. It's broadcasting. When you do that, you deal with the Federal Communications Commission, and it's about as much fun as getting hit on the head repeatedly with a hammer. Now, in Harry's world, we'd eliminate the FCC, I presume, and with it, any structured broadcasting in America, and we would have, would we not, anarchy? We would have people putting on television and radio stations and interfering with each other, and we would have no really structured good communications in America. Well, how would you handle that?
 
 [01:54:53] Harry Browne:  
-Well, first of all, there are millions, millions, literally millions of frequencies available out there in the ether. Yes. What happens is the government says we're only going to allow a few hundred of them to be used, or a few thousand of them. We are going to decide who gets to have them.
+Well, first of all, there are millions, millions, literally millions of frequencies available out there in the ether.
+
+[01:55:00] Art Bell:  
+Yes.
+
+[01:55:00] Harry Browne:  
+What happens is the government says we're only going to allow a few hundred of them to be used, or a few thousand of them. We are going to decide who gets to have them.
 
 [01:55:10] Art Bell:  
 Yes, but with reason. With reason. Why? We've got the AM band, the FM band, and then we've got various other services on shortwave and so forth. But basically, AM and FM. And if you allowed everybody or anybody to put anything on anywhere, you would have a jumbled mess.

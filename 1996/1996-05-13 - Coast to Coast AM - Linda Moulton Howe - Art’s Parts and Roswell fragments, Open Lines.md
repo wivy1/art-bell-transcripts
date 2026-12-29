@@ -101,10 +101,16 @@ Hi, this is Martin from Langley.
 Hello.
 
 [00:27:31] Caller 4 (Martin):  
-I'd like to say or ask you, have you switched into Windows 95? Are you still down on 3.1? You know, it's
+I'd like to say or ask you, have you switched into Windows 95? Are you still down on 3.1?
 
 [00:27:43] Art Bell:  
-Funny you should ask. Earlier today, oh, I converted one computer to Windows 95, and it's my test. So I did that earlier today. It's funny you should ask about that.
+You know, it's funny you should ask. Earlier today-
+
+[00:27:47] Caller 4 (Martin):  
+Uh-oh.
+
+[00:27:50] Art Bell:  
+I converted one computer to Windows 95, and it's my test. So I did that earlier today. It's funny you should ask about that.
 
 [00:28:03] Caller 4 (Martin):  
 Yeah, what I wanted to say is let us know how it goes because I'm with 3.1 right myself, and...

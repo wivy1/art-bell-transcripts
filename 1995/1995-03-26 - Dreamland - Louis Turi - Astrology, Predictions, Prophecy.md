@@ -15,7 +15,13 @@ Sure.
 [00:01:02] Louis Turi:  
 Sure. So anyway, I managed to get away from his grip because he didn't want me to get out of the car. I managed to go out, and my gosh, incredible! I couldn't see again. Nothing, just those lights coming down. I said, "What is this?" It was pretty hot. And then for some magical reason, these things or these people, this intelligence obviously knew that they were hurting my eyes because it was pretty hot and very bright indeed.
 
-They turned the lights under it off, and that very precise time, that it didn't take me too long to see the contour of the flying saucer. I saw that red shape around it, and I was running around the car, banging the front of the car, screaming, asking my brother to get out. You know, I says, "Look, Joe, look, a flying saucer!" I was faced out with the ultimate reality of ETs and UFOs. At least I had this spaceship less than 30 feet above my head. Wow! It was making no noise. There was no air movement. Nothing. I was just standing there, screaming. And then under it, you had different light, different colors, huge, huge light. That flying saucer stayed there for at least two minutes, if not more.
+They turned the lights under it off, and that very precise time, that it didn't take me too long to see the contour of the flying saucer. I saw that red shape around it, and I was running around the car, banging the front of the car, screaming, asking my brother to get out. You know, I says, "Look, Joe, look, a flying saucer!" I was faced out with the ultimate reality of ETs and UFOs. At least I had this spaceship less than 30 feet above my head.
+
+[00:01:58] Art Bell:  
+Wow!
+
+[00:01:59] Louis Turi:  
+It was making no noise. There was no air movement. Nothing. I was just standing there, screaming. And then under it, you had different light, different colors, huge, huge light. That flying saucer stayed there for at least two minutes, if not more.
 
 [00:02:14] Art Bell:  
 Doctor, how big was it?
@@ -959,13 +965,10 @@ Okay. Again, this energy can also affect the financial world. I did predict of t
 But yes, the stars do affect our finances and affect our career. The stars affect the twelve specific area of man. Each area of our life is commanded by a specific energy. Like every part of your body is controlled by a specific star, which indicate why you are prone to suffer one area and not in the others.
 
 [00:56:27] Art Bell:  
-So the negative energy days would be good days to worry about the stock market, and the positive energy days would be good days to invest.
-
-[00:56:36] Louis Turi:  
-Yes.
+So the negative energy days would be good days to worry about the stock market, and the positive energy days would be good days to invest, yes?
 
 [00:56:37] Louis Turi:  
-Basically, this is what it is. Yes. Plus, you have also you have to respect the universal law, which is based on the moon fluctuations.
+Basically, this is what it is, yes. Plus, you have also you have to respect the universal law, which is based on the moon fluctuations.
 
 The moon control our psyche. When she is waxing, like the farmers used to do, they use the crops. They use the moon fluctuations to for their crops. So if you put your endeavors, invest when the moon is waxing. Chances are your outcome will be positive. Anything after the full moon, obviously, is going against the energy or the ladder of the universe, so to speak. Again, I cannot explain this in detail. It can all be done in my books.
 

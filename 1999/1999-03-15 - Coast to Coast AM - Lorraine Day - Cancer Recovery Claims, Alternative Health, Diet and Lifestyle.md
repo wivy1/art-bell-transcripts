@@ -2050,10 +2050,10 @@ What I wanted to ask you about: Have you heard of a fellow by the name of Revere
 Oh yes, he's a friend of mine.
 
 [02:33:56] Caller 20 (Johnny):  
-Yeah, is he?
+Yeah, is he? Well-
 
 [02:33:57] Lorraine Day:  
-Well, oh yes, and I'm going to be speaking at his place in April.
+Oh yes, and I'm going to be speaking at his place in April.
 
 [02:34:00] Caller 20 (Johnny):  
 Oh okay. That's what I was going to ask you about. He, you know, it's so hard to get greens, you know, to juice.

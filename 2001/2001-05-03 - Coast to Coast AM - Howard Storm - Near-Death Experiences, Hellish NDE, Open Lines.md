@@ -2687,7 +2687,13 @@ Let me turn my radio down.
 Thank you.
 
 [03:07:02] Caller 28 (Bo):  
-Yes, sir. Yes, I've talked to you about six times on the air and off in the last month and a half, and I wanted to point it out. I want to thank you. EarthLink MindSpring gave me the discount that you had over a year ago.
+Yes, Art.
+
+[03:07:03] Art Bell:  
+Yes.
+
+[03:07:03] Caller 28 (Bo):  
+I've talked to you about six times on the air and off in the last month and a half, and I wanted to point it out. I want to thank you. EarthLink MindSpring gave me the discount that you had over a year ago.
 
 [03:07:14] Art Bell:  
 Did they really?

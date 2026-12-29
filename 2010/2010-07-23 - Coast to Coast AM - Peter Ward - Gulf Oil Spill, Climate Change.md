@@ -927,13 +927,25 @@ Is that fair?
 That's absolutely the case.
 
 [02:16:15] Art Bell:  
-So that means global warming is real. Right?
+So that means global warming is real.
+
+[02:16:20] Peter Ward:  
+Hmm.
+
+[02:16:21] Art Bell:  
+Right?
 
 [02:16:22] Peter Ward:  
 No, only a communist would think that.
 
 [02:16:24] Art Bell:  
-Only a communist. All right. First-time caller line. You're on the air, comrade, with Peter Ward and Art Bell. Hi.
+Only a communist. All right. First-time caller line.
+
+[02:16:28] Peter Ward:  
+Somebody told me that.
+
+[02:16:31] Art Bell:  
+On the air, comrade, with Dr. Peter Ward and Art Bell. Hi.
 
 [02:16:35] Caller 11 (Michael):  
 Hi. How's it going, Art?

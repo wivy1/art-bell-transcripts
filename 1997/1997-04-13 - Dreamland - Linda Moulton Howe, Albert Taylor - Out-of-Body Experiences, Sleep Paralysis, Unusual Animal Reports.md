@@ -445,25 +445,43 @@ Somewhat, yes.
 Is this the kind of thing we're talking about?
 
 [00:50:18] Albert Taylor:  
-I would say so, yes, yes, and I would say that each one of us are in the process of becoming this particular type of guide and even more. Some of us, all of us, will experience this type of thing
+I would say so, yes, yes, and I would say that each one of us are in the process of becoming this particular type of guide and even more.
+
+[00:50:28] Art Bell:  
+Some of us.
+
+[00:50:28] Albert Taylor:  
+So yeah, maybe all of us will experience this type of thing
 
 [00:50:31] Art Bell:  
-Eventually. Eventually, some
+Eventually.
+
+[00:50:32] Albert Taylor:  
+Yeah, eventually.
+
+[00:50:32] Art Bell:  
+Uh-huh.
 
 [00:50:33] Albert Taylor:  
-Slower than others.
+And some slower than others.
 
 [00:50:35] Art Bell:  
-Yeah, I was about to say much slower. Yes. Have you ever had during any of your travels a scary or bad experience?
+Yeah, I was about to say much slower. Yes. Have you ever had during any of your travels-
+
+[00:50:44] Albert Taylor:  
+Mm-hmm.
+
+[00:50:45] Art Bell:  
+A scary or bad experience?
 
 [00:50:49] Albert Taylor:  
 Yes. Aha!
 
 [00:50:50] Art Bell:  
-Aha!
+Aha! Aha!
 
-[00:50:51] Albert Taylor:  
-Aha! But it was self-created, and this is what's interesting. All right, that's a great question, and a lot of people aren't quite aware of this, and I try to describe it as best I could. As as all of a sudden, when you leave the body and you go onto, if you want to call it the astral plane or lower, a lower plane of vibration, whatever, when you're in that state, what you don't know is that it's like instantly becoming a genie, you know, a magic like Aladdin's lamp, and without knowing it. So anything you imagine and wonder or ask for or want to see or even a fearful thought
+[00:50:53] Albert Taylor:  
+But it was self-created, and this is what's interesting. All right, that's a great question, and a lot of people aren't quite aware of this, and I try to describe it as best I could. As as all of a sudden, when you leave the body and you go onto, if you want to call it the astral plane or lower, a lower plane of vibration, whatever, when you're in that state, what you don't know is that it's like instantly becoming a genie, you know, a magic like Aladdin's lamp, and without knowing it. So anything you imagine and wonder or ask for or want to see or even a fearful thought
 
 [00:51:27] Art Bell:  
 Ah.

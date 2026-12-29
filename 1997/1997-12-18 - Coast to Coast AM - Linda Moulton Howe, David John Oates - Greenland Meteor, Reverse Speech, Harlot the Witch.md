@@ -119,7 +119,13 @@ Anybody can do this with a computer. Anybody can do this with a recorder that ca
 Yeah, that it's been recognized by the United States Department of Labor. It has its own occupational code, both in the analytical side of it as well as the therapeutic side of it. The therapeutic implications of this are really quite profound. My training school has also been licensed and approved by the state of California. We do classes in this. My next class starts the last weekend in January, so you know we're making some pretty good progress. My recommendation to the Nobel Committee has since been backed up by another letter as well, so it's just a matter of time, I think, before we really have no choice but to admit that there is something.
 
 [00:13:07] Art Bell:  
-All right. Well, you are certainly deserving of it, and I hope it happens, David. You have proven to me beyond any shadow of a doubt that speech in reverse actually begins before forward speech begins. Correct. In other words, when you were somewhat younger and your children were a lot younger, you would compulsively follow them around with a tape recorder and a microphone in their face, and you would record infant gugu sounds.
+All right. Well, you are certainly deserving of it, and I hope it happens, David. You have proven to me beyond any shadow of a doubt that speech in reverse actually begins before forward speech begins.
+
+[00:13:22] David John Oates:  
+Correct.
+
+[00:13:23] Art Bell:  
+In other words, when you were somewhat younger and your children were a lot younger, you would compulsively follow them around with a tape recorder and a microphone in their face, and you would record infant gugu sounds.
 
 [00:13:39] David John Oates:  
 Right,
@@ -143,7 +149,19 @@ All right,
 And she sees a tape player. She reaches out for it with interest. And backwards, she says, "What's that?" And again. And let's run that forwards and backwards. When I run this forwards and backwards, I want you to listen very carefully. There's a very definite G sound forwards, but when you run it in reverse, the G disappears. It is.
 
 [00:14:29] Art Bell:  
-It is obviously what a child would do if you put something in front of them. If they could speak, they would say What's that? And you. And if the audience would listen very carefully, there is. We've talked about this many times. An ethereal sort of something to stand your hair on end, kind of sound that comes with the reversals of children before they can speak forward. Right. Go ahead and do it again.
+It is obviously what a child would do if you put something in front of them. If they could speak, they would say "What's that?"
+
+[00:14:37] David John Oates:  
+Right.
+
+[00:14:37] Art Bell:  
+And you- and if the audience would listen very carefully, there is. We've talked about this many times. An ethereal sort of something to stand your hair on end, kind of sound that comes with the reversals of children before they can speak forward.
+
+[00:14:53] David John Oates:  
+Right.
+
+[00:14:53] Art Bell:  
+Go ahead and do it again.
 
 [00:14:54] David John Oates:  
 And you actually hear the one I got to play after this one. Yeah. Backwards. Just a classic example of reverse speech. You know they are speaking in reverse from as early as a four months of age. They're uttering simple single word backwards, which gradually increase in complexity as they get older. And the next one I'm about to play you was recorded approximately 11 months of age. My daughter's in a bathtub. She's trying to pick up a cup. She can't pick up the cup, and she reaches out to me for help. Gibberish. A very typical baby sounds, and in reverse she says David help me. David help.
@@ -263,7 +281,7 @@ Yeah, just such a gorgeous reversal, you know. And I just love the kids stuff. T
 Mine too.
 
 [00:21:19] David John Oates:  
-Yeah. Let's see what else I've got on kids. I mean, I'm just trying to pick up one off the top of my head. Gee, was the one I was looking for. I can't hear it right now. Oh yeah, here we go. This is a really neat one. This is from Australia. Two Australian kids chatting away about a inoculation mark. You'll notice right at the very end, one of the children says, Do you have an injection? She just noticed an inoculation mark on the other kid's arm.
+Yeah. Let's see what else I've got on kids. I mean, I'm just trying to pick up one off the top of my head. Gee, where's the one I was looking for? I can't see it right now. Oh yeah, here we go. This is a really neat one. This is from Australia. Two Australian kids chatting away about a inoculation mark. You'll notice right at the very end, one of the children says, Do you have an injection? She just noticed an inoculation mark on the other kid's arm.
 
 [00:21:49] Art Bell:  
 Sure.
@@ -1499,7 +1517,13 @@ Now and then she says, "Say, eat hell again. Say, eat hell again. Say, eat hell 
 Yes, you certainly can.
 
 [01:26:12] David John Oates:  
-Yeah. We'll just play a few. Just about three or four more. I'm just running through, picking out some highlights. What I think are significant reversals. Sure. In this case, she talks about getting up in front of a congregation and talking about God, and we're just bringing that file up now, and we have it, and here it is.
+Yeah. We'll just play a few. Just about three or four more. I'm just running through, picking out some highlights. What I think are significant reversals.
+
+[01:26:21] Art Bell:  
+Sure.
+
+[01:26:22] David John Oates:  
+In this case, she talks about getting up in front of a congregation and talking about God, and we're just bringing that file up now, and we have it, and here it is.
 
 [01:26:36] Harlot (recording):  
 If I had to get up in front of a congregation and preach about God, I would, if that meant, in the end of it all, upholding Satan in the end.
@@ -1931,7 +1955,13 @@ Okay.
 But we'll- that's one of the top topics we'll be discussing at the convention.
 
 [01:56:29] Caller 3 (J.T.):  
-Well, that's good to hear. One more thing, Jimmy Joe, our Area 51 pilot. I did reversals on him, and I have a package together that now that I've contacted you, Art, and David, maybe you too. I'll send them off to you now that you know who I am. I believe Jimmy Joe, given the nature of your program, Art, and the nature of your listeners, I view Jimmy Joe as a hero. I believe that he did what he said he did. His the reversals that I got off of his conversation with you all the way to the end were as hair-raising as anything that I've heard transpire to this point, and that's my feelings on that particular situation. The caller where your show went down, I from my reversals on him, I viewed him as a fraud, not necessarily as somebody without the power to knock your radio station out or your satellite out, but somebody who. Of course. They both have reversals that are the same. In the caller, I'm convinced that his original call was so spastic. He was trying to avoid being reversed. Is my feelings on it? And one reversal I pulled out from that original phone call was flipping flip for head side up. Or wait a minute, I got it right in front of me here.
+Well, that's good to hear. One more thing, Jimmy Joe, our Area 51 pilot. I did reversals on him, and I have a package together that now that I've contacted you, Art, and David, maybe you too. I'll send them off to you now that you know who I am. I believe Jimmy Joe, given the nature of your program, Art, and the nature of your listeners, I view Jimmy Joe as a hero. I believe that he did what he said he did. His the reversals that I got off of his conversation with you all the way to the end were as hair-raising as anything that I've heard transpire to this point, and that's my feelings on that particular situation. The caller where your show went down, I from my reversals on him, I viewed him as a fraud, not necessarily as somebody without the power to knock your radio station out or your satellite out, but somebody who-
+
+[01:57:34] Art Bell:  
+Of course.
+
+[01:57:35] Caller 3 (J.T.):  
+They both have reversals that are the same. In the caller, I'm convinced that his original call was so spastic. He was trying to avoid being reversed. Is my feelings on it? And one reversal I pulled out from that original phone call was flipping flip for head side up. Or wait a minute, I got it right in front of me here.
 
 [01:58:03] David John Oates:  
 Yeah, I wish I could comment on that. I can't get access to that file right now. My drive crashed with all that data.
@@ -2135,7 +2165,13 @@ Okay, we. I've got a couple of things I need to comment on. I'm just getting inu
 All right. Now, so that everybody understands what you're talking about, this software, if I understand it correctly, looks through a long forward speech section, identifies where the reverse speech is. Is that correct?
 
 [02:09:55] David John Oates:  
-That is the stage two software. That is not released yet, but that software is well in the progression. Point of fact, I had some update on that today, and what that version does is, yes, that reversals have a very unique tonal signature to them. I mean, as you can hear when I play them on the air, very melodious, sing-song rhythm, rhythmic tone to them. Right. The software will detect that tonal, that same tonal signature backwards in speech. So you'll be able to run it. You'll be able to load a WAV file into your computer, put the software on, and it will actually find that characteristic tonal signature. It will not translate it for you, but it will find it, which will reduce the workload substantially. Sure. That software is still not ready to be released yet. The software that is being released now actually turns a computer into a reversing machine with instant forwards and backwards and speed control and automatic dumps. That will be demonstrated at the Reverse Speech Convention. You can also call the office at 1-800-669-5789 to get further information on that. That should be out by January 2nd and 3rd.
+That is the stage two software. That is not released yet, but that software is well in the progression. Point of fact, I had some update on that today, and what that version does is, yes, that reversals have a very unique tonal signature to them. I mean, as you can hear when I play them on the air, very melodious, sing-song rhythm, rhythmic tone to them. Right. The software will detect that tonal, that same tonal signature backwards in speech. So you'll be able to run it. You'll be able to load a WAV file into your computer, put the software on, and it will actually find that characteristic tonal signature. It will not translate it for you, but it will find it, which will reduce the workload substantially.
+
+[02:10:46] Art Bell:  
+Sure.
+
+[02:10:47] David John Oates:  
+That software is still not ready to be released yet. The software that is being released now actually turns a computer into a reversing machine with instant forwards and backwards and speed control and automatic dumps. That will be demonstrated at the Reverse Speech Convention. You can also call the office at 1-800-669-5789 to get further information on that. That should be out by January 2nd and 3rd.
 
 [02:11:16] Art Bell:  
 Right, and again, your email address is backwards at `reversespeech.com`. All right.

@@ -1229,10 +1229,22 @@ Yeah. In other words, if you're going to be the devil's assistant when you pass,
 I think so. I mean, because I mean, we both done our little dabbling in the Ouija board. When I was like 13, I asked the Ouija board with my friends, and I said, "Is anybody here the devil's advocate kind of thing, assistant?" And the
 
 [01:50:36] Art Bell:  
-God, that was a great movie.
+God, that was a great movie. Just-
 
 [01:50:37] Caller 17 (Josie):  
-Yeah, that was and the planchette thing turned directly to me, and I was like, "Oh, okay."
+Yeah.
+
+[01:50:38] Art Bell:  
+That was a great movie.
+
+[01:50:39] Caller 17 (Josie):  
+And the planchette thing turned directly to me,
+
+[01:50:43] Art Bell:  
+Mmm.
+
+[01:50:44] Caller 17 (Josie):  
+And I was like, "Oh, okay."
 
 [01:50:47] Art Bell:  
 Have the two of you had any? Have you spawned yet? Have you had a baby yet?

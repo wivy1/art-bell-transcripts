@@ -890,7 +890,13 @@ Some of them. There's a point. I have to just mention something here, which is t
 But there was enough in the old studies to identify that. Aha! It's the same thing.
 
 [01:06:14] Sam Parnia:  
-Exactly. Absolutely. For example, the painting by Bosch that I mentioned earlier is fascinating because he's clearly shown a tunnel with a very bright light at the end of it, and various you know people being going towards that light. So that's really a classical description of a near-death experience that we now talk about.
+Exactly. Absolutely. For example,
+
+[01:06:17] Art Bell:  
+Wow.
+
+[01:06:17] Sam Parnia:  
+The painting by Bosch that I mentioned earlier is fascinating because he's clearly shown a tunnel with a very bright light at the end of it, and various you know people being going towards that light. So that's really a classical description of a near-death experience that we now talk about.
 
 [01:06:36] Art Bell:  
 Are there any NDEs that have gone? I would assume that people go to various stages. In other words, ultimately reaching. I don't know. Do we use the word heaven? I guess what I'm asking is, how much of an NDE have we ever had described? How far have they actually gone all the way, Doctor, to the other side and then come back?

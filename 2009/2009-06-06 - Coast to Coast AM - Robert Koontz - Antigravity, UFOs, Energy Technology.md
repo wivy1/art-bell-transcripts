@@ -382,16 +382,22 @@ Yeah,
 You've done as a result of what you saw, and the fact that you've been, you know, then motivated to get into research about all this. You and I are going to have to disagree. I've got to take the, even though I could not be more of a believer. Ah, I guess I understand. You know, I worked with Dr. Greer and others, just about everybody in ufology for all these years, and so I'm pretty much of a believer. But I understand those who are not, and I understand what it's going to take for them to become believers. However, we're fortunate that you have the kind of credentials you do. Fortunate that you saw what you saw, and that led you into research into anti-gravity. In fact, more than that, it led you into experiments with anti-gravity. And I would be very, very interested in what those experiments, what you did, and what they proved.
 
 [01:02:34] Robert Koontz:  
-Okay. Well, let me first give the listeners my website so they can look at the pictures later and then follow all this. Okay.
+Okay. Well, let me first give the listeners my website so they can look at the pictures later
 
 [01:02:43] Art Bell:  
-Sure. Sure.
+Sure.
+
+[01:02:43] Robert Koontz:  
+And then follow all this. Okay, that's-
+
+[01:02:44] Art Bell:  
+Sure.
 
 [01:02:45] Robert Koontz:  
-`doctorkoontz.com`. D-O-C-T-O-R-K-O-O-N-T-Z dot com.
+`doctorkoontz.com`. D-O-C-T-O-R-K-O-O-N-T-Z dot com. Okay.
 
 [01:02:50] Art Bell:  
-Okay. All right. All right.
+All right. All right.
 
 [01:02:51] Robert Koontz:  
 Now, with respect to the anti-gravity, we don't necessarily have to believe in extraterrestrial spacecraft in order to discuss anti-gravity.
@@ -400,16 +406,16 @@ Now, with respect to the anti-gravity, we don't necessarily have to believe in e
 Right.
 
 [01:03:01] Robert Koontz:  
-Somehow this object I saw was suspended in the air, more or less. Now, let's assume that there are objects that can be suspended in that way, no matter where they come from. Okay. Now, what is going on with the physics about that? What is holding it up? And the answer would be that if there's no helicopter-type action going on or something like that, then it's got to be. And if it's not nuclear, physics has something called the standard model with four forces: the electromagnetic interaction, the gravitational interaction, and two nuclear interactions: the strong and the weak. Now, if we can rule out the nuclear interactions, the strong and the weak nuclear interactions, that leaves you with electromagnetic interaction and a gravitational interaction. Okay. Now, the electromagnetic interaction is the interaction that allows us to build transmitters and receivers and integrated circuits and all those things. And the gravitational interaction is what causes something to have a downward force due to the mass of the Earth, for instance. Okay. So, how then do we engineer some sort of electrogravitic interaction? There's got to be some sort of connection between electricity and gravity, electromagnetic interaction and gravity.
+Somehow this object I saw was suspended in the air, more or less. Now, let's assume that there are objects that can be suspended in that way, no matter where they come from. Okay. Now, what is going on with the physics about that? What is holding it up? And the answer would be that if there's no helicopter-type action going on or something like that, then it's got to be. And if it's not nuclear, physics has something called the standard model with four forces: the electromagnetic interaction, the gravitational interaction, and two nuclear interactions: the strong and the weak. Now, if we can rule out the nuclear interactions, the strong and the weak nuclear interactions, that leaves you with electromagnetic interaction and a gravitational interaction. Okay. Now, the electromagnetic interaction is the interaction that allows us to build transmitters and receivers and integrated circuits and all those things. And the gravitational interaction is what causes something to have a downward force due to the mass of the Earth, for instance. Okay. So, how then do we engineer some sort of electrogravitic interaction? There's got to be some sort of connection between electricity and gravity, electromagnetic interaction and gravity. So-
 
 [01:04:29] Art Bell:  
-So, I'm certainly willing to accept the possibility. Sure.
+I'm certainly willing to accept the possibility. Sure.
 
 [01:04:31] Robert Koontz:  
-Yeah. Okay. Well, let's see now. Einstein tried to unify all the forces when he's during the latter days of his life. He was unsuccessful, but that he had the idea that they were all unified in some way. So possibly, let's at least accept the possibility. There's an electrogravitic interaction, an interaction between the electric electromagnetic field and the gravitational field, and I do believe that's what's going on here. And so what I did was I started after I took the pictures and blew it up. I didn't try to decide if it was an extraterrestrial spacecraft or not. I just believed it was some sort of anti-gravitic interaction, and with that craft, and I started to do research in anti-gravity. So here's a long story made short. I came up with something called I researched this and found something called the Biefeld Brown effect. Now Biefeld was Doctor Biefeld. Let's see, Alfred, yeah, Paul Alfred Biefeld was his name. And then there's another fellow named Townsend Brown. That's Doctor Townsend Brown. These are both PhD physicists. Doctor Biefeld was a colleague, fellow student with Einstein. Doctor Brown was an excellent physicist, did very good work. And so let me tell you this and language that I believe you understand as a ham radio operator. Okay, you know what a capacitor is, of course, and a parallel plate capacitor can be made by taking, let's say, two sheets of aluminum, 8 by 10, let's say, and putting between them a dielectric. Perhaps Mylar is a good dielectric because it has a high breakdown voltage. If you put a high voltage, maybe somewhere between 20,000 and 100,000 volts.
+Yeah. Okay. Well, let's see now. Einstein tried to unify all the forces when he's during the latter days of his life. He was unsuccessful, but that he had the idea that they were all unified in some way. So possibly, let's at least accept the possibility. There's an electrogravitic interaction, an interaction between the electric electromagnetic field and the gravitational field, and I do believe that's what's going on here. And so what I did was I started after I took the pictures and blew it up. I didn't try to decide if it was an extraterrestrial spacecraft or not. I just believed it was some sort of anti-gravitic interaction, and with that craft, and I started to do research in anti-gravity. So here's a long story made short. I came up with something called I researched this and found something called the Biefeld Brown effect. Now Biefeld was Doctor Biefeld. Let's see, Alfred, yeah, Paul Alfred Biefeld was his name. And then there's another fellow named Townsend Brown. That's Doctor Townsend Brown. These are both PhD physicists. Doctor Biefeld was a colleague, fellow student with Einstein. Doctor Brown was an excellent physicist, did very good work. And so let me tell you this and language that I believe you understand as a ham radio operator. Okay, you know what a capacitor is, of course, and a parallel plate capacitor can be made by taking, let's say, two sheets of aluminum, 8 by 10, let's say, and putting between them a dielectric. Perhaps Mylar is a good dielectric because it has a high breakdown voltage. If you put a high voltage, maybe somewhere between 20,000 and 100,000 volts across-
 
 [01:06:30] Art Bell:  
-Now this is voltage without a great deal of current. In other words, we're talking almost about electrostatic charge.
+Now this is- this is voltage without a great deal of current. In other words, we're talking almost about electrostatic charge.
 
 [01:06:35] Robert Koontz:  
 Exactly. No, no current. Very little current flowing through. This leakage current flowing in the capacitor. So you put this high voltage on there, and according to the Biefeld Brown effect, the capacitor tends to translate or lose mass in the direction of the positive plate. Okay. Now, so this is so. What I did was I did a classical Biefeld Brown experiment. I set up a very delicate balance beam made of non-conducting material, wood and styrofoam or styrofoam-like materials. A balance beam, you know, like okay. So then I put capacitors on both large area capacitors, 8 by 10 capacitors on both plates, on both the sides of the balance beam. Now, then I left one of the capacitors uncharged, and I charged the other one up to about 20,000 volts. And I had a camera set up so I could get away from the system and away from the high voltage, and I could observe how much the balance beam moved. And what I found is that the balance beam arm moved at its outer, that the greatest distance was about 10. I'm sorry, 10 millimeters, 20 millimeters, 2 centimeters, 2 or 3 centimeters, something like that. And it lost about 10 milligrams of effective mass. So I confirmed in my experiment the Biefeld-Brown effect. Now there have been, there's probably been many people that have done this. I don't know if it's always been publicized, but
@@ -676,10 +682,10 @@ I know. I know.
 And so I blew that out, and I blew up a power supply. And sometimes you get power surges with this stuff that knocks everything out, and it's inexplicable. And you go back and you use conventional electrodynamics, and you don't get the right answer. But later on, you think, well, maybe I hit something there. I hit the gold mine. I just didn't know it. I knocked out my scope, but actually, I learned something from it. It takes time. Doctor Moray, Doctor Thomas Henry Moray. Well, Stan Meyer spent 15 years developed got many patents, and where is his idea? He died in 1997, I think it was. So, what happens to these ideas? And listen, I'll tell you something else. Even if you get to the point where you get a patent, that doesn't mean that you're going to make money. That doesn't mean you're going to get recognition, because the U.S. government, if it wants to stamp national security on a patent, it's gone.
 
 [01:43:09] Art Bell:  
-That's correct. Sure,
+Mm-hmm. That's correct. Sure.
 
 [01:43:10] Robert Koontz:  
-You can forget it. So,
+You- you can forget it. So, yeah.
 
 [01:43:12] Art Bell:  
 All right, let's touch on a couple of other things. What do you know about HAARP?

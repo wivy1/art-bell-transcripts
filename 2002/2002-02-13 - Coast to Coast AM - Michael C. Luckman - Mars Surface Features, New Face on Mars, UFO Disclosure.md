@@ -656,10 +656,10 @@ Not exactly the favorite of most police officers.
 No. But I would hope that someone might call in and substantiate any stories they've had about this technology.
 
 [00:39:46] Art Bell:  
-Well, you know, the only thing I could suggest to you is to try and turn it on them. In other words, if you can control your thoughts sufficiently, it's
+Well, you know, the only thing I could suggest to you is to try and turn it on them. In other words, if you can control your thoughts sufficiently,
 
 [00:39:58] Caller 8:  
-Very hard.
+It's very hard. It's very hard.
 
 [00:39:59] Art Bell:  
 You could really, if you could really run them ragged, if you follow me.

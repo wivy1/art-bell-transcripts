@@ -508,7 +508,25 @@ Okay. Well, from the stories we get, there seems to be consciousness during this
 Oh yeah, oh yeah, oh yeah. You know, and I would say that, you know, there are even memories from that time that you spend in that state. How you would access those memories, I'm not sure.
 
 [00:31:50] Art Bell:  
-Huh. So then, do you? I know it's like asking how high is the sky, but I'll probe anyway until you stop me. Okay. So so then, our consciousness, as we know it now, yeah, our reality continues to be that reality through a near-death experience and presumably into it or and or until we are reincarnated or or not.
+Huh. So then, do you? I know it's like asking how high is the sky, but I'll probe anyway until you stop me.
+
+[00:31:59] James R. Lewis:  
+Okay.
+
+[00:32:00] Art Bell:  
+So then, our consciousness, as we know it now,
+
+[00:32:03] James R. Lewis:  
+Yeah.
+
+[00:32:03] Art Bell:  
+our reality
+
+[00:32:04] James R. Lewis:  
+Yeah.
+
+[00:32:04] Art Bell:  
+continues to be that reality through a near-death experience and presumably into it or and or until we are reincarnated or or not.
 
 [00:32:14] James R. Lewis:  
 Well, to tell you what I believe, I believe that when I die,

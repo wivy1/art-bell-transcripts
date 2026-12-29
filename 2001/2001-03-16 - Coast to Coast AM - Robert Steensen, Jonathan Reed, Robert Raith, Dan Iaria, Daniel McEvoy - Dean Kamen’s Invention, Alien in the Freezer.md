@@ -557,10 +557,22 @@ That's correct.
 The machine does what as he leans forward?
 
 [01:01:02] Robert Steensen:  
-Okay, this video may be aired later on television too, and everyone will be able to see this. When he's on stage, there is another gentleman next to him, and what he does, he moves the chair forward. He reaches out, and typically you'd fall over. The chair actually compensates and moves forward and balances itself to keep from falling over when he reaches out to shake the guy. And then he leans back, almost in a reclining mode. Yes. Leans back, and the thing won't even fall over. He's trying to tip it over, but it won't fall over.
+Okay, this video may be aired later on television too, and everyone will be able to see this. When he's on stage, there is another gentleman next to him, and what he does, he moves the chair forward. He reaches out, and typically you'd fall over. The chair actually compensates and moves forward and balances itself to keep from falling over when he reaches out to shake the guy. And then he leans back, almost in a reclining mode.
+
+[01:01:23] Art Bell:  
+Yes. Yes.
+
+[01:01:24] Robert Steensen:  
+Leans back, and the thing won't even fall over. He's trying to tip it over, but it won't fall over.
 
 [01:01:27] Art Bell:  
-It won't fall over. No. May or may not be hydrogen powered. You're not sure about that.
+It won't fall over.
+
+[01:01:28] Robert Steensen:  
+No.
+
+[01:01:30] Art Bell:  
+It may or may not be hydrogen powered. You're not sure about that.
 
 [01:01:34] Robert Steensen:  
 The power is. I wouldn't say it's hydrogen because that would be extremely dangerous. It may be a lithium ion base or a nickel metal hydride system. I don't think it's really that exotic because you know that'd be a lot of money.
@@ -1490,13 +1502,25 @@ Right. And I tried to put some of this in some kind of order, which didn't make 
 You flipped out.
 
 [02:05:21] Jonathan Reed:  
-I flipped out and I brought her home. Killed my dog.
+I flipped out and I brought her home.
 
 [02:05:24] Art Bell:  
-Yeah. I understand all these emotions. So what then? Why? You went out there?
+Killed my dog, yeah. I understand all these emotions. So, what then? What, you went-
 
 [02:05:28] Jonathan Reed:  
-So at that point I went back out to the freezer. Yeah. And I walked back out there to the garage and I opened the thermal blanket and it wasn't my dog.
+So at that point I went back out-
+
+[02:05:30] Art Bell:  
+To the freezer.
+
+[02:05:30] Jonathan Reed:  
+To the free-
+
+[02:05:31] Art Bell:  
+Yeah.
+
+[02:05:32] Jonathan Reed:  
+And I walked back out there to the garage and I opened the thermal blanket and it wasn't my dog.
 
 [02:05:39] Art Bell:  
 Okie dokie. So you probably closed the thermal blanket, closed the freezer back up. Then what?

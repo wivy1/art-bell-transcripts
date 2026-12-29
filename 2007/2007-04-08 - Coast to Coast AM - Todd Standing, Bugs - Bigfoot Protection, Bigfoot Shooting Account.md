@@ -1592,10 +1592,16 @@ No, and I think that's a very good idea, and I think that I can serve as a perha
 You know, be fine. You got my information, Art.
 
 [02:13:19] Art Bell:  
-That's right. The problem now is not really much different than it was then.
+That's right. The problem now is not really much different than it was then. Although-
 
 [02:13:24] Bugs:  
-I want to be assured that this is a primate and not a human, and I will reveal it. Art. When I die, my wife has instructions to contact you and release the map.
+I want to be assured that this is a primate and not a human, and I will reveal it.
+
+[02:13:30] Art Bell:  
+All right.
+
+[02:13:30] Bugs:  
+Art, when I die, my wife has instructions to contact you and release the map.
 
 [02:13:38] Art Bell:  
 Okay, again, Bugs. As I did way back then, I want to thank you for this. If there's anything you can think of, Bugs, that you want to say now that you didn't say then, and of course, I think we covered almost everything then.

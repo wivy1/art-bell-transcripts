@@ -1868,7 +1868,7 @@ Hi, Art and Ed. I take exception to his statement about the Antichrist being bor
 Well,
 
 [02:04:36] Caller 14:  
-The-
+The whole-
 
 [02:04:36] Art Bell:  
 Oh, look, he - look. He has always said the timelines are difficult.
