@@ -460,7 +460,13 @@ Go ahead, Starla.
 Am I speaking to Art?
 
 [00:47:31] Art Bell:  
-Yes, and Sean. So, go ahead, Starla.
+Yes, and Sean. So,
+
+[00:47:32] Caller 2 (Starla):  
+Hi.
+
+[00:47:32] Art Bell:  
+Go ahead, Starla.
 
 [00:47:33] Caller 2 (Starla):  
 Hi, Art and Sean. Yes, I'm calling just northeast of Seattle, as I said, and I did feel the quake that we had the other day. The comment that I have is that I have had a vision myself of I believe earthquake-related volcanic eruptions. I have seen three of them occurring in rapid succession. One of them was Mount Rainier, the other one was St. Helens, and another one was a volcano which I lived at the base of for a number of years. It's a smaller one, but it's a dormant volcano called Mount Si, which is just east of Seattle, going over the pass towards Spokane.
@@ -690,7 +696,13 @@ And this is precisely what the drawings and the photographs of the rays in the i
 And I personally, after comparing the library book from Lajas Library with the ichthyology book. My sense of things and the ichthyologist, Art, is that somebody has tried to pawn off by putting artificial eyes in the air holes at the bottom of the stingray, something that they passed off as being something from outer space, and it's not. It's from the ocean.
 
 [01:06:21] Art Bell:  
-From wet space. That's right. All right. So there it is, a hoax.
+From, from wet space.
+
+[01:06:24] Linda Moulton Howe:  
+That's right.
+
+[01:06:25] Art Bell:  
+All right. So there it is, a hoax.
 
 [01:06:28] Linda Moulton Howe:  
 That's yeah. From the ichthyologist's point of view, it definitely is.

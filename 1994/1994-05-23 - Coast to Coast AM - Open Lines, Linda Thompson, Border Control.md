@@ -1979,7 +1979,13 @@ Okay. Okay. Where are you in a tunnel or something?
 Blew me away that they would even.
 
 [01:26:54] Art Bell:  
-Hey, Bob. Hey, Bob. Bob. Yeah. Where are you?
+Hey, Bob. Hey, Bob. Bob.
+
+[01:26:56] Caller 26 (Bob):  
+Yeah.
+
+[01:26:56] Art Bell:  
+Where are you?
 
 [01:26:58] Caller 26 (Bob):  
 I'm on a cellular phone.
