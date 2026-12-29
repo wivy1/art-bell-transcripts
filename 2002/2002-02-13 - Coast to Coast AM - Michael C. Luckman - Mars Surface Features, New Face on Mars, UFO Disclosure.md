@@ -191,13 +191,25 @@ I'm listening to you in WLS AM in Chicago.
 Chicago, yes, sir.
 
 [00:25:56] Caller 4:  
-Yes. Hey, I was just I wanted the reason I called you was I feel all the time every house I ever lived in, me and my wife. Yes. All right. There was always something
+Yes. Hey, I was just I wanted the reason I called you was I feel all the time every house I ever lived in, me and my wife.
+
+[00:26:05] Art Bell:  
+Yes.
+
+[00:26:06] Caller 4:  
+All right. There was always something
 
 [00:26:07] Art Bell:  
 With you.
 
 [00:26:08] Caller 4:  
-With me, and ever since I was a little kid, like I've seen a ghost. I know I've seen a ghost. You know, in my mom's house, and one day I opened up the bedroom door and it felt like something blew my hair back. And now me and my wife just bought a new house in Romeoville, Illinois, and it's like everything's weird again. I mean, the house is always cold. No matter what we do to the house, it stays cold. Wow. I mean, and I got into a big accident here in '97 in Utah with a semi truck. I got ran off the road and went down 150 yards off I-70 there.
+With me, and ever since I was a little kid, like I've seen a ghost. I know I've seen a ghost. You know, in my mom's house, and one day I opened up the bedroom door and it felt like something blew my hair back. And now me and my wife just bought a new house in Romeoville, Illinois, and it's like everything's weird again. I mean, the house is always cold. No matter what we do to the house, it stays cold.
+
+[00:26:34] Art Bell:  
+Wow.
+
+[00:26:34] Caller 4:  
+I mean, and I got into a big accident here in '97 in Utah with a semi truck. I got ran off the road and went down 150 yards off I-70 there.
 
 [00:26:43] Art Bell:  
 Yes, sir.
@@ -1458,7 +1470,13 @@ Right.
 Now, what do you conclude from that?
 
 [01:35:08] Michael C. Luckman:  
-Well, it was more than that actually, because there was change in the instrumentation. Yes. NASA put out something like a 375-page report on it, and they had absolutely no explanation for how the instrumentation and several different factors on the instruments had changed, and that wasn't done by us. So how did that occur? And it happened in the same at the same point at which there was a swarm of these what Sereda believes is two-mile-across circular objects.
+Well, it was more than that actually, because there was change in the instrumentation.
+
+[01:35:12] Art Bell:  
+Yes.
+
+[01:35:12] Michael C. Luckman:  
+NASA put out something like a 375-page report on it, and they had absolutely no explanation for how the instrumentation and several different factors on the instruments had changed, and that wasn't done by us. So how did that occur? And it happened in the same at the same point at which there was a swarm of these what Sereda believes is two-mile-across circular objects.
 
 [01:35:42] Art Bell:  
 That's right. Yes. So you think that I mean, what speculate for me? Do you think that we were in the process of, in your opinion, discovering something that they did not wish for us to discover?
@@ -2579,7 +2597,22 @@ Is Michael there?
 Yes, I'm here.
 
 [02:35:05] Caller 19 (Rachel):  
-Okay, you're there too. Okay, this is a first-time caller, so I can't tell. Ah, yes, this is Rachel from North Carolina. Actually, I was able to get through after you mentioned the story about the white plane, a low-flying white plane. Yes. Yeah, maybe you can talk about that later. I'd like to hear about that.
+Okay, you're there too. Okay, this is a first-time caller, so I can't tell. Ah, yes, this is Rachel from North Carolina. Actually, I was able to get through after you mentioned the story about the white plane, a low-flying white plane.
+
+[02:35:16] Michael C. Luckman:  
+Yes.
+
+[02:35:16] Art Bell:  
+Yes.
+
+[02:35:17] Caller 19 (Rachel):  
+Yeah, maybe you can talk about that later.
+
+[02:35:18] Michael C. Luckman:  
+Well,
+
+[02:35:19] Caller 19 (Rachel):  
+I'd like to hear about that.
 
 [02:35:20] Michael C. Luckman:  
 Yeah,
