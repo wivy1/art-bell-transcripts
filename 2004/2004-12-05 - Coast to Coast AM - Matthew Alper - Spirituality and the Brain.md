@@ -659,11 +659,23 @@ So you believe firmly that cats, dogs, other mammals do not understand that they
 [00:51:37] Matthew Alper:  
 That's correct. In experiments done on different species to see to what extent they do possess self-conscious awareness. It was shown, for instance, just even self-recognition, like using a mirror. That the only animals that, and they didn't have it instinctually, but they could be trained in time if left in a cage with a mirror in it. That chimpanzees, our closest descendants, could would eventually figure out that their reflection. After first thinking it was an antagonist, another chimp, in time they came to realize that it was themselves, and actually would use the mirror like as a tool. So they would like open their mouths and like pick things out of their teeth using their reflection. They're the only other animal besides humans who have this capacity for self-recognition for incipient, you know, self-awareness.
 
-[00:52:31] Art Bell:  
-Matthew, on our website, `coasttocoastam.com`, I have this little corner up there where I can put a picture every week. I've got a picture of my cat Yeti up there this week, right now, in fact. My cat Yeti practices looking cute in the mirror.
+[00:51:57] Art Bell:  
+Matthew?
 
-[00:52:50] Matthew Alper:  
-Well, he might be dazzled by the image of movement in his reflection, but it's unlikely that, for instance, if you put something on the cat's head, that he'll look in the mirror and then use his or her paw to knock that thing off.
+[00:51:58] Matthew Alper:  
+Mm-hmm.
+
+[00:51:59] Art Bell:  
+On our website, `coasttocoastam.com`, I have this little corner up there where I can put a picture every week. I've got a picture of my cat Yeti up there this week, right now, in fact.
+
+[00:52:09] Matthew Alper:  
+Mm-hmm.
+
+[00:52:10] Art Bell:  
+My cat Yeti practices looking cute in the mirror.
+
+[00:52:15] Matthew Alper:  
+Hmm. Well, he might be dazzled by the image of movement in his reflection, but it's unlikely that, for instance, if you put something on the cat's head, that he'll look in the mirror and then use his or her paw to knock that thing off.
 
 [00:53:06] Art Bell:  
 Well, he hates things on his head, whether it's got a mirror or not. Absolutely, gets the most irritated look on his face you ever saw. But I've seen him practicing, looking cute in the mirror, and my wife has too. And I know damn well that's what he's doing. But okay, fine.

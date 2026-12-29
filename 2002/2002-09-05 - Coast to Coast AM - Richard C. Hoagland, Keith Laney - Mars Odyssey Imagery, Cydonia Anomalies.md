@@ -2021,7 +2021,7 @@ Where we have full color, multispectral, false color presentation of the thermal
 You thinking about the full color, multispectral, done like the other IR multi-band images that they've released?
 
 [01:16:07] Richard C. Hoagland:  
-There are two other images they've released are of other regions of Mars.
+There are two other images they've released, Art, of other regions of Mars.
 
 [01:16:10] Art Bell:  
 Right.
@@ -2675,7 +2675,7 @@ Telling you what?
 The data release. Well, I'm going to get to that. All right.
 
 [01:42:12] Art Bell:  
-All right. We don't have a lot of time. So, I mean, basically verifying.
+All right. We don't have a lot of time. So, I mean, basically verifying it, or what?
 
 [01:42:15] Richard C. Hoagland:  
 Well, he's basically said this is real data.
@@ -3470,7 +3470,13 @@ Yes.
 Okay, that's what I wanted to establish. Okay. Keith, from your point of view, you know we've laid out these two possible scenarios. It's real. It slipped to you, and we've got the real McCoy here. And the other is, you know, set up. What probabilities do you give to the two possibilities?
 
 [02:22:15] Keith Laney:  
-Well, I mean, I'm always after all the NASA people. Give me something. Slip me something out the back door. You know, do something. I mean, I will harass them and harangue them. Once I found out BAMF was there, yes, I harassed and harangued him too. Now, you know, I know. I went to the THEMIS website and downloaded this image. I've got it in my computer records that I did so.
+Well, I mean, I'm always after all the NASA people. Give me something. Slip me something out the back door. You know,
+
+[02:22:21] Art Bell:  
+Yeah.
+
+[02:22:21] Keith Laney:  
+Do something. I mean, I will harass them and harangue them. Once I found out BAMF was there, yes, I harassed and harangued him too. Now, you know, I know. I went to the THEMIS website and downloaded this image. I've got it in my computer records that I did so.
 
 [02:22:33] Art Bell:  
 Yeah.

@@ -2463,7 +2463,7 @@ When you dial, you can. You've got to always imagine that.
 All right. Well, I guess my question would be, what direction would you recommend someone who has the potential for the crafts and natural abilities? Because I've always felt fear from exploring that side of myself.
 
 [02:05:42] Art Bell:  
-That's actually a good question.
+That's actually a good question. Yes.
 
 [02:05:43] Tish Owen:  
 Can I? Of what are you fearful?

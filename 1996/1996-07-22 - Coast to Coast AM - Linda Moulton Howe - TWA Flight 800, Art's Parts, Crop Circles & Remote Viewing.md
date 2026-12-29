@@ -1907,13 +1907,19 @@ And that's- and then your cancer was gone?
 It was gone. It was gone. And I found out who I am, as the Scripture says, "Christ in you, the hope of glory."
 
 [01:37:39] Art Bell:  
-That is a remarkable story, sir. That is a remarkable story. Really,
+That is a remarkable story, sir. That is a remarkable story. Really it is.
 
 [01:37:43] Caller 23 (Ken):  
 One more real quick one.
 
 [01:37:44] Art Bell:  
-Well, I don't have time for one. Besides, it's outstanding. You're never going to top the last one.
+Well, I don't have time for one. Besides-
+
+[01:37:46] Caller 23 (Ken):  
+It's outstanding.
+
+[01:37:48] Art Bell:  
+You're never going to top the last one.
 
 [01:37:49] Caller 23 (Ken):  
 Oh yes.

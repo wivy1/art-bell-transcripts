@@ -1334,7 +1334,19 @@ He wanted to put me there to do mind control, basically, on enemy computers.
 Oh, oh, so that was his intent. But all I see. So that was that regarded as your specialty.
 
 [01:27:45] Lyn Buchanan:  
-Yes, because of some incidents that had happened previous to that, but those are still partially classified as well.
+Yes, because of-
+
+[01:27:46] Art Bell:  
+Oh.
+
+[01:27:46] Lyn Buchanan:  
+some incidents that had happened previous to that,
+
+[01:27:48] Art Bell:  
+Oh.
+
+[01:27:48] Lyn Buchanan:  
+but those are still partially classified as well.
 
 [01:27:54] Art Bell:  
 Oh, oh well, let's see how much we can find out.
@@ -1448,13 +1460,13 @@ And this was one of the things that I would be, would have been doing, was to be
 Well, look, you know, an awful lot of paranormal occurrence, like things flying through the air, and things associated like that, seem to be associated with young teenage girls, with hormones right through the roof, who are just going through an incredible period in their lives when they're just so pumped with hormones, and emotion is through the roof, and that's when these things occur, and it sure sounds kind of like that.
 
 [01:33:45] Lyn Buchanan:  
-Yeah, that's what it is. In fact, that's when it started happening to me, is in early teens, and I was one of those poltergeist kids, and I found it extremely fascinating. And actually, back then, found a way to control it.
+Yeah, that's what it is. In fact, that's when it started happening to me, is in early teens, and I was one of those poltergeist kids, and I found it extremely fascinating. And actually, back then, found a way to control it. And-
 
 [01:34:05] Art Bell:  
-And at least until you got to the computers.
+At least until you got to the computers.
 
 [01:34:08] Lyn Buchanan:  
-Well, no, until I've always had many parallels to.
+Well, no, until- I've always had many parallels to-
 
 [01:34:14] Art Bell:  
 Or did you intentionally destroy those computers?

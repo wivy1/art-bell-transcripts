@@ -2068,8 +2068,8 @@ I know you haven't either. So let's give it a try.
 [02:56:42] Richard C. Hoagland:  
 I have spent 15 years studying the data in hand. I know Cydonia as well as I know Morristown, where I was born, if not better. The fact is, unless you do your homework, which is why I'm strongly recommending everybody get this book and get the videos and bone up on this, so that when you see these pictures, you have some basis to make that decision for yourselves.
 
-[02:57:06] Art Bell:  
-That's fair. That's fair. And that eight hundred number is 1-888-338-8581, and that's where all the materials are. And I think it is fair that you comment that without the basics, you have no ground in which grounding to make any sort of decision at all about what you're seeing. It's true. Wildcard line, you're on the air with Richard C. Hoagland. Hello.
+[02:57:04] Art Bell:  
+Mm-hmm. That's fair. That's fair. And that eight hundred number is 1-888-338-8581, and that's where all the materials are. And I think it is fair that you comment that without the basics, you have no ground in which grounding to make any sort of decision at all about what you're seeing. It's true. Wildcard line, you're on the air with Richard C. Hoagland. Hello.
 
 [02:57:31] Caller 14 (Francisco):  
 Hi, Art. Richard, this is Francisco in Reno in one inch of snow here. Yeah, it's rain. Richard, I truly have listened to you for a number of years, and I truly believe in what you're doing, what you're trying address to us all, I just wanted to pose a question, or if you will, food for thought. My belief is God created all that we have here. Now, if God created the beings, I.e., angels, and one-third of them rebelled, and they, the angels that rebelled, created the artifacts so that Satan today could deceive us. Would you look into that, or could you buy into that?

@@ -1710,7 +1710,7 @@ All right.
 Southern Alaska at sixteen forty seven GMT today, an earthquake 4.4.
 
 [01:48:56] Art Bell:  
-Okay.
+Okay, a four point-
 
 [01:48:57] Stan Deyo:  
 Andreanof Islands further south of that. Central Alaska one at 3.7. Nothing really major over 4.4 that I can see at the moment.

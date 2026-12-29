@@ -616,7 +616,19 @@ We sent it to Doctor Jim Dilettoso in Phoe-
 Ah yes, well there he is. Phoenix, yes. Ah, he analyzed the footage, made a number of- I- made a number of odd statements. But one thing he commented on the three human individuals in the video. There are four. Apparently, he did not even see the person on the left, which I find bizarre.
 
 [01:04:07] Art Bell:  
-Okay, we'll take a look now. Now the doctor or the physician, whatever we've got here, with his finger in the alien's mouth in the second photograph. The alien was apparently having some sort of seizure and was frothing. Did this? Was this a dying alien? Did this alien die?
+Okay, we'll take a look now. Now the doctor or the physician, whatever we've got here, with his finger in the alien's mouth
+
+[01:04:13] Victor:  
+Yes.
+
+[01:04:13] Art Bell:  
+In the second photograph.
+
+[01:04:15] Victor:  
+Yes.
+
+[01:04:15] Art Bell:  
+The alien was apparently having some sort of seizure and was frothing. Did this? Was this a dying alien? Did this alien die?
 
 [01:04:31] Victor:  
 I think you will find that all of the reports of these beings inevitably end with them dying, and most of their appearances are in a condition that seems to be debilitated. In September, when Rocket interviewed me, I was not prepared to say that the alien was dead. I only knew that he disappeared from S-4, but that was also at the point when S-4 was being stood down.

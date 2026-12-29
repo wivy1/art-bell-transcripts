@@ -167,7 +167,13 @@ Yeah, because I thought for you personally, it might open the door if it's in th
 And what is the general tone of the book? I mean, what?
 
 [00:36:44] Caller 5 (Richard):  
-Well, he was a he's a very successful retired banker in India, and had a realization, and it's more or less people who have curious questions about consciousness, and he gives them answers. He works off three premises, which I can't remember off the top. I think one of them is consciousness is all there is. Nothing happens except by the will of God, including that child that opened its eyes for a moment with the mother and gave her that you know reassuring thing of the previous caller. She was right on, by the way. And there was something else. There are three premises that it works on, but it's much more involved than that, and it gets your mind to open up and view consciousness as something other than the way it's looked at in a traditional textbook.
+Well, he was a he's a very successful retired banker in India, and had a realization, and it's more or less people who have curious questions about consciousness, and he gives them answers. He works off three premises, which I can't remember off the top. I think one of them is consciousness is all there is.
+
+[00:37:10] Art Bell:  
+Mm-hmm.
+
+[00:37:11] Caller 5 (Richard):  
+Nothing happens except by the will of God, including that child that opened its eyes for a moment with the mother and gave her that you know reassuring thing of the previous caller. She was right on, by the way. And there was something else. There are three premises that it works on, but it's much more involved than that, and it gets your mind to open up and view consciousness as something other than the way it's looked at in a traditional textbook.
 
 [00:37:41] Art Bell:  
 Well, I am of the opinion that eventually scientists are going to discover that consciousness is the strongest force in the universe. Now, that's an awfully wild statement to make, and right now, you know, we can't concentrate and move a feather from one side of the table to the other. But I'm telling you, having done the experiments I did, I don't know if you recall those.
@@ -257,7 +263,13 @@ That 32 people that were killed by that crazed person, and certainly the fires t
 Remember the economy?
 
 [00:43:27] Evelyn Paglini:  
-I did about 2006. I remember telling people about the stock market going down to 700. They didn't want to believe me, and I told them to stop using their homes as an ATM machine.
+I did about 2006. I remember telling people about the stock market
+
+[00:43:33] Art Bell:  
+Right.
+
+[00:43:33] Evelyn Paglini:  
+going down to 700. They didn't want to believe me, and I told them to stop using their homes as an ATM machine.
 
 [00:43:40] Art Bell:  
 Yeah,

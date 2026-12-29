@@ -116,13 +116,19 @@ Okay.
 And it will happen here, and we'll make sure that it happens exclusively here first before it happens anyplace else. And I think that we can have a very fast introduction and courting period. And I know that you've been involved in this process. And for those listeners who wonder what it is that you and I do, and the hours that you're not talking to your listeners, we obviously all spend hours and hours thinking about what's most appealing. And you've built up quite a legacy and quite a group of experts. And I am hoping that you'll allow us to share in all that research as you-
 
 [00:11:09] Art Bell:  
-You know, I will. Thank you. It's part of the program.
+You know, I will.
+
+[00:11:10] Kraig Kitchin:  
+Thank you.
+
+[00:11:10] Art Bell:  
+It's part of the program.
 
 [00:11:11] Kraig Kitchin:  
 Yeah, that was a very big part.
 
 [00:11:11] Art Bell:  
-Also, another big thing that seems to be happening is, and I think this is wonderful, that Premiere is going to start Coast seven days a week live.
+Of course. Also, another big thing that seems to be happening is, and I think this is wonderful, that Premiere is going to start Coast seven days a week live.
 
 [00:11:26] Kraig Kitchin:  
 Won't that be good?
@@ -158,7 +164,13 @@ I do, Kraig, and you're right. I want to keep doing the show for the time that I
 There is certainly enough. So I should prepare myself for a very large phone bill this month?
 
 [00:14:49] Art Bell:  
-I think you probably get a pretty large phone bill every month. Yeah. You know, if you can stick around for a couple of seconds. That's actually a pretty good question. If you were to take all the programs that Premiere has, and you were to add up all the phone bills that you have every month, how much is that?
+I think you probably get a pretty large phone bill every month.
+
+[00:14:53] Kraig Kitchin:  
+Yeah.
+
+[00:14:55] Art Bell:  
+You know, if you can stick around for a couple of seconds. That's actually a pretty good question. If you were to take all the programs that Premiere has, and you were to add up all the phone bills that you have every month, how much is that?
 
 [00:15:10] Kraig Kitchin:  
 A little over $2.1 million.

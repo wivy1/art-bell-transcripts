@@ -1271,13 +1271,28 @@ No, no, it can't be. And like I said, we haven't crossed that bridge yet. And yo
 Okay, Max on Skype, you're on the air. Good evening.
 
 [01:56:39] Caller 11 (Max):  
-Good evening, gentlemen. Ralph, I want to start off by saying that I am a ex Christian. I'm an atheist at this time, and I find you very, very credible. I was raised to fear this sort of thing, to not talk about it, to not think about it, lest you know we summon the dark lord himself. And I've got to say I put it out of my mind completely and tonight I'm thinking about it again. Your you mentioned there was a video of a girl, a young girl that was fluently speaking Latin, or there was a case where there was a video of a young girl fluently speaking Latin inexplicably. Yes, is there any video of that or any recording anything?
+Good evening, gentlemen. Ralph, I want to start off by saying that I am a ex Christian. I'm an atheist at this time, and I find you very, very credible. I was raised to fear this sort of thing, to not talk about it, to not think about it, lest you know we summon the dark lord himself. And I've got to say I put it out of my mind completely and tonight I'm thinking about it again. Your you mentioned there was a video of a girl, a young girl that was fluently speaking Latin, or there was a case where there was a video of a young girl fluently speaking Latin inexplicably.
+
+[01:57:17] Art Bell:  
+Yes?
+
+[01:57:18] Ralph Sarchie:  
+Mm-hmm.
+
+[01:57:18] Caller 11 (Max):  
+Is there any video of that or any recording, anything?
 
 [01:57:21] Ralph Sarchie:  
-I have it.
+I have it. Yes.
 
-[01:57:22] Caller 11 (Max):  
-Yes, you do. Would that be posted somewhere or somewhere somebody could look at it? I'm really interested.
+[01:57:23] Caller 11 (Max):  
+You do?
+
+[01:57:23] Ralph Sarchie:  
+Yes.
+
+[01:57:23] Caller 11 (Max):  
+Would that be posted somewhere or somewhere somebody could look at it? I'm really interested in that.
 
 [01:57:27] Ralph Sarchie:  
 No, you know what? At this particular point, those in those days, people did not want anybody to know who they were. Confidentiality was a very, very important thing to the people you know that that came to me for help. This day in this day and age is a little different. Everybody wants to seem to you know to get on TV and to let the world know you know that they're suffering from diabolical activity. Things have changed, but you know I took the video. I have it. I gave it to Marty Stalker to incorporate into Hostage to the Devil.

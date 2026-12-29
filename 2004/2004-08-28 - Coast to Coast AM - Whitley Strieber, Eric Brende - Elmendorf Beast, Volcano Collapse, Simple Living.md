@@ -1625,7 +1625,13 @@ Mike, do you want to address that, Eric?
 Which is totally different.
 
 [02:18:38] Art Bell:  
-Yeah, I've got that. Totally different. I understand. Do you want to address that, Eric?
+Yeah, I've got that.
+
+[02:18:39] Caller 1 (Alan):  
+Totally different.
+
+[02:18:40] Art Bell:  
+I understand. Do you want to address that, Eric?
 
 [02:18:43] Eric Brende:  
 Well, okay. There are the group that I was with was a part of the larger Anabaptist movement, which has three main branches we know today as the Amish, the Mennonites, and the Hutterites.
@@ -1667,7 +1673,13 @@ No, I've got it. Okay, clear on that. Wildcard line, you're on the air with Eric
 Hi. I'd like to say one thing that I'm a longtime listener to Art Bell. I've been listening for a long time to you. My wife and I we've joined a Beachy Amish Mennonite community here in California, and one thing that was very hard for me to let go was my wind-up radio to listen to the evening news with Art Bell.
 
 [02:20:28] Art Bell:  
-Well, apparently you have not yet let go of it because here is that one thing. Yes. Well, I don't know about that one thing. I mean, you're calling me now.
+Well, apparently you have not yet let go of it because-
+
+[02:20:31] Caller 2:  
+Just that one thing, yes.
+
+[02:20:32] Art Bell:  
+Here you are. Well, I don't know about that one thing. I mean, you're calling me now.
 
 [02:20:36] Caller 2:  
 Well, we allow phones.
@@ -1769,13 +1781,25 @@ Hey, Sherry.
 I grew up in a middle-class, old-school Bohemian-type family. I was raised by my grandparents, and everything was kind of slow-paced. And I was just wondering how the children fare in that type of setting, in the Minimite setting, as far as when they get older. Because you know, when I got older, I went a little crazy.
 
 [02:25:16] Art Bell:  
-Ah, yes, the old Catholic girl theory. Yes, right,
+Ah, yes, the old Catholic girl theory, basically.
+
+[02:25:19] Caller 3 (Sherry):  
+Yes.
+
+[02:25:19] Art Bell:  
+Right?
 
 [02:25:20] Caller 3 (Sherry):  
 Big time.
 
 [02:25:21] Art Bell:  
-The wild ones. Oh, yes. Well, Eric, that's a pretty good question, in a way. As the Minimite children grow, do they reach a stage, and I don't know, maybe their teen years or just beyond, where suddenly they rebel and go out and taste the world?
+The wild ones.
+
+[02:25:22] Caller 3 (Sherry):  
+Oh, yes.
+
+[02:25:23] Art Bell:  
+Well, Eric, that's a pretty good question, in a way. As the Minimite children grow, do they reach a stage, and I don't know, maybe their teen years or just beyond, where suddenly they rebel and go out and taste the world?
 
 [02:25:41] Eric Brende:  
 Well, unlike the Amish in Lancaster County that have a wild Rumspringa and run around all over the place and drink a lot of beer and go crazy, these people did not. These adolescents, and one reason was that the people in this community had congregated in this remote part of the country where we were, precisely to get away from that wildness that was in a lot of other of these settlements. And I will have to say that the results were pretty successful. I found that the youth there were extremely mature and self-possessed at a young age. There was an 11-year-old boy, 11 years old, mind you, living next door to us, one of the Miller children, and he would come down and monitor our activities and make sure we were picking our beans at the right stage. And he had this air of authority, of a seasoned experience, about him that I've never seen even in kids a lot older than him.

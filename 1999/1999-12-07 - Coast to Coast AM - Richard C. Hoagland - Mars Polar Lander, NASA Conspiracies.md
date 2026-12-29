@@ -311,7 +311,13 @@ I know.
 And unfortunately, I think this is the objective. I think this rogue group, who I will hone in specifically with great detail as we go through the evening, I think their plan has been when they got what they needed from the public taxpayer program in terms of data on Mars, data on the outer solar system, data on the moon. The objective here is to kill NASA.
 
 [00:23:39] Art Bell:  
-You know, you can't rule it out. And if you go to the spacecraft that went down just before this one, the Climate Orbiter. Yep. The news has been-I can almost give you a report the way CNN or one of the networks has been doing it-coming on the heels of the embarrassing loss of the Climate Orbiter. The stupidity of reason. Yeah. The yeah yeah indeed the entire program is now being questioned. Faster, cheaper. They may end up scrapping the whole thing, which means we don't go to Mars with anything for a long time.
+You know, you can't rule it out. And if you go to the spacecraft that went down just before this one, the Climate Orbiter.
+
+[00:23:45] Richard C. Hoagland:  
+Yep.
+
+[00:23:46] Art Bell:  
+The news has been-I can almost give you a report the way CNN or one of the networks has been doing it-coming on the heels of the embarrassing loss of the Climate Orbiter. The stupidity of reason. Yeah. The yeah yeah indeed the entire program is now being questioned. Faster, cheaper. They may end up scrapping the whole thing, which means we don't go to Mars with anything for a long time.
 
 [00:24:09] Richard C. Hoagland:  
 Exactly.
@@ -778,8 +784,12 @@ Exactly.
 But they don't know what to do.
 
 [01:03:17] Richard C. Hoagland:  
-Well, we are 20 million in a country and a nation of 260 million. The last time I looked at numbers like that, that's about what 10%. Yep.
+Well, we are 20 million in a country and a nation of 260 million. The last time I looked at numbers like that, that's about what, 10%?
 
+[01:03:25] Art Bell:  
+Yep.
+
+[01:03:26] Richard C. Hoagland:  
 It only takes 2% to create a revolution anywhere, anytime.
 
 [01:03:29] Art Bell:  

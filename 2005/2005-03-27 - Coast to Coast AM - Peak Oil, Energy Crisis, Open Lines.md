@@ -186,16 +186,31 @@ Yes, I would shoot them.
 Got it. All right, thank you very much for the call, and take care. It's going to be, I think, instructive for many of us to listen to what people say this morning. Don't take everything you hear as gospel. You know, people hear a lot of things. It doesn't make them so. Certain statistics regarding, for example, the amount of oil in Iraq may or may not be true. I don't know about supplying every man, woman, and child for 300 years. I'm not sure all the known reserves are going to do that. West of the Rockies, you're on the air. Hello.
 
 [00:33:35] Caller 4 (Sean):  
-Hi there. It's Sean in Vancouver.
-
-[00:33:37] Caller 4 (Sean):  
-Canada.
+Hi there. It's Sean in Vancouver, Canada.
 
 [00:33:38] Art Bell:  
-Sean, you're going to have to raise your voice a little. You'd not do that. Much better. Close to the phone there.
+Sean, you're going to have to raise your voice a little. You- not too loud.
+
+[00:33:40] Caller 4 (Sean):  
+Better?
+
+[00:33:40] Art Bell:  
+Much better.
+
+[00:33:41] Caller 4 (Sean):  
+Oh, thank-
+
+[00:33:41] Art Bell:  
+Close to the phone there.
 
 [00:33:42] Caller 4 (Sean):  
-Alrighty. I think there's a lot of contravesty with pricing and delirium about what's out there and what's not. And I think, much as I hate to say it, I think there's just too much decadence in our politics and too much, how can I say, corruption. Given Iran-Contra, I mean, I don't know how you feel about the Marine participation in that. I'm a, my son and I are fourth and fifth generation armed forces up here, and we just think that a lot of lies are being told, a lot of lives are being wasted, and you've got the Cheney news network or the Carlyle news network saying one thing for Bush.
+Alrighty.
+
+[00:33:43] Art Bell:  
+All right.
+
+[00:33:43] Caller 4 (Sean):  
+Yeah, I think there's a lot of contravesty with pricing and delirium about what's out there and what's not. And I think, much as I hate to say it, I think there's just too much decadence in our politics and too much, how can I say, corruption. Given Iran-Contra, I mean, I don't know how you feel about the Marine participation in that. I'm a, my son and I are fourth and fifth generation armed forces up here, and we just think that a lot of lies are being told, a lot of lives are being wasted, and you've got the Cheney news network or the Carlyle news network saying one thing for Bush.
 
 [00:34:17] Art Bell:  
 All right. So you think this whole oil thing is baloney?
@@ -1396,7 +1411,13 @@ Yes.
 You know the right thing to do is to plan ahead, like that lady, the previous caller. You know, preparing her farm and -
 
 [01:38:35] Art Bell:  
-Yeah, but you heard her attitude, though. I mean, her attitude was she's already taken steps to hide what she's doing, but she knows what it's going to come down to. And
+Yeah, but you heard her attitude, though. I mean, her attitude was she's already taken steps to hide what she's doing.
+
+[01:38:41] Caller 17 (Jim):  
+Right, and that's-
+
+[01:38:41] Art Bell:  
+But she knows what it's going to come down to. And
 
 [01:38:43] Caller 17 (Jim):  
 Smart. Oh yeah, that's what we have to do. But if people are going to sit in their suburban homes and depend on the two boxes of water that they buy from King Soopers every month, and they think they're doing good and stocking up and everything, if they're depending on that, they are going to live in the Mad Max scenario.

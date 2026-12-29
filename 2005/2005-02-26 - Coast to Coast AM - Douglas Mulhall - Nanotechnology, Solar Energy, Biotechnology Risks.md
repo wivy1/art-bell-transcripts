@@ -1367,7 +1367,13 @@ Sure.
 And they're in two areas. One is the whoops factor.
 
 [01:55:06] Art Bell:  
-Whoops. Yes. Whoops.
+Okay.
+
+[01:55:07] Douglas Mulhall:  
+Whoops.
+
+[01:55:07] Art Bell:  
+Yes. Whoops.
 
 [01:55:08] Douglas Mulhall:  
 Didn't realize it did that.

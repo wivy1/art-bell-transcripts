@@ -86,7 +86,13 @@ With the heliacal rising of Sirius. Now we were projecting that in this mysterio
 All right, Larry Hunter, of course, thought there was a dig going on between the king and queen's chamber, and
 
 [00:14:26] Richard C. Hoagland:  
-Well, actually, that's not quite true. Larry has been telling us that there is a set of secret rooms lower down in the pyramid, and that what we were suspecting and what he apparently confirmed with his photographs was tunneling from above the King's Chamber in an effort to go down and connect with these rooms.
+Well, actually, that's not quite true. Larry has been telling us that there is a set of secret rooms lower down in the pyramid, and that what we were suspecting and what he apparently confirmed with his photographs was tunneling from above the King's Chamber in an effort to go down
+
+[00:14:48] Art Bell:  
+Right.
+
+[00:14:48] Richard C. Hoagland:  
+and connect with these rooms.
 
 [00:14:50] Art Bell:  
 Right, Dannion Brinkley.
@@ -232,14 +238,17 @@ All right. Well, now let me understand. What work took you to Giza to the pyrami
 [00:25:45] Tom Danley:  
 Well, the same producer, Boris, called me and asked me if I could take measurements inside the pyramid of the acoustics because it has anyone who's ever been inside there is usually struck by the sound properties of especially if you're laying in the sarcophagus in the King's Chamber. So he asked me to take a look at the mechanical drawings of the place and see if I could guess what I might find. So I did that analysis, and then he said, "Well, good. Get your equipment together. You're going to Egypt." So he sent me over there with a film crew, and we spent, gosh, I spent four nights in the pyramid after the all the visitors had left.
 
-[00:26:45] Art Bell:  
+[00:26:45] Richard C. Hoagland:  
 Oh, you poor guy.
 
-[00:26:46] Tom Danley:  
-Yeah. Well, I was sitting, in fact, on the floor with my equipment at 1:30 in the morning, thinking about my kids back home going trick-or-treating.
+[00:26:46] Art Bell:  
+Yeah.
 
-[00:27:00] Art Bell:  
-So you probably felt a little like a modern Indiana Jones.
+[00:26:47] Tom Danley:  
+Oh. Well, I was sitting, in fact, on the floor with my equipment at 1:30 in the morning, thinking about my kids back home going trick-or-treating, so-
+
+[00:27:02] Art Bell:  
+You probably felt a little like a modern Indiana Jones.
 
 [00:27:08] Tom Danley:  
 Yes, particularly later when we had to place the sensors and microphones in the upper layers of the structure. It's a little bit like spelunking, except you're going up some of the time, and it's of course absolutely pitch black, so you have to wear lights on your head, you know, mining lights. And it's it was quite an adventure, I'll say that.

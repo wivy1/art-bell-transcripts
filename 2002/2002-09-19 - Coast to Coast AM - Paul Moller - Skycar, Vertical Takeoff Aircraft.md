@@ -398,10 +398,10 @@ And hover, which is the most critical part.
 Ah, I was in San Francisco at the international airport, and a hummingbird came up and hovered in front of my wife's mouth, and actually came forward very gently while it was hovering and touched her lip, and then backed away. I've never seen anything like it in my life, but hovering like that, huh?
 
 [00:51:40] Paul Moller:  
-That's amazing. I haven't seen anything like it either,
+That's amazing. I haven't seen anything like it either, but that-
 
-[00:51:43] Art Bell:  
-But that was amazing. How long have you been dreaming, Doctor, really, of the sky car? I mean, of the concept since early on.
+[00:51:44] Art Bell:  
+Was amazing. How long have you been dreaming, Doctor, really, of the sky car? I mean, of the concept since early on.
 
 [00:51:53] Paul Moller:  
 I think I wanted to. I think when I started designing the helicopter when I was about 15, I had really clearly identified something I wanted to do. I had, you know, built a number of things before that, but there was a real in that part of the world in which I lived. It was pretty rural, and getting anywhere was quite difficult. In the winter time, you had to walk through the snow through a couple miles to get to school. So, the idea of that kind of mobility, where you could go where you want when you want, like hummingbird, was very exciting.
@@ -998,7 +998,7 @@ Yes, the Hawker Harrier Jump Jet.
 Yeah, the Harrier Jump Jet. Now they've had some, you know, pretty recent terrible disasters with the Harrier, and I wonder if you could reflect for me on what you know about that and why you think they're having trouble with the Harrier.
 
 [01:41:03] Paul Moller:  
-Well, the Harrier, like any vertical takeoff aircraft, is obviously very dependent on something going wrong with a power plant, and that has a single engine. So engine skips a beat, that aircraft is on the ground in a heap.
+Well, the Harrier, like any vertical takeoff aircraft, is obviously very dependent on something going wrong with a power plant, and that has a single engine. So if that engine skips a beat, that aircraft is on the ground in a heap.
 
 [01:41:20] Art Bell:  
 It's a rock.
@@ -1070,10 +1070,10 @@ I know. I know. I know. I know exactly. I mean, I've always been very, very care
 All right. Well, you know, yeah. Okay, fine. Let's discuss for that reason what the military application would be. I mean, what do you see our military using something like this for?
 
 [01:45:12] Paul Moller:  
-Well, you know, the military, interesting enough, and I'll speak specifically about the army right now, has this vision that in the future what they would like to do is break gravity. They have a term called breaking gravity. They want to see an airborne army, and I don't mean by that necessarily so much of the fighting component, but say the medevac component, the logistics component, where they can bring a payload about 4 by 4 by 5 foot payload to the front lines when it's needed in an emergency, and the Skycar is that vehicle. In fact, they've even given it a name within the military called a LAMV, L-A-M-V, standing for Light Airborne Multi-Purpose Vehicle.
+Well, you know, the military, interesting enough, and I'll speak specifically about the army right now, has this vision that in the future what they would like to do is break gravity. They have a term called breaking gravity. They want to see an airborne army, and I don't mean by that necessarily so much of the fighting component, but say the medevac component, the logistics component, where they can bring a payload about 4 by 4 by 5 foot payload to the front lines when it's needed in an emergency, and the Skycar is that vehicle. In fact, they've even given it a name within the military called a LAMV, L-A-M-V, standing for Light Airborne Multi-Purpose Vehicle. It's very promising for them.
 
-[01:45:54] Art Bell:  
-It's very military. Yeah, that really sounds. That's got the military ring to it. Who gave it that moniker? Do you know?
+[01:45:55] Art Bell:  
+Yeah, that sounds military. Yeah, that really sounds- That's got the military ring to it. Who gave it that moniker? Do you know?
 
 [01:46:03] Paul Moller:  
 A very decent supporter, Colonel Harman, within the sort of the battlefield of the future. He generated. He's been an ardent supporter of ours, but of course, you know, there's a tremendous amount of resistance within the helicopter community within the military forces. They have a vested interest in things with big rotors on top, and they're not about to give that up easily. I can guarantee you.
@@ -1382,7 +1382,13 @@ And it took a nick out of the fan, but didn't do any unbalance problems or anyth
 That's remarkable. Would we see, like FedEx Skycars? You think? I mean,
 
 [02:16:06] Paul Moller:  
-I think that would be an excellent example. Ability to deal that you know you can imagine what that would do for local delivery.
+I think that would be an excellent example.
+
+[02:16:08] Art Bell:  
+Yeah.
+
+[02:16:08] Paul Moller:  
+Ability to deal that you know you can imagine what that would do for local delivery.
 
 [02:16:13] Art Bell:  
 Oh boy!

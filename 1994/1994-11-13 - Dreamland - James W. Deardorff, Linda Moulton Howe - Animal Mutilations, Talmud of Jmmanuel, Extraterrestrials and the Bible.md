@@ -1633,10 +1633,10 @@ All right. I was going to say an idea somebody told me about as far as how Mary 
 Raped by a Roman guard. Well, that certainly does not- is not in line with what is in the Talmud. Is that correct?
 
 [01:52:39] James W. Deardorff:  
-That's correct.
+That's correct. But that's one of the stories that I've heard of that's gone around.
 
-[01:52:39] Caller 20:  
-But that's one of the stories that I've heard of. That's gone around. Right. And let's say, I'm not trying to be an unfriendly caller or nothing. But I was wondering, do you have a speech impediment, or, I mean, as far as like a lot of times when you're saying, it seems like maybe what you're saying may not be true because you start to like stutter or hesitate, and you know.
+[01:52:43] Caller 20:  
+Right. And another thing too, I'm not trying to be an unfriendly caller or nothing. But I was wondering, do you have a speech impediment, or, I mean, as far as like a lot of times when you're saying, it seems like maybe what you're saying may not be true because you start to like stutter or hesitate, and you know.
 
 [01:53:00] James W. Deardorff:  
 I'm not all that good a speaker. That's why I concentrate on writing a few books or two. It's easier for me to try to put across ideas that way.

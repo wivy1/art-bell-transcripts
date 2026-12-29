@@ -1130,7 +1130,19 @@ Very revealing. Yes.
 Very revealing because if this is going on in other areas, if there are reporters who are so blatantly and vehemently injecting their attitudes behind the scenes into stories on other facets of Americana, other public policy positions, the attitude of agencies versus private individuals, whistleblowers, whatever, then we really are living in a culture where democracy, as we believe it should function, cannot function.
 
 [01:34:00] Art Bell:  
-Well, I must tell you, I had CNN here for I think a total of four hours last night, and we talked about this. And I said, Can you imagine that a news organization the size of the Associated Press would not pick up the telephone at the very least, pick up the telephone and attempt to talk to the principals he was writing about to try and determine both sides or at least get feedback from both sides to objectively try and write the story. And the person from CNN said, "Well, maybe they don't have the budget." What? Yeah, I know. And and I said, "Come on, Scripps Howard has the budget. Individual television stations in Sacramento. I've got one coming Sunday. Traveling here, they've got the budget. Newspapers in Las Vegas have the budget. And the Associated Press doesn't.
+Well, I must tell you, I had CNN here for I think a total of four hours last night, and we talked about this. And I said, Can you imagine that a news organization the size of the Associated Press would not pick up the telephone at the very least, pick up the telephone and attempt to talk to the principals he was writing about to try and determine both sides or at least get feedback from both sides to objectively try and write the story. And the person from CNN said, "Well, maybe they don't have the budget."
+
+[01:34:35] Richard C. Hoagland:  
+What?
+
+[01:34:36] Art Bell:  
+Yeah, I know. And and I said,
+
+[01:34:38] Richard C. Hoagland:  
+What?
+
+[01:34:38] Art Bell:  
+"Come on, Scripps Howard has the budget. Individual television stations in Sacramento. I've got one coming Sunday. Traveling here, they've got the budget. Newspapers in Las Vegas have the budget. And the Associated Press doesn't.
 
 [01:34:55] Richard C. Hoagland:  
 Fax here from the Gators at the University of Florida. The college station wants to talk to me, and they have the budget.
@@ -1762,10 +1774,28 @@ That's right. Now let me tell you this: the Challenger does not fit the pattern.
 Apollo 1 does.
 
 [02:10:40] Art Bell:  
-Wildcard line, you're on the air with Richard C. Hoagland.
+Wildcard line, you're on the air with Richard C. Hoagland. Hello.
 
 [02:10:43] Caller 6:  
-Hello. Yes, another fascinating program, Art and Richard. The March 19th appearance you made on a program, Richard, that was an absolutely fascinating program. Anybody who hasn't heard it should listen to that again. I'm really kind of intrigued by the March 20th Helsinki summit meeting, the mystical planetary alignments and the Hale-Bopp thing and the Egyptian mythology. Yeah. I don't quite understand, Richard, where you were going with that. But in my mind, I was thinking the Antichrist.
+Yes, another fascinating program, Art and Richard.
+
+[02:10:46] Art Bell:  
+Mm-hmm.
+
+[02:10:47] Caller 6:  
+The March 19th appearance you made on a program, Richard, that was an absolutely fascinating program. Anybody who hasn't heard it should listen to that again. I'm really kind of intrigued by the March 20th Helsinki summit meeting, the mystical planetary alignments and the Hale-Bopp thing and the
+
+[02:11:06] Art Bell:  
+Yeah.
+
+[02:11:06] Caller 6:  
+Egyptian mythology.
+
+[02:11:08] Art Bell:  
+Yeah.
+
+[02:11:08] Caller 6:  
+I don't quite understand, Richard, where you were going with that. But in my mind, I was thinking the Antichrist.
 
 [02:11:15] Richard C. Hoagland:  
 No, no, no, no. See, I don't put labels on all this. I am looking at a pattern. Other people want to come to value judgments and want to identify players. I just had a call during the news break from someone off the air who wants to indict the Masons, and I said, "Wait a minute! Don't you dare do that!" Because what we're looking at is a pattern. I highly doubt that we can recognize any of the players from those people that are in front of us on the board. What we're seeing here, if in fact it is being orchestrated for an objective for a purpose, is being done at such a deep level that you wouldn't know who the players are. They would not go by familiar names or you know nomenclature. Sure, sure. So let's not indict groups or take standard dogma off the shelf and dust it off and say these are the bad guys. I'm not saying that. I'm looking at patterns. Science begins in tracing a pattern.

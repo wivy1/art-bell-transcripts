@@ -171,10 +171,10 @@ How old do you say you were?
 24\.
 
 [00:12:13] Art Bell:  
-24\. The only war that you really remember would be the button pushing type. Right.
+24\. The only war that you really remember would be the button pushing type. Now-
 
 [00:12:20] Caller 3:  
-That's all I remember. However, I grew up on the knee of my grandfather.
+Right. That's all I remember. However, I grew up on the knee of my grandfather.
 
 [00:12:24] Art Bell:  
 Who told you stories?
@@ -1685,7 +1685,13 @@ No. But you may recall a time when a number of Soviet diplomats were kidnapped, 
 Right, right.
 
 [01:54:50] Art Bell:  
-It seemed to stop it right there. Yeah. Well, I'm not suggesting we do that.
+It seemed to stop it right there.
+
+[01:54:52] Caller 34 (Johnny):  
+Yeah, well, each-
+
+[01:54:52] Art Bell:  
+I'm not suggesting we do that.
 
 [01:54:54] Caller 34 (Johnny):  
 Right. Right. Well, I guess each situation has its own action, and if you can pinpoint the exact people, then that would be a benefit. But if you go to war against an innocent populace, you'll still have like.

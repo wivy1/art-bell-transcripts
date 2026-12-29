@@ -43,10 +43,34 @@ So you really believe all that?
 [00:04:17] Vincent Bugliosi:  
 Yeah. Not only do I believe it, not only do I allege it, but anyone who reads the book is almost compelled to go along with those conclusions. Because if there's one thing about me, Art, that I never do, I never make a charge without supporting it, and I have a tremendous amount of support for everything that I say. I don't just say something without giving four or five examples to support what I'm saying. When I talk about the incompetence of the prosecution in this case, it's page after page after page. There's just no way that anyone could read this book without coming to the same conclusion. And it's because of these revelations, these shocking revelations of incompetence in my book, Outrage, that the word of mouth has been such that the book has shot up to number one in the country. Because heretofore, the American people have been blaming the jury for this verdict, and of course, the jury was very bad. Don't get me wrong on that at all. Very, very bad. The many have been blaming the LAPD, claiming the LAPD botched the case before it came to trial.
 
-But the main reason why this case was lost was the unbelievable incompetence of the prosecution in this case. And you have to realize, Art. I think you know my background. I'm very pro-prosecution. No one in this country was more supportive of these prosecutors than I was throughout the entire case. I mean, I even sent them a telegram on the morning of their summation, trying to pump them up. But I had a an option here: either not do the book, and actually I was talked into doing it by my editor, and I'm happy now that he did, or write the book and be candid. And this is a very serious charge that I'm making against the prosecution in this case. But I support it in spades. There's just just no question about it.
+But the main reason why this case was lost was the unbelievable incompetence of the prosecution in this case. And you have to realize, Art. I think you know my background. I'm very pro-prosecution. No one in this country was more supportive of these prosecutors than I was throughout the entire case. I mean, I even sent them a telegram on the morning of their summation, trying to pump them up. But I had a an option here: either not do the book, and actually I was talked into doing it by my editor, and I'm happy now that he did, or write the book and be candid. And this is a very serious charge that I'm making against the prosecution in this case.
+
+[00:05:47] Art Bell:  
+It is.
+
+[00:05:47] Vincent Bugliosi:  
+But I support it in spades. There's just just no question about it.
 
 [00:05:50] Art Bell:  
-Unbelievably incompetent. I sat there and watched every moment of the trial. Lost a lot of sleep over it. I presume you pretty much did as much as you could. The same thing. Yeah. You sit there, sort of beating your fist against the wall about half?
+Well, I sat-
+
+[00:05:51] Vincent Bugliosi:  
+Unbelievably incompetent.
+
+[00:05:52] Art Bell:  
+I sat there and watched every moment of the trial.
+
+[00:05:54] Vincent Bugliosi:  
+Right.
+
+[00:05:54] Art Bell:  
+Lost a lot of sleep over it. I presume you pretty much did as much as you could, the same thing.
+
+[00:05:59] Vincent Bugliosi:  
+Yeah.
+
+[00:05:59] Art Bell:  
+Did you sit there sort of beating your fist against the wall about half the time?
 
 [00:06:02] Vincent Bugliosi:  
 Well, you know, I also got on radio and TV. I kept it to a minimum, but I got on radio and TV and said many of the things that I'm saying in the book now. So this is not Monday Morning Quarterback, but I get on radio and television and say they've got to offer some of this evidence, this very, very incriminating evidence. It was a conventional type of evidence that lay people-you don't even have to be very bright-lay people have been consistently basing verdicts of guilty on for the past two centuries. It's a type of evidence that is automatically associated, even by people of rather low intelligence, with guilt. DNA is very good evidence. Don't get me wrong, and I'm not criticizing the prosecution for presenting DNA evidence in this case. But DNA is very complex, very difficult to understand. It was almost alien to this jury, but evidence like Simpson taking off when he was being charged with these murders, and their finding in his possession a gun, a passport, a cheap disguise, several fresh changes of underclothing, and Cowlings as a driver, $8,750 in cash on him, which he proceeds to tell the police that Simpson had given him inside the Bronco. That type is automatically associated by lay people with guilt. Yet it was not offered to this jury. The jury never saw that evidence.
@@ -3524,7 +3548,13 @@ Morning.
 Morning.
 
 [03:31:06] Art Bell:  
-Kilos. Seventy-three. Are you also a fan of "Slow Hand" by the Pointer Sisters? Yes, thank you. He spelled out kilos to me in Morse code. See, I can still read it after all these years. I never did like Morse code, but it just always stuck with me. First-time caller line, you're on the air.
+Kilos.
+
+[03:31:08] Caller 43:  
+Seventy-three. Are you also a fan of "Slow Hands" by the Pointed Sisters?
+
+[03:31:17] Art Bell:  
+Yes, thank you. He spelled out kilos to me in Morse code. See, I can still read it after all these years. I never did like Morse code, but it just always stuck with me. First-time caller line, you're on the air.
 
 [03:31:29] Art Bell:  
 Hello. Hello. Well, gone. East of the Rockies. You're on the air. Hello.

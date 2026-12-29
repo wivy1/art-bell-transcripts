@@ -1070,7 +1070,13 @@ Well, the first thing was Chapter 7. It's called Anatomy of an EBE, and I made a
 Right.
 
 [01:47:28] Barry Taff:  
-That image is exactly, almost exactly, what people describe when they're abducted. Now, is that coincidence? I don't think so. Are we seeing a species that evolved from reptiles into a humanoid reptile, and is coming here and is playing god with us? Or is maybe trying to maybe, as I said in Chapter 10, UFOs-the bottom line-maybe these beings know something about our future we don't, and maybe we're being hybridized, as people like Budd Hopkins and Dr. Dave Jacobs say, because maybe they know we won't be here very long, or maybe there'll be a catastrophe, or maybe they're trying to populate a star in another system and recreate what they did here, both a little minor alteration. And we're basically, we're, you know, if we're being used as guinea pigs and genetic source material, that's not something you divulge to your population. I mean, look at Budd Hopkins' last book, Witnessed. It's an exceptional book, and you know, assuming it's all as it appears to be, it's one of the most extraordinary cases on record.
+That image is exactly, almost exactly, what people describe when they're abducted. Now, is that coincidence?
+
+[01:47:36] Art Bell:  
+I don't think so.
+
+[01:47:36] Barry Taff:  
+Or are we seeing a species that evolved from reptiles into a humanoid reptile, and is coming here and is playing god with us? Or is maybe trying to maybe, as I said in Chapter 10, UFOs-the bottom line-maybe these beings know something about our future we don't, and maybe we're being hybridized, as people like Budd Hopkins and Dr. Dave Jacobs say, because maybe they know we won't be here very long, or maybe there'll be a catastrophe, or maybe they're trying to populate a star in another system and recreate what they did here, both a little minor alteration. And we're basically, we're, you know, if we're being used as guinea pigs and genetic source material, that's not something you divulge to your population. I mean, look at Budd Hopkins' last book, Witnessed. It's an exceptional book, and you know, assuming it's all as it appears to be, it's one of the most extraordinary cases on record.
 
 [01:48:34] Art Bell:  
 Undeniable.
@@ -1706,7 +1712,13 @@ It began with a poltergeist. Yeah.
 Now what is going on, and what does this tell us about the nature of the phenomena? Is having an encounter with one, like having an encounter with a UFO, would suddenly make you more likely to be psychic or very sensitive, or if you're psychically sensitive, does that increase your probability of running into a UFO?
 
 [02:41:24] Art Bell:  
-Well, I say the answer is yes, and I say it is all interconnected. Oh yes. And I say when we discover this interconnection, if we do, it's really going to be a shocker. What?
+Well, I say the answer is yes, and I say it is all interconnected.
+
+[02:41:29] Barry Taff:  
+Oh yes.
+
+[02:41:29] Art Bell:  
+And I say when we discover this interconnection, if we do, it's really going to be a shocker. What?
 
 [02:41:35] Barry Taff:  
 I mean, what if we found out that the future in some form already exists, that the information that makes it up can be accessed anywhere, anytime, and that the future is as much fixed as the past is fixed. It's just that we can't see it.
@@ -1832,7 +1844,13 @@ Okay, I'm on a cell phone. Might cut you off. I was wondering if he knew whether
 Well, we were just. I appreciate your call, sir. Doctor Barry Taff is not necessarily the one to comment on this, but you're welcome to try if you would like, Doctor. Nobody really knows what happened out there.
 
 [02:50:44] Barry Taff:  
-Well, from what I've read in you know numerous publications, it sounds like it's sort of like it. It sounds like it's a secondary Big Bang. Yeah. Or like a winking effect. But again, they said there, everyone's at a loss to even you know come up with any theories as to what could you know comprehensively explain this. I don't know. The fact that it's so long ago, it's like it's really hard to deal with. And you know, we might see more of these over time. I mean, who knows? With all the instrumentation we have now, you know, orbiting the Earth outside the atmosphere gives us a much better opportunity to
+Well, from what I've read in you know numerous publications, it sounds like it's sort of like it. It sounds like it's a secondary Big Bang.
+
+[02:50:53] Art Bell:  
+Yeah.
+
+[02:50:53] Barry Taff:  
+You know, or like a winking effect. But again, they said there, everyone's at a loss to even you know come up with any theories as to what could you know comprehensively explain this. I don't know. The fact that it's so long ago, it's like it's really hard to deal with. And you know, we might see more of these over time. I mean, who knows? With all the instrumentation we have now, you know, orbiting the Earth outside the atmosphere gives us a much better opportunity to
 
 [02:51:16] Art Bell:  
 Whatever mechanism of creation there is may be ongoing.

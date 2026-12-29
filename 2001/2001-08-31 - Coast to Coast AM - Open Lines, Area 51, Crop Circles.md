@@ -1171,7 +1171,13 @@ Are you an active member of the military or a civilian?
 No, I'm a civilian now, but retired military.
 
 [01:09:32] Art Bell:  
-A man called a little while ago about a door that he saw. A portal. A portal. Yes. Have you ever seen anything like that?
+A man called a little while ago about a door that he saw.
+
+[01:09:35] Caller 16 (Dark Eagle):  
+A portal.
+
+[01:09:36] Art Bell:  
+A portal. Yes. Have you ever seen anything like that?
 
 [01:09:39] Caller 16 (Dark Eagle):  
 Oh, yes.
@@ -1621,7 +1627,7 @@ And to the little girl who wanted to be abducted, what would you tell her?
 I would say to her, I would give anything to have a boring life.
 
 [01:23:21] Art Bell:  
-All right, a boring life. I hear you. All right,
+All right, a boring life. I hear you. All right, thank you.
 
 [01:23:23] Caller 21 (Rose):  
 You know what I'm saying?
@@ -2635,7 +2641,13 @@ Yes, really.
 And they did- did they speculate at all?
 
 [02:02:30] Art Bell:  
-Well, yes, they did. You know, on how this possibly could have occurred, and they went through the whole thing about how there would not have been enough time to possibly construct something this large and complex in the overnight hours while it was raining. Oh, yeah, they went into all of that.
+Well, yes, they did. You know, on how this possibly could have occurred, and they went through the whole thing about how there would not have been enough time to possibly construct something this large and complex
+
+[02:02:44] Caller 36:  
+Really?
+
+[02:02:44] Art Bell:  
+in the overnight hours while it was raining. Oh, yeah, they went into all of that.
 
 [02:02:47] Caller 36:  
 Surprised.
@@ -2947,10 +2959,10 @@ That's right.
 A lot of civilian technology has military applications. They've been pretty foolish about.
 
 [02:24:41] Art Bell:  
-No, you're absolutely right. As a matter of fact, there are video games that contain processors that are so dangerous. It's ridiculous.
+No, you're absolutely right. As a matter of fact, there are video games that contain processors that are so dangerous. It's ridiculous. Yeah, I know.
 
-[02:24:49] Caller 41:  
-Yeah, I know. Yeah. So I just want to. And about SDI. Another thing to consider, instead of thinking about who are we going to be fighting against, is the survival of agendas within organizations over time. You know, bureaucracies have you know people who persist, and even when they leave, they still manage to pass on what are their primary interests. It gets taken up by organizations.
+[02:24:51] Caller 41:  
+Yeah. So I just want to. And about SDI. Another thing to consider, instead of thinking about who are we going to be fighting against, is the survival of agendas within organizations over time. You know, bureaucracies have you know people who persist, and even when they leave, they still manage to pass on what are their primary interests. It gets taken up by organizations.
 
 [02:25:17] Art Bell:  
 That's right.
@@ -3184,7 +3196,13 @@ Is that me?
 That's you.
 
 [02:38:08] Caller 43:  
-Great. Okay, two things. First part. Yes. Very interesting. A couple of weeks ago in Colorado, a Boy Scout camp got hit by a bear. Well, everybody went crazy and went out and caught the bear that night.
+Great. Okay, two things. First part.
+
+[02:38:11] Art Bell:  
+Yes.
+
+[02:38:12] Caller 43:  
+Very interesting. A couple of weeks ago in Colorado, a Boy Scout camp got hit by a bear. Well, everybody went crazy and went out and caught the bear that night.
 
 [02:38:23] Art Bell:  
 I think I heard about that.

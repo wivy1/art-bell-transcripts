@@ -332,7 +332,13 @@ Sure.
 Then you've got all this stuff that's available on the internet. I mean, you know, however much is out there in terms of products, goods and services.
 
 [00:36:24] Art Bell:  
-Well, look at this. If what you just described came true, even by 20%, Sean, you would have television- a- broadcast television would cease to exist for all practical purposes because you could deliver high-resolution video and audio to somebody's computer screen. That's right, it would fill the entire screen and would be better resolution than you can get from satellite or anything else right over your phone line. That's to give people some idea of how it would change.
+Well, look at this. If what you just described came true, even by 20%, Sean, you would have television- a- broadcast television would cease to exist for all practical purposes because you could deliver high-resolution video and audio to somebody's computer screen.
+
+[00:36:42] Sean David Morton:  
+That's right.
+
+[00:36:43] Art Bell:  
+It would fill the entire screen and would be better resolution than you can get from satellite or anything else right over your phone line. That's to give people some idea of how it would change.
 
 [00:36:54] Sean David Morton:  
 That's absolutely correct, and you would also then have a DVD player that would then directly connect into it, and of course you could then download movies and do whatever it is you wanted that way. Let me give before I go into the rest of the Nasdaq, let me just give you know, I mean, a couple of I think sort of interesting predictions for what's ahead.
@@ -395,7 +401,13 @@ It might. It might.
 Now-
 
 [00:40:37] Sean David Morton:  
-I'm simultaneously excited and pretty much terrified by a lot of the developments that have happened in biological sciences. Yeah. Well, a lot of these probably won't happen in 2001. I mean, we probably by the year 2002, most likely we'll see. You know, probably the Raelians will try to clone that French race car driver that leads that bizarre.
+I'm simultaneously excited and pretty much terrified by a lot of the developments that have happened in biological sciences. And-
+
+[00:40:43] Art Bell:  
+Yes.
+
+[00:40:45] Sean David Morton:  
+So a lot of these probably won't happen in 2001. I mean, we probably by the year 2002, most likely we'll see. You know, probably the Raelians will try to clone that French race car driver that leads that bizarre.
 
 [00:40:56] Art Bell:  
 Do you hear the interview I did on that?
@@ -1496,7 +1508,31 @@ Waterford and Shires. That's right. To categorize to do it. I might make especia
 Yeah.
 
 [02:21:31] Sean David Morton:  
-We transcribe the tape so that we can go back and refer to it. You know, I'm in all honesty, I try to say, okay, here's all the places where I was right. Here's all the places where I was wrong. I gave my predictions about the election, for example. I was completely wrong about Christine Todd Whitman about the vice presidential candidate. For example, when I say when I said two years ago that I saw it would either be Dianne Feinstein or Lieberman of Connecticut would be the vice presidential candidate, you know, is that a hit or not? I mean, it obviously wasn't Dianne Feinstein, but you know, hitting Joe Lieberman when nobody expected a Jewish vice presidential candidate, that's right. You know, it's a pretty good hit. So, you know, it's all it's you know, close only works in horseshoes, hand grenades, and psychic predictions. So,
+We transcribe the tape so that we can go back and refer to it. You know, I'm in all honesty, I try to say, okay, here's all the places where I was right. Here's all the places where I was wrong. I gave my predictions about the election, for example. I was completely wrong about Christine Todd Whitman about the vice presidential candidate. For example, when I say when I said two years ago that I saw it would either be Dianne Feinstein or Lieberman of Connecticut would be the vice presidential candidate, you know, is that a hit or not?
+
+[02:22:01] Art Bell:  
+Yeah.
+
+[02:22:01] Sean David Morton:  
+I mean, it obviously wasn't Dianne Feinstein,
+
+[02:22:03] Art Bell:  
+Well, that's a hit.
+
+[02:22:03] Sean David Morton:  
+But you know, hitting Joe Lieberman when nobody expected a Jewish vice presidential candidate,
+
+[02:22:07] Art Bell:  
+That's right.
+
+[02:22:08] Sean David Morton:  
+You know, it's a pretty big hit.
+
+[02:22:08] Art Bell:  
+Pretty good, though.
+
+[02:22:09] Sean David Morton:  
+So, you know, it's all it's you know, close only works in horseshoes, hand grenades, and psychic predictions. So,
 
 [02:22:16] Art Bell:  
 Yeah, but when you're dealing with specific predictions of the kind you've been dealing with, 50% is tremendous.
@@ -1565,10 +1601,16 @@ I have always just felt that you know our government may be bad, but they're not
 I mean, I'm not-
 
 [02:26:47] Art Bell:  
-Generating viruses to release into the general population to kill.
+Generating viruses to release into the general population to kill off-
 
 [02:26:51] Sean David Morton:  
-There are people out there who believe that's what's going on. That there are. No, I don't. I don't see that. I can see the only other thing that I can see is that I know that there are mega corporations out there that are obviously not very pleasant that are working hand in hand with the government.
+There are people out there who believe that's what's going on. That there are-
+
+[02:26:54] Art Bell:  
+I know.
+
+[02:26:54] Sean David Morton:  
+I don't. I don't see that. I can see the only other thing that I can see is that I know that there are mega corporations out there that are obviously not very pleasant that are working hand in hand with the government.
 
 [02:27:03] Art Bell:  
 Hold on, Sean. We're at the bottom of the hour. We got a break. We'll be right back. It's a good old tradition, huh?

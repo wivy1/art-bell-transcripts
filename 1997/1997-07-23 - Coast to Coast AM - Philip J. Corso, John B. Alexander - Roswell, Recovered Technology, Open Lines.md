@@ -989,13 +989,13 @@ So you had a full report on the craft they had recovered.
 Yes. Well, as far as I say, as full as it could be in those days from what they saw.
 
 [01:13:49] Art Bell:  
-I understand. So here you had the autopsy reports on the beings, extraterrestrial biological entities, robots, virtually.
+I understand. So here you had the autopsy reports on the beings, extraterrestrial biological entities, robots, virtually, or-
 
 [01:13:59] Philip J. Corso:  
-Yeah, the Sumerians called them Igigis.
+Yeah, the Sumerians called them Igigis. I-G-I-G-I-S.
 
-[01:14:01] Art Bell:  
-I g i s. And then you had a report on the craft itself. Now you said there were no facilities, and what you've told me of the extraterrestrial biological entities, it makes sense. They wouldn't need all that, would they?
+[01:14:04] Art Bell:  
+And then you had a report on the craft itself. Now you said there were no facilities, and what you've told me of the extraterrestrial biological entities, it makes sense. They wouldn't need all that, would they?
 
 [01:14:15] Philip J. Corso:  
 No, they wouldn't. And also, when a general asked me, "What do you think is how do they survive?" Well, I have Tesla's reports. And Tesla, you know, he was the genius, and New York, and then went out to New Mexico. He actually set up his generator right up there at Colorado Springs.
@@ -1304,7 +1304,7 @@ And I said in some of my interviews, leave the government alone; it'll cover its
 I know.
 
 [01:33:03] Philip J. Corso:  
-And I guess it's still going on because I've been attacked. Minor attacks, all nothing of any consequence, and even Whitley Strieber, you know, the man of Communion.
+And I guess it's still going on because I've been attacked. Minor attacks, all nothing of any consequence, and even Whitley Strieber, you know, the man who wrote Communion?
 
 [01:33:17] Art Bell:  
 Yes,

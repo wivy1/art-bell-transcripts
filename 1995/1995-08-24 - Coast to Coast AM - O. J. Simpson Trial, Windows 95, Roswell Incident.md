@@ -2754,10 +2754,10 @@ That's because it is, and the routing of phone calls, but I will say this: of yo
 Oh, thanks, Art.
 
 [02:42:13] Art Bell:  
-You are.
+You're welcome.
 
 [02:42:15] Caller 36:  
-Anyway, am I understandable, or am I much on your end?
+Anyway, am I understandable, or am I mush on your end?
 
 [02:42:19] Art Bell:  
 I understand you. Yes.

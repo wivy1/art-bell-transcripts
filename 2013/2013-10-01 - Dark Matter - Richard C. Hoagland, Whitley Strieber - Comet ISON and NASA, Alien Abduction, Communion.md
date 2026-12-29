@@ -320,10 +320,10 @@ Yes.
 All right. Let's assume that Bill is right, and that this is an artifact left over from a secret space program mission in the 1960s. That's only 50 years.
 
 [00:30:58] Art Bell:  
-All right. I'm pretty sure that would have been an American secret program. Yeah.
+All right. I'm pretty sure that would have been an American secret program, right?
 
 [00:31:01] Richard C. Hoagland:  
-And it would be nice and shiny because there's no oxygen, there's no corrosion, no rusting in a brief period of time on Mars of 50 years. So if this thing is really, really old, which the data says it is, it's got to be much older than anything humans have done in the last 100 years, or the last 1,000 years, or maybe the last 10,000 or 12,000 years. It could be. Here's another possibility: an artifact from a human mission from Earth during the last time there was an ancient high-tech civilization on this planet.
+Yeah. And it would be nice and shiny because there's no oxygen, there's no corrosion, no rusting in a brief period of time on Mars of 50 years. So if this thing is really, really old, which the data says it is, it's got to be much older than anything humans have done in the last 100 years, or the last 1,000 years, or maybe the last 10,000 or 12,000 years. It could be. Here's another possibility: an artifact from a human mission from Earth during the last time there was an ancient high-tech civilization on this planet.
 
 [00:31:43] Art Bell:  
 Well, my guest last night would be all over you for that.
@@ -897,13 +897,31 @@ So the next day, your memories were foggy of what happened.
 They were foggy. I mean, something had gone wrong. I was very clear on that, but I couldn't figure out what it could have been because, you know, Anne had been sleeping right beside me, and there was absolutely nothing wrong. And there was nothing wrong in the house. My child was fine. No one had broken in. Toward the evening, I became frightened. I became terribly frightened, and I'd been basically frightened all fall. I had in October. I had bought a alarm system from Radio Shack and installed it. I was become had become obsessed. I had bought guns. I was marching around the house at night with a shotgun in my hands. I'm in the middle of the woods where you know no crime had been committed since the Indians had been there.
 
 [01:16:57] Art Bell:  
-No, I'd have gun too. I have gun too. Do you have a memory? Do you have a memory of when that needle went into your head? Oh
+No, I'd have a gun too. I'd have a gun too.
+
+[01:16:59] Whitley Strieber:  
+Yeah, well-
+
+[01:17:00] Art Bell:  
+Do you have a memory? Do you have a memory of when that needle went into your head?
 
 [01:17:04] Whitley Strieber:  
-Yeah, I have vivid memories of all of it. But the first thing that happened was the next, not that day, but the day after. First that night, as the night fell, I got very frightened, and I decided that an owl had come into the house. And Anne's sitting right beside me right now. She probably remembers this very well. She's nodding. I said, "I think maybe an owl got in during the night," and she said, "How could an owl get in?" And I realized that was true. I mean, we didn't even have a chimney; we had a wood stove. But you know, an owl's not going to come down the chimney of a wood stove that's lit, and their windows were all shut, so no owl. The night came, and that was terrible. I could not sleep. Finally, I got to sleep, and the next day I'm sitting there working, and I begin to hurt. My rectum starts to hurt. My head starts to hurt, and they're hurting a lot. And I'm aware of the fact at this point, I have been in some way assaulted. I just can't remember it clearly. So I go to the doctor a couple days later, and he goes through the see examines me. He says, "Well, this little thing on your head is probably a spider bite." So it looks like to me. And then he says he looks at me and examines me. He says, "Well, you know, you do know that you've been raped." And I thought, "Holy God, how can this be?" And then I immediately that evening riding driving back up to the country house from the doctor's office in New York, I began to remember that I had been in the woods with a group of people, and I remembered one of them in particular was an old friend. And I don't know if I put this in Communion or not. It's in the new book, Solving the Communion Enigma, because I got it figured out later. And I was, and I remembered him in the woods. So when I got home, I went and looked around in the woods trying to figure out. It was very snowy. I figure out some indication of where I had been or seen him or what. No, no, no, no success. And I began to think, you know, well, he was. He joined. We were college friends. He joined the Central Intelligence Agency. I had heard from him off and on in the over the years, but not much. And I thought to myself, my God. Wait a minute. The Kennedy guy says to me, "I'm they're gunning for me now." This happens. Did somebody come in here and drug me? Is that what happened? And if so, this son of bitch knows about it. So this is the. At this point, I'm also. I start trying to get a hold of him because I had his phone number in his home and can't get it disconnected. I figure it figures, you know, a bastard, and I'm running after. I'm. It's a crime, and at this point, I'd also going down another path. My brother had given me a book about UFOs for Christmas, and I was reading this book, and that got me to talking to Budd Hopkins, who was a huge UFO investigator at the time, and he introduced me. He wanted to hypnotize me, and I said, "Oh no, forget it. If anyone hypnotizes me, it has to be a true professional." So to his credit, he found Dr. Donald Klein, who was the head of the New York State Department of Psychiatry at the time, and had been a forensic hypnotist for years. At that point in his career, he'd solved over 70 cases using memory-based hypnosis. Of course, after Communion came out, there were hundreds of media stories about how hypnosis is this and hypnosis is that. All crap. It works perfectly well forensically. It's worked forensically for years, and it is a perfectly adequate means of recovering lost memories. Okay, that said, one of the best professionals in the world would hypnotize me shortly thereafter. But anyway, getting back to this business with a friend.
+Oh yeah, I have vivid memories of all of it. But the first thing that happened was the next, not that day, but the day after. First that night, as the night fell, I got very frightened, and I decided that an owl had come into the house. And Anne's sitting right beside me right now. She probably remembers this very well. She's nodding. I said, "I think maybe an owl got in during the night," and she said, "How could an owl get in?" And I realized that was true. I mean, we didn't even have a chimney; we had a wood stove. But you know, an owl's not going to come down the chimney of a wood stove that's lit, and their windows were all shut, so no owl. The night came, and that was terrible. I could not sleep. Finally, I got to sleep, and the next day I'm sitting there working, and I begin to hurt. My rectum starts to hurt. My head starts to hurt, and they're hurting a lot. And I'm aware of the fact at this point, I have been in some way assaulted. I just can't remember it clearly. So I go to the doctor a couple days later, and he goes through the see examines me. He says, "Well, this little thing on your head is probably a spider bite." So it looks like to me. And then he says he looks at me and examines me. He says, "Well, you know, you do know that you've been raped." And I thought, "Holy God, how can this be?" And then I immediately that evening riding driving back up to the country house from the doctor's office in New York, I began to remember that I had been in the woods with a group of people, and I remembered one of them in particular was an old friend. And I don't know if I put this in Communion or not. It's in the new book, Solving the Communion Enigma, because I got it figured out later. And I was, and I remembered him in the woods. So when I got home, I went and looked around in the woods trying to figure out. It was very snowy. I figure out some indication of where I had been or seen him or what. No, no, no, no success. And I began to think, you know, well, he was. He joined. We were college friends. He joined the Central Intelligence Agency. I had heard from him off and on in the over the years, but not much. And I thought to myself, my God. Wait a minute. The Kennedy guy says to me, "I'm they're gunning for me now." This happens. Did somebody come in here and drug me? Is that what happened? And if so, this son of bitch knows about it. So this is the. At this point, I'm also. I start trying to get a hold of him because I had his phone number in his home and can't get it disconnected. I figure it figures, you know, a bastard, and I'm running after. I'm. It's a crime, and at this point, I'd also going down another path. My brother had given me a book about UFOs for Christmas, and I was reading this book, and that got me to talking to Budd Hopkins, who was a huge UFO investigator at the time, and he introduced me. He wanted to hypnotize me, and I said, "Oh no, forget it. If anyone hypnotizes me, it has to be a true professional." So to his credit, he found Dr. Donald Klein, who was the head of the New York State Department of Psychiatry at the time, and had been a forensic hypnotist for years. At that point in his career, he'd solved over 70 cases using memory-based hypnosis. Of course, after Communion came out, there were hundreds of media stories about how hypnosis is this and hypnosis is that. All crap. It works perfectly well forensically. It's worked forensically for years, and it is a perfectly adequate means of recovering lost memories. Okay, that said, one of the best professionals in the world would hypnotize me shortly thereafter. But anyway, getting back to this business with a friend.
 
 [01:21:28] Art Bell:  
-Yeah. So far, I fully understand your reaction. Yeah. You know, after that report with the doctor and recognizing this guy, yeah. You go after him hard as you can.
+Yeah. So far, I fully understand your reaction.
+
+[01:21:32] Whitley Strieber:  
+Yeah.
+
+[01:21:33] Art Bell:  
+You know, after that report with the doctor and recognizing this guy, yeah, I'm with you.
+
+[01:21:38] Whitley Strieber:  
+Yeah.
+
+[01:21:39] Art Bell:  
+Go after him hard as you can.
 
 [01:21:42] Whitley Strieber:  
 So I figure I'm sort of meet the doctor. We're kind of laughing up our sleeves at Budd, who's very sincerely believes I've been abducted by aliens. And I have to tell you, I was thinking that you know this guy is a fool, but the doctor is really good. So I got into hypnosis with the doctor, and I remembered things that I regarded as utterly impossible. They were essentially the same things that had been in my mind that had been troubling me because it was like a psychotic break. Okay, I mean it was just bizarre, and I'm having this.
@@ -1047,7 +1065,13 @@ Time, yeah.
 But why did he make the promise to them and to me? Why make a promise you can't keep?
 
 [01:46:36] Art Bell:  
-Well, you know what? When you're making a promise like that, never in a million years do you think it's really going to happen. So you make it easily, and you think you're going to write about. Well, yeah, exactly. Yeah.
+Well, you know what? When you're making a promise like that, never in a million years do you think it's really going to happen. So you make it easily, and you think you're going to write about, well-
+
+[01:46:49] Whitley Strieber:  
+Yeah, exactly.
+
+[01:46:50] Art Bell:  
+Yeah.
 
 [01:46:51] Whitley Strieber:  
 Well, it's like the old Life magazine. I had a friend, Timothy Greenfield-Sanders, who's the first person I ever told this story to. He's a famous photographer in New York, and he decided he wanted to do a story for Life magazine about this. And we traveled all around the country to different places where these people had had experiences. And at the end of it, in Gulf Breeze, Florida, he and Anne and I saw this marvelously beautiful UFO, and so we had this picture and everything for Life Magazine. They had expected us to say we went around and we didn't see a single thing. Ho ho ho! End of story. Instead, we said we not only saw a UFO, we have a picture of it. They wouldn't run it. They wouldn't run the story, and they said, "Well, our audience is very religious, and they won't take kindly to this story now, so we won't run it." And
@@ -1329,7 +1353,7 @@ Yes, during one of these experiences.
 Yeah, I can tell you all about it. I was wide awake.
 
 [02:16:55] Art Bell:  
-Implant in your ear.
+Implant in your ear, correct?
 
 [02:16:56] Whitley Strieber:  
 In May of 1989. That's correct. It says May of eighty of ninety four in.
@@ -1449,7 +1473,13 @@ And what effect to this day? Is there anything that
 It still turns on once the blue moon. Not often.
 
 [02:27:40] Art Bell:  
-It turns on. Yeah. What do you feel or what senses do you...
+It turns on.
+
+[02:27:41] Whitley Strieber:  
+Yeah.
+
+[02:27:42] Art Bell:  
+What do you feel or what senses do you...
 
 [02:27:45] Whitley Strieber:  
 You hear a whining noise in the ear, and a ear turns gets hot and turns bright red.

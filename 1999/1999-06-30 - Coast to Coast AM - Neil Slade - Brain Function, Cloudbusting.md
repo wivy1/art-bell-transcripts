@@ -1252,7 +1252,13 @@ They may have sex for 30 minutes, and from what I know of breeding animals, even
 Okay.
 
 [01:09:50] Neil Slade:  
-But the pleasure response- the actual- the act- the pleasure- see, humans are able to experience a degree of pleasure that the lower mammals are not able to experience.
+But the pleasure response-
+
+[01:09:53] Art Bell:  
+The actual-
+
+[01:09:54] Neil Slade:  
+The act- the pleasure- see, humans are able to experience a degree of pleasure that the lower mammals are not able to experience.
 
 [01:10:04] Art Bell:  
 I've got you.

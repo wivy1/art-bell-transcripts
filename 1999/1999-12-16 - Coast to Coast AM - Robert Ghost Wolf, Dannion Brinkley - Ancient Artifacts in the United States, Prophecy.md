@@ -782,7 +782,13 @@ Without having a near-death experience.
 With the power of that thought, we can change the outcome of what's coming. I mean, it's coming.
 
 [00:36:31] Art Bell:  
-We've been through this with the Hopi. Yep, you brought me the Hopi. We talked to them. They seem to have a somewhat different view. They said you might a you might change it a little, but it's underway and you can't stop it. Yeah.
+We've been through this with the Hopi. Yep, you brought me the Hopi. We talked to them. They seem to have a somewhat different view. They said you might a you might change it a little, but it's underway and it's-
+
+[00:36:45] Robert Ghost Wolf:  
+Can't stop it.
+
+[00:36:45] Art Bell:  
+Yeah.
 
 [00:36:46] Robert Ghost Wolf:  
 It cannot be stopped.

@@ -752,10 +752,16 @@ Question for you: With remote viewing, could you go back now and view these gian
 I did that. They've communicated amongst themselves the idea using these this very very extremely complex. Think of the Goodyear blimp. Instead of projecting an image of a ship and saying with a big X on it, you know, like don't do this, don't eat this, don't bite this, don't grab it with your tentacles. Instead of doing that, they've communicated the experience that was witnessed by another squid, of a squid dying in its attempt to grapple with this new material, and that's why you don't have any more attacks on ships. And they're smart enough to stay the heck away because they understand that that means death, whereas attacking a sperm whale is a doable thing.
 
 [01:01:06] Art Bell:  
-That's kind of cool. Yeah, you know, and then can you discern how far? Well, I mean, you said as intelligent as perhaps you or I on a bad day. Honestly, that I mean, human awareness intelligence level. No, it's different.
+That's kind of cool.
 
-[01:01:25] Edward A. Dames:  
-It's very very different.
+[01:01:08] Edward A. Dames:  
+Yeah.
+
+[01:01:08] Art Bell:  
+You know, and then can you discern how far? Well, I mean, you said as intelligent as perhaps you or I on a bad day. Honestly, that I mean, human awareness, intelligence level, level of intelligence?
+
+[01:01:24] Edward A. Dames:  
+No, it's different, Art. It's very, very different.
 
 [01:01:26] Art Bell:  
 In what way?
@@ -1397,7 +1403,13 @@ Yes.
 And so, do you think the Chinese are down line with that kind of research?
 
 [01:41:56] Edward A. Dames:  
-They're approaching it in a more systematic way, than we in the United States did, and they're moving along. They're moving along. Yeah.
+They're approaching it in a more systematic way, than we in the United States did, and they're moving along. They're moving along.
+
+[01:42:09] Art Bell:  
+Hmm.
+
+[01:42:09] Edward A. Dames:  
+Yeah.
 
 [01:42:10] Art Bell:  
 Well, and our intelligence services, if you're aware of it, Ed, then well, maybe not. Would our intelligence services be aware of how far along the Chinese are with this?

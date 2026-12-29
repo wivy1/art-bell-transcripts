@@ -2900,7 +2900,13 @@ Carlton 120s.
 Carlton 120s.
 
 [02:42:33] Art Bell:  
-Yeah, they're almost not a cigarette in the sense that they have so little tar and nicotine in them, supposedly. That you know, like you know, when every now and then somebody will bum a cigarette from you, or want to, and I'll say sure, and I'll pull out my cigarettes, and they'll say no thanks.
+Yeah, they're almost not a cigarette in the sense that they have so little tar and nicotine in them, supposedly. That you know, like you know, when every now and then somebody will bum a cigarette from you,
+
+[02:42:45] Caller 24 (Josh):  
+Mm-hmm.
+
+[02:42:46] Art Bell:  
+or want to, and I'll say sure, and I'll pull out my cigarettes, and they'll say no thanks.
 
 [02:42:52] Caller 24 (Josh):  
 Really?

@@ -1013,10 +1013,10 @@ That's right. And that number is 800-905-8367.
 I would think, aside from the normal person interested in this sort of thing, that actually law officers and other people who have experienced this kind of thing would want to get the book themselves, just as sort of a catharsis. You know, to know that others have shared this same sort of thing.
 
 [01:14:32] Sue Kovach:  
-There is a feeling of safety in numbers with this type of thing. I did notice that several of the officers they would say, well, how many guys do you have now who are talking about this? They use their names. They're all still working.
+There is a feeling of safety in numbers with this type of thing. I did notice that several of the officers they would say, well, how many guys do you have now who are talking about this? They use their names. They're all still working. Uh-huh. Okay.
 
-[01:14:49] Art Bell:  
-Uh-huh. Okay. That's right. Sure. Safety in numbers. You're exactly right. All right. Hidden Files: Law Enforcement's True Case Stories of the Unexplained and Paranormal. 1-800-905-8367. How much?
+[01:14:51] Art Bell:  
+That's right. Sure. Safety in numbers. You're exactly right. All right. Hidden Files: Law Enforcement's True Case Stories of the Unexplained and Paranormal. 1-800-905-8367. How much?
 
 [01:15:07] Sue Kovach:  
 $14.95.

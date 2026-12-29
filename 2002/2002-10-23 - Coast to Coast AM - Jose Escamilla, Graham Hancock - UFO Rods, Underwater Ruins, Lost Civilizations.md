@@ -771,7 +771,7 @@ So they would be in southern latitudes, and they would be close to the ocean. Th
 So then, even our buildings, our structures, our infrastructures, all across North America, they don't mean much to an ice age.
 
 [01:37:51] Graham Hancock:  
-No, they don't. They don't mean much to an ice age at all. Not at all. And ice age is way beyond all of that. But another point is, and this touches on some of my previous work, is that I do believe that there are quite a number of large-scale structures scattered around the world on land, such as the Great Sphinx, which have been misdated, which actually do belong to an earlier epoch, but which we have found ways to fit into the established picture of the past.
+No, they don't. They don't mean much to an ice age at all. Not at all. An ice age is way beyond all of that. But another point is, and this touches on some of my previous work, is that I do believe that there are quite a number of large-scale structures scattered around the world on land, such as the Great Sphinx, which have been misdated, which actually do belong to an earlier epoch, but which we have found ways to fit into the established picture of the past.
 
 [01:38:24] Art Bell:  
 By the way, since I haven't talked to you since the program, you recall the Fox program.

@@ -410,7 +410,13 @@ Apparently, so.
 Just kidding. Go ahead.
 
 [00:51:37] Neil Slade:  
-And very well respected. We're talking serious filmmakers here, and at one point, Lorne, who's one of the cameramen, got an eye infection, and so they went. They went to the island of Java, and they heard about a physician, a Taoist physician, on the island, right? And that he would. They went to him, so he would cure the eye infection, so they could continue filming, right? So the video is of their visit to this doctor's office. Now the doctor had a reputation, and they had given him the name Dynamo Jack. His name actually does not appear in the film for the simple reason that he is a recluse and he is not looking for publicity.
+And very well respected. We're talking serious filmmakers here.
+
+[00:51:44] Art Bell:  
+Mm-hmm.
+
+[00:51:46] Neil Slade:  
+And at one point, Lorne, who's one of the cameramen, got an eye infection, and so they went. They went to the island of Java, and they heard about a physician, a Taoist physician, on the island, right? And that he would. They went to him, so he would cure the eye infection, so they could continue filming, right? So the video is of their visit to this doctor's office. Now the doctor had a reputation, and they had given him the name Dynamo Jack. His name actually does not appear in the film for the simple reason that he is a recluse and he is not looking for publicity.
 
 [00:52:42] Art Bell:  
 Well, after much, if this is real,

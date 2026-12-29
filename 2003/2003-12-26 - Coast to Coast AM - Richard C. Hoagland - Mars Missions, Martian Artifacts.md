@@ -146,7 +146,13 @@ Because when two-thirds of the very expensive hardware you send to one place goe
 Yeah, yeah. Given a choice between that and what else?
 
 [00:13:57] Richard C. Hoagland:  
-Well, what else is sabotage? What else is humans here on Earth who are desperately trying to keep as long as possible the delay of the day?
+Well, what else is sabotage?
+
+[00:13:59] Art Bell:  
+The-
+
+[00:13:59] Richard C. Hoagland:  
+What else is humans here on Earth who are desperately trying to keep as long as possible the delay of the day?
 
 [00:14:06] Art Bell:  
 Yes. Let us be clear. We know what's there. The great secret cabal.
@@ -1786,8 +1792,8 @@ Yeah, it's coming up on 300 million.
 [01:40:55] Art Bell:  
 Yeah. Okay. 10% of that would be a bunch, right? And they could accomplish a great deal in terms of turning things upside down, governments, religions, institutions.
 
-[01:41:08] Richard C. Hoagland:  
-Look, I think that's a little extreme.
+[01:41:07] Richard C. Hoagland:  
+Yeah, I- Look, I think that's a little extreme.
 
 [01:41:13] Art Bell:  
 Well, of course it is. It's an extreme group, and I'm going by what I've received, Richard. I've had thousands, maybe hundreds of thousands, maybe 1 million emails since I've been doing this show.

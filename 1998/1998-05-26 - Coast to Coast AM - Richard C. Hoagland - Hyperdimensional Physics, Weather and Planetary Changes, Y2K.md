@@ -302,10 +302,22 @@ And that's why you should always go back to your primary sources. I am holding i
 Well, look, I know the Earth has slowed in its rotation.
 
 [00:21:25] Richard C. Hoagland:  
-We're going to get into that.
+We're going to get into that. Yeah.
 
 [00:21:26] Art Bell:  
-Yeah. I've got a report on that by, I think, a tenth of a millisecond. Yep. And it's due to El Nino.
+I've got a report on that
+
+[00:21:28] Richard C. Hoagland:  
+Yep.
+
+[00:21:28] Art Bell:  
+by, I think, a tenth of a millisecond.
+
+[00:21:31] Richard C. Hoagland:  
+Yep.
+
+[00:21:32] Art Bell:  
+And it's due to El Nino, they say.
 
 [00:21:33] Richard C. Hoagland:  
 Well, that's what they're claiming.

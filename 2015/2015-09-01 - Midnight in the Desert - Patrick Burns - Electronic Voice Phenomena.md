@@ -2172,7 +2172,16 @@ Right.
 You know, another approach to that is that you have one person asking questions, and then you have another person who is monitoring with headphones on. So they're not listening to both. You know, they're not listening to the person talk outright, but they're listening to the playback in near real time, and they can say we got a response here.
 
 [02:03:20] Art Bell:  
-Yeah, even then you're listening to something down into the noise, and so it's going to be tough. Yes. By the way, hold this on Ghost Radar Connect. I bought the thing for two bucks. Now I might be sorry I did. It looks like it's for video, and I wanted audio, so ah, that's the way it goes.
+Yeah, even then you're listening to something down into the noise, and so it's going to be tough.
+
+[02:03:20] Patrick Burns:  
+But I have not- I have not had a great deal of success.
+
+[02:03:25] Patrick Burns:  
+Yes.
+
+[02:03:25] Art Bell:  
+By the way, hold this on Ghost Radar Connect. I bought the thing for two bucks. Now I might be sorry I did. It looks like it's for video, and I wanted audio, so ah, that's the way it goes.
 
 [02:03:37] Patrick Burns:  
 Yeah.

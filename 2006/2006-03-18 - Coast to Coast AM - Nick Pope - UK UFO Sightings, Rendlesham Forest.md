@@ -1456,7 +1456,13 @@ Ha ha. And but that's what they said. It was a C-130 on a secret mission, Nick. 
 Well, it's almost as strange as suggesting that the Rendlesham Forest UFO was a lighthouse.
 
 [01:14:05] Art Bell:  
-Yes, and it's those kind of responses by government agencies that make us all so suspicious that they do have knowledge because that's just stupid. I mean, it's just ignorant. It's an ignorant response, Nick. It's embarrassingly ignorant.
+Yes, and it's those kind of responses by government agencies that make us all so suspicious that they do have knowledge because that's just stupid. I mean, it's just ignorant. It's an ignorant response, Nick.
+
+[01:14:24] Nick Pope:  
+Well-
+
+[01:14:24] Art Bell:  
+It's embarrassingly ignorant.
 
 [01:14:25] Nick Pope:  
 I'd better not comment on the specific, but what I can tell you is that I've been trying in Britain to raise awareness of these issues, not just with the public and the media, but within government and the military. And I just had an article published in the Ministry of Defence's magazine called Focus about the UFO project and about the Rendlesham Forest UFO. And one of the things we did is we got published the sketches of the Rendlesham UFO that Jim Penniston made, really to nail the lie that this was lights. It wasn't lights. It was a craft. You know the drawing from the official United States Air Force witness statement makes it quite clear this is a craft right down to symbols seen on the side of it.
@@ -1468,7 +1474,13 @@ Oh no kidding!
 And of course the British government has released under the Freedom of Information Act. Now our Act has only been on the statute book for just over a year, but we've already released the file on the Rendlesham Forest issue, including the fact that the Defence Intelligence Staff assessed the radiation readings taken from the landing site.
 
 [01:15:52] Art Bell:  
-Well, all right. The UFO in the forest - that sounds like it was a big story. The Wimbledon - is it Rendlesham? Wendlesham, thank you.
+Well, all right. The UFO in the forest - that sounds like it was a big story. The Wimbledon - is it?
+
+[01:16:01] Nick Pope:  
+Rendlesham.
+
+[01:16:01] Art Bell:  
+Wendlesham, thank you.
 
 [01:16:02] Nick Pope:  
 The Rendlesham with an R.
