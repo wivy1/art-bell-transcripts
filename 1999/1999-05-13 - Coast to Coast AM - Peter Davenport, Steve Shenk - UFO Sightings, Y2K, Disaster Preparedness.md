@@ -630,7 +630,13 @@ Yes, snatched right out of however deep a shelter you might find.
 There you go.
 
 [00:58:31] Art Bell:  
-In other words, he'd know where you are. That's true. All right, hold on. We're at the bottom of the hour, Steve. Steve Shenk is my guest, and we're going to really move on to the more practical things that we're facing. The weather, a world government - that's good. And of course, Y2K, the big one, Y2K. We're going to ask where we are with Y2K. I'm Art Bell, and this is Coast to Coast AM.
+In other words, he'd know where you are.
+
+[00:58:33] Steve Shenk:  
+That's true.
+
+[00:58:34] Art Bell:  
+All right, hold on. We're at the bottom of the hour, Steve. Steve Shenk is my guest, and we're going to really move on to the more practical things that we're facing. The weather, a world government - that's good. And of course, Y2K, the big one, Y2K. We're going to ask where we are with Y2K. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:59:39] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

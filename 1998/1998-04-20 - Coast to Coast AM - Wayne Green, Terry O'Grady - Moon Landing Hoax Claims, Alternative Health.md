@@ -1497,7 +1497,13 @@ Right?
 Those two meters will go in tandem.
 
 [01:11:18] Art Bell:  
-That I believe is accurate. How far they're separated? That's accurate, I believe. Yes.
+That I believe is accurate.
+
+[01:11:19] Wayne Green:  
+No matter how far they're separated.
+
+[01:11:20] Art Bell:  
+That's accurate, I believe. Yes.
 
 [01:11:22] Wayne Green:  
 Right. Well, the Secret Life of Your Cells by Stone really documents that. And I ran across that by talking to Brian O'Leary and to Cleve Backster and Christopher Bird. And at any rate, we know from the Secret Life of Plants book by Bird and Tompkins that plants are aware of what we're thinking. And

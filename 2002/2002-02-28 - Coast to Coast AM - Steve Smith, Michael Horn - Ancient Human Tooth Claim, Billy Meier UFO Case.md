@@ -482,7 +482,13 @@ All right. Now, what if we could get a picture of the true origins and history o
 Well, it would not surprise me.
 
 [00:43:24] Michael Horn:  
-All right. Well, now we come to the to me the next bump in the road, and that is we're now at an age where we're transitioning out of belief, and we're going to go into knowledge. And the way I've looked at that, especially from the Meier case, here are people that have spoken with Meier ostensibly, just for the sake of argument, let's just say it so. And we're going to find out if we can actually prove that to the satisfaction of your listeners and you. All right. But let's just say that they've been speaking to him for some time. In all these conversations and transcripts, which people can read, they are available. I've never heard them say, never heard them use the words I believe. They seem to state things factually. They either know something or they don't. They will find it out or they can't. And we are in our whole world and in every culture in this world, we cling to various beliefs because in certain areas we don't have knowledge, we don't have right.
+All right. Well, now we come to the to me the next bump in the road, and that is we're now at an age where we're transitioning out of belief, and we're going to go into knowledge. And the way I've looked at that, especially from the Meier case, here are people that have spoken with Meier ostensibly, just for the sake of argument, let's just say it so. And we're going to find out if we can actually prove that to the satisfaction of your listeners and you. All right. But let's just say that they've been speaking to him for some time. In all these conversations and transcripts, which people can read, they are available. I've never heard them say, never heard them use the words I believe. They seem to state things factually. They either know something or they don't. They will find it out or they can't. And we are in our whole world and in every culture in this world, we cling to various beliefs because in certain areas we don't have knowledge. We only have specu-
+
+[00:44:15] Art Bell:  
+That's right.
+
+[00:44:16] Michael Horn:  
+Right?
 
 [00:44:16] Art Bell:  
 That's right.

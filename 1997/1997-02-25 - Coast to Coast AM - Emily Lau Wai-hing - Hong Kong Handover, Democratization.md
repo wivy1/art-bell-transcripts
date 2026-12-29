@@ -1232,7 +1232,7 @@ Right. Right.
 Well, there must be more than one number.
 
 [02:07:08] Caller 13 (Nelson):  
-Anything else is a surcharge that's anywhere between $2 and $6 an hour.
+Right. Anything else is a surcharge that's anywhere between $2 and $6 an hour.
 
 [02:07:13] Art Bell:  
 Uh huh.
@@ -1415,13 +1415,22 @@ Correct. They're gonna. They've got their end then.
 What do you think? What do you think the government would do with the hole?
 
 [02:22:21] Caller 16:  
-Maybe it's part of some type of research they're doing. Maybe it relates in some way to our deficit and our debt.
+Maybe it's part of some type of research they're doing.
+
+[02:22:26] Art Bell:  
+Maybe it relates in some way to our deficit and our debt.
 
 [02:22:31] Caller 16:  
-No, well it could in a way. Yeah.
+No, well it could in a way.
 
-[02:22:34] Art Bell:  
-You know, great big hole deficit. Well, it's like a never-ending hole. There's no question about that. West of the Rockies, you're on the air. Good morning.
+[02:22:33] Art Bell:  
+Yeah.
+
+[02:22:34] Caller 16:  
+You know, great big hole, deficit.
+
+[02:22:37] Art Bell:  
+Well, it's like a never-ending hole. There's no question about that. West of the Rockies, you're on the air. Good morning.
 
 [02:22:44] Caller 17 (Jason):  
 Hello, Art.
@@ -1628,10 +1637,10 @@ Speaking of things that could be cloned.
 Oh, you know, do I have to have my own clone, or can I have somebody else's?
 
 [02:28:37] Art Bell:  
-I suppose, like cattle, there would be theft of clones and all that sort of thing, and clone rustling and. Yeah.
+I suppose, like cattle, there would be theft of clones and all that sort of thing, and clone rustling and-
 
-[02:28:46] Caller 20:  
-Hey, you know how you laughed at Ramona when she hurt her toe?
+[02:28:45] Caller 20:  
+Yeah. Hey, you know how you laughed at Ramona when she hurt her toe?
 
 [02:28:49] Art Bell:  
 Yeah, it was a terrible thing, but it's the truth. I know.

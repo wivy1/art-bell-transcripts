@@ -481,13 +481,31 @@ I'm doing.
 Good. Glad to hear it. I was wondering if you've ever heard back from
 
 [00:38:53] Art Bell:  
-Who's the alternative? What's that? I said it beats the alternative.
+Beats the alternative.
+
+[00:38:53] Caller 4 (Wade):  
+What was his name?
+
+[00:38:55] Art Bell:  
+Who? Who?
+
+[00:38:56] Caller 4 (Wade):  
+What's that?
+
+[00:38:56] Art Bell:  
+I said it beats the alternative.
 
 [00:38:58] Caller 4 (Wade):  
 Yeah, that's for sure. Like my alternative today, I got to go to the dentist, so I'm sure you're doing a lot better than I am.
 
 [00:39:07] Art Bell:  
-Going to the dentist. Yes, go ahead. I'm sorry.
+Going to the dentist.
+
+[00:39:07] Caller 4 (Wade):  
+Doctor Woods-
+
+[00:39:08] Art Bell:  
+Yes, go ahead. I'm sorry.
 
 [00:39:10] Caller 4 (Wade):  
 Sorry, yeah, Doctor Woods is that his name that was up here in Seattle? Have you heard back from him at all, or anything about that story recently?

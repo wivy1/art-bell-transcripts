@@ -104,7 +104,13 @@ But reincarnation.
 Yeah.
 
 [00:25:49] Art Bell:  
-What do you think about reincarnation? First of all. Wow. Only, in other words, the people that could call would only be ones who are consciously aware that they have been reincarnated.
+What do you think about reincarnation, first of all?
+
+[00:25:53] Caller 1:  
+Um, wow.
+
+[00:25:56] Art Bell:  
+Only, in other words, the people that could call would only be ones who are consciously aware that they have been reincarnated.
 
 [00:26:02] Caller 1:  
 Correct, because they have, you know, people go under hypnosis, and they have, you know, basically come back as, or have seen themselves as soldiers.
@@ -656,7 +662,13 @@ Jesus is now one of his closest associates, as advanced. What you mentioned earl
 Well, what would you say to Christians who await the return of Christ?
 
 [00:55:45] Benjamin Creme:  
-Well, they are right. They are awaiting the return of Christ. The Buddhists call him Maitreya Buddha, foretold to come now by Gautama Buddha, who said at this time would come into the world another great teacher, a Buddha like himself, by name Maitreya, who from his great spiritual stature would galvanize and inspire humanity to create a brilliant golden civilization based upon righteousness and truth.
+Well, they are right. They are awaiting the return of Christ. The Buddhists call him Maitreya Buddha, foretold to come now by Gautama Buddha, who said at this time would come into the world another great teacher, a Buddha like himself, by name Maitreya, who from his great spiritual stature would galvanize and inspire humanity to create a brilliant golden civilization
+
+[00:56:11] Art Bell:  
+There's also-
+
+[00:56:11] Benjamin Creme:  
+based, as he put it, on righteousness and truth.
 
 [00:56:13] Art Bell:  
 Benjamin, there's also one coming who might be called Maitreya, is going to be the Antichrist, and there are many I bet who believe that what you're talking about may be the emergence or the appearance of the Antichrist. So we'll ask you about that when we get back. And also, it is true that you believe Maitreya, as you call him, is here on Earth right now, correct?
@@ -2378,7 +2390,13 @@ I have. I'm not a geologist or anything.
 Caliche is like steel. I mean, it's really just like steel.
 
 [02:35:16] Caller 24 (Hans):  
-Which is why you guys do a lot of flooding and that sort of thing. Water doesn't go in, and digging into it is a pain, if nothing else. I wanted to call you, though. You had a woman on before you went to the break that was from this area and was saying that we never have earthquakes, tornadoes here. Yeah. And she is actually very wrong. We have in the past.
+Which is why you guys do a lot of flooding and that sort of thing. Water doesn't go in, and digging into it is a pain, if nothing else. I wanted to call you, though. You had a woman on before you went to the break that was from this area and was saying that we never have earthquakes, tornadoes here.
+
+[02:35:33] Art Bell:  
+Yeah.
+
+[02:35:34] Caller 24 (Hans):  
+And she is actually very wrong. We have in the past.
 
 [02:35:38] Art Bell:  
 You're not exactly what I would call Tornado Alley.
@@ -2825,7 +2843,7 @@ Well,
 I mean, they're both doing it. Everybody's buying votes.
 
 [02:53:40] Caller 28:  
-Well, they're the Republicans, in my mind, and the Democrats. I don't even know if you can really divide it up, but they're both. They're buying. They're basically for welfare for the rich for the working.
+Well, they're the Republicans, in my mind, and the Democrats. I don't even know if you can really divide it up, but they're both. They're buying. They're basically for welfare for the rich, for the, for the corporate welfare.
 
 [02:53:51] Art Bell:  
 The entire sir. The entire. That's why I finally gave up on the Republican Party because the entire system is oriented toward buying votes, one way or the other. Largesse, distributed to those who have realized they can get it.
@@ -3061,8 +3079,20 @@ Great friends, huh?
 [03:00:07] Caller 30 (Jeffrey):  
 Quite interesting stuff. Yeah, I've got.
 
-[03:00:09] Art Bell:  
-I wonder if I'd be on that list. They would have to take over broadcasting, right? Lord, I hope not. You're providing an incredible service here. Listen, can you hold during the break? Please. Okay, stand by. We'll be right back. From the High Desert, this is Coast to Coast AM.
+[03:00:11] Art Bell:  
+I wonder if I'd be on that list. They would have to take over broadcasting, right?
+
+[03:00:14] Caller 30 (Jeffrey):  
+Oh Lord, I hope not. You're providing an incredible service here.
+
+[03:00:17] Art Bell:  
+Listen, can you hold during the break?
+
+[03:00:19] Caller 30 (Jeffrey):  
+Please.
+
+[03:00:19] Art Bell:  
+Okay, stand by. We'll be right back. From the High Desert, this is Coast to Coast AM.
 
 [03:03:02] Art Bell:  
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Well, all right, from Terence the following: "Art, the eye of the needle is a place, a narrow passage where a camel can get through and barely get through loaded. Hence, a rich man like yourself, quite a presumption on your part, I must add, can get to heaven, but it's a rough passage." Thanks, Terence. Who says I'm rich? Besides, what is rich? Really not rich. First-time caller line, you're back on the air.

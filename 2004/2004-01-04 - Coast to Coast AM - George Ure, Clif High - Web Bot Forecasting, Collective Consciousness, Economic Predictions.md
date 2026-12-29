@@ -1121,7 +1121,7 @@ Okay, so at some point, in other words, I can see how this project began as a pu
 That was the goal. Correct. Individual stock.
 
 [00:58:25] Art Bell:  
-Do and so that's plenty of motivation to be writing the kind of software that you guys are dealing with. However, what you seem to have run into in the process is something a lot bigger than that. Am I grasping this correctly?
+Might do. And so that's plenty of motivation to be writing the kind of software that you guys are dealing with. However, what you seem to have run into in the process is something a lot bigger than that. Am I grasping this correctly?
 
 [00:58:39] George Ure:  
 You're getting it.
@@ -2132,7 +2132,13 @@ All right. Well, yeah. Speaking of that, you're on a national radio program righ
 I wish we had a whopper to make. Yeah,
 
 [02:12:52] George Ure:  
-The run that Clif just did. Yes. One interpretation of the run that was just posted this afternoon was that, or let's see, this afternoon East Coast time, this morning West Coast time.
+The run that Clif just did.
+
+[02:12:56] Art Bell:  
+Yes.
+
+[02:12:57] George Ure:  
+One interpretation of the run that was just posted this afternoon was that, or let's see, this afternoon East Coast time, this morning West Coast time.
 
 [02:13:08] Art Bell:  
 Yes.

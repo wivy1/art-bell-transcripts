@@ -358,7 +358,13 @@ Yep. Because you see, asks also the question of disease. Some people, for instan
 Yes.
 
 [00:18:49] Malachi Martin:  
-And Tourette's syndrome just has a lot of the behaviourisms of possessed people, but it's not possession. And then there's Huntington's chorea, and then there are forms of schizophrenia, phases of schizophrenia. Yes. There are schizophrenia, but not possession. And then, by the way, there are forms of possession that are very like schizophrenia, and the demon hides behind the schizophrenic manifestations.
+And Tourette's syndrome just has a lot of the behaviourisms of possessed people, but it's not possession. And then there's Huntington's chorea, and then there are forms of schizophrenia, phases of schizophrenia. There are-
+
+[00:19:05] Art Bell:  
+Yes.
+
+[00:19:06] Malachi Martin:  
+Schizophrenia, but not possession. And then, by the way, there are forms of possession that are very like schizophrenia, and the demon hides behind the schizophrenic manifestations.
 
 [00:19:19] Art Bell:  
 Oh, that's even worse.
@@ -766,10 +772,16 @@ They let themselves in for it.
 Yes, they did. They made mistakes. They made errors, and they have to pay for it. And they are paying for it. Thank God. And they are doing penance, and they're taking good direction. But they have to liquidate, and those may sound funny to you-not funny, but may sound peculiar to you. I keep saying to them, "Look, it's far better that you liquidate here your guilt than that you do it in purgatory."
 
 [00:48:48] Art Bell:  
-You liquidate here your?
+How do you liquidate here your, your-
 
 [00:48:51] Malachi Martin:  
-I this that if in this life you get suffering, either physical and mental suffering. Yes. I don't believe in such thing as physical suffering without mental suffering. But anyway, if you do that and you have the grace of God, and you offer it up in union, but this is Catholicism, in union with the pains of Jesus, the Saviour, whose pains did save us, then you do merit to liquidate the punishment due to your sins.
+I this that if in this life you get suffering, either physical, physical and mental suffering.
+
+[00:49:01] Art Bell:  
+Yes.
+
+[00:49:02] Malachi Martin:  
+I don't believe in such thing as physical suffering without mental suffering. But anyway, if you do that and you have the grace of God, and you offer it up in union, but this is Catholicism, in union with the pains of Jesus, the Saviour, whose pains did save us, then you do merit to liquidate the punishment due to your sins.
 
 [00:49:29] Art Bell:  
 Penance, actual suffering, mental and physical.
@@ -1732,10 +1744,16 @@ I'm. My name is Alex, and I'm calling from El Paso, Texas.
 Yes, Alex.
 
 [01:37:43] Caller 4 (Alex):  
-Hey. Yes, Father Martin. I am feeling that my a good friend of mine, his son, I think, may be possessed. Ah. And he, what he does is he draws very, very strange drawings on his wall, and he talks to them. He draws very, very ugly pictures of certain strange things, and I have a. Now I may sound like kind of crazy by saying this.
+Hey. Yes, Father Martin. I am feeling that my a good friend of mine, his son, I think, may be possessed.
+
+[01:37:50] Malachi Martin:  
+Ah.
+
+[01:37:51] Caller 4 (Alex):  
+And he, what he does is he draws very, very strange drawings on his wall, and he talks to them. He draws very, very ugly pictures of certain strange things, and I have a. Now I may sound like kind of crazy by saying this.
 
 [01:38:08] Malachi Martin:  
-No, he doesn't sound crazy at all. What age is the boy?
+No, you don't sound crazy at all. What age is the boy?
 
 [01:38:11] Caller 4 (Alex):  
 He's about 10.
@@ -2530,7 +2548,13 @@ Hi, this is Paul in Denver.
 Hello, Paul.
 
 [02:05:11] Caller 10 (Paul):  
-Father Martin, I have two short related questions, sir, concerning your comments about hypnosis. Yes. If someone is pursuing or is not pursuing metaphysical goals or satanic goals,
+Father Martin, I have two short related questions, sir, concerning your comments about hypnosis.
+
+[02:05:18] Malachi Martin:  
+Yes.
+
+[02:05:19] Caller 10 (Paul):  
+If someone is pursuing or is not pursuing metaphysical goals or satanic goals,
 
 [02:05:25] Malachi Martin:  
 Yes,

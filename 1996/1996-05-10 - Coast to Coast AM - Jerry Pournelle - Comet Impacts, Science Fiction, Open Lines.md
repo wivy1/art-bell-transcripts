@@ -1367,13 +1367,25 @@ Hello.
 Hello.
 
 [01:29:40] Art Bell:  
-Hello. Hello. Hello.
+Hello.
+
+[01:29:41] Caller 9:  
+Hello.
+
+[01:29:41] Art Bell:  
+Hello. Hello.
 
 [01:29:42] Caller 9:  
 Hi.
 
 [01:29:43] Art Bell:  
-Turn your radio off. Hello. You've got 3 seconds to be intelligent. One, two, three. East of the Rockies, you're on the air.
+Turn your radio off.
+
+[01:29:45] Caller 9:  
+Hello.
+
+[01:29:46] Art Bell:  
+You've got 3 seconds to be intelligent. One, two, three. East of the Rockies, you're on the air.
 
 [01:29:51] Caller 10:  
 Art.
@@ -1457,7 +1469,19 @@ Yes, sir.
 And I was wondering where, at in Oregon, has the chupacabra been located at?
 
 [01:31:53] Art Bell:  
-I'm sorry, I don't have the reports about Oregon. I know of them, but yes, it is up there. You know, why don't you just where are you? You're in Portland. Yes. Well, I would imagine you're in the city. Yes, sir. Well, then you're probably safe.
+I'm sorry, I don't have the reports about Oregon. I know of them, but yes, it is up there. You know, why don't you just- Where are you? You're in Portland?
+
+[01:32:03] Caller 11:  
+Yes.
+
+[01:32:04] Art Bell:  
+Well, I would imagine- You're in the city?
+
+[01:32:06] Caller 11:  
+Yes, sir.
+
+[01:32:07] Art Bell:  
+Well, then you're probably safe.
 
 [01:32:09] Caller 11:  
 Oh, yeah. I'm not going to go out and look for it or anything. I was just wondering.

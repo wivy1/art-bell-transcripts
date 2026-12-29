@@ -132,7 +132,7 @@ Yeah.
 And so if you're watching something and you suddenly get an almost irrepressible urge to do something or consume something or something, then that's what it might be.
 
 [00:28:10] Caller 1:  
-To do something against what you ordinarily feel like doing, if you notice that, I would record that, or if you already have a recording that you feel might be inducing you to do things that you don't want to do, play the recording for a few minutes, then play it for a few minutes longer, and see if it's inducing you. Any you play that recording, to have that kind of feeling that you don't want to have. If it does do that, you have someone who's trying to surreptitiously influence you.
+To do something against what you ordinarily feel like doing, if you notice that, I would record that, or if you already have a recording that you feel might be inducing you to do things that you don't want to do, play the recording for a few minutes, then play it for a few minutes longer, and see if it's inducing you, any time you play that recording, to have that kind of feeling that you don't want to have. If it does do that, you have someone who's trying to surreptitiously influence you.
 
 [00:28:39] Art Bell:  
 Ooh, how insidious is that? Anyway, so but you're on the side then of the content providers, basically.

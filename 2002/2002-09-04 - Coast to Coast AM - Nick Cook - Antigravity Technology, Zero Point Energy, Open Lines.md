@@ -53,10 +53,22 @@ Okay.
 And I was wondering, did you see the aurora borealis last night?
 
 [00:30:42] Art Bell:  
-Ah, no, but I was on shortwave last night, and so I know all about the Aurora Borealis. I know if you go to my website, on the left-hand side when you first get on the website, on the bottom where it says Home, if you click on Active, it will show you the charts, and then you can go down to something called Today's Space Weather. Click on that, and go almost down to the bottom of that one. I know this sounds complicated, but then you can click on something called Auroral Activity Estimates, and it's right now at activity level 7, which is extremely high. Last night, it was at activity level 10, and I looked at that, and I got on shortwave, and everybody had a polar flutter, you know, to their signal. Oh, it was really eerie, really eerie, and you could see when you look at the estimates here. It shows a picture of the globe, and it shows how far down in red, and then yellow and blue, how far down the aurora is coming. And it was clear that across the whole northern part of the U.S., we were getting slammed with aurora. And so I was sitting here. We, I, we didn't see it this far south, but I was sitting here thinking, God, I wish I was up north. I used to live in Anchorage, and what a show they must be getting.
+Ah, no, but I was on shortwave last night, and so I know all about the Aurora Borealis. I know if you go to my website, on the left-hand side when you first get on the website, on the bottom where it says Home, if you click on Active, it will show you the charts, and then you can go down to something called Today's Space Weather. Click on that, and go almost down to the bottom of that one. I know this sounds complicated, but then you can click on something called Auroral Activity Estimates, and it's right now at activity level 7, which is extremely high. Last night, it was at activity level 10, and I looked at that, and I got on shortwave, and everybody had a polar flutter, you know, to their signal. Oh, it was really eerie, really eerie, and you could see when you look at the estimates here. It shows a picture of the globe, and it shows how far down in red, and then yellow and blue, how far down the aurora is coming. And it was clear that across the whole northern part of the U.S., we were getting slammed with aurora. And so I was sitting here. We, I, we didn't see it this far south, but I was sitting here thinking, God, I wish I was up north. I used to live in Anchorage, and what a show they must be getting. Did you-
 
 [00:31:58] Caller 1 (Reba):  
-Oh, it was really a show last night. What were they? It was pulsating up in the sky, but it was higher. The only time I saw it as high was a couple of years ago, and it was. But we don't. We're so close to it, we don't get the color, and so I thought, boy, I'll bet people down south of us is they're really getting a show because the sky was clear, and it was just spectacular.
+Oh, it was really a show last night.
+
+[00:32:00] Art Bell:  
+What were the- what-
+
+[00:32:01] Caller 1 (Reba):  
+But it was pulsating
+
+[00:32:02] Art Bell:  
+Yep.
+
+[00:32:03] Caller 1 (Reba):  
+up in the sky, but it was higher. The only time I saw it as high was a couple of years ago, and it was. But we don't. We're so close to it, we don't get the color, and so I thought, boy, I'll bet people down south of us is they're really getting a show because the sky was clear, and it was just spectacular.
 
 [00:32:23] Art Bell:  
 So it was all white.
@@ -83,10 +95,22 @@ What we're having is a lot of full halo coronal discharges from the sun, and tha
 Uh huh. And could you ask the what is the gentleman's name you're having on this tonight?
 
 [00:33:24] Art Bell:  
-Oh, from Jane's? Nick. Nick Cook.
+Oh, from Jane's? Nick Cook.
+
+[00:33:25] Caller 1 (Reba):  
+Jane's.
+
+[00:33:26] Art Bell:  
+Nick Cook.
 
 [00:33:27] Caller 1 (Reba):  
-Oh, Nick Cook. Yeah. Could you? I am curious to find out. In 1995, when we moved here, I and my daughter were coming back from town. We live about 7 miles south southwest of Colville, and we saw a white. Well, it wasn't white, but it wasn't blue either. It was a chrome, I guess I'd call it. And there was no light coming from it, no light going, you know, up or down. It was just this big globe, a big ball, and it must have been about I don't know, maybe 4 or 5 miles from our location.
+Oh, Nick Cook.
+
+[00:33:27] Art Bell:  
+Yeah.
+
+[00:33:28] Caller 1 (Reba):  
+Could you- I am curious to find out. In 1995, when we moved here, I and my daughter were coming back from town. We live about 7 miles south southwest of Colville, and we saw a white. Well, it wasn't white, but it wasn't blue either. It was a chrome, I guess I'd call it. And there was no light coming from it, no light going, you know, up or down. It was just this big globe, a big ball, and it must have been about I don't know, maybe 4 or 5 miles from our location.
 
 [00:34:06] Art Bell:  
 Yeah.
@@ -335,7 +359,19 @@ Well, if the door is left open, if the door is closed, I mean, in this business,
 Yeah, sure. I don't know. Yeah, but I mean, if the door, I mean, like if the door is there, it's like you try the doorknob, right?
 
 [00:51:58] Nick Cook:  
-Right. Absolutely. And the great thing about Jane's is that you know when you turn that doorknob, people are not really very resistant to it on the other side because it does have such a wonderful reputation. It is this great magazine to write for. Luckily, it is known throughout the world. I mean, I've been in some really obscure parts of the world where you know you say Jane's, and it is like a passport. Oh, yeah. Sure. You walk in, and it doesn't matter whether you're talking to someone in China, Russia, the States, anywhere, it is it gives you that kind of access, which is terrific.
+Right. Absolutely. And the great thing about Jane's is that you know when you turn that doorknob, people are not really very resistant to it on the other side because it does have such a wonderful reputation. It is this great magazine to write for. Luckily, it is known throughout the world. I mean, I've been in some really obscure parts of the world where you know you say Jane's, and it is like a passport.
+
+[00:52:25] Art Bell:  
+Oh, yeah. Sure.
+
+[00:52:26] Nick Cook:  
+You walk in,
+
+[00:52:26] Art Bell:  
+Oh, sure.
+
+[00:52:27] Nick Cook:  
+and it doesn't matter whether you're talking to someone in China, Russia, the States, anywhere, it is it gives you that kind of access, which is terrific.
 
 [00:52:37] Art Bell:  
 All right. Tonight on my website, even though we've wiped out the poor guy's website, we found this website, Nick, with these Russian high-quality photographs of Area 51, which is, by the way, I'm in Pahrump, Nevada, adjacent to Area 51. I've lived near Area 51 now for I don't know, better part of 15 years.

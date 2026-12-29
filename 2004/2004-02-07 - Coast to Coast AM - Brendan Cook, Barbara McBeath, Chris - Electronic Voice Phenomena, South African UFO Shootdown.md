@@ -263,10 +263,22 @@ Okay, well-
 Only what happens with the South African- I don't know if the world knows that South Africa is normally is the third wor- weapons manufacturer in the world. It's the third biggest in the world.
 
 [00:13:52] Art Bell:  
-Yeah, it's right up there, no question about it. Yeah. So he dove his plane and used a laser against this. Did he describe the form of this thing? Could he see? He did.
+Yeah, it's right up there, no question about it.
 
-[00:14:04] Chris:  
-He said this thing is round, man. It's got no wings and stuff like that. And you must remember, we're not speaking English. We're speaking our home language, which is either Dutch or Afrikaans.
+[00:13:54] Chris:  
+It's right up there.
+
+[00:13:55] Art Bell:  
+Yeah.
+
+[00:13:56] Chris:  
+And-
+
+[00:13:56] Art Bell:  
+So he, he dove his plane and used a laser against this. Did he describe the form of this thing? Could he see?
+
+[00:14:03] Chris:  
+Yes, he did. He, he said this thing is round, man. It's got no wings and stuff like that. And you must remember, we're not speaking English. We're speaking our home language, which is either Dutch or Afrikaans.
 
 [00:14:15] Art Bell:  
 Do you recall at what speed he estimated it?
@@ -1511,7 +1523,13 @@ Subscribe to the After Dark Newsletter and reserve your free CD of Art Bell and 
 Brendan Cook and Barbara McBeath, the GIS, the Ghost Investigators Society, are here. They do recordings from the other side, mostly graveyards, prisons, that sort of thing. By their choice, that's where they go, and they definitely get them. We've had a couple of Indian voices, and I can't make heads or tails of it. But maybe one of you out there will. In the meantime, we're about to get into some voices that you will be able to understand. Voices not from this side. I think it's very important that all of you know. Over the years, we have encouraged the audience to do this themselves, to take tape recorders or then later some sort of digital recording device into cemeteries, into different areas where you think there might be a presence, and try it yourself. And I've got to tell you, a personal, honest observation here, that I don't know. You know, there's millions of you out there, right? So a portion of 1% is going to do it. You know, they're going to try it themselves. And I'm telling you, I have had over the years hundreds and hundreds of emails from people who have tried it and it worked. They got EVPs and scared the hell out of themselves. And I'm sure that you two get emails just like that, don't you?
 
 [01:29:07] Brendan Cook:  
-Oh, of course, yes. In fact, the last voice we're going to play on your show tonight is a voice that was sent in from a lady who had started doing this, trying to prove us wrong.
+Oh, of course, yes. In fact, the last voice we're going to play on your show tonight is a voice that was sent in from a lady who
+
+[01:29:16] Art Bell:  
+There you are.
+
+[01:29:16] Brendan Cook:  
+had started doing this, trying to prove us wrong.
 
 [01:29:20] Art Bell:  
 There you are. Yes, I know.
@@ -3058,11 +3076,11 @@ Fire away.
 [02:49:07] Caller 6 (Alan):  
 What happens is I go out to the plots. Yes, that does work, and I don't need a radio on, and I get voices. But when I'm in my house, I have to turn a radio on, and I still do EVPs from my own house. Have they ever heard of any such thing?
 
-[02:49:24] Art Bell:  
-Could you repeat that last part?
+[02:49:24] Brendan Cook:  
+Could you repeat that last part? You-
 
 [02:49:26] Caller 6 (Alan):  
-You. I come home.
+I come home.
 
 [02:49:27] Art Bell:  
 For one thing, turn your radio off, sir. Yeah, that's always like a thing to do before you get on the air. Turn it off.

@@ -1261,7 +1261,13 @@ How much, even now, Dale, is there with regard to that program that if you talke
 [01:37:59] Dale Graff:  
 Oh, I think there's quite a few, a boxfuls of data that still have some high classified labels on it, and that I'm sure has to do with places and people and that type of thing. I would never talk about stuff like that, but I can certainly talk about those things that already have been kicked around and some of the open research that we did over the years, starting from you know the early '70s. We made every effort possible to get a lot of that released as we went along into the open research.
 
-[01:38:28] Art Bell:  
+[01:38:29] Art Bell:  
+When this-
+
+[01:38:29] Dale Graff:  
+So there's a lot out there.
+
+[01:38:30] Art Bell:  
 When this report somehow got out, were you surprised or shocked, or did you expect it?
 
 [01:38:39] Dale Graff:  
@@ -1451,13 +1457,19 @@ Element Books.
 Where can people get it?
 
 [01:57:10] Dale Graff:  
-Right now, it's in most of the bookstores that I've seen or heard about. But they're also on the website that I have. There are ways of contacting and getting the book. So there are ways of getting the book right now. But be coming into the bookstores.
+Right now, it's in most of the bookstores that I've seen or heard about. But they're also on the website that I have. There are ways of contacting and getting the book. So there are ways of getting the book right now.
+
+[01:57:24] Art Bell:  
+But B. Dal-
+
+[01:57:24] Dale Graff:  
+Now coming into the bookstores.
 
 [01:57:25] Art Bell:  
 B. Dalton, all the big bookstores.
 
 [01:57:27] Dale Graff:  
-I'm sure it's creeping into those bookstores right now. Most of the big Barnes and Noble is carrying it pretty widely.
+Yeah, I'm sure it's creeping into those bookstores right now. Most of the big Barnes and Noble is carrying it pretty widely.
 
 [01:57:35] Art Bell:  
 Well, give it your best shot. Tracks in the Psychic Wilderness. What is in that book? Is it the history of?

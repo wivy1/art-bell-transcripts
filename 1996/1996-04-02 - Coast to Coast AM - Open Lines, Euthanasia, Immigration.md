@@ -1008,13 +1008,13 @@ All right, then my address is Art Bell, Post Office Box, four seven five five, i
 I've been by it.
 
 [01:07:28] Art Bell:  
-Oh, you have? All right. Four
+Oh, you have? All right. It's-
 
 [01:07:29] Caller 12 (Virginia):  
-Seven five
+Four seven five five?
 
 [01:07:30] Art Bell:  
-Five. Forty-seven fifty-five, Pahrump, Nevada, P-A-H-R-U-M-P, Nevada, zip code eight nine zero four one.
+Forty-seven fifty-five, Pahrump, Nevada, P-A-H-R-U-M-P, Nevada, zip code eight nine zero four one.
 
 [01:07:38] Caller 12 (Virginia):  
 Eight nine zero four one.
@@ -1171,7 +1171,13 @@ Well, that's what I'm saying. It doesn't make sense.
 Well, maybe maybe it's a new ice age.
 
 [01:13:14] Caller 14:  
-Well, that's not really what they're throwing out there. I wanted to ask you one more question, Art. Have you changed your mind? I don't know if you recall talking to me, but have you changed your mind on Iron Mountain or Behold the Pale Horse yet?
+Well, that's not really what they're throwing out there. I wanted to ask you one more question, Art.
+
+[01:13:19] Art Bell:  
+Yeah.
+
+[01:13:19] Caller 14:  
+Have you changed your mind? I don't know if you recall talking to me, but have you changed your mind on Iron Mountain or Behold the Pale Horse yet?
 
 [01:13:27] Art Bell:  
 No.
@@ -3170,7 +3176,13 @@ The devil.
 The devil. I was going to call in and say that until Bryn Marie got got in ahead of me there.
 
 [03:17:50] Art Bell:  
-Then he called us. He called us with some level of telephone technology. That's right. And then he was distributed throughout the world by the internet. He's probably bashing his head against the blank stone wall right now.
+Then he called us. He called us with some level of telephone technology.
+
+[03:17:55] Caller 39 (Steve):  
+That's right.
+
+[03:17:55] Art Bell:  
+And then he was distributed throughout the world by the internet. He's probably bashing his head against the blank stone wall right now.
 
 [03:18:03] Caller 39 (Steve):  
 That's right. If God would have wanted us to talk all over the world, he would have given us a cup and a string attached to our mouth.

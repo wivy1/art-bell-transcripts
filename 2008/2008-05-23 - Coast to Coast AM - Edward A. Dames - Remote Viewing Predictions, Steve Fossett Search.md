@@ -1225,8 +1225,11 @@ Oh, okay. Well, you might, maybe you can get your students together and kind of 
 [02:07:22] Edward A. Dames:  
 Okay.
 
+[02:07:22] Caller 7 (DJ):  
+Thank you.
+
 [02:07:22] Art Bell:  
-Thank you. All right. All right. Thank you very very much for the call and take care. Remember, I think that a lot of people don't properly understand remote viewing, and they think that you're like a psychic and you can instantly look at anything at all.
+All right. All right. Thank you very very much for the call and take care. Remember, I think, Ed, that a lot of people don't properly understand remote viewing, and they think that you're like a psychic and you can instantly look at anything at all.
 
 [02:07:39] Edward A. Dames:  
 The best way, best thing for them to do is I teach on the web for free. That's where I am most of the day when I'm not in the field. So `learnrv.com`. Go there and go to forums, and in the forums are all of my students and professionals and myself, and that's the best place for them to learn more about it.

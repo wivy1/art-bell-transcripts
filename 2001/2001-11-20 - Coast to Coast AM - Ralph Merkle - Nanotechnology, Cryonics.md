@@ -1147,7 +1147,7 @@ But certainly, one of the things-how do I put it? We're looking at new technolog
 But you would not deny what I
 
 [01:19:11] Ralph Merkle:  
-Developed gunpowder. They were-
+When people first developed gunpowder, they were quite concerned.
 
 [01:19:13] Art Bell:  
 Yeah, I know. You wouldn't deny that what I just said may be possible in a future nanotechnological world, would you? You could target people of certain ethnicity and virtually have a nanotechnological genocidal feast.

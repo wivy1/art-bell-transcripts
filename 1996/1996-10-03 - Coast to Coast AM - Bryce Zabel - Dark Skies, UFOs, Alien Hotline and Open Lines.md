@@ -41,7 +41,13 @@ So it is going to deal with all of those things. Well, it's already really dealt
 Well, we, you know, I mean, I think we planted a lot of seeds in our pilot and our first episode, and you know, hopefully that we'll have a very long run on NBC. In which case, we'll have time to harvest a lot of those concepts. Obviously, with crop circles, we probably raised more questions about what the crop circle was really about than we answered. But on the other hand, it sure made for a very-I don't think I've seen a crop circle in a-I don't think I've seen a crop circle on a television series, and maybe not even in a film yet.
 
 [00:07:44] Art Bell:  
-Actually, I think you're right, Bryce. Hold on one second. I want to remind the audience of something. We're going to get into a lot of interesting areas, obviously here. And what I would like to do is tell you all that right now on America Online, in the ParaScope area, it's called ParaScope. My wife is presently sort of hosting a little get-together of people with regard to questions on Dark Skies. And if you have questions, that is one more avenue where you can broach them. So to get into that chat room, simply go onto America Online, enter keyword Art Bell, and it'll take you to the ParaScope area. Or enter a keyword ParaScope. That'll take you there. When you get there, go into the Grassy Knoll chat room, and if you have a question for Bryce or something about Dark Skies, pose it there, and she will take the best or the cream of the crop and bring them in here. All right. Back, Bryce. Research. Sure. There must have been a lot of research. No matter what you ended up doing, dramatically or with dramatic license, you had to start out with a base of what you thought reality was.
+Actually, I think you're right, Bryce. Hold on one second. I want to remind the audience of something. We're going to get into a lot of interesting areas, obviously here. And what I would like to do is tell you all that right now on America Online, in the ParaScope area, it's called ParaScope. My wife is presently sort of hosting a little get-together of people with regard to questions on Dark Skies. And if you have questions, that is one more avenue where you can broach them. So to get into that chat room, simply go onto America Online, enter keyword Art Bell, and it'll take you to the ParaScope area. Or enter a keyword ParaScope. That'll take you there. When you get there, go into the Grassy Knoll chat room, and if you have a question for Bryce or something about Dark Skies, pose it there, and she will take the best or the cream of the crop and bring them in here. All right. Back, Bryce. Research.
+
+[00:08:49] Bryce Zabel:  
+Sure.
+
+[00:08:50] Art Bell:  
+There must have been a lot of research. No matter what you ended up doing, dramatically or with dramatic license, you had to start out with a base of what you thought reality was.
 
 [00:08:59] Bryce Zabel:  
 Sure. although I am sure that a lot of your listeners tonight are going to call in and want to discuss what they see as inconsistencies or you know incorrect takes on things, and you know I welcome that. I mean it's a it's like any TV series. That's the thing that differentiates a TV series, I guess, from a film is that just because you put an episode on doesn't mean it's not a work in progress. So we'll be able to you know learn and continue to learn. But in answer to your question about what kind of research went into it, you know I've been reading on this subject for a number of years, like I'm sure most of your viewers, your listeners have been doing, and Brent has certainly been interested in it as well. So we started with a base. I've got a fairly large library of UFO materials and so forth, and then of course we kind of dipped our toe in some of the stuff that we're finding on the internet, and I have to admit, you know, the more you read, the more you realize you might as well just take your own crack at what you think might work, because there's so many theories and counter theories out there that you know almost anything you do is mutually inconsistent with some other theory.
@@ -167,7 +173,19 @@ And somebody on the internet's wondering whether you went and talked to Dr. Marc
 I wish that I well. The answer is no. Didn't talk to either of those people. I wish that I had been able to talk to Jesse Marcel before his death. And you know we simply there's lots of material out about what Jesse Marcel's story was, and I've certainly read accounts of what his son has had to say. And of course, in Dark Skies, we go one step beyond even what perhaps the theories or the accounts told. So we came up with our own interpretation of Roswell that was even you know more strikingly different than what indeed the account currently is.
 
 [00:17:09] Art Bell:  
-Indeed, I've got to ask this. Sure. There, you remember back to, *Close Encounters of the Third Kind* and the warm, fuzzy little alien.
+Indeed, I've got to ask this.
+
+[00:17:13] Bryce Zabel:  
+Sure.
+
+[00:17:13] Art Bell:  
+There, you remember back to, *Close Encounters of the Third Kind*
+
+[00:17:18] Bryce Zabel:  
+Absolutely.
+
+[00:17:18] Art Bell:  
+And the warm, fuzzy little alien.
 
 [00:17:20] Bryce Zabel:  
 You bet.
@@ -1046,7 +1064,13 @@ On KEX.
 Yes, sir.
 
 [01:11:18] Caller 7 (Pat):  
-Yeah, I'm glad I got through, and hope I speak for a few other listeners with my question regarding the JFK Roswell connection. Sure. A question that I have goes to your research into that. I don't know how much you did, but there's obviously been a lot of speculation out there that you find about the potential for a connection there. And it seems like a natural enough thing to wonder about if you accept, you know, a Roswell scenario and something like majestic as having been real. Wondering if you're going to develop a character. You don't have to give this away if you don't want to, of course. But a character based on Dorothy Kilgallen.
+Yeah, I'm glad I got through, and hope I speak for a few other listeners with my question regarding the JFK Roswell connection.
+
+[01:11:27] Bryce Zabel:  
+Sure.
+
+[01:11:28] Caller 7 (Pat):  
+A question that I have goes to your research into that. I don't know how much you did, but there's obviously been a lot of speculation out there that you find about the potential for a connection there. And it seems like a natural enough thing to wonder about if you accept, you know, a Roswell scenario and something like majestic as having been real. Wondering if you're going to develop a character. You don't have to give this away if you don't want to, of course. But a character based on Dorothy Kilgallen.
 
 [01:11:59] Bryce Zabel:  
 Oh boy!
@@ -1793,7 +1817,13 @@ Hi, Bryce.
 Hi.
 
 [01:47:56] Caller 15 (Al):  
-Got one question and two comments. Sure. I apologize if it's been answered before, but Katie, you only joined the show this hour. My question is: What is the main character John found in the crop circle in the first episode? And the two comments, and I guess I'm sorry.
+Got one question and two comments.
+
+[01:47:58] Bryce Zabel:  
+Sure.
+
+[01:47:58] Caller 15 (Al):  
+I apologize if it's been answered before, but KTUC only joined the show this hour. My question is: What is the main character John found in the crop circle in the first episode? And the two comments, and I guess I'm sorry.
 
 [01:48:13] Bryce Zabel:  
 What did John find in the crop circle?
@@ -1907,7 +1937,13 @@ Of the real situation. So I think we are dramatic proof that- of the negation of
 Well, in one sense certainly that's true, and I think most people understand it is a TV show, but there are a lot of you know true believers out there that are somewhat offended at what it's psychologically doing to the American people. In other words, if we are being prepared for contact, surely that thing yanked from that guy's brain isn't- isn't going to help anybody to walk up to the nearest spaceship. But you're saying they shouldn't.
 
 [01:53:19] Bryce Zabel:  
-Well, yeah, I think. Well, let me put it this way: I, I wish I, if there, maybe there are some people in this country who absolutely know the "quote unquote" truth. I don't know any of them, and I'm certainly not one of them. So I can't really speak for exactly what the truth is, but I, I think we should, and because of that, I think we should proceed with caution, no matter what we're doing. But in terms of, you know, a lot of people talk about the rollout of this information. You bet. Let's assume that there is a rollout that is being, you know, postured for. First of all, I'm not part of it. I'm just a guy doing a TV show. But to the extent that there is a rollout, this is just a you know another part of the cultural landscape that the that rollout will have to deal with.
+Well, yeah, I think. Well, let me put it this way: I, I wish I, if there, maybe there are some people in this country who absolutely know the "quote unquote" truth. I don't know any of them, and I'm certainly not one of them. So I can't really speak for exactly what the truth is, but I, I think we should, and because of that, I think we should proceed with caution, no matter what we're doing. But in terms of, you know, a lot of people talk about the rollout of this information.
+
+[01:53:49] Art Bell:  
+You bet.
+
+[01:53:49] Bryce Zabel:  
+Let's assume that there is a rollout that is being, you know, postured for. First of all, I'm not part of it. I'm just a guy doing a TV show. But to the extent that there is a rollout, this is just a you know another part of the cultural landscape that the that rollout will have to deal with.
 
 [01:54:09] Art Bell:  
 I say the same thing. I'm not part of it. I'm just a guy doing a radio show.
@@ -2753,7 +2789,19 @@ No, it's only 12.95.
 Do they deliver it in a black helicopter?
 
 [02:26:41] Caller 28:  
-Well, they should. Yeah, it's a good book. All right. I also wanted to ask. Yes. Would ask the gentleman who is doing the research on backwards speech.
+Well, they should. Yeah, it's a good book. And-
+
+[02:26:45] Art Bell:  
+All right.
+
+[02:26:46] Caller 28:  
+I also wanted to ask-
+
+[02:26:47] Art Bell:  
+Yes.
+
+[02:26:47] Caller 28:  
+If you would ask the gentleman who is doing the research on backwards speech.
 
 [02:26:54] Art Bell:  
 Yes.
@@ -3431,16 +3479,28 @@ At sundown.
 Yes, yes, yes. I do know what it is, and no, I have never seen it.
 
 [02:51:56] Caller 39:  
-Okay, I'm wondering if that factors in. But for people who haven't heard about it, it's when the sun slips down just over the rim where the ocean meets the sky. That's right. The human eye will perceive a green flash.
+Okay, I'm wondering if that factors in. But for people who haven't heard about it, it's when the sun slips down
+
+[02:52:03] Art Bell:  
+Just-
+
+[02:52:03] Caller 39:  
+Over the rim where the ocean meets the sky.
+
+[02:52:06] Art Bell:  
+That's right.
+
+[02:52:06] Caller 39:  
+The human eye will perceive a green flash.
 
 [02:52:08] Art Bell:  
-That sometimes.
+That- sometimes.
 
 [02:52:09] Caller 39:  
-Yeah,
+Yeah, sometimes.
 
 [02:52:10] Art Bell:  
-Sometimes. Not always.
+Not, not always.
 
 [02:52:11] Caller 39:  
 And so I'm wondering about this color. Okay, I'll let you go.
@@ -3827,10 +3887,34 @@ It's off.
 It's off. That's good. Aliens are just like humans. They got to turn their radios down when they get on there.
 
 [03:02:00] Caller 47 (Purvis):  
-Yeah, alien,
+Yeah, alien, alien radios.
 
 [03:02:02] Art Bell:  
-Alien radio. Alien radio. That's what it is. Oh yes. We don't see evidence of anybody living on Mars, so we can only presume that you live below the surface there on Mars. Oh yeah, definitely. Definitely. Yes. Uh huh. Why are? Far below are you here?
+Alien radios.
+
+[03:02:02] Caller 47 (Purvis):  
+That's what it is, yeah.
+
+[03:02:03] Art Bell:  
+Oh yes. We don't, we don't see evidence of anybody living on Mars, so we can only presume that you live below the surface there on Mars.
+
+[03:02:11] Caller 47 (Purvis):  
+Oh yeah, definitely.
+
+[03:02:12] Art Bell:  
+Definitely?
+
+[03:02:13] Caller 47 (Purvis):  
+Yes.
+
+[03:02:13] Art Bell:  
+Uh-huh. Why are-
+
+[03:02:13] Caller 47 (Purvis):  
+Far below the surface.
+
+[03:02:14] Art Bell:  
+Uh-huh. Why are you here?
 
 [03:02:17] Caller 47 (Purvis):  
 I am here to straighten out things on Earth.

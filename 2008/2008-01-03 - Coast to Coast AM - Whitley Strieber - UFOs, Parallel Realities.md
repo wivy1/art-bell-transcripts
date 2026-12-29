@@ -733,13 +733,25 @@ Immediately. Yeah, immediately.
 Because we know you were awake at 2:17. Now you're telling me you went and got in bed,
 
 [01:06:24] Whitley Strieber:  
-I got in bed, and then suddenly I was in a bed and in a in what appeared to be a different room, and it had there were dogs there. There were dogs on the floor, and so I thought I didn't know quite what to think, and I got up, and I thought Anne had let dogs into the house somehow, and that they were had come under the bed. And I was going to say to her, "You know, what is going on?" I thought that while I was in the den, she must have let the dogs in. I couldn't understand how else they'd gotten into the place. But I got up and I stepped into the living room to see if the door had come open. And it was not the same room; it was a completely different house. It was very strange. It had artificial trees in it. I mean, it was just radically different from anything I'd ever seen before. But there was such a almost a sense of déjà vu about it. It was like a place I had I've always known. And then there was a then the next thing I knew, I went back into the bedroom because I was afraid, for reasons that have to do with an experience I had over 20 years ago, about 20 years ago. I was afraid that I had gotten lost in this strange place. I rushed back into the bedroom. She was still lying in the bed. Now there were no dogs there.
+I got in bed, and then suddenly I was in a bed and in a in what appeared to be a different room, and it had there were dogs there. There were dogs on the floor, and so I thought I didn't know quite what to think, and I got up, and I thought Anne had let dogs into the house somehow, and that they were had come under the bed. And I was going to say to her, "You know, what is going on?" I thought that while I was in the den, she must have let the dogs in. I couldn't understand how else they'd gotten into the place. But I got up and I stepped into the living room to see if the door had come open.
+
+[01:07:07] Art Bell:  
+Uh-huh.
+
+[01:07:07] Whitley Strieber:  
+And it was not the same room; it was a completely different house. It was very strange. It had artificial trees in it. I mean, it was just radically different from anything I'd ever seen before. But there was such a almost a sense of déjà vu about it. It was like a place I had I've always known. And then there was a then the next thing I knew, I went back into the bedroom because I was afraid, for reasons that have to do with an experience I had over 20 years ago, about 20 years ago. I was afraid that I had gotten lost in this strange place. I rushed back into the bedroom. She was still lying in the bed. Now there were no dogs there.
 
 [01:07:53] Art Bell:  
 But you confirmed it was Anne.
 
 [01:07:54] Whitley Strieber:  
-It was Anne. Oh yeah. And I sat down on the side of the bed and I thought to myself, "What is going on here?" I did not want to go back into the living room. And oh, I forgot to say before, when I turned around, when I first went into this living room, I turned around and where the door to the bedroom had been, there was now a wall and a hallway leading off into the opposite direction.
+It was Anne. Oh yeah. And I sat down on the side of the bed and I thought to myself, "What is going on here?"
+
+[01:08:00] Art Bell:  
+Mm-mm.
+
+[01:08:01] Whitley Strieber:  
+I did not want to go back into the living room. And oh, I forgot to say before, when I turned around, when I first went into this living room, I turned around and where the door to the bedroom had been, there was now a wall and a hallway leading off into the opposite direction.
 
 [01:08:22] Art Bell:  
 Wow!

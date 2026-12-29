@@ -1174,6 +1174,9 @@ Tell me about it.
 
 But yeah, after all is said and done, you know, you're walking out of the theater, you go, did I need to sit through two hours for that?
 
+[01:46:24] Art Bell:  
+Hmm.
+
 [01:46:24] Caller 17:  
 But now, did you ever get to see Strange Days?
 
@@ -1181,7 +1184,13 @@ But now, did you ever get to see Strange Days?
 No.
 
 [01:46:28] Caller 17:  
-All right, come on, you're missing them left and right here. Why? That one's out on video. I mean, we talked about seven a couple months ago.
+All right, come on, you're missing them left and right here.
+
+[01:46:31] Art Bell:  
+Why?
+
+[01:46:31] Caller 17:  
+I mean, that one's out on video. I mean, we talked about seven a couple months ago.
 
 [01:46:35] Art Bell:  
 Yes.

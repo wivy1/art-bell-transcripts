@@ -95,10 +95,10 @@ Yeah, that was like rule number one, and like if he had like a sister or somethi
 Yes. You mean if their buddy got sucked up and dropped on a fire?
 
 [00:18:06] Caller 2:  
-Yeah. Yes, I do.
+Yeah.
 
-[00:18:09] Art Bell:  
-No, I'm very well aware of what you're talking about, and that's one of those things that runs around the internet and goes round and round and round and round. And you never know there might be some kernel of truth to it having occurred, but my general understanding is that's an urban legend. Wildcard line, you're on the air. Good morning. Hello. Going once, going twice, gone. First-time caller line, you're on the air.
+[00:18:08] Art Bell:  
+Yes, I do. No, I'm very well aware of what you're talking about, and that's one of those things that runs around the internet and goes round and round and round and round. And you never know there might be some kernel of truth to it having occurred, but my general understanding is that's an urban legend. Wildcard line, you're on the air. Good morning. Hello. Going once, going twice, gone. First-time caller line, you're on the air.
 
 [00:18:41] Caller 3:  
 Yes, sir.
@@ -845,7 +845,13 @@ Yeah, well, this was 1987. It would have been, you know, that would have been a 
 Yep, that's right.
 
 [00:57:41] Stanton Friedman:  
-I never saw Ted. Not even, but they had no monitor. I heard him over my It might as well have been radio. You know, I could have done it from home. Well, anyway, so you know. Yeah, so I did this show. The questions, as I say, I was very impressed by the fact that the woman who interviewed me obviously had knew a lot about the whole abduction business, and I was pleased about that. At least, you know, sometimes you get questions from people who know absolutely nothing. I don't need to tell you that. Their television, as I say, isn't about truth. It's not about science. It's ratings and money. Money, yeah, money. That's what it's all about. So I and I they didn't broadcast the show here in beautiful Fredericton, snow-covered Fredericton. Some people did send me tapes to Maine, and I watched it this weekend.
+I never saw Ted. Not even, but they had no monitor. I heard him over my ear. It might as well have been radio. You know, I could have done it from home.
+
+[00:57:50] Art Bell:  
+Well, anyway, so you know.
+
+[00:57:52] Stanton Friedman:  
+Yeah, so I did this show. The questions, as I say, I was very impressed by the fact that the woman who interviewed me obviously had knew a lot about the whole abduction business, and I was pleased about that. At least, you know, sometimes you get questions from people who know absolutely nothing. I don't need to tell you that. Their television, as I say, isn't about truth. It's not about science. It's ratings and money. Money, yeah, money. That's what it's all about. So I and I they didn't broadcast the show here in beautiful Fredericton, snow-covered Fredericton. Some people did send me tapes to Maine, and I watched it this weekend.
 
 [00:58:34] Art Bell:  
 Ah, so you've seen it now.
@@ -1346,7 +1352,19 @@ Yeah. How big are the waves? I saw a picture in the paper that's scary.
 I live there. I never saw waves like that. 30 feet, Stan. East of the Rockies, you're on the air with Stanton Friedman. Good morning.
 
 [01:55:06] Caller 14:  
-Hello. Hello. I have a question about the American Computer Company, Jack Shulman, and his confrontation with Bell Labs and AT&T about the origin of the transistor. Do you have anything to add about that?
+Hello.
+
+[01:55:07] Art Bell:  
+Hello.
+
+[01:55:07] Caller 14:  
+Um-
+
+[01:55:08] Stanton Friedman:  
+Yeah.
+
+[01:55:08] Caller 14:  
+I have a question about the American Computer Company, Jack Shulman, and his confrontation with Bell Labs and AT&T about the origin of the transistor. Do you have anything to add about that?
 
 [01:55:18] Art Bell:  
 And of course, the trans capacitor-they're calling it.

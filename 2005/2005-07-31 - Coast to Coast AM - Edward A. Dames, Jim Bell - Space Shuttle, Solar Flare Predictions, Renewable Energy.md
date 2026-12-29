@@ -2000,7 +2000,19 @@ That actually was pretty funny. I had to call Jim back, and I think he thought. 
 No, I just there was just silence on the phone for a long time. I was kind of I thought the show was over, and I was you know hoping you would come back on so I could thank you. But then
 
 [01:54:37] Art Bell:  
-No, the show's not over. I've got listen, I've got five lines here sitting here blinking at me and people that want to talk to you. So no, it's not. You didn't put them to sleep. Don't worry about it. I do want to quickly though just give you this latest from CNN: Saudi Arabia's King Fahd, whose reign was marked by unprecedented prosperity, but whose close ties with the United States stirred the passions of Islamic militants, has died. The Saudi monarch had been in and out of the hospital in recent months, most recently suffering from pneumonia-like symptoms. Fahd yielded day-to-day control of the kingdom a decade ago, after suffering a stroke. So, with that in mind, one might imagine that not very much is going to change. But I guess that tells you-you know-how important energy is to us. When the king of Saudi Arabia dies, it flashes across the world as a gigantic bulletin. I guess it would for any king, but I mean, the king of Saudi Arabia is very, very important, and Saudi Arabia is very important to us, isn't it, Jim?
+No, the show's not over. I've got listen, I've got five lines here sitting here blinking at me and people that want to talk to you. So no, it's not over.
+
+[01:54:45] Jim Bell:  
+I'm here. I am.
+
+[01:54:46] Art Bell:  
+And you didn't put them to sleep.
+
+[01:54:48] Jim Bell:  
+Okay.
+
+[01:54:48] Art Bell:  
+Don't worry about it. I do want to quickly though just give you this latest from CNN: Saudi Arabia's King Fahd, whose reign was marked by unprecedented prosperity, but whose close ties with the United States stirred the passions of Islamic militants, has died. The Saudi monarch had been in and out of the hospital in recent months, most recently suffering from pneumonia-like symptoms. Fahd yielded day-to-day control of the kingdom a decade ago, after suffering a stroke. So, with that in mind, one might imagine that not very much is going to change. But I guess that tells you-you know-how important energy is to us. When the king of Saudi Arabia dies, it flashes across the world as a gigantic bulletin. I guess it would for any king, but I mean, the king of Saudi Arabia is very, very important, and Saudi Arabia is very important to us, isn't it, Jim?
 
 [01:55:49] Jim Bell:  
 Oh, definitely. Now, definitely, I've heard some good things recently that they're actually installing a lot of solar in Saudi Arabia, which would you know why not keep your oil reserves and get your energy in a different way?

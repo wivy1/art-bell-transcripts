@@ -482,10 +482,16 @@ I'm in Denver, Colorado.
 Denver, welcome to the program. Glad to have you.
 
 [00:41:59] Neil Slade:  
-Thank you very much. It's a pleasure to be a part of one of the few dependably intelligent and imaginative talk show discussions.
+Thank you very much. It's a pleasure to be a part of one of the few dependably intelligent and imaginative talk show discussions
 
 [00:42:10] Art Bell:  
-Well, it's certainly we're different, all right. I've got to start, I guess, at the beginning, and this must be the beginning discussion topics. You sent me a little list.
+Well, it's certainly
+
+[00:42:11] Neil Slade:  
+on the air.
+
+[00:42:11] Art Bell:  
+You know, it's, we're different, all right. I've got to start, I guess, at the beginning, and this must be the beginning discussion topics. You sent me a little list.
 
 [00:42:22] Neil Slade:  
 Sure.
@@ -515,10 +521,10 @@ Now I've had one thing in my entire life happen to me, only one, just one, but i
 Yeah.
 
 [00:44:44] Art Bell:  
-And I think I've told my audience about it, and I don't want to be repetitive, but I'll briefly give the explanation. Okay. Here I was in Santa Barbara working in radio at the time for KDB in Santa Barbara. As a matter of fact, at that time, not my present affiliate, I ought to add. And I had come home after work at the radio station, and I was sitting on the couch in a garden-type apartment. Now, you may be familiar with the type apartments that you - they have large sliding glass doors that go out to a little balcony-type affair, and we had that. And we were on the ground floor. And I parked my car in front of around the sidewalk, you know, up to the sidewalk, right in front of my window. It seemed a logical place. A, it was the closest to my residence; I could just go up a little walkway. Second, obviously, having it close by was good for a number of reasons. So that's where I parked, and I parked. I came home, sat down, watched TV, and I was in the middle of the evening news, consuming it as usual. And this wave relaxing
+And I think I've told my audience about it, and I don't want to be repetitive, but I'll briefly give the explanation. Okay. Here I was in Santa Barbara working in radio at the time for KDB in Santa Barbara. As a matter of fact, at that time, not my present affiliate, I ought to add. And I had come home after work at the radio station, and I was sitting on the couch in a garden-type apartment. Now, you may be familiar with the type apartments that you - they have large sliding glass doors that go out to a little balcony-type affair, and we had that. And we were on the ground floor. And I parked my car in front of around the sidewalk, you know, up to the sidewalk, right in front of my window. It seemed a logical place. A, it was the closest to my residence; I could just go up a little walkway. Second, obviously, having it close by was good for a number of reasons. So that's where I parked, and I parked. I came home, sat down, watched TV, and I was in the middle of the evening news, consuming it as usual. And this wave came over me.
 
-[00:45:57] Neil Slade:  
-In a kind of a relaxed state.
+[00:45:56] Neil Slade:  
+Relaxing, in a kind of a relaxed state.
 
 [00:45:59] Art Bell:  
 Well, sure. As compared to being at work or you know the buzz of the day, whatever. I mean, I'm relaxing, watching the news, as relaxing as I can be.
@@ -1181,7 +1187,13 @@ Right?
 And then I'm going to take that money and I'm going to put it into the bank for me.
 
 [01:28:27] Art Bell:  
-Pay off my house. Pay off my car, right? Try a bit of world travel, you know.
+Pay off my house. Pay off my car.
+
+[01:28:31] Neil Slade:  
+Right.
+
+[01:28:32] Art Bell:  
+Try and do a bit of world travel, you know, that kind of thing.
 
 [01:28:34] Neil Slade:  
 Right. When you start thinking in those terms,
@@ -1400,7 +1412,25 @@ People who click their amygdala backwards become paranoid. They experience fear.
 Kind of sure. I've got you.
 
 [01:38:43] Neil Slade:  
-Types of behaviors. Right. When the amygdala is clicked forward and it sends electrical chemical energy forward into the frontal lobes, they feel peace of mind, and many people have reported cosmic connectedness. As you said, it they see God, okay, and they exhibit attendant frontal lobe behaviors. For example, a cat put a mouse in a cage with the cat, and what does the cat do? The cat attacks the mouse and eats it. Now they did this with the cat, and they clicked the amygdala forward of the cat because a cat has an amygdala too. Yeah. All frontal lobes. What did it do? Lick the mouse? It just watched the mouse. Just waited and it observed the mouse.
+Types of behaviors. Right. When the amygdala is clicked forward and it sends electrical chemical energy forward into the frontal lobes, they feel peace of mind, and many people have reported cosmic connectedness. As you said, it they see God, okay, and they exhibit attendant frontal lobe behaviors. For example, a cat put a mouse in a cage with the cat, and what does the cat do? The cat attacks the mouse and eats it. Now they did this with the cat, and they clicked the amygdala forward of the cat because a cat has an amygdala too.
+
+[01:39:29] Art Bell:  
+Yeah.
+
+[01:39:30] Neil Slade:  
+Small frontal lobes.
+
+[01:39:31] Art Bell:  
+What did it do? Lick the mouse?
+
+[01:39:32] Neil Slade:  
+It just watched the mouse.
+
+[01:39:34] Art Bell:  
+Just
+
+[01:39:34] Neil Slade:  
+waited and it observed the mouse.
 
 [01:39:36] Art Bell:  
 Really?
@@ -1784,7 +1814,7 @@ And well, that's a productive, I think.
 Well, now wait a minute.
 
 [01:58:54] Caller 1:  
-I don't think I'm doing much good.
+I don't think I'm doing too much good for society.
 
 [01:58:57] Art Bell:  
 Yeah, let's examine that. He deals cards in a casino. Now he's working for the casino. It is the exact opposite situation of the one you presented with us to us earlier. In other words, to look good in his job, to look good to the boss, to look good. Period. He's got to win.

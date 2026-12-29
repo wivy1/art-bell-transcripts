@@ -1465,7 +1465,13 @@ I don't. I can get one on the internet and post it. No problem.
 Yeah. Well, that was just amazing. Also, I know I had to send it by snail mail since I don't have a computer, but I sent you a picture of one of my cats a couple of weeks ago. I don't know how far behind you are in your snail mail stuff, but I don't know if you might have gotten it. It was like she was using the bathroom on the toilet.
 
 [01:34:41] Art Bell:  
-Really? I have heard that cats have been trained to do that.
+Really?
+
+[01:34:41] Caller 19 (Dana):  
+I don't know if you'd gotten that yet.
+
+[01:34:42] Art Bell:  
+I've heard that cats have been trained to do that, and-
 
 [01:34:44] Caller 19 (Dana):  
 She wasn't trained. That was, you know, I had sent, you know, I sent a letter with it. She did this on her own. I never trained. I wish I could train the rest of them. I've got 12. I'd save a fortune in cat litter.

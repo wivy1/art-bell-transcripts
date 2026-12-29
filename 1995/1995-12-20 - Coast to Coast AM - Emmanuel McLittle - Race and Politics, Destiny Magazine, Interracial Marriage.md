@@ -347,10 +347,10 @@ I don't know. I don't disagree with you. It is a wonderful thing. But again, I s
 I think that if you, I think that on an individual level, that people are able to come together, and have that coming together, not be reflected in the fact that they are different colors. There is nothing wrong with it, but you name me a. You name me a couple
 
 [00:37:15] Art Bell:  
-In the unit.
+In the unit there is nothing wrong with it.
 
 [00:37:16] Emmanuel McLittle:  
-There is nothing wrong with it. You name me a couple who makes the decision to marry each other, and they are of different races. And I say that if it's possible to strip away the psychological layers, that you will find the fact of that difference having too much of a factor in the decision decision to marry.
+You name me a- you name me a couple who makes the decision to marry each other, and they are of different races. And I say that if it's possible to strip away the psychological layers, that you will find the fact of that difference having too much of a factor in the decision decision to marry.
 
 [00:37:40] Emmanuel McLittle:  
 It's not possible.
@@ -895,13 +895,16 @@ That's right.
 If you think for one second that Clarence Thomas, who, while I love him, he's a good friend of mine, I would not have intermarried. Does his own personal business. I love him no less because he did, but if you think for one second that his free thinking didn't scare the hell out of American liberals who have for years guided blacks in their thinking, guided them towards the failure and the hostility that we champion and nearly every program that you see on TV for blacks, and yet they don't champion it for their own kids. And so, so I say to you that I am used to for 12 or 15 years now whites who look at me and say, "How dare you separate from your people? How dare you think for yourself and be as you want to be and find appreciation in a white program like Bonanza," as though it were not possible for there to be values there.
 
 [01:14:21] Caller 2:  
-Well, well, this is what happened to me, and I'm fond of. I've been calling shows for years, talking about the fact that you
+Well, well, this is what happened to me, and I'm fond of. I've been calling shows for years, talking about the fact that-
 
 [01:14:32] Emmanuel McLittle:  
-Don't sound you don't sound much like this contrast that I was looking for.
+You don't sound- you don't sound much like this contrast that Art's looking for.
 
 [01:14:36] Caller 2:  
 Contrast?
+
+[01:14:37] Emmanuel McLittle:  
+Yes.
 
 [01:14:38] Art Bell:  
 No, no, Emmanuel, stop it. I'm not looking for anything in particular.

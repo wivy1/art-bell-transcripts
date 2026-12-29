@@ -380,7 +380,13 @@ Great. Has anybody yet managed to take a photograph?
 Not that I would see. I mean, I basically, I mean, the way the whole chupacabra has been moving throughout the internet is that people exchange information very rapidly, and if someone had taken a photograph, then I would imagine that by now it... I would have got my hands on it. People have not. It's only been limited to people sketching the chupacabra and basically either doing an animation or doing a computer image of it, which is, for example, the image that I have on my page at the beginning. That's... that would be an artist's rendering of it.
 
 [00:30:36] Art Bell:  
-Okay, I can just tell you, I would pick up and run. Let's. You wanted to talk a little bit too about the cultural aspect of this. Yes. So give me your best shot there.
+Okay, I can just tell you, I would pick up and run. Let's. You wanted to talk a little bit too about the cultural aspect of this.
+
+[00:30:45] Hector Armstrong:  
+Yes.
+
+[00:30:46] Art Bell:  
+So give me your best shot there.
 
 [00:30:48] Hector Armstrong:  
 Well, basically, you touched upon it earlier when you were talking about the chupacabras as a myth. I find the subject to be as interesting, or maybe even more interesting than the whole mystery of the chupacabras, the creature. I think that the way, especially Puerto Ricans have reacted to this, and then Mexicans and Americans and South Americans have reacted to this, points to the fact that the that of the creation of a new type of folkloric beast, or similar to, say for example, a leprechaun in Ireland. So this has become a part of Puerto Rican culture, for better or for worse, right now. And it's also been given life in the commercial sphere due to the T-shirts. And there's been a couple songs written on it.
@@ -1946,7 +1952,7 @@ Hello?
 Hello.
 
 [02:00:22] Caller 26:  
-Yes, who is this, man?
+Yes, who is this, please?
 
 [02:00:23] Art Bell:  
 Who are you calling?
@@ -2619,6 +2625,9 @@ I'm not threatening anybody.
 
 [02:28:49] Caller 29 (Charlie):  
 Oh come on, come on. You belong to a militia, do you? Don't you?
+
+[02:28:53] Caller 27 (Jay):  
+Pardon me?
 
 [02:28:53] Caller 29 (Charlie):  
 Don't you belong to a militia?
@@ -3553,6 +3562,12 @@ You missed it, huh?
 [03:17:25] Caller 37 (Slick Willie):  
 Yeah.
 
+[03:17:26] Art Bell:  
+Mm-hmm.
+
+[03:17:27] Caller 37 (Slick Willie):  
+I didn't hear it.
+
 [03:17:27] Art Bell:  
 Well, all right. Let's see what you think about a couple of the items. All right.
 
@@ -3662,7 +3677,13 @@ You can't hear it?
 No.
 
 [03:19:07] Caller 37 (Slick Willie):  
-No. The cat ran into her little. We got a little cage out here with a little bedding in there. Yeah. On those little carriers.
+Oh. The cat ran into her little... We got a little cage out here with a little bedding in there.
+
+[03:19:15] Art Bell:  
+Yeah.
+
+[03:19:15] Caller 37 (Slick Willie):  
+One of those little carriers.
 
 [03:19:16] Art Bell:  
 Yeah.

@@ -392,7 +392,13 @@ Well, this is interesting because I've read books on this topic, and you know I'
 My own personal view is that the phrase, which I know was specifically concocted at a session out of Kennebunkport with his adviser Brent Scowcroft, was at the time a sort of plausible effort at describing a funny kind of period of balance and cooperation between the then Soviet Union and the then United States, and that particular window of balance quickly disappeared, of course, and then everybody made fun of the phrase.
 
 [00:32:30] Art Bell:  
-Well, there are those who don't exactly make fun of it, but rather fear it because they think that we're moving squarely. Of course, we are already economically intertwined with the rest of the world. Right. And it follows, frankly, logically. I don't think in the short term, but in the long term, that we would move towards some political conglomeration and then ultimately some one world rule, and that's what everybody worries about.
+Well, there are those who don't exactly make fun of it, but rather fear it because they think that we're moving squarely. Of course, we are already economically intertwined with the rest of the world.
+
+[00:32:40] David Aikman:  
+Right.
+
+[00:32:41] Art Bell:  
+And it follows, frankly, logically. I don't think in the short term, but in the long term, that we would move towards some political conglomeration and then ultimately some one world rule, and that's what everybody worries about.
 
 [00:32:57] David Aikman:  
 Well, yes, and I certainly would share those concerns too. I think a lot more than some of my colleagues, because if you had a one-world rule, a lot of the principles by which this country was founded would be thrown out of the window. You don't have to be a genius to look at the nearly 200 countries in the United Nations and see how they're run and say, "Thanks, I don't want to be part of that." So I certainly understand people's concerns, and I think one does need to be vigilant.
@@ -645,7 +651,13 @@ It sure is.
 Zhirinovsky himself, upon whom I model this character, predicted in his campaign autobiography that, in fact, America would start breaking up state by state. You'd have a, for example, Spanish-speaking states in the west and the south southwest moving one direction, and so on. And that tendency could take place if we don't get a grip on some of these issues.
 
 [00:54:26] Art Bell:  
-Well, again, there is a sovereignty movement in Hawaii, driven by Hawaiian natives. I think. Right. There have been for years. I once lived in Alaska, David, and every year in Alaska they circulate a secession petition. And just speculatively, for a moment, suppose a state actually decided to secede with our current president sitting, Bill Clinton?
+Well, again, there is a sovereignty movement in Hawaii, driven by Hawaiian natives, I think.
+
+[00:54:32] David Aikman:  
+Right.
+
+[00:54:32] Art Bell:  
+There have been for years. I once lived in Alaska, David, and every year in Alaska they circulate a secession petition. And just speculatively, for a moment, suppose a state actually decided to secede with our current president sitting, Bill Clinton?
 
 [00:54:52] David Aikman:  
 Right.
@@ -2600,10 +2612,16 @@ What was the deal?
 You got to get a VCR so you could get those programs.
 
 [02:43:51] Art Bell:  
-I have many VCRs, but the trouble is, by the time what I'm going to have to do is try and catch the early feed of Nightline on satellite. Now, maybe I can do that. Yeah. All right.
+I have many VCRs, but the trouble is, by the time what I'm going to have to do is try and catch the early feed of Nightline on satellite. Now, maybe I can do that.
+
+[02:44:01] Caller 36 (Leonard):  
+Yeah.
+
+[02:44:01] Art Bell:  
+All right?
 
 [02:44:03] Caller 36 (Leonard):  
-Already.
+All righty.
 
 [02:44:03] Art Bell:  
 Thank you very much for the call. I don't know if I can still catch the early feed of Nightline or not. Maybe I can't. Seems like I checked and I couldn't find it recently. They used to feed it early, about 8:30 at night Pacific time, and I'll check for it again. But of course, I'm on the air now when Nightline comes on, so not much I can do. Wildcard line, you're on the air.

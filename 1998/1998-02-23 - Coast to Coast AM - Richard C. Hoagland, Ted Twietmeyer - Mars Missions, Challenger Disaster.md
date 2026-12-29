@@ -2129,7 +2129,7 @@ That was my other question.
 In the
 
 [02:37:50] Caller 9 (Denise):  
-They had warned him about the O-rings.
+I'd heard- They had warned him about the O-rings.
 
 [02:37:51] Richard C. Hoagland:  
 Well, that's right. In the well because of the temperatures, given the other remarkable new data that you know, Mr. Twietmeyer, is it Twietmeyer?

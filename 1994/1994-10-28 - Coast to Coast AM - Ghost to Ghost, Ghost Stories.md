@@ -54,7 +54,7 @@ Santa Maria, what is your story?
 Well, when we purchased our house, we could not move in initially because one lady died. Her name was Nellie, and for about three, four- we've been in this house over 20 years now, mind you. And she lived here with us and my husband.
 
 [00:15:30] Art Bell:  
-What? What do you mean? She lived with you as a ghost?
+What now? What do you mean? She lived with you as a ghost?
 
 [00:15:32] Caller 1 (Orisha):  
 Yes. Yes.
@@ -495,7 +495,13 @@ Hello.
 Hello.
 
 [00:45:12] Caller 8:  
-Hi, Art. Hi. I'm calling from Santa Rosa.
+Hi, Art.
+
+[00:45:13] Art Bell:  
+Hi.
+
+[00:45:15] Caller 8:  
+I'm calling from Santa Rosa.
 
 [00:45:17] Art Bell:  
 Santa Rosa, KSRO. Great.
@@ -1982,7 +1988,7 @@ No.
 No. No.
 
 [02:14:01] Caller 28:  
-The cat was screaming at the top of its lungs, and the next thing I know, it heads straight for me, and, you know, I had no alternative. I shut the door. So the next thing I hear is like a scraping along the door, and then I hear a smack. Okay, a smack on the roof, and then I heard a loud crash on the floor, and that was about it. It- it really- I- I wasn't- I wasn't quite sure what happened until I went out later and found my cat. It- apparently it ran out of gas.
+The- the cat- the cat was screaming at the top of its lungs, and the next thing I know, it heads straight for me, and, you know, I had no alternative. I shut the door. So the next thing I hear is like a scraping along the door, and then I hear a smack. Okay, a smack on the roof, and then I heard a loud crash on the floor, and that was about it. It- it really- I- I wasn't- I wasn't quite sure what happened until I went out later and found my cat. It- apparently it ran out of gas.
 
 [02:14:47] Art Bell:  
 I told you it was a joke. I've heard it. Thanks for the call. On the first-time caller line, you're on the air. Hi.
@@ -2779,10 +2785,16 @@ Hi, Art.
 Hello.
 
 [02:58:41] Caller 42:  
-Dark man.
+Dark- Dark man.
 
 [02:58:42] Art Bell:  
-Yes. Yes.
+Yes.
+
+[02:58:43] Caller 42:  
+Seattle.
+
+[02:58:43] Art Bell:  
+Yes.
 
 [02:58:44] Caller 42:  
 I've got a story that took place when I was in fifth grade around 1966.

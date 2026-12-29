@@ -869,7 +869,7 @@ That's the facility that is hiding in a petrochemical plant. If you go to the PS
 Can you lay out?
 
 [01:05:55] Edward A. Dames:  
-Oh yes. The anthrax. If you if Scud missile or Katyusha rocket against the Israelis, now the target that I'm the target is actually Jerusalem. It's the old city itself. If you were to deliver a missile against Israel, anywhere in Israel, it would immediately it would explode, and that explosion would be ascertained as either a high explosive, or if it were a chemical or biological, it would become almost immediately known. The Israelis are the most prepared nation in the world in terms of chemical and biological warfare. If that missile explosion was deemed to be biological, the Israeli people are so well prepared that there and I'll go into the preparations if you want the civil defense measures.
+Yes. Oh yes. The anthrax. If, if you, if you were to deliver a Scud missile or Katyusha rocket against the Israelis, now the target that I'm the target is actually Jerusalem. It's the old city itself. If you were to deliver a missile against Israel, anywhere in Israel, it would immediately it would explode, and that explosion would be ascertained as either a high explosive, or if it were a chemical or biological, it would become almost immediately known. The Israelis are the most prepared nation in the world in terms of chemical and biological warfare. If that missile explosion was deemed to be biological, the Israeli people are so well prepared that there and I'll go into the preparations if you want the civil defense measures.
 
 [01:06:50] Art Bell:  
 Oh, I saw it.
@@ -1025,10 +1025,16 @@ And when the sun evaporates the water in the gel, it slowly, day by day, it leav
 Good son.
 
 [01:14:28] Edward A. Dames:  
-So it's imperative to the Israelis, and I have contacts in the Israeli Defense Force, to watch for these kinds of things. To fly a helicopter above the hills, above the old city, look down from the helicopter with binoculars for anything that looks like a container that's open, because that is exactly what these things are going to be. The Iraqis will have plausible denial. After all, anthrax designer anthrax is everybody's weapon these days, so the Iraqis could say it wasn't us. For all intents and purposes, it could be some from Colorado.
+So it's imperative to the Israelis, and I have contacts in the Israeli Defense Force, to watch for these kinds of things. To fly a helicopter above the hills, above the old city, look down from the helicopter with binoculars for anything that looks like a container that's open, because that is exactly what these things are going to be. The Iraqis will have plausible denial. After all, anthrax designer anthrax is everybody's weapon these days, so the Iraqis could say it wasn't us. For all intents and purposes, it could be some guy from Colorado.
 
 [01:15:00] Art Bell:  
-Well, everybody, it's a possible thing now. It's true. If the Israelis are aware of who has attacked them, Ed, they have said, and I would expect that they would bring up from the desert floor some nuclear devices, and hence would begin Armageddon.
+Well.
+
+[01:15:00] Edward A. Dames:  
+Everybody, it's a possible thing now.
+
+[01:15:01] Art Bell:  
+It's true. It's true. If the Israelis are aware of who has attacked them, Ed, they have said, and I would expect that they would bring up from the desert floor some nuclear devices, and hence would begin Armageddon.
 
 [01:15:16] Edward A. Dames:  
 There's there in line. This becomes very interesting because the counter attack. Look at the attack site. It's Jerusalem itself.
@@ -1084,8 +1090,14 @@ I don't know, Art. I just don't know. There's what I did was look at one particu
 [01:17:58] Art Bell:  
 Absolutely.
 
-[01:17:59] Edward A. Dames:  
-Oh, what plenty of mangoes.
+[01:17:58] Edward A. Dames:  
+There's plenty of fish.
+
+[01:17:59] Art Bell:  
+Oh, plenty of fish, plenty of fruit.
+
+[01:18:00] Edward A. Dames:  
+There's plenty of, plenty of mangoes.
 
 [01:18:02] Art Bell:  
 Oh, yeah.

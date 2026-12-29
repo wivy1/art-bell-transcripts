@@ -329,10 +329,10 @@ Okay, it's it looks like a donut with a section cut out of it, and it's down clo
 Oh, I see. Okay. Oh, I might have it here. Let's see. I've got archetype form or neutral.
 
 [00:28:27] Charles Cagle:  
-That's it.
+That's it. That's it.
 
 [00:28:27] Art Bell:  
-That's it. Oh, that's it. Okay.
+Oh, that's it. Okay.
 
 [00:28:28] Charles Cagle:  
 That's it. That's the structure.
@@ -833,7 +833,13 @@ Right. Well, as a ham operator, they are able to detect the moment that occurs w
 Right.
 
 [01:02:58] Art Bell:  
-Right. And that's right. They believe they have already detected that, and we're on the way up.
+Right. And
+
+[01:02:58] Charles Cagle:  
+Yeah, that's right. That's right.
+
+[01:03:00] Art Bell:  
+They believe they have already detected that, and we're on the way up.
 
 [01:03:03] Charles Cagle:  
 Yeah, we're on the fast ascension phase of Cycle 23, which looks so far. If we follow past patterns, Cycle 23 looks like it could be the very largest solar maximum ever recorded in the history of the world.

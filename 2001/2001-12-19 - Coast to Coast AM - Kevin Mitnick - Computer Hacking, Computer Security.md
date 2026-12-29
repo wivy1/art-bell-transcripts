@@ -143,7 +143,13 @@ If you've got a genius, is this your son?
 Yeah.
 
 [00:24:38] Art Bell:  
-You've got a genius on your hands. Then. Yeah. Then you've got some responsibility to get one find one of these places, maybe even move if you have to. You sound like- are you in a truck right now?
+If you've got a genius on your hands, then-
+
+[00:24:40] Caller 2:  
+Yeah.
+
+[00:24:40] Art Bell:  
+Then, then you've got some responsibility to get one- find one of these places, maybe even move if you have to. You sound like- are you in a truck right now?
 
 [00:24:50] Caller 2:  
 Yeah, I'm sorry, I am.
@@ -662,7 +668,13 @@ Yeah, and I'm looking at my wallet now for I'm trying to see if I can pay it off
 Yeah, but don't you have to prove damages to some degree? In other words, yes, maybe the information, but unless you had used it or given it to a competitor or something like that, then where are the damages?
 
 [01:05:03] Kevin Mitnick:  
-Exactly, that was my defense team's position, and the government's position was, well, we just add up the value of the property, and it took Sun Microsystems they put $80 million into developing Solaris and Motorola put you know 200 billion into developing the MicroTAC Ultra Lite. So what they just simply did was add up those figures. And but that's not uncommon in hacker cases. I don't know if you're familiar with the Craig Neidorf case. This was a I think a kid at the time. He was in a he was involved with a group called the Atlanta Three. And what they did is they got access to a Southwest Bell computer that essentially had no password. They just found the dialing number and they dialed up and they were logged in with no password. And what they found on there was a document describing the E911 system. Wow. And I guess some technical jargon and how the you know maybe how the system was put together. I'm not really familiar with the information detail. And that article or that I'm sorry that document found its way into a online computer enthusiast magazine or a hacker magazine, if you will, called Phrack. P-H-R-A-C-K. And the government or the you know Southwestern Bell was very unhappy that that information ended up for in the public domain.
+Exactly, that was my defense team's position, and the government's position was, well, we just add up the value of the property, and it took Sun Microsystems they put $80 million into developing Solaris and Motorola put you know 200 billion into developing the MicroTAC Ultra Lite. So what they just simply did was add up those figures. And but that's not uncommon in hacker cases. I don't know if you're familiar with the Craig Neidorf case. This was a I think a kid at the time. He was in a he was involved with a group called the Atlanta Three. And what they did is they got access to a Southwest Bell computer that essentially had no password. They just found the dialing number and they dialed up and they were logged in with no password. And what they found on there was a document describing the E911 system.
+
+[01:05:58] Art Bell:  
+Wow.
+
+[01:05:58] Kevin Mitnick:  
+And I guess some technical jargon and how the you know maybe how the system was put together. I'm not really familiar with the information detail. And that article or that I'm sorry that document found its way into a online computer enthusiast magazine or a hacker magazine, if you will, called Phrack. P-H-R-A-C-K. And the government or the you know Southwestern Bell was very unhappy that that information ended up for in the public domain.
 
 [01:06:29] Art Bell:  
 Sure, they freaked out.
@@ -770,7 +782,13 @@ You do three, and you get out, and you do two under supervision.
 Right.
 
 [01:12:38] Kevin Mitnick:  
-In the federal system, you get sentenced to five years. You do four year four and a half years, and you still get three extra years of supervision. And interestingly, if you violate a term or condition of supervised release, even after you did all your time, the judge could actually has the power to impose a new prison sentence, and then when you get out, give you another term of supervised release. Wow! It's a very interesting system that the public is probably not aware of.
+In the federal system, you get sentenced to five years. You do four year four and a half years, and you still get three extra years of supervision. And interestingly, if you violate a term or condition of supervised release, even after you did all your time, the judge could actually has the power to impose a new prison sentence, and then when you get out, give you another term of supervised release.
+
+[01:13:00] Art Bell:  
+Wow!
+
+[01:13:00] Kevin Mitnick:  
+It's a very interesting system that the public is probably not aware of.
 
 [01:13:06] Art Bell:  
 I certainly wasn't. All right, you were a hacker. A lot of people argue about what a hacker is. What is the accurate definition from you of what a hacker is?
@@ -1559,7 +1577,25 @@ Oh.
 And I can tell you, I'm not at their office.
 
 [02:11:10] Art Bell:  
-How did you? How? Oh my God! So the story- I'm not sure you're supposed to believe, Kevin. You're not supposed to be doing stuff like that.
+How did you? How? Oh my God!
+
+[02:11:13] Kevin Mitnick:  
+So-
+
+[02:11:13] Art Bell:  
+No, see, now-
+
+[02:11:14] Kevin Mitnick:  
+So the moral of the story-
+
+[02:11:15] Art Bell:  
+I'm not sure you're supposed to be-
+
+[02:11:16] Kevin Mitnick:  
+Never believe that-
+
+[02:11:16] Art Bell:  
+Kevin. You're not supposed to be doing stuff like that.
 
 [02:11:19] Kevin Mitnick:  
 No, this is perfectly legal.

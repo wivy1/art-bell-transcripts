@@ -2632,10 +2632,22 @@ I just had a couple of questions, and I'll listen off the air.
 All right.
 
 [02:42:57] Caller 25 (Ben):  
-I was just wondering if there was any possibility that maybe nanotechnology could be used to create some kind of a container for nuclear waste, like a seamless, non-porous.
+I was just wondering if there was any possibility that maybe nanotechnology could be used to create some kind of a container for nuclear waste.
+
+[02:43:04] Art Bell:  
+Oh.
+
+[02:43:04] Caller 25 (Ben):  
+And maybe like a seamless, non-porous-
 
 [02:43:07] Art Bell:  
-Right. Oh no, a container for nuclear waste. That's a very good question. Your second one.
+Right.
+
+[02:43:07] Caller 25 (Ben):  
+Material.
+
+[02:43:08] Art Bell:  
+Oh no, a container for nuclear waste. That's a very good question. Your second one.
 
 [02:43:13] Caller 25 (Ben):  
 Well, if there was any way to create some kind of a maybe a combustible fluid or you know liquid cylinder to gas, I guess to replace oil.

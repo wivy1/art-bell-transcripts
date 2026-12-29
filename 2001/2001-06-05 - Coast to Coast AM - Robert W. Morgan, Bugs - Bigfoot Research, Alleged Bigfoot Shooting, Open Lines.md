@@ -2032,10 +2032,10 @@ Sure, it's textbook, and when they get hunted, that's exactly what they do. So h
 Robert, what do we know about these creatures? What are these creatures? I, you know, over the years I've done so many programs, and I range from thinking they're part of the paranormal, kind of disputed by what we just heard. I mean, if they were paranormal, they'd probably just blink out or some who knows what. And if they're not paranormal and they're real and what we seem to see when we look at photographs of them, then what are they?
 
 [02:05:05] Robert W. Morgan:  
-I think they are. They are an ancestor of humanity, of what of the Homo sapien today. We have this problem. We have this blind spot, Art, and that is it was caused by our religions that told us that 6,000 years ago the earth was created and we were put on it, and ever since that point, and it was created for us. We have the arrogance to believe that this entire world and all the animals and bugs and all this was created.
+I think they are. They are an ancestor of humanity, of what of the Homo sapien today. We have this problem. We have this blind spot, Art, and that is it was caused by our religions that told us that 6,000 years ago the earth was created and we were put on it, and ever since that point, and it was created for us. We have the arrogance to believe that this entire world and all the animals and bugs and all this stuff was created for us.
 
 [02:05:31] Art Bell:  
-Yeah, that all of this was created. That there wasn't. That there is no such thing as evolution.
+Yeah. Yeah, that all of this was created. That there wasn't. That there is no such thing as evolution.
 
 [02:05:36] Robert W. Morgan:  
 Exactly.
@@ -2603,6 +2603,12 @@ But my major question or thought is that I would hope for humanity's sake, that 
 
 [02:37:47] Art Bell:  
 Yeah, I.
+
+[02:37:49] Caller 11 (Robert):  
+Well-
+
+[02:37:49] Art Bell:  
+I, I, I think as-
 
 [02:37:49] Caller 11 (Robert):  
 For humanity purposes, I would hope.

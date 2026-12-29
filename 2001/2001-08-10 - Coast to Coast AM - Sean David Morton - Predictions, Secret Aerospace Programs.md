@@ -479,7 +479,19 @@ Oh, I'm sure it's coming. I mean, you know, I went to the Super Bowl this year, 
 And what's the possible purpose behind that?
 
 [01:31:04] Art Bell:  
-What could it be? To find terrorists? Well, it fits right in. I don't know. Listen, we're so short on time. We've got so much to cover. You know, I wrote a book with Whitley Strieber called Coming Superstorm. Now, there's a lot going on with this book, but there's a lot going on with the weather, and what we wrote then is now coming true. Even our nation's best meteorologists are beginning to say yes. There's a rapid climate change underway now, and that it's been going on for perhaps six years now. They're just continent onto it right now, but most of them are saying yes, it's underway, and they don't know how far it's going to go, but it's really cooking along right now, and the climate is definitely changing. What do you see ahead?
+What could it be? To find terrorists? Well, it fits right in. I don't know. Listen, we're so short on time.
+
+[01:31:12] Sean David Morton:  
+Okay.
+
+[01:31:12] Art Bell:  
+We've got so much to cover. You know, I wrote a book with Whitley Strieber called The Coming Superstorm.
+
+[01:31:16] Sean David Morton:  
+Of course. It's great. I've read it.
+
+[01:31:18] Art Bell:  
+Now, there's a lot going on with this book, but there's a lot going on with the weather, and what we wrote then is now coming true. Even our nation's best meteorologists are beginning to say yes. There's a rapid climate change underway now, and that it's been going on for perhaps six years now. They're just continent onto it right now, but most of them are saying yes, it's underway, and they don't know how far it's going to go, but it's really cooking along right now, and the climate is definitely changing. What do you see ahead?
 
 [01:31:54] Sean David Morton:  
 Well, the biggest change that I see this is all leading us up to 2012, and the 2012 date over and over and over again, even though it was a date that is marked by the Great Pyramid of Giza
@@ -743,7 +755,13 @@ Oh, okay.
 So where is that going?
 
 [01:58:11] Sean David Morton:  
-Once again, none of the markets are gonna. I mean, the sky's not falling in regards to the markets. What's going to happen with them is that I think that you're gonna. Whereas a lot of the crash that you're gonna see, or should I say the, I shouldn't say crash, bounce. That's a much better word for it. The bounce of the Dow Jones is going to come in October. Okay, forget Another big bounce in the Nasdaq, and from now with the Nasdaq at 1,966, I think both of the markets are actually going to go up between now and October, with another big crunch or bounce coming with the Nasdaq in once again November December, with a steady climb in the Nasdaq. Again, I think that by this time next year, you'll see the Nasdaq, you know, in about the 3,500 range.
+Once again, none of the markets are gonna. I mean, the sky's not falling in regards to the markets. What's going to happen with them is that I think that you're gonna. Whereas a lot of the crash that you're gonna see, or should I say the, I shouldn't say crash, bounce. That's a much better word for it. The bounce of the Dow Jones is going to come in October, I think.
+
+[01:58:29] Art Bell:  
+Okay, forget the Dow.
+
+[01:58:30] Sean David Morton:  
+Another big bounce in the Nasdaq, and from now with the Nasdaq at 1,966, I think both of the markets are actually going to go up between now and October, with another big crunch or bounce coming with the Nasdaq in once again November December, with a steady climb in the Nasdaq. Again, I think that by this time next year, you'll see the Nasdaq, you know, in about the 3,500 range.
 
 [01:58:53] Art Bell:  
 Wow,

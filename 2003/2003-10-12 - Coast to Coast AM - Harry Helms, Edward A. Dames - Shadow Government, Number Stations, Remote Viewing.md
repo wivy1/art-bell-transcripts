@@ -486,10 +486,22 @@ They should be listening to Ghost to Ghost right here instead of doing that. But
 The most common frequency is 6955 kilohertz.
 
 [00:30:08] Art Bell:  
-6955, and then I would assume up and down a little bit from that. They probably about ten
+6955, and then I would assume up and down a little bit from that. They probably stack up.
 
 [00:30:13] Harry Helms:  
-Kilohertz higher low with 6925, the second most popular frequency, and most of them are in sideband, either upper or lower sideband.
+Right, about ten kilohertz high or low with
+
+[00:30:15] Art Bell:  
+Yeah.
+
+[00:30:15] Harry Helms:  
+6925,
+
+[00:30:17] Art Bell:  
+Okay.
+
+[00:30:17] Harry Helms:  
+Uh, the second most popular frequency, and most of them are in sideband, either upper or lower sideband.
 
 [00:30:23] Art Bell:  
 And what sort of broadcasting are they doing?
@@ -894,10 +906,16 @@ Doctor Doom moniker. That nom de guerre had nothing to do, believe it or not, wi
 Well,
 
 [01:01:14] Edward A. Dames:  
-And I would brief at the old executive office building in the White House things like very nasty biological warfare threats that were on the horizon, things that are highly classified, ways that you could die that had nothing to do with vaporization and megatonage and throwweights, very, very diabolical. In fact, I'm going to talk about one of those tonight when I talk about China's most secret weapons program.
+And I would brief at the old executive office building in the White House things like very nasty biological warfare threats that were on the horizon, things that are highly classified, ways that you could die that had nothing to do with vaporization and megatonage and throwweights, very, very diabolical. In fact, I'm going to talk about one of those tonight
+
+[01:01:36] Art Bell:  
+Yeah, I know.
+
+[01:01:36] Edward A. Dames:  
+when I talk about China's most secret weapons program.
 
 [01:01:39] Art Bell:  
-I,
+I, I know.
 
 [01:01:40] Edward A. Dames:  
 That's how I got that name.

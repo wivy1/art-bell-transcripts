@@ -1009,7 +1009,13 @@ Lamb is about a lot of this. What I'm talking about tonight. It's about several 
 Speak.
 
 [01:30:55] Zeph Daniel:  
-Okay, terrorism and earth changes and lambs are. Well, I've identified them as people that are not on the dark side at all. These are the people that belong to God and just don't go the way of the world. They're just God's own.
+Okay, terrorism and earth changes and
+
+[01:31:01] Art Bell:  
+Okay.
+
+[01:31:01] Zeph Daniel:  
+Lambs are. Well, I've identified them as people that are not on the dark side at all. These are the people that belong to God and just don't go the way of the world. They're just God's own.
 
 [01:31:13] Art Bell:  
 Mostly undecided voters.
@@ -1156,13 +1162,13 @@ But how do you know that was God? I mean, usually when you're petitioning for a 
 Well, I was mad at the time.
 
 [01:39:10] Art Bell:  
-No, I understand, but I mean, you just wouldn't think God would be pleased being you know asked for you know the lightning bolt. I get
+No, I understand, but I mean, you just wouldn't think God would be pleased being you know asked for you know the lightning bolt.
 
 [01:39:19] Zeph Daniel:  
-It was so quick though, Art. It was like so.
+I- yeah, it was so quick though, Art. It was like-
 
 [01:39:21] Art Bell:  
-Are you sure it came from God?
+So are you sure it came from God?
 
 [01:39:22] Zeph Daniel:  
 I don't think it came from. I don't know.
@@ -1228,10 +1234,16 @@ Supposed to achieve perfection, I think.
 And yes, and souls are about the whole point of the soul and the learning and the emancipation of the soul is to learn to get to that point of eternity, to get free of death and suffering and hatred and all those things that bind us, that imprison us.
 
 [01:42:56] Art Bell:  
-Well, it sounds like there's a real dangerous path for the soul to potentially follow. I mean, with scalpers along the way who could toss you into a box. But then there
+Well, it sounds like there's a real dangerous path for the soul to potentially follow. I mean, with scalpers along the way who could toss you into a box. Uh, to-
 
 [01:43:07] Zeph Daniel:  
-Has to be permission for that. In other words, somewhere in that person's life, in that person's soul, there must be some kind of a permission. Like, say, for the abduction scenario, you may pray overtly about it, and you're still being abducted. Why is that? We know so many cases like that. You know, for example, that so we it's undeniable that people have prayed and not been delivered from that kind of affliction, some of that abduction stuff is just demonic. And
+But then there has to be permission for that. In other words, somewhere in that person's life, in that person's soul,
+
+[01:43:14] Art Bell:  
+Yes.
+
+[01:43:14] Zeph Daniel:  
+there must be some kind of a permission. Like, say, for the abduction scenario, you may pray overtly about it, and you're still being abducted. Why is that? We know so many cases like that. You know, for example, that so we it's undeniable that people have prayed and not been delivered from that kind of affliction, some of that abduction stuff is just demonic. And
 
 [01:43:35] Art Bell:  
 How much of it do you think is demonic, Zeph?

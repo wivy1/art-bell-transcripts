@@ -206,10 +206,16 @@ Good evening, fellas. Listen, it sounds to me like the basis of America's proble
 Yes. Yes.
 
 [00:15:02] Caller 4 (Jim):  
-How do their families move forward and science move forward?
+How do they- how do their families move forward and-
+
+[00:15:04] Michael Horn:  
+Yes.
+
+[00:15:04] Caller 4 (Jim):  
+Science move forward?
 
 [00:15:05] Michael Horn:  
-Yes. Yes. To both parts about the money thing here, we're way off base. The way to live, they have gone through tremendous struggles. Obviously, they're not perfect. But let me get to the thing about the families. They raise up to three children. They live without money, but they have a very specific contribution that each citizen has to make to the good of the society in order to draw from it all the things that they want to have. They work at least two hours a day, a minimum of two hours a day, and they learn because they live 700 to 1,000 years. They're learning up to 70 occupations.
+Yes. To both parts about the money thing here, we're way off base. The way to live, they have gone through tremendous struggles. Obviously, they're not perfect. But let me get to the thing about the families. They raise up to three children. They live without money, but they have a very specific contribution that each citizen has to make to the good of the society in order to draw from it all the things that they want to have. They work at least two hours a day, a minimum of two hours a day, and they learn because they live 700 to 1,000 years. They're learning up to 70 occupations.
 
 [00:15:37] Caller 4 (Jim):  
 That's nice.

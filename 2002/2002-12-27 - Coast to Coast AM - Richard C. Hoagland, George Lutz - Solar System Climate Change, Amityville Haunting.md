@@ -2206,14 +2206,32 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [02:29:31] Art Bell:  
 It is. George Lutz is my guest. He with his family lived the real Amityville horror. In a moment, we'll get back to him. If you have a question, that's what our phone lines are for. So it's now or never. I'm intensely curious about something, George. You contacted me, and you obviously then wanted to do this interview. I wonder why.
 
-[02:29:57] George Lutz:  
-You're going off the air, and I never have talked to you. You have the greatest respect around the country, around the world, about these kinds of things.
+[02:29:55] George Lutz:  
+You're going off the air, and I never have talked to you. You have -
 
-[02:30:08] Art Bell:  
+[02:29:58] Art Bell:  
+That's true.
+
+[02:29:59] George Lutz:  
+The greatest respect around the country,
+
+[02:30:02] Art Bell:  
+Oh, that's very kind. Thank you.
+
+[02:30:02] George Lutz:  
+around the world, about these kinds of things.
+
+[02:30:04] Art Bell:  
 Well, I surely appreciate your having contacted me.
 
-[02:30:12] George Lutz:  
-And the there's another side to this, and you and I spoke of this. Yes. The part about Father Malachi Martin was very important to me. I haven't been able to verify it with your archives. It's just my inability to find the right program when he said that, and when he exposed it for what it was, and that wasn't very important to me. But also that over the years there have been some I don't know another way to put it, real loudmouth people about you know calling this a hoax, and it's not a hoax. And I've gotten to the point where I'm really tired of even hearing that.
+[02:30:09] George Lutz:  
+And the - there's another side to this, and you and I spoke of this.
+
+[02:30:12] Art Bell:  
+Yes.
+
+[02:30:13] George Lutz:  
+The part about Father Malachi Martin was very important to me. I haven't been able to verify it with your archives. It's just my inability to find the right program when he said that, and when he exposed it for what it was, and that wasn't very important to me. But also that over the years there have been some I don't know another way to put it, real loudmouth people about you know calling this a hoax, and it's not a hoax. And I've gotten to the point where I'm really tired of even hearing that.
 
 [02:30:45] Art Bell:  
 Yeah, I never thought it was a hoax, George, for what that's worth.

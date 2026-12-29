@@ -29,7 +29,13 @@ Good. This is Sean, Western New York.
 Yes, Sean.
 
 [00:26:55] Caller 1 (Sean):  
-A few brief things about your little story there on NASA. I'm not- I haven't even hit 30 yet, and I thought about maybe dabbling in a little bit of politics, okay? And of course the delusions of grandeur and the daydreaming brought me up. It's like, wow, what if I could actually sit into a position that would help me push for more space exploration? You know, thinking more money for NASA.
+A few brief things about your little story there on NASA. I'm not- I haven't even hit 30 yet, and I thought about maybe dabbling in a little bit of politics, okay?
+
+[00:27:07] Art Bell:  
+All right.
+
+[00:27:08] Caller 1 (Sean):  
+And of course the delusions of grandeur and the daydreaming brought me up. It's like, wow, what if I could actually sit into a position that would help me push for more space exploration? You know, thinking more money for NASA.
 
 [00:27:25] Art Bell:  
 Sure.
@@ -824,7 +830,13 @@ I had a job and I worked hard and had a family and was providing for them. So I 
 Gotcha. Okay. Back to the hospital room, and now you're outside the hospital room. You're in the corridor, and there are what you described almost as shadow beings, indistinct beings, beckoning you to come forward or come with them.
 
 [01:11:13] Howard Storm:  
-Right, and we started walking down the hall of the hospital, and at some point I became aware that the hallway of the hospital was kind of endless, and there weren't any walls or ceiling or lights or anything. It was just- we're moving through a space now without any distinction at all. It's just endless space, and we're walking, walking. And if I were to try and duplicate this part of the journey, I would have to walk maybe 100 miles or something. Wow, just went on and on and on and on for what seemed like not just hours but days or weeks.
+Right, and we started walking down the hall of the hospital, and at some point I became aware that the hallway of the hospital was kind of endless, and there weren't any walls or ceiling or lights or anything. It was just- we're moving through a space now without any distinction at all. It's just endless space, and we're walking, walking. And if I were to try and duplicate this part of the journey, I would have to walk maybe 100 miles or something.
+
+[01:11:44] Art Bell:  
+Wow.
+
+[01:11:45] Howard Storm:  
+Just went on and on and on and on for what seemed like not just hours but days or weeks.
 
 [01:11:50] Art Bell:  
 Do you remember during that time considering whether you were- I mean, were you intellectualizing at all, thinking, "Gee, where am I going? Who are these people? Why am I doing this? Is this such a smart idea?" Were you doing any of that sort of thinking, or?

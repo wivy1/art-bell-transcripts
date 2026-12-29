@@ -1345,7 +1345,13 @@ I sense you feel that for the first time that we are hearing honest voices from 
 Yes, Linda, I do. I just don't know what to say after hearing all of this. I don't know what to say. I'm
 
 [02:49:40] Linda Moulton Howe:  
-You know one thing. Just put in here. I know. In a footnote, when I met the Colonel two nights ago, the first thing he said to me, he said, "Linda Moulton Howe, how did you get all of that classified material in your books?" And he said, "And how did you do it alone?" He said, "At least I had a gun." And I think part of this big story is that we've had this huge civilian curiosity with so many people like the ones in Roswell. This 50th anniversary, they knew, they have known, they had their hands on, and we have pushed. And then there has been people like Colonel Corso, who had a gentleman's agreement with an extraordinary general who did finally pass. But his order was for Colonel Corso to then tell the story. And now we may begin to see that the civilian effort that's been pushing forward.
+You know one thing?
+
+[02:49:41] Art Bell:  
+Stunned.
+
+[02:49:42] Linda Moulton Howe:  
+Just put in here. I know. In a footnote, when I met the Colonel two nights ago, the first thing he said to me, he said, "Linda Moulton Howe, how did you get all of that classified material in your books?" And he said, "And how did you do it alone?" He said, "At least I had a gun." And I think part of this big story is that we've had this huge civilian curiosity with so many people like the ones in Roswell. This 50th anniversary, they knew, they have known, they had their hands on, and we have pushed. And then there has been people like Colonel Corso, who had a gentleman's agreement with an extraordinary general who did finally pass. But his order was for Colonel Corso to then tell the story. And now we may begin to see that the civilian effort that's been pushing forward.
 
 [02:50:45] Art Bell:  
 Maybe we'll break it all open. Linda, we're out of time. That's it. I mean, we're flat out.

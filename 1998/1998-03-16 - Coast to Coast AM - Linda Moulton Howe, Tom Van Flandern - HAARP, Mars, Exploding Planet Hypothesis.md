@@ -596,16 +596,16 @@ Well, that's an interesting point because the face looks like a human face rathe
 I understand.
 
 [01:18:57] Tom Van Flandern:  
-If it looks like a human face, and coincidentally, we didn't finish the chronology of explosions, but apparently the most recent of these explosions dates from 3.2 million years that's the one that produced the final pole shift on Mars, then that would mean that possibly the inhabitants of this the inhabitants who built these the structure on Mars may have been looking for a new home as recently as 3 million years ago, and that's just the date as nearly as we can estimate it for the origin of the hominid species here on Earth. Missing link and all is about 3 million years ago. So this conjectural line of evidence suggests that maybe they are
+If it looks like a human face, and coincidentally, we didn't finish the chronology of explosions, but apparently the most recent of these explosions dates from 3.2 million years that's the one that produced the final pole shift on Mars, then that would mean that possibly the inhabitants of this the inhabitants who built these the structure on Mars may have been looking for a new home as recently as 3 million years ago, and that's just the date as nearly as we can estimate it for the origin of the hominid species here on Earth. Missing link and all is about 3 million years ago. So this conjectural line of evidence suggests that maybe they-
 
 [01:19:51] Art Bell:  
-Us.
+They are us.
 
 [01:19:52] Tom Van Flandern:  
 Yes, maybe we evolved somewhere else and transferred to this planet.
 
 [01:19:58] Art Bell:  
-Who? Well, now you've really got some people angry. It does, however, fortunately or unfortunately, it does make sense. It really does make sense. Now, I take it that you have run this by some of your peers, and I wonder what sort of reaction you're. Well, I'll tell you what. We're at the top of the hour. This is a lot of information, and I want to be sure I understand it. So when we come back from the break, it's a good long one for you. We will again roll over the evidence, the new evidence that causes Dr. Van Flandern to suggest the world had better get ready for a surprise on Mars. I'm Art Bell, and this is Coast to Coast AM.
+Whew. Well, now you've really got some people angry. It does, however, fortunately or unfortunately, it does make sense. It really does make sense. Now, I take it that you have run this by some of your peers, and I wonder what sort of reaction you're. Well, I'll tell you what. We're at the top of the hour. This is a lot of information, and I want to be sure I understand it. So when we come back from the break, it's a good long one for you. We will again roll over the evidence, the new evidence that causes Dr. Van Flandern to suggest the world had better get ready for a surprise on Mars. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:21:25] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.

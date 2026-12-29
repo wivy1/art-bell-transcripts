@@ -694,7 +694,7 @@ Let me move on to one I found this week. Okay. Sure. This is top news. So he's t
 Ah, yes.
 
 [00:48:48] David John Oates:  
-Okay. Yes. So I'm just loading this one up now. And when you hear these reversals, by the way, you'll hear how in the media they lose that sing-song tone to it because reversals has have been processed and they're actually, I mean, the speech has been processed. You're using compressed sound and you lose the top of the wave, the waveform's clipped off, and so the reversal has a more of a robotic tone to it.
+Okay. Yes. So I'm just loading this one up now. And when you hear these reversals, by the way, you'll hear how in the media they lose that sing-song tone to it because reversals has have been processed and they're actually, I mean, the speech has been processed. You're using compressed sound and you lose the top of the wave, the waveform's clipped off, and so the reversal has a more of a robotic tone to it, okay?
 
 [00:49:14] Art Bell:  
 Okay. Sure.
@@ -1780,7 +1780,7 @@ Is that one clear?
 Clear.
 
 [01:27:22] David John Oates:  
-Good.
+Good. Okay.
 
 [01:27:23] Art Bell:  
 Yes. Yes, I can hear that.

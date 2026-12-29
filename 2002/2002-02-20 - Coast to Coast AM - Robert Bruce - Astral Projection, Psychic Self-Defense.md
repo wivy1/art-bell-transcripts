@@ -770,7 +770,13 @@ Oh, yeah.
 And the instant-
 
 [01:07:01] Art Bell:  
-That is in essence giving it permission, then. Yes.
+That is in essence giving it permission, then.
+
+[01:07:04] Robert Bruce:  
+Yes.
+
+[01:07:04] Art Bell:  
+Uh-huh.
 
 [01:07:05] Robert Bruce:  
 Exactly, which seems to be an important issue, especially with demons or higher order entities. And the instant I did that, it struck me. It in a way it hit me in the mouth, in the lower right lip, paralysed me, and where it hit me is quite important. It swelled up very, very quickly, and I had a lump there the size of a walnut, and I was paralysed and tortured. Is the only way I could describe it for about probably 15 minutes.

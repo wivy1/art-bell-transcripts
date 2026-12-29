@@ -179,13 +179,13 @@ Ah, yeah, of course. Depending upon the exposure and
 When
 
 [00:16:45] Richard C. Hoagland:  
-And where. Now, when you say the number, you mean the number that I sent you, or the number? Well,
+And where. Now, when you say the number, you mean the number that I sent you, or the number?
 
 [00:16:48] Edgar Mitchell:  
-Any number of course. Yes,
+Well, any number, of course.
 
 [00:16:49] Richard C. Hoagland:  
-Yes, it should.
+Yes, yes, it should.
 
 [00:16:50] Edgar Mitchell:  
 And if it's a dome of some sort, I mean that's what comes to mind as I hear your description here.
@@ -368,22 +368,16 @@ Exactly. That's the way the correlating data should occur if we're looking at re
 If you're looking at real stuff.
 
 [00:35:50] Edgar Mitchell:  
-Now, if indeed you're looking at real stuff, it should show up in every photograph, and maybe it will, maybe Maybe
-
-[00:36:00] Richard C. Hoagland:  
-It won't. Maybe it
-
-[00:36:00] Edgar Mitchell:  
-Won't.
+Now, if indeed you're looking at real stuff, it should show up in every photograph, and maybe it will, maybe it won't.
 
 [00:36:01] Richard C. Hoagland:  
 Let me stop you there, Ed.
 
 [00:36:03] Edgar Mitchell:  
-Okay. Let me
+Beg pardon?
 
 [00:36:04] Richard C. Hoagland:  
-Stop you there. The two pieces of data I can absolutely attest to tonight: the single frame photo AS14-66-9301, which you have. All right, that's the single Hasselblad showing you putting up the camera underneath some of this stuff, looking north, and then the mosaic we have that Shepard took, which has another frame of you taken a few seconds later, which are two separate pictures. We see an optical parallax. We see a physical movement of this stuff west of you on the horizon between the two pictures. Shepard stepped back. He took one. He took that picture right at the base of the ladder. Then he stepped back a few feet and began this mosaic. The stuff on the horizon physically moves relative to you between these two pictures.
+Let me stop you there. The two pieces of data I can absolutely attest to tonight: the single frame photo AS14-66-9301, which you have. All right, that's the single Hasselblad showing you putting up the camera underneath some of this stuff, looking north, and then the mosaic we have that Shepard took, which has another frame of you taken a few seconds later, which are two separate pictures. We see an optical parallax. We see a physical movement of this stuff west of you on the horizon between the two pictures. Shepard stepped back. He took one. He took that picture right at the base of the ladder. Then he stepped back a few feet and began this mosaic. The stuff on the horizon physically moves relative to you between these two pictures.
 
 [00:37:00] Art Bell:  
 All right,

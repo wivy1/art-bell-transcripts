@@ -1258,10 +1258,10 @@ Valley, Nebraska.
 Valley, Nebraska. All right, welcome.
 
 [01:41:20] Caller 3:  
-Hello, doc, are you a doctor? Are
+Hello, doc, are you a doctor?
 
 [01:41:23] Albert Taylor:  
-You talking to me?
+Are you talking to me?
 
 [01:41:24] Caller 3:  
 Yes.
@@ -1919,16 +1919,16 @@ Right.
 Some people I've heard. You know, I was in Crete with Raymond Moody a couple weeks ago, and Raymond was asking me about some astronomers have been peering through a telescope, focusing in on one star, and all of a sudden they they whoosh and they were floating above the telescope, looking at themselves down below.
 
 [02:17:56] Art Bell:  
-Boy, I bet
+Boy, I bet you-
 
 [02:17:57] Albert Taylor:  
 You!
 
 [02:17:57] Art Bell:  
-I'll bet you wouldn't find many astronomers who would admit that. Oh,
+I'll bet you wouldn't find many astronomers who would admit that.
 
 [02:18:00] Albert Taylor:  
-I wouldn't either. You talked about spackling the spackles on the ceiling last time I was on the show.
+Oh, I wouldn't either. You talked about spackling the spackles on the ceiling last time I was on the show.
 
 [02:18:06] Art Bell:  
 That's right.

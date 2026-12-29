@@ -633,10 +633,10 @@ Yes.
 Well, how would- How can you justify your friends' friends in that building killing innocent women and children at Waco?
 
 [00:39:21] Caller 8 (Shelley):  
-He worked in the Social Security office, sir. He
+He worked in the Social Security office, sir. He worked-
 
 [00:39:23] Douglas Palaschak:  
-Worked. I'm talking about his friends who worked in the BATF and the DEA.
+I'm talking about his friends who worked in the BATF and the DEA.
 
 [00:39:27] Art Bell:  
 Now, now it's okay to kill by association. Is that, is that what you're saying, Douglas?
@@ -2434,10 +2434,16 @@ Yes, sir.
 And I'm a military vet. I've been in for 10 years, and I was listening earlier to, I guess it's the attorney that wants to
 
 [02:24:32] Art Bell:  
-Represent McVeigh.
+Represent McVeigh, yeah.
 
 [02:24:33] Caller 43:  
-Right. Well, let's not forget something about our founding fathers and things like that. That you are innocent till proven guilty.
+Right.
+
+[02:24:34] Art Bell:  
+Mm-hmm.
+
+[02:24:35] Caller 43:  
+Well, let's not forget something about our founding fathers and things like that. That you are innocent till proven guilty.
 
 [02:24:43] Art Bell:  
 That's right.
@@ -2774,10 +2780,10 @@ Well, I don't know whether it is or not. It's a hard show. This series of shows 
 Well, I'm just I'm still stunned that I got in so soon. I've been trying for a couple hours on and off. You know.
 
 [02:50:50] Art Bell:  
-I'm glad. I'm glad you made
+Well, I'm glad. I'm glad you made it.
 
 [02:50:52] Caller 47:  
-It. I don't want to waste the time. Waste it, but it was, it's excellent show, and I wanted it. I lost my train of thought. I'm just so excited I got through. Anyways, I imagine having somebody else that might have another sentence. I get out. I'm kind of nervous, but anyhow.
+I don't want to waste the time. Waste it, but it was, it's excellent show, and I wanted it. I lost my train of thought. I'm just so excited I got through. Anyways, I imagine having somebody else that might have another sentence. I get out. I'm kind of nervous, but anyhow.
 
 [02:51:10] Art Bell:  
 I appreciate the sentiment, sir.

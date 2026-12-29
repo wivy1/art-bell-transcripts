@@ -284,7 +284,7 @@ And let's say there's Modesto. Modesto also has area code 209.
 Right.
 
 [00:30:41] John Draper:  
-To reach a distant operator in a distant city, you dial two o nine one two one. One two one is the operator code. I don't believe these codes are used anymore. It's like, hell, talk about them. When that happens, there's no way to distinguish whether you want to call Fresno or
+To reach a distant operator in a distant city, you dial two o nine one two one. One two one is the operator code. I don't believe these codes are used anymore. This is why I can tell- talk about them. When that happens, there's no way to distinguish whether you want to call Fresno or
 
 [00:31:02] Art Bell:  
 Modesto.
@@ -4289,7 +4289,7 @@ Yeah, I've been trying to get on Art Bell's web page from America Online.
 Yes.
 
 [02:35:06] Caller 26 (Dave):  
-And I connected there, first couple, first couple times, and now I'm getting a message back saying that.
+And I connected there, first couple, first couple times, and now I'm getting a message back saying that the server is-
 
 [02:35:16] Art Bell:  
 Yes, we understand. Listen, it's a problem with America Online. Our webpage is up, but AOL is having some kind of problem connecting to it.
@@ -5117,12 +5117,12 @@ And unfortunately, or fortunately, whichever way you want to look at it, I never
 All right, that that is a fair question. I don't want to get into any freaking modern details because we'll get into freaking trouble. So, imagine the phone companies do bill differently, don't they? In other words, I see a lot of advertisements. Some guys bill you for seconds, minutes, rounded off to the nearest minute, that kind of thing.
 
 [03:00:50] John Draper:  
-Well, okay, Pac Bell and AT&T bill you for the first minute, whether or not you talk for the first minute. They also, if you're using a calling card, they also will bill you, I believe, 80¢ for every call. That's AT&T's rates. At least that's what AT&T's rates were last time I checked. Now they may have changed. And don't quote me
+Well, okay, Pac Bell and AT&T bill you for the first minute, whether or not you talk for the first minute. They also, if you're using a calling card, they also will bill you, I believe, 80¢ for every call. That's AT&T's rates. At least that's what AT&T's rates were last time I checked. Now they may have changed. And don't quote me on this, please.
 
-[03:01:12] Caller 36:  
-On this, please.
+[03:01:12] Art Bell:  
+All right. All right.
 
-[03:01:13] John Draper:  
+[03:01:14] John Draper:  
 Pac Bell also, I believe, charges a smaller surcharge fee, but they're also charged by the minute. You pay for the
 
 [03:01:24] John Draper:  

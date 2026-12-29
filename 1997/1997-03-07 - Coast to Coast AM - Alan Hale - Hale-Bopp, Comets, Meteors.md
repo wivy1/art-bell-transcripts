@@ -2805,10 +2805,10 @@ Hey, I'm all right.
 I got a few things to ask you about. Number one is I'm a mutual fan of the great movie Twelve Monkeys.
 
 [02:43:03] Art Bell:  
-Oh, I love that
+Oh, I love that movie.
 
 [02:43:04] Caller 23:  
-Movie. The greatest movie I've ever seen. I love that movie. Just everything about it is just so wonderful. The music just goes perfect all the time. It's like, wow, man, you know.
+The greatest movie I've ever seen. I love that movie. Just everything about it is just so wonderful. The music just goes perfect all the time. It's like, wow, man, you know.
 
 [02:43:10] Art Bell:  
 Yep.
@@ -3639,10 +3639,16 @@ Yep.
 Well, I'm not saying he is, but I mean.
 
 [03:05:43] Art Bell:  
-I'm not. I'm not saying I am either. That's true. So I've given about as much thought to that as I have to my own situation.
+I'm not. I'm not saying I am either.
+
+[03:05:45] Caller 34 (Chris):  
+That's true.
+
+[03:05:46] Art Bell:  
+So I've given about as much thought to that as I have to my own situation.
 
 [03:05:50] Caller 34 (Chris):  
-Just that you know, we only all we know about the her program is really what he's told us and what the government tells us. It's not really a lot. How do we know that's really what it's for? I mean, they really wouldn't tell you what the true purpose of HAARP is for.
+Just that you know, we only all we know about the HAARP program is really what he's told us and what the government tells us. It's not really a lot. How do we know that's really what it's for? I mean, they really wouldn't tell you what the true purpose of HAARP is for.
 
 [03:06:04] Art Bell:  
 Well, but that's what Nick Begich has been saying. So, if HAARP has some very, very innocent explanation, then then why has the government been hesitant to come on shows like mine and say that?

@@ -740,13 +740,13 @@ Yeah. For four years, I mean, that were the happiest days of my life. I mean, it
 But you could feel it like a switch being thrown right when you started that show you were somebody else
 
 [00:38:11] Chuck Barris:  
-Somebody else I joke about you know like I was having my midlife crisis on coast to coast television, but it wasn't that. It was that's a joke, and it's not even a funny joke. It was something, some other thing got out there. I mean, I broke every rule that I told all my hosts to do all the time. I would always, you know, tell my hosts to don't be bored with it. Just you know, the public likes a routine. You know, don't think you have to push the envelope because the show will carry you. You know, the show will go on and it'll make you a star and so forth. Well, when I went on to do the show, I thought I was boring to death out of my audience. I pushed the envelope as far as I can go week after week, and I'm convinced now, after it's all over, that high-powered television shows, the high-powered people-they all push.
+Somebody else I joke about you know like I was having my midlife crisis on coast to coast television, but it wasn't that. It was that's a joke, and it's not even a funny joke. It was something, some other thing got out there. I mean, I broke every rule that I told all my hosts to do all the time. I would always, you know, tell my hosts to don't be bored with it. Just you know, the public likes a routine. You know, don't think you have to push the envelope because the show will carry you. You know, the show will go on and it'll make you a star and so forth. Well, when I went on to do the show, I thought I was boring to death out of my audience. I pushed the envelope as far as I can go week after week, and I'm convinced now, after it's all over, that high-powered television shows, the high-powered people -
 
-[00:39:05] Art Bell:  
-They're off.
+[00:39:04] Art Bell:  
+They all push the envelope.
 
-[00:39:06] Chuck Barris:  
-They're off.
+[00:39:05] Chuck Barris:  
+They're off. They're off.
 
 [00:39:06] Art Bell:  
 No, yeah, they're off. They all push the envelope. The stuff that succeeds pushes the envelope.
@@ -2159,19 +2159,16 @@ All right, all right, all right, all right, all right. Right. You know, I think 
 I don't even know what you are talking about.
 
 [02:05:31] Art Bell:  
-The most embarrassing moment that you made love with your that you made whoopee with your wife.
+The most embarrassing moment on the Newly-
 
-[02:05:38] Chuck Barris:  
-Yeah, where?
+[02:05:34] Chuck Barris:  
+That you made love with your - that you made whoopee with your wife?
 
 [02:05:39] Art Bell:  
-Yeah, and I let's not answer it here because
+And where, yeah, and I - let's not answer it here because -
 
 [02:05:42] Chuck Barris:  
-No, it's in the movie.
-
-[02:05:43] Art Bell:  
-Go to the movie.
+No, it's in the movie. Go, go to the movie.
 
 [02:05:44] Art Bell:  
 Oh, you do have it in the movie.
@@ -2183,7 +2180,13 @@ Yeah.
 Oh, excellent. Okay.
 
 [02:05:46] Chuck Barris:  
-The go to the movie. I just want to clarify. You know, when I said you know odd and I meant in a good way that these people were just I would see a Gong Show fan I'd say that's somebody like after my own heart. They were just a little different than your normal viewer.
+The -
+
+[02:05:47] Art Bell:  
+Go to the movie, folks.
+
+[02:05:48] Chuck Barris:  
+I just want to clarify. You know, when I said you know odd and I meant in a good way that these people were just I would see a Gong Show fan I'd say that's somebody like after my own heart. They were just a little different than your normal viewer.
 
 [02:06:04] Art Bell:  
 Oh, I'm totally weird. I'm completely weird. I maybe it's the only way you can do this kind of thing. I don't know. Wildcard line, you're on the air with Chuck Barris. Hi.

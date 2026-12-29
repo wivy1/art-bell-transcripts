@@ -1016,10 +1016,22 @@ No, I'm afraid that's another thing I haven't seen, but I have, I have indeed he
 Well, it seems like you're right in the same vein as Melchizedek there with his tapes.
 
 [02:37:35] Graham Hancock:  
-This is Drunvalo Melchizedek. Yes,
+This is Drunvalo Melchizedek. Yes, yes.
 
 [02:37:37] Caller 20 (Beth):  
-Yes. Yes, I think that you'd enjoy listening to those tapes, and they were very enlightening for me. And listening to you, I'm just saying, right on. Thank you. And I'm behind you. Thank you. Made me so happy tonight, and you too, Art, for coming back to the United States.
+Yes, I think that you'd enjoy listening to those tapes, and they were very enlightening for me. And listening to you, I'm just saying, right on.
+
+[02:37:44] Graham Hancock:  
+Thank you.
+
+[02:37:44] Caller 20 (Beth):  
+And I'm behind you.
+
+[02:37:45] Graham Hancock:  
+Thank you.
+
+[02:37:45] Caller 20 (Beth):  
+And you made me so happy tonight, and you too, Art, for coming back to the United States.
 
 [02:37:50] Art Bell:  
 Okay, Beth. Thanks.

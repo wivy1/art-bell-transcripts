@@ -1694,10 +1694,10 @@ Yes.
 I put this one off for a couple of years. Actually, I was a little bit spooked by it, to tell you the truth. I don't spook easily, but this one I really I didn't know if I wanted to know, and we ran it as a project. And now, when we run these, the viewers are in the blind; they do not know what the target is.
 
 [02:28:56] Art Bell:  
-Right. Okay.
+Right.
 
-[02:28:58] Ed Dames:  
-So that should be stressed, and they're advanced targets too. You wouldn't want to try this as an inexperienced viewer. There's too difficult to handle. The Antichrist is a field effect; it's not a person. This was very surprising. That's why I'm talking about it because it was surprising to us.
+[02:28:57] Ed Dames:  
+Okay? So that should be stressed, and they're advanced targets too. You wouldn't want to try this as an inexperienced viewer. There's too difficult to handle. The Antichrist is a field effect; it's not a person. This was very surprising. That's why I'm talking about it because it was surprising to us.
 
 [02:29:16] Art Bell:  
 A field effect.
@@ -2071,11 +2071,20 @@ Yes, sir.
 [02:47:32] Caller 9 (Matt):  
 Yeah, I wanted to ask, Mr. Actually, Major Dames, a question here. I pretty much followed your show there, Art, here for about the past year. Matter of fact, it's my birthday tonight, or actually this morning here, and this is the first time they've been able to get a hold of you for a 12 months.
 
-[02:47:47] Art Bell:  
-All right.
+[02:47:46] Art Bell:  
+Happy birthday. All right.
+
+[02:47:48] Ed Dames:  
+It's my mother's birthday today too.
 
 [02:47:48] Caller 9 (Matt):  
-It's my mother's birthday today too. Yeah, thank you. Yeah, I am. I followed your show here, and I followed you know pretty much Major Dames through the path, you know, the plant pathogen and everything else. Right. And I'm wondering, have you guys been able to break through that? I guess the year 2000 barrier. Is there going to be a light at the end of the tunnel for all of us here? Because my own feeling is that this is a gut feeling that we are in for some pretty bad times. It's going to come quick, swift, hard, and it's going to be pretty horrific. But in the long run, it's going to be better for all the generations beyond.
+And, um- Yeah, thank you. Yeah, I, um, I followed your show here, and I followed you know pretty much Major Dames through the path, you know, the plant pathogen and everything else, and I-
+
+[02:47:57] Art Bell:  
+Right.
+
+[02:47:58] Caller 9 (Matt):  
+And I- I'm wondering, have you guys been able to break through that? I guess the year 2000 barrier. Is there going to be a light at the end of the tunnel for all of us here? Because my own feeling is that this is a gut feeling that we are in for some pretty bad times. It's going to come quick, swift, hard, and it's going to be pretty horrific. But in the long run, it's going to be better for all the generations beyond.
 
 [02:48:20] Art Bell:  
 Don't even have to. This is basically the light at the end of the tunnel question, and you did tonight for the first time answer that you can look past this, whatever it is.

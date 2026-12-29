@@ -525,10 +525,16 @@ Yes. Yes. And I know of several cases where the abductee first saw the creatures
 As the grays. So it might be concluded that these creatures, whatever in the hell they are, are able to present themselves in a way that would be less stressful for the abductee.
 
 [00:40:36] Ann Druffel:  
-I would think so. Yes, that's exactly what my working hypothesis is at this time. And my database, I have 250 rational people that I have investigated as abductees, but among those are 70 resisters. And the 250 database, the creatures do not fall into the classes that other researchers discover. The other classes are the insectoid, the reptilians, the Nordics, and the grays.
+I would think so. Yes, that's exactly what my working hypothesis is at this time. And my database, I have 250 rational people that I have investigated as abductees, but among those are 70 resisters. And the 250 database, the creatures do not fall into the classes that other researchers discover. The other classes are the insectoid, the reptilians,
+
+[00:41:06] Art Bell:  
+Yes.
+
+[00:41:06] Ann Druffel:  
+The Nordics, and the grays.
 
 [00:41:08] Art Bell:  
-Yes. Yes.
+Yes.
 
 [00:41:08] Ann Druffel:  
 So in my 250 database, there's all sorts of creatures of every shape and size, all humanoid except one.

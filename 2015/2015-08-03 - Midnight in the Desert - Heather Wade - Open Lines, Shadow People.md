@@ -1721,10 +1721,22 @@ I'm doing well. Where are you?
 I am in Virginia.
 
 [01:51:22] Art Bell:  
-Virginia. Yeah. Beautiful, beautiful part of the country.
+Virginia.
+
+[01:51:24] Caller 21 (Michael):  
+Yep.
+
+[01:51:24] Art Bell:  
+Beautiful, beautiful part of the country.
 
 [01:51:26] Caller 21 (Michael):  
-It is. It really is. Yeah. So I have a couple plus one questions for you. Okay, that's all right.
+It is. It really is. Yeah. So I have a couple plus one questions for you.
+
+[01:51:31] Art Bell:  
+Okay.
+
+[01:51:31] Caller 21 (Michael):  
+If that's all right.
 
 [01:51:32] Art Bell:  
 Sure.
@@ -2000,7 +2012,13 @@ Two months later, I mean, excuse me. On November, my father had passed away, and
 See, now we're talking about a real dad here. Did you hear the poor lady who called about the hex earlier?
 
 [02:04:02] Caller 24 (Sylvia):  
-I did. Oh my God, that gave me chills. Who would? Well, I can't. I couldn't believe that. Oh my God. Anyway, my father says to me, you know, you have to tell his wife what happened.
+I did.
+
+[02:04:02] Art Bell:  
+Yeah.
+
+[02:04:02] Caller 24 (Sylvia):  
+Oh my God, that gave me chills. Who would? Well, I can't. I couldn't believe that. Oh my God. Anyway, my father says to me, you know, you have to tell his wife what happened.
 
 [02:04:12] Art Bell:  
 Right.

@@ -289,10 +289,10 @@ Hey, Art. Finally, honored to talk to you.
 Oh well, I'm glad to have you.
 
 [00:26:24] Caller 4:  
-Hey, I'm calling from Cleveland here, and I don't know what you heard about this, and I'm not getting much detail here. I
+Hey, I'm calling from Cleveland here, and I don't know what you heard about this, and I'm not getting much detail here.
 
-[00:26:31] Art Bell:  
-Listen. I've been getting all these emails about something being up in Cleveland. What the hell's going on in Cleveland?
+[00:26:29] Art Bell:  
+Oh, I, I, listen. I've been getting all these emails about something being up in Cleveland. What the hell's going on in Cleveland?
 
 [00:26:38] Caller 4:  
 All I know is, it's strange. Only the station which is WTAM, which carries your show here,
@@ -1492,10 +1492,10 @@ No, it would maybe it would change in the long term, I think, but it wouldn't ca
 I think you're right. I really do think you're right. All right, off on another limb here. Could there be any alien in us?
 
 [01:39:36] David Darling:  
-In our genes. In our
+In our genes? In our genetic makeup?
 
 [01:39:38] Art Bell:  
-Genetic. In our genetic. In fact, I believe that there's still a big missing link, and they are not exactly sure how man leaped forth, leapt forth onto the planet. We don't exactly have that nailed down yet, right?
+In our genetic- In fact, I believe that there's still a big missing link, and they are not exactly sure how man leaped forth, leapt forth onto the planet. We don't exactly have that nailed down yet, right?
 
 [01:39:52] David Darling:  
 Exactly. Yeah. I mean, and it was a spectacular flowering.

@@ -773,10 +773,22 @@ Yes.
 And so you have a magnetic coil on the ground, and it holds this tube up in the air. And the vehicle, which is accelerated on the ground, just like in a roller coaster, coasts up through this tube. And when it comes out, it's in space.
 
 [01:37:56] Art Bell:  
-Holy smokes! I've never heard of this concept. I've never heard of this concept. How do you? I can't. I mean, like with the space elevator, how do you hold this thing?
+Holy smokes! I've never heard of this concept.
+
+[01:38:00] John C. Mankins:  
+Hmm?
+
+[01:38:00] Art Bell:  
+I've never heard of this concept.
+
+[01:38:02] John C. Mankins:  
+Yeah.
+
+[01:38:02] Art Bell:  
+How do you- I can't. I mean, like with the space elevator, how do you hold this thing? How do you hold this thing?
 
 [01:38:10] John C. Mankins:  
-Well, in this case, you actually have to hold it down because it wants to go up because of the magnetic field, so you hold it down like holding down one of these balloons on New Year's Day in New York.
+Well, in this case, in this case you actually have to hold it down because it wants to go up because of the magnetic field, so you hold it down like holding down one of these balloons on New Year's Day in New York.
 
 [01:38:25] Art Bell:  
 Oh, I'm trying to get a picture of this in my mind, and I'm not having success. You create a magnetic field, an electromagnetic field, yes?
@@ -1475,7 +1487,13 @@ Right.
 The only thing, only tests that were done on the U.S. side that I'm familiar with were done at much lower altitudes, like, for example, the very high power test that was done out at Goldstone.
 
 [02:33:35] David Kagan:  
-Exactly. Yes, I'm familiar with that. Yeah. And John, I do have another question, if I may, Mr. Bell, ask this other question. Are you familiar at all with also the OTA's assessment of tropospheric heating? Now they do state on the same page, 180 of that document that tropospheric heating could result in weather modification. Have you conducted any other further research into the possibility that a solar power satellite employing microwaves could possibly modify the Earth's environment?
+Exactly. Yes, I'm familiar with that.
+
+[02:33:37] John C. Mankins:  
+Yeah.
+
+[02:33:38] David Kagan:  
+And John, I do have another question, if I may, Mr. Bell, ask this other question. Are you familiar at all with also the OTA's assessment of tropospheric heating? Now they do state on the same page, 180 of that document that tropospheric heating could result in weather modification. Have you conducted any other further research into the possibility that a solar power satellite employing microwaves could possibly modify the Earth's environment?
 
 [02:34:12] Art Bell:  
 Reasonable question, I think.

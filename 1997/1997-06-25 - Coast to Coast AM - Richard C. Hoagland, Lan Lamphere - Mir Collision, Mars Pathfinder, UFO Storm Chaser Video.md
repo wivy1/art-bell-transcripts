@@ -842,10 +842,10 @@ Yes, it's called HAARP in Alaska. Yes.
 Yeah. Well, it went off for the second time on June the 17th.
 
 [01:32:36] Art Bell:  
-Right. And ever
+Right.
 
 [01:32:37] Caller 2:  
-Since then, we've had all this weird weather.
+And ever since then, we've had all this weird weather.
 
 [01:32:40] Art Bell:  
 Well, there are a lot of people who feel that HAARP is contributing to the weather difficulties. I tend to doubt that they are presently. They're not at power levels that. But you never know. They intend to go to 100 billion watts.

@@ -995,7 +995,13 @@ The other two have roughly 150, and those.
 All right, it's going to be hard for people to choose. If you were to say right now,
 
 [01:26:24] Lee Elders:  
-I would say Voyagers of the Sixth Sun. That's their newest, that has the best footage to date, and it gives the story of the pilots and the collision that took place. Really. The air traffic controllers, they're on camera, they're backlit, but they talk about what's happening over their skies, what they're tracking on radar.
+I would say Voyagers of the Sixth Sun. That's their newest, that has the best footage to date, and it gives the story of the pilots and the collision that took place.
+
+[01:26:36] Art Bell:  
+Really?
+
+[01:26:36] Lee Elders:  
+And the air traffic controllers, they're on camera, they're backlit, but they talk about what's happening over their skies, what they're tracking on radar.
 
 [01:26:45] Art Bell:  
 All right, so there you have it, folks, and that number again is 1-888-814-6494. Voyagers of the Sixth Sun would be the recommended tape. Let's take a few calls with the remaining time. West of the Rockies, you're on the air with Lee and Brit Elders. Hi.
@@ -1403,7 +1409,19 @@ I remember you were talking earlier about these, you know, UFOs or whatever they
 No, never read it. Nope.
 
 [01:45:11] Caller 8:  
-She describes similar things. It was like a like looked like a meteor. Like it had kind of a white head with a really long orange tail. Mm. Kind of sparking like you were talking about earlier, but it wasn't green.
+She describes similar things. It was like a like looked like a meteor. Like it had kind of a white head with a really long orange tail.
+
+[01:45:19] Art Bell:  
+Mm.
+
+[01:45:20] Caller 8:  
+Kind of sparking like you were talking about earlier,
+
+[01:45:22] Art Bell:  
+Right.
+
+[01:45:22] Caller 8:  
+but it wasn't green.
 
 [01:45:23] Art Bell:  
 Well, things you know, look. Things that re-enter the atmosphere spark. They're burning up.
@@ -1517,7 +1535,13 @@ I have three quick comments if there's time.
 Yes, sir.
 
 [01:49:53] Caller 10 (Larry):  
-Okay. The first one is on the reclamation plants. It's not just cats and dogs. I used to live down in Wichita, and there's one of them there. Yeah. And they take anything in there that roadkill doesn't matter what it is. But
+Okay. The first one is on the reclamation plants. It's not just cats and dogs. I used to live down in Wichita, and there's one of them there.
+
+[01:49:59] Art Bell:  
+Yeah.
+
+[01:50:00] Caller 10 (Larry):  
+And they take anything in there that roadkill doesn't matter what it is. But
 
 [01:50:04] Art Bell:  
 Yeah, it mentions that in the article. Roadkill. I mean, we've got to be out of our minds. This is going to cause. Anyway, go ahead, sir.

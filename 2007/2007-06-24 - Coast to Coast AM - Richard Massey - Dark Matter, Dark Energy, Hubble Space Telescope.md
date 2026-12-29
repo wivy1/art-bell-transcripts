@@ -1004,13 +1004,25 @@ Oh yeah, there are active optics programs, as they're known, where the a normal 
 Exactly, Professor. We are once again at a break point. I would think you could use the Hubble as a reference in understanding the distortion the ground-based telescopes are seeing. Anyway, we'll talk about this in a moment. We'll be right back. There really are countries where they turn back time. You know, it's amazing. Travel a little bit. Listen, the question that I'm going to ask, that I began to ask prior to the break, was using the Hubble as a reference, a nice, clear, undistorted view of all that is out there that we can see without the blinking, without the fog of the atmosphere that Earth-based telescopes are subject to, even the good ones in Hawaii, and the very best locations we can get. I guess Arizona has one, and on and on. But with the Hubble as a reference, and in this technological age we live in, it seems to me, if you have a reference, and then you have an Earth-based telescope, and you look at the two of them, that you probably could do a very great deal to, in essence, clear up with technology the distortion we get with Earth-based telescopes. It's a good question, and we'll ask it in a moment. For example, Professor, we can eliminate noise if we have a noise that is annoying us. We now can make. We have headphones we can put on that blank out the noise, create another noise, and actually virtually eliminate the annoying noise so we don't even hear it. That's done with audio. So what I'm proposing is that using the Hubble as a reference point, why could we not understand the distortion that we're seeing through Earth-based telescopes and technologically correct it?
 
 [01:40:59] Richard Massey:  
-That's actually a really good analogy. That it's that this active optics, this or changing the shape of the mirror, is exactly the optical equivalent of the of noise canceling headphones. That it's undoing the extra noise created by the atmosphere.
+That's actually a really good analogy. That it's that this active optics, this or changing the shape of the mirror, is exactly the optical equivalent of the of noise canceling headphones. That it's undoing the-
+
+[01:41:12] Art Bell:  
+Mm-hmm.
+
+[01:41:12] Richard Massey:  
+Extra noise created by the atmosphere.
 
 [01:41:16] Art Bell:  
 Yes.
 
 [01:41:17] Richard Massey:  
-So that really does do that. So that at the moment works with stars. If you have a bright star next to it, you know that that ought to look like just a pinpoint of light. Ah. And so if you can look at a bright star, you know that should look like a pinpoint of light, and you correct, you warp the mirror in such a way that that ends up recovering that pinpoint rather than a big blurry or twinkling dot.
+So that really does do that. So that at the moment works with stars. If you have a bright star next to it, you know that that ought to look like just a pinpoint of light.
+
+[01:41:25] Art Bell:  
+Ah.
+
+[01:41:26] Richard Massey:  
+And so if you can look at a bright star, you know that should look like a pinpoint of light, and you correct, you warp the mirror in such a way that that ends up recovering that pinpoint rather than a big blurry or twinkling dot.
 
 [01:41:41] Art Bell:  
 But it doesn't work for extrasolar planets, for example, or?

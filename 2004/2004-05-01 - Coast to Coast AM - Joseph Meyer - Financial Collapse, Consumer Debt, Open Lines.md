@@ -146,13 +146,13 @@ Yeah, I hope I'm as far away from the San Andreas Fault as possible when they st
 Wouldn't strike me as the. I suppose no, I just wouldn't do that. Under, I can't imagine the circumstance where I'd light one off in the fault.
 
 [00:27:19] Caller 3 (John):  
-No, that sounds kind of risky to me, no doubt. This is John in Atlanta, Art. You know, I know your views on global warming, whether it's you know caused by man or is cyclical. We-
+No, that sounds kind of risky to me, no doubt. This is John in Atlanta, Art. You know, I know your views on global warming, whether it's you know caused by man or is cyclical. We- regardless-
 
 [00:27:30] Art Bell:  
-No, sir. Those are my views on climate change itself. I see the climate as changing, whether it's cyclical or man's hand or both. I don't care. The change is underway, and all I'm saying is we shouldn't have our heads. Well, let's go with the polite way. In the sand, you know, not in the sand.
+Those are- no, sir. Those are my views on climate change itself. I see the climate as changing, whether it's cyclical or man's hand or both. I don't care. The change is underway, and all I'm saying is we shouldn't have our heads. Well, let's go with the polite way. In the sand, you know, not in the sand.
 
 [00:27:50] Caller 3 (John):  
-Yeah, you know, in my opinion, it's just my opinion. I could be completely wrong. I think man's hand has little or nothing to do with the climate change or global warming. You know, I've heard guests on your show over the years.
+Yeah, you know, I hear you. In my opinion, it's just my opinion. I could be completely wrong. I think man's hand has little or nothing to do with the climate change or global warming. You know, I've heard guests on your show over the years.
 
 [00:28:04] Art Bell:  
 Well, before you, okay, but before you get too carried away with that, do you have a computer?
@@ -404,7 +404,13 @@ No, I was going gonna. What was I gonna say?
 Yeah.
 
 [00:36:02] Caller 5 (Sergio):  
-Well, first of all, I was gonna tell him that the earth changes that he talks about that are not happening. Ha ha ha! And he makes you know fun of all this, just like you said, are totally wrong. Let me explain really quickly because I don't want to take a lot of your time. Obviously, but I'm a fan of yours since 1991 on Kellogg. Okay, I'm right here in Las Vegas. I just moved back from Arizona. Okay, but it doesn't matter where I come from or where I. All I can tell you is that this gentleman and I listen to him. Why? Because I'm a Cuban. Obviously, this guy had a lot of good things to say all this time, except one thing, Art. He didn't ever. He always put down the thing about the global warming, about everything else that you and I, and I say I because for other reasons. But you and Whitley absolutely know that this is happening.
+Well, first of all, I was gonna tell him that the earth changes that he talks about that are not happening. Ha ha ha! And he makes you know fun of all this, just like you said, are totally wrong. Let me explain really quickly because I don't want to take a lot of your time. Obviously, but I'm a fan of yours since 1991 on Kellogg. Okay, I'm right here in Las Vegas. I just moved back from Arizona.
+
+[00:36:33] Art Bell:  
+Okay.
+
+[00:36:33] Caller 5 (Sergio):  
+But it doesn't matter where I come from or where am I. All I can tell you is that this gentleman and I listen to him. Why? Because I'm a Cuban. Obviously, this guy had a lot of good things to say all this time, except one thing, Art. He didn't ever. He always put down the thing about the global warming, about everything else that you and I, and I say I because for other reasons. But you and Whitley absolutely know that this is happening.
 
 [00:37:06] Art Bell:  
 We absolutely know it's happening, is right. And all I can say is that Rush represents a particular political point of view. Some of which I agree with, and some of which I disagree with. And all these years, I have disagreed with Rush on this issue. All these years, I have felt, and feel now, that there's nothing that bars me from being a generally conservative kind of guy, and I am fairly conservative politically. Although I'm very much an independent registered, as you know, if you don't now you do. I'm a libertarian, technically, but I hold a lot of conservative viewpoints. That doesn't prevent me from thinking outside that particular box, and that is, you know, that conservatism and the right wing in America is a certain box, and I guess you've got to buy it all or buy none, according to some people. Well, I cherry pick, and I think a lot of people do. In other words, I think our environment and our climate change and all of this is very important because it's where we live. And so I don't choose to lockstep march along with the conservatives who say it's all a bunch of baloney. It's not a bunch of baloney. These changes, measured by Woods Hole and other scientific, clearly prestigious scientific organizations, they're real. If you choose to ignore them, then you're ignoring science. At your own peril, I might add. Wildcard line, you're on the air.

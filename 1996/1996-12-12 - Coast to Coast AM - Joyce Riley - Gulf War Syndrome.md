@@ -2886,13 +2886,7 @@ It's not too bad. It's actually warmed up a little bit today. It's around zero.
 Oh, regular heat wave, huh?
 
 [03:36:36] Caller 54:  
-Yeah,
-
-[03:36:37] Art Bell:  
-Yeah. It's
-
-[03:36:38] Caller 54:  
-Not bad.
+Yeah, yeah. It's not bad.
 
 [03:36:38] Art Bell:  
 Look, I'm going to give you the honors.

@@ -1162,8 +1162,14 @@ In the day.
 [01:43:28] Art Bell:  
 Right in the middle of and boom, she ran right into it. I think I remember that.
 
+[01:43:30] John Lear:  
+And-
+
+[01:43:31] Art Bell:  
+Yes?
+
 [01:43:31] John Lear:  
-Yes, I'm looking around. We I saw one or two, and then she stood up on the hood of the truck. He says, "There's got to be three of them here," and so we drove down the road south on the road that went to what's his name's ranch. What's was
+I'm looking around. We I saw one or two, and then she stood up on the hood of the truck. He says, "There's got to be three of them here," and so we drove down the road south on the road that went to what's his name's ranch. What's was
 
 [01:43:50] Art Bell:  
 Brazel?

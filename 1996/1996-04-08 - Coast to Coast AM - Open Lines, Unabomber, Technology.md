@@ -1498,10 +1498,16 @@ It is that, and I'll see what I can do for you. Thank you very, very much for th
 Yes. I'm calling in regards to Friday's last Friday show.
 
 [01:42:55] Art Bell:  
-Yes. Turn your radio off, sir. That's number one. Otherwise, you will sound very confused.
+Yes. Turn your radio off, sir.
 
-[01:43:02] Caller 18:  
-Sorry about that. Yeah. First, I wanted to say, my wife and I, we are new listeners to your show, and we're night owls, and well, we're devoted listeners now.
+[01:43:00] Caller 18:  
+Oh.
+
+[01:43:00] Art Bell:  
+That's number one. Otherwise, you will sound very confused.
+
+[01:43:01] Caller 18:  
+Okay. Sorry about that. I- Yeah. First, I wanted to say, my wife and I, we are new listeners to your show, and we're night owls, and well, we're devoted listeners now.
 
 [01:43:14] Art Bell:  
 Well, we're glad to have you.

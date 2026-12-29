@@ -395,10 +395,10 @@ Yeah, absolutely. You know, and the thing about it is is there's no the no conta
 I take it this is a county-level politician?
 
 [00:29:34] Ted Randall:  
-State level.
+State-level politician.
 
 [00:29:35] Art Bell:  
-State level, telling you to knock it off, huh?
+State level. State level, telling you to knock it off, huh?
 
 [00:29:38] Ted Randall:  
 Yeah, saying, well, you know, but in a nice way, saying, you know, you've upset them. They're not going to, you know, they may not donate the land and all that, you know. So I'd back off a bit, and then all of a sudden, you wouldn't hear anything else about this land donation, you know. And then the latest thing is that the local power company and the TVA are going to combine to make an industrial power park to guarantee power to certain businesses. Well, that sounded real well until they introduced this other element of surprise, and that is they're going to take three years to do an environmental study. And then I just come on corked on the air one morning, and I said, "Look, you build a nuclear power plant, you authorize a piece of ground to do nuclear fission on the banks of the Cumberland River, where Nashville, Tennessee gets its water supply. Okay, and you're saying that it's okay to build one of these things here. Now they want to do a little industrial power park. What more studying do they have to do to legitimate? You know, I mean, what else?

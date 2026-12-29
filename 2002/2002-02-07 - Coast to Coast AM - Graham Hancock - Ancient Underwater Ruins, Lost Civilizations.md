@@ -861,7 +861,7 @@ Well, in what way? In what way do you think they will now explain what they know
 You have to understand that the first for archaeologists who are invested in the present view of the past, which is a straight line development from rather simple and primitive beginnings through a nice series of gradual evolutionary steps until we get cities and eventually end up with what we have with what we have today. That such an idea simply cannot accommodate cities that are 9,000 years old at the bottom of the Gulf of Cambay. And in fact, I have to stress that the date on those cities, which is retrieved from carbon dated artefacts, is supported by sea level studies because there's a whole science which studies the extent to which sea level rose at the end of the last ice age, and this science puts the submergence of the Gulf of Cambay round about 7,700 years ago. So it means that the cities there couldn't have been built before that date, and so the carbon date of about 1,500 years older than that makes sense.
 
 [01:27:48] Art Bell:  
-All right. Well, maybe you can describe
+All right. Well, maybe you can describe the-
 
 [01:27:50] Graham Hancock:  
 To answer your question, very difficult for archaeologists to accommodate themselves to this. So the first and the first thing we're going to see is several years of intense, critical focus on these finds, to see if they can be dismissed. That will be the first thing that happens.
@@ -966,7 +966,7 @@ Oh, it sounds so much better. Yes. Uh huh.
 Good.
 
 [01:40:28] Art Bell:  
-All right. So you have
+All right. So you have been-
 
 [01:40:29] Graham Hancock:  
 The only problem for me now is I can't pace. You see, I like to pace when I'm talking. Now I'm fixed to the chair with a fixed line. But anyway, let's go.

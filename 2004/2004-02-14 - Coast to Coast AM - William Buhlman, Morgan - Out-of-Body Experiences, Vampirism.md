@@ -447,10 +447,16 @@ Well, see, I know I shouldn't be, but I'm even a little leery when the Red Cross
 Well, this is not for everyone. We know that people who are born to this are the people we invite to our group.
 
 [00:15:18] Art Bell:  
-It, I think, concerns me that there really are as many as you're claiming there. I mean, thousands of you in some cities. Do you think most are as devoted to the lifestyle as you are? I mean, is it a very serious thing once you're in it? That's in it. You're in it. Yes.
+It, I think, concerns me that there really are as many as you're claiming there. I mean, thousands of you in some cities. Do you think most are as devoted to the lifestyle as you are? I mean, is it a very serious thing once you're in it? That's in it. You're in it.
 
-[00:15:39] Morgan:  
-Yes. And especially in Las Vegas near you.
+[00:15:38] Morgan:  
+Yes. Yes.
+
+[00:15:39] Art Bell:  
+Yeah.
+
+[00:15:40] Morgan:  
+And especially in Las Vegas near you.
 
 [00:15:43] Art Bell:  
 Ah.
@@ -819,7 +825,13 @@ Oh, you mean of vampires?
 Yes. Yes.
 
 [00:27:19] Art Bell:  
-Oh my God! I did just Google vampire, and the links are absolutely endless.
+Oh my God! I did just Google vampire, and-
+
+[00:27:23] Morgan:  
+Yeah.
+
+[00:27:23] Art Bell:  
+The links are absolutely endless.
 
 [00:27:26] Morgan:  
 Mm-hmm.
@@ -1405,7 +1417,7 @@ Oh, I don't think I'm up for any donations.
 No. All right. Well,
 
 [00:37:51] Caller 8 (Fred):  
-I have another question.
+Wait, I have another question.
 
 [00:37:53] Art Bell:  
 Oh, you do?

@@ -2282,10 +2282,22 @@ Oh, yeah. Human mush
 About that?
 
 [02:49:05] Art Bell:  
-Human mush. Yes, absolutely. Well, you have heard about that. Served like breakfast food for the grays, sir. Great. I mean, they got to eat too.
+Human mush. Yes, absolutely.
+
+[02:49:06] Caller 20 (John):  
+Well, you have heard about that.
+
+[02:49:07] Art Bell:  
+Served like breakfast food for the grays, sir.
+
+[02:49:10] Caller 20 (John):  
+Great.
+
+[02:49:10] Art Bell:  
+I mean, they gotta eat too, you know.
 
 [02:49:11] Caller 20 (John):  
-What do you think about this? Do you think that the government is working with the grays, or do you think this is still just a rumor?
+Well, what do you think about this? Do you think that the government is working with the grays, or do you think this is still just a rumor?
 
 [02:49:17] Art Bell:  
 I look. I have no idea until you've discovered the nature of my sense of humor. I guess I ought to be careful. I've never heard of any such thing. Mixing humans with. I was just kidding. I know of no such thing. I don't know where people get this kind of thing. Underground bases where they're turning humans into mush and breakfast food for grays. Oh gee. Note, hi Art. I'm a Christian, and there is no question that the Bible only gives a hint as to what's happened before Adam was created, in this present history, for if the universe is indeed billions of years old, who knows what other civilizations and in what planets they could have lived on? Planets, he might say. I have the gifts of Hoagland, and there's something on the moon and Mars. That's gifts, actually. We need to explore it until we find the answer. P.S. I saw your hand on Vidian. You sure got tore up. Yes, I sure did, and it sure is swelling up too. As I said, no good deed goes unpunished. Okay, back to the lines.

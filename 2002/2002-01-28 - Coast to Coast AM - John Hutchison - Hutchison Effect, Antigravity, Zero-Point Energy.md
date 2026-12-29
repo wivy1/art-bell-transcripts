@@ -2314,7 +2314,13 @@ Hi, Art. How are you?
 Okay.
 
 [01:45:18] Caller 11:  
-John, I have two rather simple questions for you. Okay. You sort of started to segue to it when you mentioned something about taking your project into the entertainment industry. Just focusing simply on levitation. Have you ever been approached by a magician?
+John, I have two rather simple questions for you.
+
+[01:45:22] John Hutchison:  
+Okay.
+
+[01:45:22] Caller 11:  
+You sort of started to segue to it when you mentioned something about taking your project into the entertainment industry. Just focusing simply on levitation. Have you ever been approached by a magician?
 
 [01:45:38] John Hutchison:  
 No, not by magician. No.

@@ -215,7 +215,13 @@ Okay, I don't think it's fair to say that nothing has been done. That's inaccura
 I'm talking about inside the borders of the United States. Actually, the Taliban and Al Qaeda are actually making a comeback in Afghanistan because we really didn't clean up the problem there. But you know, if you if we had it, I mean, if we had a choice after 9/11 between attacking Iraq or rounding up every illegal alien in America, I think level headed Americans would have said, "Let's get the illegal aliens out of America." Because in that net, you would get the American haters, agents, foreign agents who hate America who want to destroy America, terrorist groups. You have to realize it's also a fundraising apparatus that they're setting up in America.
 
 [00:33:42] Art Bell:  
-And I know that is going on. Yeah, but I think that most fair Americans would not say that a reasonable reaction would be to round up every single illegal alien. I just don't think that would be a fair reaction.
+I know that is going on. Yeah.
+
+[00:33:44] Caller 4:  
+You know what?
+
+[00:33:44] Art Bell:  
+But I think that most fair Americans would not say that a reasonable reaction would be to round up every single illegal alien. I just don't think that would be a fair reaction.
 
 [00:33:57] Caller 4:  
 All right, you're a pretty sharp guy, and usually on the ball. But you, I think you're wrong. I went. What Bush is doing is he's invading the world. He's inviting the world to America, and we're in hot to the world currently. Got to remember on 9/11. Also, people forget. Now I was in New York at the time, the night of 9/11 attack. The bomb squad went to the Empire State Building. They said it was false alarm. The bomb squad also went to the GW, the George Washington Bridge, false alarm. Now I'm under the belief that unless it's obvious, they will never say there was a terrorist attack or anything was there. We don't know if anything was planted in those two structures that day or that night. Also, after right after 9/11, Clean Air Chrissy went down to the Trade Center and said the air was clean. Now I was down there that night. I usually I hate to use the term, but it was a toxic dump. That's how bad it smelt down there. Clean Air Chrissy was saying it was good for the Bush administration. Also, a couple of months later, one of the big banks had a vault in the Trade Center, and as soon as all the gold was removed, they were telling the firemen to get out of there. You're not part of the recovery no more. Giuliani, America's mayor, he's a caricature. They were arresting the firemen. You should have seen how outraged the people of New York City were when that was taking place, so folks, if you're going to let them sugarcoat everything, because these politicians today, I mean, to me, it's ghoulish and macabre to see these politicians give speeches about 9/11 when they're the ones responsible for 9/11 by keeping the borders wide open. Two of those terrorists, or two or three of them, were already on CIA Al Qaeda watch list. They gave you ever see the app? You should see the applications for their visas. They're incomplete. They're not even complete. And they were now flight schools telling the flight instructors and those patriotic flight instructors said, "We have Arab-speaking guys in this in our flight schools who can't even really can't speak English, but they want to. They don't want to learn how to land the planes." Come on!
@@ -575,8 +581,11 @@ Okay, let's see what happens. Wildcard line, you're on the air with Doctor Steve
 [02:01:46] Caller 7 (Wink):  
 Yes. You hear me?
 
+[02:01:49] Steven M. Greer:  
+Yes.
+
 [02:01:49] Art Bell:  
-Yeah. Bet I can. Sure.
+You bet I can. Sure.
 
 [02:01:50] Caller 7 (Wink):  
 Fantastic. Art Bell, Steven Greer. This is Wink calling from Los Angeles. I had been on a CSETI trip with Doctor Greer a year ago in July in Crestone, Colorado. It was amazing. The question I have is, Doctor Greer, you have a lot of. You mentioned in your book and on your website that you still have a lot of footage of more than whatever has been released on the DVD that's already out, and just wondering what's going to happen with that because I know there's so much of it at the same time to be getting bogged down into whatever kind of form that would be, you know, available to view it in. At the same time, better to just get it out and let people see it. I don't know what your thoughts are on that.
@@ -750,7 +759,13 @@ Yeah, that's correct. Yeah, when I was in South America, we found the same thing
 Right. Right.
 
 [02:24:00] Art Bell:  
-All right, Doctor. Thank you very much. And let's try Heather in California. Heather, you're on the air.
+All right, Doctor.
+
+[02:24:01] Steven M. Greer:  
+Thank you.
+
+[02:24:01] Art Bell:  
+Thank you very much. And let's try Heather in California. Heather, you're on the air.
 
 [02:24:08] Caller 13 (Heather):  
 Thank you for taking my call. I want to thank both of you, Art and Doctor Greer. I think you are true heroes and true benefactors of humanity. You do incredible work.

@@ -731,7 +731,13 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 [00:55:05] Art Bell:  
 Now once again, here I am. Good evening, everybody. This is Dreamland. Dave Oester and Sharon Gill are my guests. They've written a book called Twilight Visitors. It is a compilation of many, many ghost stories, and they are not ghostbusters, but ghost. Well, buddies would be closer to it, I guess. And we'll get back to them in just one moment. Well, no. Let's do it now.
 
-As a matter of fact, I've got several faxes in already. You two, and so let me hit you with some rapid-fire questions from Philipsburg, Pennsylvania. Somebody wants to know about altered states. You know what a psychomanteum is, I presume? Yeah. A sensory deprivation chamber, and would this kind of thing, in your opinion, lead to the likelihood of being able to make contact with entities? In other words, altered states.
+As a matter of fact, I've got several faxes in already. You two, and so let me hit you with some rapid-fire questions from Philipsburg, Pennsylvania. Somebody wants to know about altered states. You know what a psychomanteum is, I presume?
+
+[00:55:45] Dave Oester:  
+Yes.
+
+[00:55:46] Art Bell:  
+A sensory deprivation chamber, and would this kind of thing, in your opinion, lead to the likelihood of being able to make contact with entities? In other words, altered states.
 
 [00:56:07] Dave Oester:  
 That's a good question. You know, when you get into the state that, like, the shamans get into to access the higher regions of the mind, I can't answer. I really don't know.
@@ -880,7 +886,13 @@ Or hear.
 And children overall at a young age are able to see into the infrared range where we as adults have grown so far past that we've lost the ability. Animals, cats especially, react.
 
 [01:08:37] Art Bell:  
-It is true about cats. Oh yes. Hold on just a moment. We'll be right back to you. I have cats and I can certainly confirm that. Cats are very sensitive to areas and things that we know nothing about. Can't hear, can't feel, can't see. I don't know what that says about cats, but I believe it to be true.
+It is true about cats.
+
+[01:08:38] Sharon Gill:  
+Oh yes.
+
+[01:08:39] Art Bell:  
+You two, hold on just a moment. We'll be right back to you. I have cats and I can certainly confirm that. Cats are very sensitive to areas and things that we know nothing about. Can't hear, can't feel, can't see. I don't know what that says about cats, but I believe it to be true.
 
 Now I also believe to be true. Essentially, what that lady said, and they just affirmed, that there are people that can see things that have developed, in effect, an ability that the rest of us, through the noise of everyday living, have essentially simply forgotten about. We'll be right back. How many of you two still there?
 
@@ -1096,7 +1108,13 @@ Maybe they'll change the name from Nightline to Night Spirit. I don't know. He d
 Yeah, and not really so much on the aspect that we cover the real aspect of entities or ghosts or whatever they are, but sort of the dress up and go get candy aspect, or the let's go look at the fireworks. Well, that'd be Fourth of July, but getting my holidays mixed up here. But the mask and the candy business and all the rest of it, instead of this aspect.
 
 [01:19:05] Dave Oester:  
-Well, you know there is a different aspect of it over in the Orient. You know where they honor their ancestors. Yes. And there are many of the Eastern folks over there, Asians that you know believe their ancestors are there with them.
+Well, you know there is a different aspect of it over in the Orient. You know where they honor their ancestors.
+
+[01:19:12] Art Bell:  
+Yes.
+
+[01:19:12] Dave Oester:  
+And there are many of the Eastern folks over there, Asians that you know believe their ancestors are there with them.
 
 [01:19:19] Art Bell:  
 Well, I lived on the island of Okinawa, and there is an interesting custom they have, which I got to participate in once, where at a certain time of the year, you go to a cave or a location, and you reverently clean the bones of your dead ancestors. And that makes me ask again about the link between the place of burial and the entities. In other words, try not to build on top of a graveyard of some sort. Is it generally true that entities stay close to what was their body?

@@ -296,7 +296,13 @@ Because you know there's a lot of things out there that we don't know about, and
 I know, but I was going to say there's a lot of people out there like the former you, you know, who are going to go, oh man, look at this typical lousy video, no videographer here, and they're going to criticize heavily and they're going to laugh at you because that's what you did to people before. So I mean, you must, I'm sure you've got words for these people. Well, well, hold those words. We'll get them. We'll get them after the break. What happened to Stan Romanek is real. There's no question about it. And when you watch both videos all the way through, you realize this is the absolute truth, plain and simple. It's the absolute truth. He had a really close encounter. That's why MUFON is all over it. And for a change, he had a video camera with him. Poor as the video is in many ways, it is extremely substantial in other ways. So this experience is far from over. Some pretty strange things have happened to Stan. In between sightings, absolutely amazing things, and maybe it'll help us understand the nature of the phenomena that we're facing to hear about them. Stay right there. Now I think we should hear about the rest of Stan's experience, and it's so much more than you've heard so far. So, Stan, I think we've established, you know, that what you saw was absolutely real. Period. I mean, there's no question in my mind about it. What would happen between these two encounters?
 
 [00:24:27] Stan Romanek:  
-Well, you know, I've never actually hit an animal with my car ever. Really? I take that back. When I was a teenager, it was snowing really hard, and I bumped into a dog, kind of slow, and he went yapping off into the night, but
+Well, you know, I've never actually hit an animal with my car ever.
+
+[00:24:35] Art Bell:  
+Really?
+
+[00:24:36] Stan Romanek:  
+I take that back. When I was a teenager, it was snowing really hard, and I bumped into a dog, kind of slow, and he went yapping off into the night, but
 
 [00:24:47] Art Bell:  
 I've got a few rabbits on notched on the side of my car. You just those stupid things; they don't know which way to go, and you see them, and then they're either going to go away or right in front of you, and there's nothing you can do.
@@ -1064,13 +1070,28 @@ Okay. So while doing this, I looked very much in detail at Uri Geller and a lot 
 Yeah, let's talk about Geller a little bit. I've had him on the air here. He's a very interesting fellow, and we did some experiments on the air, something I rarely do, and hundreds and hundreds of people had watches start.
 
 [00:56:18] Neil Slade:  
-Really? Now I did not hear, but a small portion of the Geller show.
+Really? Now-
+
+[00:56:18] Art Bell:  
+Oh yeah, yeah.
+
+[00:56:19] Neil Slade:  
+I did not hear but a small portion of the Geller show.
 
 [00:56:22] Art Bell:  
-Okay,
+Okay, well-
 
 [00:56:23] Neil Slade:  
-Well that it actually happened. Oh yeah, it actually on your show.
+That actually happened-
+
+[00:56:23] Art Bell:  
+It happened.
+
+[00:56:24] Art Bell:  
+Oh yeah, it actually happened.
+
+[00:56:25] Neil Slade:  
+On your show?
 
 [00:56:26] Art Bell:  
 Yeah, because I got the emails.
@@ -1586,7 +1607,19 @@ So we're hoping in the next couple years that we can actually have exactly that 
 It takes money.
 
 [01:30:20] Neil Slade:  
-It takes a lot of money. Yes. And so not at that particular point yet, but all of the subjective data, all of the feedback, all of the research that Lingo did for many years, it all points to that. Yes, something is definitely happening here, and it is certainly within the realm of possibility, that we will be able to trace, we will be able to link the imaging of the imagery type of amygdala exercises with exactly the type of increase in blood flow to the frontal lobes and the decrease in the fight or flight types of responses. But every indicator that we have subjectively points to that at this point, anyway. And you know, just the basic tenets of neuroanatomy say that this is certainly possible, if not extremely likely, and so forth.
+It takes a lot of money.
+
+[01:30:23] Art Bell:  
+Yeah.
+
+[01:30:23] Neil Slade:  
+Yes, and-
+
+[01:30:24] Art Bell:  
+I know.
+
+[01:30:24] Neil Slade:  
+And so not at that particular point yet, but all of the subjective data, all of the feedback, all of the research that Lingo did for many years, it all points to that. Yes, something is definitely happening here, and it is certainly within the realm of possibility, that we will be able to trace, we will be able to link the imaging of the imagery type of amygdala exercises with exactly the type of increase in blood flow to the frontal lobes and the decrease in the fight or flight types of responses. But every indicator that we have subjectively points to that at this point, anyway. And you know, just the basic tenets of neuroanatomy say that this is certainly possible, if not extremely likely, and so forth.
 
 [01:31:21] Art Bell:  
 I want to talk for a second about the nature of the brain, if you wouldn't mind. It's going to get off on sort of a limb here, but I've had a really profound experience recently, Neil. Really, really profound. Maybe you heard it. You know, I know you listen to the show sometimes. Did you hear the show with Pam?
@@ -1769,7 +1802,13 @@ Okay. This was in 1952. He returned to the Himalayas to intensify his meditative
 Same idea, not quite as radical, but I mean same idea.
 
 [01:50:05] Neil Slade:  
-Very yes, I would believe that you would start to see things sitting in a dark cave. Sure. I am familiar with some retreats that are done in Japan, in which people fast and spend very long periods of time in meditation, and when you do that and are in isolation and the sense all the senses are turned off, then you start getting input of various kinds from within the brain. Now one of the people very heavily involved with bringing Swami Rama to the United States was a Dr. Elmer Green of the Menninger Foundation in Topeka, Kansas. This was a research laboratory that was set up to investigate mind-body control, and one of the experiments that they did, and this went on for a very long period there, was brainwave training, in which subjects were wired up to a feedback machine, which indicated to them what level brainwaves they were experiencing, and in this particular experiment, they were learning how to produce theta waves. Now, theta waves are slower than both beta and alpha waves, and are related to that. That condition, just as you're falling asleep, or just as you're coming out of dream state in the morning, and the brain in our brain lab, we call this morning pre-consciousness, and it's sort of a half alert, you know, half asleep state where you see images, and we've associated that with some elements of ESP and telepathy and precognition.
+Very yes, I would believe that you would start to see things sitting in a dark cave.
+
+[01:50:10] Art Bell:  
+Sure.
+
+[01:50:12] Neil Slade:  
+I am familiar with some retreats that are done in Japan, in which people fast and spend very long periods of time in meditation, and when you do that and are in isolation and the sense all the senses are turned off, then you start getting input of various kinds from within the brain. Now one of the people very heavily involved with bringing Swami Rama to the United States was a Dr. Elmer Green of the Menninger Foundation in Topeka, Kansas. This was a research laboratory that was set up to investigate mind-body control, and one of the experiments that they did, and this went on for a very long period there, was brainwave training, in which subjects were wired up to a feedback machine, which indicated to them what level brainwaves they were experiencing, and in this particular experiment, they were learning how to produce theta waves. Now, theta waves are slower than both beta and alpha waves, and are related to that. That condition, just as you're falling asleep, or just as you're coming out of dream state in the morning, and the brain in our brain lab, we call this morning pre-consciousness, and it's sort of a half alert, you know, half asleep state where you see images, and we've associated that with some elements of ESP and telepathy and precognition.
 
 [01:52:19] Art Bell:  
 Yes,
@@ -1931,7 +1970,13 @@ I was waiting, and you know, I was kind of trying hard, you know. I mean, I was 
 Oh, that's right. That's correct.
 
 [02:05:27] Neil Slade:  
-But every time I went outside, I was looking up, and Stan said to me, says he says they're up there, they're all over the place. You know, this was his feeling. Now, of course, since you'd seen them so many times, he says just look up. So I made a real effort, and so I was focusing, deliberately focusing my consciousness up there. So as it turns out, one day when it wasn't predominant in my mind, of course. All right, when I wasn't trying hard, yeah, there it was. And in fact, I didn't even have. You know, I've got these video cameras with these huge zoom lenses on them, right? You know, 400, you know, 200 power zoom. Sure. You know, you could count the wings on a dragonfly a mile away with these cameras. All I had with me on the on this one day was my little tiny Fuji, you know, three times zoom still camera,
+But every time I went outside, I was looking up, and Stan said to me, says he says they're up there, they're all over the place. You know, this was his feeling. Now, of course, since you'd seen them so many times, he says just look up. So I made a real effort, and so I was focusing, deliberately focusing my consciousness up there. So as it turns out, one day when it wasn't predominant in my mind, of course. All right, when I wasn't trying hard, yeah, there it was. And in fact, I didn't even have. You know, I've got these video cameras with these huge zoom lenses on them, right? You know, 400, you know, 200 power zoom.
+
+[02:06:07] Art Bell:  
+Sure.
+
+[02:06:08] Neil Slade:  
+You know, you could count the wings on a dragonfly a mile away with these cameras. All I had with me on the on this one day was my little tiny Fuji, you know, three times zoom still camera,
 
 [02:06:19] Art Bell:  
 Right?
