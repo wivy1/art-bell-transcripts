@@ -1526,10 +1526,16 @@ Yeah, we begin the project in about three days. It should take us no more than t
 The one subject that has drawn more moments of silence as I've done interviews with remote viewers, has been when I asked about the about remote influencing, and that of course the ability to influence somebody else's mind from a distance, or even influence a material object with your mind, whatever remote influencing. I've asked remote viewers about it, and they all get quiet for a moment when you ask them whether it's possible or not.
 
 [02:07:11] Edward A. Dames:  
-There are two remote viewers. I won't mention the name. Former military types that boasted this on the public, and they said that we actually did this in practice. It's beyond embellishment. It did not happen. Can it be done? Yes.
+There are two remote viewers. I won't mention the name. Former military types that foisted this on the public, and they said that we actually did this in practice. It's beyond embellishment. It did not happen. Can it be done?
 
 [02:07:24] Art Bell:  
-Can it? That was the moment.
+Yes. Can it?
+
+[02:07:26] Edward A. Dames:  
+Um, it's-
+
+[02:07:30] Art Bell:  
+That was the moment.
 
 [02:07:31] Edward A. Dames:  
 Yeah.

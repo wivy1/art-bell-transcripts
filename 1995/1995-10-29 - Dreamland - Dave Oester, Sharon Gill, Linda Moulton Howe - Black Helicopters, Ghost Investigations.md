@@ -516,7 +516,7 @@ Yes,
 Sure, yeah.
 
 [00:35:03] Art Bell:  
-You remember the story about the ghost with a bad attitude that lifted Brad and several other people up off the floor and let them drop.
+You remember the- you remember the story about the ghost with a bad attitude that lifted Brad and several other people up off the floor and let them drop.
 
 [00:35:16] Art Bell:  
 That came from a bad attitude on Brad's part. He insulted the ghost. All right, very good. We're going to talk about the nature of what it is we're facing here when we come back. You two rest. We've got top of the hour news, and we'll be right back from an area near Dreamland. This is Dreamland.

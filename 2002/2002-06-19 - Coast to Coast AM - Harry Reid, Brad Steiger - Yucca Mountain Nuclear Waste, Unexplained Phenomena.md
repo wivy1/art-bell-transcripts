@@ -683,7 +683,7 @@ I think we have to think about that. That we were hoping the special would be 90
 So unfortunately, Bigfoot suffered on the cutting room floor when you had to go to an hour.
 
 [00:56:44] Brad Steiger:  
-But we did get the ETs in there, and the possibility. And Alex Hamilton-Brown, who put this together, went to Russia and Israel and recorded the some recent sightings there where giants had been seen, close encounter situation after UFO touchdowns, but yes, I think we have to at least consider
+But we did get the ETs in there, and the possibility. And Alex Hamilton-Brown, who put this together, went to Russia and Israel and recorded the some recent sightings there where giants had been seen, close encounter situation after UFO touchdowns, but yes, I think we have to at least consider that there should be-
 
 [00:57:07] Art Bell:  
 The possibility.

@@ -254,16 +254,25 @@ You know, you know, Gordon. There are stories that Tesla himself actually caused
 It is, and he discovered the same key that that they used to build the pyramids was used in in there's a place in Florida called Coral Castle.
 
 [00:37:37] Art Bell:  
-That's right. The same technology.
+That's right.
+
+[00:37:38] Gordon-Michael Scallion:  
+The same technology.
 
 [00:37:41] Art Bell:  
-That
+That-
 
 [00:37:41] Gordon-Michael Scallion:  
-It all. That
+It all-
 
 [00:37:41] Art Bell:  
-Man knew it then. What that? The man at the Coral Castle knew and utilized the same technology.
+That man knew it then.
+
+[00:37:43] Gordon-Michael Scallion:  
+What's that?
+
+[00:37:43] Art Bell:  
+The man at the Coral Castle knew and utilized the same technology.
 
 [00:37:50] Gordon-Michael Scallion:  
 Yeah. And he was you know a spindly man. Ed was all of 95 pounds, and yet he constructed 80, 100, 120 ton structures, you know, by himself. But he discovered that same the same secret, the same technology, and Tesla did too. And I have no doubt that that Tesla knew exactly how the energy system of the Earth worked, and unfortunately, he didn't figure how to put a meter on it to charge. He saw it as a gift to humanity. Westenhous, you know, who was backing him, needed some way of making it a profitable. And that's really where the division was. That's where his technology stopped.
@@ -784,10 +793,10 @@ And then what I do is I make sure I spend my time trying to be centered and list
 Is your guidance about these events becoming more or less urgent than it was, say, a year or two years ago?
 
 [01:37:47] Gordon-Michael Scallion:  
-I would say that when I looked at it back two years ago, it was almost as if it was reading a story that somebody had written, you know, and you know I'm reading it and I'm saying, oh, well, that's kind of interesting, you know, a little scary but interesting, and now I look at it and I say, you know, I see I see the physical ramifications of what I said ten years ago or twenty years ago. I see the weather, the deviations of the magnetic field. You know, I see all these things occurring. So when they start happening like that, you know, the indications are that that this window, this next 24-month window, is going to be very critical. I'm hopeful that we'll just pass through it, and the flares will not be enough to trigger it, and and we'll just
+I would say that when I looked at it back two years ago, it was almost as if it was reading a story that somebody had written, you know, and you know I'm reading it and I'm saying, oh, well, that's kind of interesting, you know, a little scary but interesting, and now I look at it and I say, you know, I see I see the physical ramifications of what I said ten years ago or twenty years ago. I see the weather, the deviations of the magnetic field. You know, I see all these things occurring. So when they start happening like that, you know, the indications are that that this window, this next 24-month window, is going to be very critical. I'm hopeful that we'll just pass through it, and the flares will not be enough to trigger it, and and we'll just move on. My sense is-
 
-[01:38:45] Art Bell:  
-Move on. Do you assign odds to something like this? In other words, it does look like there are a lot of negative signs with regard to the next 24 months. How negative? What chance of passing through it unscathed? Fifty fifty, you think or what?
+[01:38:46] Art Bell:  
+Do you assign odds to something like this? In other words, it does look like there are a lot of negative signs with regard to the next 24 months. How negative? What chance of passing through it unscathed? Fifty fifty, you think or what?
 
 [01:39:02] Gordon-Michael Scallion:  
 Oh, you know, I don't think anything is 100%. You know, but I would have to say that in the next two years we're going to see, you know, things that will change the maps of the world, and I would have to say it's 90%.
@@ -6440,22 +6449,16 @@ Well, as I recall, the sun kind of comes up to the horizon and then quickly goes
 That's pretty much what it does. It waves as it passes by.
 
 [05:46:46] Art Bell:  
-You're
+You're right.
 
 [05:46:47] Caller 49 (Chris):  
-Right.
+Yeah.
 
 [05:46:47] Art Bell:  
-And
+And it goes up two degrees and, you know.
 
-[05:46:47] Caller 49 (Chris):  
-It goes
-
-[05:46:47] Art Bell:  
-Up two degrees,
-
-[05:46:48] Caller 49 (Chris):  
-And that's about.
+[05:46:49] Caller 49 (Chris):  
+Just about.
 
 [05:46:50] Art Bell:  
 Yeah.

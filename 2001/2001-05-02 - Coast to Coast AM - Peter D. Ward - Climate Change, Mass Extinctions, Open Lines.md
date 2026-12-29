@@ -2177,16 +2177,22 @@ I know, and the pressure to keep going is really intense.
 Well, you do it because you love it, don't you?
 
 [02:58:29] Art Bell:  
-Yeah, that's right. West of the Rockies, you're on the air with Professor Ward.
+Yeah, that's right. West of the Rockies, you're on the air with Professor Ward. Hello.
 
 [02:58:33] Caller 12:  
-Hello, Professor Ward.
+Professor Ward?
 
 [02:58:35] Peter D. Ward:  
 Yes, how are you, sir?
 
 [02:58:36] Caller 12:  
-My brother was an exploration geologist out of McGill University. He spent 40 years traveling Newfoundland, Peru, Colombia, Tierra del Fuego, and so on. And his center was British Columbia.
+My brother was an exploration geologist out of McGill University.
+
+[02:58:41] Peter D. Ward:  
+Uh-huh.
+
+[02:58:41] Caller 12:  
+He spent 40 years traveling Newfoundland, Peru, Colombia, Tierra del Fuego, and so on. And his center was British Columbia.
 
 [02:58:51] Peter D. Ward:  
 Yes.

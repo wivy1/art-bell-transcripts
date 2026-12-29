@@ -1460,7 +1460,13 @@ I don't really give percentages. I mean, you know, I neither, you know, I, in no
 Yes, but this was a friend of yours. We need a large accounting agency.
 
 [02:21:17] Sean David Morton:  
-Yeah, yeah, yeah. A sealed envelope, Waterford and Shires. That's right. To categorize to do it. I might make especially the best I can do is that what I do on Art's program is that every time we get the tape of Art's show,
+Yeah, yeah, yeah.
+
+[02:21:18] Art Bell:  
+And a sealed envelope, you know.
+
+[02:21:20] Sean David Morton:  
+Waterford and Shires. That's right. To categorize to do it. I might make especially the best I can do is that what I do on Art's program is that every time we get the tape of Art's show,
 
 [02:21:30] Art Bell:  
 Yeah.

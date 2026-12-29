@@ -902,7 +902,19 @@ I know
 You could have gone.
 
 [01:38:14] Art Bell:  
-I know. I looked at a little hole and I said, "No way." But look, I had one day, one miserable day, and it not enough time. But he did give me. He signed permission. He said, "You can go anywhere you want to go." I've got. I've got to say this though, Boris. Yeah. Other than the tip you gave me about the well and the causeway and all the rest. Yes. I could have walked around there for days, and not gone to a place that was not readily apparent. If you follow me.
+I know. I looked at a little hole and I said, "No way." But look, I had one day, one miserable day, and it not enough time. But he did give me. He signed permission. He said, "You can go anywhere you want to go." I've got. I've got to say this though, Boris.
+
+[01:38:30] Boris Said:  
+Yeah.
+
+[01:38:32] Art Bell:  
+Other than the tip you gave me about the well and the causeway and all the rest.
+
+[01:38:36] Boris Said:  
+Yes.
+
+[01:38:38] Art Bell:  
+I could have walked around there for days, and not gone to a place that was not readily apparent. If you follow me.
 
 [01:38:46] Boris Said:  
 Yes.
@@ -1268,7 +1280,13 @@ It is self-evident. I mean the tape, your videotape, I think is incredibly clear
 Well, it means that the Sphinx damaged by a downflow of water, not a rising of the river, which would have eroded the bottom of the cliff first, but a downpouring water coming off the plateau. And when we consulted Professor John Kutzbach out at University Wisconsin, who's a expert in the study of ancient weather patterns, he says they have lots of data and fossils and God knows what else to prove that there were lakes on the on in North Africa and on the Giza Plateau 9, 10, 12 thousand years ago.
 
 [02:20:02] Art Bell:  
-But the kind of erosion they show there would have had to have occurred over a very long period of time. It wouldn't have been one instant flood that would have worn rocks away that way. That's right. It would have been a very extensive period of rain or water.
+But the kind of erosion they show there would have had to have occurred over a very long period of time. It wouldn't have been one instant flood that would have worn rocks away that way.
+
+[02:20:13] Boris Said:  
+That's right.
+
+[02:20:13] Art Bell:  
+It would have been a very extensive period of rain or water.
 
 [02:20:17] Boris Said:  
 A couple of thousand years of rainy weather could absolutely done it.
@@ -1709,7 +1727,13 @@ Good morning. This is John in St. Louis, Missouri.
 Hi, John.
 
 [02:47:20] Caller 10 (John):  
-I did some reading, and this is again very, very interesting topic. And you were talking about maybe having the pyramid of the tunnel open prematurely. In one of Cayce's writing or books that I've read, is saying that behind the door in the Hall of Records, there's a sentry, and there are a type of guard that has been set up. Exactly. That has only high-minded people that are attuned with the planet, or that are in tune with our
+I did some reading, and this is again very, very interesting topic. And you were talking about maybe having the pyramid of the tunnel open prematurely. In one of Cayce's writing or books that I've read, is saying that behind the door in the Hall of Records, there's a sentry, and there are a type of guard that has been set up.
+
+[02:47:41] Art Bell:  
+Exactly.
+
+[02:47:42] Caller 10 (John):  
+That has only high-minded people that are attuned with the planet, or that are in tune with our
 
 [02:47:47] Art Bell:  
 Those with understanding.
@@ -1925,12 +1949,15 @@ As imparted by Jesus, and that would be real trouble, real trouble.
 Yes, it would, but I think that we're in real trouble to begin with. Just a question of degree. I think if we can come out of this whole search for knowledge with a better understanding of how to survive, a lot of people may you know may be able to do something else with their bomb shelters.
 
 [03:02:34] Art Bell:  
-East of the Rockies, you are on the air with Boris Said.
+East of the Rockies, you are on the air with Boris Said. Hello.
 
 [03:02:38] Caller 14 (Sharon):  
-Hello. Hello, this is Sharon from Georgia.
+Hello, this is Sharon from Georgia.
 
 [03:02:40] Art Bell:  
+Hi, Sharon.
+
+[03:02:40] Boris Said:  
 Hi, Sharon.
 
 [03:02:41] Caller 14 (Sharon):  

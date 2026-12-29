@@ -573,7 +573,7 @@ No, doctor.
 [00:52:32] Whitley Strieber:  
 No-
 
-[00:52:32] Courtney Brown:  
+[00:52:32] Art Bell:  
 The question-
 
 [00:52:33] Whitley Strieber:  
@@ -582,8 +582,14 @@ I agree. That's not the question.
 [00:52:34] Art Bell:  
 The question is, who perpetrated the fraud?
 
+[00:52:37] Whitley Strieber:  
+That's correct.
+
+[00:52:37] Art Bell:  
+Now-
+
 [00:52:37] Courtney Brown:  
-Now, Whitley, that's the bottom line as far as you're concerned as well.
+Whitley, Whitley, that's the bottom line as far as you're concerned as well.
 
 [00:52:42] Whitley Strieber:  
 At the moment. But later, the motive might be very important. But I think that the public has a sort of an absolute right to know everything you know about the origin of this photograph.
@@ -979,7 +985,10 @@ No, no, it's not. What it's going to do is clear any possibility that anybody wo
 Of what? Of making the fraud? Of making the photographs ourselves? If they're going to do that, they're going to do that anyway.
 
 [01:07:48] Art Bell:  
-Look, I would think that you would have great interest in seeing to it that the buck doesn't stop with you. That- and I just, for the life of me, can you, Whitley, understand why he will not at this point, knowing he was given a fraudulent picture, give us the name of this professor at this-
+Look, I would think that you would have great interest in seeing to it that the buck doesn't stop with you. That- and I just, for the life of me, can you, Whitley, understand why he will not at this point, knowing he was given a fraudulent picture, give us the name of this professor.
+
+[01:08:08] Courtney Brown:  
+At this point-
 
 [01:08:09] Whitley Strieber:  
 Or at least the other evidence that this professor-

@@ -530,10 +530,22 @@ No, I meant there's at about 1 million miles. I believe we've got a satellite th
 Oh, yes, right. There are satellites that observe the sun.
 
 [00:53:24] Art Bell:  
-Oh, but wait! No, the signal coming from that satellite would be coming at roughly the same speed, so we wouldn't get any notice at all. That's right. Darn.
+Oh, but wait! No, the signal coming from that satellite would be coming at roughly the same speed, so we wouldn't get any notice at all.
+
+[00:53:32] Michio Kaku:  
+That's right.
+
+[00:53:32] Art Bell:  
+Darn. Darn.
 
 [00:53:33] Michio Kaku:  
-Light and gravity both would take 8 minutes to arrive at the satellite, and so we would have basically no notice at all.
+Light and gravity both
+
+[00:53:35] Art Bell:  
+That's right.
+
+[00:53:35] Michio Kaku:  
+would take 8 minutes to arrive at the satellite, and so we would have basically no notice at all.
 
 [00:53:41] Art Bell:  
 Not even enough time to go, "Oh, damn."

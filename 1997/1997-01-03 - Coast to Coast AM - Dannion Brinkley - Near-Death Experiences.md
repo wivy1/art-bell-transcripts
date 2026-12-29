@@ -1338,7 +1338,7 @@ Hi.
 Do the wild thing. It's 702-727-1295.
 
 [02:05:11] Art Bell:  
-Okay, Jim. Whoa, whoa, whoa, whoa. The only thing we don't do here is allow you to give your last name.
+Okay, Jim. Whoa, whoa, whoa, whoa. The only thing we don't do here is allow you to give your last name on the air.
 
 [02:05:16] Caller 5 (Jim):  
 Oh, I'm sorry.
@@ -1500,13 +1500,22 @@ But the pyramid was designed by the cousin of Khufu, and Khufu actually means th
 Which is really Lower Egypt, which is Southern Egypt.
 
 [02:09:28] Caller 6:  
-Yeah, Lower Egypt, which is Upper Upper Egypt,
+Yeah, Lower Egypt, which is Up-
 
-[02:09:33] Dannion Brinkley:  
-Which is Lower
+[02:09:32] Dannion Brinkley:  
+Upper Egypt, which is sou-
 
-[02:09:33] Art Bell:  
-Upper Egypt, which is Southern Egypt. All right. Do you have a question, sir?
+[02:09:34] Caller 6:  
+Upper Egypt, which is Lower-
+
+[02:09:34] Dannion Brinkley:  
+All right, give me a question.
+
+[02:09:35] Caller 6:  
+Which is Southern Egypt.
+
+[02:09:37] Art Bell:  
+All right. Do you have a question, sir?
 
 [02:09:39] Caller 6:  
 I wanted to say I remember some things about underneath the Sphinx.

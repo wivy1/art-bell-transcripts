@@ -1106,7 +1106,13 @@ It burned their hands. There was something in the lettuce that was I think it wa
 Ah, and instead it hurt the hands of those who- Oh, that's interesting.
 
 [01:40:44] Michael Fumento:  
-Right, it probably kept the insects away as well. But you know, talk about unintended consequences. You had people who couldn't even pick the stuff. Oh. But that was brought straight to market because there are no regulations, so to speak, on so-called naturally developed crossbred plants. On the other hand, if you use biotechnology, if you move that single gene or those two genes, depending on what you're using it for, you have the FDA, the USDA, and quite possibly the EPA, all demanding that you produce records showing that this stuff will be safe.
+Right, it probably kept the insects away as well. But you know, talk about unintended consequences. You had people who couldn't even pick the stuff.
+
+[01:40:51] Art Bell:  
+Oh.
+
+[01:40:52] Michael Fumento:  
+But that was brought straight to market because there are no regulations, so to speak, on so-called naturally developed crossbred plants. On the other hand, if you use biotechnology, if you move that single gene or those two genes, depending on what you're using it for, you have the FDA, the USDA, and quite possibly the EPA, all demanding that you produce records showing that this stuff will be safe.
 
 [01:41:22] Art Bell:  
 You know, Michael, I might buy a square watermelon. If I went to the market and I saw a square watermelon, I might buy it. That's pretty cool.

@@ -1286,7 +1286,13 @@ I was wondering, maybe you covered this a little bit. Why this occurred just thi
 All right.
 
 [01:30:55] James W. Deardorff:  
-Well, I would. I sort of went over the first part of your question. Yes. Earlier, that mankind was about ready to get the two teachings, so they were tossed out to us through one of our own who was educated himself and went to India to learn those parts of the truth there that he could, and got the rest of it from the Pleiadians as a contactee before starting his ministry. 
+Well, I would. I sort of went over the first part of your question
+
+[01:30:59] Art Bell:  
+Yes.
+
+[01:30:59] James W. Deardorff:  
+earlier, that mankind was about ready to get the two teachings, so they were tossed out to us through one of our own who was educated himself and went to India to learn those parts of the truth there that he could, and got the rest of it from the Pleiadians as a contactee before starting his ministry. 
 
 And as to the Second Coming, I don't know anything more about that than basically what the Gospel of Matthew says in chapter 24, although that has some editorial alterations in it from the Talmud of Jmmanuel that there will be the Second Coming, but what will happen then is quite unclear.
 

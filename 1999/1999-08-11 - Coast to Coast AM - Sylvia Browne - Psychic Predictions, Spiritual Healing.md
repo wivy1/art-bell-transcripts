@@ -776,13 +776,13 @@ Okay, and also in that same vein, is the existence in the other plane linear?
 Linear meaning what? That it goes on for infinity?
 
 [01:13:53] Art Bell:  
-No. In other words, no. In- I think she means in the sense that we live a linear timeline in this dimension on Earth right now. It's very linear, right? We know hour and hour-
+No. In other words, no. In- I think she means in the sense that we live a linear timeline in this dimension on Earth right now. It's very linear, right? We know hour and hour and hour-
 
 [01:14:06] Sylvia Browne:  
-And the other side. See, when you're talking about-
+And the other side. But see, when you're talking about-
 
-[01:14:07] Caller 1 (Kila):  
-I was born in '59, and-
+[01:14:06] Caller 1 (Kila):  
+Like, I mean, we- You know, I was born in '59, and-
 
 [01:14:10] Sylvia Browne:  
 Yeah, but when you're talking about infinity or no time, then you really run into a problem.

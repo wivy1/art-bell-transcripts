@@ -170,7 +170,13 @@ Yeah, and it takes a little truth and openness, but it's a very doable thing.
 I'm listening.
 
 [00:37:50] Caller 6 (Joy):  
-Okay. There are energies on this planet that are given to us from the planet itself, living, breathing plants, and they are teachers of peace. And there is one in particular. It is one of the greatest foods on the planet. It is one of the greatest fuels on the planet. Biomass absorbs carbons before it ever emits any. It is one of the greatest. What? Yes.
+Okay. There are energies on this planet that are given to us from the planet itself, living, breathing plants, and they are teachers of peace. And there is one in particular. It is one of the greatest foods on the planet. It is one of the greatest fuels on the planet. Biomass absorbs carbons before it ever emits any. It is one of the greatest-
+
+[00:38:20] Art Bell:  
+Hemp.
+
+[00:38:21] Caller 6 (Joy):  
+What? Yes.
 
 [00:38:22] Art Bell:  
 Hemp.

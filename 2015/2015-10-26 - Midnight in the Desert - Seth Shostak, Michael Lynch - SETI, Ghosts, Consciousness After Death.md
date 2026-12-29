@@ -1361,7 +1361,7 @@ You know, places where-
 The loop.
 
 [01:57:07] Art Bell:  
-Yeah,
+Yeah, the loop.
 
 [01:57:08] Michael Lynch:  
 You get caught in that loop. You can't forgive yourself. You're not good enough, and you have to stay in that prison because you just can't pass that reality. So, what do you hear? You hear the same things over and over. They're new conversations, but you get that EVP because they can't break out.

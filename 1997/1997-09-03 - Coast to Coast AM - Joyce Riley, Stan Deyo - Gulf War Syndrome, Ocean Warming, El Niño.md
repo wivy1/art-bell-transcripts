@@ -320,7 +320,13 @@ Is it fair to say, Joyce? Then it allows opportunistic disease.
 Absolutely, yes, it does.
 
 [00:29:16] Art Bell:  
-Because that's what AIDS eventually does. That's correct. Something comes along, infects you, and kills you.
+Because that's what AIDS eventually does.
+
+[00:29:18] Joyce Riley:  
+That's correct.
+
+[00:29:19] Art Bell:  
+I mean, something comes along, infects you, and kills you.
 
 [00:29:21] Joyce Riley:  
 That's correct. And so these diseases start superimposing themselves on the, if you will, the Gulf War veterans.
@@ -1598,7 +1604,19 @@ Well, we're getting it all for you up here.
 Oh, I know. It seems like you're getting our weather now, and also I wanted to make a quick comment on the so-called the phenomenon of bleaching of coral reefs. I understand that they've been noting since 1983 the periodic and widespread incidences of this, and coral is can be how I understand it. And I want to ask your guest if I'm right on this: is that coral can be killed outright by extremes in either, or slight extremes in, I mean, slight changes in either colder or warmer water, or muddier or clean water, and it only I understand it only takes a couple degrees.
 
 [02:37:09] Art Bell:  
-Yeah, I think coral. That's right. Coral exists in a very narrow margin temperature-wise. Does it not, Stan?
+Yeah, I think coral-
+
+[02:37:10] Caller 13:  
+And they'll die.
+
+[02:37:10] Art Bell:  
+Coral-
+
+[02:37:11] Caller 13:  
+Uh-huh.
+
+[02:37:11] Art Bell:  
+That's right. Coral exists in a very narrow, narrow margin temperature-wise. Does it not, Stan?
 
 [02:37:18] Stan Deyo:  
 Ah, yes. We have a Great Barrier Reef made from that, and certainly coral has been watched by scientists recently. You know, looking at ancient history and recent history, because coral react to light and dark changes, to temperature changes, and their growth pattern, and yes, it is quite an interesting sort of biological barometer or thermometer of what's happening.

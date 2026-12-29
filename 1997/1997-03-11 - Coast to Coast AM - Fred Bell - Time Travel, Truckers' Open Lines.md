@@ -1209,7 +1209,13 @@ Yeah, yeah. I've met a few of those guys. I worked a number of years with a band
 I see. But you never you never did any work with those, as far as you know. You were talking about musical instruments and the various places they can take you.
 
 [01:05:03] Fred Bell:  
-Yeah, I've done a lot of work with that. I have a recording studio here in my house, even. I see, and I have several different albums that I've released. You know, instrumentals. I've even did a solo tour in Europe in the '80s,
+Yeah, I've done a lot of work with that. I have a recording studio here in my house, even.
+
+[01:05:06] Caller 1:  
+I see.
+
+[01:05:07] Fred Bell:  
+And I have several different albums that I've released. You know, instrumentals. I've even did a solo tour in Europe in the '80s,
 
 [01:05:15] Art Bell:  
 Doctor. What did you do with the Moody Blues?
@@ -1779,7 +1785,13 @@ Scary, huh?
 A lot of things are scary.
 
 [01:35:24] Caller 8:  
-You know what I've always wanted to tell you? That's the one. I love that song. You know what? I'll. You know how you play songs over and over? One one day, I played that song, and we had the neighbors start pounding on the wall. Really? They were really bad.
+You know what I've always wanted to tell you? That's the one. I love that song. You know what? I'll. You know how you play songs over and over? One one day, I played that song, and we had the neighbors start pounding on the wall.
+
+[01:35:36] Art Bell:  
+Really?
+
+[01:35:36] Caller 8:  
+They were really mad at me.
 
 [01:35:39] Art Bell:  
 It's called In Your Wildest Dreams, actually.
@@ -1794,10 +1806,10 @@ Yes.
 I love that song.
 
 [01:35:42] Art Bell:  
-Uh-huh.
+Uh-huh. Well-
 
 [01:35:44] Caller 8:  
-Well, dance around.
+Dance around.
 
 [01:35:46] Art Bell:  
 Yeah, I can sort of picture you dancing to this actually.
@@ -2322,7 +2334,13 @@ My my physical spirit has almost been crushed a few times opening that closet, s
 Yeah, I've never tried to move anything or something, so if I have, if you know, if your closet's cracked open, then maybe I'll be listening about midnight tomorrow, and you'll be talking about Dave and Negora who opened your closet.
 
 [02:01:53] Art Bell:  
-Oh yeah, well, likely tomorrow I'll come in, I'll find this giant heap of junk on the floor with some sort of squirming little astral spirit, a blob or something. A blob, an astral. That's right, an astral blob squirming at the bottom of all this stuff that has fallen on top of it.
+Oh yeah, well, likely tomorrow I'll come in, I'll find this giant heap of junk on the floor with some sort of squirming little astral spirit.
+
+[02:02:00] Caller 13 (David):  
+Like the blob or something?
+
+[02:02:01] Art Bell:  
+A blob, an astral- That's right, an astral blob squirming at the bottom of all this stuff that has fallen on top of it.
 
 [02:02:10] Caller 13 (David):  
 Hey, well, I love your show.
@@ -3621,7 +3639,13 @@ Just heard all the truckers reporting. I used to drive truck too, and when I was
 The big one, the anchor.
 
 [02:48:01] Caller 42 (Charlie):  
-The big one, yeah, the Tower of Power. Yep. But just wanted to say a few complimentary things, man. Since I tuned you in, you have been my nighttime entertainment. Where I work, I listen to only you.
+The big one, yeah, the Tower of Power.
+
+[02:48:01] Art Bell:  
+Yep.
+
+[02:48:02] Caller 42 (Charlie):  
+But just wanted to say a few complimentary things, man. Since I tuned you in, you have been my nighttime entertainment. Where I work, I listen to only you.
 
 [02:48:12] Art Bell:  
 Oh my.
@@ -4197,7 +4221,13 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. E
 This one's for you, Oh, what I wouldn't do to be able to play the piano like that! Good heavens! Pointer Sisters, it never fails. They get my blood going, and actually, it makes it hard to get to sleep later. You know. You ought to see them on stage. All daughters of a preacher man. Absolutely unbeatable. I want to meet the Pointer Sisters. That's one of my goals in life. Anyway, back to the lines. We go open lines. Anything you want to talk about's fair game. Anything at all. That's the whole purpose of open line, unscreened talk radio. You never know what's coming next on the international line. You're on the air. Top of the morning to you.
 
 [03:06:52] Caller 52 (Mark):  
-Top of the morning to you, Art, from about 1,200 miles north of the South Pole. Oh my! This is Mark in Melbourne, Australia.
+Top of the morning to you, Art, from about 1,200 miles north of the South Pole.
+
+[03:06:56] Art Bell:  
+Oh my!
+
+[03:06:56] Caller 52 (Mark):  
+This is Mark in Melbourne, Australia.
 
 [03:07:00] Art Bell:  
 Hi, Mark.

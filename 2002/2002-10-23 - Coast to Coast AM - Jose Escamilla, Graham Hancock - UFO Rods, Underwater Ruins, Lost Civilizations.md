@@ -576,7 +576,25 @@ Okay, well, your critics and the critics of those stone structures off the coast
 It's natural.
 
 [01:17:57] Art Bell:  
-It's natural, it's like the face on Mars, it's a trick of shadows, and it's a it's just rock for God's sake. So how do you prove that they're wrong?
+It's natural, it's like the face on Mars, it's-
+
+[01:18:00] Graham Hancock:  
+That's right.
+
+[01:18:00] Art Bell:  
+A trick of shadows, and it's-
+
+[01:18:02] Graham Hancock:  
+Yeah.
+
+[01:18:02] Art Bell:  
+It's just rock-
+
+[01:18:03] Graham Hancock:  
+That's right.
+
+[01:18:04] Art Bell:  
+For God's sake. So how do you prove that they're wrong?
 
 [01:18:07] Graham Hancock:  
 Well, they have a right to that point of view. This is again one of the reasons why I've written Underworld, and I've tried to take very much account of the critical point of view. I took a German geologist Wolf Wichmann, who works with Der Spiegel magazine, very very very down to earth guy, and absolutely does not believe in lost civilizations. I took him to Japan with me because he has always been against the idea of the structures at Yonaguni being man made. But I also took him to another site off the island of Okinawa, off a group of islands called the Keramas, and I took him underwater to a depth of 110 feet, where a gigantic stone circle stands on the seabed. Gigantic. The stones are the uprights are 12 feet high. The thing has a vast scale. It's one of the most striking things that ever can hit the eye.

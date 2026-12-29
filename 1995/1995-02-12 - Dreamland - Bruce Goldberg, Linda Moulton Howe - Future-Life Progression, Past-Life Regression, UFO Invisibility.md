@@ -560,10 +560,7 @@ Well, with the amount of evidence, I calculate he is either A, guilty, or B, was
 Yeah, I agree with that too. But my point here is that he was definitely obsessed. He was obsessed with his football career. If you talk to any of his fellow athletes.
 
 [00:54:45] Art Bell:  
-All right, we're gonna have to hold it there. We're at the bottom of the hour. But basically, you gave me the answer I wanted. Thank you very much, Dr. Goldberg. Back in a flash. You're listening to
-
-[00:54:53] Ross Mitchell:  
-Dreamland.
+All right, we're gonna have to hold it there. We're at the bottom of the hour. But basically, you gave me the answer I wanted. Thank you very much, Dr. Goldberg. Back in a flash. You're listening to Dreamland.
 
 [00:55:09] Art Bell:  
 All right, we're about to open the phone lines, so listen carefully.

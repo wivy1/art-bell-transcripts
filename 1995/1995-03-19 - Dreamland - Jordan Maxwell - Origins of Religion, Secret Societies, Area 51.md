@@ -372,10 +372,10 @@ Yes, because I know that, for instance, a classic example is that the Mafia itse
 And what about all the good the Masons do?
 
 [00:36:26] Jordan Maxwell:  
-Well, I'm not talking about the guy that lives next door to you. I'm not talking about the people who live down the street, the-
+Well, I'm not talking about the guy that lives next door to you. I'm not talking about the people who live down the street.
 
 [00:36:31] Art Bell:  
-Local lodges.
+The local lodges.
 
 [00:36:32] Jordan Maxwell:  
 Yeah, the local lodges. I'm talking about occult Freemasonry, those societies within societies. As I said, the Grand Lodge era- the Grand Lodge of England was founded in 1717, but in 1774, '75, Illuminati Freemasonic- the Illuministic Freemasons moved into Freemasonry and began using it.

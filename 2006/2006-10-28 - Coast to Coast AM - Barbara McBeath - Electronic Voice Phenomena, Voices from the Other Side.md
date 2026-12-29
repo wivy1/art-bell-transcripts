@@ -846,7 +846,7 @@ This is where over here, where Roger got grabbed.
 Oh boy! Oh, now, Barbara, that's sad.
 
 [01:20:29] Barbara McBeath:  
-That's
+That's very sad.
 
 [01:20:29] Art Bell:  
 I mean that's sad. That's obviously a child, and that's a sad child. You can hear the if you listen to the intonation of the voice, it's obviously
@@ -1626,7 +1626,13 @@ I'm sorry. I beg your pardon, Art Bell. It's an honor to talk to you. I've been 
 That scares you the most?
 
 [02:11:49] Caller 8:  
-That's the one that it just jumps out at me. Okay, I've listened to the gallery all the way through the EVP gallery at `ghostpix.com`, and this was this has been for about two years, and it just like am I dead?
+That's the one that it just jumps out at me. I've-
+
+[02:11:52] Art Bell:  
+Okay.
+
+[02:11:52] Caller 8:  
+I've listened to the gallery all the way through the EVP gallery at `ghostpix.com`, and this was this has been for about two years, and it just like am I dead?
 
 [02:12:08] Art Bell:  
 Yeah, I know. I recall that one myself. Okay, Barbara, it's a good question. What has humored you the most, or scared you the most?

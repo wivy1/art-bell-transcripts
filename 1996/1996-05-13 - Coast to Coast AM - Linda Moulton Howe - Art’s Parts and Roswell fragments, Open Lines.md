@@ -938,7 +938,13 @@ Yes.
 I would like to know if this, if this chupacabra, if it's like such a horrible, vicious beast, if the animals' rights activists would protect it. So. If there's any animals'
 
 [01:11:05] Art Bell:  
-Rights. The answer is absolutely yes. In other words, if they found one chupacabra, just one chupacabra, you can depend on the fact that whatever it is would be put immediately on the endangered species list, wouldn't it? I'm sure that would be the case. I'm sure it would, but they can't do that until they can identify it as a specific species. So the minute they get one, oh yes, you know it's going to be on that list. East of the Rockies, you're on the air. Hi. Hello. Hello. Yes, you're on the air. Turn your radio off.
+Rights. The answer is absolutely yes. In other words, if they found one chupacabra, just one chupacabra, you can depend on the fact that whatever it is would be put immediately on the endangered species list, wouldn't it? I'm sure that would be the case. I'm sure it would, but they can't do that until they can identify it as a specific species. So the minute they get one, oh yes, you know it's going to be on that list. East of the Rockies, you're on the air. Hi.
+
+[01:12:01] Caller 23:  
+Hello?
+
+[01:12:02] Art Bell:  
+Hello. Yes, you're on the air. Turn your radio off.
 
 [01:12:06] Caller 23:  
 Okay. Is this Art Bell?
@@ -977,7 +983,13 @@ Hello.
 Yes, hello.
 
 [01:13:57] Caller 24:  
-Yeah, I just wanted to report. I need to you towards about that twister. Yes. Yeah, we've seen it tonight.
+Yeah, I just wanted to report. I need to you towards about that twister.
+
+[01:14:02] Art Bell:  
+Yes.
+
+[01:14:02] Caller 24:  
+Yeah, we seen it tonight.
 
 [01:14:04] Art Bell:  
 And.
@@ -1577,7 +1589,19 @@ Well, I was thinking the reason that the dust didn't fall back into the footprin
 Well, that that may well be. That's as good a theory as any. There is, however, gravity there, and given the fact that the granules are round and would tend to fill back up again, even a small amount of gravity, it seems to me, should have done that. But I'm no expert in the area. Wildcard line, you're on the air. Hello.
 
 [01:52:59] Caller 34:  
-How you doing, Art? This is New Orleans. I just like to tell you two things. One thing, if you know, if people want to talk about politics, one a good question to ask is, ask an American what your vision is of America. That would be my first point. And then the second point is, when the astronauts were going around in orbit around the Earth, there were some beautiful, spectacular lightning storms. Okay, we would assume they were lightning from their point of view. But if I was an alien and I was cruising around Earth's orbit, I would want to investigate that. Thunderstorms? Huh? Thunderstorms? No, no, lightning storms.
+How you doing, Art? This is New Orleans. I just like to tell you two things. One thing, if you know, if people want to talk about politics, one a good question to ask is, ask an American what your vision is of America. That would be my first point. And then the second point is, when the astronauts were going around in orbit around the Earth, there were some beautiful, spectacular lightning storms. Okay, we would assume they were lightning from their point of view. But if I was an alien and I was cruising around Earth's orbit, I would want to investigate that.
+
+[01:53:34] Art Bell:  
+Thunderstorms?
+
+[01:53:36] Caller 34:  
+Huh?
+
+[01:53:36] Art Bell:  
+Thunderstorms?
+
+[01:53:37] Caller 34:  
+No, no, lightning storms.
 
 [01:53:39] Art Bell:  
 Yeah, thunder, lightning storms. All right, same thing. I don't know why. I think I would think that they would be familiar with atmospheric disturbance because it occurs on many, many, many planets. It's not that unusual, so I don't know that that would necessarily attract them. The one thing that might though, is the distinctive nature of Earth. It is blue, it is green, it obviously is inhabited. Even from a distance, one would be able to discern that. So that would make it certainly of interest. I don't know the lightning storms would be the main attraction. With regard to what people's vision for America is, that's a very good question. What is your vision for America? Bob Dole is accused of not having one, just wanting to become president. God, I'd like to interview Bob Dole. He really should come on this program. Bob Dole needs to be humanized. The American people really need a sit-down conversation with Bob Dole, not a meet-the-press kind of interview, but a just who are you, Bob Dole? Hey, what do you believe? What do you want for America? That kind of conversation. I have invited him on the program. I've talked to his campaign headquarters, and we've got a request in. We'll see. That is the kind of interview that I could give him, and that's exactly what he needs if he is to have any chance at all. East of the Rockies, you're on the air.

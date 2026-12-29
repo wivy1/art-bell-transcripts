@@ -1632,7 +1632,19 @@ Yeah.
 And I'm getting a lot of messages like that, and one of them is somebody a voice that you will recognize. It's Richard C. Hoagland. Richard, you're on the air with Michael.
 
 [01:49:25] Richard C. Hoagland:  
-Evening, guys. Hi. How are you doing, Michael? It's been a while.
+Evening, guys.
+
+[01:49:26] Art Bell:  
+Hi there.
+
+[01:49:26] Michael C. Luckman:  
+Hey, how you doing?
+
+[01:49:27] Richard C. Hoagland:  
+Michael, it's been a while.
+
+[01:49:28] Michael C. Luckman:  
+How are you?
 
 [01:49:31] Art Bell:  
 Yeah, it's been a while.

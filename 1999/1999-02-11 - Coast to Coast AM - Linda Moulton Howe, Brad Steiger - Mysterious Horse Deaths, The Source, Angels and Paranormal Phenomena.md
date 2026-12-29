@@ -1818,13 +1818,16 @@ No, it was just I just kind of looked. It looked at me and
 well, I think
 
 [02:30:19] Caller 2 (Dave):  
-the end of it.
+that was the end of it.
 
 [02:30:20] Brad Steiger:  
 I think that says a lot about who you are.
 
 [02:30:22] Caller 2 (Dave):  
 Well, hopefully that's a good thing.
+
+[02:30:23] Art Bell:  
+Yes, so do I.
 
 [02:30:24] Brad Steiger:  
 And I meant that positively.

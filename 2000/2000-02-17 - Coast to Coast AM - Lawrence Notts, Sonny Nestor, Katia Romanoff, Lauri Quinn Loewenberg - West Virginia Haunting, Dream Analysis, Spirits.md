@@ -3215,13 +3215,19 @@ Yeah, I call it just relaxing. Like I just sort of like shrugged my shoulders, r
 Maybe after the thirty-fifth time you've done it, but this experience to me, as a first experience, sounds flat terrifying.
 
 [03:11:22] Caller 9 (Wolfe):  
-That's probably why I've never tried it since. But that was one of the questions I was going to get to you there eventually. So okay, I relax some more, and I'm at the back of the truck, right? Yep. Or and I relax some more, and then I'm back in myself.
+That's probably why I've never tried it since. But that was one of the questions I was going to get to you there eventually. So okay, I relax some more, and I'm at the back of the truck, right?
+
+[03:11:32] Art Bell:  
+Yep.
+
+[03:11:33] Caller 9 (Wolfe):  
+Or, or, and then I relax some more, and then I'm back in myself. And I go-
 
 [03:11:35] Art Bell:  
-Back in yourself, right?
+Back in yourself.
 
 [03:11:37] Caller 9 (Wolfe):  
-Back back in my body.
+Right, back, back in my body.
 
 [03:11:38] Art Bell:  
 Yes.
@@ -3278,7 +3284,13 @@ Oh, good evening. Let me turn my radio off.
 Good.
 
 [03:14:10] Caller 10:  
-Getting back to the dream subjects. Yes. I've had a life of sensitives around me, and it's been about 45 years of different dreams. And even I was able to interpret one that saved my ex-husband's life. Anyway, the gentleman that was talking about tornado dream with no one listening.
+Getting back to the dream subjects.
+
+[03:14:13] Art Bell:  
+Yes.
+
+[03:14:14] Caller 10:  
+I've had a life of sensitives around me, and it's been about 45 years of different dreams. And even I was able to interpret one that saved my ex-husband's life. Anyway, the gentleman that was talking about tornado dream with no one listening.
 
 [03:14:35] Art Bell:  
 Yes.

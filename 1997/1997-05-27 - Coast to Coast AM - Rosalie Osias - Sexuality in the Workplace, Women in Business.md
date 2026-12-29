@@ -2110,16 +2110,19 @@ I mean, are you the main- one of the main people?
 We have stock options that are exercisable every five years.
 
 [02:27:50] Rosalie Osias:  
-Oh, exercise.
+Oh, exercis- Okay, you have a few options.
 
 [02:27:51] Caller 15:  
-Okay, I'm curious. Do you need to know all this stuff? Do I need to know how much money-
+Do you need to know all this stuff? Do I need to know how much you make in order for you to be a reasonable per-
 
-[02:27:54] Rosalie Osias:  
-Or if you were really-
+[02:27:53] Rosalie Osias:  
+Look, because, you know, if, if you, if you were really-
 
 [02:27:56] Art Bell:  
 Okay, hold it. One at a time.
+
+[02:27:57] Caller 15:  
+Okay.
 
 [02:27:57] Rosalie Osias:  
 If you were really in, you know, understood how business works, it doesn't really matter where you are. What matters is how big your account is, how influential you are in the world. You can sit anywhere and influence and have power and have money. You know, most people, for all the big companies, aren't sitting on Park Avenue. They are sitting in their yacht in the Caribbean.

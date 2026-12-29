@@ -236,7 +236,13 @@ That's a good idea.
 What do you think, Zecharia, that would happen if the Anunnaki came back? What would their intention be for us now?
 
 [00:22:01] Zecharia Sitchin:  
-Well, this is- I, of course, pondered that question many times. Now, not only if they come, when they come, etc. Now we have to go back to- because I keep telling people who come to hear me. And by the way, if I may say this, Art, on my website, any forthcoming lectures or seminars will be listed so people can look it up, or they can write to me at my P.O. Box 577, New York, New York 10185.
+Well, this is- I, of course, pondered that question-
+
+[00:22:08] Art Bell:  
+I bet.
+
+[00:22:08] Zecharia Sitchin:  
+Many times. Now, not only if they come, when they come, etc. Now we have to go back to- because I keep telling people who come to hear me. And by the way, if I may say this, Art, on my website, any forthcoming lectures or seminars will be listed so people can look it up, or they can write to me at my P.O. Box 577, New York, New York 10185.
 
 [00:22:39] Art Bell:  
 Wait, wait, wait, wait! That's too fast.

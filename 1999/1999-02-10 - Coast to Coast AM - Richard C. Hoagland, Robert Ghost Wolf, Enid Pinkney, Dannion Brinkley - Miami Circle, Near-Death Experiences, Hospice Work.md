@@ -2695,7 +2695,7 @@ Yes. Final segment here, and here we go. First-time caller line. You're on the a
 Cedar Rapids, Iowa.
 
 [03:00:01] Art Bell:  
-Cedar Rapids, Iowa. Okay, you're going to-
+Cedar Rapids, Iowa. Okay, you're gonna have to-
 
 [03:00:03] Dannion Brinkley:  
 I can't hear her, Art.

@@ -2384,10 +2384,10 @@ All right, so you are a hybrid.
 Tribrid. If-
 
 [01:57:56] Art Bell:  
-I'm sorry,
+Tri- I'm sorry, tribrid.
 
 [01:57:57] Alex Heard:  
-Tribrid,
+Tribrid.
 
 [01:57:58] Art Bell:  
 Tribrid.

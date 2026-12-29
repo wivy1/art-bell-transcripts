@@ -232,13 +232,10 @@ Do you know how that? Can you comment on how that relates to Scallion's latest p
 Well, I got to confess something. I have so much to read that I glance at these newsletters, hit the high points, and put it in the stack with all the rest, and they kind of run together. Can you remind me of what what particular?
 
 [00:32:48] Art Bell:  
-All right. Well, he has predicted a series of four earthquakes that will occur before the end of the year, culminating in a very large earthquake in California. And if this series of quakes completes in the year 1995, he then predicts there will be a major, catastrophic, earth movement that will literally change the western map and do a lot more. So when you say that you know things that would cause people to hoard or to drop out, I doubt that you could say anything that would be more shocking or cause people to go in that direction more than he has.
-
-[00:33:28] Unknown Speaker 1:  
-So. All
+All right. Well, he has predicted a series of four earthquakes that will occur before the end of the year, culminating in a very large earthquake in California. And if this series of quakes completes in the year 1995, he then predicts there will be a major, catastrophic, earth movement that will literally change the western map and do a lot more. So when you say that you know things that would cause people to hoard or to drop out, I doubt that you could say anything that would be more shocking or cause people to go in that direction more than he has. So-
 
 [00:33:29] Stan Deyo:  
-Right. No. All right. Well, certainly that is a major part of it. That is somewhat natural disasters, and there are a lot more of those in the area of asteroids and comets over the next 10 to 12 years that are probably equally as threatening, if not more. Certainly, what Gordon is saying, I agree in this respect. I've been analyzing data from the NASA SeaWif satellite sea surface temperature satellites over the last year, and there is a strange, like heat wave or heat pattern underneath the crust of the Earth's surface that has several hot spots. And one of them is off Mexico and Southern California, Baja California. Another off Florida. In fact, on both sides of Florida, near Georgia, and the other on the east coast of Florida, all along the west coast of Europe to the Atlantic Ridge, the Mediterranean, and Japan is absolutely chock-a-block, and in the Philippines, all these areas are suffering intense crustal activity. As to what is causing the temperature rise, we know that there are magma movements deep down in the surface, but I can't be positive enough about the cause and effect link to say that that's doing it.
+All right. No. All right. Well, certainly that is a major part of it. That is somewhat natural disasters, and there are a lot more of those in the area of asteroids and comets over the next 10 to 12 years that are probably equally as threatening, if not more. Certainly, what Gordon is saying, I agree in this respect. I've been analyzing data from the NASA SeaWif satellite sea surface temperature satellites over the last year, and there is a strange, like heat wave or heat pattern underneath the crust of the Earth's surface that has several hot spots. And one of them is off Mexico and Southern California, Baja California. Another off Florida. In fact, on both sides of Florida, near Georgia, and the other on the east coast of Florida, all along the west coast of Europe to the Atlantic Ridge, the Mediterranean, and Japan is absolutely chock-a-block, and in the Philippines, all these areas are suffering intense crustal activity. As to what is causing the temperature rise, we know that there are magma movements deep down in the surface, but I can't be positive enough about the cause and effect link to say that that's doing it.
 
 [00:34:37] Art Bell:  
 All right. Well, that is very similar to what Gordon-Michael Scallion has said regarding a plasma displacement deep within the Earth. So you agree on that, I guess.
@@ -1074,7 +1071,7 @@ All right. Could I get the phone number for him where I could get his two books,
 [01:34:53] Art Bell:  
 Ah, no, he never gave that. He gave an internet address, sir, and that's what you're going to have to use. East of the Rockies, you're on the air with Pat in New Orleans. Hi.
 
-[01:35:02] Unknown Speaker 2:  
+[01:35:02] Unknown Speaker 1:  
 Ah,
 
 [01:35:03] Caller 10:  
@@ -1723,7 +1720,7 @@ Well, I'm beginning to believe it is, and you know, there's too much, there's to
 [02:27:39] Art Bell:  
 All right, all right, sir. I've got to leave it there. We're at the bottom of the hour. I appreciate your call and don't necessarily disagree with you. I'm just not sure. We'll be right back.
 
-[02:28:05] Unknown Speaker 3:  
+[02:28:05] Unknown Speaker 2:  
 Memories will last
 
 [02:29:19] Art Bell:  

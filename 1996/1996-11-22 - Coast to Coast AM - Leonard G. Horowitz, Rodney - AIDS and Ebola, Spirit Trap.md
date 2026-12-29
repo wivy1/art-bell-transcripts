@@ -1403,10 +1403,10 @@ Right.
 The only thing I can think in relation to that of how I could possibly have gotten it by listening to the show, I realized I had been vaccinated against having hepatitis about three years ago when I had been working for the floods here in St. Louis. Now, within the past month and a half of being diagnosed with this virus, the main factor being my lymph nodes swollen and having been tested for other things and coming up negative. Within a month and a half, they have found the Epstein-Barr virus is now completely just vanished, gone out of my system. It's I don't know. I basically had to explain it. Now they found that my red blood cells are larger than was supposed to be, which is a sign of anemia. But I am not anemic. I have no idea what's going on. Neither does the doctor. He's completely confused by all this.
 
 [01:41:38] Leonard G. Horowitz:  
-It's. Are you suffering from fatigue? Yes,
+It's, uh, are you suffering from fatigue?
 
 [01:41:40] Caller 7:  
-I had been.
+Um, yes, I had been.
 
 [01:41:42] Leonard G. Horowitz:  
 Sounds like a part of a chronic fatigue picture, which is associated with Epstein-Barr virus. And yes, indeed, again, I would think vaccine contamination, and I would think I know, as I show you in the book Emerging Viruses, AIDS, and Ebola, that it was the Epstein-Barr virus and Burkitt's lymphoma and non-Hodgkin's lymphoma that they were studying specifically in Central Africa. That was one of the earliest things that they were studying, and I'm clear that those things continue to break out of their labs.
@@ -2041,7 +2041,13 @@ He predicted that.
 Right. It says says our planes will be confused and air controllers will be stunned. Catastrophe will fall upon the world's aviation due to unheard signals from our cousins that are presently trying to contact us. And that one's got me a little confused, but I know it has to do with our airplanes.
 
 [02:09:27] Art Bell:  
-Well, I'll tell you, Rodney. I too watched ID4 earlier in the day. Uh huh. And are you sure that that doesn't come from your having watched that movie?
+Well, I'll tell you, Rodney. I too watched ID4 earlier in the day.
+
+[02:09:32] Rodney:  
+Uh-huh.
+
+[02:09:33] Art Bell:  
+And are you sure that that doesn't come from your having watched that movie?
 
 [02:09:36] Rodney:  
 No, I watched that tonight. This is in the email.
@@ -3420,19 +3426,25 @@ Really, with the kids in the house? I'd get the kids out of there.
 [02:45:33] Rodney:  
 Mm hmm.
 
-[02:45:34] Art Bell:  
-East of the Rockies, you're on the air with Rodney. Hello.
+[02:45:36] Art Bell:  
+Sheesh. East of the Rockies, you're on the air with Rodney. Hello.
 
-[02:45:38] Caller 24:  
-Hi. Hi. Is this the Art Bell show?
+[02:45:39] Caller 24:  
+Hi.
 
-[02:45:41] Art Bell:  
+[02:45:40] Art Bell:  
+Hi.
+
+[02:45:40] Caller 24:  
+Ah, is this the Art Bell show?
+
+[02:45:43] Art Bell:  
 Yes, it is.
 
-[02:45:42] Caller 24:  
+[02:45:44] Caller 24:  
 Yes. Hey, I hope Rodney's got his insurance policy well paid for.
 
-[02:45:46] Art Bell:  
+[02:45:47] Art Bell:  
 Yep.
 
 [02:45:47] Caller 24:  

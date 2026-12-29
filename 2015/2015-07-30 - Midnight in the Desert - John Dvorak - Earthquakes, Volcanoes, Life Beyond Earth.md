@@ -900,10 +900,10 @@ Well, yeah. If you tell people a mountain's going to explode, they're going to g
 That's right. But if you say it may not be for a year, they say, "well, then why can't I go to work?"
 
 [01:02:08] Art Bell:  
-And yet apparently it
+And yet apparently-
 
-[01:02:09] John Dvorak:  
-Might be tomorrow.
+[01:02:08] John Dvorak:  
+No, 'cause it might be tomorrow.
 
 [01:02:10] Art Bell:  
 Yeah, but in hindsight, again, it was obvious, right?

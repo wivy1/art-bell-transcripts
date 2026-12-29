@@ -3373,7 +3373,13 @@ And by the way, people, Keith Laney will be on my show this weekend. And like yo
 Yes, sir.
 
 [02:41:04] Art Bell:  
-All right, you two have a good- Take care.
+All right. Thank you.
+
+[02:41:05] Caller 14 (Gary, Mars Revealer):  
+All right, you two have a good-
+
+[02:41:06] Art Bell:  
+Take care.
 
 [02:41:07] Richard C. Hoagland:  
 I should mention that Gary's show is on Saturday night. He's trying to become another Mr. Bell.

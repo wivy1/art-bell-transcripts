@@ -1427,10 +1427,10 @@ I mean, it is what it is.
 Absolutely correct. I mean, how bold do you want me to get here? You know, well, I could get into a bit of trouble if I keep on going.
 
 [01:19:30] Art Bell:  
-Well, don't get me in trouble, but okay, we're on
+Well, don't get me in trouble, but-
 
 [01:19:32] David John Oates:  
-A seven. No, well, I'm just.
+No. Okay, we're on a seven. No, well, I'm just-
 
 [01:19:37] Art Bell:  
 But on the other hand, don't really hold back either. I mean, if you've
@@ -2501,10 +2501,16 @@ Well, before you do, have you ever let it go, or have you always fought it?
 I fight it and fight it and try to get up, and I think, "Well, if I can just get up, it'll go away." So I fight it, but I cannot get up. So I just relax, and just try to stay relaxed for a while, and then it seems like after 30 seconds, 45 seconds, then I can, if I try to move suddenly,
 
 [02:18:25] Art Bell:  
-I can
+Mm-hmm.
 
 [02:18:25] Caller 11:  
-See now. You can snap out of it. I don't know what it is. It's so weird.
+I can see now, sneak up on it.
+
+[02:18:26] Art Bell:  
+You can snap out of it, sort of, yeah.
+
+[02:18:27] Caller 11:  
+I don't know what it is. It's so weird.
 
 [02:18:29] Art Bell:  
 That's very interesting.

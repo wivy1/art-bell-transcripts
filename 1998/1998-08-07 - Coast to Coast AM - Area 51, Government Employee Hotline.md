@@ -952,10 +952,7 @@ Well, I'm doing just fine.
 I got a fax from you that says you worked at Area 51 for 15 years.
 
 [00:37:02] Caller 7 (Fred):  
-That's correct. So, what can I help you out with, sir?
-
-[00:37:05] Art Bell:  
-I've,
+That's correct. So, what can I help you out with, sir? I've-
 
 [00:37:08] Caller 7 (Fred):  
 You know, I'll be the first to sort of contradict.

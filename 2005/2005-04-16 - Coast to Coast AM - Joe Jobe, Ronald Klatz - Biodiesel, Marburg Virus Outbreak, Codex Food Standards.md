@@ -360,7 +360,13 @@ It will, and soybeans are already facing, and the soybean market and soybean far
 All right. How much does the cost, the current cost of biodiesel, have to do with its limited production? In other words, if production were to crank up on the national level to the area where I think we all would hope it would, wouldn't that also bring the price tend to bring the price down?
 
 [00:36:13] Joe Jobe:  
-Yes, it absolutely would. What we're moving to, what we're likely to move to in the coming years, beginning next year, diesel fuel, on road diesel fuel, and all the all your listeners out there that are truckers already know about this because truckers are. I have in my experience, truckers are very well informed and they know their business. Oh yes, your trucker audience out there knows that beginning next year there's going to be a 97% reduction in sulfur in diesel fuel in on on-road diesel fuel,
+Yes, it absolutely would. What we're moving to, what we're likely to move to in the coming years, beginning next year, diesel fuel, on road diesel fuel, and all the all your listeners out there that are truckers already know about this because truckers are. I have in my experience, truckers are very well informed and they know their business.
+
+[00:36:36] Art Bell:  
+Oh yes.
+
+[00:36:37] Joe Jobe:  
+Your trucker audience out there knows that beginning next year there's going to be a 97% reduction in sulfur in diesel fuel in on on-road diesel fuel,
 
 [00:36:46] Art Bell:  
 Right?

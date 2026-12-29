@@ -2127,7 +2127,13 @@ I did too.
 But wouldn't the bodies have decayed by now? It was like
 
 [01:58:58] Art Bell:  
-Yes, yes, of course they would have. But decayed beyond identification? No. I mean, you can probably exhum since it was buried and wasn't there for scavengers. You could probably exhum and do genetic testing and other type of testing.
+Yes, yes, of course they would have. But decayed beyond identification? No. I mean, you can probably exhume since it was buried and wasn't there for scavengers.
+
+[01:59:11] Caller 32 (Tillman):  
+Yeah.
+
+[01:59:11] Art Bell:  
+You could probably exhume and do genetic testing and other type of testing.
 
 [01:59:17] Caller 32 (Tillman):  
 So, so you think they could find some of the remains?

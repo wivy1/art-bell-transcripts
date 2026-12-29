@@ -1058,10 +1058,10 @@ Yes, yes.
 That 294 would that mostly be communists?
 
 [01:19:37] Stanislav Lunev:  
-Communists. They have about 150 votes. No
+Communists. They have about 150 votes.
 
 [01:19:44] Art Bell:  
-One heard.
+Now one hundred-
 
 [01:19:44] Stanislav Lunev:  
 So they vote against Chernomyrdin together with blocs include third powerful organization, Russian Parliament. This is Zhirinovsky party. You know Zhirinovsky.
@@ -1082,10 +1082,10 @@ A coalition, yes. But later, let's say day before yesterday, Zhirinovsky changed
 If the Duma were to submit names for the cabinet, do you expect to see Zhirinovsky's name?
 
 [01:21:15] Stanislav Lunev:  
-I don't think so, but it's possible if that could be
+I don't think so, but it's possible if-
 
 [01:21:20] Art Bell:  
-That could be the deal, huh?
+That could be, that could be the deal, huh?
 
 [01:21:22] Stanislav Lunev:  
 Yes, it could be a deal, but not Zhirinovsky. I think somebody from his people.
@@ -1964,10 +1964,10 @@ And I let it go, you know, skip over, and I went directly to two thousand with n
 Mm-hmm. Did you reboot?
 
 [02:58:55] Caller 14 (Kevin):  
-It reboot. I rebooted, and it is still right now reading. If I'm looking at it right, it's reading three sixteen PM two thousand January thirty first
+It reboot. I rebooted, and it is still right now reading. If I'm looking at it right, it's reading three sixteen PM two thousand January thirty first two thousand.
 
 [02:59:09] Art Bell:  
-two. Well, then it's really screwed up because it's three sixteen AM.
+Well, then it's really screwed up because it's three sixteen AM.
 
 [02:59:13] Caller 14 (Kevin):  
 Well, well, okay, AM. I'm looking at from a distance right now.

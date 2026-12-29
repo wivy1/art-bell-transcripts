@@ -570,10 +570,10 @@ Then there is a another species of chimpanzee called Pan paniscus, which is know
 All right. Well, it doesn't if if they're traveling in time to get back here to correct some genetic malfunction over time, some genetic disaster, then obviously not all of it is de-evolution because their science has, despite the problems that that that are growing at an incredibly fast rate right now.
 
 [01:31:39] William Louis McDonald:  
-But it
+But it is de-evolution.
 
 [01:31:39] Art Bell:  
-Is somehow they they you know there have been enough savants apparently who made it to the other side to be traveling in time to get back here to try to do this.
+Somehow they they you know there have been enough savants apparently who made it to the other side to be traveling in time to get back here to try to do this.
 
 [01:31:49] William Louis McDonald:  
 Well, from that standpoint, you're correct, but it's de-evolution because they're no longer able to reproduce. What we're looking at, again, my opinion based on all information, anecdotal and otherwise, that's come my direction the last twelve, fourteen years. We're looking at, and as you know, other researchers have disagreed with me, but I think the majority of the grey aliens, especially the ones of extraterrestrial or non-terrestrial origin. I believe that they are all completely sterile females, and there are no males.

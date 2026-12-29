@@ -232,7 +232,13 @@ This is Dennis listening to 550 KFYI Phoenix.
 Yes, sir.
 
 [00:33:51] Caller 4 (Dennis):  
-What I'm calling about is I heard a news blurb. I've been actually trying to share this with the rest of the coast audience for about a month now, so it's about a month old. Yes. Ed Dames was saying was had commented that the next nuclear exchange, the next nuclear weapon set off in anger, would probably be set off by North Korea.
+What I'm calling about is I heard a news blurb. I've been actually trying to share this with the rest of the coast audience for about a month now, so it's about a month old.
+
+[00:34:02] Art Bell:  
+Yes.
+
+[00:34:02] Caller 4 (Dennis):  
+Ed Dames was saying was had commented that the next nuclear exchange, the next nuclear weapon set off in anger, would probably be set off by North Korea.
 
 [00:34:15] Art Bell:  
 North Korea, yes.
@@ -637,7 +643,13 @@ Really?
 And they're switching to more and more private cars. They're building them themselves, and I think the air there could get dramatically worse. But they're also making some changes. Some of their coal-fired plants are switching to natural gas, and that'll make a difference.
 
 [00:58:55] Art Bell:  
-Look, I was in Bangkok, and in Bangkok the air is so bad that it hurts to take a lungful of it. Really. And in Bangkok, for example, when I was there, 40% of the traffic control policemen had lung disease. So, you know, it's the rest of the world is now going where we have been, and they want the luxuries, they want the cars, they want the, you know, the goods that they can get, and all of this is going to have the world burning oil at about the same rate we have been burning oil, and so, yikes.
+Look, I was in Bangkok, and in Bangkok the air is so bad that it hurts to take a lungful of it.
+
+[00:59:02] Jim Motavalli:  
+Really.
+
+[00:59:02] Art Bell:  
+And in Bangkok, for example, when I was there, 40% of the traffic control policemen had lung disease. So, you know, it's the rest of the world is now going where we have been, and they want the luxuries, they want the cars, they want the, you know, the goods that they can get, and all of this is going to have the world burning oil at about the same rate we have been burning oil, and so, yikes.
 
 [00:59:31] Jim Motavalli:  
 But the thing is, Art, this is a really good point to make that there have been reports recently about whether Saudi Arabia is actually capable of increasing oil supply at the level to meet the demand. That's why some people think we're reaching a peak of oil production, and after that, prices are going to go up dramatically. It's not like we're going to run out of oil tomorrow.

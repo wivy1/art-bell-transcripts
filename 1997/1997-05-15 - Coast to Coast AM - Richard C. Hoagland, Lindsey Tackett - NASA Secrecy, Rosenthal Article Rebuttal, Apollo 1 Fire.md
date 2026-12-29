@@ -932,10 +932,22 @@ Are you beginning to see a web?
 Well, what I'm beginning to see is that you can't have it both ways, Richard. Richard, on the one hand, cannot be worth discussing or even the air he breathes, but on the other hand, be worth a national news article to try and tear him apart.
 
 [01:20:42] Lindsey Tackett:  
-That's right. This his article, and I had and I read it about four or five times in order to prepare for the interview to make sure that I was going to be using some of the things that that he was saying in context. The man he has vehemence against Richard and against his work, and when he mentioned when I mentioned the astronauts, when we got into this topic of especially Dr. Mitchell and Gordon Cooper, he did not even know about Gordon Cooper and and astronaut O'Neill. I forgot his
+That's right. This his article, and I had and I read it about four or five times in order to prepare for the interview to make sure that I was going to be using some of the things that that he was saying in context. The man he has vehemence against Richard and against his work, and when he mentioned when I mentioned the astronauts, when we got into this topic of especially Dr. Mitchell and Gordon Cooper, he did not even know about Gordon Cooper and and astronaut O'Neill. I forgot his first name, but-
 
-[01:21:12] Art Bell:  
-First name, but let let us say for a second that he told you the truth, which I don't believe regarding NASA's receiving only 100 faxes alone. But let's say,
+[01:21:11] Art Bell:  
+Let us, let us say for a second-
+
+[01:21:13] Lindsey Tackett:  
+Yes, sir.
+
+[01:21:13] Art Bell:  
+that he told you the truth, which I don't believe regarding NASA's receiving only 100 faxes.
+
+[01:21:18] Lindsey Tackett:  
+That's right.
+
+[01:21:19] Art Bell:  
+Baloney. But let's say,
 
 [01:21:20] Lindsey Tackett:  
 Yes, sir.
@@ -1885,10 +1897,16 @@ Because they put him in a place where he can't get out. And now I don't
 Look.
 
 [02:17:44] Art Bell:  
-Well, he put himself in that place. Yes, he is. By not calling, went
+Well, he put himself in that place. Look, by-
 
-[02:17:47] Caller 8 (John):  
-Right along with him.
+[02:17:45] Caller 8 (John):  
+Yes, he did.
+
+[02:17:46] Art Bell:  
+By not calling-
+
+[02:17:46] Caller 8 (John):  
+Yes, he did. He went right along with him.
 
 [02:17:48] Art Bell:  
 Yeah, by not calling my network, me, Richard C. Hoagland, somebody at Enterprise. By Doctor
@@ -1977,10 +1995,10 @@ All right. I appreciate the call, Richard. Going back to the Apollo 1 situation,
 Art, you're forgetting the timeline. We have clock. We have a celestial clock, which is as predictive.
 
 [02:26:51] Art Bell:  
-I know. I'm not forgetting that. I'm not forgetting it, Richard. But you can't
+I know. No, I'm not forgetting that. And I'm not forgetting it, Richard. I'm saying it requires-
 
-[02:26:55] Richard C. Hoagland:  
-Have that happen with negligence.
+[02:26:54] Richard C. Hoagland:  
+But you can't have that happen with negligence.
 
 [02:26:57] Art Bell:  
 It requires a leap to accept your timeline, your clock, and I'm not sure that that would, for example, when you're talking about murder, the possibility of murder. If you were in a courtroom and you began to talk to them about dates and clocks, they'd laugh you out of the room.
