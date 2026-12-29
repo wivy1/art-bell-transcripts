@@ -247,7 +247,7 @@ And the communication between the Saudis and our military. There was. I'm gettin
 Yes, sir.
 
 [00:36:24] Caller 4 (Bob):  
-A mutual carried an item just before you came on the air, where the general or the ranking officer in for the military there in Saudi Arabia had not mentioned anything to his superiors about the problem associated with moving those barriers further So I'm wondering whether Perry even knew anything about the fact that we had, through our military request, that the barriers.
+A mutual carried an item just before you came on the air, where the general or the ranking officer in for the military there in Saudi Arabia had not mentioned anything to his superiors about the problem associated with moving those barriers further. So I'm wondering whether Perry even knew anything about the fact that we had, through our military request, that the barriers.
 
 [00:36:53] Art Bell:  
 Well, look, sir. Yes, he did because he would not answer the question. Now, if in fact he had a lack of knowledge about that subject, or had never heard it, then he would have easily come back and said, "Oh no, no, there was nothing like that. The cooperation between the U.S. and the Saudis has been ideal." That's what he would have said. Instead, he did the biggest tap dance I've ever seen my whole life around the whole question, refusing to answer it.
@@ -576,7 +576,7 @@ Yes, sir.
 Well, bismuth has what's what are known to be anti-I'm trying to think of the right word here-anti-gravitic properties.
 
 [00:53:33] Caller 9:  
-Yes, and I believe Art, what I think you have, and this is-I'll tell you why I think what I think you have. I think you have some pieces off of one of our secret aircraft.
+Yes, and I believe, Art, what I think you have, and this is-I'll tell you why I think what I think you have. I think you have some pieces off of one of our secret aircraft.
 
 [00:53:47] Art Bell:  
 It could be crashed. It absolutely could be.

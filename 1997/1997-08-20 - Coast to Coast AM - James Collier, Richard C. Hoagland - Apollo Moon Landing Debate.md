@@ -2036,7 +2036,7 @@ No, no, just because he found something doesn't mean he did accurate measurement
 Maybe the military did the measurements.
 
 [02:16:08] Richard C. Hoagland:  
-They put it up on the Explorer 1 end. There were two. James, there were all kinds of spacecraft that we sent on sizzling lunar trajectories between 1958, when Explorer 1 went up, and 1968, when the first Apollo 8 went around the moon. Those spacecraft carried all kinds of measurement instruments to actually measure the belts, not theoretical profiles, but actual measurements at different times, different you know solar flare activity, et cetera. The fact that the radiation is high does not mean it was lethal. Now, here's the question I have for you. Okay. What is the ratio of cancer in the human population in the United States as a whole per hundred thousand?
+They put it up on the Explorer 1 end. There were two. James, there were all kinds of spacecraft that we sent on sizzling lunar trajectories between 1958, when Explorer 1 went up, and 1968, when the first Apollo 8 went around the moon. Those spacecraft carried all kinds of measurement instruments to actually measure the belts, not theoretical profiles, but actual measurements at different times, different you know solar flare activity, et cetera. The fact that the radiation is high does not mean it was lethal. Now, here's the question I have for you. Okay. What is the ratio of cancer in the human population in the United States as a whole per 100,000?
 
 [02:16:53] James Collier:  
 I don't know.

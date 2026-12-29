@@ -794,13 +794,13 @@ Like a dirt? Well, no, a nuclear device, like a suitcase bomb.
 Okay.
 
 [01:19:06] Sean David Morton:  
-So my question her was saying, look, back in '94, I saw an attack on Washington D.C. using specifically a Red Mercury device that nobody could really figure out how it worked. She said, "Quote, it's interesting that you would say that because we had a briefing. This is Thursday night now. I'm talking to her. She said we had a briefing on Tuesday specifically regarding Red Mercury, and we have another briefing tomorrow, first thing in the morning, Friday.
+So my question her was saying, look, back in '94, I saw an attack on Washington D.C. using specifically a Red Mercury device that nobody could really figure out how it worked. She said, "Quote, it's interesting that you would say that because we had a briefing." This is Thursday night now. I'm talking to her. She said we had a briefing on Tuesday specifically regarding Red Mercury, and we have another briefing tomorrow, first thing in the morning, Friday.
 
 [01:19:29] Art Bell:  
 Wow.
 
 [01:19:29] Sean David Morton:  
-And I said, "Well, what's the deal?" And she said, "Well, Al Qaeda has gotten their hands, and this was on the news tonight, Art. Tonight, she said, Al Qaeda has gotten their hands on a red mercury shipment. However, the Russians have been selling this stuff on the world market, smuggling it out of South Africa, and we don't know if the Al Qaeda got a hold of like a bogus shipment or whether or not this is the real stuff. Now, of course, tonight on Fox News, there was an expert on David Spence, I think it was, on Fox talking to Greta Van Susteren, specifically talking about how they found in Kabul, and they were talking about red mercury tonight on the news, saying that they found what quite conceivably might be shared nuclear technology with Pakistan.
+And I said, "Well, what's the deal?" And she said, "Well, Al Qaeda has gotten their hands," and this was on the news tonight, Art. Tonight, she said, Al Qaeda has gotten their hands on a red mercury shipment. However, the Russians have been selling this stuff on the world market, smuggling it out of South Africa, and we don't know if the Al Qaeda got a hold of like a bogus shipment or whether or not this is the real stuff. Now, of course, tonight on Fox News, there was an expert on David Spence, I think it was, on Fox talking to Greta Van Susteren, specifically talking about how they found in Kabul, and they were talking about red mercury tonight on the news, saying that they found what quite conceivably might be shared nuclear technology with Pakistan.
 
 [01:20:14] Art Bell:  
 Really now.

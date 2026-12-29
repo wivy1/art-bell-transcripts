@@ -884,7 +884,7 @@ Oh, they will. There are a lot of people who look at these photographs, and I- I
 They just came out good, and I'm glad they did, because it's about time somebody come forward with something.
 
 [01:36:27] Art Bell:  
-All right, I'm going to go to the phones, and we'll see what we get. And we don't screen calls, so we're liable to get anything. And I know Robert, since you have done the documentation, you may want to respond to some of these too. So let's see what we get. On our first-time caller line, you're on the air with Doctor Reed and Robert Raith. Hi.
+All right, I'm going to go to the phones, and we'll see what we get. And we don't screen calls, so we're liable to get anything. And I know, Robert, since you have done the documentation, you may want to respond to some of these too. So let's see what we get. On our first-time caller line, you're on the air with Doctor Reed and Robert Raith. Hi.
 
 [01:36:46] Caller 1 (Doris):  
 Hi. This is Doris listening on WXVQ in DeLand, Florida.

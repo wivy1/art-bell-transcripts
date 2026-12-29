@@ -133,10 +133,10 @@ Mm-hmm. And so you were at about what altitude? Do you think?
 Oh, I don't know. What do you think, Mike?
 
 [00:06:05] Mike Rogers:  
-Seventy-five hundred feet.
+7,500 feet.
 
 [00:06:07] Art Bell:  
-Seventy-five hundred. Oh, you were way up there then. All right. Then in the movie, as they always do in movies of this kind, this you know the radio started to go crazy. Is that also accurate?
+7,500. Oh, you were way up there then. All right. Then in the movie, as they always do in movies of this kind, this you know the radio started to go crazy. Is that also accurate?
 
 [00:06:21] Travis Walton:  
 Well, we didn't have a radio on at the time. Just-
@@ -1793,7 +1793,7 @@ I had a crew cab truck, which we all rode to work in. And four of the guys who s
 What kind of altitude were you at?
 
 [01:47:15] Mike Rogers:  
-Seven thousand five hundred feet, almost exactly.
+7,500 feet, almost exactly.
 
 [01:47:17] Art Bell:  
 Okay.

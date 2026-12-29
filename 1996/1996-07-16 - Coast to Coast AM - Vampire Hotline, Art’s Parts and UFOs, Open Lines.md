@@ -1702,13 +1702,13 @@ Yes, this is Kevin from Pulaski, Tennessee.
 Hello, Kevin.
 
 [01:46:31] Caller 19 (Kevin):  
-I was the one that called you about the fifty-six cats. I just want to tell you, my dad drives a cab in.
+I was the one that called you about the 56 cats. I just want to tell you, my dad drives a cab in.
 
 [01:46:37] Art Bell:  
-Kevin, that was fifty-eight cats.
+Kevin, that was 58 cats.
 
 [01:46:39] Caller 19 (Kevin):  
-Or fifty-eight cats.
+Or 58 cats.
 
 [01:46:39] Art Bell:  
 I've got an awfully good memory.
@@ -3601,7 +3601,7 @@ But I have like five paragraphs in front of me, and quite long paragraphs about 
 No, I don't allow people.
 
 [03:03:51] Caller 45:  
-Oh, that's what I thought I heard you say. Well, anyways, it talks about it, and it's really wonderful the way he does talk about Jesus. And at the end, he does say. Moreover, it stated that how could he have been stolen away because guards were posted at his tomb, and there were thirty Romans and one thousand Jews. And I had read that many times before too.
+Oh, that's what I thought I heard you say. Well, anyways, it talks about it, and it's really wonderful the way he does talk about Jesus. And at the end, he does say. Moreover, it stated that how could he have been stolen away because guards were posted at his tomb, and there were 30 Romans and 1,000 Jews. And I had read that many times before too.
 
 [03:04:14] Art Bell:  
 All right. Well, I thank you for that. No, we don't allow reading on the air, of scripture or really anything else. Actually, any reading on the air at all because it just doesn't work out. It just doesn't work out. So that's been one of the rules: no reading, no poetry. especially no singing. Oh boy, I've heard some horrible shows where people sing. I won't go into it. West of the Rockies, you're on the air. Hello.

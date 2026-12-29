@@ -1342,7 +1342,7 @@ Right. I don't know. I mean, it's not these guys don't call me on the phone and 
 Right.
 
 [01:41:07] Sean David Morton:  
-Rarely do I ever know what it is. For example, when I'm doing the viewing, rarely do I know what it is I'm viewing. If I'm right, they call me back and say, "Well, you got that. Here's another coordinate. Take a look at this. You know, I don't know. I'm not sure what's in the mindset. I know that from the global game of risk, if you will, that by controlling Iraq, we in fact sort of have the rest of Europe by the cojones. Because the reason France and Germany didn't want us to go in Iraq in the first place is because they were basically subverting a lot of the embargo and getting backdoor deals on oil from Saddam.
+Rarely do I ever know what it is. For example, when I'm doing the viewing, rarely do I know what it is I'm viewing. If I'm right, they call me back and say, "Well, you got that. Here's another coordinate. Take a look at this." You know, I don't know. I'm not sure what's in the mindset. I know that from the global game of risk, if you will, that by controlling Iraq, we in fact sort of have the rest of Europe by the cojones. Because the reason France and Germany didn't want us to go in Iraq in the first place is because they were basically subverting a lot of the embargo and getting backdoor deals on oil from Saddam.
 
 [01:41:38] Art Bell:  
 Yep. Yep.

@@ -1975,7 +1975,7 @@ I'll pick you up at 11 o'clock. There, I can pick him up better out of Albuquerq
 I've got you.
 
 [02:04:59] Caller 24 (Tucson John):  
-Okay. The other thing I wanted-did you see they are here this morning? And and the one world governments must really be kind of up in arms about it a little bit. Rather large cigarette company that got taxed for $6 million, or six hundred? What was it? $600 million.
+Okay. The other thing I wanted-did you see they are here this morning? And and the one world governments must really be kind of up in arms about it a little bit. Rather large cigarette company that got taxed for $6 million, or 600? What was it? $600 million.
 
 [02:05:20] Art Bell:  
 $600 million-that's a lot of money.
@@ -1987,7 +1987,7 @@ That's for doing business, United States revenue out of country.
 That's two-thirds of a trillion dollars. I'm not sure that.
 
 [02:05:30] Caller 24 (Tucson John):  
-Right now, now I'm fairly sure that that was a correct. It was six hundred, $600 million.
+Right now, now I'm fairly sure that that was a correct. It was 600, $600 million.
 
 [02:05:37] Art Bell:  
 I'll look into that one.

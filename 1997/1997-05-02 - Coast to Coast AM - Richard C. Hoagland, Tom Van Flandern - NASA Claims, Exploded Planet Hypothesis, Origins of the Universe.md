@@ -2442,9 +2442,9 @@ Try and imagine what it looked like where I am. From-
 Yeah, I've been trying.
 
 [02:54:42] Art Bell:  
-All right. Listen, from KABC Radio. I was just about to turn the radio off, go to bed, when I heard your guest Richard talking about the camera on the Mars mission will have two thousand pixels. Did he really mean two thousand or two million? 
+All right. Listen, from KABC Radio. I was just about to turn the radio off, go to bed, when I heard your guest Richard talking about the camera on the Mars mission will have 2,000 pixels. Did he really mean 2,000 or 2 million? 
 
-My company works on two cameras now for NASA and JPL for IR astronomy. In one case, the camera has two detectors near IR and far IR, and both imaging arrays were one twenty-eight by one twenty-eight, which equals sixteen thousand approximately. The latest camera I'm working on has two ten by ten twenty-four by ten twenty-four detector arrays. That translates to two million pixels. Is it possible NASA is using an imager with as few as two thousand? Okay, it was Tom who
+My company works on two cameras now for NASA and JPL for IR astronomy. In one case, the camera has two detectors near IR and far IR, and both imaging arrays were 128 by 128, which equals 16,000 approximately. The latest camera I'm working on has two ten by ten twenty-four by ten twenty-four detector arrays. That translates to 2 million pixels. Is it possible NASA is using an imager with as few as 2,000? Okay, it was Tom who
 
 [02:55:26] Richard C. Hoagland:  
 Actually mentioned the numbers, and this is not a camera like he's describing, this is not an array with an x and y axis.

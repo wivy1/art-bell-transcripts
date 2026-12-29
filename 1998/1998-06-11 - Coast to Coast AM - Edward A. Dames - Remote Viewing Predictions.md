@@ -236,7 +236,7 @@ No, I do not, because I was not free. For a number of reasons, no, I don't. Yest
 I just heard about that and, of course, read stories about it, yesterday. It is really, really serious. There is a virus, in Taiwan, that has already killed 31 children. They don't have the slightest idea, according to this New York Times story, they don't have the slightest idea what's killing these kids.
 
 [01:27:42] Edward A. Dames:  
-Actually, they know what the virus is. It's a new virus, or a newly discovered virus, either one, called Entero Virus 71. It's infected 10,000 children, in Taiwan, alone. It's popped up other places What we set about to do is to study this problem. We took two days off of work and we dedicated it to looking at the, specifically, to identify the reservoirs or the vectors of this virus. Where was it coming from? What was harboring it? We did that and we faxed our results to the Center for Disease Control and Prevention, here in the US, who has been assigned, actually contracted, by the Department of Health in Taiwan, to do an onsite study. We did our work.
+Actually, they know what the virus is. It's a new virus, or a newly discovered virus, either one, called Entero Virus 71. It's infected 10,000 children, in Taiwan, alone. It's popped up other places. What we set about to do is to study this problem. We took two days off of work and we dedicated it to looking at the, specifically, to identify the reservoirs or the vectors of this virus. Where was it coming from? What was harboring it? We did that and we faxed our results to the Center for Disease Control and Prevention, here in the US, who has been assigned, actually contracted, by the Department of Health in Taiwan, to do an onsite study. We did our work.
 
 [01:29:05] Art Bell:  
 They are there, now, Ed.
@@ -731,7 +731,7 @@ This is rather macabre to ask but I would imagine that it's something that you w
 We could but I have not dedicated any work to that. The African Continent's going to decimated even before this happens for others reasons, disease. Disease is going to take out, it's almost going to prepare us for this Solar event. Disease and the Solar event are going to go hand in hand, Art. This year, beginning this year, you are going to see diseases of a bacterial, viral and fungal nature that will defeat the best of the best at the Centers for Disease Control and Prevention and Asian research centers. They are going to ravage continents. These are the two biggies that PSI TECH is warning the public about.
 
 [02:47:20] Art Bell:  
-Here's another one that broke into the news in the last couple of days, Ed, and my mind went boing when I heard it. The US Government, in concert with other countries, is now developing a designer fungus which they plan to set loose on hemp plants, coke plants and the rest of the mind altering drug type plants that are grown around the world They are designing this fungus and I don't know why but I'm worried about it.
+Here's another one that broke into the news in the last couple of days, Ed, and my mind went boing when I heard it. The US Government, in concert with other countries, is now developing a designer fungus which they plan to set loose on hemp plants, coke plants and the rest of the mind altering drug type plants that are grown around the world. They are designing this fungus and I don't know why but I'm worried about it.
 
 [02:48:10] Edward A. Dames:  
 Now let me ask you, are your sources good on that?
@@ -803,7 +803,7 @@ When do they call?
 Anytime or they can hit our website. Patrick Duda, our webmaster, is on duty 24 hours a day. We chain him to his position. We have one of the best websites on the Net. All of our media is there. If people want to see what remote viewing looks like, they can see us at work, there. They can see examples of our high level work against very important targets.
 
 [02:56:32] Art Bell:  
-That's right, the links are up there tonight if you go to my website, folks. You know where it is, www.artbell.com. Just scroll down to the guest area, you'll see the name, Ed Dames, then you can over to PSI TECH's website and read, in depth, about what you're hearing tonight So, that would be one move, if you have a computer. If you don't, the first RV tape is the one to get. Ed, how much is that first tape?
+That's right, the links are up there tonight if you go to my website, folks. You know where it is, www.artbell.com. Just scroll down to the guest area, you'll see the name, Ed Dames, then you can over to PSI TECH's website and read, in depth, about what you're hearing tonight. So, that would be one move, if you have a computer. If you don't, the first RV tape is the one to get. Ed, how much is that first tape?
 
 [02:57:20] Edward A. Dames:  
 It's $49.95 plus shipping. I think it comes to $54.95 or something like that, in the Continental US but we ship all over the world. China, Africa, all over and those shipping prices vary.

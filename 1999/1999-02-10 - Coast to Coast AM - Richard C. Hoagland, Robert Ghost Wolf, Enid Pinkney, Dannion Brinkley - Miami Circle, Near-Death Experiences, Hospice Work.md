@@ -709,10 +709,10 @@ Mm-hmm.
 Twenty minutes.
 
 [00:45:20] Dannion Brinkley:  
-Twenty-eight minutes.
+28 minutes.
 
 [00:45:21] Art Bell:  
-I'm sorry, twenty-eight minutes. Now, I've got to say, you know, 28 minutes just about crosses the line. Does it pretty well? And I'm no physician, but it seems to me after 28 minutes, you are dead. You're dead now.
+I'm sorry, 28 minutes. Now, I've got to say, you know, 28 minutes just about crosses the line. Does it pretty well? And I'm no physician, but it seems to me after 28 minutes, you are dead. You're dead now.
 
 [00:45:41] Dannion Brinkley:  
 But, Art, they're resuscitating people up longer than that usually? But it's hypothermia or certain forms of heart attacks,
@@ -781,7 +781,7 @@ I mean, here's somebody. But I believe. Listen, Hal Lindsey prophesizes his inte
 Right.
 
 [00:51:36] Dannion Brinkley:  
-Well, I can see a lot of the things from what I went through that have a lot to do with Revelations. I can see that where some of the things I hear in Revelations, and then others I didn't see it at all. But I can see how the world war, the two million yellow man army, and they're now building the Three River Three Gorges Dam in China. This river that the where two hundred million yellow man army could cross from one region into another region. That's in Genesis. But when you look at Genesis, when you look take a good look at I mean, when you look at the Revelation of John, not Genesis, the Revelation of John, the Book of Revelations, then he's doing the same thing. When I had this information, I just wrote it down and I talked about it because I was trying to understand the near-death experience.
+Well, I can see a lot of the things from what I went through that have a lot to do with Revelations. I can see that where some of the things I hear in Revelations, and then others I didn't see it at all. But I can see how the world war, the two million yellow man army, and they're now building the Three River Three Gorges Dam in China. This river that the where 200 million yellow man army could cross from one region into another region. That's in Genesis. But when you look at Genesis, when you look take a good look at I mean, when you look at the Revelation of John, not Genesis, the Revelation of John, the Book of Revelations, then he's doing the same thing. When I had this information, I just wrote it down and I talked about it because I was trying to understand the near-death experience.
 
 [00:52:27] Art Bell:  
 Sure.
@@ -1680,13 +1680,13 @@ Miss Landers, this goes on every year. America's hospitalized vets look forward 
 Now to a man who lives his life every day, sometimes sitting with two or sometimes even three dying veterans every single day. Can you imagine doing that? I cannot. He is Dannion Brinkley, and here he is again. So there you are, Dan.
 
 [02:03:47] Dannion Brinkley:  
-And thanks for reading that, Art, because, you know, Compassion in Action. We are there, and I wanted people to use the VA. I mean the new hospice stamp. But this is so important to me. I believe that by going, we're losing twenty four thousand five hundred or so veterans every 30 days from World War II.
+And thanks for reading that, Art, because, you know, Compassion in Action. We are there, and I wanted people to use the VA. I mean the new hospice stamp. But this is so important to me. I believe that by going, we're losing 24,500 or so veterans every 30 days from World War II.
 
 [02:04:09] Art Bell:  
 Right.
 
 [02:04:09] Dannion Brinkley:  
-I mean, we're losing them, and next year it goes to around thirty seven thousand a month. And these people deserve our respect. They deserve to be visited. They deserve to let somebody care. They fought in these wars, and now some of them have lived 50 years and they're by themselves and alone.
+I mean, we're losing them, and next year it goes to around 37,000 a month. And these people deserve our respect. They deserve to be visited. They deserve to let somebody care. They fought in these wars, and now some of them have lived 50 years and they're by themselves and alone.
 
 [02:04:28] Art Bell:  
 I know.
@@ -2073,7 +2073,7 @@ Well, but you know, Art, I don't tell everything. I keep my mouth shut, but I ex
 Let's explore then. What specifically? Can you remember specifically what was said?
 
 [02:28:18] Dannion Brinkley:  
-Well, sure. I mean, photographs taken by the astronauts they couldn't show them some sixteen hundred photographs taken by cameras doing doing space. I don't want to say exactly which one because
+Well, sure. I mean, photographs taken by the astronauts they couldn't show them some 1,600 photographs taken by cameras doing doing space. I don't want to say exactly which one because
 
 [02:28:33] Art Bell:  
 that'll pin it down. Yeah, I hear you.

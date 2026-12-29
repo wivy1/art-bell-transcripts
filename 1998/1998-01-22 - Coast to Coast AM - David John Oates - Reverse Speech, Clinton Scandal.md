@@ -742,7 +742,7 @@ very clear.
 He's, I, I'm very concerned. I mean, I really am.
 
 [00:42:11] Art Bell:  
-You know what? I had David. I really had that impression when I watched the president giving his denial.
+You know what? I had, David. I really had that impression when I watched the president giving his denial.
 
 [00:42:18] David John Oates:  
 Yeah.

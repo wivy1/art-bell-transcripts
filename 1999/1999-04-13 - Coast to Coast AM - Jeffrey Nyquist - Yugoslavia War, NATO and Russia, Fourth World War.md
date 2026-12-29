@@ -1011,7 +1011,7 @@ Right. If it doesn't have the electronics.
 Right. If it doesn't have a computerized ignition.
 
 [01:20:05] Caller 6 (John):  
-Right. Here is an article in May, Popular Mechanics. Well, not an article, but a little news thing, page 22. And catch this: "Dynamite Generator: a novel generator developed by the Russian Institute of Chemical Physics, can produce the equivalent of one billion watts of power, but only for one millionth of a second. The trick to the generator's high output is its two pounds of high explosive." Now, catch this one: the Air Force, our Air Force, has purchased three of the generators. They are eighteen inches, as like a pipe, eighteen inches by a long five-inch diameter, and for testing in its missile defense program. Now, was it a Russian weapon we used? And they show this thing.
+Right. Here is an article in May, Popular Mechanics. Well, not an article, but a little news thing, page 22. And catch this: "Dynamite Generator: a novel generator developed by the Russian Institute of Chemical Physics, can produce the equivalent of 1 billion watts of power, but only for one millionth of a second. The trick to the generator's high output is its two pounds of high explosive." Now, catch this one: the Air Force, our Air Force, has purchased three of the generators. They are eighteen inches, as like a pipe, eighteen inches by a long five-inch diameter, and for testing in its missile defense program. Now, was it a Russian weapon we used? And they show this thing.
 
 [01:20:58] Jeffrey Nyquist:  
 No, I don't think so.

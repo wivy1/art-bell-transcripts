@@ -1315,7 +1315,7 @@ Well, okay.
 Okay. All right. You're welcome. Believe me, had you passed a ham test, you would know what license class you were. East of the Rockies, you're on the air. Hi.
 
 [01:05:39] Caller 19:  
-Yes, I was calling to see Art. Is our planet leaving its orbit?
+Yes, I was calling to see, Art. Is our planet leaving its orbit?
 
 [01:05:43] Art Bell:  
 Ah, yes. It's ours. You mean you're just now getting that news?
@@ -2388,7 +2388,7 @@ Because mostly they lie.
 Okay.
 
 [01:36:15] Art Bell:  
-Okay. Here, people say I've got two hundred affiliates. Well, where's your list? Well, we don't publish that. Anyway, you were going to give out something else. What is it?
+Okay. Here, people say I've got 200 affiliates. Well, where's your list? Well, we don't publish that. Anyway, you were going to give out something else. What is it?
 
 [01:36:26] Tim Cannon:  
 Right. The San Antonio Club telephone number. Someone was calling and asking.

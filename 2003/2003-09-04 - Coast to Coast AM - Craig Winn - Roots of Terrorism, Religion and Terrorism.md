@@ -1397,13 +1397,13 @@ Thank you. There wasn't the Russians weren't. There was no part of communism tha
 Yes, correct. And by the way, maybe you can settle that for us. We once heard a number, a specific number, with regard to the virgins one would potentially acquire going as a martyr. What is that number?
 
 [02:03:44] Craig Winn:  
-Okay. The the first of all, it's what's become a comic routine to talk about the seventy two virgins.
+Okay. The the first of all, it's what's become a comic routine to talk about the 72 virgins.
 
 [02:03:50] Art Bell:  
 Yeah, it is.
 
 [02:03:51] Craig Winn:  
-It is, but no, no, no, no. It is not seventy two.
+It is, but no, no, no, no. It is not 72.
 
 [02:03:54] Art Bell:  
 It would seem so wasteful.
@@ -1487,7 +1487,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 It's a complicated, scary world we live in, isn't it? Craig Winn is my guest, and we're talking about terrorists because he's talked to terrorists. Went right into their lair and literally interviewed them, and knows some of the answers to some of the questions that I've wanted to know about: why we went to war, why we're occupying that country, what it is that many who believe in very fundamentalist Islamic principles believe about us that makes them want to dispatch us collectively, and what they'll do toward those goals. And I can't think of any issue in America right now more weighty than that. We'll get back to. By the way, we're going to open the phone lines this hour, and you can ask any sort of question you want related to all of this. Stay right where you are. Good morning. Kind of ominous sound, and it kind of fits really when you're talking about what we're talking about. And I don't know how in America you cannot talk about it. Things certainly have changed, haven't they, from prior to the war to the war to now the aftermath of the war, in which I believe more Americans have been killed. By the way, now in the period of time since combat has been called as was said to have halted. Now I think we all know that terrorists of the type that you no doubt talk to in their lair are pouring into Iraq from all over the Middle East, probably from all over the world. I would think as far away as Indonesia and I suppose the Philippines and who knows Afghanistan and wherever they are, they're making their way to Iraq now, aren't they?
 
 [02:11:23] Craig Winn:  
-By the tens of thousands, and they're coming from all of those countries, plus Jordan, Egypt, Saudi Arabia. In fact, the largest number of jihadists that we found in Afghanistan were actually from Kuwait, the country, of course, that we liberated. We're killing Americans, and literally from all over the Islamic world, they're coming for jihad because the only guaranteed way into this brothel that Allah speaks of in the Quran is to die a martyr, killing infidels. It's the only guaranteed way in. By the way, so that so that we don't we dissuade Muslims from doing so. Muhammad said that only seventy thousand of his followers would be admitted into this paradise altogether, and there have been lots more than seventy thousand Islamic martyrs. So paradise is full. Yeah, stop stop killing. Paradise is full. Not not worth it.
+By the tens of thousands, and they're coming from all of those countries, plus Jordan, Egypt, Saudi Arabia. In fact, the largest number of jihadists that we found in Afghanistan were actually from Kuwait, the country, of course, that we liberated. We're killing Americans, and literally from all over the Islamic world, they're coming for jihad because the only guaranteed way into this brothel that Allah speaks of in the Quran is to die a martyr, killing infidels. It's the only guaranteed way in. By the way, so that so that we don't we dissuade Muslims from doing so. Muhammad said that only 70,000 of his followers would be admitted into this paradise altogether, and there have been lots more than 70,000 Islamic martyrs. So paradise is full. Yeah, stop stop killing. Paradise is full. Not not worth it.
 
 [02:12:19] Art Bell:  
 So all you'd end up is in a big waiting line.
@@ -2078,7 +2078,7 @@ No, I'm no friend of religion. I think religion has done a lot to harm man. But 
 Do you think all of this prophecy is accurate?
 
 [02:43:00] Craig Winn:  
-You know, the Bible's gotten the first two thousand prophecies that is made precisely accurate, and it's got another five hundred to go that speak of these last days. I certainly wouldn't bet against it.
+You know, the Bible's gotten the first 2,000 prophecies that is made precisely accurate, and it's got another 500 to go that speak of these last days. I certainly wouldn't bet against it.
 
 [02:43:11] Art Bell:  
 Well, according to what you said tonight, both publications would seem to agree with regard to the end, wouldn't they?

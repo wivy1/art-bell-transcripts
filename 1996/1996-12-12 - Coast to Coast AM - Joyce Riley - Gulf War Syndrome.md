@@ -2436,7 +2436,7 @@ Yeah, I hope you're right. There's a lot of brainwashing that goes on in the mil
 Yeah
 
 [03:15:01] Caller 41 (Vicki):  
-you know detection of chemicals and biologicals That was brand new equipment. You know that was all tested and was supposed to be such superior equipment. So why would they tell them, oh, don't trust it? It makes no sense.
+you know detection of chemicals and biologicals. That was brand new equipment. You know that was all tested and was supposed to be such superior equipment. So why would they tell them, oh, don't trust it? It makes no sense.
 
 [03:15:15] Art Bell:  
 I agree. I appreciate your call.

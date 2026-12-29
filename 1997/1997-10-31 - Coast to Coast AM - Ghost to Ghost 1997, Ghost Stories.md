@@ -457,7 +457,7 @@ You bet you. Let me tell you something. This is going to blow your mind. When I 
 Yes.
 
 [00:49:37] Caller 5 (Lady of Knik):  
-These two little girls that I knew that were teenagers. They worked at Burger King off the Sunrise Boulevard. This was like 23 years ago. They came back to visit me, and they asked me like, "Wow, what's going on?" I said, "Walk inside the apartment and tell me if you see anything." And they walked in, and they came out, and they were as white as sheets. I said, "What did you see, Art?" There in the mirror was the most perfect picture of me, asleep on the bed, done in smoke. And I want you to know, you talk about getting up and moving out that day. I was-
+These two little girls that I knew that were teenagers. They worked at Burger King off the Sunrise Boulevard. This was like 23 years ago. They came back to visit me, and they asked me like, "Wow, what's going on?" I said, "Walk inside the apartment and tell me if you see anything." And they walked in, and they came out, and they were as white as sheets. I said, "What did you see?" Art, there in the mirror was the most perfect picture of me, asleep on the bed, done in smoke. And I want you to know, you talk about getting up and moving out that day. I was-
 
 [00:50:16] Art Bell:  
 Is that when you changed your life?

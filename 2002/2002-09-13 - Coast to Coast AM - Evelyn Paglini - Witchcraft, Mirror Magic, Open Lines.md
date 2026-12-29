@@ -1118,7 +1118,7 @@ Like the shadow people that perhaps we speak of on this program,
 Or like the thought forms and familiars that can be created and sent to you through mirrors.
 
 [01:28:29] Art Bell:  
-So we got into the shadow people thing on my program a year ago or so, and I know I've had Evelyn, I swear to you this is a truth, and everybody else listening too. I've had 10, 20 thousand serious emails from people who have seen these creatures, whatever in the hell they are, these shadow beings. I've never seen a response like this on any subject ever in my entire life, in all the years that I've been doing talk radio. It was like a landslide of public, oh my god, I've had this experience, I've seen these creatures, whatever they are, and you really think that the mirrors have something to do with how they perhaps come and go?
+So we got into the shadow people thing on my program a year ago or so, and I know I've had, Evelyn, I swear to you this is a truth, and everybody else listening too. I've had 10, 20 thousand serious emails from people who have seen these creatures, whatever in the hell they are, these shadow beings. I've never seen a response like this on any subject ever in my entire life, in all the years that I've been doing talk radio. It was like a landslide of public, oh my god, I've had this experience, I've seen these creatures, whatever they are, and you really think that the mirrors have something to do with how they perhaps come and go?
 
 [01:29:09] Evelyn Paglini:  
 They are also accessibility glass and mirrors and anything that is a reflective surface or polished can be used for a doorway for a portal. Yes, that's why I said you can find out through your audience how many people have seen beings, entities, spirits, and shadow people.

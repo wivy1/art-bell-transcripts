@@ -1482,7 +1482,7 @@ Unless you've got power.
 But it could also be made to hover over aluminum as well as a variety of non-metal materials that are also inductors. The technology behind the hoverboard is also offered in a scaled-back form as the white box developer kit, which is simply a box equipped with the company's signature hover engines. For a look at these new futuristic hoverboards in action, visit darkmatternews.com. I'm Leo Ashcraft for Dark Matter News.
 
 [02:00:37] Art Bell:  
-I think David, we actually have somebody in a truck. Now that's kind of unusual for this program. Brian, are you there?
+I think, David, we actually have somebody in a truck. Now that's kind of unusual for this program. Brian, are you there?
 
 [02:00:46] Caller 7 (Brian):  
 Yes, Art. Can you hear me?

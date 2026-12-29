@@ -326,7 +326,7 @@ I'm sorry, billion with a B.
 [00:25:27] Michael Cremo:  
 Billion with a B. This is a grooved metallic sphere that was found in South Africa by miners. They're mining near a town called Ottosdal in South Africa, a mineral called pyrophyllite. And when the miners go into these deposits, they're finding perfectly round metal spheres. And this metal is very hard. It's so hard that you can't even scratch it with a steel point, which means it's about as hard as diamonds. And some of these, one of these spheres in particular, had three parallel grooves going around its equator. And no one has come up with a natural explanation for how these things could have been formed.
 
-Now, a lot of them are kept in a natural history museum in a little town called Klerksdorp in South Africa, and the - Roelf Marx, who was the curator there, sent us some photographs of these objects, which you can see some in our book. But the mineral deposits in which these things are found, in which the miners found them, are over two billion years old. Now, so that's taking us back quite far.
+Now, a lot of them are kept in a natural history museum in a little town called Klerksdorp in South Africa, and the - Roelf Marx, who was the curator there, sent us some photographs of these objects, which you can see some in our book. But the mineral deposits in which these things are found, in which the miners found them, are over 2 billion years old. Now, so that's taking us back quite far.
 
 [00:26:50] Art Bell:  
 Sure is.

@@ -173,7 +173,7 @@ They would. And mind you, I have. Let me give you an example that we can put our
 Yes.
 
 [00:17:42] Michael Newton:  
-An awful lot of people died in Europe at the hands of the guards at places like Dachau and Auschwitz and so forth Now, I've had a chance to interview those that that were interned and those who escaped and those who avoided detection and didn't go in the camps when all their relatives did there were karmic reasons why they were not supposed to die in that camp that the rest of their relatives went to, or that they were supposed to survive in the camp when the others died. So, you know, we have free will and self determination, but there is a general plan for us. And I don't, you know, I don't want our listeners to think that there is not a general plan of destiny. There is, but our free will, you know, we're caught in the stream of cause and effects and events in our lives.
+An awful lot of people died in Europe at the hands of the guards at places like Dachau and Auschwitz and so forth. Now, I've had a chance to interview those that that were interned and those who escaped and those who avoided detection and didn't go in the camps when all their relatives did there were karmic reasons why they were not supposed to die in that camp that the rest of their relatives went to, or that they were supposed to survive in the camp when the others died. So, you know, we have free will and self determination, but there is a general plan for us. And I don't, you know, I don't want our listeners to think that there is not a general plan of destiny. There is, but our free will, you know, we're caught in the stream of cause and effects and events in our lives.
 
 [00:18:29] Art Bell:  
 You talked about the Holocaust.

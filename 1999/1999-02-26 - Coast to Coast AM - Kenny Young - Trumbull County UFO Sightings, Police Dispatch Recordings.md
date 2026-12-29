@@ -2198,7 +2198,7 @@ You're seeing it through the field?
 Yeah, we're seeing. All our cars are parked out of.
 
 [01:33:36] Unknown Speaker 5 (recording):  
-How big is it? What color is it? Because I got three hundred feet.
+How big is it? What color is it? Because I got 300 feet.
 
 [01:33:38] Unknown Speaker 12 (recording):  
 It changes from like a whitest red to pulsating greenish lavender.

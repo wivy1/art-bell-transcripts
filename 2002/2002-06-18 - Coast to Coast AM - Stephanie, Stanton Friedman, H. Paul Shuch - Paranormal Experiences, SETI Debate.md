@@ -2123,7 +2123,7 @@ Here's what it boils down to. He is convinced by talking to military witnesses a
 Oh, science fiction authors have long speculated that it would take a common enemy to bring Earth together. I would love to see our planet cooperating, although I would hope that it would not be in the capacity of waging war against our neighbors.
 
 [02:20:10] Stanton Friedman:  
-Ronald Reagan several times said, "You know, if only if there were an alien presence. We and the Russians would unite. I don't know what that means, really, because I see a planet on which the seeking of power is a primary concern of people on of many different countries, and I don't know that they're willing to give that up. And you know, if you have a united planet, who runs the show? Who speaks for the planet? That's a problem we haven't solved. So,
+Ronald Reagan several times said, "You know, if only if there were an alien presence. We and the Russians would unite." I don't know what that means, really, because I see a planet on which the seeking of power is a primary concern of people on of many different countries, and I don't know that they're willing to give that up. And you know, if you have a united planet, who runs the show? Who speaks for the planet? That's a problem we haven't solved. So,
 
 [02:20:43] Art Bell:  
 George George Bush.

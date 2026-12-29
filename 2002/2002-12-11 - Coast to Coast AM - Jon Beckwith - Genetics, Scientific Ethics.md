@@ -890,7 +890,7 @@ I don't think they'd do it, and I don't think it could be done anyway, because I
 All right, I get these little messages called Fast Blast as we do the show on my computer, and here's a pretty good one from Bruce in Clovis, New Mexico, who says, "Art, your guest's answer about genetic targeting of race is not really being feasible, seems to be at variance with the observation he quoted somebody else that we don't know squat about the human genome."
 
 [01:43:59] Jon Beckwith:  
-Yeah, I worried about making that statement because I didn't follow it up with what I meant. First of all, what happened when the Human Genome Project was started? In order to raise money for it, the scientists who were doing it said, "Once we have the sequence of the human genome, we will know what it means to be human, and all sorts of promises about all the cures for disease that would come out of it.
+Yeah, I worried about making that statement because I didn't follow it up with what I meant. First of all, what happened when the Human Genome Project was started? In order to raise money for it, the scientists who were doing it said, "Once we have the sequence of the human genome, we will know what it means to be human," and all sorts of promises about all the cures for disease that would come out of it.
 
 [01:44:22] Art Bell:  
 Yeah.

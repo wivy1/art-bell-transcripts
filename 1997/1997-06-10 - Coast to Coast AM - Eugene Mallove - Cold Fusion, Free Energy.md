@@ -2315,7 +2315,7 @@ Well, I want to tell you one thing. Number one, I bought both your books.
 Mm-hmm.
 
 [03:07:05] Caller 28 (Al):  
-And I liked the first The second one is nice, and I'm still reading it. The first one, I got the first one after the second one, and you know what? I love you, dude.
+And I liked the first. The second one is nice, and I'm still reading it. The first one, I got the first one after the second one, and you know what? I love you, dude.
 
 [03:07:21] Art Bell:  
 Well, thank you.

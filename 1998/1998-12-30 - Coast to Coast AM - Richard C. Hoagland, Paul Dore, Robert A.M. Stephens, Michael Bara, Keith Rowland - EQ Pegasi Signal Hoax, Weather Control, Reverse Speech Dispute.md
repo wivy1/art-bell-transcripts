@@ -884,7 +884,7 @@ It is a switch of subjects.
 No, the calculation appears directly underneath my name. It says the signal was received by Paul Dore. It's on such and such a frequency. We've got this frequency, blue shifted, etc. And the landing date will be December the seventh, based on those calculations. Now I'm asking quite legitimately because it's so scientific, Mister Hoagland. How does he calculate it?
 
 [00:36:38] Art Bell:  
-Okay, I see Richard. So he simply wants is asking how you calculated.
+Okay, I see, Richard. So he simply wants is asking how you calculated.
 
 [00:36:43] Paul Dore:  
 And the other question is, I'd like to know how far away Jupiter is in miles,

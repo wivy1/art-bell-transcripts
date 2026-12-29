@@ -2207,7 +2207,7 @@ Well, I've always wondered about that.
 [02:49:09] Sean David Morton:  
 That's what I was talking about. Is that is it supposedly everyone who has either who has ever lived will be here now for this particular phase?
 
-And as far as increasing in our numbers goes, I mean you have to understand that we have had a super technology civilization on this planet for I think at least the better part of forty thousand years, and possibly as far back as ninety to about a hundred thousand years or so.
+And as far as increasing in our numbers goes, I mean you have to understand that we have had a super technology civilization on this planet for I think at least the better part of 40,000 years, and possibly as far back as ninety to about a hundred thousand years or so.
 
 [02:49:32] Art Bell:  
 So toward the end, or the change, the gang's all here.

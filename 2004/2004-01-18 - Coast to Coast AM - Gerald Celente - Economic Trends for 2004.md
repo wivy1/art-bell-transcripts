@@ -743,7 +743,7 @@ Right. So now he comes out afterwards, and he said that you know that well, you 
 Mm-hmm.
 
 [01:00:43] Gerald Celente:  
-The here is his quote: "The president decided to act. This is how he's speaking now, because he believed that, whatever the size of the stockpile, whatever one might think about it, he believed that the region was in danger, America was in danger, and he would act. Now that's a lot different than what he said at the United Nations. When in the United Nations, you know, he's claiming that there was chemical and biological weapons.
+The here is his quote: "The president decided to act." This is how he's speaking now, "because he believed that, whatever the size of the stockpile, whatever one might think about it, he believed that the region was in danger, America was in danger, and he would act." Now that's a lot different than what he said at the United Nations. When in the United Nations, you know, he's claiming that there was chemical and biological weapons.
 
 [01:01:18] Art Bell:  
 All right, the weapons of mass destruction aside for a moment, do you believe it was in America's interests, whether whatever they would be, economic whatever, to invade Iraq?

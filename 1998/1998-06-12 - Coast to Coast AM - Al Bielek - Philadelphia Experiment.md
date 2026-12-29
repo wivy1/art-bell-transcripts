@@ -557,7 +557,7 @@ The old-fashioned big glass variety.
 Oh, listen, the first transmitter I ever had when I was a ham was- the final was driven by a 6AG7, and it was a 6L6 final, and that was about 30 watts output then.
 
 [00:34:08] Al Bielek:  
-Yeah, I was going to say around 30 watts. Huh? Well, when you're running three hundred per coil, you're able to drive quite a lot of power into those coils, particularly when they're pulsed.
+Yeah, I was going to say around 30 watts. Huh? Well, when you're running 300 per coil, you're able to drive quite a lot of power into those coils, particularly when they're pulsed.
 
 [00:34:20] Art Bell:  
 Did you have any concerns? I mean, what were your thoughts? Sure, you were behind steel bulkheads, but what were your personal thoughts about the possible biological implications of what you were about to do?

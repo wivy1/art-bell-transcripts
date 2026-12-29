@@ -1276,7 +1276,7 @@ I understand. Does this come, sir? Does this come to a point? Do you have a ques
 What does she feel about the idea of, like I said, the conscious versus the physical entity, and yet we're in turmoil. I mean, the physical entity. Like I said, we live a DNA trait versus the complex and the confusion that we're subconsciously see. This is where I can't put it together. How this soul comes.
 
 [01:29:03] Art Bell:  
-Well, if you can't put it together, then then we're having a hard time getting it. I'm not clear on the question. Are you Elaine?
+Well, if you can't put it together, then then we're having a hard time getting it. I'm not clear on the question. Are you, Elaine?
 
 [01:29:08] Elaine Stevens:  
 No, I'm not yet.

@@ -1327,7 +1327,7 @@ Yeah, they got this new show with something called Gear Girl. I don't know if yo
 No, I haven't seen that.
 
 [01:25:24] Art Bell:  
-Gear Girl jumps off this building into a. You know, she's saying, "Well, you're on a burning building, you know, and your your life is at risk. And Gear Girl jumps off into a trash dumpster, which it looks to me like it's loaded with packing peanuts and stuff like that. Sure. So you're not going to likely find one with packing peanuts in it. But could you really save your life jumping off six or eight stories into a trash dumpster?
+Gear Girl jumps off this building into a. You know, she's saying, "Well, you're on a burning building, you know, and your your life is at risk." And Gear Girl jumps off into a trash dumpster, which it looks to me like it's loaded with packing peanuts and stuff like that. Sure. So you're not going to likely find one with packing peanuts in it. But could you really save your life jumping off six or eight stories into a trash dumpster?
 
 [01:25:48] Ky Michaelson:  
 Well, you can in the cardboard boxes. That was what I mean. That's what they used to do. They used to stack cardboard boxes, and I mean, guys have jumped 60 feet in the cardboard boxes.

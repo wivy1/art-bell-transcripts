@@ -568,7 +568,7 @@ Art, Art, why?
 Well, we need why. Anyway, well, I don't know why, Richard. The face many people think of as solid. I mean, maybe not after this movie.
 
 [00:31:48] Richard C. Hoagland:  
-Not if you read the monuments of Mars.
+Not if you read The Monuments of Mars.
 
 [00:31:52] David Giammarco:  
 Huh. And just back to the 19.5. I mean, when was the last time there was a countdown for a spaceship that was at you know 10 minutes to the hour?

@@ -1759,7 +1759,7 @@ Well, you have to understand you live in the Cascade Range. That your network is
 All right, look, we're at the top of the hour. I think I get the picture. So today we'll be back with Dorian next hour. Stay right where you are.
 
 [02:12:16] Art Bell:  
-Then I'll tell you what: if you've got a fax machine, you can fax me a question for Dorian Weisel while he's still there on the edge of the crater on the Big Island of Hawaii. He is our guest. He is he is right there, and he has come to terms with it. Doesn't mind being there. So before you criticize him for talking about the insanity of other people living in areas that seem explosive, possibly explosive, with the coming Earth changes, understand that he has come to terms, in sort of the way that the fellow rode the atomic bomb down and came to terms-that sort of thing. That was Fail Safe, I think. That was Dorian, wasn't that Fail Safe?
+Then I'll tell you what: if you've got a fax machine, you can fax me a question for Dorian Weisel while he's still there on the edge of the crater on the Big Island of Hawaii. He is our guest. He is he is right there, and he has come to terms with it. Doesn't mind being there. So before you criticize him for talking about the insanity of other people living in areas that seem explosive, possibly explosive, with the coming Earth changes, understand that he has come to terms, in sort of the way that the fellow rode the atomic bomb down and came to terms-that sort of thing. That was Fail Safe, I think. That was, Dorian, wasn't that Fail Safe?
 
 [02:13:04] Dorian Weisel:  
 I have no idea. I don't watch movies.

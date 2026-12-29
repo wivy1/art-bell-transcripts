@@ -107,7 +107,7 @@ Bred to fight, for sure, and to have high level of aggression. But they did not 
 I don't know what's- I see. I don't know what's so amazing about Billy. Is it the prophetic revelations or the tremendous pictures and things that he has of these craft? Does he ever have pictures of what the beings might look like?
 
 [00:10:23] Michael Horn:  
-The closest you'll find in the book is with the faces cut off. There's a couple shots of a woman in a spacesuit holding the weapon, for a simple reason, they said, "Look, human beings have a propensity to deify and cultify beings, to create the ideas of saints and ascended masters and angels and gods where none such really exist, and so we don't want to perpetuate that. We don't want to start that all over again. So no, we'll give you some drawings of our faces, and those drawings are seen on the website of three of these ETs, and they would pass easily here on Earth. I guess you can't see the website from where you are, George, or you'd be able to see the.
+The closest you'll find in the book is with the faces cut off. There's a couple shots of a woman in a spacesuit holding the weapon, for a simple reason, they said, "Look, human beings have a propensity to deify and cultify beings, to create the ideas of saints and ascended masters and angels and gods where none such really exist, and so we don't want to perpetuate that. We don't want to start that all over again. So no, we'll give you some drawings of our faces," and those drawings are seen on the website of three of these ETs, and they would pass easily here on Earth. I guess you can't see the website from where you are, George, or you'd be able to see the.
 
 [00:11:02] George Noory:  
 Oh, I can pop it up,
@@ -602,7 +602,7 @@ Sure. Let me set this up a little bit by telling you that the first, if you will
 All right.
 
 [00:58:25] Michael Horn:  
-There was something like I think three and a half billion participants to this extraterrestrially. So again, this that falls into the realm of speculation because we can't prove it. So let's go into these prophecies and get people mad. They start off and again affirm in here that the negative effects of prophecies don't have to be fulfilled if the causes are changed, the human actions are changed and altered for the better. So what follows now is a whole. There's a number of pages. I'm going to try to get through it by giving you some of the substance of it. In other cases, I'll give you the sentences themselves because that's you know the way it's written. So again, we have to learn to transform through thoughts, actions, and feelings. Well, here we go. All right, I'm just going to look here. I've got some of.
+There was something like I think 3.5 billion participants to this extraterrestrially. So again, this that falls into the realm of speculation because we can't prove it. So let's go into these prophecies and get people mad. They start off and again affirm in here that the negative effects of prophecies don't have to be fulfilled if the causes are changed, the human actions are changed and altered for the better. So what follows now is a whole. There's a number of pages. I'm going to try to get through it by giving you some of the substance of it. In other cases, I'll give you the sentences themselves because that's you know the way it's written. So again, we have to learn to transform through thoughts, actions, and feelings. Well, here we go. All right, I'm just going to look here. I've got some of.
 
 [00:59:17] George Noory:  
 All right, let's do it.

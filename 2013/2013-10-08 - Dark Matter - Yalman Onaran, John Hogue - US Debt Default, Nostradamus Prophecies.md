@@ -799,7 +799,7 @@ Are you speaking? Are you speaking about my book?
 Yeah.
 
 [02:12:11] John Hogue:  
-Oh, all right. Yeah, the last pope, the decline and fall of the Church of Rome. Yes.
+Oh, all right. Yeah, The Last Pope, the decline and fall of the Church of Rome. Yes.
 
 [02:12:15] Caller 1:  
 Yeah. The question that I have for you, John, is not so much who's going to. It's an American political question, and that's: Do you think we're going to see when we this election cycle? Well, not the midterms. When we get to the presidential, are we going to have two parties, or are we going to have three? Are the Republicans going to throw the Tea Party out, and we have three parties, or are the Republicans going to be able to swallow and manage this Tea Party problem, and we're going to have our regular binary choice, or is it going to be a three-way choice?
@@ -1527,7 +1527,7 @@ Yes, I. It's Joe from the Great White North there, and I'm a truck driver listen
 I want to know too. Well, all right, let's attack them. Will the Catholic Church fall?
 
 [02:56:07] John Hogue:  
-No, not in any distance. Not, not soon. No. I think I am now updating the last pope, and it'll be released next year. The book that the other caller was talking about, it was released in 1998, and I'm going to change its title. And I think there's an amazing.
+No, not in any distance. Not, not soon. No. I think I am now updating The Last Pope, and it'll be released next year. The book that the other caller was talking about, it was released in 1998, and I'm going to change its title. And I think there's an amazing.
 
 [02:56:29] Art Bell:  
 Why don't you call it? Why don't you call it the last pope?

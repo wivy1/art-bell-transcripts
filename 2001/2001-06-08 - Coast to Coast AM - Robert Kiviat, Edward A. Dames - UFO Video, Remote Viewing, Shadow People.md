@@ -811,7 +811,7 @@ Yeah, because the Sumerians counted the moon and the sun as heavenly bodies with
 So you're saying there was some incredible geologic disturbance as a result of some large planetary body or some large whatever it would be coming very close to Earth.
 
 [01:14:50] Ed Dames:  
-Yes, we actually moved. We remote viewed this particular heavenly body, and it meets all of the criteria of a planet. So that's why I'm tending to believe that Sitchin really has done his homework and is on to something. Wow! It is not. It was not a comet. It was not an asteroid. It was not anything else. The colors that we have, the descriptions of when we go down to the surface of this particular heavenly body, it's like Mars in some respects. It's very large, brown, red, and it passed close enough to the Earth to disturb the Earth to the point where well, you can see what happened. Twenty-two hundred feet in a matter of minutes.
+Yes, we actually moved. We remote viewed this particular heavenly body, and it meets all of the criteria of a planet. So that's why I'm tending to believe that Sitchin really has done his homework and is on to something. Wow! It is not. It was not a comet. It was not an asteroid. It was not anything else. The colors that we have, the descriptions of when we go down to the surface of this particular heavenly body, it's like Mars in some respects. It's very large, brown, red, and it passed close enough to the Earth to disturb the Earth to the point where well, you can see what happened. 2,200 feet in a matter of minutes.
 
 [01:15:32] Art Bell:  
 Now I know that timelines are the most difficult thing with remote viewing, but any chance of any guess at a timeline on this one?
@@ -820,7 +820,7 @@ Now I know that timelines are the most difficult thing with remote viewing, but 
 No, Art. We can't do it. It's just too difficult for us. Mind is outside of time. We can describe the event, but we'd have to sit down with archaeologists or geologists and together in tandem. And we as observers would have to be interrogated by these people. They could ask us, for instance, could you describe what was going on here or there at the time? We could turn our attention to that, and 45 minutes later-that's how long it takes to do it-to technically remote view a target. We could describe the answer to their question, and they might be able to deduce what window, what time frame, what aperture in time, particular event.
 
 [01:16:23] Art Bell:  
-If you talk to a geologist, they will say at twenty-two hundred feet, you're talking about millions and millions of years. Disagree, aren't? Last, well, they say the last ice age accounted for about a 300 feet difference.
+If you talk to a geologist, they will say at 2,200 feet, you're talking about millions and millions of years. Disagree, aren't? Last, well, they say the last ice age accounted for about a 300 feet difference.
 
 [01:16:39] Ed Dames:  
 Well, I let's say that this was nominally 12,000 years ago, and I mean I'm not a geologist.

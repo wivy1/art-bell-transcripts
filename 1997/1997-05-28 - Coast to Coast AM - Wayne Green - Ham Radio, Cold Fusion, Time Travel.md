@@ -5,7 +5,7 @@
 **Topics:** Ham Radio, Cold Fusion, Time Travel
 
 [00:00:13] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones, from the Hawaiian and Tahitian island chains, even Guam. Here's out Guam, all the way east to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and tonight, boy, what a treat you're in for! Wayne Green is here, and I know some of you out there are going, huh? Who's Wayne Green? Well, it's easier to answer who isn't Wayne Green and what hasn't he done. He sent me a list of things that Wayne Green has done. I'll give you a few in a moment. I'm not going to begin to read all of these. So that's what's coming up tonight, and you name it, we'll talk about it. Now, as I said, it really might be easier to list what Wayne Green has not done: piloted a nuclear attack submarine 800 feet under the Pacific. Now that I would like to try. Piloted an Air Force C-5B. Oh man, that's a big aircraft. Climbed the Great Wall of China. Has operated a ham station from the famed American Embassy in Tehran. Operated from the Korean DMZ as a ham. From King Hussein's palace in Amman, Jordan. That must have been fun. I've been to 132 countries. Helped new technologies like cellular phones, personal computers, and compact discs to grow into major industries. Represented the U.S. at an international communications conference. Represented New Hampshire for Governor Sununu at a governors conference in Halifax, served on the New Hampshire Economic Development Commission, has had a hundred long editorials published thus far, began the first personal computer magazine Byte, started the first computer magazine devoted to a single computer, 80 Micro, started one of the first personal computer software companies, opened computer stores nationwide, eventually sold a chain of fifty-eight stores, and I'm about a third of the way through the list. He's that kind of guy. He's done it all, or has he? Wayne Green from New Hampshire. Wayne.
+From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones, from the Hawaiian and Tahitian island chains, even Guam. Here's out Guam, all the way east to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and tonight, boy, what a treat you're in for! Wayne Green is here, and I know some of you out there are going, huh? Who's Wayne Green? Well, it's easier to answer who isn't Wayne Green and what hasn't he done. He sent me a list of things that Wayne Green has done. I'll give you a few in a moment. I'm not going to begin to read all of these. So that's what's coming up tonight, and you name it, we'll talk about it. Now, as I said, it really might be easier to list what Wayne Green has not done: piloted a nuclear attack submarine 800 feet under the Pacific. Now that I would like to try. Piloted an Air Force C-5B. Oh man, that's a big aircraft. Climbed the Great Wall of China. Has operated a ham station from the famed American Embassy in Tehran. Operated from the Korean DMZ as a ham. From King Hussein's palace in Amman, Jordan. That must have been fun. I've been to 132 countries. Helped new technologies like cellular phones, personal computers, and compact discs to grow into major industries. Represented the U.S. at an international communications conference. Represented New Hampshire for Governor Sununu at a governors conference in Halifax, served on the New Hampshire Economic Development Commission, has had a hundred long editorials published thus far, began the first personal computer magazine Byte, started the first computer magazine devoted to a single computer, 80 Micro, started one of the first personal computer software companies, opened computer stores nationwide, eventually sold a chain of 58 stores, and I'm about a third of the way through the list. He's that kind of guy. He's done it all, or has he? Wayne Green from New Hampshire. Wayne.
 
 [00:02:57] Wayne Green:  
 Well, good morning, Art.
@@ -107,7 +107,7 @@ Yes.
 When I was down in Australia, I was visiting a fellow that was doing moon bounce up in Birchip.
 
 [00:09:18] Art Bell:  
-Yeah, moon bounce is really cool. In other words, he was doing it. Well, people need to know Wayne. They don't know what it is. You transmit a signal toward the moon with a lot of power and an array, and then you know you hit the moon because what is it? Two and a half seconds, something like that.
+Yeah, moon bounce is really cool. In other words, he was doing it. Well, people need to know, Wayne. They don't know what it is. You transmit a signal toward the moon with a lot of power and an array, and then you know you hit the moon because what is it? Two and a half seconds, something like that.
 
 [00:09:33] Wayne Green:  
 Right. Yeah.
@@ -2294,13 +2294,13 @@ It's going to bring us a Noah-like flood.
 Yes.
 
 [02:07:26] Wayne Green:  
-And you know that is going to sweep the world. And of course, if you've read some of the books on history, you'll find that virtually every ancient civilization has a record of huge floods. So it's happened before. Apparently, the last one was ten thousand five hundred years ago, and that seems to be kind of the magic number.
+And you know that is going to sweep the world. And of course, if you've read some of the books on history, you'll find that virtually every ancient civilization has a record of huge floods. So it's happened before. Apparently, the last one was 10,500 years ago, and that seems to be kind of the magic number.
 
 [02:07:50] Art Bell:  
-Yeah, well, actually, eleven thousand five hundred.
+Yeah, well, actually, 11,500.
 
 [02:07:53] Wayne Green:  
-Or eleven thousand five hundred, right?
+Or 11,500, right?
 
 [02:07:53] Art Bell:  
 I.

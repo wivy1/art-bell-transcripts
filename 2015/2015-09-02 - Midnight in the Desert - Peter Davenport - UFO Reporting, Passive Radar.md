@@ -1157,7 +1157,7 @@ Hi, Art. Thank you for taking my call. And hi, Peter. Thank you for a very rivet
 Actually, very, very, very good question. In view of what Peter's said already, how about it, Peter?
 
 [02:14:43] Peter Davenport:  
-Yeah, Phil Corso addressed that very nicely in his book. The what was it? Not the day after, but the day after Roswell.
+Yeah, Phil Corso addressed that very nicely in his book. The what was it? Not the day after, but The Day After Roswell.
 
 [02:14:53] Art Bell:  
 He did, and you know there have been others speaking of attacks circling way back to the beginning of the show, who have come after Colonel Corso and everything he said?

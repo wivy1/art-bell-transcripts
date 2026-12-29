@@ -733,7 +733,7 @@ Yes, they will. And maybe that's why there's such a curious silence about things
 Well, do you? I mean, would they go so far if these secrets are that important that they would lie to the American public, modify photographs allegedly? Then they certainly would go ahead and stop any effort that would reveal all of that, wouldn't they?
 
 [01:23:45] Charles Shults III:  
-I would expect that there would be a move to do that, and they could easily do so with any number of regulations that are in effect right now. For instance, they could say, "Gee, we're at a state where perhaps terrorism is a threat, and we're not allowing anyone to launch anything right now for fear of what it might be. I can think of probably a dozen regulations that could be pulled out of a hat and used to stop somebody from launching something.
+I would expect that there would be a move to do that, and they could easily do so with any number of regulations that are in effect right now. For instance, they could say, "Gee, we're at a state where perhaps terrorism is a threat, and we're not allowing anyone to launch anything right now for fear of what it might be." I can think of probably a dozen regulations that could be pulled out of a hat and used to stop somebody from launching something.
 
 [01:24:14] Art Bell:  
 Then this really must be a really gigantic secret. I mean, the implications. Maybe I'm just not seeing them clearly. I do understand the religious possible disturbance that would be created, and I guess some others, but I just don't see anything massive enough to hide such a gigantic.

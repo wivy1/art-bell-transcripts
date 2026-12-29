@@ -114,7 +114,7 @@ Well, you had one the day before your quake.
 That's, that's true.
 
 [00:13:32] Jim Berkland:  
-Yes, about a four magnitude, three point eight, I think. Same, practically same epicenter. Very shallow epicenter, foci too, or hypocenter.
+Yes, about a four magnitude, 3.8, I think. Same, practically same epicenter. Very shallow epicenter, foci too, or hypocenter.
 
 [00:13:42] Art Bell:  
 But no, but no, nobody said, "Oh my God, it's a foreshock! Look out!
@@ -243,7 +243,7 @@ they gave out a really high percentage. One
 never happened.
 
 [00:20:24] Art Bell:  
-Perfect. Ninety-five percent. Ninety-five percent never happened.
+Perfect. 95%. 95% never happened.
 
 [00:20:25] Jim Berkland:  
 Still hasn't happened.
@@ -288,7 +288,7 @@ Well, you remember Jack Coles?
 Yes.
 
 [00:24:35] Jim Berkland:  
-He sent me a letter, which I received on the eighth of October. He said, "Jim, he's really worried about a quake between the ninth and the fourteenth." Now, if he had had my eight-day window, he had been the ninth through the seventeenth. He said, “There's going to be a six to a seven plus east of him around latitude 35, longitude one twenty one.” Well, this quake was at latitude 34.6, longitude 116.3. So he was right on for direction and magnitude. He was only two days off on the timing.
+He sent me a letter, which I received on the eighth of October. He said, "Jim, he's really worried about a quake between the ninth and the fourteenth." Now, if he had had my eight-day window, he had been the ninth through the seventeenth. He said, “There's going to be a six to a seven plus east of him around latitude 35, longitude 121.” Well, this quake was at latitude 34.6, longitude 116.3. So he was right on for direction and magnitude. He was only two days off on the timing.
 
 [00:25:05] Art Bell:  
 And on what did he conclude that?
@@ -2787,7 +2787,7 @@ Oh yes.
 And I say so. I just feel like I have just about as much faith in you know big time scientists as well. I don't have much faith in them. So I was thinking that
 
 [03:22:29] Art Bell:  
-How big do you think a mini big bang would be? I mean, if the big bang created everything that is out to fifteen billion years light years, fifteen billion light years, that was the big bang. So a mini big bang, well, that could be several star systems.
+How big do you think a mini big bang would be? I mean, if the big bang created everything that is out to 15 billion years light years, 15 billion light years, that was the big bang. So a mini big bang, well, that could be several star systems.
 
 [03:22:46] Caller 19 (Paul):  
 Yes, I don't know, but. But what I wanted to say is that if they would just create, if I had more faith in scientists, and if I feel like if they would just you know do their job right and try to actually cure things and let people have alternative theories without persecuting you know people that that have them, then there would be some level of faith that one could have in them. But I actually read a news story.

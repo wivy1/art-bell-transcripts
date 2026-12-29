@@ -2319,7 +2319,7 @@ Yes. The first week of last month, somebody in a very organized manner broke int
 Dynamite.
 
 [02:15:30] Caller 20 (Cat):  
-Seven hundred pounds of dynamite.
+700 pounds of dynamite.
 
 [02:15:32] Art Bell:  
 Of dynamite. I know. I know.
@@ -2328,7 +2328,7 @@ Of dynamite. I know. I know.
 The pieces fit together too well.
 
 [02:15:39] Art Bell:  
-Yeah, I'm. I've been sitting on that story, sir. I'm aware of it. Somebody did steal seven hundred pounds of dynamite.
+Yeah, I'm. I've been sitting on that story, sir. I'm aware of it. Somebody did steal 700 pounds of dynamite.
 
 [02:15:47] Caller 20 (Cat):  
 That's a concern, concern, considering all the other possible involvements.

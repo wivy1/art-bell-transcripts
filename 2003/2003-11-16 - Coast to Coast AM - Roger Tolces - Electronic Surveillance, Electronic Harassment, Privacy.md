@@ -1147,7 +1147,7 @@ Well, that's right. Not only that, but you know, on this page right here, I have
 Oh wait a minute! One of the symptoms is sexual stimulation.
 
 [01:32:28] Roger Tolces:  
-Yeah, that's just true. And you know, I have to tell you something. When I did the last show with George Noory on this subject matter, my website took a quarter million hits, and for the days that followed, I had 100 emails a day for almost three straight weeks from people that felt that they were victims of this.
+Yeah, that's just true. And you know, I have to tell you something. When I did the last show with George Noory on this subject matter, my website took 250,000 hits, and for the days that followed, I had 100 emails a day for almost three straight weeks from people that felt that they were victims of this.
 
 [01:32:48] Art Bell:  
 There you are. Of that percentage, or just generally of the percentage that you get in your business, how many actually percentage wise turn out to be indeed the victim of something of that sort?

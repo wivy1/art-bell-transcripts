@@ -266,7 +266,7 @@ Right, and that and see, translated the center tank didn't do this. No, in fact,
 Uh huh. So in other words, had the center tank blown, the data would not have been, could not have been there because it would have blown that wiring to bits first.
 
 [00:33:11] William S. Donaldson:  
-Right. Exactly correct. Okay. Okay. So that, but let's assume that we have the toughest wire in the world and it's going to last at least a second through the middle of this explosion. Okay. It's both the airspeed indication that dropped to a hundred down to a hundred knots from almost three hundred, and the altitude both work off the pitot-static system they call it in the aircraft. Now I'm going to switch to another sensor.
+Right. Exactly correct. Okay. Okay. So that, but let's assume that we have the toughest wire in the world and it's going to last at least a second through the middle of this explosion. Okay. It's both the airspeed indication that dropped to 100 down to 100 knots from almost 300, and the altitude both work off the pitot-static system they call it in the aircraft. Now I'm going to switch to another sensor.
 
 [00:33:41] Art Bell:  
 Okay, you're saying that neither one of these changes, the change in altitude nor the change in apparent airspeed are real.

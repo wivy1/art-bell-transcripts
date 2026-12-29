@@ -35,7 +35,7 @@ Sounds like a lot of folks want to keep their feet firmly on the ground this hol
 We believe the hostage takers are two females, possibly in their 20s, and right now at least one of them is armed, that we know of.
 
 [00:02:42] Sam Litzinger:  
-The FBI's Jeff Lanza says the suspects aren't going to get away, but they're both young and maybe they don't know that. No reports anyone's been hurt. Russia's acting president says democracy is still alive and well in his country despite the surprise resignation of President Boris Yeltsin. Vladimir Putin says he'll protect freedom of speech, religion, and the press. On Wall Street, the Dow Jones Industrials closed up just over forty-four points in a short trading day. This is CBS News.
+The FBI's Jeff Lanza says the suspects aren't going to get away, but they're both young and maybe they don't know that. No reports anyone's been hurt. Russia's acting president says democracy is still alive and well in his country despite the surprise resignation of President Boris Yeltsin. Vladimir Putin says he'll protect freedom of speech, religion, and the press. On Wall Street, the Dow Jones Industrials closed up just over 44 points in a short trading day. This is CBS News.
 
 [00:03:23] Sam Litzinger:  
 In Buenos Aires, they've just begun celebrating. Reporter Dawn Makinson is in the center of things there.
@@ -227,7 +227,7 @@ If we had gone, let's say, one of the technologies that Nikola Tesla had had our
 Sure.
 
 [00:31:58] Gordon-Michael Scallion:  
-This is from page 260 in Notes from the Cosmos. The question that I had asked my dream guide was, "Who built the Great Pyramid?" The response was, "Atlanteans, in conjunction with Egyptians and Dariens. Adarians were a group of people that occupied portions of Russia and China, and they had moved into that land somewhere around twelve thousand six hundred years ago. Egyptians were already there as a culture, and the Atlanteans began coming into that land because their own lands were were being destroyed slowly by earth changes, and so they had already been some some migrations into Egypt. And one of their prime spiritual leaders actually left Atlantis or Poseidia, specifically, which was one of the islands, and he came and he to Egypt and acted as the engineer for the site, and his name was Hermes. And Ra was one of the Dariens, and then there were the Egyptians, and so the combination of labor and engineering and technology came together to create this monument. The monument took a little less than a hundred years to construct. And then my next question was, how does this machine work? The machine's purpose, as constructed, was multiple in design, bending time was its focus.
+This is from page 260 in Notes from the Cosmos. The question that I had asked my dream guide was, "Who built the Great Pyramid?" The response was, "Atlanteans, in conjunction with Egyptians and Dariens. Adarians were a group of people that occupied portions of Russia and China, and they had moved into that land somewhere around 12,600 years ago. Egyptians were already there as a culture, and the Atlanteans began coming into that land because their own lands were were being destroyed slowly by earth changes, and so they had already been some some migrations into Egypt. And one of their prime spiritual leaders actually left Atlantis or Poseidia, specifically, which was one of the islands, and he came and he to Egypt and acted as the engineer for the site, and his name was Hermes. And Ra was one of the Dariens, and then there were the Egyptians, and so the combination of labor and engineering and technology came together to create this monument. The monument took a little less than a hundred years to construct. And then my next question was, how does this machine work? The machine's purpose, as constructed, was multiple in design, bending time was its focus.
 
 [00:33:47] Art Bell:  
 Bending time,
@@ -464,7 +464,7 @@ But what does explain it is something that both you and I know as ham radio oper
 Are you rea- You're seeing it in New England?
 
 [01:04:52] Gordon-Michael Scallion:  
-Yeah, it's not a very big one, but I was listening earlier on two meters, and I can hear that. Everyone familiar with that sound, that Russian white noise sound. Sure. And I said, "Oh, there's an aurora someplace." So we had, you know, somewhere we had something in the solar wind, a flare, something happened. Maybe not a big one. This wasn't a very well-developed one, but the key thing is that the cause of this, and this ties into the to the pyramids in Egypt as well as well as Earth changes, is the sun. The sun is the crucial instrument for all of this. When we were when I was on your show in February, we were talking about sunspots, and one of the things that I had said on that show was that I read the exact quote from: "This year we will see numbers that might hit three hundred, four hundred, or five hundred, not one hundred and fifty or two hundred as we recently experienced." And as you know, we've been tracking sunspots for 400 years.
+Yeah, it's not a very big one, but I was listening earlier on two meters, and I can hear that. Everyone familiar with that sound, that Russian white noise sound. Sure. And I said, "Oh, there's an aurora someplace." So we had, you know, somewhere we had something in the solar wind, a flare, something happened. Maybe not a big one. This wasn't a very well-developed one, but the key thing is that the cause of this, and this ties into the to the pyramids in Egypt as well as well as Earth changes, is the sun. The sun is the crucial instrument for all of this. When we were when I was on your show in February, we were talking about sunspots, and one of the things that I had said on that show was that I read the exact quote from: "This year we will see numbers that might hit 300, 400, or 500, not 150 or 200 as we recently experienced." And as you know, we've been tracking sunspots for 400 years.
 
 [01:06:02] Art Bell:  
 Yes.
@@ -910,7 +910,7 @@ Yes, it does. We are in the longest sustained economic boom in our nation's hist
 It certainly does seem that way, doesn't it? I mean, right now, here it is. It's January 1st in the East Coast. It's a new, a new year, and which means that half of the people who predicted that the market was going to go down were wrong.
 
 [01:56:41] Art Bell:  
-No, no, the market ended up at a record high. The Nasdaq crested four thousand. I mean, it's just
+No, no, the market ended up at a record high. The Nasdaq crested 4,000. I mean, it's just
 
 [01:56:45] Gordon-Michael Scallion:  
 Right. That's what's out there. People who said that it was going to go down, you know, went down. The market went up, and
@@ -1729,7 +1729,7 @@ I'll tell you what, it's a big party going on out there, a really big party.
 Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:54:32] Art Bell:  
-That would be us. Good morning, everybody. It's about an hour and what twenty five minutes until it's new millennium here on the West Coast. However, coming up in about 25 minutes, now less the the Mountain Time Zone is going to greet the new millennium. Are you all ready there in Denver and elsewhere? I guess parts of Utah. I guess I'd have to look at a map. But the Mountain Time Zone coming up in about now 24 minutes as the millennium is racing across the U.S. I'm Art Bell, and this is an extended version of Coast to Coast AM.
+That would be us. Good morning, everybody. It's about an hour and what 25 minutes until it's new millennium here on the West Coast. However, coming up in about 25 minutes, now less the the Mountain Time Zone is going to greet the new millennium. Are you all ready there in Denver and elsewhere? I guess parts of Utah. I guess I'd have to look at a map. But the Mountain Time Zone coming up in about now 24 minutes as the millennium is racing across the U.S. I'm Art Bell, and this is an extended version of Coast to Coast AM.
 
 [02:55:15] Art Bell:  
 The C. Crane Company is open right now, and they're going to be open for the next hour and 24 minutes. They actually are there, staffing, ready, taking orders on specials. And boy, do we have specials! The Zeit Atomic Clock, the BayGen Classic Radio, all of these at special prices or with special deals. The Sangean ATS-909 AM/FM shortwave radio, the CC Expedition Light, the CC Radio itself, the best AM radio in the world, and now the CC Recorder. And we haven't advertised this in a while because we can't keep it in stock. Now it's expensive, but man, listen to what you get! This incredible digital recorder, a standalone recorder, will record high-quality audio, cassette speed type audio, only on a hard disk drive in a standalone unit for 115 hours. 115 hours of digital audio recording. Yeah. Now it's got a lot more than that. It's got a setup where you can just push a few buttons and record your favorite talk show for three weeks solid. Three weeks. Now you think about that. It has split second programming that allows you to cut out all the commercials. Can we really sell that? It has a real time display that allows you to go directly to the segment you want to listen to. You can scroll through an hour in about five seconds. It'll record while listening to the show with a built-in speaker, or it will mute as it records. It will also record cassette-quality stereo music. It comes with a power cord, built-in microphone, radio patch cord, and one-year warranty. And you've never seen anything like it in your whole life. And yes, it is expensive, but all good things are. And this is a really good thing. $449.95. But hey, times are pretty good out there, and I suspect some of you can afford it. $449.95, the ultimate in recording ability, and a wonderful addition to any high-end stereo system. Order tonight only and get a free CC Trek Light, a $34.95 value. Call them at one about any of the things I've talked about right now because they're open at 1-800-522-8863. That's 1-800-522-8863. They are there right now.
@@ -2350,7 +2350,7 @@ Yeah.
 Happy evening.
 
 [03:27:14] Art Bell:  
-Yeah. Thank you. Same to you. Of all the people to be having a problem, you know, we expected private sector problems, but good Lord, the Pentagon was the one that you would expect they would have down cold, and it's the first source of a big report of a problem. huh. Well. It may be an interesting evening Why would they report it? Why would the Pentagon report that? You think? That's the kind of thing you think they would not report. I sure hope it's not a problem in communication with the new setup they've got going to Russia. They're showing scenes now on CNN of Boise, Idaho. Kaboom, kaboom! As the Mountain States, the Mountain Time Zone states, celebrate like crazy. East of the Rockies, you're on the air.
+Yeah. Thank you. Same to you. Of all the people to be having a problem, you know, we expected private sector problems, but good Lord, the Pentagon was the one that you would expect they would have down cold, and it's the first source of a big report of a problem. huh. Well. It may be an interesting evening. Why would they report it? Why would the Pentagon report that? You think? That's the kind of thing you think they would not report. I sure hope it's not a problem in communication with the new setup they've got going to Russia. They're showing scenes now on CNN of Boise, Idaho. Kaboom, kaboom! As the Mountain States, the Mountain Time Zone states, celebrate like crazy. East of the Rockies, you're on the air.
 
 [03:28:16] Caller 12:  
 Hello. Hello. Hi. Is this Art Bell?
@@ -2629,7 +2629,7 @@ And I would suggest him and David Hudson.
 Oh. Okay. All right.
 
 [03:34:49] Caller 15 (Brother Billy):  
-Okay. Anyway, the prediction would be that everything being somewhat okay for Y2K, not the big problems that everyone assumed, the economy is going to pretty much soar initially. We're going to see the stock market go up, might even reach fifteen thousand. And then, of course, course, it has to correct itself. What goes up must go down.
+Okay. Anyway, the prediction would be that everything being somewhat okay for Y2K, not the big problems that everyone assumed, the economy is going to pretty much soar initially. We're going to see the stock market go up, might even reach 15,000. And then, of course, course, it has to correct itself. What goes up must go down.
 
 [03:35:20] Art Bell:  
 So a market rise and then a correction.
@@ -2647,10 +2647,10 @@ I don't think it'll be as bad as it was in the depression, but I think you'll se
 Okay, gotcha.
 
 [03:35:34] Caller 15 (Brother Billy):  
-Possibly fifteen thousand is what it'll go up to.
+Possibly 15,000 is what it'll go up to.
 
 [03:35:37] Art Bell:  
-Well, that would really be something, wouldn't it? Fifteen thousand. All right. Thank you very much for the call, and we'll be right back.
+Well, that would really be something, wouldn't it? 15,000. All right. Thank you very much for the call, and we'll be right back.
 
 [03:35:50] Unknown Speaker 14:  
 We get a lot of letters from customers about prems and PMS. Here's one from Debbie of California.

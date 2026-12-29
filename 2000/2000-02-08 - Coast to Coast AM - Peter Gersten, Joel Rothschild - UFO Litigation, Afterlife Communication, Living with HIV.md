@@ -821,7 +821,7 @@ That contact that night gave me the hope and the courage to go on living, and to
 Well, and taken with all the rest of it, too. Why are you? Why? How are you still alive today?
 
 [01:15:29] Joel Rothschild:  
-Great question. Very, very, very good question. I'll tell you, I don't believe art. Did any disease in the history of mankind has ever been a hundred percent fatal? I mean, there have been people that have come out of the Ebola comas and lived, and I think that part of surviving, and part of my surviving, is is achieving a state of forgiveness, being able to let go of things, reduce stress, strong inner will to live. I believe that this book is my purpose. I think I'm here to serve people with this book, and I think a lot of it is miraculous.
+Great question. Very, very, very good question. I'll tell you, I don't believe art. Did any disease in the history of mankind has ever been 100% fatal? I mean, there have been people that have come out of the Ebola comas and lived, and I think that part of surviving, and part of my surviving, is is achieving a state of forgiveness, being able to let go of things, reduce stress, strong inner will to live. I believe that this book is my purpose. I think I'm here to serve people with this book, and I think a lot of it is miraculous.
 
 [01:16:05] Art Bell:  
 Well, at some point, yeah, but that changed. In other words, at the point when you went down to Mexico and got the stuff for suicide with your friends, you obviously had a different mental state. Right.

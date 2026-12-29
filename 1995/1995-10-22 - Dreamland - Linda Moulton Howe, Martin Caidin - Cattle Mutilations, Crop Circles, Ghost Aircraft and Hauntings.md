@@ -1492,7 +1492,7 @@ I didn't get your question as to what what happened to them.
 Has there been any kind of unexplained phenomena involving people who have bailed out? No sightings, or even with airborne troops that you know were supposed to be you know in the air under canopy.
 
 [02:08:20] Martin Caidin:  
-I don't know of any like that, but I'd like Art. I'd like to tell one of my own, which is putting my neck on the line.
+I don't know of any like that, but I'd like, Art. I'd like to tell one of my own, which is putting my neck on the line.
 
 [02:08:26] Art Bell:  
 Sure, go ahead.

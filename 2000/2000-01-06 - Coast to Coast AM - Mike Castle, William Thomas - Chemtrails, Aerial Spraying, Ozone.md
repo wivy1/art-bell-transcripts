@@ -703,7 +703,7 @@ And using oxygen, and you want to get to the core of what they're putting out.
 Yeah. Well, like you.
 
 [01:02:39] Mike Castle:  
-I was not aware of the thirty-eight-page report.
+I was not aware of the 38-page report.
 
 [01:02:42] Caller 3:  
 Well, he, yeah, yeah, yeah. He wants to get it out to medical people. I've got a nursing teaching background, but I got it through another nurse, and he wants to get it out to doctors mostly and to media. And darn, media doesn't want to touch any of this.
@@ -754,7 +754,7 @@ Well, if you could get details of that to somebody like Peter Gersten, who is an
 Yes, sir. I will email you or mail or get that information to Mike somehow. All right.
 
 [01:06:39] Art Bell:  
-Have a good night. Thank you. And let me give Mike's email address again because a lot of what's really going to happen, Mike, is going to happen in your email box. So his email address is e, all lowercase now. E-K-I-M-C-A-S-T-L-E. That's ekimcastle at Yahoo dot com. And so if you have an access to an aircraft that would do what needs to be done, and the altitude we would need to get to would be what about thirty three thousand at least?
+Have a good night. Thank you. And let me give Mike's email address again because a lot of what's really going to happen, Mike, is going to happen in your email box. So his email address is e, all lowercase now. E-K-I-M-C-A-S-T-L-E. That's ekimcastle at Yahoo dot com. And so if you have an access to an aircraft that would do what needs to be done, and the altitude we would need to get to would be what about 33,000 at least?
 
 [01:07:12] Mike Castle:  
 Yes. Then thirty one, thirty. I say 35,000 feet. Obviously, that's all in the area where you have to in fact file a flight plan to go through there.
@@ -817,7 +817,7 @@ Bless your heart for listening to the radio and being there at the right time to
 Oh, I couldn't resist when I heard this coming up. Great show tonight.
 
 [01:12:43] Art Bell:  
-Well, all right. The two of you. What I would like to do is just let the two of you talk and ask each other questions and get together and see if what we're planning is a good idea. If what Mike is saying is a possibility at least, what you found, maybe some of the thirty-eight-page report the lady referred to. So, Mike, if you have questions for William, go or the other way around.
+Well, all right. The two of you. What I would like to do is just let the two of you talk and ask each other questions and get together and see if what we're planning is a good idea. If what Mike is saying is a possibility at least, what you found, maybe some of the 38-page report the lady referred to. So, Mike, if you have questions for William, go or the other way around.
 
 [01:13:09] Mike Castle:  
 Okay. Well, good evening, William.

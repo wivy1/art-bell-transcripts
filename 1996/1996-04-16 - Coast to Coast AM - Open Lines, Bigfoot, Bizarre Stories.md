@@ -2949,7 +2949,7 @@ Yes, I'm calling about the Bigfoot story.
 Yes, sir.
 
 [02:52:43] Caller 44:  
-I believe him. I mean, just listen to his voice That's the main thing about it. His voice sounded real genuine, and
+I believe him. I mean, just listen to his voice. That's the main thing about it. His voice sounded real genuine, and
 
 [02:52:52] Art Bell:  
 All right. You've got your radio on, don't you?

@@ -2553,7 +2553,7 @@ Right?
 Certain organs, kidney, liver, and all what have you, like that. But I'd listened for that and hadn't heard anybody mention about that.
 
 [03:10:45] Art Bell:  
-All right. Well, we'll try and ask about that. Thank you. On Sunday, she is a regular reporter for us and has been now for years on Dreamland, very faithfully so. And we generally get a report from her at the beginning of Dreamland. By the way, while I'm at it, if I can do it, let me tell you what's coming up on Dreamland this Sunday. Coming up this Sunday would be Doctor Pepsi Togar, author of Why God wants us to dream. So we're going to talk a little bit about dream and interpretation of dreams. And I've had some real wing dingers of dreams, and I'm sure you have too. It's a very, very interesting subject. Coming up this Sunday on Dreamland, West of the Rockies. You're on the air.
+All right. Well, we'll try and ask about that. Thank you. On Sunday, she is a regular reporter for us and has been now for years on Dreamland, very faithfully so. And we generally get a report from her at the beginning of Dreamland. By the way, while I'm at it, if I can do it, let me tell you what's coming up on Dreamland this Sunday. Coming up this Sunday would be Doctor Pepsi Togar, author of Why God Wants Us to Dream. So we're going to talk a little bit about dream and interpretation of dreams. And I've had some real wing dingers of dreams, and I'm sure you have too. It's a very, very interesting subject. Coming up this Sunday on Dreamland, West of the Rockies. You're on the air.
 
 [03:11:35] Caller 41:  
 Hello, Art.

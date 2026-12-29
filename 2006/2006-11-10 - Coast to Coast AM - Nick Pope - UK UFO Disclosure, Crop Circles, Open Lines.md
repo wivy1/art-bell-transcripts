@@ -930,7 +930,7 @@ Yeah, but who are we killing? We're not killing those people that are. While we'
 All right, many, many, many, many, many. And I wouldn't argue for it. I wouldn't argue that with you. Many have died.
 
 [01:54:11] Caller 7:  
-Exactly. So you can't go and say, "Well, I need to get rid of that one thousand terrorists, so I'm going to wipe out 100,000 people." It just doesn't make sense. It's not human.
+Exactly. So you can't go and say, "Well, I need to get rid of that 1,000 terrorists, so I'm going to wipe out 100,000 people." It just doesn't make sense. It's not human.
 
 [01:54:23] Art Bell:  
 I don't think that we've taken that approach. I don't think that, in fact, in that we've made every effort to avoid collateral damage. Everybody knows in war you don't avoid collateral damage; it happens. But we've made every effort to do so.

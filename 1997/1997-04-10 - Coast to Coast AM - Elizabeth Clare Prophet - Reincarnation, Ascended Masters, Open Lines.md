@@ -797,7 +797,7 @@ Oh yes.
 Which speaks to me that she must have something going for herself to take this much flak, you know.
 
 [01:17:01] Art Bell:  
-Well, sir, as you well know, I've been in that bucket here recently too, and there's something I've noticed, and that is, and I wonder if you have Elizabeth, that the media, for the most part, decides what the story is going to be, and then most times they don't let the facts get in their way of telling that story the way they want it to be. If they have decided that Elizabeth Clare Prophet or anybody else is a cult leader, by gosh, they're going to tell that story no matter what. Do you see that?
+Well, sir, as you well know, I've been in that bucket here recently too, and there's something I've noticed, and that is, and I wonder if you have, Elizabeth, that the media, for the most part, decides what the story is going to be, and then most times they don't let the facts get in their way of telling that story the way they want it to be. If they have decided that Elizabeth Clare Prophet or anybody else is a cult leader, by gosh, they're going to tell that story no matter what. Do you see that?
 
 [01:17:41] Elizabeth Clare Prophet:  
 Do I see that? I've seen it for years.

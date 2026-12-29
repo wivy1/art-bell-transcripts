@@ -821,7 +821,7 @@ You know, Doctor, I you know of course about the Big Bang theory, right?
 Oh, yeah.
 
 [01:11:48] Art Bell:  
-I once had a caller who called the show said something I'll never forget. He said, "I believe that the Creator, God, in effect, blew himself up, and that that created all that is, and that's sort of stuck with me, and I I don't know why.
+I once had a caller who called the show said something I'll never forget. He said, "I believe that the Creator, God, in effect, blew himself up, and that that created all that is," and that's sort of stuck with me, and I I don't know why.
 
 [01:12:09] Carl Edward Baugh:  
 Okay, let me give a variation of that. If he blew himself up, he would not be here, would not be currently existing to maintain the universe, and would not have been here to orchestrate the living systems which require an incredible futuristic knowledge of all the capacities and all the adaptable potential of the living systems. I think we can better state it like this: It was not a big bang; it was a big word. God said, "Let there be light." Astrophysicists now recognize.

@@ -983,7 +983,7 @@ Briefcase. You know, immaculate hairstyle. You know, typical, the trappings of a
 Yes.
 
 [01:21:19] Kevin Mitnick:  
-Hands the receptionist the $5 bill and says, "Excuse me, miss, I found this. I found this money was on the floor over there, and I just wanted to turn it in." And you know, the receptionist is very surprised and says, "Okay, well, thank you so much." And then about person sits down. 15 or 20 minutes later, the person goes back up to the same receptionist and says, "Listen, I just got an important you know SMS message or phone call. I need to get something off my computer. I need to be able to sit down somewhere. Is it possible I could just use the conference room behind you, just for 10 or 15 minutes? If anybody comes in, I won't bother you. I'd really, really appreciate it because I need to get this taken care of.
+Hands the receptionist the $5 bill and says, "Excuse me, miss, I found this. I found this money was on the floor over there, and I just wanted to turn it in." And you know, the receptionist is very surprised and says, "Okay, well, thank you so much." And then about person sits down. 15 or 20 minutes later, the person goes back up to the same receptionist and says, "Listen, I just got an important you know SMS message or phone call. I need to get something off my computer. I need to be able to sit down somewhere. Is it possible I could just use the conference room behind you, just for 10 or 15 minutes? If anybody comes in, I won't bother you. I'd really, really appreciate it because I need to get this taken care of."
 
 [01:21:59] Art Bell:  
 Yes.

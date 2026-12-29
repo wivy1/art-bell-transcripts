@@ -131,7 +131,7 @@ Well, you've got miles and miles of.
 Yeah, I think. Well, I'm going. I'm measuring it by feet. You know, I convert feet to yards, so I don't know how many miles that is. I assume that's it's a fair number of miles, though.
 
 [00:07:07] Art Bell:  
-Well, 5,280 feet is a mile, so you got. You really think you've got eighty thousand?
+Well, 5,280 feet is a mile, so you got. You really think you've got 80,000?
 
 [00:07:12] Mel Waters:  
 Yes. Yeah, I get line in 5,000-yard spools, and so I'm. I've gone through that many.
@@ -1298,10 +1298,10 @@ Well, that's that assumes it's even that deep. The one thought that you had that
 Well, that's what they. I think that's right, isn't it?
 
 [00:37:46] Caller 11 (Conrad):  
-Oh yes, of course. By the time it's down 4,000 feet in the ground, the temperature would probably be well over a hundred degrees Fahrenheit.
+Oh yes, of course. By the time it's down 4,000 feet in the ground, the temperature would probably be well over 100 degrees Fahrenheit.
 
 [00:37:56] Art Bell:  
-If the a hundred, well, the monofilament and the lead would certainly survive a hundred degrees just fine. You're probably right. That is interesting. Mel, I say that we got to put a person down there, a volunteer.
+If the a hundred, well, the monofilament and the lead would certainly survive 100 degrees just fine. You're probably right. That is interesting. Mel, I say that we got to put a person down there, a volunteer.
 
 [00:38:12] Mel Waters:  
 Not a cat.
@@ -1508,7 +1508,7 @@ I think we have not really, because you know they have these J11 and J15 satelli
 How long have you been planning this?
 
 [01:00:51] Caller 12 (Jimmy Joe):  
-I got this thing down here by a thousand feet. I've been planning this thing now. I'm right on the deck, not quite on the deck. I'm at 1,000 feet. Boys, they got five boats pumping up everywhere. I'm telling you, they got searchlights. There's about four of 'em out here. And I've been planning this now for oh, anywhere from a month to six weeks. It took me a while to paint up the plane because I had to use that Imron. The only thing would stick to this gel coat I got on. This thing's built out of Kevlar and carbon fiber. I got it stressed eight G positive, ten G negative. It's overbuilt. I tell you what, I'm going to get down here and squirm like a little frog that's been stepped on by a big dog when I get down here. A few minutes here, I tell you that. Says I'm not gonna. Hey, looks like there's an F-16 coming up here.
+I got this thing down here by 1,000 feet. I've been planning this thing now. I'm right on the deck, not quite on the deck. I'm at 1,000 feet. Boys, they got five boats pumping up everywhere. I'm telling you, they got searchlights. There's about four of 'em out here. And I've been planning this now for oh, anywhere from a month to six weeks. It took me a while to paint up the plane because I had to use that Imron. The only thing would stick to this gel coat I got on. This thing's built out of Kevlar and carbon fiber. I got it stressed eight G positive, ten G negative. It's overbuilt. I tell you what, I'm going to get down here and squirm like a little frog that's been stepped on by a big dog when I get down here. A few minutes here, I tell you that. Says I'm not gonna. Hey, looks like there's an F-16 coming up here.
 
 [01:01:36] Art Bell:  
 I wouldn't be surprised. You're making a mistake.
