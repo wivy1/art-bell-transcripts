@@ -220,7 +220,13 @@ I'll talk about the oil and oil.
 Okay.
 
 [00:30:19] Caller 8 (Ralph):  
-I used to work for a big oil company for 16 years. I blended the oil for the whole West Coast and charged the marine terminal and so on. They told me in the '90s that we had one of the most biggest oil reserves out there in Louisiana, and the oil does fill back up.
+I used to work for a big oil company for 16 years. I blended the oil for the whole West Coast and charged the marine terminal and so on.
+
+[00:30:24] Art Bell:  
+Right.
+
+[00:30:25] Caller 8 (Ralph):  
+They told me in the '90s that we had one of the most biggest oil reserves out there in Louisiana, and the oil does fill back up.
 
 [00:30:36] Art Bell:  
 Well, I know that in Louisiana and Texas and Oklahoma, many areas in the Midwest, we capped wells some time ago. I thought that was kind of a wise move. Might as well use foreign oil for as long as we can get it. And if it ever becomes profitable to do so, and with today's oil prices, we may be about there. It would be time to reopen those wells.
@@ -310,10 +316,10 @@ I was just listening to that gentleman talking about 9/11. Were y'all aware that
 No, I was not aware.
 
 [00:36:11] Caller 11:  
-You weren't aware?
+You weren't aware? Oh.
 
 [00:36:12] Art Bell:  
-Oh,
+No.
 
 [00:36:12] Caller 11:  
 Anyway, explains the whole thing. God says, because we have turned our back on Him, He said He allowed this, and He says when He hears from us, He'll heal our land. And everybody needs to go to Jeremiah 30. It tells the whole thing.
@@ -577,13 +583,10 @@ But that's not like a rubber band.
 Well, sorry, because it doesn't pull in resistance, but it is like rubber band, and that it gets stronger and stronger. Rubber band, probably you're right, is not a good analogy.
 
 [01:04:43] Art Bell:  
-It takes more force to pull it apart, that's for sure. But what I'm saying is, there's not. I just can't imagine. That's my problem.
+It takes more force to pull it apart, that's for sure. But what I'm saying is, there's not. I just can't imagine. That's my problem. I can't imagine all this.
 
 [01:04:53] Janna Levin:  
-I can't imagine.
-
-[01:04:55] Janna Levin:  
-It works like this. Usually, if I have a certain amount of energy in a box, and I expand the box, usually you dilute the amount of energy you feel, and so the expansion gets a little weaker. And dark energy is a form of energy where when you expand the box, you actually feel more energy. In some sense, you're seeing more of it in the cosmos, and as you expand more, you feel more and more energy, and that causes the universe to expand faster and faster. And the only thing we know of that acts like that is something called a cosmological constant. We can invent different models that mimic this behavior, but the primary sort of field or form that does that is cosmological constant. And ironically, it was introduced by Einstein when he first heard that the universe was expanding as a prediction of his own theory. It was something he introduced to try to alter his theory so that it would predict a static universe, and it wasn't quite successful because the universe wanted, in the presence of this thing he invented, the cosmological constant. It wanted to expand faster and faster and faster. It wanted to accelerate. So Einstein dismissed this term, said it was his greatest blunder when he discovered that the universe was in fact expanding, according to Hubble's observations. And yet today, because it seems as though it's impossible for Einstein to make a mistake, it seems that the universe is in fact acting under the force or the influence of a term like this, a cosmological constant, some constant energy presence that drives the universe to expand faster and faster and faster.
+Yeah, it's hard to imagine. Well, it works like this. Usually, if I have a certain amount of energy in a box, and I expand the box, usually you dilute the amount of energy you feel, and so the expansion gets a little weaker. And dark energy is a form of energy where when you expand the box, you actually feel more energy. In some sense, you're seeing more of it in the cosmos, and as you expand more, you feel more and more energy, and that causes the universe to expand faster and faster. And the only thing we know of that acts like that is something called a cosmological constant. We can invent different models that mimic this behavior, but the primary sort of field or form that does that is cosmological constant. And ironically, it was introduced by Einstein when he first heard that the universe was expanding as a prediction of his own theory. It was something he introduced to try to alter his theory so that it would predict a static universe, and it wasn't quite successful because the universe wanted, in the presence of this thing he invented, the cosmological constant. It wanted to expand faster and faster and faster. It wanted to accelerate. So Einstein dismissed this term, said it was his greatest blunder when he discovered that the universe was in fact expanding, according to Hubble's observations. And yet today, because it seems as though it's impossible for Einstein to make a mistake, it seems that the universe is in fact acting under the force or the influence of a term like this, a cosmological constant, some constant energy presence that drives the universe to expand faster and faster and faster.
 
 And one way to think about it is, it's as though there is energy in the vacuum. And we talked about quantum mechanically how the vacuum could have the potential for things to exist, and that kind of potential to exist might have an energy associated with it. So if space gets bigger, I feel more of this vacuum energy, and the universe will want to expand even faster. And then I will feel even more of this vacuum energy, and it will want to expand even faster. Now we don't know exactly what this dark energy is. It might be this energy of the vacuum that we're talking about, or it might be something else entirely. And theorists are scrambling to try to understand what it might be and figure out a way to make an observation to determine what is this mysterious form of dark energy out there.
 
@@ -778,7 +781,13 @@ But you know, maybe a historian of scientists, a historian of science, would arg
 Sure, but he gave us.
 
 [01:33:15] Janna Levin:  
-And they would have done that without Einstein. They didn't need Einstein to do any of that. They all did that on their own. So I guess you could say yes, quantum theory would have been discovered. But would we have put it to the test of building a bomb if history hadn't unfolded exactly the way it did? Well, I don't know.
+And they would have done that without Einstein. They didn't
+
+[01:33:17] Art Bell:  
+He-
+
+[01:33:17] Janna Levin:  
+need Einstein to do any of that. They all did that on their own. So I guess you could say yes, quantum theory would have been discovered. But would we have put it to the test of building a bomb if history hadn't unfolded exactly the way it did? Well, I don't know.
 
 [01:33:30] Art Bell:  
 That's fascinating to contemplate. And you really can't say whether there's anybody at Einstein's level today.
@@ -896,6 +905,9 @@ Yeah.
 
 [01:51:01] Art Bell:  
 Now, let's go back and examine that a little bit. What happened to how in the world did you climb into the world that you're now in and not graduate from high school?
+
+[01:51:10] Janna Levin:  
+Yeah.
 
 [01:51:11] Art Bell:  
 How did that happen?
@@ -1172,7 +1184,13 @@ Hi, Art.
 Hi.
 
 [02:31:24] Caller 18 (Tommy):  
-Here's your chance to be incredulous. Bear with me a few moments to the fantastic circumstances behind my question. I'm standing on an alien planet on the surface, and I'm watching flying saucers disgorged from the mothership. And I asked, "How does interstellar travel work?" And I got these series of mental images of studying a quantum singularity of nearby black hole for several hundred thousand years. And they coupled this with tapping the natural energy of the universe into creating immense gravitational fields to the point where time does not exist. And this is used for instantaneous interstellar travel, according to what they told me, now this is sort of like a beam that goes from here to there, like a laser beam, and they enter this field, and drift a few feet, turn it off, and they're there. No elapsed time involved between going from here to Aldabra or wherever and back. And I'd like your comments on the feasibility of that.
+Here's your chance to be incredulous. Bear with me a few moments to the fantastic circumstances behind my question. I'm standing on an alien planet on the surface, and I'm watching flying saucers disgorged from the mothership. And I asked, "How does interstellar travel work?" And I got these series of mental images of studying a quantum singularity of nearby black hole for several hundred thousand years. And they coupled this with tapping the natural energy of the universe into creating immense gravitational fields to the point where time does not exist. And this is used for instantaneous interstellar travel, according to what they told me. Now-
+
+[02:32:17] Art Bell:  
+Wow.
+
+[02:32:18] Caller 18 (Tommy):  
+This is sort of like a beam that goes from here to there, like a laser beam, and they enter this field, and drift a few feet, turn it off, and they're there. No elapsed time involved between going from here to Aldabra or wherever and back. And I'd like your comments on the feasibility of that.
 
 [02:32:41] Janna Levin:  
 Well, Art, do you have comments on the feasibility of that?

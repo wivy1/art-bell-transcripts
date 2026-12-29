@@ -209,10 +209,10 @@ Mad Max.
 It's Mad Max, and my hunch is, what will happen is, for one reason it will be like the other alternative, which is people seeing the threat of their stupidity as dangerous as people used to see Adolf Hitler in the last 50 years. And you know, America galvanized itself. Certainly had its warnings of Hitler, and then when the war took place, suddenly incredible creativity and unity came in the nation. It would be just wonderful if people, instead of fighting each other, could fight their stupidity in the same way they fought World War II.
 
 [00:31:21] Art Bell:  
-Well, it is clear to me, John, and you mentioned this earlier. I've traveled the world, and third world nations worldwide are striving now to be what we are, and they're beginning to have the problems we have. Pollution that makes some of what we have look like great air.
+Well, it is clear to me, John, and you mentioned this earlier. I've traveled the world, and third world nations worldwide are striving now to be what we are, and they're beginning to have the problems we have. Pollution that makes some of what we have look like great air. Believe me.
 
 [00:31:43] John Hogue:  
-Believe me, I know. I live in India. From off the A. C. Yes.
+I know. I lived in India for most of the eighties. Yes.
 
 [00:31:45] Art Bell:  
 In Bangkok, for example, half the police who direct traffic have lung disease, serious, fatal lung disease. I mean, it's horrible, absolutely horrible. And these third world nations are all moving and walking toward what we have. That's not going to be possible, and the world will collapse onto itself long before they achieve it.

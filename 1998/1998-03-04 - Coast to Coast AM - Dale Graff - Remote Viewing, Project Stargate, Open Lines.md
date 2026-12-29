@@ -506,12 +506,18 @@ Don't start me on that because there's no reasonable, current, free energy devic
 Oh, we have. There's buses in Vancouver. There's buses in Mexico and Chicago. They run on, they run just on hydrogen. But one other thing about the frogs, though, the frogs that are the devastated the first ones that go extinct are the ones that have the less, the least amount of photolyase, and photolyase is an enzyme that protects the DNA from the radiation. And when you have the mutations happening with the radiation, the enzyme goes in there and corrects it. Now, the least, the little, the smaller amount of that enzyme you have, the more mutated you as a species will become.
 
 [00:36:52] Art Bell:  
-All right, but it's a freak.
+All right.
 
 [00:36:53] Caller 5:  
-All right, look, I've done it. I've got to leave the line now, sir. Okay, thanks for the time.
+But it's a freaky thing.
 
-[00:36:57] Art Bell:  
+[00:36:54] Art Bell:  
+All right, look, I've got to leave the line now, sir.
+
+[00:36:57] Caller 5:  
+Okay, thanks for your time, Art.
+
+[00:36:58] Art Bell:  
 All right, I appreciate the call. Thank you. Now, maybe there will be there'll be a campaign to get us used to the fact that frogs have you know like eight or nine legs. He's not a freak. He's my friend. Look at him, bumpy little frog, all nine legs, aren't they nice? East of the Rockies. You're on the air. Good morning.
 
 [00:37:18] Caller 6 (Ron):  
@@ -902,7 +908,13 @@ All right, Dale, who developed, came up with the protocols? Who came up with it?
 Well, the initial there's several degrees of protocol here, or several versions of it. I would say the initial protocol is fairly standard for how you do any parapsychological experiment. You know, there's the need to make sure the if you're doing experiments, you have to have some kind of target pool, something you can draw from that's homogeneous, that can't be second-guessed, randomized, nobody knows about it, so it's blind, a double-blind kind of situation. Right. So then there's a that's part of the procedure. Then the strategies that people use can vary, and this is, I think, what people are quibbling over right now. People that have been formerly on the project have certain approaches, right? Call them strategies, but there's a protocol there too. Now, the early protocol was fairly simple, the one used by the researchers at Stanford University. The strategies were left pretty much to the individual's discretion, but the scientific protocols were the same, and those are the ones that should be the same no matter who is doing this. But the strategies vary, and I think this is where we're running into some differences in viewpoint from the former remote viewers.
 
 [01:02:47] Art Bell:  
-Let me read you a fax that I just got. Right. Remote viewing or remote feuding. Hey Art, is it just me or do you detect a little bit of contention between the various remote viewing camps? I've been checking out the various websites and I'm seeing a lot of quote. I'm the only one who knows what he's talking about. End quote. Attitude. Maybe we could have a contest between the various camps and you could decide who really knows what's up. The question is, why are so many people feuding like crazy? People who were in your program.
+Let me read you a fax that I just got.
+
+[01:02:50] Dale Graff:  
+Right.
+
+[01:02:51] Art Bell:  
+It says, "Remote viewing or remote feuding." Hey Art, is it just me or do you detect a little bit of contention between the various remote viewing camps? I've been checking out the various websites and I'm seeing a lot of quote. I'm the only one who knows what he's talking about. End quote. Attitude. Maybe we could have a contest between the various camps and you could decide who really knows what's up. The question is, why are so many people feuding like crazy? People who were in your program.
 
 [01:03:21] Dale Graff:  
 That is very astute observation. I like. I like to send an email to that writer. He's right on target. It's a puzzling thing. I've often wondered about this over the years, and I've noticed this with different people that have even been in the laboratory situation, not just simply people that were on the remote viewing project in government. I think there's a lot of personal ego involved. I think it's like not-invented-here-ness. We see that all over in ordinary research too, not just this area. Yeah, you get a certain personal commitment to a procedure, and it works for you know. And by damn, it's gonna it's got to work for everybody else.
@@ -974,10 +986,10 @@ All right. If I were a remote viewer, and you were my control, Dale. All right, 
 All right. Well, first of all, we have to define how you begin the process. What is the objective? And I would assume that if you are wanting to do a remote viewing session, that there is some definition of the target.
 
 [01:14:40] Art Bell:  
-Of course. All right. Let's pick one. Okay.
+Of course. All right. Let's pick one.
 
 [01:14:42] Dale Graff:  
-So in the research environment, this is usually selected from a randomized target pool, and this could be from a dozen or hundreds of possibilities, depending how it's set up and the purpose. The purpose of that randomization is to make sure that no second guessing occurs, and to give your own subconscious a free rein.
+Okay. So in the research environment, this is usually selected from a randomized target pool, and this could be from a dozen or hundreds of possibilities, depending how it's set up and the purpose. The purpose of that randomization is to make sure that no second guessing occurs, and to give your own subconscious a free rein.
 
 [01:15:02] Art Bell:  
 Yeah. Give me an example of what a target might be.
@@ -1502,7 +1514,13 @@ Yeah, I don't either. All right, we're going to take some phone calls and see wh
 All right. Before you do, I just wanted to mention on about the book.
 
 [01:56:52] Art Bell:  
-Oh, oh, look, absolutely. Let's talk for a second about your book. And I should have done that for you. I'm sorry. Okay. It's called Tracks in the Psychic Wilderness.
+Oh, oh, look, absolutely. Let's talk for a second about your book. And I should have done that for you. I'm sorry.
+
+[01:57:00] Dale Graff:  
+Okay.
+
+[01:57:00] Art Bell:  
+It's called Tracks in the Psychic Wilderness.
 
 [01:57:03] Dale Graff:  
 Yes, right.
@@ -1919,10 +1937,10 @@ There are many people who believe that it is possible to not only remotely sense
 All right. Now, some of the research. Let me start just briefly.
 
 [02:24:31] Art Bell:  
-Let me give you my horrible example first. Okay,
+Let me give you my horrible example first.
 
 [02:24:33] Dale Graff:  
-go ahead.
+Okay, go ahead.
 
 [02:24:34] Art Bell:  
 Might be possible to get either a group of people with this ability or even a single person with this ability to slowly weaken a blood vessel in Saddam Hussein's head until he falls face forward on the table in front of his military flunkies. That's the question.
@@ -2482,8 +2500,14 @@ No, no, that requires an answer. I've got one more hour. Can you stay around?
 [02:53:29] Dale Graff:  
 Yeah. Oh yes. I'm sorry. I thought you were in an ad. Yes, stay around.
 
-[02:53:32] Art Bell:  
-Right then. All right then. Stay right where you are, and we'll be right back to you. This, of course, is Coast to Coast AM. Dale Graff is my guest. I'm Art Bell.
+[02:53:33] Art Bell:  
+All right then.
+
+[02:53:33] Dale Graff:  
+I will be here.
+
+[02:53:34] Art Bell:  
+All right then. Stay right where you are, and we'll be right back to you. This, of course, is Coast to Coast AM. Dale Graff is my guest. I'm Art Bell.
 
 [02:55:12] Art Bell:  
 Once again, the one-time director of Operation Stargate, the Stargate program, Dale Graff. Dale,
@@ -2789,7 +2813,13 @@ I've got you. Does that sound right to you, Dale?
 I think I understand what was said. There's a little faint connection here.
 
 [03:10:54] Art Bell:  
-All right. Well, okay. She went to a psychic. The psychic said you're going to buy a home near a garden center. Yeah. Well, a year or two later, when she bought the home,
+All right. Well, okay. She went to a psychic. The psychic said you're going to buy a home near a garden center.
+
+[03:11:00] Dale Graff:  
+Yeah.
+
+[03:11:01] Art Bell:  
+Well, a year or two later, when she bought the home,
 
 [03:11:02] Dale Graff:  
 Yeah.

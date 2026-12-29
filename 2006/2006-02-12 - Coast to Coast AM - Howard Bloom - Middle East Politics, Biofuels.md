@@ -819,7 +819,13 @@ Right.
 Now, my question is this: What we don't get in the U.S. media, in my opinion, is an honest assessment of how widespread that feeling is in parts of the Islamic world. In other words, how truly widespread is it? In the American press, you just sort of get a sense because it's a sense the president wants us to have that it's just a small segment.
 
 [00:57:36] Howard Bloom:  
-Yeah, and that's the sense that the American press wants to believe in itself and wants you to believe in too. One of my Islamic friends was over here. I mean, we're talking from a bedroom. We've been talking from a bedroom together for the last God knows how many years. Because you know, I was stuck in a bed with an illness for 14 years, and one of my Islamic friends was over here, and I said, "Look, if only 10% of the Muslim population of the world is militant or pro-militant, that's 120 million people, which is more than the population of France, Germany, and England combined in the Second World War."
+Yeah, and that's the sense that the American press wants to believe in itself and wants you to believe in too. One of my Islamic friends was over here. I mean, we're talking from a bedroom. We've been talking from a bedroom together for the last God knows how many years. Because you know, I was stuck in a bed with an illness for 14 years, and one of my Islamic friends was over here, and I said, "Look, if only 10% of the Muslim population of the world is militant or pro-militant, that's 120 million people, which is more than the population of France, Germany, and England combined
+
+[00:58:14] Art Bell:  
+Mm-hmm.
+
+[00:58:14] Howard Bloom:  
+in the Second World War."
 
 [00:58:15] Art Bell:  
 Is it that high?
@@ -873,7 +879,7 @@ You know how many attacks they've had on Russia since 9/11? It's been attack aft
 Mm-hmm.
 
 [01:00:58] Howard Bloom:  
-And they are known for greater toughness, military toughness.
+And they are known for greater toughness, military toughness, than we are.
 
 [01:01:04] Art Bell:  
 Oh sure. Oh sure.

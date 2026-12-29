@@ -158,10 +158,22 @@ It was like a on a human. It would look like a hippie, you know, real long hair 
 So as long as a human hand, longer than that.
 
 [00:04:51] Caller 1 (Rob):  
-You mean? I'd say like the like up to your elbow, down to your hand.
+You mean? I'd say like the like up to your elbow, down to your—
 
 [00:04:56] Art Bell:  
-Okay. Oh, that's really long hair then. Yeah. Okay. Everywhere, all over its body.
+Oh, that's—
+
+[00:04:56] Caller 1 (Rob):  
+Down to your hand.
+
+[00:04:56] Art Bell:  
+Okay. Oh, that's really long hair then.
+
+[00:04:59] Caller 1 (Rob):  
+Yeah.
+
+[00:04:59] Art Bell:  
+Okay. Everywhere? All over its body?
 
 [00:05:02] Caller 1 (Rob):  
 Not on its face, you know, and its hands didn't have that much hair.

@@ -845,10 +845,10 @@ So it's a very- that phenomenon. At first, it's a negative image. We have this p
 All right.
 
 [01:58:19] Gilbert Lavoie:  
-So shroud. So science brings us to this point. The shroud is not a painting. This is really a the blood of a crucified man. And basically, science can go one more step here, and if you go to my other picture, let's see here. The okay, it's 72. 72.
+So shroud. So science brings us to this point. The shroud is not a painting. This is really a the blood of a crucified man. And basically, science can go one more step here, and if you go to my other picture, let's see here. The- okay, it's 72.
 
-[01:58:43] Art Bell:  
-I'm there.
+[01:58:48] Art Bell:  
+72. I'm there.
 
 [01:58:50] Gilbert Lavoie:  
 Okay, now what that is, I'll just have to explain what that is. Actually, what we should do is go first to the positive face, 85. Let's go to that.
@@ -1211,10 +1211,10 @@ Well, certainly it's available through my website. They can call. There's a tele
 Okay,
 
 [02:31:10] Gilbert Lavoie:  
-They can through my website.
+They can- through my website they can get it.
 
 [02:31:12] Art Bell:  
-You don't have to know what the number is, do you? Because not everybody-
+You don't happen to know what the number is, do you? Because not everybody-
 
 [02:31:15] Gilbert Lavoie:  
 Yes, I'll give you the telephone number.
@@ -1766,7 +1766,7 @@ And there's a lot of them that believe 6,000 years is it.
 Yeah, well, you know, the Bible says that God, you know,
 
 [03:16:00] Art Bell:  
-I had him on the air, sir. You know what they do?
+I've had 'em on the air, sir. You know what they do?
 
 [03:16:03] Caller 7 (Steve):  
 What's that?
@@ -1874,7 +1874,13 @@ Jeff, I understand.
 Investigator.
 
 [03:20:00] Art Bell:  
-All right. What evidence do you have? You have a photograph that shows exactly what?
+All right. What evidence do you have? You have a photograph that-
+
+[03:20:03] Caller 8 (Jeff):  
+Yes.
+
+[03:20:03] Art Bell:  
+Shows exactly what?
 
 [03:20:05] Caller 8 (Jeff):  
 Okay, I was at 11,200 feet within the Colorado Rockies. It was 11:30 at night. I had a Sony NightShot camera with an external infrared light source.

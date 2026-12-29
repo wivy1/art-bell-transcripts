@@ -503,16 +503,28 @@ Yes, I have seen the series and the film. I've also seen very many other reptili
 Yeah, but
 
 [00:46:09] John Rhodes:  
-Very small and not intimidating,
+Very small and not intimidating.
 
 [00:46:11] Art Bell:  
-Or even cute. You know, they managed to get E.T. cute,
+Or even cute. You know,
+
+[00:46:13] John Rhodes:  
+Right.
+
+[00:46:13] Art Bell:  
+They managed to get E.T. cute.
 
 [00:46:16] John Rhodes:  
-Right? And one scene, as a matter of fact, in that movie, it was even cuddled up with all bears.
+Right. And one scene, as a matter of fact, in that movie, it was even cuddled up with all bears, teddy bears.
 
 [00:46:20] Art Bell:  
-That's right. That's right. Cute. You know, it loves children, dogs, that kind of thing. But somehow, I get the feeling that a lot of- well, for example, the report Linda did before you came on the air. Did you hear that sound?
+That's right. That's right.
+
+[00:46:22] John Rhodes:  
+You know, so-
+
+[00:46:22] Art Bell:  
+Cute. You know, it loves children, dogs, that kind of thing. But somehow, I get the feeling that a lot of- well, for example, the report Linda did before you came on the air. Did you hear that sound?
 
 [00:46:35] John Rhodes:  
 Yes, I did.

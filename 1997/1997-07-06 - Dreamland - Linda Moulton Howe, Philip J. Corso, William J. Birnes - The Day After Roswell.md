@@ -53,7 +53,7 @@ Lieutenant colonel.
 And one of my primary duties was to inspect the guard to make sure they were all on duty, in the right places, and doing their job, not sleeping at 3 o'clock in the morning. In fact, one of my duties on a lighter note, again I had an instruction book where I made the notes in my report that I gave to the general next morning, and one of the lighter notes was somebody had written in there and make sure at one o'clock in the morning you close the officer club up and throw all the drunks out. That was written in by hand by somebody. So duty officer, I knew I was told they were sent to their area, in one of the veterinary areas. Now we had horses then, too. And so, about three in the morning, two or three in the morning, it was. I went down. I was doing my rounds of the guards, and I stopped in this particular guard, and the master sergeant that I knew very well, I used to bowl with him at the field house, was the sergeant of the guard. And I told him, Sergeant, how you doing here? Everything quiet? He said, Yes, sir. He said, I told him it was pretty sensitive area tonight, so I want you to stay alert and your boys alert. He said, You want to see something, Colonel? And yes, I walked in the back room with him, and I lifted the end of the tarp up, and here was this body floating in some sort of liquid. And here was a strange thing. It was small body. I thought it was a child first, and then I looked at the head and so forth, and the arms, and I saw it wasn't a child. It was a great color. And then I put the top back down. Now all this lasted, I say, 15 seconds or so.
 
 [00:17:34] Art Bell:  
-15 seconds, long enough to recall details.
+15 seconds. Long enough to recall details, or-
 
 [00:17:37] Philip J. Corso:  
 I was a, I was an intelligence officer, and I was known to have a good retention on what I saw. So the face was, the head was large, but not as large as most drawings show. It was large in proportion to the small body.
@@ -548,7 +548,7 @@ It was from Roswell, but I. And sometimes I got idea that some of it maybe came 
 All right. Anyway, you were going back to the chip.
 
 [01:19:22] Philip J. Corso:  
-And going back to the chip now, that was one of our really number one imports. I found my fowl, a fowl I had in there. That was labeled Project Rainbow.
+And going back to the chip now, that was one of our really number one imports. I found in my file, a file I had in there that was labeled Project Rainbow.
 
 [01:19:37] Art Bell:  
 Rainbow.

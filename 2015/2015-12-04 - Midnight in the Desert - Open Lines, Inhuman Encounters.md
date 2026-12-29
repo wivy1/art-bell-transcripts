@@ -2083,7 +2083,13 @@ Okay.
 Yeah, it's actually Max. I'm from Winnipeg, Canada.
 
 [01:51:14] Art Bell:  
-Really? It's A-A-R-Y-N K-A-S-R-A. You don't want to fool or something like that. Anyway, how you doing?
+Really? It's A-A-R-Y-N K-A-S-R-A. You don't want to fool or something like that.
+
+[01:51:20] Caller 21 (Max):  
+Yeah, Aaryn Kasra.
+
+[01:51:23] Art Bell:  
+Anyway, how you doing?
 
 [01:51:24] Caller 21 (Max):  
 I'm good. It's an honor to talk to you. I've been listening to for like 20 years. So yeah, I don't really have a question. I just called in because I just got Time Traveler subscription.

@@ -774,16 +774,16 @@ You're talking vote fraud.
 Yeah, I really am. Yeah, and I think it happens. Everybody goes, "Oh, dare! How dare you say that?"
 
 [00:47:14] Art Bell:  
-I don't. Well, I generally don't believe it. There is vote fraud on a wide scale.
+I don't. Well, I generally don't believe it. There is vote fraud. On a wide scale, I don't-
 
 [00:47:19] Caller 6:  
-Oh,
+Oh, I believe it.
 
 [00:47:19] Art Bell:  
-I believe it. I don't think so. Oh,
+I don't think so.
 
 [00:47:20] Caller 6:  
-I think it is. But anyway.
+Oh, I think it is. But anyway.
 
 [00:47:23] Art Bell:  
 All right. Well, I appreciate your call. Thank you. Yeah, of course, there's vote fraud. I mean, dead people voted in Chicago. I mean, it's happened. But on a wide scale, no, I don't think so. Generally, our elections are on the up and up for the most part. You know, I think that a lot of people talk vote fraud when elections don't come out the way they want them. It's kind of like polls. An awful lot of people call me up, and when the polls come out in a way they don't, they they don't with something they don't agree with, they say it's a fraud. I don't think it is a fraud. For the most part, polling is relatively accurate.
@@ -3880,16 +3880,16 @@ Hello, Art. This is the silly bomber, and I've got a confetti bomb in the World 
 Well, I guess that was somebody who just wanted to hear the sound of his own rickety, fake, stupid voice. A confetti bomb. Frightening, sir. Really frightening.
 
 [02:56:19] Art Bell:  
-Wildcard line, you're on the air. Hello,
+Wildcard line, you're on the air.
 
 [02:56:22] Caller 37 (Mark):  
-Art?
+Hello, Art.
 
 [02:56:22] Art Bell:  
-Hello,
+Hello.
 
 [02:56:23] Caller 37 (Mark):  
-Mark here from KHVH in Honolulu.
+This is Mark here from KHVH in Honolulu.
 
 [02:56:25] Art Bell:  
 Hi, Mark.

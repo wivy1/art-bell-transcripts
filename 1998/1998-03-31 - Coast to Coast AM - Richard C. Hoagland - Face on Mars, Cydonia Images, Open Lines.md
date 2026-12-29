@@ -1259,7 +1259,13 @@ Not really. The way this works is it's basically the apathy principle. The way c
 Right?
 
 [02:09:26] Richard C. Hoagland:  
-There's a certain suspicion that when someone takes a briefcase out at night, maybe somebody should look in the briefcase. When you work at NASA, nobody cares what's in your briefcase because you're probably taking home work and you're working you know five hours more than you really are being paid for because people love their job. That's how we got to the moon. The problem is you're dealing with a system where it's like that famous Star Trek, a sheep in the fold, or a wolf in the fold. If you have a few bad apples in the barrel, and they have a different agenda than everybody else, and they're in a system where trust and honesty is the watchword, then they can get away with almost murder because no one is suspicious. What I want the honest folks to do at NASA tonight is to say, look, this is a 20 year old, a whole generational mystery. Why don't we get a little suspicious? Why don't we actually track the process? And this is what I'm concerned about. All right, there is no. This is kind of like breaking out of a bank. You know, bank walls are meant that you can't break into them. Right. But nobody cares if you break out. They have handles on the inside, so you can open the door.
+There's a certain suspicion that when someone takes a briefcase out at night, maybe somebody should look in the briefcase. When you work at NASA, nobody cares what's in your briefcase because you're probably taking home work and you're working you know five hours more than you really are being paid for because people love their job. That's how we got to the moon. The problem is you're dealing with a system where it's like that famous Star Trek, a sheep in the fold, or a wolf in the fold. If you have a few bad apples in the barrel, and they have a different agenda than everybody else, and they're in a system where trust and honesty is the watchword, then they can get away with almost murder because no one is suspicious. What I want the honest folks to do at NASA tonight is to say, look, this is a 20 year old, a whole generational mystery. Why don't we get a little suspicious? Why don't we actually track the process? And this is what I'm concerned about. All right, there is no. This is kind of like breaking out of a bank. You know, bank vaults are meant that you can't break into them?
+
+[02:10:24] Art Bell:  
+Right.
+
+[02:10:24] Richard C. Hoagland:  
+But nobody cares if you break out. They have handles on the inside, so you can open the door.
 
 [02:10:29] Art Bell:  
 It's logic.

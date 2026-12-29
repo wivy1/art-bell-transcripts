@@ -148,10 +148,10 @@ All right, I'll tell you what. I won't even give an address. I'll give an eight 
 Yep.
 
 [00:08:20] Art Bell:  
-All right, and so that's a good thing to be donating to. And if you want to give out an address, go ahead. Well,
+All right, and so that's a good thing to be donating to. And if you want to give out an address, go ahead.
 
 [00:08:25] Ken Goddard:  
-I don't have it here at the Fish Wildlife Foundation, Washington D.C. That would get there, but I'll mail you an address once I get back to work.
+Well, I, I don't have it here at the Fish Wildlife Foundation, Washington D.C. That would get there, but I'll mail you an address once I get back to work.
 
 [00:08:34] Art Bell:  
 All right. The Fish Wildlife Foundation. All right, good enough. Let's take a few calls. Out east of the Rockies we go. You're on the air with Ken. Hi.

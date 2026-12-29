@@ -799,7 +799,13 @@ By what they claim to be U.S. Air Force tankers. Now, the U.S. Air Force denied 
 All right, chemically, what do we know?
 
 [01:20:24] William Thomas:  
-Chemically, we know from this lab test that aluminum was found in these rainwater samples seven times higher than the maximum permissible safe levels here in Canada.
+Chemically, we know from this lab test that aluminum was found in these rainwater samples
+
+[01:20:34] Art Bell:  
+Aluminum.
+
+[01:20:34] William Thomas:  
+Seven times higher than the maximum permissible safe levels here in Canada.
 
 [01:20:41] Art Bell:  
 Holy smokes! Seven times higher than permissible in Canada, aluminum.

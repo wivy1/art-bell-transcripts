@@ -727,10 +727,10 @@ Well, it was my job to be one of the interface engineers with the Ogden Air Mate
 In other words, you were the techno geeks,
 
 [00:41:20] Robert Kaminski:  
-Right?
+Right. Right.
 
-[00:41:21] Art Bell:  
-Right. All right. How frequently, Bob, did you guys get a call saying ten ICBMs just shut down with a UFO hovering over them?
+[00:41:22] Art Bell:  
+All right. How frequently, Bob, did you guys get a call saying ten ICBMs just shut down with a UFO hovering over them?
 
 [00:41:33] Robert Kaminski:  
 Art, to my knowledge, that happened only once to us. Now it happened other places, according to what Bob Salas is saying, but the only project that I know that I was handed was one of them, and it was on Echo Flight

@@ -136,7 +136,13 @@ Right, right.
 Okay, it's star, and then pound sign zero six pound sign. When I did that, I didn't call. I just entered that, and I got the 15-digit code.
 
 [00:31:20] Caller 3 (Bob):  
-Oh, really? Okay. Well, that's my problem then. I'm.
+Oh, really? Okay.
+
+[00:31:21] Art Bell:  
+Yeah.
+
+[00:31:21] Caller 3 (Bob):  
+Well, that's my problem then. I'm -
 
 [00:31:22] Art Bell:  
 Yeah, I think so.
@@ -169,10 +175,10 @@ We're doing just fine.
 I got some - I got some - an observation about the comments the Pope read that was causing what caused the Muslims rioting and all that stuff.
 
 [00:32:08] Art Bell:  
-All right.
+Mm-hmm.
 
 [00:32:09] Caller 4 (Jeff):  
-The Pope read. Now, let me get-tell me where I'm wrong if I'm wrong on this. The Pope read from a 16th century scripture or something that mentioned some of the teachings of Islam was violent and intolerant. Basically, right?
+All right. The Pope read. Now, let me get-tell me where I'm wrong if I'm wrong on this. The Pope read from a 16th century scripture or something that mentioned some of the teachings of Islam was violent and intolerant. Basically, right?
 
 [00:32:23] Art Bell:  
 Yes.

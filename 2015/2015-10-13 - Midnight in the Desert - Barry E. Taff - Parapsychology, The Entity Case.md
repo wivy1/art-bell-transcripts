@@ -99,7 +99,19 @@ And, like I said, most of the stuff we see on reality shows we can ignore. It's 
 I mean, probably we're going to shake the camera.
 
 [00:17:27] Barry E. Taff:  
-"Well, no, well, yeah, we're going to fake stuff and make people think it's real. And then when something does happen, we'll make it look like a hoax." I said, "Well, nice to see you," and I walked out.
+"Well, no, well, yeah, we're going to fake stuff and make people think it's real.
+
+[00:17:31] Art Bell:  
+Yeah.
+
+[00:17:31] Barry E. Taff:  
+And then when something does happen,
+
+[00:17:32] Art Bell:  
+Yeah.
+
+[00:17:33] Barry E. Taff:  
+we'll make it look like a hoax." I said, "Well, nice to see you," and I walked out.
 
 [00:17:36] Art Bell:  
 Yes, well, there you have it. I mean, look, I interview people here. Some of them make astounding claims. Some of them are very entertaining. I let them make astounding claims. I can't disprove what they're saying, but on the other hand, I do sit here and doubt it. There are others who make claims that I understand very well may be true, and some of it, as I mentioned, I've experienced myself, and I'll have a big fight with anybody who says that's not true.
@@ -935,7 +947,7 @@ All right. Do me a favor, caller, before you go, and then we'll address your que
 I will. Actually, my friends are musicians, and they digitized it from cassette to high quality digital for me. I got very lucky.
 
 [01:41:28] Art Bell:  
-Excellent. All right, please send them along. I'll play them Halloween night. In fact, that goes for all of you. `artbell@knye.com`. `artbell@knye.com`. I would love to have them. So thank you very much, Al. Look forward to that. Doctor?
+Excellent. All right, please send them along. I'll play them Halloween night. In fact, that goes for all of you. `artbell@knye.com`. `artbell@knye.com`. I would love, I would love to have them. So thank you very much, Al. Look forward to that. Doctor?
 
 [01:41:48] Barry E. Taff:  
 Yes, I know of what you said. I've seen videos of things that have happened, and the problem is, even though what he's doing is amazing, and some of the results are amazing, he doesn't keep or hasn't kept really great notes, so he can't replicate what he's doing all the time, which is problematic. The question is: Is he creating an electromagnetic environment that causes these effects to occur, or is he able to change the environment such a way to allow it to occur? And he doesn't keep notes. He doesn't keep like what he's doing, so he can't reproduce it all the time.
@@ -1436,8 +1448,8 @@ The killings.
 [02:07:32] Caller 10 (Jason):  
 The Lutzes went through.
 
-[02:07:34] Art Bell:  
-Yeah,
+[02:07:33] Art Bell:  
+Yeah. Yeah.
 
 [02:07:34] Caller 10 (Jason):  
 Yeah. But it's just I've heard theories about paranormal activity like that, like it kind of being like a photograph looping in time type of thing. But it seemed like it interacted with the family, so that kind of negates that and gives it, you know, the entire thought that it was sentient that was interacting with the family. So, do you have any idea why it would just single in on them and not on owners afterwards? Could it have been like provoked by something about them or what?

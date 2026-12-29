@@ -918,7 +918,13 @@ It is. I wish we could hear them. Marty?
 Any better, Art?
 
 [01:49:54] Art Bell:  
-Oh my God, Marty! It's like day and night. Don't ever call me with Bluetooth. Okay. So go ahead. Talk into the phone and speak.
+Oh my God, Marty! It's like day and night. Don't ever call me with Bluetooth.
+
+[01:50:00] Caller 8 (Marty):  
+Um-
+
+[01:50:02] Art Bell:  
+So go ahead. Talk into the phone and speak.
 
 [01:50:06] Caller 8 (Marty):  
 Is that any better?
@@ -1244,10 +1250,10 @@ Now, what really scares me, I think, is the fact that we could be living in a si
 Within, within, within, Jim.
 
 [02:09:08] Caller 12 (Jazmunda):  
-Yeah, yeah.
+Yeah.
 
 [02:09:08] Jim Elvidge:  
-So, why does that scare you?
+Yeah. So, why does that scare you?
 
 [02:09:12] Caller 12 (Jazmunda):  
 I don't know. I just I think it's just scary to think that, well, one that we could be living in a prison, so to speak, and even if we got out of the prison, well, we're still in the prison.
@@ -1331,7 +1337,7 @@ No.
 That'll be another show. We'll do a whole another show on that.
 
 [02:13:25] Jim Elvidge:  
-It was really interesting.
+It was pretty interesting.
 
 [02:13:26] Art Bell:  
 Oh, I had no idea. The things you learn about scientists. Caller, anything else?

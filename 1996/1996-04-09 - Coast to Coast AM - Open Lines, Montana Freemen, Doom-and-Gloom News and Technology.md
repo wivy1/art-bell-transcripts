@@ -993,13 +993,7 @@ I know, but it just sounds so hokey. It's like, come on, Aliens calling up?
 Absolutely.
 
 [01:05:18] Caller 13 (Marshall):  
-Yeah. Okay.
-
-[01:05:19] Art Bell:  
-Yeah.
-
-[01:05:21] Caller 13 (Marshall):  
-Uh huh. I'm sure. Give me a break.
+Yeah. Okay. Yeah. Uh huh. I'm sure. Give me a break.
 
 [01:05:26] Art Bell:  
 Well, one thing about it, though, sir.

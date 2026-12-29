@@ -291,10 +291,10 @@ The thing explodes with millions and millions of little bitty tarantulas.
 Tarantulas?
 
 [00:29:19] Caller 5 (Matt):  
-Yes. Apparently, mommy tarantula goes in and makes a nest in the cactus, and has all the little baby tarantulas. And then when they start,
+Yes. Apparently, mommy tarantula goes in and makes a nest in the cactus, and has all the little baby tarantulas. And then when they start getting ready to come -
 
-[00:29:29] Art Bell:  
-God, can you imagine if that had gone off anywhere near anybody?
+[00:29:28] Art Bell:  
+Oh my God, can you imagine if that had gone off anywhere near anybody?
 
 [00:29:33] Caller 5 (Matt):  
 It would have ruined their whole weekend.
@@ -1711,7 +1711,7 @@ Well, how about this question then, doctor? When you have a subject under hypnos
 Absolutely, we've had many validated cases of people with in utero and birth memories, validated by their parents or others describing the hospital setting, describing the situation. It's amazing. The memories are there, and many people do remember their birth. I haven't found though a difference between a normal birth and a C-section birth.
 
 [02:47:44] Art Bell:  
-Got that? But they -
+Got that. But they, they -
 
 [02:47:46] Brian L. Weiss:  
 They do remember their birth.
@@ -1768,10 +1768,19 @@ And as soon as you wake up, even before you move, even before you move, start go
 Boy, you sure are right about that. And if you don't make those notes, if you don't tap that memory right now, it's gone. Why is that, Doctor?
 
 [02:49:38] Brian L. Weiss:  
-That's just how our brains work. That kind of memory is very fleeting. But I find that the more people go over it in their mind, like and put a title to it, like German castle or something, or and put a title to it, go over it in your mind, and then dictate it right away before you eat, before you go to the bathroom, before anything, dictate it or write it down, and that will train your mind to remember it longer. Also, by the way.
+That's just how our brains work. That kind of memory is very fleeting. But I find that the more people go over it in their mind, like and put a title to it, like German castle or something, or -
+
+[02:49:50] Art Bell:  
+Huh.
+
+[02:49:50] Brian L. Weiss:  
+And put a title to it, go over it in your mind, and then dictate it right away before you eat, before you go to the bathroom, before anything, dictate it or write it down, and that will train your mind to remember it longer. Also, by the way.
 
 [02:50:04] Caller 18 (Karina):  
 Okay. Thank you.
+
+[02:50:05] Brian L. Weiss:  
+Good luck.
 
 [02:50:05] Art Bell:  
 Good luck.

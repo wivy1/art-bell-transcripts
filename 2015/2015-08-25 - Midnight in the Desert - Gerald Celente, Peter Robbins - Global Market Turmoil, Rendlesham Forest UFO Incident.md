@@ -929,13 +929,31 @@ No, I'm set for rough stuff. When you say rough stuff, you mean?
 I mean naming names, saying things about people that are not nice, just true. Documenting everything I say.
 
 [01:21:03] Art Bell:  
-Well, why do we need to do that? I mean, why? Okay, lay it out. Why do we need to?
+Well, all right.
 
-[01:21:08] Peter Robbins:  
-Yes,
+[01:21:04] Peter Robbins:  
+And-
 
-[01:21:09] Art Bell:  
-Why?
+[01:21:04] Art Bell:  
+Why do we need to do that? I mean, why do-
+
+[01:21:06] Peter Robbins:  
+Well-
+
+[01:21:06] Art Bell:  
+Okay.
+
+[01:21:07] Peter Robbins:  
+Yeah.
+
+[01:21:07] Art Bell:  
+Lay it out.
+
+[01:21:07] Peter Robbins:  
+Why do we need to?
+
+[01:21:08] Art Bell:  
+Why, why, yes. Why?
 
 [01:21:09] Peter Robbins:  
 Well, I guess because it's an important truth for me, certainly as somebody that's been involved on and off, but to a great degree on in work on this particular case for 28 years, and you know,

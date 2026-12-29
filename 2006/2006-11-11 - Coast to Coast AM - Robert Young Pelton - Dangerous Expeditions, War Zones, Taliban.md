@@ -114,10 +114,10 @@ When you look at where the enemy was coming from, it wasn't just North Vietnam. 
 Well, you and I can't. I guess can't.
 
 [00:13:18] Caller 1 (Richard):  
-No, it was a.
+No, it was a- It was just a- It was just a-
 
 [00:13:20] Art Bell:  
-You know, we can't fight the war. But the fact of the matter is, what I said was accurate. That we were traumatized by losing that war, and I don't think you can be in denial about that. I don't deny that the war itself was a horrible trauma. So I'm with you on that. But we did suffer a trauma by losing.
+You know, we can't refight the war. But the fact of the matter is, what I said was accurate. That we were traumatized by losing that war, and I don't think you can be in denial about that. I don't deny that the war itself was a horrible trauma. So I'm with you on that. But we did suffer a trauma by losing.
 
 [00:13:39] Caller 1 (Richard):  
 Well, I don't know. I think pulling out was the right thing to do when we did it. Probably a little bit too late. If we pulled out a little bit earlier,
@@ -474,7 +474,7 @@ Oh yeah, compared to today, but it just seems like most wars are just started to
 Yeah, and this one probably-
 
 [00:36:59] Caller 8 (Mary Kay):  
-Winning wars.
+Talking about winning, winning wars, and what does that really mean?
 
 [00:37:00] Art Bell:  
 Yeah, this war probably fits in that category, hon. In other words, you know, the weapons of mass destruction. Despite the emails I'll get, were not there, and we have perhaps reasonable objectives in going into Iraq. I think they are reasonable. We need some sort of base situation there. I think we could stabilize the Middle East ultimately if we have bases there. I think we could prevent Iran from spreading what otherwise it's going to spread. I there's you know and of course the oil. There are a lot of reasons for being there, none of which we stated.

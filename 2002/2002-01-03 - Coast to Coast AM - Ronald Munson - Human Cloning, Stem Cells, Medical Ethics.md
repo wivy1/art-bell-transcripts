@@ -257,7 +257,7 @@ Okay, fine. I'm cutting to the chase here. How do you proceed safely?
 You proceed safely by doing it scientifically, by teaming up with somebody in science and working at some sort.
 
 [00:27:41] Art Bell:  
-All right. All right. Protocol. Yeah. Okay. Well, I've got it. But you don't understand. Proceeding with this at all, under any circumstances, seems to me to be a really dicey, chancy thing to do. Because we, I have no idea what we're doing, and no matter what you say, you don't really either. And maybe it is a matter for science, and maybe it's a matter that should be discovered more, be the right word, cautiously, and proceeded with more cautiously at this level where we're participating with millions of people, millions of people and minds, concentrating on a single thing, or enough of them, so that if this is a force, it's obviously an exceptionally strong force, and any anything at this. It just seems to me scientifically, you don't begin at this level. You begin with smaller groups if you're smart, because I you could just make all kinds of great big tragic errors. And believe me, I've thought a lot about this. West of the Rockies, you're on the air. Hello.
+All right. All right. Protocol. Yeah. Okay. Well, I've, I've got it. But you, you, you don't understand. Proceeding with this at all, under any circumstances, seems to me to be a really dicey, chancy thing to do. Because we, I have no idea what we're doing, and no matter what you say, you don't really either. And maybe it is a matter for science, and maybe it's a matter that should be discovered more, be the right word, cautiously, and proceeded with more cautiously at this level where we're participating with millions of people, millions of people and minds, concentrating on a single thing, or enough of them, so that if this is a force, it's obviously an exceptionally strong force, and any anything at this. It just seems to me scientifically, you don't begin at this level. You begin with smaller groups if you're smart, because I you could just make all kinds of great big tragic errors. And believe me, I've thought a lot about this. West of the Rockies, you're on the air. Hello.
 
 [00:28:57] Caller 3 (Anna):  
 Yeah. Hi. This is Anna from Olympia, Washington.
@@ -296,7 +296,7 @@ Yeah, me too. Me too. But being in the arts is kind of out there, you know.
 Well, it demands a great deal of frontal lobe work.
 
 [00:29:47] Caller 3 (Anna):  
-Yeah, I've also noticed that while playing on the classical musician, while playing the music, that I actually feel the connection in the front with when I'm playing. I thought that was kind of interesting.
+Yeah, I've also noticed that while playing - I'm a classical musician - while playing the music, that I actually feel the connection in the front with when I'm playing. I thought that was kind of interesting.
 
 [00:29:59] Art Bell:  
 What do you play?
@@ -1634,7 +1634,7 @@ Well, we're going to take that little trip. Not to worry. There's nothing that's
 Yes, I can.
 
 [02:10:00] Art Bell:  
-Very good. Stay right there. Is this fascinating for a while? I'm Art Bell.
+Oh, very good. Stay right there. Is this fascinating or what? I'm Art Bell.
 
 [02:12:35] Art Bell:  
 Well, this is a fascinating new science, and it's a rare opportunity for you to ask a man with the credentials of Professor Munson a question about it. That's exactly what we're going to do through this next hour. Stay right where you are.

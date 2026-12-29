@@ -220,7 +220,10 @@ Oh, what a great flick that was on television! But I'm more concerned with reali
 [00:29:35] Jerry Pournelle:  
 Yeah, there are a bunch of them. I used to be on the board of directors of the Lowell Observatory, and we'd get briefings on what they know of out there. It is about every 10 million years something big hits the Earth. It's in that range, and by big I mean big compared to Meteor Crater is small.
 
-[00:29:54] Jerry Pournelle:  
+[00:29:55] Art Bell:  
+Uh-huh.
+
+[00:29:56] Jerry Pournelle:  
 I mean big. I mean like the Gulf of Mexico type big or Hudson's Bay type big.
 
 [00:30:01] Art Bell:  
@@ -525,6 +528,9 @@ Okay.
 
 [00:43:04] Jerry Pournelle:  
 As an artilleryman, and then I used to run the human factors program for Boeing back in the late '50s and early '60s, and then come to California in '64 at the Aerospace Corporation, and went over from there to North America and part of the Apollo program, that sort of thing. So I did a lot of aerospace operations research work, and human factors work-that sort of thing.
+
+[00:43:34] Art Bell:  
+Um-
 
 [00:43:34] Jerry Pournelle:  
 And then I, back in, and then I was deputy mayor of Los Angeles. I was actually executive assistant to the mayor, but it's the same position in Yorty's time in '69, and got out of City Hall and decided to hack with it and try to make a living writing, and have been doing it ever since.
@@ -1581,6 +1587,9 @@ What can you tell us?
 
 [01:35:53] Caller 13 (Enrique):  
 Yeah, well, apparently the news that you got is wrong. They found one supposedly dead in a Sonora dam.
+
+[01:36:00] Art Bell:  
+Oh.
 
 [01:36:00] Caller 13 (Enrique):  
 It apparently drowned there or something.
@@ -2671,8 +2680,11 @@ Oh, the numbers for that. Let's see. Houston, Houston. 740 on the dial.
 [02:26:33] Caller 33 (Dan):  
 Okay, great. Yeah, because I told my friend I'd turn them on to you.
 
+[02:26:36] Art Bell:  
+Uh-huh.
+
 [02:26:36] Caller 33 (Dan):  
-Huh. Also, I was wondering if you had any information on Hale-Bopp for me.
+Um, also, I was wondering if you had any information on Hale-Bopp for me.
 
 [02:26:41] Art Bell:  
 Nothing you want to know.
@@ -3026,7 +3038,10 @@ Hi, Charles.
 Yes. So you're not going to hear any more from this guy that sent the Roswell debris?
 
 [02:42:11] Art Bell:  
-Well, I just read you the last letter I got, and you heard it same as I did. So he's out of it.
+Well, I just read you the last letter I got, and you heard it same as I did.
+
+[02:42:17] Caller 41 (Charles):  
+So he's, he's out of it, huh?
 
 [02:42:19] Art Bell:  
 I read you the letter, sir. I can't tell you any more than that.
@@ -3557,16 +3572,19 @@ Wednesday at 1 a.m.
 Wednesday. Well, I'll be where I'll have to tape it. But listen, one. You know what was interesting? The information I wanted to get was in Doctor Pournelle's. He mentioned the that craft that their his prototype that he's testing.
 
 [03:04:08] Art Bell:  
-Yes.
-
-[03:04:08] Caller 48 (Sampson):  
-Huh.
+Yes, uh-huh.
 
 [03:04:09] Caller 48 (Sampson):  
 They were going to launch that. Is there any info or anything where we can get?
 
 [03:04:13] Art Bell:  
-I'll see what I can find out. All right. Okay, great. And we'll get it on the web page soon as we can. And by the way, the cat, my famous cat screech, is up there as a WAV file for those of you that wanted. It's on the internet. Also, the story I told about the Chevy that should be up there tomorrow. Along with the Chupacabra, the Chupa, the little Chupa creature that you can get. I read a story about that yesterday. That'll be on the internet tomorrow as well. If you have not visited my internet site, it is a wealth of information and fun. If you've got a computer, go to `www.artbell.com`. It's kind of fun. There's a very great deal of stuff up there for you, and stuff that if you like this show, you will be very interested in.
+I'll see what I can find out. All right?
+
+[03:04:15] Caller 48 (Sampson):  
+Okay, great.
+
+[03:04:15] Art Bell:  
+And we'll get it on the web page soon as we can. And by the way, the cat, my famous cat screech, is up there as a WAV file for those of you that wanted. It's on the internet. Also, the story I told about the Chevy that should be up there tomorrow. Along with the Chupacabra, the Chupa, the little Chupa creature that you can get. I read a story about that yesterday. That'll be on the internet tomorrow as well. If you have not visited my internet site, it is a wealth of information and fun. If you've got a computer, go to `www.artbell.com`. It's kind of fun. There's a very great deal of stuff up there for you, and stuff that if you like this show, you will be very interested in.
 
 [03:05:08] Art Bell:  
 `www.artbell.com`. It's easy. First-time caller line, you're on the air.
@@ -3902,7 +3920,13 @@ I don't think he did. I don't know. It sure seems damn funny that there's all th
 Well, now wait a minute. I had a call. I had a call from Mexico, and they say they've got it in the newspaper.
 
 [03:16:12] Caller 53 (Greg):  
-Yeah. Yeah. Huh. Okay. Well, that's about all I had. I was just curious about that.
+Yeah?
+
+[03:16:13] Art Bell:  
+Yeah.
+
+[03:16:13] Caller 53 (Greg):  
+Huh. Okay. Well, that's about all I had. I was just curious about that.
 
 [03:16:19] Art Bell:  
 All right. Well, stay close to home and watch your neck.

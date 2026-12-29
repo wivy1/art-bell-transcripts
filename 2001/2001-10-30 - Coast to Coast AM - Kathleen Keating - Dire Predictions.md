@@ -1703,7 +1703,7 @@ I'd say 10% so far.
 So you're saying 90% are in there.
 
 [01:28:39] Kathleen Keating:  
-In the past year and a half that I've been dealing with it, yes. Maybe people have different results when they try it.
+In the past year and a half that I've been dealing with it, yes. Maybe people have different results when they try it, but that-
 
 [01:28:45] Art Bell:  
 That's a remarkable hit rate.

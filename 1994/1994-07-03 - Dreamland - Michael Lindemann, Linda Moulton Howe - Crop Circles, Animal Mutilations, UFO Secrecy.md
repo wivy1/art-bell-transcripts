@@ -533,8 +533,11 @@ Well, well, after all, Michael, we did swallow the plutonium pill.
 [00:55:55] Michael Lindemann:  
 Yes, that deplorable pill. Quite, quite. It's true, and it may just be that people are so kind of, you know, kind of just generally overwhelmed with the rigors of daily life that they're kind of going to yawn and go, "Oh, yeah, right, aliens, no problem."
 
-[00:56:13] Michael Lindemann:  
-Now, of - of course, it's been - there has been a running supposition in government, and we know this from looking at the Robertson Panel report from 1953, the CIA report about debunking, the Brookings Institute reports that came out of the late '50s and early '60s, reports from NASA and so forth, telling us unequivocally that the government has assumed that there would be some kind of a very unpredictable social disorder if they simply said, "Well, by - you know, by the way, we've got aliens and we can't catch them and we don't know who they are or what they want. Thought you'd want to know." That, that would probably precipitate a disaster which they were unwilling to take a risk on. I understand that. I think they're probably right.
+[00:56:14] Art Bell:  
+I don't think so.
+
+[00:56:15] Michael Lindemann:  
+Now, of course, it's been - there has been a running supposition in government, and we know this from looking at the Robertson Panel report from 1953, the CIA report about debunking, the Brookings Institute reports that came out of the late '50s and early '60s, reports from NASA and so forth, telling us unequivocally that the government has assumed that there would be some kind of a very unpredictable social disorder if they simply said, "Well, by - you know, by the way, we've got aliens and we can't catch them and we don't know who they are or what they want. Thought you'd want to know." That, that would probably precipitate a disaster which they were unwilling to take a risk on. I understand that. I think they're probably right.
 
 But I think, too, we are very different people today than we were then. I think that we're - we now have a generation of adults who grew up with the space age. We have a generation of adults who grew up with fantastic space movies, who've seen all kinds of stuff on Star Trek since it began back in the late '60s. All this kind of thing has changed the picture enormously.
 
@@ -1719,8 +1722,11 @@ Okay.
 [02:10:13] Art Bell:  
 I'm terribly sorry.
 
-[02:10:14] Caller 20 (Mike):  
-Let me just thank you. I'll tell you what: if they want to come to the MUFON meeting at the Bothell Library next, let's see, on July 16th, they can get a copy there.
+[02:10:14] Michael Lindemann:  
+Let me just, let me just thank the gentleman, though.
+
+[02:10:15] Caller 20 (Mike):  
+Well, tell you what: if they want to come to the MUFON meeting at the Bothell Library next, let's see, on July 16th, they can get a copy there.
 
 [02:10:24] Art Bell:  
 That's fine.

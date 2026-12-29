@@ -505,7 +505,13 @@ Oh, yeah. You'll find this a fascinating program.
 You're the only one who does it, and it's fantastic. It really is.
 
 [00:35:04] Art Bell:  
-Appreciate your call, sir. Thank you. And on the first-time caller line, you're on the air. Hello.
+Appreciate your call, sir. Thank you.
+
+[00:35:05] Caller 4 (Frank):  
+Thanks, Art.
+
+[00:35:06] Art Bell:  
+And on the first-time caller line, you're on the air. Hello.
 
 [00:35:09] Caller 5:  
 Hi, Art.
@@ -1950,7 +1956,7 @@ Presently, time travel has been used for looking into the future to see, in term
 Yeah, I'm still trying to figure out what's going to happen with Whitewater. All right, let's go back to phones quickly. On the wild card line, you're on the air with Al Bielek. Hello. Oh,
 
 [02:28:42] Caller 10 (Mike):  
-I think I've got to figure it out, Art. We're going to send Charlie back into time to the Eldridge, hopefully, and meshed into Barret.
+I think I've got to figure it out, Art. We're going to send Charlie back into time to the Eldridge, hopefully enmeshed in the bulkhead.
 
 [02:28:50] Art Bell:  
 Boy, I'll tell you, there's an idea. Welcome to the program. Where are you calling from?

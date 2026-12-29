@@ -1619,7 +1619,7 @@ Yes, we are not in disagreement. Okay. Two points. Remember the Podkletnov exper
 No.
 
 [01:33:43] Richard C. Hoagland:  
-Anti-gravity over spinning superconducting.
+Anti-gravity over spinning superconducting disc?
 
 [01:33:45] Art Bell:  
 Oh yes, of course, yes,
@@ -1750,16 +1750,22 @@ Mm-hmm.
 1130, Placitas, P-L-A-C-I-T-A-S, which in Spanish means little plaza. Placitas, New Mexico, 87043.
 
 [01:39:17] Caller 1 (Jeannie):  
-Okay, what's the name of the town again?
+Okay, what's the name of the town again? It's-
 
 [01:39:19] Richard C. Hoagland:  
-It's Placitas.
+Placitas.
 
 [01:39:20] Caller 1 (Jeannie):  
-Pla C-I-T-A-S. Okay. All right.
+Pla-
 
-[01:39:23] Art Bell:  
-If you're going to Knoxville, WNOX 990 on the dial, 10,000 watts in Knoxville, Tennessee, will take care of you.
+[01:39:21] Richard C. Hoagland:  
+P-L-A-C-I-T-A-S.
+
+[01:39:25] Caller 1 (Jeannie):  
+Okay.
+
+[01:39:26] Art Bell:  
+All right. If you're going to Knoxville, WNOX 990 on the dial, 10,000 watts in Knoxville, Tennessee, will take care of you.
 
 [01:39:36] Caller 1 (Jeannie):  
 Okay, that's a
@@ -1768,7 +1774,13 @@ Okay, that's a
 Yep.
 
 [01:39:37] Caller 1 (Jeannie):  
-990\. Okay, great. All right. And I love your show.
+990\. Okay, great.
+
+[01:39:39] Art Bell:  
+All right.
+
+[01:39:39] Caller 1 (Jeannie):  
+And I love your show, and-
 
 [01:39:40] Art Bell:  
 Thank you.
@@ -1801,10 +1813,10 @@ That's better. Go ahead.
 And I was wondering if earthquake scientists have taken into account the gravitational pull of surrounding planet in their estimates of when or when not an earthquake might come.
 
 [01:40:10] Art Bell:  
-I don't think so. No,
+I don't think so.
 
-[01:40:12] Caller 2:  
-No, no, no, Art, you are forgetting Jim Berkland.
+[01:40:12] Richard C. Hoagland:  
+Oh, no, no, no, no, Art, you are forgetting Jim Berkland.
 
 [01:40:14] Art Bell:  
 Well, no, I'm not. I'm saying that the majority of them would not give any credence to other planets. They might talk about the moon. They might, but even that conventional scientists tend to balk at, so there are a few rebels like Berkland, but most of them, the answer would be no. You've got to admit, Richard.
@@ -1813,10 +1825,10 @@ Well, no, I'm not. I'm saying that the majority of them would not give any crede
 Absolutely.
 
 [01:40:40] Art Bell:  
-No,
+Yeah.
 
-[01:40:41] Richard C. Hoagland:  
-No. The effects we're talking about are not gravitational. They are they're well they're hyperdimensional, because in higher dimensions, which is what the hyper and hyperdimensional refers to, the planets, although in three dimensions are separated by you know millions and billions of miles, in hyper dimensions they're not separated. They are connected. So the forces and the interconnectivity and the effects all produce results in 3D that are not explainable by current theory, which is limited.
+[01:40:40] Richard C. Hoagland:  
+No. No, the effects we're talking about are not gravitational. They are they're well they're hyperdimensional, because in higher dimensions, which is what the hyper and hyperdimensional refers to, the planets, although in three dimensions are separated by you know millions and billions of miles, in hyper dimensions they're not separated. They are connected. So the forces and the interconnectivity and the effects all produce results in 3D that are not explainable by current theory, which is limited.
 
 [01:41:22] Art Bell:  
 Okay, caller.

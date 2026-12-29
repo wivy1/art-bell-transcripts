@@ -2261,7 +2261,19 @@ Yeah, sort of a curiosity. What the hell are you doing? And I tried to explain w
 Well, if you're able to do what you just said, then doesn't it make it at least partly possible that this Yahweh character can do what he says?
 
 [02:03:34] Robert O. Dean:  
-Well, listen, Art. I've seen so damn much in my life that I would never say Yahweh is a nutcase. No, he may be doing exactly what he says he's doing. But I said I'd love to see George out there. You and he and George some night, and if you guys can call one in, then I'll you know I'll come up and shake Yahweh's hand.
+Well, listen, Art. I've seen so damn much in my life that I would never say Yahweh is a nutcase. No, he may be doing exactly what he says he's doing. But as I said, I'd-
+
+[02:03:45] Art Bell:  
+Well -
+
+[02:03:46] Robert O. Dean:  
+I'd love to see George out there. You and he and George some night,
+
+[02:03:49] Art Bell:  
+Hm.
+
+[02:03:50] Robert O. Dean:  
+and if you guys can call one in, then I'll you know I'll come up and shake Yahweh's hand.
 
 [02:03:55] Art Bell:  
 You got it. All right, Robert. First-time caller line. You're on the air with Robert Dean. Good morning.
@@ -2276,7 +2288,7 @@ Oh, quite well.
 Okay, George. Let me tell you. First of all, I'm scared. George has what? Three guest-
 
 [02:04:08] Art Bell:  
-I don't know. George isn't here.
+I don't know. George- George isn't here.
 
 [02:04:11] Caller 5 (Average Caller):  
 Yeah, but he has three guest hosts coming in next week. So that does not mean you are relinquishing the weekends. Is that correct?

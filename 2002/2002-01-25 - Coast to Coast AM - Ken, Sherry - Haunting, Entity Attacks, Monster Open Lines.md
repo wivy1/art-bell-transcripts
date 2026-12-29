@@ -210,7 +210,7 @@ Time to kill.
 Yes. So she rips the cord out of the wall, turning the radio off, walks out of the room, and there's Greg is sitting at the top of the stairs, just white as a ghost, looking at her, and he goes, "I am not sleeping down there by myself. Can I sleep in your room? Because something has just pinned me on the couch."
 
 [00:20:38] Art Bell:  
-Ah, Ken, hold on. We're here at the bottom of the hour. There's more, more to this. He was the last caller last night. You didn't get to hear all of this tonight. You are. I'm Art Bell. This is Coast to Coast AM. Then I bet you can tell.
+Ah, Ken, hold on. We're here at the bottom of the hour. There's more, more to this. He was the last caller last night. You didn't get to hear all of this. Tonight you are. I'm Art Bell. This is Coast to Coast AM. Then I bet you can tell.
 
 [00:22:43] Art Bell:  
 Ken tells me Sherry, his girlfriend, is there and prepared to verify everything you're hearing from Ken right now. I'm Art Bell. Don't move.
@@ -1211,7 +1211,13 @@ Hi, yeah, yeah. Have you talked to any other media about this?
 No, I have not. Other than the one guy that he's wrote four books and he gave me a lot of really good information that's really helped to protect us.
 
 [01:03:29] Art Bell:  
-But you haven't done any other interviews until now. No. Okay. What I want to do is stay in touch with you and Sherry, and I want to know how this comes out. All right.
+But you haven't done any other interviews until now.
+
+[01:03:33] Ken:  
+No.
+
+[01:03:34] Art Bell:  
+Okay. What I want to do is stay in touch with you and Sherry, and I want to know how this comes out. All right.
 
 [01:03:43] Ken:  
 Yes, yes, I would be happy to let you know how it comes out.
@@ -2329,9 +2335,13 @@ Yes, sir.
 And my story is this. I'll try to make it short. Routinely, in a previous house that I was living in, it was a rented house. We had a separate garage from the house, and I would operate a ham shack out of the garage, as well as I had a workbench where I would put together printed circuit boards.
 
 [01:56:38] Art Bell:  
-You're a ham.
+Well, you're a ham. You're a ham.
 
-You're a ham. Yeah. Okay.
+[01:56:39] Caller 9 (Albert):  
+Yeah.
+
+[01:56:40] Art Bell:  
+Okay.
 
 [01:56:41] Caller 9 (Albert):  
 Finally, I spent a lot of evening hours inside that shed, and you know, nothing unusual happened, other than you know, just listening to you on the radio. But one night, I was working on a circuit board, and then all of a sudden, I start hearing like a crunching sound on top of the garage roof.

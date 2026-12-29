@@ -26,10 +26,10 @@ Good. You heard you talking about these experiments, and in today's, I'm calling
 Yes, sir.
 
 [00:24:33] Caller 1:  
-And in the Sun Sentinel, which is the Fort Lauderdale newspaper down here, there was an article this morning that acknowledges the use of toxic weapons on troops during the Cold War testing, as VX, CS, and
+And in the Sun Sentinel, which is the Fort Lauderdale newspaper down here, there was an article this morning that acknowledges the use of toxic weapons on troops during the Cold War testing, such as VX, CS, and CX gas.
 
 [00:24:49] Art Bell:  
-CX gas. Yeah, that's what I was reading about. Yeah.
+Yeah, that's what I was reading about. Yeah.
 
 [00:24:51] Caller 1:  
 Right, and they go ahead and they name it. Was also used in Canada, Great Britain, Florida, Alaska, Hawaii, and Maryland. And it says that some of them were benign substances to mimic what would happen.
@@ -878,10 +878,16 @@ Uh huh. Okay.
 That's it.
 
 [01:08:28] Art Bell:  
-All right. Yeah. Fine. Let's. As incredible as that is, everybody's going to have to decide for themselves. Let us move on to the- let us move on, if we can, now to the whatever occurred in Brazil. I. This is another one. It just went right past me. What happened in Brazil, Doctor? Oh, we just lost him. We lost him. Yeah, we lost him. I hope we're not having a repeat here.
+All right. Yeah. Fine. Let's. As incredible as that is, everybody's going to have to decide for themselves. Let us move on to the- let us move on, if we can, now to the whatever occurred in Brazil. I. This is another one. It just went right past me. What happened in Brazil, Doctor? Oh, we just lost him. Isn't that-
+
+[01:08:49] Whitley Strieber:  
+We lost him?
+
+[01:08:50] Art Bell:  
+Yeah, we lost him. I hope we're not having a repeat here.
 
 [01:08:53] Whitley Strieber:  
-Oh, that disaster with the phone.
+Of that disaster with the phone. I sure hope not.
 
 [01:08:56] Art Bell:  
 Yeah, I know. Every time I try to do something like this, I get something like this every time. I get just to a critical stage, Whitley, in doing a show like this. This exact thing happens, so I'm going to have to try again here. Okay, let's redial Dr. Leir and see if we can get through.
@@ -941,7 +947,7 @@ These were colleagues, in other words, these were medical people just like yours
 That's correct. I'm not saying they're doctors or nurses or technicians or whatever.
 
 [01:12:04] Art Bell:  
-Would you care to say in what way they were intimidated? I think that might be important.
+That's fine. Would you care to say in what way they were intimidated? I think that might be important.
 
 [01:12:08] Roger Leir:  
 Well,
@@ -1631,10 +1637,28 @@ Remember,
 Yes.
 
 [02:11:22] Whitley Strieber:  
-Now, what? And here we are again. Here we are back again. Bill Hamilton, Roger Leir have never talked to each other about this at all. These two communications come from two totally different directions, and they're the same. That's what this program is about.
+Now, what?
+
+[02:11:24] Art Bell:  
+And here we are again. Same place.
+
+[02:11:25] Whitley Strieber:  
+Yeah. Here we are back again. Bill Hamilton, Roger Leir have never talked to each other about this at all. These two communications come from two totally different directions, and they're the same.
+
+[02:11:38] Art Bell:  
+Yeah, they sure-
+
+[02:11:38] Whitley Strieber:  
+That's what this program is about.
 
 [02:11:40] Art Bell:  
-They sure are, and obviously, yeah. Oh God! All right, I'm sorry. Yeah, yeah. He had to point that out, although not to me, Bill. Yes, are separated from our spiritual nature. Yeah, nature.
+They sure are, and obviously, yeah. Oh God! All right, I'm sorry. Yeah, yeah. He had to point that out, although not to me, Bill. Yes, are separated from our spiritual selves.
+
+[02:11:52] Bill Hamilton:  
+Nature.
+
+[02:11:53] Art Bell:  
+Yeah, nature.
 
 [02:11:54] Bill Hamilton:  
 He was searching for something lost, not being driven by something gained, like a mutation. I had only really heard about the so-called Orion beings. This has to do with another. He's now referring to another group that we call Nordics, who are another branch that diverged off. He only inferred their existence and called, I presume, them as the brothers. But spoke to me of the catastrophe that led to his people's existence. See now, the catastrophe he talks about is a catastrophe that still awaits us in our future.

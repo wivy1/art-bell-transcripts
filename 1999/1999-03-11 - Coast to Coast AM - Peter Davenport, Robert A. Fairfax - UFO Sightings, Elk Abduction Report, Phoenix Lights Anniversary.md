@@ -550,7 +550,7 @@ Now this is a pretty wild story, folks. Let's go back to the beginning. How many
 14.
 
 [00:45:46] Peter Davenport:  
-14 witnesses,
+14 witnesses, Art.
 
 [00:45:47] Art Bell:  
 14 witnesses.
@@ -1689,8 +1689,17 @@ Courier.
 [01:51:46] Art Bell:  
 No, but I'm talking about national.
 
-[01:51:48] Art Bell:  
-National news. There was nothing until three months later, and then it came all at once. Now you can only puzzle about why.
+[01:51:48] Peter Davenport:  
+National news, there was nothing.
+
+[01:51:50] Art Bell:  
+Until three months later, and then it came all at once.
+
+[01:51:53] Peter Davenport:  
+Yeah.
+
+[01:51:53] Art Bell:  
+Now you can only puzzle about why.
 
 [01:51:55] Peter Davenport:  
 Yeah, two weeks ago, one of the slides I showed during my presentation at the UFO Congress, and the bulk of my presentation was on the Phoenix case, is my telephone bill that clearly shows my calls to Luke Air Force Base that night.
@@ -1890,7 +1899,7 @@ That's kind of like women in a lot of ways, actually.
 Art, I missed last week during the UFO special on the Learning Channel, I believe it was.
 
 [02:09:54] Art Bell:  
-Yes,
+Yes, uh-huh.
 
 [02:09:54] Caller 7 (Gerald):  
 I came in at the end of in Brazil. Three girls were talking about seeing a alien, so they described it.
@@ -2259,7 +2268,13 @@ Well, Peter, I guess you could do open lines, but it's not exactly a subject tha
 Yeah. Well, I just wanted to see if they actually done an autopsy on the elk that they found.
 
 [02:27:39] Art Bell:  
-Answer no. No. They didn't. But can you imagine an elk on the forest floor for nine days without being touched by predators? No way.
+Answer: no.
+
+[02:27:40] Caller 13:  
+No?
+
+[02:27:41] Art Bell:  
+They didn't. But can you imagine an elk on the forest floor for nine days without being touched by predators? No way.
 
 [02:27:51] Caller 13:  
 Actually, I used to work in a slaughterhouse, so I know exactly what it would be like. We've had some pretty nasty stuff go through there. Anyway, another thing is potential theory. What if they were supposedly abducting our animals to try and somehow create an alternative food source for themselves on their own planet? I mean, what happens if their source of food doesn't grow say as quick as ours? Because I mean, within a year to two years, you have a full-grown animal.
@@ -3068,10 +3083,16 @@ That kind of thing.
 We're really much more integrated than that, and we go through a series of life changes, living and dying, passing from one world to the next, and we do have things in the world where we're going, which we have left there from before, and we can create things from what we know from this world, when we go from this world into the next world, we don't go naked. We go clothed. We have things in our pockets.
 
 [03:05:22] Art Bell:  
-What kind of clothes? I mean, whatever. Brown surf clothes, or
+What kind of clothes? I mean,
+
+[03:05:24] Caller 23 (David):  
+Whatever we-
+
+[03:05:24] Art Bell:  
+Brown surf clothes, or
 
 [03:05:25] Caller 23 (David):  
-Whatever seems logical.
+Whatever seems logical to us.
 
 [03:05:27] Art Bell:  
 Fur coats for women and suits for men.

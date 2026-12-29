@@ -117,7 +117,7 @@ I guess you've heard the news about the possibility or even probability that pol
 Yep. And we're going to talk to Harry about that. We're going to talk to Harry too about how it is that, in a lot of ways, some of those early weird things about how the people were being treated in- during Katrina are still in effect today and still may be at work in how they're treated as a result of BP and the oil spill in the Gulf. We'll talk about that tomorrow in the first hour.
 
 [00:22:14] Art Bell:  
-You know, Ian, I think people should listen because it'll give you an idea of how quickly society can degenerate to virtually an animal state. And if the economy were to really go south, in well, listen tomorrow night.
+You know, Ian, I think people should listen because it'll give you an idea of how quickly society can degenerate to virtually an animal state. And if the economy were to really go south, Ian, well, listen tomorrow night.
 
 [00:22:28] Ian Punnett:  
 Okay. Thanks.
@@ -230,13 +230,13 @@ That's exactly right. So, either the Point Township Police have something else t
 Well, of course, murder cases stay open forever, virtually
 
 [00:33:40] Butch Witkowski:  
-Right,
+Right, exactly.
 
 [00:33:40] Art Bell:  
-Exactly until somebody's caught, right?
+Until somebody's caught, right?
 
 [00:33:42] Butch Witkowski:  
-Yes, and in this case, we don't know that's a fact. I mean, this case is like one of those conundrums wrapped up in an enigma, you know, in a mystery. So much stuff comes forward, and then when you check it out, it's non-existent.
+Right. Yes, and in this case, we don't know that's a fact. I mean, this case is like one of those conundrums wrapped up in an enigma, you know, in a mystery. So much stuff comes forward, and then when you check it out, it's non-existent.
 
 [00:34:01] Art Bell:  
 Okay, let me take you in another direction for a second. I want to know in the United States or in the world, if you have the figures, I know that thousands and tens of thousands of people, I guess, disappear every year. They just disappear. Now, obviously, some run away to South America or some island or something in the Pacific or whatever. Obviously, even perhaps a large percentage, but lot of people just disappear and they're never ever heard from again. What kind of numbers are we talking about?
@@ -745,10 +745,10 @@ When do you think this deal was done?
 '50s, early '50s.
 
 [01:33:43] Art Bell:  
-'50s. And
+The '50s.
 
 [01:33:46] Butch Witkowski:  
-For them to come forward now and say, you know, that's like people with disclosure ask me all the time, when is there going to be disclosure? That's never going to happen. Do you realize what the government would have to admit to?
+And for them to come forward now and say, you know, that's like people with disclosure ask me all the time, when is there going to be disclosure? That's never going to happen. Do you realize what the government would have to admit to?
 
 [01:33:58] Art Bell:  
 Yes, I do.
@@ -1124,10 +1124,16 @@ And that's exactly what happens with a lot of that. The fallen angels. It almost
 It's human nature.
 
 [02:12:27] Butch Witkowski:  
-Yeah, and it's just human nature. I mean, they go one way or the other. They either blame the churches and denominations for something they've done in the past, and God knows, you know, that Catholics we've killed more people than Cecil B. DeMille in the name of religion, and the same thing with aliens, you know. It's just the belief system, and it's like I just I always try to tell people, you know, try to read as much as you can. There's enough good information out there to you know set your mind in a proportion where you know you can at least tell the difference between an alien and a fallen angel or nephilim or giants or you know whatever they're going to bring up next week. But
+Yeah, and it's just human nature. I mean, they go one way or the other. They either blame the churches and denominations for something they've done in the past, and God knows, you know, that Catholics we've killed more people than Cecil B. DeMille in the name of religion, and the same thing with aliens, you know. It's just the belief system, and it's like I just I always try to tell people, you know, try to read as much as you can. There's enough good information out there to you know set your mind in a proportion where you know you can at least tell the difference between an alien and a fallen angel or nephilim or giants or you know whatever they're going to bring up next week.
+
+[02:13:09] Art Bell:  
+Mm-hmm.
+
+[02:13:10] Butch Witkowski:  
+But-
 
 [02:13:10] Art Bell:  
-All right, well
+All right, well, I-
 
 [02:13:11] Butch Witkowski:  
 I'm going to stick with the aliens.
@@ -1373,19 +1379,19 @@ And how does one, in your position, separate the two?
 Well, there are a few things like the boxer shorts. I mean, when I first heard that, you know, I just went, "Oh my God, where are we going with this?" But when I thought about it, you know, and also people, let's say, they never had sleep paralysis, so they never had any problem sleeping. But every now and then, they have to. It's like they're trying. They have to fight to get out of bed. There's like something holding them down. They can't. They actually flail where they hurt themselves, or after that's over, they find a mark on their body that wasn't there when they went to bed, and that's a good indication that that person has been abducted or the abduction proceeded but didn't get as far as it was supposed to. And then you have the person that has sleep paralysis, you know, and they tell you they need the thing to breathe at night because you know they stop breathing, and then that's a physical ailment. And but they everything, it just seems like everything that happens at night is an abduction. And people have been abducted in broad daylight. I mean, there's a case of a guy in I believe it was, no, it wasn't Kentucky. I think it was Tennessee where he was talking to his wife in another room, and she stopped talking, and he kept talking, and he finally walked in, and she was gone. And an hour later, she showed up out at their barn, just standing there. And he said, "Where were you?" You know, and she says, "Well, I was out here." And he said, "No, you weren't. You were in there." And she went under regression, and she's been abducted since she was the age of five, and she was now 45.
 
 [02:35:16] Art Bell:  
-Wow, Terry in Topeka, Kansas. You're on the air. Not a lot of time.
-
-[02:35:20] Butch Witkowski:  
-Hello.
+Wow, Terry in Topeka, Kansas. You're on the air. Not a lot of time. Hello.
 
 [02:35:21] Caller 17 (Terry):  
 Hi, Art and Butch.
 
 [02:35:22] Art Bell:  
-Hi,
+Hi.
+
+[02:35:23] Butch Witkowski:  
+Hi.
 
 [02:35:23] Caller 17 (Terry):  
-Terry in Topeka, and I just wanted to share an abduction experience with you that I had.
+This is Terry in Topeka, and I just wanted to share an abduction experience with you that I had.
 
 [02:35:29] Art Bell:  
 Okay.

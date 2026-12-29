@@ -404,7 +404,19 @@ So when did it finally occur to you? Oh, that's who he is.
 The voice. The minute I start searching for the dial, in my car, the light's broken on the radio, so I got to search pretty hard. So the voice was very distinctive, and feel like I know you.
 
 [00:48:09] Art Bell:  
-Wonderful. Okay, well that'll make the interview maybe all the easier. Yeah. This is really some book that you've written here, Son of a Grifter.
+Wonderful. Okay, well that'll make the interview maybe all the easier.
+
+[00:48:13] Kent Walker:  
+Yeah.
+
+[00:48:14] Art Bell:  
+This is really some book that you've written here,
+
+[00:48:17] Kent Walker:  
+Thank you.
+
+[00:48:17] Art Bell:  
+Son of a Grifter.
 
 [00:48:18] Kent Walker:  
 Yeah.
@@ -2324,7 +2336,13 @@ Or email. Now, be very careful about that.
 I will. I will reserve that one right now. I think.
 
 [02:42:42] Art Bell:  
-Okay. Yeah, I would. I would too. Yeah. You'll get email until the cows come home. I do. First-time caller line. You're on the air with Kent Walker. Hello.
+Okay. Yeah, I would. I would too.
+
+[02:42:44] Kent Walker:  
+Yeah.
+
+[02:42:44] Art Bell:  
+You'll get email until the cows come home. I do. First-time caller line. You're on the air with Kent Walker. Hello.
 
 [02:42:50] Caller 12 (Stan):  
 Good morning, Art. This is Stan. I'm calling from Memphis, WREC.

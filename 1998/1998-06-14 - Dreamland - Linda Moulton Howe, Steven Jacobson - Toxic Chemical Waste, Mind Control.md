@@ -1226,7 +1226,13 @@ Shocking people?
 Yeah. Ah, electric shocks.
 
 [01:50:40] Art Bell:  
-Electric shocks. Yes. How would the government be shocking people, ma'am?
+Electric shocks. Yes.
+
+[01:50:42] Caller 5:  
+Yes.
+
+[01:50:42] Art Bell:  
+How would the government be shocking people, ma'am?
 
 [01:50:45] Caller 5:  
 The grays are putting these things in the people's ah.

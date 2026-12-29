@@ -837,7 +837,13 @@ Ah, yeah.
 Yeah, that's pretty interesting. I was wondering if you ever caught any of that *Arthur C. Clarke's Mysterious World*.
 
 [01:01:02] Art Bell:  
-No, but what comes to mind is *Close Encounters of the Third Kind*. Do you remember the beginning of that movie? Do you remember when they were out in the? I think it was the Negev Desert, wasn't it? And there were all these World War II vintage airplanes out the desert. Yeah. Remember that?
+No, but what comes to mind is *Close Encounters of the Third Kind*. Do you remember the beginning of that movie? Do you remember when they were out in the? I think it was the Negev Desert, wasn't it? And there were all these World War II vintage airplanes out the desert.
+
+[01:01:18] Caller 11 (Darren):  
+Yeah.
+
+[01:01:19] Art Bell:  
+Remember that?
 
 [01:01:19] Caller 11 (Darren):  
 Yeah.
@@ -3408,13 +3414,19 @@ I don't know. I thought it was.
 No, it isn't.
 
 [02:19:40] Caller 51:  
-I could see like four silver structures. Kind of look like buildings from an airplane, like those metal ones you see on a farm. Yeah.
+I could see like four silver structures. Kind of look like buildings from an airplane, like those metal ones you see on a farm.
 
-[02:19:48] Art Bell:  
-Hangars.
+[02:19:47] Art Bell:  
+Yeah, hangars.
 
 [02:19:48] Caller 51:  
-Yeah. Hangars. What are those? Do you know or is?
+Yeah.
+
+[02:19:48] Art Bell:  
+Hangars, yeah.
+
+[02:19:49] Caller 51:  
+Yeah. What are those? Do you know or is?
 
 [02:19:50] Art Bell:  
 Yeah, they're UFO hangars.
@@ -4872,7 +4884,13 @@ Is there a way that I could find out from you how to find him? He's in Kansas Ci
 Outside Kansas City.
 
 [03:06:11] Caller 73 (Andy):  
-Okay, well it's about five hours from here, I think. Something like that. You know, I got a pretty good camera. I'd really like to talk to this guy myself, get some schematics or something.
+Okay, well it's about five hours from here, I think. Something like that.
+
+[03:06:13] Art Bell:  
+Mm-hmm.
+
+[03:06:14] Caller 73 (Andy):  
+You know, I got a pretty good camera. I'd really like to talk to this guy myself, get some schematics or something.
 
 [03:06:21] Art Bell:  
 You mean the time machine?

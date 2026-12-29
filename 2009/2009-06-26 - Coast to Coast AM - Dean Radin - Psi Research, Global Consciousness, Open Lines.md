@@ -184,7 +184,7 @@ Yes, sir.
 Well, I don't know. This may be something they were talking about on a prior show that I wasn't part of. I don't recall having talked about ghost cars.
 
 [00:34:10] Caller 4 (Gabriel):  
-Oh, I do apologize. I did. I thought this was wild card line or a wild card.
+Oh, I do apologize. I did. I thought this was wild card line or a wild card call.
 
 [00:34:16] Art Bell:  
 No, it's west of the Rockies.
@@ -1071,7 +1071,7 @@ Yeah,
 That's really weird.
 
 [02:26:26] Caller 11 (Laurie):  
-I've been on a major search to find out how is that possible. It is my voice saying "Hello, Sadie." It's still on my answering machine. I even put it on my sixteen-track recorder. I'm a musician, so I don't know how or why I'm looking for an answer.
+I've been on a major search to find out how is that possible. It is my voice saying "Hello, Sadie." It's still on my answering machine. I even put it on my sixteen-track recorder. I'm a musician, so I don't know how or why. I'm looking for an answer.
 
 [02:26:48] Art Bell:  
 Boy, I'm afraid I can't even begin to give it to you, and I doubt Dean can either. But it's that is fascinating, Dean?

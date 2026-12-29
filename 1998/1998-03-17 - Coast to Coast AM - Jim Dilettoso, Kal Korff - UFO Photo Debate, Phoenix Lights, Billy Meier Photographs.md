@@ -194,10 +194,10 @@ If Bruce is willing to get information, all right, all right, hold it, gentlemen
 Yeah, the testing that was done back then, and I know that you had gone to Ground Saucer Watch and that they had done testing for you. That did their testing, and we didn't find the same results, but it was interesting to me that you were able to find that you were able to find threads of information about inaccuracies in testing at that we had done at U.S. Geological Survey and a variety of places that we published where we went. That you alone were able to find flaws that determined that these were small models because we used, we were interested. We all had spiritual and metaphysical situation where we had evidence of something that gave us even a fraction of a clue about the we were living, but that was terrific, and we should pursue it. So when I read your report, this was we went to those sources and investigated them ourselves, and I just didn't find what you were claiming that you had found, and in fact I found that the non-disclosure agreements that we had, we're not we. Remember, I was second tier. That the Elders and Stevens had had people sign, agreeing that they would not talk to anyone about the fact that we had penetrated their facility. Still talking.
 
 [00:22:20] Kal Korff:  
-Okay,
+Okay, sorry.
 
 [00:22:21] Jim Dilettoso:  
-Sorry you. That the I had a problem. Gun two, as an outside objective third person, results did not match yours alone. In at least two, I have a nineteen twenty-year-old IQ two hundred by his own admission. Person Kal Korff, who that leaders in the image processing field had not discovered. Maybe we should take a look at that.
+You. That the I had a problem. Gun two, as an outside objective third person, results did not match yours alone. In at least two, I have a nineteen twenty-year-old IQ two hundred by his own admission. Person Kal Korff, who that leaders in the image processing field had not discovered. Maybe we should take a look at that.
 
 [00:22:51] Kal Korff:  
 Because I never GSW never did any testing for me. They had done it years ago, and in my original Meier expose, I simply quoted an analysis they did. He's mentioned before. The whole reason I started from scratch was to try to rectify all the discrepancies and all the claims. There were parts of GSW's analysis that I could not duplicate, So I started over. Went to Switzerland. You've never been there, Jim. And in order to analyze photos properly, you must go to the locations where the photos were taken and take proper measurements. You've never done that.
@@ -992,10 +992,10 @@ I had posted a internet open mail, which was to you and the public, saying that 
 Okay. So what you said was you were very disappointed. You've twisted the facts. I have a copy of your email. That is not what you said.
 
 [01:26:22] Kal Korff:  
-What did I?
+What did I say? Why don't you read-
 
 [01:26:22] Peter Davenport:  
-You said you were very. Gribble had done a better job. That's what the email says.
+You said that you were very- Gribble had done a better job. That's what the email says.
 
 [01:26:26] Kal Korff:  
 Peter, why don't you read instead of just a selective part? Why don't you read the part?
@@ -1396,14 +1396,14 @@ Thank you. When I got that documentation, I was shocked and hurt to find out tha
 [01:41:45] Jim Dilettoso:  
 Well, you have made up stories earlier. Radio stations may be concerned about that.
 
-[01:41:49] Kal Korff:  
-Jim, please don't interrupt me. Okay. Okay.
+[01:41:47] Kal Korff:  
+Jim, Jim. Jim, please don't interrupt me, okay?
 
-[01:41:53] Art Bell:  
-All right.
+[01:41:52] Jim Dilettoso:  
+Okay.
 
 [01:41:53] Kal Korff:  
-So they write you back, and they essentially said that roughly that know they were going to put me on anyway, and then they started asking you questions about did you or didn't you have a PhD or claim that you had one from McGill University, etc., etc. I did, and as I noted, Jim, please don't interrupt. And as I noted, as far as I know, and maybe you have, but as far as I know, you didn't respond and didn't even supply proof about the issue of you know claiming you had a PhD from McGill when the truth is you didn't. We've been over that on other shows like MSNBC where you finally admitted only because I kept asking you that that statement wasn't true. And it's nothing personal, Jim, but here's the issue: I've made mistakes, but I have never gone around and said I have a PhD When I don't, and if anybody says that, it doesn't matter who they are. It hurts the credibility of the field of ufology.
+All right. So they write you back, and they essentially said that roughly that know they were going to put me on anyway, and then they started asking you questions about did you or didn't you have a PhD or claim that you had one from McGill University, etc., etc. I did, and as I noted, Jim, please don't interrupt. And as I noted, as far as I know, and maybe you have, but as far as I know, you didn't respond and didn't even supply proof about the issue of you know claiming you had a PhD from McGill when the truth is you didn't. We've been over that on other shows like MSNBC where you finally admitted only because I kept asking you that that statement wasn't true. And it's nothing personal, Jim, but here's the issue: I've made mistakes, but I have never gone around and said I have a PhD When I don't, and if anybody says that, it doesn't matter who they are. It hurts the credibility of the field of ufology.
 
 [01:42:52] Art Bell:  
 All right. In fact, your in fact your words, Kal. Let me read you your own words again from this same letter that you have told us you wrote. I care very much, you say, about the credibility of ufology. That's why, as an objective researcher, I call it as it is. Jim Dilettoso is a voting fraud and con artist. Case closed. His photo analyses are not scientific, and now they have been disproven yet again for the umpteenth time for nearly 20 years now. People are finally waking up to this fact. I am on other things, and it goes on from there. But clearly, clearly, you called him a fraud and a con artist. Are those your words?
@@ -1730,10 +1730,10 @@ Well, Tony Ortega told me things about what he had been presented with to invest
 Well, we don't have a group, Jim. We don't have a group.
 
 [02:00:34] Jim Dilettoso:  
-Okay. You have a group.
+Okay.
 
-[02:00:36] Jeff Erskine:  
-We don't.
+[02:00:35] Jeff Erskine:  
+You have a group. We don't.
 
 [02:00:37] Kal Korff:  
 Why? Why is it that my words are being gone over in minutia? How come nobody's asking the question about why somebody says they have a PhD and names a university, and it turns out that's not true.
@@ -1898,10 +1898,10 @@ Finish.
 Okay. Why doesn't Jim or you quote what Ortega said so we all know? Because I don't have the article here.
 
 [02:08:20] Jim Dilettoso:  
-Of course, and
+Course, we're only online here to quote you.
 
 [02:08:22] Kal Korff:  
-Let me finish, please. Let me finish, please. Let me finish. And why doesn't Jim produce a tape recording of Geordie Hormel? If information came out after the Ortega, then the newspaper stories can find it as readily available. Wait, wait. Can I finish, please? Thank you, please. If new information came out, because I don't know if Geordie Hormel did what Jim said or if Jim's telling the truth, I don't know. But if it came out after that article, then the point is still valid because it can only be valid up to the date of the written statement. Why don't you quote what Ortega wrote? It's his story. I just basically paraphrased it, and I am telling you the truth when I say that it does hurt that this type of story is written, no matter who it's about.
+And let me finish, please. Let me finish, please. Let me finish. And why doesn't Jim produce a tape recording of Geordie Hormel? If information came out after the Ortega, then the newspaper stories can find it as readily available. Wait, wait. Can I finish, please? Thank you, please. If new information came out, because I don't know if Geordie Hormel did what Jim said or if Jim's telling the truth, I don't know. But if it came out after that article, then the point is still valid because it can only be valid up to the date of the written statement. Why don't you quote what Ortega wrote? It's his story. I just basically paraphrased it, and I am telling you the truth when I say that it does hurt that this type of story is written, no matter who it's about.
 
 [02:09:11] Jim Dilettoso:  
 Mr. Korff, did you not contribute to the adjectives that allowed this story to be written? And are you not in collusion with Mr. Kiviat right now? That this radio show that we are doing proves that there is a controversy, so that Mr. Kiviat can sell a television show to Fox based on yours and my's controversy.
@@ -2687,7 +2687,19 @@ That's true.
 Of course, that is true. Okay, Kal, do you remember one of your staff named Franco?
 
 [02:46:50] Kal Korff:  
-What? Franco? Who? Well, who? Are you making up another name now? Who are you talking about?
+What?
+
+[02:46:52] Jim Dilettoso:  
+Franco.
+
+[02:46:52] Kal Korff:  
+Franco who?
+
+[02:46:54] Jim Dilettoso:  
+Well-
+
+[02:46:55] Kal Korff:  
+Who? Are you making up another name now? Who are you talking about?
 
 [02:47:00] Art Bell:  
 What is the? Rather than trying to come up with a last name, we don't need to. What? What? What point are you trying to make, Jim?

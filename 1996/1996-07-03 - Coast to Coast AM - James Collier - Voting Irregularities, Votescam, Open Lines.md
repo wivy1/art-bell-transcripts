@@ -220,13 +220,13 @@ Stealing them all, and then went up to Broward County and stole them all. Went u
 Well, what did you do? Walk in like the burglars at Watergate and rifle drawers and safes, or how'd you get them?
 
 [00:16:50] James Collier:  
-We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the Organized Crime Bureau, and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
+We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the Organized Crime Bureau, and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper.
 
 [00:17:43] Art Bell:  
-And
+Hmm.
 
 [00:17:44] James Collier:  
-He's and no and no indentations, no busted pencil leads, no points, no mountains on the paper. And paper is fiber. If you look at paper, it looks like you know it's all knitted fiber.
+And he- and no and no indentations, no busted pencil leads, no points, no mountains on the paper. And paper is fiber. If you look at paper, it looks like you know it's all knitted fiber.
 
 [00:17:55] Art Bell:  
 That's right. And
@@ -799,18 +799,18 @@ All right.
 Back in this all started. We we digging for investigative reporting is mainly paper trail. If you don't have it, you don't really have much. So we dug into the documents of this case, and in the Library of Congress, we found several documents. One was an election administration report put out by Richard Smolka of American University, and the other was a report by the American Air Force Staff Command College. And what they said was that back in 1964, after Kennedy was assassinated, the TV networks and the AP, UPI, and Washington Post, New York Times all got together with the United States Senate and Congress, and the FBI and the CIA, and they made a deal. And they said, "We will not contradict the Warren Commission report," and And this statement I'm giving you, I got from David L. Wolper, who does all the documentaries,
 
 [00:48:04] Art Bell:  
-Until
+Mm-hmm.
 
-[00:48:06] James Collier:  
-1995\. Well, that was wrong. According, Wolper told me 95, but it's past that. So, will not contradict that Lee Harvey Oswald was the lone gunman. But we want the right to count the vote in America. And so they formed. They got it, and they formed a pool called News Election Services, NES, and it's a network pool. So when you see Brokaw, Rather, and Jennings go on the air saying we're the first with the most at 701, and the president's Clinton, and they're not. They're all getting it from the same tote board at three at 225 West 34th Street, New York City, just like the Miami thing that I explained in the first hour, League of Women Voters out calling back numbers, their computer same game. The pilot project is now national, and so and their computers tie into every mainframe computer in every county in America that counts the vote downtown by computer, and it can change those numbers in counties across America at will, and is tied into every Secretary of State's office mainframe computer, and can register the vote.
+[00:48:05] James Collier:  
+Until 1995. Well, that was wrong. According, Wolper told me 95, but it's past that. So, will not contradict that Lee Harvey Oswald was the lone gunman. But we want the right to count the vote in America. And so they formed. They got it, and they formed a pool called News Election Services, NES, and it's a network pool. So when you see Brokaw, Rather, and Jennings go on the air saying we're the first with the most at 701, and the president's Clinton, and they're not. They're all getting it from the same tote board at three at 225 West 34th Street, New York City, just like the Miami thing that I explained in the first hour, League of Women Voters out calling back numbers, their computer same game. The pilot project is now national, and so and their computers tie into every mainframe computer in every county in America that counts the vote downtown by computer, and it can change those numbers in counties across America at will, and is tied into every Secretary of State's office mainframe computer, and can register the vote.
 
 So the news media has total control of the vote, and I just found out from an investigator in Polk County, Florida, that there's a company called AIS, American Information Systems. Now, what we also discovered was that companies? They're a private companies, and I have an open letter to Ross Perot in the book telling him about this, and he's gotten it from many people, believe me. Is saying that these companies go and run the elections for the election supervisors around America because they don't know how to the election people don't know how to run the computers, and they come in for thousands of taxpayers dollars unbeknownst to the taxpayer without public bid, and they run these elections on every election hundreds of thousands of dollars per election.
 
 [00:50:01] Art Bell:  
-All right, James, I've got a fact here. It says when 10,000 people show up for Pat Buchanan's rally and a couple dozen show up for Dole, who do you really think is the front runner? So yeah,
+All right, James, I've got a fact here. It says when 10,000 people show up for Pat Buchanan's rally and a couple dozen show up for Dole, who do you really think is the front runner? So-
 
 [00:50:11] James Collier:  
-Well wait, we'll get to that.
+Yeah, well wait, we'll get to that. Pat-
 
 [00:50:12] Art Bell:  
 Well, we've got to because we don't have a lot of time, and I've got a lot of people that want to get on the air here.
@@ -819,10 +819,10 @@ Well, we've got to because we don't have a lot of time, and I've got a lot of pe
 Okay.
 
 [00:50:17] Art Bell:  
-So. Yeah,
+So, um-
 
 [00:50:18] James Collier:  
-Pat.
+Yeah, Pat.
 
 [00:50:19] Art Bell:  
 Yeah, Pat. What happened in the primary?
@@ -2392,19 +2392,13 @@ Hi, Art, and James. I'm calling you from Omaha.
 Yes, sir.
 
 [01:48:39] Caller 19:  
-And I wanted to. You know, the
+And I wanted to ask-
 
 [01:48:40] James Collier:  
-Omaha World Telegram is that the paper
+You know the Omaha World Telegram, is that the paper there?
 
 [01:48:42] Caller 19:  
-There?
-
-[01:48:43] James Collier:  
-Omaha World
-
-[01:48:43] Caller 19:  
-Herald.
+Omaha World Herald.
 
 [01:48:44] James Collier:  
 Herald. They own, they control the voting machines in 519 counties in America.
@@ -2841,7 +2835,19 @@ Hey, I'm sorry I missed Jim Gillespie last hour, but unlike Charlie Liberal in R
 I assume you're referring to James Collier.
 
 [02:13:30] Caller 25 (Harry):  
-Oh, Collier. Does that Gillespie? Okay. Anyway, the Votescam author.
+Oh, Collier. Does that Gillespie? Okay.
+
+[02:13:32] Art Bell:  
+Yeah.
+
+[02:13:32] Caller 25 (Harry):  
+Anyway, the Votescam
+
+[02:13:34] Art Bell:  
+Yes.
+
+[02:13:34] Caller 25 (Harry):  
+author.
 
 [02:13:35] Art Bell:  
 Right.
@@ -3723,16 +3729,22 @@ Yep.
 I got out there at 10 minutes. I live in Stockton. I got out there 10 minutes to 4. All I seen was the white streak.
 
 [02:46:33] Art Bell:  
-Oh,
+Oh, too bad.
 
 [02:46:34] Caller 35 (Ron):  
-See that. Came back in the house, put my headset back on, and turned the TV on. And you know that thing was already in Florida.
+Came back in the house, put my headset back on, and turned the TV on. And you know that thing was already in Florida.
 
 [02:46:40] Art Bell:  
 Oh yeah.
 
 [02:46:40] Caller 35 (Ron):  
-Landing. Well, it moves right along. Oh boy, it must because that was pretty fast.
+Landing?
+
+[02:46:41] Art Bell:  
+Well, it moves right along.
+
+[02:46:42] Caller 35 (Ron):  
+Oh boy, it must because that was pretty fast.
 
 [02:46:45] Art Bell:  
 Yep.
@@ -4552,10 +4564,10 @@ A skunk barrier, yes.
 Mm-hmm. But it
 
 [03:13:56] Art Bell:  
-Put up several of those myself. But
+Put up several of those myself.
 
-[03:13:58] Caller 47:  
-To keep the rabbits out, of course. And I looked up, and there was this little kitty hanging over the barrier.
+[03:13:59] Caller 47:  
+But to keep the rabbits out, of course. And I looked up, and there was this little kitty hanging over the barrier.
 
 [03:14:06] Art Bell:  
 Hanging over the barrier.

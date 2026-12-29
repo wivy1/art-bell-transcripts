@@ -188,19 +188,25 @@ Well, first off, in The Thing, what you have is a virtual reproduction of the Ro
 True.
 
 [00:13:47] Bruce Rux:  
-This is a movie, remember, that was made by Howard Hawks, who was synonymous with the defense industry back then. You have a saucer that has skidded to a location. It's left a skid mark. That's how it's identified and how it's found. The saucer is completely destroyed, but they recover the occupant. The occupant is, for all practical intents and purposes, a robot. It's bulletproof, blastproof, bladeproof, bombproof, and they finally get rid of it by electricity. Right. It's overload it. You know.
+This is a movie, remember, that was made by Howard Hawks, who was synonymous with the defense industry back then. You have a saucer that has skidded to a location. It's left a skid mark. That's how it's identified and how it's found. The saucer is completely destroyed, but they recover the occupant. The occupant is, for all practical intents and purposes, a robot. It's bulletproof, blastproof, bladeproof, bombproof, and they finally get rid of it by electricity.
+
+[00:14:10] Art Bell:  
+Right.
+
+[00:14:10] Bruce Rux:  
+They sort of overload it, you know.
 
 [00:14:12] Art Bell:  
-That's.
-
-[00:14:12] Bruce Rux:  
-It was actually.
-
-[00:14:13] Art Bell:  
-Wasn't it frozen?
+That's- It was actual- Wasn't it frozen?
 
 [00:14:14] Bruce Rux:  
-Yes, it was. The only real difference is they changed the location from the desert to the North Pole.
+Yes.
+
+[00:14:15] Art Bell:  
+It was frozen.
+
+[00:14:15] Bruce Rux:  
+The only real difference is they changed the location from the desert to the North Pole.
 
 [00:14:19] Art Bell:  
 South Pole. Yeah, and they brought it out in a block of ice, I think, and it melted, right?
@@ -2038,7 +2044,13 @@ Is that right?
 Yeah.
 
 [01:42:56] Art Bell:  
-All right. Thank you very much for the call. Bruce, did you ever see a series called Dark Skies? Ran on NBC.
+All right. Thank you very much for the call. Bruce, did you ever see a series called Dark Skies?
+
+[01:43:04] Bruce Rux:  
+Yeah.
+
+[01:43:04] Art Bell:  
+Ran, ran on NBC.
 
 [01:43:06] Bruce Rux:  
 Yes.
@@ -2571,10 +2583,19 @@ Well, the last thing I did on TV, which is closest to what we're talking about, 
 Ah, he's good. No question about it. But I mean, what do you think of the entire concept that we're throwing around tonight? That that Hollywood, at least way back when, was influenced and moved in a certain direction, and that of course the snowball is well underway now, and a lot of movies and TV shows have made money, but that the whole thing was directed.
 
 [02:04:19] Caller 18 (Gabriel):  
-Well, I have a statement and actually a question after that. First of all, I don't. Do you know who Bruce? Do you know who Tony Robbins is? Anthony Robbins. He has an informational
+Well, I have a statement and actually a question
 
-[02:04:29] Bruce Rux:  
-Companies associated with, and I might.
+[02:04:21] Art Bell:  
+All right.
+
+[02:04:22] Caller 18 (Gabriel):  
+after that. First of all, I don't- Do you know who- Bruce, do you know who Tony Robbins is? Anthony Robbins?
+
+[02:04:28] Bruce Rux:  
+Give me- give me something he's associated with and I might.
+
+[02:04:28] Caller 18 (Gabriel):  
+He has an infomercial-
 
 [02:04:31] Caller 18 (Gabriel):  
 Oh, yes.
@@ -2781,16 +2802,22 @@ What if, what if, what if, what if all of that all of Nostradamus and the Edgar 
 Novel concept. Make a movie out of it. You can tell it's getting late.
 
 [02:15:15] Caller 21:  
-Yeah, I want to discuss a Hollywood movie. I'm not going to answer you. Somebody had to know that that scenario was the scenario many researchers believe was responsible for the assassination of Robert Kennedy with a second gunman.
+Yeah, I want to discuss a Hollywood movie. The Parallax View, and it's uncanny. Somebody had to know that that scenario was the scenario many researchers believe was responsible for the assassination of Robert Kennedy with a second gunman.
 
 [02:15:28] Art Bell:  
-Are you before that matter of fact? Are you involved in the production of that?
+Are you, uh-
+
+[02:15:28] Bruce Rux:  
+Oh, sure, even before that, as a matter of fact.
+
+[02:15:29] Art Bell:  
+Are- are you involved in the production of that?
 
 [02:15:32] Caller 21:  
-Not at all. But I wanted to discuss that issue because I thought it was so important. Now there's a source material that people can get on the web from Prevailing Winds Magazine that deals with a lot of these issues at
+Not at all. But I wanted to discuss that issue because I thought it was so important. Now there's a source material that people can get on the web from Prevailing Winds Magazine that deals with a lot of these issues at www dot-
 
 [02:15:44] Art Bell:  
-No, no! Don't give it out. You want to go ahead and make your comments on that, Bruce? I you began to.
+No, no, no, no! Don't give it out. You want to go ahead and make your comments on that, Bruce? I you began to.
 
 [02:15:53] Bruce Rux:  
 Hold on, I'm trying to think what it was I was saying.

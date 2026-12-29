@@ -889,7 +889,7 @@ Okay. Yes. Sure. The question is, if oxygen is common, if they breathe as we do,
 That I didn't say. I'm again. This is the this is one of the mysteries of the beings and their technology. Did we finish? Did I finish my comment earlier about Strieber's comment about the telepathy? This the issue. I'm sorry about the microbes. To a certain extent, the beings appear to be only symbolically biological. Now, what I mean by that is they, they, when they're autopsied, they have the organs of a biological entity. They appear to function as a biological entity, but there is a lack of the chemical and physical functions one would expect in a biological entity. And this has led many individuals to consider them to be somehow not quite physical. That they are somehow hallucinatory, no matter how physical they may appear to be. But another way of looking at it, and this relates technology as well, is to just simply say that we are not capable of understanding how they have evolved or how they have changed themselves in their own environment. Because I mean, think about it. If you took a simple teenager's CD of today, you know the some rock with the Pink Floyd or the Smashing Pumpkins, and you took that CD and somehow transferred it back 100 years, there would be no science on the face of the Earth that would be able to tell you what that CD was for or how it operated.
 
 [01:25:26] Art Bell:  
-Yes, it would be as-
+Yes, it would be, it would be as-
 
 [01:25:27] Victor:  
 No evidence.

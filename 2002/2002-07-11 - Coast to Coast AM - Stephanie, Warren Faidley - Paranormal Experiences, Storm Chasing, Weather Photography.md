@@ -887,7 +887,13 @@ Turn your radio off, please.
 Okay, hang on a minute.
 
 [00:33:38] Art Bell:  
-Okay. Always, folks, have it next to you so that you can turn it off the minute you get on the air, or you will confuse yourself. Yes.
+Okay. Always, folks, have it next to you so that you can turn it off the minute you get on the air, or you will confuse yourself.
+
+[00:33:44] Caller 9:  
+Okay.
+
+[00:33:45] Art Bell:  
+Yes.
 
 [00:33:45] Caller 9:  
 I want to give you something because you have been giving us something for so long. We've completely gotten rid of our TV. We don't have cable anymore.
@@ -1883,10 +1889,16 @@ As a matter of fact, the wind here was so bad they closed the Mercury test site 
 Right?
 
 [01:42:46] Art Bell:  
-Closed. They closed it today, and they just never do that. So, that's how it was here. Yeah.
+Closed. They closed it today, and they just never do that. So, that's how bad it was here yesterday.
 
 [01:42:51] Warren Faidley:  
-Well, that wind probably picked up any of the leftover, you know, nuclear stuff and probably blew it all up to where the storms are going to be tomorrow. So maybe that'll create a new theory. Who knows?
+Yeah, well, the wind's probably picked up any of the leftover, you know, nuclear
+
+[01:42:55] Art Bell:  
+Oh, great.
+
+[01:42:56] Warren Faidley:  
+Stuff and probably blew it all up to where the storms are going to be tomorrow. So maybe that'll create a new theory. Who knows?
 
 [01:43:04] Art Bell:  
 What are good things for people to remember? Typical safety tips as severe weather season approaches, which it is rapidly doing now.

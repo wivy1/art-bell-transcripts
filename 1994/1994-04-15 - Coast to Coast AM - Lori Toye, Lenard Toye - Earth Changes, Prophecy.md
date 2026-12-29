@@ -608,16 +608,22 @@ You know, everyone has an ear that can only hear things a certain way. And and w
 
 it just depends on the it's the language it's whatever it is, and what we're talking about there, and I'm gonna put some more New Age stuff out there.
 
-We're talking about sattva, and sattva in the Tibetan Buddhist tradition means
+We're talking about sattva, and sattva in the Tibetan Buddhist tradition means rhythm.
 
 [00:44:54] Art Bell:  
-Rhythm,
+Rhythm.
 
 [00:44:55] Lori Toye:  
-Rhythm, rhythm. But what they're really saying in sattva is that they're saying timing. Everything has a timing. You know, like.
+Rhythm. But what they're really saying in sattva is that they're saying timing. Everything has a timing. You know, like.
 
 [00:45:08] Art Bell:  
-And you said that. Well, yes, it does. And I was talking about timing, and you said we are living in prophecy now.
+And you said that. Well, yes, it does. And I-
+
+[00:45:10] Lori Toye:  
+It does.
+
+[00:45:11] Art Bell:  
+I was talking about timing, and you said we are living in prophecy now.
 
 [00:45:15] Lori Toye:  
 We are.

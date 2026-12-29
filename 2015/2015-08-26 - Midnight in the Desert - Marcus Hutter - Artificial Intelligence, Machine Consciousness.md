@@ -367,7 +367,13 @@ And that is what I mean with compression. You have now a very short description,
 Right.
 
 [00:39:56] Marcus Hutter:  
-Yeah. Okay. Then this is called compressed.
+Yeah.
+
+[00:39:56] Art Bell:  
+Okay.
+
+[00:39:56] Marcus Hutter:  
+Then this is called compressed.
 
 [00:39:59] Art Bell:  
 Okay. All right. Actually, I do get it now. Finally, you have associated a contest of sorts with this, and I assume that you're looking for a better way to compress, a shorter way, a simpler way, until you finally get to the ultimate simplicity to achieve something, right?
@@ -511,7 +517,13 @@ Ah, you know it. Okay.
 Oh sure.
 
 [00:55:01] Marcus Hutter:  
-Yeah. So I think that's still the most realistic movie. Sorry for that.
+Great, yeah.
+
+[00:55:01] Art Bell:  
+Yeah.
+
+[00:55:01] Marcus Hutter:  
+So I think that's still the most realistic movie. Sorry for that.
 
 [00:55:07] Art Bell:  
 That was interesting.
@@ -1000,7 +1012,13 @@ Good. Glad to hear that. All right, Scott, wherever you are, you're on the air w
 No, I also have a more serious answer, but I can give you that later.
 
 [01:44:25] Art Bell:  
-Okay. Oh, all right. I like 27 years. It was intriguing. Go ahead, Scott.
+Okay.
+
+[01:44:25] Caller 4 (Scott):  
+Oh.
+
+[01:44:25] Art Bell:  
+All right. I like 27 years. It was intriguing. Go ahead, Scott.
 
 [01:44:31] Caller 4 (Scott):  
 Hey, great show. I'm really enjoying it. As far as speculations about quantum mechanical processes in consciousness, have you considered that photosynthesis has been shown to use quantum electron transfer and cytoskeleton microtubules of lattice type A found in neurons next to synapses appear to exhibit superconductivity, which is a quantum effect, and are capable of affecting conformal changes in proteins, so given that, how would you model quantum processes in AI involving maybe entanglement and non-locality, which has been shown in remote viewing experiments?

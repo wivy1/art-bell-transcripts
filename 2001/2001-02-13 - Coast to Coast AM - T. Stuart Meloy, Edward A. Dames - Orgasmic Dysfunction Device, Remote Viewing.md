@@ -638,7 +638,13 @@ Right.
 And we talked about the ethics of implanting somebody who does not have a documented problem. I personally come down on the side of personal responsibility. You know, if this individual is an adult and they're making an informed choice, then they need to live with the consequences. Or not, I mean that's a choice we as individuals make, and I think it's the individual choice that again we're you know we're talking about Western civilization here. That's the deal. It's individuals are smarter than centralized planning.
 
 [00:43:22] Art Bell:  
-I couldn't agree more with you. I'm a libertarian at heart. I do. Now, as a male without dysfunction, I have no problem. I'm almost jealous. I mean, it would be literally a push of a button, wouldn't it?
+I couldn't agree more with you. I'm a libertarian at heart.
+
+[00:43:26] T. Stuart Meloy:  
+Me too.
+
+[00:43:28] Art Bell:  
+Now, as a male without dysfunction, I have no problem. I'm almost jealous. I mean, it would be literally a push of a button, wouldn't it?
 
 [00:43:38] T. Stuart Meloy:  
 Again, we're speculating, but from what I've seen, yes.

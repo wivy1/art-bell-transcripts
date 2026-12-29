@@ -907,7 +907,13 @@ Precisely, exactly. That's right.
 Other than that, we've never sent anything.
 
 [00:53:48] David Darling:  
-Well, we have actually sent a few more recently. That there's a transmitter in the Ukraine that sent out
+Well, we have actually sent a few more recently. There's
+
+[00:53:53] Art Bell:  
+Oh.
+
+[00:53:53] David Darling:  
+A transmitter in the Ukraine that sent out
 
 [00:53:57] Art Bell:  
 Oh
@@ -970,10 +976,16 @@ That's right.
 And they targeted a globular cluster, 25,000 light years away. So we've got a long wait until we get any kind of reply from that, if ever.
 
 [00:56:59] Art Bell:  
-Yes. Yes. Well, the Ukrainians are targeting something. They're
+Yes. Yes. Well, the Ukrainians are targeting something much-
 
 [00:57:02] David Darling:  
-Targeting something that maybe we wouldn't hear within a lifetime, but within a few lifetimes, you know. But I don't think that's. I don't think the reason is that we stop broadcasting is that, you know, we're worried about getting invaded. I think it's just a lack of willpower, basically.
+They're targeting something
+
+[00:57:03] Art Bell:  
+Much closer.
+
+[00:57:04] David Darling:  
+That maybe we wouldn't hear within a lifetime, but within a few lifetimes, you know. But I don't think that's. I don't think the reason is that we stop broadcasting is that, you know, we're worried about getting invaded. I think it's just a lack of willpower, basically.
 
 [00:57:19] Art Bell:  
 Do you have any idea what the Ukrainians transmitted?
@@ -1615,7 +1627,7 @@ You've obviously advanced technologically to the point where you can now read th
 That's right. Congratulations, you're dead. Yeah.
 
 [01:44:02] Art Bell:  
-Or here's
+Or, if you-
 
 [01:44:04] David Darling:  
 Or here's the solution to get how you get out of it.
@@ -1704,10 +1716,10 @@ Okay.
 Big difference.
 
 [01:46:52] David Darling:  
-Right. You know, we are materially extraterrestrial, and maybe also, you know, as we say, you know, part of our actual information makeup is alien as well. Entirely possible.
+Right. You know, we are materially extraterrestrial, and maybe also, you know, as we say, you know, part of our actual information makeup is alien as well. Entirely possible, yeah.
 
 [01:47:07] Art Bell:  
-Yeah. Yes, indeed. All right, professor. Hold on. We've got lots more territory to cover. My guest is Professor David Darling, an astronomer and a British astronomer at that, and we're discussing the possibility of life. Life, just period, life. I guess here or there. I'm Art Bell.
+Yes, indeed. All right, professor. Hold on. We've got lots more territory to cover. My guest is Professor David Darling, an astronomer and a British astronomer at that, and we're discussing the possibility of life. Life, just period, life. I guess here or there. I'm Art Bell.
 
 [01:49:14] Ross Mitchell (recording):  
 To talk with Art Bell, call a wild card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2016,6 +2028,9 @@ Yeah, but there's enough commonality, I suppose.
 
 [02:07:43] Art Bell:  
 Of the ones who do.
+
+[02:07:44] David Darling:  
+Yeah.
 
 [02:07:45] Art Bell:  
 Well, there is that. That's right.
@@ -2589,13 +2604,13 @@ Yes. Has he, so to speak, looked into Mel's hole? Does he have a theory on that?
 Oh my! I'm just going to pass that one on by because I don't think so. Wildcard line, you're on the air with Professor Darling. Hello.
 
 [02:44:10] Caller 20:  
-Yes, well.
+Yes, hello.
 
 [02:44:12] Art Bell:  
 Hello.
 
 [02:44:12] Caller 20:  
-Hi.
+Art?
 
 [02:44:13] Art Bell:  
 Yes. Do you have a question for my guest?
@@ -2645,11 +2660,17 @@ Yeah, but turn your radio off and proceed. Yes, that's very important. Yes, all 
 [02:46:06] Caller 21:  
 I have two questions. First question is, I have a research project coming up. Where can I find? Hello.
 
+[02:46:15] Art Bell:  
+Yes.
+
 [02:46:15] David Darling:  
 Yes.
 
+[02:46:16] Art Bell:  
+Yes?
+
 [02:46:16] Caller 21:  
-Yes. Where can I find the most UFO sightings in the world?
+Where can I find the most UFO sightings in the world?
 
 [02:46:20] David Darling:  
 Most information on UFOs.

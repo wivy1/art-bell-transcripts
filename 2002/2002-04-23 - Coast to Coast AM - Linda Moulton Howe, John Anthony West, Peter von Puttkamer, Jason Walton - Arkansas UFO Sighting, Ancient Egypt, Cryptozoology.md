@@ -1211,10 +1211,10 @@ Yeah, I mean, we heard variations. There was a lady who described one hovering b
 Yeah, wouldn't these be? Why wouldn't they be classified as vampires? I mean, if they put two holes in the neck and they draw out all the blood, that sure sounds a lot like a vampire to me.
 
 [01:43:17] Peter von Puttkamer:  
-Well, amongst our group, the Beyond Boundaries group that was down there, I mean, there are a lot of different theories, and one of them was that, you know, it was an some kind of alien pet, because alien
+Well, amongst our group, the Beyond Boundaries group that was down there, I mean, there are a lot of different theories, and one of them was that, you know, it was an ali- some kind of alien pet, because-
 
-[01:43:32] Art Bell:  
-Pet,
+[01:43:31] Art Bell:  
+Alien pet.
 
 [01:43:32] Peter von Puttkamer:  
 Alien pet, because they had there were sightings of UFOs and then chupacabras. You know, it's a genetic experiment, military. There's so many military secret bases in Puerto Rico, including one right at the very, very top of El Yunque, the Taino Indians' legendary mountain, that you know sits right in the rainforest, right where this thing is supposed to exist, and it gets you thinking. You know, is this some kind of government genetic experiment gone wrong? And that's what one of our monster hunters believes.
@@ -1553,7 +1553,13 @@ Your page is really loading very slowly. I'm coming up on it. I see a horse head
 Okay. Well, you go. You just go to Monster Profiles and then you click on Chupacabra and then you have to go to the image and I think it's the middle button. You just click and hold on that and this picture should come up. But in any case, what else can I tell you about?
 
 [02:15:03] Art Bell:  
-Well, how about we play the we've got eyewitness stuff here. Terry Osland.
+Well, how about we play the- we've got eyewitness
+
+[02:15:07] Peter von Puttkamer:  
+Yeah.
+
+[02:15:07] Art Bell:  
+Stuff here. Terry Osland?
 
 [02:15:09] Peter von Puttkamer:  
 Yeah.
@@ -2492,16 +2498,16 @@ No, I've had. Well, of course, you probably had this fellow Jack Lapseritis on y
 I don't.
 
 [03:19:49] Peter von Puttkamer:  
-He's written a book called The Psychic Sasquatch, but he claims to have had several encounters with sasquatches that did actually speak to him. Some of the more hard nosed people like René Dahinden or Doctor Grover Krantz, they probably wouldn't go along with that.
+He's written a book called The Psychic Sasquatch, but he claims to have had several encounters with sasquatches that did actually speak to him. Some of the more hard nosed people like René Dahinden or Doctor Grover Krantz, they probably wouldn't go along with that, but-
 
 [03:20:08] Art Bell:  
-But I have recordings on the air.
+I've had recordings on the air.
 
 [03:20:10] Peter von Puttkamer:  
 Yes.
 
 [03:20:11] Art Bell:  
-Of Bigfoot, and they some it's pretty scary stuff. It's guttural, very guttural, and hard to hear, but sometimes unmistakable. Now, who can ever know if these are genuine recordings? But they're pretty hair-raising.
+Of Bigfoot, and they, they- some of it's pretty scary stuff. It's guttural, very guttural, and hard to hear, but sometimes unmistakable. Now, who can ever know if these are genuine recordings? But they're pretty hair-raising.
 
 [03:20:27] Peter von Puttkamer:  
 Well, I'm talking about coming up and speaking in English.
@@ -2573,7 +2579,7 @@ Your show, the one that you put together, how can it be seen? Where can it be se
 Our program called Monster Hunter.
 
 [03:22:41] Art Bell:  
-Yes, huh?
+Yes, uh-huh.
 
 [03:22:41] Peter von Puttkamer:  
 Yes, it's on TLC. There's actually two episodes that we've done right now, and this is our pilot. You know, we've done six segments. There's three in each segment in each episode.

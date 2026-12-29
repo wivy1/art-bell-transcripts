@@ -637,7 +637,13 @@ I need to get this out.
 [00:31:32] Art Bell:  
 All right then, you're on. Coming up in the next hour, we will indeed open the lines, and if you have a question for Single Seven, we'll be right back.
 
-Back to Single Seven, and they're lined up to talk to you, Single Seven. But I've got one fax question that I think is a good one. All right. Ask Single Seven one. Is the person alive today, that had a part to play in the development of the time device. Is the person alive today,
+Back to Single Seven, and they're lined up to talk to you, Single Seven. But I've got one fax question that I think is a good one. All right. Ask Single Seven one. Is the person alive today, that had a part to play in the development of the time device?
+
+[00:32:21] Single Seven:  
+Is the person alive
+
+[00:32:23] Art Bell:  
+Today.
 
 [00:32:23] Single Seven:  
 Now in this present frame?
@@ -645,8 +651,14 @@ Now in this present frame?
 [00:32:25] Art Bell:  
 Yes.
 
+[00:32:26] Single Seven:  
+No.
+
+[00:32:27] Art Bell:  
+No.
+
 [00:32:28] Single Seven:  
-No. No. It would be that would make him in his late sixties.
+It would be, that would make him in his late sixties.
 
 [00:32:34] Art Bell:  
 All right. Indeed it would. Then can you give us some brief idea of what time travel, how time travel is accomplished, is a technical matter?
@@ -1315,7 +1327,7 @@ Yes, you're on the air, sir. Where are you?
 Ah, this is Morgan from Fort Worth,
 
 [01:02:47] Art Bell:  
-Fort Worth,
+Fort Worth, Texas.
 
 [01:02:48] Caller 11 (Morgan):  
 Texas.

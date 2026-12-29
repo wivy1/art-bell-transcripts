@@ -3058,10 +3058,16 @@ Oh, I don't think he's mad. He's, he's - obviously he's intelligent enough to un
 I kind of like the guy.
 
 [02:02:51] Caller 23:  
-Yeah, he sounds like he'd be a fun person to hang out with -
+Yeah, he sounds like he'd be a fun person to hang out with-
 
 [02:02:54] Art Bell:  
-At a distance. Yeah, did you hear when the arresting officer called?
+Did you hear, did-
+
+[02:02:55] Caller 23:  
+At a distance.
+
+[02:02:55] Art Bell:  
+Yeah, did you hear when the arresting officer called?
 
 [02:02:59] Caller 23:  
 Yes, sir, I did.
@@ -4068,7 +4074,7 @@ Reports, aren't-
 That's intelligence reports.
 
 [02:54:34] Art Bell:  
-Oh, okay. Well, even better.
+Investig- Oh, okay. Well, even better.
 
 [02:54:35] Caller 35:  
 And they didn't deduce anything that said why or what they were. They just told what happened, where it happened, and when it happened. And copies were sent, that I recall, to the Defense Intelligence Agency. I don't remember CIA or any other agency was a distribution for these.
@@ -4422,7 +4428,7 @@ Well, I know you're an agnostic, and that's kind of a terrible place to be in be
 See,
 
 [03:06:13] Caller 38:  
-But I did go through an awful, dark-
+But I did go through an awful, dark period.
 
 [03:06:16] Art Bell:  
 Yeah, it's see, it's all right. Thank you. It's an act of faith. You see, you accept it on faith. I've never had that luxury. I have this horrid, horrid little intellectual thing that burdens me that I have to be able to lay my hands on. I have to be able to see it and prove it and touch it and understand it and pick it apart and be able to be satisfied myself that this is so, whatever it is, and it makes it very difficult for me to accept things purely on faith. That's all.

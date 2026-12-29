@@ -158,7 +158,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 In about a half hour, we're to be honored with one of the brightest men on the planet. One of the brightest men on the planet. That's quite a guest to have, Dr. Michio Kaku. And remember, I told you as an amateur radio operator, we've been having big disturbances, unusual ionospheric disturbances, and then here comes this story: sudden ionospheric disturbances. It says there have been some episodes over the past week, only week here, of some very strange sudden ionospheric disturbances, or SIDs. Now these have not been caused by solar flares or anything like that, but rather by GRBs, gamma-ray bursts from very distant objects, like several hundred light years away. And then I ran into another story, appearing to suggest. Well, here's the headline: Immense space explosion discovered. Shapes of nebula, robotica, and some of the other stories. Anyway, the Chandra X-ray Observatory discovers the largest known explosion of immense size in space, involving supermassive black holes. Scientists have observed. I'll just read a little bit of this. The largest explosion in space, a finding that suggests that supermassive black holes, which produced the blast, are a bigger force to be reckoned with in the universe than previously thought. Scientists always put things that way when they're surprised. "Than previously thought" is a much-used phrase. But I guess in this one, I'm not sure what we're talking about. The collision of two black holes, is that what it is? That will be a question for Dr. Kaku. Once again, back to all of you. First-time caller line, you're on the air. Cheers.
 
 [00:25:42] Caller 4:  
-Hi, Art.
+Yeah, hi, Art.
 
 [00:25:43] Art Bell:  
 Hi.
@@ -930,7 +930,7 @@ I mean, even now we're leaning toward discoveries that are suggesting there's li
 Well, my attitude is that if they really are Type Three, that is, if they're galactic, and they really have the energy capable of going between star systems, which means they have access to the Planck energy. That would mean that the distance between them and us is like the distance between us and an anthill, and we don't visit anthills too often, right? We don't give beads to them, trinkets to ants.
 
 [01:25:00] Art Bell:  
-No, but I mean, I'm sure that when you were a child, I know I did. I leaned down and I watched
+No, but I mean, I'm sure that when you were a child, I know I did. I leaned down and I watched the -
 
 [01:25:06] Michio Kaku:  
 Stepped on a few of them, right?
@@ -1137,7 +1137,13 @@ Oh,
 But he, the Royal Astronomer of Great Britain, put it at 50-50 that we'll make Type One.
 
 [01:38:55] Art Bell:  
-Well, it's extremely optimistic. Some of the numbers you imagined, oh, I don't know, a year or so ago, much worse,
+Well, it's extremely optimistic. Some of the numbers you imagined, oh, I don't know, a year or so ago -
+
+[01:38:59] Michio Kaku:  
+A lot worse.
+
+[01:39:01] Art Bell:  
+Much worse.
 
 [01:39:02] Michio Kaku:  
 A lot worse, right?
@@ -2069,7 +2075,7 @@ Okay, thank you so much. It's a real pleasure being on your show.
 Take care, Professor.
 
 [02:53:17] Michio Kaku:  
-Hmm?
+Mm-hmm.
 
 [02:53:18] Art Bell:  
 Good night. That's Professor Michio Kaku. No doubt, one of the great minds in this world we live in. All right, ladies and gentlemen, I think we'll take a bit of a break and come back and do this again tomorrow night, as we carry you through the weekend, or actually, you carry us through the weekend. That Coast to Coast AM weekend. I'm Art Bell from the High Desert. Good night, all.

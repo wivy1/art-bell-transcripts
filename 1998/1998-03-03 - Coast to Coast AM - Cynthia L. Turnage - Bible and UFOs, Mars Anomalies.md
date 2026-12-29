@@ -893,7 +893,13 @@ Now, well, now they have discovered water on the moon.
 That's right.
 
 [00:40:45] Art Bell:  
-Or at least they believe they have at the poles. Yeah. All right. That much I acknowledge. But clouds would require an atmosphere.
+Or at least they believe they have at the poles.
+
+[00:40:47] Cynthia L. Turnage:  
+Yeah.
+
+[00:40:47] Art Bell:  
+All right. That much I acknowledge. But clouds, clouds would require an atmosphere.
 
 [00:40:56] Cynthia L. Turnage:  
 Well, we just we determined that there is a thin atmosphere because the lunar module floated. You know, it drifted.
@@ -1052,7 +1058,13 @@ Yeah, I see what you mean. I understand. I'm just saying that now that you've ta
 Now that I've talked to you, now that we've done a show, believe me, I need to read your book. Now, did you send me just one or did you send me the whole group?
 
 [00:51:39] Cynthia L. Turnage:  
-I sent you The Holy Bible Is an Extraterrestrial Transmission, and I will send you War in Heaven, okay? Now that I know you're interested in reading them, and I'd like to say that the people that have read my books so far, they love them. And as a matter of fact, you can testify to that because that Michael guy that kept faxing you, he has started a network for me to get other people interested in my books, to get other researchers to take a look at them and see what I've accomplished. Right. And he is recruiting people right now to work for him to just network for me. And he's already got one other guy that's doing it. This Michael guy is doing this three days a week. He quit the job he had and is taking took a job that he only works four days a week so that he could do this for me three days a week.
+I sent you The Holy Bible Is an Extraterrestrial Transmission, and I will send you War in Heaven, okay? Now that I know you're interested in reading them, and I'd like to say that the people that have read my books so far, they love them. And as a matter of fact, you can testify to that because that Michael guy that kept faxing you, he has started a network for me to get other people interested in my books, to get other researchers to take a look at them and see what I've accomplished.
+
+[00:52:11] Art Bell:  
+Right.
+
+[00:52:12] Cynthia L. Turnage:  
+And he is recruiting people right now to work for him to just network for me. And he's already got one other guy that's doing it. This Michael guy is doing this three days a week. He quit the job he had and is taking took a job that he only works four days a week so that he could do this for me three days a week.
 
 [00:52:30] Art Bell:  
 My goodness!

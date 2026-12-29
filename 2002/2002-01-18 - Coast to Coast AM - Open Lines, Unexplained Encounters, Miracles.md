@@ -598,7 +598,13 @@ Oh, that was last week.
 Uh huh. And I couldn't get through. So my miracle, I if I were God for a day,
 
 [00:56:18] Art Bell:  
-God for a day, yes,
+God for a day.
+
+[00:56:19] Caller 11 (Barb):  
+Mm-hmm.
+
+[00:56:20] Art Bell:  
+Yes.
 
 [00:56:21] Caller 11 (Barb):  
 I would all the mysteries to be solved, all the answers that plague mankind to be answered finally.
@@ -1108,13 +1114,13 @@ I believe it would more be a more of a brown.
 Well, or a brown. But then you see the lighter browns would hate the darker browns.
 
 [01:22:28] Caller 19:  
-No, no, no.
+No, no, no. All, all even.
 
 [01:22:30] Art Bell:  
-All exactly the same color. All even,
+Exactly the same color?
 
-[01:22:32] Caller 19:  
-All skin tones the same.
+[01:22:31] Caller 19:  
+All even, all skin tones the same.
 
 [01:22:34] Art Bell:  
 All right. Well, that I don't know what that would do. If we couldn't pick out differences to bitch at each other about, discriminate about, what would we do? If everybody was exactly the same shade of brown, what then? That would change the world, wouldn't it? If everybody was exactly the same color, of course it wouldn't be quite as exotic. I mean, you must admit it is interesting looking at exotic people, a certain Asians and Polynesians and Africans, and you know they are so exotic so different and so interesting to look at, but I suppose a baggage that comes along with that for some people. Yeah, east of the Rockies, you're on the air. Hello.
@@ -1672,10 +1678,16 @@ Last summer, I had a very vivid dream. You know, I'm 35 years old. I sleep well.
 Right.
 
 [01:48:33] Caller 29 (Jerry):  
-And from what I could tell, when I walked into this hangar type room, was an old type building. You know, the old hangar lights you used to see-they have kind of a basket type cover over the lights.
+And from what I could tell, when I walked into this hangar type room, was an old type building. You know, the old hangar lights you used to see-they have kind of a basket type
 
-[01:48:45] Art Bell:  
-Sure,
+[01:48:43] Art Bell:  
+Sure.
+
+[01:48:43] Caller 29 (Jerry):  
+cover over the lights.
+
+[01:48:44] Art Bell:  
+Sure.
 
 [01:48:45] Caller 29 (Jerry):  
 And it was stuffy smell. It was very. I mean, this is an amazingly vivid dream, and the room. It seemed like it had been years since it had been occupied, and inside this 50 by 50 foot room was at least a 30-foot-diameter UFO, and it was 10 to 12 feet high at the center. It was kind of aluminum colored, and the opening. It was very distinct. It had a maybe a sixteenth of a pie type cut opening, and as I walked into this hangar type storage area, I got to walk up and touch it, and it was a smooth, amazing aluminum feeling type surface. Well, because of the lighting in this hangar, you could only see so far into the interior of the ship. And in this dream, I could see the interior being only 5 feet tall, a very unremarkable flat panel type interior that was a dark gray material. And at the center, some sort of column that came up off the floor. And in the center of this column, sitting on top was some type of research type book. It was an old ledger type book with a bluish gray surface. You know, kind of something you'd see probably in the '40s or '50s.
@@ -1879,10 +1891,16 @@ Well, I know, but if your cat now were to go back to a duck pond, it might be in
 Who knows? Oh, and by the way, my dog really disliked you having the communicator on last night. He sits around me all the time when I listen to you, and last night you had that lady on with communication. I looked at him, I said, "I'm going to learn about you," and he walked off and he did not come back for the whole three hours.
 
 [02:01:43] Art Bell:  
-Well, let me give your dog something, all right? Okay. This is for your dog. There you go. That's for your dog. Wildcard line, you're on the air. Hello.
+Well, let me give your dog something, all right?
+
+[02:01:45] Caller 31 (Catherine):  
+Okay.
+
+[02:01:46] Art Bell:  
+This is for your dog. There you go. That's for your dog. Wildcard line, you're on the air. Hello.
 
 [02:01:52] Caller 32 (Mike):  
-Hello, what?
+Hello, Art?
 
 [02:01:53] Art Bell:  
 Hi.
@@ -2128,7 +2146,7 @@ All right. Well, with regard to the first thing you saw, that was obviously one 
 Yeah, hi, Art. This is Al calling from Korea.
 
 [02:09:28] Art Bell:  
-Korea? What part? North.
+Korea? What part?
 
 [02:09:30] Caller 35 (Al):  
 Oh, South Korea.
@@ -2143,7 +2161,7 @@ Actually, Osan, which is about oh, about 20 miles south of Seoul.
 Okay, very good. What's up?
 
 [02:09:40] Caller 35 (Al):  
-Okay, got a question for you. Actually, I got several real quick questions. One, were in the Air Force at Kadena in '78, '79? I think I might have met you way back when.
+Okay, got a question for you. Actually, I got several real quick questions. One, were you in the Air Force at Kadena in '78, '79? I think I might have met you way back when.
 
 [02:09:51] Art Bell:  
 No, it was earlier than that, but I was at Kadena.
@@ -2446,13 +2464,13 @@ I have a new category of circumstances. I'd like to put out to your audience, if
 Sure.
 
 [02:26:52] Caller 40 (Tom):  
-I have a story that took place back in 1969. The memory of it is so vivid that I could almost count the rocks on the road. I was on my way to work. I was 20 years old. I was late. I was driving an Austin Healey and going way too fast. And I went through a red light. And there was a there was I'll never forget this. It was a 1963 Ford Squire. You know those great big yellow jobs with the wood fake wood trim on them.
+I have a story that took place back in 1969. The memory of it is so vivid that I could almost count the rocks on the road. I was on my way to work. I was 20 years old. I was late. I was driving an Austin Healey and going way too fast. And I went through a red light. And there was a there was I'll never forget this. It was a 1963 Ford Squire. You know those great big yellow jobs with the wood fake wood trim on them and all that?
 
 [02:27:22] Art Bell:  
-I sure do. Okay,
+I sure do.
 
 [02:27:24] Caller 40 (Tom):  
-Big mama. And I was driving so fast that I didn't even have a chance to even put on the brake. I mean, when that car pulled out in front of me, I was obviously going to hit it. And I just clenched down on the steering wheel and closed my eyes, and nothing happened. And I opened my eyes, and that car was behind me.
+Okay, big mama. And I was driving so fast that I didn't even have a chance to even put on the brake. I mean, when that car pulled out in front of me, I was obviously going to hit it. And I just clenched down on the steering wheel and closed my eyes, and nothing happened. And I opened my eyes, and that car was behind me.
 
 [02:27:44] Art Bell:  
 Oh, oh,

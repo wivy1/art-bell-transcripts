@@ -1039,10 +1039,10 @@ Now, the only thing I would add to this is, don't forget about the dead relative
 And the oh, I had a had another question for you, and it was I guess partially answered in the last call.
 
 [02:11:28] Brad Steiger:  
-Huh.
+Mm-hmm.
 
 [02:11:29] Caller 3 (Melinda):  
-How did I guess? How did you modify your paradigm in that haunting that in that haunted house as you described?
+How did, I guess, how did you modify your paradigm in that haunting, in that haunted house that you had described?
 
 [02:11:41] Brad Steiger:  
 Oh, as I thank you for if I didn't bring make that clear. Thank you for bringing it up. I had at that point totally intellectualized the concept of hauntings, and I had really become kind of Mr. Super skeptic. That and so many of the hauntings, you know, were squirrels in the attic or water pipes clunking, and from time to time there would seem to be a genuine phenomenon, and that seemed to just open up a whole new venue for me. That you know, hey, there's something really going on. There are energies. There is an unseen world, and again, the other question. Some people ask me, "you know, how do you how did you correlate this or make this comfortable with your belief structure?"
@@ -1572,29 +1572,26 @@ Yeah. And before I knew it, I was at the edge of the pool, and I got out of the 
 [02:43:12] Brad Steiger:  
 Mm hmm.
 
-[02:43:13] Art Bell:  
-And I knew what you were going to say.
+[02:43:13] Caller 8 (Ron):  
+And-
+
+[02:43:13] Brad Steiger:  
+I knew what you were going to say, Ron.
 
 [02:43:14] Caller 8 (Ron):  
-Huh?
+Well, you knew that, huh?
 
-[02:43:14] Art Bell:  
-Well, I knew that.
-
-[02:43:16] Caller 8 (Ron):  
-Huh?
-
-[02:43:16] Art Bell:  
+[02:43:16] Brad Steiger:  
 I knew that.
 
 [02:43:16] Caller 8 (Ron):  
 When I got back to Chicago, I looked at the death certificate, and it was right around that time, and it set me up, you know, pretty bad, and I.
 
 [02:43:23] Brad Steiger:  
-Oh, it's beautiful.
+Oh, it's beautiful. I'm getting-
 
 [02:43:24] Caller 8 (Ron):  
-I'm. I kind of like mind-melded with him, for instance.
+I kind of like mind-melded with him for an instant.
 
 [02:43:27] Brad Steiger:  
 That's exactly what you did.

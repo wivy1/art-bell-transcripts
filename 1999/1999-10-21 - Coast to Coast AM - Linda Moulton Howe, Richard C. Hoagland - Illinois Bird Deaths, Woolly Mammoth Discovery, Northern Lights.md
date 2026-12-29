@@ -470,7 +470,13 @@ And it was perplexing and confounding and dumbfounding to most people because, o
 That's correct.
 
 [00:25:21] Richard C. Hoagland:  
-He cannot you know succeed himself for a third term under any imaginable scenario except one. There is some national or international emergency, and the executive orders for martial law go into effect,
+He cannot you know succeed himself for a third term under any imaginable scenario except one. If there is some national or international emergency, and the executive orders for martial law
+
+[00:25:36] Art Bell:  
+Mm-hmm.
+
+[00:25:37] Richard C. Hoagland:  
+go into effect,
 
 [00:25:37] Art Bell:  
 They're already signed in place.

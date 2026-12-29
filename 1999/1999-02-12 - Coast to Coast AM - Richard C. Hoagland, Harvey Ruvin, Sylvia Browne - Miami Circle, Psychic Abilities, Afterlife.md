@@ -1107,7 +1107,13 @@ Yes.
 There's no way, no way that anybody walked away from that alive. And the fact of the matter is, several people walked away from it not only alive but without a scratch. And then in the foreground of the picture of that wreck is what clearly appears to be a guardian angel.
 
 [01:43:59] Sylvia Browne:  
-Oh sure. Oh sure. Oh sure. Oh, absolutely, angels do marvelous things. They're the messengers of God, besides our guides. See, we have a whole group of people that God sent. I mean, our Lord talks about angels. Every ancient text talks about angels.
+Oh sure.
+
+[01:44:00] Art Bell:  
+Oh sure?
+
+[01:44:01] Sylvia Browne:  
+Oh sure. Oh, absolutely, angels do marvelous things. They're the messengers of God, besides our guides. See, we have a whole group of people that God sent. I mean, our Lord talks about angels. Every ancient text talks about angels.
 
 [01:44:21] Art Bell:  
 Angels are not entities that were once mortal, are they?

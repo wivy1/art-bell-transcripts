@@ -395,7 +395,7 @@ Yes, and I've used those modalities, and they do work. I know exactly what you'r
 In other words, instead of doing things the traditional way, eventually, perhaps with rockets that burn fuel, with medicine that blunderbusses its way into our bodies to make changes, with radiation and chemotherapy and all the rest of it, there may be alternatives you're suggesting to all of that.
 
 [00:34:55] Brian O'Leary:  
-Exactly, there are new approaches to science that are totally different than before, and some of them have to do with consciousness, just our ability to change things in the material world, whether healing or
+Exactly, there are new approaches to science that are totally different than before, and some of them have to do with consciousness, just our ability to change things in the material world, whether it's healing or
 
 [00:35:16] Art Bell:  
 With the power of our own mind.

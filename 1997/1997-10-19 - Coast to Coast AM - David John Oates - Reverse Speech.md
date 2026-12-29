@@ -982,7 +982,7 @@ All right.
 That they are following him
 
 [00:34:20] Brother Theron (recording):  
-No.
+Oh, wait a minute now.
 
 [00:34:21] David John Oates:  
 Sorry? Oh, mate, let's start this again. Okay. Okay, we got a slight problem here. We do it again.
@@ -991,7 +991,7 @@ Sorry? Oh, mate, let's start this again. Okay. Okay, we got a slight problem her
 That they are following him
 
 [00:34:29] Brother Theron (recording):  
-No.
+Oh, wait a minute now.
 
 [00:34:30] Art Bell (recording):  
 Because they are planning to assassinate Farrakhan?
@@ -1198,7 +1198,13 @@ Particularly with infants, which I love. They are my favorite.
 All right. We actually we should do a couple of them.
 
 [00:41:26] Art Bell:  
-Yeah, please go right ahead. By all means, I presume from time to time people send you their own.
+Yeah, please go right ahead.
+
+[00:41:28] David John Oates:  
+Okay.
+
+[00:41:28] Art Bell:  
+By all means, I presume from time to time people send you their own.
 
 [00:41:31] David John Oates:  
 Oh yeah, we get quite a few sent to actually. I get many reversals sent to me, and we're gonna pull up a couple of these kids now. Yeah, and you've got to realize while I'm pulling this up that reverse speech as a science is still in its very early stages. It's like the crystal radio set is the closest comparison I can get to it, and I'm sure 20 years from now I'm going to look back at what we've done in this current time, and laugh at the complexity and the labour that we went through. And okay, the first kid I'm going to play actually has a very simple metaphor that may introduce you to this whole concept. And this is a child. I was over the. This is me speaking, and I was over the parents' house talking, and you can hear the kids singing in the background.
@@ -1776,7 +1782,7 @@ I make him sing on it.
 I make him sing on it.
 
 [01:01:48] David John Oates:  
-Yeah, and I actually heard you say that forwards in one of your interviews talking to someone. I'm making him sing, and I can't remember which interview that came from. But see,
+Yeah, and I actually heard you say that forwards in one of your interviews talking to someone. I'm making him sing, and I can't remember which interview that came from. But "sing"
 
 [01:01:58] Art Bell:  
 Oh, that would have been an Area 51 call, I'm sure.

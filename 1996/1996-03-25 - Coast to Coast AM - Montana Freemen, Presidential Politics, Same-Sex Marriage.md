@@ -698,7 +698,7 @@ Hi. Well, regarding this idea that you know civilization collapsed, yeah, partly
 What is a functional semi-atheist?
 
 [01:12:43] Caller 13:  
-Someone who lives like one? I mean, they might go to church or they might not, but their concept of God, if any, is very amorphous. It does not affect their behavior. Their real primary values, you know, making a buck and so on. I don't think these people are going to be that much impacted by life from Elsa. However, I.
+Someone who lives like one? I mean, they might go to church or they might not, but their concept of God, if any, is very amorphous. It does not affect their behavior. Their real primary values, you know, making a buck and so on. I don't think these people are going to be that much impacted by life from elsewhere. However, I do think that-
 
 [01:13:04] Art Bell:  
 May I please ask you where you are? I can hear about a thousand people in the background.
@@ -820,7 +820,19 @@ You desire it. All right.
 I desire- I've been waiting for the day, and I'm excited about these new happenings in San Francisco.
 
 [01:18:17] Art Bell:  
-I can imagine. Right. Hold on, Ryan. Hold on. Let's see who else we've got here. Your first name, please.
+I can imagine. Right. Hold on, Ryan.
+
+[01:18:18] Caller 15 (Ryan):  
+Yes.
+
+[01:18:19] Art Bell:  
+Hold on.
+
+[01:18:19] Caller 15 (Ryan):  
+Okay.
+
+[01:18:20] Art Bell:  
+Let's see who else we've got here. Your first name, please.
 
 [01:18:22] Caller 16 (John):  
 John.

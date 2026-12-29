@@ -122,7 +122,7 @@ Thank you.
 Thanks, Brandy. It is enough to scare anybody, huh? Where we're headed, that is. Yes, I find the argument compelling. I don't know that I buy it totally, but the question is: Is human evolution finally over? And the scientist bases his theory on the fact that in the West we have eliminated the process of natural selection. Natural selection, of course, being basically the strong survive, the weak do not, and so the genome is enriched, and we continue to change and become stronger. Now, of course, we're very compassionate here in the West, and we do we save people, we keep people alive who would normally never, never, never be able to continue to live without heroic medical techniques that we have now. And so, you could make that case. Now, it could be all wrong, and this young lady could be exactly right that the factors influencing evolution have changed. Therefore, we will become something else, simply something else. Maybe we'll kind of merge with computers somehow. We're slowly doing that now. Anyway, east of the Rockies, you're on the air. Hello.
 
 [00:24:49] Caller 2 (Harvey):  
-Well.
+Mr. Bell?
 
 [00:24:51] Art Bell:  
 Yes, sir.
@@ -304,10 +304,7 @@ I'll tell you a little story about how I ate when I was there, that might amuse 
 Anyway, Okinawa was a kind of an interesting place, and I lived when I went back in Naha, which is the main city, capital city of was of Okinawa, and now a prefecture actually, the island is a prefecture of Japan. But it wasn't then. At any rate, I lived as a civilian. You know, once I came back and I was no longer associated with the Air Force, I liked it so much I went back. Then I had to sort of live as a Japanese person, an Okinawan would live, and that means that I had to eat mostly what they would eat. And so the only way you could do it would be to go into a restaurant, and they had many of those, and all the menus were put on little little strips of paper that would hang from above the counter, and of course not knowing how to read Kanagani at that point, and certainly not Kanji, still can't read Kanji. What I was forced to do would be I would go into the restaurant and I would just look at the pieces of paper, not knowing what any of them meant, and I would point at one of them, and they would bring me stuff. Now, sometimes there was stuff in this bowl that you know, like you wouldn't recognize, floating stuff like teeth. I mean, not really teeth, I suppose, but you know, you never quite tell exactly what it was. It's floating in there, and sometimes you'd get rice, which was always easy and good, and sometimes you'd get other things that were indiscernible, and so, but you ate them, you know. And instead of starving to death, you ate them. But that's the way you had order until I learned. And you know, I made friends and I began to learn which strip to point to.
 
 [00:33:13] Art Bell:  
-West of the Rockies, you are on the air. Hello, hello there. Going once, going twice, gone.
-
-[00:33:19] Art Bell:  
-First-time caller line. You're on the air.
+West of the Rockies, you are on the air. Hello, hello there. Going once, going twice, gone. First-time caller line. You're on the air.
 
 [00:33:21] Caller 5 (Leonard):  
 Hello, Art.
@@ -352,7 +349,13 @@ I have. First of all, I've been a science fiction fan for 40 years. I've seen ev
 What is the issue of After Dark?
 
 [00:34:16] Caller 5 (Leonard):  
-It is December 1996. December. Volume 2, number 12.
+It is December 1996.
+
+[00:34:20] Art Bell:  
+December of '96.
+
+[00:34:21] Caller 5 (Leonard):  
+Volume 2, number 12.
 
 [00:34:22] Art Bell:  
 Volume 2, number 12.
@@ -1736,7 +1739,7 @@ Excuse me. I think an autopsy would have been indicated if there was some questi
 Oh, so in other words, it could have been that she really didn't want anybody to know. That's it. May I ask you one other thing?
 
 [02:29:58] Janis Amatuzio:  
-Really?
+Certainly.
 
 [02:29:58] Art Bell:  
 This is a very very sensitive topic, and it's one you don't have to broach. You don't have to answer. But there are a lot of people. We know we have a lot of cancer. We have a lot of really terrible ways, I suppose, to die. And I think I know, and I think most or a lot of people in the country know that there comes a time in the treatment of a patient where pain control and the hastening of death become a very blurry line, indeed. And I've had personal experience with some of my friends who have passed, who I know were given a pain medication that would likely result in their death, and how common a practice, in your opinion, doctor, is that?
@@ -1817,10 +1820,10 @@ So you remember going in and out and in and out of your body?
 Oh yes, I had to. I mean, I kept watching the machines, and I didn't want to go too far. I had experience when I was real little because nobody told me I couldn't leave. You know, so but this made me do it, and I you can't talk over there. You have to use your intent. And after I got out, I couldn't form a complete sentence for weeks. I mean, poison control center was calling me a few times a day, but now I got this nerve problem. Like I said, they just had that practice on me. Cancer is like a 27 on a 50 scale, and this is like a 43 RSD. And I can actually see my dead brother and my grandpa, and people that know me know that I can because they know I'm kind of weird, but I don't lie. And I, their conscious entities are still around sometimes. And I just wanted you to know about that, and was wondering how often things like that happen that people can actually see on the other side afterwards.
 
 [02:36:38] Art Bell:  
-Generally, sir, pretty frequently is the answer. We were talking about that earlier that people that don't go in some instant way. Do seem to begin to see others around them, not even necessarily loved ones or relatives, but others. And this is a pretty frequent report to the point where people in hospices, you know, for those who are dying, as the doctor said, once they say they're starting to see people, they know they're very close to death.
+Generally, sir, pretty frequently is the answer. We were talking about that earlier that people that don't go in some instant way. Do seem to begin to see others around them, not even necessarily loved ones or relatives, but others. And this is a pretty frequent report to the point where people in hospices, you know, for those who are dying, as the doctor said, once they say they're starting to see people, they know they're very close to death. Boy.
 
 [02:37:09] Janis Amatuzio:  
-Boy, has this changed your life at all?
+Has this changed your life at all?
 
 [02:37:12] Art Bell:  
 Has this changed my life?

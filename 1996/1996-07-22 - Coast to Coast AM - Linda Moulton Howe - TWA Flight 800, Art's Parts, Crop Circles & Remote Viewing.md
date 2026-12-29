@@ -874,10 +874,7 @@ Yeah, but when you play that song, you know that by that Armstrong guy.
 Yeah.
 
 [00:58:18] Caller 9 (Jason):  
-That makes me happier. I don't really think about it.
-
-[00:58:22] Caller 9 (Jason):  
-Could you play that when I hang up?
+That makes me happier. I don't really think about it. Could you play that when I hang up?
 
 [00:58:24] Art Bell:  
 Well, I just played it last hour.
@@ -1871,10 +1868,10 @@ Wow,
 It was pretty incredible. I mean, it was a mind blower.
 
 [01:35:58] Art Bell:  
-Well, I've had some pretty unusual bathroom experiences, but nothing to rival
+Well, I've had some pretty unusual bathroom experiences, but nothing to rival that, sir.
 
-[01:36:02] Caller 23 (Ken):  
-That. Well, I found out that God is within us. The last place I looked, but after that, a lot of strange occurrences. That started me on a journey, and this Fourth of July.
+[01:36:05] Caller 23 (Ken):  
+Well, I found out that God is within us. The last place I looked, but after that, a lot of strange occurrences. That started me on a journey, and this Fourth of July.
 
 [01:36:16] Art Bell:  
 Wait, wait, wait, wait! You you were in the bathroom and you disappeared in a flash of light. Obviously, you had to at some point reappear. Where where where were you when you came back? Were you in a stall or?
@@ -2060,16 +2057,10 @@ Hello, I'm calling from Hawaii.
 Yes, well, you have much echo there.
 
 [01:46:15] Caller 26:  
-Okay, and I just wanted to let you know that if I had, I'm only 17, but if I had, say, 10 years to go back in time, like
+Okay, and I just wanted to let you know that if I had, I'm only 17, but if I had, say, 10 years to go back in time, like, if I knew then what I know now.
 
 [01:46:26] Art Bell:  
-No,
-
-[01:46:26] Caller 26:  
-It has to. No,
-
-[01:46:27] Art Bell:  
-I'm sorry, it's got to be 20 years. So tell us about your pre-birth experience.
+No, it has to- no, I'm sorry, it's got to be 20 years. So tell us about your pre-birth experience.
 
 [01:46:32] Caller 26:  
 Pre-birth experience.
@@ -2123,13 +2114,19 @@ Well, look, it's a small price to pay for living in paradise.
 True, but a lot of things people don't really realize that, but a lot of things cost a lot of money over here.
 
 [01:47:37] Art Bell:  
-Like milk
+No.
 
 [01:47:37] Caller 26:  
-Costs $5, and
+Like milk costs $5, and
 
 [01:47:39] Art Bell:  
-Milk costs. Wait a minute, wait a minute. Oh, whoa, whoa, whoa! Is that a half gallon of milk for 5 bucks?
+Milk costs-
+
+[01:47:39] Caller 26:  
+Rent, rent.
+
+[01:47:40] Art Bell:  
+Wait a minute, wait a minute. Oh, whoa, whoa, whoa! Is that a half gallon of milk for 5 bucks?
 
 [01:47:45] Caller 26:  
 No, it's a gallon of milk for $5.
@@ -3249,13 +3246,16 @@ Atlanta, Georgia, home of the madness.
 Oh, definitely, I ran away from it.
 
 [02:23:36] Art Bell:  
-Oh, I don't blame you. It's so hot down there too. It does not. You know, I look at the people in Atlanta right now, and they, you know, on CNN and stuff, and they don't look like they're having fun.
+Oh, I don't blame you. It's so hot down there too. It does not. You know, I look at the people in Atlanta right now, and they, you know, on CNN and stuff,
+
+[02:23:44] Caller 41:  
+Oh yeah.
+
+[02:23:45] Art Bell:  
+And they don't look like they're having fun.
 
 [02:23:47] Caller 41:  
-They're not. Most of them ran away if they could.
-
-[02:23:49] Caller 41:  
-And I have a question. I never listen to the radio at all, and I'm visiting my mother here in Columbia, Tennessee, and she's got me listening to you, and I was wondering where I could get you in Georgia.
+They're not. Most of them ran away if they could. And I have a question. I never listen to the radio at all, and I'm visiting my mother here in Columbia, Tennessee, and she's got me listening to you, and I was wondering where I could get you in Georgia.
 
 [02:24:01] Art Bell:  
 Atlanta is one of the very few places we are not yet in, and you do two things when you get to Atlanta: call the talk stations and tell them to try to carry our program.
@@ -3372,7 +3372,10 @@ Really.
 And photographed the buildings as they were shown in his book. And if you'd like, I could send you those.
 
 [02:27:42] Art Bell:  
-I would. I would appreciate that. They're kind of interesting.
+I would. I would appreciate that.
+
+[02:27:43] Caller 42 (Mike):  
+They're kind of interesting.
 
 [02:27:44] Art Bell:  
 Oh, I
@@ -3651,10 +3654,10 @@ So you're not going to want to miss that.
 Oh yeah, I and I've got the book.
 
 [02:43:33] Art Bell:  
-Okay, there you go.
+Okay, there you go. Is it a good book?
 
-[02:43:35] Caller 46:  
-Is it a good book? I just bought it, but my wife's read it and said it's really good.
+[02:43:38] Caller 46:  
+I just bought it, but my wife's read it and said it's really good.
 
 [02:43:42] Art Bell:  
 All right.
@@ -3849,10 +3852,10 @@ Well, I this whole thing is beginning to get very weird. The reporting on it is 
 That's right.
 
 [02:48:39] Art Bell:  
-They should still be pinging. They still
+They should still be pinging.
 
 [02:48:41] Caller 47 (Betty):  
-Should be pinging.
+They still should be pinging.
 
 [02:48:42] Art Bell:  
 And I would say one of the major reasons they might not be is because they might not be there anymore.

@@ -663,7 +663,7 @@ Right. Well, okay. He does say that. He says shortly thereafter, whatever that m
 If you heard, Seth, that the dish in Germany was confirming as is said up there, what Paul Dore and what now this other amateur in - near Normandy have confirmed, would you then begin to warm up a little bit if you - if that became - if that was true?
 
 [01:03:52] Seth Shostak:  
-Oh, you bet, Art. I mean, I'm - listen, as I say, I'm not, you know, trying to be intransigent, but I'm just looking at the evidence. And if you had you know some of the staff astronomers there at Effelsberg, and they said, you know, "This is an extraterrestrial source. This is not terrestrial interference." You bet, you bet. I would pay strong attention to that. But let's see. One other thing that struck me in Mr. Benton's letter there from Guernsey.
+Oh, you, you bet, Art. I mean, I'm - listen, as I say, I'm not, you know, trying to be intransigent, but I'm just looking at the evidence. And if you had you know some of the staff astronomers there at Effelsberg, and they said, you know, "This is an extraterrestrial source. This is not terrestrial interference." You bet, you bet. I would pay strong attention to that. But let's see. One other thing that struck me in Mr. Benton's letter there from Guernsey.
 
 [01:04:19] Art Bell:  
 Right.

@@ -1352,7 +1352,13 @@ Well, that's a good question. That about then it occurred to somebody to look at
 Right.
 
 [01:26:34] Caller 10 (John):  
-So they tracked it back to the time that you know just before the because it would have passed over whatever it was first. You know, it's the first thing in our array, and it showed on the our starboard side a large metallic object. Well, at least you can't be sure it's metallic, but it was a strong echo. So you know it was either rock or metallic, and there are no rocks there. And this thing, this side scan sonar throws a signal out sideways on both sides. Right. It doesn't show anything directly underneath.
+So they tracked it back to the time that you know just before the because it would have passed over whatever it was first. You know, it's the first thing in our array, and it showed on the our starboard side a large metallic object. Well, at least you can't be sure it's metallic, but it was a strong echo. So you know it was either rock or metallic, and there are no rocks there. And this thing, this side scan sonar throws a signal out sideways on both sides.
+
+[01:27:10] Art Bell:  
+Right.
+
+[01:27:10] Caller 10 (John):  
+It doesn't show anything directly underneath.
 
 [01:27:12] Art Bell:  
 I understand.
@@ -2588,22 +2594,28 @@ She was she was on the what?
 On a dais, was like about 3 feet off the ground.
 
 [02:24:20] Art Bell:  
-Oh yes, I see. Okay. And
+Oh yes, I see. Okay.
 
 [02:24:21] Caller 20:  
-Not doing anything, but she had brilliant red shoes, brilliant red lipstick, long auburn hair,
+And not doing anything, but she had brilliant red shoes, brilliant red lipstick,
 
-[02:24:27] Art Bell:  
-And
+[02:24:25] Art Bell:  
+Yeah.
+
+[02:24:25] Caller 20:  
+Long auburn hair,
+
+[02:24:26] Art Bell:  
+Mm-hmm.
 
 [02:24:27] Caller 20:  
-A leather beret in her hair.
+And a leather barrette in her hair.
 
 [02:24:30] Art Bell:  
 Sounds good.
 
 [02:24:31] Caller 20:  
-All right. About 35 years later, I was in a discussion group in Phoenix, Arizona. wasn't very productive, so I was just getting ready to leave. The doorbell rang. The hostess opened the door. There was the girl, the red shoes, the red lipstick, and the leather beret.
+All right. About 35 years later, I was in a discussion group in Phoenix, Arizona. wasn't very productive, so I was just getting ready to leave. The doorbell rang. The hostess opened the door. There was the girl, the red shoes, the red lipstick, and the leather barrette.
 
 [02:24:48] Art Bell:  
 The whole thing, huh?
@@ -3044,16 +3056,16 @@ No.
 Oh, well, then you're out of luck anyway.
 
 [02:34:58] Caller 23 (Stephen):  
-I'm out of luck. Okay. All right. Oh boy, I was the one that called before, and I told you the story about the bird that laid the egg in my hand. Oh
+I'm out of luck. Okay. All right. Oh boy, I was the one that called before, and I told you the story about the bird that laid the egg in my hand.
 
-[02:35:08] Art Bell:  
-Yes.
+[02:35:07] Art Bell:  
+Oh, yes!
 
 [02:35:08] Caller 23 (Stephen):  
-Yeah. That was
+Yeah. That was me.
 
 [02:35:10] Art Bell:  
-A totally cool story.
+That was a totally cool story.
 
 [02:35:12] Caller 23 (Stephen):  
 Yeah. It. I can't. Oh, I. I thought I had some other interesting stories, but
@@ -3083,7 +3095,10 @@ I don't do away with anything. Sometimes things go into hibernation for a while,
 Yeah. Yeah. Okay.
 
 [02:35:54] Art Bell:  
-All right. Well, listen, I got to run. Okay. All right. I'll call you back another time.
+All right. Well, listen, I got to run.
+
+[02:35:55] Caller 23 (Stephen):  
+Okay. All right. I'll call you back another time then.
 
 [02:35:57] Art Bell:  
 All right. Thank you very much. Take care. On my Alien slash Immortal line, you're on the air.

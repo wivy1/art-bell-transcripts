@@ -68,14 +68,20 @@ Hi.
 [00:24:31] Caller 1:  
 I called because I was amused and a little objecting to your supposed, you know, seemingly harping on the 72 years old because I'm 72, but no way on God's green earth could I do what she's doing.
 
+[00:24:46] Art Bell:  
+Well,
+
 [00:24:47] Caller 1:  
-And again, I don't know any guys who could either.
+Then again, I don't know any guys who could either.
 
-[00:24:49] Caller 1:  
-I wouldn't do it.
+[00:24:49] Art Bell:  
+I wouldn't do it. I'm almost 60, a month away, and I wouldn't do that. Not a chance.
 
-[00:24:51] Art Bell:  
-I'm almost 60, a month away, and I wouldn't do that. Not a chance. I mean, have you ever been on the Pacific?
+[00:24:56] Caller 1:  
+Right.
+
+[00:24:56] Art Bell:  
+I mean, have you ever been on the Pacific?
 
 [00:24:59] Caller 1:  
 Not to sail.
@@ -87,7 +93,13 @@ Well,
 You know, I've sailed on the Atlantic.
 
 [00:25:04] Art Bell:  
-Well, right. Well, then, okay, that's good enough. You know, there can be mountains of waves out there, and your little tiny 32-foot boat is like a speck of sand on the desert, riding these monstrous waves. I can't even imagine it. But who knows what would be going through her mind?
+Well, right. Well, then, okay, that's good enough. You know, there can be mountains of waves out there, and your little tiny 32-foot boat is like a speck of sand on the desert, riding
+
+[00:25:16] Caller 1:  
+Right.
+
+[00:25:17] Art Bell:  
+these monstrous waves. I can't even imagine it. But who knows what would be going through her mind?
 
 [00:25:25] Caller 1:  
 Well, I think she, you know, she seems like a really interesting person, and I think that she's obviously somebody who skates near the edge.
@@ -523,6 +535,9 @@ Well, I just can't believe she's out there in that tiny craft alone. I just I'm 
 
 [00:42:17] Caller 8:  
 When you're out there, you know why. You know why when you're out there, and it's just beautiful. The sky is incredible, and you know the ocean can be friendly, and you know it can also be violent. But you know she's a capable woman. You know she's real capable, and I didn't take her to be 72 at all.
+
+[00:42:39] Art Bell:  
+Yes.
 
 [00:42:39] Caller 8:  
 Not at all. You know, she's, you know, a person of that vitality. You know she's just younger. Everybody was fascinated with her, anyway.

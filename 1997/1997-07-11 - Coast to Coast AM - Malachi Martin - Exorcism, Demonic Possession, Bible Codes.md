@@ -146,7 +146,13 @@ Oh yes.
 Good.
 
 [00:21:49] Malachi Martin:  
-That's what I am, and that's what I profess to be. Good. I'm just noting that small point as a consequence of my the status I sought to get. About politicking clergy, yes. About politics itself, it's a very, very trying affair for the soul, Art, I think, because you've got to make so many compromises.
+That's what I am, and that's what I profess to be.
+
+[00:21:52] Art Bell:  
+Good.
+
+[00:21:52] Malachi Martin:  
+I'm just noting that small point as a consequence of my- the status I sought to get. But politicking clergy, yes. About politics itself, it's a very, very trying affair for the soul, Art, I think, because you've got to make so many compromises.
 
 [00:22:09] Art Bell:  
 Well, yes, and I, you know, I don't want to launch into a big political discussion, but I'll say this about politics: there was a day when I discussed it frequently, or even most of the time on the radio, and in the last years, Father.
@@ -1970,13 +1976,28 @@ E 66th Street, New York, New York 10021. And when you write, I want to give you 
 Teresa.
 
 [02:10:30] Malachi Martin:  
-Teresa, yes. So say I am the person you call Teresa, and I'll know who we're talking about.
+Teresa, yes. So say I am the person you call Teresa,
+
+[02:10:35] Caller 9 (Tiziana):  
+Okay.
+
+[02:10:35] Malachi Martin:  
+and I'll know who we're talking about.
 
 [02:10:36] Caller 9 (Tiziana):  
-Okay. All right. Great. Thank you so much. I just feel so much at ease now.
+Okay.
 
-[02:10:41] Art Bell:  
-God bless you. Take care, and thank you very much for the call. Repeat your address, good and slowly, Father.
+[02:10:37] Malachi Martin:  
+All right?
+
+[02:10:38] Caller 9 (Tiziana):  
+Great. Thank you so much. I just feel so much at ease now.
+
+[02:10:42] Malachi Martin:  
+God bless you.
+
+[02:10:42] Art Bell:  
+Take care, and thank you very much for the call. Repeat your address, good and slowly, Father.
 
 [02:10:48] Malachi Martin:  
 Yes, I will. 217, 217 East 66th Street, New York, New York 10021.

@@ -1154,7 +1154,13 @@ Do you know? It's a it's kind of a backwards question, but are you very aware of
 They see us in a very different way, as they see the world in a different way. It seems to me that when they leave the limitations of this three-dimensional world, there is an opening, an awareness, if you will, of the consciousness and a larger expansion of consciousness, where they see the soul not just in this lifetime but many lifetimes as one, and they see the limitations they place on themselves. They see the lessons that they've come back on this earth to learn. They see the gifts that that soul has, their strengths, their weaknesses, and I can't tell you nine times out of ten they come back in their with the readings and communication, and they say, Oh gosh, if only I knew now what I you know knew then, but I know now. If only I loved more. If only I used that element of love, I could have brought so much more powerful things into my life, in my life, in everyone's I touched. They talk about that quite often.
 
 [01:10:55] Art Bell:  
-All right, Bob in Minneapolis asks, please ask James about the interactions between dead humans, E.T.s, and interdimensional beings, being able to talk to the other side. Have you become aware of entities other than human?
+All right, Bob in Minneapolis asks, please ask James about the interactions between dead humans,
+
+[01:11:02] James Van Praagh:  
+Yeah.
+
+[01:11:02] Art Bell:  
+E.T.s, and interdimensional beings. Being able to talk to the other side. Have you become aware of entities other than human?
 
 [01:11:13] James Van Praagh:  
 Oh yes, indeed. I love people who. It's funny when I do these lectures and people say, "Well, you know, what we just this is it. We are dead, and that's it. We're the only ones that live. We're the only ones that are around." I say, "Wait, that's a little bit ignorant because you cannot possibly think that we're the only life form there possibly is, and this is the only expression of life." I do believe, and I have been told, and I have experienced myself, other dimensions, other forms of life, those who live in other places outside of our galaxy.
@@ -2006,7 +2012,13 @@ Hi. Hi. You mentioned earlier that spirits can rip or attach themselves to the a
 Well, you know, again, it could be many, many things. Number one, could be I have to say that the possibility is not just spiritual attachment. It could also be a chemical attachment. It could be a chemical thing. It could be something going on physically to the brain. There could be an imbalance as well. I mean, I can't say that a general statement that it's just a spirit attachment. Let's say it is a spiritual attachment. Number one, I think that that person has number one if they're aware of that. They're aware that things are very differently going on with them. Number one is the awareness that they have, so they can do something about that.
 
 [02:03:38] Art Bell:  
-Well, that really was his question. Will it last forever virtually, or is there remedy?
+Well, that really was his question.
+
+[02:03:40] James Van Praagh:  
+Yeah.
+
+[02:03:40] Art Bell:  
+Will it last forever virtually, or is there remedy?
 
 [02:03:45] James Van Praagh:  
 No, I think that I don't think it will last forever. I think it depends on the individual and how willing they are to change things, to get to know themselves, get back into their own space. It's hard to say, you know. I mean, so many people go around this world as prisoners to their world and prisoners to the people in their world. So many of us do. Again, I think it comes back to really going back within oneself, empowering oneself, learning how to get back to who you are. Whether that's through meditation, whether it's through exercises, techniques, and self empowerment, there are ways of getting back. If it lasts forever, it's hard to say, you know. Some last for several years. Some could last a lifetime.

@@ -737,12 +737,12 @@ We think we have. Well, every every freedom is an illusion of one sort or anothe
 Yeah, that's really something to think about. Freedom is. How did you put it again?
 
 [00:50:07] John A. Nolan:  
-I think I said every man's freedom is his own illusion, or something. That's
+I think I said every man's freedom is his own illusion, or something.
 
 [00:50:13] Art Bell:  
-What you said. That like the Matrix itself.
+That's what you said. That sounds like the Matrix itself.
 
-I mean, we're here. We are walking around thinking we're free and we're private, and you know, happy days are here again, or still here, or something. And the world is a pretty cool place, but the world is actually a pretty scary place.
+I mean, we- here we are walking around thinking we're free and we're private, and you know, happy days are here again, or still here, or something. And the world is a pretty cool place, but the world is actually a pretty scary place.
 
 [00:50:33] John A. Nolan:  
 A very dangerous place. And so, I guess that one of the questions is: To what extent are you willing to give up a certain degree of your privacy, as long as it doesn't affect you directly? I mean, you know,
@@ -964,7 +964,13 @@ John, John. Oh, I'm sorry. I don't know. The answer is I'll give you my answer r
 Well, how about this? Let me ask you the question. Now, I,
 
 [01:03:54] Art Bell:  
-What I'm, John. Oh, I'm sorry. What I'm pissed off about is the fact that I wasn't asked.
+What I'm, what I'm, John.
+
+[01:03:56] John A. Nolan:  
+Oh, I'm sorry.
+
+[01:03:56] Art Bell:  
+Look, What I'm pissed off about is the fact that I wasn't asked.
 
 [01:03:59] John A. Nolan:  
 Right.
@@ -997,10 +1003,16 @@ Yeah, well, I mean, it gets to kind of like the issue of gun control. You're goi
 Yes.
 
 [01:05:06] John A. Nolan:  
-So I guess that the issue is if you want to go beyond trying to cause that one in a billion piece of legislation to make it up the chain, then what do you do? You take some personal actions, and there are personal actions that you can take as companies take action. Like
+So I guess that the issue is if you want to go beyond trying to cause that one in a billion piece of legislation to make it up the chain, then what do you do? You take some personal actions, and there are personal actions that you can take as-
+
+[01:05:25] Art Bell:  
+Like-
+
+[01:05:25] John A. Nolan:  
+As companies take actions.
 
 [01:05:26] Art Bell:  
-What?
+Like what?
 
 [01:05:27] John A. Nolan:  
 Well, for example, you know, you remember last time I was on, we were talking about my book Confidential, and the third section of that is all dedicated to helping a company protect itself. But you know, the exact same principles apply when you're protecting yourself, not just your company.
@@ -1015,22 +1027,28 @@ Okay, first thing is you know you got to have a rational level of awareness of w
 Well, I don't know that though. I know I'm being listened to. I don't know what kind of threat that may represent.
 
 [01:06:05] John A. Nolan:  
-Sure. Well, on one level, you say everybody now understands, courtesy of you and many other people, that Echelon is capable of intercepting every phone call that everybody
+Sure. Well, on one level, you say everybody now understands, courtesy of you and many other people, that Echelon is capable of intercepting every phone call that-
 
-[01:06:17] Art Bell:  
-Makes.
+[01:06:15] Art Bell:  
+Yeah. Everybody makes.
 
 [01:06:18] John A. Nolan:  
-That everybody makes. So that means I will not discuss anything over a telephone line that that I wouldn't want my mother to know about, or that I wouldn't want on the front page of the Wall Street Journal. I mean, there are very few times.
+That everybody makes.
+
+[01:06:19] Art Bell:  
+Yeah.
+
+[01:06:19] John A. Nolan:  
+So that means I will not discuss anything over a telephone line that that I wouldn't want my mother to know about, or that I wouldn't want on the front page of the Wall Street Journal. I mean, there are very few times.
 
 [01:06:35] Art Bell:  
-That that includes a whole lot of stuff, John. Oh,
+That that includes a whole lot of stuff, John.
 
 [01:06:39] John A. Nolan:  
-Sure it does.
+Oh, sure it does.
 
 [01:06:39] Art Bell:  
-I mean, a whole lot of stuff. I mean, let's face real facts here. There's a lot of guys who've got mistresses,
+I mean, a whole lot of stuff. I mean, let's, let's face real facts here. There's a lot of guys who've got mistresses,
 
 [01:06:46] John A. Nolan:  
 Sure.

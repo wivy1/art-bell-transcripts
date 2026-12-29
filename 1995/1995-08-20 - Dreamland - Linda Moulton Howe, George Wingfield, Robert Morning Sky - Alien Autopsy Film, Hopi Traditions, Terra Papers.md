@@ -66,7 +66,7 @@ In terms of this autopsy footage,
 I can't hear you.
 
 [00:05:42] Linda Moulton Howe:  
-Said this was now a clearer presentation of some of this footage. Was there anything about this now that struck you as being particularly impressive to you as being the autopsy of something that was not human?
+You said this was now a clearer presentation of some of this footage. Was there anything about this now that struck you as being particularly impressive to you as being the autopsy of something that was not human?
 
 [00:05:56] George Wingfield:  
 Well, I think seeing it the second time through, you noticed an awful lot of detail which you probably missed the first time through. The people who are viewing this first time, I think some of them were shocked or really quite turned off by what they were looking at because most people are not familiar with autopsies, and this is really in your face. And I don't think there's much doubt about it that what was being autopsied was a corpse of some variety and not, as some people would have you believe, a plastic dummy.
@@ -183,10 +183,10 @@ Well, this is very confusing. But the crash the cameraman refers to occurred on 
 All right, I have one more question. Then we've got to get out of here. It is the following: You have seen the film. The American public has not yet seen the film when it is broadcast in America. And Linda, maybe you'll be qualified to speak on this, or both of you. How is it going to, in your opinion, affect the American public?
 
 [00:21:21] George Wingfield:  
-Well, I can tell you what is going to be said in that film. The researchers... there's a lot of denial and prejudice against the idea that this could possibly have been an alien craft. And I think an awful lot of researchers, especially people who are not into the field of UFOs, will find some alternative solution and say you're going to be told that these corpses, which are seen in the autopsy are the victims of nuclear testing, the victims of genetic engineering, the victims of germ warfare, all sorts of solutions of that kind are going to come up, and I don't buy any of them because, frankly, I mean, germ warfare, nuclear testing, doesn't
+Well, I can tell you what is going to be said in that film. The researchers... there's a lot of denial and prejudice against the idea that this could possibly have been an alien craft. And I think an awful lot of researchers, especially people who are not into the field of UFOs, will find some alternative solution and say you're going to be told that these corpses, which are seen in the autopsy are the victims of nuclear testing, the victims of genetic engineering, the victims of germ warfare, all sorts of solutions of that kind are going to come up, and I don't buy any of them because, frankly, I mean, germ warfare, nuclear testing...
 
 [00:22:03] Linda Moulton Howe:  
-Produce six fingers and six hands.
+Doesn't produce six fingers and six hands.
 
 [00:22:05] George Wingfield:  
 No way, no way, and it doesn't enlarge your head and doesn't make you look like that. These creatures are creatures, and as far as we know, they are definitely not latex dummies. There may be other explanations, but I don't buy any of the ones I've just mentioned.
@@ -462,13 +462,13 @@ But of greater significance, as I understand this from my information, is that t
 All right, Robert. Let's take a few phone calls.
 
 [01:10:53] Caller 1:  
-I'm calling from New Orleans, Kenny.
+Hi, I'm calling from New Orleans. It's Kenny.
 
 [01:10:55] Art Bell:  
-New Orleans,
+New Orleans. Yes, sir.
 
 [01:10:56] Caller 1:  
-Yes, sir. I have a question about crop circles. There's a sign for male and female. Does that go back to crop circles, where you know? There are the circle and the line, and the
+I have a question about crop circles. There's a sign for male and female. Does that go back to crop circles, where you know? There are the circle and the line, and the
 
 [01:11:09] Art Bell:  
 Yes, Robert. There are many symbols in crop circles that appear to be the symbols for man or woman.
@@ -488,10 +488,16 @@ And again, my mind races back to the Faxer, and I'm sure he's not going to like 
 Well, a contemporary ism here. In order to understand the life of Mother Earth or that Mother Earth is alive, is it necessary to get in touch with, in essence, one's feminine side, or is it sexist to even say something like that?
 
 [01:12:42] Robert Morning Sky:  
-I would suggest that it is probably easier to get in touch with a female essence if you are in touch with your own female essence. I mean, if we apply that to male female relationships within human beings, I would suggest that the man who has or is in touch with his own femininity is more likely to more quickly or more readily have a relationship with a female. Though it's not necessary, it certainly gives you an advantage.
+I would suggest that it is probably easier to get in touch with a female essence if you are in touch with your own female essence. I mean, if we apply that to male female relationships within human beings, I would suggest that the man who has or is in touch with his own femininity is more likely to more quickly or more readily have a relationship with a female. Though it's not necessary, it certainly gives you an advantage. And...
 
-[01:13:16] Art Bell:  
-And well, is femininity even the right term? Maybe just not in intuition or the intuitive ability.
+[01:13:17] Art Bell:  
+Well, is femininity even the right term? Maybe just...
+
+[01:13:20] Robert Morning Sky:  
+I'm not...
+
+[01:13:20] Art Bell:  
+Intuition or the intuitive ability?
 
 [01:13:24] Robert Morning Sky:  
 That's... I really, I think you're correct. I think that's true. I really have a tough time with the labels male, female, femininity, and certainly passive and aggressive, the intuitive and the logical, those kind of things. I think are appropriate. So I do agree with that. Yes.
@@ -601,7 +607,13 @@ Good evening, gentlemen.
 Hi. Speak up, good and loud for us. Get close to the phone and go ahead.
 
 [01:23:20] Caller 5 (Steve):  
-How's the line? Okay. Well, I said the fax. I think the fax pretty much contains a good sampling of what I had to rebut to what Mr. Morning Sky had said.
+How's the...
+
+[01:23:21] Art Bell:  
+Fine.
+
+[01:23:22] Caller 5 (Steve):  
+Okay. Well, I said the fax. I think the fax pretty much contains a good sampling of what I had to rebut to what Mr. Morning Sky had said.
 
 [01:23:35] Art Bell:  
 Well, why don't you do it yourself?
@@ -1036,10 +1048,10 @@ Okay, so is there...
 And if you see them that way.
 
 [02:06:40] Caller 14 (Terry):  
-So then we generally should look upon that as something that we should think about. I think…
+So then we generally should look upon that as something that we should think about. And...
 
 [02:06:45] Dr. Snow:  
-I think it's something that you ought to take into consideration. I wouldn't change everything just because you had such an experience, because sometimes the mind plays tricks on us. But I do feel that, yes, in general, it is certainly a warning, something to look into, and then say, “How, how is this fitting into my life, and what can I do to make it better?”
+Yeah, I think, I think it's something that you ought to take into consideration. I wouldn't change everything just because you had such an experience, because sometimes the mind plays tricks on us. But I do feel that, yes, in general, it is certainly a warning, something to look into, and then say, “How, how is this fitting into my life, and what can I do to make it better?”
 
 [02:07:04] Caller 14 (Terry):  
 Okay.

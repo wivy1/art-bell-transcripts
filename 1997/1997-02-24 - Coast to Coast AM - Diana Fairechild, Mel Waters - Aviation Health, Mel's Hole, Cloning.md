@@ -303,11 +303,11 @@ That would be perfect.
 [00:25:19] Art Bell:  
 All right, somebody just sent me a fax, and it says the air recirculation is a fuel-saving measure. The air conditioning system bleeds energy from the engines. Turn it down, and the company makes more dollars. It's that simple, is it?
 
-[00:25:34] Diana Fairechild:  
-Yes, it is.
+[00:25:35] Diana Fairechild:  
+Yes.
 
-[00:25:37] Art Bell:  
-You mean to say? You mean to say this is done to save fuel money?
+[00:25:36] Art Bell:  
+It is. You mean to say? You mean to say this is done to save fuel money?
 
 [00:25:44] Diana Fairechild:  
 It saves about $80 an hour on a jumbo jet.

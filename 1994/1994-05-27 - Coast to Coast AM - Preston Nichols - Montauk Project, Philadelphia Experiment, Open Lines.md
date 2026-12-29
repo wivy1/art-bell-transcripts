@@ -436,8 +436,11 @@ That's very low.
 [00:25:14] Preston Nichols:  
 Yeah, very, very low. And this is sort of what clocks our biological functions. Also, this changing of this frequency from night to day is what causes us to wake up, go to sleep. It causes a lymphatic flush of the system.
 
+[00:25:27] Art Bell:  
+Mm-hmm.
+
 [00:25:28] Preston Nichols:  
-It has a lot to do with the alpha beta gamma rhythms in the brain. Now the other problem they had to the original technology created a solid field. They had to somehow focus this field into a shell so that the people were not getting irradiated by this large field. I'm not talking atomic radiation, but essentially electromagnetic radiation. There is a difference.
+It also has a lot to do with the alpha beta gamma rhythms in the brain. Now the other problem they had to the original technology created a solid field. They had to somehow focus this field into a shell so that the people were not getting irradiated by this large field. I'm not talking atomic radiation, but essentially electromagnetic radiation. There is a difference.
 
 [00:25:54] Art Bell:  
 Yes,
@@ -926,8 +929,11 @@ Well, what about surpassing it? Is it possible?
 [00:49:20] Preston Nichols:  
 Not in this dimension.
 
+[00:49:22] Art Bell:  
+So that in, in effect-
+
 [00:49:22] Preston Nichols:  
-So that in effect, 100 correct. You cannot surpass the speed of light within our reference frame. If you're going to surpass the speed of light, you got to do it in another reference frame relative to Earth.
+100 percent correct. You cannot surpass the speed of light within our reference frame. If you're going to surpass the speed of light, you got to do it in another reference frame relative to Earth.
 
 Another thing is, I believe it's possible to go past it, but not in our reality as we know it. You got to warp into another reality to go past the speed of light relative to us here.
 
@@ -1774,7 +1780,7 @@ And then we had a thing that resembled a cross between a lizard and a human bein
 I have heard that description before too. Kind of reptilian.
 
 [01:17:11] Preston Nichols:  
-Yeah. The closest thing there was an old Star Trek episode where Captain Kirk wore something called a Gorn that sort of looked like what I saw at Montauk.
+Yeah. The closest thing there was an old Star Trek episode where Captain Kirk fought something called a Gorn that sort of looked like what I saw at Montauk.
 
 Now I will say I don't drink, I don't use drugs, I don't do any of that stuff. I also don't hallucinate.
 
@@ -2348,10 +2354,10 @@ Alrighty, alright. Well, I'll work on that and get back to you.
 Alright. Well, let me know.
 
 [01:53:02] Caller 21:  
-Alright.
+Alright, bye.
 
 [01:53:03] Art Bell:  
-Bye. Bye. Yeah, that's follow up on the whole Linda Thompson business. Strange. Very, very strange. Wildcard line, you're on the air. Hello.
+Bye. Yeah, that's follow up on the whole Linda Thompson business. Strange. Very, very strange. Wildcard line, you're on the air. Hello.
 
 [01:53:24] Caller 22 (Gary):  
 Hi, Art. This is Gary in Tacoma.

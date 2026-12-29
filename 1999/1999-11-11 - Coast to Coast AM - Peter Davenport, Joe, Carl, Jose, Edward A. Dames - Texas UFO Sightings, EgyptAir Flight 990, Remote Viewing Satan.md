@@ -951,16 +951,28 @@ Oh.
 Between the lights.
 
 [01:05:17] Art Bell:  
-All right.
+All right, apparently-
 
 [01:05:17] Jose:  
-Apparently, if you ask Captain Carl, he'll say his lights all reported the same thing. All right.
+And if you ask Captain Carl, he'll say his F.O. reported the same thing.
 
 [01:05:23] Captain Carl:  
-My copilot said that. Now he said that there was an interconnect of some description, and I did not see that. And I attributed both Jose's comment and my copilot's comment to perhaps glare on the windshield or just you know something in the glass.
+All right, my copilot said that. Now he said that there was an interconnect of some description, and I did not see that. And I attributed both Jose's comment and my copilot's comment to perhaps glare on the windshield or just you know something in the glass.
 
 [01:05:44] Jose:  
-Well, myself personally, we had all the lights off, so I cannot contribute that to any glare whatsoever. Okay. I would say there could be a possibility of seeing a faint contrail at that altitude, but to see it in two different axes, should I say? Right. You see it from one light to another, and one light to the other. I can't say that.
+Well, myself personally, we had all the lights off, so I cannot contribute that to any glare whatsoever.
+
+[01:05:52] Captain Carl:  
+Okay, good.
+
+[01:05:53] Jose:  
+I would say there, there could be a possibility of seeing a faint contrail at that altitude, but to see it in two different axes, should I say?
+
+[01:06:05] Captain Carl:  
+Right.
+
+[01:06:05] Jose:  
+You see it from one light to another, and one light to the other. I can't say that.
 
 [01:06:11] Captain Carl:  
 Right.
@@ -1365,10 +1377,10 @@ And I agree with that. If I'd have had to cast my vote, I'd have done that too. 
 Well, first I'd like to express my condolences to those who lost loved ones aboard that plane, Art. And as many of your listeners know, we've got we we have a good example of the way that we attack a problem like this on our website. You remember the letters and the reports that we sent to the NTSB on TWA Flight 800, where we said that the air-driven pump in System Three, that is the right inboard engine, that the pump shattered, and the shrapnel punctured the fuel tank. That it was indeed a mechanical error.
 
 [01:41:24] Art Bell:  
-That's absolutely what you said. Yes, and that
+That's absolutely what you said. Yes, and-
 
-[01:41:27] Edward A. Dames:  
-Full report, along with our diagrams and descriptions, is available on our website, as well as media that you can view if you're interested in it.
+[01:41:26] Edward A. Dames:  
+And that full report, along with our diagrams and descriptions, is available on our website, as well as media that you can view if you're interested in it.
 
 [01:41:39] Art Bell:  
 And that is, by the way, the most conventionally bought explanation for what happened. So, okay, that was flight 800. Now this one.
@@ -1662,11 +1674,9 @@ It's interesting because the perceptions that one gets as a remote viewer when y
 Now, here comes the question that you probably can't answer, but I want to it anyway. If you do a really pragmatic examination of your life since you did that TRV session on Satan, are you certain, Ed, or do you feel certain that there has been no lingering effect from that that TRV session?
 
 [02:07:55] Edward A. Dames:  
-Oh, there
+Oh, there has.
 
 [02:07:57] Art Bell:  
-Has.
-
 Yeah, I thought that. I didn't really think you were going to say that, Ed. But since you have, what do you think?
 
 [02:08:07] Edward A. Dames:  
@@ -2093,6 +2103,9 @@ Ed, do you know what MJ five is, or was?
 [02:34:26] Edward A. Dames:  
 Where did you hear that, Art? Where did you pick up that term?
 
+[02:34:30] Art Bell:  
+Well, I have my-
+
 [02:34:31] Edward A. Dames:  
 Let me ask you a question.
 
@@ -2354,7 +2367,10 @@ Yes, we're looking at. In fact, the ocean levels are rising now, as you know. Th
 Right.
 
 [02:53:57] Edward A. Dames:  
-They're losing two of their atolls now. Population has actually had to move off the atolls. The atolls are being inundated, literally. They they're three they're 3 to 6 feet above the waterline, and they're about to become submerged. They're becoming submerged. So the water levels are rising faster. They will not be islands. They'll be hazards to shipping.
+They're losing two of their atolls now. Population has actually had to move off the atolls. The atolls are being inundated, literally. They they're three they're 3 to 6 feet above the waterline, and they're about to become submerged. They're becoming submerged. So the water levels are rising faster.
+
+[02:54:15] Art Bell:  
+They will no longer be islands. They, uh, they will not be islands. They'll be hazards to shipping.
 
 [02:54:20] Edward A. Dames:  
 Yes. Speed bumps.
@@ -2363,7 +2379,10 @@ Yes. Speed bumps.
 Speed bumps. Can you? I know timelines are hard, but if you're pressed, these changes with our sun and with our weather, they're so important and will affect so many. How close is it getting? Is there any? What's your best best estimate?
 
 [02:54:48] Edward A. Dames:  
-Yeah, it's happening now. It's happening right now. If you look at India, the super cyclones. Oh, I know.
+Yeah, it's happening now, Art. It's happening right now. If you look at India, the super cyclones-
+
+[02:54:51] Art Bell:  
+Oh, I know.
 
 [02:54:53] Edward A. Dames:  
 All that that's happening. I'm not as concerned about that because that is a fait accompli. As I am about terrorism and about the nature of man and what's going to happen in that regard. It's
@@ -2449,7 +2468,7 @@ Yeah, he said there were going to be plagues in Africa by the end of last year t
 [03:05:08] Art Bell:  
 No, actually, what he said, what I recall, he said was that there would be a fungus that would begin in Africa, that would begin to kill green things. And you know there was a story about a fungus in Africa that I read that you might have heard, caller, because I read it several times. That is doing exactly that.
 
-[03:05:27] Caller 1 (Scott):  
+[03:05:27] Edward A. Dames:  
 It's now in Texas.
 
 [03:05:28] Caller 1 (Scott):  
@@ -2458,11 +2477,14 @@ Weren't you talking about killing people in Africa, Major Dames?
 [03:05:32] Edward A. Dames:  
 I was talking about people starving as a result of the grasses that they eat for food dying.
 
+[03:05:41] Caller 1 (Scott):  
+Um.
+
 [03:05:42] Edward A. Dames:  
 Check it out.
 
 [03:05:43] Art Bell:  
-All right, thank you very much for the call. is right, yes. In fact, I read that story. I don't know how many times, and it just blew me away when I saw it about a fungus, some sort of modified weird fungus.
+All right, thank you very much for the call. "Um" is right, yes. In fact, I read that story. I don't know how many times, and it just blew me away when I saw it about a fungus, some sort of modified weird fungus.
 
 [03:05:56] Edward A. Dames:  
 Claviceps purpurea.
@@ -2630,10 +2652,7 @@ Hello, Ed Dames. Hello, Art. Is the Guardian here?
 Yes, sir.
 
 [03:12:18] Caller 4:  
-Yes. It's just, it's amazing. They're going back to New Mexico situation there, and we've had similar activities. I've done the same thing as Ed Dames. It's
-
-[03:12:29] Caller 4:  
-Been into, and I know it's really funny when you get involved in some of these things, such in the Mexico areas, that you really think about how many humans have lived and died, and actually don't even know what's going on in this world. Haven't seen these things, and I haven't heard you bringing up any of those craft penetrating solid matter coming out the ground, Ed. You want to talk about that?
+Yes. It's just, it's amazing. They're going back to New Mexico situation there, and we've had similar activities. I've done the same thing as Ed Dames. It's been into, and I know it's really funny when you get involved in some of these things, such in the Mexico areas, that you really think about how many humans have lived and died, and actually don't even know what's going on in this world. Haven't seen these things, and I haven't heard you bringing up any of those craft penetrating solid matter coming out the ground, Ed. You want to talk about that?
 
 [03:12:54] Edward A. Dames:  
 I wouldn't call them craft necessarily. It's a way of passing through matter, but it doesn't necessarily mean that they're craft.

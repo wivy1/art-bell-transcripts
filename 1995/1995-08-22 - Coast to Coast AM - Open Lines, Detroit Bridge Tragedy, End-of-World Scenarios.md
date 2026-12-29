@@ -376,7 +376,13 @@ Where are you in Texas?
 I'm in San Antonio.
 
 [00:38:52] Art Bell:  
-San Antonio. Well, you know, tell me something. I've got a big secret to tell the people in San Antonio coming up here shortly. Okay. But listen, what do you say about what he did?
+San Antonio. Well, you know, tell me something. I've got a big secret to tell the people in San Antonio coming up here shortly.
+
+[00:38:59] Caller 6:  
+Oh, goody.
+
+[00:38:59] Art Bell:  
+Uh, um, um, but listen, what do you say about what he did?
 
 [00:39:05] Caller 6:  
 I say that was his choice. He knew what he was doing. He was certainly not a slow man, or he wouldn't have been a billionaire. He knew what he wanted.

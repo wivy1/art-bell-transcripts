@@ -194,10 +194,10 @@ And she had the classic out-of-body experience. She came back remembering things
 I think I remember that that was a 60 Minutes segment.
 
 [00:18:49] Loyd Auerbach:  
-Yeah, I'm not surprised. Yeah,
+Yeah, I'm not surprised. Yeah, I think so.
 
-[00:18:51] Art Bell:  
-I think so. And I believe I also I have memory of interviewing her, but I interviewed so many people, and I have interviewed a number of people who have had incredible NDEs.
+[00:18:52] Art Bell:  
+And I believe I also I have memory of interviewing her, but I interviewed so many people, and I have interviewed a number of people who have had incredible NDEs.
 
 [00:19:03] Loyd Auerbach:  
 Yeah.
@@ -238,11 +238,17 @@ All right.
 [00:20:47] Loyd Auerbach:  
 That ghost. We tend to use the word apparition in parapsychology because ghost has a lot of you know pop culture charge around it. But yeah, the idea that we survive, that spirit, consciousness. Well, we like to use the word consciousness. Survive the death of the body. The brain dies. Your body's dead. Your consciousness, for some people, sticks around, and is capable of connecting with those of us that are alive. It's capable of mentally connecting with our consciousness, kind of mind to mind, using basically ESP to do it, and even providing us with an image of what we might actually see if we could actually see them. What they sound like. The personality of these people doesn't dramatically change at all after they've died, and it seems like it's not everyone that sticks around. In the thousands of reported experiences with apparitions or ghosts over the last 130 plus years in parapsychology and psychical research, the vast majority of them are people who see or experience a friend or loved one, a relative who is at the moment of death or just after. Sometimes within a couple days, kind of the person's there to say goodbye, and then they never hear from them again. That's it. And then there's a small segment where sometimes the relatives come back once in a while. And there's a much smaller segment where the individuals stick around either a location or people for quite some time, sometimes, and they communicate, and they may even figure out how to move things and make a nuisance of themselves sometimes. You know, I've had cases. Even my late co-author Annette Martin has made herself known that way to people.
 
-[00:22:26] Art Bell:  
-I- How about this, do some people stick around for a short amount of time and then go? I mean, I know the Buddhists believe this, for example, and I have some reason to believe it myself. That for a few days there's a very, very big presence that you can almost-I mean, you really can feel it.
+[00:22:25] Art Bell:  
+Mm-hmm. I- How about this, Loyd, do some people stick around for a short amount of time and then go? I mean, I know-
 
-[00:22:54] Loyd Auerbach:  
-Yeah, that that seems to be the case. You know, it seems to be on the average about two to three days, but
+[00:22:37] Loyd Auerbach:  
+Yeah. Yeah.
+
+[00:22:38] Art Bell:  
+I know the Buddhists believe this, for example, and I have some reason to believe it myself. That for a few days there's a very, very big presence that you can almost-I mean, you really can feel it.
+
+[00:22:53] Loyd Auerbach:  
+Mm-hmm. Yeah, that seems to be the case. You know, it seems to be on the average about two to three days, but
 
 [00:23:00] Art Bell:  
 Sounds about right to me.
@@ -542,10 +548,10 @@ Right.
 Okay. So have you ever seen? I mean, those are all micro demonstrations in terms of the-
 
 [00:46:51] Loyd Auerbach:  
-Well, they're not big things.
+Well, they're not big things. That's correct.
 
-[00:46:52] Art Bell:  
-That's correct. They're not big things. Although it doesn't matter if it's real; it's real.
+[00:46:53] Art Bell:  
+They're not big things. Although it doesn't matter if it's real; it's real.
 
 [00:46:56] Loyd Auerbach:  
 Right.

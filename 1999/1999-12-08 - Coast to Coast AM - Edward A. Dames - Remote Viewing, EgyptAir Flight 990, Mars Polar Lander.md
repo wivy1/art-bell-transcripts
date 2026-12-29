@@ -269,16 +269,19 @@ Correct, but unconscious. The power of the unconscious mind to sort through all 
 Well, then I have no such ethical reservations about winning a lot of money. So you know, if you want to pass me some colors when you get them, feel free.
 
 [00:19:15] Edward A. Dames:  
-You know, we can do that, and and as long as I don't have it's of no ethical consequence to me either. Again, ethics doesn't play a part in something like that. It's just fun for me. I mean, that does sound like kind of a fun project.
+You know, we can do that, and and as long as I don't have it's of no ethical consequence to me either. Again, ethics doesn't play a part in something like that. It's just fun for me.
+
+[00:19:29] Art Bell:  
+I mean, that does sound like kind of a fun project.
 
 [00:19:32] Edward A. Dames:  
-It the one is the Super Bowl. Oh
+When is the Super Bowl?
 
 [00:19:35] Art Bell:  
-Well, it'll be in January. I can't give you the exact date right now. I don't know. It's going to be in. Yeah, let's we'll take a look at that now.
+Oh, well, it'll be in January. I can't give you the exact date right now. I don't know. It's going to be in-
 
-[00:19:43] Edward A. Dames:  
-Now there's something interesting though. However, about this process, if for instance any of the information about the winning team could be used to alter the outcome, then we run into the paradox problem. If that's the case, then the outcome of the game is not resolvable. Let me make it simpler.
+[00:19:41] Edward A. Dames:  
+Yeah, let's- we'll take a look at that. Now, now there's something interesting though. However, about this process, if for instance any of the information about the winning team could be used to alter the outcome, then we run into the paradox problem. If that's the case, then the outcome of the game is not resolvable. Let me make it simpler.
 
 [00:20:09] Art Bell:  
 In other words- Well, okay, let me simplify it. Suppose, for example, that the God forbid the quarterback of Jacksonville, which looks very likely, were to be injured between now and Super Bowl time, or even playoff time. That could certainly change the outcome. If somebody knew Jacksonville was going to win, and they intentionally sent some 350 pounder straight at the quarterback and did something awful to him, that could change the outcome, right?
@@ -566,13 +569,13 @@ No, I'll talk about it, but I do not want to mention the city. I will notify the
 All right, then let's leave. But the attack itself is. Let me tell the audience that I know where it's going to be. You have told me where it's going to be. So, with that in mind, maybe I ought to put this in a sealed envelope or something. I
 
 [00:39:07] Edward A. Dames:  
-I I wouldn't. I just don't want to talk about on the air. There's no need to frighten people. I don't want you to.
+I I wouldn't. I just don't want to talk about on the air. There's no need to frighten people.
 
-[00:39:15] Art Bell:  
-But go ahead and tell us what it's going to be and
+[00:39:12] Art Bell:  
+No, no, no, I- I don't want you to. But go ahead and tell us what it's going to be and when.
 
 [00:39:18] Edward A. Dames:  
-When. I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to take a look at what is going down out there in terms of potential enemies or threats, and PsiTech for a number of years, we looked at counterterrorism things, and I stumble across this one about a week ago. It involves an Islamic militant terrorist group that will... is planning with a very high likelihood, I might add, to employ rocket-propelled grenades and automatic weapons against a certain area of a North American city. The kill zone is one that is very well known. It's the center mass of this area. This, this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and that's being done. I'll send you a copy of that.
+I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to take a look at what is going down out there in terms of potential enemies or threats, and PsiTech for a number of years, we looked at counterterrorism things, and I stumble across this one about a week ago. It involves an Islamic militant terrorist group that will... is planning with a very high likelihood, I might add, to employ rocket-propelled grenades and automatic weapons against a certain area of a North American city. The kill zone is one that is very well known. It's the center mass of this area. This, this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and that's being done. I'll send you a copy of that.
 
 [00:40:57] Art Bell:  
 Well, I have enough right here with regard to what you sent me to put it in a sealed envelope. I'm not sure what I'll do with it. Maybe I'll mail it to Keith Rowland or something. I don't know. Somebody and just keep it and hold it because you have given me the location. Now there would be no service to the people to give them any more details. It would just panic people, and I don't want to do that. How significant? How serious? How many casualties? What kind of scale of incident are you talking about?
@@ -734,16 +737,16 @@ Ed, are there too many of us? In other words, is-
 I think the quick answer, of course, would be yes. The stress, you know, and any Ecology 101 student will tell you what population densities are the function of stress and population densities. That's a given. But I don't know what the real answer is.
 
 [00:59:03] Art Bell:  
-Well, everybody knows about the experiment where they put a bunch of rats together and they end up cannibalizing each other and fighting and being very destructive. And we're not all that different. They pack us into cities. The world has a lot of space, but we're not utilizing it. We're generally packing people into very small spaces, very close together. And it seems like we're getting close to the point that the Earth will not support what we're doing. And I've never thought of it as sort of a vengeful God, raining some terror retribution down upon us, but rather a simple balance that the Earth will seek. In other words, something is out of balance, and we have assisted greatly in getting it out of balance, and it will strike back as a natural returning the balance kind of thing. Does that make sense uh
+Well, everybody knows about the experiment where they put a bunch of rats together and they end up cannibalizing each other and fighting and being very destructive. And we're not all that different. They pack us into cities. The world has a lot of space, but we're not utilizing it. We're generally packing people into very small spaces, very close together. And it seems like we're getting close to the point that the Earth will not support what we're doing. And I've never thought of it as sort of a vengeful God, raining some terror retribution down upon us, but rather a simple balance that the Earth will seek. In other words, something is out of balance, and we have assisted greatly in getting it out of balance, and it will strike back as a natural returning the balance kind of thing. Does that make sense?
 
-[01:00:01] Edward A. Dames:  
-It does it does to me um
+[01:00:00] Edward A. Dames:  
+It does. It does to me. The idea that Peter Russell and others have of Gaia or Gaia.
 
-[01:00:03] Art Bell:  
-Is the idea that peter russell and others have of and uh of Gaia or Gaia.
+[01:00:09] Art Bell:  
+Yes.
 
-[01:00:09] Edward A. Dames:  
-Yes, it's real. The Earth has a consciousness. One that we think that humans are very anthropocentric. We really think we're the center of the universe, not the world. But all we are these little particles and corpuscles. We're composites of something much bigger. And really, the Earth is the Earth Mother. It gave birth to us, but our egos won't accept that. However, in remote viewing, we have ways of very interesting discoveries. You can find that planets have consciousnesses, as do stars, in ways that we we cannot comprehend. Very interesting discoveries. You can find that planets have consciousnesses, as do stars, in ways that we we cannot comprehend. They are alive, and not just stone without a consciousness. In fact, the consciousness is so huge that it's beyond our comprehension. They are conscious living entities.
+[01:00:10] Edward A. Dames:  
+It's real. The Earth has a consciousness. One that we think that humans are very anthropocentric. We really think we're the center of the universe, not the world. But all we are these little particles and corpuscles. We're composites of something much bigger. And really, the Earth is the Earth Mother. It gave birth to us, but our egos won't accept that. However, in remote viewing, we have ways of very interesting discoveries. You can find that planets have consciousnesses, as do stars, in ways that we we cannot comprehend. Very interesting discoveries. You can find that planets have consciousnesses, as do stars, in ways that we we cannot comprehend. They are alive, and not just stone without a consciousness. In fact, the consciousness is so huge that it's beyond our comprehension. They are conscious living entities.
 
 [01:01:12] Art Bell:  
 So then, Ed, there could be a planetary system somewhere, planets revolving about a sun, without evolved life upon them, that would have a consciousness. Those worlds themselves would have a huge consciousness. Is that correct?
@@ -1295,10 +1298,16 @@ My point is simply that that NASA is more arrogant than it is conspiratorial.
 Well, there are a number of people who might agree with that, and I think more so now than then. NASA in the beginning was anyway. Listen, Ed, we're at the end of this hour. You good to go?
 
 [01:29:50] Edward A. Dames:  
-I am, if you are. Oh,
+I am, if you are.
 
-[01:29:52] Art Bell:  
-I'm always good to go. I'm good to hook, as they say in the Rangers. All right, good. Hold it right there, then. This will go with one of your earlier statements regarding contact, remember that. Oh well, I told you at the beginning of the program that something has crashed into an Australian reservoir, and that in the town of Guyra, G U Y R A, they now have police posted. They're not allowing people to drink the water. They're going to be sending divers down in the morning to try and locate whatever it is that crashed into the reservoir. And Ed said he might take a look at it sometime during the show. I wonder if you have yet, Ed.
+[01:29:51] Art Bell:  
+Oh, I'm always good to go.
+
+[01:29:53] Edward A. Dames:  
+I'm good to hook, as they say in the Rangers.
+
+[01:29:55] Art Bell:  
+All right, good. Hold it right there, then. This will go with one of your earlier statements regarding contact, remember that. Oh well, I told you at the beginning of the program that something has crashed into an Australian reservoir, and that in the town of Guyra, G U Y R A, they now have police posted. They're not allowing people to drink the water. They're going to be sending divers down in the morning to try and locate whatever it is that crashed into the reservoir. And Ed said he might take a look at it sometime during the show. I wonder if you have yet, Ed.
 
 [01:30:41] Edward A. Dames:  
 No.
@@ -1829,7 +1838,7 @@ And there's more to it than that. There could have been a dialogue at the uncons
 That's why I like my work so much.
 
 [01:53:48] Caller 8 (Tim):  
-The, you know, just kind of leave that long because I've got a question. But maybe, perhaps, if we mention the Mars Polar Lander, because remember going to six day mode, safety mode, which would be today, Thursday, Thursday again. But it goes into safety mode. It had a hard landing or something. Today would actually be the last day when the safety mode would come off the six-day mode. So perhaps if we ask again, maybe it'll come on if it didn't burn up. But who knows? Well, if you listened earlier,
+The, you know, just kind of leave that alone because I've got a question. But maybe, perhaps, if we mention the Mars Polar Lander, because remember going to six day mode, safety mode, which would be today, Thursday, Thursday again. But it goes into safety mode. It had a hard landing or something. Today would actually be the last day when the safety mode would come off the six-day mode. So perhaps if we ask again, maybe it'll come on if it didn't burn up. But who knows? Well, if you listened earlier,
 
 [01:54:16] Edward A. Dames:  
 It appears to have burned up. It appears to have vaporized.

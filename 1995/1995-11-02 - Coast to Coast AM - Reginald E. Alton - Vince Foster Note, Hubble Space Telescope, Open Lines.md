@@ -1184,10 +1184,10 @@ Yes, last night's show with Stan Deyo was awesome. Anyway, go ahead, sir.
 Okay. Well, first of all, I just I also heard through a friend of mine that you at one time been up here on KENI radio.
 
 [01:15:59] Art Bell:  
-I did the morning show on KENI. Yeah.
+I did the morning show on KENI.
 
 [01:16:01] Caller 14 (Jeff):  
-Well, I was real surprised because, geez, how come he left? You know, after listening to your shows for the last couple of nights, and a friend of mine told me he used to listen to you all the time. I, I said, geez, I guess maybe you, you didn't like Alaska or something.
+Yeah, well, I was real surprised because, geez, how come he left? You know, after listening to your shows for the last couple of nights, and a friend of mine told me he used to listen to you all the time. I, I said, geez, I guess maybe you, you didn't like Alaska or something.
 
 [01:16:14] Art Bell:  
 No, you're wrong. I lived there, three years, and I loved it. I absolutely loved it.
@@ -1948,10 +1948,16 @@ I heard you were on today.
 I was on with Mike Murphy. Yes.
 
 [01:56:23] Caller 20:  
-Well, I'm sorry I missed it. I stayed up late last night listening to your show and fell asleep.
+Well, I'm sorry I missed it. I stayed up late last night listening to your show.
 
-[01:56:29] Art Bell:  
-Yeah, I know that happens.
+[01:56:28] Art Bell:  
+And fell asleep. Yeah, I know.
+
+[01:56:30] Caller 20:  
+Well.
+
+[01:56:30] Art Bell:  
+That happens.
 
 [01:56:32] Caller 20:  
 Yeah, so I missed an interview with Mike Murphy. But
@@ -2041,7 +2047,13 @@ Yes.
 Mainly BBSes.
 
 [01:59:08] Art Bell:  
-Yes. Yes. Yes. Yes.
+Yes.
+
+[01:59:08] Caller 21 (Jeremiah):  
+Local ones.
+
+[01:59:08] Art Bell:  
+Yes. Yes. Yes.
 
 [01:59:09] Caller 21 (Jeremiah):  
 And from all the people I've talked to on the computers,
@@ -2050,7 +2062,13 @@ And from all the people I've talked to on the computers,
 Yes,
 
 [01:59:13] Caller 21 (Jeremiah):  
-They're really stuck-up people, and they're very gullible.
+They're really stuck-up people,
+
+[01:59:15] Art Bell:  
+Oh.
+
+[01:59:15] Caller 21 (Jeremiah):  
+And they're very gullible.
 
 [01:59:17] Art Bell:  
 Oh, why do you say that?
