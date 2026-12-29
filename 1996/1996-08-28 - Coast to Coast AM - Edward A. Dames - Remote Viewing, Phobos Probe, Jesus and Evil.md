@@ -1919,7 +1919,7 @@ But later on, your conscience can get to you over the years, and you realize, oh
 All right. Finally, because we're almost out of time, the caller was dead right. Every year, Major, between Christmas and New Year's, I take predictions for the following year from my audience, and over the years, the accuracy or the hit rate of the audience generally has been going up and up and up. Is there a kind of collective, not remote viewing capability, but a kind of a collective consciousness with regard to what is to come? In other words, are people getting better at this? Are we somehow becoming generally more sensitive to the future?
 
 [02:26:45] Edward A. Dames:  
-I think I would have to recommend Rupert Sheldrake's works, the Morphogenic Field, and anyone who is interested in why this may be happening could probably attribute theories,
+I think I would have to recommend Rupert Sheldrake's works, the Morphogenic Field, and anyone who is interested in why this may be happening could probably attribute it to Sheldrake's theories.
 
 [02:27:02] Art Bell:  
 You affirm though that that it is happening.

@@ -2803,10 +2803,13 @@ Now, as for science, I'm always upset when people talk about science, but ignore
 When you talk about time travel, one of our most basic laws is conservation of energy and matter. Now, if someone comes from another time into this time dimension and brings their matter with them, they have added matter and broken the law of conservation of energy and matter. When we, by definition, when something breaks our natural laws, we call it supernatural. But everybody seems to want to bring it umbrella under the umbrella of science instead of call it what it is.
 
 [02:54:23] Art Bell:  
-Which is what? Okay,
+Which is what, sir?
 
 [02:54:24] John Lear:  
-So supernatural.
+Okay, so where-
+
+[02:54:24] Caller 35 (Mike):  
+Supernatural.
 
 [02:54:25] Art Bell:  
 All right.

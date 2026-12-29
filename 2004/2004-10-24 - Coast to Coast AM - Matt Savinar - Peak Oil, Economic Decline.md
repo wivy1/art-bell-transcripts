@@ -77,10 +77,10 @@ Smiley face.
 Yeah, he's got a smiley face.
 
 [00:20:19] Art Bell:  
-In other words, you could stir a big steaming cauldron and be going, you know, inside smile. Oh yeah,
+In other words, you could stir a big steaming cauldron and be going, you know, inside smile.
 
 [00:20:26] Caller 1:  
-I mean, my guy. Every time I cook a meal in some way, you're working magic. You're working magic for your body.
+Oh yeah, I mean, my guy. Every time I cook a meal in some way, you're working magic. You're working magic for your body.
 
 [00:20:34] Art Bell:  
 I think of it as magic any time a meal appears in front of me.
@@ -89,7 +89,13 @@ I think of it as magic any time a meal appears in front of me.
 The second thing, the story I got to tell you, this guy almost qualifies to be a candidate for the Darwin Award. A couple weeks ago, a friend of mine called up in Amarillo.
 
 [00:20:54] Art Bell:  
-Listen, we're at the bottom of the hour. If you really have that story, then hold on. I'll come to you after the break. All right? Okay. All right. Bottom of the hour, but we're far from gone. We'll be right back.
+Listen, we're at the bottom of the hour. If you really have that story, then hold on. I'll come to you after the break. All right?
+
+[00:20:59] Caller 1:  
+Okay.
+
+[00:21:00] Art Bell:  
+All right. Bottom of the hour, but we're far from gone. We'll be right back.
 
 [00:21:04] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

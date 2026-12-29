@@ -823,7 +823,7 @@ Yeah,
 Carbon's the way it's got to go.
 
 [01:35:29] Fuz Rana:  
-Right. Only carbon of all the chemical elements is capable of forming long chain-like molecules and complex ring structures. Boron and silicon cannot do that. So, regardless of the atmosphere or the physical conditions, it's really a fundamental limitation of the chemistry that those particular elements can be involved in.
+Right. Only carbon of all the chemical elements is capable of forming long chain-like molecules and complex ring structures. Boron and silicon cannot do that. But you can't- So, regardless of the atmosphere or the physical conditions, it's really a fundamental limitation of the chemistry that those particular elements can be involved in.
 
 [01:35:53] Art Bell:  
 All right. West of the Rockies, you're on the air with Dr. Ross and Rana. Hi.

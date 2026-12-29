@@ -968,7 +968,19 @@ Yeah, you think this is about it?
 I think it's coming around like what Linda Thomas said, probably.
 
 [00:58:26] Art Bell:  
-That's Thompson. Thompson. Thompson. Yeah, thank you very much for the call. Well, in that case it'd be the Hong Kong police knocking on your door any minute.
+That's Thompson.
+
+[00:58:28] Caller 13 (Doug):  
+Thompson.
+
+[00:58:29] Art Bell:  
+Thompson.
+
+[00:58:29] Caller 13 (Doug):  
+Yeah.
+
+[00:58:29] Art Bell:  
+Thank you very much for the call. Well, in that case it'd be the Hong Kong police knocking on your door any minute.
 
 On the wildcard line, you're on the air. Whoops, would have been. On the wildcard line, you're on the air. Hi. Hello there. Going once, twice, three times, gone.
 

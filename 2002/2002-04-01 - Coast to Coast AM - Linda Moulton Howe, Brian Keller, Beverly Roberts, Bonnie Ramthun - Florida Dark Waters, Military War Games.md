@@ -1925,13 +1925,13 @@ No, actually, it was funny because when they would go through our bags, occasion
 Is that?
 
 [02:11:44] Bonnie Ramthun:  
-And the poor guards were so, you know, embarrassed. And I said, I'm sorry, guys, but this is just what I have to do. So yeah, we would get our bags searched, and occasionally they would come up with something interesting like that.
+And the poor guards were so, you know, embarrassed. And I said, I'm sorry, guys, but this is just what I have to do. So yeah, we would get our bags searched, and occasionally they would come up with something interesting like that. I would like to say, though-
 
-[02:12:02] Art Bell:  
-Mother technology.
+[02:11:55] Art Bell:  
+Secret Tesla technology, a breast pump.
 
-[02:12:03] Bonnie Ramthun:  
-And the other thing too is, I think our children are growing up in a much more safer world than we did.
+[02:11:58] Bonnie Ramthun:  
+Right. Secret, super secret mother technology. And the other thing too is, I think our children are growing up in a much more safer world than we did.
 
 [02:12:13] Art Bell:  
 Do you really?

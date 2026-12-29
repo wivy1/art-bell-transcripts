@@ -1229,13 +1229,19 @@ Do you remember the movie Contact?
 Yes.
 
 [02:46:39] Art Bell:  
-You do? Good. Do you remember? I think it was pretty much toward the end of the movie when Jodie Foster was going to. I thought she'd had it and she wasn't going to be able to take the machine ride, and the gazillionaire from the space station, Mir. All right,
+You do? Good. Do you remember? I think it was pretty much toward the end of the movie when Jodie Foster was going to. I thought she'd had it and she wasn't going to be able to take the machine ride, and the gazillionaire from the space station, Mir at the time,
 
 [02:46:57] Colm Kelleher:  
-Yeah.
+All right, yeah.
 
 [02:46:59] Art Bell:  
-Issued that famous line at the end: "Wanna take a ride?" You remember that? Yeah. You tell Bob that's how I think of Bob.
+Issued that famous line at the end: "Wanna take a ride?" You remember that?
+
+[02:47:03] Colm Kelleher:  
+Yeah.
+
+[02:47:03] Art Bell:  
+That's- You tell Bob that's how I think of Bob.
 
 [02:47:07] Colm Kelleher:  
 I'll certainly pass that on. Yeah. I'd say that would really tickle him.

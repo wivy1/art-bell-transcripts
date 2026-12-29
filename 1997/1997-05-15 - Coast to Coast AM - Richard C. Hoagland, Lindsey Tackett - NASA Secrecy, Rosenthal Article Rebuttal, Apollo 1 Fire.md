@@ -320,10 +320,22 @@ Well, as you know, we have cast a very wide net in this investigation. We starte
 Well, two callers ago, Richard, a man as his first question, you will recall, said, "Are we already on Mars? Have we already been back to the Moon? Are we traveling to these places that we only dream about traveling to now in years future? Are we already doing it now?"
 
 [00:38:59] Richard C. Hoagland:  
-My honest answer is I don't know. My suspicion is, and this is going to be a little complicated, but follow the logic here. If we had that capability, which is basically out of Bill Cooper, all right? Yep. We were on Mars in '62 or something. If we, if, if a group of elite people using hyperdimensional physics and technology and spaceships and all that had been out there already, we would never have gotten to see any of the NASA data that we've seen. They simply would have vacuumed it before it ever reached the archives. Sure. So by that logic, no, we're not, because if we'd been, we never would have been allowed to view what's really there. I
+My honest answer is I don't know. My suspicion is, and this is going to be a little complicated, but follow the logic here. If we had that capability, which is basically out of Bill Cooper, all right?
+
+[00:39:13] Art Bell:  
+Yep.
+
+[00:39:13] Richard C. Hoagland:  
+We were on Mars in '62 or something. If we, if, if a group of elite people using hyperdimensional physics and technology and spaceships and all that had been out there already, we would never have gotten to see any of the NASA data that we've seen. They simply would have vacuumed it before it ever reached the archives.
+
+[00:39:34] Art Bell:  
+Sure.
+
+[00:39:34] Richard C. Hoagland:  
+So by that logic, no, we're not, because if we'd been, we never would have been allowed to view what's really there.
 
 [00:39:42] Art Bell:  
-Tend to agree with that. Do we have technology that is not publicly known? I think the answer to that is probably clearly, absolutely yes.
+I tend to agree with that. Do we have technology that is not publicly known? I think the answer to that is probably clearly, absolutely yes.
 
 [00:39:54] Richard C. Hoagland:  
 I think is a provisional yes, and I'm working hard on the analysis of this STS-80. My colleagues and I are really putting effort into it. We're going to provide a video that everybody can get access to. We're going to give you a preview copy, Art, so that you can kind of describe your impressions of the analysis before anybody else. I think that's fair,
@@ -1150,10 +1162,22 @@ All right.
 But that, that implies a technical screw-up at worst.
 
 [01:46:05] Richard C. Hoagland:  
-The point is that the report of the Borman committee and the NASA investigation and the Senate investigation and the House investigation literally named names as to individuals and institutions that were at at blame. At blame? Yeah, I blame.
+The point is that the report of the Borman committee and the NASA investigation and the Senate investigation and the House investigation literally named names as to individuals and institutions that were at at blame.
+
+[01:46:22] Art Bell:  
+At blame?
+
+[01:46:22] Richard C. Hoagland:  
+Yeah.
 
 [01:46:23] Art Bell:  
-All right, that's her. I blame. But look, murder murder is a strong word, Richard.
+At blame. All right, that's fair. At blame, but-
+
+[01:46:25] Richard C. Hoagland:  
+All right. What they said was-
+
+[01:46:25] Art Bell:  
+Look, murder murder is a strong word, Richard.
 
 [01:46:27] Richard C. Hoagland:  
 Let me finish, please. There was a whole series of design flaws, management decisions, errors of judgment-

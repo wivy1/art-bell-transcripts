@@ -1007,7 +1007,13 @@ Yes,
 There's some truth to that.
 
 [01:43:18] Art Bell:  
-Well, of course there is. There would be religious disruption. There would be disruption of other establishments and infrastructure. You know, it would be disturbing. There's no question about it. So, you think that, well, even in contact, you remember the military came marching in. Mm-hmm. And so you imagine it might not occur that way, but that it would become a national security issue. It would go to the highest levels and stay there.
+Well, of course there is. There would be religious disruption. There would be disruption of other establishments and infrastructure. You know, it would be disturbing. There's no question about it. So, you think that, well, even in Contact, you remember the military came marching in.
+
+[01:43:39] Michio Kaku:  
+Mm-hmm.
+
+[01:43:40] Art Bell:  
+And so you imagine it might not occur that way, but that it would become a national security issue. It would go to the highest levels and stay there.
 
 [01:43:48] Michio Kaku:  
 Right, and given the fact that the government is, you know, putting up the other half of the bill, you know, Paul Allen is not putting up 100%. Well, that

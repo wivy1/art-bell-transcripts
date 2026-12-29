@@ -2029,10 +2029,10 @@ And my goodness, perhaps it was appropriate to have such a broadcast on the birt
 I thought so,
 
 [02:09:03] Caller 25 (Brian):  
-But that just absolutely depressed the socks off of
+But that just absolutely depressed the socks off of me.
 
 [02:09:09] Art Bell:  
-Me. I know, and I would imagine it would to many people. It depressed me too.
+I know, and I would imagine it would to many people. It depressed me too.
 
 [02:09:12] Caller 25 (Brian):  
 Well, I kind of it made me think that, like, if vote fraud is that widespread, then actually we do not have a democracy, but we're living with an oligarchy, which is a government ruled by the few.

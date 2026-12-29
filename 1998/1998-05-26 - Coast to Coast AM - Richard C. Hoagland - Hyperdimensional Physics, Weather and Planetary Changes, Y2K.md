@@ -2102,7 +2102,7 @@ Sure.
 other things. I will put this out there because this is kind of the predictive model. That's why I can come on your show and talk about all of these disparate things that you have generally lumped into this book of yours, which is a pretty neat book called The Quickening, that appear to be separate are in fact linked by this unifying model to be tested and tested and tested. I'm not sitting here tonight saying this is it, guys. I'm saying maybe it could be it, and we need to look closer and harder. And for God's sake, let's get rid of this damn secrecy, which is going to kill us.
 
 [02:25:18] Art Bell:  
-Well, let's talk for a second about this Type Zero, Type One thing. The lead news item this hour is: Pakistan has completed most preparations for testing a nuclear weapon. That's from U.S. intelligence. India, as you know, tested five a couple weeks ago. The fight between India and Pakistan Kashmiri border, continues with artillery and mortar fire. Now, I see a possible setup there. How about you?
+Well, let's talk for a second about this Type Zero, Type One thing. The lead news item this hour is: Pakistan has completed most preparations for testing a nuclear weapon. That's from U.S. intelligence. India, as you know, tested five a couple weeks ago. The fight between India and Pakistan along the disputed Kashmiri border continues with artillery and mortar fire. Now, I see a possible setup there. How about you?
 
 [02:25:57] Richard C. Hoagland:  
 Yeah, yeah. Given the straight line third world competitive model, I certainly don't like the idea of India and Pakistan arm in nuclear weapons and on hair triggers. Now, let me give you the positive.

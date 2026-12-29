@@ -1781,7 +1781,7 @@ In a cursed body, and you get born again, and you
 Well, or maybe in a somewhat less cursed body.
 
 [02:23:32] John Milor:  
-It dies, therefore it's cursed, not immortal. All right. What he's talking about is the resurrection of the dead, which is specifically mentioned in the Bible, and that the dead in Christ will rise first, and that we will be physically reunited with our spiritual bodies. I mean, this applies to those that die in Christ. And yes, I fully believe in that, but I don't consider that reincarnation. Although I guess you could, in a
+It dies, therefore it's cursed, not immortal. All right. What he's talking about is the resurrection of the dead, which is specifically mentioned in the Bible, and that the dead in Christ will rise first, and that we will be physically reunited with our spiritual bodies. I mean, this applies to those that die in Christ. And yes, I fully believe in that, but I don't consider that reincarnation. Although I guess you could, in a way.
 
 [02:23:58] Art Bell:  
 One night, I asked callers just for fun, what what would be their attitude if they woke up one day and all of the born again Christians were gone, gone?

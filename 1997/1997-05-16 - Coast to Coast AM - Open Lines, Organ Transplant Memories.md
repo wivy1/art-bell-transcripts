@@ -1662,10 +1662,10 @@ Hi. Go by my CB handle, Eagle seventeen.
 Wait a minute, why eagle seventeen?
 
 [01:36:44] Caller 21 (Ken):  
-Well, it's a Bible verse. We used to used to be part of a CB group in Long Island, New
+Well, it's a Bible verse. We used to- I used to be part of a CB group in Long Island, New York.
 
 [01:36:52] Art Bell:  
-York. I've never I've never read anything in the Bible. Eagle eagle seventeen.
+I've never- I've never read anything in the Bible. Eagle, Eagles seventeen.
 
 [01:36:57] Caller 21 (Ken):  
 Well, you know what? It's from a verse where it says, "Those who wait patiently upon the Lord shall mount wings like eagles. They should run and not grow weary." We had a group of CBers back on Long Island known as the Eagles. I was born in I was born raised in.

@@ -3147,10 +3147,10 @@ Well,
 I'm addicted to it, so. And keep up the good work. Thank you.
 
 [03:00:32] Art Bell:  
-Well, thank you. And as a side note, for my KFMB listeners, Dreamland is coming to KFMB, and they're trying to clear the schedule for it, and they will have it clear by September something or another. I'm not. I'm not sure when the precise date. I think they're running a little promo about it down in San Diego now. But Dreamland will be coming to San Diego. Unfortunately, not in time to hear the CSETI show coming up this Sunday. But in the meantime, there are a number of signals that reach San Diego quite readily. One of them is 840 from Las Vegas, the mighty KVEG. Absolutely, puts big signal down into San Diego. I would imagine that 780 from Reno probably gets quite readily into San Diego. There are a number of stations that can fill in the blanks until KFMB gets the schedule cleared, which will occur next month, I guarantee. Wildcard line, you're on the air.
+Well, thank you. And as a side note, for my KFMB listeners, Dreamland is coming to KFMB, and they're trying to clear the schedule for it, and they will have it clear by September something or another. I'm not. I'm not sure when the precise date. I think they're running a little promo about it down in San Diego now. But Dreamland will be coming to San Diego. Unfortunately, not in time to hear the CSETI show coming up this Sunday. But in the meantime, there are a number of signals that reach San Diego quite readily. One of them is 840 from Las Vegas, the mighty KVEG. Absolutely, puts big signal down into San Diego. I would imagine that 780 from Reno probably gets quite readily into San Diego. There are a number of stations that can fill in the blanks until KFMB gets the schedule cleared, which will occur next month, I guarantee. Wildcard line, you're on the air. Hi.
 
 [03:01:42] Caller 55 (Milton):  
-Hi. Hi, Art. This is now. Let me turn that off.
+Hi, Art. This is, uh- Now let me turn that off.
 
 [03:01:47] Art Bell:  
 That's good. Always turn off your radio.
@@ -3447,10 +3447,10 @@ That-that's horrible. Not played. I thought it was just tax code manipulation. T
 No, Alicia Munnell is Assistant Secretary of Treasury, appointed by Lloyd Bentsen. She wants to take, initially, and it's in the August issue of the San Francisco Chronicle, Chronicle, 1993, to use 15% right off the top as a surtax on all the pension funds. The only unfunded or unmortgaged money in the United States is between $4 trillion and $4.5 trillion, and that's the only only unmortgaged money in the whole country.
 
 [03:09:08] Art Bell:  
-That's incredible. Before you know it, thank you, they're going to be going into little kiddies' piggy banks, be signing some sort of executive order, Going after piggy banks, and if you don't yield them up voluntarily, they bring a little crushing unit into your house, put the piggy bank in, crush it, take the money. First-time caller line, you are on the air.
+That's incredible. Before you know it, thank you, they're going to be going into little kiddies' piggy banks, be signing some sort of executive order, Going after piggy banks, and if you don't yield them up voluntarily, they bring a little crushing unit into your house, put the piggy bank in, crush it, take the money. First-time caller line, you are on the air. Hi.
 
 [03:09:42] Caller 58 (Vicky):  
-Hi. Hi, Artie.
+Hi, Art Bell?
 
 [03:09:43] Art Bell:  
 Yes, I can barely hear you, dear. Get into that phone and yell at us.

@@ -1799,7 +1799,13 @@ Yeah,
 And I never heard any of the results of that, so I don't think they had any success.
 
 [02:05:18] Art Bell:  
-Well, it's sure. Maybe they need to put matters into your hands. I don't know. Listen, going back to the egg for a second. Yes. So if I have this straight, then if I don't think two things about it, I mean, it's just an automatic thing. I go in, I'm hungry, I crack eggs and make breakfast, and I don't even think two things about it. Well, then that egg isn't going to freak out at all because it's never going to see it coming. Is that true?
+Well, it's sure. Maybe they need to put matters into your hands. I don't know. Listen, going back to the egg for a second.
+
+[02:05:25] Cleve Backster:  
+Yes.
+
+[02:05:26] Art Bell:  
+So if I have this straight, then if I don't think two things about it, I mean, it's just an automatic thing. I go in, I'm hungry, I crack eggs and make breakfast, and I don't even think two things about it. Well, then that egg isn't going to freak out at all because it's never going to see it coming. Is that true?
 
 [02:05:42] Cleve Backster:  
 Or you? No, I think because it doesn't see it coming is when you're going to get the reaction.

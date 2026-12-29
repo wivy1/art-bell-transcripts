@@ -749,10 +749,10 @@ I've got it.
 That's right.
 
 [00:48:24] Art Bell:  
-But we wouldn't know that, would we? Or would we? In other words, once the child is born, would we be aware? No, we wouldn't necessarily. No, no.
+But we wouldn't know that, would we? Or would we? In other words, once the child is born, would we be aware? No, we wouldn't necessarily, would we?
 
 [00:48:35] Brian Alexander:  
-The child would happen to look a lot like dad,
+No, no. The child would happen to look a lot like dad,
 
 [00:48:39] Art Bell:  
 Or even exactly like dad. I guess.

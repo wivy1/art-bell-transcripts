@@ -1238,16 +1238,16 @@ I just wanted to say this has been a great show, and suddenly I became aware tha
 You're right. We do.
 
 [02:21:15] Caller 14 (Romero):  
-Well, I've been. Well, I
+Well, I've been-
 
 [02:21:17] Art Bell:  
-Want to be politician, right?
+Well, a wannabe politician, right? Unelected but hopeful.
 
 [02:21:20] Caller 14 (Romero):  
-Un-elected, but
+Okay, well-
 
-[02:21:21] Art Bell:  
-Hopeful. Yes.
+[02:21:22] Art Bell:  
+Yes.
 
 [02:21:23] Caller 14 (Romero):  
 I've worked on two Senate campaigns and two governors' campaigns in my state.

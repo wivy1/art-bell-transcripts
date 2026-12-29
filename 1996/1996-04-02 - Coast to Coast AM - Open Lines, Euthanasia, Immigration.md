@@ -1585,7 +1585,13 @@ I, I think it all is. It all.
 All right. All right. I appreciate your call. Thank you. Now that seems to me that would represent probably the Unabomber's position, wouldn't? All technology is from the devil, all of it. And if there are any ships up there, they're from the devil. And this caller was sent from heaven. Because he absolutely proves what I've been telling you about the reaction to anything new. Anything that he wouldn't understand is either magic, witches of the devil, or all technology beginning with the wheel forward is the devil's work. Now, think about it. What do you think that man would do if they ever showed up? First-time caller line, you're on the air. Hello.
 
 [01:44:16] Caller 21 (Laura):  
-Hello. Hello. Art Bell?
+Hello.
+
+[01:44:17] Art Bell:  
+Hello.
+
+[01:44:17] Caller 21 (Laura):  
+Art Bell?
 
 [01:44:17] Art Bell:  
 That's me.
@@ -1629,7 +1635,13 @@ I love this. Want to get yourself going sometime? I'll tell you. Get a set of he
 All right, everybody, one more item. Remember, our international line is open. They may be tinkering with it, and so we may not have it all the time. I don't know. It's being worked on. It's pretty much together, but there are blocks up, and we're trying to find out where it works and where it- Here's the way you do it. If you're in another country, somewhere far away, and hearing us on commercial radio or the internet or wherever you're hearing us, it doesn't matter. You can call us by calling the USA Direct Access number. Get it from your operator. She'll give it to you, or maybe even have to call your operator. It doesn't matter. It's a free call, free internationally from anywhere in the world. Dial that USA Direct Access number by AT&T, and then call 800-893-0903. Let me give it again: 800-893-0903, and you're back on the air again. Hi.
 
 [01:48:42] Caller 21 (Laura):  
-Oh hi. Ah, I would just want to make a few points. I'm. I feel that I'm deeply religious, have a lot of moral values, and but I also agree with your last caller that Christians, quote, quote, I tend to try to force their beliefs on other people, and force is just as immoral.
+Oh hi. Ah, I would just want to make a few points. I'm. I feel that I'm deeply religious, have a lot of moral values.
+
+[01:48:51] Art Bell:  
+Okay.
+
+[01:48:51] Caller 21 (Laura):  
+And but I also agree with your last caller that Christians, quote, quote, I tend to try to force their beliefs on other people, and force is just as immoral.
 
 [01:49:02] Art Bell:  
 Well, they feel compelled to it.

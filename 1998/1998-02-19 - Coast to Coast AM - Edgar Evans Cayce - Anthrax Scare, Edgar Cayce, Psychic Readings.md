@@ -41,10 +41,10 @@ How did all that? How did it begin for him? How did he, if you know, how did he 
 Well, this all began before my time, Art. So it's sort of hearsay, but I've heard Dad and the family talk about it.
 
 [00:05:33] Art Bell:  
-Well,
+Well, it's good-
 
 [00:05:33] Edgar Evans Cayce:  
-He was a young excuse me.
+He was a young- Excuse me.
 
 [00:05:35] Art Bell:  
 That's quite all right. He was. It's good close hearsay, the best we're going to get. So tell us what they told you.

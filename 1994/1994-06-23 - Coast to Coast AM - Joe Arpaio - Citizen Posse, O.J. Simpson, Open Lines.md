@@ -2698,7 +2698,13 @@ Well, that they have been friends, yes.
 Right. I think maybe he went after him out of a jealous rage. She tried to break it up, and you know what happened from there.
 
 [02:27:31] Art Bell:  
-Well, if it turns out to be like that, I mean, if it turns out really to be like that, and there was stuff, of course, they're going to say it doesn't matter. You know, she was a single woman. She was allowed to do all that. But the fact of the matter is- that's right. The fact- oh, I see.
+Well, if it turns out to be like that, I mean, if it turns out really to be like that, and there was stuff, of course, they're going to say it doesn't matter. You know, she was a single woman. She was allowed to do all that. But the fact of the matter is-
+
+[02:27:43] Caller 37:  
+But this happened when they were still married, though.
+
+[02:27:45] Art Bell:  
+That's right. The fact- oh, I see.
 
 [02:27:48] Caller 37:  
 So there was that jealous rage that he had all along, from the time they were married, and he walked in on that.

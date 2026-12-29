@@ -3208,10 +3208,10 @@ Yes, ma'am.
 Oh, Art, if you were on in the daytime, you would be number one.
 
 [02:31:36] Art Bell:  
-Well, I don't want to be on in the
+Well, I don't want to be on in the daytime.
 
 [02:31:37] Caller 31:  
-Daytime. I know that, but you have the most interesting guest, Mr. Collier. He has-he's. It seems like he has put so much detail and study into this book. I already ordered it on that eight hundred number, and I-I hope I have it maybe Friday. I know I won't. But there is so much believability there.
+I know that, but you have the most interesting guest, Mr. Collier. He has-he's. It seems like he has put so much detail and study into this book. I already ordered it on that eight hundred number, and I-I hope I have it maybe Friday. I know I won't. But there is so much believability there.
 
 [02:31:57] Art Bell:  
 Well, I-I hope there's. It worries me. I don't want there to be a lot of believability there. It-it would be, as a previous caller said, we'd have a revolution.

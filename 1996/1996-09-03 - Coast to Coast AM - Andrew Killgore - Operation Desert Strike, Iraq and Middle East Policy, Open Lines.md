@@ -1421,10 +1421,10 @@ Yeah, on that, you know, an underlying message is don't forget about Flight 800 
 I don't think so. Well, I don't think so because if we could connect Flight 800 in any way to Saddam or Iraq, sir, I assure you that that would have been proffered as a definite reason for the attack, and there would have been would have been a lot more than what you just saw.
 
 [01:57:46] Caller 14:  
-Right, but I, you know, I fly a lot, and you know, planes don't just drop an engine and fall out of
+Right, but I, you know, I fly a lot, and you know, planes don't just drop an engine and fall out of the sky.
 
 [01:57:54] Art Bell:  
-The sky. Well, 747s generally don't. That's right. But I look-if we had it connected to Iraq, I guarantee they would have said so, and it would have been politically a ninety percenter to go after Iraq for that. So they-they would have said so. We-we don't know yet.
+Well, 747s generally don't. That's right. But I look-if we had it connected to Iraq, I guarantee they would have said so, and it would have been politically a ninety percenter to go after Iraq for that. So they-they would have said so. We-we don't know yet.
 
 [01:58:09] Caller 14:  
 Right, and the thing with that, you know, it'll be literally months before they'll ever delve up all the, you know, pertinent forensic evidence.

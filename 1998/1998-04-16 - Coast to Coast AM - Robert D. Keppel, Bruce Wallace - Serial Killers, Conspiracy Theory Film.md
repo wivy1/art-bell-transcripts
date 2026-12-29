@@ -608,7 +608,13 @@ So, all right. If I've got this straight, then the grand, overall conspiracy you
 Yeah, to cover up drug running and.
 
 [00:35:27] Art Bell:  
-To cover up drug running. Right. And you're suggesting that drugs are coming in on regular basis to U.S. Air Force bases and so forth, and distributed from there.
+To cover up drug running.
+
+[00:35:28] Bruce Wallace:  
+Right, and-
+
+[00:35:29] Art Bell:  
+And you're suggesting that drugs are coming in on regular basis to U.S. Air Force bases and so forth, and distributed from there.
 
 [00:35:37] Bruce Wallace:  
 Attention for the Marine Corps, because they're the finest. Nobody will look at them, especially the ordinary units, as opposed to the special forces units.

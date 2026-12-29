@@ -209,10 +209,22 @@ Well, out of curiosity, if you were going to do human trials, Joyce, of somethin
 Here again, I am. My guest is Joyce Riley, a nurse who herself became ill with Gulf War illness, and what lies ahead is going to be quite a shocker for you. All right, here's Joyce Riley once again from I Think Houston. Are you at home?
 
 [00:22:03] Joyce Riley:  
-Yes, I am. I'm really in Missouri City, Texas. And by the way, we have a new website. One of your listeners has come along and helped us out to get a website, and I want to thank him very much, Gary Robinson here of Houston. And we're at `www.gulfwarvets.com`. Wow. `www.gulfwarvets.com`. And on there is the schedule where we're going to be presenting all of this evidence very shortly all around the country, and boy, I'll tell you when we go around the country, your listeners are the ones in the front rows. I'll tell you.
+Yes, I am. I'm really in Missouri City, Texas. And by the way, we have a new website. One of your listeners has come along and helped us out to get a website, and I want to thank him very much, Gary Robinson here of Houston. And we're at `www.gulfwarvets.com`.
+
+[00:22:21] Art Bell:  
+Wow.
+
+[00:22:22] Joyce Riley:  
+`www.gulfwarvets.com`. And on there is the schedule where we're going to be presenting all of this evidence very shortly all around the country, and boy, I'll tell you when we go around the country, your listeners are the ones in the front rows. I'll tell you.
 
 [00:22:36] Art Bell:  
-Well, that's good. All right. Listen, Joyce, you know I know that you know when you go into the military, particularly as an enlisted man, which I was. Mom and Dad are gone, and the military is now your Mom and Dad, and you trust them that way. I mean, it's like they are your family, and you just do what they tell you to do. Just how it is. You take a shot. Period. They say take a shot. You say how many? That's right. Something like that. All right. What is it you have detected now that they have been given what?
+Well, that's good. All right. Listen, Joyce, you know I know that you know when you go into the military, particularly as an enlisted man, which I was. Mom and Dad are gone, and the military is now your Mom and Dad, and you trust them that way. I mean, it's like they are your family, and you just do what they tell you to do. Just how it is. You take a shot. Period. They say take a shot. You say how many?
+
+[00:23:08] Joyce Riley:  
+That's right. That's right.
+
+[00:23:09] Art Bell:  
+Something like that. All right. What is it you have detected now that they have been given what?
 
 [00:23:15] Joyce Riley:  
 Okay, here is what we believe at this point in time is that many drugs were investigated on our troops. Literally, we were the victims of experiment after experiment by pharmaceutical companies using large numbers of people to utilize different types of immunizations or drugs or whatever you want to call it. Now, the Washington Times came forward with some information which we had heard about and we knew about, but didn't have any real hard evidence to go on. And that was that there was a compound called squalene (S-Q-U-A-L-E-N-E) that was being found in the bloodstream of Gulf War veterans.

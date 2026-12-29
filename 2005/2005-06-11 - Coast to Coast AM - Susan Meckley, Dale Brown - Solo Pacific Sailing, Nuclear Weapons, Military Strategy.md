@@ -1195,7 +1195,13 @@ God, I read a lot of the North Korean propaganda, and it's really scary. I mean,
 I really don't believe it. I believe there are a lot of back channel sources open to them. If the confidence of their of friendlier countries like China and Russia ever started to turn, I think you would see more serious developments. But I really don't believe that. First of all, I don't believe they're crazy at all. I don't.
 
 [01:27:06] Art Bell:  
-Such an attack, would be viewed by many as crazy. I mean, we would obliterate North Korea. Or do you think we would not? I mean, if they attack Japan with whom we have a treaty, Okinawa, where we have a ton of assets, not to mention Alaska, there. In that case, there would be no choice, would there?
+Such an attack, though-
+
+[01:27:06] Dale Brown:  
+I mean, whether or not the- I'm sorry?
+
+[01:27:08] Art Bell:  
+Such an attack would be viewed by many as crazy. I mean, we would obliterate North Korea. Or do you think we would not? I mean, if they attack Japan with whom we have a treaty, Okinawa, where we have a ton of assets, not to mention Alaska, there. In that case, there would be no choice, would there?
 
 [01:27:29] Dale Brown:  
 No, absolutely not. We would go after them with. I think we have with every asset we have. I believe a lot of the ICBMs, sea launch ballistic missiles, formerly targeted towards Russia, are now target against targets in North Korea.

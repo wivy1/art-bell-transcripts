@@ -53,13 +53,13 @@ So each layer was approximately 25 microns thick of one of copper and then one o
 Right.
 
 [00:03:56] Linda Moulton Howe (recording):  
-This is really thin. It's very
+This is really thin.
 
 [00:03:57] Larry Callis (recording):  
-Thin,
+It's very thin, yes.
 
 [00:03:58] Linda Moulton Howe (recording):  
-Yes. And to be made up of 19 alternating layers in one thin piece and eight alternating layers in another thin piece. Had you or anyone else who had worked on this in the lab encountered these kind of alternating layers like this before?
+And to be made up of 19 alternating layers in one thin piece and eight alternating layers in another thin piece. Had you or anyone else who had worked on this in the lab encountered these kind of alternating layers like this before?
 
 [00:04:15] Larry Callis (recording):  
 Not really, no.

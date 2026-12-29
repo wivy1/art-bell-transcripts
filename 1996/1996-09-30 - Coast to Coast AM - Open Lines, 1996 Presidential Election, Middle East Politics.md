@@ -292,7 +292,10 @@ Good night, Eric.
 Good night, sir. Appreciate the call. Very, very, very, very interesting indeed. I've got it here, and I'll read it again probably after the top of the hour. It's Reuters this hour. Neanderthal man not related to modern man at all. What a shock! East of the Rockies, you're on the air. Good morning.
 
 [00:35:28] Caller 5 (Frank):  
-Hello. Hello.
+Hello.
+
+[00:35:29] Art Bell:  
+Hello.
 
 [00:35:30] Caller 5 (Frank):  
 This is Art Bell?

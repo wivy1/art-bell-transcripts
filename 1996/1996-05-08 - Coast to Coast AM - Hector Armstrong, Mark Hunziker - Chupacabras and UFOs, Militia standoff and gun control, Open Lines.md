@@ -2438,10 +2438,10 @@ Well, then if you declare war on somebody, that means you're going to kill them,
 Did I say I declared war? Did I say we declared war? No, I did not.
 
 [02:25:03] Caller 29 (Charlie):  
-Aren't you? Oh, so they have declared war on you?
+Aren't you? Oh, so they have declared war on you, is that right?
 
 [02:25:05] Caller 27 (Jay):  
-Is that right? You bend my words whichever way you want to bend them, just like your man in Washington bends my words.
+You bend my words whichever way you want to bend them, just like your man in Washington bends my words.
 
 [02:25:13] Caller 29 (Charlie):  
 So under no circumstances will you pick up a gun and actively go out and kill federal police officers. Is that correct?

@@ -495,7 +495,7 @@ Can you see that coming?
 Yes.
 
 [00:57:42] Caller 8 (Jay):  
-To me, that seems sad. I guess. How people kind of glorify someone like that.
+To me, that seems sad. I guess. How people kind of glorify someone like that in that way.
 
 [00:57:52] Art Bell:  
 Well, it is sad because of the manner of the delivery of the message. But did you hear what I read a little while ago about what the Unabomber wrote with regard to why he did it? In other words, why he killed.
