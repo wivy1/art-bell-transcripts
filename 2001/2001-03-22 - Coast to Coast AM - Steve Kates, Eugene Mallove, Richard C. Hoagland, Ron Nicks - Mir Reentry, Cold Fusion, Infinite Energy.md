@@ -1436,7 +1436,7 @@ Oh, they are on the take. They're on the take.
 You mean research money, right?
 
 [02:18:16] Eugene Mallove:  
-Research money from... Okay, but that's... They're doing research money. All right. Research money is being put into certain individuals. It's not being paid, sir. I don't have a All right, research money is being put into certain individuals. Who have a big mouth against someone who just said, like Clarke, who has been much more often right than wrong. And even I sure he said, "Hey, I'm 95% convinced this is a large form, or that there are large forms of life on Mars." And he might say, "For all I know, in the coming weeks or months, we really must look closer at some of the artificial seeming images on Mars." There are huge numbers of them. It's not just the face.
+Research money from... Okay, but that's... They're doing research money. All right. Research money is being put into certain individuals... Let's, let's not name names here... uh, who have a big mouth against someone who just said, like Clarke, who has been much more often right than wrong. And even I sure he said, "Hey, I'm 95% convinced this is a large form, or that there are large forms of life on Mars." And he might say, "For all I know, in the coming weeks or months, we really must look closer at some of the artificial seeming images on Mars." There are huge numbers of them. It's not just the face.
 
 [02:18:55] Art Bell:  
 Dr. Mallove, do me a favor. I know that Sir Arthur is considering coming on this program. I know he's thinking about it. You communicate with him. Please try and encourage him to do so.
