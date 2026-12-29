@@ -698,10 +698,10 @@ Well, I thought about that too, and I looked at the strike patterns. I thought, 
 How persistent have you found these rumors to be?
 
 [01:10:05] Stan Deyo:  
-They're fairly persistent rumors, but I've really called in some favors from a lot of people, and so far the response is negative. It's not happening so far, but the case, the investigation hasn't stopped yet. There's just a number of things going on at the moment. Uh huh.
+They're fairly persistent rumors, but I've really called in some favors from a lot of people, and so far the response is negative. It's not happening so far, but the case, the investigation hasn't stopped yet. There's just a number of things going on at the moment.
 
-[01:10:23] Art Bell:  
-I'm following a number of leads, and I'm not saying much on the air other than what we have just said.
+[01:10:21] Art Bell:  
+Uh huh. I'm following a number of leads, and I'm not saying much on the air other than what we have just said.
 
 [01:10:29] Stan Deyo:  
 Yep.
@@ -1169,7 +1169,13 @@ Come on, we'll be right back. Stay right there. Bad moon rising, indeed. Listen 
 Well, what I had told him was by a Jesuit priest who was apparently privy to this in the Vatican when the Pope had who was it John XXIII that opened it up. I can't remember who was the one that opened it up.
 
 [01:47:05] Art Bell:  
-I believe once previously you sort of expounded on this a little bit, and then I had Father Malachi Martin on, and somebody asked him if your description of the third secret was accurate, and he said, and the father had seen the third secret. He was adviser to two popes. He'd actually seen it himself. He said, what you said sounded correct. That's why I'm bringing this up.
+I believe once previously you sort of expounded on this a little bit, and then I had Father Malachi Martin on, and somebody asked him if your description of the third secret was accurate, and he said, and the father had seen the third secret. He was adviser to two popes. He'd actually seen it himself. He said, what you said sounded correct. That's why
+
+[01:47:32] Stan Deyo:  
+I remember that.
+
+[01:47:33] Art Bell:  
+That's why I'm bringing this up.
 
 [01:47:34] Stan Deyo:  
 Well, part of it was when the pope it opened. It was in the late '50s, as I recall. That the priest said to me when he opened it, he fell to the floor in a dead faint after he read what the third secret said.

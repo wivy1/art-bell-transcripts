@@ -268,10 +268,10 @@ Oh, that's entirely proper, I think. But
 They are-they are-you know-they are making very serious, how should I say, career decisions here, which could impact their families, you know, their future employment, their standing in the community. It takes a lot of courage to stand up and basically say that the people you have worked with have not been telling the American people the truth. And we must be very careful in how we discuss this this morning because it is not our intention to assail NASA or the federal government or any of the decision makers for decisions that have been made in the past, if you go back and you look at the Brookings report, as reported by the New York Times,
 
 [00:24:07] Art Bell:  
-Then it's understandable. If
+Then it's understandable.
 
 [00:24:09] Richard C. Hoagland:  
-The if the decision was presented, look, if this comes out the wrong way, civilization will be destroyed.
+If- if the- if the decision was presented, look, if this comes out the wrong way, civilization will be destroyed.
 
 [00:24:18] Art Bell:  
 Yes.
@@ -549,10 +549,16 @@ And there's nothing at the bottom end, guys. Remember, this thing was cut off li
 Well,
 
 [00:50:49] Richard C. Hoagland:  
-So what is causing this glowing thing as bright at the bottom as at the top, and as you see this thing move against the stars? All right, let me do my next little thing here. I have to save this on my mag. All right. Well,
+So what is causing this glowing thing as bright at the bottom as at the top, and as you see this thing move against the stars? All right, let me do my next little thing here. I have to save this on my mag optical.
 
 [00:51:01] Art Bell:  
-I would say, Richard, that like an antenna, if there is voltage and current flowing in it, that like any antenna, there would be voltage peak points, and certainly the end of a long wire would be a voltage.
+All right. Well, I would say, Richard,
+
+[00:51:03] Richard C. Hoagland:  
+Yeah.
+
+[00:51:03] Art Bell:  
+That like an antenna, if there is voltage and current flowing in it, that like any antenna, there would be voltage peak points, and certainly the end of a long wire would be a voltage.
 
 [00:51:17] Richard C. Hoagland:  
 And what's happening at the end that's not happening along the length of the tether?
@@ -1418,7 +1424,7 @@ Well,
 Furthermore, we're not finished yet.
 
 [01:47:55] Art Bell:  
-Yeah, I'd have to.
+Yeah, I'd have to listen to my show.
 
 [01:47:57] Richard C. Hoagland:  
 Furthermore, he said, "I really don't think I'm going to send anybody to the press conference."

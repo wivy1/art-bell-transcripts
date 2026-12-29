@@ -397,10 +397,10 @@ And that's part of the process that we feel we really help with here at I Am Ame
 
 Now, what I'm proposing here is that our thoughts and our feelings create reality. And when you live in fear, you create more fear. When you live with love, you create more love. Now that's pretty profound to think that our thoughts alone might avert a tremendous catastrophe and cataclysm or an asteroid impacting and hitting the planet.
 
-But I think this is the purpose of these prophecies, and that's why people are getting these prophecies now, because if they're sent with love, you would think that they are sent as a warning, so that we can do something to either avert the changes or assist in a gentle change, so that we don't have to go through death and destruction, but yet make a choice.
+But I think this is the purpose of these prophecies, and that's why people are getting these prophecies now, because if they're sent with love, you would think that they are sent as a warning, so that we can do something to either avert the changes or assist in a gentle change, so that we don't have to go through death and destruction, but yet make a choice for love and peace.
 
 [00:31:29] Art Bell:  
-Are you saying this is? Are you saying this is not inevitable?
+Are you saying this is- Yeah, are you saying this is not inevitable?
 
 [00:31:33] Lori Toye:  
 It is not inevitable.

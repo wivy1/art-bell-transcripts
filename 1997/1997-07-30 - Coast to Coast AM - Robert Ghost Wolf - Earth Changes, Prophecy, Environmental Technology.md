@@ -1023,7 +1023,7 @@ My name is Yolene.
 Uh huh.
 
 [02:48:06] Caller 5 (Yolene):  
-I'm Mr. Ghost. I was wondering, you talk about antibiotics aren't effective anymore.
+Uh, Mr. Ghost Wolf, I was wondering, you talk about antibiotics aren't effective anymore.
 
 [02:48:12] Robert Ghost Wolf:  
 A lot of them aren't.
@@ -1917,10 +1917,10 @@ Right.
 And previous to this time of the information age, we didn't have that luxury. Now we do, and maybe the upstart of a lot of things and the charging of situations is that a lot of it's coming out as it's being discovered. We haven't had time to color it yet.
 
 [04:39:00] Art Bell:  
-What I do is I assume, and I try to give information to my listeners from guests or from myself, and just relate it. And I assume that they're adults and can assimilate it and will either accept it, understanding it or reject it. But they're adults and they can decide for themselves. This is serious information. East of the Rockies, you're on the air with Robert Ghost Wolf.
+What I do is I assume, and I try to give information to my listeners from guests or from myself, and just relate it. And I assume that they're adults and can assimilate it and will either accept it, understanding it or reject it. But they're adults and they can decide for themselves. This is serious information. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
-[04:39:24] Caller 17 (Tom):  
-Hi. Hi, my name is Tom. I'm calling from Northwestern, or North, yeah, Northwestern Pennsylvania. Sorry.
+[04:39:25] Caller 17 (Tom):  
+Hi, my name is Tom. I'm calling from Northwestern, or North, yeah, Northwestern Pennsylvania. Sorry.
 
 [04:39:32] Art Bell:  
 Hi, Tom.

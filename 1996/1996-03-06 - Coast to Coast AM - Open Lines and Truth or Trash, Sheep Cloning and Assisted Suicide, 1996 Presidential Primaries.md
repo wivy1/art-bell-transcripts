@@ -310,10 +310,10 @@ Who's that?
 Year ten. Oh, she was on two or three nights ago, as a matter of fact. She she lights up my life, my life.
 
 [00:37:36] Art Bell:  
-Really? Well, it sounds like your life could use some light, sir. So we'll encourage her to call in quickly before your lights go out. They have cloned sheep in Scotland. Exact, precise duplicates. East of the Rockies, you're on the air.
+Really? Well, it sounds like your life could use some light, sir. So we'll encourage her to call in quickly before your lights go out. They have cloned sheep in Scotland. Exact, precise duplicates. East of the Rockies, you're on the air. Hi.
 
 [00:37:58] Caller 6:  
-Hi. Hi, Art. Hold on a sec. Let me turn down my radio.
+Hi, Art. Hold on a sec. Let me turn down my radio.
 
 [00:38:00] Art Bell:  
 Yes, by all means, do that right away, sir.

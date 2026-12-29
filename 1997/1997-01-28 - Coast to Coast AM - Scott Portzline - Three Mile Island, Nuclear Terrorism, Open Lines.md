@@ -1412,10 +1412,10 @@ That's right.
 Real quick, I'll mention a few questions. I'll let you get on with the show. Did do you know of anything about the cooling rods, is there how they contain that? And then the system on the wild card line, real quick. Art, I last year I lived in Sedona for a year. Not to mention anything about the aliens, but I do have a question: if you have anything, any knowledge on the underground base north of Sedona?
 
 [01:44:35] Art Bell:  
-No, not not not personally, and it doesn't relate to what we're talking about right now. Scott, what do you know about the reactor near him? I believe that problem
+No, not not not personally, and it doesn't relate to what we're talking about right now. Scott, what do you know about the reactor near him?
 
-[01:44:46] Scott Portzline:  
-Was with the control rods. They're called control rods, not cooling rods, and they go down into the core to interfere with the transmission of the neutrons. That's how one of the methods of stopping when and controlling the chain reaction. And I believe the problem-I didn't follow up on-but I believe the problem was the drop times of control rods. In other words, these are controlled with electric drive motors, and gravity will allow them to drop very quickly into the core. They must meet a guideline of how quickly they drop, and over a period of time, they develop some sort of crud, and they can't drop quickly enough. So I think that's what that problem was, and I'm sure-well, I'm not sure-but you would hope by now that they have it at an acceptable level without having to re-analyze the condition. And sometimes what the nuclear industry will do is say, okay, we're going to change where that guideline is in in our favor, so they can continue operating.
+[01:44:45] Scott Portzline:  
+Yeah, I believe that problem was with the control rods. They're called control rods, not cooling rods, and they go down into the core to interfere with the transmission of the neutrons. That's how one of the methods of stopping when and controlling the chain reaction. And I believe the problem-I didn't follow up on-but I believe the problem was the drop times of control rods. In other words, these are controlled with electric drive motors, and gravity will allow them to drop very quickly into the core. They must meet a guideline of how quickly they drop, and over a period of time, they develop some sort of crud, and they can't drop quickly enough. So I think that's what that problem was, and I'm sure-well, I'm not sure-but you would hope by now that they have it at an acceptable level without having to re-analyze the condition. And sometimes what the nuclear industry will do is say, okay, we're going to change where that guideline is in in our favor, so they can continue operating.
 
 [01:45:46] Art Bell:  
 Uh huh. And what was that about power lines cut?
@@ -2557,7 +2557,13 @@ I don't know. It's pretty whack. I'll tell you something, man. I said I wouldn't
 Ah, sir, would you turn your radio off, please?
 
 [02:36:09] Caller 36 (Doc):  
-Oh yes, sir. Why do I have to? Yeah, I'm sorry. There is two Auroas that are based in Dallas, Navy Dallas, and they're in underwater hangars, and they take off during certain hours of the week, late at night on Tuesdays and Thursdays.
+Oh yes, sir.
+
+[02:36:10] Art Bell:  
+Why do I have to talk-
+
+[02:36:11] Caller 36 (Doc):  
+Yeah, I'm sorry. There is two Auroras that are based in Dallas, Navy Dallas, and they're in underwater hangars, and they take off during certain hours of the week, late at night on Tuesdays and Thursdays.
 
 [02:36:26] Art Bell:  
 They do?

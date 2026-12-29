@@ -2002,11 +2002,8 @@ Hello there.
 [02:31:07] Art Bell:  
 I think I pressed. Oh, I didn't press the right button. Let me try it now. Now on the international line, I think you're on the air. Hello.
 
-[02:31:13] Art Bell:  
-Hello.
-
-[02:31:14] Caller 5:  
-Can you hear me?
+[02:31:13] Caller 5:  
+Hello. Can you hear me?
 
 [02:31:14] Art Bell:  
 I hear you. Where are you, sir?

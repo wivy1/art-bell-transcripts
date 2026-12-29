@@ -71,7 +71,16 @@ I sometimes I can pick you up, and sometimes I can't because of mountains and di
 All right. Well, it's a Reuters story, so everybody knows the source. Malaysian fishermen hauled in a 7.5 meter, 25 foot skeleton of a creature they fear is a dragon. They say the skeleton appears to be like that of a dinosaur. It took them 30 minutes to get on the boat, and it's now being examined by experts. What the hell is going on?
 
 [00:16:50] Caller 1 (Jim):  
-Well, I figure I talked to a bunch of friends that I know that's into what's called magic and everything, and they believe that the universe is basically split up in areas where science rules and magic rules, and we're starting to enter into a period where magic is going to be the rule.
+Well, I figure I talked to a bunch of friends that I know that's into what's called magic and everything, and they believe that the universe is basically split up in areas where science rules and magic rules, and we're starting to enter into a period-
+
+[00:17:09] Art Bell:  
+Where the-
+
+[00:17:09] Caller 1 (Jim):  
+Where magic is going to be the, uh-
+
+[00:17:11] Art Bell:  
+The rule?
 
 [00:17:12] Caller 1 (Jim):  
 Yeah.

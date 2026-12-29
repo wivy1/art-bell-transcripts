@@ -1205,10 +1205,10 @@ In other words, you think you were staring at something not of our technology at
 I already knew before I even got up to it. This thing is just-it's not ours. It's not theirs. Means Soviets. It's something else, and they're not telling me the whole story on any of this. So,
 
 [01:35:22] Art Bell:  
-And you were there because you had built something that's almost
+And you were there because you had built something similar.
 
-[01:35:25] David Adair:  
-Like a baby twin of it.
+[01:35:24] David Adair:  
+That's almost like a baby twin of it.
 
 [01:35:26] Art Bell:  
 A baby twin, and so they, I now understand why you were at Area 51.
@@ -1729,7 +1729,10 @@ Yeah, God, this thing's never left my soul. It's I can imagine this boring with 
 [02:17:43] Art Bell:  
 You want to build another engine?
 
-[02:17:45] David Adair:  
+[02:17:46] Caller 3 (Wendell):  
+That's what I was thinking.
+
+[02:17:46] David Adair:  
 That's probably the ultimate end to the question for all critics.
 
 [02:17:52] Art Bell:  
@@ -1880,7 +1883,7 @@ It was in Nashville, North Carolina. Nashville. Nashville, yeah, and of all thin
 I know what that is, yes,
 
 [02:30:36] David Adair:  
-Some kind of metaphysical thing. And I told the guy, I said, "Oh, God, don't tell them anything about me." I said, "I just put a baseball cap on, had raggedy clothes, and I said, "I'll set you like that." Just tell him I'm a roadie. And so we were okay until some guy sitting there, he's kind of leader. He turned around to me. He said, "Who is your channel or chandler or do you channel something like that?" And I went HBO Cinemax.
+Some kind of metaphysical thing. And I told the guy, I said, "Oh, God, don't tell them anything about me." I said, "I just put a baseball cap on, had raggedy clothes, and I said, "I'll set you like that." Just tell him I'm a roadie. And so we were okay until some guy sitting there, he's kind of leader. He turned around to me. He said, "Who is your channel or chandler or do you channel something like that?" And I went, "HBO, Cinemax," you know, and they looked at me kind of weird.
 
 [02:31:02] Art Bell:  
 I've got to remember that response.
@@ -2875,8 +2878,20 @@ Oh, it's not ice particles. Doesn't even look anything there. No, I know. I'm ne
 [03:22:26] Caller 18 (Frank):  
 By the way, I've got another question too. On the engine you saw, Area 51. Did you notice there was any fiber optic particles or strands or anything with fiber optics?
 
+[03:22:36] David Adair:  
+Excellent question.
+
+[03:22:38] Art Bell:  
+Yep.
+
 [03:22:38] David Adair:  
-Yeah. Do you remember me talking about the circuits, the little tubing? Right. The tubing looked just like fiber optics, except it looked like it had a liquid in it, but it had the same texture and look of a fiber optic cable system.
+Yeah. Do you remember me talking about the circuits, the little tubing?
+
+[03:22:41] Caller 18 (Frank):  
+Right.
+
+[03:22:42] David Adair:  
+The tubing looked just like fiber optics, except it looked like it had a liquid in it, but it had the same texture and look of a fiber optic cable system.
 
 [03:22:49] Caller 18 (Frank):  
 Right. And one other thing too. Would you mind maybe perhaps getting in touch with our Richard Hoagland, calling you or getting in touch with you on a couple of these things?

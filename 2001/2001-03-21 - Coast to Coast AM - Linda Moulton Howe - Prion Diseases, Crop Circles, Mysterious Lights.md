@@ -182,10 +182,10 @@ What about it? It's over the hill, Nellis. Yes.
 Over the hill.
 
 [00:28:58] Art Bell:  
-Yeah. From me, it's just over the hill.
+Yeah. From me, it's just over the hill. What about it?
 
-[00:29:00] Caller 4 (Dave):  
-What about it? Okay. Well, I have the cafeteria phone number. Want to have some fun?
+[00:29:01] Caller 4 (Dave):  
+Okay. Well, I have the cafeteria phone number. Want to have some fun?
 
 [00:29:09] Art Bell:  
 Call the cafeteria at Nellis.
@@ -482,7 +482,7 @@ Hi, Art. Well, you know, after months of legal battles, the U.S. Department of A
 Right.
 
 [00:45:42] Linda Moulton Howe:  
-The most famous is bovine spongiform encephalopathy or mad cow disease, the destructive proteins attack the spinal cord and the brain, and they literally eat holes in tissue, which deteriorate to resemble a sponge. That's why they say spongiform.
+The most famous is BSE, which is bovine spongiform encephalopathy or mad cow disease. The destructive proteins attack the spinal cord and the brain, and they literally eat holes in tissue, which deteriorate to resemble a sponge. That's why they say spongiform.
 
 [00:46:02] Art Bell:  
 And so, when it gets to human beings, it's like it's kind of like Alzheimer's, only fast.
@@ -851,7 +851,13 @@ I'd be terrified of it too.
 Well, this is a remarkable story by a very honest man who had other friends with him, and they all saw this. And then, if you come up through time-
 
 [01:32:42] Art Bell:  
-May I ask you a question? Yeah. Why wouldn't it be fair? You said that these lights came up out of the crops. Why wouldn't it be fair to suggest they came up out of the earth?
+May I ask you a question, Linda?
+
+[01:32:43] Linda Moulton Howe:  
+Yeah.
+
+[01:32:43] Art Bell:  
+Why wouldn't it be fair? You said that these lights came up out of the crops. Why wouldn't it be fair to suggest they came up out of the earth?
 
 [01:32:52] Linda Moulton Howe:  
 It could be. You know, everybody has their own perceptions of things, and unless we're there, it's hard to know because if light's coming up and you're 150 meters away, who knows whether it's coming from the ground or from the crops?

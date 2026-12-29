@@ -193,7 +193,13 @@ Correct.
 Do you think it's a possibility before this is over? Whenever it's going to be, it's going to be years and years and years, right? At best.
 
 [00:25:29] Andrew Karam:  
-Yeah. The possibility that somebody would die of radiation sickness, those days are long past. Because it's only during the emergency that you really have to throw people in and say, you know, just go take care of this problem, and we'll worry about the dose later. That's only during the emergency itself. Once the emergency's over, when the fires are out, when people have been rescued and all of that, that's when you've got the luxury, if you want to call it that, of sitting back and kind of saying, okay, so what have we got now, and how do we address that without putting anybody else at risk? So the fact that nobody's gotten radiation sickness yet means that nobody's going to.
+Yeah. The possibility that somebody would die of radiation sickness, those days are long past. Because it's only during the emergency that you really have to throw people in and say, you know, just go take care of this problem, and we'll worry about the dose later. That's only during the emergency itself. Once the emergency's over, when the fires are out, when people have been rescued and all of that, that's when you've got the luxury, if you want to call it that, of sitting back and kind of saying, okay, so what have we got now, and how do we address that without putting anybody else at risk?
+
+[00:26:02] Art Bell:  
+Right.
+
+[00:26:02] Andrew Karam:  
+So the fact that nobody's gotten radiation sickness yet means that nobody's going to.
 
 And I suppose I should back up again too a bit. Radiation sickness is what happens when you're exposed to a blast of radiation in a short period of time. Cancer is what happens when you're exposed to radiation over a prolonged period of time. So there is no longer any reason why anybody should have to get radiation sickness because of responding to Fukushima. So what we're worried about now is whether or not in 5 or 10 or 20 years people are going to start coming down with leukemia or other cancers, and that's a lot harder question to answer.
 
@@ -340,7 +346,13 @@ But what they also found out was that, and I can't remember the exact number, bu
 And what I thought was the most appalling statistic from that was that significantly over 100,000 women had abortions unnecessarily because they were exposed to radiation from the accident, not enough to cause any reproductive problems, but their doctors yeah, but they were scared, and their doctors didn't know enough to say no, you don't have to worry about it. And I think from that perspective, we can say that misinformation and unwarranted fears were far more deadly than the accident itself.
 
 [00:43:29] Art Bell:  
-All right, back to Japan. How far did radioactive contamination spread from the site itself?
+All right, back to Japan.
+
+[00:43:32] Andrew Karam:  
+Mm-hmm.
+
+[00:43:33] Art Bell:  
+How far did radioactive contamination spread from the site itself?
 
 [00:43:40] Andrew Karam:  
 Measurable contamination pretty much spread throughout the northern hemisphere. We were able to measure some here in New York. They measured it in Europe, but there's a big difference between measurable contamination and significant contamination. And when I say significant, I mean significant enough to give a radiation dose that's comparable to say an X-ray or a couple hours in an airplane or something like that. And incidentally, I took a dosimeter with me, one that I could read myself. I picked up more radiation on the airplane over and back than I picked up in 10 days on the ground in Japan, three of which were spent in fairly close proximity to the reactor plants. But as far as significant contamination goes, there are several hundred square miles, or maybe a couple thousand square miles. I don't know the exact number, but a fairly sizable area in Japan where the contamination is heavy enough that people really they're not allowed to live there.
@@ -491,7 +503,13 @@ Yeah, worldwide, it's about 16%.
 16%. So, at 50%, we'd have a lot more nuclear plants, wouldn't we?
 
 [00:54:41] Andrew Karam:  
-Yeah, and that's a concern. The reason why that concerns me is well, there's a couple reasons. One is because a lot of the capacity would be going up in China and India, which are countries that do not have the greatest safety record, just as far as any sort of or making any sort of highly technological things. You know, for example, there was the high-speed rail collapse in China just a couple of years ago, and they had the Bhopal accident in India where what several thousand people died there. You know, the places where we really could use the capacity are places that I don't know if it can be safely built and operated.
+Yeah, and that's a concern. The reason why that concerns me is well, there's a couple reasons. One is because a lot of the capacity would be going up in China and India, which are countries that do not have the greatest safety record, just as far as any sort of or making any sort of highly technological things. You know, for example, there was the high-speed rail collapse in China just a couple of years ago, and they had the Bhopal accident in India where what several thousand people died there.
+
+[00:55:13] Art Bell:  
+Right.
+
+[00:55:13] Andrew Karam:  
+You know, the places where we really could use the capacity are places that I don't know if it can be safely built and operated.
 
 The other thing that concerns me is that right now we don't have the capacity worldwide to put up high-quality nuclear reactors, even in the developed world, at the rate that we would need to try to reach that 50%, you know, or that 50% number. So, it's easy for me to say that ideally it should be 50% nuclear and 50% something else. But when we get down to the practicalities, it's not, it's not that easy. You know, in the Navy, we could have a really high-quality nuclear power program because we, what I want to say, we didn't have to worry about making money.
 
@@ -857,7 +875,13 @@ Yeah.
 It just doesn't seem to me, Andy, that we can come even close to guaranteeing anything at all for 100,000 years.
 
 [01:24:01] Andrew Karam:  
-It's hard to do, but let me, or let me talk about something else, though. And this gets more into the geologic suitability, or just being able to lock something away geologically for a long period of time. There was a natural nuclear reactor that formed in what's now the nation of Gabon. It's in the western Africa, and this thing it actually operated as a nuclear reactor for about 100,000 years or so, and in the course of doing that, it produced a lot of radioactive waste.
+It's hard to do, but let me, or let me talk about something else, though. And this gets more into the geologic suitability, or just being able to lock something away geologically for a long period of time.
+
+[01:24:15] Art Bell:  
+Okay.
+
+[01:24:15] Andrew Karam:  
+There was a natural nuclear reactor that formed in what's now the nation of Gabon. It's in the western Africa, and this thing it actually operated as a nuclear reactor for about 100,000 years or so, and in the course of doing that, it produced a lot of radioactive waste.
 
 What's interesting, especially from the standpoint of a geologist, is that the conditions that were required for this to form was that it be surrounded by water, and that it be in porous media, you know, sandstone that could hold that water. And in 2 billion years, that's the length of time it's been since the thing shut down. Almost all the radionuclides are still present in that location. They've accounted for just about everything that formed during fission from that, in spite of the fact that it's been submerged underwater for in rock with a lot of fractures and pore spaces and everything for that length of time. And I did say virtually all the radioactive material. Some of it did escape, but not all that much. The reason why that's encouraging to me is that it suggests that deep geologic burial is going to keep the radioactive material locked up. So there's that- or that lesson that we can draw from it.
 
@@ -1451,7 +1475,13 @@ Yeah, yeah. Like I said, it's a pretty town. The people are nice. It's in a beau
 Okay, and plus you've got a Geiger counter.
 
 [02:03:39] Andrew Karam:  
-Well, there's that too, and I guess the other part about it is that I have been working with this long enough that I at least know the tests to do and how to do them to satisfy myself that everybody's being on the up and up with me.
+Well, there's that too,
+
+[02:03:41] Art Bell:  
+Uh-huh.
+
+[02:03:42] Andrew Karam:  
+and I guess the other part about it is that I have been working with this long enough that I at least know the tests to do and how to do them to satisfy myself that everybody's being on the up and up with me.
 
 [02:03:56] Art Bell:  
 All right, off to Alabama and Woody. You're on with Andy.
@@ -2010,7 +2040,13 @@ You're welcome.
 Take care. So TEPCO's been sort of underplaying it a little bit, huh?
 
 [02:40:41] Andrew Karam:  
-Yeah. And again, I can understand that because we see companies here do that or anywhere. Everybody tries to protect themselves, and it's understandable. But like I said, just because it's understandable doesn't mean that it's right.
+Yeah. And again, I can understand that because we see companies here do that or anywhere. Everybody tries to protect themselves, and
+
+[02:40:49] Art Bell:  
+Sure.
+
+[02:40:50] Andrew Karam:  
+it's understandable. But like I said, just because it's understandable doesn't mean that it's right.
 
 [02:40:55] Art Bell:  
 Well, I was having a difficult time understanding why they invited you over there. I'm clearer on it now. Let's see Arkansas, all the way to Arkansas. Dale, you're on the air. Hi.

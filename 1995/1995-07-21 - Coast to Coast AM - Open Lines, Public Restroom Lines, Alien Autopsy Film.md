@@ -762,7 +762,7 @@ Yeah, well, I ordered some of his tapes that you know that I was interested in, 
 [01:15:06] Art Bell:  
 Thank you, dear. Dr. Bruce Goldberg lectures and works in the field of past and future lives. I'm particularly intrigued at the concept of future lives, obviously reincarnation or a form of reincarnation, or just the way he happens to believe things are. And they have indeed progressed people into future lives. Pretty freaky, huh?
 
-Do you ever wonder whether we're really in control or just playing some great preordained play here on Earth? That while we think we have free will and free choice, all is actually preordained, is only our perception that we are following by choice a certain path. Don't think about that too hard; it'll drive you to the edge of madness.
+Do you ever wonder whether we're really in control or just playing some great preordained play here on Earth? That while we think we have free will and free choice, all is actually preordained, and it is only our perception that we are following by choice a certain path. Don't think about that too hard; it'll drive you to the edge of madness.
 
 West of the Rockies, you're on the air. Hi,
 
@@ -1568,7 +1568,13 @@ I call him president.
 Well, it's Bill or you know, well.
 
 [02:13:03] Art Bell:  
-Billery or. Yeah, but you know, you know. Look, if this nothing new. If you don't like a president, then you don't give him respect. And and I remember I, I- for years, for years they, they said that, "That cheap actor, that-"
+Billery or. Yeah, but you know, you know. Look, if this nothing new. If you don't like a president, then you don't give him respect. And and I remember I, I-
+
+[02:13:16] Caller 23 (Mickey):  
+You respect the office.
+
+[02:13:17] Art Bell:  
+For years, for years they, they said that, "That cheap actor, that-"
 
 [02:13:24] Caller 23 (Mickey):  
 No, no.
@@ -2189,13 +2195,13 @@ Benson specializes in the distasteful. You know, I saw he did a cartoon on pries
 [02:34:45] Caller 30:  
 I got to bring that one up. I'd like to take a picture of that one.
 
-As far as your book and writing your book, yeah, I'll give you a hint to make it look like a real fast, thick one. Is what you want to do is just write on one side of the page and stick in there about 100 pictures. And when and I might even be myself willing to go down and buy one if you put one at the top of your head in there. I'd like to see if there's the-
+As far as your book and writing your book, yeah, I'll give you a hint to make it look like a real fast, thick one. Is what you want to do is just write on one side of the page and stick in there about 100 pictures. And when and I might even be myself willing to go down and buy one if you put one at the top of your head in there. I'd like to see if there's-
 
 [02:35:04] Art Bell:  
-Top of my head?
+The top of my head?
 
 [02:35:05] Caller 30:  
-Yeah, you know, don't call me Art. Don't call me the Antichrist, Bill.
+Yeah, you know, don't call me Art. Don't call me the Antichrist, Bell.
 
 [02:35:10] Art Bell:  
 Well, you wouldn't be able to. I mean, I'd have to shave my head to prove that.

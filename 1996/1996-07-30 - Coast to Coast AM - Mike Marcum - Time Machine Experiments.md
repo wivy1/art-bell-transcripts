@@ -701,7 +701,19 @@ Basically, this. Now it's right.
 Will it be an electrical? In other words, do you move the field by alternately?
 
 [00:24:54] Mike Marcum:  
-Basically, it's kind of like you know, like the distributor cap in a car. Yeah. Yeah.
+Basically, it's kind of like you know, like the distributor cap in a-
+
+[00:24:57] Art Bell:  
+Yeah.
+
+[00:24:57] Mike Marcum:  
+In a car.
+
+[00:24:58] Art Bell:  
+Yeah.
+
+[00:24:58] Mike Marcum:  
+It's similar to that.
 
 [00:25:00] Art Bell:  
 Okay.

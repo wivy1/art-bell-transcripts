@@ -119,7 +119,7 @@ All right, now to Manhattan. Who is Richard C. For Charles Hoagland? He is a tro
 Happy birthday to you! Happy birthday to you! You know, I promised I would never do that after Cape Canaveral, but I had to, you know, 52 is very important. I mean, how many people can celebrate tonight with me their tetrahedral birthday?
 
 [00:15:10] Art Bell:  
-Is is a tetrahed-
+Is it tetrahedral?
 
 [00:15:11] Richard C. Hoagland:  
 Of course, that's why there are 52 weeks in a year, and that's why there are 52, octoons in the Mayan calendar, etc., and 52 playing cards in the deck, etc., etc.
@@ -272,7 +272,7 @@ Let me tell you what it is. It's Santiago, Chile.
 Santiago. Oh, all right.
 
 [00:26:05] Richard C. Hoagland:  
-And the little bright instance you have a copy. You can now go look at it and match it with your maps. And there's a good friend of ours in New Mexico helped us figure that out a couple weeks ago. Anyway, so Balpariser was down to the bottom right, and he's zooming in. Now you have to understand: when you're 220 miles above the Earth, the Earth is a brilliantly lit by moonlight on this shot carpet, which stretches from horizon to horizon. It's 180 degrees, or almost 175 degrees, because you're so close to it, and it's so big that it the field of view literally blanks out half the sky beneath you, or to the side of you, depending upon your frame of reference.
+And the little bright- and since you have a copy, you can now go look at it and match it with your maps. And there's a good friend of ours in New Mexico helped us figure that out a couple weeks ago. Anyway, so Balpariser was down to the bottom right, and he's zooming in. Now you have to understand: when you're 220 miles above the Earth, the Earth is a brilliantly lit by moonlight on this shot carpet, which stretches from horizon to horizon. It's 180 degrees, or almost 175 degrees, because you're so close to it, and it's so big that it the field of view literally blanks out half the sky beneath you, or to the side of you, depending upon your frame of reference.
 
 [00:26:47] Art Bell:  
 Right.
@@ -344,7 +344,7 @@ Tangent to a long path. That indicates that the flight angle was up from somewhe
 No, no, no, no. No, I'm not buying it. So, if have you been able to conclude yet, Richard, what the speed of that object would have been? Is there any reference, any way to determine what the speed?
 
 [00:31:16] Richard C. Hoagland:  
-Well, yeah, I mean, we can do that. We just need to have time to sit down and do the numbers. And because the primary focus of tonight's program is going to be a couple of other breakthroughs that have hit us between the eyes, we will do that when we do the integrated STS-80, we're in the process of putting all these databases together. Let me tell you one other thing that is going to blow everybody's mind when the main event begins. This is only a precursor. This is like prologue. A few minutes later, in real time, you're still on the night side of the Earth. The spacecraft, the shuttle, at 220 miles altitude over the Amazon jungle, enters sunlight. Dawn breaks for the shuttle.
+Well, yeah, I mean, we can do that. We just need to have time to sit down and do the numbers. And because the primary focus of tonight's program is going to be a couple of other breakthroughs that have hit us between the eyes, we will do that when we do the integrated STS-80, we're in the process of putting all these data bits together. Let me tell you one other thing that is going to blow everybody's mind when the main event begins. This is only a precursor. This is like prologue. A few minutes later, in real time, you're still on the night side of the Earth. The spacecraft, the shuttle, at 220 miles altitude over the Amazon jungle, enters sunlight. Dawn breaks for the shuttle.
 
 [00:31:55] Art Bell:  
 Right.
@@ -710,7 +710,7 @@ And Graham Hancock and Robert Bauval had made accusations regarding undue influe
 And let us be clear, all right? This civilized nation, which has as the head of the antiquities department, Mr. Zahi Hawass. Actually,
 
 [00:55:14] Richard C. Hoagland:  
-No, no, no, no. Zahi is not head of the ant. He would like to be this fall. There is an election, and he is running.
+No, no, no, no. Zahi is not head of the anti- He would like to be this fall. There is an election, and he is running.
 
 [00:55:20] Art Bell:  
 All right, running Giza.
@@ -2162,13 +2162,10 @@ Richard?
 And the forces arrayed against that, Art, are pretty overwhelming. Now, the reason I decided to take the high risk, high-profile route tonight, and I put a lot of thought into this and discussed it with a lot of people in Enterprise, is because people matter. If this is more than just about little furry creatures around a G-type star, it means this physics is a palpable thing which can be altered by our very thoughts. And what I'm hoping is that I can connect with enough of those 15 million plus people that we keep talking about that listen to you every night, and those people, in their heart of hearts, really want this new era to be born. They really want to know, and the collective of their wishes will help to overpower those who don't want us to know, who don't want us to grow, who don't want us to reach beyond our grasp. And that's really the experiment tonight, because if we all kind of think about this and what it might mean, and the extraordinary new level of human drama that could unfold right on our live television screens this summer, I think the good guys can win this time.
 
 [02:44:05] Art Bell:  
-All right, east of the Rockies, you're on the air with Richard C. Hoagland.
-
-[02:44:08] Caller 9:  
-Hello.
+All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
 [02:44:09] Caller 9:  
-Hi. All right. Happy birthday.
+Hi, Art. Happy birthday.
 
 [02:44:10] Art Bell:  
 Thank you.

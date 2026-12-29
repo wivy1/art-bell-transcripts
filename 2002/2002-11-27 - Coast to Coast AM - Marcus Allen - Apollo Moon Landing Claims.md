@@ -1319,7 +1319,19 @@ Yep.
 Yeah, they'd be dead. They'd be dead.
 
 [01:24:35] Marcus Allen:  
-They'd be very dead. They're not. The Apollo 16 astronauts are not. So these, this is one of the points that if you look at the records of solar flare activity, yeah, which surprisingly have been extremely difficult to get hold of, I know quite a few people have tried because this is an obvious avenue of research.
+They'd be very dead. They're not. The Apollo 16 astronauts are not. So these, this is one of the points that if you look at the records
+
+[01:24:48] Art Bell:  
+That's a pretty good one.
+
+[01:24:49] Marcus Allen:  
+Of solar flare activity,
+
+[01:24:50] Art Bell:  
+Yeah.
+
+[01:24:51] Marcus Allen:  
+Which surprisingly have been extremely difficult to get hold of, I know quite a few people have tried because this is an obvious avenue of research.
 
 [01:25:00] Art Bell:  
 Sure.
@@ -1555,22 +1567,34 @@ Or that we didn't go?
 No, that we did go.
 
 [01:42:22] Art Bell:  
-That we did go? Yeah. Well, the photographic evidence, the television that we all watched.
+That we did go?
 
-[01:42:31] Marcus Allen:  
-That's it.
+[01:42:23] Marcus Allen:  
+Yeah.
 
-[01:42:32] Art Bell:  
-Okay. That's it. The photographs, the television. I don't know what else.
+[01:42:23] Art Bell:  
+Well, the photographic evidence, the television that we all watched. That's it.
 
-[01:42:37] Marcus Allen:  
-The moon rocks.
+[01:42:32] Marcus Allen:  
+Okay.
 
-[01:42:37] Art Bell:  
-The moon rocks.
+[01:42:33] Art Bell:  
+That's it. The photographs, the television.
+
+[01:42:35] Marcus Allen:  
+Yeah.
+
+[01:42:36] Art Bell:  
+I don't know what else. The moon rocks! The moon rocks.
 
 [01:42:38] Marcus Allen:  
-The moon rocks. Yeah. The astronauts.
+The moon rocks.
+
+[01:42:39] Art Bell:  
+Yeah.
+
+[01:42:40] Marcus Allen:  
+The astronauts.
 
 [01:42:41] Art Bell:  
 Yeah. The moon rocks. Let's talk about the moon rocks.
@@ -2590,7 +2614,7 @@ I'm in Denver.
 Denver, Colorado. Okay.
 
 [02:41:31] Caller 11:  
-Can you hear me? Okay.
+Can you hear me okay?
 
 [02:41:32] Art Bell:  
 I hear you.

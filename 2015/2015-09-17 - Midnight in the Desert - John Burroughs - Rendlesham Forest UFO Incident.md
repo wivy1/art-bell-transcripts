@@ -607,7 +607,7 @@ It's so deep.
 Right? It's very deep. They, I don't know how much they found out, but it was clear from the aide in Senator Kyl's office and these people now that whatever happened to us was still classified, was buried very deeply, and that there was no headway on. They weren't going to get any answers on what went on.
 
 [00:53:32] Art Bell:  
-Do you think though there would be better ways that they could go at this to keep a lid on it rather than to try to actually change a 214 and a date you were in the military? That's just ridiculous because of course ultimately you can prove.
+Don't you think though there would be better ways that they could go at this to keep a lid on it rather than to try to actually change a 214 and a date you were in the military? That's just ridiculous because of course ultimately you can prove.
 
 [00:53:49] John Burroughs:  
 Well, right, but even when we proved it, they at first said no.

@@ -674,10 +674,10 @@ Or, okay, then just the head.
 The faces were down in-
 
 [00:29:08] Art Bell:  
-The heads were down-
+The heads were h-
 
 [00:29:09] Deek Richards:  
-In the dirt.
+Were down in the dirt.
 
 [00:29:09] Art Bell:  
 The heads were hairless.
@@ -2591,7 +2591,13 @@ Like my show on the radio.
 Huh.
 
 [02:02:00] Art Bell:  
-I mean, I'd lose it if there was an object above me making that sound with a very bright light. I don't think I could really hold it together. But then again, he was new, I guess, at this. Right? You're kind of an old hand at this by now.
+I mean, I'd lose it if there was an object above me making that sound with a very bright light. I don't think I could really hold it together. But then again, he was new, I guess, at this. Right?
+
+[02:02:14] James Gilliland:  
+Mm-hmm.
+
+[02:02:15] Art Bell:  
+You're kind of an old hand at this by now.
 
 [02:02:17] James Gilliland:  
 Yes. Uh huh.
@@ -3047,7 +3053,13 @@ Not at all. But my question is this:
 Yes.
 
 [02:28:35] Caller 3 (Tim):  
-I've read some documents in the past, James. Mm-hmm. And have you ever heard anything about devices? Let me explain what they look like: a German stick grenade from the Second World War, but very miniature. You know what I'm talking about?
+I've read some documents in the past, James.
+
+[02:28:38] James Gilliland:  
+Mm-hmm.
+
+[02:28:39] Caller 3 (Tim):  
+And have you ever heard anything about devices? Let me explain what they look like: a German stick grenade from the Second World War, but very miniature. You know what I'm talking about?
 
 [02:28:52] James Gilliland:  
 You mean like the swastika?
@@ -3107,7 +3119,13 @@ No, not you, caller.
 Oh yes, uh huh.
 
 [02:30:34] Art Bell:  
-You said, James, you said, "Send an email." Yeah, you haven't given out any email address.
+You said, James, you said, "Send an email."
+
+[02:30:38] James Gilliland:  
+Yeah, yeah.
+
+[02:30:38] Art Bell:  
+We haven't given out any email address.
 
 [02:30:40] James Gilliland:  
 Okay, yeah, you can send one. Just, you know, click on the site `eceti.org`.

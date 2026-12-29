@@ -245,7 +245,7 @@ Well, whatever. He has to come up with $300,000.
 Yeah, $300,000. He needs it.
 
 [00:32:01] Caller 4 (Spartacus):  
-Yeah, I was thinking, you know, if Clinton can get maybe, what, $75,000 for a night in Lincoln's bedroom, maybe Gingrich could get about $1,000 for an hour nap in his bedroom or something.
+Yeah, I was thinking, you know, if Clinton can get maybe, what, $35,000 for a night in the Lincoln bedroom, maybe Gingrich could get about $1,000 for an hour nap in his bedroom or something.
 
 [00:32:13] Art Bell:  
 A one-hour nap in Newt Gingrich's bedroom. Let's see, that would take 300 people.
@@ -3595,7 +3595,13 @@ That I just you know, I hope that people can- you know, I know that there's goin
 That's right.
 
 [02:52:35] Caller 48 (Rose):  
-You know. That's right. And that's because they're looking for an excuse to not accept it.
+You know.
+
+[02:52:36] Art Bell:  
+That's right.
+
+[02:52:36] Caller 48 (Rose):  
+And, and that's because they're looking for an excuse to, to not accept it.
 
 [02:52:40] Art Bell:  
 Well, look.
@@ -3738,7 +3744,7 @@ Would say, "Stop feeding me all of this drivel, or I'm going to have to purge."
 [02:56:44] Art Bell:  
 Well, they do that on a fairly regular basis without intelligence. All right, thank you very much.
 
-At least seven people, I knew it, are dead, and ten seriously injured following two powerful earthquakes in China. The quakes were only about a minute apart. They rocked China's northwestern province, causing houses to collapse and apartment buildings to crack. In one town, the tremblers knocked down the surrounding wall of a police detention center, but inmates remained locked in their cells. So there you've got it. It was in the six point something range, and that size of an earthquake in China, even in relatively uninhabited areas, can be very deadly. Ah, dear Art, you've been talking about your love of clocks.
+At least seven people, I knew it, are dead, and ten seriously injured following two powerful earthquakes in China. The quakes were only about a minute apart. They rocked China's northwestern province, causing houses to collapse and apartment buildings to crack. In one town, the temblors knocked down the surrounding wall of a police detention center, but inmates remained locked in their cells. So there you've got it. It was in the six point something range, and that size of an earthquake in China, even in relatively uninhabited areas, can be very deadly. Ah, dear Art, you've been talking about your love of clocks.
 
 Here is I don't know if I love them. Here's a joke for you. A man passed away and was at the gate of St. Peter's, St. Peter, and there he was saying, "Let me give you a tour." So the man walked with him into an auditorium where the walls were literally lined with clocks. The man said, "What's with all the clocks on the wall?" St. Peter said, "Each person has a certain amount of time on Earth, and the clocks record that time." The man looked and said, "Why do all the clocks show different times?" St. Peter said, "Again, each person is allowed a certain amount of time on Earth, and each time they lie, their clock runs faster and their time is shortened." The man looked at the ceiling, and saw a big clock with its hands literally twirling around and around, and asked, "What about that clock up there?" And Saint Peter said, "Oh, that's O.J. Simpson's. We use it as a ceiling fan." East of the Rockies, you're on the air.
 

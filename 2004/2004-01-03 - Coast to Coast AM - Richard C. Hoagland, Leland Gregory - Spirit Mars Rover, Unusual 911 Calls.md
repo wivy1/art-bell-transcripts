@@ -3776,7 +3776,7 @@ What's his name?
 Almond. A-L-M-O-N-D.
 
 [02:18:57] Unknown Speaker 25 (recording):  
-Almond, right? 500 almond? Okay, that won't be necessary. You don't have to run the check.
+Almond, right? 600 Almond? Okay, that won't be necessary. You don't have to run the check.
 
 How long ago did this happen?
 

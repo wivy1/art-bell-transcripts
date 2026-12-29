@@ -537,7 +537,7 @@ Exactly. When you hear people talking about rewriting the Constitution in this c
 Well, it would make me imagine that not too many of us are going to take oaths to protect a constitution of the world. That's baloney.
 
 [00:41:52] Caller 2:  
-Well, you know, Michael New fought that too, and he got court-martialed for it.
+Well, you know, Michael New thought that too, and he got court-martialed for it.
 
 [00:41:56] Art Bell:  
 Michael New deserved to get court-martialed.

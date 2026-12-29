@@ -2244,6 +2244,9 @@ Yes, it is. But I don't think it makes your argument. Doesn't make your argument
 [02:08:51] Caller 24 (Shane):  
 Hello.
 
+[02:08:52] Art Bell:  
+Ye-
+
 [02:08:52] Caller 24 (Shane):  
 This is, uh, Shane from Neva- uh, Nevada, or Arizona.
 

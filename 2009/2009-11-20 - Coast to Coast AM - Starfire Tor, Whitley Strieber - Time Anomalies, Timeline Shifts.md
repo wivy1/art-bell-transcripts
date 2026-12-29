@@ -1144,10 +1144,7 @@ Okay. While we're on the subject, what is your where do you recommend people go?
 If they go to my `www.starfiretor.com`, you'll see the links to my Inter-Dimension list, my profile on Facebook and MySpace and Twitter. Have fun, and if you want to get into learning and sharing your experiences, join my Inter-Dimension list. If you want to just experience what's going on at just a more public level, join my Facebook, and you can check out everything I'm talking about, all the documented stuff.
 
 [02:31:47] Art Bell:  
-All right, Rhi in Salt Lake City. You're on the air with Art Bell and Starfire.
-
-[02:31:51] Starfire Tor:  
-Hi.
+All right, Rhi in Salt Lake City. You're on the air with Art Bell and Starfire. Hi.
 
 [02:31:52] Caller 11 (Rhi):  
 Hi, Art. I really, really miss you. There's no one like you, but I'm glad you're happy.

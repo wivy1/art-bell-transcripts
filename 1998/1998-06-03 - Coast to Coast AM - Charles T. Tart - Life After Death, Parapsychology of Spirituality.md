@@ -506,7 +506,7 @@ Oh yeah, and I mean that was one of the motivations for instigating this researc
 Did any representative of the government ever come to see you on the subject?
 
 [00:32:34] Charles T. Tart:  
-No, not on sensory deprivation. I had a couple of people from the military spied on me once when I was giving a parapsychology lecture.
+No, not on sensory deprivation. I had a couple of people from the military spy on me once when I was giving a parapsychology lecture.
 
 [00:32:41] Art Bell:  
 Really?

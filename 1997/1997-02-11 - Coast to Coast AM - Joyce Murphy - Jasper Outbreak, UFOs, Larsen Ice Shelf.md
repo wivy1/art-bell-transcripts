@@ -808,7 +808,13 @@ Fire away.
 I recall in my past readings that the town of Pine Bluff, Arkansas, I believe there is an army base there. I know this town has a history of military history of storage and or manufacture possible manufacture of biological and/or chemical weapons. Maybe you should get a caller from Pine Bluff to confirm if this military base is still in operation.
 
 [00:49:05] Art Bell:  
-All right, we can certainly try and do that, and it's as good as a bit of speculation as anybody else's. So I thank you.
+All right, we-
+
+[00:49:06] Caller 3 (Bob):  
+Is my suggestion.
+
+[00:49:07] Art Bell:  
+We can certainly try and do that, and it's as good as a bit of speculation as anybody else's. So I thank you.
 
 [00:49:15] Caller 3 (Bob):  
 You are welcome, sir, and welcome back, Art.

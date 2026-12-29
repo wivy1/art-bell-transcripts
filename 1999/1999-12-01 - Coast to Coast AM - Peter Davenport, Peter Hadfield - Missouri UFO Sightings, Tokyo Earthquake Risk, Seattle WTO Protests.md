@@ -1989,10 +1989,10 @@ Yes.
 And I was going to ask him, okay, maybe you can answer this. Did he say that the Southern Island would be affected or not?
 
 [03:04:15] Art Bell:  
-There are, if you'll listen to me for a second, fault lines that run all the way through, literally all the way through Japan, offshore and on, and down through the island of Okinawa. I mean, take a look at any world map or geological presentation of what's called the Ring of Fire, and you'll see that almost anything can happen anywhere in that Ring of Fire, and as a matter of fact, outside of it as well. Not as likely, but within that Ring of Fire, you can have a major earthquake anywhere. And yes, she would be in that line. Absolutely. Lester, the rock is. You're on the air.
+There are, if you'll listen to me for a second, fault lines that run all the way through, literally all the way through Japan, offshore and on, and down through the island of Okinawa. I mean, take a look at any world map or geological presentation of what's called the Ring of Fire, and you'll see that almost anything can happen anywhere in that Ring of Fire, and as a matter of fact, outside of it as well. Not as likely, but within that Ring of Fire, you can have a major earthquake anywhere. And yes, she would be in that line. Absolutely. West of the Rockies, you're on the air. Hi.
 
 [03:04:54] Caller 19 (Lyotta):  
-Hi. Hi. My name is Lyotta, and I'm calling from Eugene, Oregon.
+Hi. My name is Lyotta, and I'm calling from Eugene, Oregon.
 
 [03:04:59] Art Bell:  
 Yes.

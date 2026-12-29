@@ -506,7 +506,7 @@ It's something that I did initially when I first started exploring the out-of-bo
 Well, I seem to recall in a, I think it was a Star Trek, the way they had sex was they put their fingertips together, and then all the rest of the process was mental, like a Vulcan mind meld sort of, and the entire sexual experience was mental. But the connection was established by physical contact, but the rest was all mental.
 
 [00:55:54] Albert Taylor:  
-Right, right. And you have to think about what we really are, and people have sexual experiences and even orgasms during the sleep process, and that's without physically moving of any movement of any sort. So we have to really think about what really is it and what drives it, and where does it come from, and where is it centered? And I think, through all my understanding and limited research in the area, that it has very, very little to do with the physical. It's definitely, I'd say, 80 to 90% a mental experience.
+Right, right. And you have to think about what we really are, and people have sexual experiences and even orgasms during the sleep process, and that's without physically moving of any movement of any sort. So you have to really think about what really is it and what drives it, and where does it come from, and where is it centered? And I think, through all my understanding and limited research in the area, that it has very, very little to do with the physical. It's definitely, I'd say, 80 to 90% a mental experience.
 
 [00:56:33] Art Bell:  
 Well, I always wondered, in my limited physical way, about an afterlife. How could an afterlife be heaven if there were not women there?

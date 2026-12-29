@@ -1078,7 +1078,7 @@ I kind of think. Why has it in the past, and with this deal too, has the FBI and
 Well, as you must know, sir, they did apprehend a couple, Schweitzer, when he went to the post office, I believe, as well as the other man. But there are many involved in this, so they took the two most important people, you know, the old cut off the head of the snake thing. So they did do that this time.
 
 [01:17:57] Caller 19:  
-Oh, I see. Why did I hadn't heard that? Okay. Well, thank you, bunch.
+Oh, I see. Well, I did- I hadn't heard that. Okay. Well, thank you a bunch.
 
 [01:18:02] Art Bell:  
 Thank you, sir. The question is, what now? And when? And how long do you wait? It is a careful balance they're playing with. On the one hand, you don't want to look like you're running the places, the houses, the homes down with the tanks and all the rest of that. You don't want another Waco hanging on your head. But you also don't want a situation where the American people begin to realize that apparently political power, even in America, does flow from the barrel of a gun. That's the last damn thing we want. First-time caller line, you're on the air.
@@ -1156,22 +1156,28 @@ No, no. What I'm saying is, people up there want to keep a low profile. That's w
 Now you're trying to explain what otherwise is inexplicable, except with one answer, and that is the people in Montana, for the most part, are scared to death of these guys and don't support them at all.
 
 [01:21:19] Caller 20 (Mike):  
-No, no.
+No, no, I'm not saying that.
 
 [01:21:19] Art Bell:  
-Yes, yes. All
+Yes, yes, I-
 
 [01:21:20] Caller 20 (Mike):  
-I'm Saying, I am. There are people. I am, sir. I
+All I'm saying is-
 
-[01:21:24] Art Bell:  
-Am saying that I took two days of calls, and that's all we got.
+[01:21:21] Art Bell:  
+I am.
+
+[01:21:22] Caller 20 (Mike):  
+There are people-
+
+[01:21:23] Art Bell:  
+I am, sir. I am saying that I took two days of calls, and that's all we got.
 
 [01:21:28] Caller 20 (Mike):  
-I can't listen to your show every day. All I know is what I'm hearing. Well,
+I can't listen to your show every day. All I know is what I'm hearing tonight.
 
 [01:21:31] Art Bell:  
-What I'm telling you is, I took two days of calls. All right, must have been 50, maybe 60 calls from Montana. Not one of them supported the Freemen.
+Well, well, what I'm telling you is, I took two days of calls. All right, must have been 50, maybe 60 calls from Montana. Not one of them supported the Freemen.
 
 [01:21:43] Caller 20 (Mike):  
 Well.
@@ -2470,13 +2476,13 @@ Yeah. Most of them, most of them did. There were a few people that did not belie
 Well, I certify it was you.
 
 [02:22:01] Caller 38 (Leon):  
-Yeah, that was great. You know, I have to say too, I really enjoyed the book signing. I had had a blast. I want to say one thing. I met a really nice lady that I went through the line with, and I took her picture with you, and I got her address to send her that picture. And her name's Helen, and she's from Seattle. And if she happens to be listening, I lost your address, and if you she has mine, if she I'd just love to send her that picture. If she could get a you know write me. All right. Well, I
+Yeah, that was great. You know, I have to say too, I really enjoyed the book signing. I had had a blast. I want to say one thing. I met a really nice lady that I went through the line with, and I took her picture with you, and I got her address to send her that picture. And her name's Helen, and she's from Seattle. And if she happens to be listening, I lost your address, and if you she has mine, if she I'd just love to send her that picture. If she could get a you know write me and let me know her address.
 
-[02:22:32] Art Bell:  
-Bet she's listening. So Helen, send your address to
+[02:22:31] Art Bell:  
+All right. Well, I bet she's listening. So Helen, send your address to him.
 
-[02:22:34] Caller 38 (Leon):  
-Him. And also, I wanted to make a comment about last night. I that was really a great debate.
+[02:22:35] Caller 38 (Leon):  
+Yeah, also, I wanted to make a comment about last night. I that was really a great debate.
 
 [02:22:40] Art Bell:  
 Yes, it was.
@@ -3229,7 +3235,13 @@ What has he got? Like 72 years' worth of voting record hung around his neck, or 
 Yeah, something like that. Not quite really that much as an adult voter, but...
 
 [03:00:07] Caller 50 (Elizabeth):  
-That guy's got tread marks on him, but anyway, you know, an earlier caller was talking about the demonic imagery of the chupacabra. Mm-hmm. Yeah, and you remember my call on the cattle mutilators and kosher, kosher animal ritual sacrifice.
+That guy's got tread marks on him, but anyway, you know, an earlier caller was talking about the demonic imagery of the chupacabra.
+
+[03:00:14] Art Bell:  
+Mm-hmm.
+
+[03:00:15] Caller 50 (Elizabeth):  
+Yeah, and you remember my call on the cattle mutilators and kosher, kosher animal ritual sacrifice.
 
 [03:00:22] Art Bell:  
 Yes.

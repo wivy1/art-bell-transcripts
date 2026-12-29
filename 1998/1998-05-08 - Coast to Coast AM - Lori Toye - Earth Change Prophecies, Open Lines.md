@@ -1574,7 +1574,13 @@ Anybody who has been watching is a weather watcher and has been watching what's 
 So my question is, what part of Georgia, I believe they called it a vortex, is protected?
 
 [02:08:03] Lori Toye:  
-Well, the center of that vortex is in Augusta, and it was sort of interesting because we got with a small group of people and we did some prayer work at that center right there on the Savannah River. A year later, the city of Augusta put up a statue of an angel there. I don't think it was because they knew that we did what we did, but we thought it was sort of sweet that that was put there. So if you're looking for that, that is the center. And again, these areas are about 200 miles across, so they're quite large.
+Well, the center of that vortex is in Augusta.
+
+[02:08:07] Caller 10:  
+I've heard of that.
+
+[02:08:07] Lori Toye:  
+And it was sort of interesting because we got with a small group of people and we did some prayer work at that center right there on the Savannah River. A year later, the city of Augusta put up a statue of an angel there. I don't think it was because they knew that we did what we did, but we thought it was sort of sweet that that was put there. So if you're looking for that, that is the center. And again, these areas are about 200 miles across, so they're quite large.
 
 [02:08:37] Caller 10:  
 Well, it's like I feel like I've been compelled to be here, almost. It's like I've been blown up here, or I'd still be living in Florida.

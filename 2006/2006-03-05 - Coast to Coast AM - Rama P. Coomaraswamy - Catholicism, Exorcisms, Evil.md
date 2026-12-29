@@ -1163,10 +1163,10 @@ Well, I wouldn't use the word "strayed." I'd be inclined to use that it's the ne
 Is a joke?
 
 [01:17:27] Rama P. Coomaraswamy:  
-I mean, it's no mass at all. And let me take just a second to point out that the reason for the increase of evil activity is related to everything that I speak of in my book on The Destruction of the Christian Tradition. It also has a whole chapter on why the new mass is. Well, you
+I mean, it's no mass at all. And let me take just a second to point out that the reason for the increase of evil activity is related to everything that I speak of in my book on The Destruction of the Christian Tradition. It also has a whole chapter on why the new mass is, at lea-
 
 [01:17:54] Art Bell:  
-Said a joke.
+Well, you said a joke.
 
 [01:17:56] Rama P. Coomaraswamy:  
 Well, it's a very dubious validity.

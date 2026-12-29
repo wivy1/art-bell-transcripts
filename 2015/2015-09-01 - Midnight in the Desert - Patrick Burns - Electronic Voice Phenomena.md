@@ -1851,10 +1851,16 @@ Well, I would like to observe that your laugh seems a mite nervous.
 Because I was listening to those voices and I'm totally freaked out. I was sitting outside on my deck and that mommy voice came on.
 
 [01:57:15] Art Bell:  
-You get it. You get it.
+You-
 
-[01:57:16] Caller 3 (Abby):  
-I'm sitting outside in the dark. I live out in the country. It's pitch black out here. And I'm sitting out there and all of a sudden that voice comes like, "Mommy!" I go running inside my house.
+[01:57:15] Caller 3 (Abby):  
+And I sit outside on my deck all the time on my computer.
+
+[01:57:18] Art Bell:  
+You- you're getting to me.
+
+[01:57:18] Caller 3 (Abby):  
+And I'm sitting outside in the dark. I live out in the country. It's pitch black out here. And I'm sitting out there and all of a sudden that voice comes like, "Mommy!" I go running inside my house.
 
 [01:57:30] Art Bell:  
 I gotta go, Abby. I gotta go.

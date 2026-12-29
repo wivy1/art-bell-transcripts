@@ -590,7 +590,7 @@ KFI, the big one. Yeah,
 Yes, sir.
 
 [00:31:34] Caller 13:  
-On the Saddam Hussein thing, I think he ought to be tried in Iraq. But I think each one of the tribes, the Shiite tribes, the Kurdish tribes ought to send a representative, and he ought to be able to face each one of those tribes that he attacked and did these gasterly attacks to, and have them judge him.
+On the Saddam Hussein thing, I think he ought to be tried in Iraq. But I think each one of the tribes, the Shiite tribes, the Kurdish tribes ought to send a representative, and he ought to be able to face each one of those tribes that he attacked and did these dastardly attacks to, and have them judge him.
 
 [00:31:55] Art Bell:  
 I think that's a superb idea. Do you think this administration, as I asked the last caller, will have the sense to recognize that that is the way to do this, or some form of it, as opposed to some great international war crimes? Crimes.
@@ -2081,7 +2081,13 @@ Quite conceivably. One of the points I make in my book is Lincoln's actions duri
 How we depend on the goodwill of others. Wildcard line, you're on the air with Harry Helms. Hello.
 
 [02:22:42] Caller 28:  
-Hello, Art. Hello, Harry. Hello. Listen, from what I understand, as more United Nations occupation troops enter the United States, the White House is and the former the two former administrations they expect strong resistance from loyal Americans. From what I understand, and to quietly suppress these patriotic fighters, the last administration, President Clinton, was getting help from the old Soviet KGB, and they supplied the Clinton administration with a whole new class of weapons that was specifically targeted against American civilians.
+Hello, Art. Hello, Harry.
+
+[02:22:44] Harry Helms:  
+Hello.
+
+[02:22:45] Caller 28:  
+Listen, from what I understand, as more United Nations occupation troops enter the United States, the White House is and the former the two former administrations they expect strong resistance from loyal Americans. From what I understand, and to quietly suppress these patriotic fighters, the last administration, President Clinton, was getting help from the old Soviet KGB, and they supplied the Clinton administration with a whole new class of weapons that was specifically targeted against American civilians.
 
 [02:23:32] Art Bell:  
 Now, see, I hadn't heard that, Harry. Have you?
@@ -2501,7 +2507,7 @@ I'm sorry about that. Can you hear me now?
 Yeah, I hear you.
 
 [02:45:56] Caller 34 (Brian):  
-I see you. Anyhow, both Aristotle and Thomas Aquinas, in different eras, held that monarchy was the most preferable form of government, and I'm quite sure that the president and our American government are quite aware of this tradition. Could it be that this plan, contingency of martial law, and arrest may be a sort of reversion, albeit a contingent reversion to monarchy as a last resort, as it is quite necessary when the final analysis in the final analysis to have a lone body, usually in the person of one ruler, but often in the case of often sort of extrapolated to a body rather than having a various separate bodies to whom government is.
+I see you. Anyhow, both Aristotle and Thomas Aquinas, in different eras, held that monarchy was the most preferable form of government, and I'm quite sure that the president and our American government are quite aware of this tradition. Could it be that this plan, contingency of martial law, and the rest may be a sort of reversion, albeit a contingent reversion to monarchy as a last resort, as it is quite necessary when the final analysis in the final analysis to have a lone body, usually in the person of one ruler, but often in the case of often sort of extrapolated to a body rather than having a various separate bodies to whom government is.
 
 [02:47:04] Art Bell:  
 All right. So, in other words, are we could this sort of thing precede the institution of monarchy? Is what you're asking, right?

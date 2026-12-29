@@ -686,7 +686,7 @@ That we have entered somehow a different era. That what we are seeing in public 
 Obviously,
 
 [01:10:22] Richard C. Hoagland:  
-She is trying to keep it secret and was terrified that people would see this poster, see these images, and would think impure thoughts. I mean, it was so clear. She reminded me of some teachers I had when I went to Catholic school. As a matter of fact, I won't. You know, some of my best friends are nuns, so I won't go down any further. But she had that uptight, you can't think unthinkable things in my presence kind of attitude.
+She is trying to keep it secret and was terrified that people would see this poster, see these images, and would think impure thoughts. I mean, it was so clear. She reminded me of some teachers I had when I went to Catholic school. As a matter of fact, I- we won't. You know, some of my best friends are nuns, so I won't go down any further. But she had that uptight, you can't think unthinkable things in my presence kind of attitude.
 
 [01:10:48] Art Bell:  
 Sure.
@@ -1007,16 +1007,22 @@ Well, actually, it was Pat Robertson.
 And what did he say?
 
 [01:39:14] Richard C. Hoagland:  
-When I was in Wytheville, Virginia, some years ago, right after *Monuments*, my book was first published, a number of press people wanted to interview me, and a very bright reporter and producer for CBN, the Christian Broadcasting Network, brought a crew and came down to the farm where I was living in Wytheville, and spent two days doing a very, very good piece. Probably the best piece that we had done on us in terms of network television was done at that point by CBN. They went back and they put it on the air. And I invited this reporter to come to Goddard because I had, while he was there at the farm, we literally got the call from NASA, from the Goddard Space Flight Center, for me to come and do the first of this series of official NASA briefings in December of 1988. That call came in when Pat Robertson's own director and reporter was there doing a story on our work. Okay, Robertson, let me finish the story here. Robertson, when he found out about this, according to this reporter, was so freaked out and so upset that he forbade his own reporter and director to come and cover us at Goddard, and the man has not talked to me since.
+When I was in Wytheville, Virginia, some years ago, right after *Monuments*, my book was first published, a number of press people wanted to interview me, and a very bright reporter and producer for CBN, the Christian Broadcasting Network, brought a crew and came down to the farm where I was living in Wytheville, and spent two days doing a very, very good piece. Probably the best piece that we had done on us in terms of network television was done at that point by CBN. They went back and they put it on the air. And I invited this reporter to come to Goddard because I had, while he was there at the farm, we literally got the call from NASA, from the Goddard Space Flight Center, for me to come and do the first of this series of official NASA briefings in December of 1988. That call came in when Pat Robertson's own director and reporter was there doing a story on our work. Okay, Robertson, let me finish the story here. Robertson, when he found out about this, according to this reporter, was so freaked out and so upset that he forbid his own reporter and director to come and cover us at Goddard, and the man has not talked to me since.
 
 [01:40:27] Art Bell:  
 You make my point.
 
 [01:40:28] Caller 1:  
-Now, now wait. Let me say this. This is all conjecture. No, it isn't. It's not conjecture.
+Now, now wait. Let me say this. This is all conjecture.
 
-[01:40:34] Richard C. Hoagland:  
-You asked me for names. I gave you very specific first-person experience, and you're rejecting it.
+[01:40:32] Richard C. Hoagland:  
+No, it isn't.
+
+[01:40:33] Caller 1:  
+That some reporter-
+
+[01:40:33] Richard C. Hoagland:  
+It's not conjecture. You asked me for names. I gave you very specific first-person experience, and you're rejecting it.
 
 [01:40:38] Caller 1:  
 No, because you have no proof. This is just hearsay.
@@ -1121,10 +1127,10 @@ I mean, I wanted to respond to that destroying of the photographs. An agency had
 Well, I'm not going to put you in touch with any library.
 
 [01:45:13] Art Bell:  
-All right, yeah, no, that's not perfectly natural, and what occurred is not at all perfectly. I don't know where they came up with that. First-time caller line, you're on the air with Richard C. Hoagland. Hi. Yep,
+All right, yeah, no, that's not perfectly natural, and what occurred is not at all perfectly. I don't know where they came up with that. First-time caller line, you're on the air with Richard C. Hoagland. Hi.
 
 [01:45:22] Caller 2:  
-Art. Would it be all right to mention a book?
+Yep, Art. Would it be all right to mention a book?
 
 [01:45:26] Art Bell:  
 You mention a book?

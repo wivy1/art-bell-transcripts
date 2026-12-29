@@ -396,7 +396,13 @@ Of course.
 An attack with a plausible denial.
 
 [00:28:00] Art Bell:  
-Of course, I mean, if as you just pointed out, look, if a nuclear device were to be detonated near the Pentagon, kaboom. Well, would we know who did it? No. Could we respond? Could we punish whoever did it? No, because we wouldn't know who the hell did it.
+Of course, I mean, if as you just pointed out, look, if a nuclear device were to be detonated near the Pentagon, kaboom. Well, would we know who did it? No. Could we-
+
+[00:28:16] Philip Hoag:  
+But if we-
+
+[00:28:16] Art Bell:  
+Could we respond? Could we punish whoever did it? No, because we wouldn't know who the hell did it.
 
 [00:28:22] Philip Hoag:  
 But if we left a paper trail a year before saying that bin Laden did it and it was some Arab extremist, and say we're white Russians anyhow, and we can't stand the Arabs anyhow because they're a major threat to our territorial integrity. Well, we get two birds with one stone. In other words, I don't know. I can't tell you whether or not bin Laden has these purported 20 nuclear devices. It is possible that he has them, and it may be that he has them by blessing and intent. Nonetheless, there are a lot of third world countries which hate the United States for very good reasons.
@@ -1657,7 +1663,7 @@ Yeah.
 That's-
 
 [01:34:25] Caller 6 (Ben):  
-Sorry. Hey. Yeah. I have two comments and one question. My first comment is-
+Sorry. Hey. Yeah. I have two comments and one question. My first comment is, if one of those-
 
 [01:34:31] Art Bell:  
 You're only allowed one comment and one question.

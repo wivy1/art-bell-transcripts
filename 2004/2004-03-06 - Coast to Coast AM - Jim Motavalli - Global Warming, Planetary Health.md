@@ -406,13 +406,19 @@ Maybe you could interject with your guest tonight and ask him if that's reality 
 All right, I certainly will ask. I appreciate it. I don't think that Jim and it's Jim Motavie, I believe. Is I'll have to ask him about the pronunciation. Motavalli, perhaps Motavalli. That might be right, Jim Motavalli. We'll see. Good guess anyway. First-time caller line. You're on the air. Hi.
 
 [00:40:24] Caller 8:  
-Hello. I'm first-time caller and I want to know. I was listening about five years ago. You had a guest. I forgot his name. I think he was Pankau, and he wrote a book on
+Hello. I'm first-time caller and I want to know. I was listening about five years ago. You had a guest. I forgot his name. I think he was Pankau, and he wrote a book
 
 [00:40:39] Art Bell:  
-Disappearing, taking your assets, and disappearing. Right.
+On disappearing, taking your assets, and disappearing. Right.
 
 [00:40:43] Caller 8:  
-Yeah. Uh huh. Trying to find that book, and I don't know where to start.
+Yeah.
+
+[00:40:44] Art Bell:  
+Uh huh.
+
+[00:40:44] Caller 8:  
+I'm trying to find that book, and I don't know where to start.
 
 [00:40:50] Art Bell:  
 Well, it seems to me that you've got enough information right now to go to Google, for example, and put in the word assets and disappearing and how to disappear, something like that. And it, I'm sure, Google will regurgitate the answer for you.

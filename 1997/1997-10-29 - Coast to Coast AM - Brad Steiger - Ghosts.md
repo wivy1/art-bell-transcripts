@@ -692,7 +692,7 @@ Yeah, there are all kinds of to get into the Bible quoting situation, which I ne
 So it bothers me that there was a vote by human beings on the matter anyway.
 
 [01:27:42] Brad Steiger:  
-Why, of course, that is that I am? Well, they say you are Elijah returned. No, John the Baptist could have been Elijah. So again, the you know playing the Bible verse game, I think has built in hazards. But I'll answer the first question. It's not that they consider karma or the wheel of return a curse, but in some aspects they do. When the child begins to speak of a past life, they discourage it because they feel one life at a time. If you entertain or encourage the memories of a past life, many Eastern religionists believe it can become additionally stressful, which I think we would agree. And why again we don't encourage people they're doing it for therapy, for doing it for raising their soul, evolution, and insight, and wisdom, and awareness, but just for kicks, you know. Unbalanced.
+Why, of course, that is where, "Who do you say that I am?" Well, they say you are Elijah returned. No, John the Baptist could have been Elijah. So again, the you know playing the Bible verse game, I think has built in hazards. But I'll answer the first question. It's not that they consider karma or the wheel of return a curse, but in some aspects they do. When the child begins to speak of a past life, they discourage it because they feel one life at a time. If you entertain or encourage the memories of a past life, many Eastern religionists believe it can become additionally stressful, which I think we would agree. And why again we don't encourage people they're doing it for therapy, for doing it for raising their soul, evolution, and insight, and wisdom, and awareness, but just for kicks, you know. Unbalanced.
 
 [01:28:40] Art Bell:  
 You think probably reincarnation is a fact, though.
@@ -1520,13 +1520,13 @@ Then I heard this voice tell me that my mother was in a better place, you know, 
 Well, the blue light came to me and gave me the book Revelation: The Divine Fire that I wrote, which is about the revelatory experience and experiences like you're talking about, and the story that the lady just told about Art Bell. She heard she was listening to Art Bell when she was in a coma, but she'd never listened to him in reality. Yeah, yeah. I've had more people say that during surgery or anesthesia they were shown the cover of the book Revelation: The Divine Fire, and told to read. And again, I have only their testimony, but these are total strangers to me who wrote and said that's when it came to them. So that blue light, I agree with you, Richard. That is an angel of the Lord and bringing light. And God bless you for sharing. That's a wonderful story.
 
 [02:20:58] Caller 5 (Richard):  
-Yes, sir. Thank you.
+Yes, sir. Thank you very much.
 
 [02:21:00] Brad Steiger:  
-Take care.
+Thank you.
 
-[02:21:02] Art Bell:  
-Suicide.
+[02:21:01] Art Bell:  
+Take care. Suicide.
 
 [02:21:05] Brad Steiger:  
 Suicide. Now that's a tough one. Sherry was suicide counselor for many, many years and just kind of burned out on it. She's such a loving, sensitive person, and she had to deal with that, you know, handling the crisis line and so forth. That is such a tough one. Again, judge not, but life is so precious and short.

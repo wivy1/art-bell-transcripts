@@ -1421,10 +1421,10 @@ I know these are all environmental difficulties that are plaguing us, but I just
 That's of course, as long as we continue discussing the subject of genetics, certainly. And an SCP from a lab, However, there's been no huge manhunt for the creature that I can tell. Of course, there were rumors that the creature had in fact been captured by the civil defense in the early weeks of the phenomenon, the Puerto Rican stage of the phenomenon. But nothing ever came of that; it just remained hearsay. Which, unfortunately, there's been too much of in the whole phenomenon. But that's what we're dealing with.
 
 [02:01:56] Art Bell:  
-Well, as I said, if one were captured, I think it very unlikely the military would go and get it and take it away, and they would dissect it, trying to find out if it was alien or what it was. If they weren't the ones that created it, and they're trying to see how it works. That's exactly right, and cut it into little pieces. I'm sure. First-time caller line, you're on the air with Scott Corrales.
+Well, as I said, if one were captured, I think it very unlikely the military would go and get it and take it away, and they would dissect it, trying to find out if it was alien or what it was. If they weren't the ones that created it, and they're trying to see how it works. That's exactly right, and cut it into little pieces. I'm sure. First-time caller line, you're on the air with Scott Corrales. Hi.
 
 [02:02:22] Caller 13:  
-Hi. Hi. How you doing?
+Hi. How you doing?
 
 [02:02:23] Art Bell:  
 Okay. Where are you?
@@ -1932,16 +1932,19 @@ Well, occasionally, about two three times a year, it turns me into a pretzel for
 Yeah, I'm having that problem now. I'm a long haul truck driver, Art, and you keep me going quite a bit. All right, must be making two some nights. You have a good morning and a good day,
 
 [02:39:08] Art Bell:  
-Huh? You take care. Yeah, I have a bad back. Now, I created my own bad back. I fell off a pole. I did what in the industry is called burning a pole. You know what burning a pole is? You have two choices when you burn a pole. You can either have you ever seen a phone pole up close? Have you ever seen? Well, they have little things sticking out of them. So when you fall off a pole, you have two choices. You can either grab the pole and slide down it, in essence, and they will be picking things out of your body for months to come, and you'll generally get poisoned, or you can push away from the pole and fall. I chose to push away from the pole and fall, and I came down on my butt and my elbow, and when I did, it compressed two of my vertebrae, L4 and L5, so that every now and then they reach out and touch the adjacent nerve, and when they do, I become like a pretzel for a few days, and that is my bad back. West of the Rockies, you're on the air.
-
-[02:40:23] Caller 22:  
-Hi.
+Huh? You take care. Yeah, I have a bad back. Now, I created my own bad back. I fell off a pole. I did what in the industry is called burning a pole. You know what burning a pole is? You have two choices when you burn a pole. You can either have you ever seen a phone pole up close? Have you ever seen? Well, they have little things sticking out of them. So when you fall off a pole, you have two choices. You can either grab the pole and slide down it, in essence, and they will be picking things out of your body for months to come, and you'll generally get poisoned, or you can push away from the pole and fall. I chose to push away from the pole and fall, and I came down on my butt and my elbow, and when I did, it compressed two of my vertebrae, L4 and L5, so that every now and then they reach out and touch the adjacent nerve, and when they do, I become like a pretzel for a few days, and that is my bad back. West of the Rockies, you're on the air. Hi.
 
 [02:40:24] Caller 22:  
 Yeah, is this still the free calling?
 
 [02:40:26] Art Bell:  
-I beg your pardon. No, it's not free calling anymore. Now it's 25¢ per minute.
+I beg your pardon?
+
+[02:40:27] Caller 22:  
+Um, this-
+
+[02:40:28] Art Bell:  
+No, it's not free calling anymore. Now it's 25¢ per minute.
 
 [02:40:32] Caller 22:  
 Okay. Well, that's okay. I just had a question for you. A couple months back, I was listening to your show, and you had gotten a fax from the girlfriend of a guy named Billy Bob or something like that, who was flying over Area 51.
@@ -2169,10 +2172,10 @@ We're coming toward a full moon, aren't we?
 Yeah, it's about three quarter moon right now.
 
 [02:45:34] Art Bell:  
-Okay. Well, you're right. Maybe it'd be a good time when I get off to go out there and take a look. See, thanks. Wildcard line, you're on the air.
+Okay. Well, you're right. Maybe it'd be a good time when I get off to go out there and take a look-see. Thanks. Wildcard line, you're on the air. Hi.
 
-[02:45:40] Caller 26 (Kate):  
-Hi. Hi.
+[02:45:41] Caller 26 (Kate):  
+Hi.
 
 [02:45:43] Art Bell:  
 Hello.

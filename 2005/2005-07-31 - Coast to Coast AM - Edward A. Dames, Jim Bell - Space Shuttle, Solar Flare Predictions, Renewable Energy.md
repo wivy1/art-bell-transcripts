@@ -1342,8 +1342,8 @@ Or it's going to, and no doubt it would also, since it's probably so late, it's 
 [01:20:21] Jim Bell:  
 Well, if they were making the right decisions, it would certainly be a lot easier. But there's, you know, I think I mentioned Roscoe Bartlett. You know, he's a Republican. He's been in office for years.
 
-[01:20:34] Art Bell:  
-Yes.
+[01:20:33] Art Bell:  
+You mentioned him, yes.
 
 [01:20:34] Jim Bell:  
 Something like that, and he's trumpeting peak oil. And I talk, I didn't talk with him, but I talked with his, I think his second in command, a woman by the name, I believe, Lisa, and you know they're very on it, and they're sending me emails about new developments all you know all the time. So it's a great source of information.
@@ -1439,7 +1439,13 @@ Oh, I have Geos. That's where we do 95% of our driving. Only very occasionally d
 Three-cylinder?
 
 [01:25:15] Art Bell:  
-Yeah. As a matter of fact, XFi, yeah.
+Yeah. As a matter of fact-
+
+[01:25:16] Jim Bell:  
+Yeah.
+
+[01:25:16] Art Bell:  
+XFi, yeah. Mm-hmm.
 
 [01:25:17] Jim Bell:  
 Mine has almost just edging up to 200,000 miles, so and it's I've never had to do anything to the engine.

@@ -3171,7 +3171,7 @@ You could say that. Yeah.
 I did.
 
 [02:50:40] Caller 34:  
-Basically, what he was looking at is it gravitational field. In effect, it's creating a very, very small black hole in front of an object, which will pull the object along. You can create it above, below, beside. Get your craft to travel any direction you want. Basically, what he discovered was an experimental UCAV.
+Basically, what he was looking at is, it's a gravitational field. In effect, it's creating a very, very small black hole in front of an object, which will pull the object along. You can create it above, below, beside. Get your craft to travel any direction you want. Basically, what he discovered was an experimental UCAV.
 
 [02:51:01] Art Bell:  
 And where did we derive this technology?

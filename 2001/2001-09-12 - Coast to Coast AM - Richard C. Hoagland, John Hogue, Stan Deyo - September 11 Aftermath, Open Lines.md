@@ -660,7 +660,13 @@ Yeah, I have no idea. Since a few hours after it happened, they cut off the cabl
 Well, the rest of New York actually may return to, in quotes, normal a little quicker than the rest of the country.
 
 [01:06:29] Caller 9 (Steve):  
-Oh, I know. Any second, they're all there. I'm already getting calls from uptown wanting me to work. You know, and I'm like, I had to turn down a. I'm a photographer. I had to turn down a cover shoot. I couldn't get a Dunkin' Donuts cup because they blew up my Dunkin' Donuts. And that was one of the things I had to photograph in the shot, I had to pass it off, and I can't work anyway because I'm like living it. It's like they root out here. It's dusty.
+Oh, I know. Any second, they're all there. I'm already getting calls from uptown wanting me to work. You know, and I'm like, I had to turn down a. I'm a photographer. I had to turn down a cover shoot. I couldn't get a Dunkin' Donuts cup because they blew up my Dunkin' Donuts. And that was one of the things I had to photograph in the shot, I had to pass it off, and I can't work anyway because I'm like living it. It's like Beirut out here.
+
+[01:06:51] Art Bell:  
+And that's-
+
+[01:06:51] Caller 9 (Steve):  
+Everything's- it's dusty.
 
 [01:06:52] Art Bell:  
 That's exactly what it looks like.
@@ -669,10 +675,10 @@ That's exactly what it looks like.
 A piece of skin fell on me today.
 
 [01:06:56] Art Bell:  
-A piece of skin. Mm-hmm.
+A piece of skin.
 
-[01:06:58] Caller 9 (Steve):  
-Flowed it down. I looked at it. Dust fell on my nose. I picked it up, and it had little hash marks.
+[01:06:57] Caller 9 (Steve):  
+Mm-hmm. Floated down. I looked at it. Dust fell on my nose. I picked it up, and it had the little hash marks.
 
 [01:07:03] Art Bell:  
 Oh my god.
@@ -1925,16 +1931,22 @@ Yes, you are. Turn your radio off, please.
 Okay, it's actually the television.
 
 [02:37:58] Art Bell:  
-Whatever. Okay.
+Whatever.
 
 [02:37:59] Caller 26 (Rita):  
-Hold on. Okay, I'm in Albuquerque, New Mexico.
+Okay. Hold on. Okay, I'm in Albuquerque, New Mexico.
 
 [02:38:05] Art Bell:  
 Yes, ma'am.
 
 [02:38:06] Caller 26 (Rita):  
-And my name is Rita. And like most Americans, and I guess a lot of the world, I'm still in shock, and I keep I'm going to wake up out of this nightmare, and it's not going to happen. I know. I have a friend that lives in Florida. Her husband is a air traffic controller, and according to his coworkers and the people he has talked to, he the word is that they will only be at about 20% as far as flights go for the next several days. And he says that it will be probably a couple weeks before they're in full gear.
+And my name is Rita. And like most Americans, and I guess a lot of the world, I'm still in shock, and I keep thinking I'm going to wake up out of this nightmare, and it's not going to happen.
+
+[02:38:19] Art Bell:  
+I know.
+
+[02:38:21] Caller 26 (Rita):  
+I have a friend that lives in Florida. Her husband is a air traffic controller, and according to his coworkers and the people he has talked to, he the word is that they will only be at about 20% as far as flights go for the next several days. And he says that it will be probably a couple weeks before they're in full gear.
 
 [02:38:50] Art Bell:  
 Then another thing. I don't know if Americans, particularly in cities, are ever going to look up in the sky and see a big airliner and not wonder.

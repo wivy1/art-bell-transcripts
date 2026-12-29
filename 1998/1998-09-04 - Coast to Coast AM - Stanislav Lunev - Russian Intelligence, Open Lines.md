@@ -1169,7 +1169,19 @@ That's right.
 And if you will return back for several years before, you will find that we had approximately the same social situation, not political, but America. America is our planet in miniature, and in this country we do have dozens of different nations, nationalities, color of skin, races, and all these people are living and working together. Sometimes with big problems, with small problems. But what family can exist without problem? I don't know the family.
 
 [01:34:42] Art Bell:  
-All right, I do understand about the Russian people, but we are talking about the Russian government, or we are not talking about what communists are left in the Russian government. If they plan a war, how do they plan?
+All right, I do understand about the Russian people.
+
+[01:34:45] Stanislav Lunev:  
+Yes.
+
+[01:34:45] Art Bell:  
+But we are talking about the Russian government, or we are-
+
+[01:34:49] Stanislav Lunev:  
+Yes.
+
+[01:34:49] Art Bell:  
+Talking about what communists are left in the Russian government. If they plan a war, how do they plan?
 
 [01:34:55] Stanislav Lunev:  
 But yes, you are right. But Russian government, they don't care about country people. They care about themselves only, and about much more money in their pocket. How it's possible? And for future survival, in possible and future war between Russia and other world, they prepare themselves to exist for many, many years after this terrible thing could be happened with our planet. Let's say that under Moscow there is one more city, underground city, special bunkers for leaders of Russian Federation and their families, and in Siberia, Ural Mountains, under construction. There is very big, big underground city by the size of Washington D.C. Beltway. Can you imagine this underground city? It's huge. It's and it would be bunker where Russian elite can survive if our planet would be destroyed for long, long period of time.

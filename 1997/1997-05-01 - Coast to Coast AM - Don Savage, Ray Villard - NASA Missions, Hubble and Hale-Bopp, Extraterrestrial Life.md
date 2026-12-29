@@ -1720,10 +1720,16 @@ No, it doesn't sound like the voice of Satan. No, no.
 What does it sound like?
 
 [02:46:40] Caller 16 (Chris):  
-It's just a weird, strange answering service. Please enter in your numeric digit code. So we tried six six six, and it said this is Art Bell's answering service. Ha ha ha ha ha!
+It's just a weird, strange answering service. Please enter in your numeric digit code. So we tried six six six.
 
-[02:46:52] Art Bell:  
-I don't believe you.
+[02:46:47] Art Bell:  
+And?
+
+[02:46:49] Caller 16 (Chris):  
+It said this is Art Bell's answering service.
+
+[02:46:50] Art Bell:  
+Ha ha ha ha ha! I don't believe you.
 
 [02:46:53] Caller 16 (Chris):  
 Well, you're right. I lied. I'm sorry, but I didn't lie about the UFO, and I am sending off a package of the information to you.

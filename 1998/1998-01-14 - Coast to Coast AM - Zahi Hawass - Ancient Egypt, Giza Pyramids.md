@@ -155,10 +155,10 @@ The people.
 The people are very nice, and they're very helpful. That if you have six people from sixty-two millions to do that, that was strange, and that was something that we could not believe that happened, and this why we want to guarantee everyone that this will never happen again.
 
 [00:11:55] Art Bell:  
-Well, I hope it doesn't. When I was there, there was a great deal of construction around the Sphinx, and you were restoring the Sphinx. Yeah. Now, it's my understanding that the restoration is complete. In fact, CNN and other networks here in America are reporting and showing photographs of the completed work on the Sphinx. So,
+Well, I hope it doesn't. When I was there, there was a great deal of construction around the Sphinx, and you were restoring the Sphinx. Yeah. Now, it's my understanding that the restoration is complete. In fact, CNN and other networks here in America are reporting and showing photographs of the completed work on the Sphinx. It is-
 
-[00:12:18] Zahi Hawass:  
-For the last month, just one week before I came here, I did not. You know, I'm working every day from 7 in the morning until 10 in the evening. On the morning of the day of the 25th of December, it was the first time that the Sphinx was smiling. You know when this Luxor happened, massacre happened. I said in an interview for the CBS, I said the Sphinx is sad.
+[00:12:17] Zahi Hawass:  
+So, Art, for the last month, just one week before I came here, I did not. You know, I'm working every day from 7 in the morning until 10 in the evening. On the morning of the day of the 25th of December, it was the first time that the Sphinx was smiling. You know when this Luxor happened, massacre happened. I said in an interview for the CBS, I said the Sphinx is sad.
 
 [00:12:46] Art Bell:  
 Yes.

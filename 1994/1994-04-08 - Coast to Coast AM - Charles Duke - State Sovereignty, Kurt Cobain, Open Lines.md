@@ -3143,7 +3143,13 @@ And you know, while the poor kids, of course, went. Grunge is this later version
 Keep it up, and I'm going to get suicidal.
 
 [03:09:19] Caller 44 (Sir Charles):  
-Well, you know, and it is. It's depressing. I don't personally can't stand listening to it. The young gentleman who committed suicide was just a reflection of this. I mean, if you sit there and think those thoughts all day long, you sing those songs all day long. Eventually, you're going to become like that, and it's a sad, I guess, sad sign of what the times are coming to.
+Well, you know, and it is. It's depressing. I don't-
+
+[03:09:21] Art Bell:  
+Yes.
+
+[03:09:21] Caller 44 (Sir Charles):  
+Personally can't stand listening to it. The young gentleman who committed suicide was just a reflection of this. I mean, if you sit there and think those thoughts all day long, you sing those songs all day long. Eventually, you're going to become like that, and it's a sad, I guess, sad sign of what the times are coming to.
 
 [03:09:40] Art Bell:  
 Well, music is a big influence. It has been in my life, at least until recent years, I've done so much talk. I haven't had that much time for music, but I love it.

@@ -1338,7 +1338,7 @@ Yep.
 But there's arguments, solid ones, on this side.
 
 [01:04:55] Wayne Green:  
-Well, of course, I'm looking at a book that says that Fred Whipple of the Smithsonian Astrophysical Observatory in Cambridge, Massachusetts, contended that dust particles would become tightly packed together without gases to filler in between and separate them. David Bowen did an experiment to verify this at the North American Aviation Company, and he released the steel ball into a container of fine dust-like particles, which promptly sank. When the ball was dropped under the same conditions in a near vacuum, the ball stopped at the surface and bounced.
+Well, of course, I'm looking at a book that says that Fred Whipple of the Smithsonian Astrophysical Observatory in Cambridge, Massachusetts, contended that dust particles would become tightly packed together without gases to filter in between and separate them. David Bowen did an experiment to verify this at the North American Aviation Company, and he released the steel ball into a container of fine dust-like particles, which promptly sank. When the ball was dropped under the same conditions in a near vacuum, the ball stopped at the surface and bounced.
 
 [01:05:31] Art Bell:  
 All right.

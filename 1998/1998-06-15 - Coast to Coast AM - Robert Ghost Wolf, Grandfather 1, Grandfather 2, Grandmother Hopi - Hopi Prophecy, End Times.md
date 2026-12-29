@@ -332,10 +332,16 @@ Robert, help me out here.
 He would probably be willing to share any of his visions of what he sees coming in the immediate future.
 
 [00:28:20] Grandfather 2:  
-Can't hear you.
+I can't hear you, Robert.
 
 [00:28:21] Art Bell:  
-Okay, the question was, and I'll translate here if I have to. Okay, would Grandfather care to share any specific details of the dreams that he has had about what may be coming soon?
+Okay, the question was, and I'll translate here if I have to.
+
+[00:28:25] Grandfather 2:  
+Okay.
+
+[00:28:26] Art Bell:  
+Would Grandfather care to share any specific details of the dreams that he has had about what may be coming soon?
 
 [00:29:04] Grandfather 2:  
 It wasn't exactly through the dreams. The dreams were part of this teachings that he knows, and part you know having to understand the exactness of the prophecies itself, and he had to go out and do a lot of prayers, and then he would go do this, and he was doing this for a whole year, and within a year's time, he had kind of lost interest in the giving of the prophecies to him because he never received anything, so he decided to quit for a while, and finally, you know, within you know a few months, he decided to go back to his prayers, and he would go out and pray, and within a four years time, he started receiving a lot of information. So that is how most of his information was received through asking in prayer.
@@ -1001,10 +1007,16 @@ This is Bonnie from Spokane, Washington.
 Yes.
 
 [02:28:51] Caller 3 (Bonnie):  
-And there are a couple of things that have happened today. First of all, do the wild thing. It's 702-727-1295. For years, has never been able to get through, so I was meant.
+And there are a couple of things that have happened today. First of all,
+
+[02:28:56] Announcer (recording):  
+Do the wild thing. It's 702-727-1295.
+
+[02:29:02] Caller 3 (Bonnie):  
+For years, has never been able to get through, so I was meant.
 
 [02:29:05] Art Bell:  
-Well, I'm terribly sorry that you didn't get through until now, but we've got you. So anyway, go ahead.
+Well, I'm terribly, terribly sorry that, that you didn't get through until now, but we've got you. So anyway, go ahead.
 
 [02:29:12] Caller 3 (Bonnie):  
 Okay, first of all, Robert, I wanted to tell you something that happened today here in Spokane. We had a double rainbow, and I have never seen that. I called an elderly lady that I know that's 83. She said she had never seen a double rainbow. Just four days ago, we had a hive of bees, a black cloud come over our place. The bees went into an old house which is 100 years old. I live on a 160-acre farm north of Spokane, and this hive of bees came and it went into the house. Now several of things have happened on this farm. My granddaughters are six generations. We have seen the circles in the crops. My fish have been going crazy, bouncing off the side of their tank. Our alfalfa has been dry. The temperature here is 15 degrees lower than normal.

@@ -54,13 +54,19 @@ Sure.
 We've looked at all kinds of other sites, including sites heavily involved with traffic, like the Apple site. And there is something rather peculiar going on in terms of the communication between our computer and our own website. Well, I hesitate to say that it's not anything more than just a glitch, but I am becoming increasingly suspicious.
 
 [00:02:59] Art Bell:  
-So am I, and so is Keith. Having said that, so I've
+So am I, and so is Keith.
 
-[00:03:03] Richard C. Hoagland:  
-Not had a chance to see
+[00:03:01] Richard C. Hoagland:  
+Good.
+
+[00:03:01] Art Bell:  
+Having said that, there -
+
+[00:03:02] Richard C. Hoagland:  
+So I've not had a chance to see the crop circle.
 
 [00:03:03] Art Bell:  
-The crop circle. All right, fine. The reason I brought it up is because it is the most remarkable thing that just about anybody has ever seen.
+All right, fine. The reason I brought it up is because it is the most remarkable thing that just about anybody has ever seen.
 
 Now tonight, I've got a new photograph of a new crop circle, not yet on the web page because I don't have the imagery. It’s at Wiltshire, England, and it just occurred July 29th. It is three Julia sets combined with 194 circles. It is the doggonest thing. It's a mile long. It's the doggonest thing you have ever seen in your life.
 

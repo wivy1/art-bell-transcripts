@@ -296,10 +296,10 @@ Well, this second case really caught our eye because it was so close to the case
 Northern California.
 
 [00:28:56] Colm A. Kelleher:  
-Northern California, and now remember this first case that I've just described happened in northern northeastern Utah, which is a long way away, but and five years previously. But very briefly, the animal was found with pretty well all of the body weight gone. The entire body cavity had been removed, exposing just the ribs and the spine. No blood, no entrails, no nothing on the ground, except for one exception, and that is that the eye of the animal had been removed with a sharp instrument. The left eye of the animal had been removed and placed very carefully on the ground, about 2 or 3 feet away from the animal. And the other unusual feature of this was that the snout of the animal had been cored out. And again, there are sort of not very pleasant photographs of this on our website, but we put these up just purely as an exercise for people ranch in the ranching community who might come across this kind of thing and might not want to report it because these are really outlying cases. They're not the usual types of mutilation that are reported to us at all. They're very unusual. Now, this eye on the grass was left intact. It had been removed intact from the animal. All of the fluid was intact in the eye, and we know from our own experience that once the fluid is exposed or the eye is exposed like this, fluid evaporates relatively quickly. So this was a pretty fresh kill, right? And the mutilation really caught our eye because of the similarity with the Utah case. Now that happened only a few months ago. There's a third case that was
+Northern California, and now remember this first case that I've just described happened in northern northeastern Utah, which is a long way away, but and five years previously. But very briefly, the animal was found with pretty well all of the body weight gone. The entire body cavity had been removed, exposing just the ribs and the spine. No blood, no entrails, no nothing on the ground, except for one exception, and that is that the eye of the animal had been removed with a sharp instrument. The left eye of the animal had been removed and placed very carefully on the ground, about 2 or 3 feet away from the animal. And the other unusual feature of this was that the snout of the animal had been cored out. And again, there are sort of not very pleasant photographs of this on our website, but we put these up just purely as an exercise for people ranch in the ranching community who might come across this kind of thing and might not want to report it because these are really outlying cases. They're not the usual types of mutilation that are reported to us at all. They're very unusual. Now, this eye on the grass was left intact. It had been removed intact from the animal. All of the fluid was intact in the eye, and we know from our own experience that once the fluid is exposed or the eye is exposed like this, fluid evaporates relatively quickly. So this was a pretty fresh kill, right? And the mutilation really caught our eye because of the similarity with the Utah case. Now that happened only a few months ago. There's a third case that hap-
 
-[00:30:47] Art Bell:  
-Just before you go on. Was the eye positioned in any particular way?
+[00:30:48] Art Bell:  
+Was- just before you go on. Was the eye positioned in any particular way?
 
 [00:30:51] Colm A. Kelleher:  
 The eye was positioned looking towards the animal.
@@ -374,7 +374,7 @@ I would challenge most vets to explain these three cases.
 Oh no, no, no! I'm saying if they came, the average vet would they just sort of write this off in some weird way and walk away shaking their head, or would they report it to somebody?
 
 [00:36:13] Colm A. Kelleher:  
-It really depends on the person. Most of the veterinarians that we're currently working with are open minded, but we know that from experience in the past that a lot of veterinarians coming upon these kinds of cases would prefer not to pursue them. They would prefer just to.
+It really depends on the person. Most of the veterinarians that we're currently working with are open minded, but we know that from experience in the past that a lot of veterinarians coming upon these kinds of cases would prefer not to pursue them. They would prefer just to write it off.
 
 [00:36:28] Art Bell:  
 I wonder how many. I wonder how many that's happening with Colm.
@@ -1460,12 +1460,18 @@ With the with people being able to affect random number generators with their mi
 Yeah, and Dean Radin has done some of that.
 
 [01:52:54] Art Bell:  
-Oh, you know Dean Radin, doing?
+Oh, you know Dean Radin, do you?
 
 [01:52:57] Joyce Hawkes:  
-Yeah, we're co-presenters at a meeting in Albuquerque. Uh-huh. Really interested in listening to his work yesterday.
+Yeah, we're co-presenters at a meeting in Albuquerque.
 
 [01:53:02] Art Bell:  
+Uh-huh.
+
+[01:53:02] Joyce Hawkes:  
+And really interested in listening to his work yesterday.
+
+[01:53:05] Art Bell:  
 Yes, yes. Dean Radin helped conduct a very interesting experiment for this program some months ago, in which we were able. This audience was able massively to affect some graphs that Dean Radin provided.
 
 [01:53:21] Joyce Hawkes:  
@@ -1709,7 +1715,13 @@ Right, like it kicks in at a certain age. At least it did with the two boys.
 Right,
 
 [02:12:11] Caller 1 (Rich):  
-Like they were fine all the way growing up until they were in their twenties, and then they started exhibiting some signs of it first mentally, and then you know started to affect them physically. Mhm. And now the one guy that my friend's still alive, he's got a daughter that's like 14, and you know there's a 50/50 chance she's going to come down with it, and they had you know talked about you know what's going to happen, you know.
+Like they were fine all the way growing up until they were in their twenties, and then they started exhibiting some signs of it first mentally, and then you know started to affect them physically.
+
+[02:12:23] Joyce Hawkes:  
+Mhm.
+
+[02:12:24] Caller 1 (Rich):  
+And now the one guy that my friend's still alive, he's got a daughter that's like 14, and you know there's a 50/50 chance she's going to come down with it, and they had you know talked about you know what's going to happen, you know.
 
 [02:12:38] Joyce Hawkes:  
 Mhm.

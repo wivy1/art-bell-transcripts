@@ -448,8 +448,14 @@ What are the accommodations like? For example, as chef, do you have your own roo
 [00:36:07] Mike:  
 Well, it's not because I'm chef, but I do have my own room over the winter because the population is smaller over the winter, and because they are aware that it's a stressful time of year. Wintering is considered the difficult time, although there's more going on in the summer. The stresses of winter are greater, so folks get their own rooms, and that's nice. In the summertime, we all share rooms.
 
-[00:36:32] Art Bell:  
-Do you? Okay, the—for example, in your room, I take it at times the wind really howls down there, doesn't it?
+[00:36:33] Art Bell:  
+Do you?
+
+[00:36:33] Mike:  
+And-
+
+[00:36:34] Art Bell:  
+Oh, okay, the—for example, in your room, I take it at times the wind really howls down there, doesn't it?
 
 [00:36:42] Mike:  
 It does. It's also the windiest continent. We are the highest, driest, coldest, and windiest continent on Earth.

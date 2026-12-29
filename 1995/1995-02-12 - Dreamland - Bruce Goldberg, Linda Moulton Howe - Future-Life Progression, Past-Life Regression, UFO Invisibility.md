@@ -324,7 +324,13 @@ I'm sure.
 She she just despises so. She just rejected everything. So it wasn't a great conversation that he had with her. But at the same time, on the principle here is that, believe me, I don't wish anybody's death. But remember, everybody chooses their own death. His wife literally chose to have that happen. She he was she was informed about the situation and just ignored him. And as it turned out, his progression was extraordinarily accurate. And that's what happened. She's no longer in this on the earth plane on this frequency anyway. But what is on earth? You see,
 
 [00:35:02] Art Bell:  
-I understand. What would the implications be of having changed that? Do you think if he'd have said, oh well, of course I don't want my wife to die. Absolutely not. Allowed her to go out on any of those nights and had changed it.
+I understand. What would the implications be of having changed that? Do you think if he'd have said, oh well, of course I don't want my wife to die. Absolutely not allowed her to go out on
+
+[00:35:12] Bruce Goldberg:  
+Right.
+
+[00:35:12] Art Bell:  
+any of those nights and had changed it.
 
 [00:35:15] Bruce Goldberg:  
 Well, interestingly enough, you know, if this is a change of the space-time continuum, you would think, and that would cause major problems. Some people would say, but you know something, it really wouldn't. What would happen was that if she lived, okay, then he still would have done his thing, done his. That wouldn't have necessarily changed his other aspects of the frequency. And then because she lived, and her thoughts would create a new reality, and his thoughts would create additional realities, they would simply just make certain addendums and changes to that their frequency in the space-time continuum. I don't think it's the same thing as if you stopped the assassination of President Kennedy or if you stopped the bombing of Hiroshima. Those would be a lot more significant aspects to the space-time continuum.

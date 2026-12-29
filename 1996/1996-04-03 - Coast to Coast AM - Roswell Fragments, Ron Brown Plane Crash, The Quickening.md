@@ -601,7 +601,13 @@ You're Art Bell.
 Yes.
 
 [00:45:50] Caller 11:  
-Art Bell. Art Bell. By because my brother-in-law named Ben Smith listened to the radio in Arizona. You know. Have you talked? Have you talked before? I'm not.
+Art Bell. Art Bell. By because my brother-in-law named Ben Smith listened to the radio in Arizona. You know. Have you talked? Have you talked before?
+
+[00:46:05] Art Bell:  
+I'm not-
+
+[00:46:05] Caller 11:  
+Have you talked to-
 
 [00:46:06] Art Bell:  
 Well, I don't know. I don't know. Maybe we have talked with him before. Yes.

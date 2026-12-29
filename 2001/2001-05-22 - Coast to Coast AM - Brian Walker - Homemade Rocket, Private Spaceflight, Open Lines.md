@@ -3089,10 +3089,7 @@ I'll be darned.
 So it's a small world.
 
 [02:57:19] Art Bell:  
-All right.
-
-[02:57:20] Art Bell:  
-It is a small world. Thank you very much.
+All right. It is a small world. Thank you very much.
 
 [02:57:22] Caller 15 (Bill):  
 Art, it's a pleasure talking to you. I love your show. I've listened to you for years.

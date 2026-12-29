@@ -1558,7 +1558,7 @@ Yeah. State bird, right?
 You're exactly right, and I'll bear that in mind. Anything else?
 
 [02:28:39] Caller 14:  
-Yeah, I didn't get the show the other night. At the time it was going on, was it lay on the pet food?
+Yeah, I didn't get the show the other night at the time it was going on, with the lady on the pet food?
 
 [02:28:45] Art Bell:  
 Oh my!

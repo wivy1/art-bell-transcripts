@@ -266,7 +266,19 @@ All right, let me ask this, Richard. What is creating the difference in temperat
 Oh, you! Oh, you want to get it all out in the first hour, huh?
 
 [00:15:25] Art Bell:  
-I just want to understand technically how you're confident about these images.
+I just want to understand technically
+
+[00:15:27] Richard C. Hoagland:  
+All right.
+
+[00:15:27] Art Bell:  
+How you're
+
+[00:15:28] Richard C. Hoagland:  
+Our initial model was
+
+[00:15:29] Art Bell:  
+Confident, confident about these images.
 
 [00:15:31] Richard C. Hoagland:  
 We are very confident, as you will see.
@@ -1286,7 +1298,7 @@ All right.
 The multicolors, by the way, are important. The colors on a decorrelated image correspond to composition primarily.
 
 [00:50:07] Art Bell:  
-Okay, fine. Again, Richard, of these things,
+Okay, fine. Again, Richard, of these things that look like
 
 [00:50:09] Richard C. Hoagland:  
 All right, on the side of the fort, you see that straight wall?
@@ -2855,16 +2867,22 @@ I doubt he's accepting right now.
 Well, but think of it this way: suppose you have been in the system. Suppose you have a family. Suppose you have watched the chicanery, the double dealing, the duplicity, and are just fed up, and you're one guy in a key position to slip something exquisite out the back door to the folks that you have done your homework on and you think may have an even shot of getting at the truth.
 
 [01:55:01] Art Bell:  
-If you're going to do that, Richard, why not? Why do it in chat rooms and by redirecting websites and all that?
+If you're going to do that, Richard, why not? Why do it in chat rooms and by redirecting websites and all that kind of crap?
 
 [01:55:07] Richard C. Hoagland:  
 How would you get it into our hands?
 
 [01:55:09] Art Bell:  
-Why hand it to you? No, call you up and say, Richard.
+Why hand it to you?
+
+[01:55:10] Richard C. Hoagland:  
+No.
+
+[01:55:11] Art Bell:  
+Call you up and say, Richard.
 
 [01:55:12] Richard C. Hoagland:  
-Because someone would find out. This is the way of basically playing the game. You know there are a lot of people that I have encountered
+No, because someone would find out. This is the way of basically playing the game. You know there are a lot of people that I have encountered
 
 [01:55:21] Art Bell:  
 Plausible deniability, Richard.
@@ -3683,10 +3701,10 @@ Well,
 And that we have done. Yeah. Exchange.
 
 [02:39:09] Art Bell:  
-But I just finished telling you it's a truth, Richard. People post messages from me on the internet, and I swear to God, headers and all, you can't tell it's not from me. That's you know that's something they can do. Snap in the hand, they can do it. I know they do. They've done it with
+But I just finished telling you it's a truth, Richard. People post messages from me on the internet, and I swear to God, headers and all, you can't tell it's not from me. That's you know that's something they can do. Snap in the hand, they can do it. I know they can do it because
 
-[02:39:24] Richard C. Hoagland:  
-Me too.
+[02:39:23] Richard C. Hoagland:  
+Well, they've done it with me too.
 
 [02:39:24] Art Bell:  
 Well, there you are.

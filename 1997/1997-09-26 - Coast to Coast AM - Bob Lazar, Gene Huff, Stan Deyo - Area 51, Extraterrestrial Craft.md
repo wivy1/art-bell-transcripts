@@ -92,7 +92,7 @@ Yes, I really don't know what's there now. Someone tells me there's still one bu
 Figuring they had blown you off.
 
 [00:15:35] Bob Lazar:  
-Right. I really don't remember what the job was, but it didn't really even sound too exciting to me, so it really didn't ring my bell.
+Right. I really don't remember what the job was, but it didn't really even sound too exciting to me, so it really didn't, you know, really didn't ring my bell at that point.
 
 [00:15:46] Art Bell:  
 Do you recall anything about a technician level or something that would have been boring?
@@ -721,8 +721,8 @@ Didn't they do X-rays or a CAT scan or something and find no kidney stones?
 [01:06:54] Bob Lazar:  
 Yeah, they did just an X-ray to see if there was any blockage. But a day later, or I think even the next morning, everything was fine. The X-rays came back negative, and I believe the blood work came back negative too, as did the urine sample. So, in fact, I think his conclusion was that perhaps I had passed a small stone and you know wound up in my bladder, and then it would probably hurt coming out again. But you know that never occurred, and you know whether or not that scenario is correct, you know again it's just speculation. But I don't know that you just stirred that up in my memory. I don't, you know, I don't think I've mentioned that since.
 
-[01:07:37] Art Bell:  
-It that's right. That's how little bits and pieces come back. How's your health now, by the way, and since then? Okay.
+[01:07:36] Art Bell:  
+Well, that's how little- That's right. That's how little bits and pieces come back. How's your health now, by the way, and since then? Okay.
 
 [01:07:43] Bob Lazar:  
 Oh, fine. No problem.
@@ -1088,7 +1088,13 @@ These are the most popular dogs on the planet. They've seen a bird out here, and
 All right. Well, the question. The question is, Stan, were they trying to prosecute you, or were there threats on your life? How serious was it?
 
 [01:51:43] Stan Deyo:  
-Both. Both. When I went underground, they had really determined they were going to put me underground permanently in Melbourne. Well, as a result, I ran and for a little over a year, I traveled in the Australian bush with you know let the hair grow out and wore the sunglasses and traveled with the hippies and whatever just disappeared. Finally, I got hungry and had to come back in. And when I did, I came in under a pseudonym and worked for a while. And but eventually they caught up with me because I applied for work in companies and had to show my passport. When I did,
+Both. Both. When I went underground, they had really determined they were going to put me underground permanently in Melbourne.
+
+[01:51:51] Bob Lazar:  
+Well, we knew that much.
+
+[01:51:51] Stan Deyo:  
+So as a result, I ran and for a little over a year, I traveled in the Australian bush with you know let the hair grow out and wore the sunglasses and traveled with the hippies and whatever just disappeared. Finally, I got hungry and had to come back in. And when I did, I came in under a pseudonym and worked for a while. And but eventually they caught up with me because I applied for work in companies and had to show my passport. When I did,
 
 [01:52:18] Bob Lazar:  
 Can I interrupt you for a second? What was the threat that you presented to them? Well, were they afraid of the information that you had? Or yeah, okay, so that that was their main concern that you were running around with information that you could possibly divulge to someone else, and
@@ -1418,7 +1424,7 @@ So basically, those were the- Well, there were- We did get to essentially fool a
 How many did you? Yeah, that's something I want to touch on. You must have had a million questions by then.
 
 [02:16:13] Bob Lazar:  
-I did, and they. He would answer them, peripherally. He wouldn't really get down to the meat of the question.
+I did, I did, and they- He would answer them, peripherally. He wouldn't really get down to the meat of the question.
 
 [02:16:25] Gene Huff:  
 But at that point, Barry had a higher security clearance than you did, didn't he?

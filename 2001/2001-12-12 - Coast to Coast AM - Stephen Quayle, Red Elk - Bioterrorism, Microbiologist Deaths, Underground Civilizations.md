@@ -266,7 +266,7 @@ Sure, and I'm not saying that is the answer. I'm just saying that you know when 
 Right.
 
 [00:27:35] Stephen Quayle:  
-And when they're all disappearing, being murdered, and then the casual, if you will, the Comte whatever is you know it just is amazing to me because these are big, big stories.
+And when they're all disappearing, being murdered, and then the casual, if you will, the comme ci, comme ça, whatever is, is, you know, it just is amazing to me because these are big, big stories.
 
 [00:27:47] Art Bell:  
 Stephen, Stephen, our government has now issued some number of non-specific warnings to the entire country. You know, something may be about to happen. We're basing this on solid intelligence, but we don't have anything specific. Is that a lie?
@@ -1601,10 +1601,10 @@ No, no, no. I understand.
 Well, the future is this, sir. Move from the coast. Find yourself somewhere on the other side of Spokane.
 
 [02:04:30] Art Bell:  
-So it's
+So it's not-
 
 [02:04:30] Red Elk:  
-Not stay away from rivers.
+Stay away from rivers.
 
 [02:04:33] Art Bell:  
 It doesn't sound like the coastal folk have a lot to look forward to.
@@ -1745,7 +1745,13 @@ Yes.
 And believe me, there'll be a lot more failures until you grasp hard. Matter of fact, if you want two things, and Estelle, is it?
 
 [02:08:21] Art Bell:  
-Oh, you mean the lady on the line? Yes, yes.
+Oh, you mean the lady on the line? Yes.
+
+[02:08:23] Red Elk:  
+Uh-huh.
+
+[02:08:24] Art Bell:  
+Yes.
 
 [02:08:25] Red Elk:  
 If you want, I will teach you right now how to go about flying. If you want, right on the air.
@@ -1898,10 +1904,10 @@ I tell you this. The one thing this man's got going for him for these abilities 
 Well, the whole Peter Pan story supports a childlike mind.
 
 [02:14:05] Red Elk:  
-Sir, if you're going to do anything, go into a tree and become a tree, one with the tree. You have to have a childlike mind of belief that at least I'm going to try, you know. To
+Sir, if you're going to do anything, go into a tree and become a tree, one with the tree. You have to have a childlike mind of belief that at least I'm going to try, you know, to, to-
 
 [02:14:17] Art Bell:  
-To. I'll give you that. You do. You have to. That's right. All right. West of the Rockies, you're on the air with Red Elk and Art Bell. Good morning.
+Yeah, I'll give you that. You do. You have to. That's right. All right. West of the Rockies, you're on the air with Red Elk and Art Bell. Good morning.
 
 [02:14:24] Caller 2 (Carol):  
 Good morning. This is Carol and calling from Oregon, KMED.

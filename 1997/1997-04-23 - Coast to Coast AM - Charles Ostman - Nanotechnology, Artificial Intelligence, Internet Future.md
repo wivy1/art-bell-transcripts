@@ -1912,7 +1912,7 @@ I have spent many hours pondering this very question. And so-
 And Art Bell.
 
 [02:09:11] Charles Ostman:  
-And so here here here is an answer that I'm going to offer, just me, Charles, the guy saying this is what I thought of, and I have a friend of mine who's kind of my counterpart, and we're developing these self-evolving machines, so we're going through a lot of this kind of organization.
+And so here here here is an answer that I'm going to offer, just me, Charles, the guy saying this is what I thought of, and I have a friend of mine who's kind of my counterpart, and we're developing these self-evolving machines, so we go through a lot of this kind of argumentation.
 
 [02:09:23] Art Bell:  
 Okay.
@@ -2614,10 +2614,10 @@ Right.
 I read it in the Hebrew-Chaldee dictionary, and it came across-
 
 [02:48:58] Art Bell:  
-Well, but it's a matter, sir, thank you, of interpretation, which is exactly what it is-interpretation. Wheels within wheels. Maybe, maybe it refers to that. Maybe it refers to something completely different. First-time caller line. You're on the air with Charles Ostman.
+Well, but it's a matter, sir, thank you, of interpretation, which is exactly what it is-interpretation. Wheels within wheels. Maybe, maybe it refers to that. Maybe it refers to something completely different. First-time caller line. You're on the air with Charles Ostman. Hi.
 
 [02:49:14] Caller 20 (Don):  
-Hi. Hi, Art. This is Don in Austin, Texas.
+Hi, Art. This is Don in Austin, Texas.
 
 [02:49:17] Art Bell:  
 Hi, Don.

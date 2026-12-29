@@ -1386,10 +1386,16 @@ The
 True.
 
 [01:29:54] Garland Landrith:  
-I think Bell discovered it. But if he hadn't discovered it, somebody else would have actually finished the work and discovered it within a year.
+I think Bell discovered it. But if he hadn't discovered it, somebody else would have actually
+
+[01:29:59] Art Bell:  
+That's right.
+
+[01:29:59] Garland Landrith:  
+finished the work and discovered it within a year.
 
 [01:30:01] Art Bell:  
-That's
+That, that's correct, yes.
 
 [01:30:01] Garland Landrith:  
 Things seem to happen around the same time.
@@ -1407,7 +1413,7 @@ Well, even though I'm with you all the way, people too really do tend to make di
 I think I agree with you.
 
 [01:30:32] Art Bell:  
-Yeah, if the conscious brilliant point, if the consciousness is that collective and that instant and that across time in every direction, then the impact of information instantly upon that many consciousnesses has got to do something. I mean, maybe that many people thinking about the Mars rover corrected some software back into a condition that people at JPL could direct it again. I don't know.
+Yeah, if the conscious brilliant point, if the consciousness is that collective and that instant and that across time in every direction, then the impact of information instantly upon that many consciousnesses has got to do something. I mean, maybe that many people thinking about the Mars rover collected some software back into a condition that people at JPL could direct it again. I don't know.
 
 [01:30:58] Garland Landrith:  
 That's a brilliant idea. Wow,

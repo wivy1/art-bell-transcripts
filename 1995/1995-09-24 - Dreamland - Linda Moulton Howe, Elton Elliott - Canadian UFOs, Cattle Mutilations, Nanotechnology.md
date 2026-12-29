@@ -602,7 +602,7 @@ If nanotechnology happens, we will be the last. Atom has been designed by scient
 Oh my. All right. Back to the phone lines. East of the Rockies, you're on the air with Elton Elliott. Where are you, please?
 
 [00:46:58] Caller 3:  
-St. Louis. Came in. Hi. Elton. Could an implanted computer chip change our thought processes? Oh. And like to become maybe politically correct, like the government would like us all to be.
+St. Louis. Came in. Hi, Art. Elton, could an implanted computer chip change our thought processes? Oh. And like to become maybe politically correct, like the government would like us all to be.
 
 [00:47:11] Art Bell:  
 Yes.

@@ -566,7 +566,7 @@ Yes, I try.
 Professor, you know you're really dealing in things that most of us don't know a whole lot about, and so it's necessary to reduce what you tell us to the to somewhere near that level of understanding, so we can understand you. I my understanding of the Big Bang theory was that something, it is said, even smaller than a quark, it is said, suddenly exploded into everything that now is. Is that roughly correct?
 
 [00:47:03] Paul J. Steinhardt:  
-Well, it's not really an explosion. It's really something more subtle, a stretching of space itself, where every part of space everywhere stretches uniformly. So I mean, if it were really an explosion, then we'd be able to identify a center from which everything came, and we could, and everything we'd see in the universe would be like shrapnel being thrown outwards.
+Well, it's not really an explosion. It's really something more subtle, a stretching of space itself, where every part of space everywhere stretches uniformly. So I mean, if it were really an explosion, then we'd be able to identify a center from which everything came, and we could, and everything we'd see in the universe would be like shrapnel being thrown outwards from that center.
 
 [00:47:27] Art Bell:  
 Okay, but isn't that basically the Big Bang theory that there was a center of the conventional theory?

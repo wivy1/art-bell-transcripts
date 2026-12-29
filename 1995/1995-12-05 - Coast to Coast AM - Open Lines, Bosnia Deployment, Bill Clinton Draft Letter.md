@@ -721,7 +721,7 @@ Well, you were calling, so you should always expect the possibility you might ge
 Yeah, that's right. Well, this is Andy from Salt Lake City.
 
 [00:58:17] Art Bell:  
-Oh, all right, KZNR.
+Oh, all right, KCNR.
 
 [00:58:18] Caller 10 (Andy):  
 That's right. I'm a police officer. I got to tell you, I've been working graveyards now for a couple years.

@@ -1141,7 +1141,19 @@ That's absolutely astounding.
 Yeah,
 
 [01:26:46] Art Bell:  
-That is astounding. Yeah. And he's legally blind. On top of all that, oh my! All right. Anything else?
+That is astounding.
+
+[01:26:49] Caller 7 (Cal):  
+Yeah.
+
+[01:26:49] Art Bell:  
+And he's legally blind. On top of all that, oh my!
+
+[01:26:51] Caller 7 (Cal):  
+Right.
+
+[01:26:52] Art Bell:  
+All right. Anything else?
 
 [01:26:54] Caller 7 (Cal):  
 Oh yes, I have a slant on the Y2K theory.
@@ -1384,7 +1396,7 @@ We have man and woman, complementary. We have God and the God sits there. God is
 So you choose to be on the side of reality.
 
 [01:33:34] Caller 9 (Mike):  
-The action, the activity, the movement. Yeah. Hey, I like having fun. I don't want to sit here sucking eggs for the.
+The action, the activity, the movement. Yeah. Hey, I like having fun. I don't want to sit here sucking eggs for the rest of eternity.
 
 [01:33:41] Art Bell:  
 And so, after you have done his work,

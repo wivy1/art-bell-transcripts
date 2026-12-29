@@ -212,7 +212,19 @@ There's more coming.
 So I can't stress this any stronger. You will have this year more shootings in schools, and there will be another. I don't know if it's this year. I only caught it one time, but I'm going to tell you again: with guns and with explosives.
 
 [00:34:26] Art Bell:  
-And explosives. Yeah. The hell has happened to our country? What's happening to our people? You know, it's just not the same place anymore.
+And explosives.
+
+[00:34:28] Evelyn Paglini:  
+Yeah.
+
+[00:34:29] Art Bell:  
+The hell has happened to our country?
+
+[00:34:30] Evelyn Paglini:  
+I don't know, Art. That's what's frightening me.
+
+[00:34:30] Art Bell:  
+What's hap- What's happening to our people? I, I, you know, it's just not the same place anymore.
 
 [00:34:36] Evelyn Paglini:  
 No, it's not. We can understand a natural catastrophe: a flood, a hurricane, a tornado, a landslide, which is all going to take place. But that's nature. But this is senseless.

@@ -1040,7 +1040,13 @@ And Neil, we used to go around blowing up stuff, kind of like the way you did as
 Politically incorrect now.
 
 [01:32:56] Caller 7 (Dan):  
-Oh yeah, I know. It's great. I love it. And he wanted to know all about you and your show because he works tapes, so I've been sending him tapes, and he's really interested in it. But Neil was kind of like the mad scientist on the block.
+Oh yeah, I know. It's great. I love it. And he wanted to know all about you and your show because he works days, so I've been sending him tapes.
+
+[01:33:05] Art Bell:  
+Ah.
+
+[01:33:06] Caller 7 (Dan):  
+And he's really interested in it. But Neil was kind of like the mad scientist on the block.
 
 [01:33:11] Art Bell:  
 Where is he exactly in South Carolina?

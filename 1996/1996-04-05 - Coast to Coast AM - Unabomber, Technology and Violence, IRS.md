@@ -570,10 +570,10 @@ Too late.
 It works perfect.
 
 [00:50:16] Art Bell:  
-Mm-hmm. All right. Well, I'll look forward to you coming this way. I would enjoy. I would enjoy watching you take a stick of butter to my cat's feet. Maybe you could butter up all four claws and skid them across the kitchen floor. That'd be fun to watch. East of the Rockies. You're on the air.
+Mm-hmm. All right. Well, I'll look forward to you coming this way. I would enjoy. I would enjoy watching you take a stick of butter to my cat's feet. Maybe you could butter up all four claws and skid them across the kitchen floor. That'd be fun to watch. East of the Rockies. You're on the air. Hello.
 
 [00:50:38] Caller 10 (Bob):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:50:39] Art Bell:  
 Hi.
@@ -1433,7 +1433,7 @@ How you doing, Art? This is Mac in Hartford, New York.
 Ah, yes, sir.
 
 [01:46:42] Caller 25 (Mac):  
-Ah, whatever happened to that guy that fishing wildlife guy you had on and was going to investigate the cattle mutilations? Because there was a couple mutilations out your way recently.
+Ah, whatever happened to that guy, that Fish and Wildlife guest you had on and was going to investigate the cattle mutilations? Because there was a couple mutilations out your way recently.
 
 [01:46:55] Art Bell:  
 I'm not exactly sure who you mean. I've had many people on with.

@@ -1226,7 +1226,13 @@ Yeah, it was a little bit different. And but you know, it's not like I invented 
 That's correct.
 
 [01:19:24] David Adair:  
-Wernher von Braun was an extremely good salesman in that area, and that's what we bought into. We've been there ever since. But there are 57 other engines, and I just picked one of the other 57 not to build. That's it. It's just that simple, you know, no big deal. And so I just decided I thought that the one that I could do was the electromagnetic fusion. Now the problem is is containing the field, and that's where I did run into problems. I ran into mathematical problems because you have to build a mathematical algorithm models to perpetuate these fields, and it got difficult because see, this is 1968, '67, '69, and there are no laptop computers, no CD-ROMs, no hard drives, no faxes, no modems, no cellular phones, no pagers, no beepers, none of this stuff. All I got to work with is pencil, paper, and chalkboards and a thing called a slide rule. Remember that?
+Wernher von Braun was an extremely good salesman in that area, and that's what we bought into. We've been there ever since. But there are 57 other engines, and I just picked one of the other 57 not to build. That's it. It's just that simple, you know, no big deal. And so I just decided I thought that the one that I could do was the electromagnetic fusion. Now the problem is is containing the field, and that's where I did run into problems. I ran into mathematical problems because you have to build a mathematical algorithm models to perpetuate these fields, and it got difficult because see, this is 1968, '67, '69, and there are no laptop computers,
+
+[01:20:07] Art Bell:  
+That's right.
+
+[01:20:08] David Adair:  
+No CD-ROMs, no hard drives, no faxes, no modems, no cellular phones, no pagers, no beepers, none of this stuff. All I got to work with is pencil, paper, and chalkboards and a thing called a slide rule. Remember that?
 
 [01:20:20] Art Bell:  
 Yes, I do.
@@ -1541,10 +1547,16 @@ Do you think that they had technical advice from somebody who knew?
 Yeah, I think somebody to do that movie. Somebody crawled out and talked and got a good chunk of money. I hope they left.
 
 [01:38:17] Art Bell:  
-It should be known. You've been telling this story long before Independence Day. The movie. I just couldn't resist the barrelhead.
+It should be known. You've been telling this story long before Independence Day. The movie. I just couldn't resist the parallel.
 
 [01:38:23] David Adair:  
-It's obvious. Yeah, so that was well that was a factor in deciding whether I would testify to Congress or not about this, which I did April 9th this year under oath.
+Right.
+
+[01:38:24] Art Bell:  
+It's obvious.
+
+[01:38:25] David Adair:  
+Yeah, so that was well that was a factor in deciding whether I would testify to Congress or not about this, which I did April 9th this year under oath.
 
 [01:38:35] Art Bell:  
 You did under oath to Congress. You told this story.
@@ -2999,7 +3011,7 @@ All right. So the answer, caller, is with that kind of propulsion system, you wo
 Okay. The if you would go that fast, would the outside temperature of your craft reach a certain temperature where it would blow up?
 
 [02:55:25] David Adair:  
-No, not if you're in deep space. Only if you're in an environmental area where that you would run into a temperature problem, like passing through a sun. But the interesting thing about that, though, that still keep in mind, this is all still theoretical because we've never been getting anything to do this yet. But in theory, that the craft should reach almost the speed of light, which it would be so much of a small difference you wouldn't be able to perceive it. But what would happen on the outside? The craft itself would become basically an energy particle, and if that happens, all right, you could have a spacecraft the size of an aircraft carrier pass right through you, through your house, out the planet, and keep getting it and not disturb you. And yet inside the spacecraft, it would be relative to the occupants, and they wouldn't know any difference. Wow, that's it's very possible for a vehicle to be traveling at fast pass right through a planet. That's why when you're decelerating, your navigation is extremely important that you don't start rematerializing inside a sun or a planet.
+No, not if you're in deep space. Only if you're in an environmental area where that you would run into a temperature problem, like passing through a sun. But the interesting thing about that, though, that still keep in mind, this is all still theoretical because we've never been able to get anything to do this yet. But in theory, that the craft should reach almost the speed of light, which it would be so much of a small difference you wouldn't be able to perceive it. But what would happen on the outside? The craft itself would become basically an energy particle, and if that happens, all right, you could have a spacecraft the size of an aircraft carrier pass right through you, through your house, out the planet, and keep getting it and not disturb you. And yet inside the spacecraft, it would be relative to the occupants, and they wouldn't know any difference. Wow, that's it's very possible for a vehicle to be traveling at fast pass right through a planet. That's why when you're decelerating, your navigation is extremely important that you don't start rematerializing inside a sun or a planet.
 
 [02:56:28] Art Bell:  
 No, no, very, very uncomfortable indeed. You would just go.

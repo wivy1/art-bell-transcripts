@@ -1040,7 +1040,13 @@ Synchronistic, huh?
 Oh yeah.
 
 [01:09:28] Art Bell:  
-Well, I'll give you something synchronistic if I can find it here. I've got a fax from Ed Dames, and I asked over the air whether I could read it, and he sent me back saying, "Yes, I can. It concerns the Ramsey case, the JonBenet Ramsey killer case, and so here I've got a dis. You want to hear a description of the killer?
+Well, I'll give you something synchronistic if I can find it here. I've got a fax from Ed Dames, and I asked over the air whether I could read it, and he sent me back saying, yes, I can. It concerns the Ramsey case, the JonBenet Ramsey killer case.
+
+[01:09:44] Caller 19:  
+Right.
+
+[01:09:44] Art Bell:  
+And so here I've got a descri- You want to hear a description of the killer?
 
 [01:09:48] Caller 19:  
 Go ahead.

@@ -1291,6 +1291,9 @@ Very great. Mm-hmm.
 [01:59:12] Art Bell:  
 Very impressed with everybody.
 
+[01:59:16] Linda S. Godfrey:  
+Mm-hmm.
+
 [01:59:16] Art Bell:  
 Let's go to Nathan. Nathan, you're on with Linda. Hi.
 

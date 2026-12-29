@@ -398,7 +398,13 @@ The simple way would be to drop a just a card, Chairman Jimmy Duncan. He's a con
 Are there any fax numbers or any numbers or email addresses that anybody should be aware of?
 
 [00:39:27] William S. Donaldson:  
-Well, I'm not on the computer net myself. I'm having a tough enough time with just running a fax machine with this thing going on. But I think
+Well, I'm not on the computer net myself.
+
+[00:39:31] Art Bell:  
+Okay.
+
+[00:39:31] William S. Donaldson:  
+I'm having a tough enough time with just running a fax machine with this thing going on. But I think
 
 [00:39:39] Art Bell:  
 Do you want to give out your fax number? In other words, there may be other experts, pilots who can help you.

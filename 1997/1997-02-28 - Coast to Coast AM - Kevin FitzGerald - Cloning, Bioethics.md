@@ -407,15 +407,21 @@ Well, I mean, if you have identical twins, don't you believe that the two of tho
 Indeed, but it was an entirely natural process, and I'm coming at it from the religious point of view. Now, one you might suggest is God's hand at work. The other seems to be man's hand at work.
 
 [00:55:29] Kevin FitzGerald:  
-Right, and I think that was some of the. around the birth of Louise Brown, the "quote unquote" first test tube baby. Since this was a, again, "quote unquote" unnatural method of reproduction, was she going to have, in the popular parlance, a soul? And I don't know exactly what her state of life is at the moment, but she, I gather, a soulful, very normal teenager.
+Right, and I think that was some of the. around the birth of Louise Brown, the "quote unquote" first test tube baby. Since this was a, again, "quote unquote" unnatural method of reproduction, was she going to have, in the popular parlance, a soul? And I don't know exactly what her state of life is at the moment, but she's, I gather, a-
 
-[00:56:02] Art Bell:  
-Yeah,
+[00:56:00] Art Bell:  
+Soulful person.
 
-[00:56:02] Kevin FitzGerald:  
-Very soulful person.
+[00:56:00] Kevin FitzGerald:  
+Very healthy, normal teenager.
 
 [00:56:03] Art Bell:  
+Yes.
+
+[00:56:03] Kevin FitzGerald:  
+Yeah, very soulful person. Right.
+
+[00:56:04] Art Bell:  
 Yeah, very soulful person. All right. Do you have any concerns at all, as a Jesuit priest or religious concerns, as this work continues? At some point, we really do begin to get into the creation business, don't we?
 
 [00:56:22] Kevin FitzGerald:  
@@ -981,7 +987,7 @@ Well, there, there. At present, there's this thing called adoption, and you know
 Yeah, but that isn't what he was asking.
 
 [01:53:10] Kevin FitzGerald:  
-Well, I mean, in the sense that, again, you know, the expectations that that come from cloning yourself on a child-that the child is going to be some kind of copier, carbon copy of yourself. You know, as he sort of mentioned, what if I want to, you know, sort of have myself? And what then happens when the child, looking very similar to the way you looked at that age, doesn't act exactly the same way?
+Well, I mean, in the sense that, again, you know, the expectations that that come from cloning yourself on the child - that the child is going to be some kind of Xerox copy or carbon copy of yourself. You know, as he sort of mentioned, what if I want to, you know, sort of have myself? And what then happens when the child, looking very similar to the way you looked at that age, doesn't act exactly the same way?
 
 [01:53:39] Art Bell:  
 So you're saying you could, but you shouldn't.

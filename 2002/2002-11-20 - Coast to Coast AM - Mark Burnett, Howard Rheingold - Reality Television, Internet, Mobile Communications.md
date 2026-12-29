@@ -239,7 +239,25 @@ Happy evening or morning, everybody. Mark Burnett, Eco-Challenge, Survivor, Surv
 Once again, here is Mark Burnett, and here's a question as a viewer that I've always wanted to ask Mark, and that is, for example, on Survivor, I'm wondering if your television show, as Survivor progresses, formulates challenges that are strategic for the game. Now, what do I mean by that? I mean by that, I mean, for example, if one team has been basically decimated in the voting and they're weak as willows and they're physically bereft of even probably being able to slug across the sand very fast, do you make it a mental challenge to make it easier for that group?
 
 [00:24:54] Mark Burnett:  
-No, pretty much all the challenges are preordained and figured out on a grid before we ever start the game. Really, what we have learned is that you won't see many challenges these days which are all one thing or all of another. Right. I mean, in the very early times, we were quite lucky that we had very physical challenges which seemed to be that it was very balanced in the voting off week in week out. If we would have been unlucky and had a purely one strong team versus a weaker tribe and had that physical challenge, it could have been an easy win. Obviously, you don't want to see that. The audience want to make it fair.
+No, pretty much all the challenges are preordained and-
+
+[00:24:58] Art Bell:  
+Oh, really?
+
+[00:24:58] Mark Burnett:  
+Figured out on a grid before we ever start the game.
+
+[00:25:01] Art Bell:  
+Really?
+
+[00:25:01] Mark Burnett:  
+What we have learned is that you won't see many challenges these days which are all one thing or all of another.
+
+[00:25:09] Art Bell:  
+Right.
+
+[00:25:10] Mark Burnett:  
+I mean, in the very early times, we were quite lucky that we had very physical challenges which seemed to be that it was very balanced in the voting off week in week out. If we would have been unlucky and had a purely one strong team versus a weaker tribe and had that physical challenge, it could have been an easy win. Obviously, you don't want to see that. The audience want to make it fair.
 
 [00:25:35] Art Bell:  
 That's right.
@@ -2022,7 +2040,7 @@ Yes, you need to have a secure connection, and some cell phones support that, an
 I understand perfectly, and so really that is for our own protection because if you were to go into an airport and, for example, order over some sort of open system, well that shouldn't be allowed. And what you're saying is essentially it's not.
 
 [02:44:38] Howard Rheingold:  
-Well, yes, it's in the web itself. If you want to make a secure connection, you use a slightly different protocol than if you're just surfing the web. Many cell phones don't are not enabled to do that particular kind of secure connection.
+Well, yes, it's in the web itself. If you want to make a secure connection, you use a slightly different protocol than if you're just surfing the web. Many cell phones don't- are not enabled to do that particular kind of secure connection. So-
 
 [02:44:55] Art Bell:  
 Can you answer a really straight on question for me? Absolutely, honestly, Howard.

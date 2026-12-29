@@ -181,10 +181,10 @@ There you go. Okay. All right. Now, so did you follow the tracks?
 Yes, sir, as far as I could. And I had what had happened is I was walking in snow and it was probably around May. The snow was starting to melt and I ran into a patch where there was some dryness. But I had seen a figurine and what I had seen was I was on its hind legs running. I couldn't, you know, I'd seen bear many a time, but just didn't run like a bear or whatnot. And that's why I was wanting to contact you. And you know, I believe that's what it was in my mind. But you know, that's why I was wanting to contact you.
 
 [00:32:07] Art Bell:  
-All right. Well, you have. I appreciate it. I don't know. I have no way of knowing. I just know that many people recently have been copping to the fact that they faked Sasquatch movies, that they faked tracks, and all kinds of other things. But on the other hand, a lot of people have seen creatures. Now, these creatures, in other words, both could be true. There could be plenty of fakes out there. We humans do that sort of thing, right? And there could also be real creatures out there. I mean, think about this: if there can be feral people, and that means people who have never encountered society at all ever, they have grown as human animals, mammals. I don't know. As it said in this story I read earlier tonight, one little boy who moved on all fours, on all fours, just like an animal. Never learned to walk. They didn't communicate with any known language. They just made hand signs. So, if there can be feral humans, there certainly can be creatures that we have not yet fully identified or are aware of on this planet. West of the Rockies, you're on the air.
+All right. Well, you have. I appreciate it. I don't know. I have no way of knowing. I just know that many people recently have been copping to the fact that they faked Sasquatch movies, that they faked tracks, and all kinds of other things. But on the other hand, a lot of people have seen creatures. Now, these creatures, in other words, both could be true. There could be plenty of fakes out there. We humans do that sort of thing, right? And there could also be real creatures out there. I mean, think about this: if there can be feral people, and that means people who have never encountered society at all ever, they have grown as human animals, mammals. I don't know. As it said in this story I read earlier tonight, one little boy who moved on all fours, on all fours, just like an animal. Never learned to walk. They didn't communicate with any known language. They just made hand signs. So, if there can be feral humans, there certainly can be creatures that we have not yet fully identified or are aware of on this planet. West of the Rockies, you're on the air. Hi.
 
 [00:33:26] Caller 4 (Jeff):  
-Hi. Hi, Art. What do we do about the feral politicians? This is Jeff from San Bernardino.
+Hi, Art. What do we do about the feral politicians? This is Jeff from San Bernardino.
 
 [00:33:33] Art Bell:  
 Any comment I would make would get me in trouble.
@@ -1404,7 +1404,13 @@ Not what I want.
 Okay. Thank you very much. Thank you. Take care. Wildcard line. You're on the air with Peter Ward. Hey.
 
 [02:18:20] Caller 9:  
-Hi. Hi. Have y'all either one of y'all read the Book of Enoch or read the Sumerian text? It tells you in the Sumerian text and Enoch that there's 12 planets to our solar system.
+Hi.
+
+[02:18:21] Art Bell:  
+Hi.
+
+[02:18:22] Caller 9:  
+Have y'all either one of y'all read the Book of Enoch or read the Sumerian text? It tells you in the Sumerian text and Enoch that there's 12 planets to our solar system.
 
 [02:18:33] Art Bell:  
 Yes.

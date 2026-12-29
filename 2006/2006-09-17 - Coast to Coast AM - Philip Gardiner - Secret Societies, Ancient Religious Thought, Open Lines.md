@@ -583,7 +583,13 @@ How do you respond to those two? How do you respond to those two?
 Well, well, you know, the Freemasons was not what we were talking about for starters. So that's the second one, and the first one. There are several Knights Templar organizations around the globe, and those that guy is obviously part of the ones that you know worship that are Christians. So that's fine. It's but you know he wasn't with me, and you know simple as that. Really, what can I say?
 
 [01:02:30] Art Bell:  
-Okay, well you went through what you went through.
+Okay.
+
+[01:02:30] Philip Gardiner:  
+This is what they called themselves.
+
+[01:02:31] Art Bell:  
+All right, well you went through what you went through.
 
 [01:02:33] Philip Gardiner:  
 Yeah, you know.

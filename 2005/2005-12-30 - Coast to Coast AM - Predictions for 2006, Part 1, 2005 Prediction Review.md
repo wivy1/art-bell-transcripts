@@ -2317,7 +2317,7 @@ So you're talking about our president Bush?
 Yes. Yes.
 
 [01:42:36] Art Bell:  
-Usually, when you become president, you don't go for another job after that. Well, some do. I mean, Jimmy Carter.
+Usually, when you become president, you don't go for another job after that. Well, some do. I mean, Jimmy Carter’s out there building houses.
 
 [01:42:43] Caller 43:  
 Well, I think because he will be out of work. He will be in a new job.
@@ -2437,7 +2437,7 @@ Think all of this? Do you think it would turn into a broader Middle East conflic
 I think it's going to be a more. It's going to be type. It's going to be a more of a war motivated by religious beliefs, of course, and it's going to be all because the Palestinians want the ultimate land of Israel, and the Muslims want them to be off the map.
 
 [01:46:13] Art Bell:  
-Yeah, that would.
+Yeah, that would seem to be -
 
 [01:46:14] Caller 45 (Chris):  
 And I have a feeling that this is going to happen sometime this year.

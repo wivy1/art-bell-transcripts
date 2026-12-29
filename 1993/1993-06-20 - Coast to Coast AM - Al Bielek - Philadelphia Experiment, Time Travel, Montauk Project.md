@@ -1806,10 +1806,10 @@ Oh, good question.
 That's a very good question. I don't really know how to answer that one. A tachyon drive system and an anti-gravity drive system, they exist at least in terms of the anti-gravity drive systems today. The government has them, but in terms of being unclassified and generally available, it's very difficult to answer because who can fathom the mind of the government?
 
 [02:40:15] Art Bell:  
-Out of state, you're on the air with Al Bielek in Las Vegas.
+Out of state, you're on the air with Al Bielek in Las Vegas. Hello.
 
 [02:40:17] Caller 26:  
-Hello. Hi, how you doing today, Art?
+Hi, how you doing today, Art?
 
 [02:40:19] Art Bell:  
 Fine. Where are you calling from?

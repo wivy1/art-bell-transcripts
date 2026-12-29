@@ -1102,10 +1102,10 @@ Very interesting.
 And that would allow for the second currency to be backed by gold for the international balance of payments and transactions.
 
 [00:53:28] Art Bell:  
-Well, I'm with you all the way. Thank you. Fascinating, fascinating prediction, actually. Fascinating. I have seen all rumors and emails about gold, and there was some. I'm not saying in the mass media there has been any word that U.S. citizens again would not be allowed to own gold, but there's some rum. You know, what's the right word? There's rumbles going on on the internet about that sort of thing. So I guess they are looking at something related, and a dual currency-one to meet domestic demands and one to service foreign-is a very, very interesting idea. Let's watch that one very carefully. That, by the way, is prediction number thirteen. West of the Rockies, you're on the air.
+Well, I'm with you all the way. Thank you. Fascinating, fascinating prediction, actually. Fascinating. I have seen all rumors and emails about gold, and there was some. I'm not saying in the mass media there has been any word that U.S. citizens again would not be allowed to own gold, but there's some rum. You know, what's the right word? There's rumbles going on on the internet about that sort of thing. So I guess they are looking at something related, and a dual currency-one to meet domestic demands and one to service foreign-is a very, very interesting idea. Let's watch that one very carefully. That, by the way, is prediction number thirteen. West of the Rockies, you're on the air. Hi.
 
 [00:54:17] Caller 14 (James):  
-Hi. Hi. Hello.
+Hi. Hello.
 
 [00:54:18] Art Bell:  
 Yes, hello. Where are you?
@@ -1468,10 +1468,10 @@ Well, all right.
 I apologize to all my American neighbors.
 
 [01:12:36] Art Bell:  
-Well, you didn't get. I took it out. I mean, predicting. You should not predict people's death on the air. I don't. I don't want. I don't want to do that. No, I'm not going to do that. So that's a rule. Not only presidents, but you can't. Well, maybe the Pope. I mean, but not. Oh well. Anyway, no. Let's try and stay away from predictions of people's death. That's unless they're very generalized. Let's try and stay away from that if we can. First-time caller line. You're on the air.
+Well, you didn't get. I took it out. I mean, predicting. You should not predict people's death on the air. I don't. I don't want. I don't want to do that. No, I'm not going to do that. So that's a rule. Not only presidents, but you can't. Well, maybe the Pope. I mean, but not. Oh well. Anyway, no. Let's try and stay away from predictions of people's death. That's unless they're very generalized. Let's try and stay away from that if we can. First-time caller line. You're on the air. Hello.
 
 [01:13:10] Caller 21 (Jeff):  
-Hello. Hello, Art.
+Hello, Art.
 
 [01:13:11] Art Bell:  
 Hello there.
@@ -1912,13 +1912,13 @@ Do you have any friends named Noah?
 Noah, no. No, that I don't.
 
 [01:32:56] Art Bell:  
-All right, listen. Thank you for the call and your business. You too. Duly recorded as number twenty-four. Anybody else see Waterworld out there? You remember that? A world made of nothing but water. A time when, well, could it happen? I don't know. Wild card line, you're on the air.
+All right, listen. Thank you for the call and your business. You too. Duly recorded as number twenty-four. Anybody else see Waterworld out there? You remember that? A world made of nothing but water. A time when, well, could it happen? I don't know. Wild card line, you're on the air. Hi.
 
 [01:33:20] Caller 26 (Susan):  
-Hi. Hi, Art.
+Hi, Art.
 
 [01:33:21] Art Bell:  
-Hello,
+Hello.
 
 [01:33:21] Caller 26 (Susan):  
 Susan from Orlando, Florida.
@@ -2905,10 +2905,10 @@ You will flee to the mountains before you take the chip.
 Yes, sir, I will.
 
 [02:17:33] Art Bell:  
-All right, we got it. Mark of the Beast begins with the year 2004, and in the manner that he just described, it is a little unnerving. Now, first, you have to believe that such a chip would mean the mark of the beast. Although, when you think about it and what it would do, it doesn't seem that way. And so, what's going on right now for a lot of people? You must understand, it's very unnerving when they see news reports of people passing their hand over the reader, the hair goes up on the back of their neck, and maybe with good cause. Wildcard line, you're on the air.
+All right, we got it. Mark of the Beast begins with the year 2004, and in the manner that he just described, it is a little unnerving. Now, first, you have to believe that such a chip would mean the mark of the beast. Although, when you think about it and what it would do, it doesn't seem that way. And so, what's going on right now for a lot of people? You must understand, it's very unnerving when they see news reports of people passing their hand over the reader, the hair goes up on the back of their neck, and maybe with good cause. Wildcard line, you're on the air. Hello.
 
 [02:18:14] Caller 39 (Steve):  
-Hello. Hi there, Art.
+Hi there, Art.
 
 [02:18:15] Art Bell:  
 Hello.
@@ -3217,10 +3217,16 @@ All right. Take care. Boy, that would be a monster if all the gold coins were fa
 Can't believe what you're hearing. Listen to it again when you sign up for Streamlink at `www.coasttocoastam.com`. It's only 15 cents a day. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:05] Art Bell:  
-Open lines and predictions for the year 2004. That's what we're up to tonight. And then don't forget part two of this if you didn't make it in. Comes up on Wednesday at the turn of the year, where we do that many more hours of predictions. It's going to be a very good year, or actually, based on the predictions we've received so far, it may be a very bad year. Well, I've been a little neglectful of reading last year's pathetically few, but we do have them. So let us continue and review a few that were made last year about this year. An attempt would be made to invade the United States. Well, that's a tentative bonk. That's kind of a bonk, right? When I think of an invasion, I think of a massive invasion of some description, and it doesn't meet that criterion. All right, number ten was there'd be a new album out with a gramophone on it. Now I don't know how to classify that one because I have no idea if an album has come out with a gramophone on it. No idea at all. Number eleven, all calls will become screened. Well, that was made upon my retirement, and I think for a while they did screen calls, and then they made a change to that policy. So, all calls? No, that's not correct. Well, it's correct for ding in that it occurred, and then got modified. Number twelve, the Raiders win the Super Bowl. God, don't even remind me. Bonk. It was the last year that the Raiders, with that team, were obviously going to have a shot at it, and I don't even want to talk about that Super Bowl. And number thirteen was gold will go to $400. Ding! Oh, what a big ding! Gold going to $400? It certainly has, and beyond, as the commercial just told you a little while ago. Gold indeed has gone to $400. George heals Art's back would be number 14, and I've, you know, of course I don't know George didn't do it. Maybe he had some healing or something, but I'm going to bonk that. My back, however, is infinitely better since going on the don't eat so damn much diet. I've lost about 60 pounds. That's six zero pounds. So there you have it. We will continue to review that list while compiling the new one. First-time caller line, you're on the air.
+Open lines and predictions for the year 2004. That's what we're up to tonight. And then don't forget part two of this if you didn't make it in. Comes up on Wednesday at the turn of the year, where we do that many more hours of predictions. It's going to be a very good year, or actually, based on the predictions we've received so far, it may be a very bad year. Well, I've been a little neglectful of reading last year's pathetically few, but we do have them. So let us continue and review a few that were made last year about this year. An attempt would be made to invade the United States. Well, that's a tentative bonk. That's kind of a bonk, right? When I think of an invasion, I think of a massive invasion of some description, and it doesn't meet that criterion. All right, number ten was there'd be a new album out with a gramophone on it. Now I don't know how to classify that one because I have no idea if an album has come out with a gramophone on it. No idea at all. Number eleven, all calls will become screened. Well, that was made upon my retirement, and I think for a while they did screen calls, and then they made a change to that policy. So, all calls? No, that's not correct. Well, it's correct for ding in that it occurred, and then got modified. Number twelve, the Raiders win the Super Bowl. God, don't even remind me. Bonk. It was the last year that the Raiders, with that team, were obviously going to have a shot at it, and I don't even want to talk about that Super Bowl. And number thirteen was gold will go to $400. Ding! Oh, what a big ding! Gold going to $400? It certainly has, and beyond, as the commercial just told you a little while ago. Gold indeed has gone to $400. George heals Art's back would be number 14, and I've, you know, of course I don't know George didn't do it. Maybe he had some healing or something, but I'm going to bonk that. My back, however, is infinitely better since going on the don't eat so damn much diet. I've lost about 60 pounds. That's six zero pounds. So there you have it. We will continue to review that list while compiling the new one. First-time caller line, you're on the air. Hello.
 
 [02:35:58] Caller 44 (Rick):  
-Hello. Hi, Art, and all your listeners. This is Rick listening on WSKY out of Gainesville, Florida.
+Hi, Art, and all your listeners. This is
+
+[02:36:00] Art Bell:  
+Howdy.
+
+[02:36:00] Caller 44 (Rick):  
+Rick listening on WSKY out of Gainesville, Florida.
 
 [02:36:03] Art Bell:  
 Gainesville, yes, sir.
