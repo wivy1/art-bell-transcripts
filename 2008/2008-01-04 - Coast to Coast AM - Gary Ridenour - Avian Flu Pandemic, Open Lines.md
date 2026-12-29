@@ -770,7 +770,7 @@ Well, it's because of the ability of this virus to mutate and the way it goes ab
 Right?
 
 [01:02:41] Gary C. Ridenour:  
-And bird smuggling, a lot of these birds are sick, so they smuggle them around, and we have no way of controlling that either. But yeah, all the experts, especially Dr. Michael Osterholm, who if you go on the internet and look up CIDRAP, C I D R A P. very, very closely. The University of Minnesota, and he's kind of the prophet. Four or five years ago, he was saying, "This is bad. This is not good." A year or so on the news, they had somebody from WHO and somebody from the CDC, and they quoted Osterholm and Osterholm. They said, "You know, two years ago we thought this guy was crazy. Now we look to him as being the prophet that he was on target a number of years ago."
+And bird smuggling, a lot of these birds are sick, so they smuggle them around, and we have no way of controlling that either. But yeah, all the experts, especially Dr. Michael Osterholm, who if you go on the internet and look up CIDRAP, C I D R A P. They follow it very, very closely. The University of Minnesota, and he's kind of the prophet. Four or five years ago, he was saying, "This is bad. This is not good." A year or so on the news, they had somebody from WHO and somebody from the CDC, and they quoted Osterholm and Osterholm. They said, "You know, two years ago we thought this guy was crazy. Now we look to him as being the prophet that he was on target a number of years ago."
 
 [01:03:33] Art Bell:  
 Well, for the CDC to quote it as the biggest threat to mankind, I guess in history, that's just an amazing statement to make.
@@ -1595,10 +1595,10 @@ All right, caller.
 And just further with that, I just you know you can look at the risks and just common flu, hand washing. Obviously, we you know and take a breath when somebody coughs or does something around you. You know, looking just through obscure different remedies, what I've been able to find is that avian seems to grow rapidly in the intestine and possible ways of mitigating the cytokine storm or the continuation of the viral growth in the body would be acidophilus, or I came across a DoD paper where they were looking at Maitake mushrooms as a possible and beta glucan is another, you know, all these fringe kind of treatments. But for example, the DoD they've they put some serious money into Maitake mushrooms and certain enzymes, which may possibly mitigate the.
 
 [02:10:18] Art Bell:  
-Okay, well, I have to hold it there, doctor. Had you heard anything at all about any of those as mitigating the? No,
+Okay, well, I have to hold it there, doctor. Had you heard anything at all about any of those as mitigating the, the virus?
 
 [02:10:25] Gary C. Ridenour:  
-I haven't heard the. I always have. I put a lot of things to the my acid test, which is if something, let's say, like mushrooms, really work, then some multi million dollar manufacturer would be making mushroom tablets right now.
+No, I haven't heard the. I always have. I put a lot of things to the my acid test, which is if something, let's say, like mushrooms, really work, then some multi million dollar manufacturer would be making mushroom tablets right now.
 
 [02:10:42] Art Bell:  
 Sure,
@@ -1793,10 +1793,16 @@ I just wanted to ask real quick. We're talking about viruses here, and the doc h
 No. I think that was bird. Bird.
 
 [02:23:19] Caller 25 (Brian):  
-No, it was eight. That was eight. Yeah, and I'm just wondering how does that work then with like frozen blood and needles? Obviously, amongst drug users, aren't kept at that high of a temperature? So good
+No, it was AIDS.
+
+[02:23:20] Art Bell:  
+No, that was AIDS.
+
+[02:23:21] Caller 25 (Brian):  
+Yeah, and I'm just wondering how does that work then with like frozen blood and needles? Obviously, amongst drug users, aren't kept at that high of a temperature? So-
 
 [02:23:30] Art Bell:  
-Point.
+Good point.
 
 [02:23:31] Gary C. Ridenour:  
 Yeah, that's a good point. The and I'm not sure how I how to answer that one. That we do drug users sometimes the virus is actually in the needle and they'll inject and hand the needle to someone else who will draw something in into the needle and then inject themselves and there's not too much of a temperature drop with it. The back today, our blood is pretty well screened and everything, and I think I'm not sure if freezing. I'm pretty sure freezing does kill it, and a lot of our cases at the very beginning were confusing because people were actually living a double life and would come up HIV positive, and then claim it was from a blood transfusion when it actually wasn't. Sure. So that's kind of a smoky one. I'm sorry I couldn't give you a very good answer on that one.

@@ -244,7 +244,13 @@ As you know, in addition to interviewing Joe Firmage tomorrow night, next week, 
 That's correct, and so the emergence of NIDS in a more outward position, I think, is significant and reflects some internal changes.
 
 [00:29:13] Art Bell:  
-Let me stop you for one second. All right. Since I'm going to have Joe Firmage on tomorrow night, and since I'm going to have Robert Bigelow on next week, they are the two biggest money figures in this. There's no question about it in this field, right?
+Let me stop you for one second.
+
+[00:29:14] Stephen Bassett:  
+Mm-hmm.
+
+[00:29:15] Art Bell:  
+All right. Since I'm going to have Joe Firmage on tomorrow night, and since I'm going to have Robert Bigelow on next week, they are the two biggest money figures in this. There's no question about it in this field, right?
 
 [00:29:28] Stephen Bassett:  
 Yeah.
@@ -689,7 +695,7 @@ But not everyone who commits murder serves a life sentence.
 That's right. They don't.
 
 [01:20:21] Drew Ross:  
-A lot of them get out, and how do they get out? What are they like? What have we done to them during the time that they've been in prison? I mean, I have to say that one of the things that prison, as it is, does what it does now when it's a long sentence is it involves time. It involves the person grows older, and we know statistically that as these are usually men that as these men age, they are less likely to commit a violent crime. But in terms of what they've been exposed to in prison, in terms of what the feel of that place is what they've been trained to do. The way that they've been trained to survive. What have we done in that regard? And spend some time in a prison or jail, and it's a chilling place.
+A lot of them get out, and how do they get out? What are they like? What have we done to them during the time that they've been in prison? I mean, I have to say that one of the things that prison, as it is, does what it does now when it's a long sentence is it involves time. It involves the person grows older, and we know statistically that as these are usually men that as these men age, they are less likely to commit a violent crime. But in terms of what they've been exposed to in prison, in terms of what the feel of that place is what they've been trained to do. The way that they've been trained to survive. What have we done in that regard? And spend some time in a prison or jail, and it's a chilling place in terms of those issues.
 
 [01:21:11] Art Bell:  
 Okay. What, for example, is Charlie Manson going to learn in jail that we should be worried about?
@@ -737,10 +743,10 @@ Right.
 And how the hell would you change that? I don't see how you would change it.
 
 [01:23:31] Drew Ross:  
-Well, we could get into a lot of details there. Part of it is having is the problem of numbers that we're sentencing so many people that we overwhelm our systems. Part of it is also the physical design of the places. A lot of these places have been built a long time ago, built not to house as many people as they have. We've also got a strange system now where we, on the one hand, we have this very punitive model that I'm talking about, and on the other hand, we've had generations of prison civil rights attorneys litigating for weird rights that wind up making it possible for these people to be violent again. Weird rights of where they're able to go and what they're able to do and whether they're able to have television, have things in their jail that they can use in their cell that they can use as weapons. We've got this weird mix of a real punitive thing on the one hand and then so-called prison rights on the other hand that actually make it more possible.
+Well, we could get into a lot of details there. Part of it is having is the problem of numbers that we're sentencing so many people that we overwhelm our systems. Part of it is also the physical design of the places. A lot of these places have been built a long time ago, built not to house as many people as they have. We've also got a strange system now where we, on the one hand, we have this very punitive model that I'm talking about, and on the other hand, we've had generations of prison civil rights attorneys litigating for weird rights that wind up making it possible for these people to be violent again. Weird rights of where they're able to go and what they're able to do and whether they're able to have television, have things in their jail that they can use in their cell that they can use as weapons. We've got this weird mix of a real punitive thing on the one hand and then so-called prison rights on the other hand that actually make it more possible for them to-
 
-[01:24:29] Art Bell:  
-We've got people arranging crimes from the inside,
+[01:24:27] Art Bell:  
+Yeah, we got people actually- Yeah, that's right. We've got people arranging crimes from the inside,
 
 [01:24:33] Drew Ross:  
 Right.

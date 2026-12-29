@@ -359,10 +359,10 @@ Yes.
 Our perception, okay, of what media tells us, is skewed. In that, we cannot find a common thread through what all of them are trying to portray. There's a bunch of different media groups that basically put off what they want to hear. What I'm driving at, I suppose, is who, at this point in our evolutionary state, are we supposed to be listening to?
 
 [00:29:57] Art Bell:  
-Huh. Ah. It's a good question. And I think there's only one answer to it, one that I've settled on anyway, and that is that you don't listen to any single source. Period. My recommendation is that you get a shortwave radio. My recommendation is that you spend a lot of time on the internet, and about the only way you can hope to cut through the various media biases is to flood yourself with information and then be your own filter. Be your own filter. Decide for yourself what is true and what's BS. You've got to be your own BS filter. East of the Rockies, you're on the air.
+Huh. Ah. It's a good question. And I think there's only one answer to it, one that I've settled on anyway, and that is that you don't listen to any single source. Period. My recommendation is that you get a shortwave radio. My recommendation is that you spend a lot of time on the internet, and about the only way you can hope to cut through the various media biases is to flood yourself with information and then be your own filter. Be your own filter. Decide for yourself what is true and what's BS. You've got to be your own BS filter. East of the Rockies, you're on the air. Hi.
 
 [00:30:42] Caller 5 (Michael):  
-Hi. Hi. This is Michael in Norfolk, Virginia.
+Hi. This is Michael in Norfolk, Virginia.
 
 [00:30:44] Art Bell:  
 Hey, Michael.

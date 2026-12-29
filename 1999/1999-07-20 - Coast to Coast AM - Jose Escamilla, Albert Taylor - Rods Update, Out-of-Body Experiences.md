@@ -952,7 +952,7 @@ You mean cheating if you are like a married person?
 Well, yeah.
 
 [01:32:14] Albert Taylor:  
-I know that's a judgment call.
+You know, that's a judgment call.
 
 [01:32:20] Art Bell:  
 But anyway, the fact of the matter is we've never really talked a lot about this.

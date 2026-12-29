@@ -897,7 +897,13 @@ And got the hell out of that deal.
 Did you when you filed for divorce? I'm assuming you filed.
 
 [00:51:13] Caller 12:  
-No, no, she did. She couldn't stand me either. Oh, but here's the deal: they took us to the home planet.
+No, no, she did. She couldn't stand me either.
+
+[00:51:18] Art Bell:  
+Oh.
+
+[00:51:18] Caller 12:  
+But here's the deal: they took us to the home planet.
 
 [00:51:22] Art Bell:  
 What do you mean they?
@@ -1209,7 +1215,7 @@ Tragically,
 Yes,
 
 [01:04:13] Caller 16:  
-I'm starting to think that the government has a connection to it. When it comes to, you know, their experiments with mind control and things. I know that might sound a little strange, but I got this strange feeling.
+I'm starting to think that the government has a connection to it. When it comes to, you know, their experiments with mind control and things. I know that might sound a little strange, but I got this strange feeling when I-
 
 [01:04:28] Art Bell:  
 Sounds a little conspiratorial, to be honest, but you know what? I you can't rule it out. It's so weird that you really can't, at this point, rule anything out.
@@ -2616,7 +2622,7 @@ Okay, the good news is I have a calling, very much like St. Thomas Aquinas had, 
 I see. Okay.
 
 [02:03:12] Caller 32 (Steve):  
-I was born. I was a twin, born six days after D-Day. I think that's important. The whole world was playing like mad for that D-Day invasion, and I was born six days after D-Day. And what I wanted to be when I was about two and a half, three years old, my mother was reading the Pied Piper of Hamelin. You know that story?
+I was born. I was a twin, born six days after D-Day. I think that's important. I think the whole world was playing like mad for that D-Day invasion, and I was born six days after D-Day. And what I wanted to be when I was about two and a half, three years old, my mother was reading the Pied Piper of Hamelin. You know that story?
 
 [02:03:35] Art Bell:  
 I do. I do.

@@ -362,10 +362,10 @@ That's all I can do. What we need is somebody who was outside.
 Yeah.
 
 [00:36:07] Art Bell:  
-All right. Thank you. That's somebody here in my valley. And by God, I remember that now. And it's just one of those things that you sort of you said to yourself, "What the hell was that? It's way too cold to be lightning. We don't have any storms in the area. So what was that? I remember. I'm glad he mentioned that. Anybody else see it? And did anybody was anybody outside to see it? It may have been something that reentered above us. Or, who knows? But yes, my gosh, I remember now. Now that he mentions it, East of the Rockies, you're on the air.
+All right. Thank you. That's somebody here in my valley. And by God, I remember that now. And it's just one of those things that you sort of you said to yourself, "What the hell was that? It's way too cold to be lightning. We don't have any storms in the area. So what was that? I remember. I'm glad he mentioned that. Anybody else see it? And did anybody was anybody outside to see it? It may have been something that reentered above us. Or, who knows? But yes, my gosh, I remember now. Now that he mentions it, East of the Rockies, you're on the air. Hi.
 
 [00:36:50] Caller 5:  
-Hi. Good morning, Art.
+Good morning, Art.
 
 [00:36:51] Art Bell:  
 Good morning to you.
@@ -2482,10 +2482,16 @@ All right. Good enough. Thank you very much. There you have it, folks. That was 
 Good morning, everybody, and this is Al Stewart's year of the cat. For some reason, it has a lot of meaning for me. I haven't quite nailed it down, but this song means a lot to me. That is to say, besides the fact that I love saxophone so much. All right, open lines directly ahead. Anything you want to talk about, Farragut?
 
 [02:16:33] Art Bell:  
-All right, it's back to open lines now. Anything goes. First-time caller line, you're on the air.
+All right, it's back to open lines now. Anything goes. First-time caller line, you're on the air. Hi.
 
 [02:16:39] Caller 29:  
-Hi. Hi, Art. Hello. How you doing?
+Hi, Art.
+
+[02:16:40] Art Bell:  
+Hello.
+
+[02:16:41] Caller 29:  
+How you doing?
 
 [02:16:41] Art Bell:  
 I'm doing okay, sir. Where are you?

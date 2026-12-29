@@ -1325,7 +1325,7 @@ Right.
 How would you get the? What would it take to get the station propelled toward the moon in a cruise condition? So you would be cruising for I don't know two and a half three days, however long it took to get to the moon, and then cruise for a while around the moon, just a few miles above it. You said, and then back to Earth again.
 
 [02:13:54] Gene Meyers:  
-Well, what you'd want to do is you'd have actually the shuttle engines, the engines that are on the base of the shuttle. That same type of engine would be attached to the ring at four or eight locations around the ring, and then at least one or two more in that central column. And those all be sort of computer controlled, and they would fire the ring as it was rotating. And you'd want to have a slow motion as possible, you know, to get started, because you wouldn't want to stress the connections and even the passes.
+Well, what you'd want to do is you'd have actually the shuttle engines, the engines that are on the base of the shuttle. That same type of engine would be attached to the ring at four or eight locations around the ring, and then at least one or two more in that central column. And those all be sort of computer controlled, and they would fire the ring as it was rotating. And you'd want to have as slow a motion as possible, you know, to get started, because you wouldn't want to stress the connections and even the passengers.
 
 [02:14:29] Art Bell:  
 So you would build velocity very slowly.

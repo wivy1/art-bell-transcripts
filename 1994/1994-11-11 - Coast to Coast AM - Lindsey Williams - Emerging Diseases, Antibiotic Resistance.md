@@ -18,7 +18,7 @@ I'm right here, and thank you so much for letting me be with you tonight.
 Glad- glad to have you. Lindsey is out in the boondocks somewhere in rural Arizona on a cellular telephone. Is that about right?
 
 [00:02:21] Lindsey Williams:  
-Yes, thought because when we finally do get home, sometimes we like some privacy.
+Yes, Art, because when we finally do get home, sometimes we like some privacy.
 
 [00:02:25] Art Bell:  
 I do understand. Believe me, Lindsey. Why are you- why were- what got you interested in all of this?
@@ -816,7 +816,13 @@ Huh. What would you do about premenstrual syndrome?
 PMS. Yeah, that's a good question. Actually, that's a big problem in society, Lindsey. PMS really is. Any comments on it?
 
 [01:11:14] Lindsey Williams:  
-There- comments on it? There again, if I commented, I'm sure as a listener would like me to. I would be diagnosing, and you must understand that as an author only, I have centered most all of my attention on the new microbial mutations resident on particular ailments of a person's body.
+There- comments on it? There again, if I commented, I'm sure as a listener would like me to. I would be diagnosing, and you must understand that as an author only, I have centered most all of my attention on the new microbial mutations rather than on particular-
+
+[01:11:32] Art Bell:  
+Ailments.
+
+[01:11:33] Lindsey Williams:  
+Ailments of a person's body.
 
 [01:11:34] Art Bell:  
 All right. While we're on that subject, then I'll turn you from that and turn you toward the new bug that ate my face. This awful strep thing. What's going on with that, Lindsey?
@@ -836,7 +842,7 @@ Ah, that's it. I have this feeling they're lying to us about this stuff. It just
 [01:12:17] Lindsey Williams:  
 Well, yes, and of course, let me read two articles that I just pulled out here, just briefly tell you what they said. The first article that ever came out on that was June the 10th, 1994, and it was oh, let's see, I guess it was a day prior to that. No, the New York Times first article ever came out with it, and they announced it on September the 8th, 1994, and they said that the flesh-eating disease virus. The very following day, or just a few days later, they came out with another report and said it's a bacteria. Then they came out later, after they had time to grow some cultures, and said that it's a bacteria that contains a virus.
 
-Now the truth of the matter is, it's a microbial mutation. It has been around. They're exactly right. It's been around for hundreds of years, known, but when it mutates from one form to another and becomes a literal new disease of which they've never grown a culture before, then they have to think up a new name for it. And in the case of the plague eating disease, they said, "Sure, antibiotics will cure it." And I immediately called a doctor friend of mine in Vero Beach, Florida, and I said, "Well, will antibiotics take care of it?" He said, "Sure." I said, "How long does it take an antibiotic to take effect?" Always said 24 to 48 hours. He said, "That's where the problem is." He said, "Within 12 hours, you can be dead with a flesh-eating disease because it eats one inch per hour." So, what good does the antibiotic do?
+Now the truth of the matter is, it's a microbial mutation. It has been around. They're exactly right. It's been around for hundreds of years, known, but when it mutates from one form to another and becomes a literal new disease of which they've never grown a culture before, then they have to think up a new name for it. And in the case of the flesh-eating disease, they said, "Sure, antibiotics will cure it." And I immediately called a doctor friend of mine in Vero Beach, Florida, and I said, "Well, will antibiotics take care of it?" He said, "Sure." I said, "How long does it take an antibiotic to take effect?" Always said 24 to 48 hours. He said, "That's where the problem is." He said, "Within 12 hours, you can be dead with a flesh-eating disease because it eats one inch per hour." So, what good does the antibiotic do?
 
 [01:13:49] Art Bell:  
 Now, could that, whatever it is, mutate to the degree that an antibiotic would not be affected- effective in 24 hours or 100?
@@ -1221,7 +1227,7 @@ Mister Lindsey. I come from Connecticut originally, and of course, the big story
 Yes, I have heard a lot of reports about it.
 
 [01:39:13] Caller 10 (Doc):  
-What- What are your thoughts about the septic in general?
+What- What are your thoughts about the subject in general?
 
 [01:39:17] Lindsey Williams:  
 The Lyme disease was one of the diseases listed in the Laboratory Medicine Magazine of the American Society of Clinical Pathologists in the November 1994 edition, and they actually talk about it being one of the possible mutations from an old form of something that existed many years ago, but now, of course, is much more aggressive. And they actually talk about this in the magazine.

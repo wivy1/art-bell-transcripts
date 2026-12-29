@@ -686,10 +686,10 @@ Made it again, Mark, from West Allis, Wisconsin.
 Hi, Mark.
 
 [00:33:26] Caller 8 (Mark):  
-Hi, Art. Fifth time caller, and I'd like to thank WTMJ 620 AM for having your show on,
+Hi, Art. Fifth time caller, and I'd like to thank WTMJ 620 AM for having your show on, buddy.
 
 [00:33:34] Art Bell:  
-buddy. Gotta be in Milwaukee, yes, sir.
+That'd be in Milwaukee, yes, sir.
 
 [00:33:35] Caller 8 (Mark):  
 You betcha. I live in West Allis, eight ten miles away to the west, and we've been having some odd weather ourselves. It's been up here in the 80s and humid, and
@@ -2567,16 +2567,13 @@ I was hoping to connect a few dots. One being your experience in France, and ano
 I have not yet told Whitley about what happened in Paris.
 
 [02:46:55] Caller 17 (Michael):  
-What I'm getting to the
-
-[02:46:57] Art Bell:  
-Yeah,
+What I'm getting to, though, is-
 
 [02:46:57] Whitley Strieber:  
-I'm somewhat familiar with it from your website.
+Yeah, but I'm somewhat familiar with it from your website, Art.
 
 [02:47:00] Art Bell:  
-Oh, all right. Oh, really? Okay.
+All right. Oh, really? Okay.
 
 [02:47:01] Caller 17 (Michael):  
 In relation, and the other dot being that the subject of time, we have a kind of a hard time dealing with the idea of infinity. But it's pretty simply, you know, got to be the way it is because there can be nothing before or after something that always is. And time being just our perception of our shadow of a shadow moving, and the planet, the sun causing that. When what you experienced in France of being outside the body or disconnected from the ego that maintains the body, is what we would experience if we were like born somewhere outside the orb of the sun rising and setting, which would make it always now, and every moment of consciousness would be always now. Therefore, everything that occurs, what we think is occurring in time, is always occurring right now. Therefore, we have access to that perception of everything that has been or will be in the time paradigm, but it's actually here now, and that consciousness is just defined. Dimensions are only defined by the body's chemistry at the moment.

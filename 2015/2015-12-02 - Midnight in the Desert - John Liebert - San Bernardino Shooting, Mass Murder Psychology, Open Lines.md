@@ -272,7 +272,13 @@ Have the police.
 All right, that's the argument all over again. And I'll take it and not say you're wrong. I'll not say you're wrong. Look what's going on in Chicago. Chicago is a you really can't get a gun permit kind of place, right? Just like San Bernardino, pretty much same way, right? You want a permit to carry in San Bernardino, you better be-I don't know-a celebrity or have a lot of money or really have a serious reason to want to carry a gun. Look what's going on in Chicago again! Number of-it's just-it's crazy. So I understand the argument, folks. Bend, Oregon, you're on the air.
 
 [00:41:07] Caller 4:  
-Hello. Hi. Hi, Art. Art, this is a terrible day.
+Hello.
+
+[00:41:08] Art Bell:  
+Hi.
+
+[00:41:09] Caller 4:  
+Hi, Art. Art, this is a terrible day.
 
 [00:41:13] Art Bell:  
 Yeah, it is.
@@ -1481,10 +1487,10 @@ Ah, that's a little bit sociopathic and not psychotic, and it's the sociopaths t
 Sociopaths, they make the best leaders, huh? Well, okay.
 
 [02:02:27] Caller 13:  
-All right. Anyways, thanks for having me on, Art. There's a whole lot to talk about, but I don't want to. I don't want to take on the air. Just really sorry
+All right. Anyways, thanks for having me on, Art. There's a whole lot to talk about, but I don't want to. I don't want to take on the air. Just really sorry about what happened.
 
-[02:02:34] Art Bell:  
-About what happened. No, leave me. Leave me with that, sir. Sociopaths make the best leaders. I'll accept that. I'll accept the fact that you said that. Let's go to North Day down south in Florida. I think. Hi.
+[02:02:33] Art Bell:  
+No, leave me. Leave me with that, sir. Sociopaths make the best leaders. I'll accept that. I'll accept the fact that you said that. Let's go to North Day down south in Florida. I think. Hi.
 
 [02:02:52] Caller 14:  
 Hello. Hello.

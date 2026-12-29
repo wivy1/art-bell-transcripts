@@ -252,7 +252,13 @@ Hello.
 Yes, hello, Richard.
 
 [00:36:59] Caller 7 (Richard):  
-Oh, hey, Art. How are you doing? Great show last night. I just wanted to call you up and thank you for having that lady on the air. You've got to have her on the air more and have her tell more of those stories, like that pancreas.
+Oh, hey, Art. How are you doing?
+
+[00:37:00] Art Bell:  
+All right.
+
+[00:37:00] Caller 7 (Richard):  
+Great show last night. I just wanted to call you up and thank you for having that lady on the air. You've got to have her on the air more and have her tell more of those stories, like that pancreas.
 
 [00:37:09] Art Bell:  
 Amazing lady, yeah.

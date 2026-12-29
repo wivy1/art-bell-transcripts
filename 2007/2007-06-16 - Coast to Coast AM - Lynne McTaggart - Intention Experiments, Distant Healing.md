@@ -443,22 +443,16 @@ Turn the radio off.
 That's right.
 
 [00:33:42] Caller 7:  
-Okay.
-
-[00:33:43] Art Bell:  
-Somebody's got to be on the air.
-
-[00:33:45] Caller 7:  
-All right.
+Okay. All right.
 
 [00:33:46] Art Bell:  
 Okay.
 
 [00:33:47] Caller 7:  
-Am I on the air?
+Am I-
 
 [00:33:48] Art Bell:  
-Yes.
+On the air? Yes.
 
 [00:33:50] Caller 7:  
 Okay. I just wanted to let you know that guy J.C. was definitely not speaking the truth. Of course, I'm sure everybody knows that. But I was going to say, if anybody wanted to know the truth about the bees, about the wars, wait.

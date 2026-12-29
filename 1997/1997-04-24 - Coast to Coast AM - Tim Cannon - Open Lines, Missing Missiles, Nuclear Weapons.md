@@ -1699,7 +1699,7 @@ How you doing, Art?
 Okay.
 
 [01:15:34] Caller 25:  
-I'm from New Orleans, WSB.
+Calling from New Orleans, WSMB 1350.
 
 [01:15:35] Art Bell:  
 Yes, sir.

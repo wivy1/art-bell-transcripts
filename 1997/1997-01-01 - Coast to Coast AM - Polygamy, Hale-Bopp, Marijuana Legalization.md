@@ -4102,7 +4102,7 @@ Nothing spectacular, except that a couple times I had, like, I had a dream that 
 Yeah.
 
 [02:32:47] Caller 49 (Chris):  
-Because in about two or three months, it'll probably happen. Not frequent, very much. And he was there, and when it happened, I had the deja vu experience, and I said, "Hey, remember when I told you this a couple months ago?" And he said, "Hey, you're right." So I kind of think maybe people are able to see a little bit into their future.
+Because in about two or three months, it'll probably happen. Frequent, very much. And he was there, and when it happened, I had the deja vu experience, and I said, "Hey, remember when I told you this a couple months ago?" And he said, "Hey, you're right." So I kind of think maybe people are able to see a little bit into their future.
 
 [02:33:08] Art Bell:  
 So is it going to rain six-legged frogs or what?

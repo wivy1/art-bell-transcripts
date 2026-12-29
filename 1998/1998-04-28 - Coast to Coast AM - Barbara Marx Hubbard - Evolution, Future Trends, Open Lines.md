@@ -647,7 +647,13 @@ He is a remote viewer, and his nickname is Doctor Doom.
 Oh.
 
 [01:01:35] Art Bell:  
-And he finishes. Then let's see if she's still Miss Sunshine. Oh. But then here comes another one. Art, this is good stuff. Barbara Marx Hubbard is a very special woman. She's the daughter of, is it Lowe's Marx?
+And he finishes. Then let's see if she's still Miss Sunshine.
+
+[01:01:42] Barbara Marx Hubbard:  
+Oh!
+
+[01:01:43] Art Bell:  
+But then here comes another one. Art, this is good stuff. Barbara Marx Hubbard is a very special woman. She's the daughter of, is it Lowe's Marx?
 
 [01:01:52] Barbara Marx Hubbard:  
 Louis Marx.

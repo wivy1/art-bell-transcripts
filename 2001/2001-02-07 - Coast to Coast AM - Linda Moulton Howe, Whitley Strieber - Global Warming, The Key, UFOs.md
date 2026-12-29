@@ -1145,10 +1145,22 @@ We've been praying for you and your family, and I'm glad-
 Well, obviously, prayers work.
 
 [01:56:25] Caller 8:  
-Yeah, they do. Whitley, I wanted to ask you a couple questions. First of all, have you ever read any of the books of Kyle Griffith? Because what you're saying, the your visitor told you, sound remarkably like the writings of Kyle Griffith. I'll give you a couple points where that you seem to say he wrote a book, a supposedly channeled book called War in Heaven. And one of the things, of, I don't even know what to call it. But it's basically supposedly the truth about the other world. And one thing he says is souls are natural. They're actually physical objects, but in a higher dimension. They're kind of like they're almost the same as our physical bodies, but they're the extension of those into a higher dimension. Also, he says there are evil entities that capture souls and actually eat the souls. And that relates to the thing I've often heard Art talk about that when you die, don't go towards the light. The light's a trick. The light is what the evil entities put out. Okay. Kind of as bait.
+Yeah, they do. Whitley, I wanted to ask you a couple questions. First of all, have you ever read any of the books of Kyle Griffith? Because what you're saying, the your visitor told you, sound remarkably like the writings of Kyle Griffith. I'll give you a couple points where that you seem to say he wrote a book, a supposedly channeled book called War in Heaven. And one of the things, of, I don't even know what to call it. But it's basically supposedly the truth about the other world. And one thing he says is souls are natural. They're actually physical objects, but in a higher dimension. They're kind of like they're almost the same as our physical bodies, but they're the extension of those into a higher dimension. Also, he says there are evil entities that capture souls and actually eat the souls. And that relates to the thing I've often heard Art talk about that when you die, don't go towards the light. The light's a trick. The light is what the evil entities put out.
 
-[01:57:45] Art Bell:  
-Wait, don't say that Art said that. That's inaccurate. Art did not say that. Somebody that John Lear is acquainted with said that, and John Lear passed it on, and it's driven me batzoid ever since I heard it. Don't go to the light. Go to the darkness. It's a trick. But don't ever say Art said that because Art didn't. I guess there are some similarities, though, Whitley.
+[01:57:42] Art Bell:  
+Okay.
+
+[01:57:42] Caller 8:  
+Kind of as bait to, um-
+
+[01:57:46] Art Bell:  
+No, wait, wait, wait, wait, wait, wait.
+
+[01:57:47] Caller 8:  
+To attract the loose soul.
+
+[01:57:48] Art Bell:  
+Yes, right. Wait, uh, don't, uh, don't say that Art said that. That's inaccurate. Art did not say that. Somebody that John Lear is acquainted with said that, and John Lear passed it on, and it's driven me batzoid ever since I heard it. Don't go to the light. Go to the darkness. It's a trick. But don't ever say Art said that because Art didn't. I guess there are some similarities, though, Whitley.
 
 [01:58:15] Whitley Strieber:  
 Yeah, I guess I didn't think anything. There was anything in The Key about souls being eaten, but

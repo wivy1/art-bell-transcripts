@@ -866,7 +866,7 @@ Yes, it doesn't surprise me to hear that figure.
 Were I to ask you the same question, how would you answer with regard to Great Britain?
 
 [00:46:34] Sean Manchester:  
-Well, Britain, like America, it was once a Christian country and culture which aimed to protect the young and vulnerable from depraved practices and satanic influences. Regrettably, that is no longer the case. Particularly here in the United Kingdom, recent polls that have been published indicate that those who subscribe to the darker cult and alternative belief systems, which include Satanism, diabolism, necromancy, now far outnumber Christians in our country.
+Well, Britain, like America, it was once a Christian country and culture which aimed to protect the young and vulnerable from depraved practices and satanic influences. Regrettably, that is no longer the case. Particularly here in the United Kingdom, recent polls that have been published indicate that those who subscribe to the dark occult and alternative belief systems, which include Satanism, diabolism, necromancy, now far outnumber Christians in our country.
 
 [00:47:10] Art Bell:  
 What?

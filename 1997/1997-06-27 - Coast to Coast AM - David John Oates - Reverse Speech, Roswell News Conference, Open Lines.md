@@ -2463,10 +2463,10 @@ Oh, you bet I did. Okay. It was considered a major sighting, Al. Thank you.
 You bet. Take care.
 
 [02:50:16] Art Bell:  
-Yes, again and again, Las Vegas, Phoenix, you name it. Millions of Americans have seen things like I have seen, like the people of Las Vegas have seen, like the people of Phoenix have seen, and the people of Roswell, and so many other cities. And if you wish to ignore evidence like that in Mexico, where there have been collisions with UFOs, damaging aircraft, near misses, many, and objects so frequently seen that the Mexican public nearly dismisses them as normal, if you can dismiss that with invective and name calling, then go right ahead. But I think increasingly large numbers of people are not going to be so easily influenced by disinformation. West of the Rockies. You're on the air.
+Yes, again and again, Las Vegas, Phoenix, you name it. Millions of Americans have seen things like I have seen, like the people of Las Vegas have seen, like the people of Phoenix have seen, and the people of Roswell, and so many other cities. And if you wish to ignore evidence like that in Mexico, where there have been collisions with UFOs, damaging aircraft, near misses, many, and objects so frequently seen that the Mexican public nearly dismisses them as normal, if you can dismiss that with invective and name calling, then go right ahead. But I think increasingly large numbers of people are not going to be so easily influenced by disinformation. West of the Rockies. You're on the air. Hi.
 
-[02:51:16] Caller 10 (Jim):  
-Hi. Hi, David John Oates. That particular one where he says "sell the battle" or "sell the babble." I think it was battle.
+[02:51:17] Caller 10 (Jim):  
+Hi, uh, about John Oates, that particular one where he says "sell the battle" or "sell the babble." I think it was battle.
 
 [02:51:23] Art Bell:  
 I think it was babble.

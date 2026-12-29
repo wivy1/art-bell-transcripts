@@ -1582,7 +1582,7 @@ All right, let's ask that specific question. What are these Golden Age cities, L
 [01:38:47] Lori Toye:  
 Okay, I'll be real specific. They are specific outlined areas on the planet. They are 400 miles across and 250 miles In elevation, they are formed on the basis of sacred geometry, and we haven't even spoken about sacred geometry. But they spin in a clockwise motion to take energy in, and in a counterclockwise motion to take energy out.
 
-Now, vortexian energy is a real fascinating energy to be in, and I haven't done a complete comprehensive study on it, but I have had experiences of being in several of the different vortices as given in this prophecy. And you really have to go and experience them yourself.
+Now, vortexian energy is a real fascinating energy to be in, and I haven't done a complete comprehensive study on it, but I have had experiences of being in several of the different vortexes as given in this prophecy. And you really have to go and experience them yourself.
 
 But what I've noticed is that the energy is always very, very high when you're in one. A lot of times, people will hear a real high-pitched ring.
 

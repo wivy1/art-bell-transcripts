@@ -545,7 +545,7 @@ Their function. Well, let me give you a very simple example. Look, if I go into 
 Yes,
 
 [00:50:09] Malachi Martin:  
-There usually are 10 people there, and it's that's me, Malachi. How do you know there are 10 people there? I'd point to 10 bodies. You know, I count them. But demons have no bodies. So how do you how do you how do you determine how many there are there?
+There usually are 10 people there, and if you said to me, "Malachi, how do you know there are 10 people there?" I'd point to 10 bodies. You know, I count them. But demons have no bodies. So how do you how do you how do you determine how many there are there?
 
 [00:50:22] Art Bell:  
 Precisely.
@@ -2840,16 +2840,34 @@ Hi, Dan.
 Yes, Dan.
 
 [03:09:59] Caller 12 (Dan):  
-I've been listening to your show tonight. I'm really nervous. This is like quite an opportunity. I'm quite young. I'm 21. Oh, Dan. I'm a little bit nervous. Well, well, first of all, could you repeat your address?
+I've been listening to your show tonight. I'm really nervous. This is like quite an opportunity. I'm quite young. I'm 21.
+
+[03:10:10] Malachi Martin:  
+Oh, Dan, don't be nervous.
+
+[03:10:10] Caller 12 (Dan):  
+Um... Well, um, well, first of all, could you repeat your address?
 
 [03:10:17] Malachi Martin:  
 Okay. Good question. Two one seven, two hundred seventeen. In other words, Huh. East sixty sixth Street, six six, New York, New York, one zero zero two one.
 
 [03:10:33] Caller 12 (Dan):  
-All right. Well, what you said earlier about like the trees getting old and like new saplings growing. Mhm. Like right before you said that, that that like telepathically crossed my mind. It was really, it was really weird. Mhm.
+All right. Well, what you said earlier about like the trees getting old and like new saplings growing.
 
-[03:10:48] Malachi Martin:  
-I understand what you're saying. I understand you, Dan. I'm with you.
+[03:10:39] Malachi Martin:  
+Mhm.
+
+[03:10:40] Caller 12 (Dan):  
+Like right before you said that, that-
+
+[03:10:43] Malachi Martin:  
+Mhm.
+
+[03:10:43] Caller 12 (Dan):  
+That like telepathically crossed my mind. It was really, it was really weird.
+
+[03:10:47] Malachi Martin:  
+Mhm. I understand what you're saying. I understand you, Dan. I'm with you.
 
 [03:10:52] Caller 12 (Dan):  
 All right. So, I just everyone out there listening, I don't want anybody to lose faith. Like what you're saying. I mean, I think there's a new wave underneath this quickening that I think it's like leading towards the creation of like a neo civilization or something.

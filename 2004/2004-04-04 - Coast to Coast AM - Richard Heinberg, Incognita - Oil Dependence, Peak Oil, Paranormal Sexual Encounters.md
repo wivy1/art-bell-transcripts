@@ -311,13 +311,25 @@ In person.
 And did they were they able to absorb what you were telling them?
 
 [00:30:45] Caller 3 (Art):  
-I'm going to go again and bring some more material. And yeah, I
+I'm going to go again
+
+[00:30:46] Art Bell:  
+Mm.
+
+[00:30:47] Caller 3 (Art):  
+And bring some more material. And yeah, I-
 
 [00:30:55] Art Bell:  
 Just say no to BPL.
 
 [00:30:57] Caller 3 (Art):  
-Yes, I'm trying to. In fact, I hold a net here in Sedalia, Missouri, on two meters. Nobody was doing it, so I just jumped in there and holding it.
+Yes, I'm trying to. In fact, I hold a net here in Sedalia, Missouri,
+
+[00:31:03] Art Bell:  
+Mm-hmm.
+
+[00:31:04] Caller 3 (Art):  
+On two meters. Nobody was doing it, so I just jumped in there and holding it.
 
 [00:31:13] Art Bell:  
 Well, good for you and congratulations on getting your ham license. A net, by the way, is a sort of a thing where amateur radio operators all sort of check in, and they're held for various purposes, emergency communications. They we drill, you know, for emergency communications. We hold drills, and by the way, emergency communications across America is exactly what's threatened by BPL-that horrid little noise you just heard. So, write to your Congressperson, your senator, and urge them to take a wait and see and study this kind of attitude before authorizing it across America. West of the Rockies, you're on the air.

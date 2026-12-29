@@ -938,7 +938,13 @@ All right, let me jump in here. Roswell is likely, and Gordon Cooper, who went o
 Well, I don't disagree with the process you're using to compare these things. The answer though comes in what is the probability number that you're using? In my opinion, the probability number for the explanation of Richard's anomalous photographic event as being constructed by some other civilization, I think the probability of that being the right explanation is very low. That is my personal opinion. I think the probability that the Roswell incident representing an extraterrestrial event is taking on the proportions of very high probability because of the accumulation of evidence over the years.
 
 [01:22:27] Richard C. Hoagland:  
-Yeah, but what-
+Yeah, but what Ed is saying-
+
+[01:22:28] Edgar Mitchell:  
+Wait, I'm not finished yet.
+
+[01:22:29] Richard C. Hoagland:  
+What Art is saying is-
 
 [01:22:30] Edgar Mitchell:  
 The probability of what Gordon Cooper presented as a valid piece of evidence, I can't evaluate it yet. Although I was just with Gordon and a number of the astronauts over the weekend, and we discussed these very things we're talking about.

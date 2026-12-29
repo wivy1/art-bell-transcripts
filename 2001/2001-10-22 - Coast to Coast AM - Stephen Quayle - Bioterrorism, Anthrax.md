@@ -95,7 +95,13 @@ They don't. And another thing they're keeping rather low key is particularly tho
 Mm-hmm. Well, I agree with you. There is a lot right now that we don't know about. Either they don't know, or they're not telling us, or perhaps a combination of both. It's hard to know. But the way this is developing is all wrong. The facts and the way it is developing do not add up at all. How could all of these postal workers have been infected in the way they have? If there were sealed letters, I you know I just don't buy that at all. Not at all. East of the Rockies, you're on the air.
 
 [00:20:28] Caller 3 (Mark):  
-Hello. Hello. Hi, this is Mark in KCMO 710 country.
+Hello.
+
+[00:20:29] Art Bell:  
+Hello.
+
+[00:20:29] Caller 3 (Mark):  
+Hi, this is Mark in KCMO 710 country.
 
 [00:20:32] Art Bell:  
 Kansas City, yes, sir.
@@ -1127,7 +1133,13 @@ We call everybody back. If it's a thousand calls, we call them back. If they wil
 Okay. Oh, we've got an alarm going off here. Wonderful. That's 1-800-424-7870. And I'll tell you what. All right. There we go. We've cleared it. So let's go to the phones and let's say hello, line one. You're on the air with Steve Quayle.
 
 [02:09:43] Caller 9 (Deborah):  
-Hello. Hello. Hi, this is Deborah from Memphis.
+Hello.
+
+[02:09:44] Art Bell:  
+Hello.
+
+[02:09:45] Caller 9 (Deborah):  
+Hi, this is Deborah from Memphis.
 
 [02:09:47] Art Bell:  
 Hello, Deborah. You're on the air with Steve Quayle.

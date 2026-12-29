@@ -97,10 +97,10 @@ And also by utilizing the media as a communications medium and a weapon, the mem
 No secret handshakes, right?
 
 [00:19:19] Caller 1:  
-No secret handshakes. By and large,
+No secret handshakes. By and large, you have to-
 
 [00:19:23] Art Bell:  
-Sorry, I had to ask. I'm sorry.
+I'm sorry, I had to ask. I'm sorry.
 
 [00:19:26] Caller 1:  
 No, it's okay. By and large, you just have to have a pretty thick skin. If you don't give as well as you get, and generally try to treat other anons the way you'd want to be treated, of course there are some anons who couldn't care less about that. But by and large, anons in the Anonymous hive mind tend to sink or swim based upon what they accomplish and how many people that they can convince to help them do something.
@@ -390,11 +390,8 @@ All right.
 [00:39:39] Caller 3:  
 Yeah.
 
-[00:39:40] Caller 3:  
-All right.
-
 [00:39:40] Art Bell:  
-Well, listen, I've got to go, but I really appreciate your call, and you can be, you can keep the honor with you that you were the first call ever from Chile.
+All right. Well, listen, I've got to go, but I really appreciate your call, and you can be, you can keep the honor with you that you were the first call ever from Chile.
 
 [00:39:51] Caller 3:  
 Oh, that's a great honor, Art. Thank you very much, and all the best to you and your show.
@@ -1557,16 +1554,19 @@ Well, it used to be that way, but I'm... now we live in this age of equality, in
 Well, but you guys always make more money.
 
 [01:31:24] Art Bell:  
-Well, see, that may not be true anymore. Honestly, Donna, in our day when we were young, yeah, true. But today, I'm telling you, there's a lot of gals that make way more than guys.
+Well, see, that may not be true anymore. Honestly,
+
+[01:31:27] Caller 14 (Donna):  
+Well, it's starting to change.
+
+[01:31:29] Art Bell:  
+Donna, in our day when we were young, yeah, true. But today, I'm telling you, there's a lot of gals that make way more than guys.
 
 [01:31:37] Caller 14 (Donna):  
 Yeah, that's true. That's very true. All right.
 
 [01:31:40] Art Bell:  
-Well, Donna, thank you very, very much for the call. It was a pleasure, and take care. All right, remember MITD55 is for overseas. Let's go to British Columbia. You are on the air. It's midnight.
-
-[01:31:58] Art Bell:  
-Hi.
+Well, Donna, thank you very, very much for the call. It was a pleasure, and take care. All right, remember MITD55 is for overseas. Let's go to British Columbia. You are on the air. It's midnight. Hi.
 
 [01:31:59] Caller 15 (David):  
 Hi, Art.
@@ -1749,10 +1749,22 @@ No scientists were on that. But like, I guess the planets has moved closer to th
 It would be.
 
 [01:36:18] Caller 16 (Kedor):  
-The science here is so far advanced. I guess, like.
+The science here is so far advanced.
+
+[01:36:20] Art Bell:  
+Uh-huh.
+
+[01:36:20] Caller 16 (Kedor):  
+I guess, like-
 
 [01:36:22] Art Bell:  
-Well, listen, in 2015, we've already got trouble with global warming.
+Well, if you, if you're-
+
+[01:36:22] Caller 16 (Kedor):  
+I don't know much.
+
+[01:36:23] Art Bell:  
+Well, we already- Listen, in 2015, we've already got trouble with global warming.
 
 [01:36:29] Caller 16 (Kedor):  
 2015 where you're at? No kidding.
@@ -1854,10 +1866,10 @@ Okay, well, all I can say is keep trying. You know, it is spectacular. And if yo
 You bet.
 
 [01:40:45] Art Bell:  
-All right, thank you very much for the call. Let's go to the time traveler line and say you are on the air.
+All right, thank you very much for the call. Let's go to the time traveler line and say you are on the air. Hello.
 
-[01:40:53] Caller 18 (Rich):  
-Hello. Hello?
+[01:40:56] Caller 18 (Rich):  
+Hello?
 
 [01:40:56] Art Bell:  
 Yes, hello.
@@ -2274,10 +2286,7 @@ All right. Well, joy aside, that's quite a story, my friend. Thank you so very m
 Good to hear you, Art. Thank you.
 
 [02:03:42] Art Bell:  
-Yeah, good one. Good one. All the way from Ireland. Wow! Can you imagine that? You're out there, you know, after a little altercation, so to speak, and you're chasing somebody, and you, of course, don't catch them, but you get a really good look, and you realize you're looking at yourself. Man, that is just plain freaky. I don't know what else to call it. Brandon on Skype, you're on the air.
-
-[02:04:12] Art Bell:  
-Hello.
+Yeah, good one. Good one. All the way from Ireland. Wow! Can you imagine that? You're out there, you know, after a little altercation, so to speak, and you're chasing somebody, and you, of course, don't catch them, but you get a really good look, and you realize you're looking at yourself. Man, that is just plain freaky. I don't know what else to call it. Brandon on Skype, you're on the air. Hello.
 
 [02:04:13] Caller 23 (Brandon):  
 Hi, Art. How are you?
@@ -2580,7 +2589,7 @@ Could it cause harm? Could there be something radioactive in it?
 Yeah, that'd be bad. There's absolutely no question about it. We're way short on time. I, you know, I don't know what happened to the show. It's what 11:40 Pacific now, and I just I don't know what's happened to the time. Hello, Brandon, you're on the air. Brandon, maybe not. Do I have it up? Yes, I do. Everything's right. Brandon's not there. Fine. We'll go to. Let me see. How about Scott? Scott, you're on Skype and you're on the air.
 
 [02:21:34] Caller 27 (Scott):  
-Hi, Art. Can you hear me? Okay.
+Hi, Art. Can you hear me okay?
 
 [02:21:35] Art Bell:  
 I hear you. Yes.
@@ -2745,7 +2754,7 @@ How are you? I'm so happy that you're back.
 Thank you.
 
 [02:27:53] Caller 29:  
-Sorry, I'm gonna fangirl it for a second, Roswells. Over the moon, you're back. A few quick comments. I know that you don't have a lot of time. There was a guy that used to live on the side of a mountain in Hawaii, and he used to take a drug that brought him inside a spaceship.
+Sorry, I'm gonna fangirl out for a second, Roswells. Over the moon, you're back. A few quick comments. I know that you don't have a lot of time. There was a guy that used to live on the side of a mountain in Hawaii, and he used to take a drug that brought him inside a spaceship.
 
 [02:28:10] Art Bell:  
 Yes.

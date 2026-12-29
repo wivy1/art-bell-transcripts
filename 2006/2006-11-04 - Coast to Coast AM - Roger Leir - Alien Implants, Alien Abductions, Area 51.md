@@ -878,7 +878,7 @@ Now four. This now would be the fifth. So we, before we do the surgery, we want 
 Really?
 
 [01:35:02] Roger Leir:  
-Then we used a radio frequency detector, and I wish you'd have been there because you know it has a small antenna. You could point this antenna in an isolated area because without any other interference from radio sources. You point this antenna to the second toe, and you get no reading at all. I mean, the numbers just spin on by. You point it to the fourth toe, and it spins on by. You point it to the third toe, and it locks on 30.0127.
+Then we used a radio frequency detector, and I wish you'd have been there because you know it has a small antenna. You could point this antenna in an isolated area because without any other interference from radio sources. You point this antenna to the second toe, and you get no reading at all. I mean, the numbers just spin on by. You point it to the fourth toe, and it spins on by. You point it to the third toe, and it locks on 30.012732.
 
 [01:35:38] Art Bell:  
 Wait a minute! Wait a minute! Wait a minute! Please start again.

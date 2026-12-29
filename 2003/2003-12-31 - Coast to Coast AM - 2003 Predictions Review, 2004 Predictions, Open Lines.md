@@ -2047,7 +2047,13 @@ Absolutely.
 Okay. All right. Well, or nevertheless, I'll put it down that we're headed for a depression in 2004. I certainly hope not. And as I did mention, the numbers from a national point of view would indicate the economy to be improving right now. I mean, credit where credit is due. It does seem to be improving. The jobless numbers are falling. If you believe the government statistics regarding all of this and the stock market, then things would seem to be on the mend at the moment. Wildcard line, you're on the air.
 
 [01:29:53] Caller 30:  
-Hello, Mister Bell. Hello. Hi. I have a prediction. I think we're going to get nailed with an asteroid.
+Hello, Mister Bell.
+
+[01:29:54] Art Bell:  
+Hello.
+
+[01:29:55] Caller 30:  
+Hi. I have a prediction. I think we're going to get nailed with an asteroid.
 
 [01:30:03] Art Bell:  
 Oh my! Yeah, asteroid hits Earth.

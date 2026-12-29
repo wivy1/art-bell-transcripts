@@ -2585,7 +2585,7 @@ Oh, Wildcard Jacks, Northwest Colorado.
 Yes, sir.
 
 [01:33:27] Caller 14:  
-And want to know if you know with all that electronic equipment and electromagnetism stuff, if you have or have considered using any of Stan Deyo's formulas or theories on gravitation or anything like that? Maybe diversify your effort a little bit.
+And want to know if you know with all that electronic equipment and elect- electromagnetic stuff, if you have or have considered using any of Stan Deyo's formulas or theories on gravitation or anything like that? Maybe diversify your effort a little bit.
 
 [01:33:46] Art Bell:  
 Well, he's using a massive rotating magnetic field, sir. Massive.

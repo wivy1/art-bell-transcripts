@@ -955,7 +955,13 @@ I understand.
 I'm sharing this because I think that people have gotten to a point where a good number of people can actually begin to think about what I'm talking about. If I can get a dialogue going, if I can get people to think about it, even what I've said about intention, what about peace, prayers, and war? If I can just get people to think about that, think about it, the rest will come. Now you were asking about drugs.
 
 [02:18:43] Art Bell:  
-That's right. Drugs, like for example, DMT and other similar drugs that produce very big mind altering events. Do you think they're keys to these other realities? Okay. These.
+That's right. Drugs, like for example, DMT and other similar drugs that produce very big mind altering events. Do you think they're keys to these other realities?
+
+[02:18:58] Starfire Tor:  
+Okay.
+
+[02:18:59] Art Bell:  
+These-
 
 [02:19:01] Starfire Tor:  
 I- well, okay. Personally, I want to say that I personally do not drink alcohol and I do not take mind-altering drugs.
@@ -982,10 +988,10 @@ Oh yes, I've listened to you for many years.
 All right.
 
 [02:20:29] Caller 6 (Chris):  
-One of the things I want to mention about the electromagnetic field is we got to go back to the Philadelphia experiment. Al Bielek, how they created that. Has she considered the timeline was broken at that time, which may have brought the Circuit City building up and back, and that might be something to do with the timeline shift? This is a person, Al Bielek, with the Philadelphia experiment that did claim that he created a time bubble, which might be affecting what she has experienced. Has she ever looked in that research or gone that way or even looked at the-
+One of the things I want to mention about the electromagnetic field is we got to go back to the Philadelphia experiment. Al Bielek, how they created that. Has she considered the timeline was broken at that time, which may have brought the Circuit City building up and back, and that might be something to do with the timeline shift? This is a person, Al Bielek, with the Philadelphia experiment that did claim that he created a time bubble, which might be affecting what she has experienced. Has she ever looked in that research or gone that way or even looked at the electromag-
 
 [02:21:02] Art Bell:  
-Right? I guess actually the question is: Do you think that something like all the Philadelphia experiment was an interesting story? Al Bielek told it. There are others who have told it. It was an electromagnetic experiment to make a ship disappear. I'm sure you know all about it. So could some of these things that you have described, these reality shift manifestations, perhaps be produced by some sort of machine and electromagnetic field?
+Right. I guess actually the question is, do you think that something like- well, the Philadelphia experiment was an interesting story. Al Bielek told it. There are others who have told it. It was an electromagnetic experiment to make a ship disappear. I'm sure you know all about it. So could some of these things that you have described, these reality shift manifestations, perhaps be produced by some sort of machine and electromagnetic field?
 
 [02:21:38] Starfire Tor:  
 Well, I'm sorry to disappoint Chris, but it is my opinion that the Philadelphia experiment never happened. That was a hoax. I'm not saying that electromagnetic testings of something else weren't done, but the Philadelphia experience, no, and it should not be used to explore time travel. Anyone who has latched into the Philadelphia experiment would simply, in my opinion, be a caution. So I'm sorry, but I can't discuss the Philadelphia experiment as if it's something that was real when I don't believe it was. And by the way, the ship, the Eldridge, research indicates that it was sold to I think Greece. I followed all the numbers, as have a few other researchers like myself. And let me tell you something: reality here. The government would not have let go of anything like a ship or even pieces of a ship to a foreign country if it were involved in such an outstanding, cutting-edge research like that. You know, that's part of the way that I- that-
@@ -1027,13 +1033,13 @@ Okay. Well, years and years and years of research, and I noticed that a lot of t
 That's yeah, it's very intriguing. Do you know that there are electromagnetic anomalies associated with tectonic movement?
 
 [02:24:17] Starfire Tor:  
-Oh yeah, oh definitely. Yeah, earthquake blasts.
+Oh yeah, oh definitely.
 
-[02:24:22] Art Bell:  
-The energy.
+[02:24:19] Art Bell:  
+So that sort of blasts us back to the last question.
 
-[02:24:23] Starfire Tor:  
-Sure.
+[02:24:19] Starfire Tor:  
+Yeah, earthquakes, um, the energy, sure.
 
 [02:24:24] Art Bell:  
 Mm hmm. All right. Oh, we're so short on time. Tracy in South Carolina, hi. You're on with Starfire and Art Bell.

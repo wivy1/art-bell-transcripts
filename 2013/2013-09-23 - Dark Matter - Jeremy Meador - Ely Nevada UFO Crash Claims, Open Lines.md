@@ -311,10 +311,16 @@ Yeah, I understand that. When he asked you if you have a landline phone, what di
 I just said that because he asked me if I had a neighbor or something I could go use their phone. I said no, I didn't.
 
 [00:44:30] Art Bell:  
-I see. Okay. Well, it's really tough on the air, Jeremy, because what you're saying is really fascinating stuff, and I'm going to try and continue with you here. But it's you know, cell phones are just not the way to go for an interview. That's why we talk about landline phones. So let's keep going as we can. Anyway, the actual crash site itself, Jeremy. You said it was overlooking the town of Ely, so obviously it's up in a hill, up in a mountain, whatever. Is there? Well, that's
+I see. Okay. Well, it's really tough on the air, Jeremy, because what you're saying is really fascinating stuff, and I'm going to try and continue with you here. But it's you know, cell phones are just not the way to go for an interview. That's why we talk about landline phones. So let's keep going as we can. Anyway, the actual crash site itself, Jeremy. You said it was overlooking the town of Ely, so obviously it's up in a hill, up in a mountain, whatever. Is there any-
 
 [00:45:06] Jeremy Meador:  
-The actual crash site. That's where the living aliens were reported. The actual crash site's a little bit further away. It's like on a little bit further down.
+Well, not the actual crash site. That's where the living aliens were reported.
+
+[00:45:12] Art Bell:  
+Okay.
+
+[00:45:12] Jeremy Meador:  
+The actual crash site's a little bit further away. It's like on a little bit further down.
 
 [00:45:17] Art Bell:  
 All right, look, it's been a long time. I don't think there's a lot to fear from people going out there. Can you tell me where the crash site is specifically?

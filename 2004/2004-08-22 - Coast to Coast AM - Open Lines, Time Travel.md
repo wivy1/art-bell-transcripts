@@ -285,10 +285,10 @@ All right. Well,
 Hold on. There's two. There's two more experiences.
 
 [00:52:18] Art Bell:  
-Okay. Well, we're not going to have time for two more, but that one will do. That's all right. That's just fine. Thank you very much. It's- I don't think it can be argued. They are here. There, there's something here. Period. There's something here, and too many million Americans have seen these things for it not to be so. They are here. The only remaining questions are, who knows about it? Have there been deals cut? What is their intent? That's a big one. Remember, we were talking about that last night. Intent is a big part of any warfare that you conduct or are forced to conduct. The intent of your enemy, as well as, of course, the capability. So, we know so little. All we know is they are here. Anybody who has listened to this show for years now knows they're here, but what is their intent? Why are they here? Why are they watching us? And what's in it for them? What's in it for us? All those kinds of questions we cannot begin to answer. First-time caller line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air.
+Okay. Well, we're not going to have time for two more, but that one will do. That's all right. That's just fine. Thank you very much. It's- I don't think it can be argued. They are here. There, there's something here. Period. There's something here, and too many million Americans have seen these things for it not to be so. They are here. The only remaining questions are, who knows about it? Have there been deals cut? What is their intent? That's a big one. Remember, we were talking about that last night. Intent is a big part of any warfare that you conduct or are forced to conduct. The intent of your enemy, as well as, of course, the capability. So, we know so little. All we know is they are here. Anybody who has listened to this show for years now knows they're here, but what is their intent? Why are they here? Why are they watching us? And what's in it for them? What's in it for us? All those kinds of questions we cannot begin to answer. First-time caller line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Hi.
 
-[00:53:39] Caller 5 (Bob):  
-Hi. Hello.
+[00:53:41] Caller 5 (Bob):  
+Hello.
 
 [00:53:42] Art Bell:  
 Yes, hello.
@@ -1327,16 +1327,16 @@ Yeah, there's four rooms out there.
 That's what we spent the money on. Was just hanging around out there.
 
 [01:54:48] Art Bell:  
-7 grand. Well, that's a hell of a story, man. Thank you very, very much for the call. That's really a cool story. Yeah, Bugsy. Bugsy was mafia. Bugsy is the man who founded Las Vegas. The founding father of Las Vegas. That's quite a claim, huh? Gangster founded the city. Well, he did. He could have. We've often wondered, you know, if he'd stumbled over the hill, Las Vegas might be where I'm sitting at the moment. That's an incredible story. And you know something else? It kind of figures that Bugsy'd be hanging around. And where else would he be? That was a good one. All right, we're reserving the first-time caller line now for time travelers only, and that number is 775-727-1222. But time travelers only. Wildcard line, you're on the air.
+7 grand. Well, that's a hell of a story, man. Thank you very, very much for the call. That's really a cool story. Yeah, Bugsy. Bugsy was mafia. Bugsy is the man who founded Las Vegas. The founding father of Las Vegas. That's quite a claim, huh? Gangster founded the city. Well, he did. He could have. We've often wondered, you know, if he'd stumbled over the hill, Las Vegas might be where I'm sitting at the moment. That's an incredible story. And you know something else? It kind of figures that Bugsy'd be hanging around. And where else would he be? That was a good one. All right, we're reserving the first-time caller line now for time travelers only, and that number is 775-727-1222. But time travelers only. Wildcard line, you're on the air. Hi.
 
-[01:55:46] Caller 19 (Peter):  
-Hi. Hi, this is Peter from Sedona.
+[01:55:47] Caller 19 (Peter):  
+Hi, this is Peter from Sedona.
 
 [01:55:48] Art Bell:  
 Hello, Peter.
 
 [01:55:49] Caller 19 (Peter):  
-I am a first-time caller. I was inspired to call when I heard that call ended by his cat to miss the cat that lashed onto his throat and let go.
+I am a first-time caller. I was inspired to call when I heard that call in about his cat, domestic cat that latched onto his throat and let go.
 
 [01:55:57] Art Bell:  
 Yes, yes, three times.
@@ -1909,10 +1909,16 @@ I'm thinking I'd like to get past 2025.
 I hope we all get past 2025. And thank you very, very much for the call, or 2012, for that matter. Now you see that call and calls like that are the reason that I leave such lines open. That was a scratch your head kind of call, wasn't it? It sounded real, didn't it? It didn't sound made up. It sounded, it came rolling off too easily and too well, and the aspects of what he said seemed too logical. And well, if there were time travel and it was known, at least by an elite few, there might be an organization that would monitor such movements for fear of what might occur. Well, that's absolutely fascinating. That was a good call. Wildcard line, you're on the air. Hi.
 
 [02:22:26] Caller 24 (Crystal):  
-Hello. Hello. This is Crystal.
+Hello.
+
+[02:22:27] Art Bell:  
+Hello!
+
+[02:22:28] Caller 24 (Crystal):  
+This is Crystal.
 
 [02:22:29] Art Bell:  
-Crystal. Crystal. Hey, Crystal.
+Crystal. Hey, Crystal.
 
 [02:22:31] Caller 24 (Crystal):  
 I'm a first-time caller.

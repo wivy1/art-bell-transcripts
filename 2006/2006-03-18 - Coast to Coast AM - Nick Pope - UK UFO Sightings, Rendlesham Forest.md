@@ -2014,7 +2014,7 @@ All right. Well, when these documents are requested here in America, we get an a
 The same rules apply. Yes, information can be redacted, but so far the documents that have been released have pretty much been released in full. The decision seems to be either release or don't release. The sorts of things that are redacted are generally only the names of officials and indeed the names of the witnesses.
 
 [01:59:02] Art Bell:  
-Oh, we've got a lot more than that redacted.
+Oh, we got a lot more than that redacted, don't we?
 
 [01:59:04] Nick Pope:  
 Oh yes, I've seen the sorts of documents that again researchers like Stan Friedman show around from the NSA, but generally speaking, there's a limited, very, very limited redaction in the British documents. But going back to the original question, what this has meant is that the section that is involved in the UFO phenomenon is now having to devote virtually all of its time to dealing with these FOI requests. And I do not believe that they are really even in the business of research and investigation of the phenomenon anymore.

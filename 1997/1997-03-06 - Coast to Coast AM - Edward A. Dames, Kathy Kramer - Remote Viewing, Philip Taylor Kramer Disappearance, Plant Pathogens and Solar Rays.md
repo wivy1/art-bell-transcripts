@@ -730,7 +730,7 @@ Well, they followed PSI TECH’s lead, and I founded the company in '89, and and
 Right.
 
 [01:18:05] Edward A. Dames:  
-And these other courses turn it into an experience, or you have to go back and work with one of their facilitators and or to produce something. Our course is designed to have individuals learn this and do it successfully on their own, including James Randi. If you'd like to learn,
+And these other courses turn it into an experience, or you have to go back and work with one of their facilitators in order to produce something. Our course is designed to have individuals learn this and do it successfully on their own, including James Randi. If you'd like to learn,
 
 [01:18:21] Art Bell:  
 I wouldn't hold your breath on that one. All right. And by the way, we will indeed contact Randi and see if he wants to come on the air. I'll make a second plea. First time around, he didn't want to come on the air and talk to you at all. So we will break here and be back after the top of the hour. My guest is PSI TECH Major Ed Dames.

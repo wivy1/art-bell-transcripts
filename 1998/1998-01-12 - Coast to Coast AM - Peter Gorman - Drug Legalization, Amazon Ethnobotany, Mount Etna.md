@@ -152,7 +152,7 @@ Yeah.
 So that's a tough place to look for hope.
 
 [00:19:10] Art Bell:  
-It is. It is indeed. I wonder, really pressed on the issue, which you would prefer to do.
+It is. It is indeed. I wonder, really pressed on the issue, which he would prefer to do.
 
 [00:19:17] Peter Gorman:  
 Well, I tell you the truth. I think that you're certainly old enough to remember the marches in Washington,

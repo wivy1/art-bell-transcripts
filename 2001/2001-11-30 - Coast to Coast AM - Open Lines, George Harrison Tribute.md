@@ -1885,7 +1885,7 @@ Oh, of course. Oh, I can easily imagine that. Yes.
 Yeah, there may be souls who are waiting for that.
 
 [01:52:28] Art Bell:  
-Could be. All right. Yeah, there could be a whole pool of souls that are ready to encocate themselves into human clones, and it may be that we are supposed to clone. It may be that we are supposed to become the masters of our own design. Maybe. I mean, I can look at that aspect of it, and I can agree with the lady and say it maybe it is meant to be. If God will allow us to do it, then perhaps we should be allowed to do it. Or maybe not. It could be a big maybe not. But yeah, it could go either way. Sure. Wildcard line, you're on the air. Hi.
+Could be. All right. Yeah, there could be a whole pool of souls that are ready to inculcate themselves into human clones, and it may be that we are supposed to clone. It may be that we are supposed to become the masters of our own design. Maybe. I mean, I can look at that aspect of it, and I can agree with the lady and say it maybe it is meant to be. If God will allow us to do it, then perhaps we should be allowed to do it. Or maybe not. It could be a big maybe not. But yeah, it could go either way. Sure. Wildcard line, you're on the air. Hi.
 
 [01:53:16] Caller 26 (Mike):  
 Hi, this is Mike in Seattle.

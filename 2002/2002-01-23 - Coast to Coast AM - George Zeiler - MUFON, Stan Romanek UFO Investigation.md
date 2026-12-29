@@ -1085,10 +1085,10 @@ Oh, I guarantee we'll get some information on the air, and we'll find out about 
 Yes, I heard Mr. Zeiler mention that. That was why I wanted to call in.
 
 [01:43:25] Art Bell:  
-Well, maybe we should ask.
+Well, maybe we should ask- Listen.
 
-[01:43:26] Caller 9 (Brooke):  
-Listen, he has a comment on this.
+[01:43:27] Caller 9 (Brooke):  
+He has a comment on this.
 
 [01:43:28] Art Bell:  
 Yes, George, do you?

@@ -94,7 +94,13 @@ No.
 No. I.
 
 [00:10:11] Art Bell:  
-Now, do you know how much I hate scratching out stuff? Okay. All right. Fine. I'm scratching out. So your prediction is.
+Now, do you know how much I hate scratching out stuff?
+
+[00:10:14] Caller 2 (Steve):  
+Okay.
+
+[00:10:14] Art Bell:  
+All right. Fine. I'm scratching it out. So your prediction is?
 
 [00:10:16] Caller 2 (Steve):  
 My prediction is. North Korea will detonate their first nuclear weapon, and hence we will invade North Korea.
@@ -367,10 +373,22 @@ Is it below three? It's below freezing, right?
 No, no, it's 8 degrees above zero.
 
 [00:19:05] Art Bell:  
-Above zero and zero equals 32. Yeah, that's right. Zero is 32, I believe. So okay, that is amazing. Well, it's below freezing here in the southwestern U.S. desert and above freezing there. Hey, that makes sense. Do you have a prediction? Yeah. Do you have a prediction?
+Above zero and zero equals 32. Yeah, that's right. Zero is 32, I believe. So okay, that is amazing. Well, it's below freezing here in the southwestern U.S. desert and above freezing there. Hey, that makes sense. Do you have a prediction?
+
+[00:19:23] Caller 5 (Scott):  
+Sounds lovely.
+
+[00:19:24] Art Bell:  
+Yeah. Do you have a prediction?
 
 [00:19:26] Caller 5 (Scott):  
-Yes, I do, sir. Okay. Somewhat of the similar prediction that Sam Donaldson made a few years back on the air about making contact.
+Yes, I do, sir.
+
+[00:19:27] Art Bell:  
+Okay.
+
+[00:19:27] Caller 5 (Scott):  
+Some- somewhat of a similar prediction that Sam Donaldson made a few years back on the air about making contact.
 
 [00:19:34] Art Bell:  
 Really?
@@ -652,7 +670,19 @@ The light. When we said that John Lear said he wouldn't go near the light.
 You know, but John Lear, by the way, claims that Whitley Strieber told him that.
 
 [00:31:33] Caller 7 (Linda):  
-Well, I heard a man a few years back tell a story that he was in a crash and he was on the other side, and he saw this bright light and he started to go towards it, but he heard his wife call and something said, "Don't go near there." And he didn't go, and he said, Hattie. Is that? And he said, "Hattie, he wouldn't have been. He's alive today."
+Well, I heard a man a few years back tell a story that he was in a crash and he was on the other side, and he saw this bright light and he started to go towards it, but he heard his wife call and something said, "Don't go near there."
+
+[00:31:49] Art Bell:  
+Not you too.
+
+[00:31:49] Caller 7 (Linda):  
+And he didn't go, and he said had he-
+
+[00:31:51] Art Bell:  
+God. Oh.
+
+[00:31:53] Caller 7 (Linda):  
+Is that- And he said had he, he wouldn't have been- he's alive today.
 
 [00:31:57] Art Bell:  
 But what if your wife wasn't there to yell at you from the other side? Well, it's essentially. Oh man.
@@ -1945,16 +1975,22 @@ The ethics, the ethics of some things.
 Well, then you know I hate to say this, but then we're doomed.
 
 [01:35:19] Caller 26 (Susan):  
-Well, it's
+Well-
 
 [01:35:20] Art Bell:  
-Time for the rock.
+It's time for the rock.
+
+[01:35:20] Caller 26 (Susan):  
+It depends.
+
+[01:35:21] Art Bell:  
+Well-
 
 [01:35:21] Caller 26 (Susan):  
-Well, it depends on what.
+It depends.
 
-[01:35:23] Art Bell:  
-Look around you. Look at the news. Look at the ethics of people.
+[01:35:21] Art Bell:  
+What? It depends on what? Look around you. Look at the news. Look at the ethics of people.
 
 [01:35:27] Caller 26 (Susan):  
 Uh-huh.

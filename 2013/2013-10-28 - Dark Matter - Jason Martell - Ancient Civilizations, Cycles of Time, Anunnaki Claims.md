@@ -789,7 +789,7 @@ Well, I not myself, but yes, there's an actual term called a shem, and the Sumer
 Jason, don't if what you say is true, if these cycles come back again and again and again, again, wouldn't you think that we better get our space program going again quickly?
 
 [01:57:08] Jason Martell:  
-I do, I do, but for various reasons, you know, I think the threat of us having to leave the planet because of some catastrophe is less likely. I think the idea that, as we were mentioning before the break, there's a galactic community. I think I'd be much more interested in being able to interact with beings that are not from Earth. Let me give you an example. You know, I love my pets, and they rely on me for everything. I feed them, I give them you know their house, and I give them love, and they must look at me in such awe. I'm this being that gives them everything, and I'm playing with laptops, and I Skype them, and they're like, "How does he talk to me through this thing?" Right? But they don't
+I do, I do, but for various reasons, you know, I think the threat of us having to leave the planet because of some catastrophe is less likely. I think the idea that, as we were mentioning before the break, there's a galactic community. I think I'd be much more interested in being able to interact with beings that are not from Earth. Let me give you an example. You know, I love my pets, and they rely on me for everything. I feed them, I give them you know their house, and I give them love, and they must look at me in such awe. I'm this being that gives them everything, and I'm playing with laptops, and I Skype them, and they're like, "How does he talk to me through this thing?" Right? But they don't understand.
 
 [01:57:55] Art Bell:  
 Have any of them yet constructed any tall, pale Jasons?
@@ -1032,13 +1032,13 @@ All right, caller, we're kind of short on time, so
 I'll leave it at the question of Jason. You know, I hope you'll look further in the chromosome 2, and if you can explore that further, I think that's got a lot of the answers that you might be searching for, and I hope you'll address that either tonight or in future shows.
 
 [02:22:40] Art Bell:  
-Thanks for your enthusiasm, Mark. Probably have to be future shows, I would imagine. That's something you've got to look into. Very interesting, though. Very, very interesting. Obviously, a lot of people put a lot of stock in this. Ohio brings Jeff. Hi, Jeff. Hello? Let's see. Did I? No, I didn't. Jeff, go ahead.
+Thanks for your enthusiasm, Mark. Probably have to be future shows, I would imagine. That's something you've got to look into. Very interesting, though. Very, very interesting. Obviously, a lot of people put a lot of stock in this. Ohio brings Jeff. Hi, Jeff.
 
-[02:23:03] Caller 3 (Jeff):  
+[02:22:57] Caller 3 (Jeff):  
 Hello?
 
-[02:23:06] Art Bell:  
-Jeff.
+[02:22:57] Art Bell:  
+Let's see. Did I? No, I didn't. Jeff, go ahead. Hello, Jeff.
 
 [02:23:06] Caller 3 (Jeff):  
 Yes, sir. It's a pleasure talking to you.
@@ -1323,7 +1323,13 @@ So Nibiru is a mountainous planet, low water levels, and has a certain type of a
 All right. Let's go to North Carolina. And Benjamin, you're on the air with Jason Martell.
 
 [02:43:17] Caller 10 (Benjamin):  
-Hi. I just have a question about the Egyptian pyramids. I've heard you. I've heard you talk about the pyramids a couple different shows, and then also today. Is it possible that the Egyptians had such a large, strong army that this army built those pyramids for their pharaoh? Or is
+Hi. I just have a question about the Egyptian pyramids.
+
+[02:43:22] Art Bell:  
+Okay.
+
+[02:43:22] Caller 10 (Benjamin):  
+I've heard you. I've heard you talk about the pyramids a couple different shows, and then also today. Is it possible that the Egyptians had such a large, strong army that this army built those pyramids for their pharaoh? Or is
 
 [02:43:42] Art Bell:  
 Well, that certainly would be the story if you ask an Egyptian antiquities person. They would absolutely tell you that yes, that is how it occurred. You know, a lot of slave labor, the army, yes, like that. But if you talk to engineers and you talk to scientists, they will talk about the impossibility of and frankly, in modern times, they've tried to duplicate the pyramids with no luck at all.
@@ -1503,10 +1509,16 @@ I was wondering if Jason thought ISON and Planet X had some sort of connection.
 ISON and Planet X.
 
 [02:55:32] Jason Martell:  
-Yes, I think it's interesting that a lot of comets have a very similar elongated orbit, similar to what Planet X's orbit is, where it extends beyond our solar system and possibly passes through the Oort cloud, which is essentially another asteroid belt, just billions of miles out there. So, you know, whether it's Planet X or a comet, you know, there could be, and there's science behind this. The term Nemesis, someone can Google it, but there's research to show that the asteroid belt that's out there, the Oort cloud, could be maybe Planet X or comets somehow dislodge debris from there and periodically bring them towards us, and that's
+Yes, I think it's interesting that a lot of comets have a very similar elongated orbit, similar to what Planet X's orbit is, where it extends beyond our solar system and possibly passes through the Oort cloud, which is essentially another asteroid belt, just billions of miles out there. So, you know, whether it's Planet X or a comet, you know, there could be, and there's science behind this. The term Nemesis, someone can Google it, but there's research to show that the asteroid belt that's out there, the Oort cloud, could be maybe Planet X or comets somehow dislodge debris from there and periodically bring them towards us, and that's possibly what could have killed the dinosaurs.
 
 [02:56:16] Art Bell:  
-The fact that Isonosaurus. Does the fact that ISON is now becoming visible and becoming close, and will make a close pass to our sun, does that mean that X may be close?
+Does- does the fact that ISON-
+
+[02:56:18] Jason Martell:  
+Sorry?
+
+[02:56:18] Art Bell:  
+Does the fact that ISON is now becoming visible and becoming close, and will make a close pass to our sun, does that mean that X may be close?
 
 [02:56:27] Jason Martell:  
 I think if we see an influx of more solar activity of objects and debris coming into the inner solar system, yes, I think that that should raise a concern because you know if there is a large planet, it's going to have a lot of debris and comets that gets stuck into its gravitational pull in front of it and behind it, and so my gut tells me that if we were to start to see more things being reported, then that might raise an eye for concern, or it could be that our near Earth asteroid program is actually kicked into high gear and they're actually doing something now.

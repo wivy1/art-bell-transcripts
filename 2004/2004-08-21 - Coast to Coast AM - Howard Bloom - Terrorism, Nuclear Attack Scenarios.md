@@ -548,7 +548,7 @@ No, I'm not particularly fond of Satan. But you know, I do like the ability to s
 Yeah, we're going to get to that. That's the book I mentioned earlier about
 
 [01:03:52] Howard Bloom:  
-Stuff we can talk about. He doesn't want us to talk about that. He says, look, God came here in 628 AD to this planet. He came here for the more than 1,200 time. He kept trying to get his laws through to humanity, and humanity kept getting it wrong. Humanity kept lying about the messages was given from God. Well, he came a final time in 620 AD, and he gave the laws, all the laws man would need to control any aspect of his life, including his government, and he gave them directly, directly to Muhammad.
+Stuff we can talk about. He doesn't want us to talk about that. He says, look, God came here in 620 AD to this planet. He came here for the more than 1,200th time. He kept trying to get his laws through to humanity, and humanity kept getting it wrong. Humanity kept lying about the messages was given from God. Well, he came a final time in 620 AD, and he gave the laws, all the laws man would need to control any aspect of his life, including his government, and he gave them directly, directly to Muhammad.
 
 [01:04:27] Art Bell:  
 All right, hold it right there, and then of course, dispersed, read, and studied in the Quran. Coming up, more Howard Bloom. He's quite a guy. I'm Art Bell.

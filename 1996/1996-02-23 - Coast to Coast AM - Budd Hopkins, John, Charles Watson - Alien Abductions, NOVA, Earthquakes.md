@@ -56,7 +56,7 @@ Yeah. This is, This is, of course, a shoot the victim operation, which means the
 Um, why do you think they are doing this?
 
 [00:09:50] Budd Hopkins:  
-Why are they doing it? That's very hard to know. Actually, NOVA has been a very conservative program, and, of course, they've been very closely tied to Carl Sagan. Carl Sagan's personal attitude towards this is that there's nothing to it. It's all hallucination and delusion, which are very, you know, heavy-duty mental problems to describe to literally thousands upon thousands of people around this country. I think I should mention that to begin with, the people... to talk about their abduction experiences to me and to have those experiences explored include, so far, I've dealt with probably 10 or 12 police officers. I've dealt with seven psychiatrists who are abductees. I've dealt with a NASA scientist who came to me for help, doctors, lawyers, some very well-known people in show business, political figures. reasons, are willing to go forward on a public television program and show their faces because the risks of problems to their jobs and so forth.
+Why are they doing it? That's very hard to know. Actually, NOVA has been a very conservative program, and, of course, they've been very closely tied to Carl Sagan. Carl Sagan's personal attitude towards this is that there's nothing to it. It's all hallucination and delusion, which are very, you know, heavy-duty mental problems to describe to literally thousands upon thousands of people around this country. I think I should mention that to begin with, the people... to talk about their abduction experiences to me and to have those experiences explored include, so far, I've dealt with probably 10 or 12 police officers. I've dealt with seven psychiatrists who are abductees. I've dealt with a NASA scientist who came to me for help, doctors, lawyers, some very well-known people in show business, political figures, people literally in all walks of life. I have worked with people in places like Brazil and Australia and England, et cetera, et cetera. It's a worldwide phenomenon, and yet very few of these people, for very logical, solid reasons, are willing to go forward on a public television program and show their faces because the risks of problems to their jobs and so forth.
 
 So when very few people were willing to come forward, John being one of the brave ones who was willing to, they were all assured, "Don't worry, Nova will treat you with great respect, and you will have nothing to worry about." So, of course, what the message is that NOVA is sending out subliminally is, "Look what happens to people who come forward; they become ridiculed and so on." So, if you're out there with abduction experiences and you have, let's say, very heavy-duty credentials in the world and people would take you seriously, don't you dare come forward because this is what's going to happen to you. I regard the program as an attempt, in a certain sense not only to suppress evidence but to intimidate witnesses and future witnesses in these cases well and it will have that kind of killing effect absolutely because the net effect you're suggesting in the program is going to be ridiculed exactly and the basic thing is if the program is trying to deal with the abduction phenomenon and explain it to the public, you have to actually deal with what the phenomenon is.
 
@@ -171,10 +171,10 @@ Well, as it turns out, you have to understand a little background on this. I'm a
 All right, what did you look Back up? What did you see exactly?
 
 [00:28:15] John Velez:  
-Okay, I didn't. It wasn't. It wasn't like a disc or what I saw was an intense light. I mean, brighter than the sun, but it didn't hurt your eyes to look at it. About oh god, maybe 30 feet long and 15 feet thick in the middle. Well, football shaped and intense, football shaped light, about the size of a van, you know. And close up, over a rooftop, across from it.
+Okay, I didn't. It wasn't. It wasn't like a disc or what I saw was an intense light. I mean, brighter than the sun, but it didn't hurt your eyes to look at it. About oh god, maybe 30 feet long and 15 feet thick in the middle. Well, football shaped and intense, football shaped light, about the size of a van, you know. And close up, over a rooftop across from me.
 
 [00:28:44] Art Bell:  
-Over a rooftop. All right. Nevertheless, Brooklyn is a very populated area.
+Oh, over a rooftop. All right. Nevertheless, Brooklyn is a very populated area.
 
 [00:28:49] John Velez:  
 It was late. I was coming home from a dinner party. It was about 2 in the morning, and the streets were fairly deserted.
@@ -1051,10 +1051,10 @@ My God, really?
 Oh, it was it was it was the Krakatoa of California. So don't quote me on that one, right? But it was it was a large quake. I mean, a large eruption.
 
 [01:39:01] Art Bell:  
-This is not a newspaper. I, you said what you just said, and so the radio it went out. Well,
+This is not a newspaper. I, you said what you just said, and so the radio it went out.
 
 [01:39:09] Charles Watson:  
-No, it's
+Well, no, it's, um-
 
 [01:39:10] Art Bell:  
 The Krakatoa of California.

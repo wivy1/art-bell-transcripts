@@ -566,7 +566,13 @@ You are because it wasn't there. I was just watching the evening news.
 The problem is that it's a very atomically small moment that a lot of people where this comes out. It's the impression of the insight is actually comes back into real time. But what it's hard to deal with. Look, look. This is what I'm trying to do. I'm trying to talk about Technicolor with black and white words,
 
 [00:52:13] Art Bell:  
-John. Nor am I even trying to suggest that what happened to me is what gave Nostradamus his prophecy. I'm not even trying to suggest that. I understand. I'm just saying that happened to me, so I can believe that other human minds are, for example, able to do what Nostradamus did. Many others in the audience, I think, can do. I was just wondering what the mechanism is.
+John. Nor am I even trying to suggest that what happened to me is what gave Nostradamus his prophecy. I'm not even trying to suggest that.
+
+[00:52:23] John Hogue:  
+I understand.
+
+[00:52:24] Art Bell:  
+I'm just saying that happened to me, so I can believe that other human minds are, for example, able to do what Nostradamus did. Many others in the audience, I think, can do. I was just wondering what the mechanism is.
 
 [00:52:37] John Hogue:  
 The mechanism is a completely relaxed mind. The mechanism is when your thoughts cease, when you're in a cool and quiet space. Now this can come through great ritual, like Nostradamus did, to create it. It can come in a split second, so quick that the conscious mind cannot even grasp it as it passes. This, when you look at the study of Nostradamus's few references to what happened to him when he went into his secret study, over 450 years ago, and locked the door in South France in the 1550s, and sat down in a form of secret meditation. Basically, what he was doing was clearing the mind of all cares.
@@ -1141,7 +1147,13 @@ Oh.
 We are actually repeating that echo. With remember, there are a couple coups of the South Vietnamese government when we were beginning to get involved in Vietnam and we had a lot to do behind the scenes to reestablish new governments of people sympathetic to our way of life.
 
 [01:54:55] Art Bell:  
-Well, now did you read? Did you hear my first hour tonight, John? Forty K. Did you? All right. Did you hear the story where the Iraqi prime minister wants to offer amnesty to insurgents? Said that. Said that he would understand the attacks on U.S. troops. Even people who killed U.S. troops would be given amnesty. He's saying, and that they were legitimate acts of resistance. That is killing Americans. He said that. Now I thought that was incredible, and I went.
+Well, now did you read? Did you hear my first hour tonight, John, before you came on?
+
+[01:54:58] John Hogue:  
+Yes, I did.
+
+[01:54:59] Art Bell:  
+Did you? All right. Did you hear the story where the Iraqi prime minister wants to offer amnesty to insurgents? Said that. Said that he would understand the attacks on U.S. troops. Even people who killed U.S. troops would be given amnesty. He's saying, and that they were legitimate acts of resistance. That is killing Americans. He said that. Now I thought that was incredible, and I went.
 
 [01:55:28] John Hogue:  
 Yeah, I know.
@@ -1741,7 +1753,7 @@ Well, there again, that's another thing. That I'm-he was no more peaceful than t
 Well, then we're doomed.
 
 [02:48:56] John Hogue:  
-No, we will drop our toys and grow up.
+No, we will drop our toys and grow up. We will do it.
 
 [02:49:01] Art Bell:  
 Oh, caller, what do you think? You ready to drop your toy?

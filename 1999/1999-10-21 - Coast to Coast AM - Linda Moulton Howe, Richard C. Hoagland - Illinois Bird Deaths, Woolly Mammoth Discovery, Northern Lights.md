@@ -509,7 +509,7 @@ Well, let me add one more thing and then tell us what you think is going on.
 Okay.
 
 [00:29:27] Art Bell:  
-There is also another rumor, underlined rumor, that the president intends to address the nation on December 31st at 11:50 p.m. Now, got to wonder what he might say.
+There is also another rumor, underline rumor, that the president intends to address the nation on December 31st at 11:50 p.m. Now, got to wonder what he might say.
 
 [00:29:43] Richard C. Hoagland:  
 10 minutes to midnight.
