@@ -65,7 +65,13 @@ Right. No. Yes. He has said the same thing to me because of the difficulties tha
 Right.
 
 [00:16:22] Steven M. Greer:  
-And the other issue is that when a single person comes forward, there's an intrinsic credibility problem. Even if the person is saying everything that he says is true, of course. But if it's something this explosive, it becomes hard to accept. And when so much information is coming out about something this explosive from only one person without independent corroboration, it sets that person up for a nightmare.
+And the other issue is that when a single person comes forward, there's an intrinsic credibility problem. Even if the person is saying everything that he says is true.
+
+[00:16:32] Art Bell:  
+Of course.
+
+[00:16:33] Steven M. Greer:  
+But if it's something this explosive, it becomes hard to accept. And when so much information is coming out about something this explosive from only one person without independent corroboration, it sets that person up for a nightmare.
 
 [00:16:49] Art Bell:  
 Well, speaking of nightmares, Doctor, of the things that John Lear talked about, 75% of which you said probably aren't so.

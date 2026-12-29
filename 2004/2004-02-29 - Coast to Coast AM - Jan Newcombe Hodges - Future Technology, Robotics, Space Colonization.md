@@ -1641,7 +1641,13 @@ It's discomfort. It's definitely a lot of discomfort.
 Okay. Yes. So by the time you get to the other wall, your stomach is touching the wall and you're back to your normal size. Now, when you were halfway across the room, your hat was moving, let's say at the speed of light. How fast was your stomach going?
 
 [01:31:53] Art Bell:  
-I don't know. Faster. Yeah. Yeah, faster.
+I don't know. Faster?
+
+[01:31:56] Jan Newcombe Hodges:  
+Yeah.
+
+[01:31:56] Art Bell:  
+Yeah, faster. All right.
 
 [01:31:57] Jan Newcombe Hodges:  
 Okay. So when you bang a particle, the particle goes into absorption and it will grow to the size of an electron, and then it goes into emission, and back down to its normal size.

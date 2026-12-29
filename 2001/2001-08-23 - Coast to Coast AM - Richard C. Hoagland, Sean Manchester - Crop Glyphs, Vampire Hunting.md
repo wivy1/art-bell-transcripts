@@ -866,7 +866,7 @@ All right, Richard, is there any way that the evidence that you've seen you pres
 Unless we're looking at a hoax. All right, an outright hoax.
 
 [00:36:39] Art Bell:  
-Well, I refuse. Richard, I refuse to believe that somebody could be technically minded enough to drive people forth and chance to do this, I don't believe it.
+Well, I refuse. Richard, I refuse to believe that somebody could be technically minded enough to drive people, boards and chains, to do this. I don't believe it.
 
 [00:36:48] Richard C. Hoagland:  
 But let me tell you why it works either way. If it's real, obviously it's imminent contact, and I think it's contact about us and our heritage. People keep saying why England, why England? This is a few miles from Stonehenge, which has the same hyperdimensional numbers as Cydonia. Go to Munck, go to Morton, go to us. Look at the numbers, and you'll see that case is made. People haven't been paying attention because it wasn't time. It's now time. It's 2001. We're on some kind of clock, as I've been saying for the last year and a half. If it's fake, Art, all right, it means it was faked by somebody with extremely sophisticated knowledge. Number one. Okay, this isn't Doug and Dave. This is somebody in the defense intelligence establishment.

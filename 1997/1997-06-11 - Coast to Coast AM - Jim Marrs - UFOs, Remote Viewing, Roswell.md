@@ -1511,13 +1511,31 @@ Yeah, it was in the bushes. And it ducked into the bushes, and I spread the bush
 You know, now you've said something that makes me disbelieve you or doubt you a little bit. I'm sorry. Why would you do that? I mean, that is-it's like the last thing in the world I would do with a creature is to try to grab it.
 
 [02:20:01] Caller 9 (Lynn):  
-Well, it scared me, and I scared it. It screamed at the same time I screamed, and I reached out to touch it or grab it or whatever. I don't know. You know, it was a reaction, and it disappeared. And several times they disappeared.
+Well, it scared me, and I scared it. It screamed at the same time I screamed, and I reached out to touch it or grab it or whatever. I don't know. You know, it was a reaction, and it disappeared. And several times-
 
 [02:20:16] Jim Marrs:  
-Yeah. You mean like just winked out of existence or disappeared off into the grass?
+You say disappeared-
+
+[02:20:17] Caller 9 (Lynn):  
+Yeah.
+
+[02:20:17] Jim Marrs:  
+You mean like just winked out of existence or-
+
+[02:20:20] Caller 9 (Lynn):  
+Yeah.
+
+[02:20:20] Jim Marrs:  
+Disappeared off into the grass?
 
 [02:20:22] Caller 9 (Lynn):  
-No, it winked out of existence. Oh. And then a little time after that, there were several other creatures that were bigger than this one, more adult sized, and I was wondering, you know, you said that they are observing us, perhaps, and maybe that they are looking for not a spokesperson for Earth, but for them. You know that they're observing somebody earlier in the evening. This morning, someone mentioned that maybe there were people. They were looking for people to go along with them.
+No, it winked out of existence.
+
+[02:20:25] Jim Marrs:  
+Oh.
+
+[02:20:25] Caller 9 (Lynn):  
+And then a little time after that, there were several other creatures that were bigger than this one, more adult sized, and I was wondering, you know, you said that they are observing us, perhaps, and maybe that they are looking for not a spokesperson for Earth, but for them. You know that they're observing somebody earlier in the evening. This morning, someone mentioned that maybe there were people. They were looking for people to go along with them.
 
 [02:21:01] Jim Marrs:  
 That's entirely possible. I've got a fascinating story that I recount an alien agenda about a man who was abducted, I guess, and but kind of got into what was going on and asked to drive the craft. And later was they tried to recruit him to be a UFO pilot, and he was going to go along with it until he found out. He said, "Well, I have to go get my family," and he said, "Oh no, no families. You know, you can't bring your family." So he said, "Well, then I have to turn it down." And this was not. This was a. This is a credible military intelligence officer.
@@ -2520,7 +2538,13 @@ Well, giving authority over every tribe, people, language, and nation.
 No, no. It says because they received not a love for the truth, he sends on them a deluding influence.
 
 [03:18:08] Art Bell:  
-A deluding influence. Okay. Yes.
+A deluding influence.
+
+[03:18:09] Caller 20 (Kathy):  
+Yeah.
+
+[03:18:09] Art Bell:  
+Okay. Yes. Mm-hmm.
 
 [03:18:09] Caller 20 (Kathy):  
 Okay. Second thing. I think Monday night you had a man on talking about code in the Bible.
@@ -2565,7 +2589,13 @@ Right. Very fascinating. And one last quick thing, your guest tonight described 
 Yes.
 
 [03:19:47] Caller 20 (Kathy):  
-Well, I've been studying the Bible for the last two years the same way Richard C. Hoagland studies government conspiracies. I'm one of those non-denominational Christians that studies the Bible all the time. Yes. And there is a little piece in Jeremiah, chapter 4, verses 23 through 26, that describes just that. And a lot of Christians don't realize this because you a lot of the Bible is prophetic and a lot of it is figurative, and you have to really look at it. But I don't suppose you'd let me read it.
+Well, I've been studying the Bible for the last two years the same way Richard C. Hoagland studies government conspiracies. I'm one of those non-denominational Christians that studies the Bible all the time.
+
+[03:19:57] Art Bell:  
+Yes.
+
+[03:19:58] Caller 20 (Kathy):  
+And there is a little piece in Jeremiah, chapter 4, verses 23 through 26, that describes just that. And a lot of Christians don't realize this because you a lot of the Bible is prophetic and a lot of it is figurative, and you have to really look at it. But I don't suppose you'd let me read it.
 
 [03:20:16] Art Bell:  
 I would not.

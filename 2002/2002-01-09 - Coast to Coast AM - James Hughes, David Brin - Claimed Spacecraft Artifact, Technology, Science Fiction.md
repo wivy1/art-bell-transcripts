@@ -77,10 +77,16 @@ Okay. 44 years ago, a friend of mine was down at a New Jersey dump on his motorc
 You mean like the UFO then was making a deposit at the dump, sort of.
 
 [00:09:07] James Hughes:  
-Well, presumably they have no dumping laws in. Why in outer space, you know? Yeah,
+Well, presumably they have no dumping laws in-
 
-[00:09:17] Art Bell:  
-But when is the UFO going to follow any sort of anything about dumping? I mean, they they obviously you said they came right over a junkyard. By the way, what was your friend doing in a junkyard? You don't often.
+[00:09:16] Art Bell:  
+Well, I know, but-
+
+[00:09:16] James Hughes:  
+In outer space, you know?
+
+[00:09:18] Art Bell:  
+Yeah, but when is the UFO going to follow any sort of anything about dumping? I mean, they they obviously you said they came right over a junkyard. By the way, what was your friend doing in a junkyard? You don't often.
 
 [00:09:29] James Hughes:  
 Well, he had an intense curiosity about everything, and he would ride his cycle in the different places
@@ -1159,7 +1165,13 @@ Right? Yes, yes. There were several science fiction novels, and also LL Airlines
 That's right.
 
 [01:02:57] David Brin:  
-The old doctrine was right. They did resist, and the airplane plowed into the ground. But the new doctrine is that it's better to have an airplane plowed into the ground than have it plowed into a giant skyscraper. That's right. Now, what's very interesting to me is all this emphasis on security breakdowns. And mind you, I think we should spend billions on learning how to get more security at airports. But I think we're overreacting to the actual event. Specifically, nine eleven, there were almost no failures of security. It was a failure of doctrine. And here's the interesting thing.
+The old doctrine was right. They did resist, and the airplane plowed into the ground. But the new doctrine is that it's better to have an airplane plowed into the ground than have it plowed into a giant skyscraper.
+
+[01:03:11] Art Bell:  
+That's right.
+
+[01:03:12] David Brin:  
+Now, what's very interesting to me is all this emphasis on security breakdowns. And mind you, I think we should spend billions on learning how to get more security at airports. But I think we're overreacting to the actual event. Specifically, nine eleven, there were almost no failures of security. It was a failure of doctrine. And here's the interesting thing.
 
 [01:03:38] Art Bell:  
 That's fair.

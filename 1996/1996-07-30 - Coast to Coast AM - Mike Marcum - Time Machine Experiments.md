@@ -32,7 +32,13 @@ Sorry, arresting officer. It's been a how long has it been? A year?
 About 16 months.
 
 [00:05:27] Art Bell:  
-Six? Wow. I think it was last April. All right. Anyway, he called and begged you in more ways than one to stop this madness, to return to being a normal person. Get it? Well, I guess you had a job, or maybe you didn't have a job then. I'm losing track of it all. At any rate, he didn't want you to continue. Now, tell the people what it is that you made. You got the- What were you trying to make? What had you done? You first, you built a little scale model of what's called a Jacob's ladder, right?
+Six- Wow.
+
+[00:05:29] Mike Marcum:  
+I think it was last April.
+
+[00:05:31] Art Bell:  
+All right. Anyway, he called and begged you in more ways than one to stop this madness, to return to being a normal person. Get it? Well, I guess you had a job, or maybe you didn't have a job then. I'm losing track of it all. At any rate, he didn't want you to continue. Now, tell the people what it is that you made. You got the- What were you trying to make? What had you done? You first, you built a little scale model of what's called a Jacob's ladder, right?
 
 [00:06:02] Mike Marcum:  
 Yeah.
@@ -1024,10 +1030,10 @@ Well, the Tesla coils I got are quite large.
 Oh.
 
 [00:33:15] Mike Marcum:  
-They're not just these aren't the little handheld type. These are. Well, they draw about 5,000 watts.
+They're not just these aren't the little handheld type. These are. Well, they draw about 5,000 watts, so.
 
 [00:33:25] Art Bell:  
-So. Well, you don't do anything in a small way, do you?
+Well, you don't do anything in a small way, do you?
 
 [00:33:27] Mike Marcum:  
 Oh no, I start small and get bigger as I go along.

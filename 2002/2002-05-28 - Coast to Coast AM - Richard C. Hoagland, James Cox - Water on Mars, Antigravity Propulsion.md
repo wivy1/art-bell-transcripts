@@ -1100,7 +1100,13 @@ Well, probably crazy.
 Crazy,
 
 [00:56:17] James Cox:  
-But it's a very technical subject, and the complexity is very hard. Yeah, I've been working on it for 40 years, and it takes a long time to get to the point where you've got functioning apparatus that you can start to do measurements on.
+But it's a very technical subject, and the complexity is, is very hard.
+
+[00:56:25] Art Bell:  
+Yeah, clearly it is.
+
+[00:56:25] James Cox:  
+I've been working on it for 40 years, and it takes a long time to get to the point where you've got functioning apparatus that you can start to do measurements on.
 
 [00:56:35] Art Bell:  
 Sure. Well, you've done that, and you've proven some important part already. I want to go through this not the diagram. We'll get to that, but the backpack itself for a second. You've got on top. It says GILS. Now, the GILS stands for what?
@@ -1475,7 +1481,13 @@ And so something like that,
 Yeah,
 
 [01:09:14] Art Bell:  
-Might be a good idea. Uh huh. Now, in your hand, again, I'm looking at this figure you've drawn. In your hand, you've got a throttle, and you would control the rotation of the or the speed of the rotation of the engines, which would then control the amount of lift you as you know we're talking about strange terms here, lift, but it's terms that people can understand, so that would really control the amount of lift, right?
+Might be a good idea.
+
+[01:09:15] James Cox:  
+Uh-huh.
+
+[01:09:18] Art Bell:  
+Now, in your hand, again, I'm looking at this figure you've drawn. In your hand, you've got a throttle, and you would control the rotation of the or the speed of the rotation of the engines, which would then control the amount of lift you as you know we're talking about strange terms here, lift, but it's terms that people can understand, so that would really control the amount of lift, right?
 
 [01:09:48] James Cox:  
 Yes.
@@ -1790,7 +1802,25 @@ It's because it acts at right angles to the radius.
 That's incredible.
 
 [01:27:51] James Cox:  
-And that causes a phase angle, and incidentally, Dean called it the phasing phenomena. He was a student of Nikola Tesla, and of course you're a an RF engineer, so you know about LCR tank circuits and how phase angles occur in the electrical circuit with the inductance, the reactive yes, of course, reactance,
+And that causes a phase angle, and incidentally, Dean called it the phasing phenomena. He was a student of Nikola Tesla, and of course you're a an RF engineer, so you know about LCR tank circuits and how
+
+[01:28:07] Art Bell:  
+Sure.
+
+[01:28:07] James Cox:  
+phase angles occur in the electrical circuit with the inductance,
+
+[01:28:10] Art Bell:  
+Of course.
+
+[01:28:10] James Cox:  
+inductive reactance,
+
+[01:28:11] Art Bell:  
+Yes, of course.
+
+[01:28:11] James Cox:  
+capacitive reactance.
 
 [01:28:12] Art Bell:  
 Of course.

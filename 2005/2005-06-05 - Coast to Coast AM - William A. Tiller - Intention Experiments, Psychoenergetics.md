@@ -871,8 +871,8 @@ Let me give you my bias. My bias is that we are all spirits having a physical ex
 [00:50:05] Art Bell:  
 Did you say "grow incoherence" or "grow in coherence"?
 
-[00:50:09] William A. Tiller:  
-Coherence.
+[00:50:07] William A. Tiller:  
+Grow in. Separate word. Coherence, right.
 
 [00:50:11] Art Bell:  
 I'm not sure which way we're going there, buddy.

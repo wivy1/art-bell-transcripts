@@ -2802,7 +2802,19 @@ Yeah. And
 Sue, that's just not true.
 
 [02:48:31] Caller 38 (Sue):  
-And then all the other ideas follow through for the rest of the people, and those are the liberal ideas. Anyway, do you use up your ink real fast? Because we have an inkjet.
+And then all the other ideas follow through for the rest of the people, and those are the liberal ideas.
+
+[02:48:39] Art Bell:  
+Hmm.
+
+[02:48:40] Caller 38 (Sue):  
+Anyway, do you use up your ink real fast? Because we have an
+
+[02:48:45] Art Bell:  
+Well-
+
+[02:48:46] Caller 38 (Sue):  
+Inkjet.
 
 [02:48:47] Art Bell:  
 Oh, do I use it up real fast? No, it takes quite a while. I would say.

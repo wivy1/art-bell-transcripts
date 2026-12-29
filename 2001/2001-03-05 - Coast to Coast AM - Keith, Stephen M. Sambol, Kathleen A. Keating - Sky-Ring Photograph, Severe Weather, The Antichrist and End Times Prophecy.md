@@ -1385,10 +1385,16 @@ We've had some very bad experiences. And I've also been bribed, so to speak. I d
 Bribed in what way?
 
 [01:15:06] Kathleen A. Keating:  
-Some of his people contacted me, and just you know, when the book was going wrong, everything wasn't going right. People were upset.
+Some of his people contacted me, and just you know, when the book was going wrong, everything wasn't going right.
+
+[01:15:14] Art Bell:  
+Yes.
+
+[01:15:14] Kathleen A. Keating:  
+People were upset.
 
 [01:15:15] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:15:15] Kathleen A. Keating:  
 I was going financially under, and it was this wonderful. How would you like to change your life significantly with unlimited funding?
@@ -2564,10 +2570,16 @@ Yep. East of the Rockies, you are on the air with Kathleen Keating. Hello. Hello
 Hi. I'm calling from Fernley.
 
 [02:17:22] Art Bell:  
-From where? Oh, Nevada. All right. Yeah.
+From where?
 
-[02:17:26] Caller 8:  
-My question is, doesn't the Antichrist come to power after the Rapture?
+[02:17:23] Caller 8:  
+Nevada.
+
+[02:17:23] Art Bell:  
+Oh, Nevada. All right.
+
+[02:17:24] Caller 8:  
+Yeah. My question is, doesn't the Antichrist come to power after the Rapture?
 
 [02:17:31] Kathleen A. Keating:  
 That's a good question. I think he comes right near the Rapture. I think the Rapture is going to take place, and then you're going to see him full force. But he will be visible rather soon. Yeah. You know, Art's already had the overtures.
@@ -2582,7 +2594,13 @@ Well, it's going to follow him. He's going to have to tell everybody why all tho
 Yeah.
 
 [02:17:56] Kathleen A. Keating:  
-So I think it's going to be the great UFO kidnapping scenario. But he is going to talk about it. Yeah.
+So I think it's going to be the great UFO kidnapping scenario.
+
+[02:18:00] Caller 8:  
+Yeah.
+
+[02:18:00] Kathleen A. Keating:  
+But he is going to talk about it. Yeah.
 
 [02:18:02] Caller 8:  
 And then my last question is, what is going to be happening in America in this past year? Is there anything worth substance?

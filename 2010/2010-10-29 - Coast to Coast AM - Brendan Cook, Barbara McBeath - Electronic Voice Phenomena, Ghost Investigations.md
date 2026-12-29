@@ -516,7 +516,13 @@ No.
 You know, as in get out of here now, or you're going to the pokey?
 
 [00:44:10] Brendan Cook:  
-No, not so much. We did have one. I would say probably seven years ago, who just didn't buy what we were doing. This was before anybody had really heard of people going to cemeteries and doing this. He's just like, uh huh, I don't believe it. You guys need to leave. So,
+No, not so much. We did have one. I would say probably seven years ago, who just didn't buy what we were doing. This was before anybody had really heard of people going to cemeteries and doing this.
+
+[00:44:23] Art Bell:  
+Mm-hmm.
+
+[00:44:23] Brendan Cook:  
+He's just like, uh huh, I don't, I don't believe it. You guys need to leave. So,
 
 [00:44:28] Barbara McBeath:  
 You know, and some, you know, most towns will have a city ordinance about you've got to be out of a cemetery after a certain time. You know, usually the sun goes down.

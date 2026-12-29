@@ -100,10 +100,10 @@ He says mentalist. Yeah. Sure. I mean, yeah. I think he does some hypnotic stuff
 How about this?
 
 [00:25:23] Art Bell:  
-But look, there are going to be, sir, there are going to be TV cameras out there from local stations and all that kind of thing.
+But look, there are going to be, sir, there are going to be TV cameras out there from local stations and all that kind of thing. So...
 
 [00:25:30] Caller 2:  
-So this, Art, just kicking the can around the block here. How about a hologram projection? Would we be able to discern between is it live or Memorex?
+How about this, Art, just kicking the can around the block here. How about a hologram projection? Would we be able to discern between is it live or Memorex?
 
 [00:25:41] Art Bell:  
 Well, number one, there aren't going to be any clouds to speak of. Forecast is clear, clear sky, very clear skies. In fact, right now out here.

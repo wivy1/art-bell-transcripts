@@ -184,7 +184,7 @@ Yeah, well, I guess Ted Turner, how's that going on up there? I don't know what 
 He doesn't own CNN anymore.
 
 [00:22:44] Caller 2:  
-Oh, we didn't. I didn't know that. I just like to touch on the Tram Law thing, Art, and just please keep up the good work. I don't think people have any idea what kind of mental capacity Art Bell has to do what he does. I just like to thank you once again.
+Oh, he didn't. I didn't know that. I just like to touch on the Tram Law thing, Art, and just please keep up the good work. I don't think people have any idea what kind of mental capacity Art Bell has to do what he does. I just like to thank you once again.
 
 [00:22:56] Art Bell:  
 Well, thank you again, and have a good night. And concentrate on that disappearance that we talked about. And for goodness' sakes, check out this thing about people disappearing generally, just sort of blinking out, as it were. All right, where to go? Where to go? Let's see. Let's go to Ryan. I think it's going to be Ryan calling in on Skype. Yo, Ryan.
@@ -2629,7 +2629,7 @@ Yeah, everybody just everybody pray for next week. Art, there's going to be a ma
 Oh God, you're on the air. Hello.
 
 [02:24:29] Caller 53:  
-There's a troopa covered under my bed.
+There's a chupacabra under my bed.
 
 [02:24:32] Art Bell:  
 There probably is. Enjoy it. You're on the air. Hello. Hello. No, hello. You're on the air.

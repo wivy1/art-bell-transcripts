@@ -3800,7 +3800,13 @@ They hate me because NASA has been hiding things, and we are on the trail of fig
 Well, one of those two, one of those two, Richard. But I, you know, that I know these people who hate you to that degree, who would and probably do have the ability to hoax something of this magnitude.
 
 [02:42:58] Richard C. Hoagland:  
-And if that has happened, we will figure that out too, will we not? Now, the important thing to leave this audience with is that we have a way of testing the ultimate truth of everything that's been said tonight, and that is we demand the rest of the data. We don't let them vacuum off the interesting things. And let me tell you one astonishing potential in this data. You asked me at the top of the show why we were seeing these things so clearly, even through so much dust and ice.
+And if that has happened, we will figure that out too, will we not? Now, the important thing
+
+[02:43:04] Art Bell:  
+I hope so.
+
+[02:43:05] Richard C. Hoagland:  
+To leave this audience with is that we have a way of testing the ultimate truth of everything that's been said tonight, and that is we demand the rest of the data. We don't let them vacuum off the interesting things. And let me tell you one astonishing potential in this data. You asked me at the top of the show why we were seeing these things so clearly, even through so much dust and ice.
 
 [02:43:27] Art Bell:  
 Yes.

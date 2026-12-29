@@ -394,7 +394,7 @@ No, I never have till I read this list, and I'm curious also about the website a
 Well, the Janus is not involved in there. It's just the afccc.af.mil.
 
 [00:40:09] Linda Moulton Howe:  
-Interesting. I wonder what's the difference between Janus and this other one.
+Interesting. I wonder what's the difference between Janus and this other one. We ought to check that out.
 
 [00:40:15] Charles Warren:  
 Well, the Janus would be probably the name of the user or the computer system that it was received from.

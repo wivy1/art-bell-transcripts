@@ -564,10 +564,10 @@ Now, now, however, the film stock I have already been have determined could be c
 Oh yes. Well, I've heard people speculate those were in effect sunglasses that, of course, our sun might produce rays that they couldn't handle.
 
 [00:47:30] Whitley Strieber:  
-So I've seen them wearing them at night. So you figure out what kind of glasses they are.
+So I've seen them wearing them at night. So you figure out what kind of glasses they are. I don't know what they are.
 
 [00:47:33] Art Bell:  
-I don't know what they are.
+At night?
 
 [00:47:34] Art Bell:  
 Really?

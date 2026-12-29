@@ -1226,13 +1226,19 @@ Yep.
 You know, it's a lot different than Bosnia, and I think the polls for Bosnia were you know two to one against her, so we're ballpark.
 
 [01:30:00] Art Bell:  
-Well, so far so good in Bosnia, but you see, if Korea develops into a quote situation end quote, then it's going to be an immediate massive war. They've got well over 1 million soldiers ready to come across the DMZ, and sending hundreds of very heavily armed soldiers into the DMZ actually is an act of war. Right, it's a violation of the truce that they signed. It absolutely is. Yes. So anything could happen over there.
+Well, so far so good in Bosnia, but you see, if Korea develops into a quote situation end quote, then it's going to be an immediate massive war. They've got well over 1 million soldiers ready to come across the DMZ, and sending hundreds of very heavily armed soldiers into the DMZ actually is an act of war.
+
+[01:30:23] Caller 14:  
+Right, it's a violation of the truce that they signed.
+
+[01:30:25] Art Bell:  
+It absolutely is. Yes. So anything could happen over there.
 
 [01:30:30] Caller 14:  
-Right. We're not going to have a chance to you know take a poll. Should war break out there, there's going to be hundreds dead probably, and within the first first hour, I would say, I would think. Correct.
+Right. We're not going to have a chance to you know take a poll. Should war break out there, there's going to be hundreds dead probably, and within the first first hour, I would say, I would think.
 
-[01:30:39] Art Bell:  
-Yes. They would. What what they would do? Thank you very much for the call. Is they would depend on the element of surprise, they would quickly take as much geography as they could. They would try a lightning move across the DMZ, and you know it could begin anyway. All it takes is one shot. One shot. The South Koreans are warning the North Koreans: any more armed people in the DMZ, and they will shoot them. Shoot them. So, one shot, and it's rock and roll time. This is very serious. Wildcard line, you're on the air. Good morning.
+[01:30:38] Art Bell:  
+That's correct. Yes. They would. What what they would do? Thank you very much for the call. Is they would depend on the element of surprise, they would quickly take as much geography as they could. They would try a lightning move across the DMZ, and you know it could begin anyway. All it takes is one shot. One shot. The South Koreans are warning the North Koreans: any more armed people in the DMZ, and they will shoot them. Shoot them. So, one shot, and it's rock and roll time. This is very serious. Wildcard line, you're on the air. Good morning.
 
 [01:31:24] Caller 15 (Gary):  
 Good morning, Art. Gary from Santa Rosa. How you doing tonight?

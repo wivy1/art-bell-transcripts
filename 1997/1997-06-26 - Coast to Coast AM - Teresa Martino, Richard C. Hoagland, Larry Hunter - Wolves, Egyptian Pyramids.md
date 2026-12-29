@@ -35,7 +35,13 @@ Yeah, there's a lot of islands up there,
 And I would imagine many of them not generally even inhabited. How inhabited is your island?
 
 [00:05:12] Teresa Martino:  
-Oh, it's inhabited. It's an inhabited island. It's inhabited by a really great community of people, and I have to really thank them for a lot of my success in being able to write my books and also being able to keep the wolves. Because I have, can you imagine trying to rent a place with wolves? Rent a place? Well, I mean, if you wanted, it's hard to rent a place.
+Oh, it's inhabited. It's an inhabited island. It's inhabited by a really great community of people, and I have to really thank them for a lot of my success in being able to write my books and also being able to keep the wolves. Because I have, can you imagine trying to rent a place with wolves?
+
+[00:05:30] Art Bell:  
+Rent a place with wolves?
+
+[00:05:31] Teresa Martino:  
+Well, I mean, if you wanted, it's hard to rent a place with a cat.
 
 [00:05:34] Art Bell:  
 Oh yeah, I mean, sure, going in and saying, here I am, and oh by the way, I have wolves.
@@ -290,7 +296,13 @@ Than coyotes. I, of course, I'm in the desert. We have coyotes here. Can you tel
 Well, coyotes, number one, are smaller and more solitary. Though there has been some animals that have packed up actually in Yellowstone. Wolves are much more social, much more group orientated, and much shyer. And that is why I think the coyotes did okay when the wolves really didn't. You know, when the wolves got exterminated, well, coyotes were able to survive.
 
 [00:21:48] Art Bell:  
-The coyotes don't seem to want to have anything to do with humans at all. Out here, yeah, they take off. You know, every now and then I'll see one traipsing across the yard or nearby, but they take off. Now it is very bizarre. At night here, I will hear coyotes outside, very close. They get very close. Yip, yip, yip, yip kind of sound. Yeah, and it's very eerie at times. When they're making that sound, is that have something to do with mating calls, or are they just talking to each other, or what are they doing?
+The coyotes don't seem to want to have anything to do with humans at all. Out here-
+
+[00:21:52] Teresa Martino:  
+The ones around here, yeah.
+
+[00:21:54] Art Bell:  
+They take off. You know, every now and then I'll see one traipsing across the yard or nearby, but they take off. Now it is very bizarre. At night here, I will hear coyotes outside, very close. They get very close. Yip, yip, yip, yip kind of sound. Yeah, and it's very eerie at times. When they're making that sound, is that have something to do with mating calls, or are they just talking to each other, or what are they doing?
 
 [00:22:23] Teresa Martino:  
 They're doing a coyote version of the I had to say that. Well, they're probably talking about a lot of different things. You know how the hunting is, what the wife's up to, where the kids are.
@@ -2396,7 +2408,13 @@ Well, Hawass is part of a larger picture.
 And you think Hawass is connected to our country and that our country has been using Hawass to obtain material that's been driving the NASA agenda?
 
 [02:47:40] Richard C. Hoagland:  
-Remember, we have gotten this pattern going back 30 or 40 years. We find a stunning Egyptian pattern in a NASA space program where it should not exist.
+Remember, we have gotten this pattern going back-
+
+[02:47:42] Larry Hunter:  
+Now, can I give you a comment on that?
+
+[02:47:44] Richard C. Hoagland:  
+30, 40- 30 or 40 years. We find a stunning Egyptian pattern in a NASA space program where it should not exist.
 
 [02:47:53] Larry Hunter:  
 Well, one of my sources informed me that of the items that were in the room that Hawass seems to always say is not there.

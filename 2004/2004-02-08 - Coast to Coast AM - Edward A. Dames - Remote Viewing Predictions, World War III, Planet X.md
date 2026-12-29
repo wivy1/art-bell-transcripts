@@ -314,7 +314,13 @@ Well, yeah. The thing that caught me about it is I was thinking that you know th
 And well, there certainly yes, there certainly have been lots and lots of problems in Africa, haven't there? Civil war and as he discussed last night, you know, I'm sure they were out hunting guerrillas, you know, on a daily, every day basis. Was an amazing interview. I mean, it was an amazing interview, and I hope you understand over there at the network why I didn't tell you about it. You have somebody who says their life is in danger and they don't want to be advertised. Well, that's what you do. That's all there is to it. East of the Rockies, you're on the air. Hello.
 
 [00:33:59] Caller 7 (Bruce):  
-Hi, Art. Hi. I just want Bruce from calling from Toronto.
+Hi, Art.
+
+[00:34:00] Art Bell:  
+Hi.
+
+[00:34:01] Caller 7 (Bruce):  
+I just want Bruce from calling from Toronto.
 
 [00:34:05] Art Bell:  
 Toronto. Ah, yes.
@@ -1214,7 +1220,13 @@ I've accessed all kinds of things if I want them, but you know, I have loved one
 Have you looked at your own location through this?
 
 [01:35:11] Edward A. Dames:  
-Yes. My location now. Yeah.
+Yes.
+
+[01:35:12] Art Bell:  
+Mm-hmm.
+
+[01:35:12] Edward A. Dames:  
+My location now. Yeah.
 
 [01:35:13] Art Bell:  
 And is that why you're where you are?
@@ -2267,7 +2279,13 @@ Oh, years ago I noticed the so-called hundredth monkey effect happening, where i
 All right, back to the phones we go. First-time caller line, you're on the air with Major Ed Dames. Good morning.
 
 [02:34:09] Caller 14 (Gloria):  
-Hi, Art. Hi. My name is Gloria. I'm in Seattle.
+Hi, Art.
+
+[02:34:09] Art Bell:  
+Hi.
+
+[02:34:10] Caller 14 (Gloria):  
+My name is Gloria. I'm in Seattle.
 
 [02:34:12] Art Bell:  
 Hey, Gloria.

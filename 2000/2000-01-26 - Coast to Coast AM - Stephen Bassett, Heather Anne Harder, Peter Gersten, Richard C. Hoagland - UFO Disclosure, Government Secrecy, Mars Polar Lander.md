@@ -37,16 +37,16 @@ Well, here, here, one professor at Madrid's autonomous university questioned how
 [00:10:59] Art Bell:  
 The government site, and they put that up on the government site. So we put that letter up. Then last night, after most of you would have left me, or I would have left most of you in the last hour, we lost phone service again for about 13 minutes, all phone and internet service went down like somebody like a knife, a hot knife through butter. And in view of the fact that we were discussing all of this last night, I find that a little curious, frankly. I wonder if somebody said, "Boy, enough of him," and threw the switch. Now I believe in coincidence, but not that much.
 
-All right, let us get on with the business of the night. By the way, you can see all of this up on my website. You've got to read it. It's hilarious. Read it. Here comes Disclosure 2000, beginning with Stephen Bassett. Steve is founder of Paradigm Research Group, Group Executive Director of X-PPAC. X-PPAC. That's a political action committee, and he is actually the only registered lobbyist in the U.S. representing extraterrestrial phenomena research and activist organizations. And he's back east, where a lot of snow fell. Here is Stephen Bassett.
+All right, let us get on with the business of the night. By the way, you can see all of this up on my website. You've got to read it. It's hilarious. Read it. Here comes Disclosure 2000, beginning with Stephen Bassett. Steve is founder of Paradigm Research Group, Group Executive Director of X-PPAC. X-PPAC. That's a political action committee, and he is actually the only registered lobbyist in the U.S. representing extraterrestrial phenomena research and activist organizations. And he's back east, where a lot of snow fell. Here is Stephen Bassett. Hello, Stephen.
 
 [00:12:25] Stephen Bassett:  
-Hello,
+Hi, Art.
 
 [00:12:26] Art Bell:  
-Stephen.
+Hi.
 
 [00:12:27] Stephen Bassett:  
-Hi, Art. Hi. Good to be with you again.
+Good to be with you again.
 
 [00:12:29] Art Bell:  
 Glad to have you. Well, so I know you've got the Paradigm Clock website still, and I'm sure we have a link to that up there. And we are about to chat with a presidential candidate. Not a lot of people know her name. She's not. She's not a Bush. She's not McCain. She's not a Gore, or Bradley. But she is a president, a real presidential candidate, a Democrat. A well, I guess, 52-year-old now. Yes,
@@ -534,10 +534,22 @@ If enough ordinary folks, the people who got the pictures of Mars, you know, thr
 That's right. Let's focus now on McCain. Senator McCain is especially vulnerable for two reasons, and this is why. If you all went to McCain's and asked these questions, I guarantee you, you will get explosive, positive results. I mean, this is a minimalist effort with a maximum, you know, effect for very few dollars. I mean, you know, what what what's a tenth of a tank of gas to go and go to a town meeting in the next few days?
 
 [01:02:55] Art Bell:  
-I can guess. I know what it is. Okay.
+I can guess. I know what it is.
 
 [01:02:57] Richard C. Hoagland:  
-Another way. You ask McCain. Yep. McCain was the senator, who was a sitting senator, still is from the state of Arizona. When Frances Barwood turned to him as a friend and a colleague, an elected official, and said, "John, please help me get to the bottom of the Phoenix lights controversy," and John McCain blew her off. He would not go to the Air Force. He wouldn't even make phone calls. He pretended it was a non-problem. And he's a Republican, and the head of the Republican National Committee there in Arizona actually stood up at a town meeting that she held when she was running for governor, or not not governor, but for Secretary of State, and admitted that he had seen this big two-mile-wide V-shaped thing with the lights.
+Okay.
+
+[01:02:57] Art Bell:  
+Another way.
+
+[01:02:58] Richard C. Hoagland:  
+You ask McCain.
+
+[01:02:59] Art Bell:  
+Yep.
+
+[01:02:59] Richard C. Hoagland:  
+McCain was the senator, who was a sitting senator, still is from the state of Arizona. When Frances Barwood turned to him as a friend and a colleague, an elected official, and said, "John, please help me get to the bottom of the Phoenix lights controversy," and John McCain blew her off. He would not go to the Air Force. He wouldn't even make phone calls. He pretended it was a non-problem. And he's a Republican, and the head of the Republican National Committee there in Arizona actually stood up at a town meeting that she held when she was running for governor, or not not governor, but for Secretary of State, and admitted that he had seen this big two-mile-wide V-shaped thing with the lights.
 
 [01:03:43] Art Bell:  
 Right,
@@ -1416,11 +1428,15 @@ In San Jose, which really knows its stuff. And there's a gal who's interviewed u
 Right.
 
 [02:09:11] Richard C. Hoagland:  
-She says that the guy in charge of this at Stanford Space Telecommunications and Radio Science Lab. Right. His name is Ivan Linscott.
+She says that the guy in charge of this at Stanford Space Telecommunications and Radio Science Lab.
 
-[02:09:18] Art Bell:  
-All right.
+[02:09:15] Art Bell:  
+Right.
 
+[02:09:16] Richard C. Hoagland:  
+His name is Ivan Linscott. All right?
+
+[02:09:19] Art Bell:  
 Right.
 
 [02:09:19] Richard C. Hoagland:  
@@ -1842,10 +1858,10 @@ Okay, so another you said like with the honest guys. I mean, who? There seems to
 [02:31:13] Art Bell:  
 Right.
 
-Okay. All right. Well,
+Okay. All right. Well, the answer to that one is-
 
-[02:31:14] Richard C. Hoagland:  
-The answer to that one is again you have to differentiate between the official policy and the sneaky manipulations of a tiny group who are manipulating everybody, including the rest of NASA. This is not official policy. This is a small handful of people who just change frequencies and computer codes so that even the honest folks that they are dealing with don't know that they're the ones behind the cover-up.
+[02:31:16] Richard C. Hoagland:  
+Again you have to differentiate between the official policy and the sneaky manipulations of a tiny group who are manipulating everybody, including the rest of NASA. This is not official policy. This is a small handful of people who just change frequencies and computer codes so that even the honest folks that they are dealing with don't know that they're the ones behind the cover-up.
 
 [02:31:41] Art Bell:  
 All right, we're
@@ -2209,9 +2225,19 @@ They've been doing this great public show of having Malin take pictures of the l
 Right?
 
 [02:49:01] Richard C. Hoagland:  
-They've had the Stanford team listening to the UHF, and there's nothing there, et cetera, et cetera, right? Right, right.
+They've had the Stanford team listening to the UHF, and there's nothing there, et cetera, et cetera, right?
 
-The actual means by which we think they have got the data home is to send the data from Mars Polar Lander to Mars Global Surveyor on the UHF link. Oh, when it gets to the surveyor spacecraft, it is put into Malin's camera computer. It's right in the official document.
+[02:49:07] Art Bell:  
+Right, right, right.
+
+[02:49:08] Richard C. Hoagland:  
+The actual means by which we think they have got the data home is to send the data from Mars Polar Lander to Mars Global Surveyor on the UHF link.
+
+[02:49:21] Art Bell:  
+Oh.
+
+[02:49:21] Richard C. Hoagland:  
+When it, when it gets to the surveyor spacecraft, it is put into Malin's camera computer. It's right in the official document.
 
 [02:49:31] Art Bell:  
 No, okay, I'm already with you on that.

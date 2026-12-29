@@ -1730,7 +1730,19 @@ Well, yeah, that's not the point. It's when you're forced to, driven by the actu
 Yeah, but in a way, it is the point. In other words, there are certain drugs that society has made laws about because they consider them so addictive or so dangerous or whatever. And you just laid all that out for me in a way, and yet you have to support the legalization of all of these drugs.
 
 [02:46:23] John Zerzan:  
-Well, but let's take heroin. It's you know fiercely addictive. I've seen it up close in some people, and it's horrible.
+Well, but let's take heroin. It's you know fiercely addictive. I've seen it up close in some people I've known in my life.
+
+[02:46:29] Art Bell:  
+So have I. It's awful.
+
+[02:46:30] John Zerzan:  
+It's awful.
+
+[02:46:30] Art Bell:  
+Absolutely.
+
+[02:46:31] John Zerzan:  
+It's horrible.
 
 [02:46:32] Art Bell:  
 I agree. And so you would legalize it, though.

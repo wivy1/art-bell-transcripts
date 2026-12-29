@@ -1118,10 +1118,16 @@ I thought it was pretty direct.
 Well, I'll tell you what. I'm going to step back for a second. I got a couple things I got to do here, and then Peter and I are going to go at it at ten paces with nose probes.
 
 [02:42:29] Art Bell:  
-Oh well, I like that. Okay.
+Oh well, I like that.
 
 [02:42:30] Stephen Bassett:  
-All right. I got a treat for your late-night listeners.
+Okay.
+
+[02:42:30] Art Bell:  
+All right.
+
+[02:42:31] Stephen Bassett:  
+But I got, I got a treat for your late-night listeners.
 
 [02:42:33] Art Bell:  
 All right.

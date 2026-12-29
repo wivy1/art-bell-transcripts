@@ -914,10 +914,10 @@ Yeah, listen. I have friends who won't let me touch any of their stuff because I
 Maybe you're electromagnetic deaf.
 
 [01:35:45] Whitley Strieber:  
-Well, that's all. I that's all I do. That's the only thing I have that I could answer this question with. As far as synchronicities with songs and stuff, I guess it's I'm not on that wavelength at all.
+Well, that's all. I that's all I do. That's the only thing I have that I could answer this question with. As far as synchronicities with songs and stuff, I guess it's I'm not on that wavelength at all. No.
 
 [01:35:56] Art Bell:  
-No. Oh, I have those. All right. West of the Rockies, hi. You're on with Whitley Strieber.
+Oh, I have those. All right. West of the Rockies, hi. You're on with Whitley Strieber.
 
 [01:36:00] Caller 4 (Gemini):  
 Hi, this is Gemini from Oakland.

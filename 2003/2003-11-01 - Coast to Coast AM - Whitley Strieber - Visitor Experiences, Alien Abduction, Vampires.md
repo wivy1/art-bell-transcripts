@@ -1400,13 +1400,19 @@ I'm not sure what I was searching for. I was desperate to do something that woul
 But you were compelled, apparently, to be doing what you were doing.
 
 [01:38:05] Whitley Strieber:  
-So yeah. So anyway, this particular morning, I knew they were there. I had I was well aware of it. I could feel it. And the most incredible thing then happened. I grabbed my robe, threw it on, threw my slippers on-my big, heavy winter slippers-and went out into the snow. Went up a little rise, and then there was a path down through some thin woods, and beyond those woods there was a meadow. I could hear something in the meadow and see it. I could see an object in the meadow-a dark gray object-and there were figures standing in front of it, very dark figures. I could see them through the trees. There was no question at all. It was certainly light enough to see. It was the pre-dawn, and then I heard this voice. And it sounded like it was inside my head, but it sounded very clear. It was not like a thought. It was like more like if you were listening to earphones and you know you had both earphones on and it was stereo and it makes it sound like it's in your head.
+So yeah. So anyway, this particular morning, I knew they were there. I had I was well aware of it. I could feel it. And the most incredible thing then happened. I grabbed my robe, threw it on, threw my slippers on-my big, heavy winter slippers-and went out into the snow. Went up a little rise, and then there was a path down through some thin woods, and beyond those woods there was a meadow. I could hear something in the meadow and see it. I could see an object in the meadow-a dark gray object-and there were figures standing in front of it, very dark figures. I could see them through the trees. There was no question at all. It was certainly light enough to see. It was the pre-dawn, and then I heard this voice. And it sounded like it was inside my head, but it sounded very clear. It was not like a thought. It was like more like if you were listening to earphones and you know you had both earphones on and it was stereo and it...
+
+[01:39:04] Art Bell:  
+Yes.
+
+[01:39:04] Whitley Strieber:  
+Makes it sound like it's in your head.
 
 [01:39:06] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:39:07] Whitley Strieber:  
-This voice says, "When I stopped, I hesitated," and this voice says, "Come on, come on." And you know, I was not going to go another step closer after hearing that voice. It was a tough, tough voice, and I thought to myself, "If I go down to where that voice is, I'm not coming back." And I got a family to keep. I can't do that. And I turned around, and I went back to the house. And when I put my hand on the doorknob to open the door and go in the house, there were three cries from down in those woods that haunt me to this day. I have-they were the most beautiful, most complex, richest sounds I have ever heard in my life. I have never heard an opera singer. I have never heard sounds like that. Ever since, they were incredible sounds.
+This voice says... When I stopped, I hesitated, and this voice says, "Come on, come on." And you know, I was not going to go another step closer after hearing that voice. It was a tough, tough voice, and I thought to myself, "If I go down to where that voice is, I'm not coming back." And I got a family to keep. I can't do that. And I turned around, and I went back to the house. And when I put my hand on the doorknob to open the door and go in the house, there were three cries from down in those woods that haunt me to this day. I have-they were the most beautiful, most complex, richest sounds I have ever heard in my life. I have never heard an opera singer. I have never heard sounds like that. Ever since, they were incredible sounds.
 
 [01:40:13] Art Bell:  
 No. Oh,
@@ -1649,7 +1655,7 @@ Yeah, how you feel about things as you reach you know the last quarter, it chang
 I didn't say much about him. I've talked about him a few times, but I've never written about him because if I couldn't add a name to a story like that, I just would have been disbelieved.
 
 [01:55:20] Art Bell:  
-Uh huh. Yes. Well, I'd make another pass at that. I think so. He would cooperate an awful lot, considering that it, you know, it was the same night.
+Uh huh. Yes. Well, I'd make another pass at that, I think. So he would corroborate an awful lot, considering that it, you know, it was the same, same night.
 
 [01:55:33] Whitley Strieber:  
 Oh yeah, he would it would corroborate a lot, and I will try to get a hold of him because I and see what he see if he's willing to go public with it because it would help. There's no question about it. I could interview him and sort of get a record of it. He was a good guy, a really fine man, and there's a lot of UFO stuff that happens up there. That area around the Hudson Valley is it's just full of it.
@@ -1865,7 +1871,7 @@ All right, hold that thought. We will get to the phones this coming hour. My gue
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:15] Art Bell:  
-Well, there's no doubt about it. Whitley Strieber really opened up in a way tonight that I wasn't even ready for. It's been amazing, and you're hearing details of his abduction that have never been made public before. So it's pretty remarkable stuff, and I guess when you do this kind of thing, it's like writing a book. Whitley knows about that. It makes you relive it. Whitley Strieber, and this hour, your calls will be here. Coming up in a moment. Here's some breaking news for you from `CNN.com`. One dead in Iraq Chinook attack, Baghdad. At least one soldier is dead. It appears 20 others injured after a U.S. military helicopter was shot down near Fallujah. Fallujah, is it? Initial reports are saying. I think it's a delusion. It was one of a series of attacks early Sunday, which saw another U.S. serviceman killed when his vehicle was struck by an explosive device in Baghdad at about midnight. A second convoy was attacked about an hour before the Chinook incident, but it's not clear whether any injuries were sustained. So we've got one down, and it just keeps happening over there. Our president certainly is in a precarious position with respect to our presence now in Iraq. Whitley, welcome back.
+Well, there's no doubt about it. Whitley Strieber really opened up in a way tonight that I wasn't even ready for. It's been amazing, and you're hearing details of his abduction that have never been made public before. So it's pretty remarkable stuff, and I guess when you do this kind of thing, it's like writing a book. Whitley knows about that. It makes you relive it. Whitley Strieber, and this hour, your calls will be here. Coming up in a moment. Here's some breaking news for you from `CNN.com`. One dead in Iraq Chinook attack, Baghdad. At least one soldier is dead. It appears 20 others injured after a U.S. military helicopter was shot down near Fallujah. Fallujah, is it? Initial reports are saying. I think it's Fallujah. It was one of a series of attacks early Sunday, which saw another U.S. serviceman killed when his vehicle was struck by an explosive device in Baghdad at about midnight. A second convoy was attacked about an hour before the Chinook incident, but it's not clear whether any injuries were sustained. So we've got one down, and it just keeps happening over there. Our president certainly is in a precarious position with respect to our presence now in Iraq. Whitley, welcome back.
 
 [02:11:54] Whitley Strieber:  
 Hello, Art.

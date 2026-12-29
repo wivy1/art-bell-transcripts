@@ -533,7 +533,7 @@ We will.
 All right. If you take the alien autopsy, which and I have yet to see any big holes chopped in it, Michael. Credibility-wise, there are people. Let's cover a couple of things. The telephone cord, for example, people have said, ah, there was no curly cord like that.
 
 [01:08:58] Michael Hesemann:  
-AT&T confirmed to Time Magazine, not to any ufologist, to Time Magazine that they had the color card on the market since 1938. The telephone is a 1946 model.
+AT&T confirmed to Time Magazine, not to any ufologist, to Time Magazine that they had the curly cord on the market since 1938. The telephone is a 1946 model.
 
 [01:09:14] Art Bell:  
 Okay. All right. Now I've got another big one here for you. If you look at the Santilli film, you will see a warning sign on the wall. I have heard that the graphic design for that warning sign was not even invented or done until way after 1947. Have you heard anything about that?

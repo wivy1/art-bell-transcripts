@@ -442,7 +442,13 @@ I wonder how many people at that point turned around and walked away.
 Yeah, oh, I'm sure. I'm sure a lot of people did, and so I, it was funny because I turned off the camera. I got up to leave, and I was like, "Oh God," she said five times an extensive physical, and I turned around and I said to the interviewer, "I said, okay, there's something that I haven't told you. I haven't exactly had sex yet."
 
 [00:25:43] Art Bell:  
-So, they still they knew this then before the final final right?
+So, so they still, they knew this then before the
+
+[00:25:46] Brittany Petros:  
+Mm-hmm.
+
+[00:25:46] Art Bell:  
+The final final, right?
 
 [00:25:47] Brittany Petros:  
 Yeah, but it was kind of like icing on the cake, I think, because they had already liked me, they'd already taken me, they'd already seen me on camera in my interviews, and then that just shocked everybody because I don't come off as a stereotypical virgin in someone's head because I don't know.

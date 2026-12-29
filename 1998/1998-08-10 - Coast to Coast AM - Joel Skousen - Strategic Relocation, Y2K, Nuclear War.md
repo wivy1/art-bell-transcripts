@@ -1237,8 +1237,8 @@ Well, I read you. Yeah, that's right. I read you that. I had that part. What I d
 [01:33:42] Joel Skousen:  
 Which he was countermanding. Countermanding the press' erroneous reports that this in fact did not dismantle launch on warning, which it did.
 
-[01:33:56] Art Bell:  
-Look, ostensibly we were supposed to talk about safe areas, and I guess we'll get to that. A lot of people want to know about your book, and you sure earned the right to talk about your book. Your current book is Strategic Relocation: North American Guide to Safe Places. Where can people get that? How do they get it?
+[01:33:50] Art Bell:  
+God. Look, ostensibly we were supposed to talk about safe areas, and I guess we'll get to that. A lot of people want to know about your book, and you sure earned the right to talk about your book. Your current book is Strategic Relocation: North American Guide to Safe Places. Where can people get that? How do they get it?
 
 [01:34:14] Joel Skousen:  
 The fastest way to get it is through my publisher with their eight hundred number. It's 1-800-292-2831. That's Swift Publishing, and you can also get it through `Amazon.com`, and therefore I guess through your bookstore, Art.

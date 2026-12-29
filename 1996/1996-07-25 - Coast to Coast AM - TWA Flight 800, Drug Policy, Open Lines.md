@@ -3685,16 +3685,16 @@ It was a happening.
 It was. I was beginning to feel like it was some kind of cult.
 
 [02:40:51] Art Bell:  
-And if I cult? Please. Oh yeah, you're just
+And if I- A cult? Oh, jeez, please. Now, you-
 
-[02:40:56] Caller 41 (Kendra):  
-Getting way too big.
+[02:40:54] Caller 41 (Kendra):  
+Oh yeah, you're just getting way too big.
 
 [02:40:56] Art Bell:  
-That's great. Now they're going to say I'm in a compound, and you know what comes next. Oh,
+That's great. Now they're going to say I'm in a compound, and you know what comes next.
 
-[02:41:03] Caller 41 (Kendra):  
-Not for me. No, thank you. I'm not going to drink any tea. Art Bell tea.
+[02:41:02] Caller 41 (Kendra):  
+Oh, not for me. No, thank you. I'm not going to drink any tea. Art Bell tea.
 
 [02:41:08] Art Bell:  
 Art Bell tea. That's right.

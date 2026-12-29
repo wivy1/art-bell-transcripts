@@ -317,10 +317,16 @@ No, he they let us out. He was caught just like I was.
 How did you?
 
 [00:13:00] Caller 1 (Paulette):  
-You've got to remember this.
+He's got to remember this. Got to.
 
 [00:13:01] Art Bell:  
-Well, I'm sure he will. How did the two of you get caught? Okay. And what were you doing when you got caught?
+Well, I'm sure he will. How did the two of you get caught? And-
+
+[00:13:04] Caller 1 (Paulette):  
+Okay.
+
+[00:13:04] Art Bell:  
+And what were you doing when you got caught?
 
 [00:13:07] Caller 1 (Paulette):  
 Well, I was in the little ship looking around, goofing around, and he was kind of just down. I don't know, down where we walked in before we went up, walked into the ship area.

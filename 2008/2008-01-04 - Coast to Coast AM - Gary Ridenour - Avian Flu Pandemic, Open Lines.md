@@ -110,10 +110,16 @@ Oh, I was trying to call a pizza place down the road here, but if I'm on the air
 Okay, well then, good luck. Get anchovies. Great.
 
 [00:15:14] Caller 2:  
-All right. All right. See you. Bye.
+All right.
+
+[00:15:15] Art Bell:  
+All right. See you.
+
+[00:15:16] Caller 2:  
+Bye.
 
 [00:15:16] Art Bell:  
-Hi. I don't think it was really a wrong number. International line? No. Wrong. Wrong. Let me do this again. I'm getting. We have a new piece of software for you know putting people on the air, and it's a little confusing. Wildcard line, you're on the air. Hi. Going once. Going twice. Gone. Wildcard line four, you're on the air. Hello.
+Bye-bye. I don't think it was really a wrong number. International line? No. Wrong. Wrong. Let me do this again. I'm getting. We have a new piece of software for you know putting people on the air, and it's a little confusing. Wildcard line, you're on the air. Hi. Going once. Going twice. Gone. Wildcard line four, you're on the air. Hello.
 
 [00:15:42] Caller 3 (Phil):  
 Hello.
@@ -476,7 +482,13 @@ Just want to say hello to the world, and I just want to say this: My dad was in 
 I'm so sorry.
 
 [00:34:55] Caller 13:  
-So if truckers out there could just really please be careful. My second thing is if people out there could please sign the back of their licenses and donate their organs, because I'm a double organ transplant recipient. I have a pancreas and a kidney, and for my transplant, I had to go through three pancreases before I got a good one. Wow! So yeah, they had infections on them. So I waited for the third one, and all ten things that was supposed to match matched. But transplants are a big process, and if you ask me, that would be God's greatest gift if you could give life to somebody else.
+So if truckers out there could just really please be careful. My second thing is if people out there could please sign the back of their licenses and donate their organs, because I'm a double organ transplant recipient. I have a pancreas and a kidney, and for my transplant, I had to go through three pancreases before I got a good one.
+
+[00:35:17] Art Bell:  
+Wow!
+
+[00:35:17] Caller 13:  
+So yeah, they had infections on them. So I waited for the third one, and all ten things that was supposed to match matched. But transplants are a big process, and if you ask me, that would be God's greatest gift if you could give life to somebody else.
 
 [00:35:33] Art Bell:  
 All right, so thank thank thank you very very much, and you're exactly right. You know, I've heard that organs that perhaps are not available here may be available overseas. And I suppose if you really, really needed one, as in you'll die without it, that might be something you would consider doing. I don't know, but I guess there's a lot going on with that. I understand why we have the very strict regulations that we have, and they make sense. Unless you need an organ, and then I think you'll probably go get it in you know any way you can. Wildcard line, you're on the air.
@@ -1451,7 +1463,13 @@ Yes.
 Hi. Thanks for another great show. My question for the doctor is: I have heard about the medicinal and curative properties of sauerkraut and the enzymes in the sauerkraut. I'd heard that it had been actually fed to chickens, infecting chickens in Asia, and had cured them of the flu. And I wanted to ask the doctor if he had heard of this.
 
 [02:00:21] Gary C. Ridenour:  
-Yes, and the sale of sauerkraut in the United States went up about 14% that week. No kidding. I'm really, I'm serious. I have read about it. I've not seen any follow-up on that at all. So I would save the sauerkraut for the bratwurst.
+Yes, and the sale of sauerkraut in the United States went up about 14% that week.
+
+[02:00:28] Art Bell:  
+No kidding.
+
+[02:00:29] Gary C. Ridenour:  
+I'm really, I'm serious. I have read about it. I've not seen any follow-up on that at all. So I would save the sauerkraut for the bratwurst.
 
 [02:00:41] Art Bell:  
 That's amazing. I expected a solid no to that, but you had heard about that, eh?
@@ -1640,13 +1658,13 @@ Oh, okay.
 Okay, he's commenting. He's here to come in on the bird flu, the avian flu. Yeah. And you know, none of us really understands what the implications of these things crisscrossing our skies would be. So, I mean, that's kind of out left field for what we're doing.
 
 [02:13:01] Caller 20 (Diane):  
-Well, you know, what's interesting is I did say that on the air a couple years ago, and ironically, the following day when I was driving to work, and my husband has even said this to me. He said, "You know, every time you tell this story, it's like throwing the baby out with the bathwater." But I would like to say this because it's kind of scary, even being on the phone and saying it again. The next day, I was driving to work. There was a black SUV following me, and I had said this on the air, and Diane,
+Well, you know, what's interesting is I did say that on the air a couple years ago, and ironically, the following day when I was driving to work, and my husband has even said this to me. He said, "You know, every time you tell this story, it's like throwing the baby out with the bathwater." But I would like to say this because it's kind of scary, even being on the phone and saying it again. The next day, I was driving to work. There was a black SUV following me, and I had said this on the air, and-
 
-[02:13:29] Art Bell:  
-We're going to have to leave it at that. I understand black SUVs and other things that you might see or imagine, but again, it's kind of off topic for us right now. I think it's Margot. Is it in California? Yes,
+[02:13:28] Art Bell:  
+Diane, we're going to have to leave it at that. I understand black SUVs and other things that you might see or imagine, but again, it's kind of off topic for us right now. I think it's Margot. Is it in California? You're on.
 
-[02:13:44] Caller 21 (Margot):  
-It is. It's an honor, Art and Michael and Gary.
+[02:13:43] Caller 21 (Margot):  
+Yes, it is. It's an honor, Art and Michael and Gary.
 
 [02:13:49] Gary C. Ridenour:  
 Thank you,
@@ -1805,7 +1823,19 @@ Yeah, and I'm just wondering how does that work then with like frozen blood and 
 Good point.
 
 [02:23:31] Gary C. Ridenour:  
-Yeah, that's a good point. The and I'm not sure how I how to answer that one. That we do drug users sometimes the virus is actually in the needle and they'll inject and hand the needle to someone else who will draw something in into the needle and then inject themselves and there's not too much of a temperature drop with it. The back today, our blood is pretty well screened and everything, and I think I'm not sure if freezing. I'm pretty sure freezing does kill it, and a lot of our cases at the very beginning were confusing because people were actually living a double life and would come up HIV positive, and then claim it was from a blood transfusion when it actually wasn't. Sure. So that's kind of a smoky one. I'm sorry I couldn't give you a very good answer on that one.
+Yeah, that's a good point. The and I'm not sure how I how to answer that one. That we do drug users sometimes the virus is actually in the needle and they'll inject and hand the needle to someone else who will draw something in into the needle and then inject themselves and there's not too much of a temperature drop with it. The back today, our blood is pretty well screened and everything, and I think I'm not sure if freezing. I'm pretty sure freezing does kill it, and a lot of our cases at the very beginning were confusing because people were actually living a double life and would come up HIV positive, and then claim it was from a blood transfusion when it actually wasn't.
+
+[02:24:18] Art Bell:  
+Sure. Sure, sure.
+
+[02:24:19] Gary C. Ridenour:  
+Okay. So-
+
+[02:24:20] Caller 25 (Brian):  
+Fair enough.
+
+[02:24:21] Gary C. Ridenour:  
+That's kind of a smoky one. I'm sorry I couldn't give you a very good answer on that one.
 
 [02:24:26] Art Bell:  
 Okay, actually, that is a good answer, and there was a lot of that going on. Wildcard line one, you're on the air with Dr. Ridenour.

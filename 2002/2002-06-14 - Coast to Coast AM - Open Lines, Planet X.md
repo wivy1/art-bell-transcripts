@@ -422,10 +422,10 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Remember, ladies and gentlemen, we're only talking about a scenario here-one that some believe is true-that there may be a planet coming that'll wipe out nine tenths of the population on Earth, called Planet X. Others call it other things, but some say it's coming. So I thought tonight we'd have a program and talk about what if it's really true? I mean, what from a million different perspectives? If it's really true, what would our government do? Well, let's see. Barry in Rome, Georgia says, "All right, maybe after the government cronies go into the bunker and close the door, a major earthquake will hit and seal them in for ever." Maybe. Olivia in Seattle says, "Hey, Art, maybe Planet X is the third secret of Fátima." Oh. Well, one never knows what they did read as the third secret certainly didn't sound like it was worth keeping all that time, does it? And Caroline, Caroline in St. Louis, Missouri says, "With regard to loose women, might I remind our esteemed host?" Oh, thank you. That some of the world's great minds are loose women. All right, here we go. Let's begin at the bottom here. First-time caller line, you're on the air. Good morning.
 
 [00:44:51] Caller 7 (Jim):  
-Good morning, Art. This is Jim from Connecticut. Yes.
+Good morning, Art. This is Jim from Connecticut.
 
-[00:44:54] Art Bell:  
-Oh, yes, Jim.
+[00:44:53] Art Bell:  
+Yes. Oh, yes, Jim.
 
 [00:44:55] Caller 7 (Jim):  
 Well, you know, if I was in charge of the government or one of the movers and shakers, I would attempt to minimize the effect of this for as long as possible, in the hopes that it really wouldn't be that bad. And I'm going to posit something to you that I don't think anybody has come up with before. Regards.
@@ -899,7 +899,13 @@ Yep. And who better to let in than those who would yield the biggest ability to 
 Yes, I can. I can see it now. Knock knock.
 
 [01:01:18] Art Bell:  
+Yeah.
+
+[01:01:18] Caller 11 (John):  
 Who's there?
+
+[01:01:19] Art Bell:  
+Yeah.
 
 [01:01:20] Caller 11 (John):  
 Bill Gates. Oh, come on in.
@@ -1933,7 +1939,10 @@ There would have to be a few of those, but I mean, you'd have to imagine people 
 Yes. Yes.
 
 [01:42:23] Art Bell:  
-Huh. Yeah, there are those known comics.
+Uh huh.
+
+[01:42:24] Caller 24 (David):  
+Yeah, there are those known comics.
 
 [01:42:26] Art Bell:  
 So, which tier of comedians do you think you'd be in?
@@ -3228,7 +3237,7 @@ That would be really cool.
 All right, all right, you got it. Right now, it's under what's new, and you know, you can't keep things there forever. We should sort of use it as an instant, easy reference point for you to hit the website, and there it is. You know, what's new? First item, can't miss it. Even that, at that, you know, people do. They miss it. It's amazing. West of the Rockies, you're on the air. Good morning.
 
 [02:39:32] Caller 39:  
-Yeah. All right, Bill.
+Yeah. Art Bell?
 
 [02:39:34] Art Bell:  
 Yeah, that's me.

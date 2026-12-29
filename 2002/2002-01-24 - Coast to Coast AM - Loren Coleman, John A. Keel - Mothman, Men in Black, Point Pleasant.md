@@ -2306,7 +2306,7 @@ And as I watched, it slowly got smaller and smaller and faded away. And that was
 Giant Coke bottle? That's a new one.
 
 [02:54:23] John A. Keel:  
-Yeah, that isn't. I was of course taking medication for I had pneumonia at the time, and that probably helped.
+Yeah, that isn't. I was of course taking medication for I had pneumonia at the time, and that probably helped cause this.
 
 [02:54:34] Art Bell:  
 That's interesting. Wildcard line, you're on the air with John A. Keel. Hello. Hello.

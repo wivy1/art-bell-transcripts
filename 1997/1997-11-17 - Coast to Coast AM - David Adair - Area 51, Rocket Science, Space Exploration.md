@@ -3764,7 +3764,7 @@ So I thought that was interesting, and even one of the senators asked me about i
 Serial numbers.
 
 [03:22:21] David Adair:  
-Yeah. In case you need to replace an entity, you have the inscriptive code on it.
+Yeah. In case you need to replace an entity, you have the inscripted code on it.
 
 [03:22:27] Art Bell:  
 Boy, that makes all the sense in the world. We could do hours and hours and hours and hours. We actually have, but we could do many more, and we will. David Adair, what a pleasure to have had you on the program again. And by the way, thank you for being here on my inaugural night with WABC in New York.

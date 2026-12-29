@@ -1450,16 +1450,10 @@ Hi, hello. Thanks for having me on. On air.
 Sure. Where are you?
 
 [01:45:50] Caller 14:  
-Ah, coming from Las Vegas. Hot phone.
+Ah, calling from Las Vegas. Hot Talk 105.1.
 
 [01:45:52] Art Bell:  
-Hot one. Yes, sir.
-
-[01:45:54] Caller 14:  
-First, there are other people saying-
-
-[01:45:56] Art Bell:  
-Which, of course, would affect the guidance system, I guess, of the cruise missiles, or perhaps not. I think they have dual guidance systems, the terrain-following as well. I'm not sure. I'm not an expert on these matters, but there is a question about GPS, and there have even been almost jokes about Y2K compliance. And you know anything about any of that?
+Yes, sir. First, there are other people saying- which, of course, would affect the guidance system, I guess, of the cruise missiles, or perhaps not. I think they have dual guidance systems, the terrain-following as well. I'm not sure. I'm not an expert on these matters, but there is a question about GPS, and there have even been almost jokes about Y2K compliance. And you know anything about any of that?
 
 [01:46:20] Jeffrey Nyquist:  
 Well, I know that the GPS will affect the ability of ground and surface naval forces to navigate. I don't know how seriously because there are other methods available for navigation, and I believe it's true as you pointed out. I believe the missiles have backup navigational systems. Because obviously, our military also has anticipated the possibility of satellites being attacked, and it would be idiotic if our military were dependent on a satellite. I mean, we just had a DSP satellite that just went haywire when we launched it just recently.

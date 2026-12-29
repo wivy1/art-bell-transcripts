@@ -429,7 +429,13 @@ And a foot and nothing more.
 Sounds exactly like what I described to you.
 
 [00:30:39] Bill Miller:  
-Yes, it did. Firemen say firemen say you know that if somebody they they go to a lot of places where people have died from smoking in bed or whatever.
+Yes, it did.
+
+[00:30:39] Art Bell:  
+God. Um-
+
+[00:30:41] Bill Miller:  
+Firemen say, firemen say you know that if somebody they they go to a lot of places where people have died from smoking in bed or whatever.
 
 [00:30:49] Art Bell:  
 Sure.

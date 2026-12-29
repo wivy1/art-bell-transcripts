@@ -908,7 +908,7 @@ Well, in the case of gravity, gravity would be getting stronger, so it would be 
 So then everything would be getting heavier.
 
 [01:12:41] Paul J. Steinhardt:  
-Everything would be getting yes, in terms of gravity, be getting heavier. Yes.
+Everything would be getting- yes, I think in terms of gravity, would be getting heavier. Yes.
 
 [01:12:46] Art Bell:  
 What span of time do you imagine the cyclic tick to occur in? When it actually when the active part of it really began? Even though you say we're seeing signs now, when the active part really came along, how fast would it be?

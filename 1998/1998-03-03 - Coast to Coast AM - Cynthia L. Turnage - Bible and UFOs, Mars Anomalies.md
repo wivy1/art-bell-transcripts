@@ -1562,10 +1562,10 @@ And the moon rang for several hours after that, so it's definitely hollow on the
 Well, certainly from the outside, on the side we can see, it does not exactly look like a place you'd want to live, but you're right. Inside, who knows? East of the Rockies, you're on the air with Cynthia Turnage.
 
 [01:16:39] Caller 7 (Linda):  
-Yeah, Art, I wanted to ask a question. Good, a couple of them.
+Yeah, Art, I wanted to ask a question. Actually, a couple of them.
 
-[01:16:44] Art Bell:  
-All right.
+[01:16:42] Art Bell:  
+Good. All right.
 
 [01:16:44] Caller 7 (Linda):  
 Okay, I wanted to say that if you were thinking militarily, you know, like you're, you know, in an army, that would be the best place to position your troops on the back side of that.

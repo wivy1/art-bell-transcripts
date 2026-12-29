@@ -2501,7 +2501,7 @@ What is phenomenal this is more or less a comment, more than anything else. Alth
 Need heads to roll. I'd say that.
 
 [03:44:13] Caller 29 (Michael):  
-But also, I mean, we're living in a day and age where these guys, I believe, in Boston, across the nation, with French fry grief, and there's a multitude of things that are out there. My mind being totally coarsed by entities within our government and probably without, from without of our government. But we need to come to some consensus at some point that it'd be more advantageous for us to go ahead and get off of this fossil fuel addiction as soon as possible. Before I
+But also, I mean, we're living in a day and age where these guys, I believe, in Boston, across the nation, with French fry grease, and there's a multitude of things that are out there. My mind being totally coarsed by entities within our government and probably without, from without of our government. But we need to come to some consensus at some point that it'd be more advantageous for us to go ahead and get off of this fossil fuel addiction as soon as possible. Before I
 
 [03:44:47] Eugene Mallove:  
 Fully agree with it, and I'm working almost round the clock, you might say, for that very purpose.

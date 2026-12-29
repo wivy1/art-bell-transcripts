@@ -308,7 +308,13 @@ Yes, sir.
 Well, perhaps it was a shadow being.
 
 [00:37:54] Caller 6 (Paul):  
-I think it was. It seemed like it was more like several kinds of different kinds of beings. Like I remember hearing all kinds of different voices, like thousands of different kind of languages and things. And it didn't. You know, I was frightened, but it didn't seem like it was threatening. It was the funny part because it was, it just kind of moved towards the corner of the room, and then it was gone. And then I heard this hum outside of my apartment building because I live on the third floor. And then I thought maybe it was kind of like a, like maybe like a close encounter of some kind.
+I think it was. It seemed like it was more like several kinds of different kinds of beings. Like I remember hearing all kinds of different voices, like thousands of different kind of languages and things. And it didn't. You know, I was frightened, but it didn't seem like it was threatening. It was the funny part because it was, it just kind of moved towards the corner of the room, and then it was gone. And then I heard this hum outside of my apartment building because I live on the third floor.
+
+[00:38:12] Art Bell:  
+Mm-hmm.
+
+[00:38:14] Caller 6 (Paul):  
+And- and then I thought maybe it was kind of like a, like maybe like a close encounter of some kind.
 
 [00:38:36] Art Bell:  
 Well, you heard multiple languages, huh? Maybe it was the New World Order gathering from the UN, and they were observing your sleep cycle or something. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Hi.

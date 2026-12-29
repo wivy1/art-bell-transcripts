@@ -827,7 +827,13 @@ Well, there's a book out called Mary's Message to the World.
 I know all about it.
 
 [00:38:16] Caller 11:  
-Have you interviewed the author? Okay, just I've been hearing all this stuff about The Quickening, all these terrible things. And question comes up is, what can we do? And this book kind of deals with that. It kind of deals a little bit with free energy. She mentions using divine love.
+Have you? Have you had-
+
+[00:38:17] Art Bell:  
+Interviewed- interviewed the author.
+
+[00:38:18] Caller 11:  
+Okay, just I've been hearing all this stuff about The Quickening, all these terrible things. And question comes up is, what can we do? And this book kind of deals with that. It kind of deals a little bit with free energy. She mentions using divine love.
 
 [00:38:34] Art Bell:  
 Well, it's mostly a religious book.

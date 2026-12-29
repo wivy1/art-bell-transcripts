@@ -1792,7 +1792,19 @@ And there's a cat that wanders around the coffee shop, and it quacks. It does. I
 It does.
 
 [02:00:50] Caller 31 (Catherine):  
-It actually does, and it does it with an M instead of a Q, though. It maybe Qs are hard too, or something. So quack, quack, just like that. And it was-I found the start of the story. It was raised around ducks when it was a little bitty.
+It actually does, and it does it with an M instead of a Q, though. It maybe Qs are hard too, or something.
+
+[02:00:56] Art Bell:  
+So-
+
+[02:00:56] Caller 31 (Catherine):  
+It goes quack, mwack, just like that. And it was-I found the start of the story. It was raised around
+
+[02:01:04] Art Bell:  
+Ducks.
+
+[02:01:04] Caller 31 (Catherine):  
+ducks when it was little bitty.
 
 [02:01:07] Art Bell:  
 Yeah,
@@ -1852,10 +1864,22 @@ Well, mine isn't as is grand, I guess, for other people. But I mean, I work in t
 Right.
 
 [02:02:21] Caller 32 (Mike):  
-And we kind of got into a very nice conversation just about how much the country is actually based on, not only the country but I guess a lot of the world is based on people like stock boys and truckers bringing things places and getting them ready for production, especially food.
+And we kind of got into a very nice conversation just about how much the country is actually based on, not only the country but I guess a lot of the world is based on people like stock boys and truckers bringing things places and
+
+[02:02:37] Art Bell:  
+Oh.
+
+[02:02:37] Caller 32 (Mike):  
+getting them ready for production, especially food.
 
 [02:02:38] Art Bell:  
-You better believe it. Without truckers, we would not exist where I live.
+You better believe it.
+
+[02:02:39] Caller 32 (Mike):  
+Sure.
+
+[02:02:40] Art Bell:  
+Without truckers, we would not exist where I live.
 
 [02:02:44] Caller 32 (Mike):  
 Absolutely. I mean, I think one of the more basic and pointed things said in the conversation was there are no cows in New York City. I mean, they wouldn't have milk if it wasn't for trucks in New York City places and the most civilized you know places in the world. But and my wish, I think my miracle, would be that people like that could maybe, be seen on a higher plane, or maybe, receive a little bit more in return for all the work that they actually.
@@ -3058,10 +3082,10 @@ You have five litter boxes.
 Twenty-five cats.
 
 [02:56:21] Art Bell:  
-You have twenty-five.
+You have twenty-five cats.
 
-[02:56:21] Caller 49 (Eileen):  
-They're all spayed and neutered. I believe in that. I've rescued many cats, pregnant, and excuse me, I'm nervous talking to you, and I adore them so much. But I find homes for a lot of them.
+[02:56:22] Caller 49 (Eileen):  
+They're all spayed and neutered. I believe in that. I've rescued many cats, pregnant, and excuse me, I'm a little nervous talking to you, and I adore them so much. But I find homes for a lot of them.
 
 [02:56:35] Art Bell:  
 You better.

@@ -1842,8 +1842,20 @@ Well, in that area, just as an example, wouldn't there be great benefit to rever
 [02:00:29] David Anderson:  
 Yes, absolutely. As a matter of fact, that's one of the biggest areas, and that this is really I got to tell you, 60% of our research is based on refining the technology and developing it so it can be used for this. Initially, it'll be used in medical for accelerating cure times in research, in test experiments for you know development of cures and treatments for diseases. Eventually, though, the hope is that you will actually be able to use it on a living person for the stasis or the regression of a disease.
 
-[02:01:06] Art Bell:  
-You know, why haven't you been on Good Morning America? Why haven't you been on the Today Show? Why haven't you been on the NBC Evening News? 20/20. I don't know. All of them.
+[02:01:05] Art Bell:  
+Yikes. You know, why haven't you been on Good Morning America? Why haven't you been on the Today Show? Why haven't you been on the NBC Evening News?
+
+[02:01:14] David Anderson:  
+Actually-
+
+[02:01:14] Art Bell:  
+20/20.
+
+[02:01:15] David Anderson:  
+Yeah.
+
+[02:01:15] Art Bell:  
+I don't know. All of them.
 
 [02:01:17] David Anderson:  
 Actually, believe it or not, we have been on NBC. We have been in the Wall Street Journal. We do keep a little bit of low profile. Actually, this year is an exciting year for us because we will be bringing all of our research public before the end of the year.

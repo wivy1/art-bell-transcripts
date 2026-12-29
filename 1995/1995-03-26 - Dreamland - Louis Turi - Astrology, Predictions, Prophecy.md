@@ -473,7 +473,7 @@ I want you to open to page 46 and look at March 25th, like tonight, 26th, and yo
 Yes, I have it here, as a matter of fact, and I will read over it as we take some calls. You're right, March 25th was indeed a date.
 
 [00:34:02] Louis Turi:  
-One, two, three, four, five, six, seven, eight, nine, nine, nine line from the bottom. Uranus. Let me, Tami, I can read it for you. Keep in mind that Uranus also rules earthquake and volcano.
+One, two, three, four, five, six, seven, eight, nine, nine, nine line from the bottom. Uranus. Let me- if you want me, I can read it for you. Keep in mind that Uranus also rules earthquake and volcano.
 
 [00:34:13] Art Bell:  
 I'll read it. No, I'll read it. Keep in mind that Uranus also rules earthquakes and volcanoes.

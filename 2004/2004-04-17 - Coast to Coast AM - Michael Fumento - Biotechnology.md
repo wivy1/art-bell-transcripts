@@ -530,13 +530,19 @@ A knife is a tool. Well, so far these tools have all been for the good. No, nobo
 Right.
 
 [00:50:20] Michael Fumento:  
-So everything that we've seen so far along these lines. You've heard of cochlear implants. These are bionic. Rush-
+So everything that we've seen so far along these lines. You've heard of cochlear implants. These are bionic things-
 
 [00:50:28] Art Bell:  
-That's what Rush-
+Rush. That's what Rush had done.
 
 [00:50:29] Michael Fumento:  
-Limbaugh had, right? And these things-they don't just amplify noise like the old implants. These things will take a deaf person and give them hearing. So they're completely different from hearing aids. All of these things obviously have all been to the good, and so will what we're saying here. This is going to be for the good as well. But yes, there is potential for some of these things to be used in ways that we will find very disturbing.
+Rush Limbaugh had, right.
+
+[00:50:30] Art Bell:  
+Yes.
+
+[00:50:30] Michael Fumento:  
+And these things-they don't just amplify noise like the old implants. These things will take a deaf person and give them hearing. So they're completely different from hearing aids. All of these things obviously have all been to the good, and so will what we're saying here. This is going to be for the good as well. But yes, there is potential for some of these things to be used in ways that we will find very disturbing.
 
 [00:51:01] Art Bell:  
 I'm very- I love computers. I've got to say that right off the bat. However, I really do see the possibility for I mean once you're how can I put this right? Yeah, once you are connected to a computer, you're you have neural connections to a computer. Then I understand that to a certain point we control it, but at some point, wouldn't there be the possibility of a bidirectional beginning of a communication? In other words, at some point, couldn't we really totally begin to integrate with a computer, either using it or it using us? I don't know which way it would go.

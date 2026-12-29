@@ -2400,13 +2400,22 @@ And I've been drinking it all my life, not in great quantities, you know, just d
 Ooh.
 
 [02:35:32] Caller 15 (Missing Learjet Tim):  
-In my, you know, in my stool. Yes.
+In my, you know, in my stool.
 
-[02:35:35] Art Bell:  
-Oh,
+[02:35:34] Lorraine Day:  
+Urine?
 
-[02:35:35] Caller 15 (Missing Learjet Tim):  
-Stool. Yes, stool. So it was in testing. So I went in and had a bunch of tests on the barium and all that kind of stuff, and they said, "Well, we don't see any problem." But so I've been experimenting, and whenever I drink, you know, like five or six beer at once, it triggers in. It happens all over again. But if I stay away from it and I know the carrot juice. It really helps because it helps.
+[02:35:34] Art Bell:  
+Urine. Yes. Oh, stool.
+
+[02:35:35] Lorraine Day:  
+Stool?
+
+[02:35:36] Art Bell:  
+In your stool?
+
+[02:35:36] Caller 15 (Missing Learjet Tim):  
+Yes, stool. So it was intestine. So I went in and had a bunch of tests done, the barium and all that kind of stuff, and they said, "Well, we don't see any problem." But so I've been experimenting, and whenever I drink, you know, like five or six beer at once, it triggers in. It happens all over again. But if I stay away from it and I know the carrot juice. It really helps because it helps.
 
 [02:36:02] Art Bell:  
 Well, I'm not a doctor, but I don't think you should get blood in your stool from beer.

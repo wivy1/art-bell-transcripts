@@ -1673,10 +1673,16 @@ I know it's going to be visible mainly in the eastern portion of the U.S. as a f
 Yeah, it's going to rise in totality. Oh, now you guys out on the West Coast aren't going to get to see it.
 
 [02:07:53] Art Bell:  
-I know we're always cheated out of everything: elections, comets.
+I know we're always cheated out of everything: elections, comets, full moon.
 
-[02:07:58] Caller 14:  
-Oh, I don't know. It's been raining for three days here, so we haven't seen any comets. But it ought to be pretty good that day. Something about that day that's neat, if you're in a position to see it, is to stand where you can view each horizon because the sun will rise or the sun will set and the moon will rise at exactly the same time on April 3. And the moon, of course, will be rising in totality.
+[02:07:59] Caller 14:  
+Oh, I don't know.
+
+[02:08:00] Art Bell:  
+Full, full moon.
+
+[02:08:01] Caller 14:  
+It's been raining for three days here, so we haven't seen any comets. But it ought to be pretty good that day. Something about that day that's neat, if you're in a position to see it, is to stand where you can view each horizon because the sun will rise or the sun will set and the moon will rise at exactly the same time on April 3. And the moon, of course, will be rising in totality.
 
 [02:08:26] Art Bell:  
 Well, that ought to be something to see.

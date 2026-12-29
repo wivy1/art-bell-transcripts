@@ -1180,14 +1180,12 @@ See where it goes.
 Well, they should. If it is a cremation service, they should have no problem telling you exactly where they're located.
 
 [01:09:44] Caller 7 (Kathy):  
-And if they don't tell me that,
+And if they don't tell me, that's a pretty good sign.
 
 [01:09:45] Ann N. Martin:  
-Oh, then
+Oh, then be very suspicious.
 
-[01:09:46] Caller 7 (Kathy):  
-I'm very suspicious.
-
+[01:09:48] Caller 7 (Kathy):  
 And my other question was, you know, what about the agents that go into these animals, like the euthanasia agents, the controlled substances and heavy metals?
 
 [01:09:57] Ann N. Martin:  

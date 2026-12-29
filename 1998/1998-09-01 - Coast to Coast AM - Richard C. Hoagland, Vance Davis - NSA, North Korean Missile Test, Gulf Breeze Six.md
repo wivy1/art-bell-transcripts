@@ -71,7 +71,7 @@ No, Richard, that I don't. Either.
 We need to do a show where we focus.
 
 [00:03:25] Art Bell:  
-You know, wait a minute here. This may be a case of wag the dog. Now, at this, I'm starting to wonder if your thing about Old Navy is feeding them, and they're using it now, and they're just provoking you and everybody else who got into that Old Navy thing, and it's just a great advertising scheme for them.
+You know, wait a minute here. This may be a case of wag the dog. Now, at this point, Richard, I'm starting to wonder if your thing about Old Navy is feeding them, and they're using it now, and they're just provoking you and everybody else who got into that Old Navy thing, and it's just a great advertising scheme for them.
 
 [00:03:50] Richard C. Hoagland:  
 Well, if that's true, then the checks are late because they're not paying their royalties.
@@ -380,7 +380,25 @@ Okay, I had a TSC, you know, which is a top secret clearance code word to work t
 Yeah, lay it all. Yeah, lay it all out. You have nothing to hide.
 
 [00:19:47] Vance Davis:  
-And they said, "Is anything else?" I said, "No." Well, wait. They said, "Candy bars? You're our kind of guy." That's right. In fact, it was a Milky Way. The fear of dad got to me at the time, so I never stole anything after that. What's interesting? They brought out after I said no, I don't have anything else, dad. A pile of papers, probably a good quarter inch thick, and said, "Well, what's this?" And I'm looking, I flip it open, and it's my class work and the information on me when I was 16, 15 through 16 years old, taking Silva Mind Control.
+And they said, "Is anything else?" I said, "No." Well, wait. They said, "Candy bars? You're our kind of guy." That's right. In fact, it was a Milky Way. The fear of dad got to me at the time, so I never stole anything after that. What's interesting, they brought out, after I said, "No, I don't have anything else to add," a pile of papers,
+
+[00:20:08] Art Bell:  
+Mm-hmm.
+
+[00:20:09] Vance Davis:  
+Probably a good quarter inch thick,
+
+[00:20:11] Art Bell:  
+Mm-hmm.
+
+[00:20:11] Vance Davis:  
+And said, "Well, what's this?" And I'm looking at it, I flip it open.
+
+[00:20:15] Art Bell:  
+And?
+
+[00:20:15] Vance Davis:  
+And it's my, my class work and the information on me when I was 16, 15 through 16 years old, taking Silva Mind Control.
 
 [00:20:26] Art Bell:  
 Taking Silva Mind Control.
@@ -605,7 +623,7 @@ Oh, they dropped it like a 3-pound ball.
 Yeah, and the whole thing ended as a mystery. And I take it that you can't tell me what the security items are that caused them to drop this, or can you?
 
 [00:28:20] Vance Davis:  
-I only have, or to be honest with you, is I only have my perceptions of why. We do know that was in meetings with the Joint Chiefs and his cabinet when they were told to basically get us out of there, release it, and drop the whole thing to leave it to the public mind.
+I only have, Art, to be honest with you, is I only have my perceptions of why. We do know that President Bush was in meetings with the Joint Chiefs and his cabinet when they were told to basically get us out of there, release it, and drop the whole thing to leave it to the public mind.
 
 [00:28:42] Art Bell:  
 You must know.

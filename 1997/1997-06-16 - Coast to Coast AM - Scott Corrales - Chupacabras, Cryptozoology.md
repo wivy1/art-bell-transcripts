@@ -305,7 +305,13 @@ But no one ever clocked it as it was flying by or anything.
 There are people who claim they have seen it scurrying across the road or by the road. Many human sightings.
 
 [00:27:50] Scott Corrales:  
-That is very correct. I think the very first sighting of that sort was in Canóvanas, where some people were waiting for the bus in the early afternoon, and they thought they saw a dog running toward them on all fours. It happened to be Chupacabra. People have seen it scurrying across Highway Three in Puerto Rico, both daytime and at night, and I believe the same applies in Mexico. People have actually seen it engaging in you know chicken crossing the road kind of behavior. However, at this point, just one, I just want to add, the variety of sightings in Mexico became wildly different from the settings in Puerto Rico. At one point, where you actually had federales and municipal policemen taking pot shots at a gigantic winged humanoid creature, something like a Bigfoot with wings, almost. And this creature was jumping fences and eluding the police. So we were getting a variety of different entities being seen in Mexico at that at some point. And even a bona fide vampire bat called the Vampiro Spectre, which apparently had a tremendous wingspan, was also being seen in southern Mexico at the time. So, whereas the Puerto Rican situation was rather controlled, you had the one perpetrator to deal with. Mexico was a free fire area.
+That is very correct. I think the very first sighting of that sort was in Canóvanas, where some people were waiting for the bus in the early afternoon, and they thought they saw a dog running toward them on all fours. It happened to be Chupacabra. People have seen it scurrying across Highway Three in Puerto Rico, both daytime and at night, and I believe the same applies in Mexico. People have actually seen it engaging in you know chicken crossing the road kind of behavior. However, at this point, just one, I just want to add, the variety of sightings in Mexico became wildly different from the settings in Puerto Rico. At one point, where you actually had federales and municipal policemen
+
+[00:28:39] Art Bell:  
+Right.
+
+[00:28:39] Scott Corrales:  
+taking pot shots at a gigantic winged humanoid creature, something like a Bigfoot with wings, almost. And this creature was jumping fences and eluding the police. So we were getting a variety of different entities being seen in Mexico at that at some point. And even a bona fide vampire bat called the Vampiro Spectre, which apparently had a tremendous wingspan, was also being seen in southern Mexico at the time. So, whereas the Puerto Rican situation was rather controlled, you had the one perpetrator to deal with. Mexico was a free fire area.
 
 [00:29:18] Art Bell:  
 I take it you saw Jurassic Park.

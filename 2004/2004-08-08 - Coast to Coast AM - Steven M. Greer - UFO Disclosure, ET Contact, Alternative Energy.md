@@ -1337,7 +1337,13 @@ Well,
 I mean, this is why you're-I mean-you're such so great for doing this kind of show and letting someone like me talk to millions of people about what's really going on.
 
 [01:12:41] Art Bell:  
-Well, I think I'm looking at the whole world situation. I look carefully, as you know, at the environment. I wrote with Whitley Strieber, "The Coming Global Superstorm," made it into a big movie, environmental impact type stuff. I see what's going on in the world, and it seems to me that if our situation, which is becoming rather dire, in my opinion, is going to proceed exponentially quicker and quicker down the path we're going, and something doesn't intervene, we've got trouble really immediately ahead, big trouble.
+Well, I think I'm looking at the whole world situation. I look carefully, as you know, at the environment. I wrote with Whitley Strieber, "The Coming Global Superstorm," made it into a big movie, environmental impact type stuff. I see what's going on in the world, and it seems to me that if our situation, which is becoming rather dire, in my opinion,
+
+[01:13:01] Steven M. Greer:  
+You bet.
+
+[01:13:02] Art Bell:  
+Is going to proceed exponentially quicker and quicker down the path we're going, and something doesn't intervene, we've got trouble really immediately ahead, big trouble.
 
 [01:13:14] Steven M. Greer:  
 You bet, we do. And there's a wonderful Chinese saying that I often like to quote, that says that you know, unless we change directions, we're likely to end up where we're going. Everyone laughs, and I say, well, you need to look at where we're going. You have to take the pulse of things. And yet, what I say to people is that the Earth is going to be here, and humanity is going to be here. The question is, are we willing to manifest the courage and exercise our free will? I mean, speaking sort of metaphysically, if you will, this is the sphere of free will, and we can use it for good or for ill. And it's time for the good people to step up to the plate. I want to tell you a story. And I mean, maybe I'm talking out of turn, and it's late, and I'm jet lagged and everything. But I had I was with Claiborne Pell, and everyone knows Senator Pell by the Pell Grants that they went to college on. And if you were poor, like I was, and didn't have the money to go to college, and I had the opportunity to meet this great man once out here in California, when I was doing a briefing for a board of directors of a think tank out here, and Claiborne Pell came out just for this meeting, and I was briefing all this whole group on the whole extraterrestrial and covert program area, and is out here in the Bay Area where I am now in Northern California. Well, interestingly, we were out on the we were right next to George Lucas's ranch, which he did Star Wars.

@@ -950,10 +950,10 @@ I've been told by many people that they swear that they know somebody that happe
 Well, what are we to imagine, though? I mean, here's a picture of a girl with a smiling cell phone and the dog, to substantiate where the hell that come from?
 
 [01:00:46] Richard Roeper:  
-Well, we’re to imagine that maybe the tabloid paid a model a couple hundred dollars to pose with Sparky and a cell phone because
+Well, we’re to imagine that maybe the tabloid paid a model a couple hundred dollars to pose with Sparky and a cell phone because it's a fun story, you know.
 
-[01:00:52] Art Bell:  
-It's a fun story. I see. All right. Well, let's see. You've got so many here that I want to know about the bar the prehistoric Barbie doll.
+[01:00:55] Art Bell:  
+I see. All right. Well, let's see. You've got so many here that I want to know about the bar the prehistoric Barbie doll.
 
 [01:01:04] Richard Roeper:  
 Yeah, that's kind of a fun one. That's the story about the burnt out hippie who keeps digging up things in his backyard and thinking he's found artifacts from a previous time, and he sends them in to the Smithsonian, and they finally write him a letter back in very technical terms, explaining to him that what he thinks is this prehistoric fossil is actually a Barbie doll, and they use all these terms that make it seem like you know they're basically trying to tell him, hey, you know you're nuts and you're wasting our time. And supposed letter from the Smithsonian has been circulating for years because it's like it's supposed to be example of how they're wasting our time with government money and resources by responding to these nutcases. But you call the Smithsonian and they say, look, you know we've never had anybody who's received a Barbie doll, and if we did, we wouldn't waste our time sending him a letter back explaining to him that he sent us a Barbie doll.
@@ -1103,7 +1103,13 @@ I've seen the things on your website.
 My wife is is half Filipino. For God's sakes, I would never write such a thing. But somebody did it. Put my name to it, and they refuse to not believe it.
 
 [01:14:13] Richard Roeper:  
-Yeah, and that's the unfortunate fallout from this, Art. No matter what you do, and you're doing the right thing because to ignore it is not going to make the problem go away. So you've got to put. You have done what many of these companies have done, where you just go right after the source. You try to issue the denials. You put the information on the website. You do everything you can, but you, as you know all too well, there are just going to be people who are only going to hear the urban legend and never hear the denial or never see the denial. Of course. And they're going to repeat it, and they think that they're performing some sort of information service. Well, here's what this guy said. Unfortunately, they're contributing to the problem. That's why I always caution people. It's fun to talk about these things, even to share them on the internet. But you know what? At least let people know. Hey, this is a fun urban legend. It's not true. In your case, not a fun urban legend.
+Yeah, and that's the unfortunate fallout from this, Art. No matter what you do, and you're doing the right thing because to ignore it is not going to make the problem go away. So you've got to put. You have done what many of these companies have done, where you just go right after the source. You try to issue the denials. You put the information on the website. You do everything you can, but you, as you know all too well, there are just going to be people who are only going to hear the urban legend and never hear the denial or never see the denial.
+
+[01:14:38] Art Bell:  
+Of course.
+
+[01:14:38] Richard Roeper:  
+And they're going to repeat it, and they think that they're performing some sort of information service. Well, here's what this guy said. Unfortunately, they're contributing to the problem. That's why I always caution people. It's fun to talk about these things, even to share them on the internet. But you know what? At least let people know. Hey, this is a fun urban legend. It's not true. In your case, not a fun urban legend.
 
 [01:14:58] Art Bell:  
 Yeah, there are some fun. A lot of fun urban legends, and a lot that are not so funny. They can be damaging either to people, or, as you point out, to companies. Yeah. And and there've been a lot of those. There also have been a lot of urban legends that have surrounded movies. Now, the best of those has got to be, and and you know I'm afraid I believe this one Three, Three Men and a Baby. Now, there is it's either I don't know what it is. It's a single frame in Three Men and a Baby that would purport to show either a cardboard cutout or a ghost, but it's only one single frame of a boy, and I don't want to attack this one until we get back because we're at the top of the hour. But I guess you're going to tell me it's not true, huh?
@@ -1514,7 +1520,13 @@ Yes, sir.
 I've a question for Richard. Has he ever on Three Men and a Baby? Has he ever watched it past where you see the figurine in the window? You know how the movie will pan right, and usually most people stop it, but if you watch it further in slow motion as they come back past the window, the figurine is gone. And if you look in the left-hand corner by the curtain, there is a shotgun sitting stock or stock down with the barrel up in that corner.
 
 [01:40:42] Richard Roeper:  
-I know what you're talking about. It does seem to be a shotgun, and I guess again I think it has something to do with the continuity where something was left there. And it really is when you think about it for a major motion picture, really sloppy filmmaking. Yeah. But I'll tell you what. I'll take a look at it one more time. And there is something, as you mentioned, Art. There's something eerie about that picture, even when you know the truth. I don't know. It does have a strange look to it.
+I know what you're talking about. It does seem to be a shotgun, and I guess again I think it has something to do with the continuity where something was left there. And it really is when you think about it for a major motion picture, really sloppy filmmaking.
+
+[01:40:53] Art Bell:  
+Yeah.
+
+[01:40:53] Richard Roeper:  
+But I'll tell you what. I'll take a look at it one more time. And there is something, as you mentioned, Art. There's something eerie about that picture, even when you know the truth. I don't know. It does have a strange look to it.
 
 [01:41:04] Art Bell:  
 It's just hard to buy that in the editing process they could get a frame in there like that. It's just it's hard to buy. I mean, I guess anything can happen, so
@@ -1805,7 +1817,19 @@ And I work in the movie industry. And about it being sort of shoddy filmmaking a
 So you're saying it's absolutely possible at times.
 
 [01:51:54] Caller 7:  
-Oh, absolutely, 100. Yeah, you get crews that are trying to do x number of shots a day and trying to do so many things at once, and it sometimes the little things get messed. Sure. There's actually a whole books on little flubs and right. Really famous one is Raiders of the Lost Ark when he falls down into the pit and he lands in the cobras right in front of him. You can see the reflection of the cobra in the glass that they're using to separate between him and the snake.
+Oh, absolutely, 100. Yeah, you get crews that are trying to do x number of shots a day and trying to do so many things at once, and it sometimes the little things get missed.
+
+[01:52:06] Richard Roeper:  
+Sure.
+
+[01:52:07] Caller 7:  
+There's actually a whole books on little flubs and
+
+[01:52:10] Richard Roeper:  
+Right.
+
+[01:52:11] Caller 7:  
+A really famous one is Raiders of the Lost Ark when he falls down into the pit and he lands in the cobras right in front of him. You can see the reflection of the cobra in the glass that they're using to separate between him and the snake.
 
 [01:52:25] Art Bell:  
 You're kidding?
@@ -1980,7 +2004,13 @@ To the right, there's a there's three different ways to get up there. I believe 
 Why would anybody put a phone booth in a place where you'd need a four-wheel-drive vehicle to get to it?
 
 [02:00:04] Chad Martin:  
-Well, I tell you, Art, there used to be a mine up there in the '60s, and the phone company put that phone in there so the miners would be able to call home to their families. Oh. And I believe it was 1968 that the mine closed, and the phone company never bothered to went up there and take the phone out.
+Well, I tell you, Art, there used to be a mine up there in the '60s, and the phone company put that phone in there so the miners would be able to call home to their families.
+
+[02:00:12] Art Bell:  
+Oh.
+
+[02:00:12] Chad Martin:  
+And I believe it was 1968 that the mine closed, and the phone company never bothered to went up there and take the phone out.
 
 [02:00:19] Art Bell:  
 You're kidding? So that phone booth, to this very day, remains there.
@@ -2055,7 +2085,19 @@ I really don't know. I mean, I don't. Some callers. I had a caller from a guy in
 Well, yeah.
 
 [02:03:25] Chad Martin:  
-And and and women from Paris, France. Women from Paris. Oh, women from Paris. Women from Germany. Women from Tahiti. Really? Oh, the girls from Tahiti just laugh and laugh and laugh and just scream. ‘We love American men.’
+And and and women from Paris, France.
+
+[02:03:27] Art Bell:  
+Women from Paris.
+
+[02:03:28] Chad Martin:  
+Oh, women from Paris. Women from Germany. Women from Tahiti.
+
+[02:03:31] Art Bell:  
+Really?
+
+[02:03:32] Chad Martin:  
+Oh, the girls from Tahiti just laugh and laugh and laugh and just scream. ‘We love American men.’
 
 [02:03:37] Art Bell:  
 We love American men. Have you ever met anybody that you have talked to on that phone?
@@ -2799,7 +2841,19 @@ Yes.
 And did you manage to tape the voices of the people calling, or
 
 [02:32:36] Chad Martin:  
-Actually, I haven't been able to do that. I'm someone has. I'm involved in a a film crew found me one night when I was up there after a film crew. A film crew from L. A. came up to shoot a short documentary on the loneliest phone booth on the planet. They they pulled Art. Art, listen to this. It's like one in the morning. I'm out in the middle of nowhere. I got a sleeping bag over my head. I got three candles lit, and off in the distance because you can see, you know, miles away. Oh yeah. I see these lights coming toward me, and I'm thinking, my God, I don't have aliens and humans coming at me right now. I feel safer, you know. Who drives in the middle of the desert at this time of night? Are they dumping a body out? Are they seeing my candles? I'm blowing out candles. Yup. I still can't let go of the phone. I'm talking to this girl in Germany. They pull up. It turns out the LA film crew. they look at my journal, my phone log. They look at me, and they find out what I've been doing out there. Now I'm in this independent film, and they shot a bunch of footage of it. And it's just.
+Actually, I haven't been able to do that. I'm someone has. I'm involved in a a film crew found me one night when I was up there after a film crew. A film crew from L. A. came up to shoot a short documentary on the loneliest phone booth on the planet. They they pulled Art. Art, listen to this. It's like one in the morning. I'm out in the middle of nowhere. I got a sleeping bag over my head. I got three candles lit, and off in the distance because you can see, you know, miles away.
+
+[02:33:02] Art Bell:  
+Oh yeah.
+
+[02:33:02] Chad Martin:  
+I see these lights coming toward me, and I'm thinking, my God, I'd rather have aliens than humans coming at me right now. I'd feel safer, you know. Who drives in the middle of the desert at this time of night? Are they dumping a body out? Are they seeing my candles? I'm blowing out candles.
+
+[02:33:14] Art Bell:  
+Yup.
+
+[02:33:14] Chad Martin:  
+I still can't let go of the phone. I'm talking to this girl in Germany. They pull up. It turns out the LA film crew. they look at my journal, my phone log. They look at me, and they find out what I've been doing out there. Now I'm in this independent film, and they shot a bunch of footage of it. And it's just.
 
 [02:33:30] Art Bell:  
 Are you going to? Are you going to be in some sort of a, A and E special or something?
@@ -3383,7 +3437,13 @@ Well, I'm going to stop by there one day.
 Huh?
 
 [03:00:54] Caller 16 (Chris):  
-Got a nice videotape of our Canadian singer up here. What's his name? Accord. Oh, my mind's stumped right now. That's right. Anyways, I can drop that down there for you when I drop by there. What I wanted to know was, do you remember if he said it was south of Interstate 15? There's a recreation area called Providence. You know,
+Got a nice videotape of our Canadian singer up here. What's his name? Accord. Oh, my mind's stumped right now.
+
+[03:01:04] Art Bell:  
+That's right.
+
+[03:01:04] Caller 16 (Chris):  
+Anyways, I can drop that down there for you when I drop by there. What I wanted to know was, do you remember if he said it was south of Interstate 15? There's a recreation area called Providence. You know,
 
 [03:01:16] Art Bell:  
 I had the sense that he didn't want to tell us exactly where it was, and I don't blame him.

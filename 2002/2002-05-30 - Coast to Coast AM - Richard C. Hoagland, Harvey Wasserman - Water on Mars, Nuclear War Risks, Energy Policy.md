@@ -2236,10 +2236,10 @@ Caller,
 Hold on. See, this is what's typical of Greenpeace. Okay, caller. We do have information. You know that's people that represent the people that know something about nuclear energy. Then Greenpeace says you're lying. Yeah, of course you're going to lie. You need a job.
 
 [02:08:45] Art Bell:  
-Caller, hold on. Well,
+Caller, hold on.
 
 [02:08:47] Harvey Wasserman:  
-First of all, I get a dollar a year, so it ain't much of a job. And second of all, you know I've been with this for 30 years.
+Well, first of all, I get a dollar a year, so it ain't much of a job. And second of all, you know I've been with this for 30 years.
 
 [02:08:51] Caller 1 (Brian):  
 I'm talking about my job.

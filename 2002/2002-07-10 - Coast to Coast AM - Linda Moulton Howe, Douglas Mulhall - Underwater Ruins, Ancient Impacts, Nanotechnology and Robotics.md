@@ -1037,7 +1037,7 @@ Precisely. It's nothing new, and it sounds like old hat. But the reality is that
 Yes, but I would ask, in the real world here, what weapon is it that we've developed? And most weapons have positive aspects to them. I mean, nuclear power has a positive aspect to it, nuclear energy. What what weapon is it we've developed on Earth so far and haven't used?
 
 [02:23:02] Douglas Mulhall:  
-You're absolutely correct, and you can say the same thing about nature. For example, nature has hit the planet relatively infrequently, but certainly with asteroids that have caused a lot of damage here, and as you mentioned earlier, have also opened the window for other species to go ahead. The reason I'm saying that is because we're not the only ones with those kinds of weapons, and we still face this reality out there, that there are some natural threats that are just as nasty as we.
+You're absolutely correct, and you can say the same thing about nature. For example, nature has hit the planet relatively infrequently, but certainly with asteroids that have caused a lot of damage here, and as you mentioned earlier, have also opened the window for other species to go ahead. The reason I'm saying that is because we're not the only ones with those kinds of weapons, and we still face this reality out there, that there are some natural threats that are just as nasty as we humans are.
 
 [02:23:31] Art Bell:  
 Well, yes, perhaps so, but for the very first time, we are approaching an area and a time in science when our hand can do what nature previously only has been able to do, and that is provide such a giant kaboom that it makes an evolutionary leap.

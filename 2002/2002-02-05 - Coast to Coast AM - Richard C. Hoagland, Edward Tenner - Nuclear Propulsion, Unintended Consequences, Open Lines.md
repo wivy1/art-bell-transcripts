@@ -107,7 +107,13 @@ Space is a good place for one of those.
 Space is perfect. Sure. People looked at me in the last couple of days when I'm talking about this, and they say, "Are you out of your mind? We have to keep nuclear power out of space." And I said, "Have you forgotten that big bright thing up there called the sun?" I mean, the only place that nuclear power really belongs is in space.
 
 [00:10:59] Art Bell:  
-The only problem that I see is getting it from here to there. Yes.
+The only, the only problem that I see is getting it from here to space.
+
+[00:11:03] Richard C. Hoagland:  
+There.
+
+[00:11:03] Art Bell:  
+Yes.
 
 [00:11:04] Richard C. Hoagland:  
 And you can do that by the proper containerization, and you do a lot of testing on the ground, and you smash these things, and you drop them out of airplanes, and you know run locomotives into them, and you make sure that when they get smashed, they don't break, and then you assemble them in orbit, so that you only fire them up once they're up there.
@@ -614,7 +620,19 @@ Not much more than current chemical trip times, which is less than a year. But y
 Right.
 
 [00:34:40] Richard C. Hoagland:  
-It's protons from the sun. Right. It's flare particles from an energetic sun. Right. And as you know, the sun is doing weird things.
+It's protons from the sun.
+
+[00:34:42] Art Bell:  
+Right.
+
+[00:34:42] Richard C. Hoagland:  
+It's flare particles from an energetic sun.
+
+[00:34:45] Art Bell:  
+Right.
+
+[00:34:45] Richard C. Hoagland:  
+And as you know, the sun is doing weird things.
 
 [00:34:47] Art Bell:  
 Oh, I know.
@@ -1493,7 +1511,13 @@ That's when the neutrino intensity goes just goes through the roof.
 I see. All right. Well, we'll look forward to that. A number of predictions that have been made on the show like that have fallen through lately. Thankfully, actually, the zombie head isn't. There was that fellow, and boy, I'll tell you, they were all set bury him and or incinerate his body, as I recall. And he woke up. That would be really disconcerting. I believe they put you on a little conveyor belt in a in probably a cardboard casket or something, and they wheel your butt into the flames where you are consumed. Can you imagine in any stage of that process waking up, hearing the furnace, feeling your feet begin to get warm, starting to scream? Wildcard line, you're on the air. Good morning. Hello.
 
 [01:35:10] Caller 8 (Damien):  
-Hello. Oh, hey. Hey. Sorry, I was turning down my phone.
+Hello. Oh, hey.
+
+[01:35:11] Art Bell:  
+Hey.
+
+[01:35:12] Caller 8 (Damien):  
+Sorry, I was turning down my phone.
 
 [01:35:13] Art Bell:  
 Well, don't you can't turn down your phone. Turn down your radio.

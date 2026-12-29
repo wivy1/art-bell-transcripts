@@ -3132,16 +3132,34 @@ Oh, yes, I remember that, lady.
 Remember that one?
 
 [02:20:10] Caller 13 (Barbara):  
-Yes, I do. I remember it very well. It was an extraordinary afternoon, I was hoping so much that you would call on me when I was there, but I have to tell you when I left.
+Yes, I do. I remember it very well. It was an extraordinary afternoon, I was hoping so much that you would call on me when I was there, but I have to tell you when I left, though-
 
-[02:20:21] James Van Praagh:  
-Though it's up to Spirit, it's not up to me, though.
+[02:20:22] James Van Praagh:  
+It's up to Spirit, it's not up to me, though.
 
 [02:20:24] Caller 13 (Barbara):  
-Well, it was wonderful. It was wonderful just experiencing everything. Thank you. Okay, who I would like to know if is available to give messages to me is boyfriend Pete.
+Well, it was wonderful. It was wonderful just
+
+[02:20:26] James Van Praagh:  
+Thank you.
+
+[02:20:26] Caller 13 (Barbara):  
+experiencing everything.
+
+[02:20:28] James Van Praagh:  
+Thank you very much.
+
+[02:20:28] Caller 13 (Barbara):  
+Okay, who I would like to know if is available to give messages to me is boyfriend Pete.
 
 [02:20:35] James Van Praagh:  
-Your boyfriend Pete. Okay. He died quickly.
+Your boyfriend Pete.
+
+[02:20:36] Caller 13 (Barbara):  
+Mm-hmm.
+
+[02:20:36] James Van Praagh:  
+Okay. He died quickly?
 
 [02:20:42] Caller 13 (Barbara):  
 Yes.

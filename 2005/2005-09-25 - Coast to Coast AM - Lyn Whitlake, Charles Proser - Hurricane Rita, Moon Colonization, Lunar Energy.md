@@ -938,7 +938,13 @@ Yes. In fact, there's a very intelligent scientist, David Criswell, at the Unive
 Right, and you're making the case what that solar power in orbit, solar power in orbit in the long run is not economically nor scientifically feasible because things would hit it. The amount of junk after a while that we'd have up there would be overwhelming to the point that it would make it not practical.
 
 [01:20:42] Charles Proser:  
-Well, that's it's one concern. Now there's ways around it. You know, a space junk man, space vacuum cleaner, something to keep cleaning it up. Yeah, but it would be continually degrading. You know, the but the main problem is again the cost to orbit at $10,000 a kilo. That's coming down, but only as private enterprise gets into it, like Elon Musk and his rocket and Rutan and their ways to try to get into orbit. The space elevator may be the answer.
+Well, that's it's one concern. Now there's ways around it. You know, a space junk man, space vacuum cleaner, something to keep cleaning it up.
+
+[01:20:55] Art Bell:  
+Yes.
+
+[01:20:55] Charles Proser:  
+But it would be continually degrading. You know, the but the main problem is again the cost to orbit at $10,000 a kilo. That's coming down, but only as private enterprise gets into it, like Elon Musk and his rocket and Rutan and their ways to try to get into orbit. The space elevator may be the answer.
 
 [01:21:15] Art Bell:  
 Yes, you want to go ahead and explain that concept.

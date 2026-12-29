@@ -536,7 +536,13 @@ I saw I saw an explosion, and then I saw people dying, and I knew it was a nucle
 Right.
 
 [00:54:51] Dannion Brinkley:  
-And I saw radiation, and I was seeing mutations, and I was seeing children dying, and I was seeing abandoned places in this big explosion. And I knew it was called Wormwood. Now I didn't know that back then because I didn't speak Russian or Ukrainian. That wormwood, which is a bittersweet herb that's used for detesting and tonics or natural remedies, that the Ukrainian word for wormwood is Chernobyl. And I just wrote all this down. I said the Soviet Union would collapse in 1989 as part of it. I said the America would go to war in the early parts of 1990, and it would be in the Middle East, and it would be called Storm something. I mean, I said that by 1995, America would be in a place in economic collapse because of literally a conspiracy.
+And I saw radiation, and I was seeing mutations, and I was seeing children dying, and I was seeing abandoned places in this big explosion. And I knew it was called Wormwood. Now I didn't know that back then because I didn't speak Russian or Ukrainian. That wormwood, which is a bittersweet herb that's used for detesting and tonics or natural remedies,
+
+[00:55:13] Art Bell:  
+Mm-hmm.
+
+[00:55:13] Dannion Brinkley:  
+that the Ukrainian word for wormwood is Chernobyl. And I just wrote all this down. I said the Soviet Union would collapse in 1989 as part of it. I said the America would go to war in the early parts of 1990, and it would be in the Middle East, and it would be called Storm something. I mean, I said that by 1995, America would be in a place in economic collapse because of literally a conspiracy.
 
 [00:55:37] Art Bell:  
 Dannion, how did you this manner of recording? You wrote these things down. And how do we know? In other words, did somebody else see them? Did you put them in print? Did you publish them? All of this done?

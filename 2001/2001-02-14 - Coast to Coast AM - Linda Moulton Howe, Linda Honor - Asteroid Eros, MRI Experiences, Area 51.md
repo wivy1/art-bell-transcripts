@@ -2057,7 +2057,7 @@ So I went to bed and laying there, still thinking about it, and I then I just th
 But it was just you.
 
 [03:04:15] Caller 13:  
-They didn't wake up. But what I first thought it was, we have a neighbor that just lives next to us that drives a diesel, and I thought, well, he's coming down our lane with it, with his engine brakes on. But then I thought impossible. He wouldn't be using it since it breaks, you know. 
+They didn't wake up. But what I first thought it was, we have a neighbor that just lives next to us that drives a diesel, and I thought, well, he's coming down our lane with it, with his engine brakes on. But then I thought, that's impossible. He wouldn't be using his engine brakes, you know. 
 
 [03:04:32] Art Bell:  
 So in fact, what was it?
@@ -2462,7 +2462,13 @@ Yeah, it just said I'm a furry ball, and I said, oh, okay. So then I'm telling W
 No, but I can see as a cat would like a fuzzy light ball.
 
 [03:28:24] Caller 16:  
-It's probably kind of like a tennis ball sort of thing, but it's a light ball, but you. Actually touch them. But you know people that see them probably don't reach out and grab them. I didn't know it was a light ball. I just let it roll over my hand and it felt, it felt. Did you ever touch a chinchilla?
+It's probably kind of like a tennis ball sort of thing, but it's a light ball, but you can actually touch them. But you know people that see them probably don't reach out and grab them.
+
+[03:28:37] Art Bell:  
+Mm-hmm.
+
+[03:28:38] Caller 16:  
+Since I didn't know it was a light ball, I just let it roll over my hand and it felt, it felt. Did you ever touch a chinchilla?
 
 [03:28:45] Art Bell:  
 Oh, no.

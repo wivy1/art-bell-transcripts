@@ -2767,8 +2767,20 @@ It actually is a really good theory, and I, you know, in some dark ways, I agree
 [02:32:46] Barbara McBeath:  
 And we have recorded voices that sound much younger than eight or nine. We've recorded voices that some of them sound like about three or four.
 
+[02:32:56] Brendan Cook:  
+Yeah.
+
 [02:32:56] Art Bell:  
-Yeah, just after they've been talking for a little bit. Yes. Yeah. Yeah. East of the Rockies, you're on the air with the GIS. Hi,
+Just, just after they've been talking for a little bit.
+
+[02:32:59] Barbara McBeath:  
+Uh-huh.
+
+[02:32:59] Brendan Cook:  
+Yes.
+
+[02:33:00] Art Bell:  
+Yeah. East of the Rockies, you're on the air with the GIS. Hi,
 
 [02:33:04] Caller 12:  
 Hi, Art. Hello to your guests there this morning. These people give me my favorite shows. I just love these shows.

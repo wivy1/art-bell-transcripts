@@ -962,7 +962,13 @@ Exactly. Motion. Motion is the way we measure it. Exactly. But motion requires m
 Yes.
 
 [01:22:24] Lawrence M. Krauss:  
-But it could be at very, very earliest instance when all of the mass of the universe was in a region smaller than the size of the atom. That space itself, the concept of space itself, breaks down. It's not a good quantity. We don't know. We know that if we take the classical notions of space and time and try and apply them back then, then you get nonsensical predictions. And so it could just be that a better theory of space and time would give us better predictions, or it could be that space and time themselves actually grew out of the Big Bang, and therefore the classical notions that we use to describe the reality we experience don't apply back then. Just like at quantum mechanical levels, just like at the level of individual atoms, many of the classical notions that are associated with motions of a baseball when a batter hits it, don't apply anymore. When you're talking about electrons and atoms, we've had to learn that you know our myopia, our cosmic myopia, is rivat. It's one of the greatest things about science. It forces us to realize that the way we view the world and what we think is sensible need not always be right.
+But it could be at very, very earliest instance when all of the mass of the universe was in a region smaller than the size of the atom. That space itself, the concept of space itself, breaks down. It's not a good quantity. We don't know. We know that if we take the classical notions of space and time and try and apply them back then, then you get nonsensical predictions. And so it could just be that a better theory of space and time would give us better predictions, or it could be that space and time themselves actually grew out of the Big Bang, and therefore the classical notions that we use to describe the reality we experience don't apply back then. Just like at quantum mechanical levels, just like at the level of individual atoms, many of the classical notions that are associated with motions of a baseball when a batter hits it, don't apply anymore when you're talking about electrons and atoms.
+
+[01:23:19] Art Bell:  
+Mm-hmm.
+
+[01:23:19] Lawrence M. Krauss:  
+We've had to learn that you know our myopia, our cosmic myopia, is rivat. It's one of the greatest things about science. It forces us to realize that the way we view the world and what we think is sensible need not always be right.
 
 [01:23:32] Art Bell:  
 Well, professor, do you contemplate the probability of a giant nothingness prior to that instant, a giant waiting theater for the paints to be applied?

@@ -250,10 +250,10 @@ Yeah, just wanted to inform you, just in case somebody didn't call you about the
 Huh. What about now?
 
 [00:35:58] Caller 3 (Jeff):  
-It's still-it's not quite as cold. It's-I would say-it's like 10, 15 degrees below zero.
+It's still-it's not quite as cold. It's-I would say-it's like 10, 15 degrees below, wind chill.
 
-[00:36:07] Art Bell:  
-Well, I don't know what to say about that except better thee than me.
+[00:36:06] Art Bell:  
+Zero? Hmm. Well, I don't know what to say about that except better thee than me.
 
 [00:36:14] Caller 3 (Jeff):  
 Yeah,

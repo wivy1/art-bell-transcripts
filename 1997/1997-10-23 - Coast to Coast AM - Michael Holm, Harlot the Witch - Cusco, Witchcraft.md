@@ -911,7 +911,7 @@ Well, I walked out of there with no pills, no nothing, and well, what the people
 They took you to doctors. Did they take you to priests?
 
 [01:37:12] Harlot the Witch:  
-I eat them alive. I have walked in the priests. I have sat and talked with them in conversations, and they know. They do not touch me. They do not pray over me. They just talk to me, Mister Bell. They just talk to me, and we share feelings, ideals. We talk about reality with God. What's coming in the world, insight.
+I eat them alive. I have walked in the priests. I have sat and talked with them in conversations, and they know. They do not touch me. They do not pray over me. They just talk to me, Mister Bell. They just talk to me, and we share feelings, ideals. We talk about reality with God. What's coming in the world, and Satan.
 
 [01:37:40] Art Bell:  
 So you think then that you are, as we discussed earlier, that you are perfectly possessed,

@@ -505,7 +505,13 @@ In the KOMO 24-hour traffic network report, State Patrol says no accidents or in
 We're coming back from Europe. It's you know how they have headphones that you can listen to and different channels of music. Well, my wife heard this song for the first time, and she determined that it would come off about every 30 minutes or something. And every 30 minutes, she listened to this all the way back from Europe, and then we went on a hunt trying to find it because she said, "Hey, that's me. That song is me all the way." Anyway, there you have it.                         Well, here's an interesting fact. You know the lady who claimed to be an FBI agent who said the president's going to make an announcement about UFOs tomorrow night on the Fox Network. I got a whole bunch of faxes saying April Fools. April Fools. Obviously, baloney announcement. And lo and behold, here's a caller from right here in Pahrump, Nevada. Who, right, sir?
 
 [00:26:49] Caller 4:  
-Yes. Here in Pahrump. Yes, I am.
+Yes.
+
+[00:26:49] Art Bell:  
+You're in Pahrump?
+
+[00:26:50] Caller 4:  
+Yes, I am.
 
 [00:26:50] Art Bell:  
 And you're saying what that FBI lady said is true?
@@ -580,7 +586,19 @@ Yeah.
 And when you look in the mirror, you're looking into the past. And the faster you put the gas pedal down, the faster you go through time.
 
 [00:28:15] Art Bell:  
-Well, if a Geo Metro was able to travel at near the speed of light and were to turn on its headlights, then truly it would be going faster than the speed of light. Thank you. Okay. Appreciate the call. Oh, by the way, you're in Pahrump, right?
+Well, if a Geo Metro was able to travel at near the speed of light and were to turn on its headlights, then truly it would be going faster-
+
+[00:28:22] Caller 4:  
+Than the speed of light.
+
+[00:28:23] Art Bell:  
+Thank you.
+
+[00:28:23] Caller 4:  
+Okay.
+
+[00:28:24] Art Bell:  
+Appreciate the call. Oh, by the way, you're in Pahrump, right?
 
 [00:28:26] Caller 4:  
 Yes, I am.
@@ -691,10 +709,10 @@ No, not in the- not in a heartbeat. I wouldn't do it.
 But there would be, without asking you specifically about things, there would be things you could tell us, no doubt. That would curl our hair if you could break those oaths without retribution.
 
 [00:35:42] Caller 6 (Ray):  
-Ah, more than likely, yes. Yeah.
+Ah, more than likely, yes.
 
-[00:35:44] Art Bell:  
-All right, I appreciate the call. See, so we're into several camps here. One is I wouldn't break the oath, but the second camp is I don't give a damn. I will break the oath and I will tell what I know, and I don't want to carry this with me any longer. And I sure don't want to carry it to the grave. Makes sense to me. First time, no. A government agent line. You're on the air. Hello.
+[00:35:43] Art Bell:  
+Yeah. All right, I, I appreciate the call. See, so we're into several camps here. One is I wouldn't break the oath, but the second camp is I don't give a damn. I will break the oath and I will tell what I know, and I don't want to carry this with me any longer. And I sure don't want to carry it to the grave. Makes sense to me. First time, no. A government agent line. You're on the air. Hello.
 
 [00:36:13] Caller 7:  
 Good morning. How are you?
@@ -1291,10 +1309,16 @@ Well, now don't you think that if Cydonia was destroyed by a nuclear detonation,
 Say an asteroid or something hit it.
 
 [01:10:17] Art Bell:  
-We don't know what's going on Mars. Oh, that's true. All right. Well, so in other words, we get the photographs, and here's some great pit looking like Death Valley where Cydonia used to be, and NASA says, "Well, it was a meteor strike." What are we going to do? I never thought of that as one of the possible scenarios. Wildcard line, you're on here. Hello. Hi.
+We don't know what's going on Mars. Oh, that's true. All right. Well, so in other words, we get the photographs, and here's some great pit looking like Death Valley where Cydonia used to be, and NASA says, "Well, it was a meteor strike." What are we going to do? I never thought of that as one of the possible scenarios. Wildcard line, you're on the air. Hello.
 
-[01:10:42] Caller 12 (Trish):  
-Hi. Is this Art Bell show?
+[01:10:41] Caller 12 (Trish):  
+Hi.
+
+[01:10:42] Art Bell:  
+Hi.
+
+[01:10:43] Caller 12 (Trish):  
+Is this Art Bell show?
 
 [01:10:45] Art Bell:  
 Probably. Who's calling?

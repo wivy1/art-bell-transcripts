@@ -113,10 +113,22 @@ Yep.
 There's a statement starting in verse 8. It talks, or verse, verse 9 actually. No, I said it right, verse 8 here. It says the second angel sounded his trumpet, and something like a huge mountain, all ablaze, was thrown into the sea. And then in verse 10, the third angel sounded his trumpet, and a great star, blazing like a torch, fell from the sky.
 
 [00:14:54] Art Bell:  
-Fell from the sky into the earth.
+Fell from the sky.
+
+[00:14:56] Larry Wilson:  
+Yeah.
+
+[00:14:56] Art Bell:  
+Into the earth.
 
 [00:14:57] Larry Wilson:  
-Right. And it affects a third of the rivers and the springs of water, and the Bible goes on to say that as a result of the second impact, that the water becomes poisonous or contaminated, and many people drink the water and die.
+Right.
+
+[00:14:57] Art Bell:  
+Mm-hmm.
+
+[00:14:58] Larry Wilson:  
+And it affects a third of the rivers and the springs of water, and the Bible goes on to say that as a result of the second impact, that the water becomes poisonous or contaminated, and many people drink the water and die.
 
 [00:15:15] Art Bell:  
 All right, you've got a timeline roughly attached, don't you?

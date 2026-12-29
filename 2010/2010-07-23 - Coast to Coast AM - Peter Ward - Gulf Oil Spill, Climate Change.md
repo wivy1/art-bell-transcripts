@@ -624,7 +624,19 @@ I remember that.
 I remember that.
 
 [01:49:39] Peter Ward:  
-Yeah, yeah, yeah. Well, that was wow. I said, "Dad, look, dinosaurs turned to oil, and they're in our car." You're absolutely right. The oil did come from plant life, and it did come from some animal life, mostly plant life. But that's plant life that got squished. I mean, these are plants. They're so far from being plants now that they've been in rock for a long time, and they've been so heated and so compressed that there's even their cell walls have changed. They've gone through this metamorphism from really complex structures like cells that we have today to very simple long chain carbons, but these long chain carbons are what we call reduced, and reduced carbon contains energy. You oxidize it, and boom, out comes power. So you're right; it is plants, but it's plants that are in the case of the oil down there. We're talking plants that are 50 to 60 to 70 million years ago. They were plants, and they've been sitting down in that sediment for all that time since.
+Yeah, yeah, yeah. Well, that was wow. I said, "Dad, look,
+
+[01:49:42] Art Bell:  
+Yeah.
+
+[01:49:42] Peter Ward:  
+Dinosaurs turned to oil, and they're in our car."
+
+[01:49:44] Art Bell:  
+That's right.
+
+[01:49:45] Peter Ward:  
+You're absolutely right. The oil did come from plant life, and it did come from some animal life, mostly plant life. But that's plant life that got squished. I mean, these are plants. They're so far from being plants now that they've been in rock for a long time, and they've been so heated and so compressed that there's even their cell walls have changed. They've gone through this metamorphism from really complex structures like cells that we have today to very simple long chain carbons, but these long chain carbons are what we call reduced, and reduced carbon contains energy. You oxidize it, and boom, out comes power. So you're right; it is plants, but it's plants that are in the case of the oil down there. We're talking plants that are 50 to 60 to 70 million years ago. They were plants, and they've been sitting down in that sediment for all that time since.
 
 [01:50:40] Art Bell:  
 Well, you know, it's funny. I do remember that. I remember the Sinclair ad, and I also remember ads when I was younger from doctors who would come on television and tell us that cigarettes are healthy and good for us. You remember that?
@@ -843,10 +855,19 @@ Oh, sure. There's been plenty of heating. There's been lots of heating, but over
 There you are, east of the Rockies. You're on the air with Art Bell and Doctor Peter Ward. Good morning.
 
 [02:11:18] Caller 9:  
-Yeah, Art, it's good to hear your voice over the airways again. Amen.
+Yeah, Art,
 
-[02:11:23] Peter Ward:  
-Amen.
+[02:11:19] Art Bell:  
+Yes.
+
+[02:11:19] Caller 9:  
+It's good to hear your voice over the airways again.
+
+[02:11:22] Art Bell:  
+Thanks.
+
+[02:11:22] Peter Ward:  
+Amen. Amen. Amen, brother.
 
 [02:11:23] Caller 9:  
 Always loving that when it happens. What I was wondering, you co-wrote a book that they made a movie out of, and I was just curious as to the possibility of that actually happening, as far as changing the currents in the ocean and actually having a not so much to the way the movie portrayed it, because I don't think it could actually happen that way, but actually, having a cooling down of the Earth.

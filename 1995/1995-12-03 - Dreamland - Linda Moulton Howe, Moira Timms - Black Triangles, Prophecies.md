@@ -23,10 +23,10 @@ Yes, television producer.
 Television producer, Emmy award-winning at that. And I would say the nation's. I wonder if I could say the nation's leading investigator into crop circles and animal mutilations.
 
 [00:04:50] Linda Moulton Howe:  
-Well, maybe one of them. The problem is is that these phenomena are so wide ranging and complex that I don't think any one of us has got a handle on anything. We're all struggling to try to understand what is happening. So I have colleagues out there that join me in my efforts, but I certainly would say that the pursuit of truth in this complex field has begun to dominate my professional
+Well, maybe one of them. The problem is is that these phenomena are so wide ranging and complex that I don't think any one of us has got a handle on anything. We're all struggling to try to understand what is happening. So I have colleagues out there that join me in my efforts, but I certainly would say that the pursuit of truth in this complex field has begun to dominate my professional life.
 
-[00:05:22] Art Bell:  
-Life. That would be a good understatement. Dominate your professional life? Yes, and certainly you'd be leading the pack. I think of you that way, Linda. You spend so much time on it. I know of nobody else that does the kind of work you do. I mean, there are obviously I don't want to leave anybody out. There are other people doing the work, but it seems to me you're at the head of the pack.
+[00:05:23] Art Bell:  
+That would be a good understatement. Dominate your professional life? Yes, and certainly you'd be leading the pack. I think of you that way, Linda. You spend so much time on it. I know of nobody else that does the kind of work you do. I mean, there are obviously I don't want to leave anybody out. There are other people doing the work, but it seems to me you're at the head of the pack.
 
 [00:05:44] Linda Moulton Howe:  
 Well, thanks. I'm trying, and I really feel that Dreamland is an important connection to the world because hearing from people about their eyewitnesses' accounts, which we can report and then encourage other people to report back, I think are is forming a kind of strong network here, and I'm really grateful that I can make these reports each Sunday on Dreamland. And one of the updates that I wanted to bring to our listeners was that last Sunday I interviewed author Jim Marrs about his latest investigations beyond the JFK assassination into remote viewing research by the United States government. Two days later,
@@ -389,7 +389,13 @@ Yes, and so I think a lot of children feel that way. It's a very insecure place 
 I get what you're saying, but your conclusions seem to be contrary to that sort of little bit of light at the end of the tunnel. In other words, your conclusions, as you've studied the various prophecy, seems to all point in the same direction. I don't. I hate to use the word irreversibly, but irreversibly.
 
 [00:42:32] Moira Timms:  
-Well, there is something coming online. We are moving very fast towards something extraordinary in the historical sense. I agree. And all the people who speculate on it. Kind of get to the point where they can't really verbalise what it is, but you get the sense of excitement. And
+Well, there is something coming online. We are moving very fast towards something extraordinary in the historical sense.
+
+[00:42:42] Art Bell:  
+I agree.
+
+[00:42:42] Moira Timms:  
+And all the people who speculate on it kind of get to the point where they can't really verbalise what it is, but you get the sense of excitement. And
 
 [00:42:51] Art Bell:  
 That's right.

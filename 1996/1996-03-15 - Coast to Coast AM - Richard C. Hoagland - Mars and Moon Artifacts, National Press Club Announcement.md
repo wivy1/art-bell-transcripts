@@ -1998,10 +1998,22 @@ Yes, I had a question about. I have two questions actually.
 All right.
 
 [02:19:21] Caller 6:  
-One was that has he found any connection with the UFO phenomenon, with any landings on the moon or your Mars thing, and my second question was: if you the pictures of the astronauts on the moon, could you tell what astronauts they were?
+One was that has he found any connection with the UFO phenomenon, with any landings on the moon or your Mars thing, and my second question was: if you the pictures of the astronauts on the moon?
+
+[02:19:44] Richard C. Hoagland:  
+Mm-hmm.
+
+[02:19:46] Caller 6:  
+Could you tell what astronauts they were?
 
 [02:19:48] Richard C. Hoagland:  
-Yes, are giving out names and missions, all of that.
+Yes.
+
+[02:19:50] Caller 6:  
+Are you gonna tell-
+
+[02:19:50] Richard C. Hoagland:  
+We'll be giving out names and missions, all of that.
 
 [02:19:54] Caller 6:  
 Oh, really?

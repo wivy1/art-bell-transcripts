@@ -1652,10 +1652,10 @@ I renewed my XM subscription after seven years just to listen to your show. I wa
 Well, it is, and yet it's true though. It's absolutely true. You know, those two particles once they've met will behave the same way every single time at any given distance, you know, what did Einstein call it? The exact quote is-
 
 [03:00:52] Caller 10:  
-"Spooky action at a distance." Is-
+"Spooky action at a distance" is what he called it.
 
 [03:00:54] Art Bell:  
-What-that's what he called it. That's right. That's right. And it sure is. That's spooky. It's so spooky that I don't think that science honestly can explain it at all. Not in a way I've understood.
+That's what he- That's right. That's right. And it sure is. That's spooky. It's so spooky that I don't think that science honestly can explain it at all. Not in a way I've understood.
 
 [03:01:07] Caller 10:  
 Well, what I wonder is if they've ever had any experimental data showing that if you affect, like, the spin of one entangled particle, it affects the other.

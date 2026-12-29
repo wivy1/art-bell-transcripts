@@ -266,10 +266,16 @@ Oh yes,
 And we modern Western society has developed the rational side of the brain, and our whole worldview and the whole way we look at reality, the way we look at nature, the way we look at everything, is based on that.
 
 [00:18:04] Art Bell:  
-Even time. Yes, everything. Yes, yes.
+Even time.
+
+[00:18:06] Rob Riggs:  
+Yes.
+
+[00:18:06] Art Bell:  
+Everything. Yes.
 
 [00:18:07] Rob Riggs:  
-I was hearing what you were talking about time. Well, imagine if you had a human being that developed the intuitive side of the brain to the nth degree.
+Yes, I was hearing what you were talking about time. Well, imagine if you had a human being that developed the intuitive side of the brain to the nth degree.
 
 [00:18:18] Art Bell:  
 Which is probably exactly what you would do if you were not caught up in the culture.
@@ -1052,7 +1058,13 @@ Well, Art, I want to say this first. People have seen the wild man step out of t
 They have.
 
 [01:06:33] Rob Riggs:  
-Yes. And this is consistent with observations of the in England. There are many places in England, not many, but some of the traditional ghostlight sightings areas, will have what they call, you know, the luminous fog, and people will see anthropomorphic forms, human-like forms, shadows within the within those lights.
+Yes.
+
+[01:06:34] Art Bell:  
+Um, and-
+
+[01:06:37] Rob Riggs:  
+This is consistent with observations of the in England. There are many places in England, not many, but some of the traditional ghostlight sightings areas, will have what they call, you know, the luminous fog, and people will see anthropomorphic forms, human-like forms, shadows within the within those lights.
 
 [01:06:58] Art Bell:  
 Oh, brother!
@@ -1121,7 +1133,13 @@ My God, it sounds like what you're talking about.
 Yes. Now these straight lines, we were talking about how in ancient cultures that they would actually build these lines to connect these power points, and they would conduct the serpent power energy and the dragon power. They had different names for it. And many of these cultures, their whole technology was, and their whole culture was centered around a technology that utilized this energy. I think what happened in the case of the Bragg Road is that inadvertently, a straight line connected some major power points in East Texas. Now there have been there are some really strange effects other than the light itself that occur there. One of these is sometimes you can go there, and the energy can be such that there is this feeling like say like you're sitting in your car and I've had this happen to me, and all of a sudden you feel like you're moving backwards.
 
 [01:09:23] Art Bell:  
-Yeah, sure. Uh-huh. I felt that. Sure.
+Yeah, sure.
+
+[01:09:24] Rob Riggs:  
+Uh-huh.
+
+[01:09:25] Art Bell:  
+I've felt that. Sure.
 
 [01:09:26] Rob Riggs:  
 You felt that.
@@ -1987,15 +2005,21 @@ It's a good point. It's a really good point. And so you might not have knowledge
 Hello.
 
 [01:50:44] Art Bell:  
-Hello. Hello.
+Hello.
 
-[01:50:46] Caller 7 (Larry):  
-This is Larry in Tennessee.
+[01:50:45] Caller 7 (Larry):  
+Hello. This is Larry in Tennessee.
 
-[01:50:48] Art Bell:  
-Yeah, Larry. Hi.
+[01:50:49] Art Bell:  
+Yes.
 
-[01:50:49] Caller 7 (Larry):  
+[01:50:49] Rob Riggs:  
+Hello, Larry.
+
+[01:50:50] Art Bell:  
+Hi.
+
+[01:50:51] Caller 7 (Larry):  
 I'm about two and a half miles west of a place called Wartburg, Tennessee, and about two and a half miles east of the Catoosa Wildlife Game Reserve area, and in '99 I was doing a night watching job at a place called Nemo. It's about a mile and a half from here, and I saw six at one time. I saw six Bigfoots, I guess you would call them.
 
 [01:51:19] Art Bell:  

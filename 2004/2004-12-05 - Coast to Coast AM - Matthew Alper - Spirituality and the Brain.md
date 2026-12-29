@@ -1599,10 +1599,10 @@ Yep, I, you know, a lot of people are going to be challenged by this. Some will 
 Home phone? We could do without.
 
 [02:04:46] Art Bell:  
-We did. You know, we actually tried that.
+We did. You know, we actually did that.
 
-[02:04:48] Matthew Alper:  
-I got a few calls that I could have lived without. I'd rather read it in an email. And I've been doing that too the last couple days.
+[02:04:47] Matthew Alper:  
+Last couple times we tried that, I got a few calls that I could have lived without. I'd rather read it in an email. And I've been doing that too the last couple days.
 
 [02:04:56] Art Bell:  
 You know, the first time, folks on the show, Matthew was so naive, and it was so much fun because he offered. If I recall correctly, you actually offered up to give your home phone number, and you know, I thought about it for a second, and I thought, you know, yeah, let's give it out, because I knew exactly what was going to happen, Matthew. I, to this day feel guilty about that, but still.
@@ -1662,7 +1662,13 @@ I did. I sent them a copy of my book.
 And then you talked to them again, right?
 
 [02:07:51] Matthew Alper:  
-And then I talked to them again. One of them just stopped returning my phone calls; didn't want to be bothered. The other one was very smug and just said, "You know, you can't claim to have these people have been talking about that death was, you know, that you know, it's fear of death that turns people to gods as far back as Saint Augustine in the third century."
+And then I talked to them again.
+
+[02:07:53] Art Bell:  
+And so then what?
+
+[02:07:53] Matthew Alper:  
+One of them just stopped returning my phone calls; didn't want to be bothered. The other one was very smug and just said, "You know, you can't claim to have these people have been talking about that death was, you know, that you know, it's fear of death that turns people to gods as far back as Saint Augustine in the third century."
 
 [02:08:12] Art Bell:  
 I see. So then, it's their contention that only the hard evidence about the genetics that backs up what you're saying is important.
@@ -2189,10 +2195,10 @@ Except you'd feel better. I mean, there is that aspect to it. Particularly, it c
 Yeah, when someone hurts you it does incite a certain amount of anger and rage.
 
 [02:41:33] Art Bell:  
-Look, somebody kills your life mate, and we're talking about.
+Look, somebody kills your life mate, and we're talking about killing here. We're talking-
 
 [02:41:39] Matthew Alper:  
-Absolutely, and I haven't for myself even resolved the problem of the death penalty. If it were up to me, I'm not sure whether I would, you know, encourage it or not. But I think ultimately, it's probably something I wouldn't, just because we want to encourage a merciful society, and I don't believe that acts of vengeance really serve any purpose in the end, other than a primitive whim, and it just fuels our own rage. I think that if we are more understanding.
+Absolutely, absolutely, and I haven't for myself even resolved the problem of the death penalty. If it were up to me, I'm not sure whether I would, you know, encourage it or not. But I think ultimately, it's probably something I wouldn't, just because we want to encourage a merciful society, and I don't believe that acts of vengeance really serve any purpose in the end, other than a primitive whim, and it just fuels our own rage. I think that if we are more understanding.
 
 [02:42:09] Art Bell:  
 Now, if you look, this comes rolling off your lips easily at a moment when your mom or your dad or the closest loved one to you hasn't been murdered in cold blood. Then you'd be singing a different tune.

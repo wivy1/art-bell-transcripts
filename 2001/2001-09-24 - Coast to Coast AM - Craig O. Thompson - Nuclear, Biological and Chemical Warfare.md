@@ -72,7 +72,13 @@ Hi, Dave. What's on your mind?
 I just got a question. What do you think is going to happen over there in Afghanistan? I know none of us know, and they're not really wanting to let any of this information out. I just wanted you. What do you think? They're going to really bomb the hell out of these guys, or you think they're just going to go in quietly and try to get this guy?
 
 [00:18:13] Art Bell:  
-I don't think they can do that. I think they're going to turn the terrorist camps to dust, for starters. But they're probably empty now, abandoned by Bin Laden and company. Oh yeah. And then they're going to chase him down. They're going to try and chase him down. I think we probably will take out some of their infrastructure, and we will go after the Taliban's army. 300,000 now. They're talking about they just dispatched. That's a considerable number.
+I don't think they can do that. I think they're going to turn the terrorist camps to dust, for starters. But they're probably empty now, abandoned by Bin Laden and company.
+
+[00:18:22] Caller 2 (Dave):  
+Oh yeah.
+
+[00:18:22] Art Bell:  
+And then they're going to chase him down. They're going to try and chase him down. I think we probably will take out some of their infrastructure, and we will go after the Taliban's army. 300,000 now. They're talking about they just dispatched. That's a considerable number.
 
 [00:18:36] Caller 2 (Dave):  
 Yes, it is. I think we should just wipe them all out.
@@ -84,7 +90,13 @@ I think we're liable to go after Iraq at some point here, if not at the beginnin
 Yeah, even when it's over, it'll still never be back to normal the way it was, though. I don't believe so, anyway.
 
 [00:18:59] Art Bell:  
-No, I don't think so. I have not felt normal. I noticed the TV dispatched some recent survey done of the American people that said one out of three was having a hard time sleeping. I'm one of those three. I, the first week, I think I got six hours' sleep total. It was terrible. Wow. So, no, it's not normal, and it's not going to be normal for some time to come.
+No, I don't think so. I have not felt normal. I noticed the TV dispatched some recent survey done of the American people that said one out of three was having a hard time sleeping. I'm one of those three. I, the first week, I think I got six hours' sleep total. It was terrible.
+
+[00:19:18] Caller 2 (Dave):  
+Wow.
+
+[00:19:19] Art Bell:  
+So, no, it's not normal, and it's not going to be normal for some time to come.
 
 [00:19:24] Caller 2 (Dave):  
 Yeah, this hit a lot closer to home than I imagined, but I guess you should expect something like that.
@@ -158,7 +170,19 @@ Mm-hmm.
 But the most cowardly act I've ever seen in my life is someone that who will not stand up and say we did this.
 
 [00:26:08] Art Bell:  
-Well, it makes me wonder about the motivation for the whole thing. I mean, oh, the motivation? Yeah, that's somebody stand up and say we did it, and we did it because we want U.S. help to Israel to stop, or whatever in the hell their motive is? They should have stated.
+Well, it makes me wonder about the motivation for the whole thing. I mean,
+
+[00:26:13] Caller 4 (Karen):  
+Oh, the motivation?
+
+[00:26:13] Art Bell:  
+Why didn't, why didn't, yeah, that's right.
+
+[00:26:15] Caller 4 (Karen):  
+Okay, I've been talking to a friend.
+
+[00:26:15] Art Bell:  
+Why didn't, why didn't somebody stand up and say we did it, and we did it because we want U.S. help to Israel to stop, or whatever in the hell their motive is? They should have stated.
 
 [00:26:26] Caller 4 (Karen):  
 The Israel issue. The Israel is killing innocent women and children, and the deal is there is we are the only country that will back Israel financially.
@@ -293,10 +317,16 @@ Yeah. I mean, maybe they need to double lock the door.
 Well, I of course they do, and they're going to do that. But beyond that, should they somehow get through, then I think it should be the pilot's discretion to blow one of them or several of them away. Possible. Box cutters are no good against guns.
 
 [00:32:25] Caller 6 (Paul):  
-Yeah, but a bullet in an airplane is not a good thing because you know. Well, you especially if you're at 5,000 feet.
+Yeah, but a bullet in an airplane is not a good thing because, you know, you-
+
+[00:32:29] Art Bell:  
+Well, you, again, again-
+
+[00:32:30] Caller 6 (Paul):  
+Especially if you're at 5,000 feet.
 
 [00:32:32] Art Bell:  
-Yes, you. Well, actually, 5,000 would be all right, sir. You need to pressurize an aircraft by regulation, pretty much above about 12,500 or 13,000 feet, somewhere in there. Below that, you'd be okay. Yeah, bullets in aircraft are not good, but aircraft on U.S. assets killing U.S. citizens-that's not good either. On the international line, you're on the air. Hello.
+Yes, you, you- Well, actually, 5,000 would be all right, sir. You need to pressurize an aircraft by regulation, pretty much above about 12,500 or 13,000 feet, somewhere in there. Below that, you'd be okay. Yeah, bullets in aircraft are not good, but aircraft on U.S. assets killing U.S. citizens-that's not good either. On the international line, you're on the air. Hello.
 
 [00:32:57] Caller 7:  
 I didn't mean to call in on the international line.
@@ -605,13 +635,19 @@ No, absolutely not.
 Would kill, you say, hundreds of thousands of people?
 
 [00:49:58] Craig O. Thompson:  
-It could if it were dispersed properly, because you only need minute particles to get into the respiratory system. This is not a disease that spreads like plague or smallpox. You have to inhale it for it to be effective. But you know, it only takes about one to five days to incubate. You've got high fever, fatigue, vomiting, labored breathing, bleeding lesions, and you know. I'll stop there. It's bad enough just to think about those as symptoms. The problem is, if you go to the doctor with it, doctor will probably send you home and say, "Well, you know, you've got an allergy. You probably have some form of the flu. It takes lots of fluids. Get some rest and come and see me in about 10 days." Well, 10 days later, you won't be around.
+It could if it were dispersed properly, because you only need minute particles to get into the respiratory system. This is not a disease that spreads like plague or smallpox. You have to inhale it for it to be effective. But you know, it only takes about one to five days to incubate. You've got high fever, fatigue, vomiting, labored breathing, bleeding lesions, and you know. I'll stop there. It's bad enough just to think about those as symptoms. The problem is, if you go to the doctor with it, doctor will probably send you home and say, "Well, you know, you've got an allergy. You probably have some form of the flu. It takes lots of fluids. Get some rest and come and see me in about 10 days."
+
+[00:50:36] Art Bell:  
+All right.
+
+[00:50:36] Craig O. Thompson:  
+Well, 10 days later, you won't be around.
 
 [00:50:37] Art Bell:  
-All right. Oh, okay. Let's think about anthrax a little bit. If there were an attack, I take it they would probably do it over a highly populated area. They would probably go for some densely populated city area. Would you think that's certainly where it's going to have its most effect?
+All right. Oh, okay. Let's think about anthrax a little bit. If there were an attack, I take it they would probably do it over a highly populated area. They would probably go for some densely populated city area. Would you think?
 
-[00:50:53] Craig O. Thompson:  
-That isn't to discount the fact that it could happen in anywhere else, but certainly it would have its biggest effect there.
+[00:50:50] Craig O. Thompson:  
+That's certainly where it's going to have its most effect. That isn't to discount the fact that it could happen in anywhere else, but certainly it would have its biggest effect there.
 
 [00:51:00] Art Bell:  
 If you were in a building, Craig, when such an attack occurred, would you be protected from its effects if you did not go outside, or would it not matter? Would it somehow get inside and get you anyway?
@@ -1535,10 +1571,16 @@ Yes. Do we know? Excuse me, one second. Do we know whether any of these have act
 According to William Rees-Mogg, they have.
 
 [02:29:38] Craig O. Thompson:  
-Yes, according to most experts, they believe that they have reached terrorist hands through the black market. You know, anything that can be sold. I'm sorry.
+Yes, according to most experts, they believe that they have reached terrorist hands through the black market. You know, anything that can be sold.
+
+[02:29:44] Caller 21 (Ben):  
+Yeah, the Chechen black market.
+
+[02:29:46] Craig O. Thompson:  
+I'm sorry?
 
 [02:29:47] Caller 21 (Ben):  
-The Chechens. He got them. Bin Laden has contacts with the Chechens, according to this piece. He paid a lot of money and heroin in exchange. The Chechens went out and found nukes, but the problem for the check for Bin Laden is that they have the old Soviet era codes.
+The Chechens. He got them- Bin Laden has contacts with the Chechens, according to this piece. He paid a lot of money and heroin in exchange. The Chechens went out and found suitcase nukes, but the problem for the Chech- for Bin Laden is that they have the old Soviet era codes.
 
 [02:30:07] Craig O. Thompson:  
 Right,
@@ -1559,13 +1601,25 @@ Well, I think obviously the technology is there. If they wait long enough and pl
 You had a word or two more to say about Dark Winter.
 
 [02:31:02] Craig O. Thompson:  
-Well, Dark Winter. I think it's important to realize what happened from this exercise. It was just it's the most recent mock disaster that we've had in this country. Just in June, former Senator Sam Nunn played the president of the United States with this. His cabinet consisted of people at very high levels of government, and of course the medical community and so forth. Because it dealt with smallpox, first of all, this was a release a very small release for the most part of smallpox. Experts believe a single case of smallpox anywhere in the world would constitute a global medical emergency. Now, we have some lessons that we learned from back in 1972, which, by the way, was the last year we ever inoculated our children, our population, for smallpox, and that's when they stopped manufacturing it. A wave of smallpox was touched off in Yugoslavia in 1972 by a single infected individual, one person. The epidemic was stopped in its fourth wave by quarantines, aggressive police and military measures. I want to point that out because of our earlier conversations. Yes. What do we do? How do we stop this?
+Well, Dark Winter. I think it's important to realize what happened from this exercise. It was just it's the most recent mock disaster that we've had in this country. Just in June, former Senator Sam Nunn played the president of the United States with this. His cabinet consisted of people at very high levels of government, and of course the medical community and so forth. Because it dealt with smallpox, first of all, this was a release a very small release for the most part of smallpox. Experts believe a single case of smallpox anywhere in the world would constitute a global medical emergency. Now, we have some lessons that we learned from back in 1972, which, by the way, was the last year we ever inoculated our children, our population, for smallpox, and that's when they stopped manufacturing it. A wave of smallpox was touched off in Yugoslavia in 1972 by a single infected individual, one person. The epidemic was stopped in its fourth wave by quarantines, aggressive police and military measures. I want to point that out because of our earlier conversations.
+
+[02:32:06] Art Bell:  
+Yes.
+
+[02:32:07] Craig O. Thompson:  
+What do we do?
+
+[02:32:07] Art Bell:  
+Sure.
+
+[02:32:08] Craig O. Thompson:  
+How do we stop this?
 
 [02:32:08] Art Bell:  
 Sure.
 
 [02:32:09] Craig O. Thompson:  
-Sure. Aggressive police and military measures and 18 million emergency vaccinations to protect a population of 21 million that had already been vaccinated, highly vaccinated. Now, here in the United States, we have somewhere between 12 and 14 million doses of vaccine. All of the CDC. In fact, my daughters, two of our daughters involved in the medical community, they did some tests and tried to call some doctors to get shots. One of them had not received shots because she was born after 1972, and of course they said, "Well, you'll have to talk to the CDC about that." There is no way that you're going to be able to get vaccinated until we have a program here in the United States that begins to manufacture these vaccines, produce these vaccines, and put them in the storage, obviously for use by common doctors as opposed to the CDC. Now, they had 20 confirmed cases in Oklahoma City with this mock exercise. 30 suspected cases spread out over Oklahoma, Georgia, Pennsylvania. Countless more individuals were infected, didn't even know it, and there were answers to questions that the president's cabinet, in this case, again, Senator, former Senator Sam Nunn, acting as president, couldn't even get answers to. We know our lab facilities are needed to diagnose the disease. They're totally inadequate and out of date. There is insufficient partnership of communication from the federal agencies, which we've always already discussed, of course. The only way to deal with smallpox is with isolation and vaccination, and we don't have enough, not only vaccines, but enough room or resources for effective isolation. You get into a whole series of things. For example, the governor of Oklahoma asked for vaccine for every one of his citizens, as he had to, in the interest of his state. The president, former Senator Sam Nunn, said no, as he had to, in the interest of the nation.
+Aggressive police and military measures and 18 million emergency vaccinations to protect a population of 21 million that had already been vaccinated, highly vaccinated. Now, here in the United States, we have somewhere between 12 and 14 million doses of vaccine. All of the CDC. In fact, my daughters, two of our daughters involved in the medical community, they did some tests and tried to call some doctors to get shots. One of them had not received shots because she was born after 1972, and of course they said, "Well, you'll have to talk to the CDC about that." There is no way that you're going to be able to get vaccinated until we have a program here in the United States that begins to manufacture these vaccines, produce these vaccines, and put them in the storage, obviously for use by common doctors as opposed to the CDC. Now, they had 20 confirmed cases in Oklahoma City with this mock exercise. 30 suspected cases spread out over Oklahoma, Georgia, Pennsylvania. Countless more individuals were infected, didn't even know it, and there were answers to questions that the president's cabinet, in this case, again, Senator, former Senator Sam Nunn, acting as president, couldn't even get answers to. We know our lab facilities are needed to diagnose the disease. They're totally inadequate and out of date. There is insufficient partnership of communication from the federal agencies, which we've always already discussed, of course. The only way to deal with smallpox is with isolation and vaccination, and we don't have enough, not only vaccines, but enough room or resources for effective isolation. You get into a whole series of things. For example, the governor of Oklahoma asked for vaccine for every one of his citizens, as he had to, in the interest of his state. The president, former Senator Sam Nunn, said no, as he had to, in the interest of the nation.
 
 [02:33:57] Art Bell:  
 Craig, can I ask? I was born in 1945. Can I ask you a question on behalf of old people?
@@ -1796,10 +1850,10 @@ Oh, absolutely! He makes videotapes. He sends out of Afghanistan all the time. T
 Are you saying that's not true, caller?
 
 [02:42:24] Caller 25:  
-I'm saying that's not true at all. I'm saying that's absolutely not true. And let me tell you something else for the American public, because, Art, you asked him a lot of good questions tonight. You said it's kind of unusual that a guy would buy a nuclear bomb and not have a code to it. That doesn't kind of make sense, Art. You've you know this program is one of the greatest programs of democracy that we have left in this country. You know they always look at you like you're talking about the man in the moon. But a lot of time, Art, you put your finger and your thumb on what's happening in the country, and right now you're doing an excellent job of that. Unfortunately, you bring this kind of knucklehead on the show, and he gets a chance to sprout off all this same stuff we can see on ABC and NBC. And well,
+I'm saying that's not true at all. I'm saying that's absolutely not true. And let me tell you something else for the American public, because, Art, you asked him a lot of good questions tonight. You said it's kind of unusual that a guy would buy a nuclear bomb and not have a code to it. That doesn't kind of make sense, Art. You've you know this program is one of the greatest programs of democracy that we have left in this country. You know they always look at you like you're talking about the man in the moon. But a lot of time, Art, you put your finger and your thumb on what's happening in the country, and right now you're doing an excellent job of that. Unfortunately, you bring this kind of knucklehead on the show, and he gets a chance to sprout off all this same stuff we can see on ABC and NBC. And, uh-
 
 [02:43:05] Art Bell:  
-That doesn't make it. Yeah, but that doesn't make it wrong. It does not.
+Well, that doesn't make it- Yeah, but that doesn't make it wrong. It does not.
 
 [02:43:08] Caller 25:  
 I'm not. I'm not saying it makes it wrong, but I'm saying it's just another voice that goes the opposite way of what you do, and that's really in a way good because you allow those voices to be heard. But my point is this: Where is the proof for this? You know, when we first started off going down this road, they were going to give us evidence of what was happening with Osama Bin Laden.

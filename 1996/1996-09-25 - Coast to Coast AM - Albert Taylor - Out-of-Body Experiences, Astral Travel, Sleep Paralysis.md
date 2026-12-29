@@ -850,10 +850,22 @@ No. Well, you can. You know, you don't lose complete contact with the physical b
 All right.
 
 [01:14:36] Albert Taylor:  
-I wanted to tell you kind of just some of the things that you will experience during paralysis. All right. All right. A lot of people hear a buzzing sound.
+I wanted to tell you kind of just some of the things that you will experience during paralysis.
+
+[01:14:43] Art Bell:  
+All right. All right.
+
+[01:14:44] Albert Taylor:  
+A lot of people hear a buzzing sound.
 
 [01:14:46] Art Bell:  
-Yes. Oh yes. Yes. Yes. Yes.
+Yes. Oh yes.
+
+[01:14:46] Albert Taylor:  
+Like buzzing bees.
+
+[01:14:47] Art Bell:  
+Yes. Yes. Yes.
 
 [01:14:48] Albert Taylor:  
 Like electrical sound.

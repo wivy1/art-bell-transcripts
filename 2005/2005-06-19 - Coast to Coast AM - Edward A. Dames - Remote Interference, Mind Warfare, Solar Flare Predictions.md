@@ -2148,11 +2148,11 @@ Well, we don't even understand the life force. I mean, how is that connected to?
 [02:03:42] Art Bell:  
 Good morning. You're on the air with Major Ed Dames. Hello.
 
-[02:03:46] Caller 14:  
-Hello.
+[02:03:45] Caller 14:  
+Hello. Hello?
 
 [02:03:46] Art Bell:  
-Yes. Yes.
+Yes. Yes. Yes.
 
 [02:03:47] Caller 14:  
 Yes. I'm sorry. Yes, I had some questions just about what advice you would have for young recruits. As far as-

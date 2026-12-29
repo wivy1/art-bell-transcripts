@@ -797,7 +797,7 @@ I suspect it's like a lot of other UFO cases. Billy Meier might have been onto s
 We heard over and over again the story about a model that was found in a barn. I don't know that anyone has actually ever seen that model, but you heard that story over and over again.
 
 [01:17:45] Caller 6:  
-Well, both are the defectors from the group, and how can one man create all those four or five different variations of UFOs? Plus, he had in those days 8mm footage. I mean, the man is honest, of course. The nuts gonna fly into UFO researchers' space when the time comes because the million-dollar myth is not going to go away, and eventually a worldwide distribution of this information will come forward.
+Well, both are the defectors from the group, and how can one man create all those four or five different variations of UFOs? Plus, he had in those days 8mm footage. I mean, the man is honest, of course. The nuts gonna fly into UFO researchers' space when the time comes because the million- Billy Meier case is not going to go away, and eventually a worldwide distribution of this information will come forward.
 
 [01:18:11] Art Bell:  
 All right, sir. Thank you. So that is a case you find intriguing, George.
@@ -827,7 +827,13 @@ Eureka, California.
 Eureka. All right.
 
 [01:19:22] Caller 7 (Minerva):  
-I'd like to give you some information about a different kind of time traveling. This is mental time traveling. There's a new book published last year about Nostradamus predictions, which is quite good. Written by Maurice LaCasse. C-A-S-S-E. The comp. It's 1995. It's called Nostradamus, the Voice that Echoes Through Time.
+I'd like to give you some information about a different kind of time traveling. This is mental time traveling. There's a new book published last year about Nostradamus predictions, which is quite good. Written by Maurice LaCasse. C-A-S-S-E.
+
+[01:19:43] Art Bell:  
+LaCasse.
+
+[01:19:44] Caller 7 (Minerva):  
+It's 1995. It's called Nostradamus, the Voice that Echoes Through Time.
 
 And he says a third Antichrist is Saddam Hussein, and he pinpoints a particular time that's of future interest, and that is March and April of 1996. And I'm an amateur study of astrology, so I looked that up, and it is very interesting.
 
@@ -1153,10 +1159,10 @@ Exactly. You know, it's just it's politicians trying to throw the public a bone 
 Well, if all this comes to be true and you're still part of it when it comes down, George, maybe that'll be worth some gigantic award and money.
 
 [01:35:16] George Knapp:  
-I don't. I don't know about that. I just know it'll it has to roll from holy hell with this
+I don't. I don't know about that. I just know it'll be a chance to raise some holy hell with this
 
 [01:35:24] Art Bell:  
-To a country. Get online too. Good evening. You're on the air with George.
+To a country. KDWN, line two. Good evening. You're on the air with George Knapp.
 
 [01:35:27] Caller 14:  
 Hi, Art. How you doing?

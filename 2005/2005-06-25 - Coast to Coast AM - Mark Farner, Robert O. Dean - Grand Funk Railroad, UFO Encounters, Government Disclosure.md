@@ -1676,7 +1676,13 @@ They absolutely do.
 Of guys coming through. Well, yes. Yeah. On top of you know, and it's not funny. It's kind of sad. But on top of trying to get people to accept the idea that we're being visited from other planets and perhaps other star systems and other galaxies, how do you get them to get used to the idea that we've got people dropping in from other universes?
 
 [01:35:39] Art Bell:  
-I have no idea how you get them used to that. Yeah. But you believe that to be the case, then?
+I have no idea how you get them used to that.
+
+[01:35:41] Robert O. Dean:  
+Yeah.
+
+[01:35:42] Art Bell:  
+But you believe that to be the case, then?
 
 [01:35:44] Robert O. Dean:  
 Oh, I know it to be the case. I'm a great admirer of Michio Kaku, and he so much in some of his books he's pointed out.

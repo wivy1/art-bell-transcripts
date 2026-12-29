@@ -1467,7 +1467,7 @@ That's right. There are 200 different kinds of tissue in the human body. All 200
 I think that eclipses all in your mind, and I mean all. We should just proceed ahead. There should be no control over this at all?
 
 [02:21:00] Michio Kaku:  
-Well, I think there should be oversight, okay? Because of course, some individuals will be tempted to bring one of these clones to maturity. In which case, you have all the ethical problems of human cloning, and you have all the ethical debates with regard to whether or not somebody will steal a piece of your skin and clone another individual that looks just like you without your permission. So you know, two artels. Somebody stole some of your hair follicles.
+Well, I think there should be oversight, okay? Because of course, some individuals will be tempted to bring one of these clones to maturity. In which case, you have all the ethical problems of human cloning, and you have all the ethical debates with regard to whether or not somebody will steal a piece of your skin and clone another individual that looks just like you without your permission. So you know, two Art Bells. Somebody stole some of your hair follicles.
 
 [02:21:29] Art Bell:  
 Ah, they'd be working on it now. So. So. Oversight, perhaps, but not. Not a full stop. We should definitely proceed with this, and that would be any human part at all. You could grow a new arm.

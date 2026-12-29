@@ -1613,10 +1613,16 @@ No, not that I know
 All right, they took a little fiber optic thing and tried to look in, didn't they?
 
 [02:17:50] Boris Said:  
-Yes, and nobody knows what they saw underneath it. Now Richard believes Richard Hoagland believes that there's a room on the other side of it with a scribe sitting there, a statue of a scribe, staring in a riot.
+Yes, and nobody knows what they saw underneath it. Now Richard believes Richard Hoagland believes that there's a room on the other side of it with a scribe sitting there, a statue of a scribe, staring at Orion.
 
 [02:18:03] Art Bell:  
-With a black man, I believe he said, with an ankh in his hand.
+With a black man, I believe he said, with an
+
+[02:18:06] Boris Said:  
+Right.
+
+[02:18:06] Art Bell:  
+ankh in his hand.
 
 [02:18:07] Boris Said:  
 Right. My own feeling is that if Tom Danley is correct and the pyramid is a giant sonic device, that perhaps that door was there so that if the pharaoh had too much or not enough or whatever, you could shut the door and turn off the vibration.
@@ -1702,7 +1708,7 @@ Wildcard line, you're on the air with Boris Said. Good morning.
 [02:24:50] Caller 9:  
 Good morning, Art, and good morning, Boris. How you doing?
 
-[02:24:52] Art Bell:  
+[02:24:52] Boris Said:  
 Good morning, sir. I'm fine.
 
 [02:24:53] Caller 9:  

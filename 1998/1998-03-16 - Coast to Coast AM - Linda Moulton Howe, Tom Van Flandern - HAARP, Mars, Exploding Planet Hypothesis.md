@@ -319,8 +319,14 @@ Yes, that's right. As inhabitants of a planet, we have certainly a vested intere
 [00:50:36] Art Bell:  
 We do. What do we know about the center of our Earth? I think we know more about Mars than we do what's down in the middle of the Earth. What is there, do you think? Is it molten? Is it an iron core? I've heard all kinds of theories of rotating iron cores and molten stuff. And what's down there anyway?
 
-[00:50:59] Tom Van Flandern:  
-Sorry, for Earth or for Mars? Earth, okay. In Earth, yes. As you go deeper and deeper, the weight of the layers above adds more and more pressure, so it's getting hotter and more packed, denser.
+[00:50:56] Tom Van Flandern:  
+Sorry, for Earth or for Mars?
+
+[00:50:57] Art Bell:  
+Earth.
+
+[00:50:58] Tom Van Flandern:  
+Okay. In Earth, yes. As you go deeper and deeper, the weight of the layers above adds more and more pressure, so it's getting hotter and more packed, denser.
 
 [00:51:13] Art Bell:  
 Mm-hmm.

@@ -1190,7 +1190,7 @@ I don't know.
 Yeah. Is it actually so serious, Kevin? That or is there a if you get hit with this ransomware thing, is there a way around it, or is it so tight you've got to actually pay?
 
 [01:20:45] Kevin Mitnick:  
-Well, you have to think about how do you get hit with this stuff, and usually the way you get hit with it is the bad guys are using you know typical social engineering, which is you know using spearfishing attacks or phishing attacks. So what they do is they trick you as the user into doing something like opening up a file that's sent in an email that contains the infection, or you know, clicking on a hyperlink.
+Well, you have to think about how do you get hit with this stuff, and usually the way you get hit with it is the bad guys are using you know typical social engineering, which is you know using spear phishing attacks or phishing attacks. So what they do is they trick you as the user into doing something like opening up a file that's sent in an email that contains the infection, or you know, clicking on a hyperlink.
 
 [01:21:09] Art Bell:  
 Okay, I get all that.

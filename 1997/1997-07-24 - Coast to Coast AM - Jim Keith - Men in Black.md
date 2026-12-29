@@ -1031,7 +1031,7 @@ It sounds pretty. It sounds pretty darn governmental. And you know, just wearing
 Gotcha. All right. Back in a moment. This is CBC. This is very interesting, and I want you to hear it, Jim. This is from Psi Tech's Ed Dames, a well-known remote viewer. With regard to the Dugway proving ground incident, he says, for individuals with certain classes of security clearances, anesthesia may not be administered except under strictly controlled conditions. If an uncleared doctor operates on such an individual, the doctor is subject to being debriefed by representatives, spooks debriefed by agencies who need not briefify themselves. Other of these who need not ease and seize badges. Other of these who need not ease and cease have to sign an official inadvertent disclosure statement. In other words, you will never repeat it. In other words, you imprisonment. No kidding. If the patient happened to disclose classified information when under anesthetized, men in black kind of deal, huh?
 
 [01:20:33] Jim Keith:  
-You know, in fact, I ran across some documentation on that just a few days ago. I'm currently working on a book about mind control operations in the United States, and I read a declassified CIA memo that talked about being that that anesthesia should not be used on agents when they were when they had operations or whatever. I don't remember the whole of it, but to go right along with that.
+You know, in fact, I ran across some documentation on that just a few days ago. I'm currently working on a book about mind control operations in the United States, and I read a declassified CIA memo that talked about being that that anesthesia should not be used on agents when they were when they had operations or whatever. I don't remember the whole of it, but it seemed to go right along with that.
 
 [01:21:03] Art Bell:  
 There you are. All right, and this one coming from Wayne Green, who publishes 73 Magazine, and could have come from Ed Dames. It says, "Hi all. It sounds as if my explanation for the Men in Black May 29 program is holding up. I proposed they are a cleanup crew from the future, sent back to change anything that has changed the future." Wayne Green,
@@ -1268,7 +1268,7 @@ I don't know. I mean, it sounds like you have a soul, so you must have behaved y
 Oh yes.
 
 [01:41:12] Art Bell:  
-Is that myth you've heard, Jim?
+All right. Is that myth you've heard, Jim?
 
 [01:41:15] Jim Keith:  
 You know it relates to some things I've heard, which or speculated. I don't know if I heard them exactly, but one speculation is that the Men in Black do have connections to occultic or secret society orders. He said a benevolent brotherhood, but there are connections to that. For instance, it's been suggested that at least some of the Men in Black are agents of the Vatican, and that they are trying to stop speculation and talk and so forth about supernatural occurrences that aren't of a Catholic sort.

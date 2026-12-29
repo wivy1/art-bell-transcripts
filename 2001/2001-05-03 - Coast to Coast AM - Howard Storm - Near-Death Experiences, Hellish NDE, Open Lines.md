@@ -1073,7 +1073,19 @@ Once again, back to the Reverend Howard Storm. Reverend, welcome back. Okay, so 
 I think- I don't know. There's a lot- I'm sorry- of levels to hell. I think there's an, you know, almost unlimited variety of hellish experiences that people might have when they die, and this was just my hell.
 
 [01:31:40] Art Bell:  
-Yours. Uh-huh. Bad enough for me. Thank you. Anyway, please continue.
+Yours.
+
+[01:31:41] Howard Storm:  
+Yeah.
+
+[01:31:41] Art Bell:  
+Uh-huh. Bad enough for me. Thank you.
+
+[01:31:46] Howard Storm:  
+Yeah.
+
+[01:31:46] Art Bell:  
+Anyway, please continue.
 
 [01:31:48] Howard Storm:  
 And this is- I'm- really hard to explain or understand, but I feel like I was there for an eternity. I don't know how long I was in that situation, all alone, thinking about my life, but there was no sense of any limit to it; it just seemed like an extremely long time without any measure whatsoever, and feeling so sorry for myself and hopeless and desperately trying to find a way out of it, and there was no way out. I recalled in my memory myself as a child in a Sunday school classroom singing "Jesus Loves Me," and I felt what I had- I was feeling what I had felt as a child, this sense that there was something very good and beautiful, powerful out there in the world somewhere that cared about me, and I very much wanted something above and beyond myself to care about me. So, not knowing if this was just a childhood fantasy or not, I yelled out into the darkness, "Jesus, please save me!" With no- I had no sense of whether anyone would hear that or if there was such a thing or person at all, just in the desperate hope that that might be true. And when I did that, a tiny little- what appeared to be a star began to shine in that darkness, and very rapidly got bigger and brighter, and came to me. And as its illumination shined on me, I could see that I looked like roadkill- just gore and ripped and filth- and I felt hands come out of this light and touch me, and all of the wounds and the filth on me just began to disappear, and more importantly, inside of me, all the pain, all the despair, went away, and I was filled with ecstasy that I can't begin to describe. And the hands reached under me and picked me up, and I was embraced in this impossibly brilliant white light by what felt like a person, and he was stroking my back very gently, like a mother or a father would with a child, and I began to cry, and that was significant for me because in my adult life I'd only cried like maybe two or three times, because I, you know, grew up in a generation where real men don't cry, and so I was sort of crying all the tears that I had held in all of my life, and we began to rise up out of that darkness, and I think we were going faster and faster, and I was trying to get my composure together enough. I was trying to stop crying enough to see where we were going, and I looked out and I saw that way off in the distance there was a focal point or concentration of more light, and we were moving towards that. And there was all this activity around it, coming and going, and we were moving towards that. And as we moved towards it, I suddenly had the realization that that was like God or heaven or something. And I felt, and I thought to myself, "I'm such a piece of garbage. They've made a terrible mistake. I don't belong here." And with that, we stopped. And for the first time, this person whom I refer to as Jesus spoke to me, and he said, "We don't make mistakes. You do belong here." And then we began to converse, and I immediately realized that he could hear everything that I thought, and then he would project his voice into my head. And I wasn't hearing him through my ears; I was just hearing him speak into my mind.

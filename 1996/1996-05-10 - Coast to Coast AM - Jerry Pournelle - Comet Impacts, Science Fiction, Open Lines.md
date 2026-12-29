@@ -1079,7 +1079,7 @@ Sure I do.
 People say, well, why are they wearing radiation suits and and and because it's a biological hazard? Well, because radiation suits are what would be around at the that that heavy bomber wing. And why are the autopsies done so clumsily? Well, because they're flight surgeons, for God's sake, they're not professional pathologists that are doing this. They've got deteriorating corpses, and they're flight surgeons, and they're wearing this clumsy equipment because it's the only thing they've got. And you know, it's kind of a scary situation. There isn't anything, in other words, that doesn't ring. I think it was probably staged, I but only because that's the probability, if you understand what I mean.
 
 [01:12:09] Art Bell:  
-But there's no specific hole you...
+But there's no specific hole you can punch in it.
 
 [01:12:11] Jerry Pournelle:  
 But I don't see one doggone thing that really says no. And you know, I saw these issues of the Skeptical Inquirer, in which that. But the trouble with the Skeptical Inquirer is that, as far as I can see, there ain't nothing ever happened that wasn't explained.

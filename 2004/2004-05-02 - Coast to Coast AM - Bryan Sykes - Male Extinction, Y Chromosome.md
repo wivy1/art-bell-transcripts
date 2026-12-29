@@ -669,7 +669,13 @@ Testosterone? Yeah,
 They're all men, and in Adam's Curse, I develop the idea that well, not necessarily causing it, the Y chromosome really of these men really benefits from their bad behaviour. So it's a sort of moot point about which is driving which. Was Genghis Khan driving his Y chromosome to great success, or if or look at it the other way, was it Genghis Khan's Y chromosome that was actually driving him to do the things he did? And what did he do? Well, he's a he was started the largest land empire ever known, the Mongol Empire. He invaded adjoining countries. He invaded. He had a fantastic army. He killed all the men, and he brought the women along, or had them brought along, and he inseminated all women one by one. And that's how his Y chromosome spread.
 
 [01:08:36] Art Bell:  
-That's why you have so many, has produced so many capital Ys. That's right. That's very interesting.
+Mm-hmm. That's why you have so many, has produced so many capital Ys.
+
+[01:08:40] Bryan Sykes:  
+That's right.
+
+[01:08:41] Art Bell:  
+That's very interesting.
 
 [01:08:42] Bryan Sykes:  
 And it's. I think it's an obvious tendency of people, especially in times gone by, maybe, and different parts of the world now. Men who have a lot of power and wealth and status. Not all of them, but more than most men, do tend when they can to accumulate large numbers of women. And there's fantastic numbers of tens of thousands of concubines, for example, that were kept for the exclusive use of some well-attested historical despots or emperors. So the two things are very much interlinked.
@@ -1537,7 +1543,19 @@ Hi. Is that me?
 That's you.
 
 [02:37:09] Caller 12:  
-Oh, good. Okay, I guess this relates a little bit to the former caller. But I remember when I was in university and we studied double Y individuals, and these are men with the XYY with a double Y gene. Yes. And they were very aggressive, and there were studies done that show that many prisoners have this double Y.
+Oh, good. Okay, I guess this relates a little bit to the former caller. But I remember when I was in university and we studied double Y individuals, and these are men with the XYY with a double Y gene.
+
+[02:37:24] Art Bell:  
+Yes.
+
+[02:37:24] Caller 12:  
+And they were very aggressive.
+
+[02:37:28] Art Bell:  
+Right.
+
+[02:37:28] Caller 12:  
+And there were studies done that showed that many prisoners have this double Y.
 
 [02:37:32] Art Bell:  
 I actually think that it has been proffered as a defense, a legal defense.

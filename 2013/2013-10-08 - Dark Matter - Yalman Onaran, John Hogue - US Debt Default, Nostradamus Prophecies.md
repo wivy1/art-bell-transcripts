@@ -398,13 +398,40 @@ It's a hard question to answer because, like I was saying before, the prophecies
 Oh come on, John! Give me some examples of what
 
 [01:26:34] John Hogue:  
-I'm going to. I'm going to, but you know, this is not. You're asking a lot for a very complicated subject. So
+I'm going to. I'm going to.
+
+[01:26:35] Art Bell:  
+Okay.
+
+[01:26:35] John Hogue:  
+But you know,
+
+[01:26:36] Art Bell:  
+All right.
+
+[01:26:37] John Hogue:  
+This is not a- You're asking a lot for a very complicated subject. So bear with-
 
 [01:26:41] Art Bell:  
 I know I am.
 
 [01:26:42] John Hogue:  
-Yeah, I'm going to give you the simple stuff, but here it you have to know the context. So the situation is that there are definitely prophecies that didn't work. For instance, he describes the Russians going all the way to the Rhine in World War II. Well, they didn't do that.
+Yeah.
+
+[01:26:42] Art Bell:  
+I know.
+
+[01:26:43] John Hogue:  
+I'm going to give you the simple stuff, but here it- you have to know the context.
+
+[01:26:46] Art Bell:  
+Okay.
+
+[01:26:48] Art Bell:  
+Okay.
+
+[01:26:49] John Hogue:  
+So the situation is that there are definitely prophecies that didn't work. For instance, he describes the Russians going all the way to the Rhine in World War II. Well, they didn't do that.
 
 [01:27:05] Art Bell:  
 Okay, now you're telling me the stuff he didn't do.

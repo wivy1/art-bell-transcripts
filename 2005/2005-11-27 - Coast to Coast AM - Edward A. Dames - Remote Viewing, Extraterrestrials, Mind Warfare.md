@@ -2343,7 +2343,7 @@ Very true.
 That's not. No, I have not. I was not in the chamber.
 
 [02:12:22] Art Bell:  
-Well, you had a chamber picked out.
+Well, you had a chamber picked out, though.
 
 [02:12:23] Edward A. Dames:  
 Yes, I did.
@@ -2351,11 +2351,14 @@ Yes, I did.
 [02:12:24] Caller 10:  
 Right. Okay. Well, do you have such a chamber picked out for the Ukraine?
 
-[02:12:30] Edward A. Dames:  
+[02:12:30] Art Bell:  
 Yes.
 
-[02:12:30] Art Bell:  
-Or perhaps an old Russian ICBM site.
+[02:12:30] Caller 10:  
+Or...
+
+[02:12:31] Art Bell:  
+Perhaps an old Russian ICBM site.
 
 [02:12:35] Edward A. Dames:  
 I have a sanctuary.

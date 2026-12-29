@@ -35,13 +35,16 @@ Yeah, Columbia, Missouri. Tonight, this is two and a half hours ago. One of the 
 I agree with you. What happened?
 
 [00:22:34] Peter Davenport:  
-At about 10 o'clock Central Standard Time tonight, three people were sitting around their dining room table, just about 6 miles north of Columbia, Missouri, and a woman whom we will hear just in a matter of minutes, I presume, looked out the sliding glass door window, and I'm going to let her tell most of her story. But she saw some very interesting lights. The longer she looked at them, the more intrigued she became, and the closer they came. And from that point forward, I'm going to let our guests tell their own story because it's very dramatic. It is a very blatant sighting of what you've been talking about for years and years, Art. The
+At about 10 o'clock Central Standard Time tonight, three people were sitting around their dining room table, just about 6 miles north of Columbia, Missouri, and a woman whom we will hear just in a matter of minutes, I presume, looked out the sliding glass door window, and I'm going to let her tell most of her story. But she saw some very interesting lights. The longer she looked at them, the more intrigued she became, and the closer they came. And from that point forward, I'm going to let our guests tell their own story because it's very dramatic. It is a very blatant sighting of what you've been talking about for years and years, Art. Triangles.
 
 [00:23:12] Art Bell:  
-Triangles. Triangles. You bet. Triangles. All right, here we go. Peter Gersten, attention. He's into triangles too.
+The triangles. Triangles. You bet. Triangles. All right, here we go. Peter Gersten, attention. He's into triangles too.
 
-[00:23:20] Art Bell:  
-Yes, indeed. So here we go to Columbia, Missouri, and to our guest, or actually one of three guests. And this is. Well, hello there. Are you there?
+[00:23:20] Peter Davenport:  
+Yes, indeed.
+
+[00:23:21] Art Bell:  
+So here we go to Columbia, Missouri, and to our guest, or actually one of three guests. And this is. Well, hello there. Are you there?
 
 [00:23:33] Martha George:  
 Yes, I am.
@@ -1060,7 +1063,13 @@ Yeah, well, that's what I'm getting at. In other words, if you have some sort of
 Well, yeah. I mean, for example, do you know what's going on in Taiwan? You know, remember we had that earthquake a few months ago, and I bet you know there's very little being done to say, well, how how is the situation out there now, and how they're recovering. I guess you know we all see something, we gasp, and then we move on. That that is the nature of humanity, isn't it?
 
 [01:53:31] Art Bell:  
-Short attention spans. 10,000 people die in India in a cyclone, and you sort of go, oh wow, and then it's on with the rest of the day. Listen, I would like to I'd like to take this opportunity to thank you for coming on the show with me, Peter.
+Short attention spans.
+
+[01:53:33] Peter Hadfield:  
+Very much so.
+
+[01:53:33] Art Bell:  
+10,000 people die in India in a cyclone, and you sort of go, oh wow, and then it's on with the rest of the day. Listen, I would like to I'd like to take this opportunity to thank you for coming on the show with me, Peter.
 
 [01:53:46] Peter Hadfield:  
 It's been a pleasure.
@@ -1234,16 +1243,34 @@ And you will not be allowed back till dawn. And people who are not supposed to b
 Right.
 
 [02:17:33] Caller 5:  
-And ITN News had a piece, and you know they had guys asking questions, British journalists asking the chief of police here questions and getting answers that I saw none of on three separate local affiliates here. I hear you. And and the thing is, is that you can see the manipulation because I was there to see it unfiltered, and it's the first time, honestly, that I've ever been involved in anything like that, that I've ever seen anything like that.
+And ITN News had a piece, and you know they had guys asking questions, British journalists asking the chief of police here questions and getting answers that I saw none of on three separate local affiliates here.
+
+[02:17:45] Art Bell:  
+I hear you.
+
+[02:17:46] Caller 5:  
+And and the thing is, is that you can see the manipulation because I was there to see it unfiltered, and it's the first time, honestly, that I've ever been involved in anything like that, that I've ever seen anything like that.
 
 [02:17:56] Art Bell:  
 Well.
 
 [02:17:56] Caller 5:  
-But I've believed in this strongly ever since NAFTA and GATT. When you blur, our international boundaries, and you say that there's no more taxes involved with going across the borders and everything. Globalization is upon us.
+But I've believed in this strongly ever since NAFTA and GATT. When you blur, our international boundaries, and you say that there's no more taxes involved with going across the borders and everything.
+
+[02:18:07] Art Bell:  
+Mm-hmm.
+
+[02:18:07] Caller 5:  
+Globalization is upon us.
 
 [02:18:09] Art Bell:  
-Oh, it is. It is. It is, sir. And thank you. Absolutely, it is. Economically, it's already a reality, and one that you might as well get used to because you're not going to change it. What you can do is see to it that there's humanity injected into the system, and that's what the protesters seem to be wanting to say. That damn it all, it's not just economics, but it's people, it's jobs, it's families, it's human beings, it's more than just a dry economic group of decisions that are going to be made by leaders of X numbers of nations, trade ministers. And I have sympathy with that, with that position. And they should be listening, and they're not. What they're taking is a completely adversarial, a position. I mean, it's just like it's like the battle in Seattle. It's like advertised, you know, and nobody's listening and talking to anybody. It's just a, it's a mess. And with regard to machine guns, do a little foreign travel. You'll find out very quickly that they're everywhere. I mean, there are some countries you go to where there's a guy with a machine gun on ever at the end of every block. Sometimes more than one. But I know it's a very eerie feeling to feel in this country. It's something you don't expect. Well, welcome to reality. I would say. East of the Rockies, you're on the air. Hi.
+Oh, it is.
+
+[02:18:10] Caller 5:  
+I don't think-
+
+[02:18:10] Art Bell:  
+It is. It is, sir. And thank you. Absolutely, it is. Economically, it's already a reality, and one that you might as well get used to because you're not going to change it. What you can do is see to it that there's humanity injected into the system, and that's what the protesters seem to be wanting to say. That damn it all, it's not just economics, but it's people, it's jobs, it's families, it's human beings, it's more than just a dry economic group of decisions that are going to be made by leaders of X numbers of nations, trade ministers. And I have sympathy with that, with that position. And they should be listening, and they're not. What they're taking is a completely adversarial, a position. I mean, it's just like it's like the battle in Seattle. It's like advertised, you know, and nobody's listening and talking to anybody. It's just a, it's a mess. And with regard to machine guns, do a little foreign travel. You'll find out very quickly that they're everywhere. I mean, there are some countries you go to where there's a guy with a machine gun on ever at the end of every block. Sometimes more than one. But I know it's a very eerie feeling to feel in this country. It's something you don't expect. Well, welcome to reality. I would say. East of the Rockies, you're on the air. Hi.
 
 [02:19:54] Caller 6 (Bruce):  
 Hi, Art.
@@ -2088,7 +2115,13 @@ I spoke with Ryan Wood recently. Yeah,
 And
 
 [03:06:47] Caller 20:  
-They have uncovered well Tim Cooper through Mr. Tim Cooper, they've uncovered approximately 339 pages of watermarked onion skin documents, which they are currently involved in dating to determine whether or not they are legitimate. However, it appears that they are 40 to 45 year old documents. And there's an amazing coincidence that I've noticed in connection with the MJ12s. Most people would probably be surprised to know that the man who was listed as MJ1, the head of the group, was also a member of the original board of governors of the NICAP UFO organization. His name was Rear Admiral R. H. Hillenkoetter? He was a former director of the CIA, according to Stan Friedman. He was a classmate of Major Donald E. Keyhoe, who founded the NICAP group,
+They have uncovered well Tim Cooper through Mr. Tim Cooper, they've uncovered approximately 339 pages of watermarked onion skin documents, which they are currently involved in dating to determine whether or not they are legitimate. However, it appears that they are 40 to 45 year old documents. And there's an amazing coincidence that I've noticed in connection with the MJ12s. Most people would probably be surprised to know that the man who was listed as MJ1, the head of the group, was also a member of the original board of governors of the NICAP UFO organization.
+
+[03:07:26] Art Bell:  
+Hmm!
+
+[03:07:27] Caller 20:  
+His name was Rear Admiral R. H. Hillenkoetter. He was a former director of the CIA, according to Stan Friedman. He was a classmate of Major Donald E. Keyhoe, who founded the NICAP group,
 
 [03:07:40] Art Bell:  
 Right? Keyhoe,

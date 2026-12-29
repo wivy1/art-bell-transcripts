@@ -3155,8 +3155,23 @@ Tucson. That's quite all right. Go ahead.
 [03:56:30] Caller 39:  
 I'd like to have his opinion on the reports of instant healing that appear occasionally in the records of association with UFOs. And also, I'd like to know what he feels about these abduction cases, where usually they report being carried through solid walls or windows.
 
-[03:56:51] John Lear:  
-Really, I've read both of those. Both of them are very interesting. Apparently, the instant healing has occurred. I don't know how it has occurred. The one about being carried through the walls really puzzles me. There's also being carried through a car. They feel that their body is going through the car, or at least their soul, because they can look back in the car and see their body, but they feel like they are wherever they're being transported. Yes. It's always puzzling me, but it's like Bob Lazar was talking about mental telepathy. Until we have more information, we're not going to know how they did it. It seems to be a frequency beyond anything we know about. Yes.
+[03:56:51] Art Bell:  
+Really?
+
+[03:56:52] John Lear:  
+I've read both of those. Both of them are very interesting. Apparently, the instant healing has occurred. I don't know how it has occurred. The one about being carried through the walls really puzzles me. There's also being carried through a car. They feel that their body is going through the car, or at least their soul, because they can look back in the car and see their body, but they feel like they are wherever they're being transported.
+
+[03:57:19] Caller 39:  
+Yes.
+
+[03:57:20] John Lear:  
+It's always puzzled me, but it's like Bob Lazar was talking about mental telepathy. Until we have more information, we're not going to know how they did it.
+
+[03:57:28] Caller 39:  
+It seems to be a frequency beyond anything we know about.
+
+[03:57:30] John Lear:  
+Yes.
 
 [03:57:31] Art Bell:  
 All right. Thank you very much, caller. Good morning. That opens a line in Las Vegas, 383-8255, 8255. Or I should say, there is one open. John, do you think we might get Mr. Strieber in as a guest one of these days with you?
