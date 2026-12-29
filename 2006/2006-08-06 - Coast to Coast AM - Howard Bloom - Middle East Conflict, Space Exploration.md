@@ -593,8 +593,14 @@ It is more likely to be the opening flurry of World War III than it is to be the
 [00:42:55] Art Bell:  
 Well, listen, NASA will hold for just a little while. I really want your take on what's going on.
 
-[00:43:00] Howard Bloom:  
-Rockets, rockets, rockets, rockets, rockets, rockets. Yeah. Basically, you've got a proxy war between Iran and the West.
+[00:42:58] Howard Bloom:  
+Well, there's a connection, and it's rockets, rockets, rockets, rockets, rockets.
+
+[00:43:02] Art Bell:  
+Rockets, yeah.
+
+[00:43:03] Howard Bloom:  
+Basically, you've got a proxy war between Iran and the West.
 
 [00:43:09] Art Bell:  
 Right.
@@ -1184,7 +1190,7 @@ Right.
 You know, they say Teflon and a few other things they throw out that came from space research. Actually, there was a very great deal that came from the research that got us to the moon. Howard, there was a whole lot that came out of it, but we don't talk about that. It's just not a big deal, and it became sort of politically unpopular to be in favor of a robust space program, so it just died away.
 
 [01:51:23] Howard Bloom:  
-Well, one of the people from NASA that I spent a lot of time with over the last two days said something to the following effect: "You can offer a person as much money to die as you want, and he will not take the money. But you offer him an idea, and he will live and die for it." And that again is - I mean, you're right. I don't think that the vision of space has been that its truth has been adequately sold to the American public. I don't think that the people at NASA who are currently in charge understand that truth, the emotional truth of going into space, what it means for humanity, what it means for all of life. Life is a process. This planet has gone through 146 mass extinctions. Al Gore's movie is right. We are headed for a climatic catastrophe, one way or the other. But it doesn't have anything to do with our smokestack factories.
+Well, one of the people from NASA that I spent a lot of time with over the last two days said something to the following effect: "You can offer a person as much money to die as you want, and he will not take the money. But you offer him an idea, and he will live and die for it." And that again is - I mean, you're right. I don't think that the vision of space has been that its truth has been adequately sold to the American public. I don't think that the people at NASA who are currently in charge understand that truth, the emotional truth of going into space, what it means for humanity, what it means for all of life. Life is a process. This planet has gone through 146 mass extinctions. Al Gore's movie is right. We are headed for a climatic catastrophe, one way or the other. But it doesn't have anything to do with our smokestack factories. The fact is-
 
 [01:52:16] Art Bell:  
 I don't think we're going to. I did. Howard, listen. We're not going to sell the American people on the idea of a space program by saying it's the only way we're going to save some small last vestige of humanity. We're not going to sell it that way. The way we probably can sell it, though, is by selling the idea of energy, solar energy transmitted to Earth. I think that's got serious possibilities.
@@ -1773,10 +1779,16 @@ None of them are yet. None of them are yet.
 No corporations?
 
 [02:36:56] Howard Bloom:  
-So no, no corporations at all. And so we have to start from the get-go with this, even though the idea has been around for over 30 years. We're starting from a cold start.
+So no, no corporations at all. And so we have to start from the get-go with this, even though the idea has been around for over 30 years. We're starting from a cold start. Well, there's a lot of technology.
 
-[02:37:08] Art Bell:  
-Well, there's a lot of. That's a fact. There really is nobody sponsoring all of this yet, and that, of course, is one of the problems. And it might be part of the solution if we could get somebody on board, somebody really big on board in the private sector, then maybe.
+[02:37:09] Art Bell:  
+That's a fact. There really is nobody sponsoring all of this yet, and that, of course, is one of the problems.
+
+[02:37:15] Howard Bloom:  
+Right.
+
+[02:37:16] Art Bell:  
+And it might be part of the solution if we could get somebody on board, somebody really big on board in the private sector, then maybe.
 
 [02:37:23] Howard Bloom:  
 I think you've got a very good idea, and one of the people who is potential, because I haven't talked to him about this, is Bob Bigelow, because his inflatable structures, you can make. Have you ever seen an inflatable kite? The ribs inflate.

@@ -1523,7 +1523,7 @@ Yeah. Exactly.
 All right.
 
 [01:40:47] Howard Bloom:  
-Definitely, if you can't find ethanol or methanol.
+Gasoline if you can't find ethanol or methanol.
 
 [01:40:49] Art Bell:  
 Right.
@@ -2023,7 +2023,13 @@ Yeah, they've come a long way in battery technology recently. We've really made 
 It's one of the big areas where we need to go five times as far as we ever gone before.
 
 [02:05:37] Art Bell:  
-Yeah, but what people forget is electric cars, even with really good batteries, have still ultimately that power has to be generated. That's the big problem. There is no free lunch.
+Yeah, but what people forget is electric cars, even with really good batteries, have still ultimately that power has to be generated.
+
+[02:05:47] Howard Bloom:  
+That's the big problem.
+
+[02:05:48] Art Bell:  
+There is no free lunch.
 
 [02:05:49] Howard Bloom:  
 Right. Exactly. So, Ronnie, back to your question.

@@ -596,7 +596,13 @@ Are we getting close to the ability to do that? The speed of microprocessors, ev
 He. It may be that we're. If I remember correctly, Dr. Tipler estimated that this would occur within the next 20 to 50 years. It's quite possible that we would have the immense computer capacity. I have some philosophical problems with the idea that computer emulations of people are essentially people themselves and almost indistinguishable from the real thing. But it is. It is an interesting point, and it is one thing that's been suggested to try to deal with some of the problems of traveling through high radiation areas.
 
 [00:51:08] Art Bell:  
-All right. Well, the people who have had people in space for longer than anybody else, of course, are the Russians with Mir. And I have heard there have been problems with cosmonauts who have been up there for months and months and months. What are the major problems with keeping a human in space? Do our muscles atrophy? What begins to happen to us?
+All right. Well, the people who have had people in space for longer than anybody else, of course, are the Russians with Mir.
+
+[00:51:15] Albert A. Harrison:  
+Mm-hmm.
+
+[00:51:16] Art Bell:  
+And I have heard there have been problems with cosmonauts who have been up there for months and months and months. What are the major problems with keeping a human in space? Do our muscles atrophy? What begins to happen to us?
 
 [00:51:29] Albert A. Harrison:  
 Oh boy, there's all kinds of physical and psychological things that can happen. One of the major things is decalcification of the bones, loss of calcium under conditions of weightlessness. Muscular deconditioning because it takes less effort to do certain kinds of things. Cardiovascular deconditioning is another kind of problem.
@@ -716,7 +722,13 @@ That's one possibility, and the movie sure makes it look good. But it may also b
 Yes.
 
 [01:06:05] Albert A. Harrison:  
-And one possibility here-it's a convenient possibility, I admit. One possibility here is that this other society is going to have had a lot of experience in dealing with new cultures, and that whereas we can't just sort of sit back and take what they offer us, that the process will be eased by virtue of their experience. In the book After Contact, as a matter of fact, I have a better part of a chapter talking about some of the dangers of technology transfer and some of the social consequences. For instance, suppose that we had the medical skills to keep everybody alive and healthy for 1,000 years. At first, that sounds really good. Well, start thinking about it. How long you've been able to go without having a divorce? Do you think you could make another 700 years? Can you remember your grandchildren's names now? These are meant to be, you know, humorous examples. But in fact, there can be unintended consequences, things that we do not foresee when we receive, you know, advanced technology that we don't really understand.
+And one possibility here-it's a convenient possibility, I admit. One possibility here is that this other society is going to have had a lot of experience in dealing with new cultures, and that whereas we can't just sort of sit back and take what they offer us, that the process will be eased by virtue of their experience. In the book After Contact, as a matter of fact, I have a better part of a chapter talking about some of the dangers of technology transfer and some of the social consequences. For instance, suppose that we had the medical skills to keep everybody alive and healthy for 1,000 years. At first, that sounds really good. Well, start thinking about it. How long you've been able to go without having a divorce? Do you think you could make another 700 years? Can you remember your grandchildren's names now?
+
+[01:07:06] Art Bell:  
+Yeah, right.
+
+[01:07:07] Albert A. Harrison:  
+These are meant to be, you know, humorous examples. But in fact, there can be unintended consequences, things that we do not foresee when we receive, you know, advanced technology that we don't really understand.
 
 [01:07:18] Art Bell:  
 Well, yes, and one of them would certainly be that the Earth's resources are presently strained as it is. So to be able to keep people alive for hundreds or even thousands of years, with reproduction continuing, would be a death sentence ultimately.
@@ -749,7 +761,13 @@ Well, a bit better, but in a lot of ways, since the decline of the Soviet Union 
 I agree, there's danger out there. I'm an optimist, but I try not to be a Pollyanna.
 
 [01:09:51] Art Bell:  
-Another is, and I'm going to say this to you, and you can deal with it the way you want. I get thousands of letters every week dealing with these topics, and fully 20% of them, professor, are from religious fundamentalists. And these folks, about that number of them by percentage, if they were to encounter extraterrestrial life, would view it as of the devil. And if a saucer landed somewhere, just theoretically, and a little guy was walking down the ramp, he would be so full of lead before he hit the bottom of the ramp that they'd need two wheelbarrows to carry them away. So there are a lot of people who would view any extraterrestrial life as of the devil, and there'd be real trouble.
+Another is, and I'm going to say this to you, and you can deal with it the way you want. I get thousands of letters every week dealing with these topics,
+
+[01:10:03] Albert A. Harrison:  
+Mm-hmm.
+
+[01:10:04] Art Bell:  
+And fully 20% of them, professor, are from religious fundamentalists. And these folks, about that number of them by percentage, if they were to encounter extraterrestrial life, would view it as of the devil. And if a saucer landed somewhere, just theoretically, and a little guy was walking down the ramp, he would be so full of lead before he hit the bottom of the ramp that they'd need two wheelbarrows to carry them away. So there are a lot of people who would view any extraterrestrial life as of the devil, and there'd be real trouble.
 
 [01:10:48] Albert A. Harrison:  
 Yes, I think, and I'm not sure if it was from the Brookings report, but in addition to scientists, they mentioned somebody's mentioned politicians would have a lot to lose. That it could cause problems for people with mental illness.

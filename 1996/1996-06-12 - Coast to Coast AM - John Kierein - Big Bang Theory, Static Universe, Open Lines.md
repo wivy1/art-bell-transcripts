@@ -140,7 +140,13 @@ It didn't make sense to them.
 All right.
 
 [00:16:30] John Kierein:  
-Now, there are some theories that are related to the Big Bang where they talk about oscillating universes where things would have contracted into a big ball and then expanded and then contracted again and gone back and forth and could therefore have existed theoretically for an infinite amount of time. My idea is though that the because I don't think that the red shift is due to the Doppler effect, but I think it's due to the Compton effect, which means that there's between galaxies there are free electrons that are floating around there, and as the light interacts with these free electrons, it transmits some small amount of energy to them and comes off with a little less energy, and therefore in that process goes to a longer wavelength and causes the red shift. And so then I don't, you know, none of these ideas that that have a Doppler effect, red shift, make much sense to me now. Now that I have begun to understand how this mechanism would work,
+Now, there are some theories that are related to the Big Bang where they talk about oscillating universes where things would have contracted into a big ball and then expanded and then contracted again and gone back and forth and could therefore have existed theoretically for an infinite amount of time.
+
+[00:16:47] Art Bell:  
+Hmm.
+
+[00:16:48] John Kierein:  
+My idea is though that the because I don't think that the red shift is due to the Doppler effect, but I think it's due to the Compton effect, which means that there's between galaxies there are free electrons that are floating around there, and as the light interacts with these free electrons, it transmits some small amount of energy to them and comes off with a little less energy, and therefore in that process goes to a longer wavelength and causes the red shift. And so then I don't, you know, none of these ideas that that have a Doppler effect, red shift, make much sense to me now. Now that I have begun to understand how this mechanism would work,
 
 [00:17:30] Art Bell:  
 Then if you're correct, everything has always been here.
@@ -1715,7 +1721,13 @@ Yes.
 So maybe the UFOs are there, like you know, watching like the damage being done to like the planet, possibly. This is like you know a theory.
 
 [02:20:58] Art Bell:  
-It's as good a theory as any. I mean, maybe they're going to liquefy Nevada, West Virginia,
+It's as good a theory as any. I mean, maybe they're going to liquefy Nevada,
+
+[02:21:02] Caller 26 (Rob):  
+Yeah.
+
+[02:21:02] Art Bell:  
+West Virginia,
 
 [02:21:04] Caller 26 (Rob):  
 And turn the farms into a desert.
@@ -2219,7 +2231,13 @@ Hi, Charles.
 I'm listening to you on RealAudio, and I'm chatting on mIRC, and I was wondering if any of the scientists who are working on the Roswell parts had any opinions on what they thought of it, because I'm sure they've tested a lot of different things and what they thought.
 
 [02:36:48] Art Bell:  
-Well, we're going to get that on the air. What they think is, it is quite anomalous, the bismuth magnesium layered parts, and they think that the conjecture is that it may be some sort of superconductor or some sort of energy gathering device, so that literally the skin of the craft gathered energy, maybe the kind of energy we were talking about earlier tonight as it traveled. That is the conjecture. If you want to see the pure science, it's on my web page. Have you looked there yet?
+Well, we're going to get that on the air. What they think is, it is quite anomalous, the bismuth magnesium layered parts,
+
+[02:36:57] Caller 33 (Charles):  
+Uh-huh.
+
+[02:36:57] Art Bell:  
+And they think that the conjecture is that it may be some sort of superconductor or some sort of energy gathering device, so that literally the skin of the craft gathered energy, maybe the kind of energy we were talking about earlier tonight as it traveled. That is the conjecture. If you want to see the pure science, it's on my web page. Have you looked there yet?
 
 [02:37:24] Caller 33 (Charles):  
 I haven't been there yet tonight. I've been on IRC.

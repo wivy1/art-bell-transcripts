@@ -933,10 +933,10 @@ That's right. Yeah, and he said the actual machine was faulty, and that's why a 
 It's actually a very interesting thing to suggest as relates this topic. Yes.
 
 [01:50:57] Jim Elvidge:  
-Yeah, and actually, I'm sorry. Go ahead, Marty.
+Yeah, and actually, I'm sorry. Go ahead, Marty. Was there more to the question?
 
-[01:51:01] Caller 8 (Marty):  
-Yeah, I was just-I was interested on your thoughts on that, really.
+[01:51:02] Caller 8 (Marty):  
+Yeah, sorry, I was just-I was interested on your thoughts on that, really.
 
 [01:51:07] Jim Elvidge:  
 Yeah, sure. To be honest, my thoughts are that the whole you know soul recycling being on the moon is a bit odd to me, and it's a kind of a one person view of how this might work, as opposed to you know the greater system that I've been talking about is really consistent with a whole lot of other cultures and views. But that said, people who have experienced say past lives or tapped into these kinds of things do say that when you recycle, you may go from being a male to a female or vice versa. So it's perfectly possible that you're used to being a male, and now, or vice versa, in your next body is the opposite gender, and it doesn't feel quite right to you.

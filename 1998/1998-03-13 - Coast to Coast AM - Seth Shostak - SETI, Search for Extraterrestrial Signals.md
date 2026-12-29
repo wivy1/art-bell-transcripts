@@ -911,13 +911,19 @@ They might find it first, and you know, it would surprise me if the Australian g
 So the most excitement you've had has been SOHO, and then you mentioned an incident some months earlier.
 
 [01:01:42] Seth Shostak:  
-Yeah, there was one when we were observing in Australia. We had our equipment down there ourselves, actually in 1995, and that was a false alarm. That was mostly a matter of pilot error, as it were. But the people down there got very excited. They had a signal that looked good again. It was one of those signals where you could move the telescope around, and the signal would go away and then come back.
+Yeah, there was one when we were observing in Australia. We had our equipment down there ourselves, actually in 1995, and that was a false alarm. That was mostly a matter of pilot error, as it were. But the people down there got very excited. They had a signal that looked good again. It was one of those signals where you could move the telescope around, and the signal would go away
+
+[01:02:01] Art Bell:  
+Right.
+
+[01:02:01] Seth Shostak:  
+and then come back.
 
 [01:02:02] Art Bell:  
 Right.
 
-[01:02:02] Seth Shostak:  
-Right. And I got a call from my boss at the institute at about 10 o'clock at night. And normally, when you get a call from your boss at that hour, you know it's usually not good news.
+[01:02:03] Seth Shostak:  
+And I got a call from my boss at the institute at about 10 o'clock at night. And normally, when you get a call from your boss at that hour, you know it's usually not good news.
 
 [01:02:12] Art Bell:  
 That's right.

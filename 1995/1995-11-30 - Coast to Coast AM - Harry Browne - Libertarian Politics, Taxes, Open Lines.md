@@ -524,10 +524,10 @@ Good point. East of the Rockies, you're on the air with Harry Browne. Where are 
 Toledo,
 
 [01:09:43] Art Bell:  
-Toledo, Ohio. All right. Yes,
+Toledo, Ohio. All right.
 
 [01:09:45] Caller 2:  
-I think the concepts are being misdefined here. I think the real problem with government is not that it's government is is that it's controlled 99% by big business and the transnational corporations. I think you're fairly sensible on foreign policy, but on domestic policy, I think you would give away a totalitarian control that is perhaps 99% control by these corporate lobbyists and military-industrial complex over the government. There would be a total control by big business, and I would mention Newt Gingrich. He was quoted in a speech he gave to the Center for Strategic and International Studies, and it shows the similarity between I think the Democrats, the Republicans, and even yourself, not on this issue, but on domestic policy. The Libertarians seem to be the ultra-right of the Republican Party. He said, "Listen, in effect, he said, let's rename the Department of Defense the Department of Imperialism." When he was talking to the Center for the Strategic and International Studies, says, "You do not need today's defense budget to defend the United States. You need today's defense budget to lead the world. If you're prepared to give up leading the world, we can have a much smaller defense system. But until somebody's prepared to say you need a big defense system in the United States because you're going to lead the planet, there's no good justification for the present defense system on this scale." So there's a frank admission that the purpose of this is really go swaggering around the world, prop up the rule of the United States, Pentagon and NATO to be the bully cop of the world, and use all these humanitarian pretexts from Vietnam, where we slaughtered 3 million people, to.
+Yes, I think the concepts are being misdefined here. I think the real problem with government is not that it's government is is that it's controlled 99% by big business and the transnational corporations. I think you're fairly sensible on foreign policy, but on domestic policy, I think you would give away a totalitarian control that is perhaps 99% control by these corporate lobbyists and military-industrial complex over the government. There would be a total control by big business, and I would mention Newt Gingrich. He was quoted in a speech he gave to the Center for Strategic and International Studies, and it shows the similarity between I think the Democrats, the Republicans, and even yourself, not on this issue, but on domestic policy. The Libertarians seem to be the ultra-right of the Republican Party. He said, "Listen, in effect, he said, let's rename the Department of Defense the Department of Imperialism." When he was talking to the Center for the Strategic and International Studies, says, "You do not need today's defense budget to defend the United States. You need today's defense budget to lead the world. If you're prepared to give up leading the world, we can have a much smaller defense system. But until somebody's prepared to say you need a big defense system in the United States because you're going to lead the planet, there's no good justification for the present defense system on this scale." So there's a frank admission that the purpose of this is really go swaggering around the world, prop up the rule of the United States, Pentagon and NATO to be the bully cop of the world, and use all these humanitarian pretexts from Vietnam, where we slaughtered 3 million people, to.
 
 [01:11:29] Art Bell:  
 All right, sir. I've got the core of your question, I think.
@@ -824,7 +824,13 @@ All right. As you talk about that source of revenue as the only one for the gove
 By selling off these assets and using it to pay down the debt. If the assets of the federal government and in the book I list a whole slew of them that exist. If those assets will bring $12 trillion being sold over a six-year period, then we can do as I said earlier: get private annuities for everybody who's dependent on Social Security today, and get the government completely out of Social Security, and pay off the entire $5 trillion federal debt that exists today, which would wipe out the interest expense that we pay every year that now costs you and me, your wife, my wife, and every individual in this country $1,000 a year just for the interest. That's it's necessary to get rid of the debt just to get the budget down, because $270 billion a year is going to interest expense alone, and plus the fact that there shouldn't be any debt. The federal government should not be carrying debt from year to year, and I would gladly see a constitutional amendment that prohibited the federal government from ever going into debt for any purpose whatsoever.
 
 [01:37:13] Art Bell:  
-Harry, remember those millionaires, billionaires that left the country, renounced their citizenship, and took their money with them. Do you have sympathy with them?
+Harry, remember those millionaires, billionaires that left the country, renounced their citizenship, and took their money with them?
+
+[01:37:19] Harry Browne:  
+Mm-hmm.
+
+[01:37:20] Art Bell:  
+Do you have sympathy with them?
 
 [01:37:22] Harry Browne:  
 I don't necessarily have sympathy with them, but I don't think that they should suffer any punitive tax. What I would like to see is that they be relieved of the income tax entirely, but I also want to see everybody who stays here relieved of the income tax.
@@ -2311,7 +2317,13 @@ Who Dat. I understand they had trouble with the show last night, and I take it t
 Oh yeah.
 
 [03:08:21] Art Bell:  
-Good. Perfect. Yeah, good. Yeah, it is a good book. It really is. I'm very proud of it. I guess you know the way somebody would be of a child, and it was like birthing a child. It is as close as a man will ever come to birthing a child.
+Good. All right.
+
+[03:08:22] Caller 26 (Robert):  
+It's perfect.
+
+[03:08:23] Art Bell:  
+Yeah, good. Yeah, it is a good book. It really is. I'm very proud of it. I guess you know the way somebody would be of a child, and it was like birthing a child. It is as close as a man will ever come to birthing a child.
 
 [03:08:40] Caller 26 (Robert):  
 I believe it must be because you put a lot of things in there I didn't think you would exactly write about.

@@ -368,10 +368,16 @@ Yes, I did.
 Did you consider it probable or improbable?
 
 [00:51:26] Fred Alan Wolf:  
-It kind of depends. I, it's improbable from the point of view that I don't think it's going to be massive hardware that's going to do it. I think it's more. I think the type of travel or the type of contact that's being looked for in that kind of movie is probably going to take place in the subjective realm, the realm of our being. I mean, if you think about it at all, every person listening at this moment is having a subjective experience. And if you think about that at all, you realize that there is no such thing as an experience that isn't a subjective experience. That's right.
+It kind of depends. I, it's improbable from the point of view that I don't think it's going to be massive hardware that's going to do it. I think it's more. I think the type of travel or the type of contact that's being looked for in that kind of movie is probably going to take place in the subjective realm, the realm of our being. I mean, if you think about it at all, every person listening at this moment is having a subjective experience. And if you think about that at all, you realize that there is no such thing as an experience that isn't a subjective experience.
+
+[00:52:06] Art Bell:  
+That's right.
+
+[00:52:06] Fred Alan Wolf:  
+I mean, think about it.
 
 [00:52:07] Art Bell:  
-That's correct.
+That's correct. No, you're right.
 
 [00:52:08] Fred Alan Wolf:  
 I mean, everything ultimately gets reduced down to my gaining knowledge or learning something about something. So obviously, knowledge and information must be really deeply embedded secret to finding out how the universe works. If we can understand what that knowledge is and decipher it, maybe we'll have a better notion of it. Heinz Pagels, a brilliant physicist and writer wrote a book called The Cosmic Code, in which he thought that the universe is a great big code, and that we physicists are attempting to decipher what that code is.

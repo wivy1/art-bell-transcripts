@@ -136,10 +136,16 @@ All right, Ken, what do you think? First of all, did you have in that collection
 Well, from what I understand from the photographic experts, the prints that I have and the negatives and film strips that I have. these were made off of the first generation, the originals, and that the data that they're able to extract from it, and things that we can see in those, is so far so appeared anything they've been able to get from other repositories. That I guess the answer is yes. There's a lot of things in there that you can see that you wouldn't ordinarily be able to find on material that you'd get from other sources.
 
 [00:12:24] Art Bell:  
-All right. Well, you're the photographic person, so I'll ask you a hard question. Is it because you've got a close in generation of photographs that you can see these things, or, in your opinion, were there things that in later photographs simply were erased? I
+All right. Well, you're the photographic person, so I'll ask you a hard question.
+
+[00:12:30] Ken Johnston:  
+Mm-hmm.
+
+[00:12:30] Art Bell:  
+Is it because you've got a close in generation of photographs that you can see these things, or, in your opinion, were there things that in later photographs simply were erased?
 
 [00:12:46] Ken Johnston:  
-I think I probably ought to defer that one to Richard since they've analyzed it, and mostly I just wind up the person that had a little foresight to think that we shouldn't throw all of the stuff away.
+Mm. I- I think I probably ought to defer that one to Richard since they've analyzed it, and mostly I just wind up the person that had a little foresight to think that we shouldn't throw all of the stuff away.
 
 [00:12:58] Richard C. Hoagland:  
 Okay, here is a very critical political question, Art, because when we got Ken's data and there's a massive amount, it's voluminous, and you know we have only really intensively looked at you know a tiny portion of a large collection of prints and other material that he has you know bequeathed to us on this long-term loan arrangement.
@@ -621,6 +627,9 @@ That Kerry carries around.
 [00:54:09] Ken Johnston:  
 Right, and you could actually see some of these right there. In fact, my wife discovered one of the first ones, and that, that set us all off, kind of like an Easter egg hunt almost.
 
+[00:54:20] Art Bell:  
+Well-
+
 [00:54:20] Richard C. Hoagland:  
 There's something else, Art. All right?
 
@@ -771,11 +780,11 @@ Oh yeah. When I get back to New York, I'm going to be putting all of the images 
 [01:02:07] Art Bell:  
 All right. Oh, excellent.
 
-[01:02:09] Richard C. Hoagland:  
-Yeah.
+[01:02:10] Richard C. Hoagland:  
+Yeah. Well, I mean-
 
-[01:02:10] Art Bell:  
-Well, I mean, will there be? Will there also be some sort of, if nothing else, condensed transcript?
+[01:02:11] Art Bell:  
+Will there be? Will there also be some sort of, if nothing else, condensed transcript?
 
 [01:02:17] Richard C. Hoagland:  
 Yes.

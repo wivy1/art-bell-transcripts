@@ -2138,10 +2138,16 @@ Or directly to the brain. In other words,
 Yeah, but that might need and a number of linkups, a number of hookups. How much the brain could adapt, or whether it was just used the connection first up was just used for certain aspects rather than lots of different things. I mean, we I don't think we can look at a one to one link, each brain cell connected to one wire. I that's not realistic. But putting a number of ports, communication, input, output to the brain, yeah, I think that's possible. But where they go, we've got a lot to learn for that. I think
 
 [02:34:13] Art Bell:  
-I interviewed a neurosurgeon, professor that was doing spinal cord work,
+I interviewed a neurosurgeon, professor that-
+
+[02:34:18] Kevin Warwick:  
+Yep.
+
+[02:34:19] Art Bell:  
+Was doing spinal cord work.
 
 [02:34:21] Kevin Warwick:  
-Yeah,
+Yep.
 
 [02:34:22] Art Bell:  
 And he was implanting electrodes in a portion of the spinal cord, and he found out by accident. This is unbelievable. You might have read the story. I don't know. He found out by accident, working on some women.

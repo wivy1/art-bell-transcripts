@@ -722,10 +722,10 @@ Yeah, I don't either.
 I'd even stay up to listen.
 
 [01:08:25] Art Bell:  
-You'd stay up to listen. Yeah.
+You'd stay up to listen.
 
-[01:08:28] Stanley V. McDaniel:  
-Go ahead.
+[01:08:27] Stanley V. McDaniel:  
+But, yeah. Go ahead.
 
 [01:08:29] Art Bell:  
 All right. Well, I have this question for the both of you. If the remainder of the mission goes by, and it's going to be some time, of course, until that occurs, and at the end of the day, we have no definitive Cydonia region imaging. What will your positions be?

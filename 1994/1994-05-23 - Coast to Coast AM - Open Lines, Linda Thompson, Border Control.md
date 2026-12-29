@@ -660,6 +660,12 @@ Interesting. Yes. Well, God bless you, Art.
 All right. Well, watch out for the knock on the door.
 
 [00:34:18] Caller 9 (Denise):  
+Yeah.
+
+[00:34:19] Art Bell:  
+I'll see you later.
+
+[00:34:19] Caller 9 (Denise):  
 I'm telling them they can't come in. I have diarrhea, or any excuse. I don't care what.
 
 [00:34:24] Art Bell:  
@@ -2067,7 +2073,13 @@ Okay, thank you.
 Bye. Sometime, you know, when the mood strikes. On the wild card line, you're on the air. Hello.
 
 [01:31:37] Caller 28:  
-Good evening, Art. Good evening. It's on the Linda Thompson topic. Yeah, it would be a tragedy if it came to, you know, what you were mentioning, everyone up in arms. I think if it ever does come to that, it will be because everyone didn't do every single thing in their power legally and with the system to prevent that. You know, we still have representatives that we can call.
+Good evening, Art.
+
+[01:31:38] Art Bell:  
+Good evening.
+
+[01:31:39] Caller 28:  
+It's on the Linda Thompson topic. Yeah, it would be a tragedy if it came to, you know, what you were mentioning, everyone up in arms. I think if it ever does come to that, it will be because everyone didn't do every single thing in their power legally and with the system to prevent that. You know, we still have representatives that we can call.
 
 [01:31:58] Art Bell:  
 Well, that's right. It's not the first thing you do. You see, it's the last thing you do.
@@ -2141,13 +2153,25 @@ I support chaos and moderation.
 Chaos in moderation.
 
 [01:35:04] Caller 29 (Max):  
-Absolutely.
+Absolutely. Keep saying-
 
 [01:35:04] Art Bell:  
-What is chaos in moderation? It's like my radio program.
+What, what, what is chaos in moderation?
+
+[01:35:06] Caller 29 (Max):  
+Well-
+
+[01:35:06] Art Bell:  
+It's like my, my radio program.
 
 [01:35:09] Caller 29 (Max):  
-Absolutely. Absolutely. Controlled chaos and controlled entropy. I think those are two of the greatest tools you could ever have.
+Absolutely.
+
+[01:35:10] Art Bell:  
+Yeah.
+
+[01:35:10] Caller 29 (Max):  
+Absolutely. Controlled chaos and controlled entropy. I think those are two of the greatest tools you could ever have.
 
 And boy, do we need it these days. I mean, one of the Discordian's first law is imposition of order equals escalation of chaos. And boy, I seem to see it happening everywhere. The more the people in charge try to get a handle on things,
 

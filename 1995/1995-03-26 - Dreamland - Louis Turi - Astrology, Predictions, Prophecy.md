@@ -1410,7 +1410,7 @@ Your newsletter, does that give more specific information regarding places and i
 It is a good question. Your news- your newsletter does get specific.
 
 [01:19:13] Louis Turi:  
-Absolutely, it gives you great detail in location, when to go out if you're looking for UFOs. The Michigan UFOs was predicted a year and a half ago. The most obvious UFO experience that was recorded on a radar in March- in March the 7th, I think, yes, was fully predicted in my calendar, when I tell everybody to go out and look for them that specific night.
+Absolutely, it gives you great detail in relocation, when to go out if you're looking for UFOs. The Michigan UFOs was predicted a year and a half ago. The most obvious UFO experience that was recorded on a radar in March- in March the 7th, I think, yes, was fully predicted in my calendar, when I tell everybody to go out and look for them that specific night.
 
 [01:19:33] Art Bell:  
 All right.

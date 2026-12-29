@@ -1283,10 +1283,10 @@ Oh, I hear "I tried to get up." That's what I hear.
 Huh. Do you ever wonder whether with something like that, you you're just you're eventually making yourself hear something? You know, your brain is forcing you to put it in some logical order because your brain is expecting it in some logical order. So after you've listened to it the millionth time, your brain wires itself, and you hear exactly that.
 
 [01:21:25] Brendan Cook:  
-Yeah, well, that's human nature-is to try and discern voices,
+Yeah, well, that's human nature-is to try and discern voices. I mean-
 
 [01:21:30] Art Bell:  
-Make order from disorder. Yes,
+Make order from disorder. Yes.
 
 [01:21:31] Brendan Cook:  
 Exactly. I mean, when we hear these, we automatically try to put them into languages, especially the English language, and make phrases out of them. And that's especially hard when we get voices in, say, German or other languages.
@@ -2063,10 +2063,13 @@ And believe me, they are so hard to rebuild.
 Ah, they are.
 
 [01:57:25] Caller 9 (Greg):  
-They are.
+They are. But-
 
 [01:57:26] Art Bell:  
 Yeah. Sure. Try to go find tubes. There are some antique suppliers, but it's hard.
+
+[01:57:28] Caller 9 (Greg):  
+Oh.
 
 [01:57:30] Caller 9 (Greg):  
 It is so hard. But I can, like tonight, I can listen to things, and they come through so clear, and I can hear them just beautifully. And I hear them the first time through.

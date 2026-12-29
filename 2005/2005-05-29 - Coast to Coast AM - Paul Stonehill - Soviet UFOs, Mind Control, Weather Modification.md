@@ -1385,7 +1385,7 @@ Yes. And just before the German Nazis entered into the area in 1941, and it was 
 The Ural Mountains.
 
 [02:37:17] Paul Stonehill:  
-But Stalin was very much interested in this, and he had his own Ministry of Aviation Research under his control, as you know, contrary to the other one that whose leaders were sent to the Gulag.
+But Stalin was very much interested in this, and he had his own Ministry of Aviation Research under his control, as you know, contrary to the other one that existed, whose leaders were sent to the Gulag.
 
 [02:37:33] Art Bell:  
 Why are Stalin's papers so secret still?

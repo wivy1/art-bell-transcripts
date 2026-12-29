@@ -1537,7 +1537,19 @@ How are you doing?
 And I just want to confirm that report. I heard that on KMPC 710 here in Los Angeles, and they did confirm that it was Warren Christopher's grandnephew. I don't know the fellow's first name, but the last name was Christopher.
 
 [02:02:02] Art Bell:  
-Brandon Christopher, I have here. Yeah. My God. You know, I actually don't know what else to say about it. My God.
+Brandon Christopher, I have here.
+
+[02:02:04] Caller 13 (John):  
+Brandon.
+
+[02:02:04] Art Bell:  
+Yeah. My God.
+
+[02:02:07] Caller 13 (John):  
+Quickening.
+
+[02:02:07] Art Bell:  
+You know, I actually don't know what else to say about it. My God.
 
 [02:02:11] Caller 13 (John):  
 Just another sign of the quickening, Art.

@@ -136,7 +136,13 @@ Right.
 Wow.
 
 [00:12:19] Linda Moulton Howe:  
-Yes, and it implies something. I remember back in the literature in UFO cases, going back into the '50s and '60s, that there were these mentions that people said that they saw a silver disc in the sky, broad daylight, and then suddenly it would pop out the way they're described at night. But at night, it's the light that disappears in the dark sky. These were cases where a silver disc pops out in what's left of sky. Well, back then I think it was considered that that was literal. Now, today we're becoming more sophisticated. It's very possible that what this man has just described would be exactly the technology that people were describing: silver discs popping out and being a blue sky. It could be some kind of a field that then mimics the environment around it.
+Yes, and it implies something. I remember back in the literature in UFO cases, going back into the '50s and '60s, that there were these mentions that people said that they saw a silver disc in the sky, broad daylight, and then suddenly it would pop out the way they're described at night. But at night, it's the light that disappears in the dark sky. These were cases where a silver disc
+
+[00:12:45] Art Bell:  
+Yes.
+
+[00:12:46] Linda Moulton Howe:  
+Pops out and what's left is sky. Well, back then I think it was considered that that was literal. Now, today we're becoming more sophisticated. It's very possible that what this man has just described would be exactly the technology that people were describing: silver discs popping out and being a blue sky. It could be some kind of a field that then mimics the environment around it.
 
 [00:13:10] Art Bell:  
 What I wonder, Linda, we have something called noise canceling technology that actually is fairly well developed right now, and you can mask a noise like an engine of a helicopter or a jet by creating a noise 180 degrees out of phase with it and literally broadcasting that noise, as you go to those then on the ground, there would be absolutely no noise. One would cancel the other, and you've got to wonder if they've not developed some technology, wherever they got it, that does in essence the same thing to the visual spectrum.
@@ -587,10 +593,22 @@ Ah, no, not specific. Says in them that there will be visitors coming our way. T
 Well, roughly in then, but it's too indefinite. It could be another 10 years after that, for all I know. But according to the Talmud of Jmmanuel, they're not going to come to revive the Earth or anything. They're going to come to- well, I don't know what they're going to do to try to deal with what's left after various catastrophes. The idea of catastrophism is in there.
 
 [00:45:11] Art Bell:  
-The, the Earth changes that many-
+The, the Earth changes that many speak of?
 
 [00:45:13] James W. Deardorff:  
-Speakers- floods and all that, and perhaps even man-made war that probably would have a nuclear weapon involved. There's that- a hint of that in there, without, of course, the word nuclear or anything being there. So you have to say,
+Earth changes,
+
+[00:45:15] Art Bell:  
+Mm-hmm.
+
+[00:45:15] James W. Deardorff:  
+Floods and all that, and perhaps even man-made war that probably would have a nuclear weapon involved. There's that- a hint of that in there,
+
+[00:45:27] Art Bell:  
+Mm-hmm.
+
+[00:45:28] James W. Deardorff:  
+Without, of course, the word nuclear or anything being there. So you have to say,
 
 [00:45:47] Art Bell:  
 Obviously, all of this then, I guess, puts you right in line with listening to and studying what a lot of abductees have to say.
@@ -955,6 +973,10 @@ Thank you.
 [01:09:43] Caller 5:  
 And Professor Deardorff, I'm enjoying your presentation very much.
 
+[01:09:47] James W. Deardorff:  
+Thanks.
+
+[01:09:48] Caller 5:  
 And my question is: Is there anything in the Talmud of Jmmanuel that speaks to the Gnostic belief that the agency in the Old Testament wasn't the true God, that he was the demiurge?
 
 [01:10:02] James W. Deardorff:  
@@ -1040,7 +1062,13 @@ Hi. Good evening, Arthur. This is Jim in St. Louis.
 Hello, Jim.
 
 [01:15:59] Caller 8 (Jim):  
-Professor Deardorff, thanks for doing the show. Most interesting discussion. My question for you was, I'd like for you to tell me what you know about the First Council of Nicaea and the editing process that the Bible went through, specifically regarding the Talmud's teachings of reincarnation and reincarnation and what is your opinion as to the reasons that these men might have chosen to cut these, cut certain things out of the Bible, whereas just take it at face value, take it for what it originally was.
+Professor Deardorff, thanks for doing the show. Most interesting discussion. My question for you was, I'd like for you to tell me what you know about the First Council of Nicaea and the editing process that the Bible went through, specifically regarding the Talmud's teachings of reincarnation and reincarnation and what is your opinion as to the reasons that these men might have chosen to cut these, cut certain things out of the Bible, whereas just take it at face value,
+
+[01:16:41] Art Bell:  
+All right.
+
+[01:16:42] Caller 8 (Jim):  
+Take it for what it originally was.
 
 [01:16:44] Art Bell:  
 All right. Thank you. That's an interesting question.
@@ -1054,7 +1082,13 @@ Why this, why they felt so antagonistic against it is that you just can't have r
 But Jim, with the installation of the one lie, you then literally had to sit down and modify almost everything else or anything else that was in direct conflict, and there would have been a very great deal in that category. Correct.
 
 [01:18:15] James W. Deardorff:  
-Well, every time reincarnation occurred in the Gnostic documents and so on, yes, yes, very little of those Gnostic documents ever survived. Some of them were found later, you know, in Upper Egypt in 1940.
+Well, every time reincarnation occurred in the Gnostic documents and so on,
+
+[01:18:19] Art Bell:  
+Yes. Yes.
+
+[01:18:20] James W. Deardorff:  
+Very little of those Gnostic documents ever survived. Some of them were found later, you know, in Upper Egypt in 1940s.
 
 [01:18:29] Art Bell:  
 All right, Professor, hold it right there, Professor Emeritus Jim Deardorff. His book, Celestial Teachings. Remember, you've got to get this newsletter ordered now. Get our newsletter ordered now. We're on deadline. The number is 1-800-917-4278. They're open 24 hours a day, including right now. 1-800-917-4278. Dreamland, right back.

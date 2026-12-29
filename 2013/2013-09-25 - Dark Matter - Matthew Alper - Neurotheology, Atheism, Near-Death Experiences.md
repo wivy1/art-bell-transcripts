@@ -342,10 +342,16 @@ What was that? That was 41 degrees. Was that?
 Yes, 41 degrees.
 
 [00:42:43] Art Bell:  
-41 degrees. I sometimes make it 41. Yeah.
+41 degrees. I sometimes make it 41 degrees.
 
-[00:42:46] Matthew Alper:  
-Okay. Okay. Maybe you're part stickleback. So, essentially, so the rule applies for any universal behavior of any species. It means that there must be a part of the brain because that's where behavior comes from that generates that specific behavior. And if there's a part of the brain, that would mean there must be genes responsible for making that part of the brain. So, for instance, the fact that all cats meow, even if you took a kitten away from its parents at birth and raised it by humans, it's still going to grow up to meow. So it's not a learned behavior; it's built into the animal.
+[00:42:44] Matthew Alper:  
+I think that's the stickleback.
+
+[00:42:46] Art Bell:  
+Yeah. Okay.
+
+[00:42:47] Matthew Alper:  
+Mm. Okay. Maybe you're part stickleback. So, essentially, so the rule applies for any universal behavior of any species. It means that there must be a part of the brain because that's where behavior comes from that generates that specific behavior. And if there's a part of the brain, that would mean there must be genes responsible for making that part of the brain. So, for instance, the fact that all cats meow, even if you took a kitten away from its parents at birth and raised it by humans, it's still going to grow up to meow. So it's not a learned behavior; it's built into the animal.
 
 [00:43:24] Art Bell:  
 Okay. Okay. Here's the problem I see with this theory.
@@ -1222,10 +1228,10 @@ those who have been relatively moral because they believe in the hereafter, woul
 But I don't believe that what makes people moral. I don't believe there's one person out there who, because he believes in the hereafter, made them a little more honest, a little less deceptive, a little less apt to like smash someone over the head with a bottle, because, and again, because I believe these are all facets of you of the human condition of the way we are hardwired to perceive reality. Religiosity is one part of the brain; moral consciousness is another. Some people are born highly moral, or with a propensity to be highly moral, regardless of their upbringing. And some people are going to be born with a propensity towards sociopathy. Again, regardless of how they're raised, you could raise someone with a predisposition to sociopathy by Mother Teresa and some other holy person and Gandhi, and they'll still go out and be Jeffrey Dahmer because they were born broken. Because it's just-
 
 [02:00:45] Art Bell:  
-There will be, yes, there will be some of those. But Matthew, if you took the support of religion and faith away from the masses, you really would have a different situation on your hands. Now, to you, you might think it would be an ideal world, but I don't think so. I think that that religion does, in fact, control people in a positive way. Really.
+There will be, yes, there will be some of those. But Matthew, if you took the support of religion and faith away from the masses, you really would have a different situation on your hands. Now, to you, you might think it would be an ideal world, but I don't think so. I think that that religion does, in fact, control people in a positive way, to some-
 
 [02:01:08] Matthew Alper:  
-Is that why we're at war? Is that why we're at religious war now and throughout human history have never not been? Religion is just as apt to send people to go kill in the name of their gods as to then preach, "Be good to others." And again, I don't buy it. How often do you see it?
+Really? Is that why we're at war? Is that why we're at religious war now and throughout human history have never not been? Religion is just as apt to send people to go kill in the name of their gods as to then preach, "Be good to others." And again, I don't buy it. How often do you see it?
 
 [02:01:25] Art Bell:  
 I believe it is true that everybody goes to war saying, "God's on our side."
@@ -2216,13 +2222,13 @@ Well, we didn't see anything, but now it's like, oh, there's a shell sitting the
 Okay, so basically, you all kind of came to the realization. Whoops! He's now dead.
 
 [03:02:18] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
-[03:02:18] Matthew Alper:  
-Yeah. But I don't, you know. I guess that kind of happens, right?
+[03:02:19] Matthew Alper:  
+But I don't, you know. I guess that kind of happens, right? We kind of figure it out.
 
 [03:02:22] Art Bell:  
-We're trying to figure it out. I'm gonna, I can take it another notch.
+All right. I'm gonna, I can take it another notch up.
 
 [03:02:26] Matthew Alper:  
 Okay.

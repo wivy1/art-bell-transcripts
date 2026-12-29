@@ -71,7 +71,13 @@ Yeah.
 With regard to crop circles, the real ones, the fake ones?
 
 [00:10:24] Charles Maxwell:  
-That's a very good question. And what it boils down to is it's literally this simple. Jeff Wilson is an American researcher with the ICCRA, that's the International Crop Circle Research Association, and he says it's this simple, folks. All you need is a ruler and 35 samples from in the circle, 35 from without the circle, which we call our control, and then you measure the length of something called the apical node of the plant. Now, whether it's barley or wheat, these freestanding stalks they have knuckles just like your finger, and what happens is when we measure them statistically, these knuckles in certain formations there is a significant difference between the controls. They have elongated, and in certain instances, we're getting a bit ahead of ourselves here. We have something called an expulsion cavity in that apical node in the plants, where it literally explodes from the inside out, rather like a chest.
+Ooh, that's a very good question.
+
+[00:10:25] Art Bell:  
+Mm-hmm.
+
+[00:10:25] Charles Maxwell:  
+And what it boils down to is it's literally this simple. Jeff Wilson is an American researcher with the ICCRA, that's the International Crop Circle Research Association, and he says it's this simple, folks. All you need is a ruler and 35 samples from in the circle, 35 from without the circle, which we call our control, and then you measure the length of something called the apical node of the plant. Now, whether it's barley or wheat, these freestanding stalks they have knuckles just like your finger, and what happens is when we measure them statistically, these knuckles in certain formations there is a significant difference between the controls. They have elongated, and in certain instances, we're getting a bit ahead of ourselves here. We have something called an expulsion cavity in that apical node in the plants, where it literally explodes from the inside out, rather like a chest.
 
 [00:11:22] Art Bell:  
 Right, and the conventional thinking is that probably it indicates some sort of microwave has been at work. Hold on one second. I didn't do my break, and so I better do it. They insist on this stuff. Charles Maxwell is my guest.
@@ -164,10 +170,16 @@ I have, incidentally. So, so let me give you an example. To find out how close t
 Well, I know that you are going to make a claim tonight that you have put put two D crop circles together in a 3D visualization and came up with the plan for a ship. Now that's that's just like that's right out of Contact almost.
 
 [00:19:38] Charles Maxwell:  
-It's very, isn't it? Yeah,
+It's very, isn't it? Yeah.
 
 [00:19:39] Art Bell:  
-You were aware of that, Doug Ruby. Doug Ruby years ago I interviewed and he was doing something similar. Only he rotated, if I recall correctly, the crop circles. He actually did it on a phonograph and found they were 3D. And it made some progress in that area, and I'm sure you've heard of Doug Ruby.
+You know, Doug-
+
+[00:19:39] Charles Maxwell:  
+You were aware of that.
+
+[00:19:40] Art Bell:  
+Doug Ruby. Doug Ruby years ago I interviewed and he was doing something similar. Only he rotated, if I recall correctly, the crop circles. He actually did it on a phonograph and found they were 3D. And it made some progress in that area, and I'm sure you've heard of Doug Ruby.
 
 [00:20:03] Charles Maxwell:  
 Yes, I have indeed. Yes, and in fact, we reached out to Mr. Ruby because it was so similar his method of articulating these shapes. Well, as you say, what he was doing, he was spinning them very fast, and they were kind of-you were getting the illusion of solid shapes there.

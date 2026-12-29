@@ -378,10 +378,10 @@ I have never heard anybody say that. I've never. They are obviously very, very, 
 Exactly, and it creates a very high electromagnetic force in that region, which you know the Earth magnetic field, you know, is influenced by. And actually, I'm more concerned about that than what they're producing inside the accelerator.
 
 [00:50:50] Art Bell:  
-I recently heard that our magnetic field, Nassim, is weakening significantly. Yes.
+I recently heard that our magnetic field, Nassim, is weakening significantly. Yes?
 
 [00:50:57] Nassim Haramein:  
-Yeah, there's been spotting, which is typical of what we've observed from records in the lava of the beginning of a magnetic pole shift, and so there is a weakening of the magnetic field, and there's spotting that's occurring. And spotting is like when the you know if you're in the North Hemisphere, all of a sudden there's little spots of south polarity, you know, showing up and so on. And so it's and the poles are drifting significantly as well. All those things are indication of a magnetic pole shift.
+Mm-hmm. Yeah, there's been spotting, which is typical of what we've observed from records in the lava of the beginning of a magnetic pole shift, and so there is a weakening of the magnetic field, and there's spotting that's occurring. And spotting is like when the you know if you're in the North Hemisphere, all of a sudden there's little spots of south polarity, you know, showing up and so on. And so it's and the poles are drifting significantly as well. All those things are indication of a magnetic pole shift.
 
 [00:51:40] Art Bell:  
 How about the word precursor? Precursors to a pole shift, right? Now you are the second person, Nassim to say that to me, in two days. Hold, hold it right there. Stand by. We're going to take a break. Second person to say that in two days. Pole shift. Doesn't sound good, does it? Doesn't sound good to me anyway, at all. Pole shift, north to south, south to north, and who knows what the plates do. You're listening to Midnight in the Desert.
@@ -792,10 +792,10 @@ Yeah, because you know it's space time that we're affecting, and so the thing is
 It is. How about questions about life and death? In other words, is it your view that when we human beings die, that's it, game over, nothing left? Or in physics, is there some way to how can I put this? Imagine that something continues when we die.
 
 [01:34:13] Nassim Haramein:  
-Absolutely.
+Absolutely. Yeah.
 
-[01:34:16] Art Bell:  
-Yeah? Absolutely? Really?
+[01:34:14] Art Bell:  
+Absolutely? Really?
 
 [01:34:16] Nassim Haramein:  
 Yeah, meaning that like we know for a fact that no information can be lost, and so if you think of yourself, well, first of all, we you know it's important to describe what we call death, you know, because basically when
@@ -1127,13 +1127,22 @@ Oh. I'm not sure he said that. I don't know. I don't think he said that.
 He also mentioned.
 
 [02:02:02] Art Bell:  
-I don't think he said that. No, I don't think he said they're working on making a wormhole. He said they were working on a drive. I believe warp drive.
+I don't think he said that. No, I don't think he said they're working on making a wormhole. He said they were working on a drive, I believe.
 
-[02:02:10] Caller 6 (John):  
+[02:02:09] Nassim Haramein:  
 Warp drive.
+
+[02:02:10] Art Bell:  
+Warp drive.
+
+[02:02:10] Nassim Haramein:  
+That's right.
 
 [02:02:11] Art Bell:  
 Yes.
+
+[02:02:11] Caller 6 (John):  
+Oh, oh.
 
 [02:02:11] Nassim Haramein:  
 Yeah. Exactly. Sonny White and his team are working on using those fluctuations at the quantum level to energize a drive that would produce warping of spacetime, which can lead to wormholes.
@@ -1390,14 +1399,14 @@ Yes. Mr. Nassim Haramein.
 [02:20:07] Nassim Haramein:  
 Very good.
 
-[02:20:08] Caller 11 (Javier):  
-Yes. It's a hard pronunciation,
+[02:20:09] Caller 11 (Javier):  
+Yes.
 
-[02:20:11] Nassim Haramein:  
-Haramein. Yes.
+[02:20:10] Nassim Haramein:  
+It's a hard pronunciation. Haramein, yes.
 
 [02:20:13] Caller 11 (Javier):  
-Yes. Yes. You're in Paris, France. I have a one of my cousins that is a diplomat actually, and he works in at the El Salvadorian Embassy in Paris, France.
+Yes. Yes. Yeah, you're in Paris, France. I have a one of my cousins that is a diplomat actually, and he works in at the El Salvadorian Embassy in Paris, France.
 
 [02:20:32] Art Bell:  
 All right, all right, sir. Do you have a question? Because we're way short on time.

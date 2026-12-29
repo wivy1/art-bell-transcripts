@@ -1309,10 +1309,16 @@ Just give me a.
 I can make my guess, but I'd rather have you tell me. I've got laser copies of the photographs that are up on the web. We're going to post twenty-three.
 
 [01:13:04] Robert Ghost Wolf:  
-It's the Ark of the Covenant. Twenty-three. I think next to it, I have a on the website, and please put it up on yours. There's a artist image of what the Ark of the Covenant looks like.
+It's the Ark of the Covenant. Twenty-three. I think next to it, I have a on the website, and please put it up on yours. There's a artist image of what the Ark of the Covenant looks like, as we are accustomed to in history.
 
 [01:13:15] Art Bell:  
-Boy, that does history. That does look like the Ark of the Covenant. Holy moly! Who did all of the photography and scanning of all of these?
+Boy, that does, that does, that, that does look like the Ark of the Covenant.
+
+[01:13:19] Robert Ghost Wolf:  
+Mm-hmm.
+
+[01:13:20] Art Bell:  
+Holy moly! Who did all of the photography and scanning of all of these?
 
 [01:13:27] Robert Ghost Wolf:  
 The other associates that I'm involved with this dig,
@@ -1909,7 +1915,37 @@ Yep, but you never know. My second.
 If it is, I'm going to send Art in first.
 
 [01:49:42] Caller 8 (Dan):  
-Yeah, right. My second question is: two and a half years ago, when you were showing your amulet, yes, okay, I had just gotten back from the Philippines, and had someone scan it and send you a disk. Oh yeah, that you could take a look at it. Ironically, similar. Yeah, very similar. And I found that in a sacred cave in the Philippines, and there's all kinds of things that were there.
+Yeah, right. My second question is: two and a half years ago, when you were showing your amulet,
+
+[01:49:49] Robert Ghost Wolf:  
+Yes.
+
+[01:49:50] Caller 8 (Dan):  
+Okay, I had just gotten back from the Philippines,
+
+[01:49:52] Robert Ghost Wolf:  
+Mm-hmm.
+
+[01:49:52] Caller 8 (Dan):  
+And I had someone scan it and send you a disk so
+
+[01:49:57] Robert Ghost Wolf:  
+Oh yeah!
+
+[01:49:58] Caller 8 (Dan):  
+That you could take a look at it.
+
+[01:50:00] Robert Ghost Wolf:  
+Ironically similar.
+
+[01:50:01] Caller 8 (Dan):  
+Yeah.
+
+[01:50:02] Robert Ghost Wolf:  
+Very similar.
+
+[01:50:03] Caller 8 (Dan):  
+And I found that in a sacred cave in the Philippines, and there's all kinds of things that were there.
 
 [01:50:09] Robert Ghost Wolf:  
 Write to me again so we can contact on that.
@@ -2137,7 +2173,13 @@ Yes, this is Marcus. You're Pistol Pack and Pagan in Portland, Oregon. How are y
 Just fine.
 
 [01:58:45] Caller 14 (Marcus):  
-Good. Long time no talk, to sir. Mr. Ghost Wolf, my concern happens to deal with your mention of Kennewick Man controversies. I was able to interview Steve McNallen and the Asatru Folk Assembly for my own radio show, which I host on a local community radio station here in Portland. The follow-up to that alarms me and directly relates to the risk I think you're facing right now, in that the federal government followed up the Kennewick Man controversy by burying 800 tons of rubble of the Kennewick Man site and stealing evidently both of the femurs from the Kennewick Man remains in order to keep them from being subjected to scientific analysis. And most recent development is Steve McNallen and the AFA, and as a matter of fact, Odinic followers generally have now been targeted under Operation Magna by the FBI as potential terrorists. What concerns me is the fact that if you have now opened up a site which makes that pale by comparison, you have set yourself and anybody else who threatens the existing world paradigm with even graver consequences. I agree. This is too precious a site to allow the federal government, the FBI, the Department of the Interior, or anybody else under the excuse of NAGPRA to continue to suppress the truth.
+Good. Long time no talk, to sir. Mr. Ghost Wolf, my concern happens to deal with your mention of Kennewick Man controversies. I was able to interview Steve McNallen and the Asatru Folk Assembly for my own radio show, which I host on a local community radio station here in Portland. The follow-up to that alarms me and directly relates to the risk I think you're facing right now, in that the federal government followed up the Kennewick Man controversy by burying 800 tons of rubble of the Kennewick Man site and stealing evidently both of the femurs from the Kennewick Man remains in order to keep them from being subjected to scientific analysis. And most recent development is Steve McNallen and the AFA, and as a matter of fact, Odinic followers generally have now been targeted under Operation Magna by the FBI as potential terrorists. What concerns me is the fact that if you have now opened up a site which makes that pale by comparison, you have set yourself and anybody else who threatens the existing world paradigm with even graver consequences.
+
+[01:59:49] Robert Ghost Wolf:  
+I agree.
+
+[01:59:50] Caller 14 (Marcus):  
+And this is too, too precious a site to allow the federal government, the FBI, the Department of the Interior, or anybody else under the excuse of NAGPRA to continue to suppress the truth.
 
 [02:00:01] Art Bell:  
 That's why he's not telling anybody right now where it is.

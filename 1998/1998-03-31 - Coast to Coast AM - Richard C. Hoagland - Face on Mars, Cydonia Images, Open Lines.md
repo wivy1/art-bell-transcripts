@@ -1556,7 +1556,25 @@ That's a separate protocol. This is another discussion. All right. Okay. And She
 Oh no, there's lots. I'm not one of those. But I do want to say this, Richard. Look, I for years have been posting photographs on my website. Some genuine, some BS, but it doesn't matter. What I have found is that no matter how genuine the photograph, there is never ever, Ever, ever agreement on its legitimacy. I mean, people, we've got experts all over. I did it with "Hey, Art, I applied Adobe Photoshop to your picture, and it's obviously a fake because pixel number 474 has a shadow on the right-hand side," and there's just never going to be agreement on this kind of thing. Now, can you address that issue?
 
 [02:31:11] Richard C. Hoagland:  
-Yeah, because there's no documentation. Look, if you're doing real science in the real world, you know the big world, the grown-up world. Yeah. Not high school, not kindergarten. The UFO community has been mired in for decades.
+Yeah, because there's no documentation. Look, if you're doing real science in the real world, you know the big world, the grown-up world,
+
+[02:31:17] Art Bell:  
+Yeah.
+
+[02:31:17] Richard C. Hoagland:  
+You know, not, not high school, not kindergarten,
+
+[02:31:19] Art Bell:  
+Fine.
+
+[02:31:19] Richard C. Hoagland:  
+Like the UFO community
+
+[02:31:20] Art Bell:  
+Right.
+
+[02:31:20] Richard C. Hoagland:  
+Has been mired in for decades.
 
 [02:31:22] Art Bell:  
 Right.
@@ -2213,7 +2231,13 @@ Well, you never know, but you know they've got me chained to a six-day-a-week br
 It's Saturday.
 
 [03:08:49] Art Bell:  
-That's my only day off. Ah. And you know what I'm doing usually on Saturday? Lining up next week's programs.
+That's my only day off.
+
+[03:08:51] Richard C. Hoagland:  
+Aw.
+
+[03:08:52] Art Bell:  
+And you know what I'm doing usually on Saturday? Lining up next week's programs.
 
 [03:08:58] Richard C. Hoagland:  
 Okay. Well, I've already taken care of two of those.

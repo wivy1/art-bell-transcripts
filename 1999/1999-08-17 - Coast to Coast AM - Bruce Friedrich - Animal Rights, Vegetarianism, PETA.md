@@ -3928,7 +3928,13 @@ I'm your biggest fan in Canada. I'm calling you from Montreal.
 Well, thank you.
 
 [03:31:25] Caller 24 (Steve):  
-My name is Steve. I sent you the ELO CD. Oh. I sent you a book of photographs from the ice storm.
+My name is Steve. I've sent you the ELO CD.
+
+[03:31:28] Art Bell:  
+Oh.
+
+[03:31:29] Caller 24 (Steve):  
+I sent you a book of photographs from the ice storm.
 
 [03:31:32] Art Bell:  
 Oh yes.

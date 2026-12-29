@@ -862,7 +862,13 @@ Being able to even communicate electromagnetically using English words that only
 Could this have been somehow projected by any of the other participants in the incident?
 
 [01:19:36] Edward A. Dames:  
-The other participants we sketched. We sketched a man evidently a doctor. We sketched a mother. We sketched an assistant, and the rest I'm not going to go into it because it was very gruesome and very gruesome, and it was very disturbing.
+The other participants we sketched. We sketched a man evidently a doctor.
+
+[01:19:41] Art Bell:  
+Oh, no kidding.
+
+[01:19:42] Edward A. Dames:  
+We sketched a mother. We sketched an assistant, and the rest I'm not going to go into it because it was very gruesome and very gruesome, and it was very disturbing.
 
 [01:19:51] Art Bell:  
 Well, now that just made that all the more disturbing. God, that's awful. All right, so you looked more generally at the whole phenomena of these voices manifesting in audio, manifesting in white noise, manifesting in the carefully planned George Meek experiments, or just what my friends up in Utah get. What is it, Ed? That that we're hearing. I mean, are we?

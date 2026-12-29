@@ -777,7 +777,13 @@ Well, that's a very good point. But you know, the heck with them-they're not 21 
 Perhaps, and then perhaps the need for a government to protect its citizen trumps the individual's worry about, shall we say, trivial privacy matters.
 
 [01:12:04] Art Bell:  
-Well, I'm not sure the trumping is as easy for those of age, those who have full constitutional rights.
+Well, I'm not sure the trumping is as easy for those of age, those who have full constitutional-
+
+[01:12:13] Peter Cochrane:  
+Yep.
+
+[01:12:14] Art Bell:  
+Rights.
 
 [01:12:16] Peter Cochrane:  
 There is another element to this in the UK, and that is, shall we say, middle-aged sons and daughters who are worried about their older parents who may go out and get lost, or be ill, or have an accident, who can now be located, who can be found, who can be monitored, so that you know that they're not in some kind of trouble. So we now have houses being equipped with monitoring devices that says every morning, between 7:00 and 7:30, this old lady who lives on her own opens the refrigerator door. She switches on the kettle and she switches on the TV or the radio. So if she departs from that routine significantly, someone gives a call or pops round to see her to make sure that she's alive and well.

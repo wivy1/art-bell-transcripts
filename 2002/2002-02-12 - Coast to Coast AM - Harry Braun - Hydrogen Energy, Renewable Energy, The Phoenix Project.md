@@ -1442,7 +1442,13 @@ Yes.
 That's buried, you can also send electricity through that pipeline with virtually no loss.
 
 [01:24:11] Art Bell:  
-Okay, well, yes, but again, the question is, can a truck carry hydrogen? Yes, and deliver it to hydrogen gas stations.
+Okay, well, yes, but again, the question is, can a truck carry hydrogen?
+
+[01:24:15] Harry Braun:  
+Yes. Absolutely.
+
+[01:24:16] Art Bell:  
+And deliver it to hydrogen gas stations?
 
 [01:24:18] Harry Braun:  
 Yes, they do that today. There's liquid hydrogen trucks all over the highways.

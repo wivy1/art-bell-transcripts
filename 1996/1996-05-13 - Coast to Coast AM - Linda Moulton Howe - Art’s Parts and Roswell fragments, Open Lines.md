@@ -860,7 +860,13 @@ Well, I say yes. It's an issue, but it's not a big one right now. I guess foreig
 How about the free flow of information? Is that a major issue?
 
 [01:07:27] Art Bell:  
-Well, we have it here. Oh yeah, it may be an issue in Canada.
+Well, we have it here.
+
+[01:07:30] Caller 20:  
+Oh yeah.
+
+[01:07:30] Art Bell:  
+It may be, it may be an issue in Canada.
 
 [01:07:33] Caller 20:  
 Well, I'm talking about a friend of mine a few years ago told me about UFOs and all these various groups like the Bilderbergers and the Masonic Lodge and all that. And he said the information is repressed, basically in referring to the three major networks, a CBS, NBC, and whatever ABC. Do you think there's a lightening up? Not necessarily a free flow of info, but is the valve open, or the three major networks going to be carrying studies of the Chupacabra and stuff like that?
@@ -2383,7 +2389,19 @@ At any rate, so you're over there on a combination of business and pleasure. Is 
 Yes.
 
 [02:31:10] Art Bell:  
-Where are you from in the states? San Diego, California. San Diego. All right. Well, say everybody's listening to you at home.
+Where are you from in the States?
+
+[02:31:13] Caller 49:  
+San Diego, California.
+
+[02:31:15] Art Bell:  
+San Diego. All right. Well, say,
+
+[02:31:16] Caller 49:  
+Yeah.
+
+[02:31:17] Art Bell:  
+Everybody's listening to you at home.
 
 [02:31:19] Caller 49:  
 Okay, great. Well, it's good to hear your voice. I listen to you all the time when I'm in Southern California.

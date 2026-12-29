@@ -1284,6 +1284,12 @@ All right, thank you very much, Kevin. I'm going to have two NASA guys here tomo
 [01:42:59] Kevin Randle:  
 Oh gee, there's so many things that spring to mind immediately. I think I would try to pin them down on the stories of astronaut sightings of UFOs, and are those stories suppressed?
 
+[01:43:14] Art Bell:  
+Mm-hmm.
+
+[01:43:15] Kevin Randle:  
+Um-
+
 [01:43:16] Art Bell:  
 All right. Well, if you or anybody else would like to submit a list of questions that you think would be fun to ask when you actually have NASA right here, feel free to do so. Fax them to me. I'll ask them.
 

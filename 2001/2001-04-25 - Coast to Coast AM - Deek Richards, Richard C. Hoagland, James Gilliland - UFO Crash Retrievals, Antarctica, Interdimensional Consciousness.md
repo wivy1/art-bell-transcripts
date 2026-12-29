@@ -1055,10 +1055,10 @@ And that's where some of the metal-
 Okay, so there must have been some debris then.
 
 [00:39:04] Deek Richards:  
-Yes, there was. Yes, yes, there was. About the last 80 to 50 yards or so, there was debris from the first or second tree. That's why I'm assuming that the gash happened because of the trees. Because if you know anything about fir trees, they're going to stand there.
+Yes, there was. Yes, yes, there was. About the last 80 to 50 yards or so, there was debris from the first or second tree. That's why I'm assuming that the gash happened because of the trees. Because if you know anything about fir trees, they're going to stand there like an oak. And-
 
-[00:39:20] Art Bell:  
-I can hope. What happened to the smaller pieces of metal?
+[00:39:22] Art Bell:  
+What happened to the smaller pieces of metal?
 
 [00:39:28] Deek Richards:  
 Well, that's when the troops were out there picking them up. They were doing police call. One of the- can I call them government gurus?
@@ -2321,7 +2321,13 @@ And it would morph into as many as three, and one, it actually goes into four, b
 Okay, your page is slowing down.
 
 [01:44:58] James Gilliland:  
-We should be able to take a million and a half hits, according to my webmaster, but on my server.
+We should be able to take a million and a half hits, according to my webmaster, but-
+
+[01:45:02] Art Bell:  
+Uh-huh.
+
+[01:45:02] James Gilliland:  
+I mean my server.
 
 [01:45:04] Art Bell:  
 Yes. Well, we'll see. It's kind of slow right now. You know, I've got the sound of a UFO. You actually recorded the sound of a UFO, didn't you?

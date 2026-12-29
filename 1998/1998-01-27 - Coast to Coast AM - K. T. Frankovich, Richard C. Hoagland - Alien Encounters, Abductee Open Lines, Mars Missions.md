@@ -1373,10 +1373,10 @@ All right. All right.
 That's the date that Prospector arrived at the moon.
 
 [01:15:45] Art Bell:  
-Ah, oh yes. Oh yes.
+Ah, oh yes.
 
-[01:15:50] Richard C. Hoagland:  
-Well, there is so much to get into. Obviously, all we can do you in the next minute is just to tease. But you know, we are in charge here of a very wide, broad investigation, which began 15 years ago for me. I have some very good people in a wide variety of fields working on this, literally on several different continents, now connected by the internet, and it ranges from the science to the politics to, you know, everything in between.
+[01:15:48] Richard C. Hoagland:  
+Oh yes. Well, there is so much to get into. Obviously, all we can do you in the next minute is just to tease. But you know, we are in charge here of a very wide, broad investigation, which began 15 years ago for me. I have some very good people in a wide variety of fields working on this, literally on several different continents, now connected by the internet, and it ranges from the science to the politics to, you know, everything in between.
 
 [01:16:19] Art Bell:  
 Maybe we should be revisiting the whole Cydonia question. It's astounding that Tom Van Flandern would suddenly suggest that what is at Cydonia is, as you have always said, not natural. I mean, just astounding. Here we've got a spacecraft about to begin imaging.

@@ -634,7 +634,13 @@ If you were able to freely tell us anything, if you were completely released fro
 Yes.
 
 [01:34:42] Art Bell:  
-Damn. Sorry. All right. Look, let's move on to the Cosford incidents.
+Damn.
+
+[01:34:46] Nick Pope:  
+Sorry.
+
+[01:34:46] Art Bell:  
+All right. Look, let's move on to the Cosford incidents.
 
 [01:34:51] Nick Pope:  
 Sure.
@@ -832,7 +838,19 @@ That's a very good question. No, I'm not aware. Certainly, that the British gove
 I would imagine you'd have records of exactly that.
 
 [02:01:59] Nick Pope:  
-Well, the records are incomplete, shall we say? Because for a number of reasons, this whole investigation was mishandled because I think, in certain way, because of a jurisdictional difference, you know, between I mean, these were American bases, but on British soil, and yet the encounter actually happened off the base in the forest. Right. So you had police involved, you had civilians involved, you had the Forestry Commission involved, the United States Air Force involved, the Ministry of Defence involved. This is all the recipe for disaster when it comes to an investigation.
+Well, the records are-
+
+[02:02:02] Art Bell:  
+Are gone.
+
+[02:02:03] Nick Pope:  
+Incomplete, shall we say? Because for a number of reasons, this whole investigation was mishandled because I think, in certain way, because of a jurisdictional difference, you know, between I mean, these were American bases, but on British soil, and yet the encounter actually happened off the base in the forest.
+
+[02:02:28] Art Bell:  
+Right.
+
+[02:02:28] Nick Pope:  
+So you had police involved, you had civilians involved, you had the Forestry Commission involved, the United States Air Force involved, the Ministry of Defence involved. This is all the recipe for disaster when it comes to an investigation.
 
 [02:02:43] Art Bell:  
 Yeah. Okay.

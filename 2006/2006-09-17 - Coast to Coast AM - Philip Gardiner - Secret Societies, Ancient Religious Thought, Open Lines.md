@@ -583,10 +583,16 @@ Okay, we've got some disagreement here, Philip. Here's a couple of them. Larry i
 Well, it was that was what they called themselves. Yes.
 
 [01:01:56] Art Bell:  
-Uh huh. So -
+Uh huh.
+
+[01:01:57] Philip Gardiner:  
+So -
+
+[01:01:57] Art Bell:  
+So -
 
 [01:01:58] Philip Gardiner:  
-There are many.
+There are many different -
 
 [01:01:59] Art Bell:  
 How do you respond to those two? How do you respond to those two?
@@ -1165,7 +1171,13 @@ Well, you're losing me a little bit now. You said NDE. Now more people than not 
 Yeah. Okay. Oh, well that's what I would term it, so that you understand what I'm talking about. But it's not the known accepted experience of an NDE.
 
 [01:54:14] Art Bell:  
-Okay, I'm still not quite following. I guess what you're saying. If you have an NDE, frequently, as I mentioned, you have a full life review, and you have an opportunity to change your life for the better. Now you're definitely in the minority, right? You're not in the majority. Very few people come back from NDEs. Well, few people, first of all, have NDEs, so have that opportunity to correct their life. The majority of people don't have that chance.
+Okay, I'm still not quite following. I guess what you're saying. If you have an NDE, frequently, as I mentioned, you have a full life review, and you have an opportunity to change your life for the better. Now you're definitely in the minority, right? You're not in the majority. Very few people come back from NDEs. Well, few people, first of all, have NDEs.
+
+[01:54:36] Caller 12:  
+Right.
+
+[01:54:36] Art Bell:  
+So have that opportunity to correct their life. The majority of people don't have that chance.
 
 [01:54:41] Caller 12:  
 It's basically it's fulfilling what you were in a past life. You used the term-
@@ -1267,7 +1279,7 @@ Oh, okay.
 They do exist.
 
 [02:03:50] Caller 13 (Chris):  
-You will be drawn to them. Okay, so that does happen. It doesn't happen twenty-four-seven. It happens on the initial activation point when the energy reaches the top of your head at the fontanel. Okay, it expands and it feels like there's electricity running through the first dermal layer of your skin. It feels like electric insects that are just swirling around your head. Your body is engulfed in a huge wave of tingles and -
+You will be drawn to them. Okay, so that does happen. It doesn't happen twenty-four-seven. It happens on the initial activation point when the energy reaches the top of your head at the fontanel. Okay, it expands and it feels like there's electricity running through the first dermal layer of your skin. It feels like electric insects that are just swirling around your head. Your body is engulfed in a huge wave of tingles and sensations.
 
 [02:04:21] Art Bell:  
 Yeah, that's a - yeah, perfect description, Chris. That's exactly what I experienced.
