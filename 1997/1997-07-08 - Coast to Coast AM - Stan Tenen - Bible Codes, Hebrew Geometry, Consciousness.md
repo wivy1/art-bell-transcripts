@@ -188,13 +188,31 @@ Well, I don't know all of the story and all of the details.
 We'll pick up on this after the bottom of the hour. We're at the bottom of the hour. We've got a break here. Networks have to do that. Stand by, Stan. Stand by, Stan. Stan Tenen is my guest. We're talking Bible codes. We'll be right back.
 
 [00:21:48] Art Bell:  
-I wonder if you can understand the profound nature of what we're talking about. I wonder how many of you remember interviews done long, long ago now with many very famous prophets. I wonder if any of you recall that, for example, Gordon-Michael Scallion, with regard to his prophecy, claimed that prior to acquiring the power that he got, he saw an array of geometric patterns. Do any of you recall that? If not, know it now. One of the great prophets, I believe, modern day, is Gordon-Michael Scallion, and he told his story, weaved his tale, as for you, Stan, very powerfully. And one of the things he said with regard to the condition that allowed him to acquire his prophecy was the vision of geometric patterns that appeared to him, and then he began to acquire the power. What Stan Tenen is talking about is geometric patterns as well, leading to a state that one can reach called Pardes meditation. We'll talk more about that in a moment. If it seems confusing to you, stick with this, and we'll try and make it clear. It's finally all clearing up for me. Back now to Stan Tenen. Stan, hi. As you heard me mention on the air, one of the guys that I consider to be the real McCoy is Gordon-Michael Scallion. And prior to his acquire, he used to describe his ability to do prophecy as seeing three TV screens. It was just the analogy he used so that the audience could understand it. One would be brighter and colorful, and the other two faded and less likely, indicating there is nothing locked in stone. But the most likely prophecy was the brightest picture that he would see. But before he acquired this ability to prophesy, he had an experience where he just about died, and he was in the hospital and saw this array, this incredible array of geometric patterns. That's exactly what he said, and it sort of resonated when you talked about geometric patterns leading to this. Was it Pardes meditation? Paradise. It's paradise. The words are paradise. I'm sorry. Okay, paradise. Say
+I wonder if you can understand the profound nature of what we're talking about. I wonder how many of you remember interviews done long, long ago now with many very famous prophets. I wonder if any of you recall that, for example, Gordon-Michael Scallion, with regard to his prophecy, claimed that prior to acquiring the power that he got, he saw an array of geometric patterns. Do any of you recall that? If not, know it now. One of the great prophets, I believe, modern day, is Gordon-Michael Scallion, and he told his story, weaved his tale, as for you, Stan, very powerfully. And one of the things he said with regard to the condition that allowed him to acquire his prophecy was the vision of geometric patterns that appeared to him, and then he began to acquire the power. What Stan Tenen is talking about is geometric patterns as well, leading to a state that one can reach called Pardes meditation. We'll talk more about that in a moment. If it seems confusing to you, stick with this, and we'll try and make it clear. It's finally all clearing up for me. Back now to Stan Tenen. Stan, hi. As you heard me mention on the air, one of the guys that I consider to be the real McCoy is Gordon-Michael Scallion. And prior to his acquire, he used to describe his ability to do prophecy as seeing three TV screens. It was just the analogy he used so that the audience could understand it. One would be brighter and colorful, and the other two faded and less likely, indicating there is nothing locked in stone. But the most likely prophecy was the brightest picture that he would see. But before he acquired this ability to prophesy, he had an experience where he just about died, and he was in the hospital and saw this array, this incredible array of geometric patterns. That's exactly what he said, and it sort of resonated when you talked about geometric patterns leading to this. Was it Pardes meditation?
 
-[00:24:35] Stan Tenen:  
-Paradise.
+[00:24:31] Stan Tenen:  
+Pardes. It's-
+
+[00:24:32] Art Bell:  
+Pardes, I'm sorry.
+
+[00:24:32] Stan Tenen:  
+The word for paradise.
+
+[00:24:33] Art Bell:  
+I'm sorry. Par- okay, Pardes.
+
+[00:24:34] Stan Tenen:  
+Par- say paradise.
 
 [00:24:36] Art Bell:  
-Paradise. Yeah, it's the band that refers to the Garden of Eden. And all of a sudden that clicked with me, and I wonder if he entered that same sort of meditative state. Of course, there's no way to know, but I'm just relating that to you that that he made a very he went out of his way to be very specific about this incredible array of geometric shapes that he saw.
+Paradise.
+
+[00:24:36] Stan Tenen:  
+Yeah. And it refers to the Garden of Eden.
+
+[00:24:40] Art Bell:  
+And all of a sudden that clicked with me, and I wonder if he entered that same sort of meditative state. Of course, there's no way to know, but I'm just relating that to you that that he made a very he went out of his way to be very specific about this incredible array of geometric shapes that he saw.
 
 [00:25:03] Stan Tenen:  
 You're making an excellent point. I have no knowledge of Gordon-Michael Scallion's work. It's not something that I've studied, so I can't say anything explicit. But in fact, you're making an excellent point. It's not just Gordon-Michael Scallion, but ordinary mathematical researchers have reported that if you turn over in your mind geometric forms, you sometimes have an unusual experience. There are some hyperdimensional drawings, stereograms, hyperstereograms, in a book by Brisson called Hypergraphics, I believe, that I, as I remember, some of the researchers described as it was causing in themselves unusual experiences. But you know, there's a very big difference, and Judaism makes a big point of this, and I think Christianity and Islam do too, between the particular experience of a talented individual, such as maybe Gordon-Michael Scallion is, and a tradition that can be passed on from generation to generation that codifies a particular meditation that has a particular and safe result within the context of the tradition.
@@ -290,7 +308,7 @@ That's right.
 But if you really understand how this spinning process works, though, what we can spin in three dimensions is only a minor idea of how you can spin things. There are more complicated spins that one can do to a form that bring it the higher dimensions more fully. So there's a little more formal process that one can use. Yes, the way you look at something is going to affect what you see. That's a very important principle, and we all have to recognize that. Whether you look at pi as a random number or as completely determined depends not on the sequence of digits, but on what you know about them. If you don't know how far from the decimal point the digits in pi are, then you can use that as a quasi random number, and people do that. As soon as you're told that it's so many digits from the decimal point, it becomes exactly pi, and it's totally non-random. The difference between pattern and not pattern is as much in our mind as it is in data. That's why this is a science of consciousness and not just science per se, because there's an interaction with us and these patterns. So I don't, I can't tell you much about the crop circles, but I can tell you the principle is correct. How you look at something does depend, does affect what you see. No doubt about that. That's true in science in general.
 
 [00:35:16] Art Bell:  
-All right. Did you said you tried to remember you had the beginning of this experience or had an experience? How much of it, other than what you just told me, were you able to recall, or are there things you can recall that simply can't be said in words?
+All right. Did you- you said you tried to remember. You had the beginning of this experience or had an experience? How much of it, other than what you just told me, were you able to recall, or are there things you can recall that simply can't be said in words?
 
 [00:35:35] Stan Tenen:  
 Well, certainly the fear and my being overwhelmed by the experience is something I can only say the words, but I can't, you know, you don't have that experience until you have it. No, there really wasn't a lot. I wasn't really prepared for it, and in fact, it spurred me to get more prepared. That's one of the reasons why I decided to take Judaism more seriously, which was my background culturally, but I wasn't really a religious person at the time. And I realized that in order to be able to make sense of what I was seeing and experiencing and looking at, I had to stop reinventing the wheel and go back and read and study what other people had done and get myself grounded.
@@ -1001,7 +1019,13 @@ Okay. Well, so you're not using this technique in this circumstance, but I'm say
 My room is a disaster, so I can't turn on the cameras. I mean, there's stuff all over the place here, and that's the way I am about things. I will keep coming at them until I get them or they get me.
 
 [01:57:31] Stan Tenen:  
-Okay. I don't want to tell you what you do. I would rather you paid attention to you and discovered what you do and told me. That that would be a little more honest. Let's get back to the pyramid and the science stuff.
+Okay. I don't want to tell you what you do. I would rather you paid attention to you and discovered what you do and told me. That that would be a little more honest.
+
+[01:57:39] Art Bell:  
+Well-
+
+[01:57:39] Stan Tenen:  
+Let's get back to the pyramid and the science stuff.
 
 [01:57:41] Art Bell:  
 All right.
@@ -1286,7 +1310,13 @@ Yes.
 How close to your computer and your cameras? Did you have it?
 
 [02:28:50] Art Bell:  
-Not close enough. That's just the screen glow, too. You? Well, that's worth a try.
+Not close enough.
+
+[02:28:55] Stan Tenen:  
+Should make your TV screen glow too, you know.
+
+[02:28:55] Art Bell:  
+That's not- well, that's worth a try.
 
 [02:29:00] Caller 4 (Stephen):  
 Yeah, you might want to remove it from the room or something.
@@ -1535,7 +1565,7 @@ Well, I'd really be pleased, and there's a lot more that we didn't get to that w
 That's why there's always a next time. Stan Tenen, thank you.
 
 [02:43:03] Stan Tenen:  
-Thank you, sir.
+Thank you, too.
 
 [02:43:05] Art Bell:  
 Good night. My friend. When we come back, it'll be open lines. Anything you all want to talk about on the table. I'm Art Bell, and this is CBC.

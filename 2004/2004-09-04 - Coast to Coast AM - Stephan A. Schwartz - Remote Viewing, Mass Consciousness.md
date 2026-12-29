@@ -1835,7 +1835,13 @@ Yes. What a surprise! Yeah.
 I mean, it says yes. This is these many of these elements are as a result of human activity. Well, if you had different human activity, that's why. Once you get this point of view, you make different political choices because we have the capacity. We certainly have the money to create an alternative to petroleum energy. We are like junkies. We are junkies. We're not like junkies. We are a junkie as a nation, and we're dealing with dealers, and they even look like dealers. I mean, they drive around in flashy cars and wear a lot of gold and have scantily clad women, you know, by the dozen. And it's like we go into a bad neighborhood and we get this guy who's got a the fancy suit and the gold thing, and we you know we're getting our- It's just it's exactly the same kind of addictive behavior played out at the national level that you would see in an individual.
 
 [01:54:07] Art Bell:  
-I suppose so. I've never quite thought of oil executives in that manner, but absolutely. Yeah, maybe.
+I suppose so. I never quite thought of oil executives in that manner, but...
+
+[01:54:15] Stephan A. Schwartz:  
+Absolutely!
+
+[01:54:15] Art Bell:  
+Yeah, maybe.
 
 [01:54:16] Stephan A. Schwartz:  
 We are junkies.
@@ -2177,7 +2183,13 @@ Five CD. It's five DVDs.
 Oh my God! So you did the whole thing.
 
 [02:16:17] Stephan A. Schwartz:  
-And it totals 11 hours of programming, and it is designed to work with the four CDs to produce collectively a total course. You have 11 hours of intellectual instruction, and then you have 4 hours of experiential sessions.
+And it totals 11 hours of programming, and it is
+
+[02:16:20] Art Bell:  
+Wow.
+
+[02:16:20] Stephan A. Schwartz:  
+designed to work with the four CDs to produce collectively a total course. You have 11 hours of intellectual instruction, and then you have 4 hours of experiential sessions.
 
 [02:16:35] Art Bell:  
 Are you telling me after going through these five DVDs and CDs that you could remote view?
@@ -2363,7 +2375,13 @@ Wildcard line.
 I might do that one. That's an interest that interests me enough that I'm going to take a look at that.
 
 [02:24:41] Art Bell:  
-Okay, Wildcard line. Hi there. You're on how are you? Where are you?
+Okay, Wildcard line. Hi there. You're on the air.
+
+[02:24:45] Caller 17:  
+Hey, how are you?
+
+[02:24:45] Art Bell:  
+Where are you?
 
 [02:24:47] Caller 17:  
 I'm 20 miles north of Florida line in Dothan, Alabama. We're in the projected path of the storm, possibly.
@@ -2819,7 +2837,13 @@ Hey, this is Stan in Tulsa.
 Okay, Stan, how are you?
 
 [02:49:28] Caller 21 (Stan):  
-Okay, I a quick question. I'll hang up and listen on the radio. Real quick, as a remote viewer, is there a connection between remote viewing and astral projection or out-of-body travel?
+Okay, I have a quick question. I'll hang up and listen on the radio.
+
+[02:49:34] Art Bell:  
+Real quick.
+
+[02:49:36] Caller 21 (Stan):  
+As a remote viewer, is there a connection between remote viewing and astral projection or out-of-body travel?
 
 [02:49:43] Art Bell:  
 All right, good question.

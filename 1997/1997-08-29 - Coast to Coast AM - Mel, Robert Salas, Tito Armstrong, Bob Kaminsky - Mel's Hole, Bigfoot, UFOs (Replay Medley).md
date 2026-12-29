@@ -242,10 +242,16 @@ He was a hunt- Apparently, the story is that he was a hunter, and he was out the
 It's not your story, but it's a story of a resurrected dog.
 
 [00:12:14] Mel Waters:  
-Yeah. This is, you know, as you can well imagine, this is all Native American land around here, and so one of the lines of inquiries I'd like to make is, you know, is there anything about this hole in regards to the Native Americans? You know, that's something I haven't really pursued right now,
+Yeah. This is, you know, as you can well imagine, this is all Native American land around here, and so one of the lines of inquiries I'd like to make is, you know, is there anything about this hole in regards to the Native Americans? You know, that's something I haven't really pursued right now, but-
 
 [00:12:35] Art Bell:  
-But if you had a fatal disease, Mel, yeah, would you jump in the hole?
+If you had a fatal disease, Mel,
+
+[00:12:37] Mel Waters:  
+Yeah.
+
+[00:12:38] Art Bell:  
+Would you jump in the hole?
 
 [00:12:39] Mel Waters:  
 I would.
@@ -1355,13 +1361,16 @@ Yeah, yeah, it's always been done.
 Well, I remember when I was a kid, I used to like to throw you know, throw stuff off bridges and stuff like that, and into holes just to hear it hit bottom.
 
 [00:39:52] Mel Waters:  
-Never, never heard anything hit.
-
-[00:39:54] Mel Waters:  
-I mean, if you hit the side, of course, but if you just drop it straight down,
+Never, never heard anything hit. I mean, I mean, if you hit the side, of course, but if you just drop it straight down,
 
 [00:39:57] Art Bell:  
-Straight down, yeah, nine and a half feet. It goes straight. Nine and a half feet is certainly large enough so that if you got in the center and dropped it straight down, it would go straight down, right?
+Straight down, yeah, nine and a half feet.
+
+[00:39:58] Mel Waters:  
+It goes straight.
+
+[00:39:59] Art Bell:  
+Nine and a half feet is certainly large enough so that if you got in the center and dropped it straight down, it would go straight down, right?
 
 [00:40:05] Mel Waters:  
 Yeah, you, you can, you can just, you know, lean right over there and get it going straight down. You know, and as far as anything I can see, you know, visually, you know, with a, you know, halogens and flashlights,
@@ -2957,16 +2966,16 @@ I don't know. Maybe some of your listeners have heard this, but like their bass 
 Vanished? A victim of his own new calculations, perhaps,
 
 [02:05:40] Caller 22 (Mike):  
-Possibly. He evidently he left a message on his phone machine saying that he was going to kill himself.
+Possibly. He evidently he left a message on his phone machine saying that he was going to kill himself, but-
 
 [02:05:48] Art Bell:  
-But
+Uh-oh.
 
 [02:05:49] Caller 22 (Mike):  
-So maybe, or I don't know. Nobody has ever turned up. Someone,
+So maybe, or, you know, I don't know if he's ever turned up somewhere.
 
-[02:05:53] Art Bell:  
-Nobody has found the body.
+[02:05:51] Art Bell:  
+But, but nobody, nobody has- nobody has found the body.
 
 [02:05:54] Caller 22 (Mike):  
 What's that?

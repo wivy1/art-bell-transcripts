@@ -5,7 +5,7 @@
 **Topics:** Crop Circles, Pirate Radio  
 
 [00:00:19] Art Bell:  
-From the High Desert and the Great American Southwest. Happy to all, good evening, good morning, good afternoon, wherever you may be and whatever your condition of the darkness or lightness may be. I'm Art Bell and this is Coast to Coast AM, literally sweeping around the world now, welcoming KBUL in Billings, Montana, where we take a big jump from the power we had to 970 on the dial and 5 kilowatts full time. That's KBUL Billings, Montana. 970 on the dial. We're sitting over there right now. Five big kilowatts. You'll hear that coming from a long ways away.
+From the High Desert and the Great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be and whatever your condition of the darkness or lightness may be. I'm Art Bell and this is Coast to Coast AM, literally sweeping around the world now, welcoming KBUL in Billings, Montana, where we take a big jump from the power we had to 970 on the dial and 5 kilowatts full time. That's KBUL Billings, Montana. 970 on the dial. We're sitting over there right now. Five big kilowatts. You'll hear that coming from a long ways away.
 
 All right, I think that it's the biggest story of the year. I was going to come on and say biggest alternative story of the year, but not really. I think it's just plain the biggest story of the year. The mainstream media is missing it. Well, I'm not, and I'm not letting go of it. It's the Chilbolton crop glyphs, if you want to call them that, crop circles, but really more glyphs. Briefly in 1974, SETI, the search for extraterrestrial intelligence, sent out a signal, which when digitally converted, appears to be a sort of a glyph, if you will, and we sent that signal out with trillions of watts going into deep space, you know, in hopes that somebody would receive it and answer in some ways, in some way or ways. Well, in a crop field in Great Britain a few weeks ago, now a couple of weeks ago, I guess, two crop circles appeared. One a face, unmistakably a face. They're on my website right now, and the other, very apparently, an answer to the signal sent out from Arecibo in 1974.
 
@@ -2124,7 +2124,13 @@ Okay.
 We even moved into a 10-by-30 Morningstar Mini Storage Place.
 
 [02:28:31] Art Bell:  
-So now you're in a broadcasting studio giving out phone numbers.
+So now you're in a broadcasting studio giving out
+
+[02:28:33] Caller 2:  
+Yeah.
+
+[02:28:33] Art Bell:  
+Phone numbers.
 
 [02:28:35] Caller 2:  
 Getting P. Oh, getting PSA announcements,
@@ -2133,7 +2139,19 @@ Getting P. Oh, getting PSA announcements,
 Public service announcements.
 
 [02:28:40] Caller 2:  
-Yes. Got those. We went onto their homepage and keyed in our information. Started getting those weekly. Had two employees answering phones. Employees. Huh. Had took in a entertainment center and bumped it into it so we could broadcast and had a mic and everything.
+Yes.
+
+[02:28:41] Art Bell:  
+Mm-hmm.
+
+[02:28:41] Caller 2:  
+Got those. We went onto their homepage and keyed in our information. Started getting those weekly. Had two employees answering phones.
+
+[02:28:50] Art Bell:  
+Employees?
+
+[02:28:51] Caller 2:  
+Uh-huh. Had took in a entertainment center and bumped it into it so we could broadcast and had a mic and everything.
 
 [02:28:59] Art Bell:  
 Uh huh.
@@ -2373,13 +2391,13 @@ No.
 Okay, but if they were to go into the like the current Mars generation dimension, they would probably vaporize, huh?
 
 [02:32:39] Caller 3:  
-Well, no, they actually teleport. They
+Well, no, they actually teleport.
 
-[02:32:43] Art Bell:  
-Teleport. I should guess.
+[02:32:42] Art Bell:  
+They teleport. I should've guessed. I'm sorry.
 
 [02:32:43] Caller 3:  
-I'm sorry. Is what they do.
+Teleport is what they do.
 
 [02:32:44] Art Bell:  
 All right, sir. I appreciate the call and get that phone fixed. It's terrible. Absolutely terrible. First-time caller line. You're on the air. Hello.
@@ -2517,7 +2535,13 @@ I understand the difference. I'm not lumping them together.
 Please.
 
 [02:37:30] Caller 6:  
-Well, by no means. Thank you. I'm just saying it's the same principle, except.
+Well, by no means.
+
+[02:37:31] Art Bell:  
+Well, thank you.
+
+[02:37:31] Caller 6:  
+I'm just saying it's the same principle, except.
 
 [02:37:34] Art Bell:  
 No, no, no, no.

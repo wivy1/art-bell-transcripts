@@ -187,7 +187,19 @@ Well, bless your ever loving heart. You got?
 I've got hundreds of them.
 
 [00:25:03] Art Bell:  
-Ha ha I was joking the other day, and I'm sure you heard me. I said I gave my cameras, both of them, 35 millimeter and the digital, to the you know the book people, right? Who were there, and they proceeded to use every last frame, every last digital possibility, taking pictures of me at the table. Right. So I really appreciate what you have done.
+Ha ha I was joking the other day, and I'm sure you heard me. I said I gave my cameras, both of them, 35 millimeter and the digital, to the you know the book people,
+
+[00:25:16] Caller 3:  
+Right.
+
+[00:25:17] Art Bell:  
+Who were there, and they proceeded to use every last frame, every last digital possibility, taking pictures of me at the table.
+
+[00:25:25] Caller 3:  
+Right.
+
+[00:25:26] Art Bell:  
+So I really appreciate what you have done.
 
 [00:25:27] Caller 3:  
 Oh no problem.
@@ -582,7 +594,13 @@ Well, there's a couple of things that you know in terms of how would they how co
 Right.
 
 [00:51:48] Nicholas J. Begich:  
-The old over-the-horizon technology couldn't do that. As things came closer in, they became distorted, and you couldn't get the low elevations. So this technology solves that problem. The other thing that this technology does is it provides a strong enough energy source at present, so that each of those incoming objects creates has a unique energy signature. And what happens is with gamma ray detectors that are satellite based. You can actually look at those incoming objects and determine which ones are carrying a nuclear payload. Right. The second thing you do is you narrow your targets. How many are you going after?
+The old over-the-horizon technology couldn't do that. As things came closer in, they became distorted, and you couldn't get the low elevations. So this technology solves that problem. The other thing that this technology does is it provides a strong enough energy source at present, so that each of those incoming objects creates has a unique energy signature. And what happens is with gamma ray detectors that are satellite based. You can actually look at those incoming objects and determine which ones are carrying a nuclear payload. So
+
+[00:52:22] Art Bell:  
+Right.
+
+[00:52:23] Nicholas J. Begich:  
+The second thing you do is you narrow your targets. How many are you going after?
 
 [00:52:25] Art Bell:  
 Right.
@@ -672,7 +690,19 @@ Absolutely,
 Even at something going that speed.
 
 [01:02:58] Nicholas J. Begich:  
-Absolutely, and they're going to be able, you know, keep in mind that that it's traveling at 186,000 miles per second. These pulses of energy. Right. This is a you know, it's far outstripping the speed of anything that's going to come in carrying any payload of any kind. So, you know, in the sense of a real system, that's probably the direction will eventually go. The complication in all of this is, we have a treaty, the ABM treaty.
+Absolutely, and they're going to be able, you know, keep in mind that that it's traveling at 186,000 miles per second.
+
+[01:03:06] Art Bell:  
+Right.
+
+[01:03:06] Nicholas J. Begich:  
+These pulses of energy.
+
+[01:03:08] Art Bell:  
+Right.
+
+[01:03:08] Nicholas J. Begich:  
+This is a you know, it's far outstripping the speed of anything that's going to come in carrying any payload of any kind. So, you know, in the sense of a real system, that's probably the direction will eventually go. The complication in all of this is, we have a treaty, the ABM treaty.
 
 [01:03:24] Art Bell:  
 Is it environmentally friendly, by the way?
@@ -1020,7 +1050,7 @@ But we never, we never use psychological warfare.
 Certainly not against our own people, right?
 
 [01:56:46] Art Bell:  
-Good morning. We'll be right back. Don't touch that gun.
+Good morning. We'll be right back. Don't touch that dial.
 
 [01:58:53] Art Bell:  
 Good morning. This song really does say it, doesn't it?

@@ -1637,7 +1637,13 @@ But the findings that I and my colleagues are getting are so robust, so consiste
 Any conversations with Dr. Moody?
 
 [01:56:42] Allan L. Botkin:  
-Yes. Oh. Raymond Moody is my hero in my adult life, and I was honored when he invited me a few years ago to go speak at the University of Nevada at Las Vegas, and I went and did a presentation there, and got had a chance to spend a couple days with Raymond and kind of follow him around and talk and I just think he's a wonderful person and he you know I'm just really he was the first to do this and I just sort of came along with something you know maybe just a little quicker and perhaps a little more reliable but you know he's you know he started this all and I remember when his book came out I remember Life After Life came out and somewhere in the '70s you know I thought boy that sounds like a bunch of you know blue raha and so on and but he made the point in his book that you know people aren't going to tell you about their NDEs you know, unless you ask them in a sincere kind of way, because people don't go around telling everybody, because they know that other people are going to think they're crazy. So anyway, working in a hospital with many people who are very sick and so on, and or you know had situations on the battlefield, I began to ask, and I found out that indeed NDEs were very common. And I've talked to many hundreds of people who have had near-death experiences. But then Raymond Moody came out with his book Reunions, where he presented the psychomanteum approach, where he was actually inducing these after-death communications.
+Yes.
+
+[01:56:43] Art Bell:  
+Oh.
+
+[01:56:44] Allan L. Botkin:  
+Raymond Moody is my hero in my adult life, and I was honored when he invited me a few years ago to go speak at the University of Nevada at Las Vegas, and I went and did a presentation there, and got had a chance to spend a couple days with Raymond and kind of follow him around and talk and I just think he's a wonderful person and he you know I'm just really he was the first to do this and I just sort of came along with something you know maybe just a little quicker and perhaps a little more reliable but you know he's you know he started this all and I remember when his book came out I remember Life After Life came out and somewhere in the '70s you know I thought boy that sounds like a bunch of you know blue raha and so on and but he made the point in his book that you know people aren't going to tell you about their NDEs you know, unless you ask them in a sincere kind of way, because people don't go around telling everybody, because they know that other people are going to think they're crazy. So anyway, working in a hospital with many people who are very sick and so on, and or you know had situations on the battlefield, I began to ask, and I found out that indeed NDEs were very common. And I've talked to many hundreds of people who have had near-death experiences. But then Raymond Moody came out with his book Reunions, where he presented the psychomanteum approach, where he was actually inducing these after-death communications.
 
 [01:58:19] Art Bell:  
 That's right.
@@ -1778,7 +1784,13 @@ One of those is is that the environment that people experience on the other side
 Now that's comforting.
 
 [02:11:58] Allan L. Botkin:  
-And people who you know expect you know for whatever reasons that you know they're going to see the deceased holding a harp and sitting on a cloud up in the sky. Right. They don't get that, and they're surprised. Many of my patients with certain traditional beliefs are surprised by the earthly environment. And if all living things emit this information into this dimension, you know it's not surprising that it would be very earthly. Believe it or- we've even ADC'd pets.
+And people who you know expect you know for whatever reasons that you know they're going to see the deceased holding a harp and sitting on a cloud up in the sky.
+
+[02:12:07] Art Bell:  
+Right.
+
+[02:12:08] Allan L. Botkin:  
+They don't get that, and they're surprised. Many of my patients with certain traditional beliefs are surprised by the earthly environment. And if all living things emit this information into this dimension, you know it's not surprising that it would be very earthly. Believe it or- we've even ADC'd pets.
 
 [02:12:35] Art Bell:  
 Oh.

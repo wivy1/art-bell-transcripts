@@ -508,7 +508,13 @@ The answer is, oh yeah, of course. The world turns out to be a far more interest
 Okay.
 
 [00:54:43] Michael Drosnin:  
-I will go that far. There are other levels of reality that I did not previously, as a flat-footed investigative reporter, possibly begin to believe. But I cannot tell you what else exists. I can only say with a certainty that since there's a code, there must be an encoder, and it's not one of us. It's not one of us 3,000 years ago when the Bible was written, and it's not one of us now. None of us can see across time.
+I will go that far. There are other levels of reality that I did not previously, as a flat-footed investigative reporter, possibly begin to believe. But I cannot tell you what else exists. I can only say with a certainty that since there's a code, there must be an encoder, and it's not one of us. It's not one of us 3,000 years ago when the Bible was written, and it's not one of us now.
+
+[00:55:25] Art Bell:  
+Since we're-
+
+[00:55:25] Michael Drosnin:  
+None of us can see across time.
 
 [00:55:28] Art Bell:  
 Since we're- exactly, none of us can see across time, and if this is real, and you are saying it's real, then it sees across time. There are people who say it predicted the Holocaust. Did it?
@@ -1262,10 +1268,16 @@ I heard that he started one of our channels in Las Vegas, bought a TV station.
 Oh, but you know, and you knew why, and apparently without reading my book. Howard bought the network, the station in Las Vegas, and it was the local CBS affiliate in order to put on the movies he wanted to watch at night.
 
 [01:58:15] Art Bell:  
-That's now our Channel 8 here.
+That's- that's now our Channel 8 here, folks.
 
 [01:58:17] Michael Drosnin:  
-That this is before VCRs. In order to program your own television station, you had to own it. Okay. Now, for Howard, that wasn't good enough because he kept changing his mind, and he would like at 2 a.m.
+That this is before VCRs. In order to-
+
+[01:58:21] Art Bell:  
+Oh, that's right.
+
+[01:58:21] Michael Drosnin:  
+program your own television station, you had to own it. Okay. Now, for Howard, that wasn't good enough because he kept changing his mind, and he would like at 2 a.m.
 
 [01:58:33] Art Bell:  
 Call him up.
@@ -1289,7 +1301,13 @@ Yes.
 Wow!
 
 [01:59:24] Michael Drosnin:  
-This wasn't enough for him. He decided to buy an entire television network. He staged a hostile takeover bid, and succeeded. He could have owned ABC. He had more than half the stock. And then one night, while he was in the midst of this takeover battle, which he had succeeded in, he saw on ABC a program called The Dating Game. I don't know if you recall this.
+This wasn't enough for him. He decided to buy an entire television network. He staged a hostile takeover bid, and succeeded. He could have owned ABC. He had more than half the stock. And then one night, while he was in the midst of this takeover battle, which he had succeeded in,
+
+[01:59:53] Art Bell:  
+Yeah.
+
+[01:59:55] Michael Drosnin:  
+he saw on ABC a program called The Dating Game. I don't know if you recall this.
 
 [02:00:02] Art Bell:  
 Of course I do.
@@ -1961,7 +1979,7 @@ After lying in bed for more than 15 years. Okay.
 And there was a time with the governor.
 
 [02:40:08] Michael Drosnin:  
-Got a haircut and a shave, and he got totally dressed in his old flight outfit, which he then proceeded to take off before he took off in the airplane. Okay. But that was the only haircut.
+Got a haircut and a shave, and he got totally dressed in his old flight outfit, which he then proceeded to take off before he took off in the airplane. Okay. But that was the only haircut that he had in that entire time.
 
 [02:40:21] Caller 8 (Richard):  
 What about the time with the governor when he met the governor of? When he met the guy from Las Vegas.

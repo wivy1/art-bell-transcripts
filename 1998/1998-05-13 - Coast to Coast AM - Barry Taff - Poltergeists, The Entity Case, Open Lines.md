@@ -59,7 +59,7 @@ Well, I think that we'll be in a huge financial crisis, the very moment that we 
 Oh, I see. I see. You mean we will then set our removing that three billion or however much it is a year from Israel would set the world on a collision course with the end.
 
 [00:28:10] Caller 1:  
-Well, no, just the United States.
+Well, no, just the United States. Because-
 
 [00:28:13] Art Bell:  
 All right, I appreciate your call, sir. Thank you. And I'm not suggesting that we do that. I would never suggest that we do that. Can you imagine that stopping the aid to Israel would be? I know a lot of people just would salivate at the very prospect of doing that. But if you have been to Israel, you will understand why we give aid. I mean, if you've ever been to Israel, and understand what they have in common with us, as in U.S., despite some friction we've had with them. And you look around, what's around Israel? You would understand why we give aid to Israel. Well, there you are. West of the Rockies, you're on the air. Hi. Hello.
@@ -1565,7 +1565,13 @@ And it just-
 tried to document any of this with video or film, or
 
 [02:28:16] Caller 10:  
-Well, it's happened in times when we weren't really prepared for it. Like this is going to sound so crazy. I come from a long line of people with heightened sensibilities, I guess you might call it. And I have seen things, and heard things, and felt things that have just, you know, like that tape that you had with the voice and the fire and everything. It's like I'm shaking thinking about it. Yep. But I've seen things like that.
+Well, it's happened in times when we weren't really prepared for it. Like this is going to sound so crazy. I come from a long line of people with heightened sensibilities, I guess you might call it. And I have seen things, and heard things, and felt things that have just, you know, like that tape that you had with the voice and the fire and everything. It's just like I'm shaking thinking about it.
+
+[02:28:51] Art Bell:  
+Yep.
+
+[02:28:52] Caller 10:  
+But I've seen things like that.
 
 [02:28:55] Art Bell:  
 All right. Well, thank you, ma'am. Should we proceed to try and scientifically get a grasp on all of this, Doctor Taff? Do you believe?
@@ -1820,10 +1826,28 @@ And a few seconds later, it was followed by another voice, a female voice, that 
 Well, as far as what the voice said to you, that can be interpreted a million ways, depending on you and you know a myriad of other things. As far as the experience, sleep paralysis we're describing is actually quite common, and it is associated with out-of-body experiences. Also, it's theoretically associated with some types of abduction. People claim that, you know, whatever. It's really hard because there is a neurophysiological explanation for it, and there's also a quasi paranormal explanation for it. In terms of what may be initiating it, in other words, initiated because part of your consciousness departs your body, or is initiated because you've woken up but not completely.
 
 [02:48:45] Art Bell:  
-I mean, you OBEs, out-of-body experiences, even the beginnings of them, remote viewing, near-death experiences-all of these things-I am convinced-wind together in dealing with this other realm that's as real. I say it on Dreamland, as real as the air we breathe, but we don't see the air. Right. All right, Wildcard Line, you're on the air with Doctor Barry Taff. Hi.
+I mean, you OBEs, out-of-body experiences, even the beginnings of them, remote viewing, near-death experiences-all of these things-I am convinced-wind together in dealing with this other realm that's as real. I say it on Dreamland, as real as the air we breathe, but we don't see the air.
+
+[02:49:09] Barry Taff:  
+Right.
+
+[02:49:11] Art Bell:  
+All right, Wildcard Line, you're on the air with Doctor Barry Taff. Hi.
 
 [02:49:13] Caller 14:  
-Hi, Art. Hi, Doctor. All right, I have to agree. I believe everything is connected too. Going back, Doctor, going back to the case you're speaking of, the movie The Entity was based on. Right. The lights flying around the room caught my attention. Someone I know experienced something similar, where a single small light appeared to enter their hand, leaving a small mark. Eventually, they went to bed. In the morning, there was a second mark about a half an inch from the first. I was wondering if any of the lights you saw did anything similar to that.
+Hi, Art. Hi, Doctor.
+
+[02:49:15] Barry Taff:  
+Hi.
+
+[02:49:16] Caller 14:  
+I have to agree. I believe everything is connected too. Going back, Doctor, going back to the case you're speaking of, the movie The Entity was based on.
+
+[02:49:23] Barry Taff:  
+Right.
+
+[02:49:23] Caller 14:  
+The lights flying around the room caught my attention. Someone I know experienced something similar, where a single small light appeared to enter their hand, leaving a small mark. Eventually, they went to bed. In the morning, there was a second mark about a half an inch from the first. I was wondering if any of the lights you saw did anything similar to that.
 
 [02:49:40] Barry Taff:  
 No, the lights never caused any physical, direct physical effects. There were other psychokinetic manifestations occurring during the course of the investigation, but the lights, other than occasionally being photogenic, produced no physical effects like that.

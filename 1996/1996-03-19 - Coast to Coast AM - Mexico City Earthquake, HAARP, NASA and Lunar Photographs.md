@@ -241,7 +241,19 @@ I'm not even sure it's going to end.
 Well, it's just okay. One quick thing on your cat. How about the name Moon Shadow?
 
 [00:32:46] Art Bell:  
-No, we've already got a shadow. So then it would become Moon. That would be repetitive. Yeah. Good night. All right. Good night. I don't know. It takes a little thought. Cats don't name easily. On the first-time caller line, you're on the air. Hello there?
+No, we've already got a shadow. So then it would become Moon.
+
+[00:32:50] Caller 4:  
+That would be repetitive.
+
+[00:32:51] Art Bell:  
+Yeah.
+
+[00:32:51] Caller 4:  
+Good night.
+
+[00:32:52] Art Bell:  
+All right. Good night. I don't know. It takes a little thought. Cats don't name easily. On the first-time caller line, you're on the air. Hello there?
 
 [00:33:08] Caller 5 (Brian):  
 Hello, Art Bell.
@@ -646,28 +658,31 @@ Rain, I think, pours. Snow falls.
 Yeah, I mean, but this is so weird, Art. I mean, it's been thundering, lightning, heavy snow, and the power's already went out several times tonight. I've heard fire trucks go up and down the road, and from what I understand, Detroit's getting pounded by a somewhat of a blizzard right now.
 
 [00:55:09] Art Bell:  
-Really,
+Really?
 
-[00:55:09] Caller 10 (Sean):  
+[00:55:10] Caller 10 (Sean):  
 Road conditions are terrible.
 
-[00:55:12] Caller 10 (Sean):  
-Well, anyway, I just thought I'd call and share a little bit of information with you.
+[00:55:11] Art Bell:  
+Hmm. Well-
+
+[00:55:13] Caller 10 (Sean):  
+Anyway, I just thought I'd call and share that little bit of information with you.
 
 [00:55:15] Art Bell:  
 All right, appreciate it.
 
 [00:55:16] Caller 10 (Sean):  
-Part of the quickening.
+I think it's part of the quickening.
 
 [00:55:17] Art Bell:  
 All right, thank you.
 
-[00:55:19] Caller 10 (Sean):  
-All right, take care.
+[00:55:18] Caller 10 (Sean):  
+All right, thanks a lot.
 
 [00:55:19] Art Bell:  
-Well, it's just a late spring storm. I'm not sure it represents the quickening. It's a late spring storm, but when you look at the weather patterns as a whole, and what's been going on, there are reasons to be concerned. Somebody asked before the top of the hour, and I thought it was a real good question. If mankind's reign on Earth is ending, if it is ending, do you think mankind deserves to get its cleaning deposit back? West of the Rockies, you're on the air. Hi.
+Take care. Well, it's just a late spring storm. I'm not sure it represents the quickening. It's a late spring storm, but when you look at the weather patterns as a whole, and what's been going on, there are reasons to be concerned. Somebody asked before the top of the hour, and I thought it was a real good question. If mankind's reign on Earth is ending, if it is ending, do you think mankind deserves to get its cleaning deposit back? West of the Rockies, you're on the air. Hi.
 
 [00:55:55] Caller 11 (Rich):  
 Hey, Art. This is Rich.
@@ -1232,10 +1247,7 @@ Where are you in Michigan?
 Grand Rapids.
 
 [01:17:21] Art Bell:  
-Grand Rapids.
-
-[01:17:23] Art Bell:  
-Yeah, I'll call Stanton. It's been a while. It's probably time to have him back on again.
+Grand Rapids. Yeah, I'll call Stanton. It's been a while. It's probably time to have him back on again.
 
 [01:17:29] Caller 18 (Dale):  
 Yes, he's an interesting character.
@@ -1579,6 +1591,9 @@ Well, there you are. So see, it's going to be interesting, as you point out. Thi
 Oh, I know. I've had them for over 20 years.
 
 [01:40:07] Art Bell:  
+Well-
+
+[01:40:07] Caller 24:  
 Various ones.
 
 [01:40:08] Art Bell:  
@@ -1677,8 +1692,8 @@ I know the guy had a book out.
 [01:44:06] Art Bell:  
 Angels Don’t Play This HAARP.
 
-[01:44:12] Caller 26:  
-And his name is
+[01:44:11] Caller 26:  
+HAARP. And his name is
 
 [01:44:16] Art Bell:  
 Doctor Nick Begich.
@@ -2318,7 +2333,25 @@ Maybe you can help me out with this.
 Possibly.
 
 [02:11:19] Caller 35:  
-Okay. Here's the scenario. You're walking down the sidewalk, and out of the corner of your eye, on the ground, you see something that looks like money. Right. Okay. You reach down to pick it up. As you pick it up, you realize it's not money. It's just a green piece of paper that somebody threw away. But by the time you realize that, it's a quarter inch off the ground. Okay.
+Okay. Here's the scenario. You're walking down the sidewalk.
+
+[02:11:22] Art Bell:  
+Yeah.
+
+[02:11:23] Caller 35:  
+And out of the corner of your eye, on the ground, you see something that looks like money.
+
+[02:11:28] Art Bell:  
+Right.
+
+[02:11:28] Caller 35:  
+Okay. You reach down to pick it up. As you pick it up, you realize it's not money. It's just a green piece of paper that somebody threw away.
+
+[02:11:35] Art Bell:  
+Mm-hmm.
+
+[02:11:35] Caller 35:  
+But by the time you realize that, it's a quarter inch off the ground. Okay.
 
 [02:11:39] Art Bell:  
 Right.

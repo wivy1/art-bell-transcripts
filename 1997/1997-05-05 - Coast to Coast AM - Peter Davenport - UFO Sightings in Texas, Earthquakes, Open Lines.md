@@ -1444,7 +1444,13 @@ Hi.
 Hello there. No wild card line. You're on the air. Good morning.
 
 [01:16:12] Caller 25 (Tony):  
-Good morning, Art. This is Tony, Las Vegas. Hello. Hey, you know, I just had a vision about the end of the world. I had it was unbelievable. It was it was actually came a dream form.
+Good morning, Art. This is Tony, Las Vegas.
+
+[01:16:14] Art Bell:  
+Hello.
+
+[01:16:15] Caller 25 (Tony):  
+Hey, you know, I just had a vision about the end of the world. I had it was unbelievable. It was it was actually came a dream form.
 
 [01:16:23] Art Bell:  
 And what did you visualize?
@@ -2173,10 +2179,10 @@ You don't want to know.
 Yeah.
 
 [01:57:40] Art Bell:  
-No, you don't. No, you don't. Use your imagination. Okay. Well.
+No, you don't. No, you don't. Use your imagination.
 
 [01:57:44] Caller 35 (Judy):  
-Well, I don't know.
+Okay, well, I don't know.
 
 [01:57:46] Art Bell:  
 All right. Thank you very much for the call. I, you know, it it is a pretty sad statistic, isn't it? However, I really don't want to get in trouble. I've been in so much trouble lately. But the fact of the matter is that women should understand that if you have a really, really cute, beautiful woman who has a really ugly personality, it is possible for a short span of time to block out the bad personality aspect of her. ah, in favor of her other apparent, immediately apparent virtues, and I just don't know how to say what I want to say without getting into really big trouble. So I'll leave it there. Wildcard line, you're on the air. Good morning.
@@ -2470,7 +2476,13 @@ Well, because Limbaugh is on like across the country, and I was going to guess L
 Oh, I see. Oh, I wouldn't have any idea what we're opposite of. No, as a matter of fact, it was not. It was an FM-er, which means it was music. Oh, all right, all right. Hey, cool, man. See ya. See ya. Rush Limbaugh's a great guy, but We have been replacing him and beating him in almost every market across the entire country. But you know he's in reruns at this time of night. And why would you want to listen to what happened yesterday when you can listen to what's going on today? And at any rate, we're not even in competition with Rush. He does an entirely different thing than we do. So there, it's really, it's not a competitive thing, not with Rush. There are a few other late-night talk shows, but I think actually we are the largest live overnight show in America. Isn't that amazing? See, these are the things that I'd rather not think about except when people get me thinking about them, because it actually starts to make me nervous, and I don't want to be nervous. West of the Rockies, you're on the air. Hello.
 
 [02:08:24] Caller 40 (She Eagle Light):  
-Hi. Hi. My goodness, I don't believe this.
+Hi.
+
+[02:08:25] Art Bell:  
+Hi.
+
+[02:08:26] Caller 40 (She Eagle Light):  
+My goodness, I don't believe this.
 
 [02:08:27] Art Bell:  
 Well,
@@ -3804,13 +3816,13 @@ All right,
 Take care. I suppose that's true. West of the Rockies, you're on the air. Hi.
 
 [02:53:25] Caller 59:  
-All right.
+Art?
 
 [02:53:25] Art Bell:  
 Yes.
 
 [02:53:25] Caller 59:  
-California. I'm San Francisco. I'm calling in.
+Here in California, I'm San Francisco Al calling in.
 
 [02:53:28] Art Bell:  
 Yes, sir.
@@ -4587,7 +4599,13 @@ Headed back east. I was westbound a couple hours ago, and I picked up that 1210 
 Well, it's a big one.
 
 [03:19:26] Caller 68:  
-Yeah, it's good. I, you know, was fading out a little bit about 10 miles east of Cleveland, but it did pretty good. Reason I'm calling, and please answer me without disconnecting, because I can't get you on the radio where I'm at now. Okay. About the Dark Skies TV show.
+Yeah, it's good. I, you know, was fading out a little bit about 10 miles east of Cleveland, but it did pretty good. Reason I'm calling, and please answer me without disconnecting, because I can't get you on the radio where I'm at now.
+
+[03:19:38] Art Bell:  
+Okay.
+
+[03:19:39] Caller 68:  
+About the Dark Skies TV show.
 
 [03:19:42] Art Bell:  
 Yes.
@@ -4614,7 +4632,13 @@ My comment about Dark Skies is that it was not that it didn't die. It was murder
 Yes, it sure was. I noticed that they had ice skating shows or different TV shows. Like every other week, it would be off.
 
 [03:20:38] Art Bell:  
-The baseball playoffs. Right. You name it.
+The baseball playoffs.
+
+[03:20:39] Caller 68:  
+Right.
+
+[03:20:40] Art Bell:  
+You name it.
 
 [03:20:41] Caller 68:  
 Right, right, right. That's a shame. I really enjoyed that. I enjoyed the premise.

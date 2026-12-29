@@ -449,7 +449,13 @@ Yes, like how much?
 About $20,000.
 
 [00:48:03] Art Bell:  
-$20,000. Right. Wow. That's you know that's doable. God, this is so fascinating. You're looking for partners, Obviously, and you would like a I assume a big partner. But if the worst happens and you don't find a forward looking person or company to join in with you and you have to go it alone, what's the worst case scenario?
+$20,000.
+
+[00:48:04] Paul Moller:  
+Right.
+
+[00:48:05] Art Bell:  
+Wow. That's you know that's doable. God, this is so fascinating. You're looking for partners, Obviously, and you would like a I assume a big partner. But if the worst happens and you don't find a forward looking person or company to join in with you and you have to go it alone, what's the worst case scenario?
 
 [00:48:29] Paul Moller:  
 Well, what we would do then, pretty much what we did in the past, we developed a company called SuperTrapp, which you mentioned earlier, where we sold many millions of dollars of product and eventually sold the company for many millions of dollars, and that helped me helped us through a number of years. Right now, we've got an engine that is in such high demand that we have letters of intent for almost $1 billion in those engines, and so we've got a couple partners right now just starting production of the engines. And if nothing else, the engines will fund the Skycar. And after all, we need the engine for the Skycar in any case.
@@ -950,7 +956,13 @@ So your question is whether he's got confirmation from Canadian companies on som
 Well, I've been talking to very in a very oblique way with Bombardier and their people are going to come to the test flight when we fly it in the spring whenever we fly it they'll be there we've got a standing invitation and they've agreed that they would like to be present. I respect Bombardier; they're an excellent company. In fact, I worked for Canadair for two years, which is owned was is owned by Bombardier. So we go back historically quite a long time. So I you know it is very possible that Bombardier would be an excellent candidate, but they haven't shown extraordinary interest, and they certainly are for the moment not an investor in our company.
 
 [01:31:26] Art Bell:  
-All right, first-time caller line. You're on the air with Dr. Moller. Hi. Hello there. Hello. Yes, you're on the air, sir.
+All right, first-time caller line. You're on the air with Dr. Moller. Hi. Hello there.
+
+[01:31:31] Caller 2 (Phil):  
+Hello.
+
+[01:31:32] Art Bell:  
+Yes, you're on the air, sir.
 
 [01:31:33] Caller 2 (Phil):  
 Oh, hi, Dr. Moller. This is Phil over in Woodland, not too far from you.
@@ -1100,7 +1112,13 @@ Well, if it, so yeah, it fails at 1,000 feet with the parachutes deploy, and
 Yeah, that wouldn't be a problem. The interesting thing with parachutes is if you're going forward, even at 25 miles an hour, and you pop a parachute, you've got a fairly good chance of recovering. The worst situation is sitting there hovering, and actually with a parachute, you probably can't recover under perhaps with the self deploying parachutes ballistically maybe under 150 feet would be very difficult, so you don't really want to sit around there hovering between ground level and 150 feet. But remember, we have a system that can tolerate an engine failure or a computer failure or any other failure that you can imagine, and that's the critical thing. You just don't want to spend a lot of time because you have to get out of that once you have a failure.
 
 [01:41:41] Art Bell:  
-Okay, great. All right, thank you very much for the call. East of the Rockies, you're on the air with Dr. Moller. Hi. Hello. Hello.
+Okay, great. All right, thank you very much for the call. East of the Rockies, you're on the air with Dr. Moller. Hi.
+
+[01:41:46] Caller 6:  
+Hello.
+
+[01:41:47] Art Bell:  
+Hello.
 
 [01:41:48] Caller 6:  
 Hi, I have a question. If this is going to be controlled by some kind of central air system, is and is this going to be movements going to be tracked by the system? Are you concerned with any sort of like privacy at all?
@@ -1472,7 +1490,13 @@ Oh, this is Jim.
 Yes.
 
 [02:00:37] Caller 14 (Jim):  
-Yeah, I just had a question. I have some major aesthetic concerns regarding these Skycars. Okay. When you look up in the sky, what are you going to see? Are they going to be so high up that you can barely see them? Or
+Yeah, I just had a question. I have some major aesthetic concerns regarding these Skycars.
+
+[02:00:41] Art Bell:  
+Okay.
+
+[02:00:41] Caller 14 (Jim):  
+When you look at- when you look up in the sky, what are you going to see? Are they going to be so high up that you can barely see them? Or
 
 [02:00:49] Paul Moller:  
 Well, most of them, if they're as quiet as we intend them to be, would be you wouldn't even know they're there because most of them would be from 5,000 feet to 20,000 feet.
@@ -1988,7 +2012,13 @@ Well, it may just simply be that they haven't had those experiences.
 Well, listen, I've challenged them on this point. You know, if on the one hand you agree with the premise that it's possible to leave your body, and a lot of people, a lot of my listeners, know that it is true, then it only made sense to me that if you knew what you were doing, you could virtually occupy one of those bodies if you chose to. They maintain, no, I'm not so sure.
 
 [02:27:31] Nemo Hennessy:  
-There's a lot of fear which is attached to death, which is deeply embedded into human beings. Sure, always been the case. And when people are attempting, and I applaud their efforts, anyone to learn to rise above the physical, to learn to leave the body in that sense, then any fear that would cause them to hesitate, to dive back in, to be shocked and therefore become more physically aware and therefore to abort that effort, that is a problem. And so, of course, the idea that there would be all kinds of lurking monsters ready to jump into your body and take over and possess you can be a source of fear. The thing is, is that for whatever reason there is, it does seem that that kind of issue is not a real problem. Secondarily, it isn't really, to my experience, an issue of a person being unable to protect themselves or something. There aren't that many bodies that are being sought, and when the occasion occurs, it's usually at a person's death. It's when someone is going to be severely injured, but there is a chance for recovery.
+There's a lot of fear which is attached to death, which is deeply embedded into human beings.
+
+[02:27:37] Art Bell:  
+Sure.
+
+[02:27:37] Nemo Hennessy:  
+It's always been the case. And when people are attempting, and I applaud their efforts, anyone to learn to rise above the physical, to learn to leave the body in that sense, then any fear that would cause them to hesitate, to dive back in, to be shocked and therefore become more physically aware and therefore to abort that effort, that is a problem. And so, of course, the idea that there would be all kinds of lurking monsters ready to jump into your body and take over and possess you can be a source of fear. The thing is, is that for whatever reason there is, it does seem that that kind of issue is not a real problem. Secondarily, it isn't really, to my experience, an issue of a person being unable to protect themselves or something. There aren't that many bodies that are being sought, and when the occasion occurs, it's usually at a person's death. It's when someone is going to be severely injured, but there is a chance for recovery.
 
 [02:28:40] Nemo Hennessy:  
 There's sometimes people who, in a very real sense, aren't very much there to begin with, and so as a consequence, there isn't really, if you will, an occupant. Again, the idea that we are in a body to begin with...
@@ -2729,7 +2759,13 @@ Pretty creepy, anyway. I appreciate you bringing it up, ma'am. And what else was
 Well, another thing I wanted-I remember the site when it was first started. One of the very early versions of the site. I've been involved in the vampire community for a number of years. I'm affiliated with a large of the larger websites out there, and some of the largest supporters and resource providers, such as `Sanguinarius.org`. A few others, like I mentioned, are the actually Vampire Church is not actually a church, but a kind of like a haven resource. And most of the claims are regarding vampires and aren't really-
 
 [03:12:29] Art Bell:  
-Listen, listen, listen. We're at the bottom of the hour. I'm going to hold you over. All right. Okay. All right, you stay right there. Two vampires on the line now, Nemo and my caller. This should be intensely interesting, as there appears to be some sort of schism in vampirism, I'm Art Bell. Well, there's schisms in most religions, so I suppose why not here too? Oh, I've got to ask the light question, don't I? Into the light, vampires are not supposed to go into the light.
+Listen, listen, listen. We're at the bottom of the hour. I'm going to hold you over. All right?
+
+[03:12:32] Caller 20 (Sapphire):  
+Okay.
+
+[03:12:33] Art Bell:  
+All right, you stay right there. Two vampires on the line now, Nemo and my caller. This should be intensely interesting, as there appears to be some sort of schism in vampirism, I'm Art Bell. Well, there's schisms in most religions, so I suppose why not here too? Oh, I've got to ask the light question, don't I? Into the light, vampires are not supposed to go into the light.
 
 [03:13:02] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
@@ -3005,7 +3041,13 @@ Well, yeah, of course that's it.
 Well, don't you find there's a dead end? I mean, like after a while, you're just going to be feeding off one another, and then there won't be any. Well, actually, there won't be any energy left because it'll be dead.
 
 [03:31:48] Art Bell:  
-No, you weren't listening. Nemo said he only took the excess energy. That sounds a little political. A little different. Yeah, I know. It sounds a little like a political correct kind of thing to say. You know that if he were taking all the energy, that's what I meant between reading between the lines. And Girard, have I told you everything?
+No, you weren't listening. Nemo said he only took the excess energy. That sounds a little political.
+
+[03:31:54] Caller 23:  
+A little different?
+
+[03:31:55] Art Bell:  
+Yeah, I know. It sounds a little like a political correct kind of thing to say. You know that if he were taking all the energy, that's what I meant between reading between the lines. And Girard, have I told you everything?
 
 [03:32:05] Caller 23:  
 Well, I wondered why does he have to take any at all? Like, is it doesn't what he believes in fulfill him?

@@ -1255,7 +1255,13 @@ Sure.
 against this kind of mass elimination by parasites, or funguses, or viruses or whatever. So even so, in our case, there's been tremendous epidemics, pandemics. Even there's one going on with AIDS, of course now. But it won't kill everybody because there's genetic variation to make sure a few survive at the very least.
 
 [02:07:46] Art Bell:  
-Right. Since you're a geneticist, I have got a, I've really got a, what I think is a good question for you. Many times on this program, we talk about aliens, as in from another, you know, world, another planet, another whatever. Yeah. Okay. And they're lovingly called grays. And I, you know, I've always wondered with all the interracial breeding that's going on, and boy, there's a lot of it going on in the world right now. Eventually, and it would be you that I'd have to ask, and I will after the break. Won't we all be grays? Aren't we on the way to becoming the grays ourselves? Think about that. Aren't we well underway right now? Aren't we headed toward becoming what we talk about, the grays?
+Right. Since you're a geneticist, I have got a, I've really got a, what I think is a good question for you. Many times on this program, we talk about aliens, as in from another, you know, world, another planet, another whatever.
+
+[02:08:03] Bryan Sykes:  
+Yeah. Okay.
+
+[02:08:03] Art Bell:  
+And they're lovingly called grays. And I, you know, I've always wondered with all the interracial breeding that's going on, and boy, there's a lot of it going on in the world right now. Eventually, and it would be you that I'd have to ask, and I will after the break. Won't we all be grays? Aren't we on the way to becoming the grays ourselves? Think about that. Aren't we well underway right now? Aren't we headed toward becoming what we talk about, the grays?
 
 [02:10:26] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
