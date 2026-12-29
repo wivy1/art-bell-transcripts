@@ -342,7 +342,7 @@ To provide some kind of protection in von Neumann's mind, to the effects of the 
 He was going to try and nullify the field in a certain area.
 
 [00:38:30] Al Bielek:  
-Right. It didn't work, and consequently abandoned the approach for the third generator, went back to the two generator approach, and was essentially ready for tests in July of 1943. Now, all this equipment was aboard the yard. There were preliminary sectional tests, and we were thoroughly instructed in what was to be done and how the procedure was, because you have to understand in those days there were no computers.
+Correct. It didn't work, and consequently abandoned the approach for the third generator, went back to the two generator approach, and was essentially ready for tests in July of 1943. Now, all this equipment was aboard the yard. There were preliminary sectional tests, and we were thoroughly instructed in what was to be done and how the procedure was, because you have to understand in those days there were no computers.
 
 [00:38:58] Art Bell:  
 Right.

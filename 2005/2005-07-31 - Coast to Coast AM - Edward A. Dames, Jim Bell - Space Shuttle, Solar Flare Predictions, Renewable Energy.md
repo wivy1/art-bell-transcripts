@@ -2051,7 +2051,13 @@ Well, you would if you look at it this way. If we were completely renewable ener
 Well, you're probably partially right. A lot of the conflict comes from very, you know, very deeply held opposite convictions about things.
 
 [01:57:44] Jim Bell:  
-I don't think that's really true, you know, because I think you know, say we weren't, say we hadn't gone to war, and we would have treated, you know, what happened in 9/11 as a criminal act, and we would have done the investigation and arrested, you know, people when we got them, you know, like we did in Sarajevo and places like that, you know, like I mean, once they really got down to doing the legal thing and trying in absentia and all that, I mean, we you know we haven't tried Osama bin Laden in absentia. We haven't even tried now that we have Saddam Hussein. We haven't even tried him. You know, I thought it was a, you know, as tragic as 9/11 was, it would have been a wonderful thing if we would have actually used that opportunity to show how a con a country run on a constitution with a free society, you know, that's run under law, you know, treats crime instead of we seemed, you know, like politically we sort of we regress to the very same tactics that the people we you know call so evil are you know using. And the other thing is that if we would have just left it alone, we were already winning the war just through you know television and I Love Lucy and music and all the cultural things that were happening. What we did is we created the environment where we where say the individual allies in these countries were, you know, were subdued or less enthusiastic, and we emboldened the you know the radicals.
+I don't think that's really true, you know, because I think-
+
+[01:57:46] Art Bell:  
+Well-
+
+[01:57:47] Jim Bell:  
+You know, say we weren't, say we hadn't gone to war, and we would have treated, you know, what happened in 9/11 as a criminal act, and we would have done the investigation and arrested, you know, people when we got them, you know, like we did in Sarajevo and places like that, you know, like I mean, once they really got down to doing the legal thing and trying in absentia and all that, I mean, we you know we haven't tried Osama bin Laden in absentia. We haven't even tried now that we have Saddam Hussein. We haven't even tried him. You know, I thought it was a, you know, as tragic as 9/11 was, it would have been a wonderful thing if we would have actually used that opportunity to show how a con a country run on a constitution with a free society, you know, that's run under law, you know, treats crime instead of we seemed, you know, like politically we sort of we regress to the very same tactics that the people we you know call so evil are you know using. And the other thing is that if we would have just left it alone, we were already winning the war just through you know television and I Love Lucy and music and all the cultural things that were happening. What we did is we created the environment where we where say the individual allies in these countries were, you know, were subdued or less enthusiastic, and we emboldened the you know the radicals.
 
 [01:59:09] Art Bell:  
 Yes, but Jim, those radicals seem to believe that we should-
@@ -2279,7 +2285,7 @@ You would think that the safety, the welfare, the prosperity of the American cit
 Well, you know, I think it was the number one thing on George Washington's mind. I think it was the number one thing on Abraham Lincoln's mind. I think it was the number one thing on Teddy Roosevelt's mind, I think it was number one thing on a lot of presidents' mind. But I think we've kind of gone astray.
 
 [02:10:22] Art Bell:  
-Well, you named some pretty liberal leadership.
+Well, you named some pretty liberal leadership over time.
 
 [02:10:27] Jim Bell:  
 Well, Teddy was a Republican.

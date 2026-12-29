@@ -1127,7 +1127,13 @@ About five hours to and up to between four and five hours. Oh, it will make them
 And what is considered to be a fatal dose?
 
 [01:15:15] Ted Wright:  
-Well, you can take that same dose, 17 to 20, and if you're out in it, exposed in it for 20 hours, that's a fatal dose. You've just absorbed enough.
+Well, you can take that same dose, 17 to 20, and if you're out in it, exposed in it for 20 hours, that's a fatal dose.
+
+[01:15:25] Art Bell:  
+That's it, huh?
+
+[01:15:25] Ted Wright:  
+You've just absorbed enough.
 
 [01:15:27] Art Bell:  
 All right. What about a really high dose, like 50 to 100 mR?
@@ -1808,7 +1814,25 @@ Yes.
 All right, caller.
 
 [01:57:38] Caller 14 (Vic):  
-On a 0 to 50 rads, you start developing the white blood cells are affected. From 50 to 150 rads, the skin and white blood cells and your gastrointestinal tract, you start getting the nausea and vomiting. From one hundred and fifty to four rads affects your bone marrow. You have a three-week assumption. Death is a rate is 5 to 50%, right about there. From 400 to 800 rads, as you'll see in the chart that I'm going to send you, the bone marrow and the gastrointestinal tract is affected. You start vomiting, diarrhea. The death rate is almost 50 to 90% within six weeks.
+On a 0 to 50 rads, you start developing the white blood cells are affected.
+
+[01:57:44] Ted Wright:  
+Right.
+
+[01:57:44] Caller 14 (Vic):  
+From 50 to 150 rads, the skin and white blood cells and your gastrointestinal tract, you start getting the nausea and vomiting.
+
+[01:57:50] Ted Wright:  
+Right.
+
+[01:57:51] Caller 14 (Vic):  
+From 150 to 400 rads affects your bone marrow.
+
+[01:57:55] Ted Wright:  
+Right.
+
+[01:57:55] Caller 14 (Vic):  
+You have a three-week assumption. Death is a rate is 5 to 50%, right about there. From 400 to 800 rads, as you'll see in the chart that I'm going to send you, the bone marrow and the gastrointestinal tract is affected. You start vomiting, diarrhea. The death rate is almost 50 to 90% within six weeks.
 
 [01:58:14] Art Bell:  
 Well,
@@ -3095,7 +3119,13 @@ I know.
 And
 
 [02:45:42] Art Bell:  
-I know, but when you go to the scientists, though, I mean, you know it. I do talk radio. Believe me, I know it. Everybody who works with the public knows it. But when you go to a scientist, they say balderdash. It's a bunch of baloney. There is no scientific reason why people should act any differently during a full moon. They're full of it.
+I know, but when you go to the scientists, though, I mean, you know it. I do talk radio. Believe me, I know it.
+
+[02:45:49] Caller 29 (Chris):  
+Uh-huh.
+
+[02:45:49] Art Bell:  
+Everybody who works with the public knows it. But when you go to a scientist, they say balderdash. It's a bunch of baloney. There is no scientific reason why people should act any differently during a full moon. They're full of it.
 
 [02:46:00] Caller 29 (Chris):  
 Yeah, I heard a theory once on this, and it spurred my thoughts. The last time you talked about it on the show, and it goes with something to the effect of the atmosphere itself and how the atmosphere gets ionized during the daytime, and certain wavelengths or frequencies or wavelengths from the sun itself don't make it through the atmosphere during the daytime because it's been energized.
@@ -3832,8 +3862,14 @@ I hate to think that's true. I mean, everybody wants to believe they have free w
 [03:13:02] Caller 38:  
 Eventually, the powers that be will control. Absolutely.
 
-[03:13:11] Art Bell:  
-Well, you know, somehow you sound just the way I imagined you would-foreign and evil. Yeah, you're welcome. Thanks for the call. Another Illuminati. JBI Jet Black Illuminati. Whatever the hell that is. Wildcard Line, you're on the air. Whoops, would have been. East of the Rockies, you're on the air. Good morning.
+[03:13:12] Art Bell:  
+All right. Well, you know, somehow you sound just the way I imagined you would-foreign and evil.
+
+[03:13:17] Caller 38:  
+Thank you.
+
+[03:13:18] Art Bell:  
+Yeah, you're welcome. Thanks for the call. Another Illuminati. JBI Jet Black Illuminati. Whatever the hell that is. Wildcard Line, you're on the air. Whoops, would have been. East of the Rockies, you're on the air. Good morning.
 
 [03:13:31] Caller 39 (Neil):  
 Good morning, Art. Neil, Madison, Wisconsin.
@@ -3932,7 +3968,13 @@ And I am calling particular about the producer that called last night, because I
 You realize they are making a movie called Chupacabra.
 
 [03:16:06] Caller 41:  
-Yes, I do know that. I do know they're making a movie called Chupacabra.
+Yes, I do know that.
+
+[03:16:08] Art Bell:  
+Mm-hmm.
+
+[03:16:09] Caller 41:  
+I do know they're making a movie called Chupacabra.
 
 [03:16:11] Art Bell:  
 They promised me a speaking role in that movie.

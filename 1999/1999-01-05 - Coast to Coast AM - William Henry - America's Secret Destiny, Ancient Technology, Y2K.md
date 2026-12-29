@@ -2139,10 +2139,10 @@ Yeah, but Sitchin treads a little more carefully than you do.
 Sitchin holds closer to his religion than I do.
 
 [02:29:48] Art Bell:  
-That's right.
+That's right. That's right.
 
 [02:29:48] William Henry:  
-That's right. Why?
+That's why -
 
 [02:29:49] Art Bell:  
 Sitchin walks a very fine line.

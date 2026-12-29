@@ -47,10 +47,10 @@ Is that so?
 Yeah.
 
 [00:05:01] Art Bell:  
-Is that so? Very interesting. I too have. I do what I do because I love it, and you know, my attitude was the money is probably never going to come. Broadcasting is not one of those industries unless you get lucky and make it to the top, or you make any money, generally you starve to death, and I did that for a lot of years. But I had fun. Yep. Yeah.
+Is that so? Very interesting. I too have. I do what I do because I love it, and you know, my attitude was the money is probably never going to come. Broadcasting is not one of those industries unless you get lucky and make it to the top, or you make any money, generally you starve to death, and I did that for a lot of years. But I had fun.
 
 [00:05:21] Wayne Green:  
-No, I enjoyed that, and I came close to getting into a thing similar to what you're doing.
+Yep. Yep. No, I enjoyed that, and I came close to getting into a thing similar to what you're doing.
 
 [00:05:27] Art Bell:  
 Really?
@@ -2201,10 +2201,10 @@ All right, all right, think about it. Say you got a bunch of dead bodies floatin
 I give up.
 
 [01:58:36] Caller 5:  
-Anybody drinks from that river? Yeah,
+Anybody drinks from that river, gonna get sick.
 
 [01:58:38] Art Bell:  
-Let's go on. Let's go on to your next question.
+Yeah, let's go on. Let's go on to your next question.
 
 [01:58:40] Caller 5:  
 All right, I have a comment about induct. You know, you realize the properties of a capacitor and inductor in parallel at resonance frequency. That back and forth motion that keeps that would theoretically keep on going forever,
@@ -2876,10 +2876,10 @@ They take away dollars and give you back pennies.
 Right.
 
 [02:23:50] Wayne Green:  
-To bribe you. Yeah.
+To bribe you.
 
 [02:23:51] Art Bell:  
-Sure.
+Yeah, sure.
 
 [02:23:51] Wayne Green:  
 Right. And yes, it is true that some people will succumb to being bribed.
@@ -4046,16 +4046,19 @@ Cool. Good for you.
 And it cost me $24 to do the tracing, right? So I'm going to sue him for $24 times a hundred.
 
 [03:15:05] Art Bell:  
-I'm listen. I'm a big believer in revenge. Yes, sir.
+I'm- listen, I'm a big believer in revenge. Yes siree, sir.
 
-[03:15:08] Caller 16:  
-Sir, I could write a book how to get your money back and make their life miserable.
+[03:15:07] Caller 16:  
+Oh yeah. I could write a book how to get your money back and make their life miserable.
 
 [03:15:13] Art Bell:  
 There are books on revenge that you can get.
 
-[03:15:15] Caller 16:  
-Yeah, I've got a few of them here. Yeah.
+[03:15:15] Wayne Green:  
+Right. Yeah, I've got a few of them here. Yeah.
+
+[03:15:16] Caller 16:  
+See ya!
 
 [03:15:17] Art Bell:  
 Really? All right. Thank you very much for the call.

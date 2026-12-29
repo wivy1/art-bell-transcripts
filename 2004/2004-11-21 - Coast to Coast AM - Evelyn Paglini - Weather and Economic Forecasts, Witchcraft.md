@@ -2028,7 +2028,25 @@ Magic is universal. There are many mystery traditions out there. There are many 
 Evelyn, the traditional Gypsy, you know the Gypsy. What are Gypsies doing other than I suppose occasionally taking people at state fairs and that kind of thing? What do they? What is the typical Gypsy practicing?
 
 [02:18:44] Evelyn Paglini:  
-They are very psychic. They are very intuitive. Most of them have the knowledge of nature and the elements as well as herbs. It's just that they tend to use this knowledge to victimize other people and to gain a monetary value. They have never grown spiritually enough, where they are taking this knowledge and helping other individuals and gaining ground spiritually. They're here on the physical plane and they're locked.
+They are very psychic. They are very intuitive. Most of them have the knowledge of nature and the elements as well as herbs.
+
+[02:18:54] Art Bell:  
+Yes.
+
+[02:18:54] Evelyn Paglini:  
+It's just that they tend to use this knowledge to victimize other people and to gain a monetary value.
+
+[02:19:03] Art Bell:  
+Uh-huh.
+
+[02:19:04] Evelyn Paglini:  
+They have never grown spiritually enough, where they are taking this knowledge and helping other individuals and gaining ground spiritually.
+
+[02:19:13] Art Bell:  
+How do-
+
+[02:19:13] Evelyn Paglini:  
+They're here on the physical plane and they're locked.
 
 [02:19:16] Art Bell:  
 How do you suppose that Gypsies came to know this power? No matter how they use it, how did they, as a group, come to know it? Do you think?

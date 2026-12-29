@@ -2255,7 +2255,10 @@ Okay. All right. Florida brings Kelly. Hi, Kelly.
 Hi, Roswells, Art. Good evening, ladies. Thank you for taking my call. Okay, so here's my thing. I've recently begun experiencing some strange things. Some people that I've been talking to are saying that I'm a sensitive, and so well, basically, here's what happened. A few years ago, I had a relative who was dying from cancer, and I would say about two weeks before she passed, I started becoming physically ill, sick to my stomach, you know, having all these horrible symptoms, and it wasn't a cold. It was different from a cold. Anyway, basically, one Saturday night, I suddenly it just went away, and it was almost like a feeling of freedom. And when it disappeared about an hour later, my mom called me and told me that she had passed away. So that was sort of odd, but so I know that I have something going on here. Is there any advice that you can give me to help curb the physical experiences that I have? When I mean, this isn't this is only one example. I mean, I've had this happen at least a dozen times since this one experience with my cousin. But is there any advice that you can give to someone? You know, because I know that it could be gifts. Right now, it feels like a curse.
 
 [02:48:00] Laura Lee Mistycah:  
-Well, one of the things that just pops in my head is to make sure that you're getting all the proper nutrition that you need. When Ronnie and I do ghost bustings, we always take colloidal minerals because when you're running a lot of psychic energy, it depletes the minerals in your body, and so you're going to want to make sure that you take care of yourself because when you go on psychic mode, you do really pull a lot of energy, and you want to build yourself back up. Actually,
+Well, one of the things that just pops in my head is to make sure that you're getting all the proper nutrition that you need. When Ronnie and I do ghost bustings, we always take colloidal minerals because when you're running a lot of psychic energy, it depletes the minerals in your body, and so you're going to want to make sure that you take care of yourself because when you go on psychic mode, you do really pull a lot of energy, and you want to build yourself back up.
+
+[02:48:33] Caller 11 (Kelly):  
+I see.
 
 [02:48:34] Ronnie Rennae Foster:  
 And the other thing I suggest is it sounds like because you are so sensitive, you're picking up energy cords from these people because people put can put energy cords in you, and then they can affect you. They can suck your energy. So there are protocols to cut those energy cords, so they're not attached to you. And then the other thing I suggest is taking a look at what that Kryahgenetics Egg looks like, because that is a protection, and that will suck off all the emotional debris that you've picked up. And as a sensitive, you know, you tend to pick up a lot, and it will keep you more calm and it'll keep you more balanced.
@@ -2599,10 +2602,10 @@ And-
 Well, I mean, this was your girlfriend's ex boyfriend, right?
 
 [03:09:29] Caller 18 (Dan):  
-Yeah, yeah.
+Yeah.
 
 [03:09:29] Art Bell:  
-Well, you're lucky that that's all that happened. I mean, it could have been absolutely tragic. In many ways, which I won't go into.
+Yeah, well, you're lucky that that's all that happened. I mean, it could have been absolutely tragic. In many ways, which I won't go into.
 
 [03:09:40] Art Bell:  
 Texas brings Tom. Hello, Tom.

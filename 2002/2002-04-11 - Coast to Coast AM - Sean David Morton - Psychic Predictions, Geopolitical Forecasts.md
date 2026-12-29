@@ -2303,7 +2303,13 @@ Yeah. What about? I think we overlooked the Middle East crisis that is going on 
 I had a whole thing on it, and we just got we got tacked into something else. The biggest thing that I predicted back on December 26 on this show was when I talked about the you know the last good news to come out of the Middle East you know came from the wise men, and that I specifically saw Yasser Arafat either dying or be being replaced, and I think he's going to die.
 
 [02:53:42] Art Bell:  
-You did say that, and he's close to one or the other. They had a tank pointed right at his house. Yep. Interesting moment. And I think if they you know if the world, if the U.S. and the Israelis decide he is of no further use, that he won't be around very much longer.
+You did say that, and he's close to one or the other. They had a tank pointed right at his house.
+
+[02:53:47] Sean David Morton:  
+Yep.
+
+[02:53:47] Art Bell:  
+Interesting moment. And I think if they you know if the world, if the U.S. and the Israelis decide he is of no further use, that he won't be around very much longer.
 
 [02:53:59] Sean David Morton:  
 Well, that was the that was a prediction of the coming crisis in the Middle East. I saw the removal of Ehud. It's very difficult because whether or not it's a political assassination in him being removed instead of PLO or physical assassination is difficult to see. But he'll be taken out as a player, and I made that prediction on December 26th. Ariel Sharon is not going to back down. I don't see any solution to this conflict until maybe October. I mean, there's going to be no talks of any kind until October. Back in October of 2000,

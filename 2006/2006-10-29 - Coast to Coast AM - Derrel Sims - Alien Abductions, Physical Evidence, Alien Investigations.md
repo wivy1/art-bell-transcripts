@@ -259,7 +259,7 @@ Can I butt in and ask just a general question? I think a lot of the audience wou
 Well, there is a Q clearance. There are actually several categories of other clearances that people can have. I did not was not involved in that. My business was simply at a top secret level in the company for specifically what we did in covert operations. But there are other clearances. I do not know the details of them. I never was made aware of what they were, so I can't. I can't comment with, in good conscience as to what they are or the validity of some of them. There is, there are other clearances though that are above top secret.
 
 [00:46:44] Art Bell:  
-Okay. So you do know Q is a real.
+Okay. So you do know Q is a real clearance.
 
 [00:46:47] Derrel Sims:  
 Yes, of course. Yes.

@@ -118,13 +118,13 @@ Jon, that's exactly what was observed by the Apollo astronauts in 1969 as they l
 The Apollo astronauts, I'm sorry to say, and you know, I was raised.
 
 [00:13:41] Josh Grindlay:  
-Oh, that's right. You think it's all in a movie lot somewhere?
+Oh, that's right. You think it's all in a movie lot somewhere? Was that-
 
 [00:13:44] Jon the Morgile:  
-Was that? No.
+No, the- well, um, I-
 
-[00:13:44] Josh Grindlay:  
-Well, it wasn't real. Is that it, Jon?
+[00:13:46] Josh Grindlay:  
+It wasn't real. Is that it, Jon?
 
 [00:13:48] Jon the Morgile:  
 What I'm telling you is, the Apollo missions were demonstrably false.
@@ -1528,13 +1528,13 @@ Hi, Art. How are you doing this evening?
 Well, I'm recovering.
 
 [01:31:12] Caller 1 (Evan):  
-Recovering?
+Recovering? Yes. Yeah.
 
 [01:31:13] Art Bell:  
-Yes.
+Yeah.
 
-[01:31:13] Caller 1 (Evan):  
-Yeah. Yeah. Well, I got to ask you, is that guy actually for real?
+[01:31:14] Caller 1 (Evan):  
+Yeah. Well, I got to ask you, was that guy actually for real?
 
 [01:31:17] Art Bell:  
 Oh, no doubt about it. I, you know, I just finished saying it. Jon was obviously a bright guy, who and something happened to him. I mean, like a science teacher smacked him with something hard, or I don't know what happened.
@@ -1834,10 +1834,10 @@ That's what I just can't work out. I can't justify in my head how our globe is t
 It's like there in Australia. Well, you're not down under. You're just over.
 
 [01:50:43] Caller 4 (Will):  
-Just over, yes. Yeah.
+Just over, yes.
 
-[01:50:45] Art Bell:  
-All right. Well, Will, thank you for the call. I really appreciate it. I'm just astounded. Thank you very much. You know, I really am astounded. I mean, isn't it a thing in itself that people believe as they do, isn't it absolutely astounding to listen to this? And these are otherwise, it would seem, pretty bright people. Jordan on Skype, you're on the air. Hello.
+[01:50:44] Art Bell:  
+Yeah. All right. Well, Will, thank you for the call. I really appreciate it. I'm just astounded. Thank you very much. You know, I really am astounded. I mean, isn't it a thing in itself that people believe as they do, isn't it absolutely astounding to listen to this? And these are otherwise, it would seem, pretty bright people. Jordan on Skype, you're on the air. Hello.
 
 [01:51:15] Caller 5 (Jordan):  
 Yeah, probably when
@@ -2083,13 +2083,19 @@ After I saw that thing, I moved in the darkness. All right. Bring back my last e
 I'm. Hi, Art. I'm in Japan.
 
 [02:06:14] Art Bell:  
-You're in Japan. Where?
+You're in Japan.
 
-[02:06:16] Caller 10 (Michelle):  
-I'm sorry. Yeah.
+[02:06:15] Caller 10 (Michelle):  
+And, um-
+
+[02:06:16] Art Bell:  
+Where? I'm sorry.
+
+[02:06:17] Caller 10 (Michelle):  
+Yeah.
 
 [02:06:17] Art Bell:  
-Where? Where in Japan?
+Where? Where in J-
 
 [02:06:18] Caller 10 (Michelle):  
 My signal's not very good because I'm at work.

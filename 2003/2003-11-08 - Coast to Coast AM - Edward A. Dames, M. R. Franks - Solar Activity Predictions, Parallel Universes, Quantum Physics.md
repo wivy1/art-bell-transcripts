@@ -179,10 +179,16 @@ Well, I was about to ask if you were a scientist who studied the sun and you wer
 Almost always, almost always, because I'm a trained generalist. I'm a trained observer. I'm a very, very good observer. I'd have to take my data and my sketches to a solar physicist and say what is this and he or she may not have enough information in my data. They may need more. They may have to ask me. Ask me. I do this with doctors too. Well, I need to know more about this aspect in your sketch. Exactly. I go back, get more detail until a threshold value is reached, to where the scientist knows what they're dealing with and can say what that is. And I might not have ever heard that word before.
 
 [00:31:53] Art Bell:  
-This cycle that you refer to, this 11,000-year cycle, were you able to look back and virtually see that at one other point in our history, everything was virtually sterilized? It was
+This cycle that you refer to, this 11,000-year cycle, were you able to look back and virtually see that at one other point in our history, everything was virtually sterilized, or -
+
+[00:32:06] Edward A. Dames:  
+It was fried.
+
+[00:32:07] Art Bell:  
+Fried.
 
 [00:32:07] Edward A. Dames:  
-Fried. It looked like a supernova, but it wasn't. It looked like the sun went into a supernova. It was so hysterical in its output of gas, protons and mass, and the Earth was a virtual rotisserie.
+It looked like a supernova, but it wasn't. It looked like the sun went into a supernova. It was so hysterical in its output of gas, protons and mass, and the Earth was a virtual rotisserie.
 
 [00:32:23] Art Bell:  
 You know, there's been some fairly late scientific news that suggests that they've just discovered that stars that are considered to be relatively stable, like ours, a good old soul, from time to time throw tantrums and have been known to fry planets in their vicinity, or at least they've had activity which would have fried planets had they been seen. In other words, planets that are considered to be stable every now and then go berserk, short of going supernova, but it's enough to sterilize planets in their vicinity.
@@ -1832,7 +1838,13 @@ Okay. Yeah, I wanted to make some comments. First of all, on I understood that y
 It seemed like a good contemporary question to ask. Yes.
 
 [02:28:22] Caller 5:  
-Yeah. I feel that the individual has the power to navigate through the system of probable realities we're discussing by way of his beliefs. In other words, if he believes the sun is going to destroy the earth, and he begins to believe this along these lines, he automatically tunes into that reality, and then gravitates to others who share those belief systems. And what happens is together they navigate towards that probable reality, and by way of the intensity of their beliefs, they actually, you know, let's say merge with the experience, with the event. So that
+Yeah. I feel that the individual has the power to navigate through the system of probable realities we're discussing by way of his beliefs. In other words, if he believes the sun is going to destroy the earth, and he begins to believe this along these lines,
+
+[02:28:40] Art Bell:  
+Yes.
+
+[02:28:40] Caller 5:  
+he automatically tunes into that reality, and then gravitates to others who share those belief systems. And what happens is together they navigate towards that probable reality, and by way of the intensity of their beliefs, they actually, you know, let's say merge with the experience, with the event. So that
 
 [02:28:58] Art Bell:  
 Listen, I would like you to hold on for a second. We're coming up to a break. All right, so stay right there, and we'll come right back to you. Good evening, everybody. This is fairly complicated stuff, but I think most of you are able to grasp at least enough of the edges, because that's some of what I've been doing, to understand what it is we're talking about. It is fascinating stuff. It may be the stuff of, well, there's some things better not said. I'll be back in a moment with the professor. Stay right where you

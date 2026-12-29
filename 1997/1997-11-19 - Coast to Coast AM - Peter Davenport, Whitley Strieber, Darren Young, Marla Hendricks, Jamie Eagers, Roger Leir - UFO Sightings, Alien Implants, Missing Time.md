@@ -22,8 +22,8 @@ Yep.
 [00:05:32] Art Bell:  
 And so we began with your voice, and we started to do your report, and then boom.
 
-[00:05:40] Whitley Strieber:  
-Well, we're going to begin with my voice again tonight, but this time we're going to go shortly to Peter Davenport. Well, and we all know what's going on.
+[00:05:39] Whitley Strieber:  
+Boom. Well, we're going to begin with my voice again tonight, but this time we're going to go shortly to Peter Davenport. Well, and we all know what's going on.
 
 [00:05:47] Art Bell:  
 Yes, that's right. So Whitley, hang tight. Give us just a little idea. We're going to Glenrock, Wyoming, at some point for a story.

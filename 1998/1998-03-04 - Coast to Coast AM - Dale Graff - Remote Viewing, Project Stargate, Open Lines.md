@@ -857,7 +857,7 @@ Is psi phenomenon real?
 Yes.
 
 [00:59:32] Dale Graff:  
-The after being after working with this area for over 25 years, I'll definitely say the phenomenon is real.
+After being, after working with this area for over 25 years, I'll definitely say the phenomenon is real.
 
 [00:59:41] Art Bell:  
 And remote viewing.
@@ -866,7 +866,7 @@ And remote viewing.
 Well, remote viewing I see as a subcategory of psi phenomenon.
 
 [00:59:48] Art Bell:  
-Name more of it. I have frequently referred to remote viewers as disciplined or trained psychics. Is that fair?
+Name more of it. I have frequently referred to remote viewers as disciplined or trained psychics. Is that fair or unfair?
 
 [00:59:56] Dale Graff:  
 Well, yeah, I can go along with part of that. The idea of being disciplined is up to discussion. It depends what discipline you're talking about.

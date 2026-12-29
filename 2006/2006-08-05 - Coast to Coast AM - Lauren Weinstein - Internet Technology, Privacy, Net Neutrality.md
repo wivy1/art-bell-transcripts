@@ -611,7 +611,13 @@ The contents of data, which is what was going on, supposedly.
 Right. But it still tells a very big story.
 
 [01:30:24] Lauren Weinstein:  
-Who calls - who calls who? Traffic - Absolutely for traffic analysis.
+Who calls - who calls who? Traffic -
+
+[01:30:26] Art Bell:  
+Absolutely.
+
+[01:30:26] Lauren Weinstein:  
+For traffic analysis.
 
 [01:30:28] Art Bell:  
 Sure.

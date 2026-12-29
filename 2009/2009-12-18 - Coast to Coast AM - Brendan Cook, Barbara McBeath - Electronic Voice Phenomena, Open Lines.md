@@ -244,7 +244,13 @@ Right, and actually, that's why I brought up my previous point. The first 9 or 1
 Oh, that's.
 
 [00:36:37] Brendan Cook:  
-And now, what's really neat is we. You know, over the years, how many children's voices that we've played? I mean, there are quite a few. Now, this first voice was recorded by a lady named Anna, and you're going to hear a man say, "I got this EVP at Sun Prairie, Wisconsin cemetery." Or no, excuse me, he doesn't say that. That's where he actually recorded this. It's in Wisconsin, old rural cemetery. You're going to hear a man. This is the investigator say, "If there's any children here, please speak loud and clear so that I may understand you." You're going to hear him kind of walking. Then you're going to hear him say, "I will be exiting your gravesite," and after that, you're going to hear a child say, and this is the EVP, say, "Mama doesn't want you here."
+And now, what's really neat is we. You know, over the years, how many children's voices that we've played?
+
+[00:36:43] Art Bell:  
+All right.
+
+[00:36:43] Brendan Cook:  
+I mean, there are quite a few. Now, this first voice was recorded by a lady named Anna, and you're going to hear a man say, "I got this EVP at Sun Prairie, Wisconsin cemetery." Or no, excuse me, he doesn't say that. That's where he actually recorded this. It's in Wisconsin, old rural cemetery. You're going to hear a man. This is the investigator say, "If there's any children here, please speak loud and clear so that I may understand you." You're going to hear him kind of walking. Then you're going to hear him say, "I will be exiting your gravesite," and after that, you're going to hear a child say, and this is the EVP, say, "Mama doesn't want you here."
 
 [00:37:25] Art Bell:  
 God. All right. Then all I'm going to do when I wanted to say, cut 1. So-
@@ -731,16 +737,16 @@ I. Oh, this is interesting. I see. The next one coming up was recorded from some
 Yeah, yeah. This is, and it goes with a book that was written, I'd say, 25, 30 years ago.
 
 [01:06:04] Barbara McBeath:  
-Longer than that, it was.
+Longer than that, it was longer.
 
 [01:06:05] Brendan Cook:  
 Was it?
 
-[01:06:05] Art Bell:  
-Okay.
+[01:06:05] Barbara McBeath:  
+Mm-hmm.
 
 [01:06:06] Brendan Cook:  
-It was called "Phone Calls from the Dead," and it went along with the same kind of EVP premise that you know, loved ones that passed on would call loved ones still living.
+Okay. It was called "Phone Calls from the Dead," and it went along with the same kind of EVP premise that you know, loved ones that passed on would call loved ones still living.
 
 [01:06:17] Barbara McBeath:  
 Trying to communicate.
@@ -1028,7 +1034,13 @@ But you know, by now we probably should.
 I'm sure you get asked this all the time, but what does it take to admit a new member to the GIS? It nearly never happens.
 
 [01:22:04] Brendan Cook:  
-It doesn't happen. Actually, we have not had a new member since 2000. So 2000 has been the same five people.
+It doesn't happen. Actually, we have not had a new member since 2000. So-
+
+[01:22:11] Art Bell:  
+Why?
+
+[01:22:11] Brendan Cook:  
+2000 has been the same five people.
 
 [01:22:16] Art Bell:  
 Why?
@@ -1070,7 +1082,7 @@ Babies.
 Yeah, me and having two young, young kids. But we will, if somebody contacts us from another state, we will try and point them in the right direction to somebody locally in their area. I mean, pretty much every state has at least two or three groups now.
 
 [01:24:09] Art Bell:  
-I did a show not long ago regarding the Spiricom tapes, the George Meek's thing, and it looks like people are beginning to doubt the veracity of the whole George Meek business. What do you think?
+Mm-hmm. I did a show not long ago regarding the Spiricom tapes, the George Meek's thing, and it looks like people are beginning to doubt the veracity of the whole George Meek business. What do you think?
 
 [01:24:26] Brendan Cook:  
 I honestly, I've kind of always wondered that since I first got copies of the tapes back in 2005. I after listening to them, I mean, it was really interesting to listen to this thing that I've heard about the entire time I've been investigating, and finally being able to hear it, and it's just really, really tough to buy.
@@ -1484,6 +1496,10 @@ No, the closest we get to that is recording names. There was a case where we rec
 [01:54:17] Art Bell:  
 Wow! All right, the final one that we've got before we go to open lines again recorded at the same Mormon settlement in Utah.
 
+[01:54:27] Brendan Cook:  
+Mm-hmm.
+
+[01:54:28] Art Bell:  
 Should be. It looks like a long one, and it should be very interesting. Tell me about it, Brendan.
 
 [01:54:35] Brendan Cook:  
@@ -1955,7 +1971,7 @@ Well, I'll take it a step further. Of those that say things like "get out" or th
 Oh yeah, we were back after these clips were recorded. We were back there, what, a month later.
 
 [02:32:40] Barbara McBeath:  
-That does. I mean, it's obvious, and sometimes just like what took place here with the banging and that going on, it's obvious that something isn't happy with us being there. But you don't-
+Mm-hmm. That does. I mean, it's obvious, and sometimes just like what took place here with the banging and that going on, it's obvious that something isn't happy with us being there. But you don't-
 
 [02:33:00] Art Bell:  
 You don't take the hint.

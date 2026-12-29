@@ -2127,7 +2127,13 @@ Well, if they're good, fine. Then leave us alone is what I say. And people who g
 Absolutely.
 
 [02:03:22] David Brin:  
-So he set up an internet site saying, "Hello, aliens. This is for you. This is a discussion group. We invite you to join." Instead of having to beam the message into outer space, it simply says, "Here's a website." And he invited me to join.
+So he set up an internet site saying, "Hello, aliens."
+
+[02:03:25] Art Bell:  
+Mm-hmm.
+
+[02:03:26] David Brin:  
+"This is for you. This is a discussion group. We invite you to join." Instead of having to beam the message into outer space, it simply says, "Here's a website." And he invited me to join.
 
 [02:03:36] Art Bell:  
 Right.

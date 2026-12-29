@@ -2448,7 +2448,13 @@ I have to go. So, where is it you said you were?
 I'm in Huntington Beach.
 
 [03:18:28] Art Bell:  
-Huntington Beach. From Huntington Beach, tell everybody good night.
+Huntington Beach.
+
+[03:18:29] Caller 31 (Kathy):  
+Uh-huh.
+
+[03:18:29] Art Bell:  
+From Huntington Beach, tell everybody good night.
 
 [03:18:31] Caller 31 (Kathy):  
 Okay. Good night, Huntington Beach.

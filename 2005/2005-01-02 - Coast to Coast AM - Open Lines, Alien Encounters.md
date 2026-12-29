@@ -929,7 +929,7 @@ Very, very, very.
 Okay, we don't have a lot of time, so you got to get a bottom line for it.
 
 [01:00:04] Caller 8:  
-Okay, now what transpired after that is that he informed me that they knew that I had had contacts for a very long time in my life. Now I'm going to go beyond that, too. I'm just giving you information to verify that you're talking to someone who's actually had it. I ran for mayor of Gardena in Los Angeles in 2001, and people can look on the internet.
+Okay, now what transpired after that is that he informed me that they knew that I had had contacts for a very long time in my life. Now I'm going to go beyond that, too. I'm just giving you information to verify that you're talking to someone who's actually had it. I ran for mayor of Gardena in Los Angeles in 2001, and people can look on the internet for my name.
 
 [01:00:28] Art Bell:  
 Find out who you are by that means. Okay, so-
@@ -2096,7 +2096,7 @@ Yes, they're called Carolonians.
 Okay, but you have a very earthly asthma, so that was in an entirely different life. So you're not actually an alien being, but you're in another lifetime. And there are many, many past-life regressive people. I'm sure you've heard many of them on the program, right? Who have taken people back through one life, then through another life, and then suddenly, and it's rare, but these past-life regressionist people report that in fact it's what that man said is true-that people end up going into something that's not recognizable to the therapist, perhaps another life form altogether, and everything all of a sudden gets indigestible because you can't, you cannot understand nor put to words something that is so foreign and so, so alien. There are not words for it. West of the Rockies, you're on the air. Hello. Hello. Going once. I hear you shuffling around in there. Going twice. Are you there? Go on.
 
 [02:02:03] Caller 18 (Dale):  
-How you doing?
+Art, how you doing?
 
 [02:02:03] Art Bell:  
 Hello.
@@ -2105,7 +2105,13 @@ Hello.
 Hey, how's it going?
 
 [02:02:05] Art Bell:  
-You just barely got on the air. So what did you do? Put down the phone and walk away?
+You just barely got on the air. So what did you do?
+
+[02:02:06] Caller 18 (Dale):  
+I know. I'm sorry.
+
+[02:02:07] Art Bell:  
+Put down the phone and walk away?
 
 [02:02:09] Caller 18 (Dale):  
 Yeah, almost lost it, man. Sorry about that. Oh man.

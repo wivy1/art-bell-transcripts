@@ -898,7 +898,7 @@ Well, who knows? You may begin to see harmonics of those frequencies. In other w
 That makes sense. That's quite - that's possible. Yeah.
 
 [00:55:50] Art Bell:  
-For example, flashing lights will occasionally send people into epileptic fits, right?
+For example, flashing lights will occasionally send people into epileptic fits, right? Epileptic.
 
 [00:55:58] Claude Swanson:  
 Right. Exactly. Yeah.

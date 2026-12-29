@@ -255,7 +255,13 @@ Well, don't both ships have lights and radar and all that kind of stuff?
 Right. Exactly.
 
 [00:14:01] Art Bell:  
-So, so how could that occur? Well, you would imagine that at least one of the ships would see the lights of the other, or would detect the other with radar. I mean, ships are not small things.
+So, so how could that occur?
+
+[00:14:04] Bill Miller:  
+Well, we-
+
+[00:14:04] Art Bell:  
+I mean, you would imagine that at least one of the ships would see the lights of the other, or would detect the other with radar. I mean, ships are not small things.
 
 [00:14:13] Bill Miller:  
 Yes, exactly. They're like huge city blocks moving down a shipping channel.

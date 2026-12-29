@@ -251,7 +251,13 @@ I said, Well, it's you. And he said, Well, please, he said, if you say I'm in th
 Worth a thousand words.
 
 [00:38:48] Jaime Shandera:  
-He said, Absolutely. So I sent him the picture. Called him back. I said, You get it? Oh, absolutely. There wasn't no mistaking who that is. I said, Yes, sir. I said, Now, can you tell me what that is?
+He said, Absolutely. So I sent him the picture.
+
+[00:38:51] Art Bell:  
+Uh-huh.
+
+[00:38:51] Jaime Shandera:  
+Called him back. I said, You get it? Oh, absolutely. There wasn't no mistaking who that is. I said, Yes, sir. I said, Now, can you tell me what that is?
 
 [00:38:58] Art Bell:  
 In other words, he admitted, Yeah, sure, it's me.
@@ -278,7 +284,13 @@ All right, Jaime, hold tight. Does more of this have to unwind, or are we ready 
 We can do it and unwind it with him.
 
 [00:40:14] Art Bell:  
-All right, let's let us do that then. All right. Sure. For those of you who really want to know what happened at Roswell and did not buy what the Air Force said the other day, stay tuned. Over the next several nights, we are going to be doing things that I think will astound you. This night will be no exception. From the high desert, I'm Art Bell, and this is CBC.
+All right, let's let us do that then. All right?
+
+[00:40:17] Jaime Shandera:  
+Sure.
+
+[00:40:18] Art Bell:  
+For those of you who really want to know what happened at Roswell and did not buy what the Air Force said the other day, stay tuned. Over the next several nights, we are going to be doing things that I think will astound you. This night will be no exception. From the high desert, I'm Art Bell, and this is CBC.
 
 [00:40:42] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -764,7 +776,13 @@ Aren't you curious why some of these people who know exactly what you did and wh
 I have no knowledge of that. I don't know who, how the selection came, who invited the media that were there. I don't know what the criteria. You know, I have no knowledge.
 
 [01:29:32] Jaime Shandera:  
-Well, you know, there's another little factor that that sneaks its ugly head in here, and that is that some of the people that talked to Bond have determined, to their own guesswork and ambiguous nature of questions, that Bond actually wrote the cover story that appeared in the paper with the pictures. Ah. Now there are certain researchers that say that Bond indeed, that General Ramey said to Bond, "Oh, this is balsa wood and aluminum foil and burned rubber." Now Bond never said that, and Ramey never said that to him. That was part of the cover story that came out on the ninth.
+Well, you know, there's another little factor that that sneaks its ugly head in here, and that is that some of the people that talked to Bond have determined, to their own guesswork and ambiguous nature of questions, that Bond actually wrote the cover story that appeared in the paper with the pictures.
+
+[01:29:53] Art Bell:  
+Ah.
+
+[01:29:53] Jaime Shandera:  
+Now there are certain researchers that say that Bond indeed, that General Ramey said to Bond, "Oh, this is balsa wood and aluminum foil and burned rubber." Now Bond never said that, and Ramey never said that to him. That was part of the cover story that came out on the ninth.
 
 [01:30:09] Art Bell:  
 Yes, and just prior to the end of the hour, Doctor Johnson said that he believed that General Ramey would have resigned rather than have his picture taken with a weather balloon. Correct, Doctor?

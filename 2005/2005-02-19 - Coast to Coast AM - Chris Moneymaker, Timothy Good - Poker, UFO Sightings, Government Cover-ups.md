@@ -640,7 +640,13 @@ Well, Timothy, you mentioned gun cameras. It seems to me that through all the ye
 We do.
 
 [00:53:30] Art Bell:  
-And we do have. Yeah. How much?
+And we do have.
+
+[00:53:31] Timothy Good:  
+Yeah.
+
+[00:53:32] Art Bell:  
+How much?
 
 [00:53:33] Timothy Good:  
 We have a lot of it.

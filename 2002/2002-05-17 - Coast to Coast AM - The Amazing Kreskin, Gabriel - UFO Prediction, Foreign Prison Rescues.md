@@ -1865,7 +1865,13 @@ Let's define threat elimination.
 Okay. Threat elimination is particular individuals, may they be businessmen, or anybody of that sort of nature, who comes in contact with a threat that is provoked towards them, their family, or the property, whether it be abroad or in the domestic United States, and what you do is you map it out. You see exactly where that threat is coming from. Yes, you do your analysis of how you think it would turn out if your assistance wasn't provided, and then you try and intercept in the appropriate amount of time to produce a positive outcome.
 
 [01:41:00] Art Bell:  
-You try to intercept the execution of a threat. Is that what you're saying?
+You try to intercept the-
+
+[01:41:02] Gabriel:  
+Correct.
+
+[01:41:02] Art Bell:  
+The execution of a threat. Is that what you say?
 
 [01:41:05] Gabriel:  
 Yes. That way, you get everybody together, bang them all at once.
@@ -1874,7 +1880,13 @@ Yes. That way, you get everybody together, bang them all at once.
 So, liquidation.
 
 [01:41:14] Gabriel:  
-You could say that. I did. I spent a good portion of time just before talking with your producers in a South American country picking off rebels at a long distance, and I got paid by the rebel. Got it.
+You could say that.
+
+[01:41:15] Art Bell:  
+I did.
+
+[01:41:15] Gabriel:  
+I spent a good portion of time just before talking with your producers in a South American country picking off rebels at a long distance, and I got paid by the rebel. Got it.
 
 [01:41:32] Art Bell:  
 Wait, wait a minute! Picking off rebels at a distance?

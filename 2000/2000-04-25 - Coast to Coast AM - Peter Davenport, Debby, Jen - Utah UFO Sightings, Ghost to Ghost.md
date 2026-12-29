@@ -293,7 +293,13 @@ Oh yes, and the final set was seven, another set of seven.
 Another set of seven.
 
 [00:12:01] Jen:  
-Flying in a V. Holy smokes! And that was the end of the show.
+Flying in a V.
+
+[00:12:03] Art Bell:  
+Holy smokes!
+
+[00:12:04] Jen:  
+And that was the end of the show.
 
 [00:12:07] Debby:  
 We waited for about three minutes outside, just watching and waiting and shaking. And what do we do?
@@ -1232,7 +1238,13 @@ Like a like something coming up against the wall.
 Gotcha.
 
 [01:02:38] Caller 6 (Joanne):  
-Okay, so I'm like, this is weird. So I look around again and I look to my left and there's my oval clock on the floor. Oh. Now I had been checking this clock for the last say two hours of the movie. Now what you have to understand is my living room at the time was like 14 feet long, hardwood floors.
+Okay, so I'm like, this is weird. So I look around again and I look to my left and there's my oval clock on the floor.
+
+[01:02:47] Art Bell:  
+Oh.
+
+[01:02:47] Caller 6 (Joanne):  
+Now I had been checking this clock for the last say two hours of the movie. Now what you have to understand is my living room at the time was like 14 feet long, hardwood floors.
 
 [01:02:59] Art Bell:  
 Right.
@@ -1448,7 +1460,13 @@ I screamed, and it wasn't like a girl scream. I yelled Angie, and I guess a minu
 We're coming up on a break here.
 
 [01:17:03] Caller 8:  
-Okay, I'm going to finish it then. Well, what happened was we ended up finding out that there was a possibility that John might have done something. The police had been investigating him, and we didn't know it. They didn't tell us it was secret. And what happened was he got killed in an accident. He drove into the fog and he ended up running into a truck head on and died. The day that we got a call saying that he had died that morning, everything stopped. I've got you. And I believe that she was telling me that John killed her.
+Okay, I'm going to finish it then. Well, what happened was we ended up finding out that there was a possibility that John might have done something. The police had been investigating him, and we didn't know it. They didn't tell us it was secret. And what happened was he got killed in an accident. He drove into the fog and he ended up running into a truck head on and died. The day that we got a call saying that he had died that morning, everything stopped.
+
+[01:17:29] Art Bell:  
+I've got you.
+
+[01:17:30] Caller 8:  
+And I believe that she was telling me that John killed her.
 
 [01:17:35] Art Bell:  
 I've got you. Thanks for the call, sir.
@@ -2162,7 +2180,13 @@ An arm.
 Oh God, this is like the hand.
 
 [01:51:40] Caller 13 (Stephen):  
-Like, it's not floating in midair, but like reaching around the door. Oh. We all back up against the opposite wall.
+Like, it's not floating in midair, but like reaching around the door.
+
+[01:51:44] Art Bell:  
+Oh.
+
+[01:51:44] Caller 13 (Stephen):  
+And so, we all back up against the opposite wall.
 
 [01:51:47] Art Bell:  
 At least.
@@ -2639,7 +2663,13 @@ He's checking the proximity switches down in between the tracks, and he looked u
 Really?
 
 [02:23:35] Caller 18 (Travis):  
-Yeah. And then, I guess he, the electrician, ran, and nobody's ever seen him physically, but there's been a few of us who have seen, like, the glow of a cigarette out on the track area. Yeah. And he was very well known for chain smoking.
+Yeah. And then, I guess he, the electrician, ran, and nobody's ever seen him physically, but there's been a few of us who have seen, like, the glow of a cigarette out on the track area.
+
+[02:23:47] Art Bell:  
+Yeah.
+
+[02:23:48] Caller 18 (Travis):  
+And he was very well known for chain smoking.
 
 [02:23:52] Art Bell:  
 Good to go, huh?
@@ -2996,7 +3026,13 @@ Oh, and this is four and a half stories up, and I was on the like literally almo
 Well, you must really like your job.
 
 [02:50:37] Caller 22 (Trevor):  
-That's oh, I do. I've been here for three years. The one in the cafe, I asked her what her name was one day, just on a Ouija board, and she spelled it out for me. I couldn't pronounce it, and she got mad at me, and the vacuum cleaner quit working for three days. Works in every other room except for the vacuum cleaner, except for in the cafe. Yeah. So I just call her G from now on, and I said if you want me to call you anything, I'm just calling you G, and that's it, 'cause I can't pronounce what you spelt out.
+That's oh, I do. I've been here for three years. The one in the cafe, I asked her what her name was one day, just on a Ouija board, and she spelled it out for me. I couldn't pronounce it, and she got mad at me, and the vacuum cleaner quit working for three days. Works in every other room except for the vacuum cleaner, except for in the cafe.
+
+[02:50:54] Art Bell:  
+Yeah.
+
+[02:50:55] Caller 22 (Trevor):  
+So I just call her G from now on, and I said if you want me to call you anything, I'm just calling you G, and that's it, 'cause I can't pronounce what you spelt out.
 
 [02:51:02] Art Bell:  
 Well,

@@ -1668,7 +1668,13 @@ Right.
 So how do you discipline yourself mentally to begin to listen to this?
 
 [01:42:07] Garland Landrith:  
-Brilliant question. That is the what is it the eighty what is it $64,000 question. Yeah. I think the only way that you can do this, because I think that there's a part of the brain, what I call the well actually not what I call but I mean what you know what is termed a reptilian part of the brain. And this is a protection mechanism that is built into our brains. In other words, our brains are wired for protection. But unfortunately, the brains by protecting ourselves also tend to close off these the ability to experience these things that we've been talking about. So the trick is to rewire the brain, change the way the brain actually perceives things, which gets us back again to the pure consciousness idea we talked about in the first hour. And because if you look about it, you think about it, you know, there's some commonalities with the mystical experience or the experience that we've been talking about, and that's that that the person isn't aware to become aware. You have to be open. You have to open up, and this process of opening up sometimes is very difficult for people to do. So they have to be able to have the mind quiet, and that shuts down those defensive mechanisms that are innate inside of us.
+Brilliant question. That is the what is it the eighty what is it $64,000 question.
+
+[01:42:12] Art Bell:  
+Yeah.
+
+[01:42:13] Garland Landrith:  
+I think the only way that you can do this, because I think that there's a part of the brain, what I call the well actually not what I call but I mean what you know what is termed a reptilian part of the brain. And this is a protection mechanism that is built into our brains. In other words, our brains are wired for protection. But unfortunately, the brains by protecting ourselves also tend to close off these the ability to experience these things that we've been talking about. So the trick is to rewire the brain, change the way the brain actually perceives things, which gets us back again to the pure consciousness idea we talked about in the first hour. And because if you look about it, you think about it, you know, there's some commonalities with the mystical experience or the experience that we've been talking about, and that's that that the person isn't aware to become aware. You have to be open. You have to open up, and this process of opening up sometimes is very difficult for people to do. So they have to be able to have the mind quiet, and that shuts down those defensive mechanisms that are innate inside of us.
 
 [01:43:25] Art Bell:  
 And we live in a world today where that's not so easy to do. I mean, there's input from everything. Cell phones ring, computers go off, a gazillion different things occur to us. Noise level is very high indeed. So, how do you get the noise level down to the point where you can see the little spike that you're looking for that means something to you?
@@ -1925,11 +1931,17 @@ Right.
 [01:57:30] Art Bell:  
 At an incredibly higher rate. Now, all of this has deep and important meaning. I mean, taken together,
 
-[01:57:37] Garland Landrith:  
-Huge.
+[01:57:36] Garland Landrith:  
+Huge. Huge, huge meaning.
 
 [01:57:37] Art Bell:  
-Huge, yeah, huge. That's right. And so, where is the media now? Scientists have begun to embrace this information to some degree, but it really should be more in front of the public right now, so that there's more done with it.
+Huge, yeah, huge.
+
+[01:57:38] Garland Landrith:  
+Beautifully put.
+
+[01:57:39] Art Bell:  
+That's right. And so, where is the media now? Scientists have begun to embrace this information to some degree, but it really should be more in front of the public right now, so that there's more done with it.
 
 [01:57:54] Garland Landrith:  
 I think the thing that I want, the reason I wanted to come on your show, was to really, really hit people with some of these research studies and show them how powerful these research studies are. Because I really want people to know that by thinking that we can make a difference in this world, I think if this world has gotten so destructive, and I think you pointed that out in your book really eloquently, but in terms of nature, but I think we have a severe crisis coming on to our own self. We're creating with all this negativity.
@@ -2253,7 +2265,13 @@ And then it also works on the quantum level too. Back to the first question that
 That's brilliant. That's exactly what quantum physicists would say. And that's what I would you know concur completely with. What's going on with the mind? We are putting out in a sense. We are creating in a very real sense whether we like it or not. And I think this is another answer to the question, Art, because we're always creating anyway. We're already putting these thoughts out. In a sense, we're already doing what you were doing on the show, but we're doing it in a negative way. You see what I'm saying?
 
 [02:24:44] Art Bell:  
-Yes, but it seems to me that the number of people who are getting together, even by the thousands, and reducing crime rates, or causing fewer automobile accidents, or whatever other good they appear to be accomplishing, are rather outnumbered. That's true. By the number of people right now who are thinking that the environment is degrading at a remarkably fast clip, oceans are melting, ice is melting and becoming oceans in the north part of the world. The south part of the world is melting and calving, and the weather is changing rapidly. And a lot of people believe this. More and more people believe this.
+Yes, but it seems to me that the number of people who are getting together, even by the thousands, and reducing crime rates, or causing fewer automobile accidents, or whatever other good they appear to be accomplishing, are rather outnumbered.
+
+[02:25:02] Garland Landrith:  
+That's true.
+
+[02:25:03] Art Bell:  
+By the number of people right now who are thinking that the environment is degrading at a remarkably fast clip, oceans are melting, ice is melting and becoming oceans in the north part of the world. The south part of the world is melting and calving, and the weather is changing rapidly. And a lot of people believe this. More and more people believe this.
 
 [02:25:29] Garland Landrith:  
 I think, thanks to you and your show, I really do. I think you have changed to help change the collective consciousness. I really do.

@@ -1073,7 +1073,7 @@ Yes.
 I do have to comment because I am a former resident of Las Vegas, and I was actually in contact with some people down there, and we're having more than one affirmation as to something strange. And secondly, to you, Art, if you actually leave the office today and get out into the open desert, you might find that glow you're looking for.
 
 [01:35:34] Art Bell:  
-Right. Do you have a question for my guest?
+Might. Do you have a question for my guest?
 
 [01:35:36] Caller 2 (Eric):  
 Yes, I do. Absolutely. Doctor Richard, I have a question regarding this. First of all, the Sphinx and the predating of Old Kingdom Egypt. Frankly, funny thing is, is that you had an earlier caller, which, Art, I think is a very good colleague of yours, Richard C. Hoagland, that made quite a few references to backdating Old Kingdom Egypt and the Sphinx as well to prior to the flood, which was according to carbon dating, which carbon dating is not really a good theory for basis of anything anymore. But quite frankly, that the erosion of the Sphinx had to have come from water that had settled within the region that couldn't happen anywhere before the flood, which would make the Sphinx far more backdated than 3000 BC.

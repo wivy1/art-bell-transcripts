@@ -360,10 +360,10 @@ Yes.
 Oh my God. Okay. Art, I'd like to ask you about your grand experiment from a few months ago. Remember where you're trying to get the aliens to?
 
 [00:29:54] Art Bell:  
-There were two of them, sir. We did it
+There were two of them, sir. We did it twice.
 
 [00:29:56] Caller 4:  
-Twice. I know. I know you were trying to communicate telepathically with the aliens.
+I know. I know you were trying to communicate telepathically with the aliens.
 
 [00:30:02] Art Bell:  
 And after both experiments, something occurred.
@@ -534,7 +534,13 @@ Yeah, David John Oates. That's right.
 He's not the Hall and Oates guy, is he?
 
 [00:36:50] Art Bell:  
-Oh no, it's no, not no, no, no. We what we hear. What is the job of a man in black? We hear they are here to retrieve. Yes. Alien artifacts, any evidence?
+Oh no, it's no, not no, no, no. We what we hear. What is the job of a man in black? We hear they are here to retrieve
+
+[00:37:02] Caller 5:  
+Yes.
+
+[00:37:02] Art Bell:  
+alien artifacts, any evidence?
 
 [00:37:04] Caller 5:  
 Okay. First of all, the man in black. Why are they here? The their main thing is is that that thing that crashed in Roswell in 1947.

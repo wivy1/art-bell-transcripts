@@ -594,7 +594,13 @@ Well, I had a recent experience, and I was just wondering how familiar this is. 
 Mm-hmm.
 
 [00:50:57] Caller 1:  
-And I opened my eyes or tried to open my eyes, and my vision started to just kind of blur, and then my hearing went out, and I was completely paralyzed. And all I really do remember seeing is something kind of dark, and not too huge, but kind of large. And then I remember trying to yell or scream for my fiance, and all I remember being able to do is kind of mumble and groan a little bit. And then not too long after that, he was shaking me, trying to as if he was trying to wake me up.
+And I opened my eyes or tried to open my eyes, and my vision started to just kind of blur, and then my hearing went out, and I was completely paralyzed. And all I really do remember seeing is something kind of dark, and not too huge, but kind of large.
+
+[00:51:16] Budd Hopkins:  
+Mm-hmm.
+
+[00:51:17] Caller 1:  
+And then I remember trying to yell or scream for my fiance, and all I remember being able to do is kind of mumble and groan a little bit. And then not too long after that, he was shaking me, trying to as if he was trying to wake me up.
 
 [00:51:34] Budd Hopkins:  
 Mm-hmm.
@@ -792,8 +798,8 @@ The news would be if you can say officially that this is some kind of government
 [01:02:09] Caller 4:  
 There is a point in the future where mankind learns to travel in time.
 
-[01:02:14] Budd Hopkins:  
-Well, that
+[01:02:13] Budd Hopkins:  
+Mm-hmm. Well, that
 
 [01:02:15] Caller 4:  
 And it's less than 200 years.
@@ -1029,7 +1035,13 @@ All right, thank you. And of course there is. I'll answer the second question. D
 [01:12:54] Budd Hopkins:  
 Yeah. Well, again, as I try to explain, we have a basic need to kind of shove the whole alien phenomenon, abduction phenomenon, UFO phenomenon into the idea of gods or devils. And I do not connect this with any kind of theological beings, demons. Just as I don't connect it with theological beings, angels. I think that this is a very distinct phenomenon.
 
-Now, I'm not going to say that I don't believe that there are necessarily gods and devils in the real world. I don't want to get into a theological hassle here. We'll get a million calls from people consigning me to hell for my opinion. So I will stay away from that. But I definitely feel that this is its own business. It is not connected with demons. There are very, very possible mistaking identity situations where people feel the child is possessed of a devil or whatnot, who is having abduction experiences, and it might be kind of hard for some people to tell.
+Now, I'm not going to say that I don't believe that there are necessarily gods and devils in the real world. I don't want to get into a theological hassle here. We'll get a million calls from people consigning me to hell for my opinion. So I will
+
+[01:13:34] Art Bell:  
+All right.
+
+[01:13:34] Budd Hopkins:  
+stay away from that. But I definitely feel that this is its own business. It is not connected with demons. There are very, very possible mistaking identity situations where people feel the child is possessed of a devil or whatnot, who is having abduction experiences, and it might be kind of hard for some people to tell.
 
 I had a case where a woman here in New York, her parents were rather not very well educated, first generation Italian family, and they used to bring in the priest every now and then with holy water to bless the apartment because these strange little men with big black eyes were coming through the walls.
 
@@ -1072,7 +1084,13 @@ Yes, sir.
 Yes. How many of these abduction cases were preceded by a red light, a ball of red light coming through the wall, first, like a probe?
 
 [01:16:01] Budd Hopkins:  
-Well, many, many people who have had abduction experiences at one point or another have noticed unusual lights or balls of light in the room with them, coming through the wall, coming down the hall, whatnot. Often, people describe these lights as acting as if they're intelligent, as if they're looking at you. I'm curious about, since you raised the question, that you must have had an experience along these lines.
+Well, many, many people who have had abduction experiences at one point or another have noticed unusual lights or balls of light in the room with them, coming through the wall, coming down the hall, whatnot. Often, people describe these lights as acting as if they're intelligent, as if they're looking at you.
+
+[01:16:16] Caller 8 (Simon):  
+That's right.
+
+[01:16:16] Budd Hopkins:  
+I'm curious about, since you raised the question, that you must have had an experience along these lines.
 
 [01:16:22] Caller 8 (Simon):  
 Yes, sir. More, much like the young, the one the young lady related about 15 minutes ago, where she was paralyzed.

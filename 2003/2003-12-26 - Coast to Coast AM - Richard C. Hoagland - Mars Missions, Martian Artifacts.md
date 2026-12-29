@@ -2444,7 +2444,13 @@ Yes.
 Well, here's something. Here's something that might be kind of interesting to think about. These Nephilim, if they are spiritual creatures, and if they've come here through some kind of a porthole, when they enter into our existence, there's still laws of physics and laws of science that they have to comply with. So they have to take on a body or you know or they have to actually take some kind of craft to fly in because they can't just float through the air. So there's certain laws of physics that they have to comply with. So when they come to Earth, they have they come in crafts, and they actually have physical type bodies that they're able to interact with human beings and create the secondary race of people that's called the Nephilim.
 
 [02:19:01] Richard C. Hoagland:  
-You need to really see what David Flynn said in Wisconsin because it's exactly up you know that plus his book Flynn has a very excellent book out where he goes literally chapter and verse through all the textual references that refer back to Cydonia, including those in the Bible. I mean this. All right, we've had two callers so far who say they're Christians, right, Art? Both of them appear to be open minded and want to know, which is where I'm coming from. I want to know.
+You need to really see what David Flynn said in Wisconsin because it's exactly up you know that plus his book Flynn has a very excellent book out where he goes literally chapter and verse through all the textual references that refer back to Cydonia, including those in the Bible. I mean this. All right, we've had two callers so far who say they're Christians, right, Art?
+
+[02:19:24] Art Bell:  
+Mm-hmm. Fundamentalists at-
+
+[02:19:25] Richard C. Hoagland:  
+Both of them appear to be open minded and want to know, which is where I'm coming from. I want to know.
 
 [02:19:32] Art Bell:  
 Well, yes, but when you directly ask them, for example, would it upset you to know that we are Martians? Then the line is drawn.
@@ -2579,7 +2585,13 @@ It's right there on the maps.
 Sure, that'd be wild, but that's a great big if. And you had a big question.
 
 [02:24:55] Caller 4:  
-Yeah, right. And may I also say that I think that we could say that that if we really have been visited by aliens, that the big guys might be cloned drones, and the greys might be android robots created by the original inhabitants of Mars. And maybe what they're doing, if the cattle mutilations and the various you know samples that are taken and the abductions and whatever are true, maybe they're trying to recreate their original masters.
+Yeah, right. And may I also say that I think that we could say that that if we really have been visited by aliens, that the big guys might be cloned drones, and the greys might be android robots
+
+[02:25:13] Art Bell:  
+All right.
+
+[02:25:13] Caller 4:  
+created by the original inhabitants of Mars. And maybe what they're doing, if the cattle mutilations and the various you know samples that are taken and the abductions and whatever are true, maybe they're trying to recreate their original masters.
 
 [02:25:30] Art Bell:  
 All right. Well, let's hold it there and let's ask Richard about contemporary ufology, crop circles, animal mutilations, the kinds of things she just talked about. The larger aliens, and then the manufactured greys. That's a popular theory, Richard. I mean, how do you handle all of that? Might as well say.
@@ -3131,10 +3143,10 @@ I'd like to get Dr. Hugh Ross on the air on the program, along with you.
 Sure.
 
 [02:50:04] Art Bell:  
-And just like let the two of you go at it for a while.
+And just like let the two of you go at it for a while. And-
 
 [02:50:08] Richard C. Hoagland:  
-That would be fun.
+That would, that would be fun.
 
 [02:50:10] Art Bell:  
 Good. All right, then I'll look forward to that. In the meantime, the tapes are available, and as always, I want to thank you for being here. It has been a pleasure, Richard.
