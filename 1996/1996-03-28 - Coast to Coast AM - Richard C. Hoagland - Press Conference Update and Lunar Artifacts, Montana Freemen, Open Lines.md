@@ -2280,7 +2280,13 @@ Oh, I have something that might support that.
 Okay.
 
 [02:35:04] Caller 20 (Rio):  
-Let me see. In '87, not '89. Yes. Newsweek, a Newsweek article called. Excuse me, I'm a little nervous here. Called “In Search of Eve.” Have you seen that?
+Let me see. In '87, not '89.
+
+[02:35:08] Art Bell:  
+Yes.
+
+[02:35:10] Caller 20 (Rio):  
+Newsweek, a Newsweek article called. Excuse me, I'm a little nervous here. Called “In Search of Eve.” Have you seen that?
 
 [02:35:19] Art Bell:  
 Not yet. Sounds interesting.

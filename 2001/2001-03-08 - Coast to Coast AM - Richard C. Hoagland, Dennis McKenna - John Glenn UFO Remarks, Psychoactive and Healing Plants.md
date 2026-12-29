@@ -2543,19 +2543,25 @@ Yeah.
 Really, as sort of a final,
 
 [03:31:02] Caller 23 (Kevin):  
-Yeah, a-
+Yeah.
 
 [03:31:03] Art Bell:  
-Final thing.
+A final thing?
 
 [03:31:03] Caller 23 (Kevin):  
 Yeah, that'd be great.
 
 [03:31:05] Art Bell:  
-I can do that. Yeah. That it?
+I can, I can do that.
+
+[03:31:07] Caller 23 (Kevin):  
+Yeah.
+
+[03:31:09] Art Bell:  
+That it?
 
 [03:31:09] Caller 23 (Kevin):  
-Basically it.
+Basically it. Yeah.
 
 [03:31:10] Art Bell:  
 All right. All right. Thank you very much for the suggestion. Whoops, first-time caller line. You're on the air. Hello.

@@ -1100,7 +1100,13 @@ And my question is, I've come down with Crohn's disease.
 Crohn's disease.
 
 [01:47:41] Caller 3:  
-Yes, and Doctor Horowitz, I'm sure, is familiar with it. Yes. And the problem I'm concerned with, what my doctor actually told me that we shouldn't give our daughter any shots at all under any circumstances.
+Yes, and Doctor Horowitz, I'm sure, is familiar with it.
+
+[01:47:44] Leonard Horowitz:  
+Yes.
+
+[01:47:45] Caller 3:  
+And the problem I'm concerned with, what my doctor actually told me that we shouldn't give our daughter any shots at all under any circumstances.
 
 [01:47:53] Leonard Horowitz:  
 Smart doctor.
@@ -1202,7 +1208,19 @@ No, it's basically a cofactor. It's an immune suppression. What is a fraud is th
 Isn't Dr. Gallo the man who actually? There's a fight over who isolated the AIDS virus, and it wasn't Dr. Gallo involved with that? It was French.
 
 [01:53:52] Leonard Horowitz:  
-Yes, exactly. With Luc Montagnier from France, right? In 1984, allegedly Dr. Gallo discovered the AIDS virus.
+Yes.
+
+[01:53:52] Art Bell:  
+You know.
+
+[01:53:52] Leonard Horowitz:  
+Exactly. With Luc Montagnier from France.
+
+[01:53:55] Art Bell:  
+Right.
+
+[01:53:56] Leonard Horowitz:  
+In 1984, allegedly Dr. Gallo discovered the AIDS virus.
 
 [01:53:59] Art Bell:  
 Yes, yes.
@@ -1247,7 +1265,16 @@ Yes, Deborah.
 This is a great show. I hope the light is coming on for a lot of people. I am. I believe everything the doctor's saying. I mean, all of it. I've always suspected it. I'm a full-time dissenter. It's somebody's got to do it. I'd love to be able to help.
 
 [01:56:07] Art Bell:  
-Oh well, there's a pretty good question, as in, what can people do? Yeah. I mean, let's even get it down to a personal level, Doctor. What can people do to prevent? If let's say they believe you, and this lady obviously did, right down the line, what can they do to prevent what's coming? Because the average person probably isn't going to stop what's coming. So how do you defend against it?
+Oh well, there's a pretty good question, as in, what can people do?
+
+[01:56:11] Caller 4 (Deborah):  
+Yeah.
+
+[01:56:11] Leonard Horowitz:  
+Well-
+
+[01:56:11] Art Bell:  
+I mean, let's even get it down to a personal level, Doctor. What can people do to prevent? If let's say they believe you, and this lady obviously did, right down the line, what can they do to prevent what's coming? Because the average person probably isn't going to stop what's coming. So how do you defend against it?
 
 [01:56:29] Leonard Horowitz:  
 Well, we publish this material on `healingcelebrations.com`. First of all, you want to take right now five physical steps to prepare your body to defend itself against these types of plagues.

@@ -531,7 +531,13 @@ No, I'm talking about the local people, the food supplies of the local people th
 Okay, but let me back up again. You seemed to be suggesting when you made the original statement that weather, other than logistically and for battlefield planning, that weather actually has an effect on war or is a causative factor for war.
 
 [01:10:41] Micheal Sunanda:  
-Multiple causes. Multiple causes. And I, I don't believe in the one cause theory and thinking ever. I believe it's always multiple causes. So weather is one factor. In, but Mr. Fuller, who was my first teacher in the, and he learned about the World War game room, which they would put, you know, they call it the wall, the war board on the wall, this giant, huge, a map that's you know 50 feet across of war. Yes. And now the terrain is another thing. The water flow. This is all very permaculture, also like how you build a sustainable culture? That where the water flows, how deep it flows, how pure it is. If, if, for example, if you were doing an attack, you could you wanted to cut off the water supply for the enemy. You wouldn't have to even attack the enemy; you could just cut off their water supply. When they used to attack castles, that's what they would do: they would cut off their water supply. The water, the water, the air, the fire, and the earth, which are the four primal elements, are essential for life processes for everyone.
+Multiple causes. Multiple causes. And I, I don't believe in the one cause theory and thinking ever. I believe it's always multiple causes. So weather is one factor. In, but Mr. Fuller, who was my first teacher in the, and he learned about the World War game room, which they would put, you know, they call it the wall, the war board on the wall, this giant, huge, a map that's you know 50 feet across of war.
+
+[01:11:09] Art Bell:  
+Yes.
+
+[01:11:10] Micheal Sunanda:  
+And now the terrain is another thing. The water flow. This is all very permaculture, also like how you build a sustainable culture? That where the water flows, how deep it flows, how pure it is. If, if, for example, if you were doing an attack, you could you wanted to cut off the water supply for the enemy. You wouldn't have to even attack the enemy; you could just cut off their water supply. When they used to attack castles, that's what they would do: they would cut off their water supply. The water, the water, the air, the fire, and the earth, which are the four primal elements, are essential for life processes for everyone.
 
 [01:11:42] Art Bell:  
 Well, I think it was the army that said they would control the weather within another 50 years or something like that.

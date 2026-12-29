@@ -2343,7 +2343,13 @@ He was very matter-of-fact, very confident. It seemed to me, not cocky, but very
 Okay. Well, I don't change what I said. I his words were okay, but I'm sorry. I wish I could, you know, put my thumb on it for you.
 
 [02:05:55] Caller 30:  
-The other thing, because you're going to have this gentleman on at the bottom of the hour. I was listening to a program, in fact, on, on the... on your affiliate here in Dallas. They had on a scientist named Richard Berendzen. I don't know if you've heard of him. He's a very noted... well, he's an astronomer and a very noted one, as a matter of fact. Yes. Someone called in about the Roswell issue.
+The other thing, because you're going to have this gentleman on at the bottom of the hour. I was listening to a program, in fact, on, on the... on your affiliate here in Dallas. They had on a scientist named Richard Berendzen. I don't know if you've heard of him. He's a very noted... well, he's an astronomer and a very noted one, as a matter of fact.
+
+[02:06:18] Art Bell:  
+Yes.
+
+[02:06:18] Caller 30:  
+And someone called in about the Roswell issue.
 
 [02:06:20] Art Bell:  
 Yes.
@@ -2633,7 +2639,19 @@ You know, there was the thing. The things about this film that seems to have bot
 I wonder why.
 
 [02:27:44] Ray Santilli:  
-God knows. The other reason is that you know these creatures are quite muscly, and you know people have got this perceived idea of what an ET or an alien should look like, and you know this doesn't comply. Yes. And not only that, all the creatures that were recovered were female. You know, they were as I said before, they were quite muscly, and you know it's just a it's a it's a strange curiosity. I mean, that's the only way you can really describe the film.
+God knows. The other reason is that you know these creatures are quite muscly, and you know people have got this perceived idea of what an ET or an alien should look like.
+
+[02:27:55] Art Bell:  
+Yes.
+
+[02:27:55] Ray Santilli:  
+And you know this doesn't comply.
+
+[02:27:57] Art Bell:  
+Yes.
+
+[02:27:57] Ray Santilli:  
+And not only that, all the creatures that were recovered were female. You know, they were as I said before, they were quite muscly, and you know it's just a it's a it's a strange curiosity. I mean, that's the only way you can really describe the film.
 
 [02:28:11] Art Bell:  
 Well, let me tell you this, Ray, and maybe it hit you the same way. I guess you have not been you're not a ufologist. You've not been following this kind of thing at all.
@@ -3393,7 +3411,13 @@ Well, you know the one that I really liked, and I felt like such an idiot for fa
 Yeah.
 
 [03:00:20] Caller 43 (Danny):  
-When I first saw that, I was like, wow, this is great. Yeah. And then I think I read on the internet on one of the Art Bell pages somebody who left a message saying, you know, hey, you know, hate to burst your bubble, this is actually a devilfish. I got one just like it. I was like, oh, I can't believe I fell for that.
+When I first saw that, I was like, wow, this is great.
+
+[03:00:24] Art Bell:  
+Yeah.
+
+[03:00:24] Caller 43 (Danny):  
+And then I think I read on the internet on one of the Art Bell pages somebody who left a message saying, you know, hey, you know, hate to burst your bubble, this is actually a devilfish. I got one just like it. I was like, oh, I can't believe I fell for that.
 
 [03:00:36] Art Bell:  
 Well, there you are. That's, I think, that's what convinced me on these, and I'm pretty convinced. I'm, it's that this met my personal expectation of what an alien really might look like, more so than the little grays or all the traditional explanations what aliens look like. I think that's why I'm interested.

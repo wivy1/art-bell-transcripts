@@ -653,7 +653,13 @@ Yep.
 Oh, you did. Good. Then you heard this a terrifying account of some evil spirit tugging at her to the point where she had scratches on her legs, right? And she is being pursued and has been pursued by this thing for years now. You believe that?
 
 [00:35:09] Wayne Green:  
-I think you did right to tell her to go to an exorcist. Yep. Because that may be some part of her that's doing that.
+I think you did right to tell her to go to an exorcist.
+
+[00:35:12] Art Bell:  
+Yep.
+
+[00:35:13] Wayne Green:  
+Because that may be some part of her that's doing that.
 
 [00:35:19] Art Bell:  
 It may be. It may have been her daughter, as I suggested. But so, so then you believe there are evil entities, there are good entities, or angels, or guides, or whatever you want to call them.
@@ -920,7 +926,13 @@ Thank you.
 All right, take care. I still don't know that I do, but that is an astounding thing. So they did bring back 800 pounds of rocks. No doubt about that. I guess holy mackerel, Wayne. Could we really have? I mean, if we didn't go to the moon, then everything we know is a damn lie.
 
 [00:44:49] Wayne Green:  
-Could we really hide the UFOs and the ETs? Of course not. It'd be impossible, right? You know, they're still denying.
+Could we really hide the UFOs and the ETs? Of course not. It'd be impossible, right?
+
+[00:44:57] Art Bell:  
+You know-
+
+[00:44:58] Wayne Green:  
+And yet they're still denying it.
 
 [00:44:59] Art Bell:  
 I don't want Yeah, but I don't want to couple them. Yes,
@@ -1449,7 +1461,13 @@ I don't refuse to research anything, and I'm open-minded to everything. But I do
 Well, maybe we better not try to get that information to you. I don't believe that anybody can read René's book, NASA Mooned America, without being convinced. I have been in touch with over 500 people that have read the book. I've never heard from any of them that they weren't convinced.
 
 [01:09:52] Art Bell:  
-You want to hear something cool? You wrote about computers early on. I have a serious love-hate relationship with computers. I just have. Who doesn't? Yeah, that's right. So this is going to warm the heart of just about everybody out there. It seems that right in the middle of a computer expo, demonstrating Windows 98 to the public, Bill Gates' computer crashed. It seems one of his cohorts tried to plug a scanner into his unit. Poetic justice, says Tom from Michigan, and boy, do I agree, Tom! I only wish I could have been there to watch Bill Gates' face as this sucker went down.
+You want to hear something cool? You wrote about computers early on. I have a serious love-hate relationship with computers. I just have.
+
+[01:10:01] Wayne Green:  
+Who doesn't?
+
+[01:10:02] Art Bell:  
+Yeah, that's right. So this is going to warm the heart of just about everybody out there. It seems that right in the middle of a computer expo, demonstrating Windows 98 to the public, Bill Gates' computer crashed. It seems one of his cohorts tried to plug a scanner into his unit. Poetic justice, says Tom from Michigan, and boy, do I agree, Tom! I only wish I could have been there to watch Bill Gates' face as this sucker went down.
 
 [01:10:37] Wayne Green:  
 Well, of course, I've known Bill right from the very first days that he got involved with all of this.
@@ -2034,7 +2052,19 @@ That's right. Now when I was when I first got involved in amateur radio, one of 
 Yeah, me too.
 
 [01:33:59] Wayne Green:  
-And there in the newspaper in the Brooklyn Eagle was Wayne Green worked all states, and the ARRL sent in the information to the newspaper, and they published it. Yeah. And they used to do that back in the 1930s. They haven't done that in years. Well, in decades.
+And there in the newspaper in the Brooklyn Eagle was Wayne Green worked all states, and the ARRL sent in the information to the newspaper, and they published it.
+
+[01:34:09] Art Bell:  
+Yeah.
+
+[01:34:10] Wayne Green:  
+And they used to do that back in the 1930s. They haven't done that in years.
+
+[01:34:16] Art Bell:  
+Well-
+
+[01:34:17] Wayne Green:  
+In decades.
 
 [01:34:18] Art Bell:  
 It's pretty sad, isn't it?
@@ -3324,7 +3354,13 @@ Yeah, Wayne. Thirty-six. One thing I want to call about the moon thing, really, 
 Well, there may be some people with entrepreneurial spirit that are listening.
 
 [02:31:55] Caller 10 (John):  
-I hope so. I mean, all we need really is a manufacturer's literature, you know, from all the different manufacturers. But getting to the moon thing, and I have I'm going to have to go over it again. I've got a videotape I made way back on an Ampex one-inch machine as it happened, unedited. But what's bothered me that we just now found out there's ice on the moon. That's true. Now wait a minute. We had three more flights we had scheduled, never went, and we they more or less told us, well, we know everything about the moon. It's no bother. Why should we go back?
+I hope so. I mean, all we need really is a manufacturer's literature, you know, from all the different manufacturers. But getting to the moon thing, and I have I'm going to have to go over it again. I've got a videotape I made way back on an Ampex one-inch machine as it happened, unedited. But what's bothered me is that we just now found out there's ice on the moon.
+
+[02:32:19] Art Bell:  
+That's true.
+
+[02:32:19] Caller 10 (John):  
+Now wait a minute. We had three more flights we had scheduled, never went, and we they more or less told us, well, we know everything about the moon. It's no bother. Why should we go back?
 
 [02:32:29] Art Bell:  
 That's true statement.

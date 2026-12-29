@@ -164,7 +164,13 @@ Hi, Art.
 Hello.
 
 [00:29:56] Caller 3 (Douglas):  
-This is Douglas calling from Cedar Rapids, Iowa. Yes. WMT 600.
+This is Douglas calling from Cedar Rapids, Iowa.
+
+[00:30:00] Art Bell:  
+Yes.
+
+[00:30:00] Caller 3 (Douglas):  
+WMT 600.
 
 [00:30:01] Art Bell:  
 Yes, sir.
@@ -449,7 +455,13 @@ Many of my audience, this audience, will remember the incredible audio we had of
 Yeah.
 
 [00:53:17] Art Bell:  
-That was Kenny. Remember, folks? Yes. And what's going on?
+That was Kenny. Remember, folks?
+
+[00:53:18] Peter Davenport:  
+Yeah.
+
+[00:53:19] Art Bell:  
+Yes. And what's going on?
 
 [00:53:21] Peter Davenport:  
 Trumbull County, and he's having a really hard time. And I just wanted to start off this program, Art, by letting him know that he's in our heart and our prayers tonight, and we wish him the best. We hope he can get through this and continue his work. But I just thought it would be appropriate to say a few words and wish him the best tonight.

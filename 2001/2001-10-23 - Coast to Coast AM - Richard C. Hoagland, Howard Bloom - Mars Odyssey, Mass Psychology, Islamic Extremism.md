@@ -830,13 +830,13 @@ They're manipulating to the best of their ability. But right now we're up agains
 Yeah, they beat the hell out of each other.
 
 [01:05:04] Howard Bloom:  
-Well, first they walk in parallel up against each other to see which one is the biggest, which has the most powerful muscles, and which-and this is the most important thing, which has the greatest determination? And if one of those elk realizes, oh my... you know, I'm up against it, there's no way I'm going to win against this guy. They never get down to the war line these days. Yeah, Harry over there has big ones. Yeah, well, that small elk walks into the smaller elk, walks away. We're in a war of determination. Again, the sum of it in large, we're in a war
+Well, first they walk in parallel up against each other to see which one is the biggest, which has the most powerful muscles, and which-and this is the most important thing, which has the greatest determination? And if one of those elk realizes, oh my God, I'm up against- you know, I'm up against it, there's no way I'm going to win against this guy. They never get down to the horn-locking phase.
 
-[01:05:31] Art Bell:  
-Of massive fighting.
+[01:05:32] Art Bell:  
+Yeah. Harry- Harry over there has big ones.
 
-[01:05:32] Howard Bloom:  
-We're in a war of massive emotion. I was sitting with a military strategist a week ago. He was an expert in Afghanistan. He spent the last 10 years in Afghanistan as the second in command of the demining operation that the UN runs in Afghanistan. And he was-he basically has been taught to think. He's been taught at West Point. He's a West Point graduate, and extraordinary mind. His name is Richard Kidd. And Richard, you could feel, had been trained in thinking about things in terms of terrain and thinking about things in terms of territory. Well, the territory we're fighting for is the territory of mind space. Yes, territory of attention space.
+[01:05:35] Howard Bloom:  
+Yes. Well, that small elk walks- the smaller elk walks away. We're in a war of determination against Osama bin Laden. We're in a war of the mass psyche. We're in a war of mass emotion. I was sitting with a military strategist a week ago. He was an expert in Afghanistan. He spent the last 10 years in Afghanistan as the second in command of the demining operation that the UN runs in Afghanistan. And he was-he basically has been taught to think. He's been taught at West Point. He's a West Point graduate, and extraordinary mind. His name is Richard Kidd. And Richard, you could feel, had been trained in thinking about things in terms of terrain and thinking about things in terms of territory. Well, the territory we're fighting for is the territory of mind space. Yes, territory of attention space.
 
 [01:06:25] Art Bell:  
 Can I ask a really? Can I ask a really hard question?
@@ -2112,10 +2112,10 @@ How are you doing? First off, I would like to say, not hating to change the subj
 Yes, it is.
 
 [02:56:50] Caller 4:  
-And it's very mystical and it's very beautiful. I'm Cherokee myself,
+And it's very mystical and it's very beautiful. I'm Cherokee myself, so-
 
 [02:56:54] Art Bell:  
-So very appropriate.
+Very appropriate.
 
 [02:56:55] Caller 4:  
 Yes. And you're so lucky to have known her, to know her. Yes, I have a question for Mr. Bloom. You know, we were I was listening to when you were doing that mind concentration last week.

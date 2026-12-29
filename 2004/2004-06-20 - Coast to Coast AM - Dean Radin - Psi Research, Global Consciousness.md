@@ -1160,10 +1160,16 @@ Like 9/11.
 Like 9/11.
 
 [01:19:52] Art Bell:  
-All right. So all these eggs. I think Princeton called them eggs.
+All right. So all these eggs. I think Princeton called them eggs, didn't they?
 
 [01:19:56] Dean Radin:  
-Yeah. EGG means ElectroGaiaGram. This was a takeoff on the idea of an EEG, electroencephalogram.
+Yeah. EGG means ElectroGaiaGram. This was a takeoff on the idea of an EEG.
+
+[01:20:02] Art Bell:  
+Right.
+
+[01:20:03] Dean Radin:  
+Electroencephalogram.
 
 [01:20:04] Art Bell:  
 Right.
@@ -1489,7 +1495,7 @@ And given that we see an effect that's two weeks in advance, it may be that this
 It may be.
 
 [01:37:34] Dean Radin:  
-So the next question is, can we tell where something is about to unfold? And so that I don't know the answer to that yet.
+So the next question is, can we tell where something is about to unfold? And so that I don't know the answer to that yet, and I'm working on it now.
 
 [01:37:42] Art Bell:  
 Do you think that the geographic diversity of these eggs, for example, would help in the geographic? Would there be? Would there be a larger? Well, maybe I've got a better way of asking it. If you look back at the data prior to 9/11 that did spike, do you find that in the northeast part of the country, in geographic proximity to the area where it actually happened, New York City, for example, you got higher-intensity deviations from the norm?

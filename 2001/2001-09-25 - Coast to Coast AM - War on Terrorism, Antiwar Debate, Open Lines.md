@@ -3017,13 +3017,25 @@ So you have to sit there and go after them.
 They're not the only ones who are a prototype. Like I mentioned, Gandhi-he was a great example.
 
 [02:08:12] Caller 25 (Brad):  
-Okay, but Gandhi is one guy. We have 6,000 years of history in this world where wars have settled disputes across.
+Okay, but Gandhi is one guy. We have 6,000 years of history in this world where wars have settled disputes across boundaries.
 
 [02:08:21] Caller 24 (Tim):  
-No, they have never settled disputes. That's why there's still wars. If wars settled disputes, there would be BS. That is totally.
+No, they have never settled disputes. That's why there's still wars.
+
+[02:08:23] Caller 25 (Brad):  
+They always have.
+
+[02:08:23] Caller 24 (Tim):  
+If wars settled disputes, there would- BS. That is totally-
 
 [02:08:26] Caller 25 (Brad):  
-That's your ideological nonsense again. It doesn't hold up in a realistic situation.
+That's your- that's your ideological nonsense again.
+
+[02:08:27] Caller 24 (Tim):  
+No war has ever solved any problem.
+
+[02:08:29] Caller 25 (Brad):  
+It doesn't hold up in a realistic situation.
 
 [02:08:33] Caller 24 (Tim):  
 What problem has war solved? Tell me that, huh? Name one problem that war has solved.

@@ -689,7 +689,13 @@ Well, we're talking about the quantum world. We're talking about very subtle eff
 It certainly would. Boy, it sure would. You know, it's incredibly tempting, Lynne, to try something in that arena, but you know, I think we've talked before about my reservations on this in this whole area, and I only have reservations, Lynne, because I know it works. You know, the experiments I've done, perhaps foolishly at first, worked really well, and that caused me to pause. This is real. There's no question about it. It's real, but I don't know enough about it yet. Do you?
 
 [00:58:15] Lynne McTaggart:  
-Well, that's why we're doing very simple targets. Exactly. I don't want to. You know, I would love to heal cancer victims, but I don't know what the effect is of having 1 million people send an intention all at the same time.
+Well, that's why we're doing very simple targets. Exactly. I don't want to. You know, I would love to heal cancer victims, but I don't know what the effect is
+
+[00:58:24] Art Bell:  
+Right.
+
+[00:58:24] Lynne McTaggart:  
+Of having 1 million people send an intention all at the same time.
 
 [00:58:28] Art Bell:  
 Exactly.

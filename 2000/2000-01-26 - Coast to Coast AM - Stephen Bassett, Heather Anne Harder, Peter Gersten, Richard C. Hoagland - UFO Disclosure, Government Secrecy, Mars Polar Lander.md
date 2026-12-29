@@ -594,7 +594,13 @@ You bet.
 Now that's been paid for in part with DoD money. A lot of this research is going on in the military-industrial sector, and the American people, notwithstanding the Bell Show, would never even know about it. A candidate who says he wants to clean house and reform the process and wants to restore confidence in the military should be asked the hard questions about what has military money been used for how is it possibly going to subvert the American constitutional process if it goes on unchecked?
 
 [01:06:51] Stephen Bassett:  
-And I think if you don't want to pick on John McCain, let's not forget that one of the candidates on the other side is the Vice President of the United States, has been for eight years. Al Gore. Yes. Here's an example of a question I think that would be a really good one for Vice President Gore. Are you aware of the briefings provided to President Clinton on the UFO ET issues by Laurance Rockefeller, as well as UFO ET briefings provided by others to high level administration officials between 1993 and 1998? Our government claims the UFO ET matters of no consequence. If so, why would such briefings have taken place? That's you know only the beginning. There will be more questions added to this list. We expect your listeners will probably email in other suggestions, and it'll continue to grow. But this is campaign season. You know, John McCain may have been able to maneuver away from Frances Barwood's demands, but that wasn't under the cameras, and that wasn't in the middle of a presidential campaign.
+And I think if you don't want to pick on John McCain, let's not forget that one of the candidates on the other side is the Vice President of the United States, has been for eight years.
+
+[01:06:59] Art Bell:  
+Al Gore, yes.
+
+[01:07:00] Stephen Bassett:  
+Here's an example of a question I think that would be a really good one for Vice President Gore. Are you aware of the briefings provided to President Clinton on the UFO ET issues by Laurance Rockefeller, as well as UFO ET briefings provided by others to high level administration officials between 1993 and 1998? Our government claims the UFO ET matters of no consequence. If so, why would such briefings have taken place? That's you know only the beginning. There will be more questions added to this list. We expect your listeners will probably email in other suggestions, and it'll continue to grow. But this is campaign season. You know, John McCain may have been able to maneuver away from Frances Barwood's demands, but that wasn't under the cameras, and that wasn't in the middle of a presidential campaign.
 
 [01:07:45] Richard C. Hoagland:  
 No, it was directly between letters that were exchanged between her office and his office, and nobody knew about them. And Frances, being the lady that she is, she refused to make it a major issue. And ultimately, the opportunity came and went. In this case, it's a very different arena. He is in the national spotlight. The entire press corps is there. He is a military officer who served with distinction. He is a veteran who has an extraordinary record. He's been in the Senate for you know at least a decade, if not more, he has a public set of positions to defend, and if a question is asked with seriousness and respect, I guarantee you it will have to be addressed.
@@ -810,7 +816,19 @@ We did get, you know, there was an acknowledgement, I think, from the president 
 Oh yes.
 
 [01:28:29] Stephen Bassett:  
-So we actually made that point. You see, that was the second unprecedented event after the president survives the trial of impeachment, still has a substantial number of months left. And as you know, we were on the show talking about the idea that this may be his legacy. Take this as your legacy. We're ready to help you. Here it is. Take it. Sure. What we didn't know is about the same time, Hillary Clinton was already doing the background discussions with respect to running for the Senate. And so suddenly we have a new unprecedented situation where the spouse of a sitting president is going to run for a major office. And if that president decided to go in the directions we wanted to go, you can bet your bottom dollar it would be a major blow to their campaign.
+So we actually made that point. You see, that was the second unprecedented event after the president survives the trial of impeachment, still has a substantial number of months left. And as you know, we were on the show talking about the idea that this may be his legacy. Take this as your legacy. We're ready to help you.
+
+[01:28:46] Art Bell:  
+Sure.
+
+[01:28:46] Stephen Bassett:  
+Here it is. Take it.
+
+[01:28:48] Art Bell:  
+Sure.
+
+[01:28:48] Stephen Bassett:  
+What we didn't know is about the same time, Hillary Clinton was already doing the background discussions with respect to running for the Senate. And so suddenly we have a new unprecedented situation where the spouse of a sitting president is going to run for a major office. And if that president decided to go in the directions we wanted to go, you can bet your bottom dollar it would be a major blow to their campaign.
 
 [01:29:09] Art Bell:  
 Yeah, but Stephen, imagine this. I mean, even if the president had said, "Look, there are things that I'm afraid even I don't know about this subject." The whole thing would have come unzipped. He would have weakened it.
@@ -1151,7 +1169,19 @@ Yes.
 All I've got is this story that they had a couple of signals that were so weak that they had to detect them, I guess, after the fact in the data, and that weak.
 
 [01:56:38] Richard C. Hoagland:  
-Well, it's related to that, but it's much more interesting. And obviously, the kind of depth that you get, you know, on this program with people, you know, like ourselves, you're not going to get on CNN or Reuters or MSNBC. We have a link right now to the Denver Post story on MSNBC on our website and on your website. It's you know Mars Polar Lander back from the dead question mark Because a couple days ago, the Denver Post, which is close to the ground, a source is apparently Lockheed Martin. Yes. Got a leak that in fact on December 18th and on January 4th, if I can go back to my notes here, right? Ah, they in fact detected what may be a signal from Mars Polar Lander, and I understand what this means and why this could be a real bombshell in the next few hours.
+Well, it's related to that, but it's much more interesting. And obviously, the kind of depth that you get, you know, on this program with people, you know, like ourselves, you're not going to get on CNN or Reuters or MSNBC. We have a link right now to the Denver Post story on MSNBC on our website and on your website. It's you know Mars Polar Lander back from the dead question mark Because a couple days ago, the Denver Post, which is close to the ground, a source is apparently Lockheed Martin.
+
+[01:57:06] Art Bell:  
+Yes.
+
+[01:57:07] Richard C. Hoagland:  
+Got a leak that in fact on December 18th and on January 4th, if I can go back to my notes here,
+
+[01:57:15] Art Bell:  
+Right.
+
+[01:57:16] Richard C. Hoagland:  
+Ah, they in fact detected what may be a signal from Mars Polar Lander, and I understand what this means and why this could be a real bombshell in the next few hours.
 
 You have to understand that this spacecraft, like the one before it, the Mars Orbiter, and like the Mars Surveyor, which is currently orbiting the planet successfully, carries two types of radio transmitters. It carries the official pipeline, the big pipe, the big bandwidth pipe,
 
@@ -2404,7 +2434,13 @@ Oh well, that was 16 different ways from Sunday. They put new teams on, and Gold
 Oh yes,
 
 [02:59:56] Richard C. Hoagland:  
-And who claimed that he was absolutely dumbfounded and he was so broken up about it, and yet he did not use the metric, the English system. He kept discussing everything in terms of metric. Yes. And the and Tom Van Flandern, who as you know runs at Warp Nine from some of our more interesting conspiracy scenarios.
+And who claimed that he was absolutely dumbfounded and he was so broken up about it, and yet he did not use the metric, the English system. He kept discussing everything in terms of metric.
+
+[03:00:07] Art Bell:  
+Yes.
+
+[03:00:08] Richard C. Hoagland:  
+And the and Tom Van Flandern, who as you know runs at Warp Nine from some of our more interesting conspiracy scenarios.
 
 [03:00:16] Art Bell:  
 Yes, I know.

@@ -1159,10 +1159,16 @@ And I'm glad you brought up frustration because I think that is a very key thing
 Yes.
 
 [01:08:43] Brendan Cook:  
-And I think that leads a lot to the hauntings you hear about because these things, I mean, over time they must get frustrated. You know, nobody pays attention to me. Nobody's listening to what I'm saying, and they can't understand it.
+And I think that leads a lot to the hauntings you hear about because these things, I mean, over time they must get frustrated. You know, nobody pays-
 
-[01:08:55] Barbara McBeath:  
-A lot of confusion involved with them too.
+[01:08:51] Barbara McBeath:  
+And I think-
+
+[01:08:51] Brendan Cook:  
+Attention to me. Nobody's listening to what I'm saying, and they can't understand it.
+
+[01:08:54] Barbara McBeath:  
+I think there's a lot of confusion involved with them too.
 
 [01:09:00] Art Bell:  
 Do you two have any indication that? I mean, for example, do you ever hear from one individual on an ongoing basis?
@@ -2569,7 +2575,19 @@ All right, very good. Thank you. You two, do you ever get voices of people who h
 Yes.
 
 [02:14:13] Art Bell:  
-That was a yes. Get close to the yes. Yeah. He says again because you know that many believe that those who commit suicide don't ascend and or meet with the loved ones they wish to meet with on the other side. East of the Rockies. Hi, you're on the air with GIS. Good morning.
+That was a yes. Get close to the mi-
+
+[02:14:15] Barbara McBeath:  
+Yes.
+
+[02:14:16] Art Bell:  
+Yes.
+
+[02:14:16] Barbara McBeath:  
+Yeah.
+
+[02:14:18] Art Bell:  
+Hmm. Hmm, he says again because you know that many believe that those who commit suicide don't ascend and or meet with the loved ones they wish to meet with on the other side. East of the Rockies. Hi, you're on the air with GIS. Good morning.
 
 [02:14:41] Caller 14 (Tracy):  
 Hi, my name is Tracy. I'm calling from New York, and I would like to say congratulations, Art.

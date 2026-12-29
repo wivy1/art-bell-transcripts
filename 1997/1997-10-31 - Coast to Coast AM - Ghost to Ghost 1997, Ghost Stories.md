@@ -829,7 +829,13 @@ And it sounded like it was, I mean, you know, somebody sounded like had pneumoni
 Yes,
 
 [01:21:44] Caller 9 (Fred):  
-And I thought, well, okay, it's one of the factories, you know, and I'm just laying there, and all of a sudden it starts getting louder and louder. Yeah, right. And I say, what? The windows started popping. Of course it did. And you know, me being just back from Vietnam, I grabbed my .45 from underneath my pillow. I had it cocked and locked, sitting on my chest, and I said, anybody that comes through this damn door is dead. And believe it or not, I don't know if you've ever experienced this, but you're lying in bed. I've got a streetlight outside my window in the master bedroom.
+And I thought, well, okay, it's one of the factories, you know, and I'm just laying there, and all of a sudden it starts getting louder and louder. Yeah, right. And I'll tell you what, the adrenaline started popping.
+
+[01:21:59] Art Bell:  
+Of course it did.
+
+[01:22:00] Caller 9 (Fred):  
+And you know, me being just back from Vietnam, I grabbed my .45 from underneath my pillow. I had it cocked and locked, sitting on my chest, and I said, anybody that comes through this damn door is dead. And believe it or not, I don't know if you've ever experienced this, but you're lying in bed. I've got a streetlight outside my window in the master bedroom.
 
 [01:22:23] Art Bell:  
 We must hurry now. We're coming up.
@@ -2989,7 +2995,7 @@ And it was interesting. It was like people trying to walk, but it didn't work ri
 So what did you do?
 
 [04:47:46] Caller 36 (John):  
-So we decided that we were going to try to help them in some way, and so we were thinking of you know what do people do around the world to deal with this sort of situation? And the Japanese and also the Chinese Have something what the Japanese call a Noh play, where actors take on the roles of the people that are involved in the story, and they act it out. And through that acting out, the ghost sort of realizes that it's the people are aware of it, and it sort of exorcises the ghost and helps it on its way. So you did that. We did that, and I'm trying to wrap this up quickly. So we played opposite sides. One was north, one was south, and we got on stage there and we acted it out. And the highlight is it all sort of became more real than I wanted to be. I felt sort of silly at first, but it I instantly felt like younger than I was, Like 15 or 16 or something, and scared out of my wits. Like I didn't know what I was doing. Here I was in the middle of this war, and I heard this voice, which I thought was my friend from across the stage, saying, "Be quiet." I knew was my commanding officer, and I was aware of the fact that when he said that, I was whimpering and such, and I felt silly. I felt very immature, and I saw my friend rushing me across from the stage, and I insisted, "I'm going to die. This is the end of my life." And we ran at each other and acted out the rest, just real short. We shot at each other, and I felt that I had died, and I remembered my wife, and knew that there was a child that I was not going to see again.
+So we decided that we were going to try to help them in some way, and so we were thinking of you know what do people do around the world to deal with this sort of situation? And the Japanese and also the Chinese Have something what the Japanese call a Noh play, where actors take on the roles of the people that are involved in the story, and they act it out. And through that acting out, the ghost sort of realizes that it's the people are aware of it, and it sort of exorcises the ghost and helps it on its way. So you did that. We did that, and I'm trying to wrap this up quickly. So we played opposite sides. One was north, one was south, and we got on stage there and we acted it out. And the highlight is it all sort of became more real than I wanted to be. I felt sort of silly at first, but it I instantly felt like younger than I was, Like 15 or 16 or something, and scared out of my wits. Like I didn't know what I was doing. Here I was in the middle of this war, and I heard this voice, which I thought was my friend from across the stage, saying, "Be quiet." I knew was my commanding officer, and I was aware of the fact that when he said that, I was whimpering and such, and I felt silly. I felt very immature, and I saw my friend rushing me across from the stage, and I, I- "This is it. I'm going to die. This is the end of my life." And we ran at each other and acted out the rest, just real short. We shot at each other, and I felt that I had died, and I remembered my wife, and knew that there was a child that I was not going to see again.
 
 [04:49:31] Art Bell:  
 Wow.

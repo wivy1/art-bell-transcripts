@@ -386,7 +386,7 @@ They were picking up what was termed fast walkers, something that was coming in 
 25,000 miles an hour.
 
 [00:49:28] Ed Dames:  
-Yes, they did not appear to be bolides or meteors, that rocks. They appeared to be something else, and one of these bottles eventually made it to my unit under the table through a defense science network, and I used this as a target. And what I did was prepare a report for NORAD, and we went back to NORAD, and I said this: I said, "Okay, we did take a look at this, and these objects are machines, and they're and the reply was, well, are they Russian? I said, no, they're not Russian. In fact, they're not from around here, and the question was, where are they from? And I said, they're originating from just below the surface of the planet Mars. And that was all they wanted to hear. Thank you very much, and goodbye.
+Yes, they did not appear to be bolides or meteors, that rocks. They appeared to be something else, and one of these photos eventually made it to my unit under the table through a defense science network, and I used this as a target. And what I did was prepare a report for NORAD, and we went back to NORAD, and I said this: I said, "Okay, we did take a look at this, and these objects are machines, and they're and the reply was, well, are they Russian? I said, no, they're not Russian. In fact, they're not from around here, and the question was, where are they from? And I said, they're originating from just below the surface of the planet Mars. And that was all they wanted to hear. Thank you very much, and goodbye.
 
 [00:50:27] Art Bell:  
 Really?
@@ -1214,7 +1214,13 @@ I don't really know, Art. We have one of my graduates from the commercial course
 All right, we're going to have David Oates on Thursday night, Friday morning, and he's going to reverse among other people, Dr. Zahi Hawass, who is the Antiquities Director for Giza, in other words, the plateau, the Sphinx, the pyramid, and all the rest of it. And we did a two-hour interview with Dr. Hawass. Very interesting individual. Is there anything you can tell the audience about the Great Pyramid, about the Sphinx, about what may or may not be below the Sphinx? I can only imagine it would be a target you couldn't resist.
 
 [01:52:25] Ed Dames:  
-Actually, I could resist it personally, but many of my students, my former students, could not. It was a very intriguing project for them. To me, it was kind of boring. But what we found was that there is a chamber under the left paw. I guess you call it the Sphinx. Yes. Yes, it's there. Has not been opened. But what was surprising to me is from that chamber is a long, very long, dog legged tunnel that goes to one of the pyramids.
+Actually, I could resist it personally, but many of my students, my former students, could not. It was a very intriguing project for them. To me, it was kind of boring. But what we found was that there is a chamber under the left paw. I guess you call it.
+
+[01:52:42] Art Bell:  
+The Sphinx, yes.
+
+[01:52:43] Ed Dames:  
+Yes, it's there. It has not been opened. But what was surprising to me is from that chamber is a long, very long, dog legged tunnel that goes to one of the pyramids.
 
 [01:52:57] Art Bell:  
 Oh boy!

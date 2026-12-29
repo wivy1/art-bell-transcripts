@@ -359,7 +359,13 @@ Oh, good. Welcome to the program.
 Thank you. Glad to be here.
 
 [00:44:39] Art Bell:  
-It's very important for me to have people like you. I am very very energy conscious, but I'm not. I'm smart about some things and really stupid about some things, Don. I went out and spent a whole lot of money, and got to solar panels and wind generators, and I'm actually off the grid- entirely. Yes. But I realize, and I know that with all the money I spent, I'm not going to recoup it. I'm just probably not, probably not going to recoup it now. If energy prices go high enough, I will. And I'm not suggesting this is what everybody should do because really, it's too much money to put out. I'm intensely interested in using less power, in using more energy efficient devices. And I know my home is like a wasteland. I mean, I burn up the amps in here. So
+It's very important for me to have people like you. I am very very energy conscious, but I'm not. I'm smart about some things and really stupid about some things, Don. I went out and spent a whole lot of money, and got to solar panels and wind generators, and I'm actually off the grid entirely.
+
+[00:45:01] Donald Wulfinghoff:  
+Yes.
+
+[00:45:02] Art Bell:  
+But I realize, and I know that with all the money I spent, I'm not going to recoup it. I'm just probably not, probably not going to recoup it now. If energy prices go high enough, I will. And I'm not suggesting this is what everybody should do because really, it's too much money to put out. I'm intensely interested in using less power, in using more energy efficient devices. And I know my home is like a wasteland. I mean, I burn up the amps in here. So
 
 [00:45:32] Donald Wulfinghoff:  
 Well, I think it's people like you who are responsible for progress. The fact that you're willing to experiment with wind and experiment with solar gives us a baseline on what's possible and what can be done.
@@ -695,7 +701,19 @@ Yeah.
 So I don't, and people, by the way, get mad at me for saying that, and it's controversial. And it's controversial, of course, because if you walk around a new housing development, you will see that it's very common to use foam for exterior sheathing on houses, which I think is bad for several reasons. But I don't like the idea of foam in a house that can burn. Now, you have foam, for example, in aircraft because it's light, it's rigid, it does have a high R value. In fact, foam is one of those temptations that you've got to stay away from because it's wonderful in all respects.
 
 [01:08:24] Art Bell:  
-Except that it'll kill you. Yeah, acceptable. Oh yeah. Well, that's I. That's brand new to me. So okay. What about the roof? You said insulation.
+Except-
+
+[01:08:24] Donald Wulfinghoff:  
+Except it'll kill you.
+
+[01:08:25] Art Bell:  
+Yeah, except it'll kill you. Well, that's, I- that's brand new to me.
+
+[01:08:30] Donald Wulfinghoff:  
+Right.
+
+[01:08:30] Art Bell:  
+So okay. What about the roof? You said insulation.
 
 [01:08:34] Donald Wulfinghoff:  
 Nice thing about attics is that typically you can pile the stuff as high in your attic as you want to. You've got lots of space, so exploit that. And probably if I were out in Death Valley, I'd want to have oh heck maybe twenty thirty inches of insulation in the attic. Stuff's cheap. It would be glass or mineral fiber insulation.
@@ -1694,7 +1712,13 @@ Well, well, that was then, though.
 Well, I don't know, but I know that the state, state, and federal government. I don't know, but somebody required Edison, PG&E, and the other utilities that before they could buy generation. Now they had their own generation at that time. That was for deregulation. But they said if you get down to where you have to buy power, you have to buy the wind generation first.
 
 [02:11:56] Donald Wulfinghoff:  
-Yeah, that was the California Public Utilities Commission. Yeah, and that's very, very common story, and that's a very interesting little window into history that you've given us. That is correct, and it proves a couple points. One is that if your economics are artificial, you better sustain it forever, or people will walk away from it. Oh yes. The other thing is that those early generation wind generators were basically too small, and they weren't very well engineered. So in that valley where which presently has which is currently the largest concentration of wind energy in the world, you have what you always have. You have new units and you have old units, and the new units are supplanting the old ones, and the old ones just continue to sit there.
+Yeah, that was the California Public Utilities Commission. Yeah, and that's very, very common story, and that's a very interesting little window into history that you've given us. That is correct, and it proves a couple points. One is that if your economics are artificial, you better sustain it forever, or people will walk away from it.
+
+[02:12:17] Caller 11:  
+Oh yes.
+
+[02:12:18] Donald Wulfinghoff:  
+The other thing is that those early generation wind generators were basically too small, and they weren't very well engineered. So in that valley where which presently has which is currently the largest concentration of wind energy in the world, you have what you always have. You have new units and you have old units, and the new units are supplanting the old ones, and the old ones just continue to sit there.
 
 [02:12:46] Caller 11:  
 Well, that's the fact. Now I know a lot of the other ones are much larger. The new material that's built. Yes.

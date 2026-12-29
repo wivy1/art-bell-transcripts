@@ -2141,7 +2141,13 @@ Art Bell.
 Yes.
 
 [02:12:49] Caller 36 (Ethan):  
-Hi. Hi. I'm 13. My name's Ethan. I listen to you in Oregon.
+Hi.
+
+[02:12:50] Art Bell:  
+Hi.
+
+[02:12:51] Caller 36 (Ethan):  
+I'm 13. My name's Ethan. I listen to you in Oregon.
 
 [02:12:56] Art Bell:  
 13 years old. Up at three o'clock in the morning.

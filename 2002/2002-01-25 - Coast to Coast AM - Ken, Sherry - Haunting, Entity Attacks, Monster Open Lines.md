@@ -1016,13 +1016,13 @@ Wow. Wow, Sherry, the being that Ken just described that came up the steps.
 Uh-huh. That's exactly what I saw. We've drawn pictures of it, and that's exactly what we saw. And we, it was so unusual. I was so happy because it's shown itself to me before, but it's never shown it to two people at the same time.
 
 [00:56:08] Art Bell:  
-So it was a relief to you that he finally saw
+So it was a relief to you that he finally saw it.
 
 [00:56:11] Sherry:  
-It. Saw it. He was no longer a skeptic.
+Saw it. He was no longer a skeptic.
 
 [00:56:15] Art Bell:  
-Right. I just, I sort of wanted to understand what was going through your mind that took you down there with a shovel. That's pretty radical stuff.
+All right. I just, I sort of wanted to understand what was going through your mind that took you down there with a shovel. That's pretty radical stuff.
 
 [00:56:23] Sherry:  
 Oh, I know, but if you'd been through all that, you would have probably done the same thing.

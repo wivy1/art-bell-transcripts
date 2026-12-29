@@ -703,10 +703,10 @@ And so you've had night combat, I'm sure.
 Right.
 
 [00:55:58] Robert W. Morgan:  
-Okay, so you have somewhat something getting up on two legs and running away, and you still cut down on it. Okay, all right, but I have the picture. Go ahead, please. Okay,
+Okay, so you have somewhat something getting up on two legs and running away, and you still cut down on it. Okay, all right, but I have the picture. Go ahead, please.
 
-[00:56:09] Bugs:  
-But like I said, I originally thought it was a bear. I did not even. I had no ideas. We had done fired on it at the point in time it was sitting out there, and once we fired, I don't know. I guess we just got a little bit gung-ho and kept shooting. But anyway, the second time we shot, it went over the fence. Well, we went and looked, and we at this point in time, we were all getting scared because we thought, well, maybe this wasn't an animal. So, like I say, it was probably three, four, five in the morning. So we decided to drive around a while. About five thirty, six, we went back over there. We drove up there and we went down. We seen blood. So we seen some tracks. Looked like a human foot, and to be honest with you, I thought, "Well, now we done shot a human." Now I'm getting scared. So we go on up and start following these tracks. And the creek runs all from this point, probably 50, 75 yards east, and then it turns back south. Some. Well, these tracks are going down the creek, and they come out and they went straight on east from where the creek turned back south. About another whole 25, 30 yards, there was a plum thicket, and we were walking there, and we heard something in that plum thicket. I mean, it was a growl type sound, and we kind of looked at each other, and so we decided, well, who goes in to see what it was?
+[00:56:07] Bugs:  
+Okay. Well, like I said, I originally thought it was a bear. I did not even. I had no ideas. We had done fired on it at the point in time it was sitting out there, and once we fired, I don't know. I guess we just got a little bit gung-ho and kept shooting. But anyway, the second time we shot, it went over the fence. Well, we went and looked, and we at this point in time, we were all getting scared because we thought, well, maybe this wasn't an animal. So, like I say, it was probably three, four, five in the morning. So we decided to drive around a while. About five thirty, six, we went back over there. We drove up there and we went down. We seen blood. So we seen some tracks. Looked like a human foot, and to be honest with you, I thought, "Well, now we done shot a human." Now I'm getting scared. So we go on up and start following these tracks. And the creek runs all from this point, probably 50, 75 yards east, and then it turns back south. Some. Well, these tracks are going down the creek, and they come out and they went straight on east from where the creek turned back south. About another whole 25, 30 yards, there was a plum thicket, and we were walking there, and we heard something in that plum thicket. I mean, it was a growl type sound, and we kind of looked at each other, and so we decided, well, who goes in to see what it was?
 
 [00:58:01] Art Bell:  
 A growl.
@@ -1240,10 +1240,16 @@ No, no. This is not similar to what you have on tape. This,
 No, no, no, no, to what you heard originally.
 
 [01:29:14] Bugs:  
-I don't know, Art. That's right. I don't know. I just can't. I can't place.
+I don't know, Art.
 
-[01:29:19] Robert W. Morgan:  
-How many that? How many statute miles are you from there? From the site?
+[01:29:16] Art Bell:  
+That's right. Okay.
+
+[01:29:16] Bugs:  
+I don't know. I just can't. I can't place that.
+
+[01:29:20] Robert W. Morgan:  
+How many statute miles are you from there? From the site?
 
 [01:29:25] Bugs:  
 Well, that creek's approximately 6 miles.
@@ -3106,10 +3112,22 @@ But
 Robert, any other questions for this?
 
 [03:03:15] Robert W. Morgan:  
-No, it's pretty interesting stuff. It's pretty interesting because you see, you were given warning that the three or four or five lion calls around you know darn well, five lions don't hunt together. So this means they were great imitators, and they gave you a message, the first time by screaming around your camp. You didn't leave, so then they decided, okay, now you watch this hunt. That's enough of this nonsense. So they put a rock in your place and showed you the way down the trail. I would say that's pretty darn sophisticated. Now a tiger wouldn't have done that, would he? No, no, no, he would have attacked. So and
+No, it's pretty interesting stuff. It's pretty interesting because you see, you were given warning that the three or four or five lion calls around you know darn well, five lions don't hunt together. So this means they were great imitators, and they gave you a message, the first time by screaming around your camp. You didn't leave, so then they decided, okay, now you watch this hunt. That's enough of this nonsense. So they put a rock in your place and showed you the way down the trail. I would say that's pretty darn sophisticated. Now a tiger wouldn't have done that, would he?
+
+[03:03:47] Art Bell:  
+No.
+
+[03:03:47] Caller 15:  
+Oh no.
+
+[03:03:48] Art Bell:  
+No.
+
+[03:03:48] Robert W. Morgan:  
+No, he would have attacked. So
 
 [03:03:51] Art Bell:  
-Well, Robert, suppose they had idiotically ignored all this and somehow resurrected their tent and remained the night. What would probably have happened?
+And, Robert, suppose they had idiotically ignored all this and somehow resurrected their tent and remained the night. What would probably have happened?
 
 [03:04:03] Robert W. Morgan:  
 They would have probably tried to scare you by throwing rocks close to your head, but not hitting you. They're not going to overtly attack you. Now, if you didn't leave, then believe it or not, they would have left. I myself, I go into their areas constantly. I never ever carry a gun. I don't need it.
@@ -3130,7 +3148,13 @@ Yeah, well, those are obvious, really strong signs: boulder, middle of tent, eye
 Now you see, a judge would not have convicted you had, or you wouldn't think so, had that not worked. You gone on hunting, and one of them would have perceived to have attacked you, at least put himself in a position. You fired, right?
 
 [03:05:01] Caller 15:  
-Oh no, I would have. I wouldn't have been scared about that at all. Exactly. And I don't think he would have stood up in court, and I don't think there would even have been a court trial because I'd probably be a very wealthy man at this time.
+Oh no, I would have. I wouldn't have been scared about that at all, going to court.
+
+[03:05:04] Robert W. Morgan:  
+Exactly.
+
+[03:05:05] Caller 15:  
+And I don't think he would have stood up in court, and I don't think there would even have been a court trial because I'd probably be a very wealthy man at this time.
 
 [03:05:12] Robert W. Morgan:  
 Well, I don't know about that, but
@@ -3247,7 +3271,13 @@ Well, it's something that you're going to have to work out, but it's got to be w
 Any idea, Robert, how many Bigfoot there are, or is that just a silly question?
 
 [03:11:16] Robert W. Morgan:  
-No, I really don't. There was once a projection made about 2,500 in North America, but I think that is just simply a figure someone threw out. Somebody's guess? Yeah, it was Dr. Grover Krantz. Myself, I would not even begin to assume, because when I thought I was in an area with one family, it turned out that there was three, and I was stunned that there was one, and all of a sudden I'm finding three different groups. So I just and this was in the central part of Ohio, and just right near a place called Alliance, Ohio, where they've had this meningitis outbreak.
+No, I really don't. There was once a projection made about 2,500 in North America, but I think that is just simply a figure someone threw out. I think Dr. Grover Krantz.
+
+[03:11:27] Art Bell:  
+Somebody's guess?
+
+[03:11:28] Robert W. Morgan:  
+Yeah, it was Dr. Grover Krantz. Myself, I would not even begin to assume, because when I thought I was in an area with one family, it turned out that there was three, and I was stunned that there was one, and all of a sudden I'm finding three different groups. So I just and this was in the central part of Ohio, and just right near a place called Alliance, Ohio, where they've had this meningitis outbreak.
 
 [03:11:54] Art Bell:  
 Right.
@@ -3568,7 +3598,13 @@ Okay. Well, I just wanted to say that I believe the man is telling the truth. An
 Now, see, I've I have caught a pinkish glow from time to time, but it's very brief, and it's usually when I've been using a halogen type flashlight at night. Well, that's what, but it's at an angle.
 
 [03:31:22] Caller 21 (Dave):  
-Well, that's what maybe a flash of something like that. We didn't have halogen back in those days, yeah, like they do nowadays, and we had regular flashlights. And what did you use flashlights? We were out there with infrared vision on night scopes and stuff, and we did a lot of recon. So I believe Bugs is telling the truth, and I don't blame him for being worried. But I wouldn't suggest him giving it out any more, whether red herrings or not, because he talked about the length of the creek and the name of the creek. Anybody with any knowledge or background like myself could go up there, and I bet we could.
+Well, that's what maybe a flash of something like that. We didn't have halogen back in those days,
+
+[03:31:28] Robert W. Morgan:  
+Yeah.
+
+[03:31:28] Caller 21 (Dave):  
+Like they do nowadays, and we had regular flashlights. And what did you use flashlights? We were out there with infrared vision on night scopes and stuff, and we did a lot of recon. So I believe Bugs is telling the truth, and I don't blame him for being worried. But I wouldn't suggest him giving it out any more, whether red herrings or not, because he talked about the length of the creek and the name of the creek. Anybody with any knowledge or background like myself could go up there, and I bet we could.
 
 [03:31:54] Art Bell:  
 Yeah, but without the map, I don't think you're going to find the spot to dig.

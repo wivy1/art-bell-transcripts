@@ -1702,7 +1702,19 @@ Well, I don't know if there's any relationship, but boy, what a story!
 Yeah, it sure is. It was published here in this Albuquerque Tribune, and they have this little section of the paper that they publish every Saturday, and it's called Earth Week.
 
 [02:29:25] Art Bell:  
-Earth Week. Oh yes, I get that. I get that by electronic means.
+Earth Week. Oh yes, I'm-
+
+[02:29:26] Caller 18 (Nick):  
+Yeah.
+
+[02:29:26] Art Bell:  
+I get that.
+
+[02:29:28] Caller 18 (Nick):  
+Yeah.
+
+[02:29:28] Art Bell:  
+I get that by electronic means.
 
 [02:29:30] Caller 18 (Nick):  
 Yeah, it's really interesting. They have some really fantastic articles in here, but I just thought I'd relay this to you that
@@ -2068,10 +2080,10 @@ So it's somebody.
 I mean, maybe if you get real lucky, I'll have a glass of orange juice when I get off.
 
 [02:43:40] Caller 24 (Ten):  
-If you do, you have to tell me.
+If you do, you have to tell me. And then if you see me-
 
 [02:43:43] Art Bell:  
-And then if you see. Yeah, but you've mentally suggested it to me now.
+Yeah, but you've mentally- you've mentally suggested it to me now, so-
 
 [02:43:46] Caller 24 (Ten):  
 I know, but listen, like what if you see me, wave to me or something.
@@ -2269,10 +2281,16 @@ And we've had other occasions to comment on Zahi, and not once can I recall was 
 Yeah, so when I got that, I kind of freaked out. You know, the Cayce, and I don't understand why, if we're looking exclusively for the Hall of Records here, if that's what the goal is, why they're digging in the pyramid? Because the Cayce readings, I mean, this is the Shore expedition, and all of that. That's involved with the ARE. Is that correct?
 
 [02:53:09] Art Bell:  
-Yes, I believe so.
+Yes.
 
 [02:53:09] Caller 26 (Brian):  
-Yeah. All right, and these are probably the people doing the secret dig.
+Yeah.
+
+[02:53:09] Art Bell:  
+I believe so.
+
+[02:53:10] Caller 26 (Brian):  
+All right, and these are probably the people doing the secret dig.
 
 [02:53:12] Art Bell:  
 Well, the answer- the answer is, though, that there was a room which apparently they put- could have been accessed, but they put metal bars up, and there was no way that Zahi or anybody else could get to it. And the only way to get to it was to come to it from above. So that's what I've heard. I mean, that's you know that's what Richard Hoagland had on the air, and we've got photographs indicating that's true. Do you have access to the web?

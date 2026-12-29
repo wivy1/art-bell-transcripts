@@ -413,7 +413,13 @@ Sure. And when you-
 My mother was what's called bipolar.
 
 [00:33:35] Art Bell:  
-I know what that is. Yes.
+I know what that is.
+
+[00:33:35] Anne Strieber:  
+Yeah.
+
+[00:33:36] Art Bell:  
+Yes.
 
 [00:33:36] Anne Strieber:  
 Yeah. Used to be called manic depressive.

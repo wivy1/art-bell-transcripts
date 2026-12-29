@@ -131,7 +131,13 @@ Okay.
 You can find them.
 
 [00:27:05] Art Bell:  
-All right. Thank you. All right.
+All right. Thank you.
+
+[00:27:06] Caller 1 (Kathy):  
+All right.
+
+[00:27:06] Art Bell:  
+Yep.
 
 [00:27:06] Caller 1 (Kathy):  
 Bye, bye, Art.
@@ -1619,10 +1625,10 @@ Right. The book site links to the engineering site.
 Yeah, once they get there, they can make their way around.
 
 [02:06:15] Matthew Stein:  
-Right,
+Right. Right.
 
-[02:06:15] Art Bell:  
-Right. Okay, so that's how people can get hold of you. And again, the 800 number for the book is 1-800-253. Stop me if I'm wrong.
+[02:06:17] Art Bell:  
+Okay, so that's how people can get hold of you. And again, the 800 number for the book is 1-800-253. Stop me if I'm wrong.
 
 [02:06:26] Matthew Stein:  
 That's correct.

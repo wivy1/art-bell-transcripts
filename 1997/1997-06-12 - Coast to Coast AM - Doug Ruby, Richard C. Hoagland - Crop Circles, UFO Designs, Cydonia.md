@@ -523,10 +523,10 @@ And what happened here was, I read a couple books on publishing, etc., and quick
 Yes.
 
 [01:01:19] Doug Ruby:  
-And I was heading for one shop there, and here's a fellow standing outside this little stall next to him, having a smoke. And I said, "Well, they're busy there. I'll just talk to this guy." So I did, and explained what doing this. You know, do you have this type of saw? Do you got a lathe, etcetera? You can make this stuff for me. In other words,
+And I was heading for one shop there, and here's a fellow standing outside this little stall next to him, having a smoke. And I said, "Well, they're busy there. I'll just talk to this guy." So I did, and explained what I was doing. I said, you know, do you have this type of saw? You got a lathe, etcetera? You can make this stuff for me.
 
 [01:01:39] Art Bell:  
-We're talking about the device that would spin.
+In other words, we're talking about the device that would spin.
 
 [01:01:41] Doug Ruby:  
 No, I'm talking about making the wooden models.

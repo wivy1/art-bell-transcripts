@@ -30,7 +30,13 @@ And I always had an interest in electronics, communications, that sort of thing.
 Do most people volunteer for submarine duty, or are they, you know, stuck in there?
 
 [00:07:08] Officer X:  
-No, the submarine service is all volunteers. All volunteers. Unique branches of the service for that reason, and you know, so I volunteered and entered after completing basic training, that sort of thing. Went to submarine school and you know learned the basics of submarines, that sort of thing. And then went aboard, took my first active duty assignment. Was on board the USS Ulysses S. Grant, which is SSBN 631, still commissioned, I believe, to this day, though probably not nearly as active. It was a Poseidon missile submarine, and it was quite old when I came on board. It had probably been in service 15 years, which made it a pretty old ship. Yep. And I served there. I did five ballistic missile patrol patrols, being the missions that are involved in going out and keeping the vigil in case of a nuclear attack by the Russians or other enemies.
+No, the submarine service is all volunteers. All volunteers. Unique branches of the service for that reason, and you know, so I volunteered and entered after completing basic training, that sort of thing. Went to submarine school and you know learned the basics of submarines, that sort of thing. And then went aboard, took my first active duty assignment. Was on board the USS Ulysses S. Grant, which is SSBN 631, still commissioned, I believe, to this day, though probably not nearly as active. It was a Poseidon missile submarine, and it was quite old when I came on board. It had probably been in service 15 years, which made it a pretty old ship.
+
+[00:07:55] Art Bell:  
+Yep.
+
+[00:07:57] Officer X:  
+And I served there. I did five ballistic missile patrol patrols, being the missions that are involved in going out and keeping the vigil in case of a nuclear attack by the Russians or other enemies.
 
 [00:08:13] Art Bell:  
 How long? How long would you go out for?
@@ -635,7 +641,7 @@ All right. Hey.
 Where are you, sir?
 
 [01:13:24] Caller 1:  
-Oh, I'm in. Excuse me. I'm in San Jose.
+Oh, I'm in. Excuse me. I'm in Santa Rosa.
 
 [01:13:27] Art Bell:  
 Okay.
@@ -1872,10 +1878,22 @@ No, no, sir, no, sir. George Bush was not on the right. George Bush was just the
 Yeah, I see.
 
 [02:18:10] Caller 14 (Gerhard):  
-And besides, when George Bush left office, there were fewer than 1,200 troops on the ground in Somalia. The other 24,500 were put there by Bill Clinton. I know. I didn't want to go to Vietnam.
+And besides, when George Bush left office, there were fewer than 1,200 troops on the ground in Somalia. The other 24,500 were put there by Bill Clinton.
 
-[02:18:27] Art Bell:  
-I know. I know. But what I'm saying is, if you're going to call a troop extension wherever it occurs a despicable lie, well, then these despicable lies have occurred on both sides of the aisle, haven't they?
+[02:18:24] Art Bell:  
+I know. I-
+
+[02:18:25] Caller 14 (Gerhard):  
+Didn't want to go to Vietnam.
+
+[02:18:26] Art Bell:  
+I know. I know. I know.
+
+[02:18:28] Caller 14 (Gerhard):  
+And-
+
+[02:18:28] Art Bell:  
+But what I'm saying is, if you're going to call a troop extension wherever it occurs a despicable lie, well, then these despicable lies have occurred on both sides of the aisle, haven't they?
 
 [02:18:42] Caller 14 (Gerhard):  
 Yes, yes, and but what's going on here with this global warming thing is what they want to do is impose an energy tax on us. They want to cut down and chop down our standard of living to those of some mud hut third world country.

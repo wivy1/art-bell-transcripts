@@ -40,10 +40,16 @@ Yeah, I don't think we can dismiss those because
 Oh, I don't, I don't. I simply think it is difficult for the vast majority of the audience to grasp them early on.
 
 [00:18:17] Caller 1 (Vince):  
-It allows a you know a lot of openness to interpretation, but I think there's definitely a story being told with the metaphors, just like in the Bible. Oh, Bible is very metaphorical.
+It allows a you know a lot of openness to interpretation, but I think there's definitely a story being told with the metaphors, just like in the Bible.
+
+[00:18:25] Art Bell:  
+Oh, yes.
+
+[00:18:26] Caller 1 (Vince):  
+Bible is very metaphorical.
 
 [00:18:27] Art Bell:  
-There's absolutely no question about it, Vince. No question about it. But here's the thing: when you consider the world of reverse speech, and it is a world that is just beginning to have the light dawn upon it. When you consider that world, and it's a very wide world, dominated actually by metaphoric reversals, you've also got to consider how best to get the American people to understand it. And as you pointed out, Vince, metaphors are interpretive, and it gives the critics of reverse speech a much more of an opportunity to criticize. I mean, the more controversial something is, obviously the harder you can go after it, and it makes it very easy for them to say, "What? Be ass? Come on!" Not only is it difficult to hear in reverse, but now you're ascribing a meaning to it that is coming from your own mind. So that's my attitude about metaphors. I too believe that they're absolutely accurate, and that it is a completely valid line of research. I just think, though, that for the beginning stages of those hearing reverse speech, it's almost indigestible. And as you learn more and more, and you calibrate your ear, we talked about that a little bit last night. Then you can move into the metaphors, and you've got to remember that David John Oates himself said that he took years and years and years before he began to understand the reverse metaphors. East of the Rockies, you're on the air. Hi.
+Metaphoric. There's absolutely no question about it, Vince. No question about it. But here's the thing: when you consider the world of reverse speech, and it is a world that is just beginning to have the light dawn upon it. When you consider that world, and it's a very wide world, dominated actually by metaphoric reversals, you've also got to consider how best to get the American people to understand it. And as you pointed out, Vince, metaphors are interpretive, and it gives the critics of reverse speech a much more of an opportunity to criticize. I mean, the more controversial something is, obviously the harder you can go after it, and it makes it very easy for them to say, "What? Be ass? Come on!" Not only is it difficult to hear in reverse, but now you're ascribing a meaning to it that is coming from your own mind. So that's my attitude about metaphors. I too believe that they're absolutely accurate, and that it is a completely valid line of research. I just think, though, that for the beginning stages of those hearing reverse speech, it's almost indigestible. And as you learn more and more, and you calibrate your ear, we talked about that a little bit last night. Then you can move into the metaphors, and you've got to remember that David John Oates himself said that he took years and years and years before he began to understand the reverse metaphors. East of the Rockies, you're on the air. Hi.
 
 [00:20:22] Caller 2 (Richard):  
 Hi, Art. This is Richard in Sarasota.

@@ -2126,7 +2126,13 @@ This day, you will be able to manipulate that machine and walk away with a littl
 All right, listen, Neil. Do you have? I've been talking to you for a long time now. Do you have a book or a tape that you would like to plug here?
 
 [02:26:56] Neil Slade:  
-Sure. I have two books available, but the one I would really suggest to your listeners that they start out with is a book entitled "Have Fun." And I took all my 23 years of teaching experience and my 11 years of brain experience and all my college education, and I tried to come up with my own unified field theory for doing things and turning on the frontal lobes. What I came up with was this single, simple thought: Have fun. And if one can train oneself to have fun, one can keep the frontal lobes turned on and stay clicked out of the negative experience of the reptile brain, and they can. Your listeners can simply send me a check or a money order for $10.95, and I'll give you the address if they're out of Colorado.
+Sure. I have two books available, but the one I would really suggest to your listeners that they start out with is a book entitled "Have Fun." And I took all my 23 years of teaching experience and my 11 years of brain experience and all my college education, and I tried to come up with my own unified field theory for doing things and turning on the frontal lobes.
+
+[02:27:27] Art Bell:  
+Okay.
+
+[02:27:27] Neil Slade:  
+What I came up with was this single, simple thought: Have fun. And if one can train oneself to have fun, one can keep the frontal lobes turned on and stay clicked out of the negative experience of the reptile brain, and they can. Your listeners can simply send me a check or a money order for $10.95, and I'll give you the address if they're out of Colorado.
 
 [02:28:01] Art Bell:  
 All right.

@@ -4008,7 +4008,13 @@ It does. It hurts your spirit.
 That may be true, or may not be true. I mean, it may depend on the individual. For some people, smoking may lift their spirit.
 
 [02:27:49] Danielle:  
-Oh my God, I loved it. I did. I turned smoking into an art form. I mean, I swear.
+Oh my God, I loved it.
+
+[02:27:52] Art Bell:  
+Well, let's see.
+
+[02:27:52] Danielle:  
+I did. I turned smoking into an art form. I mean, I swear.
 
 [02:27:58] Art Bell:  
 Don't don't swear.

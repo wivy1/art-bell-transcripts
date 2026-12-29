@@ -462,7 +462,19 @@ Oh, sure. But you had a Lee Iacocca there, who was able to come up and create, a
 Right. Well, how much did the shares go when they first came out? Was real cheap. You know, everybody kicks himself in the butt.
 
 [00:44:51] George Noory:  
-I think Chrysler was down to like four bucks a share, maybe something like that. Yeah. I'll tell you what. General Motors, though, I tell you what's encouraging is the automobile industry. They've got this. They've got this 0% financing. General Motors reported quarterly sales up 31% from a year ago. That's pretty darn good when you can do that. And I got to tell you one thing. You know, coming from Detroit, which was my hometown when I was a young lad, you've got to sell cars in this country in order to stimulate the economy, and that's got to happen. And I am I'm impressed with the fact that Americans decided to buy American-made products, American-made cars, because that was so important.
+I think Chrysler was down to like four bucks a share, maybe.
+
+[00:44:54] Caller 12 (Cliff):  
+Yeah. Yeah.
+
+[00:44:55] George Noory:  
+Something like that.
+
+[00:44:56] Caller 12 (Cliff):  
+Yeah, you know.
+
+[00:44:56] George Noory:  
+I'll tell you what. General Motors, though, I tell you what's encouraging is the automobile industry. They've got this. They've got this 0% financing. General Motors reported quarterly sales up 31% from a year ago. That's pretty darn good when you can do that. And I got to tell you one thing. You know, coming from Detroit, which was my hometown when I was a young lad, you've got to sell cars in this country in order to stimulate the economy, and that's got to happen. And I am I'm impressed with the fact that Americans decided to buy American-made products, American-made cars, because that was so important.
 
 And if General Motors is indicative of the other automobile industries here in this country, then maybe, just maybe, we're going to pull out of it. Let's go to the wild card caller now. It'll be the last caller of the hour. Saskatoon, Jack. Welcome to Coast to Coast. Hi, Jack.
 
@@ -2740,7 +2752,13 @@ We're, we're, we're type zero, probably.
 Yeah, the first would be the atom. I heard.
 
 [03:51:56] Eugene Mallove:  
-Whatever, right? We're, we're, we're just primitives here. Yeah. But when we get hold of cold fusion or ether technology, which we're in the process of doing, it seems, we will very rapidly, I think, become a much more powerful civilization. Hopefully, a wiser one. But that doesn't necessarily follow, does it?
+Whatever, right? We're, we're, we're just primitives here.
+
+[03:52:00] Caller 32 (Michael):  
+Yeah.
+
+[03:52:00] Eugene Mallove:  
+But when we get hold of cold fusion or ether technology, which we're in the process of doing, it seems, we will very rapidly, I think, become a much more powerful civilization. Hopefully, a wiser one. But that doesn't necessarily follow, does it?
 
 [03:52:19] Caller 32 (Michael):  
 Yep. All right. Well, thanks a lot.

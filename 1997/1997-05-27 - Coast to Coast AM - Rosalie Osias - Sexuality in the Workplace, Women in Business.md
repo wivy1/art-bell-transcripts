@@ -218,7 +218,19 @@ But you may be suggesting if there's one already conveniently there.
 What I'm suggesting is no. Don't put words in my mouth. What I'm suggesting is use your sexuality, but at the same time, there are people who are going to have relationships. Relationships in the office. It's been going on ever since men and women have been together in any environment, including the office, including the workplace, including the army, and if you're going to have a sexual relationship with someone in the office, at least have it with someone who can help you. What do you think?
 
 [00:33:56] Art Bell:  
-If well, look, let's tackle the military services because they're having a terrible time right now. Yeah. And it is a little bit of a different situation in the military. Well, this really yeah, it really is. I mean, not at the human relationship level, but in terms of what you can get in deep doo doo for, yeah, it is. You can get in deep trouble very easily in sexual harassment areas. Matter of fact, allegations sometimes reduce ranks nearly immediately, and so it is a little bit different in the military. Now, in the workplace, in civilian life, I absolutely understand what you're saying, and I think you're right. Now, this is going to aggravate a lot of people, and what I guess I want to know from you is, how have the women been talked into this? In other words, is there a cabal of men somewhere that has directed the women's movement, or have the women, in your opinion, done this to themselves? Set up this set of rules regarding sexual harassment and correct apparel and what you do and don't do. Who really started changing the rules?
+If well, look, let's tackle the military services because they're having a terrible time right now.
+
+[00:34:03] Rosalie Osias:  
+Yeah.
+
+[00:34:05] Art Bell:  
+And it is a little bit of a different situation in the military.
+
+[00:34:10] Rosalie Osias:  
+Well, is it really?
+
+[00:34:10] Art Bell:  
+Because of the discipline- Yeah, it really is. I mean, not at the human relationship level, but in terms of what you can get in deep doo doo for, yeah, it is. You can get in deep trouble very easily in sexual harassment areas. Matter of fact, allegations sometimes reduce ranks nearly immediately, and so it is a little bit different in the military. Now, in the workplace, in civilian life, I absolutely understand what you're saying, and I think you're right. Now, this is going to aggravate a lot of people, and what I guess I want to know from you is, how have the women been talked into this? In other words, is there a cabal of men somewhere that has directed the women's movement, or have the women, in your opinion, done this to themselves? Set up this set of rules regarding sexual harassment and correct apparel and what you do and don't do. Who really started changing the rules?
 
 [00:35:24] Rosalie Osias:  
 Well, you know, in terms of sexual, I just want to make one point about the sexual harassment situation. In that, you know, 30 years ago, women were told, you know, take your bra off and burn it. We should have really been told, you know, put on the bra and stuff it, because that's a much better deal. I think sexual harassment is just a new thing in town for a lot of women who have not made it, who are very frustrated. It seems to be a big thing on talk shows, and it gets you a little publicity-that 15 minutes of fame, you may get a few bucks out of the deal because you obviously are not going to get up there that corporate ladder, and it really ruins it for many, many, many, many women by again telling the world you know women can't handle the corporate environment, they can't handle the reality of men and women in the work environment, and so you know we're going to cry wolf, and it really ruins it for all the other women who take working very seriously and have no problem in dealing with the boys when the boys need to be dealt with. Who brainwashed women?
@@ -424,16 +436,22 @@ Yes.
 I'm curious.
 
 [00:59:03] Rosalie Osias:  
-I'm thinking of another judge that told a woman that was brought in front of her who had stolen something, and the judge, a female judge, very smart, said to her, "You know, you didn't have to go and steal anything. All you've got to do is go to a bus stop and sit on a bench and cross your legs and show some thigh, and you would have been able to make plenty of money."
+I'm thinking of another judge that told a woman that was brought in front of her who had stolen something, and the judge, a female judge, very smart, said to her, "You know, you didn't have to go and steal anything. All you've got to do is go to a bus stop and sit on a bench and cross your legs and show some thigh, and you would have been able to make plenty of money." Did you hear about that one?
 
-[00:59:26] Art Bell:  
-Did you hear about that one?
+[00:59:28] Art Bell:  
+No, no.
 
-[00:59:28] Rosalie Osias:  
-No, no. Okay.
+[00:59:29] Rosalie Osias:  
+Okay. Anyway,
 
 [00:59:29] Art Bell:  
-Anyway, going back to your story. Yeah. As you watched that whole thing unfold, and I can imagine you must have been intensely fascinated. You must have been sitting there shaking your head, saying, "What the hell is going on here? What's the matter with this woman? Why is she doing this?" I guess you looked at it. How did you look at it? I don't want to put words in your mouth.
+But going back-
+
+[00:59:30] Rosalie Osias:  
+Going back to your story.
+
+[00:59:31] Art Bell:  
+Yeah. As you watched that whole thing unfold, and I can imagine you must have been intensely fascinated. You must have been sitting there shaking your head, saying, "What the hell is going on here? What's the matter with this woman? Why is she doing this?" I guess you looked at it. How did you look at it? I don't want to put words in your mouth.
 
 [00:59:52] Rosalie Osias:  
 You know, the same way that I look at any woman that comes up with this sexual harassment, new, you know, new ice cream in town. I don't like it. I don't care for it. It's an insult to me as a woman, and it's, you know, let me get myself into the limelight. I mean, I'm ashamed of it. I don't like it, and I wish that other women would stop buying the newspaper in protest or something. Look at Montel Williams, you know, the talk show host.
@@ -1605,8 +1623,11 @@ Sure.
 [02:07:15] Art Bell:  
 Cool. Caller?
 
+[02:07:16] Rosalie Osias:  
+I'm up.
+
 [02:07:16] Caller 12 (Catherine):  
-I'm up. Yes.
+Yes.
 
 [02:07:17] Art Bell:  
 Can you stay with us for a moment?

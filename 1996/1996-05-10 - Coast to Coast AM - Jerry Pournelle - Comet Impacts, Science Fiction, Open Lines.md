@@ -371,13 +371,19 @@ You mean like a vampire?
 Like a vampire, two marks on the outside of the neck.
 
 [00:35:38] Jerry Pournelle:  
-This is a natural phenomenon, not a supernatural thing. A lizard-like creature. I know nothing about it. Where would? No, I'm afraid you've got me by surprise on that.
+This is a natural phenomenon, not a supernatural thing. A lizard-like creature?
+
+[00:35:42] Art Bell:  
+Good-
+
+[00:35:42] Jerry Pournelle:  
+I know nothing about it. Where would? No, I'm afraid you've got me by surprise on that.
 
 [00:35:48] Art Bell:  
-Okay, well that's fine. You may want to look into it at some point. It's a pretty strange story.
+Okay, well that's fine. You may want to look into it. It's a pretty strange story.
 
-[00:35:52] Jerry Pournelle:  
-Sounds interesting. Wow.
+[00:35:51] Jerry Pournelle:  
+Yeah, I'd like to. Sounds interesting. Wow.
 
 [00:35:53] Art Bell:  
 It is. Yes.
@@ -1211,10 +1217,16 @@ I'm sure you're correct, Doctor. I've had on the show many times a fellow named 
 Hoagland, yeah.
 
 [01:17:34] Art Bell:  
-Well,
+Hoagland.
 
 [01:17:34] Jerry Pournelle:  
-Yeah. Dick Hoagland used to be science advisor to Walter Cronkite. That's right. God knows how many years ago.
+Well, yeah. Dick Hoagland used to be science advisor to Walter Cronkite.
+
+[01:17:38] Art Bell:  
+That's right.
+
+[01:17:38] Jerry Pournelle:  
+God knows how many years ago.
 
 [01:17:41] Art Bell:  
 That's right.
@@ -1562,7 +1574,13 @@ Well, it's the Tijuana newspaper called the Heraldo, and it's Thursday's edition
 Thursday's edition. And what does this creature look like?
 
 [01:36:34] Caller 13 (Enrique):  
-Well, it's sort of like a mixture between like an iguana and a vampire bat. There's a picture of the overall body and then a close-up of the teeth, and so it has wings and a tail and like four sharp, very sharp fangs in the mouth. Wow! You see that, and yes, it's been around the news. Well, at least in Latin America for about the last year or so.
+Well, it's sort of like a mixture between like an iguana and a vampire bat. There's a picture of the overall body and then a close-up of the teeth, and so it has wings and a tail and like four sharp, very sharp fangs in the mouth.
+
+[01:36:50] Art Bell:  
+Wow!
+
+[01:36:50] Caller 13 (Enrique):  
+You can see that, and yes, it's been around the news. Well, at least in Latin America for about the last year or so.
 
 [01:36:56] Art Bell:  
 How hot is the news? You're in Mexico, so how hot is the news? How much is Mexican television and radio talking about this thing?

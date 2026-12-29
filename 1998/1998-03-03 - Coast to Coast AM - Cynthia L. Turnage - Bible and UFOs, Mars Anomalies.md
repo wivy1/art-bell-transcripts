@@ -719,7 +719,7 @@ Veg? Excuse me.
 Uh-huh. Absolutely.
 
 [00:32:54] Art Bell:  
-Holy mackerel, Cynthia! You're going to have to send me a lot of photographs. What kind of vegetation do you see on the moon, Fred Hill?
+Holy mackerel, Cynthia! You're going to have to send me a lot of photographs. What kind of vegetation do you see on the moon, pray tell?
 
 [00:33:03] Cynthia L. Turnage:  
 Well, it appears to just be you know shrub-like, but there's a wonderful book out by Fred Steckling, We Discovered Alien Bases on the Moon, and he states in that book that there's trees and things like that. And I'll tell you a real weird story that happened to me when I was ordering all these NASA photographs a few years back. Someone at NASA sent me microfiche of the moon, of the dark side of the moon, and I was looking at the back of it, and the whole thing is landscaped. There's land bridges, big circular walls, and when I say big, the one in China would just be nothing compared to these suckers. And
@@ -1406,7 +1406,13 @@ Yes, it was. It was a transmitter, and I bring that out in my books. I talk abou
 And I also know that there was some ancient, you know, drawings of the Hebrews when they was carrying the ark, showing them carrying the ark with bolts of lightning, which jumping out of the ark, destroying their enemies in front of them.
 
 [01:11:27] Cynthia L. Turnage:  
-That's right. And if you remember Nadab and Abihu in the Bible, they poured a libation on the ark. In other words, they poured some liquid on it. Yeah. And when they did, strange fire that could not be quenched came out and killed them. And that sounds to me like electricity.
+That's right. And if you remember Nadab and Abihu in the Bible, they poured a libation on the ark. In other words, they poured some liquid on it.
+
+[01:11:34] Caller 4 (Tom):  
+Yeah.
+
+[01:11:34] Cynthia L. Turnage:  
+And when they did, strange fire that could not be quenched came out and killed them. And that sounds to me like electricity.
 
 [01:11:41] Caller 4 (Tom):  
 Yeah, it sure does.
@@ -1426,8 +1432,14 @@ I'm on a hill. The sunshine goes up.
 [01:11:56] Art Bell:  
 Oh boy, you're real. You're really weak.
 
-[01:11:58] Caller 5:  
-I can't hear him at all. Yeah. Because I have my mouth half occupied with sunflower seeds.
+[01:11:58] Cynthia L. Turnage:  
+I can't hear him at all.
+
+[01:12:00] Art Bell:  
+Ye-
+
+[01:12:00] Caller 5:  
+Because, uh, because I have my mouth half occupied with sunflower seeds.
 
 [01:12:05] Art Bell:  
 I see. Well, you shouldn't call a radio show when you have your mouth half occupied with sunflower seeds.
@@ -2333,7 +2345,25 @@ Oh, hi. I'm calling from Rhode Island.
 Yes, sir.
 
 [01:54:52] Caller 21:  
-And actually, we the local station stops carrying you at as a five, so I don't know what you're talking about up to this point. But well, I had a comment and a question. Okay. Okay. I'll start with a question. A couple of weeks ago, you had a show which I didn't get. I was hoping you'd repeat it also sometime. But the gist of it was because I didn't get to hear the whole thing. But this it was a Christian man who I believe was a scientist and he thought that any UFO beings were devils and demons. Oh yes. And so, your guest now. How does this square with her?
+And actually, we, we, the local station stops carrying you at, as of five, so I don't know what-
+
+[01:54:58] Art Bell:  
+Aw.
+
+[01:54:58] Caller 21:  
+You're talking about up to this point. But well, I had a comment and a question.
+
+[01:55:03] Art Bell:  
+Okay.
+
+[01:55:04] Caller 21:  
+Okay. I'll start with the question. A couple of weeks ago, you had a show which I didn't get. I was hoping you'd repeat it also sometime. But the gist of it was because I didn't get to hear the whole thing. But this it was a Christian man who I believe was a scientist and he thought that any UFO beings were devils and demons.
+
+[01:55:25] Art Bell:  
+Oh yes.
+
+[01:55:25] Caller 21:  
+And so, and so, your guest now. How does this square with her?
 
 [01:55:30] Cynthia L. Turnage:  
 Well, I'll answer that.
@@ -2687,7 +2717,13 @@ Well, let me just tell you this. According to Mesopotamian texts, there was a pl
 You know, the theory that I've heard that I like best about how we got our oceans comes from a lot of astronomers who believe that we were early on bombarded by a lot of material, and we're still being bombarded today. But early on in Earth's history, we were hit by a number of comets, which are nothing but ice, of course, and water. Big comets, perhaps even moon-sized comets or larger, and did they account for the water? A lot of it was disseminated into the atmosphere and then fell as rain. Maybe, maybe not. West of the Rockies, you're on the air with Cynthia Turnage. Hi,
 
 [02:11:18] Caller 27 (Rob):  
-Hi, Art Bell. My name is Rob, and I'm from Lakewood, Washington. Yes, sir. And I have a report called Majestic Twelve.
+Hi, Art Bell. My name is Rob, and I'm from Lakewood, Washington.
+
+[02:11:22] Art Bell:  
+Yes, sir.
+
+[02:11:23] Caller 27 (Rob):  
+And I have a report called Majority Twelve.
 
 [02:11:26] Art Bell:  
 MJ-12, yeah.
@@ -2695,8 +2731,11 @@ MJ-12, yeah.
 [02:11:27] Caller 27 (Rob):  
 And have you heard of it?
 
-[02:11:28] Art Bell:  
-Yep. Yep. Everybody's heard of it, sir.
+[02:11:29] Cynthia L. Turnage:  
+Yep.
+
+[02:11:29] Art Bell:  
+Yep. Everybody's heard of it, sir.
 
 [02:11:31] Caller 27 (Rob):  
 Do you have the report?

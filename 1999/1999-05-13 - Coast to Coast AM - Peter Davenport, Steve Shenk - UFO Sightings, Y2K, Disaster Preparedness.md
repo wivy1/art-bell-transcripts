@@ -211,8 +211,11 @@ Yes.
 [00:26:48] Unknown Speaker 2 (recording):  
 It's that color of white, and it was that kind of a intensity, but yet it was traveling at such a speed. It left no tail. It wasn't like a comet. It wasn't like anything.
 
-[00:26:58] Peter Davenport:  
-Yes. That was this evening at about 9:20 p.m. over Sebring, Florida, Art.
+[00:26:58] Peter Davenport (recording):  
+Yes.
+
+[00:27:00] Peter Davenport:  
+That was this evening at about 9:20 p.m. over Sebring, Florida, Art.
 
 [00:27:04] Art Bell:  
 Oh, we are having a little flap, huh?

@@ -1169,7 +1169,13 @@ Don't have to.
 You don't have to, do you?
 
 [01:40:21] Art Bell:  
-Murder. You know, Reverend, I interviewed a pretty interesting person the other day. His name is Kent Walker, and he is the he's called the other brother, the Sante and Kenny Kimes incident. You know about that? No. The murder conviction. You don't. It's a big case. It's a big murder case. But Sante was probably as close to evil as you can imagine. She was a mother who brought her two sons up in a life of crime, grifting, and ultimately, in the case of one, murder. And they've been convicted of that murder now of a socialite.
+Murder. You know, Reverend, I interviewed a pretty interesting person the other day. His name is Kent Walker, and he is the he's called the other brother, the Sante and Kenny Kimes incident. You know about that?
+
+[01:40:42] Bob Larson:  
+No.
+
+[01:40:43] Art Bell:  
+The murder conviction. You don't. It's a big case. It's a big murder case. But Sante was probably as close to evil as you can imagine. She was a mother who brought her two sons up in a life of crime, grifting, and ultimately, in the case of one, murder. And they've been convicted of that murder now of a socialite.
 
 [01:41:07] Bob Larson:  
 Is this the mother? Oh yes, the mother and the son who killed the socialite.
@@ -1289,7 +1295,7 @@ Good Lord!
 Ah, that's incredible. All right, let's take a few calls here through the top of the hour, and see what we get. Who knows? First-time caller line, you're on the air with Reverend Larson. Hello.
 
 [01:47:34] Caller 1 (Jeremy):  
-All right, thanks a lot, Art. Good morning, Mr. Larson. My name is Jeremy. I'm calling from CFUN Radio in Vancouver. Huh. And Mr. Larson, you stated earlier in the show, I guess last hour, you were talking about the witchcraft and how the earth and sun and water and fire was just maybe a convenient way to you know explain that magic and their powers. But what do you think about you know maybe Christianity being a simple way to explain your powers, right? Like a convenient way to describe what you knew.
+All right, thanks a lot, Art. Good morning, Mr. Larson. My name is Jeremy. I'm calling from CFUN Radio in Vancouver. Huh. And Mr. Larson, you stated earlier in the show, I guess last hour, you were talking about the witchcraft and how the earth and sun and water and fire was just maybe a convenient way to you know explain that magic and their powers. But what do you think about you know maybe Christianity being a simple way to explain your powers, right? Like a convenient way to describe what you do.
 
 [01:48:07] Art Bell:  
 Fair question, I suppose. Yes.
@@ -1565,13 +1571,31 @@ Well, I don't know what's God. I think it's the greatest hubris in the world to 
 Well, I don't know about that. I don't know about that. I don't know how. It depends on how you feel about evil. Do you think that man's free will is man's free will, or do you think that people like Manson, Sante, people like that are possessed? If they are possessed, then maybe God loves the possessed as well. You would certainly have to imagine that. West of the Rockies, you're on the air. Good morning.
 
 [02:13:11] Caller 6 (John):  
-Oh, hi, Art. Hello. How's it going? This is John in Northern Idaho.
+Oh, hi, Art.
+
+[02:13:12] Art Bell:  
+Hello.
+
+[02:13:13] Caller 6 (John):  
+How's it going? This is John in Northern Idaho.
 
 [02:13:15] Art Bell:  
 Yes, sir.
 
 [02:13:16] Caller 6 (John):  
-KSPT 1400 on the AM side. Thank you. Interesting show tonight. Has he been on before with you? I don't think I never,
+KSPT 1400 on the AM side.
+
+[02:13:19] Art Bell:  
+Thank you.
+
+[02:13:20] Caller 6 (John):  
+Interesting show tonight.
+
+[02:13:23] Art Bell:  
+Mm-hmm.
+
+[02:13:24] Caller 6 (John):  
+Has he been on before with you? I don't think I never,
 
 [02:13:26] Art Bell:  
 Never,

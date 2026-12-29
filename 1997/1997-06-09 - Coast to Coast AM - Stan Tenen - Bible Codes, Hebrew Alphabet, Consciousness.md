@@ -194,7 +194,19 @@ We literally folded the text of Genesis up into a form that generated the letter
 A model human hand.
 
 [00:27:27] Stan Tenen:  
-When you put your thumb up into the vortex and cup it in your hand, it's as if you stick your thumb into a hole in a bowling ball and pull out a chunk. Right. If it was like a hollow bowling ball, so you just have the shell of the ball on around your hand. Sure. Well, this little model hand fits your hand like a glove, and when you put it on your hand, it's extraordinary. Anything in your hand, you can see in your mind's eye immediately. You can reach behind you and pick up a salt shaker or a spoon from the table, and you know the difference. Unless you're drunk, even with your eyes closed, you can make your fingertip touch the tip of your nose. You'll always know where your hand is. Anyone practicing for a minute or two can learn to do this. And so immediately, I could see the shape in my mind's eye. And then something even more astonishing happened. As I tipped my hand so as to see the outline of different letters, I noticed that my hand was making certain gestures. Now, in Hebrew and in Greek and Arabic, to a lesser extent, actually in Arabic in the equivalent way, in Greek to a lesser extent, each of the letters has not only a name, but the name has a meaning. You know, as we say, A is for apple, B is for boy, C is for cat, when we teach the ABCs in English.
+When you put your thumb up into the vortex and cup it in your hand, it's as if you stick your thumb into a hole in a bowling ball and pull out a chunk.
+
+[00:27:34] Art Bell:  
+Right.
+
+[00:27:34] Stan Tenen:  
+If it was like a hollow bowling ball, so you just have the shell of the ball on around your hand.
+
+[00:27:38] Art Bell:  
+Sure.
+
+[00:27:39] Stan Tenen:  
+Well, this little model hand fits your hand like a glove, and when you put it on your hand, it's extraordinary. Anything in your hand, you can see in your mind's eye immediately. You can reach behind you and pick up a salt shaker or a spoon from the table, and you know the difference. Unless you're drunk, even with your eyes closed, you can make your fingertip touch the tip of your nose. You'll always know where your hand is. Anyone practicing for a minute or two can learn to do this. And so immediately, I could see the shape in my mind's eye. And then something even more astonishing happened. As I tipped my hand so as to see the outline of different letters, I noticed that my hand was making certain gestures. Now, in Hebrew and in Greek and Arabic, to a lesser extent, actually in Arabic in the equivalent way, in Greek to a lesser extent, each of the letters has not only a name, but the name has a meaning. You know, as we say, A is for apple, B is for boy, C is for cat, when we teach the ABCs in English.
 
 [00:28:37] Art Bell:  
 That's right.
@@ -222,7 +234,13 @@ Well, we've gone way far from JPL. JPL didn't use anything. We got in the hand. 
 But using base two, it was still, nevertheless, a universal attempt.
 
 [00:34:07] Stan Tenen:  
-Yeah, they were looking for a different level of universality, and the hand model we made, also the shape of it is based on squaring the circle. And let me just close the circle here. One of the reasons we're talking tonight is because one of my closest friends and collaborators on this work, and hopefully I've contributed a little to his work, is Richard Hoagland. And as you know, Hoagland and Torun have come up with this incredible understanding of the area on Mars near the face, where they find these repetitive demonstrations of a model of a tetrahedron and a sphere. Correct. Well, a tetrahedron, which the same as mine, is a linear form, and a sphere is a circular form. That's another way to represent this squaring the circle, this riddle of the transcendental relationship between consciousness and physics. And what I have found is the same philosophical model is embodied in the Hebrew Bible, and by the way, also in the Christian Bible and in the Quran in different ways, is the same as what's on Mars. That in fact, what we've found is, in the sense, the hand, not Mars. The meaning a kind of-I'm playing on words here. It's the mark of consciousness, the mark of deliberate design, the mark of a creature that knows itself and can discover its place in the universe.
+Yeah, they were looking for a different level of universality, and the hand model we made, also the shape of it is based on squaring the circle. And let me just close the circle here. One of the reasons we're talking tonight is because one of my closest friends and collaborators on this work, and hopefully I've contributed a little to his work, is Richard Hoagland. And as you know, Hoagland and Torun have come up with this incredible understanding of the area on Mars near the face, where they find these repetitive demonstrations of a model of a tetrahedron and a sphere.
+
+[00:34:39] Art Bell:  
+Correct.
+
+[00:34:41] Stan Tenen:  
+Well, a tetrahedron, which the same as mine, is a linear form, and a sphere is a circular form. That's another way to represent this squaring the circle, this riddle of the transcendental relationship between consciousness and physics. And what I have found is the same philosophical model is embodied in the Hebrew Bible, and by the way, also in the Christian Bible and in the Quran in different ways, is the same as what's on Mars. That in fact, what we've found is, in the sense, the hand, not Mars. The meaning a kind of-I'm playing on words here. It's the mark of consciousness, the mark of deliberate design, the mark of a creature that knows itself and can discover its place in the universe.
 
 [00:35:26] Art Bell:  
 Right. And put more simply, there was intelligent life on Mars.
@@ -547,7 +565,13 @@ That's probably correct in some context. The Hebrew word ruach can mean spirit o
 All right, you began at the beginning with Genesis. How far have you gone in trying to determine if this skip code continues?
 
 [01:04:44] Stan Tenen:  
-Excellent question. Before I knew of the statistical work, I had to do this work because it was important to find out. My first thought when I saw these patterns at the beginning of the Hebrew text of Genesis was, how far do they go? If this was only the first verse, it could have been a coincidence. It could have been a preamble. Sure. I mean, there are a lot of simple explanations.
+Excellent question. Before I knew of the statistical work, I had to do this work because it was important to find out. My first thought when I saw these patterns at the beginning of the Hebrew text of Genesis was, how far do they go? If this was only the first verse, it could have been a coincidence. It could have been a preamble.
+
+[01:05:02] Art Bell:  
+Sure.
+
+[01:05:02] Stan Tenen:  
+I mean, there are a lot of simple explanations.
 
 [01:05:04] Art Bell:  
 Exactly.
@@ -683,7 +707,13 @@ Well, if you understand what I'm saying in an overly simplistic way, then it's v
 What reaction did you get?
 
 [01:21:45] Stan Tenen:  
-Well, it depends on how long people are willing to listen. As you noticed with the audience tonight, the first hour you have to get through because it's very hard, and this takes a kind of turn in perspective. And there's really no way to get all the facts on the table all at once. So people who come upon this casually, take one look at it and respond according to their past experiences. If they've been open to probabilistic ideas, they may listen more. If they've been closed, they walk away. But anyone who is sat down with this for more than a few hours, you know, it doesn't take more than a day or so, but certainly more than a few hours, and has gone through the references and has checked the models and checked the text and seen what this applies to, people's faces literally flush over. Sure. People really are stunned. You have to be a little up to speed on the material to realize what a breakthrough this is. And it's a breakthrough. It's not the finished work. This is just a breakthrough. But this perspective, when it's pursued and validated and refined, can be enormously healing. I wanted before the break. There was something I wanted to pass on to the audience because it's really important to me.
+Well, it depends on how long people are willing to listen. As you noticed with the audience tonight, the first hour you have to get through because it's very hard, and this takes a kind of turn in perspective. And there's really no way to get all the facts on the table all at once. So people who come upon this casually, take one look at it and respond according to their past experiences. If they've been open to probabilistic ideas, they may listen more. If they've been closed, they walk away. But anyone who is sat down with this for more than a few hours, you know, it doesn't take more than a day or so, but certainly more than a few hours, and has gone through the references and has checked the models and checked the text and seen what this applies to, people's faces literally flush over.
+
+[01:22:29] Art Bell:  
+Sure.
+
+[01:22:29] Stan Tenen:  
+People really are stunned. You have to be a little up to speed on the material to realize what a breakthrough this is. And it's a breakthrough. It's not the finished work. This is just a breakthrough. But this perspective, when it's pursued and validated and refined, can be enormously healing. I wanted before the break. There was something I wanted to pass on to the audience because it's really important to me.
 
 [01:22:53] Art Bell:  
 Yes.

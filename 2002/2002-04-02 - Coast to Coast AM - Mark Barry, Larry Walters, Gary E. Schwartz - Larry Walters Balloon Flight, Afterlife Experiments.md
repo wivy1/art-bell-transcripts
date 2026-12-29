@@ -1918,7 +1918,13 @@ Yes, that's number one. Number two. Susy has also now verified via Janet that sh
 Ah, so now we are to imagine that from the other side, they see our linear time progression as a person from 10,000 feet would see a road and a car traveling along a road and everything that it was about to encounter.
 
 [02:00:42] Gary E. Schwartz:  
-That's right. In fact, that's a very good metaphor. Thank you, Art. That's beautiful. That's a very good way of you know trying to express what that what.
+That's right. In fact, that's a very good metaphor. Thank you, Art. That's beautiful.
+
+[02:00:46] Art Bell:  
+Mm.
+
+[02:00:46] Gary E. Schwartz:  
+That's a very good way of you know trying to express what that what.
 
 [02:00:51] Art Bell:  
 Well, the guy down on the road obviously can only see to the horizon at 10,000 feet. You're going to be able to see what that car is going to get to in 20 miles, 40 miles.

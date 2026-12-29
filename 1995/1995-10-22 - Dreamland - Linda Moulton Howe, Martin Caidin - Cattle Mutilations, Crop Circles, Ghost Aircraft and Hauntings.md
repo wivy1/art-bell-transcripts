@@ -1426,7 +1426,13 @@ Why do you think that would be?
 Because of the energy being expended, both in the munitions and the movement of all these different forces. Well, you can't move an army without generating a field of electricity, without generating an energy field all about you. It's just like a small ship going through the ocean compared to the Queen Mary. One's going to raise hell as it goes through the water. All they're doing is simply going straight ahead.
 
 [02:05:18] Art Bell:  
-All right. And this: take a commercial pilot today. If he sees something like a UFO, I mean, remember close encounters. Do you want to report one of those? I don't want to report one of those things. That's correct. The question is, what does a pilot face when he reports a UFO?
+All right. And this: take a commercial pilot today. If he sees something like a UFO, I mean, remember close encounters. Do you want to report one of those? I don't want to report one of those things.
+
+[02:05:32] Martin Caidin:  
+That's right.
+
+[02:05:32] Art Bell:  
+The question is, what does a pilot face when he reports a UFO?
 
 [02:05:39] Martin Caidin:  
 Usually, the loss of his job.

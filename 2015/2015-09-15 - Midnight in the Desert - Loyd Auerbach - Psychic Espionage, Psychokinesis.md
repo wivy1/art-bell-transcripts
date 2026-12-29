@@ -77,7 +77,13 @@ I mean, it's easy to get caught on little things, but I mean, end of the world s
 Right. Right.
 
 [00:13:24] Art Bell:  
-Okay. In fact, yeah, I called Loyd about this, and I said, "Hey, you know, we're going to be asking, talking about this tonight, and you need to be prepared to comment on it." So that's why I called him, and he checked into it, and we both found out about the same time that it was,
+Okay.
+
+[00:13:24] Loyd Auerbach:  
+Yeah.
+
+[00:13:25] Art Bell:  
+All right. In fact, yeah, I called Loyd about this, and I said, "Hey, you know, we're going to be asking, talking about this tonight, and you need to be prepared to comment on it." So that's why I called him, and he checked into it, and we both found out about the same time that it was,
 
 [00:13:39] Loyd Auerbach:  
 Yeah.
@@ -1025,10 +1031,10 @@ Yeah, yeah, I'm listening.
 You win. I'm going to hold you over. I'm going to try and get my guests back. I could never possibly describe all of this to them, so I'm going to let you do it. Okay.
 
 [01:32:51] Caller 4 (Plasmon Polariton):  
-That's hard to write.
+Yeah, it's hard to write that down.
 
 [01:32:52] Art Bell:  
-All right, that's right. Hold on, please. Thank you.
+All right. All right, that's right. Hold on, please. Thank you.
 
 [01:32:54] Ross Mitchell (recording):  
 Want to take a ride from the high desert and the great American Southwest? This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
@@ -1061,7 +1067,13 @@ Okay. Try to make it really succinct here. I had developed this pattern light th
 So a transference of a generated vision or whatever it was you saw. Okay, I get it.
 
 [01:35:37] Caller 4 (Plasmon Polariton):  
-It was a group of six who were actively seeing the vision, and the other ones started picking up on it. The other 100 and some people.
+It was a group of six who were actively
+
+[01:35:39] Art Bell:  
+Right.
+
+[01:35:40] Caller 4 (Plasmon Polariton):  
+seeing the vision, and the other ones started picking up on it. The other 100 and some people.
 
 [01:35:43] Art Bell:  
 Right. Okay. I think we've got it, Loyd.
@@ -1414,8 +1426,8 @@ And you're 80 now, right?
 [02:06:24] Caller 10:  
 Yeah. Yes. Yep. That's it.
 
-[02:06:27] Art Bell:  
-I'm kidding.
+[02:06:26] Art Bell:  
+Yeah, I'm kidding.
 
 [02:06:27] Caller 10:  
 Really glad that you're back on the air.

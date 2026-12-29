@@ -161,13 +161,19 @@ Well, this is so exciting. Yeah, it's like a Mars lunar rover. What she's talkin
 That's exactly right. That's what went into my mind when I said, "This is exciting," because the idea that they could be able to be rolling around among the structures that you can see in the side scan sonar image that I've got right now will be really something. And because they are trying to do this now themselves, because of all of the legal complexities that they have run into in trying to put together all of the... they tried originally exclusive deals with some companies, and there's legal problems between Cuba and some of the work that they were trying in the United States,
 
 [00:17:18] Art Bell:  
-You know, Linda, I'm looking at these side scans right... by God, it does look like a city. Isn't that something? Yeah, it looks like streets. It really is something.
+You know, Linda, I'm looking at these side scans right... by God, it does look like a city.
 
-[00:17:28] Linda Moulton Howe:  
-I know.
+[00:17:23] Linda Moulton Howe:  
+Isn't that something?
+
+[00:17:24] Art Bell:  
+Yeah, it looks like streets.
+
+[00:17:27] Linda Moulton Howe:  
+It really is something. I know.
 
 [00:17:28] Art Bell:  
-Buildings. That is the way you would describe it.
+It looks like buildings. That is the way you would describe it.
 
 [00:17:31] Linda Moulton Howe:  
 Yeah, sure. And they can be reached.
@@ -493,7 +499,13 @@ And the hardest thing is to when you have a true spiritual experience, if that's
 Right.
 
 [00:54:40] Caller 1:  
-But the interesting thing also was, it's hard to explain spiritual things in normal words, and I'll try to explain it. If you could take a rose and put it into a tea kettle, right? And then the steam coming out of that tea kettle now could reform that rose. You've seen steam come out of a tea kettle. How it vibrates, or anything in front of it. Yes. Now that's how flowers looked on the other side. I mean, literally everything was vibrating with life. There was a vibration of life.
+But the interesting thing also was, it's hard to explain spiritual things in normal words, and I'll try to explain it. If you could take a rose and put it into a tea kettle, right? And then the steam coming out of that tea kettle now could reform that rose. You've seen steam come out of a tea kettle. How it vibrates, or anything in front of it.
+
+[00:55:03] Art Bell:  
+Yes.
+
+[00:55:03] Caller 1:  
+Now that's how flowers looked on the other side. I mean, literally everything was vibrating with life. There was a vibration of life.
 
 [00:55:13] Art Bell:  
 How do you feel about death now?
@@ -1855,12 +1867,12 @@ I didn't catch his name though.
 Well, I didn't get his name either. But he thinks that you're his sister.
 
 [01:51:29] Caller 17 (Carol):  
-Right, the brother. What state is he from? I have a brother in-
+Right, the brother. What state is he from? I have a brother in Florida.
 
 [01:51:33] Art Bell:  
 Hold on. Hold on. Are you there?
 
-[01:51:35] Caller 17 (Carol):  
+[01:51:35] Caller 18 (Mark):  
 Yeah.
 
 [01:51:35] Art Bell:  
@@ -2422,7 +2434,13 @@ For a few days here. You know, we got the National Guard here now.
 Yeah, I heard that National Guard's around.
 
 [02:11:40] Caller 25:  
-Because where I am, actually, the Olympic torch is coming down here New Year's Eve, right down our street. So we got the National Guard here. We got 20 dump trucks lining down the street, and we're just waiting to get plowed out. Wow. It's pretty amazing.
+Because where I am, actually, the Olympic torch is coming down here New Year's Eve, right down our street. So we got the National Guard here. We got 20 dump trucks lining down the street, and we're just waiting to get plowed out.
+
+[02:11:54] Art Bell:  
+Wow.
+
+[02:11:55] Caller 25:  
+It's pretty amazing.
 
 [02:11:56] Art Bell:  
 It is amazing. All right, sir, you have a prediction.
@@ -2596,7 +2614,13 @@ Yeah. Well, it was exactly, and it was like a bunch of octagon rays coming.
 Okay. Okay. The answer to your question is, I have never experienced it, although I know what it is, and I've talked to plenty of people who have, so I know it's real.
 
 [02:18:40] Caller 28 (Jamie):  
-It was really interesting to see. I was like, wow. And then at the end, they showed after it cleared or whatever, they showed like this red dot.
+It was really interesting to see. I was like, wow.
+
+[02:18:44] Art Bell:  
+Yeah, I know.
+
+[02:18:44] Caller 28 (Jamie):  
+And then at the end, they showed after it cleared or whatever, they showed like this red dot.
 
 [02:18:49] Art Bell:  
 Yep.

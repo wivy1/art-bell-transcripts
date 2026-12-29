@@ -1247,10 +1247,10 @@ And I can tell you that, that there has been a response.
 I agree.
 
 [02:27:59] Stephen Bassett:  
-And the Phoenix New Times is acting irresponsibly, and I'm going to point all of that out. I just don't want to get into a defense of Jim Dilettoso. I will address it, but for people to understand how rottenness is, they've got to get beyond Dilettoso and look at a larger picture. Now, let's go back to this article. One of the people he goes after is Jim Marrs.
+And the Phoenix New Times is acting irresponsibly, and I'm going to point all of that out. I just don't want to get into a defense of Jim Dilettoso. I will address it, but for people to understand how rottenness is, they've got to get beyond Dilettoso and look at a larger picture. Now, let's go back to this article. One of the people he goes after is Jim Marrs. All right?
 
 [02:28:19] Art Bell:  
-All right. Yeah.
+Mm-hmm. Yep.
 
 [02:28:20] Stephen Bassett:  
 Jim Marrs has written several books.

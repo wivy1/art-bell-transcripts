@@ -571,7 +571,7 @@ What happened to us? That is Duncan and I.
 Yes.
 
 [01:06:55] Al Bielek:  
-In the first 30 seconds, everything appeared to be normal. After the equipment was operational, then we noticed strange wavering in the tubes, and then some strange electrical arcing started to take place in the control room. Now this was totally unprecedented because there was no high voltage right there, and that could induce such arcing. Nevertheless, it happened. It was continuing. We tried to raise somebody on the radio because the another change in the interim was they put a direct link to the radio transmitter and a receiver in our control room, rather than going through a remote signaling system and a remote link, radio tower, so to speak, and we raised no one, couldn't hear anyone, so we're on our own.
+In the first 30 seconds, everything appeared to be normal. After the equipment was operational, then we noticed strange wavering in the tubes, and then some strange electrical arcing started to take place in the control room. Now this was totally unprecedented because there was no high voltage right there, and that could induce such arc-over. Nevertheless, it happened. It was continuing. We tried to raise somebody on the radio because the another change in the interim was they put a direct link to the radio transmitter and a receiver in our control room, rather than going through a remote signaling system and a remote link, radio tower, so to speak, and we raised no one, couldn't hear anyone, so we're on our own.
 
 We decided at that point, well, this equipment's going haywire; this is not according to plan. We better shut it down. Went to the main control handles for the main AC power to the equipment, and we yanked them and grabbed down them, tried to force them, they wouldn't budge. We could not break power connection. Conditions continue to get worse in the control room, so we decided let's get out of here.
 
@@ -825,7 +825,13 @@ In any case, there is a problem there. If you have not been exposed to this, yea
 All right. Line two. You're on the air with Al Bielek in Phoenix, Hi.
 
 [01:33:56] Caller 3:  
-Morning. Good morning. There's a lot of questions. Of course, it's kind of hard to. So I want to ask one very important one. Do you have what you said in a book?
+Morning.
+
+[01:33:57] Al Bielek:  
+Good morning.
+
+[01:33:57] Caller 3:  
+There's a lot of questions. Of course, it's kind of hard to. So I want to ask one very important one. Do you have what you said in a book?
 
 [01:34:06] Al Bielek:  
 I'm sorry. What was that?
@@ -834,9 +840,15 @@ I'm sorry. What was that?
 Yeah. Do you have what you this story that you've just told us? Have you written a book about it, Al?
 
 [01:34:12] Al Bielek:  
-Yes. As a matter of fact, what's the name of my author? With Brad Steiger in the book entitled The Philadelphia Experiment and Other UFO Conspiracies.
+Yes. As a matter of fact-
 
-[01:34:20] Art Bell:  
+[01:34:14] Caller 3:  
+What's the name of it?
+
+[01:34:15] Al Bielek:  
+Joint author with Brad Steiger in the book entitled The Philadelphia Experiment and Other UFO Conspiracies.
+
+[01:34:20] Caller 3:  
 Okay.
 
 [01:34:21] Al Bielek:  

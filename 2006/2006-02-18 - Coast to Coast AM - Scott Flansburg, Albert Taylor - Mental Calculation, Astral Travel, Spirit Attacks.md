@@ -2572,10 +2572,16 @@ It's going to be souls who've never been incarnated on this planet as humans. Th
 Okay, you said you discovered pets.
 
 [02:19:56] Albert Taylor:  
-Pardon me? Yeah, my dog.
+Pardon me?
 
-[02:19:58] Art Bell:  
-Yes, all right. Does that imply to you that our pets have souls exactly as we do?
+[02:19:56] Art Bell:  
+You said-
+
+[02:19:56] Albert Taylor:  
+Yeah, my dog.
+
+[02:19:57] Art Bell:  
+You said- Yes, all right. Does that imply to you that our pets have souls exactly as we do?
 
 [02:20:07] Albert Taylor:  
 I - it existed. I petted it. It was functional. I'd say it was as close to what we are as anything else is. Exactly, I don't know.

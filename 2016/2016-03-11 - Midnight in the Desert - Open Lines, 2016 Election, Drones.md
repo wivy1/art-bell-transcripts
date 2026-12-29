@@ -327,7 +327,13 @@ Okay, I do have one more.
 I'm kidding, sir. Thank you very much for the call. Have a great night. Anyway, good. I'm glad to hear you guys are jumping on it. It is interesting. Love him, hate him, with unmitigated hate, whatever. It's interesting. It is the most interesting political season I think I'll ever see in my life. It's even better than House of Cards, and I love House of Cards. Binge watch it whenever I can. But anybody out there, Mister and Missus Trump, for by acclamation, right? Some of you will know what that means. Hello there, Myrtle Beach, I think.
 
 [00:42:45] Caller 5 (Jason):  
-Yes. Hey, Art. This is Jason. Yeah. About the ref- in reference to the drones that you were talking about.
+Yes. Hey, Art.
+
+[00:42:47] Art Bell:  
+Hey.
+
+[00:42:47] Caller 5 (Jason):  
+This is Jason. I, um, about the ref- in reference to the drones that you were talking about.
 
 [00:42:53] Art Bell:  
 Oh yes.
@@ -464,7 +470,13 @@ Yeah. Thanks for that. I'll remember it when I'm climbing.
 Yep. Yeah. All right. That's all I got for you, Art.
 
 [00:50:20] Art Bell:  
-That's it. All right. Thank you very much. Have a good, good morning or whatever it is wherever you are. Hello there. You're on the air.
+That's it. All right. Thank you very much. Have a good,
+
+[00:50:23] Caller 6:  
+All right, bye.
+
+[00:50:24] Art Bell:  
+good morning or whatever it is wherever you are. Hello there. You're on the air.
 
 [00:50:30] Caller 7:  
 Hello, Art.
@@ -641,10 +653,10 @@ Okay.
 Would you? Would you? You. What you do? If you go to a Trump rally and you're going to protest, you know, you need to layer up. They take your coat. You got another one underneath.
 
 [00:55:55] Caller 8 (Heather):  
-Yeah. All right.
+Yeah.
 
 [00:55:57] Art Bell:  
-Thank you for the call and take care. And you are on the air wherever you are. Hello. Hello? Huh? What? Yes?
+All right. Thank you for the call and take care. And you are on the air wherever you are. Hello. Hello? Huh? What? Yes?
 
 [00:56:12] Caller 9:  
 Hello?
@@ -730,7 +742,7 @@ Okay, you're going to the general.
 I've only voted twice since I've gotten-
 
 [00:57:33] Art Bell:  
-You are going to the general, though, right?
+You're going to the- You are going to the general, though, right?
 
 [00:57:37] Caller 9:  
 Going to? Oh yeah, yes. Oh, absolutely.

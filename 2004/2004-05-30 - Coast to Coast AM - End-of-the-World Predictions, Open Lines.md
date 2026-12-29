@@ -2502,8 +2502,8 @@ Excuse me.
 [01:57:30] Art Bell:  
 I said Edna's going to take care of you. Your fate is here. When Edna, I'm surprised Edna hasn't come in from the other room and laid one of those frying pans right across your no doubt balding head.
 
-[01:57:41] Caller 31 (J.C. Webster III):  
-Tell you something. Oh, you advocate. You constantly advocate violence.
+[01:57:39] Caller 31 (J.C. Webster III):  
+Let me tell you something. Oh, you advocate. You constantly advocate violence.
 
 [01:57:46] Art Bell:  
 No, that was not advocating violence. That was being surprised that it hasn't occurred yet.
@@ -2875,7 +2875,13 @@ Well, no, you have to think of yourself as a sanitary engineer.
 Exactly. Professional sewer worker.
 
 [02:13:29] Art Bell:  
-Yes, indeed. All right. Thank you very much for the call. Goodbye. So there you have it. His view. I lean toward the biological end of things. I really do. You heard me. The end of the world sound would be. I'm the beginning shot of the end of everything. Wildcard line, you're on the air. Hello.
+Yes, indeed. All right. Thank you very much for the call.
+
+[02:13:32] Caller 36:  
+All right. Bye.
+
+[02:13:33] Art Bell:  
+Goodbye. And so there you have it. His view. I lean toward the biological end of things. I really do. You heard me. The end of the world sound would be. I'm the beginning shot of the end of everything. Wildcard line, you're on the air. Hello.
 
 [02:13:50] Caller 37:  
 Yeah, your theory about that biological thing, that's probably how it's going to happen. But I think we can actually keep the end of the world from happening if we learn to love one another, and if we went back to the basis. This country was based on freedom, and they're taking away our freedom and the right to worship whatever God that you see fit to worship, in whatever way you see fit to worship, and more freedoms are being taken away.

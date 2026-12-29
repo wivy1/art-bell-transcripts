@@ -614,9 +614,15 @@ Well, they figured the ones over in Asia was from the Egyptians, and they said t
 And in South and Central America, I mean, those Egyptians really got around.
 
 [00:39:49] Caller 9 (Chuck):  
-Oh yeah, they said that what the cows that they used and all the food that they used that it was.
+Oh yeah, they said that what the cows that they used and all the food that they used, that it was-
 
 [00:39:58] Art Bell:  
+You think the Mayans-
+
+[00:39:59] Caller 9 (Chuck):  
+Incredible.
+
+[00:39:59] Art Bell:  
 You think the Mayans learned the art of pyramid building from the Egyptians, or I mean, how did that happen? I mean, it just wasn't the same world, sir.
 
 [00:40:07] Caller 9 (Chuck):  
@@ -2228,10 +2234,10 @@ No, we've gotten some fantastic ones in broad daylight. So the time doesn't matt
 The time or yeah, I guess it's just human beings who attach the darkness and with the fear with the
 
 [02:09:36] Barbara McBeath:  
-You know there's less noise happening
+You know there's less noise at night.
 
-[02:09:38] Art Bell:  
-Of the unknown, but to somebody on the other side they don't know day from night, do they?
+[02:09:37] Art Bell:  
+The happening of the unknown, but to somebody on the other side they don't know day from night, do they?
 
 [02:09:42] Barbara McBeath:  
 No, if they're there, they're there. You know and you know there is less noise at nighttime. You know, there's not as much traffic. There's not you're not having to be bothered by other people in the cemetery at nighttime. But other than that, you can still record EVP during the day.

@@ -252,7 +252,13 @@ Well, now let's hold it to cloning. What's your view of cloning?
 My view of cloning is like it's mixed emotions because you know, for one thing, it's tampering with things that should be done by God. But there's another side to it too. If it can help people and save lives,
 
 [00:19:28] Art Bell:  
-I wonder if people are upset it. You know, they were shocked and surprised when we cloned Dolly the sheep. You remember that? Yeah. But now all of a sudden that it's a human being, it's a whole different story. And all of a sudden it's really, really big news. We've cloned a human being. Do you think that people are angry because there's not apparently a lot of difference and difficulty between cloning Dolly and cloning the human of human being?
+I wonder if people are upset it. You know, they were shocked and surprised when we cloned Dolly the sheep. You remember that?
+
+[00:19:36] Caller 3 (Nancy):  
+Yeah. Yeah.
+
+[00:19:37] Art Bell:  
+But now all of a sudden that it's a human being, it's a whole different story. And all of a sudden it's really, really big news. We've cloned a human being. Do you think that people are angry because there's not apparently a lot of difference and difficulty between cloning Dolly and cloning the human of human being?
 
 [00:19:57] Caller 3 (Nancy):  
 I think that there are going to be people who are going to be angry about it anyway, regardless of what they do. It's just something to complain about.
@@ -351,13 +357,13 @@ You're exactly right, sir. I've said it for a long time in private labs somewher
 Amen.
 
 [00:30:33] Art Bell:  
-I appreciate the call, sir. All right. It's just that what I think the shocker of this is that we now know it's possible. All they had to do was let it to grow, and it would be a being. I'm not going to say human being because I don't know. It would be a created being. Now, it's not totally our creation. That's yet another way to look at it. In other words, the information from the egg, the information from the skin, continues to be human DNA on both sides, right? So it's just that we are artificially joining them instead of the normal act of love. Artificially joining them. Now, the next step, of course, is manipulation, and that's not very far behind. So, could you create a clone that would be not intelligent, one that could do the and the work for you without complaint. Yes, very soon. That can be done. Will we do it? I agree with the last caller. We will probably do whatever we can, and when has that ever stopped us? Ever. East of the Rockies, you are on the air.
+I appreciate the call, sir. All right. It's just that what I think the shocker of this is that we now know it's possible. All they had to do was let it to grow, and it would be a being. I'm not going to say human being because I don't know. It would be a created being. Now, it's not totally our creation. That's yet another way to look at it. In other words, the information from the egg, the information from the skin, continues to be human DNA on both sides, right? So it's just that we are artificially joining them instead of the normal act of love. Artificially joining them. Now, the next step, of course, is manipulation, and that's not very far behind. So, could you create a clone that would be not intelligent, one that could do the and the work for you without complaint. Yes, very soon. That can be done. Will we do it? I agree with the last caller. We will probably do whatever we can, and when has that ever stopped us? Ever. East of the Rockies, you are on the air. Good morning. Hello?
 
-[00:31:50] Caller 6 (Barb):  
-Good morning.
+[00:31:51] Caller 6 (Barb):  
+Hello?
 
-[00:31:51] Art Bell:  
-Hello. Hello. Hello. I can barely hear you, ma'am.
+[00:31:52] Art Bell:  
+Hello. I can barely hear you, ma'am.
 
 [00:31:53] Caller 6 (Barb):  
 Oh. Oh. Okay.
@@ -618,13 +624,13 @@ It's definitely.
 Would you feel guilt? I assume that you would go ahead and do it. That was an honest answer. Do you think you would feel guilt?
 
 [00:42:41] Caller 8:  
-Maybe that would be the balancing how would I feel like I'm taking from someone, but that at the outset, wouldn't the purpose be for this outcome for me?
+Maybe that would be the balancing how would I feel like I'm taking from someone, but that at the outset, wouldn't the purpose be for this outcome for me to be receiving it?
 
 [00:42:56] Art Bell:  
-Oh yes. Oh, absolutely. Oh, absolutely.
+Oh yes. Oh, absolutely.
 
 [00:42:58] Caller 8:  
-Might have to go well. Okay.
+So I might have to go, well, okay, you know.
 
 [00:42:59] Art Bell:  
 Absolutely, but it still might be murder. All right. Well, listen. I appreciate. We're going to have a guest on this subject. Yes. Thank you for calling, sir. You take care. I'm Art Bell. Glenn Kimball is next with a discovery made in Illinois in the ground. It's amazing. Stay right where you are, as the saying goes. Don't touch that dial.
@@ -662,7 +668,13 @@ Well, they can't even explain what happened in Egypt. If you speak with Zahi Haw
 Well, he has the advantage because they have the Nile River right there, and they… at least they had… they could move timber up the Nile and use timber and levering these things or rolling the stones in Egypt. We're talking above the timber line.
 
 [00:50:01] Art Bell:  
-Yeah, but nobody has duplicated it. The Japanese tried to duplicate that, Glenn, and they could not.
+Yeah, but nobody has duplicated it. The Japanese tried to duplicate that,
+
+[00:50:04] Glenn Kimball:  
+True enough.
+
+[00:50:05] Art Bell:  
+Glenn, and they could not.
 
 [00:50:07] Glenn Kimball:  
 That's true.
@@ -839,7 +851,13 @@ Absolutely not. We were buying a story for the new for the magazine.
 A story for the magazine.
 
 [01:05:40] Glenn Kimball:  
-Right. Which is totally logical. I mean, you do that from time to time. Huh. And it was such a big story that we thought we'd get some good press, or at least Wayne thought he'd get some good press out of that. And the fact of the matter remains is that the gentleman didn't come through, and so in essence, they parted sheets at that moment, and what eventually happened here was that Wayne went to the property owners. They denied that there was any archaeology on the site, but Wayne, being the intrepid explorer, this guy has got more enthusiasm than you and I both. My God, this guy is really a go getter, and he has to be to do the kind of work he does in the journalistic field. So, but in either case, what they did is they went and Discovery Resources had some equipment. They had some GPRs and sonograms and GPRs.
+Right. Which is totally logical. I mean, you do that from time to time.
+
+[01:05:45] Art Bell:  
+Uh-huh.
+
+[01:05:46] Glenn Kimball:  
+And it was such a big story that we thought we'd get some good press, or at least Wayne thought he'd get some good press out of that. And the fact of the matter remains is that the gentleman didn't come through, and so in essence, they parted sheets at that moment, and what eventually happened here was that Wayne went to the property owners. They denied that there was any archaeology on the site, but Wayne, being the intrepid explorer, this guy has got more enthusiasm than you and I both. My God, this guy is really a go getter, and he has to be to do the kind of work he does in the journalistic field. So, but in either case, what they did is they went and Discovery Resources had some equipment. They had some GPRs and sonograms and GPRs.
 
 [01:06:34] Art Bell:  
 What's a GPR?
@@ -1391,7 +1409,13 @@ If you go back up to the map, you can find those same four spaces there as you j
 I see them. Yes.
 
 [01:28:28] Glenn Kimball:  
-And they're all yellow. And the reason why they are yellow is for a very important reason, because inside those spaces we have detected hits for gold.
+And they're all yellow.
+
+[01:28:30] Art Bell:  
+Yes.
+
+[01:28:30] Glenn Kimball:  
+And the reason why they are yellow is for a very important reason, because inside those spaces we have detected hits for gold.
 
 [01:28:40] Art Bell:  
 Now that's interesting. I, for example, own a metal detector, and I still have not figured out how it works, Glenn. But this metal detector, and I've proven it to myself, can detect gold, silver. It'll tell you in its digital readout if it's a ring and what kind of precious metal it is, and how far down in the earth it is. And I don't have the slightest clue how this metal detector, a very modern one, delineates between precious metals. As a matter of fact, it will even tell you if it's junk metal, and how do these things delineate between precious metals and junk?
@@ -1700,7 +1724,7 @@ Okay. Let's hear it.
 This came from a collection in Southern Illinois. A very gracious gentleman allowed us. He spread out his whole collection, which was formidable, very varied. It looked like it. There wasn't two. There weren't two pieces that were similar.
 
 [01:47:10] Art Bell:  
-And again, this man represented to you that this was given or sold to him by people who claimed it came from the cave in Illinois.
+All right. And again, this man represented to you that this was given or sold to him by people who claimed it came from the cave in Illinois.
 
 [01:47:20] Glenn Kimball:  
 Exactly.

@@ -944,10 +944,22 @@ I see. So maybe somebody out there is trying to tell you something.
 Well, I've considered a number of things. Somebody called and said, "Well, maybe there's some black ops. You live out there in the desert. Maybe somebody's got a lot of radiation in the air." And then somebody called and said, "Well, you know, maybe it's all the radio and TV transmitting and that big soup of RF that's always around us that somehow now you're managing to gather in." To which I, my wife then said, "Well, then if they put on a bad program, wouldn't that degrade the voltage?" She actually said that.
 
 [01:29:43] Michio Kaku:  
-And plus, the DC you're picking up, right? Yeah, yeah. It's not like 60-cycle AC.
+And plus, the DC you're picking up, right?
+
+[01:29:45] Art Bell:  
+Yeah, yeah.
+
+[01:29:46] Michio Kaku:  
+It's not like 60-cycle AC.
 
 [01:29:47] Art Bell:  
-No, no, no. Picking up stuff from the air. Yeah.
+No, no, no.
+
+[01:29:48] Michio Kaku:  
+Picking up stuff from the air.
+
+[01:29:49] Art Bell:  
+No. Yeah.
 
 [01:29:50] Michio Kaku:  
 60-cycle AC.

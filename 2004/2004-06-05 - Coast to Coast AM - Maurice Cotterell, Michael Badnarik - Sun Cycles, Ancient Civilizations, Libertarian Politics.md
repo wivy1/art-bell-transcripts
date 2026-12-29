@@ -551,7 +551,13 @@ Absolutely. Now, and this is the spiritual side. They also encoded it to encrypt
 Right.
 
 [01:18:30] Maurice Cotterell:  
-And there's a reason for that, as we'll see shortly. If everybody went to heaven at the same time, there'd be a real problem in the under- well, in the universe, so that can't happen. So just as it says in the Bible, as Jesus says, "Unto you it is given to know the mysteries of God, but to others in parables." And parables are pictures in the mind. Don't forget, they make pictures in the mind. "That seeing they might not see and hearing they might not understand." In other words, those who are not ready to go to heaven are denied access to the information. Also, another reason for encoding is that those who understand this higher knowledge are older souls. In the physical world, we have young bodies and old bodies. Yes. And in the soul world, we have old souls and young souls. And whilst it would be folly to try to teach a three-year-old child algebra in the physical world because the child isn't ready for algebra, it's folly to try and get a new soul, a young soul, to heaven because they're not ready for the information.
+And there's a reason for that, as we'll see shortly. If everybody went to heaven at the same time, there'd be a real problem in the under- well, in the universe, so that can't happen. So just as it says in the Bible, as Jesus says, "Unto you it is given to know the mysteries of God, but to others in parables." And parables are pictures in the mind. Don't forget, they make pictures in the mind. "That seeing they might not see and hearing they might not understand." In other words, those who are not ready to go to heaven are denied access to the information. Also, another reason for encoding is that those who understand this higher knowledge are older souls. In the physical world, we have young bodies and old bodies.
+
+[01:19:14] Art Bell:  
+Yes.
+
+[01:19:15] Maurice Cotterell:  
+And in the soul world, we have old souls and young souls. And whilst it would be folly to try to teach a three-year-old child algebra in the physical world because the child isn't ready for algebra, it's folly to try and get a new soul, a young soul, to heaven because they're not ready for the information.
 
 [01:19:33] Art Bell:  
 Maurice, on what basis did they believe so strongly in reincarnation? On what did they base that on?
@@ -934,7 +940,13 @@ Well, it could alienate some listeners because you know some people think we've 
 Yes, but it does amount to a full belief system.
 
 [02:23:17] Maurice Cotterell:  
-Oh, it certainly is a full belief system. And just going back to the caller, it does bring tears to your eyes. When I decoded the picture of Lord Pacal on the tomb lid at Palenque, after working for 12 months, 10 hours a day, seven days a week, I came out with the first picture of the man in the tomb himself. That brought tears to my eyes, and I'm telling you, I felt completely insignificant in the universe when I realised the intelligence that lay before me. Sure. So once you grasp this knowledge, you are overwhelmed, not frightened. Certainly not frightened. Some people are frightened; they turn and walk away. Some people burst into tears when I give my lectures and show them the pictures.
+Oh, it certainly is a full belief system. And just going back to the caller, it does bring tears to your eyes. When I decoded the picture of Lord Pacal on the tomb lid at Palenque, after working for 12 months, 10 hours a day, seven days a week, I came out with the first picture of the man in the tomb himself. That brought tears to my eyes, and I'm telling you, I felt completely insignificant in the universe when I realised the intelligence that lay before me.
+
+[02:23:43] Art Bell:  
+Sure.
+
+[02:23:44] Maurice Cotterell:  
+So once you grasp this knowledge, you are overwhelmed, not frightened. Certainly not frightened. Some people are frightened; they turn and walk away. Some people burst into tears when I give my lectures and show them the pictures.
 
 [02:23:56] Art Bell:  
 And Maurice, some people would get very angry.

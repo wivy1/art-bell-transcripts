@@ -1801,7 +1801,7 @@ I can't say good night, America.
 Well, you can, but it's the entire world that's hearing you, so. You know. I mean, we don't want to not greet the appropriate people.
 
 [02:18:50] Caller 25 (Laura):  
-Oh no, problem. I'll do that.
+Oh, no problem. I'll do that.
 
 [02:18:52] Art Bell:  
 Can you say good night, world?
@@ -1812,8 +1812,8 @@ I can say good night, world.
 [02:18:55] Art Bell:  
 Or you could say good night, America and the world. I'd be good with that.
 
-[02:18:59] Caller 25 (Laura):  
-Better.
+[02:18:58] Caller 25 (Laura):  
+That sounds better.
 
 [02:18:59] Art Bell:  
 All right, I'm putting you on hold. Thank you very much. I think Chicago. You're on. Hi. Going once, going twice, gone. Spokane, Washington. Hi. Hello. Going once, twice, gone. Mill Valley, California. Your turn. Hello.

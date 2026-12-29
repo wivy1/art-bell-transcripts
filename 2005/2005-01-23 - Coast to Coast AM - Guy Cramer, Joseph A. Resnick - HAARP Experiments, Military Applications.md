@@ -2008,7 +2008,13 @@ And the only way to stop that would be a low-level nuke.
 Yeah.
 
 [02:07:59] Joseph A. Resnick:  
-Okay, but if we use a low-level nuke, that knocks out all the communications in the northern hemisphere. Yeah. So that's a you know that's verboten. Can't do that unless you have a backup system like ELF.
+Okay, but if we use a low-level nuke, that knocks out all the communications in the northern hemisphere.
+
+[02:08:05] Art Bell:  
+Yes.
+
+[02:08:06] Joseph A. Resnick:  
+So that's a you know that's verboten. Can't do that unless you have a backup system like ELF.
 
 [02:08:12] Art Bell:  
 Well, some of us would complain that that communication is being knocked out by HAARP anyway, right now.

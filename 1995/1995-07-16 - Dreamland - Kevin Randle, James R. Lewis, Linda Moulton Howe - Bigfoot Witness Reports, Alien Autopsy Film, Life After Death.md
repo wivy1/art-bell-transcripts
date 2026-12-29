@@ -862,7 +862,7 @@ A good start.
 Yeah, that's right. But I mean, it does imagine a future in which many things that are not now recognized are.
 
 [01:01:38] James R. Lewis:  
-Yes. Well, it's funny you mention that right before I you called, I was watching. My wife had the television on. I was watching Sightings, and there was a law case in which a medium's testimony in a trial helped to convict somebody of murder.
+Yes. Well, it's, it's funny you mention that. Right before I- you called, I was watching. My wife had the television on. I was watching Sightings, and there was a law case in which a medium's testimony in a trial helped to convict somebody of murder.
 
 [01:01:58] Art Bell:  
 Wow.

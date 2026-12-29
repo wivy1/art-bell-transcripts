@@ -236,7 +236,13 @@ It's been all I know is it happened once before, Art. I know that it happened at
 How do you feel about making these things public, Ed? They're so worrisome, and then when something happens to when one of these things comes true, people really get concerned and they really get worried. How do you feel about making information like this very public as you're doing on this program?
 
 [00:36:40] Edward A. Dames:  
-I'm not sure how I feel about it. In some ways, it's something like a responsibility, and in other ways, I feel that by scaring people to death or nearly to death, they'll reorder their own priorities and start to treasure their lives. And what they have now, I do.
+I'm not sure how I feel about it. In some ways, it's something like a responsibility, and in other ways, I feel that by scaring people to death or nearly to death, they'll reorder their own priorities and start to treasure their lives.
+
+[00:36:55] Art Bell:  
+And what they have now.
+
+[00:36:56] Edward A. Dames:  
+I do.
 
 [00:36:58] Art Bell:  
 Yeah, because in the end, people like yourself, John Lear, others, whatever the subject, have virtually said, "Look, enjoy your life. Just you can take this information and deal with it." But you know, frankly, Ed, there's not a whole lot too many of us can do about the sun. If it's going to let go and throw a tantrum and sterilize the planet, well, there's just not a whole lot we can do about it. And so there's from some perspectives, Ed, some people would be better off just not knowing.
@@ -1475,10 +1481,10 @@ In the French Quarter.
 Well, then that would be an admission by some high level of Catholic official, at least in that area, in the New Orleans area, an admission that it works.
 
 [02:03:43] M. R. Franks:  
-I would think so.
+I would think so. They-
 
 [02:03:45] Art Bell:  
-And how could they?
+And how could they do that?
 
 [02:03:46] M. R. Franks:  
 She would literally go to mass herself, consider herself a good Catholic, and go out into St. Louis Cemetery, right on the grounds of the main cathedral in New Orleans, which is named after St. Louis.
@@ -1487,7 +1493,7 @@ She would literally go to mass herself, consider herself a good Catholic, and go
 And do what?
 
 [02:04:02] M. R. Franks:  
-And conduct funerary ceremonies.
+And conduct voodoo ceremonies.
 
 [02:04:04] Art Bell:  
 To what end? Do you know?

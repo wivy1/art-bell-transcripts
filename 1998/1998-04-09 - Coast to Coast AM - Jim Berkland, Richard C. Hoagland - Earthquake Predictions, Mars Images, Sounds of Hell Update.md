@@ -143,7 +143,13 @@ That's about it. It also it has just a vague resemblance to an Egyptian cartouch
 Yeah.
 
 [00:13:30] Jim Berkland:  
-Or they're stretched out like that. Now, if even if that's all there is and there is no third dimension, you don't see the classic third dimension here. That thing's 1,500 feet high, as they know from the stereo photographs they got from the 1976 mission. And this looks like it's just you know a couple hundred feet high, just sand dunes. So also, but it does show this unusual pediment feature around it. This ring around it, which is the base of the face. But how was this formed? On the Earth, they might call it a laccolith, an intrusion from below that just domed up the land and then the inner part of it eroded away. There's no bedding revealing here. It, but it does make sense if we're only seeing one third of the data. If they had a newspaper picture and they took away two thirds of the dots, you wouldn't have much.
+Or they're stretched out like that. Now, if even if that's all there is and there is no third dimension, you don't see the classic third dimension here. That thing's 1,500 feet high, as they know from the stereo photographs they got from the 1976 mission. And this looks like it's just you know a couple hundred feet high, just sand dunes. So also, but it does show this unusual pediment feature around it. This ring around it, which is the base of the face. But how was this formed? On the Earth, they might call it a laccolith, an intrusion from below that just domed up the land and then the inner part of it eroded away.
+
+[00:14:14] Art Bell:  
+Mm-hmm.
+
+[00:14:14] Jim Berkland:  
+There's no bedding revealing here. It, but it does make sense if we're only seeing one third of the data. If they had a newspaper picture and they took away two thirds of the dots, you wouldn't have much.
 
 [00:14:29] Art Bell:  
 No, you wouldn't. Not anything recognizable.
@@ -719,10 +725,10 @@ All right.
 So if you're taking a strip of pictures, obviously you're going to use the entire array.
 
 [00:49:59] Art Bell:  
-All right, we can verify this with other photographs they have taken.
+All right, we can verify this with other photographs they have taken, correct?
 
 [00:50:03] Richard C. Hoagland:  
-Correct. Absolutely.
+Absolutely.
 
 [00:50:05] Art Bell:  
 All right.
@@ -788,10 +794,16 @@ Yep. When it was passing over Valles Marineris.
 Yes.
 
 [00:52:12] Richard C. Hoagland:  
-We then match the little streaks, which are like the fingerprints. This is basically a Columbo story.
+We then match the little streaks, which are like the fingerprints.
+
+[00:52:15] Art Bell:  
+Right.
+
+[00:52:15] Richard C. Hoagland:  
+This is basically a Columbo story, all right?
 
 [00:52:17] Art Bell:  
-All right. Right.
+Right.
 
 [00:52:18] Richard C. Hoagland:  
 You're playing Columbo, Art. You look through the microscope. You see the two bullets, the bullet that killed the victim and the bullet from the gun, and you're matching the grooves.
@@ -1289,10 +1301,10 @@ Look, I've got landslides and I've got earthquakes as main geologic hazards we d
 Brace yourself.
 
 [01:31:26] Jim Berkland:  
-Self-addressed, stamped. I will send them a copy of newsletter this year, and it's because
+Self-addressed, stamped. I will send them a copy of a past newsletter this year, and it-
 
 [01:31:34] Art Bell:  
-The show has grown.
+Because the show has grown.
 
 [01:31:35] Jim Berkland:  
 Yeah, well, let them go. I've got these newsletters. I don't want to waste them.
@@ -1343,7 +1355,7 @@ It's Nick from Washington again.
 Yes, sir.
 
 [01:32:55] Caller 2 (Nick):  
-And I suppose you're going to get a lot of questions like this for Jim, but I was just wondering if 80 miles from Seattle, so naturally I'm sort of interested in what might or might not be going on out there.
+And I suppose you're going to get a lot of questions like this for Jim, but I was just wondering if- I'm about, oh, 80 miles from Seattle, so naturally I'm sort of interested in what might or might not be going on out there.
 
 [01:33:07] Jim Berkland:  
 Well, he was a. What happened occurred in April, and back in May 2nd to May 9th of 1996, did you feel the Duvall quake of 5.4?

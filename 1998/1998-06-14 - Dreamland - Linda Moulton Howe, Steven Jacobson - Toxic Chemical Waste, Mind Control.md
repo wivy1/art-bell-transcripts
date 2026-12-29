@@ -899,7 +899,7 @@ Sure, and I think we're already at that point because of the situation with mone
 Okay, let's ask the audience some questions or allow them to ask you some. First-time caller line, you're on the air with Steven Jacobson. Hello.
 
 [01:28:27] Caller 1 (Steven):  
-Hello. Good morning. Good evening, Mr. Bell.
+Hello. Good mor- Good evening, Mr. Bell.
 
 [01:28:29] Art Bell:  
 Yes.

@@ -1085,7 +1085,13 @@ Yeah, so it was one of those obsessions that she had that just is unexplainable.
 Did you know that the long con on Silverman was coming?
 
 [01:24:29] Kent Walker:  
-No, I did not see that one coming. My mother and brother and I broke it off about a year before this happened. They were actually living in my house, and Mom had switched from using the Mexican people as maids to using homeless people. She'd go down to St. Vincent's or Shade Tree in Las Vegas, wow, and get people who were down in the luck to live with us, and bring them into our house when they were living with us. And I said, you know, we can't do this. The way you're treating these people, we're going to get sued. It's a horrible thing to do. It turned out to be a horrible argument. I saw that I lost the battle for Kenny. So that's where we broke it off. I didn't know about the Silverman or Kazdin murders until I found out in the newspaper.
+No, I did not see that one coming. My mother and brother and I broke it off about a year before this happened. They were actually living in my house, and Mom had switched from using the Mexican people as maids to using homeless people. She'd go down to St. Vincent's or Shade Tree in Las Vegas,
+
+[01:24:46] Art Bell:  
+Wow.
+
+[01:24:46] Kent Walker:  
+and get people who were down in the luck to live with us, and bring them into our house when they were living with us. And I said, you know, we can't do this. The way you're treating these people, we're going to get sued. It's a horrible thing to do. It turned out to be a horrible argument. I saw that I lost the battle for Kenny. So that's where we broke it off. I didn't know about the Silverman or Kazdin murders until I found out in the newspaper.
 
 [01:25:09] Art Bell:  
 Okay, Kent. Hold on. Son of a Grifter is the book. My guest, Kent Walker, who wrote it with Mark Schone, S-C-H-O-N-E. The Twisted Tale of Sante and Kenny Kimes, the most notorious con artists in America. A memoir by the Other Son. I'm Art Bell.
@@ -3158,7 +3164,13 @@ Well, I got a comment about last night's show and a comment about an article abo
 Sure.
 
 [03:25:36] Caller 25 (Christopher):  
-First, I want to say mention about beef. Okay, I'm with you on the beef. I will not eat horse meat. And number one, number two, I was raised on steak and potatoes. I mean I've been trying to avoid beef lately, and I've gone now three weeks without it, and I've been eating chicken and turkey and fish and chicken and turkey and fish. Yes. And I'm getting sick of it. And I you know I'm getting to the point where you know the prions are getting into everything anyway, and we don't live forever anyway.
+First, I want to say mention about beef. Okay, I'm with you on the beef. I will not eat horse meat. And number one, number two, I was raised on steak and potatoes. I mean I've been trying to avoid beef lately, and I've gone now three weeks without it, and I've been eating chicken and turkey and fish and chicken and turkey and fish.
+
+[03:25:57] Art Bell:  
+Yes.
+
+[03:25:57] Caller 25 (Christopher):  
+And I'm getting sick of it. And I you know I'm getting to the point where you know the prions are getting into everything anyway, and we don't live forever anyway.
 
 [03:26:04] Art Bell:  
 That's right.

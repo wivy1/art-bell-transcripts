@@ -1241,7 +1241,13 @@ My experience took place back in 1964. Apparently, there was quite a flap of UFO
 The next thing I know, I'm on the floor of my guard shack with my eyes shut, with my head on this being's lap. I think it was the being felt like it, and he's communicating with me somehow. Actually, the feeling was one of euphoria almost. Just I just really felt great. I could not tell you what was he told me, other than I just felt so euphoric that everything was okay. It went from sheer terror to the euphoria over that span of time, and a loss of time between say two o'clock when he first encountered the first being, and the morning-it was morning. It was twilight. So there's about a three-hour loss of time that I can't account for there, and that's pretty much my experience.
 
 [02:22:43] Art Bell:  
-Yeah, well, that's quite an experience, all right. Yeah, and that's something you might want to explore with somebody who's able to perhaps put you in some sort of hypnotic state and take you back. I'd want to know what happened during that period of time.
+Yeah, well, that's quite an experience, all right.
+
+[02:22:45] Caller 11 (Richard):  
+Yeah.
+
+[02:22:45] Art Bell:  
+And that's something you might want to explore with somebody who's able to perhaps put you in some sort of hypnotic state and take you back. I'd want to know what happened during that period of time.
 
 [02:22:57] Caller 11 (Richard):  
 Yeah, I just understand. I mean, I've listened to your show quite a bit, and I understand that sometimes hypnosis can put ideas in your mind that really weren't there.

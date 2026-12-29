@@ -125,7 +125,13 @@ Okay, now the picture that I saw, the one that we've got up there right now. Wha
 That is from the end of the story. This is just the first stage of this story. That's why we're on the air. I wouldn't come to you with what too many of your listeners would be a mere light in the sky. I mean, I'm talking two pros out there.
 
 [00:11:30] Art Bell:  
-Yeah, no, no, no. What we've got up there, folks, is a daylight shot. A daylight shot of a UFO. It's remarkable. It's not, of course, the best quality. We're going to get a better quality one up there here shortly. But look here. This is a very, very, very serious a photograph from Gulf Breeze. It's daytime. Feel it. There's reference. You can see the thing is off the ground, off the water. Actually, I mean, this is pretty serious. It's just you're taken from a taken from video, folks. That's right. Snappy, done very quickly.
+Yeah, no, no, no. What we've got up there, folks, is a daylight shot. A daylight shot of a UFO. It's remarkable. It's not, of course, the best quality. We're going to get a better quality one up there here shortly. But look here. This is a very, very, very serious a photograph from Gulf Breeze. It's daytime. Feel it. There's reference. You can see the thing is off the ground, off the water. Actually, I mean, this is pretty serious. It's just you're taken from a taken from video, folks.
+
+[00:12:04] Whitley Strieber:  
+That's right.
+
+[00:12:04] Art Bell:  
+A Snappy, done very quickly.
 
 [00:12:08] Whitley Strieber:  
 This is this video. That that sighting started a whole wave of sightings. The next night, we were out on the beach again.
@@ -350,7 +356,19 @@ Okay, and in fairness to Snappy, incidentally, if it's still the first one that 
 Right. I think they just got their Snappy today and learned how to use it.
 
 [00:27:37] Whitley Strieber:  
-That's right. Well, they had it on. They had the video on pause when they did the Snappy. I see. It isn't Snappy's fault. I use Snappy all the time, right along with our top level professional equipment, which is indeed it is. Yes, it's part of our system. So I just want to say that.
+That's right. Well, they had it on. They had the video on pause when they did the Snappy.
+
+[00:27:42] Art Bell:  
+I see.
+
+[00:27:43] Whitley Strieber:  
+It isn't Snappy's fault. I use Snappy all the time, right along with our top level professional equipment, which is indeed it is.
+
+[00:27:52] Art Bell:  
+Yes.
+
+[00:27:52] Whitley Strieber:  
+It's part of our system. So I just want to say that.
 
 [00:27:55] Vicki Lyons:  
 I can give you the circumstances of this sighting.
@@ -791,7 +809,13 @@ I've got to ask you about that.
 Absolutely.
 
 [01:09:21] Art Bell:  
-There's been an awful lot of TV coverage lately of adults who suddenly have memories of things that never actually occurred, molestations and so forth. Things that a lot of people feel are instilled by the hypnotherapist. Yes. So address that.
+There's been an awful lot of TV coverage lately of adults who suddenly have memories of things that never actually occurred, molestations and so forth. Things that a lot of people feel are instilled by the hypnotherapist.
+
+[01:09:38] Derrel Sims:  
+Yes.
+
+[01:09:38] Art Bell:  
+So address that.
 
 [01:09:40] Derrel Sims:  
 Well, first of all, a false memory syndrome only affects about 10-15% of the population, according to Dr. Charles Latimer in his recent presentations.
@@ -1754,7 +1778,13 @@ Okay, so we kept we were waiting for you know see like a smoke plume for where t
 No, yes.
 
 [02:23:22] Caller 3 (Todd):  
-Very close. Oh yes. We felt it. We didn't hear a thing. And we finally did see a smoke plume, which we figured was about five clicks away. So we figured, you know what the hey, we grabbed the cut V and we all piled in, leaving a few people behind to sit on the thermite charges for the equipment. And we rolled on over there, keeping an eye out because you know where we were wasn't exactly you know everybody was going to shoot at us basically. So they call it a free fire zone. But we rolled over there and we found what we first we thought he'd just been shot. He fired. He got in an engagement, and he just he was shot down. We got closer to the wreckage, and we noticed a lot of odd things. Which the main thing was nothing was twisted. The plane had evidently the smoke we'd seen was from the fuel igniting. What it's very difficult to describe. It was like somebody parks the plane and then took it apart bit by bit, and you know threw the bits and pieces everywhere. They weren't burned. They weren't. It wasn't. It wasn't a plane wreck. It wasn't like he hit the ground. It was like-
+Very close.
+
+[02:23:23] Art Bell:  
+Oh yes.
+
+[02:23:23] Caller 3 (Todd):  
+We felt it. We didn't hear a thing. And we finally did see a smoke plume, which we figured was about five clicks away. So we figured, you know what the hey, we grabbed the cut V and we all piled in, leaving a few people behind to sit on the thermite charges for the equipment. And we rolled on over there, keeping an eye out because you know where we were wasn't exactly you know everybody was going to shoot at us basically. So they call it a free fire zone. But we rolled over there and we found what we first we thought he'd just been shot. He fired. He got in an engagement, and he just he was shot down. We got closer to the wreckage, and we noticed a lot of odd things. Which the main thing was nothing was twisted. The plane had evidently the smoke we'd seen was from the fuel igniting. What it's very difficult to describe. It was like somebody parks the plane and then took it apart bit by bit, and you know threw the bits and pieces everywhere. They weren't burned. They weren't. It wasn't. It wasn't a plane wreck. It wasn't like he hit the ground. It was like-
 
 [02:24:47] Art Bell:  
 It's like it was taken apart in the air,

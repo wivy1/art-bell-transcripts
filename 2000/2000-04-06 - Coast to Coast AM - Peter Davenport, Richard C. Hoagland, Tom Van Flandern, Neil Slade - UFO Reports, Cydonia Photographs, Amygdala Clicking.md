@@ -581,10 +581,16 @@ All right, your girlfriend. Is it your girlfriend?
 Yes.
 
 [00:20:57] Art Bell:  
-Saw this object, right? Mm. She. What did she actually see aside from a light? What?
+Saw this object, right?
 
-[00:21:03] Caller 8 (Joe):  
-What? What was nothing? The lights were so bright you couldn't see anything. They blinded your vision about what the object might have been at that point.
+[00:21:00] Caller 8 (Joe):  
+Mm-hmm.
+
+[00:21:00] Art Bell:  
+She. What did she actually see aside from a light? What? What? What was-
+
+[00:21:05] Caller 8 (Joe):  
+Nothing. The lights were so bright you couldn't see anything. They blinded your vision about what the object might have been at that point.
 
 [00:21:14] Art Bell:  
 How far above your head do you believe it was at first?
@@ -1543,7 +1549,13 @@ Absolutely, absolutely. That's kind of the next step up in brain evolution is to
 Fight or flight.
 
 [01:15:53] Neil Slade:  
-Fight or flight. Right. That's reptilian, but that's not emotion. Emotions are a much more complex type of thinking and behavior. It's more subtle kinds of things. All right. Okay. So about well, there's some discussion as when this happened, but between 100,000 and 50,000 years ago, or I'm sorry, as far back as 1 million years ago, some believe the early upright walking primates evolved, and with this, they added on even more brain tissue to this mammal brain. So then we have three layers, kind of like the juicy part of an apple and the skin of the apple, and this is the big wrinkly part that you think of when you see like a brain in a jar, for example. Okay, you're actually looking at this developed primate brain. Yes. Okay. Now, if you grab on to your forehead with one hand, and your audience can do this as I describe it. Just hold on to your whole forehead. Okay. Now, everything underneath your hand is the most advanced part of the brain called the frontal lobes, and that's where you compute all the things that we associate only with humans: abstract thought, concepts of time, planning, imagination, those very advanced types of thinking and behavior.
+Fight or flight. Right. That's reptilian, but that's not emotion. Emotions are a much more complex type of thinking and behavior. It's more subtle kinds of things. All right. Okay. So about well, there's some discussion as when this happened, but between 100,000 and 50,000 years ago, or I'm sorry, as far back as 1 million years ago, some believe the early upright walking primates evolved, and with this, they added on even more brain tissue to this mammal brain. So then we have three layers, kind of like the juicy part of an apple and the skin of the apple, and this is the big wrinkly part that you think of when you see like a brain in a jar, for example. Okay, you're actually looking at this developed primate brain.
+
+[01:16:42] Art Bell:  
+Yes.
+
+[01:16:43] Neil Slade:  
+Okay. Now, if you grab on to your forehead with one hand, and your audience can do this as I describe it. Just hold on to your whole forehead. Okay. Now, everything underneath your hand is the most advanced part of the brain called the frontal lobes, and that's where you compute all the things that we associate only with humans: abstract thought, concepts of time, planning, imagination, those very advanced types of thinking and behavior.
 
 [01:17:13] Art Bell:  
 I have a question for you then.

@@ -500,7 +500,13 @@ But a month ago, Odyssey guys released their first images from the Odyssey missi
 This is a photograph we discussed last time you were on the program.
 
 [00:18:22] Richard C. Hoagland:  
-That's right. Yeah. Okay. So you take a look at this incredible picture, and what do you see? You see an image which is stunningly weird, and if you make it full screen, which of course you can do in some browsers.
+That's right.
+
+[00:18:23] Art Bell:  
+Yeah.
+
+[00:18:23] Richard C. Hoagland:  
+Hmm. Okay. So you take a look at this incredible picture, and what do you see? You see an image which is stunningly weird, and if you make it full screen, which of course you can do in some browsers.
 
 [00:18:37] Art Bell:  
 Yeah, I have it full screen.
@@ -2921,13 +2927,25 @@ Okay, all right. I worked more on the weapon systems for the radar.
 Wait a minute, you were at the same company, General Dynamics?
 
 [02:20:00] Caller 4:  
-No, I wasn't. I was actually in the Navy, and then I was a contractor a little bit for GE. Okay. And I now work for Space Systems Loral, actually.
+No, I wasn't. I was actually in the Navy, and then I was a contractor a little bit for GE.
+
+[02:20:04] James Cox:  
+Oh, okay.
+
+[02:20:06] Caller 4:  
+And I now work for Space Systems Loral, actually.
 
 [02:20:08] James Cox:  
 Oh, I did apply at Loral up in Palo Alto, I think it was.
 
 [02:20:12] Caller 4:  
-Right. Yeah. All right. Thank you very much, sir.
+Right. Yeah.
+
+[02:20:14] Art Bell:  
+All right.
+
+[02:20:15] Caller 4:  
+Yeah, thank you very much, Art.
 
 [02:20:16] Art Bell:  
 All right, you're very welcome, sir. Take care. On the first-time caller line, you are on the air with James Cox. Hi.

@@ -371,10 +371,16 @@ Yes, I do.
 And well, how do you justify your show sometimes in trying to expose possible covers that they have to deal with that?
 
 [00:32:55] Art Bell:  
-Well, I do justify it. I am looking for the wherever it might lead, and if it leads in that direction, if it leads, yeah, and if it leads in that direction, so be it. That's correct. All right.
+Well, I, I do justify it. I am looking for the truth wherever it might lead, and-
+
+[00:33:04] Caller 6 (Chad):  
+If it leads in that direction, so be it.
+
+[00:33:05] Art Bell:  
+If it leads in- Yeah, and if it leads in that direction, so be it. That's correct.
 
 [00:33:10] Caller 6 (Chad):  
-Well, I'm a huge fan of yours. I've been listening for about three months, and think you have the best show on AM radio.
+All right. Well, I'm a huge fan of yours. I've been listening for about three months, and think you have the best show on AM radio.
 
 [00:33:17] Art Bell:  
 Very kind of you. Thank you very much. I know it seems a contradiction, doesn't it? Kind of like, well, if I had the smoking gun in my hand, if I believe, you know, I would weigh it. Whatever it was. Yes, our government has a right to national security. Bet your butt they do. Of course they do. And if you think that our enemies have laid down and have gone away, then man, if I got a bridge for you because they haven't. So, do we have a right to develop weapons, use intelligence services like the CIA? Of course we do. Now, there are some things that are classified as under the great, all encompassing umbrella of national security that damn well don't belong there. So it would depend on what it was. I can't give you a blanket answer, but I can tell you that I will continue to pursue for as long as I am able the truth here, wherever it is that leads. East of the Rockies, you're on the air. Hello.

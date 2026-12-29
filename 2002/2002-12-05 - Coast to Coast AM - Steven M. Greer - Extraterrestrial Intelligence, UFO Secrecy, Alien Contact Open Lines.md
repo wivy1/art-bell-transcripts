@@ -330,7 +330,13 @@ I think it's more like a war that's going on between them, maybe for the Earth, 
 Yes, well, that's basically I think what I said. You're suggesting a war for the Earth. Would that include us, or would we just be extraneous crawling things? In other words, do they want the real estate, or do they want us?
 
 [00:25:47] Caller 3:  
-Well, I think there's a group that wants to be friends, and they want to include Earth in the friendship. Yeah. But I think there's also other groups that are warlike, and it's pretty much like people wherever you go. I mean, the people here on the Earth, you've got some good people, you've got some real stinkers.
+Well, I think there's a group that wants to be friends, and they want to include Earth in the friendship.
+
+[00:25:55] Art Bell:  
+Yeah.
+
+[00:25:56] Caller 3:  
+But I think there's also other groups that are warlike, and it's pretty much like people wherever you go. I mean, the people here on the Earth, you've got some good people, you've got some real stinkers.
 
 [00:26:06] Art Bell:  
 That would be that. That's definitely imaginable. Why do you believe that you know this? What happened to you that brings you? What happened to you?
@@ -1605,7 +1611,13 @@ I don't know, but I want to tell you this, Art. There's been many times in my li
 And you should have been dead, and you weren't.
 
 [01:57:20] Caller 13:  
-And I weren't. I'm sorry, I wasn't. Yeah. And I haven't been.
+And I weren't. I'm sorry, I wasn't.
+
+[01:57:22] Art Bell:  
+Yeah.
+
+[01:57:22] Caller 13:  
+And I haven't been.
 
 [01:57:23] Art Bell:  
 All right, maybe now there'd be an interesting area to explore with all of the audience. Remember the movie Unbreakable? There are people out there who think that as a result of something that happened to them, this is the truth. They really think they're unbreakable. They will not die. They will not get sick. They will not spend a day with illness. They will not get any terrible disease. They will not die. He sounds like he believes that's true of him, doesn't he? West of the Rockies, you're on the air. Hello.

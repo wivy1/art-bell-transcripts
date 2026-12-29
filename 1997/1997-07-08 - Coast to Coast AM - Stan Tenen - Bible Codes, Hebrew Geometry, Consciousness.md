@@ -203,7 +203,19 @@ Absolutely.
 All right.
 
 [00:26:34] Stan Tenen:  
-Absolutely. The key though is that if you want, let's say, this is part of the discussion that I have when I'm trying to explain to people what it is I think I found here, because after all, what I've come upon, and which we haven't discussed this evening yet, is the a means of understanding the source of the Hebrew, Greek, and Arabic alphabets. And the question becomes, well, why do you create an alphabet? Why do you write things down, and how do you do that? Well, you do that because you want to pass something on explicit. You don't want just a personal experience. Sure. You know, you can have a near-death experience falling off a donkey, but it's not necessarily repeatable.
+Absolutely. The key though is that if you want, let's say, this is part of the discussion that I have when I'm trying to explain to people what it is I think I found here, because after all, what I've come upon, and which we haven't discussed this evening yet, is the a means of understanding the source of the Hebrew, Greek, and Arabic alphabets. And the question becomes, well, why do you create an alphabet? Why do you write things down, and how do you do that? Well, you do that because you want to pass something on explicit.
+
+[00:27:02] Art Bell:  
+Sure.
+
+[00:27:02] Stan Tenen:  
+You don't want just a personal experience.
+
+[00:27:04] Art Bell:  
+Sure.
+
+[00:27:05] Stan Tenen:  
+You know, you can have a near-death experience falling off a donkey, but it's not necessarily repeatable.
 
 [00:27:09] Art Bell:  
 I understand.

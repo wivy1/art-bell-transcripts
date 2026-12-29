@@ -1128,10 +1128,10 @@ Well, where are you specifically?
 I'm in Toronto.
 
 [00:51:59] Art Bell:  
-Toronto. Okay. Yes.
+Toronto. Okay.
 
 [00:52:00] Caller 19 (Galactra):  
-My name is Galactra, and I wanted to wish you - say season's greetings to you from my family.
+Yes. My name is Galactra, and I wanted to wish you - say season's greetings to you from my family.
 
 [00:52:06] Art Bell:  
 And right back at you.
@@ -1749,13 +1749,19 @@ In southern Europe.
 You're in southern Europe. Oh, okay. Time to review a few more of the somewhat apocalyptic predictions made for 2005 that didn't turn out so well. 75, something to do with Yosemite and gas. Now, it's going to be a question mark for me. There may have been an occurrence at Yosemite, something to do with gas, but I can't recall what. A tentative bonk. I'll give it a bonk, unless I hear it differently. 76, a seven-point earthquake in central California. I believe that's bonk. 77, January 18th through May 1st, there's going to be some sort of major UFO event. That would be a bonk. 78, bridge collapse in the east. Now, I think that's a big ding. There were, in fact, a couple of them. Seventy-nine Mount Hood explodes between March and June. Bonk. Eighty, volcanoes will go off to cool the Earth. Volcanoes to cool Earth. Anyway, bonk. Eighty-one, Korea is bombed. Bonk. Eighty-two, a 7.5 earthquake in the northeast, and that would be a bonk. Eighty-three Cheney does not conclude his term. So far, bonk. New South American currency, eighty-four, is a bonk. Eighty-five just said the Denver airport, so something about it I don't know, but I believe bonk. Eighty-six, space shuttle problem, something involving the tanks. Now. You know that did happen, didn't it? Ding. There was a problem with some of the tanks. Ah, eighty-seven by June, 500,000 dead because of tsunami. Now, of course, remember last year we were still in that event and we were learning, just beginning to learn, how many had died. But the final figure far short of five hundred thousand, so we'll call that a bonk. Eighty-eight, L.A. hit by earthquake, 6.2 to 7.0. Bonk. Now, if I'm wrong about any of these, fast blast me along. Number eighty-nine, cannibals are noted in Korea, I believe a bonk. Number ninety, development of a Northwest Passage. Northwest Passage. I think we have a bonk there. Ninety-one, we buy Canadian beef again. I believe that would be a ding. We did indeed begin to buy it again. On number ninety-two, a growth in transport, grain between the China between China and the rest of the world. I believe that's a ding. Certainly, that trade has been going on. Ninety-three, a scandal in government cover-ups. Ding, ding, ding. That's easy, of course. There's always a scandal in government and always cover-ups of them. Ninety-four, huge computer virus hits America. Well, we've had quite a few of those, haven't we? So I'm going to give that a ding. Always get computer viruses. Number ninety-five, car industry depression. Ding, ding, ding, ding, ding. That gets a ding too. So, and that gentleman made the same prediction, by the way, for 2006, and definitely deserves a ding for it. So we got a few dings, but by and large, a lot were missed. First-time caller line, you're on the air. Hello.
 
 [01:19:07] Caller 31:  
-Hi, Art. Hi. How are you doing tonight?
+Hi, Art.
+
+[01:19:08] Art Bell:  
+Hi.
+
+[01:19:08] Caller 31:  
+How are you doing tonight?
 
 [01:19:09] Art Bell:  
 Well, thank you.
 
 [01:19:10] Caller 31:  
-I'm good to hear. My prediction is actually rather positive.
+Good to hear. My prediction is actually rather positive.
 
 [01:19:16] Art Bell:  
 Good.
@@ -2517,10 +2523,10 @@ I had cancer at that time, and that that saved my life. That interview.
 Well, that's hard to top, right there. All right, now I need to get your prediction, sir.
 
 [01:46:45] Caller 45 (Tree Planter):  
-My prediction is: this is from another interview. This guy several years ago said that the 2012 date of the Mayan calendar.
+My prediction is: this is from another interview. This guy several years ago said that the 2012 date of the Mayan calendar. All right?
 
 [01:46:55] Art Bell:  
-All right. Yes.
+Yes.
 
 [01:46:56] Caller 45 (Tree Planter):  
 That our calendar, the Gregorian calendar that we operate on, is off.
@@ -3280,10 +3286,16 @@ They're everything you could imagine them to be. They produce a picture every bi
 Yeah. Well, anyway, it's great to talk to you and have a great year.
 
 [02:15:57] Art Bell:  
-Thank you very much. Take care. East of the Rockies, you're on the air. Hi. Hello.
+Thank you very much. Take care. East of the Rockies, you're on the air. Hi.
 
-[02:16:03] Caller 61:  
-Hello. Yeah, I'd like to make comment really quick about a prediction. What you were just talking about, though, is very significant to this. What's going on as far as the media wanting you to get certain images?
+[02:16:02] Caller 61:  
+Hello.
+
+[02:16:03] Art Bell:  
+Hello.
+
+[02:16:04] Caller 61:  
+Yeah, I'd like to make comment really quick about a prediction. What you were just talking about, though, is very significant to this. What's going on as far as the media wanting you to get certain images?
 
 [02:16:15] Art Bell:  
 Well, wait a minute. Do you want to comment on a prediction, or do you want to make?

@@ -2831,13 +2831,25 @@ Now you came back four days later and you did the same search, right?
 I enhanced the search and
 
 [02:18:14] Caller 32 (Simpson):  
-Okay, saw different words. Yes, because the only thing it is that changed from the 9/7/01 search that was did initially was that in the 9/11 search, Trade Center was added.
+Okay, and that's what I-
+
+[02:18:15] Kathleen Keating:  
+Sought out different words.
+
+[02:18:16] Caller 32 (Simpson):  
+Yes, because the only thing it is that changed from the 9/7/01 search that was did initially was that in the 9/11 search, Trade Center was added.
 
 [02:18:27] Kathleen Keating:  
-It wasn't added. It was not added.
+It wasn't added. It was found.
 
-[02:18:29] Caller 32 (Simpson):  
-Right. Yeah. What I'm saying is, how accurate are these just keywords that you're just typing into random pages?
+[02:18:28] Caller 32 (Simpson):  
+Well, not added.
+
+[02:18:29] Kathleen Keating:  
+Right. Yeah.
+
+[02:18:30] Caller 32 (Simpson):  
+What I'm saying is, how accurate are these just keywords that you're just typing into random pages?
 
 [02:18:36] Kathleen Keating:  
 Oh no, you don't. You don't. You type in the word like Taliban, but you run additional words and it runs it itself. These words come up from the Bible, from the program. It's not what words I'm putting in there. They're already there.

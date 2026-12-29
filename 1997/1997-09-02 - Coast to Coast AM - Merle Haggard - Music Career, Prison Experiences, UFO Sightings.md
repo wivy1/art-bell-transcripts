@@ -1742,10 +1742,10 @@ I'm looking at a book here called Top Secret UFO, and there was an instance that
 Yes,
 
 [02:24:46] Merle Haggard:  
-And there's a band member in my saxophone player that was actually there and actually saw this event. This they had something similar occur that was over the city less than four months after the bombings bombed Pearl Harbor. Here is enormous deal over Culver City in Los Angeles, and they shot 1,400 rounds of ammunition at it, and it's sound a like very similar description with the lights, in that way. And they fired at it for, I don't know, a couple of hours, and then just started to drop towards, I think, the east, and then sped away.
+And there's a band member in my saxophone player that was actually there and actually saw this event. This they had something similar occur that was over the city less than four months after the bombings bombed Pearl Harbor. Here is enormous deal over Culver City in Los Angeles, and they shot 1,400 rounds of ammunition at it, and it's sound a like very similar description with the lights, in that way. And they fired at it for, I don't know, a couple of hours, and then just started to drop towards, I think, the east, and then sped away. You know.
 
-[02:25:42] Art Bell:  
-You know. Well, I vacillate between several theories regarding our government and UFOs. One is that they know exactly what they are, and are somehow have made some sort of the technology. And then on the other hand, I sometimes think that the slightest idea either what these things are and what they cannot explain they deny. So I don't know what the truth is, but it's one of the above.
+[02:25:43] Art Bell:  
+Well, I vacillate between several theories regarding our government and UFOs. One is that they know exactly what they are, and are somehow have made some sort of the technology. And then on the other hand, I sometimes think that the slightest idea either what these things are and what they cannot explain they deny. So I don't know what the truth is, but it's one of the above.
 
 [02:26:03] Merle Haggard:  
 What if I had a theory, a religious that the people, religious people will like, you know, just a theory. But what if the Christ was God in the flesh, and in the Bible it said he was going to reappear on this planet when we die? And what if nobody knows about Ron Ashfield and we do and from all over the universe they're coming here because it's nearing the time in which he said he might what about the biggest show in the universe might.

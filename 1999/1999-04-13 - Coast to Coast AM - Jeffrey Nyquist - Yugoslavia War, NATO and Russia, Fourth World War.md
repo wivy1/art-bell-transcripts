@@ -1053,7 +1053,13 @@ Right. Here is an article in May, Popular Mechanics. Well, not an article, but a
 Mm-hmm.
 
 [01:20:29] Caller 6 (John):  
-"The trick to the generator's high output is its two pounds of high explosive." Now, catch this one: the Air Force, our Air Force, has purchased three of the generators. They are eighteen inches, as like a pipe, eighteen inches by a long five-inch diameter, and for testing in its missile defense program. Now, was it a Russian weapon we used? And they show this thing.
+"The trick to the generator's high output is its two pounds of high explosive."
+
+[01:20:34] Art Bell:  
+Mm-hmm.
+
+[01:20:35] Caller 6 (John):  
+Now, catch this one: the Air Force, our Air Force, has purchased three of the generators. They are eighteen inches, as like a pipe, eighteen inches by a long five-inch diameter, and for testing in its missile defense program. Now, was it a Russian weapon we used? And they show this thing.
 
 [01:20:58] Jeffrey Nyquist:  
 No, I don't think so.

@@ -1451,8 +1451,11 @@ But you said you got out of it because your voice is so well known.
 [01:45:34] Evelyn Paglini:  
 Yeah. All right. In other words, I-I tried to be as silent as I could.
 
-[01:45:40] Evelyn Paglini:  
-Huh. All right. But the last one, let's just say there was a lot of danger there, and I had to remove myself.
+[01:45:43] Art Bell:  
+Uh-huh.
+
+[01:45:44] Evelyn Paglini:  
+All right. But the last one, let's just say there was a lot of danger there, and I had to remove myself.
 
 [01:45:51] Art Bell:  
 Oh!

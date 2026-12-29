@@ -1599,7 +1599,13 @@ I'm curious, Travis. Now that all this time has passed, if you were to encounter
 Yeah, head the other way.
 
 [01:32:55] Art Bell:  
-Head the other way. Yeah, and I'm sure there's many times you wish you had.
+Head the other way.
+
+[01:32:56] Travis Walton:  
+Yeah.
+
+[01:32:57] Art Bell:  
+And I'm sure there's many times you wish you had.
 
 [01:32:59] Travis Walton:  
 Yes, certainly.
@@ -2030,7 +2036,25 @@ Yeah, I'd like to say I was the first one to bring that up, but I think it proba
 All right, and everybody saw that because everybody was there.
 
 [02:02:02] Mike Rogers:  
-Well, not everybody saw it. Oh, okay. Not all of the guys, but it did make it easier to go back because we knew, at least I knew for certain, a couple of other guys knew that this thing must be gone. So, you know, even though we'd already made the decision to go back, seeing it leave made it a little easier.
+Well, not everybody saw it.
+
+[02:02:04] Art Bell:  
+Oh, okay.
+
+[02:02:04] Mike Rogers:  
+Not all of the guys, but it did make it easier to go back because we knew, at least I knew for certain,
+
+[02:02:11] Art Bell:  
+That it was gone.
+
+[02:02:11] Mike Rogers:  
+A couple of other guys
+
+[02:02:12] Art Bell:  
+Sure.
+
+[02:02:12] Mike Rogers:  
+Knew that this thing must be gone. So, you know, even though we'd already made the decision to go back, seeing it leave made it a little easier.
 
 [02:02:19] Art Bell:  
 All right. How much time do you think elapsed from when you left till when you got back?

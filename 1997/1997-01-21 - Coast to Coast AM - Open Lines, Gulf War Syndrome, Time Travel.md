@@ -555,7 +555,7 @@ Just a moment.
 All right. Yes.
 
 [00:31:14] Caller 12:  
-To start?
+Is this Art?
 
 [00:31:14] Art Bell:  
 Yeah, of course.
@@ -3285,7 +3285,7 @@ Okay.
 Bye-bye. If there had been, in effect, a tornado blown up by jets, you would think we would know about it, wouldn't you? West of the Rockies, you're on the air. Hi.
 
 [02:08:39] Caller 47:  
-Hello. All right.
+Hello, Art?
 
 [02:08:40] Art Bell:  
 Yes.

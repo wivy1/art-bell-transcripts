@@ -3491,10 +3491,16 @@ Hell, you was kind of asking me what color. I tell you what, it smells ungodly. 
 Well, how big is it? How long is it?
 
 [02:08:39] Caller 18 (recording):  
-It's about as long as my arm. I don't think it's fun. Why y'all? This is not fun. I got a damn two by four in my back seat. You know, I think this. I think this some racial shit too. That's what this is. Little kids are running away from it. Oh my! I'm glad y'all find this funny. Okay. You're probably on the steering wheel too, don't you? Oh, all right, all right.
+It's about as long as my arm. I don't think it's fun. Why y'all? This is not fun. I got a damn two by four in my back seat. You know, I think this. I think this some racial shit too. That's what this is. Little kids are running away from it. Oh my! I'm glad y'all find this funny.
 
-[02:09:11] Unknown Speaker 23 (recording):  
-How long does it look like it's been sitting there?
+[02:09:05] Unknown Speaker 23 (recording):  
+Okay.
+
+[02:09:06] Caller 18 (recording):  
+You're probably on the steering wheel too, don't you?
+
+[02:09:09] Unknown Speaker 23 (recording):  
+Oh, all right, all right. How long does it look like it's been sitting there?
 
 [02:09:13] Caller 18 (recording):  
 Steve! right.

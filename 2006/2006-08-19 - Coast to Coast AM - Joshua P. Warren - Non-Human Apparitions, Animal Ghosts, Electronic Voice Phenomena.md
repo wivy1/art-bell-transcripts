@@ -279,10 +279,10 @@ Oh my gosh! Well, you've got to give it a try. It ran on one of the movie channe
 Hi, Art. How are you doing? First of all, make sure that people know that polygamy is not part of the Mormon faith anymore. But there's fringe groups out there, and let me tell you, they are wrought with sexual abuse, and they just discriminate against women to where they have no rights.
 
 [00:35:34] Art Bell:  
-Well, that could certainly be true in part, but obviously, Dave, there are a number of people who truly believe that polygamy is part of their lifestyle and part of their religion.
+Well, that could certainly be true in part, but obviously, Dave, there are a number of people who truly believe that polygamy is part of their lifestyle and part of their religion. And if that's true-
 
 [00:35:48] Caller 9 (Dave):  
-Well, I was brought up that way. My father -
+Well, I was brought up that way. My- my father -
 
 [00:35:51] Art Bell:  
 There you go. There you go. So what I was trying to say earlier is, if we live in a country where the U.S. Supreme Court can declare that burning a flag is part of the freedoms we enjoy, then probably the pursuit of happiness could be considered to be that of a polygamist as well.

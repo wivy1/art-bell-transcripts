@@ -233,7 +233,13 @@ You think it's from the '50s?
 I do.
 
 [00:25:39] Caller 3 (Sue):  
-Yeah. It sounds kind of like it.
+Yeah.
+
+[00:25:40] Art Bell:  
+Yep.
+
+[00:25:40] Caller 3 (Sue):  
+It sounds kind of like it.
 
 [00:25:41] Art Bell:  
 It is. Yeah, I think it's 50-ish.
@@ -704,10 +710,22 @@ I presume you wouldn't be kidding me about this one then?
 No, no, no.
 
 [00:40:32] Art Bell:  
-All right. So anyway, you've got first-class stuff. Yep. First-class stuff. And it was. And you've got pictures, right?
+All right. So anyway, you've got something-
+
+[00:40:32] Caller 7 (Scott):  
+This is first-class stuff.
+
+[00:40:33] Art Bell:  
+Yep. First-class stuff.
+
+[00:40:35] Caller 7 (Scott):  
+And it was-
+
+[00:40:36] Art Bell:  
+And you've got pictures, right?
 
 [00:40:37] Caller 7 (Scott):  
-Oh, I wish I had.
+Oh, I wish I had a camera.
 
 [00:40:38] Art Bell:  
 Well, see now, damn it, to have first class stuff, you've really got to have proof. So probably what you have is second class stuff, but that's all right. All right. I mean, you saw it, right?
@@ -719,7 +737,7 @@ Well, heck yeah, I did, and I'm not, you know, any kind of these people that are
 Good, good, because I'm almost out of time.
 
 [00:41:02] Caller 7 (Scott):  
-Oh well, gosh, I'm on. Okay, well, let me get back to the shadow people then, real quick.
+Oh well, gosh darn it, I wanted- Okay, well, let me get back to the shadow people then, real quick.
 
 [00:41:07] Art Bell:  
 The shadow people.
@@ -2069,10 +2087,22 @@ Oh, good morning, and good morning, Major Dames.
 Good morning.
 
 [02:31:42] Caller 11 (Jenny):  
-I have two brief questions, and then I'll hang up, and I'll just listen to the answer. My name is Jenny, and I'm calling from Washington. Major Dames, you are my all-time favorite guest on the Art Bell program, and what I want to know this evening is pertaining to chemtrails. I appreciate what you can and cannot say about that, but my question is, do you see anything in the chemtrails which might possibly be toxic to human beings? And my second question is pertaining to the Antichrist. Do you think, if en masse we think about this, is there any way that collectively we can stop him, her, it? Oh, thank you very much. I certainly enjoy your program.
+I have two brief questions, and then I'll hang up, and I'll just listen to the answer. My name is Jenny, and I'm calling from Washington. Major Dames, you are my all-time favorite guest on the Art Bell program, and what I want to know this evening is pertaining to chemtrails. I appreciate what you can and cannot say about that, but my question is, do you see anything in the chemtrails which might possibly be toxic to human beings? And my second question is pertaining to the Antichrist. Do you think, if en masse we think about this, is there any way that collectively we can stop him, her, it?
+
+[02:32:25] Art Bell:  
+Oh.
+
+[02:32:25] Caller 11 (Jenny):  
+And thank you very much. I certainly enjoy your program.
 
 [02:32:28] Art Bell:  
-All right, Jenny, you were sweet. Jenny was sweet. All right, Ed.
+All right, Jenny.
+
+[02:32:29] Caller 11 (Jenny):  
+Bye.
+
+[02:32:29] Art Bell:  
+You were sweet. Jenny was sweet. All right, Ed.
 
 [02:32:32] Edward A. Dames:  
 Sometimes, if it's a government project, sometimes, Art. As you might guess, and I know, one of the reasons that in the past projects have been protected and classified is because they do produce some things that are toxic, not because the program itself needs to be classified, but because the Environmental Protection Agency needs to not know about what the byproducts or the metabolites of a biological agent are. It's for that reason, and unfortunately, that's true. In fact, I and a colleague stopped a defense test once because of the damage, the potential damage that it would do to. I got to be careful about how I phrase. To a particular area, we actually stopped the test because of that. The bottom line there is that the Department of Defense has a goal, and it is not consistent. I'm sorry to say I'm not a spokesman for the Department of Defense, but it's my personal opinion, not consistent with ecology. Number two, terms of influencing Antichrist, my guess and my hunch based upon our work, is that it's this thing is destined to happen, and it doesn't matter whether you know about it or not. You have personal choice in the matter about whether to listen to it or not, but we are not going to affect that kind of destiny. Sort of like Saddam Hussein, we just couldn't figure out why we couldn't get that guy. We tried everything. We had everything on the table. Everything was working. It looked like we need we could get him. Same thing with some others.
@@ -2195,7 +2225,13 @@ Absolutely. So all I can leave you with is that like I said, I'm not being the c
 Right, absolutely right. Thank you very much, caller. He's really right, Ed. I mean, all of these things that are now beginning to actually happen to us that you called years ago that seemed so ludicrous years ago, they're happening now. East of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:41:11] Caller 14 (John):  
-Hello, Art. Yes, John from Goodland, Minnesota.
+Hello, Art.
+
+[02:41:12] Art Bell:  
+Yes.
+
+[02:41:12] Caller 14 (John):  
+John from Goodland, Minnesota.
 
 [02:41:14] Art Bell:  
 Hi, John.
@@ -2219,7 +2255,7 @@ Caller.
 Okay, I guess that clarifies some things, you know, and gives some hope to people who are out there, in terms of using their own intuition in terms of how they can deal with the future.
 
 [02:44:25] Art Bell:  
-Well, that's what this new kit to plug it one more time is for to hone your intuition. Really, if you want to become a lab-type remote viewer, you can go on from there. But this would be a great way to find out, wouldn't it? Mindazzle is what it's called. I'm holding it up on my webcam if you want to see it, and if you want to buy it, oh boy, here it is. It's $79.95. And somebody asks on my Fast Blast, Ed, whether it would be good not just for children, although perhaps ideal for children, but what about older adults as well?
+Well, that's what this new kit to plug it one more time is for to hone your intuition. Really, if you want to become a lab-type remote viewer, you can go on from there. But this would be a great way to find out, wouldn't it? Mindazzle is what it's called. I'm holding it up on my webcam if you want to see it, and if you want to buy it, oh boy, where's my- Here it is. It's $79.95. And somebody asks on my Fast Blast, Ed, whether it would be good not just for children, although perhaps ideal for children, but what about older adults as well?
 
 [02:45:02] Edward A. Dames:  
 9 to 90, 9 years old to 90 is the age range. Anybody younger than 9 has to have parents to help them with the kit. So if you want to play it as a game, if you're tired of Monopoly and things like that, you want to have a lot of fun at home and in a family environment. Kids younger than 9 need to have parents help to do the sketching and to understand these very simple instructions.

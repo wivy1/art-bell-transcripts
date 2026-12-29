@@ -769,7 +769,13 @@ Oh, absolutely.
 Or well, we export
 
 [01:05:43] Art Bell:  
-We export a lot of stuff. We export entertainment. We're the number one movie producer in the world. We export technology. We export information. We export some stuff, sir. If you want to think about something that it just it doesn't seem logical when you really do think about it, you know when we do execute somebody in this country, we give them a lethal injection, correct? Right. Why do you think they are always extremely careful to sterilize the needles that they use to give the lethal injection?
+We export a lot of stuff. We export entertainment. We're the number one movie producer in the world. We export technology. We export information. We export some stuff, sir. If you want to think about something that it just it doesn't seem logical when you really do think about it, you know when we do execute somebody in this country, we give them a lethal injection, correct?
+
+[01:06:07] Caller 14:  
+Right.
+
+[01:06:09] Art Bell:  
+Why, why do you think they are always extremely careful to sterilize the needles that they use to give the lethal injection?
 
 [01:06:19] Caller 14:  
 Right. Yeah, that is kind of stupid.
@@ -958,7 +964,19 @@ We were coming over, Mojave.
 Right.
 
 [01:18:30] Caller 18:  
-And she had to go to the bathroom. In fact, we were listening to your tapes, and all of a sudden, I said, "Okay, five minutes. We'll go down here to Brownies, get gas, and go on to Las Vegas." Sure. We went 89 miles in less than five minutes, and we were going past Baker. Really? And I freaked out, and I saw, and there was this big, like, cylindrical-shaped cloud, and I said, "Oh my God!" And I started getting the ringing because I had
+And she had to go to the bathroom. In fact, we were listening to your tapes, and all of a sudden, I said, "Okay, five minutes. We'll go down here to Brownies, get gas, and go on to Las Vegas."
+
+[01:18:42] Art Bell:  
+Sure.
+
+[01:18:42] Caller 18:  
+We went 89 miles, 89 miles in less than five minutes, and we were going past Baker, past Baker.
+
+[01:18:53] Art Bell:  
+Really?
+
+[01:18:53] Caller 18:  
+And I freaked out, and I saw, and there was this big, like, cylindrical-shaped cloud, and I said, "Oh my God!" And I started getting the ringing because I had
 
 [01:19:00] Art Bell:  
 Yes,
@@ -2452,7 +2470,13 @@ In 1969, my roommate-I lived with a family and extended family-and my roommate a
 You were suddenly somewhere else.
 
 [02:31:57] Caller 41 (Kate):  
-I was on a two-lane road with nothing but dirt for miles. No sign of city lights. Wow. Signs. No nothing. And I we slowly. I stop the car and my friend is going, "Weren't we just at Denny's, you know?" And I didn't know quite how to proceed. I said, "Well, you know, I have not a clue where we are. So we just have to keep driving and see if we come to a sign or something, and know where we are." And we had lost two hours of time. I have no clue where that went. But when we finally got to signs, we were on the other side of some place called China Lake, and it's toward the border of California. And
+I was on a two-lane road with nothing but dirt for miles. No sign of city lights.
+
+[02:32:05] Art Bell:  
+Wow.
+
+[02:32:05] Caller 41 (Kate):  
+Signs. No nothing. And I we slowly. I stop the car and my friend is going, "Weren't we just at Denny's, you know?" And I didn't know quite how to proceed. I said, "Well, you know, I have not a clue where we are. So we just have to keep driving and see if we come to a sign or something, and know where we are." And we had lost two hours of time. I have no clue where that went. But when we finally got to signs, we were on the other side of some place called China Lake, and it's toward the border of California. And
 
 [02:32:40] Art Bell:  
 It's very close to me. I know where.

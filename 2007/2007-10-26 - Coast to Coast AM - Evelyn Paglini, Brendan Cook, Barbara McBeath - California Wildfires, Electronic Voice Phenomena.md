@@ -1361,10 +1361,10 @@ Yeah, it's happened a few times. It's kind of odd. We've had people say, "Well, 
 Does it happen enough that you do as? I'm sorry. Ask that question. Does it seem as though they're telepathic?
 
 [01:24:44] Brendan Cook:  
-Nah, I.
+Nah, I wouldn't think so.
 
 [01:24:44] Barbara McBeath:  
-I. It could be coincidence. You know, it's hard to say.
+It could be coincidence. You know, it's hard to say.
 
 [01:24:49] Art Bell:  
 Okay. All right, we're going to move on now to yet another prison, Rawlins Prison, huh?

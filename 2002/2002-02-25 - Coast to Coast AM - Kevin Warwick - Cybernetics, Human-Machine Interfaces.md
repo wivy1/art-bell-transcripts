@@ -100,7 +100,7 @@ No, you're right. I think that was the point, though. I mean, we showed some app
 I know that you have plans to implant a chip here in a couple of more weeks, or actually a doctor I guess will implant a chip. Yeah, this is pretty damn serious stuff. You're going to implant this to interact with your nervous system.
 
 [00:09:13] Kevin Warwick:  
-Exactly, it is a lot more serious this time, and it's a surgeon, a neurosurgeon this time. In fact, there's a team of three of them.
+Exactly, it is a lot more serious this time, and it's a surgeon, a neurosurgeon this time. In fact, there's a team of three of them that will be carrying it out.
 
 [00:09:22] Art Bell:  
 Oh my, my, where is this chip going to go, Professor?
@@ -484,13 +484,19 @@ Oh yeah yes yes yes yes. I think the sort of things of controlling emotions and 
 Professor, hold on. We'll be right back. Speaking with a very, very well-credentialed professor in Great Britain, Professor Kevin Warwick. He's got several books. I, Cyborg, with a release date of August of 2002. Other books: QI: The Quest for Intelligence, In the Mind of the Machine, is yet another book, and you can check them all out on my website. Imagine you might want to hearing what's hearing tonight. We'll get back to the professor in Great Britain in a moment. Now I realize, Professor, this is very far, a far distant possibility, but Joe in Los Angeles, California. I get these little computer messages. I have to look at a screen, unfortunately, but I get these little computer messages as I do the program. And he says, you know, couldn't you eventually, just like in the movie Brainstorm, record or playback, for example, a death experience?
 
 [00:37:51] Kevin Warwick:  
-Yeah, I mean, this it's amazing that he says that because I got asked the other day a slightly different question and that was with hooking my nervous system up to another person's nervous system and then they die, so you would be getting some of the feelings at least, and if you have a brain to brain link up, you could certainly experience somebody else's death as it happens in real time. I mean, you would probably feel different. I guess you wouldn't be dying yourself and so on.
+Yeah, I mean, this it's amazing that he says that because I got asked the other day a slightly different question and that was with hooking my nervous system up to another person's nervous system and then they die, so you would be getting some of the feelings at least, and if you have a brain to brain link up, you could certainly experience somebody else's death as it happens in real time. I mean, you would probably feel different. I guess you wouldn't be dying yourself and so on. But I guess-
 
-[00:38:23] Art Bell:  
-But are you sure?
+[00:38:24] Art Bell:  
+Are you, are you, are you, are you sure?
 
 [00:38:27] Kevin Warwick:  
-Well, we don't know until we do it. Yeah, is a question with this. I mean, you'd feel something, but I mean, what it feels like with somebody's nervous. This is a wonderful topic to speak about, isn't it? But somebody's nervous system slowly switching down and closing off. Because I mean, it's not for most deaths. I guess it's not an instant thing as it's often portrayed in the movies, but is over a period of time. And what that would feel like, I mean, it would be really weird.
+Well, we don't know until we do it.
+
+[00:38:29] Art Bell:  
+Yeah.
+
+[00:38:29] Kevin Warwick:  
+Is the question with this. I mean, you'd feel something, but I mean, what it feels like with somebody's nervous. This is a wonderful topic to speak about, isn't it? But somebody's nervous system slowly switching down and closing off. Because I mean, it's not for most deaths. I guess it's not an instant thing as it's often portrayed in the movies, but is over a period of time. And what that would feel like, I mean, it would be really weird.
 
 [00:38:55] Art Bell:  
 Yes, and you cannot know for certain that your brain might not interpret the signals in a more sophisticated way than you might imagine, and follow suit.

@@ -965,10 +965,10 @@ All right.
 And if you go to the three that sit the three skulls of the starchild, three photographs of the starchild that sit above the X-rays, and click on either of them, you'll get a side by side with the human and the starchild.
 
 [01:03:30] Art Bell:  
-Mm-hmm. Okay. But
+Mm-hmm. Okay.
 
-[01:03:33] Lloyd Pye:  
-Any any other photograph that you hit, you'll get a full screen blow up.
+[01:03:32] Lloyd Pye:  
+But any any other photograph that you hit, you'll get a full screen blow up.
 
 [01:03:37] Art Bell:  
 All right. I'm to the point where I see the skulls, and it says click to the site. So I should do that.
@@ -1334,7 +1334,10 @@ Oh,
 And also I've been a bit of a bug on paleontology and anthropology. And in the year 1968, I taught for a year at the University of London in London, England. And I worked beside Michael Day, who is a physical anthropologist, who was at that time receiving Richard Leakey's specimens from Lake Rudolf. And at that time, of course, I became quite fascinated in the whole subject, and I've followed it ever since.
 
 [01:32:50] Art Bell:  
-All right, so you're familiar with human evolution.
+All right, so you're obviously-
+
+[01:32:51] Ted Robinson:  
+So I'm familiar with human evolution.
 
 [01:32:53] Art Bell:  
 Yeah, you're obviously very well qualified then to be talking to us about this. Lloyd came to you at some point with this skull

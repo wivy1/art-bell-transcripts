@@ -92,7 +92,13 @@ But the Roswell myth. Well.
 Well, you know, the only time we'll know the Roswell event really happened and the craft was extraterrestrial is when you find a piece of debris that's undoubtedly not from Earth, and you can trace the pedigree back to the Roswell case, and you can that's one way to say I've got a piece of debris that can be actually verified.
 
 [00:09:05] Art Bell:  
-All right, well, all the evidence is anecdotal. Well, now at Roswell, I don't know whether you're aware of it, but there was a presentation by Paul Davids and company with regard to a piece of claimed wreckage from Roswell, and they claim to have reports showing. And by the way, there's a lot of confusion. These are not what are affectionately known as Art's Parts. You know the stuff I have.
+All right, well-
+
+[00:09:06] John Kirby:  
+Right now all the evidence is anecdotal, Art.
+
+[00:09:08] Art Bell:  
+Well, now at Roswell, I don't know whether you're aware of it, but there was a presentation by Paul Davids and company with regard to a piece of claimed wreckage from Roswell, and they claim to have reports showing. And by the way, there's a lot of confusion. These are not what are affectionately known as Art's Parts. You know the stuff I have.
 
 [00:09:36] John Kirby:  
 Exactly.

@@ -475,7 +475,7 @@ Well, why don't you just, you know, just put a webcam out there on, you know, th
 Would there be any way of finding out how far down this might have sunk? Because I'm thinking perhaps that's what they're doing over there. They might be tunneling down.
 
 [00:41:49] Art Bell:  
-Mm-hmm. Under the earth. Not that I'm aware of, but all I can say is keep an eye on them and good luck. Gold in them there of the Rockies, you're on the air without a lot of time. Hello.
+Mm-hmm. Under the earth. Not that I'm aware of, but all I can say is keep an eye on them and good luck. Gold in them there piles. East of the Rockies, you're on the air without a lot of time. Hello.
 
 [00:42:04] Caller 10:  
 Art.

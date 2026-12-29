@@ -248,13 +248,19 @@ Believe it when I saw it.
 You know, and I've been doing this stuff for a lot of years.
 
 [00:10:26] Caller 1 (Thomas):  
-Contact Art Bell with this picture because he's not going to believe
+Contact Art Bell with this picture because he's not going to believe this.
 
 [00:10:30] Art Bell:  
 You're right.
 
 [00:10:30] Caller 1 (Thomas):  
-I don't know if you've ever seen it before or seen it because no, if this thing's been sitting in the desert since July, I just can't believe that it's never been reported before.
+I don't know if you've ever seen it before or seen it because-
+
+[00:10:32] Art Bell:  
+No, no. No. No.
+
+[00:10:33] Caller 1 (Thomas):  
+Well, if this thing's been sitting in the desert since July, I just can't believe that it's never been reported before.
 
 [00:10:40] Art Bell:  
 Now you mentioned something in your email about this pilot having been grilled. Your words by a variety of in quotes agents.
@@ -3099,7 +3105,7 @@ It does it by recognizing whether or not he's in control of the vehicle.
 In other words,
 
 [02:20:38] Ron Fink:  
-Driving patterns. See, it learns, and so it knows what your normal driving patterns are, and if that changes abruptly, then it can detect that there's a problem that way, and so it can take control of the vehicle.
+Whether he's- driving patterns. See, it learns, and so it knows what your normal driving patterns are, and if that changes abruptly, then it can detect that there's a problem that way, and so it can take control of the vehicle.
 
 [02:20:51] Art Bell:  
 All right,

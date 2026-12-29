@@ -1135,10 +1135,13 @@ I'm sorry.
 How did you finish up the conversation with the man?
 
 [01:31:11] Caller 21:  
-With telling him that he must go with his body in the ambulance and he needs to figure out his path. I mean, it was weird, but I told him that he couldn't. I've never dealt with anything like this before. He couldn't stay with me. It wasn't like he wanted to stay with me. He was stuck. It was like traumatic for him. That'd be the last body I'd ever drive.
+With telling him that he must go with his body in the ambulance and he needs to figure out his path. I mean, it was weird, but I told him that he couldn't. I've never dealt with anything like this before. He couldn't stay with me. It wasn't like he wanted to stay with me. He was stuck. It was like traumatic for him. It was like-
+
+[01:31:32] Art Bell:  
+That'd be the last body I'd ever drive.
 
 [01:31:34] Caller 21:  
-But it was freaking. That was the last cryonic situation we put ourselves into.
+But it was freaking. That was the last cryonics situation we put ourselves into.
 
 [01:31:43] Art Bell:  
 That's an amazing story. Just absolutely amazing. And how you kept your cool through that, I'll never know.

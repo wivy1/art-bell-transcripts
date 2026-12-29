@@ -1076,7 +1076,7 @@ Yes, I'm not only investigated. Like I said, I have actually worked with people 
 What about poltergeists? Dr. Taff, who will be here Friday, will talk a great deal about poltergeists, and there seems to be an awful lot of evidence that poltergeist activity is absolutely real, and it seems to center many times around young teenage girls.
 
 [01:37:55] Barbie Taylor:  
-Right. It may be sometimes a more psychokinetic type of a thing, where there's some kind of brain activity that's going on, seizure or something that is happening within that person's ability to affect matter, to affect material things.
+Right. It may be some type of a more psychokinetic type of a thing, where there's some kind of brain activity that's going on, seizure or something that is happening within that person's ability to affect matter, to affect material things.
 
 [01:38:13] Art Bell:  
 Have you ever seen anything move in the air?

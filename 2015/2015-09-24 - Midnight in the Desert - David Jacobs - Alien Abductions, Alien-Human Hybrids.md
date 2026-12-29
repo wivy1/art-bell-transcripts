@@ -561,7 +561,7 @@ I've already done that to myself. I mean, it's there's nothing that isn't scary 
 Hmm.
 
 [01:07:38] David Jacobs:  
-And then do hypnosis with them, and then they just tell me the same thing. They couldn't care less what I say. All they remember is what's happening to them. You know, it's not my feelings they're trying to deal with. They're trying to deal with the reality of what's happening to them. So and it's.
+And then do hypnosis with them, and then they just tell me the same thing. They couldn't care less what I say. All they remember is what's happening to them. You know, they don't- It's not my feelings they're trying to deal with. They're trying to deal with the reality of what's happening to them. So and it's.
 
 [01:07:56] Art Bell:  
 Well, I remember, Professor, a lot of movies that have dealt with invasions have featured people like yourself who have realized what's going on, and have tried to tell people what's going on, and generally have been roundly ostracized by those that you know you've told. For example, let me ask: Have you run this by any of your colleagues?

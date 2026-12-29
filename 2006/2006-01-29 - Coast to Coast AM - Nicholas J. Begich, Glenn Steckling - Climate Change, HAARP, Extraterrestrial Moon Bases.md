@@ -1689,7 +1689,13 @@ So, like, I mean, about approximately, about how much of a swath would they have
 They can vary the - you know, like with the Clementine that they sent up there, they have taken it and put it in different sections so as they radar map and photomap the topography, then they do that in sweeps and with each adjustment of orbit they are able to cover the entire circumference.
 
 [02:19:48] Art Bell:  
-By the way, Glenn, just so there's no mistake about it, I do believe quite firmly that we went to the moon. However, there are there's a large body of people out there that don't believe we went to the moon, and they can make, if you listen to them, a fairly compelling case. In other words, they can cite quite a bit of evidence that worries you, and the only reason I mention that is because you are presenting some fairly compelling evidence regarding anomalies on the moon. Yes. And so you can make the same kind of case that they can really, but not go any further.
+By the way, Glenn, just so there's no mistake about it, I do believe quite firmly that we went to the moon. However, there are there's a large body of people out there that don't believe we went to the moon, and they can make, if you listen to them, a fairly compelling case. In other words, they can cite quite a bit of evidence that worries you, and the only reason I mention that is because you are presenting some fairly compelling evidence regarding anomalies on the moon.
+
+[02:20:25] Glenn Steckling:  
+Yes.
+
+[02:20:26] Art Bell:  
+And, and so you can make the same kind of case that they can really, but, but not go any further.
 
 [02:20:34] Glenn Steckling:  
 Well, I like to think that the body of evidence, when you look at the photographs, and you look at the 20 by 15s, and you look at the microfilm and the microfiche, and you also look at the motion picture footage of you know the lunar orbiter and the limb and the topography and the changes that happen. When you look at that body of evidence, it moves it from the point of supposition or argumentative to a different level entirely. So everybody has to stand responsibly for what they represent, and I would hope that the people who wish to further that concept can produce the body of evidence that would help them do that. I am inclined differently in that particular matter.

@@ -346,7 +346,13 @@ Well, that's true. I am.
 The harbor here is incredible. It's being taken over. They're going to fill it up with hotels, and the sad thing is the children of San Diego not loving all the history.
 
 [00:41:23] Art Bell:  
-All right, all right, all right. Yes.
+All right.
+
+[00:41:23] Caller 4 (Ron):  
+And all the big-
+
+[00:41:23] Art Bell:  
+All right, all right. Yes.
 
 [00:41:25] Caller 4 (Ron):  
 All the big boats have been here.

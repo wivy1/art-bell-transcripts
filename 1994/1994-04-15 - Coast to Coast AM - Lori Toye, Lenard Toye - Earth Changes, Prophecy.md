@@ -763,7 +763,13 @@ Right off the bat, of course it is.
 Simple answer. Of course it is. All right. On the wild card line, you're on the air with Lori Toye. Hello.
 
 [00:55:38] Caller 2:  
-Hello. Hello. KVI Seattle.
+Hello.
+
+[00:55:38] Art Bell:  
+Hello.
+
+[00:55:38] Caller 2:  
+KVI Seattle.
 
 [00:55:39] Art Bell:  
 Yes, in Seattle.
@@ -1646,9 +1652,13 @@ No.
 Because what you're saying is, what you're getting, what you're getting. Aren't you afraid that you may not be getting the right answer?
 
 [01:41:50] Caller 17 (Dino):  
-I think that's a legitimate question. I mean, if someone sends me a letter in the mail telling me that I can make $1 million in a month, and I wish it to be good doesn't necessarily make that so. I'm going to be very skeptical about it. Yeah.
+I think that's a legitimate question. I mean, if someone sends me a letter in the mail telling me that I can make $1 million in a month, and I wish it to be good doesn't necessarily make that so. I'm going to be very skeptical about it.
 
-I think when you're talking about the stakes that are as high as what you're talking about, I think it's very, very important that you please consider the source and question it.
+[01:42:08] Lori Toye:  
+Yeah.
+
+[01:42:08] Caller 17 (Dino):  
+And I think when you're talking about the stakes that are as high as what you're talking about, I think it's very, very important that you please consider the source and question it.
 
 [01:42:21] Lori Toye:  
 And you know, I think you're bringing up something really good because I do question everything that is received.
@@ -1730,7 +1740,13 @@ Hi. A tenth amendment. Good morning to you, Mr. Bell,
 And to you, sir.
 
 [01:46:06] Caller 19:  
-Miss Toye, I have a question for you. Yes. That map of yours, I didn't get it earlier in the program. What happens in Arizona?
+Miss Toye, I have a question for you.
+
+[01:46:09] Lori Toye:  
+Yes.
+
+[01:46:09] Caller 19:  
+That map of yours, I didn't get it earlier in the program. What happens in Arizona?
 
 [01:46:18] Lori Toye:  
 There, there is a new coastline in Arizona, and the new coastline runs right through Phoenix, Arizona, extends on up past Sedona, Arizona, and then extends all the way up into Denver, Colorado.
